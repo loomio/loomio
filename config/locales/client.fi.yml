@@ -1007,6 +1007,10 @@ fi:
     recommended_poll_templates: Suositellut kyselypohjat
     edit_discussion_context: Muokkaa keskustelun kontekstia
     tags_field_moved: Tunnisteet on siirretty. Klikkaa tunnistekuvaketta ketjusivun oikeassa yläkulmassa, keskustelun otsikon oikealla puolella.
+    direct_thread_hint: Näkyy vain sinulle ja kutsumillesi henkilöille. Se ei näy missään ryhmässä.
+    start_direct_thread: Aloita suora ketju
+    new_direct_thread_title: Aloita suora ketju
+    edit_direct_thread: Muokkaa suoraa ketjua
   announcement:
     send_discussion: Lähetä ketju
     send_group: Kutsu ihmisiä %{name}
@@ -2277,6 +2281,7 @@ fi:
     no_threads_found_that_match_your_query_or_filters: Hakuasi tai suodattimiasi vastaavia ketjuja ei löytynyt
     no_threads_found_that_match_your_filters: Suodattimiasi vastaavia ketjuja ei löytynyt
     new_thread: Uusi ketju
+    new_direct_thread: Uusi suora ketju
   members_panel:
     bot: Bot
     no_results: Jäseniä ei löytynyt
@@ -2325,6 +2330,7 @@ fi:
     closed: Suljettu
     need_vote: Vaatii Äänestyksen
     no_polls: Kyselyjä ei löytynyt
+    new_direct_poll: Uusi suora kysely
   group_files_panel:
     no_files: Tiedostoja ei löytynyt
     filename: Tiedoston nimi
@@ -3179,6 +3185,7 @@ fi:
     these_are_templates: Nämä ovat ryhmäsi keskustelupohjat.
     start_a_new_discussion: Aloita uusi keskustelu
     browse_example_make_a_copy_hint: "<b>Luo uusi keskustelumalli napsauttamalla kopiointikuvaketta</b> ja käytä esimerkkiä lähtökohtana."
+    start_a_direct_thread: Aloita suora ketju
   context_panel:
     thread_status:
       pinned: Tämä keskustelu on kiinnitetty. Se pysyy ryhmän keskusteluluettelon yläosassa kaikille käyttäjille.

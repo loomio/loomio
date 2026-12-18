@@ -24,9 +24,15 @@ import GroupAbility from '@/shared/abilities/group_ability';
 import PollAbility from '@/shared/abilities/poll_ability';
 import Flash from '@/shared/services/flash';
 
-const { dashboard } = defineProps({
-  dashboard: { type: Boolean, default: false }
+const { scope = 'group' } = defineProps({
+  scope: {
+    type: String,
+    default: 'group',
+    validator: value => ['group', 'all_groups'].includes(value)
+  }
 });
+
+const isAllGroups = computed(() => scope === 'all_groups');
 
 const route = useRoute();
 const router = useRouter();
@@ -35,7 +41,7 @@ const { smAndDown } = useDisplay();
 
 const fetchedGroup = ref(null);
 const group = computed(() => {
-  if (dashboard) { return null; }
+  if (isAllGroups.value) { return null; }
   const key = route.params.key;
   return (typeof Records.groups?.fuzzyFind === 'function' ? Records.groups.fuzzyFind(key) : null) || fetchedGroup.value;
 });
@@ -64,18 +70,18 @@ const selectedExternalEvent = ref(null);
 
 const externalColors = ['teal', 'purple', 'orange', 'pink', 'indigo', 'cyan'];
 
-const calendarDisabled = computed(() => !dashboard && Boolean(group.value && !group.value.calendarEnabled));
+const calendarDisabled = computed(() => !isAllGroups.value && Boolean(group.value && !group.value.calendarEnabled));
 const canView = computed(() => (
-  dashboard ? Session.isSignedIn() : Boolean(group.value && group.value.calendarEnabled && group.value.membersInclude(Session.user()))
+  isAllGroups.value ? Session.isSignedIn() : Boolean(group.value && group.value.calendarEnabled && group.value.membersInclude(Session.user()))
 ));
 const canCreateEvent = computed(() => (
-  dashboard ? Session.isSignedIn() : Boolean(group.value && PollAbility.canCreateInGroup(group.value))
+  isAllGroups.value ? Session.isSignedIn() : Boolean(group.value && PollAbility.canCreateInGroup(group.value))
 ));
 const canManageExternalCalendars = computed(() => (
-  !dashboard && Boolean(group.value && GroupAbility.canUpdate(group.value))
+  !isAllGroups.value && Boolean(group.value && GroupAbility.canUpdate(group.value))
 ));
 const createEventRoute = computed(() => (
-  dashboard
+  isAllGroups.value
     ? { path: '/p/new', query: { template_key: 'event' } }
     : { path: '/p/new', query: { group_id: group.value.id, template_key: 'event' } }
 ));
@@ -308,7 +314,7 @@ async function loadEntries() {
   isLoading.value = true;
   error.value = false;
   try {
-    const path = dashboard ? 'groups/calendar' : `groups/${group.value.id}/calendar`;
+    const path = isAllGroups.value ? 'groups/calendar' : `groups/${group.value.id}/calendar`;
     const data = await Records.remote.get(path, {
       start: format(bounds.value[0], 'yyyy-MM-dd'),
       end: format(bounds.value[1], 'yyyy-MM-dd')
@@ -350,12 +356,12 @@ function entryIcon(entry) {
 function subtitle(entry) {
   const parts = [entry.start];
   if (entry.calendar_name) parts.push(entry.calendar_name);
-  if (dashboard && entry.group_name) parts.push(entry.group_name);
+  if (isAllGroups.value && entry.group_name) parts.push(entry.group_name);
   return parts.join(' · ');
 }
 
 async function loadSubscription(reset = false) {
-  if (dashboard || !group.value) return;
+  if (isAllGroups.value || !group.value) return;
   if (reset && !window.confirm(t('calendar.reset_link_confirm'))) return;
   subscriptionLoading.value = true;
   subscriptionError.value = false;
@@ -381,7 +387,7 @@ async function copySubscription() {
 }
 
 async function loadExternalCalendars() {
-  if (dashboard || !group.value) return;
+  if (isAllGroups.value || !group.value) return;
   externalLoading.value = true;
   externalError.value = '';
   try {
@@ -462,7 +468,7 @@ async function removeExternalCalendar(calendar) {
 }
 
 function emitCurrentComponent() {
-  if (!dashboard && group.value) {
+  if (!isAllGroups.value && group.value) {
     EventBus.$emit('currentComponent', {
       page: 'groupPage',
       title: group.value.name,
@@ -472,14 +478,14 @@ function emitCurrentComponent() {
 }
 
 let groupRequest = 0;
-watch(() => [dashboard, route.params.key], async ([isDashboard, key]) => {
+watch(() => [isAllGroups.value, route.params.key], async ([allGroups, key]) => {
   const request = ++groupRequest;
   fetchedGroup.value = null;
   subscriptionOpen.value = false;
   subscriptionUrl.value = '';
   externalOpen.value = false;
   externalCalendars.value = [];
-  if (isDashboard) { return; }
+  if (allGroups) { return; }
   try {
     const fetched = await Records.groups.findOrFetch(key);
     if (request === groupRequest) {
@@ -501,10 +507,10 @@ watch([boundsKey, canView, () => group.value?.id, storeRevision], loadEntries, {
 
 <template lang="pug">
 section.group-calendar-panel.py-2(:aria-label="t('calendar.calendar')")
-  loading(v-if="!dashboard && !group && !error")
+  loading(v-if="!isAllGroups && !group && !error")
   v-alert(v-if="error && !canView" type="error" variant="tonal") {{ t('calendar.load_error') }}
   v-alert(v-if="calendarDisabled" type="info" variant="tonal") {{ t('calendar.disabled') }}
-  v-alert(v-if="!dashboard && group && !calendarDisabled && !canView" type="info" variant="tonal") {{ t('calendar.members_only') }}
+  v-alert(v-if="!isAllGroups && group && !calendarDisabled && !canView" type="info" variant="tonal") {{ t('calendar.members_only') }}
   template(v-if="canView")
     .d-flex.flex-wrap.align-center.ga-2.pt-2.pb-3
       v-btn(
@@ -556,7 +562,7 @@ section.group-calendar-panel.py-2(:aria-label="t('calendar.calendar')")
         variant="elevated"
         :to="createEventRoute"
       ) {{ t('calendar.create_event') }}
-      v-menu(v-if="!dashboard")
+      v-menu(v-if="!isAllGroups")
         template(#activator="{ props }")
           v-btn.group-calendar-menu-btn(
             v-bind="props"
@@ -652,7 +658,7 @@ section.group-calendar-panel.py-2(:aria-label="t('calendar.calendar')")
             v-icon(:color="color(entry)" :icon="entryIcon(entry)")
         v-list-item(v-if="!isLoading && !error && !entries.length" :title="t('calendar.no_upcoming')")
 
-  v-dialog(v-if="!dashboard" v-model="subscriptionOpen" max-width="640")
+  v-dialog(v-if="!isAllGroups" v-model="subscriptionOpen" max-width="640")
     v-card.group-calendar-subscription(:title="t('calendar.subscribe')")
       v-card-text
         p.mb-4 {{ t('calendar.subscription_hint') }}

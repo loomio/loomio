@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { computed, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useRoute, useRouter } from 'vue-router';
 import EventBus from '@/shared/services/event_bus';
@@ -12,6 +12,8 @@ import { usePendingPolls } from '@/composables/usePendingPolls';
 import { useTasks } from '@/composables/useTasks';
 import { useFilesSummary } from '@/composables/useFilesSummary';
 import { useCalendarSummary } from '@/composables/useCalendarSummary';
+import SectionCards from '@/components/common/section_cards.vue';
+import SectionCard from '@/components/common/section_card.vue';
 
 const { group } = defineProps({ group: Object });
 const { t } = useI18n();
@@ -122,363 +124,127 @@ function invite() {
   const component = allowed ? 'GroupInvitationForm' : 'GroupShareableLinkForm';
   EventBus.$emit('openModal', { component, props: { group } });
 }
-
-const wrapEl = ref(null);
-const containerWidth = ref(1024);
-let resizeObserver = null;
-
-onMounted(() => {
-  if (!wrapEl.value || typeof ResizeObserver === 'undefined') { return; }
-  containerWidth.value = wrapEl.value.clientWidth || 1024;
-  resizeObserver = new ResizeObserver(entries => {
-    containerWidth.value = entries[0]?.contentRect?.width || 1024;
-  });
-  resizeObserver.observe(wrapEl.value);
-});
-
-onBeforeUnmount(() => {
-  resizeObserver?.disconnect();
-});
-
-function isCollapsed(section) {
-  const w = containerWidth.value;
-  if (w <= 380) { return true; }
-  if (activeSection.value === section) { return false; }
-  if (section === 'files' || section === 'tasks' || section === 'bookmarks' || section === 'settings') { return true; }
-  if (section === 'calendar') { return w < 900; }
-  if (section === 'members') { return w <= 680; }
-  if (section === 'polls') { return w <= 500; }
-  return false;
-}
 </script>
 
 <template lang="pug">
-.group-cards-wrap.my-4(ref="wrapEl")
-  .group-cards.d-flex.flex-nowrap.align-stretch.ga-2
-    v-tooltip(location="bottom" :text="t('group_cards.threads')" :disabled="!isCollapsed('threads')")
-      template(#activator="{ props }")
-        v-card.group-cards__card.group-cards__threads.group-page-discussions-tab(
-          v-bind="props"
-          variant="tonal"
-          :color="activeSection === 'threads' ? 'primary' : undefined"
-          :class="{ 'group-cards__card--active': activeSection === 'threads' }"
-          :active="false"
-          :to="threadsRoute"
-          :aria-label="t('group_cards.threads')"
-        )
-          .group-cards__inner
-            v-badge.group-cards__badge(
-              :model-value="unreadThreadsCount > 0"
-              :content="unreadThreadsCount"
-            )
-              common-icon(name="mdi-forum")
-            .group-cards__label
-              .text-title-small.text-truncate {{ t('group_cards.threads') }}
-              .text-body-small.text-medium-emphasis.text-truncate
-                a.group-cards__recent-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
-                  :href="threadsRoute"
-                  @click.prevent.stop="go(threadsRoute)"
-                ) {{ t('group_cards.recent_count', { count: recentThreadsCount }) }}
-                span.mx-1 ·
-                a.group-cards__unread-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
-                  :href="threadsRoute + '?unread=1'"
-                  @click.prevent.stop="go(threadsRoute + '?unread=1')"
-                ) {{ t('dashboard_cards.unread_count', { count: unreadThreadsCount }) }}
+section-cards.group-cards-wrap(list-class="group-cards")
+  section-card.group-cards__card.group-cards__threads.group-page-discussions-tab(
+    :class="{ 'group-cards__card--active': activeSection === 'threads' }"
+    :title="t('group_cards.threads')"
+    icon="mdi-forum"
+    :to="threadsRoute"
+    :active="activeSection === 'threads'"
+    :badge="unreadThreadsCount"
+  )
+    template(#subtitle)
+      a.group-cards__recent-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
+        :href="threadsRoute"
+        @click.prevent.stop="go(threadsRoute)"
+      ) {{ t('group_cards.recent_count', { count: recentThreadsCount }) }}
+      span.mx-1 ·
+      a.group-cards__unread-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
+        :href="threadsRoute + '?unread=1'"
+        @click.prevent.stop="go(threadsRoute + '?unread=1')"
+      ) {{ t('dashboard_cards.unread_count', { count: unreadThreadsCount }) }}
 
-    v-tooltip(location="bottom" :text="t('group_page.polls')" :disabled="!isCollapsed('polls')")
-      template(#activator="{ props }")
-        v-card.group-cards__card.group-cards__polls.group-page-polls-tab(
-          v-bind="props"
-          variant="tonal"
-          :color="activeSection === 'polls' ? 'primary' : undefined"
-          :class="{ 'group-cards__card--active': activeSection === 'polls' }"
-          :active="false"
-          :to="pollsRoute"
-          :aria-label="t('group_page.polls')"
-        )
-          .group-cards__inner
-            v-badge.group-cards__badge(
-              :model-value="votesNeededCount > 0"
-              :content="votesNeededCount"
-            )
-              common-icon(name="mdi-poll")
-            .group-cards__label
-              .text-title-small.text-truncate {{ t('group_page.polls') }}
-              .text-body-small.text-medium-emphasis.text-truncate
-                a.group-cards__need-vote-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
-                  :href="pollsRoute + '?status=vote'"
-                  @click.prevent.stop="go(pollsRoute + '?status=vote')"
-                ) {{ t('group_cards.need_vote_count', { count: votesNeededCount }, votesNeededCount) }}
-                span.mx-1 ·
-                a.group-cards__open-polls-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
-                  :href="pollsRoute + '?status=active'"
-                  @click.prevent.stop="go(pollsRoute + '?status=active')"
-                ) {{ t('group_cards.open_count', { count: openPollsCount }) }}
+  section-card.group-cards__card.group-cards__polls.group-page-polls-tab(
+    :class="{ 'group-cards__card--active': activeSection === 'polls' }"
+    :title="t('group_page.polls')"
+    icon="mdi-poll"
+    :to="pollsRoute"
+    :active="activeSection === 'polls'"
+    :badge="votesNeededCount"
+    collapse="sm"
+  )
+    template(#subtitle)
+      a.group-cards__need-vote-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
+        :href="pollsRoute + '?status=vote'"
+        @click.prevent.stop="go(pollsRoute + '?status=vote')"
+      ) {{ t('group_cards.need_vote_count', { count: votesNeededCount }, votesNeededCount) }}
+      span.mx-1 ·
+      a.group-cards__open-polls-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
+        :href="pollsRoute + '?status=active'"
+        @click.prevent.stop="go(pollsRoute + '?status=active')"
+      ) {{ t('group_cards.open_count', { count: openPollsCount }) }}
 
-    v-tooltip(location="bottom" :text="t('group_page.members')" :disabled="!isCollapsed('members')")
-      template(#activator="{ props }")
-        v-card.group-cards__card.group-cards__members.group-page-members-tab(
-          v-bind="props"
-          variant="tonal"
-          :color="activeSection === 'members' ? 'primary' : undefined"
-          :class="{ 'group-cards__card--active': activeSection === 'members' }"
-          :active="false"
-          :to="membersRoute"
-          :aria-label="t('group_page.members')"
-        )
-          .group-cards__inner
-            common-icon(name="mdi-account-group")
-            .group-cards__label
-              .text-title-small.text-truncate {{ t('group_page.members') }}
-              .text-body-small.text-medium-emphasis.text-truncate
-                span(v-if="membersSubtitle") {{ membersSubtitle }}
-                template(v-if="canAddMembers")
-                  span.mx-1(v-if="membersSubtitle") ·
-                  a.group-cards__invite.text-decoration-none.underline-on-hover(
-                    href="#"
-                    :class="highlightInvite ? 'text-primary font-weight-medium' : 'text-medium-emphasis'"
-                    @click.prevent.stop="invite"
-                  ) {{ t('common.action.invite') }}
+  section-card.group-cards__card.group-cards__members.group-page-members-tab(
+    :class="{ 'group-cards__card--active': activeSection === 'members' }"
+    :title="t('group_page.members')"
+    icon="mdi-account-group"
+    :to="membersRoute"
+    :active="activeSection === 'members'"
+    collapse="md"
+  )
+    template(#subtitle)
+      span(v-if="membersSubtitle") {{ membersSubtitle }}
+      template(v-if="canAddMembers")
+        span.mx-1(v-if="membersSubtitle") ·
+        a.group-cards__invite.text-decoration-none.underline-on-hover(
+          href="#"
+          :class="highlightInvite ? 'text-primary font-weight-medium' : 'text-medium-emphasis'"
+          @click.prevent.stop="invite"
+        ) {{ t('common.action.invite') }}
 
-    v-tooltip(v-if="isMember && group.calendarEnabled" location="bottom" :text="t('calendar.calendar')" :disabled="!isCollapsed('calendar')")
-      template(#activator="{ props }")
-        v-card.group-cards__card.group-cards__calendar.group-page-calendar-tab(
-          v-bind="props"
-          variant="tonal"
-          :color="activeSection === 'calendar' ? 'primary' : undefined"
-          :class="{ 'group-cards__card--active': activeSection === 'calendar' }"
-          :active="false"
-          :to="calendarRoute"
-          :aria-label="t('calendar.calendar')"
-        )
-          .group-cards__inner
-            v-badge.group-cards__badge(
-              :model-value="Boolean(upcomingEventsCount && upcomingEventsCount > 0)"
-              :content="upcomingEventsCount"
-            )
-              common-icon(name="mdi-calendar")
-            .group-cards__label
-              .text-title-small.text-truncate {{ t('calendar.calendar') }}
-              .text-body-small.text-medium-emphasis.text-truncate(v-if="upcomingEventsCount !== null") {{ t('calendar.upcoming_events_count', { count: upcomingEventsCount }, upcomingEventsCount) }}
-              .text-body-small.text-medium-emphasis.text-truncate(v-else) {{ t('calendar.events_and_deadlines') }}
+  section-card.group-cards__card.group-cards__calendar.group-page-calendar-tab(
+    v-if="isMember && group.calendarEnabled"
+    :class="{ 'group-cards__card--active': activeSection === 'calendar' }"
+    :title="t('calendar.calendar')"
+    icon="mdi-calendar"
+    :to="calendarRoute"
+    :active="activeSection === 'calendar'"
+    :badge="upcomingEventsCount || 0"
+    collapse="lg"
+  )
+    template(#subtitle)
+      template(v-if="upcomingEventsCount !== null") {{ t('calendar.upcoming_events_count', { count: upcomingEventsCount }, upcomingEventsCount) }}
+      template(v-else) {{ t('calendar.events_and_deadlines') }}
 
-    v-tooltip(location="bottom" :text="t('group_page.files')" :disabled="!isCollapsed('files')")
-      template(#activator="{ props }")
-        v-card.group-cards__card.group-cards__files.group-cards__tile-default.group-page-files-tab(
-          v-bind="props"
-          variant="tonal"
-          :color="activeSection === 'files' ? 'primary' : undefined"
-          :class="{ 'group-cards__card--active': activeSection === 'files' }"
-          :active="false"
-          :to="filesRoute"
-          :aria-label="t('group_page.files')"
-        )
-          .group-cards__inner
-            common-icon(name="mdi-file")
-            .group-cards__label
-              .text-title-small.text-truncate {{ t('group_page.files') }}
-              .text-body-small.text-medium-emphasis.text-truncate(v-if="filesCount !== null") {{ t('group_cards.files_count', { count: filesCount }, filesCount) }}
+  section-card.group-cards__card.group-cards__files.group-page-files-tab(
+    :class="{ 'group-cards__card--active': activeSection === 'files' }"
+    :title="t('group_page.files')"
+    icon="mdi-file"
+    :to="filesRoute"
+    :active="activeSection === 'files'"
+    collapse="always"
+  )
+    template(#subtitle v-if="filesCount !== null") {{ t('group_cards.files_count', { count: filesCount }, filesCount) }}
 
-    v-tooltip(v-if="isSignedIn && group.tasksEnabled !== false" location="bottom" :text="t('tasks.tasks')" :disabled="!isCollapsed('tasks')")
-      template(#activator="{ props }")
-        v-card.group-cards__card.group-cards__tasks.group-cards__tile-default(
-          v-bind="props"
-          variant="tonal"
-          :color="activeSection === 'tasks' ? 'primary' : undefined"
-          :class="{ 'group-cards__card--active': activeSection === 'tasks' }"
-          :active="false"
-          :to="tasksRoute"
-          :aria-label="t('tasks.tasks')"
-        )
-          .group-cards__inner
-            v-badge.group-cards__badge(
-              :model-value="incompleteTasksCount > 0"
-              :content="incompleteTasksCount"
-            )
-              common-icon(name="mdi-checkbox-marked-outline")
-            .group-cards__label
-              .text-title-small.text-truncate {{ t('tasks.tasks') }}
-              .text-body-small.text-medium-emphasis.text-truncate
-                a.group-cards__todo-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
-                  :href="tasksRoute + '?status=todo'"
-                  @click.prevent.stop="go(tasksRoute + '?status=todo')"
-                ) {{ t('dashboard_cards.tasks_todo_count', { count: incompleteTasksCount }, incompleteTasksCount) }}
+  section-card.group-cards__card.group-cards__tasks(
+    v-if="isSignedIn && group.tasksEnabled !== false"
+    :class="{ 'group-cards__card--active': activeSection === 'tasks' }"
+    :title="t('tasks.tasks')"
+    icon="mdi-checkbox-marked-outline"
+    :to="tasksRoute"
+    :active="activeSection === 'tasks'"
+    :badge="incompleteTasksCount"
+    collapse="always"
+  )
+    template(#subtitle)
+      a.group-cards__todo-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
+        :href="tasksRoute + '?status=todo'"
+        @click.prevent.stop="go(tasksRoute + '?status=todo')"
+      ) {{ t('dashboard_cards.tasks_todo_count', { count: incompleteTasksCount }, incompleteTasksCount) }}
 
-    v-tooltip(v-if="isMember" location="bottom" :text="t('bookmarks.bookmarks')" :disabled="!isCollapsed('bookmarks')")
-      template(#activator="{ props }")
-        v-card.group-cards__card.group-cards__bookmarks.group-cards__tile-default(
-          v-bind="props"
-          variant="tonal"
-          :color="activeSection === 'bookmarks' ? 'primary' : undefined"
-          :class="{ 'group-cards__card--active': activeSection === 'bookmarks' }"
-          :active="false"
-          :to="bookmarksRoute"
-          :aria-label="t('bookmarks.bookmarks')"
-        )
-          .group-cards__inner
-            v-badge.group-cards__badge(
-              :model-value="bookmarksCount > 0"
-              :content="bookmarksCount"
-            )
-              common-icon(name="mdi-bookmark-outline")
-            .group-cards__label
-              .text-title-small.text-truncate {{ t('bookmarks.bookmarks') }}
-              .text-body-small.text-medium-emphasis.text-truncate {{ t('dashboard_cards.bookmarks_saved_count', { count: bookmarksCount }, bookmarksCount) }}
+  section-card.group-cards__card.group-cards__bookmarks(
+    v-if="isMember"
+    :class="{ 'group-cards__card--active': activeSection === 'bookmarks' }"
+    :title="t('bookmarks.bookmarks')"
+    icon="mdi-bookmark-outline"
+    :to="bookmarksRoute"
+    :active="activeSection === 'bookmarks'"
+    :badge="bookmarksCount"
+    collapse="always"
+  )
+    template(#subtitle) {{ t('dashboard_cards.bookmarks_saved_count', { count: bookmarksCount }, bookmarksCount) }}
 
-    v-tooltip(v-if="hasSettingsActions" location="bottom" :text="t('common.settings')" :disabled="!isCollapsed('settings')")
-      template(#activator="{ props }")
-        v-card.group-cards__card.group-cards__settings.group-cards__tile-default(
-          v-bind="props"
-          variant="tonal"
-          :color="activeSection === 'settings' ? 'primary' : undefined"
-          :class="{ 'group-cards__card--active': activeSection === 'settings' }"
-          :active="false"
-          :to="settingsRoute"
-          :aria-label="t('common.settings')"
-        )
-          .group-cards__inner
-            common-icon(name="mdi-cog")
-            .group-cards__label
-              .text-title-small.text-truncate {{ t('common.settings') }}
-              .text-body-small.text-medium-emphasis.text-truncate {{ t('group_settings_panel.subtitle') }}
+  section-card.group-cards__card.group-cards__settings(
+    v-if="hasSettingsActions"
+    :class="{ 'group-cards__card--active': activeSection === 'settings' }"
+    :title="t('common.settings')"
+    icon="mdi-cog"
+    :to="settingsRoute"
+    :active="activeSection === 'settings'"
+    collapse="always"
+  )
+    template(#subtitle) {{ t('group_settings_panel.subtitle') }}
 </template>
-
-<style scoped>
-.group-cards-wrap {
-  container-type: inline-size;
-}
-
-.group-cards__card {
-  flex: 1 1 0;
-  min-width: 0;
-  min-height: 58px;
-  display: flex;
-  align-items: center;
-}
-
-.group-cards__inner {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 12px;
-  width: 100%;
-  min-width: 0;
-}
-
-.group-cards__label {
-  min-width: 0;
-  flex: 1 1 auto;
-}
-
-.min-width-0 {
-  min-width: 0;
-}
-
-/* Badges only show when a card is collapsed to a tile */
-.group-cards__badge :deep(.v-badge__badge) {
-  display: none;
-  background-color: rgb(var(--v-theme-surface));
-  color: rgba(var(--v-theme-on-surface), 0.72);
-  border: 1px solid rgba(var(--v-theme-on-surface), 0.22);
-}
-
-/* Files & Bookmarks start as compact icon+badge tiles */
-.group-cards__tile-default {
-  flex: 0 0 58px;
-}
-.group-cards__tile-default .group-cards__inner {
-  justify-content: center;
-  padding: 0;
-}
-.group-cards__tile-default .group-cards__label {
-  display: none;
-}
-.group-cards__tile-default .group-cards__badge :deep(.v-badge__badge) {
-  display: inline-flex;
-}
-
-/* Collapse Calendar to tile below 900px */
-@container (max-width: 899px) {
-  .group-cards__calendar {
-    flex: 0 0 58px;
-  }
-  .group-cards__calendar .group-cards__inner {
-    justify-content: center;
-    padding: 0;
-  }
-  .group-cards__calendar .group-cards__label {
-    display: none;
-  }
-}
-
-/* Collapse Members to tile below 680px */
-@container (max-width: 680px) {
-  .group-cards__members {
-    flex: 0 0 58px;
-  }
-  .group-cards__members .group-cards__inner {
-    justify-content: center;
-    padding: 0;
-  }
-  .group-cards__members .group-cards__label {
-    display: none;
-  }
-}
-
-/* Collapse Polls to tile below 500px */
-@container (max-width: 500px) {
-  .group-cards__polls,
-  .group-cards__members,
-  .group-cards__calendar,
-  .group-cards__tasks,
-  .group-cards__files,
-  .group-cards__bookmarks,
-  .group-cards__settings {
-    flex: 0 0 48px;
-  }
-  .group-cards__polls .group-cards__inner {
-    justify-content: center;
-    padding: 0;
-  }
-  .group-cards__polls .group-cards__label {
-    display: none;
-  }
-  .group-cards__polls .group-cards__badge :deep(.v-badge__badge) {
-    display: inline-flex;
-  }
-}
-
-/* Active tab always expands to full card view */
-@container (min-width: 381px) {
-  .group-cards__card.group-cards__card--active {
-    flex: 1 1 0;
-  }
-  .group-cards__card.group-cards__card--active .group-cards__inner {
-    justify-content: flex-start;
-    padding: 10px 12px;
-  }
-  .group-cards__card.group-cards__card--active .group-cards__label {
-    display: block;
-  }
-  .group-cards__card.group-cards__card--active .group-cards__badge :deep(.v-badge__badge) {
-    display: none;
-  }
-}
-
-/* Below 380px: all equal icon+badge tiles in one row */
-@container (max-width: 380px) {
-  .group-cards__card {
-    flex: 1 1 0;
-  }
-  .group-cards__threads .group-cards__inner {
-    justify-content: center;
-    padding: 0;
-  }
-  .group-cards__threads .group-cards__label {
-    display: none;
-  }
-  .group-cards__badge :deep(.v-badge__badge) {
-    display: inline-flex;
-  }
-}
-</style>

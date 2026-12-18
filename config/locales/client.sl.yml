@@ -1007,6 +1007,10 @@ sl:
     recommended_poll_templates: Priporočene predloge anket
     edit_discussion_context: Uredi kontekst razprave
     tags_field_moved: Oznake so bile premaknjene. Kliknite ikono oznake v zgornjem desnem kotu strani niti, desno od naslova razprave.
+    direct_thread_hint: Vidno samo vam in ljudem, ki jih povabite. Ne bo prikazano v nobeni skupini.
+    start_direct_thread: Začnite neposredno nit
+    new_direct_thread_title: Začnite neposredno nit
+    edit_direct_thread: Uredite neposredno nit
   announcement:
     send_discussion: Pošlji nit
     send_group: Povabi ljudi v %{name}
@@ -2277,6 +2281,7 @@ sl:
     no_threads_found_that_match_your_query_or_filters: Ni najdenih niti, ki bi ustrezale vaši poizvedbi ali filtrom
     no_threads_found_that_match_your_filters: Ni najdenih niti, ki bi ustrezale vašim filtrom
     new_thread: Nova nit
+    new_direct_thread: Nova neposredna nit
   members_panel:
     bot: Bot
     no_results: Ni članov
@@ -2325,6 +2330,7 @@ sl:
     closed: Zaprto
     need_vote: Potrebujem glasovanje
     no_polls: Ankete niso bile najdene
+    new_direct_poll: Nova neposredna anketa
   group_files_panel:
     no_files: Ni datotek
     filename: Ime datoteke
@@ -3179,6 +3185,7 @@ sl:
     these_are_templates: To so predloge za razpravo v vaši skupini.
     start_a_new_discussion: Začni novo razpravo
     browse_example_make_a_copy_hint: "<b>Kliknite ikono za kopiranje</b> , da ustvarite novo predlogo za razpravo, pri čemer uporabite primer kot izhodišče."
+    start_a_direct_thread: Začnite neposredno nit
   context_panel:
     thread_status:
       pinned: Ta razprava je bila pripeta. Za vse uporabnike bo ostala na vrhu seznama razprav skupine.

@@ -2,7 +2,7 @@
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -10,7 +10,7 @@ sections:
 generated:
   introduction: d07481c1c6233911
   new-discussion: 6e2002c9d62624e5
-  group: 893cb3cd24cf0a8b
+  group: 7a3c95df3c3f9aa6
   invite-and-notify: 509266d46f3cef6d
   tags: 98cc891e894bf2ab
   title: a67ca633f6beab52
@@ -18,7 +18,7 @@ generated:
 title: Inicia una discussió
 title_source: 7373febfac25054c
 title_generated: b2763a63af11a336
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -51,10 +51,10 @@ Loomio mostra les [plantilles de discussió](/en/user_manual/discussions/templat
 
 ### Grup
 
-Comprova que el grup o subgrup seleccionat sigui el correcte. Qualsevol persona d'aquest grup pot veure la discussió. També pots iniciar la discussió en un altre grup o com a [discussió directa](/en/user_manual/discussions/direct_discussions/) sense cap grup.
+Comprova que el grup o subgrup seleccionat sigui el correcte. Qualsevol persona d'aquest grup pot veure la discussió. També pots canviar a un altre grup del qual formis part.
 
 >[!Tip]
->Si encara no vols compartir una discussió amb el teu grup, inicia-la com a discussió directa. Més endavant la pots moure al teu grup.
+>Si encara no vols compartir una discussió amb el teu grup, inicia una [discussió directa](/en/user_manual/discussions/direct_discussions/) privada des de **Directes** a la barra lateral. Més endavant la pots moure al teu grup.
 
 <!-- translation-section: invite-and-notify -->
 

@@ -81,6 +81,18 @@ class PollQueryTest < ActiveSupport::TestCase
     refute_includes results, @rando
   end
 
+  test "filter separates direct polls from group polls" do
+    chain = PollQuery.relevant_to(user: @user)
+
+    direct_only = PollQuery.filter(chain: chain, params: { direct: 1 }, user: @user)
+    assert_includes direct_only, @authored
+    refute_includes direct_only, @in_a_group
+
+    group_only = PollQuery.filter(chain: chain, params: { exclude_direct: 1 }, user: @user)
+    assert_includes group_only, @in_a_group
+    refute_includes group_only, @authored
+  end
+
   test "deactivated users cannot see polls" do
     @user.update!(deactivated_at: Time.current)
 

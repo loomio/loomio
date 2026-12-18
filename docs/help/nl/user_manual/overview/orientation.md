@@ -1,6 +1,6 @@
 ---
 title: Snel overzicht
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,22 +9,22 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  sidebar: 97c851c192c54755
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: 580fda3e4cc7311d
+  all-groups: 1008ac0506fcdd1d
 generated:
   introduction: 2bb02e1206d5ce89
   group-page: 8ff6ff6ef4de108b
   tabs: cf03135b139daf9a
-  sidebar: eed45d7dd6ca864b
+  sidebar: 21ad4d51f13e1338
   user-settings: 885459716b996070
   notifications: 5701ebde679f769a
   what-to-do-next: 9ad93f652345617a
   mobile-navigation: 273ebdde5ee76ed6
-  all-groups: ee8232f18388db3f
+  all-groups: 4b28756edb262a36
 title_source: c41a33370cd580dd
 title_generated: '057569e85df4c620'
 ---
@@ -63,7 +63,7 @@ Zie [Inhoud vinden](/en/user_manual/overview/finding-content) voor hulp bij zoek
 
 ## Alle groepen
 
-Selecteer **Alle groepen** in de zijbalk om je werk te zien in alle groepen waartoe je behoort. Deze pagina gebruikt dezelfde navigatiekaarten als een groepspagina, met **Threads** (waaronder ongelezen en directe threads), **Peilingen**, **Mensen** (een doorzoekbaar overzicht van mensen met wie je groepen deelt, waarin je ziet wie onlangs online was), **Bestanden**, **Taken** en **Bladwijzers**.
+Selecteer **Alle groepen** in de zijbalk om je werk te zien in alle groepen waartoe je behoort. Deze pagina gebruikt dezelfde navigatiekaarten als een groepspagina, met **Threads**, **Peilingen**, **Mensen** (een doorzoekbaar overzicht van mensen met wie je groepen deelt, waarin je ziet wie onlangs online was), **Bestanden**, **Taken** en **Bladwijzers**. Besloten [directe threads](/en/user_manual/discussions/direct_discussions) en directe peilingen staan apart onder **Direct** in de zijbalk.
 
 ![Dashboard Alle groepen met threads uit All Hands Sailing Club en de subgroepen](all_groups.png)
 
@@ -75,7 +75,7 @@ Open de zijbalk met de menuknop (**☰**) linksboven op een computer, of in de o
 
 ![Linkerzijbalk met Alle groepen, All Hands Sailing Club en de subgroepen](sidebar.png)
 
-Gebruik de zijbalk om te wisselen tussen **Alle groepen**, je groepen en subgroepen, en om een nieuwe groep of subgroep te starten. Als de zijbalk gesloten is, selecteer je de groepsnaam (of **Alle groepen**) bovenaan de pagina om van groep te wisselen of een nieuwe groep te starten. De zijbalk bevat ook links naar de gebruikershandleiding en ondersteuning.
+Gebruik de zijbalk om te wisselen tussen **Alle groepen**, **Direct** en je groepen en subgroepen, of om een nieuwe groep of subgroep te starten. Als de zijbalk gesloten is, selecteer je de groepsnaam (of **Alle groepen** / **Direct**) bovenaan de pagina om van ruimte te wisselen of een nieuwe groep te starten. De zijbalk bevat ook links naar de gebruikershandleiding en ondersteuning.
 
 <!-- translation-section: user-settings -->
 

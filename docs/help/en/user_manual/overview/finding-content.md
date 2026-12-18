@@ -8,13 +8,14 @@ Loomio provides several ways to find discussions and decisions across your group
 
 ## Search
 
-Select the **Search** icon in the filter bar on **All groups**, any group page, or a person's profile page to search inline without leaving the page. Type a word or phrase — such as **regatta** — to see highlighted results right in the list, and select **×** (or press Escape) to close search and return to the full list.
+Select the **Search** icon in the filter bar on **All groups**, **Direct**, any group page, or a person's profile page to search inline without leaving the page. Type a word or phrase — such as **regatta** — to see highlighted results right in the list, and select **×** (or press Escape) to close search and return to the full list.
 
 ![Inline search results highlighting matches for regatta across group threads](search_strategy.png)
 
 Search follows the page and filters you already have open:
 
-- On **All groups**, search covers all groups and direct discussions you can access (or only **Direct** threads when that filter is active).
+- On **All groups**, search covers all groups you can access.
+- On **Direct**, search covers your direct threads and direct polls.
 - On a group page, search covers that group and respects your **Subgroups** selection.
 - On a person's profile page, search covers that person's visible activity, threads, or polls and respects the selected group.
 
@@ -27,14 +28,14 @@ Searching from **Threads** or **Activity** finds discussion titles, context, com
 - Start with one or two specific words from the title or content.
 - Search matches the beginning of a word, so a partial word such as **regat** can match **regatta**.
 - Search handles minor misspellings when a query returns few results.
-- Combine search with the **Subgroups**, **Direct**, or **Tags** filters already in the filter bar, or use the content-type menu (**All content**, **Threads**, **Comments**, **Polls**, **Votes**, **Outcomes**) that appears while searching.
+- Combine search with the **Subgroups** or **Tags** filters already in the filter bar, or use the content-type menu (**All content**, **Threads**, **Comments**, **Polls**, **Votes**, **Outcomes**) that appears while searching.
 - Results are sorted **Newest** first by default. Use the sort menu at the bottom of the results to switch to **Best match** or **Oldest**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Filter discussions
 
-On a group's **Threads** page, you can filter threads by lock status, unread activity, category tag, or subgroup (choosing **This group only**, **My subgroups**, or **All subgroups**). On **All groups**, you can also filter by **Unread**, **Direct**, and category tag, or use **Search** to narrow the list.
+On a group's **Threads** page, you can filter threads by lock status, unread activity, category tag, or subgroup (choosing **This group only**, **My subgroups**, or **All subgroups**). On **All groups** and **Direct**, you can filter by lock status, **Unread**, and category tag, or use **Search** to narrow the list.
 
 <!-- translation-section: category-tags -->
 

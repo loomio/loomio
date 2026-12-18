@@ -1,7 +1,7 @@
 class RobotsController < ActionController::Base
   # Signed-in areas and the API have nothing for crawlers. Exports stay crawlable
   # so crawlers can read their noindex directive.
-  PRIVATE_PATHS = %w[/api/ /dashboard /inbox /notifications /profile /tasks /email_preferences].freeze
+  PRIVATE_PATHS = %w[/api/ /dashboard /direct /groups /home /inbox /notifications /profile /tasks /email_preferences].freeze
 
   def show
     lines = ["User-agent: *"]

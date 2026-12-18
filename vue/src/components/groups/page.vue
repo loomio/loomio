@@ -1,23 +1,37 @@
 <script setup>
 import { computed, onMounted, ref, watch } from 'vue';
-import { useRoute } from 'vue-router';
+import { useRoute, useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import EventBus from '@/shared/services/event_bus';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
-import GroupsFilterMenu from '@/components/dashboard/groups_filter_menu.vue';
-import DashboardWelcome from '@/components/dashboard/welcome.vue';
+import GroupsFilterMenu from '@/components/common/groups_filter_menu.vue';
+import GroupsCards from '@/components/groups/cards.vue';
 
 const route = useRoute();
+const router = useRouter();
 const { t } = useI18n();
+
+watch(
+  () => [route.path, route.query.direct, route.query.t],
+  ([path, direct, tParam]) => {
+    if ((path === '/groups' || path === '/groups/') && (direct || tParam === 'direct')) {
+      const nextQuery = { ...route.query };
+      delete nextQuery.direct;
+      if (nextQuery.t === 'direct') { delete nextQuery.t; }
+      router.replace({ path: '/direct', query: nextQuery });
+    }
+  },
+  { immediate: true }
+);
 
 const hasNoGroups = computed(() => Session.isSignedIn() && Session.user().groups().length === 0);
 const isDefaultThreadsRoute = computed(() => (
-  (route.path === '/dashboard' || route.path === '/dashboard/') &&
+  (route.path === '/groups' || route.path === '/groups/') &&
   !route.query.t && !route.query.direct && !route.query.unread && !route.query.q && !route.query.tag
 ));
 const hasCachedGuestTopics = computed(() => (
-  Records.topics.collection.find({ discardedAt: null, readerGuest: true }).length > 0
+  Records.topics.collection.find({ groupId: { $ne: null }, discardedAt: null, readerGuest: true }).length > 0
 ));
 
 const checkedServerTopics = ref(false);
@@ -43,7 +57,7 @@ watch(
       return;
     }
     checkedServerTopics.value = false;
-    Records.remote.get('topics', { offset: 0, limit: 25, filter: 'unlocked' })
+    Records.remote.get('topics', { offset: 0, limit: 25, filter: 'unlocked', exclude_direct: 1 })
       .then(data => {
         if (reqId !== topicCheckId) { return; }
         const total = data?.meta?.total ?? (data?.topics?.length || 0);
@@ -67,6 +81,10 @@ const showWelcome = computed(() => (
   hasNoGroups.value && isDefaultThreadsRoute.value && !hasCachedGuestTopics.value && checkedServerTopics.value && !hasServerTopics.value
 ));
 
+watch(showWelcome, shouldRedirect => {
+  if (shouldRedirect) { router.replace('/home'); }
+}, { immediate: true });
+
 function titleVisible(visible) {
   EventBus.$emit('content-title-visible', visible);
 }
@@ -84,13 +102,12 @@ onMounted(() => {
 <template lang="pug">
 v-main
   v-container.dashboard-page.max-width-1024.px-2.px-sm-4
-    loading(v-if="checkingWelcome")
-    dashboard-welcome(v-else-if="showWelcome")
+    loading(v-if="checkingWelcome || showWelcome")
     template(v-else)
       .my-4
         groups-filter-menu
           h1.text-headline-large(tabindex="-1" v-intersect="{handler: titleVisible}") {{ t('dashboard_cards.all_groups') }}
-      dashboard-cards
+      groups-cards
 
       .dashboard-page__panel
         router-view

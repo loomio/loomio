@@ -1007,6 +1007,10 @@ hr:
     recommended_poll_templates: Preporučeni predlošci anketa
     edit_discussion_context: Uredi kontekst rasprave
     tags_field_moved: Oznake su premještene. Kliknite ikonu oznake u gornjem desnom kutu stranice teme, desno od naslova rasprave.
+    direct_thread_hint: Vidljivo samo vama i osobama koje pozovete. Neće se pojaviti ni u jednoj grupi.
+    start_direct_thread: Započnite izravnu nit
+    new_direct_thread_title: Započnite izravnu nit
+    edit_direct_thread: Uredite izravnu nit
   announcement:
     send_discussion: Pošalji nit
     send_group: Pozovi ljude u %{name}
@@ -2281,6 +2285,7 @@ hr:
     no_threads_found_that_match_your_query_or_filters: Nisu pronađene teme koje odgovaraju vašem upitu ili filterima
     no_threads_found_that_match_your_filters: Nisu pronađene teme koje odgovaraju vašim filterima
     new_thread: Nova nit
+    new_direct_thread: Nova izravna nit
   members_panel:
     bot: Bot
     no_results: Nema pronađenih članova
@@ -2329,6 +2334,7 @@ hr:
     closed: Zatvoreno
     need_vote: Treba glasati
     no_polls: Nisu pronađene ankete
+    new_direct_poll: Nova izravna anketa
   group_files_panel:
     no_files: Nije pronađena nijedna datoteka
     filename: Naziv datoteke
@@ -3180,6 +3186,7 @@ hr:
     these_are_templates: Ovo su predlošci za raspravu u vašoj grupi.
     start_a_new_discussion: Započni novu raspravu
     browse_example_make_a_copy_hint: "<b>Kliknite ikonu za kopiranje</b> da biste stvorili novi predložak rasprave, koristeći primjer kao početnu točku."
+    start_a_direct_thread: Započnite izravnu nit
   context_panel:
     thread_status:
       pinned: Ova je rasprava prikvačena. Ostat će na vrhu popisa rasprava grupe za sve korisnike.

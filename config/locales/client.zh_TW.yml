@@ -1010,6 +1010,10 @@ zh_TW:
     recommended_poll_templates: 推薦的投票模板
     edit_discussion_context: 編輯討論背景
     tags_field_moved: 標籤位置已變更。請點選貼文頁面右上角、討論標題右側的標籤圖示。
+    direct_thread_hint: 只有您和您邀請的人可以檢視。不會出現在任何群組中。
+    start_direct_thread: 開始私人對話串
+    new_direct_thread_title: 開始私人對話串
+    edit_direct_thread: 編輯私人對話串
   announcement:
     send_discussion: 傳送討論串
     send_group: 邀請夥伴到 %{name}
@@ -2303,6 +2307,7 @@ zh_TW:
     no_threads_found_that_match_your_query_or_filters: 未找到符合您的查詢或篩選條件的對話串
     no_threads_found_that_match_your_filters: 未找到符合您篩選條件的對話串
     new_thread: 新增對話串
+    new_direct_thread: 新增私人對話串
   members_panel:
     bot: 機器人
     no_results: 找不到成員
@@ -2351,6 +2356,7 @@ zh_TW:
     closed: 封閉
     need_vote: 需要投票
     no_polls: 找不到投票
+    new_direct_poll: 新增私人投票
   group_files_panel:
     no_files: 找不到檔案
     filename: 檔案名稱
@@ -3207,6 +3213,7 @@ zh_TW:
     these_are_templates: 這些是你們小組的討論範本。
     start_a_new_discussion: 發起新的討論
     browse_example_make_a_copy_hint: "<b>點擊複製圖標</b>，以範例為起點，建立新的討論範本。"
+    start_a_direct_thread: 開始私人對話串
   context_panel:
     thread_status:
       pinned: 此討論貼文已置頂，將始終顯示在群組討論貼文清單的頂部，供所有使用者檢視。

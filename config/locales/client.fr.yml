@@ -1017,6 +1017,10 @@ fr:
     recommended_poll_templates: Modèles de sondages recommandés
     edit_discussion_context: Modifier le contexte de la discussion
     tags_field_moved: Les étiquettes ont été déplacées. Cliquez sur l'icône d'étiquette en haut à droite de la page de la discussion, à droite du titre.
+    direct_thread_hint: Visible uniquement par vous et les personnes que vous invitez. Il n’apparaîtra dans aucun groupe.
+    start_direct_thread: Démarrer un fil direct
+    new_direct_thread_title: Démarrer un fil direct
+    edit_direct_thread: Modifier le fil direct
   announcement:
     send_discussion: Envoyer la discussion
     send_group: Inviter des personnes à %{name}
@@ -2319,6 +2323,7 @@ fr:
     no_threads_found_that_match_your_query_or_filters: Aucun sujet ne correspond à votre requête ou à vos filtres.
     no_threads_found_that_match_your_filters: Aucun sujet correspondant à vos filtres n'a été trouvé.
     new_thread: Nouveau fil
+    new_direct_thread: Nouveau fil direct
   members_panel:
     bot: Bot
     no_results: 'Aucun membres trouvés '
@@ -2367,6 +2372,7 @@ fr:
     closed: Clôturée
     need_vote: Besoin d’un vote
     no_polls: Pas de sondage trouvé
+    new_direct_poll: Nouveau sondage direct
   group_files_panel:
     no_files: Pas de fichiers trouvés
     filename: Nom de fichier
@@ -3224,6 +3230,7 @@ fr:
     these_are_templates: Voici les modèles de discussion de votre groupe.
     start_a_new_discussion: Lancer une nouvelle discussion
     browse_example_make_a_copy_hint: "<b>Cliquez sur l'icône de copie</b> pour créer un nouveau modèle de discussion en utilisant l'exemple comme point de départ"
+    start_a_direct_thread: Démarrer un fil direct
   context_panel:
     thread_status:
       pinned: Cette discussion a été épinglée. Elle restera en haut de la liste des discussions du groupe pour tous les utilisateurs.

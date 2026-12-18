@@ -57,9 +57,9 @@ test.describe('notifying people about a new thread', () => {
 
   test('a direct thread suggests email addresses without a group', async ({ page }) => {
     await page.goto('/dev/setup_discussion');
-    await page.goto('/dashboard?direct=1');
+    await page.goto('/direct');
     await page.locator('.discussions-panel__new-topic-button').click();
-    await page.locator('.discussion-templates--direct-discussion').click();
+    await expect(page.locator('.discussion-form__group-select')).toHaveCount(0);
     await recipientsInput(page).fill('test@example.com');
     await expect(suggestions(page)).toContainText(['test@example.com']);
   });

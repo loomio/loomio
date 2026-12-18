@@ -1,6 +1,6 @@
 ---
 title: Visita rápida
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,22 +9,22 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  sidebar: 97c851c192c54755
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: 580fda3e4cc7311d
+  all-groups: 1008ac0506fcdd1d
 generated:
   introduction: c0420cf8c0e603ff
   group-page: 56335fd982f26b5a
   tabs: 45ea74853a93bf5e
-  sidebar: b30c327ce99108fd
+  sidebar: 95fbf33078553327
   user-settings: daa09e8002d06453
   notifications: 5d5a78a419c467d0
   what-to-do-next: 3552ba2afa5b40d9
   mobile-navigation: 96dba644e3190206
-  all-groups: e7df8fac4765e68e
+  all-groups: dbb5f394295b325b
 title_source: c41a33370cd580dd
 title_generated: fee22aa81fb97856
 needs_review:
@@ -65,7 +65,7 @@ Consulta [Buscar contenido](/en/user_manual/overview/finding-content) para obten
 
 ## Todos los grupos
 
-Selecciona **Todos los grupos** en la barra lateral para ver tu trabajo en todos los grupos a los que perteneces. Esta página utiliza las mismas tarjetas de navegación que la página de un grupo, con **Hilos** (incluidos los hilos sin leer y los hilos directos), **Sondeos**, **Personas** (un directorio con buscador de las personas con las que compartes grupos, que muestra quién ha estado en línea recientemente), **Archivos**, **Tareas** y **Marcadores**.
+Selecciona **Todos los grupos** en la barra lateral para ver tu trabajo en todos los grupos a los que perteneces. Esta página utiliza las mismas tarjetas de navegación que la página de un grupo, con **Hilos**, **Sondeos**, **Personas** (un directorio con buscador de las personas con las que compartes grupos, que muestra quién ha estado en línea recientemente), **Archivos**, **Tareas** y **Marcadores**. Los [hilos directos](/en/user_manual/discussions/direct_discussions) privados y las encuestas directas aparecen por separado en **Directos** en la barra lateral.
 
 ![Panel de Todos los grupos que muestra los hilos de All Hands Sailing Club y sus subgrupos](all_groups.png)
 
@@ -77,7 +77,7 @@ Abre la barra lateral con el botón de menú (**☰**) de la esquina superior iz
 
 ![Barra lateral izquierda con Todos los grupos, All Hands Sailing Club y sus subgrupos](sidebar.png)
 
-Usa la barra lateral para cambiar entre **Todos los grupos**, tus grupos y subgrupos, y para crear un grupo o subgrupo. Cuando la barra lateral esté cerrada, selecciona el nombre del grupo (o **Todos los grupos**) en la parte superior de la página para cambiar de grupo o crear uno nuevo. La barra lateral también contiene enlaces al manual de usuario y al soporte.
+Usa la barra lateral para cambiar entre **Todos los grupos**, **Directos** y tus grupos y subgrupos, o para crear un grupo o subgrupo. Cuando la barra lateral esté cerrada, selecciona el nombre del grupo (o **Todos los grupos** / **Directos**) en la parte superior de la página para cambiar de espacio o crear un grupo nuevo. La barra lateral también contiene enlaces al manual de usuario y al soporte.
 
 <!-- translation-section: user-settings -->
 

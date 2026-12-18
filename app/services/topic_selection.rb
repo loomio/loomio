@@ -8,6 +8,7 @@ class TopicSelection
     filter
     unread
     direct
+    exclude_direct
     tags
     last_activity_gte
     participant_id
@@ -16,7 +17,7 @@ class TopicSelection
     sort
   ].freeze
 
-  BOOLEAN_FILTER_KEYS = %w[unread direct].freeze
+  BOOLEAN_FILTER_KEYS = %w[unread direct exclude_direct].freeze
 
   attr_reader :actor
 

@@ -1,24 +1,24 @@
 ---
 title: Encontrar contenido
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 91ceec48c5d29a37
-  search: d732652aa055d9a2
-  search-tips: 4ee584b355c69c25
-  filter-discussions: d68e5cb2864afa2c
+  search: c5f6bc08172cae59
+  search-tips: fd1452a31fa1b9e7
+  filter-discussions: 4c65bed5027fa32d
   category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: 84dd3270fff74602
-  search: 86d4041e4b1b2e08
-  search-tips: b40a50e45453fd96
-  filter-discussions: c049b63f2857db68
+  search: 3593476cc2851ca1
+  search-tips: 8a4d34ae152e25bd
+  filter-discussions: e387272214bad1e0
   category-tags: a67ec2c849649ef9
   unread-discussions: 4c2673ed8bb8eba2
   polls-awaiting-your-vote: 7b2d6b20a9be8388
@@ -37,13 +37,14 @@ Loomio ofrece varias formas de encontrar discusiones y decisiones en tus grupos.
 
 ## Buscar
 
-Selecciona el icono **Buscar** en la barra de filtros de **Todos los grupos**, de cualquier página de grupo o de la página de perfil de una persona para buscar sin salir de la página. Introduce una palabra o frase, como **regatta**, para ver los resultados resaltados en la lista y selecciona **×** (o pulsa Escape) para cerrar la búsqueda y volver a la lista completa.
+Selecciona el icono **Buscar** en la barra de filtros de **Todos los grupos**, **Directos**, cualquier página de grupo o la página de perfil de una persona para buscar sin salir de la página. Introduce una palabra o frase, como **regatta**, para ver los resultados resaltados en la lista y selecciona **×** (o pulsa Escape) para cerrar la búsqueda y volver a la lista completa.
 
 ![Resultados de búsqueda en línea que resaltan las coincidencias de regatta en los hilos del grupo](search_strategy.png)
 
 La búsqueda se adapta a la página y a los filtros que ya tienes abiertos:
 
-- En **Todos los grupos**, la búsqueda abarca todos los grupos y discusiones directas a los que tienes acceso (o solo los hilos **Directos** cuando ese filtro está activo).
+- En **Todos los grupos**, la búsqueda abarca todos los grupos a los que tienes acceso.
+- En **Directos**, la búsqueda abarca tus hilos directos y encuestas directas.
 - En la página de un grupo, la búsqueda abarca ese grupo y respeta tu selección de **Subgrupos**.
 - En la página de perfil de una persona, la búsqueda abarca la actividad, los hilos o las encuestas visibles de esa persona y respeta el grupo seleccionado.
 
@@ -56,14 +57,14 @@ La búsqueda desde **Hilos** o **Actividad** encuentra títulos de discusiones, 
 - Empieza con una o dos palabras específicas del título o del contenido.
 - La búsqueda encuentra coincidencias con el principio de una palabra, por lo que una palabra parcial como **regat** puede coincidir con **regatta**.
 - La búsqueda compensa los errores ortográficos leves cuando una consulta devuelve pocos resultados.
-- Combina la búsqueda con los filtros **Subgrupos**, **Directos** o **Etiquetas** que ya están en la barra de filtros, o usa el menú de tipos de contenido (**Todo el contenido**, **Hilos**, **Comentarios**, **Sondeos**, **Votos**, **Conclusiones**) que aparece durante la búsqueda.
+- Combina la búsqueda con los filtros **Subgrupos** o **Etiquetas** que ya están en la barra de filtros, o usa el menú de tipos de contenido (**Todo el contenido**, **Hilos**, **Comentarios**, **Sondeos**, **Votos**, **Conclusiones**) que aparece durante la búsqueda.
 - Los resultados se ordenan por **Más recientes** de forma predeterminada. Usa el menú de ordenación al final de los resultados para cambiar a **Mejor partido** o **Más antiguos**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Filtrar discusiones
 
-En la página **Hilos** de un grupo, puedes filtrar los hilos por estado de bloqueo, actividad no leída, etiqueta de categoría o subgrupo (eligiendo **Solo este grupo**, **Mis subgrupos** o **Todos los subgrupos**). En **Todos los grupos**, también puedes filtrar por **No leído**, **Directos** y etiqueta de categoría, o usar **Buscar** para reducir la lista.
+En la página **Hilos** de un grupo, puedes filtrar los hilos por estado de bloqueo, actividad no leída, etiqueta de categoría o subgrupo (eligiendo **Solo este grupo**, **Mis subgrupos** o **Todos los subgrupos**). En **Todos los grupos** y **Directos**, puedes filtrar por estado de bloqueo, **No leído** y etiqueta de categoría, o usar **Buscar** para reducir la lista.
 
 <!-- translation-section: category-tags -->
 

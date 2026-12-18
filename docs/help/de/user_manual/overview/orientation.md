@@ -1,6 +1,6 @@
 ---
 title: Kurzer Rundgang
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,22 +9,22 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  sidebar: 97c851c192c54755
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: 580fda3e4cc7311d
+  all-groups: 1008ac0506fcdd1d
 generated:
   introduction: b7289601c5ba4dc7
   group-page: 3dba7d7c7c322326
   tabs: 975c145a532f0e7b
-  sidebar: 8fb9b666e6ec3e0b
+  sidebar: b6016bc462c12fbe
   user-settings: e4db0621a5ffbecb
   notifications: a86971a2e16083f5
   what-to-do-next: 75df598e43c0f218
   mobile-navigation: a2c78f2a8e913e3e
-  all-groups: d022b7c8aa1ca369
+  all-groups: f6a74f34a41bedd0
 title_source: c41a33370cd580dd
 title_generated: 60a9792e09ce832a
 ---
@@ -63,7 +63,7 @@ Unter [Inhalte finden](/en/user_manual/overview/finding-content) findest du Hilf
 
 ## Alle Gruppen
 
-Wähle **Alle Gruppen** in der Seitenleiste, um deine Arbeit in allen Gruppen zu sehen, denen du angehörst. Dort findest du dieselben Navigationskarten wie auf einer Gruppenseite: **Threads** (einschließlich ungelesener und direkter Threads), **Abstimmungen**, **Personen** (ein durchsuchbares Verzeichnis der Personen, mit denen du Gruppen teilst und das zeigt, wer kürzlich online war), **Dokumente**, **Aufgaben** und **Lesezeichen**.
+Wähle **Alle Gruppen** in der Seitenleiste, um deine Arbeit in allen Gruppen zu sehen, denen du angehörst. Dort findest du dieselben Navigationskarten wie auf einer Gruppenseite: **Threads**, **Abstimmungen**, **Personen** (ein durchsuchbares Verzeichnis der Personen, mit denen du Gruppen teilst und das zeigt, wer kürzlich online war), **Dokumente**, **Aufgaben** und **Lesezeichen**. Private [direkte Threads](/en/user_manual/discussions/direct_discussions) und direkte Abstimmungen findest du separat unter **Direkt** in der Seitenleiste.
 
 ![Übersicht „Alle Gruppen“ mit Threads aus dem All Hands Sailing Club und seinen Untergruppen](all_groups.png)
 
@@ -75,7 +75,7 @@ Wähle **Alle Gruppen** in der Seitenleiste, um deine Arbeit in allen Gruppen zu
 
 ![Linke Seitenleiste mit „Alle Gruppen“, All Hands Sailing Club und seinen Untergruppen](sidebar.png)
 
-Über die Seitenleiste kannst du zwischen **Alle Gruppen**, deinen Gruppen und Untergruppen wechseln und eine neue Gruppe oder Untergruppe starten. Wenn die Seitenleiste geschlossen ist, wähle den Gruppennamen (oder **Alle Gruppen**) oben auf der Seite, um die Gruppe zu wechseln oder eine neue Gruppe zu starten. In der Seitenleiste findest du auch Links zum Benutzerhandbuch und zum Support.
+Über die Seitenleiste kannst du zwischen **Alle Gruppen**, **Direkt** sowie deinen Gruppen und Untergruppen wechseln oder eine neue Gruppe oder Untergruppe starten. Wenn die Seitenleiste geschlossen ist, wähle den Gruppennamen (oder **Alle Gruppen** / **Direkt**) oben auf der Seite, um den Bereich zu wechseln oder eine neue Gruppe zu starten. In der Seitenleiste findest du auch Links zum Benutzerhandbuch und zum Support.
 
 <!-- translation-section: user-settings -->
 

@@ -51,7 +51,8 @@ const drawerColor = computed(() =>
 );
 const activeGroup = computed(() => group.value ? [group.value.id] : []);
 const activeGroupId = computed(() => group.value?.id || null);
-const isDashboardRoute = computed(() => route.path === '/dashboard' || route.path.startsWith('/dashboard/'));
+const isDashboardRoute = computed(() => route.path === '/groups' || route.path.startsWith('/groups/'));
+const isDirectRoute = computed(() => route.path === '/direct' || route.path.startsWith('/direct/'));
 const logoUrl = computed(() => AppConfig.theme.app_logo_src);
 const logoInline = computed(() => logoUrl.value === '/brand/logo-current-color.svg');
 const logoSvg = ref('');
@@ -83,9 +84,12 @@ const unreadTopicCounts = computed(() => {
   const counts = {};
   const recentCutoff = unreadCutoffDate();
   Records.topics.collection.chain().find({discardedAt: null, lastActivityAt: {$gt: recentCutoff}}).where(t => t.isUnread()).data().forEach((t) => {
-    counts['total'] = (counts['total'] || 0) + 1;
-    const groupId = t.groupId || 'direct'
-    counts[groupId] = (counts[groupId] || 0) + 1;
+    if (t.groupId) {
+      counts['total'] = (counts['total'] || 0) + 1;
+      counts[t.groupId] = (counts[t.groupId] || 0) + 1;
+    } else {
+      counts['direct'] = (counts['direct'] || 0) + 1;
+    }
   });
   return counts;
 });
@@ -93,9 +97,11 @@ const unreadTopicCounts = computed(() => {
 const votesNeededCounts = computed(() => {
   const counts = {};
   findPendingPolls().forEach(poll => {
-    counts.total = (counts.total || 0) + 1;
     if (poll.groupId) {
+      counts.total = (counts.total || 0) + 1;
       counts[poll.groupId] = (counts[poll.groupId] || 0) + 1;
+    } else {
+      counts.direct = (counts.direct || 0) + 1;
     }
   });
   return counts;
@@ -152,7 +158,12 @@ const groupLink = (target) => ({
 });
 
 const dashboardLink = computed(() => ({
-  path: '/dashboard',
+  path: '/groups',
+  query: carriedThreadQuery.value
+}));
+
+const directLink = computed(() => ({
+  path: '/direct',
   query: carriedThreadQuery.value
 }));
 
@@ -181,7 +192,7 @@ EventBus.$on('currentComponent', data => {
 
 const fetchData = () => {
   loadGroups().then(() => {
-    if (route.path === "/dashboard") {
+    if (route.path === "/groups") {
       if (Session.user().groups().length === 0 && GroupAbility.canCreate()) {
         router.replace("/g/new");
       }
@@ -275,7 +286,23 @@ v-navigation-drawer.sidenav-left.lmo-no-print(
       sidebar-activity-links(
         :unread="unreadTopicCounts['total'] || 0"
         :votes="votesNeededCounts.total || 0"
-        base-path="/dashboard"
+        base-path="/groups"
+      )
+
+    v-list-item.sidebar__list-item-button--direct(
+      slim
+      :to="directLink"
+      :active="isDirectRoute"
+      :lines="hasActivity(unreadTopicCounts['direct'], votesNeededCounts.direct) ? 'two' : false"
+    )
+      template(v-slot:prepend)
+        v-avatar(:size="24" color="transparent")
+          common-icon(name="mdi-email-outline" :size="20")
+      v-list-item-title {{ t('dashboard_cards.direct') }}
+      sidebar-activity-links(
+        :unread="unreadTopicCounts['direct'] || 0"
+        :votes="votesNeededCounts.direct || 0"
+        base-path="/direct"
       )
 
     template(v-for="org in organizations" :key="org.id")

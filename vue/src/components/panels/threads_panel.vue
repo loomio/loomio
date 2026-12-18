@@ -16,8 +16,12 @@ import ListPagination from '@/components/common/list_pagination.vue';
 import InlineSearch from '@/components/common/inline_search.vue';
 import SearchTypeFilterMenu from '@/components/search/type_filter_menu.vue';
 
-const { dashboard } = defineProps({
-  dashboard: { type: Boolean, default: false }
+const { scope = 'group' } = defineProps({
+  scope: {
+    type: String,
+    default: 'group',
+    validator: value => ['group', 'all_groups', 'direct'].includes(value)
+  }
 });
 
 const { t } = useI18n();
@@ -65,9 +69,9 @@ const isUnreadFilter = computed(() => (
   Boolean(route.query.unread) || route.query.t === 'unread'
 ));
 
-const isDirectFilter = computed(() => (
-  dashboard && (Boolean(route.query.direct) || route.query.t === 'direct')
-));
+const isAllGroups = computed(() => scope === 'all_groups');
+const isDirect = computed(() => scope === 'direct');
+const isAggregate = computed(() => scope !== 'group');
 
 const subgroupsFilter = computed(() => {
   if (!group.value || !(group.value.subgroupsCount > 0)) { return null; }
@@ -85,7 +89,7 @@ const groupFilter = computed(() => {
   return group.value.id;
 });
 
-const noGroups = computed(() => dashboard && Session.user().groups().length === 0);
+const noGroups = computed(() => isAllGroups.value && Session.user().groups().length === 0);
 
 const page = computed({
   get: () => parseInt(route.query.page) || 1,
@@ -96,14 +100,14 @@ const totalPages = computed(() => Math.max(1, Math.ceil((loader.value?.total || 
 const isLoading = computed(() => Boolean(loader.value?.loading));
 
 const topics = computed(() => {
-  if (!dashboard && !group.value) { return []; }
+  if (!isAggregate.value && !group.value) { return []; }
 
   const isDefaultSort = sortOrder.value === 'recent_activity';
   const sortField = isDefaultSort ? 'lastActivityAt' : 'createdAt';
   const sortDesc = sortOrder.value !== 'oldest';
 
   let pinnedTopics = [];
-  if (!dashboard && isDefaultSort && page.value == 1 && !route.query.tag && !isUnreadFilter.value && lockFilter.value !== 'locked') {
+  if (!isAggregate.value && isDefaultSort && page.value == 1 && !route.query.tag && !isUnreadFilter.value && lockFilter.value !== 'locked') {
     pinnedTopics = Records.topics.collection.chain().find({
       groupId: groupFilter.value,
       discardedAt: null,
@@ -126,22 +130,21 @@ const topics = computed(() => {
   }
 
   let chain;
-  if (dashboard) {
-    if (isDirectFilter.value) {
-      chain = Records.topics.collection.chain().find({
-        groupId: null,
-        discardedAt: null
-      });
-    } else {
-      const groupIds = Session.user().groupIds();
-      chain = Records.topics.collection.chain().find({
-        discardedAt: null,
-        $or: [
-          { groupId: { $in: groupIds } },
-          { readerGuest: true }
-        ]
-      });
-    }
+  if (isDirect.value) {
+    chain = Records.topics.collection.chain().find({
+      groupId: null,
+      discardedAt: null
+    });
+  } else if (isAllGroups.value) {
+    const groupIds = Session.user().groupIds();
+    chain = Records.topics.collection.chain().find({
+      groupId: { $ne: null },
+      discardedAt: null,
+      $or: [
+        { groupId: { $in: groupIds } },
+        { readerGuest: true }
+      ]
+    });
   } else {
     chain = Records.topics.collection.chain().find({
       groupId: groupFilter.value,
@@ -176,13 +179,13 @@ const topics = computed(() => {
 const noThreads = computed(() => !isLoading.value && topics.value.length === 0);
 
 const hasActiveFilters = computed(() => (
-  Boolean(isUnreadFilter.value || isDirectFilter.value || lockFilter.value || route.query.tag)
+  Boolean(isUnreadFilter.value || lockFilter.value || route.query.tag)
 ));
 
 const emptyFilterMessage = computed(() => {
   const qualifiers = [];
   if (isUnreadFilter.value) { qualifiers.push(t('group_cards.filter_qualifier_unread')); }
-  if (isDirectFilter.value) { qualifiers.push(t('group_cards.filter_qualifier_direct')); }
+  if (isDirect.value) { qualifiers.push(t('group_cards.filter_qualifier_direct')); }
   if (lockFilter.value === 'locked') {
     qualifiers.push(t('group_cards.filter_qualifier_locked'));
   } else if (lockFilter.value !== 'all') {
@@ -200,14 +203,14 @@ const emptyFilterMessage = computed(() => {
 });
 
 const noThreadsMatchingFilters = computed(() => (
-  !dashboard && noThreads.value && (hasActiveFilters.value || ((group.value.discussionsCount || 0) + (group.value.pollsCount || 0)) > 0)
+  !isAggregate.value && noThreads.value && (hasActiveFilters.value || ((group.value.discussionsCount || 0) + (group.value.pollsCount || 0)) > 0)
 ));
 
-const canViewPrivateContent = computed(() => dashboard || GroupAbility.canSeePrivateContent(group.value));
+const canViewPrivateContent = computed(() => isAggregate.value || GroupAbility.canSeePrivateContent(group.value));
 
 const canStartThread = computed(() => {
   if (group.value) { return DiscussionAbility.canCreate(group.value); }
-  return dashboard && isDirectFilter.value && Session.isSignedIn();
+  return isDirect.value && Session.isSignedIn();
 });
 
 const newThreadRoute = computed(() => (
@@ -223,8 +226,10 @@ const batchFilterParams = computed(() => {
     last_activity_gte: isUnreadFilter.value ? unreadCutoffDate().toISOString() : undefined,
     tags: route.query.tag || undefined
   };
-  if (dashboard) {
-    params.direct = isDirectFilter.value ? 1 : undefined;
+  if (isDirect.value) {
+    params.direct = 1;
+  } else if (isAllGroups.value) {
+    params.exclude_direct = 1;
   } else if (group.value) {
     params.group_id = group.value.id;
     params.subgroups = subgroupsFilter.value || undefined;
@@ -238,7 +243,7 @@ const batchScopeLabel = computed(() => {
       ? t('batch_topics.matching_threads_in_group', { name: group.value.name })
       : t('batch_topics.threads_in_group', { name: group.value.name });
   }
-  if (isDirectFilter.value) { return t('batch_topics.direct_threads'); }
+  if (isDirect.value) { return t('batch_topics.direct_threads'); }
   return t('batch_topics.matching_threads');
 });
 
@@ -270,14 +275,6 @@ function toggleUnread() {
   routeQuery({
     unread: isUnreadFilter.value ? null : '1',
     t: route.query.t === 'unread' ? null : route.query.t,
-    page: null
-  });
-}
-
-function toggleDirect() {
-  routeQuery({
-    direct: isDirectFilter.value ? null : '1',
-    t: route.query.t === 'direct' ? null : route.query.t,
     page: null
   });
 }
@@ -328,8 +325,10 @@ function runSearch() {
     } else {
       params.group_id = group.value.id;
     }
-  } else if (isDirectFilter.value) {
+  } else if (isDirect.value) {
     params.org_id = 0;
+  } else if (isAllGroups.value) {
+    params.exclude_direct = 1;
   }
   if (route.query.tag) {
     params.tag = route.query.tag;
@@ -348,7 +347,7 @@ function refresh() {
   const sortParam = sortOrder.value === 'recent_activity' ? undefined : sortOrder.value;
   const orderField = sortOrder.value === 'recent_activity' ? 'lastActivityAt' : 'createdAt';
 
-  if (dashboard) {
+  if (isAggregate.value) {
     group.value = null;
     isMember.value = false;
     if (isSearching.value) {
@@ -362,7 +361,8 @@ function refresh() {
         filter: lockFilter.value === 'all' ? undefined : (lockFilter.value || 'unlocked'),
         unread: isUnreadFilter.value ? 1 : undefined,
         last_activity_gte: isUnreadFilter.value ? unreadCutoffDate().toISOString() : undefined,
-        direct: isDirectFilter.value ? 1 : undefined,
+        direct: isDirect.value ? 1 : undefined,
+        exclude_direct: isAllGroups.value ? 1 : undefined,
         tags: route.query.tag,
         sort: sortParam,
         limit: pageSize.value
@@ -410,7 +410,7 @@ function refresh() {
 }
 
 function hardRefresh() {
-  if (dashboard) {
+  if (isAggregate.value) {
     refresh();
   } else {
     Records.groups.remote.fetchById(route.params.key).then(refresh);
@@ -431,7 +431,7 @@ watch(() => route.params.key, refresh);
 </script>
 
 <template lang="pug">
-div.discussions-panel(v-if="dashboard || group")
+div.discussions-panel(v-if="isAggregate || group")
   .d-flex.align-center.flex-wrap.ga-2.pb-3
     subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
     v-menu(v-if="!isSearching")
@@ -458,18 +458,7 @@ div.discussions-panel(v-if="dashboard || group")
       common-icon.mr-1(v-if="isUnreadFilter" name="mdi-check" size="small" color="currentColor")
       span {{ t('common.unread') }}
 
-    v-btn.discussions-panel__direct-toggle(
-      v-if="dashboard"
-      variant="tonal"
-      :color="isDirectFilter ? 'primary' : undefined"
-      :class="{ 'text-medium-emphasis': !isDirectFilter }"
-      :aria-pressed="isDirectFilter"
-      @click="toggleDirect"
-    )
-      common-icon.mr-1(v-if="isDirectFilter" name="mdi-check" size="small" color="currentColor")
-      span {{ t('dashboard_cards.direct') }}
-
-    tags-filter-menu(:group="group" :selected-tag="route.query.tag" @select="selectTag")
+    tags-filter-menu(:group="group" :direct="isDirect" :selected-tag="route.query.tag" @select="selectTag")
     search-type-filter-menu(v-if="isSearching" :model-value="searchType" @update:model-value="selectSearchType")
     inline-search(v-if="isLoggedIn" v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
     v-spacer(v-if="!searchOpen")
@@ -479,7 +468,7 @@ div.discussions-panel(v-if="dashboard || group")
       variant="elevated"
       color="primary"
     )
-      span {{ t('discussions_panel.new_thread') }}
+      span {{ isDirect ? t('discussions_panel.new_direct_thread') : t('discussions_panel.new_thread') }}
 
   v-card.discussions-panel(v-if="isSearching" variant="flat")
     .discussions-panel__content
@@ -505,7 +494,12 @@ div.discussions-panel(v-if="dashboard || group")
     div(v-else)
       .discussions-panel__content
         .discussions-panel__list--empty.pa-4(v-if="noThreads")
-          template(v-if="dashboard")
+          template(v-if="isDirect")
+            p.text-center(v-if="hasActiveFilters") {{ emptyFilterMessage }}
+            template(v-else)
+              p.text-center.font-weight-medium {{ t('threads_page.no_direct_discussions_title') }}
+              p.text-center.text-medium-emphasis.mt-2 {{ t('threads_page.no_direct_discussions_helptext') }}
+          template(v-else-if="isAllGroups")
             p.dashboard-page__empty.text-center(v-if="noGroups" v-html="t('dashboard_page.no_groups.show_all')")
             p.text-center(v-else-if="hasActiveFilters") {{ emptyFilterMessage }}
             p.text-center(v-else) {{ t('dashboard_page.no_threads.show_all') }}
@@ -516,7 +510,7 @@ div.discussions-panel(v-if="dashboard || group")
           topic-preview-list(
             :topics="topics"
             :total="loader?.total || topics.length"
-            :show-group-name="dashboard || includeSubgroups"
+            :show-group-name="isAllGroups || includeSubgroups"
             :group-page="Boolean(group)"
             :group="group"
             :filter-params="batchFilterParams"

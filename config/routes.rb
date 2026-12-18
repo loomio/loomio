@@ -503,8 +503,8 @@ Rails.application.routes.draw do
   # targeting the engine path directly.
   post '/rails/active_storage/direct_uploads', to: 'direct_uploads#create'
 
-  get '/users/sign_in', to: redirect('/dashboard')
-  get '/users/sign_up', to: redirect('/dashboard')
+  get '/users/sign_in', to: redirect('/groups')
+  get '/users/sign_up', to: redirect('/groups')
   delete '/users/sign_out', to: 'api/v1/sessions#destroy', as: :destroy_user_session
 
   get '/mobile/authorize', to: 'mobile/authorizations#show', as: :mobile_authorize
@@ -545,13 +545,29 @@ Rails.application.routes.draw do
   get '/start_group', to: redirect('/try')
 
   get 'try'                                => 'application#index', as: :start_trial
-  get 'dashboard'                          => 'application#index', as: :dashboard
-  get 'dashboard/:filter'                  => 'application#index'
+  get 'home'                               => 'application#home',  as: :home
+  get 'groups'                             => 'application#index', as: :dashboard
+  get 'groups/:filter'                     => 'application#index', constraints: { filter: /polls|polls_to_vote_on|members|people|files|calendar|tasks|bookmarks/ }
+  get 'dashboard/direct_discussions'       => redirect('/direct')
+  get 'dashboard'                          => redirect { |_params, request|
+    query = Rack::Utils.parse_nested_query(request.query_string)
+    if query.delete('direct').present? || query['t'] == 'direct'
+      query.delete('t') if query['t'] == 'direct'
+      query.any? ? "/direct?#{query.to_query}" : "/direct"
+    else
+      request.query_string.present? ? "/groups?#{request.query_string}" : "/groups"
+    end
+  }
+  get 'dashboard/:filter'                  => redirect { |params, request|
+    base = "/groups/#{params[:filter]}"
+    request.query_string.present? ? "#{base}?#{request.query_string}" : base
+  }
+  get 'direct'                             => 'application#index', as: :direct_discussions
+  get 'direct/:section'                    => 'application#index', constraints: { section: /polls/ }
   get 'inbox'                              => redirect { |_params, request|
     query = Rack::Utils.parse_nested_query(request.query_string).merge('unread' => '1')
-    "/dashboard?#{query.to_query}"
+    "/groups?#{query.to_query}"
   }, as: :inbox
-  get 'groups'                             => 'application#index', as: :groups
   get 'polls'                              => 'application#index', as: :polls
   get 'report'                             => 'application#index', as: :report
   get 'explore'                            => 'groups#index',      as: :explore, constraints: lambda { |_| ENV['FEATURES_EXPLORE_PUBLIC_GROUPS'] }
@@ -582,7 +598,6 @@ Rails.application.routes.draw do
   get 'g/new'                              => 'application#index', as: :new_group
   get 'd/new'                              => 'application#index', as: :new_discussion
   get 'p/new(/:type)'                      => 'application#index', as: :new_poll
-  get 'dashboard/direct_discussions'       => 'application#index', as: :direct_discussions
   get 'tasks'                              => 'application#index', as: :tasks
   get 'bookmarks'                          => 'application#index', as: :bookmarks
   get 'notifications'                      => 'application#index', as: :notifications

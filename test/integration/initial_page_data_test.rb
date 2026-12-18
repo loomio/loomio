@@ -12,7 +12,7 @@ class InitialPageDataTest < ActionDispatch::IntegrationTest
   test 'dashboard embeds exactly the authorized API responses for members guests and revoked users' do
     %i[member_normal guest_normal guest_admin_normal former_member_loud former_guest_loud server_admin].each do |role|
       authenticate(users(role))
-      get '/dashboard', headers: browser_headers
+      get '/groups', headers: browser_headers
       assert_response :success
       assert_equal 'no-store', response.headers['Cache-Control']
       data = initial_data
@@ -22,7 +22,7 @@ class InitialPageDataTest < ActionDispatch::IntegrationTest
       data['requests'].each do |request|
         get request['path'], params: request['params'], as: :json
         assert_response :success
-        assert_equal response.parsed_body, request['records'], "#{role}: /dashboard #{request['path']} #{request['params']}"
+        assert_equal response.parsed_body, request['records'], "#{role}: /groups #{request['path']} #{request['params']}"
       end
 
       if %i[former_member_loud former_guest_loud server_admin].include?(role)
@@ -35,7 +35,7 @@ class InitialPageDataTest < ActionDispatch::IntegrationTest
   end
 
   test 'signed out list pages contain only boot configuration and no personal records' do
-    get '/dashboard', headers: browser_headers
+    get '/groups', headers: browser_headers
     assert_response :success
     assert_nil initial_data['boot']['current_user_id']
     assert_empty initial_data['requests']
@@ -153,15 +153,47 @@ class InitialPageDataTest < ActionDispatch::IntegrationTest
     assert_select '#initial-data', count: 0
   end
 
-  test 'inbox redirects to dashboard unread filter while preserving query parameters' do
+  test 'inbox redirects to groups unread filter while preserving query parameters' do
     get '/inbox', headers: browser_headers
-    assert_redirected_to '/dashboard?unread=1'
+    assert_redirected_to '/groups?unread=1'
 
     get '/inbox?tag=Planning', headers: browser_headers
-    assert_redirected_to '/dashboard?tag=Planning&unread=1'
+    assert_redirected_to '/groups?tag=Planning&unread=1'
   end
 
-  test 'unread topics filter excludes read and dismissed threads while dashboard retains them' do
+  test 'legacy dashboard routes redirect to groups or direct while preserving query parameters' do
+    get '/dashboard', headers: browser_headers
+    assert_redirected_to '/groups'
+
+    get '/dashboard?unread=1', headers: browser_headers
+    assert_redirected_to '/groups?unread=1'
+
+    get '/dashboard/polls?status=vote', headers: browser_headers
+    assert_redirected_to '/groups/polls?status=vote'
+
+    get '/dashboard?direct=1&unread=1', headers: browser_headers
+    assert_redirected_to '/direct?unread=1'
+
+    get '/dashboard/direct_discussions', headers: browser_headers
+    assert_redirected_to '/direct'
+  end
+
+  test 'home renders welcome for users without groups and redirects users with groups to /groups' do
+    get '/home', headers: browser_headers
+    assert_response :success
+
+    no_group_user = User.create!(name: 'Fresh User', email: 'fresh_home_user@example.com', username: 'freshhomeuser', email_verified: true)
+    authenticate(no_group_user)
+    get '/home', headers: browser_headers
+    assert_response :success
+    delete '/api/v1/sessions', as: :json
+
+    authenticate(users(:member_normal))
+    get '/home', headers: browser_headers
+    assert_redirected_to '/groups'
+  end
+
+  test 'unread topics filter excludes read and dismissed threads while groups page retains them' do
     user = users(:member_normal)
     authenticate(user)
     reader = TopicReader.for(user: user, topic: topics(:discussion_topic))
@@ -170,7 +202,7 @@ class InitialPageDataTest < ActionDispatch::IntegrationTest
     get '/api/v1/topics', params: {unread: 1}, as: :json
     assert_response :success
     assert_empty response.parsed_body['topics'].select { |topic| topic['id'] == topics(:discussion_topic).id }
-    get '/dashboard', headers: browser_headers
+    get '/groups', headers: browser_headers
     assert_includes page_topics.pluck('id'), topics(:discussion_topic).id
   end
 

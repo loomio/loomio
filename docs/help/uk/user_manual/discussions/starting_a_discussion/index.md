@@ -1,6 +1,6 @@
 ---
 title: Розпочати обговорення
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 3e993c8f49777118
   new-discussion: 20b0f2deffc7e533
-  group: 85fa3301bd202177
+  group: 3c343b3c974cdae0
   invite-and-notify: d033fc8cd9287d95
   tags: e5a380a239150c6f
   title: 3065589a9e86817b
@@ -49,10 +49,10 @@ Loomio показує [шаблони обговорень](/en/user_manual/disc
 
 ### Група
 
-Перевірте, чи вибрано потрібну групу або підгрупу. Усі учасники цієї групи можуть бачити обговорення. Ви також можете розпочати обговорення в іншій групі або як [пряме обговорення](/en/user_manual/discussions/direct_discussions/) без групи.
+Перевірте, чи вибрано потрібну групу або підгрупу. Усі учасники цієї групи можуть бачити обговорення. Ви також можете перемкнутися на іншу групу, до якої належите.
 
 >[!Tip]
->Якщо ви ще не готові поділитися обговоренням зі своєю групою, розпочніть його як пряме обговорення. Пізніше ви зможете перемістити його до своєї групи.
+>Якщо ви ще не готові поділитися обговоренням зі своєю групою, розпочніть приватне [пряме обговорення](/en/user_manual/discussions/direct_discussions/) у розділі **Прямі** на бічній панелі. Пізніше ви зможете перемістити його до своєї групи.
 
 <!-- translation-section: invite-and-notify -->
 

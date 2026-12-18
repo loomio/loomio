@@ -3,8 +3,8 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  all-groups: 580fda3e4cc7311d
-  sidebar: 97c851c192c54755
+  all-groups: 1008ac0506fcdd1d
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
@@ -13,8 +13,8 @@ generated:
   introduction: 59a4acb1118cbaba
   group-page: 229b445383e183fb
   tabs: 16d74f9573d01db6
-  all-groups: 0b5bc0476a2da3de
-  sidebar: 492aaa0df45fc8ae
+  all-groups: 59e363980f63c9bc
+  sidebar: a423e0d28e276bbe
   user-settings: ee0d1c52b6705280
   notifications: 71dc4a268eebcd5a
   mobile-navigation: 6c6f15ab5e698660
@@ -22,7 +22,7 @@ generated:
 title: Kiirtutvustus
 title_source: c41a33370cd580dd
 title_generated: 49a1a81bfdb932b7
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -63,7 +63,7 @@ Otsingu, filtrite, siltide, järjehoidjate ja lugemata arutelude kohta leiad abi
 
 ## Kõik grupid
 
-Vali külgribal **Kõik grupid**, et näha oma tööd kõigis gruppides, kuhu kuulud. Seal on samad navigeerimiskaardid nagu grupi lehel: **Lõimed** (sealhulgas lugemata ja otselõimed), **Hääletused**, **Inimesed** (otsitav kataloog inimestest, kellega sul on ühiseid gruppe, koos teabega, kes oli hiljuti võrgus), **Failid**, **Ülesanded** ja **Järjehoidjad**.
+Vali külgribal **Kõik grupid**, et näha oma tööd kõigis gruppides, kuhu kuulud. Seal on samad navigeerimiskaardid nagu grupi lehel: **Lõimed**, **Hääletused**, **Inimesed** (otsitav kataloog inimestest, kellega sul on ühiseid gruppe, koos teabega, kes oli hiljuti võrgus), **Failid**, **Ülesanded** ja **Järjehoidjad**. Privaatsed [otselõimed](/en/user_manual/discussions/direct_discussions) ja otsehääletused asuvad eraldi külgriba jaotises **Otselõimed**.
 
 ![Kõigi gruppide töölaud, mis näitab All Hands Sailing Clubi ja selle alamgruppide lõimi](all_groups.png)
 
@@ -75,7 +75,7 @@ Ava külgriba arvutis vasakul üleval asuva menüünupuga (**☰**) või mobiili
 
 ![Vasak külgriba, kus on loetletud Kõik grupid, All Hands Sailing Club ja selle alamgrupid](sidebar.png)
 
-Kasuta külgriba, et liikuda vaate **Kõik grupid**, oma gruppide ja alamgruppide vahel ning alustada uut gruppi või alamgruppi. Kui külgriba on suletud, vali lehe ülaosas grupi nimi (või **Kõik grupid**), et gruppi vahetada või uus grupp luua. Külgribal on ka lingid kasutusjuhendile ja kasutajatoele.
+Kasuta külgriba, et liikuda vaadete **Kõik grupid**, **Otselõimed** ning oma gruppide ja alamgruppide vahel või alustada uut gruppi või alamgruppi. Kui külgriba on suletud, vali lehe ülaosas grupi nimi (või **Kõik grupid** / **Otselõimed**), et vaadet vahetada või uus grupp luua. Külgribal on ka lingid kasutusjuhendile ja kasutajatoele.
 
 <!-- translation-section: user-settings -->
 

@@ -1,6 +1,6 @@
 ---
 title: Start een discussie
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: 39072aa3c5344be6
   new-discussion: cb37ab74eb4461c6
-  group: c88d445bf2ed45cb
+  group: 8976a228cbddabdc
   invite-and-notify: a1124c67f5f62431
   tags: 8929fdb5e1cde9fd
   title: a4f5b44d62237238
@@ -49,10 +49,10 @@ Loomio toont de [discussiesjablonen](/en/user_manual/discussions/templates/) van
 
 ### Groep
 
-Controleer of de juiste groep of subgroep is geselecteerd. Iedereen in die groep kan de discussie zien. Je kunt de discussie ook in een andere groep starten of als een [directe discussie](/en/user_manual/discussions/direct_discussions/) zonder groep.
+Controleer of de juiste groep of subgroep is geselecteerd. Iedereen in die groep kan de discussie zien. Je kunt ook overschakelen naar een andere groep waarvan je lid bent.
 
 >[!Tip]
->Als je de discussie nog niet met jouw groep wilt delen, start deze dan als een directe discussie. Je kunt de discussie later naar jouw groep verplaatsen.
+>Als je een discussie nog niet met jouw groep wilt delen, start dan een besloten [directe discussie](/en/user_manual/discussions/direct_discussions/) vanuit **Direct** in de zijbalk. Je kunt de discussie later naar jouw groep verplaatsen.
 
 <!-- translation-section: invite-and-notify -->
 

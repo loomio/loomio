@@ -836,7 +836,7 @@ module Dev::Scenarios::OatmilkCooperative
     )
 
     sign_in coordinator
-    redirect_to '/dashboard/direct_discussions'
+    redirect_to '/direct'
   end
 
   def setup_manual_oatmilk_join_group

@@ -1074,6 +1074,7 @@ et:
     start_direct_discussion_from_blank: Alusta otsearutelu tühjast mallist
     default_to_direct_discussion: Määra arutelu grupi välja vaikeväärtuseks „Puudub (otsearutelu)“
     default_to_direct_discussion_helptext: Kasuta seda, kui soovid, et inimesed alustaksid sellest mallist otsearutelusid.
+    start_a_direct_thread: Alusta otselõime
   discussion_form:
     none_invite_only_discussion: Puudub (ainult kutsega arutelu)
     none_direct_discussion: Puudub (otsearutelu)
@@ -1116,6 +1117,10 @@ et:
     privacy_organisation: Lõim on nähtav %{parent} ja %{group} liikmetele.
     fork_notice: Luuakse uus lõim %{count} üksusega lõimest %{title}
     notify_group: Teavita gruppi
+    direct_thread_hint: Nähtav ainult sulle ja kutsutud inimestele. See ei ilmu üheski grupis.
+    start_direct_thread: Alusta otselõime
+    new_direct_thread_title: Alusta otselõime
+    edit_direct_thread: Muuda otselõime
   announcement:
     send_discussion: Saada lõim
     send_group: Kutsu inimesi gruppi %{name}
@@ -2668,6 +2673,7 @@ et:
     lets_start_a_discussion: Alustame arutelu. Jätkamiseks klõpsa "Uus arutelu".
     new_discussion: Uus arutelu
     new_thread: Uus lõim
+    new_direct_thread: Uus otselõim
   members_panel:
     edit_vote_weights: Muuda hääle kaale
     vote_weights_are_defaults: Need vaikimisi hääle kaalud kehtivad uutele häältele. Siinsed muudatused ei mõjuta juba antud hääle kaale.
@@ -2716,6 +2722,7 @@ et:
     closed: Suletud
     need_vote: Ootab häält
     no_polls: Hääletusi ei leitud
+    new_direct_poll: Uus otsehääletus
   group_files_panel:
     no_files: Faile ei leitud
     filename: Failinimi

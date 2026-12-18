@@ -16,8 +16,12 @@ import ListPagination from '@/components/common/list_pagination.vue';
 import InlineSearch from '@/components/common/inline_search.vue';
 import { usePendingPolls } from '@/composables/usePendingPolls';
 
-const { dashboard, defaultStatus } = defineProps({
-  dashboard: { type: Boolean, default: false },
+const { scope = 'group', defaultStatus = null } = defineProps({
+  scope: {
+    type: String,
+    default: 'group',
+    validator: value => ['group', 'all_groups', 'direct'].includes(value)
+  },
   defaultStatus: { type: String, default: null }
 });
 
@@ -25,7 +29,10 @@ const { t } = useI18n();
 const route = useRoute();
 const router = useRouter();
 
-const group = computed(() => (dashboard ? null : Records.groups.fuzzyFind(route.params.key)));
+const isAllGroups = computed(() => scope === 'all_groups');
+const isDirect = computed(() => scope === 'direct');
+const isAggregate = computed(() => scope !== 'group');
+const group = computed(() => (isAggregate.value ? null : Records.groups.fuzzyFind(route.params.key)));
 const isLoggedIn = computed(() => Session.isSignedIn());
 const loader = ref(null);
 const pollTypes = AppConfig.pollTypes;
@@ -73,7 +80,9 @@ const page = computed({
 });
 
 const totalPages = computed(() => Math.max(1, Math.ceil((loader.value.total || 0) / pageSize.value)));
-const canStartPoll = computed(() => Boolean(group.value) && PollAbility.canCreateInGroup(group.value));
+const canStartPoll = computed(() => (
+  isDirect.value ? Session.isSignedIn() : (Boolean(group.value) && PollAbility.canCreateInGroup(group.value))
+));
 
 const batchFilterParams = computed(() => {
   const params = {
@@ -84,6 +93,10 @@ const batchFilterParams = computed(() => {
   if (group.value) {
     params.group_key = group.value.key;
     params.subgroups = subgroupsFilter.value || 'none';
+  } else if (isDirect.value) {
+    params.direct = 1;
+  } else if (isAllGroups.value) {
+    params.exclude_direct = 1;
   }
   return pickBy(params, v => v !== undefined);
 });
@@ -106,7 +119,7 @@ const mergeQuery = (obj) => {
 };
 
 const startNewPoll = () => {
-  router.push('/p/new?group_id=' + group.value.id);
+  router.push(group.value ? '/p/new?group_id=' + group.value.id : '/p/new');
 };
 
 const selectTag = (tag) => {
@@ -151,6 +164,10 @@ const runSearch = () => {
     } else {
       params.group_id = group.value.id;
     }
+  } else if (isDirect.value) {
+    params.org_id = 0;
+  } else if (isAllGroups.value) {
+    params.exclude_direct = 1;
   }
   if (route.query.tag) {
     params.tag = route.query.tag;
@@ -179,6 +196,10 @@ const initLoader = () => {
   if (group.value) {
     params.group_key = group.value.key;
     params.subgroups = subgroupsFilter.value || 'none';
+  } else if (isDirect.value) {
+    params.direct = 1;
+  } else if (isAllGroups.value) {
+    params.exclude_direct = 1;
   }
   loader.value = new PageLoader({
     path: 'polls',
@@ -188,7 +209,7 @@ const initLoader = () => {
 };
 
 const isLivePendingPolls = computed(() => (
-  dashboard &&
+  isAggregate.value &&
   effectiveStatus.value === 'vote' &&
   !route.query.poll_type &&
   !route.query.tag &&
@@ -202,7 +223,7 @@ const isLoading = computed(() => (
 
 const polls = computed(() => {
   if (isLivePendingPolls.value) {
-    return findPendingPolls();
+    return findPendingPolls().filter(poll => (isDirect.value ? !poll.groupId : Boolean(poll.groupId)));
   }
 
   const pageIds = loader.value?.pageIds?.[page.value];
@@ -225,6 +246,10 @@ const polls = computed(() => {
       groupFilter = { $in: uniq([group.value.id].concat(intersection(group.value.organisationIds(), Session.user().groupIds()))) };
     }
     chain = chain.find({groupId: groupFilter});
+  } else if (isDirect.value) {
+    chain = chain.find({groupId: null});
+  } else if (isAllGroups.value) {
+    chain = chain.find({groupId: {$ne: null}});
   }
   chain = chain.find({discardedAt: null});
 
@@ -286,8 +311,8 @@ watch(() => route.query.page, fetch);
 
 <template lang="pug">
 .polls-panel
-  loading(v-if="!dashboard && !group")
-  div(v-if="dashboard || group")
+  loading(v-if="!isAggregate && !group")
+  div(v-if="isAggregate || group")
     .d-flex.align-center.flex-wrap.ga-2.pb-3
       subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
       v-menu(v-if="!isSearching")
@@ -319,7 +344,7 @@ watch(() => route.query.page, fetch);
             :to="mergeQuery({poll_type: pollType})"
           )
             v-list-item-title {{ t('poll_types.' + pollType) }}
-      tags-filter-menu(:group="group" :selected-tag="route.query.tag" @select="selectTag")
+      tags-filter-menu(:group="group" :direct="isDirect" :selected-tag="route.query.tag" @select="selectTag")
       inline-search(v-if="isLoggedIn" v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
       v-spacer(v-if="!searchOpen")
       v-btn.polls-panel__new-poll-button(
@@ -328,7 +353,7 @@ watch(() => route.query.page, fetch);
         variant="elevated"
         @click="startNewPoll"
       )
-        span {{ t('polls_panel.new_poll') }}
+        span {{ isDirect ? t('polls_panel.new_direct_poll') : t('polls_panel.new_poll') }}
     v-card(variant="flat")
       template(v-if="isSearching")
         loading(v-if="searching")
@@ -345,8 +370,8 @@ watch(() => route.query.page, fetch);
             v-if="polls.length"
             :polls="polls"
             :total="isLivePendingPolls ? polls.length : (loader?.total || polls.length)"
-            :display-group-name="dashboard || includeSubgroups"
-            :full-name="dashboard"
+            :display-group-name="isAllGroups || includeSubgroups"
+            :full-name="isAllGroups"
             :filter-params="batchFilterParams"
             :scope-label="batchScopeLabel"
             @refresh="fetch"

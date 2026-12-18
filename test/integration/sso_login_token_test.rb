@@ -46,7 +46,7 @@ class SsoLoginTokenTest < ActionDispatch::IntegrationTest
   end
 
   test 'signed-out users, members, and group admins cannot generate admin sign-in links' do
-    get '/dashboard'
+    get '/groups'
     assert_no_difference 'LoginToken.count' do
       post login_as_admin_user_path(users(:user)), headers: csrf_headers
     end
@@ -66,7 +66,7 @@ class SsoLoginTokenTest < ActionDispatch::IntegrationTest
 
   test 'signed-out and signed-in users cannot request local sign-in links or register accounts' do
     [nil, users(:member)].each do |user|
-      user ? sign_in_with_link(user) : get('/dashboard')
+      user ? sign_in_with_link(user) : get('/groups')
       assert_no_difference ['LoginToken.count', 'User.count'] do
         post '/api/v1/login_tokens', params: { email: users(:user).email }, headers: csrf_headers, as: :json
         assert_response :forbidden

@@ -13,6 +13,8 @@ class PollSelection
     author_id
     poll_type
     query
+    direct
+    exclude_direct
   ].freeze
 
   attr_reader :actor

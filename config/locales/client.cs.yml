@@ -1074,6 +1074,7 @@ cs:
     start_direct_discussion_from_blank: Zahájit přímou diskusi z prázdné šablony
     default_to_direct_discussion: Přednastavit pole skupiny diskuse na "Žádná (přímá diskuse)"
     default_to_direct_discussion_helptext: Použij, pokud chceš, aby lidé z této šablony zakládali přímé diskuse.
+    start_a_direct_thread: Založit přímé vlákno
   discussion_form:
     none_invite_only_discussion: Žádná (diskuse jen pro pozvané)
     none_direct_discussion: Žádná (přímá diskuse)
@@ -1116,6 +1117,10 @@ cs:
     privacy_organisation: Vlákno uvidí členové skupiny %{parent} a členové skupiny %{group}.
     fork_notice: Vznikne nové vlákno s %{count} položkami z %{title}
     notify_group: Upozornit skupinu
+    direct_thread_hint: Viditelné jen pro tebe a lidi, které pozveš. Nezobrazí se v žádné skupině.
+    start_direct_thread: Založit přímé vlákno
+    new_direct_thread_title: Založit přímé vlákno
+    edit_direct_thread: Upravit přímé vlákno
   announcement:
     send_discussion: Odeslat vlákno
     send_group: Pozvat lidi do %{name}
@@ -2668,6 +2673,7 @@ cs:
     lets_start_a_discussion: Začněme diskusi. Pokračuj kliknutím na „Nová diskuse“.
     new_discussion: Nová diskuse
     new_thread: Nové vlákno
+    new_direct_thread: Nové přímé vlákno
   members_panel:
     edit_vote_weights: Upravit váhy hlasů
     vote_weights_are_defaults: Tyto výchozí váhy hlasů platí pro nové hlasy. Změny zde neovlivní váhy již přidělených hlasů.
@@ -2716,6 +2722,7 @@ cs:
     closed: Uzavřené
     need_vote: Čekají na tvůj hlas
     no_polls: Žádné ankety nenalezeny
+    new_direct_poll: Nová přímá anketa
   group_files_panel:
     no_files: Žádné soubory nenalezeny
     filename: Název souboru

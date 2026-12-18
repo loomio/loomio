@@ -11,7 +11,7 @@ vi.mock('@/shared/services/records', () => ({default: {
   notifications: {fetchNotifications: mocks.notifications, viewed: mocks.viewed}
 }}));
 vi.mock('@/components/notifications/page.vue', () => ({default: {}}));
-vi.mock('@/components/group/polls_panel.vue', () => ({default: {}}));
+vi.mock('@/components/panels/polls_panel.vue', () => ({default: {}}));
 
 import { prefetchNavigation } from '@/shared/services/navigation_data';
 
@@ -37,7 +37,7 @@ describe('navigation prefetch', () => {
   });
 
   it('does not repeat the dashboard page load while already on the dashboard', async () => {
-    await prefetchNavigation('/dashboard');
+    await prefetchNavigation('/groups');
     expect(mocks.topics).not.toHaveBeenCalled();
     expect(mocks.polls).toHaveBeenCalledOnce();
     expect(mocks.notifications).toHaveBeenCalledOnce();

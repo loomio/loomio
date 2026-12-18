@@ -52,7 +52,7 @@ class IdentityLinkingTest < ActionDispatch::IntegrationTest
   end
 
   def authenticate(user)
-    get '/dashboard'
+    get '/groups'
     token = LoginToken.create!(user: user)
     post '/api/v1/sessions', params: { user: { email: user.email, code: token.code } }, headers: csrf_headers, as: :json
     assert_response :success

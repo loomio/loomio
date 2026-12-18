@@ -11,10 +11,10 @@ export const dashboardParams = {offset: 0, limit: 30, order: 'id'};
 export function prefetchNavigation(path) {
   if (!Session.isSignedIn()) return Promise.resolve([]);
   return Promise.allSettled([
-    ...(path === '/dashboard' ? [] : [Records.topics.fetch({params: dashboardParams})]),
+    ...(path === '/groups' ? [] : [Records.topics.fetch({params: dashboardParams})]),
     usePendingPolls().loadPendingPolls(),
     useCurrentUserNotifications().loadNotifications(),
     import('@/components/notifications/page.vue'),
-    import('@/components/group/polls_panel.vue')
+    import('@/components/panels/polls_panel.vue')
   ]);
 }

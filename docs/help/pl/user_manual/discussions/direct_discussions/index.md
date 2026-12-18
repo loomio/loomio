@@ -1,14 +1,14 @@
 ---
 sections:
-  introduction: e78bf42d8c8f4cb6
-  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
+  introduction: 6050e5135815c165
+  contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 0074e7484fbc1caa
-  contacting-someone-via-a-direct-discussion: 927ca5493d5c852d
-title: Dyskusje bezpośrednie
-title_source: ccfab058f1f7c146
-title_generated: 63fac171f8bd4df6
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  introduction: 1b0362962c54c8dd
+  contacting-someone-via-a-direct-discussion: 759d04ad0d7d6661
+title: Bezpośrednie wątki
+title_source: 565588ff02b16f9f
+title_generated: f60ce0bb5a02cd78
+source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,24 +17,26 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Dyskusje bezpośrednie
+# Bezpośrednie wątki
 
-Dyskusja bezpośrednia to prywatny wątek dla określonych osób. Nie należy do żadnej grupy, a zaproszone osoby nie muszą należeć do żadnej grupy w Loomio.
+Użyj bezpośredniego wątku, aby skontaktować się prywatnie z określonymi osobami. Dostęp masz tylko ty oraz zaproszone przez ciebie osoby. Ponieważ bezpośredni wątek nie należy do żadnej grupy, członkowie grupy i administratorzy grupy nie mogą go zobaczyć, dopóki nie zostaną zaproszeni, a zaproszone osoby nie muszą należeć do żadnej grupy w Loomio.
 
-Dodaj osoby lub adresy e-mail w polu **Zaproś**, aby wybrać, kto może przeglądać wątek i brać w nim udział.
+Wybierz **Bezpośrednie** na pasku bocznym (lub z przełącznika grup u góry strony, gdy pasek boczny jest zamknięty), aby zobaczyć swoje bezpośrednie wątki i ankiety bezpośrednie. Bezpośrednie wątki i ankiety są oddzielone od widoku **Wszystkie grupy** i mają własne liczniki nieprzeczytanych oraz głosów.
 
-Dyskusje bezpośrednie obsługują te same komentarze, ankiety i narzędzia formatowania co dyskusje grupowe. Sprawdzają się w prywatnych rozmowach lub przy pracy nad wersjami roboczymi, gdy podgrupa jest zbędna.
+W sekcji **Bezpośrednie** wybierz **Nowy wątek bezpośredni**, aby rozpocząć prywatną rozmowę. Jeśli któraś z twoich grup ma skonfigurowane szablony dla bezpośrednich wątków, Loomio pozwoli ci wybrać między pustym wątkiem a tymi szablonami; w przeciwnym razie od razu otworzy formularz bezpośredniego wątku. Możesz też otworzyć **Osoby** w widoku **Wszystkie grupy** i wybrać **Bezpośredni wątek** obok imienia i nazwiska danej osoby.
 
-![Formularz dyskusji bezpośredniej bez wybranej grupy, z osobą Ryan Tane w polu Zaproś](direct-discussion-example.png)
+Formularz bezpośredniego wątku umieszcza pole **Zaproś** na górze i pomija wybór grupy, dzięki czemu prywatne wiadomości nie mogą zostać przypadkowo opublikowane w grupie. Dodaj osoby lub adresy e-mail w polu **Zaproś**, aby wybrać, kto może przeglądać wątek i brać w nim udział. Nadal możesz dodawać [tagi](/en/user_manual/discussions/tags) i filtrować bezpośrednie wątki według tagów.
 
-Otwórz **Wszystkie grupy** i wybierz **Bezpośrednie** w widoku **Wątki** (lub wybierz liczbę bezpośrednich wątków na karcie **Wątki**), aby zobaczyć swoje dyskusje bezpośrednie. Następnie wybierz **Nowy wątek**, aby rozpocząć dyskusję bezpośrednią. Możesz też otworzyć **Osoby** w widoku **Wszystkie grupy** i wybrać **Bezpośredni wątek** obok imienia i nazwiska danej osoby.
+Bezpośrednie wątki obsługują te same komentarze, ankiety i narzędzia formatowania co wątki grupowe. Sprawdzają się w prywatnych rozmowach, przy bezpośrednim kontakcie z kimś lub podczas opracowywania pomysłów przed udostępnieniem ich grupie.
 
-Ankieta bezpośrednia jest widoczna tylko dla zaproszonych osób. Po jej utworzeniu skorzystaj z opcji [Zarządzaj głosującymi](/en/user_manual/polls/manage_voters), aby zaprosić osoby lub dodać adresy e-mail.
+![Formularz bezpośredniego wątku z osobą Ryan Tane w polu Zaproś i bez wyboru grupy](direct-discussion-example.png)
 
-![Filtr Bezpośrednie w widoku Wszystkie grupy pokazujący dyskusje bezpośrednie](direct-discussion-sidebar.png)
+Aby rozpocząć samodzielną ankietę bezpośrednią, otwórz **Ankiety** w sekcji **Bezpośrednie** i wybierz **Nowa ankieta bezpośrednia**. Ankieta bezpośrednia jest widoczna tylko dla zaproszonych osób. Po jej utworzeniu skorzystaj z opcji [Zarządzaj głosującymi](/en/user_manual/polls/manage_voters), aby zaprosić osoby lub dodać adresy e-mail.
+
+![Sekcja Bezpośrednie na pasku bocznym pokazująca bezpośrednie wątki](direct-discussion-sidebar.png)
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Przenieś dyskusję bezpośrednią do grupy
+## Przenieś bezpośredni wątek do grupy
 
 Jeśli prywatna rozmowa lub wersja robocza rozwinie się w temat dla grupy, możesz później przenieść ją do grupy lub podgrupy. Zobacz [Przenieś wątek](/en/user_manual/discussions/using_discussions/#move-a-thread).

@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 91ceec48c5d29a37
-  search: d732652aa055d9a2
-  search-tips: 4ee584b355c69c25
-  filter-discussions: d68e5cb2864afa2c
+  search: c5f6bc08172cae59
+  search-tips: fd1452a31fa1b9e7
+  filter-discussions: 4c65bed5027fa32d
   category-tags: 31ac75de3cf1a6a4
   unread-discussions: 473dd3edf3cc3674
   polls-awaiting-your-vote: f01b1b3f4219c4a5
   bookmarks: d733891b082a2941
 generated:
   introduction: ef1cc61b59c4dc32
-  search: b005f93bea9c10c8
-  search-tips: b161c51ba85af410
-  filter-discussions: d40893fa223c000f
+  search: cd678b62dd637103
+  search-tips: d2755b83f7ce31d3
+  filter-discussions: 17f5a4355aadbaec
   category-tags: 69944c88039e1949
   unread-discussions: '091c4df6e5bcb624'
   polls-awaiting-your-vote: 27593a208f1619c1
@@ -20,7 +20,7 @@ generated:
 title: Turinio paieška
 title_source: 11acd4c6010fc176
 title_generated: 0dc8bbe02554814f
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/finding-content.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -37,13 +37,14 @@ translated:
 
 ## Paieška
 
-Pasirink **Ieškoti** piktogramą filtrų juostoje puslapyje **Visos grupės**, bet kuriame grupės puslapyje arba žmogaus profilio puslapyje, kad galėtum ieškoti tiesiogiai neišeinant iš puslapio. Įvesk žodį ar frazę — pavyzdžiui, **regata** — kad pamatytum paryškintus rezultatus pačiame sąraše, ir pasirink **×** (arba paspausk Escape), kad uždarytum paiešką ir grįžtum į visą sąrašą.
+Pasirink **Ieškoti** piktogramą filtrų juostoje puslapyje **Visos grupės**, **Tiesioginės**, bet kuriame grupės puslapyje arba žmogaus profilio puslapyje, kad galėtum ieškoti tiesiogiai neišeinant iš puslapio. Įvesk žodį ar frazę — pavyzdžiui, **regata** — kad pamatytum paryškintus rezultatus pačiame sąraše, ir pasirink **×** (arba paspausk Escape), kad uždarytum paiešką ir grįžtum į visą sąrašą.
 
 ![Tiesioginės paieškos rezultatai, kuriuose paryškinti žodžio „regata“ atitikmenys grupės gijose](search_strategy.png)
 
 Paieška atsižvelgia į šiuo metu atidarytą puslapį ir nustatytus filtrus:
 
-- Puslapyje **Visos grupės** paieška apima visas grupes ir tiesiogines diskusijas, kurias gali pasiekti (arba tik **Tiesiogines** gijas, kai šis filtras įjungtas).
+- Puslapyje **Visos grupės** paieška apima visas grupes, kurias gali pasiekti.
+- Puslapyje **Tiesioginės** paieška apima tavo tiesiogines gijas ir tiesiogines apklausas.
 - Grupės puslapyje paieška apima tą grupę ir atsižvelgia į pasirinkimą **Pogrupiai**.
 - Žmogaus profilio puslapyje paieška apima to žmogaus matomą veiklą, gijas arba apklausas ir atsižvelgia į pasirinktą grupę.
 
@@ -56,14 +57,14 @@ Ieškant skiltyje **Gijos** arba **Veikla**, randami diskusijų pavadinimai, kon
 - Pradėk nuo vieno ar dviejų konkrečių žodžių iš pavadinimo arba turinio.
 - Paieška atitinka žodžio pradžią, todėl dalinis žodis, pavyzdžiui, **regat**, gali atitikti žodį **regata**.
 - Paieška atpažįsta nedideles rašybos klaidas, kai užklausa pateikia mažai rezultatų.
-- Derink paiešką su filtrų juostoje esančiais filtrais **Pogrupiai**, **Tiesioginės** arba **Žymos**, arba naudok turinio tipo meniu (**Visas turinys**, **Gijos**, **Komentarai**, **Apklausos**, **Balsai**, **Išvados**), kuris pasirodo ieškant.
+- Derink paiešką su filtrų juostoje esančiais filtrais **Pogrupiai** arba **Žymos**, arba naudok turinio tipo meniu (**Visas turinys**, **Gijos**, **Komentarai**, **Apklausos**, **Balsai**, **Išvados**), kuris pasirodo ieškant.
 - Pagal numatytuosius nustatymus rezultatai rikiuojami pradedant nuo **Naujausi**. Naudok rikiavimo meniu rezultatų apačioje, kad perjungtum į **Geriausias atitikmuo** arba **Seniausi**.
 
 <!-- translation-section: filter-discussions -->
 
 ## Diskusijų filtravimas
 
-Grupės puslapyje **Gijos** gali filtruoti gijas pagal užrakinimo būseną, neskaitytą veiklą, kategorijos žymą arba pogrupį (pasirenkant **Tik ši grupė**, **Mano pogrupiai** arba **Visi pogrupiai**). Puslapyje **Visos grupės** taip pat gali filtruoti pagal **Neskaitytos**, **Tiesioginės** ir kategorijos žymą arba naudoti **Paiešką**, kad susiaurintum sąrašą.
+Grupės puslapyje **Gijos** gali filtruoti gijas pagal užrakinimo būseną, neskaitytą veiklą, kategorijos žymą arba pogrupį (pasirenkant **Tik ši grupė**, **Mano pogrupiai** arba **Visi pogrupiai**). Puslapiuose **Visos grupės** ir **Tiesioginės** gali filtruoti pagal užrakinimo būseną, **Neperskaityta** ir kategorijos žymą arba naudoti **Ieškoti**, kad susiaurintum sąrašą.
 
 <!-- translation-section: category-tags -->
 

@@ -18,7 +18,7 @@ module Dev::Scenarios::Profile
 
   def setup_deactivated_user
     patrick.update(deactivated_at: 1.day.ago)
-    redirect_to "/dashboard"
+    redirect_to "/groups"
   end
 
   def setup_user_reactivation_email

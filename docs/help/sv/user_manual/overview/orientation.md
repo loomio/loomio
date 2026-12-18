@@ -3,8 +3,8 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  all-groups: 580fda3e4cc7311d
-  sidebar: 97c851c192c54755
+  all-groups: 1008ac0506fcdd1d
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   mobile-navigation: 2be6c40d260c3dd1
@@ -13,8 +13,8 @@ generated:
   introduction: de56f07700524b02
   group-page: c3c1c7dba61e961f
   tabs: b12e259f3d53c01b
-  all-groups: e2d70e101b3cc074
-  sidebar: b027226ade401453
+  all-groups: 443e07eb25a657dc
+  sidebar: 06bc6cf203a3e7aa
   user-settings: bf89e3eb30d93c76
   notifications: 76bb0916ad04962c
   mobile-navigation: b793833e0f963420
@@ -22,7 +22,7 @@ generated:
 title: Snabbtur
 title_source: c41a33370cd580dd
 title_generated: 7f1084279dc48407
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -63,7 +63,7 @@ Se [Hitta innehåll](/en/user_manual/overview/finding-content) för hjälp med s
 
 ## Alla grupper
 
-Välj **Alla grupper** i sidofältet för att se ditt arbete i alla grupper du tillhör. Här finns samma navigeringskort som på en gruppsida: **Trådar** (inklusive olästa trådar och direkta trådar), **Omröstningar**, **Personer** (en sökbar lista över personer du delar grupper med, där du ser vilka som nyligen var online), **Filer**, **Uppgifter** och **Bokmärken**.
+Välj **Alla grupper** i sidofältet för att se ditt arbete i alla grupper du tillhör. Här finns samma navigeringskort som på en gruppsida: **Trådar**, **Omröstningar**, **Personer** (en sökbar lista över personer du delar grupper med, där du ser vilka som nyligen var online), **Filer**, **Uppgifter** och **Bokmärken**. Privata [direkta trådar](/en/user_manual/discussions/direct_discussions) och direkta omröstningar finns separat under **Direkt** i sidofältet.
 
 ![Översikten Alla grupper som visar trådar i All Hands Sailing Club och dess undergrupper](all_groups.png)
 
@@ -75,7 +75,7 @@ Välj **Alla grupper** i sidofältet för att se ditt arbete i alla grupper du t
 
 ![Vänster sidofält med Alla grupper, All Hands Sailing Club och dess undergrupper](sidebar.png)
 
-Använd sidofältet för att växla mellan **Alla grupper**, dina grupper och undergrupper och för att starta en ny grupp eller undergrupp. När sidofältet är stängt väljer du gruppnamnet (eller **Alla grupper**) högst upp på sidan för att byta grupp eller starta en ny grupp. Sidofältet länkar också till användarhandboken och supporten.
+Använd sidofältet för att växla mellan **Alla grupper**, **Direkt** och dina grupper och undergrupper, eller för att starta en ny grupp eller undergrupp. När sidofältet är stängt väljer du gruppnamnet (eller **Alla grupper** / **Direkt**) högst upp på sidan för att byta vy eller starta en ny grupp. Sidofältet länkar också till användarhandboken och supporten.
 
 <!-- translation-section: user-settings -->
 

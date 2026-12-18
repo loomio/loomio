@@ -1,6 +1,6 @@
 ---
 title: クイックツアー
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/overview/orientation.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,22 +9,22 @@ sections:
   introduction: ecd0fe0598db0af5
   group-page: 827b8f02bbbb4e12
   tabs: 3e202c9986a049e9
-  sidebar: 97c851c192c54755
+  sidebar: 135f180f99317b4a
   user-settings: 1c5fb03d2055db07
   notifications: 8fe98cfe0f6c132e
   what-to-do-next: 2946260092e30e4e
   mobile-navigation: 2be6c40d260c3dd1
-  all-groups: 580fda3e4cc7311d
+  all-groups: 1008ac0506fcdd1d
 generated:
   introduction: d4659fdd2080dd0f
   group-page: 4d7d968142bfb526
   tabs: 131870ce2cda8a89
-  sidebar: 5343ff2359b89c8b
+  sidebar: 6eeba12aedaa6485
   user-settings: 19f81693bca7a974
   notifications: 36841fc36447dcbd
   what-to-do-next: bd778b745000029e
   mobile-navigation: 286664927b533c70
-  all-groups: 4fb79f65daa0db85
+  all-groups: c736cd87e2d608da
 title_source: c41a33370cd580dd
 title_generated: 3c52848186e9f407
 ---
@@ -63,7 +63,7 @@ title_generated: 3c52848186e9f407
 
 ## すべてのグループ
 
-サイドバーで**すべてのグループ**を選択すると、所属するすべてのグループの活動を確認できます。グループページと同じナビゲーションカードがあり、**スレッド**（未読のスレッドやダイレクトスレッドを含みます）、**アンケート**、**ユーザー**（同じグループに所属する人を検索できる一覧で、最近オンラインだった人も確認できます）、**ファイル**、**タスク**、**ブックマーク**が表示されます。
+サイドバーで**すべてのグループ**を選択すると、所属するすべてのグループの活動を確認できます。グループページと同じナビゲーションカードがあり、**スレッド**、**アンケート**、**ユーザー**（同じグループに所属する人を検索できる一覧で、最近オンラインだった人も確認できます）、**ファイル**、**タスク**、**ブックマーク**が表示されます。非公開の[ダイレクトスレッド](/en/user_manual/discussions/direct_discussions)やダイレクトアンケートは、サイドバーの**ダイレクト**に別途表示されます。
 
 ![All Hands Sailing Clubとそのサブグループのスレッドが表示されたすべてのグループのダッシュボード](all_groups.png)
 
@@ -75,7 +75,7 @@ title_generated: 3c52848186e9f407
 
 ![すべてのグループ、All Hands Sailing Club、およびそのサブグループが一覧表示された左側のサイドバー](sidebar.png)
 
-サイドバーでは、**すべてのグループ**、所属するグループやサブグループを切り替えたり、新しいグループやサブグループを作成したりできます。サイドバーが閉じているときは、ページ上部のグループ名（または**すべてのグループ**）を選択して、グループを切り替えたり、新しいグループを作成したりできます。サイドバーには、ユーザーマニュアルやサポートへのリンクもあります。
+サイドバーでは、**すべてのグループ**、**ダイレクト**、所属するグループやサブグループを切り替えたり、新しいグループやサブグループを作成したりできます。サイドバーが閉じているときは、ページ上部のグループ名（または**すべてのグループ** / **ダイレクト**）を選択して、スペースを切り替えたり、新しいグループを作成したりできます。サイドバーには、ユーザーマニュアルやサポートへのリンクもあります。
 
 <!-- translation-section: user-settings -->
 

@@ -1,6 +1,6 @@
 ---
 title: Beszélgetés indítása
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: a63d97ce0769d612
   new-discussion: 5290007b96489f3e
-  group: 661132c76015862d
+  group: 19ca53e1c38ddfbe
   invite-and-notify: 29da3abdf146937a
   tags: 9effa3e99d4e1969
   title: 49d656f0c67ef961
@@ -49,10 +49,10 @@ A Loomio megjeleníti a csoportod [beszélgetéssablonjait](/en/user_manual/disc
 
 ### Csoport
 
-Ellenőrizd, hogy a megfelelő csoport vagy alcsoport van-e kiválasztva. A csoport minden tagja láthatja a beszélgetést. Másik csoportban vagy csoport nélküli [közvetlen beszélgetésként](/en/user_manual/discussions/direct_discussions/) is elindíthatod.
+Ellenőrizd, hogy a megfelelő csoport vagy alcsoport van-e kiválasztva. A csoport minden tagja láthatja a beszélgetést. Átválthatsz egy másik csoportra is, amelynek tagja vagy.
 
 >[!Tip]
->Ha még nem szeretnéd megosztani a beszélgetést a csoportoddal, indítsd el közvetlen beszélgetésként. Később áthelyezheted a csoportodba.
+>Ha még nem szeretnéd megosztani a beszélgetést a csoportoddal, indíts privát [közvetlen beszélgetést](/en/user_manual/discussions/direct_discussions/) az oldalsáv **Közvetlen** menüpontjából. Később áthelyezheted a csoportodba.
 
 <!-- translation-section: invite-and-notify -->
 

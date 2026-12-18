@@ -252,13 +252,18 @@ const closingSoonItems = computed(() => pollReminderItems(t));
 const optionFormat = computed(() => props.poll.pollOptionNameFormat);
 const hasOptionIcon = computed(() => props.poll.config().has_option_icon);
 
+const isDirect = computed(() => !props.poll.topicId && !props.poll.groupId);
+
 const groupItems = computed(() => {
-  return [
-    {title: I18n.global.t('discussion_form.none_direct_discussion'), value: null}
-  ].concat(Session.user().groups().filter(g => PollAbility.canCreateInGroup(g)).map(g => ({
+  const groups = Session.user().groups().filter(g => PollAbility.canCreateInGroup(g));
+  const selectedGroup = props.poll.groupId && props.poll.group();
+  if (selectedGroup && !groups.some(group => group.id === selectedGroup.id)) {
+    groups.push(selectedGroup);
+  }
+  return groups.map(g => ({
     title: g.fullName,
     value: g.id
-  })));
+  }));
 });
 
 // Lifecycle
@@ -293,11 +298,17 @@ v-form.poll-common-form(ref="form" @submit.prevent="submit")
   poll-template-info-panel.mb-4(v-if="pollTemplate" :poll-template="pollTemplate")
 
   v-select.poll-common-form__group-select(
-    v-if="!poll.topicId"
+    v-if="!poll.topicId && !isDirect"
     v-model="poll.groupId"
     :items="groupItems"
     :label="t('common.group')"
   )
+  v-alert.poll-common-form__direct-hint.mb-4(
+    v-if="isDirect && !poll.id"
+    type="info"
+    variant="tonal"
+    density="compact"
+  ) {{ t('discussion_form.direct_thread_hint') }}
 
   v-text-field.poll-common-form-fields__title.mb-2(
     type='text'

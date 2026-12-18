@@ -1,14 +1,14 @@
 ---
 sections:
-  introduction: e78bf42d8c8f4cb6
-  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
+  introduction: 6050e5135815c165
+  contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 6bcfd36a78a88a0d
-  contacting-someone-via-a-direct-discussion: 74f042f94aa80ece
-title: Direkte diskussioner
-title_source: ccfab058f1f7c146
-title_generated: f9f5fc39d3fbd8ec
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  introduction: 807a19d7504cb677
+  contacting-someone-via-a-direct-discussion: 72403e1835e70431
+title: Direkte tråde
+title_source: 565588ff02b16f9f
+title_generated: 18d987ede215be84
+source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,24 +17,26 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Direkte diskussioner
+# Direkte tråde
 
-En direkte diskussion er en privat tråd for bestemte personer. Den tilhører ikke en gruppe, og de inviterede behøver ikke at være med i nogen Loomio-gruppe.
+Brug en direkte tråd til at kontakte bestemte personer privat. Det er kun dig og de personer, du inviterer, der har adgang. Fordi en direkte tråd ikke tilhører nogen gruppe, kan gruppemedlemmer og gruppeadmins ikke se den, medmindre de er inviteret, og de inviterede behøver ikke at være med i nogen Loomio-gruppe.
 
-Tilføj personer eller e-mailadresser i feltet **Inviter** for at vælge, hvem der kan se og deltage.
+Vælg **Direkte** i sidepanelet (eller i gruppevælgeren øverst på siden, når sidepanelet er lukket) for at se dine direkte tråde og direkte afstemninger. Direkte tråde og afstemninger holdes adskilt fra **Alle grupper** og har deres egne tællere for ulæste og stemmer.
 
-Direkte diskussioner understøtter de samme kommentarer, afstemninger og formateringsværktøjer som gruppediskussioner. De egner sig til private samtaler eller udkast, når der ikke er behov for en undergruppe.
+Vælg **Ny direkte tråd** fra **Direkte** for at starte en privat samtale. Hvis nogen af dine grupper har konfigureret skabeloner til direkte tråde, lader Loomio dig vælge mellem en tom tråd og disse skabeloner; ellers åbner formularen til direkte tråde med det samme. Du kan også åbne **Personer** under **Alle grupper** og vælge **Direkte tråd** ud for en persons navn.
 
-![En formular til en direkte diskussion uden en valgt gruppe og med Ryan Tane i feltet Inviter](direct-discussion-example.png)
+Formularen til direkte tråde placerer **Inviter** øverst og udelader gruppevælgeren, så private beskeder ikke kan slås op i en gruppe ved en fejl. Tilføj personer eller e-mailadresser i **Inviter** for at vælge, hvem der kan se og deltage. Du kan stadig tilføje [tags](/en/user_manual/discussions/tags) og filtrere direkte tråde efter tag.
 
-Åbn **Alle grupper**, og vælg **Direkte** under **Tråde** (eller vælg antallet af direkte diskussioner på kortet **Tråde**) for at se dine direkte diskussioner. Vælg derefter **Ny tråd** for at starte en direkte diskussion. Du kan også åbne **Personer** under **Alle grupper** og vælge **Direkte tråd** ud for en persons navn.
+Direkte tråde understøtter de samme kommentarer, afstemninger og formateringsværktøjer som gruppetråde. De egner sig godt til private samtaler, til at kontakte nogen direkte eller til at udarbejde idéer, før de deles med en gruppe.
 
-En direkte afstemning er kun synlig for de personer, du inviterer. Når du har oprettet den, kan du bruge [Administrer vælgere](/en/user_manual/polls/manage_voters) til at invitere personer eller e-mailadresser.
+![En formular til en direkte tråd med Ryan Tane i feltet Inviter og uden gruppevælger](direct-discussion-example.png)
 
-![Filteret Direkte under Alle grupper, som viser direkte diskussioner](direct-discussion-sidebar.png)
+For at starte en enkeltstående direkte afstemning skal du åbne **Afstemninger** under **Direkte** og vælge **Ny direkte afstemning**. En direkte afstemning er kun synlig for de personer, du inviterer. Når du har oprettet den, kan du bruge [Administrer vælgere](/en/user_manual/polls/manage_voters) til at invitere personer eller e-mailadresser.
+
+![Direkte i sidepanelet, som viser direkte tråde](direct-discussion-sidebar.png)
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Flyt en direkte diskussion til en gruppe
+## Flyt en direkte tråd til en gruppe
 
 Hvis en privat samtale eller et udkast udvikler sig til et emne for en gruppe, kan du senere flytte tråden til en gruppe eller undergruppe. Se [Flyt en tråd](/en/user_manual/discussions/using_discussions/#move-a-thread).

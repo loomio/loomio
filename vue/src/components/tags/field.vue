@@ -5,14 +5,20 @@ import { VAutocomplete, VCombobox } from 'vuetify/components';
 import { uniq } from 'lodash-es';
 import TagAbility from '@/shared/abilities/tag_ability';
 
-const { model, template } = defineProps({ model: Object, template: Boolean });
+const { model, template, templateGroup = null } = defineProps({
+  model: Object,
+  template: Boolean,
+  templateGroup: Object
+});
 const { t } = useI18n();
+
+const tagGroup = computed(() => (model.groupId ? model.group() : templateGroup));
 
 // Memberships and group permissions can arrive after the form mounts. Read
 // from the record store so the field uses the same permissions as the server.
 const items = computed(() => {
   if (template) { return []; }
-  return uniq(model.group().tags().map(tag => tag.name));
+  return tagGroup.value ? uniq(tagGroup.value.tags().map(tag => tag.name)) : [];
 });
 
 const canCreateTags = computed(() => {
@@ -22,7 +28,7 @@ const canCreateTags = computed(() => {
 
 function colorFor(name) {
   if (template) { return; }
-  return model.group().tags().find(tag => tag.name === name)?.color;
+  return tagGroup.value?.tags().find(tag => tag.name === name)?.color;
 }
 </script>
 

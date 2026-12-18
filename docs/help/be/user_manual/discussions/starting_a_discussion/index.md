@@ -1,6 +1,6 @@
 ---
 title: Пачаць дыскусію
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
 source_file: docs/help/en/user_manual/discussions/starting_a_discussion/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -8,7 +8,7 @@ translated:
 sections:
   introduction: c5b9b07369869d1a
   new-discussion: 1be988e3b71140c6
-  group: b130915850624908
+  group: e787e51c1e94fea2
   invite-and-notify: b91e82b1357b88e8
   tags: 15916c7c3259c62c
   title: 8d833a29778beb12
@@ -16,7 +16,7 @@ sections:
 generated:
   introduction: fed5259d8a76631e
   new-discussion: 78fdd4f626344727
-  group: 4859d0a4fedefa36
+  group: edf0a253f8a97e63
   invite-and-notify: 690c10658aba4e9f
   tags: 5e3d6244fb562620
   title: 6c969219b623a3bf
@@ -49,10 +49,10 @@ Loomio паказвае [шаблоны абмеркаванняў](/en/user_man
 
 ### Група
 
-Праверце, ці выбрана патрэбная група або падгрупа. Усе ўдзельнікі гэтай групы могуць бачыць абмеркаванне. Вы таксама можаце пачаць абмеркаванне ў іншай групе або як [прамое абмеркаванне](/en/user_manual/discussions/direct_discussions/) без групы.
+Праверце, ці выбрана патрэбная група або падгрупа. Усе ўдзельнікі гэтай групы могуць бачыць абмеркаванне. Вы таксама можаце пераключыцца на іншую групу, у якой вы ўдзельнічаеце.
 
 >[!Tip]
->Калі вы яшчэ не гатовыя падзяліцца абмеркаваннем са сваёй групай, пачніце яго як прамое абмеркаванне. Пазней вы зможаце перанесці яго ў сваю групу.
+>Калі вы яшчэ не гатовыя падзяліцца абмеркаваннем са сваёй групай, пачніце прыватнае [прамое абмеркаванне](/en/user_manual/discussions/direct_discussions/) ў раздзеле **Прамыя** на бакавой панэлі. Пазней вы зможаце перанесці яго ў сваю групу.
 
 <!-- translation-section: invite-and-notify -->
 

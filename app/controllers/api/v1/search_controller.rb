@@ -8,6 +8,7 @@ class Api::V1::SearchController < Api::V1::RestfulController
       rel = PgSearch::Document.all
     elsif group_or_org_id.blank?
       rel = PgSearch::Document.where("group_id IN (:group_ids) OR topic_id in (:topic_ids)", group_ids: group_ids, topic_ids: guest_topic_ids)
+      rel = rel.where.not(group_id: nil) if params[:exclude_direct].present?
     elsif group_or_org_id.to_i == 0
       direct_topic_ids = Topic.where(id: guest_topic_ids, group_id: nil).pluck(:id)
       rel = PgSearch::Document.where(topic_id: direct_topic_ids)

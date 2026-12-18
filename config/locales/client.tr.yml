@@ -1007,6 +1007,10 @@ tr:
     recommended_poll_templates: Önerilen anket şablonları
     edit_discussion_context: Tartışma bağlamını düzenle
     tags_field_moved: Etiketler taşındı. Lütfen konu başlığının sağında, konu sayfasının sağ üst köşesindeki etiket simgesine tıklayın.
+    direct_thread_hint: Yalnızca size ve davet ettiğiniz kişilere görünür. Hiçbir grupta görünmez.
+    start_direct_thread: Doğrudan ileti dizisi başlat
+    new_direct_thread_title: Doğrudan ileti dizisi başlat
+    edit_direct_thread: Doğrudan ileti dizisini düzenle
   announcement:
     send_discussion: Konuyu gönder
     send_group: İnsanları %{name}'ye davet edin
@@ -2277,6 +2281,7 @@ tr:
     no_threads_found_that_match_your_query_or_filters: Sorgunuza veya filtrelerinize uyan hiçbir konu bulunamadı.
     no_threads_found_that_match_your_filters: Filtrelerinize uyan hiçbir konu bulunamadı.
     new_thread: Yeni ileti dizisi
+    new_direct_thread: Yeni doğrudan ileti dizisi
   members_panel:
     bot: Bot
     no_results: Üye bulunamadı
@@ -2325,6 +2330,7 @@ tr:
     closed: Kapalı
     need_vote: Oy Gerekiyor
     no_polls: Anket bulunamadı
+    new_direct_poll: Yeni doğrudan anket
   group_files_panel:
     no_files: Hiçbir dosya bulunamadı
     filename: Dosya adı
@@ -3176,6 +3182,7 @@ tr:
     these_are_templates: Bunlar grubunuzdaki tartışma şablonlarıdır.
     start_a_new_discussion: Yeni bir tartışma başlatın
     browse_example_make_a_copy_hint: Örneği başlangıç noktası olarak kullanarak yeni bir tartışma şablonu oluşturmak için <b>kopyala simgesine tıklayın</b> .
+    start_a_direct_thread: Doğrudan ileti dizisi başlat
   context_panel:
     thread_status:
       pinned: Bu tartışma sabitlendi. Tüm kullanıcılar için grubun tartışma listesinin en üstünde kalacak.

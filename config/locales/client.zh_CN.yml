@@ -1010,6 +1010,7 @@ zh_CN:
     these_are_templates: 这些是你们小组的讨论模板。
     start_a_new_discussion: 发起新的讨论
     browse_example_make_a_copy_hint: "<b>点击复制图标</b>，以示例为起点，创建新的讨论模板。"
+    start_a_direct_thread: 发起私人帖子
   discussion_form:
     none_invite_only_discussion: 无（仅限受邀者参与讨论）
     new_discussion_template: 新讨论模板
@@ -1052,6 +1053,10 @@ zh_CN:
     recommended_poll_templates: 推荐的投票模板
     edit_discussion_context: 编辑讨论背景
     tags_field_moved: 标签位置已更改。请点击帖子页面右上角、讨论标题右侧的标签图标。
+    direct_thread_hint: 仅您和您邀请的人可见。不会出现在任何群组中。
+    start_direct_thread: 发起私人帖子
+    new_direct_thread_title: 发起私人帖子
+    edit_direct_thread: 编辑私人帖子
   announcement:
     send_discussion: 发送帖子
     send_group: 邀请人们加入 %{name}
@@ -2391,6 +2396,7 @@ zh_CN:
     no_threads_found_that_match_your_query_or_filters: 未找到符合您的查询或筛选条件的帖子
     no_threads_found_that_match_your_filters: 未找到符合您筛选条件的帖子
     new_thread: 新建帖子
+    new_direct_thread: 新建私人帖子
   members_panel:
     email_rejected: 邮件被拒
     email_rejected_meaning: 发送到此地址的邮件已被退回或被标记为垃圾邮件。我们将不再向此地址发送邮件。
@@ -2439,6 +2445,7 @@ zh_CN:
     closed: 关闭
     need_vote: 需要投票
     no_polls: 未找到投票
+    new_direct_poll: 新建私人投票
   group_files_panel:
     no_files: 未找到文件
     filename: 文件名

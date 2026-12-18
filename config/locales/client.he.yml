@@ -1007,6 +1007,10 @@ he:
     recommended_poll_templates: תבניות מומלצות לסקר
     edit_discussion_context: עריכת הקשר של הדיון
     tags_field_moved: התגיות הועברו. לחצו על סמל התגית בפינה הימנית העליונה של דף השרשור, מימין לכותרת הדיון.
+    direct_thread_hint: גלוי רק ליוצרי השרשור ולאנשים שיוזמנו. לא יופיע באף קבוצה.
+    start_direct_thread: התחלת שרשור ישיר
+    new_direct_thread_title: התחלת שרשור ישיר
+    edit_direct_thread: עריכת שרשור ישיר
   announcement:
     send_discussion: שלח שרשור
     send_group: הזמן אנשים ל-%{name}
@@ -2296,6 +2300,7 @@ he:
     no_threads_found_that_match_your_query_or_filters: לא נמצאו שרשורים התואמים את השאילתה או המסננים שלך
     no_threads_found_that_match_your_filters: לא נמצאו שרשורים התואמים את המסננים שלך
     new_thread: שרשור חדש
+    new_direct_thread: שרשור ישיר חדש
   members_panel:
     bot: בוט
     no_results: לא נמצאו חברים
@@ -2344,6 +2349,7 @@ he:
     closed: סגור
     need_vote: צריך הצבעה
     no_polls: לא נמצאו סקרים
+    new_direct_poll: סקר ישיר חדש
   group_files_panel:
     no_files: לא נמצאו קבצים
     filename: שם קובץ
@@ -3198,6 +3204,7 @@ he:
     these_are_templates: אלו הן תבניות הדיון בקבוצה שלכם.
     start_a_new_discussion: התחל דיון חדש
     browse_example_make_a_copy_hint: "<b>לחץ על סמל ההעתקה</b> כדי ליצור תבנית דיון חדשה, תוך שימוש בדוגמה כנקודת התחלה."
+    start_a_direct_thread: התחלת שרשור ישיר
   context_panel:
     thread_status:
       pinned: דיון זה הוצמד. הוא יישאר בראש רשימת הדיונים של הקבוצה עבור כל המשתמשים.

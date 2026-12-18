@@ -22,7 +22,7 @@ const groups = computed(() => {
     return {
       title: group.name,
       disabled: false,
-      to: group.id ? LmoUrlService.route({model: group}) : '/dashboard/direct_discussions'
+      to: group.id ? LmoUrlService.route({model: group}) : '/direct'
     };
   });
 });

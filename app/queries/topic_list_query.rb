@@ -14,6 +14,7 @@ class TopicListQuery
       or_subgroups: %w[all mine].include?(params[:subgroups]) || target_group&.is_subgroup?,
       group_ids: group_ids,
       only_direct: params.has_key?(:direct),
+      exclude_direct: params.has_key?(:exclude_direct),
       only_unread: params.has_key?(:unread)
     ).with_topicable
     records = apply_sort(records)

@@ -310,7 +310,7 @@ module Dev::Scenarios::AllHandsSailing
     sign_in jo
     case params[:view]
     when "event" then redirect_to poll_path(meeting_poll)
-    when "dashboard" then redirect_to "/dashboard/calendar"
+    when "dashboard" then redirect_to "/groups/calendar"
     when "features" then redirect_to "/#{group.handle}/settings/features"
     when "group" then redirect_to group_path(group)
     else redirect_to "/#{group.handle}/calendar"
@@ -584,8 +584,8 @@ module Dev::Scenarios::AllHandsSailing
     sign_in ctx[:jo]
     case params[:view]
     when "thread" then redirect_to discussion_path(discussion)
-    when "dashboard" then redirect_to "/dashboard"
-    else redirect_to "/dashboard/direct_discussions"
+    when "dashboard" then redirect_to "/groups"
+    else redirect_to "/direct"
     end
   end
 

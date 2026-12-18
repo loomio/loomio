@@ -534,7 +534,7 @@ function openBatchRevoke() {
             onComplete: (data) => {
               clear();
               if (data?.meta?.removed_self) {
-                router.push('/dashboard');
+                router.push('/groups');
               } else {
                 refresh();
               }

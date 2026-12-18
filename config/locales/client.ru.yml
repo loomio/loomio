@@ -1007,6 +1007,10 @@ ru:
     recommended_poll_templates: Рекомендуемые шаблоны опросов
     edit_discussion_context: Редактировать контекст обсуждения
     tags_field_moved: Теги перемещены. Щелкните значок тега в правом верхнем углу страницы темы, справа от заголовка обсуждения.
+    direct_thread_hint: Видна только вам и тем, кого вы пригласите. Не появится ни в одной группе.
+    start_direct_thread: Начать личную ветку
+    new_direct_thread_title: Начать личную ветку
+    edit_direct_thread: Изменить личную ветку
   announcement:
     send_discussion: Отправить тему
     send_group: Пригласить людей в %{name}
@@ -2277,6 +2281,7 @@ ru:
     no_threads_found_that_match_your_query_or_filters: Не найдено ни одной темы, соответствующей вашему запросу или фильтрам.
     no_threads_found_that_match_your_filters: Соответствующие вашим фильтрам темы не найдены.
     new_thread: Новая ветка
+    new_direct_thread: Новая личная ветка
   members_panel:
     bot: Бот
     no_results: Участники не найдены
@@ -2325,6 +2330,7 @@ ru:
     closed: Закрыто
     need_vote: Нужно проголосовать
     no_polls: Опросов не найдено
+    new_direct_poll: Новый личный опрос
   group_files_panel:
     no_files: Файлов не найдено
     filename: Имя файла
@@ -3179,6 +3185,7 @@ ru:
     these_are_templates: Это шаблоны для обсуждений в вашей группе.
     start_a_new_discussion: Начать новое обсуждение
     browse_example_make_a_copy_hint: "<b>Нажмите на значок копирования</b> , чтобы создать новый шаблон обсуждения, используя пример в качестве отправной точки."
+    start_a_direct_thread: Начать личную ветку
   context_panel:
     thread_status:
       pinned: Это обсуждение закреплено. Оно останется вверху списка обсуждений группы для всех пользователей.
