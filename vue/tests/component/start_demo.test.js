@@ -39,7 +39,7 @@ vi.mock('vue-router', () => ({
 }));
 
 import SidebarHelp from '@/components/sidebar/help.vue';
-import DashboardWelcome from '@/components/dashboard/welcome.vue';
+import HomeWelcome from '@/components/home/welcome.vue';
 import DemoVoteModal from '@/components/poll/common/demo_vote_modal.vue';
 
 function createTestI18n() {
@@ -86,8 +86,8 @@ describe('demo clone requests', () => {
     });
   });
 
-  it('sends selected market in params from DashboardWelcome', async () => {
-    const wrapper = shallowMount(DashboardWelcome, {
+  it('sends selected market in params from HomeWelcome', async () => {
+    const wrapper = shallowMount(HomeWelcome, {
       global: {
         plugins: [createTestI18n()],
         stubs: {
