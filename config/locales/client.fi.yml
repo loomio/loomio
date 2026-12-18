@@ -43,6 +43,7 @@ fi:
     progress_label: "{done} / {total} tehty"
     task_placeholder: Lisää kohta ({'@'}mainitse osoittaaksesi, VVVV-KK-PP muistutusta varten)
     set_reminder: Aseta muistutus
+    reminder_date_tooltip: Tänä päivänä lähetetään muistutus kaikille nimetyille henkilöille
   templates:
     template_gallery: Malli galleria
     title_template: "%{title} Malli"

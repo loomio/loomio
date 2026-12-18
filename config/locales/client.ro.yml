@@ -43,6 +43,7 @@ ro:
     progress_label: "{done} din {total} finalizate"
     task_placeholder: Adaugă un element ({'@'}mențiune pentru atribuire, AAAA-LL-ZZ pentru memento)
     set_reminder: Setează memento
+    reminder_date_tooltip: Un memento va fi trimis la această dată tuturor persoanelor asignate
   templates:
     template_gallery: Galerie de șabloane
     title_template: Șablon %{title}

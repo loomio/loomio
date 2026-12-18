@@ -43,6 +43,7 @@ pt_BR:
     progress_label: "{done} de {total} concluídos"
     task_placeholder: Adicione um item ({'@'}menção para atribuir, AAAA-MM-DD para lembrete)
     set_reminder: Definir lembrete
+    reminder_date_tooltip: Um lembrete será enviado nesta data para todas as pessoas atribuídas
   templates:
     template_gallery: Galeria de modelos
     title_template: "%{title} Modelo"

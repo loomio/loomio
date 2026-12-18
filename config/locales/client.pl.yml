@@ -43,6 +43,7 @@ pl:
     progress_label: Wykonano {done} z {total}
     task_placeholder: Dodaj element ({'@'}wzmianka, aby przypisać, RRRR-MM-DD dla przypomnienia)
     set_reminder: Ustaw przypomnienie
+    reminder_date_tooltip: W tym dniu do wszystkich przypisanych osób zostanie wysłane przypomnienie
   templates:
     template_gallery: Galeria szablonów
     title_template: Szablon %{title}

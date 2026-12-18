@@ -43,6 +43,7 @@ he:
     progress_label: "{done} מתוך {total} הושלמו"
     task_placeholder: הוספת פריט ({'@'}אזכור להקצאה, YYYY-MM-DD לתזכורת)
     set_reminder: הגדרת תזכורת
+    reminder_date_tooltip: תזכורת תישלח בתאריך זה לכל מי שהוקצה
   templates:
     template_gallery: גלריית תבניות
     title_template: תבנית %{title}

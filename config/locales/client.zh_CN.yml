@@ -42,6 +42,7 @@ zh_CN:
     progress_label: 已完成 {done}/{total}
     task_placeholder: 添加清单项（{'@'}提及以分配，YYYY-MM-DD 设置提醒）
     set_reminder: 设置提醒
+    reminder_date_tooltip: 将于该日期向所有被指派人发送提醒
   tips:
     get_started_here: 只需 4 个简单步骤即可体验 Loomio
     youve_completed_all_the_steps: "\U0001F389 您已完成所有步骤！"

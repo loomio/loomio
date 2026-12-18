@@ -43,6 +43,7 @@ uk:
     progress_label: "{done} з {total} виконано"
     task_placeholder: Додайте пункт ({'@'}згадка для призначення, РРРР-ММ-ДД для нагадування)
     set_reminder: Встановити нагадування
+    reminder_date_tooltip: У цю дату всім призначеним учасникам буде надіслано нагадування
   templates:
     template_gallery: Галерея шаблонів
     title_template: Шаблон %{title}

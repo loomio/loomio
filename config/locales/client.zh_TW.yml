@@ -44,6 +44,7 @@ zh_TW:
     progress_label: 已完成 {done}/{total}
     task_placeholder: 新增項目（{'@'}提及以指派，YYYY-MM-DD 設定提醒）
     set_reminder: 設定提醒
+    reminder_date_tooltip: 將於該日期向所有被指派人傳送提醒
   templates:
     template_gallery: 範本庫
     title_template: "%{title} 模板"

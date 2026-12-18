@@ -43,6 +43,7 @@ hr:
     progress_label: "{done} od {total} obavljeno"
     task_placeholder: Dodajte stavku ({'@'}spomenite za dodjelu, GGGG-MM-DD za podsjetnik)
     set_reminder: Postavite podsjetnik
+    reminder_date_tooltip: Na ovaj datum bit će poslan podsjetnik svima kojima je zadatak dodijeljen
   templates:
     template_gallery: Galerija predložaka
     title_template: Predložak %{title}

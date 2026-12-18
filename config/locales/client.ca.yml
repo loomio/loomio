@@ -43,6 +43,7 @@ ca:
     progress_label: "{done} de {total} completats"
     task_placeholder: Afegeix un element ({'@'}menció per assignar, AAAA-MM-DD per a un recordatori)
     set_reminder: Defineix un recordatori
+    reminder_date_tooltip: "S'enviarà un recordatori en aquesta data a totes les persones assignades"
   templates:
     template_gallery: Galeria de plantilles
     title_template: Plantilla %{title}

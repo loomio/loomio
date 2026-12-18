@@ -41,6 +41,7 @@ lv:
     progress_label: "{done} no {total} izpildīti"
     task_placeholder: Pievienot vienumu ({'@'}piemini, lai piešķirtu, GGGG-MM-DD atgādinājumam)
     set_reminder: Iestatīt atgādinājumu
+    reminder_date_tooltip: Šajā datumā visiem piešķirtajiem dalībniekiem tiks nosūtīts atgādinājums
   tips:
     get_started_here: Iepazīsti Loomio 4 vienkāršos soļos
     youve_completed_all_the_steps: "\U0001F389 Visi soļi ir izpildīti!"

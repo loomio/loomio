@@ -43,6 +43,7 @@ es:
     progress_label: "{done} de {total} completados"
     task_placeholder: Añade un elemento ({'@'}menciona para asignar, AAAA-MM-DD para un recordatorio)
     set_reminder: Pon un recordatorio
+    reminder_date_tooltip: Se enviará un recordatorio en esta fecha a todas las personas asignadas
   templates:
     template_gallery: Galería de plantillas
     title_template: "%{title} Plantilla"

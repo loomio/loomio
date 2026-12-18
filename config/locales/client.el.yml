@@ -43,6 +43,7 @@ el:
     progress_label: "{done} από {total} ολοκληρωμένα"
     task_placeholder: Προσθέστε ένα στοιχείο ({'@'}αναφορά για ανάθεση, ΕΕΕΕ-ΜΜ-ΗΗ για υπενθύμιση)
     set_reminder: Ορισμός υπενθύμισης
+    reminder_date_tooltip: Θα σταλεί υπενθύμιση αυτή την ημερομηνία σε όλους όσους έχουν ανατεθεί
   templates:
     template_gallery: Γκαλερί προτύπων
     title_template: Πρότυπο %{title}

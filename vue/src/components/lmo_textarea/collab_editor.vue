@@ -456,6 +456,7 @@ onMounted(() => {
       IsoDatePicker.configure({
         onDateClick: openDatePicker,
         onInsertDate: ({ pos, target }) => openInsertDatePicker(target, pos),
+        reminderTooltip: () => t('tasks.reminder_date_tooltip'),
       }),
       Placeholder.configure({placeholder: () => props.placeholder}),
     ],
@@ -790,13 +791,17 @@ img.collaboration-cursor__avatar {
 
 .ProseMirror .lmo-iso-date {
   cursor: pointer;
-  border-bottom: 1px dashed rgba(var(--v-theme-primary), 0.55);
+  color: rgb(var(--v-theme-anchor));
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
   border-radius: 2px;
   transition: background-color 0.15s ease;
 }
 
 .ProseMirror .lmo-iso-date:hover {
-  background-color: rgba(var(--v-theme-primary), 0.1);
+  background-color: rgba(var(--v-theme-anchor), 0.12);
 }
 
 progress {

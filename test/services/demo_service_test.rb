@@ -79,6 +79,11 @@ class DemoServiceTest < ActiveSupport::TestCase
     refute group.info.fetch("demo_group_queued")
     assert_empty DemoService.demo_group_ids("cooperatives")
     assert_equal unread_before + 3, NotificationDelivery.where(recipient: actor, channel: "in_app", viewed_at: nil).count
+    open_polls = group.polls.where(closed_at: nil).to_a
+    assert_predicate open_polls, :any?
+    open_polls.each do |poll|
+      assert poll.stances.latest.exists?(participant: actor), "expected claiming user to have an immediate stance on open poll #{poll.title}"
+    end
   end
 
   test "an empty queue creates a clone and routes its notifications" do
@@ -287,8 +292,19 @@ class DemoServiceTest < ActiveSupport::TestCase
 
     raw_handle = /@[a-z0-9]+_(?:allhands|celt|kestrel|glenwood|ntu|olp)\b/i
     [housing, boards, member_orgs, unions, parties].each do |demo|
-      demo.discussions.each { |d| refute_match raw_handle, Nokogiri::HTML5.fragment(d.description.to_s).text }
-      demo.comments.each { |c| refute_match raw_handle, Nokogiri::HTML5.fragment(c.body.to_s).text }
+      assert_equal "html", demo.description_format
+      demo.discussions.each do |d|
+        assert_equal "html", d.description_format
+        refute_match raw_handle, Nokogiri::HTML5.fragment(d.description.to_s).text
+      end
+      demo.comments.each do |c|
+        assert_equal "html", c.body_format
+        refute_match raw_handle, Nokogiri::HTML5.fragment(c.body.to_s).text
+      end
+      demo.polls.each do |p|
+        assert_equal "html", p.details_format
+        p.outcomes.each { |o| assert_equal "html", o.statement_format }
+      end
     end
   end
 
