@@ -29,12 +29,13 @@ class DemoGroupTemplateServiceTest < ActiveSupport::TestCase
     assert_equal result.discussions.fetch("bottle_trial"), result.group.discussions.order_by_latest_activity.first
     assert result.discussions.values.all? { |discussion| discussion.topic.max_depth == 3 }
     assert_equal 4, result.discussions.fetch("bottle_trial").comments.count
-    bottle_question = Comment.find_by!(body: "Could we make this a six-week trial with a spending limit and a short update each week? How would the cafes return the empty bottles?")
+    comments_by_text = result.group.comments.index_by { |comment| Nokogiri::HTML5.fragment(comment.body).text.strip }
+    bottle_question = comments_by_text.fetch("Could we make this a six-week trial with a spending limit and a short update each week? How would the cafes return the empty bottles?")
     assert_equal 1, Comment.where(parent: bottle_question).count
     assert_equal "alex@oatmilk.example", Comment.find_by!(parent: bottle_question).user.email
-    agenda_question = Comment.find_by!(body: "Could we add ten minutes for the bottle trial to the agenda? I have a food-safety question to raise.")
+    agenda_question = comments_by_text.fetch("Could we add ten minutes for the bottle trial to the agenda? I have a food-safety question to raise.")
     assert_equal "jamie@oatmilk.example", Comment.find_by!(parent: agenda_question).user.email
-    meeting_room_question = Comment.find_by!(body: "Could one of the options include a quiet room where we can meet delivery partners privately?")
+    meeting_room_question = comments_by_text.fetch("Could one of the options include a quiet room where we can meet delivery partners privately?")
     assert_equal "jamie@oatmilk.example", Comment.find_by!(parent: meeting_room_question).user.email
     assert_equal 5, result.group.comment_reactions.count
     assert Reaction.exists?(reactable: Comment.find_by!(parent: meeting_room_question), reaction: "💡")
