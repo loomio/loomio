@@ -80,13 +80,13 @@ node-view-wrapper(as="li")
     @click.stop
   )
   node-view-content(as="span" :class="{'task-item-text': true, 'task-item-is-empty': isEmpty, 'task-item-is-dismissed': dismissed}" :data-placeholder="$t('tasks.task_placeholder')")
-  v-btn.task-item__add-date.text-none.ml-1(
+  v-btn.task-item__add-date.text-none.ml-2(
     v-if="showReminderButton"
     contenteditable="false"
     :icon="hasReminderDate"
     variant="tonal"
     color="anchor"
-    size="x-small"
+    size="small"
     :rounded="hasReminderDate ? undefined : 'pill'"
     density="comfortable"
     :ripple="false"
@@ -96,7 +96,7 @@ node-view-wrapper(as="li")
     @touchstart.stop
     @click.stop="openInsertDate"
   )
-    common-icon(name="mdi-calendar" :size="hasReminderDate ? 'small' : 'x-small'" :class="{ 'mr-1': !hasReminderDate }")
+    common-icon(name="mdi-calendar" size="small" :class="{ 'mr-1': !hasReminderDate }")
     span(v-if="!hasReminderDate") {{ $t('tasks.set_reminder') }}
 </template>
 
@@ -108,7 +108,9 @@ node-view-wrapper(as="li")
 }
 
 .task-item__add-date {
-  opacity: 0.85;
+  font-size: 0.875rem;
+  letter-spacing: normal;
+  opacity: 0.92;
   transition: opacity 0.15s ease;
 }
 
