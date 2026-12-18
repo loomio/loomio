@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { ref, computed, watch, onMounted, onBeforeUnmount, toRef } from 'vue';
+import { ref, computed, watch, nextTick, onMounted, onBeforeUnmount, toRef } from 'vue';
 import { useDisplay } from 'vuetify';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
@@ -9,6 +9,7 @@ import { I18n } from '@/i18n';
 import { convertToMd } from '@/shared/services/format_converter';
 import { contentExtensions } from './content_extensions';
 import { collabSeed, SEED_FIELD } from './collab_seed';
+import { IsoDatePicker, parseLocalIsoDate, formatLocalIsoDate } from './extension_iso_date';
 import { Placeholder, Dropcursor, Gapcursor, CharacterCount } from '@tiptap/extensions';
 
 import { Editor, EditorContent } from '@tiptap/vue-3';
@@ -71,6 +72,10 @@ const linkUrl = ref("");
 const iframeUrl = ref("");
 const linkDialogIsOpen = ref(false);
 const iframeDialogIsOpen = ref(false);
+const datePickerOpen = ref(false);
+const datePickerTarget = ref(null);
+const datePickerRange = ref(null);
+const datePickerModel = ref(null);
 const fetchedUrls = ref([]);
 const filesField = ref(null);
 const imagesField = ref(null);
@@ -259,6 +264,37 @@ const setIframeUrl = () => {
   iframeDialogIsOpen.value = false;
 };
 
+const openDatePicker = ({ date, from, to, target }) => {
+  const parsed = parseLocalIsoDate(date);
+  if (!parsed) return;
+
+  const reopen = datePickerOpen.value;
+  datePickerOpen.value = false;
+  datePickerRange.value = { date, from, to };
+  datePickerModel.value = parsed;
+  datePickerTarget.value = target;
+
+  if (reopen) {
+    nextTick(() => { datePickerOpen.value = true; });
+  } else {
+    datePickerOpen.value = true;
+  }
+};
+
+const onDatePicked = (value) => {
+  const nextDate = formatLocalIsoDate(value);
+  const range = datePickerRange.value;
+  datePickerOpen.value = false;
+  if (!nextDate || !range || !editor.value || editor.value.isDestroyed) return;
+  if (nextDate === range.date) return;
+
+  editor.value.chain().focus().command(({ tr, state }) => {
+    if (state.doc.textBetween(range.from, range.to) !== range.date) return false;
+    tr.insertText(nextDate, range.from, range.to);
+    return true;
+  }).run();
+};
+
 const emojiPicked = (shortcode, unicode) => {
   editor.value.chain()
       .insertContent(unicode)
@@ -401,9 +437,11 @@ onMounted(() => {
       }),
       Dropcursor,
       Gapcursor,
+      IsoDatePicker.configure({ onDateClick: openDatePicker }),
       Placeholder.configure({placeholder: () => props.placeholder}),
     ],
     onUpdate: ({ editor: instance }) => {
+      datePickerOpen.value = false;
       if (props.maxLength) { checkLength(); }
       updateMentionState(instance);
       emit('draft-text', instance.getText({blockSeparator: ''}));
@@ -621,6 +659,19 @@ div.mb-2.collab-editor(:class="{'collab-editor--server-synced': serverSynced}")
   link-previews(:model="model" :remove="removeLinkPreview")
   files-list(:files="files", v-on:removeFile="removeFile")
 
+  v-menu(
+    v-model="datePickerOpen"
+    :target="datePickerTarget"
+    :close-on-content-click="false"
+    location="bottom start"
+  )
+    v-date-picker(
+      v-if="datePickerOpen"
+      :model-value="datePickerModel"
+      hide-header
+      @update:model-value="onDatePicked"
+    )
+
   form(style="display: block" @change="fileSelected")
     input.collab-editor__files-input.d-none(ref="filesField" type="file" name="files" multiple=true)
 
@@ -719,6 +770,17 @@ img.collaboration-cursor__avatar {
 .ProseMirror {
   outline: none;
   min-height: 64px;
+}
+
+.ProseMirror .lmo-iso-date {
+  cursor: pointer;
+  border-bottom: 1px dashed rgba(var(--v-theme-primary), 0.55);
+  border-radius: 2px;
+  transition: background-color 0.15s ease;
+}
+
+.ProseMirror .lmo-iso-date:hover {
+  background-color: rgba(var(--v-theme-primary), 0.1);
 }
 
 progress {
