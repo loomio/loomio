@@ -13,7 +13,7 @@ parser = OptionParser.new do |args|
   args.on("--output DIRECTORY", "Cache directory (default: public/docs-screenshots)") { |value| options[:output] = value }
   args.on("--status", "Report missing/present images without generating") { options[:status] = true }
   args.on("--refresh", "Regenerate every selected image at its existing path") { options[:refresh] = true }
-  args.on("--publish", "Upload selected captures to R2 using local development credentials") { options[:publish] = true }
+  args.on("--publish", "Upload selected captures via rsync using DOCS_SCREENSHOTS_RSYNC_TARGET") { options[:publish] = true }
   args.on("-h", "--help") { puts args; exit }
 end
 parser.parse!
