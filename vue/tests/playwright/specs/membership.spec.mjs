@@ -46,9 +46,9 @@ test.describe('as a group admin', () => {
     await page.goto('/dev/setup_group');
     await openMembers(page);
     await memberAction(page, 'Emilio Estevez', 'remove');
-    await expect(page.locator('.confirm-modal')).toContainText('Remove member');
+    await expect(page.locator('.confirm-modal')).toContainText('Remove 1 member');
     await page.locator('.confirm-modal__submit').click();
-    await expect(flash).toContainText('Member removed');
+    await expect(flash).toContainText('Removed 1 member');
     await expect(member(page, 'Emilio Estevez')).toHaveCount(0);
   });
 
@@ -58,7 +58,7 @@ test.describe('as a group admin', () => {
     await memberAction(page, 'Emilio Estevez', 'set-title');
     await page.locator('.membership-form__title-input input').fill('Suzerain');
     await page.locator('.membership-form__submit').click();
-    await expect(flash).toContainText('Membership title updated');
+    await expect(flash).toContainText('Updated title for 1 member');
     await expect(member(page, 'Emilio Estevez')).toContainText('Suzerain');
   });
 
@@ -66,7 +66,7 @@ test.describe('as a group admin', () => {
     await page.goto('/dev/setup_group_with_multiple_coordinators');
     await openMembers(page);
     await memberAction(page, 'Emilio Estevez', 'role--member');
-    await expect(flash).toContainText('Emilio Estevez is now a member');
+    await expect(flash).toContainText('Updated role for 1 member');
   });
 
   test('assigns a moderator role and filters moderators', async ({ page, flash }) => {
@@ -74,7 +74,7 @@ test.describe('as a group admin', () => {
     await openMembers(page);
     await expect(page.locator('.members-panel__help')).toHaveAttribute('href', /user_manual\/groups\/member_management/);
     await memberAction(page, 'Emilio Estevez', 'role--moderator');
-    await expect(flash).toContainText('Emilio Estevez is now a moderator');
+    await expect(flash).toContainText('Updated role for 1 member');
     await expect(member(page, 'Emilio Estevez')).toContainText('Moderator');
 
     await page.locator('.members-panel__filters').click();
@@ -124,8 +124,8 @@ test.describe('as a member', () => {
   });
 
   test('cannot make themselves an admin', async ({ page }) => {
-    await member(page, 'Jennifer Grey').locator('.membership-dropdown__button').click();
-    await expect(page.locator('.v-overlay--active .v-list')).toBeVisible();
-    await expect(page.locator('.v-overlay--active .membership-dropdown__role--admin')).toHaveCount(0);
+    await member(page, 'Jennifer Grey').locator('.members-panel__prepend').click();
+    await expect(page.locator('.member-batch-bar')).toBeVisible();
+    await expect(page.locator('.member-batch-bar__role')).toHaveCount(0);
   });
 });

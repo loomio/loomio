@@ -368,4 +368,298 @@ class MembershipService
     actor.ability.authorize! :update, membership
     membership.experienced!(params[:experience])
   end
+
+  def self.resend_batch(selection:, actor:)
+    memberships = selection.authorize!(:resend)
+    return { memberships: [], meta: { updated_count: 0 } } if memberships.empty?
+
+    memberships.each do |membership|
+      NotificationService.create!(
+        kind: "membership_resent",
+        subject: membership,
+        actor: actor
+      )
+    end
+
+    {
+      memberships: memberships,
+      meta: { updated_count: memberships.size }
+    }
+  end
+
+  def self.set_role_batch(selection:, actor:, role: nil, roles: nil)
+    undo_roles = normalize_id_map(roles)
+    if undo_roles.any?
+      selection = MembershipSelection.from_params({ membership_ids: undo_roles.keys }, actor: actor)
+      memberships = selection.load_memberships!
+      target_role_for = ->(m) { undo_roles[m.id].to_s }
+      notify = false
+    else
+      target_role = role.to_s
+      raise ActionController::BadRequest, "Invalid role" unless ROLES.include?(target_role)
+
+      memberships = selection.load_memberships!
+      target_role_for = ->(_m) { target_role }
+      notify = true
+    end
+
+    return { memberships: [], meta: { updated_count: 0 } } if memberships.empty?
+
+    # Validate every role and enforce all-or-nothing authorization before writing.
+    memberships.each do |membership|
+      next_role = target_role_for.call(membership)
+      raise ActionController::BadRequest, "Invalid role" unless ROLES.include?(next_role)
+      authorize_role_change!(membership: membership, role: next_role, actor: actor)
+    end
+
+    # Guard against stripping every remaining admin from any group.
+    demoted_admin_ids_by_group = Hash.new { |h, k| h[k] = [] }
+    promoted_admin_ids_by_group = Hash.new { |h, k| h[k] = [] }
+    memberships.each do |membership|
+      next_role = target_role_for.call(membership)
+      if membership.admin? && next_role != "admin"
+        demoted_admin_ids_by_group[membership.group_id] << membership.id
+      elsif !membership.admin? && next_role == "admin"
+        promoted_admin_ids_by_group[membership.group_id] << membership.id
+      end
+    end
+    demoted_admin_ids_by_group.each do |group_id, demoted_ids|
+      remaining_admins = Membership.active.where(group_id: group_id, admin: true).where.not(id: demoted_ids).count +
+                         promoted_admin_ids_by_group[group_id].size
+      if remaining_admins == 0
+        raise_batch_error!(memberships.first, :cannot_remove_last_admin)
+      end
+    end
+
+    previous_roles = {}
+    Membership.transaction do
+      memberships.each do |membership|
+        next_role = target_role_for.call(membership)
+        previous_roles[membership.id.to_s] = membership.role
+        attributes = case next_role
+        when "admin" then { admin: true, moderator: false }
+        when "moderator" then { admin: false, moderator: true }
+        else { admin: false, moderator: false }
+        end
+
+        membership.update!(attributes)
+        next unless notify
+
+        if membership.saved_change_to_admin? && membership.admin?
+          NotificationService.create!(kind: "new_coordinator", subject: membership, actor: actor)
+        elsif membership.saved_change_to_moderator? && membership.moderator?
+          NotificationService.create!(kind: "new_moderator", subject: membership, actor: actor)
+        end
+      end
+    end
+
+    {
+      memberships: memberships,
+      meta: {
+        updated_count: memberships.size,
+        undo: {
+          endpoint: "memberships/set_role",
+          method: "patch",
+          params: { roles: previous_roles }
+        }
+      }
+    }
+  end
+
+  def self.set_title_batch(selection:, actor:, title: nil, titles: nil)
+    undo_titles = normalize_id_map(titles)
+    if undo_titles.any?
+      selection = MembershipSelection.from_params({ membership_ids: undo_titles.keys }, actor: actor)
+      memberships = selection.authorize!(:update)
+      target_title_for = ->(m) { undo_titles[m.id].to_s }
+    else
+      memberships = selection.authorize!(:update)
+      next_title = title.to_s
+      target_title_for = ->(_m) { next_title }
+    end
+
+    return { memberships: [], meta: { updated_count: 0 } } if memberships.empty?
+
+    previous_titles = {}
+    Membership.transaction do
+      memberships.each do |membership|
+        previous_titles[membership.id.to_s] = membership.title.to_s
+        membership.update!(title: target_title_for.call(membership))
+      end
+    end
+
+    memberships.each { |membership| update_user_titles_and_broadcast(membership.id) }
+
+    {
+      memberships: memberships,
+      meta: {
+        updated_count: memberships.size,
+        undo: {
+          endpoint: "memberships/set_title",
+          method: "patch",
+          params: { titles: previous_titles }
+        }
+      }
+    }
+  end
+
+  def self.set_delegate_batch(selection:, actor:, delegate: nil, delegates: nil)
+    bool_type = ActiveModel::Type::Boolean.new
+    undo_delegates = normalize_id_map(delegates)
+    if undo_delegates.any?
+      selection = MembershipSelection.from_params({ membership_ids: undo_delegates.keys }, actor: actor)
+      memberships = selection.load_memberships!
+      target_for = ->(m) { bool_type.cast(undo_delegates[m.id]) == true }
+      notify = false
+    else
+      raise ActionController::ParameterMissing, :delegate if delegate.nil?
+
+      target = bool_type.cast(delegate) == true
+      memberships = selection.load_memberships!
+      target_for = ->(_m) { target }
+      notify = true
+    end
+
+    return { memberships: [], meta: { updated_count: 0 } } if memberships.empty?
+
+    memberships.each do |membership|
+      action = target_for.call(membership) ? :make_delegate : :remove_delegate
+      actor.ability.authorize!(action, membership)
+    end
+
+    previous_delegates = {}
+    Membership.transaction do
+      memberships.each do |membership|
+        next_value = target_for.call(membership)
+        previous_delegates[membership.id.to_s] = membership.delegate?
+        was_delegate = membership.delegate?
+        membership.update!(delegate: next_value)
+        if notify && next_value && !was_delegate
+          NotificationService.create!(kind: "new_delegate", subject: membership, actor: actor)
+        end
+      end
+    end
+
+    memberships.each { |membership| update_user_titles_and_broadcast(membership.id) }
+
+    {
+      memberships: memberships,
+      meta: {
+        updated_count: memberships.size,
+        undo: {
+          endpoint: "memberships/set_delegate",
+          method: "patch",
+          params: { delegates: previous_delegates }
+        }
+      }
+    }
+  end
+
+  def self.revoke_batch(selection:, actor:)
+    memberships = selection.authorize!(:revoke)
+    return { memberships: [], meta: { updated_count: 0, revoked_membership_ids: [], removed_self: false } } if memberships.empty?
+
+    # Guard against removing the last remaining admin while other active members stay.
+    memberships.group_by(&:group_id).each do |group_id, group_memberships|
+      removing_ids = group_memberships.map(&:id)
+      removing_admin_count = group_memberships.count(&:admin?)
+      next if removing_admin_count == 0
+
+      surviving_members = Membership.active.where(group_id: group_id).where.not(id: removing_ids).count
+      next if surviving_members == 0
+
+      surviving_admins = Membership.active.where(group_id: group_id, admin: true).where.not(id: removing_ids).count
+      if surviving_admins == 0
+        raise_batch_error!(group_memberships.first, :cannot_remove_last_admin)
+      end
+    end
+
+    revoked_at = DateTime.now
+    removed_self = memberships.any? { |m| m.user_id == actor.id }
+    memberships.each do |membership|
+      revoke(membership: membership, actor: actor, revoked_at: revoked_at)
+    end
+
+    {
+      memberships: [],
+      meta: {
+        updated_count: memberships.size,
+        revoked_membership_ids: memberships.map(&:id),
+        removed_self: removed_self
+      }
+    }
+  end
+
+  def self.add_to_subgroup_batch(selection:, subgroup_id:, actor:)
+    subgroup = Group.enabled.find(subgroup_id)
+    actor.ability.authorize!(:add_members, subgroup)
+
+    memberships = selection.load_memberships!
+    return { memberships: [], meta: { added_count: 0, already_member_count: 0, subgroup_name: subgroup.name } } if memberships.empty?
+
+    memberships.each do |membership|
+      unless subgroup.parent_id.present? && membership.group_id == subgroup.parent_id
+        raise_batch_error!(membership, :add_to_subgroup_invalid_group)
+      end
+      if membership.accepted_at.nil?
+        raise_batch_error!(membership, :add_to_subgroup_pending_member)
+      end
+    end
+
+    users = memberships.map(&:user).uniq(&:id)
+    existing_user_ids = subgroup.memberships.active.where(user_id: users.map(&:id)).pluck(:user_id).to_set
+    users_to_add = users.reject { |u| existing_user_ids.include?(u.id) }
+    already_member_count = users.size - users_to_add.size
+
+    added_memberships = if users_to_add.any?
+      add_users_to_group(users: users_to_add, group: subgroup, inviter: actor)
+    else
+      []
+    end
+
+    {
+      memberships: added_memberships,
+      meta: {
+        added_count: added_memberships.size,
+        already_member_count: already_member_count,
+        subgroup_name: subgroup.name
+      }
+    }
+  end
+
+  def self.authorize_role_change!(membership:, role:, actor:)
+    case role
+    when "admin"
+      actor.ability.authorize! :make_admin, membership
+    when "moderator"
+      actor.ability.authorize! :remove_admin, membership if membership.admin?
+      actor.ability.authorize! :make_moderator, membership
+    when "member"
+      if membership.admin?
+        actor.ability.authorize! :remove_admin, membership
+      elsif membership.moderator?
+        actor.ability.authorize! :remove_moderator, membership
+      else
+        actor.ability.authorize! :make_moderator, membership
+      end
+    end
+  end
+  private_class_method :authorize_role_change!
+
+  def self.normalize_id_map(raw)
+    return {} unless raw.respond_to?(:to_unsafe_h) || raw.is_a?(Hash)
+
+    hash = raw.respond_to?(:to_unsafe_h) ? raw.to_unsafe_h : raw
+    hash.each_with_object({}) do |(key, value), out|
+      id = Integer(key, exception: false)
+      out[id] = value if id&.positive?
+    end
+  end
+  private_class_method :normalize_id_map
+
+  def self.raise_batch_error!(record, key)
+    record.errors.add(:base, I18n.t("errors.#{key}"))
+    raise ActiveRecord::RecordInvalid, record
+  end
+  private_class_method :raise_batch_error!
 end

@@ -433,6 +433,9 @@ en:
     remind_inactive_poll: Reminders can only be sent for open polls
     remind_anonymous_uncast: Reminders to people who have not voted cannot be sent for anonymous polls
     remind_invalid_audience: Select a valid reminder audience
+    cannot_remove_last_admin: A group must keep at least one admin
+    add_to_subgroup_invalid_group: Selected members must belong to the parent group
+    add_to_subgroup_pending_member: Pending invitations cannot be added to a subgroup before they are accepted
     '400':
       title: Bad request
       body: Sorry, we weren't able to understand that request

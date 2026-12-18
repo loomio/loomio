@@ -11,6 +11,13 @@ export default {
     };
   },
   computed: {
+    formattedMessage() {
+      if (!this.flash.message) { return ''; }
+      const opts = this.flash.options || {};
+      return typeof opts.count === 'number'
+        ? this.$t(this.flash.message, opts, opts.count)
+        : this.$t(this.flash.message, opts);
+    },
     actionIcon() {
       if (this.flash.actionIcon) { return this.flash.actionIcon; }
       if (this.flash.action === 'undo' || this.flash.action === 'common.action.undo') { return 'mdi-undo'; }
@@ -63,7 +70,7 @@ v-snackbar.flash-root(
   span.flash-root__message(
     v-if="flash.message"
     role="status"
-    aria-live="assertive") {{ $t(flash.message, flash.options || {}) }}
+    aria-live="assertive") {{ formattedMessage }}
   span.flash-root__message(
     v-if="flash.text"
     role="status"

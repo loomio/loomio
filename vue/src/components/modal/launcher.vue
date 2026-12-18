@@ -50,6 +50,8 @@ export default
     PollMembers: defineAsyncComponent(() => import('@/components/poll/members')),
     PollReminderForm: defineAsyncComponent(() => import('@/components/poll/reminder_form')),
     BatchPollRemindForm: defineAsyncComponent(() => import('@/components/poll/batch_remind_form')),
+    BatchMemberSubgroupForm: defineAsyncComponent(() => import('@/components/group/batch_member_subgroup_form')),
+    BatchMemberTitleForm: defineAsyncComponent(() => import('@/components/group/batch_member_title_form')),
     GroupInvitationForm: defineAsyncComponent(() => import('@/components/group/invitation_form')),
     GroupShareableLinkForm: defineAsyncComponent(() => import('@/components/group/shareable_link_form')),
     AnnouncementHistory: defineAsyncComponent(() => import('@/components/common/announcement_history')),

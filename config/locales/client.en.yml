@@ -3658,3 +3658,41 @@ en:
     delete_confirm: 'Are you sure you want to delete %{count} polls? You can undo this action'
     discarded: 'Deleted %{count} polls'
     undiscarded: 'Restored %{count} polls'
+  batch_members:
+    select_member: Select member
+    page_selected_notice: 'All %{page_count} members on this page are selected.'
+    select_all_matching: 'Select all %{total} %{scope}'
+    all_matching_selected_notice: 'All %{count} %{scope} are selected.'
+    members_in_group: 'members in %{name}'
+    matching_members_in_group: 'matching members in %{name}'
+    resend: Resend
+    role: Role
+    delegate: Delegate
+    make_delegate: Make delegate
+    remove_delegate: Remove delegate
+    add_to_subgroup: Add to subgroup
+    set_title: Set title
+    set_name: Set name
+    history: History
+    remove: Remove
+    resend_title: 'Resend 1 invitation | Resend %{count} invitations'
+    resend_confirm: 'Resend the invitation email to 1 person? | Resend the invitation email to %{count} people?'
+    resent: 'Resent 1 invitation | Resent %{count} invitations'
+    role_updated: 'Updated role for 1 member | Updated role for %{count} members'
+    title_modal_title: 'Set title for 1 member | Set title for %{count} members'
+    title_scope_hint: 'This will set the title for all %{count} %{scope}'
+    title_clear_hint: Leave blank to clear existing titles
+    title_updated: 'Updated title for 1 member | Updated title for %{count} members'
+    delegate_added: 'Made 1 member a delegate | Made %{count} members delegates'
+    delegate_removed: 'Removed delegate role from 1 member | Removed delegate role from %{count} members'
+    remove_title: 'Remove 1 member | Remove %{count} members'
+    remove_confirm_group: 'Are you sure you want to remove 1 member from %{group}? They will also be removed from any subgroups. | Are you sure you want to remove %{count} members from %{group}? They will also be removed from any subgroups.'
+    remove_confirm_subgroup: 'Are you sure you want to remove 1 member from %{group}? They will remain in the parent group. | Are you sure you want to remove %{count} members from %{group}? They will remain in the parent group.'
+    removed: 'Removed 1 member | Removed %{count} members'
+    subgroup_title: 'Add 1 member to subgroup | Add %{count} members to subgroup'
+    subgroup_scope_hint: 'This will add all %{count} %{scope} to the selected subgroup'
+    subgroup_select_label: Choose a subgroup
+    subgroup_submit: Add to subgroup
+    added_to_subgroup: 'Added 1 member to %{subgroup} | Added %{count} members to %{subgroup}'
+    added_to_subgroup_some_existing: 'Added %{added} to %{subgroup} (%{existing} already members)'
+    all_already_in_subgroup: 'All selected members are already in %{subgroup}'

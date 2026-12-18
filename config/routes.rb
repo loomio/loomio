@@ -237,6 +237,12 @@ Rails.application.routes.draw do
           get :my_memberships
           get :invitables
           get :uncast
+          post :resend
+          patch :set_role
+          patch :set_title
+          patch :set_delegate
+          delete :revoke
+          post :add_to_subgroup
         end
         member do
           patch :set_role
