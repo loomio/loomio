@@ -34,18 +34,22 @@ class HourlyTaskJobTest < ActiveSupport::TestCase
     assert_not LoginToken.exists?(expired_token.id)
   end
 
-  test "schedules daily orphan account destruction only at midnight UTC" do
+  test "schedules daily orphan account destruction only at midnight UTC and checklist reminders every hour" do
     midnight = Time.utc(2026, 9, 8)
 
     travel_to midnight do
       assert_enqueued_with(job: DestroyOrphanUsersWorker) do
-        HourlyTaskJob.perform_now
+        assert_enqueued_with(job: SendChecklistRemindersWorker) do
+          HourlyTaskJob.perform_now
+        end
       end
     end
 
     travel_to midnight + 1.hour do
       assert_no_enqueued_jobs(only: DestroyOrphanUsersWorker) do
-        HourlyTaskJob.perform_now
+        assert_enqueued_with(job: SendChecklistRemindersWorker) do
+          HourlyTaskJob.perform_now
+        end
       end
     end
   end

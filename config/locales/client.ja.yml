@@ -34,13 +34,14 @@ ja:
     tasks: チェックリスト
     your_tasks: 自分のチェックリスト
     permission_denied: このチェックリスト項目を更新する権限がありません
-    task_placeholder: チェックリスト項目を追加し、必要に応じて{'@'}メンションしてください
     status_dismissed: 却下
     search_tasks: チェックリストを検索
     no_open_tasks: 未完了のチェックリスト項目はありません
     no_matching_tasks: 条件に一致するチェックリスト項目はありません
     no_tasks_assigned: 担当のチェックリスト項目はありません
     progress_label: "{total}件中{done}件完了"
+    task_placeholder: 項目を追加（{'@'}メンションで担当指定、YYYY-MM-DDでリマインダー）
+    set_reminder: リマインダーを設定
   templates:
     template_gallery: テンプレートギャラリー
     title_template: "%{title} テンプレート"
@@ -858,6 +859,7 @@ ja:
       thread_locked: "%{actor} がスレッドをロックしました: %{title}"
       membership_request_declined: "%{title}への参加申請は却下されました"
       new_moderator: "%{actor} により %{title} のモデレーターになりました"
+      task_due: 'チェックリスト項目の期限です: %{title}'
     without_title:
       unknown_sender: 認識できない送信者からのメールを確認してください
       group_announced: "%{actor} があなたをグループに招待しました"
@@ -897,6 +899,7 @@ ja:
       outcome_updated: "%{actor} が結論を更新しました"
       thread_locked: "%{actor} がスレッドをロックしました"
       membership_request_declined: "%{title}への参加申請は却下されました"
+      task_due: チェックリスト項目の期限です
     hints:
       poll_closing_soon: 今こそ、投票したり、考えを変えたり、他の人に参加を奨励したりするのに良い時期です。
       poll_closing_soon_author: 投票するよう人々に思い出させたり、期限を延長したりすることもできます。
@@ -943,6 +946,7 @@ ja:
       thread_locked: "%{actor} がスレッドをロックしました: %{title}"
       membership_request_declined: "%{title}への参加申請は却下されました"
       new_moderator: "%{actor} により %{title} のモデレーターになりました"
+      task_due: 'チェックリストのリマインダー: %{title}'
   discussion_fork_actions:
     move: 動く
     moved: コメントを移動しています。少し時間がかかる場合があります

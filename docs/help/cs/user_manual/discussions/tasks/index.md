@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: 82732fab3ec759b1
-  add-a-checklist: a0e9a7d432c9c9e7
-  checklists-views: afc95fe974de2d6c
+  add-a-checklist: 1982c6885cffa299
+  checklists-views: 98fec1f89f1fbee7
   working-with-items: 350d73534b748367
-  intended-limits: 6f3fc00f414e09c0
+  intended-limits: ff15c020817041f1
 title: Seznamy úkolů
 title_source: 4d03ed9d62c879a9
 title_generated: 0efc133eb2ec4304
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,6 +45,8 @@ Pokud píšeš v Markdownu, můžeš seznamy úkolů vytvářet přímo pomocí 
 
 Zmínkou člena skupiny pomocí **@** uvnitř položky seznamu úkolů mu danou položku přiřadíš. Zmínka mu odešle běžné oznámení a přidá položku do jeho osobního zobrazení **Seznamy úkolů**.
 
+Pokud do přiřazené položky seznamu úkolů uvedeš jedno nebo více dat ve formátu `YYYY-MM-DD` (například `2026-12-18`, nebo datum připomínky i termín splnění), naplánuje se oznámení na 7:00 v každý z těchto dnů v časovém pásmu přiřazeného uživatele, a to pouze pokud položka není označena jako hotová nebo zavrhnutá. Oznámení se řídí předvolbami oznámení uživatele pro vlákno, skupinu a účet, data zapsaná v jiných formátech (například `Dec 18`) připomínky neplánují a skupiny s vypnutými Seznamy úkolů připomínky k datům ignorují.
+
 ![Lišta editoru se zvýrazněným tlačítkem Zaškrtávací seznam a přiřazenou položkou seznamu úkolů pro regatu](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio shromažďuje položky seznamů úkolů z odemčených vláken do dvou zo
 - **Všechny skupiny → Seznamy úkolů** zobrazuje položky seznamů úkolů napříč tvými skupinami, ve kterých máš **@zmínku**.
 - **Stránka skupiny → Seznamy úkolů** zobrazuje položky seznamů úkolů napříč skupinou (a volitelně podskupinami) s filtry podle stavu (**K vyřízení**, **Hotovo**, **Zavrhnuto** nebo **Vše**), osoby, podskupiny, štítku kategorie a vyhledávání.
 
-Každá položka odkazuje přímo zpět na zdrojový příspěvek, takže si můžeš přečíst okolní kontext. Když se vlákno zamkne, jeho položky seznamů úkolů z aktivních zobrazení Seznamy úkolů automaticky zmizí, zatímco ve vlákně zůstanou nedotčené.
+Každá položka odkazuje přímo zpět na zdrojový příspěvek, takže si můžeš přečíst okolní kontext. Vlákna a příspěvky se seznamy úkolů také zobrazují stručný ukazatel dokončení (například **2/5**) v náhledech vláken, záhlavích položek a na kartách Seznamy úkolů, který počítá otevřené a dokončené položky a vylučuje zavrhnuté. Když se vlákno zamkne, jeho položky seznamů úkolů z aktivních zobrazení Seznamy úkolů automaticky zmizí, zatímco ve vlákně zůstanou nedotčené.
 
 Správci skupiny mohou kartu Seznamy úkolů zapnout nebo vypnout v **Nastavení → Funkce**.
 
@@ -88,6 +90,6 @@ Seznamy úkolů se také přenášejí do e-mailových oznámení (`☐`, `☑`,
 
 Seznamy úkolů jsou záměrně jednoduché, aby Loomio zůstalo zaměřené na diskuse a rozhodování a nestalo se systémem pro řízení projektů.
 
-- Neobsahují termíny splnění, automatické e-mailové připomínky, priority, závislosti, Kanban nástěnky ani opakující se pracovní postupy úkolů.
+- Neobsahují výběr data, vlastní plány připomínek, priority, závislosti, Kanban nástěnky ani opakující se pracovní postupy úkolů.
 - Seznamy úkolů nejlépe fungují pro krátké seznamy konkrétních dalších kroků navázaných na vlákno nebo rozhodnutí.
 - Pokud tvůj tým potřebuje sledování projektů nebo sprintů, ponech rozhodnutí a celkový závěr v Loomiu a přidej odkaz na svůj specializovaný nástroj pro řízení projektů. Podívej se na [Integrace](/en/user_manual/integrations), jak Loomio zapadá vedle dalších nástrojů.

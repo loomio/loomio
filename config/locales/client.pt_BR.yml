@@ -35,13 +35,14 @@ pt_BR:
     tasks: Checklists
     your_tasks: Seus checklists
     permission_denied: Você não tem permissão para atualizar este item de checklist
-    task_placeholder: Adicione um item de checklist e {'@'}mencione alguém, se necessário
     status_dismissed: Dispensadas
     search_tasks: Buscar checklists
     no_open_tasks: Você não tem itens de checklist em aberto
     no_matching_tasks: Nenhum item de checklist corresponde aos seus filtros
     no_tasks_assigned: Não há itens de checklist atribuídos a você
     progress_label: "{done} de {total} concluídos"
+    task_placeholder: Adicione um item ({'@'}menção para atribuir, AAAA-MM-DD para lembrete)
+    set_reminder: Definir lembrete
   templates:
     template_gallery: Galeria de modelos
     title_template: "%{title} Modelo"
@@ -869,6 +870,7 @@ pt_BR:
       thread_locked: "%{actor} bloqueou a thread: %{title}"
       membership_request_declined: Seu pedido para participar do %{title} foi recusado
       new_moderator: "%{actor} tornou você moderador de %{title}"
+      task_due: 'Item de checklist vencendo em: %{title}'
     without_title:
       unknown_sender: Revise o e-mail de um remetente não reconhecido
       group_announced: "%{actor} convidou você para um grupo"
@@ -908,6 +910,7 @@ pt_BR:
       outcome_updated: "%{actor} atualizou a conclusão"
       thread_locked: "%{actor} bloqueou a thread"
       membership_request_declined: Seu pedido para participar do %{title} foi recusado
+      task_due: Item de checklist vencendo
     hints:
       poll_closing_soon: Agora é um bom momento para votar, mudar de ideia ou encorajar outras pessoas a participar.
       poll_closing_soon_author: Você pode querer lembrar as pessoas de votar ou estender o prazo.
@@ -954,6 +957,7 @@ pt_BR:
       thread_locked: "%{actor} bloqueou a thread: %{title}"
       membership_request_declined: Seu pedido para participar do %{title} foi recusado
       new_moderator: "%{actor} tornou você moderador de %{title}"
+      task_due: 'Lembrete de checklist: %{title}'
   discussion_fork_actions:
     move: Mover
     moved: Mudando os comentários, isso pode demorar um pouco

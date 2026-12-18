@@ -28,7 +28,8 @@ en:
     tasks: Checklists
     your_tasks: Your checklists
     permission_denied: You don't have permission to update this checklist item
-    task_placeholder: Add a checklist item and {'@'}mention someone if needed
+    task_placeholder: Add an item ({'@'}mention to assign, YYYY-MM-DD for a reminder)
+    set_reminder: Set reminder
     status_todo: To do
     status_done: Done
     status_dismissed: Dismissed
@@ -951,6 +952,7 @@ en:
       stance_created: "%{actor} voted in: %{title}"
       stance_updated: "%{actor} voted in: %{title}"
       stance_created_option: "%{actor} voted %{option} in %{title}"
+      task_due: "Checklist reminder: %{title}"
       user_added_to_group: "%{actor} added you to the group: %{title}"
       user_mentioned: "%{actor} mentioned you in: %{title}"
       group_mentioned: "%{actor} mentioned the group in: %{title}"
@@ -993,6 +995,7 @@ en:
       stance_created: "%{actor} voted in: %{title}"
       stance_updated: "%{actor} voted in: %{title}"
       stance_created_option: "%{actor} voted %{option} in %{title}"
+      task_due: "Checklist item due in: %{title}"
       user_added_to_group: "%{actor} added you to the group: %{title}"
       user_mentioned: "%{actor} mentioned you in: %{title}"
       group_mentioned: "%{actor} mentioned the group in: %{title}"
@@ -1033,6 +1036,7 @@ en:
       stance_created: "%{actor} voted"
       stance_updated: "%{actor} voted"
       stance_created_option: "%{actor} voted %{option}"
+      task_due: Checklist item due
       user_mentioned: "%{actor} mentioned you"
       group_mentioned: "%{actor} mentioned the group"
       user_reminded: "%{actor} is reminding you to vote"

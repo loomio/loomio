@@ -35,13 +35,14 @@ fr:
     tasks: Listes de tâches
     your_tasks: Vos listes de tâches
     permission_denied: Vous n’avez pas l’autorisation de modifier cet élément de la liste
-    task_placeholder: Ajoutez un élément et {'@'}mentionnez quelqu’un si besoin
     status_dismissed: Ignorées
     search_tasks: Rechercher dans les listes de tâches
     no_open_tasks: Vous n’avez aucun élément de liste en cours
     no_matching_tasks: Aucun élément ne correspond à vos filtres
     no_tasks_assigned: Aucun élément ne vous est attribué
     progress_label: "{done} sur {total} terminés"
+    task_placeholder: Ajouter un élément ({'@'}mention pour attribuer, AAAA-MM-JJ pour un rappel)
+    set_reminder: Définir un rappel
   templates:
     template_gallery: Galerie de modèles
     title_template: "%{title} Modèle"
@@ -869,6 +870,7 @@ fr:
       thread_locked: "%{actor} a verrouillé la discussion : %{title}"
       membership_request_declined: Votre demande d'adhésion à %{title} a été refusée
       new_moderator: "%{actor} vous a nommé modérateur de %{title}"
+      task_due: 'Tâche à échéance dans : %{title}'
     without_title:
       unknown_sender: Examinez les e-mails provenant d'un expéditeur non reconnu
       group_announced: "%{actor} vous a invité dans le group"
@@ -908,6 +910,7 @@ fr:
       outcome_updated: "%{actor} a mis à jour le conclusion"
       thread_locked: "%{actor} a verrouillé la discussion"
       membership_request_declined: Votre demande d'adhésion à %{title} a été refusée
+      task_due: Tâche à échéance
     hints:
       poll_closing_soon: C’est le bon moment pour voter, changer d’avis ou encourager les autres à participer.
       poll_closing_soon_author: Vous voudrez peut-être rappeler aux gens de voter ou de prolonger la date limite.
@@ -954,6 +957,7 @@ fr:
       thread_locked: "%{actor} a verrouillé la discussion : %{title}"
       membership_request_declined: Votre demande d'adhésion à %{title} a été refusée
       new_moderator: "%{actor} vous a nommé modérateur de %{title}"
+      task_due: 'Rappel de liste de tâches : %{title}'
   discussion_fork_actions:
     move: Déplacer
     moved: Déplacer des commentaires, cette action peut prendre un moment

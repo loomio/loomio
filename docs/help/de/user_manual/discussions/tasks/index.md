@@ -1,22 +1,22 @@
 ---
 title: Checklisten
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: 65197815928adf8a
-  add-a-checklist: 5693b3b51f92c0b2
-  checklists-views: ec40a31754706991
+  add-a-checklist: 7a3ce80e2c33b3b3
+  checklists-views: 1cdb49c1e6ce972e
   working-with-items: a42a535c2de76541
-  intended-limits: 313aa8db11395c14
+  intended-limits: 51c393faba5e3a8f
 title_source: 4d03ed9d62c879a9
 title_generated: 5ae52bdb07336695
 ---
@@ -45,6 +45,8 @@ Wenn du in Markdown schreibst, kannst du Checklisten direkt mit der Standard-Syn
 
 Erwähne ein Gruppenmitglied mit **@** in einem Checklisten-Eintrag, um es diesem zuzuweisen. Durch das Erwähnen erhält die Person wie gewohnt eine Benachrichtigung und der Eintrag erscheint in ihrer persönlichen Ansicht **Checklisten**.
 
+Füge in einem zugewiesenen Checklisten-Eintrag ein oder mehrere Daten im Format `YYYY-MM-DD` (zum Beispiel `2026-12-18` oder sowohl ein Erinnerungsdatum als auch ein Fälligkeitsdatum) ein, um an jedem dieser Daten um 7:00 Uhr in der Zeitzone der zugewiesenen Person eine Benachrichtigung zu planen – vorausgesetzt, der Eintrag ist nicht als erledigt oder verworfen markiert. Benachrichtigungen richten sich nach den Thread-, Gruppen- und Kontoeinstellungen für Benachrichtigungen der jeweiligen Person; Daten in anderen Formaten (wie `Dec 18`) lösen keine Erinnerungen aus, und Gruppen, in denen Checklisten deaktiviert sind, ignorieren Datumserinnerungen.
+
 ![Formatierungsleiste des Editors mit hervorgehobener Checkliste und einem zugewiesenen Regatta-Checklisten-Eintrag](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio sammelt Checklisten-Einträge aus nicht gesperrten Threads in zwei Ansich
 - **Alle Gruppen → Checklisten** zeigt Checklisten-Einträge aus allen deinen Gruppen, in denen du **@erwähnt** wurdest.
 - **Gruppenseite → Checklisten** zeigt Checklisten-Einträge aus der gesamten Gruppe (und optional aus Untergruppen), mit Filtern für Status (**Zu erledigen**, **Erledigt**, **Verworfen** oder **Alle**), Person, Untergruppe, Kategorie-Schlagwort und Suche.
 
-Jeder Eintrag verlinkt direkt zurück zum ursprünglichen Beitrag, damit du den umgebenden Kontext lesen kannst. Wenn ein Thread gesperrt wird, verschwinden seine Checklisten-Einträge automatisch aus den aktiven Checklisten-Ansichten, bleiben aber im Thread erhalten.
+Jeder Eintrag verlinkt direkt zurück zum ursprünglichen Beitrag, damit du den umgebenden Kontext lesen kannst. Threads und Beiträge mit Checklisten zeigen außerdem einen kompakten Fortschrittszähler (zum Beispiel **2/5**) in Thread-Vorschauen, Eintrags-Überschriften und Checklisten-Karten an, der offene und erledigte Einträge zählt und verworfene ausschließt. Wenn ein Thread gesperrt wird, verschwinden seine Checklisten-Einträge automatisch aus den aktiven Checklisten-Ansichten, bleiben aber im Thread erhalten.
 
 Gruppen-Admins können den Tab „Checklisten“ unter **Einstellungen → Funktionen** ein- oder ausschalten.
 
@@ -88,6 +90,6 @@ Checklisten werden auch in E-Mail-Benachrichtigungen (`☐`, `☑`, `⊘`), Chat
 
 Checklisten sind bewusst schlank gehalten, damit Loomio auf Diskussionen und Entscheidungen fokussiert bleibt und nicht zu einem Projektmanagementsystem wird.
 
-- Es gibt keine Fälligkeitsdaten, automatischen Erinnerungs-E-Mails, Prioritäten, Abhängigkeiten, Kanban-Boards oder wiederkehrenden Aufgabenabläufe.
+- Es gibt keine Datumsauswahl, benutzerdefinierten Erinnerungspläne, Prioritäten, Abhängigkeiten, Kanban-Boards oder wiederkehrenden Aufgabenabläufe.
 - Checklisten eignen sich am besten für kurze Listen konkreter nächster Schritte, die mit einem Thread oder einer Entscheidung verknüpft sind.
 - Wenn dein Team Projekt- oder Sprint-Tracking benötigt, halte die Entscheidung und das übergeordnete Fazit in Loomio fest und verlinke auf dein dediziertes Projektmanagement-Tool. Unter [Integrationen](/en/user_manual/integrations) erfährst du, wie Loomio mit anderen Tools zusammenarbeitet.

@@ -35,13 +35,14 @@ fi:
     tasks: Tarkistuslistat
     your_tasks: Omat tarkistuslistat
     permission_denied: Sinulla ei ole oikeutta päivittää tätä tarkistuslistan kohtaa
-    task_placeholder: Lisää tarkistuslistan kohta ja {'@'}mainitse joku tarvittaessa
     status_dismissed: Ohitettu
     search_tasks: Hae tarkistuslistoista
     no_open_tasks: Sinulla ei ole avoimia tarkistuslistan kohtia
     no_matching_tasks: Yksikään tarkistuslistan kohta ei vastaa suodattimia
     no_tasks_assigned: Sinulle ei ole osoitettu tarkistuslistan kohtia
     progress_label: "{done} / {total} tehty"
+    task_placeholder: Lisää kohta ({'@'}mainitse osoittaaksesi, VVVV-KK-PP muistutusta varten)
+    set_reminder: Aseta muistutus
   templates:
     template_gallery: Malli galleria
     title_template: "%{title} Malli"
@@ -859,6 +860,7 @@ fi:
       thread_locked: "%{actor} lukitsi ketjun: %{title}"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
       new_moderator: "%{actor} teki sinusta ryhmän %{title} moderaattorin"
+      task_due: 'Tarkistuslistan kohta erääntyy: %{title}'
     without_title:
       unknown_sender: Tarkista tuntemattoman lähettäjän sähköposti
       group_announced: "%{actor} kutsui sinut ryhmään"
@@ -898,6 +900,7 @@ fi:
       outcome_updated: "%{actor} päivitti lopputuloksen"
       thread_locked: "%{actor} lukitsi ketjun"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
+      task_due: Tarkistuslistan kohta erääntyy
     hints:
       poll_closing_soon: Nyt on hyvä aika äänestää, muuttaa mieltäsi tai kannustaa muita osallistumaan.
       poll_closing_soon_author: Haluat ehkä muistuttaa ihmisiä äänestämään tai pidentää määräaikaa.
@@ -944,6 +947,7 @@ fi:
       thread_locked: "%{actor} lukitsi ketjun: %{title}"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
       new_moderator: "%{actor} teki sinusta ryhmän %{title} moderaattorin"
+      task_due: 'Tarkistuslistan muistutus: %{title}'
   discussion_fork_actions:
     move: Liikkua
     moved: Siirretään kommentteja, tämä voi kestää hetken

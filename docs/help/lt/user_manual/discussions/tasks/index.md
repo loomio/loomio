@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: 6ff832269c09430c
-  add-a-checklist: '01989b06cf307e80'
-  checklists-views: 44b1137e62c74516
+  add-a-checklist: 83d4fe7a0dd7347d
+  checklists-views: fcf09e580dcf6ca8
   working-with-items: 4d41f9aee0748982
-  intended-limits: 4e0aec703317e89d
+  intended-limits: f8b2ca558d2e9a28
 title: Kontroliniai sąrašai
 title_source: 4d03ed9d62c879a9
 title_generated: 47208e56afa3ad20
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,6 +45,8 @@ Jei rašai Markdown formatu, kontrolinius sąrašus gali kurti tiesiogiai su sta
 
 Paminėk grupės narį su **@** kontrolinio sąrašo punkte, kad priskirtum jį tam asmeniui. Paminėtas asmuo kaip įprasta gauna pranešimą, o punktas atsiranda jo asmeniniame **Kontroliniai sąrašai** rodinyje.
 
+Priskirtame kontrolinio sąrašo punkte įrašyk vieną ar daugiau datų formatu `YYYY-MM-DD` (pavyzdžiui, `2026-12-18` arba ir priminimo, ir termino datą), kad kiekvieną iš tų dienų 7:00 ryto priskirto naudotojo laiko juostoje būtų suplanuotas pranešimas, tik jei punktas nėra pažymėtas kaip atliktas arba atmestas. Pranešimai atitinka naudotojo gijos, grupės ir paskyros pranešimų nuostatas, kitais formatais parašytos datos (pavyzdžiui, `Dec 18`) priminimų nesuplanuoja, o grupės, kuriose Kontroliniai sąrašai išjungti, datų priminimų nepaiso.
+
 ![Redaktoriaus įrankių juosta, kurioje paryškintas Kontrolinis sąrašas su priskirtu regatos kontrolinio sąrašo punktu](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio surenka kontrolinių sąrašų punktus iš neužrakintų gijų į du rodi
 - **Visos grupės → Kontroliniai sąrašai** rodo kontrolinių sąrašų punktus visose tavo grupėse, kuriuose yra tavo **@paminėjimas**.
 - **Grupės puslapis → Kontroliniai sąrašai** rodo kontrolinių sąrašų punktus visoje grupėje (ir pasirinktinai pogrupiuose) su filtrais pagal būseną (**Atlikti**, **Atlikta**, **Atmesta** arba **Visi**), asmenį, pogrupį, kategorijos žymą ir paiešką.
 
-Kiekvienas punktas turi tiesioginę nuorodą į pradinį įrašą, kad galėtum perskaityti aplinkinį kontekstą. Kai gija užrakinama, jos kontrolinių sąrašų punktai automatiškai pašalinami iš aktyvių Kontrolinių sąrašų rodinių, bet lieka nepakitę pačioje gijoje.
+Kiekvienas punktas turi tiesioginę nuorodą į pradinį įrašą, kad galėtum perskaityti aplinkinį kontekstą. Gijose ir įrašuose su kontroliniais sąrašais gijų peržiūrose, punktų antraštėse ir Kontrolinių sąrašų kortelėse taip pat rodomas kompaktiškas atlikimo skaitiklis (pavyzdžiui, **2/5**), kuris skaičiuoja nebaigtus ir atliktus punktus, neįtraukdamas atmestų. Kai gija užrakinama, jos kontrolinių sąrašų punktai automatiškai pašalinami iš aktyvių Kontrolinių sąrašų rodinių, bet lieka nepakitę pačioje gijoje.
 
 Grupės administratoriai gali įjungti arba išjungti Kontrolinių sąrašų skirtuką skiltyje **Nustatymai → Funkcijos**.
 
@@ -88,6 +90,6 @@ Kontroliniai sąrašai taip pat perkeliami į el. pašto pranešimus (`☐`, `�
 
 Kontroliniai sąrašai yra sąmoningai paprasti, kad Loomio išliktų sutelktas į diskusijas ir sprendimų priėmimą, o ne taptų projektų valdymo sistema.
 
-- Nėra terminų, automatinių priminimo el. laiškų, prioritetų, priklausomybių, Kanban lentų ar pasikartojančių užduočių darbo eigų.
+- Nėra datų parinkiklių, tinkintų priminimų tvarkaraščių, prioritetų, priklausomybių, Kanban lentų ar pasikartojančių užduočių darbo eigų.
 - Kontroliniai sąrašai geriausiai tinka trumpiems konkrečių tolesnių veiksmų sąrašams, susietiems su gija ar sprendimu.
 - Jei tavo komandai reikia projektų ar sprintų sekimo, laikyk sprendimą ir aukšto lygio išvadą Loomio ir pridėk nuorodą į specializuotą projektų valdymo įrankį. Žr. [Integracijos](/en/user_manual/integrations), kad sužinotum, kaip Loomio dera su kitais įrankiais.

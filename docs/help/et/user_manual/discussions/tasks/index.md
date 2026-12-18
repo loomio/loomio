@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: b3ea07f64e435a21
-  add-a-checklist: 745a6ddc6edb6c4d
-  checklists-views: b0be9c94636c91cf
+  add-a-checklist: 9bd77669b247f375
+  checklists-views: c5c03fa95ae53a6d
   working-with-items: 68f4722b83423e0d
-  intended-limits: c98c83ddb7a2aaed
+  intended-limits: 67d72501331066b5
 title: Kontrollnimekirjad
 title_source: 4d03ed9d62c879a9
 title_generated: 96c9c3806cd281ad
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,6 +45,8 @@ Kui kirjutad Markdownis, saad luua kontrollnimekirju otse tavalise märkeruudu s
 
 Maini kontrollnimekirja punktis grupi liiget märgiga **@**, et punkt talle määrata. Kellegi mainimine saadab talle tavapärase teavituse ja lisab punkti tema isiklikku vaatesse **Kontrollnimekirjad**.
 
+Lisa määratud kontrollnimekirja punkti üks või mitu kuupäeva vormingus `YYYY-MM-DD` (näiteks `2026-12-18` või nii meeldetuletuse kuupäev kui ka tähtaeg), et ajastada igaks kuupäevaks kell 7.00 määratud kasutaja ajavööndis teavitus, kui punkt ei ole märgitud tehtuks ega kõrvale jäetuks. Teavitused järgivad kasutaja lõime, grupi ja konto teavituseelistusi; muus vormingus kirjutatud kuupäevad (näiteks `Dec 18`) ei ajasta meeldetuletusi ning grupid, kus Kontrollnimekirjad on välja lülitatud, eiravad kuupäevapõhiseid meeldetuletusi.
+
 ![Redaktori tööriistariba, kus on esile tõstetud Kontrollnimekiri koos määratud regati kontrollnimekirja punktiga](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio koondab lukustamata lõimede kontrollnimekirja punktid kahte vaatesse, r�
 - **Kõik grupid → Kontrollnimekirjad** näitab sinu gruppide kontrollnimekirja punkte, kus sind on **@mainitud**.
 - **Grupi leht → Kontrollnimekirjad** näitab kontrollnimekirja punkte kogu grupis (ja soovi korral alamgruppides), koos filtritega oleku (**Teha**, **Tehtud**, **Kõrvale jäetud** või **Kõik**), inimese, alamgrupi, kategooria sildi ja otsingu jaoks.
 
-Iga punkt viib otse tagasi algse postituse juurde, et saaksid lugeda ümbritsevat konteksti. Kui lõim lukustatakse, kaovad selle kontrollnimekirja punktid automaatselt aktiivsetest kontrollnimekirjade vaadetest, kuid jäävad lõimes alles.
+Iga punkt viib otse tagasi algse postituse juurde, et saaksid lugeda ümbritsevat konteksti. Kontrollnimekirjadega lõimed ja postitused kuvavad lõime eelvaadetes, punktide päistes ja Kontrollnimekirjade kaartidel ka kompaktset täitmise loendurit (näiteks **2/5**), mis loeb kokku avatud ja tehtud punktid, jättes kõrvale jäetud punktid välja. Kui lõim lukustatakse, kaovad selle kontrollnimekirja punktid automaatselt aktiivsetest kontrollnimekirjade vaadetest, kuid jäävad lõimes alles.
 
 Grupi administraatorid saavad vahekaardi Kontrollnimekirjad sisse või välja lülitada jaotises **Seaded → Funktsioonid**.
 
@@ -88,6 +90,6 @@ Kontrollnimekirjad kanduvad edasi ka e-posti teavitustesse (`☐`, `☑`, `⊘`)
 
 Kontrollnimekirjad on taotluslikult lihtsad, et Loomio keskenduks arutelule ja otsustamisele ega muutuks projektijuhtimissüsteemiks.
 
-- Puuduvad tähtajad, automaatsed meeldetuletuskirjad, prioriteedid, sõltuvused, Kanbani tahvlid ja korduvate ülesannete töövood.
+- Puuduvad kuupäevavalijad, kohandatud meeldetuletuste ajakavad, prioriteedid, sõltuvused, Kanbani tahvlid ja korduvate ülesannete töövood.
 - Kontrollnimekirjad sobivad kõige paremini lühikeste konkreetsete järeltegevuste loendite jaoks, mis on seotud mõne lõime või otsusega.
 - Kui sinu meeskond vajab projektide või sprintide jälgimist, hoia otsus ja üldine järeldus Loomios ning lisa link oma eraldiseisvale projektijuhtimistööriistale. Vaata jaotist [Integratsioonid](/en/user_manual/integrations), et näha, kuidas Loomio teiste tööriistadega koos töötab.

@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { ref, computed, watch, onMounted, onBeforeUnmount, toRef } from 'vue';
+import { ref, computed, watch, nextTick, defineAsyncComponent, onMounted, onBeforeUnmount, toRef } from 'vue';
 import { useDisplay } from 'vuetify';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
@@ -9,6 +9,7 @@ import { I18n } from '@/i18n';
 import { convertToMd } from '@/shared/services/format_converter';
 import { contentExtensions } from './content_extensions';
 import { collabSeed, SEED_FIELD } from './collab_seed';
+import { IsoDatePicker, applyIsoDateToEditor, parseLocalIsoDate, formatLocalIsoDate } from './extension_iso_date';
 import { Placeholder, Dropcursor, Gapcursor, CharacterCount } from '@tiptap/extensions';
 
 import { Editor, EditorContent } from '@tiptap/vue-3';
@@ -30,6 +31,8 @@ import { IndexeddbPersistence } from 'y-indexeddb';
 import { useMentionSuggestion } from './mention_suggestion';
 import { useAttaching } from './composables/useAttaching';
 import * as Y from 'yjs'
+
+const IsoDatePickerMenu = defineAsyncComponent(() => import('./iso_date_picker_menu.vue'));
 
 const isValidHttpUrl = function(string) {
   let url = undefined;
@@ -71,6 +74,12 @@ const linkUrl = ref("");
 const iframeUrl = ref("");
 const linkDialogIsOpen = ref(false);
 const iframeDialogIsOpen = ref(false);
+const datePickerOpen = ref(false);
+const datePickerTarget = ref(null);
+const datePickerRange = ref(null);
+const datePickerInsertPos = ref(null);
+const datePickerModel = ref(null);
+const datePickerTitle = ref(null);
 const fetchedUrls = ref([]);
 const filesField = ref(null);
 const imagesField = ref(null);
@@ -259,6 +268,49 @@ const setIframeUrl = () => {
   iframeDialogIsOpen.value = false;
 };
 
+const openDatePicker = ({ date, from, to, target }) => {
+  const parsed = parseLocalIsoDate(date);
+  if (!parsed) return;
+
+  const reopen = datePickerOpen.value;
+  datePickerOpen.value = false;
+  datePickerRange.value = { date, from, to };
+  datePickerInsertPos.value = null;
+  datePickerModel.value = parsed;
+  datePickerTarget.value = target;
+  datePickerTitle.value = editor.value?.isActive('taskList') ? I18n.global.t('tasks.set_reminder') : null;
+
+  if (reopen) {
+    nextTick(() => { datePickerOpen.value = true; });
+  } else {
+    datePickerOpen.value = true;
+  }
+};
+
+const openInsertDatePicker = (event, pos = null) => {
+  const reopen = datePickerOpen.value;
+  datePickerOpen.value = false;
+  datePickerRange.value = null;
+  datePickerInsertPos.value = Number.isInteger(pos) ? pos : null;
+  datePickerModel.value = new Date();
+  datePickerTarget.value = event?.currentTarget || event;
+  datePickerTitle.value = I18n.global.t('tasks.set_reminder');
+
+  if (reopen) {
+    nextTick(() => { datePickerOpen.value = true; });
+  } else {
+    datePickerOpen.value = true;
+  }
+};
+
+const onDatePicked = (value) => {
+  const nextDate = formatLocalIsoDate(value);
+  const range = datePickerRange.value;
+  const insertPos = datePickerInsertPos.value;
+  datePickerOpen.value = false;
+  applyIsoDateToEditor(editor.value, nextDate, range, insertPos);
+};
+
 const emojiPicked = (shortcode, unicode) => {
   editor.value.chain()
       .insertContent(unicode)
@@ -401,9 +453,14 @@ onMounted(() => {
       }),
       Dropcursor,
       Gapcursor,
+      IsoDatePicker.configure({
+        onDateClick: openDatePicker,
+        onInsertDate: ({ pos, target }) => openInsertDatePicker(target, pos),
+      }),
       Placeholder.configure({placeholder: () => props.placeholder}),
     ],
     onUpdate: ({ editor: instance }) => {
+      datePickerOpen.value = false;
       if (props.maxLength) { checkLength(); }
       updateMentionState(instance);
       emit('draft-text', instance.getText({blockSeparator: ''}));
@@ -621,6 +678,16 @@ div.mb-2.collab-editor(:class="{'collab-editor--server-synced': serverSynced}")
   link-previews(:model="model" :remove="removeLinkPreview")
   files-list(:files="files", v-on:removeFile="removeFile")
 
+  iso-date-picker-menu(
+    v-if="datePickerOpen"
+    :open="datePickerOpen"
+    :target="datePickerTarget"
+    :model-value="datePickerModel"
+    :title="datePickerTitle"
+    @update:open="datePickerOpen = $event"
+    @pick="onDatePicked"
+  )
+
   form(style="display: block" @change="fileSelected")
     input.collab-editor__files-input.d-none(ref="filesField" type="file" name="files" multiple=true)
 
@@ -719,6 +786,17 @@ img.collaboration-cursor__avatar {
 .ProseMirror {
   outline: none;
   min-height: 64px;
+}
+
+.ProseMirror .lmo-iso-date {
+  cursor: pointer;
+  border-bottom: 1px dashed rgba(var(--v-theme-primary), 0.55);
+  border-radius: 2px;
+  transition: background-color 0.15s ease;
+}
+
+.ProseMirror .lmo-iso-date:hover {
+  background-color: rgba(var(--v-theme-primary), 0.1);
 }
 
 progress {

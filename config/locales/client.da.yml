@@ -35,13 +35,14 @@ da:
     tasks: Tjeklister
     your_tasks: Dine tjeklister
     permission_denied: Du har ikke tilladelse til at opdatere dette tjeklistepunkt
-    task_placeholder: Tilføj et tjeklistepunkt, og {'@'}nævn nogen efter behov
     status_dismissed: Afvist
     search_tasks: Søg i tjeklister
     no_open_tasks: Du har ingen åbne tjeklistepunkter
     no_matching_tasks: Ingen tjeklistepunkter matcher dine filtre
     no_tasks_assigned: Der er ingen tjeklistepunkter tildelt dig
     progress_label: "{done} af {total} udført"
+    task_placeholder: Tilføj et punkt ({'@'}nævn for at tildele, ÅÅÅÅ-MM-DD for påmindelse)
+    set_reminder: Indstil påmindelse
   templates:
     template_gallery: Skabelongalleri
     title_template: "%{title} skabelon"
@@ -859,6 +860,7 @@ da:
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
       new_moderator: "%{actor} har gjort dig til moderator af %{title}"
+      task_due: 'Tjeklistepunkt forfalder i: %{title}'
     without_title:
       unknown_sender: Gennemgå venligst e-mail fra ukendt afsender
       group_announced: "%{actor} inviterede dig til en gruppe"
@@ -898,6 +900,7 @@ da:
       outcome_updated: "%{actor} opdaterede resultatet"
       thread_locked: "%{actor} låste tråden"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
+      task_due: Tjeklistepunkt forfalder
     hints:
       poll_closing_soon: Nu er det et godt tidspunkt at stemme, ændre mening eller opfordre andre til at deltage.
       poll_closing_soon_author: Du vil måske gerne minde folk om at stemme eller forlænge fristen.
@@ -944,6 +947,7 @@ da:
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
       new_moderator: "%{actor} har gjort dig til moderator af %{title}"
+      task_due: 'Tjeklistepåmindelse: %{title}'
   discussion_fork_actions:
     move: Flyt
     moved: Bevægende kommentarer, det kan tage et øjeblik

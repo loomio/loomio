@@ -1,22 +1,22 @@
 ---
 title: Checklists
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: 6f5946ad48176a35
-  add-a-checklist: ab823787e2a31675
-  checklists-views: 7054d8c7343df7d8
+  add-a-checklist: b0fca7d5515482fc
+  checklists-views: ff3b4ffad531e945
   working-with-items: 8a47269e035c25a0
-  intended-limits: 3062f0055d4701ee
+  intended-limits: 715ada6cbf244504
 title_source: 4d03ed9d62c879a9
 title_generated: 4d03ed9d62c879a9
 ---
@@ -45,6 +45,8 @@ Als je in Markdown schrijft, kun je checklists direct maken met standaard aankru
 
 Vermeld een groepslid met **@** in een checklistitem om het aan diegene toe te wijzen. Wanneer je iemand vermeldt, ontvangt die persoon zoals gebruikelijk een melding en wordt het item toegevoegd aan diens persoonlijke weergave **Checklists**.
 
+Voeg een of meer datums in de indeling `YYYY-MM-DD` (bijvoorbeeld `2026-12-18`, of zowel een herinneringsdatum als een vervaldatum) toe aan een toegewezen checklistitem om om 07:00 uur op elke datum in de tijdzone van de toegewezen gebruiker een melding in te plannen, maar alleen als het item niet als voltooid of afgewezen is gemarkeerd. Meldingen volgen de meldingsvoorkeuren van de gebruiker voor de thread, de groep en het account, datums in andere indelingen (zoals `Dec 18`) plannen geen herinneringen in, en groepen waarin Checklists is uitgeschakeld negeren datumherinneringen.
+
 ![Opmaakwerkbalk met Checklist gemarkeerd en een toegewezen checklistitem voor een regatta](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio verzamelt checklistitems uit ontgrendelde threads in twee weergaven, gegr
 - **Alle groepen → Checklists** toont checklistitems uit al je groepen waarin je bent **@vermeld**.
 - **Groepspagina → Checklists** toont checklistitems uit de groep (en optioneel subgroepen), met filters voor status (**Te doen**, **Voltooid**, **Afgewezen** of **Alle**), persoon, subgroep, categorielabel en zoeken.
 
-Elk item linkt direct terug naar het oorspronkelijke bericht, zodat je de omliggende context kunt lezen. Wanneer een thread wordt vergrendeld, verdwijnen de bijbehorende checklistitems automatisch uit de actieve Checklists-weergaven, terwijl ze in de thread behouden blijven.
+Elk item linkt direct terug naar het oorspronkelijke bericht, zodat je de omliggende context kunt lezen. Threads en berichten met checklists tonen ook een compacte voltooiingsteller (zoals **2/5**) op threadvoorbeelden, kopteksten van items en Checklists-kaarten, waarbij openstaande en voltooide items worden meegeteld en afgewezen items buiten beschouwing blijven. Wanneer een thread wordt vergrendeld, verdwijnen de bijbehorende checklistitems automatisch uit de actieve Checklists-weergaven, terwijl ze in de thread behouden blijven.
 
 Groepsadmins kunnen het tabblad Checklists in- of uitschakelen via **Instellingen → Functies**.
 
@@ -88,6 +90,6 @@ Checklists worden ook meegenomen in e-mailmeldingen (`☐`, `☑`, `⊘`), chati
 
 Checklists zijn bewust lichtgewicht gehouden, zodat Loomio gericht blijft op discussie en besluitvorming in plaats van een projectmanagementsysteem te worden.
 
-- Er zijn geen vervaldatums, automatische herinneringsmails, prioriteiten, afhankelijkheden, Kanban-borden of terugkerende taakworkflows.
+- Er zijn geen datumkiezers, aangepaste herinneringsschema's, prioriteiten, afhankelijkheden, Kanban-borden of terugkerende taakworkflows.
 - Checklists werken het best voor korte lijsten met concrete vervolgstappen die gekoppeld zijn aan een thread of besluit.
 - Als je team project- of sprinttracking nodig heeft, houd het besluit en de conclusie op hoofdlijnen dan in Loomio en link naar je eigen projectmanagementtool. Zie [Integraties](/en/user_manual/integrations) om te zien hoe Loomio samenwerkt met andere tools.

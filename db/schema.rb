@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.2].define(version: 2026_12_18_000000) do
+ActiveRecord::Schema[8.2].define(version: 2026_12_18_100000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -1254,7 +1254,9 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_18_000000) do
     t.integer "position", default: 0, null: false
     t.datetime "dismissed_at"
     t.bigint "topic_id"
+    t.date "reminder_dates", default: [], null: false, array: true
     t.index ["discarded_at"], name: "index_tasks_on_discarded_at"
+    t.index ["id"], name: "index_tasks_with_active_reminders", where: "((discarded_at IS NULL) AND (done_at IS NULL) AND (dismissed_at IS NULL) AND (cardinality(reminder_dates) > 0))"
     t.index ["record_type", "record_id"], name: "index_tasks_on_record_type_and_record_id"
     t.index ["topic_id"], name: "index_tasks_on_topic_id_active", where: "((discarded_at IS NULL) AND (dismissed_at IS NULL))"
     t.check_constraint "NOT (done_at IS NOT NULL AND dismissed_at IS NOT NULL)", name: "tasks_not_done_and_dismissed"
@@ -1265,6 +1267,8 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_18_000000) do
     t.bigint "task_id", null: false
     t.datetime "updated_at", null: false
     t.bigint "user_id", null: false
+    t.date "reminded_on"
+    t.index ["task_id", "reminded_on"], name: "index_tasks_users_on_task_id_and_reminded_on"
     t.index ["task_id"], name: "index_tasks_users_on_task_id"
     t.index ["user_id"], name: "index_tasks_users_on_user_id"
   end

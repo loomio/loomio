@@ -35,13 +35,14 @@ hu:
     tasks: Ellenőrzőlisták
     your_tasks: Ellenőrzőlistáid
     permission_denied: Nincs jogosultságod ennek az ellenőrzőlista-elemnek a frissítéséhez
-    task_placeholder: Adj hozzá egy ellenőrzőlista-elemet, és szükség esetén {'@'}említs meg valakit
     status_dismissed: Elvetve
     search_tasks: Ellenőrzőlisták keresése
     no_open_tasks: Nincsenek nyitott ellenőrzőlista-elemeid
     no_matching_tasks: Nincs a szűrőknek megfelelő ellenőrzőlista-elem
     no_tasks_assigned: Nincsenek neked kiosztott ellenőrzőlista-elemek
     progress_label: "{done} / {total} kész"
+    task_placeholder: Adj hozzá egy elemet ({'@'}említés a kiosztáshoz, ÉÉÉÉ-HH-NN emlékeztetőhöz)
+    set_reminder: Emlékeztető beállítása
   templates:
     template_gallery: Sablongaléria
     title_template: "%{title} Sablon"
@@ -861,6 +862,7 @@ hu:
       thread_locked: "%{actor} zárolta a témát: %{title}"
       membership_request_declined: A(z) %{title} közösséghez való csatlakozási kérelmét elutasították
       new_moderator: "%{actor} moderátorrá tett itt: %{title}"
+      task_due: 'Esedékes ellenőrzőlista-elem itt: %{title}'
     without_title:
       unknown_sender: Kérjük, tekintse át az ismeretlen feladótól kapott e-mailt
       group_announced: "%{actor} meghívott egy csoportba"
@@ -900,6 +902,7 @@ hu:
       outcome_updated: "%{actor} frissítette az eredményt"
       thread_locked: "%{actor} zárolta a témát"
       membership_request_declined: A(z) %{title} közösséghez való csatlakozási kérelmét elutasították
+      task_due: Esedékes ellenőrzőlista-elem
     hints:
       poll_closing_soon: Itt az ideje, hogy szavazzon, meggondolja magát, vagy bátorítson másokat a részvételre.
       poll_closing_soon_author: Emlékeztetheti az embereket, hogy szavazzanak, vagy hosszabbítsák meg a határidőt.
@@ -946,6 +949,7 @@ hu:
       thread_locked: "%{actor} zárolta a témát: %{title}"
       membership_request_declined: A(z) %{title} közösséghez való csatlakozási kérelmét elutasították
       new_moderator: "%{actor} moderátorrá tett itt: %{title}"
+      task_due: 'Ellenőrzőlista-emlékeztető: %{title}'
   discussion_fork_actions:
     move: Mozgat
     moved: A megjegyzések áthelyezése eltarthat egy ideig
