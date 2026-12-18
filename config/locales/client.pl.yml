@@ -35,13 +35,13 @@ pl:
     tasks: Listy kontrolne
     your_tasks: Twoje listy kontrolne
     permission_denied: Nie masz uprawnień do aktualizacji tego elementu listy kontrolnej
-    task_placeholder: Dodaj element listy kontrolnej i {'@'}wspomnij o kimś w razie potrzeby
     status_dismissed: Odrzucone
     search_tasks: Szukaj list kontrolnych
     no_open_tasks: Nie masz otwartych elementów list kontrolnych
     no_matching_tasks: Brak elementów list kontrolnych pasujących do filtrów
     no_tasks_assigned: Brak elementów list kontrolnych przypisanych do Ciebie
     progress_label: Wykonano {done} z {total}
+    task_placeholder: Dodaj element ({'@'}wzmianka, aby przypisać, RRRR-MM-DD dla przypomnienia)
   templates:
     template_gallery: Galeria szablonów
     title_template: Szablon %{title}

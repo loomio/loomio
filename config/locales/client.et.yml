@@ -33,13 +33,13 @@ et:
     tasks: Kontrollnimekirjad
     your_tasks: Sinu kontrollnimekirjad
     permission_denied: Sul pole õigust seda kontrollnimekirja punkti uuendada
-    task_placeholder: Lisa kontrollnimekirja punkt ja vajadusel {'@'}maini kedagi
     status_dismissed: Kõrvale jäetud
     search_tasks: Otsi kontrollnimekirju
     no_open_tasks: Sul pole ühtegi avatud kontrollnimekirja punkti
     no_matching_tasks: Ükski kontrollnimekirja punkt ei vasta sinu filtritele
     no_tasks_assigned: Sulle pole määratud ühtegi kontrollnimekirja punkti
     progress_label: "{done}/{total} tehtud"
+    task_placeholder: Lisa punkt ({'@'}maini määramiseks, AAAA-KK-PP meeldetuletuseks)
   tips:
     get_started_here: Tutvu Loomioga 4 lihtsa sammuga
     youve_completed_all_the_steps: "\U0001F389 Oled kõik sammud läbinud!"

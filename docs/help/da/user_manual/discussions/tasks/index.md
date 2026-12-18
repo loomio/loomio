@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 7940c3016bea1c9c
-  add-a-checklist: c2c9368b32fd0186
+  add-a-checklist: 71baa0073e26cd93
   checklists-views: 98b93b18f4d7629f
   working-with-items: 0a2eeb02686bfabf
   intended-limits: a207700a12b2fff7
 title: Tjeklister
 title_source: 4d03ed9d62c879a9
 title_generated: d61596e0f6a7a4c6
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,7 +45,7 @@ Hvis du skriver i Markdown, kan du oprette tjeklister direkte med standard afkry
 
 Nævn et gruppemedlem med **@** i et tjeklistepunkt for at tildele punktet til vedkommende. Når du nævner nogen, får de en notifikation som normalt, og punktet tilføjes til deres personlige visning **Tjeklister**.
 
-Inkluder en dato i formatet `YYYY-MM-DD` (for eksempel `2026-12-18`) i et tildelt tjeklistepunkt for at planlægge en notifikation kl. 07:00 den pågældende dato i den tildelte brugers tidszone, men kun hvis punktet ikke er markeret som udført eller afvist. Notifikationer følger brugerens notifikationsindstillinger for tråd, gruppe og konto, datoer skrevet i andre formater (såsom `Dec 18`) planlægger ikke påmindelser, og grupper, hvor Tjeklister er slået fra, ignorerer datopåmindelser.
+Inkluder en eller flere datoer i formatet `YYYY-MM-DD` (for eksempel `2026-12-18`, eller både en påmindelsesdato og en forfaldsdato) i et tildelt tjeklistepunkt for at planlægge en notifikation kl. 07:00 på hver dato i den tildelte brugers tidszone, men kun hvis punktet ikke er markeret som udført eller afvist. Notifikationer følger brugerens notifikationsindstillinger for tråd, gruppe og konto, datoer skrevet i andre formater (såsom `Dec 18`) planlægger ikke påmindelser, og grupper, hvor Tjeklister er slået fra, ignorerer datopåmindelser.
 
 ![Redigeringsværktøjslinje, der fremhæver Tjekliste med et tildelt regatta-tjeklistepunkt](tasklist2.png)
 

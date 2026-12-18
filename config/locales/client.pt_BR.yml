@@ -35,13 +35,13 @@ pt_BR:
     tasks: Checklists
     your_tasks: Seus checklists
     permission_denied: Você não tem permissão para atualizar este item de checklist
-    task_placeholder: Adicione um item de checklist e {'@'}mencione alguém, se necessário
     status_dismissed: Dispensadas
     search_tasks: Buscar checklists
     no_open_tasks: Você não tem itens de checklist em aberto
     no_matching_tasks: Nenhum item de checklist corresponde aos seus filtros
     no_tasks_assigned: Não há itens de checklist atribuídos a você
     progress_label: "{done} de {total} concluídos"
+    task_placeholder: Adicione um item ({'@'}menção para atribuir, AAAA-MM-DD para lembrete)
   templates:
     template_gallery: Galeria de modelos
     title_template: "%{title} Modelo"

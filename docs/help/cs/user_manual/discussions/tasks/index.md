@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 82732fab3ec759b1
-  add-a-checklist: 10e1af85893a78d0
+  add-a-checklist: 1982c6885cffa299
   checklists-views: 98fec1f89f1fbee7
   working-with-items: 350d73534b748367
   intended-limits: ff15c020817041f1
 title: Seznamy úkolů
 title_source: 4d03ed9d62c879a9
 title_generated: 0efc133eb2ec4304
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,7 +45,7 @@ Pokud píšeš v Markdownu, můžeš seznamy úkolů vytvářet přímo pomocí 
 
 Zmínkou člena skupiny pomocí **@** uvnitř položky seznamu úkolů mu danou položku přiřadíš. Zmínka mu odešle běžné oznámení a přidá položku do jeho osobního zobrazení **Seznamy úkolů**.
 
-Pokud do přiřazené položky seznamu úkolů uvedeš datum ve formátu `YYYY-MM-DD` (například `2026-12-18`), naplánuje se oznámení na 7:00 v daný den v časovém pásmu přiřazeného uživatele, a to pouze pokud položka není označena jako hotová nebo zavrhnutá. Oznámení se řídí předvolbami oznámení uživatele pro vlákno, skupinu a účet, data zapsaná v jiných formátech (například `Dec 18`) připomínky neplánují a skupiny s vypnutými Seznamy úkolů připomínky k datům ignorují.
+Pokud do přiřazené položky seznamu úkolů uvedeš jedno nebo více dat ve formátu `YYYY-MM-DD` (například `2026-12-18`, nebo datum připomínky i termín splnění), naplánuje se oznámení na 7:00 v každý z těchto dnů v časovém pásmu přiřazeného uživatele, a to pouze pokud položka není označena jako hotová nebo zavrhnutá. Oznámení se řídí předvolbami oznámení uživatele pro vlákno, skupinu a účet, data zapsaná v jiných formátech (například `Dec 18`) připomínky neplánují a skupiny s vypnutými Seznamy úkolů připomínky k datům ignorují.
 
 ![Lišta editoru se zvýrazněným tlačítkem Zaškrtávací seznam a přiřazenou položkou seznamu úkolů pro regatu](tasklist2.png)
 

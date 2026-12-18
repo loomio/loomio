@@ -35,13 +35,13 @@ tr:
     tasks: Kontrol listeleri
     your_tasks: Kontrol listeleriniz
     permission_denied: Bu kontrol listesi öğesini güncelleme izniniz yok
-    task_placeholder: Bir kontrol listesi öğesi ekleyin ve gerekirse {'@'} ile birinden bahsedin
     status_dismissed: Yoksayıldı
     search_tasks: Kontrol listesi ara
     no_open_tasks: Açık kontrol listesi öğeniz yok
     no_matching_tasks: Filtrelerinizle eşleşen kontrol listesi öğesi yok
     no_tasks_assigned: Size atanmış kontrol listesi öğesi yok
     progress_label: "{done} / {total} tamamlandı"
+    task_placeholder: Öğe ekle (atamak için {'@'}bahsedin, hatırlatma için YYYY-AA-GG)
   templates:
     template_gallery: Şablon galerisi
     title_template: "%{title} Şablonu"

@@ -15,19 +15,19 @@ const i18n = createI18n({
   messages: {
     en: {
       common: { action: { restore: 'Restore' } },
-      tasks: { task_placeholder: 'Add a checklist item' }
+      tasks: { task_placeholder: "Add an item ({'@'}mention to assign, YYYY-MM-DD for a reminder)" }
     }
   }
 });
 
-function fakeNode({ checked = false, dismissed = false } = {}) {
+function fakeNode({ checked = false, dismissed = false, empty = false } = {}) {
   return {
     attrs: { checked, dismissed },
-    toString: () => 'taskItem(paragraph(text))'
+    toString: () => (empty ? 'taskItem(paragraph)' : 'taskItem(paragraph(text))')
   };
 }
 
-function mountTaskItem({ checked = false, dismissed = false, editable = true, updateAttributes = vi.fn(), parentClick = vi.fn() } = {}) {
+function mountTaskItem({ checked = false, dismissed = false, empty = false, editable = true, updateAttributes = vi.fn(), parentClick = vi.fn() } = {}) {
   const Host = defineComponent({
     props: { node: { type: Object, required: true } },
     setup(props) {
@@ -50,7 +50,7 @@ function mountTaskItem({ checked = false, dismissed = false, editable = true, up
   });
 
   return mount(Host, {
-    props: { node: fakeNode({ checked, dismissed }) },
+    props: { node: fakeNode({ checked, dismissed, empty }) },
     global: {
       plugins: [vuetify, i18n],
       stubs: {
@@ -112,6 +112,18 @@ describe('TaskItemComponent', () => {
       const input = wrapper.find('.task-item__checkbox input[type="checkbox"]');
       expect(input.exists()).toBe(true);
       expect(input.element.checked).toBe(false);
+    } finally {
+      wrapper.unmount();
+    }
+  });
+
+  it('shows the mention and reminder placeholder hint on empty checklist items', () => {
+    const wrapper = mountTaskItem({ empty: true });
+
+    try {
+      const text = wrapper.find('.task-item-text');
+      expect(text.classes()).toContain('task-item-is-empty');
+      expect(text.attributes('data-placeholder')).toBe('Add an item (@mention to assign, YYYY-MM-DD for a reminder)');
     } finally {
       wrapper.unmount();
     }

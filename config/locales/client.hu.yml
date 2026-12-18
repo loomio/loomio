@@ -35,13 +35,13 @@ hu:
     tasks: Ellenőrzőlisták
     your_tasks: Ellenőrzőlistáid
     permission_denied: Nincs jogosultságod ennek az ellenőrzőlista-elemnek a frissítéséhez
-    task_placeholder: Adj hozzá egy ellenőrzőlista-elemet, és szükség esetén {'@'}említs meg valakit
     status_dismissed: Elvetve
     search_tasks: Ellenőrzőlisták keresése
     no_open_tasks: Nincsenek nyitott ellenőrzőlista-elemeid
     no_matching_tasks: Nincs a szűrőknek megfelelő ellenőrzőlista-elem
     no_tasks_assigned: Nincsenek neked kiosztott ellenőrzőlista-elemek
     progress_label: "{done} / {total} kész"
+    task_placeholder: Adj hozzá egy elemet ({'@'}említés a kiosztáshoz, ÉÉÉÉ-HH-NN emlékeztetőhöz)
   templates:
     template_gallery: Sablongaléria
     title_template: "%{title} Sablon"

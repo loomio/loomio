@@ -1,19 +1,19 @@
 ---
 title: Checklists
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 7ea99d2f2f64dff5
-  add-a-checklist: 30c41ec0ee1a70f2
+  add-a-checklist: 3fdf755b2192b3be
   checklists-views: 90034f3cc26cf244
   working-with-items: a394e43d9ec80762
   intended-limits: 3775cef0dd0d07db
@@ -45,7 +45,7 @@ Se você escreve em Markdown, pode criar checklists diretamente usando a sintaxe
 
 Mencione um membro do grupo com **@** dentro de um item de checklist para atribuí-lo a essa pessoa. Mencionar alguém envia uma notificação normalmente e adiciona o item à visualização pessoal de **Checklists** dessa pessoa.
 
-Inclua uma data no formato `YYYY-MM-DD` (por exemplo, `2026-12-18`) em um item de checklist atribuído para agendar uma notificação às 7h dessa data no fuso horário do usuário atribuído, somente se o item não estiver marcado como concluído ou dispensado. As notificações seguem as preferências de notificação da conversa, do grupo e da conta do usuário, datas escritas em outros formatos (como `Dec 18`) não agendam lembretes, e grupos com Checklists desativado ignoram lembretes de data.
+Inclua uma ou mais datas no formato `YYYY-MM-DD` (por exemplo, `2026-12-18`, ou uma data de lembrete e uma data de vencimento) em um item de checklist atribuído para agendar uma notificação às 7h em cada data no fuso horário do usuário atribuído, somente se o item não estiver marcado como concluído ou dispensado. As notificações seguem as preferências de notificação da conversa, do grupo e da conta do usuário, datas escritas em outros formatos (como `Dec 18`) não agendam lembretes, e grupos com Checklists desativado ignoram lembretes de data.
 
 ![Barra de ferramentas do editor destacando Checklist com um item de checklist atribuído sobre a regata](tasklist2.png)
 

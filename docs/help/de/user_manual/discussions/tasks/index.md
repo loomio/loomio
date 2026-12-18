@@ -1,19 +1,19 @@
 ---
 title: Checklisten
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 65197815928adf8a
-  add-a-checklist: d51d0753bb6a5a29
+  add-a-checklist: 7a3ce80e2c33b3b3
   checklists-views: 1cdb49c1e6ce972e
   working-with-items: a42a535c2de76541
   intended-limits: 51c393faba5e3a8f
@@ -45,7 +45,7 @@ Wenn du in Markdown schreibst, kannst du Checklisten direkt mit der Standard-Syn
 
 Erwähne ein Gruppenmitglied mit **@** in einem Checklisten-Eintrag, um es diesem zuzuweisen. Durch das Erwähnen erhält die Person wie gewohnt eine Benachrichtigung und der Eintrag erscheint in ihrer persönlichen Ansicht **Checklisten**.
 
-Füge in einem zugewiesenen Checklisten-Eintrag ein Datum im Format `YYYY-MM-DD` (zum Beispiel `2026-12-18`) ein, um an diesem Datum um 7:00 Uhr in der Zeitzone der zugewiesenen Person eine Benachrichtigung zu planen – vorausgesetzt, der Eintrag ist nicht als erledigt oder verworfen markiert. Benachrichtigungen richten sich nach den Thread-, Gruppen- und Kontoeinstellungen für Benachrichtigungen der jeweiligen Person; Daten in anderen Formaten (wie `Dec 18`) lösen keine Erinnerungen aus, und Gruppen, in denen Checklisten deaktiviert sind, ignorieren Datumserinnerungen.
+Füge in einem zugewiesenen Checklisten-Eintrag ein oder mehrere Daten im Format `YYYY-MM-DD` (zum Beispiel `2026-12-18` oder sowohl ein Erinnerungsdatum als auch ein Fälligkeitsdatum) ein, um an jedem dieser Daten um 7:00 Uhr in der Zeitzone der zugewiesenen Person eine Benachrichtigung zu planen – vorausgesetzt, der Eintrag ist nicht als erledigt oder verworfen markiert. Benachrichtigungen richten sich nach den Thread-, Gruppen- und Kontoeinstellungen für Benachrichtigungen der jeweiligen Person; Daten in anderen Formaten (wie `Dec 18`) lösen keine Erinnerungen aus, und Gruppen, in denen Checklisten deaktiviert sind, ignorieren Datumserinnerungen.
 
 ![Formatierungsleiste des Editors mit hervorgehobener Checkliste und einem zugewiesenen Regatta-Checklisten-Eintrag](tasklist2.png)
 

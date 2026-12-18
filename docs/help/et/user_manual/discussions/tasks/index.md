@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: b3ea07f64e435a21
-  add-a-checklist: 9d7e636f086cc538
+  add-a-checklist: 9bd77669b247f375
   checklists-views: c5c03fa95ae53a6d
   working-with-items: 68f4722b83423e0d
   intended-limits: 67d72501331066b5
 title: Kontrollnimekirjad
 title_source: 4d03ed9d62c879a9
 title_generated: 96c9c3806cd281ad
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,7 +45,7 @@ Kui kirjutad Markdownis, saad luua kontrollnimekirju otse tavalise märkeruudu s
 
 Maini kontrollnimekirja punktis grupi liiget märgiga **@**, et punkt talle määrata. Kellegi mainimine saadab talle tavapärase teavituse ja lisab punkti tema isiklikku vaatesse **Kontrollnimekirjad**.
 
-Lisa määratud kontrollnimekirja punkti kuupäev vormingus `YYYY-MM-DD` (näiteks `2026-12-18`), et ajastada selleks kuupäevaks kell 7.00 määratud kasutaja ajavööndis teavitus, kui punkt ei ole märgitud tehtuks ega kõrvale jäetuks. Teavitused järgivad kasutaja lõime, grupi ja konto teavituseelistusi; muus vormingus kirjutatud kuupäevad (näiteks `Dec 18`) ei ajasta meeldetuletusi ning grupid, kus Kontrollnimekirjad on välja lülitatud, eiravad kuupäevapõhiseid meeldetuletusi.
+Lisa määratud kontrollnimekirja punkti üks või mitu kuupäeva vormingus `YYYY-MM-DD` (näiteks `2026-12-18` või nii meeldetuletuse kuupäev kui ka tähtaeg), et ajastada igaks kuupäevaks kell 7.00 määratud kasutaja ajavööndis teavitus, kui punkt ei ole märgitud tehtuks ega kõrvale jäetuks. Teavitused järgivad kasutaja lõime, grupi ja konto teavituseelistusi; muus vormingus kirjutatud kuupäevad (näiteks `Dec 18`) ei ajasta meeldetuletusi ning grupid, kus Kontrollnimekirjad on välja lülitatud, eiravad kuupäevapõhiseid meeldetuletusi.
 
 ![Redaktori tööriistariba, kus on esile tõstetud Kontrollnimekiri koos määratud regati kontrollnimekirja punktiga](tasklist2.png)
 

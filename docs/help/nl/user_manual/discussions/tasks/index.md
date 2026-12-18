@@ -1,19 +1,19 @@
 ---
 title: Checklists
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 6f5946ad48176a35
-  add-a-checklist: 469cfad9b3140fa5
+  add-a-checklist: b0fca7d5515482fc
   checklists-views: ff3b4ffad531e945
   working-with-items: 8a47269e035c25a0
   intended-limits: 715ada6cbf244504
@@ -45,7 +45,7 @@ Als je in Markdown schrijft, kun je checklists direct maken met standaard aankru
 
 Vermeld een groepslid met **@** in een checklistitem om het aan diegene toe te wijzen. Wanneer je iemand vermeldt, ontvangt die persoon zoals gebruikelijk een melding en wordt het item toegevoegd aan diens persoonlijke weergave **Checklists**.
 
-Voeg een datum in de indeling `YYYY-MM-DD` (bijvoorbeeld `2026-12-18`) toe aan een toegewezen checklistitem om om 07:00 uur op die datum in de tijdzone van de toegewezen gebruiker een melding in te plannen, maar alleen als het item niet als voltooid of afgewezen is gemarkeerd. Meldingen volgen de meldingsvoorkeuren van de gebruiker voor de thread, de groep en het account, datums in andere indelingen (zoals `Dec 18`) plannen geen herinneringen in, en groepen waarin Checklists is uitgeschakeld negeren datumherinneringen.
+Voeg een of meer datums in de indeling `YYYY-MM-DD` (bijvoorbeeld `2026-12-18`, of zowel een herinneringsdatum als een vervaldatum) toe aan een toegewezen checklistitem om om 07:00 uur op elke datum in de tijdzone van de toegewezen gebruiker een melding in te plannen, maar alleen als het item niet als voltooid of afgewezen is gemarkeerd. Meldingen volgen de meldingsvoorkeuren van de gebruiker voor de thread, de groep en het account, datums in andere indelingen (zoals `Dec 18`) plannen geen herinneringen in, en groepen waarin Checklists is uitgeschakeld negeren datumherinneringen.
 
 ![Opmaakwerkbalk met Checklist gemarkeerd en een toegewezen checklistitem voor een regatta](tasklist2.png)
 

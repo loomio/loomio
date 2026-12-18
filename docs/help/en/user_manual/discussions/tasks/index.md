@@ -22,7 +22,7 @@ If you write in Markdown, you can create checklists directly using standard chec
 
 Mention a group member with **@** inside a checklist item to assign it to them. Mentioning someone notifies them as usual and adds the item to their personal **Checklists** view.
 
-Include a date in the format `YYYY-MM-DD` (for example, `2026-12-18`) in an assigned checklist item to schedule a notification at 7:00 am on that date in the assigned user's timezone, only if the item is not marked as complete or dismissed. Notifications follow the user's thread, group, and account notification preferences, dates written in other formats (such as `Dec 18`) do not schedule reminders, and groups with Checklists turned off ignore date reminders.
+Include one or more dates in the format `YYYY-MM-DD` (for example, `2026-12-18`, or both a reminder date and a due date) in an assigned checklist item to schedule a notification at 7:00 am on each date in the assigned user's timezone, only if the item is not marked as complete or dismissed. Notifications follow the user's thread, group, and account notification preferences, dates written in other formats (such as `Dec 18`) do not schedule reminders, and groups with Checklists turned off ignore date reminders.
 
 ![Editor toolbar highlighting Checklist with an assigned regatta checklist item](tasklist2.png)
 

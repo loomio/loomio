@@ -1,19 +1,19 @@
 ---
 title: Listas de tareas
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 36849ddc541956d9
-  add-a-checklist: 167520f180eef596
+  add-a-checklist: ec98b0616eb9317d
   checklists-views: c84d23aa05654046
   working-with-items: 0123474d81c5e5ad
   intended-limits: 432c7ec15a329f57
@@ -45,7 +45,7 @@ Si escribes en Markdown, puedes crear listas de tareas directamente con la sinta
 
 Menciona a un miembro del grupo con **@** dentro de un elemento de la lista de tareas para asignárselo. Al mencionar a alguien, se le notifica como de costumbre y el elemento se añade a su vista personal de **Listas de tareas**.
 
-Incluye una fecha en el formato `YYYY-MM-DD` (por ejemplo, `2026-12-18`) en un elemento asignado de la lista de tareas para programar una notificación a las 7:00 a. m. de esa fecha en la zona horaria del usuario asignado, solo si el elemento no está marcado como completado ni descartado. Las notificaciones siguen las preferencias de notificación del usuario para el hilo, el grupo y la cuenta; las fechas escritas en otros formatos (como `Dec 18`) no programan recordatorios, y los grupos que tienen desactivadas las Listas de tareas ignoran los recordatorios por fecha.
+Incluye una o más fechas en el formato `YYYY-MM-DD` (por ejemplo, `2026-12-18`, o tanto una fecha de recordatorio como una fecha límite) en un elemento asignado de la lista de tareas para programar una notificación a las 7:00 a. m. en cada fecha en la zona horaria del usuario asignado, solo si el elemento no está marcado como completado ni descartado. Las notificaciones siguen las preferencias de notificación del usuario para el hilo, el grupo y la cuenta; las fechas escritas en otros formatos (como `Dec 18`) no programan recordatorios, y los grupos que tienen desactivadas las Listas de tareas ignoran los recordatorios por fecha.
 
 ![Barra de herramientas del editor destacando Lista de tareas con un elemento asignado de la lista de tareas de la regata](tasklist2.png)
 

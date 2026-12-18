@@ -35,13 +35,13 @@ da:
     tasks: Tjeklister
     your_tasks: Dine tjeklister
     permission_denied: Du har ikke tilladelse til at opdatere dette tjeklistepunkt
-    task_placeholder: Tilføj et tjeklistepunkt, og {'@'}nævn nogen efter behov
     status_dismissed: Afvist
     search_tasks: Søg i tjeklister
     no_open_tasks: Du har ingen åbne tjeklistepunkter
     no_matching_tasks: Ingen tjeklistepunkter matcher dine filtre
     no_tasks_assigned: Der er ingen tjeklistepunkter tildelt dig
     progress_label: "{done} af {total} udført"
+    task_placeholder: Tilføj et punkt ({'@'}nævn for at tildele, ÅÅÅÅ-MM-DD for påmindelse)
   templates:
     template_gallery: Skabelongalleri
     title_template: "%{title} skabelon"

@@ -33,13 +33,13 @@ lv:
     tasks: Kontrolsaraksti
     your_tasks: Tavi kontrolsaraksti
     permission_denied: Tev nav atļaujas atjaunināt šo kontrolsaraksta vienumu
-    task_placeholder: Pievieno kontrolsaraksta vienumu un, ja vajag, {'@'}piemini kādu
     status_dismissed: Noraidīts
     search_tasks: Meklēt kontrolsarakstos
     no_open_tasks: Tev nav neviena atvērta kontrolsaraksta vienuma
     no_matching_tasks: Neviens kontrolsaraksta vienums neatbilst taviem filtriem
     no_tasks_assigned: Tev nav piešķirts neviens kontrolsaraksta vienums
     progress_label: "{done} no {total} izpildīti"
+    task_placeholder: Pievienot vienumu ({'@'}piemini, lai piešķirtu, GGGG-MM-DD atgādinājumam)
   tips:
     get_started_here: Iepazīsti Loomio 4 vienkāršos soļos
     youve_completed_all_the_steps: "\U0001F389 Visi soļi ir izpildīti!"

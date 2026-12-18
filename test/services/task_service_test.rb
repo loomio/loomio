@@ -369,26 +369,26 @@ class TaskServiceTest < ActiveSupport::TestCase
     assert_equal [ @member.id ], group_task.user_ids
   end
 
-  test "parses future ISO 8601 dates into due_on and ignores past dates, invalid dates, and groups with tasks disabled" do
+  test "parses future YYYY-MM-DD dates into reminder_dates and ignores past dates, invalid dates, and groups with tasks disabled" do
     travel_to Time.utc(2026, 12, 18, 9, 0, 0) do
       @discussion.update!(
         description_format: "md",
         description: <<~MD
           - [ ] Past date only 2026-12-17 @#{@member.username}
           - [ ] Invalid date 2026-02-31 @#{@member.username}
-          - [ ] Review 2026-12-01 notes by 2026-12-25 @#{@member.username}
+          - [ ] Review 2026-12-01 notes due 2026-12-25 (reminder 2026-12-20) @#{@member.username}
           - [ ] Today date 2026-12-18 @#{@member.username}
         MD
       )
 
       tasks = @discussion.tasks.order(:position).to_a
-      assert_nil tasks[0].due_on
-      assert_nil tasks[1].due_on
-      assert_equal Date.new(2026, 12, 25), tasks[2].due_on
-      assert_equal Date.new(2026, 12, 18), tasks[3].due_on
+      assert_equal [], tasks[0].reminder_dates
+      assert_equal [], tasks[1].reminder_dates
+      assert_equal [ Date.new(2026, 12, 20), Date.new(2026, 12, 25) ], tasks[2].reminder_dates
+      assert_equal [ Date.new(2026, 12, 18) ], tasks[3].reminder_dates
 
-      # Preserves due_on and per-user reminded_at across unrelated edits after the date passes
-      tasks[3].tasks_users.update_all(reminded_at: Time.current)
+      # Preserves reminder_dates and per-user reminded_on across unrelated edits after the date passes
+      tasks[3].tasks_users.update_all(reminded_on: Date.new(2026, 12, 18))
     end
 
     travel_to Time.utc(2026, 12, 20, 9, 0, 0) do
@@ -397,16 +397,16 @@ class TaskServiceTest < ActiveSupport::TestCase
         description: <<~MD
           - [ ] Past date only 2026-12-17 @#{@member.username}
           - [ ] Invalid date 2026-02-31 @#{@member.username}
-          - [ ] Review 2026-12-01 notes by 2026-12-28 @#{@member.username}
+          - [ ] Review 2026-12-01 notes due 2026-12-28 (reminder 2026-12-20) @#{@member.username}
           - [ ] Today date 2026-12-18 (updated copy) @#{@member.username}
         MD
       )
 
       reloaded = @discussion.tasks.order(:position).to_a
-      assert_equal Date.new(2026, 12, 28), reloaded[2].due_on
-      assert_nil reloaded[2].tasks_users.sole.reminded_at
-      assert_equal Date.new(2026, 12, 18), reloaded[3].due_on
-      assert_not_nil reloaded[3].tasks_users.sole.reminded_at
+      assert_equal [ Date.new(2026, 12, 20), Date.new(2026, 12, 28) ], reloaded[2].reminder_dates
+      assert_nil reloaded[2].tasks_users.sole.reminded_on
+      assert_equal [ Date.new(2026, 12, 18) ], reloaded[3].reminder_dates
+      assert_equal Date.new(2026, 12, 18), reloaded[3].tasks_users.sole.reminded_on
 
       # Groups with checklists turned off do not set reminders
       @group.update!(tasks_enabled: false)
@@ -414,7 +414,7 @@ class TaskServiceTest < ActiveSupport::TestCase
         description_format: "md",
         description: "- [ ] Should not set reminder 2026-12-30 @#{@member.username}"
       )
-      assert_nil @discussion.tasks.reload.sole.due_on
+      assert_equal [], @discussion.tasks.reload.sole.reminder_dates
     end
   end
 
@@ -544,6 +544,143 @@ class TaskServiceTest < ActiveSupport::TestCase
       mail = NotificationMailer.notification(email_delivery.id)
       assert_includes mail.subject, @group.full_name
       assert_includes((mail.html_part || mail).body.decoded, "Renew domain 2026-12-18")
+    end
+  end
+
+  test "send_due_reminders notifies on every date in a multi-date checklist item until completed or dismissed" do
+    @member.update!(time_zone: "UTC")
+
+    travel_to Time.utc(2026, 12, 18, 9, 0, 0) do
+      @discussion.update!(
+        description_format: "md",
+        description: "- [ ] File grant (due 2026-12-31, reminder 2026-12-24) @#{@member.username}"
+      )
+
+      # Fires on first date (2026-12-24 07:00 UTC)
+      assert_difference -> { Notification.where(kind: "task_due").count }, 1 do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 24, 7, 0, 0))
+      end
+
+      # Does not re-fire later on 2026-12-24
+      assert_no_difference -> { Notification.where(kind: "task_due").count } do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 24, 15, 0, 0))
+      end
+
+      # Fires again on second date (2026-12-31 07:00 UTC) while still open
+      assert_difference -> { Notification.where(kind: "task_due").count }, 1 do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 31, 7, 0, 0))
+      end
+
+      # Does not re-fire after all dates have been reminded
+      assert_no_difference -> { Notification.where(kind: "task_due").count } do
+        TaskService.send_due_reminders(now: Time.utc(2027, 1, 1, 7, 0, 0))
+      end
+    end
+  end
+
+  test "rewrite_legacy_due_dates! and rebuild_all! copy legacy dates into content and rebuild tasks cleanly" do
+    @member.update!(time_zone: "UTC")
+
+    travel_to Time.utc(2026, 12, 18, 9, 0, 0) do
+      legacy_html = <<~HTML
+        <ul data-type="taskList">
+          <li data-uid="1" data-checked="false" data-due-on="2027-01-06" data-remind="0" data-type="taskItem">
+            <span></span><div><p><span data-mention-id="#{@member.username}">@#{@member.name}</span> Renew fire alarm permit</p></div>
+          </li>
+          <li data-uid="2" data-checked="false" data-due-on="2026-12-31" data-remind="7" data-type="taskItem">
+            <span></span><div><p><span data-mention-id="#{@member.username}">@#{@member.name}</span> Annual budget plan</p></div>
+          </li>
+          <li data-uid="3" data-checked="false" data-due-on="2026-12-18" data-remind="1" data-type="taskItem">
+            <span></span><div><p><span data-mention-id="#{@member.username}">@#{@member.name}</span> Due today item</p></div>
+          </li>
+          <li data-uid="4" data-checked="true" data-due-on="2027-02-01" data-remind="7" data-type="taskItem">
+            <span></span><div><p><span data-mention-id="#{@member.username}">@#{@member.name}</span> Already done future item</p></div>
+          </li>
+          <li data-uid="5" data-checked="false" data-dismissed="true" data-due-on="2027-02-02" data-type="taskItem">
+            <span></span><div><p><span data-mention-id="#{@member.username}">@#{@member.name}</span> Dismissed future item</p></div>
+          </li>
+        </ul>
+      HTML
+
+      comment = CommentService.create(
+        comment: Comment.new(parent: @discussion, body_format: "html", body: legacy_html),
+        actor: @member
+      )
+      # Simulate corrupted positions and empty reminder_dates before rebuild
+      comment.tasks.update_all(reminder_dates: [])
+      first_task, second_task = comment.tasks.order(:position).limit(2)
+      first_task.update_column(:position, 1)
+      second_task.update_column(:position, 0)
+
+      # Simulate an existing Markdown checklist never yet indexed in tasks
+      text_comment = CommentService.create(
+        comment: Comment.new(parent: @discussion, body_format: "md", body: "- [ ] Plain text 2027-01-20 @#{@member.username}"),
+        actor: @member
+      )
+      text_comment.tasks.delete_all
+
+      # Simulate a stale non-materialized Stance task row
+      stale_stance_task = Task.create!(record_type: "Stance", record_id: 999_999, position: 0, name: "Stale stance item")
+
+      # Locked thread is untouched by rewrite_legacy_due_dates!
+      locked_discussion = DiscussionService.create(
+        params: {
+          title: "Locked legacy thread",
+          description: %(<ul data-type="taskList"><li data-checked="false" data-due-on="2027-03-01" data-type="taskItem"><p><span data-mention-id="#{@member.username}">@#{@member.name}</span> Locked item</p></li></ul>),
+          description_format: "html",
+          group_id: @group.id,
+          private: true
+        },
+        actor: @member
+      )
+      locked_discussion.tasks.update_all(reminder_dates: [])
+      locked_discussion.topic.update!(locked_at: Time.current)
+
+      TaskService.rewrite_legacy_due_dates!(today: Date.new(2026, 12, 18))
+      TaskService.rebuild_all!
+      # Running a second time is idempotent
+      TaskService.rewrite_legacy_due_dates!(today: Date.new(2026, 12, 18))
+      TaskService.rebuild_all!
+
+      comment.reload
+      tasks = comment.tasks.order(:position).to_a
+
+      assert_includes comment.body, "Renew fire alarm permit (due 2027-01-06)"
+      assert_equal 1, comment.body.scan("2027-01-06").length
+      refute_includes comment.body, 'data-due-on="2027-01-06"'
+      assert_equal [ Date.new(2027, 1, 6) ], tasks[0].reminder_dates
+      assert_equal [ @member.id ], tasks[0].user_ids
+
+      assert_includes comment.body, "Annual budget plan (due 2026-12-31, reminder 2026-12-24)"
+      assert_equal [ Date.new(2026, 12, 24), Date.new(2026, 12, 31) ], tasks[1].reminder_dates
+
+      refute_includes comment.body, "Due today item (due 2026-12-18)"
+      assert_equal [], tasks[2].reminder_dates
+      refute_includes comment.body, "Already done future item (due 2027-02-01"
+      assert_equal [], tasks[3].reminder_dates
+      refute_includes comment.body, "Dismissed future item (due 2027-02-02"
+      assert_equal [], tasks[4].reminder_dates
+
+      assert_equal [ Date.new(2027, 1, 20) ], text_comment.tasks.reload.sole.reminder_dates
+      refute Task.exists?(stale_stance_task.id)
+      assert_equal [], locked_discussion.tasks.reload.sole.reminder_dates
+      refute_includes locked_discussion.reload.description, "Locked item (due 2027-03-01)"
+
+      # Migrated dual-date task notifies on both 2026-12-24 and 2026-12-31
+      assert_difference -> { Notification.where(kind: "task_due").count }, 1 do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 24, 7, 0, 0))
+      end
+      assert_includes Notification.where(kind: "task_due").last.recipient_message, "Annual budget plan (due 2026-12-31, reminder 2026-12-24)"
+
+      assert_difference -> { Notification.where(kind: "task_due").count }, 1 do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 31, 7, 0, 0))
+      end
+
+      # And single-date task notifies on 2027-01-06
+      assert_difference -> { Notification.where(kind: "task_due").count }, 1 do
+        TaskService.send_due_reminders(now: Time.utc(2027, 1, 6, 7, 0, 0))
+      end
+      assert_includes Notification.where(kind: "task_due").last.recipient_message, "Renew fire alarm permit (due 2027-01-06)"
     end
   end
 end

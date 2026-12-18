@@ -35,13 +35,13 @@ ca:
     tasks: Llistes de comprovació
     your_tasks: Les teves llistes de comprovació
     permission_denied: No tens permís per actualitzar aquest element de la llista
-    task_placeholder: Afegeix un element a la llista i {'@'}menciona algú si cal
     status_dismissed: Descartades
     search_tasks: Cerca llistes de comprovació
     no_open_tasks: No tens cap element de llista obert
     no_matching_tasks: Cap element de llista coincideix amb els teus filtres
     no_tasks_assigned: No tens cap element de llista assignat
     progress_label: "{done} de {total} completats"
+    task_placeholder: Afegeix un element ({'@'}menció per assignar, AAAA-MM-DD per a un recordatori)
   templates:
     template_gallery: Galeria de plantilles
     title_template: Plantilla %{title}

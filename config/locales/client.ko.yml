@@ -33,13 +33,13 @@ ko:
     tasks: 체크리스트
     your_tasks: 내 체크리스트
     permission_denied: 이 체크리스트 항목을 수정할 권한이 없습니다
-    task_placeholder: 체크리스트 항목을 추가하고 필요하면 {'@'}멘션하세요
     status_dismissed: 무시됨
     search_tasks: 체크리스트 검색
     no_open_tasks: 미완료 체크리스트 항목이 없습니다
     no_matching_tasks: 필터와 일치하는 체크리스트 항목이 없습니다
     no_tasks_assigned: 내게 배정된 체크리스트 항목이 없습니다
     progress_label: "{total}개 중 {done}개 완료"
+    task_placeholder: 항목 추가 ({'@'}멘션으로 배정, YYYY-MM-DD로 알림)
   tips:
     get_started_here: 간단한 4단계로 Loomio를 경험해 보세요
     youve_completed_all_the_steps: "\U0001F389 모든 단계를 완료했습니다"

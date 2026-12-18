@@ -35,13 +35,13 @@ fi:
     tasks: Tarkistuslistat
     your_tasks: Omat tarkistuslistat
     permission_denied: Sinulla ei ole oikeutta päivittää tätä tarkistuslistan kohtaa
-    task_placeholder: Lisää tarkistuslistan kohta ja {'@'}mainitse joku tarvittaessa
     status_dismissed: Ohitettu
     search_tasks: Hae tarkistuslistoista
     no_open_tasks: Sinulla ei ole avoimia tarkistuslistan kohtia
     no_matching_tasks: Yksikään tarkistuslistan kohta ei vastaa suodattimia
     no_tasks_assigned: Sinulle ei ole osoitettu tarkistuslistan kohtia
     progress_label: "{done} / {total} tehty"
+    task_placeholder: Lisää kohta ({'@'}mainitse osoittaaksesi, VVVV-KK-PP muistutusta varten)
   templates:
     template_gallery: Malli galleria
     title_template: "%{title} Malli"

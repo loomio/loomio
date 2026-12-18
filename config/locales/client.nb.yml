@@ -33,13 +33,13 @@ nb:
     tasks: Sjekklister
     your_tasks: Dine sjekklister
     permission_denied: Du har ikke tillatelse til å oppdatere dette sjekklistepunktet
-    task_placeholder: Legg til et sjekklistepunkt og {'@'}omtal noen om nødvendig
     status_dismissed: Avvist
     search_tasks: Søk i sjekklister
     no_open_tasks: Du har ingen åpne sjekklistepunkter
     no_matching_tasks: Ingen sjekklistepunkter samsvarer med filtrene dine
     no_tasks_assigned: Ingen sjekklistepunkter er tildelt deg
     progress_label: "{done} av {total} fullført"
+    task_placeholder: Legg til et punkt ({'@'}omtale for å tildele, ÅÅÅÅ-MM-DD for påminnelse)
   tips:
     get_started_here: Opplev Loomio i 4 enkle trinn
     youve_completed_all_the_steps: "\U0001F389 Du har fullført alle trinnene"

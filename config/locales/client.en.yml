@@ -28,7 +28,7 @@ en:
     tasks: Checklists
     your_tasks: Your checklists
     permission_denied: You don't have permission to update this checklist item
-    task_placeholder: Add a checklist item and {'@'}mention someone if needed
+    task_placeholder: Add an item ({'@'}mention to assign, YYYY-MM-DD for a reminder)
     status_todo: To do
     status_done: Done
     status_dismissed: Dismissed

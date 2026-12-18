@@ -1,19 +1,19 @@
 ---
 title: Ellenőrzőlisták
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 369ca396ee8ee204
-  add-a-checklist: 57e334228c8df6c4
+  add-a-checklist: b7c8a1e635e579a6
   checklists-views: 3015aaf6f36b01f5
   working-with-items: b45c6ab8ae797f33
   intended-limits: abdd37d20dfd32d6
@@ -45,7 +45,7 @@ Ha Markdownban írsz, közvetlenül is létrehozhatsz ellenőrzőlistákat a sza
 
 Említs meg egy csoporttagot **@** jellel egy ellenőrzőlista-elemben, hogy hozzárendeld. Az említés a megszokott módon értesíti az illetőt, és hozzáadja az elemet a személyes **Ellenőrzőlisták** nézetéhez.
 
-Adj meg egy dátumot `YYYY-MM-DD` formátumban (például `2026-12-18`) egy hozzárendelt ellenőrzőlista-elemben, hogy az adott napon reggel 7:00-kor (a hozzárendelt felhasználó időzónája szerint) értesítést ütemezz, kizárólag akkor, ha az elem nincs készre állítva vagy elvetve. Az értesítések a felhasználó szál-, csoport- és fiókszintű értesítési beállításait követik, a más formátumban írt dátumok (például `Dec 18`) nem ütemeznek emlékeztetőt, és azokban a csoportokban, ahol az Ellenőrzőlisták funkció ki van kapcsolva, a dátumalapú emlékeztetők figyelmen kívül maradnak.
+Adj meg egy vagy több dátumot `YYYY-MM-DD` formátumban (például `2026-12-18`, vagy akár egy emlékeztető dátumot és egy határidőt is) egy hozzárendelt ellenőrzőlista-elemben, hogy minden egyes napon reggel 7:00-kor (a hozzárendelt felhasználó időzónája szerint) értesítést ütemezz, kizárólag akkor, ha az elem nincs készre állítva vagy elvetve. Az értesítések a felhasználó szál-, csoport- és fiókszintű értesítési beállításait követik, a más formátumban írt dátumok (például `Dec 18`) nem ütemeznek emlékeztetőt, és azokban a csoportokban, ahol az Ellenőrzőlisták funkció ki van kapcsolva, a dátumalapú emlékeztetők figyelmen kívül maradnak.
 
 ![A szerkesztő eszköztára az Ellenőrzőlista gombbal kiemelve és egy hozzárendelt regatta ellenőrzőlista-elemmel](tasklist2.png)
 

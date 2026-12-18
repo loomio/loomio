@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: e311c833f836a057
-  add-a-checklist: 4bdf9aa9d1fad986
+  add-a-checklist: c2b5ca4f63a229ad
   checklists-views: 4a37b5e17542ee91
   working-with-items: 38e96a6f3f2ba9a8
   intended-limits: 77692269b645e11e
 title: Llistes de comprovació
 title_source: 4d03ed9d62c879a9
 title_generated: 25b25f20b0400508
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,7 +45,7 @@ Si escrius en Markdown, pots crear llistes de comprovació directament amb la si
 
 Menciona un membre del grup amb **@** dins d'un element de la llista de comprovació per assignar-l'hi. Mencionar algú li envia una notificació com sempre i afegeix l'element a la seva vista personal de **Llistes de comprovació**.
 
-Inclou una data en el format `YYYY-MM-DD` (per exemple, `2026-12-18`) en un element assignat de la llista de comprovació per programar una notificació a les 7:00 del matí d'aquella data en la zona horària de l'usuari assignat, només si l'element no està marcat com a completat o descartat. Les notificacions segueixen les preferències de notificació del fil, del grup i del compte de l'usuari; les dates escrites en altres formats (com ara `Dec 18`) no programen recordatoris, i els grups amb Llistes de comprovació desactivat ignoren els recordatoris de data.
+Inclou una o més dates en el format `YYYY-MM-DD` (per exemple, `2026-12-18`, o tant una data de recordatori com una data límit) en un element assignat de la llista de comprovació per programar una notificació a les 7:00 del matí de cada data en la zona horària de l'usuari assignat, només si l'element no està marcat com a completat o descartat. Les notificacions segueixen les preferències de notificació del fil, del grup i del compte de l'usuari; les dates escrites en altres formats (com ara `Dec 18`) no programen recordatoris, i els grups amb Llistes de comprovació desactivat ignoren els recordatoris de data.
 
 ![Barra d'eines de l'editor destacant Llista de comprovació amb un element assignat d'una llista de regata](tasklist2.png)
 

@@ -1,19 +1,19 @@
 ---
 title: Checklist
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 10848bcfe0af5884
-  add-a-checklist: dced6b7f9aa41574
+  add-a-checklist: 3ab6d598a88a0a26
   checklists-views: 48b7bde0246a2716
   working-with-items: 9472ff405d3a17fc
   intended-limits: 12c3347fbb73b705
@@ -45,7 +45,7 @@ Se scrivi in Markdown, puoi creare checklist direttamente usando la sintassi sta
 
 Menziona un membro del gruppo con **@** all'interno di una voce della checklist per assegnargliela. Menzionare qualcuno gli invia una notifica come di consueto e aggiunge la voce alla sua vista personale **Checklist**.
 
-Includi una data nel formato `YYYY-MM-DD` (ad esempio, `2026-12-18`) in una voce della checklist assegnata per programmare una notifica alle 7:00 di quella data nel fuso orario dell'utente assegnato, solo se la voce non è contrassegnata come completata o ignorata. Le notifiche seguono le preferenze di notifica della conversazione, del gruppo e dell'account dell'utente; le date scritte in altri formati (come `Dec 18`) non programmano promemoria e i gruppi in cui le Checklist sono disattivate ignorano i promemoria per le date.
+Includi una o più date nel formato `YYYY-MM-DD` (ad esempio, `2026-12-18`, oppure sia una data di promemoria sia una data di scadenza) in una voce della checklist assegnata per programmare una notifica alle 7:00 di ciascuna data nel fuso orario dell'utente assegnato, solo se la voce non è contrassegnata come completata o ignorata. Le notifiche seguono le preferenze di notifica della conversazione, del gruppo e dell'account dell'utente; le date scritte in altri formati (come `Dec 18`) non programmano promemoria e i gruppi in cui le Checklist sono disattivate ignorano i promemoria per le date.
 
 ![Barra degli strumenti dell'editor che evidenzia Checklist con una voce della checklist della regata assegnata](tasklist2.png)
 

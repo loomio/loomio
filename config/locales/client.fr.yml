@@ -35,13 +35,13 @@ fr:
     tasks: Listes de tâches
     your_tasks: Vos listes de tâches
     permission_denied: Vous n’avez pas l’autorisation de modifier cet élément de la liste
-    task_placeholder: Ajoutez un élément et {'@'}mentionnez quelqu’un si besoin
     status_dismissed: Ignorées
     search_tasks: Rechercher dans les listes de tâches
     no_open_tasks: Vous n’avez aucun élément de liste en cours
     no_matching_tasks: Aucun élément ne correspond à vos filtres
     no_tasks_assigned: Aucun élément ne vous est attribué
     progress_label: "{done} sur {total} terminés"
+    task_placeholder: Ajouter un élément ({'@'}mention pour attribuer, AAAA-MM-JJ pour un rappel)
   templates:
     template_gallery: Galerie de modèles
     title_template: "%{title} Modèle"

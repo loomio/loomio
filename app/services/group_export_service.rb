@@ -20,7 +20,7 @@ class GroupExportService
     'topics' => %w[anonymous_polls_count closed_polls_count members_count],
     'polls' => %w[voters_count undecided_voters_count none_of_the_above_count stance_counts],
     'tags' => %w[taggings_count],
-    'tasks' => %w[author_id doer_id remind remind_at uid],
+    'tasks' => %w[author_id doer_id due_on remind remind_at uid],
     'users' => %w[bounces_count complaints_count]
   }.freeze
 

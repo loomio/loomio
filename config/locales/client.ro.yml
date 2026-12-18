@@ -35,13 +35,13 @@ ro:
     tasks: Liste de verificare
     your_tasks: Listele tale de verificare
     permission_denied: Nu ai permisiunea să actualizezi acest element din lista de verificare
-    task_placeholder: Adaugă un element în lista de verificare și {'@'}menționează pe cineva dacă e nevoie
     status_dismissed: Ignorate
     search_tasks: Caută liste de verificare
     no_open_tasks: Nu ai niciun element deschis în listele de verificare
     no_matching_tasks: Niciun element din listele de verificare nu corespunde filtrelor tale
     no_tasks_assigned: Nu există elemente din listele de verificare atribuite ție
     progress_label: "{done} din {total} finalizate"
+    task_placeholder: Adaugă un element ({'@'}mențiune pentru atribuire, AAAA-LL-ZZ pentru memento)
   templates:
     template_gallery: Galerie de șabloane
     title_template: Șablon %{title}

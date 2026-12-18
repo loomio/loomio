@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 6ff832269c09430c
-  add-a-checklist: d9df04d3a96c3310
+  add-a-checklist: 83d4fe7a0dd7347d
   checklists-views: fcf09e580dcf6ca8
   working-with-items: 4d41f9aee0748982
   intended-limits: f8b2ca558d2e9a28
 title: Kontroliniai sąrašai
 title_source: 4d03ed9d62c879a9
 title_generated: 47208e56afa3ad20
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,7 +45,7 @@ Jei rašai Markdown formatu, kontrolinius sąrašus gali kurti tiesiogiai su sta
 
 Paminėk grupės narį su **@** kontrolinio sąrašo punkte, kad priskirtum jį tam asmeniui. Paminėtas asmuo kaip įprasta gauna pranešimą, o punktas atsiranda jo asmeniniame **Kontroliniai sąrašai** rodinyje.
 
-Priskirtame kontrolinio sąrašo punkte įrašyk datą formatu `YYYY-MM-DD` (pavyzdžiui, `2026-12-18`), kad tą dieną 7:00 ryto priskirto naudotojo laiko juostoje būtų suplanuotas pranešimas, tik jei punktas nėra pažymėtas kaip atliktas arba atmestas. Pranešimai atitinka naudotojo gijos, grupės ir paskyros pranešimų nuostatas, kitais formatais parašytos datos (pavyzdžiui, `Dec 18`) priminimų nesuplanuoja, o grupės, kuriose Kontroliniai sąrašai išjungti, datų priminimų nepaiso.
+Priskirtame kontrolinio sąrašo punkte įrašyk vieną ar daugiau datų formatu `YYYY-MM-DD` (pavyzdžiui, `2026-12-18` arba ir priminimo, ir termino datą), kad kiekvieną iš tų dienų 7:00 ryto priskirto naudotojo laiko juostoje būtų suplanuotas pranešimas, tik jei punktas nėra pažymėtas kaip atliktas arba atmestas. Pranešimai atitinka naudotojo gijos, grupės ir paskyros pranešimų nuostatas, kitais formatais parašytos datos (pavyzdžiui, `Dec 18`) priminimų nesuplanuoja, o grupės, kuriose Kontroliniai sąrašai išjungti, datų priminimų nepaiso.
 
 ![Redaktoriaus įrankių juosta, kurioje paryškintas Kontrolinis sąrašas su priskirtu regatos kontrolinio sąrašo punktu](tasklist2.png)
 

@@ -35,13 +35,13 @@ hr:
     tasks: Kontrolne liste
     your_tasks: Vaše kontrolne liste
     permission_denied: Nemate dopuštenje za ažuriranje ove stavke kontrolne liste
-    task_placeholder: Dodajte stavku kontrolne liste i po potrebi nekoga {'@'}spomenite
     status_dismissed: Odbačeno
     search_tasks: Pretražite kontrolne liste
     no_open_tasks: Nemate otvorenih stavki kontrolne liste
     no_matching_tasks: Nijedna stavka kontrolne liste ne odgovara vašim filtrima
     no_tasks_assigned: Nijedna stavka kontrolne liste nije vam dodijeljena
     progress_label: "{done} od {total} obavljeno"
+    task_placeholder: Dodajte stavku ({'@'}spomenite za dodjelu, GGGG-MM-DD za podsjetnik)
   templates:
     template_gallery: Galerija predložaka
     title_template: Predložak %{title}

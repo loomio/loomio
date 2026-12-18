@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 1a04e8b6bca0b1d2
-  add-a-checklist: 59d6231073fc1995
+  add-a-checklist: 5a98fe86415bcb34
   checklists-views: c78561b407f99109
   working-with-items: ac9e4cdb2beb3d1b
   intended-limits: 02d193dd5ef2ecc4
 title: Checklistor
 title_source: 4d03ed9d62c879a9
 title_generated: 7f1874c21bbac4c5
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,7 +45,7 @@ Om du skriver i Markdown kan du skapa checklistor direkt med vanlig kryssrutesyn
 
 Nämn en gruppmedlem med **@** i en checklistepunkt för att tilldela den till personen. Att nämna någon skickar en notis som vanligt och lägger till punkten i personens personliga vy **Checklistor**.
 
-Lägg till ett datum i formatet `YYYY-MM-DD` (till exempel `2026-12-18`) i en tilldelad checklistepunkt för att schemalägga en notis kl. 07:00 den dagen i den tilldelade användarens tidszon, men bara om punkten inte är markerad som klar eller avfärdad. Notiser följer användarens notisinställningar för tråd, grupp och konto, datum skrivna i andra format (som `Dec 18`) schemalägger inte påminnelser, och grupper som har Checklistor avstängt ignorerar datumpåminnelser.
+Lägg till ett eller flera datum i formatet `YYYY-MM-DD` (till exempel `2026-12-18`, eller både ett påminnelsedatum och ett förfallodatum) i en tilldelad checklistepunkt för att schemalägga en notis kl. 07:00 på varje datum i den tilldelade användarens tidszon, men bara om punkten inte är markerad som klar eller avfärdad. Notiser följer användarens notisinställningar för tråd, grupp och konto, datum skrivna i andra format (som `Dec 18`) schemalägger inte påminnelser, och grupper som har Checklistor avstängt ignorerar datumpåminnelser.
 
 ![Redigeringsverktygsfält som markerar Checklista med en tilldelad checklistepunkt för regattan](tasklist2.png)
 

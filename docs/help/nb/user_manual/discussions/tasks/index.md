@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 92c1edfe590c26ff
-  add-a-checklist: 22649d016714ea06
+  add-a-checklist: 208bea268909bc91
   checklists-views: 776a2a931d5215bb
   working-with-items: aa59ee8d7d491ba8
   intended-limits: 1f71f6f9fbf7ac5f
 title: Sjekklister
 title_source: 4d03ed9d62c879a9
 title_generated: 3c26a3ea2e4d3ff2
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,7 +45,7 @@ Hvis du skriver i Markdown, kan du opprette sjekklister direkte med standard syn
 
 Omtal et gruppemedlem med **@** inne i et sjekklistepunkt for å tildele det til dem. Å omtale noen varsler dem som vanlig og legger punktet til i deres personlige **Sjekklister**-visning.
 
-Ta med en dato i formatet `YYYY-MM-DD` (for eksempel `2026-12-18`) i et tildelt sjekklistepunkt for å planlegge et varsel kl. 07.00 på den datoen i den tildelte brukerens tidssone, men bare hvis punktet ikke er merket som fullført eller avvist. Varsler følger brukerens varslingsinnstillinger for tråd, gruppe og konto, datoer skrevet i andre formater (som `Dec 18`) planlegger ikke påminnelser, og grupper som har slått av Sjekklister ignorerer datopåminnelser.
+Ta med én eller flere datoer i formatet `YYYY-MM-DD` (for eksempel `2026-12-18`, eller både en påminnelsesdato og en forfallsdato) i et tildelt sjekklistepunkt for å planlegge et varsel kl. 07.00 på hver dato i den tildelte brukerens tidssone, men bare hvis punktet ikke er merket som fullført eller avvist. Varsler følger brukerens varslingsinnstillinger for tråd, gruppe og konto, datoer skrevet i andre formater (som `Dec 18`) planlegger ikke påminnelser, og grupper som har slått av Sjekklister ignorerer datopåminnelser.
 
 ![Redigeringsverktøylinje som fremhever Sjekkliste med et tildelt sjekklistepunkt for regatta](tasklist2.png)
 

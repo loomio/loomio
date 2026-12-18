@@ -34,13 +34,13 @@ ja:
     tasks: チェックリスト
     your_tasks: 自分のチェックリスト
     permission_denied: このチェックリスト項目を更新する権限がありません
-    task_placeholder: チェックリスト項目を追加し、必要に応じて{'@'}メンションしてください
     status_dismissed: 却下
     search_tasks: チェックリストを検索
     no_open_tasks: 未完了のチェックリスト項目はありません
     no_matching_tasks: 条件に一致するチェックリスト項目はありません
     no_tasks_assigned: 担当のチェックリスト項目はありません
     progress_label: "{total}件中{done}件完了"
+    task_placeholder: 項目を追加（{'@'}メンションで担当指定、YYYY-MM-DDでリマインダー）
   templates:
     template_gallery: テンプレートギャラリー
     title_template: "%{title} テンプレート"

@@ -1,19 +1,19 @@
 ---
 title: Listes de tâches
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: bfcb1c8b30c16df7
-  add-a-checklist: f5c7f692786294c9
+  add-a-checklist: b70d96134db83a66
   checklists-views: 3d49fb6a8dc0527e
   working-with-items: 647590473d56bee0
   intended-limits: e20c6ff2d8ac4333
@@ -45,7 +45,7 @@ Si vous écrivez en Markdown, vous pouvez créer des listes de tâches directeme
 
 Mentionnez un membre du groupe avec **@** dans un élément de liste de tâches pour le lui attribuer. Mentionner une personne la notifie comme d’habitude et ajoute l’élément à sa vue personnelle **Listes de tâches**.
 
-Incluez une date au format `YYYY-MM-DD` (par exemple, `2026-12-18`) dans un élément de liste de tâches attribué pour programmer une notification à 7 h 00 à cette date dans le fuseau horaire de la personne à qui l’élément est attribué, uniquement si l’élément n’est pas marqué comme terminé ou ignoré. Les notifications suivent les préférences de notification du fil, du groupe et du compte de l’utilisateur, les dates écrites dans d’autres formats (comme `Dec 18`) ne programment pas de rappels, et les groupes dans lesquels les listes de tâches sont désactivées ignorent les rappels de date.
+Incluez une ou plusieurs dates au format `YYYY-MM-DD` (par exemple, `2026-12-18`, ou à la fois une date de rappel et une date d’échéance) dans un élément de liste de tâches attribué pour programmer une notification à 7 h 00 à chaque date dans le fuseau horaire de la personne à qui l’élément est attribué, uniquement si l’élément n’est pas marqué comme terminé ou ignoré. Les notifications suivent les préférences de notification du fil, du groupe et du compte de l’utilisateur, les dates écrites dans d’autres formats (comme `Dec 18`) ne programment pas de rappels, et les groupes dans lesquels les listes de tâches sont désactivées ignorent les rappels de date.
 
 ![Barre d’outils de l’éditeur mettant en évidence Liste de tâches avec un élément de liste attribué pour une régate](tasklist2.png)
 

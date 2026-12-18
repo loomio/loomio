@@ -74,12 +74,12 @@ node-view-wrapper(as="li")
 .task-item-text.task-item-is-empty::before {
   content: attr(data-placeholder);
   float: left;
-  color: #ced4da;
+  color: rgba(0, 0, 0, 0.38);
   pointer-events: none;
   height: 0;
 }
 
 .v-theme--dark .task-item-text.task-item-is-empty::before {
-  color: rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.38);
 }
 </style>

@@ -1,19 +1,19 @@
 ---
 title: Tarkistuslistat
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 2ae0fa31848ad513
-  add-a-checklist: bf11f0e79ad5db02
+  add-a-checklist: '092a579cf55faa93'
   checklists-views: 56a5081a13532294
   working-with-items: f6cceb400336e932
   intended-limits: c56fbcc4373065a2
@@ -45,7 +45,7 @@ Jos kirjoitat Markdownilla, voit luoda tarkistuslistoja suoraan tavallisella val
 
 Mainitse ryhmän jäsen **@**-merkillä tarkistuslistan kohdassa määrätäksesi sen hänelle. Maininta lähettää hänelle ilmoituksen tavalliseen tapaan ja lisää kohdan hänen omaan **Tarkistuslistat**-näkymäänsä.
 
-Sisällytä määrättyyn tarkistuslistan kohtaan päivämäärä muodossa `YYYY-MM-DD` (esimerkiksi `2026-12-18`), niin järjestelmä ajastaa ilmoituksen kyseiselle päivälle klo 7.00 käyttäjän omalla aikavyöhykkeellä, jos kohtaa ei ole merkitty tehdyksi tai ohitetuksi. Ilmoitukset noudattavat käyttäjän ketju-, ryhmä- ja tilitason ilmoitusasetuksia, muissa muodoissa kirjoitetut päivämäärät (kuten `Dec 18`) eivät ajasta muistutuksia, ja ryhmät, joissa Tarkistuslistat on poistettu käytöstä, jättävät päivämäärämuistutukset huomiotta.
+Sisällytä määrättyyn tarkistuslistan kohtaan yksi tai useampi päivämäärä muodossa `YYYY-MM-DD` (esimerkiksi `2026-12-18` tai sekä muistutuspäivä että määräpäivä), niin järjestelmä ajastaa ilmoituksen kullekin päivälle klo 7.00 käyttäjän omalla aikavyöhykkeellä, vain jos kohtaa ei ole merkitty tehdyksi tai ohitetuksi. Ilmoitukset noudattavat käyttäjän ketju-, ryhmä- ja tilitason ilmoitusasetuksia, muissa muodoissa kirjoitetut päivämäärät (kuten `Dec 18`) eivät ajasta muistutuksia, ja ryhmät, joissa Tarkistuslistat on poistettu käytöstä, jättävät päivämäärämuistutukset huomiotta.
 
 ![Muokkaimen työkalupalkki, jossa Tarkistuslista on korostettuna ja regatan tarkistuslistan kohta on määrätty jäsenelle](tasklist2.png)
 

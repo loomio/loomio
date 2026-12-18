@@ -35,13 +35,13 @@ sv:
     tasks: Checklistor
     your_tasks: Dina checklistor
     permission_denied: Du har inte behörighet att uppdatera den här checklistepunkten
-    task_placeholder: Lägg till en checklistepunkt och {'@'}nämn någon vid behov
     status_dismissed: Avfärdad
     search_tasks: Sök checklistor
     no_open_tasks: Du har inga öppna checklistepunkter
     no_matching_tasks: Inga checklistepunkter matchar dina filter
     no_tasks_assigned: Det finns inga checklistepunkter tilldelade dig
     progress_label: "{done} av {total} klara"
+    task_placeholder: Lägg till en punkt ({'@'}nämn för att tilldela, ÅÅÅÅ-MM-DD för påminnelse)
   templates:
     template_gallery: Mallgalleri
     title_template: "%{title} mall"

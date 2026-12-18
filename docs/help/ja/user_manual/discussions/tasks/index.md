@@ -1,19 +1,19 @@
 ---
 title: チェックリスト
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 436a8873d6a59ff9
-  add-a-checklist: 6f150f80fbfbcffa
+  add-a-checklist: 422895c71c78cbd2
   checklists-views: 82e715a4735fcacb
   working-with-items: eef734778f7df3a4
   intended-limits: 61ed08eb2ccc56b8
@@ -45,7 +45,7 @@ Markdownで記述する場合は、標準のチェックボックス構文を使
 
 チェックリストの項目内で **@** を使ってグループメンバーをメンションすると、そのメンバーに項目を割り当てられます。メンションすると通常通り通知が届き、そのメンバー個人の **チェックリスト** ビューに項目が追加されます。
 
-担当者が割り当てられたチェックリスト項目に `YYYY-MM-DD` 形式（例：`2026-12-18`）で日付を含めると、その項目が完了または却下としてマークされていない場合に限り、担当者のタイムゾーンでその日の午前7時に通知がスケジュールされます。通知はユーザーのスレッド、グループ、およびアカウントの通知設定に従います。他の形式（`Dec 18` など）で書かれた日付ではリマインダーはスケジュールされず、チェックリストが無効になっているグループでは日付リマインダーは無視されます。
+担当者が割り当てられたチェックリスト項目に `YYYY-MM-DD` 形式の日付を1つ以上含めると（例：`2026-12-18`、またはリマインダー日と期日の両方）、その項目が完了または却下としてマークされていない場合に限り、担当者のタイムゾーンで各日付の午前7時に通知がスケジュールされます。通知はユーザーのスレッド、グループ、およびアカウントの通知設定に従います。他の形式（`Dec 18` など）で書かれた日付ではリマインダーはスケジュールされず、チェックリストが無効になっているグループでは日付リマインダーは無視されます。
 
 ![担当者が割り当てられたレガッタのチェックリスト項目と、チェックリストが強調表示されたエディターのツールバー](tasklist2.png)
 

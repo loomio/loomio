@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 288109d9d3aa0816
-  add-a-checklist: de4e49663c633996
+  add-a-checklist: d785b12e13765254
   checklists-views: 51cbaf4720c1cfce
   working-with-items: 8eee063526a2812c
   intended-limits: 65355a7fe1d07772
 title: 체크리스트
 title_source: 4d03ed9d62c879a9
 title_generated: c1ccf498b9d46c70
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,7 +45,7 @@ Markdown으로 작성하는 경우 표준 체크박스 문법을 사용해 체�
 
 체크리스트 항목 안에서 **@**로 그룹 멤버를 멘션하면 해당 멤버에게 항목을 배정할 수 있습니다. 누군가를 멘션하면 평소처럼 알림이 전송되고, 해당 멤버의 개인 **체크리스트** 보기에 항목이 추가됩니다.
 
-배정된 체크리스트 항목에 `YYYY-MM-DD` 형식의 날짜(예: `2026-12-18`)를 포함하면, 항목이 완료되거나 무시되지 않은 경우에 한해 해당 날짜의 배정된 사용자 시간대 오전 7시에 알림이 예약됩니다. 알림은 사용자의 스레드, 그룹, 계정 알림 설정을 따르며, 다른 형식(예: `Dec 18`)으로 작성된 날짜는 리마인더를 예약하지 않고, 체크리스트 기능이 꺼진 그룹에서는 날짜 리마인더가 무시됩니다.
+배정된 체크리스트 항목에 `YYYY-MM-DD` 형식의 날짜를 하나 이상 포함하면(예: `2026-12-18`, 또는 리마인더 날짜와 마감일을 모두 포함) 항목이 완료되거나 무시되지 않은 경우에 한해 각 날짜의 배정된 사용자 시간대 오전 7시에 알림이 예약됩니다. 알림은 사용자의 스레드, 그룹, 계정 알림 설정을 따르며, 다른 형식(예: `Dec 18`)으로 작성된 날짜는 리마인더를 예약하지 않고, 체크리스트 기능이 꺼진 그룹에서는 날짜 리마인더가 무시됩니다.
 
 ![배정된 레가타 체크리스트 항목과 함께 체크리스트가 강조 표시된 편집기 도구 모음](tasklist2.png)
 

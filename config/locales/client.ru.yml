@@ -35,13 +35,13 @@ ru:
     tasks: Чек-листы
     your_tasks: Ваши чек-листы
     permission_denied: У вас нет прав на изменение этого пункта чек-листа
-    task_placeholder: Добавьте пункт чек-листа и при необходимости {'@'}упомяните кого-нибудь
     status_dismissed: Отклонено
     search_tasks: Поиск чек-листов
     no_open_tasks: У вас нет открытых пунктов чек-листа
     no_matching_tasks: Нет пунктов чек-листа, соответствующих фильтрам
     no_tasks_assigned: Нет пунктов чек-листа, назначенных вам
     progress_label: Выполнено {done} из {total}
+    task_placeholder: Добавьте пункт ({'@'}упоминание для назначения, ГГГГ-ММ-ДД для напоминания)
   templates:
     template_gallery: Галерея шаблонов
     title_template: "%{title} Шаблон"

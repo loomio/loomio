@@ -33,13 +33,13 @@ cs:
     tasks: Seznamy úkolů
     your_tasks: Tvé seznamy úkolů
     permission_denied: Nemáš oprávnění upravovat tuto položku seznamu
-    task_placeholder: Přidej položku a v případě potřeby někoho {'@'}zmiň
     status_dismissed: Zavrhnuto
     search_tasks: Hledat seznamy úkolů
     no_open_tasks: Nemáš žádné otevřené položky seznamu
     no_matching_tasks: Tvým filtrům neodpovídají žádné položky seznamu
     no_tasks_assigned: Nemáš přiřazené žádné položky seznamu
     progress_label: "{done} z {total} hotovo"
+    task_placeholder: Přidat položku ({'@'}zmínka pro přiřazení, RRRR-MM-DD pro připomínku)
   tips:
     get_started_here: Poznej Loomio ve 4 snadných krocích
     youve_completed_all_the_steps: "\U0001F389 Všechny kroky máš hotové!"

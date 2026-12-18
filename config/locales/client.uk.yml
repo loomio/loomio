@@ -35,13 +35,13 @@ uk:
     tasks: Чеклісти
     your_tasks: Ваші чеклісти
     permission_denied: У вас немає дозволу оновлювати цей пункт чекліста
-    task_placeholder: Додайте пункт чекліста та, за потреби, згадайте когось через {'@'}
     status_dismissed: Відхилено
     search_tasks: Пошук чеклістів
     no_open_tasks: У вас немає відкритих пунктів чекліста
     no_matching_tasks: Жоден пункт чекліста не відповідає вашим фільтрам
     no_tasks_assigned: Вам не призначено жодного пункту чекліста
     progress_label: "{done} з {total} виконано"
+    task_placeholder: Додайте пункт ({'@'}згадка для призначення, РРРР-ММ-ДД для нагадування)
   templates:
     template_gallery: Галерея шаблонів
     title_template: Шаблон %{title}

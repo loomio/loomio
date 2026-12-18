@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f0c8177e69d45924
+  add-a-checklist: d6bdf10fa968fe57
   checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: c1b3915d1578c00e
-  add-a-checklist: 78e8b6aa04d02488
+  add-a-checklist: 682f070f89a46c6f
   checklists-views: acf77f105c5d01a6
   working-with-items: 9739850bc20dd87b
   intended-limits: 020c4f1589a1c43a
 title: Listy kontrolne
 title_source: 4d03ed9d62c879a9
 title_generated: 86588da609236acd
-source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,7 +45,7 @@ Jeśli piszesz w Markdownie, możesz tworzyć listy kontrolne bezpośrednio za p
 
 Wspomnij o członku grupy za pomocą **@** wewnątrz elementu listy kontrolnej, aby przypisać mu to zadanie. Wspomnienie o kimś wysyła powiadomienie jak zwykle i dodaje element do jego osobistego widoku **Listy kontrolne**.
 
-Dodaj datę w formacie `YYYY-MM-DD` (na przykład `2026-12-18`) w przypisanym elemencie listy kontrolnej, aby zaplanować powiadomienie na godzinę 7:00 w tym dniu w strefie czasowej przypisanej osoby, wyłącznie jeśli element nie został oznaczony jako wykonany ani odrzucony. Powiadomienia uwzględniają preferencje powiadomień użytkownika dotyczące wątku, grupy i konta, daty zapisane w innych formatach (takich jak `Dec 18`) nie planują przypomnień, a grupy z wyłączoną funkcją Listy kontrolne ignorują przypomnienia o datach.
+Dodaj jedną lub więcej dat w formacie `YYYY-MM-DD` (na przykład `2026-12-18` lub zarówno datę przypomnienia, jak i termin wykonania) w przypisanym elemencie listy kontrolnej, aby zaplanować powiadomienie na godzinę 7:00 w każdym z tych dni w strefie czasowej przypisanej osoby, wyłącznie jeśli element nie został oznaczony jako wykonany ani odrzucony. Powiadomienia uwzględniają preferencje powiadomień użytkownika dotyczące wątku, grupy i konta, daty zapisane w innych formatach (takich jak `Dec 18`) nie planują przypomnień, a grupy z wyłączoną funkcją Listy kontrolne ignorują przypomnienia o datach.
 
 ![Pasek narzędzi edytora z wyróżnioną opcją Lista kontrolna i przypisanym elementem listy kontrolnej regat](tasklist2.png)
 
