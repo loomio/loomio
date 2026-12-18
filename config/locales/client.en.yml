@@ -404,6 +404,7 @@ en:
       edit: Edit
       rearrange: Rearrange
       remove: Remove
+      undo: Undo
       undo_remove: Undo remove
       like: Like
       unlike: Unlike
@@ -2215,8 +2216,10 @@ en:
     learn_more: Learn more about email settings...
   thread_preview:
     replies_count: "%{count} replies"
-    items_count: "%{count} items"
+    items_count: "0 items | 1 item | %{count} items"
     unread_count: "%{count} unread"
+    active_polls: "1 open poll | %{count} open polls"
+    muted: Muted
   dashboard_page:
     dashboard: Dashboard
     polls_to_vote_on: Polls to vote on
@@ -3576,3 +3579,82 @@ en:
     external_events_count: '%{count} events'
     open_external_event: Open event link
     external_source: External calendar
+  batch_topics:
+    select_thread: Select thread
+    selected_count: '%{count} selected'
+    select_all_on_page: Select all on this page
+    clear_selection: Clear selection
+    page_selected_notice: 'All %{page_count} threads on this page are selected.'
+    select_all_matching: 'Select all %{total} %{scope}'
+    all_matching_selected_notice: 'All %{count} %{scope} are selected.'
+    threads_in_group: 'threads in %{name}'
+    matching_threads_in_group: 'matching threads in %{name}'
+    matching_threads: matching threads
+    direct_threads: direct threads
+    mark_as_read: Mark as read
+    mark_as_unread: Mark as unread
+    pin: Pin
+    unpin: Unpin
+    lock: Lock
+    unlock: Unlock
+    tags: Tags
+    move: Move
+    delete: Delete
+    apply: Apply
+    add_tags: Add tags
+    remove_tags: Remove tags
+    tags_title: 'Update tags (%{count} threads)'
+    tags_scope_hint: 'Changes will apply to %{count} %{scope}'
+    move_title: 'Move %{count} threads'
+    move_scope_hint: 'Moving %{count} %{scope}'
+    move_private_to_public_warning: '%{count} private threads will become public in %{group_name}'
+    move_direct_anonymous_warning: '%{count} selected threads contain anonymous polls and cannot be converted to direct threads'
+    delete_title: 'Delete %{count} threads'
+    delete_confirm_with_days: 'Are you sure you want to delete %{count} threads? They will be permanently deleted after %{days} days'
+    delete_confirm_reversible: 'Are you sure you want to delete %{count} threads? You can undo this action'
+    confirm_action_title: 'Apply to %{count} threads'
+    confirm_action_body: 'Apply %{action} to %{count} %{scope}?'
+    queued: 'Updating %{count} threads in the background'
+    dismissed: 'Marked %{count} threads as read'
+    recalled: 'Marked %{count} threads as unread'
+    pinned: 'Pinned %{count} threads'
+    unpinned: 'Unpinned %{count} threads'
+    locked: 'Locked %{count} threads'
+    unlocked: 'Unlocked %{count} threads'
+    tags_updated: 'Updated tags on %{count} threads'
+    moved: 'Moved %{count} threads'
+    discarded: 'Deleted %{count} threads'
+    undiscarded: 'Restored %{count} threads'
+    undone: Action undone
+    completed: 'Updated %{count} threads'
+  batch_polls:
+    select_poll: Select poll
+    page_selected_notice: 'All %{page_count} polls on this page are selected.'
+    select_all_matching: 'Select all %{total} %{scope}'
+    all_matching_selected_notice: 'All %{count} %{scope} are selected.'
+    polls_in_group: 'polls in %{name}'
+    matching_polls_in_group: 'matching polls in %{name}'
+    matching_polls: matching polls
+    remind: Remind
+    close: Close
+    delete: Delete
+    remind_title: 'Send reminder (%{count} polls)'
+    remind_scope_hint: 'Sending reminder for %{count} %{scope}'
+    remind_who: Who do you want to remind?
+    remind_uncast_label: People who have not voted
+    remind_uncast_with_count: 'People who have not voted (%{count})'
+    remind_all_label: Everyone invited to vote
+    remind_all_with_count: 'Everyone invited to vote (%{count})'
+    remind_anonymous_uncast_disabled: Anonymous polls are selected, so reminders can only be sent to everyone invited to vote
+    remind_inactive_warning: '%{count} selected polls are closed or not yet open and cannot be reminded'
+    remind_no_recipients: Nobody matches the selected audience for these polls
+    remind_preview_error: Could not load reminder details
+    remind_submit: Send reminder
+    reminded: 'Sent reminders to %{users} people across %{count} polls'
+    close_title: 'Close %{count} polls'
+    close_confirm: 'Are you sure you want to close %{count} polls? Closing ends voting and cannot be undone'
+    closed: 'Closed %{count} polls'
+    delete_title: 'Delete %{count} polls'
+    delete_confirm: 'Are you sure you want to delete %{count} polls? You can undo this action'
+    discarded: 'Deleted %{count} polls'
+    undiscarded: 'Restored %{count} polls'

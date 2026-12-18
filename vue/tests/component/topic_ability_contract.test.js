@@ -15,6 +15,9 @@ abilityContract('topic_abilities', {
   add_guests: topic => TopicAbility.canAddGuests(topic),
   move: topic => TopicAbility.canMove(topic),
   move_comments: topic => TopicAbility.canMoveComments(topic),
+  pin: topic => TopicAbility.canPin(topic),
+  unpin: topic => TopicAbility.canUnpin(topic),
+  discard: topic => TopicAbility.canDiscard(topic),
   update_tags: topic => TopicAbility.canUpdateTags(topic)
 }, (testCase, roles) => {
   let group;

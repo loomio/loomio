@@ -81,6 +81,22 @@ const hasActiveFilters = computed(() => Boolean(selectedGroupId.value || lockFil
 const canStartThread = computed(() => isSelf.value || canContactUser);
 const newThreadRoute = computed(() => (isSelf.value ? '/d/new' : `/d/new?user_id=${user.id}`));
 
+const batchFilterParams = computed(() => pickBy({
+  participant_id: isSelf.value && isDirectFilter.value ? undefined : user.id,
+  group_id: selectedGroupId.value || undefined,
+  direct: isDirectFilter.value ? 1 : undefined,
+  filter: lockFilter.value === 'all' ? undefined : (lockFilter.value || 'unlocked'),
+  unread: isUnreadFilter.value ? 1 : undefined,
+  last_activity_gte: isUnreadFilter.value ? unreadCutoffDate().toISOString() : undefined,
+  tags: route.query.tag || undefined
+}, v => v !== undefined));
+
+const batchScopeLabel = computed(() => (
+  selectedGroup.value
+    ? t('batch_topics.matching_threads_in_group', { name: selectedGroup.value.name })
+    : t('batch_topics.matching_threads')
+));
+
 function mergeQuery(obj) {
   return { query: pickBy(Object.assign({}, route.query, obj), identity) };
 }
@@ -281,13 +297,15 @@ watch(() => [user.id, route.query.q, route.query.type, route.query.group_id, rou
           p.text-medium-emphasis.mb-0(v-else-if="hasActiveFilters") {{ t('user_page.no_matching_threads') }}
           p.text-medium-emphasis.mb-0(v-else) {{ t('user_page.no_threads') }}
         .discussions-panel__list.topic-preview-collection__container(v-if="topics.length")
-          v-list.topic-previews(lines="two")
-            topic-preview(
-              v-for="topic in topics"
-              :key="topic.id"
-              :topic="topic"
-              :show-group-name="true"
-            )
+          topic-preview-list(
+            :topics="topics"
+            :total="loader?.total || topics.length"
+            :show-group-name="true"
+            :group="selectedGroup"
+            :filter-params="batchFilterParams"
+            :scope-label="batchScopeLabel"
+            @refresh="refresh"
+          )
         loading(v-if="isLoading && topics.length === 0")
 
   list-pagination(

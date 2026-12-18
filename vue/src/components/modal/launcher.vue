@@ -33,6 +33,8 @@ export default
     PollOptionForm: defineAsyncComponent(() => import('@/components/poll/common/poll_option_form')),
     PollTemplateForm: defineAsyncComponent(() => import('@/components/poll_template/form')),
     MoveTopicForm: defineAsyncComponent(() => import('@/components/topic/move_topic_form')),
+    BatchMoveForm: defineAsyncComponent(() => import('@/components/topic/batch_move_form')),
+    BatchTagsDialog: defineAsyncComponent(() => import('@/components/topic/batch_tags_dialog')),
     RevisionHistoryModal: defineAsyncComponent(() => import('@/components/revision_history/modal')),
     TagsSelect: defineAsyncComponent(() => import('@/components/tags/select')),
     TagsModal: defineAsyncComponent(() => import('@/components/tags/modal')),

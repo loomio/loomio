@@ -355,6 +355,20 @@ Rails.application.routes.draw do
       resources :search, only: :index
 
       resources :topics, only: [:index, :update] do
+        collection do
+          patch :dismiss
+          patch :recall
+          patch :set_volume
+          patch :pin
+          patch :unpin
+          patch :lock
+          patch :unlock
+          patch :tags
+          post :move_access
+          patch :move
+          delete :discard
+          patch :undiscard
+        end
         get :markdown, on: :member
         get :history, on: :member
         patch :mark_as_read, on: :member

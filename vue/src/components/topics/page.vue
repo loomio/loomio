@@ -70,8 +70,13 @@ component(:is="embedded ? 'div' : 'v-main'")
           div.text-body-medium.mt-2 {{ t('threads_page.no_direct_discussions_helptext') }}
         .topics-page__collections(v-else)
           v-card.mb-3.topic-preview-collection__container
-            v-list.topic-previews(lines="two")
-              topic-preview(v-for="topic in topics", :key="topic.id", :topic="topic")
+            topic-preview-list(
+              :topics="topics"
+              :total="loader.total || topics.length"
+              :filter-params="{ direct: 1 }"
+              :scope-label="t('batch_topics.direct_threads')"
+              @refresh="init"
+            )
 
       .d-flex.align-center.justify-center(v-if='topics.length > 0')
         div

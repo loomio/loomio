@@ -131,6 +131,7 @@ export default {
   TopicActionsPanel: 'topic/actions_panel',
   TopicCurrentPollBanner: 'topic/current_poll_banner',
   TopicPreview: 'topic/preview',
+  TopicPreviewList: 'topic/preview_list',
   PinEventForm: 'topic/pin_event_form',
   TimeAgo: 'common/time_ago',
   PlainText: 'common/plain_text',

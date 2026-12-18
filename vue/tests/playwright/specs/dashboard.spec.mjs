@@ -13,9 +13,10 @@ test('shows threads on dashboard and navigates to polls', async ({ page }) => {
 });
 
 test('marks a thread as read', async ({ page, flash }) => {
-  await page.goto('/dev/setup_dashboard_with_one_thread')
-  await page.locator('.action-dock__button--dismiss_thread').click()
-  await expect(flash).toContainText('Discussion marked as read')
+  await page.goto('/dev/setup_dashboard_with_one_thread');
+  await page.locator('.topic-preview__prepend').click();
+  await page.locator('.topic-batch-bar__dismiss').click();
+  await expect(flash).toContainText('Marked 1 threads as read');
 });
 
 test('reuses bootstrapped pending polls across navigation and dashboard pages', async ({ page }) => {

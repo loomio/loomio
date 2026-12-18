@@ -216,6 +216,32 @@ const newThreadRoute = computed(() => (
 
 const isLoggedIn = computed(() => Session.isSignedIn());
 
+const batchFilterParams = computed(() => {
+  const params = {
+    filter: lockFilter.value === 'all' ? undefined : (lockFilter.value || 'unlocked'),
+    unread: isUnreadFilter.value ? 1 : undefined,
+    last_activity_gte: isUnreadFilter.value ? unreadCutoffDate().toISOString() : undefined,
+    tags: route.query.tag || undefined
+  };
+  if (dashboard) {
+    params.direct = isDirectFilter.value ? 1 : undefined;
+  } else if (group.value) {
+    params.group_id = group.value.id;
+    params.subgroups = subgroupsFilter.value || undefined;
+  }
+  return pickBy(params, v => v !== undefined);
+});
+
+const batchScopeLabel = computed(() => {
+  if (group.value) {
+    return hasActiveFilters.value || subgroupsFilter.value
+      ? t('batch_topics.matching_threads_in_group', { name: group.value.name })
+      : t('batch_topics.threads_in_group', { name: group.value.name });
+  }
+  if (isDirectFilter.value) { return t('batch_topics.direct_threads'); }
+  return t('batch_topics.matching_threads');
+});
+
 function mergeQuery(obj) {
   return { query: pickBy(Object.assign({}, route.query, obj), identity) };
 }
@@ -406,7 +432,7 @@ watch(() => route.params.key, refresh);
 
 <template lang="pug">
 div.discussions-panel(v-if="dashboard || group")
-  .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
+  .d-flex.align-center.flex-wrap.ga-2.pb-3
     subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
     v-menu(v-if="!isSearching")
       template(v-slot:activator="{ props }")
@@ -487,14 +513,16 @@ div.discussions-panel(v-if="dashboard || group")
             p.text-center(v-if="canViewPrivateContent") {{ t('group_page.no_discussions_here') }}
             p.text-center(v-if="!canViewPrivateContent") {{ t('group_page.private_discussions') }}
         .discussions-panel__list.topic-preview-collection__container(v-if="topics.length")
-          v-list.topic-previews(lines="two")
-            topic-preview(
-              v-for="topic in topics"
-              :show-group-name="dashboard || includeSubgroups"
-              :key="topic.id"
-              :topic="topic"
-              :group-page="Boolean(group)"
-            )
+          topic-preview-list(
+            :topics="topics"
+            :total="loader?.total || topics.length"
+            :show-group-name="dashboard || includeSubgroups"
+            :group-page="Boolean(group)"
+            :group="group"
+            :filter-params="batchFilterParams"
+            :scope-label="batchScopeLabel"
+            @refresh="refresh"
+          )
 
         loading(v-if="isLoading && topics.length == 0")
 
