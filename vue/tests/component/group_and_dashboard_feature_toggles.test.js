@@ -10,7 +10,7 @@ const mocks = vi.hoisted(() => ({
 
 vi.mock('vue-i18n', () => ({ useI18n: () => ({ t: key => key }) }));
 vi.mock('vue-router', () => ({
-  useRoute: () => ({ path: '/dashboard' }),
+  useRoute: () => ({ path: '/groups' }),
   useRouter: () => ({ push: mocks.push })
 }));
 vi.mock('@/shared/services/session', () => ({

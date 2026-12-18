@@ -37,7 +37,7 @@ describe('navigation prefetch', () => {
   });
 
   it('does not repeat the dashboard page load while already on the dashboard', async () => {
-    await prefetchNavigation('/dashboard');
+    await prefetchNavigation('/groups');
     expect(mocks.topics).not.toHaveBeenCalled();
     expect(mocks.polls).toHaveBeenCalledOnce();
     expect(mocks.notifications).toHaveBeenCalledOnce();

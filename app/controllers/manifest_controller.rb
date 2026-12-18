@@ -22,7 +22,7 @@ class ManifestController < ApplicationController
       short_name:       AppConfig.theme[:site_short_name],
       description:      AppConfig.theme[:site_description],
       display:          'standalone',
-      start_url:        '/dashboard',
+      start_url:        '/groups',
       background_color: AppConfig.theme[:brand_colors][:white],
       theme_color:      AppConfig.theme[:primary_color],
       icons:            ICON_DEFINITIONS.filter_map { |definition| icon_for(*definition) }

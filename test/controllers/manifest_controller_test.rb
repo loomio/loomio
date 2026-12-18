@@ -34,7 +34,7 @@ class ManifestControllerTest < ActionController::TestCase
     assert_equal AppConfig.theme[:site_name], json['short_name']
     assert_equal AppConfig.theme[:site_description], json['description']
     assert_equal 'standalone', json['display']
-    assert_equal '/dashboard', json['start_url']
+    assert_equal '/groups', json['start_url']
     assert_equal AppConfig.theme[:brand_colors][:white], json['background_color']
     assert_equal AppConfig.theme[:primary_color], json['theme_color']
     refute json.key?('orientation')

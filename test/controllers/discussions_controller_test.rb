@@ -180,7 +180,7 @@ class DiscussionsControllerTest < ActionController::TestCase
     assert_select "link[rel='canonical'][href=?]", discussion_url(discussion)
     assert_select "meta[property='og:url'][content=?]", discussion_url(discussion)
     assert_select "meta[name='robots'][content='noindex,follow']"
-    assert_select "a.navbar__sign-in[href='/dashboard']"
+    assert_select "a.navbar__sign-in[href='/groups']"
   end
 
   test "SSR batches uploaded avatars for comments and poll results" do

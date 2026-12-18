@@ -107,7 +107,7 @@ class SsoAccountCompletionTest < ActionDispatch::IntegrationTest
     assert_nil user.legal_accepted_at
     proof = AccountCompletionProof.find_by!(user: user)
     assert_equal provider_supplies_name, proof.name_managed?
-    get '/dashboard'
+    get '/groups'
     headers = { 'X-CSRF-TOKEN' => cookies['csrftoken'], 'Origin' => 'null' }
     assert_difference 'Session.count', 1 do
       post '/api/v1/registrations/complete', params: { user: { name: 'Entered Person', legal_accepted: true } }, headers: headers, as: :json

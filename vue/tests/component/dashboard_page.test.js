@@ -50,7 +50,7 @@ describe('dashboard welcome gating', () => {
 
   beforeEach(() => {
     vi.resetAllMocks();
-    mocks.route = reactive({ path: '/dashboard', query: {} });
+    mocks.route = reactive({ path: '/groups', query: {} });
     mocks.signedIn = true;
     mocks.groups = [];
     mocks.cachedGuestTopics = [];
@@ -111,7 +111,7 @@ describe('dashboard welcome gating', () => {
   });
 
   it('does not hijack dashboard sub-routes for users with no groups', async () => {
-    mocks.route.path = '/dashboard/polls';
+    mocks.route.path = '/groups/polls';
     await mountPage();
 
     expect(mocks.remoteGet).not.toHaveBeenCalled();

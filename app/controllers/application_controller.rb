@@ -63,7 +63,7 @@ class ApplicationController < ActionController::Base
   def index
     page = if request.path == '/direct' || request.path == '/direct/'
       'direct'
-    elsif request.path == '/' || request.path == '/dashboard' || (request.path.start_with?('/dashboard/') && !%w[polls_to_vote_on direct_discussions].include?(params[:filter]))
+    elsif request.path == '/' || request.path == '/groups' || (request.path.start_with?('/groups/') && params[:filter] != 'polls_to_vote_on')
       'dashboard'
     end
     boot_app(page: page)

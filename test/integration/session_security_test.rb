@@ -22,7 +22,7 @@ class SessionSecurityTest < ActionDispatch::IntegrationTest
         else
           { code: LoginToken.create!(user: user).code }
         end
-        get '/dashboard'
+        get '/groups'
 
         assert_no_difference [ 'Session.count', 'AccountCompletionProof.count', -> { user.reload.sign_in_count.to_i } ] do
           post '/api/v1/sessions', params: { user: { email: user.email, **credentials } }, headers: csrf_headers, as: :json
@@ -122,7 +122,7 @@ class SessionSecurityTest < ActionDispatch::IntegrationTest
   test 'the signed-in app page is not stored by browsers or proxies' do
     authenticate(users(:member_loud))
 
-    get '/dashboard'
+    get '/groups'
 
     assert_response :success
     assert_equal 'no-store', response.headers['Cache-Control']
@@ -132,7 +132,7 @@ class SessionSecurityTest < ActionDispatch::IntegrationTest
 
   def authenticate(user)
     token = LoginToken.create!(user: user)
-    get '/dashboard'
+    get '/groups'
     post '/api/v1/sessions', params: { user: { email: user.email, code: token.code } }, headers: csrf_headers, as: :json
     assert_response :success
     assert_equal user.id, response.parsed_body['current_user_id']

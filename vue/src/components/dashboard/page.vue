@@ -15,7 +15,7 @@ const { t } = useI18n();
 watch(
   () => [route.path, route.query.direct, route.query.t],
   ([path, direct, tParam]) => {
-    if ((path === '/dashboard' || path === '/dashboard/') && (direct || tParam === 'direct')) {
+    if ((path === '/groups' || path === '/groups/') && (direct || tParam === 'direct')) {
       const nextQuery = { ...route.query };
       delete nextQuery.direct;
       if (nextQuery.t === 'direct') { delete nextQuery.t; }
@@ -27,7 +27,7 @@ watch(
 
 const hasNoGroups = computed(() => Session.isSignedIn() && Session.user().groups().length === 0);
 const isDefaultThreadsRoute = computed(() => (
-  (route.path === '/dashboard' || route.path === '/dashboard/') &&
+  (route.path === '/groups' || route.path === '/groups/') &&
   !route.query.t && !route.query.direct && !route.query.unread && !route.query.q && !route.query.tag
 ));
 const hasCachedGuestTopics = computed(() => (

@@ -38,12 +38,12 @@ const upcomingEventsCount = computed(() => getUpcomingCount(null));
 
 const activeSection = computed(() => {
   const path = route?.path || '';
-  if (path.startsWith('/dashboard/polls')) { return 'polls'; }
-  if (path.startsWith('/dashboard/members') || path.startsWith('/dashboard/people')) { return 'people'; }
-  if (path.startsWith('/dashboard/tasks') || path.startsWith('/tasks')) { return 'tasks'; }
-  if (path.startsWith('/dashboard/calendar')) { return 'calendar'; }
-  if (path.startsWith('/dashboard/files')) { return 'files'; }
-  if (path.startsWith('/dashboard/bookmarks') || path.startsWith('/bookmarks')) { return 'bookmarks'; }
+  if (path.startsWith('/groups/polls')) { return 'polls'; }
+  if (path.startsWith('/groups/members') || path.startsWith('/groups/people')) { return 'people'; }
+  if (path.startsWith('/groups/tasks') || path.startsWith('/tasks')) { return 'tasks'; }
+  if (path.startsWith('/groups/calendar')) { return 'calendar'; }
+  if (path.startsWith('/groups/files')) { return 'files'; }
+  if (path.startsWith('/groups/bookmarks') || path.startsWith('/bookmarks')) { return 'bookmarks'; }
   return 'threads';
 });
 
@@ -115,7 +115,7 @@ function isCollapsed(section) {
           :color="activeSection === 'threads' ? 'primary' : undefined"
           :class="{ 'dashboard-cards__card--active': activeSection === 'threads' }"
           :active="false"
-          to="/dashboard"
+          to="/groups"
           :aria-label="t('group_cards.threads')"
         )
           .dashboard-cards__inner
@@ -128,8 +128,8 @@ function isCollapsed(section) {
               .text-title-small.text-truncate {{ t('group_cards.threads') }}
               .text-body-small.text-medium-emphasis.text-truncate
                 a.dashboard-cards__unread-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
-                  href="/dashboard?unread=1"
-                  @click.prevent.stop="go('/dashboard?unread=1')"
+                  href="/groups?unread=1"
+                  @click.prevent.stop="go('/groups?unread=1')"
                 ) {{ t('dashboard_cards.unread_count', { count: unreadCounts.total }, unreadCounts.total) }}
 
     v-tooltip(location="bottom" :text="t('group_page.polls')" :disabled="!isCollapsed('polls')")
@@ -140,7 +140,7 @@ function isCollapsed(section) {
           :color="activeSection === 'polls' ? 'primary' : undefined"
           :class="{ 'dashboard-cards__card--active': activeSection === 'polls' }"
           :active="false"
-          to="/dashboard/polls"
+          to="/groups/polls"
           :aria-label="t('group_page.polls')"
         )
           .dashboard-cards__inner
@@ -153,13 +153,13 @@ function isCollapsed(section) {
               .text-title-small.text-truncate {{ t('group_page.polls') }}
               .text-body-small.text-medium-emphasis.text-truncate
                 a.dashboard-cards__need-vote-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
-                  href="/dashboard/polls?status=vote"
-                  @click.prevent.stop="go('/dashboard/polls?status=vote')"
+                  href="/groups/polls?status=vote"
+                  @click.prevent.stop="go('/groups/polls?status=vote')"
                 ) {{ t('group_cards.need_vote_count', { count: pendingPollsCount }, pendingPollsCount) }}
                 span.mx-1 ·
                 a.dashboard-cards__open-polls-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
-                  href="/dashboard/polls?status=active"
-                  @click.prevent.stop="go('/dashboard/polls?status=active')"
+                  href="/groups/polls?status=active"
+                  @click.prevent.stop="go('/groups/polls?status=active')"
                 ) {{ t('group_cards.open_count', { count: openPollsCount }) }}
 
     v-tooltip(location="bottom" :text="t('dashboard_cards.people')" :disabled="!isCollapsed('people')")
@@ -170,7 +170,7 @@ function isCollapsed(section) {
           :color="activeSection === 'people' ? 'primary' : undefined"
           :class="{ 'dashboard-cards__card--active': activeSection === 'people' }"
           :active="false"
-          to="/dashboard/members"
+          to="/groups/members"
           :aria-label="t('dashboard_cards.people')"
         )
           .dashboard-cards__inner
@@ -193,7 +193,7 @@ function isCollapsed(section) {
           :color="activeSection === 'calendar' ? 'primary' : undefined"
           :class="{ 'dashboard-cards__card--active': activeSection === 'calendar' }"
           :active="false"
-          to="/dashboard/calendar"
+          to="/groups/calendar"
           :aria-label="t('calendar.calendar')"
         )
           .dashboard-cards__inner
@@ -215,7 +215,7 @@ function isCollapsed(section) {
           :color="activeSection === 'files' ? 'primary' : undefined"
           :class="{ 'dashboard-cards__card--active': activeSection === 'files' }"
           :active="false"
-          to="/dashboard/files"
+          to="/groups/files"
           :aria-label="t('group_page.files')"
         )
           .dashboard-cards__inner
@@ -232,7 +232,7 @@ function isCollapsed(section) {
           :color="activeSection === 'tasks' ? 'primary' : undefined"
           :class="{ 'dashboard-cards__card--active': activeSection === 'tasks' }"
           :active="false"
-          to="/dashboard/tasks"
+          to="/groups/tasks"
           :aria-label="t('tasks.tasks')"
         )
           .dashboard-cards__inner
@@ -245,8 +245,8 @@ function isCollapsed(section) {
               .text-title-small.text-truncate {{ t('tasks.tasks') }}
               .text-body-small.text-medium-emphasis.text-truncate
                 a.dashboard-cards__todo-link.text-decoration-none.underline-on-hover.text-medium-emphasis(
-                  href="/dashboard/tasks?status=todo"
-                  @click.prevent.stop="go('/dashboard/tasks?status=todo')"
+                  href="/groups/tasks?status=todo"
+                  @click.prevent.stop="go('/groups/tasks?status=todo')"
                 ) {{ t('dashboard_cards.tasks_todo_count', { count: incompleteTasksCount }, incompleteTasksCount) }}
 
     v-tooltip(location="bottom" :text="t('bookmarks.bookmarks')" :disabled="!isCollapsed('bookmarks')")
@@ -257,7 +257,7 @@ function isCollapsed(section) {
           :color="activeSection === 'bookmarks' ? 'primary' : undefined"
           :class="{ 'dashboard-cards__card--active': activeSection === 'bookmarks' }"
           :active="false"
-          to="/dashboard/bookmarks"
+          to="/groups/bookmarks"
           :aria-label="t('bookmarks.bookmarks')"
         )
           .dashboard-cards__inner

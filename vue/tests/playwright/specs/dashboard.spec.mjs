@@ -37,7 +37,7 @@ test('reuses bootstrapped pending polls across navigation and dashboard pages', 
   await page.locator('.dashboard-cards__need-vote-link').click();
   await expect(page.locator('.polls-panel .poll-common-preview')).toBeVisible();
   await page.setViewportSize({width: 600, height: 1000});
-  await page.locator('.mobile-navigation a[href="/dashboard"]').click();
+  await page.locator('.mobile-navigation a[href="/groups"]').click();
   await expect(page.locator('.dashboard-cards__polls')).toBeVisible();
 
   expect(pendingRequests).toEqual([]);

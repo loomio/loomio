@@ -89,7 +89,7 @@ class Views::Application::Layout < Views::Application::Component
         div(class: "v-toolbar__title") { plain AppConfig.theme[:site_name] }
         div(class: "spacer")
         div(class: "v-toolbar__items")
-        a(class: "navbar__sign-in v-btn v-btn--flat v-btn--text theme--auto v-size--default", href: "/dashboard") do
+        a(class: "navbar__sign-in v-btn v-btn--flat v-btn--text theme--auto v-size--default", href: "/groups") do
           plain t(:"navbar.sign_in")
         end
       end

@@ -55,7 +55,7 @@ class AccountCompletionTest < ActionDispatch::IntegrationTest
 
     assert_replay_rejected(user, saved_cookie)
     cookies['_loomio'] = replacement_cookie
-    get '/dashboard'
+    get '/groups'
     complete_account
     assert_response :success
   end
@@ -76,7 +76,7 @@ class AccountCompletionTest < ActionDispatch::IntegrationTest
   test 'previously active account can complete a missing name without asserting terms acceptance' do
     user = User.create!(email: 'returning-name@example.com', email_verified: true, current_sign_in_at: 1.week.ago)
     token = LoginToken.create!(user: user)
-    get '/dashboard'
+    get '/groups'
 
     assert_no_difference 'Session.count' do
       post '/api/v1/sessions', params: { user: { email: user.email, code: token.code } }, headers: csrf_headers, as: :json
@@ -105,7 +105,7 @@ class AccountCompletionTest < ActionDispatch::IntegrationTest
   test 'a legacy session can complete its own missing name after page boot' do
     user = User.create!(email: 'legacy-name@example.com', name: 'Legacy Person', email_verified: true, legal_accepted: true)
     token = LoginToken.create!(user: user)
-    get '/dashboard'
+    get '/groups'
     post '/api/v1/sessions', params: { user: { email: user.email, code: token.code } }, headers: csrf_headers, as: :json
     assert_response :success
     session_record = user.sessions.sole
@@ -183,7 +183,7 @@ class AccountCompletionTest < ActionDispatch::IntegrationTest
 
   test 'completing an expired SSO proof returns 401 and clears pending_identity' do
     _user, proof = stage_with_oauth
-    get '/dashboard'
+    get '/groups'
     proof.update!(expires_at: 1.minute.ago)
 
     assert_no_difference 'Session.count' do
@@ -200,7 +200,7 @@ class AccountCompletionTest < ActionDispatch::IntegrationTest
   test 'cancelling pending account completion revokes its proof and blocks replay' do
     user, proof = stage_with_oauth
     saved_cookie = cookies['_loomio']
-    get '/dashboard'
+    get '/groups'
 
     delete '/api/v1/registrations/complete', headers: csrf_headers, as: :json
     assert_response :success
@@ -216,7 +216,7 @@ class AccountCompletionTest < ActionDispatch::IntegrationTest
   test 'cancelling pending account completion works in SSO-only mode and requires CSRF' do
     ENV['FEATURES_DISABLE_LOCAL_LOGIN'] = '1'
     _user, proof = stage_with_oauth
-    get '/dashboard'
+    get '/groups'
 
     delete '/api/v1/registrations/complete', as: :json
     assert_response :unprocessable_entity
@@ -271,7 +271,7 @@ class AccountCompletionTest < ActionDispatch::IntegrationTest
   def stage_with_code
     user = User.create!(email: 'completion-replay@example.com', email_verified: false)
     token = LoginToken.create!(user: user)
-    get '/dashboard'
+    get '/groups'
     assert cookies['csrftoken'].present?
     assert_no_difference 'Session.count' do
       post '/api/v1/sessions', params: { user: { email: user.email, code: token.code } }, headers: csrf_headers, as: :json
@@ -289,7 +289,7 @@ class AccountCompletionTest < ActionDispatch::IntegrationTest
   def assert_replay_rejected(user, cookie)
     profile = user.reload.attributes.slice('name', 'legal_accepted_at')
     cookies['_loomio'] = cookie
-    get '/dashboard'
+    get '/groups'
     assert_no_difference 'Session.count' do
       complete_account(name: 'Replay Person')
     end

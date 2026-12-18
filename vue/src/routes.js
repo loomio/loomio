@@ -86,13 +86,13 @@ const router = createRouter({
   routes: [
     {path: '/demo', redirect: '/try'},
     {path: '/try', component: StartTrialPage},
-    {path: '/users/sign_in', redirect: '/dashboard' },
-    {path: '/users/sign_up', redirect: '/dashboard' },
+    {path: '/users/sign_in', redirect: '/groups' },
+    {path: '/users/sign_up', redirect: '/groups' },
     {path: '/tasks', component: TasksPage},
     {path: '/bookmarks', component: BookmarksPage},
     {path: '/report', component: ReportPage},
     {
-      path: '/dashboard',
+      path: '/groups',
       component: DashboardPage,
       children: [
         { path: '', component: GroupThreadsPanel, props: { dashboard: true } },
@@ -102,10 +102,12 @@ const router = createRouter({
         { path: 'files', component: GroupFilesPanel, props: { dashboard: true } },
         { path: 'calendar', component: GroupCalendarPanel, props: { dashboard: true } },
         { path: 'tasks', component: TasksPage, props: { embedded: true } },
-        { path: 'bookmarks', component: BookmarksPage, props: { embedded: true } },
-        { path: 'direct_discussions', redirect: '/direct' }
+        { path: 'bookmarks', component: BookmarksPage, props: { embedded: true } }
       ]
     },
+    { path: '/dashboard/direct_discussions', redirect: '/direct' },
+    { path: '/dashboard', redirect: to => ({ path: '/groups', query: to.query }) },
+    { path: '/dashboard/:section', redirect: to => ({ path: `/groups/${to.params.section}`, query: to.query }) },
     {
       path: '/direct',
       component: DirectPage,
@@ -115,7 +117,7 @@ const router = createRouter({
       ]
     },
     {path: '/notifications', component: NotificationsPage},
-    {path: '/inbox', redirect: to => ({ path: '/dashboard', query: { ...to.query, unread: '1' } })},
+    {path: '/inbox', redirect: to => ({ path: '/groups', query: { ...to.query, unread: '1' } })},
     {path: '/explore', component: ExplorePage},
     {path: '/profile', redirect: '/settings/profile'},
     {path: '/settings', component: SettingsPage},
@@ -160,7 +162,7 @@ const router = createRouter({
     {path: '/g/new', component: StartGroupPage},
     {path: '/g/:key', component: GroupPage, children: groupPageChildren, name: 'groupKey'},
     {path: '/:key', component: GroupPage, children: groupPageChildren},
-    {path: '/', redirect: '/dashboard' }
+    {path: '/', redirect: '/groups' }
   ]});
 
 export default router;

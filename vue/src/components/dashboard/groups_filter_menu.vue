@@ -57,7 +57,7 @@ function carriedQuery() {
 }
 
 const dashboardRoute = computed(() => ({
-  path: currentSection.value ? `/dashboard/${currentSection.value}` : '/dashboard',
+  path: currentSection.value ? `/groups/${currentSection.value}` : '/groups',
   query: carriedQuery()
 }));
 

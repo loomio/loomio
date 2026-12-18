@@ -229,7 +229,7 @@ function tagsForRecord(record) {
 }
 
 function taskUrlFor(record) {
-  if (!record) { return '/dashboard'; }
+  if (!record) { return '/groups'; }
   const base = LmoUrlService.route({ model: record });
   return record.isA?.('discussion') ? `${base}/0` : base;
 }

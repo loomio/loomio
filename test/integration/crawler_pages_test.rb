@@ -197,6 +197,8 @@ class CrawlerPagesTest < ActionDispatch::IntegrationTest
 
     assert_includes response.body, "Disallow: /api/\n"
     assert_includes response.body, "Disallow: /dashboard\n"
+    assert_includes response.body, "Disallow: /direct\n"
+    assert_includes response.body, "Disallow: /groups\n"
     assert_match %r{^Sitemap: https?://.+/sitemap\.xml$}, response.body
   end
 

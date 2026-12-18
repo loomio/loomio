@@ -204,7 +204,7 @@ export default new class GroupService {
           return !!membership && MembershipAbility.canDestroy(membership);
         },
         perform() {
-          let returnUrl = '/dashboard'
+          let returnUrl = '/groups'
           if (membership.group().parentId) {
             returnUrl = LmoUrlService.group(membership.group().parent())
           }
@@ -243,7 +243,7 @@ export default new class GroupService {
           const helpText = deletionDays ? body : `discard_${body}`;
           const confirmKey = deletionDays ? 'confirm' : 'discard_confirm';
           const flashKey = deletionDays ? 'deletion_after_grace_period' : 'discard_success';
-          let returnUrl = '/dashboard'
+          let returnUrl = '/groups'
           if (membership.group().parentId) {
             returnUrl = LmoUrlService.group(membership.group().parent())
           }

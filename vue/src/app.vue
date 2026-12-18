@@ -93,7 +93,7 @@ export default {
       try {
         if (sessionStorage.getItem('demo_onboarding_redirect') === 'dashboard' && Session.user().groups().length === 0) {
           sessionStorage.removeItem('demo_onboarding_redirect');
-          this.$router.push('/dashboard');
+          this.$router.push('/groups');
         }
       } catch (_) {}
     });
@@ -131,6 +131,8 @@ export default {
       if (Session.isSignedIn()) { return false; }
 
       if (this.$route.path === '/settings' || this.$route.path.startsWith('/settings/')) { return true; }
+      if (this.$route.path === '/groups' || this.$route.path.startsWith('/groups/')) { return true; }
+      if (this.$route.path === '/direct' || this.$route.path.startsWith('/direct/')) { return true; }
 
       switch (this.$route.path) {
         case '/email_preferences': return true;
