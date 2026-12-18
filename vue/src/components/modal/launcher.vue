@@ -49,6 +49,7 @@ export default
     SeenByModal: defineAsyncComponent(() => import('@/components/topic/seen_by_modal')),
     PollMembers: defineAsyncComponent(() => import('@/components/poll/members')),
     PollReminderForm: defineAsyncComponent(() => import('@/components/poll/reminder_form')),
+    BatchPollRemindForm: defineAsyncComponent(() => import('@/components/poll/batch_remind_form')),
     GroupInvitationForm: defineAsyncComponent(() => import('@/components/group/invitation_form')),
     GroupShareableLinkForm: defineAsyncComponent(() => import('@/components/group/shareable_link_form')),
     AnnouncementHistory: defineAsyncComponent(() => import('@/components/common/announcement_history')),

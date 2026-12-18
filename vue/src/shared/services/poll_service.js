@@ -5,6 +5,8 @@ import PollAbility from '@/shared/abilities/poll_ability';
 import StanceAbility from '@/shared/abilities/stance_ability';
 import StanceService from '@/shared/services/stance_service';
 import LmoUrlService  from '@/shared/services/lmo_url_service';
+import Flash          from '@/shared/services/flash';
+import EventBus       from '@/shared/services/event_bus';
 import openModal      from '@/shared/helpers/open_modal';
 import { I18n }          from '@/i18n';
 import { hardReload } from '@/shared/helpers/window';
@@ -41,6 +43,71 @@ function openSetOutcomeModal(poll) {
 export default new class PollService {
 
   openSetOutcomeModal(poll) { openSetOutcomeModal(poll) }
+
+  remindPreviewBatch(payload) {
+    return Records.polls.remote.post('remind_preview', payload);
+  }
+
+  remindBatch(payload, { onComplete } = {}) {
+    return Records.polls.remote.post('remind', payload).then(response => {
+      const meta = response?.meta || {};
+      Flash.success('batch_polls.reminded', {
+        count: meta.updated_count ?? 0,
+        users: meta.notified_users_count ?? 0
+      });
+      onComplete?.(response);
+      return response;
+    }).catch(error => {
+      Flash.serverError(error);
+      throw error;
+    });
+  }
+
+  closeBatch(payload, { onComplete } = {}) {
+    return Records.polls.remote.post('close', payload).then(response => {
+      const meta = response?.meta || {};
+      if (meta.refresh) { EventBus.$emit('refreshPollList'); }
+      Flash.success('batch_polls.closed', { count: meta.updated_count ?? 0 });
+      onComplete?.(response);
+      return response;
+    }).catch(error => {
+      Flash.serverError(error);
+      throw error;
+    });
+  }
+
+  discardBatch(payload, { onComplete } = {}) {
+    return Records.polls.remote.delete('discard', payload).then(response => {
+      const meta = response?.meta || {};
+      if (meta.refresh) { EventBus.$emit('refreshPollList'); }
+      const args = { count: meta.updated_count ?? 0 };
+      if (meta.undo) {
+        Flash.undo('batch_polls.discarded', args, 'common.action.undo', () => this.performUndo(meta.undo, onComplete));
+      } else {
+        Flash.success('batch_polls.discarded', args);
+      }
+      onComplete?.(response);
+      return response;
+    }).catch(error => {
+      Flash.serverError(error);
+      throw error;
+    });
+  }
+
+  performUndo(undo, onComplete) {
+    if (!undo || !undo.method || !undo.path) { return Promise.resolve(); }
+    return Records.polls.remote[undo.method](undo.path, undo.params).then(response => {
+      const meta = response?.meta || {};
+      EventBus.$emit('refreshPollList');
+      const key = undo.path === 'undiscard' ? 'batch_polls.undiscarded' : 'batch_topics.undone';
+      Flash.success(key, { count: meta.updated_count ?? 0 });
+      onComplete?.(response);
+      return response;
+    }).catch(error => {
+      Flash.serverError(error);
+      throw error;
+    });
+  }
 
   actions(poll, vm, topic_item) {
     if (!poll || !poll.config()) { return {}; }

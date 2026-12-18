@@ -86,6 +86,7 @@ export default {
   PollCommonOutcomePanel: 'poll/common/outcome_panel',
   PollCommonPercentVoted: 'poll/common/percent_voted',
   PollCommonPreview: 'poll/common/preview',
+  PollPreviewList: 'poll/preview_list',
   PollCommonSetOutcomePanel: 'poll/common/set_outcome_panel',
   PollCommonStance: 'poll/common/stance',
   PollCommonStanceChoice: 'poll/common/stance_choice',

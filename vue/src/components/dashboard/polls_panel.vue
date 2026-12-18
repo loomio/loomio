@@ -9,16 +9,15 @@ loadPendingPolls();
 </script>
 
 <template lang="pug">
-.polls-panel(v-if='votePolls.length')
+.polls-panel(v-if="votePolls.length")
   v-card.mb-2(variant="flat")
-    v-list(lines="two")
-      template(v-if="votePolls.length")
+    poll-preview-list(
+      :polls="votePolls"
+      :total="votePolls.length"
+      :display-group-name="true"
+      :full-name="true"
+      @refresh="loadPendingPolls"
+    )
+      template(v-slot:subheader)
         v-list-subheader(v-t="'dashboard_page.polls_to_vote_on'")
-        poll-common-preview(
-          display-group-name
-          full-name
-          :poll="poll",
-          v-for="poll in votePolls",
-          :key="poll.id"
-        )
 </template>

@@ -427,6 +427,12 @@ en:
     new_account_trial_group_limit: New accounts are limited to one group. Please contact support if you need more.
     clear_cache: Loading problem detected. Hold shift and press reload, or clear your browser cache.
     direct_thread_anonymous_poll: A thread containing an anonymous poll cannot be converted to a direct thread
+    lock_thread_open_polls: Close open polls before locking a thread
+    pin_locked_thread: Unlock a thread before pinning it
+    pin_direct_thread: Direct threads cannot be pinned
+    remind_inactive_poll: Reminders can only be sent for open polls
+    remind_anonymous_uncast: Reminders to people who have not voted cannot be sent for anonymous polls
+    remind_invalid_audience: Select a valid reminder audience
     '400':
       title: Bad request
       body: Sorry, we weren't able to understand that request

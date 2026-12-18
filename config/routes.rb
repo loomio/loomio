@@ -388,6 +388,14 @@ Rails.application.routes.draw do
       end
 
       resources :polls, only: [:show, :index, :create, :update] do
+        collection do
+          get :closed
+          post :remind_preview
+          post :remind
+          post :close
+          delete :discard
+          patch :undiscard
+        end
         member do
           post :cancel_event
           get :votes
@@ -398,7 +406,6 @@ Rails.application.routes.draw do
           get :voters
           get :legacy_vote_reasons
         end
-        get :closed, on: :collection
       end
 
       resources :poll_templates, only: [:index, :create, :update, :show, :destroy] do
