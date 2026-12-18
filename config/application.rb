@@ -9,6 +9,7 @@ require_relative '../lib/test_database_url'
 require_relative '../lib/spam_rules_middleware'
 require_relative '../lib/immutable_asset_cache_middleware'
 require_relative '../lib/spam_mail_interceptor'
+require_relative '../lib/active_model_serializers'
 
 def lmo_asset_host(path = nil)
   parts = []
@@ -150,6 +151,6 @@ module Loomio
     # not contain `.rb` files, or that should not be reloaded or eager loaded.
     # Common ones are `templates`, `generators`, or `middleware`, for example.
     config.add_autoload_paths_to_load_path = false
-    config.autoload_lib(ignore: %w[assets tasks collab_server collab_server.rb])
+    config.autoload_lib(ignore: %w[assets tasks collab_server collab_server.rb active_model_serializers active_model_serializers.rb])
   end
 end

@@ -21,11 +21,13 @@ class Api::V1::StancesController < Api::V1::RestfulController
     if resource.errors.empty?
       topic_items = latest_stance_topic_items
       if topic_items.any?
-        render json: topic_items,
-               scope: default_scope,
-               each_serializer: TopicItemSerializer,
-               root: :topic_items,
-               meta: meta.merge(root: :topic_items)
+        render json: ActiveModel::ArraySerializer.new(
+          topic_items,
+          scope: default_scope,
+          each_serializer: TopicItemSerializer,
+          root: :topic_items,
+          meta: meta.merge(root: :topic_items)
+        ).as_json
       else
         respond_with_resource
       end
