@@ -1,14 +1,14 @@
 ---
 sections:
-  introduction: 8fa6e622c5e07bf0
-  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
+  introduction: 6050e5135815c165
+  contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: e2bcfabbd5604ff8
-  contacting-someone-via-a-direct-discussion: 26743a016faec465
-title: Otsearutelud
-title_source: ccfab058f1f7c146
-title_generated: 16ef9e79a512937e
-source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
+  introduction: 50f69ab13f547e35
+  contacting-someone-via-a-direct-discussion: f2338b5e060e6e93
+title: Otselõimed
+title_source: 565588ff02b16f9f
+title_generated: 7bd9c3a1a0450c06
+source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,9 +17,9 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Otsearutelud
+# Otselõimed
 
-Otsearutelu on privaatne lõim kindlatele inimestele. See ei kuulu ühtegi gruppi ja kutsutud inimesed ei pea kuuluma ühtegi Loomio gruppi.
+Kasuta otselõime, et võtta kindlate inimestega privaatselt ühendust. Ligipääs on ainult sinul ja inimestel, keda sa kutsud. Kuna otselõim ei kuulu ühtegi gruppi, ei näe grupi liikmed ega grupi administraatorid seda, kui neid pole kutsutud, ning kutsutud inimesed ei pea kuuluma ühtegi Loomio gruppi.
 
 Vali külgribal **Otselõimed** (või lehe ülaosas asuvast grupivahetajast, kui külgriba on suletud), et näha oma otselõimi ja otsehääletusi. Otselõimed ja -hääletused jäävad jaotisest **Kõik grupid** eraldi ning neil on oma lugemata sõnumite ja häälte loendurid.
 
@@ -27,7 +27,7 @@ Vali jaotises **Otselõimed** nupp **Uus otselõim**, et alustada privaatset ves
 
 Otselõime vorm paigutab välja **Kutsu** ülaossa ja jätab grupivalija välja, et privaatseid sõnumeid ei saaks kogemata gruppi postitada. Lisa inimesi või e-posti aadresse väljale **Kutsu**, et valida, kes saavad lõime näha ja selles osaleda. Saad siiski lisada [silte](/en/user_manual/discussions/tags) ja filtreerida otselõimi sildi järgi.
 
-Otsearutelud toetavad samu kommentaare, hääletusi ja vormindustööriistu nagu grupi arutelud. Need sobivad hästi privaatseteks vestlusteks või mustanditeks, kui alamgrupp pole vajalik.
+Otselõimed toetavad samu kommentaare, hääletusi ja vormindustööriistu nagu grupilõimed. Need sobivad hästi privaatseteks vestlusteks, kellegagi otse ühenduse võtmiseks või ideede visandamiseks enne nende grupiga jagamist.
 
 ![Otselõime vorm, kus väljal Kutsu on Ryan Tane ja grupivalija puudub](direct-discussion-example.png)
 
@@ -37,6 +37,6 @@ Eraldiseisva otsehääletuse alustamiseks ava jaotises **Otselõimed** vahekaart
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Otsearutelu teisaldamine gruppi
+## Otselõime teisaldamine gruppi
 
 Kui privaatne vestlus või mustand kasvab grupi teemaks, saad selle hiljem gruppi või alamgruppi teisaldada. Vaata [Lõime teisaldamine](/en/user_manual/discussions/using_discussions/#move-a-thread).

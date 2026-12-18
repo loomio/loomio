@@ -1,14 +1,14 @@
 ---
 sections:
-  introduction: 8fa6e622c5e07bf0
-  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
+  introduction: 6050e5135815c165
+  contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 99d6fc4e254bfb63
-  contacting-someone-via-a-direct-discussion: 3d054c30bd880faf
-title: Tiesioginės diskusijos
-title_source: ccfab058f1f7c146
-title_generated: 218fa557d68caa3a
-source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
+  introduction: 7b7e6a5892d87240
+  contacting-someone-via-a-direct-discussion: 4fe63c69a9956bd0
+title: Tiesioginės gijos
+title_source: 565588ff02b16f9f
+title_generated: 1b23add8064ab6c2
+source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,9 +17,9 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Tiesioginės diskusijos
+# Tiesioginės gijos
 
-Tiesioginė diskusija yra privati gija konkretiems žmonėms. Ji nepriklauso jokiai grupei, o pakviesti žmonės neprivalo priklausyti jokiai Loomio grupei.
+Naudok tiesioginę giją, kad privačiai susisiektum su konkrečiais žmonėmis. Prieigą turi tik tu ir žmonės, kuriuos pakvieti. Kadangi tiesioginė gija nepriklauso jokiai grupei, grupės nariai ir grupės administratoriai jos nemato, nebent yra pakviesti, o pakviesti žmonės neprivalo priklausyti jokiai Loomio grupei.
 
 Šoninėje juostoje (arba grupių perjungiklyje puslapio viršuje, kai šoninė juosta uždaryta) pasirink **Tiesioginės**, kad pamatytum savo tiesiogines gijas ir tiesiogines apklausas. Tiesioginės gijos ir apklausos yra atskirtos nuo **Visos grupės** ir turi savo neperskaitytų pranešimų bei balsų skaitiklius.
 
@@ -27,7 +27,7 @@ Skiltyje **Tiesioginės** pasirink **Nauja tiesioginė gija**, kad pradėtum pri
 
 Tiesioginės gijos formoje laukas **Pakviesti** yra viršuje, o grupės pasirinkimo nėra, kad privatūs pranešimai nebūtų netyčia paskelbti grupėje. Pridėk žmones arba el. pašto adresus į lauką **Pakviesti**, kad pasirinktum, kas gali matyti ir dalyvauti. Vis tiek gali pridėti [žymas](/en/user_manual/discussions/tags) ir filtruoti tiesiogines gijas pagal žymą.
 
-Tiesioginėse diskusijose veikia tie patys komentarai, apklausos ir formatavimo įrankiai kaip ir grupės diskusijose. Jos puikiai tinka privatiems pokalbiams arba juodraščiams, kai pogrupio nereikia.
+Tiesioginėse gijose veikia tie patys komentarai, apklausos ir formatavimo įrankiai kaip ir grupės gijose. Jos puikiai tinka privatiems pokalbiams, tiesioginiam susisiekimui su kuo nors arba idėjų juodraščiams prieš pasidalijant jomis su grupe.
 
 ![Tiesioginės gijos forma, kurioje lauke Pakviesti įrašytas Ryan Tane ir nėra grupės pasirinkimo](direct-discussion-example.png)
 
@@ -37,6 +37,6 @@ Kad pradėtum atskirą tiesioginę apklausą, skiltyje **Tiesioginės** atidaryk
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Perkelk tiesioginę diskusiją į grupę
+## Perkelk tiesioginę giją į grupę
 
 Jei privatus pokalbis arba juodraštis išauga į grupės temą, vėliau gali jį perkelti į grupę arba pogrupį. Žr. [Perkelti giją](/en/user_manual/discussions/using_discussions/#move-a-thread).

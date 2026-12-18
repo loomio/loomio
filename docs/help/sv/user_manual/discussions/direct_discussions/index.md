@@ -1,14 +1,14 @@
 ---
 sections:
-  introduction: 8fa6e622c5e07bf0
-  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
+  introduction: 6050e5135815c165
+  contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 3b4e4cb02f866590
-  contacting-someone-via-a-direct-discussion: 1cdaf54d897f80cd
-title: Direkta diskussioner
-title_source: ccfab058f1f7c146
-title_generated: db2126c7a4d53247
-source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
+  introduction: 4f8712bfb32b91fd
+  contacting-someone-via-a-direct-discussion: 46873d1892f482ba
+title: Direkta trådar
+title_source: 565588ff02b16f9f
+title_generated: 1955c813c6132b89
+source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,9 +17,9 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Direkta diskussioner
+# Direkta trådar
 
-En direkt diskussion är en privat tråd för specifika personer. Den tillhör ingen grupp, och de inbjudna behöver inte tillhöra någon grupp på Loomio.
+Använd en direkt tråd för att kontakta specifika personer privat. Bara du och de personer du bjuder in har åtkomst. Eftersom en direkt tråd inte tillhör någon grupp kan gruppmedlemmar och gruppadministratörer inte se den om de inte bjuds in, och de inbjudna behöver inte tillhöra någon grupp på Loomio.
 
 Välj **Direkt** i sidopanelen (eller från gruppväljaren högst upp på sidan när sidopanelen är stängd) för att se dina direkta trådar och direkta omröstningar. Direkta trådar och omröstningar hålls åtskilda från **Alla grupper** och har egna räknare för olästa och röster.
 
@@ -27,7 +27,7 @@ Från **Direkt** väljer du **Ny direkt tråd** för att starta ett privat samta
 
 Formuläret för direkt tråd placerar **Bjud in** högst upp och utelämnar gruppväljaren så att privata meddelanden inte kan publiceras i en grupp av misstag. Lägg till personer eller e-postadresser i **Bjud in** för att välja vilka som kan se och delta. Du kan fortfarande använda [taggar](/en/user_manual/discussions/tags) och filtrera direkta trådar efter tagg.
 
-Direkta diskussioner har samma kommentarer, omröstningar och formateringsverktyg som gruppdiskussioner. De passar bra för privata samtal eller utkast när en undergrupp inte behövs.
+Direkta trådar har samma kommentarer, omröstningar och formateringsverktyg som grupptrådar. De passar bra för privata samtal, för att kontakta någon direkt eller för att skissa på idéer innan du delar dem med en grupp.
 
 ![Ett formulär för direkt tråd med Ryan Tane i fältet Bjud in och utan gruppväljare](direct-discussion-example.png)
 
@@ -37,6 +37,6 @@ För att starta en fristående direkt omröstning öppnar du **Omröstningar** u
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Flytta en direkt diskussion till en grupp
+## Flytta en direkt tråd till en grupp
 
 Om ett privat samtal eller utkast utvecklas till ett ämne för en grupp kan du flytta det till en grupp eller undergrupp senare. Se [Flytta en tråd](/en/user_manual/discussions/using_discussions/#move-a-thread).

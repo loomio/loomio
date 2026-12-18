@@ -1,27 +1,25 @@
 ---
-title: Direkte Diskussionen
-source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
+title: Direkte Threads
+source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: 8fa6e622c5e07bf0
-  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
+  introduction: 6050e5135815c165
+  contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: e2b204cc145e4db5
-  contacting-someone-via-a-direct-discussion: 1fbe7674c909103d
-title_source: ccfab058f1f7c146
-title_generated: de950bba13ca42dd
-needs_review:
-  contacting-someone-via-a-direct-discussion: use "Thread" instead of "Thema" for "thread"
+  introduction: b2e6fe20722d50fd
+  contacting-someone-via-a-direct-discussion: c0aac438400ee8d4
+title_source: 565588ff02b16f9f
+title_generated: 346ab1982e584ae5
 ---
 
 <!-- translation-section: introduction -->
 
-# Direkte Diskussionen
+# Direkte Threads
 
-Eine direkte Diskussion ist ein privater Thread für bestimmte Personen. Sie gehört zu keiner Gruppe, und eingeladene Personen müssen keiner Loomio-Gruppe angehören.
+Nutze einen direkten Thread, um bestimmte Personen privat zu kontaktieren. Nur du und die Personen, die du einlädst, haben Zugriff. Da ein direkter Thread zu keiner Gruppe gehört, können Gruppenmitglieder und Gruppen-Admins ihn nicht sehen, sofern sie nicht eingeladen werden, und eingeladene Personen müssen keiner Loomio-Gruppe angehören.
 
 Wähle **Direkt** in der Seitenleiste (oder im Gruppenwechsler oben auf der Seite, wenn die Seitenleiste geschlossen ist), um deine direkten Threads und direkten Abstimmungen zu sehen. Direkte Threads und Abstimmungen bleiben getrennt von **Alle Gruppen** und haben eigene Zähler für ungelesene Beiträge und Stimmen.
 
@@ -29,7 +27,7 @@ Wähle unter **Direkt** die Option **Neuer direkter Thread**, um ein privates Ge
 
 Das Formular für direkte Threads platziert **Einladen** ganz oben und lässt die Gruppenauswahl weg, damit private Nachrichten nicht versehentlich in einer Gruppe gepostet werden. Füge Personen oder E-Mail-Adressen zu **Einladen** hinzu, um festzulegen, wer den Thread sehen und daran teilnehmen kann. Du kannst weiterhin [Schlagwörter](/en/user_manual/discussions/tags) vergeben und direkte Threads nach Schlagwörtern filtern.
 
-Direkte Diskussionen unterstützen dieselben Kommentare, Abstimmungen und Formatierungswerkzeuge wie Diskussionen in Gruppen. Sie eignen sich für private Gespräche oder Entwürfe, wenn keine Untergruppe benötigt wird.
+Direkte Threads unterstützen dieselben Kommentare, Abstimmungen und Formatierungswerkzeuge wie Gruppen-Threads. Sie eignen sich gut für private Gespräche, um jemanden direkt zu kontaktieren oder um Ideen zu entwerfen, bevor du sie mit einer Gruppe teilst.
 
 ![Formular für einen direkten Thread mit Ryan Tane im Feld Einladen und ohne Gruppenauswahl](direct-discussion-example.png)
 
@@ -39,6 +37,6 @@ Um eine eigenständige direkte Abstimmung zu starten, öffne **Abstimmungen** un
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Eine direkte Diskussion in eine Gruppe verschieben
+## Einen direkten Thread in eine Gruppe verschieben
 
-Wenn sich ein privates Gespräch oder ein Entwurf zu einem Thema für eine Gruppe entwickelt, kannst du es später in eine Gruppe oder Untergruppe verschieben. Siehe [Einen Thread verschieben](/en/user_manual/discussions/using_discussions/#move-a-thread).
+Wenn sich ein privates Gespräch oder ein Entwurf zu einem Anliegen für eine Gruppe entwickelt, kannst du den Thread später in eine Gruppe oder Untergruppe verschieben. Siehe [Einen Thread verschieben](/en/user_manual/discussions/using_discussions/#move-a-thread).

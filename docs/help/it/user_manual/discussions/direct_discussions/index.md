@@ -1,25 +1,25 @@
 ---
-title: Discussioni dirette
-source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
+title: Conversazioni dirette
+source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: 8fa6e622c5e07bf0
-  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
+  introduction: 6050e5135815c165
+  contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 94ac2603bf15101e
-  contacting-someone-via-a-direct-discussion: d77e7ebccae4ae77
-title_source: ccfab058f1f7c146
-title_generated: ca035eeb1726915a
+  introduction: 9b4e56ec57c3ade4
+  contacting-someone-via-a-direct-discussion: dfb655038c874539
+title_source: 565588ff02b16f9f
+title_generated: 43f7820720ca3434
 ---
 
 <!-- translation-section: introduction -->
 
-# Discussioni dirette
+# Conversazioni dirette
 
-Una discussione diretta è una conversazione privata per persone specifiche. Non appartiene a un gruppo e le persone invitate non devono necessariamente appartenere a un gruppo Loomio.
+Usa una conversazione diretta per contattare privatamente persone specifiche. Solo tu e le persone che inviti avete accesso. Poiché una conversazione diretta non appartiene a nessun gruppo, i membri del gruppo e gli amministratori del gruppo non possono vederla a meno che non vengano invitati, e le persone invitate non devono appartenere a nessun gruppo Loomio.
 
 Seleziona **Dirette** nella barra laterale (oppure dal selettore di gruppo nella parte superiore della pagina quando la barra laterale è chiusa) per vedere le tue conversazioni dirette e i tuoi sondaggi diretti. Le conversazioni dirette e i sondaggi diretti restano separati da **Tutti i gruppi** e hanno i propri conteggi di elementi non letti e di voti.
 
@@ -27,7 +27,7 @@ Da **Dirette**, seleziona **Nuova conversazione diretta** per avviare una conver
 
 Il modulo per la conversazione diretta posiziona **Invita** in alto e omette il selettore di gruppo, così i messaggi privati non possono essere pubblicati in un gruppo per errore. Aggiungi persone o indirizzi email in **Invita** per scegliere chi può vedere e partecipare. Puoi comunque applicare [tag](/en/user_manual/discussions/tags) e filtrare le conversazioni dirette per tag.
 
-Le discussioni dirette offrono gli stessi commenti, sondaggi e strumenti di formattazione delle discussioni di gruppo. Sono utili per conversazioni private o bozze quando non è necessario un sottogruppo.
+Le conversazioni dirette offrono gli stessi commenti, sondaggi e strumenti di formattazione delle conversazioni di gruppo. Sono utili per conversazioni private, per contattare qualcuno direttamente o per preparare bozze di idee prima di condividerle con un gruppo.
 
 ![Un modulo per una conversazione diretta con Ryan Tane nel campo Invita e senza selettore di gruppo](direct-discussion-example.png)
 
@@ -37,6 +37,6 @@ Per avviare un sondaggio diretto autonomo, apri **Sondaggi** sotto **Dirette** e
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Spostare una discussione diretta in un gruppo
+## Spostare una conversazione diretta in un gruppo
 
 Se una conversazione privata o una bozza diventa un argomento di interesse per un gruppo, puoi spostarla in un gruppo o sottogruppo in un secondo momento. Vedi [Spostare una conversazione](/en/user_manual/discussions/using_discussions/#move-a-thread).

@@ -1,25 +1,25 @@
 ---
-title: Suorat keskustelut
-source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
+title: Suorat ketjut
+source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: 8fa6e622c5e07bf0
-  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
+  introduction: 6050e5135815c165
+  contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: dd27d492a3cfdac2
-  contacting-someone-via-a-direct-discussion: 159f3038047f762d
-title_source: ccfab058f1f7c146
-title_generated: be5bd9cd1da45f5b
+  introduction: cd78174400c71b4e
+  contacting-someone-via-a-direct-discussion: e07b6d30f701b0e7
+title_source: 565588ff02b16f9f
+title_generated: a149b3c3ecd5e83c
 ---
 
 <!-- translation-section: introduction -->
 
-# Suorat keskustelut
+# Suorat ketjut
 
-Suora keskustelu on yksityinen ketju tiettyjen ihmisten kesken. Se ei kuulu mihinkään ryhmään, eikä kutsuttujen ihmisten tarvitse kuulua mihinkään Loomio-ryhmään.
+Käytä suoraa ketjua ottaaksesi yhteyttä tiettyihin ihmisiin yksityisesti. Vain sinulla ja kutsumillasi ihmisillä on pääsy siihen. Koska suora ketju ei kuulu mihinkään ryhmään, ryhmän jäsenet ja ryhmän ylläpitäjät eivät näe sitä, ellei heitä kutsuta, eikä kutsuttujen ihmisten tarvitse kuulua mihinkään Loomio-ryhmään.
 
 Valitse sivupalkista **Suorat** (tai sivun yläreunan ryhmänvalitsimesta, kun sivupalkki on suljettu), niin näet suorat ketjusi ja suorat kyselysi. Suorat ketjut ja kyselyt pysyvät erillään **Kaikki ryhmät** -näkymästä, ja niillä on omat lukemattomien ja äänien laskurinsa.
 
@@ -27,7 +27,7 @@ Aloita yksityinen keskustelu valitsemalla **Suorat**-näkymässä **Uusi suora k
 
 Suoran ketjun lomakkeessa **Kutsu**-kenttä on ylimpänä eikä ryhmänvalitsinta ole, jotta yksityisiä viestejä ei voi julkaista ryhmään vahingossa. Valitse, kuka voi nähdä ketjun ja osallistua siihen, lisäämällä ihmisiä tai sähköpostiosoitteita **Kutsu**-kenttään. Voit silti lisätä [tunnisteita](/en/user_manual/discussions/tags) ja suodattaa suoria ketjuja tunnisteen mukaan.
 
-Suorissa keskusteluissa voit käyttää samoja kommentteja, kyselyjä ja muotoilutyökaluja kuin ryhmän keskusteluissa. Ne sopivat hyvin yksityisiin keskusteluihin tai luonnoksiin, kun alaryhmää ei tarvita.
+Suorissa ketjuissa voit käyttää samoja kommentteja, kyselyjä ja muotoilutyökaluja kuin ryhmän ketjuissa. Ne sopivat hyvin yksityisiin keskusteluihin, suoraan yhteydenottoon tai ideoiden luonnosteluun ennen niiden jakamista ryhmän kanssa.
 
 ![Suoran ketjun lomake, jossa Kutsu-kentässä on Ryan Tane eikä ryhmänvalitsinta ole](direct-discussion-example.png)
 
@@ -37,6 +37,6 @@ Aloita itsenäinen suora kysely avaamalla **Kyselyt** kohdassa **Suorat** ja val
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Siirrä suora keskustelu ryhmään
+## Siirrä suora ketju ryhmään
 
 Jos yksityinen keskustelu tai luonnos laajenee ryhmää koskevaksi aiheeksi, voit siirtää sen myöhemmin ryhmään tai alaryhmään. Katso [Siirrä ketju](/en/user_manual/discussions/using_discussions/#move-a-thread).

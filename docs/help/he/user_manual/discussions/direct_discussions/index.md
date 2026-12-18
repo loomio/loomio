@@ -1,25 +1,25 @@
 ---
-title: דיונים ישירים
-source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
+title: שרשורים ישירים
+source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
-  introduction: 8fa6e622c5e07bf0
-  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
+  introduction: 6050e5135815c165
+  contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: dbae286554d6d263
-  contacting-someone-via-a-direct-discussion: 317982f14eda5ea0
-title_source: ccfab058f1f7c146
-title_generated: 93032cfe633f8b3e
+  introduction: c26fd419659c2e2c
+  contacting-someone-via-a-direct-discussion: 7892759a51745ec0
+title_source: 565588ff02b16f9f
+title_generated: c306dc8b61235779
 ---
 
 <!-- translation-section: introduction -->
 
-# דיונים ישירים
+# שרשורים ישירים
 
-דיון ישיר הוא שרשור פרטי המיועד לאנשים מסוימים. הוא אינו שייך לקבוצה, ואין צורך שהאנשים שהוזמנו יהיו חברים בקבוצה כלשהי ב־Loomio.
+ניתן להשתמש בשרשור ישיר כדי ליצור קשר פרטי עם אנשים מסוימים. רק יוצרי השרשור והאנשים שהוזמנו אליו יכולים לגשת אליו. מכיוון ששרשור ישיר אינו שייך לקבוצה כלשהי, חברי הקבוצה ומנהלי הקבוצה אינם יכולים לראות אותו אלא אם הוזמנו אליו, ואין צורך שהאנשים שהוזמנו יהיו חברים בקבוצה כלשהי ב־Loomio.
 
 יש לבחור **ישירים** בסרגל הצד (או במחליף הקבוצות שבראש הדף כאשר סרגל הצד סגור) כדי לראות את השרשורים הישירים ואת הסקרים הישירים. שרשורים ישירים וסקרים ישירים נשארים נפרדים מ**כל הקבוצות** ויש להם מונים נפרדים לפריטים שלא נקראו ולהצבעות.
 
@@ -27,7 +27,7 @@ title_generated: 93032cfe633f8b3e
 
 טופס השרשור הישיר מציב את **הזמן** בראש הטופס ומשמיט את בורר הקבוצות כדי שהודעות פרטיות לא יפורסמו בקבוצה בטעות. יש להוסיף אנשים או כתובות דוא״ל לשדה **הזמן** כדי לקבוע מי יוכל לצפות ולהשתתף. עדיין ניתן להחיל [תגיות](/en/user_manual/discussions/tags) ולסנן שרשורים ישירים לפי תגית.
 
-דיונים ישירים תומכים באותן תגובות, סקרים וכלי עיצוב כמו דיונים בקבוצה. הם מתאימים לשיחות פרטיות או לטיוטות כשאין צורך בתת־קבוצה.
+שרשורים ישירים תומכים באותן תגובות, סקרים וכלי עיצוב כמו שרשורים בקבוצה. הם מתאימים לשיחות פרטיות, לפנייה ישירה לאדם מסוים או לכתיבת טיוטות של רעיונות לפני שיתופם עם קבוצה.
 
 ![טופס שרשור ישיר עם ריאן טאנה בשדה הזמן וללא בורר קבוצות](direct-discussion-example.png)
 
@@ -37,6 +37,6 @@ title_generated: 93032cfe633f8b3e
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## העברת דיון ישיר לקבוצה
+## העברת שרשור ישיר לקבוצה
 
 אם שיחה פרטית או טיוטה מתפתחת לנושא הנוגע לקבוצה, ניתן להעביר אותה בהמשך לקבוצה או לתת־קבוצה. ניתן לעיין ב[העברת שרשור](/en/user_manual/discussions/using_discussions/#move-a-thread).

@@ -1,14 +1,14 @@
 ---
 sections:
-  introduction: 8fa6e622c5e07bf0
-  contacting-someone-via-a-direct-discussion: 772699f20f6ce1c0
+  introduction: 6050e5135815c165
+  contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 06433c99068869ab
-  contacting-someone-via-a-direct-discussion: 8334ea8c9144432e
-title: Přímé diskuse
-title_source: ccfab058f1f7c146
-title_generated: 5c24ddcb21fe23ef
-source_revision: f6e76e1444b698638bc0607defa6d5bd4edd6837
+  introduction: 516fe5c904e85459
+  contacting-someone-via-a-direct-discussion: f509aa62e103f6cc
+title: Přímá vlákna
+title_source: 565588ff02b16f9f
+title_generated: 1a6dd68ee9e3d8e9
+source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -17,9 +17,9 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Přímé diskuse
+# Přímá vlákna
 
-Přímá diskuse je soukromé vlákno pro konkrétní lidi. Nepatří do žádné skupiny a pozvaní lidé nemusí být členy žádné skupiny na Loomiu.
+Přímé vlákno použij k soukromému kontaktování konkrétních lidí. Přístup máš jen ty a lidé, které pozveš. Protože přímé vlákno nepatří do žádné skupiny, členové skupiny ani správci skupiny ho nevidí, pokud nejsou pozváni, a pozvaní lidé nemusí patřit do žádné skupiny na Loomiu.
 
 Vyber **Přímá vlákna** v postranním panelu (nebo v přepínači skupin v horní části stránky, když je postranní panel zavřený) a zobrazí se tvoje přímá vlákna a přímé ankety. Přímá vlákna a ankety zůstávají oddělené od sekce **Všechny skupiny** a mají vlastní počty nepřečtených položek a hlasů.
 
@@ -27,7 +27,7 @@ V sekci **Přímá vlákna** vyber **Nové přímé vlákno** a zahaj soukromý 
 
 Formulář pro přímé vlákno má pole **Pozvat** nahoře a neobsahuje výběr skupiny, aby nebylo možné soukromé zprávy omylem zveřejnit ve skupině. Do pole **Pozvat** přidej lidi nebo e-mailové adresy a urči tak, kdo může vlákno vidět a účastnit se ho. Stále můžeš používat [štítky](/en/user_manual/discussions/tags) a filtrovat přímá vlákna podle štítku.
 
-Přímé diskuse podporují stejné komentáře, ankety a nástroje pro formátování jako skupinové diskuse. Hodí se pro soukromé rozhovory nebo koncepty, když není potřeba podskupina.
+Přímá vlákna podporují stejné komentáře, ankety a nástroje pro formátování jako skupinová vlákna. Hodí se pro soukromé rozhovory, přímé kontaktování někoho nebo rozpracování nápadů před jejich sdílením se skupinou.
 
 ![Formulář pro přímé vlákno s Ryanem Tanem v poli Pozvat a bez výběru skupiny](direct-discussion-example.png)
 
@@ -37,6 +37,6 @@ Chceš-li založit samostatnou přímou anketu, otevři **Ankety** v sekci **Př
 
 <!-- translation-section: contacting-someone-via-a-direct-discussion -->
 
-## Přesunutí přímé diskuse do skupiny
+## Přesunutí přímého vlákna do skupiny
 
 Pokud se soukromý rozhovor nebo koncept rozvine v téma pro skupinu, můžeš vlákno později přesunout do skupiny nebo podskupiny. Viz [Přesunutí vlákna](/en/user_manual/discussions/using_discussions/#move-a-thread).
