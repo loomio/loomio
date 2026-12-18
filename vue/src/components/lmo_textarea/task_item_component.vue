@@ -20,12 +20,30 @@ export default {
       if (!this.editor?.isEditable) { return; }
       this.updateAttributes({ checked: false, dismissed: false });
     },
+    openInsertDate(event) {
+      if (!this.editor?.isEditable) { return; }
+      const itemPos = typeof this.getPos === 'function' ? this.getPos() : null;
+      const firstChild = this.node?.firstChild;
+      const insertPos = (Number.isInteger(itemPos) && firstChild) ? itemPos + firstChild.nodeSize : null;
+      this.editor.storage?.isoDatePicker?.openInsertAt?.(insertPos, event.currentTarget);
+    },
   },
 
   computed: {
     checked() { return !this.dismissed && Boolean(this.node.attrs.checked); },
     dismissed() { return Boolean(this.node.attrs.dismissed); },
     isEmpty() { return this.node.toString() === 'taskItem(paragraph)'; },
+    hasMention() {
+      let found = false;
+      this.node.firstChild?.descendants?.(child => {
+        if (child.type?.name === 'mention') { found = true; }
+        return !found;
+      });
+      return found || this.node.toString().includes('mention');
+    },
+    showReminderButton() {
+      return Boolean(this.editor?.isEditable && !this.checked && !this.dismissed && this.hasMention);
+    },
   },
 };
 </script>
@@ -58,12 +76,38 @@ node-view-wrapper(as="li")
     @click.stop
   )
   node-view-content(as="span" :class="{'task-item-text': true, 'task-item-is-empty': isEmpty, 'task-item-is-dismissed': dismissed}" :data-placeholder="$t('tasks.task_placeholder')")
+  v-btn.task-item__add-date.ml-1(
+    v-if="showReminderButton"
+    contenteditable="false"
+    icon
+    variant="text"
+    size="x-small"
+    density="comfortable"
+    :ripple="false"
+    :title="$t('tasks.set_reminder')"
+    :aria-label="$t('tasks.set_reminder')"
+    @mousedown.prevent.stop
+    @touchstart.stop
+    @click.stop="openInsertDate"
+  )
+    common-icon(name="mdi-calendar" size="small")
 </template>
 
 <style>
 .task-item__checkbox,
-.task-item__dismissed-btn {
+.task-item__dismissed-btn,
+.task-item__add-date {
   touch-action: manipulation;
+}
+
+.task-item__add-date {
+  opacity: 0.45;
+  transition: opacity 0.15s ease;
+}
+
+.task-item__add-date:hover,
+.task-item__add-date:focus-visible {
+  opacity: 1;
 }
 
 .task-item-text.task-item-is-dismissed {
@@ -74,12 +118,12 @@ node-view-wrapper(as="li")
 .task-item-text.task-item-is-empty::before {
   content: attr(data-placeholder);
   float: left;
-  color: #ced4da;
+  color: rgba(0, 0, 0, 0.38);
   pointer-events: none;
   height: 0;
 }
 
 .v-theme--dark .task-item-text.task-item-is-empty::before {
-  color: rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.38);
 }
 </style>

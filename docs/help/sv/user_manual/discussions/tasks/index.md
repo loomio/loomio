@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: 1a04e8b6bca0b1d2
-  add-a-checklist: b6e2b60f9c37fbea
-  checklists-views: e675017f268135b0
+  add-a-checklist: 5a98fe86415bcb34
+  checklists-views: c78561b407f99109
   working-with-items: ac9e4cdb2beb3d1b
-  intended-limits: c1d1b0a1d86f89e0
+  intended-limits: 02d193dd5ef2ecc4
 title: Checklistor
 title_source: 4d03ed9d62c879a9
 title_generated: 7f1874c21bbac4c5
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,6 +45,8 @@ Om du skriver i Markdown kan du skapa checklistor direkt med vanlig kryssrutesyn
 
 Nämn en gruppmedlem med **@** i en checklistepunkt för att tilldela den till personen. Att nämna någon skickar en notis som vanligt och lägger till punkten i personens personliga vy **Checklistor**.
 
+Lägg till ett eller flera datum i formatet `YYYY-MM-DD` (till exempel `2026-12-18`, eller både ett påminnelsedatum och ett förfallodatum) i en tilldelad checklistepunkt för att schemalägga en notis kl. 07:00 på varje datum i den tilldelade användarens tidszon, men bara om punkten inte är markerad som klar eller avfärdad. Notiser följer användarens notisinställningar för tråd, grupp och konto, datum skrivna i andra format (som `Dec 18`) schemalägger inte påminnelser, och grupper som har Checklistor avstängt ignorerar datumpåminnelser.
+
 ![Redigeringsverktygsfält som markerar Checklista med en tilldelad checklistepunkt för regattan](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio samlar checklistepunkter från olåsta trådar i två vyer, grupperade ef
 - **Alla grupper → Checklistor** visar checklistepunkter i alla dina grupper där du är **@nämnd**.
 - **Gruppsida → Checklistor** visar checklistepunkter i hela gruppen (och valfritt undergrupper), med filter för status (**Att göra**, **Klar**, **Avfärdad** eller **Alla**), person, undergrupp, kategoritagg och sökning.
 
-Varje punkt länkar direkt tillbaka till källinlägget så att du kan läsa den omgivande kontexten. När en tråd låses försvinner dess checklistepunkter automatiskt från aktiva vyer för Checklistor samtidigt som de finns kvar i tråden.
+Varje punkt länkar direkt tillbaka till källinlägget så att du kan läsa den omgivande kontexten. Trådar och inlägg med checklistor visar också en kompakt framstegsräknare (till exempel **2/5**) på trådförhandsvisningar, rubriker och kort i Checklistor, som räknar öppna och klara punkter och exkluderar avfärdade. När en tråd låses försvinner dess checklistepunkter automatiskt från aktiva vyer för Checklistor samtidigt som de finns kvar i tråden.
 
 Gruppadmins kan slå på eller av fliken Checklistor under **Inställningar → Funktioner**.
 
@@ -88,6 +90,6 @@ Checklistor följer också med till e-postnotiser (`☐`, `☑`, `⊘`), chattin
 
 Checklistor är avsiktligt enkla så att Loomio förblir fokuserat på diskussion och beslutsfattande i stället för att bli ett projektledningssystem.
 
-- Det finns inga förfallodatum, automatiska påminnelsemejl, prioriteringar, beroenden, Kanban-tavlor eller återkommande uppgiftsflöden.
+- Det finns inga datumväljare, anpassade påminnelsescheman, prioriteringar, beroenden, Kanban-tavlor eller återkommande uppgiftsflöden.
 - Checklistor fungerar bäst för korta listor med konkreta uppföljningar kopplade till en tråd eller ett beslut.
 - Om ditt team behöver projekt- eller sprintuppföljning, behåll beslutet och den övergripande slutsatsen i Loomio och länka till ditt dedikerade projektledningsverktyg. Se [Integrationer](/en/user_manual/integrations) för hur Loomio fungerar tillsammans med andra verktyg.

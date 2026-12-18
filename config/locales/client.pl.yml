@@ -35,13 +35,14 @@ pl:
     tasks: Listy kontrolne
     your_tasks: Twoje listy kontrolne
     permission_denied: Nie masz uprawnień do aktualizacji tego elementu listy kontrolnej
-    task_placeholder: Dodaj element listy kontrolnej i {'@'}wspomnij o kimś w razie potrzeby
     status_dismissed: Odrzucone
     search_tasks: Szukaj list kontrolnych
     no_open_tasks: Nie masz otwartych elementów list kontrolnych
     no_matching_tasks: Brak elementów list kontrolnych pasujących do filtrów
     no_tasks_assigned: Brak elementów list kontrolnych przypisanych do Ciebie
     progress_label: Wykonano {done} z {total}
+    task_placeholder: Dodaj element ({'@'}wzmianka, aby przypisać, RRRR-MM-DD dla przypomnienia)
+    set_reminder: Ustaw przypomnienie
   templates:
     template_gallery: Galeria szablonów
     title_template: Szablon %{title}
@@ -861,6 +862,7 @@ pl:
       thread_locked: "%{actor} zablokował wątek: %{title}"
       membership_request_declined: Twoja prośba o dołączenie do %{title} została odrzucona
       new_moderator: "%{actor} mianuje Cię moderatorem %{title}"
+      task_due: 'Termin zadania z listy w: %{title}'
     without_title:
       unknown_sender: Sprawdź wiadomość e-mail od nierozpoznanego nadawcy
       group_announced: "%{actor} zaprosił Cię do grupy"
@@ -900,6 +902,7 @@ pl:
       outcome_updated: "%{actor} aktualizuje konkluzję"
       thread_locked: "%{actor} zablokował wątek"
       membership_request_declined: Twoja prośba o dołączenie do %{title} została odrzucona
+      task_due: Termin zadania z listy
     hints:
       poll_closing_soon: Teraz jest dobry czas na głosowanie, zmianę zdania lub zachęcenie innych do udziału.
       poll_closing_soon_author: Możesz przypomnieć ludziom o głosowaniu lub przedłużyć termin.
@@ -946,6 +949,7 @@ pl:
       thread_locked: "%{actor} zablokował wątek: %{title}"
       membership_request_declined: Twoja prośba o dołączenie do %{title} została odrzucona
       new_moderator: "%{actor} mianuje Cię moderatorem %{title}"
+      task_due: 'Przypomnienie o liście zadań: %{title}'
   discussion_fork_actions:
     move: Przenieś
     moved: Przenoszenie komentarzy, to może zająć chwilę

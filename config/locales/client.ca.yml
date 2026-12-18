@@ -35,13 +35,14 @@ ca:
     tasks: Llistes de comprovació
     your_tasks: Les teves llistes de comprovació
     permission_denied: No tens permís per actualitzar aquest element de la llista
-    task_placeholder: Afegeix un element a la llista i {'@'}menciona algú si cal
     status_dismissed: Descartades
     search_tasks: Cerca llistes de comprovació
     no_open_tasks: No tens cap element de llista obert
     no_matching_tasks: Cap element de llista coincideix amb els teus filtres
     no_tasks_assigned: No tens cap element de llista assignat
     progress_label: "{done} de {total} completats"
+    task_placeholder: Afegeix un element ({'@'}menció per assignar, AAAA-MM-DD per a un recordatori)
+    set_reminder: Defineix un recordatori
   templates:
     template_gallery: Galeria de plantilles
     title_template: Plantilla %{title}
@@ -861,6 +862,7 @@ ca:
       thread_locked: "%{actor} ha bloquejat el fil: %{title}"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
       new_moderator: "%{actor} t'ha fet moderador de %{title}"
+      task_due: 'Element de la llista pendent a: %{title}'
     without_title:
       unknown_sender: Reviseu el correu electrònic d'un remitent no reconegut
       group_announced: "%{actor} t'ha convidat a un grup"
@@ -900,6 +902,7 @@ ca:
       outcome_updated: "%{actor} ha actualitzat la conclusió"
       thread_locked: "%{actor} ha bloquejat el fil"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
+      task_due: Element de la llista pendent
     hints:
       poll_closing_soon: Ara és un bon moment per votar, canviar d'opinió o animar els altres a participar.
       poll_closing_soon_author: És possible que vulgueu recordar a la gent que voten o allargar el termini.
@@ -946,6 +949,7 @@ ca:
       thread_locked: "%{actor} ha bloquejat el fil: %{title}"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
       new_moderator: "%{actor} t'ha fet moderador de %{title}"
+      task_due: 'Recordatori de llista de tasques: %{title}'
   discussion_fork_actions:
     move: Mou
     moved: S'estan movent els comentaris, aquesta acció podria tardar uns minuts

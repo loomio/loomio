@@ -33,13 +33,14 @@ ko:
     tasks: 체크리스트
     your_tasks: 내 체크리스트
     permission_denied: 이 체크리스트 항목을 수정할 권한이 없습니다
-    task_placeholder: 체크리스트 항목을 추가하고 필요하면 {'@'}멘션하세요
     status_dismissed: 무시됨
     search_tasks: 체크리스트 검색
     no_open_tasks: 미완료 체크리스트 항목이 없습니다
     no_matching_tasks: 필터와 일치하는 체크리스트 항목이 없습니다
     no_tasks_assigned: 내게 배정된 체크리스트 항목이 없습니다
     progress_label: "{total}개 중 {done}개 완료"
+    task_placeholder: 항목 추가 ({'@'}멘션으로 배정, YYYY-MM-DD로 알림)
+    set_reminder: 알림 설정
   tips:
     get_started_here: 간단한 4단계로 Loomio를 경험해 보세요
     youve_completed_all_the_steps: "\U0001F389 모든 단계를 완료했습니다"
@@ -853,6 +854,7 @@ ko:
       group_mentioned: "%{actor}의 그룹 멘션이 있습니다: %{title}"
       user_reminded: "%{actor}의 투표 참여 알림입니다: %{title}"
       new_moderator: "%{actor}의 지정으로 %{title} 모더레이터가 되었습니다"
+      task_due: '체크리스트 알림: %{title}'
     with_title:
       unknown_sender: 알 수 없는 발신자의 이메일을 확인하세요
       comment_replied_to: "%{actor}의 답글이 있습니다: %{title}"
@@ -895,6 +897,7 @@ ko:
       group_mentioned: "%{actor}이(가) 그룹을 멘션했습니다: %{title}"
       user_reminded: "%{actor}이(가) 투표해 달라고 알렸습니다: %{title}"
       new_moderator: "%{actor}의 지정으로 %{title} 모더레이터가 되었습니다"
+      task_due: '체크리스트 항목 마감: %{title}'
     without_title:
       membership_created: "%{actor} 사용자가 그룹에 초대했습니다"
       membership_resent: "%{actor} 사용자가 그룹에 초대했습니다"
@@ -934,6 +937,7 @@ ko:
       comment_replied_to: "%{actor}이(가) 답글을 남겼습니다"
       new_discussion: "%{actor}이(가) 토론을 시작했습니다"
       new_comment: "%{actor}이(가) 토론에 댓글을 남겼습니다"
+      task_due: 체크리스트 항목 마감
     hints:
       poll_closing_soon: 지금 투표하거나, 선택을 바꾸거나, 다른 사람에게 참여를 권해 보세요.
       poll_closing_soon_author: 투표를 다시 안내하거나 마감 기한을 연장해 보세요.

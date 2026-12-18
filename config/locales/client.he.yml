@@ -35,13 +35,14 @@ he:
     tasks: רשימות משימות
     your_tasks: רשימות המשימות שלך
     permission_denied: אין הרשאה לעדכן פריט זה ברשימת המשימות
-    task_placeholder: הוספת פריט לרשימת המשימות ואזכור עם {'@'} במידת הצורך
     status_dismissed: נדחה
     search_tasks: חיפוש רשימות משימות
     no_open_tasks: אין פריטים פתוחים ברשימות המשימות
     no_matching_tasks: אין פריטים התואמים למסננים
     no_tasks_assigned: אין פריטים שהוקצו לך
     progress_label: "{done} מתוך {total} הושלמו"
+    task_placeholder: הוספת פריט ({'@'}אזכור להקצאה, YYYY-MM-DD לתזכורת)
+    set_reminder: הגדרת תזכורת
   templates:
     template_gallery: גלריית תבניות
     title_template: תבנית %{title}
@@ -859,6 +860,7 @@ he:
       thread_locked: "%{actor} נעל את השרשור: %{title}"
       membership_request_declined: בקשתך להצטרף ל- %{title} נדחתה
       new_moderator: "%{actor} הפך אותך למודרטור של %{title}"
+      task_due: 'הגיע מועד פריט ברשימת משימות ב: %{title}'
     without_title:
       unknown_sender: אנא עיין באימייל משולח לא מזוהה
       group_announced: "%{actor} הזמין אותך לקבוצה"
@@ -898,6 +900,7 @@ he:
       outcome_updated: "%{actor} עדכן את התוצאה"
       thread_locked: "%{actor} נעל את השרשור"
       membership_request_declined: בקשתך להצטרף ל- %{title} נדחתה
+      task_due: הגיע מועד פריט ברשימת משימות
     hints:
       poll_closing_soon: עכשיו זה זמן טוב להצביע, לשנות את דעתך או לעודד אחרים להשתתף.
       poll_closing_soon_author: אולי תרצה להזכיר לאנשים להצביע או להאריך את המועד.
@@ -944,6 +947,7 @@ he:
       thread_locked: "%{actor} נעל את השרשור: %{title}"
       membership_request_declined: בקשתך להצטרף ל- %{title} נדחתה
       new_moderator: "%{actor} הפך אותך למודרטור של %{title}"
+      task_due: 'תזכורת לרשימת משימות: %{title}'
   discussion_fork_actions:
     move: העבר
     moved: הערות מרגשות, זה עשוי לקחת רגע

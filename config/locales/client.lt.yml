@@ -33,13 +33,14 @@ lt:
     tasks: Kontroliniai sąrašai
     your_tasks: Tavo kontroliniai sąrašai
     permission_denied: Neturi teisės atnaujinti šio kontrolinio sąrašo punkto
-    task_placeholder: Pridėk kontrolinio sąrašo punktą ir, jei reikia, {'@'}paminėk ką nors
     status_dismissed: Atmesta
     search_tasks: Ieškoti kontrolinių sąrašų
     no_open_tasks: Neturi atvirų kontrolinio sąrašo punktų
     no_matching_tasks: Nėra filtrus atitinkančių kontrolinio sąrašo punktų
     no_tasks_assigned: Tau nepriskirta jokių kontrolinio sąrašo punktų
     progress_label: "{done} iš {total} atlikta"
+    task_placeholder: Pridėk punktą ({'@'}paminėk priskyrimui, MMMM-MM-DD priminimui)
+    set_reminder: Nustatyti priminimą
   tips:
     get_started_here: Išbandyk Loomio per 4 paprastus žingsnius
     youve_completed_all_the_steps: "\U0001F389 Atlikai visus žingsnius!"
@@ -926,6 +927,7 @@ lt:
       group_mentioned: "%{actor} paminėjo grupę: %{title}"
       user_reminded: "%{actor} primena balsuoti: %{title}"
       new_moderator: "%{actor} paskyrė tave %{title} moderatoriumi"
+      task_due: 'Kontrolinio sąrašo priminimas: %{title}'
     with_title:
       unknown_sender: Peržiūrėk el. laišką iš neatpažinto siuntėjo
       comment_replied_to: "%{actor} atsakė tau: %{title}"
@@ -968,6 +970,7 @@ lt:
       group_mentioned: "%{actor} paminėjo grupę: %{title}"
       user_reminded: "%{actor} primena tau balsuoti: %{title}"
       new_moderator: "%{actor} paskyrė tave %{title} moderatoriumi"
+      task_due: 'Kontrolinio sąrašo punkto terminas: %{title}'
     without_title:
       unknown_sender: Peržiūrėk neatpažinto siuntėjo laišką
       discussion_announced: "%{actor} pakvietė tave į diskusiją"
@@ -1007,6 +1010,7 @@ lt:
       user_mentioned: "%{actor} paminėjo tave"
       group_mentioned: "%{actor} paminėjo grupę"
       user_reminded: "%{actor} primena tau balsuoti"
+      task_due: Kontrolinio sąrašo punkto terminas
     hints:
       poll_closing_soon: Dabar tinkamas metas balsuoti, pakeisti nuomonę arba paskatinti kitus dalyvauti.
       poll_closing_soon_author: Gali priminti žmonėms balsuoti arba pratęsti terminą.

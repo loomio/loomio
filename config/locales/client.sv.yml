@@ -35,13 +35,14 @@ sv:
     tasks: Checklistor
     your_tasks: Dina checklistor
     permission_denied: Du har inte behörighet att uppdatera den här checklistepunkten
-    task_placeholder: Lägg till en checklistepunkt och {'@'}nämn någon vid behov
     status_dismissed: Avfärdad
     search_tasks: Sök checklistor
     no_open_tasks: Du har inga öppna checklistepunkter
     no_matching_tasks: Inga checklistepunkter matchar dina filter
     no_tasks_assigned: Det finns inga checklistepunkter tilldelade dig
     progress_label: "{done} av {total} klara"
+    task_placeholder: Lägg till en punkt ({'@'}nämn för att tilldela, ÅÅÅÅ-MM-DD för påminnelse)
+    set_reminder: Ställ in påminnelse
   templates:
     template_gallery: Mallgalleri
     title_template: "%{title} mall"
@@ -859,6 +860,7 @@ sv:
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din begäran om att gå med i %{title} avslogs
       new_moderator: "%{actor} gjorde dig till moderator för %{title}"
+      task_due: 'Checklistepunkt förfaller i: %{title}'
     without_title:
       unknown_sender: Granska e-post från okänd avsändare
       group_announced: "%{actor} bjöd in dig till en grupp"
@@ -898,6 +900,7 @@ sv:
       outcome_updated: "%{actor} uppdaterade resultatet"
       thread_locked: "%{actor} låste tråden"
       membership_request_declined: Din begäran om att gå med i %{title} avslogs
+      task_due: Checklistepunkt förfaller
     hints:
       poll_closing_soon: Nu är det ett bra tillfälle att rösta, ändra uppfattning eller uppmuntra andra att delta.
       poll_closing_soon_author: Du kanske vill påminna folk om att rösta eller förlänga tidsfristen.
@@ -944,6 +947,7 @@ sv:
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din begäran om att gå med i %{title} avslogs
       new_moderator: "%{actor} gjorde dig till moderator för %{title}"
+      task_due: 'Påminnelse om checklista: %{title}'
   discussion_fork_actions:
     move: Flytta
     moved: Rörande kommentarer, det här kan ta en stund

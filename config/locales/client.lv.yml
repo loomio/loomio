@@ -33,13 +33,14 @@ lv:
     tasks: Kontrolsaraksti
     your_tasks: Tavi kontrolsaraksti
     permission_denied: Tev nav atļaujas atjaunināt šo kontrolsaraksta vienumu
-    task_placeholder: Pievieno kontrolsaraksta vienumu un, ja vajag, {'@'}piemini kādu
     status_dismissed: Noraidīts
     search_tasks: Meklēt kontrolsarakstos
     no_open_tasks: Tev nav neviena atvērta kontrolsaraksta vienuma
     no_matching_tasks: Neviens kontrolsaraksta vienums neatbilst taviem filtriem
     no_tasks_assigned: Tev nav piešķirts neviens kontrolsaraksta vienums
     progress_label: "{done} no {total} izpildīti"
+    task_placeholder: Pievienot vienumu ({'@'}piemini, lai piešķirtu, GGGG-MM-DD atgādinājumam)
+    set_reminder: Iestatīt atgādinājumu
   tips:
     get_started_here: Iepazīsti Loomio 4 vienkāršos soļos
     youve_completed_all_the_steps: "\U0001F389 Visi soļi ir izpildīti!"
@@ -926,6 +927,7 @@ lv:
       group_mentioned: "%{actor} pieminēja grupu: %{title}"
       user_reminded: "%{actor} atgādina tev balsot: %{title}"
       new_moderator: "%{actor} iecēla tevi par %{title} moderatoru"
+      task_due: 'Kontrolsaraksta atgādinājums: %{title}'
     with_title:
       unknown_sender: Lūdzu, pārbaudi e-pastu no neatpazīta sūtītāja
       comment_replied_to: "%{actor} atbildēja tev: %{title}"
@@ -968,6 +970,7 @@ lv:
       group_mentioned: "%{actor} pieminēja grupu: %{title}"
       user_reminded: "%{actor} atgādina nobalsot: %{title}"
       new_moderator: "%{actor} iecēla tevi par %{title} moderatoru"
+      task_due: 'Pienācis kontrolsaraksta vienuma termiņš: %{title}'
     without_title:
       unknown_sender: Pārskati e-pastu no neatpazīta sūtītāja
       discussion_announced: "%{actor} uzaicināja tevi uz diskusiju"
@@ -1007,6 +1010,7 @@ lv:
       user_mentioned: "%{actor} tevi pieminēja"
       group_mentioned: "%{actor} pieminēja grupu"
       user_reminded: "%{actor} atgādina nobalsot"
+      task_due: Pienācis kontrolsaraksta vienuma termiņš
     hints:
       poll_closing_soon: Tagad ir īstais brīdis nobalsot, mainīt savu izvēli vai mudināt citus piedalīties.
       poll_closing_soon_author: Vari atgādināt citiem nobalsot vai pagarināt termiņu.

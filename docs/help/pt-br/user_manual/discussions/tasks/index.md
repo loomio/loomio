@@ -1,22 +1,22 @@
 ---
 title: Checklists
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: d6bdf10fa968fe57
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: 7ea99d2f2f64dff5
-  add-a-checklist: 955bf844487fc66d
-  checklists-views: 1dc14a1f7f061fc3
+  add-a-checklist: 3fdf755b2192b3be
+  checklists-views: 90034f3cc26cf244
   working-with-items: a394e43d9ec80762
-  intended-limits: 6cdae0d014c02c54
+  intended-limits: 3775cef0dd0d07db
 title_source: 4d03ed9d62c879a9
 title_generated: 4d03ed9d62c879a9
 ---
@@ -45,6 +45,8 @@ Se você escreve em Markdown, pode criar checklists diretamente usando a sintaxe
 
 Mencione um membro do grupo com **@** dentro de um item de checklist para atribuí-lo a essa pessoa. Mencionar alguém envia uma notificação normalmente e adiciona o item à visualização pessoal de **Checklists** dessa pessoa.
 
+Inclua uma ou mais datas no formato `YYYY-MM-DD` (por exemplo, `2026-12-18`, ou uma data de lembrete e uma data de vencimento) em um item de checklist atribuído para agendar uma notificação às 7h em cada data no fuso horário do usuário atribuído, somente se o item não estiver marcado como concluído ou dispensado. As notificações seguem as preferências de notificação da conversa, do grupo e da conta do usuário, datas escritas em outros formatos (como `Dec 18`) não agendam lembretes, e grupos com Checklists desativado ignoram lembretes de data.
+
 ![Barra de ferramentas do editor destacando Checklist com um item de checklist atribuído sobre a regata](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ O Loomio reúne itens de checklist de conversas desbloqueadas em duas visualiza�
 - **Todos os grupos → Checklists** mostra itens de checklist em todos os seus grupos nos quais você recebeu uma **@menção**.
 - **Página do grupo → Checklists** mostra itens de checklist de todo o grupo (e, opcionalmente, de subgrupos), com filtros de status (**A fazer**, **Concluídas**, **Dispensadas** ou **Todos**), pessoa, subgrupo, tag de categoria e busca.
 
-Cada item leva diretamente de volta à publicação de origem para que você possa ler o contexto ao redor. Quando uma conversa é bloqueada, seus itens de checklist saem automaticamente das visualizações ativas de Checklists, mas permanecem intactos na conversa.
+Cada item leva diretamente de volta à publicação de origem para que você possa ler o contexto ao redor. Conversas e publicações com checklists também exibem um contador compacto de progresso (como **2/5**) nas prévias de conversas, nos cabeçalhos de itens e nos cartões de Checklists, contando itens em aberto e concluídos e excluindo os dispensados. Quando uma conversa é bloqueada, seus itens de checklist saem automaticamente das visualizações ativas de Checklists, mas permanecem intactos na conversa.
 
 Admins do grupo podem ativar ou desativar a aba Checklists em **Configurações → Recursos**.
 
@@ -88,6 +90,6 @@ Checklists também aparecem em notificações por e-mail (`☐`, `☑`, `⊘`), 
 
 As checklists são intencionalmente leves para que o Loomio mantenha o foco em discussões e tomadas de decisão, em vez de se tornar um sistema de gestão de projetos.
 
-- Não há datas de vencimento, e-mails automáticos de lembrete, prioridades, dependências, quadros Kanban ou fluxos de tarefas recorrentes.
+- Não há seletores de data, agendamentos personalizados de lembretes, prioridades, dependências, quadros Kanban ou fluxos de tarefas recorrentes.
 - Checklists funcionam melhor para listas curtas de encaminhamentos concretos ligados a uma conversa ou decisão.
 - Se sua equipe precisa acompanhar projetos ou sprints, mantenha a decisão e a conclusão geral no Loomio e adicione um link para a sua ferramenta dedicada de gestão de projetos. Consulte [Integrações](/en/user_manual/integrations) para ver como o Loomio funciona junto com outras ferramentas.

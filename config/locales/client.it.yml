@@ -35,13 +35,14 @@ it:
     tasks: Checklist
     your_tasks: Le tue checklist
     permission_denied: Non hai il permesso di aggiornare questa voce della checklist
-    task_placeholder: Aggiungi una voce alla checklist e {'@'}menziona qualcuno se serve
     status_dismissed: Ignorati
     search_tasks: Cerca checklist
     no_open_tasks: Non hai voci della checklist aperte
     no_matching_tasks: Nessuna voce della checklist corrisponde ai tuoi filtri
     no_tasks_assigned: Non ci sono voci della checklist assegnate a te
     progress_label: "{done} su {total} completati"
+    task_placeholder: Aggiungi una voce ({'@'}menziona per assegnare, AAAA-MM-GG per un promemoria)
+    set_reminder: Imposta promemoria
   templates:
     template_gallery: Galleria di modelli
     title_template: "%{title} Modello"
@@ -869,6 +870,7 @@ it:
       thread_locked: "%{actor} ha bloccato la discussione: %{title}"
       membership_request_declined: La tua richiesta di iscrizione a %{title} è stata rifiutata
       new_moderator: "%{actor} ti ha nominato moderatore di %{title}"
+      task_due: 'Voce della checklist in scadenza in: %{title}'
     without_title:
       unknown_sender: Controlla l'e-mail proveniente da un mittente non riconosciuto
       group_announced: "%{actor} ti ha invitato a un gruppo"
@@ -908,6 +910,7 @@ it:
       outcome_updated: "%{actor} ha aggiornato la conclusione"
       thread_locked: "%{actor} ha bloccato il thread"
       membership_request_declined: La tua richiesta di iscrizione a %{title} è stata rifiutata
+      task_due: Voce della checklist in scadenza
     hints:
       poll_closing_soon: Ora è un buon momento per votare, cambiare idea o incoraggiare altri a partecipare.
       poll_closing_soon_author: Potresti voler ricordare alle persone di votare o prorogare la scadenza.
@@ -954,6 +957,7 @@ it:
       thread_locked: "%{actor} ha bloccato la discussione: %{title}"
       membership_request_declined: La tua richiesta di iscrizione a %{title} è stata rifiutata
       new_moderator: "%{actor} ti ha nominato moderatore di %{title}"
+      task_due: 'Promemoria checklist: %{title}'
   discussion_fork_actions:
     move: Sposta
     moved: Commenti in movimento, questo potrebbe richiedere un momento

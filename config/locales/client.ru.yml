@@ -35,13 +35,14 @@ ru:
     tasks: Чек-листы
     your_tasks: Ваши чек-листы
     permission_denied: У вас нет прав на изменение этого пункта чек-листа
-    task_placeholder: Добавьте пункт чек-листа и при необходимости {'@'}упомяните кого-нибудь
     status_dismissed: Отклонено
     search_tasks: Поиск чек-листов
     no_open_tasks: У вас нет открытых пунктов чек-листа
     no_matching_tasks: Нет пунктов чек-листа, соответствующих фильтрам
     no_tasks_assigned: Нет пунктов чек-листа, назначенных вам
     progress_label: Выполнено {done} из {total}
+    task_placeholder: Добавьте пункт ({'@'}упоминание для назначения, ГГГГ-ММ-ДД для напоминания)
+    set_reminder: Задать напоминание
   templates:
     template_gallery: Галерея шаблонов
     title_template: "%{title} Шаблон"
@@ -859,6 +860,7 @@ ru:
       thread_locked: "%{actor} заблокировал ветку обсуждения: %{title}"
       membership_request_declined: Ваш запрос на присоединение к %{title} был отклонен
       new_moderator: "%{actor} назначил вас модератором %{title}"
+      task_due: 'Срок пункта чек-листа в: %{title}'
     without_title:
       unknown_sender: Пожалуйста, просмотрите письмо от неизвестного отправителя
       group_announced: "%{actor} пригласил вас в группу"
@@ -898,6 +900,7 @@ ru:
       outcome_updated: "%{actor} обновил вывод"
       thread_locked: "%{actor} заблокировал тему"
       membership_request_declined: Ваш запрос на присоединение к %{title} был отклонен
+      task_due: Срок пункта чек-листа
     hints:
       poll_closing_soon: Сейчас хорошее время, чтобы проголосовать, передумать или призвать других к участию.
       poll_closing_soon_author: Возможно, вы захотите напомнить людям о необходимости проголосовать или продлить срок.
@@ -944,6 +947,7 @@ ru:
       thread_locked: "%{actor} заблокировал ветку обсуждения: %{title}"
       membership_request_declined: Ваш запрос на присоединение к %{title} был отклонен
       new_moderator: "%{actor} назначил вас модератором %{title}"
+      task_due: 'Напоминание по чек-листу: %{title}'
   discussion_fork_actions:
     move: Переместить
     moved: Перемещение комментариев. Это может занять некоторое время.

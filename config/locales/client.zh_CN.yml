@@ -34,13 +34,14 @@ zh_CN:
     tasks: 清单
     your_tasks: 您的清单
     permission_denied: 您无权更新此清单项
-    task_placeholder: 添加清单项，需要时可{'@'}提及他人
     status_dismissed: 已忽略
     search_tasks: 搜索清单
     no_open_tasks: 您没有未完成的清单项
     no_matching_tasks: 没有符合筛选条件的清单项
     no_tasks_assigned: 没有分配给您的清单项
     progress_label: 已完成 {done}/{total}
+    task_placeholder: 添加清单项（{'@'}提及以分配，YYYY-MM-DD 设置提醒）
+    set_reminder: 设置提醒
   tips:
     get_started_here: 只需 4 个简单步骤即可体验 Loomio
     youve_completed_all_the_steps: "\U0001F389 您已完成所有步骤！"
@@ -862,6 +863,7 @@ zh_CN:
       thread_locked: "%{actor} 锁定了主题：%{title}"
       membership_request_declined: 您加入 %{title} 的请求已被拒绝
       new_moderator: "%{actor} 将您设为 %{title} 的版主"
+      task_due: 清单提醒：%{title}
     with_title:
       unknown_sender: 请查收来自未知发件人的电子邮件
       comment_replied_to: "%{actor} 在 %{title} 中回复了您。"
@@ -904,6 +906,7 @@ zh_CN:
       thread_locked: "%{actor} 锁定了主题：%{title}"
       membership_request_declined: 您加入 %{title} 的请求已被拒绝
       new_moderator: "%{actor} 将您设为 %{title} 的版主"
+      task_due: 清单项到期：%{title}
     without_title:
       unknown_sender: 请查收来自未知发件人的电子邮件
       discussion_announced: "%{actor} 邀请您加入讨论"
@@ -943,6 +946,7 @@ zh_CN:
       user_reminded: "%{actor}提醒您投票"
       thread_locked: "%{actor} 锁定了该帖子"
       membership_request_declined: 您加入 %{title} 的请求已被拒绝
+      task_due: 清单项到期
     hints:
       poll_closing_soon: 现在是投票、改变主意或鼓励他人参与的好时机。
       poll_closing_soon_author: 您可以提醒人们投票或延长截止日期。
