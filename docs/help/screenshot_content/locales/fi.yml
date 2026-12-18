@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (fi — Suomi)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: fi
+base:
+  group:
+    name: All Hands -purjehdusseura
+    description: |
+      Tervetuloa **All Hands -purjehdusseuran** esimerkkiryhmään — 210 jäsenen yhteisölliseen jolla-, kölivene- ja purjehduskouluseuraan, jota johtaa valittu vapaaehtoishallitus.
+
+      Tutustu siihen, miten jäsenvetoinen seura siirtää hyväksynnät pois meluisista ryhmächateista, jotta kuukausittaiset hallituksen kokoukset pysyvät strategisina, järjestää läpinäkyvät **STV-hallitusvaalit**, hyväksyy regattabudjetit rahastonhoitajan selkeällä kuittauksella ja kutsuu jäsenet jakamaan seuran kalustovaroja yhdessä.
+
+      *Inspiraationa ystävämme [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), wellingtonilainen lohikäärmeveneseura, jonka vapaaehtoishallitus siirsi arjen päätökset Loomioon, jotta kuukausikokoukset voivat keskittyä vesillä olemiseen.*
+  tags:
+    start_here: Aloita tästä
+    elections_dues: Vaalit ja jäsenmaksut
+    regatta_funding: Regatat ja rahoitus
+    safety_racing: Turvallisuus ja kilpailut
+    club_fleet: Seuran kalusto
+  people:
+    jo:
+      title: Kommodori
+    ryan:
+      title: Rahastonhoitaja ja sponsorointi
+    mei:
+      title: Päävalmentaja · Jollaluokka
+    sam:
+      title: Seuran sihteeri
+    tessa:
+      title: Turvallisuus- ja satamavastaava
+    mateo:
+      title: Kölivenekilpailupäällikkö
+    hannah:
+      title: Seurapurjehdus ja uudet jäsenet
+    devon:
+      title: Seurayhteistyö- ja satamayhteyshenkilö
+    priya:
+      title: Nuorten purjehduskoulun vetäjä
+    liam:
+      title: Turva-RIB-kipperi ja kilpailupäällikkö
+  discussions:
+    welcome_club_guide:
+      title: Tervetuloa All Hands -purjehdusseuraan — Näin teemme päätöksiä yhdessä
+      description: |
+        Tervetuloa **All Hands -purjehdusseuraan** — 210 purjehtijan kotiseuraan nuorten Optimist- ja Laser-luokissa, keskiviikkoiltojen kölivenekilpailuissa ja viikonloppujen purjehduskouluissa.
+
+        Siirsimme seuran päätöksenteon tänne WhatsAppista ja sähköpostiketjuista, jotta kuukausittaiset hallituksen kokoukset voivat keskittyä **strategiaan ja jäsenkokemukseen** rutiinihyväksyntöjen läpikäymisen sijaan.
+
+        ### Näin jäsenet osallistuvat
+        - **Vaalit ja jäsenmaksut:** Vuosittaiset hallituspaikat täytetään siirtoäänivaalilla (STV), jotta jokainen veneluokka on tasapuolisesti edustettuna.
+        - **Regatta- ja budjettihyväksynnät:** Rahoituspyyntöihin liitetään selkeä budjetti-PDF ja rahastonhoitajan reservitarkistus ennen äänestystä.
+        - **Turvallisuus- ja kilpailukäytännöt:** Kilpailupäälliköt, valmentajat ja turva-RIB-kipperit muokkaavat vesilläliikkumisen sääntöjä eriaikaisesti ennen niiden lukitsemista.
+        - **Vuosittainen seuran kalustorahasto:** Jokainen jäsenmaksunsa maksanut jäsen saa 6 pisteäänestyspistettä auttaakseen päättämään, mihin seuran ylijäämä käytetään.
+
+        *Vinkki:* Voit vastata mihin tahansa ilmoitussähköpostiin suoraan Saapuneet-kansiostasi tai siirtyä äänestämään sekunneissa puhelimellasi.
+      tags:
+      - Aloita tästä
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Nopea muistutus uusille jäsenille: sinun ei tarvitse kuulua hallitukseen kommentoidaksesi tai ehdottaaksesi ideoita! Merkitse vain `@jo_allhands` tai `@sam_allhands`, jos haluat apua jäsenehdotuksen laatimisessa.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Vuoden 2026 hallitusvaalit (STV) ja jäsenmaksut
+      description: |
+        On vuosittaisen jäsenäänestyksen aika! Kaikki jäsenmaksunsa maksaneet jäsenet voivat äänestää alla olevasta kahdesta asiasta:
+
+        ### 1. Valitse 3 hallituksen jäsentä (siirtoäänivaali — STV)
+        Viisi jäsentä on ehdolla kolmeen avoimeen kaksivuotiseen hallituspaikkaan. Aseta ehdokkaat mieluisuusjärjestykseen (1 = suosikki). STV varmistaa tasapainoisen edustuksen jolla-, kölivene-, seurapurjehdus- ja nuorisoryhmistämme.
+
+        - **Mei-Ling Zhou** — Jollaluokan päävalmentaja; painopisteenä valmennuspolut ja talvikilpailujen turvallisuus.
+        - **Devon Okafor** — Satamayhteyshenkilö; painopisteenä vieraslaituripaikat ja yhteinen luiskankäyttö.
+        - **Priya Nair** — Nuorisovastaava; painopisteenä koulujen purjehduspäivät ja nuorten stipendit.
+        - **Mateo Silva** — Kölivenepäällikkö; painopisteenä regattalogistiikka ja telakan ylläpito.
+        - **Hannah Brooks** — Seurapurjehdusvastaava; painopisteenä aloittelijoiden toivottaminen tervetulleeksi ja perjantai-iltojen grillijuhlat.
+
+        ### 2. Vahvista kauden 2026–27 vuosittaiset jäsenmaksut
+        Laituripaikkojen ja venevakuutusten kallistuttua 8 % hallitus ehdottaa tavallisen vuosimaksun korottamista **$150:sta $165:een**, samalla kun **$75:n opiskelija- / alennus- / tukiluokka** säilyy ennallaan.
+      tags:
+      - Vaalit ja jäsenmaksut
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Mahtavaa, että pidämme $75:n alennusluokan ennallaan — useat yliopistopurjehtijat kertoivat minulle, että juuri se teki All Handsiin liittymisestä mahdollista tällä kaudella.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Samaa mieltä! Vaikka $75:n luokka pysyy ennallaan, tavallisten jäsenmaksujen $15:n korotus kattaa laituripaikka- ja vakuutuskorotuksemme ja jättää vielä $1,400 pelivaraa."
+    nationals_regatta_funding:
+      title: 'Regattarahoituksen hyväksyntä: Vuoden 2026 alueelliset rannikkomestaruuskilpailut ($5,000)'
+      description: |
+        Neljätoista seuran jollaa ja neljä kölivenemiehistöä (yhteensä 46 purjehtijaa) on selvittänyt tiensä **vuoden 2026 alueellisiin rannikkomestaruuskilpailuihin**.
+
+        Sen sijaan että lähettelisimme laskentataulukoita edestakaisin sähköpostitse, täydellinen kustannuserittely ja rahastonhoitajan reservitarkistus on liitetty ylle yhden sivun PDF-tiedostona.
+
+        ### Yhteenveto (USD)
+        | Erä | Kustannus |
+        | :--- | ---: |
+        | Regatan osallistumismaksut (14 jollaa + 4 kölivenettä) | $1,900 |
+        | Monivenetrailerin kuljetus ja luiskanosturimaksut | $1,450 |
+        | Valmentaja- ja turva-RIBin polttoaine + ratamerkit | $450 |
+        | Nuorten ja vähävaraisten purjehtijoiden matka-avustukset (8 × $150) | $1,200 |
+        | **Yhteensä** | **$5,000** |
+        | *Vähennetään vahvistettu Harbourfront Chandlery -sponsorointi* | *-$2,200* |
+        | **Nettopyyntö seuran regattareservistä** | **$2,800** |
+      tags:
+      - Regatat ja rahoitus
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Rahastonhoitajan tarkistus valmis: $2,200:n Harbourfront Chandlery -sponsorointi on jo tilillämme, joten $2,800:n nosto jättää regattareserviin **$8,600** — turvallisesti yli $8,000:n hätäpelastusvene- ja kiinnitysvaramme alarajan.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Hienoa nähdä 8 erillistä nuorten/tukimatka-avustusta sisäänrakennettuna suoraan regattabudjettiin sen sijaan, että niitä hoidettaisiin tapauskohtaisesti!"
+    winter_safety_policy:
+      title: Talven iltakilpailut ja vesilläliikkumisen turvallisuuskäytäntö (touko–syyskuu)
+      description: |
+        Päivänvalon lyhentyessä ja satamaveden jäähtyessä kilpailupäällikkömme ja turva-RIB-kipperimme viimeistelevät **talven turvallisuus- ja kilpailukäytäntöä** (touko–syyskuu).
+
+        ![All Hands -seuran purjevene purjehtimassa iltahämärässä](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Ehdotetut talvisäännöt
+        1. **Turva-RIB vesillä** jokaisessa seuran kilpailussa tai harjoituksessa, johon lähtee vähintään 3 jollaa.
+        2. **Pelastusliivit ja toimiva VHF-kanava 77** pakollisia kaikille klo 16.30 jälkeen vesille lähteville veneille.
+        3. **Allekirjoitettu rantakirjaus** (veneen nimi, miehistön määrä, arvioitu paluuaika) ennen luiskalta lähtöä.
+        4. **Tuuliraja:** Automaattinen siirtyminen suojaisan sisälahden radalle, jos jatkuvat puuskat ylittävät 22 solmua.
+
+        Tutustu ehdotukseen ja äänestä alla — lukitsemme lopullisen käytännön ennen 1. toukokuuta.
+      tags:
+      - Turvallisuus ja kilpailut
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Yhtenä turva-RIB-kippereistä kannatan kaikkia neljää kohtaa — **yksi huoli kuitenkin**: kesä–heinäkuussa meillä on vain 3 pätevää RIB-kipperiä, joten RIBin vaatiminen *jokaiseen* 3 jollan lauantaiaamun harjoitukseen voi johtaa viime hetken peruutuksiin, jos joku sairastuu. Voisimmeko sallia kokeneiden aikuispurjehtijoiden paripurjehduksen suojaisalla sisälahdella, kun tuuli on alle 12 solmua?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Todella käytännöllinen huomio — päivitin alla olevaa ehdotusta niin, että suojaisan sisälahden paripurjehdus alle 12 solmun tuulessa sallitaan aikuismiehistöille, kun RIB-kipperiä ei ole saatavilla, mutta RIB pysyy pakollisena nuorten harjoituksissa ja avoimen sataman kilpailuissa. Käykö tämä?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Jäsenäänestys: Jaa $12,000 seuran kalusto- ja kausirahastosta'
+      description: |
+        Vahvan kesäregattavarainhankinnan ja hyvän ylijäämän ansiosta meillä on tänä vuonna **$12,000 USD** sijoitettavaksi takaisin seuraan kaudelle 2026–27.
+
+        Viisi jäsenten ehdottamaa hanketta täytti turvallisuus- ja budjettikriteerimme. Käytä alla olevaa **pisteäänestystä** ja jaa **6 pistettäsi** sinulle tärkeimmille kohteille — kaksi kärkisijaa saanutta hanketta rahoitetaan kokonaisuudessaan tänä keväänä.
+      tags:
+      - Seuran kalusto
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Naapurisatamaseuramme tarjoutui jakamaan luiskavinssin ja rampin huoltokulut 50/50, jos päivitämme yhteiset venevajojen telineet — tuo vaihtoehto venyttää budjettiamme vieläkin pidemmälle.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Valitse 3 hallituksen jäsentä (siirtoäänivaali — STV)
+      details: Aseta 5 ehdokasta mieluisuusjärjestykseen (1. valinta, 2. valinta jne.). Avoimena on kolme paikkaa; 50 %:n jäsenten päätösvaltaisuus vaaditaan.
+      options:
+      - Mei-Ling Zhou (Jollavalmennus)
+      - Devon Okafor (Satama ja kiinnityspaikat)
+      - Priya Nair (Nuorten purjehduskoulu)
+      - Mateo Silva (Köliveneet ja logistiikka)
+      - Hannah Brooks (Seuratoiminta ja uudet jäsenet)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Jollavalmennus): 1
+          Priya Nair (Nuorten purjehduskoulu): 2
+          Hannah Brooks (Seuratoiminta ja uudet jäsenet): 3
+          Devon Okafor (Satama ja kiinnityspaikat): 4
+        reason: Vahva tasapaino valmennuksen, nuorisotoiminnan kasvun ja uusien jäsenten vastaanoton välillä.
+      - person: ryan
+        choice:
+          Mateo Silva (Köliveneet ja logistiikka): 1
+          Devon Okafor (Satama ja kiinnityspaikat): 2
+          Mei-Ling Zhou (Jollavalmennus): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Jollavalmennus): 1
+          Mateo Silva (Köliveneet ja logistiikka): 2
+          Devon Okafor (Satama ja kiinnityspaikat): 3
+        reason: Venevajan ja valmennuksen koordinointi ovat tämän vuoden tärkeimmät painopisteet.
+      - person: sam
+        choice:
+          Priya Nair (Nuorten purjehduskoulu): 1
+          Hannah Brooks (Seuratoiminta ja uudet jäsenet): 2
+          Mei-Ling Zhou (Jollavalmennus): 3
+      - person: liam
+        choice:
+          Mateo Silva (Köliveneet ja logistiikka): 1
+          Mei-Ling Zhou (Jollavalmennus): 2
+          Devon Okafor (Satama ja kiinnityspaikat): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Seuratoiminta ja uudet jäsenet): 1
+          Priya Nair (Nuorten purjehduskoulu): 2
+          Devon Okafor (Satama ja kiinnityspaikat): 3
+      - person: devon
+        choice:
+          Devon Okafor (Satama ja kiinnityspaikat): 1
+          Priya Nair (Nuorten purjehduskoulu): 2
+          Hannah Brooks (Seuratoiminta ja uudet jäsenet): 3
+      - person: priya
+        choice:
+          Priya Nair (Nuorten purjehduskoulu): 1
+          Mei-Ling Zhou (Jollavalmennus): 2
+          Hannah Brooks (Seuratoiminta ja uudet jäsenet): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Jollavalmennus): 1
+          Devon Okafor (Satama ja kiinnityspaikat): 2
+          Priya Nair (Nuorten purjehduskoulu): 3
+    annual_dues_2026:
+      title: 'Esitys: Asetetaan vuosien 2026–27 jäsenmaksuksi $165 (perus) / $75 (opiskelija- ja alennusmaksu)'
+      details: Korotetaan vuotuinen perusjäsenmaksu $150:stä $165:een satamapaikka- ja venevakuutuskustannusten nousun kattamiseksi, mutta pidetään $75:n opiskelija- ja alennusluokka ennallaan.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Pitää käyttötaloutemme tasapainossa koskematta vararahastoihin.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: "$75:n luokan suojeleminen pitää purjehduksen saavutettavana."
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Esitys: Hyväksytään $2,800 seuran regattarahastosta aluemestaruuskilpailuihin ($2,200 sponsorituen lisäksi)'
+      details: Hyväksytään yhteensä $5,000:n regattabudjetti ($2,200 vahvistettua sponsoritukea Harbourfront Chandleryltä + $2,800 seuran regattarahastosta), sisältäen 8 × $150 nuoriso- ja vähävaraisten matka-avustusta (katso liitteenä oleva PDF).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Varmistaa ennakkoilmoittautumishinnat ennen perjantain määräaikaa.
+      - person: ryan
+        choice: agree
+        reason: Rahastoon jää $8,600 – yli $8,000:n alarajamme.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Nuoret jollapurjehtijamme ovat harjoitelleet ahkerasti koko talven.
+      - person: priya
+        choice: agree
+        reason: Kiitos, että sisällytitte mukaan 8 matka-avustusta!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Esitys: Otetaan käyttöön vuoden 2026 talviturvallisuus- ja kilpailuohje'
+      details: 'Otetaan käyttöön 4-kohtainen talviohje: turva-RIB kaikkiin vähintään 3 jollan harjoituksiin, pakolliset pelastusliivit ja VHF-kanava 77 klo 16.30 jälkeen, allekirjoitettu rantaloki sekä 22 solmun tuuliraja, jonka ylittyessä siirrytään suojaisalle sisälahdelle.'
+      revised_details: 'Päivitetty RIB-kipparien palautteen perusteella: Otetaan käyttöön vuoden 2026 talviturvallisuusohje – turva-RIB on pakollinen nuorten harjoituksissa ja avomerikilpailuissa (aikuisten miehistöille sallitaan paripurjehdus suojaisalla sisälahdella alle 12 solmun tuulessa, jos RIB-kipparia ei ole saatavilla), pakolliset pelastusliivit ja VHF-kanava 77, allekirjoitettu rantaloki sekä 22 solmun varasuunnitelma.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Tarvitsee poikkeuksen suojaisan sisälahden tyynen kelin paripurjehdukselle, jotta aikuisten miehistöjen ei tarvitse perua klo 9 harjoituksia, kun kaupungissa on vain 2 RIB-kipparia.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: Päivitetty tyynen kelin sisälahtipykälä ratkaisee ongelman – kannatan mielelläni!
+    equipment_dot_vote:
+      title: Seuran $12,000 kalusto- ja kausirahaston pistejako
+      details: Jaa 6 pistettäsi alla olevien viiden jäsenten ehdottaman kohteen kesken. Kaksi eniten pisteitä saanutta kohdetta rahoitetaan tänä keväänä.
+      options:
+      - 2 uutta seuran Optimist-harjoitusjollaa purjeineen
+      - Katettu venevajan teline ja vesillelaskuluiskan vinssin päivitys (kustannukset 50/50 naapuriseuran kanssa)
+      - Nuorten ja lukiolaisten purjehduskurssistipendit
+      - Turva-RIB-veneen perämoottorin huolto ja kannettavat VHF-radiot
+      - Kerhotalon terassin markiisi ja regatan lähtölinjaliput
+      votes:
+      - person: jo
+        choice:
+          Nuorten ja lukiolaisten purjehduskurssistipendit: 3
+          Turva-RIB-veneen perämoottorin huolto ja kannettavat VHF-radiot: 3
+        reason: Turvallisuusvarusteet ensin, ja lisäksi kasvatamme nuorisotoimintaamme.
+      - person: ryan
+        choice:
+          Katettu venevajan teline ja vesillelaskuluiskan vinssin päivitys (kustannukset 50/50 naapuriseuran kanssa): 4
+          Turva-RIB-veneen perämoottorin huolto ja kannettavat VHF-radiot: 2
+      - person: mei
+        choice:
+          2 uutta seuran Optimist-harjoitusjollaa purjeineen: 4
+          Nuorten ja lukiolaisten purjehduskurssistipendit: 2
+        reason: Uudet seurajollat auttavat aloittelijoita pääsemään vesille heti.
+      - person: tessa
+        choice:
+          Turva-RIB-veneen perämoottorin huolto ja kannettavat VHF-radiot: 4
+          Katettu venevajan teline ja vesillelaskuluiskan vinssin päivitys (kustannukset 50/50 naapuriseuran kanssa): 2
+      - person: devon
+        choice:
+          Katettu venevajan teline ja vesillelaskuluiskan vinssin päivitys (kustannukset 50/50 naapuriseuran kanssa): 5
+          Nuorten ja lukiolaisten purjehduskurssistipendit: 1
+        reason: 50/50-kustannustenjako tuplaa rahamme arvon.
+      - person: priya
+        choice:
+          Nuorten ja lukiolaisten purjehduskurssistipendit: 4
+          2 uutta seuran Optimist-harjoitusjollaa purjeineen: 2
+      - person: hannah
+        choice:
+          Kerhotalon terassin markiisi ja regatan lähtölinjaliput: 3
+          Nuorten ja lukiolaisten purjehduskurssistipendit: 3
+      - person: mateo
+        choice:
+          2 uutta seuran Optimist-harjoitusjollaa purjeineen: 3
+          Kerhotalon terassin markiisi ja regatan lähtölinjaliput: 3
+      - person: liam
+        choice:
+          Turva-RIB-veneen perämoottorin huolto ja kannettavat VHF-radiot: 5
+          Katettu venevajan teline ja vesillelaskuluiskan vinssin päivitys (kustannukset 50/50 naapuriseuran kanssa): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Lisäsin esitykseen aikuisten miehistöjä koskevan poikkeuksen suojaisan sisälahden tyynen kelin (<12 solmua) paripurjehduksesta – valmis uuteen tarkasteluun!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Juuri näin – vaihdan ääneni nyt vaihtoehtoon Samaa mieltä."
+group:
+  name: All Hands -purjehdusseura
+  manual_description: |
+    210 jäsenen yhteisöllinen jolla-, kölivene- ja purjehduskouluseura, jota johtaa valittu vapaaehtoishallitus.
+
+    Käytämme Loomiota **hallituksen vaaleihin**, **regattabudjetteihin**, **vesilläliikkumisen turvallisuuskäytäntöihin** ja **seuran kaluston vuosittaisiin painopisteisiin**. Lue [seuran säännöt ja turvallisuusopas](https://example.com/all-hands-handbook) ennen kilpailusarjaan osallistumista.
+profile:
+  jo_introduction: All Hands -purjehdusseuran kommodori. Jollakilpapurjehtija, kilpailupäällikkö ja viikonloppujen saaristopurjehtija.
+  jo_location: Wellingtonin satama
+extra_tags:
+  boatyard: Venevaja ja telakka
+  clubhouse_social: Kerhotalo ja tapahtumat
+subgroups:
+  committee:
+    name: Hallitus
+    description: Valittu vapaaehtoishallitus, joka huolehtii seuran hallinnosta, budjeteista ja vuosittaisista linjauksista.
+  race_safety:
+    name: Kilpailu- ja turvallisuustiimi
+    description: Kilpailupäälliköt, valmentajat ja turva-RIB-kipperit, jotka vastaavat kilpailuaikatauluista ja vesilläliikkumisen turvallisuudesta.
+  youth_scholarships:
+    name: Nuorten stipendit
+    description: Lähetä luottamuksellinen hakemus nuorten purjehduskoulupaikkoihin tai regattojen matka-avustuksiin. Vain stipendilautakunta näkee hakemuksesi.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Hyväksyttiin $2,800 seuran regattarahastosta Harbourfront Chandleryn $2,200 sponsorituen lisäksi. Ryan maksaa ennakkoilmoittautumismaksut ja 8 nuorten matka-avustusta perjantaihin mennessä.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Hyväksyttiin vuoden 2026 talviturvallisuus- ja kilpailuohje (touko–syyskuu), mukaan lukien aikuisten miehistöjen <12 solmun suojaisan sisälahden paripurjehduspoikkeus. Tessa ja Liam käyvät läpi tapahtumalokit ja RIB-kattavuuden talven päätteeksi.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair ja Mateo Silva on valittu seuran hallitukseen kaudelle 2026–28 skotlantilaisella STV-menetelmällä (Droopin kiintiö). Heidän kaksivuotinen toimikautensa alkaa 1. toukokuuta.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Jollavalmennus): 1
+      Devon Okafor (Satama ja kiinnityspaikat): 2
+      Mateo Silva (Köliveneet ja logistiikka): 3
+      Priya Nair (Nuorten purjehduskoulu): 4
+    reason: Vahva valmennusjohtajuus ja käytännön jatkuvuus venevajalla kaikissa veneluokissa.
+  thread_navigation_description: |
+    <p>Päivien lyhentyessä ja satama-alueen veden lämpötilan laskiessa kilpailupäällikkömme ja turva-RIB-kipparimme viimeistelevät <strong>talviturvallisuus- ja kilpailuohjetta</strong> (touko–syyskuu).</p>
+    <h2>Turvavenekattavuus</h2>
+    <p>Varmistetaan turva-RIB-kipparien saatavuus nuorten harjoituksiin, avomerikilpailuihin ja aikuisten tyynen kelin sisälahtiharjoituksiin.</p>
+    <h2>Varusteet ja tuulirajat</h2>
+    <p>Vaaditaan pelastusliivit, toimiva VHF-kanava 77 klo 16.30 jälkeen, allekirjoitetut rantalokit sekä automaattinen siirtyminen sisälahdelle yli 22 solmun tuulessa.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Turva-RIB 2 läpäisi radiotestin; vara-VHF-puhelimet ovat latauksessa venevajassa.
+  - actor: mei
+    body: Nuoret Optimist-purjehtijat lopettavat toukokuun puolivälistä alkaen 30 minuuttia aikaisemmin, jotta olemme poissa vesiltä ennen hämärää.
+  - actor: mateo
+    body: Kölivenekipparit sopivat kirjaavansa miehistön määrän rantalokiin ennen satamasta lähtöä.
+  - actor: hannah
+    body: Lisään talven pelastusliivi- ja VHF-tarkistuslistan uusien jäsenten tervetuliaispakettiin.
+  - actor: devon
+    body: Naapurisataman seura vahvisti päivystävänsä VHF-kanavalla 77 myös keskiviikkoiltaisin.
+  - actor: priya
+    body: Vanhemmat kysyivät, koskeeko 22 solmun raja myös suojaisaa sisälahtea – voisimmeko tarkentaa tämän lopulliseen tekstiin?
+  - actor: tessa
+    body: Hyvä huomio @priya_allhands – nuorten harjoitukset keskeytetään yli 18 solmun tuulessa myös sisälahdella.
+  - actor: ryan
+    body: Lämpökuivasäkit ja vilkkuvalot varalle katetaan tämän vuosineljänneksen turvallisuusbudjetista.
+  comment_edit:
+    actor: tessa
+    before: Kipparikokous alkaa klo 09.30 venevajan parvella. Ota mukaasi veneen rekisterinumero.
+    after: Kipparikokous alkaa klo 10.15 venevajan parvella. Ota mukaasi veneen rekisterinumero ja toimiva VHF-käsipuhelin viritettynä kanavalle 77.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Voisitko vahvistaa turva-RIB-kipparien vuorolistan ennen lauantain iltakokousta?"
+  - actor: ryan
+    body: Lisäsin päivitetyt regattarahaston luvut ja nuorten matka-avustusten erittelyn PDF-tiedostoon.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Voisitko tarkistaa päivitetyn sisälahtipykälän ennen kuin avaamme lopullisen äänestyksen?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Satamakapteenin tiedote: sisälahden poijun tilapäinen siirto'
+    body: 'Satamaviranomainen siirtää sisälahden merkkiä #4 ensi viikolla 80 metriä pohjoiseen ruoppauksen vuoksi. Pitäisikö meidän päivittää keskiviikon iltakilpailun ratakartta?'
+manual_polls:
+  sense_check:
+    title: Onko talviturvallisuus- ja kilpailuohjeen luonnos valmis hallituksen hyväksyttäväksi?
+    details: |
+      <p>Ennen kuin avaamme virallisen äänestyksen touko–syyskuun turvallisuussäännöistä, haluamme tehdä nopean tunnustelun kipparien, valmentajien ja kilpailupäälliköiden kesken.</p>
+      <p>Tutustu turva-RIB-sääntöihin, VHF-kanavan 77 vaatimukseen, rantalokikirjaukseen ja 22 solmun tuulirajaan. Kerro meille, mikä kaipaa vielä työstämistä.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Selkeät ja käytännölliset säännöt, joita jokainen veneluokka voi noudattaa ilman ylimääräistä paperityötä.
+    - person: liam
+      icon: abstain
+      reason: Lähellä valmista, mutta meidän pitäisi lisätä suojaisan sisälahden tyynen kelin poikkeus kokeneille aikuisten miehistöille, kun RIB-kippareista on pulaa.
+    - person: mei
+      icon: agree
+      reason: Toimii hyvin nuorten jollaluokalle ja talven valmennusaikatauluille.
+  advice:
+    title: Valitse venemekaanikko pelastus-RIB-veneidemme perämoottorien huoltoon
+    details: |
+      <p>Turvallisuus- ja telakkavastaavana minun on varattava vuosihuolto molempien pelastus-RIB-veneiden perämoottoreille ennen 1. toukokuuta. Pyydän neuvoja ennen kuin valitsen Harbour Marinen ja Eastside Outboardsin välillä.</p>
+      <p>Kerro kokemuksistasi niiden <strong>toimitusajoista</strong>, <strong>takuuehdoista</strong> ja <strong>varaosien saatavuudesta</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine huolsi RIB 1:n 48 tunnissa viime talvena ja pitää varasiipipyöriä varastossa.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards on $180 halvempi, mutta Harbour Marine sisältää 12 kuukauden kaupallisen varaosatakuun.
+    - person: mei
+      icon: agree
+      reason: Nopea huoltoaika on tärkeintä, jotta nuorten lauantaiharjoituksia ei jouduta perumaan.
+  consent:
+    title: Hyväksytäänkö talven 2026 turvallisuus- ja kilpailuohjeisto (touko–syyskuu)
+    details: |
+      <p>Otetaan käyttöön nelikohtainen talven turvallisuusohjeisto touko–syyskuuksi: pelastus-RIB vesillä, kun jollia on 3 tai enemmän, kelluntaliivit ja VHF-kanava 77 klo 16.30 jälkeen, allekirjoitettu rantaloki sekä varasuunnitelma suojaisaan sisälahteen yli 22 solmun tuulella.</p>
+      <p>Ohjeisto on voimassa yhden talvikauden ja sitä arvioidaan uudelleen syyskuussa. Onko tämä riittävän turvallinen kokeiltavaksi?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Antaa kilpailupäälliköille selkeät rajat ennen päivänvalon vähenemistä.
+    - person: mei
+      icon: agree
+      reason: Kattaa nuorten jollaharjoitukset hyvin.
+    - person: liam
+      icon: disagree
+      reason: 'Vastaväite: kesä–heinäkuussa meillä on vain 3 pätevöitynyttä RIB-kipparia. Sallitaan kokeneille aikuismiehistöille paripurjehdus suojaisassa sisälahdessa alle 12 solmun tuulella, jotta harjoituksia ei peruta.'
+    - person: jo
+      icon: agree
+      reason: Kannatan, kunhan lisäämme Liamin poikkeuksen aikuisille tyynellä säällä.
+  consensus:
+    title: Hyväksytäänkö All Handsin toimintaohjeet ja nuorten turvallisuuspolitiikka
+    details: |
+      <p>Tämä ohjeisto asettaa yhteiset säännöt valmentajille, kilpailupäälliköille, kippareille, vanhemmille ja vapaaehtoisille kaikessa seuran toiminnassa ja vierasregatoissa.</p>
+      <p>Koska nämä sitoumukset koskevat jokaista jäsentä, haemme konsensusta ennen niiden julkaisemista seuran käsikirjassa.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Selkeät odotukset, jotka suojelevat sekä nuoria purjehtijoita että vapaaehtoisia valmentajia.
+    - person: priya
+      icon: agree
+      reason: Vastaa kansallisia purjehduksen turvallisuussuosituksia.
+    - person: sam
+      icon: disagree
+      reason: Nimetään riippumaton turvallisuusyhteyshenkilö valmennustiimin ulkopuolelta, jotta perheillä on puolueeton henkilö, johon ottaa yhteyttä.
+    - person: hannah
+      icon: agree
+      reason: Kannatan, kun mukaan lisätään Samin ehdottama riippumaton yhteyshenkilö.
+  choose:
+    title: Mitkä kaksi aihetta tarvitsevat eniten aikaa ensi viikon johtokunnan kokouksessa?
+    details: |
+      <p>Meillä on 45 minuuttia vapaata esityslista-aikaa tiistain johtokunnan kokouksessa. Valitse enintään <strong>kaksi aihetta</strong>, jotka vaativat yhteistä keskustelua asynkronisen hyväksynnän sijaan.</p>
+      <p>Järjestämme esityslistan suosituimpien valintojen mukaan ja jaamme ennakkomateriaalit etukäteen.</p>
+    options:
+    - name: Talven kilpailukalenteri
+      meaning: Vahvistetaan kilpailupäälliköiden vuorot ja sisälahden varapäivät
+    - name: Nuorten stipendikriteerit
+      meaning: Käydään läpi hakuohjeet ja matka-apurahojen enimmäismäärät
+    - name: Slipin vinssin korjaukset
+      meaning: Vertaillaan tarjouksia telakan yhteisen nosturin korjauksesta
+    - name: Perjantain iltapurjehdusten grillivuorot
+      meaning: Sovitaan vapaaehtoisten keittiövuorot keväälle
+    votes:
+    - person: jo
+      choices:
+      - Talven kilpailukalenteri
+      - Nuorten stipendikriteerit
+      reason: Molemmat vaativat johtokunnan linjauksen ennen 1. toukokuuta.
+    - person: ryan
+      choices:
+      - Slipin vinssin korjaukset
+      - Nuorten stipendikriteerit
+      reason: Vinssitarjoukset vanhenevat ensi viikolla ja stipendit vaikuttavat budjettiin.
+    - person: tessa
+      choices:
+      - Talven kilpailukalenteri
+      - Slipin vinssin korjaukset
+      reason: Turvallisuusvuorot ja slipin korjaukset riippuvat molemmat urakoitsijan aikataulusta.
+    - person: priya
+      choices:
+      - Nuorten stipendikriteerit
+      - Talven kilpailukalenteri
+      reason: Perheet tarvitsevat stipendien päivämäärät ennen koulun lukukauden alkua.
+    - person: hannah
+      choices:
+      - Perjantain iltapurjehdusten grillivuorot
+      - Talven kilpailukalenteri
+      reason: Uudet jäsenet luottavat iltapurjehdusten aikatauluun.
+  score:
+    title: Pisteytä ehdokaspaikat kevään seurojenväliselle regatalle
+    details: "<p>Pisteytä jokainen paikka asteikolla <strong>0 (sopimaton)</strong> – <strong>10 (ihanteellinen)</strong> tuulensuojan, vesillelaskuluiskan kapasiteetin, venetrailereiden pysäköintitilan ja yleisön pääsyn perusteella.</p>\n"
+    options:
+    - name: Suojaisa sisälahti
+      meaning: Suojainen vesialue, leveä seuran slippi, helppo näkyvyys yleisölle
+    - name: Ulkosataman rata
+      meaning: Tasaisempi tuuli köliveneille, pidempi RIB-siirtymä
+    - name: East Pointin venesatama
+      meaning: Hyvä traileripysäköinti, rajallisesti rikausnurmea jollille
+    - name: South Coven ranta
+      meaning: Vain rantavesillelasku, altis eteläiselle aallokolle
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: Sisälahti tarjoaa turvallisimman vesillelaskun sekä nuorten jollille että vieraileville trailereille.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Ulkosatamassa on paras kölivenetuuli, mutta sisälahti toimii kaikille luokille.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Lyhyempi pelastus-RIB-vasteaika tekee sisälahdesta paljon turvallisemman kevään puuskissa.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: Nuorten Optimist-luokka tarvitsee suojaa ja rikausnurmea.
+  rank:
+    title: Aseta harjoitusjollaluokat järjestykseen seuraavaa kaluston laajennusta varten
+    details: "<p>Aseta nämä neljä jollaluokkaa etusijajärjestykseen seuramme harjoituskalustoon ottaen huomioon vakauden aloittelijoille, rikausajan, varaosien saatavuuden ja telakan telinepaikat.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Kahden hengen, kestävä rotaatiovalettu runko, erinomainen nuorille ja aikuisille
+    - name: ILCA / Laser
+      meaning: Yhden hengen olympialuokka, helposti saatavat varaosat, aktiivinen seurakilpailu
+    - name: Optimist
+      meaning: Ihanteellinen 8–13-vuotiaille, pinoutuu siististi nykyisiin nuorisotelineisiin
+    - name: '420'
+      meaning: Suorituskykyinen kahden hengen harjoitusvene, vaativampi takilointi
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: RS Feva yhdistää nuorten ja aikuisten purjehduskoulutuksen vähäisellä rungon huoltotarpeella.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Suurin kysyntä on tällä hetkellä 9–12-vuotiailta.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Kahden hengen veneet auttavat uusia jäseniä purjehtimaan kaverin kanssa heti ensimmäisestä päivästä alkaen.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Kestävät rungot ja yksinkertainen takila pitävät telakkakorjaukset vähäisinä.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Helppo laskea vesille ja pelastaa talvituulessa.
+  allocate_meanings:
+    2 uutta seuran Optimist-harjoitusjollaa purjeineen: Korvaa kaksi ikääntyvää aloittelijoiden runkoa viikonlopun purjehduskouluun
+    Katettu venevajan teline ja vesillelaskuluiskan vinssin päivitys (kustannukset 50/50 naapuriseuran kanssa): Yhteinen pääomainvestointi, joka kaksinkertaistaa seuramme osuuden
+    Nuorten ja lukiolaisten purjehduskurssistipendit: Rahoita 16 lukukausipaikkaa paikallisille opiskelijoille
+    Turva-RIB-veneen perämoottorin huolto ja kannettavat VHF-radiot: Huolla turvaveneiden moottorit ja hanki 4 vedenpitävää VHF-puhelinta
+    Kerhotalon terassin markiisi ja regatan lähtölinjaliput: Sääsuoja kipparikokouksille ja uudet kilpailulautakunnan liput
+  time_poll:
+    title: Aikatauluta kaudenalainen kilpailupäälliköiden ja RIB-kippareiden perehdytys
+    details: Valitse sinulle sopivat 90 minuutin ajankohdat, jotta voimme käydä läpi talviratakartat, VHF-käytännöt ja pelastus-RIB-veneiden tarkistukset.
+    meeting_name: Kaudenalainen kilpailupäälliköiden ja RIB-kippareiden perehdytys
+    meeting_location: Kaikki kannelle -kerhotalo — Venevajan parvi
+    vote_reason: Voin vaihtaa telakkavuoroni, jos torstai-ilta on suosituin ajankohta.
+    outcome_statement: Pidämme kaudenalaisen kilpailupäälliköiden ja RIB-kippareiden perehdytyksen Venevajan parvella. Ota mukaasi VHF-käsipuhelin ja voimassa oleva kippariloki.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Lukitsee regatan ennakkoilmoittautumismaksut ennen perjantain määräaikaa.
+    - person: ryan
+      icon: agree
+      reason: Jättää $8,600 regattarahastoon — turvallisesti $8,000 vähimmäisrajamme yläpuolelle.
+    - person: jo
+      icon: agree
+      reason: Hieno tasapaino kilpailuilmoittautumisten ja 8 nuorten matka-apurahan välillä.
+  weighted_voting:
+    title: Hyväksy talvitelakoinnin ja poijupaikkojen jako
+    details: "<p>Jaa talven pukkipakat ja poijupaikat seuran kölivenesyndikaattien ja jollaluokkien kesken. Täysillä kölivenesyndikaateilla on painoarvo 2, jollaluokkien edustajilla painoarvo 1 ja nuoriso-/seuraajatarkkailijoilla painoarvo 0.</p>"
+    weights:
+      mateo:
+        title: Kölivenesyndikaatin edustaja
+        weight: 2
+      jo:
+        title: Seuran kommodori (Köliveneet)
+        weight: 2
+      ryan:
+        title: Rahastonhoitaja · Jollaluokka
+        weight: 1
+      mei:
+        title: Päävalmentaja · Jollaluokka
+        weight: 1
+      priya:
+        title: Nuorisotarkkailija
+        weight: 0
+      hannah:
+        title: Seuraajatarkkailija
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Kattaa 8 %:n korotuksen venesatamamaksuihin ja vakuutuksiin koskematta vararahastoon.
+    - person: jo
+      icon: agree
+      reason: Pitää käyttökustannukset tasapainossa kaudella 2026–27.
+    - person: hannah
+      icon: agree
+      reason: Opiskelijoiden ja vähävaraisten $75 tason suojaaminen pitää purjehduksen saavutettavana.
+    - person: liam
+      icon: disagree
+      reason: Porrastaisin mieluummin $15 korotuksen kahdelle kaudelle.
+    - person: tessa
+      icon: agree
+      reason: Kohtuullinen tarkistus telakan ylläpitokustannusten noustessa.
+calendar:
+  events:
+    committee_meeting:
+      title: Kuukausittainen johtokunnan kokous
+      location: Kaikki kannelle -kerhotalo & https://meet.example.com/all-hands-committee
+      details: |
+        <p>Kuukausittainen vapaaehtoisjohtokunnan kokous, jossa käydään läpi aluemestaruuskilpailujen budjetti, vahvistetaan talven iltakisojen turvavalmius ja tarkistetaan telakan huoltoprioriteetit.</p>
+        <p><mark>Vahvista osallistumisesi, jotta osaamme valmistella Venevajan parven.</mark> Etäjäsenet voivat liittyä yllä olevasta linkistä.</p>
+        <table><thead><tr><th>Esityslistan kohta</th><th>Vastuuhenkilö</th></tr></thead><tbody><tr><td>Aluemestaruuskilpailujen rahoitus</td><td>Mateo Silva</td></tr><tr><td>Talven turvallisuusohjeistus</td><td>Tessa Korhonen</td></tr><tr><td>Seuran kalustorahaston tulokset</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Johdan kokousta Venevajan parvelta.
+      - person: ryan
+        icon: agree
+        reason: Tuon tulostetun yhteenvedon regattarahastosta.
+      - person: tessa
+        icon: agree
+        reason: Vahvistettu — tuon talven RIB-vuorolistan.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Liityn etänä, jos köliveneiden nosto venyy.
+      - person: liam
+        icon: disagree
+        reason: Poissa rannikkosiirtopurjehduksella.
+    twilight_race:
+      title: 'Talven iltakisa #1'
+      location: Kaikki kannelle -slippi ja sisäsatama
+      details: "<p>Talven iltakisasarjan avauskilpailu. Kipparikokous klo 16:45, varoitusmerkki klo 17:15, VHF-kanava 77.</p>"
+    working_bee:
+      title: Kaudenalainen telakan takilointi ja talkoot
+      location: Kaikki kannelle -telakka ja -slippi
+      details: "<p>Tarkistetaan Optimist-veneiden takilat, painepestään slippiramppi ja tarkastetaan pelastus-RIB-veneiden pelastusliivit sekä VHF-käsipuhelimet. Tarjolla grillilounas.</p>"
+    open_day:
+      title: Nuorten purjehduskoulun avoimet ovet
+      location: Kaikki kannelle -jollaranta
+      details: "<p>Maksuttomia 30 minuutin kokeilupurjehduksia paikallisille lukiolaisille ja perheille valmennustiimimme johdolla.</p>"
+    agm:
+      title: Vuoden 2026 vuosikokous
+      location: Kaikki kannelle -kerhotalo — Pääsali
+      details: "<p>Seuran vuosikertomus, skotlantilaisen STV-johtokuntavaalin tulokset ja kauden 2026–27 jäsenmaksujen vahvistaminen.</p>"
+    subgroup_rib_check:
+      title: Pelastus-RIB-veneiden turvallisuus- ja perämoottoritarkistus
+      location: Telakkapaikka 2
+      details: "<p>Talvea edeltävä perämoottorin koekäyttö, hätäkatkaisimen tarkistus ja vesitiiviin VHF-kanavan 77 testi Kilpailu- ja turvallisuustiimin kippereille.</p>"
+  outcome_review:
+    title: Hyväksy venevakuutuksen uusiminen
+    details: "<p>Uusi seuran runko-, vastuuvakuutus- ja pelastus-RIB-venevakuutus kaudelle 2026–27.</p>"
+    statement: Venevakuutus uusittu Harbour Underwritersin kanssa. Tarkista pelastus-RIB-veneen vakuutusarvo ja omavastuu ennen talvikilpailujen alkua.
+  external_calendar:
+    name: Sataman vuorovesi- ja kilpailukalenteri
+    events:
+    - uid: summer-cup
+      name: Sataman kesäcup
+      location: Ulkosatama
+    - uid: autumn-regatta
+      name: Syksyn seurojen välinen regatta
+      location: Suojaisa sisälahti
+    - uid: winter-series
+      name: Alueellinen talvijollasarja
+      location: Sataman purjehduskeskus
+    - uid: spring-opening
+      name: Kevätkauden avajaispäivä
+      location: All Handsin veneluiska
+    - uid: tide-1
+      name: Kevään nousuvesi- ja väyläkilpailu
+      location: Sataman suu
+      description: Alueellinen satamakilpailu — All Handsin köliveneet starttaavat klo 09.30.
+    - uid: tide-2
+      name: Seurojen välinen iltatakaa-ajo
+      location: Sisäsatama
+      description: Yhteinen keskiviikon iltatakaa-ajo naapurisatamaseurojen kanssa.
+    - uid: coastal-champs
+      name: Vuoden 2026 alueelliset rannikkomestaruuskilpailut
+      location: Port Bayn venesatama
+      description: Kaksipäiväinen alueellinen mestaruuskilpailu jolla- ja köliveneluokille.
+templates:
+  discussion_template:
+    name: Regatan rahoituspyyntö
+    description: Vakiomalli luokkien regattabudjeteille ja vararahastopyynnöille
+    default_title: 'Regatan rahoituspyyntö: [Tapahtuman nimi]'
+    help: Liitä mukaan 1-sivuinen budjetti-PDF ja pyydä rahastonhoitajaa vahvistamaan vararahaston saldo ennen äänestyksen avaamista.
+    tag: Regatat ja rahoitus
+    body: |
+      <p><strong>Tapahtuma- ja luokkayhteenveto</strong><br>Listaa osallistuvat veneet, purjehtijamäärät ja ilmoittautumisen määräajat.</p>
+      <p><strong>Budjettierittely</strong><br>Sisällytä osallistumismaksut, trailerikuljetukset, valmentaja- ja RIB-veneen polttoaineet, nuorten matka-apurahat sekä vahvistetut sponsoroinnit.</p>
+      <p><strong>Rahastonhoitajan tarkistus</strong><br>Vahvista, että seuran regattarahastosta tehtävä nettonosto jättää saldon yli $8,000 hätävararajan.</p>
+  poll_template:
+    name: Regatan rahoitusesitys
+    subtitle: Hyväksy seuran vararahaston käyttö 50 %:n päätösvaltaisuudella ja rahastonhoitajan hyväksynnällä
+    help: Käytä tätä esitystä yli $1,000 regattabudjeteille. Liitä budjettiyhteenveto-PDF ketjuun ennen äänestyksen avaamista.
+    example_title: 'Esitys: Hyväksy $[summa] seuran regattarahastosta'
+    example_details: |
+      <p><strong>Nettovaraustarve</strong><br>Ilmoita kokonaisbudjetti, vahvistetut sponsoroinnit ja nettonosto regattarahastosta.</p>
+      <p><strong>Rahastonhoitajan vararahastotarkistus</strong><br>Vahvista, että jäljelle jäävä saldo pysyy yli $8,000 pelastusvene- ja laituripaikkarajan.</p>
+    tag: Regatat ja rahoitus
+    options:
+    - name: Samaa mieltä
+      icon: agree
+      meaning: Hyväksy regatan rahoitus budjetin mukaisesti
+      prompt: Onko sinulla ehtoja tai huomioita rahastonhoitajalle?
+    - name: Pidättäydyn
+      icon: abstain
+      meaning: Neutraali tai jäävään itseni eturistiriidan vuoksi
+      prompt: Miksi pidättäydyt?
+    - name: Eri mieltä
+      icon: disagree
+      meaning: Älä hyväksy tätä rahoitusta nykyisessä muodossaan
+      prompt: Mikä budjettimuutos ratkaisisi huolesi?
+formatting_showcase:
+  title: Kevätregatan turvallisuus- ja rataohjeistus
+  body_html: |
+    <h2>Rata- ja turvallisuusyhteenveto</h2>
+    <p>Kaikkien <strong>18 seuraveneen</strong>, jotka lähtevät vesille lauantain regattaan, on kuitattava rantakirja ja seurattava <em>VHF-kanavaa 77</em>. <mark>Sisälahden varareitti otetaan käyttöön yli 22 solmun tuulessa.</mark></p>
+    <ul><li>Pelastus-RIB 1 kattaa nuorten Optimist-radan</li><li>Pelastus-RIB 2 kattaa ulomman kölivenemerkin</li></ul>
+    <blockquote><p>Yksikään jolla ei lähde vesille ilman tarkastettua pelastusliiviä ja kuitattua miehistömäärää.</p></blockquote>
+    <table><thead><tr><th>Luokka</th><th>Kipparikokous</th><th>Ensimmäinen lähtö</th></tr></thead><tbody><tr><td>Nuorten Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Köliveneet</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Vahvista veneluiskan nosturivaraus monivenetrailerille
+    assignee: mateo
+    done: true
+  - text: Tarkista pelastusliivit ja VHF-käsipuhelimet pelastus-RIB 2:ssa
+    assignee: liam
+    done: false
+  - text: Maksa nuorten regattamatka-apurahat
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Harbourfront Chandleryn sponsorilasku
+  existing_body: "<p>Hei Ryan — Harbourfront Chandlery vahvisti $2,200 regattasponsoroinnin. Voisitko tarkistaa heidän verokuitin tietonsa ennen kuin päivitän seuran rahoitusketjun?</p>"
+move_items:
+  side_comment: 'Nopea sivuhuomio kun puhumme trailerikuljetuksista: kaksiakselisen venetrailerin jarruvaijeri täytyy vaihtaa ennen ensi kuun rannikkoreissua.'
+  new_thread_title: Monivenetrailerin jarrun ja vetopään korjaus
+  new_thread_body: "<p>Siirretty alueellisten mestaruuskilpailujen rahoitusketjusta, jotta voimme seurata kaksiakselisen trailerin jarruvaijeria ja katsastusta erikseen.</p>"
+translation_example:
+  translated_body: Kölivenekapteenina voin vahvistaa, että neljä seuravenettä on valmiina lauantain regattaan ja voimme jakaa monivenetrailerin.
+chatbots:
+  webhook_name: All Hands -purjehdusseuran chat
+  matrix_name: 'All Hands Matrix #clubhouse'
+  invite_message: Regattarahoituksen äänestys on nyt avoinna — tutustu liitteenä olevaan budjetti-PDF:ään ja anna äänesi perjantaihin mennessä.
+playwright_inputs:
+  search_query: seura
+  at_link_prefix: Tarkista budjettitiedot ketjussa @
+  at_link_query: regatta
+  comment_draft: Voin tuoda vara-VHF-radioita ja tarkistaa pelastus-RIB-veneen polttoaineen ennen lauantaita.
+  comment_reply_draft: Kiitos — lisään tyynen veden poikkeuksen ohjeistusmuistiinpanoihin.
+  comment_mention_prefix: 'Voisitko vahvistaa turvallisuuskatsauksen ajan, '
+  group_mention_prefix: 'Talven turvallisuuspäivitys ryhmälle '
+  new_group_name: Sataman purjehdusliitto
+  new_group_description: Koordinoi seurojen välisiä regattoja, yhteisiä venepaikkoja ja turvallisuuskoulutusta koko satama-alueella.
+  new_subgroup_name: Kilpailu- ja turvallisuustiimi
+  new_subgroup_description: Kilpailupäälliköt, valmentajat ja pelastus-RIB-kipparit, jotka vastaavat kilpailuaikatauluista ja vesilläliikkumisen turvallisuudesta.
+  join_request_intro: Purjehdin köliveneen miehistössä itäisessä venesatamassa ja haluaisin tulla mukaan keskiviikkoillan iltakilpailuihin sekä auttaa kilpailulautakunnassa.
+  parent_group_invite_message: Johtokunta toivoo kaikkien seuran jäsenten käyvän läpi talvikilpailujen turvallisuuskäytännön ennen kuin lukitsemme sen 1. toukokuuta.
+  guest_invite_message: Arvostaisimme palautettasi satamaliikenteestä ennen kuin vahvistamme lauantain kilpailuradan.
+  poll_reminder_message: Muista antaa äänesi ennen perjantaita, jotta voimme lukita talven turvallisuuskäytännön.
+  set_title_value: Turvallisuus- ja telakkavastaava
+  new_thread_title: Kevätregatan vapaaehtoisvuorot ja turvallisuussuunnitelma
+  new_thread_body: "<p>Vahvistetaan kilpailupäälliköt, pelastus-RIB-kipparit ja vesillelaskuluiskan avustajat ensi kuun kevätregattaan.</p><p>Lisää toivomasi aamu- tai iltapäivävuoro kommenttina alle.</p>"
+  context_edit_summary: Lisätty tyynen veden sisälahden kaveripoikkeus aikuisille miehistöille alle 12 solmun tuulessa.
+  task_draft_1: Vahvista luiskan nosturivaraus
+  task_draft_2: Tarkista pelastusliivit pelastus-RIB 2:ssa
+  new_tag_name: Telakka
+  vote_reason_draft: Varmistaa ennakkoilmoittautumismaksut ja takaa 8 nuorten matka-apurahaa.
+  vote_change_reason: Päivitetty tyynen veden sisälahden kohta ratkaisee asian — kannatan mielelläni!
+  event_form_title: 'Kauden aloitus: telakan takilointi ja talkoot'
+  event_form_location: All Handsin telakka ja vesillelaskuluiska
+  event_form_details: Tarkistetaan Optimist-takilat, painepestään vesillelaskuluiska ja testataan kaikki käsi-VHF-radiot ennen talvikilpailuja.
+  direct_form_title: Harbourfront Chandleryn sponsorointilasku
+  direct_form_body: Voisitko tarkistaa $2,200 sponsoroinnin arvonlisäverokuitin tiedot ennen kuin päivitän seuran regattaketjun?

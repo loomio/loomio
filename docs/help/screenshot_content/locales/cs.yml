@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (cs — Čeština)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: cs
+base:
+  group:
+    name: Jachtařský klub Všichni na palubu
+    description: |
+      Vítej v ukázkové skupině **Jachtařský klub Všichni na palubu** – komunitním jachtařském klubu s 210 členy pro okruhové plachetnice, kýlové lodě a kurzy plachtění, který vede zvolený dobrovolnický výbor.
+
+      Prozkoumej, jak klub vedený členy přesouvá schvalování z rušných skupinových chatů, aby měsíční schůze výboru zůstaly strategické, pořádá transparentní **volby do výboru metodou STV**, schvaluje rozpočty na regaty s jasným potvrzením pokladníka a zve členy ke společnému rozdělování prostředků na klubovou flotilu.
+
+      *Inspirováno našimi přáteli z [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), wellingtonského klubu dračích lodí, jehož dobrovolnický výbor přesunul každodenní rozhodnutí na Loomio, aby se měsíční schůze mohly soustředit na dění na vodě.*
+  tags:
+    start_here: Začni tady
+    elections_dues: Volby a příspěvky
+    regatta_funding: Regaty a financování
+    safety_racing: Bezpečnost a závody
+    club_fleet: Klubová flotila
+  people:
+    jo:
+      title: Komodor klubu
+    ryan:
+      title: Pokladník a sponzoring
+    mei:
+      title: Hlavní trenérka · Okruhové plachetnice
+    sam:
+      title: Tajemník klubu
+    tessa:
+      title: Správkyně bezpečnosti a loděnice
+    mateo:
+      title: Kapitán závodů kýlových lodí
+    hannah:
+      title: Společenské plachtění a noví členové
+    devon:
+      title: Spojka pro přístav a partnerské kluby
+    priya:
+      title: Vedoucí mládežnických kurzů plachtění
+    liam:
+      title: Kapitán záchranného člunu RIB a rozhodčí
+  discussions:
+    welcome_club_guide:
+      title: Vítej v Jachtařském klubu Všichni na palubu – Jak společně děláme rozhodnutí
+      description: |
+        Vítej v **Jachtařském klubu Všichni na palubu** – domově 210 jachtařů z naší mládežnické flotily Optimist & Laser, středečních večerních kýlových lodí a víkendových kurzů plachtění.
+
+        Řízení klubu jsme sem přesunuli z WhatsAppu a e-mailových vláken, aby se naše měsíční schůze výboru mohly soustředit na **strategii a zážitek členů**, místo odškrtávání rutinních schvalování.
+
+        ### Jak se členové zapojují
+        - **Volby a příspěvky:** Roční místa ve výboru se volí metodou jednoho přenosného hlasu (STV), aby měla každá flotila spravedlivé zastoupení.
+        - **Schvalování regat a rozpočtů:** Žádosti o financování obsahují před hlasováním jasné PDF s rozpočtem a kontrolu rezerv od pokladníka.
+        - **Bezpečnostní a závodní protokoly:** Rozhodčí, trenéři a kapitáni záchranných člunů RIB ladí pravidla na vodě asynchronně, než je uzavřeme.
+        - **Roční fond klubové flotily:** Každý platící člen dostane 6 bodů do rozdělení bodů, aby pomohl určit priority pro využití klubového přebytku.
+
+        *Tip:* Na jakékoli e-mailové oznámení můžeš poslat odpověď přímo ze své doručené pošty, nebo se prokliknout a hlasovat během pár sekund na mobilu.
+      tags:
+      - Začni tady
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Krátká připomínka pro nové členy: nemusíš být ve výboru, abys mohl přidávat komentáře nebo navrhovat nápady! Stačí označit `@jo_allhands` nebo `@sam_allhands`, pokud chceš pomoct s vytvořením členského návrhu.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Roční volby do výboru 2026 (STV) a členské příspěvky
+      description: |
+        Je čas na naše každoroční členské hlasování! Všichni platící členové mají právo hlasovat o dvou bodech níže:
+
+        ### 1. Volba 3 členů výboru (jeden přenosný hlas – STV)
+        Na tři volná dvouletá místa ve výboru je nominováno pět členů. Seřaď kandidáty podle preference (1 = nejvyšší). Metoda STV zajišťuje vyvážené zastoupení našich okruhových, kýlových, společenských i mládežnických flotil.
+
+        - **Mei-Ling Zhou** – Hlavní trenérka okruhových plachetnic; zaměření na trenérské dráhy a bezpečnost zimních závodů.
+        - **Devon Okafor** – Přístavní spojka; zaměření na reciproční kotviště a sdílený přístup na skluz.
+        - **Priya Nair** – Vedoucí mládeže; zaměření na školní dny plachtění a mládežnická stipendia.
+        - **Mateo Silva** – Kapitán kýlových lodí; zaměření na logistiku regat a údržbu loděnice.
+        - **Hannah Brooks** – Vedoucí společenského plachtění; zaměření na vítání začátečníků a páteční večerní grilování.
+
+        ### 2. Stanovení ročních členských příspěvků na sezónu 2026–27
+        Vzhledem k 8% nárůstu poplatků za kotvení v marině a pojištění lodí navrhuje výbor upravit standardní roční příspěvek ze **$150 na $165**, zatímco náš **studentský / zvýhodněný / sociální tarif $75** zůstane beze změny.
+      tags:
+      - Volby a příspěvky
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Moc mě těší, že zvýhodněný tarif $75 necháváme beze změny – několik vysokoškolských jachtařů zmiňovalo, že právě díky tomu se letos mohli ke klubu Všichni na palubu přidat.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Souhlasím! I když tarif $75 zůstane stejný, úprava standardního členství o $15 pokryje nárůst kotvení i pojištění a ještě nám zbyde $1,400 rezervy."
+    nationals_regatta_funding:
+      title: 'Schválení financování regaty: Regionální pobřežní mistrovství 2026 ($5,000)'
+      description: |
+        Na **Regionální pobřežní mistrovství 2026** se kvalifikovalo čtrnáct klubových okruhových plachetnic a čtyři posádky kýlových lodí (celkem 46 jachtařů).
+
+        Místo přeposílání tabulek e-mailem tam a zpět je výše přiloženo jednostránkové PDF s kompletním rozpisem nákladů a kontrolou rezerv od pokladníka.
+
+        ### Shrnutí (USD)
+        | Položka | Náklady |
+        | :--- | ---: |
+        | Startovné na regatu (14 okruhových plachetnic + 4 kýlové lodě) | $1,900 |
+        | Přeprava přívěsů s loděmi a poplatky za jeřáb na skluzu | $1,450 |
+        | Palivo pro trenérský a záchranný člun RIB + závodní bóje | $450 |
+        | Cestovní granty pro mládež a sociálně slabší jachtaře (8 × $150) | $1,200 |
+        | **Celkem** | **$5,000** |
+        | *Mínus potvrzený sponzoring Harbourfront Chandlery* | *-$2,200* |
+        | **Čistý požadavek z klubové rezervy na regaty** | **$2,800** |
+      tags:
+      - Regaty a financování
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Kontrola pokladníka hotova: sponzoring $2,200 od Harbourfront Chandlery už je na našem účtu, takže čerpání $2,800 nechá v rezervě na regaty **$8,600** – bezpečně nad naší nouzovou hranicí $8,000 pro záchranný člun a kotviště.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Je skvělé vidět 8 vyhrazených cestovních grantů pro mládež a sociálně slabší přímo v rozpočtu regaty, místo aby se to řešilo ad hoc!"
+    winter_safety_policy:
+      title: Zimní večerní závody a bezpečnostní protokol na vodě (květen–září)
+      description: |
+        S ubývajícím denním světlem a klesající teplotou vody v přístavu naši rozhodčí a kapitáni záchranných člunů RIB dokončují **Zimní bezpečnostní a závodní protokol** (květen–září).
+
+        ![Klubová jachta Všichni na palubu plující za soumraku](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Navrhovaná zimní pravidla
+        1. **Záchranný člun RIB na vodě** při každém klubovém závodě nebo tréninku, na který vyplují 3 a více okruhových plachetnic.
+        2. **Záchranné vesty a funkční VHF kanál 77** povinné pro všechny lodě vyplouvající po 16:30.
+        3. **Podepsaný záznam na břehu** (název lodi, počet členů posádky, očekávaný návrat) před opuštěním skluzu.
+        4. **Větrný limit:** Automatický přesun trati do chráněné vnitřní zátoky, pokud vytrvalé nárazy větru přesáhnou 22 uzlů.
+
+        Projdi si prosím pravidla a hlasuj níže – finální protokol uzavřeme před 1. květnem.
+      tags:
+      - Bezpečnost a závody
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Jako jeden z kapitánů záchranného člunu RIB podporuji všechny čtyři body – **mám ale jednu obavu**: v červnu a červenci máme jen 3 licencované kapitány RIB, takže vyžadovat RIB na *každý* sobotní ranní trénink se 3 okruhovými plachetnicemi by mohlo vést ke zrušení na poslední chvíli, když někdo onemocní. Mohli bychom zkušeným dospělým jachtařům povolit plavbu ve dvojicích v chráněné vnitřní zátoce, když je vítr pod 12 uzlů?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Skvělý praktický postřeh – návrh níže je aktualizovaný tak, aby dospělým posádkám povoloval plavbu ve dvojicích v chráněné vnitřní zátoce pod 12 uzlů, když není k dispozici kapitán RIB, zatímco pro mládežnické tréninky a závody na otevřeném přístavu zůstává RIB povinný. Vyhovuje to tak?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Členské hlasování: Rozdělení $12,000 z fondu klubové flotily a sezóny'
+      description: |
+        Díky úspěšným letním sbírkám při regatách a zdravému letošnímu přebytku máme **$12,000 USD**, které můžeme investovat zpět do klubu na sezónu 2026–27.
+
+        Pět projektů nominovaných členy splnilo naše bezpečnostní a rozpočtová kritéria. Pomocí **rozdělení bodů** níže rozděl svých **6 bodů** mezi priority, na kterých ti nejvíce záleží – dvě nejúspěšnější možnosti budou letos na jaře plně financovány.
+      tags:
+      - Klubová flotila
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Náš sousední přístavní klub nabídl, že se s námi podělí 50/50 o údržbu navijáku na skluzu a rampy, pokud zmodernizujeme sdílené stojany v loděnici – tahle možnost tedy náš rozpočet natáhne ještě víc.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Volba 3 členů výboru (jeden přenosný hlas – STV)
+      details: Seřaď 5 kandidátů podle preference (1. volba, 2. volba atd.). Otevřena jsou tři místa; vyžaduje se 50% kvórum členů.
+      options:
+      - Mei-Ling Zhou (Trénink okruhových plachetnic)
+      - Devon Okafor (Přístav a kotviště)
+      - Priya Nair (Kurzy plachtění pro mládež)
+      - Mateo Silva (Kýlové lodě a logistika)
+      - Hannah Brooks (Společenské akce a noví členové)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Trénink okruhových plachetnic): 1
+          Priya Nair (Kurzy plachtění pro mládež): 2
+          Hannah Brooks (Společenské akce a noví členové): 3
+          Devon Okafor (Přístav a kotviště): 4
+        reason: Skvělá rovnováha mezi tréninkem, rozvojem mládeže a přivítáním nových členů.
+      - person: ryan
+        choice:
+          Mateo Silva (Kýlové lodě a logistika): 1
+          Devon Okafor (Přístav a kotviště): 2
+          Mei-Ling Zhou (Trénink okruhových plachetnic): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Trénink okruhových plachetnic): 1
+          Mateo Silva (Kýlové lodě a logistika): 2
+          Devon Okafor (Přístav a kotviště): 3
+        reason: Loděnice a koordinace tréninků jsou letos hlavní prioritou.
+      - person: sam
+        choice:
+          Priya Nair (Kurzy plachtění pro mládež): 1
+          Hannah Brooks (Společenské akce a noví členové): 2
+          Mei-Ling Zhou (Trénink okruhových plachetnic): 3
+      - person: liam
+        choice:
+          Mateo Silva (Kýlové lodě a logistika): 1
+          Mei-Ling Zhou (Trénink okruhových plachetnic): 2
+          Devon Okafor (Přístav a kotviště): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Společenské akce a noví členové): 1
+          Priya Nair (Kurzy plachtění pro mládež): 2
+          Devon Okafor (Přístav a kotviště): 3
+      - person: devon
+        choice:
+          Devon Okafor (Přístav a kotviště): 1
+          Priya Nair (Kurzy plachtění pro mládež): 2
+          Hannah Brooks (Společenské akce a noví členové): 3
+      - person: priya
+        choice:
+          Priya Nair (Kurzy plachtění pro mládež): 1
+          Mei-Ling Zhou (Trénink okruhových plachetnic): 2
+          Hannah Brooks (Společenské akce a noví členové): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Trénink okruhových plachetnic): 1
+          Devon Okafor (Přístav a kotviště): 2
+          Priya Nair (Kurzy plachtění pro mládež): 3
+    annual_dues_2026:
+      title: 'Návrh: Stanovit roční členské příspěvky na rok 2026–27 na $165 standardně / $75 pro studenty a v tíživé situaci'
+      details: Zvýšit standardní roční členství ze $150 na $165 na pokrytí vyšších poplatků za kotvení v přístavu a pojištění lodí, přičemž snížená sazba $75 pro studenty, seniory a členy v tíživé situaci zůstává beze změny.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Udrží náš provozní rozpočet vyrovnaný bez sahání do rezerv.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: Zachování sazby $75 udrží jachting dostupný.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Návrh: Schválit $2,800 z klubové regatové rezervy na regionální mistrovství (se sponzoringem $2,200)'
+      details: Schválit celkový rozpočet na regatu ve výši $5,000 ($2,200 potvrzený sponzoring od Harbourfront Chandlery + $2,800 z klubové regatové rezervy), včetně 8 × $150 cestovních grantů pro mládež a členy v tíživé situaci (viz přiložené PDF).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Zajistí včasné startovné za zvýhodněnou cenu před páteční uzávěrkou.
+      - person: ryan
+        choice: agree
+        reason: V rezervě zůstane $8,600 – nad naší minimální hranicí $8,000.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Naši mladí jachtaři na okruhových plachetnicích celou zimu tvrdě trénovali.
+      - person: priya
+        choice: agree
+        reason: Díky za zahrnutí 8 cestovních grantů!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Návrh: Přijmout Zimní bezpečnostní a závodní protokol 2026'
+      details: 'Přijmout čtyřbodový zimní protokol: záchranný člun RIB pro všechny tréninky s 3 a více okruhovými plachetnicemi, povinné záchranné vesty a VHF kanál 77 po 16:30, podepsaný záznam odplutí na břehu a přesun do vnitřní zátoky při větru nad 22 uzlů.'
+      revised_details: 'Aktualizováno po zpětné vazbě kapitánů RIB: Přijmout Zimní bezpečnostní protokol 2026 – záchranný člun RIB povinný pro tréninky mládeže a závody na otevřeném přístavu (v chráněné vnitřní zátoce je pro dospělé posádky při větru pod 12 uzlů povolena společná plavba ve dvojicích, pokud není k dispozici kapitán RIB), povinné záchranné vesty a VHF kanál 77, podepsaný záznam odplutí na břehu a přesun do vnitřní zátoky při větru nad 22 uzlů.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Potřebujeme výjimku pro klidnou vodu v chráněné vnitřní zátoce ve dvojicích, aby dospělé posádky nemusely rušit tréninky v 9:00, když jsou ve městě jen 2 kapitáni RIB.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: Aktualizovaná klauzule pro klidnou vodu ve vnitřní zátoce to řeší – rád podpořím!
+    equipment_dot_vote:
+      title: Rozdělení našeho $12,000 fondu na klubovou flotilu a sezónu
+      details: Rozděl svých 6 bodů mezi pět priorit navržených členy níže. Dvě nejlepší priority budou financovány letos na jaře.
+      options:
+      - 2 nové klubové tréninkové plachetnice Optimist a sady plachet
+      - Zastřešený stojan v loděnici a vylepšení navijáku na skluzu (rozdělení nákladů 50/50 se sousedním klubem)
+      - Stipendia na kurzy jachtingu pro mládež a středoškoláky
+      - Servis přívěsného motoru záchranného RIB a ruční VHF vysílačky
+      - Markýza na terasu klubovny a startovní vlajky na regaty
+      votes:
+      - person: jo
+        choice:
+          Stipendia na kurzy jachtingu pro mládež a středoškoláky: 3
+          Servis přívěsného motoru záchranného RIB a ruční VHF vysílačky: 3
+        reason: Bezpečnostní vybavení na prvním místě, a k tomu rozvoj naší mládeže.
+      - person: ryan
+        choice:
+          Zastřešený stojan v loděnici a vylepšení navijáku na skluzu (rozdělení nákladů 50/50 se sousedním klubem): 4
+          Servis přívěsného motoru záchranného RIB a ruční VHF vysílačky: 2
+      - person: mei
+        choice:
+          2 nové klubové tréninkové plachetnice Optimist a sady plachet: 4
+          Stipendia na kurzy jachtingu pro mládež a středoškoláky: 2
+        reason: Nové klubové plachetnice pomohou začátečníkům dostat se hned na vodu.
+      - person: tessa
+        choice:
+          Servis přívěsného motoru záchranného RIB a ruční VHF vysílačky: 4
+          Zastřešený stojan v loděnici a vylepšení navijáku na skluzu (rozdělení nákladů 50/50 se sousedním klubem): 2
+      - person: devon
+        choice:
+          Zastřešený stojan v loděnici a vylepšení navijáku na skluzu (rozdělení nákladů 50/50 se sousedním klubem): 5
+          Stipendia na kurzy jachtingu pro mládež a středoškoláky: 1
+        reason: Rozdělení nákladů 50/50 zdvojnásobí naše peníze.
+      - person: priya
+        choice:
+          Stipendia na kurzy jachtingu pro mládež a středoškoláky: 4
+          2 nové klubové tréninkové plachetnice Optimist a sady plachet: 2
+      - person: hannah
+        choice:
+          Markýza na terasu klubovny a startovní vlajky na regaty: 3
+          Stipendia na kurzy jachtingu pro mládež a středoškoláky: 3
+      - person: mateo
+        choice:
+          2 nové klubové tréninkové plachetnice Optimist a sady plachet: 3
+          Markýza na terasu klubovny a startovní vlajky na regaty: 3
+      - person: liam
+        choice:
+          Servis přívěsného motoru záchranného RIB a ruční VHF vysílačky: 5
+          Zastřešený stojan v loděnici a vylepšení navijáku na skluzu (rozdělení nákladů 50/50 se sousedním klubem): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Do návrhu je doplněna výjimka pro společnou plavbu dospělých posádek na klidné vodě v chráněné vnitřní zátoce (<12 uzlů) – připraveno k další kontrole!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Přesně tak – měním svůj hlas na Souhlasím."
+group:
+  name: Jachtařský klub Všichni na palubu
+  manual_description: |
+    Komunitní jachtařský klub s 210 členy pro okruhové plachetnice, kýlové lodě a kurzy plachtění, vedený zvoleným dobrovolnickým výborem.
+
+    Loomio používáme pro **volby do výboru**, **rozpočty na regaty**, **bezpečnostní protokoly na vodě** a **roční priority klubové flotily**. Než se zapojíš do závodní série, přečti si naše [Stanovy klubu a příručku bezpečnosti](https://example.com/all-hands-handbook).
+profile:
+  jo_introduction: Komodor v Jachtařském klubu Všichni na palubu. Závodník na okruhových plachetnicích, rozhodčí a víkendový jachtař v přístavu.
+  jo_location: Wellingtonský přístav
+extra_tags:
+  boatyard: Loděnice
+  clubhouse_social: Klubovna a akce
+subgroups:
+  committee:
+    name: Výbor
+    description: Zvolený dobrovolnický výbor zajišťující řízení klubu, rozpočty a roční pravidla.
+  race_safety:
+    name: Závodní a bezpečnostní tým
+    description: Rozhodčí, trenéři a kapitáni záchranných člunů RIB spravující rozpis závodů a bezpečnost na vodě.
+  youth_scholarships:
+    name: Stipendia pro mládež
+    description: Podej soukromou žádost o místo v mládežnických kurzech plachtění nebo o cestovní grant na regatu. Tvou žádost si může přečíst pouze stipendijní komise.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Schváleno $2,800 z klubové regatové rezervy spolu se sponzoringem $2,200 od Harbourfront Chandlery. Ryan do pátku uvolní zvýhodněné startovné a 8 cestovních grantů pro mládež.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Přijat Zimní bezpečnostní a závodní protokol 2026 (květen–září), včetně výjimky pro společnou plavbu dospělých posádek v chráněné vnitřní zátoce při větru pod 12 uzlů. Tessa a Liam na konci zimy vyhodnotí záznamy o incidentech a pokrytí čluny RIB.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair a Mateo Silva jsou zvoleni do klubového výboru 2026–28 skotským systémem STV (Droopova kvóta). Jejich dvouleté funkční období začíná 1. května.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Trénink okruhových plachetnic): 1
+      Devon Okafor (Přístav a kotviště): 2
+      Mateo Silva (Kýlové lodě a logistika): 3
+      Priya Nair (Kurzy plachtění pro mládež): 4
+    reason: Silné trenérské vedení a praktická kontinuita provozu loděnice napříč všemi flotilami.
+  thread_navigation_description: |
+    <p>S ubývajícím denním světlem a klesající teplotou vody v přístavu naši rozhodčí a kapitáni záchranných člunů RIB dokončují <strong>Zimní bezpečnostní a závodní protokol</strong> (květen–září).</p>
+    <h2>Pokrytí záchrannými čluny</h2>
+    <p>Potvrdit pokrytí kapitány záchranných člunů RIB pro tréninky mládeže, závody na otevřeném přístavu a tréninky dospělých na klidné vodě ve vnitřní zátoce.</p>
+    <h2>Vybavení a větrné limity</h2>
+    <p>Vyžadovat záchranné vesty, funkční VHF kanál 77 po 16:30, podepsané záznamy odplutí na břehu a automatický přesun do vnitřní zátoky při větru nad 22 uzlů.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Záchranný RIB 2 prošel zkouškou spojení; náhradní ruční VHF vysílačky jsou nabité v loděnici.
+  - actor: mei
+    body: Mladí jachtaři na Optimistech budou od poloviny května končit o 30 minut dříve, abychom byli z vody před soumrakem.
+  - actor: mateo
+    body: Kapitáni kýlových lodí se dohodli, že před vyplutím z mariny zapíšou počet členů posádky do záznamu na břehu.
+  - actor: hannah
+    body: Přidám zimní kontrolní seznam pro záchranné vesty a VHF do uvítacího balíčku pro nové členy.
+  - actor: devon
+    body: Sousední přístavní klub potvrdil, že ve středu večer bude také sledovat VHF kanál 77.
+  - actor: priya
+    body: Rodiče se ptali, zda limit 22 uzlů platí i pro chráněnou vnitřní zátoku – můžeme to ve finálním textu upřesnit?
+  - actor: tessa
+    body: Dobrý postřeh @priya_allhands – tréninky mládeže se přeruší nad 18 uzlů i ve vnitřní zátoce.
+  - actor: ryan
+    body: Náhradní termo nepromokavé vaky a stroboskopická světla jsou pokryty z bezpečnostního rozpočtu na toto čtvrtletí.
+  comment_edit:
+    actor: tessa
+    before: Porada kapitánů začíná v 09:30 v patře loděnice. Přines si prosím registrační číslo své lodě.
+    after: Porada kapitánů začíná v 10:15 v patře loděnice. Přines si prosím registrační číslo své lodě a funkční ruční VHF vysílačku naladěnou na kanál 77.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Můžeš prosím potvrdit rozpis kapitánů záchranných RIB před sobotní večerní poradou?"
+  - actor: ryan
+    body: Do PDF jsou doplněna aktualizovaná čísla regatové rezervy a rozpis cestovních grantů pro mládež.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Můžeš prosím zkontrolovat aktualizovanou klauzuli o vnitřní zátoce, než otevřeme finální hlasování?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Oznámení správce přístavu: dočasné přemístění bóje ve vnitřní zátoce'
+    body: Správa přístavu příští týden kvůli bagrování posouvá značku č. 4 ve vnitřní zátoce o 80 metrů na sever. Měli bychom aktualizovat plán trasy pro středeční večerní rozjížďky?
+manual_polls:
+  sense_check:
+    title: Je návrh Zimního bezpečnostního a závodního protokolu připraven ke schválení výborem?
+    details: |
+      <p>Než otevřeme formální hlasování o bezpečnostních pravidlech na květen až září, chceme udělat rychlý průzkum postojů mezi kapitány, trenéry a rozhodčími.</p>
+      <p>Prohlédni si pravidla pro záchranné čluny RIB, požadavek na VHF kanál 77, zápis odplutí na břehu a větrný limit 22 uzlů. Dej vědět, co je ještě potřeba doladit.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Jasná, praktická pravidla, která může každá flotila dodržovat bez zbytečného papírování.
+    - person: liam
+      icon: abstain
+      reason: Skoro hotovo, ale měli bychom přidat výjimku pro zkušené dospělé posádky na klidné vodě v chráněné vnitřní zátoce, když je nedostatek kapitánů RIB.
+    - person: mei
+      icon: agree
+      reason: Dobře funguje pro mládežnickou flotilu okruhových plachetnic i zimní tréninkové hodiny.
+  advice:
+    title: Výběr lodního mechanika pro servis přívěsných motorů našich záchranných člunů RIB
+    details: |
+      <p>Jako referent pro bezpečnost a loděnici musím do 1. května objednat roční servis obou přívěsných motorů našich záchranných člunů RIB. Před rozhodnutím mezi Harbour Marine a Eastside Outboards žádám o radu.</p>
+      <p>Poděl se prosím o své zkušenosti s jejich <strong>rychlostí vyřízení</strong>, <strong>záručním krytím</strong> a <strong>dostupností náhradních dílů</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine vyřídil RIB 1 loni v zimě do 48 hodin a náhradní oběžná kola má skladem.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards je o $180 levnější, ale Harbour Marine nabízí 12měsíční komerční záruku na díly.
+    - person: mei
+      icon: agree
+      reason: Rychlé vyřízení je nejdůležitější, aby se nemusely rušit sobotní tréninky mládeže.
+  consent:
+    title: Přijetí zimního bezpečnostního a závodního protokolu 2026 (květen–září)
+    details: |
+      <p>Přijmout čtyřbodový zimní bezpečnostní protokol pro období květen–září: záchranný člun RIB na vodě při 3 a více okruhových plachetnicích, záchranné vesty a VHF kanál 77 po 16:30, podepsaný pobřežní deník a přesun do chráněné vnitřní zátoky při 22 uzlech.</p>
+      <p>Protokol platí pro jednu zimní sezónu a v září bude vyhodnocen. Je dostatečně bezpečný na to, abychom ho vyzkoušeli?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Dává rozhodčím jasné limity před setměním.
+    - person: mei
+      icon: agree
+      reason: Dobře pokrývá tréninky mládeže na okruhových plachetnicích.
+    - person: liam
+      icon: disagree
+      reason: 'Námitka: v červnu a červenci máme jen 3 licencované kapitány člunů RIB. Umožněme zkušeným dospělým posádkám společnou plavbu ve dvojicích v chráněné vnitřní zátoce pod 12 uzlů, aby se tréninky nerušily.'
+    - person: jo
+      icon: agree
+      reason: Souhlasím, jakmile doplníme Liamovu výjimku pro dospělé na klidné vodě.
+  consensus:
+    title: Přijetí Kodexu chování a Zásad ochrany mládeže klubu All Hands
+    details: |
+      <p>Tato charta stanovuje společné standardy pro trenéry, rozhodčí, kapitány, rodiče a dobrovolníky při všech klubových aktivitách i venkovních regatách.</p>
+      <p>Protože tyto závazky platí pro každého člena, hledáme před zveřejněním v Klubové příručce konsenzus.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Jasná očekávání, která chrání jak mladé jachtaře, tak dobrovolné trenéry.
+    - person: priya
+      icon: agree
+      reason: Odpovídá národním jachtařským směrnicím pro ochranu mládeže.
+    - person: sam
+      icon: disagree
+      reason: Prosím jmenujme nezávislou kontaktní osobu pro ochranu mládeže mimo trenérský tým, aby se rodiny mohly obrátit na někoho nestranného.
+    - person: hannah
+      icon: agree
+      reason: Podporuji se Samovým doplněním nezávislého kontaktu.
+  choose:
+    title: Která dvě témata potřebují nejvíce času na příští schůzi výboru?
+    details: |
+      <p>Na úterní schůzi výboru máme 45 minut otevřeného programu. Vyber až <strong>dvě témata</strong>, která vyžadují živou diskusi místo asynchronního schválení.</p>
+      <p>Program seřadíme podle nejvíce vybraných témat a předem rozdělíme podklady k prostudování.</p>
+    options:
+    - name: Zimní závodní kalendář
+      meaning: Potvrdit pokrytí rozhodčími a náhradní termíny ve vnitřní zátoce
+    - name: Kritéria stipendií pro mládež
+      meaning: Projít pravidla žádostí a limity cestovních příspěvků
+    - name: Opravy navijáku na skluzu
+      meaning: Porovnat nabídky na sdílený loděniční zdvihák
+    - name: Rozpis pátečního podvečerního grilování
+      meaning: Zorganizovat dobrovolnické směny v kuchyňce na jaro
+    votes:
+    - person: jo
+      choices:
+      - Zimní závodní kalendář
+      - Kritéria stipendií pro mládež
+      reason: Obě témata vyžadují shodu výboru před 1. květnem.
+    - person: ryan
+      choices:
+      - Opravy navijáku na skluzu
+      - Kritéria stipendií pro mládež
+      reason: Nabídky na naviják vyprší příští týden a stipendia ovlivňují rozpočet.
+    - person: tessa
+      choices:
+      - Zimní závodní kalendář
+      - Opravy navijáku na skluzu
+      reason: Rozpis bezpečnosti i práce na skluzu závisí na termínech dodavatele.
+    - person: priya
+      choices:
+      - Kritéria stipendií pro mládež
+      - Zimní závodní kalendář
+      reason: Rodiny potřebují znát termíny stipendií před začátkem školního pololetí.
+    - person: hannah
+      choices:
+      - Rozpis pátečního podvečerního grilování
+      - Zimní závodní kalendář
+      reason: Noví členové spoléhají na rozpis podvečerních setkání.
+  score:
+    title: Ohodnoť kandidátská místa pro jarní meziklubovou regatu
+    details: "<p>Ohodnoť každé místo od <strong>0 (nevhodné)</strong> do <strong>10 (ideální)</strong> podle krytí před větrem, kapacity spouštěcí rampy, parkování pro více přívěsů a přístupu pro diváky.</p>\n"
+    options:
+    - name: Chráněná vnitřní zátoka
+      meaning: Klidná voda, široký klubový skluz, snadný výhled pro diváky
+    - name: Vnější přístavní trať
+      meaning: Čistší vítr pro kýlové lodě, delší přejezd záchranného člunu RIB
+    - name: Marina East Point
+      meaning: Dobré parkování pro přívěsy, omezená travnatá plocha pro takeláž okruhovek
+    - name: Pláž South Cove
+      meaning: Pouze spouštění z pláže, vystaveno jižnímu vlnobití
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: Vnitřní zátoka nabízí nejbezpečnější spouštění pro mládežnické okruhovky i hostující přívěsy.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Vnější přístav má nejlepší vítr pro kýlové lodě, ale vnitřní zátoka vyhovuje všem třídám.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Kratší dojezdové časy záchranných člunů RIB dělají z vnitřní zátoky mnohem bezpečnější místo v jarních poryvech.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: Mládežnická flotila Optimist potřebuje závětří a travnatý prostor na strojení lodí.
+  rank:
+    title: Seřaď tréninkové třídy okruhových plachetnic pro další rozšíření flotily
+    details: "<p>Seřaď tyto čtyři třídy okruhových plachetnic podle preference pro naši klubovou tréninkovou flotilu s ohledem na stabilitu pro začátečníky, dobu strojení, dostupnost náhradních dílů a místo ve stojanech v loděnici.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Dvouposádková, odolný rotačně tvarovaný trup, skvělá pro teenagery i dospělé
+    - name: ILCA / Laser
+      meaning: Jednoposádková olympijská třída, snadné díly, aktivní klubové závodění
+    - name: Optimist
+      meaning: Ideální pro věk 8–13 let, snadno se skládá do stávajících mládežnických stojanů
+    - name: '420'
+      meaning: Výkonná dvouposádková cvičná loď s náročnější takeláží
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: RS Feva propojuje výuku jachtingu pro mládež i dospělé s minimální údržbou trupu.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Největší zájem je teď ze strany dětí ve věku 9–12 let.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Dvouposádkové lodě pomáhají novým členům vyplout s parťákem hned první den.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Odolné trupy a jednoduchá takeláž drží náklady na opravy v loděnici nízko.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Snadné spouštění na vodu i záchrana v zimním větru.
+  allocate_meanings:
+    2 nové klubové tréninkové plachetnice Optimist a sady plachet: Výměna dvou starších začátečnických trupů pro víkendové kurzy jachtingu
+    Zastřešený stojan v loděnici a vylepšení navijáku na skluzu (rozdělení nákladů 50/50 se sousedním klubem): Společná investice, která zdvojnásobí náš klubový příspěvek
+    Stipendia na kurzy jachtingu pro mládež a středoškoláky: Financování 16 semestrálních míst pro místní studenty
+    Servis přívěsného motoru záchranného RIB a ruční VHF vysílačky: Generální oprava motorů záchranných člunů a nákup 4 vodotěsných vysílaček VHF
+    Markýza na terasu klubovny a startovní vlajky na regaty: Přístřešek pro porady a nové vlajky pro rozhodčí
+  time_poll:
+    title: Naplánování předsezónní porady rozhodčích a kapitánů záchranných člunů RIB
+    details: Vyber 90minutové termíny, které ti vyhovují, abychom mohli projít zimní schémata tratí, postupy pro VHF a kontroly záchranných člunů RIB.
+    meeting_name: Předsezónní porada rozhodčích a kapitánů záchranných člunů RIB
+    meeting_location: Klubovna Všichni na palubu — Podkroví loděnice
+    vote_reason: Můžu si vyměnit službu v loděnici, pokud vyhraje čtvrteční večer.
+    outcome_statement: Předsezónní porada rozhodčích a kapitánů záchranných člunů RIB proběhne v Podkroví loděnice. Přines si prosím svou vysílačku VHF a aktuální kapitánský deník.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Zajistí včasné startovné na regatu před páteční uzávěrkou.
+    - person: ryan
+      icon: agree
+      reason: V regatové rezervě zůstane $8,600 — bezpečně nad naším minimem $8,000.
+    - person: jo
+      icon: agree
+      reason: Skvělá rovnováha mezi závodními přihláškami a 8 cestovními granty pro mládež.
+  weighted_voting:
+    title: Schválení zimního rozdělení míst na skluzu a kotvišti
+    details: "<p>Rozdělení zimních stojanů na břehu a kotevních bójí mezi klubové syndikáty kýlových lodí a flotily okruhových plachetnic. Plné syndikáty kýlových lodí mají váhu 2, zástupci flotil okruhových plachetnic mají váhu 1 a pozorovatelé za mládež a společenské členy mají váhu 0.</p>"
+    weights:
+      mateo:
+        title: Zástupce syndikátu kýlových lodí
+        weight: 2
+      jo:
+        title: Komodor klubu (kýlové lodě)
+        weight: 2
+      ryan:
+        title: Pokladník · Flotila okruhových plachetnic
+        weight: 1
+      mei:
+        title: Hlavní trenér · Flotila okruhových plachetnic
+        weight: 1
+      priya:
+        title: Pozorovatel za mládež
+        weight: 0
+      hannah:
+        title: Společenský pozorovatel
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Pokrývá 8% nárůst poplatků za kotvení v marině a pojištění bez nutnosti sahat do rezerv.
+    - person: jo
+      icon: agree
+      reason: Udržuje vyrovnané provozní náklady pro sezónu 2026–27.
+    - person: hannah
+      icon: agree
+      reason: Zachování studentského a sociálního tarifu $75 udržuje jachting dostupný.
+    - person: liam
+      icon: disagree
+      reason: Raději bych rozložení nárůstu o $15 do dvou sezón.
+    - person: tessa
+      icon: agree
+      reason: Rozumná úprava vzhledem k rostoucím nákladům na údržbu loděnice.
+calendar:
+  events:
+    committee_meeting:
+      title: Měsíční schůze výboru
+      location: Klubovna Všichni na palubu & https://meet.example.com/all-hands-committee
+      details: |
+        <p>Měsíční schůze dobrovolnického výboru k projednání rozpočtu na oblastní mistrovství, potvrzení bezpečnostního zajištění zimních večerních rozjížděk a kontrole priorit údržby loděnice.</p>
+        <p><mark>Potvrď prosím svou účast, abychom mohli připravit Podkroví loděnice.</mark> Vzdálení členové se mohou připojit přes odkaz výše.</p>
+        <table><thead><tr><th>Bod programu</th><th>Odpovědná osoba</th></tr></thead><tbody><tr><td>Financování oblastního mistrovství</td><td>Mateo Silva</td></tr><tr><td>Zimní bezpečnostní protokol</td><td>Tessa Korhonen</td></tr><tr><td>Výsledky fondu klubové flotily</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Vedení schůze z Podkroví loděnice.
+      - person: ryan
+        icon: agree
+        reason: Přinesu vytištěný přehled regatové rezervy.
+      - person: tessa
+        icon: agree
+        reason: Potvrzeno — přinesu zimní rozpis člunů RIB.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Připojení online, pokud se vytahování kýlových lodí protáhne.
+      - person: liam
+        icon: disagree
+        reason: Mimo město kvůli pobřežní přeplavbě.
+    twilight_race:
+      title: Zimní večerní rozjížďka č. 1
+      location: Skluz Všichni na palubu a vnitřní přístav
+      details: "<p>Zahajovací závod zimní večerní série. Porada kapitánů v 16:45, výstražný signál v 17:15, kanál VHF 77.</p>"
+    working_bee:
+      title: Předsezónní příprava takeláže a brigáda v loděnici
+      location: Loděnice a skluz Všichni na palubu
+      details: "<p>Kontrola takeláže lodí Optimist, mytí rampy skluzu tlakovou myčkou a kontrola záchranných vest a vysílaček VHF pro záchranné čluny RIB. Grilovaný oběd zajištěn.</p>"
+    open_day:
+      title: 'Den otevřených dveří: Jachting pro mládež'
+      location: Pláž okruhových plachetnic Všichni na palubu
+      details: "<p>Bezplatné 30minutové zkušební plavby pro místní středoškoláky a rodiny pod vedením našeho trenérského týmu.</p>"
+    agm:
+      title: Výroční členská schůze 2026
+      location: Klubovna Všichni na palubu — Hlavní sál
+      details: "<p>Výroční zpráva klubu, výsledky voleb do výboru metodou skotského STV a schválení členských příspěvků na sezónu 2026–27.</p>"
+    subgroup_rib_check:
+      title: Kontrola bezpečnosti a přívěsných motorů záchranných člunů RIB
+      location: Loděnice, stání 2
+      details: "<p>Předzimní spuštění přívěsného motoru, kontrola pojistné šňůry a test vodotěsné vysílačky VHF na kanálu 77 pro kapitány Závodního a bezpečnostního týmu.</p>"
+  outcome_review:
+    title: Schválit obnovení námořního pojištění
+    details: "<p>Obnovit klubové pojištění trupu, odpovědnosti za škodu a záchranného člunu RIB pro sezónu 2026–27.</p>"
+    statement: Námořní pojištění u Harbour Underwriters bylo obnoveno. Před začátkem zimních závodů zkontrolovat ocenění záchranného člunu RIB a spoluúčast.
+  external_calendar:
+    name: Přílivy v přístavu a termínová listina závodů
+    events:
+    - uid: summer-cup
+      name: Letní pohár přístavu
+      location: Vnější přístav
+    - uid: autumn-regatta
+      name: Podzimní meziklubová regata
+      location: Chráněná vnitřní zátoka
+    - uid: winter-series
+      name: Regionální zimní série okruhových plachetnic
+      location: Přístavní jachtařské centrum
+    - uid: spring-opening
+      name: Zahájení jarní sezóny
+      location: Skluz All Hands
+    - uid: tide-1
+      name: Jarní přílivový a plavební závod
+      location: Vjezd do přístavu
+      description: Regionální přístavní závod — kýlové plachetnice All Hands startují v 09:30.
+    - uid: tide-2
+      name: Meziklubový večerní stíhací závod
+      location: Vnitřní přístav
+      description: Společný středeční večerní stíhací závod se sousedními přístavními kluby.
+    - uid: coastal-champs
+      name: Regionální pobřežní mistrovství 2026
+      location: Jachtařský přístav Port Bay
+      description: Dvoudenní regionální mistrovství pro flotily okruhových a kýlových plachetnic.
+templates:
+  discussion_template:
+    name: Žádost o financování regaty
+    description: Standardní šablona pro rozpočty flotilových regat a žádosti o čerpání z rezervy
+    default_title: 'Žádost o financování regaty: [Název akce]'
+    help: Přilož jednostránkový rozpočet v PDF a před otevřením hlasování požádej pokladníka o potvrzení zůstatku rezervy.
+    tag: Regaty a financování
+    body: |
+      <p><strong>Přehled akce a flotily</strong><br>Uveď zúčastněné lodě, počty jachtařů a termíny uzávěrky registrací.</p>
+      <p><strong>Rozpis rozpočtu</strong><br>Zahrň startovné, přepravu přívěsem, palivo pro trenéry/RIB, cestovní granty pro mládež a potvrzená sponzorství.</p>
+      <p><strong>Kontrola pokladníka</strong><br>Potvrď, že čisté čerpání z klubové rezervy na regaty zůstane nad naší nouzovou hranicí $8,000.</p>
+  poll_template:
+    name: Návrh na financování regaty
+    subtitle: Schválení čerpání z klubové rezervy s 50% kvórem a podpisem pokladníka
+    help: Použij tento návrh pro rozpočty regat nad $1,000. Před otevřením hlasování přilož k vláknu přehled rozpočtu v PDF.
+    example_title: 'Návrh: Schválit $[částka] z klubové rezervy na regaty'
+    example_details: |
+      <p><strong>Čistá žádost o čerpání z rezervy</strong><br>Uveď celkový rozpočet, potvrzená sponzorství a čisté čerpání z rezervy na regaty.</p>
+      <p><strong>Kontrola rezervy pokladníkem</strong><br>Potvrď, že zbývající zůstatek zůstane nad hranicí $8,000 pro záchranný člun a kotviště.</p>
+    tag: Regaty a financování
+    options:
+    - name: Souhlasím
+      icon: agree
+      meaning: Schvaluji financování regaty podle rozpočtu
+      prompt: Nějaké podmínky nebo poznámky pro pokladníka?
+    - name: Zdržuji se
+      icon: abstain
+      meaning: Neutrální postoj nebo zdržení se kvůli střetu zájmů
+      prompt: Proč se zdržuješ hlasování?
+    - name: Nesouhlasím
+      icon: disagree
+      meaning: Neschvaluji toto financování v aktuálně navržené podobě
+      prompt: Jaká změna rozpočtu by vyřešila tvou výhradu?
+formatting_showcase:
+  title: 'Jarní regata: bezpečnostní a traťová porada'
+  body_html: |
+    <h2>Přehled trati a bezpečnosti</h2>
+    <p>Všech <strong>18 klubových lodí</strong> vyplouvajících na sobotní regatu se musí zapsat do pobřežního seznamu a sledovat <em>VHF kanál 77</em>. <mark>Při větru nad 22 uzlů platí záložní trať ve vnitřní zátoce.</mark></p>
+    <ul><li>Záchranný RIB 1 zajišťuje mládežnickou trať Optimist</li><li>Záchranný RIB 2 zajišťuje vnější bóji kýlových plachetnic</li></ul>
+    <blockquote><p>Žádná okruhová plachetnice nevypluje bez zkontrolované záchranné vesty a podepsaného počtu členů posádky.</p></blockquote>
+    <table><thead><tr><th>Flotila</th><th>Porada</th><th>První start</th></tr></thead><tbody><tr><td>Mládež Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Kýlové plachetnice</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Potvrdit rezervaci jeřábu na skluzu pro přívěs na více lodí
+    assignee: mateo
+    done: true
+  - text: Zkontrolovat záchranné vesty a ruční vysílačky VHF na záchranném člunu RIB 2
+    assignee: liam
+    done: false
+  - text: Uvolnit cestovní granty pro mládež na regatu
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Faktura za sponzorství od Harbourfront Chandlery
+  existing_body: "<p>Ahoj Ryane — Harbourfront Chandlery potvrdili sponzorství regaty ve výši $2,200. Můžeš prosím zkontrolovat jejich údaje na dokladu pro GST, než aktualizuji vlákno o financování klubu?</p>"
+move_items:
+  side_comment: 'Krátká poznámka bokem, když už řešíme přepravu přívěsem: brzdové lanko dvounápravového lodního přívěsu je potřeba vyměnit před příští měsíční pobřežní výpravou.'
+  new_thread_title: Oprava brzd a tažného zařízení přívěsu na více lodí
+  new_thread_body: "<p>Přesunuto z vlákna o financování regionálního mistrovství, abychom mohli sledovat výměnu brzdového lanka dvounápravového přívěsu a technickou kontrolu zvlášť.</p>"
+translation_example:
+  translated_body: Jako kapitán kýlových plachetnic mohu potvrdit, že čtyři klubové lodě jsou připravené na sobotní regatu a můžeme se podělit o přívěs na více lodí.
+chatbots:
+  webhook_name: Chat Jachtařského klubu Všichni na palubu
+  matrix_name: 'Všichni na palubu Matrix #klubovna'
+  invite_message: Hlasování o financování regaty je otevřené – projdi si prosím přiložené PDF s rozpočtem a odešli svůj hlas do pátku.
+playwright_inputs:
+  search_query: klub
+  at_link_prefix: Projdi si podrobnosti rozpočtu v @
+  at_link_query: regaty
+  comment_draft: Mohu přinést náhradní vysílačky VHF a před sobotou zkontrolovat palivo v záchranném člunu RIB.
+  comment_reply_draft: Díky — přidám výjimku pro klidnou vodu do poznámek k poradě.
+  comment_mention_prefix: 'Můžeš prosím potvrdit čas bezpečnostní instruktáže, '
+  group_mention_prefix: 'Zimní bezpečnostní aktualizace pro '
+  new_group_name: Přístavní jachtařská aliance
+  new_group_description: Koordinace meziklubových regat, sdílených kotvišť a bezpečnostního výcviku napříč přístavem.
+  new_subgroup_name: Závodní a bezpečnostní tým
+  new_subgroup_description: Závodní rozhodčí, trenéři a kormidelníci záchranných člunů RIB spravující rozpis závodů a bezpečnost na vodě.
+  join_request_intro: Jezdím jako člen posádky na kýlové plachetnici ve východní marině a chci se zapojit do středečních večerních závodů a pomoct v závodní komisi.
+  parent_group_invite_message: Výbor prosí všechny členy klubu o kontrolu bezpečnostního protokolu pro zimní závody, než jej od 1. května uzavřeme.
+  guest_invite_message: Oceníme tvou zpětnou vazbu k přístavnímu provozu před konečným schválením sobotní závodní trati.
+  poll_reminder_message: Odevzdej prosím svůj hlas do pátku, abychom mohli uzavřít zimní bezpečnostní protokol.
+  set_title_value: Správce bezpečnosti a loděnice
+  new_thread_title: Rozpis dobrovolníků a bezpečnostní plán pro Jarní regatu
+  new_thread_body: "<p>Pojďme potvrdit závodní rozhodčí, kormidelníky záchranných člunů RIB a pomocníky na skluzu pro Jarní regatu příští měsíc.</p><p>Napiš svou preferovanou dopolední nebo odpolední směnu do komentáře níže.</p>"
+  context_edit_summary: Přidána výjimka pro dvojice dospělých posádek na klidné vodě vnitřního zálivu pod 12 uzlů.
+  task_draft_1: Potvrdit rezervaci jeřábu na skluzu
+  task_draft_2: Zkontrolovat záchranné vesty na záchranném člunu RIB 2
+  new_tag_name: Loděnice
+  vote_reason_draft: Zajistí včasné startovné a garantuje 8 cestovních grantů pro mládež.
+  vote_change_reason: Upravená klauzule pro klidnou vodu ve vnitřním zálivu to řeší — s radostí podporuji!
+  event_form_title: Předsezónní takeláž a brigáda v loděnici
+  event_form_location: Loděnice a skluz Všichni na palubu
+  event_form_details: Zkontrolovat takeláž lodí Optimist, umýt rampu skluzu tlakovou myčkou a otestovat všechny ruční VHF vysílačky před zimními závody.
+  direct_form_title: Faktura za sponzorství od Přístavních jachtařských potřeb
+  direct_form_body: Můžeš prosím zkontrolovat údaje na daňovém dokladu ke sponzorství $2,200, než aktualizuji klubové vlákno o regatě?

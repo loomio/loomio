@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (pl — Polski)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: pl
+base:
+  group:
+    name: Klub Żeglarski Wszystkie Ręce na Pokład
+    description: |
+      Witaj w przykładowej grupie **Klub Żeglarski Wszystkie Ręce na Pokład** — społecznościowym klubie żeglarskim liczącym 210 członków, z flotą łodzi mieczowych i kilowych oraz kursami żeglarskimi, prowadzonym przez wybrany zarząd wolontariuszy.
+
+      Zobacz, jak klub prowadzony przez członków przenosi zatwierdzanie spraw z hałaśliwych czatów grupowych, dzięki czemu comiesięczne spotkania zarządu mogą skupić się na strategii, przeprowadza przejrzyste **wybory do zarządu metodą STV**, zatwierdza budżety regat z jasnym potwierdzeniem skarbnika i zaprasza członków do wspólnego podziału funduszu floty klubowej.
+
+      *Zainspirowane naszymi przyjaciółmi z [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), klubu smoczych łodzi z Wellington, którego zarząd wolontariuszy przeniósł codzienne decyzje do Loomio, aby comiesięczne spotkania dotyczyły przede wszystkim pływania.*
+  tags:
+    start_here: Zacznij tutaj
+    elections_dues: Wybory i składki
+    regatta_funding: Regaty i finanse
+    safety_racing: Bezpieczeństwo i regaty
+    club_fleet: Flota klubowa
+  people:
+    jo:
+      title: Komandor klubu
+    ryan:
+      title: Skarbnik i sponsoring
+    mei:
+      title: Główna trenerka · Flota mieczowa
+    sam:
+      title: Sekretarz klubu
+    tessa:
+      title: Oficer ds. bezpieczeństwa i przystani
+    mateo:
+      title: Kapitan floty kilowej
+    hannah:
+      title: Żeglarstwo rekreacyjne i nowi członkowie
+    devon:
+      title: Łącznik międzyklubowy i portowy
+    priya:
+      title: Prowadząca szkółkę młodzieżową
+    liam:
+      title: Sternik łodzi ratunkowej RIB i sędzia regatowy
+  discussions:
+    welcome_club_guide:
+      title: Witaj w Klubie Żeglarskim Wszystkie Ręce na Pokład — Jak wspólnie podejmujemy decyzje
+      description: |
+        Witaj w **Klubie Żeglarskim Wszystkie Ręce na Pokład** — miejscu dla 210 żeglarzy z naszej młodzieżowej floty Optimist i Laser, środowych wieczornych regat łodzi kilowych oraz weekendowych kursów żeglarskich.
+
+        Przenieśliśmy zarządzanie klubem tutaj z WhatsAppa i wątków e-mailowych, aby comiesięczne spotkania zarządu mogły skupić się na **strategii i doświadczeniach członków**, zamiast odhaczania rutynowych zatwierdzeń.
+
+        ### Jak uczestniczą członkowie
+        - **Wybory i składki:** Coroczne miejsca w zarządzie są obsadzane w wyborach metodą pojedynczego głosu przechodniego (STV), dzięki czemu każda flota ma sprawiedliwą reprezentację.
+        - **Zatwierdzanie regat i budżetów:** Wnioski o finansowanie zawierają przejrzysty budżet w PDF oraz weryfikację rezerw przez skarbnika przed głosowaniem.
+        - **Procedury bezpieczeństwa i regat:** Sędziowie regatowi, trenerzy i sternicy łodzi ratunkowych RIB wspólnie i asynchronicznie dopracowują zasady na wodzie przed ich ostatecznym przyjęciem.
+        - **Coroczny fundusz floty klubowej:** Każdy członek z opłaconą składką otrzymuje 6 punktów w podziale punktów, aby pomóc ustalić priorytety wydatkowania nadwyżki klubowej.
+
+        *Wskazówka:* Możesz odpowiedzieć na dowolny e-mail z powiadomieniem bezpośrednio ze swojej skrzynki odbiorczej albo kliknąć link i oddać głos w kilka sekund na telefonie.
+      tags:
+      - Zacznij tutaj
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Krótkie przypomnienie dla nowych członków: nie musisz być w zarządzie, żeby dodać komentarz lub zaproponować pomysł! Wystarczy oznaczyć `@jo_allhands` lub `@sam_allhands`, jeśli potrzebujesz pomocy w utworzeniu propozycji członkowskiej.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Coroczne wybory do zarządu 2026 (STV) i składki członkowskie
+      description: |
+        Czas na nasze coroczne głosowanie członkowskie! Wszyscy członkowie z opłaconą składką są uprawnieni do głosowania w dwóch poniższych sprawach:
+
+        ### 1. Wybór 3 członków zarządu (pojedynczy głos przechodni — STV)
+        Pięcioro członków zostało zgłoszonych na trzy wolne, dwuletnie miejsca w zarządzie. Ułóż kandydatów w kolejności preferencji (1 = najwyższa). Metoda STV zapewnia zrównoważoną reprezentację naszych flot: mieczowej, kilowej, rekreacyjnej i młodzieżowej.
+
+        - **Mei-Ling Zhou** — Główna trenerka floty mieczowej; skupia się na ścieżkach szkoleniowych i bezpieczeństwie zimowych regat.
+        - **Devon Okafor** — Łącznik portowy; skupia się na wzajemnym korzystaniu z boi cumowniczych i wspólnym dostępie do slipu.
+        - **Priya Nair** — Prowadząca szkółkę młodzieżową; skupia się na szkolnych dniach żeglarstwa i stypendiach młodzieżowych.
+        - **Mateo Silva** — Kapitan floty kilowej; skupia się na logistyce regat i utrzymaniu przystani.
+        - **Hannah Brooks** — Prowadząca żeglarstwo rekreacyjne; skupia się na wsparciu początkujących i piątkowych wieczornych grillach.
+
+        ### 2. Ustalenie rocznych składek członkowskich na sezon 2026–27
+        Ponieważ koszty postoju w marinie i ubezpieczenia morskiego wzrosły o 8%, zarząd proponuje podniesienie standardowej składki rocznej z **$150 do $165**, przy jednoczesnym utrzymaniu **ulgowej składki studenckiej / socjalnej $75** bez zmian.
+      tags:
+      - Wybory i składki
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Świetnie, że utrzymujemy składkę ulgową $75 bez zmian — kilkoro żeglarzy ze studiów mówiło mi, że to właśnie dzięki temu mogli dołączyć do klubu w tym sezonie.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Zgoda! Nawet przy utrzymaniu progu $75 bez zmian podwyżka o $15 w składkach standardowych pokrywa wzrost kosztów postoju i ubezpieczenia z zapasem $1,400."
+    nationals_regatta_funding:
+      title: 'Zatwierdzenie finansowania regat: Regionalne Mistrzostwa Wybrzeża 2026 ($5,000)'
+      description: |
+        Czternaście klubowych łodzi mieczowych i cztery załogi łodzi kilowych (łącznie 46 żeglarzy) zakwalifikowało się do **Regionalnych Mistrzostw Wybrzeża 2026**.
+
+        Zamiast przesyłać sobie tam i z powrotem arkusze kalkulacyjne e-mailem, pełne zestawienie kosztów oraz weryfikację rezerw przez skarbnika załączono powyżej jako 1-stronicowy PDF.
+
+        ### Podsumowanie (USD)
+        | Pozycja | Koszt |
+        | :--- | ---: |
+        | Wpisowe na regaty (14 łodzi mieczowych + 4 łodzie kilowe) | $1,900 |
+        | Transport przyczepą wielołodziową i opłaty za dźwig na slipie | $1,450 |
+        | Paliwo do łodzi trenerskiej i ratunkowej RIB + boje regatowe | $450 |
+        | Dofinansowanie wyjazdu dla młodzieży i osób w trudnej sytuacji (8 × $150) | $1,200 |
+        | **Razem** | **$5,000** |
+        | *Minus potwierdzony sponsoring Harbourfront Chandlery* | *-$2,200* |
+        | **Kwota netto z klubowej rezerwy regatowej** | **$2,800** |
+      tags:
+      - Regaty i finanse
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Weryfikacja skarbnika zakończona: sponsoring $2,200 od Harbourfront Chandlery jest już na naszym koncie, więc pobranie $2,800 pozostawia **$8,600** w rezerwie regatowej — bezpiecznie powyżej naszego minimum $8,000 na awaryjną łódź ratunkową i boje cumownicze.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Super, że 8 dedykowanych grantów wyjazdowych dla młodzieży i osób w trudnej sytuacji zostało wpisanych wprost do budżetu regat, zamiast załatwiać to doraźnie!"
+    winter_safety_policy:
+      title: Zimowe regaty wieczorne i procedura bezpieczeństwa na wodzie (maj–wrzesień)
+      description: |
+        Ponieważ dni są coraz krótsze, a temperatura wody w zatoce spada, nasi sędziowie regatowi i sternicy łodzi ratunkowych RIB dopracowują **Zimową procedurę bezpieczeństwa i regat** (maj–wrzesień).
+
+        ![Klubowy jacht Wszystkie Ręce na Pokład żeglujący o zmierzchu](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Proponowane zasady zimowe
+        1. **Łódź ratunkowa RIB na wodzie** podczas każdych regat klubowych lub treningu, na który wypływają co najmniej 3 łodzie mieczowe.
+        2. **Kamizelki asekuracyjne i sprawne radio VHF na kanale 77** obowiązkowe dla wszystkich łodzi wypływających po 16:30.
+        3. **Podpisany dziennik wyjść na brzegu** (nazwa łodzi, liczba osób w załodze, planowany powrót) przed zejściem ze slipu.
+        4. **Limit wiatru:** Automatyczne przeniesienie trasy na osłoniętą część zatoki, jeśli utrzymujące się szkwały przekraczają 22 węzły.
+
+        Zapoznaj się z propozycją i zagłosuj poniżej — ostateczną procedurę zatwierdzimy przed 1 maja.
+      tags:
+      - Bezpieczeństwo i regaty
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Jako jeden ze sterników łodzi ratunkowej RIB popieram wszystkie cztery punkty — **mam jednak jedną uwagę**: w czerwcu i lipcu mamy tylko 3 uprawnionych sterników RIB, więc wymóg obecności RIB-a na *każdym* sobotnim porannym treningu 3 łodzi mieczowych może powodować odwoływanie zajęć w ostatniej chwili, jeśli ktoś zachoruje. Czy możemy pozwolić doświadczonym dorosłym żeglarzom na wspólne pływanie w parach w osłoniętej części zatoki przy wietrze poniżej 12 węzłów?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Bardzo praktyczna uwaga — poniższa propozycja została zaktualizowana tak, aby dopuszczać wspólne pływanie dorosłych załóg w osłoniętej części zatoki przy wietrze poniżej 12 węzłów, gdy nie ma dostępnego sternika RIB, przy zachowaniu obowiązkowego RIB-a dla zajęć młodzieżowych i regat na otwartej zatoce. Czy tak będzie w porządku?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Głosowanie członków: Podział $12,000 z funduszu floty klubowej i sezonu'
+      description: |
+        Dzięki udanej letniej zbiórce regatowej i dobrej nadwyżce finansowej w tym roku mamy **$12,000 USD**, które możemy zainwestować z powrotem w klub na sezon 2026–27.
+
+        Pięć projektów zgłoszonych przez członków spełniło nasze kryteria bezpieczeństwa i budżetu. Skorzystaj z **podziału punktów** poniżej, aby rozdzielić swoje **6 punktów** między priorytety, które są dla ciebie najważniejsze — dwa najwyżej ocenione projekty zostaną w pełni sfinansowane tej wiosny.
+      tags:
+      - Flota klubowa
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Sąsiedni klub portowy zaproponował podział kosztów konserwacji wyciągarki na slipie i rampy 50/50, jeśli zmodernizujemy wspólne stojaki na przystani — ta opcja pozwala więc wycisnąć z naszego budżetu jeszcze więcej.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Wybór 3 członków zarządu (pojedynczy głos przechodni — STV)
+      details: Ułóż 5 kandydatów w kolejności preferencji (1. wybór, 2. wybór itd.). Do obsadzenia są trzy miejsca; wymagane kworum to 50% członków.
+      options:
+      - Mei-Ling Zhou (Szkolenie floty mieczowej)
+      - Devon Okafor (Port i cumowanie)
+      - Priya Nair (Szkółka młodzieżowa)
+      - Mateo Silva (Łodzie kilowe i logistyka)
+      - Hannah Brooks (Życie klubowe i nowi członkowie)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Szkolenie floty mieczowej): 1
+          Priya Nair (Szkółka młodzieżowa): 2
+          Hannah Brooks (Życie klubowe i nowi członkowie): 3
+          Devon Okafor (Port i cumowanie): 4
+        reason: Dobra równowaga między szkoleniem, rozwojem młodzieży a przyjmowaniem nowych członków.
+      - person: ryan
+        choice:
+          Mateo Silva (Łodzie kilowe i logistyka): 1
+          Devon Okafor (Port i cumowanie): 2
+          Mei-Ling Zhou (Szkolenie floty mieczowej): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Szkolenie floty mieczowej): 1
+          Mateo Silva (Łodzie kilowe i logistyka): 2
+          Devon Okafor (Port i cumowanie): 3
+        reason: Koordynacja przystani i szkolenia to w tym roku główne priorytety.
+      - person: sam
+        choice:
+          Priya Nair (Szkółka młodzieżowa): 1
+          Hannah Brooks (Życie klubowe i nowi członkowie): 2
+          Mei-Ling Zhou (Szkolenie floty mieczowej): 3
+      - person: liam
+        choice:
+          Mateo Silva (Łodzie kilowe i logistyka): 1
+          Mei-Ling Zhou (Szkolenie floty mieczowej): 2
+          Devon Okafor (Port i cumowanie): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Życie klubowe i nowi członkowie): 1
+          Priya Nair (Szkółka młodzieżowa): 2
+          Devon Okafor (Port i cumowanie): 3
+      - person: devon
+        choice:
+          Devon Okafor (Port i cumowanie): 1
+          Priya Nair (Szkółka młodzieżowa): 2
+          Hannah Brooks (Życie klubowe i nowi członkowie): 3
+      - person: priya
+        choice:
+          Priya Nair (Szkółka młodzieżowa): 1
+          Mei-Ling Zhou (Szkolenie floty mieczowej): 2
+          Hannah Brooks (Życie klubowe i nowi członkowie): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Szkolenie floty mieczowej): 1
+          Devon Okafor (Port i cumowanie): 2
+          Priya Nair (Szkółka młodzieżowa): 3
+    annual_dues_2026:
+      title: 'Wniosek: Ustalenie rocznych składek na lata 2026–27 na poziomie $165 (standardowa) / $75 (studencka i ulgowa)'
+      details: Podniesienie standardowej rocznej składki członkowskiej z $150 do $165 w celu pokrycia wzrostu opłat za cumowanie w marinie i ubezpieczenia morskiego, przy zachowaniu bez zmian progu $75 dla studentów, osób uprawnionych do zniżek i w trudnej sytuacji.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Pozwala zrównoważyć budżet operacyjny bez naruszania rezerw.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: Utrzymanie progu $75 sprawia, że żeglarstwo pozostaje dostępne.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Wniosek: Zatwierdzenie $2,800 z Klubowej Rezerwy Regatowej na Mistrzostwa Regionalne (wraz ze sponsoringiem $2,200)'
+      details: Zatwierdzenie łącznego budżetu regatowego w wysokości $5,000 ($2,200 potwierdzonego sponsoringu od Harbourfront Chandlery + $2,800 z Klubowej Rezerwy Regatowej), w tym 8 × $150 na stypendia wyjazdowe dla młodzieży i osób w trudnej sytuacji (zobacz załączony plik PDF).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Gwarantuje niższe wpisowe w ramach wczesnej rejestracji przed piątkowym terminem.
+      - person: ryan
+        choice: agree
+        reason: Zostawia $8,600 w rezerwie — powyżej naszego progu bezpieczeństwa $8,000.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Nasi młodzi żeglarze klas mieczowych ciężko trenowali przez całą zimę.
+      - person: priya
+        choice: agree
+        reason: Dziękujemy za uwzględnienie 8 stypendiów wyjazdowych!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Wniosek: Przyjęcie Zimowego Protokołu Bezpieczeństwa i Regat 2026'
+      details: 'Przyjęcie 4-punktowego protokołu zimowego: łódź asekuracyjna RIB na wszystkich treningach od 3 łodzi mieczowych, obowiązkowe kamizelki ratunkowe i VHF kanał 77 po 16:30, podpisana lista wyjść na wodę oraz przeniesienie zajęć do wewnętrznej zatoki przy wietrze powyżej 22 węzłów.'
+      revised_details: 'Zaktualizowano po uwagach sterników RIB: Przyjęcie Zimowego Protokołu Bezpieczeństwa 2026 — obowiązkowy RIB asekuracyjny na treningach młodzieżowych i regatach na otwartym porcie (dla dorosłych załóg dopuszczalne żeglowanie w parach na osłoniętej wewnętrznej zatoce przy wietrze poniżej 12 węzłów, gdy brak sternika RIB), obowiązkowe kamizelki ratunkowe i VHF kanał 77, podpisana lista wyjść na wodę oraz przeniesienie do wewnętrznej zatoki powyżej 22 węzłów.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Potrzebny jest wyjątek dla żeglowania w parach na spokojnej wodzie w osłoniętej wewnętrznej zatoce, aby dorosłe załogi nie musiały odwoływać treningów o 9:00, gdy w mieście jest tylko 2 sterników RIB.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: Zaktualizowany zapis o spokojnej wodzie w wewnętrznej zatoce rozwiązuje problem — z chęcią popieram!
+    equipment_dot_vote:
+      title: Podział naszego Funduszu Floty i Sezonu Klubowego ($12,000)
+      details: Rozdziel swoje 6 punktów między pięć poniższych priorytetów zgłoszonych przez członków. Dwa najwyżej ocenione priorytety zostaną sfinansowane tej wiosny.
+      options:
+      - 2 nowe klubowe łodzie szkoleniowe Optimist i komplety żagli
+      - Zadaszony stojak na łodzie i modernizacja wyciągarki na slipie (podział kosztów 50/50 z sąsiednim klubem)
+      - Stypendia nauki żeglarstwa dla młodzieży i licealistów
+      - Serwis silnika zaburtowego łodzi asekuracyjnej RIB i ręczne radiotelefony VHF
+      - Markiza na taras budynku klubowego i flagi linii startowej na regaty
+      votes:
+      - person: jo
+        choice:
+          Stypendia nauki żeglarstwa dla młodzieży i licealistów: 3
+          Serwis silnika zaburtowego łodzi asekuracyjnej RIB i ręczne radiotelefony VHF: 3
+        reason: Najpierw sprzęt bezpieczeństwa, a do tego rozwój naszego zaplecza młodzieżowego.
+      - person: ryan
+        choice:
+          Zadaszony stojak na łodzie i modernizacja wyciągarki na slipie (podział kosztów 50/50 z sąsiednim klubem): 4
+          Serwis silnika zaburtowego łodzi asekuracyjnej RIB i ręczne radiotelefony VHF: 2
+      - person: mei
+        choice:
+          2 nowe klubowe łodzie szkoleniowe Optimist i komplety żagli: 4
+          Stypendia nauki żeglarstwa dla młodzieży i licealistów: 2
+        reason: Nowe klubowe łodzie mieczowe pomagają początkującym od razu wyjść na wodę.
+      - person: tessa
+        choice:
+          Serwis silnika zaburtowego łodzi asekuracyjnej RIB i ręczne radiotelefony VHF: 4
+          Zadaszony stojak na łodzie i modernizacja wyciągarki na slipie (podział kosztów 50/50 z sąsiednim klubem): 2
+      - person: devon
+        choice:
+          Zadaszony stojak na łodzie i modernizacja wyciągarki na slipie (podział kosztów 50/50 z sąsiednim klubem): 5
+          Stypendia nauki żeglarstwa dla młodzieży i licealistów: 1
+        reason: Podział kosztów 50/50 podwaja wartość naszych środków.
+      - person: priya
+        choice:
+          Stypendia nauki żeglarstwa dla młodzieży i licealistów: 4
+          2 nowe klubowe łodzie szkoleniowe Optimist i komplety żagli: 2
+      - person: hannah
+        choice:
+          Markiza na taras budynku klubowego i flagi linii startowej na regaty: 3
+          Stypendia nauki żeglarstwa dla młodzieży i licealistów: 3
+      - person: mateo
+        choice:
+          2 nowe klubowe łodzie szkoleniowe Optimist i komplety żagli: 3
+          Markiza na taras budynku klubowego i flagi linii startowej na regaty: 3
+      - person: liam
+        choice:
+          Serwis silnika zaburtowego łodzi asekuracyjnej RIB i ręczne radiotelefony VHF: 5
+          Zadaszony stojak na łodzie i modernizacja wyciągarki na slipie (podział kosztów 50/50 z sąsiednim klubem): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Dodano do wniosku wyjątek dla dorosłych załóg na żeglowanie w parach na spokojnej wodzie w osłoniętej wewnętrznej zatoce (<12 węzłów) — można zerknąć ponownie!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands W punkt — zmieniam swój głos na Zgadzam się."
+group:
+  name: Klub Żeglarski Wszystkie Ręce na Pokład
+  manual_description: |
+    Społecznościowy klub żeglarski liczący 210 członków — pływamy na łodziach mieczowych i kilowych oraz prowadzimy kursy żeglarskie, a wszystkim zarządza wybrany zarząd wolontariuszy.
+
+    Korzystamy z Loomio do **wyborów do zarządu**, **budżetów regatowych**, **procedur bezpieczeństwa na wodzie** oraz **corocznych priorytetów floty klubowej**. Przeczytaj nasz [Statut klubu i podręcznik bezpieczeństwa](https://example.com/all-hands-handbook), zanim dołączysz do cyklu regat.
+profile:
+  jo_introduction: Komandor Klubu Żeglarskiego Wszystkie Ręce na Pokład. Regatowiec na łodziach mieczowych, sędzia regatowy i weekendowy żeglarz zatokowy.
+  jo_location: Zatoka Wellington
+extra_tags:
+  boatyard: Przystań
+  clubhouse_social: Klub i integracja
+subgroups:
+  committee:
+    name: Zarząd
+    description: Wybrany zarząd wolontariuszy koordynujący zarządzanie klubem, budżety i coroczne zasady.
+  race_safety:
+    name: Zespół regatowy i bezpieczeństwa
+    description: Sędziowie regatowi, trenerzy i sternicy łodzi ratunkowych RIB zarządzający kalendarzem regat oraz bezpieczeństwem na wodzie.
+  youth_scholarships:
+    name: Stypendia młodzieżowe
+    description: Złóż poufny wniosek o miejsca na młodzieżowych kursach żeglarskich lub dofinansowanie wyjazdów na regaty. Twoje zgłoszenie może przeczytać tylko komisja stypendialna.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Zatwierdzono $2,800 z Klubowej Rezerwy Regatowej wraz ze sponsoringiem $2,200 od Harbourfront Chandlery. Ryan uruchomi płatności za wczesne wpisowe oraz 8 młodzieżowych stypendiów wyjazdowych do piątku.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Przyjęto Zimowy Protokół Bezpieczeństwa i Regat 2026 (maj–wrzesień), w tym wyjątek <12 węzłów dla dorosłych załóg pływających w parach w osłoniętej wewnętrznej zatoce. Tessa i Liam przejrzą dzienniki zdarzeń oraz obłożenie RIB-ów pod koniec zimy.
+      review_in_days: 150
+    committee_stv_election:
+      statement: 'Do Zarządu Klubu na lata 2026–28 metodą szkockiego STV (kwota Droopa) wybrano: Mei-Ling Zhou, Priya Nair oraz Mateo Silva. Ich dwuletnia kadencja rozpoczyna się 1 maja.'
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Szkolenie floty mieczowej): 1
+      Devon Okafor (Port i cumowanie): 2
+      Mateo Silva (Łodzie kilowe i logistyka): 3
+      Priya Nair (Szkółka młodzieżowa): 4
+    reason: Silne zaplecze trenerskie i praktyczna ciągłość zarządzania przystanią dla wszystkich flot.
+  thread_navigation_description: |
+    <p>Wraz ze skracaniem się dnia i spadkiem temperatury wody w porcie nasi sędziowie regatowi i sternicy łodzi asekuracyjnych RIB finalizują <strong>Zimowy Protokół Bezpieczeństwa i Regat</strong> (maj–wrzesień).</p>
+    <h2>Zabezpieczenie łodzią asekuracyjną</h2>
+    <p>Potwierdzenie dyżurów sterników RIB na treningach młodzieżowych, regatach na otwartym porcie oraz treningach dorosłych na spokojnej wodzie w wewnętrznej zatoce.</p>
+    <h2>Sprzęt i limity wiatrowe</h2>
+    <p>Wymóg noszenia kamizelek ratunkowych, sprawnego radia VHF na kanale 77 po 16:30, podpisanej listy wyjść na wodę oraz automatycznego przeniesienia zajęć do wewnętrznej zatoki powyżej 22 węzłów.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Łódź asekuracyjna RIB 2 przeszła próbę łączności radiowej; zapasowe ręczne VHF-y są naładowane w hangarze.
+  - actor: mei
+    body: Młodzi żeglarze na Optimistach będą kończyć 30 minut wcześniej od połowy maja, aby zejść z wody przed zmrokiem.
+  - actor: mateo
+    body: Sternicy jachtów balastowych zgodzili się wpisywać liczebność załogi na listę wyjść przed opuszczeniem mariny.
+  - actor: hannah
+    body: Dodam zimową listę kontrolną kamizelek ratunkowych i VHF do pakietu powitalnego dla nowych członków.
+  - actor: devon
+    body: Sąsiedni klub portowy potwierdził, że w środowe wieczory również będzie prowadzić nasłuch na kanale 77 VHF.
+  - actor: priya
+    body: Rodzice pytali, czy limit 22 węzłów dotyczy też osłoniętej wewnętrznej zatoki — czy możemy to doprecyzować w ostatecznej wersji?
+  - actor: tessa
+    body: Słuszna uwaga @priya_allhands — treningi młodzieżowe będą wstrzymywane powyżej 18 węzłów nawet w wewnętrznej zatoce.
+  - actor: ryan
+    body: Zapasowe worki wodoszczelne termiczne i światła stroboskopowe są pokryte z budżetu bezpieczeństwa na ten kwartał.
+  comment_edit:
+    actor: tessa
+    before: Odprawa sterników zaczyna się o 09:30 na piętrze hangaru. Zabierz ze sobą numer rejestracyjny łodzi.
+    after: Odprawa sterników zaczyna się o 10:15 na piętrze hangaru. Zabierz ze sobą numer rejestracyjny łodzi oraz sprawny ręczny radiotelefon VHF ustawiony na kanał 77.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Czy możesz potwierdzić grafik sterników RIB przed sobotnią odprawą wieczorną?"
+  - actor: ryan
+    body: Zaktualizowane kwoty Rezerwy Regatowej i podział młodzieżowych stypendiów wyjazdowych zostały dodane do pliku PDF.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Czy możesz przejrzeć zaktualizowany zapis o wewnętrznej zatoce przed otwarciem ostatecznego głosowania?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Komunikat kapitanatu portu: tymczasowe przesunięcie boi w wewnętrznej zatoce'
+    body: 'Zarząd portu przesuwa w przyszłym tygodniu boję #4 w wewnętrznej zatoce o 80 metrów na północ z powodu prac pogłębiarskich. Czy powinniśmy zaktualizować środową trasę regat wieczornych?'
+manual_polls:
+  sense_check:
+    title: Czy projekt Zimowego Protokołu Bezpieczeństwa i Regat jest gotowy do zatwierdzenia przez zarząd?
+    details: |
+      <p>Zanim otworzymy formalne głosowanie nad zasadami bezpieczeństwa na okres maj–wrzesień, chcemy przeprowadzić szybkie sondowanie nastrojów wśród sterników, trenerów i sędziów regatowych.</p>
+      <p>Przejrzyj zasady dotyczące łodzi asekuracyjnej RIB, wymóg kanału 77 VHF, wpisywanie wyjść na listę oraz limit wiatru 22 węzłów. Daj znać, co jeszcze wymaga dopracowania.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Jasne, praktyczne zasady, których każda flota może przestrzegać bez dodatkowej papierkowej roboty.
+    - person: liam
+      icon: abstain
+      reason: Blisko, ale warto dodać wyjątek dla doświadczonych dorosłych załóg na spokojną wodę w osłoniętej wewnętrznej zatoce, gdy brakuje sterników RIB.
+    - person: mei
+      icon: agree
+      reason: Świetnie sprawdza się dla młodzieżowej floty mieczowej i zimowych godzin treningów.
+  advice:
+    title: Wybierz mechanika morskiego do serwisu silników zaburtowych naszych łodzi ratowniczych RIB
+    details: |
+      <p>Jako osoba odpowiedzialna za bezpieczeństwo i przystań muszę zarezerwować coroczny serwis obu silników zaburtowych naszych łodzi ratowniczych RIB przed 1 maja. Proszę o poradę przed wyborem między Harbour Marine a Eastside Outboards.</p>
+      <p>Podziel się swoimi doświadczeniami dotyczącymi ich <strong>czasu realizacji</strong>, <strong>zakresu gwarancji</strong> oraz <strong>dostępności części</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine wykonało serwis RIB 1 w 48 godzin zeszłej zimy i ma zapasowe wirniki na stanie.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards jest o $180 tańsze, ale Harbour Marine daje 12-miesięczną gwarancję komercyjną na części.
+    - person: mei
+      icon: agree
+      reason: Szybki czas realizacji jest najważniejszy, żeby sobotnie zajęcia młodzieżowe nie zostały odwołane.
+  consent:
+    title: Przyjęcie zimowego protokołu bezpieczeństwa i regat na 2026 rok (maj–wrzesień)
+    details: |
+      <p>Przyjęcie czteropunktowego zimowego protokołu bezpieczeństwa na okres maj–wrzesień: łódź ratownicza RIB na wodzie przy 3 lub więcej łodziach mieczowych, kamizelki asekuracyjne i kanał VHF 77 po 16:30, podpisany dziennik wyjść na brzegu oraz przeniesienie do osłoniętej zatoki wewnętrznej przy wietrze od 22 węzłów.</p>
+      <p>Protokół obowiązuje przez jeden sezon zimowy i zostanie poddany przeglądowi we wrześniu. Czy jest wystarczająco bezpieczny, aby go wypróbować?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Daje sędziom regatowym jasne progi przed zapadnięciem zmroku.
+    - person: mei
+      icon: agree
+      reason: Dobrze zabezpiecza nasze młodzieżowe treningi na łodziach mieczowych.
+    - person: liam
+      icon: disagree
+      reason: 'Sprzeciw: w czerwcu i lipcu mamy tylko 3 licencjonowanych sterników RIB. Pozwólmy doświadczonym dorosłym załogom na wspólne pływanie w parach w osłoniętej zatoce wewnętrznej przy wietrze poniżej 12 węzłów, żeby nie odwoływać treningów.'
+    - person: jo
+      icon: agree
+      reason: Popieram po dodaniu wyjątku dla dorosłych na spokojnej wodzie, który proponuje Liam.
+  consensus:
+    title: Przyjęcie Kodeksu postępowania i Polityki ochrony młodzieży All Hands
+    details: |
+      <p>Ten dokument określa wspólne standardy dla trenerów, sędziów regatowych, sterników, rodziców i wolontariuszy podczas wszystkich zajęć klubowych oraz regat wyjazdowych.</p>
+      <p>Ponieważ te zobowiązania dotyczą każdego członka, dążymy do konsensusu przed opublikowaniem ich w Podręczniku klubu.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Jasne zasady, które chronią zarówno młodych żeglarzy, jak i trenerów-wolontariuszy.
+    - person: priya
+      icon: agree
+      reason: Zgodne z krajowymi wytycznymi żeglarskimi dotyczącymi ochrony młodzieży.
+    - person: sam
+      icon: disagree
+      reason: Wskażmy proszę niezależną osobę kontaktową ds. ochrony młodzieży spoza zespołu trenerskiego, aby rodziny miały neutralną osobę, do której mogą się zwrócić.
+    - person: hannah
+      icon: agree
+      reason: Popieram z uzupełnieniem o niezależną osobę kontaktową, które proponuje Sam.
+  choose:
+    title: Które dwa tematy wymagają najwięcej czasu na przyszłotygodniowym spotkaniu zarządu?
+    details: |
+      <p>Mamy 45 minut otwartego czasu w agendzie wtorkowego spotkania zarządu. Wybierz maksymalnie <strong>dwa tematy</strong>, które wymagają dyskusji na żywo zamiast zatwierdzenia asynchronicznego.</p>
+      <p>Ułożymy agendę według najwyżej ocenionych wyborów i wcześniej rozdamy materiały do zapoznania się.</p>
+    options:
+    - name: Zimowy kalendarz regat
+      meaning: Potwierdzenie dyżurów sędziów regatowych i zapasowych terminów w zatoce wewnętrznej
+    - name: Kryteria stypendiów młodzieżowych
+      meaning: Przegląd zasad składania wniosków i limitów dotacji na wyjazdy
+    - name: Naprawa wyciągarki na slipie
+      meaning: Porównanie ofert na naprawę wspólnego podnośnika w przystani
+    - name: Grafik piątkowego grilla o zmierzchu
+      meaning: Koordynacja dyżurów wolontariuszy w kambuzie na wiosnę
+    votes:
+    - person: jo
+      choices:
+      - Zimowy kalendarz regat
+      - Kryteria stypendiów młodzieżowych
+      reason: Oba tematy wymagają uzgodnienia w zarządzie przed 1 maja.
+    - person: ryan
+      choices:
+      - Naprawa wyciągarki na slipie
+      - Kryteria stypendiów młodzieżowych
+      reason: Oferty na wyciągarkę wygasają w przyszłym tygodniu, a stypendia wpływają na budżet.
+    - person: tessa
+      choices:
+      - Zimowy kalendarz regat
+      - Naprawa wyciągarki na slipie
+      reason: Zarówno grafik bezpieczeństwa, jak i prace na slipie zależą od terminów wykonawcy.
+    - person: priya
+      choices:
+      - Kryteria stypendiów młodzieżowych
+      - Zimowy kalendarz regat
+      reason: Rodziny potrzebują terminów stypendiów przed rozpoczęciem semestru szkolnego.
+    - person: hannah
+      choices:
+      - Grafik piątkowego grilla o zmierzchu
+      - Zimowy kalendarz regat
+      reason: Nowi członkowie polegają na harmonogramie piątkowych spotkań.
+  score:
+    title: Oceń proponowane lokalizacje na Wiosenne Regaty Międzyklubowe
+    details: "<p>Oceń każdą lokalizację w skali od <strong>0 (nieodpowiednia)</strong> do <strong>10 (idealna)</strong> pod kątem osłony od wiatru, przepustowości slipu, miejsc parkingowych dla przyczep wielołodziowych oraz dostępu dla widzów.</p>\n"
+    options:
+    - name: Osłonięta Zatoka Wewnętrzna
+      meaning: Spokojna woda, szeroki slip klubowy, łatwy dostęp dla widzów
+    - name: Trasa na Zewnętrznym Porcie
+      meaning: Czystszy wiatr dla jachtów kilowych, dłuższy dopływ łodzi RIB
+    - name: Marina East Point
+      meaning: Dobry parking dla przyczep, ograniczony trawnik do taklowania łodzi mieczowych
+    - name: Plaża South Cove
+      meaning: Wodowanie wyłącznie z plaży, odsłonięta na południową falę
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: Zatoka Wewnętrzna zapewnia najbezpieczniejsze wodowanie zarówno dla młodzieżowych łodzi mieczowych, jak i przyczep gości.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Zewnętrzny Port ma najlepszy wiatr dla jachtów kilowych, choć Zatoka Wewnętrzna sprawdza się dla wszystkich flot.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Krótszy czas reakcji łodzi ratowniczych RIB sprawia, że Zatoka Wewnętrzna jest znacznie bezpieczniejsza przy wiosennych szkwałach.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: Młodzieżowa flota Optimist potrzebuje osłony i miejsca na trawniku do taklowania.
+  rank:
+    title: Ułóż w rankingu klasy łodzi szkoleniowych do kolejnej rozbudowy floty
+    details: "<p>Ułóż te cztery klasy łodzi mieczowych w kolejności preferencji dla naszej klubowej floty szkoleniowej, biorąc pod uwagę stabilność dla początkujących, czas taklowania, dostępność części zamiennych oraz miejsce na stojakach w przystani.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Dwuosobowa, wytrzymały kadłub formowany rotacyjnie, świetna dla nastolatków i dorosłych
+    - name: ILCA / Laser
+      meaning: Jednoosobowa klasa olimpijska, łatwy dostęp do części, aktywne regaty klubowe
+    - name: Optimist
+      meaning: Idealna dla dzieci w wieku 8–13 lat, wygodnie mieści się na obecnych stojakach młodzieżowych
+    - name: '420'
+      meaning: Wyczynowa dwuosobowa łódź treningowa, bardziej złożone olinowanie
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: RS Feva łączy naukę żeglowania dla młodzieży i dorosłych przy minimalnej konserwacji kadłuba.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Największe zapotrzebowanie jest teraz wśród 9–12-latków.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Łodzie dwuosobowe pomagają nowym członkom żeglować w parze od pierwszego dnia.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Wytrzymałe kadłuby i proste olinowanie ograniczają naprawy w stoczni.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Łatwe do wodowania i akcji ratunkowych przy zimowym wietrze.
+  allocate_meanings:
+    2 nowe klubowe łodzie szkoleniowe Optimist i komplety żagli: Wymiana dwóch wysłużonych kadłubów dla początkujących na weekendowe kursy żeglarstwa
+    Zadaszony stojak na łodzie i modernizacja wyciągarki na slipie (podział kosztów 50/50 z sąsiednim klubem): Wspólna inwestycja, która podwaja wkład naszego klubu
+    Stypendia nauki żeglarstwa dla młodzieży i licealistów: Sfinansowanie 16 miejsc semestralnych dla lokalnych uczniów
+    Serwis silnika zaburtowego łodzi asekuracyjnej RIB i ręczne radiotelefony VHF: Remont silników łodzi asekuracyjnych i zakup 4 wodoodpornych radiotelefonów VHF
+    Markiza na taras budynku klubowego i flagi linii startowej na regaty: Zadaszenie na odprawy i nowe flagi dla komisji regatowej
+  time_poll:
+    title: Zaplanuj przedsezonową odprawę sędziów regatowych i sterników łodzi RIB
+    details: Wybierz pasujące Ci 90-minutowe terminy, abyśmy mogli omówić zimowe trasy regatowe, procedury VHF i kontrole ratowniczych łodzi RIB.
+    meeting_name: Przedsezonowa odprawa sędziów regatowych i sterników łodzi RIB
+    meeting_location: Dom Klubowy Wszystkie Ręce na Pokład — Antresola Hangaru
+    vote_reason: Mogę zamienić się dyżurem w stoczni, jeśli czwartkowy wieczór okaże się najpopularniejszym terminem.
+    outcome_statement: Przedsezonowa odprawa sędziów regatowych i sterników łodzi RIB odbędzie się na Antresoli Hangaru. Zabierz ze sobą radiotelefon VHF i aktualny dziennik sternika.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Gwarantuje niższe wpisowe na regaty przed piątkowym terminem.
+    - person: ryan
+      icon: agree
+      reason: Pozostawia $8,600 w Rezerwie Regatowej — bezpiecznie powyżej naszego progu $8,000.
+    - person: jo
+      icon: agree
+      reason: Świetna równowaga między startami w regatach a 8 stypendiami wyjazdowymi dla młodzieży.
+  weighted_voting:
+    title: Zatwierdź zimowy podział miejsc na slipie i bojach cumowniczych
+    details: "<p>Podział zimowych miejsc postojowych na placu oraz boi cumowniczych między syndykaty jachtów kilowych a floty mieczowe. Pełne syndykaty jachtów kilowych mają wagę 2, przedstawiciele flot mieczowych wagę 1, a obserwatorzy młodzieżowi i towarzyszący wagę 0.</p>"
+    weights:
+      mateo:
+        title: Przedstawiciel syndykatu jachtów kilowych
+        weight: 2
+      jo:
+        title: Komandor klubu (jachty kilowe)
+        weight: 2
+      ryan:
+        title: Skarbnik · Flota mieczowa
+        weight: 1
+      mei:
+        title: Główny trener · Flota mieczowa
+        weight: 1
+      priya:
+        title: Obserwator młodzieżowy
+        weight: 0
+      hannah:
+        title: Obserwator towarzyszący
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Pokrywa 8% wzrostu opłat za postój w marinie i ubezpieczenie bez naruszania rezerw.
+    - person: jo
+      icon: agree
+      reason: Utrzymuje zrównoważone koszty operacyjne na sezon 2026–27.
+    - person: hannah
+      icon: agree
+      reason: Ochrona progu $75 dla studentów i osób w trudnej sytuacji utrzymuje dostępność żeglarstwa.
+    - person: liam
+      icon: disagree
+      reason: Lepiej byłoby rozłożyć podwyżkę o $15 na dwa sezony.
+    - person: tessa
+      icon: agree
+      reason: Rozsądna korekta wobec rosnących kosztów utrzymania stoczni.
+calendar:
+  events:
+    committee_meeting:
+      title: Comiesięczne posiedzenie zarządu
+      location: Dom Klubowy Wszystkie Ręce na Pokład i https://meet.example.com/all-hands-committee
+      details: |
+        <p>Comiesięczne spotkanie wolontariuszy zarządu poświęcone przeglądowi budżetu Mistrzostw Regionalnych, potwierdzeniu zimowej asekuracji regat wieczornych oraz sprawdzeniu priorytetów konserwacji w stoczni.</p>
+        <p><mark>Potwierdź swoją obecność, abyśmy mogli przygotować Antresolę Hangaru.</mark> Członkowie zdalni mogą dołączyć przez powyższy link.</p>
+        <table><thead><tr><th>Punkt obrad</th><th>Osoba odpowiedzialna</th></tr></thead><tbody><tr><td>Finansowanie Mistrzostw Regionalnych</td><td>Mateo Silva</td></tr><tr><td>Zimowy protokół bezpieczeństwa</td><td>Tessa Korhonen</td></tr><tr><td>Wyniki Funduszu Floty Klubowej</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Prowadzę spotkanie z Antresoli Hangaru.
+      - person: ryan
+        icon: agree
+        reason: Przyniosę wydrukowane podsumowanie Rezerwy Regatowej.
+      - person: tessa
+        icon: agree
+        reason: Potwierdzam — przyniosę zimowy grafik łodzi RIB.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Dołączę online, jeśli wyciąganie jachtów kilowych się przeciągnie.
+      - person: liam
+        icon: disagree
+        reason: Nieobecność z powodu rejsu dostawczego wzdłuż wybrzeża.
+    twilight_race:
+      title: 'Zimowe Regaty Wieczorne #1'
+      location: Slip Wszystkie Ręce na Pokład i Zatoka Wewnętrzna
+      details: "<p>Wyścig otwierający serię zimowych regat wieczornych. Odprawa sterników o 16:45, sygnał ostrzeżenia o 17:15, kanał VHF 77.</p>"
+    working_bee:
+      title: Przedsezonowe taklowanie i prace społeczne w stoczni
+      location: Stocznia i Slip Wszystkie Ręce na Pokład
+      details: "<p>Sprawdzenie olinowania Optimistów, mycie ciśnieniowe rampy slipu oraz przegląd kamizelek ratunkowych i radiotelefonów VHF na łodziach RIB. Zapewniamy lunch z grilla.</p>"
+    open_day:
+      title: Dzień Otwarty Nauki Żeglarstwa dla Młodzieży
+      location: Plaża Łodzi Mieczowych Wszystkie Ręce na Pokład
+      details: "<p>Bezpłatne 30-minutowe rejsy próbne dla lokalnych licealistów i rodzin, prowadzone przez nasz zespół trenerski.</p>"
+    agm:
+      title: Walne Zgromadzenie 2026
+      location: Dom Klubowy Wszystkie Ręce na Pokład — Sala Główna
+      details: "<p>Roczne sprawozdanie klubu, wyniki wyborów do zarządu metodą szkockiego STV oraz zatwierdzenie składek członkowskich na sezon 2026–27.</p>"
+    subgroup_rib_check:
+      title: Przegląd bezpieczeństwa i silników zaburtowych łodzi RIB
+      location: Stanowisko 2 w Stoczni
+      details: "<p>Przedzimowe uruchomienie silnika zaburtowego, sprawdzenie zrywki oraz test wodoodpornego radia na kanale VHF 77 dla sterników Zespołu Regat i Bezpieczeństwa.</p>"
+  outcome_review:
+    title: Zatwierdź odnowienie ubezpieczenia morskiego
+    details: "<p>Odnów klubowe ubezpieczenie kadłubów, OC oraz łodzi ratunkowej RIB na sezon 2026–27.</p>"
+    statement: Odnowiono ubezpieczenie morskie w Harbour Underwriters. Przed rozpoczęciem regat zimowych zweryfikuj wycenę łodzi ratunkowej RIB i udział własny.
+  external_calendar:
+    name: Pływy w porcie i terminarz regat
+    events:
+    - uid: summer-cup
+      name: Letni Puchar Portu
+      location: Port Zewnętrzny
+    - uid: autumn-regatta
+      name: Jesienne Regaty Międzyklubowe
+      location: Osłonięta Zatoka Wewnętrzna
+    - uid: winter-series
+      name: Regionalna Zimowa Seria Mieczówek
+      location: Portowe Centrum Żeglarskie
+    - uid: spring-opening
+      name: Otwarcie Sezonu Wiosennego
+      location: Slip All Hands
+    - uid: tide-1
+      name: Wiosenny Wyścig Wysokiej Wody i Kanału
+      location: Wejście do Portu
+      description: Regionalne regaty portowe — jachty balastowe All Hands startują o 09:30.
+    - uid: tide-2
+      name: Międzyklubowy Wyścig Pościgowy o Zmierzchu
+      location: Port Wewnętrzny
+      description: Wspólny środowy wyścig pościgowy o zmierzchu z sąsiednimi klubami portowymi.
+    - uid: coastal-champs
+      name: Regionalne Mistrzostwa Przybrzeżne 2026
+      location: Basen Jachtowy Port Bay
+      description: Dwudniowe mistrzostwa regionalne dla flot mieczówek i jachtów balastowych.
+templates:
+  discussion_template:
+    name: Wniosek o dofinansowanie regat
+    description: Standardowy szablon do budżetów regatowych floty i wniosków o środki z rezerwy
+    default_title: 'Wniosek o dofinansowanie regat: [Nazwa wydarzenia]'
+    help: Załącz jednostronicowy budżet w PDF i poproś skarbnika o potwierdzenie stanu rezerwy przed otwarciem głosowania.
+    tag: Regaty i finanse
+    body: |
+      <p><strong>Podsumowanie wydarzenia i floty</strong><br>Wymień startujące łodzie, liczbę żeglarzy oraz terminy rejestracji.</p>
+      <p><strong>Zestawienie budżetu</strong><br>Uwzględnij wpisowe, transport przyczepą, paliwo do motorówki trenerskiej/RIB, granty wyjazdowe dla młodzieży oraz potwierdzone sponsoringi.</p>
+      <p><strong>Weryfikacja skarbnika</strong><br>Potwierdź, że kwota netto pobrana z Klubowej Rezerwy Regatowej pozostawi saldo powyżej progu bezpieczeństwa $8,000.</p>
+  poll_template:
+    name: Wniosek o finansowanie regat
+    subtitle: Zatwierdź wydatki z rezerwy klubowej przy kworum 50% i akceptacji skarbnika
+    help: Użyj tego wniosku dla budżetów regatowych powyżej $1,000. Załącz podsumowanie budżetu w PDF do wątku przed otwarciem głosowania.
+    example_title: 'Wniosek: Zatwierdź $[kwota] z Klubowej Rezerwy Regatowej'
+    example_details: |
+      <p><strong>Wniosek netto z rezerwy</strong><br>Podaj całkowity budżet, potwierdzone sponsoringi oraz kwotę netto z Rezerwy Regatowej.</p>
+      <p><strong>Weryfikacja rezerwy przez skarbnika</strong><br>Potwierdź, że pozostałe saldo przekracza próg $8,000 na łódź ratunkową i cumowiska.</p>
+    tag: Regaty i finanse
+    options:
+    - name: Zgadzam się
+      icon: agree
+      meaning: Zatwierdź dofinansowanie regat zgodnie z budżetem
+      prompt: Czy masz uwagi lub warunki dla skarbnika?
+    - name: Wstrzymuję się
+      icon: abstain
+      meaning: Stanowisko neutralne lub wyłączenie się z powodu konfliktu interesów
+      prompt: Dlaczego się wstrzymujesz?
+    - name: Nie zgadzam się
+      icon: disagree
+      meaning: Nie zatwierdzaj tego finansowania w obecnej formie
+      prompt: Jaka zmiana w budżecie rozwiałaby Twoje wątpliwości?
+formatting_showcase:
+  title: Odprawa bezpieczeństwa i trasy — Regaty Wiosenne
+  body_html: |
+    <h2>Podsumowanie trasy i bezpieczeństwa</h2>
+    <p>Wszystkie <strong>18 łodzi klubowych</strong> schodzących na wodę w sobotnich regatach musi wpisać się na listę brzegową i prowadzić nasłuch na <em>kanale VHF 77</em>. <mark>Powyżej 22 węzłów obowiązuje zapasowa trasa w zatoce wewnętrznej.</mark></p>
+    <ul><li>Łódź ratunkowa RIB 1 zabezpiecza trasę młodzieżową Optimist</li><li>Łódź ratunkowa RIB 2 zabezpiecza zewnętrzny znak dla jachtów balastowych</li></ul>
+    <blockquote><p>Żadna mieczówka nie wypływa bez sprawdzonej kamizelki asekuracyjnej i podpisanego stanu osobowego załogi.</p></blockquote>
+    <table><thead><tr><th>Flota</th><th>Odprawa</th><th>Pierwszy start</th></tr></thead><tbody><tr><td>Młodzieżowa Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Jachty balastowe</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Potwierdź rezerwację dźwigu na slipie dla przyczepy wielołodziowej
+    assignee: mateo
+    done: true
+  - text: Sprawdź kamizelki ratunkowe i radiotelefony VHF na łodzi ratunkowej RIB 2
+    assignee: liam
+    done: false
+  - text: Wypłać młodzieżowe granty wyjazdowe na regaty
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Faktura sponsorska Harbourfront Chandlery
+  existing_body: "<p>Cześć Ryan — Harbourfront Chandlery potwierdziło sponsoring regat na kwotę $2,200. Czy możesz sprawdzić ich dane na rachunku GST, zanim zaktualizuję klubowy wątek finansowy?</p>"
+move_items:
+  side_comment: 'Krótka uwaga na marginesie, skoro mówimy o transporcie: linka hamulca w dwuosiowej przyczepie podłodziowej wymaga wymiany przed przyszłomiesięcznym wyjazdem nad morze.'
+  new_thread_title: Naprawa hamulca i zaczepu przyczepy wielołodziowej
+  new_thread_body: "<p>Przeniesiono z wątku o finansowaniu Mistrzostw Regionalnych, aby osobno śledzić wymianę linki hamulca i przegląd techniczny przyczepy dwuosiowej.</p>"
+translation_example:
+  translated_body: Jako kapitan floty balastowej potwierdzam, że cztery łodzie klubowe są gotowe na sobotnie regaty i możemy wspólnie skorzystać z przyczepy wielołodziowej.
+chatbots:
+  webhook_name: Czat Klubu Żeglarskiego Wszystkie Ręce na Pokład
+  matrix_name: 'Wszystkie Ręce na Pokład Matrix #klub'
+  invite_message: Głosowanie nad finansowaniem regat jest już otwarte — zapoznaj się z załączonym budżetem w PDF i oddaj swój głos do piątku.
+playwright_inputs:
+  search_query: regat
+  at_link_prefix: Sprawdź szczegóły budżetu w @
+  at_link_query: regat
+  comment_draft: Mogę przynieść zapasowe radia VHF i sprawdzić paliwo w łodzi ratunkowej RIB przed sobotą.
+  comment_reply_draft: Dzięki — dopiszę wyjątek dotyczący spokojnej wody do notatek z odprawy.
+  comment_mention_prefix: 'Czy możesz potwierdzić godzinę odprawy bezpieczeństwa, '
+  group_mention_prefix: 'Aktualizacja bezpieczeństwa zimowego dla '
+  new_group_name: Związek Żeglarski Portu
+  new_group_description: Organizacja regat międzyklubowych, wspólnych cumowisk i szkoleń z bezpieczeństwa w całym porcie.
+  new_subgroup_name: Zespół Regat i Bezpieczeństwa
+  new_subgroup_description: Sędziowie regatowi, trenerzy i sternicy łodzi ratowniczych RIB zarządzający harmonogramem wyścigów i bezpieczeństwem na wodzie.
+  join_request_intro: Pływam jako załogant na jachcie kilowym ze wschodniej mariny i chcę dołączyć do środowych regat wieczornych oraz pomóc w komisji regatowej.
+  parent_group_invite_message: Zarząd prosi wszystkich członków klubu o zapoznanie się z procedurą bezpieczeństwa regat zimowych, zanim zatwierdzimy ją na 1 maja.
+  guest_invite_message: Będziemy wdzięczni za uwagi dotyczące ruchu w porcie przed ostatecznym wyznaczeniem sobotniej trasy regat.
+  poll_reminder_message: Oddaj swój głos przed piątkiem, abyśmy mogli zatwierdzić procedurę bezpieczeństwa na zimę.
+  set_title_value: Oficer ds. bezpieczeństwa i przystani
+  new_thread_title: Grafik wolontariuszy i plan bezpieczeństwa na Regaty Wiosenne
+  new_thread_body: "<p>Potwierdźmy sędziów regatowych, sterników łodzi ratowniczych RIB oraz pomocników przy slipowaniu na przyszłomiesięczne Regaty Wiosenne.</p><p>Dodaj w komentarzu poniżej preferowaną zmianę poranną lub popołudniową.</p>"
+  context_edit_summary: Dodano wyjątek dla par dorosłych załóg na spokojnej wodzie w wewnętrznej zatoce przy wietrze poniżej 12 węzłów.
+  task_draft_1: Potwierdź rezerwację dźwigu przy slipie
+  task_draft_2: Sprawdź kamizelki ratunkowe na łodzi ratowniczej RIB 2
+  new_tag_name: Przystań
+  vote_reason_draft: Gwarantuje niższe wpisowe przy wczesnej rejestracji oraz 8 stypendiów wyjazdowych dla młodzieży.
+  vote_change_reason: Zaktualizowany zapis o spokojnej wodzie w wewnętrznej zatoce rozwiązuje sprawę — chętnie popieram!
+  event_form_title: Przedsezonowe taklowanie i czyn społeczny na przystani
+  event_form_location: Przystań i slip Wszystkie Ręce na Pokład
+  event_form_details: Sprawdź takielunek łodzi Optimist, umyj myjką ciśnieniową rampę slipową i przetestuj wszystkie ręczne radia VHF przed regatami zimowymi.
+  direct_form_title: Faktura sponsorska od Sklepu Żeglarskiego Harbourfront
+  direct_form_body: Czy możesz sprawdzić dane podatkowe na rachunku za sponsoring w wysokości $2,200, zanim zaktualizuję klubowy wątek regatowy?

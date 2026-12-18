@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (de — Deutsch)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: de
+base:
+  group:
+    name: Segelclub All Hands
+    description: |
+      Willkommen in der Beispiel-Gruppe **Segelclub All Hands** – einem gemeinnützigen Jollen-, Kielboot- und Segelschulverein mit 210 Mitgliedern, geleitet von einem gewählten ehrenamtlichen Vorstand.
+
+      Entdecke, wie ein mitgliedergeführter Verein Genehmigungen aus unübersichtlichen Gruppenchats herausholt, damit monatliche Vorstandssitzungen strategisch bleiben, transparente **STV-Vorstandswahlen** durchführt, Regatta-Budgets mit klarer Freigabe durch die Schatzmeisterei genehmigt und Mitglieder einlädt, Gelder für die Vereinsflotte gemeinsam zu verteilen.
+
+      *Inspiriert von unseren Freunden bei [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), einem Drachenbootverein aus Wellington, dessen ehrenamtlicher Vorstand alltägliche Entscheidungen auf Loomio verlagert hat, damit bei den monatlichen Treffen der Fokus auf dem Wasser bleibt.*
+  tags:
+    start_here: Hier starten
+    elections_dues: Wahlen & Beiträge
+    regatta_funding: Regatta & Finanzierung
+    safety_racing: Sicherheit & Regatten
+    club_fleet: Vereinsflotte
+  people:
+    jo:
+      title: Vereinsvorsitz
+    ryan:
+      title: Schatzmeisterei & Sponsoring
+    mei:
+      title: Cheftrainerin · Jollenflotte
+    sam:
+      title: Schriftführung
+    tessa:
+      title: Sicherheit & Bootsplatz
+    mateo:
+      title: Kielboot-Regattaleitung
+    hannah:
+      title: Freizeitsegeln & neue Mitglieder
+    devon:
+      title: Verbindung zu Nachbarvereinen & Hafen
+    priya:
+      title: Leitung Jugend-Segelkurse
+    liam:
+      title: Rettungsboot-Skipper & Wettfahrtleitung
+  discussions:
+    welcome_club_guide:
+      title: Willkommen beim Segelclub All Hands – So treffen wir gemeinsam Entscheidungen
+      description: |
+        Willkommen beim **Segelclub All Hands** – dem Zuhause von 210 Segelnden in unserer Jugend-Optimist- & Laser-Flotte, den Mittwochs-Abendregatten der Kielboote und den Wochenend-Segelkursen.
+
+        Wir haben die Vereinsführung von WhatsApp und E-Mail-Threads hierher verlagert, damit sich unsere monatlichen Vorstandssitzungen auf **Strategie und das Erlebnis der Mitglieder** konzentrieren können, statt Routinegenehmigungen abzuhaken.
+
+        ### Wie Mitglieder mitwirken
+        - **Wahlen & Beiträge:** Jährliche Vorstandssitze werden per übertragbarer Einzelstimmgebung (STV) gewählt, damit jede Flotte fair vertreten ist.
+        - **Regatta- & Budgetgenehmigungen:** Finanzierungsanträge enthalten vor der Abstimmung ein klares Budget-PDF und eine Rücklagenprüfung durch die Schatzmeisterei.
+        - **Sicherheits- & Regattaprotokolle:** Wettfahrtleitende, Trainerinnen und Trainer sowie Rettungsboot-Skipper erarbeiten Regeln auf dem Wasser asynchron, bevor wir sie festlegen.
+        - **Jährlicher Vereinsflotten-Fonds:** Jedes zahlende Mitglied erhält 6 Punkte für die Punktabstimmung, um mitzubestimmen, wofür der Vereinsüberschuss eingesetzt wird.
+
+        *Tipp:* Du kannst auf jede Benachrichtigungs-E-Mail direkt aus deinem Posteingang antworten oder dich durchklicken, um in Sekunden auf dem Handy abzustimmen.
+      tags:
+      - Hier starten
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Kurze Erinnerung für neue Mitglieder: Du musst nicht im Vorstand sein, um zu kommentieren oder Ideen einzubringen! Erwähne einfach `@jo_allhands` oder `@sam_allhands`, wenn du Hilfe beim Erstellen eines Mitgliedervorschlags möchtest.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Jährliche Vorstandswahl 2026 (STV) & Mitgliedsbeiträge
+      description: |
+        Es ist Zeit für unsere jährliche Mitgliederabstimmung! Alle zahlenden Mitglieder sind für die beiden folgenden Punkte stimmberechtigt:
+
+        ### 1. Wahl von 3 Vorstandsmitgliedern (Übertragbare Einzelstimmgebung — STV)
+        Fünf Mitglieder wurden für drei offene Vorstandssitze mit 2-jähriger Amtszeit nominiert. Ordne die Kandidierenden nach deiner Präferenz (1 = höchste). STV sorgt für eine ausgewogene Vertretung unserer Jollen-, Kielboot-, Freizeit- und Jugendflotten.
+
+        - **Mei-Ling Zhou** — Cheftrainerin Jollen; Fokus auf Trainingswege und Sicherheit bei Winterregatten.
+        - **Devon Okafor** — Hafenverbindung; Fokus auf gegenseitige Liegeplätze und gemeinsamen Zugang zur Slipanlage.
+        - **Priya Nair** — Jugendleitung; Fokus auf Schul-Segeltage und Jugendstipendien.
+        - **Mateo Silva** — Kielboot-Kapitän; Fokus auf Regatta-Logistik und Pflege des Bootsplatzes.
+        - **Hannah Brooks** — Leitung Freizeitsegeln; Fokus auf das Willkommenheißen von Einsteigenden und Freitags-Abendgrillen.
+
+        ### 2. Festlegung der Jahresbeiträge 2026–27
+        Da Liegeplatzgebühren und Bootsversicherungen um 8 % steigen, schlägt der Vorstand vor, den regulären Jahresbeitrag von **$150 auf $165** anzupassen und unseren **Ermäßigungs-, Studierenden- & Härtefalltarif von $75** unverändert zu lassen.
+      tags:
+      - Wahlen & Beiträge
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Ich bin so froh, dass wir den $75-Ermäßigungstarif unverändert lassen – mehrere Studierende haben mir erzählt, dass erst dadurch ihr Beitritt bei All Hands in dieser Saison möglich wurde.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Ganz genau! Selbst wenn der $75-Tarif unverändert bleibt, deckt die Anpassung um $15 bei den regulären Mitgliedschaften unseren Anstieg bei Liegeplätzen und Versicherung mit $1,400 Puffer ab."
+    nationals_regatta_funding:
+      title: 'Regatta-Finanzierung: Regionale Küstenmeisterschaften 2026 ($5,000)'
+      description: |
+        Vierzehn Vereinsjollen und vier Kielboot-Crews (insgesamt 46 Segelnde) haben sich für die **Regionalen Küstenmeisterschaften 2026** qualifiziert.
+
+        Statt Tabellen per E-Mail hin und her zu schicken, sind die vollständige Kostenaufstellung und die Rücklagenprüfung der Schatzmeisterei oben als einseitiges PDF angehängt.
+
+        ### Übersicht (USD)
+        | Posten | Kosten |
+        | :--- | ---: |
+        | Regatta-Meldegebühren (14 Jollen + 4 Kielboote) | $1,900 |
+        | Mehrfachboot-Trailertransport & Slipanlagen-Krangebühren | $1,450 |
+        | Treibstoff für Trainer- & Rettungs-RIB + Bahnmarken | $450 |
+        | Reisezuschüsse für Jugend & Härtefälle (8 × $150) | $1,200 |
+        | **Gesamt** | **$5,000** |
+        | *Abzüglich bestätigtem Sponsoring von Harbourfront Chandlery* | *-$2,200* |
+        | **Nettoantrag aus der Vereins-Regattarücklage** | **$2,800** |
+      tags:
+      - Regatta & Finanzierung
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Prüfung der Schatzmeisterei abgeschlossen: Das Sponsoring von Harbourfront Chandlery über $2,200 ist bereits auf unserem Konto, sodass nach Entnahme von $2,800 noch **$8,600** in der Regattarücklage bleiben – sicher über unserer Untergrenze von $8,000 für Notfall-Rettungsboot & Liegeplätze.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Super, dass 8 gezielte Jugend-/Härtefall-Reisezuschüsse direkt im Regatta-Budget verankert sind statt ad hoc geregelt zu werden!"
+    winter_safety_policy:
+      title: Winter-Abendregatten & Sicherheitsprotokoll auf dem Wasser (Mai–September)
+      description: |
+        Da die Tage kürzer werden und die Wassertemperaturen im Hafen sinken, stellen unsere Wettfahrtleitenden und Rettungsboot-Skipper das **Winter-Sicherheits- & Regattaprotokoll** (Mai–September) fertig.
+
+        ![Vereinsyacht von All Hands beim Segeln in der Dämmerung](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Vorgeschlagene Winterregeln
+        1. **Rettungs-RIB auf dem Wasser** bei jeder Vereinsregatta oder jedem Training ab 3 gestarteten Jollen.
+        2. **Rettungswesten & funktionierender VHF-Kanal 77** verpflichtend für alle Boote, die nach 16:30 Uhr auslaufen.
+        3. **Unterschriebenes Land-Logbuch** (Bootsname, Crew-Anzahl, erwartete Rückkehr) vor dem Verlassen der Slipanlage.
+        4. **Windgrenze:** Automatischer Wechsel auf den Kurs in der geschützten Innenbucht bei anhaltenden Böen über 22 Knoten.
+
+        Bitte prüfe den Vorschlag und stimme unten ab – wir legen das endgültige Protokoll vor dem 1. Mai fest.
+      tags:
+      - Sicherheit & Regatten
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Als einer der Rettungsboot-Skipper unterstütze ich alle vier Punkte – **ein Bedenken habe ich aber**: Im Juni/Juli haben wir nur 3 lizenzierte RIB-Skipper. Wenn wir für *jedes* Samstagmorgen-Training mit 3 Jollen ein RIB vorschreiben, könnte das bei Krankheit zu kurzfristigen Absagen führen. Könnten wir erfahrenen erwachsenen Segelnden erlauben, bei unter 12 Knoten Wind im Buddy-System in der geschützten Innenbucht zu segeln?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Sehr praxisnaher Hinweis – ich habe den Vorschlag unten aktualisiert, sodass Buddy-Segeln in der geschützten Innenbucht unter 12 Knoten für erwachsene Crews erlaubt ist, wenn kein RIB-Skipper verfügbar ist, während das RIB für Jugendtrainings und Regatten im offenen Hafen Pflicht bleibt. Passt das so?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Mitgliederabstimmung: $12,000 Vereinsflotten- & Saisonfonds verteilen'
+      description: |
+        Dank starker Spendenaktionen bei den Sommerregatten und einem guten Überschuss in diesem Jahr können wir **$12,000 USD** für die Saison 2026–27 wieder in den Verein investieren.
+
+        Fünf von Mitgliedern vorgeschlagene Projekte erfüllen unsere Sicherheits- und Budgetkriterien. Nutze die **Punktabstimmung** unten, um deine **6 Punkte** auf die Prioritäten zu verteilen, die dir am wichtigsten sind – die beiden Erstplatzierten werden in diesem Frühjahr vollständig finanziert.
+      tags:
+      - Vereinsflotte
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Unser Nachbarverein im Hafen hat angeboten, sich die Wartung von Slipanlagen-Winde und Rampe 50/50 zu teilen, wenn wir die gemeinsamen Bootsplatz-Gestelle erneuern – damit holen wir aus dieser Option noch mehr für unser Budget heraus.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: 3 Vorstandsmitglieder wählen (Übertragbare Einzelstimmgebung — STV)
+      details: Ordne die 5 Kandidierenden nach deiner Präferenz (1. Wahl, 2. Wahl usw.). Drei Sitze sind offen; ein Quorum von 50 % der Mitglieder ist erforderlich.
+      options:
+      - Mei-Ling Zhou (Jollentraining)
+      - Devon Okafor (Hafen & Liegeplätze)
+      - Priya Nair (Jugend-Segelkurse)
+      - Mateo Silva (Kielboote & Logistik)
+      - Hannah Brooks (Vereinsleben & neue Mitglieder)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Jollentraining): 1
+          Priya Nair (Jugend-Segelkurse): 2
+          Hannah Brooks (Vereinsleben & neue Mitglieder): 3
+          Devon Okafor (Hafen & Liegeplätze): 4
+        reason: Starke Mischung aus Training, Jugendförderung und Willkommenskultur für neue Mitglieder.
+      - person: ryan
+        choice:
+          Mateo Silva (Kielboote & Logistik): 1
+          Devon Okafor (Hafen & Liegeplätze): 2
+          Mei-Ling Zhou (Jollentraining): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Jollentraining): 1
+          Mateo Silva (Kielboote & Logistik): 2
+          Devon Okafor (Hafen & Liegeplätze): 3
+        reason: Bootsplatz und Trainingskoordination haben dieses Jahr oberste Priorität.
+      - person: sam
+        choice:
+          Priya Nair (Jugend-Segelkurse): 1
+          Hannah Brooks (Vereinsleben & neue Mitglieder): 2
+          Mei-Ling Zhou (Jollentraining): 3
+      - person: liam
+        choice:
+          Mateo Silva (Kielboote & Logistik): 1
+          Mei-Ling Zhou (Jollentraining): 2
+          Devon Okafor (Hafen & Liegeplätze): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Vereinsleben & neue Mitglieder): 1
+          Priya Nair (Jugend-Segelkurse): 2
+          Devon Okafor (Hafen & Liegeplätze): 3
+      - person: devon
+        choice:
+          Devon Okafor (Hafen & Liegeplätze): 1
+          Priya Nair (Jugend-Segelkurse): 2
+          Hannah Brooks (Vereinsleben & neue Mitglieder): 3
+      - person: priya
+        choice:
+          Priya Nair (Jugend-Segelkurse): 1
+          Mei-Ling Zhou (Jollentraining): 2
+          Hannah Brooks (Vereinsleben & neue Mitglieder): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Jollentraining): 1
+          Devon Okafor (Hafen & Liegeplätze): 2
+          Priya Nair (Jugend-Segelkurse): 3
+    annual_dues_2026:
+      title: 'Antrag: Jahresbeiträge 2026–27 auf $165 regulär / $75 Studierende & Härtefälle festlegen'
+      details: Anpassung des regulären Jahresbeitrags von $150 auf $165 zur Deckung gestiegener Liegeplatz- und Bootsversicherungskosten; der ermäßigte Tarif von $75 für Studierende und Härtefälle bleibt unverändert.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Hält unser laufendes Budget im Gleichgewicht, ohne Rücklagen anzugreifen.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: Der Erhalt des $75-Tarifs sorgt dafür, dass Segeln für alle bezahlbar bleibt.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Antrag: $2,800 aus der Vereins-Regattarücklage für die Regionalmeisterschaften genehmigen (mit $2,200 Sponsoring)'
+      details: Genehmigung des Gesamtbudgets für die Regatta von $5,000 ($2,200 bestätigtes Sponsoring von Harbourfront Chandlery + $2,800 aus der Vereins-Regattarücklage), einschließlich 8 × $150 Reisekostenzuschüssen für Jugend- und Härtefall-Segelnde (siehe angehängtes PDF).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Sichert uns die Frühbucher-Meldegebühren vor der Frist am Freitag.
+      - person: ryan
+        choice: agree
+        reason: Es bleiben $8,600 in der Rücklage – über unserer Untergrenze von $8,000.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Unsere Jugend-Jollensegelnden haben den ganzen Winter über hart trainiert.
+      - person: priya
+        choice: agree
+        reason: Danke, dass die 8 Reisekostenzuschüsse dabei sind!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Antrag: Winter-Sicherheits- und Regattaprotokoll 2026 verabschieden'
+      details: 'Verabschiedung des 4-Punkte-Winterprotokolls: Sicherungs-RIB für alle Jollen-Einheiten ab 3 Booten, Schwimmwestenpflicht & VHF-Kanal 77 nach 16:30 Uhr, unterschriebenes Fahrtenbuch am Steg sowie Ausweichen in die innere Bucht ab 22 Knoten.'
+      revised_details: 'Aktualisiert nach Rückmeldung der RIB-Führenden: Verabschiedung des Winter-Sicherheitsprotokolls 2026 – Sicherungs-RIB verpflichtend für Jugendtrainings und Regatten im offenen Hafen (Buddy-Segeln in der geschützten inneren Bucht für erwachsene Crews unter 12 Knoten erlaubt, wenn keine RIB-Führenden verfügbar sind), Schwimmwestenpflicht & VHF-Kanal 77, unterschriebenes Fahrtenbuch am Steg sowie Ausweichen ab 22 Knoten.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Braucht die Buddy-Ausnahme bei ruhigem Wasser in der geschützten inneren Bucht, damit erwachsene Crews das 9-Uhr-Training nicht absagen müssen, wenn nur 2 RIB-Führende vor Ort sind.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: Die aktualisierte Klausel für ruhiges Wasser in der inneren Bucht löst das Problem – ich stimme gerne zu!
+    equipment_dot_vote:
+      title: Verteilen unseres $12,000 Vereinsflotten- & Saisonfonds
+      details: Verteile deine 6 Punkte auf die fünf untenstehenden, von Mitgliedern vorgeschlagenen Prioritäten. Die beiden Erstplatzierten werden in diesem Frühjahr finanziert.
+      options:
+      - 2 neue Vereins-Optimist-Trainingsjollen & Segelsätze
+      - Überdachtes Bootslager-Gestell & Modernisierung der Slipwinde (50/50-Kostenteilung mit dem Nachbarverein)
+      - Segelkurs-Stipendien für Jugendliche & Schülerinnen und Schüler
+      - Wartung des Sicherungs-RIB-Außenborders & VHF-Handfunkgeräte
+      - Sonnensegel für die Clubhaus-Terrasse & Regatta-Startlinienflaggen
+      votes:
+      - person: jo
+        choice:
+          Segelkurs-Stipendien für Jugendliche & Schülerinnen und Schüler: 3
+          Wartung des Sicherungs-RIB-Außenborders & VHF-Handfunkgeräte: 3
+        reason: Sicherheitsausrüstung zuerst, plus Ausbau unseres Nachwuchses.
+      - person: ryan
+        choice:
+          Überdachtes Bootslager-Gestell & Modernisierung der Slipwinde (50/50-Kostenteilung mit dem Nachbarverein): 4
+          Wartung des Sicherungs-RIB-Außenborders & VHF-Handfunkgeräte: 2
+      - person: mei
+        choice:
+          2 neue Vereins-Optimist-Trainingsjollen & Segelsätze: 4
+          Segelkurs-Stipendien für Jugendliche & Schülerinnen und Schüler: 2
+        reason: Neue Vereinsjollen helfen Einsteigenden, sofort aufs Wasser zu kommen.
+      - person: tessa
+        choice:
+          Wartung des Sicherungs-RIB-Außenborders & VHF-Handfunkgeräte: 4
+          Überdachtes Bootslager-Gestell & Modernisierung der Slipwinde (50/50-Kostenteilung mit dem Nachbarverein): 2
+      - person: devon
+        choice:
+          Überdachtes Bootslager-Gestell & Modernisierung der Slipwinde (50/50-Kostenteilung mit dem Nachbarverein): 5
+          Segelkurs-Stipendien für Jugendliche & Schülerinnen und Schüler: 1
+        reason: Durch die 50/50-Kostenteilung verdoppelt sich unser Budget.
+      - person: priya
+        choice:
+          Segelkurs-Stipendien für Jugendliche & Schülerinnen und Schüler: 4
+          2 neue Vereins-Optimist-Trainingsjollen & Segelsätze: 2
+      - person: hannah
+        choice:
+          Sonnensegel für die Clubhaus-Terrasse & Regatta-Startlinienflaggen: 3
+          Segelkurs-Stipendien für Jugendliche & Schülerinnen und Schüler: 3
+      - person: mateo
+        choice:
+          2 neue Vereins-Optimist-Trainingsjollen & Segelsätze: 3
+          Sonnensegel für die Clubhaus-Terrasse & Regatta-Startlinienflaggen: 3
+      - person: liam
+        choice:
+          Wartung des Sicherungs-RIB-Außenborders & VHF-Handfunkgeräte: 5
+          Überdachtes Bootslager-Gestell & Modernisierung der Slipwinde (50/50-Kostenteilung mit dem Nachbarverein): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Ich habe die Buddy-Ausnahme bei ruhigem Wasser (<12 kn) in der geschützten inneren Bucht für erwachsene Crews in den Antrag aufgenommen – bereit für einen weiteren Blick!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Genau richtig – ich ändere meine Stimme jetzt auf Zustimmung."
+group:
+  name: Segelclub All Hands
+  manual_description: |
+    Ein gemeinnütziger Jollen-, Kielboot- und Segelschulverein mit 210 Mitgliedern, geleitet von einem gewählten ehrenamtlichen Vorstand.
+
+    Wir nutzen Loomio für **Vorstandswahlen**, **Regatta-Budgets**, **Sicherheitsprotokolle auf dem Wasser** und **jährliche Prioritäten für die Vereinsflotte**. Lies unsere [Vereinssatzung & das Sicherheitshandbuch](https://example.com/all-hands-handbook), bevor du an einer Regattaserie teilnimmst.
+profile:
+  jo_introduction: Vereinsvorsitz beim Segelclub All Hands. Jollen-Regattasegeln, Wettfahrtleitung und Wochenendtörns im Hafen.
+  jo_location: Wellington Harbour
+extra_tags:
+  boatyard: Bootsplatz
+  clubhouse_social: Clubhaus & Geselliges
+subgroups:
+  committee:
+    name: Vorstand
+    description: Gewählter ehrenamtlicher Vorstand zur Koordination von Vereinsführung, Budgets und jährlichen Richtlinien.
+  race_safety:
+    name: Regatta- & Sicherheitsteam
+    description: Wettfahrtleitende, Trainerinnen und Trainer sowie Rettungsboot-Skipper für Regattapläne und Sicherheit auf dem Wasser.
+  youth_scholarships:
+    name: Jugendstipendien
+    description: Reiche eine vertrauliche Bewerbung für Plätze in Jugend-Segelkursen oder Regatta-Reisezuschüsse ein. Nur der Stipendienausschuss kann deine Einreichung lesen.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: "$2,800 aus der Vereins-Regattarücklage wurden zusammen mit dem $2,200-Sponsoring von Harbourfront Chandlery genehmigt. Ryan gibt die Frühbucher-Meldegebühren und die 8 Jugend-Reisekostenzuschüsse bis Freitag frei."
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Das Winter-Sicherheits- und Regattaprotokoll 2026 (Mai–September) wurde verabschiedet, einschließlich der Buddy-Ausnahme für erwachsene Crews in der geschützten inneren Bucht bei <12 kn. Tessa und Liam prüfen am Ende des Winters die Vorfallsprotokolle und die RIB-Abdeckung.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair und Mateo Silva sind per schottischem STV (Droop-Quote) in den Vereinsvorstand 2026–28 gewählt. Ihre zweijährige Amtszeit beginnt am 1. Mai.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Jollentraining): 1
+      Devon Okafor (Hafen & Liegeplätze): 2
+      Mateo Silva (Kielboote & Logistik): 3
+      Priya Nair (Jugend-Segelkurse): 4
+    reason: Starke Trainingsleitung und praktische Kontinuität am Bootsplatz über alle Flotten hinweg.
+  thread_navigation_description: |
+    <p>Da die Tage kürzer werden und die Wassertemperaturen im Hafen sinken, stellen unsere Wettfahrtleitenden und Sicherungs-RIB-Führenden das <strong>Winter-Sicherheits- und Regattaprotokoll</strong> (Mai–September) fertig.</p>
+    <h2>Sicherungsboot-Abdeckung</h2>
+    <p>Abdeckung durch Sicherungs-RIB-Führende für Jugendtrainings, Regatten im offenen Hafen sowie Trainings für Erwachsene bei ruhigem Wasser in der inneren Bucht bestätigen.</p>
+    <h2>Ausrüstung und Windlimits</h2>
+    <p>Schwimmwestenpflicht, funktionierendes VHF-Funkgerät auf Kanal 77 nach 16:30 Uhr, unterschriebenes Fahrtenbuch am Steg und automatisches Ausweichen in die innere Bucht ab 22 Knoten.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Sicherungs-RIB 2 hat den Funkcheck bestanden; Ersatz-VHF-Handfunkgeräte liegen geladen im Bootshaus.
+  - actor: mei
+    body: Die Jugend-Optimist-Segelnden beenden ab Mitte Mai 30 Minuten früher, damit wir vor der Dämmerung vom Wasser sind.
+  - actor: mateo
+    body: Die Kielboot-Skipperinnen und -Skipper haben zugestimmt, die Crew-Anzahl vor dem Auslaufen im Fahrtenbuch am Steg einzutragen.
+  - actor: hannah
+    body: Ich nehme die Winter-Checkliste für Schwimmwesten und VHF mit ins Willkommenspaket für neue Mitglieder auf.
+  - actor: devon
+    body: Der benachbarte Hafenverein hat bestätigt, dass er mittwochabends ebenfalls VHF-Kanal 77 mithört.
+  - actor: priya
+    body: Eltern haben gefragt, ob das 22-Knoten-Limit auch für die geschützte innere Bucht gilt – können wir das im endgültigen Text klarstellen?
+  - actor: tessa
+    body: Guter Hinweis @priya_allhands – Jugendtrainings pausieren über 18 Knoten auch in der inneren Bucht.
+  - actor: ryan
+    body: Ersatz-Thermo-Packsäcke und Blitzlichter sind durch das Sicherheitsbudget dieses Quartals abgedeckt.
+  comment_edit:
+    actor: tessa
+    before: Die Steuerleutebesprechung beginnt um 09:30 Uhr auf dem Bootshausboden. Bitte bring deine Bootsregistrierungsnummer mit.
+    after: Die Steuerleutebesprechung beginnt um 10:15 Uhr auf dem Bootshausboden. Bitte bring deine Bootsregistrierungsnummer und ein funktionierendes VHF-Handfunkgerät auf Kanal 77 mit.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Kannst du den Einsatzplan für die Sicherungs-RIB-Führenden vor der Dämmerungs-Besprechung am Samstag bestätigen?"
+  - actor: ryan
+    body: Ich habe die aktualisierten Zahlen der Regattarücklage und die Aufschlüsselung der Jugend-Reisekostenzuschüsse ins PDF aufgenommen.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Kannst du die aktualisierte Klausel für die innere Bucht prüfen, bevor wir die endgültige Abstimmung eröffnen?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Mitteilung des Hafenmeisters: Vorübergehende Verlegung einer Tonne in der inneren Bucht'
+    body: Die Hafenbehörde verlegt Tonne Nr. 4 in der inneren Bucht nächste Woche wegen Baggerarbeiten um 80 Meter nach Norden. Sollen wir das Bahnblatt für die Mittwochs-Dämmerungsregatta aktualisieren?
+manual_polls:
+  sense_check:
+    title: Ist der Entwurf des Winter-Sicherheits- und Regattaprotokolls bereit für die Freigabe durch den Vorstand?
+    details: |
+      <p>Bevor wir eine formelle Abstimmung über die Sicherheitsregeln für Mai–September eröffnen, möchten wir ein kurzes Stimmungsbild von Skipperinnen und Skippern, Trainierenden und Wettfahrtleitenden einholen.</p>
+      <p>Prüfe die Sicherungs-RIB-Regeln, die Pflicht für VHF-Kanal 77, das Austragen im Fahrtenbuch am Steg und das Windlimit von 22 Knoten. Sag uns Bescheid, was noch nachgebessert werden muss.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Klare, praxisnahe Regeln, die jede Flotte ohne zusätzlichen Papierkram befolgen kann.
+    - person: liam
+      icon: abstain
+      reason: Fast fertig, aber wir sollten eine Ausnahme bei ruhigem Wasser in der geschützten inneren Bucht für erfahrene erwachsene Crews ergänzen, wenn RIB-Führende knapp sind.
+    - person: mei
+      icon: agree
+      reason: Passt gut zur Jugend-Jollenflotte und den Winter-Trainingszeiten.
+  advice:
+    title: Bootsmechanik für die Wartung unserer Rettungs-RIB-Außenborder auswählen
+    details: |
+      <p>Als Leitung für Sicherheit &amp; Bootsplatz muss ich vor dem 1. Mai die jährliche Wartung für beide Rettungs-RIB-Außenborder buchen. Ich bitte um Rat, bevor ich mich zwischen Harbour Marine und Eastside Outboards entscheide.</p>
+      <p>Teile bitte deine Erfahrungen zu <strong>Durchlaufzeit</strong>, <strong>Garantieumfang</strong> und <strong>Ersatzteilverfügbarkeit</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine hat RIB 1 letzten Winter innerhalb von 48 Stunden fertiggestellt und hat Ersatzimpeller auf Lager.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards ist $180 günstiger, aber Harbour Marine bietet 12 Monate gewerbliche Ersatzteilgarantie.
+    - person: mei
+      icon: agree
+      reason: Eine schnelle Durchlaufzeit ist am wichtigsten, damit die Jugendtrainings am Samstag nicht ausfallen.
+  consent:
+    title: Winter-Sicherheits- und Regattaprotokoll 2026 (Mai–September) verabschieden
+    details: |
+      <p>Das Vier-Punkte-Wintersicherheitsprotokoll für Mai–September verabschieden: Rettungs-RIB auf dem Wasser ab 3 Jollen, Rettungswesten und VHF-Kanal 77 nach 16:30 Uhr, unterschriebenes Land-Logbuch und Ausweichen in die Innenbucht ab 22 Knoten.</p>
+      <p>Das Protokoll gilt für eine Wintersaison und wird im September überprüft. Ist es sicher genug, um es auszuprobieren?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Gibt der Wettfahrtleitung klare Schwellenwerte, bevor es dunkel wird.
+    - person: mei
+      icon: agree
+      reason: Deckt unsere Jugend-Jollentrainings gut ab.
+    - person: liam
+      icon: disagree
+      reason: 'Einwand: Im Juni/Juli haben wir nur 3 lizenzierte RIB-Skipper. Erlaubt erfahrenen Erwachsenen-Crews ein geschütztes Partnersegeln in der Innenbucht unter 12 Knoten, damit Übungen nicht ausfallen.'
+    - person: jo
+      icon: agree
+      reason: Unterstütze ich, sobald wir Liams Ausnahme für ruhiges Wasser für Erwachsene aufnehmen.
+  consensus:
+    title: Verhaltenskodex & Jugendschutzrichtlinie von All Hands verabschieden
+    details: |
+      <p>Diese Charta legt gemeinsame Standards für Trainerteam, Wettfahrtleitung, Skipper, Eltern und Freiwillige bei allen Vereinsaktivitäten und auswärtigen Regatten fest.</p>
+      <p>Da jedes Mitglied an diese Verpflichtungen gebunden ist, streben wir Konsens an, bevor wir sie im Vereinshandbuch veröffentlichen.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Klare Erwartungen, die sowohl Jugendsegelnde als auch das ehrenamtliche Trainerteam schützen.
+    - person: priya
+      icon: agree
+      reason: Entspricht den nationalen Jugendschutzrichtlinien im Segelsport.
+    - person: sam
+      icon: disagree
+      reason: Bitte benennt eine unabhängige Jugendschutz-Ansprechperson außerhalb des Trainerteams, damit Familien eine neutrale Person kontaktieren können.
+    - person: hannah
+      icon: agree
+      reason: Unterstütze ich mit Sams Ergänzung einer unabhängigen Ansprechperson.
+  choose:
+    title: Welche zwei Themen brauchen bei der Vorstandssitzung nächste Woche am meisten Zeit?
+    details: |
+      <p>Wir haben 45 Minuten offene Tagesordnungszeit bei der Vorstandssitzung am Dienstag. Wähle bis zu <strong>zwei Themen</strong> aus, die eine Live-Diskussion statt einer asynchronen Zustimmung brauchen.</p>
+      <p>Wir ordnen die Tagesordnung nach den beliebtesten Auswahlmöglichkeiten und weisen vorab Lesematerial zu.</p>
+    options:
+    - name: Winter-Regattakalender
+      meaning: Wettfahrtleitung und Ausweichtermine für die Innenbucht bestätigen
+    - name: Kriterien für Jugendstipendien
+      meaning: Bewerbungsrichtlinien und Obergrenzen für Reisekostenzuschüsse prüfen
+    - name: Reparatur der Slipanlagen-Winde
+      meaning: Angebote für den gemeinsamen Bootsplatz-Kran vergleichen
+    - name: Dienstplan für das Freitags-Abendgrillen
+      meaning: Freiwilligenschichten in der Kombüse für den Frühling koordinieren
+    votes:
+    - person: jo
+      choices:
+      - Winter-Regattakalender
+      - Kriterien für Jugendstipendien
+      reason: Beides erfordert eine Abstimmung im Vorstand vor dem 1. Mai.
+    - person: ryan
+      choices:
+      - Reparatur der Slipanlagen-Winde
+      - Kriterien für Jugendstipendien
+      reason: Die Angebote für die Winde laufen nächste Woche ab und die Stipendien betreffen das Budget.
+    - person: tessa
+      choices:
+      - Winter-Regattakalender
+      - Reparatur der Slipanlagen-Winde
+      reason: Sicherheitsdienstplan und Arbeiten an der Slipanlage hängen beide vom Zeitplan der Fachfirma ab.
+    - person: priya
+      choices:
+      - Kriterien für Jugendstipendien
+      - Winter-Regattakalender
+      reason: Familien brauchen die Stipendientermine vor Beginn des Schulhalbjahres.
+    - person: hannah
+      choices:
+      - Dienstplan für das Freitags-Abendgrillen
+      - Winter-Regattakalender
+      reason: Neue Mitglieder verlassen sich auf den Zeitplan für die Abendregatten.
+  score:
+    title: Mögliche Austragungsorte für die Frühlings-Vereinsregatta bewerten
+    details: "<p>Bewerte jeden Austragungsort von <strong>0 (ungeeignet)</strong> bis <strong>10 (ideal)</strong> anhand von Windschutz, Kapazität der Slipanlage, Parkplätzen für mehrere Bootstrailer und Zugang für Zuschauende.</p>\n"
+    options:
+    - name: Geschützte Innenbucht
+      meaning: Geschütztes Wasser, breite Vereinsslipanlage, gute Sicht für Zuschauende
+    - name: Außenhafen-Kurs
+      meaning: Freierer Wind für Kielboote, längere Anfahrt für das RIB
+    - name: East Point Marina
+      meaning: Gute Trailerparkplätze, begrenzte Wiese zum Aufriggen von Jollen
+    - name: South Cove Strand
+      meaning: Nur Strandstart möglich, ungeschützt bei südlichem Wellengang
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: Die Innenbucht bietet den sichersten Start sowohl für Jugendjollen als auch für Gasttrailer.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Der Außenhafen hat den besten Wind für Kielboote, aber die Innenbucht funktioniert für alle Flotten.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Kürzere Reaktionszeiten des Rettungs-RIB machen die Innenbucht bei Frühlingsböen deutlich sicherer.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: Die Jugend-Optimist-Flotte braucht Windschutz und Platz auf der Aufriggwiese.
+  rank:
+    title: Trainingsjollen-Klassen für unsere nächste Flottenerweiterung ordnen
+    details: "<p>Ordne diese vier Jollenklassen nach deiner Präferenz für unsere Vereinstrainingsflotte und berücksichtige dabei Stabilität für Einsteigende, Aufriggzeit, Ersatzteilverfügbarkeit und Stellplatz im Bootslager.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Zweihandjolle, robuster rotationsgeformter Rumpf, ideal für Jugendliche und Erwachsene
+    - name: ILCA / Laser
+      meaning: Olympische Einhandklasse, einfache Ersatzteilbeschaffung, aktive Vereinsregatten
+    - name: Optimist
+      meaning: Ideal für 8–13 Jahre, lässt sich platzsparend in den vorhandenen Jugendregalen lagern
+    - name: '420'
+      meaning: Leistungsstarke Zweihand-Trainingsjolle, höherer Rigg-Aufwand
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Der RS Feva verbindet Jugend- und Erwachsenensegelkurse bei minimalem Rumpfpflegeaufwand.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Die stärkste Nachfrage kommt aktuell von 9- bis 12-Jährigen.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Zweihandboote helfen neuen Mitgliedern, vom ersten Tag an mit einer Begleitung zu segeln.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Robuste Rümpfe und einfaches Rigg halten die Reparaturkosten auf der Werft niedrig.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Leicht zu slippen und bei Winterbrise sicher zu bergen.
+  allocate_meanings:
+    2 neue Vereins-Optimist-Trainingsjollen & Segelsätze: Zwei gealterte Einsteiger-Rümpfe für die Wochenend-Segelkurse ersetzen
+    Überdachtes Bootslager-Gestell & Modernisierung der Slipwinde (50/50-Kostenteilung mit dem Nachbarverein): Gemeinsame Investition, die unseren Vereinsbeitrag verdoppelt
+    Segelkurs-Stipendien für Jugendliche & Schülerinnen und Schüler: 16 Kursplätze für Schülerinnen und Schüler aus der Umgebung finanzieren
+    Wartung des Sicherungs-RIB-Außenborders & VHF-Handfunkgeräte: Motoren der Sicherungsboote überholen und 4 wasserdichte VHF-Geräte anschaffen
+    Sonnensegel für die Clubhaus-Terrasse & Regatta-Startlinienflaggen: Wetterschutz für Briefings und neue Wettfahrtleiter-Flaggen
+  time_poll:
+    title: Termin für das Vorsaison-Briefing für Wettfahrtleitung & RIB-Skipper finden
+    details: Wähle die 90-Minuten-Termine aus, die dir passen, damit wir die Winter-Kursblätter, VHF-Verfahren und Rettungs-RIB-Checks durchgehen können.
+    meeting_name: Vorsaison-Briefing für Wettfahrtleitung & RIB-Skipper
+    meeting_location: All Hands Clubhaus — Bootshaus-Loft
+    vote_reason: Ich kann meine Werftschicht tauschen, falls Donnerstagabend der beliebteste Termin ist.
+    outcome_statement: Wir halten das Vorsaison-Briefing für Wettfahrtleitung & RIB-Skipper im Bootshaus-Loft ab. Bitte bring dein VHF-Handfunkgerät und dein aktuelles Skipper-Logbuch mit.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Sichert uns die Frühbucher-Meldegebühren vor dem Stichtag am Freitag.
+    - person: ryan
+      icon: agree
+      reason: Lässt $8,600 in der Regatta-Rücklage — sicher über unserer Untergrenze von $8,000.
+    - person: jo
+      icon: agree
+      reason: Tolle Balance aus Regatta-Meldungen und 8 Reisezuschüssen für die Jugend.
+  weighted_voting:
+    title: Verteilung der Winter-Slip- & Bojenliegeplätze genehmigen
+    details: "<p>Winter-Lagerböcke an Land und Schwimmbojen auf die Kielboot-Syndikate und Jollenflotten des Vereins verteilen. Volle Kielboot-Syndikate haben Gewicht 2, Vertretungen der Jollenflotten Gewicht 1 und Jugend-/Geselligkeits-Beobachtende Gewicht 0.</p>"
+    weights:
+      mateo:
+        title: Vertretung Kielboot-Syndikat
+        weight: 2
+      jo:
+        title: Vereinsvorsitz (Kielboote)
+        weight: 2
+      ryan:
+        title: Kassenwart · Jollenflotte
+        weight: 1
+      mei:
+        title: Cheftrainerin · Jollenflotte
+        weight: 1
+      priya:
+        title: Jugend-Beobachtende
+        weight: 0
+      hannah:
+        title: Geselligkeits-Beobachtende
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Deckt unsere 8 % höheren Marina-Liegeplatz- und Versicherungskosten ab, ohne Rücklagen anzutasten.
+    - person: jo
+      icon: agree
+      reason: Hält die laufenden Kosten für die Saison 2026–27 im Gleichgewicht.
+    - person: hannah
+      icon: agree
+      reason: Der Schutz des $75-Tarifs für Studierende und Härtefälle hält das Segeln für alle zugänglich.
+    - person: liam
+      icon: disagree
+      reason: Ich würde die Erhöhung um $15 lieber auf zwei Saisons aufteilen.
+    - person: tessa
+      icon: agree
+      reason: Angemessene Anpassung angesichts steigender Instandhaltungskosten auf der Werft.
+calendar:
+  events:
+    committee_meeting:
+      title: Monatliche Vorstandssitzung
+      location: All Hands Clubhaus & https://meet.example.com/all-hands-committee
+      details: |
+        <p>Monatliche Sitzung des ehrenamtlichen Vorstands zur Prüfung des Budgets für die Regionalmeisterschaften, zur Bestätigung der Sicherheitsabdeckung für die Winter-Abendregatten und zur Abstimmung der Werft-Instandhaltungsprioritäten.</p>
+        <p><mark>Bitte bestätige deine Teilnahme, damit wir das Bootshaus-Loft vorbereiten können.</mark> Mitglieder aus der Ferne können über den Link oben teilnehmen.</p>
+        <table><thead><tr><th>Tagesordnungspunkt</th><th>Verantwortlich</th></tr></thead><tbody><tr><td>Finanzierung der Regionalmeisterschaften</td><td>Mateo Silva</td></tr><tr><td>Sicherheitsprotokoll für den Winter</td><td>Tessa Korhonen</td></tr><tr><td>Ergebnis des Vereinsflotten-Fonds</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Leite die Sitzung aus dem Bootshaus-Loft.
+      - person: ryan
+        icon: agree
+        reason: Bringe die gedruckte Übersicht zur Regatta-Rücklage mit.
+      - person: tessa
+        icon: agree
+        reason: Zugesagt — bringe den Winter-RIB-Dienstplan mit.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Schalte mich online zu, falls das Auskranen der Kielboote länger dauert.
+      - person: liam
+        icon: disagree
+        reason: Unterwegs auf Küstenüberführung.
+    twilight_race:
+      title: Winter-Abendregatta Nr. 1
+      location: All Hands Slipanlage & Innenhafen
+      details: "<p>Auftaktregatta der Winter-Abendserie. Skipper-Briefing um 16:45 Uhr, Ankündigungssignal um 17:15 Uhr, VHF-Kanal 77.</p>"
+    working_bee:
+      title: Vorsaison-Werft-Riggcheck & Arbeitseinsatz
+      location: All Hands Werft & Slipanlage
+      details: "<p>Optimist-Riggs prüfen, Sliprampe mit dem Hochdruckreiniger säubern sowie Rettungswesten und VHF-Handfunkgeräte der Rettungs-RIBs kontrollieren. Für ein BBQ-Mittagessen ist gesorgt.</p>"
+    open_day:
+      title: 'Tag der offenen Tür: Jugend-Segelkurs'
+      location: All Hands Jollenstrand
+      details: "<p>Kostenlose 30-minütige Schnupperfahrten für Schülerinnen und Schüler sowie Familien aus der Umgebung, betreut von unserem Trainerteam.</p>"
+    agm:
+      title: Jahreshauptversammlung 2026
+      location: All Hands Clubhaus — Großer Saal
+      details: "<p>Jahresbericht des Vereins, Ergebnis der Vorstandswahl nach schottischem STV-Verfahren und Bestätigung der Mitgliedsbeiträge 2026–27.</p>"
+    subgroup_rib_check:
+      title: Sicherheits- & Außenborder-Check der Rettungs-RIBs
+      location: Werftbucht 2
+      details: "<p>Vorwinterlicher Probelauf der Außenborder, Prüfung der Notstoppleinen und Test der wasserdichten VHF-Kanal-77-Funkgeräte für die Skipper des Regatta- &amp; Sicherheitsteams.</p>"
+  outcome_review:
+    title: Verlängerung der Wassersportversicherung genehmigen
+    details: "<p>Verlängerung der Vereins-Kasko-, Haftpflicht- und Rettungs-RIB-Wassersportversicherung für die Saison 2026–27.</p>"
+    statement: Wassersportversicherung bei Harbour Underwriters verlängert. Bewertung und Selbstbeteiligung des Rettungs-RIBs vor Beginn der Winterregatten prüfen.
+  external_calendar:
+    name: Hafengezeiten & Regattatermine
+    events:
+    - uid: summer-cup
+      name: Hafen-Sommerpokal
+      location: Äußerer Hafen
+    - uid: autumn-regatta
+      name: Herbst-Vereinsregatta
+      location: Geschützte Innenbucht
+    - uid: winter-series
+      name: Regionale Winter-Jollenserie
+      location: Hafen-Segelzentrum
+    - uid: spring-opening
+      name: Frühjahrs-Ansegeln
+      location: All-Hands-Sliprampe
+    - uid: tide-1
+      name: Frühjahrs-Hochwasser- & Fahrwasserregatta
+      location: Hafeneinfahrt
+      description: Regionaler Hafentermin — All-Hands-Kielboote starten um 09:30 Uhr.
+    - uid: tide-2
+      name: Vereinsübergreifende Mittwochs-Verfolgungsregatta
+      location: Innenhafen
+      description: Gemeinsame Mittwochs-Abendregatta mit benachbarten Hafenvereinen.
+    - uid: coastal-champs
+      name: Regionale Küstenmeisterschaften 2026
+      location: Yachthafen Port Bay
+      description: Zweitägige regionale Meisterschaft für Jollen- und Kielbootflotten.
+templates:
+  discussion_template:
+    name: Antrag auf Regattaförderung
+    description: Standard-Vorlage für Flotten-Regattabudgets und Rücklagenanträge
+    default_title: 'Antrag auf Regattaförderung: [Veranstaltungsname]'
+    help: Hänge ein einseitiges Budget-PDF an und bitte die Kassenführung vor Beginn der Abstimmung um Bestätigung der Rücklagenstände.
+    tag: Regatta & Finanzierung
+    body: |
+      <p><strong>Veranstaltungs- &amp; Flottenübersicht</strong><br>Liste teilnehmende Boote, Anzahl der Segelnden und Meldeschlussdaten auf.</p>
+      <p><strong>Budgetaufschlüsselung</strong><br>Führe Meldegebühren, Trailertransporte, Treibstoff für Trainer- und Rettungs-RIBs, Jugend-Reisezuschüsse sowie bestätigte Sponsorings auf.</p>
+      <p><strong>Prüfung durch die Kassenführung</strong><br>Bestätige, dass die Nettoentnahme aus der Vereins-Regattarücklage unseren Notfallbestand von $8,000 nicht unterschreitet.</p>
+  poll_template:
+    name: Antrag zur Regattafinanzierung
+    subtitle: Ausgaben aus der Vereinsrücklage mit 50 %-Quorum und Freigabe der Kassenführung genehmigen
+    help: Nutze diesen Antrag für Regattabudgets über $1,000. Hänge das Budget-PDF an den Thread an, bevor du die Abstimmung eröffnest.
+    example_title: 'Antrag: $[Betrag] aus der Vereins-Regattarücklage genehmigen'
+    example_details: |
+      <p><strong>Netto-Rücklagenantrag</strong><br>Gib das Gesamtbudget, bestätigte Sponsorings und die Nettoentnahme aus der Regattarücklage an.</p>
+      <p><strong>Rücklagenprüfung durch die Kassenführung</strong><br>Bestätige, dass der verbleibende Bestand über dem Mindestbestand von $8,000 für Rettungsboot &amp; Liegeplätze liegt.</p>
+    tag: Regatta & Finanzierung
+    options:
+    - name: Zustimmung
+      icon: agree
+      meaning: Die Regattafinanzierung wie budgetiert genehmigen
+      prompt: Gibt es Bedingungen oder Hinweise für die Kassenführung?
+    - name: Enthaltung
+      icon: abstain
+      meaning: Neutral oder Rückzug wegen eines Interessenkonflikts
+      prompt: Warum enthältst du dich?
+    - name: Widerspruch
+      icon: disagree
+      meaning: Diese Finanzierung in der aktuellen Form nicht genehmigen
+      prompt: Welche Budgetänderung würde deine Bedenken ausräumen?
+formatting_showcase:
+  title: Sicherheits- & Kursbriefing zur Frühjahrsregatta
+  body_html: |
+    <h2>Kurs- und Sicherheitsübersicht</h2>
+    <p>Alle <strong>18 Vereinsboote</strong>, die zur Samstagsregatta auslaufen, müssen sich in die Landliste eintragen und <em>VHF-Kanal 77</em> abhören. <mark>Ab 22 Knoten gilt die Ausweichregelung für die Innenbucht.</mark></p>
+    <ul><li>Rettungs-RIB 1 sichert den Jugend-Optimist-Kurs</li><li>Rettungs-RIB 2 sichert die äußere Kielboot-Bahnmarke</li></ul>
+    <blockquote><p>Keine Jolle legt ohne geprüfte Rettungsweste und unterzeichnete Crew-Zählung ab.</p></blockquote>
+    <table><thead><tr><th>Flotte</th><th>Briefing</th><th>Erster Start</th></tr></thead><tbody><tr><td>Jugend-Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Kielboote</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Slipkran-Buchung für den Mehrfach-Bootstrailer bestätigen
+    assignee: mateo
+    done: true
+  - text: Rettungswesten und VHF-Handfunkgeräte auf Rettungs-RIB 2 prüfen
+    assignee: liam
+    done: false
+  - text: Reisezuschüsse für die Jugendregatta auszahlen
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Sponsoring-Rechnung von Harbourfront Chandlery
+  existing_body: "<p>Hallo Ryan — Harbourfront Chandlery hat das Regatta-Sponsoring über $2,200 bestätigt. Könntest du die Angaben auf dem GST-Beleg prüfen, bevor ich den Vereinsfinanzierungs-Thread aktualisiere?</p>"
+move_items:
+  side_comment: 'Kurzer Hinweis am Rande, da wir gerade über Trailertransporte sprechen: Das Bremsseil des Doppelachs-Bootstrailers muss vor der Küstenfahrt im nächsten Monat ausgetauscht werden.'
+  new_thread_title: Bremsen- & Kupplungsreparatur am Mehrfach-Bootstrailer
+  new_thread_body: "<p>Aus dem Finanzierungs-Thread zu den Regionalen Meisterschaften verschoben, damit wir das Bremsseil und die Hauptuntersuchung des Doppelachs-Trailers getrennt verfolgen können.</p>"
+translation_example:
+  translated_body: Als Kielboot-Flottenleitung kann ich bestätigen, dass vier Vereinsboote für die Samstagsregatta startklar sind und wir den Mehrfach-Bootstrailer gemeinsam nutzen können.
+chatbots:
+  webhook_name: Segelclub All Hands Chat
+  matrix_name: 'All Hands Matrix #clubhouse'
+  invite_message: Die Abstimmung zur Regatta-Finanzierung ist jetzt offen – bitte prüfe das angehängte Budget-PDF und gib deine Stimme bis Freitag ab.
+playwright_inputs:
+  search_query: regatta
+  at_link_prefix: Prüfe die Budgetdetails in @
+  at_link_query: regatta
+  comment_draft: Ich kann Ersatz-VHF-Funkgeräte mitbringen und vor Samstag den Treibstoff des Rettungs-RIBs prüfen.
+  comment_reply_draft: Danke — ich ergänze die Ausnahmeregelung für ruhiges Wasser in den Briefing-Notizen.
+  comment_mention_prefix: 'Kannst du die Uhrzeit für die Sicherheitsbesprechung bestätigen, '
+  group_mention_prefix: 'Update zur Wintersicherheit für '
+  new_group_name: Hafen-Segelallianz
+  new_group_description: Koordination vereinsübergreifender Regatten, gemeinsamer Liegeplätze und Sicherheitstrainings im gesamten Hafen.
+  new_subgroup_name: Regatta- & Sicherheitsteam
+  new_subgroup_description: Wettfahrtleitung, Trainingsteam und Rettungsboot-Besatzungen für Regattapläne und Sicherheit auf dem Wasser.
+  join_request_intro: Ich segle als Crewmitglied auf einem Kielboot im Osthafen und möchte bei den Mittwochs-Abendregatten mitfahren sowie in der Wettfahrtleitung helfen.
+  parent_group_invite_message: Der Vorstand möchte, dass alle Vereinsmitglieder das Sicherheitsprotokoll für die Winterregatten prüfen, bevor wir es am 1. Mai festlegen.
+  guest_invite_message: Wir freuen uns über dein Feedback zum Hafenverkehr, bevor wir den Regattakurs für Samstag festlegen.
+  poll_reminder_message: Bitte gib deine Stimme vor Freitag ab, damit wir das Wintersicherheitsprotokoll festlegen können.
+  set_title_value: Sicherheits- & Bootsplatzleitung
+  new_thread_title: 'Frühjahrsregatta: Helfenden-Dienstplan & Sicherheitskonzept'
+  new_thread_body: "<p>Lass uns die Wettfahrtleitung, Rettungsboot-Besatzungen und Helfenden an der Slipanlage für die Frühjahrsregatta im nächsten Monat festlegen.</p><p>Trage deine bevorzugte Vormittags- oder Nachmittagsschicht unten in einem Kommentar ein.</p>"
+  context_edit_summary: Ausnahmeregelung für erwachsene Crews bei ruhigem Wasser in der Innenbucht unter 12 Knoten im Zweierteam hinzugefügt.
+  task_draft_1: Buchung des Slipanlagen-Krans bestätigen
+  task_draft_2: Rettungswesten auf Rettungsboot 2 prüfen
+  new_tag_name: Bootsplatz
+  vote_reason_draft: Sichert die Frühbucher-Meldegebühren und garantiert 8 Reisezuschüsse für die Jugend.
+  vote_change_reason: Die aktualisierte Klausel für ruhiges Wasser in der Innenbucht löst das Problem – ich unterstütze das gerne!
+  event_form_title: Vorsaison-Aufriggen & Arbeitseinsatz am Bootsplatz
+  event_form_location: All Hands Bootsplatz & Slipanlage
+  event_form_details: Optimist-Rigg prüfen, die Slipanlage mit dem Hochdruckreiniger säubern und alle tragbaren VHF-Funkgeräte vor den Winterregatten testen.
+  direct_form_title: Sponsoring-Rechnung von Harbourfront Schiffsausrüstung
+  direct_form_body: Kannst du die Steuerbeleg-Angaben für das Sponsoring über $2,200 prüfen, bevor ich den Vereins-Regatta-Thread aktualisiere?

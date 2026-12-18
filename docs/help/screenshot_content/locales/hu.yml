@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (hu — Magyar)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: hu
+base:
+  group:
+    name: Mindenki a fedélzeten Vitorlásklub
+    description: |
+      Üdvözlünk a **Mindenki a fedélzeten Vitorlásklub** példacsoportban – egy 210 tagú közösségi jolle-, tőkesúlyos és vitorlásoktató klubban, amelyet megválasztott önkéntes elnökség irányít.
+
+      Fedezd fel, hogyan helyezi át egy tagok által működtetett klub a jóváhagyásokat a zajos csoportos csevegésekből ide, hogy a havi elnökségi ülések stratégiaiak maradjanak, hogyan bonyolít le átlátható **STV elnökségi választásokat**, hogyan hagy jóvá versenyköltségvetéseket egyértelmű pénztárosi jóváhagyással, és hogyan vonja be a tagokat a klubflotta-alap közös elosztásába.
+
+      *A [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/) barátaink ihletésével – egy wellingtoni sárkányhajóklub, amelynek önkéntes elnöksége áthelyezte a mindennapi döntéseket a Loomióra, hogy a havi üléseik a vízen töltött időre fókuszálhassanak.*
+  tags:
+    start_here: Kezdd itt
+    elections_dues: Választások és tagdíjak
+    regatta_funding: Versenyek és finanszírozás
+    safety_racing: Biztonság és versenyzés
+    club_fleet: Klubflotta
+  people:
+    jo:
+      title: Klubelnök
+    ryan:
+      title: Pénztáros és szponzoráció
+    mei:
+      title: Vezetőedző · Jolleflotta
+    sam:
+      title: Klubtitkár
+    tessa:
+      title: Biztonsági és csónakházfelelős
+    mateo:
+      title: Tőkesúlyos versenykapitány
+    hannah:
+      title: Közösségi vitorlázás és új tagok
+    devon:
+      title: Klubközi és kikötői kapcsolattartó
+    priya:
+      title: Ifjúsági vitorlásoktatás-vezető
+    liam:
+      title: Mentőmotoros-vezető és versenyvezető
+  discussions:
+    welcome_club_guide:
+      title: Üdvözlünk a Mindenki a fedélzeten Vitorlásklubban — Így hozunk közösen döntéseket
+      description: |
+        Üdvözlünk a **Mindenki a fedélzeten Vitorlásklubban** — 210 vitorlázó otthonában az ifjúsági Optimist és Laser flottánktól kezdve a szerda esti tőkesúlyos futamokon át a hétvégi vitorlásoktatásokig.
+
+        A klub irányítását áthoztuk ide a WhatsApp-csoportokból és az e-mail szálakból, hogy a havi elnökségi üléseink a **stratégiára és a tagi élményre** koncentrálhassanak a rutinszerű jóváhagyások kipipálása helyett.
+
+        ### Hogyan vehetnek részt a tagok
+        - **Választások és tagdíjak:** Az éves elnökségi helyeket egyetlen átruházható szavazattal (STV) választjuk meg, így minden flotta arányosan képviselve van.
+        - **Verseny- és költségvetés-jóváhagyások:** A finanszírozási kérelmekhez egyértelmű költségvetési PDF és pénztárosi tartalékellenőrzés tartozik a szavazás előtt.
+        - **Biztonsági és versenyprotokollok:** A versenyvezetők, edzők és mentőmotoros-vezetők aszinkron módon alakítják ki a vízi szabályokat, mielőtt véglegesítjük őket.
+        - **Éves klubflotta-alap:** Minden tagdíjat fizető tag 6 pontszavazási pontot kap, hogy segítsen meghatározni, mire fordítsuk a klub többletét.
+
+        *Tipp:* Bármelyik értesítési e-mailre közvetlenül válaszolhatsz a beérkezett üzenetek közül, vagy egy kattintással pillanatok alatt szavazhatsz a telefonodról.
+      tags:
+      - Kezdd itt
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Gyors emlékeztető az új tagoknak: nem kell az elnökségben lenned ahhoz, hogy hozzászólj vagy ötleteket vess fel! Csak jelöld meg `@jo_allhands` vagy `@sam_allhands` nevét, ha segítségre van szükséged egy tagi javaslat létrehozásához.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: 2026-os éves elnökségi választás (STV) és tagdíjak
+      description: |
+        Eljött az éves tagi szavazás ideje! Minden tagdíjat fizető tag jogosult szavazni az alábbi két pontban:
+
+        ### 1. 3 elnökségi tag megválasztása (egyetlen átruházható szavazat — STV)
+        Öt tagot jelöltek a három megüresedett, 2 évre szóló elnökségi helyre. Rangsorold a jelölteket preferencia sorrendjében (1 = legmagasabb). Az STV biztosítja a kiegyensúlyozott képviseletet a jolle-, tőkesúlyos, közösségi és ifjúsági flottáink között.
+
+        - **Mei-Ling Zhou** — Jolle vezetőedző; fő területe az edzői képzési utak és a téli versenybiztonság.
+        - **Devon Okafor** — Kikötői kapcsolattartó; fő területe a kölcsönös kikötőhelyek és a közös sólya használata.
+        - **Priya Nair** — Ifjúsági vezető; fő területe az iskolai vitorlásoktatási napok és az ifjúsági ösztöndíjak.
+        - **Mateo Silva** — Tőkesúlyos kapitány; fő területe a versenylogisztika és a csónakház karbantartása.
+        - **Hannah Brooks** — Közösségi vitorlázás-vezető; fő területe a kezdők fogadása és a péntek esti közös sütögetések.
+
+        ### 2. A 2026–27-es éves tagdíjak meghatározása
+        Mivel a kikötői helydíjak és a hajóbiztosítás 8%-kal emelkednek, az elnökség azt javasolja, hogy a normál éves tagdíjat **$150-ról $165-ra** módosítsuk, miközben a **$75-os diák / kedvezményes / szociális sávot** változatlanul hagyjuk.
+      tags:
+      - Választások és tagdíjak
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Nagyon örülök, hogy a $75-os kedvezményes sáv változatlan marad – több egyetemista vitorlázó is mondta nekem, hogy ez tette lehetővé számukra, hogy csatlakozzanak a klubhoz ebben a szezonban.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Egyetértek! Még a változatlan $75-os sáv mellett is a normál tagságok $15-os módosítása fedezi a kikötői helydíjak és a biztosítás emelkedését, és még $1,400 tartalékunk is marad."
+    nationals_regatta_funding:
+      title: 'Versenyfinanszírozás jóváhagyása: 2026-os Regionális Partvidéki Bajnokság ($5,000)'
+      description: |
+        Tizennégy klubjolle és négy tőkesúlyos legénység (összesen 46 vitorlázó) jutott ki a **2026-os Regionális Partvidéki Bajnokságra**.
+
+        Ahelyett, hogy táblázatokat küldözgetnénk oda-vissza e-mailben, a teljes költségbontást és a pénztárosi tartalékellenőrzést egy 1 oldalas PDF-ben csatoltuk fent.
+
+        ### Összefoglaló (USD)
+        | Tétel | Költség |
+        | :--- | ---: |
+        | Nevezési díjak (14 jolle + 4 tőkesúlyos) | $1,900 |
+        | Többhajós utánfutós szállítás és sólyadaru-díjak | $1,450 |
+        | Edzői és mentőmotoros üzemanyag + pályajelek | $450 |
+        | Ifjúsági és szociális utazási támogatások (8 × $150) | $1,200 |
+        | **Összesen** | **$5,000** |
+        | *Mínusz a megerősített Harbourfront Chandlery szponzoráció* | *-$2,200* |
+        | **Nettó igény a klub versenytartalékából** | **$2,800** |
+      tags:
+      - Versenyek és finanszírozás
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'A pénztárosi ellenőrzés elkészült: a $2,200 összegű Harbourfront Chandlery szponzoráció már a számlánkon van, így a $2,800 lehívása után **$8,600** marad a versenytartalékban – biztonságosan a $8,000-os vészhelyzeti mentőmotoros- és kikötőhely-minimum felett.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Szuper látni, hogy 8 dedikált ifjúsági/szociális utazási támogatás közvetlenül beépült a versenyköltségvetésbe, ahelyett hogy eseti alapon kezelnénk!"
+    winter_safety_policy:
+      title: Téli esti versenyzés és vízi biztonsági protokoll (május–szeptember)
+      description: |
+        Ahogy rövidülnek a nappalok és csökken az öböl vizének hőmérséklete, versenyvezetőink és mentőmotoros-vezetőink véglegesítik a **Téli biztonsági és versenyprotokollt** (május–szeptember).
+
+        ![A Mindenki a fedélzeten klub vitorlása alkonyatkor](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Javasolt téli szabályok
+        1. **Mentőmotoros a vízen** minden olyan klubversenyen vagy edzésen, ahol legalább 3 jolle száll vízre.
+        2. **Mentőmellény és működő VHF 77-es csatorna** kötelező minden 16:30 után vízre szálló hajón.
+        3. **Aláírt parti napló** (hajó neve, legénység létszáma, várható visszaérkezés) a sólya elhagyása előtt.
+        4. **Szélhatár:** Automatikus átállás a belső öböl pályájára, ha a tartós széllökések meghaladják a 22 csomót.
+
+        Kérjük, nézd át és szavazz alább — május 1. előtt véglegesítjük a protokollt.
+      tags:
+      - Biztonság és versenyzés
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Mint az egyik mentőmotoros-vezető, mind a négy pontot támogatom — **egy aggályom viszont van**: június–júliusban csak 3 engedéllyel rendelkező mentőmotoros-vezetőnk van, így ha *minden* 3 jollés szombat reggeli gyakorláshoz kötelező a mentőmotoros, az utolsó pillanatos lemondásokhoz vezethet, ha valaki megbetegszik. Engedélyezhetnénk a tapasztalt felnőtt vitorlázóknak a páros vitorlázást a védett belső öbölben, ha a szél 12 csomó alatt van?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Nagyon gyakorlatias észrevétel — frissítettem az alábbi javaslatot, hogy 12 csomó alatti szélben engedélyezze a védett belső öbölben való páros vitorlázást felnőtt legénységeknek, amikor nincs elérhető mentőmotoros-vezető, miközben az ifjúsági edzéseken és a nyílt öböli versenyeken továbbra is kötelező marad a mentőmotoros. Így megfelel?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Tagi szavazás: A $12,000-os klubflotta- és szezonális alap elosztása'
+      description: |
+        A sikeres nyári verseny-adománygyűjtésnek és az idei egészséges többletnek köszönhetően **$12,000 USD** áll rendelkezésünkre, amelyet visszaforgathatunk a klubba a 2026–27-es szezonra.
+
+        Öt, tagok által jelölt projekt felelt meg a biztonsági és költségvetési feltételeinknek. Használd az alábbi **pontszavazást**, és oszd el a **6 pontodat** a számodra legfontosabb prioritások között — az első két helyezettet idén tavasszal teljes egészében finanszírozzuk.
+      tags:
+      - Klubflotta
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: A szomszédos kikötői klub felajánlotta, hogy 50/50 arányban megosztja velünk a sólyacsörlő és a rámpa karbantartását, ha felújítjuk a közös csónakházi állványokat – így ez a lehetőség még jobban nyújtja a költségvetésünket.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: 3 elnökségi tag megválasztása (egyetlen átruházható szavazat — STV)
+      details: Rangsorold az 5 jelöltet preferencia sorrendjében (1. választás, 2. választás stb.). Három hely nyitott; 50%-os tagi határozatképességi küszöb szükséges.
+      options:
+      - Mei-Ling Zhou (Jolledzés)
+      - Devon Okafor (Kikötő és kikötőhelyek)
+      - Priya Nair (Ifjúsági vitorlásoktatás)
+      - Mateo Silva (Tőkesúlyosok és logisztika)
+      - Hannah Brooks (Közösségi programok és új tagok)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Jolledzés): 1
+          Priya Nair (Ifjúsági vitorlásoktatás): 2
+          Hannah Brooks (Közösségi programok és új tagok): 3
+          Devon Okafor (Kikötő és kikötőhelyek): 4
+        reason: Remek egyensúly az edzői munka, az ifjúsági utánpótlás és az új tagok fogadása között.
+      - person: ryan
+        choice:
+          Mateo Silva (Tőkesúlyosok és logisztika): 1
+          Devon Okafor (Kikötő és kikötőhelyek): 2
+          Mei-Ling Zhou (Jolledzés): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Jolledzés): 1
+          Mateo Silva (Tőkesúlyosok és logisztika): 2
+          Devon Okafor (Kikötő és kikötőhelyek): 3
+        reason: Idén a csónaktelep és az edzések összehangolása a legfontosabb.
+      - person: sam
+        choice:
+          Priya Nair (Ifjúsági vitorlásoktatás): 1
+          Hannah Brooks (Közösségi programok és új tagok): 2
+          Mei-Ling Zhou (Jolledzés): 3
+      - person: liam
+        choice:
+          Mateo Silva (Tőkesúlyosok és logisztika): 1
+          Mei-Ling Zhou (Jolledzés): 2
+          Devon Okafor (Kikötő és kikötőhelyek): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Közösségi programok és új tagok): 1
+          Priya Nair (Ifjúsági vitorlásoktatás): 2
+          Devon Okafor (Kikötő és kikötőhelyek): 3
+      - person: devon
+        choice:
+          Devon Okafor (Kikötő és kikötőhelyek): 1
+          Priya Nair (Ifjúsági vitorlásoktatás): 2
+          Hannah Brooks (Közösségi programok és új tagok): 3
+      - person: priya
+        choice:
+          Priya Nair (Ifjúsági vitorlásoktatás): 1
+          Mei-Ling Zhou (Jolledzés): 2
+          Hannah Brooks (Közösségi programok és új tagok): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Jolledzés): 1
+          Devon Okafor (Kikötő és kikötőhelyek): 2
+          Priya Nair (Ifjúsági vitorlásoktatás): 3
+    annual_dues_2026:
+      title: 'Indítvány: 2026–27-es éves tagdíj megállapítása ($165 normál / $75 diák és szociális)'
+      details: A normál éves tagdíj $150-ról $165-ra emelése a kikötőhelyi díjak és a hajóbiztosítás drágulásának fedezésére, miközben a $75-os diák-, kedvezményes és szociális kategória változatlan marad.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Így egyensúlyban marad a működési költségvetés anélkül, hogy a tartalékhoz nyúlnánk.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: A $75-os kategória megőrzésével mindenki számára elérhető marad a vitorlázás.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Indítvány: $2,800 jóváhagyása a Klub Regatta Tartalékból a Regionális Bajnokságra ($2,200 szponzorációval)'
+      details: Összesen $5,000 regattaköltségvetés jóváhagyása ($2,200 megerősített Harbourfront Chandlery szponzoráció + $2,800 a Klub Regatta Tartalékból), beleértve 8 × $150 ifjúsági és szociális utazási támogatást (lásd a csatolt PDF-et).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Ezzel még a pénteki határidő előtt biztosítjuk a kedvezményes nevezési díjakat.
+      - person: ryan
+        choice: agree
+        reason: Marad $8,600 tartalékban – ez az $8,000-os alsó határunk felett van.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Az ifjúsági dingi vitorlázóink egész télen keményen edzettek.
+      - person: priya
+        choice: agree
+        reason: Köszönjük, hogy a 8 utazási támogatás is bekerült!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Indítvány: A 2026-os téli biztonsági és versenyzési szabályzat elfogadása'
+      details: 'A 4 pontos téli szabályzat elfogadása: mentő RIB minden 3+ dingis edzésre, kötelező mentőmellény és 77-es VHF-csatorna 16:30 után, aláírt parti napló, valamint 22 csomós szél felett áthelyezés a belső öbölbe.'
+      revised_details: 'A RIB-vezetői visszajelzések alapján frissítve: A 2026-os téli biztonsági szabályzat elfogadása – mentő RIB kötelező az ifjúsági edzéseken és a nyílt kikötői versenyeken (felnőtt legénységeknek 12 csomó alatt engedélyezett a páros vitorlázás a védett belső öbölben, ha nincs elérhető RIB-vezető), kötelező mentőmellény és 77-es VHF-csatorna, aláírt parti napló, valamint 22 csomó felett belső öbölbe való visszahúzódás.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Kell a védett belső öbölre vonatkozó, gyenge szeles páros kivétel, hogy a felnőtt legénységeknek ne kelljen lemondaniuk a 9 órás edzéseket, ha csak 2 RIB-vezető van a városban.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: A frissített, gyenge szeles belső öböl záradék megoldja – szívesen támogatom!
+    equipment_dot_vote:
+      title: Pontelosztás a $12,000-os klubflotta- és szezonkeretről
+      details: Oszd el a 6 pontodat az alábbi, tagok által javasolt öt prioritás között. A két legtöbb pontot kapó cél valósul meg idén tavasszal.
+      options:
+      - 2 új klubtulajdonú Optimist gyakorló dingi és vitorlakészlet
+      - Fedett csónaktelepi állvány és sólyacsörlő felújítása (50/50 megosztásban a szomszédos klubbal)
+      - Ifjúsági és középiskolai vitorlázni tanuló ösztöndíjak
+      - Mentő RIB külmotor-szerviz és kézi VHF-rádiók
+      - Klubház terasz-napellenző és regatta rajtvonal-zászlók
+      votes:
+      - person: jo
+        choice:
+          Ifjúsági és középiskolai vitorlázni tanuló ösztöndíjak: 3
+          Mentő RIB külmotor-szerviz és kézi VHF-rádiók: 3
+        reason: A biztonsági felszerelés az első, emellett fontos az ifjúsági utánpótlás erősítése.
+      - person: ryan
+        choice:
+          Fedett csónaktelepi állvány és sólyacsörlő felújítása (50/50 megosztásban a szomszédos klubbal): 4
+          Mentő RIB külmotor-szerviz és kézi VHF-rádiók: 2
+      - person: mei
+        choice:
+          2 új klubtulajdonú Optimist gyakorló dingi és vitorlakészlet: 4
+          Ifjúsági és középiskolai vitorlázni tanuló ösztöndíjak: 2
+        reason: Az új klubdingikkel a kezdők azonnal vízre szállhatnak.
+      - person: tessa
+        choice:
+          Mentő RIB külmotor-szerviz és kézi VHF-rádiók: 4
+          Fedett csónaktelepi állvány és sólyacsörlő felújítása (50/50 megosztásban a szomszédos klubbal): 2
+      - person: devon
+        choice:
+          Fedett csónaktelepi állvány és sólyacsörlő felújítása (50/50 megosztásban a szomszédos klubbal): 5
+          Ifjúsági és középiskolai vitorlázni tanuló ösztöndíjak: 1
+        reason: Az 50/50-es költségmegosztás megduplázza a pénzünk értékét.
+      - person: priya
+        choice:
+          Ifjúsági és középiskolai vitorlázni tanuló ösztöndíjak: 4
+          2 új klubtulajdonú Optimist gyakorló dingi és vitorlakészlet: 2
+      - person: hannah
+        choice:
+          Klubház terasz-napellenző és regatta rajtvonal-zászlók: 3
+          Ifjúsági és középiskolai vitorlázni tanuló ösztöndíjak: 3
+      - person: mateo
+        choice:
+          2 új klubtulajdonú Optimist gyakorló dingi és vitorlakészlet: 3
+          Klubház terasz-napellenző és regatta rajtvonal-zászlók: 3
+      - person: liam
+        choice:
+          Mentő RIB külmotor-szerviz és kézi VHF-rádiók: 5
+          Fedett csónaktelepi állvány és sólyacsörlő felújítása (50/50 megosztásban a szomszédos klubbal): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Hozzáadtam az indítványhoz a védett belső öbölre vonatkozó, gyenge szeles (<12 csomó) páros kivételt a felnőtt legénységeknek – ránézel újra?"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Telitalálat – máris átállítom a szavazatomat Egyetértek opcióra."
+group:
+  name: Mindenki a fedélzeten Vitorlásklub
+  manual_description: |
+    Egy 210 tagú közösségi jolle-, tőkesúlyos és vitorlásoktató klub, amelyet megválasztott önkéntes elnökség irányít.
+
+    A Loomiót **elnökségi választásokhoz**, **versenyköltségvetésekhez**, **vízi biztonsági protokollokhoz** és az **éves klubflotta-prioritásokhoz** használjuk. Olvasd el a [Klub alapszabályát és biztonsági kézikönyvét](https://example.com/all-hands-handbook), mielőtt csatlakozol egy versenysorozathoz.
+profile:
+  jo_introduction: A Mindenki a fedélzeten Vitorlásklub elnöke. Jolleversenyző, versenyvezető és hétvégi öböljáró túravitorlázó.
+  jo_location: Wellington-öböl
+extra_tags:
+  boatyard: Csónakház
+  clubhouse_social: Klubház és közösség
+subgroups:
+  committee:
+    name: Elnökség
+    description: Megválasztott önkéntes elnökség, amely a klub irányítását, költségvetését és éves szabályzatait fogja össze.
+  race_safety:
+    name: Verseny- és biztonsági csapat
+    description: Versenyvezetők, edzők és mentőmotoros-vezetők, akik a versenynaptárt és a vízi biztonságot felügyelik.
+  youth_scholarships:
+    name: Ifjúsági ösztöndíjak
+    description: Nyújts be privát pályázatot ifjúsági vitorlásoktatási helyekre vagy versenyutazási támogatásra. A jelentkezésedet csak az ösztöndíjbizottság olvashatja.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Jóváhagytuk a $2,800-t a Klub Regatta Tartalékból a $2,200-os Harbourfront Chandlery szponzoráció mellé. Ryan péntekig elutalja a kedvezményes nevezési díjakat és a 8 ifjúsági utazási támogatást.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Elfogadtuk a 2026-os téli biztonsági és versenyzési szabályzatot (május–szeptember), beleértve a felnőtt legénységeknek szóló, <12 csomós védett belső öbölbeli páros kivételt. Tessa és Liam a tél végén átnézi az eseménynaplókat és a RIB-lefedettséget.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair és Mateo Silva lett megválasztva a 2026–28-as Klubbizottságba skót STV rendszerrel (Droop-kvóta). Kétéves megbízatásuk május 1-jén kezdődik.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Jolledzés): 1
+      Devon Okafor (Kikötő és kikötőhelyek): 2
+      Mateo Silva (Tőkesúlyosok és logisztika): 3
+      Priya Nair (Ifjúsági vitorlásoktatás): 4
+    reason: Erős edzői vezetés és gyakorlatias csónaktelepi folytonosság minden osztályban.
+  thread_navigation_description: |
+    <p>A nappalok rövidülésével és a kikötő vizének lehűlésével a versenyvezetőink és a mentő RIB-ek vezetői véglegesítik a <strong>Téli biztonsági és versenyzési szabályzatot</strong> (május–szeptember).</p>
+    <h2>Mentőhajó-lefedettség</h2>
+    <p>A mentő RIB-vezetők beosztásának megerősítése az ifjúsági edzésekre, a nyílt kikötői versenyekre és a gyenge szeles felnőtt belső öbölbeli gyakorlásokra.</p>
+    <h2>Felszerelés és szélhatárok</h2>
+    <p>Kötelező mentőmellény, működő 77-es VHF-csatorna 16:30 után, aláírt parti napló, valamint 22 csomó felett automatikus visszahúzódás a belső öbölbe.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: A 2-es mentő RIB sikeresen vette a rádiópróbát; a tartalék kézi VHF-készülékek feltöltve várnak a csónakházban.
+  - actor: mei
+    body: Az ifjúsági Optimist vitorlázók május közepétől 30 perccel korábban fejezik be, hogy szürkület előtt partra érjünk.
+  - actor: mateo
+    body: A tőkesúlyos hajók kormányosai vállalták, hogy a kikötő elhagyása előtt beírják a legénység létszámát a parti naplóba.
+  - actor: hannah
+    body: Beteszem a téli mentőmellény- és VHF-ellenőrzőlistát az új tagoknak szóló üdvözlőcsomagba.
+  - actor: devon
+    body: A szomszédos kikötői klub megerősítette, hogy szerda esténként ők is figyelik a 77-es VHF-csatornát.
+  - actor: priya
+    body: A szülők kérdezték, hogy a 22 csomós határ a védett belső öbölre is vonatkozik-e – tudjuk ezt pontosítani a végleges szövegben?
+  - actor: tessa
+    body: Jó észrevétel @priya_allhands – az ifjúsági edzések 18 csomó felett a belső öbölben is szünetelnek.
+  - actor: ryan
+    body: A tartalék vízálló melegítőzsákokat és villogófényeket fedezi az idei negyedéves biztonsági keret.
+  comment_edit:
+    actor: tessa
+    before: A kormányosi értekezlet 09:30-kor kezdődik a csónakház emeletén. Kérjük, hozd magaddal a hajód lajstromszámát.
+    after: A kormányosi értekezlet 10:15-kor kezdődik a csónakház emeletén. Kérjük, hozd magaddal a hajód lajstromszámát és egy működő, 77-es csatornára hangolt kézi VHF-rádiót.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Meg tudod erősíteni a mentő RIB-vezetők beosztását a szombati alkonyati értekezlet előtt?"
+  - actor: ryan
+    body: Hozzáadtam a frissített Regatta Tartalék számokat és az ifjúsági utazási támogatások bontását a PDF-hez.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Át tudod nézni a frissített belső öböl záradékot, mielőtt megnyitjuk a végső szavazást?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Kikötőmesteri értesítés: a belső öbölbeli bója ideiglenes áthelyezése'
+    body: A kikötői hatóság a jövő heti kotrás miatt 80 méterrel északabbra helyezi a 4-es belső öbölbeli bóját. Frissítsük a szerdai alkonyati pályarajzot?
+manual_polls:
+  sense_check:
+    title: Készen áll a Téli biztonsági és versenyzési szabályzat tervezete a bizottsági jóváhagyásra?
+    details: |
+      <p>Mielőtt hivatalos szavazást indítunk a május–szeptemberi biztonsági szabályokról, szeretnénk egy gyors hangulatfelmérést a kormányosoktól, edzőktől és versenyvezetőktől.</p>
+      <p>Nézd át a mentő RIB-re vonatkozó szabályokat, a 77-es VHF-csatorna előírását, a parti naplós kijelentkezést és a 22 csomós szélhatárt. Írd meg, min kell még finomítani.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Világos, gyakorlatias szabályok, amelyeket minden osztály plusz papírmunka nélkül tud követni.
+    - person: liam
+      icon: abstain
+      reason: Majdnem jó, de adjunk hozzá egy védett belső öbölbeli, gyenge szeles kivételt a tapasztalt felnőtt legénységeknek arra az esetre, ha kevés a RIB-vezető.
+    - person: mei
+      icon: agree
+      reason: Jól működik az ifjúsági dingi flottának és a téli edzésidőpontokhoz.
+  advice:
+    title: Válassz hajómotor-szerelőt a mentő RIB külmotorjainak szervizeléséhez
+    details: |
+      <p>Biztonsági és hajótárolási felelősként május 1. előtt le kell foglalnom mindkét mentő RIB külmotorjának éves szervizét. Tanácsot kérek, mielőtt a Harbour Marine és az Eastside Outboards között választok.</p>
+      <p>Kérlek, oszd meg a tapasztalataidat az <strong>átfutási idejükkel</strong>, a <strong>garanciális feltételeikkel</strong> és az <strong>alkatrész-ellátottságukkal</strong> kapcsolatban.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: A Harbour Marine tavaly télen 48 óra alatt elkészült az 1-es RIB-bel, és tartanak raktáron tartalék vízkerék-lapátot.
+    - person: ryan
+      icon: agree
+      reason: Az Eastside Outboards $180-ral olcsóbb, de a Harbour Marine 12 hónapos üzleti alkatrészgaranciát ad.
+    - person: mei
+      icon: agree
+      reason: A gyors átfutási idő a legfontosabb, hogy ne maradjanak el a szombati ifjúsági edzések.
+  consent:
+    title: A 2026-os téli biztonsági és versenyprotokoll elfogadása (május–szeptember)
+    details: |
+      <p>Fogadjuk el a négypontos téli biztonsági protokollt május–szeptemberre: mentő RIB a vízen 3 vagy több jolle esetén, mentőmellény és VHF 77-es csatorna 16:30 után, aláírt parti napló, valamint 22 csomós szél felett visszahúzódás a belső öbölbe.</p>
+      <p>A protokoll egy téli szezonra szól, és szeptemberben felülvizsgáljuk. Elég biztonságos ahhoz, hogy kipróbáljuk?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Egyértelmű határértékeket ad a versenyrendezőknek, mielőtt sötétedni kezd.
+    - person: mei
+      icon: agree
+      reason: Jól lefedi az ifjúsági jolle-edzéseinket.
+    - person: liam
+      icon: disagree
+      reason: 'Kifogás: júniusban és júliusban csak 3 engedéllyel rendelkező RIB-vezetőnk van. Engedjük meg a tapasztalt felnőtt legénységeknek a védett belső öbölben a páros vitorlázást 12 csomó alatt, hogy ne maradjanak el a gyakorlások.'
+    - person: jo
+      icon: agree
+      reason: Támogatom, ha bekerül Liam nyugodt vízi felnőtt kivétele.
+  consensus:
+    title: Az All Hands magatartási kódex és ifjúságvédelmi szabályzat elfogadása
+    details: |
+      <p>Ez a dokumentum közös elvárásokat rögzít az edzők, versenyrendezők, kormányosok, szülők és önkéntesek számára minden klubprogramon és idegenbeli regattán.</p>
+      <p>Mivel ezek a vállalások minden tagra érvényesek, konszenzusra törekszünk, mielőtt közzétesszük a Klubkézikönyvben.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Világos elvárások, amelyek az ifjúsági vitorlázókat és az önkéntes edzőket egyaránt védik.
+    - person: priya
+      icon: agree
+      reason: Összhangban van az országos vitorlás ifjúságvédelmi irányelvekkel.
+    - person: sam
+      icon: disagree
+      reason: Kérlek, jelöljünk ki egy független ifjúságvédelmi kapcsolattartót az edzői csapaton kívül, hogy a családok egy semleges személyhez fordulhassanak.
+    - person: hannah
+      icon: agree
+      reason: Támogatom Sam független kapcsolattartóra vonatkozó kiegészítésével.
+  choose:
+    title: Melyik két téma igényel a legtöbb időt a jövő heti vezetőségi ülésen?
+    details: |
+      <p>A keddi vezetőségi ülésen 45 perc nyitott napirendi időnk van. Válassz ki legfeljebb <strong>két témát</strong>, amely élő beszélgetést igényel az aszinkron jóváhagyás helyett.</p>
+      <p>A legtöbb szavazatot kapó témák szerint állítjuk össze a napirendet, és előre kiküldjük az előkészítő anyagokat.</p>
+    options:
+    - name: Téli versenynaptár
+      meaning: Versenyrendezői beosztás és tartalék belső öböli időpontok megerősítése
+    - name: Ifjúsági ösztöndíj feltételei
+      meaning: Pályázati irányelvek és utazási támogatási keretek felülvizsgálata
+    - name: Sólyapálya csörlőjének javítása
+      meaning: Árajánlatok összehasonlítása a közös hajótárolói darura
+    - name: Péntek esti grillezés beosztása
+      meaning: Önkéntes konyhai műszakok egyeztetése tavaszra
+    votes:
+    - person: jo
+      choices:
+      - Téli versenynaptár
+      - Ifjúsági ösztöndíj feltételei
+      reason: Mindkettőben vezetőségi egyeztetés kell május 1. előtt.
+    - person: ryan
+      choices:
+      - Sólyapálya csörlőjének javítása
+      - Ifjúsági ösztöndíj feltételei
+      reason: A csörlőre kapott árajánlatok jövő héten lejárnak, az ösztöndíjak pedig érintik a költségvetést.
+    - person: tessa
+      choices:
+      - Téli versenynaptár
+      - Sólyapálya csörlőjének javítása
+      reason: A biztonsági beosztás és a sólyapálya munkálatai is a kivitelező időbeosztásától függenek.
+    - person: priya
+      choices:
+      - Ifjúsági ösztöndíj feltételei
+      - Téli versenynaptár
+      reason: A családoknak még a tanév kezdete előtt szükségük van az ösztöndíj-határidőkre.
+    - person: hannah
+      choices:
+      - Péntek esti grillezés beosztása
+      - Téli versenynaptár
+      reason: Az új tagok számítanak a péntek esti programokra.
+  score:
+    title: Pontozd a tavaszi klubközi regatta lehetséges helyszíneit
+    details: "<p>Pontozd az egyes helyszíneket <strong>0 (alkalmatlan)</strong> és <strong>10 (ideális)</strong> között a szélvédettség, a sólyapálya kapacitása, a többhajós trélerparkolás és a nézői megközelíthetőség alapján.</p>\n"
+    options:
+    - name: Védett Belső Öböl
+      meaning: Védett vízfelület, széles klubsólya, kényelmes nézői rálátás
+    - name: Külső Kikötői pálya
+      meaning: Tisztább szél a tőkesúlyos hajóknak, hosszabb RIB-kiállás
+    - name: East Point Marina
+      meaning: Jó trélerparkoló, korlátozott füves terület a jollék szereléséhez
+    - name: South Cove part
+      meaning: Csak parti vízretétel, déli hullámzásnak kitett
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: A Belső Öböl adja a legbiztonságosabb vízretételt az ifjúsági jolléknak és a vendég trélereknek is.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: A Külső Kikötőben a legjobb a szél a tőkesúlyosoknak, de a Belső Öböl minden hajóosztálynak működik.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: A rövidebb mentő-RIB kiérkezési idő miatt a Belső Öböl sokkal biztonságosabb a tavaszi széllökésekben.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: Az ifjúsági Optimist flottának védett vízre és füves szerelőterületre van szüksége.
+  rank:
+    title: Rangsorold az oktató jolle-osztályokat a következő flottabővítéshez
+    details: "<p>Rangsorold ezt a négy jolle-osztályt preferencia szerint a klub oktatóflottájához, figyelembe véve a kezdőbarát stabilitást, a szerelési időt, az alkatrész-ellátottságot és a hajótárolói állványhelyet.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Kétszemélyes, strapabíró rotációs öntésű hajótest, kiváló tinédzsereknek és felnőtteknek
+    - name: ILCA / Laser
+      meaning: Egyszemélyes olimpiai osztály, könnyen beszerezhető alkatrészek, aktív klubversenyzés
+    - name: Optimist
+      meaning: Ideális 8–13 éveseknek, szépen elfér a meglévő ifjúsági állványokon
+    - name: '420'
+      meaning: Nagy teljesítményű kétszemélyes oktatóhajó, összetettebb kötélzettel
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Az RS Feva minimális hajótest-karbantartással köti össze az ifjúsági és felnőtt vitorlásoktatást.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Jelenleg a 9–12 éves korosztályból érkezik a legnagyobb kereslet.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: A kétszemélyes hajók segítenek az új tagoknak, hogy már az első napon párban vitorlázhassanak.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: A strapabíró hajótest és az egyszerű kötélzet alacsonyan tartja a műhelyi javítási költségeket.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Könnyű vízre tenni és menteni a téli szélben.
+  allocate_meanings:
+    2 új klubtulajdonú Optimist gyakorló dingi és vitorlakészlet: Két elöregedett kezdő hajótest cseréje a hétvégi vitorlásoktatáshoz
+    Fedett csónaktelepi állvány és sólyacsörlő felújítása (50/50 megosztásban a szomszédos klubbal): Közös tőkeberuházás, amely megduplázza a klub hozzájárulását
+    Ifjúsági és középiskolai vitorlázni tanuló ösztöndíjak: 16 féléves hely finanszírozása helyi diákoknak
+    Mentő RIB külmotor-szerviz és kézi VHF-rádiók: A mentőcsónak-motorok nagyjavítása és 4 vízálló VHF-rádió beszerzése
+    Klubház terasz-napellenző és regatta rajtvonal-zászlók: Időjárásálló árnyékoló az eligazításokhoz és új versenyrendezői zászlók
+  time_poll:
+    title: A szezon előtti versenyrendezői és RIB-kormányosi eligazítás időpontja
+    details: Válaszd ki azokat a 90 perces időpontokat, amelyek megfelelnek neked, hogy átbeszélhessük a téli pályarajzokat, a VHF-eljárásokat és a mentő-RIB-ek ellenőrzését.
+    meeting_name: Szezon előtti versenyrendezői és RIB-kormányosi eligazítás
+    meeting_location: All Hands Klubház — Csónakház-padlás
+    vote_reason: El tudom cserélni a hajóműhelyes műszakomat, ha a csütörtök este a legnépszerűbb időpont.
+    outcome_statement: A szezon előtti versenyrendezői és RIB-kormányosi eligazítást a Csónakház-padláson tartjuk. Kérlek, hozd magaddal a VHF kézirádiódat és az aktuális kormányosi naplódat.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Biztosítja az elővételes regatta-nevezési díjakat a pénteki határidő előtt.
+    - person: ryan
+      icon: agree
+      reason: "$8,600 marad a Regatta Tartalékban — biztonságosan a $8,000-os alsó határunk felett."
+    - person: jo
+      icon: agree
+      reason: Remek egyensúly a versenynevezések és a 8 ifjúsági utazási támogatás között.
+  weighted_voting:
+    title: Téli sólyatéri és kikötőhelyi elosztás jóváhagyása
+    details: "<p>A téli szárazföldi tárolóbölcsők és bójahelyek elosztása a klub tőkesúlyos hajóközösségei és dingiflottái között. A teljes tőkesúlyos hajóközösségek szavazata 2-es súlyú, a dingiflotta-képviselőké 1-es, az ifjúsági/közösségi megfigyelőké pedig 0-s.</p>"
+    weights:
+      mateo:
+        title: Tőkesúlyos hajóközösség képviselője
+        weight: 2
+      jo:
+        title: Klubkommodor (tőkesúlyosok)
+        weight: 2
+      ryan:
+        title: Pénztáros · Dingiflotta
+        weight: 1
+      mei:
+        title: Vezetőedző · Dingiflotta
+        weight: 1
+      priya:
+        title: Ifjúsági megfigyelő
+        weight: 0
+      hannah:
+        title: Közösségi megfigyelő
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Fedezi a kikötőhelyi és biztosítási díjak 8%-os emelkedését a tartalékok megbontása nélkül.
+    - person: jo
+      icon: agree
+      reason: Egyensúlyban tartja a működési költségeket a 2026–27-es szezonra.
+    - person: hannah
+      icon: agree
+      reason: A $75-os diák- és szociális kategória megőrzése hozzáférhetővé teszi a vitorlázást.
+    - person: liam
+      icon: disagree
+      reason: Inkább két szezonra osztanám el a $15-os emelést.
+    - person: tessa
+      icon: agree
+      reason: Észszerű kiigazítás az emelkedő hajóműhelyi karbantartási költségek mellett.
+calendar:
+  events:
+    committee_meeting:
+      title: Havi elnökségi ülés
+      location: All Hands Klubház és https://meet.example.com/all-hands-committee
+      details: |
+        <p>Havi önkéntes elnökségi ülés a Regionális Bajnokság költségvetésének áttekintésére, a téli alkonyati biztonsági fedezet megerősítésére és a hajóműhelyi karbantartási prioritások egyeztetésére.</p>
+        <p><mark>Kérlek, jelezd vissza a részvételedet, hogy előkészíthessük a Csónakház-padlást.</mark> A távolról csatlakozó tagok a fenti linken léphetnek be.</p>
+        <table><thead><tr><th>Napirendi pont</th><th>Felelős</th></tr></thead><tbody><tr><td>Regionális Bajnokság finanszírozása</td><td>Mateo Silva</td></tr><tr><td>Téli biztonsági protokoll</td><td>Tessa Korhonen</td></tr><tr><td>Klub Flotta Alap eredmények</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: A Csónakház-padlásról vezetem az ülést.
+      - person: ryan
+        icon: agree
+        reason: Viszem a kinyomtatott Regatta Tartalék összefoglalót.
+      - person: tessa
+        icon: agree
+        reason: Visszaigazolva — viszem a téli RIB-beosztást.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Online csatlakozom, ha elhúzódik a tőkesúlyosok partra emelése.
+      - person: liam
+        icon: disagree
+        reason: Part menti hajóátadáson vagyok.
+    twilight_race:
+      title: 'Téli alkonyati verseny #1'
+      location: All Hands Sólya és Belső kikötő
+      details: "<p>A téli alkonyati sorozat nyitóversenye. Kormányosi eligazítás 16:45-kor, figyelmeztető jelzés 17:15-kor, VHF 77-es csatorna.</p>"
+    working_bee:
+      title: Szezon előtti hajóműhelyi felszerelés és közösségi munkanap
+      location: All Hands Hajóműhely és Sólya
+      details: "<p>Optimist kötélzetek ellenőrzése, a sólyarámpa magasnyomású mosása, valamint a mentő-RIB mentőmellényeinek és VHF kézirádióinak átvizsgálása. Grill ebédet biztosítunk.</p>"
+    open_day:
+      title: Ifjúsági vitorlás nyílt nap
+      location: All Hands Dingi-part
+      details: "<p>Ingyenes 30 perces próbavitorlázás helyi középiskolásoknak és családoknak az edzői csapatunk vezetésével.</p>"
+    agm:
+      title: 2026-os éves közgyűlés
+      location: All Hands Klubház — Nagyterem
+      details: "<p>Éves klubbeszámoló, a skót STV elnökségi választás eredményei és a 2026–27-es tagdíjak jóváhagyása.</p>"
+    subgroup_rib_check:
+      title: Mentő-RIB biztonsági és külmotor-ellenőrzés
+      location: Hajóműhely, 2-es állás
+      details: "<p>Tél előtti külmotor-próbajáratás, vészleállító zsinór ellenőrzése és vízálló VHF 77-es csatorna teszt a Verseny- és Biztonsági Csapat kormányosai számára.</p>"
+  outcome_review:
+    title: Tengeri biztosítás megújításának jóváhagyása
+    details: "<p>A klub hajótest-, közfelelősség- és mentő-RIB tengeri biztosításának megújítása a 2026–27-es szezonra.</p>"
+    statement: A tengeri biztosítás megújítva a Harbour Underwriters biztosítónál. A téli versenyek kezdete előtt felül kell vizsgálni a mentő-RIB értékbecslését és az önrészt.
+  external_calendar:
+    name: Kikötői árapály- és versenynaptár
+    events:
+    - uid: summer-cup
+      name: Kikötői Nyári Kupa
+      location: Külső kikötő
+    - uid: autumn-regatta
+      name: Őszi Klubközi Regatta
+      location: Védett Belső-öböl
+    - uid: winter-series
+      name: Regionális Téli Dingi Sorozat
+      location: Kikötői Vitorlásközpont
+    - uid: spring-opening
+      name: Tavaszi Szezonnyitó Nap
+      location: All Hands sólya
+    - uid: tide-1
+      name: Tavaszi Dagály- és Csatornaverseny
+      location: Kikötőbejárat
+      description: Regionális kikötői verseny — az All Hands tőkesúlyos hajói 09:30-kor rajtolnak.
+    - uid: tide-2
+      name: Klubközi Esti Üldözéses Verseny
+      location: Belső kikötő
+      description: Közös szerdai esti üldözéses verseny a szomszédos kikötői klubokkal.
+    - uid: coastal-champs
+      name: 2026-os Regionális Parti Bajnokság
+      location: Port Bay jachtkikötő
+      description: Kétnapos regionális bajnokság dingi és tőkesúlyos flották számára.
+templates:
+  discussion_template:
+    name: Regatta-támogatási kérelem
+    description: Alapértelmezett sablon flottaregatta-költségvetésekhez és tartalékigénylésekhez
+    default_title: 'Regatta-támogatási kérelem: [Esemény neve]'
+    help: Csatolj egy 1 oldalas költségvetési PDF-et, és kérd meg a pénztárost, hogy a szavazás megnyitása előtt erősítse meg a tartalék egyenlegét.
+    tag: Versenyek és finanszírozás
+    body: |
+      <p><strong>Esemény és flotta összefoglalója</strong><br>Sorold fel a részt vevő hajókat, a vitorlázók számát és a nevezési határidőket.</p>
+      <p><strong>Költségvetés részletezése</strong><br>Add meg a nevezési díjakat, a tréleres szállítást, az edzői/RIB üzemanyagot, az ifjúsági utazási támogatásokat és a visszaigazolt szponzorációkat.</p>
+      <p><strong>Pénztárosi ellenőrzés</strong><br>Erősítsd meg, hogy a Klub Regatta Tartalékból történő nettó lehívás után az egyenleg a $8,000-os vészhelyzeti minimum felett marad.</p>
+  poll_template:
+    name: Regatta-támogatási indítvány
+    subtitle: Klubtartalék felhasználásának jóváhagyása 50%-os határozatképességgel és pénztárosi jóváhagyással
+    help: Használd ezt az indítványt $1,000 feletti regatta-költségvetésekhez. A szavazás megnyitása előtt csatold a költségvetési összefoglaló PDF-et a szálhoz.
+    example_title: 'Indítvány: $[összeg] jóváhagyása a Klub Regatta Tartalékból'
+    example_details: |
+      <p><strong>Nettó tartalékigény</strong><br>Add meg a teljes költségvetést, a visszaigazolt szponzorációkat és a Regatta Tartalékból történő nettó lehívást.</p>
+      <p><strong>Pénztárosi tartalékellenőrzés</strong><br>Erősítsd meg, hogy a fennmaradó egyenleg a mentőhajóra és kikötőhelyekre elkülönített $8,000-os minimum felett marad.</p>
+    tag: Versenyek és finanszírozás
+    options:
+    - name: Egyetértek
+      icon: agree
+      meaning: Jóváhagyom a regatta támogatását a költségvetés szerint
+      prompt: Van bármilyen feltételed vagy megjegyzésed a pénztáros számára?
+    - name: Tartózkodom
+      icon: abstain
+      meaning: Semleges vagyok, vagy összeférhetetlenség miatt visszalépek
+      prompt: Miért tartózkodsz?
+    - name: Nem értek egyet
+      icon: disagree
+      meaning: Nem hagyom jóvá ezt a támogatást a jelenlegi javaslat szerint
+      prompt: Milyen költségvetési módosítás oszlatná el az aggályodat?
+formatting_showcase:
+  title: Tavaszi Regatta biztonsági és pályaeligazítás
+  body_html: |
+    <h2>Pálya- és biztonsági összefoglaló</h2>
+    <p>A szombati regattára vízre szálló mind a <strong>18 klubhajónak</strong> alá kell írnia a parti ívet, és figyelnie kell a <em>VHF 77-es csatornát</em>. <mark>22 csomó felett a belső-öböli tartalékpálya lép életbe.</mark></p>
+    <ul><li>Az 1-es mentő-RIB az ifjúsági Optimist pályát biztosítja</li><li>A 2-es mentő-RIB a külső tőkesúlyos bóját biztosítja</li></ul>
+    <blockquote><p>Egyetlen dingi sem szállhat vízre ellenőrzött mentőmellény és aláírt legénységi létszám nélkül.</p></blockquote>
+    <table><thead><tr><th>Flotta</th><th>Eligazítás</th><th>Első rajt</th></tr></thead><tbody><tr><td>Ifjúsági Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Tőkesúlyosok</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Sólyadaru foglalásának visszaigazolása a többhajós trélerhez
+    assignee: mateo
+    done: true
+  - text: Mentőmellények és VHF kézirádiók ellenőrzése a 2-es mentő-RIB-en
+    assignee: liam
+    done: false
+  - text: Ifjúsági regatta utazási támogatások kifizetése
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Harbourfront Chandlery szponzorációs számla
+  existing_body: "<p>Szia Ryan — a Harbourfront Chandlery visszaigazolta a $2,200-os regatta-szponzorációt. Meg tudnád nézni a GST-bizonylatuk adatait, mielőtt frissítem a klub támogatási szálát?</p>"
+move_items:
+  side_comment: 'Gyors mellékmegjegyzés, ha már a tréleres szállításról beszélünk: a kéttengelyes hajószállító tréler fékkábelét ki kell cserélni a jövő havi parti út előtt.'
+  new_thread_title: Többhajós tréler fék- és vonófej-javítása
+  new_thread_body: "<p>Áthelyezve a Regionális Bajnokság támogatási szálából, hogy külön követhessük a kéttengelyes tréler fékkábelét és a műszaki vizsgát.</p>"
+translation_example:
+  translated_body: Tőkesúlyos kapitányként megerősíthetem, hogy négy klubhajó készen áll a szombati regattára, és megoszthatjuk a többhajós trélert.
+chatbots:
+  webhook_name: Mindenki a fedélzeten Vitorlásklub csevegés
+  matrix_name: 'Mindenki a fedélzeten Matrix #clubhouse'
+  invite_message: Megnyílt a versenyfinanszírozási szavazás — kérjük, nézd át a csatolt költségvetési PDF-et, és add le a szavazatodat péntekig.
+playwright_inputs:
+  search_query: verseny
+  at_link_prefix: 'Nézd át a költségvetés részleteit itt: @'
+  at_link_query: verseny
+  comment_draft: Tudok hozni tartalék VHF rádiókat, és szombat előtt ellenőrzöm a mentő-RIB üzemanyagát.
+  comment_reply_draft: Köszi — hozzáadom a csendes vízi kivételt az eligazítási jegyzetekhez.
+  comment_mention_prefix: 'Meg tudnád erősíteni a biztonsági eligazítás időpontját, '
+  group_mention_prefix: 'Téli biztonsági frissítés a következőnek: '
+  new_group_name: Kikötői Vitorlás Szövetség
+  new_group_description: Klubok közötti versenyek, közös kikötőhelyek és biztonsági képzések koordinálása a kikötőben.
+  new_subgroup_name: Verseny- és Biztonsági Csapat
+  new_subgroup_description: Versenyvezetők, edzők és mentőcsónak-vezetők, akik a versenyprogramot és a vízi biztonságot felügyelik.
+  join_request_intro: A keleti kikötőben egy tőkesúlyos hajón vagyok legénység, és szeretnék csatlakozni a szerda esti versenyekhez, valamint segíteni a versenybizottság munkájában.
+  parent_group_invite_message: A Bizottság szeretné, ha minden klubtag átnézné a téli versenyzés biztonsági protokollját, mielőtt május 1-jén véglegesítjük.
+  guest_invite_message: Nagyon értékelnénk a kikötői forgalommal kapcsolatos visszajelzésedet, mielőtt véglegesítjük a szombati versenypályát.
+  poll_reminder_message: Kérjük, add le a szavazatodat péntekig, hogy véglegesíthessük a téli biztonsági protokollt.
+  set_title_value: Biztonsági és csónakház-felelős
+  new_thread_title: Tavaszi Regatta önkéntes beosztás és biztonsági terv
+  new_thread_body: "<p>Véglegesítsük a versenyvezetőket, a mentőcsónak-vezetőket és a sólyapálya segítőit a jövő havi Tavaszi Regattára.</p><p>Írd meg az általad preferált délelőtti vagy délutáni műszakot egy hozzászólásban lent.</p>"
+  context_edit_summary: Hozzáadtuk a csendes vízi, belső öbölre vonatkozó párban hajózási kivételt felnőtt legénységeknek 12 csomó alatt.
+  task_draft_1: Sólyapálya darufoglalás megerősítése
+  task_draft_2: Mentőmellények ellenőrzése a 2-es mentőcsónakon
+  new_tag_name: Csónakház
+  vote_reason_draft: Rögzíti az elővételes nevezési díjakat és garantál 8 ifjúsági utazási támogatást.
+  vote_change_reason: A frissített, csendes vízi belső öbölre vonatkozó záradék megoldja — örömmel támogatom!
+  event_form_title: Szezon előtti csónakházi felszerelés és közös munkanap
+  event_form_location: Mindenki a fedélzeten Csónakház és Sólyapálya
+  event_form_details: Az Optimist felszerelés ellenőrzése, a sólyapálya nagynyomású mosása és az összes kézi VHF rádió tesztelése a téli versenyzés előtt.
+  direct_form_title: Harbourfront Hajófelszerelés szponzorációs számla
+  direct_form_body: Meg tudnád nézni az áfás nyugta adatait a $2,200-os szponzorációról, mielőtt frissítem a klub verseny szálát?

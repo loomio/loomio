@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (lt — Lietuvių)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: lt
+base:
+  group:
+    name: Buriavimo klubas „Visos rankos“
+    description: |
+      Sveikas atvykęs į pavyzdinę grupę **Buriavimo klubas „Visos rankos“** – 210 narių bendruomeninį švertbotų, kilinių jachtų ir buriavimo mokymų klubą, kurį valdo išrinktas savanorių komitetas.
+
+      Patyrinėk, kaip narių valdomas klubas perkelia tvirtinimus iš triukšmingų pokalbių grupių, kad mėnesiniai komiteto posėdžiai išliktų strategiški, rengia skaidrius **STV komiteto rinkimus**, tvirtina regatų biudžetus su aiškiu iždininko patvirtinimu ir kviečia narius kartu paskirstyti klubo flotilės lėšas.
+
+      *Įkvėpta mūsų draugų iš [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/) – Velingtono drakonų valčių klubo, kurio savanorių komitetas perkėlė kasdienius sprendimus į „Loomio“, kad mėnesiniai susitikimai liktų skirti veiklai ant vandens.*
+  tags:
+    start_here: Pradėk čia
+    elections_dues: Rinkimai ir mokesčiai
+    regatta_funding: Regatos ir finansavimas
+    safety_racing: Saugumas ir lenktynės
+    club_fleet: Klubo flotilė
+  people:
+    jo:
+      title: Klubo komodoras
+    ryan:
+      title: Iždininkas ir rėmimas
+    mei:
+      title: Vyriausioji trenerė · Švertbotų flotilė
+    sam:
+      title: Klubo sekretorius
+    tessa:
+      title: Saugumo ir elingo pareigūnė
+    mateo:
+      title: Kilinių jachtų lenktynių kapitonas
+    hannah:
+      title: Bendruomeninis buriavimas ir nauji nariai
+    devon:
+      title: Ryšiai su klubais ir uostu
+    priya:
+      title: Jaunimo buriavimo mokymų vadovė
+    liam:
+      title: Gelbėjimo katerio škiperis ir varžybų teisėjas
+  discussions:
+    welcome_club_guide:
+      title: Sveikas atvykęs į buriavimo klubą „Visos rankos“ — Kaip kartu priimame sprendimus
+      description: |
+        Sveikas atvykęs į **Buriavimo klubą „Visos rankos“** – 210 buriuotojų namus, vienijančius mūsų jaunimo „Optimist“ ir „Laser“ flotilę, trečiadienio prieblandos kilines jachtas ir savaitgalio buriavimo mokymus.
+
+        Klubo valdymą perkėlėme čia iš „WhatsApp“ ir el. pašto gijų, kad mėnesiniai komiteto posėdžiai galėtų sutelkti dėmesį į **strategiją ir narių patirtį**, o ne į rutininių tvirtinimų žymėjimą.
+
+        ### Kaip dalyvauja nariai
+        - **Rinkimai ir mokesčiai:** metinės komiteto vietos renkamos vieno perkeliamojo balso (STV) būdu, kad kiekviena flotilė būtų sąžiningai atstovaujama.
+        - **Regatų ir biudžeto tvirtinimas:** finansavimo prašymuose prieš balsavimą pateikiamas aiškus biudžeto PDF ir iždininko rezervo patikra.
+        - **Saugumo ir lenktynių protokolai:** varžybų teisėjai, treneriai ir gelbėjimo RIB katerių škiperiai asinchroniškai derina taisykles ant vandens prieš jas patvirtinant.
+        - **Metinis klubo flotilės fondas:** kiekvienas nario mokestį sumokėjęs narys gauna 6 taškų skirstymo taškus, kad padėtų nustatyti, kur skirti klubo perteklių.
+
+        *Patarimas:* gali atsakyti į bet kurį pranešimo el. laišką tiesiai iš savo gautųjų arba per kelias sekundes balsuoti telefonu.
+      tags:
+      - Pradėk čia
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Trumpas priminimas naujiems nariams: nebūtina būti komitete, kad galėtum komentuoti ar siūlyti idėjas! Tiesiog pažymėk `@jo_allhands` arba `@sam_allhands`, jei reikia pagalbos rengiant nario pasiūlymą.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: 2026 m. metiniai komiteto rinkimai (STV) ir nario mokestis
+      description: |
+        Atėjo laikas mūsų metiniam narių balsavimui! Visi nario mokestį sumokėję nariai gali balsuoti dėl dviejų toliau pateiktų klausimų:
+
+        ### 1. Išrinkti 3 komiteto narius (vieno perkeliamojo balso būdas — STV)
+        Penki nariai buvo nominuoti trims laisvoms 2 metų komiteto vietoms. Surikiuok kandidatus pagal pirmenybę (1 = aukščiausia). STV užtikrina subalansuotą mūsų švertbotų, kilinių jachtų, bendruomeninio ir jaunimo buriavimo flotilių atstovavimą.
+
+        - **Mei-Ling Zhou** — vyriausioji švertbotų trenerė; dėmesys treniruočių programoms ir žiemos lenktynių saugumui.
+        - **Devon Okafor** — ryšiai su uostu; dėmesys abipusiam švartavimuisi ir bendrai prieigai prie slipo.
+        - **Priya Nair** — jaunimo vadovė; dėmesys mokyklų buriavimo mokymų dienoms ir jaunimo stipendijoms.
+        - **Mateo Silva** — kilinių jachtų kapitonas; dėmesys regatų logistikai ir elingo priežiūrai.
+        - **Hannah Brooks** — bendruomeninio buriavimo vadovė; dėmesys naujokų priėmimui ir penktadienio vakaro kepsninėms.
+
+        ### 2. Nustatyti 2026–27 m. metinį nario mokestį
+        Prieplaukos mokesčiams ir jūriniam draudimui pabrangus 8 %, komitetas siūlo pakoreguoti standartinį metinį mokestį nuo **$150 iki $165**, o **$75 studentų / lengvatinį / sunkios padėties tarifą** palikti nepakitusį.
+      tags:
+      - Rinkimai ir mokesčiai
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Labai džiaugiuosi, kad paliekame $75 lengvatinį tarifą nepakitusį – keli studentai buriuotojai man sakė, kad būtent tai leido jiems šį sezoną prisijungti prie „Visų rankų“.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Pritariu! Net ir palikus $75 tarifą nepakitusį, $15 standartinės narystės korekcija padengia prieplaukos ir draudimo pabrangimą bei dar lieka $1,400 rezervo."
+    nationals_regatta_funding:
+      title: 'Regatos finansavimo patvirtinimas: 2026 m. regioninis pakrantės čempionatas ($5,000)'
+      description: |
+        Keturiolika klubo švertbotų ir keturios kilinių jachtų įgulos (iš viso 46 buriuotojai) pateko į **2026 m. regioninį pakrantės čempionatą**.
+
+        Užuot siuntinėję skaičiuokles el. paštu pirmyn ir atgal, išsamią išlaidų suvestinę ir iždininko rezervo patikrą pridėjome kaip 1 puslapio PDF viršuje.
+
+        ### Suvestinė (USD)
+        | Eilutė | Suma |
+        | :--- | ---: |
+        | Regatos startiniai mokesčiai (14 švertbotų + 4 kilinės jachtos) | $1,900 |
+        | Kelių laivų priekabos transportavimas ir slipo krano mokesčiai | $1,450 |
+        | Trenerio ir gelbėjimo RIB katerio kuras + distancijos ženklai | $450 |
+        | Jaunimo ir sunkios padėties buriuotojų kelionės dotacijos (8 × $150) | $1,200 |
+        | **Iš viso** | **$5,000** |
+        | *Atėmus patvirtintą „Harbourfront Chandlery“ rėmimą* | *-$2,200* |
+        | **Grynasis prašymas iš klubo regatų rezervo** | **$2,800** |
+      tags:
+      - Regatos ir finansavimas
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Iždininko patikra baigta: $2,200 „Harbourfront Chandlery“ rėmimas jau yra mūsų sąskaitoje, todėl panaudojus $2,800 regatų rezerve liks **$8,600** – saugiai virš mūsų $8,000 avarinio gelbėjimo katerio ir švartavimosi ribos.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Puiku matyti 8 tikslines jaunimo / sunkios padėties kelionės dotacijas, įtrauktas tiesiai į regatos biudžetą, o ne sprendžiamas paskutinę minutę!"
+    winter_safety_policy:
+      title: Žiemos prieblandos lenktynės ir saugumo ant vandens protokolas (gegužė–rugsėjis)
+      description: |
+        Trumpėjant šviesiajam paros metui ir vėstant uosto vandeniui, mūsų varžybų teisėjai ir gelbėjimo RIB katerių škiperiai baigia rengti **Žiemos saugumo ir lenktynių protokolą** (gegužė–rugsėjis).
+
+        ![Klubo „Visos rankos“ jachta buriuoja prieblandoje](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Siūlomos žiemos taisyklės
+        1. **Gelbėjimo RIB kateris ant vandens** kiekvienose klubo lenktynėse ar treniruotėje, kai išplaukia 3 ir daugiau švertbotų.
+        2. **Gelbėjimosi liemenės ir veikiantis VHF 77 kanalas** privalomi visiems laivams, išplaukiantiems po 16:30.
+        3. **Pasirašytas kranto žurnalas** (laivo pavadinimas, įgulos skaičius, numatomas grįžimas) prieš paliekant slipą.
+        4. **Vėjo riba:** automatinis perkėlimas į vidinės įlankos distanciją, jei pastovūs gūsiai viršija 22 mazgus.
+
+        Peržiūrėk ir balsuok žemiau – galutinį protokolą patvirtinsime iki gegužės 1 d.
+      tags:
+      - Saugumas ir lenktynės
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Kaip vienas iš gelbėjimo RIB katerio škiperių, palaikau visus keturis punktus – **tik vienas rūpestis**: birželį ir liepą turime tik 3 licencijuotus RIB škiperius, todėl reikalavimas turėti RIB katerį *kiekvienai* 3 švertbotų šeštadienio ryto treniruotei gali priversti paskutinę minutę atšaukti užsiėmimus, jei kas nors susirgtų. Ar galėtume leisti patyrusiems suaugusiems buriuotojams plaukti poromis apsaugotoje vidinėje įlankoje, kai vėjas silpnesnis nei 12 mazgų?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Labai praktiška pastaba – atnaujinau žemiau esantį pasiūlymą, kad suaugusiųjų įguloms būtų leidžiama plaukti poromis apsaugotoje vidinėje įlankoje esant silpnesniam nei 12 mazgų vėjui, kai nėra laisvo RIB škiperio, bet RIB kateris liktų privalomas jaunimo treniruotėms ir atviro uosto lenktynėms. Ar taip tinka?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Narių balsavimas: paskirstyti $12,000 klubo flotilės ir sezono fondą'
+      description: |
+        Dėl sėkmingo vasaros regatos lėšų rinkimo ir gero šių metų pertekliaus turime **$12,000 USD**, kuriuos galime reinvestuoti į klubą 2026–27 m. sezonui.
+
+        Penki narių pasiūlyti projektai atitiko mūsų saugumo ir biudžeto kriterijus. Pasinaudok toliau esančiu **taškų skirstymu** ir padalyk savo **6 taškus** tarp tau svarbiausių prioritetų – du daugiausia taškų surinkę projektai šį pavasarį bus finansuoti pilnai.
+      tags:
+      - Klubo flotilė
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Mūsų kaimyninis uosto klubas pasiūlė pasidalyti slipo gervės ir rampos priežiūros išlaidas 50/50, jei atnaujinsime bendrus elingo stelažus – todėl ši parinktis dar labiau praplečia mūsų biudžetą.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Išrinkti 3 komiteto narius (vieno perkeliamojo balso būdas — STV)
+      details: Surikiuok 5 kandidatus pagal pirmenybę (1-as pasirinkimas, 2-as pasirinkimas ir t. t.). Laisvos trys vietos; reikalingas 50 % narių kvorumas.
+      options:
+      - Mei-Ling Zhou (Švertbotų treniruotės)
+      - Devon Okafor (Uostas ir švartavimasis)
+      - Priya Nair (Jaunimo buriavimo mokymai)
+      - Mateo Silva (Kilinės jachtos ir logistika)
+      - Hannah Brooks (Renginiai ir nauji nariai)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Švertbotų treniruotės): 1
+          Priya Nair (Jaunimo buriavimo mokymai): 2
+          Hannah Brooks (Renginiai ir nauji nariai): 3
+          Devon Okafor (Uostas ir švartavimasis): 4
+        reason: Puiki treniravimo, jaunimo ugdymo ir naujų narių priėmimo pusiausvyra.
+      - person: ryan
+        choice:
+          Mateo Silva (Kilinės jachtos ir logistika): 1
+          Devon Okafor (Uostas ir švartavimasis): 2
+          Mei-Ling Zhou (Švertbotų treniruotės): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Švertbotų treniruotės): 1
+          Mateo Silva (Kilinės jachtos ir logistika): 2
+          Devon Okafor (Uostas ir švartavimasis): 3
+        reason: Eltingo ir treniruočių koordinavimas šiemet yra svarbiausi prioritetai.
+      - person: sam
+        choice:
+          Priya Nair (Jaunimo buriavimo mokymai): 1
+          Hannah Brooks (Renginiai ir nauji nariai): 2
+          Mei-Ling Zhou (Švertbotų treniruotės): 3
+      - person: liam
+        choice:
+          Mateo Silva (Kilinės jachtos ir logistika): 1
+          Mei-Ling Zhou (Švertbotų treniruotės): 2
+          Devon Okafor (Uostas ir švartavimasis): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Renginiai ir nauji nariai): 1
+          Priya Nair (Jaunimo buriavimo mokymai): 2
+          Devon Okafor (Uostas ir švartavimasis): 3
+      - person: devon
+        choice:
+          Devon Okafor (Uostas ir švartavimasis): 1
+          Priya Nair (Jaunimo buriavimo mokymai): 2
+          Hannah Brooks (Renginiai ir nauji nariai): 3
+      - person: priya
+        choice:
+          Priya Nair (Jaunimo buriavimo mokymai): 1
+          Mei-Ling Zhou (Švertbotų treniruotės): 2
+          Hannah Brooks (Renginiai ir nauji nariai): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Švertbotų treniruotės): 1
+          Devon Okafor (Uostas ir švartavimasis): 2
+          Priya Nair (Jaunimo buriavimo mokymai): 3
+    annual_dues_2026:
+      title: 'Pasiūlymas: nustatyti 2026–2027 m. metinį nario mokestį – $165 standartinis / $75 studentams ir lengvatinis'
+      details: Padidinti standartinį metinį nario mokestį nuo $150 iki $165, kad padengtume išaugusias prieplaukos stovėjimo ir laivų draudimo išlaidas, paliekant $75 studentų ir lengvatinį tarifą nepakeistą.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Išlaiko subalansuotą veiklos biudžetą neliečiant rezervų.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: Išsaugotas $75 tarifas užtikrina, kad buriavimas liktų prieinamas.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Pasiūlymas: patvirtinti $2,800 iš klubo regatų rezervo regioniniam čempionatui (su $2,200 rėmimu)'
+      details: Patvirtinti bendrą $5,000 regatos biudžetą ($2,200 patvirtintas „Harbourfront Chandlery“ rėmimas + $2,800 iš klubo regatų rezervo), įskaitant 8 × $150 kelionės stipendijas jaunimui ir lengvatinėms grupėms (žr. pridėtą PDF).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Užtikrina ankstyvosios registracijos mokesčius iki penktadienio termino.
+      - person: ryan
+        choice: agree
+        reason: Rezerve lieka $8,600 – daugiau nei mūsų nustatyta $8,000 riba.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Mūsų jaunimo švertbotų buriuotojai visą žiemą atkakliai treniravosi.
+      - person: priya
+        choice: agree
+        reason: Ačiū, kad įtraukėte 8 kelionės stipendijas!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Pasiūlymas: patvirtinti 2026 m. žiemos saugos ir lenktynių protokolą'
+      details: 'Patvirtinti 4 punktų žiemos protokolą: gelbėjimo RIB kateris visoms 3+ švertbotų treniruotėms, privalomos gelbėjimosi liemenės ir 77 VHF kanalas po 16:30, pasirašytas išplaukimo žurnalas krante ir persikėlimas į vidinę įlanką pučiant 22 mazgų vėjui.'
+      revised_details: 'Atnaujinta po RIB katerių kapitonų pastabų: patvirtinti 2026 m. žiemos saugos protokolą – gelbėjimo RIB kateris privalomas jaunimo treniruotėms ir lenktynėms atviroje įlankoje (suaugusiųjų įguloms leidžiama buriuoti poromis užuovėjoje vidinėje įlankoje pučiant mažiau nei 12 mazgų vėjui, kai nėra RIB kapitono), privalomos gelbėjimosi liemenės ir 77 VHF kanalas, pasirašytas išplaukimo žurnalas krante ir persikėlimas į vidinę įlanką pučiant 22 mazgų vėjui.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Reikia išimties buriavimui poromis ramioje vidinėje įlankoje, kad suaugusiųjų įguloms nereikėtų atšaukti 9 val. treniruočių, kai mieste yra tik 2 RIB kapitonai.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: Atnaujintas punktas dėl ramaus vandens vidinėje įlankoje išsprendžia problemą – mielai pritariu!
+    equipment_dot_vote:
+      title: 'Paskirstymas: mūsų $12,000 klubo laivyno ir sezono fondas'
+      details: Paskirstyk savo 6 taškus tarp penkių narių pasiūlytų prioritetų žemiau. Du daugiausia taškų surinkę prioritetai bus finansuoti šį pavasarį.
+      options:
+      - 2 nauji klubo mokomieji „Optimist“ švertbotai ir burių komplektai
+      - Dengta laivų saugyklos stoginė ir slipo gervės atnaujinimas (išlaidas dalijantis 50/50 su kaimyniniu klubu)
+      - Buriavimo mokymosi stipendijos jaunimui ir gimnazistams
+      - Gelbėjimo RIB pakabinamo variklio techninė priežiūra ir nešiojamosios VHF radijo stotelės
+      - Klubo terasos stoginė ir regatų starto linijos vėliavos
+      votes:
+      - person: jo
+        choice:
+          Buriavimo mokymosi stipendijos jaunimui ir gimnazistams: 3
+          Gelbėjimo RIB pakabinamo variklio techninė priežiūra ir nešiojamosios VHF radijo stotelės: 3
+        reason: Pirmiausia saugos įranga, taip pat jaunimo ugdymo stiprinimas.
+      - person: ryan
+        choice:
+          Dengta laivų saugyklos stoginė ir slipo gervės atnaujinimas (išlaidas dalijantis 50/50 su kaimyniniu klubu): 4
+          Gelbėjimo RIB pakabinamo variklio techninė priežiūra ir nešiojamosios VHF radijo stotelės: 2
+      - person: mei
+        choice:
+          2 nauji klubo mokomieji „Optimist“ švertbotai ir burių komplektai: 4
+          Buriavimo mokymosi stipendijos jaunimui ir gimnazistams: 2
+        reason: Nauji klubo švertbotai padeda pradedantiesiems iš karto išplaukti į vandenį.
+      - person: tessa
+        choice:
+          Gelbėjimo RIB pakabinamo variklio techninė priežiūra ir nešiojamosios VHF radijo stotelės: 4
+          Dengta laivų saugyklos stoginė ir slipo gervės atnaujinimas (išlaidas dalijantis 50/50 su kaimyniniu klubu): 2
+      - person: devon
+        choice:
+          Dengta laivų saugyklos stoginė ir slipo gervės atnaujinimas (išlaidas dalijantis 50/50 su kaimyniniu klubu): 5
+          Buriavimo mokymosi stipendijos jaunimui ir gimnazistams: 1
+        reason: Išlaidų pasidalijimas 50/50 padvigubina mūsų lėšas.
+      - person: priya
+        choice:
+          Buriavimo mokymosi stipendijos jaunimui ir gimnazistams: 4
+          2 nauji klubo mokomieji „Optimist“ švertbotai ir burių komplektai: 2
+      - person: hannah
+        choice:
+          Klubo terasos stoginė ir regatų starto linijos vėliavos: 3
+          Buriavimo mokymosi stipendijos jaunimui ir gimnazistams: 3
+      - person: mateo
+        choice:
+          2 nauji klubo mokomieji „Optimist“ švertbotai ir burių komplektai: 3
+          Klubo terasos stoginė ir regatų starto linijos vėliavos: 3
+      - person: liam
+        choice:
+          Gelbėjimo RIB pakabinamo variklio techninė priežiūra ir nešiojamosios VHF radijo stotelės: 5
+          Dengta laivų saugyklos stoginė ir slipo gervės atnaujinimas (išlaidas dalijantis 50/50 su kaimyniniu klubu): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Į pasiūlymą įtraukta išimtis suaugusiųjų įguloms buriuoti poromis ramioje vidinėje įlankoje (<12 mazgų) – galima peržiūrėti iš naujo!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Būtent tai, ko reikėjo – keičiu savo balsą į „Pritariu“."
+group:
+  name: Buriavimo klubas „Visos rankos“
+  manual_description: |
+    210 narių bendruomeninis švertbotų, kilinių jachtų ir buriavimo mokymų klubas, kurį valdo išrinktas savanorių komitetas.
+
+    „Loomio“ naudojame **komiteto rinkimams**, **regatų biudžetams**, **saugumo ant vandens protokolams** ir **metiniams klubo flotilės prioritetams**. Prieš prisijungdamas prie varžybų serijos, perskaityk mūsų [Klubo įstatus ir saugumo vadovą](https://example.com/all-hands-handbook).
+profile:
+  jo_introduction: Buriavimo klubo „Visos rankos“ komodoras. Švertbotų lenktynininkas, varžybų teisėjas ir savaitgalio uosto buriuotojas.
+  jo_location: Velingtono uostas
+extra_tags:
+  boatyard: Elingas
+  clubhouse_social: Klubo namai ir bendruomenė
+subgroups:
+  committee:
+    name: Komitetas
+    description: Išrinktas savanorių komitetas, koordinuojantis klubo valdymą, biudžetus ir metinę politiką.
+  race_safety:
+    name: Lenktynių ir saugumo komanda
+    description: Varžybų teisėjai, treneriai ir gelbėjimo RIB katerių škiperiai, valdantys lenktynių tvarkaraščius ir saugumą ant vandens.
+  youth_scholarships:
+    name: Jaunimo stipendijos
+    description: Pateik privačią paraišką jaunimo buriavimo mokymų vietoms arba regatų kelionės dotacijoms. Tavo paraišką gali skaityti tik stipendijų komisija.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Patvirtinta $2,800 iš klubo regatų rezervo kartu su $2,200 „Harbourfront Chandlery“ rėmimu. Ryan iki penktadienio išmokės ankstyvosios registracijos mokesčius ir 8 jaunimo kelionės stipendijas.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Patvirtintas 2026 m. žiemos saugos ir lenktynių protokolas (gegužė–rugsėjis), įskaitant <12 mazgų išimtį suaugusiųjų įguloms buriuoti poromis užuovėjoje vidinėje įlankoje. Žiemos pabaigoje Tessa ir Liam peržiūrės incidentų žurnalus ir RIB budėjimo grafikus.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair ir Mateo Silva yra išrinkti į 2026–2028 m. klubo komitetą pagal Škotijos STV metodą (Droop kvota). Jų dvejų metų kadencija prasideda gegužės 1 d.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Švertbotų treniruotės): 1
+      Devon Okafor (Uostas ir švartavimasis): 2
+      Mateo Silva (Kilinės jachtos ir logistika): 3
+      Priya Nair (Jaunimo buriavimo mokymai): 4
+    reason: Stipri treniravimo lyderystė ir praktiškas elingo darbų tęstinumas visuose laivynuose.
+  thread_navigation_description: |
+    <p>Trumpėjant dienoms ir vėstant vandeniui įlankoje, mūsų lenktynių teisėjai ir gelbėjimo RIB katerių kapitonai baigia rengti <strong>Žiemos saugos ir lenktynių protokolą</strong> (gegužė–rugsėjis).</p>
+    <h2>Gelbėjimo katerių budėjimas</h2>
+    <p>Patvirtinti gelbėjimo RIB katerių kapitonų budėjimą jaunimo treniruotėse, lenktynėse atviroje įlankoje ir ramaus vandens suaugusiųjų treniruotėse vidinėje įlankoje.</p>
+    <h2>Įranga ir vėjo ribos</h2>
+    <p>Reikalauti gelbėjimosi liemenių, veikiančio 77 VHF kanalo po 16:30, pasirašyto išplaukimo žurnalo krante ir automatinio persikėlimo į vidinę įlanką vėjui viršijus 22 mazgus.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Gelbėjimo RIB 2 praėjo radijo ryšio patikrą; atsarginės VHF stotelės įkrautos elinge.
+  - actor: mei
+    body: Jaunimo „Optimist“ buriuotojai nuo gegužės vidurio baigs 30 minučių anksčiau, kad grįžtume į krantą prieš sutemas.
+  - actor: mateo
+    body: Kilinių jachtų kapitonai sutarė prieš išplaukdami iš prieplaukos įrašyti įgulos narių skaičių į kranto žurnalą.
+  - actor: hannah
+    body: Įtrauksiu žiemos gelbėjimosi liemenių ir VHF kontrolinį sąrašą į naujų narių pasitikimo paketą.
+  - actor: devon
+    body: Kaimyninis įlankos klubas patvirtino, kad trečiadienio vakarais taip pat klausysis 77 VHF kanalo.
+  - actor: priya
+    body: Tėvai klausė, ar 22 mazgų riba taikoma ir užuovėjoje esančiai vidinei įlankai – ar galime tai patikslinti galutiniame tekste?
+  - actor: tessa
+    body: Gera pastaba, @priya_allhands – jaunimo treniruotės bus stabdomos viršijus 18 mazgų net ir vidinėje įlankoje.
+  - actor: ryan
+    body: Atsarginiai neperšlampami maišai ir šviesos signalizatoriai padengiami iš šio ketvirčio saugos biudžeto.
+  comment_edit:
+    actor: tessa
+    before: Kapitonų instruktažas prasideda 09:30 elingo palėpėje. Atsinešk savo laivo registracijos numerį.
+    after: Kapitonų instruktažas prasideda 10:15 elingo palėpėje. Atsinešk savo laivo registracijos numerį ir veikiančią VHF radijo stotelę, nustatytą 77 kanalu.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Ar gali patvirtinti gelbėjimo RIB kapitonų budėjimo grafiką prieš šeštadienio vakarinį instruktažą?"
+  - actor: ryan
+    body: Į PDF įtraukiau atnaujintus regatų rezervo skaičius ir jaunimo kelionės stipendijų išklotinę.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Ar gali peržiūrėti atnaujintą vidinės įlankos punktą prieš pradedant galutinį balsavimą?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Uosto kapitono pranešimas: laikinas vidinės įlankos plūduro perkėlimas'
+    body: Uosto direkcija kitą savaitę dėl gilinimo darbų perkelia vidinės įlankos ženklą Nr. 4 80 metrų į šiaurę. Ar turėtume atnaujinti trečiadienio vakarinės distancijos schemą?
+manual_polls:
+  sense_check:
+    title: Ar Žiemos saugos ir lenktynių protokolo projektas paruoštas komiteto tvirtinimui?
+    details: |
+      <p>Prieš pradėdami oficialų balsavimą dėl gegužės–rugsėjo saugos taisyklių, norime atlikti greitą nuomonių patikrą tarp kapitonų, trenerių ir lenktynių teisėjų.</p>
+      <p>Peržiūrėk gelbėjimo RIB taisykles, 77 VHF kanalo reikalavimą, registraciją kranto žurnale ir 22 mazgų vėjo ribą. Pranešk, ką dar reikia patobulinti.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Aiškios, praktiškos taisyklės, kurių gali laikytis kiekvienas laivynas be papildomo popierizmo.
+    - person: liam
+      icon: abstain
+      reason: Beveik tinka, bet turėtume pridėti išimtį patyrusioms suaugusiųjų įguloms ramioje vidinėje įlankoje, kai trūksta RIB kapitonų.
+    - person: mei
+      icon: agree
+      reason: Puikiai tinka jaunimo švertbotų laivynui ir žiemos treniruočių valandoms.
+  advice:
+    title: Pasirink jūrų mechaniką mūsų gelbėjimo RIB katerių pakabinamųjų variklių aptarnavimui
+    details: |
+      <p>Kaip Saugos ir elingo pareigūnas, iki gegužės 1 d. turiu užsakyti kasmetinį abiejų gelbėjimo RIB katerių pakabinamųjų variklių aptarnavimą. Prieš renkantis tarp „Harbour Marine“ ir „Eastside Outboards“, prašau patarimo.</p>
+      <p>Pasidalink bet kokia patirtimi apie jų <strong>atlikimo trukmę</strong>, <strong>garantines sąlygas</strong> ir <strong>atsarginių dalių prieinamumą</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: "„Harbour Marine“ praėjusią žiemą sutvarkė RIB 1 per 48 valandas ir sandėlyje turi atsarginių sparnuočių."
+    - person: ryan
+      icon: agree
+      reason: "„Eastside Outboards“ yra $180 pigesni, bet „Harbour Marine“ suteikia 12 mėnesių komercinę dalių garantiją."
+    - person: mei
+      icon: agree
+      reason: Greitas aptarnavimas svarbiausias, kad nebūtų atšauktos šeštadieninės jaunimo treniruotės.
+  consent:
+    title: Patvirtinti 2026 m. žiemos saugos ir lenktynių protokolą (gegužė–rugsėjis)
+    details: |
+      <p>Patvirtinti keturių punktų žiemos saugos protokolą gegužės–rugsėjo mėnesiams: gelbėjimo RIB kateris vandenyje esant 3 ar daugiau švertbotų, gelbėjimosi liemenės ir 77 VHF kanalas po 16:30, pasirašytas kranto žurnalas ir pasitraukimas į vidinę įlanką pučiant 22 mazgų vėjui.</p>
+      <p>Protokolas galioja vieną žiemos sezoną ir bus peržiūrėtas rugsėjį. Ar tai pakankamai saugu išbandyti?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Suteikia lenktynių teisėjams aiškias ribas prieš temstant.
+    - person: mei
+      icon: agree
+      reason: Puikiai apima mūsų jaunimo švertbotų treniruotes.
+    - person: liam
+      icon: disagree
+      reason: 'Prieštaravimas: birželį ir liepą turime tik 3 licencijuotus RIB vairininkus. Leiskime patyrusioms suaugusiųjų įguloms plaukioti poromis užuovėjoje vidinėje įlankoje esant iki 12 mazgų vėjui, kad treniruotės nebūtų atšauktos.'
+    - person: jo
+      icon: agree
+      reason: Palaikau, jei pridėsime Liam pasiūlytą ramių vandenų išimtį suaugusiesiems.
+  consensus:
+    title: Patvirtinti „All Hands“ elgesio kodeksą ir jaunimo apsaugos politiką
+    details: |
+      <p>Ši chartija nustato bendrus standartus treneriams, lenktynių teisėjams, kapitonams, tėvams ir savanoriams visose klubo veiklose bei išvykų regatose.</p>
+      <p>Kadangi šie įsipareigojimai galioja kiekvienam nariui, prieš skelbdami juos klubo vadove siekiame konsensuso.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Aiškūs lūkesčiai, saugantys tiek jaunuosius buriuotojus, tiek savanorius trenerius.
+    - person: priya
+      icon: agree
+      reason: Atitinka nacionalines buriavimo jaunimo apsaugos gaires.
+    - person: sam
+      icon: disagree
+      reason: Prašau paskirti nepriklausomą jaunimo apsaugos kontaktinį asmenį ne iš trenerių komandos, kad šeimos turėtų neutralų žmogų, į kurį galėtų kreiptis.
+    - person: hannah
+      icon: agree
+      reason: Palaikau su Sam pasiūlytu nepriklausomo kontaktinio asmens papildymu.
+  choose:
+    title: Kurioms dviem temoms reikia daugiausia laiko kitos savaitės komiteto posėdyje?
+    details: |
+      <p>Antradienio komiteto posėdyje turime 45 minutes laisvo darbotvarkės laiko. Pasirink iki <strong>dviejų temų</strong>, kurioms reikia gyvos diskusijos, o ne asinchroninio patvirtinimo.</p>
+      <p>Darbotvarkę sudėliosime pagal populiariausius pasirinkimus ir iš anksto paskirsime medžiagą susipažinimui.</p>
+    options:
+    - name: Žiemos lenktynių kalendorius
+      meaning: Patvirtinti lenktynių teisėjų pamainas ir atsargines vidinės įlankos datas
+    - name: Jaunimo stipendijų kriterijai
+      meaning: Peržiūrėti paraiškų gaires ir kelionių dotacijų lubas
+    - name: Slipo gervės remontas
+      meaning: Palyginti bendro elingo keltuvo remonto sąmatas
+    - name: Penktadienio vakarinių kepsnių grafikas
+      meaning: Suderinti savanorių virtuvės pamainas pavasariui
+    votes:
+    - person: jo
+      choices:
+      - Žiemos lenktynių kalendorius
+      - Jaunimo stipendijų kriterijai
+      reason: Abiem temoms reikia komiteto sutarimo iki gegužės 1 d.
+    - person: ryan
+      choices:
+      - Slipo gervės remontas
+      - Jaunimo stipendijų kriterijai
+      reason: Gervės sąmatų galiojimas baigiasi kitą savaitę, o stipendijos daro įtaką biudžetui.
+    - person: tessa
+      choices:
+      - Žiemos lenktynių kalendorius
+      - Slipo gervės remontas
+      reason: Tiek saugos grafikas, tiek slipo darbai priklauso nuo rangovų terminų.
+    - person: priya
+      choices:
+      - Jaunimo stipendijų kriterijai
+      - Žiemos lenktynių kalendorius
+      reason: Šeimoms reikia žinoti stipendijų datas prieš prasidedant mokslo metams.
+    - person: hannah
+      choices:
+      - Penktadienio vakarinių kepsnių grafikas
+      - Žiemos lenktynių kalendorius
+      reason: Nauji nariai pasikliauja vakarinių susitikimų grafiku.
+  score:
+    title: Įvertink galimas vietas pavasario tarpklubiniai regatai
+    details: "<p>Įvertink kiekvieną vietą nuo <strong>0 (netinkama)</strong> iki <strong>10 (ideali)</strong> pagal apsaugą nuo vėjo, slipo pralaidumą, vietą kelių valčių priekaboms ir prieigą žiūrovams.</p>\n"
+    options:
+    - name: Užuovėjos vidinė įlanka
+      meaning: Apsaugotas vanduo, platus klubo slipas, patogu stebėti žiūrovams
+    - name: Išorinio uosto distancija
+      meaning: Švaresnis vėjas kilinėms jachtoms, ilgesnis kelias RIB kateriui
+    - name: Rytinio kyšulio prieplauka
+      meaning: Gera aikštelė priekaboms, ribota pievelė švertbotams takeluoti
+    - name: Pietinės įlankėlės paplūdimys
+      meaning: Nuleidimas tik nuo paplūdimio, atviras pietų bangavimui
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: Vidinė įlanka užtikrina saugiausią nuleidimą tiek jaunimo švertbotams, tiek svečių priekaboms.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Išoriniame uoste geriausias vėjas kilinėms jachtoms, nors vidinė įlanka tinka visiems laivynams.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Trumpesnis gelbėjimo RIB katerio reagavimo laikas padaro vidinę įlanką kur kas saugesnę pavasario gūsiuose.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: Jaunimo „Optimist“ laivynui reikia užuovėjos ir vietos pievelėje takeluoti.
+  rank:
+    title: Reitinguok mokomųjų švertbotų klases kitai mūsų laivyno plėtrai
+    details: "<p>Surikiuok šias keturias švertbotų klases pagal pirmenybę mūsų klubo mokomajam laivynui, atsižvelgdamas į stabilumą pradedantiesiems, takelavimo laiką, atsarginių dalių prieinamumą ir vietą elingo stovuose.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Dvivietis, patvarus rotacinio liejimo korpusas, puikiai tinka paaugliams ir suaugusiesiems
+    - name: ILCA / Laser
+      meaning: Vienvietė olimpinė klasė, lengvai gaunamos dalys, aktyvios klubo lenktynės
+    - name: Optimist
+      meaning: Idealus 8–13 metų vaikams, tvarkingai telpa esamuose jaunimo stovuose
+    - name: '420'
+      meaning: Aukšto našumo dvivietė treniruočių jachta, sudėtingesnė takelažo sistema
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: "„RS Feva“ sujungia jaunimo ir suaugusiųjų buriavimo mokymus su minimalia korpuso priežiūra."
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Didžiausia paklausa šiuo metu yra tarp 9–12 metų vaikų.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Dvivietės jachtos padeda naujiems nariams nuo pirmos dienos buriuoti su porininku.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Patvarūs korpusai ir paprastas takelažas sumažina remonto išlaidas elinge.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Lengva nuleisti į vandenį ir gelbėti pučiant žiemos vėjui.
+  allocate_meanings:
+    2 nauji klubo mokomieji „Optimist“ švertbotai ir burių komplektai: Pakeisti du pasenusius pradedančiųjų korpusus savaitgalio buriavimo mokymams
+    Dengta laivų saugyklos stoginė ir slipo gervės atnaujinimas (išlaidas dalijantis 50/50 su kaimyniniu klubu): Bendras kapitalinis atnaujinimas, padvigubinantis mūsų klubo indėlį
+    Buriavimo mokymosi stipendijos jaunimui ir gimnazistams: Finansuoti 16 sezono vietų vietos mokiniams
+    Gelbėjimo RIB pakabinamo variklio techninė priežiūra ir nešiojamosios VHF radijo stotelės: Suremontuoti gelbėjimo katerių variklius ir įsigyti 4 vandeniui atsparias VHF radijo stoteles
+    Klubo terasos stoginė ir regatų starto linijos vėliavos: Stoginė nuo oro sąlygų instruktažams ir naujos lenktynių teisėjų vėliavos
+  time_poll:
+    title: Suplanuoti priešsezoninį lenktynių teisėjų ir RIB kapitonų instruktažą
+    details: Pasirink tau tinkamus 90 minučių laikus, kad galėtume aptarti žiemos distancijų schemas, VHF procedūras ir gelbėjimo RIB patikras.
+    meeting_name: Priešsezoninis lenktynių teisėjų ir RIB kapitonų instruktažas
+    meeting_location: Klubo „Visi į denį“ namelis — Elingo palėpė
+    vote_reason: Galiu pasikeisti budėjimu elinge, jei ketvirtadienio vakaras bus populiariausias laikas.
+    outcome_statement: Priešsezoninį lenktynių teisėjų ir RIB kapitonų instruktažą surengsime Elingo palėpėje. Atsinešk savo VHF radijo stotelę ir dabartinį kapitono žurnalą.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Užtikrina ankstyvosios registracijos regatos mokesčius iki penktadienio termino.
+    - person: ryan
+      icon: agree
+      reason: Regatos rezerve lieka $8,600 — saugiai virš mūsų $8,000 ribos.
+    - person: jo
+      icon: agree
+      reason: Puikus varžybinių startų ir 8 jaunimo kelionių stipendijų balansas.
+  weighted_voting:
+    title: Patvirtinti žiemos slipo ir švartavimosi vietų paskirstymą
+    details: "<p>Paskirstyti žiemos kranto stovus ir plūdurų švartavimosi vietas klubo kilinių jachtų sindikatams ir švertbotų flotilėms. Pilni kilinių jachtų sindikatai turi 2 balso svorį, švertbotų flotilių atstovai – 1, o jaunimo ir bendruomenės stebėtojai – 0.</p>"
+    weights:
+      mateo:
+        title: Kilinių jachtų sindikato atstovas
+        weight: 2
+      jo:
+        title: Klubo komodoras (kilinės jachtos)
+        weight: 2
+      ryan:
+        title: Iždininkas · Švertbotų flotilė
+        weight: 1
+      mei:
+        title: Vyriausioji trenerė · Švertbotų flotilė
+        weight: 1
+      priya:
+        title: Jaunimo stebėtojas
+        weight: 0
+      hannah:
+        title: Bendruomenės stebėtojas
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Padengia 8 % išaugusias prieplaukos stovėjimo ir draudimo išlaidas neliečiant rezervų.
+    - person: jo
+      icon: agree
+      reason: Išlaiko subalansuotas veiklos išlaidas 2026–27 m. sezonui.
+    - person: hannah
+      icon: agree
+      reason: Išsaugojus $75 studentų ir lengvatinį tarifą, buriavimas išlieka prieinamas.
+    - person: liam
+      icon: disagree
+      reason: Norėtųsi $15 padidinimą išskaidyti per du sezonus.
+    - person: tessa
+      icon: agree
+      reason: Protingas koregavimas, atsižvelgiant į augančias elingo priežiūros išlaidas.
+calendar:
+  events:
+    committee_meeting:
+      title: Mėnesinis komiteto posėdis
+      location: Klubo „Visi į denį“ namelis ir https://meet.example.com/all-hands-committee
+      details: |
+        <p>Mėnesinis savanorių komiteto posėdis regioninio čempionato biudžetui peržiūrėti, žiemos prieblandos lenktynių saugumo užtikrinimui patvirtinti ir elingo priežiūros prioritetams aptarti.</p>
+        <p><mark>Prašome patvirtinti savo dalyvavimą, kad galėtume paruošti Elingo palėpę.</mark> Nuotoliniai nariai gali prisijungti per aukščiau esančią nuorodą.</p>
+        <table><thead><tr><th>Darbotvarkės klausimas</th><th>Atsakingas asmuo</th></tr></thead><tbody><tr><td>Regioninio čempionato finansavimas</td><td>Mateo Silva</td></tr><tr><td>Žiemos saugumo protokolas</td><td>Tessa Korhonen</td></tr><tr><td>Klubo flotilės fondo rezultatai</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Pirmininkausiu iš Elingo palėpės.
+      - person: ryan
+        icon: agree
+        reason: Atsinešiu atspausdintą Regatos rezervo suvestinę.
+      - person: tessa
+        icon: agree
+        reason: Patvirtinta — atsinešiu žiemos RIB budėjimų grafiką.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Prisijungsiu internetu, jei kilinės jachtos iškėlimas užtruks.
+      - person: liam
+        icon: disagree
+        reason: Išvykęs į pakrantės perplaukimą.
+    twilight_race:
+      title: Žiemos prieblandos lenktynės Nr. 1
+      location: "„Visi į denį“ slipas ir Vidinis uostas"
+      details: "<p>Atidarymo lenktynės žiemos prieblandos serijoje. Kapitonų instruktažas 16:45, įspėjamasis signalas 17:15, VHF 77 kanalas.</p>"
+    working_bee:
+      title: Priešsezoninė elingo takelažo patikra ir talka
+      location: "„Visi į denį“ elingas ir slipas"
+      details: "<p>Patikrinkime „Optimist“ takelažą, aukštu slėgiu nuplaukime slipo rampą ir patikrinkime gelbėjimo RIB liemenes bei VHF radijo stoteles. Vaišinsime kepsninės pietumis.</p>"
+    open_day:
+      title: Jaunimo buriavimo mokymų atvirų durų diena
+      location: "„Visi į denį“ švertbotų paplūdimys"
+      details: "<p>Nemokami 30 minučių bandomieji plaukimai vietos gimnazistams ir šeimoms, kuriuos veda mūsų trenerių komanda.</p>"
+    agm:
+      title: 2026 m. metinis visuotinis susirinkimas
+      location: Klubo „Visi į denį“ namelis — Pagrindinė salė
+      details: "<p>Metinė klubo ataskaita, Škotijos STV komiteto rinkimų rezultatai ir 2026–27 m. narystės mokesčių patvirtinimas.</p>"
+    subgroup_rib_check:
+      title: Gelbėjimo RIB saugumo ir pakabinamo variklio patikra
+      location: Elingo 2 skyrius
+      details: "<p>Priešžieminis pakabinamojo variklio paleidimas, avarinio išjungiklio virvelės patikra ir vandeniui atsparaus VHF 77 kanalo testas lenktynių ir saugos komandos kapitonams.</p>"
+  outcome_review:
+    title: Patvirtinti laivybos draudimo pratęsimą
+    details: "<p>Pratęsti klubo korpuso, civilinės atsakomybės ir gelbėjimo RIB katerio laivybos draudimą 2026–2027 m. sezonui.</p>"
+    statement: Pratęstas laivybos draudimas su „Harbour Underwriters“. Prieš prasidedant žiemos lenktynėms peržiūrėk gelbėjimo RIB katerio vertinimą ir franšizę.
+  external_calendar:
+    name: Uosto potvynių ir lenktynių tvarkaraštis
+    events:
+    - uid: summer-cup
+      name: Uosto vasaros taurė
+      location: Išorinis uostas
+    - uid: autumn-regatta
+      name: Rudens tarpklubinė regata
+      location: Apsaugota vidinė įlanka
+    - uid: winter-series
+      name: Regioninė žiemos švertbotų serija
+      location: Uosto buriavimo centras
+    - uid: spring-opening
+      name: Pavasario sezono atidarymo diena
+      location: "„All Hands“ slipas"
+    - uid: tide-1
+      name: Pavasario potvynio ir kanalo lenktynės
+      location: Uosto vartai
+      description: Regioninės uosto varžybos — „All Hands“ kilinės jachtos startuoja 09:30.
+    - uid: tide-2
+      name: Tarpklubinės prieblandos persekiojimo lenktynės
+      location: Vidinis uostas
+      description: Bendros trečiadienio prieblandos persekiojimo lenktynės su kaimyniniais uosto klubais.
+    - uid: coastal-champs
+      name: 2026 m. regioninis pakrantės čempionatas
+      location: Port Bay jachtų uostas
+      description: Dviejų dienų regioninis čempionatas švertbotų ir kilinių jachtų flotilėms.
+templates:
+  discussion_template:
+    name: Regatos finansavimo prašymas
+    description: Standartinis šablonas flotilės regatų biudžetams ir rezervo prašymams
+    default_title: 'Regatos finansavimo prašymas: [Renginio pavadinimas]'
+    help: Pridėk 1 puslapio biudžeto PDF ir prieš pradedant balsavimą paprašyk iždininko patvirtinti rezervo likučius.
+    tag: Regatos ir finansavimas
+    body: |
+      <p><strong>Renginio ir flotilės santrauka</strong><br>Išvardyk dalyvaujančius laivus, buriuotojų skaičių ir registracijos pabaigos datas.</p>
+      <p><strong>Biudžeto išklotinė</strong><br>Įtrauk starto mokesčius, priekabos transportavimą, trenerio / RIB kurą, jaunimo kelionių stipendijas ir patvirtintą rėmimą.</p>
+      <p><strong>Iždininko patikra</strong><br>Patvirtink, kad grynasis paėmimas iš klubo regatų rezervo išliks virš mūsų $8,000 nenumatytų atvejų ribos.</p>
+  poll_template:
+    name: Regatos finansavimo pasiūlymas
+    subtitle: Patvirtinti klubo rezervo išlaidas su 50 % kvorumu ir iždininko pritarimu
+    help: Naudok šį pasiūlymą regatų biudžetams, viršijantiems $1,000. Prieš pradedant balsavimą pridėk biudžeto santraukos PDF prie gijos.
+    example_title: 'Pasiūlymas: Patvirtinti $[suma] iš klubo regatų rezervo'
+    example_details: |
+      <p><strong>Grynasis rezervo prašymas</strong><br>Nurodyk bendrą biudžetą, patvirtintą rėmimą ir grynąjį paėmimą iš regatų rezervo.</p>
+      <p><strong>Iždininko rezervo patikra</strong><br>Patvirtink, kad likutis išliks virš $8,000 gelbėjimo katerio ir švartavimosi ribos.</p>
+    tag: Regatos ir finansavimas
+    options:
+    - name: Pritariu
+      icon: agree
+      meaning: Patvirtinti regatos finansavimą pagal biudžetą
+      prompt: Ar turi sąlygų ar pastabų iždininkui?
+    - name: Susilaikau
+      icon: abstain
+      meaning: Neutrali pozicija arba nusišalinimas dėl interesų konflikto
+      prompt: Kodėl susilaikai?
+    - name: Nepritariu
+      icon: disagree
+      meaning: Nepatvirtinti šio finansavimo tokia forma, kokia pasiūlyta
+      prompt: Koks biudžeto pakeitimas išspręstų tavo susirūpinimą?
+formatting_showcase:
+  title: Pavasario regatos saugos ir trasos instruktažas
+  body_html: |
+    <h2>Trasos ir saugos santrauka</h2>
+    <p>Visi <strong>18 klubo laivų</strong>, išplaukiantys į šeštadienio regatą, privalo pasirašyti kranto registracijos lape ir klausytis <em>VHF 77 kanalo</em>. <mark>Vėjui viršijus 22 mazgus, taikoma atsarginė vidinės įlankos trasa.</mark></p>
+    <ul><li>Gelbėjimo RIB 1 prižiūri jaunimo „Optimist“ trasą</li><li>Gelbėjimo RIB 2 prižiūri išorinį kilinių jachtų ženklą</li></ul>
+    <blockquote><p>Nė vienas švertbotas neišplaukia be patikrintos gelbėjimosi liemenės ir pasirašyto įgulos sąrašo.</p></blockquote>
+    <table><thead><tr><th>Flotilė</th><th>Instruktažas</th><th>Pirmasis startas</th></tr></thead><tbody><tr><td>Jaunimo „Optimist“</td><td>09:00</td><td>09:45</td></tr><tr><td>Kilinės jachtos</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Patvirtinti slipo krano rezervaciją kelių laivų priekabai
+    assignee: mateo
+    done: true
+  - text: Patikrinti gelbėjimosi liemenes ir VHF radijo stoteles gelbėjimo RIB 2 kateryje
+    assignee: liam
+    done: false
+  - text: Išmokėti jaunimo regatos kelionių stipendijas
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: "„Harbourfront Chandlery“ rėmimo sąskaita faktūra"
+  existing_body: "<p>Labas, Ryan — „Harbourfront Chandlery“ patvirtino $2,200 regatos rėmimą. Ar galėtum patikrinti jų PVM kvito duomenis, kol dar neatnaujinau klubo finansavimo gijos?</p>"
+move_items:
+  side_comment: 'Trumpa pastaba kalbant apie priekabos transportavimą: prieš kito mėnesio išvyką į pakrantę reikia pakeisti dviašės laivų priekabos stabdžių trosą.'
+  new_thread_title: Kelių laivų priekabos stabdžių ir kablio remontas
+  new_thread_body: "<p>Perkelta iš regioninio čempionato finansavimo gijos, kad galėtume atskirai sekti dviašės priekabos stabdžių troso keitimą ir techninę apžiūrą.</p>"
+translation_example:
+  translated_body: Kaip kilinių jachtų kapitonas galiu patvirtinti, kad keturi klubo laivai yra paruošti šeštadienio regatai ir galime dalytis kelių laivų priekaba.
+chatbots:
+  webhook_name: Buriavimo klubo „Visos rankos“ pokalbis
+  matrix_name: "„Visos rankos“ Matrix #clubhouse"
+  invite_message: Balsavimas dėl regatos finansavimo jau atidarytas — peržiūrėk pridėtą biudžeto PDF ir atiduok savo balsą iki penktadienio.
+playwright_inputs:
+  search_query: klub
+  at_link_prefix: Peržiūrėk biudžeto detales @
+  at_link_query: regatos
+  comment_draft: Galiu atsinešti atsargines VHF radijo stoteles ir prieš šeštadienį patikrinti gelbėjimo RIB kurą.
+  comment_reply_draft: Ačiū — pridėsiu ramaus vandens išimtį prie instruktažo užrašų.
+  comment_mention_prefix: 'Ar galėtum patvirtinti saugumo instruktažo laiką, '
+  group_mention_prefix: 'Žiemos saugumo naujiena grupei '
+  new_group_name: Uosto buriavimo aljansas
+  new_group_description: Tarpklubinių regatų, bendrų švartavimosi vietų ir saugumo mokymų derinimas visame uoste.
+  new_subgroup_name: Lenktynių ir saugumo komanda
+  new_subgroup_description: Lenktynių teisėjai, treneriai ir gelbėjimo valčių (RIB) vairininkai, prižiūrintys lenktynių tvarkaraščius ir saugumą ant vandens.
+  join_request_intro: Plaukioju kilinio laivo įguloje rytinėje prieplaukoje ir norėčiau prisijungti prie trečiadienio prieblandos lenktynių bei padėti lenktynių komitete.
+  parent_group_invite_message: Komitetas prašo visų klubo narių peržiūrėti žiemos lenktynių saugumo protokolą prieš patvirtinant jį gegužės 1 d.
+  guest_invite_message: Būtume dėkingi už tavo pastabas dėl uosto eismo prieš galutinai patvirtinant šeštadienio lenktynių trasą.
+  poll_reminder_message: Atiduok savo balsą iki penktadienio, kad galėtume patvirtinti žiemos saugumo protokolą.
+  set_title_value: Saugumo ir elingo atsakingasis
+  new_thread_title: Pavasario regatos savanorių grafikas ir saugumo planas
+  new_thread_body: "<p>Patvirtinkime lenktynių teisėjus, gelbėjimo valčių (RIB) vairininkus ir slipo pagalbininkus kito mėnesio Pavasario regatai.</p><p>Parašyk savo pageidaujamą rytinę arba popietinę pamainą komentare žemiau.</p>"
+  context_edit_summary: Pridėta ramaus vandens vidinės įlankos išimtis suaugusiųjų įguloms, plaukiančioms poromis esant mažesniam nei 12 mazgų vėjui.
+  task_draft_1: Patvirtinti slipo krano rezervaciją
+  task_draft_2: Patikrinti gelbėjimosi liemenes gelbėjimo valtyje RIB 2
+  new_tag_name: Elingas
+  vote_reason_draft: Užtikrina ankstyvos registracijos mokesčius ir garantuoja 8 jaunimo kelionės stipendijas.
+  vote_change_reason: Atnaujintas ramaus vandens vidinės įlankos punktas išsprendžia problemą — mielai pritariu!
+  event_form_title: Priešsezoninė elingo takelažo talka
+  event_form_location: "„Visos rankos“ elingas ir slipas"
+  event_form_details: Patikrink Optimist takelažą, aukštu slėgiu nuplauk slipo rampą ir išbandyk visas nešiojamąsias VHF radijo stoteles prieš žiemos lenktynes.
+  direct_form_title: "„Harbourfront“ laivų reikmenų parduotuvės rėmimo sąskaita"
+  direct_form_body: Ar galėtum patikrinti $2,200 rėmimo PVM kvito duomenis prieš man atnaujinant klubo regatos giją?

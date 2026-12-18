@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (et — Eesti)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: et
+base:
+  group:
+    name: Purjetamisklubi Kõik Tekile
+    description: |
+      Tere tulemast **Purjetamisklubi Kõik Tekile** näidisgruppi — 210 liikmega kogukondlikku svertpaadi-, kiiljahi- ja purjetamiskoolituse klubisse, mida juhib valitud vabatahtlike juhatus.
+
+      Uuri, kuidas liikmete juhitud klubi kolib kinnitamised lärmakatest grupivestlustest välja, et igakuised juhatuse koosolekud püsiksid strateegilised, korraldab läbipaistvaid **STV juhatuse valimisi**, kinnitab regatieelarveid selge laekuri kooskõlastusega ning kutsub liikmeid ühiselt klubilaevastiku vahendeid jagama.
+
+      *Inspireeritud meie sõpradest klubis [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), Wellingtoni draakonipaadiklubist, mille vabatahtlike juhatus kolis igapäevased otsused Loomiosse, et igakuised koosolekud keskenduksid vee peal toimuvale.*
+  tags:
+    start_here: Alusta siit
+    elections_dues: Valimised ja liikmemaksud
+    regatta_funding: Regatid ja rahastus
+    safety_racing: Ohutus ja võistlused
+    club_fleet: Klubilaevastik
+  people:
+    jo:
+      title: Klubi kommodoor
+    ryan:
+      title: Laekur ja sponsorlus
+    mei:
+      title: Peatreener · Svertpaatide laevastik
+    sam:
+      title: Klubi sekretär
+    tessa:
+      title: Ohutus- ja paadikuuriülem
+    mateo:
+      title: Kiiljahtide võistluskapten
+    hannah:
+      title: Seltskonnapurjetamine ja uued liikmed
+    devon:
+      title: Klubidevaheline ja sadama kontaktisik
+    priya:
+      title: Noorte purjetamiskoolituse juht
+    liam:
+      title: Päästepaadi kapten ja võistlusametnik
+  discussions:
+    welcome_club_guide:
+      title: Tere tulemast Purjetamisklubisse Kõik Tekile — kuidas me koos otsuseid teeme
+      description: |
+        Tere tulemast **Purjetamisklubisse Kõik Tekile**, mis on koduks 210 purjetajale meie noorte Optimist- ja Laser-laevastikus, kolmapäevastel õhtustel kiiljahtide sõitudel ning nädalavahetuse purjetamiskoolitustel.
+
+        Kolisime klubi juhtimise siia WhatsAppist ja e-posti lõimedest, et meie igakuised juhatuse koosolekud saaksid keskenduda **strateegiale ja liikmekogemusele**, mitte rutiinsete kinnitamiste läbitöötamisele.
+
+        ### Kuidas liikmed osalevad
+        - **Valimised ja liikmemaksud:** Iga-aastased juhatuse kohad valitakse üksiku ülekantava hääle (STV) meetodil, et iga laevastik oleks õiglaselt esindatud.
+        - **Regati- ja eelarvekinnitused:** Rahastustaotlused sisaldavad enne hääletamist selget eelarve PDF-i ja laekuri reservikontrolli.
+        - **Ohutus- ja võistlusprotokollid:** Võistlusametnikud, treenerid ja päästepaatide kaptenid kujundavad vee peal kehtivad reeglid asünkroonselt enne nende lukustamist.
+        - **Iga-aastane klubilaevastiku fond:** Iga liikmemaksu tasunud liige saab punktide jagamisel 6 punkti, et aidata seada prioriteete klubi ülejäägi kasutamiseks.
+
+        *Nipp:* Saad vastata igale teavituse-kirjale otse oma postkastist või klõpsata lingile ja hääletada telefonis vaid sekunditega.
+      tags:
+      - Alusta siit
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Kiire meeldetuletus uutele liikmetele: kommenteerimiseks või ideede pakkumiseks ei pea sa juhatuses olema! Maini lihtsalt `@jo_allhands` või `@sam_allhands`, kui soovid abi liikme ettepaneku loomisel.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: 2026. aasta juhatuse valimised (STV) ja liikmemaksud
+      description: |
+        Käes on meie iga-aastase liikmehääletuse aeg! Kõik liikmemaksu tasunud liikmed saavad hääletada kahes allolevas punktis:
+
+        ### 1. Vali 3 juhatuse liiget (üksiku ülekantava hääle meetod — STV)
+        Kolmele vabale 2-aastasele juhatuse kohale on esitatud viis kandidaati. Järjesta kandidaadid eelistuse järjekorras (1 = kõrgeim). STV tagab tasakaalustatud esindatuse meie svertpaadi-, kiiljahi-, seltskonna- ja noortelaevastiku vahel.
+
+        - **Mei-Ling Zhou** — Svertpaatide peatreener; fookus treenerite arenguteedel ja talvise võistlemise ohutusel.
+        - **Devon Okafor** — Sadama kontaktisik; fookus vastastikustel kaikohtadel ja ühisel slipi kasutusel.
+        - **Priya Nair** — Noortejuht; fookus koolide purjetamispäevadel ja noortestipendiumidel.
+        - **Mateo Silva** — Kiiljahtide kapten; fookus regatilogistikal ja paadikuuri korrashoiul.
+        - **Hannah Brooks** — Seltskonnapurjetamise juht; fookus algajate vastuvõtmisel ja reedeõhtustel grillidel.
+
+        ### 2. Kinnita 2026–27. aasta liikmemaksud
+        Kuna sadamakohtade ja merekindlustuse kulud tõusevad 8%, teeb juhatus ettepaneku tõsta tavaliikmemaksu **$150 pealt $165-le**, jättes **$75 tudengi / soodus- / raskustes liikme taseme** muutmata.
+      tags:
+      - Valimised ja liikmemaksud
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Nii hea meel, et jätame $75 soodustaseme muutmata — mitu ülikoolipurjetajat ütlesid mulle, et just see tegi sel hooajal Kõik Tekile klubiga liitumise võimalikuks.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Nõus! Isegi kui $75 tase jääb muutmata, katab $15 tõus tavaliikmemaksudel meie kaikoha- ja kindlustuskulude kasvu $1,400 varuga."
+    nationals_regatta_funding:
+      title: 'Regati rahastuse kinnitamine: 2026. aasta piirkondlikud rannikumeistrivõistlused ($5,000)'
+      description: |
+        Neliteist klubi svertpaati ja neli kiiljahi meeskonda (kokku 46 purjetajat) on kvalifitseerunud **2026. aasta piirkondlikele rannikumeistrivõistlustele**.
+
+        Selle asemel, et tabeleid e-postiga edasi-tagasi saata, on täielik kulude jaotus ja laekuri reservikontroll lisatud ülal 1-leheküljelise PDF-ina.
+
+        ### Kokkuvõte (USD)
+        | Kirje | Kulu |
+        | :--- | ---: |
+        | Regati osavõtutasud (14 svertpaati + 4 kiiljahti) | $1,900 |
+        | Mitmepaadilise treileri vedu ja slipi kraanatasud | $1,450 |
+        | Treeneri- ja päästepaadi kütus + võistlusmärgid | $450 |
+        | Noorte ja raskustes purjetajate reisitoetused (8 × $150) | $1,200 |
+        | **Kokku** | **$5,000** |
+        | *Miinus kinnitatud Harbourfront Chandlery sponsorlus* | *-$2,200* |
+        | **Netotaotlus klubi regatireservist** | **$2,800** |
+      tags:
+      - Regatid ja rahastus
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Laekuri kontroll tehtud: $2,200 Harbourfront Chandlery sponsorlus on juba meie kontol, seega jätab $2,800 väljamakse regatireservi **$8,600** — turvaliselt üle meie $8,000 hädaolukorra päästepaadi ja kaikohtade miinimumpiiri.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Nii tore näha, et 8 eraldi noorte/raskustes purjetajate reisitoetust on otse regatieelarvesse sisse kirjutatud, mitte ei lahendata neid jooksvalt!"
+    winter_safety_policy:
+      title: Talvine õhtupurjetamine ja veeohutusprotokoll (mai–september)
+      description: |
+        Kuna päevavalgust jääb vähemaks ja sadamavee temperatuur langeb, viimistlevad meie võistlusametnikud ja päästepaatide kaptenid **talvist ohutus- ja võistlusprotokolli** (mai–september).
+
+        ![Klubi Kõik Tekile jaht purjetamas hämaruses](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Kavandatavad talvised reeglid
+        1. **Päästepaat vee peal** igal klubi võistlusel või treeningul, kus veele läheb vähemalt 3 svertpaati.
+        2. **Päästevestid ja töötav VHF kanal 77** on kohustuslikud kõigile paatidele, mis lähevad veele pärast kella 16:30.
+        3. **Allkirjastatud kaldalogi** (paadi nimi, meeskonna arv, eeldatav tagasitulek) enne slipilt lahkumist.
+        4. **Tuulepiirang:** Automaatne üleminek siselahe rajale, kui püsivad tuuleiilid ületavad 22 sõlme.
+
+        Palun tutvu ja hääleta allpool — lukustame lõpliku protokolli enne 1. maid.
+      tags:
+      - Ohutus ja võistlused
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Ühe päästepaadi kaptenina toetan kõiki nelja punkti — **üks mure siiski**: juunis/juulis on meil ainult 3 litsentseeritud päästepaadi kaptenit, nii et päästepaadi nõudmine *igal* 3 svertpaadiga laupäevahommikusel treeningul võib kellegi haigestumise korral tuua kaasa viimase hetke tühistamisi. Kas võiksime lubada kogenud täiskasvanud purjetajatel teha paarissõitu varjulises siselahes, kui tuul on alla 12 sõlme?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Väga praktiline tähelepanek — uuendasin allolevat ettepanekut nii, et täiskasvanud meeskondadel on lubatud teha varjulises siselahes paarissõitu alla 12 sõlme tuulega, kui päästepaadi kaptenit pole saadaval, kuid noortetreeningutel ja avasadama võistlustel jääb päästepaat kohustuslikuks. Kas nii sobib?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Liikmehääletus: jaga $12,000 klubilaevastiku ja hooajafondi vahel'
+      description: |
+        Tänu edukale suvisele regati rahakogumisele ja heale ülejäägile on meil sel aastal **$12,000 USD**, mida investeerida tagasi klubisse 2026–27. hooajaks.
+
+        Viis liikmete esitatud projekti vastasid meie ohutus- ja eelarvekriteeriumidele. Kasuta allolevat **punktide jagamist**, et jaotada oma **6 punkti** sulle kõige olulisemate prioriteetide vahel — kaks enim punkte saanud projekti rahastatakse sel kevadel täies mahus.
+      tags:
+      - Klubilaevastik
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Meie naabersadamaklubi pakkus, et jagame slipivintsi ja rambi hoolduskulud 50/50, kui uuendame ühiseid paadikuuri riiuleid — nii venib see valik meie eelarvest veelgi kaugemale.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Vali 3 juhatuse liiget (üksiku ülekantava hääle meetod — STV)
+      details: Järjesta 5 kandidaati eelistuse järjekorras (1. valik, 2. valik jne). Vabu kohti on kolm; vajalik on 50% liikmete kvoorum.
+      options:
+      - Mei-Ling Zhou (svertpaatide treeningud)
+      - Devon Okafor (sadam ja kaikohad)
+      - Priya Nair (noorte purjetamiskoolitus)
+      - Mateo Silva (kiiljahid ja logistika)
+      - Hannah Brooks (Seltsielu ja uued liikmed)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (svertpaatide treeningud): 1
+          Priya Nair (noorte purjetamiskoolitus): 2
+          Hannah Brooks (Seltsielu ja uued liikmed): 3
+          Devon Okafor (sadam ja kaikohad): 4
+        reason: Hea tasakaal treeningute, noorte järelkasvu ja uute liikmete vastuvõtmise vahel.
+      - person: ryan
+        choice:
+          Mateo Silva (kiiljahid ja logistika): 1
+          Devon Okafor (sadam ja kaikohad): 2
+          Mei-Ling Zhou (svertpaatide treeningud): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (svertpaatide treeningud): 1
+          Mateo Silva (kiiljahid ja logistika): 2
+          Devon Okafor (sadam ja kaikohad): 3
+        reason: Paadihoovi ja treeningute koordineerimine on sel aastal peamised prioriteedid.
+      - person: sam
+        choice:
+          Priya Nair (noorte purjetamiskoolitus): 1
+          Hannah Brooks (Seltsielu ja uued liikmed): 2
+          Mei-Ling Zhou (svertpaatide treeningud): 3
+      - person: liam
+        choice:
+          Mateo Silva (kiiljahid ja logistika): 1
+          Mei-Ling Zhou (svertpaatide treeningud): 2
+          Devon Okafor (sadam ja kaikohad): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Seltsielu ja uued liikmed): 1
+          Priya Nair (noorte purjetamiskoolitus): 2
+          Devon Okafor (sadam ja kaikohad): 3
+      - person: devon
+        choice:
+          Devon Okafor (sadam ja kaikohad): 1
+          Priya Nair (noorte purjetamiskoolitus): 2
+          Hannah Brooks (Seltsielu ja uued liikmed): 3
+      - person: priya
+        choice:
+          Priya Nair (noorte purjetamiskoolitus): 1
+          Mei-Ling Zhou (svertpaatide treeningud): 2
+          Hannah Brooks (Seltsielu ja uued liikmed): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (svertpaatide treeningud): 1
+          Devon Okafor (sadam ja kaikohad): 2
+          Priya Nair (noorte purjetamiskoolitus): 3
+    annual_dues_2026:
+      title: 'Ettepanek: kehtestada 2026–27 aastamaksuks $165 tavaliikmele / $75 õpilasele ja soodustingimustel'
+      details: Tõsta tavalist aastast liikmemaksu $150 pealt $165 peale, et katta jahisadama kaimaksu ja merekindlustuse hinnatõus, jättes $75 õpilase/soodusmäära muutmata.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Hoiab meie tegevuseelarve tasakaalus ilma reserve puutumata.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: "$75 soodusmäära säilitamine hoiab purjetamise kõigile kättesaadavana."
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Ettepanek: kinnitada $2,800 klubi regatireservist piirkondlikeks meistrivõistlusteks (koos $2,200 sponsorlusega)'
+      details: Kinnitada regati kogueelarveks $5,000 ($2,200 kinnitatud Harbourfront Chandlery sponsorlus + $2,800 klubi regatireservist), sealhulgas 8 × $150 noorte/soodustingimustel reisitoetust (vt lisatud PDF-i).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Kindlustab varajase registreerija osalustasud enne reedeset tähtaega.
+      - person: ryan
+        choice: agree
+        reason: Jätab reservi $8,600 — üle meie $8,000 alampiiri.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Meie noored svertpaadipurjetajad on kogu talve kõvasti treeninud.
+      - person: priya
+        choice: agree
+        reason: Aitäh, et lisasite 8 reisitoetust!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Ettepanek: võtta vastu 2026. aasta talvine ohutus- ja võistlusprotokoll'
+      details: 'Võtta vastu 4-punktine talvine protokoll: pääste-RIB kõigil 3+ svertpaadiga treeningutel, kohustuslikud päästevestid ja VHF kanal 77 pärast kella 16:30, allkirjastatud kaldalogi ning 22 sõlme korral siselahele taandumine.'
+      revised_details: 'Uuendatud pärast RIB-i kiprite tagasisidet: võtta vastu 2026. aasta talvine ohutusprotokoll — pääste-RIB on kohustuslik noortetreeningutel ja avasadama võistlustel (varjulises siselahes on täiskasvanud meeskondadel lubatud paarissõit alla 12 sõlme tuulega, kui RIB-i kipper pole saadaval), kohustuslikud päästevestid ja VHF kanal 77, allkirjastatud kaldalogi ning 22 sõlme korral varuplaan.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Vajab varjulise siselahe vaikse vee paarissõidu erandit, et täiskasvanud meeskonnad ei peaks kella 9-seid treeninguid ära jätma, kui linnas on ainult 2 RIB-i kiprit.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: Uuendatud vaikse vee siselahe punkt lahendab mure — toetan hea meelega!
+    equipment_dot_vote:
+      title: Jaga meie $12,000 klubilaevastiku ja hooajafond
+      details: Jaga oma 6 punkti allpool toodud viie liikmete esitatud prioriteedi vahel. Kaks enim punkte saanud prioriteeti rahastatakse sel kevadel.
+      options:
+      - 2 uut klubi Optimist treeningpaati ja purjekomplekti
+      - Katusega paadihoovi riiul ja slipi vintsi uuendus (50/50 kulude jagamine naaberklubiga)
+      - Noorte ja gümnaasiumiõpilaste purjetamiskoolituse stipendiumid
+      - Pääste-RIB-i päramootori hooldus ja käsiraadiojaamad (VHF)
+      - Klubihoone terrassi varikatus ja regati stardiliini lipud
+      votes:
+      - person: jo
+        choice:
+          Noorte ja gümnaasiumiõpilaste purjetamiskoolituse stipendiumid: 3
+          Pääste-RIB-i päramootori hooldus ja käsiraadiojaamad (VHF): 3
+        reason: Ohutusvarustus ennekõike, lisaks noorte järelkasvu kasvatamine.
+      - person: ryan
+        choice:
+          Katusega paadihoovi riiul ja slipi vintsi uuendus (50/50 kulude jagamine naaberklubiga): 4
+          Pääste-RIB-i päramootori hooldus ja käsiraadiojaamad (VHF): 2
+      - person: mei
+        choice:
+          2 uut klubi Optimist treeningpaati ja purjekomplekti: 4
+          Noorte ja gümnaasiumiõpilaste purjetamiskoolituse stipendiumid: 2
+        reason: Uued klubipaadid aitavad algajatel kohe vee peale pääseda.
+      - person: tessa
+        choice:
+          Pääste-RIB-i päramootori hooldus ja käsiraadiojaamad (VHF): 4
+          Katusega paadihoovi riiul ja slipi vintsi uuendus (50/50 kulude jagamine naaberklubiga): 2
+      - person: devon
+        choice:
+          Katusega paadihoovi riiul ja slipi vintsi uuendus (50/50 kulude jagamine naaberklubiga): 5
+          Noorte ja gümnaasiumiõpilaste purjetamiskoolituse stipendiumid: 1
+        reason: 50/50 kulude jagamine kahekordistab meie raha.
+      - person: priya
+        choice:
+          Noorte ja gümnaasiumiõpilaste purjetamiskoolituse stipendiumid: 4
+          2 uut klubi Optimist treeningpaati ja purjekomplekti: 2
+      - person: hannah
+        choice:
+          Klubihoone terrassi varikatus ja regati stardiliini lipud: 3
+          Noorte ja gümnaasiumiõpilaste purjetamiskoolituse stipendiumid: 3
+      - person: mateo
+        choice:
+          2 uut klubi Optimist treeningpaati ja purjekomplekti: 3
+          Klubihoone terrassi varikatus ja regati stardiliini lipud: 3
+      - person: liam
+        choice:
+          Pääste-RIB-i päramootori hooldus ja käsiraadiojaamad (VHF): 5
+          Katusega paadihoovi riiul ja slipi vintsi uuendus (50/50 kulude jagamine naaberklubiga): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Lisasin ettepanekusse varjulise siselahe vaikse vee (<12 sõlme) paarissõidu erandi täiskasvanud meeskondadele — valmis uueks ülevaatuseks!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Täpselt nii — muudan oma hääle nüüd valikule Nõus."
+group:
+  name: Purjetamisklubi Kõik Tekile
+  manual_description: |
+    210 liikmega kogukondlik svertpaadi-, kiiljahi- ja purjetamiskoolituse klubi, mida juhib valitud vabatahtlike juhatus.
+
+    Kasutame Loomiot **juhatuse valimisteks**, **regatieelarveteks**, **veeohutusprotokollideks** ja **iga-aastasteks klubilaevastiku prioriteetideks**. Enne võistlussarjaga liitumist loe läbi meie [klubi põhikiri ja ohutuskäsiraamat](https://example.com/all-hands-handbook).
+profile:
+  jo_introduction: Purjetamisklubi Kõik Tekile kommodoor. Svertpaadivõistleja, võistlusametnik ja nädalavahetuse sadamapurjetaja.
+  jo_location: Wellingtoni sadam
+extra_tags:
+  boatyard: Paadikuur
+  clubhouse_social: Klubihoone ja seltsielu
+subgroups:
+  committee:
+    name: Juhatus
+    description: Valitud vabatahtlike juhatus, mis koordineerib klubi juhtimist, eelarveid ja iga-aastaseid põhimõtteid.
+  race_safety:
+    name: Võistlus- ja ohutusmeeskond
+    description: Võistlusametnikud, treenerid ja päästepaatide kaptenid, kes haldavad võistlusgraafikuid ja veeohutust.
+  youth_scholarships:
+    name: Noortestipendiumid
+    description: Esita privaatne taotlus noorte purjetamiskoolituse kohtadele või regati reisitoetustele. Sinu taotlust näeb ainult stipendiumikomisjon.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Kinnitati $2,800 klubi regatireservist koos $2,200 Harbourfront Chandlery sponsorlusega. Ryan vabastab varajase registreerija osalustasud ja 8 noorte reisitoetust reedeks.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Võeti vastu 2026. aasta talvine ohutus- ja võistlusprotokoll (mai–september), sealhulgas <12 sõlme varjulise siselahe paarissõidu erand täiskasvanud meeskondadele. Tessa ja Liam vaatavad talve lõpus üle juhtumite logid ja RIB-i katvuse.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair ja Mateo Silva on valitud 2026–28 klubi juhatusse Šoti STV meetodil (Droopi kvoot). Nende kaheaastane ametiaeg algab 1. mail.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (svertpaatide treeningud): 1
+      Devon Okafor (sadam ja kaikohad): 2
+      Mateo Silva (kiiljahid ja logistika): 3
+      Priya Nair (noorte purjetamiskoolitus): 4
+    reason: Tugev treenerite juhtimine ja praktiline paadihoovi järjepidevus kõigis paadiklassides.
+  thread_navigation_description: |
+    <p>Kuna päevavalgus jääb lühemaks ja sadamavee temperatuur langeb, viimistlevad meie võistlusjuhid ja pääste-RIB-i kiprid <strong>talvist ohutus- ja võistlusprotokolli</strong> (mai–september).</p>
+    <h2>Päästepaadi katvus</h2>
+    <p>Kinnita pääste-RIB-i kiprite katvus noortetreeninguteks, avasadama võistlusteks ja täiskasvanute vaikse vee siselahe harjutusteks.</p>
+    <h2>Varustus ja tuulepiirangud</h2>
+    <p>Nõua päästeveste, töötavat VHF kanalit 77 pärast kella 16:30, allkirjastatud kaldalogisid ja automaatset siselahele taandumist üle 22 sõlme tuule korral.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Pääste-RIB 2 läbis raadiokontrolli; varu-VHF käsijaamad on paadikuuris laetud.
+  - actor: mei
+    body: Noored Optimist-purjetajad lõpetavad alates mai keskpaigast 30 minutit varem, et oleksime enne hämarikku veelt väljas.
+  - actor: mateo
+    body: Kiiljahtide kiprid leppisid kokku, et märgivad enne sadamast lahkumist meeskonnaliikmete arvu kaldalogisse.
+  - actor: hannah
+    body: Lisan talvise päästevesti ja VHF kontrollnimekirja uue liikme tervituspaketti.
+  - actor: devon
+    body: Naabersadamaklubi kinnitas, et nemadki kuulavad kolmapäeva õhtuti VHF kanalit 77.
+  - actor: priya
+    body: Lapsevanemad küsisid, kas 22 sõlme piirang kehtib ka varjulises siselahes — kas saame selle lõpptekstis täpsustada?
+  - actor: tessa
+    body: Hea tähelepanek, @priya_allhands — noortetreeningud peatatakse üle 18 sõlme tuulega isegi siselahes.
+  - actor: ryan
+    body: Varu-termoveekindlad kotid ja vilkurid on kaetud selle kvartali ohutuseelarvest.
+  comment_edit:
+    actor: tessa
+    before: Kiprite koosolek algab kell 09:30 paadikuuri pööningul. Palun võta kaasa oma paadi registreerimisnumber.
+    after: Kiprite koosolek algab kell 10:15 paadikuuri pööningul. Palun võta kaasa oma paadi registreerimisnumber ja töötav VHF käsijaam kanalil 77.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Kas saad kinnitada pääste-RIB-i kiprite graafiku enne laupäevast õhtusõidu koosolekut?"
+  - actor: ryan
+    body: Lisasin PDF-i uuendatud regatireservi numbrid ja noorte reisitoetuste jaotuse.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Kas saad enne lõpliku hääletuse avamist uuendatud siselahe punkti üle vaadata?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Sadamakapteni teade: siselahe poi ajutine ümberpaigutamine'
+    body: Sadamavalitsus nihutab järgmisel nädalal süvendustööde tõttu siselahe märgi nr 4 80 meetrit põhja poole. Kas peaksime kolmapäevase õhtusõidu rajalehte uuendama?
+manual_polls:
+  sense_check:
+    title: Kas talvise ohutus- ja võistlusprotokolli mustand on juhatuse kinnituseks valmis?
+    details: |
+      <p>Enne kui avame ametliku hääletuse mai–septembri ohutusreeglite üle, soovime kipritelt, treeneritelt ja võistlusjuhtidelt kiiret meelsuskontrolli.</p>
+      <p>Vaata üle pääste-RIB-i reeglid, VHF kanali 77 nõue, kaldalogisse märkimine ja 22 sõlme tuulepiirang. Anna teada, mis vajab veel täiendamist.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Selged ja praktilised reeglid, mida iga paadiklass saab ilma liigse paberimajanduseta järgida.
+    - person: liam
+      icon: abstain
+      reason: Peaaegu valmis, aga peaksime lisama varjulise siselahe vaikse vee erandi kogenud täiskasvanud meeskondadele, kui RIB-i kipreid napib.
+    - person: mei
+      icon: agree
+      reason: Toimib hästi noorte svertpaadilaevastiku ja talviste treeninguaegade jaoks.
+  advice:
+    title: Vali paadimehaanik meie pääste-RIB-ide päramootorite hoolduseks
+    details: |
+      <p>Ohutus- ja paadikuuri ametnikuna pean broneerima mõlema pääste-RIB-i päramootori iga-aastase hoolduse enne 1. maid. Küsin nõu enne valiku tegemist Harbour Marine'i ja Eastside Outboardsi vahel.</p>
+      <p>Palun jaga kogemusi nende <strong>tööde tähtaegade</strong>, <strong>garantiitingimuste</strong> ja <strong>varuosade saadavuse</strong> kohta.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine tegi RIB 1 eelmisel talvel 48 tunniga korda ja neil on varuimpellerid laos olemas.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards on $180 odavam, kuid Harbour Marine pakub 12-kuulist kommertsvaruosade garantiid.
+    - person: mei
+      icon: agree
+      reason: Kiire tähtaeg on kõige tähtsam, et noorte laupäevased treeningud ära ei jääks.
+  consent:
+    title: Võta vastu 2026. aasta talvine ohutus- ja võistlusprotokoll (mai–september)
+    details: |
+      <p>Võta vastu neljapunktiline talvine ohutusprotokoll maist septembrini: pääste-RIB vee peal 3+ svertpaadi korral, päästevestid ja VHF kanal 77 pärast 16:30, allkirjastatud kaldalogi ning 22-sõlmese tuule korral varuplaan siselahes.</p>
+      <p>Protokoll kehtib ühe talvehooaja ja vaadatakse septembris üle. Kas see on proovimiseks piisavalt ohutu?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Annab võistlusjuhtidele selged piirid enne pimeduse saabumist.
+    - person: mei
+      icon: agree
+      reason: Katab hästi meie noorte svertpaaditreeningud.
+    - person: liam
+      icon: disagree
+      reason: 'Vastuväide: juunis/juulis on meil ainult 3 litsentseeritud RIB-i kiprit. Lubame kogenud täiskasvanud meeskondadel sõita paaris varjatud siselahes alla 12 sõlmese tuulega, et harjutused ära ei jääks.'
+    - person: jo
+      icon: agree
+      reason: Toetan, kui lisame Liami vaikse vee erandi täiskasvanutele.
+  consensus:
+    title: Võta vastu All Handsi käitumisjuhend ja noorte kaitse poliitika
+    details: |
+      <p>See juhend kehtestab ühised standardid treeneritele, võistlusjuhtidele, kipritele, lapsevanematele ja vabatahtlikele kõigis klubi tegevustes ja välisregattidel.</p>
+      <p>Kuna need kohustused kehtivad igale liikmele, taotleme konsensust enne juhendi avaldamist klubi käsiraamatus.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Selged ootused, mis kaitsevad nii noorpurjetajaid kui ka vabatahtlikke treenereid.
+    - person: priya
+      icon: agree
+      reason: Vastab riiklikele purjetamise noortekaitse suunistele.
+    - person: sam
+      icon: disagree
+      reason: Palun määrake treenerite meeskonnast väljaspool olev sõltumatu noortekaitse kontaktisik, et peredel oleks neutraalne inimene, kelle poole pöörduda.
+    - person: hannah
+      icon: agree
+      reason: Toetan koos Sami lisatud sõltumatu kontaktisikuga.
+  choose:
+    title: Millised kaks teemat vajavad järgmise nädala juhatuse koosolekul kõige rohkem aega?
+    details: |
+      <p>Meil on teisipäevasel juhatuse koosolekul 45 minutit avatud päevakorda. Vali kuni <strong>kaks teemat</strong>, mis vajavad asünkroonse kinnitamise asemel otsearutelu.</p>
+      <p>Järjestame päevakorra enim hääli saanud valikute järgi ja saadame eelneva lugemismaterjali ette.</p>
+    options:
+    - name: Talvine võistluskalender
+      meaning: Kinnita võistlusjuhtide graafik ja siselahe varukuupäevad
+    - name: Noorte stipendiumi kriteeriumid
+      meaning: Vaata üle taotlemise juhised ja reisitoetuste piirmäärad
+    - name: Slipivintsi remont
+      meaning: Võrdle ühise paadikuuri tõstuki hinnapakkumisi
+    - name: Reedeõhtuse grilli graafik
+      meaning: Koordineeri vabatahtlike kambüüsivahetusi kevadeks
+    votes:
+    - person: jo
+      choices:
+      - Talvine võistluskalender
+      - Noorte stipendiumi kriteeriumid
+      reason: Mõlemad vajavad juhatuse kooskõlastust enne 1. maid.
+    - person: ryan
+      choices:
+      - Slipivintsi remont
+      - Noorte stipendiumi kriteeriumid
+      reason: Vintsi hinnapakkumised aeguvad järgmisel nädalal ja stipendiumid mõjutavad eelarvet.
+    - person: tessa
+      choices:
+      - Talvine võistluskalender
+      - Slipivintsi remont
+      reason: Nii ohutusgraafik kui ka slipitööd sõltuvad töövõtja ajakavast.
+    - person: priya
+      choices:
+      - Noorte stipendiumi kriteeriumid
+      - Talvine võistluskalender
+      reason: Pered vajavad stipendiumi kuupäevi enne kooliveerandi algust.
+    - person: hannah
+      choices:
+      - Reedeõhtuse grilli graafik
+      - Talvine võistluskalender
+      reason: Uued liikmed loodavad õhtuste ürituste ajakavale.
+  score:
+    title: Hinda kevadise klubidevahelise regati kandidaatpaiku
+    details: "<p>Hinda iga paika skaalal <strong>0 (sobimatu)</strong> kuni <strong>10 (ideaalne)</strong> tuulevarju, slipi läbilaskevõime, mitme paadihaagise parkimise ja pealtvaatajate ligipääsu põhjal.</p>\n"
+    options:
+    - name: Varjatud siselaht
+      meaning: Kaitstud vesi, lai klubi slipp, hea vaade pealtvaatajatele
+    - name: Välissadama rada
+      meaning: Puhtam tuul kiiljahtidele, pikem RIB-i sõiduaeg
+    - name: East Pointi jahisadam
+      meaning: Hea haagiste parkimine, väike ala svertpaatide taglastamiseks
+    - name: South Cove'i rand
+      meaning: Veeskamine ainult rannalt, avatud lõunakaare lainetusele
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: Siselaht pakub kõige ohutumat veeskamist nii noorte svertpaatidele kui ka külalishaagistele.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Välissadamas on kiiljahtidele parim tuul, kuigi siselaht sobib kõigile paadiklassidele.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Lühem pääste-RIB-i reageerimisaeg muudab siselahe kevadiste puhangutega palju ohutumaks.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: Noorte Optimisti klass vajab tuulevarju ja taglastamisala.
+  rank:
+    title: Järjesta treeningsvertpaatide klassid meie järgmiseks paadipargi laienduseks
+    details: "<p>Järjesta need neli svertpaadiklassi eelistuse järjekorras meie klubi treeningpargi jaoks, arvestades algajate stabiilsust, taglastamisaega, varuosade saadavust ja paadikuuri riiuliruumi.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Kaheinimesepaat, vastupidav rotovormitud kere, suurepärane teismelistele ja täiskasvanutele
+    - name: ILCA / Laser
+      meaning: Üheinimese olümpiaklass, kergesti kättesaadavad varuosad, aktiivne klubivõistlus
+    - name: Optimist
+      meaning: Ideaalne vanusele 8–13, mahub kenasti olemasolevatele noorte riiulitele
+    - name: '420'
+      meaning: Suure jõudlusega kahekohaline treeningpaat, keerukam taglastus
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: RS Feva ühendab noorte ja täiskasvanute purjetamisõppe minimaalse kerehooldusega.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Suurim nõudlus on praegu 9–12-aastaste seas.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Kahekohalised paadid aitavad uutel liikmetel juba esimesel päeval paarilisega purjetada.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Vastupidavad kered ja lihtne taglastus hoiavad paadikuuri remondikulud madalad.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Lihtne vette lasta ja talvise tuulega päästa.
+  allocate_meanings:
+    2 uut klubi Optimist treeningpaati ja purjekomplekti: Vaheta välja kaks vananevat algajate paadikere nädalavahetuse purjetamisõppeks
+    Katusega paadihoovi riiul ja slipi vintsi uuendus (50/50 kulude jagamine naaberklubiga): Ühine kapitaliinvesteering, mis kahekordistab meie klubi panuse
+    Noorte ja gümnaasiumiõpilaste purjetamiskoolituse stipendiumid: Rahasta 16 semestrikohta kohalikele õpilastele
+    Pääste-RIB-i päramootori hooldus ja käsiraadiojaamad (VHF): Tee päästepaatide mootoritele kapitaalremont ja lisa 4 veekindlat VHF-raadiot
+    Klubihoone terrassi varikatus ja regati stardiliini lipud: Ilmastikuvari instruktaažideks ja uued võistlusjuhi lipud
+  time_poll:
+    title: Määra hooajaeelse võistlusjuhtide ja RIB-kiprite instruktaaži aeg
+    details: Vali 90-minutilised ajad, mis sulle sobivad, et saaksime läbi käia talvised rajakaardid, VHF-protseduurid ja pääste-RIB-i kontrollid.
+    meeting_name: Hooajaeelne võistlusjuhtide ja RIB-kiprite instruktaaž
+    meeting_location: Kõik Tekile klubihoone — Paadikuuri pööning
+    vote_reason: Saan oma paadikuuri vahetuse ära vahetada, kui neljapäeva õhtu on kõige populaarsem aeg.
+    outcome_statement: Peame hooajaeelse võistlusjuhtide ja RIB-kiprite instruktaaži Paadikuuri pööningul. Palun võta kaasa oma VHF-käsijaam ja kehtiv kipri logiraamat.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Kindlustab regati varajase registreerimise tasud enne reedeset tähtaega.
+    - person: ryan
+      icon: agree
+      reason: Jätab Regatireservi $8,600 — kindlalt üle meie $8,000 miinimumpiiri.
+    - person: jo
+      icon: agree
+      reason: Hea tasakaal võistlusosaluste ja 8 noorte reisitoetuse vahel.
+  weighted_voting:
+    title: Kinnita talviste slipikohtade ja sildumiskohtade jaotus
+    details: "<p>Jaga talvised kaldahoiu pukid ja poikohad klubi kiiljahisündikaatide ja svertpaatide laevastike vahel. Täielikel kiiljahisündikaatidel on kaal 2, svertpaatide laevastiku esindajatel kaal 1 ning noorte- ja sotsiaalvaatlejatel kaal 0.</p>"
+    weights:
+      mateo:
+        title: Kiiljahisündikaadi esindaja
+        weight: 2
+      jo:
+        title: Klubi kommodoor (kiiljahid)
+        weight: 2
+      ryan:
+        title: Laekur · Svertpaatide laevastik
+        weight: 1
+      mei:
+        title: Peatreener · Svertpaatide laevastik
+        weight: 1
+      priya:
+        title: Noortevaatleja
+        weight: 0
+      hannah:
+        title: Sotsiaalvaatleja
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Katab meie 8% sadamakohtade ja kindlustuse hinnatõusu reserve puutumata.
+    - person: jo
+      icon: agree
+      reason: Hoiab 2026–27 hooaja tegevuskulud tasakaalus.
+    - person: hannah
+      icon: agree
+      reason: "$75 õpilaste ja soodustaseme säilitamine hoiab purjetamise kättesaadavana."
+    - person: liam
+      icon: disagree
+      reason: Eelistaksin $15 tõusu jagamist kahe hooaja peale.
+    - person: tessa
+      icon: agree
+      reason: Mõistlik kohandus arvestades paadikuuri hoolduskulude kasvu.
+calendar:
+  events:
+    committee_meeting:
+      title: Igakuine juhatuse koosolek
+      location: Kõik Tekile klubihoone & https://meet.example.com/all-hands-committee
+      details: |
+        <p>Igakuine vabatahtliku juhatuse koosolek, et vaadata üle piirkondlike meistrivõistluste eelarve, kinnitada talviste hämarikuvõistluste turvakate ja kontrollida paadikuuri hoolduse prioriteete.</p>
+        <p><mark>Palun kinnita oma osalemine, et saaksime Paadikuuri pööningu valmis seada.</mark> Kaugosalejad liikmed saavad liituda ülaloleva lingi kaudu.</p>
+        <table><thead><tr><th>Päevakorrapunkt</th><th>Vastutaja</th></tr></thead><tbody><tr><td>Piirkondlike meistrivõistluste rahastus</td><td>Mateo Silva</td></tr><tr><td>Talvine ohutusprotokoll</td><td>Tessa Korhonen</td></tr><tr><td>Klubi laevastikufondi tulemused</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Juhin koosolekut Paadikuuri pööningult.
+      - person: ryan
+        icon: agree
+        reason: Toon kaasa prinditud Regatireservi kokkuvõtte.
+      - person: tessa
+        icon: agree
+        reason: Kinnitatud — võtan kaasa talvise RIB-i graafiku.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Liitun veebis, kui kiiljahi väljatõstmine venib.
+      - person: liam
+        icon: disagree
+        reason: Eemal rannikuülesõidul.
+    twilight_race:
+      title: 'Talvine hämarikuvõistlus #1'
+      location: Kõik Tekile slipp ja sisesadam
+      details: "<p>Talvise hämarikusarja avavõistlus. Kiprite instruktaaž kell 16:45, hoiatussignaal kell 17:15, VHF kanal 77.</p>"
+    working_bee:
+      title: Hooajaeelne paadikuuri taglastamine ja talgupäev
+      location: Kõik Tekile paadikuur ja slipp
+      details: "<p>Kontrolli Optimistide taglastust, pese slipiramp survepesuriga ning vaata üle pääste-RIB-i päästevestid ja VHF-käsijaamad. Pakume grill-lõunat.</p>"
+    open_day:
+      title: Noorte purjetamisõppe avatud uste päev
+      location: Kõik Tekile svertpaatide rand
+      details: "<p>Tasuta 30-minutilised proovipurjetamised kohalikele gümnaasiumiõpilastele ja peredele meie treenerite meeskonna juhendamisel.</p>"
+    agm:
+      title: 2026. aasta üldkoosolek
+      location: Kõik Tekile klubihoone — Peasaal
+      details: "<p>Klubi aastaaruanne, Šoti STV juhatuse valimiste tulemused ja 2026–27 liikmemaksude kinnitamine.</p>"
+    subgroup_rib_check:
+      title: Pääste-RIB-i ohutuse ja päramootori kontroll
+      location: Paadikuuri boks 2
+      details: "<p>Talve-eelne päramootori käivitamine, turvalüliti kontroll ja veekindla VHF-kanali 77 test võistlus- ja ohutusmeeskonna kipritele.</p>"
+  outcome_review:
+    title: Merekindlustuse pikendamise kinnitamine
+    details: "<p>Klubi paatide kasko-, vastutus- ja pääste-RIB-i merekindlustuse pikendamine 2026.–27. hooajaks.</p>"
+    statement: Merekindlustus on ettevõttega Harbour Underwriters pikendatud. Vaata enne talvise võistlushooaja algust üle pääste-RIB-i kindlustusväärtus ja omavastutus.
+  external_calendar:
+    name: Sadama looded ja võistluskalender
+    events:
+    - uid: summer-cup
+      name: Sadama suvekarikas
+      location: Välissadam
+    - uid: autumn-regatta
+      name: Sügisene klubidevaheline regatt
+      location: Tuulevarjuline siselaht
+    - uid: winter-series
+      name: Piirkondlik talvine svertpaadisari
+      location: Sadama purjetamiskeskus
+    - uid: spring-opening
+      name: Kevadhooaja avapäev
+      location: All Hands slipp
+    - uid: tide-1
+      name: Kevadine tõusuvee ja faarvaatri võistlus
+      location: Sadama suue
+      description: Piirkondlik sadamavõistlus — All Handsi kiiljahid stardivad kell 09:30.
+    - uid: tide-2
+      name: Klubidevaheline õhtune jälitussõit
+      location: Sisesadam
+      description: Ühine kolmapäevaõhtune jälitussõit naabersadama klubidega.
+    - uid: coastal-champs
+      name: 2026. aasta piirkondlikud ranniku meistrivõistlused
+      location: Port Bay jahisadam
+      description: Kahepäevased piirkondlikud meistrivõistlused svertpaatide ja kiiljahtide klassidele.
+templates:
+  discussion_template:
+    name: Regati rahastustaotlus
+    description: Standardmall laevastiku regatieelarvete ja reservitaotluste jaoks
+    default_title: 'Regati rahastustaotlus: [Ürituse nimi]'
+    help: Lisa 1-leheküljeline eelarve PDF ja palu laekuril enne hääletuse avamist reservi jääk kinnitada.
+    tag: Regatid ja rahastus
+    body: |
+      <p><strong>Ürituse ja laevastiku kokkuvõte</strong><br>Loetle osalevad paadid, purjetajate arv ja registreerimise tähtajad.</p>
+      <p><strong>Eelarve jaotus</strong><br>Lisa osavõtutasud, treilerivedu, treeneri-/RIB-i kütus, noorte reisitoetused ja kinnitatud sponsorlused.</p>
+      <p><strong>Laekuri kontroll</strong><br>Kinnita, et klubi regatireservist tehtav netoväljamakse jätab jäägi üle meie $8,000 hädaabipiiri.</p>
+  poll_template:
+    name: Regati rahastamisettepanek
+    subtitle: Kinnita klubi reservi kasutamine 50% kvoorumi ja laekuri kooskõlastusega
+    help: Kasuta seda ettepanekut üle $1,000 regatieelarvete puhul. Lisa enne hääletuse avamist lõime eelarve kokkuvõtte PDF.
+    example_title: 'Ettepanek: kinnita $[summa] klubi regatireservist'
+    example_details: |
+      <p><strong>Netoreservi taotlus</strong><br>Märgi kogueelarve, kinnitatud sponsorlused ja netoväljamakse regatireservist.</p>
+      <p><strong>Laekuri reservikontroll</strong><br>Kinnita, et allesjääv jääk püsib üle $8,000 päästepaadi ja kaikoha reservipiiri.</p>
+    tag: Regatid ja rahastus
+    options:
+    - name: Nõus
+      icon: agree
+      meaning: Kinnitan regati rahastuse vastavalt eelarvele
+      prompt: Kas sul on laekurile tingimusi või märkusi?
+    - name: Erapooletu
+      icon: abstain
+      meaning: Jään erapooletuks või taandan end huvide konflikti tõttu
+      prompt: Miks jääd erapooletuks?
+    - name: Vastu
+      icon: disagree
+      meaning: Ei kinnita seda rahastust praegusel kujul
+      prompt: Milline muudatus eelarves lahendaks sinu mure?
+formatting_showcase:
+  title: Kevadregati ohutus- ja rajabriifing
+  body_html: |
+    <h2>Raja ja ohutuse kokkuvõte</h2>
+    <p>Kõik <strong>18 klubi paati</strong>, mis laupäevaseks regatiks veele lähevad, peavad allkirjastama kaldalehe ja jälgima <em>VHF-kanalit 77</em>. <mark>Üle 22 sõlme tuule korral kehtib siselahe varurada.</mark></p>
+    <ul><li>Pääste-RIB 1 katab noorte Optimisti raja</li><li>Pääste-RIB 2 katab välimise kiiljahtide märgi</li></ul>
+    <blockquote><p>Ükski svertpaat ei lähe veele ilma kontrollitud päästevesti ja allkirjastatud meeskonna nimekirjata.</p></blockquote>
+    <table><thead><tr><th>Laevastik</th><th>Briifing</th><th>Esimene start</th></tr></thead><tbody><tr><td>Noorte Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Kiiljahid</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Kinnita slipi kraana broneering mitme paadi treileri jaoks
+    assignee: mateo
+    done: true
+  - text: Kontrolli päästeveste ja VHF-käsijaamu pääste-RIB-il 2
+    assignee: liam
+    done: false
+  - text: Väljasta noorte regati reisitoetused
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Harbourfront Chandlery sponsorlusarve
+  existing_body: "<p>Tere Ryan — Harbourfront Chandlery kinnitas $2,200 regati sponsorluse. Kas saaksid enne klubi rahastuslõime uuendamist nende käibemaksukviitungi andmed üle vaadata?</p>"
+move_items:
+  side_comment: 'Kiire kõrvalmärkus treileriveo teemal: kaheteljelise paaditreileri piduritross vajab enne järgmise kuu rannikureisi vahetamist.'
+  new_thread_title: Mitme paadi treileri piduri ja haakeseadme remont
+  new_thread_body: "<p>Tõstetud piirkondlike meistrivõistluste rahastuslõimest, et saaksime kaheteljelise treileri piduritrossi ja tehnoülevaatust eraldi jälgida.</p>"
+translation_example:
+  translated_body: Kiiljahtide kaptenina saan kinnitada, et neli klubi paati on laupäevaseks regatiks valmis ja saame mitme paadi treilerit jagada.
+chatbots:
+  webhook_name: Purjetamisklubi Kõik Tekile vestlus
+  matrix_name: 'Kõik Tekile Matrix #klubihoone'
+  invite_message: Regati rahastuse hääletus on nüüd avatud — palun tutvu lisatud eelarve PDF-iga ja anna oma hääl reedeks.
+playwright_inputs:
+  search_query: klubi
+  at_link_prefix: 'Vaata eelarve üksikasju siit: @'
+  at_link_query: regati
+  comment_draft: Saan kaasa võtta varu-VHF-raadiod ja kontrollida enne laupäeva pääste-RIB-i kütust.
+  comment_reply_draft: Aitäh — lisan vaikse vee erandi briifingu märkmetesse.
+  comment_mention_prefix: 'Kas saaksid kinnitada ohutusinstruktaaži aja, '
+  group_mention_prefix: 'Talvise ohutuse uuendus rühmale '
+  new_group_name: Sadama Purjetamisliit
+  new_group_description: Klubidevaheliste regattide, ühiste sildumiskohtade ja ohutuskoolituste koordineerimine kogu sadamas.
+  new_subgroup_name: Võistlus- ja ohutusmeeskond
+  new_subgroup_description: Võistlusjuhid, treenerid ja päästepaatide kiprid, kes haldavad võistlusgraafikuid ja veeohutust.
+  join_request_intro: Purjetan idasadamas kiiljahi meeskonnas ning sooviksin liituda kolmapäevaste õhtuvõistlustega ja aidata võistluskomitees.
+  parent_group_invite_message: Juhatus palub kõigil klubi liikmetel talvise võistluse ohutusprotokoll üle vaadata, enne kui me selle 1. maiks kinnitame.
+  guest_invite_message: Oleme tänulikud sinu tagasiside eest sadamaliikluse kohta enne laupäevase võistlusraja kinnitamist.
+  poll_reminder_message: Palun anna oma hääl enne reedet, et saaksime talvise ohutusprotokolli kinnitada.
+  set_title_value: Ohutus- ja paadikuuri vastutaja
+  new_thread_title: Kevadregati vabatahtlike graafik ja ohutusplaan
+  new_thread_body: "<p>Kinnitame järgmise kuu kevadregati võistlusjuhid, päästepaatide kiprid ja slipi abilised.</p><p>Lisa oma eelistatud hommikune või pärastlõunane vahetus allpool kommentaaris.</p>"
+  context_edit_summary: Lisatud vaikse vee siselahe paarilise erand täiskasvanute meeskondadele alla 12 sõlme.
+  task_draft_1: Kinnita slipikraana broneering
+  task_draft_2: Kontrolli päästeveste päästepaadil RIB 2
+  new_tag_name: Paadikuur
+  vote_reason_draft: Lukustab varajase registreerija osalustasud ja tagab 8 noorte reisitoetust.
+  vote_change_reason: Uuendatud vaikse vee siselahe punkt lahendab selle — toetan hea meelega!
+  event_form_title: Hooajaeelne paadikuuri taglastamine ja talgupäev
+  event_form_location: Kõik Tekile paadikuur ja slipp
+  event_form_details: Kontrolli Optimist taglast, pese slipi kaldtee survepesuriga ja testi enne talviseid võistlusi kõiki käsiraadiojaamu (VHF).
+  direct_form_title: Sadama Paadipoe sponsorlusarve
+  direct_form_body: Kas saaksid enne klubi regati lõime uuendamist kontrollida $2,200 sponsorluse käibemaksukviitungi andmeid?

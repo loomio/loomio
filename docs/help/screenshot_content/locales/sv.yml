@@ -1,0 +1,886 @@
+# Localized All Hands Sailing Club screenshot content pack (sv — Svenska)
+# Overlaid on docs/help/screenshot_content/en.yml + config/demo_groups/member_orgs.yml
+
+meta:
+  locale: sv
+base:
+  group:
+    name: All Hands Segelsällskap
+    description: |
+      Välkommen till exempelgruppen **All Hands Segelsällskap** – en ideell segelklubb med 210 medlemmar för jollar, kölbåtar och seglarskola, som drivs av en vald ideell styrelse.
+
+      Utforska hur en medlemsdriven klubb flyttar godkännanden bort från röriga gruppchattar så att månatliga styrelsemöten kan förbli strategiska, genomför transparenta **STV-styrelseval**, godkänner regattabudgetar med tydligt godkännande från kassören och bjuder in medlemmarna att fördela klubbflottans medel tillsammans.
+
+      *Inspirerat av våra vänner på [Pōneke Watersports](https://www.loomio.com/blog/2026/11/09/poneke-three-day-decision/), en drakbåtsklubb i Wellington vars ideella styrelse flyttade vardagliga beslut till Loomio så att deras månadsmöten kan fokusera på vattnet.*
+  tags:
+    start_here: Börja här
+    elections_dues: Val & avgifter
+    regatta_funding: Regatta & finansiering
+    safety_racing: Säkerhet & kappsegling
+    club_fleet: Klubbflotta
+  people:
+    jo:
+      title: Klubbordförande
+    ryan:
+      title: Kassör & sponsring
+    mei:
+      title: Huvudtränare · Jolleflottan
+    sam:
+      title: Klubbsekreterare
+    tessa:
+      title: Säkerhets- & båtvarvsansvarig
+    mateo:
+      title: Kappseglingsledare kölbåt
+    hannah:
+      title: Sällskapssegling & nya medlemmar
+    devon:
+      title: Klubb- & hamnkontakt
+    priya:
+      title: Ansvarig för ungdomsseglarskolan
+    liam:
+      title: Skeppare på följebåt & seglingsledare
+  discussions:
+    welcome_club_guide:
+      title: Välkommen till All Hands Segelsällskap – Så fattar vi beslut tillsammans
+      description: |
+        Välkommen till **All Hands Segelsällskap** – hemvist för 210 seglare i vår ungdomsflotta med Optimist och Laser, onsdagens kvällsseglingar med kölbåtar och helgens seglarskola.
+
+        Vi flyttade klubbens styrning hit från WhatsApp och mejltrådar så att våra månatliga styrelsemöten kan fokusera på **strategi och medlemsupplevelse** i stället för att bocka av rutinärenden.
+
+        ### Så deltar du som medlem
+        - **Val & avgifter:** Årliga styrelseplatser väljs med enkel överförbar röst (STV) så att varje flotta blir rättvist representerad.
+        - **Regatta- & budgetgodkännanden:** Finansieringsansökningar inkluderar en tydlig budget-PDF och en kontroll av kassörens reserv före omröstning.
+        - **Säkerhets- & kappseglingsrutiner:** Seglingsledare, tränare och skeppare på följebåtar utformar reglerna på vattnet asynkront innan vi fastställer dem.
+        - **Årlig fond för klubbflottan:** Varje betalande medlem får 6 poäng i en prickomröstning för att hjälpa till att prioritera vart klubbens överskott ska gå.
+
+        *Tips:* Du kan svara på valfritt notismejl direkt från din inkorg, eller klicka dig vidare för att rösta på några sekunder i mobilen.
+      tags:
+      - Börja här
+      comments:
+      - key: welcome_c1
+        actor: sam
+        body: 'Snabb påminnelse till nya medlemmar: du behöver inte sitta i styrelsen för att kommentera eller komma med idéer! Tagga bara `@jo_allhands` eller `@sam_allhands` om du vill ha hjälp med att lägga upp ett medlemsförslag.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F49B"
+        - person: hannah
+          emoji: "\U0001F64C"
+        - person: mateo
+          emoji: "\U0001F44D"
+    committee_election_2026:
+      title: Årligt styrelseval 2026 (STV) & medlemsavgifter
+      description: |
+        Det är dags för vår årliga medlemsomröstning! Alla betalande medlemmar har rätt att rösta i två ärenden nedan:
+
+        ### 1. Välj 3 styrelsemedlemmar (Enkel överförbar röst – STV)
+        Fem medlemmar har nominerats till tre lediga 2-åriga styrelseplatser. Rangordna kandidaterna i prioritetsordning (1 = högst). STV säkerställer en balanserad representation mellan våra jolle-, kölbåts-, sällskaps- och ungdomsflottor.
+
+        - **Mei-Ling Zhou** – Huvudtränare för jolle; fokus på träningsstegar och säkerhet vid vintersegling.
+        - **Devon Okafor** – Hamnkontakt; fokus på ömsesidiga förtöjningsplatser och delad tillgång till sjösättningsramp.
+        - **Priya Nair** – Ungdomsansvarig; fokus på seglarskoledagar för skolor och ungdomsstipendier.
+        - **Mateo Silva** – Kölbåtskapten; fokus på regattalogistik och underhåll av båtvarvet.
+        - **Hannah Brooks** – Ansvarig för sällskapssegling; fokus på att välkomna nybörjare och fredagskvällarnas grillkvällar.
+
+        ### 2. Fastställ årsavgifter för 2026–27
+        Eftersom båtplatser och båtförsäkring ökar med 8 % föreslår styrelsen att standardavgiften justeras från **$150 till $165**, samtidigt som vår **$75-nivå för studenter / reducerad avgift / ekonomiskt stöd** förblir oförändrad.
+      tags:
+      - Val & avgifter
+      comments:
+      - key: elec_c1
+        actor: hannah
+        body: Så glad att vi behåller den reducerade nivån på $75 oförändrad – flera universitetsseglare sa till mig att det var det som gjorde det möjligt för dem att gå med i All Hands den här säsongen.
+        reactions:
+        - person: priya
+          emoji: "\U0001F49B"
+        - person: jo
+          emoji: "\U0001F44D"
+      - key: elec_c2
+        actor: ryan
+        body: "@hannah_allhands Håller med! Även med $75-nivån oförändrad täcker höjningen på $15 för standardmedlemskap ökningen av båtplatser och försäkring med $1,400 till godo."
+    nationals_regatta_funding:
+      title: 'Godkännande av regattafinansiering: Regionala kustmästerskapen 2026 ($5,000)'
+      description: |
+        Fjorton klubbjollar och fyra kölbåtsbesättningar (totalt 46 seglare) har kvalificerat sig till **Regionala kustmästerskapen 2026**.
+
+        I stället för att skicka kalkylblad fram och tillbaka via e-post finns den fullständiga kostnadsspecifikationen och kassörens reservkontroll bifogad som en 1-sidig PDF ovan.
+
+        ### Sammanfattning (USD)
+        | Post | Kostnad |
+        | :--- | ---: |
+        | Anmälningsavgifter till regattan (14 jollar + 4 kölbåtar) | $1,900 |
+        | Transport med flerabåtstrailer & kranavgifter vid rampen | $1,450 |
+        | Bränsle till tränar- & följebåt + banmärken | $450 |
+        | Resebidrag för ungdomar & behövande seglare (8 × $150) | $1,200 |
+        | **Totalt** | **$5,000** |
+        | *Avgår bekräftad sponsring från Harbourfront Chandlery* | *-$2,200* |
+        | **Nettoansökan från klubbens regattareserv** | **$2,800** |
+      tags:
+      - Regatta & finansiering
+      comments:
+      - key: regatta_c1
+        actor: ryan
+        body: 'Kassörens kontroll klar: sponsringen på $2,200 från Harbourfront Chandlery finns redan på vårt konto, så ett uttag på $2,800 lämnar **$8,600** i regattareserven – tryggt över vår lägstanivå på $8,000 för akuta följebåts- och förtöjningskostnader.'
+        reactions:
+        - person: jo
+          emoji: "\U0001F44F"
+        - person: mateo
+          emoji: "\U0001F64C"
+      - key: regatta_c2
+        actor: priya
+        body: "@mateo_allhands Härligt att se 8 öronmärkta resebidrag för ungdomar och behövande inbyggda direkt i regattabudgeten i stället för att hanteras från fall till fall!"
+    winter_safety_policy:
+      title: Kvällskappsegling på vintern & säkerhetsrutiner på vattnet (maj–september)
+      description: |
+        När dagarna blir kortare och vattentemperaturen i hamnen sjunker håller våra seglingsledare och följebåtsskeppare på att färdigställa **Säkerhets- & kappseglingsrutinerna för vintern** (maj–september).
+
+        ![All Hands klubbyacht seglar i skymningen](demo-asset:config/demo_groups/assets/bayside-sailing-twilight.jpg)
+
+        ### Föreslagna vinterregler
+        1. **Följebåt (RIB) på vattnet** vid varje klubbkappsegling eller träning med 3+ sjösatta jollar.
+        2. **Flytväst & fungerande VHF kanal 77** obligatoriskt för alla båtar som sjösätter efter kl. 16:30.
+        3. **Signerad landlogg** (båtnamn, antal i besättningen, beräknad återkomst) innan avgång från rampen.
+        4. **Vindgräns:** Automatisk flytt till skyddad bana i inre viken om ihållande byar överstiger 22 knop.
+
+        Granska och rösta nedan – vi fastställer de slutliga rutinerna före 1 maj.
+      tags:
+      - Säkerhet & kappsegling
+      comments:
+      - key: safety_c1
+        actor: liam
+        body: 'Som en av följebåtsskepparna står jag bakom alla fyra punkterna – **en farhåga dock**: i juni/juli har vi bara 3 behöriga RIB-skeppare, så att kräva följebåt för *varje* lördagsmorgonövning med 3 jollar kan tvinga fram sena avbokningar om någon blir sjuk. Kan vi tillåta erfarna vuxna seglare att köra parsegling inne i den skyddade inre viken när vinden är under 12 knop?'
+        reactions:
+        - person: mei
+          emoji: "\U0001F440"
+        - person: tessa
+          emoji: "\U0001F44D"
+      - key: safety_c2
+        actor: tessa
+        reply_to: safety_c1
+        body: "@liam_allhands Superpraktisk poäng – jag har uppdaterat förslaget nedan så att parsegling i skyddad inre vik under 12 knop tillåts för vuxna besättningar när ingen RIB-skeppare finns tillgänglig, samtidigt som följebåt förblir obligatoriskt för ungdomspass och kappsegling på öppet vatten. Fungerar det?"
+        reactions:
+        - person: liam
+          emoji: "\U0001F64F"
+        - person: mei
+          emoji: "\U0001F44F"
+    equipment_fund_dot_vote:
+      title: 'Medlemsomröstning: Fördela $12,000 ur klubbflottans säsongsfond'
+      description: |
+        Tack vare lyckad insamling under sommarregattan och ett gott överskott i år har vi **$12,000 USD** att återinvestera i klubben inför säsongen 2026–27.
+
+        Fem medlemsnominerade projekt uppfyllde våra säkerhets- och budgetkriterier. Använd **prickomröstningen** nedan för att fördela dina **6 poäng** på de prioriteringar som betyder mest för dig – de två främsta alternativen finansieras fullt ut i vår.
+      tags:
+      - Klubbflotta
+      comments:
+      - key: equip_c1
+        actor: devon
+        body: Vår grannklubb i hamnen erbjöd sig att dela 50/50 på underhållet av rampvinschen och sjösättningsrampen om vi uppgraderar de gemensamma båtställen på varvet – så det alternativet gör att vår budget räcker ännu längre.
+        reactions:
+        - person: ryan
+          emoji: "\U0001F4A1"
+        - person: jo
+          emoji: "\U0001F44D"
+  polls:
+    committee_stv_election:
+      title: Välj 3 styrelsemedlemmar (Enkel överförbar röst – STV)
+      details: Rangordna de 5 kandidaterna i prioritetsordning (1:a val, 2:a val osv.). Tre platser är lediga; 50 % medlemskvorum krävs.
+      options:
+      - Mei-Ling Zhou (Jolleträning)
+      - Devon Okafor (Hamn & förtöjning)
+      - Priya Nair (Ungdomsseglarskola)
+      - Mateo Silva (Kölbåtar & logistik)
+      - Hannah Brooks (Sociala aktiviteter & nya medlemmar)
+      votes:
+      - person: jo
+        choice:
+          Mei-Ling Zhou (Jolleträning): 1
+          Priya Nair (Ungdomsseglarskola): 2
+          Hannah Brooks (Sociala aktiviteter & nya medlemmar): 3
+          Devon Okafor (Hamn & förtöjning): 4
+        reason: Bra balans mellan träning, ungdomstillväxt och välkomnande av nya medlemmar.
+      - person: ryan
+        choice:
+          Mateo Silva (Kölbåtar & logistik): 1
+          Devon Okafor (Hamn & förtöjning): 2
+          Mei-Ling Zhou (Jolleträning): 3
+      - person: tessa
+        choice:
+          Mei-Ling Zhou (Jolleträning): 1
+          Mateo Silva (Kölbåtar & logistik): 2
+          Devon Okafor (Hamn & förtöjning): 3
+        reason: Samordning av båtvarv och träning har högsta prioritet i år.
+      - person: sam
+        choice:
+          Priya Nair (Ungdomsseglarskola): 1
+          Hannah Brooks (Sociala aktiviteter & nya medlemmar): 2
+          Mei-Ling Zhou (Jolleträning): 3
+      - person: liam
+        choice:
+          Mateo Silva (Kölbåtar & logistik): 1
+          Mei-Ling Zhou (Jolleträning): 2
+          Devon Okafor (Hamn & förtöjning): 3
+      - person: hannah
+        choice:
+          Hannah Brooks (Sociala aktiviteter & nya medlemmar): 1
+          Priya Nair (Ungdomsseglarskola): 2
+          Devon Okafor (Hamn & förtöjning): 3
+      - person: devon
+        choice:
+          Devon Okafor (Hamn & förtöjning): 1
+          Priya Nair (Ungdomsseglarskola): 2
+          Hannah Brooks (Sociala aktiviteter & nya medlemmar): 3
+      - person: priya
+        choice:
+          Priya Nair (Ungdomsseglarskola): 1
+          Mei-Ling Zhou (Jolleträning): 2
+          Hannah Brooks (Sociala aktiviteter & nya medlemmar): 3
+      - person: mei
+        choice:
+          Mei-Ling Zhou (Jolleträning): 1
+          Devon Okafor (Hamn & förtöjning): 2
+          Priya Nair (Ungdomsseglarskola): 3
+    annual_dues_2026:
+      title: 'Förslag: Sätt årsavgiften för 2026–27 till $165 standard / $75 student & reducerad'
+      details: Justera ordinarie årsmedlemskap från $150 till $165 för att täcka ökade kostnader för båtplatser och båtförsäkringar, samtidigt som nivån på $75 för studenter/reducerad avgift behålls oförändrad.
+      votes:
+      - person: ryan
+        choice: agree
+        reason: Håller vår driftbudget i balans utan att röra reserverna.
+      - person: jo
+        choice: agree
+      - person: hannah
+        choice: agree
+        reason: Att skydda $75-nivån gör segling tillgängligt för fler.
+      - person: sam
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: priya
+        choice: agree
+    nationals_funding_vote:
+      title: 'Förslag: Godkänn $2,800 från klubbens regattareserv för regionala mästerskapen (med $2,200 i sponsring)'
+      details: Godkänn en total regattabudget på $5,000 ($2,200 bekräftad sponsring från Harbourfront Chandlery + $2,800 från klubbens regattareserv), inklusive 8 × $150 i resebidrag för ungdomar/behövande (se bifogad PDF).
+      votes:
+      - person: mateo
+        choice: agree
+        reason: Säkrar rabatterade anmälningsavgifter före fredagens deadline.
+      - person: ryan
+        choice: agree
+        reason: Lämnar $8,600 i reserven – över vår lägstanivå på $8,000.
+      - person: jo
+        choice: agree
+      - person: mei
+        choice: agree
+        reason: Våra ungdomsseglare i jolle har tränat hårt hela vintern.
+      - person: priya
+        choice: agree
+        reason: Tack för att ni inkluderade de 8 resebidragen!
+      - person: sam
+        choice: agree
+      - person: tessa
+        choice: agree
+      - person: hannah
+        choice: agree
+    winter_safety_motion:
+      title: 'Förslag: Anta säkerhets- och kappseglingsprotokollet för vintern 2026'
+      details: 'Anta fyrpunktsprotokollet för vintern: följebåt (RIB) vid alla pass med 3+ jollar, obligatorisk flytväst och VHF kanal 77 efter kl. 16:30, signerad utcheckningslista i land och reservplan i inre viken över 22 knop.'
+      revised_details: 'Uppdaterat efter återkoppling från RIB-skeppare: Anta säkerhetsprotokollet för vintern 2026 – följebåt (RIB) obligatorisk för ungdomspass och kappsegling på öppet vatten (skyddad parsegling i inre viken tillåten för vuxna besättningar under 12 knop när RIB-skeppare saknas), obligatorisk flytväst och VHF kanal 77, signerad utcheckningslista i land och reservplan vid 22 knop.'
+      votes:
+      - person: tessa
+        choice: agree
+      - person: mei
+        choice: agree
+      - person: liam
+        choice: disagree
+        reason: Behöver undantaget för parsegling i lugnt vatten i inre viken så att vuxna besättningar inte måste ställa in övningarna kl. 09:00 när bara 2 RIB-skeppare är på plats.
+      - person: jo
+        choice: agree
+      - person: mateo
+        choice: agree
+      - person: devon
+        choice: agree
+      - person: sam
+        choice: agree
+      vote_changes:
+      - person: liam
+        choice: agree
+        reason: Den uppdaterade klausulen för lugnt vatten i inre viken löser det – stöder gärna!
+    equipment_dot_vote:
+      title: Fördela vår klubbflotte- och säsongsfond på $12,000
+      details: Fördela dina 6 poäng mellan de fem medlemsnominerade prioriteringarna nedan. De två främsta prioriteringarna finansieras i vår.
+      options:
+      - 2 nya Optimist-träningsjollar och segelställ till klubben
+      - Täckt båtställning och uppgradering av slipvinsch (50/50-delning med grannklubben)
+      - Seglarskole-stipendier för ungdomar och gymnasieelever
+      - Service av utombordsmotor till följebåt (RIB) och handhållna VHF-radioapparater
+      - Markis till klubbhusets altan och startlinjeflaggor för regattor
+      votes:
+      - person: jo
+        choice:
+          Seglarskole-stipendier för ungdomar och gymnasieelever: 3
+          Service av utombordsmotor till följebåt (RIB) och handhållna VHF-radioapparater: 3
+        reason: Säkerhetsutrustning först, plus att stärka återväxten bland ungdomar.
+      - person: ryan
+        choice:
+          Täckt båtställning och uppgradering av slipvinsch (50/50-delning med grannklubben): 4
+          Service av utombordsmotor till följebåt (RIB) och handhållna VHF-radioapparater: 2
+      - person: mei
+        choice:
+          2 nya Optimist-träningsjollar och segelställ till klubben: 4
+          Seglarskole-stipendier för ungdomar och gymnasieelever: 2
+        reason: Nya klubbjollar hjälper nybörjare att komma ut på vattnet direkt.
+      - person: tessa
+        choice:
+          Service av utombordsmotor till följebåt (RIB) och handhållna VHF-radioapparater: 4
+          Täckt båtställning och uppgradering av slipvinsch (50/50-delning med grannklubben): 2
+      - person: devon
+        choice:
+          Täckt båtställning och uppgradering av slipvinsch (50/50-delning med grannklubben): 5
+          Seglarskole-stipendier för ungdomar och gymnasieelever: 1
+        reason: 50/50-kostnadsdelning dubblar pengarna.
+      - person: priya
+        choice:
+          Seglarskole-stipendier för ungdomar och gymnasieelever: 4
+          2 nya Optimist-träningsjollar och segelställ till klubben: 2
+      - person: hannah
+        choice:
+          Markis till klubbhusets altan och startlinjeflaggor för regattor: 3
+          Seglarskole-stipendier för ungdomar och gymnasieelever: 3
+      - person: mateo
+        choice:
+          2 nya Optimist-träningsjollar och segelställ till klubben: 3
+          Markis till klubbhusets altan och startlinjeflaggor för regattor: 3
+      - person: liam
+        choice:
+          Service av utombordsmotor till följebåt (RIB) och handhållna VHF-radioapparater: 5
+          Täckt båtställning och uppgradering av slipvinsch (50/50-delning med grannklubben): 1
+  poll_comments:
+  - key: safety_reply_tessa
+    poll: winter_safety_motion
+    parent_vote_by: liam
+    actor: tessa
+    body: "@liam_allhands Lade till undantaget för parsegling i skyddat lugnt vatten i inre viken (<12 knop) för vuxna besättningar i förslaget – redo för en ny titt!"
+  - key: safety_reply_liam
+    poll: winter_safety_motion
+    reply_to: safety_reply_tessa
+    actor: liam
+    body: "@tessa_allhands Mitt i prick – ändrar min röst till Håller med nu."
+group:
+  name: All Hands Segelsällskap
+  manual_description: |
+    En ideell segelklubb med 210 medlemmar för jollar, kölbåtar och seglarskola, som drivs av en vald ideell styrelse.
+
+    Vi använder Loomio för **styrelseval**, **regattabudgetar**, **säkerhetsrutiner på vattnet** och **årliga prioriteringar för klubbflottan**. Läs våra [Klubbstadgar och säkerhetshandbok](https://example.com/all-hands-handbook) innan du deltar i en kappseglingsserie.
+profile:
+  jo_introduction: Klubbordförande på All Hands Segelsällskap. Jolleseglare, seglingsledare och helgseglare i hamninloppet.
+  jo_location: Wellington Harbour
+extra_tags:
+  boatyard: Båtvarv
+  clubhouse_social: Klubbhus & socialt
+subgroups:
+  committee:
+    name: Styrelse
+    description: Vald ideell styrelse som samordnar klubbens styrning, budgetar och årliga riktlinjer.
+  race_safety:
+    name: Kappseglings- & säkerhetsteam
+    description: Seglingsledare, tränare och skeppare på följebåtar som ansvarar för kappseglingsscheman och säkerhet på vattnet.
+  youth_scholarships:
+    name: Ungdomsstipendier
+    description: Skicka in en privat ansökan om plats i ungdomsseglarskolan eller resebidrag till regattor. Endast stipendiepanelen kan läsa din ansökan.
+core_additions:
+  outcomes:
+    nationals_funding_vote:
+      statement: Godkände $2,800 från klubbens regattareserv tillsammans med $2,200 i sponsring från Harbourfront Chandlery. Ryan betalar ut rabatterade anmälningsavgifter och de 8 resebidragen för ungdomar senast på fredag.
+      review_in_days: 90
+    winter_safety_motion:
+      statement: Antog säkerhets- och kappseglingsprotokollet för vintern 2026 (maj–september), inklusive undantaget för parsegling i skyddad inre vik (<12 knop) för vuxna besättningar. Tessa och Liam går igenom incidentloggar och RIB-täckning vid vinterns slut.
+      review_in_days: 150
+    committee_stv_election:
+      statement: Mei-Ling Zhou, Priya Nair och Mateo Silva har blivit valda till klubbstyrelsen 2026–28 via skotsk STV (Droop-kvot). Deras tvååriga mandatperiod börjar den 1 maj.
+  stv_tenth_ballot:
+    person: mateo
+    choice:
+      Mei-Ling Zhou (Jolleträning): 1
+      Devon Okafor (Hamn & förtöjning): 2
+      Mateo Silva (Kölbåtar & logistik): 3
+      Priya Nair (Ungdomsseglarskola): 4
+    reason: Starkt tränarledarskap och praktisk kontinuitet på båtvarvet för alla båtklasser.
+  thread_navigation_description: |
+    <p>När dagarna blir kortare och vattentemperaturen i hamnen sjunker färdigställer våra seglingsledare och RIB-skeppare <strong>säkerhets- och kappseglingsprotokollet för vintern</strong> (maj–september).</p>
+    <h2>Följebåtstäckning</h2>
+    <p>Bekräfta täckning av RIB-skeppare för ungdomspass, kappsegling på öppet vatten och vuxenövningar i lugnt vatten i inre viken.</p>
+    <h2>Utrustning och vindgränser</h2>
+    <p>Krav på flytväst, fungerande VHF kanal 77 efter kl. 16:30, signerade utcheckningslistor i land samt automatisk flytt till inre viken över 22 knop.</p>
+  thread_navigation_comments:
+  - actor: liam
+    body: Följebåt RIB 2 klarade radiokontrollen; extra handhållna VHF-enheter ligger på laddning i båthuset.
+  - actor: mei
+    body: Ungdomsseglarna i Optimist avslutar 30 minuter tidigare från mitten av maj så att vi är i land före skymning.
+  - actor: mateo
+    body: Kölbåtsskeppare kom överens om att anteckna antal i besättningen på utcheckningslistan i land innan de lämnar marinan.
+  - actor: hannah
+    body: Jag lägger till vinterns checklista för flytväst och VHF i välkomstpaketet för nya medlemmar.
+  - actor: devon
+    body: Grannklubben i hamnen bekräftade att de också passar VHF kanal 77 på onsdagskvällar.
+  - actor: priya
+    body: Föräldrar frågade om gränsen på 22 knop gäller även i den skyddade inre viken – kan vi förtydliga det i sluttexten?
+  - actor: tessa
+    body: Bra fångat @priya_allhands – ungdomsövningar pausas över 18 knop även i inre viken.
+  - actor: ryan
+    body: Extra värmande torrsäckar och blixtljus täcks av detta kvartals säkerhetsbudget.
+  comment_edit:
+    actor: tessa
+    before: Skepparmöte börjar kl. 09:30 på båthusloftet. Ta med båtens registreringsnummer.
+    after: Skepparmöte börjar kl. 10:15 på båthusloftet. Ta med båtens registreringsnummer och en fungerande handhållen VHF inställd på kanal 77.
+  digest_comments:
+  - actor: tessa
+    body: "@jo_allhands Kan du bekräfta schemat för RIB-skeppare före lördagens kvällsgenomgång?"
+  - actor: ryan
+    body: Jag lade till de uppdaterade siffrorna för regattareserven och fördelningen av resebidragen för ungdomar i PDF:en.
+  in_app_mention_comment:
+    actor: tessa
+    body: "@jo_allhands Kan du granska den uppdaterade klausulen för inre viken innan vi öppnar den slutliga omröstningen?"
+  unreleased_email:
+    from_name: Mateo Silva
+    from_email: mateo.silva@harbourmail.example
+    subject: 'Meddelande från hamnkaptenen: tillfällig flytt av boj i inre viken'
+    body: 'Hamnmyndigheten flyttar märke #4 i inre viken 80 meter norrut för muddring nästa vecka. Ska vi uppdatera banskissen för onsdagens kvällssegling?'
+manual_polls:
+  sense_check:
+    title: Är utkastet till säkerhets- och kappseglingsprotokollet för vintern redo för styrelsens godkännande?
+    details: |
+      <p>Innan vi öppnar en formell omröstning om säkerhetsreglerna för maj–september vill vi göra en snabb stämningskoll med skeppare, tränare och seglingsledare.</p>
+      <p>Granska reglerna för följebåt (RIB), kravet på VHF kanal 77, utcheckning i land och vindgränsen på 22 knop. Berätta vad som fortfarande behöver arbetas på.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Tydliga, praktiska regler som varje båtklass kan följa utan extra pappersarbete.
+    - person: liam
+      icon: abstain
+      reason: Nära, men vi bör lägga till ett undantag för lugnt vatten i skyddad inre vik för erfarna vuxna besättningar när det är ont om RIB-skeppare.
+    - person: mei
+      icon: agree
+      reason: Fungerar bra för ungdomarnas jolleflotta och vinterns träningstider.
+  advice:
+    title: Välj båtmekaniker för service av våra räddnings-RIB-utombordare
+    details: |
+      <p>Som säkerhets- och varvsansvarig behöver jag boka vår årliga service för båda räddnings-RIB-utombordarna före 1 maj. Jag ber om råd innan jag väljer mellan Harbour Marine och Eastside Outboards.</p>
+      <p>Dela gärna med dig av erfarenheter kring deras <strong>ledtid</strong>, <strong>garantiskydd</strong> och <strong>tillgång på reservdelar</strong>.</p>
+    votes:
+    - person: liam
+      icon: agree
+      reason: Harbour Marine fick ordning på RIB 1 på 48 timmar förra vintern och har reservimpellrar i lager.
+    - person: ryan
+      icon: agree
+      reason: Eastside Outboards är $180 billigare, men Harbour Marine inkluderar 12 månaders kommersiell reservdelsgaranti.
+    - person: mei
+      icon: agree
+      reason: Snabb ledtid är viktigast så att ungdomarnas lördagsträningar inte ställs in.
+  consent:
+    title: Anta säkerhets- och kappseglingsprotokoll för vintern 2026 (maj–september)
+    details: |
+      <p>Anta fyrpunktsprotokollet för vintersäkerhet under maj–september: räddnings-RIB på vattnet vid 3+ jollar, flytväst och VHF kanal 77 efter 16:30, signerad landlogg samt reservplan i inre viken vid 22 knop.</p>
+      <p>Protokollet gäller en vintersäsong och utvärderas i september. Är det tillräckligt säkert för att prova?</p>
+    votes:
+    - person: tessa
+      icon: agree
+      reason: Ger tävlingsledare tydliga gränsvärden innan dagsljuset försvinner.
+    - person: mei
+      icon: agree
+      reason: Täcker våra ungdomsträningar i jolle på ett bra sätt.
+    - person: liam
+      icon: disagree
+      reason: 'Invändning: i juni/juli har vi bara 3 behöriga RIB-skeppare. Tillåt erfarna vuxna besättningar att kompisseglings-träna i skyddade inre viken under 12 knop så att övningar inte ställs in.'
+    - person: jo
+      icon: agree
+      reason: Stödjer förslaget när vi lägger till Liams undantag för vuxna i lugnt vatten.
+  consensus:
+    title: Anta All Hands uppförandekod och policy för ungdomars trygghet
+    details: |
+      <p>Denna stadga sätter gemensamma riktlinjer för tränare, tävlingsledare, skeppare, föräldrar och volontärer vid all klubbverksamhet och bortaregattor.</p>
+      <p>Eftersom varje medlem omfattas av dessa åtaganden söker vi konsensus innan den publiceras i klubbhandboken.</p>
+    votes:
+    - person: jo
+      icon: agree
+      reason: Tydliga förväntningar som skyddar både ungdomsseglare och ideella tränare.
+    - person: priya
+      icon: agree
+      reason: Stämmer överens med nationella riktlinjer för trygghet inom segling.
+    - person: sam
+      icon: disagree
+      reason: Utse gärna en oberoende trygghetskontakt utanför tränarteamet så att familjer har en neutral person att vända sig till.
+    - person: hannah
+      icon: agree
+      reason: Stödjer med Sams tillägg om en oberoende kontaktperson.
+  choose:
+    title: Vilka två ämnen behöver mest tid på nästa veckas kommittémöte?
+    details: |
+      <p>Vi har 45 minuter öppen dagordningstid på tisdagens kommittémöte. Välj upp till <strong>två ämnen</strong> som behöver en diskussion i realtid i stället för asynkront godkännande.</p>
+      <p>Vi ordnar dagordningen efter de mest valda ämnena och fördelar inläsningsmaterial i förväg.</p>
+    options:
+    - name: Vinterns kappseglingskalender
+      meaning: Bekräfta tävlingsledarschema och reservdatum i inre viken
+    - name: Kriterier för ungdomsstipendier
+      meaning: Se över ansökningsriktlinjer och tak för resebidrag
+    - name: Reparation av slipvinsch
+      meaning: Jämför offerter för den gemensamma varvslyften
+    - name: Schema för fredagsgrillning
+      meaning: Samordna ideella kökspass för våren
+    votes:
+    - person: jo
+      choices:
+      - Vinterns kappseglingskalender
+      - Kriterier för ungdomsstipendier
+      reason: Båda kräver samordning i kommittén före 1 maj.
+    - person: ryan
+      choices:
+      - Reparation av slipvinsch
+      - Kriterier för ungdomsstipendier
+      reason: Offerterna för vinschen går ut nästa vecka och stipendierna påverkar budgeten.
+    - person: tessa
+      choices:
+      - Vinterns kappseglingskalender
+      - Reparation av slipvinsch
+      reason: Säkerhetsschemat och sliparbetet beror båda på entreprenörens tidsplan.
+    - person: priya
+      choices:
+      - Kriterier för ungdomsstipendier
+      - Vinterns kappseglingskalender
+      reason: Familjerna behöver stipendiedatumen innan skolterminen börjar.
+    - person: hannah
+      choices:
+      - Schema för fredagsgrillning
+      - Vinterns kappseglingskalender
+      reason: Nya medlemmar förlitar sig på schemat för kvällsseglingarna.
+  score:
+    title: Poängsätt kandidatplatser för vårens interklubbregatta
+    details: "<p>Poängsätt varje plats från <strong>0 (olämplig)</strong> till <strong>10 (idealisk)</strong> utifrån vindskydd, sjösättningsrampens kapacitet, trailerparkering för flera båtar och tillgänglighet för publik.</p>\n"
+    options:
+    - name: Skyddade inre viken
+      meaning: Skyddat vatten, bred klubbslip, god överblick för publik
+    - name: Yttre hamnbanan
+      meaning: Renare vind för kölbåtar, längre transportsträcka för RIB
+    - name: East Point Marina
+      meaning: Bra trailerparkering, begränsad riggningsyta för jollar
+    - name: South Cove Beach
+      meaning: Endast sjösättning från strand, utsatt vid sydlig dyning
+    votes:
+    - person: jo
+      scores:
+      - 9
+      - 7
+      - 8
+      - 5
+      reason: Inre viken ger den säkraste sjösättningen för både ungdomsjollar och gästande trailers.
+    - person: mateo
+      scores:
+      - 8
+      - 9
+      - 7
+      - 4
+      reason: Yttre hamnen har bäst vind för kölbåtar, men inre viken fungerar för alla klasser.
+    - person: tessa
+      scores:
+      - 9
+      - 6
+      - 7
+      - 6
+      reason: Kortare insatstid för räddnings-RIB gör inre viken mycket säkrare i vårens vindbyar.
+    - person: mei
+      scores:
+      - 8
+      - 8
+      - 6
+      - 6
+      reason: Ungdomarnas Optimist-flotta behöver lä och gräsyta för riggning.
+  rank:
+    title: Rangordna träningsjolleklasser för vår nästa utökning av flottan
+    details: "<p>Rangordna dessa fyra jolleklasser i prioritetsordning för vår klubbs träningsflotta, med hänsyn till stabilitet för nybörjare, riggningstid, tillgång på reservdelar och plats i båtställen.</p>\n"
+    options:
+    - name: RS Feva
+      meaning: Tvåmansjolle, tåligt rotationsgjutet skrov, perfekt för tonåringar och vuxna
+    - name: ILCA / Laser
+      meaning: Enmans olympisk klass, lättillgängliga reservdelar, aktiv klubbkappsegling
+    - name: Optimist
+      meaning: Idealisk för åldrarna 8–13, staplas smidigt på befintliga ungdomsställ
+    - name: '420'
+      meaning: Högpresterande tvåmans-träningsbåt, mer komplex riggning
+    votes:
+    - person: mei
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: RS Feva överbryggar ungdoms- och vuxenkurser i segling med minimalt skrovunderhåll.
+    - person: priya
+      ranking:
+      - Optimist
+      - RS Feva
+      - ILCA / Laser
+      - '420'
+      reason: Störst efterfrågan just nu är bland 9–12-åringar.
+    - person: jo
+      ranking:
+      - RS Feva
+      - ILCA / Laser
+      - Optimist
+      - '420'
+      reason: Tvåmansbåtar hjälper nya medlemmar att segla med en kompis från dag ett.
+    - person: tessa
+      ranking:
+      - RS Feva
+      - Optimist
+      - ILCA / Laser
+      - '420'
+      reason: Slitstarka skrov och enkel riggning håller varvsreparationerna nere.
+    - person: liam
+      ranking:
+      - ILCA / Laser
+      - RS Feva
+      - Optimist
+      - '420'
+      reason: Lätt att sjösätta och bärga i vinterbris.
+  allocate_meanings:
+    2 nya Optimist-träningsjollar och segelställ till klubben: Byt ut två slitna nybörjarskrov för helgkurser i segling
+    Täckt båtställning och uppgradering av slipvinsch (50/50-delning med grannklubben): Gemensam kapitaluppgradering som fördubblar klubbens bidrag
+    Seglarskole-stipendier för ungdomar och gymnasieelever: Finansiera 16 terminsplatser för lokala elever
+    Service av utombordsmotor till följebåt (RIB) och handhållna VHF-radioapparater: Se över säkerhetsbåtarnas motorer och köp in 4 vattentäta VHF-enheter
+    Markis till klubbhusets altan och startlinjeflaggor för regattor: Väderskydd för genomgångar och nya kappseglingsflaggor
+  time_poll:
+    title: Boka försäsongsgenomgång för tävlingsledare och RIB-skeppare
+    details: Välj de 90-minuterspass som passar dig så att vi kan gå igenom vinterns banskisser, VHF-rutiner och kontroller av räddnings-RIB.
+    meeting_name: Försäsongsgenomgång för tävlingsledare och RIB-skeppare
+    meeting_location: All Hands klubbhus — Båthusloftet
+    vote_reason: Jag kan byta mitt varvspass om torsdag kväll blir det populäraste alternativet.
+    outcome_statement: Vi håller försäsongsgenomgången för tävlingsledare och RIB-skeppare på Båthusloftet. Ta gärna med din VHF-handenhet och aktuell skepparlogg.
+  quorum:
+    votes:
+    - person: mateo
+      icon: agree
+      reason: Säkrar rabatterade anmälningsavgifter till regattan före fredagens deadline.
+    - person: ryan
+      icon: agree
+      reason: Lämnar $8,600 i regattareserven — tryggt över vår gräns på $8,000.
+    - person: jo
+      icon: agree
+      reason: Bra balans mellan tävlingsanmälningar och 8 resebidrag för ungdomar.
+  weighted_voting:
+    title: Godkänn fördelning av vinteruppläggning och bojplatser
+    details: "<p>Fördela vintervaggor på land och svajbojar mellan klubbens kölbåtssyndikat och jolleflottor. Fulla kölbåtssyndikat har vikt 2, representanter för jolleflottan har vikt 1 och ungdoms-/sociala observatörer har vikt 0.</p>"
+    weights:
+      mateo:
+        title: Representant för kölbåtssyndikat
+        weight: 2
+      jo:
+        title: Klubbkommodor (kölbåtar)
+        weight: 2
+      ryan:
+        title: Kassör · Jolleflottan
+        weight: 1
+      mei:
+        title: Huvudtränare · Jolleflottan
+        weight: 1
+      priya:
+        title: Ungdomsobservatör
+        weight: 0
+      hannah:
+        title: Social observatör
+        weight: 0
+  vote_share:
+    votes:
+    - person: ryan
+      icon: agree
+      reason: Täcker vår 8-procentiga höjning av hamnplats- och försäkringskostnader utan att röra reserverna.
+    - person: jo
+      icon: agree
+      reason: Håller driftskostnaderna i balans för säsongen 2026–27.
+    - person: hannah
+      icon: agree
+      reason: Att skydda student- och reducerad avgift på $75 håller seglingen tillgänglig.
+    - person: liam
+      icon: disagree
+      reason: Skulle föredra att fasa in höjningen på $15 över två säsonger.
+    - person: tessa
+      icon: agree
+      reason: Rimlig justering med tanke på stigande underhållskostnader på varvet.
+calendar:
+  events:
+    committee_meeting:
+      title: Månatligt kommittémöte
+      location: All Hands klubbhus & https://meet.example.com/all-hands-committee
+      details: |
+        <p>Månatligt möte för den ideella kommittén för att gå igenom budgeten för regionsmästerskapen, bekräfta säkerhetsbemanningen för vinterns kvällsseglingar och stämma av varvets underhållsprioriteringar.</p>
+        <p><mark>Bekräfta gärna ditt deltagande så att vi kan ställa i ordning Båthusloftet.</mark> Medlemmar som deltar på distans kan ansluta via länken ovan.</p>
+        <table><thead><tr><th>Dagordningspunkt</th><th>Ansvarig</th></tr></thead><tbody><tr><td>Finansiering av regionsmästerskapen</td><td>Mateo Silva</td></tr><tr><td>Säkerhetsprotokoll för vintern</td><td>Tessa Korhonen</td></tr><tr><td>Resultat för klubbens båtfond</td><td>Ryan Tane</td></tr></tbody></table>
+      rsvps:
+      - person: jo
+        icon: agree
+        reason: Leder mötet från Båthusloftet.
+      - person: ryan
+        icon: agree
+        reason: Tar med den utskrivna sammanställningen av regattareserven.
+      - person: tessa
+        icon: agree
+        reason: Bekräftat — tar med vinterns RIB-schema.
+      - person: mei
+        icon: agree
+        reason: ''
+      - person: sam
+        icon: agree
+        reason: ''
+      - person: mateo
+        icon: abstain
+        reason: Ansluter online om upptagningen av kölbåtarna drar ut på tiden.
+      - person: liam
+        icon: disagree
+        reason: Bortrest på kusttransport.
+    twilight_race:
+      title: 'Vinterns kvällssegling #1'
+      location: All Hands slip och inre hamnen
+      details: "<p>Öppningssegling i vinterns kvällsserie. Skeppargenomgång kl. 16:45, varningssignal kl. 17:15, VHF kanal 77.</p>"
+    working_bee:
+      title: Försäsongens riggning och arbetsdag på varvet
+      location: All Hands båtvarv och slip
+      details: "<p>Kontrollera Optimist-riggar, högtryckstvätta sliprampen och inspektera flytvästar och VHF-handenheter i räddnings-RIB:arna. Grillunch ingår.</p>"
+    open_day:
+      title: Öppet hus – lär dig segla för ungdomar
+      location: All Hands jollestrand
+      details: "<p>Gratis 30-minuters prova-på-segling för lokala gymnasieelever och familjer, med vårt tränarteam som värdar.</p>"
+    agm:
+      title: Årsmöte 2026
+      location: All Hands klubbhus — Stora salen
+      details: "<p>Klubbens årsberättelse, resultat från kommittévalet med skotsk STV och fastställande av medlemsavgifter för 2026–27.</p>"
+    subgroup_rib_check:
+      title: Säkerhets- och utombordarkontroll av räddnings-RIB
+      location: Varvsfack 2
+      details: "<p>Provkörning av utombordare inför vintern, kontroll av dödmansgrepp och test av vattentät VHF kanal 77 för skeppare i Kappseglings- &amp; säkerhetsteamet.</p>"
+  outcome_review:
+    title: Godkänn förnyelse av båtförsäkring
+    details: "<p>Förnya klubbens skrov-, ansvars- och räddnings-RIB-försäkring för säsongen 2026–27.</p>"
+    statement: Förnyade båtförsäkringen hos Harbour Underwriters. Se över värderingen och självrisken för räddnings-RIB:en innan vinterkappseglingarna drar igång.
+  external_calendar:
+    name: Hamnens tidvatten- & kappseglingskalender
+    events:
+    - uid: summer-cup
+      name: Hamnens sommarcup
+      location: Yttre hamnen
+    - uid: autumn-regatta
+      name: Höstens klubbregatta
+      location: Skyddade inre viken
+    - uid: winter-series
+      name: Regional vinterserie för jollar
+      location: Hamnens seglingscenter
+    - uid: spring-opening
+      name: Vårsäsongens öppningsdag
+      location: All Hands sjösättningsramp
+    - uid: tide-1
+      name: Vårens högvatten- & kanalsegling
+      location: Hamninloppet
+      description: Regional hamnkappsegling — All Hands kölbåtar startar kl. 09:30.
+    - uid: tide-2
+      name: Skymningsjaktstart mellan klubbar
+      location: Inre hamnen
+      description: Gemensam onsdagsjaktstart i skymningen med grannklubbarna i hamnen.
+    - uid: coastal-champs
+      name: Regionala kustmästerskapen 2026
+      location: Port Bays båthamn
+      description: Tvådagars regionalt mästerskap för jolle- och kölbåtsklasser.
+templates:
+  discussion_template:
+    name: Ansökan om regattabidrag
+    description: Standardmall för flottans regattabudgetar och ansökningar ur reserven
+    default_title: 'Ansökan om regattabidrag: [Evenemangets namn]'
+    help: Bifoga en ensidig budget-PDF och be kassören bekräfta reservsaldot innan omröstningen öppnas.
+    tag: Regatta & finansiering
+    body: |
+      <p><strong>Sammanfattning av evenemang &amp; flotta</strong><br>Lista deltagande båtar, antal seglare och sista anmälningsdag.</p>
+      <p><strong>Budgetuppdelning</strong><br>Inkludera anmälningsavgifter, trailertransport, bränsle till tränar-/RIB-båt, resebidrag för ungdomar samt bekräftade sponsringar.</p>
+      <p><strong>Kassörens kontroll</strong><br>Bekräfta att nettouttaget från klubbens regattareserv inte underskrider vår nödbuffert på $8,000.</p>
+  poll_template:
+    name: Förslag om regattabidrag
+    subtitle: Godkänn uttag ur klubbens reserv med 50 % kvorum och kassörens godkännande
+    help: Använd det här förslaget för regattabudgetar över $1,000. Bifoga budgetsammanfattningen som PDF i tråden innan du öppnar omröstningen.
+    example_title: 'Förslag: Godkänn $[belopp] ur klubbens regattareserv'
+    example_details: |
+      <p><strong>Nettoansökan ur reserven</strong><br>Ange total budget, bekräftade sponsringar och nettouttag ur regattareserven.</p>
+      <p><strong>Kassörens reservkontroll</strong><br>Bekräfta att återstående saldo ligger kvar över golvet på $8,000 för räddningsbåt &amp; förtöjningar.</p>
+    tag: Regatta & finansiering
+    options:
+    - name: Håller med
+      icon: agree
+      meaning: Godkänn regattabidraget enligt budget
+      prompt: Några villkor eller kommentarer till kassören?
+    - name: Avstår
+      icon: abstain
+      meaning: Neutral eller avstår på grund av intressekonflikt
+      prompt: Varför avstår du?
+    - name: Håller inte med
+      icon: disagree
+      meaning: Godkänn inte bidraget som det är utformat nu
+      prompt: Vilken budgetändring skulle åtgärda din invändning?
+formatting_showcase:
+  title: Säkerhets- & baninformation inför vårregattan
+  body_html: |
+    <h2>Sammanfattning av bana och säkerhet</h2>
+    <p>Alla <strong>18 klubbåtar</strong> som sjösätts inför lördagens regatta måste skriva upp sig på landlistan och passa <em>VHF kanal 77</em>. <mark>Reservbana i inre viken gäller över 22 knop.</mark></p>
+    <ul><li>Räddnings-RIB 1 täcker ungdomarnas Optimist-bana</li><li>Räddnings-RIB 2 täcker det yttre kölbåtsmärket</li></ul>
+    <blockquote><p>Ingen jolle sjösätts utan kontrollerad flytväst och inprickad besättning.</p></blockquote>
+    <table><thead><tr><th>Klass</th><th>Skepparmöte</th><th>Första start</th></tr></thead><tbody><tr><td>Ungdom Optimist</td><td>09:00</td><td>09:45</td></tr><tr><td>Kölbåtar</td><td>09:30</td><td>10:30</td></tr></tbody></table>
+tasks:
+  items:
+  - text: Bekräfta kranbokning vid sjösättningsrampen för flerbåtstrailern
+    assignee: mateo
+    done: true
+  - text: Inspektera flytvästar och bärbara VHF-apparater på Räddnings-RIB 2
+    assignee: liam
+    done: false
+  - text: Betala ut ungdomarnas resebidrag till regattan
+    assignee: ryan
+    done: false
+direct_discussions:
+  existing_title: Sponsorfaktura från Harbourfront Chandlery
+  existing_body: "<p>Hej Ryan — Harbourfront Chandlery har bekräftat regattasponsringen på $2,200. Kan du kolla deras momsunderlag innan jag uppdaterar klubbens finansieringstråd?</p>"
+move_items:
+  side_comment: 'En snabb sidonotering medan vi pratar trailertransport: bromsvajern på den tvåaxlade båttrailern måste bytas före nästa månads kustresa.'
+  new_thread_title: Reparation av broms & draganordning på flerbåtstrailern
+  new_thread_body: "<p>Flyttad från finansieringstråden för regionala mästerskapen så att vi kan följa upp bromsvajern och besiktningen av den tvåaxlade trailern separat.</p>"
+translation_example:
+  translated_body: Som kölbåtskapten kan jag bekräfta att fyra klubbåtar är klara för lördagens regatta och att vi kan dela på flerbåtstrailern.
+chatbots:
+  webhook_name: All Hands Segelsällskap chatt
+  matrix_name: 'All Hands Matrix #klubbhus'
+  invite_message: Omröstningen om regattafinansiering är nu öppen – granska den bifogade budget-PDF:en och lägg din röst senast på fredag.
+playwright_inputs:
+  search_query: regatta
+  at_link_prefix: Granska budgetdetaljerna i @
+  at_link_query: regatta
+  comment_draft: Jag kan ta med extra VHF-apparater och kolla bränslet i räddnings-RIB:en före lördag.
+  comment_reply_draft: Tack — jag lägger till undantaget för lugnt vatten i skepparinformationen.
+  comment_mention_prefix: 'Kan du bekräfta tiden för säkerhetsgenomgången, '
+  group_mention_prefix: 'Uppdatering om vintersäkerhet för '
+  new_group_name: Hamnens seglingsallians
+  new_group_description: Samordnar regattor mellan klubbar, delade båtplatser och säkerhetsutbildning i hela hamnen.
+  new_subgroup_name: Kappseglings- och säkerhetsteamet
+  new_subgroup_description: Kappseglingsfunktionärer, tränare och skeppare på följebåtar som ansvarar för kappseglingsscheman och säkerhet på vattnet.
+  join_request_intro: Jag seglar som besättning på en kölbåt i östra marinan och vill gärna vara med på onsdagarnas kvällskappseglingar och hjälpa till i kappseglingskommittén.
+  parent_group_invite_message: Styrelsen vill att alla klubbmedlemmar går igenom säkerhetsrutinerna för vinterkappsegling innan vi fastställer dem den 1 maj.
+  guest_invite_message: Vi uppskattar din återkoppling om hamntrafiken innan vi spikar lördagens kappseglingsbana.
+  poll_reminder_message: Lägg gärna din röst före fredag så att vi kan fastställa vinterns säkerhetsrutiner.
+  set_title_value: Säkerhets- och varvsansvarig
+  new_thread_title: Volontärschema och säkerhetsplan för Vårregattan
+  new_thread_body: "<p>Låt oss bekräfta kappseglingsfunktionärer, skeppare på följebåtar och hjälpredor vid sjösättningsrampen inför nästa månads Vårregatta.</p><p>Skriv ditt önskade förmiddags- eller eftermiddagspass i en kommentar nedan.</p>"
+  context_edit_summary: Lade till undantag för vuxna besättningar med följebåt i lugnt vatten i inre viken under 12 knop.
+  task_draft_1: Bekräfta bokning av kranen vid slipen
+  task_draft_2: Kontrollera flytvästarna på Följebåt 2
+  new_tag_name: Båtvarv
+  vote_reason_draft: Säkrar rabatterade anmälningsavgifter och garanterar 8 resebidrag för ungdomar.
+  vote_change_reason: Den uppdaterade klausulen för lugnt vatten i inre viken löser det – jag stöder det gärna!
+  event_form_title: Försäsongsriggning och arbetsdag på båtvarvet
+  event_form_location: All Hands båtvarv och slip
+  event_form_details: Kontrollera Optimist-riggarna, högtryckstvätta sjösättningsrampen och testa alla bärbara VHF-apparater före vinterkappseglingen.
+  direct_form_title: Sponsringsfaktura från Harbourfront Båttillbehör
+  direct_form_body: Kan du kontrollera momsuppgifterna på kvittot för sponsringen på $2,200 innan jag uppdaterar klubbens regattatråd?
