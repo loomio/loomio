@@ -16,7 +16,7 @@ module CollabServerTestSupport
     yjs_version = JSON.parse(yjs_package.read)["version"]
     vectors = JSON.parse(path.read) if path.exist?
     if vectors.nil? || vectors["yjs"] != yjs_version || vectors["generator"] != generator
-      system("node", File.expand_path("generate_yjs_vectors.mjs", __dir__), path.to_s, exception: true)
+      system("node", "--no-experimental-webstorage", File.expand_path("generate_yjs_vectors.mjs", __dir__), path.to_s, out: File::NULL, exception: true)
       vectors = JSON.parse(path.read)
     end
     vectors
