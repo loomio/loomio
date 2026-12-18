@@ -456,7 +456,7 @@ onMounted(() => {
       IsoDatePicker.configure({
         onDateClick: openDatePicker,
         onInsertDate: ({ pos, target }) => openInsertDatePicker(target, pos),
-        reminderTooltip: () => t('tasks.reminder_date_tooltip'),
+        reminderTooltip: () => I18n.global.t('tasks.reminder_date_tooltip'),
       }),
       Placeholder.configure({placeholder: () => props.placeholder}),
     ],
