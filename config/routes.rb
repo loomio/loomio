@@ -518,6 +518,7 @@ Rails.application.routes.draw do
   get '/start_group', to: redirect('/try')
 
   get 'try'                                => 'application#index', as: :start_trial
+  get 'home'                               => 'application#home',  as: :home
   get 'groups'                             => 'application#index', as: :dashboard
   get 'groups/:filter'                     => 'application#index', constraints: { filter: /polls|polls_to_vote_on|members|people|files|calendar|tasks|bookmarks/ }
   get 'dashboard/direct_discussions'       => redirect('/direct')

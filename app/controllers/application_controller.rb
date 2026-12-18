@@ -60,6 +60,14 @@ class ApplicationController < ActionController::Base
     end
   end
 
+  def home
+    if current_user.is_logged_in? && current_user.groups.kept.exists?
+      redirect_to dashboard_path
+    else
+      boot_app
+    end
+  end
+
   def index
     page = if request.path == '/direct' || request.path == '/direct/'
       'direct'

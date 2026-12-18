@@ -6,7 +6,6 @@ import EventBus from '@/shared/services/event_bus';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
 import GroupsFilterMenu from '@/components/dashboard/groups_filter_menu.vue';
-import DashboardWelcome from '@/components/dashboard/welcome.vue';
 
 const route = useRoute();
 const router = useRouter();
@@ -81,6 +80,10 @@ const showWelcome = computed(() => (
   hasNoGroups.value && isDefaultThreadsRoute.value && !hasCachedGuestTopics.value && checkedServerTopics.value && !hasServerTopics.value
 ));
 
+watch(showWelcome, shouldRedirect => {
+  if (shouldRedirect) { router.replace('/home'); }
+}, { immediate: true });
+
 function titleVisible(visible) {
   EventBus.$emit('content-title-visible', visible);
 }
@@ -98,8 +101,7 @@ onMounted(() => {
 <template lang="pug">
 v-main
   v-container.dashboard-page.max-width-1024.px-2.px-sm-4
-    loading(v-if="checkingWelcome")
-    dashboard-welcome(v-else-if="showWelcome")
+    loading(v-if="checkingWelcome || showWelcome")
     template(v-else)
       .my-4
         groups-filter-menu

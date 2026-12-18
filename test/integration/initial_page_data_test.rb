@@ -178,6 +178,21 @@ class InitialPageDataTest < ActionDispatch::IntegrationTest
     assert_redirected_to '/direct'
   end
 
+  test 'home renders welcome for users without groups and redirects users with groups to /groups' do
+    get '/home', headers: browser_headers
+    assert_response :success
+
+    no_group_user = User.create!(name: 'Fresh User', email: 'fresh_home_user@example.com', username: 'freshhomeuser', email_verified: true)
+    authenticate(no_group_user)
+    get '/home', headers: browser_headers
+    assert_response :success
+    delete '/api/v1/sessions', as: :json
+
+    authenticate(users(:member_normal))
+    get '/home', headers: browser_headers
+    assert_redirected_to '/groups'
+  end
+
   test 'unread topics filter excludes read and dismissed threads while groups page retains them' do
     user = users(:member_normal)
     authenticate(user)

@@ -93,7 +93,7 @@ export default {
       try {
         if (sessionStorage.getItem('demo_onboarding_redirect') === 'dashboard' && Session.user().groups().length === 0) {
           sessionStorage.removeItem('demo_onboarding_redirect');
-          this.$router.push('/groups');
+          this.$router.push('/home');
         }
       } catch (_) {}
     });
@@ -137,6 +137,7 @@ export default {
       switch (this.$route.path) {
         case '/email_preferences': return true;
         case '/dashboard': return true;
+        case '/home': return true;
         case '/notifications': return true;
         case '/profile':
         case '/polls':

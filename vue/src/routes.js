@@ -1,6 +1,7 @@
 import DashboardPage from './components/dashboard/page';
 import DirectPage from './components/direct/page.vue';
 import GroupPage from './components/group/page.vue';
+import HomePage from './components/home/page.vue';
 import TopicPage from './components/topic/page';
 
 const DashboardPeoplePage = () => import('./components/dashboard/people_page.vue');
@@ -91,6 +92,7 @@ const router = createRouter({
     {path: '/tasks', component: TasksPage},
     {path: '/bookmarks', component: BookmarksPage},
     {path: '/report', component: ReportPage},
+    {path: '/home', component: HomePage},
     {
       path: '/groups',
       component: DashboardPage,

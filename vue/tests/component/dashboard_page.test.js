@@ -78,11 +78,11 @@ describe('dashboard welcome gating', () => {
     return wrapper;
   }
 
-  it('shows the welcome screen when signed in with no groups and no visible threads', async () => {
+  it('redirects to /home when signed in with no groups and no visible threads', async () => {
     await mountPage();
 
     expect(mocks.remoteGet).toHaveBeenCalledWith('topics', { offset: 0, limit: 25, filter: 'unlocked', exclude_direct: 1 });
-    expect(wrapper.find('.dashboard-welcome').exists()).toBe(true);
+    expect(mocks.replace).toHaveBeenCalledWith('/home');
     expect(wrapper.find('.dashboard-page__panel').exists()).toBe(false);
   });
 
