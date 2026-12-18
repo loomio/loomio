@@ -419,12 +419,14 @@ class TopicService
   def self.repair_topic(topic, topicable)
     # ensure topicable.created_topic_item exists
     unless topicable.created_topic_item
-      TopicItem.import [TopicItem.new(kind: topicable.created_topic_item_kind.to_s,
-                              user_id: topicable.author_id,
-                              topic_id: topic.id,
-                              itemable_id: topicable.id,
-                              itemable_type: topicable.class.name,
-                              created_at: topicable.created_at)]
+      TopicItem.insert!(
+        kind: topicable.created_topic_item_kind.to_s,
+        user_id: topicable.author_id,
+        topic_id: topic.id,
+        itemable_id: topicable.id,
+        itemable_type: topicable.class.name,
+        created_at: topicable.created_at
+      )
       topicable.reload
     end
 
@@ -588,21 +590,24 @@ class TopicService
       where(topic_id: topic.id, user_id: users.map(&:id)).
       where("revoked_at is not null").update_all(revoked_at: nil, revoker_id: nil)
 
-    new_topic_readers = users.map do |user|
+    rows = users.map do |user|
       email, push = volume_by_user_id.fetch(
         user.id,
         [ user.volume_email_default, user.volume_push_default ]
       )
-      TopicReader.new(user: user,
-                      topic: topic,
-                      inviter: actor,
-                      guest: !volume_by_user_id.key?(user.id),
-                      admin: false,
-                      volume_email: email,
-                      volume_push: push)
+      {
+        user_id: user.id,
+        topic_id: topic.id,
+        inviter_id: actor&.id,
+        token: TopicReader.generate_unique_secure_token,
+        guest: !volume_by_user_id.key?(user.id),
+        admin: false,
+        volume_email: email,
+        volume_push: push
+      }
     end
 
-    TopicReader.import(new_topic_readers, on_duplicate_key_ignore: true)
+    TopicReader.insert_all(rows) if rows.any?
 
     users
   end

@@ -112,8 +112,6 @@ GEM
       actionpack (>= 3.2)
     actionpack-page_caching (1.2.6)
       actionpack (>= 4.0.0)
-    activerecord-import (3.0.1)
-      activerecord (>= 6.1)
     activestorage-hotcell-client (1.2.0)
       activestorage (>= 8.2.0.alpha)
       hotcell-client (= 1.2.0)
@@ -216,7 +214,6 @@ GEM
       net-http (~> 0.5)
     faraday-retry (2.4.0)
       faraday (~> 2.0)
-    ffi (1.17.4)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
     ffi (1.17.4-arm-linux-gnu)
@@ -502,7 +499,6 @@ GEM
       net-smtp
       premailer (~> 1.7, >= 1.7.9)
     prettyprint (0.2.1)
-    prism (2.1.0)
     prism (2.1.0-aarch64-linux-gnu)
     prism (2.1.0-aarch64-linux-musl)
     prism (2.1.0-arm-linux-gnu)
@@ -732,7 +728,6 @@ DEPENDENCIES
   actionpack-action_caching
   actionpack-cloudflare
   actionpack-page_caching
-  activerecord-import (= 3.0.1)
   activestorage-hotcell-client
   aws-sdk-s3
   aws-sdk-sesv2
