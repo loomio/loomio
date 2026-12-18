@@ -95,7 +95,7 @@ class Api::V1::StancesController < Api::V1::RestfulController
         collection = collection.where(participant_id: current_user.id)
       end
 
-      collection.order('cast_at DESC NULLS LAST, created_at DESC')
+      collection.order('stances.cast_at DESC NULLS LAST, stances.created_at DESC, stances.id DESC')
     end
     respond_with_collection
   end
