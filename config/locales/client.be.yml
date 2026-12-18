@@ -413,6 +413,7 @@ be:
       align: Выраўнаваць
       customize: Наладзіць
       save_as_template: Захаваць як шаблон
+      undo: Адмяніць
     formatting_help:
       label: Фарматаванне
       title: Даведайцеся, як выкарыстоўваць Markdown для фарматавання тэксту
@@ -1940,6 +1941,8 @@ be:
     replies_count: "%{count} адказаў"
     items_count: "%{count} элементаў"
     unread_count: "%{count} непрачытаных"
+    active_polls: '1 адкрытае апытанне | Адкрытых апытанняў: %{count}'
+    muted: Адключаны
   dashboard_page:
     dashboard: Стужка
     polls_to_vote_on: Апытанні для галасавання
@@ -3507,3 +3510,120 @@ be:
     back: Назад
     notify: Апавясціць
     link_to: Спасылка на
+  batch_topics:
+    select_thread: Выбраць тэму
+    selected_count: 'Выбрана: %{count}'
+    select_all_on_page: Выбраць усе на гэтай старонцы
+    clear_selection: Ачысціць выбар
+    page_selected_notice: Выбраны ўсе тэмы на гэтай старонцы (%{page_count}).
+    select_all_matching: Выбраць усе %{scope} (%{total})
+    all_matching_selected_notice: Выбраны ўсе %{scope} (%{count}).
+    threads_in_group: тэмы ў %{name}
+    matching_threads_in_group: адпаведныя тэмы ў %{name}
+    matching_threads: адпаведныя тэмы
+    direct_threads: прамыя тэмы
+    mark_as_read: Пазначыць як прачытаныя
+    mark_as_unread: Пазначыць як непрачытаныя
+    pin: Замацаваць
+    unpin: Адмацаваць
+    lock: Заблакаваць
+    unlock: Разблакаваць
+    tags: Тэгі
+    move: Перамясціць
+    delete: Выдаліць
+    apply: Прымяніць
+    add_tags: Дадаць тэгі
+    remove_tags: Выдаліць тэгі
+    tags_title: 'Абнавіць тэгі (тэм: %{count})'
+    tags_scope_hint: Змены закрануць %{scope} (%{count})
+    move_title: Перамясціць тэмы (%{count})
+    move_scope_hint: 'Перамяшчэнне: %{scope} (%{count})'
+    move_private_to_public_warning: Прыватныя тэмы (%{count}) стануць публічнымі ў %{group_name}
+    move_direct_anonymous_warning: Выбраныя тэмы (%{count}) утрымліваюць ананімныя апытанні і не могуць быць пераўтвораны ў прамыя тэмы
+    delete_title: Выдаліць тэмы (%{count})
+    delete_confirm_with_days: Вы ўпэўнены, што хочаце выдаліць тэмы (%{count})? Яны будуць назаўсёды выдалены праз %{days} дн.
+    delete_confirm_reversible: Вы ўпэўнены, што хочаце выдаліць тэмы (%{count})? Вы зможаце адмяніць гэтае дзеянне
+    confirm_action_title: Прымяніць да тэм (%{count})
+    confirm_action_body: 'Прымяніць дзеянне «%{action}» (%{scope}: %{count})?'
+    queued: Абнаўленне тэм (%{count}) у фонавым рэжыме
+    dismissed: Тэмы (%{count}) пазначаны як прачытаныя
+    recalled: Тэмы (%{count}) пазначаны як непрачытаныя
+    pinned: Замацавана %{count} тэм
+    unpinned: Адмацавана %{count} тэм
+    locked: Заблакіравана %{count} тэм
+    unlocked: Разблакіравана %{count} тэм
+    tags_updated: Абноўлены тэгі ў %{count} тэмах
+    moved: Перамешчана %{count} тэм
+    discarded: Выдалена %{count} тэм
+    undiscarded: Адноўлена %{count} тэм
+    undone: Дзеянне адменена
+    completed: Абноўлена %{count} тэм
+  batch_polls:
+    select_poll: Выбраць апытанне
+    page_selected_notice: Выбраны ўсе апытанні на гэтай старонцы (%{page_count}).
+    select_all_matching: Выбраць усе %{total} %{scope}
+    all_matching_selected_notice: Выбраны ўсе %{count} %{scope}.
+    polls_in_group: апытанняў у %{name}
+    matching_polls_in_group: адпаведных апытанняў у %{name}
+    matching_polls: адпаведных апытанняў
+    remind: Нагадаць
+    close: Закрыць
+    delete: Выдаліць
+    remind_title: Адправіць напамін (%{count} апытанняў)
+    remind_scope_hint: Адпраўка напаміну для %{count} %{scope}
+    remind_who: Каму вы хочаце нагадаць?
+    remind_uncast_label: Людзям, якія не прагаласавалі
+    remind_uncast_with_count: Людзям, якія не прагаласавалі (%{count})
+    remind_all_label: Усім запрошаным галасаваць
+    remind_all_with_count: Усім запрошаным галасаваць (%{count})
+    remind_anonymous_uncast_disabled: Выбраны ананімныя апытанні, таму напаміны можна адправіць толькі ўсім запрошаным галасаваць
+    remind_inactive_warning: "%{count} выбраных апытанняў закрыты або яшчэ не адкрыты, таму для іх нельга адправіць напамін"
+    remind_no_recipients: Няма атрымальнікаў для выбранай аўдыторыі ў гэтых апытаннях
+    remind_preview_error: Не ўдалося загрузіць звесткі пра напамін
+    remind_submit: Адправіць напамін
+    reminded: Адпраўлены напаміны %{users} людзям па %{count} апытаннях
+    close_title: Закрыць %{count} апытанняў
+    close_confirm: Вы ўпэўнены, што хочаце закрыць %{count} апытанняў? Закрыццё завершыць галасаванне, і гэта нельга адмяніць
+    closed: Закрыта %{count} апытанняў
+    delete_title: Выдаліць %{count} апытанняў
+    delete_confirm: Вы ўпэўнены, што хочаце выдаліць %{count} апытанняў? Гэта дзеянне можна адмяніць
+    discarded: Выдалена %{count} апытанняў
+    undiscarded: Адноўлена %{count} апытанняў
+  batch_members:
+    select_member: Выбраць удзельніка
+    page_selected_notice: Выбраны ўсе %{page_count} удзельнікаў на гэтай старонцы.
+    select_all_matching: Выбраць усіх %{total} %{scope}
+    all_matching_selected_notice: Выбраны ўсе %{count} %{scope}.
+    members_in_group: удзельнікаў у %{name}
+    matching_members_in_group: адпаведных удзельнікаў у %{name}
+    resend: Даслаць зноў
+    role: Роля
+    delegate: Дэлегат
+    make_delegate: Зрабіць дэлегатам
+    remove_delegate: Зняць ролю дэлегата
+    add_to_subgroup: Дадаць у падгрупу
+    set_title: Задаць пасаду
+    set_name: Задаць імя
+    history: Гісторыя
+    remove: Выдаліць
+    resend_title: Даслаць зноў 1 запрашэнне | Даслаць зноў %{count} запрашэнняў
+    resend_confirm: Даслаць ліст з запрашэннем зноў 1 чалавеку? | Даслаць ліст з запрашэннем зноў %{count} людзям?
+    resent: Паўторна даслана 1 запрашэнне | Паўторна даслана %{count} запрашэнняў
+    role_updated: Абноўлена роля для 1 удзельніка | Абноўлена роля для %{count} удзельнікаў
+    title_modal_title: Задаць пасаду для 1 удзельніка | Задаць пасаду для %{count} удзельнікаў
+    title_scope_hint: Гэта задасць пасаду для ўсіх %{count} %{scope}
+    title_clear_hint: Пакіньце пустым, каб ачысціць існуючыя пасады
+    title_updated: Абноўлена пасада для 1 удзельніка | Абноўлена пасада для %{count} удзельнікаў
+    delegate_added: Прызначаны дэлегатам 1 удзельнік | Прызначаны дэлегатамі %{count} удзельнікаў
+    delegate_removed: Знята роля дэлегата з 1 удзельніка | Знята роля дэлегата з %{count} удзельнікаў
+    remove_title: Выдаліць 1 удзельніка | Выдаліць %{count} удзельнікаў
+    remove_confirm_group: Вы ўпэўнены, што хочаце выдаліць 1 удзельніка з %{group}? Выдаленне таксама закране ўсе падгрупы. | Вы ўпэўнены, што хочаце выдаліць %{count} удзельнікаў з %{group}? Яны таксама будуць выдалены з усіх падгруп.
+    remove_confirm_subgroup: Вы ўпэўнены, што хочаце выдаліць 1 удзельніка з %{group}? Удзел у бацькоўскай групе захаваецца. | Вы ўпэўнены, што хочаце выдаліць %{count} удзельнікаў з %{group}? Яны застануцца ў бацькоўскай групе.
+    removed: Выдалена 1 удзельніка | Выдалена %{count} удзельнікаў
+    subgroup_title: Дадаць 1 удзельніка ў падгрупу | Дадаць %{count} удзельнікаў у падгрупу
+    subgroup_scope_hint: Гэта дадасць усіх %{count} %{scope} у выбраную падгрупу
+    subgroup_submit: Дадаць у падгрупу
+    added_to_subgroup: Дададзена 1 удзельніка ў %{subgroup} | Дададзена %{count} удзельнікаў у %{subgroup}
+    added_to_subgroup_some_existing: Дададзена %{added} у %{subgroup} (%{existing} ужо ўдзельнікі)
+    all_already_in_subgroup: Усе выбраныя ўдзельнікі ўжо ў %{subgroup}
+    subgroup_select_label: Выбар падгрупы

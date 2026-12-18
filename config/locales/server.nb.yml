@@ -460,6 +460,15 @@ nb:
       email: ikke en gyldig e-postadresse
       spoofed_media_type: Innholdet i filen stemmer ikke med filnavnet
       pwned_password: Dette passordet har tidligere vært med i en datalekkasje og bør aldri brukes
+    lock_thread_open_polls: Lukk åpne avstemninger før du låser en tråd
+    pin_locked_thread: Lås opp en tråd før du fester den
+    pin_direct_thread: Direktetråder kan ikke festes
+    remind_inactive_poll: Påminnelser kan bare sendes for åpne avstemninger
+    remind_anonymous_uncast: Påminnelser til de som ikke har stemt, kan ikke sendes for anonyme avstemninger
+    remind_invalid_audience: Velg gyldige mottakere for påminnelsen
+    cannot_remove_last_admin: En gruppe må ha minst én admin
+    add_to_subgroup_invalid_group: Valgte medlemmer må tilhøre hovedgruppen
+    add_to_subgroup_pending_member: Ventende invitasjoner kan ikke legges til i en undergruppe før de er godtatt
   group:
     error:
       handle_must_begin_with_parent_handle: Må begynne med %{parent_handle}-

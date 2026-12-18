@@ -378,6 +378,7 @@ es:
       export_json: Exportar json
       import_json: Importar json
       save_as_template: Guardar como plantilla
+      undo: Deshacer
     formatting_help:
       label: 'Formato '
       title: Aprende a usar Markdown para dar formato a tu texto
@@ -1857,6 +1858,8 @@ es:
     replies_count: "%{count} respuestas"
     unread_count: "%{count} no leídos"
     items_count: "%{count} artículos"
+    active_polls: 1 encuesta abierta | %{count} encuestas abiertas
+    muted: Silenciado
   dashboard_page:
     polls_to_vote_on: Sondeos para votar
     no_polls_to_vote_on: No hay encuestas en las que deba votar
@@ -3641,3 +3644,120 @@ es:
     back: Atrás
     notify: Notificar
     link_to: Enlazar a
+  batch_topics:
+    select_thread: Seleccionar hilo
+    selected_count: "%{count} seleccionados"
+    select_all_on_page: Seleccionar todos en esta página
+    clear_selection: Quitar selección
+    page_selected_notice: Los %{page_count} hilos de esta página están seleccionados.
+    select_all_matching: Seleccionar los %{total} %{scope}
+    all_matching_selected_notice: Los %{count} %{scope} están seleccionados.
+    threads_in_group: hilos en %{name}
+    matching_threads_in_group: hilos coincidentes en %{name}
+    matching_threads: hilos coincidentes
+    direct_threads: hilos directos
+    mark_as_read: Marcar como leído
+    mark_as_unread: Marcar como no leído
+    pin: Fijar
+    unpin: Desfijar
+    lock: Bloquear
+    unlock: Desbloquear
+    tags: Etiquetas
+    move: Mover
+    delete: Eliminar
+    apply: Aplicar
+    add_tags: Añadir etiquetas
+    remove_tags: Quitar etiquetas
+    tags_title: Actualizar etiquetas (%{count} hilos)
+    tags_scope_hint: Los cambios se aplicarán a %{count} %{scope}
+    move_title: Mover %{count} hilos
+    move_scope_hint: Moviendo %{count} %{scope}
+    move_private_to_public_warning: "%{count} hilos privados pasarán a ser públicos en %{group_name}"
+    move_direct_anonymous_warning: "%{count} hilos seleccionados contienen encuestas anónimas y no se pueden convertir en hilos directos"
+    delete_title: Eliminar %{count} hilos
+    delete_confirm_with_days: "¿Seguro que quieres eliminar %{count} hilos? Se eliminarán permanentemente tras %{days} días"
+    delete_confirm_reversible: "¿Seguro que quieres eliminar %{count} hilos? Puedes deshacer esta acción"
+    confirm_action_title: Aplicar a %{count} hilos
+    confirm_action_body: "¿Aplicar %{action} a %{count} %{scope}?"
+    queued: Actualizando %{count} hilos en segundo plano
+    dismissed: "%{count} hilos marcados como leídos"
+    recalled: "%{count} hilos marcados como no leídos"
+    pinned: Se fijaron %{count} hilos
+    unpinned: Se desfijaron %{count} hilos
+    locked: Se bloquearon %{count} hilos
+    unlocked: Se desbloquearon %{count} hilos
+    tags_updated: Se actualizaron las etiquetas en %{count} hilos
+    moved: Se movieron %{count} hilos
+    discarded: Se eliminaron %{count} hilos
+    undiscarded: Se restauraron %{count} hilos
+    undone: Acción deshecha
+    completed: Se actualizaron %{count} hilos
+  batch_polls:
+    select_poll: Seleccionar encuesta
+    page_selected_notice: Se seleccionaron las %{page_count} encuestas de esta página.
+    select_all_matching: Seleccionar las %{total} %{scope}
+    all_matching_selected_notice: Se seleccionaron las %{count} %{scope}.
+    polls_in_group: encuestas en %{name}
+    matching_polls_in_group: encuestas coincidentes en %{name}
+    matching_polls: encuestas coincidentes
+    remind: Recordar
+    close: Cerrar
+    delete: Eliminar
+    remind_title: Enviar recordatorio (%{count} encuestas)
+    remind_scope_hint: Enviando recordatorio para %{count} %{scope}
+    remind_who: "¿A quién quieres enviar el recordatorio?"
+    remind_uncast_label: Personas sin votar
+    remind_uncast_with_count: Personas sin votar (%{count})
+    remind_all_label: Todas las personas invitadas a votar
+    remind_all_with_count: Todas las personas invitadas a votar (%{count})
+    remind_anonymous_uncast_disabled: Hay encuestas anónimas seleccionadas, así que solo se puede enviar el recordatorio a todas las personas invitadas a votar
+    remind_inactive_warning: "%{count} encuestas seleccionadas están cerradas o aún no abren y no admiten recordatorios"
+    remind_no_recipients: Nadie coincide con el público seleccionado para estas encuestas
+    remind_preview_error: No se pudieron cargar los detalles del recordatorio
+    remind_submit: Enviar recordatorio
+    reminded: Se enviaron recordatorios a %{users} personas en %{count} encuestas
+    close_title: Cerrar %{count} encuestas
+    close_confirm: "¿Seguro que quieres cerrar %{count} encuestas? Al cerrar termina la votación y no se puede deshacer"
+    closed: Se cerraron %{count} encuestas
+    delete_title: Eliminar %{count} encuestas
+    delete_confirm: "¿Seguro que quieres eliminar %{count} encuestas? Puedes deshacer esta acción"
+    discarded: Se eliminaron %{count} encuestas
+    undiscarded: Se restauraron %{count} encuestas
+  batch_members:
+    select_member: Seleccionar miembro
+    page_selected_notice: Se han seleccionado los %{page_count} miembros de esta página.
+    select_all_matching: Seleccionar los %{total} %{scope}
+    all_matching_selected_notice: Se han seleccionado los %{count} %{scope}.
+    members_in_group: miembros en %{name}
+    matching_members_in_group: miembros coincidentes en %{name}
+    resend: Reenviar
+    role: Rol
+    delegate: Delegado
+    make_delegate: Hacer delegado
+    remove_delegate: Quitar delegado
+    add_to_subgroup: Añadir a subgrupo
+    set_title: Definir título
+    set_name: Definir nombre
+    history: Historial
+    remove: Quitar
+    resend_title: Reenviar 1 invitación | Reenviar %{count} invitaciones
+    resend_confirm: "¿Reenviar el correo de invitación a 1 persona? | ¿Reenviar el correo de invitación a %{count} personas?"
+    resent: Se ha reenviado 1 invitación | Se han reenviado %{count} invitaciones
+    role_updated: Rol actualizado para 1 miembro | Rol actualizado para %{count} miembros
+    title_modal_title: Definir título para 1 miembro | Definir título para %{count} miembros
+    title_scope_hint: Esto definirá el título para los %{count} %{scope}
+    title_clear_hint: Déjalo en blanco para borrar los títulos existentes
+    title_updated: Título actualizado para 1 miembro | Título actualizado para %{count} miembros
+    delegate_added: Se nombró delegado a 1 miembro | Se nombró delegados a %{count} miembros
+    delegate_removed: Se quitó el rol de delegado a 1 miembro | Se quitó el rol de delegado a %{count} miembros
+    remove_title: Quitar a 1 miembro | Quitar a %{count} miembros
+    remove_confirm_group: "¿Seguro que quieres quitar a 1 miembro de %{group}? También se quitará de todos los subgrupos. | ¿Seguro que quieres quitar a %{count} miembros de %{group}? También se quitarán de todos los subgrupos."
+    remove_confirm_subgroup: "¿Seguro que quieres quitar a 1 miembro de %{group}? Seguirá en el grupo principal. | ¿Seguro que quieres quitar a %{count} miembros de %{group}? Seguirán en el grupo principal."
+    removed: Se quitó a 1 miembro | Se quitó a %{count} miembros
+    subgroup_title: Añadir 1 miembro al subgrupo | Añadir %{count} miembros al subgrupo
+    subgroup_scope_hint: Esto añadirá a los %{count} %{scope} al subgrupo seleccionado
+    subgroup_select_label: Elige un subgrupo
+    subgroup_submit: Añadir al subgrupo
+    added_to_subgroup: Se añadió 1 miembro a %{subgroup} | Se añadieron %{count} miembros a %{subgroup}
+    added_to_subgroup_some_existing: Se añadieron %{added} a %{subgroup} (%{existing} ya eran miembros)
+    all_already_in_subgroup: Todos los miembros seleccionados ya están en %{subgroup}

@@ -378,6 +378,7 @@ fi:
       export_json: Vie JSON-tiedosto
       import_json: Tuo JSON-tiedosto
       save_as_template: Tallenna mallina
+      undo: Kumoa
     formatting_help:
       label: Muotoilu
       title: Opi käyttämään Markdownia tekstin muotoiluun
@@ -1834,6 +1835,8 @@ fi:
     replies_count: "%{count} vastausta"
     unread_count: "%{count} lukematonta"
     items_count: "%{count} kohdetta"
+    active_polls: 1 avoin kysely | %{count} avointa kyselyä
+    muted: Mykistetty
   dashboard_page:
     polls_to_vote_on: Äänestykset, joista äänestää
     no_polls_to_vote_on: Ei ole kyselyjä, joista sinun pitäisi äänestää
@@ -3605,3 +3608,120 @@ fi:
     back: Takaisin
     notify: Ilmoita
     link_to: Linkitä
+  batch_topics:
+    select_thread: Valitse ketju
+    selected_count: "%{count} valittu"
+    select_all_on_page: Valitse kaikki tältä sivulta
+    clear_selection: Tyhjennä valinta
+    page_selected_notice: Kaikki tämän sivun %{page_count} ketjua on valittu.
+    select_all_matching: Valitse kaikki %{total} %{scope}
+    all_matching_selected_notice: Kaikki %{count} %{scope} on valittu.
+    threads_in_group: ketjua ryhmässä %{name}
+    matching_threads_in_group: vastaavaa ketjua ryhmässä %{name}
+    matching_threads: vastaavaa ketjua
+    direct_threads: suoraa ketjua
+    mark_as_read: Merkitse luetuksi
+    mark_as_unread: Merkitse lukemattomaksi
+    pin: Kiinnitä
+    unpin: Irrota
+    lock: Lukitse
+    unlock: Avaa lukitus
+    tags: Tunnisteet
+    move: Siirrä
+    delete: Poista
+    apply: Käytä
+    add_tags: Lisää tunnisteita
+    remove_tags: Poista tunnisteita
+    tags_title: Päivitä tunnisteet (%{count} ketjua)
+    tags_scope_hint: Muutokset koskevat %{count} %{scope}
+    move_title: Siirrä %{count} ketjua
+    move_scope_hint: Siirretään %{count} %{scope}
+    move_private_to_public_warning: "%{count} yksityistä ketjua muuttuu julkiseksi ryhmässä %{group_name}"
+    move_direct_anonymous_warning: "%{count} valittua ketjua sisältää anonyymejä kyselyitä, eikä niitä voi muuttaa suoriksi ketjuiksi"
+    delete_title: Poista %{count} ketjua
+    delete_confirm_with_days: Haluatko varmasti poistaa %{count} ketjua? Ne poistetaan pysyvästi %{days} päivän kuluttua
+    delete_confirm_reversible: Haluatko varmasti poistaa %{count} ketjua? Voit kumota tämän toiminnon
+    confirm_action_title: Käytä %{count} ketjuun
+    confirm_action_body: Käytetäänkö toimintoa %{action} (%{count} %{scope})?
+    queued: Päivitetään %{count} ketjua taustalla
+    dismissed: "%{count} ketjua merkittiin luetuksi"
+    recalled: "%{count} ketjua merkittiin lukemattomaksi"
+    pinned: Kiinnitettiin %{count} ketjua
+    unpinned: Poistettiin kiinnitys %{count} ketjusta
+    locked: Lukittiin %{count} ketjua
+    unlocked: Poistettiin lukitus %{count} ketjusta
+    tags_updated: Päivitettiin tunnisteet %{count} ketjussa
+    moved: Siirrettiin %{count} ketjua
+    discarded: Poistettiin %{count} ketjua
+    undiscarded: Palautettiin %{count} ketjua
+    undone: Toiminto kumottu
+    completed: Päivitettiin %{count} ketjua
+  batch_polls:
+    select_poll: Valitse kysely
+    page_selected_notice: Kaikki tämän sivun %{page_count} kyselyä on valittu.
+    select_all_matching: Valitse kaikki %{total} %{scope}
+    all_matching_selected_notice: Kaikki %{count} %{scope} on valittu.
+    polls_in_group: kyselyä ryhmässä %{name}
+    matching_polls_in_group: vastaavaa kyselyä ryhmässä %{name}
+    matching_polls: vastaavaa kyselyä
+    remind: Muistuta
+    close: Sulje
+    delete: Poista
+    remind_title: Lähetä muistutus (%{count} kyselyä)
+    remind_scope_hint: 'Lähetetään muistutus: %{count} %{scope}'
+    remind_who: Ketä haluat muistuttaa?
+    remind_uncast_label: Äänestämättä jättäneet
+    remind_uncast_with_count: Äänestämättä jättäneet (%{count})
+    remind_all_label: Kaikki äänestämään kutsutut
+    remind_all_with_count: Kaikki äänestämään kutsutut (%{count})
+    remind_anonymous_uncast_disabled: Valittuna on anonyymeja kyselyitä, joten muistutuksen voi lähettää vain kaikille äänestämään kutsutuille
+    remind_inactive_warning: "%{count} valittua kyselyä on suljettu tai ei vielä avoinna, eikä niistä voi muistuttaa"
+    remind_no_recipients: Kukaan ei vastaa valittua kohderyhmää näissä kyselyissä
+    remind_preview_error: Muistutuksen tietoja ei voitu ladata
+    remind_submit: Lähetä muistutus
+    reminded: Lähetettiin muistutus %{users} henkilölle %{count} kyselystä
+    close_title: Sulje %{count} kyselyä
+    close_confirm: Haluatko varmasti sulkea %{count} kyselyä? Sulkeminen päättää äänestyksen, eikä sitä voi kumota
+    closed: Suljettiin %{count} kyselyä
+    delete_title: Poista %{count} kyselyä
+    delete_confirm: Haluatko varmasti poistaa %{count} kyselyä? Voit kumota tämän toiminnon
+    discarded: Poistettiin %{count} kyselyä
+    undiscarded: Palautettiin %{count} kyselyä
+  batch_members:
+    select_member: Valitse jäsen
+    page_selected_notice: Kaikki tämän sivun %{page_count} jäsentä on valittu.
+    select_all_matching: Valitse kaikki %{total} %{scope}
+    all_matching_selected_notice: Kaikki %{count} %{scope} on valittu.
+    members_in_group: jäsentä ryhmässä %{name}
+    matching_members_in_group: hakua vastaavaa jäsentä ryhmässä %{name}
+    resend: Lähetä uudelleen
+    role: Rooli
+    delegate: Edustaja
+    make_delegate: Tee edustajaksi
+    remove_delegate: Poista edustajuus
+    add_to_subgroup: Lisää alaryhmään
+    set_title: Aseta titteli
+    set_name: Aseta nimi
+    history: Historia
+    remove: Poista
+    resend_title: Lähetä 1 kutsu uudelleen | Lähetä %{count} kutsua uudelleen
+    resend_confirm: Lähetetäänkö kutsusähköposti uudelleen 1 henkilölle? | Lähetetäänkö kutsusähköposti uudelleen %{count} henkilölle?
+    resent: 1 kutsu lähetetty uudelleen | %{count} kutsua lähetetty uudelleen
+    role_updated: Rooli päivitetty 1 jäsenelle | Rooli päivitetty %{count} jäsenelle
+    title_modal_title: Aseta titteli 1 jäsenelle | Aseta titteli %{count} jäsenelle
+    title_scope_hint: 'Tämä asettaa tittelin: %{count} %{scope}'
+    title_clear_hint: Jätä tyhjäksi tyhjentääksesi nykyiset tittelit
+    title_updated: Titteli päivitetty 1 jäsenelle | Titteli päivitetty %{count} jäsenelle
+    delegate_added: 1 jäsen tehty edustajaksi | %{count} jäsentä tehty edustajiksi
+    delegate_removed: Edustajuus poistettu 1 jäseneltä | Edustajuus poistettu %{count} jäseneltä
+    remove_title: Poista 1 jäsen | Poista %{count} jäsentä
+    remove_confirm_group: Haluatko varmasti poistaa 1 jäsenen ryhmästä %{group}? Hänet poistetaan myös kaikista alaryhmistä. | Haluatko varmasti poistaa %{count} jäsentä ryhmästä %{group}? Heidät poistetaan myös kaikista alaryhmistä.
+    remove_confirm_subgroup: Haluatko varmasti poistaa 1 jäsenen ryhmästä %{group}? Hän pysyy pääryhmässä. | Haluatko varmasti poistaa %{count} jäsentä ryhmästä %{group}? He pysyvät pääryhmässä.
+    removed: 1 jäsen poistettu | %{count} jäsentä poistettu
+    subgroup_title: Lisää 1 jäsen alaryhmään | Lisää %{count} jäsentä alaryhmään
+    subgroup_scope_hint: Valittuun alaryhmään lisätään kaikki %{count} %{scope}
+    subgroup_select_label: Valitse alaryhmä
+    subgroup_submit: Lisää alaryhmään
+    added_to_subgroup: 1 jäsen lisätty alaryhmään %{subgroup} | %{count} jäsentä lisätty alaryhmään %{subgroup}
+    added_to_subgroup_some_existing: "%{added} lisätty alaryhmään %{subgroup} (%{existing} jo jäseniä)"
+    all_already_in_subgroup: Kaikki valitut jäsenet ovat jo alaryhmässä %{subgroup}

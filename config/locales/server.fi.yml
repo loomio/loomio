@@ -152,9 +152,18 @@ fi:
       body: Pyytämääsi kohdetta ei löytynyt. Näin voi käydä, jos keskustelu tai kysely on poistettu.
     new_account_trial_group_limit: Uusia tilejä voi luoda vain yhteen ryhmään. Jos tarvitset lisää tilejä, ota yhteyttä tukeen.
     direct_thread_anonymous_poll: Anonyymin kyselyn sisältävää ketjua ei voida muuntaa suoraksi ketjuksi.
-    invitation_rate_limit_reached_contact_support: "Kutsujen enimmäismäärä on saavutettu. Ota yhteyttä tukeen."
+    invitation_rate_limit_reached_contact_support: Kutsujen enimmäismäärä on saavutettu. Ota yhteyttä tukeen.
     subscription_thread_limit_reached: Tämä organisaatio on saavuttanut ketjurajan. Päivitä, jotta voit jatkaa Loomion käyttöä.
     attachments_admin_only: Vain ketjun ja ryhmän ylläpitäjät voivat lisätä liitteitä tähän ketjuun
+    lock_thread_open_polls: Sulje avoimet kyselyt ennen ketjun lukitsemista
+    pin_locked_thread: Avaa ketjun lukitus ennen sen kiinnittämistä
+    pin_direct_thread: Suoria ketjuja ei voi kiinnittää
+    remind_inactive_poll: Muistutuksia voi lähettää vain avoimista kyselyistä
+    remind_anonymous_uncast: Muistutuksia äänestämättä jättäneille ei voi lähettää anonyymeistä kyselyistä
+    remind_invalid_audience: Valitse kelvollinen muistutuksen kohderyhmä
+    cannot_remove_last_admin: Ryhmässä on oltava vähintään yksi ylläpitäjä
+    add_to_subgroup_invalid_group: Valittujen jäsenten on kuuluttava pääryhmään
+    add_to_subgroup_pending_member: Odottavia kutsuja ei voi lisätä alaryhmään ennen niiden hyväksymistä
   group:
     error:
       handle_must_begin_with_parent_handle: Alkaa %{parent_handle}-
@@ -443,13 +452,13 @@ fi:
       trial_expired_warning: Loomio-ryhmäsi "%{group}" kokeilujakso päättyi %{expired_days} päivää sitten.
       trial_catch_up_warning: Ryhmälle ”%{group}” aloitettiin jokin aika sitten Loomion kokeilujakso. Siivoamme vanhojen kokeilujen tietoja ja olemme merkinneet ryhmän poistettavaksi.
       subscription_canceled: Ryhmän ”%{group}” tilaus on peruutettu. Olemme merkinneet ryhmän poistettavaksi, eikä se ole tällä hetkellä käytettävissä.
-      restore_or_export_before_deletion: "Vastaa tähän viestiin heti, jos haluat, että palautamme käyttöoikeuden tai viemme kopion ryhmäsi tiedoista. Ryhmäsi poistetaan pysyvästi %{days} päivän kuluttua."
-      unavailable_subject: "Loomio-ryhmäsi ei ole käytettävissä"
+      restore_or_export_before_deletion: Vastaa tähän viestiin heti, jos haluat, että palautamme käyttöoikeuden tai viemme kopion ryhmäsi tiedoista. Ryhmäsi poistetaan pysyvästi %{days} päivän kuluttua.
+      unavailable_subject: Loomio-ryhmäsi ei ole käytettävissä
       requested_unavailable: "%{requestor} esti pääsyn Loomio-ryhmääsi ”%{group}”."
-      trial_expired_unavailable: "Ryhmän ”%{group}” Loomio-kokeilu päättyi %{expired_days} päivää sitten. Ryhmä ei ole käytettävissä."
-      trial_catch_up_unavailable: "Ryhmälle ”%{group}” aloitettiin jokin aika sitten Loomio-kokeilu. Käymme läpi vanhoja kokeiluja, eikä ryhmä ole enää käytettävissä."
-      subscription_canceled_unavailable: "Ryhmän ”%{group}” tilaus on peruttu. Ryhmä ei ole käytettävissä."
-      restore_or_export: "Ryhmäsi tietoja ei poisteta automaattisesti pysyvästi. Vastaa tähän sähköpostiin, jos haluat meidän palauttavan pääsyn tai vievän kopion ryhmäsi tiedoista."
+      trial_expired_unavailable: Ryhmän ”%{group}” Loomio-kokeilu päättyi %{expired_days} päivää sitten. Ryhmä ei ole käytettävissä.
+      trial_catch_up_unavailable: Ryhmälle ”%{group}” aloitettiin jokin aika sitten Loomio-kokeilu. Käymme läpi vanhoja kokeiluja, eikä ryhmä ole enää käytettävissä.
+      subscription_canceled_unavailable: Ryhmän ”%{group}” tilaus on peruttu. Ryhmä ei ole käytettävissä.
+      restore_or_export: Ryhmäsi tietoja ei poisteta automaattisesti pysyvästi. Vastaa tähän sähköpostiin, jos haluat meidän palauttavan pääsyn tai vievän kopion ryhmäsi tiedoista.
       trial_expired_process: Ryhmäsi ei ole käytettävissä, kun se on merkitty poistettavaksi. Jos haluat edelleen paikan, jossa ryhmäsi voi keskustella ja tehdä päätöksiä, ei ole liian myöhäistä aloittaa uudelleen. Vastaa tähän viestiin heti, jos haluat pyytää kokeilujakson pidennystä, siirtyä maksulliseen tilaukseen tai tarvitset lisää aikaa tietojen vientiin. Ryhmäsi poistetaan pysyvästi %{grace_days} päivän kuluttua.
       trial_expired: Loomio-ryhmäsi "%{group}" on ollut vanhentuneessa kokeilujaksossa vähintään 60 päivää. Se poistetaan pysyvästi %{days} päivän kuluttua.
       usage_heading: 'Ryhmätietojen yhteenveto:'

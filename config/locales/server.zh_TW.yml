@@ -155,9 +155,18 @@ zh_TW:
       pwned_password: 該密碼之前曾出現在資料外洩事件中，切勿使用
     new_account_trial_group_limit: 新帳號僅限加入一個群組。如需加入更多群組，請聯絡客服。
     direct_thread_anonymous_poll: 包含匿名投票的對話串無法轉換為私人對話串
-    invitation_rate_limit_reached_contact_support: "已達邀請上限。請聯絡支援團隊。"
+    invitation_rate_limit_reached_contact_support: 已達邀請上限。請聯絡支援團隊。
     subscription_thread_limit_reached: 此組織已達到貼文上限。請升級以繼續使用 Loomio。
     attachments_admin_only: 僅對話串管理員和群組管理員可在此對話串新增附件
+    lock_thread_open_polls: 鎖定對話串前請先結束進行中的投票
+    pin_locked_thread: 置頂對話串前請先解鎖
+    pin_direct_thread: 私人對話串無法置頂
+    remind_inactive_poll: 只能針對進行中的投票傳送提醒
+    remind_anonymous_uncast: 匿名投票無法向未投票者傳送提醒
+    remind_invalid_audience: 請選擇有效的提醒對象
+    cannot_remove_last_admin: 群組必須至少保留一位管理員
+    add_to_subgroup_invalid_group: 所選成員必須屬於上層群組
+    add_to_subgroup_pending_member: 待確認的邀請在接受前無法加入子群組
   group:
     error:
       handle_must_begin_with_parent_handle: 必須以 %{parent_handle} 開始。
@@ -473,13 +482,13 @@ zh_TW:
       trial_expired_warning: 您的 Loomio 群組「%{group}」試用期已於 %{expired_days} 天前到期。
       trial_catch_up_warning: 一段時間前，群組「%{group}」開啟了 Loomio 試用。我們正在清理舊的試用資料，已將這個群組標記為待刪除。
       subscription_canceled: 群組「%{group}」的訂閱已取消。我們已將該群組標記為待刪除，目前無法存取。
-      restore_or_export_before_deletion: "如需我們恢復存取權或匯出群組資料的副本，請立即回覆此電子郵件。您的群組將在 %{days} 天後遭永久刪除。"
-      unavailable_subject: "您的 Loomio 群組目前無法存取"
+      restore_or_export_before_deletion: 如需我們恢復存取權或匯出群組資料的副本，請立即回覆此電子郵件。您的群組將在 %{days} 天後遭永久刪除。
+      unavailable_subject: 您的 Loomio 群組目前無法存取
       requested_unavailable: "%{requestor} 已停用您的 Loomio 群組「%{group}」的存取權。"
       trial_expired_unavailable: "「%{group}」的 Loomio 試用已於 %{expired_days} 天前結束。該群組目前無法存取。"
-      trial_catch_up_unavailable: "一段時間前，「%{group}」開啟了 Loomio 試用。我們正在整理舊試用群組，該群組目前無法存取。"
+      trial_catch_up_unavailable: 一段時間前，「%{group}」開啟了 Loomio 試用。我們正在整理舊試用群組，該群組目前無法存取。
       subscription_canceled_unavailable: "「%{group}」的訂閱已取消。該群組目前無法存取。"
-      restore_or_export: "您的群組資料不會自動永久刪除。如果您希望我們還原存取權限或匯出群組資料副本，請回覆此電子郵件。"
+      restore_or_export: 您的群組資料不會自動永久刪除。如果您希望我們還原存取權限或匯出群組資料副本，請回覆此電子郵件。
       trial_expired_process: 您的群組已被標記為刪除，因此暫時無法使用。如果您仍然希望群組能夠繼續討論和決策，現在重新開始還不算晚。如果您想申請延長試用期、升級到付費訂閱或需要更多時間匯出資料，請立即回覆此電子郵件。您的群組將在 %{grace_days} 天後遭永久刪除。
       trial_expired: 您的 Loomio 群組「%{group}」已處於試用期至少 60 天，試用期已過期。該群組將在 %{days} 天後被永久刪除。
       usage_heading: 群組資料匯總：

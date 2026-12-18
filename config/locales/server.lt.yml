@@ -460,6 +460,15 @@ lt:
       email: netinkamas el. pašto adresas
       spoofed_media_type: Šio failo turinys neatitinka jo pavadinimo
       pwned_password: Šis slaptažodis anksčiau buvo nutekintas ir jo negalima naudoti
+    lock_thread_open_polls: Uždaryk atviras apklausas prieš užrakinant giją
+    pin_locked_thread: Atrakink giją prieš ją prisegant
+    pin_direct_thread: Tiesioginių gijų prisegti negalima
+    remind_inactive_poll: Priminimus galima siųsti tik atviroms apklausoms
+    remind_anonymous_uncast: Anoniminėse apklausose negalima siųsti priminimų tiems, kurie nebalsavo
+    remind_invalid_audience: Pasirink tinkamus priminimo gavėjus
+    cannot_remove_last_admin: Grupėje turi likti bent vienas administratorius
+    add_to_subgroup_invalid_group: Pasirinkti nariai turi priklausyti pagrindinei grupei
+    add_to_subgroup_pending_member: Nepatvirtintų kvietimų negalima pridėti į pogrupį, kol jie nepriimti
   group:
     error:
       handle_must_begin_with_parent_handle: Turi prasidėti %{parent_handle}-

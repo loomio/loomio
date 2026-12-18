@@ -378,6 +378,7 @@ uk:
       export_json: Експортувати JSON
       import_json: Імпорт JSON
       save_as_template: Зберегти як шаблон
+      undo: Скасувати
     formatting_help:
       label: Форматувати
       title: Дізнайтесь як використовувати Markdown для форматування текту
@@ -1851,6 +1852,8 @@ uk:
     replies_count: "%{count} відповідей"
     unread_count: "%{count} непрочитаних"
     items_count: "%{count} елементів"
+    active_polls: 1 відкрите опитування | %{count} відкритих опитувань
+    muted: Вимкнено
   dashboard_page:
     polls_to_vote_on: Опитування для голосування
     no_polls_to_vote_on: Немає опитувань, за які вам потрібно проголосувати
@@ -3635,3 +3638,120 @@ uk:
     back: Назад
     notify: Сповістити
     link_to: Посилання на
+  batch_topics:
+    select_thread: Вибрати тему
+    selected_count: 'Вибрано: %{count}'
+    select_all_on_page: Вибрати все на цій сторінці
+    clear_selection: Очистити вибір
+    page_selected_notice: Вибрано всі %{page_count} тем на цій сторінці.
+    select_all_matching: Вибрати всі %{total} %{scope}
+    all_matching_selected_notice: Вибрано всі %{count} %{scope}.
+    threads_in_group: тем у %{name}
+    matching_threads_in_group: відповідних тем у %{name}
+    matching_threads: відповідних тем
+    direct_threads: прямих тем
+    mark_as_read: Позначити як прочитане
+    mark_as_unread: Позначити як непрочитане
+    pin: Закріпити
+    unpin: Відкріпити
+    lock: Заблокувати
+    unlock: Розблокувати
+    tags: Теги
+    move: Перемістити
+    delete: Видалити
+    apply: Застосувати
+    add_tags: Додати теги
+    remove_tags: Вилучити теги
+    tags_title: Оновити теги (%{count} тем)
+    tags_scope_hint: Зміни застосуються до %{count} %{scope}
+    move_title: Перемістити %{count} тем
+    move_scope_hint: Переміщення %{count} %{scope}
+    move_private_to_public_warning: "%{count} приватних тем стануть публічними у %{group_name}"
+    move_direct_anonymous_warning: "%{count} вибраних тем містять анонімні опитування і не можуть бути перетворені на прямі теми"
+    delete_title: Видалити %{count} тем
+    delete_confirm_with_days: Ви впевнені, що хочете видалити %{count} тем? Їх буде остаточно видалено через %{days} днів
+    delete_confirm_reversible: Ви впевнені, що хочете видалити %{count} тем? Ви можете скасувати цю дію
+    confirm_action_title: Застосувати до %{count} тем
+    confirm_action_body: Застосувати «%{action}» до %{count} %{scope}?
+    queued: Оновлення %{count} тем у фоновому режимі
+    dismissed: Позначено %{count} тем як прочитані
+    recalled: Позначено %{count} тем як непрочитані
+    pinned: Закріплено %{count} тем
+    unpinned: Відкріплено %{count} тем
+    locked: Заблоковано %{count} тем
+    unlocked: Розблоковано %{count} тем
+    tags_updated: Оновлено теги для %{count} тем
+    moved: Переміщено %{count} тем
+    discarded: Видалено %{count} тем
+    undiscarded: Відновлено %{count} тем
+    undone: Дію скасовано
+    completed: Оновлено %{count} тем
+  batch_polls:
+    select_poll: Вибрати опитування
+    page_selected_notice: Вибрано всі %{page_count} опитувань на цій сторінці.
+    select_all_matching: Вибрати всі %{total} %{scope}
+    all_matching_selected_notice: Вибрано всі %{count} %{scope}.
+    polls_in_group: опитувань у %{name}
+    matching_polls_in_group: відповідних опитувань у %{name}
+    matching_polls: відповідних опитувань
+    remind: Нагадати
+    close: Закрити
+    delete: Видалити
+    remind_title: Надіслати нагадування (%{count} опитувань)
+    remind_scope_hint: Надсилання нагадування для %{count} %{scope}
+    remind_who: Кому нагадати?
+    remind_uncast_label: Людям, які не проголосували
+    remind_uncast_with_count: Людям, які не проголосували (%{count})
+    remind_all_label: Усім запрошеним голосувати
+    remind_all_with_count: Усім запрошеним голосувати (%{count})
+    remind_anonymous_uncast_disabled: Вибрано анонімні опитування, тому нагадування можна надіслати лише всім запрошеним голосувати
+    remind_inactive_warning: "%{count} вибраних опитувань закриті або ще не відкриті, тому нагадування для них неможливе"
+    remind_no_recipients: Для цих опитувань немає отримувачів у вибраній аудиторії
+    remind_preview_error: Не вдалося завантажити дані нагадування
+    remind_submit: Надіслати нагадування
+    reminded: Надіслано нагадування %{users} людям щодо %{count} опитувань
+    close_title: Закрити %{count} опитувань
+    close_confirm: Ви впевнені, що хочете закрити %{count} опитувань? Закриття завершує голосування і не може бути скасоване
+    closed: Закрито %{count} опитувань
+    delete_title: Видалити %{count} опитувань
+    delete_confirm: Ви впевнені, що хочете видалити %{count} опитувань? Ви зможете скасувати цю дію
+    discarded: Видалено %{count} опитувань
+    undiscarded: Відновлено %{count} опитувань
+  batch_members:
+    select_member: Вибрати учасника
+    page_selected_notice: Вибрано всіх %{page_count} учасників на цій сторінці.
+    select_all_matching: Вибрати всіх %{total} %{scope}
+    all_matching_selected_notice: Вибрано всіх %{count} %{scope}.
+    members_in_group: учасників у %{name}
+    matching_members_in_group: відповідних учасників у %{name}
+    resend: Надіслати ще раз
+    role: Роль
+    delegate: Делегат
+    make_delegate: Зробити делегатом
+    remove_delegate: Зняти роль делегата
+    add_to_subgroup: Додати до підгрупи
+    set_title: Вказати посаду
+    set_name: Вказати ім'я
+    history: Історія
+    remove: Видалити
+    resend_title: Надіслати 1 запрошення ще раз | Надіслати %{count} запрошень ще раз
+    resend_confirm: Надіслати лист із запрошенням 1 особі ще раз? | Надіслати лист із запрошенням %{count} особам ще раз?
+    resent: Повторно надіслано 1 запрошення | Повторно надіслано %{count} запрошень
+    role_updated: Оновлено роль для 1 учасника | Оновлено роль для %{count} учасників
+    title_modal_title: Вказати посаду для 1 учасника | Вказати посаду для %{count} учасників
+    title_scope_hint: Це вкаже посаду для всіх %{count} %{scope}
+    title_clear_hint: Залиште порожнім, щоб очистити наявні посади
+    title_updated: Оновлено посаду для 1 учасника | Оновлено посаду для %{count} учасників
+    delegate_added: 1 учасника призначено делегатом | %{count} учасників призначено делегатами
+    delegate_removed: Знято роль делегата з 1 учасника | Знято роль делегата з %{count} учасників
+    remove_title: Видалити 1 учасника | Видалити %{count} учасників
+    remove_confirm_group: Ви впевнені, що хочете видалити 1 учасника з %{group}? Його також буде видалено з усіх підгруп. | Ви впевнені, що хочете видалити %{count} учасників з %{group}? Їх також буде видалено з усіх підгруп.
+    remove_confirm_subgroup: Ви впевнені, що хочете видалити 1 учасника з %{group}? Він залишиться в батьківській групі. | Ви впевнені, що хочете видалити %{count} учасників з %{group}? Вони залишаться в батьківській групі.
+    removed: Видалено 1 учасника | Видалено %{count} учасників
+    subgroup_title: Додати 1 учасника до підгрупи | Додати %{count} учасників до підгрупи
+    subgroup_scope_hint: Це додасть усіх %{count} %{scope} до вибраної підгрупи
+    subgroup_submit: Додати до підгрупи
+    added_to_subgroup: Додано 1 учасника до %{subgroup} | Додано %{count} учасників до %{subgroup}
+    added_to_subgroup_some_existing: Додано %{added} до %{subgroup} (%{existing} вже є учасниками)
+    all_already_in_subgroup: Усі вибрані учасники вже є в %{subgroup}
+    subgroup_select_label: Вибір підгрупи

@@ -380,6 +380,7 @@ hu:
       export_json: JSON exportálása
       import_json: JSON importálása
       save_as_template: Mentés sablonként
+      undo: Visszavonás
     formatting_help:
       label: Formázás
       title: Így használhatod a Markdown-t a szöveg formázására
@@ -1840,6 +1841,8 @@ hu:
     replies_count: "%{count} válasz"
     unread_count: "%{count} olvasatlan"
     items_count: "%{count} elem"
+    active_polls: 1 nyitott szavazás | %{count} nyitott szavazás
+    muted: Némítva
   dashboard_page:
     polls_to_vote_on: Szavazások, amelyekre szavazni kell
     no_polls_to_vote_on: Nincsenek olyan szavazások, amelyekre szavazni kell
@@ -3616,3 +3619,120 @@ hu:
     back: Vissza
     notify: Értesítés
     link_to: Hivatkozás
+  batch_topics:
+    select_thread: Szál kijelölése
+    selected_count: "%{count} kijelölve"
+    select_all_on_page: Összes kijelölése ezen az oldalon
+    clear_selection: Kijelölés törlése
+    page_selected_notice: Mind a(z) %{page_count} szál ki van jelölve ezen az oldalon.
+    select_all_matching: Összes kijelölése (%{total} %{scope})
+    all_matching_selected_notice: Mind a(z) %{count} %{scope} ki van jelölve.
+    threads_in_group: szál a(z) %{name} csoportban
+    matching_threads_in_group: egyező szál a(z) %{name} csoportban
+    matching_threads: egyező szál
+    direct_threads: közvetlen szál
+    mark_as_read: Megjelölés olvasottként
+    mark_as_unread: Megjelölés olvasatlanként
+    pin: Kitűzés
+    unpin: Kitűzés feloldása
+    lock: Zárolás
+    unlock: Zárolás feloldása
+    tags: Címkék
+    move: Áthelyezés
+    delete: Törlés
+    apply: Alkalmazás
+    add_tags: Címkék hozzáadása
+    remove_tags: Címkék eltávolítása
+    tags_title: Címkék frissítése (%{count} szál)
+    tags_scope_hint: 'A módosítások erre vonatkoznak: %{count} %{scope}'
+    move_title: "%{count} szál áthelyezése"
+    move_scope_hint: 'Áthelyezés: %{count} %{scope}'
+    move_private_to_public_warning: "%{count} privát szál nyilvánossá válik a(z) %{group_name} csoportban"
+    move_direct_anonymous_warning: "%{count} kijelölt szál névtelen szavazást tartalmaz, ezért nem alakítható át közvetlen szállá"
+    delete_title: "%{count} szál törlése"
+    delete_confirm_with_days: Biztosan törölni szeretnéd ezt a(z) %{count} szálat? %{days} nap múlva véglegesen törlődnek
+    delete_confirm_reversible: Biztosan törölni szeretnéd ezt a(z) %{count} szálat? Ezt a műveletet visszavonhatod
+    confirm_action_title: Alkalmazás %{count} szálra
+    confirm_action_body: 'Alkalmazod a(z) %{action} műveletet erre: %{count} %{scope}?'
+    queued: "%{count} szál frissítése a háttérben"
+    dismissed: "%{count} szál olvasottként megjelölve"
+    recalled: "%{count} szál olvasatlanként megjelölve"
+    pinned: "%{count} szál kitűzve"
+    unpinned: "%{count} szál kitűzése feloldva"
+    locked: "%{count} szál zárolva"
+    unlocked: "%{count} szál zárolása feloldva"
+    tags_updated: "%{count} szál címkéi frissítve"
+    moved: "%{count} szál áthelyezve"
+    discarded: "%{count} szál törölve"
+    undiscarded: "%{count} szál visszaállítva"
+    undone: Művelet visszavonva
+    completed: "%{count} szál frissítve"
+  batch_polls:
+    select_poll: Szavazás kijelölése
+    page_selected_notice: Az oldalon lévő %{page_count} szavazás mind ki van jelölve.
+    select_all_matching: 'Összes kijelölése: %{total} %{scope}'
+    all_matching_selected_notice: 'Mind kijelölve: %{count} %{scope}.'
+    polls_in_group: szavazás (%{name})
+    matching_polls_in_group: egyező szavazás (%{name})
+    matching_polls: egyező szavazás
+    remind: Emlékeztető
+    close: Lezárás
+    delete: Törlés
+    remind_title: Emlékeztető küldése (%{count} szavazás)
+    remind_scope_hint: 'Emlékeztető küldése: %{count} %{scope}'
+    remind_who: Kinek szeretnél emlékeztetőt küldeni?
+    remind_uncast_label: Akik még nem szavaztak
+    remind_uncast_with_count: Akik még nem szavaztak (%{count})
+    remind_all_label: Minden szavazásra meghívott
+    remind_all_with_count: Minden szavazásra meghívott (%{count})
+    remind_anonymous_uncast_disabled: Névtelen szavazások is ki vannak jelölve, ezért csak minden szavazásra meghívottnak küldhető emlékeztető
+    remind_inactive_warning: "%{count} kijelölt szavazás lezárt vagy még nem nyílt meg, így ezekhez nem küldhető emlékeztető"
+    remind_no_recipients: Nincs a kiválasztott címzetteknek megfelelő személy ezeknél a szavazásoknál
+    remind_preview_error: Az emlékeztető adatai nem tölthetők be
+    remind_submit: Emlékeztető küldése
+    reminded: Emlékeztető elküldve %{users} embernek %{count} szavazáshoz
+    close_title: "%{count} szavazás lezárása"
+    close_confirm: Biztosan lezárod ezt a %{count} szavazást? A lezárás befejezi a szavazást, és nem vonható vissza
+    closed: "%{count} szavazás lezárva"
+    delete_title: "%{count} szavazás törlése"
+    delete_confirm: Biztosan törlöd ezt a %{count} szavazást? Ez a művelet visszavonható
+    discarded: "%{count} szavazás törölve"
+    undiscarded: "%{count} szavazás visszaállítva"
+  batch_members:
+    select_member: Tag kijelölése
+    page_selected_notice: Az oldalon lévő összes (%{page_count}) tag ki van jelölve.
+    select_all_matching: Összes (%{total}) %{scope} kijelölése
+    all_matching_selected_notice: Mind a(z) %{count} %{scope} ki van jelölve.
+    members_in_group: tag (%{name})
+    matching_members_in_group: egyező tag (%{name})
+    resend: Újraküldés
+    role: Szerepkör
+    delegate: Küldött
+    make_delegate: Küldötté tétel
+    remove_delegate: Küldött eltávolítása
+    add_to_subgroup: Hozzáadás alcsoporthoz
+    set_title: Titulus beállítása
+    set_name: Név beállítása
+    history: Előzmények
+    remove: Eltávolítás
+    resend_title: 1 meghívó újraküldése | %{count} meghívó újraküldése
+    resend_confirm: Újraküldöd a meghívó e-mailt 1 személynek? | Újraküldöd a meghívó e-mailt %{count} személynek?
+    resent: 1 meghívó újraküldve | %{count} meghívó újraküldve
+    role_updated: Szerepkör frissítve 1 tagnál | Szerepkör frissítve %{count} tagnál
+    title_modal_title: Titulus beállítása 1 tagnak | Titulus beállítása %{count} tagnak
+    title_scope_hint: 'Ez beállítja a titulust az érintetteknek: %{count} %{scope}'
+    title_clear_hint: Hagyd üresen a meglévő titulusok törléséhez
+    title_updated: Titulus frissítve 1 tagnál | Titulus frissítve %{count} tagnál
+    delegate_added: 1 tag küldött lett | %{count} tag küldött lett
+    delegate_removed: Küldött szerepkör eltávolítva 1 tagtól | Küldött szerepkör eltávolítva %{count} tagtól
+    remove_title: 1 tag eltávolítása | %{count} tag eltávolítása
+    remove_confirm_group: 'Biztosan eltávolítasz 1 tagot innen: %{group}? Az alcsoportokból is el lesz távolítva. | Biztosan eltávolítasz %{count} tagot innen: %{group}? Az alcsoportokból is el lesznek távolítva.'
+    remove_confirm_subgroup: 'Biztosan eltávolítasz 1 tagot innen: %{group}? A szülőcsoportban megmarad. | Biztosan eltávolítasz %{count} tagot innen: %{group}? A szülőcsoportban megmaradnak.'
+    removed: 1 tag eltávolítva | %{count} tag eltávolítva
+    subgroup_title: 1 tag hozzáadása alcsoporthoz | %{count} tag hozzáadása alcsoporthoz
+    subgroup_scope_hint: 'Ez hozzáadja az érintetteket a kijelölt alcsoporthoz: %{count} %{scope}'
+    subgroup_select_label: Válassz alcsoportot
+    subgroup_submit: Hozzáadás alcsoporthoz
+    added_to_subgroup: '1 tag hozzáadva ehhez: %{subgroup} | %{count} tag hozzáadva ehhez: %{subgroup}'
+    added_to_subgroup_some_existing: "%{added} hozzáadva ehhez: %{subgroup} (%{existing} már tag)"
+    all_already_in_subgroup: 'Minden kijelölt tag már tagja ennek: %{subgroup}'

@@ -378,6 +378,7 @@ el:
       export_json: Εξαγωγή json
       import_json: Εισαγωγή json
       save_as_template: Αποθήκευση ως πρότυπο
+      undo: Αναίρεση
     formatting_help:
       label: Μορφοποίηση
       title: Μάθετε πώς να χρησιμοποιείτε το Markdown για να μορφοποιήσετε το κείμενό σας
@@ -1834,6 +1835,8 @@ el:
     replies_count: "%{count} απαντήσεις"
     unread_count: "%{count} μη αναγνωσμένα"
     items_count: "%{count} στοιχεία"
+    active_polls: 1 ανοιχτή δημοσκόπηση | %{count} ανοιχτές δημοσκοπήσεις
+    muted: Σε σίγαση
   dashboard_page:
     polls_to_vote_on: Δημοσκοπήσεις για ψηφοφορία
     no_polls_to_vote_on: Δεν υπάρχουν δημοσκοπήσεις για τις οποίες χρειάζεται να ψηφίσετε
@@ -3605,3 +3608,120 @@ el:
     back: Πίσω
     notify: Ειδοποίηση
     link_to: Σύνδεσμος προς
+  batch_topics:
+    select_thread: Επιλογή νήματος
+    selected_count: "%{count} επιλεγμένα"
+    select_all_on_page: Επιλογή όλων σε αυτή τη σελίδα
+    clear_selection: Εκκαθάριση επιλογής
+    page_selected_notice: Επιλέχθηκαν και τα %{page_count} νήματα αυτής της σελίδας.
+    select_all_matching: Επιλέξτε και τα %{total} %{scope}
+    all_matching_selected_notice: Επιλέχθηκαν και τα %{count} %{scope}.
+    threads_in_group: νήματα στην ομάδα %{name}
+    matching_threads_in_group: αντίστοιχα νήματα στην ομάδα %{name}
+    matching_threads: αντίστοιχα νήματα
+    direct_threads: άμεσα νήματα
+    mark_as_read: Σήμανση ως αναγνωσμένα
+    mark_as_unread: Σήμανση ως μη αναγνωσμένα
+    pin: Καρφίτσωμα
+    unpin: Ξεκαρφίτσωμα
+    lock: Κλείδωμα
+    unlock: Ξεκλείδωμα
+    tags: Ετικέτες
+    move: Μετακίνηση
+    delete: Διαγραφή
+    apply: Εφαρμογή
+    add_tags: Προσθήκη ετικετών
+    remove_tags: Αφαίρεση ετικετών
+    tags_title: Ενημέρωση ετικετών (%{count} νήματα)
+    tags_scope_hint: Οι αλλαγές θα εφαρμοστούν σε %{count} %{scope}
+    move_title: Μετακίνηση %{count} νημάτων
+    move_scope_hint: Μετακινούνται %{count} %{scope}
+    move_private_to_public_warning: "%{count} ιδιωτικά νήματα θα γίνουν δημόσια στην ομάδα %{group_name}"
+    move_direct_anonymous_warning: "%{count} επιλεγμένα νήματα περιέχουν ανώνυμες δημοσκοπήσεις και δεν μπορούν να μετατραπούν σε άμεσα νήματα"
+    delete_title: Διαγραφή %{count} νημάτων
+    delete_confirm_with_days: Θέλετε σίγουρα να διαγράψετε %{count} νήματα; Θα διαγραφούν οριστικά μετά από %{days} ημέρες
+    delete_confirm_reversible: Θέλετε σίγουρα να διαγράψετε %{count} νήματα; Μπορείτε να αναιρέσετε αυτή την ενέργεια
+    confirm_action_title: Εφαρμογή σε %{count} νήματα
+    confirm_action_body: Εφαρμογή «%{action}» σε %{count} %{scope};
+    queued: Ενημέρωση %{count} νημάτων στο παρασκήνιο
+    dismissed: "%{count} νήματα σημάνθηκαν ως αναγνωσμένα"
+    recalled: "%{count} νήματα σημάνθηκαν ως μη αναγνωσμένα"
+    pinned: Καρφιτσώθηκαν %{count} νήματα
+    unpinned: Ξεκαρφιτσώθηκαν %{count} νήματα
+    locked: Κλειδώθηκαν %{count} νήματα
+    unlocked: Ξεκλειδώθηκαν %{count} νήματα
+    tags_updated: Ενημερώθηκαν οι ετικέτες σε %{count} νήματα
+    moved: Μετακινήθηκαν %{count} νήματα
+    discarded: Διαγράφηκαν %{count} νήματα
+    undiscarded: Επαναφέρθηκαν %{count} νήματα
+    undone: Η ενέργεια αναιρέθηκε
+    completed: Ενημερώθηκαν %{count} νήματα
+  batch_polls:
+    select_poll: Επιλογή δημοσκόπησης
+    page_selected_notice: Επιλέχθηκαν και οι %{page_count} δημοσκοπήσεις σε αυτή τη σελίδα.
+    select_all_matching: Επιλέξτε και τις %{total} %{scope}
+    all_matching_selected_notice: Επιλέχθηκαν και οι %{count} %{scope}.
+    polls_in_group: δημοσκοπήσεις σε %{name}
+    matching_polls_in_group: δημοσκοπήσεις που ταιριάζουν σε %{name}
+    matching_polls: δημοσκοπήσεις που ταιριάζουν
+    remind: Υπενθύμιση
+    close: Κλείσιμο
+    delete: Διαγραφή
+    remind_title: Αποστολή υπενθύμισης (%{count} δημοσκοπήσεις)
+    remind_scope_hint: Αποστολή υπενθύμισης για %{count} %{scope}
+    remind_who: Σε ποιους θέλετε να στείλετε υπενθύμιση;
+    remind_uncast_label: Άτομα που δεν έχουν ψηφίσει
+    remind_uncast_with_count: Άτομα που δεν έχουν ψηφίσει (%{count})
+    remind_all_label: Όλοι όσοι προσκλήθηκαν να ψηφίσουν
+    remind_all_with_count: Όλοι όσοι προσκλήθηκαν να ψηφίσουν (%{count})
+    remind_anonymous_uncast_disabled: Έχουν επιλεγεί ανώνυμες δημοσκοπήσεις, οπότε οι υπενθυμίσεις μπορούν να σταλούν μόνο σε όλους όσοι προσκλήθηκαν να ψηφίσουν
+    remind_inactive_warning: "%{count} επιλεγμένες δημοσκοπήσεις είναι κλειστές ή δεν έχουν ανοίξει ακόμα και δεν μπορεί να σταλεί υπενθύμιση"
+    remind_no_recipients: Κανένα άτομο δεν ταιριάζει με το επιλεγμένο κοινό για αυτές τις δημοσκοπήσεις
+    remind_preview_error: Δεν ήταν δυνατή η φόρτωση των στοιχείων υπενθύμισης
+    remind_submit: Αποστολή υπενθύμισης
+    reminded: Στάλθηκαν υπενθυμίσεις σε %{users} άτομα σε %{count} δημοσκοπήσεις
+    close_title: Κλείσιμο %{count} δημοσκοπήσεων
+    close_confirm: Θέλετε σίγουρα να κλείσετε %{count} δημοσκοπήσεις; Το κλείσιμο τερματίζει την ψηφοφορία και δεν μπορεί να αναιρεθεί
+    closed: Έκλεισαν %{count} δημοσκοπήσεις
+    delete_title: Διαγραφή %{count} δημοσκοπήσεων
+    delete_confirm: Θέλετε σίγουρα να διαγράψετε %{count} δημοσκοπήσεις; Μπορείτε να αναιρέσετε αυτή την ενέργεια
+    discarded: Διαγράφηκαν %{count} δημοσκοπήσεις
+    undiscarded: Επαναφέρθηκαν %{count} δημοσκοπήσεις
+  batch_members:
+    select_member: Επιλογή μέλους
+    page_selected_notice: Επιλέχθηκαν και τα %{page_count} μέλη αυτής της σελίδας.
+    select_all_matching: Επιλέξτε όλα τα %{total} %{scope}
+    all_matching_selected_notice: Επιλέχθηκαν όλα τα %{count} %{scope}.
+    members_in_group: μέλη στην ομάδα %{name}
+    matching_members_in_group: μέλη που ταιριάζουν στην ομάδα %{name}
+    resend: Αποστολή ξανά
+    role: Ρόλος
+    delegate: Εκπρόσωπος
+    make_delegate: Ορισμός εκπροσώπου
+    remove_delegate: Αφαίρεση εκπροσώπου
+    add_to_subgroup: Προσθήκη σε υποομάδα
+    set_title: Ορισμός τίτλου
+    set_name: Ορισμός ονόματος
+    history: Ιστορικό
+    remove: Αφαίρεση
+    resend_title: Αποστολή ξανά 1 πρόσκλησης | Αποστολή ξανά %{count} προσκλήσεων
+    resend_confirm: Αποστολή ξανά του email πρόσκλησης σε 1 άτομο; | Αποστολή ξανά του email πρόσκλησης σε %{count} άτομα;
+    resent: Στάλθηκε ξανά 1 πρόσκληση | Στάλθηκαν ξανά %{count} προσκλήσεις
+    role_updated: Ενημερώθηκε ο ρόλος για 1 μέλος | Ενημερώθηκε ο ρόλος για %{count} μέλη
+    title_modal_title: Ορισμός τίτλου για 1 μέλος | Ορισμός τίτλου για %{count} μέλη
+    title_scope_hint: Αυτό θα ορίσει τον τίτλο για όλα τα %{count} %{scope}
+    title_clear_hint: Αφήστε το κενό για να διαγράψετε τους υπάρχοντες τίτλους
+    title_updated: Ενημερώθηκε ο τίτλος για 1 μέλος | Ενημερώθηκε ο τίτλος για %{count} μέλη
+    delegate_added: 1 μέλος ορίστηκε ως εκπρόσωπος | %{count} μέλη ορίστηκαν ως εκπρόσωποι
+    delegate_removed: Αφαιρέθηκε ο ρόλος εκπροσώπου από 1 μέλος | Αφαιρέθηκε ο ρόλος εκπροσώπου από %{count} μέλη
+    remove_title: Αφαίρεση 1 μέλους | Αφαίρεση %{count} μελών
+    remove_confirm_group: Θέλετε σίγουρα να αφαιρέσετε 1 μέλος από την ομάδα %{group}; Θα αφαιρεθεί επίσης από τυχόν υποομάδες. | Θέλετε σίγουρα να αφαιρέσετε %{count} μέλη από την ομάδα %{group}; Θα αφαιρεθούν επίσης από τυχόν υποομάδες.
+    remove_confirm_subgroup: Θέλετε σίγουρα να αφαιρέσετε 1 μέλος από την ομάδα %{group}; Θα παραμείνει στη γονική ομάδα. | Θέλετε σίγουρα να αφαιρέσετε %{count} μέλη από την ομάδα %{group}; Θα παραμείνουν στη γονική ομάδα.
+    removed: Αφαιρέθηκε 1 μέλος | Αφαιρέθηκαν %{count} μέλη
+    subgroup_title: Προσθήκη 1 μέλους σε υποομάδα | Προσθήκη %{count} μελών σε υποομάδα
+    subgroup_scope_hint: Αυτό θα προσθέσει όλα τα %{count} %{scope} στην επιλεγμένη υποομάδα
+    subgroup_select_label: Επιλέξτε υποομάδα
+    subgroup_submit: Προσθήκη σε υποομάδα
+    added_to_subgroup: Προστέθηκε 1 μέλος στην υποομάδα %{subgroup} | Προστέθηκαν %{count} μέλη στην υποομάδα %{subgroup}
+    added_to_subgroup_some_existing: Προστέθηκαν %{added} στην υποομάδα %{subgroup} (%{existing} είναι ήδη μέλη)
+    all_already_in_subgroup: Όλα τα επιλεγμένα μέλη είναι ήδη στην υποομάδα %{subgroup}

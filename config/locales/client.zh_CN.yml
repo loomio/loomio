@@ -404,6 +404,7 @@ zh_CN:
       export_json: 导出 JSON
       import_json: 导入 JSON
       save_as_template: 保存为模板
+      undo: 撤销
     formatting_help:
       label: 格式化
       title: 学习如何使用 Markdown 格式化文本
@@ -1913,6 +1914,8 @@ zh_CN:
     replies_count: "%{count} 条回复"
     unread_count: "%{count} 未读"
     items_count: "%{count} 个项目"
+    active_polls: 1 个进行中的投票 | %{count} 个进行中的投票
+    muted: 已静音
   dashboard_page:
     dashboard: 仪表板
     polls_to_vote_on: 待参与的投票
@@ -3529,3 +3532,120 @@ zh_CN:
     back: 返回
     notify: 通知
     link_to: 链接到
+  batch_topics:
+    select_thread: 选择帖子
+    selected_count: 已选 %{count} 项
+    select_all_on_page: 全选本页
+    clear_selection: 清除选择
+    page_selected_notice: 已选中本页全部 %{page_count} 个帖子。
+    select_all_matching: 选择全部 %{total} 个%{scope}
+    all_matching_selected_notice: 已选中全部 %{count} 个%{scope}。
+    threads_in_group: "%{name}中的帖子"
+    matching_threads_in_group: "%{name}中符合条件的帖子"
+    matching_threads: 符合条件的帖子
+    direct_threads: 私人帖子
+    mark_as_read: 标为已读
+    mark_as_unread: 标为未读
+    pin: 置顶
+    unpin: 取消置顶
+    lock: 锁定
+    unlock: 解锁
+    tags: 标签
+    move: 移动
+    delete: 删除
+    apply: 应用
+    add_tags: 添加标签
+    remove_tags: 移除标签
+    tags_title: 更新标签（%{count} 个帖子）
+    tags_scope_hint: 更改将应用于 %{count} 个%{scope}
+    move_title: 移动 %{count} 个帖子
+    move_scope_hint: 正在移动 %{count} 个%{scope}
+    move_private_to_public_warning: "%{count} 个私密帖子将在 %{group_name} 中变为公开"
+    move_direct_anonymous_warning: 已选的 %{count} 个帖子包含匿名投票，无法转为私人帖子
+    delete_title: 删除 %{count} 个帖子
+    delete_confirm_with_days: 确定要删除 %{count} 个帖子吗？它们将在 %{days} 天后被永久删除
+    delete_confirm_reversible: 确定要删除 %{count} 个帖子吗？您可以撤销此操作
+    confirm_action_title: 应用于 %{count} 个帖子
+    confirm_action_body: 要对 %{count} 个%{scope}执行“%{action}”吗？
+    queued: 正在后台更新 %{count} 个帖子
+    dismissed: 已将 %{count} 个帖子标为已读
+    recalled: 已将 %{count} 个帖子标为未读
+    pinned: 已置顶 %{count} 个帖子
+    unpinned: 已取消置顶 %{count} 个帖子
+    locked: 已锁定 %{count} 个帖子
+    unlocked: 已解锁 %{count} 个帖子
+    tags_updated: 已更新 %{count} 个帖子的标签
+    moved: 已移动 %{count} 个帖子
+    discarded: 已删除 %{count} 个帖子
+    undiscarded: 已恢复 %{count} 个帖子
+    undone: 已撤销操作
+    completed: 已更新 %{count} 个帖子
+  batch_polls:
+    select_poll: 选择投票
+    page_selected_notice: 已选择本页全部 %{page_count} 个投票。
+    select_all_matching: 全选 %{total} 个%{scope}
+    all_matching_selected_notice: 已全选 %{count} 个%{scope}。
+    polls_in_group: "%{name}中的投票"
+    matching_polls_in_group: "%{name}中符合条件的投票"
+    matching_polls: 符合条件的投票
+    remind: 提醒
+    close: 结束
+    delete: 删除
+    remind_title: 发送提醒（%{count} 个投票）
+    remind_scope_hint: 正在为 %{count} 个%{scope}发送提醒
+    remind_who: 要提醒谁？
+    remind_uncast_label: 未投票的人
+    remind_uncast_with_count: 未投票的人（%{count}）
+    remind_all_label: 所有受邀投票的人
+    remind_all_with_count: 所有受邀投票的人（%{count}）
+    remind_anonymous_uncast_disabled: 已选内容包含匿名投票，只能提醒所有受邀投票的人
+    remind_inactive_warning: 已选投票中有 %{count} 个已结束或尚未开始，无法发送提醒
+    remind_no_recipients: 这些投票中没有符合所选对象的人
+    remind_preview_error: 无法加载提醒详情
+    remind_submit: 发送提醒
+    reminded: 已就 %{count} 个投票向 %{users} 人发送提醒
+    close_title: 结束 %{count} 个投票
+    close_confirm: 确定要结束 %{count} 个投票吗？结束后将停止投票，且无法撤销
+    closed: 已结束 %{count} 个投票
+    delete_title: 删除 %{count} 个投票
+    delete_confirm: 确定要删除 %{count} 个投票吗？您可以撤销此操作
+    discarded: 已删除 %{count} 个投票
+    undiscarded: 已恢复 %{count} 个投票
+  batch_members:
+    select_member: 选择成员
+    page_selected_notice: 已选择本页全部 %{page_count} 位成员。
+    select_all_matching: 选择全部 %{total} 位%{scope}
+    all_matching_selected_notice: 已选择全部 %{count} 位%{scope}。
+    members_in_group: "%{name} 中的成员"
+    matching_members_in_group: "%{name} 中匹配的成员"
+    resend: 重新发送
+    role: 角色
+    delegate: 代表
+    make_delegate: 设为代表
+    remove_delegate: 移除代表
+    add_to_subgroup: 添加到子群组
+    set_title: 设置头衔
+    set_name: 设置名称
+    history: 历史记录
+    remove: 移除
+    resend_title: 重新发送 1 份邀请 | 重新发送 %{count} 份邀请
+    resend_confirm: 向 1 人重新发送邀请邮件？ | 向 %{count} 人重新发送邀请邮件？
+    resent: 已重新发送 1 份邀请 | 已重新发送 %{count} 份邀请
+    role_updated: 已更新 1 位成员的角色 | 已更新 %{count} 位成员的角色
+    title_modal_title: 为 1 位成员设置头衔 | 为 %{count} 位成员设置头衔
+    title_scope_hint: 这将为全部 %{count} 位%{scope}设置头衔
+    title_clear_hint: 留空以清除现有头衔
+    title_updated: 已更新 1 位成员的头衔 | 已更新 %{count} 位成员的头衔
+    delegate_added: 已将 1 位成员设为代表 | 已将 %{count} 位成员设为代表
+    delegate_removed: 已移除 1 位成员的代表角色 | 已移除 %{count} 位成员的代表角色
+    remove_title: 移除 1 位成员 | 移除 %{count} 位成员
+    remove_confirm_group: 确定要从 %{group} 中移除 1 位成员吗？他们也将从所有子群组中被移除。 | 确定要从 %{group} 中移除 %{count} 位成员吗？他们也将从所有子群组中被移除。
+    remove_confirm_subgroup: 确定要从 %{group} 中移除 1 位成员吗？他们仍将保留在上级群组中。 | 确定要从 %{group} 中移除 %{count} 位成员吗？他们仍将保留在上级群组中。
+    removed: 已移除 1 位成员 | 已移除 %{count} 位成员
+    subgroup_title: 将 1 位成员添加到子群组 | 将 %{count} 位成员添加到子群组
+    subgroup_scope_hint: 这将把全部 %{count} 位%{scope}添加到所选子群组
+    subgroup_select_label: 选择子群组
+    subgroup_submit: 添加到子群组
+    added_to_subgroup: 已将 1 位成员添加到 %{subgroup} | 已将 %{count} 位成员添加到 %{subgroup}
+    added_to_subgroup_some_existing: 已将 %{added} 位成员添加到 %{subgroup}（%{existing} 位已是成员）
+    all_already_in_subgroup: 所选成员均已在 %{subgroup} 中

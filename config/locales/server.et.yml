@@ -460,6 +460,15 @@ et:
       email: pole kehtiv e-posti aadress
       spoofed_media_type: Selle faili sisu ei vasta failinimele
       pwned_password: See parool on varem andmelekkes esinenud ja seda ei tohiks kunagi kasutada
+    lock_thread_open_polls: Sulge enne lõime lukustamist avatud hääletused
+    pin_locked_thread: Ava lõime lukustus enne selle kinnitamist
+    pin_direct_thread: Otselõimi ei saa kinnitada
+    remind_inactive_poll: Meeldetuletusi saab saata ainult avatud hääletuste kohta
+    remind_anonymous_uncast: Anonüümsete hääletuste puhul ei saa saata meeldetuletusi neile, kes ei ole hääletanud
+    remind_invalid_audience: Vali sobivad meeldetuletuse saajad
+    cannot_remove_last_admin: Grupil peab olema vähemalt üks administraator
+    add_to_subgroup_invalid_group: Valitud liikmed peavad kuuluma põhigruppi
+    add_to_subgroup_pending_member: Ootel kutseid ei saa alamgruppi lisada enne nende vastuvõtmist
   group:
     error:
       handle_must_begin_with_parent_handle: Peab algama eesliitega %{parent_handle}-

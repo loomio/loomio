@@ -460,6 +460,15 @@ lv:
       email: nav derīga e-pasta adrese
       spoofed_media_type: Šī faila saturs neatbilst tā nosaukumam
       pwned_password: Šī parole iepriekš ir parādījusies datu noplūdē, tāpēc to nedrīkst izmantot
+    lock_thread_open_polls: Pirms pavediena bloķēšanas slēdz atvērtās aptaujas
+    pin_locked_thread: Pirms piespraušanas atbloķē pavedienu
+    pin_direct_thread: Tiešos pavedienus nevar piespraust
+    remind_inactive_poll: Atgādinājumus var sūtīt tikai par atvērtām aptaujām
+    remind_anonymous_uncast: Anonīmām aptaujām nevar sūtīt atgādinājumus tiem, kuri nav balsojuši
+    remind_invalid_audience: Izvēlies derīgus atgādinājuma saņēmējus
+    cannot_remove_last_admin: Grupā jāpaliek vismaz vienam administratoram
+    add_to_subgroup_invalid_group: Izvēlētajiem dalībniekiem jāpieder pamatgrupai
+    add_to_subgroup_pending_member: Neapstiprinātus ielūgumus nevar pievienot apakšgrupai, pirms tie ir pieņemti
   group:
     error:
       handle_must_begin_with_parent_handle: Jāsākas ar %{parent_handle}-

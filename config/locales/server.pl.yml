@@ -156,9 +156,18 @@ pl:
       title: Nieautoryzowane
     new_account_trial_group_limit: Nowe konta są ograniczone do jednej grupy. Skontaktuj się z pomocą techniczną, jeśli potrzebujesz więcej.
     direct_thread_anonymous_poll: Wątku zawierającego anonimową ankietę nie można przekształcić w wątek bezpośredni
-    invitation_rate_limit_reached_contact_support: "Osiągnięto limit zaproszeń. Skontaktuj się z pomocą techniczną."
+    invitation_rate_limit_reached_contact_support: Osiągnięto limit zaproszeń. Skontaktuj się z pomocą techniczną.
     subscription_thread_limit_reached: Ta organizacja osiągnęła limit wątków. Zaktualizuj, aby nadal korzystać z Loomio.
     attachments_admin_only: Tylko administratorzy wątku i grupy mogą dodawać załączniki do tego wątku
+    lock_thread_open_polls: Zamknij otwarte ankiety przed zablokowaniem wątku
+    pin_locked_thread: Odblokuj wątek przed jego przypięciem
+    pin_direct_thread: Bezpośrednich wątków nie można przypinać
+    remind_inactive_poll: Przypomnienia można wysyłać tylko dla otwartych ankiet
+    remind_anonymous_uncast: Dla anonimowych ankiet nie można wysyłać przypomnień do osób, które nie głosowały
+    remind_invalid_audience: Wybierz prawidłowych odbiorców przypomnienia
+    cannot_remove_last_admin: Grupa musi mieć co najmniej jednego administratora
+    add_to_subgroup_invalid_group: Wybrani członkowie muszą należeć do grupy nadrzędnej
+    add_to_subgroup_pending_member: Oczekujących zaproszeń nie można dodać do podgrupy przed ich zaakceptowaniem
   group:
     error:
       handle_must_begin_with_parent_handle: Musi zaczynać się od %{parent_handle}-
@@ -466,13 +475,13 @@ pl:
       trial_expired_warning: Okres próbny Twojej grupy Loomio „%{group}” wygasł %{expired_days} dni temu.
       trial_catch_up_warning: Jakiś czas temu rozpoczęto okres próbny Loomio dla grupy „%{group}”. Porządkujemy dane ze starych okresów próbnych i oznaczyliśmy grupę do usunięcia.
       subscription_canceled: Subskrypcja grupy „%{group}” została anulowana. Oznaczyliśmy grupę do usunięcia i jest ona obecnie niedostępna.
-      restore_or_export_before_deletion: "Odpowiedz od razu na tę wiadomość, jeśli chcesz, abyśmy przywrócili dostęp lub wyeksportowali kopię danych twojej grupy. Twoja grupa zostanie trwale usunięta za %{days} dni."
-      unavailable_subject: "Twoja grupa Loomio jest niedostępna"
+      restore_or_export_before_deletion: Odpowiedz od razu na tę wiadomość, jeśli chcesz, abyśmy przywrócili dostęp lub wyeksportowali kopię danych twojej grupy. Twoja grupa zostanie trwale usunięta za %{days} dni.
+      unavailable_subject: Twoja grupa Loomio jest niedostępna
       requested_unavailable: "%{requestor} wyłączył dostęp do Twojej grupy Loomio „%{group}”."
-      trial_expired_unavailable: "Okres próbny Loomio dla grupy „%{group}” zakończył się %{expired_days} dni temu. Grupa jest niedostępna."
-      trial_catch_up_unavailable: "Jakiś czas temu rozpoczęto okres próbny Loomio dla grupy „%{group}”. Porządkujemy starsze grupy próbne i ta grupa jest już niedostępna."
-      subscription_canceled_unavailable: "Subskrypcja grupy „%{group}” została anulowana. Grupa jest niedostępna."
-      restore_or_export: "Dane Twojej grupy nie są automatycznie trwale usuwane. Odpowiedz na tego e-maila, jeśli chcesz, abyśmy przywrócili dostęp lub wyeksportowali kopię danych Twojej grupy."
+      trial_expired_unavailable: Okres próbny Loomio dla grupy „%{group}” zakończył się %{expired_days} dni temu. Grupa jest niedostępna.
+      trial_catch_up_unavailable: Jakiś czas temu rozpoczęto okres próbny Loomio dla grupy „%{group}”. Porządkujemy starsze grupy próbne i ta grupa jest już niedostępna.
+      subscription_canceled_unavailable: Subskrypcja grupy „%{group}” została anulowana. Grupa jest niedostępna.
+      restore_or_export: Dane Twojej grupy nie są automatycznie trwale usuwane. Odpowiedz na tego e-maila, jeśli chcesz, abyśmy przywrócili dostęp lub wyeksportowali kopię danych Twojej grupy.
       trial_expired_process: Twoja grupa jest niedostępna, dopóki jest oznaczona do usunięcia. Jeśli nadal chcesz, aby Twoja grupa mogła dyskutować i podejmować decyzje, jeszcze nie jest za późno, aby ją ponownie uruchomić. Odpowiedz od razu na tę wiadomość, jeśli chcesz poprosić o przedłużenie okresu próbnego, przejść na płatną subskrypcję lub potrzebujesz więcej czasu na eksport danych. Twoja grupa zostanie trwale usunięta za %{grace_days} dni.
       trial_expired: Twoja grupa Loomio „%{group}” jest na okresie próbnym, który wygasł od co najmniej 60 dni. Zostanie trwale usunięta po %{days} dniach.
       usage_heading: 'Podsumowanie danych grupowych:'
