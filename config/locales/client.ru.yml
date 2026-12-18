@@ -2572,6 +2572,8 @@ ru:
     pct_of_eligible_vote_weight_must_participate: Нужно подать голоса с %{pct}% доступного веса голосов
     pct_weighted_participation: Подано %{num} из %{total} голосов (%{pct}% назначенного веса голосов)
     pct_of_assigned_vote_weight_must_participate: Нужно подать голоса с %{pct}% общего назначенного веса голосов
+    more_than_pct_of_eligible_vote_weight_must_participate: Должно участвовать более %{pct}% доступного веса голосов
+    more_than_pct_of_eligible_voters_must_participate: Должно участвовать более %{pct}% голосующих с правом голоса
   poll_meeting_chart_panel:
     total: Всего
   poll_remove_vote:
@@ -3116,6 +3118,11 @@ ru:
     quorum_vote_weight_placeholder: Процент доступного веса голосов (0–100)
     quorum_voters_placeholder: Процент голосующих с правом голоса (0–100)
     quorum_weighted_hint: 'Какой процент общего назначенного веса голосов нужен для признания результата действительным? Необязательно: оставьте поле пустым, если кворум не нужен.'
+    quorum_operator: Правило кворума
+    quorum_at_least: Не менее
+    quorum_more_than: Более
+    quorum_vote_weight_placeholder_gt: Процент доступного веса голосов (0–99)
+    quorum_voters_placeholder_gt: Процент голосующих с правом голоса (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Здесь показано, кто имел право голоса. Сведения о том, проголосовал ли каждый участник, отображаются только после того, как проголосуют не менее %{count} человек.
     see_votes_if_quorum_reached: Если голосование закрыто и кворум достигнут, вы увидите, кто отдал свой голос.

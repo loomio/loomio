@@ -3063,6 +3063,11 @@ cs:
     reminder_helptext: |
       Odeslat oznámení „Brzy se uzavře“ 24 hodin před koncem hlasování.
       To může zvýšit účast a dát lidem příležitost přehodnotit svůj postoj.
+    quorum_operator: Pravidlo kvóra
+    quorum_at_least: Alespoň
+    quorum_more_than: Více než
+    quorum_vote_weight_placeholder_gt: Procento oprávněné váhy hlasu (0–99)
+    quorum_voters_placeholder_gt: Procento oprávněných hlasujících (0–99)
   poll_proposal_form:
     start_header: Zahájit návrh
     edit_header: Upravit návrh
@@ -3172,6 +3177,8 @@ cs:
     vote_short_of_quorum: K dosažení kvóra %{pct}% chybí 1 hlas
     votes_short_of_quorum: K dosažení kvóra %{pct}% chybí ještě %{num} hlasů
     quorum_reached: Kvóra %{pct}% bylo dosaženo
+    more_than_pct_of_eligible_vote_weight_must_participate: Musí se zúčastnit více než %{pct} % oprávněné váhy hlasu
+    more_than_pct_of_eligible_voters_must_participate: Musí se zúčastnit více než %{pct} % oprávněných hlasujících
   poll_meeting_chart_panel:
     total: Celkem
   poll_remove_vote:

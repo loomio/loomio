@@ -2598,6 +2598,8 @@ zh_TW:
     pct_of_eligible_vote_weight_must_participate: 須有 %{pct}% 的可投票權重參與
     pct_weighted_participation: 已投 %{num} 票，共 %{total} 票（已分配投票權重的 %{pct}% 已參與）
     pct_of_assigned_vote_weight_must_participate: 須有 %{pct}% 的已分配投票權重總和參與
+    more_than_pct_of_eligible_vote_weight_must_participate: 須有超過 %{pct}% 的合格投票權重參與
+    more_than_pct_of_eligible_voters_must_participate: 須有超過 %{pct}% 的合格投票者參與
   poll_meeting_chart_panel:
     total: 全部
   poll_remove_vote:
@@ -3144,6 +3146,11 @@ zh_TW:
     quorum_vote_weight_placeholder: 可投票權重百分比 (0–100)
     quorum_voters_placeholder: 合格投票者百分比 (0–100)
     quorum_weighted_hint: 需要多少百分比的已分配投票權重總和參與，結果才有效？選填，留空表示不設法定人數。
+    quorum_operator: 法定人數規則
+    quorum_at_least: 至少
+    quorum_more_than: 超過
+    quorum_vote_weight_placeholder_gt: 合格投票權重百分比（0–99）
+    quorum_voters_placeholder_gt: 合格投票者百分比（0–99）
   poll_receipts_page:
     participation_status_requires_min_votes: 這裡顯示哪些人有資格投票。只有在至少%{count}人投票後，才會顯示每個人是否投票。
     see_votes_if_quorum_reached: 如果投票已結束且達到法定人數，您將看到誰投了票。

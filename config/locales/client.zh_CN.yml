@@ -2767,6 +2767,11 @@ zh_CN:
     quorum_vote_weight_placeholder: 合格投票权重的百分比 (0–100)
     quorum_voters_placeholder: 合格投票者的百分比 (0–100)
     quorum_weighted_hint: 已分配投票权重总和的百分之多少必须参与投票，结果才有效？可选，留空则不设法定人数。
+    quorum_operator: 法定人数规则
+    quorum_at_least: 至少
+    quorum_more_than: 超过
+    quorum_vote_weight_placeholder_gt: 符合条件的投票权重百分比（0–99）
+    quorum_voters_placeholder_gt: 符合条件的投票者百分比（0–99）
   poll_proposal_form:
     start_header: 开始提案
     edit_header: 编辑提案
@@ -2876,6 +2881,8 @@ zh_CN:
     pct_of_eligible_vote_weight_must_participate: 合格投票权重的 %{pct}% 必须参与投票
     pct_weighted_participation: 共 %{total} 票，已投 %{num} 票 (已分配投票权重的 %{pct}% 已参与投票)
     pct_of_assigned_vote_weight_must_participate: 已分配投票权重总和的 %{pct}% 必须参与投票
+    more_than_pct_of_eligible_vote_weight_must_participate: 符合条件的投票权重须有超过 %{pct}% 参与
+    more_than_pct_of_eligible_voters_must_participate: 符合条件的投票者须有超过 %{pct}% 参与
   poll_meeting_chart_panel:
     total: 全部的
   poll_remove_vote:

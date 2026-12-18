@@ -2614,6 +2614,8 @@ fr:
     pct_of_eligible_vote_weight_must_participate: "%{pct}% du poids des votes éligibles doit être exprimé"
     pct_weighted_participation: "%{num} votes exprimés sur %{total} (%{pct}% du poids des votes attribués exprimé)"
     pct_of_assigned_vote_weight_must_participate: "%{pct}% du poids total des votes attribués doit être exprimé"
+    more_than_pct_of_eligible_vote_weight_must_participate: Plus de %{pct}% du poids des votes éligibles doit être exprimé
+    more_than_pct_of_eligible_voters_must_participate: Plus de %{pct}% des électeurs éligibles doivent participer
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3160,6 +3162,11 @@ fr:
     quorum_vote_weight_placeholder: Pourcentage du poids des votes éligibles (0–100)
     quorum_voters_placeholder: Pourcentage des électeurs éligibles (0–100)
     quorum_weighted_hint: Quel pourcentage du poids total des votes attribués doit être exprimé pour que le résultat soit valide ? Facultatif, laissez vide pour ne pas fixer de quorum.
+    quorum_operator: Règle de quorum
+    quorum_at_least: Au moins
+    quorum_more_than: Plus de
+    quorum_vote_weight_placeholder_gt: Pourcentage du poids des votes éligibles (0–99)
+    quorum_voters_placeholder_gt: Pourcentage d'électeurs éligibles (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Cette liste indique qui avait le droit de voter. Le statut de participation de chaque personne n'est affiché que lorsqu'au moins %{count} personnes ont voté.
     verify_participants: Vérifier les participants

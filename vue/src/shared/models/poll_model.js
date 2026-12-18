@@ -97,6 +97,8 @@ export default class PollModel extends BaseModel {
       anonymousBallotSubmitted: false,
       voterHasAccess: false,
       weightedVoting: false,
+      quorumPct: null,
+      quorumOperator: 'gte',
       scoresByOption: [],
       topicId: null,
       allowComments: true,

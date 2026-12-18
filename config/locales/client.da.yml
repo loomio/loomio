@@ -2584,6 +2584,8 @@ da:
     pct_of_eligible_vote_weight_must_participate: "%{pct}% af den stemmeberettigede stemmevægt skal deltage"
     pct_weighted_participation: "%{num} af %{total} stemmer afgivet (%{pct}% af den tildelte stemmevægt deltog)"
     pct_of_assigned_vote_weight_must_participate: "%{pct}% af den samlede tildelte stemmevægt skal deltage"
+    more_than_pct_of_eligible_vote_weight_must_participate: Mere end %{pct}% af den stemmeberettigede stemmevægt skal deltage
+    more_than_pct_of_eligible_voters_must_participate: Mere end %{pct}% af de stemmeberettigede skal deltage
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3128,6 +3130,11 @@ da:
     quorum_vote_weight_placeholder: Procentdel af stemmeberettiget stemmevægt (0–100)
     quorum_voters_placeholder: Procentdel af stemmeberettigede vælgere (0–100)
     quorum_weighted_hint: Hvor stor en procentdel af den samlede tildelte stemmevægt skal deltage, for at resultatet er gyldigt? Valgfrit, lad feltet stå tomt, hvis der ikke kræves kvorum.
+    quorum_operator: Kvorumregel
+    quorum_at_least: Mindst
+    quorum_more_than: Mere end
+    quorum_vote_weight_placeholder_gt: Procentdel af stemmeberettiget stemmevægt (0–99)
+    quorum_voters_placeholder_gt: Procentdel af stemmeberettigede vælgere (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Dette viser, hvem der var stemmeberettigede. Om hver person stemte, vises kun, når mindst %{count} personer har stemt.
     see_votes_if_quorum_reached: Hvis afstemningen er afsluttet, og kvorum er nået, kan du se, hvem der stemte

@@ -3063,6 +3063,11 @@ et:
     reminder_helptext: |
       Saada 24 tundi enne tähtaega teavitus „Peagi sulgemas“.
       See võib suurendada osalust ja anda inimestele võimaluse oma seisukoht üle vaadata.
+    quorum_operator: Kvoorumi reegel
+    quorum_at_least: Vähemalt
+    quorum_more_than: Üle
+    quorum_vote_weight_placeholder_gt: Protsent hääleõiguslikust hääle kaalust (0–99)
+    quorum_voters_placeholder_gt: Protsent hääleõiguslikest hääletajatest (0–99)
   poll_proposal_form:
     start_header: Alusta ettepanekut
     edit_header: Muuda ettepanekut
@@ -3172,6 +3177,8 @@ et:
     vote_short_of_quorum: "%{pct}% kvoorumi saavutamiseks on vaja veel 1 häält"
     votes_short_of_quorum: "%{pct}% kvoorumi saavutamiseks on vaja veel %{num} häält"
     quorum_reached: "%{pct}% kvoorum on saavutatud"
+    more_than_pct_of_eligible_vote_weight_must_participate: Osalema peab üle %{pct}% hääleõiguslikust hääle kaalust
+    more_than_pct_of_eligible_voters_must_participate: Osalema peab üle %{pct}% hääleõiguslikest hääletajatest
   poll_meeting_chart_panel:
     total: Kokku
   poll_remove_vote:

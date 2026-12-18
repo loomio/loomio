@@ -2597,6 +2597,8 @@ nl_NL:
     pct_of_eligible_vote_weight_must_participate: "%{pct}% van het stemgerechtigde stemgewicht moet deelnemen"
     pct_weighted_participation: "%{num} van %{total} stemmen uitgebracht (%{pct}% van het toegewezen stemgewicht heeft deelgenomen)"
     pct_of_assigned_vote_weight_must_participate: "%{pct}% van het totale toegewezen stemgewicht moet deelnemen"
+    more_than_pct_of_eligible_vote_weight_must_participate: Meer dan %{pct}% van het stemgerechtigde stemgewicht moet deelnemen
+    more_than_pct_of_eligible_voters_must_participate: Meer dan %{pct}% van de stemgerechtigde kiezers moet deelnemen
   poll_meeting_chart_panel:
     total: Totaal
   poll_remove_vote:
@@ -3143,6 +3145,11 @@ nl_NL:
     quorum_vote_weight_placeholder: Percentage van het stemgerechtigde stemgewicht (0–100)
     quorum_voters_placeholder: Percentage van de stemgerechtigde kiezers (0–100)
     quorum_weighted_hint: Welk percentage van het totale toegewezen stemgewicht moet deelnemen voor een geldig resultaat? Optioneel, laat leeg voor geen quorum.
+    quorum_operator: Quorumregel
+    quorum_at_least: Minimaal
+    quorum_more_than: Meer dan
+    quorum_vote_weight_placeholder_gt: Percentage van het stemgerechtigde stemgewicht (0–99)
+    quorum_voters_placeholder_gt: Percentage van de stemgerechtigde kiezers (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Dit laat zien wie stemgerechtigd was. Of elke persoon heeft gestemd, wordt alleen getoond wanneer minstens %{count} mensen hebben gestemd.
     see_votes_if_quorum_reached: Als de stemming is gesloten en het quorum is bereikt, ziet u wie er gestemd heeft.

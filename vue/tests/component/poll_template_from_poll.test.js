@@ -26,7 +26,7 @@ vi.mock('@/shared/services/app_config', () => ({default: {
   pollTypes: {proposal: {}, stv: {}},
   templateSettings: {
     poll_template: ['poll_type', 'title', 'details', 'details_format', 'anonymous', 'weighted_voting',
-      'hide_results', 'specified_voters_only', 'quorum_pct', 'stance_reason_required',
+      'hide_results', 'specified_voters_only', 'quorum_pct', 'quorum_operator', 'stance_reason_required',
       'notify_on_open', 'tags', 'poll_options', 'attachments_admin_only', 'stv_seats', 'stv_method', 'stv_quota'],
     poll_option: ['name', 'meaning', 'prompt', 'icon', 'priority', 'test_operator', 'test_percent', 'test_against']
   }
@@ -69,7 +69,7 @@ beforeEach(() => {
   source = new PollModel({id: 10, key: 'source', groupId: 7, topicId: 8, authorId: 1,
     title: 'Consent proposal', details: '<p>Proposed changes</p>', detailsFormat: 'html',
     openedAt: new Date(2026, 9, 20), closingAt: new Date(2026, 9, 23),
-    voteCountCast: 4, results: [{voter_ids: [5]}], quorumPct: 60, stvMethod: null, stvQuota: null,
+    voteCountCast: 4, results: [{voter_ids: [5]}], quorumPct: 60, quorumOperator: 'gt', stvMethod: null, stvQuota: null,
     tags: [],
     stanceReasonRequired: 'required_for_disagree_or_block'});
   source.group = () => group;
@@ -88,7 +88,7 @@ describe('saving a poll as a template', () => {
     const template = source.buildTemplate();
 
     expect(template).toMatchObject({groupId: 7, processName: source.title, title: source.title,
-      details: source.details, detailsFormat: 'html', quorumPct: 60,
+      details: source.details, detailsFormat: 'html', quorumPct: 60, quorumOperator: 'gt',
       stanceReasonRequired: source.stanceReasonRequired, defaultDurationInDays: 3,
       hideResults, allowComments: false, allowReactions: false, commentLengthMax: 300, attachmentsAdminOnly: true,
       tags: ['Bargaining']});
@@ -121,6 +121,7 @@ describe('saving a poll as a template', () => {
 
     expect(poll).toMatchObject({anonymous: true, hideResults: 'until_closed',
       stanceReasonRequired: 'disabled', pollTemplateId: 9, groupId: 7, attachmentsAdminOnly: true,
+      quorumPct: 60, quorumOperator: 'gt',
       openingAt: null, openedAt: null, anonymousBallotSubmitted: false, voteCountCast: 0});
     expect(poll.pollOptionsAttributes[0]).toMatchObject({meaning: options[0].meaning,
       prompt: options[0].prompt, testOperator: 'gte', testPercent: 80});

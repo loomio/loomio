@@ -56,6 +56,7 @@ export default class PollTemplateModel extends BaseModel {
       hideResults: 'off',
       position: 0,
       quorumPct: null,
+      quorumOperator: 'gte',
       outcomeStatement: null,
       outcomeStatementFormat: 'html',
       outcomeReviewDueInDays: null,

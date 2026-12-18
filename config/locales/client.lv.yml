@@ -3063,6 +3063,11 @@ lv:
     reminder_helptext: |
       Sūtīt paziņojumu «Drīz tiks slēgta» 24 stundas pirms termiņa.
       Tas var palielināt līdzdalību un dot iespēju pārdomāt savu nostāju.
+    quorum_operator: Kvoruma noteikums
+    quorum_at_least: Vismaz
+    quorum_more_than: Vairāk nekā
+    quorum_vote_weight_placeholder_gt: Procenti no balsstiesīgā balss svara (0–99)
+    quorum_voters_placeholder_gt: Procenti no balsstiesīgajiem balsotājiem (0–99)
   poll_proposal_form:
     start_header: Sākt priekšlikumu
     edit_header: Rediģēt priekšlikumu
@@ -3172,6 +3177,8 @@ lv:
     vote_short_of_quorum: Vajadzīga vēl 1 balss, lai sasniegtu %{pct}% kvorumu
     votes_short_of_quorum: Vajadzīgas vēl %{num} balsis, lai sasniegtu %{pct}% kvorumu
     quorum_reached: "%{pct}% kvorums ir sasniegts"
+    more_than_pct_of_eligible_vote_weight_must_participate: Jāpiedalās vairāk nekā %{pct}% no balsstiesīgā balss svara
+    more_than_pct_of_eligible_voters_must_participate: Jāpiedalās vairāk nekā %{pct}% no balsstiesīgajiem balsotājiem
   poll_meeting_chart_panel:
     total: Kopā
   poll_remove_vote:

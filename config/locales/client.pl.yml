@@ -2597,6 +2597,8 @@ pl:
     pct_of_eligible_vote_weight_must_participate: Oddane głosy muszą stanowić %{pct}% wagi głosów uprawnionych głosujących
     pct_weighted_participation: Oddano %{num} z %{total} głosów (%{pct}% przydzielonej wagi głosów)
     pct_of_assigned_vote_weight_must_participate: Oddane głosy muszą stanowić %{pct}% łącznej przydzielonej wagi głosów
+    more_than_pct_of_eligible_vote_weight_must_participate: Oddane głosy muszą stanowić ponad %{pct}% wagi głosów uprawnionych głosujących
+    more_than_pct_of_eligible_voters_must_participate: Ponad %{pct}% uprawnionych głosujących musi wziąć udział
   poll_meeting_chart_panel:
     total: W sumie
   poll_remove_vote:
@@ -3143,6 +3145,11 @@ pl:
     quorum_vote_weight_placeholder: Procent wagi głosów uprawnionych głosujących (0–100)
     quorum_voters_placeholder: Procent uprawnionych głosujących (0–100)
     quorum_weighted_hint: Jaki procent łącznej przydzielonej wagi głosów muszą stanowić oddane głosy, aby wynik był ważny? Opcjonalne, zostaw puste, jeśli nie wymagasz kworum.
+    quorum_operator: Zasada kworum
+    quorum_at_least: Co najmniej
+    quorum_more_than: Ponad
+    quorum_vote_weight_placeholder_gt: Procent wagi głosów uprawnionych głosujących (0–99)
+    quorum_voters_placeholder_gt: Procent uprawnionych głosujących (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Pokazuje, kto był uprawniony do głosowania. Informacja o tym, czy poszczególne osoby zagłosowały, jest wyświetlana tylko wtedy, gdy zagłosowały co najmniej %{count} osoby.
     see_votes_if_quorum_reached: Jeśli głosowanie zostało zamknięte i osiągnięto kworum, zobaczysz, kto oddał głos.

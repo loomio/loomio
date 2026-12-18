@@ -2591,6 +2591,8 @@ he:
     pct_of_eligible_vote_weight_must_participate: נדרשת השתתפות של %{pct}% ממשקל ההצבעה של בעלי זכות ההצבעה
     pct_weighted_participation: ניתנו %{num} מתוך %{total} קולות (השתתפו %{pct}% ממשקל ההצבעה שהוקצה)
     pct_of_assigned_vote_weight_must_participate: נדרשת השתתפות של %{pct}% מסך משקל ההצבעה שהוקצה
+    more_than_pct_of_eligible_vote_weight_must_participate: נדרשת השתתפות של יותר מ-%{pct}% ממשקל ההצבעה של בעלי זכות ההצבעה
+    more_than_pct_of_eligible_voters_must_participate: יותר מ-%{pct}% מהמצביעים בעלי זכות ההצבעה חייבים להשתתף
   poll_meeting_chart_panel:
     total: סך הכל
   poll_remove_vote:
@@ -3135,6 +3137,11 @@ he:
     quorum_vote_weight_placeholder: אחוז ממשקל ההצבעה של בעלי זכות ההצבעה (0–100)
     quorum_voters_placeholder: אחוז מבעלי זכות ההצבעה (0–100)
     quorum_weighted_hint: איזה אחוז מסך משקל ההצבעה שהוקצה צריך להשתתף כדי שהתוצאה תהיה תקפה? לא חובה, יש להשאיר ריק אם אין צורך במניין חוקי.
+    quorum_operator: כלל מניין
+    quorum_at_least: לפחות
+    quorum_more_than: מעל
+    quorum_vote_weight_placeholder_gt: אחוז ממשקל ההצבעה של בעלי זכות ההצבעה (0–99)
+    quorum_voters_placeholder_gt: אחוז מהמצביעים בעלי זכות ההצבעה (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: זה מראה מי היה זכאי להצביע. האם כל אדם הצביע מוצג רק לאחר שלפחות %{count} אנשים הצביעו.
     see_votes_if_quorum_reached: אם ההצבעה נסגרה והושג המניין החוקי, תראו מי הצביע.

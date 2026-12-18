@@ -2576,6 +2576,8 @@ hr:
     pct_of_eligible_vote_weight_must_participate: Mora sudjelovati %{pct}% težine glasova birača s pravom glasa
     pct_weighted_participation: Dano %{num} od %{total} glasova (sudjelovalo %{pct}% dodijeljene težine glasova)
     pct_of_assigned_vote_weight_must_participate: Mora sudjelovati %{pct}% ukupne dodijeljene težine glasova
+    more_than_pct_of_eligible_vote_weight_must_participate: Mora sudjelovati više od %{pct}% težine glasova birača s pravom glasa
+    more_than_pct_of_eligible_voters_must_participate: Više od %{pct}% birača s pravom glasa mora sudjelovati
   poll_meeting_chart_panel:
     total: Ukupno
   poll_remove_vote:
@@ -3117,6 +3119,11 @@ hr:
     quorum_vote_weight_placeholder: Postotak težine glasova birača s pravom glasa (0–100)
     quorum_voters_placeholder: Postotak birača s pravom glasa (0–100)
     quorum_weighted_hint: Koji postotak ukupne dodijeljene težine glasova mora sudjelovati da bi rezultat bio valjan? Neobavezno, ostavite prazno ako kvorum nije potreban.
+    quorum_operator: Pravilo kvoruma
+    quorum_at_least: Barem
+    quorum_more_than: Više od
+    quorum_vote_weight_placeholder_gt: Postotak težine glasova birača s pravom glasa (0–99)
+    quorum_voters_placeholder_gt: Postotak birača s pravom glasa (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Ovo pokazuje tko je imao pravo glasa. Je li svaka osoba glasala prikazuje se tek kada su glasale najmanje %{count} osobe.
     see_votes_if_quorum_reached: Ako je glasanje zatvoreno i postignut je kvorum, vidjet ćete tko je glasao.

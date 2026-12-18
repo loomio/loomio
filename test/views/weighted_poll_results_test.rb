@@ -109,8 +109,18 @@ class WeightedPollResultsTest < ActiveSupport::TestCase
     ]
     components.each do |component|
       output = ApplicationController.renderer.render(component, layout: false)
-      assert_includes output, '50% of eligible vote weight must participate'
+      assert_includes output, 'At least 50% of eligible vote weight must participate'
       assert_includes output.downcase, 'agree needs at least 60% of eligible vote weight'
+    end
+
+    poll.update!(quorum_operator: 'gt')
+    [
+      Views::NotificationMailer::Poll::Rules.new(poll: poll),
+      Views::Chatbot::Matrix::Rules.new(poll: poll),
+      Views::Chatbot::Markdown::Poll.new(topic_item: poll.created_topic_item, poll: poll, recipient: @voter)
+    ].each do |component|
+      output = ApplicationController.renderer.render(component, layout: false)
+      assert_includes output, 'More than 50% of eligible vote weight must participate'
     end
 
     components = [

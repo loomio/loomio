@@ -57,4 +57,20 @@ describe('weighted poll rules', () => {
     expect(wrapper.text()).toContain('poll_common_percent_voted.pct_vote_weight_participation');
     expect(wrapper.findComponent(CommonIcon).props('name')).toBe('mdiCheckboxBlankOutline');
   });
+
+  it.each([
+    [false, 'poll_common_percent_voted.more_than_pct_of_eligible_voters_must_participate'],
+    [true, 'poll_common_percent_voted.more_than_pct_of_eligible_vote_weight_must_participate']
+  ])('uses the strict more-than quorum label when weighted voting is %s', (weightedVoting, expectedKey) => {
+    const wrapper = shallowMount(ChartPanel, {
+      global,
+      props: {poll: {
+        id: 1, pollType: 'proposal', weightedVoting, quorumPct: 50, quorumOperator: 'gt',
+        quorumShortfall: 1, quorumReached: false, closingAt: '2026-10-30',
+        results: [], config: () => ({has_options: false}), showResults: () => true, isClosed: () => false
+      }}
+    });
+
+    expect(wrapper.text()).toContain(expectedKey);
+  });
 });

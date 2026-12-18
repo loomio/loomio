@@ -85,6 +85,7 @@ class PermittedParams < Struct.new(:params)
       :stv_method,
       :stv_quota,
       :quorum_pct,
+      :quorum_operator,
       :poll_template_id,
       :poll_template_key,
       :poll_options_attributes, {poll_options_attributes:

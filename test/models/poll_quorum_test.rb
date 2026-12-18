@@ -269,6 +269,129 @@ class PollQuorumTest < ActiveSupport::TestCase
     refute @poll.participation_status_visible?
   end
 
+  test 'more-than quorum requires strictly more than the configured share for unweighted polls' do
+    Stance.create!(poll: @poll, participant: users(:alien), weight: 1)
+    @poll.update!(weighted_voting: false, quorum_pct: 50, quorum_operator: 'gt')
+    @poll.update_counts!
+
+    assert_equal 4, @poll.vote_count_eligible
+    assert_equal 3, @poll.quorum_threshold
+    assert_equal 'poll_common_percent_voted.more_than_pct_of_eligible_voters_must_participate', @poll.quorum_requirement_key
+
+    cast(@stances[0])
+    cast(@stances[1])
+    assert_equal 50, @poll.participation_pct
+    assert_equal 1, @poll.quorum_shortfall
+    refute @poll.quorum_reached?, '50% participation does not satisfy > 50%'
+
+    cast(@stances[2])
+    assert_equal 0, @poll.quorum_shortfall
+    assert @poll.quorum_reached?
+
+    # Strict > 50% on large electorates differs from >= 51% (101 vs 102 of 200).
+    large = Poll.new(vote_count_eligible: 200, vote_count_uncast: 100, quorum_pct: 50, quorum_operator: 'gt')
+    assert_equal 101, large.quorum_threshold
+    refute large.quorum_reached?
+    large.vote_count_uncast = 99
+    assert large.quorum_reached?
+
+    # > 0% requires at least one vote; an empty electorate never reaches > quorum.
+    assert_equal 1, Poll.new(vote_count_eligible: 10, vote_count_uncast: 10, quorum_pct: 0, quorum_operator: 'gt').quorum_threshold
+    refute Poll.new(vote_count_eligible: 10, vote_count_uncast: 10, quorum_pct: 0, quorum_operator: 'gt').quorum_reached?
+    assert Poll.new(vote_count_eligible: 10, vote_count_uncast: 9, quorum_pct: 0, quorum_operator: 'gt').quorum_reached?
+    refute Poll.new(vote_count_eligible: 0, vote_count_uncast: 0, quorum_pct: 50, quorum_operator: 'gt').quorum_reached?
+  end
+
+  test 'more-than weighted quorum requires strictly more than the configured share' do
+    @poll.update!(quorum_pct: 50, quorum_operator: 'gt')
+    assert_equal BigDecimal('0.501'), @poll.quorum_threshold
+    assert_equal 'poll_common_percent_voted.more_than_pct_of_eligible_vote_weight_must_participate', @poll.quorum_requirement_key
+
+    cast(@stances[2])
+    assert_equal BigDecimal('0.001'), @poll.quorum_shortfall
+    refute @poll.quorum_reached?, 'exactly 50% weight does not satisfy > 50%'
+
+    @stances[2].update!(weight: '0.501')
+    assert @poll.quorum_reached?
+
+    # Non-terminating midpoint: 50% of 0.333 is 0.1665, so threshold is 0.167.
+    cast(@stances[0])
+    @stances[0].update!(weight: '0.166')
+    @stances[1].update!(weight: '0.167')
+    @stances[2].update!(weight: '0', cast_at: nil)
+    @poll.update_counts!
+    assert_equal BigDecimal('0.167'), @poll.quorum_threshold
+    refute @poll.quorum_reached?
+    @stances[0].update!(weight: '0.167')
+    @stances[1].update!(weight: '0.166')
+    assert @poll.quorum_reached?
+
+    # Zero assigned voting power cannot satisfy > 0%.
+    @stances.each { |stance| stance.update!(weight: 0) }
+    @poll.update!(quorum_pct: 0, quorum_operator: 'gt')
+    refute @poll.quorum_reached?
+  end
+
+  test 'more-than quorum applies to anonymous participation thresholds and respects open anonymity' do
+    poll = Poll.new(vote_count_eligible: 10, quorum_pct: 50, quorum_operator: 'gt')
+    assert_equal 6, poll.quorum_threshold
+    assert_equal 6, poll.participation_status_votes_required
+
+    anon = PollService.create(params: {
+      title: 'Anonymous strict quorum', poll_type: 'proposal', poll_option_names: %w[Agree Disagree],
+      group_id: groups(:group).id,
+      anonymous: true, quorum_pct: 50, quorum_operator: 'gt', specified_voters_only: true,
+      closing_at: 1.day.from_now, notify_on_open: false
+    }, actor: users(:admin))
+    PollService.invite(poll: anon, actor: users(:admin), params: {
+      recipient_user_ids: [users(:admin).id, users(:user).id, users(:member).id, users(:member_normal).id],
+      notify_recipients: false
+    })
+
+    payload = PollSerializer.new(anon.reload, scope: { exclude_types: [] }).as_json.fetch(:poll)
+    assert_equal 4, anon.vote_count_eligible
+    assert_equal 'gt', payload[:quorum_operator]
+    assert_equal 3, payload[:quorum_threshold]
+    assert_not payload.key?(:quorum_reached)
+    assert_not payload.key?(:quorum_shortfall)
+  end
+
+  test 'poll and poll template validate quorum_operator and reset it when quorum is cleared' do
+    [
+      @poll,
+      PollTemplate.new(
+        group: groups(:group), author: users(:admin), poll_type: 'proposal',
+        process_name: 'Strict quorum', process_subtitle: 'More than half', default_duration_in_days: 7
+      )
+    ].each do |record|
+      record.assign_attributes(quorum_pct: 100, quorum_operator: 'gt')
+      refute record.valid?, "#{record.class.name} must reject > 100%"
+      assert_includes record.errors.attribute_names, :quorum_pct
+
+      record.assign_attributes(quorum_pct: 99, quorum_operator: 'gt')
+      assert record.valid?, "#{record.class.name} must allow > 99%"
+
+      record.assign_attributes(quorum_pct: nil, quorum_operator: 'invalid')
+      refute record.valid?, "#{record.class.name} must reject unsupported operators even without quorum_pct"
+      assert_includes record.errors.attribute_names, :quorum_operator
+
+      record.assign_attributes(quorum_pct: 50, quorum_operator: 'gt')
+      record.save!
+      assert_equal 'gt', record.quorum_operator
+
+      record.update!(quorum_pct: nil)
+      assert_equal 'gte', record.quorum_operator
+    end
+
+    template = PollTemplate.create!(
+      group: groups(:group), author: users(:admin), poll_type: 'proposal',
+      process_name: 'Strict template', process_subtitle: 'More than half', default_duration_in_days: 7,
+      quorum_pct: 50, quorum_operator: 'gt'
+    )
+    exported = TemplateFileService.export(template: template).dig('loomio_template', 'template')
+    assert_equal 'gt', exported['quorum_operator']
+  end
+
   private
 
   def result_for(option)

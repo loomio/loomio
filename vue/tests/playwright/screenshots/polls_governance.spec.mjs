@@ -30,7 +30,7 @@ test('quorum_section', async ({ page, manual: screenshot }) => {
       width: 1200,
       height: 1400,
       scrollSelector: '.poll-common-form__quorum-title',
-      spotlight: spotlight(['.poll-common-form__quorum-title', '.poll-common-form__quorum-hint', '.poll-common-form__quorum', '.poll-common-form__quorum-tip'], 16, 16)
+      spotlight: spotlight(['.poll-common-form__quorum-title', '.poll-common-form__quorum-hint', '.poll-common-form__quorum-fields', '.poll-common-form__quorum-tip'], 16, 16)
     }
   );
 });
@@ -74,7 +74,7 @@ test('weighted_poll_setting', async ({ page, manual: screenshot }) => {
   await expect(page.locator('.poll-settings-weighted-voting')).toBeVisible();
   await screenshot.captureRegion(
     'polls/weighted_voting/poll-setting',
-    ['.poll-common-form__more-settings', '.poll-common-form__quorum + .text-body-medium'],
+    ['.poll-common-form__more-settings', '.poll-common-form__quorum-tip'],
     {
       padding: 16,
       width: 1200,

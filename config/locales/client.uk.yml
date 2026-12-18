@@ -2600,6 +2600,8 @@ uk:
     pct_of_eligible_vote_weight_must_participate: Має бути віддано %{pct}% ваги голосу виборців із правом голосу
     pct_weighted_participation: Віддано %{num} із %{total} голосів (віддано %{pct}% призначеної ваги голосу)
     pct_of_assigned_vote_weight_must_participate: Має бути віддано %{pct}% загальної призначеної ваги голосу
+    more_than_pct_of_eligible_vote_weight_must_participate: Має бути віддано більше ніж %{pct}% ваги голосу виборців із правом голосу
+    more_than_pct_of_eligible_voters_must_participate: Більше ніж %{pct}% виборців, які мають право голосу, повинні взяти участь
   poll_meeting_chart_panel:
     total: Разом
   poll_remove_vote:
@@ -3146,6 +3148,11 @@ uk:
     quorum_vote_weight_placeholder: Відсоток ваги голосу виборців із правом голосу (0–100)
     quorum_voters_placeholder: Відсоток виборців із правом голосу (0–100)
     quorum_weighted_hint: Який відсоток загальної призначеної ваги голосу має бути віддано, щоб результат був дійсним? Необов’язково, залиште поле порожнім, якщо кворум не потрібен.
+    quorum_operator: Правило кворуму
+    quorum_at_least: Щонайменше
+    quorum_more_than: Більше ніж
+    quorum_vote_weight_placeholder_gt: Відсоток ваги голосу виборців із правом голосу (0–99)
+    quorum_voters_placeholder_gt: Відсоток виборців із правом голосу (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Тут показано, хто мав право голосувати. Інформація про те, чи проголосувала кожна людина, відображається лише після того, як проголосують щонайменше %{count} людини.
     see_votes_if_quorum_reached: Якщо голосування завершено і досягнуто кворуму, ви побачите, хто проголосував.

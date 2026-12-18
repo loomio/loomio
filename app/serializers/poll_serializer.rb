@@ -68,6 +68,7 @@ class PollSerializer < ApplicationSerializer
              :poll_template_id,
              :poll_template_key,
              :quorum_pct,
+             :quorum_operator,
              :quorum_reached,
              :quorum_threshold,
              :quorum_shortfall,

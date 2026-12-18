@@ -2572,6 +2572,8 @@ ro:
     pct_of_eligible_vote_weight_must_participate: Trebuie exprimat %{pct}% din ponderea voturilor eligibile
     pct_weighted_participation: "%{num} din %{total} voturi exprimate (%{pct}% din ponderea alocată a voturilor a fost exprimată)"
     pct_of_assigned_vote_weight_must_participate: Trebuie exprimat %{pct}% din ponderea totală alocată a voturilor
+    more_than_pct_of_eligible_vote_weight_must_participate: Trebuie exprimat mai mult de %{pct}% din ponderea voturilor eligibile
+    more_than_pct_of_eligible_voters_must_participate: Mai mult de %{pct}% dintre alegătorii eligibili trebuie să participe
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3116,6 +3118,11 @@ ro:
     quorum_vote_weight_placeholder: Procent din ponderea voturilor eligibile (0–100)
     quorum_voters_placeholder: Procent din alegătorii eligibili (0–100)
     quorum_weighted_hint: Ce procent din ponderea totală alocată a voturilor trebuie exprimat pentru ca rezultatul să fie valid? Opțional, lasă necompletat pentru a nu cere cvorum.
+    quorum_operator: Regulă de cvorum
+    quorum_at_least: Cel puțin
+    quorum_more_than: Mai mult de
+    quorum_vote_weight_placeholder_gt: Procent din ponderea voturilor eligibile (0–99)
+    quorum_voters_placeholder_gt: Procent din alegătorii eligibili (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Aceasta arată cine a avut drept de vot. Informația despre participarea fiecărei persoane este afișată numai după ce au votat cel puțin %{count} persoane.
     see_votes_if_quorum_reached: Dacă votarea s-a închis și s-a atins cvorumul, veți vedea cine a votat.

@@ -14,6 +14,7 @@ class DemoGroupTemplateService
     stv_quota
     stv_seats
     quorum_pct
+    quorum_operator
     hide_results
   ].freeze
 

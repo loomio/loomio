@@ -4,6 +4,7 @@ class Poll < ApplicationRecord
   include LocksTopicsForCounts
   PARTICIPATION_STATUS_VOTES_MIN = 3
   RESULT_VOTER_IDS_MAX = 50
+  QUORUM_OPERATORS = %w[gte gt].freeze
   TOPIC_WRITE_LOCK_ATTRIBUTES = %w[
     topic_id opened_at closed_at discarded_at anonymous poll_type hide_results
   ].freeze
@@ -238,6 +239,10 @@ class Poll < ApplicationRecord
 
   before_validation :clamp_choice_count_min
   normalizes :quorum_pct, with: ->(v) { v.nil? ? nil : [ [ v, 0 ].max, 100 ].min }
+  normalizes :quorum_operator, with: ->(v) { v.presence || 'gte' }
+  before_validation :reset_quorum_operator_without_quorum
+  validates :quorum_operator, inclusion: { in: QUORUM_OPERATORS }
+  validate :quorum_gt_below_100
   validate :closes_in_future
   validate :opening_at_before_closing_at
   validate :configuration_changes_are_allowed
@@ -271,6 +276,7 @@ class Poll < ApplicationRecord
     :hide_results,
     :opening_at,
     :quorum_pct,
+    :quorum_operator,
     :agree_target,
     :choice_count_min,
     :choice_count_max,
@@ -697,13 +703,18 @@ class Poll < ApplicationRecord
 
     total = weighted_voting? ? (vote_weight_eligible || self.vote_weight_eligible) : vote_count_eligible
     required = quorum_pct.to_d / 100 * total
-    weighted_voting? ? required.ceil(3) : required.ceil
+    if quorum_operator == 'gt'
+      # Weights are stored to 3 decimal places, so the smallest value strictly above required is +0.001.
+      weighted_voting? ? required.floor(3) + BigDecimal('0.001') : required.floor + 1
+    else
+      weighted_voting? ? required.ceil(3) : required.ceil
+    end
   end
 
   def quorum_reached?(vote_weight_eligible: nil, vote_weight_cast: nil)
     return false if quorum_pct.nil?
     vote_weight_eligible ||= self.vote_weight_eligible if weighted_voting?
-    return false if weighted_voting? && quorum_pct.positive? && vote_weight_eligible.zero?
+    return false if weighted_voting? && vote_weight_eligible.zero? && (quorum_pct.positive? || quorum_operator == 'gt')
 
     quorum_shortfall(vote_weight_eligible: vote_weight_eligible, vote_weight_cast: vote_weight_cast) <= 0
   end
@@ -733,10 +744,11 @@ class Poll < ApplicationRecord
   end
 
   def quorum_requirement_key
+    prefix = quorum_operator == 'gt' ? 'more_than_pct' : 'pct'
     if weighted_voting?
-      'poll_common_percent_voted.pct_of_eligible_vote_weight_must_participate'
+      "poll_common_percent_voted.#{prefix}_of_eligible_vote_weight_must_participate"
     else
-      'poll_common_percent_voted.pct_of_eligible_voters_must_participate'
+      "poll_common_percent_voted.#{prefix}_of_eligible_voters_must_participate"
     end
   end
 
@@ -1027,6 +1039,14 @@ class Poll < ApplicationRecord
     if self[:choice_count_min] > poll_option_count
       self.choice_count_min = poll_option_count
     end
+  end
+
+  def reset_quorum_operator_without_quorum
+    self.quorum_operator = 'gte' if quorum_pct.nil? && QUORUM_OPERATORS.include?(quorum_operator)
+  end
+
+  def quorum_gt_below_100
+    errors.add(:quorum_pct, :less_than, count: 100) if quorum_operator == 'gt' && quorum_pct.present? && quorum_pct >= 100
   end
 
   def poll_option_count

@@ -2583,6 +2583,8 @@ hu:
     pct_of_eligible_vote_weight_must_participate: A jogosultak szavazati súlyának %{pct}%-a szükséges a részvételhez
     pct_weighted_participation: "%{total} szavazatból %{num} leadva (a kiosztott szavazati súly %{pct}%-a vett részt)"
     pct_of_assigned_vote_weight_must_participate: Az összes kiosztott szavazati súly %{pct}%-a szükséges a részvételhez
+    more_than_pct_of_eligible_vote_weight_must_participate: A jogosult szavazati súly több mint %{pct}%-ának kell részt vennie
+    more_than_pct_of_eligible_voters_must_participate: A jogosult szavazók több mint %{pct}%-ának kell részt vennie
   poll_meeting_chart_panel:
     total: Összesen
   poll_remove_vote:
@@ -3127,6 +3129,11 @@ hu:
     quorum_vote_weight_placeholder: A jogosultak szavazati súlyának százaléka (0–100)
     quorum_voters_placeholder: A jogosult szavazók százaléka (0–100)
     quorum_weighted_hint: Az összes kiosztott szavazati súly hány százaléka szükséges az érvényes eredményhez? Nem kötelező, hagyd üresen, ha nincs határozatképességi küszöb.
+    quorum_operator: Határozatképességi szabály
+    quorum_at_least: Legalább
+    quorum_more_than: Több mint
+    quorum_vote_weight_placeholder_gt: A jogosult szavazati súly százaléka (0–99)
+    quorum_voters_placeholder_gt: A jogosult szavazók százaléka (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Ez megmutatja, hogy ki volt jogosult szavazni. Az, hogy egyes személyek szavaztak-e, csak akkor jelenik meg, ha legalább %{count} ember szavazott.
     see_votes_if_quorum_reached: Ha a szavazás lezárult és létrejött a határozatképző létszám, akkor láthatja, hogy kik szavaztak.

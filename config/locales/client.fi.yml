@@ -2572,6 +2572,8 @@ fi:
     pct_of_eligible_vote_weight_must_participate: "%{pct}% äänioikeutettujen äänipainosta on käytettävä"
     pct_weighted_participation: "%{num}/%{total} ääntä annettu (%{pct}% jaetusta äänipainosta käytetty)"
     pct_of_assigned_vote_weight_must_participate: "%{pct}% jaetusta kokonaisäänipainosta on käytettävä"
+    more_than_pct_of_eligible_vote_weight_must_participate: Yli %{pct}% äänioikeutettujen äänipainosta on käytettävä
+    more_than_pct_of_eligible_voters_must_participate: Yli %{pct}% äänioikeutetuista on osallistuttava
   poll_meeting_chart_panel:
     total: Kaikki yhteensä
   poll_remove_vote:
@@ -3116,6 +3118,11 @@ fi:
     quorum_vote_weight_placeholder: Osuus äänioikeutettujen äänipainosta (0–100)
     quorum_voters_placeholder: Osuus äänioikeutetuista (0–100)
     quorum_weighted_hint: Kuinka suuri osuus jaetusta kokonaisäänipainosta on käytettävä, jotta tulos on pätevä? Valinnainen, jätä tyhjäksi, jos päätösvaltaisuutta ei vaadita.
+    quorum_operator: Päätösvaltaisuussääntö
+    quorum_at_least: Vähintään
+    quorum_more_than: Yli
+    quorum_vote_weight_placeholder_gt: Prosenttia äänioikeutettujen äänipainosta (0–99)
+    quorum_voters_placeholder_gt: Prosenttia äänioikeutetuista (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Tämä näyttää, ketkä olivat äänioikeutettuja. Se, äänestikö kukin henkilö, näytetään vasta, kun vähintään %{count} henkilöä on äänestänyt.
     see_votes_if_quorum_reached: Jos äänestys on päättynyt ja päätösvaltainen määrä on saavutettu, näet ketkä äänestivät.

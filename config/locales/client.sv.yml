@@ -2580,6 +2580,8 @@ sv:
     pct_of_eligible_vote_weight_must_participate: "%{pct}% av de röstberättigades röstvikt måste delta"
     pct_weighted_participation: "%{num} av %{total} röster avgivna (%{pct}% av den tilldelade röstvikten deltog)"
     pct_of_assigned_vote_weight_must_participate: "%{pct}% av den totala tilldelade röstvikten måste delta"
+    more_than_pct_of_eligible_vote_weight_must_participate: Mer än %{pct}% av de röstberättigades röstvikt måste delta
+    more_than_pct_of_eligible_voters_must_participate: Mer än %{pct}% av de röstberättigade måste delta
   poll_meeting_chart_panel:
     total: Totalt
   poll_remove_vote:
@@ -3124,6 +3126,11 @@ sv:
     quorum_vote_weight_placeholder: Andel av de röstberättigades röstvikt (0–100)
     quorum_voters_placeholder: Andel av de röstberättigade väljarna (0–100)
     quorum_weighted_hint: Hur stor andel av den totala tilldelade röstvikten måste delta för att resultatet ska vara giltigt? Valfritt, lämna tomt för inget kvorum.
+    quorum_operator: Kvorumregel
+    quorum_at_least: Minst
+    quorum_more_than: Mer än
+    quorum_vote_weight_placeholder_gt: Procent av de röstberättigades röstvikt (0–99)
+    quorum_voters_placeholder_gt: Procent av de röstberättigade (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Detta visar vilka som var röstberättigade. Om varje person har röstat visas endast när minst %{count} personer har röstat.
     see_votes_if_quorum_reached: Om omröstningen har avslutats och beslutsmässighet uppnåtts ser du vem som avgav en röst.

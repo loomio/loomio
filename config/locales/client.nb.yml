@@ -3063,6 +3063,11 @@ nb:
     reminder_helptext: |
       Send et 'Lukkes snart'-varsel 24 timer før fristen.
       Dette kan øke deltakelsen og gi folk mulighet til å revurdere standpunktet sitt.
+    quorum_operator: Kvorumregel
+    quorum_at_least: Minst
+    quorum_more_than: Mer enn
+    quorum_vote_weight_placeholder_gt: Prosent av stemmeberettiget stemmevekt (0–99)
+    quorum_voters_placeholder_gt: Prosent av stemmeberettigede velgere (0–99)
   poll_proposal_form:
     start_header: Start forslag
     edit_header: Rediger forslag
@@ -3172,6 +3177,8 @@ nb:
     vote_short_of_quorum: 1 stemme til trengs for å nå kvorum på %{pct}%
     votes_short_of_quorum: "%{num} stemmer til trengs for å nå kvorum på %{pct}%"
     quorum_reached: Kvorum på %{pct}% er nådd
+    more_than_pct_of_eligible_vote_weight_must_participate: Mer enn %{pct}% av stemmeberettiget stemmevekt må delta
+    more_than_pct_of_eligible_voters_must_participate: Mer enn %{pct}% av stemmeberettigede velgere må delta
   poll_meeting_chart_panel:
     total: Totalt
   poll_remove_vote:

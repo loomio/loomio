@@ -2618,6 +2618,8 @@ pt_BR:
     pct_of_eligible_vote_weight_must_participate: "%{pct}% do peso dos votos elegíveis deve participar"
     pct_weighted_participation: "%{num} de %{total} votos emitidos (%{pct}% do peso atribuído aos votos participou)"
     pct_of_assigned_vote_weight_must_participate: "%{pct}% do peso total atribuído aos votos deve participar"
+    more_than_pct_of_eligible_vote_weight_must_participate: Mais de %{pct}% do peso dos votos elegíveis deve participar
+    more_than_pct_of_eligible_voters_must_participate: Mais de %{pct}% dos eleitores elegíveis devem participar
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3161,6 +3163,11 @@ pt_BR:
     quorum_vote_weight_placeholder: Porcentagem do peso dos votos elegíveis (0–100)
     quorum_voters_placeholder: Porcentagem de eleitores elegíveis (0–100)
     quorum_weighted_hint: Qual porcentagem do peso total atribuído aos votos deve participar para o resultado ser válido? Opcional, deixe em branco para não exigir quórum.
+    quorum_operator: Regra de quórum
+    quorum_at_least: Pelo menos
+    quorum_more_than: Mais de
+    quorum_vote_weight_placeholder_gt: Porcentagem do peso dos votos elegíveis (0–99)
+    quorum_voters_placeholder_gt: Porcentagem de eleitores elegíveis (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Isso mostra quem tinha direito a voto. A informação sobre se cada pessoa votou só é exibida quando pelo menos %{count} pessoas tiverem votado.
     see_votes_if_quorum_reached: Se a votação for encerrada e o quórum for atingido, você verá quem votou.

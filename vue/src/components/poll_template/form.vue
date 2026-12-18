@@ -219,6 +219,20 @@ export default {
       return pollReminderItems(this.$t);
     },
 
+    quorumOperatorItems() {
+      return [
+        { title: this.$t('poll_common_form.quorum_at_least'), value: 'gte' },
+        { title: this.$t('poll_common_form.quorum_more_than'), value: 'gt' }
+      ];
+    },
+
+    quorumPlaceholderKey() {
+      const suffix = this.pollTemplate.quorumOperator === 'gt' ? '_gt' : '';
+      return this.pollTemplate.weightedVoting
+        ? `poll_common_form.quorum_vote_weight_placeholder${suffix}`
+        : `poll_common_form.quorum_voters_placeholder${suffix}`;
+    },
+
     optionFormat() { return this.pollTemplate.pollOptionNameFormat; },
     hasOptionIcon() { return this.pollTemplate.config().has_option_icon; },
     i18nItems() {
@@ -495,18 +509,30 @@ export default {
           v-divider.mb-4
           .poll-common-form__quorum-title.text-body-large.pb-2 {{ t('poll_common_form.quorum') }}
           .text-body-medium.pb-4.text-medium-emphasis {{ t(pollTemplate.weightedVoting ? 'poll_common_form.quorum_vote_weight_hint' : 'poll_common_form.quorum_hint') }}
-          v-number-input.poll-common-form__quorum.mb-4(
-            v-model="pollTemplate.quorumPct"
-            :label="t('poll_common_form.quorum')"
-            :placeholder="t(pollTemplate.weightedVoting ? 'poll_common_form.quorum_vote_weight_placeholder' : 'poll_common_form.quorum_voters_placeholder')"
-            :min="0"
-            :max="100"
-            autocomplete="off"
-            control-variant="hidden"
-          )
-            template(v-slot:append-inner)
-              span.mr-4 %
-          .text-body-medium.mt-n4.pb-4.font-italic.text-medium-emphasis(
+          .poll-common-form__quorum-fields.d-flex.flex-column.flex-sm-row.ga-4.mb-4
+            v-select.poll-common-form__quorum-operator(
+              v-model="pollTemplate.quorumOperator"
+              :items="quorumOperatorItems"
+              :label="t('poll_common_form.quorum_operator')"
+              :rules="validate('quorumOperator')"
+              style="flex: 0 1 180px"
+              hide-details="auto"
+            )
+            v-number-input.poll-common-form__quorum(
+              v-model="pollTemplate.quorumPct"
+              :label="t('poll_common_form.quorum')"
+              :placeholder="t(quorumPlaceholderKey)"
+              :min="0"
+              :max="pollTemplate.quorumOperator === 'gt' ? 99 : 100"
+              :rules="validate('quorumPct')"
+              autocomplete="off"
+              control-variant="hidden"
+              style="flex: 1 1 auto"
+              hide-details="auto"
+            )
+              template(v-slot:append-inner)
+                span.mr-4 %
+          .poll-common-form__quorum-tip.text-body-medium.pb-4.font-italic.text-medium-emphasis(
             v-if="pollTemplate.quorumPct && pollTemplate.config().allow_vote_share_requirement"
           ) {{ t('poll_common_form.quorum_tip_vote_share_requirement') }}
 

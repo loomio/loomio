@@ -328,7 +328,7 @@ class Dev::PollsController < Dev::ScenariosController
           poll_type details details_format chart_type score_min score_max choice_count_min
           choice_count_max points_per_voter limit_reason_length stance_reason_required
           notify_on_closing_soon notify_on_open reason_prompt process_name process_subtitle
-          poll_option_name_format shuffle_options show_none_of_the_above hide_results quorum_pct
+          poll_option_name_format shuffle_options show_none_of_the_above hide_results quorum_pct quorum_operator
           tags default_duration_in_days
         ]).symbolize_keys.merge(
           group_id: group.id, private: true, title: title, poll_template_key: template.key,

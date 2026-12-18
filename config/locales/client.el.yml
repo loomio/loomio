@@ -2572,6 +2572,8 @@ el:
     pct_of_eligible_vote_weight_must_participate: Πρέπει να συμμετέχει το %{pct}% του βάρους ψήφου των επιλέξιμων ψηφοφόρων
     pct_weighted_participation: Κατατέθηκαν %{num} από %{total} ψήφους (συμμετείχε το %{pct}% του βάρους ψήφου που ανατέθηκε)
     pct_of_assigned_vote_weight_must_participate: Πρέπει να συμμετέχει το %{pct}% του συνολικού βάρους ψήφου που ανατέθηκε
+    more_than_pct_of_eligible_vote_weight_must_participate: Πρέπει να συμμετέχει πάνω από το %{pct}% του βάρους ψήφου των επιλέξιμων ψηφοφόρων
+    more_than_pct_of_eligible_voters_must_participate: Πάνω από το %{pct}% των επιλέξιμων ψηφοφόρων πρέπει να συμμετάσχουν
   poll_meeting_chart_panel:
     total: Σύνολο
   poll_remove_vote:
@@ -3116,6 +3118,11 @@ el:
     quorum_vote_weight_placeholder: Ποσοστό βάρους ψήφου επιλέξιμων ψηφοφόρων (0–100)
     quorum_voters_placeholder: Ποσοστό επιλέξιμων ψηφοφόρων (0–100)
     quorum_weighted_hint: Τι ποσοστό του συνολικού βάρους ψήφου που ανατέθηκε πρέπει να συμμετέχει για να είναι έγκυρο το αποτέλεσμα; Προαιρετικό, αφήστε το κενό αν δεν απαιτείται απαρτία.
+    quorum_operator: Κανόνας απαρτίας
+    quorum_at_least: Τουλάχιστον
+    quorum_more_than: Πάνω από
+    quorum_vote_weight_placeholder_gt: Ποσοστό επιλέξιμου βάρους ψήφου (0–99)
+    quorum_voters_placeholder_gt: Ποσοστό επιλέξιμων ψηφοφόρων (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Αυτό δείχνει ποιος είχε δικαίωμα ψήφου. Το αν ψήφισε κάθε άτομο εμφανίζεται μόνο όταν έχουν ψηφίσει τουλάχιστον %{count} άτομα.
     see_votes_if_quorum_reached: Εάν η ψηφοφορία έχει ολοκληρωθεί και έχει επιτευχθεί απαρτία, θα δείτε ποιος ψήφισε.

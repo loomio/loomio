@@ -2973,9 +2973,14 @@ en:
     member_vote_weights_hint: Voters without a current group membership get a vote weight of 1
     anonymous_votes_are_stored_separately_from_voter_identities_description: Anonymous votes are stored separately from voter identities. Results appear after voting closes. Voters cannot add reasons, review their vote after submitting it, or change their vote
     quorum: Quorum
+    quorum_operator: Quorum rule
+    quorum_at_least: At least
+    quorum_more_than: More than
     quorum_vote_weight_hint: What percentage of eligible vote weight must participate for the result to be valid? Optional, leave blank for no quorum.
     quorum_vote_weight_placeholder: Percentage of eligible vote weight (0–100)
+    quorum_vote_weight_placeholder_gt: Percentage of eligible vote weight (0–99)
     quorum_voters_placeholder: Percentage of eligible voters (0–100)
+    quorum_voters_placeholder_gt: Percentage of eligible voters (0–99)
     quorum_weighted_hint: What percentage of the total assigned vote weight must participate for the result to be valid? Optional, leave blank for no quorum.
     participation_quorum: Participation quorum
     quorum_hint: What percentage of voters must participate for the result to be valid? Optional, leave blank for no quorum.
@@ -3198,10 +3203,12 @@ en:
     'no': 'No'
   poll_common_percent_voted:
     pct_vote_weight_participation: "%{num} of %{total} votes cast (%{pct}% of vote weight)"
-    pct_of_eligible_vote_weight_must_participate: "%{pct}% of eligible vote weight must participate"
+    pct_of_eligible_vote_weight_must_participate: "At least %{pct}% of eligible vote weight must participate"
+    more_than_pct_of_eligible_vote_weight_must_participate: "More than %{pct}% of eligible vote weight must participate"
     pct_weighted_participation: "%{num} of %{total} votes cast (%{pct}% of assigned vote weight participated)"
     pct_of_assigned_vote_weight_must_participate: "%{pct}% of the total assigned vote weight must participate"
-    pct_of_eligible_voters_must_participate: "%{pct}% of eligible voters must participate"
+    pct_of_eligible_voters_must_participate: "At least %{pct}% of eligible voters must participate"
+    more_than_pct_of_eligible_voters_must_participate: "More than %{pct}% of eligible voters must participate"
     pct_participation: "%{num} of %{total} votes cast (%{pct}% participation)"
     vote_short_of_quorum: "1 more vote needed to reach quorum of %{pct}%"
     votes_short_of_quorum: "%{num} more votes needed to reach quorum of %{pct}%"

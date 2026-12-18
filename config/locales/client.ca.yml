@@ -43,7 +43,7 @@ ca:
     progress_label: "{done} de {total} completats"
     task_placeholder: Afegeix un element ({'@'}menció per assignar, AAAA-MM-DD per a un recordatori)
     set_reminder: Defineix un recordatori
-    reminder_date_tooltip: "S'enviarà un recordatori en aquesta data a totes les persones assignades"
+    reminder_date_tooltip: S'enviarà un recordatori en aquesta data a totes les persones assignades
   templates:
     template_gallery: Galeria de plantilles
     title_template: Plantilla %{title}
@@ -2597,6 +2597,8 @@ ca:
     pct_of_eligible_vote_weight_must_participate: Ha de participar el %{pct}% del pes del vot amb dret a vot
     pct_weighted_participation: "%{num} de %{total} vots emesos (ha participat el %{pct}% del pes del vot assignat)"
     pct_of_assigned_vote_weight_must_participate: Ha de participar el %{pct}% del pes total del vot assignat
+    more_than_pct_of_eligible_vote_weight_must_participate: Ha de participar més del %{pct}% del pes del vot amb dret a vot
+    more_than_pct_of_eligible_voters_must_participate: Més del %{pct}% dels votants amb dret a vot han de participar
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3143,6 +3145,11 @@ ca:
     quorum_vote_weight_placeholder: Percentatge del pes del vot amb dret a vot (0–100)
     quorum_voters_placeholder: Percentatge de votants amb dret a vot (0–100)
     quorum_weighted_hint: Quin percentatge del pes total del vot assignat ha de participar perquè el resultat sigui vàlid? Opcional, deixa-ho en blanc si no cal quòrum.
+    quorum_operator: Regla de quòrum
+    quorum_at_least: Com a mínim
+    quorum_more_than: Més de
+    quorum_vote_weight_placeholder_gt: Percentatge del pes del vot amb dret a vot (0–99)
+    quorum_voters_placeholder_gt: Percentatge de votants amb dret a vot (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Això mostra qui tenia dret a votar. Només es mostra si cada persona ha votat quan almenys %{count} persones han votat.
     see_votes_if_quorum_reached: Si la votació s'ha tancat i s'ha arribat al quòrum, veureu qui ha votat.

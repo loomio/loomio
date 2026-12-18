@@ -3063,6 +3063,11 @@ lt:
     reminder_helptext: |
       Išsiųsti pranešimą „Greitai uždaroma“ likus 24 valandoms iki termino.
       Tai gali padidinti dalyvavimą ir suteikti žmonėms galimybę persvarstyti savo poziciją.
+    quorum_operator: Kvorumo taisyklė
+    quorum_at_least: Bent
+    quorum_more_than: Daugiau nei
+    quorum_vote_weight_placeholder_gt: Teisę balsuoti turinčių balsų svorio procentas (0–99)
+    quorum_voters_placeholder_gt: Teisę balsuoti turinčių balsuotojų procentas (0–99)
   poll_proposal_form:
     start_header: Pradėti pasiūlymą
     edit_header: Redaguoti pasiūlymą
@@ -3172,6 +3177,8 @@ lt:
     vote_short_of_quorum: Iki %{pct}% kvorumo trūksta dar 1 balso
     votes_short_of_quorum: Iki %{pct}% kvorumo trūksta dar %{num} balsų
     quorum_reached: "%{pct}% kvorumas pasiektas"
+    more_than_pct_of_eligible_vote_weight_must_participate: Turi dalyvauti daugiau nei %{pct}% teisę balsuoti turinčių balsų svorio
+    more_than_pct_of_eligible_voters_must_participate: Turi dalyvauti daugiau nei %{pct}% teisę balsuoti turinčių balsuotojų
   poll_meeting_chart_panel:
     total: Iš viso
   poll_remove_vote:

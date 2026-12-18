@@ -35,6 +35,12 @@ export default {
     participationPct() {
       if (!this.poll.weightedVoting || this.participationWeighted) return this.poll.participationPct;
       return this.poll.voteCountEligible > 0 ? Math.floor(this.poll.voteCountCast / this.poll.voteCountEligible * 100) : 0;
+    },
+    quorumRequirementKey() {
+      const prefix = this.poll.quorumOperator === 'gt' ? 'more_than_pct' : 'pct';
+      return this.poll.weightedVoting
+        ? `poll_common_percent_voted.${prefix}_of_eligible_vote_weight_must_participate`
+        : `poll_common_percent_voted.${prefix}_of_eligible_voters_must_participate`;
     }
   },
 
@@ -74,7 +80,7 @@ export default {
             :name="poll.quorumReached ? 'mdiCheckboxMarkedOutline' : 'mdiCheckboxBlankOutline'"
             :color="poll.quorumReached ? 'success' : (poll.isClosed() ? 'error' : undefined)"
           )
-          span {{ t(poll.weightedVoting ? 'poll_common_percent_voted.pct_of_eligible_vote_weight_must_participate' : 'poll_common_percent_voted.pct_of_eligible_voters_must_participate', {pct: poll.quorumPct}) }}
+          span {{ t(quorumRequirementKey, {pct: poll.quorumPct}) }}
         li.text-medium-emphasis.d-flex.align-center(v-for="option in poll.results.filter(option => option.test_operator)")
           common-icon.mr-1(
             :name="option.test_result ? 'mdiCheckboxMarkedOutline' : 'mdiCheckboxBlankOutline'"

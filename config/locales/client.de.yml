@@ -2605,6 +2605,8 @@ de:
     pct_of_eligible_vote_weight_must_participate: "%{pct}% des Stimmgewichts der Stimmberechtigten müssen abgegeben werden"
     pct_weighted_participation: "%{num} von %{total} Stimmen abgegeben (%{pct}% des zugewiesenen Stimmgewichts abgegeben)"
     pct_of_assigned_vote_weight_must_participate: "%{pct}% des gesamten zugewiesenen Stimmgewichts müssen abgegeben werden"
+    more_than_pct_of_eligible_vote_weight_must_participate: Mehr als %{pct}% des Stimmgewichts der Stimmberechtigten müssen abgegeben werden
+    more_than_pct_of_eligible_voters_must_participate: Mehr als %{pct}% der Stimmberechtigten müssen teilnehmen
   poll_meeting_chart_panel:
     total: Gesamt
   poll_remove_vote:
@@ -3151,6 +3153,11 @@ de:
     quorum_vote_weight_placeholder: Prozent des Stimmgewichts der Stimmberechtigten (0–100)
     quorum_voters_placeholder: Prozent der Stimmberechtigten (0–100)
     quorum_weighted_hint: Wie viel Prozent des gesamten zugewiesenen Stimmgewichts müssen abgegeben werden, damit das Ergebnis gültig ist? Optional, lass das Feld leer, wenn kein Quorum gelten soll.
+    quorum_operator: Quorum-Regel
+    quorum_at_least: Mindestens
+    quorum_more_than: Mehr als
+    quorum_vote_weight_placeholder_gt: Prozent des Stimmgewichts der Stimmberechtigten (0–99)
+    quorum_voters_placeholder_gt: Prozent der Stimmberechtigten (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Hier wird angezeigt, wer teilnahmeberechtigt war. Ob die einzelnen Personen abgestimmt haben, wird nur angezeigt, wenn mindestens %{count} Personen abgestimmt haben.
     see_votes_if_quorum_reached: Wenn die Abstimmung beendet ist und das Quorum erreicht ist, siehst du, wer seine Stimme abgegeben hat.

@@ -52,8 +52,8 @@ class PaperTrailColumnsTest < ActiveSupport::TestCase
       derived: %w[content_locale key link_previews position],
       structure: %w[author_id hider_id discarded_by public],
       settings: %w[agree_target allow_comments allow_reactions outcome_review_due_in_days outcome_statement
-                   outcome_statement_format poll_option_name_format quorum_pct stv_method stv_quota stv_seats
-                   title_placeholder]
+                   outcome_statement_format poll_option_name_format quorum_operator quorum_pct stv_method stv_quota
+                   stv_seats title_placeholder]
     },
     Stance => {
       derived: %w[content_locale latest link_previews versions_count reason_format],

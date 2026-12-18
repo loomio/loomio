@@ -2782,6 +2782,11 @@ ko:
     reminder_helptext: |
       마감 24시간 전에 '곧 마감' 알림을 보냅니다.
       참여를 늘리고 입장을 다시 생각할 기회를 줄 수 있습니다.
+    quorum_operator: 정족수 규칙
+    quorum_at_least: 이상
+    quorum_more_than: 초과
+    quorum_vote_weight_placeholder_gt: 자격 있는 투표 가중치 비율 (0–99)
+    quorum_voters_placeholder_gt: 자격 있는 투표자 비율 (0–99)
   poll_common_action_panel:
     votes_have_different_weights: 이 투표는 표마다 가중치가 달라 일부 표가 더 크게 반영됩니다.
     from_the_group: 그룹 제공
@@ -3078,6 +3083,8 @@ ko:
     vote_short_of_quorum: 정족수 %{pct}%에 도달하려면 1표가 더 필요합니다
     votes_short_of_quorum: 정족수 %{pct}%에 도달하려면 %{num}표가 더 필요합니다
     quorum_reached: 정족수 %{pct}%에 도달했습니다
+    more_than_pct_of_eligible_vote_weight_must_participate: 자격 있는 투표 가중치 중 %{pct}% 초과가 참여해야 합니다
+    more_than_pct_of_eligible_voters_must_participate: 자격 있는 투표자 중 %{pct}% 초과가 참여해야 합니다
   poll_meeting_chart_panel:
     total: 합계
   poll_proposal_form:

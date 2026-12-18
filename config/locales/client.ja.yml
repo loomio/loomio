@@ -2571,6 +2571,8 @@ ja:
     pct_of_eligible_vote_weight_must_participate: 投票可能な票の重みの%{pct}%の投票が必要です
     pct_weighted_participation: "%{total}票中%{num}票が投票済みです（割り当てられた票の重みの%{pct}%が投票済み）"
     pct_of_assigned_vote_weight_must_participate: 割り当てられた票の重みの合計の%{pct}%の投票が必要です
+    more_than_pct_of_eligible_vote_weight_must_participate: 投票可能な票の重みの%{pct}%を超える投票が必要です
+    more_than_pct_of_eligible_voters_must_participate: 投票可能な投票者の%{pct}%を超える参加が必要です
   poll_meeting_chart_panel:
     total: 合計
   poll_remove_vote:
@@ -3115,6 +3117,11 @@ ja:
     quorum_vote_weight_placeholder: 投票可能な票の重みの割合（0–100）
     quorum_voters_placeholder: 投票可能な投票者の割合（0–100）
     quorum_weighted_hint: 結果の成立には、割り当てられた票の重みの合計の何%の投票が必要ですか？任意です。定足数を設けない場合は空欄にしてください。
+    quorum_operator: 定足数の条件
+    quorum_at_least: 以上
+    quorum_more_than: を超える
+    quorum_vote_weight_placeholder_gt: 投票可能な票の重みの割合（0〜99）
+    quorum_voters_placeholder_gt: 投票可能な投票者の割合（0〜99）
   poll_receipts_page:
     participation_status_requires_min_votes: 投票資格があった人を表示します。各人が投票したかどうかは、少なくとも%{count}人が投票した場合にのみ表示されます。
     see_votes_if_quorum_reached: 投票が終了し、定足数に達した場合は、誰が投票したかが表示されます。

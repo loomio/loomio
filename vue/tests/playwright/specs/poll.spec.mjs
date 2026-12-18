@@ -485,6 +485,25 @@ test.describe('weighted voting settings', () => {
     await expect(quorum(page).locator('input')).toHaveValue('60');
   });
 
+  test('author can set a strict more-than quorum on a proposal', async ({ page }) => {
+    await page.goto('/dev/polls/test_discussion');
+    await openPollForm(page, 'check');
+    await fillPollForm(page, 'Strict majority quorum');
+    await page.locator('.poll-common-form__more-settings').click();
+    await choose(page, '.poll-common-form__quorum-operator', 'More than');
+    await expect(quorum(page).locator('input')).toHaveAttribute('placeholder', 'Percentage of eligible voters (0–99)');
+    await quorum(page).locator('input').fill('50');
+    await submitPollForm(page);
+    await page.reload();
+    await expect(page.locator('.poll-common-chart-panel__requirements')).toContainText('More than 50% of eligible voters must participate');
+
+    await page.locator('.poll-created .action-menu--btn').click();
+    await page.locator('.v-overlay--active .action-dock__button--edit_poll').click();
+    await page.locator('.poll-common-form__more-settings').click();
+    await expect(page.locator('.poll-common-form__quorum-operator')).toContainText('More than');
+    await expect(quorum(page).locator('input')).toHaveValue('50');
+  });
+
   test('anonymous voting turns off weighted voting', async ({ page }) => {
     await page.goto('/dev/polls/start_poll');
     await page.locator('.decision-tools-card__template--check').click();

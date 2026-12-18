@@ -2800,6 +2800,11 @@ be:
     quorum_vote_weight_placeholder: Працэнт вагі голасу выбаршчыкаў з правам голасу (0–100)
     quorum_voters_placeholder: Працэнт выбаршчыкаў з правам голасу (0–100)
     quorum_weighted_hint: Які працэнт агульнай прызначанай вагі голасу трэба скарыстаць, каб вынік быў сапраўдным? Неабавязкова, пакіньце пустым, калі кворум не патрэбны.
+    quorum_operator: Правіла кворуму
+    quorum_at_least: Не менш за
+    quorum_more_than: Больш за
+    quorum_vote_weight_placeholder_gt: Працэнт дапушчальнай вагі голасу (0–99)
+    quorum_voters_placeholder_gt: Працэнт выбаршчыкаў з правам голасу (0–99)
   poll_proposal_form:
     start_header: Пачаць прапанову
     edit_header: Рэдагаваць прапанову
@@ -2909,6 +2914,8 @@ be:
     pct_of_eligible_vote_weight_must_participate: Трэба скарыстаць %{pct}% вагі голасу выбаршчыкаў з правам голасу
     pct_weighted_participation: Аддадзена %{num} з %{total} галасоў (скарыстана %{pct}% прызначанай вагі голасу)
     pct_of_assigned_vote_weight_must_participate: Трэба скарыстаць %{pct}% агульнай прызначанай вагі голасу
+    more_than_pct_of_eligible_vote_weight_must_participate: Больш за %{pct}% дапушчальнай вагі голасу павінна ўдзельнічаць
+    more_than_pct_of_eligible_voters_must_participate: Больш за %{pct}% выбаршчыкаў з правам голасу павінны ўдзельнічаць
   poll_meeting_chart_panel:
     total: Усяго
   poll_remove_vote:

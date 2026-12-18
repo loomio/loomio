@@ -47,6 +47,7 @@ class PollTemplate < ApplicationRecord
     outcome_statement_format
     outcome_review_due_in_days
     quorum_pct
+    quorum_operator
     allow_comments
     allow_reactions
     comment_length_max
@@ -102,6 +103,10 @@ class PollTemplate < ApplicationRecord
   validates :process_subtitle, presence: true
   validates :default_duration_in_days, presence: true
   normalizes :quorum_pct, with: ->(v) { v.nil? ? nil : [ [ v, 0 ].max, 100 ].min }
+  normalizes :quorum_operator, with: ->(v) { v.presence || 'gte' }
+  before_validation :reset_quorum_operator_without_quorum
+  validates :quorum_operator, inclusion: { in: Poll::QUORUM_OPERATORS }
+  validate :quorum_gt_below_100
   normalizes :comment_length_max, with: ->(v) { v.presence&.to_i }
   validate :weighted_voting_available
   validate :event_attendance_configuration, if: -> { poll_type == 'event' }
@@ -180,6 +185,14 @@ class PollTemplate < ApplicationRecord
   end
 
   private
+
+  def reset_quorum_operator_without_quorum
+    self.quorum_operator = 'gte' if quorum_pct.nil? && Poll::QUORUM_OPERATORS.include?(quorum_operator)
+  end
+
+  def quorum_gt_below_100
+    errors.add(:quorum_pct, :less_than, count: 100) if quorum_operator == 'gt' && quorum_pct.present? && quorum_pct >= 100
+  end
 
   def event_attendance_configuration
     EventPoll.validate_attendance(self, icons: poll_options.map { |option| option.with_indifferent_access[:icon] })

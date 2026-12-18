@@ -2572,6 +2572,8 @@ tr:
     pct_of_eligible_vote_weight_must_participate: Oy kullanabileceklerin oy ağırlığının %{pct}%'i katılmalı
     pct_weighted_participation: "%{total} oydan %{num} oy verildi (atanan oy ağırlığının %{pct}%'i katıldı)"
     pct_of_assigned_vote_weight_must_participate: Atanan toplam oy ağırlığının %{pct}%'i katılmalı
+    more_than_pct_of_eligible_vote_weight_must_participate: Uygun oy ağırlığının %{pct}%'inden fazlası katılmalıdır
+    more_than_pct_of_eligible_voters_must_participate: Uygun seçmenlerin %{pct}%'sinden fazlası katılmalıdır
   poll_meeting_chart_panel:
     total: Toplam
   poll_remove_vote:
@@ -3113,6 +3115,11 @@ tr:
     quorum_vote_weight_placeholder: Oy kullanabileceklerin oy ağırlığının yüzdesi (0–100)
     quorum_voters_placeholder: Uygun seçmenlerin yüzdesi (0–100)
     quorum_weighted_hint: Sonucun geçerli olması için atanan toplam oy ağırlığının yüzde kaçı katılmalı? İsteğe bağlı, yeter sayı aranmaması için boş bırakın.
+    quorum_operator: Yeter sayı kuralı
+    quorum_at_least: En az
+    quorum_more_than: Daha fazla
+    quorum_vote_weight_placeholder_gt: Uygun oy ağırlığı yüzdesi (0–99)
+    quorum_voters_placeholder_gt: Uygun seçmen yüzdesi (0–99)
   poll_receipts_page:
     participation_status_requires_min_votes: Bu, kimlerin oy kullanma hakkına sahip olduğunu gösterir. Her kişinin oy kullanıp kullanmadığı yalnızca en az %{count} kişi oy verdiğinde gösterilir.
     see_votes_if_quorum_reached: Oylama sona ermiş ve yeter sayı sağlanmışsa, kimin oy kullandığını göreceksiniz.
