@@ -9,7 +9,7 @@ group_privacy: closed
 membership_granted_upon: invitation
 cover_photo: config/demo_groups/assets/unions-cover.png
 logo: config/demo_groups/assets/member-orgs-logo.jpg
-facilitator: amara
+facilitator: jo
 
 tags:
   - Start here
@@ -19,70 +19,70 @@ tags:
   - Elections
 
 people:
-  - key: amara
-    name: Amara Osei
-    username: amara_ntu
-    email: amara@ntu-demo.example
+  - key: jo
+    name: Jo Callaghan
+    username: jo_ntu
+    email: jo@ntu-demo.example
     title: National President
-    avatar: config/demo_groups/assets/avatar-06.jpg
-  - key: david
-    name: David Kowalski
-    username: david_ntu
-    email: david@ntu-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-jo.png
+  - key: ryan
+    name: Ryan Tane
+    username: ryan_ntu
+    email: ryan@ntu-demo.example
     title: Secretary-Treasurer
-    avatar: config/demo_groups/assets/avatar-01.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-ryan.png
   - key: mei
-    name: Mei-Chen Wu
+    name: Mei-Ling Zhou
     username: mei_ntu
     email: mei@ntu-demo.example
     title: Chief Bargaining Steward
-    avatar: config/demo_groups/assets/avatar-02.jpg
-  - key: carlos
-    name: Carlos Mendez
-    username: carlos_ntu
-    email: carlos@ntu-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-mei.png
+  - key: mateo
+    name: Mateo Silva
+    username: mateo_ntu
+    email: mateo@ntu-demo.example
     title: Secondary Schools Rep
-    avatar: config/demo_groups/assets/avatar-03.jpg
-  - key: fiona
-    name: Fiona Campbell
-    username: fiona_ntu
-    email: fiona@ntu-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-mateo.png
+  - key: tessa
+    name: Tessa Korhonen
+    username: tessa_ntu
+    email: tessa@ntu-demo.example
     title: Early Childhood Rep
-    avatar: config/demo_groups/assets/avatar-04.jpg
-  - key: rajan
-    name: Rajan Patel
-    username: rajan_ntu
-    email: rajan@ntu-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-tessa.png
+  - key: sam
+    name: Sam Patel
+    username: sam_ntu
+    email: sam@ntu-demo.example
     title: Rural Branches Delegate
-    avatar: config/demo_groups/assets/avatar-05.jpg
-  - key: claire
-    name: Claire Beaumont
-    username: claire_ntu
-    email: claire@ntu-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-sam.png
+  - key: priya
+    name: Priya Nair
+    username: priya_ntu
+    email: priya@ntu-demo.example
     title: Special Education Rep
-    avatar: config/demo_groups/assets/avatar-08.jpg
-  - key: tomas
-    name: Tomas Lindqvist
-    username: tomas_ntu
-    email: tomas@ntu-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-priya.png
+  - key: devon
+    name: Devon Okafor
+    username: devon_ntu
+    email: devon@ntu-demo.example
     title: Policy & Research Officer
-    avatar: config/demo_groups/assets/avatar-07.jpg
-  - key: hana
-    name: Hana Takahashi
-    username: hana_ntu
-    email: hana@ntu-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-devon.png
+  - key: hannah
+    name: Hannah Brooks
+    username: hannah_ntu
+    email: hannah@ntu-demo.example
     title: Relief & Casual Teachers Rep
-    avatar: config/demo_groups/assets/avatar-10.jpg
-  - key: ben
-    name: Ben Gallagher
-    username: ben_ntu
-    email: ben@ntu-demo.example
+    avatar: config/demo_groups/assets/all-hands-avatar-hannah.png
+  - key: liam
+    name: Liam MacLeod
+    username: liam_ntu
+    email: liam@ntu-demo.example
     title: Regional Branch Chair · North
-    avatar: config/demo_groups/assets/avatar-09.jpg
+    avatar: config/demo_groups/assets/all-hands-avatar-liam.png
 
 discussions:
   - key: welcome_union_guide
-    actor: amara
+    actor: jo
     title: "Welcome to Gold Star Teachers Union — How we decide between meetings"
     pinned: true
     tags: [Start here]
@@ -99,15 +99,15 @@ discussions:
       *Tip:* You can reply to any notification email directly from your inbox, or vote in seconds between classes.
     comments:
       - key: welcome_u1
-        actor: rajan
+        actor: sam
         body: "Huge relief for rural branches—we used to get 48-hour sign-on requests buried in email threads while we were in class. Having quorum and a clear deadline in one thread makes it easy to weigh in."
         reactions:
-          - {person: amara, emoji: "💛"}
-          - {person: fiona, emoji: "🙌"}
-          - {person: david, emoji: "👍"}
+          - {person: jo, emoji: "💛"}
+          - {person: tessa, emoji: "🙌"}
+          - {person: ryan, emoji: "👍"}
 
   - key: coalition_signon_2026
-    actor: tomas
+    actor: devon
     title: "Coalition Sign-On: Public Education Safe Staffing & AI Disclosure Statement"
     tags: [Coalition & Policy, Executive Committee]
     description: |
@@ -122,20 +122,20 @@ discussions:
       The coalition needs final sign-on confirmation by **Thursday 17:00**. Under our Executive Committee rules, between-meeting policy sign-ons require a **50% quorum** and majority **Yes**.
     comments:
       - key: coal_c1
-        actor: claire
+        actor: priya
         body: "Clause 3 on special-education coordinator release time is huge for our members. I checked the full text and there are no conflicting commitments with our current bargaining claim."
         reactions:
-          - {person: tomas, emoji: "👍"}
-          - {person: amara, emoji: "🙌"}
+          - {person: devon, emoji: "👍"}
+          - {person: jo, emoji: "🙌"}
       - key: coal_c2
-        actor: hana
-        body: "@tomas_ntu Quick check before I vote: does the AI clause also protect relief and casual teachers from automated scheduling penalties?"
+        actor: hannah
+        body: "@devon_ntu Quick check before I vote: does the AI clause also protect relief and casual teachers from automated scheduling penalties?"
       - key: coal_c3
-        actor: tomas
+        actor: devon
         reply_to: coal_c2
-        body: "@hana_ntu Good question—yes, section 2.4 explicitly covers automated workforce and substitute-scheduling algorithms as well as classroom grading tools."
+        body: "@hannah_ntu Good question—yes, section 2.4 explicitly covers automated workforce and substitute-scheduling algorithms as well as classroom grading tools."
         reactions:
-          - {person: hana, emoji: "🙏"}
+          - {person: hannah, emoji: "🙏"}
 
   - key: bargaining_strategy_2026
     actor: mei
@@ -151,20 +151,20 @@ discussions:
       2. **Give a quick Sense Check** on the draft 1-page member explainer going out to all 12 branches on Monday.
     comments:
       - key: barg_c1
-        actor: fiona
+        actor: tessa
         body: "Early childhood members are keen on coordinated regional rallies on a Saturday first—it builds huge parent support without asking our lowest-paid members to lose wages in week one."
         reactions:
           - {person: mei, emoji: "💡"}
-          - {person: claire, emoji: "👍"}
+          - {person: priya, emoji: "👍"}
       - key: barg_c2
-        actor: carlos
+        actor: mateo
         body: "Secondary reps strongly favour a work-to-rule / after-hours admin ban as a strong #1 or #2—it hits the Ministry's reporting deadlines immediately while keeping classrooms open."
         reactions:
-          - {person: ben, emoji: "👏"}
-          - {person: rajan, emoji: "👍"}
+          - {person: liam, emoji: "👏"}
+          - {person: sam, emoji: "👍"}
 
   - key: executive_spend_and_election
-    actor: david
+    actor: ryan
     title: "Approve Member Contract-Advice Portal ($1,800) & Elect 2026 Bargaining Committee"
     tags: [Executive Committee, Elections]
     description: |
@@ -177,16 +177,16 @@ discussions:
       Five stewards have been nominated for three open seats on the **2026 Bargaining Committee**. Voting is **anonymous** (secret ballot) with a **50% quorum**, so every delegate can rank candidates freely while the group can still verify turnout once the ballot closes.
     comments:
       - key: spend_c1
-        actor: ben
+        actor: liam
         body: "North Branch alone sent 24 contract queries last month—cutting that backlog before negotiations start will save stewards hours every week."
         reactions:
-          - {person: david, emoji: "👍"}
-          - {person: amara, emoji: "🙌"}
+          - {person: ryan, emoji: "👍"}
+          - {person: jo, emoji: "🙌"}
 
 polls:
   - key: coalition_signon_vote
     discussion: coalition_signon_2026
-    actor: tomas
+    actor: devon
     poll_type: proposal
     title: "Co-sign the Joint Safe Staffing & AI Disclosure Statement"
     details: "Should Gold Star Teachers Union add our name to the joint statement ahead of Thursday's parliamentary hearing? 50% Executive Committee quorum required."
@@ -194,16 +194,16 @@ polls:
     options: ['yes', 'no', unsure]
     closing_in_days: 2
     votes:
-      - {person: tomas, choice: 'yes', reason: "Aligns directly with our 2026 bargaining priorities."}
-      - {person: amara, choice: 'yes', reason: "Strong coalition partners and clear red lines on class sizes."}
-      - {person: claire, choice: 'yes', reason: "Essential win for special-education coordinator release time."}
-      - {person: david, choice: 'yes'}
-      - {person: fiona, choice: 'yes', reason: "Early childhood caps are front and centre."}
-      - {person: hana, choice: 'yes', reason: "Confirmed section 2.4 protects relief teachers too."}
-      - {person: rajan, choice: 'yes', reason: "Rural branches back this."}
-      - {person: ben, choice: 'yes'}
+      - {person: devon, choice: 'yes', reason: "Aligns directly with our 2026 bargaining priorities."}
+      - {person: jo, choice: 'yes', reason: "Strong coalition partners and clear red lines on class sizes."}
+      - {person: priya, choice: 'yes', reason: "Essential win for special-education coordinator release time."}
+      - {person: ryan, choice: 'yes'}
+      - {person: tessa, choice: 'yes', reason: "Early childhood caps are front and centre."}
+      - {person: hannah, choice: 'yes', reason: "Confirmed section 2.4 protects relief teachers too."}
+      - {person: sam, choice: 'yes', reason: "Rural branches back this."}
+      - {person: liam, choice: 'yes'}
     closed: true
-    outcome: "Passed with 8 of 10 Executive Committee members voting (80% turnout, 100% Yes — 50% quorum met). Tomas has confirmed our sign-on with the coalition secretariat ahead of Thursday's hearing."
+    outcome: "Passed with 8 of 10 Executive Committee members voting (80% turnout, 100% Yes — 50% quorum met). Devon has confirmed our sign-on with the coalition secretariat ahead of Thursday's hearing."
 
   - key: bargaining_action_ranked
     discussion: bargaining_strategy_2026
@@ -220,12 +220,12 @@ polls:
     closing_in_days: 7
     votes:
       - {person: mei, choice: {"Coordinated weekend regional rallies with parents": 1, "Work-to-rule (ban unpaid after-hours admin & meetings)": 2, "Rolling half-day regional stop-work meetings": 3, "Single nationwide 24-hour strike day": 4}, reason: "Build public momentum with parents first, then escalate if needed."}
-      - {person: carlos, choice: {"Work-to-rule (ban unpaid after-hours admin & meetings)": 1, "Rolling half-day regional stop-work meetings": 2, "Coordinated weekend regional rallies with parents": 3}, reason: "Work-to-rule shows immediate unity without docking member pay."}
-      - {person: fiona, choice: {"Coordinated weekend regional rallies with parents": 1, "Work-to-rule (ban unpaid after-hours admin & meetings)": 2, "Rolling half-day regional stop-work meetings": 3}, reason: "Best option for early-childhood members and families."}
-      - {person: rajan, choice: {"Work-to-rule (ban unpaid after-hours admin & meetings)": 1, "Coordinated weekend regional rallies with parents": 2, "Rolling half-day regional stop-work meetings": 3}}
-      - {person: claire, choice: {"Coordinated weekend regional rallies with parents": 1, "Work-to-rule (ban unpaid after-hours admin & meetings)": 2, "Single nationwide 24-hour strike day": 3}}
-      - {person: hana, choice: {"Work-to-rule (ban unpaid after-hours admin & meetings)": 1, "Coordinated weekend regional rallies with parents": 2}, reason: "Casual and relief teachers can participate fully in work-to-rule."}
-      - {person: ben, choice: {"Rolling half-day regional stop-work meetings": 1, "Work-to-rule (ban unpaid after-hours admin & meetings)": 2, "Coordinated weekend regional rallies with parents": 3}}
+      - {person: mateo, choice: {"Work-to-rule (ban unpaid after-hours admin & meetings)": 1, "Rolling half-day regional stop-work meetings": 2, "Coordinated weekend regional rallies with parents": 3}, reason: "Work-to-rule shows immediate unity without docking member pay."}
+      - {person: tessa, choice: {"Coordinated weekend regional rallies with parents": 1, "Work-to-rule (ban unpaid after-hours admin & meetings)": 2, "Rolling half-day regional stop-work meetings": 3}, reason: "Best option for early-childhood members and families."}
+      - {person: sam, choice: {"Work-to-rule (ban unpaid after-hours admin & meetings)": 1, "Coordinated weekend regional rallies with parents": 2, "Rolling half-day regional stop-work meetings": 3}}
+      - {person: priya, choice: {"Coordinated weekend regional rallies with parents": 1, "Work-to-rule (ban unpaid after-hours admin & meetings)": 2, "Single nationwide 24-hour strike day": 3}}
+      - {person: hannah, choice: {"Work-to-rule (ban unpaid after-hours admin & meetings)": 1, "Coordinated weekend regional rallies with parents": 2}, reason: "Casual and relief teachers can participate fully in work-to-rule."}
+      - {person: liam, choice: {"Rolling half-day regional stop-work meetings": 1, "Work-to-rule (ban unpaid after-hours admin & meetings)": 2, "Coordinated weekend regional rallies with parents": 3}}
 
   - key: bargaining_brief_sense_check
     discussion: bargaining_strategy_2026
@@ -236,15 +236,15 @@ polls:
     options: [agree, unsure, disagree]
     closing_in_days: 5
     votes:
-      - {person: amara, choice: agree, reason: "Clear comparison table and plain language."}
-      - {person: fiona, choice: agree}
-      - {person: rajan, choice: unsure, reason: "Let's add one sentence on rural travel allowances so country members see themselves in the claim."}
-      - {person: david, choice: agree}
-      - {person: tomas, choice: agree, reason: "Happy to fold in Rajan's rural allowance line before Monday."}
+      - {person: jo, choice: agree, reason: "Clear comparison table and plain language."}
+      - {person: tessa, choice: agree}
+      - {person: sam, choice: unsure, reason: "Let's add one sentence on rural travel allowances so country members see themselves in the claim."}
+      - {person: ryan, choice: agree}
+      - {person: devon, choice: agree, reason: "Happy to fold in Sam's rural allowance line before Monday."}
 
   - key: contract_portal_spend
     discussion: executive_spend_and_election
-    actor: david
+    actor: ryan
     poll_type: proposal
     title: "Approve $1,800 to complete the Member Contract-Advice Portal"
     details: "Authorizes up to $1,800 from the Member Services budget line to launch the searchable contract FAQ and branch intake form. 50% quorum required."
@@ -252,16 +252,16 @@ polls:
     options: ['yes', 'no', abstain]
     closing_in_days: 6
     votes:
-      - {person: david, choice: 'yes', reason: "Within approved Member Services budget."}
-      - {person: amara, choice: 'yes'}
-      - {person: ben, choice: 'yes', reason: "Will cut branch steward workload immediately."}
-      - {person: carlos, choice: 'yes'}
-      - {person: hana, choice: 'yes', reason: "Huge help for casual teachers checking leave entitlements."}
-      - {person: claire, choice: 'yes'}
+      - {person: ryan, choice: 'yes', reason: "Within approved Member Services budget."}
+      - {person: jo, choice: 'yes'}
+      - {person: liam, choice: 'yes', reason: "Will cut branch steward workload immediately."}
+      - {person: mateo, choice: 'yes'}
+      - {person: hannah, choice: 'yes', reason: "Huge help for casual teachers checking leave entitlements."}
+      - {person: priya, choice: 'yes'}
 
   - key: bargaining_committee_stv
     discussion: executive_spend_and_election
-    actor: amara
+    actor: jo
     poll_type: stv
     title: "Elect 3 Bargaining Committee Representatives (STV)"
     details: "Rank the 5 nominated stewards in order of preference (1 = highest). Three seats are open with a 50% quorum (unions can also switch on anonymous secret-ballot mode for live elections)."
@@ -270,20 +270,20 @@ polls:
     stv_quota: droop
     quorum_pct: 50
     options:
-      - "Mei-Chen Wu (Primary & Bargaining Lead)"
-      - "Carlos Mendez (Secondary Schools)"
-      - "Fiona Campbell (Early Childhood)"
-      - "Rajan Patel (Rural Branches)"
-      - "Hana Takahashi (Relief & Casual Teachers)"
+      - "Mei-Ling Zhou (Primary & Bargaining Lead)"
+      - "Mateo Silva (Secondary Schools)"
+      - "Tessa Korhonen (Early Childhood)"
+      - "Sam Patel (Rural Branches)"
+      - "Hannah Brooks (Relief & Casual Teachers)"
     closing_in_days: 8
     votes:
-      - {person: amara, choice: {"Mei-Chen Wu (Primary & Bargaining Lead)": 1, "Fiona Campbell (Early Childhood)": 2, "Rajan Patel (Rural Branches)": 3, "Hana Takahashi (Relief & Casual Teachers)": 4}}
-      - {person: david, choice: {"Mei-Chen Wu (Primary & Bargaining Lead)": 1, "Carlos Mendez (Secondary Schools)": 2, "Rajan Patel (Rural Branches)": 3}}
-      - {person: claire, choice: {"Fiona Campbell (Early Childhood)": 1, "Mei-Chen Wu (Primary & Bargaining Lead)": 2, "Hana Takahashi (Relief & Casual Teachers)": 3}}
-      - {person: tomas, choice: {"Carlos Mendez (Secondary Schools)": 1, "Mei-Chen Wu (Primary & Bargaining Lead)": 2, "Fiona Campbell (Early Childhood)": 3}}
-      - {person: ben, choice: {"Rajan Patel (Rural Branches)": 1, "Carlos Mendez (Secondary Schools)": 2, "Mei-Chen Wu (Primary & Bargaining Lead)": 3}}
-      - {person: mei, choice: {"Mei-Chen Wu (Primary & Bargaining Lead)": 1, "Fiona Campbell (Early Childhood)": 2, "Hana Takahashi (Relief & Casual Teachers)": 3}}
-      - {person: fiona, choice: {"Fiona Campbell (Early Childhood)": 1, "Hana Takahashi (Relief & Casual Teachers)": 2, "Mei-Chen Wu (Primary & Bargaining Lead)": 3}}
+      - {person: jo, choice: {"Mei-Ling Zhou (Primary & Bargaining Lead)": 1, "Tessa Korhonen (Early Childhood)": 2, "Sam Patel (Rural Branches)": 3, "Hannah Brooks (Relief & Casual Teachers)": 4}}
+      - {person: ryan, choice: {"Mei-Ling Zhou (Primary & Bargaining Lead)": 1, "Mateo Silva (Secondary Schools)": 2, "Sam Patel (Rural Branches)": 3}}
+      - {person: priya, choice: {"Tessa Korhonen (Early Childhood)": 1, "Mei-Ling Zhou (Primary & Bargaining Lead)": 2, "Hannah Brooks (Relief & Casual Teachers)": 3}}
+      - {person: devon, choice: {"Mateo Silva (Secondary Schools)": 1, "Mei-Ling Zhou (Primary & Bargaining Lead)": 2, "Tessa Korhonen (Early Childhood)": 3}}
+      - {person: liam, choice: {"Sam Patel (Rural Branches)": 1, "Mateo Silva (Secondary Schools)": 2, "Mei-Ling Zhou (Primary & Bargaining Lead)": 3}}
+      - {person: mei, choice: {"Mei-Ling Zhou (Primary & Bargaining Lead)": 1, "Tessa Korhonen (Early Childhood)": 2, "Hannah Brooks (Relief & Casual Teachers)": 3}}
+      - {person: tessa, choice: {"Tessa Korhonen (Early Childhood)": 1, "Hannah Brooks (Relief & Casual Teachers)": 2, "Mei-Ling Zhou (Primary & Bargaining Lead)": 3}}
 
 notifications:
   - discussion: bargaining_strategy_2026
@@ -293,5 +293,5 @@ notifications:
     actor: mei
     kind: poll_reminder
   - poll: bargaining_committee_stv
-    actor: amara
+    actor: jo
     kind: poll_reminder

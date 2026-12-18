@@ -68,7 +68,7 @@ class DemoServiceTest < ActiveSupport::TestCase
     assert group.members.exists?(actor.id)
     assert group.admins.exists?(actor.id)
     assert actor.ability.can?(:update, group)
-    assert group.admins.exists?(User.find_by!(email: "sofia@kestrel.example").id)
+    assert group.admins.exists?(User.find_by!(email: "jo@kestrel.example").id)
     refute group.members_can_add_members?
     refute group.members_can_add_guests?
     refute actor.ability.can?(:add_members, group)
@@ -220,12 +220,12 @@ class DemoServiceTest < ActiveSupport::TestCase
 
   test "claiming a demo ignores trial invitation limits for shared demo personas" do
     DemoService.refill_queue("cooperatives")
-    sofia = User.find_by!(email: "sofia@kestrel.example")
+    jo = User.find_by!(email: "jo@kestrel.example")
     prior_recipient_ids = Array.new(UserInviter::DEFAULT_INVITATION_LIMIT) do |index|
       User.create!(name: "Prior Demo #{index}", email: "prior-demo-#{index}@example.test").id
     end
     Notification.create!(
-      actor: sofia,
+      actor: jo,
       kind: "poll_reminder",
       subject: demo_source("cooperatives").polls.first,
       recipient_user_ids: prior_recipient_ids
