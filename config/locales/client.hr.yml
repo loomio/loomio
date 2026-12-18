@@ -42,6 +42,7 @@ hr:
     no_tasks_assigned: Nijedna stavka kontrolne liste nije vam dodijeljena
     progress_label: "{done} od {total} obavljeno"
     task_placeholder: Dodajte stavku ({'@'}spomenite za dodjelu, GGGG-MM-DD za podsjetnik)
+    set_reminder: Postavite podsjetnik
   templates:
     template_gallery: Galerija predložaka
     title_template: Predložak %{title}

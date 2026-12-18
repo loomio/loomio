@@ -42,6 +42,7 @@ fi:
     no_tasks_assigned: Sinulle ei ole osoitettu tarkistuslistan kohtia
     progress_label: "{done} / {total} tehty"
     task_placeholder: Lisää kohta ({'@'}mainitse osoittaaksesi, VVVV-KK-PP muistutusta varten)
+    set_reminder: Aseta muistutus
   templates:
     template_gallery: Malli galleria
     title_template: "%{title} Malli"

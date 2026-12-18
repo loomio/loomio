@@ -40,6 +40,7 @@ cs:
     no_tasks_assigned: Nemáš přiřazené žádné položky seznamu
     progress_label: "{done} z {total} hotovo"
     task_placeholder: Přidat položku ({'@'}zmínka pro přiřazení, RRRR-MM-DD pro připomínku)
+    set_reminder: Nastavit připomínku
   tips:
     get_started_here: Poznej Loomio ve 4 snadných krocích
     youve_completed_all_the_steps: "\U0001F389 Všechny kroky máš hotové!"

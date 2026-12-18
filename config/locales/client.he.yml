@@ -42,6 +42,7 @@ he:
     no_tasks_assigned: אין פריטים שהוקצו לך
     progress_label: "{done} מתוך {total} הושלמו"
     task_placeholder: הוספת פריט ({'@'}אזכור להקצאה, YYYY-MM-DD לתזכורת)
+    set_reminder: הגדרת תזכורת
   templates:
     template_gallery: גלריית תבניות
     title_template: תבנית %{title}

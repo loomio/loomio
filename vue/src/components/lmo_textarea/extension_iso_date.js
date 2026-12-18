@@ -94,12 +94,41 @@ function buildDecorations(doc) {
   return DecorationSet.create(doc, decorations);
 }
 
+export function applyIsoDateToEditor(editor, nextDate, range = null, insertPos = null) {
+  if (!nextDate || !editor || editor.isDestroyed) return false;
+  if (range && nextDate === range.date) return false;
+
+  return editor.chain().focus().command(({ tr, state }) => {
+    if (range) {
+      if (state.doc.textBetween(range.from, range.to) !== range.date) return false;
+      tr.insertText(nextDate, range.from, range.to);
+      return true;
+    }
+
+    const from = Number.isInteger(insertPos) ? Math.min(Math.max(insertPos, 0), state.doc.content.size) : state.selection.from;
+    const to = Number.isInteger(insertPos) ? from : state.selection.to;
+    const prevChar = from > 1 ? state.doc.textBetween(from - 1, from, '\n', '\n') : '';
+    const prefix = prevChar && !/\s/.test(prevChar) ? ' ' : '';
+    tr.insertText(`${prefix}${nextDate}`, from, to);
+    return true;
+  }).run();
+}
+
 export const IsoDatePicker = Extension.create({
   name: 'isoDatePicker',
 
   addOptions() {
     return {
       onDateClick: null,
+      onInsertDate: null,
+    };
+  },
+
+  addStorage() {
+    return {
+      openInsertAt: (pos, target) => {
+        this.options.onInsertDate?.({ pos, target });
+      },
     };
   },
 

@@ -42,6 +42,7 @@ sv:
     no_tasks_assigned: Det finns inga checklistepunkter tilldelade dig
     progress_label: "{done} av {total} klara"
     task_placeholder: Lägg till en punkt ({'@'}nämn för att tilldela, ÅÅÅÅ-MM-DD för påminnelse)
+    set_reminder: Ställ in påminnelse
   templates:
     template_gallery: Mallgalleri
     title_template: "%{title} mall"

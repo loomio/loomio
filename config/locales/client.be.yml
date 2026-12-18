@@ -40,6 +40,7 @@ be:
     no_tasks_assigned: Вам не прызначана ніводнага пункта чэкліста
     progress_label: "{done} з {total} выканана"
     task_placeholder: Дадайце пункт ({'@'}згадка, каб прызначыць, ГГГГ-ММ-ДД для напаміну)
+    set_reminder: Усталяваць напамін
   tips:
     get_started_here: Адчуйце Loomio за 4 простыя крокі
     youve_completed_all_the_steps: "\U0001F389 Вы выканалі ўсе крокі!"

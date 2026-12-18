@@ -42,6 +42,7 @@ tr:
     no_tasks_assigned: Size atanmış kontrol listesi öğesi yok
     progress_label: "{done} / {total} tamamlandı"
     task_placeholder: Öğe ekle (atamak için {'@'}bahsedin, hatırlatma için YYYY-AA-GG)
+    set_reminder: Hatırlatma ayarla
   templates:
     template_gallery: Şablon galerisi
     title_template: "%{title} Şablonu"

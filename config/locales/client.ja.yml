@@ -41,6 +41,7 @@ ja:
     no_tasks_assigned: 担当のチェックリスト項目はありません
     progress_label: "{total}件中{done}件完了"
     task_placeholder: 項目を追加（{'@'}メンションで担当指定、YYYY-MM-DDでリマインダー）
+    set_reminder: リマインダーを設定
   templates:
     template_gallery: テンプレートギャラリー
     title_template: "%{title} テンプレート"

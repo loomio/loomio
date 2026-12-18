@@ -42,6 +42,7 @@ el:
     no_tasks_assigned: Δεν υπάρχουν στοιχεία λίστας ελέγχου που να σας έχουν ανατεθεί
     progress_label: "{done} από {total} ολοκληρωμένα"
     task_placeholder: Προσθέστε ένα στοιχείο ({'@'}αναφορά για ανάθεση, ΕΕΕΕ-ΜΜ-ΗΗ για υπενθύμιση)
+    set_reminder: Ορισμός υπενθύμισης
   templates:
     template_gallery: Γκαλερί προτύπων
     title_template: Πρότυπο %{title}

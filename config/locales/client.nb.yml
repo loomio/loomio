@@ -40,6 +40,7 @@ nb:
     no_tasks_assigned: Ingen sjekklistepunkter er tildelt deg
     progress_label: "{done} av {total} fullført"
     task_placeholder: Legg til et punkt ({'@'}omtale for å tildele, ÅÅÅÅ-MM-DD for påminnelse)
+    set_reminder: Sett påminnelse
   tips:
     get_started_here: Opplev Loomio i 4 enkle trinn
     youve_completed_all_the_steps: "\U0001F389 Du har fullført alle trinnene"

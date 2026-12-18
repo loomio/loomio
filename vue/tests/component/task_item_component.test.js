@@ -15,31 +15,44 @@ const i18n = createI18n({
   messages: {
     en: {
       common: { action: { restore: 'Restore' } },
-      tasks: { task_placeholder: "Add an item ({'@'}mention to assign, YYYY-MM-DD for a reminder)" }
+      tasks: {
+        task_placeholder: "Add an item ({'@'}mention to assign, YYYY-MM-DD for a reminder)",
+        set_reminder: 'Set reminder'
+      }
     }
   }
 });
 
-function fakeNode({ checked = false, dismissed = false, empty = false } = {}) {
+function fakeNode({ checked = false, dismissed = false, empty = false, mention = false, text = '' } = {}) {
   return {
     attrs: { checked, dismissed },
-    toString: () => (empty ? 'taskItem(paragraph)' : 'taskItem(paragraph(text))')
+    firstChild: {
+      nodeSize: text.length + 2,
+      textContent: text,
+      descendants: fn => {
+        if (mention) fn({ type: { name: 'mention' } });
+      }
+    },
+    toString: () => {
+      if (empty) return 'taskItem(paragraph)';
+      return mention ? 'taskItem(paragraph(mention, text))' : 'taskItem(paragraph(text))';
+    }
   };
 }
 
-function mountTaskItem({ checked = false, dismissed = false, empty = false, editable = true, updateAttributes = vi.fn(), parentClick = vi.fn() } = {}) {
+function mountTaskItem({ checked = false, dismissed = false, empty = false, mention = false, text = '', editable = true, updateAttributes = vi.fn(), openInsertAt = vi.fn(), parentClick = vi.fn() } = {}) {
   const Host = defineComponent({
     props: { node: { type: Object, required: true } },
     setup(props) {
       return () => h('div', { class: 'field-wrapper', onClick: parentClick }, [
         h(TaskItemComponent, {
-          editor: { isEditable: editable },
+          editor: { isEditable: editable, storage: { isoDatePicker: { openInsertAt } } },
           node: props.node,
           decorations: [],
           innerDecorations: [],
           selected: false,
           extension: {},
-          getPos: () => 0,
+          getPos: () => 10,
           updateAttributes,
           deleteNode: () => {},
           view: {},
@@ -50,7 +63,7 @@ function mountTaskItem({ checked = false, dismissed = false, empty = false, edit
   });
 
   return mount(Host, {
-    props: { node: fakeNode({ checked, dismissed, empty }) },
+    props: { node: fakeNode({ checked, dismissed, empty, mention, text }) },
     global: {
       plugins: [vuetify, i18n],
       stubs: {
@@ -124,6 +137,28 @@ describe('TaskItemComponent', () => {
       const text = wrapper.find('.task-item-text');
       expect(text.classes()).toContain('task-item-is-empty');
       expect(text.attributes('data-placeholder')).toBe('Add an item (@mention to assign, YYYY-MM-DD for a reminder)');
+    } finally {
+      wrapper.unmount();
+    }
+  });
+
+  it('shows a subtle calendar reminder button on open mentioned items and triggers the editor picker', async () => {
+    const openInsertAt = vi.fn();
+    const wrapper = mountTaskItem({ mention: true, text: '@alice Renew permit', openInsertAt });
+
+    try {
+      const btn = wrapper.find('.task-item__add-date');
+      expect(btn.exists()).toBe(true);
+      expect(btn.attributes('title')).toBe('Set reminder');
+
+      await btn.trigger('click');
+      expect(openInsertAt).toHaveBeenCalledTimes(1);
+      expect(openInsertAt.mock.calls[0][0]).toBe(10 + '@alice Renew permit'.length + 2);
+
+      // Hidden when checked or dismissed
+      await wrapper.setProps({ node: fakeNode({ checked: true, mention: true, text: '@alice Renew permit' }) });
+      await nextTick();
+      expect(wrapper.find('.task-item__add-date').exists()).toBe(false);
     } finally {
       wrapper.unmount();
     }

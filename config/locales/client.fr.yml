@@ -42,6 +42,7 @@ fr:
     no_tasks_assigned: Aucun élément ne vous est attribué
     progress_label: "{done} sur {total} terminés"
     task_placeholder: Ajouter un élément ({'@'}mention pour attribuer, AAAA-MM-JJ pour un rappel)
+    set_reminder: Définir un rappel
   templates:
     template_gallery: Galerie de modèles
     title_template: "%{title} Modèle"

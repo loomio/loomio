@@ -42,6 +42,7 @@ ro:
     no_tasks_assigned: Nu există elemente din listele de verificare atribuite ție
     progress_label: "{done} din {total} finalizate"
     task_placeholder: Adaugă un element ({'@'}mențiune pentru atribuire, AAAA-LL-ZZ pentru memento)
+    set_reminder: Setează memento
   templates:
     template_gallery: Galerie de șabloane
     title_template: Șablon %{title}

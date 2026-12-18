@@ -3,6 +3,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { contentExtensions } from '@/components/lmo_textarea/content_extensions';
 import {
   IsoDatePicker,
+  applyIsoDateToEditor,
   findIsoDateMatches,
   findIsoDatesInDoc,
   formatLocalIsoDate,
@@ -74,14 +75,39 @@ describe('extension_iso_date', () => {
       });
 
       // Replacing the range updates the date cleanly in place without altering markup
-      editor.chain().command(({ tr, state }) => {
-        if (state.doc.textBetween(first.from, first.to) !== '2026-12-24') return false;
-        tr.insertText('2027-01-05', first.from, first.to);
-        return true;
-      }).run();
+      expect(applyIsoDateToEditor(editor, '2027-01-05', first)).toBe(true);
 
       expect(editor.getHTML()).toContain('Submit report 2027-01-05 and 2026-12-31');
       expect(editor.getHTML()).not.toContain('lmo-iso-date');
+    } finally {
+      editor.destroy();
+      element.remove();
+    }
+  });
+
+  it('inserts a picked YYYY-MM-DD date at the cursor with smart leading spacing', () => {
+    const element = document.createElement('div');
+    document.body.appendChild(element);
+
+    const editor = new Editor({
+      element,
+      extensions: [
+        ...contentExtensions(),
+        IsoDatePicker,
+      ],
+      content: '<p>Renew permit</p>',
+    });
+
+    try {
+      editor.commands.setTextSelection(13);
+      expect(applyIsoDateToEditor(editor, '2027-01-06', null)).toBe(true);
+      expect(editor.getHTML()).toBe('<p>Renew permit 2027-01-06</p>');
+
+      // Inserting at the start of an empty paragraph adds no leading space
+      editor.commands.setContent('<p></p>');
+      editor.commands.setTextSelection(1);
+      expect(applyIsoDateToEditor(editor, '2027-01-07', null)).toBe(true);
+      expect(editor.getHTML()).toBe('<p>2027-01-07</p>');
     } finally {
       editor.destroy();
       element.remove();

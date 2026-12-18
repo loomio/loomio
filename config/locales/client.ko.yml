@@ -40,6 +40,7 @@ ko:
     no_tasks_assigned: 내게 배정된 체크리스트 항목이 없습니다
     progress_label: "{total}개 중 {done}개 완료"
     task_placeholder: 항목 추가 ({'@'}멘션으로 배정, YYYY-MM-DD로 알림)
+    set_reminder: 알림 설정
   tips:
     get_started_here: 간단한 4단계로 Loomio를 경험해 보세요
     youve_completed_all_the_steps: "\U0001F389 모든 단계를 완료했습니다"

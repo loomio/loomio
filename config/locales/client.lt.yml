@@ -40,6 +40,7 @@ lt:
     no_tasks_assigned: Tau nepriskirta jokių kontrolinio sąrašo punktų
     progress_label: "{done} iš {total} atlikta"
     task_placeholder: Pridėk punktą ({'@'}paminėk priskyrimui, MMMM-MM-DD priminimui)
+    set_reminder: Nustatyti priminimą
   tips:
     get_started_here: Išbandyk Loomio per 4 paprastus žingsnius
     youve_completed_all_the_steps: "\U0001F389 Atlikai visus žingsnius!"

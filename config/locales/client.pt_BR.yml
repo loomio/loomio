@@ -42,6 +42,7 @@ pt_BR:
     no_tasks_assigned: Não há itens de checklist atribuídos a você
     progress_label: "{done} de {total} concluídos"
     task_placeholder: Adicione um item ({'@'}menção para atribuir, AAAA-MM-DD para lembrete)
+    set_reminder: Definir lembrete
   templates:
     template_gallery: Galeria de modelos
     title_template: "%{title} Modelo"

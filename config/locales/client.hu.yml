@@ -42,6 +42,7 @@ hu:
     no_tasks_assigned: Nincsenek neked kiosztott ellenőrzőlista-elemek
     progress_label: "{done} / {total} kész"
     task_placeholder: Adj hozzá egy elemet ({'@'}említés a kiosztáshoz, ÉÉÉÉ-HH-NN emlékeztetőhöz)
+    set_reminder: Emlékeztető beállítása
   templates:
     template_gallery: Sablongaléria
     title_template: "%{title} Sablon"

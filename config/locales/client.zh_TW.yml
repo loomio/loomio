@@ -43,6 +43,7 @@ zh_TW:
     no_tasks_assigned: 沒有指派給您的檢查清單項目
     progress_label: 已完成 {done}/{total}
     task_placeholder: 新增項目（{'@'}提及以指派，YYYY-MM-DD 設定提醒）
+    set_reminder: 設定提醒
   templates:
     template_gallery: 範本庫
     title_template: "%{title} 模板"

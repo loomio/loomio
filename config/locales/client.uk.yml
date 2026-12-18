@@ -42,6 +42,7 @@ uk:
     no_tasks_assigned: Вам не призначено жодного пункту чекліста
     progress_label: "{done} з {total} виконано"
     task_placeholder: Додайте пункт ({'@'}згадка для призначення, РРРР-ММ-ДД для нагадування)
+    set_reminder: Встановити нагадування
   templates:
     template_gallery: Галерея шаблонів
     title_template: Шаблон %{title}

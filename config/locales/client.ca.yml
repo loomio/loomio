@@ -42,6 +42,7 @@ ca:
     no_tasks_assigned: No tens cap element de llista assignat
     progress_label: "{done} de {total} completats"
     task_placeholder: Afegeix un element ({'@'}menció per assignar, AAAA-MM-DD per a un recordatori)
+    set_reminder: Defineix un recordatori
   templates:
     template_gallery: Galeria de plantilles
     title_template: Plantilla %{title}
