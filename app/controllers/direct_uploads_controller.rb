@@ -6,7 +6,7 @@ class DirectUploadsController < ActiveStorage::DirectUploadsController
   TRIAL_MAX_UPLOAD_BYTES = ENV.fetch('TRIAL_MAX_UPLOAD_BYTES', 25.megabytes).to_i
 
   protect_from_forgery with: :exception
-  skip_before_action :verify_authenticity_token
+  skip_forgery_protection
   before_action :require_logged_in_user, only: :create
   before_action :enforce_upload_size_limit, only: :create
   before_action :enforce_content_type, only: :create

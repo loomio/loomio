@@ -1,5 +1,5 @@
 class Identities::SamlController < ApplicationController
-  skip_before_action :verify_authenticity_token, only: :create
+  skip_forgery_protection only: :create
   include IdentityAuthentication
   include Routing
   include SafeInternalPath
