@@ -482,12 +482,14 @@ GEM
     pg_search (2.4.0)
       activerecord (>= 8.0)
       activesupport (>= 8.0)
-    phlex (2.4.3)
-      refract (~> 1.0)
+    phlex (3.0.0)
+      erb (>= 5.0.2)
+      rake (>= 13.0)
+      refract (~> 2.0.0)
       zeitwerk (~> 2.7)
-    phlex-rails (2.4.0)
-      phlex (~> 2.4.0)
-      railties (>= 7.1, < 9)
+    phlex-rails (3.0.0)
+      phlex (~> 3.0.0)
+      railties (>= 8.0, < 9)
       zeitwerk (~> 2.7)
     pp (0.6.4)
       prettyprint
@@ -565,8 +567,8 @@ GEM
       redis-client (>= 0.22.0)
     redis-client (0.30.0)
       connection_pool
-    refract (1.2.0)
-      prism
+    refract (2.0.0)
+      prism (>= 1.0)
       zeitwerk
     regexp_parser (2.12.0)
     reline (0.7.0)
