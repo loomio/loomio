@@ -41,6 +41,7 @@ nb:
     progress_label: "{done} av {total} fullført"
     task_placeholder: Legg til et punkt ({'@'}omtale for å tildele, ÅÅÅÅ-MM-DD for påminnelse)
     set_reminder: Sett påminnelse
+    reminder_date_tooltip: En påminnelse vil bli sendt på denne datoen til alle som er tildelt
   tips:
     get_started_here: Opplev Loomio i 4 enkle trinn
     youve_completed_all_the_steps: "\U0001F389 Du har fullført alle trinnene"

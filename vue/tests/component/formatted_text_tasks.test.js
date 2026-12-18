@@ -148,4 +148,28 @@ describe('FormattedText checklist checkboxes', () => {
       wrapper.unmount();
     }
   });
+
+  it('underlines ISO 8601 reminder dates with a tooltip on open checklist items only', async () => {
+    const wrapper = mount(FormattedText, {
+      props: {
+        model: buildModel(
+          '<ul data-type="taskList">' +
+            '<li data-type="taskItem" data-checked="false"><p>Review <span data-mention-id="alice">@Alice</span> 2026-12-24</p></li>' +
+            '<li data-type="taskItem" data-checked="true"><p>Finished 2026-12-25</p></li>' +
+          '</ul>'
+        ),
+        field: 'body'
+      }
+    });
+
+    try {
+      await wrapper.vm.$nextTick();
+      const dates = wrapper.findAll('.lmo-iso-date');
+      expect(dates).toHaveLength(1);
+      expect(dates[0].text()).toBe('2026-12-24');
+      expect(dates[0].attributes('title')).toBe('A reminder will be sent on this date to everyone assigned');
+    } finally {
+      wrapper.unmount();
+    }
+  });
 });

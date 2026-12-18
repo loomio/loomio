@@ -113,4 +113,36 @@ describe('extension_iso_date', () => {
       element.remove();
     }
   });
+
+  it('adds reminder tooltip on ISO dates typed inside open checklist items only', () => {
+    const tooltip = 'A reminder will be sent on this date to everyone assigned';
+    const element = document.createElement('div');
+    document.body.appendChild(element);
+
+    const editor = new Editor({
+      element,
+      extensions: [
+        ...contentExtensions(),
+        IsoDatePicker.configure({ reminderTooltip: () => tooltip }),
+      ],
+      content: `
+        <p>Meeting on 2026-12-20</p>
+        <ul data-type="taskList">
+          <li data-type="taskItem" data-checked="false"><p>Follow up 2026-12-21</p></li>
+          <li data-type="taskItem" data-checked="true"><p>Done 2026-12-22</p></li>
+        </ul>
+      `,
+    });
+
+    try {
+      const spans = [...element.querySelectorAll('.lmo-iso-date')];
+      expect(spans.map(s => s.textContent)).toEqual(['2026-12-20', '2026-12-21', '2026-12-22']);
+      expect(spans[0].getAttribute('title')).toBeNull();
+      expect(spans[1].getAttribute('title')).toBe(tooltip);
+      expect(spans[2].getAttribute('title')).toBeNull();
+    } finally {
+      editor.destroy();
+      element.remove();
+    }
+  });
 });

@@ -442,7 +442,7 @@ class GroupExportService
             translate_notification_payload!(attrs, migrate_ids) if table == 'notifications'
             record = klass.new(attrs)
             prepare_record_for_import!(record, table, data['record'], klass, reset_keys)
-            klass.import([record], validate: false)
+            insert_imported_record!(klass, record)
           end
         end
 
@@ -666,6 +666,17 @@ class GroupExportService
     if table == 'groups'
       record.handle = GroupService.suggest_handle(name: record.handle, parent_handle: nil)
     end
+  end
+
+  def self.insert_imported_record!(klass, record)
+    pk = klass.primary_key
+    writable_columns = klass.columns.reject(&:virtual?).map(&:name)
+    attributes = record.attributes.slice(*writable_columns)
+    attributes.delete(pk) if pk && attributes[pk].nil?
+    klass.all_timestamp_attributes_in_model.each do |column|
+      attributes.delete(column) if attributes[column].nil?
+    end
+    klass.insert!(attributes, returning: [])
   end
 
   def self.download_attachment(record_data, new_id)

@@ -43,6 +43,7 @@ nl_NL:
     progress_label: "{done} van {total} voltooid"
     task_placeholder: Item toevoegen ({'@'}vermeld om toe te wijzen, JJJJ-MM-DD voor een herinnering)
     set_reminder: Herinnering instellen
+    reminder_date_tooltip: Op deze datum wordt een herinnering gestuurd naar iedereen die is toegewezen
   templates:
     template_gallery: Sjabloongalerij
     title_template: "%{title} sjabloon"

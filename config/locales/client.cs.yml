@@ -41,6 +41,7 @@ cs:
     progress_label: "{done} z {total} hotovo"
     task_placeholder: Přidat položku ({'@'}zmínka pro přiřazení, RRRR-MM-DD pro připomínku)
     set_reminder: Nastavit připomínku
+    reminder_date_tooltip: V tento den bude všem přiřazeným osobám odeslána připomínka
   tips:
     get_started_here: Poznej Loomio ve 4 snadných krocích
     youve_completed_all_the_steps: "\U0001F389 Všechny kroky máš hotové!"

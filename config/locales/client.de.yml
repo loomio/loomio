@@ -43,6 +43,7 @@ de:
     progress_label: "{done} von {total} erledigt"
     task_placeholder: Punkt hinzufügen ({'@'}erwähnen zum Zuweisen, JJJJ-MM-TT für Erinnerung)
     set_reminder: Erinnerung setzen
+    reminder_date_tooltip: An diesem Datum wird eine Erinnerung an alle zugewiesenen Personen gesendet
   templates:
     template_gallery: Vorlagengalerie
     title_template: "%{title}-Vorlage"

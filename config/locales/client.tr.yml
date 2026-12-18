@@ -43,6 +43,7 @@ tr:
     progress_label: "{done} / {total} tamamlandı"
     task_placeholder: Öğe ekle (atamak için {'@'}bahsedin, hatırlatma için YYYY-AA-GG)
     set_reminder: Hatırlatma ayarla
+    reminder_date_tooltip: Bu tarihte atanan herkese bir hatırlatma gönderilecek
   templates:
     template_gallery: Şablon galerisi
     title_template: "%{title} Şablonu"

@@ -43,6 +43,7 @@ ru:
     progress_label: Выполнено {done} из {total}
     task_placeholder: Добавьте пункт ({'@'}упоминание для назначения, ГГГГ-ММ-ДД для напоминания)
     set_reminder: Задать напоминание
+    reminder_date_tooltip: В этот день всем назначенным участникам будет отправлено напоминание
   templates:
     template_gallery: Галерея шаблонов
     title_template: "%{title} Шаблон"

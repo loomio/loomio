@@ -95,7 +95,12 @@ class DocsScreenshotsTest < Minitest::Test
       FileUtils.mkdir_p(File.dirname(manifest_path))
       File.write(manifest_path, "previous manifest")
       File.unlink(File.join(directory, "fr/#{recipe.fetch('image')}"))
-      refute Docs::Screenshots.publish("fr", [recipe], directory)
+      published = nil
+      _out, err = capture_subprocess_io do
+        published = Docs::Screenshots.publish("fr", [recipe], directory)
+      end
+      refute published
+      assert_includes err, recipe.fetch("image")
       assert_equal "previous manifest", File.read(manifest_path)
     end
   end

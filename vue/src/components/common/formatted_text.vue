@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, onMounted, ref, watch } from 'vue';
+import { computed, getCurrentInstance, onMounted, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';
 import { merge } from 'lodash-es';
 import Records from '@/shared/services/records';
@@ -9,6 +9,7 @@ import TaskAbility from '@/shared/abilities/task_ability';
 import ScrollService from '@/shared/services/scroll_service';
 import { headingSelectorFromHash, internalSpaRoute } from '@/shared/helpers/internal_spa_route.mjs';
 import { stampHeadingAnchorIds } from '@/shared/helpers/extract_headings.mjs';
+import { findIsoDateMatches } from '@/components/lmo_textarea/extension_iso_date';
 
 const props = defineProps({
   model: {
@@ -22,6 +23,11 @@ const props = defineProps({
 });
 
 const router = useRouter();
+const instance = getCurrentInstance();
+
+function reminderDateTooltip() {
+  return instance?.proxy?.$t?.('tasks.reminder_date_tooltip') || 'A reminder will be sent on this date to everyone assigned';
+}
 
 const RICH_TEXT_IMAGE_MAX_HEIGHT = 600;
 const RICH_TEXT_IMAGE_STYLE_CANDIDATE = /<img\b(?=[^>]*\bwidth\s*=)(?=[^>]*\bheight\s*=)(?![^>]*\baspect-ratio\s*:)/i;
@@ -70,6 +76,51 @@ function applyImagePlaceholderStyles() {
   });
 }
 
+function decorateTaskReminderDates(li, open) {
+  const existingSpans = [...li.querySelectorAll('span.lmo-iso-date')].filter(
+    span => span.closest('li[data-type="taskItem"]') === li
+  );
+  if (!open) {
+    existingSpans.forEach(span => span.replaceWith(document.createTextNode(span.textContent || '')));
+    return;
+  }
+
+  const tooltip = reminderDateTooltip();
+  existingSpans.forEach(span => span.setAttribute('title', tooltip));
+
+  const walker = document.createTreeWalker(li, NodeFilter.SHOW_TEXT);
+  const textNodes = [];
+  let current;
+  while ((current = walker.nextNode())) {
+    const parent = current.parentElement;
+    if (!parent) { continue; }
+    if (parent.closest('li[data-type="taskItem"]') !== li) { continue; }
+    if (parent.closest('code, pre, a, button, span[data-mention-id], span.lmo-iso-date')) { continue; }
+    textNodes.push(current);
+  }
+
+  textNodes.forEach(textNode => {
+    const text = textNode.nodeValue || '';
+    const matches = findIsoDateMatches(text);
+    if (!matches.length) { return; }
+
+    const frag = document.createDocumentFragment();
+    let pos = 0;
+    matches.forEach(({ date, start, end }) => {
+      if (start > pos) { frag.appendChild(document.createTextNode(text.slice(pos, start))); }
+      const span = document.createElement('span');
+      span.className = 'lmo-iso-date';
+      span.setAttribute('data-iso-date', date);
+      span.setAttribute('title', tooltip);
+      span.textContent = date;
+      frag.appendChild(span);
+      pos = end;
+    });
+    if (pos < text.length) { frag.appendChild(document.createTextNode(text.slice(pos))); }
+    textNode.replaceWith(frag);
+  });
+}
+
 function enhanceTaskCheckboxes(root) {
   if (!root) { return; }
   const interactive = supportsInteractiveTasks(props.model);
@@ -93,6 +144,7 @@ function enhanceTaskCheckboxes(root) {
 
     button.disabled = !interactive;
     button.setAttribute('aria-checked', dismissed ? 'mixed' : (checked ? 'true' : 'false'));
+    decorateTaskReminderDates(li, !checked && !dismissed);
   });
 }
 
@@ -337,6 +389,14 @@ div.lmo-markdown-wrapper(@click="onClick" @copy="onCopy")
   border-radius: 0.3em;
   color: rgb(var(--v-theme-anchor));
   padding: 0.05em 0.2em;
+}
+.lmo-markdown-wrapper .lmo-iso-date {
+  color: rgb(var(--v-theme-anchor));
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  cursor: help;
 }
 .lmo-markdown-wrapper blockquote, .lmo-markdown-wrapper pre {
   margin: 0.5rem 0;

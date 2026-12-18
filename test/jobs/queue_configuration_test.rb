@@ -56,7 +56,7 @@ class QueueConfigurationTest < ActiveSupport::TestCase
 
     job_classes = Rails.root.glob("app/{jobs,workers}/**/*.rb").map { |path| path.basename(".rb").to_s.camelize.constantize }
     job_classes += [ActiveStorage::AnalyzeJob, ActiveStorage::PurgeJob,
-                    ActiveStorage::MirrorJob, ActiveStorage::TransformJob, ActiveStorage::PreviewImageJob,
+                    ActiveStorage::MirrorJob, ActiveStorage::TransformJob, ActiveStorage::CreateVariantsJob,
                     ActionMailbox::RoutingJob, ActionMailbox::IncinerationJob]
     # Mail delivery jobs, including subclasses, resolve their queue from a mailer argument.
     queue_names = job_classes.map do |klass|

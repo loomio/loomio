@@ -41,6 +41,7 @@ be:
     progress_label: "{done} з {total} выканана"
     task_placeholder: Дадайце пункт ({'@'}згадка, каб прызначыць, ГГГГ-ММ-ДД для напаміну)
     set_reminder: Усталяваць напамін
+    reminder_date_tooltip: Напамін будзе адпраўлены ў гэтую дату ўсім прызначаным удзельнікам
   tips:
     get_started_here: Адчуйце Loomio за 4 простыя крокі
     youve_completed_all_the_steps: "\U0001F389 Вы выканалі ўсе крокі!"

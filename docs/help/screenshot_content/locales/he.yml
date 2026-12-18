@@ -861,7 +861,7 @@ chatbots:
   invite_message: ההצבעה על מימון התחרות פתוחה כעת — יש לעיין בקובץ ה-PDF המצורף של התקציב ולהצביע עד יום שישי.
 playwright_inputs:
   search_query: מועדון
-  at_link_prefix: יש לעיין בפרטי התקציב ב-@
+  at_link_prefix: 'יש לעיין בפרטי התקציב: @'
   at_link_query: תחרות
   comment_draft: אוכל להביא מכשירי VHF רזרביים ולבדוק את הדלק של סירת ההצלה RIB לפני שבת.
   comment_reply_draft: תודה — אוסיף את החריג למים שקטים להערות התדריך.

@@ -31,7 +31,7 @@ class NotificationConsolidationService
     # Any mutating pass invalidates earlier proof, including a retry at the same
     # high-water mark. Only the successful audit at the end of this run may
     # restore completion, and only a repair run may authorize cutover.
-    connection.exec_update(<<~SQL.squish)
+    connection.update(<<~SQL.squish)
       UPDATE notification_consolidation_states
       SET notification_id_high_water = GREATEST(
             notification_id_high_water,
@@ -66,7 +66,7 @@ class NotificationConsolidationService
     end
 
     # MAX(id) can be below the requested high-water mark when IDs have gaps.
-    connection.exec_update(<<~SQL.squish)
+    connection.update(<<~SQL.squish)
       UPDATE notification_consolidation_states
       SET notification_id_cursor = GREATEST(notification_id_cursor, #{connection.quote(high_water_id)}),
           updated_at = CURRENT_TIMESTAMP
@@ -87,7 +87,7 @@ class NotificationConsolidationService
       raise IncompleteBackfill, "notification consolidation is incomplete: #{stats[:after].inspect}"
     end
 
-    connection.exec_update(<<~SQL.squish)
+    connection.update(<<~SQL.squish)
       UPDATE notification_consolidation_states
       SET completed_at = CURRENT_TIMESTAMP,
           repair_completed_at = CASE
@@ -295,7 +295,7 @@ class NotificationConsolidationService
   end
 
   def self.state(connection = ActiveRecord::Base.connection)
-    connection.exec_insert(<<~SQL.squish)
+    connection.execute(<<~SQL.squish)
       INSERT INTO notification_consolidation_states
         (name, notification_id_cursor, notification_id_high_water, created_at, updated_at)
       VALUES
@@ -326,7 +326,7 @@ class NotificationConsolidationService
         notification_id_finish: notification_id_finish
       )
 
-      connection.exec_insert(<<~SQL)
+      connection.execute(<<~SQL)
         WITH receipt_values AS (
           #{values_sql}
         )
@@ -403,7 +403,7 @@ class NotificationConsolidationService
           AND id <= #{connection.quote(notification_id_finish)}
       SQL
 
-      connection.exec_update(<<~SQL.squish)
+      connection.update(<<~SQL.squish)
         UPDATE notification_consolidation_states
         SET notification_id_cursor = #{connection.quote(notification_id_finish)},
             updated_at = CURRENT_TIMESTAMP

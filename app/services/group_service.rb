@@ -80,17 +80,18 @@ module GroupService
             moderator: false,
           )
 
-          new_memberships = users.map do |user|
-            Membership.new(
-              inviter: actor,
-              user: user,
-              group: g,
+          rows = users.map do |user|
+            {
+              inviter_id: actor&.id,
+              user_id: user.id,
+              group_id: g.id,
+              token: Membership.generate_unique_secure_token,
               volume_email: user.volume_email_default,
               volume_push: user.volume_push_default
-            )
+            }
           end
 
-          Membership.import(new_memberships, on_duplicate_key_ignore: true)
+          Membership.insert_all(rows) if rows.any?
 
           # mark as accepted all invitiations to people who are already part of the org.
           other_group_ids = Group.enabled.where(id: g.parent_or_self.id_and_subgroup_ids).pluck(:id) - Array(g.id)

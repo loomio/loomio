@@ -68,29 +68,50 @@ function skipTextNode(node) {
 
 export function findIsoDatesInDoc(doc) {
   const ranges = [];
-  doc.descendants((node, pos) => {
-    if (node.type.name === 'codeBlock') return false;
-    if (!node.isText || !node.text || skipTextNode(node)) return true;
 
-    for (const { date, start, end } of findIsoDateMatches(node.text)) {
-      ranges.push({
-        date,
-        from: pos + start,
-        to: pos + end,
-      });
+  function walk(node, pos, inOpenTask) {
+    if (node.type.name === 'codeBlock') return;
+
+    const nextInOpenTask = node.type.name === 'taskItem'
+      ? !node.attrs?.checked && !node.attrs?.dismissed
+      : inOpenTask;
+
+    if (node.isText) {
+      if (!node.text || skipTextNode(node)) return;
+      for (const { date, start, end } of findIsoDateMatches(node.text)) {
+        ranges.push({
+          date,
+          from: pos + start,
+          to: pos + end,
+          inOpenTask: nextInOpenTask,
+        });
+      }
+      return;
     }
-    return true;
-  });
+
+    let childPos = pos + (node === doc ? 0 : 1);
+    node.forEach(child => {
+      walk(child, childPos, nextInOpenTask);
+      childPos += child.nodeSize;
+    });
+  }
+
+  walk(doc, 0, false);
   return ranges;
 }
 
-function buildDecorations(doc) {
-  const decorations = findIsoDatesInDoc(doc).map(({ date, from, to }) =>
-    Decoration.inline(from, to, {
-      class: 'lmo-iso-date',
+function buildDecorations(doc, reminderTooltip) {
+  const tooltip = typeof reminderTooltip === 'function' ? reminderTooltip() : reminderTooltip;
+  const decorations = findIsoDatesInDoc(doc).map(({ date, from, to, inOpenTask }) => {
+    const attrs = {
+      class: inOpenTask ? 'lmo-iso-date lmo-iso-date--reminder' : 'lmo-iso-date',
       'data-iso-date': date,
-    })
-  );
+    };
+    if (inOpenTask && tooltip) {
+      attrs.title = tooltip;
+    }
+    return Decoration.inline(from, to, attrs);
+  });
   return DecorationSet.create(doc, decorations);
 }
 
@@ -121,6 +142,7 @@ export const IsoDatePicker = Extension.create({
     return {
       onDateClick: null,
       onInsertDate: null,
+      reminderTooltip: null,
     };
   },
 
@@ -134,13 +156,14 @@ export const IsoDatePicker = Extension.create({
 
   addProseMirrorPlugins() {
     const onDateClick = this.options.onDateClick;
+    const reminderTooltip = this.options.reminderTooltip;
 
     return [
       new Plugin({
         key: PLUGIN_KEY,
         state: {
-          init: (_, state) => buildDecorations(state.doc),
-          apply: (tr, old) => (tr.docChanged ? buildDecorations(tr.doc) : old),
+          init: (_, state) => buildDecorations(state.doc, reminderTooltip),
+          apply: (tr, old) => (tr.docChanged ? buildDecorations(tr.doc, reminderTooltip) : old),
         },
         props: {
           decorations(state) {
@@ -156,7 +179,7 @@ export const IsoDatePicker = Extension.create({
             );
             if (!hit) return false;
 
-            onDateClick({ ...hit, target });
+            onDateClick({ date: hit.date, from: hit.from, to: hit.to, target });
             return false;
           },
         },

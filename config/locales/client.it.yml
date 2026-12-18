@@ -43,6 +43,7 @@ it:
     progress_label: "{done} su {total} completati"
     task_placeholder: Aggiungi una voce ({'@'}menziona per assegnare, AAAA-MM-GG per un promemoria)
     set_reminder: Imposta promemoria
+    reminder_date_tooltip: In questa data verrà inviato un promemoria a tutte le persone assegnate
   templates:
     template_gallery: Galleria di modelli
     title_template: "%{title} Modello"

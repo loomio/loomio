@@ -43,6 +43,7 @@ da:
     progress_label: "{done} af {total} udført"
     task_placeholder: Tilføj et punkt ({'@'}nævn for at tildele, ÅÅÅÅ-MM-DD for påmindelse)
     set_reminder: Indstil påmindelse
+    reminder_date_tooltip: En påmindelse vil blive sendt på denne dato til alle tildelte
   templates:
     template_gallery: Skabelongalleri
     title_template: "%{title} skabelon"

@@ -43,6 +43,7 @@ sv:
     progress_label: "{done} av {total} klara"
     task_placeholder: Lägg till en punkt ({'@'}nämn för att tilldela, ÅÅÅÅ-MM-DD för påminnelse)
     set_reminder: Ställ in påminnelse
+    reminder_date_tooltip: En påminnelse kommer att skickas detta datum till alla tilldelade
   templates:
     template_gallery: Mallgalleri
     title_template: "%{title} mall"

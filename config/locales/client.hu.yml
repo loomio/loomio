@@ -43,6 +43,7 @@ hu:
     progress_label: "{done} / {total} kész"
     task_placeholder: Adj hozzá egy elemet ({'@'}említés a kiosztáshoz, ÉÉÉÉ-HH-NN emlékeztetőhöz)
     set_reminder: Emlékeztető beállítása
+    reminder_date_tooltip: Ezen a napon emlékeztetőt küldünk minden hozzárendelt személynek
   templates:
     template_gallery: Sablongaléria
     title_template: "%{title} Sablon"

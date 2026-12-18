@@ -150,10 +150,18 @@ describe('TaskItemComponent', () => {
       const btn = wrapper.find('.task-item__add-date');
       expect(btn.exists()).toBe(true);
       expect(btn.attributes('title')).toBe('Set reminder');
+      expect(btn.text()).toContain('Set reminder');
 
       await btn.trigger('click');
       expect(openInsertAt).toHaveBeenCalledTimes(1);
       expect(openInsertAt.mock.calls[0][0]).toBe(10 + '@alice Renew permit'.length + 2);
+
+      // Shrinks to icon-only once a YYYY-MM-DD date is already present
+      await wrapper.setProps({ node: fakeNode({ mention: true, text: '@alice Renew permit 2026-12-20' }) });
+      await nextTick();
+      const iconOnlyBtn = wrapper.find('.task-item__add-date');
+      expect(iconOnlyBtn.exists()).toBe(true);
+      expect(iconOnlyBtn.text()).not.toContain('Set reminder');
 
       // Hidden when checked or dismissed
       await wrapper.setProps({ node: fakeNode({ checked: true, mention: true, text: '@alice Renew permit' }) });

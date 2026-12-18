@@ -42,6 +42,7 @@ ja:
     progress_label: "{total}件中{done}件完了"
     task_placeholder: 項目を追加（{'@'}メンションで担当指定、YYYY-MM-DDでリマインダー）
     set_reminder: リマインダーを設定
+    reminder_date_tooltip: この日に担当者全員へリマインダーが送信されます
   templates:
     template_gallery: テンプレートギャラリー
     title_template: "%{title} テンプレート"

@@ -57,7 +57,7 @@ function startPrivateCopy() {
   });
   PlausibleService.trackEvent('start_demo', { props: { template: templateKey.value } });
   Flash.wait('templates.generating_demo');
-  Records.post({ path: 'demos/clone', data: { template: templateKey.value } })
+  Records.post({ path: 'demos/clone', params: { template: templateKey.value } })
     .then(data => {
       EventBus.$emit('closeModal');
       Flash.success('templates.demo_created');
