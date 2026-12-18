@@ -176,7 +176,7 @@ class TaskServiceTest < ActiveSupport::TestCase
 
       queued_args = enqueued_jobs
         .select { |job| job["job_class"] == "PublishTopicModelWorker" }
-        .map { |job| job["arguments"] }
+        .map { |job| job["arguments"].first(2) }
       assert_equal [[record.class.name, record.id], ["Topic", topic.id]], queued_args
 
       publications_by_class = Hash.new { |hash, key| hash[key] = [] }

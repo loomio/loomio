@@ -116,7 +116,7 @@ class MessageChannelServiceTest < ActiveSupport::TestCase
     discussion = discussions(:discussion)
 
     MessageChannelService.stub(:publish_serialized_records, ->(*, **) { flunk "published in the request" }) do
-      assert_enqueued_with(job: PublishTopicModelWorker, args: [ "Discussion", discussion.id ]) do
+      assert_enqueued_with(job: PublishTopicModelWorker, args: [ "Discussion", discussion.id, { exclude_types: [] } ]) do
         MessageChannelService.publish_topic_model(discussion)
       end
     end

@@ -3,11 +3,7 @@ class MessageChannelService
   # This replaces operational TopicItem rows whose only purpose was to carry the
   # model through the realtime channel.
   def self.publish_topic_model(model, exclude_types: [])
-    if exclude_types.present?
-      PublishTopicModelWorker.perform_later(model.class.name, model.id, exclude_types: exclude_types)
-    else
-      PublishTopicModelWorker.perform_later(model.class.name, model.id)
-    end
+    PublishTopicModelWorker.perform_later(model.class.name, model.id, exclude_types: Array(exclude_types))
   end
 
   # Guests are not subscribed to the group channel, so each receives the update
@@ -24,10 +20,9 @@ class MessageChannelService
   end
 
   def self.serialize_shared_models(models, exclude_types: [])
+    exclude_types = Array(exclude_types)
     cache = RecordCache.for_collection(models, nil, exclude_types)
-    scope = { cache: cache, current_user_id: nil }
-    scope[:exclude_types] = exclude_types if exclude_types.present?
-    serialize_models(models, scope: scope)&.as_json
+    serialize_models(models, scope: { cache: cache, current_user_id: nil, exclude_types: exclude_types })&.as_json
   end
 
   def self.publish_models(models, serializer: nil, scope: {}, root: nil, group_id: nil, user_id: nil, topic_id: nil)

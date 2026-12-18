@@ -276,7 +276,7 @@ class ReactionServiceTest < ActiveSupport::TestCase
     reaction, notification = create_notified_reaction(reactable: comment, actor: users(:guest_loud))
 
     assert_no_difference [ -> { Notification.count }, -> { NotificationDelivery.count } ] do
-      assert_enqueued_with(job: PublishTopicModelWorker, args: ["Reaction", reaction.id]) do
+      assert_enqueued_with(job: PublishTopicModelWorker, args: ["Reaction", reaction.id, { exclude_types: [] }]) do
         ReactionService.update(reaction: reaction, params: { reaction: "👍" }, actor: users(:guest_loud))
       end
     end

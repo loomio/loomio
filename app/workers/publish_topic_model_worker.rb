@@ -20,7 +20,7 @@ class PublishTopicModelWorker < ApplicationJob
       MessageChannelService.publish_models(
         [ model ],
         group_id: model.group_id,
-        scope: exclude_types.present? ? { exclude_types: exclude_types } : {}
+        scope: { exclude_types: Array(exclude_types) }
       )
     end
   end
