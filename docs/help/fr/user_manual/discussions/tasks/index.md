@@ -1,22 +1,22 @@
 ---
 title: Listes de tâches
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: f0c8177e69d45924
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: bfcb1c8b30c16df7
-  add-a-checklist: b9c5032b916a8936
-  checklists-views: cd37ef4641837f3f
+  add-a-checklist: f5c7f692786294c9
+  checklists-views: 3d49fb6a8dc0527e
   working-with-items: 647590473d56bee0
-  intended-limits: 0140321f63d2a328
+  intended-limits: e20c6ff2d8ac4333
 title_source: 4d03ed9d62c879a9
 title_generated: 9d3dbe96ef522aa9
 ---
@@ -45,6 +45,8 @@ Si vous écrivez en Markdown, vous pouvez créer des listes de tâches directeme
 
 Mentionnez un membre du groupe avec **@** dans un élément de liste de tâches pour le lui attribuer. Mentionner une personne la notifie comme d’habitude et ajoute l’élément à sa vue personnelle **Listes de tâches**.
 
+Incluez une date au format `YYYY-MM-DD` (par exemple, `2026-12-18`) dans un élément de liste de tâches attribué pour programmer une notification à 7 h 00 à cette date dans le fuseau horaire de la personne à qui l’élément est attribué, uniquement si l’élément n’est pas marqué comme terminé ou ignoré. Les notifications suivent les préférences de notification du fil, du groupe et du compte de l’utilisateur, les dates écrites dans d’autres formats (comme `Dec 18`) ne programment pas de rappels, et les groupes dans lesquels les listes de tâches sont désactivées ignorent les rappels de date.
+
 ![Barre d’outils de l’éditeur mettant en évidence Liste de tâches avec un élément de liste attribué pour une régate](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio rassemble les éléments des listes de tâches provenant des fils non ver
 - **Tous les groupes → Listes de tâches** affiche les éléments de liste de tâches de l’ensemble de vos groupes dans lesquels vous êtes **@mentionné**.
 - **Page du groupe → Listes de tâches** affiche les éléments de liste de tâches du groupe (et éventuellement des sous-groupes), avec des filtres par statut (**À faire**, **Terminées**, **Ignorées** ou **Tous**), personne, sous-groupe, tag de catégorie et recherche.
 
-Chaque élément renvoie directement vers la publication source afin que vous puissiez lire le contexte environnant. Lorsqu’un fil est verrouillé, ses éléments de liste de tâches disparaissent automatiquement des vues actives des listes de tâches tout en restant intacts dans le fil.
+Chaque élément renvoie directement vers la publication source afin que vous puissiez lire le contexte environnant. Les fils et publications contenant des listes de tâches affichent également un compteur d’avancement compact (tel que **2/5**) sur les aperçus de fils, les en-têtes d’éléments et les cartes Listes de tâches, comptant les éléments ouverts et terminés tout en excluant les éléments ignorés. Lorsqu’un fil est verrouillé, ses éléments de liste de tâches disparaissent automatiquement des vues actives des listes de tâches tout en restant intacts dans le fil.
 
 Les administrateurs du groupe peuvent activer ou désactiver l’onglet Listes de tâches dans **Paramètres → Fonctionnalités**.
 
@@ -88,6 +90,6 @@ Les listes de tâches sont également reprises dans les notifications par e-mail
 
 Les listes de tâches sont volontairement légères afin que Loomio reste centré sur la discussion et la prise de décision plutôt que de devenir un système de gestion de projet.
 
-- Il n’y a ni dates d’échéance, ni e-mails de rappel automatiques, ni priorités, ni dépendances, ni tableaux Kanban, ni flux de tâches récurrentes.
+- Il n’y a ni sélecteurs de date, ni calendriers de rappel personnalisés, ni priorités, ni dépendances, ni tableaux Kanban, ni flux de tâches récurrentes.
 - Les listes de tâches conviennent particulièrement aux courtes listes d’actions de suivi concrètes liées à un fil ou à une décision.
 - Si votre équipe a besoin d’un suivi de projet ou de sprint, conservez la décision et la conclusion générale dans Loomio et ajoutez un lien vers votre outil dédié de gestion de projet. Consultez [Intégrations](/en/user_manual/integrations) pour découvrir comment Loomio s’articule avec d’autres outils.

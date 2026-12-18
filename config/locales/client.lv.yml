@@ -926,6 +926,7 @@ lv:
       group_mentioned: "%{actor} pieminēja grupu: %{title}"
       user_reminded: "%{actor} atgādina tev balsot: %{title}"
       new_moderator: "%{actor} iecēla tevi par %{title} moderatoru"
+      task_due: 'Kontrolsaraksta atgādinājums: %{title}'
     with_title:
       unknown_sender: Lūdzu, pārbaudi e-pastu no neatpazīta sūtītāja
       comment_replied_to: "%{actor} atbildēja tev: %{title}"
@@ -968,6 +969,7 @@ lv:
       group_mentioned: "%{actor} pieminēja grupu: %{title}"
       user_reminded: "%{actor} atgādina nobalsot: %{title}"
       new_moderator: "%{actor} iecēla tevi par %{title} moderatoru"
+      task_due: 'Pienācis kontrolsaraksta vienuma termiņš: %{title}'
     without_title:
       unknown_sender: Pārskati e-pastu no neatpazīta sūtītāja
       discussion_announced: "%{actor} uzaicināja tevi uz diskusiju"
@@ -1007,6 +1009,7 @@ lv:
       user_mentioned: "%{actor} tevi pieminēja"
       group_mentioned: "%{actor} pieminēja grupu"
       user_reminded: "%{actor} atgādina nobalsot"
+      task_due: Pienācis kontrolsaraksta vienuma termiņš
     hints:
       poll_closing_soon: Tagad ir īstais brīdis nobalsot, mainīt savu izvēli vai mudināt citus piedalīties.
       poll_closing_soon_author: Vari atgādināt citiem nobalsot vai pagarināt termiņu.

@@ -862,6 +862,7 @@ zh_TW:
       thread_locked: "%{actor} 鎖定了主題：%{title}"
       membership_request_declined: 您加入 %{title} 的請求已被拒絕
       new_moderator: "%{actor} 讓您成為了 %{title} 的版主"
+      task_due: 檢查清單項目到期：%{title}
     without_title:
       unknown_sender: 請檢查來自無法識別的寄件者的電子郵件
       group_announced: "%{actor} 邀請您加入群組"
@@ -901,6 +902,7 @@ zh_TW:
       outcome_updated: "%{actor} 更新了結論"
       thread_locked: "%{actor} 鎖定了該對話串"
       membership_request_declined: 您加入 %{title} 的請求已被拒絕
+      task_due: 檢查清單項目到期
     hints:
       poll_closing_soon: 現在是投票、變更您的心意或鼓勵他人參與的好時機。
       poll_closing_soon_author: 您可能希望提醒人們投票或延長截止日期。
@@ -947,6 +949,7 @@ zh_TW:
       thread_locked: "%{actor} 鎖定了主題：%{title}"
       membership_request_declined: 您加入 %{title} 的請求已被拒絕
       new_moderator: "%{actor} 讓您成為了 %{title} 的版主"
+      task_due: 檢查清單提醒：%{title}
   discussion_fork_actions:
     move: 移動
     moved: 正在移動留言，這可能需要一點時間

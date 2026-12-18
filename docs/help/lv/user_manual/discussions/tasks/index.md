@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: f0c8177e69d45924
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: 490f55509159dd7e
-  add-a-checklist: f8ec90882683ff8d
-  checklists-views: 20935955d254502b
+  add-a-checklist: fdebed88b7d6891e
+  checklists-views: 9b64337e49351889
   working-with-items: 33c4660ae769ac43
-  intended-limits: d481b8e4df02ed87
+  intended-limits: 9078940c78084dde
 title: Kontrolsaraksti
 title_source: 4d03ed9d62c879a9
 title_generated: ab7edff699785836
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,6 +45,8 @@ Ja raksti Markdown formātā, vari izveidot kontrolsarakstus tieši, izmantojot 
 
 Piemini grupas dalībnieku ar **@** kontrolsaraksta vienumā, lai to viņam piešķirtu. Kāda pieminēšana nosūta viņam paziņojumu kā parasti un pievieno vienumu viņa personīgajam skatam **Kontrolsaraksti**.
 
+Iekļauj datumu formātā `YYYY-MM-DD` (piemēram, `2026-12-18`) piešķirtā kontrolsaraksta vienumā, lai ieplānotu paziņojumu plkst. 7.00 šajā datumā piešķirtā lietotāja laika joslā, ja vien vienums nav atzīmēts kā izpildīts vai noraidīts. Paziņojumi ievēro lietotāja pavediena, grupas un konta paziņojumu preferences, citos formātos (piemēram, `Dec 18`) rakstīti datumi neieplāno atgādinājumus, un grupas, kurās Kontrolsaraksti ir izslēgti, ignorē datumu atgādinājumus.
+
 ![Redaktora rīkjosla, kurā izcelts Kontrolsaraksts ar piešķirtu regates kontrolsaraksta vienumu](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio apkopo kontrolsarakstu vienumus no neaizslēgtiem pavedieniem divos skato
 - **Visas grupas → Kontrolsaraksti** parāda kontrolsarakstu vienumus visās tavās grupās, kuros tu esi **@pieminēts**.
 - **Grupas lapa → Kontrolsaraksti** parāda kontrolsarakstu vienumus visā grupā (un pēc izvēles apakšgrupās) ar filtriem pēc statusa (**Darāms**, **Izpildīts**, **Noraidīts** vai **Visi**), personas, apakšgrupas, kategorijas birkas un meklēšanas.
 
-Katrs vienums ved tieši atpakaļ uz avota ierakstu, lai tu varētu izlasīt apkārtējo kontekstu. Kad pavediens tiek aizslēgts, tā kontrolsaraksta vienumi automātiski pazūd no aktīvajiem Kontrolsarakstu skatiem, taču paliek neskarti pašā pavedienā.
+Katrs vienums ved tieši atpakaļ uz avota ierakstu, lai tu varētu izlasīt apkārtējo kontekstu. Pavedieni un ieraksti ar kontrolsarakstiem rāda arī kompaktu izpildes skaitītāju (piemēram, **2/5**) pavedienu priekšskatījumos, vienumu galvenēs un Kontrolsarakstu kartītēs, skaitot atvērtos un izpildītos vienumus, bet izslēdzot noraidītos. Kad pavediens tiek aizslēgts, tā kontrolsaraksta vienumi automātiski pazūd no aktīvajiem Kontrolsarakstu skatiem, taču paliek neskarti pašā pavedienā.
 
 Grupas administratori var ieslēgt vai izslēgt cilni Kontrolsaraksti sadaļā **Iestatījumi → Funkcijas**.
 
@@ -88,6 +90,6 @@ Kontrolsaraksti tiek pārnesti arī uz e-pasta paziņojumiem (`☐`, `☑`, `⊘
 
 Kontrolsaraksti ir apzināti vienkārši, lai Loomio saglabātu fokusu uz diskusijām un lēmumu pieņemšanu, nevis kļūtu par projektu pārvaldības sistēmu.
 
-- Nav izpildes termiņu, automatizētu atgādinājuma e-pastu, prioritāšu, atkarību, Kanban tāfeļu vai atkārtotu uzdevumu darbplūsmu.
+- Nav datumu atlasītāju, pielāgotu atgādinājumu grafiku, prioritāšu, atkarību, Kanban tāfeļu vai atkārtotu uzdevumu darbplūsmu.
 - Kontrolsaraksti vislabāk darbojas īsiem konkrētu nākamo soļu sarakstiem, kas saistīti ar pavedienu vai lēmumu.
 - Ja tavai komandai nepieciešama projektu vai sprintu izsekošana, saglabā lēmumu un vispārējo secinājumu Loomio un pievieno saiti uz savu specializēto projektu pārvaldības rīku. Skati [Integrācijas](/en/user_manual/integrations), lai uzzinātu, kā Loomio darbojas kopā ar citiem rīkiem.

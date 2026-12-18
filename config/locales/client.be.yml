@@ -872,6 +872,7 @@ be:
       user_reminded: "%{actor} нагадвае вам прагаласаваць за: %{title}"
       membership_request_declined: Ваш запыт на далучэнне да %{title} быў адхілены
       new_moderator: "%{actor} прызначае вас мадэратарам %{title}"
+      task_due: 'Напамін па кантрольным спісе: %{title}'
     with_title:
       unknown_sender: Калі ласка, праглядзіце ліст ад невядомага адпраўніка
       comment_replied_to: "%{actor} адказаў вам у: %{title}"
@@ -914,6 +915,7 @@ be:
       user_reminded: "%{actor} нагадвае вам прагаласаваць за: %{title}"
       membership_request_declined: Ваш запыт на далучэнне да %{title} быў адхілены
       new_moderator: "%{actor} прызначае вас мадэратарам %{title}"
+      task_due: 'Тэрмін пункта кантрольнага спіса ў: %{title}'
     without_title:
       unknown_sender: Калі ласка, праглядзіце ліст ад невядомага адпраўніка
       discussion_announced: "%{actor} запрасіў вас да дыскусіі"
@@ -953,6 +955,7 @@ be:
       group_mentioned: "%{actor} згадаў групу"
       user_reminded: "%{actor} нагадвае вам прагаласаваць"
       membership_request_declined: Ваш запыт на далучэнне да %{title} быў адхілены
+      task_due: Тэрмін пункта кантрольнага спіса
     hints:
       poll_closing_soon: Зараз самы час прагаласаваць, змяніць сваё меркаванне або заахвоціць іншых да ўдзелу.
       poll_closing_soon_author: Магчыма, вы захочаце нагадаць людзям прагаласаваць або падоўжыць тэрмін.

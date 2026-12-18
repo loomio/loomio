@@ -926,6 +926,7 @@ nb:
       group_mentioned: "%{actor} omtalte gruppen i: %{title}"
       user_reminded: "%{actor} minner deg på å stemme i: %{title}"
       new_moderator: "%{actor} gjorde deg til moderator for %{title}"
+      task_due: 'Sjekklistepåminnelse: %{title}'
     with_title:
       unknown_sender: Se gjennom e-post fra en ukjent avsender
       comment_replied_to: "%{actor} svarte deg i: %{title}"
@@ -968,6 +969,7 @@ nb:
       group_mentioned: "%{actor} omtalte gruppen i: %{title}"
       user_reminded: "%{actor} minner deg på å stemme i: %{title}"
       new_moderator: "%{actor} gjorde deg til moderator for %{title}"
+      task_due: 'Sjekklistepunkt forfaller i: %{title}'
     without_title:
       unknown_sender: Se gjennom e-post fra ukjent avsender
       discussion_announced: "%{actor} inviterte deg til en diskusjon"
@@ -1007,6 +1009,7 @@ nb:
       user_mentioned: "%{actor} omtalte deg"
       group_mentioned: "%{actor} omtalte gruppen"
       user_reminded: "%{actor} minner deg på å stemme"
+      task_due: Sjekklistepunkt forfaller
     hints:
       poll_closing_soon: Nå passer det å stemme, ombestemme deg eller oppfordre andre til å delta.
       poll_closing_soon_author: Du kan minne folk på å stemme eller forlenge fristen.

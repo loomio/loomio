@@ -1,22 +1,22 @@
 ---
 title: Checklist
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-18'
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: f0c8177e69d45924
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: 10848bcfe0af5884
-  add-a-checklist: 4d4229f3545643b2
-  checklists-views: 873e65af77e2a92b
+  add-a-checklist: dced6b7f9aa41574
+  checklists-views: 48b7bde0246a2716
   working-with-items: 9472ff405d3a17fc
-  intended-limits: 205f248c576141ad
+  intended-limits: 12c3347fbb73b705
 title_source: 4d03ed9d62c879a9
 title_generated: 7346030400bf2031
 ---
@@ -45,6 +45,8 @@ Se scrivi in Markdown, puoi creare checklist direttamente usando la sintassi sta
 
 Menziona un membro del gruppo con **@** all'interno di una voce della checklist per assegnargliela. Menzionare qualcuno gli invia una notifica come di consueto e aggiunge la voce alla sua vista personale **Checklist**.
 
+Includi una data nel formato `YYYY-MM-DD` (ad esempio, `2026-12-18`) in una voce della checklist assegnata per programmare una notifica alle 7:00 di quella data nel fuso orario dell'utente assegnato, solo se la voce non è contrassegnata come completata o ignorata. Le notifiche seguono le preferenze di notifica della conversazione, del gruppo e dell'account dell'utente; le date scritte in altri formati (come `Dec 18`) non programmano promemoria e i gruppi in cui le Checklist sono disattivate ignorano i promemoria per le date.
+
 ![Barra degli strumenti dell'editor che evidenzia Checklist con una voce della checklist della regata assegnata](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio raccoglie le voci delle checklist dalle conversazioni sbloccate in due vi
 - **Tutti i gruppi → Checklist** mostra le voci delle checklist nei tuoi gruppi in cui sei stato **@menzionato**.
 - **Pagina del gruppo → Checklist** mostra le voci delle checklist in tutto il gruppo (e facoltativamente nei sottogruppi), con filtri per stato (**Da fare**, **Eseguiti**, **Ignorati** o **Tutte**), persona, sottogruppo, tag di categoria e ricerca.
 
-Ogni voce rimanda direttamente al post di origine così puoi leggere il contesto circostante. Quando una conversazione viene bloccata, le voci della sua checklist scompaiono automaticamente dalle viste attive delle Checklist pur rimanendo intatte nella conversazione.
+Ogni voce rimanda direttamente al post di origine così puoi leggere il contesto circostante. Le conversazioni e i post con checklist mostrano anche un contatore compatto di completamento (come **2/5**) nelle anteprime delle conversazioni, nelle intestazioni delle voci e nelle schede Checklist, contando le voci aperte e completate ed escludendo quelle ignorate. Quando una conversazione viene bloccata, le voci della sua checklist scompaiono automaticamente dalle viste attive delle Checklist pur rimanendo intatte nella conversazione.
 
 Gli amministratori del gruppo possono attivare o disattivare la scheda Checklist in **Impostazioni → Funzionalità**.
 
@@ -88,6 +90,6 @@ Le checklist vengono riportate anche nelle notifiche email (`☐`, `☑`, `⊘`)
 
 Le checklist sono intenzionalmente leggere affinché Loomio rimanga concentrato sulla discussione e sul processo decisionale, invece di diventare un sistema di gestione dei progetti.
 
-- Non ci sono date di scadenza, email di promemoria automatiche, priorità, dipendenze, bacheche Kanban o flussi di lavoro per compiti ricorrenti.
+- Non ci sono selettori di data, pianificazioni personalizzate dei promemoria, priorità, dipendenze, bacheche Kanban o flussi di lavoro per compiti ricorrenti.
 - Le checklist funzionano al meglio per brevi elenchi di azioni concrete legate a una conversazione o a una decisione.
 - Se il tuo team ha bisogno di monitorare progetti o sprint, mantieni la decisione e la conclusione ad alto livello in Loomio e inserisci un link al tuo strumento dedicato di gestione dei progetti. Vedi [Integrazioni](/en/user_manual/integrations) per scoprire come Loomio si integra con altri strumenti.

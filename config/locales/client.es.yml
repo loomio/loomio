@@ -861,6 +861,7 @@ es:
       thread_locked: "%{actor} bloqueó el hilo: %{title}"
       membership_request_declined: Tu solicitud para unirte a %{title} fue rechazada
       new_moderator: "%{actor} te hizo moderador de %{title}"
+      task_due: 'Vence una tarea en: %{title}'
     without_title:
       unknown_sender: Revisa el correo electrónico del remitente no reconocido
       group_announced: "%{actor} te invitó al grupo"
@@ -900,6 +901,7 @@ es:
       outcome_updated: "%{actor} actualizó la conclusión"
       thread_locked: "%{actor} bloqueó el hilo"
       membership_request_declined: Tu solicitud para unirte a %{title} fue rechazada
+      task_due: Vence una tarea
     hints:
       poll_closing_soon: Ahora es un buen momento para votar, cambiar de opinión o animar a otros a participar.
       poll_closing_soon_author: Es posible que desees recordar a las personas que voten o extiendan la fecha límite.
@@ -946,6 +948,7 @@ es:
       thread_locked: "%{actor} bloqueó el hilo: %{title}"
       membership_request_declined: Tu solicitud para unirte a %{title} fue rechazada
       new_moderator: "%{actor} te hizo moderador de %{title}"
+      task_due: 'Recordatorio de lista de tareas: %{title}'
   discussion_fork_actions:
     move: Mover
     moved: Moviendo comentarios, esto podría llevar un tiempo

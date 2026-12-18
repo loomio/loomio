@@ -22,6 +22,8 @@ If you write in Markdown, you can create checklists directly using standard chec
 
 Mention a group member with **@** inside a checklist item to assign it to them. Mentioning someone notifies them as usual and adds the item to their personal **Checklists** view.
 
+Include a date in the format `YYYY-MM-DD` (for example, `2026-12-18`) in an assigned checklist item to schedule a notification at 7:00 am on that date in the assigned user's timezone, only if the item is not marked as complete or dismissed. Notifications follow the user's thread, group, and account notification preferences, dates written in other formats (such as `Dec 18`) do not schedule reminders, and groups with Checklists turned off ignore date reminders.
+
 ![Editor toolbar highlighting Checklist with an assigned regatta checklist item](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -33,7 +35,7 @@ Loomio gathers checklist items from unlocked threads into two views, grouped by 
 - **All groups → Checklists** shows checklist items across your groups where you are **@mentioned**.
 - **Group page → Checklists** shows checklist items across the group (and optionally subgroups), with filters for status (**To do**, **Done**, **Dismissed**, or **All**), person, subgroup, category tag, and search.
 
-Each item links straight back to the source post so you can read the surrounding context. When a thread is locked, its checklist items drop out of active Checklists views automatically while remaining intact in the thread.
+Each item links straight back to the source post so you can read the surrounding context. Threads and posts with checklists also display a compact completion counter (such as **2/5**) on thread previews, item headers, and Checklists cards, counting open and completed items while excluding dismissed ones. When a thread is locked, its checklist items drop out of active Checklists views automatically while remaining intact in the thread.
 
 Group admins can turn the Checklists tab on or off in **Settings → Features**.
 
@@ -65,6 +67,6 @@ Checklists also carry through to email notifications (`☐`, `☑`, `⊘`), chat
 
 Checklists are intentionally lightweight so Loomio stays focused on discussion and decision-making rather than becoming a project management system.
 
-- There are no due dates, automated reminder emails, priorities, dependencies, Kanban boards, or recurring task workflows.
+- There are no date pickers, custom reminder schedules, priorities, dependencies, Kanban boards, or recurring task workflows.
 - Checklists work best for short lists of concrete follow-ups tied to a thread or decision.
 - If your team needs project or sprint tracking, keep the decision and high-level outcome in Loomio and link to your dedicated project-management tool. See [Integrations](/en/user_manual/integrations) for how Loomio fits alongside other tools.

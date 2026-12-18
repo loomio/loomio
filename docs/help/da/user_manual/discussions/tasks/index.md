@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: f0c8177e69d45924
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: 7940c3016bea1c9c
-  add-a-checklist: 22cdad2e6721499f
-  checklists-views: 4b17d68285c25549
+  add-a-checklist: c2c9368b32fd0186
+  checklists-views: 98b93b18f4d7629f
   working-with-items: 0a2eeb02686bfabf
-  intended-limits: cebe3c2b0eae0255
+  intended-limits: a207700a12b2fff7
 title: Tjeklister
 title_source: 4d03ed9d62c879a9
 title_generated: d61596e0f6a7a4c6
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,6 +45,8 @@ Hvis du skriver i Markdown, kan du oprette tjeklister direkte med standard afkry
 
 Nævn et gruppemedlem med **@** i et tjeklistepunkt for at tildele punktet til vedkommende. Når du nævner nogen, får de en notifikation som normalt, og punktet tilføjes til deres personlige visning **Tjeklister**.
 
+Inkluder en dato i formatet `YYYY-MM-DD` (for eksempel `2026-12-18`) i et tildelt tjeklistepunkt for at planlægge en notifikation kl. 07:00 den pågældende dato i den tildelte brugers tidszone, men kun hvis punktet ikke er markeret som udført eller afvist. Notifikationer følger brugerens notifikationsindstillinger for tråd, gruppe og konto, datoer skrevet i andre formater (såsom `Dec 18`) planlægger ikke påmindelser, og grupper, hvor Tjeklister er slået fra, ignorerer datopåmindelser.
+
 ![Redigeringsværktøjslinje, der fremhæver Tjekliste med et tildelt regatta-tjeklistepunkt](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio samler tjeklistepunkter fra ulåste tråde i to visninger, grupperet efte
 - **Alle grupper → Tjeklister** viser tjeklistepunkter på tværs af dine grupper, hvor du er **@nævnt**.
 - **Gruppeside → Tjeklister** viser tjeklistepunkter på tværs af gruppen (og eventuelt undergrupper) med filtre for status (**Skal gøres**, **Udført**, **Afvist** eller **Alle**), person, undergruppe, kategoritag og søgning.
 
-Hvert punkt linker direkte tilbage til kildeindlægget, så du kan læse den omkringliggende kontekst. Når en tråd låses, forsvinder dens tjeklistepunkter automatisk fra de aktive Tjeklister-visninger, mens de forbliver intakte i tråden.
+Hvert punkt linker direkte tilbage til kildeindlægget, så du kan læse den omkringliggende kontekst. Tråde og indlæg med tjeklister viser også en kompakt fuldførelsestæller (såsom **2/5**) på forhåndsvisninger af tråde, overskrifter på punkter og Tjeklister-kort, som tæller åbne og udførte punkter, mens afviste punkter udelades. Når en tråd låses, forsvinder dens tjeklistepunkter automatisk fra de aktive Tjeklister-visninger, mens de forbliver intakte i tråden.
 
 Gruppeadmins kan slå fanen Tjeklister til eller fra under **Indstillinger → Funktioner**.
 
@@ -88,6 +90,6 @@ Tjeklister følger også med i e-mailnotifikationer (`☐`, `☑`, `⊘`), chati
 
 Tjeklister er bevidst enkle, så Loomio forbliver fokuseret på diskussion og beslutningstagning i stedet for at blive et projektstyringssystem.
 
-- Der er ingen forfaldsdatoer, automatiske påmindelsesmails, prioriteter, afhængigheder, Kanban-tavler eller tilbagevendende opgaveflows.
+- Der er ingen datovælgere, brugerdefinerede påmindelsesplaner, prioriteter, afhængigheder, Kanban-tavler eller tilbagevendende opgaveflows.
 - Tjeklister fungerer bedst til korte lister over konkrete opfølgninger knyttet til en tråd eller beslutning.
 - Hvis dit team har brug for projekt- eller sprintstyring, kan I beholde beslutningen og den overordnede konklusion i Loomio og linke til jeres dedikerede projektstyringsværktøj. Se [Integrationer](/en/user_manual/integrations) for, hvordan Loomio fungerer sammen med andre værktøjer.

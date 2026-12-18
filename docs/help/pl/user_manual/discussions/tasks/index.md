@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: f0c8177e69d45924
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: c1b3915d1578c00e
-  add-a-checklist: 9da19e79845808ce
-  checklists-views: 966872d70cb4aab0
+  add-a-checklist: 78e8b6aa04d02488
+  checklists-views: acf77f105c5d01a6
   working-with-items: 9739850bc20dd87b
-  intended-limits: 7e10cb24505a88e3
+  intended-limits: 020c4f1589a1c43a
 title: Listy kontrolne
 title_source: 4d03ed9d62c879a9
 title_generated: 86588da609236acd
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,6 +45,8 @@ Jeśli piszesz w Markdownie, możesz tworzyć listy kontrolne bezpośrednio za p
 
 Wspomnij o członku grupy za pomocą **@** wewnątrz elementu listy kontrolnej, aby przypisać mu to zadanie. Wspomnienie o kimś wysyła powiadomienie jak zwykle i dodaje element do jego osobistego widoku **Listy kontrolne**.
 
+Dodaj datę w formacie `YYYY-MM-DD` (na przykład `2026-12-18`) w przypisanym elemencie listy kontrolnej, aby zaplanować powiadomienie na godzinę 7:00 w tym dniu w strefie czasowej przypisanej osoby, wyłącznie jeśli element nie został oznaczony jako wykonany ani odrzucony. Powiadomienia uwzględniają preferencje powiadomień użytkownika dotyczące wątku, grupy i konta, daty zapisane w innych formatach (takich jak `Dec 18`) nie planują przypomnień, a grupy z wyłączoną funkcją Listy kontrolne ignorują przypomnienia o datach.
+
 ![Pasek narzędzi edytora z wyróżnioną opcją Lista kontrolna i przypisanym elementem listy kontrolnej regat](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio zbiera elementy list kontrolnych z odblokowanych wątków w dwóch widoka
 - **Wszystkie grupy → Listy kontrolne** pokazuje elementy list kontrolnych ze wszystkich twoich grup, w których **wspomniano o tobie za pomocą @**.
 - **Strona grupy → Listy kontrolne** pokazuje elementy list kontrolnych z całej grupy (oraz opcjonalnie podgrup), z filtrami według statusu (**Do zrobienia**, **Wykonane**, **Odrzucone** lub **Wszystko**), osoby, podgrupy, tagu kategorii i wyszukiwania.
 
-Każdy element prowadzi bezpośrednio do źródłowego wpisu, dzięki czemu możesz przeczytać otaczający go kontekst. Gdy wątek zostanie zablokowany, jego elementy list kontrolnych automatycznie znikają z aktywnych widoków Listy kontrolne, pozostając nienaruszone w samym wątku.
+Każdy element prowadzi bezpośrednio do źródłowego wpisu, dzięki czemu możesz przeczytać otaczający go kontekst. Wątki i wpisy z listami kontrolnymi wyświetlają również kompaktowy licznik ukończenia (na przykład **2/5**) na podglądach wątków, nagłówkach elementów oraz kartach Listy kontrolne, zliczający otwarte i wykonane elementy z pominięciem odrzuconych. Gdy wątek zostanie zablokowany, jego elementy list kontrolnych automatycznie znikają z aktywnych widoków Listy kontrolne, pozostając nienaruszone w samym wątku.
 
 Administratorzy grupy mogą włączyć lub wyłączyć kartę Listy kontrolne w **Ustawienia → Funkcje**.
 
@@ -88,6 +90,6 @@ Listy kontrolne są również przenoszone do powiadomień e-mail (`☐`, `☑`, 
 
 Listy kontrolne są celowo lekkie, aby Loomio pozostało skupione na dyskusji i podejmowaniu decyzji, zamiast stawać się systemem do zarządzania projektami.
 
-- Nie ma terminów realizacji, automatycznych e-maili z przypomnieniami, priorytetów, zależności, tablic Kanban ani cyklicznych przepływów zadań.
+- Nie ma selektorów daty, niestandardowych harmonogramów przypomnień, priorytetów, zależności, tablic Kanban ani cyklicznych przepływów zadań.
 - Listy kontrolne najlepiej sprawdzają się w przypadku krótkich list konkretnych działań powiązanych z wątkiem lub decyzją.
 - Jeśli twój zespół potrzebuje śledzenia projektów lub sprintów, zachowaj decyzję i ogólną konkluzję w Loomio oraz dodaj link do dedykowanego narzędzia do zarządzania projektami. Zobacz [Integracje](/en/user_manual/integrations), aby dowiedzieć się, jak Loomio współpracuje z innymi narzędziami.

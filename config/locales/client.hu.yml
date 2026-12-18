@@ -861,6 +861,7 @@ hu:
       thread_locked: "%{actor} zárolta a témát: %{title}"
       membership_request_declined: A(z) %{title} közösséghez való csatlakozási kérelmét elutasították
       new_moderator: "%{actor} moderátorrá tett itt: %{title}"
+      task_due: 'Esedékes ellenőrzőlista-elem itt: %{title}'
     without_title:
       unknown_sender: Kérjük, tekintse át az ismeretlen feladótól kapott e-mailt
       group_announced: "%{actor} meghívott egy csoportba"
@@ -900,6 +901,7 @@ hu:
       outcome_updated: "%{actor} frissítette az eredményt"
       thread_locked: "%{actor} zárolta a témát"
       membership_request_declined: A(z) %{title} közösséghez való csatlakozási kérelmét elutasították
+      task_due: Esedékes ellenőrzőlista-elem
     hints:
       poll_closing_soon: Itt az ideje, hogy szavazzon, meggondolja magát, vagy bátorítson másokat a részvételre.
       poll_closing_soon_author: Emlékeztetheti az embereket, hogy szavazzanak, vagy hosszabbítsák meg a határidőt.
@@ -946,6 +948,7 @@ hu:
       thread_locked: "%{actor} zárolta a témát: %{title}"
       membership_request_declined: A(z) %{title} közösséghez való csatlakozási kérelmét elutasították
       new_moderator: "%{actor} moderátorrá tett itt: %{title}"
+      task_due: 'Ellenőrzőlista-emlékeztető: %{title}'
   discussion_fork_actions:
     move: Mozgat
     moved: A megjegyzések áthelyezése eltarthat egy ideig

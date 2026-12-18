@@ -859,6 +859,7 @@ da:
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
       new_moderator: "%{actor} har gjort dig til moderator af %{title}"
+      task_due: 'Tjeklistepunkt forfalder i: %{title}'
     without_title:
       unknown_sender: Gennemgå venligst e-mail fra ukendt afsender
       group_announced: "%{actor} inviterede dig til en gruppe"
@@ -898,6 +899,7 @@ da:
       outcome_updated: "%{actor} opdaterede resultatet"
       thread_locked: "%{actor} låste tråden"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
+      task_due: Tjeklistepunkt forfalder
     hints:
       poll_closing_soon: Nu er det et godt tidspunkt at stemme, ændre mening eller opfordre andre til at deltage.
       poll_closing_soon_author: Du vil måske gerne minde folk om at stemme eller forlænge fristen.
@@ -944,6 +946,7 @@ da:
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din anmodning om at blive medlem af %{title} blev afvist
       new_moderator: "%{actor} har gjort dig til moderator af %{title}"
+      task_due: 'Tjeklistepåmindelse: %{title}'
   discussion_fork_actions:
     move: Flyt
     moved: Bevægende kommentarer, det kan tage et øjeblik

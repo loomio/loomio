@@ -859,6 +859,7 @@ sl:
       thread_locked: "%{actor} je zaklenil nit: %{title}"
       membership_request_declined: Vaša zahteva za pridružitev %{title} je bila zavrnjena
       new_moderator: "%{actor} vas je postavil za moderatorja %{title}"
+      task_due: 'Rok za postavko kontrolnega seznama v: %{title}'
     without_title:
       unknown_sender: Preglejte e-pošto neprepoznanega pošiljatelja
       group_announced: "%{actor} vas je povabil v skupino"
@@ -898,6 +899,7 @@ sl:
       outcome_updated: "%{actor} je posodobil sklep"
       thread_locked: "%{actor} je zaklenil nit"
       membership_request_declined: Vaša zahteva za pridružitev %{title} je bila zavrnjena
+      task_due: Rok za postavko kontrolnega seznama
     hints:
       poll_closing_soon: Zdaj je pravi čas, da glasujete, si premislite ali spodbudite druge k sodelovanju.
       poll_closing_soon_author: Morda boste želeli opomniti ljudi, naj glasujejo ali podaljšati rok.
@@ -944,6 +946,7 @@ sl:
       thread_locked: "%{actor} je zaklenil nit: %{title}"
       membership_request_declined: Vaša zahteva za pridružitev %{title} je bila zavrnjena
       new_moderator: "%{actor} vas je postavil za moderatorja %{title}"
+      task_due: 'Opomnik kontrolnega seznama: %{title}'
   discussion_fork_actions:
     move: Premakni se
     moved: Ganljivi komentarji, to lahko traja nekaj časa

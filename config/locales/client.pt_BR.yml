@@ -869,6 +869,7 @@ pt_BR:
       thread_locked: "%{actor} bloqueou a thread: %{title}"
       membership_request_declined: Seu pedido para participar do %{title} foi recusado
       new_moderator: "%{actor} tornou você moderador de %{title}"
+      task_due: 'Item de checklist vencendo em: %{title}'
     without_title:
       unknown_sender: Revise o e-mail de um remetente não reconhecido
       group_announced: "%{actor} convidou você para um grupo"
@@ -908,6 +909,7 @@ pt_BR:
       outcome_updated: "%{actor} atualizou a conclusão"
       thread_locked: "%{actor} bloqueou a thread"
       membership_request_declined: Seu pedido para participar do %{title} foi recusado
+      task_due: Item de checklist vencendo
     hints:
       poll_closing_soon: Agora é um bom momento para votar, mudar de ideia ou encorajar outras pessoas a participar.
       poll_closing_soon_author: Você pode querer lembrar as pessoas de votar ou estender o prazo.
@@ -954,6 +956,7 @@ pt_BR:
       thread_locked: "%{actor} bloqueou a thread: %{title}"
       membership_request_declined: Seu pedido para participar do %{title} foi recusado
       new_moderator: "%{actor} tornou você moderador de %{title}"
+      task_due: 'Lembrete de checklist: %{title}'
   discussion_fork_actions:
     move: Mover
     moved: Mudando os comentários, isso pode demorar um pouco

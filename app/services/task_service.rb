@@ -2,6 +2,7 @@ class TaskService
   MARKDOWN_TASK_PATTERN = /^([ \t]*[-+*][ \t]+\[)([ xX\-~])(\][ \t]+)(.+)$/
   MARKDOWN_FENCE_PATTERN = /^[ \t]*(?:```|~~~)/
   MARKDOWN_MENTION_PATTERN = /(?:^|[^\p{L}\p{N}_])@([a-z0-9_]+(?:-[a-z0-9_]+)*)/i
+  ISO_DATE_PATTERN = /\b(\d{4}-\d{2}-\d{2})\b/
 
   def self.update_done(task, actor, done)
     update_state(task, actor, done ? :done : :open)
@@ -55,33 +56,95 @@ class TaskService
 
     topic_id = resolve_topic_id(model)
     discarded_at = resolve_discarded_at(model)
+    reminders_enabled = reminders_enabled?(model)
+    today = Date.current
 
     tasks_data.each do |data|
       mentioned_users = resolve_mentioned_users(model, data)
       existing = existing_by_position[data[:position]]
       dismissed = Boolean(data[:dismissed])
       done = !dismissed && Boolean(data[:done])
+      due_on = resolve_due_on(
+        data[:name],
+        existing: existing,
+        reminders_enabled: reminders_enabled,
+        today: today
+      )
 
       if existing
+        due_on_changed = existing.due_on != due_on
         existing.update!(
           name: data[:name],
           topic_id: topic_id,
           discarded_at: discarded_at,
+          due_on: due_on,
           users: mentioned_users,
           done_at: done ? (existing.done_at || Time.current) : nil,
           dismissed_at: dismissed ? (existing.dismissed_at || Time.current) : nil
         )
+        existing.tasks_users.update_all(reminded_at: nil, updated_at: Time.current) if due_on_changed
       else
         model.tasks.create!(
           position: data[:position],
           name: data[:name],
           topic_id: topic_id,
           discarded_at: discarded_at,
+          due_on: due_on,
           users: mentioned_users,
           done_at: done ? Time.current : nil,
           dismissed_at: dismissed ? Time.current : nil
         )
       end
+    end
+  end
+
+  def self.send_due_reminders(now: Time.current)
+    TasksUser.where(reminded_at: nil)
+             .joins(:task, :user)
+             .where(tasks: { discarded_at: nil, done_at: nil, dismissed_at: nil })
+             .where("tasks.due_on IS NOT NULL AND tasks.due_on <= ?", now.utc.to_date + 1.day)
+             .where(users: { deactivated_at: nil })
+             .preload(:user, task: :record)
+             .find_each do |task_user|
+      task = task_user.task
+      user = task_user.user
+      record = task&.record
+      next unless record && user&.active?
+
+      fire_at = reminder_fire_at(task.due_on, user)
+      next if now < fire_at
+
+      if task_user.updated_at >= fire_at
+        TasksUser.where(id: task_user.id, reminded_at: nil).update_all(reminded_at: now)
+        next
+      end
+
+      next if record.respond_to?(:discarded?) && record.discarded?
+      next unless reminders_enabled?(record)
+      next unless NotificationService.group_enabled?(record)
+
+      topic = record.respond_to?(:topic) ? record.topic : nil
+      next if topic && (topic.discarded_at.present? || topic.locked_at.present?)
+      next unless user.can?(:show, record)
+
+      claimed = TasksUser.where(id: task_user.id, reminded_at: nil).update_all(reminded_at: now)
+      next unless claimed == 1
+
+      NotificationService.create!(
+        kind: "task_due",
+        subject: record,
+        actor: record.respond_to?(:author) ? record.author : nil,
+        recipient_user_ids: [ user.id ],
+        recipient_message: task.name
+      )
+    end
+  end
+
+  def self.parse_iso_dates(text)
+    String(text).scan(ISO_DATE_PATTERN).filter_map do |match|
+      Date.iso8601(match[0])
+    rescue Date::Error
+      nil
     end
   end
 
@@ -231,6 +294,32 @@ class TaskService
     end
   end
   private_class_method :resolve_topic_id
+
+  def self.reminders_enabled?(model)
+    return model.tasks_enabled? if model.is_a?(Group)
+
+    group = model.group if model.respond_to?(:group)
+    return true if group.blank?
+
+    Group.where(id: group.id, tasks_enabled: true).exists?
+  end
+  private_class_method :reminders_enabled?
+
+  def self.resolve_due_on(text, existing:, reminders_enabled:, today:)
+    return nil unless reminders_enabled
+
+    dates = parse_iso_dates(text)
+    return existing.due_on if existing&.due_on && dates.include?(existing.due_on)
+
+    dates.find { |date| date >= today }
+  end
+  private_class_method :resolve_due_on
+
+  def self.reminder_fire_at(due_on, user)
+    tz = Time.find_zone(user.time_zone.presence) || Time.find_zone("UTC")
+    tz.local(due_on.year, due_on.month, due_on.day, 7, 0, 0)
+  end
+  private_class_method :reminder_fire_at
 
   def self.resolve_discarded_at(model)
     if model.respond_to?(:discarded_at)

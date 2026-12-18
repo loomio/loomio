@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: 1ebb4ca7303b08b6
-  add-a-checklist: f115b641c3808867
-  checklists-views: 1e818eb79103c275
+  add-a-checklist: f0c8177e69d45924
+  checklists-views: 19eae7c772cb9eb6
   working-with-items: d74545d03e449a0c
-  intended-limits: e493e96ae1ac227d
+  intended-limits: 2957594922ce7fe1
 generated:
   introduction: e311c833f836a057
-  add-a-checklist: 9354d70886bd5bce
-  checklists-views: 6103031f87dbbb8c
+  add-a-checklist: 4bdf9aa9d1fad986
+  checklists-views: 4a37b5e17542ee91
   working-with-items: 38e96a6f3f2ba9a8
-  intended-limits: ceb201d72fc905a6
+  intended-limits: 77692269b645e11e
 title: Llistes de comprovació
 title_source: 4d03ed9d62c879a9
 title_generated: 25b25f20b0400508
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5a1d5c6702761b039918194bcac54d9f799a5e11
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -45,6 +45,8 @@ Si escrius en Markdown, pots crear llistes de comprovació directament amb la si
 
 Menciona un membre del grup amb **@** dins d'un element de la llista de comprovació per assignar-l'hi. Mencionar algú li envia una notificació com sempre i afegeix l'element a la seva vista personal de **Llistes de comprovació**.
 
+Inclou una data en el format `YYYY-MM-DD` (per exemple, `2026-12-18`) en un element assignat de la llista de comprovació per programar una notificació a les 7:00 del matí d'aquella data en la zona horària de l'usuari assignat, només si l'element no està marcat com a completat o descartat. Les notificacions segueixen les preferències de notificació del fil, del grup i del compte de l'usuari; les dates escrites en altres formats (com ara `Dec 18`) no programen recordatoris, i els grups amb Llistes de comprovació desactivat ignoren els recordatoris de data.
+
 ![Barra d'eines de l'editor destacant Llista de comprovació amb un element assignat d'una llista de regata](tasklist2.png)
 
 <!-- translation-section: checklists-views -->
@@ -56,7 +58,7 @@ Loomio recull els elements de les llistes de comprovació dels fils desbloquejat
 - **Tots els grups → Llistes de comprovació** mostra els elements de llistes de comprovació de tots els teus grups on estàs **@mencionat**.
 - **Pàgina del grup → Llistes de comprovació** mostra els elements de llistes de comprovació de tot el grup (i opcionalment dels subgrups), amb filtres per estat (**Per fer**, **Fetes**, **Descartades** o **Tots**), persona, subgrup, etiqueta de categoria i cerca.
 
-Cada element enllaça directament a la publicació original perquè puguis llegir el context que l'envolta. Quan un fil es bloqueja, els elements de les seves llistes de comprovació surten automàticament de les vistes actives de Llistes de comprovació mentre romanen intactes al fil.
+Cada element enllaça directament a la publicació original perquè puguis llegir el context que l'envolta. Els fils i les publicacions amb llistes de comprovació també mostren un comptador compacte de compleció (com ara **2/5**) a les previsualitzacions de fils, a les capçaleres dels elements i a les targetes de Llistes de comprovació, comptant els elements oberts i completats i excloent els descartats. Quan un fil es bloqueja, els elements de les seves llistes de comprovació surten automàticament de les vistes actives de Llistes de comprovació mentre romanen intactes al fil.
 
 Els admins del grup poden activar o desactivar la pestanya Llistes de comprovació a **Configuració → Funcionalitats**.
 
@@ -88,6 +90,6 @@ Les llistes de comprovació també es transfereixen a les notificacions per corr
 
 Les llistes de comprovació són deliberadament lleugeres perquè Loomio continuï centrat en la discussió i la presa de decisions en lloc de convertir-se en un sistema de gestió de projectes.
 
-- No hi ha dates de venciment, correus electrònics de recordatori automàtics, prioritats, dependències, taulers Kanban ni fluxos de tasques recurrents.
+- No hi ha selectors de data, horaris de recordatori personalitzats, prioritats, dependències, taulers Kanban ni fluxos de tasques recurrents.
 - Les llistes de comprovació funcionen millor per a llistes curtes de seguiments concrets vinculats a un fil o una decisió.
 - Si el teu equip necessita fer seguiment de projectes o esprints, mantén la decisió i la conclusió general a Loomio i enllaça a la teva eina dedicada de gestió de projectes. Consulta [Integracions](/en/user_manual/integrations) per veure com encaixa Loomio amb altres eines.

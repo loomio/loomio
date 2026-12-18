@@ -859,6 +859,7 @@ fi:
       thread_locked: "%{actor} lukitsi ketjun: %{title}"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
       new_moderator: "%{actor} teki sinusta ryhmän %{title} moderaattorin"
+      task_due: 'Tarkistuslistan kohta erääntyy: %{title}'
     without_title:
       unknown_sender: Tarkista tuntemattoman lähettäjän sähköposti
       group_announced: "%{actor} kutsui sinut ryhmään"
@@ -898,6 +899,7 @@ fi:
       outcome_updated: "%{actor} päivitti lopputuloksen"
       thread_locked: "%{actor} lukitsi ketjun"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
+      task_due: Tarkistuslistan kohta erääntyy
     hints:
       poll_closing_soon: Nyt on hyvä aika äänestää, muuttaa mieltäsi tai kannustaa muita osallistumaan.
       poll_closing_soon_author: Haluat ehkä muistuttaa ihmisiä äänestämään tai pidentää määräaikaa.
@@ -944,6 +946,7 @@ fi:
       thread_locked: "%{actor} lukitsi ketjun: %{title}"
       membership_request_declined: Liittymispyyntösi ryhmään %{title} hylättiin
       new_moderator: "%{actor} teki sinusta ryhmän %{title} moderaattorin"
+      task_due: 'Tarkistuslistan muistutus: %{title}'
   discussion_fork_actions:
     move: Liikkua
     moved: Siirretään kommentteja, tämä voi kestää hetken

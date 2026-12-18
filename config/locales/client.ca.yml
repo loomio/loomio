@@ -861,6 +861,7 @@ ca:
       thread_locked: "%{actor} ha bloquejat el fil: %{title}"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
       new_moderator: "%{actor} t'ha fet moderador de %{title}"
+      task_due: 'Element de la llista pendent a: %{title}'
     without_title:
       unknown_sender: Reviseu el correu electrònic d'un remitent no reconegut
       group_announced: "%{actor} t'ha convidat a un grup"
@@ -900,6 +901,7 @@ ca:
       outcome_updated: "%{actor} ha actualitzat la conclusió"
       thread_locked: "%{actor} ha bloquejat el fil"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
+      task_due: Element de la llista pendent
     hints:
       poll_closing_soon: Ara és un bon moment per votar, canviar d'opinió o animar els altres a participar.
       poll_closing_soon_author: És possible que vulgueu recordar a la gent que voten o allargar el termini.
@@ -946,6 +948,7 @@ ca:
       thread_locked: "%{actor} ha bloquejat el fil: %{title}"
       membership_request_declined: La teva sol·licitud per unir-te a %{title} ha estat rebutjada
       new_moderator: "%{actor} t'ha fet moderador de %{title}"
+      task_due: 'Recordatori de llista de tasques: %{title}'
   discussion_fork_actions:
     move: Mou
     moved: S'estan movent els comentaris, aquesta acció podria tardar uns minuts

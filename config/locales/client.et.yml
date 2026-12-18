@@ -926,6 +926,7 @@ et:
       group_mentioned: "%{actor} mainis gruppi: %{title}"
       user_reminded: "%{actor} tuletab meelde hääletada: %{title}"
       new_moderator: "%{actor} määras sind moderaatoriks: %{title}"
+      task_due: 'Kontrollnimekirja meeldetuletus: %{title}'
     with_title:
       unknown_sender: Palun vaata üle tundmatult saatjalt saabunud e-kiri
       comment_replied_to: "%{actor} vastas sulle: %{title}"
@@ -968,6 +969,7 @@ et:
       group_mentioned: "%{actor} mainis gruppi: %{title}"
       user_reminded: "%{actor} tuletab meelde hääletada: %{title}"
       new_moderator: "%{actor} määras sind moderaatoriks: %{title}"
+      task_due: 'Kontrollnimekirja punkti tähtaeg: %{title}'
     without_title:
       unknown_sender: Vaata üle tundmatu saatja e-kiri
       discussion_announced: "%{actor} kutsus sind arutelusse"
@@ -1007,6 +1009,7 @@ et:
       user_mentioned: "%{actor} mainis sind"
       group_mentioned: "%{actor} mainis gruppi"
       user_reminded: "%{actor} tuletab sulle meelde hääletada"
+      task_due: Kontrollnimekirja punkti tähtaeg
     hints:
       poll_closing_soon: Praegu on hea aeg hääletada, oma meelt muuta või teisi osalema julgustada.
       poll_closing_soon_author: Võid inimestele hääletamist meelde tuletada või tähtaega pikendada.

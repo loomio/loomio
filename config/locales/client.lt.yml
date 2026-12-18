@@ -926,6 +926,7 @@ lt:
       group_mentioned: "%{actor} paminėjo grupę: %{title}"
       user_reminded: "%{actor} primena balsuoti: %{title}"
       new_moderator: "%{actor} paskyrė tave %{title} moderatoriumi"
+      task_due: 'Kontrolinio sąrašo priminimas: %{title}'
     with_title:
       unknown_sender: Peržiūrėk el. laišką iš neatpažinto siuntėjo
       comment_replied_to: "%{actor} atsakė tau: %{title}"
@@ -968,6 +969,7 @@ lt:
       group_mentioned: "%{actor} paminėjo grupę: %{title}"
       user_reminded: "%{actor} primena tau balsuoti: %{title}"
       new_moderator: "%{actor} paskyrė tave %{title} moderatoriumi"
+      task_due: 'Kontrolinio sąrašo punkto terminas: %{title}'
     without_title:
       unknown_sender: Peržiūrėk neatpažinto siuntėjo laišką
       discussion_announced: "%{actor} pakvietė tave į diskusiją"
@@ -1007,6 +1009,7 @@ lt:
       user_mentioned: "%{actor} paminėjo tave"
       group_mentioned: "%{actor} paminėjo grupę"
       user_reminded: "%{actor} primena tau balsuoti"
+      task_due: Kontrolinio sąrašo punkto terminas
     hints:
       poll_closing_soon: Dabar tinkamas metas balsuoti, pakeisti nuomonę arba paskatinti kitus dalyvauti.
       poll_closing_soon_author: Gali priminti žmonėms balsuoti arba pratęsti terminą.

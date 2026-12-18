@@ -859,6 +859,7 @@ ro:
       thread_locked: "%{actor} a blocat firul de discuție: %{title}"
       membership_request_declined: Cererea ta de a te alătura la %{title} a fost respinsă
       new_moderator: "%{actor} te-a făcut moderator în %{title}"
+      task_due: 'Element din lista de verificare scadent în: %{title}'
     without_title:
       unknown_sender: Vă rugăm să examinați e-mailul de la expeditor nerecunoscut
       group_announced: "%{actor} te-a invitat într-un grup"
@@ -898,6 +899,7 @@ ro:
       outcome_updated: "%{actor} a actualizat rezultatul"
       thread_locked: "%{actor} a blocat firul de discuție"
       membership_request_declined: Cererea ta de a te alătura la %{title} a fost respinsă
+      task_due: Element din lista de verificare scadent
     hints:
       poll_closing_soon: Acum este un moment bun să votezi, să te răzgândești sau să încurajezi pe alții să participe.
       poll_closing_soon_author: Poate doriți să reamintiți oamenilor să voteze sau să prelungiți termenul.
@@ -944,6 +946,7 @@ ro:
       thread_locked: "%{actor} a blocat firul de discuție: %{title}"
       membership_request_declined: Cererea ta de a te alătura la %{title} a fost respinsă
       new_moderator: "%{actor} te-a făcut moderator în %{title}"
+      task_due: 'Memento listă de verificare: %{title}'
   discussion_fork_actions:
     move: Mișcare
     moved: Comentarii în mișcare, acest lucru ar putea dura un moment

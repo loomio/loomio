@@ -859,6 +859,7 @@ sv:
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din begäran om att gå med i %{title} avslogs
       new_moderator: "%{actor} gjorde dig till moderator för %{title}"
+      task_due: 'Checklistepunkt förfaller i: %{title}'
     without_title:
       unknown_sender: Granska e-post från okänd avsändare
       group_announced: "%{actor} bjöd in dig till en grupp"
@@ -898,6 +899,7 @@ sv:
       outcome_updated: "%{actor} uppdaterade resultatet"
       thread_locked: "%{actor} låste tråden"
       membership_request_declined: Din begäran om att gå med i %{title} avslogs
+      task_due: Checklistepunkt förfaller
     hints:
       poll_closing_soon: Nu är det ett bra tillfälle att rösta, ändra uppfattning eller uppmuntra andra att delta.
       poll_closing_soon_author: Du kanske vill påminna folk om att rösta eller förlänga tidsfristen.
@@ -944,6 +946,7 @@ sv:
       thread_locked: "%{actor} låste tråden: %{title}"
       membership_request_declined: Din begäran om att gå med i %{title} avslogs
       new_moderator: "%{actor} gjorde dig till moderator för %{title}"
+      task_due: 'Påminnelse om checklista: %{title}'
   discussion_fork_actions:
     move: Flytta
     moved: Rörande kommentarer, det här kan ta en stund

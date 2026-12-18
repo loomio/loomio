@@ -368,4 +368,182 @@ class TaskServiceTest < ActiveSupport::TestCase
     assert_nil group_task.topic_id
     assert_equal [ @member.id ], group_task.user_ids
   end
+
+  test "parses future ISO 8601 dates into due_on and ignores past dates, invalid dates, and groups with tasks disabled" do
+    travel_to Time.utc(2026, 12, 18, 9, 0, 0) do
+      @discussion.update!(
+        description_format: "md",
+        description: <<~MD
+          - [ ] Past date only 2026-12-17 @#{@member.username}
+          - [ ] Invalid date 2026-02-31 @#{@member.username}
+          - [ ] Review 2026-12-01 notes by 2026-12-25 @#{@member.username}
+          - [ ] Today date 2026-12-18 @#{@member.username}
+        MD
+      )
+
+      tasks = @discussion.tasks.order(:position).to_a
+      assert_nil tasks[0].due_on
+      assert_nil tasks[1].due_on
+      assert_equal Date.new(2026, 12, 25), tasks[2].due_on
+      assert_equal Date.new(2026, 12, 18), tasks[3].due_on
+
+      # Preserves due_on and per-user reminded_at across unrelated edits after the date passes
+      tasks[3].tasks_users.update_all(reminded_at: Time.current)
+    end
+
+    travel_to Time.utc(2026, 12, 20, 9, 0, 0) do
+      @discussion.update!(
+        description_format: "md",
+        description: <<~MD
+          - [ ] Past date only 2026-12-17 @#{@member.username}
+          - [ ] Invalid date 2026-02-31 @#{@member.username}
+          - [ ] Review 2026-12-01 notes by 2026-12-28 @#{@member.username}
+          - [ ] Today date 2026-12-18 (updated copy) @#{@member.username}
+        MD
+      )
+
+      reloaded = @discussion.tasks.order(:position).to_a
+      assert_equal Date.new(2026, 12, 28), reloaded[2].due_on
+      assert_nil reloaded[2].tasks_users.sole.reminded_at
+      assert_equal Date.new(2026, 12, 18), reloaded[3].due_on
+      assert_not_nil reloaded[3].tasks_users.sole.reminded_at
+
+      # Groups with checklists turned off do not set reminders
+      @group.update!(tasks_enabled: false)
+      @discussion.update!(
+        description_format: "md",
+        description: "- [ ] Should not set reminder 2026-12-30 @#{@member.username}"
+      )
+      assert_nil @discussion.tasks.reload.sole.due_on
+    end
+  end
+
+  test "send_due_reminders fires at 7am on the date in each assigned user's timezone and respects state, locks, tasks_enabled, and notification preferences" do
+    nz_user = @member
+    la_user = users(:member_loud)
+    nz_user.update!(time_zone: "Pacific/Auckland")
+    la_user.update!(time_zone: "America/Los_Angeles")
+
+    travel_to Time.utc(2026, 12, 17, 12, 0, 0) do
+      @discussion.update!(
+        description_format: "md",
+        description: <<~MD
+          - [ ] Send annual return 2026-12-18 @#{nz_user.username} @#{la_user.username}
+          - [ ] Unassigned item 2026-12-18
+          - [x] Already done 2026-12-18 @#{nz_user.username}
+          - [-] Dismissed item 2026-12-18 @#{nz_user.username}
+          - [ ] Future item 2026-12-20 @#{nz_user.username}
+        MD
+      )
+
+      # 6:00 am NZDT on 2026-12-18 (2026-12-17 17:00 UTC) -> not yet 7am in Auckland
+      assert_no_difference -> { Notification.where(kind: "task_due").count } do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 17, 17, 0, 0))
+      end
+
+      # Locked thread does not fire at 7:00 am NZDT on 2026-12-18 (2026-12-17 18:00 UTC)
+      @discussion.topic.update!(locked_at: Time.current)
+      assert_no_difference -> { Notification.where(kind: "task_due").count } do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 17, 18, 0, 0))
+      end
+      @discussion.topic.update!(locked_at: nil)
+
+      # Group with tasks_enabled: false does not fire
+      @group.update!(tasks_enabled: false)
+      assert_no_difference -> { Notification.where(kind: "task_due").count } do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 17, 18, 0, 0))
+      end
+      @group.update!(tasks_enabled: true)
+
+      # At 7:00 am NZDT on 2026-12-18 (2026-12-17 18:00 UTC), only nz_user is notified (la_user is at 10:00 am Dec 17 PST)
+      assert_difference -> { Notification.where(kind: "task_due").count }, 1 do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 17, 18, 0, 0))
+      end
+
+      nz_notification = Notification.where(kind: "task_due").last
+      assert_equal @discussion, nz_notification.subject
+      assert_equal [ nz_user.id ], nz_notification.recipient_user_ids
+      assert_equal "Send annual return 2026-12-18 @#{nz_user.username} @#{la_user.username}", nz_notification.recipient_message
+
+      # Thread quiet preference suppresses email delivery while still delivering in-app
+      TopicReader.for(topic: @discussion.topic, user: nz_user).update!(volume_email: :quiet, volume_push: :quiet)
+      nz_deliveries = NotificationDeliveryRouter.for(nz_notification).route!
+      assert_includes nz_deliveries.select { |d| d.channel == "in_app" }.map(&:recipient_id), nz_user.id
+      assert_empty nz_deliveries.select { |d| d.channel == "email" }
+      assert_empty nz_deliveries.select { |d| d.channel == "chatbot" }
+
+      # At 6:00 am PST on 2026-12-18 (2026-12-18 14:00 UTC), la_user is not notified yet
+      assert_no_difference -> { Notification.where(kind: "task_due").count } do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 18, 14, 0, 0))
+      end
+
+      # At 7:00 am PST on 2026-12-18 (2026-12-18 15:00 UTC), la_user is notified (and nz_user is NOT re-notified)
+      assert_difference -> { Notification.where(kind: "task_due").count }, 1 do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 18, 15, 0, 0))
+      end
+
+      la_notification = Notification.where(kind: "task_due").last
+      assert_equal [ la_user.id ], la_notification.recipient_user_ids
+      la_deliveries = NotificationDeliveryRouter.for(la_notification).route!
+      email_delivery = la_deliveries.find { |d| d.channel == "email" && d.recipient_id == la_user.id }
+      assert_not_nil email_delivery
+      mail = NotificationMailer.notification(email_delivery.id)
+      assert_includes mail.subject, @discussion.title
+      assert_includes((mail.html_part || mail).body.decoded, "Send annual return 2026-12-18")
+
+      # Running again later does not re-notify either user
+      assert_no_difference -> { Notification.where(kind: "task_due").count } do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 19, 15, 0, 0))
+      end
+    end
+  end
+
+  test "send_due_reminders skips users whose 7am on due_on already passed when the item was created" do
+    nz_user = @member
+    la_user = users(:member_loud)
+    nz_user.update!(time_zone: "Pacific/Auckland")
+    la_user.update!(time_zone: "America/Los_Angeles")
+
+    # 2026-12-18 01:00 UTC is 2:00 pm NZDT Dec 18 (past 7am) and 5:00 pm PST Dec 17 (before 7am Dec 18)
+    travel_to Time.utc(2026, 12, 18, 1, 0, 0) do
+      @discussion.update!(
+        description_format: "md",
+        description: "- [ ] Afternoon note 2026-12-18 @#{nz_user.username} @#{la_user.username}"
+      )
+
+      # nz_user does not get a spurious reminder at 3:00 pm NZDT
+      assert_no_difference -> { Notification.where(kind: "task_due").count } do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 18, 2, 0, 0))
+      end
+
+      # la_user still gets their 7:00 am PST reminder on 2026-12-18
+      assert_difference -> { Notification.where(kind: "task_due").count }, 1 do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 18, 15, 0, 0))
+      end
+      assert_equal [ la_user.id ], Notification.where(kind: "task_due").last.recipient_user_ids
+    end
+  end
+
+  test "send_due_reminders renders email cleanly for group description checklists and respects group volume" do
+    @member.update!(time_zone: "UTC")
+    travel_to Time.utc(2026, 12, 18, 6, 0, 0) do
+      @group.update!(
+        description_format: "md",
+        description: "- [ ] Renew domain 2026-12-18 @#{@member.username}"
+      )
+
+      assert_difference -> { Notification.where(kind: "task_due").count }, 1 do
+        TaskService.send_due_reminders(now: Time.utc(2026, 12, 18, 7, 0, 0))
+      end
+
+      notification = Notification.where(kind: "task_due").last
+      assert_equal @group, notification.subject
+      deliveries = NotificationDeliveryRouter.for(notification).route!
+      email_delivery = deliveries.find { |d| d.channel == "email" && d.recipient_id == @member.id }
+      assert_not_nil email_delivery
+      mail = NotificationMailer.notification(email_delivery.id)
+      assert_includes mail.subject, @group.full_name
+      assert_includes((mail.html_part || mail).body.decoded, "Renew domain 2026-12-18")
+    end
+  end
 end

@@ -16,6 +16,7 @@ class HourlyTaskJob < ApplicationJob
     GeoLocationWorker.perform_later
 
     SendDigestEmailWorker.perform_later
+    SendChecklistRemindersWorker.perform_later
     EnsureDemoQueueWorker.perform_later
     PurgeService.destroy_discarded_groups
     PurgeService.destroy_discarded_subgroups

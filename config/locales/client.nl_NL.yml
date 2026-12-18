@@ -861,6 +861,7 @@ nl_NL:
       thread_locked: "%{actor} heeft de thread vergrendeld: %{title}"
       membership_request_declined: Je verzoek om lid te worden van %{title} is afgewezen
       new_moderator: "%{actor} heeft je moderator gemaakt van %{title}"
+      task_due: 'Deadline voor checklistitem in: %{title}'
     without_title:
       unknown_sender: Controleer de e-mail van een onbekende afzender
       group_announced: "%{actor} heeft je uitgenodigd voor een groep"
@@ -900,6 +901,7 @@ nl_NL:
       outcome_updated: "%{actor} heeft de conclusie bijgewerkt"
       thread_locked: "%{actor} heeft de thread vergrendeld"
       membership_request_declined: Je verzoek om lid te worden van %{title} is afgewezen
+      task_due: Deadline voor checklistitem
     hints:
       poll_closing_soon: Dit is een goed moment om te stemmen, van gedachten te veranderen of anderen aan te moedigen om mee te doen.
       poll_closing_soon_author: Misschien wilt u mensen eraan herinneren om te stemmen of de deadline verlengen.
@@ -946,6 +948,7 @@ nl_NL:
       thread_locked: "%{actor} heeft de thread vergrendeld: %{title}"
       membership_request_declined: Je verzoek om lid te worden van %{title} is afgewezen
       new_moderator: "%{actor} heeft je moderator gemaakt van %{title}"
+      task_due: 'Checklistherinnering: %{title}'
   discussion_fork_actions:
     move: Verplaatsen
     moved: Reacties aan het verplaatsen, dit kan even duren

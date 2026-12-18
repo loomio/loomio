@@ -859,6 +859,7 @@ ru:
       thread_locked: "%{actor} заблокировал ветку обсуждения: %{title}"
       membership_request_declined: Ваш запрос на присоединение к %{title} был отклонен
       new_moderator: "%{actor} назначил вас модератором %{title}"
+      task_due: 'Срок пункта чек-листа в: %{title}'
     without_title:
       unknown_sender: Пожалуйста, просмотрите письмо от неизвестного отправителя
       group_announced: "%{actor} пригласил вас в группу"
@@ -898,6 +899,7 @@ ru:
       outcome_updated: "%{actor} обновил вывод"
       thread_locked: "%{actor} заблокировал тему"
       membership_request_declined: Ваш запрос на присоединение к %{title} был отклонен
+      task_due: Срок пункта чек-листа
     hints:
       poll_closing_soon: Сейчас хорошее время, чтобы проголосовать, передумать или призвать других к участию.
       poll_closing_soon_author: Возможно, вы захотите напомнить людям о необходимости проголосовать или продлить срок.
@@ -944,6 +946,7 @@ ru:
       thread_locked: "%{actor} заблокировал ветку обсуждения: %{title}"
       membership_request_declined: Ваш запрос на присоединение к %{title} был отклонен
       new_moderator: "%{actor} назначил вас модератором %{title}"
+      task_due: 'Напоминание по чек-листу: %{title}'
   discussion_fork_actions:
     move: Переместить
     moved: Перемещение комментариев. Это может занять некоторое время.

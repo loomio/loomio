@@ -859,6 +859,7 @@ el:
       thread_locked: 'Ο %{actor} κλείδωσε το νήμα: %{title}'
       membership_request_declined: Το αίτημά σας για συμμετοχή στο %{title} απορρίφθηκε
       new_moderator: Ο %{actor} σας έκανε συντονιστή του %{title}
+      task_due: 'Στοιχείο λίστας ελέγχου λήγει στο: %{title}'
     without_title:
       unknown_sender: Ελέγξτε τα μηνύματα ηλεκτρονικού ταχυδρομείου από μη αναγνωρισμένο αποστολέα
       group_announced: Ο %{actor} σας προσκάλεσε σε μια ομάδα
@@ -898,6 +899,7 @@ el:
       outcome_updated: Ο %{actor} ενημέρωσε το συμπέρασμα
       thread_locked: Ο %{actor} κλείδωσε το νήμα
       membership_request_declined: Το αίτημά σας για συμμετοχή στο %{title} απορρίφθηκε
+      task_due: Στοιχείο λίστας ελέγχου λήγει
     hints:
       poll_closing_soon: Τώρα είναι η κατάλληλη στιγμή για να ψηφίσετε, να αλλάξετε γνώμη ή να ενθαρρύνετε άλλους να συμμετάσχουν.
       poll_closing_soon_author: Μπορεί να θέλετε να υπενθυμίσετε στους ανθρώπους να ψηφίσουν ή να παρατείνετε την προθεσμία.
@@ -944,6 +946,7 @@ el:
       thread_locked: 'Ο %{actor} κλείδωσε το νήμα: %{title}'
       membership_request_declined: Το αίτημά σας για συμμετοχή στο %{title} απορρίφθηκε
       new_moderator: Ο %{actor} σας έκανε συντονιστή του %{title}
+      task_due: 'Υπενθύμιση λίστας ελέγχου: %{title}'
   discussion_fork_actions:
     move: Κίνηση
     moved: Μετακινώντας τα σχόλια, αυτό μπορεί να διαρκέσει λίγο

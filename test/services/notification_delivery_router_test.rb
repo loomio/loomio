@@ -61,6 +61,7 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
       "poll_expired" => NotificationDeliveryRouters::PollExpired,
       "poll_reminder" => NotificationDeliveryRouters::PollEvent,
       "reaction_created" => NotificationDeliveryRouters::ReactionCreated,
+      "task_due" => NotificationDeliveryRouters::TaskDue,
       "unknown_sender" => NotificationDeliveryRouters::UnknownSender,
       "user_added_to_group" => NotificationDeliveryRouters::UserAddedToGroup,
       "user_mentioned" => NotificationDeliveryRouters::UserMentioned
@@ -111,6 +112,7 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
       "poll_expired" => @poll,
       "poll_reminder" => @poll,
       "reaction_created" => reaction,
+      "task_due" => discussions(:discussion),
       "unknown_sender" => received_email,
       "user_added_to_group" => membership,
       "user_mentioned" => discussions(:discussion)

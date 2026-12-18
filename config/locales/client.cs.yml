@@ -926,6 +926,7 @@ cs:
       group_mentioned: "%{actor} zmiňuje skupinu v: %{title}"
       user_reminded: "%{actor} ti připomíná hlasování v: %{title}"
       new_moderator: "%{actor} ti uděluje roli moderátora v %{title}"
+      task_due: 'Připomínka kontrolního seznamu: %{title}'
     with_title:
       unknown_sender: Zkontroluj prosím e-mail od neznámého odesílatele
       comment_replied_to: "%{actor} ti odpovídá v: %{title}"
@@ -968,6 +969,7 @@ cs:
       group_mentioned: "%{actor} zmiňuje skupinu v: %{title}"
       user_reminded: "%{actor} ti připomíná hlasování v: %{title}"
       new_moderator: "%{actor} ti uděluje roli moderátora v %{title}"
+      task_due: 'Termín položky kontrolního seznamu v: %{title}'
     without_title:
       unknown_sender: Zkontroluj prosím e-mail od neznámého odesílatele
       discussion_announced: "%{actor} tě zve do diskuse"
@@ -1007,6 +1009,7 @@ cs:
       user_mentioned: "%{actor} tě zmiňuje"
       group_mentioned: "%{actor} zmiňuje skupinu"
       user_reminded: "%{actor} ti připomíná hlasování"
+      task_due: Termín položky kontrolního seznamu
     hints:
       poll_closing_soon: Teď je vhodná chvíle hlasovat, změnit názor nebo povzbudit ostatní k účasti.
       poll_closing_soon_author: Můžeš ostatním připomenout hlasování nebo prodloužit lhůtu.

@@ -859,6 +859,7 @@ tr:
       thread_locked: "%{actor} şu konuyu kilitledi: %{title}"
       membership_request_declined: "%{title}'a katılma isteğiniz reddedildi"
       new_moderator: "%{actor} sizi %{title} moderatörü yaptı"
+      task_due: 'Kontrol listesi öğesinin zamanı geldi: %{title}'
     without_title:
       unknown_sender: Lütfen tanınmayan gönderenden gelen e-postayı inceleyin
       group_announced: "%{actor} sizi bir gruba davet etti"
@@ -898,6 +899,7 @@ tr:
       outcome_updated: "%{actor} sonucu güncelledi"
       thread_locked: "%{actor} konuyu kilitledi"
       membership_request_declined: "%{title}'a katılma isteğiniz reddedildi"
+      task_due: Kontrol listesi öğesinin zamanı geldi
     hints:
       poll_closing_soon: Şimdi oy vermek, fikrinizi değiştirmek veya başkalarını katılmaya teşvik etmek için iyi bir zaman.
       poll_closing_soon_author: İnsanlara oy vermelerini hatırlatmak veya son tarihi uzatmak isteyebilirsiniz.
@@ -944,6 +946,7 @@ tr:
       thread_locked: "%{actor} şu konuyu kilitledi: %{title}"
       membership_request_declined: "%{title}'a katılma isteğiniz reddedildi"
       new_moderator: "%{actor} sizi %{title} moderatörü yaptı"
+      task_due: 'Kontrol listesi hatırlatması: %{title}'
   discussion_fork_actions:
     move: Taşı
     moved: Yorumlar taşınıyor, bu işlem biraz zaman alabilir

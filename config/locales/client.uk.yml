@@ -862,6 +862,7 @@ uk:
       thread_locked: "%{actor} заблокував тему: %{title}"
       membership_request_declined: Ваш запит на приєднання до %{title} було відхилено
       new_moderator: "%{actor} зробив вас модератором %{title}"
+      task_due: 'Настав термін пункту списку завдань у: %{title}'
     without_title:
       unknown_sender: Будь ласка, перегляньте електронний лист від нерозпізнаного відправника
       group_announced: "%{actor} запросив вас до групи"
@@ -901,6 +902,7 @@ uk:
       outcome_updated: "%{actor} оновив висновок"
       thread_locked: "%{actor} заблокував тему"
       membership_request_declined: Ваш запит на приєднання до %{title} було відхилено
+      task_due: Настав термін пункту списку завдань
     hints:
       poll_closing_soon: Зараз гарний час, щоб проголосувати, змінити свою думку або заохотити інших до участі.
       poll_closing_soon_author: Ви можете нагадати людям проголосувати або продовжити кінцевий термін.
@@ -947,6 +949,7 @@ uk:
       thread_locked: "%{actor} заблокував тему: %{title}"
       membership_request_declined: Ваш запит на приєднання до %{title} було відхилено
       new_moderator: "%{actor} зробив вас модератором %{title}"
+      task_due: 'Нагадування про список завдань: %{title}'
   discussion_fork_actions:
     move: Перемістити
     moved: Переміщення коментарів може зайняти певний час
