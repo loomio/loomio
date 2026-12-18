@@ -2,6 +2,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { test, expect, content } from '../screenshotFixtures.mjs';
 import { editor } from '../helpers/editor.mjs';
+import { ensureSidebar } from '../helpers/groups.mjs';
 import { commentForm, itemAction, openThreadForm } from '../helpers/threads.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../..');
@@ -254,13 +255,15 @@ test('direct_discussion_form', async ({ page, manual: screenshot }) => {
 
 test('direct_discussion_sidebar', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_direct_discussions?view=dashboard');
+  await page.setViewportSize({ width: 1280, height: 680 });
+  await ensureSidebar(page);
   await expect(page.locator('.sidebar__list-item-button--direct')).toBeVisible();
   await page.locator('.sidebar__list-item-button--direct').click();
   await expect(page.locator('.direct-page')).toContainText(content.direct_discussions.existing_title);
-  await screenshot.captureElement('discussions/direct_discussions/direct-discussion-sidebar', '.v-application', {
-    spotlight: spotlight('.sidebar__list-item-button--direct', 10, 12),
+  await screenshot.capture('discussions/direct_discussions/direct-discussion-sidebar', {
+    spotlight: spotlight('.sidebar__list-item-button--direct', 8, 12),
     width: 1280,
-    height: 1000
+    height: 680
   });
 });
 
