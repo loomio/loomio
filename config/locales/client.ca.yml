@@ -2140,6 +2140,27 @@ ca:
     name_lte_assigned_vote_weight: "%{name} no pot superar el %{percent}% del pes total del vot assignat"
     name_gte_weighted_votes_cast: "%{name} necessita com a mínim un %{percent}% dels vots ponderats emesos"
     name_lte_weighted_votes_cast: "%{name} no pot superar el %{percent}% dels vots ponderats emesos"
+    more_than: Més de
+    less_than: Menys de
+    must_be_less_than_100: Ha de ser inferior al 100%
+    must_be_greater_than_0: Ha de ser superior al 0%
+    exclude_from_votes_cast: Exclou dels vots emesos
+    exclude_from_votes_cast_hint: Continua comptant per al quòrum, però s'exclou del '% dels vots emesos'
+    exclude_from_vote_weight_cast_hint: Continua comptant per al quòrum, però s'exclou del '% del pes del vot emès'
+    excluded_from_votes_cast: Exclòs dels vots emesos
+    requirement_excluding: "%{requirement} (excloent %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} necessita més del %{percent}% del pes del vot elegible"
+    name_lt_eligible_vote_weight: "%{name} ha de rebre menys del %{percent}% del pes del vot elegible"
+    name_gt_vote_weight_cast: "%{name} necessita més del %{percent}% del pes del vot emès"
+    name_lt_vote_weight_cast: "%{name} ha de rebre menys del %{percent}% del pes del vot emès"
+    gt_score_percent: Necessita més del %{percent}% dels vots emesos
+    gt_voter_percent: Necessita més del %{percent}% dels votants amb dret a vot
+    lt_score_percent: Ha de rebre menys del %{percent}% dels vots emesos
+    lt_voter_percent: Ha de rebre menys del %{percent}% dels votants amb dret a vot
+    name_gt_score_percent: "%{name} necessita més del %{percent}% dels vots emesos"
+    name_gt_voter_percent: "%{name} necessita més del %{percent}% dels votants amb dret a vot"
+    name_lt_score_percent: "%{name} ha de rebre menys del %{percent}% dels vots emesos"
+    name_lt_voter_percent: "%{name} ha de rebre menys del %{percent}% dels votants amb dret a vot"
   poll_common:
     write_your_response: Escriu la teva resposta
     rank_at_least_one_candidate: Ordena almenys un candidat

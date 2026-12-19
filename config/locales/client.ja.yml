@@ -2116,6 +2116,27 @@ ja:
     name_lte_assigned_vote_weight: "%{name}は割り当てられた票の重みの合計の%{percent}%を超えてはいけません"
     name_gte_weighted_votes_cast: "%{name}には重み付きの投票数の%{percent}%以上が必要です"
     name_lte_weighted_votes_cast: "%{name}は重み付きの投票数の%{percent}%を超えてはいけません"
+    more_than: より多い
+    less_than: 未満
+    must_be_less_than_100: 100%未満にしてください
+    must_be_greater_than_0: 0%より大きくしてください
+    exclude_from_votes_cast: 投票数から除外する
+    exclude_from_votes_cast_hint: 定足数には含まれますが、「投票数の%」からは除外されます
+    exclude_from_vote_weight_cast_hint: 定足数には含まれますが、「投票された票の重みの%」からは除外されます
+    excluded_from_votes_cast: 投票数から除外
+    requirement_excluding: "%{requirement}（%{excluded}を除く）"
+    name_gt_eligible_vote_weight: "%{name}には対象の票の重みの%{percent}%超が必要です"
+    name_lt_eligible_vote_weight: "%{name}は対象の票の重みの%{percent}%未満である必要があります"
+    name_gt_vote_weight_cast: "%{name}には投票された票の重みの%{percent}%超が必要です"
+    name_lt_vote_weight_cast: "%{name}は投票された票の重みの%{percent}%未満である必要があります"
+    gt_score_percent: 投票数の%{percent}%超が必要です
+    gt_voter_percent: 対象の投票者の%{percent}%超が必要です
+    lt_score_percent: 投票数の%{percent}%未満である必要があります
+    lt_voter_percent: 対象の投票者の%{percent}%未満である必要があります
+    name_gt_score_percent: "%{name}には投票数の%{percent}%超が必要です"
+    name_gt_voter_percent: "%{name}には対象の投票者の%{percent}%超が必要です"
+    name_lt_score_percent: "%{name}は投票数の%{percent}%未満である必要があります"
+    name_lt_voter_percent: "%{name}は対象の投票者の%{percent}%未満である必要があります"
   poll_common:
     write_your_response: 回答を入力してください
     rank_at_least_one_candidate: 候補を1つ以上ランク付けしてください

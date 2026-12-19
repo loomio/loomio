@@ -2136,6 +2136,27 @@ he:
     name_lte_assigned_vote_weight: המשקל של %{name} לא יעלה על %{percent}% מסך משקל ההצבעה שהוקצה
     name_gte_weighted_votes_cast: ל־%{name} נדרשים לפחות %{percent}% מהקולות המשוקללים שניתנו
     name_lte_weighted_votes_cast: מספר הקולות המשוקללים של %{name} לא יעלה על %{percent}% מהקולות המשוקללים שניתנו
+    more_than: יותר מ-
+    less_than: פחות מ-
+    must_be_less_than_100: חייב להיות פחות מ-100%
+    must_be_greater_than_0: חייב להיות יותר מ-0%
+    exclude_from_votes_cast: לא לכלול בקולות שניתנו
+    exclude_from_votes_cast_hint: עדיין נספר במניין, אך לא נכלל ב-'% מהקולות שניתנו'
+    exclude_from_vote_weight_cast_hint: עדיין נספר במניין, אך לא נכלל ב-'% ממשקל ההצבעה שניתן'
+    excluded_from_votes_cast: לא נכלל בקולות שניתנו
+    requirement_excluding: "%{requirement} (לא כולל %{excluded})"
+    name_gt_eligible_vote_weight: על %{name} לקבל יותר מ-%{percent}% ממשקל ההצבעה הזכאי
+    name_lt_eligible_vote_weight: על %{name} לקבל פחות מ-%{percent}% ממשקל ההצבעה הזכאי
+    name_gt_vote_weight_cast: על %{name} לקבל יותר מ-%{percent}% ממשקל ההצבעה שניתן
+    name_lt_vote_weight_cast: על %{name} לקבל פחות מ-%{percent}% ממשקל ההצבעה שניתן
+    gt_score_percent: נדרשים יותר מ-%{percent}% מהקולות שניתנו
+    gt_voter_percent: נדרשים יותר מ-%{percent}% מבעלי זכות ההצבעה
+    lt_score_percent: יש לקבל פחות מ-%{percent}% מהקולות שניתנו
+    lt_voter_percent: יש לקבל פחות מ-%{percent}% מבעלי זכות ההצבעה
+    name_gt_score_percent: על %{name} לקבל יותר מ-%{percent}% מהקולות שניתנו
+    name_gt_voter_percent: על %{name} לקבל יותר מ-%{percent}% מבעלי זכות ההצבעה
+    name_lt_score_percent: על %{name} לקבל פחות מ-%{percent}% מהקולות שניתנו
+    name_lt_voter_percent: על %{name} לקבל פחות מ-%{percent}% מבעלי זכות ההצבעה
   poll_common:
     write_your_response: יש לכתוב תגובה
     rank_at_least_one_candidate: יש לדרג לפחות מועמד אחד

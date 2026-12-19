@@ -608,6 +608,21 @@ class PollService
 
   # Result scores are numbers in every output: whole numbers stay integers, and
   # weighted totals keep the three decimal places weights are stored with.
+  # Exact decimal cross-multiplication avoids float rounding at strict > / < boundaries.
+  def self.compare_share(numerator, denominator, operator, percent)
+    return nil unless operator && percent
+
+    lhs = denominator.positive? ? numerator.to_d * 100 : 0.to_d
+    rhs = denominator.positive? ? percent.to_d * denominator.to_d : percent.to_d
+    case operator
+    when 'gte' then lhs >= rhs
+    when 'gt'  then lhs > rhs
+    when 'lte' then lhs <= rhs
+    when 'lt'  then lhs < rhs
+    end
+  end
+  private_class_method :compare_share
+
   def self.result_number(value)
     number = value.to_d.round(3)
     number.frac.zero? ? number.to_i : number.to_f
@@ -630,31 +645,33 @@ class PollService
       poll_options.sort_by {|o| -(o.total_score)}
     end
 
-    total_score = poll_options.sum(&:total_score)
+    all_total_score = poll_options.sum(&:total_score)
+    counted_total_score = poll_options.reject(&:exclude_from_votes_cast?).sum(&:total_score)
+    excluded_option_names = sorted_poll_options.select(&:exclude_from_votes_cast?).map do |option|
+      poll.poll_option_name_format == 'i18n' ? I18n.t("poll_#{poll.poll_type}_options.#{option.name}") : option.name
+    end
     maximum_score = poll_options.map(&:total_score).max
     weighted_results = poll.weighted_voting?
     electorate_total = weighted_results ? (vote_weight_eligible || poll.vote_weight_eligible) : poll.vote_count_eligible
 
     l = sorted_poll_options.each_with_index.map do |option, index|
       option_name = poll.poll_option_name_format == 'i18n' ? "poll_#{poll.poll_type}_options."+option.name : option.name
-      score_percent = total_score > 0 ? ((option.total_score / total_score) * 100) : 0
-      option_voters = weighted_results ? option.vote_weight : option.vote_count
-      voter_percent = electorate_total > 0 ? (option_voters.to_d / electorate_total * 100) : 0
-
-      test_result = if option.test_operator == 'gte'
-        if option.test_against == 'score_percent'
-          score_percent >= option.test_percent.to_f
-        else
-          voter_percent >= option.test_percent.to_d
-        end
-      elsif option.test_operator == 'lte'
-        if option.test_against == 'score_percent'
-          score_percent <= option.test_percent.to_f
-        else
-          voter_percent <= option.test_percent.to_d
-        end
-      else
+      score_percent = if option.exclude_from_votes_cast?
         nil
+      elsif counted_total_score > 0
+        (option.total_score.to_d / counted_total_score) * 100
+      else
+        0.to_d
+      end
+      option_voters = weighted_results ? option.vote_weight : option.vote_count
+      voter_percent = electorate_total > 0 ? (option_voters.to_d / electorate_total * 100) : 0.to_d
+
+      test_result = if option.test_operator.present?
+        if option.test_against == 'score_percent'
+          option.exclude_from_votes_cast? ? nil : compare_share(option.total_score, counted_total_score, option.test_operator, option.test_percent)
+        else
+          compare_share(option_voters, electorate_total, option.test_operator, option.test_percent)
+        end
       end
 
       {
@@ -667,18 +684,20 @@ class PollService
         score: result_number(option.total_score),
         unweighted_score: weighted_results ? option.unweighted_score : option.total_score.to_i,
         target_percent: ((option.icon == 'agree') && (poll.agree_target.to_i > 0)) ? ((option.total_score.to_f / poll.agree_target.to_f) * 100) : 0,
-        score_percent: score_percent.to_f,
-        max_score_percent: total_score > 0 ? ((option.total_score / maximum_score) * 100).to_f : 0,
+        score_percent: score_percent&.to_f,
+        max_score_percent: all_total_score > 0 ? ((option.total_score / maximum_score) * 100).to_f : 0,
         voter_percent: voter_percent.to_f,
         average: weighted_results ? option.weighted_average_score : option.average_score,
         scores_by_voter: option.scores_by_voter_for_results,
         voter_ids: option.result_voter_ids,
         vote_count: option.vote_count,
         color: option.color,
+        exclude_from_votes_cast: option.exclude_from_votes_cast?,
         test_operator: option.test_operator,
         test_against: option.test_against,
         test_percent: option.test_percent,
         test_requirement_key: poll.vote_share_requirement_key(option),
+        test_excluded_names: (option.test_operator.present? && option.test_against == 'score_percent') ? excluded_option_names : [],
         test_result: test_result
       }.with_indifferent_access.freeze
     end

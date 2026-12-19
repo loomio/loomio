@@ -17,7 +17,7 @@ class Views::NotificationMailer::Poll::Rules < Views::ApplicationMailer::Compone
       end
       @poll.results.select { |r| r['test_operator'] }.each do |option|
         met = option['test_result']
-        li { plain "#{met ? '✓' : '✗'} #{t(option['test_requirement_key'], percent: option['test_percent'], name: option['name'])}" }
+        li { plain "#{met ? '✓' : '✗'} #{@poll.format_vote_share_requirement(option)}" }
       end
     end
   end

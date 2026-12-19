@@ -2143,6 +2143,27 @@ uk:
     name_lte_assigned_vote_weight: "%{name} не повинен перевищувати %{percent}% загальної призначеної ваги голосу"
     name_gte_weighted_votes_cast: "%{name} потребує щонайменше %{percent}% відданих зважених голосів"
     name_lte_weighted_votes_cast: "%{name} не повинен перевищувати %{percent}% відданих зважених голосів"
+    more_than: Більше ніж
+    less_than: Менше ніж
+    must_be_less_than_100: Має бути менше ніж 100%
+    must_be_greater_than_0: Має бути більше ніж 0%
+    exclude_from_votes_cast: Виключити з відданих голосів
+    exclude_from_votes_cast_hint: Враховується для кворуму, але не входить до «% відданих голосів»
+    exclude_from_vote_weight_cast_hint: Враховується для кворуму, але не входить до «% відданої ваги голосу»
+    excluded_from_votes_cast: Виключено з відданих голосів
+    requirement_excluding: "%{requirement} (крім %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} потребує більше ніж %{percent}% доступної ваги голосу"
+    name_lt_eligible_vote_weight: "%{name} має отримати менше ніж %{percent}% доступної ваги голосу"
+    name_gt_vote_weight_cast: "%{name} потребує більше ніж %{percent}% відданої ваги голосу"
+    name_lt_vote_weight_cast: "%{name} має отримати менше ніж %{percent}% відданої ваги голосу"
+    gt_score_percent: Потрібно більше ніж %{percent}% відданих голосів
+    gt_voter_percent: Потрібно більше ніж %{percent}% виборців, які мають право голосу
+    lt_score_percent: Має отримати менше ніж %{percent}% відданих голосів
+    lt_voter_percent: Має отримати менше ніж %{percent}% виборців, які мають право голосу
+    name_gt_score_percent: "%{name} потребує більше ніж %{percent}% відданих голосів"
+    name_gt_voter_percent: "%{name} потребує більше ніж %{percent}% виборців, які мають право голосу"
+    name_lt_score_percent: "%{name} має отримати менше ніж %{percent}% відданих голосів"
+    name_lt_voter_percent: "%{name} має отримати менше ніж %{percent}% виборців, які мають право голосу"
   poll_common:
     write_your_response: Напишіть вашу відповідь
     rank_at_least_one_candidate: Ранжуйте принаймні одного кандидата

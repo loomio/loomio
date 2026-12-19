@@ -2117,6 +2117,27 @@ sl:
     name_lte_assigned_vote_weight: "%{name} ne sme preseči %{percent}% skupne dodeljene teže glasov"
     name_gte_weighted_votes_cast: "%{name} potrebuje vsaj %{percent}% oddanih uteženih glasov"
     name_lte_weighted_votes_cast: "%{name} ne sme preseči %{percent}% oddanih uteženih glasov"
+    more_than: Več kot
+    less_than: Manj kot
+    must_be_less_than_100: Mora biti manj kot 100 %
+    must_be_greater_than_0: Mora biti več kot 0 %
+    exclude_from_votes_cast: Izključite iz oddanih glasov
+    exclude_from_votes_cast_hint: Še vedno šteje za kvorum, vendar je izključeno iz »% oddanih glasov«
+    exclude_from_vote_weight_cast_hint: Še vedno šteje za kvorum, vendar je izključeno iz »% oddane teže glasov«
+    excluded_from_votes_cast: Izključeno iz oddanih glasov
+    requirement_excluding: "%{requirement} (brez %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} potrebuje več kot %{percent} % upravičene teže glasov"
+    name_lt_eligible_vote_weight: "%{name} mora prejeti manj kot %{percent} % upravičene teže glasov"
+    name_gt_vote_weight_cast: "%{name} potrebuje več kot %{percent} % oddane teže glasov"
+    name_lt_vote_weight_cast: "%{name} mora prejeti manj kot %{percent} % oddane teže glasov"
+    gt_score_percent: Potrebuje več kot %{percent} % oddanih glasov
+    gt_voter_percent: Potrebuje več kot %{percent} % upravičenih volivcev
+    lt_score_percent: Mora prejeti manj kot %{percent} % oddanih glasov
+    lt_voter_percent: Mora prejeti manj kot %{percent} % upravičenih volivcev
+    name_gt_score_percent: "%{name} potrebuje več kot %{percent} % oddanih glasov"
+    name_gt_voter_percent: "%{name} potrebuje več kot %{percent} % upravičenih volivcev"
+    name_lt_score_percent: "%{name} mora prejeti manj kot %{percent} % oddanih glasov"
+    name_lt_voter_percent: "%{name} mora prejeti manj kot %{percent} % upravičenih volivcev"
   poll_common:
     write_your_response: Napišite svoj odgovor
     rank_at_least_one_candidate: Razvrstite vsaj enega kandidata

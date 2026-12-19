@@ -8,7 +8,7 @@ export default class PollOptionModel extends BaseModel {
   static plural = 'pollOptions';
   static indices = ['pollId'];
   static uniqueIndices = ['id'];
-  static serializableAttributes = ['id', 'name', 'icon', 'priority', 'meaning', 'prompt', 'testOperator', 'testPercent', 'testAgainst'];
+  static serializableAttributes = ['id', 'name', 'icon', 'priority', 'meaning', 'prompt', 'testOperator', 'testPercent', 'testAgainst', 'excludeFromVotesCast'];
 
   defaultValues() {
     return {
@@ -21,6 +21,7 @@ export default class PollOptionModel extends BaseModel {
       testOperator: null,
       testPercent: null,
       testAgainst: null,
+      excludeFromVotesCast: false,
       _destroy: null
     };
   }

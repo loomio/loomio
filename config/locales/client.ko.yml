@@ -2444,6 +2444,27 @@ ko:
     gte_voter_percent: 투표권이 있는 투표자 중 최소 %{percent}%가 필요합니다
     lte_score_percent: 투표한 표 중 %{percent}%를 넘으면 안 됩니다
     lte_voter_percent: 투표권이 있는 투표자 중 %{percent}%를 넘으면 안 됩니다
+    more_than: 초과
+    less_than: 미만
+    must_be_less_than_100: 100% 미만이어야 합니다
+    must_be_greater_than_0: 0%보다 커야 합니다
+    exclude_from_votes_cast: 행사된 표에서 제외
+    exclude_from_votes_cast_hint: 정족수에는 포함되지만 '행사된 표의 %'에서는 제외됩니다
+    exclude_from_vote_weight_cast_hint: 정족수에는 포함되지만 '행사된 투표 가중치의 %'에서는 제외됩니다
+    excluded_from_votes_cast: 행사된 표에서 제외됨
+    requirement_excluding: "%{requirement} (%{excluded} 제외)"
+    name_gt_eligible_vote_weight: "%{name}에 투표 가능한 총 투표 가중치의 %{percent}% 초과가 필요합니다"
+    name_lt_eligible_vote_weight: "%{name}은 투표 가능한 총 투표 가중치의 %{percent}% 미만이어야 합니다"
+    name_gt_vote_weight_cast: "%{name}에 행사된 투표 가중치의 %{percent}% 초과가 필요합니다"
+    name_lt_vote_weight_cast: "%{name}은 행사된 투표 가중치의 %{percent}% 미만이어야 합니다"
+    gt_score_percent: 행사된 표의 %{percent}% 초과가 필요합니다
+    gt_voter_percent: 투표 자격이 있는 투표자의 %{percent}% 초과가 필요합니다
+    lt_score_percent: 행사된 표의 %{percent}% 미만이어야 합니다
+    lt_voter_percent: 투표 자격이 있는 투표자의 %{percent}% 미만이어야 합니다
+    name_gt_score_percent: "%{name}에 행사된 표의 %{percent}% 초과가 필요합니다"
+    name_gt_voter_percent: "%{name}에 투표 자격이 있는 투표자의 %{percent}% 초과가 필요합니다"
+    name_lt_score_percent: "%{name}은 행사된 표의 %{percent}% 미만이어야 합니다"
+    name_lt_voter_percent: "%{name}은 투표 자격이 있는 투표자의 %{percent}% 미만이어야 합니다"
   delete_discussion_form:
     body: 이 스레드를 삭제할까요?
     discussion_deleted: 토론이 삭제되었습니다

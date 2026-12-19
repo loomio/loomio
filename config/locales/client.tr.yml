@@ -2117,6 +2117,27 @@ tr:
     name_lte_assigned_vote_weight: "%{name}, atanan toplam oy ağırlığının %{percent}%'ini aşmamalı"
     name_gte_weighted_votes_cast: "%{name}, verilen ağırlıklı oyların en az %{percent}%'ini almalı"
     name_lte_weighted_votes_cast: "%{name}, verilen ağırlıklı oyların %{percent}%'ini aşmamalı"
+    more_than: Daha fazla
+    less_than: Daha az
+    must_be_less_than_100: "%100'den az olmalıdır"
+    must_be_greater_than_0: "%0'dan büyük olmalıdır"
+    exclude_from_votes_cast: Verilen oylardan hariç tut
+    exclude_from_votes_cast_hint: Yeter sayıya dahil edilir, ancak 'verilen oyların yüzdesi' hesabından hariç tutulur
+    exclude_from_vote_weight_cast_hint: Yeter sayıya dahil edilir, ancak 'verilen oy ağırlığının yüzdesi' hesabından hariç tutulur
+    excluded_from_votes_cast: Verilen oylardan hariç tutuldu
+    requirement_excluding: "%{requirement} (%{excluded} hariç)"
+    name_gt_eligible_vote_weight: "%{name}, uygun oy ağırlığının %{percent}%'inden fazlasını almalıdır"
+    name_lt_eligible_vote_weight: "%{name}, uygun oy ağırlığının %{percent}%'inden azını almalıdır"
+    name_gt_vote_weight_cast: "%{name}, verilen oy ağırlığının %{percent}%'inden fazlasını almalıdır"
+    name_lt_vote_weight_cast: "%{name}, verilen oy ağırlığının %{percent}%'inden azını almalıdır"
+    gt_score_percent: Verilen oyların %{percent}%'inden fazlası gerekiyor
+    gt_voter_percent: Uygun seçmenlerin %{percent}%'inden fazlası gerekiyor
+    lt_score_percent: Verilen oyların %{percent}%'inden azını almalıdır
+    lt_voter_percent: Uygun seçmenlerin %{percent}%'inden azını almalıdır
+    name_gt_score_percent: "%{name}, verilen oyların %{percent}%'inden fazlasını almalıdır"
+    name_gt_voter_percent: "%{name}, uygun seçmenlerin %{percent}%'inden fazlasını almalıdır"
+    name_lt_score_percent: "%{name}, verilen oyların %{percent}%'inden azını almalıdır"
+    name_lt_voter_percent: "%{name}, uygun seçmenlerin %{percent}%'inden azını almalıdır"
   poll_common:
     write_your_response: Yanıtınızı yazın
     rank_at_least_one_candidate: En az bir adayı sıralayın

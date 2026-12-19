@@ -2128,6 +2128,27 @@ hu:
     name_lte_assigned_vote_weight: "%{name}: nem haladhatja meg az összes kiosztott szavazati súly %{percent}%-át"
     name_gte_weighted_votes_cast: "%{name}: a leadott súlyozott szavazatok legalább %{percent}%-a szükséges"
     name_lte_weighted_votes_cast: "%{name}: nem haladhatja meg a leadott súlyozott szavazatok %{percent}%-át"
+    more_than: Több mint
+    less_than: Kevesebb mint
+    must_be_less_than_100: 100%-nál kevesebbnek kell lennie
+    must_be_greater_than_0: 0%-nál nagyobbnak kell lennie
+    exclude_from_votes_cast: Kizárás a leadott szavazatokból
+    exclude_from_votes_cast_hint: Továbbra is beleszámít a határozatképességbe, de kimarad a „leadott szavazatok %-a” számításból
+    exclude_from_vote_weight_cast_hint: Továbbra is beleszámít a határozatképességbe, de kimarad a „leadott szavazati súly %-a” számításból
+    excluded_from_votes_cast: Kizárva a leadott szavazatokból
+    requirement_excluding: "%{requirement} (kivéve: %{excluded})"
+    name_gt_eligible_vote_weight: "%{name}: a jogosult szavazati súly több mint %{percent}%-a szükséges"
+    name_lt_eligible_vote_weight: "%{name}: a jogosult szavazati súly %{percent}%-ánál kevesebbet kell kapnia"
+    name_gt_vote_weight_cast: "%{name}: a leadott szavazati súly több mint %{percent}%-a szükséges"
+    name_lt_vote_weight_cast: "%{name}: a leadott szavazati súly %{percent}%-ánál kevesebbet kell kapnia"
+    gt_score_percent: A leadott szavazatok több mint %{percent}%-a szükséges
+    gt_voter_percent: A jogosult szavazók több mint %{percent}%-a szükséges
+    lt_score_percent: A leadott szavazatok %{percent}%-ánál kevesebbet kell kapnia
+    lt_voter_percent: A jogosult szavazók %{percent}%-ánál kevesebbet kell kapnia
+    name_gt_score_percent: "%{name}: a leadott szavazatok több mint %{percent}%-a szükséges"
+    name_gt_voter_percent: "%{name}: a jogosult szavazók több mint %{percent}%-a szükséges"
+    name_lt_score_percent: "%{name}: a leadott szavazatok %{percent}%-ánál kevesebbet kell kapnia"
+    name_lt_voter_percent: "%{name}: a jogosult szavazók %{percent}%-ánál kevesebbet kell kapnia"
   poll_common:
     write_your_response: Írd meg a válaszod
     rank_at_least_one_candidate: Rangsorolj legalább egy jelöltet

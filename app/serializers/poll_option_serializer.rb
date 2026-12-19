@@ -10,6 +10,7 @@ class PollOptionSerializer < ApplicationSerializer
              :test_operator,
              :test_percent,
              :test_against,
+             :exclude_from_votes_cast,
              :translation_id
 
   has_one :translation, serializer: TranslationSerializer, root: :translations

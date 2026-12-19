@@ -2125,6 +2125,27 @@ sv:
     name_lte_assigned_vote_weight: "%{name} får inte överstiga %{percent}% av den totala tilldelade röstvikten"
     name_gte_weighted_votes_cast: "%{name} behöver minst %{percent}% av de avgivna viktade rösterna"
     name_lte_weighted_votes_cast: "%{name} får inte överstiga %{percent}% av de avgivna viktade rösterna"
+    more_than: Mer än
+    less_than: Mindre än
+    must_be_less_than_100: Måste vara mindre än 100%
+    must_be_greater_than_0: Måste vara större än 0%
+    exclude_from_votes_cast: Undanta från avgivna röster
+    exclude_from_votes_cast_hint: Räknas fortfarande mot kvorum, men undantas från '% av avgivna röster'
+    exclude_from_vote_weight_cast_hint: Räknas fortfarande mot kvorum, men undantas från '% av avgiven röstvikt'
+    excluded_from_votes_cast: Undantagen från avgivna röster
+    requirement_excluding: "%{requirement} (exklusive %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} behöver mer än %{percent}% av den röstberättigade röstvikten"
+    name_lt_eligible_vote_weight: "%{name} måste få mindre än %{percent}% av den röstberättigade röstvikten"
+    name_gt_vote_weight_cast: "%{name} behöver mer än %{percent}% av den avgivna röstvikten"
+    name_lt_vote_weight_cast: "%{name} måste få mindre än %{percent}% av den avgivna röstvikten"
+    gt_score_percent: Behöver mer än %{percent}% av de avgivna rösterna
+    gt_voter_percent: Behöver mer än %{percent}% av de röstberättigade
+    lt_score_percent: Måste få mindre än %{percent}% av de avgivna rösterna
+    lt_voter_percent: Måste få mindre än %{percent}% av de röstberättigade
+    name_gt_score_percent: "%{name} behöver mer än %{percent}% av de avgivna rösterna"
+    name_gt_voter_percent: "%{name} behöver mer än %{percent}% av de röstberättigade"
+    name_lt_score_percent: "%{name} måste få mindre än %{percent}% av de avgivna rösterna"
+    name_lt_voter_percent: "%{name} måste få mindre än %{percent}% av de röstberättigade"
   poll_common:
     write_your_response: Skriv ditt svar
     rank_at_least_one_candidate: Rangordna minst en kandidat

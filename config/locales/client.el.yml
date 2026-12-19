@@ -2117,6 +2117,27 @@ el:
     name_lte_assigned_vote_weight: "%{name} δεν πρέπει να υπερβαίνει το %{percent}% του συνολικού βάρους ψήφου που ανατέθηκε"
     name_gte_weighted_votes_cast: "%{name} χρειάζεται τουλάχιστον %{percent}% των σταθμισμένων ψήφων που κατατέθηκαν"
     name_lte_weighted_votes_cast: "%{name} δεν πρέπει να υπερβαίνει το %{percent}% των σταθμισμένων ψήφων που κατατέθηκαν"
+    more_than: Περισσότερο από
+    less_than: Λιγότερο από
+    must_be_less_than_100: Πρέπει να είναι μικρότερο από 100%
+    must_be_greater_than_0: Πρέπει να είναι μεγαλύτερο από 0%
+    exclude_from_votes_cast: Εξαίρεση από τις ψήφους που δόθηκαν
+    exclude_from_votes_cast_hint: Προσμετράται στην απαρτία, αλλά εξαιρείται από το '% των ψήφων που δόθηκαν'
+    exclude_from_vote_weight_cast_hint: Προσμετράται στην απαρτία, αλλά εξαιρείται από το '% του βάρους ψήφου που δόθηκε'
+    excluded_from_votes_cast: Εξαιρείται από τις ψήφους που δόθηκαν
+    requirement_excluding: "%{requirement} (εκτός από %{excluded})"
+    name_gt_eligible_vote_weight: Το %{name} χρειάζεται πάνω από %{percent}% του επιλέξιμου βάρους ψήφου
+    name_lt_eligible_vote_weight: Το %{name} πρέπει να λάβει λιγότερο από %{percent}% του επιλέξιμου βάρους ψήφου
+    name_gt_vote_weight_cast: Το %{name} χρειάζεται πάνω από %{percent}% του βάρους ψήφου που δόθηκε
+    name_lt_vote_weight_cast: Το %{name} πρέπει να λάβει λιγότερο από %{percent}% του βάρους ψήφου που δόθηκε
+    gt_score_percent: Χρειάζεται πάνω από %{percent}% των ψήφων που δόθηκαν
+    gt_voter_percent: Χρειάζεται πάνω από %{percent}% των επιλέξιμων ψηφοφόρων
+    lt_score_percent: Πρέπει να λάβει λιγότερο από %{percent}% των ψήφων που δόθηκαν
+    lt_voter_percent: Πρέπει να λάβει λιγότερο από %{percent}% των επιλέξιμων ψηφοφόρων
+    name_gt_score_percent: Το %{name} χρειάζεται πάνω από %{percent}% των ψήφων που δόθηκαν
+    name_gt_voter_percent: Το %{name} χρειάζεται πάνω από %{percent}% των επιλέξιμων ψηφοφόρων
+    name_lt_score_percent: Το %{name} πρέπει να λάβει λιγότερο από %{percent}% των ψήφων που δόθηκαν
+    name_lt_voter_percent: Το %{name} πρέπει να λάβει λιγότερο από %{percent}% των επιλέξιμων ψηφοφόρων
   poll_common:
     write_your_response: Γράψτε την απάντησή σας
     rank_at_least_one_candidate: Κατατάξτε τουλάχιστον έναν υποψήφιο

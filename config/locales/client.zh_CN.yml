@@ -2233,6 +2233,27 @@ zh_CN:
     name_lte_assigned_vote_weight: "%{name} 不得超过已分配投票权重总和的 %{percent}%"
     name_gte_weighted_votes_cast: "%{name} 需获得至少 %{percent}% 的已投加权票数"
     name_lte_weighted_votes_cast: "%{name} 不得超过已投加权票数的 %{percent}%"
+    more_than: 超过
+    less_than: 少于
+    must_be_less_than_100: 必须小于 100%
+    must_be_greater_than_0: 必须大于 0%
+    exclude_from_votes_cast: 不计入已投票数
+    exclude_from_votes_cast_hint: 仍计入法定人数，但不计入“已投票数百分比”
+    exclude_from_vote_weight_cast_hint: 仍计入法定人数，但不计入“已投投票权重百分比”
+    excluded_from_votes_cast: 不计入已投票数
+    requirement_excluding: "%{requirement}（不含 %{excluded}）"
+    name_gt_eligible_vote_weight: "%{name} 需要超过 %{percent}% 的合格投票权重"
+    name_lt_eligible_vote_weight: "%{name} 必须少于 %{percent}% 的合格投票权重"
+    name_gt_vote_weight_cast: "%{name} 需要超过 %{percent}% 的已投投票权重"
+    name_lt_vote_weight_cast: "%{name} 必须少于 %{percent}% 的已投投票权重"
+    gt_score_percent: 需要超过 %{percent}% 的已投票数
+    gt_voter_percent: 需要超过 %{percent}% 的合格投票者
+    lt_score_percent: 必须少于 %{percent}% 的已投票数
+    lt_voter_percent: 必须少于 %{percent}% 的合格投票者
+    name_gt_score_percent: "%{name} 需要超过 %{percent}% 的已投票数"
+    name_gt_voter_percent: "%{name} 需要超过 %{percent}% 的合格投票者"
+    name_lt_score_percent: "%{name} 必须少于 %{percent}% 的已投票数"
+    name_lt_voter_percent: "%{name} 必须少于 %{percent}% 的合格投票者"
   poll_common:
     write_your_response: 填写回应
     rank_at_least_one_candidate: 为至少一名候选人排名

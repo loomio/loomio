@@ -2145,6 +2145,27 @@ it:
     name_lte_assigned_vote_weight: "%{name} non deve superare il %{percent}% del peso totale dei voti assegnati"
     name_gte_weighted_votes_cast: "%{name} richiede almeno il %{percent}% dei voti ponderati espressi"
     name_lte_weighted_votes_cast: "%{name} non deve superare il %{percent}% dei voti ponderati espressi"
+    more_than: Più di
+    less_than: Meno di
+    must_be_less_than_100: Deve essere inferiore al 100%
+    must_be_greater_than_0: Deve essere superiore allo 0%
+    exclude_from_votes_cast: Escludi dai voti espressi
+    exclude_from_votes_cast_hint: Conta comunque per il quorum, ma è esclusa da '% dei voti espressi'
+    exclude_from_vote_weight_cast_hint: Conta comunque per il quorum, ma è esclusa da '% del peso dei voti espressi'
+    excluded_from_votes_cast: Esclusa dai voti espressi
+    requirement_excluding: "%{requirement} (escludendo %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} richiede più del %{percent}% del peso dei voti aventi diritto"
+    name_lt_eligible_vote_weight: "%{name} deve ricevere meno del %{percent}% del peso dei voti aventi diritto"
+    name_gt_vote_weight_cast: "%{name} richiede più del %{percent}% del peso dei voti espressi"
+    name_lt_vote_weight_cast: "%{name} deve ricevere meno del %{percent}% del peso dei voti espressi"
+    gt_score_percent: Richiede più del %{percent}% dei voti espressi
+    gt_voter_percent: Richiede più del %{percent}% degli elettori aventi diritto
+    lt_score_percent: Deve ricevere meno del %{percent}% dei voti espressi
+    lt_voter_percent: Deve ricevere meno del %{percent}% degli elettori aventi diritto
+    name_gt_score_percent: "%{name} richiede più del %{percent}% dei voti espressi"
+    name_gt_voter_percent: "%{name} richiede più del %{percent}% degli elettori aventi diritto"
+    name_lt_score_percent: "%{name} deve ricevere meno del %{percent}% dei voti espressi"
+    name_lt_voter_percent: "%{name} deve ricevere meno del %{percent}% degli elettori aventi diritto"
   poll_common:
     write_your_response: Scrivi la tua risposta
     rank_at_least_one_candidate: Classifica almeno un candidato

@@ -150,7 +150,8 @@ export default class PollModel extends BaseModel {
             icon: o.icon,
             testOperator: o.testOperator,
             testPercent: o.testPercent,
-            testAgainst: o.testAgainst
+            testAgainst: o.testAgainst,
+            excludeFromVotesCast: Boolean(o.excludeFromVotesCast)
           };
       });
     }
@@ -181,7 +182,8 @@ export default class PollModel extends BaseModel {
         icon: o.icon,
         testOperator: o.testOperator,
         testPercent: o.testPercent,
-        testAgainst: o.testAgainst
+        testAgainst: o.testAgainst,
+        excludeFromVotesCast: Boolean(o.excludeFromVotesCast)
       };
     });
   }

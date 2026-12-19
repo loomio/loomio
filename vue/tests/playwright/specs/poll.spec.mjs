@@ -504,6 +504,29 @@ test.describe('weighted voting settings', () => {
     await expect(quorum(page).locator('input')).toHaveValue('50');
   });
 
+  test('author can exclude an abstain option from votes cast and require more than 50%', async ({ page }) => {
+    await page.goto('/dev/polls/test_discussion');
+    await openPollForm(page, 'check');
+    await fillPollForm(page, 'Majority excluding abstentions');
+
+    const agreeOption = page.locator('.poll-common-form__option--agree');
+    await agreeOption.locator('.poll-common-form__edit-option').click();
+    await page.locator('.poll-option-form__vote-share-enabled input').check();
+    await choose(page, '.poll-option-form__test-operator', /^More than$/);
+    await page.locator('.poll-option-form__test-percent input').fill('50');
+    await page.locator('.poll-option-form__done-btn').click();
+
+    const abstainOption = page.locator('.poll-common-form__option--abstain');
+    await abstainOption.locator('.poll-common-form__edit-option').click();
+    await page.locator('.poll-option-form__exclude-from-votes-cast input').check();
+    await page.locator('.poll-option-form__done-btn').click();
+    await expect(abstainOption).toContainText('Excluded from votes cast');
+
+    await submitPollForm(page);
+    await page.reload();
+    await expect(page.locator('.poll-common-chart-panel__requirements')).toContainText('needs more than 50% of votes cast (excluding Could be better)');
+  });
+
   test('anonymous voting turns off weighted voting', async ({ page }) => {
     await page.goto('/dev/polls/start_poll');
     await page.locator('.decision-tools-card__template--check').click();
