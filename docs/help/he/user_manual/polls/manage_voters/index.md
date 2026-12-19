@@ -1,10 +1,10 @@
 ---
 title: ניהול מצביעים
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: d9116c09792e9370
   add-voters-to-the-poll: 2e88d91c8793c874
   remove-people-from-the-poll: 2ee51dc193fcbf7c
-  remind-people-to-vote: cb16d6069cd76349
+  remind-people-to-vote: 8a026085d7364ed9
   view-notification-history: 5217d8c87d89871a
   close-early: f846c80be29018d5
   reopen: f213aacd66cb8790
@@ -129,6 +129,8 @@ title_generated: 3fda8c8a6dd319a8
 ### שליחת תזכורת להצביע
 
 יש לבחור **תזכורת** בסקר, לבחור את הנמענים (כגון **מי שטרם הצביעו**), להוסיף הודעה ולבחור **תזכורת** כדי לשלוח אותה.
+
+כדי לשלוח תזכורת למצביעים בכמה סקרים פתוחים בבת אחת, יש לפתוח את הלשונית **סקרים**, לבחור את סמלי הסקרים הרצויים ולבחור **תזכורת**. ניתן לשלוח תזכורת לאנשים שטרם הצביעו או לכל מי שהוזמנו להצביע; אם אחד הסקרים שנבחרו הוא אנונימי, ניתן לשלוח תזכורות רק לכל מי שהוזמנו להצביע.
 
 ![תזכורת הממוענת לאנשים שטרם הצביעו, עם הודעה על המועד האחרון לקבלת ההחלטה](proposal_remind.png)
 

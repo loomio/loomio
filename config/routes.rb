@@ -241,6 +241,12 @@ Rails.application.routes.draw do
           get :my_memberships
           get :invitables
           get :uncast
+          post :resend
+          patch :set_role
+          patch :set_title
+          patch :set_delegate
+          delete :revoke
+          post :add_to_subgroup
         end
         member do
           patch :set_role
@@ -359,6 +365,20 @@ Rails.application.routes.draw do
       resources :search, only: :index
 
       resources :topics, only: [:index, :update] do
+        collection do
+          patch :dismiss
+          patch :recall
+          patch :set_volume
+          patch :pin
+          patch :unpin
+          patch :lock
+          patch :unlock
+          patch :tags
+          post :move_access
+          patch :move
+          delete :discard
+          patch :undiscard
+        end
         get :markdown, on: :member
         get :history, on: :member
         patch :mark_as_read, on: :member
@@ -378,6 +398,14 @@ Rails.application.routes.draw do
       end
 
       resources :polls, only: [:show, :index, :create, :update] do
+        collection do
+          get :closed
+          post :remind_preview
+          post :remind
+          post :close
+          delete :discard
+          patch :undiscard
+        end
         member do
           post :cancel_event
           get :votes
@@ -388,7 +416,6 @@ Rails.application.routes.draw do
           get :voters
           get :legacy_vote_reasons
         end
-        get :closed, on: :collection
       end
 
       resources :poll_templates, only: [:index, :create, :update, :show, :destroy] do

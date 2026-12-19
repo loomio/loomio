@@ -155,6 +155,15 @@ fi:
     invitation_rate_limit_reached_contact_support: Kutsujen enimmäismäärä on saavutettu. Ota yhteyttä tukeen.
     subscription_thread_limit_reached: Tämä organisaatio on saavuttanut ketjurajan. Päivitä, jotta voit jatkaa Loomion käyttöä.
     attachments_admin_only: Vain ketjun ja ryhmän ylläpitäjät voivat lisätä liitteitä tähän ketjuun
+    lock_thread_open_polls: Sulje avoimet kyselyt ennen ketjun lukitsemista
+    pin_locked_thread: Avaa ketjun lukitus ennen sen kiinnittämistä
+    pin_direct_thread: Suoria ketjuja ei voi kiinnittää
+    remind_inactive_poll: Muistutuksia voi lähettää vain avoimista kyselyistä
+    remind_anonymous_uncast: Muistutuksia äänestämättä jättäneille ei voi lähettää anonyymeistä kyselyistä
+    remind_invalid_audience: Valitse kelvollinen muistutuksen kohderyhmä
+    cannot_remove_last_admin: Ryhmässä on oltava vähintään yksi ylläpitäjä
+    add_to_subgroup_invalid_group: Valittujen jäsenten on kuuluttava pääryhmään
+    add_to_subgroup_pending_member: Odottavia kutsuja ei voi lisätä alaryhmään ennen niiden hyväksymistä
   group:
     error:
       handle_must_begin_with_parent_handle: Alkaa %{parent_handle}-

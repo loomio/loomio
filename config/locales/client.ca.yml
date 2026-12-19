@@ -366,6 +366,7 @@ ca:
       export_json: Exporta JSON
       import_json: Importa json
       save_as_template: Desa com a plantilla
+      undo: Desfés
       dismiss: Descarta
     formatting_help:
       label: Formatació
@@ -1859,6 +1860,8 @@ ca:
     replies_count: "%{count} respostes"
     unread_count: "%{count} sense llegir"
     items_count: "%{count} elements"
+    active_polls: 1 enquesta oberta | %{count} enquestes obertes
+    muted: Silenciat
   dashboard_page:
     polls_to_vote_on: Enquestes per votar
     no_polls_to_vote_on: No hi ha enquestes que calgui votar
@@ -3676,3 +3679,120 @@ ca:
     back: Enrere
     notify: Notifica
     link_to: Enllaça a
+  batch_topics:
+    select_thread: Selecciona el fil
+    selected_count: "%{count} seleccionats"
+    select_all_on_page: Selecciona tots els d'aquesta pàgina
+    clear_selection: Esborra la selecció
+    page_selected_notice: S'han seleccionat tots els %{page_count} fils d'aquesta pàgina.
+    select_all_matching: Selecciona els %{total} %{scope}
+    all_matching_selected_notice: S'han seleccionat tots els %{count} %{scope}.
+    threads_in_group: fils a %{name}
+    matching_threads_in_group: fils coincidents a %{name}
+    matching_threads: fils coincidents
+    direct_threads: fils directes
+    mark_as_read: Marca com a llegit
+    mark_as_unread: Marca com a no llegit
+    pin: Fixa
+    unpin: Desfixa
+    lock: Bloqueja
+    unlock: Desbloqueja
+    tags: Etiquetes
+    move: Mou
+    delete: Elimina
+    apply: Aplica
+    add_tags: Afegeix etiquetes
+    remove_tags: Elimina etiquetes
+    tags_title: Actualitza les etiquetes (%{count} fils)
+    tags_scope_hint: Els canvis s'aplicaran a %{count} %{scope}
+    move_title: Mou %{count} fils
+    move_scope_hint: S'estan movent %{count} %{scope}
+    move_private_to_public_warning: "%{count} fils privats passaran a ser públics a %{group_name}"
+    move_direct_anonymous_warning: "%{count} fils seleccionats contenen enquestes anònimes i no es poden convertir en fils directes"
+    delete_title: Elimina %{count} fils
+    delete_confirm_with_days: Segur que vols eliminar %{count} fils? S'eliminaran permanentment al cap de %{days} dies
+    delete_confirm_reversible: Segur que vols eliminar %{count} fils? Pots desfer aquesta acció
+    confirm_action_title: Aplica a %{count} fils
+    confirm_action_body: Vols aplicar %{action} a %{count} %{scope}?
+    queued: S'estan actualitzant %{count} fils en segon pla
+    dismissed: S'han marcat %{count} fils com a llegits
+    recalled: S'han marcat %{count} fils com a no llegits
+    pinned: S'han fixat %{count} fils
+    unpinned: S'han deixat de fixar %{count} fils
+    locked: S'han bloquejat %{count} fils
+    unlocked: S'han desbloquejat %{count} fils
+    tags_updated: S'han actualitzat les etiquetes de %{count} fils
+    moved: S'han mogut %{count} fils
+    discarded: S'han eliminat %{count} fils
+    undiscarded: S'han restaurat %{count} fils
+    undone: Acció desfeta
+    completed: S'han actualitzat %{count} fils
+  batch_polls:
+    select_poll: Selecciona l'enquesta
+    page_selected_notice: S'han seleccionat totes les %{page_count} enquestes d'aquesta pàgina.
+    select_all_matching: Selecciona totes les %{total} %{scope}
+    all_matching_selected_notice: S'han seleccionat totes les %{count} %{scope}.
+    polls_in_group: enquestes a %{name}
+    matching_polls_in_group: enquestes coincidents a %{name}
+    matching_polls: enquestes coincidents
+    remind: Recorda
+    close: Tanca
+    delete: Elimina
+    remind_title: Envia un recordatori (%{count} enquestes)
+    remind_scope_hint: S'enviarà un recordatori per a %{count} %{scope}
+    remind_who: A qui vols enviar el recordatori?
+    remind_uncast_label: Persones sense votar
+    remind_uncast_with_count: Persones sense votar (%{count})
+    remind_all_label: Totes les persones convidades a votar
+    remind_all_with_count: Totes les persones convidades a votar (%{count})
+    remind_anonymous_uncast_disabled: Hi ha enquestes anònimes seleccionades, així que els recordatoris només es poden enviar a totes les persones convidades a votar
+    remind_inactive_warning: "%{count} enquestes seleccionades estan tancades o encara no estan obertes i no s'hi pot enviar un recordatori"
+    remind_no_recipients: Ningú coincideix amb el públic seleccionat per a aquestes enquestes
+    remind_preview_error: No s'han pogut carregar els detalls del recordatori
+    remind_submit: Envia un recordatori
+    reminded: S'han enviat recordatoris a %{users} persones en %{count} enquestes
+    close_title: Tanca %{count} enquestes
+    close_confirm: Segur que vols tancar %{count} enquestes? En tancar-les s'acaba la votació i no es pot desfer
+    closed: S'han tancat %{count} enquestes
+    delete_title: Elimina %{count} enquestes
+    delete_confirm: Segur que vols eliminar %{count} enquestes? Pots desfer aquesta acció
+    discarded: S'han eliminat %{count} enquestes
+    undiscarded: S'han restaurat %{count} enquestes
+  batch_members:
+    select_member: Selecciona el membre
+    page_selected_notice: S'han seleccionat els %{page_count} membres d'aquesta pàgina.
+    select_all_matching: Selecciona tots els %{total} %{scope}
+    all_matching_selected_notice: S'han seleccionat tots els %{count} %{scope}.
+    members_in_group: membres de %{name}
+    matching_members_in_group: membres coincidents de %{name}
+    resend: Torna a enviar
+    role: Rol
+    delegate: Delegat
+    make_delegate: Fes delegat
+    remove_delegate: Treu delegat
+    add_to_subgroup: Afegeix al subgrup
+    set_title: Defineix el títol
+    set_name: Defineix el nom
+    history: Historial
+    remove: Elimina
+    resend_title: Torna a enviar 1 invitació | Torna a enviar %{count} invitacions
+    resend_confirm: Vols tornar a enviar el correu d'invitació a 1 persona? | Vols tornar a enviar el correu d'invitació a %{count} persones?
+    resent: S'ha tornat a enviar 1 invitació | S'han tornat a enviar %{count} invitacions
+    role_updated: S'ha actualitzat el rol d'1 membre | S'ha actualitzat el rol de %{count} membres
+    title_modal_title: Defineix el títol per a 1 membre | Defineix el títol per a %{count} membres
+    title_scope_hint: Això definirà el títol per a tots els %{count} %{scope}
+    title_clear_hint: Deixa-ho en blanc per esborrar els títols existents
+    title_updated: S'ha actualitzat el títol d'1 membre | S'ha actualitzat el títol de %{count} membres
+    delegate_added: S'ha fet delegat 1 membre | S'han fet delegats %{count} membres
+    delegate_removed: S'ha tret el rol de delegat a 1 membre | S'ha tret el rol de delegat a %{count} membres
+    remove_title: Elimina 1 membre | Elimina %{count} membres
+    remove_confirm_group: Segur que vols eliminar 1 membre de %{group}? També se l'eliminarà de tots els subgrups. | Segur que vols eliminar %{count} membres de %{group}? També se'ls eliminarà de tots els subgrups.
+    remove_confirm_subgroup: Segur que vols eliminar 1 membre de %{group}? Continuarà al grup principal. | Segur que vols eliminar %{count} membres de %{group}? Continuaran al grup principal.
+    removed: S'ha eliminat 1 membre | S'han eliminat %{count} membres
+    subgroup_title: Afegeix 1 membre al subgrup | Afegeix %{count} membres al subgrup
+    subgroup_scope_hint: Això afegirà tots els %{count} %{scope} al subgrup seleccionat
+    subgroup_select_label: Tria un subgrup
+    subgroup_submit: Afegeix al subgrup
+    added_to_subgroup: S'ha afegit 1 membre a %{subgroup} | S'han afegit %{count} membres a %{subgroup}
+    added_to_subgroup_some_existing: S'han afegit %{added} a %{subgroup} (%{existing} ja n'eren membres)
+    all_already_in_subgroup: Tots els membres seleccionats ja són a %{subgroup}

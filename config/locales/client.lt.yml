@@ -412,6 +412,7 @@ lt:
       zoom: Priartinti
       align: Lygiuoti
       customize: Tinkinti
+      undo: Atšaukti
       dismiss: Atmesti
     formatting_help:
       label: Formatavimas
@@ -2199,6 +2200,8 @@ lt:
     replies_count: 'Atsakymai: %{count}'
     items_count: 'Įrašai: %{count}'
     unread_count: 'Neskaityta: %{count}'
+    active_polls: '1 atvira apklausa | Atvirų apklausų: %{count}'
+    muted: Nutildyta
   dashboard_page:
     dashboard: Suvestinė
     polls_to_vote_on: Apklausos, kuriose reikia balsuoti
@@ -3598,3 +3601,120 @@ lt:
     back: Atgal
     notify: Pranešti
     link_to: Nuoroda į
+  batch_topics:
+    select_thread: Pasirinkti giją
+    selected_count: 'Pasirinkta: %{count}'
+    select_all_on_page: Pasirinkti visas šiame puslapyje
+    clear_selection: Išvalyti pasirinkimą
+    page_selected_notice: Pasirinktos visos %{page_count} šio puslapio gijos.
+    select_all_matching: Pasirinkti viską (%{total} %{scope})
+    all_matching_selected_notice: Pasirinkta viskas (%{count} %{scope}).
+    threads_in_group: gijų grupėje %{name}
+    matching_threads_in_group: atitinkančių gijų grupėje %{name}
+    matching_threads: atitinkančių gijų
+    direct_threads: tiesioginių gijų
+    mark_as_read: Pažymėti kaip skaitytas
+    mark_as_unread: Pažymėti kaip neskaitytas
+    pin: Prisegti
+    unpin: Atsegti
+    lock: Užrakinti
+    unlock: Atrakinti
+    tags: Žymos
+    move: Perkelti
+    delete: Ištrinti
+    apply: Taikyti
+    add_tags: Pridėti žymų
+    remove_tags: Pašalinti žymų
+    tags_title: 'Atnaujinti žymas (gijų: %{count})'
+    tags_scope_hint: 'Pakeitimai bus pritaikyti: %{count} %{scope}'
+    move_title: Perkelti gijas (%{count})
+    move_scope_hint: 'Perkeliama: %{count} %{scope}'
+    move_private_to_public_warning: 'Privačių gijų, kurios taps viešos grupėje %{group_name}: %{count}'
+    move_direct_anonymous_warning: 'Pasirinktų gijų, kuriose yra anoniminių apklausų ir kurių negalima paversti tiesioginėmis gijomis: %{count}'
+    delete_title: Ištrinti gijas (%{count})
+    delete_confirm_with_days: Ar tikrai nori ištrinti šias gijas (%{count})? Jos bus negrįžtamai ištrintos po %{days} d.
+    delete_confirm_reversible: Ar tikrai nori ištrinti šias gijas (%{count})? Šį veiksmą galėsi atšaukti
+    confirm_action_title: Taikyti gijoms (%{count})
+    confirm_action_body: 'Taikyti „%{action}“: %{count} %{scope}?'
+    queued: Fone atnaujinamos gijos (%{count})
+    dismissed: 'Pažymėta kaip skaityta gijų: %{count}'
+    recalled: 'Pažymėta kaip neskaityta gijų: %{count}'
+    pinned: 'Prisegta gijų: %{count}'
+    unpinned: 'Atsegta gijų: %{count}'
+    locked: 'Užrakinta gijų: %{count}'
+    unlocked: 'Atrakinta gijų: %{count}'
+    tags_updated: Atnaujintos %{count} gijų žymos
+    moved: 'Perkelta gijų: %{count}'
+    discarded: 'Ištrinta gijų: %{count}'
+    undiscarded: 'Atkurta gijų: %{count}'
+    undone: Veiksmas atšauktas
+    completed: 'Atnaujinta gijų: %{count}'
+  batch_polls:
+    select_poll: Pasirinkti apklausą
+    page_selected_notice: Pasirinktos visos %{page_count} apklausos šiame puslapyje.
+    select_all_matching: Pasirinkti visas %{total} (%{scope})
+    all_matching_selected_notice: Visos %{count} %{scope} pasirinktos.
+    polls_in_group: apklausos grupėje %{name}
+    matching_polls_in_group: atitinkančios apklausos grupėje %{name}
+    matching_polls: atitinkančios apklausos
+    remind: Priminti
+    close: Uždaryti
+    delete: Ištrinti
+    remind_title: 'Siųsti priminimą (apklausų: %{count})'
+    remind_scope_hint: 'Siunčiamas priminimas: %{count} (%{scope})'
+    remind_who: Kam nori priminti?
+    remind_uncast_label: Žmonėms, kurie nebalsavo
+    remind_uncast_with_count: Žmonėms, kurie nebalsavo (%{count})
+    remind_all_label: Visiems pakviestiems balsuoti
+    remind_all_with_count: Visiems pakviestiems balsuoti (%{count})
+    remind_anonymous_uncast_disabled: Pasirinktos anoniminės apklausos, todėl priminimus galima siųsti tik visiems pakviestiems balsuoti
+    remind_inactive_warning: Pasirinktos %{count} apklausos yra uždarytos arba dar neprasidėjo, todėl priminimo siųsti negalima
+    remind_no_recipients: Niekas neatitinka pasirinktos auditorijos šioms apklausoms
+    remind_preview_error: Nepavyko įkelti priminimo duomenų
+    remind_submit: Siųsti priminimą
+    reminded: Priminimai išsiųsti %{users} žmonėms %{count} apklausose
+    close_title: Uždaryti apklausas (%{count})
+    close_confirm: Ar tikrai nori uždaryti %{count} apklausas? Uždarius balsavimas baigsis ir to nebus galima atšaukti
+    closed: 'Uždaryta apklausų: %{count}'
+    delete_title: Ištrinti apklausas (%{count})
+    delete_confirm: Ar tikrai nori ištrinti %{count} apklausas? Šį veiksmą galėsi atšaukti
+    discarded: 'Ištrinta apklausų: %{count}'
+    undiscarded: 'Atkurta apklausų: %{count}'
+  batch_members:
+    select_member: Pasirinkti narį
+    page_selected_notice: Pasirinkti visi %{page_count} šio puslapio nariai.
+    select_all_matching: 'Pasirinkti visus %{total}: %{scope}'
+    all_matching_selected_notice: Pasirinkti visi %{count} %{scope}.
+    members_in_group: nariai grupėje %{name}
+    matching_members_in_group: atitinkantys nariai grupėje %{name}
+    resend: Siųsti iš naujo
+    role: Vaidmuo
+    delegate: Delegatas
+    make_delegate: Paskirti delegatu
+    remove_delegate: Pašalinti delegatą
+    add_to_subgroup: Pridėti į pogrupį
+    set_title: Nustatyti pareigas
+    set_name: Nustatyti vardą
+    history: Istorija
+    remove: Pašalinti
+    resend_title: Siųsti 1 kvietimą iš naujo | Siųsti %{count} kvietimus iš naujo
+    resend_confirm: Siųsti kvietimo laišką 1 asmeniui iš naujo? | Siųsti kvietimo laišką %{count} asmenims iš naujo?
+    resent: 'Iš naujo išsiųstas 1 kvietimas | Iš naujo išsiųsta kvietimų: %{count}'
+    role_updated: Atnaujintas 1 nario vaidmuo | Atnaujintas %{count} narių vaidmuo
+    title_modal_title: Nustatyti pareigas 1 nariui | Nustatyti pareigas %{count} nariams
+    title_scope_hint: 'Pareigos bus nustatytos visiems (%{count}): %{scope}'
+    title_clear_hint: Palik tuščią, kad išvalytum esamas pareigas
+    title_updated: Atnaujintos 1 nario pareigos | Atnaujintos %{count} narių pareigos
+    delegate_added: '1 narys paskirtas delegatu | Delegatais paskirta narių: %{count}'
+    delegate_removed: Delegato vaidmuo pašalintas 1 nariui | Delegato vaidmuo pašalintas %{count} nariams
+    remove_title: Pašalinti 1 narį | Pašalinti %{count} narius
+    remove_confirm_group: Ar tikrai nori pašalinti 1 narį iš %{group}? Šis narys taip pat bus pašalintas iš visų pogrupių. | Ar tikrai nori pašalinti %{count} narius iš %{group}? Jie taip pat bus pašalinti iš visų pogrupių.
+    remove_confirm_subgroup: Ar tikrai nori pašalinti 1 narį iš %{group}? Šis narys liks pagrindinėje grupėje. | Ar tikrai nori pašalinti %{count} narius iš %{group}? Jie liks pagrindinėje grupėje.
+    removed: 'Pašalintas 1 narys | Pašalinta narių: %{count}'
+    subgroup_title: Pridėti 1 narį į pogrupį | Pridėti %{count} narius į pogrupį
+    subgroup_scope_hint: Į pasirinktą pogrupį bus pridėti visi %{count} %{scope}
+    subgroup_select_label: Pasirink pogrupį
+    subgroup_submit: Pridėti į pogrupį
+    added_to_subgroup: '1 narys pridėtas į %{subgroup} | Į %{subgroup} pridėta narių: %{count}'
+    added_to_subgroup_some_existing: Pridėta %{added} į %{subgroup} (%{existing} jau yra nariai)
+    all_already_in_subgroup: Visi pasirinkti nariai jau yra pogrupyje %{subgroup}

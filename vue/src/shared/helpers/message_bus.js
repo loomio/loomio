@@ -16,6 +16,9 @@ export var initLiveUpdate = function() {
         if (data.records) {
           Records.importJSON(data.records);
         }
+        if (data.batch_action) {
+          EventBus.$emit('topicBatchActionComplete', data.batch_action);
+        }
         if (data.membership_access) {
           const {group_ids: groupIds, revoked} = data.membership_access;
           if (revoked) {

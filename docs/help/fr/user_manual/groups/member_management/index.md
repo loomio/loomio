@@ -1,15 +1,15 @@
 ---
 title: Membres
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -17,15 +17,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 95eb9877f8da411a
-  removing-members: db66206e358bfa21
+  introduction: bea6a455d2fd535a
+  removing-members: 71a4525ae6dae97c
   leaving-group: 02f14941fc9e83eb
-  set-title: 8cf74f2c9987803b
+  set-title: 158cdc9c684fb8ab
   member-email-addresses: 40f5508af2f6d264
   send-invitations-via-email: 5128a1db454938b2
   invite-many-at-once: a4dbf5761fce6732
@@ -33,10 +33,10 @@ generated:
   share-a-link-to-your-group: 4d3e6347a5e2aead
   request-to-join-group: 92482ba28f589818
   review-membership-requests: e5a40474ff052c2c
-  managing-invitations: 4a3cfc6263ba5323
-  invitation-notification-history: 4b2dc6c89f9674a2
-  re-send-invitations: c3281b973ec5c734
-  cancelling-invitations: f97dbff78d01879c
+  managing-invitations: 580f548a390f7d10
+  invitation-notification-history: a9f2be9bb316b682
+  re-send-invitations: 07e9fb83291f2eb7
+  cancelling-invitations: 2bd4783432cecf82
 title_source: 1044a4c056d0d685
 title_generated: aa52b1f704b746a8
 ---
@@ -47,11 +47,13 @@ title_generated: aa52b1f704b746a8
 
 L’onglet **Membres** sur la page de votre groupe vous permet de consulter et de rechercher dans l’annuaire des membres, d’inviter de nouvelles personnes, d’examiner les demandes d’adhésion et de gérer les adhésions.
 
-- **[Rôles et permissions](/en/user_manual/groups/settings/permissions) :** attribuez le rôle **Admin**, **Modérateur** ou **Membre** depuis le menu des actions d’une personne, et comparez ce que chaque rôle peut faire.
+- **[Rôles et permissions](/en/user_manual/groups/settings/permissions) :** sélectionnez un ou plusieurs membres dans l’onglet **Membres** et utilisez **Rôle** pour attribuer **Admin**, **Modérateur** ou **Membre**, et comparez ce que chaque rôle peut faire.
 - **[Électeurs délégués](/en/user_manual/groups/delegated_voters) :** désignez des membres comme délégués afin qu’ils puissent être invités en tant que groupe d’électeurs.
 - **[Vote pondéré](/en/user_manual/polls/weighted_voting) :** utilisez **Modifier les pondérations des votes** pour définir le poids du vote par défaut des membres.
 
-![Menu des actions sur un membre sur la page des membres de All Hands Sailing Club](member_management.png)
+Sélectionnez l’avatar d’une personne dans l’onglet **Membres** pour afficher les cases à cocher et la barre d’outils d’actions. Vous pouvez agir sur une seule personne, en sélectionner plusieurs ou étendre la sélection d’une page entière à tous les membres correspondant aux filtres actuels. Les modifications de rôle, de titre et de statut de délégué incluent un bouton **Annuler** dans la bannière de confirmation.
+
+![Barre d’outils de sélection des membres sur la page des membres de All Hands Sailing Club](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,39 +122,39 @@ Pour chaque demande, vous pouvez :
 
 ## Gérer les invitations
 
-Ouvrez le menu de filtre dans l’onglet **Membres** et sélectionnez **Invitations** pour voir les invitations en attente. Utilisez le menu des actions à côté d’une invitation pour la gérer.
+Ouvrez le menu de filtre dans l’onglet **Membres** et sélectionnez **Invitations** pour voir les invitations en attente. Sélectionnez une ou plusieurs invitations en attente en cliquant sur leurs avatars pour les gérer depuis la barre d’outils d’actions.
 
-![Menu des actions d’une invitation en attente affichant l’historique d’envoi, le renvoi et l’annulation](group_invite_actions.png)
+![Barre d’outils des invitations en attente affichant les options renvoyer, rôle, titre, historique et retirer](group_invite_actions.png)
 
-Vous pouvez également nommer une personne invitée administrateur du groupe ou définir son rôle (par exemple, « Officier de course ») avant qu’elle n’accepte.
+Vous pouvez également attribuer un rôle ou définir un titre (par exemple, « Officier de course ») avant qu’une personne n’accepte.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Historique d’envoi des invitations
 
-Si une personne ne reçoit pas son e-mail d’invitation, un administrateur du groupe peut vérifier son statut de livraison. Ouvrez le menu des actions à côté de son nom dans l’onglet **Membres** et sélectionnez **Historique d’envoi des invitations** pour voir quand les invitations ont été envoyées ainsi que les éventuels problèmes de livraison enregistrés.
+Si une personne ne reçoit pas son e-mail d’invitation, un administrateur du groupe peut vérifier son statut de livraison. Sélectionnez l’avatar de cette personne dans l’onglet **Membres** et choisissez **Historique** pour voir quand les invitations ont été envoyées ainsi que les éventuels problèmes de livraison enregistrés.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Renvoyer des invitations
 
-Si une personne a perdu ou manqué son e-mail d’invitation, ouvrez le menu des actions à côté de son nom dans l’onglet **Membres** et sélectionnez **Renvoyer l'invitation**.
+Si des personnes ont perdu ou manqué leur e-mail d’invitation, sélectionnez une ou plusieurs invitations en attente dans l’onglet **Membres** et choisissez **Renvoyer**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Annuler des invitations
 
-Si vous avez saisi une mauvaise adresse e-mail ou ne souhaitez plus inviter une personne, ouvrez le menu des actions à côté de son invitation dans l’onglet **Membres** et sélectionnez **Annuler l’invitation**.
+Si vous avez saisi une mauvaise adresse e-mail ou ne souhaitez plus inviter une personne, sélectionnez une ou plusieurs invitations en attente dans l’onglet **Membres** et choisissez **Retirer**.
 
 <!-- translation-section: set-title -->
 
-## Définir un rôle
+## Définir le titre
 
-Le rôle indiqué pour un membre précise sa fonction dans le groupe ou l’organisation qu’il représente. Vous ou un administrateur du groupe pouvez définir ou modifier votre rôle en sélectionnant **Définir un rôle** dans le menu des actions à côté de votre nom dans l’onglet **Membres**.
+Le titre d’un membre indique sa fonction dans le groupe ou l’organisation qu’il représente. Sélectionnez votre avatar dans l’onglet **Membres** et choisissez **Définir le titre** pour mettre à jour votre propre titre. Les administrateurs du groupe peuvent sélectionner un ou plusieurs membres et choisir **Définir le titre** pour définir ou effacer les titres de plusieurs personnes à la fois.
 
-![Fenêtre Définir un rôle affichant le rôle d’un membre dans All Hands Sailing Club](member_set_title_modal.png)
+![Fenêtre Définir le titre affichant le titre d’un membre dans All Hands Sailing Club](member_set_title_modal.png)
 
-Vous pouvez avoir des rôles différents dans les différents sous-groupes.
+Vous pouvez avoir des titres différents dans les différents sous-groupes.
 
 <!-- translation-section: member-email-addresses -->
 
@@ -170,7 +172,7 @@ Vous pouvez également rechercher des membres par adresse e-mail dans l’onglet
 
 Les administrateurs du groupe peuvent retirer n’importe qui du groupe. Les modérateurs qui ont la permission d’inviter des membres et d’approuver les demandes d’adhésion peuvent également retirer des membres ordinaires et annuler les invitations en attente, mais seuls les administrateurs du groupe peuvent retirer des administrateurs du groupe ou des modérateurs.
 
-Pour retirer une personne, ouvrez le menu des actions à côté de son nom et sélectionnez **Retirer du groupe**.
+Pour retirer une ou plusieurs personnes, sélectionnez leurs avatars dans l’onglet **Membres** et choisissez **Retirer**. Dans un groupe parent comportant des sous-groupes, vous pouvez également sélectionner des membres acceptés et choisir **Ajouter au sous-groupe** pour les ajouter ensemble à un sous-groupe.
 
 Lorsqu’une personne est retirée d’un groupe :
 

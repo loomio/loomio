@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: 581a168e27a07c82
+  introduction: c4b0d486495566f8
 title: Deleģētie balsotāji
 title_source: 71bebf9802e7d67d
 title_generated: 2a07e798dfec843b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,9 +21,9 @@ Izmanto delegātus, ja visiem grupā jāizmanto kopīga diskusiju telpa, bet bal
 
 Tā vietā izmanto privātu apakšgrupu, ja šiem dalībniekiem ir nepieciešamas arī diskusijas, faili vai dalībnieku saraksts, ko citi dalībnieki nedrīkst redzēt.
 
-Tikai grupas administrators var piešķirt vai noņemt delegāta statusu. Savas grupas lapas cilnē **Dalībnieki** atver darbību izvēlni blakus personas vārdam un izvēlies **Iecelt par delegātu**. Lai noņemtu šo statusu, tajā pašā izvēlnē izvēlies **Atņemt delegāta tiesības**.
+Tikai grupas administrators var piešķirt vai noņemt delegāta statusu. Savas grupas lapas cilnē **Dalībnieki** atlasi vienu vai vairākus dalībniekus, noklikšķinot uz viņu avatāriem, un pēc tam izvēlies **Iecelt par delegātu** (vai **Noņemt delegāta lomu**, lai noņemtu šo statusu).
 
-![Darbība Iecelt par delegātu dalībnieka izvēlnē](member_make_delegate.png)
+![Darbība Iecelt par delegātu dalībnieku atlases rīkjoslā](member_make_delegate.png)
 
 Lai izveidotu aptauju vai priekšlikumu, par kuru var balsot tikai delegāti, aptaujas iestatījumos izvēlies **Tikai izvēlētie cilvēki**.
 

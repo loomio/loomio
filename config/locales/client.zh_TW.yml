@@ -368,6 +368,7 @@ zh_TW:
       export_json: 導出 JSON
       import_json: 導入 JSON
       save_as_template: 另存為範本
+      undo: 復原
       dismiss: 忽略
     formatting_help:
       label: 格式化
@@ -1862,6 +1863,8 @@ zh_TW:
     replies_count: "%{count} 個回覆"
     unread_count: "%{count} 個未讀"
     items_count: "%{count} 個項目"
+    active_polls: 1 個進行中的投票 | %{count} 個進行中的投票
+    muted: 已靜音
   dashboard_page:
     polls_to_vote_on: 投票表決
     no_polls_to_vote_on: 沒有您需要進行的投票
@@ -3677,3 +3680,120 @@ zh_TW:
     back: 返回
     notify: 通知
     link_to: 連結至
+  batch_topics:
+    select_thread: 選取對話串
+    selected_count: 已選取 %{count} 個
+    select_all_on_page: 全選此頁
+    clear_selection: 清除選取
+    page_selected_notice: 已選取此頁全部 %{page_count} 個對話串。
+    select_all_matching: 選取全部 %{total} 個%{scope}
+    all_matching_selected_notice: 已選取全部 %{count} 個%{scope}。
+    threads_in_group: "%{name} 中的對話串"
+    matching_threads_in_group: "%{name} 中符合的對話串"
+    matching_threads: 符合的對話串
+    direct_threads: 私人對話串
+    mark_as_read: 標為已讀
+    mark_as_unread: 標為未讀
+    pin: 置頂
+    unpin: 取消置頂
+    lock: 鎖定
+    unlock: 解除鎖定
+    tags: 標籤
+    move: 移動
+    delete: 刪除
+    apply: 套用
+    add_tags: 新增標籤
+    remove_tags: 移除標籤
+    tags_title: 更新標籤（%{count} 個對話串）
+    tags_scope_hint: 變更將套用至 %{count} 個%{scope}
+    move_title: 移動 %{count} 個對話串
+    move_scope_hint: 正在移動 %{count} 個%{scope}
+    move_private_to_public_warning: "%{count} 個私密對話串將在 %{group_name} 中變為公開"
+    move_direct_anonymous_warning: 已選取的 %{count} 個對話串包含匿名投票，無法轉換為私人對話串
+    delete_title: 刪除 %{count} 個對話串
+    delete_confirm_with_days: 確定要刪除 %{count} 個對話串嗎？它們將在 %{days} 天後永久刪除
+    delete_confirm_reversible: 確定要刪除 %{count} 個對話串嗎？此操作可以復原
+    confirm_action_title: 套用至 %{count} 個對話串
+    confirm_action_body: 要將「%{action}」套用至 %{count} 個%{scope}嗎？
+    queued: 正在背景更新 %{count} 個對話串
+    dismissed: 已將 %{count} 個對話串標為已讀
+    recalled: 已將 %{count} 個對話串標為未讀
+    pinned: 已釘選 %{count} 個對話串
+    unpinned: 已取消釘選 %{count} 個對話串
+    locked: 已鎖定 %{count} 個對話串
+    unlocked: 已解鎖 %{count} 個對話串
+    tags_updated: 已更新 %{count} 個對話串的標籤
+    moved: 已移動 %{count} 個對話串
+    discarded: 已刪除 %{count} 個對話串
+    undiscarded: 已還原 %{count} 個對話串
+    undone: 已復原操作
+    completed: 已更新 %{count} 個對話串
+  batch_polls:
+    select_poll: 選擇投票
+    page_selected_notice: 已選取本頁全部 %{page_count} 個投票。
+    select_all_matching: 選取全部 %{total} 個%{scope}
+    all_matching_selected_notice: 已選取全部 %{count} 個%{scope}。
+    polls_in_group: "「%{name}」中的投票"
+    matching_polls_in_group: "「%{name}」中符合條件的投票"
+    matching_polls: 符合條件的投票
+    remind: 提醒
+    close: 結束
+    delete: 刪除
+    remind_title: 傳送提醒（%{count} 個投票）
+    remind_scope_hint: 正在為 %{count} 個%{scope}傳送提醒
+    remind_who: 要提醒誰？
+    remind_uncast_label: 未投票的人
+    remind_uncast_with_count: 未投票的人（%{count}）
+    remind_all_label: 所有受邀投票的人
+    remind_all_with_count: 所有受邀投票的人（%{count}）
+    remind_anonymous_uncast_disabled: 已選取匿名投票，因此只能向所有受邀投票的人傳送提醒
+    remind_inactive_warning: 已選取的 %{count} 個投票已結束或尚未開始，無法傳送提醒
+    remind_no_recipients: 這些投票中沒有符合所選對象的人
+    remind_preview_error: 無法載入提醒詳情
+    remind_submit: 傳送提醒
+    reminded: 已向 %{users} 人傳送 %{count} 個投票的提醒
+    close_title: 結束 %{count} 個投票
+    close_confirm: 確定要結束 %{count} 個投票嗎？結束後將停止投票且無法復原
+    closed: 已結束 %{count} 個投票
+    delete_title: 刪除 %{count} 個投票
+    delete_confirm: 確定要刪除 %{count} 個投票嗎？您可以復原此操作
+    discarded: 已刪除 %{count} 個投票
+    undiscarded: 已還原 %{count} 個投票
+  batch_members:
+    select_member: 選擇成員
+    page_selected_notice: 已選取此頁全部 %{page_count} 位成員。
+    select_all_matching: 選取全部 %{total} 位 %{scope}
+    all_matching_selected_notice: 已選取全部 %{count} 位 %{scope}。
+    members_in_group: "%{name} 的成員"
+    matching_members_in_group: "%{name} 中符合條件的成員"
+    resend: 重新寄送
+    role: 角色
+    delegate: 代表
+    make_delegate: 設為代表
+    remove_delegate: 移除代表
+    add_to_subgroup: 加入子群組
+    set_title: 設定職稱
+    set_name: 設定名稱
+    history: 歷史紀錄
+    remove: 移除
+    resend_title: 重新寄送 1 份邀請 | 重新寄送 %{count} 份邀請
+    resend_confirm: 要重新寄送邀請郵件給 1 人嗎？ | 要重新寄送邀請郵件給 %{count} 人嗎？
+    resent: 已重新寄送 1 份邀請 | 已重新寄送 %{count} 份邀請
+    role_updated: 已更新 1 位成員的角色 | 已更新 %{count} 位成員的角色
+    title_modal_title: 設定 1 位成員的職稱 | 設定 %{count} 位成員的職稱
+    title_scope_hint: 這將為全部 %{count} 位 %{scope} 設定職稱
+    title_clear_hint: 留空以清除現有職稱
+    title_updated: 已更新 1 位成員的職稱 | 已更新 %{count} 位成員的職稱
+    delegate_added: 已將 1 位成員設為代表 | 已將 %{count} 位成員設為代表
+    delegate_removed: 已移除 1 位成員的代表角色 | 已移除 %{count} 位成員的代表角色
+    remove_title: 移除 1 位成員 | 移除 %{count} 位成員
+    remove_confirm_group: 確定要將 1 位成員從 %{group} 移除嗎？他們也會同時從所有子群組中移除。 | 確定要將 %{count} 位成員從 %{group} 移除嗎？他們也會同時從所有子群組中移除。
+    remove_confirm_subgroup: 確定要將 1 位成員從 %{group} 移除嗎？他們仍會留在上層群組中。 | 確定要將 %{count} 位成員從 %{group} 移除嗎？他們仍會留在上層群組中。
+    removed: 已移除 1 位成員 | 已移除 %{count} 位成員
+    subgroup_title: 將 1 位成員加入子群組 | 將 %{count} 位成員加入子群組
+    subgroup_scope_hint: 這將把全部 %{count} 位 %{scope} 加入所選的子群組
+    subgroup_select_label: 選擇子群組
+    subgroup_submit: 加入子群組
+    added_to_subgroup: 已將 1 位成員加入 %{subgroup} | 已將 %{count} 位成員加入 %{subgroup}
+    added_to_subgroup_some_existing: 已將 %{added} 位加入 %{subgroup}（%{existing} 位已是成員）
+    all_already_in_subgroup: 所選成員皆已在 %{subgroup} 中

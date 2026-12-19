@@ -1,14 +1,14 @@
 ---
 title: 投票権を持つ代表者
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: e52c9f9e048260a0
+  introduction: 78859ceb75964258
 title_source: 71bebf9802e7d67d
 title_generated: a0d738b4d42555ba
 ---
@@ -21,9 +21,9 @@ title_generated: a0d738b4d42555ba
 
 そのメンバーに、他のメンバーには公開しないディスカッション、ファイル、メンバー一覧も必要な場合は、非公開のサブグループを使います。
 
-代表者の指定や解除ができるのは、グループ管理者だけです。グループページの**メンバー**タブで、対象の人の名前の横にある操作メニューを開き、**委任する**を選択します。指定を解除するには、同じメニューで**委任を取り消す**を選択します。
+代表者の指定や解除ができるのは、グループ管理者だけです。グループページの**メンバー**タブで、アバターをクリックして1人以上のメンバーを選択し、**代表者にする**（指定を解除する場合は**代表者を解除**）を選択します。
 
-![メンバーのメニューにある「委任する」操作](member_make_delegate.png)
+![メンバー選択ツールバーにある「代表者にする」操作](member_make_delegate.png)
 
 代表者だけが投票できるアンケートや提案を作成するには、アンケートの設定で**選ばれた人のみ**を選択します。
 

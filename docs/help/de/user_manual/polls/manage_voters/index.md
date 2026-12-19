@@ -1,10 +1,10 @@
 ---
 title: Abstimmende verwalten
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: c85d5092f12628e4
   add-voters-to-the-poll: ca4318f3d742fa1b
   remove-people-from-the-poll: fec33be78b9c5e33
-  remind-people-to-vote: f5e5735d056fb364
+  remind-people-to-vote: 045f60572096c2bc
   view-notification-history: 188f7e5b6fa171f4
   close-early: 02a1eb3d69399a73
   reopen: 2f2c2fa34fdb5299
@@ -129,6 +129,8 @@ Aus einer anonymen Abstimmung können keine Personen entfernt werden. Bei Abstim
 ### Personen an die Stimmabgabe erinnern
 
 Wähle in der Abstimmung **Erinnern**, wähle die empfangenden Personen aus (etwa **Alle, die noch nicht abgestimmt haben**), füge eine Nachricht hinzu und wähle zum Senden **Erinnern**.
+
+Um Abstimmende in mehreren offenen Abstimmungen gleichzeitig zu erinnern, öffne den Tab **Abstimmungen**, wähle die Abstimmungssymbole der Abstimmungen aus, die du einbeziehen möchtest, und wähle **Erinnern**. Du kannst Personen erinnern, die noch nicht abgestimmt haben, oder alle, die zur Stimmabgabe eingeladen wurden; ist eine der ausgewählten Abstimmungen anonym, können Erinnerungen nur an alle gesendet werden, die zur Stimmabgabe eingeladen wurden.
 
 ![Eine Erinnerung an Personen, die noch nicht abgestimmt haben, mit einer Nachricht zur Entscheidungsfrist](proposal_remind.png)
 

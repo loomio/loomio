@@ -155,6 +155,15 @@ ca:
     invitation_rate_limit_reached_contact_support: S’ha arribat al límit d’invitacions. Contacta amb el servei d’assistència.
     subscription_thread_limit_reached: Aquesta organització ha arribat al límit de fils. Si us plau, actualitzeu per continuar utilitzant Loomio.
     attachments_admin_only: Només els admins del fil i del grup poden afegir fitxers adjunts a aquest fil
+    lock_thread_open_polls: Tanca les enquestes obertes abans de bloquejar un fil
+    pin_locked_thread: Desbloqueja el fil abans de fixar-lo
+    pin_direct_thread: Els fils directes no es poden fixar
+    remind_inactive_poll: Només es poden enviar recordatoris per a enquestes obertes
+    remind_anonymous_uncast: No es poden enviar recordatoris a qui no ha votat en enquestes anònimes
+    remind_invalid_audience: Tria uns destinataris vàlids per al recordatori
+    cannot_remove_last_admin: Un grup ha de tenir almenys un admin
+    add_to_subgroup_invalid_group: Els membres seleccionats han de pertànyer al grup principal
+    add_to_subgroup_pending_member: Les invitacions pendents no es poden afegir a un subgrup abans que s'acceptin
   group:
     error:
       handle_must_begin_with_parent_handle: Ha de començar per %{parent_handle}-

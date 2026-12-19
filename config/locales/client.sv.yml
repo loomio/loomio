@@ -366,6 +366,7 @@ sv:
       export_json: Exportera json
       import_json: Importera json
       save_as_template: Spara som mall
+      undo: Ångra
       dismiss: Avfärda
     formatting_help:
       label: Utformning
@@ -1853,6 +1854,8 @@ sv:
     replies_count: "%{count} svar"
     unread_count: "%{count} olästa"
     items_count: "%{count} artiklar"
+    active_polls: 1 öppen omröstning | %{count} öppna omröstningar
+    muted: Tystad
   dashboard_page:
     polls_to_vote_on: Omröstningar att rösta på
     no_polls_to_vote_on: Det finns inga omröstningar du behöver rösta på
@@ -3657,3 +3660,120 @@ sv:
     back: Tillbaka
     notify: Meddela
     link_to: Länka till
+  batch_topics:
+    select_thread: Välj tråd
+    selected_count: "%{count} valda"
+    select_all_on_page: Välj alla på sidan
+    clear_selection: Rensa urval
+    page_selected_notice: Alla %{page_count} trådar på sidan är valda.
+    select_all_matching: Välj alla %{total} %{scope}
+    all_matching_selected_notice: Alla %{count} %{scope} är valda.
+    threads_in_group: trådar i %{name}
+    matching_threads_in_group: matchande trådar i %{name}
+    matching_threads: matchande trådar
+    direct_threads: direkta trådar
+    mark_as_read: Markera som läst
+    mark_as_unread: Markera som oläst
+    pin: Fäst
+    unpin: Lossa
+    lock: Lås
+    unlock: Lås upp
+    tags: Taggar
+    move: Flytta
+    delete: Ta bort
+    apply: Tillämpa
+    add_tags: Lägg till taggar
+    remove_tags: Ta bort taggar
+    tags_title: Uppdatera taggar (%{count} trådar)
+    tags_scope_hint: Ändringarna gäller %{count} %{scope}
+    move_title: Flytta %{count} trådar
+    move_scope_hint: Flyttar %{count} %{scope}
+    move_private_to_public_warning: "%{count} privata trådar blir offentliga i %{group_name}"
+    move_direct_anonymous_warning: "%{count} valda trådar innehåller anonyma omröstningar och kan inte göras om till direkta trådar"
+    delete_title: Ta bort %{count} trådar
+    delete_confirm_with_days: Vill du ta bort %{count} trådar? De raderas permanent efter %{days} dagar
+    delete_confirm_reversible: Vill du ta bort %{count} trådar? Du kan ångra detta
+    confirm_action_title: Tillämpa på %{count} trådar
+    confirm_action_body: Tillämpa %{action} på %{count} %{scope}?
+    queued: Uppdaterar %{count} trådar i bakgrunden
+    dismissed: Markerade %{count} trådar som lästa
+    recalled: Markerade %{count} trådar som olästa
+    pinned: Fäste %{count} trådar
+    unpinned: Lossade %{count} trådar
+    locked: Låste %{count} trådar
+    unlocked: Låste upp %{count} trådar
+    tags_updated: Uppdaterade taggar på %{count} trådar
+    moved: Flyttade %{count} trådar
+    discarded: Raderade %{count} trådar
+    undiscarded: Återställde %{count} trådar
+    undone: Åtgärden ångrades
+    completed: Uppdaterade %{count} trådar
+  batch_polls:
+    select_poll: Välj omröstning
+    page_selected_notice: Alla %{page_count} omröstningar på den här sidan är valda.
+    select_all_matching: Välj alla %{total} %{scope}
+    all_matching_selected_notice: Alla %{count} %{scope} är valda.
+    polls_in_group: omröstningar i %{name}
+    matching_polls_in_group: matchande omröstningar i %{name}
+    matching_polls: matchande omröstningar
+    remind: Påminn
+    close: Stäng
+    delete: Radera
+    remind_title: Skicka påminnelse (%{count} omröstningar)
+    remind_scope_hint: Skickar påminnelse för %{count} %{scope}
+    remind_who: Vem vill du påminna?
+    remind_uncast_label: Personer som inte har röstat
+    remind_uncast_with_count: Personer som inte har röstat (%{count})
+    remind_all_label: Alla som bjudits in att rösta
+    remind_all_with_count: Alla som bjudits in att rösta (%{count})
+    remind_anonymous_uncast_disabled: Anonyma omröstningar är valda, så påminnelser kan bara skickas till alla som bjudits in att rösta
+    remind_inactive_warning: "%{count} valda omröstningar är stängda eller inte öppna ännu och kan inte få påminnelser"
+    remind_no_recipients: Ingen matchar den valda målgruppen för dessa omröstningar
+    remind_preview_error: Kunde inte ladda påminnelseuppgifter
+    remind_submit: Skicka påminnelse
+    reminded: Skickade påminnelser till %{users} personer i %{count} omröstningar
+    close_title: Stäng %{count} omröstningar
+    close_confirm: Är du säker på att du vill stänga %{count} omröstningar? Stängning avslutar omröstningen och kan inte ångras
+    closed: Stängde %{count} omröstningar
+    delete_title: Radera %{count} omröstningar
+    delete_confirm: Är du säker på att du vill radera %{count} omröstningar? Du kan ångra åtgärden
+    discarded: Raderade %{count} omröstningar
+    undiscarded: Återställde %{count} omröstningar
+  batch_members:
+    select_member: Välj medlem
+    page_selected_notice: Alla %{page_count} medlemmar på den här sidan är valda.
+    select_all_matching: Välj alla %{total} %{scope}
+    all_matching_selected_notice: Alla %{count} %{scope} är valda.
+    members_in_group: medlemmar i %{name}
+    matching_members_in_group: matchande medlemmar i %{name}
+    resend: Skicka igen
+    role: Roll
+    delegate: Delegat
+    make_delegate: Gör till delegat
+    remove_delegate: Ta bort delegat
+    add_to_subgroup: Lägg till i undergrupp
+    set_title: Ange titel
+    set_name: Ange namn
+    history: Historik
+    remove: Ta bort
+    resend_title: Skicka 1 inbjudan igen | Skicka %{count} inbjudningar igen
+    resend_confirm: Skicka inbjudningsmejlet igen till 1 person? | Skicka inbjudningsmejlet igen till %{count} personer?
+    resent: Skickade 1 inbjudan igen | Skickade %{count} inbjudningar igen
+    role_updated: Uppdaterade roll för 1 medlem | Uppdaterade roll för %{count} medlemmar
+    title_modal_title: Ange titel för 1 medlem | Ange titel för %{count} medlemmar
+    title_scope_hint: Detta anger titeln för alla %{count} %{scope}
+    title_clear_hint: Lämna tomt för att rensa befintliga titlar
+    title_updated: Uppdaterade titel för 1 medlem | Uppdaterade titel för %{count} medlemmar
+    delegate_added: Gjorde 1 medlem till delegat | Gjorde %{count} medlemmar till delegater
+    delegate_removed: Tog bort delegatrollen från 1 medlem | Tog bort delegatrollen från %{count} medlemmar
+    remove_title: Ta bort 1 medlem | Ta bort %{count} medlemmar
+    remove_confirm_group: Är du säker på att du vill ta bort 1 medlem från %{group}? Personen tas också bort från eventuella undergrupper. | Är du säker på att du vill ta bort %{count} medlemmar från %{group}? De tas också bort från eventuella undergrupper.
+    remove_confirm_subgroup: Är du säker på att du vill ta bort 1 medlem från %{group}? Personen är kvar i huvudgruppen. | Är du säker på att du vill ta bort %{count} medlemmar från %{group}? De är kvar i huvudgruppen.
+    removed: Tog bort 1 medlem | Tog bort %{count} medlemmar
+    subgroup_title: Lägg till 1 medlem i undergrupp | Lägg till %{count} medlemmar i undergrupp
+    subgroup_scope_hint: Detta lägger till alla %{count} %{scope} i den valda undergruppen
+    subgroup_select_label: Välj en undergrupp
+    subgroup_submit: Lägg till i undergrupp
+    added_to_subgroup: Lade till 1 medlem i %{subgroup} | Lade till %{count} medlemmar i %{subgroup}
+    added_to_subgroup_some_existing: Lade till %{added} i %{subgroup} (%{existing} redan medlemmar)
+    all_already_in_subgroup: Alla valda medlemmar finns redan i %{subgroup}

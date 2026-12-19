@@ -1,10 +1,10 @@
 ---
 title: Управление избирателями
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: '0678fc26c9d6f129'
   add-voters-to-the-poll: 45e4416e1ac89316
   remove-people-from-the-poll: 9c7b9d0258ecaf91
-  remind-people-to-vote: a6b9af950f4daf14
+  remind-people-to-vote: 067ca2b8dee92188
   view-notification-history: '08db9311b49092f2'
   close-early: c369dedb17c24521
   reopen: 215adf1dee7f2008
@@ -129,6 +129,8 @@ title_generated: e43e418ba93dc122
 ### Напомните людям проголосовать
 
 Выберите **Напомнить** в опросе, укажите получателей (например, **Те, кто ещё не проголосовали**), добавьте сообщение и выберите **Напомнить**, чтобы отправить его.
+
+Чтобы отправить напоминание голосующим сразу по нескольким открытым опросам, откройте вкладку **Опросы**, выберите значки опросов, которые хотите включить, и выберите **Напомнить**. Вы можете напомнить людям, которые не проголосовали, или всем, кого пригласили проголосовать; если хотя бы один из выбранных опросов анонимный, напоминания можно отправить только всем, кого пригласили проголосовать.
 
 ![Напоминание людям, которые ещё не проголосовали, с сообщением о сроке принятия решения](proposal_remind.png)
 

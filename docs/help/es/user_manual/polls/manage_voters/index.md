@@ -1,10 +1,10 @@
 ---
 title: Gestionar a los votantes
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: b524cdc8a75e01c8
   add-voters-to-the-poll: bf6b70de91a4d7c4
   remove-people-from-the-poll: 60676c00ca535afe
-  remind-people-to-vote: 047d633620bd6abc
+  remind-people-to-vote: 485677eacde700be
   view-notification-history: c002cfc79710b50e
   close-early: ebc5ee74c335a60a
   reopen: 20d595d6750615ad
@@ -130,7 +130,9 @@ No se pueden eliminar personas de una encuesta anónima. En las encuestas con [p
 
 ### Recuerda a las personas que voten
 
-Selecciona **Recordar ** en la encuesta, elige los destinatarios (como **Personas sin votar**), añade un mensaje y selecciona **Recordar ** para enviarlo.
+Selecciona **Recordar** en la encuesta, elige los destinatarios (como **Personas sin votar**), añade un mensaje y selecciona **Recordar** para enviarlo.
+
+Para recordar a los votantes en varias encuestas abiertas a la vez, abre la pestaña **Sondeos**, selecciona los iconos de las encuestas que quieras incluir y elige **Recordar**. Puedes enviar un recordatorio a las personas sin votar o a todas las personas invitadas a votar; si alguna encuesta seleccionada es anónima, los recordatorios solo se pueden enviar a todas las personas invitadas a votar.
 
 ![Un recordatorio dirigido a personas sin votar, con un mensaje sobre el plazo para tomar la decisión](proposal_remind.png)
 

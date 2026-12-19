@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: 0f2916ba16f64a83
+  introduction: 924fe0425374d128
 title: Delegerade väljare
 title_source: 71bebf9802e7d67d
 title_generated: 4b9a30a435facc00
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,9 +21,9 @@ Använd delegater när alla i en grupp ska dela samma diskussionsutrymme, men ba
 
 Använd i stället en privat undergrupp när dessa medlemmar också behöver diskussioner, filer eller en medlemslista som andra medlemmar inte ska kunna se.
 
-Bara en gruppadmin kan tilldela eller återkalla delegatstatus. Öppna fliken **Medlemmar** på din gruppsida, öppna åtgärdsmenyn bredvid en persons namn och välj **Gör ombud**. Välj **Återkalla delegat** i samma meny för att ta bort delegatstatusen.
+Bara en gruppadmin kan tilldela eller ta bort delegatstatus. På fliken **Medlemmar** på din gruppsida väljer du en eller flera medlemmar genom att klicka på deras avatarer och väljer sedan **Gör till delegat** (eller **Ta bort delegat** för att ta bort tilldelningen).
 
-![Åtgärden Gör ombud i en medlems meny](member_make_delegate.png)
+![Åtgärden Gör till delegat i verktygsfältet för medlemsval](member_make_delegate.png)
 
 För att skapa en omröstning eller ett förslag som bara delegater kan rösta på, välj **Endast utvalda personer** i omröstningens inställningar.
 

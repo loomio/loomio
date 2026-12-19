@@ -374,6 +374,7 @@ it:
       export_json: Esporta in formato JSON
       import_json: Importa JSON
       save_as_template: Salva come modello
+      undo: Annulla
       dismiss: Ignora
     formatting_help:
       label: Formattazione
@@ -1871,6 +1872,8 @@ it:
     replies_count: "%{count} repliche"
     unread_count: "%{count} non letti"
     items_count: "%{count} elementi"
+    active_polls: 1 sondaggio aperto | %{count} sondaggi aperti
+    muted: Silenziata
   dashboard_page:
     polls_to_vote_on: Sondaggi da votare
     no_polls_to_vote_on: Non ci sono sondaggi su cui devi votare
@@ -3677,3 +3680,120 @@ it:
     back: Indietro
     notify: Notifica
     link_to: Collega a
+  batch_topics:
+    select_thread: Seleziona conversazione
+    selected_count: "%{count} selezionate"
+    select_all_on_page: Seleziona tutte in questa pagina
+    clear_selection: Deseleziona tutto
+    page_selected_notice: Tutte le %{page_count} conversazioni in questa pagina sono selezionate.
+    select_all_matching: Seleziona tutte le %{total} %{scope}
+    all_matching_selected_notice: Tutte le %{count} %{scope} sono selezionate.
+    threads_in_group: conversazioni in %{name}
+    matching_threads_in_group: conversazioni corrispondenti in %{name}
+    matching_threads: conversazioni corrispondenti
+    direct_threads: conversazioni dirette
+    mark_as_read: Segna come lette
+    mark_as_unread: Segna come non lette
+    pin: Fissa in alto
+    unpin: Rimuovi da in alto
+    lock: Blocca
+    unlock: Sblocca
+    tags: Tag
+    move: Sposta
+    delete: Elimina
+    apply: Applica
+    add_tags: Aggiungi tag
+    remove_tags: Rimuovi tag
+    tags_title: Aggiorna tag (%{count} conversazioni)
+    tags_scope_hint: Le modifiche verranno applicate a %{count} %{scope}
+    move_title: Sposta %{count} conversazioni
+    move_scope_hint: Spostamento di %{count} %{scope}
+    move_private_to_public_warning: "%{count} conversazioni private diventeranno pubbliche in %{group_name}"
+    move_direct_anonymous_warning: "%{count} conversazioni selezionate contengono sondaggi anonimi e non possono essere convertite in conversazioni dirette"
+    delete_title: Elimina %{count} conversazioni
+    delete_confirm_with_days: Vuoi eliminare %{count} conversazioni? Verranno eliminate definitivamente dopo %{days} giorni
+    delete_confirm_reversible: Vuoi eliminare %{count} conversazioni? Puoi annullare questa azione
+    confirm_action_title: Applica a %{count} conversazioni
+    confirm_action_body: Applicare %{action} a %{count} %{scope}?
+    queued: Aggiornamento di %{count} conversazioni in background
+    dismissed: "%{count} conversazioni segnate come lette"
+    recalled: "%{count} conversazioni segnate come non lette"
+    pinned: Fissate %{count} conversazioni
+    unpinned: Tolte da in evidenza %{count} conversazioni
+    locked: Bloccate %{count} conversazioni
+    unlocked: Sbloccate %{count} conversazioni
+    tags_updated: Tag aggiornati su %{count} conversazioni
+    moved: Spostate %{count} conversazioni
+    discarded: Eliminate %{count} conversazioni
+    undiscarded: Ripristinate %{count} conversazioni
+    undone: Azione annullata
+    completed: Aggiornate %{count} conversazioni
+  batch_polls:
+    select_poll: Seleziona sondaggio
+    page_selected_notice: Tutti i %{page_count} sondaggi in questa pagina sono selezionati.
+    select_all_matching: Seleziona tutti i %{total} %{scope}
+    all_matching_selected_notice: Tutti i %{count} %{scope} sono selezionati.
+    polls_in_group: sondaggi in %{name}
+    matching_polls_in_group: sondaggi corrispondenti in %{name}
+    matching_polls: sondaggi corrispondenti
+    remind: Promemoria
+    close: Chiudi
+    delete: Elimina
+    remind_title: Invia promemoria (%{count} sondaggi)
+    remind_scope_hint: Invio promemoria per %{count} %{scope}
+    remind_who: A chi vuoi inviare il promemoria?
+    remind_uncast_label: Persone che non hanno votato
+    remind_uncast_with_count: Persone che non hanno votato (%{count})
+    remind_all_label: Tutti gli invitati al voto
+    remind_all_with_count: Tutti gli invitati al voto (%{count})
+    remind_anonymous_uncast_disabled: Sono selezionati sondaggi anonimi, quindi il promemoria può essere inviato solo a tutti gli invitati al voto
+    remind_inactive_warning: "%{count} sondaggi selezionati sono chiusi o non ancora aperti e non possono ricevere promemoria"
+    remind_no_recipients: Nessuno corrisponde ai destinatari selezionati per questi sondaggi
+    remind_preview_error: Impossibile caricare i dettagli del promemoria
+    remind_submit: Invia promemoria
+    reminded: Promemoria inviato a %{users} persone per %{count} sondaggi
+    close_title: Chiudi %{count} sondaggi
+    close_confirm: Vuoi davvero chiudere %{count} sondaggi? La chiusura termina il voto e non può essere annullata
+    closed: Chiusi %{count} sondaggi
+    delete_title: Elimina %{count} sondaggi
+    delete_confirm: Vuoi davvero eliminare %{count} sondaggi? Puoi annullare questa azione
+    discarded: Eliminati %{count} sondaggi
+    undiscarded: Ripristinati %{count} sondaggi
+  batch_members:
+    select_member: Seleziona membro
+    page_selected_notice: Tutti i %{page_count} membri di questa pagina sono selezionati.
+    select_all_matching: Seleziona tutti i %{total} %{scope}
+    all_matching_selected_notice: Tutti i %{count} %{scope} sono selezionati.
+    members_in_group: membri in %{name}
+    matching_members_in_group: membri corrispondenti in %{name}
+    resend: Reinvia
+    role: Ruolo
+    delegate: Delegato
+    make_delegate: Rendi delegato
+    remove_delegate: Rimuovi delegato
+    add_to_subgroup: Aggiungi al sottogruppo
+    set_title: Imposta titolo
+    set_name: Imposta nome
+    history: Cronologia
+    remove: Rimuovi
+    resend_title: Reinvia 1 invito | Reinvia %{count} inviti
+    resend_confirm: Reinviare l'email di invito a 1 persona? | Reinviare l'email di invito a %{count} persone?
+    resent: 1 invito reinviato | %{count} inviti reinviati
+    role_updated: Ruolo aggiornato per 1 membro | Ruolo aggiornato per %{count} membri
+    title_modal_title: Imposta titolo per 1 membro | Imposta titolo per %{count} membri
+    title_scope_hint: Imposterà il titolo per tutti i %{count} %{scope}
+    title_clear_hint: Lascia vuoto per rimuovere i titoli esistenti
+    title_updated: Titolo aggiornato per 1 membro | Titolo aggiornato per %{count} membri
+    delegate_added: 1 membro nominato delegato | %{count} membri nominati delegati
+    delegate_removed: Ruolo di delegato rimosso da 1 membro | Ruolo di delegato rimosso da %{count} membri
+    remove_title: Rimuovi 1 membro | Rimuovi %{count} membri
+    remove_confirm_group: Vuoi davvero rimuovere 1 membro da %{group}? Verrà rimosso anche da eventuali sottogruppi. | Vuoi davvero rimuovere %{count} membri da %{group}? Verranno rimossi anche da eventuali sottogruppi.
+    remove_confirm_subgroup: Vuoi davvero rimuovere 1 membro da %{group}? Resterà nel gruppo principale. | Vuoi davvero rimuovere %{count} membri da %{group}? Resteranno nel gruppo principale.
+    removed: 1 membro rimosso | %{count} membri rimossi
+    subgroup_title: Aggiungi 1 membro al sottogruppo | Aggiungi %{count} membri al sottogruppo
+    subgroup_scope_hint: Aggiungerà tutti i %{count} %{scope} al sottogruppo selezionato
+    subgroup_select_label: Scegli un sottogruppo
+    subgroup_submit: Aggiungi al sottogruppo
+    added_to_subgroup: 1 membro aggiunto a %{subgroup} | %{count} membri aggiunti a %{subgroup}
+    added_to_subgroup_some_existing: Aggiunti %{added} a %{subgroup} (%{existing} già membri)
+    all_already_in_subgroup: Tutti i membri selezionati sono già in %{subgroup}

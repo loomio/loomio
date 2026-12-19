@@ -11,13 +11,13 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: e61dd99c32d53f96
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: 696321d63550dd85
   thread-anatomy: 376f0cad3df1283d
@@ -30,20 +30,20 @@ generated:
   seen-by: 0c1333ec25ca9d33
   notified: 3cd957503e5f152e
   thread-settings-and-display: 48fc81d7dd0c2746
-  actions: 1ad7d93c71af0ecf
+  actions: e8c26960479cd330
   print: 22f272349194010e
   markdown: d30d8494604c96d1
-  pin-or-unpin-a-thread: 9df7465bc35de0a1
-  move-a-thread: c66254aaaa95bf1c
-  lock-or-unlock-a-thread: e070020ef8b6b12b
-  delete-a-thread: b10cd7d9b58ebcba
+  pin-or-unpin-a-thread: 7b91e4120a865e84
+  move-a-thread: 1269deef8db02dd5
+  lock-or-unlock-a-thread: 2a1fcdbd646a1e3d
+  delete-a-thread: '01895e4013bcb15b'
 title: Korzystanie z wątków
 title_source: 99e2d1eb313f35c4
 title_generated: ca2fbfc4b19c0fe3
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**W sumie**" for "**Total**"
@@ -178,7 +178,7 @@ Ustaw maksymalną liczbę znaków w komentarzu, aby odpowiedzi były zwięzłe. 
 
 ## Działania
 
-Prawy panel boczny zawiera działania dotyczące całego wątku. Niektóre działania są też dostępne w menu z trzema kropkami (**⋯**) obok wątku na stronie grupy.
+Prawy panel boczny zawiera działania dotyczące całego wątku. Możesz też wykonać działanie na jednym lub kilku wątkach z dowolnej listy **Wątki**, wybierając awatar autora wątku (lub ikonę ankiety), aby wyświetlić pola wyboru i pasek działań zbiorczych. Zaznaczenie wszystkich wątków na stronie pozwala rozszerzyć zaznaczenie na wszystkie pasujące wątki według bieżących filtrów, a większość działań oferuje przycisk **Cofnij** w komunikacie potwierdzającym.
 
 Dostępne działania zależą od Twoich uprawnień. Administratorzy grupy mogą zarządzać wątkami, a ustawienia grupy mogą zezwalać członkom na korzystanie z niektórych działań związanych z zarządzaniem. Zobacz [Uprawnienia w grupie](/en/user_manual/groups/settings/permissions).
 
@@ -264,15 +264,15 @@ Nagłówki i etykiety są w wybranym przez Ciebie języku. Treści uczestników 
 
 Przypięte wątki pozostają na górze strony grupy. Grupy często przypinają dyskusje powitalne, aktualności i ogłoszenia.
 
-Otwórz menu z trzema kropkami (**⋯**) obok wątku na stronie grupy i wybierz **Przypnij wątek**. Przypięte wątki są uporządkowane według czasu przypięcia. Aby zmienić ich kolejność, odepnij je i przypnij ponownie.
+Zaznacz jeden lub kilka wątków na liście **Wątki** grupy i wybierz **Przypnij** (lub otwórz wątek i wybierz **Przypnij wątek**). Przypięte wątki są uporządkowane według czasu przypięcia. Aby zmienić ich kolejność, odepnij je i przypnij ponownie.
 
-Wybierz **Odepnij wątek**, aby przywrócić umieszczanie wątku w kolejności według aktywności.
+Wybierz **Odepnij**, aby przywrócić wątek do zwykłej kolejności według aktywności.
 
 <!-- translation-section: move-a-thread -->
 
 ### Przenieś wątek
 
-Wybierz **Przenieś wątek**, aby przenieść wątek do innej grupy lub podgrupy albo przekształcić go w bezpośredni wątek. Stanie się widoczny dla członków grupy docelowej i wszystkich zaproszonych do niego osób.
+Wybierz **Przenieś wątek** w panelu bocznym wątku — lub zaznacz jeden albo kilka wątków na liście **Wątki** i wybierz **Przenieś** — aby przenieść wątki do innej grupy, podgrupy lub bezpośredniego wątku. Przeniesione wątki stają się widoczne dla członków grupy docelowej i wszystkich zaproszonych do nich osób.
 
 Przed przeniesieniem Loomio pokazuje, ile osób utraci dostęp. Możesz zachować ich dostęp jako gości bez wysyłania powiadomień:
 
@@ -292,14 +292,14 @@ Aby przenieść wybrane elementy zamiast całego wątku, zobacz [Przenoszenie el
 
 Zablokuj wątek, aby zarchiwizować go w obecnej postaci. W zablokowanym wątku nikt nie może publikować, edytować ani zapraszać ludzi. Zanim zablokujesz wątek, wszystkie aktywne ankiety muszą zostać zamknięte.
 
-Wybierz **Zablokuj wątek** w sekcji **Działania**. Zablokowane wątki znikają z listy otwartych dyskusji i otrzymują tag **Zablokowane**.
+Wybierz **Zablokuj wątek** w sekcji **Działania** lub zaznacz jeden albo kilka wątków na liście **Wątki** i wybierz **Zablokuj**. Zablokowane wątki znikają z listy otwartych dyskusji i otrzymują tag **Zablokowane**.
 
-Aby znaleźć zablokowany wątek, otwórz filtr dyskusji na stronie grupy i wybierz **Zablokowane**. Otwórz wątek i wybierz **Odblokuj wątek**, aby ponownie umożliwić dodawanie komentarzy i wprowadzanie zmian.
+Aby znaleźć zablokowane wątki, otwórz filtr dyskusji na stronie grupy i wybierz **Zablokowane**. Otwórz wątek i wybierz **Odblokuj wątek** lub zaznacz zablokowane wątki na liście i wybierz **Odblokuj**, aby ponownie umożliwić dodawanie komentarzy i wprowadzanie zmian.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Usuń wątek
 
-Usunięcie wątku jest trwałe i nie można go cofnąć. Jeśli wątek może Ci się jeszcze przydać, zablokuj go.
+Usunięcie wątku usuwa go z grupy. Zablokuj wątek zamiast go usuwać, jeśli chcesz zachować go w archiwum na przyszłość.
 
-Wybierz **Usuń wątek** i potwierdź.
+Wybierz **Usuń wątek** w panelu bocznym wątku i potwierdź lub zaznacz jeden albo kilka wątków na liście **Wątki** i wybierz **Usuń**. Podczas usuwania z listy wątków możesz wybrać **Cofnij** na pasku potwierdzenia, aby przywrócić usunięte wątki.

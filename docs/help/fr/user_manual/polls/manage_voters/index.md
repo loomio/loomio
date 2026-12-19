@@ -1,10 +1,10 @@
 ---
 title: Gérer les électeurs
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: 5a7160dd9a19ddc1
   add-voters-to-the-poll: 7e4b0b250e958a6e
   remove-people-from-the-poll: 4f45a23b80cf98b6
-  remind-people-to-vote: 77d555cddf26461e
+  remind-people-to-vote: 01c8c9fe6b409e04
   view-notification-history: 8a995565ea2c81a5
   close-early: 3f5ff776a28eedad
   reopen: '039906f9baba0d98'
@@ -129,6 +129,8 @@ Il est impossible de retirer des personnes d’un sondage anonyme. Dans les sond
 ### Rappeler aux personnes de voter
 
 Sélectionnez **Rappel** sur le sondage, choisissez les destinataires (par exemple **Personnes en attente de vote**), ajoutez un message, puis sélectionnez **Rappel** pour l’envoyer.
+
+Pour envoyer un rappel aux électeurs de plusieurs sondages ouverts à la fois, ouvrez l’onglet **Sondages**, sélectionnez les icônes des sondages que vous souhaitez inclure, puis choisissez **Rappel**. Vous pouvez envoyer un rappel aux personnes qui n’ont pas voté ou à toutes les personnes invitées à voter ; si l’un des sondages sélectionnés est anonyme, les rappels ne peuvent être envoyés qu’à toutes les personnes invitées à voter.
 
 ![Un rappel adressé aux personnes qui n’ont pas voté, avec un message concernant la date limite de la décision](proposal_remind.png)
 

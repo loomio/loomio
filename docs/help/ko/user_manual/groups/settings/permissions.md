@@ -6,7 +6,7 @@ sections:
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
   group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  changing-roles: a1fff77354081569
 generated:
   introduction: 061b5e9f54df7ab8
   group-admin: 31e087bc8f0178b5
@@ -14,15 +14,15 @@ generated:
   member: 69b0d6edd9ad8d63
   comparing-roles: 952d409bb40e9660
   group-permissions: cadfcae8ebb411a4
-  changing-roles: ababb72d219d8ead
+  changing-roles: 9817c46db2ae4f2f
 title: 역할 및 권한
 title_source: 17060310ffb1e91b
 title_generated: 042fc084ec5a8813
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -98,6 +98,6 @@ translated:
 
 ## 멤버의 역할 변경
 
-다른 사람의 역할을 변경하려면 그룹 페이지에서 **멤버** 탭을 열고 해당 이름 옆의 작업 메뉴를 연 다음 **역할** 아래에서 **관리자**, **모더레이터** 또는 **멤버**를 선택하세요.
+다른 사람의 역할을 변경하려면 그룹 페이지에서 **멤버** 탭을 열고, 아바타를 클릭해 한 명 이상의 멤버를 선택한 다음 **역할 → 관리자**, **모더레이터** 또는 **멤버**를 선택하세요. 그룹에는 관리자가 한 명 이상 남아 있어야 합니다.
 
-관리자와 모더레이터는 자신의 작업 메뉴를 열어 더 낮은 역할로 내려갈 수도 있습니다. 숨김 그룹이 아닌 하위 그룹에서는 하위 그룹에 가입한 상위 그룹 관리자가 자신의 작업 메뉴를 열고 **관리자**를 선택하여 하위 그룹 관리자가 될 수 있습니다.
+관리자와 모더레이터는 자신의 아바타를 선택하고 **역할**을 열어 더 낮은 역할로 내려갈 수도 있습니다. 숨김 그룹이 아닌 하위 그룹에서는 하위 그룹에 가입한 상위 그룹 관리자가 자신의 아바타를 선택하고 **역할 → 관리자**를 선택하여 하위 그룹 관리자가 될 수 있습니다.

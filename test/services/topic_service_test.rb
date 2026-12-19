@@ -338,6 +338,27 @@ class TopicServiceTest < ActiveSupport::TestCase
     assert_not_nil discussion.topic.reload.locked_at
   end
 
+  test "lock rejects a topic with an open poll" do
+    error = assert_raises ActiveRecord::RecordInvalid do
+      TopicService.lock(topic: @topic, actor: @user)
+    end
+
+    assert_includes error.record.errors[:base], I18n.t("errors.lock_thread_open_polls")
+    assert_nil @topic.reload.locked_at
+  end
+
+  test "discard preserves earlier discarded_at on already discarded child polls" do
+    earlier = 2.days.ago.change(usec: 0)
+    poll = @topic.polls.first!
+    poll.update_columns(discarded_at: earlier, discarded_by: users(:admin).id)
+
+    TopicService.discard(topic: @topic, actor: @user)
+
+    assert_not_nil @topic.reload.discarded_at
+    assert_equal earlier, poll.reload.discarded_at
+    assert_equal users(:admin).id, poll.discarded_by
+  end
+
   test "unlocks a locked topic" do
     discussion = DiscussionService.create(params: {
       title: 'Unlockable Discussion',

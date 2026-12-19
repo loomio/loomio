@@ -412,6 +412,7 @@ ko:
       zoom: 확대
       align: 정렬
       customize: 맞춤 설정
+      undo: 실행 취소
       dismiss: 무시
     formatting_help:
       label: 서식
@@ -2056,6 +2057,8 @@ ko:
     replies_count: 답글 %{count}개
     items_count: 항목 %{count}개
     unread_count: 읽지 않음 %{count}개
+    active_polls: 진행 중인 투표 1개 | 진행 중인 투표 %{count}개
+    muted: 알림 꺼짐
   dashboard_page:
     dashboard: 대시보드
     polls_to_vote_on: 참여할 투표
@@ -3603,3 +3606,120 @@ ko:
     back: 뒤로
     notify: 알림
     link_to: 링크
+  batch_topics:
+    select_thread: 스레드 선택
+    selected_count: "%{count}개 선택됨"
+    select_all_on_page: 이 페이지 전체 선택
+    clear_selection: 선택 해제
+    page_selected_notice: 이 페이지의 스레드 %{page_count}개가 모두 선택되었습니다.
+    select_all_matching: "%{scope} %{total}개 모두 선택"
+    all_matching_selected_notice: "%{scope} %{count}개가 모두 선택되었습니다."
+    threads_in_group: "%{name}의 스레드"
+    matching_threads_in_group: "%{name}의 일치하는 스레드"
+    matching_threads: 일치하는 스레드
+    direct_threads: 다이렉트 스레드
+    mark_as_read: 읽음으로 표시
+    mark_as_unread: 읽지 않음으로 표시
+    pin: 고정
+    unpin: 고정 해제
+    lock: 잠금
+    unlock: 잠금 해제
+    tags: 태그
+    move: 이동
+    delete: 삭제
+    apply: 적용
+    add_tags: 태그 추가
+    remove_tags: 태그 제거
+    tags_title: 태그 변경 (스레드 %{count}개)
+    tags_scope_hint: "%{scope} %{count}개에 변경 사항이 적용됩니다"
+    move_title: 스레드 %{count}개 이동
+    move_scope_hint: "%{scope} %{count}개 이동 중"
+    move_private_to_public_warning: 비공개 스레드 %{count}개가 %{group_name}에서 공개됩니다
+    move_direct_anonymous_warning: 선택한 스레드 %{count}개에 익명 투표가 포함되어 있어 다이렉트 스레드로 전환할 수 없습니다
+    delete_title: 스레드 %{count}개 삭제
+    delete_confirm_with_days: 스레드 %{count}개를 삭제하시겠습니까? %{days}일 후에 영구적으로 삭제됩니다
+    delete_confirm_reversible: 스레드 %{count}개를 삭제하시겠습니까? 이 작업은 실행 취소할 수 있습니다
+    confirm_action_title: 스레드 %{count}개에 적용
+    confirm_action_body: "%{scope} %{count}개에 %{action} 작업을 적용하시겠습니까?"
+    queued: 백그라운드에서 스레드 %{count}개를 업데이트하는 중입니다
+    dismissed: 스레드 %{count}개를 읽음으로 표시했습니다
+    recalled: 스레드 %{count}개를 읽지 않음으로 표시했습니다
+    pinned: 스레드 %{count}개를 고정했습니다
+    unpinned: 스레드 %{count}개의 고정을 해제했습니다
+    locked: 스레드 %{count}개를 잠갔습니다
+    unlocked: 스레드 %{count}개의 잠금을 해제했습니다
+    tags_updated: 스레드 %{count}개의 태그를 업데이트했습니다
+    moved: 스레드 %{count}개를 이동했습니다
+    discarded: 스레드 %{count}개를 삭제했습니다
+    undiscarded: 스레드 %{count}개를 복원했습니다
+    undone: 작업을 실행 취소했습니다
+    completed: 스레드 %{count}개를 업데이트했습니다
+  batch_polls:
+    select_poll: 투표 선택
+    page_selected_notice: 이 페이지의 투표 %{page_count}개가 모두 선택되었습니다.
+    select_all_matching: "%{scope} %{total}개 모두 선택"
+    all_matching_selected_notice: "%{scope} %{count}개가 모두 선택되었습니다."
+    polls_in_group: "%{name}의 투표"
+    matching_polls_in_group: "%{name}의 일치하는 투표"
+    matching_polls: 일치하는 투표
+    remind: 알림 보내기
+    close: 마감
+    delete: 삭제
+    remind_title: 알림 보내기 (투표 %{count}개)
+    remind_scope_hint: "%{scope} %{count}개에 알림을 보냅니다"
+    remind_who: 누구에게 알림을 보낼까요?
+    remind_uncast_label: 미투표 참여자
+    remind_uncast_with_count: 미투표 참여자 (%{count})
+    remind_all_label: 투표에 초대된 모든 사람
+    remind_all_with_count: 투표에 초대된 모든 사람 (%{count})
+    remind_anonymous_uncast_disabled: 익명 투표가 선택되어 투표에 초대된 모든 사람에게만 알림을 보낼 수 있습니다
+    remind_inactive_warning: 선택한 투표 중 %{count}개는 마감되었거나 아직 시작되지 않아 알림을 보낼 수 없습니다
+    remind_no_recipients: 이 투표에서 선택한 대상에 해당하는 사람이 없습니다
+    remind_preview_error: 알림 세부 정보를 불러올 수 없습니다
+    remind_submit: 알림 보내기
+    reminded: 투표 %{count}개에서 %{users}명에게 알림을 보냈습니다
+    close_title: 투표 %{count}개 마감
+    close_confirm: 투표 %{count}개를 마감할까요? 마감하면 투표가 종료되며 되돌릴 수 없습니다
+    closed: 투표 %{count}개를 마감했습니다
+    delete_title: 투표 %{count}개 삭제
+    delete_confirm: 투표 %{count}개를 삭제할까요? 이 작업은 실행 취소할 수 있습니다
+    discarded: 투표 %{count}개를 삭제했습니다
+    undiscarded: 투표 %{count}개를 복원했습니다
+  batch_members:
+    select_member: 멤버 선택
+    page_selected_notice: 이 페이지의 멤버 %{page_count}명이 모두 선택되었습니다.
+    select_all_matching: "%{scope} %{total}명 모두 선택"
+    all_matching_selected_notice: "%{scope} %{count}명이 모두 선택되었습니다."
+    members_in_group: "%{name}의 멤버"
+    matching_members_in_group: "%{name}의 일치하는 멤버"
+    resend: 다시 보내기
+    role: 역할
+    delegate: 대리인
+    make_delegate: 대리인으로 지정
+    remove_delegate: 대리인 해제
+    add_to_subgroup: 하위 그룹에 추가
+    set_title: 직책 설정
+    set_name: 이름 설정
+    history: 기록
+    remove: 제거
+    resend_title: 초대 1건 다시 보내기 | 초대 %{count}건 다시 보내기
+    resend_confirm: 1명에게 초대 이메일을 다시 보낼까요? | %{count}명에게 초대 이메일을 다시 보낼까요?
+    resent: 초대 1건을 다시 보냈습니다 | 초대 %{count}건을 다시 보냈습니다
+    role_updated: 멤버 1명의 역할을 변경했습니다 | 멤버 %{count}명의 역할을 변경했습니다
+    title_modal_title: 멤버 1명의 직책 설정 | 멤버 %{count}명의 직책 설정
+    title_scope_hint: "%{scope} %{count}명 모두의 직책이 설정됩니다"
+    title_clear_hint: 기존 직책을 지우려면 비워 두세요
+    title_updated: 멤버 1명의 직책을 변경했습니다 | 멤버 %{count}명의 직책을 변경했습니다
+    delegate_added: 멤버 1명을 대리인으로 지정했습니다 | 멤버 %{count}명을 대리인으로 지정했습니다
+    delegate_removed: 멤버 1명의 대리인 역할을 해제했습니다 | 멤버 %{count}명의 대리인 역할을 해제했습니다
+    remove_title: 멤버 1명 제거 | 멤버 %{count}명 제거
+    remove_confirm_group: "%{group}에서 멤버 1명을 제거할까요? 모든 하위 그룹에서도 제거됩니다. | %{group}에서 멤버 %{count}명을 제거할까요? 모든 하위 그룹에서도 제거됩니다."
+    remove_confirm_subgroup: "%{group}에서 멤버 1명을 제거할까요? 상위 그룹에는 계속 남습니다. | %{group}에서 멤버 %{count}명을 제거할까요? 상위 그룹에는 계속 남습니다."
+    removed: 멤버 1명을 제거했습니다 | 멤버 %{count}명을 제거했습니다
+    subgroup_title: 하위 그룹에 멤버 1명 추가 | 하위 그룹에 멤버 %{count}명 추가
+    subgroup_scope_hint: "%{scope} %{count}명 모두를 선택한 하위 그룹에 추가합니다"
+    subgroup_select_label: 하위 그룹 선택
+    subgroup_submit: 하위 그룹에 추가
+    added_to_subgroup: "%{subgroup}에 멤버 1명을 추가했습니다 | %{subgroup}에 멤버 %{count}명을 추가했습니다"
+    added_to_subgroup_some_existing: "%{subgroup}에 %{added}명을 추가했습니다 (%{existing}명은 이미 멤버)"
+    all_already_in_subgroup: 선택한 멤버가 모두 이미 %{subgroup}에 속해 있습니다

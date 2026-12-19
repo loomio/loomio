@@ -366,6 +366,7 @@ da:
       export_json: Eksportér json
       import_json: Importér json
       save_as_template: Gem som skabelon
+      undo: Fortryd
       dismiss: Afvis
     formatting_help:
       label: Formatering
@@ -1855,6 +1856,8 @@ da:
     replies_count: "%{count} svar"
     unread_count: "%{count} ulæst"
     items_count: "%{count} varer"
+    active_polls: 1 åben afstemning | %{count} åbne afstemninger
+    muted: Lydløs
   dashboard_page:
     polls_to_vote_on: Afstemninger at stemme på
     no_polls_to_vote_on: Der er ingen meningsmålinger, du behøver at stemme på
@@ -3661,3 +3664,120 @@ da:
     back: Tilbage
     notify: Underret
     link_to: Link til
+  batch_topics:
+    select_thread: Vælg tråd
+    selected_count: "%{count} valgt"
+    select_all_on_page: Vælg alle på denne side
+    clear_selection: Ryd valg
+    page_selected_notice: Alle %{page_count} tråde på denne side er valgt.
+    select_all_matching: Vælg alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} er valgt.
+    threads_in_group: tråde i %{name}
+    matching_threads_in_group: matchende tråde i %{name}
+    matching_threads: matchende tråde
+    direct_threads: direkte tråde
+    mark_as_read: Marker som læst
+    mark_as_unread: Marker som ulæst
+    pin: Fastgør
+    unpin: Frigør
+    lock: Lås
+    unlock: Lås op
+    tags: Tags
+    move: Flyt
+    delete: Slet
+    apply: Anvend
+    add_tags: Tilføj tags
+    remove_tags: Fjern tags
+    tags_title: Opdater tags (%{count} tråde)
+    tags_scope_hint: Ændringer gælder for %{count} %{scope}
+    move_title: Flyt %{count} tråde
+    move_scope_hint: Flytter %{count} %{scope}
+    move_private_to_public_warning: "%{count} private tråde bliver offentlige i %{group_name}"
+    move_direct_anonymous_warning: "%{count} valgte tråde indeholder anonyme afstemninger og kan ikke ændres til direkte tråde"
+    delete_title: Slet %{count} tråde
+    delete_confirm_with_days: Er du sikker på, at du vil slette %{count} tråde? De bliver slettet permanent efter %{days} dage
+    delete_confirm_reversible: Er du sikker på, at du vil slette %{count} tråde? Du kan fortryde denne handling
+    confirm_action_title: Anvend på %{count} tråde
+    confirm_action_body: Anvend %{action} på %{count} %{scope}?
+    queued: Opdaterer %{count} tråde i baggrunden
+    dismissed: Markerede %{count} tråde som læst
+    recalled: Markerede %{count} tråde som ulæst
+    pinned: Fastgjorde %{count} tråde
+    unpinned: Frigjorde %{count} tråde
+    locked: Låste %{count} tråde
+    unlocked: Låste %{count} tråde op
+    tags_updated: Opdaterede tags på %{count} tråde
+    moved: Flyttede %{count} tråde
+    discarded: Slettede %{count} tråde
+    undiscarded: Gendannede %{count} tråde
+    undone: Handling fortrudt
+    completed: Opdaterede %{count} tråde
+  batch_polls:
+    select_poll: Vælg afstemning
+    page_selected_notice: Alle %{page_count} afstemninger på denne side er valgt.
+    select_all_matching: Vælg alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} er valgt.
+    polls_in_group: afstemninger i %{name}
+    matching_polls_in_group: matchende afstemninger i %{name}
+    matching_polls: matchende afstemninger
+    remind: Påmind
+    close: Luk
+    delete: Slet
+    remind_title: Send påmindelse (%{count} afstemninger)
+    remind_scope_hint: Sender påmindelse for %{count} %{scope}
+    remind_who: Hvem vil du påminde?
+    remind_uncast_label: Personer, der ikke har stemt
+    remind_uncast_with_count: Personer, der ikke har stemt (%{count})
+    remind_all_label: Alle inviterede til at stemme
+    remind_all_with_count: Alle inviterede til at stemme (%{count})
+    remind_anonymous_uncast_disabled: Anonyme afstemninger er valgt, så påmindelser kan kun sendes til alle inviterede til at stemme
+    remind_inactive_warning: "%{count} valgte afstemninger er lukkede eller endnu ikke åbne og kan ikke påmindes"
+    remind_no_recipients: Ingen matcher den valgte målgruppe for disse afstemninger
+    remind_preview_error: Kunne ikke indlæse påmindelsesdetaljer
+    remind_submit: Send påmindelse
+    reminded: Sendte påmindelser til %{users} personer på tværs af %{count} afstemninger
+    close_title: Luk %{count} afstemninger
+    close_confirm: Er du sikker på, at du vil lukke %{count} afstemninger? Lukning afslutter afstemningen og kan ikke fortrydes
+    closed: Lukkede %{count} afstemninger
+    delete_title: Slet %{count} afstemninger
+    delete_confirm: Er du sikker på, at du vil slette %{count} afstemninger? Du kan fortryde denne handling
+    discarded: Slettede %{count} afstemninger
+    undiscarded: Gendannede %{count} afstemninger
+  batch_members:
+    select_member: Vælg medlem
+    page_selected_notice: Alle %{page_count} medlemmer på denne side er valgt.
+    select_all_matching: Vælg alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} er valgt.
+    members_in_group: medlemmer i %{name}
+    matching_members_in_group: matchende medlemmer i %{name}
+    resend: Send igen
+    role: Rolle
+    delegate: Delegeret
+    make_delegate: Gør til delegeret
+    remove_delegate: Fjern delegeret
+    add_to_subgroup: Tilføj til undergruppe
+    set_title: Angiv titel
+    set_name: Angiv navn
+    history: Historik
+    remove: Fjern
+    resend_title: Send 1 invitation igen | Send %{count} invitationer igen
+    resend_confirm: Send invitationsmailen igen til 1 person? | Send invitationsmailen igen til %{count} personer?
+    resent: Sendte 1 invitation igen | Sendte %{count} invitationer igen
+    role_updated: Opdaterede rolle for 1 medlem | Opdaterede rolle for %{count} medlemmer
+    title_modal_title: Angiv titel for 1 medlem | Angiv titel for %{count} medlemmer
+    title_scope_hint: Dette angiver titlen for alle %{count} %{scope}
+    title_clear_hint: Lad feltet være tomt for at rydde eksisterende titler
+    title_updated: Opdaterede titel for 1 medlem | Opdaterede titel for %{count} medlemmer
+    delegate_added: Gjorde 1 medlem til delegeret | Gjorde %{count} medlemmer til delegerede
+    delegate_removed: Fjernede delegeret-rolle fra 1 medlem | Fjernede delegeret-rolle fra %{count} medlemmer
+    remove_title: Fjern 1 medlem | Fjern %{count} medlemmer
+    remove_confirm_group: Er du sikker på, at du vil fjerne 1 medlem fra %{group}? Personen bliver også fjernet fra eventuelle undergrupper. | Er du sikker på, at du vil fjerne %{count} medlemmer fra %{group}? De bliver også fjernet fra eventuelle undergrupper.
+    remove_confirm_subgroup: Er du sikker på, at du vil fjerne 1 medlem fra %{group}? Personen forbliver i hovedgruppen. | Er du sikker på, at du vil fjerne %{count} medlemmer fra %{group}? De forbliver i hovedgruppen.
+    removed: Fjernede 1 medlem | Fjernede %{count} medlemmer
+    subgroup_title: Tilføj 1 medlem til undergruppe | Tilføj %{count} medlemmer til undergruppe
+    subgroup_scope_hint: Dette tilføjer alle %{count} %{scope} til den valgte undergruppe
+    subgroup_select_label: Vælg en undergruppe
+    subgroup_submit: Tilføj til undergruppe
+    added_to_subgroup: Tilføjede 1 medlem til %{subgroup} | Tilføjede %{count} medlemmer til %{subgroup}
+    added_to_subgroup_some_existing: Tilføjede %{added} til %{subgroup} (%{existing} allerede medlemmer)
+    all_already_in_subgroup: Alle valgte medlemmer er allerede i %{subgroup}

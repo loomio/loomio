@@ -460,6 +460,15 @@ cs:
       email: neplatná e-mailová adresa
       spoofed_media_type: Obsah souboru neodpovídá jeho názvu
       pwned_password: Toto heslo se už objevilo při úniku dat a nemělo by se nikdy používat
+    lock_thread_open_polls: Před zamčením vlákna uzavři otevřené ankety
+    pin_locked_thread: Před připnutím vlákno odemkni
+    pin_direct_thread: Přímá vlákna nelze připnout
+    remind_inactive_poll: Připomínky lze posílat jen pro otevřené ankety
+    remind_anonymous_uncast: U anonymních anket nelze posílat připomínky lidem, kteří nehlasovali
+    remind_invalid_audience: Vyber platné příjemce připomínky
+    cannot_remove_last_admin: Skupina musí mít alespoň jednoho správce
+    add_to_subgroup_invalid_group: Vybraní členové musí patřit do nadřazené skupiny
+    add_to_subgroup_pending_member: Čekající pozvánky nelze přidat do podskupiny před jejich přijetím
   group:
     error:
       handle_must_begin_with_parent_handle: Musí začínat na %{parent_handle}-

@@ -364,6 +364,7 @@ ja:
       export_json: JSONをエクスポート
       import_json: JSONをインポート
       save_as_template: テンプレートとして保存
+      undo: 元に戻す
       dismiss: 却下
     formatting_help:
       label: 書式設定
@@ -1844,6 +1845,8 @@ ja:
     replies_count: "%{count} 件の返信"
     unread_count: "%{count} 件が未読です"
     items_count: "%{count}個のアイテム"
+    active_polls: 進行中のアンケート 1 件 | 進行中のアンケート %{count} 件
+    muted: ミュート中
   dashboard_page:
     polls_to_vote_on: 投票するアンケート
     no_polls_to_vote_on: 投票する必要のあるアンケートはありません
@@ -3648,3 +3651,120 @@ ja:
     back: 戻る
     notify: 通知
     link_to: リンク先
+  batch_topics:
+    select_thread: スレッドを選択
+    selected_count: "%{count} 件を選択中"
+    select_all_on_page: このページをすべて選択
+    clear_selection: 選択を解除
+    page_selected_notice: このページの %{page_count} 件のスレッドすべてが選択されています。
+    select_all_matching: "%{scope}（全 %{total} 件）を選択"
+    all_matching_selected_notice: "%{scope}（全 %{count} 件）が選択されています。"
+    threads_in_group: "%{name} 内のスレッド"
+    matching_threads_in_group: "%{name} 内の該当スレッド"
+    matching_threads: 該当スレッド
+    direct_threads: ダイレクトスレッド
+    mark_as_read: 既読にする
+    mark_as_unread: 未読にする
+    pin: ピン留め
+    unpin: ピン留めを外す
+    lock: ロック
+    unlock: ロック解除
+    tags: タグ
+    move: 移動
+    delete: 削除
+    apply: 適用
+    add_tags: タグを追加
+    remove_tags: タグを削除
+    tags_title: タグを更新（%{count} 件のスレッド）
+    tags_scope_hint: 変更は %{scope}（%{count} 件）に適用されます
+    move_title: "%{count} 件のスレッドを移動"
+    move_scope_hint: "%{scope}（%{count} 件）を移動します"
+    move_private_to_public_warning: "%{count} 件の非公開スレッドが %{group_name} で公開されます"
+    move_direct_anonymous_warning: 選択された %{count} 件のスレッドには匿名アンケートが含まれているため、ダイレクトスレッドに変換できません
+    delete_title: "%{count} 件のスレッドを削除"
+    delete_confirm_with_days: "%{count} 件のスレッドを削除してもよろしいですか？%{days} 日後に完全に削除されます"
+    delete_confirm_reversible: "%{count} 件のスレッドを削除してもよろしいですか？この操作は元に戻せます"
+    confirm_action_title: "%{count} 件のスレッドに適用"
+    confirm_action_body: "%{scope}（%{count} 件）に「%{action}」を適用しますか？"
+    queued: "%{count} 件のスレッドをバックグラウンドで更新しています"
+    dismissed: "%{count} 件のスレッドを既読にしました"
+    recalled: "%{count} 件のスレッドを未読にしました"
+    pinned: "%{count}件のスレッドを固定しました"
+    unpinned: "%{count}件のスレッドの固定を解除しました"
+    locked: "%{count}件のスレッドをロックしました"
+    unlocked: "%{count}件のスレッドのロックを解除しました"
+    tags_updated: "%{count}件のスレッドのタグを更新しました"
+    moved: "%{count}件のスレッドを移動しました"
+    discarded: "%{count}件のスレッドを削除しました"
+    undiscarded: "%{count}件のスレッドを復元しました"
+    undone: 操作を取り消しました
+    completed: "%{count}件のスレッドを更新しました"
+  batch_polls:
+    select_poll: アンケートを選択
+    page_selected_notice: このページのアンケート%{page_count}件がすべて選択されています。
+    select_all_matching: "%{scope}（全%{total}件）を選択"
+    all_matching_selected_notice: "%{scope}（全%{count}件）が選択されています。"
+    polls_in_group: "%{name}のアンケート"
+    matching_polls_in_group: "%{name}の一致するアンケート"
+    matching_polls: 一致するアンケート
+    remind: リマインド
+    close: 締め切る
+    delete: 削除
+    remind_title: リマインダーを送信（%{count}件のアンケート）
+    remind_scope_hint: "%{scope}（%{count}件）のリマインダーを送信します"
+    remind_who: 誰にリマインドしますか？
+    remind_uncast_label: 未投票の人
+    remind_uncast_with_count: 未投票の人（%{count}）
+    remind_all_label: 投票に招待された全員
+    remind_all_with_count: 投票に招待された全員（%{count}）
+    remind_anonymous_uncast_disabled: 匿名アンケートが選択されているため、投票に招待された全員にのみリマインダーを送信できます
+    remind_inactive_warning: 選択されたアンケートのうち%{count}件は締め切り済みまたは開始前のため、リマインドできません
+    remind_no_recipients: これらのアンケートで選択された対象に該当する人がいません
+    remind_preview_error: リマインダーの詳細を読み込めませんでした
+    remind_submit: リマインダーを送信
+    reminded: "%{count}件のアンケートで%{users}人にリマインダーを送信しました"
+    close_title: "%{count}件のアンケートを締め切る"
+    close_confirm: "%{count}件のアンケートを締め切りますか？締め切ると投票は終了し、元に戻せません"
+    closed: "%{count}件のアンケートを締め切りました"
+    delete_title: "%{count}件のアンケートを削除"
+    delete_confirm: "%{count}件のアンケートを削除しますか？この操作は取り消せます"
+    discarded: "%{count}件のアンケートを削除しました"
+    undiscarded: "%{count}件のアンケートを復元しました"
+  batch_members:
+    select_member: メンバーを選択
+    page_selected_notice: このページのメンバー%{page_count}人全員が選択されています。
+    select_all_matching: "%{scope}の%{total}人全員を選択"
+    all_matching_selected_notice: "%{scope}の%{count}人全員が選択されています。"
+    members_in_group: "%{name}のメンバー"
+    matching_members_in_group: "%{name}の一致するメンバー"
+    resend: 再送信
+    role: 役割
+    delegate: 代表者
+    make_delegate: 代表者にする
+    remove_delegate: 代表者を解除
+    add_to_subgroup: サブグループに追加
+    set_title: 肩書きを設定
+    set_name: 名前を設定
+    history: 履歴
+    remove: 削除
+    resend_title: 1件の招待を再送信 | %{count}件の招待を再送信
+    resend_confirm: 1人に招待メールを再送信しますか？ | %{count}人に招待メールを再送信しますか？
+    resent: 1件の招待を再送信しました | %{count}件の招待を再送信しました
+    role_updated: 1人のメンバーの役割を更新しました | %{count}人のメンバーの役割を更新しました
+    title_modal_title: 1人のメンバーに肩書きを設定 | %{count}人のメンバーに肩書きを設定
+    title_scope_hint: "%{scope}の%{count}人全員に肩書きを設定します"
+    title_clear_hint: 既存の肩書きを消去するには空欄のままにします
+    title_updated: 1人のメンバーの肩書きを更新しました | %{count}人のメンバーの肩書きを更新しました
+    delegate_added: 1人のメンバーを代表者にしました | %{count}人のメンバーを代表者にしました
+    delegate_removed: 1人のメンバーの代表者を解除しました | %{count}人のメンバーの代表者を解除しました
+    remove_title: 1人のメンバーを削除 | %{count}人のメンバーを削除
+    remove_confirm_group: "%{group}から1人のメンバーを削除してもよろしいですか？サブグループからも削除されます。 | %{group}から%{count}人のメンバーを削除してもよろしいですか？サブグループからも削除されます。"
+    remove_confirm_subgroup: "%{group}から1人のメンバーを削除してもよろしいですか？親グループには残ります。 | %{group}から%{count}人のメンバーを削除してもよろしいですか？親グループには残ります。"
+    removed: 1人のメンバーを削除しました | %{count}人のメンバーを削除しました
+    subgroup_title: 1人のメンバーをサブグループに追加 | %{count}人のメンバーをサブグループに追加
+    subgroup_scope_hint: "%{scope}の%{count}人全員を選択したサブグループに追加します"
+    subgroup_select_label: サブグループを選択
+    subgroup_submit: サブグループに追加
+    added_to_subgroup: 1人のメンバーを%{subgroup}に追加しました | %{count}人のメンバーを%{subgroup}に追加しました
+    added_to_subgroup_some_existing: "%{added}人を%{subgroup}に追加しました（%{existing}人は既にメンバーです）"
+    all_already_in_subgroup: 選択したメンバーは全員既に%{subgroup}に参加しています

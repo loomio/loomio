@@ -1,10 +1,10 @@
 ---
 title: Кіраванне выбаршчыкамі
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: af4d8eb16f8345cd
   add-voters-to-the-poll: 7a3be911cca8f509
   remove-people-from-the-poll: d37b9927732bbade
-  remind-people-to-vote: defb30e6f6b7715f
+  remind-people-to-vote: 3b9ac86c9e121d34
   view-notification-history: fb65b99c1978b99b
   close-early: 865dd577651c5d78
   reopen: 84acd9c4591651c1
@@ -129,6 +129,8 @@ title_generated: 13cd39f6bafa8971
 ### Нагадайце людзям пра галасаванне
 
 Выберыце **Нагадаць** у апытанні, выберыце атрымальнікаў (напрыклад, **Тыя, хто яшчэ не прагаласавалі**), дадайце паведамленне і выберыце **Нагадаць**, каб адправіць яго.
+
+Каб нагадаць выбаршчыкам адразу пра некалькі адкрытых апытанняў, адкрыйце ўкладку **Апытанні**, выберыце значкі апытанняў, якія вы хочаце ўключыць, і выберыце **Нагадаць**. Вы можаце нагадаць людзям, якія не прагаласавалі, або ўсім, каго запрасілі прагаласаваць; калі хаця б адно з выбраных апытанняў ананімнае, напаміны можна адправіць толькі ўсім, каго запрасілі прагаласаваць.
 
 ![Напамін для людзей, якія яшчэ не прагаласавалі, з паведамленнем пра тэрмін прыняцця рашэння](proposal_remind.png)
 

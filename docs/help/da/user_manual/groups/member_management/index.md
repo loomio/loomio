@@ -1,9 +1,9 @@
 ---
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -11,15 +11,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: cb2b3ff19530a11b
-  removing-members: 9fa81bb0e6841f39
+  introduction: 41c7619b7dc7661d
+  removing-members: 9078408d5435b04d
   leaving-group: b7ddaa2f06a61306
-  set-title: 96315a59ff0b8d37
+  set-title: 1a381ea8003813fb
   member-email-addresses: 3c0fef108a4cb07b
   send-invitations-via-email: f5740574d676870b
   invite-many-at-once: f2f69413c407abf4
@@ -27,18 +27,18 @@ generated:
   share-a-link-to-your-group: 492a212a77c7414b
   request-to-join-group: 9c6292aa04fc1fed
   review-membership-requests: 04abca90bfd628ed
-  managing-invitations: a95c1d978836fb56
-  invitation-notification-history: 28a9a0b1a7828d4b
-  re-send-invitations: 94c300afb678f9cf
-  cancelling-invitations: e6b502490a13f434
+  managing-invitations: bbba5380a202a014
+  invitation-notification-history: d66437f2adc48678
+  re-send-invitations: 268c9a5de5119535
+  cancelling-invitations: b9378c9e66c71eef
 title: Medlemmer
 title_source: 1044a4c056d0d685
 title_generated: b831ba316ad9972e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,11 +47,13 @@ translated:
 
 På fanen **Medlemmer** på din gruppeside kan du se og søge i medlemslisten, invitere nye personer, gennemgå medlemsanmodninger og administrere medlemskaber.
 
-- **[Roller og rettigheder](/en/user_manual/groups/settings/permissions):** Tildel **Admin**, **Moderator** eller **Medlem** fra en persons handlingsmenu, og sammenlign, hvad hver rolle kan gøre.
+- **[Roller og rettigheder](/en/user_manual/groups/settings/permissions):** Vælg et eller flere medlemmer på fanen **Medlemmer**, og brug **Rolle** til at tildele **Admin**, **Moderator** eller **Medlem**, og sammenlign, hvad hver rolle kan gøre.
 - **[Delegerede vælgere](/en/user_manual/groups/delegated_voters):** Marker medlemmer som delegerede, så de kan inviteres som stemmeberettiget målgruppe.
 - **[Vægtet afstemning](/en/user_manual/polls/weighted_voting):** Brug **Rediger stemmevægte** til at indstille standardstemmevægte for medlemmer.
 
-![Handlingsmenu for et medlem på All Hands Sailing Clubs medlemsside](member_management.png)
+Vælg en persons avatar på fanen **Medlemmer** for at vise afkrydsningsfelter og handlingsværktøjslinjen. Du kan udføre handlinger for en enkelt person, vælge flere personer eller udvide en markering af hele siden til alle matchende medlemmer under de aktuelle filtre. Ændringer af rolle, titel og delegeret har knappen **Fortryd** i bekræftelsesbanneret.
+
+![Værktøjslinje til valg af medlemmer på All Hands Sailing Clubs medlemsside](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,35 +122,35 @@ For hver anmodning kan du:
 
 ## Håndtering af invitationer
 
-Åbn filtermenuen på fanen **Medlemmer**, og vælg **Invitationer** for at se afventende invitationer. Brug handlingsmenuen ud for en invitation til at håndtere den.
+Åbn filtermenuen på fanen **Medlemmer**, og vælg **Invitationer** for at se afventende invitationer. Vælg en eller flere afventende invitationer ved at klikke på deres avatarer for at håndtere dem fra handlingsværktøjslinjen.
 
-![Handlingsmenu for afventende invitation med muligheder for leveringshistorik, gensendelse og annullering](group_invite_actions.png)
+![Værktøjslinje for afventende invitationer med muligheder for at sende igen, rolle, titel, historik og fjerne](group_invite_actions.png)
 
-Du kan også gøre en inviteret person til gruppeadmin eller indstille vedkommendes titel (f.eks. "Race Officer"), før invitationen accepteres.
+Du kan også tildele en rolle eller indstille en titel (f.eks. "Race Officer"), før en person accepterer.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Invitationens leveringshistorik
 
-Hvis nogen ikke modtager deres invitationsmail, kan en gruppeadmin tjekke leveringsstatus. Åbn handlingsmenuen ud for deres navn på fanen **Medlemmer**, og vælg **Invitationens leveringshistorik** for at se, hvornår invitationerne blev sendt, samt eventuelle registrerede leveringsproblemer.
+Hvis nogen ikke modtager deres invitationsmail, kan en gruppeadmin tjekke leveringsstatus. Vælg personens avatar på fanen **Medlemmer**, og vælg **Historik** for at se, hvornår invitationerne blev sendt, samt eventuelle registrerede leveringsproblemer.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Send invitationer igen
 
-Hvis nogen har mistet eller overset deres invitationsmail, skal du åbne handlingsmenuen ud for deres navn på fanen **Medlemmer** og vælge **Send invitationen igen**.
+Hvis nogen har mistet eller overset deres invitationsmail, skal du vælge en eller flere afventende invitationer på fanen **Medlemmer** og vælge **Send igen**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Annuller invitationer
 
-Hvis du har indtastet en forkert e-mailadresse eller ikke længere ønsker at invitere nogen, skal du åbne handlingsmenuen ud for deres invitation på fanen **Medlemmer** og vælge **Fortryd invitation**.
+Hvis du har indtastet en forkert e-mailadresse eller ikke længere ønsker at invitere nogen, skal du vælge en eller flere afventende invitationer på fanen **Medlemmer** og vælge **Fjern**.
 
 <!-- translation-section: set-title -->
 
 ## Indstil titel
 
-Et medlems titel viser medlemmets rolle i gruppen eller den organisation, medlemmet repræsenterer. Du eller en gruppeadmin kan indstille eller ændre din titel ved at vælge **Indstil titel** i handlingsmenuen ud for dit navn på fanen **Medlemmer**.
+Et medlems titel viser medlemmets rolle i gruppen eller den organisation, medlemmet repræsenterer. Vælg din avatar på fanen **Medlemmer**, og vælg **Indstil titel** for at opdatere din egen titel. Gruppeadmins kan vælge et eller flere medlemmer og vælge **Indstil titel** for at indstille eller rydde titler for flere personer på én gang.
 
 ![Modalvindue til Indstil titel, der viser et medlems rolletitel i All Hands Sailing Club](member_set_title_modal.png)
 
@@ -170,7 +172,7 @@ Du kan også søge efter medlemmer via e-mailadresse på fanen **Medlemmer** for
 
 Gruppeadmins kan fjerne alle fra gruppen. Moderatorer, der har tilladelse til at invitere medlemmer og godkende anmodninger om medlemskab, kan også fjerne almindelige medlemmer og annullere afventende invitationer, men kun gruppeadmins kan fjerne gruppeadmins eller moderatorer.
 
-For at fjerne et medlem skal du åbne handlingsmenuen ud for medlemmets navn og vælge **Fjern fra gruppen**.
+For at fjerne en eller flere personer skal du vælge deres avatarer på fanen **Medlemmer** og vælge **Fjern**. I en hovedgruppe med undergrupper kan du også vælge accepterede medlemmer og vælge **Tilføj til undergruppe** for at tilføje dem til en undergruppe sammen.
 
 Når en person fjernes fra en gruppe:
 

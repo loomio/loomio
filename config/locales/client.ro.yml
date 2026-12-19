@@ -366,6 +366,7 @@ ro:
       export_json: Exportați JSON
       import_json: Importați json
       save_as_template: Salvează ca șablon
+      undo: Anulează
       dismiss: Ignoră
     formatting_help:
       label: Formatare
@@ -1845,6 +1846,8 @@ ro:
     replies_count: "%{count} răspunsuri"
     unread_count: "%{count} necitite"
     items_count: "%{count} articole"
+    active_polls: 1 sondaj deschis | %{count} sondaje deschise
+    muted: Silențios
   dashboard_page:
     polls_to_vote_on: Sondaje de votat
     no_polls_to_vote_on: Nu există sondaje la care trebuie să votați
@@ -3649,3 +3652,120 @@ ro:
     back: Înapoi
     notify: Notifică
     link_to: Link către
+  batch_topics:
+    select_thread: Selectează firul
+    selected_count: "%{count} selectate"
+    select_all_on_page: Selectează tot de pe această pagină
+    clear_selection: Șterge selecția
+    page_selected_notice: Toate cele %{page_count} fire de pe această pagină sunt selectate.
+    select_all_matching: Selectează toate cele %{total} %{scope}
+    all_matching_selected_notice: Toate cele %{count} %{scope} sunt selectate.
+    threads_in_group: fire din %{name}
+    matching_threads_in_group: fire potrivite din %{name}
+    matching_threads: fire potrivite
+    direct_threads: fire directe
+    mark_as_read: Marchează ca citite
+    mark_as_unread: Marchează ca necitite
+    pin: Fixează
+    unpin: Anulează fixarea
+    lock: Blochează
+    unlock: Deblochează
+    tags: Etichete
+    move: Mută
+    delete: Șterge
+    apply: Aplică
+    add_tags: Adaugă etichete
+    remove_tags: Elimină etichete
+    tags_title: Actualizează etichetele (%{count} fire)
+    tags_scope_hint: Modificările se vor aplica pentru %{count} %{scope}
+    move_title: Mută %{count} fire
+    move_scope_hint: Se mută %{count} %{scope}
+    move_private_to_public_warning: "%{count} fire private vor deveni publice în %{group_name}"
+    move_direct_anonymous_warning: "%{count} fire selectate conțin sondaje anonime și nu pot fi convertite în fire directe"
+    delete_title: Șterge %{count} fire
+    delete_confirm_with_days: Sigur vrei să ștergi %{count} fire? Vor fi șterse definitiv după %{days} zile
+    delete_confirm_reversible: Sigur vrei să ștergi %{count} fire? Poți anula această acțiune
+    confirm_action_title: Aplică pentru %{count} fire
+    confirm_action_body: Aplici %{action} pentru %{count} %{scope}?
+    queued: Se actualizează %{count} fire în fundal
+    dismissed: "%{count} fire marcate ca citite"
+    recalled: "%{count} fire marcate ca necitite"
+    pinned: Ai fixat %{count} fire
+    unpinned: Ai anulat fixarea pentru %{count} fire
+    locked: Ai blocat %{count} fire
+    unlocked: Ai deblocat %{count} fire
+    tags_updated: Ai actualizat etichetele pentru %{count} fire
+    moved: Ai mutat %{count} fire
+    discarded: Ai șters %{count} fire
+    undiscarded: Ai restaurat %{count} fire
+    undone: Acțiune anulată
+    completed: Ai actualizat %{count} fire
+  batch_polls:
+    select_poll: Selectează sondajul
+    page_selected_notice: Toate cele %{page_count} sondaje de pe această pagină sunt selectate.
+    select_all_matching: Selectează toate cele %{total} %{scope}
+    all_matching_selected_notice: Toate cele %{count} %{scope} sunt selectate.
+    polls_in_group: sondaje din %{name}
+    matching_polls_in_group: sondaje potrivite din %{name}
+    matching_polls: sondaje potrivite
+    remind: Reamintește
+    close: Închide
+    delete: Șterge
+    remind_title: Trimite memento (%{count} sondaje)
+    remind_scope_hint: Se trimite memento pentru %{count} %{scope}
+    remind_who: Cui vrei să îi reamintești?
+    remind_uncast_label: Persoanele care nu au votat
+    remind_uncast_with_count: Persoanele care nu au votat (%{count})
+    remind_all_label: Toți cei invitați să voteze
+    remind_all_with_count: Toți cei invitați să voteze (%{count})
+    remind_anonymous_uncast_disabled: Sunt selectate sondaje anonime, așa că mementourile pot fi trimise doar tuturor celor invitați să voteze
+    remind_inactive_warning: "%{count} sondaje selectate sunt închise sau nu sunt încă deschise și nu pot primi mementouri"
+    remind_no_recipients: Nimeni nu corespunde publicului selectat pentru aceste sondaje
+    remind_preview_error: Nu s-au putut încărca detaliile mementoului
+    remind_submit: Trimite memento
+    reminded: Ai trimis mementouri către %{users} persoane pentru %{count} sondaje
+    close_title: Închide %{count} sondaje
+    close_confirm: Sigur vrei să închizi %{count} sondaje? Închiderea oprește votarea și nu poate fi anulată
+    closed: Ai închis %{count} sondaje
+    delete_title: Șterge %{count} sondaje
+    delete_confirm: Sigur vrei să ștergi %{count} sondaje? Poți anula această acțiune
+    discarded: Ai șters %{count} sondaje
+    undiscarded: Ai restaurat %{count} sondaje
+  batch_members:
+    select_member: Selectează membrul
+    page_selected_notice: Toți cei %{page_count} membri de pe această pagină sunt selectați.
+    select_all_matching: Selectează toți cei %{total} %{scope}
+    all_matching_selected_notice: Toți cei %{count} %{scope} sunt selectați.
+    members_in_group: membri din %{name}
+    matching_members_in_group: membri potriviți din %{name}
+    resend: Retrimite
+    role: Rol
+    delegate: Delegat
+    make_delegate: Fă delegat
+    remove_delegate: Elimină delegat
+    add_to_subgroup: Adaugă în subgrup
+    set_title: Setează titlul
+    set_name: Setează numele
+    history: Istoric
+    remove: Elimină
+    resend_title: Retrimite 1 invitație | Retrimite %{count} invitații
+    resend_confirm: Retrimiți e-mailul de invitație către 1 persoană? | Retrimiți e-mailul de invitație către %{count} persoane?
+    resent: S-a retrimis 1 invitație | S-au retrimis %{count} invitații
+    role_updated: Rol actualizat pentru 1 membru | Rol actualizat pentru %{count} membri
+    title_modal_title: Setează titlul pentru 1 membru | Setează titlul pentru %{count} membri
+    title_scope_hint: Aceasta va seta titlul pentru toți cei %{count} %{scope}
+    title_clear_hint: Lasă gol pentru a șterge titlurile existente
+    title_updated: Titlu actualizat pentru 1 membru | Titlu actualizat pentru %{count} membri
+    delegate_added: 1 membru a devenit delegat | %{count} membri au devenit delegați
+    delegate_removed: Rolul de delegat a fost eliminat pentru 1 membru | Rolul de delegat a fost eliminat pentru %{count} membri
+    remove_title: Elimină 1 membru | Elimină %{count} membri
+    remove_confirm_group: Sigur vrei să elimini 1 membru din %{group}? Va fi eliminat și din toate subgrupurile. | Sigur vrei să elimini %{count} membri din %{group}? Vor fi eliminați și din toate subgrupurile.
+    remove_confirm_subgroup: Sigur vrei să elimini 1 membru din %{group}? Va rămâne în grupul părinte. | Sigur vrei să elimini %{count} membri din %{group}? Vor rămâne în grupul părinte.
+    removed: 1 membru a fost eliminat | %{count} membri au fost eliminați
+    subgroup_title: Adaugă 1 membru în subgrup | Adaugă %{count} membri în subgrup
+    subgroup_scope_hint: Aceasta va adăuga toți cei %{count} %{scope} în subgrupul selectat
+    subgroup_select_label: Alege un subgrup
+    subgroup_submit: Adaugă în subgrup
+    added_to_subgroup: 1 membru a fost adăugat în %{subgroup} | %{count} membri au fost adăugați în %{subgroup}
+    added_to_subgroup_some_existing: S-au adăugat %{added} în %{subgroup} (%{existing} erau deja membri)
+    all_already_in_subgroup: Toți membrii selectați sunt deja în %{subgroup}

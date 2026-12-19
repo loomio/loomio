@@ -11,13 +11,13 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: e61dd99c32d53f96
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: cdfb494e8ab112af
   thread-anatomy: 34c58517635aed94
@@ -30,22 +30,22 @@ generated:
   seen-by: a24f29a60c7c78a1
   notified: 909b6d8f91129e22
   thread-settings-and-display: 8d4fb3244abffe93
-  actions: 492ecb14ee1218c3
+  actions: 5d51ba398211eb84
   print: b9ba87f1e6910856
   markdown: bfcd548680327c49
-  pin-or-unpin-a-thread: a4df3e07b8c23b47
-  move-a-thread: e643a00adc21f495
-  lock-or-unlock-a-thread: 9262fa3b47e4d5d1
-  delete-a-thread: 06b9e1576ad1b19b
+  pin-or-unpin-a-thread: 9fa1a85630bc5bab
+  move-a-thread: '028729b80a9e4337'
+  lock-or-unlock-a-thread: 29d10fc094aca6a6
+  delete-a-thread: 4e9497c5effd11af
 title: Brug af tråde
 title_source: 99e2d1eb313f35c4
 title_generated: ed5f8eb33af21be4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 needs_review:
   markdown: check the interface label "**Enig**" for "**Agree**"; check the interface label "**Enig**" for "**Agree**"
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -178,7 +178,7 @@ Angiv et maksimalt antal tegn pr. kommentar for at holde svar korte. Lad feltet 
 
 ## Handlinger
 
-Højre sidepanel viser handlinger for hele tråden. Nogle handlinger vises også i menuen med tre prikker (**⋯**) ved siden af en tråd på gruppesiden.
+Højre sidepanel viser handlinger for hele tråden. Du kan også udføre handlinger på én eller flere tråde fra enhver **Tråde**-liste ved at vælge en tråds forfatteravatar (eller afstemningsikon) for at vise afkrydsningsfelter og værktøjslinjen til massehandlinger. Hvis du vælger alle tråde på siden, kan du udvide markeringen til alle matchende tråde under de aktuelle filtre, og de fleste handlinger tilbyder knappen **Fortryd** i bekræftelsesbeskeden.
 
 De handlinger, du ser, afhænger af dine tilladelser. Gruppens administratorer kan administrere tråde, og gruppeindstillingerne kan give medlemmer adgang til nogle administrationshandlinger. Se [Gruppetilladelser](/en/user_manual/groups/settings/permissions).
 
@@ -264,15 +264,15 @@ Overskrifter og etiketter vises på det sprog, du har valgt. Deltagernes indhold
 
 Fastgjorte tråde bliver øverst på gruppesiden. Grupper fastgør ofte velkomstdiskussioner, nyheder og meddelelser.
 
-Åbn menuen med tre prikker (**⋯**) ved siden af tråden på gruppesiden, og vælg **Fastgør tråd**. Fastgjorte tråde sorteres efter, hvornår de blev fastgjort. Frigør dem, og fastgør dem igen for at ændre rækkefølgen.
+Vælg én eller flere tråde fra gruppens **Tråde**-liste, og vælg **Fastgør** (eller åbn en tråd, og vælg **Fastgør tråd**). Fastgjorte tråde sorteres efter, hvornår de blev fastgjort. Frigør dem, og fastgør dem igen for at ændre rækkefølgen.
 
-Vælg **Frigør tråd** for at lade tråden følge den normale rækkefølge efter aktivitet igen.
+Vælg **Frigør** for at lade en tråd følge den normale rækkefølge efter aktivitet igen.
 
 <!-- translation-section: move-a-thread -->
 
 ### Flyt en tråd
 
-Vælg **Flyt tråd** for at flytte en tråd til en anden gruppe, en undergruppe eller en direkte tråd. Den bliver synlig for medlemmer af destinationsgruppen og alle, der er inviteret til tråden.
+Vælg **Flyt tråd** i en tråds sidepanel – eller vælg én eller flere tråde på en **Tråde**-liste, og vælg **Flyt** – for at flytte tråde til en anden gruppe, en undergruppe eller en direkte tråd. Flyttede tråde bliver synlige for medlemmer af destinationsgruppen og alle, der er inviteret til dem.
 
 Før flytningen viser Loomio, hvor mange personer der vil miste adgang. Du kan vælge at beholde dem som gæster uden at sende notifikationer:
 
@@ -292,14 +292,14 @@ Se [Flyt elementer mellem tråde](/en/user_manual/discussions/moving_items/) for
 
 Lås en tråd for at arkivere den, som den er. Ingen kan skrive indlæg, redigere eller invitere folk i en låst tråd. Alle aktive afstemninger skal være lukket, før du kan låse en tråd.
 
-Vælg **Lås tråd** under **Handlinger**. Låste tråde fjernes fra listen over åbne diskussioner og får tagget **Låst**.
+Vælg **Lås tråd** under **Handlinger**, eller vælg én eller flere tråde på listen **Tråde**, og vælg **Lås**. Låste tråde fjernes fra listen over åbne diskussioner og får tagget **Låst**.
 
-Åbn diskussionsfilteret på gruppesiden, og vælg **Låst** for at finde en låst tråd. Åbn tråden, og vælg **Lås tråden op** for igen at åbne den for kommentarer og ændringer.
+Åbn diskussionsfilteret på gruppesiden, og vælg **Låst** for at finde låste tråde. Åbn en tråd, og vælg **Lås tråden op**, eller vælg låste tråde på listen, og vælg **Lås op**, for igen at åbne dem for kommentarer og ændringer.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Slet en tråd
 
-Hvis du sletter en tråd, fjernes den permanent, og det kan ikke fortrydes. Lås i stedet tråden, hvis du måske får brug for den senere.
+Når du sletter en tråd, fjernes den fra gruppen. Lås i stedet tråden, hvis du vil gemme den arkiveret som reference.
 
-Vælg **Slet tråd**, og bekræft.
+Vælg **Slet tråd** i trådens sidepanel, og bekræft, eller vælg én eller flere tråde på listen **Tråde**, og vælg **Slet**. Når du sletter fra trådlisten, kan du vælge **Fortryd** i bekræftelsesbanneret for at gendanne de slettede tråde.

@@ -1,10 +1,10 @@
 ---
 title: תפקידים והרשאות
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 sections:
   introduction: 9b0d2d0cf0c8f5c8
   group-admin: a688a5dd6895966c
@@ -12,7 +12,7 @@ sections:
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
   group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  changing-roles: a1fff77354081569
 generated:
   introduction: aae27f623b200f05
   group-admin: 8c429eb5d967504b
@@ -20,7 +20,7 @@ generated:
   member: 6330206b24cef4e9
   comparing-roles: 0002717cc3bca442
   group-permissions: dce39403001ad95a
-  changing-roles: 84fd41035bc96415
+  changing-roles: a75330845bb36baf
 title_source: 17060310ffb1e91b
 title_generated: a0744c5164260870
 ---
@@ -98,6 +98,6 @@ title_generated: a0744c5164260870
 
 ## שינוי תפקיד של חבר
 
-כדי לשנות תפקיד של חבר, יש לפתוח את הלשונית **חברים** בעמוד הקבוצה, לפתוח את תפריט הפעולות שליד שמו, ולבחור **מנהל**, **מודרטור** או **חבר** תחת **תפקיד**.
+כדי לשנות תפקיד של חבר, יש לפתוח את הלשונית **חברים** בעמוד הקבוצה, לבחור חבר אחד או יותר בלחיצה על תמונות הפרופיל שלהם, ולבחור **תפקיד ← מנהל**, **מודרטור** או **חבר**. בקבוצה חייב להישאר לפחות מנהל אחד.
 
-מנהלים ומודרטורים יכולים גם לפתוח את תפריט הפעולות של עצמם כדי לרדת לתפקיד נמוך יותר. בתת־קבוצה שאינה סודית, מנהל של קבוצת אם המצטרף לתת־הקבוצה יכול לפתוח את תפריט הפעולות של עצמו ולבחור **מנהל** כדי להפוך למנהל תת־קבוצה.
+מנהלים ומודרטורים יכולים גם לבחור את תמונת הפרופיל של עצמם ולפתוח את **תפקיד** כדי לרדת לתפקיד נמוך יותר. בתת־קבוצה שאינה סודית, מנהל של קבוצת אם המצטרף לתת־הקבוצה יכול לבחור את תמונת הפרופיל של עצמו ולבחור **תפקיד ← מנהל** כדי להפוך למנהל תת־קבוצה.

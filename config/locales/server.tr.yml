@@ -155,6 +155,15 @@ tr:
     invitation_rate_limit_reached_contact_support: Davet sınırına ulaşıldı. Destek ekibiyle iletişime geçin.
     subscription_thread_limit_reached: Bu kuruluş konu sınırına ulaştı. Loomio'yu kullanmaya devam etmek için lütfen planınızı yükseltin.
     attachments_admin_only: Bu ileti dizisine yalnızca ileti dizisi yöneticileri ve grup yöneticileri ek ekleyebilir
+    lock_thread_open_polls: Bir ileti dizisini kilitlemeden önce açık anketleri kapatın
+    pin_locked_thread: Bir ileti dizisini sabitlemeden önce kilidini açın
+    pin_direct_thread: Doğrudan ileti dizileri sabitlenemez
+    remind_inactive_poll: Hatırlatmalar yalnızca açık anketler için gönderilebilir
+    remind_anonymous_uncast: Anonim anketlerde henüz oy vermemiş kişilere hatırlatma gönderilemez
+    remind_invalid_audience: Geçerli bir hatırlatma hedef kitlesi seçin
+    cannot_remove_last_admin: Bir grupta en az bir yönetici kalmalıdır
+    add_to_subgroup_invalid_group: Seçilen üyeler ana gruba ait olmalıdır
+    add_to_subgroup_pending_member: Bekleyen davetler kabul edilmeden bir alt gruba eklenemez
   group:
     error:
       handle_must_begin_with_parent_handle: "%{parent_handle}- ile başlamalıdır"

@@ -155,6 +155,15 @@ ro:
     invitation_rate_limit_reached_contact_support: S-a atins limita de invitații. Contactați echipa de asistență.
     subscription_thread_limit_reached: Această organizație a atins limita de fire de discuție. Treci la un plan superior pentru a continua să folosești Loomio.
     attachments_admin_only: Doar adminii firului și adminii grupului pot adăuga atașamente în acest fir
+    lock_thread_open_polls: Închide sondajele deschise înainte de a bloca un fir
+    pin_locked_thread: Deblochează un fir înainte de a-l fixa
+    pin_direct_thread: Firele directe nu pot fi fixate
+    remind_inactive_poll: Mementourile pot fi trimise doar pentru sondajele deschise
+    remind_anonymous_uncast: Mementourile pentru cei care nu au votat nu pot fi trimise pentru sondajele anonime
+    remind_invalid_audience: Alege destinatari valizi pentru memento
+    cannot_remove_last_admin: Un grup trebuie să păstreze cel puțin un admin
+    add_to_subgroup_invalid_group: Membrii selectați trebuie să aparțină grupului părinte
+    add_to_subgroup_pending_member: Invitațiile în așteptare nu pot fi adăugate într-un subgrup înainte de a fi acceptate
   group:
     error:
       handle_must_begin_with_parent_handle: Trebuie să înceapă cu %{parent_handle}-

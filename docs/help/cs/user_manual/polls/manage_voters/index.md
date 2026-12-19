@@ -9,7 +9,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -23,7 +23,7 @@ generated:
   engage-people-while-a-poll-is-running: c0d3bfe1a0cd2e64
   add-voters-to-the-poll: dcfcc6a8f62e3a70
   remove-people-from-the-poll: 0adac3e418018e5a
-  remind-people-to-vote: 610524e659d7a60c
+  remind-people-to-vote: d93a3b55857511e4
   view-notification-history: 2f5c97311903b60d
   close-early: 11c98d8b12214099
   reopen: d17eb44b94d8c207
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: 49c82896dd029188
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -128,7 +128,9 @@ Z anonymní ankety nelze lidi odebrat. V anketách s [váhami hlasů](/en/user_m
 
 ### Připomeň lidem hlasování
 
-U ankety vyber **Připomenout**, vyber příjemce (například **Lidé, kteří nehlasovali**), přidej zprávu a výběrem **Připomenout** ji odešli.
+U ankety vyber **Připomenout**, vyber příjemce (například **Lidé, kteří ještě nehlasovali**), přidej zprávu a výběrem **Připomenout** ji odešli.
+
+Pokud chceš připomenout hlasování ve více otevřených anketách najednou, otevři kartu **Ankety**, vyber ikony anket, které chceš zahrnout, a zvol **Připomenout**. Můžeš připomenout lidem, kteří nehlasovali, nebo všem pozvaným k hlasování; pokud je některá z vybraných anket anonymní, lze připomenutí odeslat pouze všem pozvaným k hlasování.
 
 ![Připomenutí adresované lidem, kteří nehlasovali, se zprávou o termínu rozhodnutí](proposal_remind.png)
 

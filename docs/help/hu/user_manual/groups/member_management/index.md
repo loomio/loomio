@@ -1,15 +1,15 @@
 ---
 title: Tagok
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -17,15 +17,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: a3edc6575a43dc69
-  removing-members: 663fd6b5366b7a95
+  introduction: cf19fb37fa5b4b19
+  removing-members: 2b7e0797e34ff2b7
   leaving-group: fa589159c5d36d1c
-  set-title: 8c9fd192823c3870
+  set-title: b911800b92a82bb9
   member-email-addresses: '058cf4b3edaf8ca4'
   send-invitations-via-email: d85750a05436f3e1
   invite-many-at-once: 7d3d1249296ae9a8
@@ -33,10 +33,10 @@ generated:
   share-a-link-to-your-group: 10bb3eb512bc8249
   request-to-join-group: 0f49b187e3e27387
   review-membership-requests: 50a40d472cfac178
-  managing-invitations: c30a9c292533a5be
-  invitation-notification-history: 91b669a4190d21d9
-  re-send-invitations: e6803fc3c82ba86d
-  cancelling-invitations: 3a5471068a5dfab4
+  managing-invitations: bf4b868a0fe353f7
+  invitation-notification-history: 04faeb3f9d095821
+  re-send-invitations: 8fdfee77c2280018
+  cancelling-invitations: fcefeff51b2e3366
 title_source: 1044a4c056d0d685
 title_generated: 0c05a64f651106c0
 ---
@@ -47,11 +47,13 @@ title_generated: 0c05a64f651106c0
 
 A csoportod oldalán található **Tagok** fülön tekintheted meg és keresheted a taglistát, hívhatsz meg új embereket, nézheted át a csatlakozási kérelmeket, és kezelheted a tagságot.
 
-- **[Szerepek és jogosultságok](/en/user_manual/groups/settings/permissions):** Rendelj **Admin**, **Moderátor** vagy **Tag** szerepet az adott személy műveleti menüjéből, és hasonlítsd össze, mit tehetnek az egyes szerepek.
+- **[Szerepek és jogosultságok](/en/user_manual/groups/settings/permissions):** Válassz ki egy vagy több tagot a **Tagok** fülön, és a **Szerep** lehetőséggel rendelj hozzájuk **Admin**, **Moderátor** vagy **Tag** szerepet, valamint hasonlítsd össze, mit tehetnek az egyes szerepek.
 - **[Delegált szavazók](/en/user_manual/groups/delegated_voters):** Jelölj meg tagokat delegáltként, hogy szavazói körként meghívhatók legyenek.
 - **[Súlyozott szavazás](/en/user_manual/polls/weighted_voting):** A **Szavazati súlyok szerkesztése** lehetőséggel állíts be alapértelmezett szavazati súlyokat a tagoknak.
 
-![Tagműveletek menüje az All Hands Sailing Club tagjainak oldalán](member_management.png)
+Válaszd ki egy személy profilképét a **Tagok** fülön a jelölőnégyzetek és a műveleti eszköztár megjelenítéséhez. Végezhetsz műveletet egyetlen személyen, kijelölhetsz több embert, vagy kiterjesztheted a teljes oldalas kijelölést az aktuális szűrőknek megfelelő összes tagra. A szerep, a cím és a delegált státusz módosításaihoz egy **Visszavonás** gomb is tartozik a megerősítő sávban.
+
+![Tagkijelölési eszköztár az All Hands Sailing Club tagjainak oldalán](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,35 +122,35 @@ Minden kérelemnél a következőket teheted:
 
 ## Meghívók kezelése
 
-Nyisd meg a szűrőmenüt a **Tagok** fülön, és válaszd a **Meghívások** lehetőséget a függőben lévő meghívók megtekintéséhez. A meghívó melletti műveleti menüvel kezelheted azt.
+Nyisd meg a szűrőmenüt a **Tagok** fülön, és válaszd a **Meghívások** lehetőséget a függőben lévő meghívók megtekintéséhez. Jelölj ki egy vagy több függőben lévő meghívót a profilképükre kattintva, hogy a műveleti eszköztárról kezeld őket.
 
-![Függőben lévő meghívó műveleti menüje a kézbesítési előzmények, újraküldés és visszavonás lehetőségekkel](group_invite_actions.png)
+![Függőben lévő meghívó eszköztára az újraküldés, szerep, cím, előzmények és eltávolítás lehetőségekkel](group_invite_actions.png)
 
-A meghívott személyt már a meghívó elfogadása előtt is kinevezheted csoportadminnak, vagy megadhatod a címét (például „Versenybíró”).
+A meghívó elfogadása előtt szerepet is hozzárendelhetsz valakihez, vagy megadhatod a címét (például „Versenybíró”).
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Meghívók kézbesítési előzményei
 
-Ha valaki nem kapja meg a meghívó e-mailt, a csoport egyik adminja ellenőrizheti a kézbesítés állapotát. Nyisd meg a neve melletti műveleti menüt a **Tagok** fülön, és válaszd a **Meghívók kézbesítési előzményei** lehetőséget, hogy lásd, mikor lettek elküldve a meghívók, és történt-e rögzített kézbesítési hiba.
+Ha valaki nem kapja meg a meghívó e-mailt, a csoport egyik adminja ellenőrizheti a kézbesítés állapotát. Válaszd ki az adott személy profilképét a **Tagok** fülön, és válaszd az **Előzmények** lehetőséget, hogy lásd, mikor lettek elküldve a meghívók, és történt-e rögzített kézbesítési hiba.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Meghívók újraküldése
 
-Ha valaki elvesztette vagy nem találja a meghívó e-mailt, nyisd meg a neve melletti műveleti menüt a **Tagok** fülön, és válaszd a **Meghívás újraküldése** lehetőséget.
+Ha valaki elvesztette vagy nem találja a meghívó e-mailt, jelölj ki egy vagy több függőben lévő meghívót a **Tagok** fülön, és válaszd az **Újraküldés** lehetőséget.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Meghívók visszavonása
 
-Ha rossz e-mail-címet adtál meg, vagy már nem szeretnél meghívni valakit, nyisd meg a meghívója melletti műveleti menüt a **Tagok** fülön, és válaszd a **Meghívás visszavonása** lehetőséget.
+Ha rossz e-mail-címet adtál meg, vagy már nem szeretnél meghívni valakit, jelölj ki egy vagy több függőben lévő meghívót a **Tagok** fülön, és válaszd az **Eltávolítás** lehetőséget.
 
 <!-- translation-section: set-title -->
 
 ## Cím megadása
 
-A tag címe a csoportban betöltött szerepét vagy az általa képviselt szervezetet jelzi. Te vagy a csoport egyik adminja a **Tagok** fülön, a neved melletti műveleti menü **Cím megadása** lehetőségével adhatja meg vagy módosíthatja a címedet.
+A tag címe a csoportban betöltött szerepét vagy az általa képviselt szervezetet jelzi. Válaszd ki a profilképedet a **Tagok** fülön, és válaszd a **Cím megadása** lehetőséget a saját címed frissítéséhez. A csoport adminjai egy vagy több tagot is kijelölhetnek, majd a **Cím megadása** lehetőséggel egyszerre több ember címét is beállíthatják vagy törölhetik.
 
 ![Cím megadása ablak egy tag szerepcímével az All Hands Sailing Club csoportban](member_set_title_modal.png)
 
@@ -170,7 +172,7 @@ A **Tagok** fülön e-mail-cím alapján is kereshetsz tagokat, hogy megtaláld 
 
 A csoport adminjai bárkit eltávolíthatnak a csoportból. Azok a moderátorok, akiknek van jogosultságuk tagok meghívására és csatlakozási kérelmek jóváhagyására, szintén eltávolíthatják a sima tagokat és visszavonhatják a függőben lévő meghívókat, de csoportadminokat és moderátorokat csak a csoport adminjai távolíthatnak el.
 
-Ha valakit el szeretnél távolítani, nyisd meg a neve melletti műveleti menüt, és válaszd ki az **Eltávolítás a csoportból** lehetőséget.
+Egy vagy több személy eltávolításához válaszd ki a profilképüket a **Tagok** fülön, és válaszd az **Eltávolítás** lehetőséget. Alcsoportokkal rendelkező szülőcsoportban elfogadott tagokat is kijelölhetsz, és a **Hozzáadás alcsoporthoz** lehetőséggel egyszerre adhatod hozzá őket egy alcsoporthoz.
 
 Ha valakit eltávolítanak egy csoportból:
 

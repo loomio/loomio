@@ -155,6 +155,15 @@ hr:
     invitation_rate_limit_reached_contact_support: Dosegnuto je ograničenje pozivnica. Obratite se podršci.
     subscription_thread_limit_reached: Ova je organizacija dosegla ograničenje broja niti. Molimo vas da nadogradite kako biste nastavili koristiti Loomio.
     attachments_admin_only: Samo admini niti i admini grupe mogu dodavati privitke ovoj niti
+    lock_thread_open_polls: Zatvorite otvorene ankete prije zaključavanja niti
+    pin_locked_thread: Otključajte nit prije prikvačivanja
+    pin_direct_thread: Izravne niti ne mogu se prikvačiti
+    remind_inactive_poll: Podsjetnici se mogu slati samo za otvorene ankete
+    remind_anonymous_uncast: Podsjetnici osobama koje još nisu glasale ne mogu se slati za anonimne ankete
+    remind_invalid_audience: Odaberite važeće primatelje podsjetnika
+    cannot_remove_last_admin: Grupa mora imati barem jednog admina
+    add_to_subgroup_invalid_group: Odabrani članovi moraju pripadati matičnoj grupi
+    add_to_subgroup_pending_member: Pozivnice na čekanju ne mogu se dodati u podgrupu prije nego što budu prihvaćene
   group:
     error:
       handle_must_begin_with_parent_handle: Mora započeti s %{parent_handle}-

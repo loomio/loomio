@@ -6,7 +6,7 @@ sections:
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
   group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  changing-roles: a1fff77354081569
 generated:
   introduction: 13c5088a7208102c
   group-admin: d535abe79b4d64dd
@@ -14,15 +14,15 @@ generated:
   member: 84a5dbb30507270e
   comparing-roles: 0a1d87190448b18e
   group-permissions: 7bca9d4ff188f50f
-  changing-roles: 3c61e127591a0b00
+  changing-roles: c7dc37d4f13e43be
 title: Rols i permisos
 title_source: 17060310ffb1e91b
 title_generated: 3b345e57900ff954
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -98,6 +98,6 @@ L'opció **Els administradors poden editar els comentaris dels membres** permet 
 
 ## Canviar el rol d'un membre
 
-Per canviar el rol d'algú, obre la pestanya **Membres** a la pàgina del grup, obre el menú d'accions al costat del seu nom i tria **Admin**, **Moderador** o **Membre** a **Rol**.
+Per canviar el rol d'algú, obre la pestanya **Membres** a la pàgina del grup, selecciona un o més membres fent clic als seus avatars i tria **Rol → Admin**, **Moderador** o **Membre**. Un grup ha de mantenir com a mínim un admin.
 
-Els admins i els moderadors també poden obrir el seu propi menú d'accions per baixar a un rol inferior. En un subgrup que no és secret, un admin del grup principal que s'uneix al subgrup pot obrir el seu propi menú d'accions i seleccionar **Admin** per convertir-se en admin del subgrup.
+Els admins i els moderadors també poden seleccionar el seu propi avatar i obrir **Rol** per baixar a un rol inferior. En un subgrup que no és secret, un admin del grup principal que s'uneix al subgrup pot seleccionar el seu propi avatar i triar **Rol → Admin** per convertir-se en admin del subgrup.
