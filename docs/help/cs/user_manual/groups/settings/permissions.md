@@ -5,7 +5,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: fdf1330c31eeea25
@@ -13,12 +13,12 @@ generated:
   moderator: cee185fd74f6106b
   member: 0addd692b5212d24
   comparing-roles: 8456e21cd32836ef
-  group-permissions: f193c8156fedcb6a
+  group-permissions: dd9101f7a0f8d457
   changing-roles: 66299d4df271f928
 title: Role a oprávnění
 title_source: 17060310ffb1e91b
 title_generated: 0c40bdde669d8bc3
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -82,7 +82,7 @@ Pomocí nastavení **Kdo může zvát členy a schvalovat žádosti** vyber, zda
 Další oprávnění určují, zda členové mohou:
 
 - Zvát hosty
-- Posílat oznámení
+- Upozorňovat všechny ve skupině na vlákno nebo zmínkou skupiny pomocí `@mentioning` (autoři anket mohou u anket, které vytvoří, vždy zvát a upozorňovat hlasující)
 - Vytvářet podskupiny
 - Zahajovat a spravovat diskuse
 - Vytvářet a spravovat štítky

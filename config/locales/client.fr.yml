@@ -376,6 +376,7 @@ fr:
       save_as_template: Enregistrer comme modèle
       undo: Annuler
       dismiss: Ignorer
+      select: Sélectionner
     formatting_help:
       label: Mise en forme
       title: Apprenez à utiliser Markdown pour mettre en forme votre texte
@@ -1557,7 +1558,6 @@ fr:
     parent_group_members_can_see_private_threads: Les membres du groupe parent peuvent voir les fils privés
     parent_group_members_can_see_private_threads_help: Autoriser les membres de %{parent} à voir les fils et sondages de ce groupe, sans y participer
     members_can_announce: Les membres peuvent notifier n'importe qui dans le groupe
-    members_can_announce_help: Autoriser les membres à notifier tout le monde dans le groupe à propos d'une discussion ou d'un sondage
     members_can_add_members: Les membres peuvent envoyer des invitations à d'autres membres
     members_can_add_members_help: Permettre aux membres d’inviter des personnes à rejoindre ce groupe
     members_can_add_guests: Les membres peuvent envoyer des invitations à participer à une discussion ou à un sondage
@@ -1617,6 +1617,7 @@ fr:
     role_option_members: Tous les membres
     role_option_moderators: Modérateurs et administrateurs de groupe
     role_option_admins: Administrateurs de groupe uniquement
+    members_can_announce_help: Autoriser les membres à notifier tout le groupe à propos d’un fil ou en @mentionnant le groupe
   group_export_modal:
     title: Exporter les données de votre groupe
     body: |
@@ -2432,6 +2433,7 @@ fr:
     legacy_vote_reasons_description: Les motifs des votes exprimés selon l'ancien format de vote anonyme sont affichés en texte brut
     anonymous_voting_participant_notice: Le vote est anonyme. Vous ne pouvez ni consulter ni modifier votre vote après l'avoir soumis. Les résultats ne sont disponibles qu'après la clôture du vote.
     votes_have_different_weights: Dans ce sondage, les votes ont des pondérations différentes, certains comptent donc plus que d'autres.
+    no_voters_yet: Aucun électeur n'a encore été ajouté à ce %{poll_type}.
   poll_common_collapsed:
     by_who: par %{name}
   poll_common_calendar_invite:
@@ -3033,6 +3035,10 @@ fr:
     short_reason_can_be_helpful: Les motifs de vote concis sont plus faciles à comprendre. Un recueil concis de motifs constitue une excellente ressource pour prendre une décision.
     shuffle_options: Options de lecture aléatoire
     selected_people_only: Personnes sélectionnées uniquement
+    voter_audience_group: Tout le monde dans le groupe
+    voter_audience_delegates: Délégués
+    voter_audience_none: Personnes sélectionnées uniquement
+    voter_audience_hint: Présélectionné dans Gérer les électeurs lors du démarrage d'un sondage à partir de ce modèle
   poll_common_form:
     quorum: Quorum
     participation_quorum: Quorum de participation
@@ -3191,6 +3197,11 @@ fr:
     quorum_more_than: Plus de
     quorum_vote_weight_placeholder_gt: Pourcentage du poids des votes éligibles (0–99)
     quorum_voters_placeholder_gt: Pourcentage d'électeurs éligibles (0–99)
+    issue_votes_to_new_group_members: Attribuer aussi un vote aux personnes qui rejoignent ce groupe plus tard
+    issue_votes_to_new_thread_members: Attribuer aussi un vote aux personnes qui rejoignent ce fil plus tard
+    new_group_members_receive_votes: Les nouveaux membres du groupe reçoivent automatiquement un vote
+    new_thread_members_receive_votes: Les nouveaux membres du fil reçoivent automatiquement un vote
+    no_delegates_in_group_hint: Ce modèle sélectionne les délégués par défaut, mais aucun membre de ce groupe n'est encore désigné comme délégué.
   poll_receipts_page:
     participation_status_requires_min_votes: Cette liste indique qui avait le droit de voter. Le statut de participation de chaque personne n'est affiché que lorsqu'au moins %{count} personnes ont voté.
     verify_participants: Vérifier les participants

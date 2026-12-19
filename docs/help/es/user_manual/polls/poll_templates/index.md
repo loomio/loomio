@@ -1,10 +1,10 @@
 ---
 title: Plantillas de sondeo
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: 0a3b31db78df6cbb
   example-title-details-and-tags: 0652eba8176a1f5c
   response-options: 066ef600391c8df9
-  duration-and-settings: 1df02d0fcce0cb38
+  duration-and-settings: bf604c4989f0c941
   manage-the-template-list: 680017e1166a6026
   save-a-poll-as-a-template: 4f23641b2b6f0a9d
   start-a-new-template: 8d4bfe0ac68a95a3
@@ -132,7 +132,9 @@ Define las opciones para que los participantes puedan distinguirlas sin tener qu
 
 Establece una duración predeterminada adecuada para la mayoría de los usos de la plantilla. Quien crea la votación puede cambiar la hora de cierre de una votación concreta.
 
-Otros ajustes predeterminados controlan la visibilidad de los resultados, la votación anónima, la [votación ponderada](../weighted_voting/), los requisitos para explicar el motivo del voto, los recordatorios, el quórum y el comportamiento específico del método. Consulta [Ajustes de propuestas y encuestas](../settings/) para obtener más detalles.
+Usa **¿Quién puede votar?** para elegir qué audiencia queda preseleccionada en [Gestionar votantes](../manage_voters/) cada vez que alguien inicia una votación a partir de esta plantilla: **Todos en el grupo**, **Delegados** o **Solo personas seleccionadas**.
+
+Otros ajustes predeterminados controlan la visibilidad de los resultados, la votación anónima, la [votación ponderada](../weighted_voting/), los requisitos para explicar el motivo del voto, los recordatorios, el [quórum](../quorum/), los [requisitos de proporción de votos](../vote_share_requirements/) y el comportamiento específico del método. Consulta [Ajustes de propuestas y encuestas](../settings/) para obtener más detalles.
 
 <!-- translation-section: manage-the-template-list -->
 

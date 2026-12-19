@@ -1,10 +1,10 @@
 ---
 title: 投票テンプレート
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: a09300b8f89542b7
   example-title-details-and-tags: 555bddc190301689
   response-options: 3ee5bf511729a9dc
-  duration-and-settings: dc52d815fd88dcf8
+  duration-and-settings: f8757a473542e4fd
   manage-the-template-list: 7f00b45d34ec1c8e
   save-a-poll-as-a-template: 75acd8acfcc3bc3c
   start-a-new-template: 0060eedb82a00aa1
@@ -132,7 +132,9 @@ title_generated: 9112f2db22c72b79
 
 テンプレートの通常の用途に適した期間を初期設定として指定します。作成者は、個別の投票の締め切り日時を変更できます。
 
-ほかの初期設定では、結果の公開範囲、匿名投票、[加重投票](../weighted_voting/)、投票理由の必須設定、リマインダー、定足数、投票方法ごとの動作を設定できます。詳しくは、[提案とアンケートの設定](../settings/)を参照してください。
+**誰が投票できますか？** を使用して、このテンプレートから投票を開始したときに[投票者の管理](../manage_voters/)で初期選択される対象（**グループ内の全員**、**代表者**、または**選択した人のみ**）を指定します。
+
+ほかの初期設定では、結果の公開範囲、匿名投票、[加重投票](../weighted_voting/)、投票理由の必須設定、リマインダー、[定足数](../quorum/)、[得票率の要件](../vote_share_requirements/)、投票方法ごとの動作を設定できます。詳しくは、[提案とアンケートの設定](../settings/)を参照してください。
 
 <!-- translation-section: manage-the-template-list -->
 

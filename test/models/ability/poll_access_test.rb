@@ -64,18 +64,20 @@ class Ability::PollAccessTest < ActiveSupport::TestCase
     end
   end
 
-  test "group coordinators can remind independently of the member announcement setting" do
+  test "poll managers can remind independently of the member announcement setting while other members cannot" do
     topic = topics(:discussion_topic)
     coordinator = users(:member_normal)
     author = users(:user)
+    other_member = users(:member_loud)
     topic.group.add_admin!(coordinator)
     topic.group.update!(members_can_announce: false)
     poll = PollService.create(params: poll_params(topic_id: topic.id, specified_voters_only: true), actor: author)
 
     assert coordinator.can?(:remind, poll)
-    assert_not author.can?(:remind, poll)
+    assert author.can?(:remind, poll)
+    assert_not other_member.can?(:remind, poll)
     topic.group.update!(members_can_announce: true)
-    assert author.can?(:remind, Poll.find(poll.id))
+    assert_not other_member.can?(:remind, Poll.find(poll.id))
   end
 
   test "reopening requires an identified closed poll in an unlocked topic" do

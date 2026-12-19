@@ -1,6 +1,6 @@
 ---
 title: Ruoli e permessi
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -11,7 +11,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: 07f88224783ff9d4
@@ -19,7 +19,7 @@ generated:
   moderator: 0bde4fa029632676
   member: eac7aab7b982d3b1
   comparing-roles: db80a47003796a5d
-  group-permissions: 003db6fc4ad76f79
+  group-permissions: 229c1baee5861ce1
   changing-roles: a1c9d2f4c0f641d9
 title_source: 17060310ffb1e91b
 title_generated: d04d82262516bcb3
@@ -82,7 +82,7 @@ Usa **Chi può invitare membri e approvare le richieste** per scegliere se gli i
 Altri permessi stabiliscono se i membri possono:
 
 - Invitare ospiti
-- Inviare annunci
+- Avvisare tutti nel gruppo di una conversazione o usando `@mentioning` per il gruppo (gli autori dei sondaggi possono sempre invitare e avvisare gli elettori nei sondaggi che avviano)
 - Creare sottogruppi
 - Avviare e gestire discussioni
 - Creare e gestire tag

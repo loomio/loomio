@@ -1,6 +1,6 @@
 ---
 title: 役割と権限
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -11,7 +11,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: 46e85b363a2e9c02
@@ -19,7 +19,7 @@ generated:
   moderator: a0a9618e51f0378d
   member: 162e5fcec51cab5a
   comparing-roles: eb2f588ba458630e
-  group-permissions: 2d2be2a4996032d8
+  group-permissions: e59d201785903dc3
   changing-roles: c1f44e719393db47
 title_source: 17060310ffb1e91b
 title_generated: d2d42dd30ae931fb
@@ -82,7 +82,7 @@ title_generated: d2d42dd30ae931fb
 その他の権限では、メンバーが次の操作を行えるかどうかを設定できます。
 
 - ゲストの招待
-- お知らせの送信
+- スレッドやグループの `@mentioning` によるグループ全員への通知（アンケートの作成者は、自分が開始したアンケートでいつでも投票者を招待して通知できます）
 - サブグループの作成
 - ディスカッションの開始と管理
 - タグの作成と管理

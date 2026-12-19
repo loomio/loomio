@@ -1,16 +1,16 @@
 ---
 title: Quorum
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: 1fbd8870fffa4778
-  example-scenario: 3d9a26fb11dffb60
+  introduction: 636ef6d4a8c3243e
+  example-scenario: 4d7f0deadb9e92ec
 generated:
-  introduction: 8d069f0577d8acfd
-  example-scenario: 7ce9c6c101e95cba
+  introduction: d7ef2fbc7be6e1a6
+  example-scenario: 952ac2848758adba
 title_source: 18ed8b6c5ab90343
 title_generated: 18ed8b6c5ab90343
 ---
@@ -23,7 +23,7 @@ Een quorum is het minimale percentage stemgerechtigde kiezers dat moet deelnemen
 
 Bij [gewogen stemmen](/en/user_manual/polls/weighted_voting) wordt het quorum berekend op basis van stemgewichten. Mateo heeft bijvoorbeeld stemgewicht `2`, Ryan stemgewicht `1` en Jo stemgewicht `1`. Als alleen Mateo stemt, heeft de helft van het stemgerechtigde stemgewicht deelgenomen. Als Ryan ook stemt, bereikt de deelname 75 procent en is een quorum van 60 procent behaald.
 
-Open bij het aanmaken van een peiling **Meer instellingen** en voer het vereiste percentage in bij **Quorum**. Laat het veld leeg als er geen quorum vereist is.
+Open bij het aanmaken van een peiling **Meer instellingen**, kies **Ten minste** of **Meer dan** bij **Quorum** en voer het vereiste percentage in. Gebruik **Ten minste** wanneer het bereiken van het exacte percentage aan het quorum voldoet (bijvoorbeeld 60 procent of hoger), of **Meer dan** wanneer de deelname strikt boven het percentage moet liggen (bijvoorbeeld meer dan 50 procent voor een strikte meerderheid). Laat het percentage leeg als er geen quorum vereist is.
 
 ![De quoruminstelling met een deelnamequorum van 60 procent](./quorum-section.png)
 
@@ -37,7 +37,7 @@ Als een peiling sluit zonder het quorum te bereiken, geeft Loomio aan dat het qu
 
 All Hands Sailing Club stemt over $2.800 uit de Club Regatta Reserve voor de Regional Coastal Championships.
 
-Mateo selecteert **Start een stemming**, kiest een voorstelsjabloon, vult de titel, details, opties en duur in, en beperkt het stemmen tot de vijf commissieleden die verantwoordelijk zijn voor de regattafinanciering. Omdat de club 60 procent deelname vereist voor uitgaven uit de reserve, voert Mateo **60** in bij **Quorum** onder **Meer instellingen** en start het voorstel.
+Mateo selecteert **Start een stemming**, kiest een voorstelsjabloon, vult de titel, details, opties en duur in, voert **60** met **Ten minste** in bij **Quorum** onder **Meer instellingen**, start het voorstel en nodigt de vijf commissieleden die verantwoordelijk zijn voor de regattafinanciering uit via **Kiezers beheren**.
 
 Mateo en Ryan zijn het eens. De grafiek wordt bijgewerkt, maar twee van de vijf stemgerechtigde kiezers betekent slechts 40 procent deelname, dus het quorum is nog niet bereikt.
 

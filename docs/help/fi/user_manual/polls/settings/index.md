@@ -1,18 +1,18 @@
 ---
 title: Asetukset
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -26,16 +26,16 @@ sections:
   delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: c9cb72fec8cea6aa
+  who-can-vote: ed1f0dd8bef42c67
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
 generated:
   introduction: 40a56c2363ccd2fd
   setting-up-a-proposal-or-poll: e63f3d4fd70d0824
-  proposal-and-poll-templates: a63b9ed5da03ca2f
+  proposal-and-poll-templates: dc223a36169dce71
   add-content: dcb13bca5f8e9b1d
   voting-options: f573f9fd8501a46b
-  edit-voting-options: 8084584611613f3c
-  opening-time: 4b0f5d264fd54090
+  edit-voting-options: 0a557f2a9874c401
+  opening-time: 99410ba837f5d1e4
   more-settings: 640f3bb7480618e4
   reminder: 2cdbf6c2fbe3c73d
   anonymous-voting: 4a03003598003318
@@ -49,7 +49,7 @@ generated:
   delete: 40b3b6e1b06df1f9
   save-bookmark: a8a3baefd1aba243
   save-as-template: 01e65d30084f242c
-  who-can-vote: da15a8e563c6216a
+  who-can-vote: 13226c240ded52ca
   editing-settings-before-voting-opens: 4c6519696dc3dc8d
 title_source: 74a883a037bc227f
 title_generated: 8af481aba70ae8df
@@ -71,7 +71,7 @@ Määritä, miten ehdotus tai kysely toimii, ketkä voivat äänestää ja miten
 
 Valitse ehdotus- tai kyselymalli, jota haluat käyttää.
 
-![Ehdotuslomake otsikosta ja tiedoista äänestysvaihtoehtoihin, kestoon, äänestysoikeuteen ja supistettuun Lisää asetuksia -paneeliin](proposal_new.png)
+![Ehdotuslomake otsikosta ja tiedoista äänestysvaihtoehtoihin, kestoon ja supistettuun Lisää asetuksia -paneeliin](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Valitse äänestysvaihtoehdon vieressä oleva kynäkuvake muokataksesi vaihtoeht
 - **Kuvake:** Vaihtoehdon kuvake, esimerkiksi peukalo ylös, peukalo alas, Pidättäydyn tai Veto.
 - **Merkitys:** Lause, joka selittää, mitä tämän vaihtoehdon valitseminen tarkoittaa.
 - **Perustelukysymys:** Kysymys, joka kannustaa äänestäjiä perustelemaan valintansa.
+- **Ääniosuusvaatimus** ja **Jätä pois annetuista äänistä:** Saatavilla ehdotuksissa hyväksymis- tai hylkäämisrajojen asettamiseen tai vaihtoehdon, kuten **Pidättäydyn**, jättämiseen pois annetuista äänistä. Katso [Ääniosuusvaatimukset](/en/user_manual/polls/vote_share_requirements/).
 
 ![Muokkaa äänestysvaihtoehtoa -valintaikkuna, jossa näkyvät Vaihtoehdon nimi, Kuvake, Merkitys ja Perustelukysymys](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Valitse äänestysvaihtoehdon vieressä oleva kynäkuvake muokataksesi vaihtoeht
 
 Oletuksena äänestys alkaa heti, kun aloitat kyselyn. Jos haluat ajastaa sen alkamaan myöhemmin, poista valinta kohdasta **Äänestys alkaa heti** ja valitse alkamispäivä ja kellonaika.
 
-Ajastamalla voit varata aikaa keskustelulle ennen äänestyksen alkamista tai valmistella kyselyt ja lisätä äänestäjät etukäteen. Ihmiset näkevät ajastetun kyselyn ennen sen avautumista, mutta voivat äänestää vasta alkamisajankohdasta lähtien. Äänestäjille lähetetään ilmoitus äänestyksen alkaessa eikä silloin, kun lisäät heidät.
+Ajastamalla voit varata aikaa keskustelulle ennen äänestyksen alkamista tai valmistella kyselyt ja lisätä äänestäjät etukäteen. Ihmiset näkevät ajastetun kyselyn ennen sen avautumista, mutta voivat äänestää vasta alkamisajankohdasta lähtien. Voit valita kohdassa [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters), ilmoitetaanko äänestäjille äänestyksen alkaessa.
 
 Jos haluat avata ajastetun kyselyn etuajassa, valitse **Muokkaa kyselyä**, valitse **Äänestys alkaa heti** ja tallenna.
 
-- **Ilmoita äänestäjille kyselyn avautumisesta:** Oletusarvoisesti valittuna, jotta kaikki äänestäjät saavat ilmoituksen äänestyksen alkaessa. Poista valinta, jos haluat aloittaa äänestyksen lähettämättä ilmoituksia.
 - **Sulkemispäivä ja kellonaika:** Valitse, milloin äänestys sulkeutuu. Varaa ihmisille riittävästi aikaa äänestää. Voit esimerkiksi ajastaa kyselyn sulkeutumaan ennen kokousta tai välttää viikonloppuja, jotta muistutukset saapuvat sopivaan aikaan. Voit sulkea kyselyn etuajassa tai siirtää sulkemisaikaa myöhemmäksi kyselyn ollessa avoinna.
 
 <!-- translation-section: who-can-vote -->
 
 ### Kuka voi äänestää?
 
-Valitse, ketkä voivat äänestää kyselyssä:
+Kun aloitat tai ajastat kyselyn, **Hallitse äänestäjiä** avautuu automaattisesti, jotta voit jakaa äänet ja halutessasi ilmoittaa äänestäjille. Vastaanottajakenttä on esitäytetty mallin oletusäänestäjäkunnalla – **Kaikki ryhmässä** (tai **Kaikki ketjussa** suorassa ketjussa), **Edustajat** tai tyhjänä asetukselle **Vain valitut henkilöt**.
 
-- **Kuka tahansa ryhmässä** (tai **Kuka tahansa ketjussa**): Kaikki, joilla on pääsy kyselyyn, voivat äänestää, myös myöhemmin liittyvät ihmiset.
-- **Vain valitut henkilöt:** Vain lisäämäsi ihmiset voivat äänestää. Käytä tätä, kun vain joidenkin jäsenten, kuten hallituksen tai toimikunnan jäsenten, on tarkoitus äänestää.
-
-Kun aloitat kyselyn, jonka asetuksena on **Vain valitut henkilöt**, **Hallitse äänestäjiä** avautuu, jotta voit lisätä äänestäjiä. Voit lisätä tai poistaa äänestäjiä myöhemmin. Katso [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters).
+Voit muuttaa sitä, ketkä saavat äänen, ennen heidän kutsumistaan, valita saavatko uudet ryhmän tai ketjun jäsenet automaattisesti äänen kutsuessasi oman ryhmäsi tai ketjusi, sekä lisätä tai poistaa äänestäjiä myöhemmin. Katso [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

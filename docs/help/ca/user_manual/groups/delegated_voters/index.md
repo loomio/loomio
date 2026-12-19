@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 06174f69af6cb503
+  introduction: 79302518a8c40cc1
 title: Votants delegats
 title_source: 71bebf9802e7d67d
 title_generated: aa45ab02633c6e4c
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -25,12 +25,12 @@ Només un admin del grup pot assignar o revocar la condició de delegat. A la pe
 
 ![Acció Fes delegat a la barra d'eines de selecció de membres](member_make_delegate.png)
 
-Per crear una enquesta o proposta en què només puguin votar els delegats, tria **Només persones seleccionades** a la configuració de l'enquesta.
+Per fer que els delegats siguin els votants per defecte en un procés de decisió recurrent, estableix **Qui pot votar?** a **Delegats** en una [plantilla d'enquesta](/en/user_manual/polls/poll_templates). Sempre que algú iniciï una votació a partir d'aquesta plantilla, **Delegats de [nom del grup]** apareixerà preseleccionat a **Gestiona els votants**.
 
-![Configuració Només persones seleccionades en iniciar una proposta](poll_invited_people_only.png)
+![Qui pot votar establert a Delegats en una plantilla d'enquesta](poll_invited_people_only.png)
 
-Quan triïs qui vols convidar a votar, tria **Delegats de [nom del grup]**.
+Per a qualsevol enquesta individual, quan s'obri **Gestiona els votants** després d'iniciar l'enquesta, treu el públic del grup preseleccionat i selecciona **Delegats de [nom del grup]**.
 
-![Opció Delegats d'All Hands Sailing Club al formulari d'invitació a votar](poll_invite_delegates_group.png)
+![Opció Delegats d'All Hands Sailing Club a Gestiona els votants](poll_invite_delegates_group.png)
 
 Per veure tots els delegats d'un grup, obre la pestanya **Membres** i tria **Delegats** al menú de filtres.

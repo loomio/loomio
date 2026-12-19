@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: a77d30089625ea9f
   check-your-recipients: 2137b31cfe9b6b52
   invite-by-name-or-email: d4e59ce8857c92eb
-  guest-access: 3c8f09aee45408df
+  guest-access: 14ee68228874bb8b
   send-invitations-and-notifications: edd20a6f9c771d47
   manage-thread-members: 3a59b11aa755560e
 title: メンバーの招待
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: de2ef3d27ecab0cd
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 ゲストは過去のコメントを含むスレッドを閲覧し、コメントや返信を投稿できます。スレッドに招待しても、その人がグループのメンバーになったり、グループのほかの非公開ディスカッションにアクセスできるようになったりすることはありません。
 
-ゲストは、**スレッド内の誰でも**に設定されたアンケートに投票できます。**選ばれた人のみ**に設定されたアンケートでは、[投票者の管理](/en/user_manual/polls/manage_voters)から個別に追加します。
+新しいスレッドメンバーに投票権を付与する設定になっている実施中のアンケートでは、ゲストに自動的に投票権が付与されます。その他のアンケートでは、[投票者の管理](/en/user_manual/polls/manage_voters)から個別に追加します。
 
 グループのプランがゲストアクセスに対応している場合、グループ管理者はゲストを招待できます。グループが許可している場合は、グループのメンバーもゲストを招待できます。[グループの権限](/en/user_manual/groups/settings/permissions)を参照してください。
 

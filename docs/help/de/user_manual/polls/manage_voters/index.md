@@ -1,16 +1,16 @@
 ---
 title: Abstimmende verwalten
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
@@ -18,13 +18,13 @@ sections:
   reopen: f80ab5f17351d679
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
 generated:
   introduction: 761b3ce5e9f7bf27
-  invite-people-to-vote-in-a-poll: a3c902fdd4bc82d1
+  invite-people-to-vote-in-a-poll: f95812a67670092e
   invite-guests-or-experts: 5af53d62708e91d0
   engage-people-while-a-poll-is-running: c85d5092f12628e4
-  add-voters-to-the-poll: ca4318f3d742fa1b
+  add-voters-to-the-poll: deefa4c24d89f3b1
   remove-people-from-the-poll: fec33be78b9c5e33
   remind-people-to-vote: 045f60572096c2bc
   view-notification-history: 188f7e5b6fa171f4
@@ -32,7 +32,7 @@ generated:
   reopen: 2f2c2fa34fdb5299
   choose-an-audience: 9441c1510d3a28f5
   check-your-recipients: fbdc6827858c35ef
-  send-the-invitations: f87f807faa4507fa
+  send-the-invitations: 5582d8b7d342b209
 title_source: 10858faa0464257e
 title_generated: 91a81313c5851d9a
 ---
@@ -50,7 +50,7 @@ Mit **Abstimmende verwalten** gibst du Personen das Stimmrecht und lädst sie ei
 
 ## Personen zur Stimmabgabe einladen
 
-Nachdem du eine Abstimmung mit **Nur für ausgewählte Personen** gestartet hast, öffnet sich **Abstimmende verwalten** automatisch. Du kannst es auch öffnen, indem du in der Abstimmung **Abstimmende verwalten** auswählst.
+Nachdem du eine Abstimmung gestartet oder geplant hast, öffnet sich **Abstimmende verwalten** automatisch und ist bereits mit dem Standardkreis der Abstimmenden aus der Vorlage vorausgefüllt – deiner Gruppe (oder deinem Thread), ihren [Delegierten](/en/user_manual/groups/delegated_voters) oder leer, damit du bestimmte Personen auswählen kannst. Wenn du das Fenster schließt, ohne Abstimmende hinzuzufügen, zeigt die Abstimmung einen Hinweis an, um **Abstimmende verwalten** erneut zu öffnen und Stimmen zu vergeben. Du kannst es auch jederzeit öffnen, indem du in der Abstimmung **Abstimmende verwalten** auswählst.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ Gäste erhalten Zugriff auf diese Abstimmung. Wenn die Abstimmung Teil eines Thr
 
 ### Einladungen senden
 
-Füge eine Nachricht hinzu, die erklärt, worüber die Personen entscheiden sollen, und wähle dann **Einladen**. Lass **Benachrichtigungen senden** aktiviert, um die eingeladenen Personen zu benachrichtigen, oder deaktiviere die Option, um Abstimmende ohne Benachrichtigung hinzuzufügen.
+Wenn die eigene Gruppe deiner Abstimmung (oder der Thread in einem direkten Thread) ausgewählt ist, ist **Stimmen auch an Personen vergeben, die dieser Gruppe später beitreten** (oder **diesem Thread später beitreten**) standardmäßig aktiviert, sodass zukünftige Mitglieder automatisch eine Stimme erhalten. Deaktiviere diese Option, wenn du eine feste Liste der Abstimmenden möchtest, zum Beispiel für eine Wahl mit Stichtag. Wenn du Delegierte oder einzelne Personen einlädst, erhalten neue Gruppenmitglieder nicht automatisch eine Stimme.
 
-Wähle bei einer geplanten Abstimmung **Abstimmende hinzufügen**. Die Personen erhalten ihre Einladung, sobald die Stimmabgabe beginnt.
+Füge eine Nachricht hinzu, die erklärt, worüber die Personen entscheiden sollen, und wähle dann **Einladen**. Lass **Benachrichtigungen senden** aktiviert, um die eingeladenen Personen zu benachrichtigen, oder deaktiviere die Option, um Abstimmende ohne Benachrichtigung hinzuzufügen – zum Beispiel, wenn du [Stimmgewichte](/en/user_manual/polls/weighted_voting) anpassen möchtest, bevor du die Abstimmenden benachrichtigst.
+
+Lass bei einer geplanten Abstimmung (einschließlich einer geplanten anonymen Abstimmung) **Abstimmende benachrichtigen, wenn die Abstimmung beginnt** aktiviert, um Abstimmende zum Startzeitpunkt automatisch zu benachrichtigen, oder deaktiviere die Option, um die Abstimmung ohne Benachrichtigung zu starten, und wähle dann **Abstimmende hinzufügen**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ Wähle bei einer geplanten Abstimmung **Abstimmende hinzufügen**. Die Personen 
 
 ### Weitere Abstimmende hinzufügen
 
-Du kannst **Abstimmende verwalten** jederzeit erneut öffnen, um Personen hinzuzufügen, auch bevor die Stimmabgabe bei einer geplanten Abstimmung beginnt. Das Fenster zeigt auch die bereits hinzugefügten Abstimmenden an, wobei die zuletzt hinzugefügten Personen zuerst erscheinen. Gib einen Namen ein, um eine Person zu finden, oder nutze die Bedienelemente zum Blättern, um eine längere Liste durchzusehen.
+Du kannst **Abstimmende verwalten** jederzeit erneut öffnen, um Personen hinzuzufügen, auch bevor die Stimmabgabe bei einer geplanten Abstimmung beginnt. Wenn die automatische Stimmvergabe für neue Mitglieder aktiviert ist, kannst du sie hier auch wieder deaktivieren, und bei geplanten Abstimmungen kannst du ändern, ob Abstimmende benachrichtigt werden, wenn die Abstimmung beginnt. Das Fenster zeigt auch die bereits hinzugefügten Abstimmenden an, wobei die zuletzt hinzugefügten Personen zuerst erscheinen. Gib einen Namen ein, um eine Person zu finden, oder nutze die Bedienelemente zum Blättern, um eine längere Liste durchzusehen.
 
 <!-- translation-section: remove-people-from-the-poll -->
 

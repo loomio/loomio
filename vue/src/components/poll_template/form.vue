@@ -227,6 +227,14 @@ export default {
       ];
     },
 
+    voterAudienceItems() {
+      return [
+        { title: this.$t('poll_common_settings.voter_audience_group'), value: 'group' },
+        { title: this.$t('poll_common_settings.voter_audience_delegates'), value: 'delegates' },
+        { title: this.$t('poll_common_settings.voter_audience_none'), value: 'none' }
+      ];
+    },
+
     quorumPlaceholderKey() {
       const suffix = this.pollTemplate.quorumOperator === 'gt' ? '_gt' : '';
       return this.pollTemplate.weightedVoting
@@ -465,15 +473,13 @@ export default {
 
         v-divider.my-4
         .text-body-large.pb-2(v-t="'poll_common_settings.who_can_vote'")
-        v-radio-group(
-          v-model="pollTemplate.specifiedVotersOnly"
+        v-select.poll-template-form__voter-audience.mb-4(
+          v-model="pollTemplate.voterAudience"
+          :items="voterAudienceItems"
+          :label="$t('poll_common_settings.who_can_vote')"
+          :hint="$t('poll_common_settings.voter_audience_hint')"
+          persistent-hint
         )
-          v-radio(
-            :value="false"
-            :label="$t('poll_common_settings.specified_voters_only_false_group')")
-          v-radio.poll-common-settings__specified-voters-only(
-            :value="true"
-            :label="$t('poll_common_settings.selected_people_only')")
 
         v-divider.mb-4
         .text-body-large.pb-2(v-t="'poll_common_form.reminder_notification'")

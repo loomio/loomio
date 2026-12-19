@@ -1,5 +1,5 @@
 import { test, expect } from '../fixtures.mjs';
-import { pollAction } from '../helpers/polls.mjs';
+import { issuePrefilledVoters, pollAction } from '../helpers/polls.mjs';
 
 const settings = scope => ({
   comments: scope.locator('.topic-settings__comments input'),
@@ -57,6 +57,7 @@ for (const [state, params] of [
     await expect(pollSettings.commentLength).toHaveValue('120');
     await pollForm.locator('.poll-common-form__submit').click();
     await expect(pollForm).toHaveCount(0);
+    await issuePrefilledVoters(page);
     await expect(page.locator('.topic-header .tags-display')).toContainText('Consent');
     await expect(page.locator('.topic-header .tags-display')).toContainText('Significant decisions');
 

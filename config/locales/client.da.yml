@@ -368,6 +368,7 @@ da:
       save_as_template: Gem som skabelon
       undo: Fortryd
       dismiss: Afvis
+      select: Vælg
     formatting_help:
       label: Formatering
       title: Lær, hvordan du bruger Markdown til at formatere din tekst
@@ -1540,7 +1541,6 @@ da:
     parent_group_members_can_see_private_threads: Hovedgruppens medlemmer kan se private tråde
     parent_group_members_can_see_private_threads_help: Lad medlemmer af %{parent} se tråde og afstemninger i denne gruppe uden at deltage
     members_can_announce: Medlemmer kan underrette alle i gruppen
-    members_can_announce_help: Tillad medlemmer at underrette alle i gruppen om en tråd eller afstemning
     members_can_add_members: Medlemmer kan invitere medlemmer
     members_can_add_members_help: Tillad medlemmer at invitere folk til at deltage i denne gruppe
     members_can_add_guests: Medlemmer kan invitere gæster
@@ -1600,6 +1600,7 @@ da:
     role_option_members: Alle medlemmer
     role_option_moderators: Moderatorer og gruppeadmins
     role_option_admins: Kun gruppeadmins
+    members_can_announce_help: Lad medlemmer give alle i gruppen besked om en tråd eller ved at @nævne gruppen
   group_export_modal:
     title: Eksporter gruppedata
     body: <p>Du kan til enhver tid downloade en kopi af din gruppes data. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Find ud af mere.</a></p><p> Det tager et par minutter at gennemføre, afhængigt af størrelsen på din gruppe. Når den er klar, modtager du en e-mail med et link til at downloade filen.</p>
@@ -2402,6 +2403,7 @@ da:
     legacy_vote_reasons_description: Begrundelser fra stemmer afgivet ved hjælp af det ældre anonyme afstemningsformat vises som almindelig tekst
     anonymous_voting_participant_notice: Afstemningen er anonym. Du kan ikke gennemgå eller ændre din stemme efter afgivelse. Resultaterne er ikke tilgængelige, før afstemningen er afsluttet.
     votes_have_different_weights: Stemmer i denne afstemning har forskellig vægt, så nogle tæller mere end andre.
+    no_voters_yet: Der er endnu ikke tilføjet nogen vælgere til denne %{poll_type}.
   poll_common_collapsed:
     by_who: af %{name}
   poll_common_calendar_invite:
@@ -3001,6 +3003,10 @@ da:
     short_reason_can_be_helpful: Korte begrundelser for stemmeafgivning er lettere at forstå. En samling af præcise begrundelser er en god ressource til at træffe en beslutning.
     shuffle_options: Blandingsmuligheder
     selected_people_only: Kun udvalgte personer
+    voter_audience_group: Alle i gruppen
+    voter_audience_delegates: Delegerede
+    voter_audience_none: Kun valgte personer
+    voter_audience_hint: Forvalgt i Administrer vælgere, når en afstemning startes fra denne skabelon
   poll_common_form:
     quorum: Kvorum
     participation_quorum: Deltagelsesquorum
@@ -3159,6 +3165,11 @@ da:
     quorum_more_than: Mere end
     quorum_vote_weight_placeholder_gt: Procentdel af stemmeberettiget stemmevægt (0–99)
     quorum_voters_placeholder_gt: Procentdel af stemmeberettigede vælgere (0–99)
+    issue_votes_to_new_group_members: Giv også stemmer til personer, der slutter sig til denne gruppe senere
+    issue_votes_to_new_thread_members: Giv også stemmer til personer, der slutter sig til denne tråd senere
+    new_group_members_receive_votes: Nye gruppemedlemmer får automatisk en stemme
+    new_thread_members_receive_votes: Nye trådmedlemmer får automatisk en stemme
+    no_delegates_in_group_hint: Denne skabelon har delegerede som standard, men ingen medlemmer i denne gruppe er markeret som delegerede endnu.
   poll_receipts_page:
     participation_status_requires_min_votes: Dette viser, hvem der var stemmeberettigede. Om hver person stemte, vises kun, når mindst %{count} personer har stemt.
     see_votes_if_quorum_reached: Hvis afstemningen er afsluttet, og kvorum er nået, kan du se, hvem der stemte

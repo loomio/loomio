@@ -368,6 +368,7 @@ ru:
       save_as_template: Сохранить как шаблон
       undo: Отменить
       dismiss: Отклонить
+      select: Выбрать
     formatting_help:
       label: Форматирование
       title: Узнайте, как использовать Markdown для форматирования текста.
@@ -1530,7 +1531,6 @@ ru:
     parent_group_members_can_see_private_threads: Участники родительской группы могут видеть закрытые ветки
     parent_group_members_can_see_private_threads_help: Разрешить участникам группы %{parent} просматривать ветки и опросы в этой группе, но не участвовать в них
     members_can_announce: Участники могут уведомлять всех в группе
-    members_can_announce_help: Разрешить участникам уведомлять всех в группе о теме или опросе
     members_can_add_members: Участники могут приглашать участников
     members_can_add_members_help: Разрешить участникам приглашать людей присоединиться к этой группе
     members_can_add_guests: Участники могут приглашать гостей
@@ -1590,6 +1590,7 @@ ru:
     role_option_members: Все участники
     role_option_moderators: Модераторы и администраторы группы
     role_option_admins: Только администраторы группы
+    members_can_announce_help: Разрешить участникам уведомлять всех в группе о ветке или через @упоминание группы
   group_export_modal:
     title: Экспортировать данные группы
     body: <p>Вы можете загрузить копию данных вашей группы в любое время. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Узнать больше.</a></p><p> Это займет несколько минут, в зависимости от размера вашей группы. Когда он будет готов, вы получите электронное письмо со ссылкой для загрузки файла.</p>
@@ -2390,6 +2391,7 @@ ru:
     legacy_vote_reasons_description: Причины голосов, поданных с использованием устаревшего формата анонимного голосования, отображаются в виде обычного текста
     anonymous_voting_participant_notice: Голосование анонимное. После отправки своего голоса вы не сможете его проверить или изменить. Результаты станут доступны только после завершения голосования.
     votes_have_different_weights: Голоса в этом опросе имеют разный вес, поэтому некоторые из них учитываются сильнее, чем другие.
+    no_voters_yet: В этот %{poll_type} пока не добавлены голосующие.
   poll_common_collapsed:
     by_who: по %{name}
   poll_common_calendar_invite:
@@ -2989,6 +2991,10 @@ ru:
     short_reason_can_be_helpful: Краткие аргументы в пользу голосования легче понять. Сборник кратких аргументов — отличный ресурс для принятия решения.
     shuffle_options: Параметры перемешивания
     selected_people_only: Только для избранных
+    voter_audience_group: Все в группе
+    voter_audience_delegates: Делегаты
+    voter_audience_none: Только выбранные люди
+    voter_audience_hint: Выбрано по умолчанию в «Управлении голосующими» при создании опроса из этого шаблона
   poll_common_form:
     quorum: Кворум
     participation_quorum: Кворум участия
@@ -3147,6 +3153,11 @@ ru:
     quorum_more_than: Более
     quorum_vote_weight_placeholder_gt: Процент доступного веса голосов (0–99)
     quorum_voters_placeholder_gt: Процент голосующих с правом голоса (0–99)
+    issue_votes_to_new_group_members: Также выдавать голоса тем, кто присоединится к этой группе позже
+    issue_votes_to_new_thread_members: Также выдавать голоса тем, кто присоединится к этой ветке позже
+    new_group_members_receive_votes: Новые участники группы автоматически получают голос
+    new_thread_members_receive_votes: Новые участники ветки автоматически получают голос
+    no_delegates_in_group_hint: В этом шаблоне по умолчанию выбраны делегаты, но среди участников этой группы пока никто не отмечен как делегат.
   poll_receipts_page:
     participation_status_requires_min_votes: Здесь показано, кто имел право голоса. Сведения о том, проголосовал ли каждый участник, отображаются только после того, как проголосуют не менее %{count} человек.
     see_votes_if_quorum_reached: Если голосование закрыто и кворум достигнут, вы увидите, кто отдал свой голос.

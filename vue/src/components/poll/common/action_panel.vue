@@ -3,6 +3,7 @@ import AppConfig      from '@/shared/services/app_config';
 import Session        from '@/shared/services/session';
 import Records        from '@/shared/services/records';
 import EventBus       from '@/shared/services/event_bus';
+import PollAbility    from '@/shared/abilities/poll_ability';
 import { watchEffect } from 'vue';
 import { marked }     from 'marked';
 import { exact }      from '@/shared/helpers/format_time';
@@ -99,6 +100,12 @@ export default
       return this.poll.isScheduled();
     },
 
+    needsVoters() {
+      return (this.poll.isVotable() || this.isScheduled) &&
+        this.poll.voteCountEligible === 0 &&
+        PollAbility.canAddVoters(this.poll);
+    },
+
     isPublicDemoPreview() {
       return Boolean(
         this.poll.group()?.demoGroupPublic &&
@@ -141,6 +148,13 @@ export default
       if (this.$route.params.poll_option_id) {
         this.stance.choose(this.$route.params.poll_option_id);
       }
+    },
+    openManageVoters() {
+      EventBus.$emit('openModal', {
+        component: 'PollMembers',
+        persistent: false,
+        props: { poll: this.poll }
+      });
     }
   }
 };
@@ -187,7 +201,18 @@ export default
       poll-common-directive(:stance='stance' name='vote-form' :key="poll.id")
       v-overlay(v-if="isScheduled" contained model-value persistent opacity="0.25")
 
-    .poll-common-unable-to-vote(v-if='!stance && !isScheduled && !poll.anonymousBallotSubmitted')
+    v-alert.poll-common-action-panel__no-voters.my-4(
+      v-if="needsVoters"
+      color="warning"
+      variant="tonal"
+    )
+      .d-flex.flex-wrap.align-center.ga-3
+        span(v-t="{path: 'poll_common_action_panel.no_voters_yet', args: {poll_type: poll.translatedPollType()}}")
+        v-spacer
+        v-btn.poll-common-action-panel__manage-voters(variant="tonal" color="primary" size="small" @click="openManageVoters")
+          span(v-t="'poll_common_form.manage_voters'")
+
+    .poll-common-unable-to-vote(v-if='!stance && !isScheduled && !poll.anonymousBallotSubmitted && !needsVoters')
       v-alert.my-4(
         color="warning"
         variant="tonal"

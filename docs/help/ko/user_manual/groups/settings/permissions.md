@@ -5,7 +5,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: 061b5e9f54df7ab8
@@ -13,12 +13,12 @@ generated:
   moderator: 441a2db8db8cea51
   member: 69b0d6edd9ad8d63
   comparing-roles: 952d409bb40e9660
-  group-permissions: cadfcae8ebb411a4
+  group-permissions: 035300f500437a92
   changing-roles: 9817c46db2ae4f2f
 title: 역할 및 권한
 title_source: 17060310ffb1e91b
 title_generated: 042fc084ec5a8813
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -82,7 +82,7 @@ translated:
 기타 권한으로 멤버에게 다음 작업을 허용할지 설정합니다.
 
 - 게스트 초대
-- 공지 발송
+- 스레드에 대해 그룹의 모든 사람에게 알리거나 그룹을 `@mentioning`하여 알림 발송(투표 작성자는 자신이 시작한 투표에서 항상 투표자를 초대하고 알림을 보낼 수 있습니다)
 - 하위 그룹 생성
 - 토론 시작 및 관리
 - 태그 생성 및 관리

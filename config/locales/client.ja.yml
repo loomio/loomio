@@ -366,6 +366,7 @@ ja:
       save_as_template: テンプレートとして保存
       undo: 元に戻す
       dismiss: 却下
+      select: 選択
     formatting_help:
       label: 書式設定
       title: Markdown を使用してテキストの書式を設定する方法を学びます
@@ -1529,7 +1530,6 @@ ja:
     parent_group_members_can_see_private_threads: 親グループのメンバーは非公開スレッドを閲覧できます
     parent_group_members_can_see_private_threads_help: "%{parent}のメンバーがこのグループ内のスレッドとアンケートを閲覧できるようにしますが、参加はできません"
     members_can_announce: メンバーはグループ内の全員に通知できます
-    members_can_announce_help: メンバーがグループ内の全員にスレッドまたは投票について通知できるようにする
     members_can_add_members: メンバーはメンバーを招待できます
     members_can_add_members_help: メンバーが他の人をこのグループに招待できるようにする
     members_can_add_guests: メンバーはゲストを招待できます
@@ -1589,6 +1589,7 @@ ja:
     role_option_members: すべてのメンバー
     role_option_moderators: モデレーターとグループ管理者
     role_option_admins: グループ管理者のみ
+    members_can_announce_help: メンバーがスレッドについて、またはグループを@メンションしてグループ全員に通知できるようにします
   group_export_modal:
     title: グループデータのエクスポート
     body: <p>グループのデータのコピーはいつでもダウンロードできます。<a href="https://help.loomio.org/en/user_manual/groups/data_export/">もっと詳しく調べてください。</a></p><p>グループの規模に応じて、完了までに数分かかります。準備が完了すると、ファイルをダウンロードするためのリンクが記載された電子メールが届きます。</p>
@@ -2389,6 +2390,7 @@ ja:
     legacy_vote_reasons_description: 従来の匿名投票形式で行われた投票の理由は、プレーンテキストで表示されます
     anonymous_voting_participant_notice: 投票は匿名で行われます。投票送信後は、投票内容を確認したり変更したりすることはできません。投票結果は、投票締め切り後に公開されます。
     votes_have_different_weights: この投票では、投票ごとに重みが異なるため、一部の投票は他の投票よりも重要度が高くなります。
+    no_voters_yet: この%{poll_type}にはまだ投票者が追加されていません。
   poll_common_collapsed:
     by_who: "%{name} による"
   poll_common_calendar_invite:
@@ -2988,6 +2990,10 @@ ja:
     short_reason_can_be_helpful: 投票理由は簡潔な方が理解しやすいです。簡潔な理由をまとめたものは、意思決定の優れたリソースとなります。
     shuffle_options: 選択肢を並べ替える
     selected_people_only: 選ばれた人のみ
+    voter_audience_group: グループ内の全員
+    voter_audience_delegates: 代議員
+    voter_audience_none: 選択した人のみ
+    voter_audience_hint: このテンプレートからアンケートを開始するとき、「投票者の管理」で最初から選択されます
   poll_common_form:
     quorum: 定足数
     participation_quorum: 参加定足数
@@ -3146,6 +3152,11 @@ ja:
     quorum_more_than: を超える
     quorum_vote_weight_placeholder_gt: 投票可能な票の重みの割合（0〜99）
     quorum_voters_placeholder_gt: 投票可能な投票者の割合（0〜99）
+    issue_votes_to_new_group_members: 後からこのグループに参加した人にも投票権を付与します
+    issue_votes_to_new_thread_members: 後からこのスレッドに参加した人にも投票権を付与します
+    new_group_members_receive_votes: 新しいグループメンバーには自動的に投票権が付与されます
+    new_thread_members_receive_votes: 新しいスレッドメンバーには自動的に投票権が付与されます
+    no_delegates_in_group_hint: このテンプレートはデフォルトで代議員を対象としていますが、このグループにはまだ代議員に設定されたメンバーがいません。
   poll_receipts_page:
     participation_status_requires_min_votes: 投票資格があった人を表示します。各人が投票したかどうかは、少なくとも%{count}人が投票した場合にのみ表示されます。
     see_votes_if_quorum_reached: 投票が終了し、定足数に達した場合は、誰が投票したかが表示されます。

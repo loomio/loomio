@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: eb333acf53f59c5b
+  introduction: b68486afa5d5bb7d
 title: Delegeeritud hääletajad
 title_source: 71bebf9802e7d67d
 title_generated: e9966ea9ff7c8c38
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -25,12 +25,12 @@ Delegaadi staatust saab määrata või eemaldada ainult grupi administraator. Va
 
 ![Toiming Määra delegaadiks liikmete valimise tööriistaribal](member_make_delegate.png)
 
-Sellise hääletuse või ettepaneku loomiseks, kus saavad hääletada ainult delegaadid, vali hääletuse seadetes **Ainult valitud inimesed**.
+Et määrata delegaadid korduva otsustusprotsessi vaikimisi hääletajateks, vali [hääletuse mallis](/en/user_manual/polls/poll_templates) seade **Kes saab hääletada?** väärtuseks **Delegaadid**. Kui keegi alustab selle malli põhjal hääletuse, on jaotises **Halda hääletajaid** eelvalitud **Grupi [grupi nimi] delegaadid**.
 
-![Seade Ainult valitud inimesed ettepaneku alustamisel](poll_invited_people_only.png)
+![Seade Kes saab hääletada? väärtusega Delegaadid hääletuse mallis](poll_invited_people_only.png)
 
-Hääletama kutsutavate inimeste valimisel vali **Grupi [grupi nimi] delegaadid**.
+Üksiku hääletuse puhul eemalda pärast hääletuse alustamist avanevas vaates **Halda hääletajaid** eelvalitud grupi sihtrühm ja vali **Grupi [grupi nimi] delegaadid**.
 
-![Valik Grupi All Hands Sailing Club delegaadid hääletama kutsumise vormis](poll_invite_delegates_group.png)
+![Valik Grupi All Hands Sailing Club delegaadid vaates Halda hääletajaid](poll_invite_delegates_group.png)
 
 Kõigi grupi delegaatide vaatamiseks ava vahekaart **Liikmed** ja vali filtri menüüst **Delegaadid**.

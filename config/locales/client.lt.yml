@@ -414,6 +414,7 @@ lt:
       customize: Tinkinti
       undo: Atšaukti
       dismiss: Atmesti
+      select: Pasirinkti
     formatting_help:
       label: Formatavimas
       title: Sužinok, kaip formatuoti tekstą naudojant „Markdown“
@@ -1863,7 +1864,6 @@ lt:
     parent_group_members_can_see_private_threads: Pagrindinės grupės nariai gali matyti privačias gijas
     parent_group_members_can_see_private_threads_help: Leisti %{parent} nariams matyti šios grupės gijas ir apklausas, bet jose nedalyvauti
     members_can_announce: Nariai gali pranešti visiems grupėje
-    members_can_announce_help: Leisti nariams pranešti visiems grupėje apie giją arba apklausą
     members_can_add_members: Nariai gali kviesti narius
     members_can_add_members_help: Leisti nariams kviesti žmones prisijungti prie šios grupės
     members_can_add_guests: Nariai gali kviesti svečius
@@ -1908,6 +1908,7 @@ lt:
     role_option_members: Visi nariai
     role_option_moderators: Moderatoriai ir grupės administratoriai
     role_option_admins: Tik grupės administratoriai
+    members_can_announce_help: Leisk nariams pranešti visiems grupėje apie giją arba paminint grupę su @
   group_export_modal:
     title: Eksportuoti grupės duomenis
     body: |
@@ -2784,6 +2785,7 @@ lt:
     voting_opens_at: Balsavimas (%{poll_type}) prasidės %{time}
     for_this_proposal_to_pass: 'Kad šis pasiūlymas būtų priimtas:'
     for_this_poll_type_to_be_valid: 'Kad %{poll_type} galiotų:'
+    no_voters_yet: Balsuotojų dar nepridėta (%{poll_type}).
   poll_common_collapsed:
     by_who: sukūrė %{name}
   poll_common_calendar_invite:
@@ -2838,6 +2840,10 @@ lt:
     hide_results_until_closed:
       title: Slėpti rezultatus iki uždarymo
       helptext_on: Nerodyti, kaip žmonės balsavo, kol apklausa neuždaryta
+    voter_audience_group: Visi grupėje
+    voter_audience_delegates: Delegatai
+    voter_audience_none: Tik pasirinkti žmonės
+    voter_audience_hint: Iš anksto pažymėta skiltyje „Tvarkyti balsuotojus“ pradedant apklausą iš šio šablono
   poll_common_close_form:
     title: Uždaryti %{poll_type} dabar?
     helptext: Ar tikrai nori uždaryti %{poll_type} anksčiau ir pasidalinti išvada?
@@ -3092,6 +3098,11 @@ lt:
     quorum_more_than: Daugiau nei
     quorum_vote_weight_placeholder_gt: Teisę balsuoti turinčių balsų svorio procentas (0–99)
     quorum_voters_placeholder_gt: Teisę balsuoti turinčių balsuotojų procentas (0–99)
+    issue_votes_to_new_group_members: Suteikti balsus ir vėliau prie šios grupės prisijungusiems žmonėms
+    issue_votes_to_new_thread_members: Suteikti balsus ir vėliau prie šios gijos prisijungusiems žmonėms
+    new_group_members_receive_votes: Nauji grupės nariai automatiškai gauna balsą
+    new_thread_members_receive_votes: Nauji gijos nariai automatiškai gauna balsą
+    no_delegates_in_group_hint: Šiame šablone numatytieji balsuotojai yra delegatai, bet nė vienas šios grupės narys dar nėra pažymėtas kaip delegatas.
   poll_proposal_form:
     start_header: Pradėti pasiūlymą
     edit_header: Redaguoti pasiūlymą

@@ -368,6 +368,7 @@ tr:
       save_as_template: Şablon olarak kaydet
       undo: Geri al
       dismiss: Yoksay
+      select: Seç
     formatting_help:
       label: Biçimlendirme
       title: Metninizi biçimlendirmek için Markdown'u nasıl kullanacağınızı öğrenin
@@ -1530,7 +1531,6 @@ tr:
     parent_group_members_can_see_private_threads: Ana grup üyeleri özel ileti dizilerini görebilir
     parent_group_members_can_see_private_threads_help: "%{parent} üyelerinin bu gruptaki ileti dizilerini ve anketleri görmesine izin verin; katılamazlar"
     members_can_announce: Üyeler gruptaki herkese bildirimde bulunabilir
-    members_can_announce_help: Üyelerin gruptaki herkesi bir konu veya anket hakkında bilgilendirmesine izin ver
     members_can_add_members: Üyeler üye davet edebilir
     members_can_add_members_help: Üyelerin, kişileri bu gruba katılmaya davet etmesine izin ver
     members_can_add_guests: Üyeler misafir davet edebilir
@@ -1590,6 +1590,7 @@ tr:
     role_option_members: Tüm üyeler
     role_option_moderators: Moderatörler ve grup yöneticileri
     role_option_admins: Yalnızca grup yöneticileri
+    members_can_announce_help: Üyelerin bir ileti dizisi hakkında veya gruptan @bahsederek gruptaki herkese bildirim göndermesine izin verin
   group_export_modal:
     title: Grup verilerini dışa aktar
     body: <p>Grubunuzun verilerinin bir kopyasını istediğiniz zaman indirebilirsiniz. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Daha fazlasını bul.</a></p><p> Grubunuzun büyüklüğüne bağlı olarak tamamlanması birkaç dakika sürer. Hazır olduğunda dosyayı indirme bağlantısını içeren bir e-posta alacaksınız.</p>
@@ -2390,6 +2391,7 @@ tr:
     legacy_vote_reasons_description: Eski anonim oylama formatı kullanılarak verilen oyların gerekçeleri düz metin olarak gösterilir
     anonymous_voting_participant_notice: Oylama anonimdir. Oy verdikten sonra oyunuzu gözden geçiremez veya değiştiremezsiniz. Sonuçlar, oylama sona erene kadar açıklanmaz.
     votes_have_different_weights: Bu ankette oyların ağırlıkları farklıdır, bu nedenle bazı oylar diğerlerinden daha fazla önem taşır.
+    no_voters_yet: Bu %{poll_type} için henüz seçmen eklenmedi.
   poll_common_collapsed:
     by_who: "%{name}"
   poll_common_calendar_invite:
@@ -2986,6 +2988,10 @@ tr:
     short_reason_can_be_helpful: Kısa oy gerekçelerini anlamak daha kolaydır. Özlü gerekçelerden oluşan bir koleksiyon, karar vermek için harika bir kaynaktır.
     shuffle_options: Karıştırma seçenekleri
     selected_people_only: Sadece seçilmiş kişiler
+    voter_audience_group: Gruptaki herkes
+    voter_audience_delegates: Delegeler
+    voter_audience_none: Yalnızca seçili kişiler
+    voter_audience_hint: Bu şablondan anket başlatırken Seçmenleri yönet bölümünde önceden seçilidir
   poll_common_form:
     quorum: Yeter sayı
     participation_quorum: Katılım yeter sayısı
@@ -3144,6 +3150,11 @@ tr:
     quorum_more_than: Daha fazla
     quorum_vote_weight_placeholder_gt: Uygun oy ağırlığı yüzdesi (0–99)
     quorum_voters_placeholder_gt: Uygun seçmen yüzdesi (0–99)
+    issue_votes_to_new_group_members: Bu gruba sonradan katılan kişilere de oy hakkı ver
+    issue_votes_to_new_thread_members: Bu ileti dizisine sonradan katılan kişilere de oy hakkı ver
+    new_group_members_receive_votes: Yeni grup üyeleri otomatik olarak oy hakkı alır
+    new_thread_members_receive_votes: Yeni ileti dizisi üyeleri otomatik olarak oy hakkı alır
+    no_delegates_in_group_hint: Bu şablon varsayılan olarak delegeleri seçer, ancak bu grupta henüz delege olarak işaretlenmiş üye yok.
   poll_receipts_page:
     participation_status_requires_min_votes: Bu, kimlerin oy kullanma hakkına sahip olduğunu gösterir. Her kişinin oy kullanıp kullanmadığı yalnızca en az %{count} kişi oy verdiğinde gösterilir.
     see_votes_if_quorum_reached: Oylama sona ermiş ve yeter sayı sağlanmışsa, kimin oy kullandığını göreceksiniz.

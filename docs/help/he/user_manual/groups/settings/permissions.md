@@ -1,6 +1,6 @@
 ---
 title: תפקידים והרשאות
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -11,7 +11,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: aae27f623b200f05
@@ -19,7 +19,7 @@ generated:
   moderator: f889c6de5e09f23d
   member: 6330206b24cef4e9
   comparing-roles: 0002717cc3bca442
-  group-permissions: dce39403001ad95a
+  group-permissions: e4fbf739a7e0c869
   changing-roles: a75330845bb36baf
 title_source: 17060310ffb1e91b
 title_generated: a0744c5164260870
@@ -82,7 +82,7 @@ title_generated: a0744c5164260870
 הרשאות אחרות קובעות אם חברים יכולים:
 
 - להזמין אורחים
-- לשלוח הודעות לכלל הקבוצה
+- לשלוח התראה לכל חברי הקבוצה על שרשור או באמצעות `@mentioning` של הקבוצה (יוצרי סקרים יכולים תמיד להזמין מצביעים ולשלוח להם התראות בסקרים שהם פותחים)
 - ליצור תת־קבוצות
 - לפתוח ולנהל דיונים
 - ליצור ולנהל תגיות

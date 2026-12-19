@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 6e1bc5b69654dac2
+  introduction: f8b0e92a66a9ea7a
 title: Delegovaní hlasující
 title_source: 71bebf9802e7d67d
 title_generated: 31195a8217f5fbb1
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -25,12 +25,12 @@ Status delegáta může přidělit nebo odebrat pouze správce skupiny. Na kart�
 
 ![Akce Udělit roli delegáta na panelu nástrojů pro výběr členů](member_make_delegate.png)
 
-Pokud chceš vytvořit anketu nebo návrh, ve kterých mohou hlasovat pouze delegáti, vyber v nastavení ankety **Jen vybraní lidé**.
+Pokud chceš nastavit delegáty jako výchozí hlasující pro opakovaný rozhodovací proces, nastav v [šabloně ankety](/en/user_manual/polls/poll_templates) možnost **Kdo může hlasovat?** na **Delegáti**. Kdykoli někdo spustí hlasování z této šablony, v části **Spravovat hlasující** bude předem vybrána možnost **Delegáti skupiny [název skupiny]**.
 
-![Nastavení Jen vybraní lidé při vytváření návrhu](poll_invited_people_only.png)
+![Možnost Kdo může hlasovat? nastavená na Delegáti v šabloně ankety](poll_invited_people_only.png)
 
-Při výběru osob, které chceš pozvat k hlasování, vyber **Delegáti skupiny [název skupiny]**.
+U jakékoli jednotlivé ankety, jakmile se po jejím spuštění otevře **Spravovat hlasující**, odeber předem vybranou skupinu a vyber **Delegáti skupiny [název skupiny]**.
 
-![Možnost Delegáti skupiny All Hands Sailing Club ve formuláři pro pozvání k hlasování](poll_invite_delegates_group.png)
+![Možnost Delegáti skupiny All Hands Sailing Club v části Spravovat hlasující](poll_invite_delegates_group.png)
 
 Pokud chceš zobrazit všechny delegáty ve skupině, otevři kartu **Členové** a v nabídce filtrů vyber **Delegáti**.

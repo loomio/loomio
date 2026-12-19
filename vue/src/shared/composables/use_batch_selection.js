@@ -12,12 +12,13 @@ export function useBatchSelection({
   idParamKey = 'topic_ids',
   excludedParamKey = 'excluded_topic_ids'
 }) {
+  const selecting = ref(false);
   const selectedIds = ref(new Set());
   const selectAllMatching = ref(false);
   const excludedIds = ref(new Set());
   const lastToggledId = ref(null);
 
-  const selectionMode = computed(() => selectedIds.value.size > 0 || selectAllMatching.value);
+  const selectionMode = computed(() => selecting.value || selectedIds.value.size > 0 || selectAllMatching.value);
 
   function isSelected(item) {
     if (!item) { return false; }
@@ -52,10 +53,23 @@ export function useBatchSelection({
   );
 
   function clear() {
+    selecting.value = false;
     selectedIds.value = new Set();
     selectAllMatching.value = false;
     excludedIds.value = new Set();
     lastToggledId.value = null;
+  }
+
+  function setSelecting(value) {
+    if (value) {
+      selecting.value = true;
+    } else {
+      clear();
+    }
+  }
+
+  function toggleSelecting() {
+    setSelecting(!selectionMode.value);
   }
 
   function applyRange(targetItem, selectState) {
@@ -158,6 +172,7 @@ export function useBatchSelection({
   }
 
   return {
+    selecting,
     selectedIds,
     selectAllMatching,
     excludedIds,
@@ -168,6 +183,8 @@ export function useBatchSelection({
     effectiveCount,
     canSelectAllMatching,
     isSelected,
+    setSelecting,
+    toggleSelecting,
     toggle,
     togglePage,
     confirmSelectAllMatching,

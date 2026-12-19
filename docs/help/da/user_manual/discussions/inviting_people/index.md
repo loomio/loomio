@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,17 +14,17 @@ generated:
   choose-an-audience: b527bcccf4f4783e
   check-your-recipients: ea47bd9a8c92d7cb
   invite-by-name-or-email: adda56ff9e582799
-  guest-access: 78def9d0ac7f97b5
+  guest-access: e897bd8d6d20a23c
   send-invitations-and-notifications: 977d0ea2b9f9b074
   manage-thread-members: 7645b943a50b3f8d
 title: Inviter folk
 title_source: b926eb8921d85971
 title_generated: d55cb0963b54977e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -94,7 +94,7 @@ Skriv en persons navn, og vælg vedkommende på listen, eller indtast en e-maila
 
 Gæster kan læse tråden, herunder tidligere kommentarer, og skrive kommentarer og svar. Når du inviterer nogen til en tråd, bliver de ikke medlem af gruppen og får ikke adgang til andre private diskussioner i gruppen.
 
-Gæster kan stemme i afstemninger, der er indstillet til **Enhver i tråden**. Ved afstemninger, der er indstillet til **Kun udvalgte personer**, skal du tilføje dem særskilt via [Administrer vælgere](/en/user_manual/polls/manage_voters).
+Gæster modtager automatisk en stemme i åbne afstemninger, der er indstillet til at give stemmer til nye trådmedlemmer. Ved andre afstemninger skal du tilføje dem særskilt via [Administrer vælgere](/en/user_manual/polls/manage_voters).
 
 Gruppeadministratorer kan invitere gæster, når gruppens abonnement understøtter gæsteadgang. Gruppemedlemmer kan også invitere gæster, hvis gruppen tillader det. Se [Gruppetilladelser](/en/user_manual/groups/settings/permissions).
 

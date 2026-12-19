@@ -1,18 +1,18 @@
 ---
 title: 設定
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -26,16 +26,16 @@ sections:
   delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: c9cb72fec8cea6aa
+  who-can-vote: ed1f0dd8bef42c67
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
 generated:
   introduction: 25c8c188e85958e3
   setting-up-a-proposal-or-poll: 16beec14d33069d9
-  proposal-and-poll-templates: ece762a1f1feb43e
+  proposal-and-poll-templates: e7e0eb1ec0f3f1f1
   add-content: 9bbddf9d095bd776
   voting-options: d75fd8eead8fc8ba
-  edit-voting-options: 845c2237c9913517
-  opening-time: 432f1cc695d836ef
+  edit-voting-options: 06b28f604f8844b0
+  opening-time: 93cbcdec9652f7a9
   more-settings: bb1a57e886bb3a89
   reminder: 0fc575f0a8c6f901
   anonymous-voting: 0ee0749ac46bea11
@@ -49,7 +49,7 @@ generated:
   delete: 84175db053aa7d74
   save-bookmark: 4b1df16fd063bb65
   save-as-template: fd1bc747c1df3d0c
-  who-can-vote: 968ea927d0063422
+  who-can-vote: c2cc976a39493ceb
   editing-settings-before-voting-opens: 87a274ae9b068ac6
 title_source: 74a883a037bc227f
 title_generated: 0d8619aae051ae34
@@ -71,7 +71,7 @@ title_generated: 0d8619aae051ae34
 
 使用する提案やアンケートのテンプレートを選択します。
 
-![タイトルと詳細、投票の選択肢、投票期間、投票できる人、折りたたまれた「その他の設定」パネルを含む提案フォーム](proposal_new.png)
+![タイトルと詳細、投票の選択肢、投票期間、折りたたまれた「その他の設定」パネルを含む提案フォーム](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ title_generated: 0d8619aae051ae34
 - **アイコン:** 親指を上げる、親指を下げる、棄権、ブロックなど、選択肢を表すアイコンです。
 - **意味:** この選択肢を選ぶことの意味を説明する文です。
 - **理由を尋ねる質問:** 投票者に選んだ理由の説明を促す質問です。
+- **投票シェア要件**と**投票数から除外:** 提案で利用でき、可決・否決のしきい値を設定したり、**棄権**などの選択肢を投票数から除外したりできます。[投票シェア要件](/en/user_manual/polls/vote_share_requirements/)を参照してください。
 
 ![選択肢の名前、アイコン、意味、理由を尋ねる質問を表示する投票の選択肢の編集ダイアログ](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ title_generated: 0d8619aae051ae34
 
 初期設定では、アンケートを開始するとすぐに投票が開始されます。後で投票を開始するように予約する場合は、**投票はすぐに開始されます**のチェックを外し、開始日時を選択します。
 
-予約すると、投票開始前にディスカッションの時間を設けたり、事前にアンケートを準備して投票者を追加したりできます。予約されたアンケートは開始前でも閲覧できますが、開始時刻までは投票できません。投票者には、追加された時点ではなく、投票開始時に通知が届きます。
+予約すると、投票開始前にディスカッションの時間を設けたり、事前にアンケートを準備して投票者を追加したりできます。予約されたアンケートは開始前でも閲覧できますが、開始時刻までは投票できません。投票開始時に投票者へ通知するかどうかは、[投票者の管理](/en/user_manual/polls/manage_voters)で選択できます。
 
 予定時刻より前に投票を開始するには、**投票の編集**を選択し、**投票はすぐに開始されます**にチェックを入れて保存します。
 
-- **アンケート開始時に投票者に通知:** 初期設定ではチェックが入っており、投票開始時にすべての投票者に通知が届きます。通知を送らずに投票を開始する場合は、チェックを外します。
 - **締め切り日時:** 投票を締め切る日時を選択します。投票に十分な時間を確保します。例えば、会議の前に締め切るようにしたり、週末の締め切りを避けたりすると、適切なタイミングでリマインダーが届きます。アンケートの受付中は、早めに締め切ったり、締め切り日時を延長したりできます。
 
 <!-- translation-section: who-can-vote -->
 
 ### 誰が投票できますか？
 
-アンケートに投票できる人を選択します。
+アンケートを開始または予約すると、**有権者の管理**が自動的に開き、投票権を付与したり、必要に応じて投票者に通知したりできます。宛先欄には、テンプレートの初期設定の投票対象者があらかじめ入力されています。**グループ内の全員**（ダイレクトスレッドの場合は**スレッド内の全員**）、**代表者**、または**選ばれた人のみ**の場合は空欄になります。
 
-- **グループ内の誰でも**（または**スレッド内の誰でも**）: 後から参加する人も含め、アンケートにアクセスできる全員が投票できます。
-- **選ばれた人のみ:** 追加した人だけが投票できます。理事会や委員会など、一部のメンバーだけが投票する場合に使用します。
-
-**選ばれた人のみ**のアンケートを開始すると、**有権者の管理**が開き、投票者を追加できます。投票者は後から追加または削除できます。[投票者の管理](/en/user_manual/polls/manage_voters)を参照してください。
+招待する前に投票権を付与する相手を調整したり、自分のグループやスレッドを招待する際に新しく参加したグループやスレッドのメンバーへ自動的に投票権を付与するかどうかを選択したりできます。投票者は後から追加または削除することもできます。[投票者の管理](/en/user_manual/polls/manage_voters)を参照してください。
 
 <!-- translation-section: more-settings -->
 

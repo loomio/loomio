@@ -5,7 +5,7 @@ import { box } from '../helpers/layout.mjs';
 import { editor } from '../helpers/editor.mjs';
 import { addRecipient } from '../helpers/recipients.mjs';
 import {
-  expectPoll, fillPollForm, openManageVoters, openPollForm, pollAction, startPoll, submitPollForm, submitVote, voteOption
+  expectPoll, fillPollForm, issuePrefilledVoters, openManageVoters, openPollForm, pollAction, startPoll, submitPollForm, submitVote, voteOption
 } from '../helpers/polls.mjs';
 
 const scenario = (pollType, name, extra = '') =>
@@ -184,18 +184,21 @@ test.describe('starting polls in a thread', () => {
     await page.goto('/dev/polls/test_discussion');
     await openPollForm(page, 'check');
     await fillPollForm(page);
-    await page.locator('.poll-common-settings__specified-voters-only input').check();
     await page.locator('.poll-common-form__submit').click();
 
     const voters = page.locator('.poll-members-form');
-    const notify = voters.locator('.v-checkbox');
+    const notify = voters.locator('.v-checkbox').last();
     const message = voters.locator('.v-textarea');
     const submit = voters.locator('.poll-members-form__submit');
     await expect(voters.locator('.help-link')).toContainText('Help');
+    // The default template prefills the group and offers the new-members toggle.
+    await expect(voters.locator('.poll-members-form__issue-to-new-members')).toBeVisible();
+    await voters.locator('.recipients-autocomplete .v-chip__close').click();
     await expect(submit).toHaveCount(0);
-    await expect(notify).toHaveCount(0);
+    await expect(voters.locator('.v-checkbox')).toHaveCount(0);
 
     await addRecipient(page, 'test@example.com');
+    await expect(voters.locator('.poll-members-form__issue-to-new-members')).toHaveCount(0);
     await expect(voters.locator('.poll-members-form__list')).toHaveCount(0);
     await expect(voters.locator('.poll-members-form__page-count')).toHaveCount(0);
     await page.keyboard.press('Escape');
@@ -229,6 +232,25 @@ test.describe('starting polls in a thread', () => {
     await expect(page.locator('.poll-common-unable-to-vote')).toContainText('You have not been invited to vote');
   });
 
+  test('dismissing Manage voters shows an empty-voter prompt that reopens prefilled', async ({ page }) => {
+    await page.goto('/dev/polls/test_discussion');
+    await openPollForm(page, 'check');
+    await fillPollForm(page, { title: 'Unissued proposal' });
+    await page.locator('.poll-common-form__submit').click();
+
+    const voters = page.locator('.poll-members-form');
+    await expect(voters.locator('.poll-members-form__submit')).toBeVisible();
+    await voters.locator('.dismiss-modal-button').click();
+    await expect(voters).toHaveCount(0);
+
+    const noVoters = page.locator('.poll-common-action-panel__no-voters');
+    await expect(noVoters).toContainText('No voters have been added');
+    await noVoters.locator('.poll-common-action-panel__manage-voters').click();
+    await issuePrefilledVoters(page);
+    await expect(noVoters).toHaveCount(0);
+    await expect(voteOption(page, 'agree')).toBeVisible();
+  });
+
   test('a scheduled proposal shows a preview until voting opens', async ({ page }) => {
     await page.goto('/dev/polls/test_discussion');
     await openPollForm(page, 'check');
@@ -247,7 +269,7 @@ test.describe('standalone polls', () => {
     await page.goto('/dev/polls/start_poll');
     await page.locator('.decision-tools-card__template--check').click();
     await fillPollForm(page, { title: 'A standalone proposal' });
-    await page.locator('.poll-common-form__submit').click();
+    await submitPollForm(page);
     await expect(page.locator('.context-panel__heading')).toContainText('A standalone proposal');
     await expect(page.locator('.poll-common-details-panel__details')).toContainText('Some details');
   });
@@ -348,6 +370,8 @@ test.describe('managing voters', () => {
   test('an audience is counted before it is expanded into people', async ({ page }) => {
     await page.goto('/dev/polls/test_scheduled_poll');
     const voters = await openManageVoters(page);
+    await expect(voters.locator('.recipients-autocomplete .chip--select-multi')).toBeVisible();
+    await voters.locator('.recipients-autocomplete .v-chip__close').click();
     await page.locator('.recipients-autocomplete input[type="text"]').click();
     await expect(page.locator('.v-autocomplete__content')).not.toContainText('Everyone in the thread');
     await page.locator('.recipients-autocomplete-suggestion').first().click();

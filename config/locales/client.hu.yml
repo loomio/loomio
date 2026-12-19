@@ -370,6 +370,7 @@ hu:
       save_as_template: Mentés sablonként
       undo: Visszavonás
       dismiss: Elvetés
+      select: Kiválasztás
     formatting_help:
       label: Formázás
       title: Így használhatod a Markdown-t a szöveg formázására
@@ -1536,7 +1537,6 @@ hu:
     parent_group_members_can_see_private_threads: A szülőcsoport tagjai láthatják a privát szálakat
     parent_group_members_can_see_private_threads_help: Engedd meg a(z) %{parent} tagjainak, hogy lássák a csoport szálait és szavazásait, de ne vehessenek részt bennük
     members_can_announce: A tagok mindenkit értesíthetnek a csoportban
-    members_can_announce_help: Lehetővé teszi a tagok számára, hogy értesítsenek mindenkit a csoportban egy témaszálról vagy szavazásról
     members_can_add_members: A tagok meghívhatnak tagokat
     members_can_add_members_help: A tagok meghívhatnak másokat a csoportba
     members_can_add_guests: A tagok meghívhatnak vendégeket
@@ -1596,6 +1596,7 @@ hu:
     role_option_members: Minden tag
     role_option_moderators: Moderátorok és csoportadminok
     role_option_admins: Csak csoportadminok
+    members_can_announce_help: Engedélyezd a tagoknak, hogy értesítsék a csoport minden tagját egy szálról vagy a csoport @említésével
   group_export_modal:
     title: Csoport adatok letöltése
     body: <p>A csoport adatainak másolatát bármikor letöltheti. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Tudj meg többet.</a></p><p> A kitöltése a csoport méretétől függően néhány percet vesz igénybe. Ha készen áll, e-mailben kap egy linket a fájl letöltéséhez.</p>
@@ -2401,6 +2402,7 @@ hu:
     legacy_vote_reasons_description: A hagyományos anonim szavazási formátummal leadott szavazatok indokai egyszerű szövegként jelennek meg
     anonymous_voting_participant_notice: A szavazás névtelen. A szavazat beküldése után nem ellenőrizheti vagy módosíthatja azt. Az eredmények csak a szavazás lezárultával érhetők el.
     votes_have_different_weights: Ebben a szavazásban a szavazatok eltérő súllyal bírnak, így egyesek jobban számítanak, mint mások.
+    no_voters_yet: Még nem adtak hozzá szavazókat ehhez a(z) %{poll_type} elemhez.
   poll_common_collapsed:
     by_who: tőle %{name}
   poll_common_calendar_invite:
@@ -3000,6 +3002,10 @@ hu:
     short_reason_can_be_helpful: A rövid szavazati indoklások könnyebben érthetők. A tömör indoklások gyűjteménye nagyszerű forrás a döntéshozatalhoz.
     shuffle_options: Véletlenszerű lejátszási beállítások
     selected_people_only: Csak kiválasztott személyek
+    voter_audience_group: Mindenki a csoportban
+    voter_audience_delegates: Küldöttek
+    voter_audience_none: Csak a kiválasztottak
+    voter_audience_hint: Előre kiválasztva a Szavazók kezelése résznél, amikor ebből a sablonból indítasz szavazást
   poll_common_form:
     quorum: Határozatképesség
     participation_quorum: Részvételi határozatképesség
@@ -3158,6 +3164,11 @@ hu:
     quorum_more_than: Több mint
     quorum_vote_weight_placeholder_gt: A jogosult szavazati súly százaléka (0–99)
     quorum_voters_placeholder_gt: A jogosult szavazók százaléka (0–99)
+    issue_votes_to_new_group_members: Szavazat biztosítása a csoporthoz később csatlakozóknak is
+    issue_votes_to_new_thread_members: Szavazat biztosítása a szálhoz később csatlakozóknak is
+    new_group_members_receive_votes: Az új csoporttagok automatikusan kapnak szavazatot
+    new_thread_members_receive_votes: A szál új tagjai automatikusan kapnak szavazatot
+    no_delegates_in_group_hint: Ez a sablon alapértelmezés szerint a küldöttekre vonatkozik, de a csoportban még egyetlen tag sincs küldöttként megjelölve.
   poll_receipts_page:
     participation_status_requires_min_votes: Ez megmutatja, hogy ki volt jogosult szavazni. Az, hogy egyes személyek szavaztak-e, csak akkor jelenik meg, ha legalább %{count} ember szavazott.
     see_votes_if_quorum_reached: Ha a szavazás lezárult és létrejött a határozatképző létszám, akkor láthatja, hogy kik szavaztak.

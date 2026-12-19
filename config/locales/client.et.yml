@@ -414,6 +414,7 @@ et:
       customize: Kohanda
       undo: Võta tagasi
       dismiss: Jäta kõrvale
+      select: Vali
     formatting_help:
       label: Vormindus
       title: Vaata, kuidas teksti Markdowniga vormindada
@@ -1863,7 +1864,6 @@ et:
     parent_group_members_can_see_private_threads: Põhigrupi liikmed näevad privaatseid lõimi
     parent_group_members_can_see_private_threads_help: Luba %{parent} liikmetel selle grupi lõimi ja hääletusi näha, kuid mitte neis osaleda
     members_can_announce: Liikmed saavad teavitada kõiki grupis
-    members_can_announce_help: Luba liikmetel teavitada kõiki grupis lõimest või hääletusest
     members_can_add_members: Liikmed saavad liikmeid kutsuda
     members_can_add_members_help: Luba liikmetel kutsuda inimesi selle grupiga liituma
     members_can_add_guests: Liikmed saavad külalisi kutsuda
@@ -1908,6 +1908,7 @@ et:
     role_option_members: Kõik liikmed
     role_option_moderators: Moderaatorid ja grupi administraatorid
     role_option_admins: Ainult grupi administraatorid
+    members_can_announce_help: Luba liikmetel teavitada kõiki grupis lõimest või gruppi @mainides
   group_export_modal:
     title: Ekspordi grupi andmed
     body: |
@@ -2784,6 +2785,7 @@ et:
     voting_opens_at: See %{poll_type} avaneb hääletamiseks %{time}
     for_this_proposal_to_pass: 'Et see ettepanek vastu võetaks:'
     for_this_poll_type_to_be_valid: 'Et see %{poll_type} kehtiks:'
+    no_voters_yet: Sellele hääletusele (%{poll_type}) pole veel hääletajaid lisatud.
   poll_common_collapsed:
     by_who: 'autor: %{name}'
   poll_common_calendar_invite:
@@ -2838,6 +2840,10 @@ et:
     hide_results_until_closed:
       title: Peida tulemused sulgemiseni
       helptext_on: Ära näita, kuidas inimesed on hääletanud, enne hääletuse sulgemist
+    voter_audience_group: Kõik grupis
+    voter_audience_delegates: Delegaadid
+    voter_audience_none: Ainult valitud inimesed
+    voter_audience_hint: Eelvalitud jaotises „Halda hääletajaid”, kui alustad sellest mallist hääletust
   poll_common_close_form:
     title: Kas sulgeda %{poll_type} kohe?
     helptext: Kas oled kindel, et soovid sulgeda %{poll_type} varem ja jagada järeldust?
@@ -3092,6 +3098,11 @@ et:
     quorum_more_than: Üle
     quorum_vote_weight_placeholder_gt: Protsent hääleõiguslikust hääle kaalust (0–99)
     quorum_voters_placeholder_gt: Protsent hääleõiguslikest hääletajatest (0–99)
+    issue_votes_to_new_group_members: Anna hääl ka neile, kes liituvad selle grupiga hiljem
+    issue_votes_to_new_thread_members: Anna hääl ka neile, kes liituvad selle lõimega hiljem
+    new_group_members_receive_votes: Uued grupi liikmed saavad automaatselt hääle
+    new_thread_members_receive_votes: Uued lõime liikmed saavad automaatselt hääle
+    no_delegates_in_group_hint: Selle malli vaikevalik on delegaadid, kuid ühtegi selle grupi liiget pole veel delegaadiks märgitud.
   poll_proposal_form:
     start_header: Alusta ettepanekut
     edit_header: Muuda ettepanekut

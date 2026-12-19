@@ -26,7 +26,7 @@ vi.mock('@/shared/services/app_config', () => ({default: {
   pollTypes: {proposal: {}, stv: {}},
   templateSettings: {
     poll_template: ['poll_type', 'title', 'details', 'details_format', 'anonymous', 'weighted_voting',
-      'hide_results', 'specified_voters_only', 'quorum_pct', 'quorum_operator', 'stance_reason_required',
+      'hide_results', 'specified_voters_only', 'voter_audience', 'quorum_pct', 'quorum_operator', 'stance_reason_required',
       'notify_on_open', 'tags', 'poll_options', 'attachments_admin_only', 'stv_seats', 'stv_method', 'stv_quota'],
     poll_option: ['name', 'meaning', 'prompt', 'icon', 'priority', 'test_operator', 'test_percent', 'test_against', 'exclude_from_votes_cast']
   }

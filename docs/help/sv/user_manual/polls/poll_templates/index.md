@@ -10,7 +10,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
@@ -24,7 +24,7 @@ generated:
   voting-method: c107bbee95a5a73f
   example-title-details-and-tags: 11df059e8583597d
   response-options: 6ed4863f36fe86b0
-  duration-and-settings: a493966389dc2f6a
+  duration-and-settings: 0b245b3569af6944
   manage-the-template-list: e13999bd19011f62
   who-can-manage-templates: 12ac8de6d7c31643
 title: Omröstningsmallar
@@ -32,9 +32,11 @@ title_source: 114cca246e357304
 title_generated: 31e8655901d220f4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
+needs_review:
+  duration-and-settings: use "kvorum" instead of "quorum" for "quorum"
 ---
 
 <!-- translation-section: introduction -->
@@ -132,7 +134,9 @@ Definiera alternativen så att deltagarna kan skilja dem åt utan att gissa. Bet
 
 Ange en standardvaraktighet som passar de flesta användningar av mallen. Författaren kan ändra stängningstiden för en enskild omröstning.
 
-Andra standardinställningar styr resultatens synlighet, anonym röstning, [viktad röstning](../weighted_voting/), krav på anledning till rösten, påminnelser, kvorum och beteenden som är specifika för metoden. Se [Inställningar för förslag och omröstningar](../settings/) för mer information.
+Använd **Vem kan rösta?** för att välja vilken målgrupp som är förvald i [Hantera väljare](../manage_voters/) när någon startar en omröstning från den här mallen: **Alla i gruppen**, **Delegater** eller **Endast valda personer**.
+
+Andra standardinställningar styr resultatens synlighet, anonym röstning, [viktad röstning](../weighted_voting/), krav på anledning till rösten, påminnelser, [kvorum](../quorum/), [krav på röstandel](../vote_share_requirements/) och beteenden som är specifika för metoden. Se [Inställningar för förslag och omröstningar](../settings/) för mer information.
 
 <!-- translation-section: manage-the-template-list -->
 

@@ -1121,11 +1121,11 @@ class TopicService
     urls.compact.uniq
   end
 
-  def self.add_users(topic:, actor:, user_ids:, emails:, audience:)
+  def self.add_users(topic:, actor:, user_ids:, emails:, audience:, model: topic)
     users = UserInviter.where_or_create!(actor: actor,
                                          user_ids: user_ids,
                                          emails: emails,
-                                         model: topic,
+                                         model: model,
                                          audience: audience)
 
     add_readers(topic: topic, actor: actor, users: users)

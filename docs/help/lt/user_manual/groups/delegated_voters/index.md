@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: c736f55078f9ccd9
+  introduction: 5560d6742aab1ba8
 title: Deleguoti balsuotojai
 title_source: 71bebf9802e7d67d
 title_generated: 969c69f45d65d04b
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -25,12 +25,12 @@ Delegato statusą gali priskirti arba panaikinti tik grupės administratorius. G
 
 ![Veiksmas „Paskirti delegatu“ narių pasirinkimo įrankių juostoje](member_make_delegate.png)
 
-Norint sukurti apklausą arba pasiūlymą, kuriame gali balsuoti tik delegatai, apklausos nustatymuose pasirink **Tik pasirinkti žmonės**.
+Kad delegatai taptų numatytaisiais balsuotojais pasikartojančiam sprendimų priėmimo procesui, [apklausos šablone](/en/user_manual/polls/poll_templates) nustatyk **Kas gali balsuoti?** į **Delegatai**. Kaskart, kai kas nors pradeda balsavimą pagal tą šabloną, skiltyje **Tvarkyti balsuotojus** iš anksto pasirenkama **Grupės [grupės pavadinimas] delegatai**.
 
-![Nustatymas „Tik pasirinkti žmonės“ kuriant pasiūlymą](poll_invited_people_only.png)
+![Nustatymas „Kas gali balsuoti?“, parinktas kaip „Delegatai“ apklausos šablone](poll_invited_people_only.png)
 
-Renkantis, ką pakviesti balsuoti, pasirink **Grupės [grupės pavadinimas] delegatai**.
+Kuriant bet kurią atskirą apklausą, kai pradėjus apklausą atsidaro **Tvarkyti balsuotojus**, pašalink iš anksto pasirinktą grupės auditoriją ir pasirink **Grupės [grupės pavadinimas] delegatai**.
 
-![Parinktis „Grupės All Hands Sailing Club delegatai“ kvietimo balsuoti formoje](poll_invite_delegates_group.png)
+![Parinktis „Grupės All Hands Sailing Club delegatai“ skiltyje „Tvarkyti balsuotojus“](poll_invite_delegates_group.png)
 
 Norint peržiūrėti visus grupės delegatus, atidaryk skirtuką **Nariai** ir filtro meniu pasirink **Delegatai**.

@@ -1,10 +1,10 @@
 ---
 title: Modèles de sondage
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: 0a2ab7a142743e7e
   example-title-details-and-tags: acd0018624924a32
   response-options: 5f2c5d8ecc724304
-  duration-and-settings: c99bb395ff56e6bb
+  duration-and-settings: f12b03905c6a1cd4
   manage-the-template-list: 39810a037889eafd
   save-a-poll-as-a-template: 7226b25b0f17695f
   start-a-new-template: 9e2dcf4f154cb76f
@@ -132,7 +132,9 @@ Définissez les options pour que les participants puissent les distinguer sans a
 
 Définissez une durée par défaut adaptée à la plupart des utilisations du modèle. L’auteur peut modifier l’heure de clôture d’un vote particulier.
 
-D’autres paramètres par défaut déterminent la visibilité des résultats, le vote anonyme, le [vote pondéré](../weighted_voting/), l’obligation de fournir une raison du vote, les rappels, le quorum et le fonctionnement propre à chaque méthode. Consultez [Paramètres des propositions et des sondages](../settings/) pour en savoir plus.
+Utilisez **Qui peut voter ?** pour choisir quel public est présélectionné dans [Gérer les électeurs](../manage_voters/) chaque fois qu’une personne lance un vote à partir de ce modèle : **Tout le monde dans le groupe**, **Délégués** ou **Personnes sélectionnées uniquement**.
+
+D’autres paramètres par défaut déterminent la visibilité des résultats, le vote anonyme, le [vote pondéré](../weighted_voting/), l’obligation de fournir une raison du vote, les rappels, le [quorum](../quorum/), les [exigences de part des votes](../vote_share_requirements/) et le fonctionnement propre à chaque méthode. Consultez [Paramètres des propositions et des sondages](../settings/) pour en savoir plus.
 
 <!-- translation-section: manage-the-template-list -->
 

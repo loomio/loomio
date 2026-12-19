@@ -1,13 +1,13 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
@@ -15,13 +15,13 @@ sections:
   reopen: f80ab5f17351d679
 generated:
   introduction: 1c79730ef31e530e
-  invite-people-to-vote-in-a-poll: b12a013e50b94968
+  invite-people-to-vote-in-a-poll: fad7a7490105bb29
   choose-an-audience: 53c9319b6db7230e
   check-your-recipients: 9686674523eecf4b
   invite-guests-or-experts: 7e31985a432ee11a
-  send-the-invitations: 901d5a64aba8d8ad
+  send-the-invitations: d363cf3622ac05f4
   engage-people-while-a-poll-is-running: 5f41139b394172bb
-  add-voters-to-the-poll: 0bd385b43f248253
+  add-voters-to-the-poll: f3c8c1cf04077c76
   remove-people-from-the-poll: 07b647288b2f0199
   remind-people-to-vote: 28c75d6a66102766
   view-notification-history: 470c3c13c21e5f03
@@ -33,7 +33,7 @@ title_generated: 401fbabba5aca6af
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -50,7 +50,7 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 
 ## 투표 참여 초대
 
-**선택한 사람만**으로 투표를 시작하면 **투표자 관리** 창이 자동으로 열립니다. 투표에서 **투표자 관리**를 선택해 열 수도 있습니다.
+투표를 시작하거나 예약하면 **투표자 관리** 창이 자동으로 열리며, 템플릿의 기본 투표자 대상(그룹 또는 스레드, [대리 투표자](/en/user_manual/groups/delegated_voters), 또는 특정 사람을 직접 선택할 수 있도록 비워 둔 상태)이 미리 입력되어 있습니다. 투표자를 추가하지 않고 창을 닫으면 투표에 **투표자 관리**를 다시 열어 투표권을 부여하라는 안내가 표시됩니다. 투표에서 **투표자 관리**를 선택해 언제든지 열 수도 있습니다.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 
 ### 초대 보내기
 
-사람들에게 어떤 결정을 요청하는지 설명하는 메시지를 추가한 다음 **초대**를 선택하세요. 초대하는 사람들에게 알리려면 **알림 보내기**를 선택한 상태로 두고, 알림을 보내지 않고 투표자를 추가하려면 선택을 해제하세요.
+투표가 속한 그룹(다이렉트 스레드에서는 해당 스레드)을 선택하면 **나중에 이 그룹에 참여하는 사람에게도 투표권 부여**(또는 **이 스레드에 나중에 참여하는 사람**)가 기본적으로 선택되어 있어 앞으로 참여하는 멤버도 자동으로 투표권을 받습니다. 기준일이 있는 선거처럼 투표자 명부를 고정하려는 경우에는 이 선택을 해제하세요. 대리 투표자나 개별 사람을 초대할 때는 새 그룹 멤버에게 투표권이 자동으로 부여되지 않습니다.
 
-예약된 투표에서는 **투표자 추가**를 선택하세요. 투표가 시작되면 초대가 전달됩니다.
+사람들에게 어떤 결정을 요청하는지 설명하는 메시지를 추가한 다음 **초대**를 선택하세요. 초대하는 사람들에게 알리려면 **알림 보내기**를 선택한 상태로 두고, 알림을 보내지 않고 투표자를 추가하려면 선택을 해제하세요. 예를 들어 투표자에게 알리기 전에 [투표 가중치](/en/user_manual/polls/weighted_voting)를 조정하려는 경우에 유용합니다.
+
+예약된 투표(예약된 익명 투표 포함)에서는 시작 시간에 투표자에게 자동으로 알리려면 **투표 시작 시 투표자에게 알림**을 선택한 상태로 두고, 조용히 투표를 시작하려면 선택을 해제한 다음 **투표자 추가**를 선택하세요.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 
 ### 투표자 추가
 
-예약된 투표가 시작되기 전을 포함해 언제든지 **투표자 관리**를 다시 열어 사람들을 추가할 수 있습니다. 이 창에는 기존 투표자도 최근에 추가된 사람부터 표시됩니다. 이름을 입력해 사람을 찾거나, 목록이 길면 페이지 이동 버튼으로 살펴보세요.
+예약된 투표가 시작되기 전을 포함해 언제든지 **투표자 관리**를 다시 열어 사람들을 추가할 수 있습니다. 새 멤버에게 자동으로 투표권을 부여하는 설정이 켜져 있다면 여기에서 끌 수 있으며, 예약된 투표에서는 투표 시작 시 투표자에게 알림을 보낼지 여부도 변경할 수 있습니다. 이 창에는 기존 투표자도 최근에 추가된 사람부터 표시됩니다. 이름을 입력해 사람을 찾거나, 목록이 길면 페이지 이동 버튼으로 살펴보세요.
 
 <!-- translation-section: remove-people-from-the-poll -->
 

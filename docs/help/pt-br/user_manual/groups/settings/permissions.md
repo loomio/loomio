@@ -1,6 +1,6 @@
 ---
 title: Funções e permissões
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -11,7 +11,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: 8463175e575c7db0
@@ -19,7 +19,7 @@ generated:
   moderator: 99c8b85c206b7541
   member: 443fac6c32b3c514
   comparing-roles: 032fdbea88352883
-  group-permissions: aad73740bf3a0930
+  group-permissions: f74bbf8f1cb08245
   changing-roles: d97594b9d42c4327
 title_source: 17060310ffb1e91b
 title_generated: 109b33f75ba86155
@@ -82,7 +82,7 @@ Use **Quem pode convidar membros e aprovar pedidos** para escolher se convites e
 Outras permissões definem se os membros podem:
 
 - Convidar convidados
-- Enviar anúncios
+- Notificar todos no grupo sobre uma conversa ou ao usar `@mentioning` no grupo (autores de enquetes sempre podem convidar e notificar eleitores nas enquetes que iniciam)
 - Criar subgrupos
 - Iniciar e gerenciar discussões
 - Criar e gerenciar tags

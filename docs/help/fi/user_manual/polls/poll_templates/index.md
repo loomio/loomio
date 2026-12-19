@@ -1,10 +1,10 @@
 ---
 title: Kyselymallit
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: f9b84b65f73eceb3
   example-title-details-and-tags: ea5a7b3f71daa65b
   response-options: 9bc751d7bab092d2
-  duration-and-settings: 41b51cbecf6d7e8f
+  duration-and-settings: e24f0921abb45924
   manage-the-template-list: f75761fbd4a268e7
   save-a-poll-as-a-template: df9e3363939f1985
   start-a-new-template: 219de3fc439a9e59
@@ -134,7 +134,9 @@ Määritä vaihtoehdot niin, että osallistujat ymmärtävät niiden erot arvail
 
 Aseta oletuskesto, joka sopii mallin useimpiin käyttötarkoituksiin. Laatija voi muuttaa yksittäisen äänestyksen päättymisaikaa.
 
-Muilla oletusasetuksilla määritetään tulosten näkyvyys, anonyymi äänestys, [painotettu äänestys](../weighted_voting/), äänen perusteluvaatimukset, muistutukset, päätösvaltaisuus ja äänestystapakohtainen toiminta. Katso lisätietoja sivulta [Ehdotusten ja kyselyjen asetukset](../settings/).
+Valitse **Kuka voi äänestää?** -asetuksella, mikä yleisö esivalitaan kohdassa [Äänestäjien hallinta](../manage_voters/) aina, kun joku aloittaa äänestyksen tästä mallista: **Kaikki ryhmässä**, **Edustajat** tai **Vain valitut henkilöt**.
+
+Muilla oletusasetuksilla määritetään tulosten näkyvyys, anonyymi äänestys, [painotettu äänestys](../weighted_voting/), äänen perusteluvaatimukset, muistutukset, [päätösvaltaisuus](../quorum/), [ääniosuusvaatimukset](../vote_share_requirements/) ja äänestystapakohtainen toiminta. Katso lisätietoja sivulta [Ehdotusten ja kyselyjen asetukset](../settings/).
 
 <!-- translation-section: manage-the-template-list -->
 

@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 924fe0425374d128
+  introduction: 76a0392e32a8b4b2
 title: Delegerade väljare
 title_source: 71bebf9802e7d67d
 title_generated: 4b9a30a435facc00
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -25,12 +25,12 @@ Bara en gruppadmin kan tilldela eller ta bort delegatstatus. På fliken **Medlem
 
 ![Åtgärden Gör till delegat i verktygsfältet för medlemsval](member_make_delegate.png)
 
-För att skapa en omröstning eller ett förslag som bara delegater kan rösta på, välj **Endast utvalda personer** i omröstningens inställningar.
+För att göra delegater till standardväljare för en återkommande beslutsprocess ställer du in **Vem kan rösta?** på **Delegater** i en [omröstningsmall](/en/user_manual/polls/poll_templates). När någon startar en omröstning från den mallen är **Delegater för [gruppnamn]** förvalt i **Hantera väljare**.
 
-![Inställningen Endast utvalda personer när du startar ett förslag](poll_invited_people_only.png)
+![Vem kan rösta inställt på Delegater i en omröstningsmall](poll_invited_people_only.png)
 
-När du väljer vilka som ska bjudas in att rösta, välj **Delegater för [gruppnamn]**.
+För en enskild omröstning, när **Hantera väljare** öppnas efter att du har startat omröstningen, tar du bort den förvalda gruppen och väljer **Delegater för [gruppnamn]**.
 
-![Alternativet Delegater för All Hands Sailing Club i formuläret för att bjuda in till röstning](poll_invite_delegates_group.png)
+![Alternativet Delegater för All Hands Sailing Club i Hantera väljare](poll_invite_delegates_group.png)
 
 För att se alla delegater i en grupp, öppna fliken **Medlemmar** och välj **Delegater** i filtermenyn.

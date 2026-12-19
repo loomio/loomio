@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,17 +14,17 @@ generated:
   choose-an-audience: 1c512f5549bc62e7
   check-your-recipients: 18cbfb1feb799791
   invite-by-name-or-email: 4e03ee6244e02250
-  guest-access: 86875b8207ecf0e4
+  guest-access: 8437306844b1e539
   send-invitations-and-notifications: 81f3388accba3f38
   manage-thread-members: 7dc9d2446b78c792
 title: Inimeste kutsumine
 title_source: b926eb8921d85971
 title_generated: bef923b0bdfba4b0
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -94,7 +94,7 @@ Sisesta inimese nimi ja vali ta loendist või sisesta e-posti aadress, et kutsud
 
 Külalised saavad lõime lugeda, sealhulgas varasemaid kommentaare, ning postitada kommentaare ja vastuseid. Kellegi lõime kutsumine ei tee temast grupi liiget ega anna talle ligipääsu grupi teistele privaatsetele aruteludele.
 
-Külalised saavad hääletada hääletustes, mille seadeks on **Kõik lõimes olijad**. Hääletuste puhul, mille seadeks on **Ainult valitud inimesed**, lisa nad eraldi jaotises [Hääletajate haldamine](/en/user_manual/polls/manage_voters).
+Külalised saavad automaatselt hääle avatud hääletustes, mis on seadistatud andma hääli uutele lõime liikmetele. Teiste hääletuste puhul lisa nad eraldi jaotises [Hääletajate haldamine](/en/user_manual/polls/manage_voters).
 
 Grupi administraatorid saavad külalisi kutsuda, kui grupi pakett toetab külaliste ligipääsu. Ka grupi liikmed saavad külalisi kutsuda, kui grupp seda lubab. Vaata [Grupi õigused](/en/user_manual/groups/settings/permissions).
 

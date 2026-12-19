@@ -368,6 +368,7 @@ he:
       save_as_template: שמירה כתבנית
       undo: ביטול פעולה
       dismiss: דחייה
+      select: בחירה
     formatting_help:
       label: פורמט
       title: למד איך להשתמש בMarkdown כדי לסגנן את הטקסט שלך
@@ -1534,7 +1535,6 @@ he:
     parent_group_members_can_see_private_threads: חברי קבוצת האם יכולים לראות שרשורים פרטיים
     parent_group_members_can_see_private_threads_help: לאפשר לחברי %{parent} לראות שרשורים וסקרים בקבוצה זו, אך לא להשתתף בהם
     members_can_announce: חברים יכולים להודיע לכולם בקבוצה
-    members_can_announce_help: אפשר לחברים להודיע לכולם בקבוצה על שרשור או סקר
     members_can_add_members: חברים יכולים להזמין חברים
     members_can_add_members_help: אפשר לחברים להזמין אנשים להצטרף לקבוצה זו
     members_can_add_guests: חברים יכולים להזמין אורחים
@@ -1594,6 +1594,7 @@ he:
     role_option_moderators: מודרטורים ומנהלי קבוצה
     role_option_admins: מנהלי קבוצה בלבד
     who_can_add_members_help: בחירה אילו תפקידים יכולים להזמין אנשים להצטרף לקבוצה זו ולבדוק בקשות הצטרפות. מודרטורים עם הרשאה זו יכולים גם להסיר חברים רגילים.
+    members_can_announce_help: לאפשר לחברים ליידע את כולם בקבוצה על שרשור או באמצעות אזכור הקבוצה עם @
   group_export_modal:
     title: יצוא נתונים מהקבוצה
     body: |
@@ -2409,6 +2410,7 @@ he:
     legacy_vote_reasons_description: נימוקים מהצבעות שניתנו באמצעות פורמט ההצבעה האנונימי הישן מוצגים כטקסט רגיל
     anonymous_voting_participant_notice: ההצבעה אנונימית. לא ניתן לעיין או לשנות את הצבעתך לאחר הגשתה. התוצאות אינן זמינות עד לסיום ההצבעה.
     votes_have_different_weights: לקולות בסקר זה יש משקלים שונים, כך שחלקם נחשבים יותר מאחרים.
+    no_voters_yet: עדיין לא נוספו מצביעים ל-%{poll_type} הזה.
   poll_common_collapsed:
     by_who: על פי %{name}
   poll_common_calendar_invite:
@@ -3008,6 +3010,10 @@ he:
     short_reason_can_be_helpful: נימוקים קצרים להצבעה קלים יותר להבנה. אוסף של נימוקים תמציתיים הוא משאב מצוין לקבלת החלטה.
     shuffle_options: אפשרויות ערבוב
     selected_people_only: אנשים נבחרים בלבד
+    voter_audience_group: כל מי שנמצא בקבוצה
+    voter_audience_delegates: נציגים
+    voter_audience_none: רק אנשים נבחרים
+    voter_audience_hint: נבחר מראש בניהול מצביעים בעת פתיחת סקר מתבנית זו
   poll_common_form:
     quorum: מִניָן
     participation_quorum: מניין ההשתתפות
@@ -3166,6 +3172,11 @@ he:
     quorum_more_than: מעל
     quorum_vote_weight_placeholder_gt: אחוז ממשקל ההצבעה של בעלי זכות ההצבעה (0–99)
     quorum_voters_placeholder_gt: אחוז מהמצביעים בעלי זכות ההצבעה (0–99)
+    issue_votes_to_new_group_members: לתת זכות הצבעה גם למי שיצטרפו לקבוצה זו בהמשך
+    issue_votes_to_new_thread_members: לתת זכות הצבעה גם למי שיצטרפו לשרשור זה בהמשך
+    new_group_members_receive_votes: חברי קבוצה חדשים מקבלים זכות הצבעה באופן אוטומטי
+    new_thread_members_receive_votes: חברי שרשור חדשים מקבלים זכות הצבעה באופן אוטומטי
+    no_delegates_in_group_hint: ברירת המחדל של תבנית זו היא נציגים, אך עדיין אין חברים בקבוצה זו המסומנים כנציגים.
   poll_receipts_page:
     participation_status_requires_min_votes: זה מראה מי היה זכאי להצביע. האם כל אדם הצביע מוצג רק לאחר שלפחות %{count} אנשים הצביעו.
     see_votes_if_quorum_reached: אם ההצבעה נסגרה והושג המניין החוקי, תראו מי הצביע.

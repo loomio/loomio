@@ -1,10 +1,10 @@
 ---
 title: Peilingsjablonen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: be352deb14e23467
   example-title-details-and-tags: d69b0bf54ef53d5f
   response-options: 632d664cf213461f
-  duration-and-settings: '02645689cef4ed03'
+  duration-and-settings: f9d8ece2cfde071a
   manage-the-template-list: 6ad5fa4583998407
   save-a-poll-as-a-template: 40bae5444faef4e2
   start-a-new-template: 89e7b3e9037fc717
@@ -132,7 +132,9 @@ Formuleer opties zodat deelnemers het verschil ertussen kunnen zien zonder te ho
 
 Stel een standaardduur in die geschikt is voor de meeste toepassingen van het sjabloon. De maker kan het sluitingstijdstip voor een afzonderlijke stemming aanpassen.
 
-Andere standaardinstellingen bepalen of resultaten zichtbaar zijn, of mensen anoniem stemmen, of [gewogen stemmen](../weighted_voting/) wordt gebruikt, of een reden bij een stem verplicht is, welke herinneringen worden verstuurd, welk quorum geldt en hoe de gekozen methode werkt. Zie [Instellingen voor voorstellen en peilingen](../settings/) voor meer informatie.
+Gebruik **Wie mag stemmen?** om te kiezen welke groep kiezers vooraf is geselecteerd in [Kiezers beheren](../manage_voters/) wanneer iemand een stemming start vanuit dit sjabloon: **Iedereen in de groep**, **Afgevaardigden** of **Alleen geselecteerde mensen**.
+
+Andere standaardinstellingen bepalen of resultaten zichtbaar zijn, of mensen anoniem stemmen, of [gewogen stemmen](../weighted_voting/) wordt gebruikt, of een reden bij een stem verplicht is, welke herinneringen worden verstuurd, welk [quorum](../quorum/) geldt, welke [eisen voor het stemmenaandeel](../vote_share_requirements/) gelden en hoe de gekozen methode werkt. Zie [Instellingen voor voorstellen en peilingen](../settings/) voor meer informatie.
 
 <!-- translation-section: manage-the-template-list -->
 

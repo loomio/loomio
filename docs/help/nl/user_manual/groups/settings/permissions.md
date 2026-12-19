@@ -1,6 +1,6 @@
 ---
 title: Rollen en toestemmingen
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -11,7 +11,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: 6a2be2f573ffe54f
@@ -19,7 +19,7 @@ generated:
   moderator: a8ab4c087325b222
   member: c8ee9c9b0dce49fa
   comparing-roles: 93e4fd0f165d3d4d
-  group-permissions: 389c56c4b07faf7d
+  group-permissions: 4a7883db63b54e2b
   changing-roles: eace1e8769083c56
 title_source: 17060310ffb1e91b
 title_generated: '083ce350332dd2ab'
@@ -82,7 +82,7 @@ Gebruik **Wie kan leden uitnodigen en verzoeken goedkeuren** om te kiezen of uit
 Andere toestemmingen bepalen of leden:
 
 - Gasten kunnen uitnodigen
-- Aankondigingen kunnen versturen
+- Iedereen in de groep een melding kunnen sturen over een thread of via `@mentioning` van de groep (makers van peilingen kunnen altijd kiezers uitnodigen en een melding sturen voor peilingen die ze starten)
 - Subgroepen kunnen maken
 - Discussies kunnen starten en beheren
 - Labels kunnen maken en beheren

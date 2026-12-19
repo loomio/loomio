@@ -1,14 +1,14 @@
 ---
 title: Delegati con diritto di voto
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 4a34f62764dbe8a5
+  introduction: 385369830a9659b6
 title_source: 71bebf9802e7d67d
 title_generated: d7fe219b55c6c09c
 ---
@@ -25,12 +25,12 @@ Solo un amministratore del gruppo può assegnare o revocare lo stato di delegato
 
 ![Azione Rendi delegato nella barra degli strumenti di selezione dei membri](member_make_delegate.png)
 
-Per creare un sondaggio o una proposta in cui possono votare solo i delegati, seleziona **Solo persone selezionate** nelle impostazioni del sondaggio.
+Per rendere i delegati gli elettori predefiniti per un processo decisionale ricorrente, imposta **Chi può votare?** su **Delegati** in un [modello di sondaggio](/en/user_manual/polls/poll_templates). Ogni volta che qualcuno avvia un voto da quel modello, **Delegati di [nome del gruppo]** è preselezionato in **Gestisci gli elettori**.
 
-![Impostazione Solo persone selezionate quando si avvia una proposta](poll_invited_people_only.png)
+![Chi può votare impostato su Delegati in un modello di sondaggio](poll_invited_people_only.png)
 
-Quando scegli chi invitare a votare, seleziona **Delegati di [nome del gruppo]**.
+Per ogni singolo sondaggio, quando si apre **Gestisci gli elettori** dopo aver avviato il sondaggio, rimuovi il gruppo preselezionato e seleziona **Delegati di [nome del gruppo]**.
 
-![Opzione Delegati di All Hands Sailing Club nel modulo di invito al voto](poll_invite_delegates_group.png)
+![Opzione Delegati di All Hands Sailing Club in Gestisci gli elettori](poll_invite_delegates_group.png)
 
 Per vedere tutti i delegati di un gruppo, apri la scheda **Membri** e seleziona **Delegati** dal menu dei filtri.

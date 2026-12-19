@@ -29,12 +29,19 @@ function onSelectClick(event) {
   if (!selectable) { return; }
   emit('toggle-select', poll, event);
 }
+
+function onRowClick(event) {
+  if (!selectable || !selectionMode) { return; }
+  emit('toggle-select', poll, event);
+}
 </script>
 
 <template lang="pug">
 v-list-item.poll-common-preview(
-  :to="link"
-  :class="{ 'poll-common-preview--selected': selected }"
+  :to="selectionMode ? undefined : link"
+  :link="selectable && selectionMode ? true : undefined"
+  :class="{ 'poll-common-preview--selected': selected, 'poll-common-preview--selecting': selectable && selectionMode }"
+  @click="onRowClick"
 )
   template(v-slot:prepend)
     .poll-common-preview__prepend(
@@ -50,6 +57,7 @@ v-list-item.poll-common-preview(
       v-checkbox-btn.poll-common-preview__checkbox(
         v-if="selectionMode"
         inline
+        density="comfortable"
         :model-value="selected"
         readonly
         tabindex="-1"
@@ -59,7 +67,7 @@ v-list-item.poll-common-preview(
           v-avatar(:size="36" style="overflow: visible")
             poll-common-icon-panel(:poll="poll" show-my-stance :size="36")
         .poll-common-preview__hover-check(aria-hidden="true")
-          v-checkbox-btn(inline :model-value="false" readonly tabindex="-1")
+          v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
     v-avatar(v-else :size="36" style="overflow: visible")
       poll-common-icon-panel(:poll="poll" show-my-stance :size="36")
 
@@ -76,7 +84,12 @@ v-list-item.poll-common-preview(
     span.poll-common-preview__mobile-time.d-inline-flex.d-sm-none.align-center.ga-1
       span.poll-common-preview__dot(aria-hidden="true") ·
       poll-common-closing-at(:poll="poll" approximate)
-    span.poll-common-preview__needs-vote-dot.d-inline-block.d-sm-none(v-if="needsVote" aria-hidden="true")
+    v-chip.poll-common-preview__needs-vote-mobile.d-inline-flex.d-sm-none(
+      v-if="needsVote"
+      size="x-small"
+      color="primary"
+      variant="tonal"
+    ) {{ t('poll_common.vote') }}
     tags-display.poll-common-preview__tags(
       v-if="poll.topic() && poll.topic().tags && poll.topic().tags.length"
       :tags="poll.topic().tags"
@@ -86,8 +99,13 @@ v-list-item.poll-common-preview(
 
   template(v-slot:append)
     .poll-common-preview__append.d-none.d-sm-flex.align-center.ga-3.ml-3
-      span.poll-common-preview__needs-vote-dot(v-if="needsVote" aria-hidden="true")
-      .poll-common-preview__time.text-body-small
+      v-chip.poll-common-preview__needs-vote(
+        v-if="needsVote"
+        size="x-small"
+        color="primary"
+        variant="tonal"
+      ) {{ t('poll_common.vote') }}
+      .poll-common-preview__time.text-body-small.text-medium-emphasis
         poll-common-closing-at(:poll="poll" approximate)
 </template>
 
@@ -117,6 +135,10 @@ v-list-item.poll-common-preview(
 
 .poll-common-preview--selected {
   background-color: rgba(var(--v-theme-primary), 0.08);
+}
+
+.poll-common-preview--selecting .poll-common-preview__tags {
+  pointer-events: none;
 }
 
 .poll-common-preview__prepend {
@@ -152,11 +174,12 @@ v-list-item.poll-common-preview(
   white-space: normal !important;
   line-height: 1.35;
   font-weight: 400;
-  color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity));
+  color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity));
 }
 
 .poll-common-preview__title--needs-vote {
   font-weight: 500;
+  color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity));
 }
 
 .poll-common-preview__meta-row {
@@ -186,12 +209,9 @@ v-list-item.poll-common-preview(
   flex-shrink: 0;
 }
 
-.poll-common-preview__needs-vote-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: rgb(var(--v-theme-primary));
-  flex-shrink: 0;
+.poll-common-preview__needs-vote,
+.poll-common-preview__needs-vote-mobile {
+  font-weight: 600;
 }
 
 .poll-common-preview__time {

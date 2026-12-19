@@ -30,10 +30,13 @@ const loader = ref(null);
 const searchResults = ref([]);
 const searching = ref(false);
 const searchOpen = ref(Boolean(route.query.q));
+const selecting = ref(false);
+const batchBarTarget = ref(null);
 let searchRequestId = 0;
 
 const searchQuery = computed(() => (route.query.q || '').toString().trim());
 const isSearching = computed(() => searchQuery.value.length > 0);
+watch(isSearching, (val) => { if (val) { selecting.value = false; } });
 const searchType = computed(() => (['Discussion', 'Comment', 'Poll', 'Stance', 'Outcome'].includes(route.query.type) ? route.query.type : null));
 const page = computed({
   get: () => Math.max(1, parseInt(route.query.page, 10) || 1),
@@ -234,52 +237,61 @@ watch(() => [user.id, route.query.q, route.query.type, route.query.group_id, rou
 
 <template lang="pug">
 .user-threads-panel
-  .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
-    user-groups-filter-menu(
-      :groups="groups"
-      :selected="isDirectFilter ? 'direct' : selectedGroupId"
-      :show-direct="isLoggedIn"
-      @select="selectGroup"
-    )
-    v-menu(v-if="!isSearching")
-      template(v-slot:activator="{ props }")
-        v-btn.discussions-panel__filters.text-medium-emphasis(v-bind="props" variant="tonal")
-          span {{ t(filterName(lockFilter)) }}
-          common-icon(name="mdi-menu-down")
-      v-list(density="compact")
-        v-list-item.discussions-panel__filters-all(:active="lockFilter === 'all'" @click="routeQuery({t: 'all', page: null})")
-          v-list-item-title {{ t('discussions_panel.all') }}
-        v-list-item.discussions-panel__filters-locked(:active="lockFilter === 'locked'" @click="routeQuery({t: 'locked', page: null})")
-          v-list-item-title {{ t('discussions_panel.locked') }}
-        v-list-item.discussions-panel__filters-unlocked(:active="!lockFilter" @click="routeQuery({t: null, page: null})")
-          v-list-item-title {{ t('discussions_panel.unlocked') }}
+  .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2(
+    :class="{ 'list-toolbar--selecting': selecting, 'list-toolbar--aligned': !selecting && isLoggedIn && !isSearching && !searchOpen && topics.length }"
+  )
+    .list-toolbar__batch(v-show="selecting" ref="batchBarTarget")
+    template(v-if="!selecting")
+      batch-select-button.discussions-panel__select-toggle(
+        v-if="isLoggedIn && !isSearching && !searchOpen && topics.length"
+        @click="selecting = true"
+      )
+      .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
+        user-groups-filter-menu(
+          :groups="groups"
+          :selected="isDirectFilter ? 'direct' : selectedGroupId"
+          :show-direct="isLoggedIn"
+          @select="selectGroup"
+        )
+        v-menu(v-if="!isSearching")
+          template(v-slot:activator="{ props }")
+            v-btn.discussions-panel__filters.text-medium-emphasis(v-bind="props" variant="tonal")
+              span {{ t(filterName(lockFilter)) }}
+              common-icon(name="mdi-menu-down")
+          v-list(density="compact")
+            v-list-item.discussions-panel__filters-all(:active="lockFilter === 'all'" @click="routeQuery({t: 'all', page: null})")
+              v-list-item-title {{ t('discussions_panel.all') }}
+            v-list-item.discussions-panel__filters-locked(:active="lockFilter === 'locked'" @click="routeQuery({t: 'locked', page: null})")
+              v-list-item-title {{ t('discussions_panel.locked') }}
+            v-list-item.discussions-panel__filters-unlocked(:active="!lockFilter" @click="routeQuery({t: null, page: null})")
+              v-list-item-title {{ t('discussions_panel.unlocked') }}
 
-    v-btn.discussions-panel__unread-toggle(
-      v-if="isLoggedIn && !isSearching"
-      variant="tonal"
-      :color="isUnreadFilter ? 'primary' : undefined"
-      :class="{ 'text-medium-emphasis': !isUnreadFilter }"
-      :aria-pressed="isUnreadFilter"
-      @click="toggleUnread"
-    )
-      common-icon.mr-1(v-if="isUnreadFilter" name="mdi-check" size="small" color="currentColor")
-      span {{ t('common.unread') }}
+        v-btn.discussions-panel__unread-toggle(
+          v-if="isLoggedIn && !isSearching"
+          variant="tonal"
+          :color="isUnreadFilter ? 'primary' : undefined"
+          :class="{ 'text-medium-emphasis': !isUnreadFilter }"
+          :aria-pressed="isUnreadFilter"
+          @click="toggleUnread"
+        )
+          common-icon.mr-1(v-if="isUnreadFilter" name="mdi-check" size="small" color="currentColor")
+          span {{ t('common.unread') }}
 
-    tags-filter-menu(:group="selectedGroup" :groups="groups" :selected-tag="route.query.tag" @select="selectTag")
+        tags-filter-menu(:group="selectedGroup" :groups="groups" :selected-tag="route.query.tag" @select="selectTag")
 
-    search-type-filter-menu(v-if="isSearching" :model-value="searchType" @update:model-value="selectSearchType")
+        search-type-filter-menu(v-if="isSearching" :model-value="searchType" @update:model-value="selectSearchType")
 
-    inline-search(v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
+        inline-search(v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
 
-    v-spacer(v-if="!searchOpen")
+        v-spacer(v-if="!searchOpen")
 
-    v-btn.discussions-panel__new-topic-button(
-      v-if="canStartThread && !searchOpen"
-      :to="newThreadRoute"
-      variant="elevated"
-      color="primary"
-    )
-      span {{ isSelf ? t('discussions_panel.new_thread') : t('user_page.message_user', { name: user.firstName() }) }}
+        v-btn.discussions-panel__new-topic-button(
+          v-if="canStartThread && !searchOpen"
+          :to="newThreadRoute"
+          variant="elevated"
+          color="primary"
+        )
+          span {{ isSelf ? t('discussions_panel.new_thread') : t('user_page.message_user', { name: user.firstName() }) }}
 
   v-card.discussions-panel(variant="flat")
     .discussions-panel__content
@@ -298,6 +310,8 @@ watch(() => [user.id, route.query.q, route.query.type, route.query.group_id, rou
           p.text-medium-emphasis.mb-0(v-else) {{ t('user_page.no_threads') }}
         .discussions-panel__list.topic-preview-collection__container(v-if="topics.length")
           topic-preview-list(
+            v-model:selecting="selecting"
+            :toolbar-target="batchBarTarget"
             :topics="topics"
             :total="loader?.total || topics.length"
             :show-group-name="true"

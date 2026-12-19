@@ -368,6 +368,7 @@ pl:
       save_as_template: Zapisz jako szablon
       undo: Cofnij
       dismiss: Odrzuć
+      select: Wybierz
     formatting_help:
       label: Formatowanie
       title: Naucz się używać Markdown, by sformatować swój tekst
@@ -1536,7 +1537,6 @@ pl:
     parent_group_members_can_see_private_threads: Członkowie grupy nadrzędnej mogą widzieć prywatne wątki
     parent_group_members_can_see_private_threads_help: Pozwól członkom grupy %{parent} przeglądać wątki i ankiety w tej grupie, ale bez możliwości udziału
     members_can_announce: Członkowie mogą powiadomić wszystkich w grupie
-    members_can_announce_help: Zezwalaj członkom na powiadamianie wszystkich członków grupy o wątku lub ankiecie
     members_can_add_members: Członkowie mogą zapraszać członków
     members_can_add_members_help: Zezwalaj członkom na zapraszanie osób do dołączenia do tej grupy
     members_can_add_guests: Członkowie mogą zapraszać gości
@@ -1596,6 +1596,7 @@ pl:
     role_option_members: Wszyscy członkowie
     role_option_moderators: Moderatorzy i administratorzy grupy
     role_option_admins: Tylko administratorzy grupy
+    members_can_announce_help: Pozwól członkom powiadamiać wszystkich w grupie o wątku lub przez @wzmiankę o grupie
   group_export_modal:
     title: Eksportuj dane grupy
     body: |
@@ -2415,6 +2416,7 @@ pl:
     legacy_vote_reasons_description: Powody głosowania w tradycyjnym, anonimowym formacie są wyświetlane w postaci zwykłego tekstu
     anonymous_voting_participant_notice: Głosowanie jest anonimowe. Po oddaniu głosu nie można go przejrzeć ani zmienić. Wyniki będą dostępne dopiero po zakończeniu głosowania.
     votes_have_different_weights: Głosy w tej ankiecie mają różną wagę, dlatego niektóre liczą się bardziej niż inne.
+    no_voters_yet: Do tej ankiety %{poll_type} nie dodano jeszcze głosujących.
   poll_common_collapsed:
     by_who: przez %{name}
   poll_common_calendar_invite:
@@ -3016,6 +3018,10 @@ pl:
     short_reason_can_be_helpful: Krótkie uzasadnienia głosowania są łatwiejsze do zrozumienia. Zbiór zwięzłych uzasadnień to doskonałe źródło informacji pomocne w podejmowaniu decyzji.
     shuffle_options: Opcje losowania
     selected_people_only: Tylko wybrane osoby
+    voter_audience_group: Każdy w grupie
+    voter_audience_delegates: Delegaci
+    voter_audience_none: Tylko wybrane osoby
+    voter_audience_hint: Wstępnie wybrane w „Zarządzaj głosującymi” przy rozpoczynaniu ankiety z tego szablonu
   poll_common_form:
     quorum: Kworum
     participation_quorum: Kworum uczestnictwa
@@ -3174,6 +3180,11 @@ pl:
     quorum_more_than: Ponad
     quorum_vote_weight_placeholder_gt: Procent wagi głosów uprawnionych głosujących (0–99)
     quorum_voters_placeholder_gt: Procent uprawnionych głosujących (0–99)
+    issue_votes_to_new_group_members: Przyznaj głosy również osobom, które dołączą do tej grupy później
+    issue_votes_to_new_thread_members: Przyznaj głosy również osobom, które dołączą do tego wątku później
+    new_group_members_receive_votes: Nowi członkowie grupy automatycznie otrzymują głos
+    new_thread_members_receive_votes: Nowi członkowie wątku automatycznie otrzymują głos
+    no_delegates_in_group_hint: Ten szablon domyślnie wybiera delegatów, ale żaden członek tej grupy nie jest jeszcze oznaczony jako delegat.
   poll_receipts_page:
     participation_status_requires_min_votes: Pokazuje, kto był uprawniony do głosowania. Informacja o tym, czy poszczególne osoby zagłosowały, jest wyświetlana tylko wtedy, gdy zagłosowały co najmniej %{count} osoby.
     see_votes_if_quorum_reached: Jeśli głosowanie zostało zamknięte i osiągnięto kworum, zobaczysz, kto oddał głos.

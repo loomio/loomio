@@ -220,6 +220,42 @@ describe('PollCommonPreview and PollPreviewList', () => {
       expect.objectContaining({ onComplete: expect.any(Function) })
     );
   });
+
+  it('shows a Vote chip only for polls that need a vote', () => {
+    const unvoted = makePoll({ id: 1, iCanVote: () => true, iHaveVoted: () => false });
+    const voted = makePoll({ id: 2, iCanVote: () => true, iHaveVoted: () => true });
+
+    wrapper = mount(PollPreviewList, {
+      props: { polls: [unvoted, voted], total: 2 },
+      global: { plugins: [vuetify, i18n], components: { PollCommonPreview }, stubs }
+    });
+
+    const rows = wrapper.findAll('.poll-common-preview');
+    expect(rows[0].find('.poll-common-preview__needs-vote').text()).toContain('Vote');
+    expect(rows[1].find('.poll-common-preview__needs-vote').exists()).toBe(false);
+  });
+
+  it('supports toggling selection mode externally via v-model:selecting', async () => {
+    const p1 = makePoll({ id: 1 });
+    const p2 = makePoll({ id: 2 });
+
+    wrapper = mount(PollPreviewList, {
+      props: { polls: [p1, p2], total: 2, selecting: true },
+      global: { plugins: [vuetify, i18n], components: { PollCommonPreview }, stubs }
+    });
+
+    expect(wrapper.find('.poll-batch-bar').exists()).toBe(true);
+    expect(wrapper.find('.poll-batch-bar__count').text()).toContain('0 selected');
+    expect(wrapper.findAll('.poll-common-preview__checkbox').length).toBe(2);
+
+    const rows = wrapper.findAll('.poll-common-preview');
+    expect(rows[0].attributes('href')).toBeUndefined();
+    await rows[0].trigger('click');
+    expect(wrapper.find('.poll-batch-bar__count').text()).toContain('1 selected');
+
+    await wrapper.find('.poll-batch-bar__clear').trigger('click');
+    expect(wrapper.emitted('update:selecting')?.at(-1)).toEqual([false]);
+  });
 });
 
 describe('BatchPollRemindForm', () => {

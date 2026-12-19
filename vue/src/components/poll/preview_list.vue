@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, onBeforeUnmount, onMounted, ref, toRef } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref, toRef, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import Session from '@/shared/services/session';
 import EventBus from '@/shared/services/event_bus';
@@ -14,10 +14,12 @@ const props = defineProps({
   displayGroupName: { type: Boolean, default: false },
   fullName: { type: Boolean, default: false },
   filterParams: { type: Object, default: null },
-  scopeLabel: { type: String, default: '' }
+  scopeLabel: { type: String, default: '' },
+  selecting: { type: Boolean, default: false },
+  toolbarTarget: { type: Object, default: null }
 });
 
-const emit = defineEmits(['refresh']);
+const emit = defineEmits(['refresh', 'update:selecting']);
 const { t } = useI18n();
 const busy = ref(false);
 
@@ -36,6 +38,7 @@ const {
   effectiveCount,
   canSelectAllMatching,
   isSelected,
+  setSelecting,
   toggle,
   togglePage,
   confirmSelectAllMatching,
@@ -48,6 +51,18 @@ const {
   scopeKey,
   idParamKey: 'poll_ids',
   excludedParamKey: 'excluded_poll_ids'
+});
+
+watch(() => props.selecting, (val) => {
+  if (val !== selectionMode.value) {
+    setSelecting(val);
+  }
+}, { immediate: true });
+
+watch(selectionMode, (val) => {
+  if (val !== props.selecting) {
+    emit('update:selecting', val);
+  }
 });
 
 const effectiveScopeLabel = computed(() => props.scopeLabel || t('batch_polls.matching_polls'));
@@ -168,57 +183,47 @@ onBeforeUnmount(() => {
 
 <template lang="pug">
 .poll-preview-list
-  .poll-batch-bar.d-flex.align-center.flex-wrap.ga-1.px-4.py-1(v-if="isSignedIn && selectionMode")
-    v-checkbox-btn.poll-batch-bar__select-all(
-      inline
-      :model-value="allPageSelected || selectAllMatching"
+  Teleport(:to="toolbarTarget" :disabled="!toolbarTarget")
+    batch-bar(
+      v-if="isSignedIn && selectionMode"
+      prefix="poll-batch-bar"
+      :count="effectiveCount"
+      :all-selected="allPageSelected || selectAllMatching"
       :indeterminate="somePageSelected && !selectAllMatching"
-      :aria-label="t('batch_topics.select_all_on_page')"
-      @click="togglePage"
+      :inline="!toolbarTarget"
+      @toggle-all="togglePage"
+      @clear="clear"
     )
-    span.poll-batch-bar__count.text-body-medium.font-weight-medium.ml-2.mr-2
-      | {{ t('batch_topics.selected_count', { count: effectiveCount }) }}
+      v-btn.poll-batch-bar__remind(
+        v-if="canRemind"
+        size="small"
+        variant="text"
+        :disabled="busy"
+        @click="openBatchRemind"
+      )
+        common-icon.mr-1(name="mdi-bell-ring-outline" size="small" color="currentColor")
+        span {{ t('batch_polls.remind') }}
 
-    v-btn.poll-batch-bar__remind(
-      v-if="canRemind"
-      size="small"
-      variant="text"
-      :disabled="busy"
-      @click="openBatchRemind"
-    )
-      common-icon.mr-1(name="mdi-bell-ring-outline" size="small" color="currentColor")
-      span {{ t('batch_polls.remind') }}
+      v-btn.poll-batch-bar__close(
+        v-if="canClose"
+        size="small"
+        variant="text"
+        :disabled="busy"
+        @click="openBatchClose"
+      )
+        common-icon.mr-1(name="mdi-check-circle" size="small" color="currentColor")
+        span {{ t('batch_polls.close') }}
 
-    v-btn.poll-batch-bar__close(
-      v-if="canClose"
-      size="small"
-      variant="text"
-      :disabled="busy"
-      @click="openBatchClose"
-    )
-      common-icon.mr-1(name="mdi-check-circle" size="small" color="currentColor")
-      span {{ t('batch_polls.close') }}
-
-    v-btn.poll-batch-bar__discard(
-      v-if="canDiscard"
-      size="small"
-      variant="text"
-      color="error"
-      :disabled="busy"
-      @click="openBatchDiscard"
-    )
-      common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
-      span {{ t('batch_polls.delete') }}
-
-    v-spacer
-    v-btn.poll-batch-bar__clear(
-      icon
-      size="small"
-      variant="text"
-      :aria-label="t('batch_topics.clear_selection')"
-      @click="clear"
-    )
-      common-icon(name="mdi-close")
+      v-btn.poll-batch-bar__discard(
+        v-if="canDiscard"
+        size="small"
+        variant="text"
+        color="error"
+        :disabled="busy"
+        @click="openBatchDiscard"
+      )
+        common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
+        span {{ t('batch_polls.delete') }}
 
   .poll-batch-banner.d-flex.align-center.justify-center.flex-wrap.ga-2.px-4.py-2(
     v-if="isSignedIn && (canSelectAllMatching || selectAllMatching)"
@@ -256,20 +261,6 @@ onBeforeUnmount(() => {
 </template>
 
 <style>
-.poll-batch-bar {
-  position: sticky;
-  top: 64px;
-  z-index: 2;
-  background-color: rgb(var(--v-theme-surface));
-  border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
-}
-
-.poll-batch-bar__select-all {
-  flex: 0 0 auto;
-  width: 36px;
-  justify-content: center;
-}
-
 .poll-batch-banner {
   background-color: rgba(var(--v-theme-primary), 0.06);
   border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));

@@ -777,7 +777,7 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
     assert_equal 1, JSON.parse(response.body)['count']
   end
 
-  test "poll create with topic audience requires group notification permission" do
+  test "poll create with topic audience allows poll author even when members_can_announce is false" do
     poll = create_test_poll
     @group.update!(members_can_announce: false)
     Membership.find_by!(user_id: @admin.id, group_id: @group.id).update!(admin: false)
@@ -788,10 +788,10 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
       include_actor: '1'
     }
 
-    assert_response :forbidden
+    assert_response :success
   end
 
-  test "poll create with topic audience permits a group member who can notify the group" do
+  test "poll create rejects a regular member who cannot manage the poll even when members_can_announce is true" do
     poll = create_test_poll
     @group.update!(members_can_announce: true)
     sign_in users(:user)
@@ -802,7 +802,7 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
       include_actor: '1'
     }
 
-    assert_response :success
+    assert_response :forbidden
   end
 
   test "poll create supports topic audience" do
@@ -926,14 +926,83 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
     end
   end
 
-  test "poll create member cannot announce when members_can_announce=false" do
+  test "poll author can invite and notify own group and delegates when members_can_announce=false" do
+    hex = SecureRandom.hex(4)
+    delegate_member = User.create!(name: "del#{hex}", email: "del#{hex}@example.com", username: "del#{hex}")
+    other_member = User.create!(name: "mem#{hex}", email: "mem#{hex}@example.com", username: "mem#{hex}")
+    @group.add_member!(delegate_member)
+    @group.add_member!(other_member)
+    Membership.find_by!(user: delegate_member, group: @group).update!(delegate: true)
+
+    poll = create_test_poll
+    @group.update!(members_can_announce: false)
+    Membership.find_by!(user_id: @admin.id, group_id: @group.id).update!(admin: false)
+
+    post :create, params: {
+      poll_id: poll.id,
+      recipient_audience: "delegates-#{@group.id}",
+      include_actor: true,
+      notify_recipients: true,
+      issue_votes_to_new_members: true
+    }
+    assert_response :success
+    assert_equal [ delegate_member.id ], poll.reload.voter_ids
+    assert poll.specified_voters_only, "inviting delegates must not enable auto-issuing to new group members"
+
+    post :create, params: {
+      poll_id: poll.id,
+      recipient_audience: "group-#{@group.id}",
+      include_actor: true,
+      notify_recipients: false,
+      issue_votes_to_new_members: true
+    }
+    assert_response :success
+    assert_not poll.reload.specified_voters_only, "inviting own group with issue_votes_to_new_members enables auto-issuing"
+    assert_includes poll.voter_ids, other_member.id
+    assert_includes poll.voter_ids, @admin.id
+  end
+
+  test "poll author cannot invite another subgroup when its members_can_announce is false" do
+    hex = SecureRandom.hex(4)
+    subgroup = Group.create!(name: "Locked Sub #{hex}", parent: @group, group_privacy: @group.group_privacy,
+                             handle: "#{@group.handle}-locked-#{hex}", members_can_announce: false)
+    subgroup.add_member!(@admin, inviter: @admin)
     poll = create_test_poll
 
-    @group.update(members_can_announce: false)
-    Membership.find_by(user_id: @admin.id, group_id: @group.id).update(admin: false)
+    @group.update!(members_can_announce: false)
+    Membership.find_by!(user_id: @admin.id, group_id: @group.id).update!(admin: false)
 
-    post :create, params: { poll_id: poll.id, recipient_audience: 'group' }
+    post :create, params: { poll_id: poll.id, recipient_audience: "group-#{subgroup.id}" }
     assert_response :forbidden
+  end
+
+  test "scheduled anonymous poll allows inviting voters before opening and stores notify_on_open" do
+    poll = create_test_poll(
+      anonymous: true,
+      hide_results: "until_closed",
+      stance_reason_required: "disabled",
+      notify_on_closing_soon: "voters_uncast",
+      opening_at: 1.day.from_now,
+      closing_at: 5.days.from_now,
+      notify_on_open: true
+    )
+
+    assert_no_difference "Notification.count" do
+      post :create, params: {
+        poll_id: poll.id,
+        recipient_audience: "group-#{@group.id}",
+        include_actor: true,
+        notify_recipients: true,
+        notify_on_open: false,
+        issue_votes_to_new_members: true
+      }
+    end
+
+    assert_response :success
+    poll.reload
+    assert_includes poll.anonymous_poll_voters.pluck(:voter_id), @admin.id
+    assert_not poll.notify_on_open
+    assert_not poll.specified_voters_only
   end
 
   test "poll create member can notify voters when members_can_announce=false" do
@@ -1282,14 +1351,14 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
     assert_response :success
   end
 
-  test "outcome create member cannot notify group when permission disabled" do
+  test "outcome create poll author can notify group when members_can_announce is disabled" do
     _poll, outcome = create_closed_poll_with_outcome
 
     @group.update(members_can_announce: false)
     Membership.find_by(user_id: @admin.id, group_id: @group.id).update(admin: false)
 
     post :create, params: { outcome_id: outcome.id, recipient_audience: 'group' }
-    assert_response :forbidden
+    assert_response :success
   end
 
   test "outcome create with member notification" do

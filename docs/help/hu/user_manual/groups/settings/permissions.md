@@ -1,6 +1,6 @@
 ---
 title: Szerepkörök és engedélyek
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -11,7 +11,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: 547493ef0da3f1a9
@@ -19,7 +19,7 @@ generated:
   moderator: 39609150887fc6e8
   member: b3377a9ea7651ca9
   comparing-roles: 94d199403dd319e7
-  group-permissions: e2a50cb25afe0500
+  group-permissions: cf47b5de4ad38a95
   changing-roles: 52a5d60c68a5c794
 title_source: 17060310ffb1e91b
 title_generated: 033a43de1a548279
@@ -82,10 +82,10 @@ A **Ki hívhat meg tagokat és hagyhat jóvá kérelmeket** beállítással vál
 A többi engedéllyel szabályozhatod, hogy a tagok:
 
 - Meghívhatnak-e vendégeket
-- Küldhetnek-e közleményeket
+- Értesíthetnek-e mindenkit a csoportban egy szálról vagy a csoport `@mentioning` útján történő említésével (a szavazások indítói mindig meghívhatják és értesíthetik a szavazókat az általuk indított szavazásokon)
 - Létrehozhatnak-e alcsoportokat
 - Indíthatnak és kezelhetnek-e beszélgetéseket
-- Létrehozhatnak és kezelhetnek-e címkéket
+- Létrehozhatnak-e és kezelhetnek-e címkéket
 - Szerkeszthetnek vagy törölhetnek-e hozzászólásokat, ahol a beállítás ezt megengedi
 - Indíthatnak-e javaslatokat és szavazásokat
 - Létrehozhatnak-e beszélgetés- és szavazássablonokat

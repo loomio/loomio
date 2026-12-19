@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: e25d05ed23f28ef8
   check-your-recipients: ac5b2055fce15079
   invite-by-name-or-email: 42fbbf1ffb5e7ad8
-  guest-access: c36202adb0ec56da
+  guest-access: 0f066ab12f893179
   send-invitations-and-notifications: 6402c03811f46054
   manage-thread-members: 83c83d136750e0e3
 title: Inviter des personnes
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: 6dcdecac01939914
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ Saisissez le nom d’une personne et sélectionnez-la dans la liste, ou saisisse
 
 Les invités peuvent lire le fil, y compris ses commentaires antérieurs, et ajouter des commentaires et des réponses. Inviter une personne à un fil ne fait pas d’elle un membre du groupe et ne lui donne pas accès aux autres discussions privées du groupe.
 
-Les invités peuvent voter dans les sondages dont le réglage est **Toute personne dans le fil**. Pour les sondages dont le réglage est **Personnes sélectionnées uniquement**, ajoutez-les séparément via [Gérer les électeurs](/en/user_manual/polls/manage_voters).
+Les invités reçoivent automatiquement un vote dans les sondages ouverts configurés pour attribuer des votes aux nouveaux membres du fil. Pour les autres sondages, ajoutez-les séparément via [Gérer les électeurs](/en/user_manual/polls/manage_voters).
 
 Les administrateurs du groupe peuvent inviter des invités lorsque l’abonnement du groupe permet l’accès des invités. Les membres du groupe peuvent également inviter des invités si le groupe l’autorise. Consultez [Permissions du groupe](/en/user_manual/groups/settings/permissions).
 

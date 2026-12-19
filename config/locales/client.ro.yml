@@ -368,6 +368,7 @@ ro:
       save_as_template: Salvează ca șablon
       undo: Anulează
       dismiss: Ignoră
+      select: Selectează
     formatting_help:
       label: Formatare
       title: Invață să folosești Markdown pentru a formata textul
@@ -1530,7 +1531,6 @@ ro:
     parent_group_members_can_see_private_threads: Membrii grupului părinte pot vedea firele private
     parent_group_members_can_see_private_threads_help: Permite membrilor din %{parent} să vadă firele și sondajele din acest grup, fără să participe
     members_can_announce: Membrii pot notifica pe toți membrii grupului
-    members_can_announce_help: Permiteți membrilor să notifice pe toți cei din grup despre o discuție sau un sondaj
     members_can_add_members: Membrii pot invita membri
     members_can_add_members_help: Permite membrilor să invite persoane să se alăture acestui grup
     members_can_add_guests: Membrii pot invita oaspeți
@@ -1590,6 +1590,7 @@ ro:
     role_option_members: Toți membrii
     role_option_moderators: Moderatori și admini de grup
     role_option_admins: Doar admini de grup
+    members_can_announce_help: Permite membrilor să notifice pe toată lumea din grup despre un fir sau @menționând grupul
   group_export_modal:
     title: Exportați datele grupului
     body: <p>Puteți descărca oricând o copie a datelor grupului dvs. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Află mai multe.</a></p><p> Este nevoie de câteva minute pentru a finaliza, în funcție de dimensiunea grupului dvs. Când este gata, veți primi un e-mail cu un link pentru a descărca fișierul.</p>
@@ -2390,6 +2391,7 @@ ro:
     legacy_vote_reasons_description: Motivele voturilor exprimate folosind formatul de vot anonim tradițional sunt afișate ca text simplu
     anonymous_voting_participant_notice: Votarea este anonimă. Nu puteți revizui sau modifica votul după ce l-ați trimis. Rezultatele nu sunt disponibile până la închiderea votării.
     votes_have_different_weights: Voturile din acest sondaj au ponderi diferite, așa că unele contează mai mult decât altele.
+    no_voters_yet: Încă nu au fost adăugați alegători la acest %{poll_type}.
   poll_common_collapsed:
     by_who: dupa %{name}
   poll_common_calendar_invite:
@@ -2989,6 +2991,10 @@ ro:
     short_reason_can_be_helpful: Motivele scurte pentru vot sunt mai ușor de înțeles. O colecție de motive concise este o resursă excelentă pentru luarea unei decizii.
     shuffle_options: Opțiuni aleatorii
     selected_people_only: Doar persoane selectate
+    voter_audience_group: Toți din grup
+    voter_audience_delegates: Delegați
+    voter_audience_none: Doar persoane selectate
+    voter_audience_hint: Preselectat în Gestionează alegătorii când începi un sondaj din acest șablon
   poll_common_form:
     quorum: Cvorum
     participation_quorum: Cvorum de participare
@@ -3147,6 +3153,11 @@ ro:
     quorum_more_than: Mai mult de
     quorum_vote_weight_placeholder_gt: Procent din ponderea voturilor eligibile (0–99)
     quorum_voters_placeholder_gt: Procent din alegătorii eligibili (0–99)
+    issue_votes_to_new_group_members: Acordă vot și persoanelor care se alătură acestui grup mai târziu
+    issue_votes_to_new_thread_members: Acordă vot și persoanelor care se alătură acestui fir mai târziu
+    new_group_members_receive_votes: Noii membri ai grupului primesc automat un vot
+    new_thread_members_receive_votes: Noii membri ai firului primesc automat un vot
+    no_delegates_in_group_hint: Acest șablon selectează implicit delegații, dar niciun membru al acestui grup nu este marcat încă drept delegat.
   poll_receipts_page:
     participation_status_requires_min_votes: Aceasta arată cine a avut drept de vot. Informația despre participarea fiecărei persoane este afișată numai după ce au votat cel puțin %{count} persoane.
     see_votes_if_quorum_reached: Dacă votarea s-a închis și s-a atins cvorumul, veți vedea cine a votat.

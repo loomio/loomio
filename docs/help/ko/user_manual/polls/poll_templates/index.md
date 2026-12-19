@@ -10,7 +10,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
@@ -24,7 +24,7 @@ generated:
   voting-method: 49fbe47dcaecc712
   example-title-details-and-tags: 1747f81d6f49577a
   response-options: a4d14f927514daab
-  duration-and-settings: 10b27977765b9bdb
+  duration-and-settings: 50f59f8642b97235
   manage-the-template-list: 85b6e231702a2915
   who-can-manage-templates: b4df1aeba11e0d4b
 title: 투표 템플릿
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: 3b99639c25a115b0
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -132,7 +132,9 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 템플릿을 사용하는 대부분의 경우에 적합한 기본 기간을 설정하세요. 작성자는 개별 투표의 마감 시간을 변경할 수 있습니다.
 
-그 밖의 기본 설정으로는 결과 공개 여부, 익명 투표, [가중 투표](../weighted_voting/), 투표 이유 작성 요건, 알림, 정족수, 투표 방식별 동작을 조정할 수 있습니다. 자세한 내용은 [제안 및 투표 설정](../settings/)을 참고하세요.
+**누가 투표할 수 있나요?**를 사용하여 이 템플릿으로 투표를 시작할 때 [투표자 관리](../manage_voters/)에서 미리 선택될 대상을 지정하세요. **그룹의 모든 멤버**, **대의원**, **선택한 사람만** 중에서 선택할 수 있습니다.
+
+그 밖의 기본 설정으로는 결과 공개 여부, 익명 투표, [가중 투표](../weighted_voting/), 투표 이유 작성 요건, 알림, [정족수](../quorum/), [득표율 요건](../vote_share_requirements/), 투표 방식별 동작을 조정할 수 있습니다. 자세한 내용은 [제안 및 투표 설정](../settings/)을 참고하세요.
 
 <!-- translation-section: manage-the-template-list -->
 

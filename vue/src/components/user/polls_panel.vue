@@ -5,6 +5,7 @@ import { useI18n } from 'vue-i18n';
 import { pickBy, identity } from 'lodash-es';
 import AppConfig from '@/shared/services/app_config';
 import Records from '@/shared/services/records';
+import Session from '@/shared/services/session';
 import EventBus from '@/shared/services/event_bus';
 import PageLoader from '@/shared/services/page_loader';
 import TagsFilterMenu from '@/components/tags/filter_menu';
@@ -26,11 +27,16 @@ const { t } = useI18n();
 const loader = ref(null);
 const searchResults = ref([]);
 const searching = ref(false);
+const searchOpen = ref(Boolean(route.query.q));
+const selecting = ref(false);
+const batchBarTarget = ref(null);
 let searchRequestId = 0;
 const pollTypes = AppConfig.pollTypes;
+const isLoggedIn = computed(() => Session.isSignedIn());
 
 const searchQuery = computed(() => (route.query.q || '').toString().trim());
 const isSearching = computed(() => searchQuery.value.length > 0);
+watch(isSearching, (val) => { if (val) { selecting.value = false; } });
 const page = computed({
   get: () => Math.max(1, parseInt(route.query.page, 10) || 1),
   set: (val) => routeQuery({ page: val > 1 ? String(val) : null })
@@ -181,42 +187,51 @@ watch(() => [user.id, route.query.q, route.query.group_id, route.query.status, r
 
 <template lang="pug">
 .user-polls-panel
-  .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
-    user-groups-filter-menu(:groups="groups" :selected="selectedGroupId" @select="selectGroup")
-    v-menu(v-if="!isSearching")
-      template(v-slot:activator="{ props }")
-        v-btn.polls-panel__status-filter.text-medium-emphasis(v-bind="props" variant="tonal")
-          span(v-if="effectiveStatus === 'active'") {{ t('polls_panel.open') }}
-          span(v-else-if="effectiveStatus === 'closed'") {{ t('polls_panel.closed') }}
-          span(v-else-if="effectiveStatus === 'vote'") {{ t('polls_panel.need_vote') }}
-          span(v-else) {{ t('polls_panel.any_status') }}
-          common-icon(name="mdi-menu-down")
-      v-list(density="compact")
-        v-list-item.polls-panel__status-any(:active="!effectiveStatus" @click="routeQuery({ status: null, page: null })") {{ t('polls_panel.any_status') }}
-        v-list-item.polls-panel__status-active(:active="effectiveStatus === 'active'" @click="routeQuery({ status: 'active', page: null })") {{ t('polls_panel.open') }}
-        v-list-item.polls-panel__status-closed(:active="effectiveStatus === 'closed'" @click="routeQuery({ status: 'closed', page: null })") {{ t('polls_panel.closed') }}
-        v-list-item.polls-panel__status-vote(:active="effectiveStatus === 'vote'" @click="routeQuery({ status: 'vote', page: null })") {{ t('polls_panel.need_vote') }}
+  .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2(
+    :class="{ 'list-toolbar--selecting': selecting, 'list-toolbar--aligned': !selecting && isLoggedIn && !isSearching && !searchOpen && polls.length }"
+  )
+    .list-toolbar__batch(v-show="selecting" ref="batchBarTarget")
+    template(v-if="!selecting")
+      batch-select-button.polls-panel__select-toggle(
+        v-if="isLoggedIn && !isSearching && !searchOpen && polls.length"
+        @click="selecting = true"
+      )
+      .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
+        user-groups-filter-menu(:groups="groups" :selected="selectedGroupId" @select="selectGroup")
+        v-menu(v-if="!isSearching")
+          template(v-slot:activator="{ props }")
+            v-btn.polls-panel__status-filter.text-medium-emphasis(v-bind="props" variant="tonal")
+              span(v-if="effectiveStatus === 'active'") {{ t('polls_panel.open') }}
+              span(v-else-if="effectiveStatus === 'closed'") {{ t('polls_panel.closed') }}
+              span(v-else-if="effectiveStatus === 'vote'") {{ t('polls_panel.need_vote') }}
+              span(v-else) {{ t('polls_panel.any_status') }}
+              common-icon(name="mdi-menu-down")
+          v-list(density="compact")
+            v-list-item.polls-panel__status-any(:active="!effectiveStatus" @click="routeQuery({ status: null, page: null })") {{ t('polls_panel.any_status') }}
+            v-list-item.polls-panel__status-active(:active="effectiveStatus === 'active'" @click="routeQuery({ status: 'active', page: null })") {{ t('polls_panel.open') }}
+            v-list-item.polls-panel__status-closed(:active="effectiveStatus === 'closed'" @click="routeQuery({ status: 'closed', page: null })") {{ t('polls_panel.closed') }}
+            v-list-item.polls-panel__status-vote(:active="effectiveStatus === 'vote'" @click="routeQuery({ status: 'vote', page: null })") {{ t('polls_panel.need_vote') }}
 
-    v-menu(v-if="!isSearching")
-      template(v-slot:activator="{ props }")
-        v-btn.polls-panel__type-filter.text-medium-emphasis(v-bind="props" variant="tonal")
-          span(v-if="route.query.poll_type") {{ t('poll_types.' + route.query.poll_type) }}
-          span(v-else) {{ t('polls_panel.any_type') }}
-          common-icon(name="mdi-menu-down")
-      v-list(density="compact")
-        v-list-item.polls-panel__type-any(:active="!route.query.poll_type" @click="routeQuery({ poll_type: null, page: null })")
-          v-list-item-title {{ t('polls_panel.any_type') }}
-        v-list-item.polls-panel__type-option(
-          v-for="pollType in Object.keys(pollTypes)"
-          :key="pollType"
-          :active="route.query.poll_type === pollType"
-          @click="routeQuery({ poll_type: pollType, page: null })"
-        )
-          v-list-item-title {{ t('poll_types.' + pollType) }}
+        v-menu(v-if="!isSearching")
+          template(v-slot:activator="{ props }")
+            v-btn.polls-panel__type-filter.text-medium-emphasis(v-bind="props" variant="tonal")
+              span(v-if="route.query.poll_type") {{ t('poll_types.' + route.query.poll_type) }}
+              span(v-else) {{ t('polls_panel.any_type') }}
+              common-icon(name="mdi-menu-down")
+          v-list(density="compact")
+            v-list-item.polls-panel__type-any(:active="!route.query.poll_type" @click="routeQuery({ poll_type: null, page: null })")
+              v-list-item-title {{ t('polls_panel.any_type') }}
+            v-list-item.polls-panel__type-option(
+              v-for="pollType in Object.keys(pollTypes)"
+              :key="pollType"
+              :active="route.query.poll_type === pollType"
+              @click="routeQuery({ poll_type: pollType, page: null })"
+            )
+              v-list-item-title {{ t('poll_types.' + pollType) }}
 
-    tags-filter-menu(:group="selectedGroup" :groups="groups" :selected-tag="route.query.tag" @select="selectTag")
+        tags-filter-menu(:group="selectedGroup" :groups="groups" :selected-tag="route.query.tag" @select="selectTag")
 
-    inline-search(:model-value="searchQuery" @update:model-value="setSearchQuery")
+        inline-search(v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
 
   v-card(variant="flat")
     template(v-if="isSearching")
@@ -230,6 +245,8 @@ watch(() => [user.id, route.query.q, route.query.group_id, route.query.status, r
     template(v-else)
       poll-preview-list(
         v-if="polls.length"
+        v-model:selecting="selecting"
+        :toolbar-target="batchBarTarget"
         :polls="polls"
         :total="loader?.total || polls.length"
         :display-group-name="true"

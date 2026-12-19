@@ -59,8 +59,7 @@ export default {
     const user = Session.user();
     if (poll.discardedAt || (poll.topicId && poll.topic().lockedAt)) { return false; }
     if (poll.groupId) {
-      return poll.group().isEnabled() && (poll.group().adminsOrModeratorsInclude(user) ||
-        (poll.group().membersCanAnnounce && canManagePoll(poll, user)));
+      return poll.group().isEnabled() && (poll.group().adminsOrModeratorsInclude(user) || canManagePoll(poll, user));
     } else {
       return canManagePoll(poll, user) || (!poll.specifiedVotersOnly && poll.membersInclude(user));
     }

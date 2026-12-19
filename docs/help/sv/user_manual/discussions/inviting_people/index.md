@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,17 +14,17 @@ generated:
   choose-an-audience: 55f41dc7fd7e839a
   check-your-recipients: 0b32c533c3c5e4b1
   invite-by-name-or-email: e93c1eeed0a05ff7
-  guest-access: f6b6b7a74337e01e
+  guest-access: a9ca2775410ef738
   send-invitations-and-notifications: e872e1f7336ccf55
   manage-thread-members: 036b39907483db20
 title: Bjud in deltagare
 title_source: b926eb8921d85971
 title_generated: 50c25b9d25a33d19
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -94,7 +94,7 @@ Skriv en persons namn och välj personen i listan, eller ange en e-postadress f�
 
 Gäster kan läsa tråden, inklusive tidigare kommentarer, och skriva kommentarer och svar. Att bjuda in någon till en tråd gör inte personen till gruppmedlem och ger inte tillgång till andra privata diskussioner i gruppen.
 
-Gäster kan rösta i omröstningar som är inställda på **Vem som helst i tråden**. För omröstningar som är inställda på **Endast utvalda personer**, lägg till dem separat via [Hantera väljare](/en/user_manual/polls/manage_voters).
+Gäster får automatiskt en röst i öppna omröstningar som är inställda på att ge röster till nya trådmedlemmar. För andra omröstningar, lägg till dem separat via [Hantera väljare](/en/user_manual/polls/manage_voters).
 
 Gruppadmin kan bjuda in gäster när gruppens abonnemang stöder gäståtkomst. Gruppmedlemmar kan också bjuda in gäster om gruppen tillåter det. Se [Gruppbehörigheter](/en/user_manual/groups/settings/permissions).
 

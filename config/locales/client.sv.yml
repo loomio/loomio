@@ -368,6 +368,7 @@ sv:
       save_as_template: Spara som mall
       undo: Ångra
       dismiss: Avfärda
+      select: Välj
     formatting_help:
       label: Utformning
       title: Lär dig hur du använder Märkspråk för att formatera din text
@@ -1538,7 +1539,6 @@ sv:
     parent_group_members_can_see_private_threads: Huvudgruppens medlemmar kan se privata trådar
     parent_group_members_can_see_private_threads_help: Låt medlemmar i %{parent} se trådar och omröstningar i den här gruppen, men inte delta
     members_can_announce: Medlemmar kan meddela alla i gruppen
-    members_can_announce_help: Tillåt medlemmar att meddela alla i gruppen om en tråd eller omröstning
     members_can_add_members: Medlemmar kan bjuda in medlemmar
     members_can_add_members_help: Tillåt medlemmar att bjuda in personer att gå med i den här gruppen
     members_can_add_guests: Medlemmar kan bjuda in gäster
@@ -1598,6 +1598,7 @@ sv:
     role_option_members: Alla medlemmar
     role_option_moderators: Moderatorer och gruppadmins
     role_option_admins: Endast gruppadmins
+    members_can_announce_help: Tillåt medlemmar att meddela alla i gruppen om en tråd eller genom att @nämna gruppen
   group_export_modal:
     title: Exportera gruppdata
     body: <p>Du kan ladda ner en kopia av din grupps data när som helst. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Få reda på mer.</a></p><p> Det tar några minuter att slutföra, beroende på storleken på din grupp. När den är klar får du ett e-postmeddelande med en länk för att ladda ner filen.</p>
@@ -2398,6 +2399,7 @@ sv:
     legacy_vote_reasons_description: Skäl från röster som avgivits med det äldre anonyma röstningsformatet visas som vanlig text
     anonymous_voting_participant_notice: Röstningen är anonym. Du kan inte granska eller ändra din röst efter att du skickat in den. Resultaten är inte tillgängliga förrän omröstningen har avslutats.
     votes_have_different_weights: Rösterna i den här omröstningen har olika vikt, så vissa räknas mer än andra.
+    no_voters_yet: Inga väljare har lagts till i denna %{poll_type} ännu.
   poll_common_collapsed:
     by_who: vid %{name}
   poll_common_calendar_invite:
@@ -2997,6 +2999,10 @@ sv:
     short_reason_can_be_helpful: Korta röstskäl är lättare att förstå. En samling koncisa skäl är en bra resurs för att fatta ett beslut.
     shuffle_options: Blandningsalternativ
     selected_people_only: Endast utvalda personer
+    voter_audience_group: Alla i gruppen
+    voter_audience_delegates: Delegater
+    voter_audience_none: Endast valda personer
+    voter_audience_hint: Förvalt i Hantera väljare när en omröstning startas från denna mall
   poll_common_form:
     quorum: Kvorum
     participation_quorum: Deltagandekvorum
@@ -3155,6 +3161,11 @@ sv:
     quorum_more_than: Mer än
     quorum_vote_weight_placeholder_gt: Procent av de röstberättigades röstvikt (0–99)
     quorum_voters_placeholder_gt: Procent av de röstberättigade (0–99)
+    issue_votes_to_new_group_members: Ge även röster till personer som går med i denna grupp senare
+    issue_votes_to_new_thread_members: Ge även röster till personer som går med i denna tråd senare
+    new_group_members_receive_votes: Nya gruppmedlemmar får automatiskt en röst
+    new_thread_members_receive_votes: Nya trådmedlemmar får automatiskt en röst
+    no_delegates_in_group_hint: Denna mall har delegater som standard, men inga medlemmar i gruppen är markerade som delegater ännu.
   poll_receipts_page:
     participation_status_requires_min_votes: Detta visar vilka som var röstberättigade. Om varje person har röstat visas endast när minst %{count} personer har röstat.
     see_votes_if_quorum_reached: Om omröstningen har avslutats och beslutsmässighet uppnåtts ser du vem som avgav en röst.

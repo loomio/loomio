@@ -1,4 +1,5 @@
 import { test, expect } from '../fixtures.mjs';
+import { issuePrefilledVoters } from '../helpers/polls.mjs';
 
 test('records event attendance and preserves it on reload', async ({ page }) => {
   await page.goto('/dev/polls/event_calendar');
@@ -46,6 +47,7 @@ test('shows the group calendar, provides a working subscription, and lets member
   await page.locator('.poll-common-form__submit').click();
 
   await expect(page.locator('.poll-common-form__submit')).toHaveCount(0, { timeout: 10000 });
+  await issuePrefilledVoters(page);
   await expect(page.locator('.poll-event-details')).toContainText('Workshop room');
   await expect(page.locator('.poll-common-vote-form__button')).toHaveCount(3);
   await expect(page.locator('form.poll-common-vote-form')).toContainText('Going');
@@ -70,6 +72,7 @@ test('creates a linked event from a time poll outcome', async ({ page }) => {
   await page.locator('.poll-common-form__submit').click();
 
   await expect(page.locator('.poll-common-form__submit')).toHaveCount(0, { timeout: 10000 });
+  await issuePrefilledVoters(page);
   await expect(page.locator('.poll-event-details')).toContainText('Town hall');
   await expect(page.locator('form.poll-common-vote-form')).toContainText('Going');
 });

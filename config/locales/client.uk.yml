@@ -368,6 +368,7 @@ uk:
       save_as_template: Зберегти як шаблон
       undo: Скасувати
       dismiss: Відхилити
+      select: Вибрати
     formatting_help:
       label: Форматувати
       title: Дізнайтесь як використовувати Markdown для форматування текту
@@ -1539,7 +1540,6 @@ uk:
     parent_group_members_can_see_private_threads: Учасники батьківської групи можуть бачити приватні теми
     parent_group_members_can_see_private_threads_help: Дозволити учасникам групи %{parent} переглядати теми й опитування в цій групі, але не брати в них участі
     members_can_announce: Учасники можуть повідомити усіх в групі.
-    members_can_announce_help: Дозволити учасникам повідомляти усіх в групі щодо тем та опитувань
     members_can_add_members: Учасники можуть запрошувати нових учасників
     members_can_add_members_help: Дозволити учасникам запрошувати людей приєднатися до цієї групи
     members_can_add_guests: Учасники можуть запрошувати гостей
@@ -1599,6 +1599,7 @@ uk:
     role_option_moderators: Модератори та адміністратори групи
     role_option_admins: Лише адміністратори групи
     who_can_add_members_help: Вибір ролей, які можуть запрошувати людей до цієї групи та розглядати запити на приєднання. Модератори з цим дозволом також можуть видаляти звичайних учасників.
+    members_can_announce_help: Дозволити учасникам сповіщати всіх у групі про тему або через @згадку групи
   group_export_modal:
     title: Експортувати дані групи
     body: |
@@ -2418,6 +2419,7 @@ uk:
     legacy_vote_reasons_description: Причини голосів, поданих із використанням застарілого формату анонімного голосування, відображаються як звичайний текст
     anonymous_voting_participant_notice: Голосування анонімне. Ви не можете переглянути або змінити свій голос після його подання. Результати будуть доступні лише після завершення голосування.
     votes_have_different_weights: Голоси в цьому опитуванні мають різну вагу, тому деякі важать більше, ніж інші.
+    no_voters_yet: До цього %{poll_type} ще не додано виборців.
   poll_common_collapsed:
     by_who: від %{name}
   poll_common_calendar_invite:
@@ -3019,6 +3021,10 @@ uk:
     short_reason_can_be_helpful: Короткі аргументи щодо голосування легше зрозуміти. Збірка стислих аргументів – чудовий ресурс для прийняття рішення.
     shuffle_options: Параметри перемішування
     selected_people_only: Тільки вибрані люди
+    voter_audience_group: Усі в групі
+    voter_audience_delegates: Делегати
+    voter_audience_none: Лише вибрані особи
+    voter_audience_hint: Попередньо вибрано в «Керування виборцями» під час запуску опитування з цього шаблону
   poll_common_form:
     quorum: Кворум
     participation_quorum: Кворум участі
@@ -3177,6 +3183,11 @@ uk:
     quorum_more_than: Більше ніж
     quorum_vote_weight_placeholder_gt: Відсоток ваги голосу виборців із правом голосу (0–99)
     quorum_voters_placeholder_gt: Відсоток виборців із правом голосу (0–99)
+    issue_votes_to_new_group_members: Також надавати голос тим, хто приєднається до цієї групи пізніше
+    issue_votes_to_new_thread_members: Також надавати голос тим, хто приєднається до цієї теми пізніше
+    new_group_members_receive_votes: Нові учасники групи автоматично отримують голос
+    new_thread_members_receive_votes: Нові учасники теми автоматично отримують голос
+    no_delegates_in_group_hint: Цей шаблон за замовчуванням обирає делегатів, але жодного учасника цієї групи ще не позначено як делегата.
   poll_receipts_page:
     participation_status_requires_min_votes: Тут показано, хто мав право голосувати. Інформація про те, чи проголосувала кожна людина, відображається лише після того, як проголосують щонайменше %{count} людини.
     see_votes_if_quorum_reached: Якщо голосування завершено і досягнуто кворуму, ви побачите, хто проголосував.

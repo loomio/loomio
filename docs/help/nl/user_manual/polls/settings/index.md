@@ -1,18 +1,18 @@
 ---
 title: Instellingen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -26,16 +26,16 @@ sections:
   delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: c9cb72fec8cea6aa
+  who-can-vote: ed1f0dd8bef42c67
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
 generated:
   introduction: dfb71e369a03260d
   setting-up-a-proposal-or-poll: e96f5dcce20c5096
-  proposal-and-poll-templates: 6abfe6d1a647d680
+  proposal-and-poll-templates: 4b4b9871a7476a07
   add-content: 8049001d726b1c6c
   voting-options: 076d125350dee8e3
-  edit-voting-options: 0e2dbf2ae9460eb0
-  opening-time: 64e384b1602a2d15
+  edit-voting-options: 29fe184c82893319
+  opening-time: 399ebab14cfe20ba
   more-settings: da88102b0717e0bc
   reminder: 5ce5806462450fae
   anonymous-voting: fd55575bfd5d64ff
@@ -49,7 +49,7 @@ generated:
   delete: 64c4b5519d572a0f
   save-bookmark: 5bf0033abc261ac1
   save-as-template: d8b52ca42446a8f8
-  who-can-vote: 9ab22609e62e535f
+  who-can-vote: 92728672c069ca34
   editing-settings-before-voting-opens: af851b3c31a75141
 title_source: 74a883a037bc227f
 title_generated: 2701873dad7cb276
@@ -71,7 +71,7 @@ Stel in hoe een voorstel of peiling werkt, wie mag stemmen en hoe het resultaat 
 
 Kies het sjabloon voor een voorstel of peiling dat je wilt gebruiken.
 
-![Het voorstelformulier, van de titel en details tot de stemopties, looptijd, wie mag stemmen en het ingeklapte paneel Meer instellingen](proposal_new.png)
+![Het voorstelformulier, van de titel en details tot de stemopties, looptijd en het ingeklapte paneel Meer instellingen](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Selecteer het potloodpictogram naast een stemoptie om deze te bewerken:
 - **Pictogram:** Een pictogram voor de optie, zoals een duim omhoog, een duim omlaag, Onthouding of Veto.
 - **Betekenis:** Een zin die uitlegt wat het kiezen van deze optie betekent.
 - **Vraag naar de reden:** Een vraag die kiezers aanspoort hun keuze toe te lichten.
+- **Stemmenaandeelvereiste** en **Uitsluiten van uitgebrachte stemmen:** Beschikbaar bij voorstellen om drempelwaarden voor aannemen of verwerpen in te stellen of een optie zoals **Onthouden** uit te sluiten van uitgebrachte stemmen. Zie [Stemmenaandeelvereisten](/en/user_manual/polls/vote_share_requirements/).
 
 ![Het dialoogvenster Stemoptie bewerken met Optienaam, Pictogram, Betekenis en Vraag naar de reden](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Selecteer het potloodpictogram naast een stemoptie om deze te bewerken:
 
 Standaard opent de stemming direct wanneer je de peiling start. Vink **De stemming is direct geopend.** uit en kies een openingsdatum en -tijd om de stemming voor later te plannen.
 
-Door de stemming te plannen kun je mensen tijd geven voor discussie voordat de stemming opent, of peilingen voorbereiden en vooraf kiezers toevoegen. Mensen kunnen een geplande peiling bekijken voordat deze opent, maar kunnen pas stemmen vanaf de openingstijd. Kiezers krijgen een melding wanneer de stemming opent, in plaats van wanneer je ze toevoegt.
+Door de stemming te plannen kun je mensen tijd geven voor discussie voordat de stemming opent, of peilingen voorbereiden en vooraf kiezers toevoegen. Mensen kunnen een geplande peiling bekijken voordat deze opent, maar kunnen pas stemmen vanaf de openingstijd. Je kunt in [Kiezers beheren](/en/user_manual/polls/manage_voters) kiezen of kiezers een melding krijgen wanneer de stemming opent.
 
 Selecteer **Peiling bewerken**, vink **De stemming is direct geopend.** aan en sla de wijzigingen op om een geplande peiling eerder te openen.
 
-- **Kiezers een melding sturen wanneer de peiling opent:** Standaard aangevinkt, zodat alle kiezers een melding krijgen wanneer de stemming opent. Vink dit uit om de stemming te openen zonder meldingen te sturen.
 - **Sluitingsdatum en -tijd:** Kies wanneer de stemming sluit. Geef mensen voldoende tijd om te stemmen. Laat de peiling bijvoorbeeld vóór een vergadering sluiten of vermijd weekenden, zodat herinneringen op een geschikt moment aankomen. Je kunt een peiling eerder sluiten of de sluitingstijd uitstellen zolang de peiling open is.
 
 <!-- translation-section: who-can-vote -->
 
 ### Wie mag stemmen?
 
-Kies wie in de peiling mag stemmen:
+Nadat je een peiling hebt gestart of gepland, opent **Kiezers beheren** automatisch zodat je stemmen kunt toekennen en kiezers optioneel een melding kunt sturen. Het veld voor ontvangers is vooraf ingevuld met het standaard kiezerspubliek van het sjabloon: **Iedereen in de groep** (of **Iedereen in de thread** in een directe thread), **Afgevaardigden**, of leeg voor **Alleen geselecteerde mensen**.
 
-- **Iedereen in de groep** (of **Iedereen in de thread**): Iedereen met toegang tot de peiling mag stemmen, ook mensen die later lid worden.
-- **Alleen voor geselecteerde personen.:** Alleen de mensen die je toevoegt mogen stemmen. Gebruik dit wanneer alleen bepaalde leden mogen stemmen, zoals een bestuur of een commissie.
-
-Nadat je een peiling met **Alleen voor geselecteerde personen.** start, opent **Kiezers beheren** zodat je kiezers kunt toevoegen. Je kunt later kiezers toevoegen of verwijderen. Zie [Kiezers beheren](/en/user_manual/polls/manage_voters).
+Je kunt aanpassen wie een stem krijgt voordat je ze uitnodigt, kiezen of nieuwe groeps- of threadleden automatisch een stem krijgen wanneer je je eigen groep of thread uitnodigt, en later kiezers toevoegen of verwijderen. Zie [Kiezers beheren](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

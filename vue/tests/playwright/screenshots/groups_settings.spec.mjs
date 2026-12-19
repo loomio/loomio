@@ -25,6 +25,8 @@ async function openGroupSettings(page, section = 'profile') {
 
 test('group_page', async ({ page, manual: screenshot }) => {
   await openGroup(page, true);
+  await expect(page.locator('.topic-preview').first()).toBeVisible();
+  await page.waitForLoadState('networkidle');
   await screenshot.captureRegion('groups/group_page', [
     '.group-page .v-img',
     '.group-page__name',

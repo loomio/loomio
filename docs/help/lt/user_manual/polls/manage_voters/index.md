@@ -1,13 +1,13 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
@@ -15,13 +15,13 @@ sections:
   reopen: f80ab5f17351d679
 generated:
   introduction: d1f6c18a8b77fc29
-  invite-people-to-vote-in-a-poll: 1bfe4806da5398ac
+  invite-people-to-vote-in-a-poll: ad4452ac20491db5
   choose-an-audience: 021e90958755a532
   check-your-recipients: bc23379b6ec7b052
   invite-guests-or-experts: ba513a0b19afa678
-  send-the-invitations: ed18b69eab0a1e43
+  send-the-invitations: cd9873cf07f79e0f
   engage-people-while-a-poll-is-running: '09e85d2bec7f584e'
-  add-voters-to-the-poll: 83e1d049f20e090e
+  add-voters-to-the-poll: 2e6b0ae9692fa0be
   remove-people-from-the-poll: 2be821aa1491c3dc
   remind-people-to-vote: 3c7b386e8f153e5c
   view-notification-history: 59632041fb3c00a4
@@ -33,7 +33,7 @@ title_generated: 74d18285729b2a27
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -50,7 +50,7 @@ Naudok **Tvarkyti balsuotojus**, kad suteiktum žmonėms balsą ir pakviestum ju
 
 ## Pakviesk žmones balsuoti
 
-Pradėjus apklausą su nustatymu **Tik pasirinkti žmonės**, langas **Tvarkyti balsuotojus** atsidaro automatiškai. Jį taip pat gali atidaryti apklausoje pasirinkus **Tvarkyti balsuotojus**.
+Pradėjus arba suplanavus apklausą, langas **Tvarkyti balsuotojus** atsidaro automatiškai, iš anksto užpildytas numatytąja šablono balsuotojų auditorija – tavo grupe (arba gija), jos [delegatais](/en/user_manual/groups/delegated_voters) arba paliktas tuščias, kad galėtum pasirinkti konkrečius žmones. Uždarius langą nepridėjus balsuotojų, apklausoje rodomas raginimas vėl atidaryti **Tvarkyti balsuotojus** ir suteikti balsus. Jį taip pat gali bet kada atidaryti apklausoje pasirinkus **Tvarkyti balsuotojus**.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ Svečiai gauna prieigą prie šios apklausos. Jei apklausa yra gijoje, jie taip 
 
 ### Išsiųsk kvietimus
 
-Pridėk žinutę, paaiškinančią, dėl ko prašai žmonių priimti sprendimą, tada pasirink **Pakviesti**. Palik pažymėtą **Siųsti pranešimus**, kad praneštum kviečiamiems žmonėms, arba nuimk žymėjimą, kad pridėtum balsuotojus nesiunčiant pranešimo.
+Kai pasirinkta pati apklausos grupė (arba gija, jei tai tiesioginė gija), pagal numatytuosius nustatymus pažymėta parinktis **Suteikti balsus ir vėliau prie šios grupės prisijungusiems žmonėms** (arba **vėliau prie šios gijos**), todėl būsimi nariai automatiškai gaus balsą. Nuimk žymėjimą, kai nori fiksuoto balsuotojų sąrašo, pavyzdžiui, rinkimams su nustatyta galutine data. Kviečiant delegatus ar pavienius žmones, nauji grupės nariai automatiškai balso negauna.
 
-Suplanuotai apklausai pasirink **Pridėti balsuotojus**. Žmonės gaus kvietimą, kai prasidės balsavimas.
+Pridėk žinutę, paaiškinančią, dėl ko prašai žmonių priimti sprendimą, tada pasirink **Pakviesti**. Palik pažymėtą **Siųsti pranešimus**, kad praneštum kviečiamiems žmonėms, arba nuimk žymėjimą, kad pridėtum balsuotojų nesiunčiant pranešimo – pavyzdžiui, kai prieš pranešant balsuotojams nori pakoreguoti [balsų svorius](/en/user_manual/polls/weighted_voting).
+
+Suplanuotai apklausai (įskaitant suplanuotą anoniminę apklausą) palik pažymėtą **Pranešti balsuotojams, kai prasidės balsavimas**, kad balsuotojams būtų automatiškai pranešta prasidėjus balsavimui, arba nuimk žymėjimą, kad balsavimas prasidėtų tyliai, tada pasirink **Pridėti balsuotojų**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ Suplanuotai apklausai pasirink **Pridėti balsuotojus**. Žmonės gaus kvietimą
 
 ### Pridėk daugiau balsuotojų
 
-Gali bet kada vėl atidaryti **Tvarkyti balsuotojus** ir pridėti žmonių, įskaitant laiką prieš prasidedant suplanuotai apklausai. Lange taip pat rodomi esami balsuotojai, pirmiausia pateikiant naujausiai pridėtus žmones. Įvesk vardą, kad ką nors rastum, arba naudok puslapiavimo valdiklius, kad peržiūrėtum ilgesnį sąrašą.
+Gali bet kada vėl atidaryti **Tvarkyti balsuotojus** ir pridėti žmonių, įskaitant laiką prieš prasidedant suplanuotai apklausai. Kai įjungtas automatinis balsų suteikimas naujiems nariams, čia jį taip pat gali išjungti, o suplanuotoms apklausoms gali pakeisti, ar balsuotojams bus pranešta prasidėjus balsavimui. Lange taip pat rodomi esami balsuotojai, pirmiausia pateikiant naujausiai pridėtus žmones. Įvesk vardą, kad ką nors rastum, arba naudok puslapiavimo valdiklius, kad peržiūrėtum ilgesnį sąrašą.
 
 <!-- translation-section: remove-people-from-the-poll -->
 

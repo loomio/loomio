@@ -1,6 +1,6 @@
 ---
 title: Роли и разрешения
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -11,7 +11,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: a9b1d4dc11d71f12
@@ -19,7 +19,7 @@ generated:
   moderator: 79610310af1ca25a
   member: 2e6b4c28ac256ef7
   comparing-roles: 5bb5ac3561f6b36e
-  group-permissions: 040a7665eba4e298
+  group-permissions: 7a49d5678302a67f
   changing-roles: f8a87930892ad6a6
 title_source: 17060310ffb1e91b
 title_generated: ee5a490f530a2f9d
@@ -82,7 +82,7 @@ title_generated: ee5a490f530a2f9d
 Другие разрешения определяют, могут ли участники:
 
 - Приглашать гостей
-- Отправлять объявления
+- Уведомлять всех в группе о ветке или через `@mentioning` группы (авторы опросов всегда могут приглашать и уведомлять голосующих в созданных ими опросах)
 - Создавать подгруппы
 - Начинать обсуждения и управлять ими
 - Создавать теги и управлять ими

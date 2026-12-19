@@ -24,9 +24,21 @@ export async function fillPollForm(page, { title = 'A new proposal', details = '
   }
 }
 
-export async function submitPollForm(page) {
+export async function issuePrefilledVoters(page) {
+  const voters = page.locator('.poll-members-form');
+  await expect(voters).toBeVisible();
+  await voters.locator('.poll-members-form__submit').click();
+  await expect(voters.locator('.poll-members-form__submit')).toHaveCount(0);
+  await voters.locator('.dismiss-modal-button').click();
+  await expect(voters).toHaveCount(0);
+}
+
+export async function submitPollForm(page, { invite = true } = {}) {
   await page.locator('.poll-common-form__submit').click();
   await expect(page.locator('.poll-common-form__submit')).toHaveCount(0);
+  if (invite) {
+    await issuePrefilledVoters(page);
+  }
 }
 
 // Starts a poll from the thread and reloads, so assertions see the saved poll.

@@ -376,6 +376,7 @@ pt_BR:
       save_as_template: Salvar como modelo
       undo: Desfazer
       dismiss: Dispensar
+      select: Selecionar
     formatting_help:
       label: Formatação
       title: Aprenda como usar Markdown para formatar seu texto
@@ -1557,7 +1558,6 @@ pt_BR:
     parent_group_members_can_see_private_threads: Membros do grupo principal podem ver conversas privadas
     parent_group_members_can_see_private_threads_help: Permitir que membros de %{parent} vejam conversas e enquetes deste grupo, sem participar
     members_can_announce: Os membros podem notificar todos no grupo
-    members_can_announce_help: Permitir que os membros notifiquem todos no grupo sobre um tópico ou enquete
     members_can_add_members: Os membros podem convidar membros
     members_can_add_members_help: Permitir que os membros convidem pessoas para participar deste grupo
     members_can_add_guests: Os membros podem convidar convidados
@@ -1617,6 +1617,7 @@ pt_BR:
     role_option_members: Todos os membros
     role_option_moderators: Moderadores e admins do grupo
     role_option_admins: Apenas admins do grupo
+    members_can_announce_help: Permite que membros notifiquem todos no grupo sobre uma conversa ou @mencionando o grupo
   group_export_modal:
     title: Exportar data do grupo
     body: |
@@ -2436,6 +2437,7 @@ pt_BR:
     legacy_vote_reasons_description: As justificativas dos votos feitos no formato anterior de votação anônima são exibidas como texto simples
     anonymous_voting_participant_notice: A votação é anônima. Você não poderá revisar ou alterar seu voto após enviá-lo. Os resultados só serão divulgados após o encerramento da votação.
     votes_have_different_weights: Os votos nesta enquete têm pesos diferentes, portanto alguns contam mais do que outros.
+    no_voters_yet: Nenhum eleitor foi adicionado a esta %{poll_type} ainda.
   poll_common_collapsed:
     by_who: por %{name}
   poll_common_calendar_invite:
@@ -3034,6 +3036,10 @@ pt_BR:
     short_reason_can_be_helpful: Justificativas de voto breves são mais fáceis de entender. Uma coleção de justificativas concisas é um ótimo recurso para tomar uma decisão.
     shuffle_options: Opções de embaralhamento
     selected_people_only: Apenas para pessoas selecionadas
+    voter_audience_group: Todos no grupo
+    voter_audience_delegates: Delegados
+    voter_audience_none: Somente pessoas selecionadas
+    voter_audience_hint: Pré-selecionado em Gerenciar eleitores ao iniciar uma enquete com este modelo
   poll_common_form:
     quorum: Quorum
     participation_quorum: Quórum de participação
@@ -3192,6 +3198,11 @@ pt_BR:
     quorum_more_than: Mais de
     quorum_vote_weight_placeholder_gt: Porcentagem do peso dos votos elegíveis (0–99)
     quorum_voters_placeholder_gt: Porcentagem de eleitores elegíveis (0–99)
+    issue_votes_to_new_group_members: Também conceder voto a quem entrar neste grupo depois
+    issue_votes_to_new_thread_members: Também conceder voto a quem entrar nesta conversa depois
+    new_group_members_receive_votes: Novos membros do grupo recebem um voto automaticamente
+    new_thread_members_receive_votes: Novos membros da conversa recebem um voto automaticamente
+    no_delegates_in_group_hint: Este modelo usa delegados por padrão, mas nenhum membro deste grupo está marcado como delegado ainda.
   poll_receipts_page:
     participation_status_requires_min_votes: Isso mostra quem tinha direito a voto. A informação sobre se cada pessoa votou só é exibida quando pelo menos %{count} pessoas tiverem votado.
     see_votes_if_quorum_reached: Se a votação for encerrada e o quórum for atingido, você verá quem votou.

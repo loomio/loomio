@@ -6,6 +6,8 @@ class PollTemplate < ApplicationRecord
 
   is_rich_text on: :details, materialize_tasks: false
 
+  VOTER_AUDIENCES = %w[group delegates none].freeze
+
   # Settings a template carries to the polls started from it. This single list
   # drives template files, permitted params, the serializer and the client.
   SETTINGS = %w[
@@ -21,6 +23,7 @@ class PollTemplate < ApplicationRecord
     anonymous
     weighted_voting
     specified_voters_only
+    voter_audience
     notify_on_closing_soon
     notify_on_open
     content_locale
@@ -105,8 +108,11 @@ class PollTemplate < ApplicationRecord
   validates :default_duration_in_days, presence: true
   normalizes :quorum_pct, with: ->(v) { v.nil? ? nil : [ [ v, 0 ].max, 100 ].min }
   normalizes :quorum_operator, with: ->(v) { v.presence || 'gte' }
+  normalizes :voter_audience, with: ->(v) { v.presence || 'group' }
+  before_validation :sync_voter_audience_and_specified_voters_only
   before_validation :reset_quorum_operator_without_quorum
   validates :quorum_operator, inclusion: { in: Poll::QUORUM_OPERATORS }
+  validates :voter_audience, inclusion: { in: VOTER_AUDIENCES }
   validate :quorum_gt_below_100
   normalizes :comment_length_max, with: ->(v) { v.presence&.to_i }
   validate :weighted_voting_available
@@ -129,6 +135,7 @@ class PollTemplate < ApplicationRecord
     :show_none_of_the_above,
     :chart_type,
     :specified_voters_only,
+    :voter_audience,
     :stance_reason_required,
     :notify_on_closing_soon,
     :notify_on_open,
@@ -187,6 +194,14 @@ class PollTemplate < ApplicationRecord
   end
 
   private
+
+  def sync_voter_audience_and_specified_voters_only
+    if will_save_change_to_specified_voters_only? && !will_save_change_to_voter_audience?
+      self.voter_audience = specified_voters_only? ? 'none' : 'group'
+    elsif VOTER_AUDIENCES.include?(voter_audience)
+      self.specified_voters_only = (voter_audience != 'group')
+    end
+  end
 
   def reset_quorum_operator_without_quorum
     self.quorum_operator = 'gte' if quorum_pct.nil? && Poll::QUORUM_OPERATORS.include?(quorum_operator)

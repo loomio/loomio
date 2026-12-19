@@ -1,10 +1,10 @@
 ---
 title: Modelos de enquetes
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: e8a0b0484c8155a7
   example-title-details-and-tags: 4af49d802094a864
   response-options: 9135d4a377a5d190
-  duration-and-settings: b5e8e04013c64882
+  duration-and-settings: a090ff5f4f0eec4f
   manage-the-template-list: f86688e5e5ce33bb
   save-a-poll-as-a-template: b36818285e5cfca1
   start-a-new-template: 2be4d6c7a7adfac3
@@ -132,7 +132,9 @@ Defina as opções para que os participantes possam distinguir umas das outras s
 
 Defina uma duração padrão adequada para a maioria dos usos do modelo. O autor pode alterar o horário de encerramento de uma votação específica.
 
-Outras configurações padrão controlam a visibilidade dos resultados, a votação anônima, a [votação ponderada](../weighted_voting/), a exigência de motivos para os votos, os lembretes, o quórum e o comportamento específico de cada método. Consulte [Configurações de propostas e enquetes](../settings/) para mais detalhes.
+Use **Quem pode votar?** para escolher qual público fica pré-selecionado em [Gerenciar eleitores](../manage_voters/) sempre que alguém iniciar uma votação a partir deste modelo: **Todos no grupo**, **Delegados** ou **Somente pessoas selecionadas**.
+
+Outras configurações padrão controlam a visibilidade dos resultados, a votação anônima, a [votação ponderada](../weighted_voting/), a exigência de motivos para os votos, os lembretes, o [quórum](../quorum/), os [requisitos de proporção de votos](../vote_share_requirements/) e o comportamento específico de cada método. Consulte [Configurações de propostas e enquetes](../settings/) para mais detalhes.
 
 <!-- translation-section: manage-the-template-list -->
 

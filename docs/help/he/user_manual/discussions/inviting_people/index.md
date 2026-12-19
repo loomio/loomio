@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: 2e4dfa198a922e02
   check-your-recipients: daec1de4ffeb0006
   invite-by-name-or-email: 5ed908613aabc2a8
-  guest-access: d011430bec7b0ead
+  guest-access: ca7fe6e434f4ead0
   send-invitations-and-notifications: ff2a15024eb79e44
   manage-thread-members: ef24e247e1efba5d
 title: הזמנת אנשים
@@ -22,10 +22,10 @@ title_source: b926eb8921d85971
 title_generated: 1a6369a35ea0bd09
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 needs_review:
   choose-an-audience: use "בחירה" instead of "לבחור" for "Choose"
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 אורחים יכולים לקרוא את השרשור, כולל התגובות הקודמות בו, ולהוסיף תגובות ותשובות. הזמנה לשרשור אינה מקנה חברות בקבוצה או גישה לדיונים הפרטיים האחרים שלה.
 
-אורחים יכולים להצביע בסקרים המוגדרים עבור **כל מי שנמצא בשרשור**. בסקרים המוגדרים עבור **אנשים נבחרים בלבד**, יש להוסיף אותם בנפרד דרך [ניהול מצביעים](/en/user_manual/polls/manage_voters).
+אורחים מקבלים אוטומטית זכות הצבעה בסקרים פתוחים המוגדרים להעניק זכות הצבעה לחברי שרשור חדשים. בסקרים אחרים, יש להוסיף אותם בנפרד דרך [ניהול מצביעים](/en/user_manual/polls/manage_voters).
 
 מנהלי קבוצה יכולים להזמין אורחים כאשר התוכנית של הקבוצה תומכת בגישת אורחים. גם חברי קבוצה יכולים להזמין אורחים אם הקבוצה מאפשרת זאת. למידע נוסף, ניתן לעיין ב[הרשאות קבוצה](/en/user_manual/groups/settings/permissions).
 

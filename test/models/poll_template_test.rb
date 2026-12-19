@@ -17,6 +17,33 @@ class PollTemplateTest < ActiveSupport::TestCase
     assert poll_template.valid?
   end
 
+  test "voter_audience defaults to group, validates allowed values, and syncs specified_voters_only" do
+    default_template = poll_template
+    assert_equal "group", default_template.voter_audience
+    assert_not default_template.specified_voters_only
+
+    delegates_template = poll_template(voter_audience: "delegates")
+    assert delegates_template.valid?
+    assert delegates_template.specified_voters_only
+
+    none_template = poll_template(voter_audience: "none")
+    assert none_template.valid?
+    assert none_template.specified_voters_only
+
+    legacy_template = poll_template(specified_voters_only: true)
+    assert legacy_template.valid?
+    assert_equal "none", legacy_template.voter_audience
+
+    delegates_template.save!
+    delegates_template.update!(voter_audience: "group", specified_voters_only: true)
+    assert_equal "group", delegates_template.reload.voter_audience
+    assert_not delegates_template.specified_voters_only
+
+    invalid = poll_template(voter_audience: "everyone")
+    refute invalid.valid?
+    assert invalid.errors.added?(:voter_audience, :inclusion, value: "everyone")
+  end
+
   test "templates reject weighted voting where polls do" do
     [{anonymous: true}, {poll_type: 'meeting'}, {poll_type: 'stv'}].each do |attrs|
       template = poll_template(attrs)

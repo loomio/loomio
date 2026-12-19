@@ -1,5 +1,5 @@
 import { test, expect } from '../fixtures.mjs';
-import { pollAction } from '../helpers/polls.mjs';
+import { issuePrefilledVoters, pollAction } from '../helpers/polls.mjs';
 
 const opensImmediately = page => page.locator('.poll-common-form__opens-immediately input');
 const openingAt = page => page.locator('.poll-common-opening-at-field');
@@ -32,9 +32,11 @@ for (const [state, scenario] of [
     await expect(openingAt(page).locator('.poll-common-opening-at-field__timepicker input:not([type=hidden])')).toBeEnabled();
     await opensImmediately(page).check();
     await expect(openingAt(page)).toHaveCount(0);
-    await page.locator('.poll-common-settings__all-voters input').check();
     await page.locator('.poll-common-form-fields__title input').fill(`Copy of ${state} proposal`);
-    await saveAndReload(page);
+    await page.locator('.poll-common-form__submit').click();
+    await expect(page.locator('.poll-common-form')).toHaveCount(0);
+    await issuePrefilledVoters(page);
+    await page.reload();
 
     await expect(page.locator('.context-panel__heading')).toContainText(`Copy of ${state} proposal`);
     await expect(scheduledNotice(page)).toHaveCount(0);
@@ -52,6 +54,6 @@ test('editing a scheduled proposal to open now', async ({ page }) => {
   await saveAndReload(page);
   await expect(scheduledNotice(page)).toHaveCount(0);
   // Opening an invite-only poll must not give uninvited people a vote.
-  await expect(page.locator('.poll-common-unable-to-vote')).toBeVisible();
+  await expect(page.locator('.poll-common-action-panel__no-voters')).toBeVisible();
   await expect(page.locator('.poll-common-vote-form--preview')).toHaveCount(0);
 });

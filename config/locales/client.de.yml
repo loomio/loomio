@@ -374,6 +374,7 @@ de:
       save_as_template: Als Vorlage speichern
       undo: Rückgängig
       dismiss: Verwerfen
+      select: Auswählen
     formatting_help:
       label: Markdown-Formatierung
       title: Mehr über die Textformatierung mit Markdown lernen
@@ -1544,7 +1545,6 @@ de:
     parent_group_members_can_see_private_threads: Mitglieder der Hauptgruppe können private Threads sehen
     parent_group_members_can_see_private_threads_help: Erlaube Mitgliedern von %{parent}, Threads und Abstimmungen in dieser Gruppe zu sehen, ohne daran teilzunehmen
     members_can_announce: Mitglieder können alle Mitglieder der Gruppe benachrichtigen
-    members_can_announce_help: Mitgliedern erlauben, alle in der Gruppe über einen Thread oder eine Abstimmung zu benachrichtigen
     members_can_add_members: Mitglieder können andere Mitglieder einladen
     members_can_add_members_help: Erlaube Mitgliedern, andere Mitglieder in diese Gruppe einzuladen
     members_can_add_guests: Mitglieder können Gäste einladen
@@ -1604,6 +1604,7 @@ de:
     role_option_members: Alle Mitglieder
     role_option_moderators: Moderatoren und Gruppen-Admins
     role_option_admins: Nur Gruppen-Admins
+    members_can_announce_help: Mitgliedern erlauben, alle in der Gruppe über einen Thread oder per @Erwähnung der Gruppe zu benachrichtigen
   group_export_modal:
     title: Gruppendaten exportieren
     body: |
@@ -2423,6 +2424,7 @@ de:
     legacy_vote_reasons_description: Die Begründungen der im alten anonymen Abstimmungsformat abgegebenen Stimmen werden als reiner Text angezeigt
     anonymous_voting_participant_notice: Die Abstimmung ist anonym. Du kannst deine Stimme nach dem Absenden weder einsehen noch ändern. Die Ergebnisse sind erst nach Ende der Abstimmung verfügbar.
     votes_have_different_weights: Bei dieser Umfrage haben die einzelnen Stimmen unterschiedliche Gewichtungen, manche zählen mehr als andere.
+    no_voters_yet: Zu %{poll_type} wurden noch keine Abstimmenden hinzugefügt.
   poll_common_collapsed:
     by_who: von %{name}
   poll_common_calendar_invite:
@@ -3024,6 +3026,10 @@ de:
     short_reason_can_be_helpful: Kurze Abstimmungsgründe sind leichter verständlich. Eine Sammlung prägnanter Begründungen ist eine hervorragende Ressource für die Entscheidungsfindung.
     shuffle_options: Zufallsoptionen
     selected_people_only: Nur für ausgewählte Personen
+    voter_audience_group: Alle in der Gruppe
+    voter_audience_delegates: Delegierte
+    voter_audience_none: Nur ausgewählte Personen
+    voter_audience_hint: Beim Start einer Abstimmung aus dieser Vorlage unter „Abstimmende verwalten“ vorausgewählt
   poll_common_form:
     quorum: Quorum
     participation_quorum: Teilnahmequorum
@@ -3182,6 +3188,11 @@ de:
     quorum_more_than: Mehr als
     quorum_vote_weight_placeholder_gt: Prozent des Stimmgewichts der Stimmberechtigten (0–99)
     quorum_voters_placeholder_gt: Prozent der Stimmberechtigten (0–99)
+    issue_votes_to_new_group_members: Stimmen auch an Personen vergeben, die dieser Gruppe später beitreten
+    issue_votes_to_new_thread_members: Stimmen auch an Personen vergeben, die diesem Thread später beitreten
+    new_group_members_receive_votes: Neue Gruppenmitglieder erhalten automatisch eine Stimme
+    new_thread_members_receive_votes: Neue Thread-Mitglieder erhalten automatisch eine Stimme
+    no_delegates_in_group_hint: Diese Vorlage wählt standardmäßig Delegierte aus, aber in dieser Gruppe sind noch keine Mitglieder als Delegierte markiert.
   poll_receipts_page:
     participation_status_requires_min_votes: Hier wird angezeigt, wer teilnahmeberechtigt war. Ob die einzelnen Personen abgestimmt haben, wird nur angezeigt, wenn mindestens %{count} Personen abgestimmt haben.
     see_votes_if_quorum_reached: Wenn die Abstimmung beendet ist und das Quorum erreicht ist, siehst du, wer seine Stimme abgegeben hat.

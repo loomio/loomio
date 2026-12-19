@@ -373,6 +373,7 @@ en:
       pin: Pin
       unpin: Unpin
       search: Search
+      select: Select
       filter: Filter
       back: Back
       next: Next
@@ -1896,7 +1897,7 @@ en:
     parent_group_members_can_see_private_threads: Parent group members can see private threads
     parent_group_members_can_see_private_threads_help: Allow members of %{parent} to see, but not participate in, threads and polls within this group
     members_can_announce: Members can notify everyone in the group
-    members_can_announce_help: Allow members to notify everyone in the group about a thread or poll
+    members_can_announce_help: Allow members to notify everyone in the group about a thread or by @mentioning the group
     members_can_add_members: Members can invite members
     members_can_add_members_help: Allow members to invite people to join this group
     who_can_add_members: Who can invite members and approve requests
@@ -2814,6 +2815,7 @@ en:
     results_hidden_until_closed: Results will be shown after voting has closed
     results_hidden_until_vote: Results will be shown after you vote
     unable_to_vote: You have not been invited to vote on this %{poll_type}
+    no_voters_yet: No voters have been added to this %{poll_type} yet.
     draft_mode: Voting disabled. This is not open for voting yet.
     voting_opens_at: "This %{poll_type} opens for voting %{time}"
     for_this_proposal_to_pass: "For this proposal to pass:"
@@ -2834,6 +2836,10 @@ en:
     location_placeholder: Where will this meeting take place?
   poll_common_settings:
     who_can_vote: Who can vote?
+    voter_audience_group: Everyone in the group
+    voter_audience_delegates: Delegates
+    voter_audience_none: Selected people only
+    voter_audience_hint: Preselected in Manage voters when starting a poll from this template
     short_reason_can_be_helpful: Short vote reasons are easier to understand. A collection of concise reasons is a great resource for making a decision.
     specified_voters_only_true: Invited people only
     selected_people_only: Selected people only
@@ -3108,6 +3114,11 @@ en:
     count_voters_added: "%{count} voters added"
     notify_voters_when_voting_opens: Notify voters when voting opens
     voters_notified_when_opens: Voters will be notified when voting opens
+    issue_votes_to_new_group_members: Also issue votes to people who join this group later
+    issue_votes_to_new_thread_members: Also issue votes to people who join this thread later
+    new_group_members_receive_votes: New group members automatically receive a vote
+    new_thread_members_receive_votes: New thread members automatically receive a vote
+    no_delegates_in_group_hint: This template defaults to delegates, but no members of this group are marked as delegates yet.
     poll_type_created: "%{poll_type} created"
     poll_type_started: "%{poll_type} started"
     poll_type_updated: "%{poll_type} updated"

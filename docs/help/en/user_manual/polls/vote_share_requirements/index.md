@@ -12,15 +12,25 @@ In the proposal form, select the edit icon beside an option.
 
 ## Eligible voters and votes cast
 
-The percentage can be based on either **Votes cast** or **Eligible voters**.
+The percentage can be based on either **Votes cast** or **Eligible voters**, using one of four comparisons: **At least**, **More than**, **No more than**, or **Less than**.
 
 **Eligible voters** means everyone who is able to vote in the proposal. **Votes cast** means only the votes that have been submitted.
 
-A requirement of 75 percent agreement from eligible voters passes only when at least 75 percent of all eligible voters choose that option.
+A requirement of **At least 75%** of eligible voters passes when 75 percent or more of all eligible voters choose that option. A requirement of **More than 50%** of votes cast requires strictly more than half of submitted votes, so an exact 50–50 split does not pass.
 
-A requirement of 60 percent agreement from votes cast passes when 60 percent of submitted votes support the option, regardless of overall turnout. Add a quorum when your process also requires a minimum level of participation.
+A requirement based on votes cast evaluates only submitted votes, regardless of overall turnout. Add a [quorum](/en/user_manual/polls/quorum/) when your process also requires a minimum level of participation.
 
 With [weighted voting](/en/user_manual/polls/weighted_voting), both bases use vote weights. **Vote weight cast** compares an option's weighted total to all vote weight cast. **Eligible vote weight** compares it to the weight of all eligible voters, including people who have not voted. For example, one voter with 70 of 100 eligible vote weight can meet a 60 percent agreement requirement based on eligible vote weight.
+
+<!-- translation-section: exclude-from-votes-cast -->
+
+## Exclude an option from votes cast
+
+Check **Exclude from votes cast** on a response option—most commonly **Abstain**—when your rules count abstentions toward participation and quorum, but leave them out of the percentage of votes cast.
+
+For example, in a proposal with **Yes**, **No**, and **Abstain**, excluding **Abstain** from votes cast and setting **Yes** to **More than 50% of Votes cast** means the proposal passes whenever more people vote **Yes** than **No**, regardless of how many choose **Abstain**. Anyone who votes **Abstain** still counts toward participation and quorum.
+
+An option excluded from votes cast cannot itself be tested against **Votes cast** (or **Vote weight cast**), though it can still be tested against **Eligible voters** (or **Eligible vote weight**).
 
 <!-- translation-section: different-vote-share-requirements -->
 
@@ -32,7 +42,7 @@ A proposal can have requirements on more than one option. For example:
 - Abstention must be no more than 30 percent of votes cast.
 - Block must be no more than 0 percent of votes cast.
 
-Setting an option to **No more than 0%** is a common pattern. It means the proposal cannot pass if anyone chooses that option. Use it on **Block** so a single block stops the proposal.
+Setting an option to **No more than 0%** is a common pattern. It means the proposal cannot pass if anyone chooses that option. Use it on **Block** so a single block stops the proposal. The built-in **Majority** template uses **More than 50% of Votes cast** on **Yes**.
 
 With weighted voting, only a block with a positive vote weight exceeds a 0 percent requirement. A block with weight `0` adds no weight to the result.
 

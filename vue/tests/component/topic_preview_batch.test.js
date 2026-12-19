@@ -112,7 +112,9 @@ const stubs = {
   ActiveTimeAgo: true,
   CommonIcon: true,
   DismissModalButton: true,
+  'poll-common-icon-panel': true,
   PollCommonIconPanel: true,
+  'poll-common-closing-at': true,
   PollCommonClosingAt: true
 };
 
@@ -261,13 +263,78 @@ describe('TopicPreview and TopicPreviewList', () => {
     const rows = wrapper.findAll('.topic-preview');
     expect(rows[0].find('.topic-preview__items-count').text()).toBe('1 item');
     expect(rows[0].find('.topic-preview__participants').exists()).toBe(false);
-    expect(rows[0].find('.topic-preview__unread-dot').exists()).toBe(true);
+    expect(rows[0].find('.topic-preview__title').classes()).toContain('topic-preview__title--unread');
+    expect(rows[0].find('.topic-preview__unread-count').exists()).toBe(false);
 
     expect(rows[1].find('.topic-preview__items-count').text()).toBe('5 items');
     expect(rows[1].find('.topic-preview__participants').exists()).toBe(true);
     expect(rows[1].find('.topic-preview__unread-count').text()).toContain('3 unread');
     expect(rows[1].find('.topic-preview__status-pill').exists()).toBe(true);
     expect(rows[1].find('.topic-preview__muted-icon').exists()).toBe(true);
+  });
+
+  it('shows a Vote chip and closing time in the meta row for standalone polls that need a vote', () => {
+    const makePollTopicable = (overrides = {}) => ({
+      id: 1,
+      title: 'Standalone poll',
+      authorId: 2,
+      pollType: 'poll',
+      closingAt: new Date('2027-01-01T00:00:00Z'),
+      closedAt: null,
+      isOpened: () => true,
+      isVotable: () => true,
+      isScheduled: () => false,
+      pieSlices: () => [],
+      myStance: () => null,
+      iCanVote: () => true,
+      iHaveVoted: () => false,
+      ...overrides
+    });
+    const unvotedPollTopic = makeTopic({
+      id: 1,
+      topicableType: 'Poll',
+      isUnread: () => false,
+      topicable: () => makePollTopicable({ id: 1, iHaveVoted: () => false })
+    });
+    const votedPollTopic = makeTopic({
+      id: 2,
+      topicableType: 'Poll',
+      isUnread: () => false,
+      topicable: () => makePollTopicable({ id: 2, title: 'Voted poll', iHaveVoted: () => true })
+    });
+
+    wrapper = mount(TopicPreviewList, {
+      props: { topics: [unvotedPollTopic, votedPollTopic], total: 2 },
+      global: { plugins: [vuetify, i18n], components: { TopicPreview }, stubs }
+    });
+
+    const rows = wrapper.findAll('.topic-preview');
+    expect(rows[0].find('.topic-preview__needs-vote').text()).toContain('Vote');
+    expect(rows[0].find('.topic-preview__poll-closing').exists()).toBe(true);
+    expect(rows[1].find('.topic-preview__needs-vote').exists()).toBe(false);
+  });
+
+  it('supports toggling selection mode externally via v-model:selecting', async () => {
+    const t1 = makeTopic({ id: 1 });
+    const t2 = makeTopic({ id: 2 });
+
+    wrapper = mount(TopicPreviewList, {
+      props: { topics: [t1, t2], total: 2, selecting: true },
+      global: { plugins: [vuetify, i18n], components: { TopicPreview }, stubs }
+    });
+
+    expect(wrapper.find('.topic-batch-bar').exists()).toBe(true);
+    expect(wrapper.find('.topic-batch-bar__count').text()).toContain('0 selected');
+    expect(wrapper.findAll('.topic-preview__checkbox').length).toBe(2);
+
+    // Clicking anywhere on a row while selecting toggles its selection instead of navigating
+    const rows = wrapper.findAll('.topic-preview');
+    expect(rows[0].attributes('href')).toBeUndefined();
+    await rows[0].trigger('click');
+    expect(wrapper.find('.topic-batch-bar__count').text()).toContain('1 selected');
+
+    await wrapper.find('.topic-batch-bar__clear').trigger('click');
+    expect(wrapper.emitted('update:selecting')?.at(-1)).toEqual([false]);
   });
 });
 

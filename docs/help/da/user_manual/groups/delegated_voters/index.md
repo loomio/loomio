@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 747e532dd9269fef
+  introduction: 80ee6d84a106b63c
 title: Delegerede vælgere
 title_source: 71bebf9802e7d67d
 title_generated: f132f06db9ac302e
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -25,12 +25,12 @@ Kun en gruppeadmin kan tildele eller fjerne status som delegeret. Vælg et eller
 
 ![Handlingen Gør delegeret i værktøjslinjen til valg af medlemmer](member_make_delegate.png)
 
-For at oprette en afstemning eller et forslag, som kun delegerede kan stemme om, skal du vælge **Kun udvalgte personer** i afstemningens indstillinger.
+Hvis du vil gøre delegerede til standardvælgere i en tilbagevendende beslutningsproces, skal du sætte **Hvem kan stemme?** til **Delegerede** i en [afstemningsskabelon](/en/user_manual/polls/poll_templates). Hver gang nogen starter en afstemning fra den skabelon, er **Delegerede fra [gruppenavn]** forudvalgt i **Administrer vælgere**.
 
-![Indstillingen Kun udvalgte personer ved oprettelse af et forslag](poll_invited_people_only.png)
+![Hvem kan stemme sat til Delegerede i en afstemningsskabelon](poll_invited_people_only.png)
 
-Når du vælger, hvem du vil invitere til at stemme, skal du vælge **Delegerede fra [gruppenavn]**.
+For en enkelt afstemning fjerner du den forudvalgte gruppe og vælger **Delegerede fra [gruppenavn]**, når **Administrer vælgere** åbner, efter at afstemningen er startet.
 
-![Valgmuligheden Delegerede fra All Hands Sailing Club i formularen til invitation til at stemme](poll_invite_delegates_group.png)
+![Muligheden Delegerede fra All Hands Sailing Club i Administrer vælgere](poll_invite_delegates_group.png)
 
 For at se alle delegerede i en gruppe skal du åbne fanen **Medlemmer** og vælge **Delegerede** i filtermenuen.

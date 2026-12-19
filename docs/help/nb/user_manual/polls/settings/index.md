@@ -2,12 +2,12 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
-  who-can-vote: c9cb72fec8cea6aa
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
+  who-can-vote: ed1f0dd8bef42c67
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -25,12 +25,12 @@ sections:
 generated:
   introduction: f8ccf5ecb48b3899
   setting-up-a-proposal-or-poll: 38134ef6a13562dc
-  proposal-and-poll-templates: 9bda4247998680b6
+  proposal-and-poll-templates: 215275f07662a248
   add-content: 7c9643c1b28f30bc
   voting-options: 90460e1e3eb043c5
-  edit-voting-options: d1179d7eaae2b421
-  opening-time: 8227f50c6a1c1f14
-  who-can-vote: a7ea48fc9ce2aa28
+  edit-voting-options: 9407bbc95ab0e183
+  opening-time: 31a760b0a4a56f75
+  who-can-vote: bd7cc481aee3804a
   more-settings: ccd1b096ff89261c
   reminder: 3fae416ed0b43abe
   anonymous-voting: 363c09b4e7cf4ab9
@@ -50,8 +50,8 @@ title_source: 74a883a037bc227f
 title_generated: f61135856052856a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -71,7 +71,7 @@ Angi hvordan et forslag eller en avstemning fungerer, hvem som kan stemme, og hv
 
 Velg malen for forslag eller avstemning som du vil bruke.
 
-![Forslagsskjemaet, fra tittel og detaljer til stemmealternativer, varighet, hvem som kan stemme, og det sammenfoldede panelet Flere innstillinger](proposal_new.png)
+![Forslagsskjemaet, fra tittel og detaljer til stemmealternativer, varighet og det sammenfoldede panelet Flere innstillinger](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Velg blyantikonet ved siden av et stemmealternativ for å redigere det:
 - **Ikon:** Et ikon for alternativet, for eksempel tommel opp, tommel ned, Avstår eller Blokkerer.
 - **Betydning:** En setning som forklarer hva det innebærer å velge dette alternativet.
 - **Spørsmål til begrunnelse:** Et spørsmål som oppfordrer velgerne til å forklare valget sitt.
+- **Krav til stemmeandel** og **Utelat fra avgitte stemmer:** Tilgjengelig på forslag for å angi grenser for vedtak eller avslag, eller for å utelate et alternativ som **Avstår** fra avgitte stemmer. Se [Krav til stemmeandel](/en/user_manual/polls/vote_share_requirements/).
 
 ![Dialogboksen Rediger stemmealternativ med Alternativnavn, Ikon, Betydning og Spørsmål til begrunnelse](proposal_edit_option.png)
 
@@ -113,25 +114,21 @@ Velg blyantikonet ved siden av et stemmealternativ for å redigere det:
 
 ### Varighet
 
-Som standard åpner stemmegivningen umiddelbart når du starter avstemningen. Hvis du vil planlegge den til senere, fjerner du avmerkingen for **Stemmegivningen åpner umiddelbart** og velger dato og klokkeslett for åpning.
+Som standard åpner stemmegivningen straks når du starter avstemningen. Hvis du vil planlegge den til senere, fjerner du avmerkingen for **Stemmegivningen åpner straks** og velger dato og klokkeslett for åpning.
 
-Planlegging lar deg gi folk tid til å diskutere før stemmegivningen åpner, eller forberede avstemninger og legge til velgere på forhånd. Folk kan se en planlagt avstemning før den åpner, men de kan ikke stemme før åpningstidspunktet. Velgerne blir varslet når stemmegivningen åpner, i stedet for når du legger dem til.
+Planlegging lar deg gi folk tid til å diskutere før stemmegivningen åpner, eller forberede avstemninger og legge til velgere på forhånd. Folk kan se en planlagt avstemning før den åpner, men de kan ikke stemme før åpningstidspunktet. Du kan velge om velgerne skal varsles når stemmegivningen åpner, i [Administrer velgere](/en/user_manual/polls/manage_voters).
 
-For å åpne en planlagt avstemning tidligere velger du **Rediger avstemning**, merker av for **Stemmegivningen åpner umiddelbart** og lagrer.
+For å åpne en planlagt avstemning tidligere velger du **Rediger avstemning**, merker av for **Stemmegivningen åpner straks** og lagrer.
 
-- **Varsle velgerne når avstemningen åpner:** Merket av som standard, slik at alle velgere får et varsel når stemmegivningen åpner. Fjern avmerkingen for å åpne stemmegivningen uten å sende varsler.
 - **Sluttdato og klokkeslett:** Velg når stemmegivningen lukkes. Gi folk nok tid til å stemme – for eksempel ved å lukke avstemningen før et møte eller unngå helger, slik at påminnelser kommer på et passende tidspunkt. Du kan lukke en avstemning tidligere eller utsette sluttidspunktet mens den er åpen.
 
 <!-- translation-section: who-can-vote -->
 
 ### Hvem kan stemme?
 
-Velg hvem som kan stemme i avstemningen:
+Når du har startet eller planlagt en avstemning, åpnes **Administrer velgere** automatisk slik at du kan tildele stemmer og eventuelt varsle velgerne. Mottakerfeltet er forhåndsutfylt med malens standardmålgruppe for velgere – **Alle i gruppen** (eller **Alle i tråden** i en direktetråd), **Delegater**, eller tomt for **Bare utvalgte personer**.
 
-- **Alle i gruppen** (eller **Alle i tråden**): Alle med tilgang til avstemningen kan stemme, også de som blir med senere.
-- **Bare utvalgte personer:** Bare personene du legger til, kan stemme. Bruk dette når bare enkelte medlemmer skal stemme, for eksempel et styre eller en komité.
-
-Når du starter en avstemning med **Bare utvalgte personer**, åpnes **Administrer velgere**, slik at du kan legge til velgere. Du kan legge til eller fjerne velgere senere. Se [Administrer velgere](/en/user_manual/polls/manage_voters).
+Du kan justere hvem som får stemme før du inviterer dem, velge om nye gruppe- eller trådmedlemmer automatisk skal få stemme når du inviterer din egen gruppe eller tråd, og legge til eller fjerne velgere senere. Se [Administrer velgere](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 
