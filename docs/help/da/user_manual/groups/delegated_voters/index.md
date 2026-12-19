@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: 98622d82a6fcd0bd
+  introduction: 747e532dd9269fef
 title: Delegerede vælgere
 title_source: 71bebf9802e7d67d
 title_generated: f132f06db9ac302e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,9 +21,9 @@ Brug delegerede, når alle i en gruppe skal dele det samme diskussionsrum, men k
 
 Brug i stedet en privat undergruppe, når disse medlemmer også har brug for diskussioner, filer eller en medlemsliste, som andre medlemmer ikke skal kunne se.
 
-Kun en gruppeadmin kan tildele eller fjerne status som delegeret. Åbn handlingsmenuen ud for en persons navn på fanen **Medlemmer** på din gruppeside, og vælg **Gør delegeret**. Vælg **Tilbagekald delegeret** i samme menu for at fjerne personens status som delegeret.
+Kun en gruppeadmin kan tildele eller fjerne status som delegeret. Vælg et eller flere medlemmer på fanen **Medlemmer** på din gruppeside ved at klikke på deres avatarer, og vælg derefter **Gør delegeret** (eller **Fjern delegeret** for at fjerne statussen).
 
-![Handlingen Gør delegeret i et medlems menu](member_make_delegate.png)
+![Handlingen Gør delegeret i værktøjslinjen til valg af medlemmer](member_make_delegate.png)
 
 For at oprette en afstemning eller et forslag, som kun delegerede kan stemme om, skal du vælge **Kun udvalgte personer** i afstemningens indstillinger.
 

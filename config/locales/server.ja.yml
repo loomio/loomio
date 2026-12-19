@@ -150,6 +150,15 @@ ja:
     invitation_rate_limit_reached_contact_support: 招待の上限に達しました。サポートにお問い合わせください。
     subscription_thread_limit_reached: この組織はスレッド数の上限に達しました。Loomioを引き続きご利用いただくには、アップグレードしてください。
     attachments_admin_only: このスレッドに添付ファイルを追加できるのは、スレッド管理者とグループ管理者のみです
+    lock_thread_open_polls: スレッドをロックする前に、進行中のアンケートを締め切ってください
+    pin_locked_thread: スレッドを固定する前にロックを解除してください
+    pin_direct_thread: ダイレクトスレッドは固定できません
+    remind_inactive_poll: リマインダーは実施中のアンケートにのみ送信できます
+    remind_anonymous_uncast: 匿名アンケートでは、未投票の人へのリマインダーは送信できません
+    remind_invalid_audience: リマインダーの有効な送信先を選択してください
+    cannot_remove_last_admin: グループには少なくとも1人の管理者が必要です
+    add_to_subgroup_invalid_group: 選択したメンバーは親グループに所属している必要があります
+    add_to_subgroup_pending_member: 保留中の招待は、承認されるまでサブグループに追加できません
   group:
     error:
       handle_must_begin_with_parent_handle: "%{parent_handle} で始める必要があります -"

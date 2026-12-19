@@ -366,6 +366,7 @@ pl:
       export_json: Eksportuj json
       import_json: Importuj json
       save_as_template: Zapisz jako szablon
+      undo: Cofnij
       dismiss: Odrzuć
     formatting_help:
       label: Formatowanie
@@ -1859,6 +1860,8 @@ pl:
     replies_count: "%{count} odpowiedzi"
     unread_count: "%{count} nieprzeczytanych"
     items_count: "%{count} elementów"
+    active_polls: 1 otwarta ankieta | %{count} otwartych ankiet
+    muted: Wyciszony
   dashboard_page:
     polls_to_vote_on: Ankiety do głosowania
     no_polls_to_vote_on: Nie ma ankiet, w których musisz głosować
@@ -3686,3 +3689,120 @@ pl:
     back: Wstecz
     notify: Powiadom
     link_to: Link do
+  batch_topics:
+    select_thread: Zaznacz wątek
+    selected_count: 'Zaznaczono: %{count}'
+    select_all_on_page: Zaznacz wszystkie na tej stronie
+    clear_selection: Wyczyść zaznaczenie
+    page_selected_notice: Zaznaczono wszystkie wątki na tej stronie (%{page_count}).
+    select_all_matching: Zaznacz wszystkie (%{total} %{scope})
+    all_matching_selected_notice: Zaznaczono wszystkie (%{count} %{scope}).
+    threads_in_group: wątków w %{name}
+    matching_threads_in_group: pasujących wątków w %{name}
+    matching_threads: pasujących wątków
+    direct_threads: bezpośrednich wątków
+    mark_as_read: Oznacz jako przeczytane
+    mark_as_unread: Oznacz jako nieprzeczytane
+    pin: Przypnij
+    unpin: Odepnij
+    lock: Zablokuj
+    unlock: Odblokuj
+    tags: Tagi
+    move: Przenieś
+    delete: Usuń
+    apply: Zastosuj
+    add_tags: Dodaj tagi
+    remove_tags: Usuń tagi
+    tags_title: Zaktualizuj tagi (%{count} wątków)
+    tags_scope_hint: Zmiany obejmą %{count} %{scope}
+    move_title: Przenieś %{count} wątków
+    move_scope_hint: Przenoszenie %{count} %{scope}
+    move_private_to_public_warning: Prywatne wątki (%{count}) staną się publiczne w %{group_name}
+    move_direct_anonymous_warning: Zaznaczone wątki (%{count}) zawierają anonimowe ankiety i nie można ich przekształcić w bezpośrednie wątki
+    delete_title: Usuń %{count} wątków
+    delete_confirm_with_days: Czy na pewno chcesz usunąć %{count} wątków? Zostaną trwale usunięte po %{days} dniach
+    delete_confirm_reversible: Czy na pewno chcesz usunąć %{count} wątków? Możesz cofnąć tę operację
+    confirm_action_title: Zastosuj do %{count} wątków
+    confirm_action_body: Zastosować %{action} do %{count} %{scope}?
+    queued: Aktualizowanie %{count} wątków w tle
+    dismissed: Oznaczono %{count} wątków jako przeczytane
+    recalled: Oznaczono %{count} wątków jako nieprzeczytane
+    pinned: Przypięto %{count} wątków
+    unpinned: Odpięto %{count} wątków
+    locked: Zablokowano %{count} wątków
+    unlocked: Odblokowano %{count} wątków
+    tags_updated: Zaktualizowano tagi w %{count} wątkach
+    moved: Przeniesiono %{count} wątków
+    discarded: Usunięto %{count} wątków
+    undiscarded: Przywrócono %{count} wątków
+    undone: Cofnięto działanie
+    completed: Zaktualizowano %{count} wątków
+  batch_polls:
+    select_poll: Zaznacz ankietę
+    page_selected_notice: Zaznaczono wszystkie %{page_count} ankiet na tej stronie.
+    select_all_matching: Zaznacz wszystkie %{total} %{scope}
+    all_matching_selected_notice: Zaznaczono wszystkie %{count} %{scope}.
+    polls_in_group: ankiet w %{name}
+    matching_polls_in_group: pasujących ankiet w %{name}
+    matching_polls: pasujących ankiet
+    remind: Przypomnij
+    close: Zamknij
+    delete: Usuń
+    remind_title: Wyślij przypomnienie (%{count} ankiet)
+    remind_scope_hint: Wysyłanie przypomnienia dla %{count} %{scope}
+    remind_who: Komu chcesz przypomnieć?
+    remind_uncast_label: Osoby, które nie głosowały
+    remind_uncast_with_count: Osoby, które nie głosowały (%{count})
+    remind_all_label: Wszyscy zaproszeni do głosowania
+    remind_all_with_count: Wszyscy zaproszeni do głosowania (%{count})
+    remind_anonymous_uncast_disabled: Zaznaczono ankiety anonimowe, więc przypomnienia można wysłać tylko do wszystkich zaproszonych do głosowania
+    remind_inactive_warning: Zaznaczone ankiety (%{count}) są zamknięte lub jeszcze nieotwarte i nie można wysłać dla nich przypomnienia
+    remind_no_recipients: Nikt nie pasuje do wybranej grupy odbiorców dla tych ankiet
+    remind_preview_error: Nie udało się wczytać szczegółów przypomnienia
+    remind_submit: Wyślij przypomnienie
+    reminded: Wysłano przypomnienia do %{users} osób w %{count} ankietach
+    close_title: Zamknij %{count} ankiet
+    close_confirm: Czy na pewno chcesz zamknąć %{count} ankiet? Zamknięcie kończy głosowanie i nie można go cofnąć
+    closed: Zamknięto %{count} ankiet
+    delete_title: Usuń %{count} ankiet
+    delete_confirm: Czy na pewno chcesz usunąć %{count} ankiet? Możesz cofnąć to działanie
+    discarded: Usunięto %{count} ankiet
+    undiscarded: Przywrócono %{count} ankiet
+  batch_members:
+    select_member: Zaznacz członka
+    page_selected_notice: Zaznaczono wszystkich %{page_count} członków na tej stronie.
+    select_all_matching: Zaznacz wszystkich %{total} %{scope}
+    all_matching_selected_notice: Zaznaczono wszystkich %{count} %{scope}.
+    members_in_group: członków w %{name}
+    matching_members_in_group: pasujących członków w %{name}
+    resend: Wyślij ponownie
+    role: Rola
+    delegate: Delegat
+    make_delegate: Nadaj rolę delegata
+    remove_delegate: Odbierz rolę delegata
+    add_to_subgroup: Dodaj do podgrupy
+    set_title: Ustaw tytuł
+    set_name: Ustaw nazwę
+    history: Historia
+    remove: Usuń
+    resend_title: Wyślij ponownie 1 zaproszenie | Wyślij ponownie zaproszenia (%{count})
+    resend_confirm: Wysłać ponownie zaproszenie e-mail do 1 osoby? | Wysłać ponownie zaproszenie e-mail do %{count} osób?
+    resent: Wysłano ponownie 1 zaproszenie | Wysłano ponownie zaproszenia (%{count})
+    role_updated: Zaktualizowano rolę 1 członka | Zaktualizowano rolę %{count} członków
+    title_modal_title: Ustaw tytuł dla 1 członka | Ustaw tytuł dla %{count} członków
+    title_scope_hint: Ustawi to tytuł dla wszystkich %{count} %{scope}
+    title_clear_hint: Pozostaw puste, aby wyczyścić obecne tytuły
+    title_updated: Zaktualizowano tytuł 1 członka | Zaktualizowano tytuł %{count} członków
+    delegate_added: Nadano rolę delegata 1 członkowi | Nadano rolę delegata %{count} członkom
+    delegate_removed: Odebrano rolę delegata 1 członkowi | Odebrano rolę delegata %{count} członkom
+    remove_title: Usuń 1 członka | Usuń %{count} członków
+    remove_confirm_group: Czy na pewno chcesz usunąć 1 członka z %{group}? Zostanie też usunięty ze wszystkich podgrup. | Czy na pewno chcesz usunąć %{count} członków z %{group}? Zostaną też usunięci ze wszystkich podgrup.
+    remove_confirm_subgroup: Czy na pewno chcesz usunąć 1 członka z %{group}? Pozostanie w grupie nadrzędnej. | Czy na pewno chcesz usunąć %{count} członków z %{group}? Pozostaną w grupie nadrzędnej.
+    removed: Usunięto 1 członka | Usunięto %{count} członków
+    subgroup_title: Dodaj 1 członka do podgrupy | Dodaj %{count} członków do podgrupy
+    subgroup_scope_hint: Doda to wszystkich %{count} %{scope} do wybranej podgrupy
+    subgroup_select_label: Wybierz podgrupę
+    subgroup_submit: Dodaj do podgrupy
+    added_to_subgroup: Dodano 1 członka do %{subgroup} | Dodano %{count} członków do %{subgroup}
+    added_to_subgroup_some_existing: Dodano %{added} do %{subgroup} (%{existing} już jest w podgrupie)
+    all_already_in_subgroup: Wszyscy zaznaczeni członkowie są już w %{subgroup}

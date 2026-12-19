@@ -1,10 +1,10 @@
 ---
 title: Hallitse äänestäjiä
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: 2ff05dc4463cf45e
   add-voters-to-the-poll: adb76228f3a54557
   remove-people-from-the-poll: '09aaf630adf706bf'
-  remind-people-to-vote: ec61f64a9e1db38c
+  remind-people-to-vote: 2e579d5c17b7b994
   view-notification-history: c52869bf664ac52a
   close-early: 9b093d1c42825567
   reopen: 3a3a0def40521d37
@@ -129,6 +129,8 @@ Anonyymistä kyselystä ei voi poistaa henkilöitä. [Äänipainoja](/en/user_ma
 ### Muistuta ihmisiä äänestämään
 
 Valitse kyselystä **Muistuttaa**, valitse vastaanottajat (esimerkiksi **Äänestämättä olevat**), lisää viesti ja lähetä muistutus valitsemalla **Muistuttaa**.
+
+Jos haluat muistuttaa äänestäjiä useasta avoimesta kyselystä kerralla, avaa **Kyselyt**-välilehti, valitse mukaan otettavien kyselyjen kuvakkeet ja valitse **Muistuttaa**. Voit muistuttaa äänestämättä olevia tai kaikkia äänestämään kutsuttuja; jos yksikin valituista kyselyistä on anonyymi, muistutuksen voi lähettää vain kaikille äänestämään kutsutuille.
 
 ![Äänestämättä oleville osoitettu muistutus, jonka viestissä kerrotaan päätöksen määräajasta](proposal_remind.png)
 

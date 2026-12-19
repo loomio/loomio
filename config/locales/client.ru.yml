@@ -366,6 +366,7 @@ ru:
       export_json: Экспорт в формате JSON
       import_json: Импортировать json
       save_as_template: Сохранить как шаблон
+      undo: Отменить
       dismiss: Отклонить
     formatting_help:
       label: Форматирование
@@ -1845,6 +1846,8 @@ ru:
     replies_count: "%{count} ответов"
     unread_count: "%{count} непрочитано"
     items_count: "%{count} товаров"
+    active_polls: 1 открытый опрос | %{count} открытых опросов
+    muted: Без звука
   dashboard_page:
     polls_to_vote_on: Опросы для голосования
     no_polls_to_vote_on: Нет опросов, в которых нужно голосовать
@@ -3659,3 +3662,120 @@ ru:
     back: Назад
     notify: Уведомить
     link_to: Ссылка на
+  batch_topics:
+    select_thread: Выбрать ветку
+    selected_count: 'Выбрано: %{count}'
+    select_all_on_page: Выбрать все на странице
+    clear_selection: Снять выбор
+    page_selected_notice: Выбраны все ветки на этой странице (%{page_count}).
+    select_all_matching: Выбрать все %{total} %{scope}
+    all_matching_selected_notice: Выбраны все %{count} %{scope}.
+    threads_in_group: веток в %{name}
+    matching_threads_in_group: подходящих веток в %{name}
+    matching_threads: подходящих веток
+    direct_threads: личных веток
+    mark_as_read: Отметить прочитанными
+    mark_as_unread: Отметить непрочитанными
+    pin: Закрепить
+    unpin: Открепить
+    lock: Заблокировать
+    unlock: Разблокировать
+    tags: Теги
+    move: Переместить
+    delete: Удалить
+    apply: Применить
+    add_tags: Добавить теги
+    remove_tags: Удалить теги
+    tags_title: 'Обновить теги (веток: %{count})'
+    tags_scope_hint: Изменения затронут %{count} %{scope}
+    move_title: Переместить ветки (%{count})
+    move_scope_hint: Перемещение %{count} %{scope}
+    move_private_to_public_warning: Приватные ветки (%{count}) станут публичными в %{group_name}
+    move_direct_anonymous_warning: Выбранные ветки (%{count}) содержат анонимные опросы и не могут стать личными ветками
+    delete_title: Удалить ветки (%{count})
+    delete_confirm_with_days: Удалить выбранные ветки (%{count})? Они будут окончательно удалены через %{days} дн.
+    delete_confirm_reversible: Удалить выбранные ветки (%{count})? Это действие можно отменить
+    confirm_action_title: Применить к веткам (%{count})
+    confirm_action_body: Применить «%{action}» для %{count} %{scope}?
+    queued: Обновление веток в фоне (%{count})
+    dismissed: Отмечены прочитанными (%{count})
+    recalled: Отмечены непрочитанными (%{count})
+    pinned: 'Закреплено веток: %{count}'
+    unpinned: 'Откреплено веток: %{count}'
+    locked: 'Заблокировано веток: %{count}'
+    unlocked: 'Разблокировано веток: %{count}'
+    tags_updated: 'Обновлены теги для веток: %{count}'
+    moved: 'Перемещено веток: %{count}'
+    discarded: 'Удалено веток: %{count}'
+    undiscarded: 'Восстановлено веток: %{count}'
+    undone: Действие отменено
+    completed: 'Обновлено веток: %{count}'
+  batch_polls:
+    select_poll: Выбрать опрос
+    page_selected_notice: Выбраны все опросы на этой странице (%{page_count}).
+    select_all_matching: Выбрать все %{scope} (%{total})
+    all_matching_selected_notice: Выбраны все %{scope} (%{count}).
+    polls_in_group: опросы в %{name}
+    matching_polls_in_group: подходящие опросы в %{name}
+    matching_polls: подходящие опросы
+    remind: Напомнить
+    close: Закрыть
+    delete: Удалить
+    remind_title: 'Отправить напоминание (опросов: %{count})'
+    remind_scope_hint: 'Отправка напоминания: %{scope} (%{count})'
+    remind_who: Кому отправить напоминание?
+    remind_uncast_label: Тем, кто не проголосовал
+    remind_uncast_with_count: Тем, кто не проголосовал (%{count})
+    remind_all_label: Всем приглашённым проголосовать
+    remind_all_with_count: Всем приглашённым проголосовать (%{count})
+    remind_anonymous_uncast_disabled: Выбраны анонимные опросы, поэтому напоминание можно отправить только всем приглашённым проголосовать
+    remind_inactive_warning: Некоторые выбранные опросы (%{count}) закрыты или ещё не открыты — для них нельзя отправить напоминание
+    remind_no_recipients: Для этих опросов нет получателей в выбранной аудитории
+    remind_preview_error: Не удалось загрузить данные напоминания
+    remind_submit: Отправить напоминание
+    reminded: 'Напоминания отправлены %{users} участникам (опросов: %{count})'
+    close_title: Закрыть опросы (%{count})
+    close_confirm: Вы уверены, что хотите закрыть выбранные опросы (%{count})? Закрытие завершит приём голосов, и это действие нельзя отменить
+    closed: 'Закрыто опросов: %{count}'
+    delete_title: Удалить опросы (%{count})
+    delete_confirm: Вы уверены, что хотите удалить выбранные опросы (%{count})? Это действие можно отменить
+    discarded: 'Удалено опросов: %{count}'
+    undiscarded: 'Восстановлено опросов: %{count}'
+  batch_members:
+    select_member: Выбрать участника
+    page_selected_notice: Выбраны все %{page_count} участников на этой странице.
+    select_all_matching: Выбрать всех %{total} %{scope}
+    all_matching_selected_notice: Выбраны все %{count} %{scope}.
+    members_in_group: участников в %{name}
+    matching_members_in_group: подходящих участников в %{name}
+    resend: Отправить снова
+    role: Роль
+    delegate: Делегат
+    make_delegate: Назначить делегатом
+    remove_delegate: Снять роль делегата
+    add_to_subgroup: Добавить в подгруппу
+    set_title: Задать должность
+    set_name: Задать имя
+    history: История
+    remove: Удалить
+    resend_title: Повторно отправить 1 приглашение | Повторно отправить %{count} приглашений
+    resend_confirm: Отправить письмо с приглашением повторно 1 человеку? | Отправить письмо с приглашением повторно %{count} людям?
+    resent: Повторно отправлено 1 приглашение | Повторно отправлено %{count} приглашений
+    role_updated: Роль обновлена для 1 участника | Роль обновлена для %{count} участников
+    title_modal_title: Задать должность для 1 участника | Задать должность для %{count} участников
+    title_scope_hint: Должность будет задана для всех %{count} %{scope}
+    title_clear_hint: Оставьте пустым, чтобы очистить текущие должности
+    title_updated: Должность обновлена для 1 участника | Должность обновлена для %{count} участников
+    delegate_added: 1 участник назначен делегатом | %{count} участников назначены делегатами
+    delegate_removed: Роль делегата снята с 1 участника | Роль делегата снята с %{count} участников
+    remove_title: Удалить 1 участника | Удалить %{count} участников
+    remove_confirm_group: Вы уверены, что хотите удалить 1 участника из %{group}? Он также будет удалён из всех подгрупп. | Вы уверены, что хотите удалить %{count} участников из %{group}? Они также будут удалены из всех подгрупп.
+    remove_confirm_subgroup: Вы уверены, что хотите удалить 1 участника из %{group}? Он останется в родительской группе. | Вы уверены, что хотите удалить %{count} участников из %{group}? Они останутся в родительской группе.
+    removed: Удалён 1 участник | Удалено %{count} участников
+    subgroup_title: Добавить 1 участника в подгруппу | Добавить %{count} участников в подгруппу
+    subgroup_scope_hint: Это добавит всех %{count} %{scope} в выбранную подгруппу
+    subgroup_select_label: Выберите подгруппу
+    subgroup_submit: Добавить в подгруппу
+    added_to_subgroup: Добавлен 1 участник в %{subgroup} | Добавлено %{count} участников в %{subgroup}
+    added_to_subgroup_some_existing: Добавлено %{added} в %{subgroup} (%{existing} уже участники)
+    all_already_in_subgroup: Все выбранные участники уже в %{subgroup}

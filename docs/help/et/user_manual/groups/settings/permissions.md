@@ -6,7 +6,7 @@ sections:
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
   group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  changing-roles: a1fff77354081569
 generated:
   introduction: 5b1d5d85569829c6
   group-admin: 577d81226e3d5559
@@ -14,15 +14,15 @@ generated:
   member: ad0df88ab5d3796e
   comparing-roles: 05c19622d602e396
   group-permissions: 330dcbc764557145
-  changing-roles: 0d1e0eaa8fdbcf92
+  changing-roles: 3a1eeff3c16b681f
 title: Rollid ja õigused
 title_source: 17060310ffb1e91b
 title_generated: 803de3d0c994c051
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -98,6 +98,6 @@ Seade **Administraatorid saavad muuta liikmete kommentaare** lubab administraato
 
 ## Liikme rolli muutmine
 
-Kellegi rolli muutmiseks ava grupi lehel vahekaart **Liikmed**, ava tema nime kõrval olev toimingute menüü ja vali jaotises **Roll** suvand **Administraator**, **Moderaator** või **Liige**.
+Kellegi rolli muutmiseks ava grupi lehel vahekaart **Liikmed**, vali üks või mitu liiget nende avataridel klõpsates ja vali **Roll → Administraator**, **Moderaator** või **Liige**. Grupis peab olema vähemalt üks administraator.
 
-Administraatorid ja moderaatorid saavad avada ka oma toimingute menüü, et astuda madalamale rollile. Mittesalajases alamgrupis saab alamgrupiga liitunud põhigrupi administraator avada oma toimingute menüü ja valida **Administraator**, et saada alamgrupi administraatoriks.
+Administraatorid ja moderaatorid saavad valida ka oma avatari ja avada menüü **Roll**, et astuda madalamale rollile. Mittesalajases alamgrupis saab alamgrupiga liitunud põhigrupi administraator valida oma avatari ja valida **Roll → Administraator**, et saada alamgrupi administraatoriks.

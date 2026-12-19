@@ -1,10 +1,10 @@
 ---
 title: Como usar as discussões
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,14 +16,14 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: e61dd99c32d53f96
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: 9062d3de036b73ed
   thread-anatomy: d83a4730c84183fa
@@ -35,14 +35,14 @@ generated:
   invite-people: afc462e6dca01fe5
   seen-by: ed396dca5f696151
   notified: dbe006404d0c4638
-  actions: f277f4e3ded00075
+  actions: 727ed3d877129826
   print: 25e2d4c79c0ce60b
   markdown: 8cd43af860c820c4
   thread-settings-and-display: 331653c089ff5e91
-  pin-or-unpin-a-thread: 5f3913a67b7e858d
-  move-a-thread: bc80ee38bfa5b65d
-  lock-or-unlock-a-thread: 2b4e6ad7d191ba1a
-  delete-a-thread: 8018b602123497f1
+  pin-or-unpin-a-thread: 5b7d9f119f6d7113
+  move-a-thread: f98d4ab8eea45dac
+  lock-or-unlock-a-thread: 4127841c3bad58c1
+  delete-a-thread: 315b61b02983199f
 title_source: 99e2d1eb313f35c4
 title_generated: df7c7d68c5161ede
 needs_review:
@@ -178,7 +178,7 @@ Defina um número máximo de caracteres por comentário para manter as respostas
 
 ## Ações
 
-A barra lateral direita lista ações para a conversa inteira. Algumas ações também aparecem no menu de três pontos (**⋯**) ao lado de uma conversa na página do grupo.
+A barra lateral direita lista ações para a conversa inteira. Você também pode agir em uma ou mais conversas em qualquer lista **Conversas** selecionando o avatar da pessoa autora da conversa (ou o ícone de enquete) para exibir caixas de seleção e a barra de ferramentas de ações em lote. Selecionar todas as conversas da página permite estender a seleção a todas as conversas correspondentes aos filtros atuais, e a maioria das ações oferece um botão **Desfazer** na mensagem de confirmação.
 
 As ações que você vê dependem das suas permissões. Os admins do grupo podem gerenciar conversas, e as configurações do grupo podem permitir que os membros usem algumas ações de gerenciamento. Consulte [Permissões do grupo](/en/user_manual/groups/settings/permissions).
 
@@ -264,15 +264,15 @@ Os títulos e rótulos usam o idioma que você selecionou. O conteúdo dos parti
 
 As conversas fixadas permanecem no topo da página do grupo. Os grupos costumam fixar discussões de boas-vindas, notícias e comunicados.
 
-Abra o menu de três pontos (**⋯**) ao lado da conversa na página do grupo e selecione **Afixar conversa**. As conversas fixadas são ordenadas pelo momento em que foram fixadas. Para alterar a ordem, desafixe e fixe novamente.
+Selecione uma ou mais conversas na lista **Conversas** do grupo e escolha **Fixar** (ou abra uma conversa e selecione **Afixar conversa**). As conversas fixadas são ordenadas pelo momento em que foram fixadas. Para alterar a ordem, desafixe e fixe novamente.
 
-Selecione **Desafixar conversa** para que a conversa volte à ordem normal de atividade.
+Selecione **Desafixar** para que a conversa volte à ordem normal de atividade.
 
 <!-- translation-section: move-a-thread -->
 
 ### Mover uma conversa
 
-Selecione **Mover tópico** para mover uma conversa para outro grupo, um subgrupo ou transformá-la em uma conversa direta. Ela ficará visível para os membros do grupo de destino e para qualquer pessoa convidada para ela.
+Selecione **Mover tópico** na barra lateral de uma conversa — ou selecione uma ou mais conversas em uma lista **Conversas** e escolha **Mover** — para mover conversas para outro grupo, um subgrupo ou uma conversa direta. As conversas movidas ficam visíveis para os membros do grupo de destino e para qualquer pessoa convidada para elas.
 
 Antes de mover, o Loomio mostra quantas pessoas perderiam o acesso. Você pode escolher mantê-las como convidadas sem enviar notificações:
 
@@ -292,14 +292,14 @@ Para mover itens específicos em vez da conversa inteira, consulte [Mover itens 
 
 Bloqueie uma conversa para arquivá-la como está. Ninguém pode publicar, editar ou convidar pessoas em uma conversa bloqueada. Todas as enquetes ativas precisam ser encerradas antes que você possa bloquear a conversa.
 
-Selecione **Bloquear tópico** em **Ações**. As conversas bloqueadas saem da lista de discussões abertas e recebem a tag **Bloqueado**.
+Selecione **Bloquear tópico** em **Ações**, ou selecione uma ou mais conversas na lista **Conversas** e escolha **Bloquear**. As conversas bloqueadas saem da lista de discussões abertas e recebem a tag **Bloqueado**.
 
-Para encontrar uma conversa bloqueada, abra o filtro de discussões na página do grupo e selecione **Bloqueado**. Abra a conversa e selecione **Desbloquear tópico** para permitir comentários e alterações novamente.
+Para encontrar conversas bloqueadas, abra o filtro de discussões na página do grupo e selecione **Bloqueado**. Abra uma conversa e selecione **Desbloquear tópico**, ou selecione conversas bloqueadas na lista e escolha **Desbloquear**, para reabri-las para comentários e alterações.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Apagar uma conversa
 
-Apagar uma conversa a remove permanentemente e não pode ser desfeito. Bloqueie a conversa se você puder precisar dela mais tarde.
+Apagar uma conversa a remove do grupo. Bloqueie a conversa se quiser mantê-la arquivada para referência.
 
-Selecione **Apagar conversa** e confirme.
+Selecione **Apagar conversa** na barra lateral da conversa e confirme, ou selecione uma ou mais conversas na lista **Conversas** e escolha **Excluir**. Ao apagar na lista de conversas, você pode selecionar **Desfazer** no banner de confirmação para restaurar as conversas apagadas.

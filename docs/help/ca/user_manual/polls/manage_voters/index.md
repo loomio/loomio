@@ -9,7 +9,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -23,7 +23,7 @@ generated:
   engage-people-while-a-poll-is-running: 8e0e98e837015533
   add-voters-to-the-poll: 6b0ac355ead26f5b
   remove-people-from-the-poll: 506c0138fc76551d
-  remind-people-to-vote: 8d44d131000f06e4
+  remind-people-to-vote: 9edd06a8db9bf625
   view-notification-history: 38fed0fedda3f98d
   close-early: 51bf10cc768192a5
   reopen: d7496911bb5f5ab8
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: 47000dbb3e9c0bff
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -129,6 +129,8 @@ No es poden eliminar persones d'una enquesta anònima. En les enquestes amb [pes
 ### Recorda a les persones que votin
 
 Selecciona **Recorda** a l'enquesta, tria els destinataris (com ara **Persones que no han votat**), afegeix un missatge i selecciona **Recorda** per enviar-lo.
+
+Per enviar un recordatori als votants de diverses enquestes obertes alhora, obre la pestanya **Enquestes**, selecciona les icones de les enquestes que vulguis incloure i tria **Recorda**. Pots enviar el recordatori a les persones que no han votat o a tothom que hagi estat convidat a votar; si alguna de les enquestes seleccionades és anònima, els recordatoris només es poden enviar a tothom que hagi estat convidat a votar.
 
 ![Un recordatori adreçat a les persones que no han votat, amb un missatge sobre el termini per prendre la decisió](proposal_remind.png)
 

@@ -138,12 +138,12 @@ test('move_thread_select', async ({ page, manual: screenshot }) => {
   await page.setViewportSize({ width: 1200, height: 1200 });
   await page.goto('/dev/setup_manual_all_hands_subgroups');
   const preview = page.locator('.topic-preview', { hasText: content.base.discussions.winter_safety_policy.title });
-  await preview.locator('.action-menu--btn').click();
-  await page.locator('.v-overlay--active .action-dock__button--move_thread').click();
-  await page.locator('.move-topic-form__group-dropdown .v-field').click();
+  await preview.locator('.topic-preview__prepend').click();
+  await page.locator('.topic-batch-bar__move').click();
+  await page.locator('.batch-move-form__group-dropdown .v-field').click();
   await expect(page.locator('.v-overlay--active .v-list[role="listbox"]')).toBeVisible();
   await screenshot.captureRegion('discussions/discussion_management/move_thread_select', [
-    '.move-topic-form',
+    '.batch-move-form',
     '.v-overlay--active .v-list'
   ], { padding: 12, width: 1100, height: 1200 });
 });

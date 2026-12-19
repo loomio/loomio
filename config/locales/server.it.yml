@@ -159,6 +159,15 @@ it:
     invitation_rate_limit_reached_contact_support: Limite di inviti raggiunto. Contatta l’assistenza.
     subscription_thread_limit_reached: Questa organizzazione ha raggiunto il limite di thread. Esegui l'aggiornamento per continuare a utilizzare Loomio.
     attachments_admin_only: Solo gli amministratori della conversazione e del gruppo possono aggiungere allegati a questa conversazione
+    lock_thread_open_polls: Chiudi i sondaggi aperti prima di bloccare una conversazione
+    pin_locked_thread: Sblocca una conversazione prima di fissarla
+    pin_direct_thread: Le conversazioni dirette non possono essere fissate
+    remind_inactive_poll: I promemoria possono essere inviati solo per i sondaggi aperti
+    remind_anonymous_uncast: Non è possibile inviare promemoria a chi non ha votato per i sondaggi anonimi
+    remind_invalid_audience: Seleziona destinatari validi per il promemoria
+    cannot_remove_last_admin: Un gruppo deve avere almeno un amministratore
+    add_to_subgroup_invalid_group: I membri selezionati devono appartenere al gruppo principale
+    add_to_subgroup_pending_member: Gli inviti in sospeso non possono essere aggiunti a un sottogruppo prima di essere accettati
   group:
     error:
       handle_must_begin_with_parent_handle: Deve iniziare con%{parent_handle}-

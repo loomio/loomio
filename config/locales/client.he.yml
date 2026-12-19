@@ -366,6 +366,7 @@ he:
       export_json: ייצוא json
       import_json: ייבוא json
       save_as_template: שמירה כתבנית
+      undo: ביטול פעולה
       dismiss: דחייה
     formatting_help:
       label: פורמט
@@ -1857,6 +1858,8 @@ he:
     replies_count: "%{count} תשובות"
     unread_count: "%{count} לא נקראו"
     items_count: "%{count} פריטים"
+    active_polls: סקר פתוח אחד | %{count} סקרים פתוחים
+    muted: מושתק
   dashboard_page:
     polls_to_vote_on: סקרים להצביע עליהם
     no_polls_to_vote_on: אין סקרים שאתה צריך להצביע עליהם
@@ -3678,3 +3681,120 @@ he:
     back: חזרה
     notify: שליחת התראה
     link_to: קישור אל
+  batch_topics:
+    select_thread: בחירת שרשור
+    selected_count: נבחרו %{count}
+    select_all_on_page: בחירת הכול בעמוד זה
+    clear_selection: ניקוי הבחירה
+    page_selected_notice: כל %{page_count} השרשורים בעמוד זה נבחרו.
+    select_all_matching: בחירת כל %{total} %{scope}
+    all_matching_selected_notice: כל %{count} %{scope} נבחרו.
+    threads_in_group: שרשורים ב-%{name}
+    matching_threads_in_group: שרשורים תואמים ב-%{name}
+    matching_threads: שרשורים תואמים
+    direct_threads: שרשורים ישירים
+    mark_as_read: סימון כנקרא
+    mark_as_unread: סימון כלא נקרא
+    pin: הצמדה
+    unpin: ביטול הצמדה
+    lock: נעילה
+    unlock: ביטול נעילה
+    tags: תגיות
+    move: העברה
+    delete: מחיקה
+    apply: החלה
+    add_tags: הוספת תגיות
+    remove_tags: הסרת תגיות
+    tags_title: עדכון תגיות (%{count} שרשורים)
+    tags_scope_hint: השינויים יחולו על %{count} %{scope}
+    move_title: העברת %{count} שרשורים
+    move_scope_hint: העברת %{count} %{scope}
+    move_private_to_public_warning: "%{count} שרשורים פרטיים יהפכו לציבוריים ב-%{group_name}"
+    move_direct_anonymous_warning: "%{count} שרשורים שנבחרו כוללים סקרים אנונימיים ולא ניתן להמיר אותם לשרשורים ישירים"
+    delete_title: מחיקת %{count} שרשורים
+    delete_confirm_with_days: האם למחוק %{count} שרשורים? הם יימחקו לצמיתות לאחר %{days} ימים
+    delete_confirm_reversible: האם למחוק %{count} שרשורים? ניתן לבטל פעולה זו
+    confirm_action_title: החלה על %{count} שרשורים
+    confirm_action_body: להחיל %{action} על %{count} %{scope}?
+    queued: עדכון %{count} שרשורים ברקע
+    dismissed: "%{count} שרשורים סומנו כנקראו"
+    recalled: "%{count} שרשורים סומנו כלא נקראו"
+    pinned: "%{count} שרשורים ננעצו"
+    unpinned: בוטלה נעיצת %{count} שרשורים
+    locked: "%{count} שרשורים ננעלו"
+    unlocked: בוטלה נעילת %{count} שרשורים
+    tags_updated: התגיות עודכנו ב-%{count} שרשורים
+    moved: "%{count} שרשורים הועברו"
+    discarded: "%{count} שרשורים נמחקו"
+    undiscarded: "%{count} שרשורים שוחזרו"
+    undone: הפעולה בוטלה
+    completed: "%{count} שרשורים עודכנו"
+  batch_polls:
+    select_poll: בחירת סקר
+    page_selected_notice: כל %{page_count} הסקרים בעמוד זה נבחרו.
+    select_all_matching: בחירת כל %{total} %{scope}
+    all_matching_selected_notice: נבחרו כל %{count} %{scope}.
+    polls_in_group: סקרים ב-%{name}
+    matching_polls_in_group: סקרים תואמים ב-%{name}
+    matching_polls: סקרים תואמים
+    remind: תזכורת
+    close: סגירה
+    delete: מחיקה
+    remind_title: שליחת תזכורת (%{count} סקרים)
+    remind_scope_hint: שליחת תזכורת עבור %{count} %{scope}
+    remind_who: למי לשלוח תזכורת?
+    remind_uncast_label: מי שטרם הצביעו
+    remind_uncast_with_count: מי שטרם הצביעו (%{count})
+    remind_all_label: כל מי שהוזמנו להצביע
+    remind_all_with_count: כל מי שהוזמנו להצביע (%{count})
+    remind_anonymous_uncast_disabled: נבחרו סקרים אנונימיים, ולכן ניתן לשלוח תזכורות רק לכל מי שהוזמנו להצביע
+    remind_inactive_warning: "%{count} מהסקרים שנבחרו סגורים או טרם נפתחו ולא ניתן לשלוח עליהם תזכורת"
+    remind_no_recipients: אין נמענים תואמים לקהל שנבחר עבור סקרים אלה
+    remind_preview_error: לא ניתן לטעון את פרטי התזכורת
+    remind_submit: שליחת תזכורת
+    reminded: נשלחו תזכורות ל-%{users} אנשים ב-%{count} סקרים
+    close_title: סגירת %{count} סקרים
+    close_confirm: לסגור %{count} סקרים? הסגירה מפסיקה את ההצבעה ולא ניתן לבטל אותה
+    closed: "%{count} סקרים נסגרו"
+    delete_title: מחיקת %{count} סקרים
+    delete_confirm: למחוק %{count} סקרים? ניתן לבטל פעולה זו
+    discarded: "%{count} סקרים נמחקו"
+    undiscarded: "%{count} סקרים שוחזרו"
+  batch_members:
+    select_member: בחירת חבר
+    page_selected_notice: כל %{page_count} החברים בדף זה נבחרו.
+    select_all_matching: בחירת כל %{total} %{scope}
+    all_matching_selected_notice: כל %{count} %{scope} נבחרו.
+    members_in_group: החברים ב-%{name}
+    matching_members_in_group: החברים התואמים ב-%{name}
+    resend: שליחה מחדש
+    role: תפקיד
+    delegate: נציג
+    make_delegate: מינוי לנציג
+    remove_delegate: הסרת נציגות
+    add_to_subgroup: הוספה לתת־קבוצה
+    set_title: הגדרת תואר
+    set_name: הגדרת שם
+    history: היסטוריה
+    remove: הסרה
+    resend_title: שליחת הזמנה אחת מחדש | שליחת %{count} הזמנות מחדש
+    resend_confirm: לשלוח מחדש את אימייל ההזמנה לאדם אחד? | לשלוח מחדש את אימייל ההזמנה ל-%{count} אנשים?
+    resent: נשלחה מחדש הזמנה אחת | נשלחו מחדש %{count} הזמנות
+    role_updated: התפקיד עודכן עבור חבר אחד | התפקיד עודכן עבור %{count} חברים
+    title_modal_title: הגדרת תואר לחבר אחד | הגדרת תואר ל-%{count} חברים
+    title_scope_hint: פעולה זו תגדיר את התואר לכל %{count} %{scope}
+    title_clear_hint: יש להשאיר ריק כדי לנקות תארים קיימים
+    title_updated: התואר עודכן עבור חבר אחד | התואר עודכן עבור %{count} חברים
+    delegate_added: חבר אחד מונה לנציג | %{count} חברים מונו לנציגים
+    delegate_removed: תפקיד הנציג הוסר מחבר אחד | תפקיד הנציג הוסר מ-%{count} חברים
+    remove_title: הסרת חבר אחד | הסרת %{count} חברים
+    remove_confirm_group: להסיר חבר אחד מ-%{group}? ההסרה תחול גם על כל תת־הקבוצות. | להסיר %{count} חברים מ-%{group}? ההסרה תחול גם על כל תת־הקבוצות.
+    remove_confirm_subgroup: להסיר חבר אחד מ-%{group}? החברות בקבוצת האם תישמר. | להסיר %{count} חברים מ-%{group}? החברות בקבוצת האם תישמר.
+    removed: הוסר חבר אחד | הוסרו %{count} חברים
+    subgroup_title: הוספת חבר אחד לתת־קבוצה | הוספת %{count} חברים לתת־קבוצה
+    subgroup_scope_hint: פעולה זו תוסיף את כל %{count} %{scope} לתת־הקבוצה שנבחרה
+    subgroup_select_label: בחירת תת־קבוצה
+    subgroup_submit: הוספה לתת־קבוצה
+    added_to_subgroup: נוסף חבר אחד ל-%{subgroup} | נוספו %{count} חברים ל-%{subgroup}
+    added_to_subgroup_some_existing: נוספו %{added} ל-%{subgroup} (%{existing} כבר חברים)
+    all_already_in_subgroup: כל החברים שנבחרו כבר נמצאים ב-%{subgroup}

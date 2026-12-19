@@ -155,6 +155,15 @@ he:
     invitation_rate_limit_reached_contact_support: הגעת למגבלת ההזמנות. יש לפנות לתמיכה.
     subscription_thread_limit_reached: ארגון זה הגיע למגבלת השרשורים שלו. אנא שדרג כדי להמשיך להשתמש ב-Loomio.
     attachments_admin_only: רק מנהלי השרשור ומנהלי הקבוצה יכולים להוסיף קבצים מצורפים לשרשור זה
+    lock_thread_open_polls: יש לסגור סקרים פתוחים לפני נעילת שרשור
+    pin_locked_thread: יש לבטל את נעילת השרשור לפני נעיצתו
+    pin_direct_thread: לא ניתן לנעוץ שרשורים ישירים
+    remind_inactive_poll: ניתן לשלוח תזכורות לסקרים פתוחים בלבד
+    remind_anonymous_uncast: לא ניתן לשלוח תזכורות למי שטרם הצביעו בסקרים אנונימיים
+    remind_invalid_audience: יש לבחור קהל יעד תקין לתזכורת
+    cannot_remove_last_admin: בקבוצה חייב להישאר לפחות מנהל אחד
+    add_to_subgroup_invalid_group: החברים שנבחרו חייבים להשתייך לקבוצת האם
+    add_to_subgroup_pending_member: לא ניתן להוסיף הזמנות ממתינות לתת־קבוצה לפני אישורן
   group:
     error:
       handle_must_begin_with_parent_handle: חייב להתחיל ב-%{parent_handle}-

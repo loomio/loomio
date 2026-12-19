@@ -4,11 +4,13 @@
 
 The **Members** tab on your group page is where you view and search the member directory, invite new people, review join requests, and manage membership.
 
-- **[Roles and permissions](/en/user_manual/groups/settings/permissions):** Assign **Admin**, **Moderator**, or **Member** from a person's actions menu, and compare what each role can do.
+- **[Roles and permissions](/en/user_manual/groups/settings/permissions):** Select one or more members on the **Members** tab and use **Role** to assign **Admin**, **Moderator**, or **Member**, and compare what each role can do.
 - **[Delegated voters](/en/user_manual/groups/delegated_voters):** Mark members as delegates so they can be invited as a voting audience.
 - **[Weighted voting](/en/user_manual/polls/weighted_voting):** Use **Edit vote weights** to set default vote weights for members.
 
-![Member actions menu on the All Hands Sailing Club members page](member_management.png)
+Select a person's avatar on the **Members** tab to reveal checkboxes and the action toolbar. You can act on a single person, select several people, or extend a full-page selection to all matching members under the current filters. Role, title, and delegate changes include an **Undo** button in the confirmation banner.
+
+![Member selection toolbar on the All Hands Sailing Club members page](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -77,35 +79,35 @@ For each request, you can:
 
 ## Managing invitations
 
-Open the filter menu on the **Members** tab and select **Invitations** to see pending invitations. Use the actions menu beside an invitation to manage it.
+Open the filter menu on the **Members** tab and select **Invitations** to see pending invitations. Select one or more pending invitations by clicking their avatars to manage them from the action toolbar.
 
-![Pending invitation actions menu showing delivery history, resend, and cancel options](group_invite_actions.png)
+![Pending invitation toolbar showing resend, role, title, history, and remove options](group_invite_actions.png)
 
-You can also make an invited person a group admin or set their title (for example, "Race Officer") before they accept.
+You can also assign a role or set a title (for example, "Race Officer") before someone accepts.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Invitation delivery history
 
-If someone does not receive their invitation email, a group admin can check its delivery status. Open the actions menu beside their name on the **Members** tab and select **Invitation delivery history** to see when invitations were sent and any recorded delivery problems.
+If someone does not receive their invitation email, a group admin can check its delivery status. Select that person's avatar on the **Members** tab and choose **History** to see when invitations were sent and any recorded delivery problems.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Resend invitations
 
-If someone lost or missed their invitation email, open the actions menu beside their name on the **Members** tab and select **Resend invitation**.
+If people lost or missed their invitation email, select one or more pending invitations on the **Members** tab and choose **Resend**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Canceling invitations
 
-If you entered the wrong email address or no longer want to invite someone, open the actions menu beside their invitation on the **Members** tab and select **Cancel invitation**.
+If you entered the wrong email address or no longer want to invite someone, select one or more pending invitations on the **Members** tab and choose **Remove**.
 
 <!-- translation-section: set-title -->
 
 ## Set title
 
-A member's title shows their role in the group or the organization they represent. You or a group admin can set or change your title by selecting **Set title** from the actions menu beside your name on the **Members** tab.
+A member's title shows their role in the group or the organization they represent. Select your avatar on the **Members** tab and choose **Set title** to update your own title. Group admins can select one or more members and choose **Set title** to set or clear titles for multiple people at once.
 
 ![Set title modal showing a member's role title in All Hands Sailing Club](member_set_title_modal.png)
 
@@ -127,7 +129,7 @@ You can also search for members by email address on the **Members** tab to find 
 
 Group admins can remove anyone from the group. Moderators who have permission to invite members and approve join requests can also remove regular members and cancel pending invitations, but only group admins can remove group admins or moderators.
 
-To remove someone, open the actions menu beside their name and select **Remove from group**.
+To remove one or more people, select their avatars on the **Members** tab and choose **Remove**. In a parent group with subgroups, you can also select accepted members and choose **Add to subgroup** to add them to a subgroup together.
 
 When removed from a group:
 

@@ -372,6 +372,7 @@ de:
       export_json: JSON exportieren
       import_json: JSON importieren
       save_as_template: Als Vorlage speichern
+      undo: Rückgängig
       dismiss: Verwerfen
     formatting_help:
       label: Markdown-Formatierung
@@ -1867,6 +1868,8 @@ de:
     replies_count: "%{count} Antworten"
     unread_count: "%{count} ungelesen"
     items_count: "%{count} Elemente"
+    active_polls: 1 offene Abstimmung | %{count} offene Abstimmungen
+    muted: Stummgeschaltet
   dashboard_page:
     polls_to_vote_on: Umfragen zum Abstimmen
     no_polls_to_vote_on: Es gibt keine Umfragen, über die du abstimmen musst
@@ -3694,3 +3697,120 @@ de:
     back: Zurück
     notify: Benachrichtigen
     link_to: Verlinken
+  batch_topics:
+    select_thread: Thread auswählen
+    selected_count: "%{count} ausgewählt"
+    select_all_on_page: Alle auf dieser Seite auswählen
+    clear_selection: Auswahl aufheben
+    page_selected_notice: Alle %{page_count} Threads auf dieser Seite sind ausgewählt.
+    select_all_matching: Alle %{total} %{scope} auswählen
+    all_matching_selected_notice: Alle %{count} %{scope} sind ausgewählt.
+    threads_in_group: Threads in %{name}
+    matching_threads_in_group: passende Threads in %{name}
+    matching_threads: passende Threads
+    direct_threads: direkte Threads
+    mark_as_read: Als gelesen markieren
+    mark_as_unread: Als ungelesen markieren
+    pin: Anheften
+    unpin: Anheften aufheben
+    lock: Sperren
+    unlock: Entsperren
+    tags: Schlagwörter
+    move: Verschieben
+    delete: Löschen
+    apply: Anwenden
+    add_tags: Schlagwörter hinzufügen
+    remove_tags: Schlagwörter entfernen
+    tags_title: Schlagwörter aktualisieren (%{count} Threads)
+    tags_scope_hint: Änderungen gelten für %{count} %{scope}
+    move_title: "%{count} Threads verschieben"
+    move_scope_hint: "%{count} %{scope} werden verschoben"
+    move_private_to_public_warning: "%{count} private Threads werden in %{group_name} öffentlich"
+    move_direct_anonymous_warning: "%{count} ausgewählte Threads enthalten anonyme Abstimmungen und können nicht in direkte Threads umgewandelt werden"
+    delete_title: "%{count} Threads löschen"
+    delete_confirm_with_days: Möchtest du %{count} Threads wirklich löschen? Sie werden nach %{days} Tagen endgültig gelöscht
+    delete_confirm_reversible: Möchtest du %{count} Threads wirklich löschen? Du kannst diese Aktion rückgängig machen
+    confirm_action_title: Auf %{count} Threads anwenden
+    confirm_action_body: "%{action} auf %{count} %{scope} anwenden?"
+    queued: "%{count} Threads werden im Hintergrund aktualisiert"
+    dismissed: "%{count} Threads als gelesen markiert"
+    recalled: "%{count} Threads als ungelesen markiert"
+    pinned: "%{count} Threads angeheftet"
+    unpinned: "%{count} Threads gelöst"
+    locked: "%{count} Threads gesperrt"
+    unlocked: "%{count} Threads entsperrt"
+    tags_updated: Schlagwörter für %{count} Threads aktualisiert
+    moved: "%{count} Threads verschoben"
+    discarded: "%{count} Threads gelöscht"
+    undiscarded: "%{count} Threads wiederhergestellt"
+    undone: Aktion rückgängig gemacht
+    completed: "%{count} Threads aktualisiert"
+  batch_polls:
+    select_poll: Abstimmung auswählen
+    page_selected_notice: Alle %{page_count} Abstimmungen auf dieser Seite sind ausgewählt.
+    select_all_matching: Alle %{total} %{scope} auswählen
+    all_matching_selected_notice: Alle %{count} %{scope} sind ausgewählt.
+    polls_in_group: Abstimmungen in %{name}
+    matching_polls_in_group: passende Abstimmungen in %{name}
+    matching_polls: passende Abstimmungen
+    remind: Erinnern
+    close: Beenden
+    delete: Löschen
+    remind_title: Erinnerung senden (%{count} Abstimmungen)
+    remind_scope_hint: Erinnerung wird für %{count} %{scope} gesendet
+    remind_who: Wen möchtest du erinnern?
+    remind_uncast_label: Personen, die noch nicht abgestimmt haben
+    remind_uncast_with_count: Personen, die noch nicht abgestimmt haben (%{count})
+    remind_anonymous_uncast_disabled: Es sind anonyme Abstimmungen ausgewählt, daher können Erinnerungen nur an alle zur Abstimmung Eingeladenen gesendet werden
+    remind_inactive_warning: "%{count} ausgewählte Abstimmungen sind beendet oder noch nicht geöffnet und können nicht erinnert werden"
+    remind_no_recipients: Für diese Abstimmungen trifft die ausgewählte Zielgruppe auf niemanden zu
+    remind_preview_error: Erinnerungsdetails konnten nicht geladen werden
+    remind_submit: Erinnerung senden
+    reminded: Erinnerungen an %{users} Personen für %{count} Abstimmungen gesendet
+    close_title: "%{count} Abstimmungen beenden"
+    close_confirm: Möchtest du wirklich %{count} Abstimmungen beenden? Dadurch wird das Abstimmen beendet und kann nicht rückgängig gemacht werden
+    closed: "%{count} Abstimmungen beendet"
+    delete_title: "%{count} Abstimmungen löschen"
+    delete_confirm: Möchtest du wirklich %{count} Abstimmungen löschen? Du kannst diese Aktion rückgängig machen
+    discarded: "%{count} Abstimmungen gelöscht"
+    undiscarded: "%{count} Abstimmungen wiederhergestellt"
+    remind_all_label: Alle zum Abstimmen Eingeladenen
+    remind_all_with_count: Alle zum Abstimmen Eingeladenen (%{count})
+  batch_members:
+    select_member: Mitglied auswählen
+    page_selected_notice: Alle %{page_count} Mitglieder auf dieser Seite sind ausgewählt.
+    select_all_matching: Alle %{total} %{scope} auswählen
+    all_matching_selected_notice: Alle %{count} %{scope} sind ausgewählt.
+    members_in_group: Mitglieder in %{name}
+    matching_members_in_group: passenden Mitglieder in %{name}
+    resend: Erneut senden
+    role: Rolle
+    delegate: Delegierte
+    make_delegate: Als Delegierte festlegen
+    remove_delegate: Delegiertenrolle entfernen
+    add_to_subgroup: Zu Untergruppe hinzufügen
+    set_title: Titel festlegen
+    set_name: Namen festlegen
+    history: Verlauf
+    remove: Entfernen
+    resend_title: 1 Einladung erneut senden | %{count} Einladungen erneut senden
+    resend_confirm: Einladungs-E-Mail erneut an 1 Person senden? | Einladungs-E-Mail erneut an %{count} Personen senden?
+    resent: 1 Einladung erneut gesendet | %{count} Einladungen erneut gesendet
+    role_updated: Rolle für 1 Mitglied aktualisiert | Rolle für %{count} Mitglieder aktualisiert
+    title_modal_title: Titel für 1 Mitglied festlegen | Titel für %{count} Mitglieder festlegen
+    title_scope_hint: Dadurch wird der Titel für alle %{count} %{scope} festgelegt
+    title_clear_hint: Leer lassen, um bestehende Titel zu entfernen
+    title_updated: Titel für 1 Mitglied aktualisiert | Titel für %{count} Mitglieder aktualisiert
+    delegate_added: Delegiertenrolle an 1 Mitglied vergeben | Delegiertenrolle an %{count} Mitglieder vergeben
+    delegate_removed: Delegiertenrolle von 1 Mitglied entfernt | Delegiertenrolle von %{count} Mitgliedern entfernt
+    remove_title: 1 Mitglied entfernen | %{count} Mitglieder entfernen
+    remove_confirm_group: Möchtest du 1 Mitglied wirklich aus %{group} entfernen? Es wird auch aus allen Untergruppen entfernt. | Möchtest du %{count} Mitglieder wirklich aus %{group} entfernen? Sie werden auch aus allen Untergruppen entfernt.
+    remove_confirm_subgroup: Möchtest du 1 Mitglied wirklich aus %{group} entfernen? Es bleibt in der Hauptgruppe. | Möchtest du %{count} Mitglieder wirklich aus %{group} entfernen? Sie bleiben in der Hauptgruppe.
+    removed: 1 Mitglied entfernt | %{count} Mitglieder entfernt
+    subgroup_title: 1 Mitglied zu Untergruppe hinzufügen | %{count} Mitglieder zu Untergruppe hinzufügen
+    subgroup_scope_hint: Dadurch werden alle %{count} %{scope} zur ausgewählten Untergruppe hinzugefügt
+    subgroup_select_label: Untergruppe wählen
+    subgroup_submit: Zu Untergruppe hinzufügen
+    added_to_subgroup: 1 Mitglied zu %{subgroup} hinzugefügt | %{count} Mitglieder zu %{subgroup} hinzugefügt
+    added_to_subgroup_some_existing: "%{added} zu %{subgroup} hinzugefügt (%{existing} bereits Mitglieder)"
+    all_already_in_subgroup: Alle ausgewählten Mitglieder sind bereits in %{subgroup}

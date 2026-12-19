@@ -91,6 +91,8 @@ People cannot be removed from an anonymous poll. In polls with [vote weights](/e
 
 Select **Remind** on the poll, choose the recipients (such as **People who haven't voted**), add a message, and select **Remind** to send it.
 
+To remind voters across several open polls at once, open the **Polls** tab, select the poll icons for the polls you want to include, and choose **Remind**. You can remind people who have not voted or everyone invited to vote; if any selected poll is anonymous, reminders can only be sent to everyone invited to vote.
+
 ![A reminder addressed to people who have not voted, with a message about the decision deadline](proposal_remind.png)
 
 <!-- translation-section: view-notification-history -->

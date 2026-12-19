@@ -1,10 +1,10 @@
 ---
 title: Szavazók kezelése
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: 0e96138790e25658
   add-voters-to-the-poll: 86cbf0392afc8445
   remove-people-from-the-poll: 99031bc8968afc76
-  remind-people-to-vote: 197ee5be3b2202ce
+  remind-people-to-vote: c87e332b75c23e00
   view-notification-history: '0691e614080e52ce'
   close-early: b6b92deedf3693ee
   reopen: 076ea1a20a92eed8
@@ -129,6 +129,8 @@ Névtelen szavazásból nem lehet embereket eltávolítani. A [szavazati súlyok
 ### Emlékeztesd az embereket a szavazásra
 
 Válaszd az **Emlékeztet** lehetőséget a szavazásnál, válaszd ki a címzetteket (például az **Akik még nem szavaztak** lehetőséget), írj egy üzenetet, majd válaszd az **Emlékeztet** lehetőséget az elküldéséhez.
+
+Ha egyszerre több nyitott szavazás szavazóit szeretnéd emlékeztetni, nyisd meg a **Szavazások** lapot, jelöld ki a bevonni kívánt szavazások ikonjait, és válaszd az **Emlékeztet** lehetőséget. Emlékeztetheted azokat, akik még nem szavaztak, vagy mindenkit, akit meghívtak szavazni; ha bármelyik kiválasztott szavazás névtelen, emlékeztetőt csak minden meghívott szavazónak lehet küldeni.
 
 ![Emlékeztető azoknak címezve, akik még nem szavaztak, a döntési határidőről szóló üzenettel](proposal_remind.png)
 

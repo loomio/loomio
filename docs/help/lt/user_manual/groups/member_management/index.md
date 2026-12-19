@@ -1,9 +1,9 @@
 ---
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -11,15 +11,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 02de3dee154b9eaa
-  removing-members: 6566ed8d8b91fc0c
+  introduction: 2d5a20865aaafb17
+  removing-members: f866c0946fcb99e6
   leaving-group: abbb2ff34c156eb2
-  set-title: 0bc57889dcf2026a
+  set-title: 2464fd92a44dbea1
   member-email-addresses: 3c1df4571c808158
   send-invitations-via-email: b10c6ee284b35bcb
   invite-many-at-once: 277a0f32e188d709
@@ -27,18 +27,18 @@ generated:
   share-a-link-to-your-group: 470df9cf2034180f
   request-to-join-group: b03edb3ccb43c2ed
   review-membership-requests: 55e9c98673138ddd
-  managing-invitations: c8f2061851b9f7cf
-  invitation-notification-history: 98501298595c6eee
-  re-send-invitations: 864b4b4963ba055d
-  cancelling-invitations: cd40a433fa054969
+  managing-invitations: 9bc97fd0f644d9ec
+  invitation-notification-history: ecae702260b7cad9
+  re-send-invitations: d465801097634cc1
+  cancelling-invitations: 1ebd14dcc4ffc340
 title: Nariai
 title_source: 1044a4c056d0d685
 title_generated: 84cc00231a25579a
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,11 +47,13 @@ translated:
 
 Grupės puslapio skirtuke **Nariai** gali peržiūrėti narių sąrašą ir jame ieškoti, kviesti naujus žmones, peržiūrėti prašymus prisijungti bei valdyti narystę.
 
-- **[Vaidmenys ir leidimai](/en/user_manual/groups/settings/permissions):** Priskirk **Administratorius**, **Moderatorius** arba **Narys** iš asmens veiksmų meniu ir palygink, ką gali daryti kiekvienas vaidmuo.
+- **[Vaidmenys ir leidimai](/en/user_manual/groups/settings/permissions):** Pasirink vieną ar kelis narius skirtuke **Nariai**, naudok **Vaidmuo**, kad priskirtum **Administratorius**, **Moderatorius** arba **Narys**, ir palygink, ką gali daryti kiekvienas vaidmuo.
 - **[Deleguoti balsuotojai](/en/user_manual/groups/delegated_voters):** Pažymėk narius kaip delegatus, kad juos būtų galima pakviesti kaip balsavimo auditoriją.
 - **[Svertinis balsavimas](/en/user_manual/polls/weighted_voting):** Naudok **Redaguoti balsų svorius**, kad nustatytum numatytuosius narių balsų svorius.
 
-![Nario veiksmų meniu „All Hands Sailing Club“ narių puslapyje](member_management.png)
+Pasirink asmens avatarą skirtuke **Nariai**, kad būtų rodomi žymimieji langeliai ir veiksmų juosta. Gali atlikti veiksmus su vienu asmeniu, pasirinkti kelis žmones arba išplėsti viso puslapio pasirinkimą iki visų esamus filtrus atitinkančių narių. Vaidmens, pareigų ir delegato pakeitimai patvirtinimo juostoje turi mygtuką **Atšaukti**.
+
+![Narių pasirinkimo veiksmų juosta „All Hands Sailing Club“ narių puslapyje](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,35 +122,35 @@ Kiekvienam prašymui gali pasirinkti:
 
 ## Kvietimų valdymas
 
-Atidaryk filtravimo meniu skirtuke **Nariai** ir pasirink **Kvietimai**, kad pamatytum laukiančius kvietimus. Kvietimui valdyti naudok veiksmų meniu šalia jo.
+Atidaryk filtravimo meniu skirtuke **Nariai** ir pasirink **Kvietimai**, kad pamatytum laukiančius kvietimus. Spustelėk vieno ar kelių laukiančių kvietimų avatarus, kad pasirinktum juos ir galėtum valdyti iš veiksmų juostos.
 
-![Laukiančio kvietimo veiksmų meniu su pristatymo istorijos, pakartotinio siuntimo ir atšaukimo parinktimis](group_invite_actions.png)
+![Laukiančių kvietimų veiksmų juosta su pakartotinio siuntimo, vaidmens, pareigų, istorijos ir pašalinimo parinktimis](group_invite_actions.png)
 
-Taip pat gali paskirti pakviestą asmenį grupės administratoriumi arba nustatyti jo pareigas (pavyzdžiui, „Lenktynių teisėjas“), dar prieš jam priimant kvietimą.
+Taip pat gali priskirti vaidmenį arba nustatyti pareigas (pavyzdžiui, „Lenktynių teisėjas“), dar prieš asmeniui priimant kvietimą.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Kvietimų pristatymo istorija
 
-Jei kas nors negauna kvietimo el. laiško, grupės administratorius gali patikrinti jo pristatymo būseną. Atidaryk veiksmų meniu šalia asmens vardo skirtuke **Nariai** ir pasirink **Kvietimų pristatymo istorija**, kad pamatytum, kada kvietimai buvo išsiųsti ir ar užfiksuota pristatymo problemų.
+Jei kas nors negauna kvietimo el. laiško, grupės administratorius gali patikrinti jo pristatymo būseną. Pasirink to asmens avatarą skirtuke **Nariai** ir pasirink **Istorija**, kad pamatytum, kada kvietimai buvo išsiųsti ir ar užfiksuota pristatymo problemų.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Pakartotinis kvietimų siuntimas
 
-Jei kas nors pametė ar praleido kvietimo el. laišką, atidaryk veiksmų meniu šalia jo vardo skirtuke **Nariai** ir pasirink **Siųsti kvietimą dar kartą**.
+Jei žmonės pametė ar praleido kvietimo el. laišką, pasirink vieną ar kelis laukiančius kvietimus skirtuke **Nariai** ir pasirink **Siųsti dar kartą**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Kvietimų atšaukimas
 
-Jei įvedei neteisingą el. pašto adresą arba nebenori kviesti asmens, atidaryk veiksmų meniu šalia jo kvietimo skirtuke **Nariai** ir pasirink **Atšaukti kvietimą**.
+Jei įvedei neteisingą el. pašto adresą arba nebenori kviesti asmens, pasirink vieną ar kelis laukiančius kvietimus skirtuke **Nariai** ir pasirink **Pašalinti**.
 
 <!-- translation-section: set-title -->
 
 ## Pareigų nustatymas
 
-Nario pareigos rodo jo vaidmenį grupėje arba organizaciją, kuriai jis atstovauja. Tu arba grupės administratorius galite nustatyti ar pakeisti tavo pareigas, pasirinkę **Nustatyti pareigas** veiksmų meniu šalia tavo vardo skirtuke **Nariai**.
+Nario pareigos rodo jo vaidmenį grupėje arba organizaciją, kuriai jis atstovauja. Pasirink savo avatarą skirtuke **Nariai** ir pasirink **Nustatyti pareigas**, kad atnaujintum savo pareigas. Grupės administratoriai gali pasirinkti vieną ar kelis narius ir pasirinkti **Nustatyti pareigas**, kad nustatytų arba išvalytų pareigas keliems žmonėms vienu metu.
 
 ![Pareigų nustatymo langas, kuriame rodomos nario pareigos „All Hands Sailing Club“](member_set_title_modal.png)
 
@@ -170,7 +172,7 @@ Taip pat gali ieškoti narių pagal el. pašto adresą skirtuke **Nariai**, kad 
 
 Grupės administratoriai gali pašalinti iš grupės bet ką. Moderatoriai, turintys leidimą kviesti narius ir tvirtinti prisijungimo užklausas, taip pat gali pašalinti paprastus narius ir atšaukti laukiančius kvietimus, tačiau tik grupės administratoriai gali pašalinti grupės administratorius ar moderatorius.
 
-Kad pašalintum žmogų, atidaryk veiksmų meniu šalia jo vardo ir pasirink **Pašalinti iš grupės**.
+Kad pašalintum vieną ar kelis žmones, pasirink jų avatarus skirtuke **Nariai** ir pasirink **Pašalinti**. Pagrindinėje grupėje su pogrupiais taip pat gali pasirinkti priimtus narius ir pasirinkti **Pridėti į pogrupį**, kad pridėtum juos į pogrupį kartu.
 
 Pašalinus iš grupės:
 

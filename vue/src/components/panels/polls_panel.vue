@@ -84,6 +84,33 @@ const canStartPoll = computed(() => (
   isDirect.value ? Session.isSignedIn() : (Boolean(group.value) && PollAbility.canCreateInGroup(group.value))
 ));
 
+const batchFilterParams = computed(() => {
+  const params = {
+    status: effectiveStatus.value || undefined,
+    poll_type: route.query.poll_type || undefined,
+    tags: route.query.tag || undefined
+  };
+  if (group.value) {
+    params.group_key = group.value.key;
+    params.subgroups = subgroupsFilter.value || 'none';
+  } else if (isDirect.value) {
+    params.direct = 1;
+  } else if (isAllGroups.value) {
+    params.exclude_direct = 1;
+  }
+  return pickBy(params, v => v !== undefined);
+});
+
+const batchScopeLabel = computed(() => {
+  if (group.value) {
+    const filtered = Boolean(effectiveStatus.value || route.query.poll_type || route.query.tag || subgroupsFilter.value);
+    return filtered
+      ? t('batch_polls.matching_polls_in_group', { name: group.value.name })
+      : t('batch_polls.polls_in_group', { name: group.value.name });
+  }
+  return t('batch_polls.matching_polls');
+});
+
 const mergeQuery = (obj) => {
   const next = Object.assign({}, route.query, obj);
   return {
@@ -286,7 +313,7 @@ watch(() => route.query.page, fetch);
 .polls-panel
   loading(v-if="!isAggregate && !group")
   div(v-if="isAggregate || group")
-    .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
+    .d-flex.align-center.flex-wrap.ga-2.pb-3
       subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
       v-menu(v-if="!isSearching")
         template(v-slot:activator="{ props }")
@@ -339,13 +366,16 @@ watch(() => route.query.page, fetch);
         div(v-if="loader.status == 403")
           p.pa-4.text-center {{ t('error_page.forbidden') }}
         div(v-else)
-          v-list(lines="two" v-if="polls.length")
-            poll-common-preview(
-              :poll="poll"
-              v-for="poll in polls"
-              :key="poll.id"
-              :display-group-name="isAllGroups || includeSubgroups"
-              :full-name="isAllGroups")
+          poll-preview-list(
+            v-if="polls.length"
+            :polls="polls"
+            :total="isLivePendingPolls ? polls.length : (loader?.total || polls.length)"
+            :display-group-name="isAllGroups || includeSubgroups"
+            :full-name="isAllGroups"
+            :filter-params="batchFilterParams"
+            :scope-label="batchScopeLabel"
+            @refresh="fetch"
+          )
           p.pa-4.text-center(v-if="polls.length == 0 && !isLoading") {{ effectiveStatus === 'vote' ? t('dashboard_page.no_polls_to_vote_on') : t('polls_panel.no_polls') }}
           loading(v-if="isLoading && polls.length == 0")
     list-pagination(

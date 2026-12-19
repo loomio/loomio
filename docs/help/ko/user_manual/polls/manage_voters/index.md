@@ -9,7 +9,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -23,7 +23,7 @@ generated:
   engage-people-while-a-poll-is-running: 5f41139b394172bb
   add-voters-to-the-poll: 0bd385b43f248253
   remove-people-from-the-poll: 07b647288b2f0199
-  remind-people-to-vote: 6e83bd9db8bd6afb
+  remind-people-to-vote: 28c75d6a66102766
   view-notification-history: 470c3c13c21e5f03
   close-early: 6cc2c8c8d4c7f130
   reopen: 71f0d78d23e4ec0d
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: 401fbabba5aca6af
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -129,6 +129,8 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ### 투표 참여 알림 보내기
 
 투표에서 **알림 보내기**를 선택하고, **아직 투표하지 않은 사람** 등의 수신 대상을 고른 다음 메시지를 추가하고 **알림 보내기**를 선택해 전송하세요.
+
+진행 중인 여러 투표의 투표자에게 한꺼번에 알림을 보내려면 **투표** 탭을 열고 포함할 투표의 투표 아이콘을 선택한 다음 **알림 보내기**를 선택하세요. 아직 투표하지 않은 사람이나 투표에 초대된 모든 사람에게 알림을 보낼 수 있으며, 선택한 투표 중에 익명 투표가 포함되어 있으면 투표에 초대된 모든 사람에게만 알림을 보낼 수 있습니다.
 
 ![아직 투표하지 않은 사람들에게 보낼 알림과 결정 기한에 관한 메시지가 표시된 화면](proposal_remind.png)
 

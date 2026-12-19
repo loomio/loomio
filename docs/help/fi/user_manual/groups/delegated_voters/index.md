@@ -1,14 +1,14 @@
 ---
 title: Äänioikeutetut edustajat
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: a47f7ecbf275422a
+  introduction: a0882cd20c696524
 title_source: 71bebf9802e7d67d
 title_generated: 3dc44ba45156cbe3
 ---
@@ -21,9 +21,9 @@ Käytä edustajia, kun kaikkien ryhmän jäsenten pitäisi voida osallistua samo
 
 Käytä yksityistä alaryhmää, jos nämä jäsenet tarvitsevat myös keskusteluja, tiedostoja tai jäsenluettelon, joita muut jäsenet eivät saa nähdä.
 
-Vain ryhmän ylläpitäjä voi myöntää tai poistaa edustajan aseman. Avaa ryhmäsivusi **Jäsenet**-välilehdellä henkilön nimen vieressä oleva toimintovalikko ja valitse **Tee valtuutettu**. Poista edustajan asema valitsemalla samasta valikosta **Peruuta edustaja**.
+Vain ryhmän ylläpitäjä voi myöntää tai poistaa edustajan aseman. Valitse ryhmäsivusi **Jäsenet**-välilehdellä yksi tai useampi jäsen napsauttamalla heidän profiilikuviaan ja valitse sitten **Tee edustajaksi** (tai **Poista edustajuus** poistaaksesi aseman).
 
-![Tee valtuutettu -toiminto jäsenen valikossa](member_make_delegate.png)
+![Tee edustajaksi -toiminto jäsenvalinnan työkalupalkissa](member_make_delegate.png)
 
 Jos haluat luoda kyselyn tai ehdotuksen, jossa vain edustajat voivat äänestää, valitse kyselyn asetuksista **Vain valitut henkilöt**.
 

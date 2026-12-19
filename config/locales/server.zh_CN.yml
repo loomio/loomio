@@ -426,6 +426,15 @@ zh_CN:
     invitation_rate_limit_reached_contact_support: 已达到邀请上限。请联系支持团队。
     subscription_thread_limit_reached: 此组织已达到帖子上限。请升级以继续使用 Loomio。
     attachments_admin_only: 仅帖子管理员和群组管理员可在此帖子中添加附件
+    lock_thread_open_polls: 锁定帖子前请先结束进行中的投票
+    pin_locked_thread: 置顶帖子前请先解锁
+    pin_direct_thread: 私人帖子无法置顶
+    remind_inactive_poll: 只能为进行中的投票发送提醒
+    remind_anonymous_uncast: 匿名投票无法向未投票的人发送提醒
+    remind_invalid_audience: 请选择有效的提醒对象
+    cannot_remove_last_admin: 群组至少需要保留一名管理员
+    add_to_subgroup_invalid_group: 所选成员必须属于上级群组
+    add_to_subgroup_pending_member: 待接受的邀请在接受前无法添加到子群组
   group:
     error:
       handle_must_begin_with_parent_handle: 必须以 %{parent_handle}- 开头

@@ -11,13 +11,13 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: e61dd99c32d53f96
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: 97c18d5e49a02b0f
   thread-anatomy: f84ef1f8e3cd1834
@@ -30,20 +30,20 @@ generated:
   seen-by: c812c9581b750749
   notified: c08ed32516956209
   thread-settings-and-display: d7c8371767171c48
-  actions: 34ab2c4ae311989f
+  actions: b78685f5a42fd50d
   print: ea3bb09c4b6f9523
   markdown: a015f6c871f34333
-  pin-or-unpin-a-thread: 9ae05944d113e178
-  move-a-thread: c5b4898742cc2001
-  lock-or-unlock-a-thread: 2acaafaf1f09c357
-  delete-a-thread: 59a8a8e927a7f778
+  pin-or-unpin-a-thread: a80f7a1a54858870
+  move-a-thread: 4f926e1aaddb7723
+  lock-or-unlock-a-thread: a31fff3f95448fec
+  delete-a-thread: 25b0ffe8571b06ab
 title: Lõimede kasutamine
 title_source: 99e2d1eb313f35c4
 title_generated: 4a5a7e2d0504ad5c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Kokku**" for "**Total**"; check the interface label "**Nõus**" for "**Agree**"; check the interface label "**Nõus**" for "**Agree**"
@@ -178,7 +178,7 @@ Määra kommentaari maksimaalne tähemärkide arv, et vastused püsiksid lühike
 
 ## Toimingud
 
-Parem külgriba loetleb kogu lõime toimingud. Mõned toimingud kuvatakse ka kolme punkti menüüs (**⋯**) lõime kõrval grupi lehel.
+Parem külgriba loetleb kogu lõime toimingud. Saad teha toiminguid ka ühe või mitme lõimega mis tahes loendis **Lõimed**, valides lõime autori avatari (või hääletuse ikooni), et kuvada märkeruudud ja hulgitoimingute tööriistariba. Kui valid lehel kõik lõimed, saad valikut laiendada kõigile praegustele filtritele vastavatele lõimedele, ning enamik toiminguid pakub kinnitusteates nuppu **Võta tagasi**.
 
 Nähtavad toimingud sõltuvad sinu õigustest. Grupi administraatorid saavad lõimi hallata ja grupi seaded võivad lubada liikmetel kasutada mõningaid haldustoiminguid. Vaata [Grupi õigused](/en/user_manual/groups/settings/permissions).
 
@@ -264,15 +264,15 @@ Pealkirjad ja sildid kasutavad sinu valitud keelt. Osalejate sisu jääb oma alg
 
 Kinnitatud lõimed püsivad grupi lehe ülaosas. Grupid kinnitavad sageli tervitusarutelusid, uudiseid ja teadaandeid.
 
-Ava grupi lehel lõime kõrval olev kolme punktiga menüü (**⋯**) ja vali **Kinnita lõim**. Kinnitatud lõimed järjestatakse kinnitamise aja järgi. Nende järjekorra muutmiseks eemalda kinnitus ja kinnita need uuesti.
+Vali grupi loendist **Lõimed** üks või mitu lõime ja vali **Kinnita** (või ava lõim ja vali **Kinnita lõim**). Kinnitatud lõimed järjestatakse kinnitamise aja järgi. Nende järjekorra muutmiseks eemalda kinnitus ja kinnita need uuesti.
 
-Vali **Eemalda lõime kinnitus**, et taastada lõime tavaline tegevusjärjekord.
+Vali **Eemalda kinnitus**, et taastada lõime tavaline tegevusjärjekord.
 
 <!-- translation-section: move-a-thread -->
 
 ### Lõime teisaldamine
 
-Vali **Teisalda lõim**, et teisaldada lõim teise gruppi, alamgruppi või otselõimeks. See muutub nähtavaks sihtgrupi liikmetele ja kõigile, kes on sinna kutsutud.
+Vali lõime külgribalt **Teisalda lõim** – või vali loendist **Lõimed** üks või mitu lõime ja vali **Teisalda** –, et teisaldada lõimed teise gruppi, alamgruppi või otselõimeks. Teisaldatud lõimed muutuvad nähtavaks sihtgrupi liikmetele ja kõigile, kes on sinna kutsutud.
 
 Enne teisaldamist näitab Loomio, mitu inimest kaotaks ligipääsu. Saad valida, kas hoida nad külalistena ilma teavitusi saatmata:
 
@@ -292,14 +292,14 @@ Enne teisaldamist näitab Loomio, mitu inimest kaotaks ligipääsu. Saad valida,
 
 Lukusta lõim, et see praegusel kujul arhiveerida. Lukustatud lõimes ei saa keegi postitada, muuta ega inimesi kutsuda. Enne lõime lukustamist tuleb kõik aktiivsed hääletused sulgeda.
 
-Vali jaotises **Tegevused** käsk **Lukusta lõim**. Lukustatud lõimed liiguvad avatud arutelude loendist välja ja saavad sildi **Lukustatud**.
+Vali jaotises **Toimingud** käsk **Lukusta lõim** või vali loendist **Lõimed** üks või mitu lõime ja vali **Lukusta**. Lukustatud lõimed liiguvad avatud arutelude loendist välja ja saavad sildi **Lukustatud**.
 
-Lukustatud lõime leidmiseks ava grupi lehel arutelude filter ja vali **Lukustatud**. Ava lõim ja vali **Ava lõim**, et see taas kommentaaridele ja muudatustele avada.
+Lukustatud lõimede leidmiseks ava grupi lehel arutelude filter ja vali **Lukustatud**. Ava lõim ja vali **Eemalda lõime lukustus** või vali loendist lukustatud lõimed ja vali **Ava lukustus**, et need taas kommentaaridele ja muudatustele avada.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Lõime kustutamine
 
-Lõime kustutamine eemaldab selle jäädavalt ja seda ei saa tagasi võtta. Lukusta lõim, kui sul võib seda hiljem vaja minna.
+Lõime kustutamine eemaldab selle grupist. Lukusta lõim, kui soovid seda hilisemaks viitamiseks arhiveerituna säilitada.
 
-Vali **Kustuta lõim** ja kinnita.
+Vali lõime külgribal **Kustuta lõim** ja kinnita või vali loendist **Lõimed** üks või mitu lõime ja vali **Kustuta**. Lõimede loendist kustutamisel saad kustutatud lõimede taastamiseks valida kinnitusribal **Võta tagasi**.

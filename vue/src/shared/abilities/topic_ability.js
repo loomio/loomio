@@ -42,6 +42,18 @@ export default {
     return topic.group().isEnabled() && topic.adminsInclude(Session.user());
   },
 
+  canPin(topic) {
+    return topic.group().isEnabled() && topic.adminsInclude(Session.user());
+  },
+
+  canUnpin(topic) {
+    return topic.group().isEnabled() && topic.adminsInclude(Session.user());
+  },
+
+  canDiscard(topic) {
+    return topic.group().isEnabled() && topic.adminsInclude(Session.user());
+  },
+
   canUpdateTags(topic) {
     const user = Session.user();
     return Session.isSignedIn() && topic.group().isEnabled() && !topic.lockedAt && !topic.discardedAt &&

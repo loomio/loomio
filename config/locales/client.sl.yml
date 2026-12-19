@@ -366,6 +366,7 @@ sl:
       export_json: Izvozi JSON
       import_json: Uvozi JSON
       save_as_template: Shranite kot predlogo
+      undo: Razveljavite
       dismiss: Opustite
     formatting_help:
       label: Oblikovanje
@@ -1845,6 +1846,8 @@ sl:
     replies_count: "%{count} odgovorov"
     unread_count: "%{count} neprebranih"
     items_count: "%{count} elementov"
+    active_polls: 1 odprta anketa | %{count} odprtih anket
+    muted: Utišano
   dashboard_page:
     polls_to_vote_on: Ankete za glasovanje
     no_polls_to_vote_on: Ni anket, za katere bi morali glasovati
@@ -3659,3 +3662,120 @@ sl:
     back: Nazaj
     notify: Obvestite
     link_to: Povezava do
+  batch_topics:
+    select_thread: Izberite nit
+    selected_count: "%{count} izbranih"
+    select_all_on_page: Izberite vse na tej strani
+    clear_selection: Počistite izbor
+    page_selected_notice: Izbranih je vseh %{page_count} niti na tej strani.
+    select_all_matching: Izberite vseh %{total} %{scope}
+    all_matching_selected_notice: Izbranih je vseh %{count} %{scope}.
+    threads_in_group: niti v %{name}
+    matching_threads_in_group: ujemajočih se niti v %{name}
+    matching_threads: ujemajočih se niti
+    direct_threads: neposrednih niti
+    mark_as_read: Označite kot prebrano
+    mark_as_unread: Označite kot neprebrano
+    pin: Pripnite
+    unpin: Odpnite
+    lock: Zaklenite
+    unlock: Odklenite
+    tags: Oznake
+    move: Premaknite
+    delete: Izbrišite
+    apply: Uporabite
+    add_tags: Dodajte oznake
+    remove_tags: Odstranite oznake
+    tags_title: Posodobite oznake (%{count} niti)
+    tags_scope_hint: Spremembe bodo veljale za %{count} %{scope}
+    move_title: Premaknite %{count} niti
+    move_scope_hint: Premikanje %{count} %{scope}
+    move_private_to_public_warning: "%{count} zasebnih niti bo postalo javnih v %{group_name}"
+    move_direct_anonymous_warning: "%{count} izbranih niti vsebuje anonimne ankete in jih ni mogoče pretvoriti v neposredne niti"
+    delete_title: Izbrišite %{count} niti
+    delete_confirm_with_days: Ali ste prepričani, da želite izbrisati %{count} niti? Trajno bodo izbrisane čez %{days} dni
+    delete_confirm_reversible: Ali ste prepričani, da želite izbrisati %{count} niti? To dejanje lahko razveljavite
+    confirm_action_title: Uporabite za %{count} niti
+    confirm_action_body: Uporabite %{action} za %{count} %{scope}?
+    queued: Posodabljanje %{count} niti v ozadju
+    dismissed: "%{count} niti označenih kot prebranih"
+    recalled: "%{count} niti označenih kot neprebranih"
+    pinned: Pripetih %{count} niti
+    unpinned: Odpetih %{count} niti
+    locked: Zaklenjenih %{count} niti
+    unlocked: Odklenjenih %{count} niti
+    tags_updated: Posodobljene oznake za %{count} niti
+    moved: Premaknjenih %{count} niti
+    discarded: Izbrisanih %{count} niti
+    undiscarded: Obnovljenih %{count} niti
+    undone: Dejanje razveljavljeno
+    completed: Posodobljenih %{count} niti
+  batch_polls:
+    select_poll: Izberite anketo
+    page_selected_notice: Izbranih je vseh %{page_count} anket na tej strani.
+    select_all_matching: Izberite vseh %{total} %{scope}
+    all_matching_selected_notice: Izbranih je vseh %{count} %{scope}.
+    polls_in_group: anket v %{name}
+    matching_polls_in_group: ustreznih anket v %{name}
+    matching_polls: ustreznih anket
+    remind: Opomnite
+    close: Zaprite
+    delete: Izbrišite
+    remind_title: Pošljite opomnik (%{count} anket)
+    remind_scope_hint: Pošiljanje opomnika za %{count} %{scope}
+    remind_who: Koga želite opomniti?
+    remind_uncast_label: Osebe, ki še niso glasovale
+    remind_uncast_with_count: Osebe, ki še niso glasovale (%{count})
+    remind_all_label: Vsi povabljeni h glasovanju
+    remind_all_with_count: Vsi povabljeni h glasovanju (%{count})
+    remind_anonymous_uncast_disabled: Izbrane so anonimne ankete, zato je opomnike mogoče poslati le vsem povabljenim h glasovanju
+    remind_inactive_warning: "%{count} izbranih anket je zaprtih ali še ni odprtih, zato opomnika ni mogoče poslati"
+    remind_no_recipients: Nihče ne ustreza izbranim prejemnikom za te ankete
+    remind_preview_error: Podrobnosti opomnika ni bilo mogoče naložiti
+    remind_submit: Pošljite opomnik
+    reminded: Opomniki poslani %{users} osebam za %{count} anket
+    close_title: Zaprite %{count} anket
+    close_confirm: Ali ste prepričani, da želite zapreti %{count} anket? Zaprtje zaključi glasovanje in ga ni mogoče razveljaviti
+    closed: Zaprtih %{count} anket
+    delete_title: Izbrišite %{count} anket
+    delete_confirm: Ali ste prepričani, da želite izbrisati %{count} anket? To dejanje lahko razveljavite
+    discarded: Izbrisanih %{count} anket
+    undiscarded: Obnovljenih %{count} anket
+  batch_members:
+    select_member: Izberite člana
+    page_selected_notice: Izbranih je vseh %{page_count} članov na tej strani.
+    select_all_matching: Izberite vseh %{total} %{scope}
+    all_matching_selected_notice: Izbranih je vseh %{count} %{scope}.
+    members_in_group: članov v %{name}
+    matching_members_in_group: ustreznih članov v %{name}
+    resend: Pošljite znova
+    role: Vloga
+    delegate: Delegat
+    make_delegate: Določite kot delegata
+    remove_delegate: Odstranite vlogo delegata
+    add_to_subgroup: Dodajte v podskupino
+    set_title: Nastavite naziv
+    set_name: Nastavite ime
+    history: Zgodovina
+    remove: Odstranite
+    resend_title: Znova pošljite 1 povabilo | Znova pošljite %{count} povabil
+    resend_confirm: Znova pošljete e-poštno povabilo 1 osebi? | Znova pošljete e-poštno povabilo %{count} osebam?
+    resent: Znova poslano 1 povabilo | Znova poslanih %{count} povabil
+    role_updated: Vloga posodobljena za 1 člana | Vloga posodobljena za %{count} članov
+    title_modal_title: Nastavite naziv za 1 člana | Nastavite naziv za %{count} članov
+    title_scope_hint: To bo nastavilo naziv za vseh %{count} %{scope}
+    title_clear_hint: Pustite prazno, da počistite obstoječe nazive
+    title_updated: Naziv posodobljen za 1 člana | Naziv posodobljen za %{count} članov
+    delegate_added: 1 član določen kot delegat | %{count} članov določenih kot delegati
+    delegate_removed: Vloga delegata odstranjena 1 članu | Vloga delegata odstranjena %{count} članom
+    remove_title: Odstranite 1 člana | Odstranite %{count} članov
+    remove_confirm_group: Ali ste prepričani, da želite odstraniti 1 člana iz %{group}? Odstranjen bo tudi iz vseh podskupin. | Ali ste prepričani, da želite odstraniti %{count} članov iz %{group}? Odstranjeni bodo tudi iz vseh podskupin.
+    remove_confirm_subgroup: Ali ste prepričani, da želite odstraniti 1 člana iz %{group}? Ostal bo v nadrejeni skupini. | Ali ste prepričani, da želite odstraniti %{count} članov iz %{group}? Ostali bodo v nadrejeni skupini.
+    removed: Odstranjen 1 član | Odstranjenih %{count} članov
+    subgroup_title: Dodajte 1 člana v podskupino | Dodajte %{count} članov v podskupino
+    subgroup_scope_hint: To bo dodalo vseh %{count} %{scope} v izbrano podskupino
+    subgroup_submit: Dodajte v podskupino
+    added_to_subgroup: Dodan 1 član v %{subgroup} | Dodanih %{count} članov v %{subgroup}
+    added_to_subgroup_some_existing: Dodanih %{added} v %{subgroup} (%{existing} že članov)
+    all_already_in_subgroup: Vsi izbrani člani so že v %{subgroup}
+    subgroup_select_label: Izbira podskupine

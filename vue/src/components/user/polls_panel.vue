@@ -69,6 +69,20 @@ const isLoading = computed(() => (loader.value ? loader.value.loading : true));
 const totalPages = computed(() => (loader.value ? loader.value.totalPages() : 1));
 const hasActiveFilters = computed(() => Boolean(selectedGroupId.value || effectiveStatus.value || route.query.poll_type || route.query.tag));
 
+const batchFilterParams = computed(() => pickBy({
+  author_id: user.id,
+  group_id: selectedGroupId.value || undefined,
+  status: effectiveStatus.value || undefined,
+  poll_type: route.query.poll_type || undefined,
+  tags: route.query.tag || undefined
+}, v => v !== undefined));
+
+const batchScopeLabel = computed(() => (
+  selectedGroup.value
+    ? t('batch_polls.matching_polls_in_group', { name: selectedGroup.value.name })
+    : t('batch_polls.matching_polls')
+));
+
 function selectGroup(groupId) {
   routeQuery({ group_id: groupId ? String(groupId) : null, page: null });
 }
@@ -214,14 +228,16 @@ watch(() => [user.id, route.query.q, route.query.group_id, route.query.status, r
         :show-author="false"
       )
     template(v-else)
-      v-list(lines="two" v-if="polls.length")
-        poll-common-preview(
-          v-for="poll in polls"
-          :key="poll.id"
-          :poll="poll"
-          :display-group-name="true"
-          :full-name="true"
-        )
+      poll-preview-list(
+        v-if="polls.length"
+        :polls="polls"
+        :total="loader?.total || polls.length"
+        :display-group-name="true"
+        :full-name="true"
+        :filter-params="batchFilterParams"
+        :scope-label="batchScopeLabel"
+        @refresh="refresh"
+      )
       p.pa-6.text-center.text-medium-emphasis.mb-0(v-if="polls.length === 0 && !isLoading") {{ t('polls_panel.no_polls') }}
       loading(v-if="isLoading && polls.length === 0")
 

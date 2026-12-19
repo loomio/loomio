@@ -159,6 +159,15 @@ pl:
     invitation_rate_limit_reached_contact_support: Osiągnięto limit zaproszeń. Skontaktuj się z pomocą techniczną.
     subscription_thread_limit_reached: Ta organizacja osiągnęła limit wątków. Zaktualizuj, aby nadal korzystać z Loomio.
     attachments_admin_only: Tylko administratorzy wątku i grupy mogą dodawać załączniki do tego wątku
+    lock_thread_open_polls: Zamknij otwarte ankiety przed zablokowaniem wątku
+    pin_locked_thread: Odblokuj wątek przed jego przypięciem
+    pin_direct_thread: Bezpośrednich wątków nie można przypinać
+    remind_inactive_poll: Przypomnienia można wysyłać tylko dla otwartych ankiet
+    remind_anonymous_uncast: Dla anonimowych ankiet nie można wysyłać przypomnień do osób, które nie głosowały
+    remind_invalid_audience: Wybierz prawidłowych odbiorców przypomnienia
+    cannot_remove_last_admin: Grupa musi mieć co najmniej jednego administratora
+    add_to_subgroup_invalid_group: Wybrani członkowie muszą należeć do grupy nadrzędnej
+    add_to_subgroup_pending_member: Oczekujących zaproszeń nie można dodać do podgrupy przed ich zaakceptowaniem
   group:
     error:
       handle_must_begin_with_parent_handle: Musi zaczynać się od %{parent_handle}-

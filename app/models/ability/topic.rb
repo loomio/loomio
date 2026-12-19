@@ -10,7 +10,7 @@ module Ability::Topic
       can?(:show, topic)
     end
 
-    can [:update, :move, :move_comments, :pin, :close, :reopen, :discard], ::Topic do |topic|
+    can [:update, :move, :move_comments, :pin, :unpin, :close, :reopen, :discard, :undiscard], ::Topic do |topic|
       topic.admins_include?(user)
     end
 

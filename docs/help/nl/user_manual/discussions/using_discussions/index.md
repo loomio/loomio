@@ -1,10 +1,10 @@
 ---
 title: Threads gebruiken
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,14 +16,14 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: e61dd99c32d53f96
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: e57aa1a03b0902d3
   thread-anatomy: b462485991174a8e
@@ -35,14 +35,14 @@ generated:
   invite-people: c9701f842a8b34c9
   seen-by: 370912838c70d859
   notified: d8a06f68078bb30e
-  actions: d9b0d4ccf2b529fb
+  actions: 84ccf416d46002ab
   print: 027c7842541b284a
   markdown: dcd10d19905bb8e2
   thread-settings-and-display: 1911c774e872ce43
-  pin-or-unpin-a-thread: cae01da2dcba2d5f
-  move-a-thread: ce979d212245633a
-  lock-or-unlock-a-thread: c36a5faef771da98
-  delete-a-thread: d879c39843e4941f
+  pin-or-unpin-a-thread: 848e737dfbe8b884
+  move-a-thread: 466c502a48664b3a
+  lock-or-unlock-a-thread: f3a79bd403a27cb3
+  delete-a-thread: 3f65cf9eb26332c4
 title_source: 99e2d1eb313f35c4
 title_generated: 58e0940112bb0af1
 needs_review:
@@ -178,7 +178,7 @@ Stel een maximumaantal tekens per reactie in om antwoorden beknopt te houden. La
 
 ## Acties
 
-De rechterzijbalk bevat acties voor de hele thread. Sommige acties verschijnen ook in het menu met drie puntjes (**⋯**) naast een thread op de groepspagina.
+De rechterzijbalk bevat acties voor de hele thread. Je kunt ook acties uitvoeren op een of meer threads vanuit elke lijst met **Threads** door de avatar van de auteur (of het peilingpictogram) van een thread te selecteren om selectievakjes en de werkbalk voor batchacties weer te geven. Als je elke thread op de pagina selecteert, kun je de selectie uitbreiden naar alle overeenkomende threads onder de huidige filters, en de meeste acties bieden een knop **Ongedaan maken** in het bevestigingsbericht.
 
 Welke acties je ziet, hangt af van jouw rechten. Groepsadmins kunnen threads beheren en de groepsinstellingen kunnen leden toestaan om bepaalde beheeracties uit te voeren. Zie [Groepsrechten](/en/user_manual/groups/settings/permissions).
 
@@ -264,17 +264,17 @@ De koppen en labels gebruiken de taal die je hebt geselecteerd. Tekst die deelne
 
 Vastgezette threads blijven bovenaan de groepspagina staan. Groepen zetten vaak welkomstdiscussies, nieuws en aankondigingen vast.
 
-Open het menu met drie puntjes (**⋯**) naast de thread op de groepspagina en selecteer **Thread vastzetten**. Vastgezette threads worden gerangschikt op het tijdstip waarop ze zijn vastgezet. Om de volgorde te wijzigen, maak je ze los en zet je ze opnieuw vast.
+Selecteer een of meer threads in de lijst met **Threads** van de groep en kies **Vastzetten** (of open een thread en selecteer **Thread vastzetten**). Vastgezette threads worden gerangschikt op het tijdstip waarop ze zijn vastgezet. Om de volgorde te wijzigen, maak je ze los en zet je ze opnieuw vast.
 
-Selecteer **Thread losmaken** om een thread terug te plaatsen in de normale volgorde op basis van activiteit.
+Selecteer **Losmaken** om een thread terug te plaatsen in de normale volgorde op basis van activiteit.
 
 <!-- translation-section: move-a-thread -->
 
 ### Een thread verplaatsen
 
-Selecteer **Verplaats discussie** om een thread naar een andere groep of subgroep te verplaatsen, of er een directe thread van te maken. De thread wordt zichtbaar voor leden van de bestemmingsgroep en iedereen die ervoor is uitgenodigd.
+Selecteer **Verplaats discussie** in de zijbalk van een thread — of selecteer een of meer threads in een lijst met **Threads** en kies **Verplaatsen** — om threads naar een andere groep, een subgroep of een directe thread te verplaatsen. Verplaatste threads worden zichtbaar voor leden van de bestemmingsgroep en iedereen die ervoor is uitgenodigd.
 
-Voordat je de thread verplaatst, laat Loomio zien hoeveel mensen hun toegang zouden verliezen. Je kunt hen als gasten behouden zonder meldingen te versturen:
+Voordat je verplaatst, laat Loomio zien hoeveel mensen hun toegang zouden verliezen. Je kunt hen als gasten behouden zonder meldingen te versturen:
 
 - **Verplaatsen naar een andere groep of subgroep:** Om mensen als gasten te behouden, heb je toestemming nodig om gasten uit te nodigen in de bestemmingsgroep. Bestaande gasten behouden hun toegang.
 - **Omzetten naar een directe thread:** Mensen die al hebben deelgenomen, behouden automatisch hun toegang. Als je de gastoptie kiest, behouden ook de overige huidige leden en gasten hun toegang. Jij en de maker van de thread worden thread admins.
@@ -292,14 +292,14 @@ Zie [Items tussen threads verplaatsen](/en/user_manual/discussions/moving_items/
 
 Vergrendel een thread om deze in de huidige staat te archiveren. Niemand kan in een vergrendelde thread iets plaatsen, bewerken of mensen uitnodigen. Alle actieve peilingen moeten gesloten zijn voordat je een thread kunt vergrendelen.
 
-Selecteer **Discussie vergrendelen** onder **Acties**. Vergrendelde threads worden uit de lijst met open discussies verwijderd en krijgen het label **Vergrendeld**.
+Selecteer **Discussie vergrendelen** onder **Acties**, of selecteer een of meer threads in de lijst met **Threads** en kies **Vergrendelen**. Vergrendelde threads worden uit de lijst met open discussies verwijderd en krijgen het label **Vergrendeld**.
 
-Om een vergrendelde thread te vinden, open je het discussiefilter op de groepspagina en selecteer je **Vergrendeld**. Open de thread en selecteer **Discussie ontgrendelen** om reacties en wijzigingen weer toe te staan.
+Om vergrendelde threads te vinden, open je het discussiefilter op de groepspagina en selecteer je **Vergrendeld**. Open een thread en selecteer **Discussie ontgrendelen**, of selecteer vergrendelde threads in de lijst en kies **Ontgrendelen**, om ze weer te heropenen voor reacties en wijzigingen.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Een thread verwijderen
 
-Als je een thread verwijdert, is deze definitief weg en kun je dit niet ongedaan maken. Vergrendel de thread als je deze later mogelijk nog nodig hebt.
+Als je een thread verwijdert, wordt deze uit de groep verwijderd. Vergrendel de thread in plaats daarvan als je deze als naslagwerk wilt archiveren.
 
-Selecteer **Thread verwijderen** en bevestig.
+Selecteer **Thread verwijderen** in de zijbalk van de thread en bevestig, of selecteer een of meer threads in de lijst met **Threads** en kies **Verwijderen**. Wanneer je vanuit de lijst met threads verwijdert, kun je **Ongedaan maken** selecteren in de bevestigingsbalk om de verwijderde threads te herstellen.

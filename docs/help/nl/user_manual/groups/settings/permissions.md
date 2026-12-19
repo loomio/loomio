@@ -1,10 +1,10 @@
 ---
 title: Rollen en toestemmingen
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 sections:
   introduction: 9b0d2d0cf0c8f5c8
   group-admin: a688a5dd6895966c
@@ -12,7 +12,7 @@ sections:
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
   group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  changing-roles: a1fff77354081569
 generated:
   introduction: 6a2be2f573ffe54f
   group-admin: 28e764aa32f74c21
@@ -20,7 +20,7 @@ generated:
   member: c8ee9c9b0dce49fa
   comparing-roles: 93e4fd0f165d3d4d
   group-permissions: 389c56c4b07faf7d
-  changing-roles: 9937182916e14a7d
+  changing-roles: eace1e8769083c56
 title_source: 17060310ffb1e91b
 title_generated: '083ce350332dd2ab'
 ---
@@ -98,6 +98,6 @@ Met de instelling **Beheerders kunnen de opmerkingen van leden bewerken** kunnen
 
 ## De rol van een lid wijzigen
 
-Om de rol van iemand te wijzigen, open je het tabblad **Leden** op de groepspagina, open je het actiemenu naast hun naam en kies je **Admin**, **Moderator** of **Lid** onder **Rol**.
+Om de rol van iemand te wijzigen, open je het tabblad **Leden** op de groepspagina, selecteer je een of meer leden door op hun avatars te klikken en kies je **Rol → Admin**, **Moderator** of **Lid**. Een groep moet ten minste één admin behouden.
 
-Admins en moderators kunnen ook hun eigen actiemenu openen om terug te treden naar een lagere rol. In een subgroep die niet geheim is, kan een admin van de hoofdgroep die lid wordt van de subgroep het eigen actiemenu openen en **Admin** selecteren om subgroepsadmin te worden.
+Admins en moderators kunnen ook hun eigen avatar selecteren en **Rol** openen om terug te treden naar een lagere rol. In een subgroep die niet geheim is, kan een admin van de hoofdgroep die lid wordt van de subgroep de eigen avatar selecteren en **Rol → Admin** kiezen om subgroepsadmin te worden.

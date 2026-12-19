@@ -15,6 +15,125 @@ import { downloadFile } from '@/shared/helpers/download_file';
 import { subMonths } from 'date-fns';
 
 export default new class TopicService {
+  constructor() {
+    this.batchFlashKeys = {
+      dismiss: 'batch_topics.dismissed',
+      recall: 'batch_topics.recalled',
+      pin: 'batch_topics.pinned',
+      unpin: 'batch_topics.unpinned',
+      lock: 'batch_topics.locked',
+      unlock: 'batch_topics.unlocked',
+      update_tags: 'batch_topics.tags_updated',
+      tags: 'batch_topics.tags_updated',
+      move: 'batch_topics.moved',
+      discard: 'batch_topics.discarded',
+      undiscard: 'batch_topics.undiscarded'
+    };
+
+    EventBus.$on('topicBatchActionComplete', data => {
+      if (!data) { return; }
+      EventBus.$emit('refreshTopicList');
+      if (data.status === 'failed') {
+        Flash.custom(data.error || 'Could not complete batch action', 'error');
+        return;
+      }
+      const key = this.batchFlashKeys[data.action] || 'batch_topics.completed';
+      const args = { count: data.updated_count || 0 };
+      if (data.undo) {
+        Flash.undo(key, args, 'common.action.undo', () => this.performUndo(data.undo));
+      } else {
+        Flash.success(key, args);
+      }
+    });
+  }
+
+  runBatch(method, path, payload, { flashKey, flashArgs = {}, onComplete } = {}) {
+    return Records.topics.remote[method](path, payload).then(response => {
+      const meta = response?.meta || {};
+      if (meta.queued) {
+        Flash.info('batch_topics.queued', { count: meta.total || 0 });
+        onComplete?.(response);
+        return response;
+      }
+
+      if (meta.refresh) {
+        EventBus.$emit('refreshTopicList');
+      }
+
+      const key = flashKey || this.batchFlashKeys[path] || 'batch_topics.completed';
+      const args = { count: meta.updated_count ?? 0, ...flashArgs };
+      if (meta.undo) {
+        Flash.undo(key, args, 'common.action.undo', () => this.performUndo(meta.undo, onComplete));
+      } else {
+        Flash.success(key, args);
+      }
+      onComplete?.(response);
+      return response;
+    }).catch(error => {
+      Flash.serverError(error);
+      throw error;
+    });
+  }
+
+  performUndo(undo, onComplete) {
+    if (!undo || !undo.method || !undo.path) { return Promise.resolve(); }
+    return Records.topics.remote[undo.method](undo.path, undo.params).then(response => {
+      const meta = response?.meta || {};
+      if (meta.queued) {
+        Flash.info('batch_topics.queued', { count: meta.total || 0 });
+      } else {
+        EventBus.$emit('refreshTopicList');
+        const key = this.batchFlashKeys[undo.path] || 'batch_topics.undone';
+        Flash.success(key, { count: meta.updated_count ?? 0 });
+      }
+      onComplete?.(response);
+      return response;
+    }).catch(error => {
+      Flash.serverError(error);
+      throw error;
+    });
+  }
+
+  dismissBatch(payload, opts = {}) {
+    return this.runBatch('patch', 'dismiss', payload, { flashKey: 'batch_topics.dismissed', ...opts });
+  }
+
+  recallBatch(payload, opts = {}) {
+    return this.runBatch('patch', 'recall', payload, { flashKey: 'batch_topics.recalled', ...opts });
+  }
+
+  pinBatch(payload, opts = {}) {
+    return this.runBatch('patch', 'pin', payload, { flashKey: 'batch_topics.pinned', ...opts });
+  }
+
+  unpinBatch(payload, opts = {}) {
+    return this.runBatch('patch', 'unpin', payload, { flashKey: 'batch_topics.unpinned', ...opts });
+  }
+
+  lockBatch(payload, opts = {}) {
+    return this.runBatch('patch', 'lock', payload, { flashKey: 'batch_topics.locked', ...opts });
+  }
+
+  unlockBatch(payload, opts = {}) {
+    return this.runBatch('patch', 'unlock', payload, { flashKey: 'batch_topics.unlocked', ...opts });
+  }
+
+  updateTagsBatch(payload, opts = {}) {
+    return this.runBatch('patch', 'tags', payload, { flashKey: 'batch_topics.tags_updated', ...opts });
+  }
+
+  moveAccessBatch(payload) {
+    return Records.topics.remote.post('move_access', payload);
+  }
+
+  moveBatch(payload, opts = {}) {
+    return this.runBatch('patch', 'move', payload, { flashKey: 'batch_topics.moved', ...opts });
+  }
+
+  discardBatch(payload, opts = {}) {
+    return this.runBatch('delete', 'discard', payload, { flashKey: 'batch_topics.discarded', ...opts });
+  }
+
   actions(topic) {
     return {
       subscribe: {
@@ -139,10 +258,7 @@ export default new class TopicService {
         icon: 'mdi-pin-outline',
         name: 'action_dock.pin_thread',
         canPerform() {
-          return !topic.lockedAt && !topic.pinnedAt && (
-            topic.adminsInclude(Session.user()) ||
-            (topic.group().membersCanEditDiscussions && topic.membersInclude(Session.user()))
-          );
+          return !topic.lockedAt && !topic.pinnedAt && TopicAbility.canPin(topic);
         },
         perform: () => this.pin(topic)
       },
@@ -151,10 +267,7 @@ export default new class TopicService {
         icon: 'mdi-pin-off',
         name: 'action_dock.unpin_thread',
         canPerform() {
-          return topic.pinnedAt && (
-            topic.adminsInclude(Session.user()) ||
-            (topic.group().membersCanEditDiscussions && topic.membersInclude(Session.user()))
-          );
+          return !!topic.pinnedAt && TopicAbility.canUnpin(topic);
         },
         perform: () => this.unpin(topic)
       },
@@ -283,10 +396,7 @@ export default new class TopicService {
         collection: 'actions',
         icon: 'mdi-lock-outline',
         canPerform() {
-          return !topic.lockedAt && (
-            topic.adminsInclude(Session.user()) ||
-            (topic.group().membersCanEditDiscussions && topic.membersInclude(Session.user()))
-          );
+          return !topic.lockedAt && TopicAbility.canUpdate(topic);
         },
         disabled() {
           return topic.activePollsCount > 0;
@@ -304,10 +414,7 @@ export default new class TopicService {
         icon: 'mdi-lock-open-outline',
         dock: 2,
         canPerform() {
-          return topic.lockedAt && (
-            topic.adminsInclude(Session.user()) ||
-            (topic.group().membersCanEditDiscussions && topic.membersInclude(Session.user()))
-          );
+          return !!topic.lockedAt && TopicAbility.canUpdate(topic);
         },
         perform: () => this.unlock(topic)
       },
@@ -332,7 +439,7 @@ export default new class TopicService {
         icon: 'mdi-delete-outline',
         collection: 'actions',
         canPerform() {
-          return topic.adminsInclude(Session.user()) || (topic.author() === Session.user());
+          return TopicAbility.canDiscard(topic);
         },
         perform() {
           const threadDeletionDays = AppConfig.threadDeletionDelayDays;

@@ -11,13 +11,13 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: e61dd99c32d53f96
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: 7a69f14061f6a4c2
   thread-anatomy: 8943af32095ca2f8
@@ -30,20 +30,20 @@ generated:
   seen-by: b07a20859f6e798e
   notified: 670b5aef265d4d38
   thread-settings-and-display: 1378d7d1de7de766
-  actions: 7549f60c67544116
+  actions: 9b8eacf2fef503aa
   print: 46ef468e493c95d6
   markdown: 345804824ad61305
-  pin-or-unpin-a-thread: 12bd10725f24b378
-  move-a-thread: fbdad78b823469c7
-  lock-or-unlock-a-thread: c23f85fd080e08d3
-  delete-a-thread: 24e5e0a38a6b6292
+  pin-or-unpin-a-thread: 0b98c5c2127934c2
+  move-a-thread: b70d14b8f92ade86
+  lock-or-unlock-a-thread: a13159ad2f189c4e
+  delete-a-thread: 635e772356975a11
 title: Používání vláken
 title_source: 99e2d1eb313f35c4
 title_generated: 304364f6a63f25fd
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Celkem**" for "**Total**"; check the interface label "**Souhlasím**" for "**Agree**"; check the interface label "**Souhlasím**" for "**Agree**"
@@ -178,7 +178,7 @@ Nastav maximální počet znaků v komentáři, aby odpovědi zůstaly stručné
 
 ## Akce
 
-Pravý postranní panel obsahuje akce pro celé vlákno. Některé akce se zobrazují také v nabídce se třemi tečkami (**⋯**) vedle vlákna na stránce skupiny.
+Pravý postranní panel obsahuje akce pro celé vlákno. Akce můžeš provádět také u jednoho nebo více vláken z libovolného seznamu **Vlákna** — vyber avatar autora vlákna (nebo ikonu ankety), čímž se zobrazí zaškrtávací políčka a panel hromadných akcí. Když vybereš všechna vlákna na stránce, můžeš výběr rozšířit na všechna odpovídající vlákna podle aktuálních filtrů a většina akcí nabízí v potvrzovací zprávě tlačítko **Vrátit**.
 
 Dostupné akce závisí na tvých oprávněních. Správci skupiny mohou spravovat vlákna a nastavení skupiny může některé akce správy povolit i členům. Viz [Oprávnění ve skupině](/en/user_manual/groups/settings/permissions).
 
@@ -264,15 +264,15 @@ Nadpisy a popisky používají zvolený jazyk. Obsah účastníků zůstává v 
 
 Připnutá vlákna zůstávají v horní části stránky skupiny. Skupiny často připínají uvítací diskuse, novinky a oznámení.
 
-Otevři nabídku se třemi tečkami (**⋯**) vedle vlákna na stránce skupiny a vyber **Připnout vlákno**. Připnutá vlákna jsou seřazena podle času připnutí. Pokud chceš změnit jejich pořadí, odepni je a znovu připni.
+Vyber jedno nebo více vláken v seznamu **Vlákna** skupiny a zvol **Připnout** (nebo vlákno otevři a vyber **Připnout vlákno**). Připnutá vlákna jsou seřazena podle času připnutí. Pokud chceš změnit jejich pořadí, odepni je a znovu připni.
 
-Výběrem **Odepnout vlákno** vrať vlákno do běžného řazení podle aktivity.
+Výběrem **Odepnout** vrať vlákno do běžného řazení podle aktivity.
 
 <!-- translation-section: move-a-thread -->
 
 ### Přesunutí vlákna
 
-Výběrem **Přesunout vlákno** přesuň vlákno do jiné skupiny, do podskupiny nebo ho převeď na přímé vlákno. Bude viditelné pro členy cílové skupiny a všechny, kdo do něj mají pozvánku.
+Vyber **Přesunout vlákno** v postranním panelu vlákna — nebo vyber jedno či více vláken v seznamu **Vlákna** a zvol **Přesunout** — a přesuň vlákna do jiné skupiny, do podskupiny nebo je převeď na přímé vlákno. Přesunutá vlákna budou viditelná pro členy cílové skupiny a všechny, kdo do nich mají pozvánku.
 
 Před přesunutím Loomio zobrazí, kolik lidí by ztratilo přístup. Můžeš jim ponechat přístup jako hostům bez odeslání oznámení:
 
@@ -292,14 +292,14 @@ Pokud chceš přesunout konkrétní položky místo celého vlákna, podívej se
 
 Zamkni vlákno, pokud ho chceš archivovat v současné podobě. V zamknutém vlákně nikdo nemůže přidávat příspěvky, upravovat obsah ani zvát lidi. Než vlákno zamkneš, musí být všechny aktivní ankety uzavřené.
 
-V části **Akce** vyber **Zamknout vlákno**. Zamknutá vlákna se přestanou zobrazovat v seznamu otevřených diskusí a získají štítek **Zamčeno**.
+V části **Akce** vyber **Zamknout vlákno**, nebo vyber jedno či více vláken v seznamu **Vlákna** a zvol **Zamknout**. Zamknutá vlákna se přestanou zobrazovat v seznamu otevřených diskusí a získají štítek **Zamčené**.
 
-Pokud chceš najít zamknuté vlákno, otevři filtr diskusí na stránce skupiny a vyber **Zamčeno**. Otevři vlákno a výběrem **Odemknout vlákno** znovu umožni přidávání komentářů a změny.
+Pokud chceš najít zamknutá vlákna, otevři filtr diskusí na stránce skupiny a vyber **Zamčené**. Otevři vlákno a vyber **Odemknout vlákno**, nebo vyber zamknutá vlákna v seznamu a zvol **Odemknout**, čímž znovu umožníš přidávání komentářů a změny.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Smazání vlákna
 
-Smazání vlákna ho trvale odstraní a nelze ho vrátit zpět. Pokud by se ti vlákno mohlo později hodit, raději ho zamkni.
+Smazáním vlákna ho odstraníš ze skupiny. Pokud si vlákno chceš ponechat archivované pro pozdější nahlédnutí, raději ho zamkni.
 
-Vyber **Smazat vlákno** a potvrď smazání.
+Vyber **Smazat vlákno** v postranním panelu vlákna a potvrď, nebo vyber jedno či více vláken v seznamu **Vlákna** a zvol **Smazat**. Při mazání ze seznamu vláken můžeš v potvrzovací liště vybrat **Vrátit** a smazaná vlákna obnovit.

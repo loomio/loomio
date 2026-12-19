@@ -366,6 +366,7 @@ tr:
       export_json: JSON'u dışa aktar
       import_json: JSON'u içe aktar
       save_as_template: Şablon olarak kaydet
+      undo: Geri al
       dismiss: Yoksay
     formatting_help:
       label: Biçimlendirme
@@ -1845,6 +1846,8 @@ tr:
     replies_count: "%{count} yanıt"
     unread_count: "%{count} okunmamış"
     items_count: "%{count} öğe"
+    active_polls: 1 açık anket | %{count} açık anket
+    muted: Sessize alındı
   dashboard_page:
     polls_to_vote_on: Oy verilecek anketler
     no_polls_to_vote_on: Oy vermeniz gereken anket yok
@@ -3656,3 +3659,120 @@ tr:
     back: Geri
     notify: Bildir
     link_to: Bağlantı ver
+  batch_topics:
+    select_thread: İleti dizisini seç
+    selected_count: "%{count} seçili"
+    select_all_on_page: Bu sayfadaki tümünü seç
+    clear_selection: Seçimi temizle
+    page_selected_notice: Bu sayfadaki %{page_count} ileti dizisinin tümü seçildi.
+    select_all_matching: Tüm %{total} %{scope} seç
+    all_matching_selected_notice: Tüm %{count} %{scope} seçildi.
+    threads_in_group: "%{name} içindeki ileti dizisi"
+    matching_threads_in_group: "%{name} içindeki eşleşen ileti dizisi"
+    matching_threads: eşleşen ileti dizisi
+    direct_threads: doğrudan ileti dizisi
+    mark_as_read: Okundu olarak işaretle
+    mark_as_unread: Okunmadı olarak işaretle
+    pin: Sabitle
+    unpin: Sabitlemeyi kaldır
+    lock: Kilitle
+    unlock: Kilidi aç
+    tags: Etiketler
+    move: Taşı
+    delete: Sil
+    apply: Uygula
+    add_tags: Etiket ekle
+    remove_tags: Etiket kaldır
+    tags_title: Etiketleri güncelle (%{count} ileti dizisi)
+    tags_scope_hint: Değişiklikler %{count} %{scope} için uygulanacak
+    move_title: "%{count} ileti dizisini taşı"
+    move_scope_hint: "%{count} %{scope} taşınıyor"
+    move_private_to_public_warning: "%{count} gizli ileti dizisi %{group_name} içinde herkese açık olacak"
+    move_direct_anonymous_warning: Seçili %{count} ileti dizisi anonim anket içeriyor ve doğrudan ileti dizisine dönüştürülemez
+    delete_title: "%{count} ileti dizisini sil"
+    delete_confirm_with_days: "%{count} ileti dizisini silmek istediğinizden emin misiniz? %{days} gün sonra kalıcı olarak silinecekler"
+    delete_confirm_reversible: "%{count} ileti dizisini silmek istediğinizden emin misiniz? Bu işlemi geri alabilirsiniz"
+    confirm_action_title: "%{count} ileti dizisine uygula"
+    confirm_action_body: "%{action} işlemi %{count} %{scope} için uygulansın mı?"
+    queued: "%{count} ileti dizisi arka planda güncelleniyor"
+    dismissed: "%{count} ileti dizisi okundu olarak işaretlendi"
+    recalled: "%{count} ileti dizisi okunmadı olarak işaretlendi"
+    pinned: "%{count} ileti dizisi sabitlendi"
+    unpinned: "%{count} ileti dizisinin sabitlemesi kaldırıldı"
+    locked: "%{count} ileti dizisi kilitlendi"
+    unlocked: "%{count} ileti dizisinin kilidi açıldı"
+    tags_updated: "%{count} ileti dizisinin etiketleri güncellendi"
+    moved: "%{count} ileti dizisi taşındı"
+    discarded: "%{count} ileti dizisi silindi"
+    undiscarded: "%{count} ileti dizisi geri yüklendi"
+    undone: İşlem geri alındı
+    completed: "%{count} ileti dizisi güncellendi"
+  batch_polls:
+    select_poll: Anket seç
+    page_selected_notice: Bu sayfadaki %{page_count} anketin tümü seçildi.
+    select_all_matching: Tümünü seç (%{total} %{scope})
+    all_matching_selected_notice: Tümü seçildi (%{count} %{scope}).
+    polls_in_group: "%{name} grubundaki anket"
+    matching_polls_in_group: "%{name} grubundaki eşleşen anket"
+    matching_polls: eşleşen anket
+    remind: Hatırlat
+    close: Kapat
+    delete: Sil
+    remind_title: Hatırlatma gönder (%{count} anket)
+    remind_scope_hint: "%{count} %{scope} için hatırlatma gönderiliyor"
+    remind_who: Kime hatırlatma göndermek istersiniz?
+    remind_uncast_label: Henüz oy vermeyenler
+    remind_uncast_with_count: Henüz oy vermeyenler (%{count})
+    remind_all_label: Oy vermeye davet edilen herkes
+    remind_all_with_count: Oy vermeye davet edilen herkes (%{count})
+    remind_anonymous_uncast_disabled: Anonim anketler seçili olduğundan hatırlatma yalnızca oy vermeye davet edilen herkese gönderilebilir
+    remind_inactive_warning: Seçili %{count} anket kapalı veya henüz açılmadığı için hatırlatma gönderilemez
+    remind_no_recipients: Bu anketler için seçilen kitlede kimse yok
+    remind_preview_error: Hatırlatma ayrıntıları yüklenemedi
+    remind_submit: Hatırlatma gönder
+    reminded: "%{count} anket için %{users} kişiye hatırlatma gönderildi"
+    close_title: "%{count} anketi kapat"
+    close_confirm: "%{count} anketi kapatmak istediğinizden emin misiniz? Kapatma işlemi oylamayı sonlandırır ve geri alınamaz"
+    closed: "%{count} anket kapatıldı"
+    delete_title: "%{count} anketi sil"
+    delete_confirm: "%{count} anketi silmek istediğinizden emin misiniz? Bu işlemi geri alabilirsiniz"
+    discarded: "%{count} anket silindi"
+    undiscarded: "%{count} anket geri yüklendi"
+  batch_members:
+    select_member: Üye seç
+    page_selected_notice: Bu sayfadaki %{page_count} üyenin tamamı seçildi.
+    select_all_matching: Tüm %{total} üyeyi seç (%{scope})
+    all_matching_selected_notice: 'Tümü seçildi: %{count} (%{scope}).'
+    members_in_group: "%{name} grubundaki üyeler"
+    matching_members_in_group: "%{name} grubundaki eşleşen üyeler"
+    resend: Tekrar gönder
+    role: Rol
+    delegate: Delege
+    make_delegate: Delege yap
+    remove_delegate: Delegeliği kaldır
+    add_to_subgroup: Alt gruba ekle
+    set_title: Unvan belirle
+    set_name: Ad belirle
+    history: Geçmiş
+    remove: Kaldır
+    resend_title: 1 daveti tekrar gönder | %{count} daveti tekrar gönder
+    resend_confirm: Davet e-postası 1 kişiye tekrar gönderilsin mi? | Davet e-postası %{count} kişiye tekrar gönderilsin mi?
+    resent: 1 davet tekrar gönderildi | %{count} davet tekrar gönderildi
+    role_updated: 1 üyenin rolü güncellendi | %{count} üyenin rolü güncellendi
+    title_modal_title: 1 üye için unvan belirle | %{count} üye için unvan belirle
+    title_scope_hint: 'Bu işlem unvanı şu %{count} üye için belirler: %{scope}'
+    title_clear_hint: Mevcut unvanları temizlemek için boş bırakın
+    title_updated: 1 üyenin unvanı güncellendi | %{count} üyenin unvanı güncellendi
+    delegate_added: 1 üye delege yapıldı | %{count} üye delege yapıldı
+    delegate_removed: 1 üyenin delege rolü kaldırıldı | %{count} üyenin delege rolü kaldırıldı
+    remove_title: 1 üyeyi kaldır | %{count} üyeyi kaldır
+    remove_confirm_group: 1 üyeyi %{group} grubundan kaldırmak istediğinizden emin misiniz? Tüm alt gruplardan da kaldırılacaklar. | %{count} üyeyi %{group} grubundan kaldırmak istediğinizden emin misiniz? Tüm alt gruplardan da kaldırılacaklar.
+    remove_confirm_subgroup: 1 üyeyi %{group} grubundan kaldırmak istediğinizden emin misiniz? Ana grupta kalmaya devam edecekler. | %{count} üyeyi %{group} grubundan kaldırmak istediğinizden emin misiniz? Ana grupta kalmaya devam edecekler.
+    removed: 1 üye kaldırıldı | %{count} üye kaldırıldı
+    subgroup_title: 1 üyeyi alt gruba ekle | %{count} üyeyi alt gruba ekle
+    subgroup_scope_hint: 'Bu işlem şu %{count} üyeyi seçili alt gruba ekler: %{scope}'
+    subgroup_select_label: Bir alt grup seçin
+    subgroup_submit: Alt gruba ekle
+    added_to_subgroup: 1 üye %{subgroup} alt grubuna eklendi | %{count} üye %{subgroup} alt grubuna eklendi
+    added_to_subgroup_some_existing: "%{added} üye %{subgroup} alt grubuna eklendi (%{existing} kişi zaten üye)"
+    all_already_in_subgroup: Seçili tüm üyeler zaten %{subgroup} alt grubunda

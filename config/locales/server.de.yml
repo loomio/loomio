@@ -158,6 +158,15 @@ de:
     invitation_rate_limit_reached_contact_support: Einladungslimit erreicht. Wenden Sie sich an den Support.
     subscription_thread_limit_reached: Diese Organisation hat ihr Diskussionslimit erreicht. Bitte aktualisiere deinen Tarif, um Loomio weiterhin zu nutzen.
     attachments_admin_only: Nur Thread-Admins und Gruppen-Admins können diesem Thread Anhänge hinzufügen
+    lock_thread_open_polls: Beende offene Abstimmungen, bevor du einen Thread sperrst
+    pin_locked_thread: Entsperre einen Thread, bevor du ihn anheftest
+    pin_direct_thread: Direkte Threads können nicht angeheftet werden
+    remind_inactive_poll: Erinnerungen können nur für offene Abstimmungen gesendet werden
+    remind_anonymous_uncast: Bei anonymen Abstimmungen können keine Erinnerungen an Personen gesendet werden, die noch nicht abgestimmt haben
+    remind_invalid_audience: Wähle eine gültige Zielgruppe für die Erinnerung
+    cannot_remove_last_admin: Eine Gruppe muss mindestens einen Admin behalten
+    add_to_subgroup_invalid_group: Ausgewählte Mitglieder müssen zur Hauptgruppe gehören
+    add_to_subgroup_pending_member: Ausstehende Einladungen können erst nach ihrer Annahme zu einer Untergruppe hinzugefügt werden
   group:
     error:
       handle_must_begin_with_parent_handle: Muss beginnen mit %{parent_handle}-

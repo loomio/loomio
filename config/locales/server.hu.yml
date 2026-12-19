@@ -155,6 +155,15 @@ hu:
     invitation_rate_limit_reached_contact_support: Elérte a meghívási korlátot. Lépjen kapcsolatba az ügyfélszolgálattal.
     subscription_thread_limit_reached: Ez a szervezet elérte a hozzászólásláncok maximális számát. Kérjük, frissítsen a Loomio további használatához.
     attachments_admin_only: Csak a szál és a csoport adminjai adhatnak mellékletet ehhez a szálhoz
+    lock_thread_open_polls: Zárd le a nyitott szavazásokat a szál zárolása előtt
+    pin_locked_thread: Oldd fel a szál zárolását a kitűzés előtt
+    pin_direct_thread: Közvetlen szálak nem tűzhetők ki
+    remind_inactive_poll: Emlékeztetőt csak nyitott szavazásokhoz lehet küldeni
+    remind_anonymous_uncast: Névtelen szavazásoknál nem küldhető emlékeztető azoknak, akik még nem szavaztak
+    remind_invalid_audience: Válassz érvényes címzetti kört az emlékeztetőhöz
+    cannot_remove_last_admin: Egy csoportban legalább egy adminnak maradnia kell
+    add_to_subgroup_invalid_group: A kiválasztott tagoknak a szülőcsoporthoz kell tartozniuk
+    add_to_subgroup_pending_member: A függőben lévő meghívók elfogadás előtt nem adhatók hozzá alcsoporthoz
   group:
     error:
       handle_must_begin_with_parent_handle: 'A következővel kell kezdődnie: %{parent_handle}-'

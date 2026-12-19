@@ -412,6 +412,7 @@ et:
       zoom: Suumi
       align: Joonda
       customize: Kohanda
+      undo: Võta tagasi
       dismiss: Jäta kõrvale
     formatting_help:
       label: Vormindus
@@ -2199,6 +2200,8 @@ et:
     replies_count: "%{count} vastust"
     items_count: "%{count} kirjet"
     unread_count: "%{count} lugemata"
+    active_polls: 1 avatud hääletus | %{count} avatud hääletust
+    muted: Vaigistatud
   dashboard_page:
     dashboard: Töölaud
     polls_to_vote_on: Hääletused, kus hääletada
@@ -3608,3 +3611,120 @@ et:
     back: Tagasi
     notify: Teavita
     link_to: Lingi
+  batch_topics:
+    select_thread: Vali lõim
+    selected_count: "%{count} valitud"
+    select_all_on_page: Vali kõik sellel lehel
+    clear_selection: Tühjenda valik
+    page_selected_notice: Kõik %{page_count} lõime sellel lehel on valitud.
+    select_all_matching: Vali kõik %{total} %{scope}
+    all_matching_selected_notice: Kõik %{count} %{scope} on valitud.
+    threads_in_group: lõime grupis %{name}
+    matching_threads_in_group: vastavat lõime grupis %{name}
+    matching_threads: vastavat lõime
+    direct_threads: otselõime
+    mark_as_read: Märgi loetuks
+    mark_as_unread: Märgi lugemata
+    pin: Kinnita
+    unpin: Eemalda kinnitus
+    lock: Lukusta
+    unlock: Ava lukustus
+    tags: Sildid
+    move: Teisalda
+    delete: Kustuta
+    apply: Rakenda
+    add_tags: Lisa silte
+    remove_tags: Eemalda silte
+    tags_title: Uuenda silte (%{count} lõime)
+    tags_scope_hint: 'Muudatused rakenduvad: %{count} %{scope}'
+    move_title: Teisalda %{count} lõime
+    move_scope_hint: Teisaldatakse %{count} %{scope}
+    move_private_to_public_warning: "%{count} privaatset lõime muutub grupis %{group_name} avalikuks"
+    move_direct_anonymous_warning: "%{count} valitud lõime sisaldab anonüümseid hääletusi ja neid ei saa otselõimedeks muuta"
+    delete_title: Kustuta %{count} lõime
+    delete_confirm_with_days: Kas oled kindel, et soovid kustutada %{count} lõime? Need kustutatakse jäädavalt %{days} päeva pärast
+    delete_confirm_reversible: Kas oled kindel, et soovid kustutada %{count} lõime? Saad selle toimingu tagasi võtta
+    confirm_action_title: Rakenda %{count} lõimele
+    confirm_action_body: Kas rakendada %{action} (%{count} %{scope})?
+    queued: "%{count} lõime uuendatakse taustal"
+    dismissed: "%{count} lõime märgitud loetuks"
+    recalled: "%{count} lõime märgitud lugemata"
+    pinned: Kinnitati %{count} lõime
+    unpinned: Eemaldati kinnitus %{count} lõimelt
+    locked: Lukustati %{count} lõime
+    unlocked: Lukust avati %{count} lõime
+    tags_updated: Uuendati %{count} lõime silte
+    moved: Teisaldati %{count} lõime
+    discarded: Kustutati %{count} lõime
+    undiscarded: Taastati %{count} lõime
+    undone: Tegevus võeti tagasi
+    completed: Uuendati %{count} lõime
+  batch_polls:
+    select_poll: Vali hääletus
+    page_selected_notice: Kõik %{page_count} selle lehe hääletust on valitud.
+    select_all_matching: Vali kõik %{total} %{scope}
+    all_matching_selected_notice: Kõik %{count} %{scope} on valitud.
+    polls_in_group: hääletust grupis %{name}
+    matching_polls_in_group: sobivat hääletust grupis %{name}
+    matching_polls: sobivat hääletust
+    remind: Tuleta meelde
+    close: Sulge
+    delete: Kustuta
+    remind_title: Saada meeldetuletus (%{count} hääletust)
+    remind_scope_hint: 'Meeldetuletuse saatmine: %{count} %{scope}'
+    remind_who: Kellele soovid meeldetuletuse saata?
+    remind_uncast_label: Inimesed, kes ei ole hääletanud
+    remind_uncast_with_count: Inimesed, kes ei ole hääletanud (%{count})
+    remind_all_label: Kõik hääletama kutsutud
+    remind_all_with_count: Kõik hääletama kutsutud (%{count})
+    remind_anonymous_uncast_disabled: Valitud on anonüümsed hääletused, seega saab meeldetuletusi saata ainult kõigile hääletama kutsututele
+    remind_inactive_warning: "%{count} valitud hääletust on suletud või veel avamata ja neile ei saa meeldetuletust saata"
+    remind_no_recipients: Nende hääletuste jaoks ei vasta keegi valitud sihtrühmale
+    remind_preview_error: Meeldetuletuse andmete laadimine ebaõnnestus
+    remind_submit: Saada meeldetuletus
+    reminded: Saadeti meeldetuletused %{users} inimesele %{count} hääletuses
+    close_title: Sulge %{count} hääletust
+    close_confirm: Kas soovid kindlasti sulgeda %{count} hääletust? Sulgemine lõpetab hääletamise ja seda ei saa tagasi võtta
+    closed: Suleti %{count} hääletust
+    delete_title: Kustuta %{count} hääletust
+    delete_confirm: Kas soovid kindlasti kustutada %{count} hääletust? Saad selle tegevuse tagasi võtta
+    discarded: Kustutati %{count} hääletust
+    undiscarded: Taastati %{count} hääletust
+  batch_members:
+    select_member: Vali liige
+    page_selected_notice: Kõik %{page_count} sellel lehel olevat liiget on valitud.
+    select_all_matching: Vali kõik %{total} %{scope}
+    all_matching_selected_notice: Kõik %{count} %{scope} on valitud.
+    members_in_group: liiget grupis %{name}
+    matching_members_in_group: sobivat liiget grupis %{name}
+    resend: Saada uuesti
+    role: Roll
+    delegate: Delegaat
+    make_delegate: Määra delegaadiks
+    remove_delegate: Eemalda delegaadi roll
+    add_to_subgroup: Lisa alamgruppi
+    set_title: Määra tiitel
+    set_name: Määra nimi
+    history: Ajalugu
+    remove: Eemalda
+    resend_title: Saada 1 kutse uuesti | Saada %{count} kutset uuesti
+    resend_confirm: Kas saata kutse e-kiri 1 inimesele uuesti? | Kas saata kutse e-kiri %{count} inimesele uuesti?
+    resent: 1 kutse uuesti saadetud | %{count} kutset uuesti saadetud
+    role_updated: 1 liikme roll uuendatud | %{count} liikme roll uuendatud
+    title_modal_title: Määra tiitel 1 liikmele | Määra tiitel %{count} liikmele
+    title_scope_hint: 'Tiitel määratakse kõigile: %{count} %{scope}'
+    title_clear_hint: Olemasolevate tiitlite eemaldamiseks jäta tühjaks
+    title_updated: 1 liikme tiitel uuendatud | %{count} liikme tiitel uuendatud
+    delegate_added: 1 liige määrati delegaadiks | %{count} liiget määrati delegaadiks
+    delegate_removed: Delegaadi roll eemaldati 1 liikmelt | Delegaadi roll eemaldati %{count} liikmelt
+    remove_title: Eemalda 1 liige | Eemalda %{count} liiget
+    remove_confirm_group: Kas oled kindel, et soovid eemaldada 1 liikme grupist %{group}? Ta eemaldatakse ka kõigist alamgruppidest. | Kas oled kindel, et soovid eemaldada %{count} liiget grupist %{group}? Nad eemaldatakse ka kõigist alamgruppidest.
+    remove_confirm_subgroup: Kas oled kindel, et soovid eemaldada 1 liikme grupist %{group}? Ta jääb põhigruppi alles. | Kas oled kindel, et soovid eemaldada %{count} liiget grupist %{group}? Nad jäävad põhigruppi alles.
+    removed: 1 liige eemaldatud | %{count} liiget eemaldatud
+    subgroup_title: Lisa 1 liige alamgruppi | Lisa %{count} liiget alamgruppi
+    subgroup_scope_hint: Valitud alamgruppi lisatakse kõik %{count} %{scope}
+    subgroup_select_label: Vali alamgrupp
+    subgroup_submit: Lisa alamgruppi
+    added_to_subgroup: 1 liige lisatud alamgruppi %{subgroup} | %{count} liiget lisatud alamgruppi %{subgroup}
+    added_to_subgroup_some_existing: "%{added} lisatud alamgruppi %{subgroup} (%{existing} juba liikmed)"
+    all_already_in_subgroup: Kõik valitud liikmed on juba alamgrupis %{subgroup}

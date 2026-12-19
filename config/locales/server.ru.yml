@@ -155,6 +155,15 @@ ru:
     invitation_rate_limit_reached_contact_support: Достигнут лимит приглашений. Обратитесь в службу поддержки.
     subscription_thread_limit_reached: В этой организации достигнут лимит обсуждений. Перейдите на другой тариф, чтобы продолжить пользоваться Loomio.
     attachments_admin_only: Только администраторы ветки и группы могут добавлять вложения в эту ветку
+    lock_thread_open_polls: Закройте открытые опросы, прежде чем заблокировать ветку
+    pin_locked_thread: Разблокируйте ветку, прежде чем закрепить её
+    pin_direct_thread: Личные ветки нельзя закрепить
+    remind_inactive_poll: Напоминания можно отправлять только для открытых опросов
+    remind_anonymous_uncast: В анонимных опросах нельзя отправлять напоминания тем, кто не проголосовал
+    remind_invalid_audience: Выберите корректных получателей напоминания
+    cannot_remove_last_admin: В группе должен остаться хотя бы один администратор
+    add_to_subgroup_invalid_group: Выбранные участники должны состоять в родительской группе
+    add_to_subgroup_pending_member: Приглашения нельзя добавить в подгруппу, пока они не приняты
   group:
     error:
       handle_must_begin_with_parent_handle: Должен начинаться с %{parent_handle}-

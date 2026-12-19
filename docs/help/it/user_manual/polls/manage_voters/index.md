@@ -1,10 +1,10 @@
 ---
 title: Gestisci gli elettori
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: a756d6afc5095bd7
   add-voters-to-the-poll: e328bca0ef4a2307
   remove-people-from-the-poll: fb595fdcf94d6727
-  remind-people-to-vote: 9fddecf10b5c778a
+  remind-people-to-vote: 1c229122cda8f552
   view-notification-history: 26ef70d1ce3ab958
   close-early: aebe094ccc27a73f
   reopen: 86e7684e11835b57
@@ -129,6 +129,8 @@ Non è possibile rimuovere persone da un sondaggio anonimo. Nei sondaggi con [pe
 ### Ricorda alle persone di votare
 
 Seleziona **Ricorda** nel sondaggio, scegli i destinatari (ad esempio **Persone in attesa**), aggiungi un messaggio e seleziona **Ricorda** per inviarlo.
+
+Per inviare un promemoria agli elettori di più sondaggi aperti contemporaneamente, apri la scheda **Sondaggi**, seleziona le icone dei sondaggi che vuoi includere e scegli **Ricorda**. Puoi inviare il promemoria alle persone in attesa o a tutti gli invitati a votare; se uno dei sondaggi selezionati è anonimo, i promemoria possono essere inviati solo a tutti gli invitati a votare.
 
 ![Un promemoria indirizzato alle persone in attesa, con un messaggio sulla scadenza della decisione](proposal_remind.png)
 

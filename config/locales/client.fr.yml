@@ -374,6 +374,7 @@ fr:
       export_json: Exporter au format JSON
       import_json: Importer du JSON
       save_as_template: Enregistrer comme modèle
+      undo: Annuler
       dismiss: Ignorer
     formatting_help:
       label: Mise en forme
@@ -1880,6 +1881,8 @@ fr:
     replies_count: "%{count} réponses"
     unread_count: "%{count}non lus"
     items_count: "%{count} articles"
+    active_polls: 1 sondage ouvert | %{count} sondages ouverts
+    muted: En sourdine
   dashboard_page:
     polls_to_vote_on: Sondages sur les votes
     no_polls_to_vote_on: Il n’y a pas de sondages sur lesquels vous devez voter
@@ -3704,3 +3707,120 @@ fr:
     back: Retour
     notify: Notifier
     link_to: Lier à
+  batch_topics:
+    select_thread: Sélectionner le fil
+    selected_count: "%{count} sélectionné(s)"
+    select_all_on_page: Tout sélectionner sur cette page
+    clear_selection: Effacer la sélection
+    page_selected_notice: Les %{page_count} fils de cette page sont sélectionnés.
+    select_all_matching: Sélectionner les %{total} %{scope}
+    all_matching_selected_notice: Les %{count} %{scope} sont sélectionnés.
+    threads_in_group: fils dans %{name}
+    matching_threads_in_group: fils correspondants dans %{name}
+    matching_threads: fils correspondants
+    direct_threads: fils directs
+    mark_as_read: Marquer comme lu
+    mark_as_unread: Marquer comme non lu
+    pin: Épingler
+    unpin: Ne plus épingler
+    lock: Verrouiller
+    unlock: Déverrouiller
+    tags: Tags
+    move: Déplacer
+    delete: Supprimer
+    apply: Appliquer
+    add_tags: Ajouter des tags
+    remove_tags: Retirer des tags
+    tags_title: Mettre à jour les tags (%{count} fils)
+    tags_scope_hint: Les modifications s’appliqueront à %{count} %{scope}
+    move_title: Déplacer %{count} fils
+    move_scope_hint: Déplacement de %{count} %{scope}
+    move_private_to_public_warning: "%{count} fils privés deviendront publics dans %{group_name}"
+    move_direct_anonymous_warning: "%{count} fils sélectionnés contiennent des sondages anonymes et ne peuvent pas être convertis en fils directs"
+    delete_title: Supprimer %{count} fils
+    delete_confirm_with_days: Voulez-vous vraiment supprimer %{count} fils ? Ils seront définitivement supprimés après %{days} jours
+    delete_confirm_reversible: Voulez-vous vraiment supprimer %{count} fils ? Vous pourrez annuler cette action
+    confirm_action_title: Appliquer à %{count} fils
+    confirm_action_body: Appliquer %{action} à %{count} %{scope} ?
+    queued: Mise à jour de %{count} fils en arrière-plan
+    dismissed: "%{count} fils marqués comme lus"
+    recalled: "%{count} fils marqués comme non lus"
+    pinned: "%{count} fils épinglés"
+    unpinned: "%{count} fils désépinglés"
+    locked: "%{count} fils verrouillés"
+    unlocked: "%{count} fils déverrouillés"
+    tags_updated: Tags mis à jour sur %{count} fils
+    moved: "%{count} fils déplacés"
+    discarded: "%{count} fils supprimés"
+    undiscarded: "%{count} fils restaurés"
+    undone: Action annulée
+    completed: "%{count} fils mis à jour"
+  batch_polls:
+    select_poll: Sélectionner le sondage
+    page_selected_notice: Les %{page_count} sondages de cette page sont sélectionnés.
+    select_all_matching: Sélectionner les %{total} %{scope}
+    all_matching_selected_notice: Les %{count} %{scope} sont sélectionnés.
+    polls_in_group: sondages dans %{name}
+    matching_polls_in_group: sondages correspondants dans %{name}
+    matching_polls: sondages correspondants
+    remind: Rappeler
+    close: Clôturer
+    delete: Supprimer
+    remind_title: Envoyer un rappel (%{count} sondages)
+    remind_scope_hint: Envoi d'un rappel pour %{count} %{scope}
+    remind_who: À qui voulez-vous envoyer un rappel ?
+    remind_uncast_label: Personnes n'ayant pas voté
+    remind_uncast_with_count: Personnes n'ayant pas voté (%{count})
+    remind_all_label: Toutes les personnes invitées à voter
+    remind_all_with_count: Toutes les personnes invitées à voter (%{count})
+    remind_anonymous_uncast_disabled: Des sondages anonymes sont sélectionnés, les rappels ne peuvent donc être envoyés qu'à toutes les personnes invitées à voter
+    remind_inactive_warning: "%{count} sondages sélectionnés sont clôturés ou pas encore ouverts et ne peuvent pas faire l'objet d'un rappel"
+    remind_no_recipients: Personne ne correspond au public sélectionné pour ces sondages
+    remind_preview_error: Impossible de charger les détails du rappel
+    remind_submit: Envoyer un rappel
+    reminded: Rappels envoyés à %{users} personnes sur %{count} sondages
+    close_title: Clôturer %{count} sondages
+    close_confirm: Voulez-vous vraiment clôturer %{count} sondages ? La clôture met fin au vote et ne peut pas être annulée
+    closed: "%{count} sondages clôturés"
+    delete_title: Supprimer %{count} sondages
+    delete_confirm: Voulez-vous vraiment supprimer %{count} sondages ? Vous pourrez annuler cette action
+    discarded: "%{count} sondages supprimés"
+    undiscarded: "%{count} sondages restaurés"
+  batch_members:
+    select_member: Sélectionner un membre
+    page_selected_notice: Les %{page_count} membres de cette page sont sélectionnés.
+    select_all_matching: Sélectionner les %{total} %{scope}
+    all_matching_selected_notice: Les %{count} %{scope} sont sélectionnés.
+    members_in_group: membres de %{name}
+    matching_members_in_group: membres correspondants de %{name}
+    resend: Renvoyer
+    role: Rôle
+    delegate: Délégué
+    make_delegate: Nommer délégué
+    remove_delegate: Retirer le rôle de délégué
+    add_to_subgroup: Ajouter au sous-groupe
+    set_title: Définir le titre
+    set_name: Définir le nom
+    history: Historique
+    remove: Retirer
+    resend_title: Renvoyer 1 invitation | Renvoyer %{count} invitations
+    resend_confirm: Renvoyer l’e-mail d’invitation à 1 personne ? | Renvoyer l’e-mail d’invitation à %{count} personnes ?
+    resent: 1 invitation renvoyée | %{count} invitations renvoyées
+    role_updated: Rôle mis à jour pour 1 membre | Rôle mis à jour pour %{count} membres
+    title_modal_title: Définir le titre pour 1 membre | Définir le titre pour %{count} membres
+    title_scope_hint: Cela définira le titre pour les %{count} %{scope}
+    title_clear_hint: Laissez vide pour effacer les titres existants
+    title_updated: Titre mis à jour pour 1 membre | Titre mis à jour pour %{count} membres
+    delegate_added: 1 membre nommé délégué | %{count} membres nommés délégués
+    delegate_removed: Rôle de délégué retiré à 1 membre | Rôle de délégué retiré à %{count} membres
+    remove_title: Retirer 1 membre | Retirer %{count} membres
+    remove_confirm_group: Voulez-vous vraiment retirer 1 membre de %{group} ? Il sera également retiré de tous les sous-groupes. | Voulez-vous vraiment retirer %{count} membres de %{group} ? Ils seront également retirés de tous les sous-groupes.
+    remove_confirm_subgroup: Voulez-vous vraiment retirer 1 membre de %{group} ? Il restera dans le groupe parent. | Voulez-vous vraiment retirer %{count} membres de %{group} ? Ils resteront dans le groupe parent.
+    removed: 1 membre retiré | %{count} membres retirés
+    subgroup_title: Ajouter 1 membre au sous-groupe | Ajouter %{count} membres au sous-groupe
+    subgroup_scope_hint: Cela ajoutera les %{count} %{scope} au sous-groupe sélectionné
+    subgroup_select_label: Choisissez un sous-groupe
+    subgroup_submit: Ajouter au sous-groupe
+    added_to_subgroup: 1 membre ajouté à %{subgroup} | %{count} membres ajoutés à %{subgroup}
+    added_to_subgroup_some_existing: "%{added} ajouté(s) à %{subgroup} (%{existing} déjà membres)"
+    all_already_in_subgroup: Tous les membres sélectionnés sont déjà dans %{subgroup}

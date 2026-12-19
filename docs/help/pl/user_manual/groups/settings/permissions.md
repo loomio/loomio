@@ -6,7 +6,7 @@ sections:
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
   group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  changing-roles: a1fff77354081569
 generated:
   introduction: fe9984fbe21ca48a
   group-admin: 85b0978efaa05309
@@ -14,15 +14,15 @@ generated:
   member: 627d1d693fc9dc69
   comparing-roles: 31790c71a15c2318
   group-permissions: 8df464d072f69aa3
-  changing-roles: bac42781865633a0
+  changing-roles: 938adbaffef84512
 title: Role i uprawnienia
 title_source: 17060310ffb1e91b
 title_generated: 7874d6a7ea3b5a42
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -98,6 +98,6 @@ Ustawienie **Administratorzy mogą edytować komentarze członków** pozwala adm
 
 ## Zmiana roli członka
 
-Aby zmienić czyjąś rolę, otwórz kartę **Członkowie** na stronie grupy, otwórz menu działań obok imienia i nazwiska tej osoby, a następnie w sekcji **Rola** wybierz **Administrator**, **Moderator** lub **Członek**.
+Aby zmienić czyjąś rolę, otwórz kartę **Członkowie** na stronie grupy, zaznacz jednego lub więcej członków, klikając ich awatary, i wybierz **Rola → Administrator**, **Moderator** lub **Członek**. Grupa musi mieć co najmniej jednego administratora.
 
-Administratorzy i moderatorzy mogą także otworzyć własne menu działań, aby przejść na niższą rolę. W podgrupie, która nie jest tajna, administrator grupy nadrzędnej, który dołączy do podgrupy, może otworzyć własne menu działań i wybrać **Administrator**, aby zostać administratorem podgrupy.
+Administratorzy i moderatorzy mogą także zaznaczyć własny awatar i otworzyć **Rola**, aby przejść na niższą rolę. W podgrupie, która nie jest tajna, administrator grupy nadrzędnej, który dołączy do podgrupy, może zaznaczyć własny awatar i wybrać **Rola → Administrator**, aby zostać administratorem podgrupy.

@@ -1,10 +1,10 @@
 ---
 title: Utiliser les fils de discussion
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,14 +16,14 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: e61dd99c32d53f96
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: 15c8667e2012599a
   thread-anatomy: d3ce6fbdd50f6052
@@ -35,14 +35,14 @@ generated:
   invite-people: 871da0caaf109ad8
   seen-by: fee6e29634d6f963
   notified: 30468cb2328008a8
-  actions: f54f4d635978df48
+  actions: 0ff2eebe1447ba93
   print: 254d43233896d59c
   markdown: ceb2e3454f5735f6
   thread-settings-and-display: 3b837cb9af321222
-  pin-or-unpin-a-thread: b85d8eafff3f44da
-  move-a-thread: 9c8b4a543d4f3ee9
-  lock-or-unlock-a-thread: ad08ab79766fb9a7
-  delete-a-thread: 171a8a8ad4e84d6f
+  pin-or-unpin-a-thread: 42468304fa605a0b
+  move-a-thread: 29990908a3edba55
+  lock-or-unlock-a-thread: f75842f38a37c99a
+  delete-a-thread: 74131c2f726c2d58
 title_source: 99e2d1eb313f35c4
 title_generated: f56dc994cbc2ff13
 needs_review:
@@ -178,7 +178,7 @@ Définissez un nombre maximal de caractères par commentaire pour que les répon
 
 ## Actions
 
-La barre latérale droite contient des actions pour l’ensemble du fil. Certaines actions apparaissent également dans le menu à trois points (**⋯**) à côté d’un fil sur la page du groupe.
+La barre latérale droite liste les actions pour l’ensemble du fil. Vous pouvez également agir sur un ou plusieurs fils depuis n’importe quelle liste **Fils** en sélectionnant l’avatar de l’auteur d’un fil (ou l’icône de sondage) pour afficher les cases à cocher et la barre d’actions par lot. Sélectionner tous les fils de la page vous permet d’étendre la sélection à tous les fils correspondant aux filtres actuels, et la plupart des actions proposent un bouton **Annuler** dans le message de confirmation.
 
 Les actions affichées dépendent de vos permissions. Les administrateurs du groupe peuvent gérer les fils, et les paramètres du groupe peuvent autoriser les membres à effectuer certaines actions de gestion. Consultez les [Permissions du groupe](/en/user_manual/groups/settings/permissions).
 
@@ -264,15 +264,15 @@ Les titres et les libellés utilisent la langue que vous avez sélectionnée. Le
 
 Les fils épinglés restent en haut de la page du groupe. Les groupes épinglent souvent les discussions de bienvenue, les actualités et les annonces.
 
-Ouvrez le menu à trois points (**⋯**) à côté du fil sur la page du groupe et sélectionnez **Épingler le fil**. Les fils épinglés sont classés selon le moment où ils ont été épinglés. Pour modifier leur ordre, désépinglez-les puis épinglez-les à nouveau.
+Sélectionnez un ou plusieurs fils dans la liste **Fils** du groupe et choisissez **Épingler** (ou ouvrez un fil et sélectionnez **Épingler le fil**). Les fils épinglés sont classés selon le moment où ils ont été épinglés. Pour modifier leur ordre, désépinglez-les puis épinglez-les à nouveau.
 
-Sélectionnez **Désépingler le fil** pour replacer un fil dans l’ordre habituel fondé sur l’activité.
+Sélectionnez **Ne plus épingler** pour replacer un fil dans l’ordre habituel fondé sur l’activité.
 
 <!-- translation-section: move-a-thread -->
 
 ### Déplacer un fil
 
-Sélectionnez **Déplacer le sujet** pour déplacer un fil vers un autre groupe, un sous-groupe ou un fil direct. Il devient visible par les membres du groupe de destination et par toute personne qui y est invitée.
+Sélectionnez **Déplacer le sujet** dans la barre latérale d’un fil — ou sélectionnez un ou plusieurs fils dans une liste **Fils** et choisissez **Déplacer** — pour déplacer des fils vers un autre groupe, un sous-groupe ou un fil direct. Les fils déplacés deviennent visibles par les membres du groupe de destination et par toute personne qui y est invitée.
 
 Avant le déplacement, Loomio indique combien de personnes perdraient leur accès. Vous pouvez choisir de les conserver comme invités sans envoyer de notifications :
 
@@ -292,14 +292,14 @@ Pour déplacer certains éléments plutôt que le fil entier, consultez [Déplac
 
 Verrouillez un fil pour l’archiver en l’état. Personne ne peut publier, modifier du contenu ou inviter des personnes dans un fil verrouillé. Tous les sondages actifs doivent être clôturés avant que vous puissiez verrouiller un fil.
 
-Sélectionnez **Verrouiller la discussion** dans **Actions**. Les fils verrouillés sont retirés de la liste des discussions ouvertes et portent le tag **Verrouillé**.
+Sélectionnez **Verrouiller la discussion** dans **Actions**, ou sélectionnez un ou plusieurs fils dans la liste **Fils** et choisissez **Verrouiller**. Les fils verrouillés sont retirés de la liste des discussions ouvertes et portent le tag **Verrouillé**.
 
-Pour retrouver un fil verrouillé, ouvrez le filtre des discussions sur la page du groupe et sélectionnez **Verrouillé**. Ouvrez le fil et sélectionnez **Déverrouiller le fil de discussion** pour autoriser à nouveau les commentaires et les modifications.
+Pour retrouver des fils verrouillés, ouvrez le filtre des discussions sur la page du groupe et sélectionnez **Verrouillé**. Ouvrez un fil et sélectionnez **Déverrouiller le fil de discussion**, ou sélectionnez des fils verrouillés dans la liste et choisissez **Déverrouiller**, pour autoriser à nouveau les commentaires et les modifications.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Supprimer un fil
 
-La suppression d’un fil est définitive et ne peut pas être annulée. Verrouillez le fil si vous pensez en avoir encore besoin.
+La suppression d’un fil le retire du groupe. Verrouillez plutôt le fil si vous souhaitez le conserver archivé pour référence.
 
-Sélectionnez **Supprimer la discussion** et confirmez.
+Sélectionnez **Supprimer la discussion** dans la barre latérale du fil et confirmez, ou sélectionnez un ou plusieurs fils dans la liste **Fils** et choisissez **Supprimer**. Lorsque vous supprimez depuis la liste des fils, vous pouvez sélectionner **Annuler** dans la bannière de confirmation pour restaurer les fils supprimés.

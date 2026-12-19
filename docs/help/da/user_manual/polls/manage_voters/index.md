@@ -9,7 +9,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -23,7 +23,7 @@ generated:
   engage-people-while-a-poll-is-running: 8f387c66aa5a6e67
   add-voters-to-the-poll: 02c33c8647b31400
   remove-people-from-the-poll: 9001396c9df97c11
-  remind-people-to-vote: 4ca9188a99481ef5
+  remind-people-to-vote: 7d91ca29446918d7
   view-notification-history: bf7be9387fc484ea
   close-early: 7cb053765e2241fc
   reopen: 3539224d1646fc4d
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: b831b5e0b2c268a5
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -129,6 +129,8 @@ Personer kan ikke fjernes fra en anonym afstemning. I afstemninger med [stemmev�
 ### Mind personer om at stemme
 
 Vælg **Minde om** på afstemningen, vælg modtagerne (f.eks. **Personer, der ikke har stemt**), tilføj en besked, og vælg **Minde om** for at sende den.
+
+For at minde vælgere på tværs af flere åbne afstemninger på én gang skal du åbne fanen **Afstemninger**, vælge afstemningsikonerne for de afstemninger, du vil inkludere, og vælge **Minde om**. Du kan minde personer, der ikke har stemt, eller alle, der er inviteret til at stemme; hvis en af de valgte afstemninger er anonym, kan påmindelser kun sendes til alle, der er inviteret til at stemme.
 
 ![En påmindelse til personer, der ikke har stemt, med en besked om fristen for beslutningen](proposal_remind.png)
 

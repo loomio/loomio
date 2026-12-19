@@ -1,10 +1,10 @@
 ---
 title: Usare le discussioni
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,14 +16,14 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: e61dd99c32d53f96
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: 57882429df40cd32
   thread-anatomy: d91d88952d151741
@@ -35,14 +35,14 @@ generated:
   invite-people: 128965ac81713f27
   seen-by: 06e3875f055932b8
   notified: a8ce11beb7f5d0f6
-  actions: 6c8b2325311625ef
+  actions: 66268813e1b1bc93
   print: 895790947365dc22
   markdown: bbfe45d56440cf46
   thread-settings-and-display: 66d34dad43fba675
-  pin-or-unpin-a-thread: af137379eda74897
-  move-a-thread: 32c6d625ede6a2bd
-  lock-or-unlock-a-thread: 6a86410578052a79
-  delete-a-thread: 2be8701906161f38
+  pin-or-unpin-a-thread: c9674d80c57baa69
+  move-a-thread: 02e3a2f4f02096d4
+  lock-or-unlock-a-thread: 39c94165189e6f72
+  delete-a-thread: c9930a826e74e1f7
 title_source: 99e2d1eb313f35c4
 title_generated: d64715f4f6e924c8
 needs_review:
@@ -178,7 +178,7 @@ Imposta un numero massimo di caratteri per commento per mantenere le risposte co
 
 ## Azioni
 
-La barra laterale destra elenca le azioni per l'intera conversazione. Alcune azioni appaiono anche nel menu con i tre puntini (**⋯**) accanto a una conversazione nella pagina del gruppo.
+La barra laterale destra elenca le azioni per l'intera conversazione. Puoi anche intervenire su una o più conversazioni da qualsiasi elenco **Conversazioni** selezionando l'avatar dell'autore di una conversazione (o l'icona del sondaggio) per mostrare le caselle di selezione e la barra degli strumenti per le azioni in blocco. Selezionando tutte le conversazioni nella pagina puoi estendere la selezione a tutte le conversazioni corrispondenti ai filtri attuali, e la maggior parte delle azioni offre un pulsante **Annulla** nel messaggio di conferma.
 
 Le azioni visualizzate dipendono dai tuoi permessi. Gli amministratori del gruppo possono gestire le conversazioni e le impostazioni del gruppo possono consentire ai membri di usare alcune azioni di gestione. Consulta [Permessi del gruppo](/en/user_manual/groups/settings/permissions).
 
@@ -264,15 +264,15 @@ I titoli e le etichette usano la lingua che hai selezionato. I contenuti dei par
 
 Le conversazioni fissate in alto rimangono in cima alla pagina del gruppo. I gruppi fissano spesso in alto discussioni di benvenuto, notizie e annunci.
 
-Apri il menu con i tre puntini (**⋯**) accanto alla conversazione nella pagina del gruppo e seleziona **Fissa in alto la discussione**. Le conversazioni fissate in alto sono ordinate in base al momento in cui sono state fissate. Per cambiarne l'ordine, rimuovile dall'alto e fissale di nuovo.
+Seleziona una o più conversazioni dall'elenco **Conversazioni** del gruppo e scegli **Fissa in alto** (oppure apri una conversazione e seleziona **Fissa in alto la discussione**). Le conversazioni fissate in alto sono ordinate in base al momento in cui sono state fissate. Per cambiarne l'ordine, rimuovile dall'alto e fissale di nuovo.
 
-Seleziona **Rimuovi dall'alto la discussione** per riportare una conversazione nel normale ordine basato sull'attività.
+Seleziona **Rimuovi da in alto** per riportare una conversazione nel normale ordine basato sull'attività.
 
 <!-- translation-section: move-a-thread -->
 
 ### Spostare una conversazione
 
-Seleziona **Sposta discussione** per spostare una conversazione in un altro gruppo, in un sottogruppo o trasformarla in una conversazione diretta. Diventa visibile ai membri del gruppo di destinazione e a chiunque sia stato invitato a partecipare.
+Seleziona **Sposta discussione** nella barra laterale della conversazione — oppure seleziona una o più conversazioni in un elenco **Conversazioni** e scegli **Sposta** — per spostare le conversazioni in un altro gruppo, in un sottogruppo o in una conversazione diretta. Le conversazioni spostate diventano visibili ai membri del gruppo di destinazione e a chiunque sia stato invitato a parteciparvi.
 
 Prima dello spostamento, Loomio mostra quante persone perderebbero l'accesso. Puoi scegliere di mantenerle come ospiti senza inviare notifiche:
 
@@ -292,14 +292,14 @@ Per spostare elementi specifici anziché l'intera conversazione, consulta [Spost
 
 Blocca una conversazione per archiviarla così com'è. Nessuno può pubblicare contenuti, apportare modifiche o invitare persone in una conversazione bloccata. Tutti i sondaggi attivi devono essere chiusi prima che tu possa bloccare una conversazione.
 
-Seleziona **Blocca discussione** sotto **Azioni**. Le conversazioni bloccate vengono rimosse dall'elenco delle discussioni aperte e contrassegnate con il tag **Bloccate**.
+Seleziona **Blocca discussione** sotto **Azioni**, oppure seleziona una o più conversazioni nell'elenco **Conversazioni** e scegli **Blocca**. Le conversazioni bloccate vengono rimosse dall'elenco delle discussioni aperte e contrassegnate con il tag **Bloccate**.
 
-Per trovare una conversazione bloccata, apri il filtro delle discussioni nella pagina del gruppo e seleziona **Bloccate**. Apri la conversazione e seleziona **Sblocca la discussione** per consentire di nuovo commenti e modifiche.
+Per trovare le conversazioni bloccate, apri il filtro delle discussioni nella pagina del gruppo e seleziona **Bloccate**. Apri una conversazione e seleziona **Sblocca la discussione**, oppure seleziona le conversazioni bloccate nell'elenco e scegli **Sblocca**, per riaprirle a commenti e modifiche.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Eliminare una conversazione
 
-L'eliminazione di una conversazione la rimuove definitivamente e non può essere annullata. Blocca la conversazione se potresti averne bisogno in seguito.
+L'eliminazione di una conversazione la rimuove dal gruppo. Blocca invece la conversazione se vuoi mantenerla archiviata come riferimento.
 
-Seleziona **Cancella discussione** e conferma.
+Seleziona **Cancella discussione** nella barra laterale della conversazione e conferma, oppure seleziona una o più conversazioni nell'elenco **Conversazioni** e scegli **Elimina**. Quando elimini dall'elenco delle conversazioni, puoi selezionare **Annulla** nel banner di conferma per ripristinare le conversazioni eliminate.

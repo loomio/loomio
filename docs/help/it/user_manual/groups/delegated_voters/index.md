@@ -1,14 +1,14 @@
 ---
 title: Delegati con diritto di voto
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: 7ecf8281424b50e4
+  introduction: 4a34f62764dbe8a5
 title_source: 71bebf9802e7d67d
 title_generated: d7fe219b55c6c09c
 ---
@@ -21,9 +21,9 @@ Usa i delegati quando tutti i membri di un gruppo devono condividere lo stesso s
 
 Usa invece un sottogruppo privato quando quei membri hanno anche bisogno di discussioni, file o un elenco dei membri che gli altri membri non devono vedere.
 
-Solo un amministratore del gruppo può assegnare o revocare lo stato di delegato. Nella scheda **Membri** della pagina del tuo gruppo, apri il menu delle azioni accanto al nome di una persona e seleziona **Rendi delegato**. Seleziona **Revoca delegato** nello stesso menu per rimuovere la designazione.
+Solo un amministratore del gruppo può assegnare o revocare lo stato di delegato. Nella scheda **Membri** della pagina del tuo gruppo, seleziona uno o più membri cliccando sui loro avatar, poi scegli **Rendi delegato** (o **Rimuovi delegato** per rimuovere la designazione).
 
-![Azione Rendi delegato nel menu di un membro](member_make_delegate.png)
+![Azione Rendi delegato nella barra degli strumenti di selezione dei membri](member_make_delegate.png)
 
 Per creare un sondaggio o una proposta in cui possono votare solo i delegati, seleziona **Solo persone selezionate** nelle impostazioni del sondaggio.
 

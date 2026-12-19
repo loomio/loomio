@@ -45,6 +45,15 @@ export default
         find({groupId: {$in: this.group.selfAndSubgroupIds()}, discardedAt: null}).
         find({tags: {$contains: this.$route.params.tag}}).
         simplesort('lastActivityAt', true).data();
+    },
+
+    batchFilterParams() {
+      if (!this.group) { return null; }
+      return {
+        filter: 'all',
+        tags: this.$route.params.tag,
+        group_id: this.group.id
+      };
     }
   }
 };
@@ -64,13 +73,15 @@ export default
         .discussions-panel__list.topic-preview-collection__container(
           v-if="topics.length"
         )
-          v-list.topic-previews(lines="two")
-            topic-preview(
-              v-for="topic in topics"
-              :key="topic.id"
-              :topic="topic"
-              group-page
-            )
+          topic-preview-list(
+            :topics="topics"
+            :total="topicsLoader.total || topics.length"
+            :group-page="true"
+            :group="group"
+            :filter-params="batchFilterParams"
+            :scope-label="$t('batch_topics.matching_threads_in_group', { name: group.name })"
+            @refresh="init"
+          )
           .d-flex.justify-center
             .d-flex.flex-column.align-center
               .text-medium-emphasis {{topics.length}} / {{topicsLoader.total}}

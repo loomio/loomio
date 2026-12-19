@@ -366,6 +366,7 @@ nl_NL:
       export_json: Exporteer JSON
       import_json: Importeer json
       save_as_template: Bewaren als sjabloon
+      undo: Ongedaan maken
       dismiss: Afwijzen
     formatting_help:
       label: Aan het formatteren
@@ -1859,6 +1860,8 @@ nl_NL:
     replies_count: "%{count} antwoorden"
     unread_count: "%{count} ongelezen"
     items_count: "%{count} items"
+    active_polls: 1 open peiling | %{count} open peilingen
+    muted: Gedempt
   dashboard_page:
     polls_to_vote_on: Polls om op te stemmen
     no_polls_to_vote_on: Er zijn geen polls waar je op moet stemmen
@@ -3686,3 +3689,120 @@ nl_NL:
     back: Terug
     notify: Melding sturen
     link_to: Link naar
+  batch_topics:
+    select_thread: Selecteer thread
+    selected_count: "%{count} geselecteerd"
+    select_all_on_page: Alles op deze pagina selecteren
+    clear_selection: Selectie wissen
+    page_selected_notice: Alle %{page_count} threads op deze pagina zijn geselecteerd.
+    select_all_matching: Alle %{total} %{scope} selecteren
+    all_matching_selected_notice: Alle %{count} %{scope} zijn geselecteerd.
+    threads_in_group: threads in %{name}
+    matching_threads_in_group: overeenkomende threads in %{name}
+    matching_threads: overeenkomende threads
+    direct_threads: directe threads
+    mark_as_read: Markeren als gelezen
+    mark_as_unread: Markeren als ongelezen
+    pin: Vastzetten
+    unpin: Losmaken
+    lock: Vergrendelen
+    unlock: Ontgrendelen
+    tags: Labels
+    move: Verplaatsen
+    delete: Verwijderen
+    apply: Toepassen
+    add_tags: Labels toevoegen
+    remove_tags: Labels verwijderen
+    tags_title: Labels bijwerken (%{count} threads)
+    tags_scope_hint: Wijzigingen gelden voor %{count} %{scope}
+    move_title: "%{count} threads verplaatsen"
+    move_scope_hint: "%{count} %{scope} verplaatsen"
+    move_private_to_public_warning: "%{count} privéthreads worden openbaar in %{group_name}"
+    move_direct_anonymous_warning: "%{count} geselecteerde threads bevatten anonieme peilingen en kunnen niet worden omgezet naar directe threads"
+    delete_title: "%{count} threads verwijderen"
+    delete_confirm_with_days: Weet je zeker dat je %{count} threads wilt verwijderen? Ze worden na %{days} dagen definitief verwijderd
+    delete_confirm_reversible: Weet je zeker dat je %{count} threads wilt verwijderen? Je kunt deze actie ongedaan maken
+    confirm_action_title: Toepassen op %{count} threads
+    confirm_action_body: "%{action} toepassen op %{count} %{scope}?"
+    queued: "%{count} threads worden op de achtergrond bijgewerkt"
+    dismissed: "%{count} threads als gelezen gemarkeerd"
+    recalled: "%{count} threads als ongelezen gemarkeerd"
+    pinned: "%{count} threads vastgezet"
+    unpinned: "%{count} threads losgemaakt"
+    locked: "%{count} threads vergrendeld"
+    unlocked: "%{count} threads ontgrendeld"
+    tags_updated: Labels bijgewerkt voor %{count} threads
+    moved: "%{count} threads verplaatst"
+    discarded: "%{count} threads verwijderd"
+    undiscarded: "%{count} threads hersteld"
+    undone: Actie ongedaan gemaakt
+    completed: "%{count} threads bijgewerkt"
+  batch_polls:
+    select_poll: Selecteer peiling
+    page_selected_notice: Alle %{page_count} peilingen op deze pagina zijn geselecteerd.
+    select_all_matching: Selecteer alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} zijn geselecteerd.
+    polls_in_group: peilingen in %{name}
+    matching_polls_in_group: overeenkomende peilingen in %{name}
+    matching_polls: overeenkomende peilingen
+    remind: Herinneren
+    close: Sluiten
+    delete: Verwijderen
+    remind_title: Herinnering sturen (%{count} peilingen)
+    remind_scope_hint: Herinnering sturen voor %{count} %{scope}
+    remind_who: Wie wil je herinneren?
+    remind_uncast_label: Mensen die nog niet gestemd hebben
+    remind_uncast_with_count: Mensen die nog niet gestemd hebben (%{count})
+    remind_all_label: Iedereen die is uitgenodigd om te stemmen
+    remind_all_with_count: Iedereen die is uitgenodigd om te stemmen (%{count})
+    remind_anonymous_uncast_disabled: Er zijn anonieme peilingen geselecteerd, dus herinneringen kunnen alleen naar iedereen worden gestuurd die is uitgenodigd om te stemmen
+    remind_inactive_warning: "%{count} geselecteerde peilingen zijn gesloten of nog niet open en kunnen geen herinnering krijgen"
+    remind_no_recipients: Niemand valt binnen de geselecteerde doelgroep voor deze peilingen
+    remind_preview_error: Kan herinneringsgegevens niet laden
+    remind_submit: Herinnering sturen
+    reminded: Herinneringen gestuurd naar %{users} mensen voor %{count} peilingen
+    close_title: "%{count} peilingen sluiten"
+    close_confirm: Weet je zeker dat je %{count} peilingen wilt sluiten? Sluiten beëindigt het stemmen en kan niet ongedaan worden gemaakt
+    closed: "%{count} peilingen gesloten"
+    delete_title: "%{count} peilingen verwijderen"
+    delete_confirm: Weet je zeker dat je %{count} peilingen wilt verwijderen? Je kunt deze actie ongedaan maken
+    discarded: "%{count} peilingen verwijderd"
+    undiscarded: "%{count} peilingen hersteld"
+  batch_members:
+    select_member: Selecteer lid
+    page_selected_notice: Alle %{page_count} leden op deze pagina zijn geselecteerd.
+    select_all_matching: Selecteer alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} zijn geselecteerd.
+    members_in_group: leden in %{name}
+    matching_members_in_group: overeenkomende leden in %{name}
+    resend: Opnieuw verzenden
+    role: Rol
+    delegate: Afgevaardigde
+    make_delegate: Afgevaardigde maken
+    remove_delegate: Afgevaardigde verwijderen
+    add_to_subgroup: Toevoegen aan subgroep
+    set_title: Titel instellen
+    set_name: Naam instellen
+    history: Geschiedenis
+    remove: Verwijderen
+    resend_title: 1 uitnodiging opnieuw verzenden | %{count} uitnodigingen opnieuw verzenden
+    resend_confirm: De uitnodigingsmail opnieuw verzenden naar 1 persoon? | De uitnodigingsmail opnieuw verzenden naar %{count} personen?
+    resent: 1 uitnodiging opnieuw verzonden | %{count} uitnodigingen opnieuw verzonden
+    role_updated: Rol bijgewerkt voor 1 lid | Rol bijgewerkt voor %{count} leden
+    title_modal_title: Titel instellen voor 1 lid | Titel instellen voor %{count} leden
+    title_scope_hint: Hiermee stel je de titel in voor alle %{count} %{scope}
+    title_clear_hint: Laat leeg om bestaande titels te wissen
+    title_updated: Titel bijgewerkt voor 1 lid | Titel bijgewerkt voor %{count} leden
+    delegate_added: 1 lid afgevaardigde gemaakt | %{count} leden afgevaardigde gemaakt
+    delegate_removed: Rol van afgevaardigde verwijderd bij 1 lid | Rol van afgevaardigde verwijderd bij %{count} leden
+    remove_title: 1 lid verwijderen | %{count} leden verwijderen
+    remove_confirm_group: Weet je zeker dat je 1 lid uit %{group} wilt verwijderen? Dit lid wordt ook uit alle subgroepen verwijderd. | Weet je zeker dat je %{count} leden uit %{group} wilt verwijderen? Ze worden ook uit alle subgroepen verwijderd.
+    remove_confirm_subgroup: Weet je zeker dat je 1 lid uit %{group} wilt verwijderen? Dit lid blijft in de hoofdgroep. | Weet je zeker dat je %{count} leden uit %{group} wilt verwijderen? Ze blijven in de hoofdgroep.
+    removed: 1 lid verwijderd | %{count} leden verwijderd
+    subgroup_title: 1 lid toevoegen aan subgroep | %{count} leden toevoegen aan subgroep
+    subgroup_scope_hint: Hiermee voeg je alle %{count} %{scope} toe aan de geselecteerde subgroep
+    subgroup_select_label: Kies een subgroep
+    subgroup_submit: Toevoegen aan subgroep
+    added_to_subgroup: 1 lid toegevoegd aan %{subgroup} | %{count} leden toegevoegd aan %{subgroup}
+    added_to_subgroup_some_existing: "%{added} toegevoegd aan %{subgroup} (%{existing} al lid)"
+    all_already_in_subgroup: Alle geselecteerde leden zitten al in %{subgroup}

@@ -13,7 +13,7 @@ function buildTopic(overrides = {}) {
     activePollsCount: 0,
     adminsInclude: () => true,
     membersInclude: () => true,
-    group: () => ({ membersCanEditDiscussions: false }),
+    group: () => ({ membersCanEditDiscussions: false, isEnabled: () => true }),
     lock: mocks.lock,
     ...overrides
   };
@@ -47,5 +47,6 @@ describe('lock_thread action', () => {
   it('is hidden when the thread is already locked or the user cannot lock it', () => {
     expect(TopicService.actions(buildTopic({ lockedAt: '2026-12-01T00:00:00Z' })).lock_thread.canPerform()).toBe(false);
     expect(TopicService.actions(buildTopic({ adminsInclude: () => false })).lock_thread.canPerform()).toBe(false);
+    expect(TopicService.actions(buildTopic({ group: () => ({ isEnabled: () => false }) })).lock_thread.canPerform()).toBe(false);
   });
 });

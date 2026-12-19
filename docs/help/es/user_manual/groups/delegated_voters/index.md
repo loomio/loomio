@@ -1,14 +1,14 @@
 ---
 title: Votantes delegados
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 70de2d2167bc2ac7
 generated:
-  introduction: 6c0b8234d6de61f3
+  introduction: 72779274a86e8f30
 title_source: 71bebf9802e7d67d
 title_generated: 29ba657b9117d7ae
 ---
@@ -21,9 +21,9 @@ Usa delegados cuando todas las personas de un grupo deban compartir el mismo esp
 
 Usa un subgrupo privado cuando esos miembros también necesiten discusiones, archivos o una lista de miembros que los demás miembros no deban ver.
 
-Solo un admin del grupo puede asignar o revocar la condición de delegado. En la pestaña **Integrantes** de la página de tu grupo, abre el menú de acciones junto al nombre de una persona y selecciona **Hacer delegado**. Selecciona **Revocar delegado** en el mismo menú para quitar la designación.
+Solo un admin del grupo puede asignar o quitar la condición de delegado. En la pestaña **Integrantes** de la página de tu grupo, selecciona a uno o más miembros haciendo clic en sus avatares y luego elige **Hacer delegado** (o **Quitar delegado** para quitar la designación).
 
-![Acción Hacer delegado en el menú de un miembro](member_make_delegate.png)
+![Acción Hacer delegado en la barra de herramientas de selección de miembros](member_make_delegate.png)
 
 Para crear una encuesta o propuesta en la que solo puedan votar los delegados, selecciona **Solo para personas seleccionadas** en la configuración de la encuesta.
 

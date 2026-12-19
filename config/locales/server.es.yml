@@ -154,6 +154,15 @@ es:
     invitation_rate_limit_reached_contact_support: Se ha alcanzado el límite de invitaciones. Contacta con el equipo de soporte.
     subscription_thread_limit_reached: Esta organización ha alcanzado su límite de hilos. Actualiza tu plan para seguir usando Loomio.
     attachments_admin_only: Solo los admins del hilo y del grupo pueden añadir archivos adjuntos a este hilo
+    lock_thread_open_polls: Cierra las encuestas abiertas antes de bloquear un hilo
+    pin_locked_thread: Desbloquea un hilo antes de fijarlo
+    pin_direct_thread: Los hilos directos no se pueden fijar
+    remind_inactive_poll: Solo se pueden enviar recordatorios para encuestas abiertas
+    remind_anonymous_uncast: No se pueden enviar recordatorios a personas sin votar en encuestas anónimas
+    remind_invalid_audience: Selecciona destinatarios válidos para el recordatorio
+    cannot_remove_last_admin: Un grupo debe tener al menos un admin
+    add_to_subgroup_invalid_group: Los miembros seleccionados deben pertenecer al grupo principal
+    add_to_subgroup_pending_member: No se pueden añadir invitaciones pendientes a un subgrupo antes de que se acepten
   group:
     error:
       handle_must_begin_with_parent_handle: Debe empezar con %{parent_handle}-

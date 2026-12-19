@@ -1,10 +1,10 @@
 ---
 title: Keskusteluketjujen käyttö
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,14 +16,14 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: e61dd99c32d53f96
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: 19d9e33017a66b18
   thread-anatomy: 4b2d502f66576d45
@@ -35,14 +35,14 @@ generated:
   invite-people: f32a03c754b1649d
   seen-by: e4e4986b681386f7
   notified: ca780ebd04fb83ee
-  actions: a143f142628589b7
+  actions: c29714b4e85034c8
   print: d72a363222e8bafb
   markdown: b2ba626e807863e8
   thread-settings-and-display: 2518f0df3f3bbc50
-  pin-or-unpin-a-thread: bd639b10f404f00c
-  move-a-thread: 3277657b736f60cb
-  lock-or-unlock-a-thread: 5c41c845917197bc
-  delete-a-thread: 6d43b246667796e8
+  pin-or-unpin-a-thread: 7fbb008d2cecaa46
+  move-a-thread: c265b50c48c309ab
+  lock-or-unlock-a-thread: 3adedc565b40ab47
+  delete-a-thread: d88c7595b4a4ec66
 title_source: 99e2d1eb313f35c4
 title_generated: cf8604cd3cd81e88
 needs_review:
@@ -179,7 +179,7 @@ Aseta kommentin enimmäismerkkimäärä, jotta vastaukset pysyvät tiiviinä. J�
 
 ## Toiminnot
 
-Oikeassa sivupalkissa on koko ketjua koskevia toimintoja. Osa toiminnoista näkyy myös ryhmän sivulla ketjun vieressä olevassa kolmen pisteen valikossa (**⋯**).
+Oikeassa sivupalkissa on koko ketjua koskevia toimintoja. Voit myös suorittaa toimintoja yhdelle tai useammalle ketjulle mistä tahansa **Ketjut**-luettelosta valitsemalla ketjun tekijän profiilikuvan (tai kyselykuvakkeen), jolloin valintaruudut ja joukkotoimintopalkki tulevat näkyviin. Valitsemalla kaikki sivulla olevat ketjut voit laajentaa valinnan koskemaan kaikkia nykyisten suodattimien mukaisia ketjuja, ja useimmat toiminnot tarjoavat **Kumoa**-painikkeen vahvistusviestissä.
 
 Näkyvät toiminnot riippuvat käyttöoikeuksistasi. Ryhmän ylläpitäjät voivat hallita ketjuja, ja ryhmän asetukset voivat sallia jäsenille joitakin hallintatoimintoja. Katso [Ryhmän käyttöoikeudet](/en/user_manual/groups/settings/permissions).
 
@@ -265,15 +265,15 @@ Otsikot ja nimikkeet ovat valitsemallasi kielellä. Osallistujien kirjoittama si
 
 Kiinnitetyt ketjut pysyvät ryhmän sivun yläosassa. Ryhmät kiinnittävät usein tervetulokeskusteluja, uutisia ja tiedotteita.
 
-Avaa ryhmän sivulla ketjun vieressä oleva kolmen pisteen valikko (**⋯**) ja valitse **Kiinnitä ketju**. Kiinnitetyt ketjut järjestetään kiinnitysajankohdan mukaan. Voit muuttaa niiden järjestystä irrottamalla ne ja kiinnittämällä ne uudelleen.
+Valitse yksi tai useampi ketju ryhmän **Ketjut**-luettelosta ja valitse **Kiinnitä** (tai avaa ketju ja valitse **Kiinnitä ketju**). Kiinnitetyt ketjut järjestetään kiinnitysajankohdan mukaan. Voit muuttaa niiden järjestystä irrottamalla ne ja kiinnittämällä ne uudelleen.
 
-Valitse **Irrota ketju**, kun haluat palauttaa ketjun normaaliin toiminnan mukaiseen järjestykseen.
+Valitse **Irrota**, kun haluat palauttaa ketjun normaaliin toiminnan mukaiseen järjestykseen.
 
 <!-- translation-section: move-a-thread -->
 
 ### Siirrä ketju
 
-Valitse **Siirrä ketju**, kun haluat siirtää ketjun toiseen ryhmään, alaryhmään tai suoraksi ketjuksi. Se näkyy kohderyhmän jäsenille ja kaikille siihen kutsutuille.
+Valitse **Siirrä ketju** ketjun sivupalkista – tai valitse yksi tai useampi ketju **Ketjut**-luettelosta ja valitse **Siirrä** – kun haluat siirtää ketjuja toiseen ryhmään, alaryhmään tai suoraksi ketjuksi. Siirretyt ketjut näkyvät kohderyhmän jäsenille ja kaikille niihin kutsutuille.
 
 Ennen siirtoa Loomio näyttää, kuinka moni menettäisi pääsyoikeutensa. Voit säilyttää heidät vieraina lähettämättä ilmoituksia:
 
@@ -293,14 +293,14 @@ Jos haluat siirtää yksittäisiä kohteita koko ketjun sijaan, katso [Kohteiden
 
 Lukitse ketju, kun haluat arkistoida sen sellaisenaan. Kukaan ei voi julkaista tai muokata sisältöä tai kutsua ihmisiä lukittuun ketjuun. Kaikkien käynnissä olevien kyselyjen on sulkeuduttava ennen kuin voit lukita ketjun.
 
-Valitse **Lukitse ketju** kohdasta **Toiminnot**. Lukitut ketjut poistetaan avoimien keskustelujen luettelosta ja merkitään **Lukittu**-tunnisteella.
+Valitse **Lukitse ketju** kohdasta **Toiminnot** tai valitse yksi tai useampi ketju **Ketjut**-luettelosta ja valitse **Lukitse**. Lukitut ketjut poistetaan avoimien keskustelujen luettelosta ja merkitään **Lukittu**-tunnisteella.
 
-Löydät lukitun ketjun avaamalla ryhmän sivulla keskustelusuodattimen ja valitsemalla **Lukittu**. Avaa ketju ja valitse **Avaa ketju**, kun haluat sallia kommentoinnin ja muutokset uudelleen.
+Löydät lukitut ketjut avaamalla ryhmän sivulla keskustelusuodattimen ja valitsemalla **Lukittu**. Avaa ketju ja valitse **Avaa ketju**, tai valitse lukittuja ketjuja luettelosta ja valitse **Avaa lukitus**, kun haluat sallia kommentoinnin ja muutokset uudelleen.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Poista ketju
 
-Ketjun poistaminen poistaa sen pysyvästi, eikä poistoa voi kumota. Lukitse ketju sen sijaan, jos saatat tarvita sitä myöhemmin.
+Ketjun poistaminen poistaa sen ryhmästä. Lukitse ketju sen sijaan, jos haluat säilyttää sen arkistoituna myöhempää käyttöä varten.
 
-Valitse **Poista ketju** ja vahvista poisto.
+Valitse **Poista ketju** ketjun sivupalkista ja vahvista poisto, tai valitse yksi tai useampi ketju **Ketjut**-luettelosta ja valitse **Poista**. Kun poistat ketjuja ketjuluettelosta, voit palauttaa poistetut ketjut valitsemalla vahvistuspalkista **Kumoa**.

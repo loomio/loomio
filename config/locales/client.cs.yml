@@ -412,6 +412,7 @@ cs:
       zoom: Přiblížit
       align: Zarovnat
       customize: Přizpůsobit
+      undo: Vrátit
       dismiss: Zavrhnout
     formatting_help:
       label: Formátování
@@ -2199,6 +2200,8 @@ cs:
     replies_count: 'Odpovědi: %{count}'
     items_count: 'Položky: %{count}'
     unread_count: 'Nepřečtené: %{count}'
+    active_polls: 1 otevřená anketa | %{count} otevřených anket
+    muted: Ztlumeno
   dashboard_page:
     dashboard: Přehled
     polls_to_vote_on: Ankety k hlasování
@@ -3608,3 +3611,120 @@ cs:
     back: Zpět
     notify: Upozornit
     link_to: Odkázat na
+  batch_topics:
+    select_thread: Vybrat vlákno
+    selected_count: 'Vybráno: %{count}'
+    select_all_on_page: Vybrat vše na této stránce
+    clear_selection: Zrušit výběr
+    page_selected_notice: Vybráno všech %{page_count} vláken na této stránce.
+    select_all_matching: Vybrat všech %{total} %{scope}
+    all_matching_selected_notice: Vybráno všech %{count} %{scope}.
+    threads_in_group: vláken ve skupině %{name}
+    matching_threads_in_group: odpovídajících vláken ve skupině %{name}
+    matching_threads: odpovídajících vláken
+    direct_threads: přímých vláken
+    mark_as_read: Označit jako přečtené
+    mark_as_unread: Označit jako nepřečtené
+    pin: Připnout
+    unpin: Odepnout
+    lock: Zamknout
+    unlock: Odemknout
+    tags: Štítky
+    move: Přesunout
+    delete: Smazat
+    apply: Použít
+    add_tags: Přidat štítky
+    remove_tags: Odebrat štítky
+    tags_title: Upravit štítky (%{count} vláken)
+    tags_scope_hint: Změny se použijí na %{count} %{scope}
+    move_title: Přesunout %{count} vláken
+    move_scope_hint: Přesun %{count} %{scope}
+    move_private_to_public_warning: "%{count} soukromých vláken bude ve skupině %{group_name} veřejných"
+    move_direct_anonymous_warning: "%{count} vybraných vláken obsahuje anonymní ankety a nelze je převést na přímá vlákna"
+    delete_title: Smazat %{count} vláken
+    delete_confirm_with_days: Opravdu chceš smazat %{count} vláken? Po %{days} dnech budou trvale smazána
+    delete_confirm_reversible: Opravdu chceš smazat %{count} vláken? Tuto akci můžeš vrátit zpět
+    confirm_action_title: Použít na %{count} vláken
+    confirm_action_body: Použít akci %{action} na %{count} %{scope}?
+    queued: Aktualizuje se %{count} vláken na pozadí
+    dismissed: Označeno %{count} vláken jako přečtených
+    recalled: Označeno %{count} vláken jako nepřečtených
+    pinned: Připnuto %{count} vláken
+    unpinned: Odepnuto %{count} vláken
+    locked: Zamknuto %{count} vláken
+    unlocked: Odemknuto %{count} vláken
+    tags_updated: Aktualizovány štítky u %{count} vláken
+    moved: Přesunuto %{count} vláken
+    discarded: Smazáno %{count} vláken
+    undiscarded: Obnoveno %{count} vláken
+    undone: Akce vrácena zpět
+    completed: Aktualizováno %{count} vláken
+  batch_polls:
+    select_poll: Vybrat anketu
+    page_selected_notice: Je vybráno všech %{page_count} anket na této stránce.
+    select_all_matching: Vybrat všech %{total} %{scope}
+    all_matching_selected_notice: Je vybráno všech %{count} %{scope}.
+    polls_in_group: anket ve skupině %{name}
+    matching_polls_in_group: odpovídajících anket ve skupině %{name}
+    matching_polls: odpovídajících anket
+    remind: Připomenout
+    close: Uzavřít
+    delete: Smazat
+    remind_title: Odeslat připomínku (%{count} anket)
+    remind_scope_hint: Odesílání připomínky pro %{count} %{scope}
+    remind_who: Komu chceš poslat připomínku?
+    remind_uncast_label: Lidé, kteří nehlasovali
+    remind_uncast_with_count: Lidé, kteří nehlasovali (%{count})
+    remind_all_label: Všichni pozvaní k hlasování
+    remind_all_with_count: Všichni pozvaní k hlasování (%{count})
+    remind_anonymous_uncast_disabled: Jsou vybrány anonymní ankety, takže připomínky lze poslat jen všem pozvaným k hlasování
+    remind_inactive_warning: "%{count} vybraných anket je uzavřených nebo ještě neotevřených a nelze pro ně poslat připomínku"
+    remind_no_recipients: Vybranému okruhu příjemců pro tyto ankety nikdo neodpovídá
+    remind_preview_error: Nepodařilo se načíst podrobnosti připomínky
+    remind_submit: Odeslat připomínku
+    reminded: Připomínky odeslány %{users} lidem v %{count} anketách
+    close_title: Uzavřít %{count} anket
+    close_confirm: Opravdu chceš uzavřít %{count} anket? Uzavřením se ukončí hlasování a nelze to vrátit zpět
+    closed: Uzavřeno %{count} anket
+    delete_title: Smazat %{count} anket
+    delete_confirm: Opravdu chceš smazat %{count} anket? Tuto akci můžeš vrátit zpět
+    discarded: Smazáno %{count} anket
+    undiscarded: Obnoveno %{count} anket
+  batch_members:
+    select_member: Vybrat člena
+    page_selected_notice: Vybráno všech %{page_count} členů na této stránce.
+    select_all_matching: Vybrat všech %{total} %{scope}
+    all_matching_selected_notice: Vybráno všech %{count} %{scope}.
+    members_in_group: členů ve skupině %{name}
+    matching_members_in_group: odpovídajících členů ve skupině %{name}
+    resend: Poslat znovu
+    role: Role
+    delegate: Delegát
+    make_delegate: Nastavit jako delegáta
+    remove_delegate: Odebrat delegáta
+    add_to_subgroup: Přidat do podskupiny
+    set_title: Nastavit titul
+    set_name: Nastavit jméno
+    history: Historie
+    remove: Odebrat
+    resend_title: Poslat znovu 1 pozvánku | Poslat znovu %{count} pozvánek
+    resend_confirm: Poslat e-mail s pozvánkou znovu 1 osobě? | Poslat e-mail s pozvánkou znovu %{count} lidem?
+    resent: Znovu odeslána 1 pozvánka | Znovu odesláno %{count} pozvánek
+    role_updated: Role aktualizována u 1 člena | Role aktualizována u %{count} členů
+    title_modal_title: Nastavit titul pro 1 člena | Nastavit titul pro %{count} členů
+    title_scope_hint: Nastaví titul pro všech %{count} %{scope}
+    title_clear_hint: Ponech prázdné pro vymazání stávajících titulů
+    title_updated: Titul aktualizován u 1 člena | Titul aktualizován u %{count} členů
+    delegate_added: 1 člen nastaven jako delegát | %{count} členů nastaveno jako delegáti
+    delegate_removed: Role delegáta odebrána 1 členovi | Role delegáta odebrána %{count} členům
+    remove_title: Odebrat 1 člena | Odebrat %{count} členů
+    remove_confirm_group: Opravdu chceš odebrat 1 člena ze skupiny %{group}? Bude také odebrán ze všech podskupin. | Opravdu chceš odebrat %{count} členů ze skupiny %{group}? Budou také odebráni ze všech podskupin.
+    remove_confirm_subgroup: Opravdu chceš odebrat 1 člena ze skupiny %{group}? Zůstane v nadřazené skupině. | Opravdu chceš odebrat %{count} členů ze skupiny %{group}? Zůstanou v nadřazené skupině.
+    removed: Odebrán 1 člen | Odebráno %{count} členů
+    subgroup_title: Přidat 1 člena do podskupiny | Přidat %{count} členů do podskupiny
+    subgroup_scope_hint: Přidá všech %{count} %{scope} do vybrané podskupiny
+    subgroup_select_label: Vyber podskupinu
+    subgroup_submit: Přidat do podskupiny
+    added_to_subgroup: Přidán 1 člen do podskupiny %{subgroup} | Přidáno %{count} členů do podskupiny %{subgroup}
+    added_to_subgroup_some_existing: Přidáno %{added} do %{subgroup} (%{existing} už jsou členy)
+    all_already_in_subgroup: Všichni vybraní členové už jsou v podskupině %{subgroup}

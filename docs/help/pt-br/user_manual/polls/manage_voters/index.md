@@ -1,10 +1,10 @@
 ---
 title: Gerenciar eleitores
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
   invite-people-to-vote-in-a-poll: 33932fd94c96350f
@@ -12,7 +12,7 @@ sections:
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
   add-voters-to-the-poll: 621bd4bf8ed67895
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
@@ -26,7 +26,7 @@ generated:
   engage-people-while-a-poll-is-running: 800a7010da730ecb
   add-voters-to-the-poll: 14a595eb9e3158e1
   remove-people-from-the-poll: adc78e796eb00642
-  remind-people-to-vote: acaa7a5c80c259ed
+  remind-people-to-vote: 87ff98074cd54898
   view-notification-history: a41f0ffda5e9e97c
   close-early: 153ca47f91023247
   reopen: 472bb76bd04c33a3
@@ -129,6 +129,8 @@ Não é possível remover pessoas de uma enquete anônima. Nas enquetes com [pes
 ### Lembre as pessoas de votar
 
 Selecione **Lembrar** na enquete, escolha os destinatários (como **Pessoas que não votaram**), adicione uma mensagem e selecione **Lembrar** para enviá-la.
+
+Para lembrar eleitores em várias enquetes abertas de uma vez, abra a aba **Enquetes**, selecione os ícones das enquetes que você deseja incluir e escolha **Lembrar**. Você pode lembrar as pessoas que não votaram ou todos os convidados para votar; se alguma enquete selecionada for anônima, os lembretes só poderão ser enviados para todos os convidados para votar.
 
 ![Um lembrete destinado às pessoas que não votaram, com uma mensagem sobre o prazo da decisão](proposal_remind.png)
 
