@@ -2,12 +2,12 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
-  who-can-vote: c9cb72fec8cea6aa
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
+  who-can-vote: ed1f0dd8bef42c67
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -25,12 +25,12 @@ sections:
 generated:
   introduction: 198fdbc12b7f8d97
   setting-up-a-proposal-or-poll: 92fce26ba075c520
-  proposal-and-poll-templates: cbf865147c394692
+  proposal-and-poll-templates: 05455b202f8a4a06
   add-content: d6ea941818171b86
   voting-options: b5639b12cc3c6dbc
-  edit-voting-options: 9f22aac70af553af
-  opening-time: fc8961ce348e3092
-  who-can-vote: 6f605eaad0a3c216
+  edit-voting-options: 45b4d387280f71bf
+  opening-time: 4b9b7c8f0b324b45
+  who-can-vote: 83a55003704bf485
   more-settings: 10f9e534fc5cf130
   reminder: 24befdc33bb4cba3
   anonymous-voting: 55a9d3a97c7f8ead
@@ -50,8 +50,8 @@ title_source: 74a883a037bc227f
 title_generated: cbe8870c0411fa6c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -71,7 +71,7 @@ Skonfiguruj sposób działania propozycji lub ankiety, kto może głosować i ja
 
 Wybierz szablon propozycji lub ankiety, którego chcesz użyć.
 
-![Formularz propozycji: tytuł i szczegóły, opcje głosu, czas trwania, kto może głosować oraz zwinięty panel Więcej ustawień](proposal_new.png)
+![Formularz propozycji: tytuł i szczegóły, opcje głosu, czas trwania oraz zwinięty panel Więcej ustawień](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Wybierz ikonę ołówka obok opcji głosu, aby ją edytować:
 - **Ikona:** Ikona opcji, na przykład kciuk w górę, kciuk w dół, Wstrzymuję się lub Blokuję.
 - **Znaczenie:** Zdanie wyjaśniające, co oznacza wybór tej opcji.
 - **Pytanie o powód:** Pytanie zachęcające głosujących do wyjaśnienia swojego wyboru.
+- **Wymagania dotyczące udziału w głosowaniu** i **Wyklucz z oddanych głosów:** Dostępne w propozycjach, aby ustawić progi przyjęcia lub odrzucenia albo wykluczyć opcję taką jak **Wstrzymuję się** z oddanych głosów. Zobacz [Wymagania dotyczące udziału w głosowaniu](/en/user_manual/polls/vote_share_requirements/).
 
 ![Okno Edytuj opcję głosu pokazujące Nazwę opcji, Ikonę, Znaczenie i Pytanie o powód](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Wybierz ikonę ołówka obok opcji głosu, aby ją edytować:
 
 Domyślnie głosowanie rozpoczyna się natychmiast po uruchomieniu ankiety. Aby zaplanować je na później, odznacz **Głosowanie rozpoczyna się natychmiast** i wybierz datę oraz godzinę rozpoczęcia.
 
-Planowanie pozwala dać uczestnikom czas na dyskusję przed rozpoczęciem głosowania lub wcześniej przygotować ankiety i dodać głosujących. Uczestnicy mogą zobaczyć zaplanowaną ankietę przed jej rozpoczęciem, ale nie mogą oddać głosu przed wyznaczoną godziną. Głosujący otrzymują powiadomienie w chwili rozpoczęcia głosowania, a nie w chwili ich dodania.
+Planowanie pozwala dać uczestnikom czas na dyskusję przed rozpoczęciem głosowania lub wcześniej przygotować ankiety i dodać głosujących. Uczestnicy mogą zobaczyć zaplanowaną ankietę przed jej rozpoczęciem, ale nie mogą oddać głosu przed wyznaczoną godziną. Możesz wybrać, czy głosujący otrzymają powiadomienie o rozpoczęciu głosowania, w oknie [Zarządzaj wyborcami](/en/user_manual/polls/manage_voters).
 
 Aby wcześniej rozpocząć zaplanowaną ankietę, wybierz **Edytuj ankietę**, zaznacz **Głosowanie rozpoczyna się natychmiast** i zapisz.
 
-- **Powiadom głosujących o rozpoczęciu ankiety:** Domyślnie zaznaczone, aby wszyscy głosujący otrzymali powiadomienie o rozpoczęciu głosowania. Odznacz tę opcję, aby rozpocząć głosowanie bez wysyłania powiadomień.
 - **Data i godzina zamknięcia:** Wybierz, kiedy głosowanie się zakończy. Daj uczestnikom wystarczająco dużo czasu na oddanie głosu — na przykład zaplanuj zamknięcie przed spotkaniem lub unikaj weekendów, aby przypomnienia docierały w dogodnym czasie. Możesz wcześniej zamknąć ankietę lub przesunąć termin jej zamknięcia, gdy jest otwarta.
 
 <!-- translation-section: who-can-vote -->
 
 ### Kto może głosować?
 
-Wybierz, kto może głosować w ankiecie:
+Po uruchomieniu lub zaplanowaniu ankiety automatycznie otwiera się okno **Zarządzaj wyborcami**, w którym możesz przyznać głosy i opcjonalnie powiadomić głosujących. Pole odbiorców jest wstępnie wypełnione domyślną grupą głosujących z szablonu — **Wszyscy w grupie** (lub **Wszyscy w wątku** w bezpośrednim wątku), **Delegaci** albo puste dla ustawienia **Tylko wybrane osoby**.
 
-- **Każdy w grupie** (lub **Każdy w wątku**): Każdy, kto ma dostęp do ankiety, może głosować, także osoby, które dołączą później.
-- **Tylko wybrane osoby:** Głosować mogą tylko osoby, które dodasz. Użyj tej opcji, gdy głosować powinni tylko niektórzy członkowie, na przykład zarząd lub komisja.
-
-Po uruchomieniu ankiety z ustawieniem **Tylko wybrane osoby** otworzy się okno **Zarządzaj wyborcami**, w którym możesz dodać głosujących. Możesz też dodawać lub usuwać głosujących później. Zobacz [Zarządzaj wyborcami](/en/user_manual/polls/manage_voters).
+Przed wysłaniem zaproszeń możesz dostosować, kto otrzyma głos, wybrać, czy nowi członkowie grupy lub wątku będą automatycznie otrzymywać głos przy zapraszaniu własnej grupy lub wątku, a także dodawać lub usuwać głosujących później. Zobacz [Zarządzaj wyborcami](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

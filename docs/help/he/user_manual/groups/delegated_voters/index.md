@@ -1,14 +1,14 @@
 ---
 title: בעלי זכות הצבעה כנציגים
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 4a66454361584c45
+  introduction: 53daf2905a300433
 title_source: 71bebf9802e7d67d
 title_generated: 61b4bf024e41ccf8
 ---
@@ -25,12 +25,12 @@ title_generated: 61b4bf024e41ccf8
 
 ![הפעולה מינוי לנציג בסרגל הכלים לבחירת חברים](member_make_delegate.png)
 
-כדי ליצור סקר או הצעה שרק נציגים יכולים להצביע בהם, יש לבחור **אנשים נבחרים בלבד** בהגדרות הסקר.
+כדי להגדיר את הנציגים כמצביעים ברירת המחדל לתהליך קבלת החלטות חוזר, יש להגדיר את **מי יכול להצביע?** לערך **נציגים** ב[תבנית סקר](/en/user_manual/polls/poll_templates). בכל פעם שמישהו פותח הצבעה מתבנית זו, האפשרות **נציגים של [שם הקבוצה]** נבחרת מראש ב**ניהול מצביעים**.
 
-![ההגדרה אנשים נבחרים בלבד בעת יצירת הצעה](poll_invited_people_only.png)
+![מי יכול להצביע מוגדר לנציגים בתבנית סקר](poll_invited_people_only.png)
 
-בעת בחירת האנשים שיוזמנו להצביע, יש לבחור **נציגים של [שם הקבוצה]**.
+בכל סקר בודד, כאשר **ניהול מצביעים** נפתח לאחר פתיחת הסקר, יש להסיר את קהל הקבוצה שנבחר מראש ולבחור **נציגים של [שם הקבוצה]**.
 
-![האפשרות נציגים של מועדון השייט All Hands בטופס ההזמנה להצבעה](poll_invite_delegates_group.png)
+![האפשרות נציגים של מועדון השייט All Hands בניהול מצביעים](poll_invite_delegates_group.png)
 
 כדי להציג את כל הנציגים בקבוצה, יש לפתוח את הלשונית **חברים** ולבחור **נציגים** מתפריט הסינון.

@@ -1,6 +1,6 @@
 ---
 title: Ролі та дозволи
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -11,7 +11,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: c106de934b2bcbf0
@@ -19,7 +19,7 @@ generated:
   moderator: b1bd9be309369c05
   member: a4db7fa63ccdc30e
   comparing-roles: 310c4d54b28cf6ce
-  group-permissions: 714db3c5977827b6
+  group-permissions: f8ba0800df02c5d8
   changing-roles: '0897b66305e10708'
 title_source: 17060310ffb1e91b
 title_generated: 0c2183ff660361fc
@@ -82,7 +82,7 @@ title_generated: 0c2183ff660361fc
 Інші дозволи визначають, чи можуть учасники:
 
 - Запрошувати гостей
-- Надсилати оголошення
+- Сповіщати всіх у групі про тему або за допомогою `@mentioning` групи (автори опитувань завжди можуть запрошувати та сповіщати виборців в опитуваннях, які вони створюють)
 - Створювати підгрупи
 - Розпочинати обговорення та керувати ними
 - Створювати теги та керувати ними

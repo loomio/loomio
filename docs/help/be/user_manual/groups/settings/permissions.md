@@ -1,6 +1,6 @@
 ---
 title: Ролі і дазволы
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -11,7 +11,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: def31672c14e807f
@@ -19,7 +19,7 @@ generated:
   moderator: 8207dcd654335741
   member: 3184da65a17c61d0
   comparing-roles: 006ecaff82f7fef2
-  group-permissions: 546298b4581d6960
+  group-permissions: 745685ad02e392e9
   changing-roles: 10b28f088708ed5d
 title_source: 17060310ffb1e91b
 title_generated: aa73d6eb5415e311
@@ -82,7 +82,7 @@ title_generated: aa73d6eb5415e311
 Іншыя дазволы вызначаюць, ці могуць удзельнікі:
 
 - Запрашаць гасцей
-- Адпраўляць аб'явы
+- Апавяшчаць усіх у групе пра тэму або праз `@mentioning` групы (аўтары апытанняў заўсёды могуць запрашаць і апавяшчаць выбаршчыкаў у апытаннях, якія яны пачынаюць)
 - Ствараць падгрупы
 - Пачынаць абмеркаванні і кіраваць імі
 - Ствараць тэгі і кіраваць імі

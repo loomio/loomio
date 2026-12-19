@@ -1,22 +1,24 @@
 ---
 sections:
   introduction: bfe672c0f61b33dd
-  eligible-voters-and-votes-cast: 3da20b2702f969f3
-  different-vote-share-requirements: 0707fe507dfba2b9
+  eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
+  different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
+  exclude-from-votes-cast: c5ad27129c142f8e
 generated:
   introduction: 3bfc53466228dee6
-  eligible-voters-and-votes-cast: ab82e2b541e3c9ad
-  different-vote-share-requirements: '089a89ad0b0b6d86'
+  eligible-voters-and-votes-cast: 803c48d3c60399c6
+  different-vote-share-requirements: b5f8be345b0b7cad
   detailed-example: c8f7824757067654
+  exclude-from-votes-cast: 9f0e71d03231cd16
 title: Wymagania dotyczące udziału głosów
 title_source: a654891ca817844e
 title_generated: 21ceb94db06b2a1c
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,15 +35,25 @@ W formularzu propozycji wybierz ikonę edycji obok opcji.
 
 ## Uprawnieni głosujący i oddane głosy
 
-Podstawą obliczania odsetka mogą być **Oddane głosy** lub **Uprawnieni wyborcy**.
+Podstawą obliczania odsetka mogą być **Oddane głosy** lub **Uprawnieni wyborcy**, z użyciem jednego z czterech porównań: **Co najmniej**, **Więcej niż**, **Nie więcej niż** lub **Mniej niż**.
 
 **Uprawnieni wyborcy** to wszystkie osoby, które mogą głosować nad propozycją. **Oddane głosy** to wyłącznie głosy, które zostały przesłane.
 
-Wymaganie 75 procent poparcia wśród uprawnionych głosujących jest spełnione tylko wtedy, gdy co najmniej 75 procent wszystkich uprawnionych głosujących wybierze daną opcję.
+Wymaganie **Co najmniej 75%** uprawnionych głosujących jest spełnione, gdy co najmniej 75 procent wszystkich uprawnionych głosujących wybierze daną opcję. Wymaganie **Więcej niż 50%** oddanych głosów wymaga ściśle ponad połowy przesłanych głosów, więc dokładny podział 50–50 nie wystarcza.
 
-Wymaganie 60 procent poparcia wśród oddanych głosów jest spełnione, gdy 60 procent przesłanych głosów popiera daną opcję, niezależnie od ogólnej frekwencji. Dodaj kworum, jeśli twój proces wymaga również minimalnego poziomu uczestnictwa.
+Wymaganie oparte na oddanych głosach bierze pod uwagę tylko przesłane głosy, niezależnie od ogólnej frekwencji. Dodaj [kworum](/en/user_manual/polls/quorum/), jeśli twój proces wymaga również minimalnego poziomu uczestnictwa.
 
 Przy [głosowaniu ważonym](/en/user_manual/polls/weighted_voting) obie podstawy obliczeń wykorzystują wagi głosów. **Waga oddanych głosów** porównuje sumę wag głosów na daną opcję z sumą wag wszystkich oddanych głosów. **Waga głosów uprawnionych głosujących** porównuje ją z sumą wag głosów wszystkich uprawnionych głosujących, w tym osób, które jeszcze nie głosowały. Na przykład jedna osoba z wagą głosu wynoszącą 70 ze 100 łącznej wagi głosów uprawnionych głosujących może spełnić wymaganie 60 procent poparcia oparte na tej podstawie.
+
+<!-- translation-section: exclude-from-votes-cast -->
+
+## Wykluczenie opcji z oddanych głosów
+
+Zaznacz **Wyklucz z oddanych głosów** przy opcji odpowiedzi — najczęściej **Wstrzymuję się** — gdy twoje zasady wliczają głosy wstrzymujące się do uczestnictwa i kworum, ale pomijają je przy obliczaniu odsetka oddanych głosów.
+
+Na przykład w propozycji z opcjami **Tak**, **Nie** i **Wstrzymuję się**, wykluczenie opcji **Wstrzymuję się** z oddanych głosów i ustawienie dla opcji **Tak** wymagania **Więcej niż 50% (Oddane głosy)** oznacza, że propozycja przechodzi, gdy więcej osób zagłosuje **Tak** niż **Nie**, niezależnie od tego, ile osób wybierze **Wstrzymuję się**. Każda osoba, która wybierze **Wstrzymuję się**, nadal wlicza się do uczestnictwa i kworum.
+
+Opcja wykluczona z oddanych głosów nie może być sama oceniana względem podstawy **Oddane głosy** (ani **Waga oddanych głosów**), ale nadal może być oceniana względem podstawy **Uprawnieni wyborcy** (lub **Waga głosów uprawnionych głosujących**).
 
 <!-- translation-section: different-vote-share-requirements -->
 
@@ -53,7 +65,7 @@ Propozycja może mieć wymagania dotyczące więcej niż jednej opcji. Na przyk�
 - Głosy wstrzymujące się muszą stanowić nie więcej niż 30 procent oddanych głosów.
 - Głosy „Blokuję” muszą stanowić nie więcej niż 0 procent oddanych głosów.
 
-Ustawienie dla opcji wymagania **Nie więcej niż 0%** jest częstym rozwiązaniem. Oznacza to, że propozycja nie może zostać przyjęta, jeśli ktokolwiek wybierze tę opcję. Użyj go dla opcji **Blokuję**, aby pojedynczy głos blokujący zatrzymał propozycję.
+Ustawienie dla opcji wymagania **Nie więcej niż 0%** jest częstym rozwiązaniem. Oznacza to, że propozycja nie może zostać przyjęta, jeśli ktokolwiek wybierze tę opcję. Użyj go dla opcji **Blokuję**, aby pojedynczy głos blokujący zatrzymał propozycję. Wbudowany szablon **Większość** stosuje wymaganie **Więcej niż 50% (Oddane głosy)** dla opcji **Tak**.
 
 Przy głosowaniu ważonym tylko głos blokujący o dodatniej wadze przekracza próg 0 procent. Głos blokujący o wadze `0` nie zwiększa wagi głosów w wyniku.
 

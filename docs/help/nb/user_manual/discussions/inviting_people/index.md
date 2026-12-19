@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,17 +14,17 @@ generated:
   choose-an-audience: 7e73b1127208e2ed
   check-your-recipients: ff1719287d601e6b
   invite-by-name-or-email: 66ac836d499e814c
-  guest-access: be4ed3a6f6eafc7d
+  guest-access: 4bc6a559cbe44927
   send-invitations-and-notifications: 13569196b0493ba9
   manage-thread-members: fc6f9d940458950e
 title: Inviter personer
 title_source: b926eb8921d85971
 title_generated: 1425d9643f1eb379
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -94,7 +94,7 @@ Skriv inn navnet til en person og velg personen fra listen, eller skriv inn en e
 
 Gjester kan lese tråden, inkludert tidligere kommentarer, og legge ut kommentarer og svar. Å invitere noen til en tråd gjør dem ikke til gruppemedlemmer og gir dem ikke tilgang til andre private diskusjoner i gruppen.
 
-Gjester kan stemme i avstemninger som er satt til **Alle i tråden**. For avstemninger som er satt til **Bare utvalgte personer**, legg dem til separat via [Administrer velgere](/en/user_manual/polls/manage_voters).
+Gjester får automatisk en stemme i åpne avstemninger som er satt opp til å gi stemmer til nye trådmedlemmer. For andre avstemninger, legg dem til separat via [Administrer velgere](/en/user_manual/polls/manage_voters).
 
 Gruppeadministratorer kan invitere gjester når gruppens abonnement støtter gjestetilgang. Gruppemedlemmer kan også invitere gjester hvis gruppen tillater det. Se [Gruppetillatelser](/en/user_manual/groups/settings/permissions).
 

@@ -5,7 +5,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: fe9984fbe21ca48a
@@ -13,12 +13,12 @@ generated:
   moderator: 5e46b5a53bc4d908
   member: 627d1d693fc9dc69
   comparing-roles: 31790c71a15c2318
-  group-permissions: 8df464d072f69aa3
+  group-permissions: 80109044e6d172e2
   changing-roles: 938adbaffef84512
 title: Role i uprawnienia
 title_source: 17060310ffb1e91b
 title_generated: 7874d6a7ea3b5a42
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -82,7 +82,7 @@ Użyj ustawienia **Kto może zapraszać członków i zatwierdzać prośby**, aby
 Pozostałe uprawnienia określają, czy członkowie mogą:
 
 - Zapraszać gości
-- Wysyłać ogłoszenia
+- Powiadamiać wszystkich w grupie o wątku lub przez `@mentioning` grupy (autorzy ankiet zawsze mogą zapraszać i powiadamiać głosujących w ankietach, które rozpoczynają)
 - Tworzyć podgrupy
 - Rozpoczynać dyskusje i nimi zarządzać
 - Tworzyć tagi i nimi zarządzać

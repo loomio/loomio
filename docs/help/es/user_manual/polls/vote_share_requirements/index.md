@@ -1,20 +1,22 @@
 ---
 title: Requisitos de porcentaje de votos
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: bfe672c0f61b33dd
-  eligible-voters-and-votes-cast: 3da20b2702f969f3
-  different-vote-share-requirements: 0707fe507dfba2b9
+  eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
+  different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
+  exclude-from-votes-cast: c5ad27129c142f8e
 generated:
   introduction: 3f959ebbb4e9ae6d
-  eligible-voters-and-votes-cast: fd0bf8b6b433d34b
-  different-vote-share-requirements: ce6cd68f7bc22fa4
+  eligible-voters-and-votes-cast: 55893808cbdee78c
+  different-vote-share-requirements: a63cb654da25ba31
   detailed-example: d39d0faef046dd4d
+  exclude-from-votes-cast: 2b5bf95d032e84f4
 title_source: a654891ca817844e
 title_generated: 6c881bd77d508e47
 ---
@@ -33,15 +35,25 @@ En el formulario de la propuesta, selecciona el icono de edición junto a una op
 
 ## Votantes elegibles y votos emitidos
 
-El porcentaje puede basarse en los **Votos emitidos** o en los **votantes elegibles**.
+El porcentaje puede basarse en **Votos emitidos** o en **votantes elegibles**, usando una de cuatro comparaciones: **Al menos**, **Más de**, **No más que** o **Menos de**.
 
 **votantes elegibles** se refiere a todas las personas que pueden votar en la propuesta. **Votos emitidos** se refiere únicamente a los votos que se han enviado.
 
-Un requisito de un 75 por ciento de acuerdo entre los votantes elegibles solo se cumple cuando al menos el 75 por ciento de todos los votantes elegibles elige esa opción.
+Un requisito de **Al menos 75%** de votantes elegibles se cumple cuando el 75 por ciento o más de todos los votantes elegibles elige esa opción. Un requisito de **Más de 50%** de votos emitidos requiere estrictamente más de la mitad de los votos enviados, por lo que un empate exacto de 50–50 no se aprueba.
 
-Un requisito de un 60 por ciento de acuerdo entre los votos emitidos se cumple cuando el 60 por ciento de los votos enviados apoya la opción, independientemente de la participación total. Añade un quórum cuando tu proceso también requiera un nivel mínimo de participación.
+Un requisito basado en votos emitidos evalúa únicamente los votos enviados, independientemente de la participación total. Añade un [quórum](/en/user_manual/polls/quorum/) cuando tu proceso también requiera un nivel mínimo de participación.
 
-Con la [votación ponderada](/en/user_manual/polls/weighted_voting), ambas bases usan los pesos de los votos. **Peso del voto emitido** compara el total ponderado de una opción con el peso total de los votos emitidos. **Peso del voto elegible** lo compara con el peso de los votos de todos los votantes elegibles, incluidas las personas que no han votado. Por ejemplo, una persona con 70 de las 100 unidades de peso de los votos elegibles puede cumplir un requisito de un 60 por ciento de acuerdo basado en el peso de los votos elegibles.
+Con la [votación ponderada](/en/user_manual/polls/weighted_voting), ambas bases usan los pesos del voto. **Peso del voto emitido** compara el total ponderado de una opción con todo el peso del voto emitido. **Peso del voto elegible** lo compara con el peso de todos los votantes elegibles, incluidas las personas que no han votado. Por ejemplo, un votante con 70 de 100 de peso del voto elegible puede cumplir un requisito de un 60 por ciento de acuerdo basado en el peso del voto elegible.
+
+<!-- translation-section: exclude-from-votes-cast -->
+
+## Excluir una opción de los votos emitidos
+
+Marca **Excluir de los votos emitidos** en una opción de respuesta —generalmente **Abstenerse**— cuando tus reglas cuenten las abstenciones para la participación y el quórum, pero las dejen fuera del porcentaje de votos emitidos.
+
+Por ejemplo, en una propuesta con **Sí**, **No** y **Abstenerse**, excluir **Abstenerse** de los votos emitidos y establecer **Sí** en **Más de 50% de Votos emitidos** significa que la propuesta se aprueba siempre que más personas voten **Sí** que **No**, sin importar cuántas elijan **Abstenerse**. Quien vote **Abstenerse** sigue contando para la participación y el quórum.
+
+Una opción excluida de los votos emitidos no puede evaluarse a sí misma frente a **Votos emitidos** (ni **Peso del voto emitido**), aunque sí puede evaluarse frente a **votantes elegibles** (o **Peso del voto elegible**).
 
 <!-- translation-section: different-vote-share-requirements -->
 
@@ -50,10 +62,10 @@ Con la [votación ponderada](/en/user_manual/polls/weighted_voting), ambas bases
 Una propuesta puede tener requisitos para más de una opción. Por ejemplo:
 
 - De acuerdo debe representar al menos el 75 por ciento de los votantes elegibles.
-- Abstención debe representar como máximo el 30 por ciento de los votos emitidos.
-- Bloqueo debe representar como máximo el 0 por ciento de los votos emitidos.
+- Abstención debe representar no más que el 30 por ciento de los votos emitidos.
+- Bloqueo debe representar no más que el 0 por ciento de los votos emitidos.
 
-Establecer una opción en **Como máximo un 0%** es una práctica habitual. Significa que la propuesta no puede aprobarse si alguien elige esa opción. Úsalo en **Bloquear** para que un solo bloqueo detenga la propuesta.
+Establecer una opción en **No más que 0%** es una práctica habitual. Significa que la propuesta no puede aprobarse si alguien elige esa opción. Úsalo en **Bloquear** para que un solo bloqueo detenga la propuesta. La plantilla integrada **Mayoría** usa **Más de 50% de Votos emitidos** en **Sí**.
 
 Con la votación ponderada, solo un bloqueo con un peso del voto positivo supera un requisito del 0 por ciento. Un bloqueo con peso `0` no añade peso al resultado.
 

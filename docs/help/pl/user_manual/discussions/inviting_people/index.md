@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,17 +14,17 @@ generated:
   choose-an-audience: 5a0d861431cca282
   check-your-recipients: 47f037c8f17642fa
   invite-by-name-or-email: 9ab7d6065cb15da6
-  guest-access: 6d55111c0d7a6571
+  guest-access: f9cd22ee81a6fd8b
   send-invitations-and-notifications: 5d43b95792294e46
   manage-thread-members: 8aa0bc4ecca88a5a
 title: Zapraszanie ludzi
 title_source: b926eb8921d85971
 title_generated: cb1396106bfd859d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -94,7 +94,7 @@ Wpisz imię i nazwisko osoby i wybierz ją z listy albo wpisz adres e-mail, aby 
 
 Goście mogą czytać wątek, w tym wcześniejsze komentarze, oraz dodawać komentarze i odpowiedzi. Zaproszenie kogoś do wątku nie oznacza dołączenia tej osoby do grupy ani nie daje jej dostępu do innych prywatnych dyskusji w grupie.
 
-Goście mogą głosować w ankietach z ustawieniem **Każdy w wątku**. W przypadku ankiet z ustawieniem **Tylko wybrane osoby** dodaj ich osobno przez [Zarządzaj głosującymi](/en/user_manual/polls/manage_voters).
+Goście automatycznie otrzymują głos w otwartych ankietach skonfigurowanych tak, aby przydzielały głosy nowym członkom wątku. W przypadku innych ankiet dodaj ich osobno przez [Zarządzaj głosującymi](/en/user_manual/polls/manage_voters).
 
 Administratorzy grupy mogą zapraszać gości, jeśli plan grupy obejmuje dostęp dla gości. Członkowie grupy też mogą zapraszać gości, jeśli grupa na to pozwala. Zobacz [Uprawnienia w grupie](/en/user_manual/groups/settings/permissions).
 

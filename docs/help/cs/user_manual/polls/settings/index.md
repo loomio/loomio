@@ -2,12 +2,12 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
-  who-can-vote: c9cb72fec8cea6aa
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
+  who-can-vote: ed1f0dd8bef42c67
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -25,12 +25,12 @@ sections:
 generated:
   introduction: 6a2a43d59f233c35
   setting-up-a-proposal-or-poll: e40dd0c6bca7fa42
-  proposal-and-poll-templates: 334b2126f2c0090e
+  proposal-and-poll-templates: 15fb380a7767efbc
   add-content: c0bc1771ad97f7d9
   voting-options: '085e7cc5a8e6a3e6'
-  edit-voting-options: ff4bd519ab094c43
-  opening-time: e41e4fd19bb7e727
-  who-can-vote: 7f4fe0a190ba83bd
+  edit-voting-options: 772a3cca68e28464
+  opening-time: 1de761ac37b7a91c
+  who-can-vote: 73cb49daa28ce61c
   more-settings: b45c93294317d84f
   reminder: 6fb228b7bfe85dd7
   anonymous-voting: 766466d968395907
@@ -50,8 +50,8 @@ title_source: 74a883a037bc227f
 title_generated: e01356eccc8f89e7
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -71,7 +71,7 @@ Nastav, jak návrh nebo anketa funguje, kdo může hlasovat a jak se zobrazují 
 
 Vyber šablonu návrhu nebo ankety, kterou chceš použít.
 
-![Formulář návrhu od názvu a podrobností přes možnosti hlasování, dobu trvání a určení, kdo může hlasovat, až po sbalený panel Další nastavení](proposal_new.png)
+![Formulář návrhu od názvu a podrobností přes možnosti hlasování a dobu trvání až po sbalený panel Další nastavení](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Vyber ikonu tužky vedle možnosti hlasování a uprav ji:
 - **Ikona:** Ikona možnosti, například palec nahoru, palec dolů, Zdržuji se nebo Blokuji.
 - **Význam:** Věta vysvětlující, co výběr této možnosti znamená.
 - **Otázka k důvodu:** Otázka vybízející hlasující k vysvětlení jejich volby.
+- **Požadovaný podíl hlasů** a **Nezahrnovat do odevzdaných hlasů:** Dostupné u návrhů pro nastavení prahů schválení/neschválení nebo pro vyloučení možnosti, jako je **Zdržuji se**, z odevzdaných hlasů. Viz [Požadovaný podíl hlasů](/en/user_manual/polls/vote_share_requirements/).
 
 ![Dialogové okno Upravit možnost hlasování zobrazující pole Název možnosti, Ikona, Význam a Otázka k důvodu](proposal_edit_option.png)
 
@@ -113,25 +114,21 @@ Vyber ikonu tužky vedle možnosti hlasování a uprav ji:
 
 ### Doba trvání
 
-Ve výchozím nastavení se hlasování otevře ihned po spuštění ankety. Pokud ho chceš naplánovat na později, zruš zaškrtnutí **Hlasování se otevře okamžitě** a vyber datum a čas otevření.
+Ve výchozím nastavení se hlasování otevře ihned po spuštění ankety. Pokud ho chceš naplánovat na později, zruš zaškrtnutí **Hlasování začne ihned** a vyber datum a čas otevření.
 
-Naplánováním můžeš lidem dát čas na diskusi před otevřením hlasování nebo připravit ankety a přidat hlasující předem. Lidé vidí naplánovanou anketu už před otevřením, ale hlasovat mohou až od času otevření. Hlasující dostanou oznámení při otevření hlasování, nikoli při přidání do ankety.
+Naplánováním můžeš lidem dát čas na diskusi před otevřením hlasování nebo připravit ankety a přidat hlasující předem. Lidé vidí naplánovanou anketu už před otevřením, ale hlasovat mohou až od času otevření. V sekci [Spravovat hlasující](/en/user_manual/polls/manage_voters) můžeš zvolit, zda hlasující dostanou oznámení při otevření hlasování.
 
-Pokud chceš naplánovanou anketu otevřít dříve, vyber **Upravit anketu**, zaškrtni **Hlasování se otevře okamžitě** a ulož změny.
+Pokud chceš naplánovanou anketu otevřít dříve, vyber **Upravit anketu**, zaškrtni **Hlasování začne ihned** a ulož změny.
 
-- **Upozornit hlasující při otevření ankety:** Ve výchozím nastavení je zaškrtnuto, takže všichni hlasující dostanou při otevření hlasování oznámení. Zruš zaškrtnutí, pokud chceš hlasování otevřít bez odesílání oznámení.
 - **Datum a čas uzavření:** Vyber, kdy se hlasování uzavře. Nech lidem dost času na hlasování – například nastav uzavření před schůzkou nebo se vyhni víkendům, aby připomenutí přicházela ve vhodnou dobu. Dokud je anketa otevřená, můžeš ji uzavřít dříve nebo prodloužit dobu hlasování.
 
 <!-- translation-section: who-can-vote -->
 
 ### Kdo může hlasovat?
 
-Vyber, kdo může v anketě hlasovat:
+Po spuštění nebo naplánování ankety se automaticky otevře **Spravovat hlasující**, kde můžeš přidělit hlasy a volitelně hlasující upozornit. Pole příjemců je předvyplněné výchozím okruhem hlasujících dané šablony – **Všichni ve skupině** (nebo **Všichni ve vlákně** v přímém vlákně), **Delegáti**, případně prázdné pro **Jen vybraní lidé**.
 
-- **Kdokoli ve skupině** (nebo **Kdokoli ve vlákně**): Hlasovat může každý, kdo má k anketě přístup, včetně lidí, kteří se přidají později.
-- **Pouze vybraní lidé:** Hlasovat mohou pouze lidé, které přidáš. Použij tuto možnost, pokud mají hlasovat jen někteří členové, například správní rada nebo výbor.
-
-Po spuštění ankety s nastavením **Pouze vybraní lidé** se otevře **Správa hlasujících**, kde můžeš přidat hlasující. Hlasující můžeš přidávat nebo odebírat i později. Viz [Správa hlasujících](/en/user_manual/polls/manage_voters).
+Před odesláním pozvánek můžeš upravit, kdo hlas dostane, zvolit, zda noví členové skupiny nebo vlákna dostanou hlas automaticky při pozvání vlastní skupiny či vlákna, a hlasující můžeš přidávat nebo odebírat i později. Viz [Spravovat hlasující](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

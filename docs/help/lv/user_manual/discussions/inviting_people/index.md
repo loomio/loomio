@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,17 +14,17 @@ generated:
   choose-an-audience: 4360f062086dcbbc
   check-your-recipients: 9b938e1ce23d98f6
   invite-by-name-or-email: 71869faa9cdfc72c
-  guest-access: 264920fdaa77d3bf
+  guest-access: 7aeaf931b44c1d05
   send-invitations-and-notifications: 19fd858d316861d6
   manage-thread-members: 9517958c9178774e
 title: Cilvēku ielūgšana
 title_source: b926eb8921d85971
 title_generated: 7494603b24c59e11
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -94,7 +94,7 @@ Ieraksti personas vārdu un izvēlies viņu no saraksta, vai ievadi e-pasta adre
 
 Viesi var lasīt pavedienu, tostarp agrākos komentārus, kā arī publicēt komentārus un atbildes. Kāda ielūgšana pavedienā nepadara viņu par grupas dalībnieku un nepiešķir piekļuvi citām privātajām diskusijām grupā.
 
-Viesi var balsot aptaujās ar iestatījumu **Ikviens pavedienā**. Aptaujām ar iestatījumu **Tikai izvēlētie cilvēki** pievieno viņus atsevišķi sadaļā [Balsotāju pārvaldība](/en/user_manual/polls/manage_voters).
+Viesi automātiski saņem balsi atvērtās aptaujās, kurās ir iestatīts piešķirt balsis jauniem pavediena dalībniekiem. Citām aptaujām pievieno viņus atsevišķi sadaļā [Balsotāju pārvaldība](/en/user_manual/polls/manage_voters).
 
 Grupas administratori var ielūgt viesus, ja grupas plāns atbalsta viesu piekļuvi. Arī grupas dalībnieki var ielūgt viesus, ja grupa to atļauj. Skati [Grupas atļaujas](/en/user_manual/groups/settings/permissions).
 

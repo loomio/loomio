@@ -10,7 +10,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
@@ -24,7 +24,7 @@ generated:
   voting-method: 5e699b98c5b47c88
   example-title-details-and-tags: aa8e477371a630b5
   response-options: c992e2ebb29cff6c
-  duration-and-settings: 3be14878e57b7858
+  duration-and-settings: fa14fd69df3f91bc
   manage-the-template-list: ae55436ea558d15f
   who-can-manage-templates: 486a7a736dbf142f
 title: Apklausų šablonai
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: cdd11f53cf087033
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -132,7 +132,9 @@ Apibrėžk parinktis taip, kad dalyviai galėtų jas atskirti nespėliodami. Rei
 
 Nustatyk numatytąją trukmę, tinkančią daugumai šablono panaudojimo atvejų. Autorius gali pakeisti atskiro balsavimo pabaigos laiką.
 
-Kiti numatytieji nustatymai valdo rezultatų matomumą, anoniminį balsavimą, [svertinį balsavimą](../weighted_voting/), balso priežasties reikalavimus, priminimus, kvorumą ir konkrečiam būdui būdingą veikimą. Išsamesnės informacijos žr. [Pasiūlymų ir apklausų nustatymai](../settings/).
+Naudok **Kas gali balsuoti?**, kad pasirinktum, kuri auditorija bus iš anksto parinkta skiltyje [Tvarkyti balsuotojus](../manage_voters/), kai kas nors pradės balsavimą pagal šį šabloną: **Visi grupėje**, **Delegatai** arba **Tik pasirinkti žmonės**.
+
+Kiti numatytieji nustatymai valdo rezultatų matomumą, anoniminį balsavimą, [svertinį balsavimą](../weighted_voting/), balso priežasties reikalavimus, priminimus, [kvorumą](../quorum/), [balsų dalies reikalavimus](../vote_share_requirements/) ir konkrečiam būdui būdingą veikimą. Išsamesnės informacijos žr. [Pasiūlymų ir apklausų nustatymai](../settings/).
 
 <!-- translation-section: manage-the-template-list -->
 

@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: cc05ca53ac5ef790
   check-your-recipients: 84487501c50a5481
   invite-by-name-or-email: 0b15df2524913501
-  guest-access: a696e45bc8fa0c73
+  guest-access: a9f2e32176c297fa
   send-invitations-and-notifications: cb986b8cb54b5eea
   manage-thread-members: c57c19335c98ab11
 title: Emberek meghívása
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: cf71499adce945c9
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ Egy csoport vagy csatorna kiválasztása után ellenőrizd a címzettek számát
 
 A vendégek elolvashatják a szálat, beleértve a korábbi hozzászólásokat is, és hozzászólásokat, valamint válaszokat írhatnak. Ha meghívsz valakit egy szálba, attól még nem válik csoporttaggá, és nem kap hozzáférést a csoport más privát beszélgetéseihez.
 
-A vendégek szavazhatnak azokon a szavazásokon, amelyeknél a **Bárki a témában** beállítás érvényes. A **Csak kiválasztott személyek** beállítású szavazásokhoz külön add hozzá őket a [Szavazók kezelése](/en/user_manual/polls/manage_voters) felületen.
+A vendégek automatikusan kapnak szavazatot azokon a nyitott szavazásokon, amelyek úgy vannak beállítva, hogy a szál új tagjai szavazatot kapjanak. A többi szavazáshoz külön add hozzá őket a [Szavazók kezelése](/en/user_manual/polls/manage_voters) felületen.
 
 A csoportadminok akkor hívhatnak meg vendégeket, ha a csoport előfizetési csomagja támogatja a vendéghozzáférést. A csoporttagok is meghívhatnak vendégeket, ha a csoport ezt engedélyezi. Lásd: [Csoportjogosultságok](/en/user_manual/groups/settings/permissions).
 

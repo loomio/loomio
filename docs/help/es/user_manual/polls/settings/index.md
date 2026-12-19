@@ -1,18 +1,18 @@
 ---
 title: Configuración
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -26,16 +26,16 @@ sections:
   delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: c9cb72fec8cea6aa
+  who-can-vote: ed1f0dd8bef42c67
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
 generated:
   introduction: badc90bcad849410
   setting-up-a-proposal-or-poll: bb36970da131d96f
-  proposal-and-poll-templates: fbbfe0dbc7d8e55a
+  proposal-and-poll-templates: 10197aab41aa5db7
   add-content: b4ce56571a152c20
   voting-options: ec79e77b77b69122
-  edit-voting-options: c3b0d84a32b3e093
-  opening-time: e3ef23b60eb9ac68
+  edit-voting-options: b217b6e8ddab8bd1
+  opening-time: 4848dc6cb61a2a56
   more-settings: ac306169226707c3
   reminder: d7dbbd46c44a7c3f
   anonymous-voting: 9c3726403e3c457e
@@ -49,7 +49,7 @@ generated:
   delete: aa74be2430967472
   save-bookmark: defb9dd0afe73146
   save-as-template: d5d5dfb5712f7fd3
-  who-can-vote: 88e82996c26f7942
+  who-can-vote: 0f7082ba8d823480
   editing-settings-before-voting-opens: 4b46d16d74cd1540
 title_source: 74a883a037bc227f
 title_generated: bb507137e3631379
@@ -73,7 +73,7 @@ Configura cómo funciona una propuesta o encuesta, quién puede votar y cómo ap
 
 Elige la plantilla de propuesta o encuesta que quieras usar.
 
-![El formulario de propuesta, desde el título y los detalles hasta las opciones de votación, la duración, quién puede votar y el panel Más configuraciones contraído](proposal_new.png)
+![El formulario de propuesta, desde el título y los detalles hasta las opciones de votación, la duración y el panel Más configuraciones contraído](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -108,6 +108,7 @@ Selecciona el icono del lápiz junto a una opción de votación para editarla:
 - **Icono:** Un icono para la opción, como un pulgar hacia arriba, un pulgar hacia abajo, Abstención o Bloqueo.
 - **Significado:** Una frase que explique qué significa elegir esta opción.
 - **Pregunta para el motivo:** Una pregunta que invite a los votantes a explicar lo que han elegido.
+- **Requisito de participación en el voto** y **Excluir de los votos emitidos:** Disponibles en las propuestas para establecer umbrales de aprobación o rechazo, o para excluir una opción como **Abstenerse** de los votos emitidos. Consulta [Requisitos de participación en el voto](/en/user_manual/polls/vote_share_requirements/).
 
 ![El cuadro de diálogo Editar opción de votación que muestra Nombre de la opción, Icono, Significado y Pregunta para el motivo](proposal_edit_option.png)
 
@@ -117,23 +118,19 @@ Selecciona el icono del lápiz junto a una opción de votación para editarla:
 
 De forma predeterminada, la votación se abre inmediatamente cuando inicias la encuesta. Para programarla para más adelante, desmarca **La votación se abre inmediatamente** y elige una fecha y hora de apertura.
 
-La programación te permite dar tiempo a las personas para discutir antes de que se abra la votación, o preparar encuestas y agregar votantes con antelación. Las personas pueden ver una encuesta programada antes de que se abra, pero no pueden votar hasta la hora de apertura. Los votantes reciben una notificación cuando se abre la votación, en lugar de cuando los agregas.
+La programación te permite dar tiempo a las personas para discutir antes de que se abra la votación, o preparar encuestas y agregar votantes con antelación. Las personas pueden ver una encuesta programada antes de que se abra, pero no pueden votar hasta la hora de apertura. Puedes elegir si se notifica a los votantes cuando se abre la votación en [Gestionar a los votantes](/en/user_manual/polls/manage_voters).
 
 Para abrir una encuesta programada antes de tiempo, selecciona **Editar encuesta**, marca **La votación se abre inmediatamente** y guarda los cambios.
 
-- **Notificar a los votantes cuando se abra la encuesta:** Esta opción está marcada de forma predeterminada para que todos los votantes reciban una notificación cuando se abra la votación. Desmárcala para abrir la votación sin enviar notificaciones.
 - **Fecha y hora de cierre:** Elige cuándo se cierra la votación. Deja tiempo suficiente para que las personas voten; por ejemplo, programa el cierre antes de una reunión o evita los fines de semana para que los recordatorios lleguen en un momento útil. Puedes cerrar una encuesta antes de tiempo o ampliar el plazo de cierre mientras esté abierta.
 
 <!-- translation-section: who-can-vote -->
 
 ### ¿Quién puede votar?
 
-Elige quién puede votar en la encuesta:
+Después de iniciar o programar una encuesta, **Gestionar a los votantes** se abre automáticamente para que puedas emitir votos y, de forma opcional, notificar a los votantes. El campo de destinatarios aparece rellenado con la audiencia de votantes predeterminada de la plantilla: **Todos en el grupo** (o **Todos en el hilo** en un hilo directo), **Delegados**, o vacío para **Solo personas seleccionadas**.
 
-- **¿Alguien en el grupo?** (o **Cualquier persona en el hilo**): Todas las personas con acceso a la encuesta pueden votar, incluidas las que se unan más adelante.
-- **Solo para personas seleccionadas:** Solo pueden votar las personas que agregues. Usa esta opción cuando solo deban votar algunos miembros, como una junta directiva o un comité.
-
-Después de iniciar una encuesta con la opción **Solo para personas seleccionadas**, se abre **Gestionar a los votantes** para que puedas agregar votantes. Puedes agregar o eliminar votantes más adelante. Consulta [Gestionar a los votantes](/en/user_manual/polls/manage_voters).
+Puedes ajustar quién recibe un voto antes de invitarlos, elegir si los nuevos miembros del grupo o del hilo reciben un voto automáticamente al invitar a tu propio grupo o hilo, y agregar o eliminar votantes más adelante. Consulta [Gestionar a los votantes](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

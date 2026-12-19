@@ -1,22 +1,24 @@
 ---
 sections:
   introduction: bfe672c0f61b33dd
-  eligible-voters-and-votes-cast: 3da20b2702f969f3
-  different-vote-share-requirements: 0707fe507dfba2b9
+  eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
+  different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
+  exclude-from-votes-cast: c5ad27129c142f8e
 generated:
   introduction: 0e355eb0c03ef900
-  eligible-voters-and-votes-cast: b40dc9365b25b8a8
-  different-vote-share-requirements: 34c0cc7e71eeda5c
+  eligible-voters-and-votes-cast: e32033e0b0833deb
+  different-vote-share-requirements: 55e8b32d921809a7
   detailed-example: edf23399be153cbd
+  exclude-from-votes-cast: b71a229fcade2ed1
 title: 득표율 요건
 title_source: a654891ca817844e
 title_generated: bf76eecf7222a9ec
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,15 +35,25 @@ translated:
 
 ## 투표권이 있는 투표자와 투표한 표
 
-비율은 **투표한 표** 또는 **투표권이 있는 투표자**를 기준으로 정할 수 있습니다.
+비율은 **투표한 표** 또는 **투표권이 있는 투표자**를 기준으로 정할 수 있으며, **최소**, **초과**, **최대**, **미만**의 네 가지 비교 조건 중 하나를 사용합니다.
 
 **투표권이 있는 투표자**는 해당 제안에 투표할 수 있는 모든 사람을 뜻합니다. **투표한 표**는 제출된 표만을 뜻합니다.
 
-투표권이 있는 투표자의 75%가 동의해야 한다는 요건은 투표권이 있는 전체 투표자 중 최소 75%가 해당 선택지를 골라야 충족됩니다.
+투표권이 있는 투표자의 **최소 75%** 요건은 투표권이 있는 전체 투표자 중 75% 이상이 해당 선택지를 고르면 충족됩니다. 투표한 표의 **50% 초과** 요건은 제출된 표의 절반을 엄격히 넘어야 하므로, 정확히 50 대 50으로 나뉘면 통과하지 못합니다.
 
-투표한 표의 60%가 동의해야 한다는 요건은 전체 참여율과 관계없이 제출된 표의 60%가 해당 선택지를 지지하면 충족됩니다. 절차상 최소 참여율도 필요하다면 정족수를 추가하세요.
+투표한 표를 기준으로 한 요건은 전체 참여율과 관계없이 제출된 표만 평가합니다. 절차상 최소 참여율도 필요하다면 [정족수](/en/user_manual/polls/quorum/)를 추가하세요.
 
 [가중 투표](/en/user_manual/polls/weighted_voting)에서는 두 기준 모두 투표 가중치를 사용합니다. **행사된 투표 가중치**는 행사된 투표 가중치의 총합을 기준으로 해당 선택지의 가중치 합계가 차지하는 비율을 계산합니다. **투표 가능한 총 투표 가중치**는 아직 투표하지 않은 사람을 포함하여 투표권이 있는 모든 투표자의 가중치 합계를 기준으로 해당 선택지의 가중치 합계가 차지하는 비율을 계산합니다. 예를 들어 투표 가능한 총 투표 가중치가 100이고 한 투표자의 투표 가중치가 70이면, 그 한 사람만으로도 투표 가능한 총 투표 가중치를 기준으로 한 60% 동의 요건을 충족할 수 있습니다.
+
+<!-- translation-section: exclude-from-votes-cast -->
+
+## 투표한 표에서 선택지 제외
+
+규칙상 기권을 참여와 정족수에는 포함하되 투표한 표의 비율 계산에서는 제외해야 한다면, 응답 선택지(주로 **기권**)에서 **행사된 표에서 제외**를 선택하세요.
+
+예를 들어 **예**, **아니요**, **기권**이 있는 제안에서 **기권**을 투표한 표에서 제외하고 **예**를 **투표한 표의 50% 초과**로 설정하면, 몇 명이 **기권**을 선택하든 **예**가 **아니요**보다 많으면 제안이 통과합니다. **기권**에 투표한 사람도 여전히 참여와 정족수에는 포함됩니다.
+
+투표한 표에서 제외된 선택지는 **투표한 표**(또는 **행사된 투표 가중치**)를 기준으로 평가할 수 없지만, **투표권이 있는 투표자**(또는 **투표 가능한 총 투표 가중치**)를 기준으로는 계속 평가할 수 있습니다.
 
 <!-- translation-section: different-vote-share-requirements -->
 
@@ -53,7 +65,7 @@ translated:
 - 기권은 투표한 표의 30% 이하여야 합니다.
 - 거부는 투표한 표의 0% 이하여야 합니다.
 
-선택지에 **0% 이하**를 설정하는 방식이 흔히 사용됩니다. 누구든 해당 선택지를 고르면 제안이 통과할 수 없다는 뜻입니다. **거부**에 이 요건을 적용하면 거부가 한 표만 있어도 제안이 통과하지 못합니다.
+선택지에 **최대 0%**를 설정하는 방식이 흔히 사용됩니다. 누구든 해당 선택지를 고르면 제안이 통과할 수 없다는 뜻입니다. **거부**에 이 요건을 적용하면 거부가 한 표만 있어도 제안이 통과하지 못합니다. 기본 제공 **다수결** 템플릿은 **예**에 **투표한 표의 50% 초과**를 사용합니다.
 
 가중 투표에서는 투표 가중치가 양수인 거부 표만 0% 요건을 초과합니다. 가중치가 `0`인 거부 표는 결과에 가중치를 더하지 않습니다.
 

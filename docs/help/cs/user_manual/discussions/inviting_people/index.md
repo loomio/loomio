@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,17 +14,17 @@ generated:
   choose-an-audience: bea4714b12f24121
   check-your-recipients: d778f3c3039fbe78
   invite-by-name-or-email: f43ef91c5301c31d
-  guest-access: 923b3e0fdd992c5e
+  guest-access: 4b1dbcfea092c60b
   send-invitations-and-notifications: d890d27da58f8e8a
   manage-thread-members: 182ba4f3ca844fab
 title: Zvaní lidí
 title_source: b926eb8921d85971
 title_generated: 41fc2cbeb413b917
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -94,7 +94,7 @@ Napiš jméno člověka a vyber ho ze seznamu, nebo zadej e-mailovou adresu a po
 
 Hosté mohou číst vlákno včetně dřívějších komentářů a přidávat komentáře a odpovědi. Pozváním do vlákna se člověk nestává členem skupiny ani nezískává přístup k ostatním soukromým diskusím ve skupině.
 
-Hosté mohou hlasovat v anketách nastavených na **Kdokoli ve vlákně**. U anket nastavených na **Pouze vybraní lidé** je přidej samostatně přes [Správu hlasujících](/en/user_manual/polls/manage_voters).
+Hosté automaticky získají hlas v otevřených anketách, které jsou nastavené tak, aby přidělovaly hlasy novým členům vlákna. U ostatních anket je přidej samostatně přes [Správu hlasujících](/en/user_manual/polls/manage_voters).
 
 Správci skupiny mohou zvát hosty, pokud tarif skupiny podporuje přístup hostů. Členové skupiny mohou také zvát hosty, pokud to skupina umožňuje. Viz [Oprávnění ve skupině](/en/user_manual/groups/settings/permissions).
 

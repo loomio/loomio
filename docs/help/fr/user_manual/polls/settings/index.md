@@ -1,18 +1,18 @@
 ---
 title: Paramètres
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -26,16 +26,16 @@ sections:
   delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: c9cb72fec8cea6aa
+  who-can-vote: ed1f0dd8bef42c67
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
 generated:
   introduction: d9b826b2e2836442
   setting-up-a-proposal-or-poll: ed8004c6ef8f091b
-  proposal-and-poll-templates: 5aec0f72cb4474d3
+  proposal-and-poll-templates: 78c20230b9753225
   add-content: 6ee567bf02350f36
   voting-options: e9aea39b70c7f5b9
-  edit-voting-options: '069dab155711d6ac'
-  opening-time: b1b590e872d7d608
+  edit-voting-options: 8fe73dfd859d29cc
+  opening-time: 6765ad9347577891
   more-settings: 8603d652d37fb3f3
   reminder: c751f226855469bb
   anonymous-voting: b45e891100e43205
@@ -49,7 +49,7 @@ generated:
   delete: b21442c2f2a9ad12
   save-bookmark: 5ffb19128edd91dd
   save-as-template: fc2e224f60a58d37
-  who-can-vote: f843e766f91ff757
+  who-can-vote: 6e838b27a4c8484f
   editing-settings-before-voting-opens: c84812232005542c
 title_source: 74a883a037bc227f
 title_generated: '01923df7a446c42f'
@@ -71,7 +71,7 @@ Configurez le fonctionnement d’une proposition ou d’un sondage, les personne
 
 Choisissez le modèle de proposition ou de sondage que vous souhaitez utiliser.
 
-![Le formulaire de proposition, du titre et des détails aux options de vote, à la durée, aux personnes autorisées à voter et au panneau Plus de paramètres replié](proposal_new.png)
+![Le formulaire de proposition, du titre et des détails aux options de vote, à la durée et au panneau Plus de paramètres replié](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Sélectionnez l’icône de crayon à côté d’une option de vote pour la modi
 - **Icône :** Une icône pour l’option, comme un pouce levé, un pouce baissé, une abstention ou un blocage.
 - **Signification :** Une phrase qui explique ce que signifie le choix de cette option.
 - **Question sur la raison du vote :** Une question qui invite les électeurs à expliquer leur choix.
+- **Exigence en matière de parts de vote** et **Exclure des votes exprimés :** Disponibles sur les propositions pour définir des seuils d’adoption ou de rejet, ou pour exclure une option telle que **Abstention** des votes exprimés. Consultez [Exigences en matière de parts de vote](/en/user_manual/polls/vote_share_requirements/).
 
 ![La boîte de dialogue Modifier l’option de vote affichant Nom de l’option, Icône, Signification et Question sur la raison du vote](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Sélectionnez l’icône de crayon à côté d’une option de vote pour la modi
 
 Par défaut, le vote est ouvert immédiatement lorsque vous démarrez le sondage. Pour programmer son ouverture à une date ultérieure, décochez **Le vote est ouvert immédiatement** et choisissez une date et une heure d’ouverture.
 
-La programmation permet de laisser aux personnes le temps de discuter avant l’ouverture du vote, ou de préparer des sondages et d’ajouter des électeurs à l’avance. Les personnes peuvent consulter un sondage programmé avant son ouverture, mais ne peuvent pas voter avant l’heure d’ouverture. Les électeurs reçoivent une notification à l’ouverture du vote, plutôt qu’au moment de leur ajout.
+La programmation permet de laisser aux personnes le temps de discuter avant l’ouverture du vote, ou de préparer des sondages et d’ajouter des électeurs à l’avance. Les personnes peuvent consulter un sondage programmé avant son ouverture, mais ne peuvent pas voter avant l’heure d’ouverture. Vous pouvez choisir si les électeurs reçoivent une notification à l’ouverture du vote dans [Gérer les électeurs](/en/user_manual/polls/manage_voters).
 
 Pour ouvrir un sondage programmé avant l’heure prévue, sélectionnez **Modifier le sondage**, cochez **Le vote est ouvert immédiatement** et enregistrez.
 
-- **Notifier les électeurs à l’ouverture du sondage :** Cette case est cochée par défaut pour que tous les électeurs reçoivent une notification à l’ouverture du vote. Décochez-la pour ouvrir le vote sans envoyer de notifications.
 - **Date et heure de clôture :** Choisissez quand le vote se termine. Laissez suffisamment de temps aux personnes pour voter, par exemple en programmant la clôture avant une réunion ou en évitant les week-ends afin que les rappels arrivent au moment opportun. Vous pouvez clôturer un sondage plus tôt ou repousser son heure de clôture tant qu’il est ouvert.
 
 <!-- translation-section: who-can-vote -->
 
 ### Qui peut voter ?
 
-Choisissez qui peut voter dans le sondage :
+Après avoir démarré ou programmé un sondage, **Gérer les électeurs** s’ouvre automatiquement afin que vous puissiez attribuer des votes et, si vous le souhaitez, envoyer une notification aux électeurs. Le champ des destinataires est prérempli avec le public d’électeurs par défaut du modèle : **Tout le monde dans le groupe** (ou **Participants à la discussion** dans un fil direct), **Délégués**, ou vide pour **Personnes sélectionnées uniquement**.
 
-- **Quelqu'un dans le groupe** (ou **Toute personne dans le fil**) : toutes les personnes ayant accès au sondage peuvent voter, y compris celles qui rejoignent le groupe ou le fil plus tard.
-- **Personnes sélectionnées uniquement :** Seules les personnes que vous ajoutez peuvent voter. Utilisez ce paramètre lorsque seuls certains membres doivent voter, par exemple les membres d’un conseil d’administration ou d’un comité.
-
-Après le démarrage d’un sondage **Personnes sélectionnées uniquement**, **Gérer les électeurs** s’ouvre pour vous permettre d’ajouter des électeurs. Vous pouvez ajouter ou retirer des électeurs ultérieurement. Consultez [Gérer les électeurs](/en/user_manual/polls/manage_voters).
+Vous pouvez ajuster qui reçoit un vote avant de les inviter, choisir si les nouveaux membres du groupe ou du fil reçoivent automatiquement un vote lorsque vous invitez votre propre groupe ou fil, et ajouter ou retirer des électeurs ultérieurement. Consultez [Gérer les électeurs](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

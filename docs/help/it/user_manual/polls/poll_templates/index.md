@@ -1,10 +1,10 @@
 ---
 title: Modelli di sondaggio
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: 74a5de19e7ab4900
   example-title-details-and-tags: 6dd2e2c3fc8b3fb1
   response-options: 9de8111f144d24d2
-  duration-and-settings: b9d6d1551497e53b
+  duration-and-settings: b3dcbe5585c20715
   manage-the-template-list: cf794fe63a5d6460
   save-a-poll-as-a-template: 05e1dba1e3a6b7b5
   start-a-new-template: f40e41bd54c98931
@@ -132,7 +132,9 @@ Definisci le opzioni in modo che i partecipanti possano distinguerle senza dover
 
 Imposta una durata predefinita adatta alla maggior parte degli utilizzi del modello. Chi crea la votazione può modificarne l'orario di chiusura.
 
-Altre impostazioni predefinite controllano la visibilità dei risultati, il voto anonimo, il [voto ponderato](../weighted_voting/), l'obbligo di fornire un motivo per il voto, i promemoria, il quorum e il comportamento specifico del metodo. Consulta [Impostazioni di proposte e sondaggi](../settings/) per i dettagli.
+Usa **Chi può votare?** per scegliere quale pubblico è preselezionato in [Gestisci gli elettori](../manage_voters/) ogni volta che qualcuno avvia una votazione da questo modello: **Tutti nel gruppo**, **Delegati** o **Solo persone selezionate**.
+
+Altre impostazioni predefinite controllano la visibilità dei risultati, il voto anonimo, il [voto ponderato](../weighted_voting/), l'obbligo di fornire un motivo per il voto, i promemoria, il [quorum](../quorum/), i [requisiti di quota di voto](../vote_share_requirements/) e il comportamento specifico del metodo. Consulta [Impostazioni di proposte e sondaggi](../settings/) per i dettagli.
 
 <!-- translation-section: manage-the-template-list -->
 

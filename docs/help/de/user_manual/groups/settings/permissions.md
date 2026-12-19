@@ -1,6 +1,6 @@
 ---
 title: Rollen und Berechtigungen
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -11,7 +11,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: fffb51aafd97c7e2
@@ -19,7 +19,7 @@ generated:
   moderator: dc869f324ca78765
   member: 42a6b4c30f8e819d
   comparing-roles: 458d4d15f5d11c71
-  group-permissions: 37cd313dc439ea74
+  group-permissions: ac06423b276219b4
   changing-roles: f291d6a1eebc8b44
 title_source: 17060310ffb1e91b
 title_generated: 0a55901e69427f65
@@ -82,7 +82,7 @@ Lege unter **Wer Mitglieder einladen und Anfragen genehmigen kann** fest, ob Ein
 Weitere Berechtigungen legen fest, ob Mitglieder Folgendes tun können:
 
 - Gäste einladen
-- Ankündigungen senden
+- Alle in der Gruppe über einen Thread oder durch `@mentioning` der Gruppe benachrichtigen (wer eine Abstimmung startet, kann Abstimmende bei dieser Abstimmung immer einladen und benachrichtigen)
 - Untergruppen erstellen
 - Diskussionen starten und verwalten
 - Schlagwörter erstellen und verwalten

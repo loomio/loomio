@@ -1,13 +1,13 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
@@ -15,13 +15,13 @@ sections:
   reopen: f80ab5f17351d679
 generated:
   introduction: 108191bbd6aee513
-  invite-people-to-vote-in-a-poll: 3e87fa6a44485732
+  invite-people-to-vote-in-a-poll: 385c6626ed9ee1da
   choose-an-audience: 7dd4be9ec5d3f5e5
   check-your-recipients: a2e657e4a8db52a3
   invite-guests-or-experts: f632908c5bfa7da7
-  send-the-invitations: 20d7a66ce06fe04c
+  send-the-invitations: 1c2aea08a7ddb1c4
   engage-people-while-a-poll-is-running: 7d012c6a6b830cd6
-  add-voters-to-the-poll: fb16fb72c73afbbf
+  add-voters-to-the-poll: 3b7a767cf68f4819
   remove-people-from-the-poll: fb9794cd127422d3
   remind-people-to-vote: 340a9a38127f709b
   view-notification-history: 95288758fabace1d
@@ -33,7 +33,7 @@ title_generated: 63bc353df402a9bf
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -50,7 +50,7 @@ Użyj opcji **Zarządzaj wyborcami**, aby przyznać osobom prawo głosu i zapros
 
 ## Zaproś osoby do głosowania
 
-Gdy rozpoczniesz ankietę z ustawieniem **Tylko wybrane osoby**, okno **Zarządzaj wyborcami** otworzy się automatycznie. Możesz je też otworzyć, wybierając **Zarządzaj wyborcami** w ankiecie.
+Gdy rozpoczniesz lub zaplanujesz ankietę, okno **Zarządzaj wyborcami** otworzy się automatycznie i będzie wstępnie wypełnione domyślnym gronem głosujących z szablonu — Twoją grupą (lub wątkiem), jej [delegatami](/en/user_manual/groups/delegated_voters) albo pozostanie puste, aby można było wybrać konkretne osoby. Jeśli zamkniesz okno bez dodania głosujących, w ankiecie pojawi się zachęta do ponownego otwarcia okna **Zarządzaj wyborcami** i przyznania głosów. Możesz je też otworzyć w dowolnym momencie, wybierając **Zarządzaj wyborcami** w ankiecie.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ Goście otrzymują dostęp do tej ankiety. Jeśli ankieta znajduje się w wątku
 
 ### Wyślij zaproszenia
 
-Dodaj wiadomość wyjaśniającą, jaką decyzję mają podjąć zapraszane osoby, a następnie wybierz **Zaproś**. Pozostaw zaznaczoną opcję **Wysyłaj powiadomienia**, aby powiadomić zapraszane osoby, albo odznacz ją, aby dodać głosujących bez wysyłania powiadomienia.
+Gdy wybrana jest grupa, do której należy ankieta (lub wątek w przypadku bezpośredniego wątku), opcja **Przyznaj głosy również osobom, które dołączą do tej grupy później** (lub **do tego wątku później**) jest domyślnie zaznaczona, dzięki czemu przyszli członkowie automatycznie otrzymają głos. Odznacz ją, jeśli potrzebujesz stałej listy głosujących, na przykład w wyborach z określoną datą graniczną. W przypadku zapraszania delegatów lub pojedynczych osób nowi członkowie grupy nie otrzymują głosu automatycznie.
 
-W przypadku zaplanowanej ankiety wybierz **Dodaj wyborców**. Zaproszone osoby otrzymają zaproszenie po rozpoczęciu głosowania.
+Dodaj wiadomość wyjaśniającą, jaką decyzję mają podjąć zapraszane osoby, a następnie wybierz **Zaproś**. Pozostaw zaznaczoną opcję **Wysyłaj powiadomienia**, aby powiadomić zapraszane osoby, albo odznacz ją, aby dodać głosujących bez wysyłania powiadomienia — na przykład gdy chcesz dostosować [wagi głosów](/en/user_manual/polls/weighted_voting) przed powiadomieniem głosujących.
+
+W przypadku zaplanowanej ankiety (w tym zaplanowanej ankiety anonimowej) pozostaw zaznaczoną opcję **Powiadom wyborców o otwarciu głosowania**, aby automatycznie powiadomić głosujących w chwili rozpoczęcia głosowania, albo odznacz ją, aby rozpocząć głosowanie bez powiadomień, a następnie wybierz **Dodaj wyborców**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ W przypadku zaplanowanej ankiety wybierz **Dodaj wyborców**. Zaproszone osoby o
 
 ### Dodaj kolejnych głosujących
 
-Możesz ponownie otworzyć okno **Zarządzaj wyborcami**, aby dodać osoby w dowolnym momencie, również przed rozpoczęciem zaplanowanej ankiety. Okno zawiera też listę obecnych głosujących, zaczynając od ostatnio dodanych osób. Wpisz imię, aby kogoś znaleźć, lub użyj przycisków nawigacji między stronami, aby przejrzeć dłuższą listę.
+Możesz ponownie otworzyć okno **Zarządzaj wyborcami**, aby dodać osoby w dowolnym momencie, również przed rozpoczęciem zaplanowanej ankiety. Gdy włączone jest automatyczne przyznawanie głosów nowym członkom, możesz je tutaj wyłączyć, a w przypadku zaplanowanych ankiet możesz zmienić ustawienie powiadamiania głosujących o rozpoczęciu głosowania. Okno zawiera też listę obecnych głosujących, zaczynając od ostatnio dodanych osób. Wpisz imię, aby kogoś znaleźć, lub użyj przycisków nawigacji między stronami, aby przejrzeć dłuższą listę.
 
 <!-- translation-section: remove-people-from-the-poll -->
 

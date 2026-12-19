@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 1fbd8870fffa4778
-  example-scenario: 3d9a26fb11dffb60
+  introduction: 636ef6d4a8c3243e
+  example-scenario: 4d7f0deadb9e92ec
 generated:
-  introduction: e825a3a39f596359
-  example-scenario: 3b874aa8f0e84c5d
+  introduction: e6236adc97a3d9f8
+  example-scenario: f129ac3a8c66e9da
 title: Kvorum
 title_source: 18ed8b6c5ab90343
 title_generated: 80154cb87cfa5ea2
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -25,7 +25,7 @@ Kvorum er den mindste procentdel af de stemmeberettigede vælgere, der skal delt
 
 Ved [vægtet afstemning](/en/user_manual/polls/weighted_voting) beregnes kvorum ud fra stemmevægte. For eksempel har Mateo stemmevægten `2`, Ryan har stemmevægten `1`, og Jo har stemmevægten `1`. Hvis kun Mateo stemmer, har halvdelen af den samlede stemmeberettigede stemmevægt deltaget. Hvis Ryan også stemmer, når deltagelsen op på 75 procent, hvilket opfylder et kvorum på 60 procent.
 
-Når du opretter en afstemning, skal du åbne **Flere indstillinger** og indtaste den krævede procentdel i **Kvorum**. Lad feltet være tomt, hvis der ikke kræves kvorum.
+Når du opretter en afstemning, skal du åbne **Flere indstillinger**, vælge **Mindst** eller **Mere end** under **Kvorum** og indtaste den krævede procentdel. Brug **Mindst**, når det præcise procenttal opfylder kvorum (for eksempel 60 procent eller højere), eller **Mere end**, når deltagelsen skal ligge strengt over procenttallet (for eksempel mere end 50 procent for et absolut flertal). Lad procentfeltet være tomt, hvis der ikke kræves kvorum.
 
 ![Indstillingen Kvorum med et krav om 60 procents deltagelse](./quorum-section.png)
 
@@ -39,7 +39,7 @@ Hvis en afstemning lukkes uden at nå kvorum, viser Loomio, at kvorum ikke blev 
 
 All Hands Sailing Club stemmer om 2.800 $ fra klubbens regattareserve til de regionale kystmesterskaber.
 
-Mateo vælger **Start en afstemning**, vælger en forslagsskabelon, udfylder titel, detaljer, muligheder og varighed og begrænser afstemningen til de fem udvalgsmedlemmer, der er ansvarlige for regattamidlerne. Da klubben kræver 60 procents deltagelse for brug af reserven, indtaster Mateo **60** i **Kvorum** under **Flere indstillinger** og starter forslaget.
+Mateo vælger **Start en afstemning**, vælger en forslagsskabelon, udfylder titel, detaljer, muligheder og varighed, indtaster **60** med **Mindst** i **Kvorum** under **Flere indstillinger**, starter forslaget og inviterer de fem udvalgsmedlemmer, der er ansvarlige for regattamidlerne, i **Administrer vælgere**.
 
 Mateo og Ryan stemmer Enig. Diagrammet opdateres, men to ud af fem stemmeberettigede vælgere giver kun 40 procents deltagelse, så kvorummet er endnu ikke nået.
 

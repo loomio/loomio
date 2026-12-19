@@ -5,7 +5,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: 13c5088a7208102c
@@ -13,12 +13,12 @@ generated:
   moderator: 69a0c9f685331a29
   member: 84a5dbb30507270e
   comparing-roles: 0a1d87190448b18e
-  group-permissions: 7bca9d4ff188f50f
+  group-permissions: 2556b949144c679b
   changing-roles: c7dc37d4f13e43be
 title: Rols i permisos
 title_source: 17060310ffb1e91b
 title_generated: 3b345e57900ff954
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -82,7 +82,7 @@ Utilitza **Qui pot convidar membres i aprovar sol·licituds** per triar si les i
 Altres permisos controlen si els membres poden:
 
 - Convidar convidats
-- Enviar anuncis
+- Notificar tothom del grup sobre un fil o fent `@mentioning` al grup (els autors d'enquestes sempre poden convidar i notificar els votants a les enquestes que inicien)
 - Crear subgrups
 - Iniciar i gestionar discussions
 - Crear i gestionar etiquetes

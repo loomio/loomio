@@ -1,14 +1,14 @@
 ---
 title: Votantes delegados
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 852bd9dcf9f3547d
+  introduction: 8e350df4f6c4598b
 title_source: 71bebf9802e7d67d
 title_generated: 29ba657b9117d7ae
 ---
@@ -25,12 +25,12 @@ Somente um admin do grupo pode atribuir ou remover a condição de delegado. Na 
 
 ![Ação Fazer delegado na barra de ferramentas de seleção de membros](member_make_delegate.png)
 
-Para criar uma enquete ou proposta em que apenas delegados possam votar, selecione **Apenas para pessoas selecionadas** nas configurações da enquete.
+Para tornar os delegados os eleitores padrão de um processo recorrente de decisão, defina **Quem pode votar?** como **Delegados** em um [modelo de enquete](/en/user_manual/polls/poll_templates). Sempre que alguém iniciar uma votação a partir desse modelo, **Delegados de [nome do grupo]** ficará pré-selecionado em **Gerenciar eleitores**.
 
-![Configuração Apenas para pessoas selecionadas ao iniciar uma proposta](poll_invited_people_only.png)
+![Quem pode votar definido como Delegados em um modelo de enquete](poll_invited_people_only.png)
 
-Ao escolher quem convidar para votar, selecione **Delegados de [nome do grupo]**.
+Para qualquer enquete individual, quando **Gerenciar eleitores** abrir após iniciar a enquete, remova o público do grupo pré-selecionado e selecione **Delegados de [nome do grupo]**.
 
-![Opção Delegados de All Hands Sailing Club no formulário de convite para votar](poll_invite_delegates_group.png)
+![Opção Delegados de All Hands Sailing Club em Gerenciar eleitores](poll_invite_delegates_group.png)
 
 Para ver todos os delegados de um grupo, abra a aba **Membros** e selecione **Delegados** no menu de filtros.

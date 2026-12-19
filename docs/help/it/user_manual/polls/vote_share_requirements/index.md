@@ -1,20 +1,22 @@
 ---
 title: Requisiti di quota di voto
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: bfe672c0f61b33dd
-  eligible-voters-and-votes-cast: 3da20b2702f969f3
-  different-vote-share-requirements: 0707fe507dfba2b9
+  eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
+  different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
+  exclude-from-votes-cast: c5ad27129c142f8e
 generated:
   introduction: faf4b0923d9fd93a
-  eligible-voters-and-votes-cast: 0454eed32bdc193b
-  different-vote-share-requirements: cb76971b875f9388
+  eligible-voters-and-votes-cast: 411372fd31b6070d
+  different-vote-share-requirements: 4617ef87a78ba9b6
   detailed-example: 8ef22f18704da712
+  exclude-from-votes-cast: ad601c4eccf81008
 title_source: a654891ca817844e
 title_generated: d852e35efaa49f9a
 ---
@@ -33,15 +35,25 @@ Nel modulo della proposta, seleziona l'icona di modifica accanto a un'opzione.
 
 ## Elettori aventi diritto e voti espressi
 
-La percentuale può essere calcolata sui **Voti espressi** o sugli **Elettori aventi diritto**.
+La percentuale può essere calcolata sui **Voti espressi** o sugli **Elettori aventi diritto**, usando uno di quattro confronti: **Almeno**, **Più di**, **Non più di** o **Meno di**.
 
 **Elettori aventi diritto** indica tutte le persone che possono votare sulla proposta. **Voti espressi** indica solo i voti che sono stati inviati.
 
-Un requisito di accordo del 75 percento degli elettori aventi diritto è soddisfatto solo quando almeno il 75 percento di tutti gli elettori aventi diritto sceglie quell'opzione.
+Un requisito di **Almeno il 75%** degli elettori aventi diritto è soddisfatto quando il 75 percento o più di tutti gli elettori aventi diritto sceglie quell'opzione. Un requisito di **Più del 50%** dei voti espressi richiede strettamente più della metà dei voti inviati, quindi una parità esatta 50–50 non è sufficiente.
 
-Un requisito di accordo del 60 percento dei voti espressi è soddisfatto quando il 60 percento dei voti inviati sostiene l'opzione, indipendentemente dalla partecipazione complessiva. Aggiungi un quorum quando il tuo processo richiede anche un livello minimo di partecipazione.
+Un requisito basato sui voti espressi valuta solo i voti inviati, indipendentemente dalla partecipazione complessiva. Aggiungi un [quorum](/en/user_manual/polls/quorum/) quando il tuo processo richiede anche un livello minimo di partecipazione.
 
-Con il [voto ponderato](/en/user_manual/polls/weighted_voting), entrambe le basi di calcolo usano i pesi di voto. **Peso dei voti espressi** confronta il totale ponderato dell'opzione con il peso totale dei voti espressi. **Peso dei voti aventi diritto** confronta il peso degli elettori che scelgono l'opzione con il peso di tutti gli elettori aventi diritto, comprese le persone che non hanno votato. Per esempio, un elettore che detiene 70 unità su un peso totale di 100 dei voti aventi diritto può soddisfare un requisito di accordo del 60 percento basato sul peso dei voti aventi diritto.
+Con il [voto ponderato](/en/user_manual/polls/weighted_voting), entrambe le basi di calcolo usano i pesi di voto. **Peso dei voti espressi** confronta il totale ponderato dell'opzione con tutto il peso dei voti espressi. **Peso dei voti aventi diritto** lo confronta con il peso di tutti gli elettori aventi diritto, comprese le persone che non hanno votato. Per esempio, un elettore con 70 su 100 di peso dei voti aventi diritto può soddisfare un requisito di accordo del 60 percento basato sul peso dei voti aventi diritto.
+
+<!-- translation-section: exclude-from-votes-cast -->
+
+## Escludi un'opzione dai voti espressi
+
+Spunta **Escludi dai voti espressi** su un'opzione di risposta — più comunemente **Astenuto** — quando le tue regole contano le astensioni per la partecipazione e il quorum, ma le escludono dalla percentuale dei voti espressi.
+
+Per esempio, in una proposta con **Sì**, **No** e **Astenuto**, escludere **Astenuto** dai voti espressi e impostare **Sì** su **Più del 50% dei Voti espressi** significa che la proposta viene approvata ogni volta che più persone votano **Sì** rispetto a **No**, indipendentemente da quante scelgono **Astenuto**. Chi vota **Astenuto** conta comunque per la partecipazione e il quorum.
+
+Un'opzione esclusa dai voti espressi non può essere verificata rispetto ai **Voti espressi** (o al **Peso dei voti espressi**), ma può comunque essere verificata rispetto agli **Elettori aventi diritto** (o al **Peso dei voti aventi diritto**).
 
 <!-- translation-section: different-vote-share-requirements -->
 
@@ -53,7 +65,7 @@ Una proposta può avere requisiti su più di un'opzione. Per esempio:
 - Astensione non deve superare il 30 percento dei voti espressi.
 - Blocco non deve superare lo 0 percento dei voti espressi.
 
-Impostare un'opzione su **Non più dello 0%** è una pratica comune. Significa che la proposta non può essere approvata se qualcuno sceglie quell'opzione. Usa questa impostazione su **Blocco** affinché un singolo blocco fermi la proposta.
+Impostare un'opzione su **Non più dello 0%** è una pratica comune. Significa che la proposta non può essere approvata se qualcuno sceglie quell'opzione. Usa questa impostazione su **Blocco** affinché un singolo blocco fermi la proposta. Il modello predefinito **Maggioranza** usa **Più del 50% dei Voti espressi** su **Sì**.
 
 Con il voto ponderato, solo un blocco con un peso del voto positivo supera un requisito dello 0 percento. Un blocco con peso `0` non aggiunge peso al risultato.
 

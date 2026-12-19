@@ -1,13 +1,13 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
@@ -15,13 +15,13 @@ sections:
   reopen: f80ab5f17351d679
 generated:
   introduction: e8f4d08583fea4f9
-  invite-people-to-vote-in-a-poll: 9ff1184bec988658
+  invite-people-to-vote-in-a-poll: a731303175dd8ca2
   choose-an-audience: 778544b084ea4287
   check-your-recipients: bc8beebc66286b15
   invite-guests-or-experts: 84d89af2b5d9f4fc
-  send-the-invitations: f33f328a03e7340a
+  send-the-invitations: d95183bc7e9dec89
   engage-people-while-a-poll-is-running: 8e0e98e837015533
-  add-voters-to-the-poll: 6b0ac355ead26f5b
+  add-voters-to-the-poll: 22d75a30f82fd480
   remove-people-from-the-poll: 506c0138fc76551d
   remind-people-to-vote: 9edd06a8db9bf625
   view-notification-history: 38fed0fedda3f98d
@@ -33,7 +33,7 @@ title_generated: 47000dbb3e9c0bff
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -50,7 +50,7 @@ Fes servir **Gestiona els votants** per donar dret a vot a les persones i convid
 
 ## Convida persones a votar
 
-Quan inicies una enquesta amb **Només persones seleccionades**, **Gestiona els votants** s'obre automàticament. També ho pots obrir seleccionant **Gestiona els votants** a l'enquesta.
+Quan inicies o programes una enquesta, **Gestiona els votants** s'obre automàticament, emplenat prèviament amb l'audiència de votants predeterminada de la plantilla: el teu grup (o fil), els seus [delegats](/en/user_manual/groups/delegated_voters) o en blanc perquè puguis triar persones concretes. Si tanques la finestra sense afegir votants, l'enquesta mostra un avís per tornar a obrir **Gestiona els votants** i assignar vots. També ho pots obrir en qualsevol moment seleccionant **Gestiona els votants** a l'enquesta.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ Els convidats obtenen accés a aquesta enquesta. Si l'enquesta és dins d'un fil
 
 ### Envia les invitacions
 
-Afegeix un missatge que expliqui què demanes a les persones que decideixin i, a continuació, selecciona **Convida**. Deixa **Enviar notificacions** marcat per notificar les persones que convides, o desmarca-ho per afegir votants sense enviar cap notificació.
+Quan se selecciona el grup propi de l'enquesta (o el fil, en un fil directe), **Assigna vots també a qui s'uneixi a aquest grup més endavant** (o **a aquest fil més endavant**) està marcat per defecte perquè els futurs membres rebin un vot automàticament. Desmarca-ho quan vulguis un cens de votants fix, com ara per a una elecció amb data límit. Quan convides delegats o persones individuals, els nous membres del grup no reben un vot automàticament.
 
-Per a una enquesta programada, selecciona **Afegeix votants**. Les persones reben la invitació quan s'obre la votació.
+Afegeix un missatge que expliqui què demanes a les persones que decideixin i, a continuació, selecciona **Convida**. Deixa **Enviar notificacions** marcat per notificar les persones que convides, o desmarca-ho per afegir votants sense enviar cap notificació; per exemple, quan vulguis ajustar el [pes del vot](/en/user_manual/polls/weighted_voting) abans de notificar els votants.
+
+Per a una enquesta programada (inclosa una enquesta anònima programada), deixa **Avisar els votants quan s'obri la votació** marcat per notificar els votants automàticament a l'hora d'obertura, o desmarca-ho per obrir la votació sense avisar, i a continuació selecciona **Afegeix votants**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ Per a una enquesta programada, selecciona **Afegeix votants**. Les persones rebe
 
 ### Afegeix més votants
 
-Pots tornar a obrir **Gestiona els votants** per afegir persones en qualsevol moment, fins i tot abans que s'obri una enquesta programada. La finestra també mostra els votants existents, amb les persones afegides més recentment al principi. Escriu un nom per trobar algú, o fes servir els controls de paginació per recórrer una llista més llarga.
+Pots tornar a obrir **Gestiona els votants** per afegir persones en qualsevol moment, fins i tot abans que s'obri una enquesta programada. Quan la votació automàtica per a nous membres està activada, també la pots desactivar aquí, i per a les enquestes programades pots canviar si es notifica els votants quan s'obre la votació. La finestra també mostra els votants existents, amb les persones afegides més recentment al principi. Escriu un nom per trobar algú, o fes servir els controls de paginació per recórrer una llista més llarga.
 
 <!-- translation-section: remove-people-from-the-poll -->
 

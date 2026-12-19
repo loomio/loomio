@@ -2,12 +2,12 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
-  who-can-vote: c9cb72fec8cea6aa
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
+  who-can-vote: ed1f0dd8bef42c67
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -25,12 +25,12 @@ sections:
 generated:
   introduction: faa764d66ac47465
   setting-up-a-proposal-or-poll: 8e5e5e1b5bf1e5a0
-  proposal-and-poll-templates: 4110b322cb4a9f5a
+  proposal-and-poll-templates: d02738189a212daf
   add-content: 289a8f4c026bfb75
   voting-options: 435d362a6f4c86e6
-  edit-voting-options: 908ec725be4d050a
-  opening-time: 3f3382e48268aaac
-  who-can-vote: d9f15ba444d72e5f
+  edit-voting-options: 8d7dac62ddef7159
+  opening-time: b85fdac75d32bfce
+  who-can-vote: 724f27ec7f4da8ec
   more-settings: 4af5050928cd7d5a
   reminder: 8f2807fab364cac3
   anonymous-voting: f7a995f2a78ab683
@@ -50,10 +50,10 @@ title_source: 74a883a037bc227f
 title_generated: 9d44679e4d50d1a8
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 needs_review:
   more-settings: use "kvorum" instead of "quorum" for "quorum"
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -73,7 +73,7 @@ Indstil, hvordan et forslag eller en afstemning fungerer, hvem der kan stemme, o
 
 Vælg den skabelon til forslag eller afstemning, du vil bruge.
 
-![Formularen til forslag med titel og detaljer, stemmemuligheder, varighed, hvem der kan stemme, og det sammenfoldede panel Flere indstillinger](proposal_new.png)
+![Formularen til forslag med titel og detaljer, stemmemuligheder, varighed og det sammenfoldede panel Flere indstillinger](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -108,6 +108,7 @@ Vælg blyantikonet ud for en stemmemulighed for at redigere den:
 - **Ikon:** Et ikon til muligheden, f.eks. tommelfinger op, tommelfinger ned, Undlader at stemme eller Blokerer.
 - **Betydning:** En sætning, der forklarer, hvad det betyder at vælge denne mulighed.
 - **Spørgsmål til begrundelse:** Et spørgsmål, der opfordrer vælgerne til at forklare deres valg.
+- **Krav om stemmeandel** og **Udelad fra afgivne stemmer:** Tilgængelig på forslag til at angive tærskler for vedtagelse eller afvisning eller til at udelade en mulighed som f.eks. **Stemmer blankt** fra afgivne stemmer. Se [Krav om stemmeandel](/en/user_manual/polls/vote_share_requirements/).
 
 ![Dialogboksen Rediger stemmemulighed med Mulighedens navn, Ikon, Betydning og Spørgsmål til begrundelse](proposal_edit_option.png)
 
@@ -117,23 +118,19 @@ Vælg blyantikonet ud for en stemmemulighed for at redigere den:
 
 Som standard åbner afstemningen med det samme, når du starter den. Hvis den skal åbne senere, skal du fjerne markeringen i **Afstemningen åbner med det samme** og vælge en åbningsdato og et tidspunkt.
 
-Planlægning giver dig mulighed for at give folk tid til at diskutere, før afstemningen åbner, eller forberede afstemninger og tilføje vælgere på forhånd. Folk kan se en planlagt afstemning, før den åbner, men de kan først stemme på åbningstidspunktet. Vælgerne får en notifikation, når afstemningen åbner, frem for når du tilføjer dem.
+Planlægning giver dig mulighed for at give folk tid til at diskutere, før afstemningen åbner, eller forberede afstemninger og tilføje vælgere på forhånd. Folk kan se en planlagt afstemning, før den åbner, men de kan først stemme på åbningstidspunktet. Du kan vælge, om vælgerne får besked, når afstemningen åbner, under [Administrer vælgere](/en/user_manual/polls/manage_voters).
 
 Hvis du vil åbne en planlagt afstemning før tid, skal du vælge **Rediger afstemning**, markere **Afstemningen åbner med det samme** og gemme.
 
-- **Giv vælgerne besked, når afstemningen åbner:** Markeret som standard, så alle vælgere får en notifikation, når afstemningen åbner. Fjern markeringen for at åbne afstemningen uden at sende notifikationer.
 - **Slutdato og tidspunkt:** Vælg, hvornår afstemningen lukker. Giv folk tid nok til at stemme – luk f.eks. før et møde, eller undgå weekender, så påmindelser kommer på et passende tidspunkt. Du kan lukke en afstemning før tid eller forlænge den, mens den er åben.
 
 <!-- translation-section: who-can-vote -->
 
 ### Hvem kan stemme?
 
-Vælg, hvem der kan stemme i afstemningen:
+Når du har startet eller planlagt en afstemning, åbnes **Administrer vælgere** automatisk, så du kan udstede stemmer og eventuelt give vælgerne besked. Modtagerfeltet er som udgangspunkt udfyldt med skabelonens standardmålgruppe for vælgere – **Alle i gruppen** (eller **Alle i tråden** i en direkte tråd), **Delegerede**, eller tomt ved **Kun udvalgte personer**.
 
-- **Enhver i gruppen** (eller **Enhver i tråden**): Alle med adgang til afstemningen kan stemme, også personer, der kommer til senere.
-- **Kun udvalgte personer:** Kun de personer, du tilføjer, kan stemme. Brug dette, når kun nogle medlemmer skal stemme, f.eks. en bestyrelse eller et udvalg.
-
-Når du starter en afstemning med **Kun udvalgte personer**, åbnes **Administrer vælgere**, så du kan tilføje vælgere. Du kan tilføje eller fjerne vælgere senere. Se [Administrer vælgere](/en/user_manual/polls/manage_voters).
+Du kan tilpasse, hvem der modtager en stemme, før du inviterer dem, vælge om nye medlemmer af gruppen eller tråden automatisk skal modtage en stemme, når du inviterer din egen gruppe eller tråd, og tilføje eller fjerne vælgere senere. Se [Administrer vælgere](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

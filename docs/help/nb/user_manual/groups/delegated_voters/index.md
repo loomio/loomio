@@ -1,12 +1,12 @@
 ---
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 41f700905893e33b
+  introduction: 8f21d24cccc4a29d
 title: Delegerte velgere
 title_source: 71bebf9802e7d67d
 title_generated: ee4d70d499f07a7e
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -25,12 +25,12 @@ Bare en gruppeadmin kan tildele eller fjerne delegatstatus. På fanen **Medlemme
 
 ![Handlingen Gjør til delegat i verktøylinjen for medlemsvalg](member_make_delegate.png)
 
-For å opprette en avstemning eller et forslag som bare delegater kan stemme på, velg **Bare utvalgte personer** i avstemningsinnstillingene.
+For å gjøre delegater til standardvelgere for en gjentakende beslutningsprosess, sett **Hvem kan stemme?** til **Delegater** i en [avstemningsmal](/en/user_manual/polls/poll_templates). Hver gang noen starter en avstemning fra den malen, er **Delegater fra [gruppenavn]** forhåndsvalgt i **Administrer velgere**.
 
-![Innstillingen Bare utvalgte personer når du starter et forslag](poll_invited_people_only.png)
+![Hvem kan stemme satt til Delegater i en avstemningsmal](poll_invited_people_only.png)
 
-Når du velger hvem du skal invitere til å stemme, velg **Delegater fra [gruppenavn]**.
+For en enkeltstående avstemning, når **Administrer velgere** åpnes etter at du har startet avstemningen, fjern den forhåndsvalgte gruppen og velg **Delegater fra [gruppenavn]**.
 
-![Alternativet Delegater fra All Hands Sailing Club i skjemaet for å invitere til å stemme](poll_invite_delegates_group.png)
+![Alternativet Delegater fra All Hands Sailing Club i Administrer velgere](poll_invite_delegates_group.png)
 
 For å se alle delegatene i en gruppe, åpne fanen **Medlemmer** og velg **Delegater** fra filtermenyen.

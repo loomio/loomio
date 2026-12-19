@@ -1,16 +1,16 @@
 ---
 title: Kiezers beheren
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
@@ -18,13 +18,13 @@ sections:
   reopen: f80ab5f17351d679
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
 generated:
   introduction: c777047a700c36f7
-  invite-people-to-vote-in-a-poll: 26dfaa085f6cdefc
+  invite-people-to-vote-in-a-poll: 386d02201d65cf37
   invite-guests-or-experts: 04d848b5a94de6af
   engage-people-while-a-poll-is-running: 79cb8744c9c90d7f
-  add-voters-to-the-poll: 55ea7ec94313fe9e
+  add-voters-to-the-poll: fcd922994f4568f7
   remove-people-from-the-poll: c5695e85a4ec593e
   remind-people-to-vote: 0462064a19968ed5
   view-notification-history: 13ef5bd23be750f7
@@ -32,7 +32,7 @@ generated:
   reopen: 3e422f4bef4daa9b
   choose-an-audience: 8a7060f9019262c0
   check-your-recipients: abbde30045f6b3bb
-  send-the-invitations: c57b84ebbe630dab
+  send-the-invitations: 9d7bd58823231334
 title_source: 10858faa0464257e
 title_generated: 287e0109694865f8
 ---
@@ -50,7 +50,7 @@ Gebruik **Kiezers beheren** om mensen stemrecht te geven en hen uit te nodigen o
 
 ## Nodig mensen uit om te stemmen
 
-Nadat je een peiling hebt gestart met **Alleen voor geselecteerde personen.**, wordt **Kiezers beheren** automatisch geopend. Je kunt het ook openen door bij de peiling **Kiezers beheren** te selecteren.
+Nadat je een peiling hebt gestart of gepland, wordt **Kiezers beheren** automatisch geopend, vooraf ingevuld met het standaard kiezerspubliek van het sjabloon: je groep (of thread), de [afgevaardigden](/en/user_manual/groups/delegated_voters) ervan, of leeg zodat je specifieke mensen kunt kiezen. Als je het venster sluit zonder kiezers toe te voegen, toont de peiling een bericht om **Kiezers beheren** opnieuw te openen en stemmen te geven. Je kunt het ook op elk moment openen door bij de peiling **Kiezers beheren** te selecteren.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ Gasten krijgen toegang tot deze peiling. Als de peiling in een thread staat, kun
 
 ### Verstuur de uitnodigingen
 
-Voeg een bericht toe waarin je uitlegt waarover je mensen vraagt een besluit te nemen en selecteer vervolgens **Uitnodigen**. Laat **Meldingen verzenden** aangevinkt om de mensen die je uitnodigt een melding te sturen, of vink dit uit om kiezers toe te voegen zonder een melding te versturen.
+Wanneer de eigen groep van je peiling (of thread, in een directe thread) is geselecteerd, staat **Geef ook stemmen aan mensen die later lid worden van deze groep** (of **van deze thread**) standaard aangevinkt, zodat toekomstige leden automatisch een stem ontvangen. Vink dit uit als je een vaste kiezerslijst wilt, bijvoorbeeld voor een verkiezing met een peildatum. Wanneer je afgevaardigden of individuele mensen uitnodigt, ontvangen nieuwe groepsleden niet automatisch een stem.
 
-Selecteer bij een geplande peiling **Kiezers toevoegen**. Mensen ontvangen hun uitnodiging wanneer het stemmen begint.
+Voeg een bericht toe waarin je uitlegt waarover je mensen vraagt een besluit te nemen en selecteer vervolgens **Uitnodigen**. Laat **Meldingen verzenden** aangevinkt om de mensen die je uitnodigt een melding te sturen, of vink dit uit om kiezers toe te voegen zonder een melding te versturen—bijvoorbeeld wanneer je [stemgewichten](/en/user_manual/polls/weighted_voting) wilt aanpassen voordat je kiezers een melding stuurt.
+
+Laat bij een geplande peiling (inclusief een geplande anonieme peiling) **Informeer kiezers wanneer de stembussen opengaan.** aangevinkt om kiezers automatisch op de openingstijd een melding te sturen, of vink dit uit om het stemmen stil te openen, en selecteer vervolgens **Kiezers toevoegen**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ Selecteer bij een geplande peiling **Kiezers toevoegen**. Mensen ontvangen hun u
 
 ### Voeg meer kiezers toe
 
-Je kunt **Kiezers beheren** op elk moment opnieuw openen om mensen toe te voegen, ook voordat een geplande peiling opengaat. Het venster toont ook de bestaande kiezers, met de laatst toegevoegde mensen bovenaan. Typ een naam om iemand te vinden of gebruik de paginaknoppen om een langere lijst te doorlopen.
+Je kunt **Kiezers beheren** op elk moment opnieuw openen om mensen toe te voegen, ook voordat een geplande peiling opengaat. Wanneer automatisch stemmen voor nieuwe leden is ingeschakeld, kun je dit hier ook uitschakelen, en bij geplande peilingen kun je wijzigen of kiezers een melding krijgen wanneer het stemmen opengaat. Het venster toont ook de bestaande kiezers, met de laatst toegevoegde mensen bovenaan. Typ een naam om iemand te vinden of gebruik de paginaknoppen om een langere lijst te doorlopen.
 
 <!-- translation-section: remove-people-from-the-poll -->
 

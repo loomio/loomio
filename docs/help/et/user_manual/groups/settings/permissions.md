@@ -5,7 +5,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: 5b1d5d85569829c6
@@ -13,12 +13,12 @@ generated:
   moderator: 4f06b95129d3513d
   member: ad0df88ab5d3796e
   comparing-roles: 05c19622d602e396
-  group-permissions: 330dcbc764557145
+  group-permissions: 1a07160c577dcdf2
   changing-roles: 3a1eeff3c16b681f
 title: Rollid ja õigused
 title_source: 17060310ffb1e91b
 title_generated: 803de3d0c994c051
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -82,7 +82,7 @@ Kasuta seadet **Kes saab liikmeid kutsuda ja taotlusi kinnitada**, et valida, ka
 Muud õigused määravad, kas liikmed saavad:
 
 - Kutsuda külalisi
-- Saata teadaandeid
+- Teavitada kõiki grupis lõimest või gruppi `@mentioning` abil mainides (hääletuse autorid saavad alati kutsuda ja teavitada hääletajaid enda alustatud hääletustes)
 - Luua alamgruppe
 - Alustada ja hallata arutelusid
 - Luua ja hallata silte

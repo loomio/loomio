@@ -1,22 +1,24 @@
 ---
 sections:
   introduction: bfe672c0f61b33dd
-  eligible-voters-and-votes-cast: 3da20b2702f969f3
-  different-vote-share-requirements: 0707fe507dfba2b9
+  eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
+  different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
+  exclude-from-votes-cast: c5ad27129c142f8e
 generated:
   introduction: 63423307d9ad1eab
-  eligible-voters-and-votes-cast: 3596517e8a93af5f
-  different-vote-share-requirements: 92d8f1b7544ceebf
+  eligible-voters-and-votes-cast: bbc008c3e93c4594
+  different-vote-share-requirements: 5b7b6f1e4c8e2aea
   detailed-example: 7ddc37405b08731a
+  exclude-from-votes-cast: 90090b49a242aebd
 title: Balsu īpatsvara prasības
 title_source: a654891ca817844e
 title_generated: b3e7c9d94d593c1d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,15 +35,25 @@ Priekšlikuma formā atlasi rediģēšanas ikonu blakus variantam.
 
 ## Balsstiesīgie balsotāji un nodotās balsis
 
-Procentu var aprēķināt, balstoties uz **Nodotajām balsīm** vai **Balsstiesīgajiem balsotājiem**.
+Procentu var aprēķināt, balstoties uz **Nodotajām balsīm** vai **Balsstiesīgajiem balsotājiem**, izmantojot vienu no četriem salīdzinājumiem: **Vismaz**, **Vairāk nekā**, **Ne vairāk kā** vai **Mazāk nekā**.
 
 **Balsstiesīgie balsotāji** ir visi, kuri var balsot priekšlikumā. **Nodotās balsis** ir tikai tās balsis, kas ir iesniegtas.
 
-Prasība par 75 procentu piekrišanu no balsstiesīgajiem balsotājiem tiek izpildīta tikai tad, ja šo variantu izvēlas vismaz 75 procenti no visiem balsstiesīgajiem balsotājiem.
+Prasība **Vismaz 75%** no balsstiesīgajiem balsotājiem tiek izpildīta tad, ja šo variantu izvēlas 75 procenti vai vairāk no visiem balsstiesīgajiem balsotājiem. Prasība **Vairāk nekā 50%** no nodotajām balsīm pieprasa stingri vairāk nekā pusi no iesniegtajām balsīm, tāpēc precīzs 50–50 sadalījums netiek apstiprināts.
 
-Prasība par 60 procentu piekrišanu no nodotajām balsīm tiek izpildīta, ja 60 procenti no iesniegtajām balsīm atbalsta šo variantu neatkarīgi no kopējās aktivitātes. Pievieno kvorumu, ja tavs process prasa arī minimālo līdzdalības līmeni.
+Prasība, kas balstīta uz nodotajām balsīm, izvērtē tikai iesniegtās balsis neatkarīgi no kopējās aktivitātes. Pievieno [kvorumu](/en/user_manual/polls/quorum/), ja tavs process prasa arī minimālo līdzdalības līmeni.
 
 Izmantojot [svērto balsošanu](/en/user_manual/polls/weighted_voting), abās bāzēs tiek izmantots balss svars. **Nodotais balss svars** salīdzina varianta svērto kopsummu ar visu nodoto balss svaru. **Balsstiesīgais balss svars** salīdzina to ar visu balsstiesīgo balsotāju svaru, ieskaitot cilvēkus, kuri nav balsojuši. Piemēram, viens balsotājs ar 70 no 100 balsstiesīgā balss svara var izpildīt 60 procentu piekrišanas prasību, kas balstīta uz balsstiesīgo balss svaru.
+
+<!-- translation-section: exclude-from-votes-cast -->
+
+## Varianta izslēgšana no nodotajām balsīm
+
+Atzīmē **Izslēgt no nodotajām balsīm** pie atbildes varianta — visbiežāk **Atturos** —, ja tavi noteikumi ieskaita atturēšanos līdzdalībā un kvorumā, bet neiekļauj to nodoto balsu procentuālajā aprēķinā.
+
+Piemēram, priekšlikumā ar variantiem **Jā**, **Nē** un **Atturos**, izslēdzot **Atturos** no nodotajām balsīm un iestatot **Jā** uz **Vairāk nekā 50% no nodotajām balsīm**, priekšlikums tiek pieņemts vienmēr, kad vairāk cilvēku balso **Jā** nekā **Nē**, neatkarīgi no tā, cik daudzi izvēlas **Atturos**. Ikviens, kurš balso **Atturos**, joprojām tiek ieskaitīts līdzdalībā un kvorumā.
+
+No nodotajām balsīm izslēgtu variantu nevar pārbaudīt attiecībā pret bāzi **Nodotās balsis** (vai **Nodotais balss svars**), taču to joprojām var pārbaudīt attiecībā pret bāzi **Balsstiesīgie balsotāji** (vai **Balsstiesīgais balss svars**).
 
 <!-- translation-section: different-vote-share-requirements -->
 
@@ -53,7 +65,7 @@ Priekšlikumam var būt prasības vairāk nekā vienam variantam. Piemēram:
 - Atturēšanās nedrīkst pārsniegt 30 procentus no nodotajām balsīm.
 - Bloķēšana nedrīkst pārsniegt 0 procentus no nodotajām balsīm.
 
-Varianta iestatīšana uz **Ne vairāk kā 0%** ir izplatīta prakse. Tas nozīmē, ka priekšlikums nevar tikt apstiprināts, ja kāds izvēlas šo variantu. Izmanto to variantam **Bloķēju**, lai viens bloķējums apturētu priekšlikumu.
+Varianta iestatīšana uz **Ne vairāk kā 0%** ir izplatīta prakse. Tas nozīmē, ka priekšlikums nevar tikt apstiprināts, ja kāds izvēlas šo variantu. Izmanto to variantam **Bloķēju**, lai viens bloķējums apturētu priekšlikumu. Iebūvētā veidne **Vairākums** izmanto **Vairāk nekā 50% no Nodotajām balsīm** variantam **Jā**.
 
 Izmantojot svērto balsošanu, 0 procentu prasību pārsniedz tikai bloķējums ar pozitīvu balss svaru. Bloķējums ar svaru `0` rezultātam svaru nepievieno.
 

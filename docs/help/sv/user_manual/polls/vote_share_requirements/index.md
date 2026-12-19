@@ -1,24 +1,27 @@
 ---
 sections:
   introduction: bfe672c0f61b33dd
-  eligible-voters-and-votes-cast: 3da20b2702f969f3
-  different-vote-share-requirements: 0707fe507dfba2b9
+  eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
+  different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
+  exclude-from-votes-cast: c5ad27129c142f8e
 generated:
   introduction: aa9bfeaff841efe0
-  eligible-voters-and-votes-cast: 17ece59894e70b00
-  different-vote-share-requirements: c587570e6f975997
+  eligible-voters-and-votes-cast: 8f464816dc2371e5
+  different-vote-share-requirements: 83a4c4f558b9a999
   detailed-example: deb0c0acc1ffa973
+  exclude-from-votes-cast: a8a054173d5b6f87
 title: Krav på röstandel
 title_source: a654891ca817844e
 title_generated: 99455ba4a6a229de
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
+  eligible-voters-and-votes-cast: use "kvorum" instead of "quorum" for "quorum"
 ---
 
 <!-- translation-section: introduction -->
@@ -35,15 +38,25 @@ Välj redigeringsikonen bredvid ett alternativ i förslagsformuläret.
 
 ## Röstberättigade och avgivna röster
 
-Procentandelen kan baseras på antingen **Avgivna röster** eller **röstberättigade**.
+Procentandelen kan baseras på antingen **Avgivna röster** eller **röstberättigade**, med en av fyra jämförelser: **Minst**, **Mer än**, **Inte mer än** eller **Mindre än**.
 
 **röstberättigade** avser alla som kan rösta om förslaget. **Avgivna röster** avser bara de röster som har lämnats in.
 
-Ett krav på att 75 procent av de röstberättigade håller med uppfylls bara när minst 75 procent av alla röstberättigade väljer det alternativet.
+Ett krav på **Minst 75 %** av de röstberättigade uppfylls när 75 procent eller fler av alla röstberättigade väljer det alternativet. Ett krav på **Mer än 50 %** av avgivna röster kräver strikt mer än hälften av de inlämnade rösterna, så en exakt 50–50-fördelning uppfyller inte kravet.
 
-Ett krav på att 60 procent av de avgivna rösterna stöder alternativet uppfylls när 60 procent av de inlämnade rösterna stöder det, oavsett det totala valdeltagandet. Lägg till ett kvorum om din process också kräver en lägsta nivå av deltagande.
+Ett krav baserat på avgivna röster utvärderar bara inlämnade röster, oavsett det totala valdeltagandet. Lägg till ett [kvorum](/en/user_manual/polls/quorum/) när din process också kräver en lägsta nivå av deltagande.
 
 Med [viktad röstning](/en/user_manual/polls/weighted_voting) används röstvikter för båda beräkningsgrunderna. **Avgiven röstvikt** jämför ett alternativs sammanlagda röstvikt med all avgiven röstvikt. **Röstberättigades röstvikt** jämför den med alla röstberättigades sammanlagda röstvikt, inklusive personer som inte har röstat. Till exempel kan en väljare med 70 av de röstberättigades totalt 100 i röstvikt uppfylla ett krav på 60 procents stöd baserat på de röstberättigades röstvikt.
+
+<!-- translation-section: exclude-from-votes-cast -->
+
+## Undanta ett alternativ från avgivna röster
+
+Markera **Undanta från avgivna röster** på ett svarsalternativ – oftast **Avstå** – när dina regler räknar avståenden till deltagande och kvorum, men lämnar dem utanför procentandelen avgivna röster.
+
+Till exempel, i ett förslag med **Ja**, **Nej** och **Avstå**, innebär det att om du undantar **Avstå** från avgivna röster och ställer in **Ja** på **Mer än 50 % av Avgivna röster** godkänns förslaget när fler röstar **Ja** än **Nej**, oavsett hur många som väljer **Avstå**. Alla som röstar **Avstå** räknas fortfarande in i deltagandet och kvorum.
+
+Ett alternativ som undantas från avgivna röster kan inte självt kontrolleras mot **Avgivna röster** (eller **Avgiven röstvikt**), men det kan fortfarande kontrolleras mot **röstberättigade** (eller **Röstberättigades röstvikt**).
 
 <!-- translation-section: different-vote-share-requirements -->
 
@@ -55,7 +68,7 @@ Ett förslag kan ha krav på fler än ett alternativ. Till exempel:
 - Högst 30 procent av de avgivna rösterna får vara avståenden.
 - Veto får utgöra högst 0 procent av de avgivna rösterna.
 
-Det är vanligt att ställa in ett alternativ på **Högst 0 %**. Det innebär att förslaget inte kan godkännas om någon väljer det alternativet. Använd inställningen för **Blockera** så att ett enda veto stoppar förslaget.
+Det är vanligt att ställa in ett alternativ på **Inte mer än 0 %**. Det innebär att förslaget inte kan godkännas om någon väljer det alternativet. Använd inställningen för **Blockera** så att ett enda veto stoppar förslaget. Den inbyggda mallen **Majoritet** använder **Mer än 50 % av Avgivna röster** på **Ja**.
 
 Med viktad röstning överskrider bara ett veto med positiv röstvikt ett krav på 0 procent. Ett veto med röstvikten `0` tillför ingen röstvikt till resultatet.
 

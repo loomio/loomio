@@ -41,6 +41,8 @@ test('orientation_proposal', async ({ page, manual: screenshot }) => {
 test('group_example', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_group?manual_desc=1');
   await expect(page.locator('.group-page__name')).toContainText(content.group.name);
+  await expect(page.locator('.topic-preview').first()).toBeVisible();
+  await page.waitForLoadState('networkidle');
   await screenshot.captureRegion('overview/group_example', [
     '.group-page .v-img',
     '.group-page__name',

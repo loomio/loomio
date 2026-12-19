@@ -5,7 +5,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: e7d94076a4420fd0
@@ -13,12 +13,12 @@ generated:
   moderator: 14b18631f8ac5367
   member: 80aa387b6293983e
   comparing-roles: 7e7c8485e52cb262
-  group-permissions: bf4d6a9cb0b964d6
+  group-permissions: 2291eedbb5b21ed4
   changing-roles: f1c88b8f796e5160
 title: Vaidmenys ir leidimai
 title_source: 17060310ffb1e91b
 title_generated: 72130f6079099614
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -82,7 +82,7 @@ Naudok nustatymą **Kas gali kviesti narius ir tvirtinti prašymus**, kad pasiri
 Kiti leidimai nustato, ar nariai gali:
 
 - Kviesti svečių
-- Siųsti pranešimus
+- Pranešti visiems grupėje apie giją arba paminint grupę su `@mentioning` (apklausų autoriai visada gali kviesti balsuotojus ir jiems pranešti apie savo pradėtas apklausas)
 - Kurti pogrupius
 - Pradėti ir valdyti diskusijas
 - Kurti ir valdyti žymas

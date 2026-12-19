@@ -5,7 +5,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: af03055d2e8fb737
@@ -13,12 +13,12 @@ generated:
   moderator: 875b55bab0209d65
   member: d3d69d4784ef0b91
   comparing-roles: 6403178f0d43d9a0
-  group-permissions: 1006e5719784add5
+  group-permissions: 0b4dd70a08221b58
   changing-roles: 9195b5e2271403e0
 title: Roller og rettigheder
 title_source: 17060310ffb1e91b
 title_generated: e843f5a3aaa4f283
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -82,7 +82,7 @@ Brug **Hvem kan invitere medlemmer og godkende anmodninger** til at vælge, om i
 Andre rettigheder styrer, om medlemmer kan:
 
 - Invitere gæster
-- Sende meddelelser
+- Give alle i gruppen besked om en tråd eller ved `@mentioning` af gruppen (oprettere af en afstemning kan altid invitere og give vælgere besked om afstemninger, de selv starter)
 - Oprette undergrupper
 - Starte og administrere diskussioner
 - Oprette og administrere tags

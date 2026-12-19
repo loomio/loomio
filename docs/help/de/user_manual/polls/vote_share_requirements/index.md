@@ -1,20 +1,22 @@
 ---
 title: Stimmenanteilsanforderungen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: bfe672c0f61b33dd
-  eligible-voters-and-votes-cast: 3da20b2702f969f3
-  different-vote-share-requirements: 0707fe507dfba2b9
+  eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
+  different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
+  exclude-from-votes-cast: c5ad27129c142f8e
 generated:
   introduction: 67c7bdab669646b8
-  eligible-voters-and-votes-cast: 3c34ce41a4ab263a
-  different-vote-share-requirements: c538f5f81f95e83f
+  eligible-voters-and-votes-cast: 9535e64ef16f18b4
+  different-vote-share-requirements: 5fad6458d05d2f91
   detailed-example: f9d8d0da95a0755a
+  exclude-from-votes-cast: e7644dec3077ef72
 title_source: a654891ca817844e
 title_generated: 35ba3ce6df488414
 ---
@@ -33,15 +35,25 @@ Wähle im Vorschlagsformular das Bearbeitungssymbol neben einer Option.
 
 ## Wahlberechtigte und abgegebene Stimmen
 
-Der Prozentsatz kann sich entweder auf **Abgegebene Stimmen** oder auf **Wahlberechtigte** beziehen.
+Der Prozentsatz kann sich entweder auf **Abgegebene Stimmen** oder auf **Wahlberechtigte** beziehen, mit einem von vier Vergleichen: **Mindestens**, **Mehr als**, **Nicht mehr als** oder **Weniger als**.
 
 **Wahlberechtigte** bezeichnet alle Personen, die über den Vorschlag abstimmen können. **Abgegebene Stimmen** bezeichnet nur die Stimmen, die bereits abgegeben wurden.
 
-Eine Anforderung von 75 Prozent Zustimmung der Wahlberechtigten ist nur erfüllt, wenn mindestens 75 Prozent aller Wahlberechtigten für diese Option stimmen.
+Eine Anforderung von **Mindestens 75 %** der Wahlberechtigten ist erfüllt, wenn 75 Prozent oder mehr aller Wahlberechtigten diese Option wählen. Eine Anforderung von **Mehr als 50 %** der abgegebenen Stimmen erfordert streng mehr als die Hälfte der abgegebenen Stimmen, sodass ein genaues Verhältnis von 50 zu 50 nicht ausreicht.
 
-Eine Anforderung von 60 Prozent Zustimmung der abgegebenen Stimmen ist erfüllt, wenn 60 Prozent der abgegebenen Stimmen die Option unterstützen, unabhängig von der Gesamtbeteiligung. Füge ein Quorum hinzu, wenn dein Verfahren auch eine Mindestbeteiligung voraussetzt.
+Eine Anforderung auf Basis der abgegebenen Stimmen wertet nur abgegebene Stimmen aus, unabhängig von der Gesamtbeteiligung. Füge ein [Quorum](/en/user_manual/polls/quorum/) hinzu, wenn dein Verfahren auch eine Mindestbeteiligung voraussetzt.
 
-Bei der [gewichteten Abstimmung](/en/user_manual/polls/weighted_voting) verwenden beide Bezugsgrößen Stimmgewichte. **Abgegebenes Stimmgewicht** setzt die Summe der Stimmgewichte für die Option ins Verhältnis zum gesamten abgegebenen Stimmgewicht. **Stimmgewicht der Stimmberechtigten** setzt das Stimmgewicht der Abstimmenden, die die Option wählen, ins Verhältnis zum Stimmgewicht aller Wahlberechtigten, einschließlich der Personen, die noch nicht abgestimmt haben. Beispielsweise kann eine Person mit 70 von insgesamt 100 wahlberechtigten Stimmgewichtseinheiten eine Anforderung von 60 Prozent Zustimmung auf Basis des wahlberechtigten Stimmgewichts erfüllen.
+Bei der [gewichteten Abstimmung](/en/user_manual/polls/weighted_voting) verwenden beide Bezugsgrößen Stimmgewichte. **Abgegebenes Stimmgewicht** vergleicht die gewichtete Gesamtzahl einer Option mit dem gesamten abgegebenen Stimmgewicht. **Stimmgewicht der Stimmberechtigten** vergleicht sie mit dem Stimmgewicht aller Wahlberechtigten, einschließlich der Personen, die noch nicht abgestimmt haben. Beispielsweise kann eine abstimmende Person mit 70 von 100 wahlberechtigten Stimmgewichtseinheiten eine Anforderung von 60 Prozent Zustimmung auf Basis des Stimmgewichts der Stimmberechtigten erfüllen.
+
+<!-- translation-section: exclude-from-votes-cast -->
+
+## Eine Option von abgegebenen Stimmen ausschließen
+
+Aktiviere **Von abgegebenen Stimmen ausschließen** bei einer Antwortoption – meist bei **Enthaltung** –, wenn deine Regeln Enthaltungen bei der Beteiligung und beim Quorum mitzählen, sie aber beim Prozentsatz der abgegebenen Stimmen unberücksichtigt lassen.
+
+Beispiel: Bei einem Vorschlag mit **Ja**, **Nein** und **Enthaltung** bedeutet der Ausschluss von **Enthaltung** von den abgegebenen Stimmen und die Einstellung **Mehr als 50 % der abgegebenen Stimmen** für **Ja**, dass der Vorschlag immer dann angenommen wird, wenn mehr Personen für **Ja** als für **Nein** stimmen, unabhängig davon, wie viele **Enthaltung** wählen. Wer mit **Enthaltung** stimmt, zählt weiterhin für die Beteiligung und das Quorum.
+
+Eine von abgegebenen Stimmen ausgeschlossene Option kann selbst nicht gegen **Abgegebene Stimmen** (oder **Abgegebenes Stimmgewicht**) geprüft werden, wohl aber gegen **Wahlberechtigte** (oder **Stimmgewicht der Stimmberechtigten**).
 
 <!-- translation-section: different-vote-share-requirements -->
 
@@ -50,10 +62,10 @@ Bei der [gewichteten Abstimmung](/en/user_manual/polls/weighted_voting) verwende
 Ein Vorschlag kann Anforderungen für mehrere Optionen haben. Zum Beispiel:
 
 - Zustimmung muss mindestens 75 Prozent der Wahlberechtigten erreichen.
-- Enthaltung darf höchstens 30 Prozent der abgegebenen Stimmen ausmachen.
-- Veto darf höchstens 0 Prozent der abgegebenen Stimmen ausmachen.
+- Enthaltung darf nicht mehr als 30 Prozent der abgegebenen Stimmen ausmachen.
+- Veto darf nicht mehr als 0 Prozent der abgegebenen Stimmen ausmachen.
 
-Eine Option auf **Höchstens 0%** zu setzen, ist eine gängige Vorgehensweise. Das bedeutet, dass der Vorschlag nicht angenommen werden kann, wenn jemand diese Option auswählt. Verwende diese Einstellung für **Veto**, damit ein einziges Veto den Vorschlag stoppt.
+Eine Option auf **Nicht mehr als 0 %** zu setzen, ist eine gängige Vorgehensweise. Das bedeutet, dass der Vorschlag nicht angenommen werden kann, wenn jemand diese Option auswählt. Verwende diese Einstellung für **Veto**, damit ein einziges Veto den Vorschlag stoppt. Die integrierte Vorlage **Mehrheitlich** verwendet **Mehr als 50 % der abgegebenen Stimmen** für **Ja**.
 
 Bei gewichteter Abstimmung überschreitet nur ein Veto mit einem positiven Stimmgewicht eine Anforderung von 0 Prozent. Ein Veto mit dem Stimmgewicht `0` fügt dem Ergebnis kein Stimmgewicht hinzu.
 

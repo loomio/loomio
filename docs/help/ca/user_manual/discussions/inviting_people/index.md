@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,17 +14,17 @@ generated:
   choose-an-audience: d958ae1f1a0cb517
   check-your-recipients: 2db6c7a520066a58
   invite-by-name-or-email: f1e7daef93f3f8e3
-  guest-access: 4bfa13fe148a2209
+  guest-access: ddca8ff1cddaaa1b
   send-invitations-and-notifications: 7f854943ffb2aecc
   manage-thread-members: af8057a5969d321a
 title: Convidar gent
 title_source: b926eb8921d85971
 title_generated: e981c5a47d33aae8
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -94,7 +94,7 @@ Escriu el nom d'una persona i selecciona-la de la llista, o introdueix una adre�
 
 Els convidats poden llegir el fil, inclosos els comentaris anteriors, i publicar comentaris i respostes. Convidar algú a un fil no el converteix en membre del grup ni li dona accés a altres discussions privades del grup.
 
-Els convidats poden votar en les enquestes configurades amb **Qualsevol persona del fil**. Per a les enquestes configurades amb **Només persones seleccionades**, afegeix-los per separat a través de [Gestiona els votants](/en/user_manual/polls/manage_voters).
+Els convidats reben un vot automàticament en les enquestes obertes configurades per atorgar vots als nous membres del fil. Per a les altres enquestes, afegeix-los per separat a través de [Gestiona els votants](/en/user_manual/polls/manage_voters).
 
 Els admins del grup poden convidar convidats quan el pla del grup permet l'accés de convidats. Els membres del grup també poden convidar convidats si el grup ho permet. Consulta [Permisos del grup](/en/user_manual/groups/settings/permissions).
 

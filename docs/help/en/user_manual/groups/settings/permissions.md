@@ -55,7 +55,7 @@ Use **Who can invite members and approve requests** to choose whether invitation
 Other permissions control whether members can:
 
 - Invite guests
-- Send announcements
+- Notify everyone in the group about a thread or by `@mentioning` the group (poll authors can always invite and notify voters on polls they start)
 - Create subgroups
 - Start and manage discussions
 - Create and manage tags

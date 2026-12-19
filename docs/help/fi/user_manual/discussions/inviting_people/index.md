@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: 1cbfb76de4585b34
   check-your-recipients: e490bb83efc667db
   invite-by-name-or-email: 64f9b47081265779
-  guest-access: c77d5080078d68dc
+  guest-access: e76267af5e60e48e
   send-invitations-and-notifications: 0a9f9929d0f8fa00
   manage-thread-members: b9ba250a9628a6e9
 title: Ihmisten kutsuminen
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: 0f5c8e72764c2a0a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ Kirjoita henkilön nimi ja valitse hänet luettelosta tai anna sähköpostiosoit
 
 Vieraat voivat lukea ketjun aiempine kommentteineen sekä lisätä kommentteja ja vastauksia. Henkilön kutsuminen ketjuun ei tee hänestä ryhmän jäsentä eikä anna hänelle pääsyä ryhmän muihin yksityisiin keskusteluihin.
 
-Vieraat voivat äänestää kyselyissä, joiden asetuksena on **Kuka tahansa ketjussa**. Jos kyselyn asetuksena on **Vain valitut henkilöt**, lisää heidät erikseen [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters) -toiminnolla.
+Vieraat saavat automaattisesti äänen avoimissa kyselyissä, jotka on määritetty antamaan ääni uusille ketjun jäsenille. Lisää heidät muihin kyselyihin erikseen [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters) -toiminnolla.
 
 Ryhmän ylläpitäjät voivat kutsua vieraita, kun ryhmän tilaus sallii vieraiden pääsyn. Myös ryhmän jäsenet voivat kutsua vieraita, jos ryhmä sallii sen. Katso [Ryhmän käyttöoikeudet](/en/user_manual/groups/settings/permissions).
 

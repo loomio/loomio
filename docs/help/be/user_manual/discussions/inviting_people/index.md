@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: 541b73141d5ecccb
   check-your-recipients: 24e35c87b4ddbb3e
   invite-by-name-or-email: d3921a98c0a614fe
-  guest-access: ce6086820d143e78
+  guest-access: 9ecb58c2d4c95e7d
   send-invitations-and-notifications: 3f60c4c9f30e43ee
   manage-thread-members: ebc5a2f8718b2bde
 title: Запрашэнне людзей
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: 2dac44685c0fc76a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 Госці могуць чытаць тэму, у тым ліку папярэднія каментарыі, і дадаваць каментарыі і адказы. Запрашэнне ў тэму не далучае чалавека да групы і не дае доступу да іншых прыватных абмеркаванняў групы.
 
-Госці могуць галасаваць у апытаннях з наладай **Усе ўдзельнікі трэда**. Для апытанняў з наладай **Толькі выбраныя людзі** дадайце іх асобна праз [Кіраванне выбаршчыкамі](/en/user_manual/polls/manage_voters).
+Госці аўтаматычна атрымліваюць голас у адкрытых апытаннях, наладжаных на выдачу галасоў новым удзельнікам тэмы. Для іншых апытанняў дадайце іх асобна праз [Кіраванне выбаршчыкамі](/en/user_manual/polls/manage_voters).
 
 Адміністратары групы могуць запрашаць гасцей, калі тарыфны план групы падтрымлівае гасцявы доступ. Удзельнікі групы таксама могуць запрашаць гасцей, калі група гэта дазваляе. Глядзіце [Дазволы групы](/en/user_manual/groups/settings/permissions).
 

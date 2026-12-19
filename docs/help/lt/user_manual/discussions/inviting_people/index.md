@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,17 +14,17 @@ generated:
   choose-an-audience: da3ddcd5933646ff
   check-your-recipients: a0ff5ac5824d9968
   invite-by-name-or-email: dd3dd9a17ef2017b
-  guest-access: 5840a83d96ce4e55
+  guest-access: 633767d6b0312736
   send-invitations-and-notifications: 3f629455c091d4af
   manage-thread-members: a3e6243df62ea56b
 title: Žmonių kvietimas
 title_source: b926eb8921d85971
 title_generated: 3ff77502a7320a9c
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -94,7 +94,7 @@ Kai pasirenki grupę ar kanalą, patikrink gavėjų skaičių po lauku. Pasirink
 
 Svečiai gali skaityti giją, įskaitant ankstesnius komentarus, ir rašyti komentarus bei atsakymus. Žmogaus pakvietimas į giją nepadaro jo grupės nariu ir nesuteikia prieigos prie kitų privačių grupės diskusijų.
 
-Svečiai gali balsuoti apklausose, kuriose nustatyta **Bet kas gijoje**. Apklausose, kuriose nustatyta **Tik pasirinkti žmonės**, pridėk juos atskirai per [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
+Svečiai automatiškai gauna balsą atvirose apklausose, kuriose nustatyta suteikti balsus naujiems gijos nariams. Į kitas apklausas pridėk juos atskirai per [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
 
 Grupės administratoriai gali kviesti svečius, kai grupės planas palaiko svečių prieigą. Grupės nariai taip pat gali kviesti svečius, jei grupė tai leidžia. Žr. [Grupės leidimai](/en/user_manual/groups/settings/permissions).
 

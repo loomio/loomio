@@ -2,12 +2,12 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
-  who-can-vote: c9cb72fec8cea6aa
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
+  who-can-vote: ed1f0dd8bef42c67
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -25,12 +25,12 @@ sections:
 generated:
   introduction: 9f2decf1c2a717cb
   setting-up-a-proposal-or-poll: 0dd791ed5557dab3
-  proposal-and-poll-templates: adbeb6132167eaf1
+  proposal-and-poll-templates: 58773937ee025e43
   add-content: e53e97bb51a71e61
   voting-options: 7b5c09fa1ab23f2a
-  edit-voting-options: b5332f6c7ce5904e
-  opening-time: '00628a75c20ac89d'
-  who-can-vote: b45d91b67878c282
+  edit-voting-options: e9ff14303f56efa3
+  opening-time: e517791f7875fbbf
+  who-can-vote: ff77fd056d1fdbbb
   more-settings: 7f681f2b4b02878d
   reminder: 8ccd1dca93f4f64e
   anonymous-voting: fda8c02620c0188e
@@ -50,8 +50,8 @@ title_source: 74a883a037bc227f
 title_generated: e3cb9a92bc7a8184
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -71,7 +71,7 @@ Sukonfigūruok, kaip veikia pasiūlymas ar apklausa, kas gali balsuoti ir kaip r
 
 Pasirink pasiūlymo arba apklausos šabloną, kurį nori naudoti.
 
-![Pasiūlymo forma nuo pavadinimo ir išsamios informacijos iki balsavimo parinkčių, trukmės, kas gali balsuoti ir sutraukto skydelio „Daugiau nustatymų“](proposal_new.png)
+![Pasiūlymo forma nuo pavadinimo ir išsamios informacijos iki balsavimo parinkčių, trukmės ir sutraukto skydelio „Daugiau nustatymų“](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Pasirink pieštuko piktogramą šalia balsavimo parinkties, kad ją redaguotum:
 - **Piktograma:** Parinkties piktograma, pavyzdžiui, nykštys aukštyn, nykštys žemyn, susilaikymas arba blokavimas.
 - **Reikšmė:** Sakinys, paaiškinantis, ką reiškia pasirinkti šią parinktį.
 - **Priežasties raginimas:** Klausimas, raginantis balsuotojus paaiškinti savo pasirinkimą.
+- **Balsų dalies reikalavimas** ir **Neįtraukti į atiduotus balsus:** Prieinama pasiūlymuose, kad galėtum nustatyti priėmimo / atmetimo ribas arba neįtraukti tokios parinkties kaip **Susilaikau** į atiduotus balsus. Žr. [Balsų dalies reikalavimai](/en/user_manual/polls/vote_share_requirements/).
 
 ![Dialogo langas „Redaguoti balsavimo parinktį“, kuriame rodomi Parinkties pavadinimas, Piktograma, Reikšmė ir Priežasties raginimas](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Pasirink pieštuko piktogramą šalia balsavimo parinkties, kad ją redaguotum:
 
 Pagal numatytuosius nustatymus balsavimas prasideda iškart pradėjus apklausą. Kad suplanuotum jį vėlesniam laikui, nuimk žymėjimą nuo **Balsavimas prasideda iškart** ir pasirink pradžios datą bei laiką.
 
-Planavimas leidžia suteikti žmonėms laiko padiskutuoti prieš prasidedant balsavimui arba iš anksto paruošti apklausas ir pridėti balsuotojus. Žmonės gali matyti suplanuotą apklausą dar prieš jai prasidedant, bet balsuoti gali tik atėjus pradžios laikui. Balsuotojai gauna pranešimą tada, kai balsavimas prasideda, o ne tada, kai juos pridedi.
+Planavimas leidžia suteikti žmonėms laiko padiskutuoti prieš prasidedant balsavimui arba iš anksto paruošti apklausas ir pridėti balsuotojus. Žmonės gali matyti suplanuotą apklausą dar prieš jai prasidedant, bet balsuoti gali tik atėjus pradžios laikui. Gali pasirinkti, ar balsuotojams pranešti prasidėjus balsavimui, skiltyje [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
 
 Kad suplanuotą apklausą atidarytum anksčiau, pasirink **Redaguoti apklausą**, pažymėk **Balsavimas prasideda iškart** ir išsaugok.
 
-- **Pranešti balsuotojams, kai apklausa atidaroma:** Pažymėta pagal numatytuosius nustatymus, kad visi balsuotojai gautų pranešimą prasidėjus balsavimui. Nuimk šį žymėjimą, kad atidarytum balsavimą be pranešimų siuntimo.
 - **Pabaigos data ir laikas:** Pasirink, kada balsavimas uždaromas. Palik pakankamai laiko žmonėms balsuoti – pavyzdžiui, uždaryk prieš susitikimą arba venk savaitgalių, kad priminimai atkeliautų tinkamu metu. Kol apklausa atidaryta, gali ją uždaryti anksčiau arba pratęsti jos pabaigos laiką.
 
 <!-- translation-section: who-can-vote -->
 
 ### Kas gali balsuoti?
 
-Pasirink, kas gali balsuoti apklausoje:
+Pradėjus arba suplanavus apklausą, automatiškai atsidaro **Tvarkyti balsuotojus**, kad galėtum išduoti balsus ir pasirinktinai pranešti balsuotojams. Gavėjų laukas iš anksto užpildomas numatytąja šablono balsuotojų auditorija – **Visi grupėje** (arba **Visi gijoje** tiesioginėje gijoje), **Delegatai** arba paliekamas tuščias parinkčiai **Tik pasirinkti žmonės**.
 
-- **Bet kas grupėje** (arba **Bet kas gijoje**): Balsuoti gali visi, turintys prieigą prie apklausos, įskaitant vėliau prisijungusius žmones.
-- **Tik pasirinkti žmonės:** Balsuoti gali tik tavo pridėti žmonės. Naudok šią parinktį, kai balsuoti turėtų tik dalis narių, pavyzdžiui, valdyba ar komitetas.
-
-Pradėjus apklausą **Tik pasirinkti žmonės**, atsidaro **Tvarkyti balsuotojus**, kad galėtum pridėti balsuotojų. Balsuotojus gali pridėti arba pašalinti ir vėliau. Žr. [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
+Prieš kviečiant gali pakoreguoti, kas gauna balsą, pasirinkti, ar nauji grupės ar gijos nariai automatiškai gauna balsą kviečiant savo grupę ar giją, ir vėliau pridėti arba pašalinti balsuotojų. Žr. [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

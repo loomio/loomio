@@ -2,12 +2,12 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
-  who-can-vote: c9cb72fec8cea6aa
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
+  who-can-vote: ed1f0dd8bef42c67
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -25,12 +25,12 @@ sections:
 generated:
   introduction: a891117c5550b862
   setting-up-a-proposal-or-poll: bbd5fdef9cff44f1
-  proposal-and-poll-templates: 0236eef59b3e4084
+  proposal-and-poll-templates: 3957c1ace16c8d48
   add-content: 7817f8e05b088f55
   voting-options: bc07439e3b6e0808
-  edit-voting-options: 385b12bfb42eca45
-  opening-time: 9b32dc4d813a6a59
-  who-can-vote: f50e5805aa99db5a
+  edit-voting-options: 3b035501f8122940
+  opening-time: 34c9c74de2201f78
+  who-can-vote: a03e5c7ae199cb28
   more-settings: 9df3c1847e320c11
   reminder: a64bee04336946f9
   anonymous-voting: 2cd66a71ab578c21
@@ -50,8 +50,8 @@ title_source: 74a883a037bc227f
 title_generated: 32797c3505790a86
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -71,7 +71,7 @@ Configura com funciona una proposta o una enquesta, qui pot votar i com es mostr
 
 Tria la plantilla de proposta o d'enquesta que vols fer servir.
 
-![El formulari de proposta, des del títol i els detalls fins a les opcions de vot, la durada, qui pot votar i el panell Més configuracions plegat](proposal_new.png)
+![El formulari de proposta, des del títol i els detalls fins a les opcions de vot, la durada i el panell Més configuracions plegat](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Selecciona la icona del llapis al costat d'una opció de vot per editar-la:
 - **Icona:** Una icona per a l'opció, com ara un polze amunt, un polze avall, abstenció o bloqueig.
 - **Significat:** Una frase que explica què significa triar aquesta opció.
 - **Pregunta sobre el motiu:** Una pregunta que demana als votants que expliquin la seva tria.
+- **Requisit de quota de vot** i **Exclou dels vots emesos:** Disponibles a les propostes per definir llindars d'aprovació o rebuig, o per excloure una opció com ara **Abstenció** dels vots emesos. Consulta [Requisits de quota de vot](/en/user_manual/polls/vote_share_requirements/).
 
 ![El quadre de diàleg Edita l'opció de vot que mostra Nom de l'opció, Icona, Significat i Pregunta sobre el motiu](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Selecciona la icona del llapis al costat d'una opció de vot per editar-la:
 
 Per defecte, la votació s'obre immediatament quan inicies l'enquesta. Per programar-la per a més endavant, desmarca **La votació s'obre immediatament** i tria una data i una hora d'obertura.
 
-Programar la votació et permet donar temps a les persones per discutir abans que s'obri, o preparar enquestes i afegir-hi votants amb antelació. Les persones poden veure una enquesta programada abans que s'obri, però no poden votar fins a l'hora d'obertura. Els votants reben una notificació quan s'obre la votació, en lloc de rebre-la quan els afegeixes.
+Programar la votació et permet donar temps a les persones per discutir abans que s'obri, o preparar enquestes i afegir-hi votants amb antelació. Les persones poden veure una enquesta programada abans que s'obri, però no poden votar fins a l'hora d'obertura. Pots triar si els votants reben una notificació quan s'obre la votació a [Gestiona els votants](/en/user_manual/polls/manage_voters).
 
 Per obrir una enquesta programada abans d'hora, selecciona **Edita l'enquesta**, marca **La votació s'obre immediatament** i desa els canvis.
 
-- **Notifica els votants quan s'obri l'enquesta:** Aquesta opció està marcada per defecte perquè tots els votants rebin una notificació quan s'obri la votació. Desmarca-la per obrir la votació sense enviar notificacions.
 - **Data i hora de tancament:** Tria quan es tanca la votació. Deixa prou temps perquè les persones puguin votar; per exemple, fixa el tancament abans d'una reunió o evita els caps de setmana perquè els recordatoris arribin en un moment útil. Pots tancar una enquesta abans d'hora o prorrogar-ne l'hora de tancament mentre estigui oberta.
 
 <!-- translation-section: who-can-vote -->
 
 ### Qui pot votar?
 
-Tria qui pot votar a l'enquesta:
+Després d'iniciar o programar una enquesta, s'obre automàticament **Gestiona els votants** perquè puguis assignar vots i, opcionalment, notificar els votants. El camp de destinataris apareix preomplert amb l'audiència de votants per defecte de la plantilla: **Tothom del grup** (o **Tothom que sigui part del fil** en un fil directe), **Delegats**, o buit per a **Només persones seleccionades**.
 
-- **Qualsevol persona del grup** (o **Qualsevol persona del fil**): Totes les persones amb accés a l'enquesta poden votar, incloses les que s'hi incorporin més endavant.
-- **Només persones seleccionades:** Només poden votar les persones que afegeixis. Fes servir aquesta opció quan només hagin de votar alguns membres, com ara una junta o un comitè.
-
-Després d'iniciar una enquesta amb **Només persones seleccionades**, s'obre **Gestiona els votants** perquè puguis afegir-hi votants. Més endavant pots afegir o eliminar votants. Consulta [Gestiona els votants](/en/user_manual/polls/manage_voters).
+Pots ajustar qui rep un vot abans de convidar-los, triar si els nous membres del grup o del fil reben un vot automàticament quan convides el teu propi grup o fil, i afegir o eliminar votants més endavant. Consulta [Gestiona els votants](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

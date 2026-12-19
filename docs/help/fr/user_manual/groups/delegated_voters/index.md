@@ -1,14 +1,14 @@
 ---
 title: Membres délégués au vote
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
 sections:
-  introduction: 70de2d2167bc2ac7
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 324a377c4f074e8e
+  introduction: ad354b90c6cb3651
 title_source: 71bebf9802e7d67d
 title_generated: 318a12845c98f263
 ---
@@ -25,12 +25,12 @@ Seul un administrateur du groupe peut attribuer ou retirer le statut de délégu
 
 ![Action Nommer délégué dans la barre d’outils de sélection des membres](member_make_delegate.png)
 
-Pour créer un sondage ou une proposition où seuls les délégués peuvent voter, sélectionnez **Personnes sélectionnées uniquement** dans les paramètres du sondage.
+Pour faire des délégués les électeurs par défaut d’un processus de décision récurrent, définissez **Qui peut voter ?** sur **Délégués** dans un [modèle de sondage](/en/user_manual/polls/poll_templates). Chaque fois qu’une personne lance un vote à partir de ce modèle, **Délégués de [nom du groupe]** est présélectionné dans **Gérer les électeurs**.
 
-![Paramètre Personnes sélectionnées uniquement lors de la création d’une proposition](poll_invited_people_only.png)
+![Paramètre Qui peut voter défini sur Délégués dans un modèle de sondage](poll_invited_people_only.png)
 
-Lorsque vous choisissez les personnes à inviter à voter, sélectionnez **Délégués de [nom du groupe]**.
+Pour un sondage individuel, lorsque **Gérer les électeurs** s’ouvre après le lancement du sondage, retirez le groupe présélectionné et sélectionnez **Délégués de [nom du groupe]**.
 
-![Option Délégués de All Hands Sailing Club dans le formulaire d’invitation à voter](poll_invite_delegates_group.png)
+![Option Délégués de All Hands Sailing Club dans Gérer les électeurs](poll_invite_delegates_group.png)
 
 Pour consulter la liste de tous les délégués d’un groupe, ouvrez l’onglet **Membres** et sélectionnez **Délégués** dans le menu de filtrage.

@@ -1,16 +1,16 @@
 ---
 title: ניהול מצביעים
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
   remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
@@ -18,13 +18,13 @@ sections:
   reopen: f80ab5f17351d679
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
 generated:
   introduction: 390fc66afa1d6497
-  invite-people-to-vote-in-a-poll: 7130dd2d918c9fc6
+  invite-people-to-vote-in-a-poll: 03b637789677715c
   invite-guests-or-experts: b8176a49110bfe43
   engage-people-while-a-poll-is-running: d9116c09792e9370
-  add-voters-to-the-poll: 2e88d91c8793c874
+  add-voters-to-the-poll: 33f5b16b9f5c6f62
   remove-people-from-the-poll: 2ee51dc193fcbf7c
   remind-people-to-vote: 8a026085d7364ed9
   view-notification-history: 5217d8c87d89871a
@@ -32,7 +32,7 @@ generated:
   reopen: f213aacd66cb8790
   choose-an-audience: b396a60ecc5c5fba
   check-your-recipients: 61cd73796a993220
-  send-the-invitations: 10163b55127c97c3
+  send-the-invitations: '058038eec58b85bc'
 title_source: 10858faa0464257e
 title_generated: 3fda8c8a6dd319a8
 ---
@@ -50,7 +50,7 @@ title_generated: 3fda8c8a6dd319a8
 
 ## הזמנת אנשים להצביע
 
-לאחר פתיחת סקר עם האפשרות **אנשים נבחרים בלבד**, חלון **ניהול מצביעים** נפתח אוטומטית. ניתן לפתוח אותו גם באמצעות בחירה ב**ניהול מצביעים** בסקר.
+לאחר פתיחה או תזמון של סקר, חלון **ניהול מצביעים** נפתח אוטומטית כשהוא ממולא מראש בקהל המצביעים המוגדר כברירת מחדל בתבנית — הקבוצה (או השרשור), [הנציגים](/en/user_manual/groups/delegated_voters) שלה, או שדה ריק המאפשר לבחור אנשים מסוימים. אם סוגרים את החלון מבלי להוסיף מצביעים, הסקר מציג הודעה לפתיחה מחדש של **ניהול מצביעים** ומתן זכות הצבעה. ניתן לפתוח אותו גם בכל עת באמצעות בחירה ב**ניהול מצביעים** בסקר.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ title_generated: 3fda8c8a6dd319a8
 
 ### שליחת ההזמנות
 
-יש להוסיף הודעה שמסבירה מה נדרשים האנשים להחליט, ואז לבחור **הזמן**. יש להשאיר את האפשרות **שלח התראות** מסומנת כדי לשלוח התראה לאנשים המוזמנים, או לבטל את הסימון כדי להוסיף מצביעים ללא שליחת התראה.
+כאשר נבחרת הקבוצה של הסקר (או השרשור, בשרשור ישיר), האפשרות **לתת זכות הצבעה גם למי שיצטרפו לקבוצה זו בהמשך** (או **לשרשור זה בהמשך**) מסומנת כברירת מחדל, כך שחברים חדשים יקבלו זכות הצבעה אוטומטית. יש לבטל את הסימון כאשר נדרשת רשימת מצביעים קבועה, למשל בבחירות עם תאריך קובע. בעת הזמנת נציגים או אנשים בודדים, חברי קבוצה חדשים אינם מקבלים זכות הצבעה אוטומטית.
 
-בסקר מתוזמן, יש לבחור **הוסף מצביעים**. ההזמנה תישלח עם פתיחת ההצבעה.
+יש להוסיף הודעה שמסבירה מה נדרשים האנשים להחליט, ואז לבחור **הזמן**. יש להשאיר את האפשרות **שלח התראות** מסומנת כדי לשלוח התראה לאנשים המוזמנים, או לבטל את הסימון כדי להוסיף מצביעים ללא שליחת התראה — למשל כאשר יש צורך להתאים [משקלי הצבעה](/en/user_manual/polls/weighted_voting) לפני שליחת התראה למצביעים.
+
+בסקר מתוזמן (כולל סקר אנונימי מתוזמן), יש להשאיר את האפשרות **הודעה לבוחרים עם פתיחת ההצבעה** מסומנת כדי לשלוח התראה למצביעים אוטומטית במועד הפתיחה, או לבטל את הסימון כדי לפתוח את ההצבעה בשקט, ואז לבחור **הוסף מצביעים**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ title_generated: 3fda8c8a6dd319a8
 
 ### הוספת מצביעים נוספים
 
-ניתן לפתוח שוב את **ניהול מצביעים** כדי להוסיף אנשים בכל עת, גם לפני פתיחת סקר מתוזמן. החלון מציג גם את המצביעים הקיימים, כשהאנשים שנוספו לאחרונה מופיעים ראשונים. יש להקליד שם כדי למצוא אדם מסוים, או להשתמש בכפתורי המעבר בין העמודים כדי לעיין ברשימה ארוכה יותר.
+ניתן לפתוח שוב את **ניהול מצביעים** כדי להוסיף אנשים בכל עת, גם לפני פתיחת סקר מתוזמן. כאשר מתן זכות הצבעה אוטומטית לחברים חדשים מופעל, ניתן גם לבטל אותו כאן, ובסקרים מתוזמנים ניתן לשנות האם המצביעים יקבלו התראה עם פתיחת ההצבעה. החלון מציג גם את המצביעים הקיימים, כשהאנשים שנוספו לאחרונה מופיעים ראשונים. יש להקליד שם כדי למצוא אדם מסוים, או להשתמש בכפתורי המעבר בין העמודים כדי לעיין ברשימה ארוכה יותר.
 
 <!-- translation-section: remove-people-from-the-poll -->
 

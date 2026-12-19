@@ -5,7 +5,7 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
+  group-permissions: 5eacb8eb702f10d8
   changing-roles: a1fff77354081569
 generated:
   introduction: 41a2364c0ddaeb96
@@ -13,12 +13,12 @@ generated:
   moderator: d8741c6bfaf812b1
   member: f6f07c608f8b4f64
   comparing-roles: d5dc72eead4b8fe1
-  group-permissions: 34e91906457e3163
+  group-permissions: 354e1c3c044f484a
   changing-roles: c5cbf520b937e667
 title: Lomas un atļaujas
 title_source: 17060310ffb1e91b
 title_generated: 65452bf4178de23d
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -82,7 +82,7 @@ Izmanto **Kurš var ielūgt dalībniekus un apstiprināt pieprasījumus**, lai i
 Citas atļaujas nosaka, vai dalībnieki var:
 
 - Uzaicināt viesus
-- Sūtīt paziņojumus
+- Paziņot visiem grupā par pavedienu vai pieminēt grupu ar `@mentioning` (aptauju autori vienmēr var ielūgt un informēt balsotājus par pašu sāktajām aptaujām)
 - Izveidot apakšgrupas
 - Sākt un pārvaldīt diskusijas
 - Izveidot un pārvaldīt birkas
