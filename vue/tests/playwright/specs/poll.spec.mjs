@@ -205,21 +205,20 @@ test.describe('starting polls in a thread', () => {
     await expect(notify).toContainText('Send notifications');
     await expect(page.locator('.recipients-autocomplete .common-notifications-count')).toBeVisible();
 
-    // The message sits above the notification choice, which shares a row with the submit button.
+    // The notification toggle sits above the message, which sits above the submit button.
     const [messageBox, notifyBox, submitBox] = [await box(message), await box(notify), await box(submit)];
-    expect(messageBox.bottom).toBeLessThanOrEqual(notifyBox.y);
-    expect(notifyBox.x).toBeLessThan(submitBox.x);
-    expect(notifyBox.y).toBeLessThan(submitBox.bottom);
-    const messageGap = Math.min(notifyBox.y, submitBox.y) - messageBox.bottom;
+    expect(notifyBox.bottom).toBeLessThanOrEqual(messageBox.y);
+    expect(messageBox.bottom).toBeLessThanOrEqual(submitBox.y);
 
-    // Without notifications, a notice replaces the message at the same spacing.
+    // Without notifications, a notice replaces the message without shifting the modal height.
     await notify.locator('input').uncheck();
-    await expect(message).toHaveCount(0);
+    await expect(message).toBeHidden();
     const notice = voters.locator('.v-alert');
     await expect(notice).toContainText('Voters will not be notified. Let them know about the poll another way.');
     await expect(submit).toContainText('Add voters');
-    const [noticeBox, rowNotify, rowSubmit] = [await box(notice), await box(notify), await box(submit)];
-    expect(Math.abs(Math.min(rowNotify.y, rowSubmit.y) - noticeBox.bottom - messageGap)).toBeLessThanOrEqual(1);
+    const [rowNotify, rowSubmit] = [await box(notify), await box(submit)];
+    expect(Math.abs(rowNotify.y - notifyBox.y)).toBeLessThanOrEqual(1);
+    expect(Math.abs(rowSubmit.y - submitBox.y)).toBeLessThanOrEqual(1);
 
     await notify.locator('input').check();
     await expect(message).toBeVisible();
