@@ -104,7 +104,7 @@ GIT
 GEM
   remote: https://rubygems.org/
   specs:
-    action_text-trix (2.1.19)
+    action_text-trix (2.1.21)
       railties
     actionpack-action_caching (1.2.2)
       actionpack (>= 4.0.0)
@@ -366,7 +366,6 @@ GEM
       activesupport (>= 7.1)
       hotcell-core (= 1.2.0)
     hotcell-core (1.2.0)
-    htmlentities (4.3.4)
     http_accept_language (2.1.1)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
@@ -495,10 +494,9 @@ GEM
       zeitwerk (~> 2.7)
     pp (0.6.4)
       prettyprint
-    premailer (1.27.0)
+    premailer (1.35.0)
       addressable
-      css_parser (>= 1.19.0)
-      htmlentities (>= 4.0.0)
+      css_parser (>= 3.1.0)
     premailer-rails (1.12.0)
       actionmailer (>= 3)
       net-smtp

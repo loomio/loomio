@@ -33,6 +33,7 @@ export default {
     hasOptionIcon() { return this.poll.config().has_option_icon; },
     hasOptionPrompt() { return this.poll.config().per_option_reason_prompt; },
     hasOptionMeaning() { return this.poll.config().options_have_meaning; },
+    isAbstainOption() { return this.pollOption.icon === 'abstain'; },
     cardTitle() { return this.edit ? 'poll_option_form.edit_option' : 'poll_poll_form.add_option_placeholder' },
     testOperatorItems() {
       return [
@@ -46,8 +47,7 @@ export default {
       return [
         {
           title: this.t(this.poll.weightedVoting ? 'poll_option_form.vote_weight_cast' : 'poll_option_form.votes_cast'),
-          value: 'score_percent',
-          disabled: Boolean(this.pollOption.excludeFromVotesCast)
+          value: 'score_percent'
         },
         {
           title: this.t(this.poll.weightedVoting ? 'poll_option_form.eligible_vote_weight' : 'poll_option_form.eligible_voters'),
@@ -72,34 +72,39 @@ export default {
 
   methods: {
     submit() {
-      if (this.testEnabled && !this.testPercentValid) return;
+      if (!this.isAbstainOption && this.testEnabled && !this.testPercentValid) return;
 
-      this.pollOption.excludeFromVotesCast = Boolean(this.pollOption.excludeFromVotesCast);
-      if (!this.testEnabled) {
+      if (this.isAbstainOption) {
+        this.pollOption.excludeFromVotesCast = Boolean(this.pollOption.excludeFromVotesCast);
         this.pollOption.testOperator = null;
         this.pollOption.testPercent = null;
         this.pollOption.testAgainst = null;
-      } else if (this.pollOption.excludeFromVotesCast && this.pollOption.testAgainst === 'score_percent') {
-        this.pollOption.testAgainst = 'voter_percent';
+      } else {
+        this.pollOption.excludeFromVotesCast = false;
+        if (!this.testEnabled) {
+          this.pollOption.testOperator = null;
+          this.pollOption.testPercent = null;
+          this.pollOption.testAgainst = null;
+        }
       }
       this.submitFn(this.pollOption);
       EventBus.$emit('closeModal');
     }
   },
   mounted() {
-    this.pollOption.excludeFromVotesCast = Boolean(this.pollOption.excludeFromVotesCast);
+    this.pollOption.excludeFromVotesCast = this.isAbstainOption && Boolean(this.pollOption.excludeFromVotesCast);
     this.pollOption.testOperator = this.pollOption.testOperator || 'gte';
     this.pollOption.testPercent = this.pollOption.testPercent ?? 50;
-    this.pollOption.testAgainst = this.pollOption.testAgainst || (this.pollOption.excludeFromVotesCast ? 'voter_percent' : 'score_percent');
+    this.pollOption.testAgainst = this.pollOption.testAgainst || 'score_percent';
   },
 
   watch: {
-    'pollOption.excludeFromVotesCast'(excluded) {
-      if (excluded && this.pollOption.testAgainst === 'score_percent') {
-        this.pollOption.testAgainst = 'voter_percent';
-      }
-    },
     'pollOption.icon'(val) {
+      if (val === 'abstain') {
+        this.testEnabled = false;
+      } else {
+        this.pollOption.excludeFromVotesCast = false;
+      }
       if (!this.pollOption.name || this.icons.map(icon => icon.text).includes(this.pollOption.name) ) {
         this.pollOption.name = this.icons.find(icon => icon.value == val).text
       }
@@ -153,52 +158,53 @@ form(v-on:submit.prevent='submit()')
       template(v-if="poll.config().allow_vote_share_requirement")
         v-divider.pb-4
         v-checkbox.poll-option-form__exclude-from-votes-cast(
+          v-if="isAbstainOption"
           v-model="pollOption.excludeFromVotesCast"
           :label="t('poll_option_form.exclude_from_votes_cast')"
           :hint="t(poll.weightedVoting ? 'poll_option_form.exclude_from_vote_weight_cast_hint' : 'poll_option_form.exclude_from_votes_cast_hint')"
           persistent-hint
         )
-        v-divider.my-4
-        .text-body-large.pb-2.poll-option-form__vote-share-heading(v-t="'poll_option_form.vote_share_requirement'")
-        v-checkbox.poll-option-form__vote-share-enabled(
-          v-model="testEnabled"
-          :label="poll.pollType == 'proposal' ? $t('poll_option_form.for_the_proposal_to_pass') : $t('poll_option_form.for_the_poll_to_be_valid', { poll_type: poll.translatedPollType() })"
-        )
-        .poll-option-form__vote-share-fields.d-flex.flex-column.flex-sm-row
-          v-select.poll-option-form__test-operator.mr-4(
-            :disabled="!testEnabled"
-            v-model="pollOption.testOperator"
-            :items="testOperatorItems"
+        template(v-else)
+          .text-body-large.pb-2.poll-option-form__vote-share-heading(v-t="'poll_option_form.vote_share_requirement'")
+          v-checkbox.poll-option-form__vote-share-enabled(
+            v-model="testEnabled"
+            :label="poll.pollType == 'proposal' ? $t('poll_option_form.for_the_proposal_to_pass') : $t('poll_option_form.for_the_poll_to_be_valid', { poll_type: poll.translatedPollType() })"
           )
+          .poll-option-form__vote-share-fields.d-flex.flex-column.flex-sm-row
+            v-select.poll-option-form__test-operator.mr-4(
+              :disabled="!testEnabled"
+              v-model="pollOption.testOperator"
+              :items="testOperatorItems"
+            )
 
-          v-number-input.poll-option-form__test-percent(
-            :disabled="!testEnabled"
-            v-model="pollOption.testPercent"
-            :min="testPercentMin"
-            :max="testPercentMax"
-            :precision="0"
-            :rules="testPercentRules"
-            control-variant="hidden"
-            autocomplete="off"
-          )
-            template(v-slot:append-inner)
-              span.mr-4 %
-            template(v-slot:append)
-              span.mr-4(v-t="'poll_option_form.of'")
+            v-number-input.poll-option-form__test-percent(
+              :disabled="!testEnabled"
+              v-model="pollOption.testPercent"
+              :min="testPercentMin"
+              :max="testPercentMax"
+              :precision="0"
+              :rules="testPercentRules"
+              control-variant="hidden"
+              autocomplete="off"
+            )
+              template(v-slot:append-inner)
+                span.mr-4 %
+              template(v-slot:append)
+                span.mr-4(v-t="'poll_option_form.of'")
 
-          v-select.poll-option-form__test-against(
-            :disabled="!testEnabled"
-            v-model="pollOption.testAgainst"
-            :items="testAgainstItems"
-            :item-props="item => ({class: 'poll-option-form__test-against--' + item.value, disabled: item.disabled})"
-          )
+            v-select.poll-option-form__test-against(
+              :disabled="!testEnabled"
+              v-model="pollOption.testAgainst"
+              :items="testAgainstItems"
+              :item-props="item => ({class: 'poll-option-form__test-against--' + item.value})"
+            )
 
     v-divider
     v-card-actions
       v-btn.poll-option-form__done-btn(
         color="primary" variant="elevated"
         type="submit"
-        :disabled="(hasOptionIcon && !pollOption.icon) || !pollOption.name || (testEnabled && !testPercentValid)"
+        :disabled="(hasOptionIcon && !pollOption.icon) || !pollOption.name || (!isAbstainOption && testEnabled && !testPercentValid)"
       )
         span(v-t="'common.action.done'")
 </template>

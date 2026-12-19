@@ -45,20 +45,43 @@ describe('weighted poll rules', () => {
     }
   });
 
-  it('disables votes cast as a requirement basis when an option is excluded from votes cast', () => {
-    const pollOption = {name: 'Abstain', excludeFromVotesCast: true};
-    const wrapper = shallowMount(OptionForm, {
+  it('shows Exclude from votes cast only on Abstain options and hides Vote share requirement on Abstain', () => {
+    const submitFn = vi.fn();
+    const abstainOption = {name: 'Abstain', icon: 'abstain', excludeFromVotesCast: true, testOperator: 'gte', testPercent: 50, testAgainst: 'voter_percent'};
+    const abstainWrapper = shallowMount(OptionForm, {
       global,
       props: {
-        poll: {weightedVoting: false, pollType: 'proposal', config: () => ({allow_vote_share_requirement: true})},
-        pollOption, submitFn: vi.fn()
+        poll: {weightedVoting: false, pollType: 'proposal', config: () => ({allow_vote_share_requirement: true, has_option_icon: true})},
+        pollOption: abstainOption,
+        submitFn
       }
     });
 
-    expect(pollOption.testAgainst).toBe('voter_percent');
-    const againstItems = wrapper.findComponent('.poll-option-form__test-against').props('items');
-    expect(againstItems.find(item => item.value === 'score_percent').disabled).toBe(true);
-    expect(againstItems.find(item => item.value === 'voter_percent').disabled).toBeUndefined();
+    expect(abstainWrapper.find('.poll-option-form__exclude-from-votes-cast').exists()).toBe(true);
+    expect(abstainWrapper.find('.poll-option-form__vote-share-heading').exists()).toBe(false);
+    expect(abstainWrapper.find('.poll-option-form__vote-share-fields').exists()).toBe(false);
+
+    abstainWrapper.vm.submit();
+    expect(submitFn).toHaveBeenCalledWith(expect.objectContaining({
+      excludeFromVotesCast: true,
+      testOperator: null,
+      testPercent: null,
+      testAgainst: null
+    }));
+
+    const agreeOption = {name: 'Agree', icon: 'agree', excludeFromVotesCast: false};
+    const agreeWrapper = shallowMount(OptionForm, {
+      global,
+      props: {
+        poll: {weightedVoting: false, pollType: 'proposal', config: () => ({allow_vote_share_requirement: true, has_option_icon: true})},
+        pollOption: agreeOption,
+        submitFn: vi.fn()
+      }
+    });
+
+    expect(agreeWrapper.find('.poll-option-form__exclude-from-votes-cast').exists()).toBe(false);
+    expect(agreeWrapper.find('.poll-option-form__vote-share-heading').exists()).toBe(true);
+    expect(agreeWrapper.find('.poll-option-form__vote-share-fields').exists()).toBe(true);
   });
 
   it('appends excluded option names to vote share requirements in the chart panel', () => {
