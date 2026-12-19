@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 5f8734be8ce698f3
   set-members-vote-weights: 7c548673db89ca9f
-  use-weighted-voting-in-a-poll: 3683d092cca0504a
-  results: ac18343a6f3c4dfa
+  use-weighted-voting-in-a-poll: 28dcb9a96024b102
+  results: 0ae9e3024c71cd26
 title: 加重投票
 title_source: 0b971991dfcacbab
 title_generated: c3ab3c21bb14998e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,9 +51,9 @@ translated:
 
 加重投票は、次のアンケート形式で使用できます。[提案](/en/user_manual/polls/proposals)、[選択](/en/user_manual/polls/choose)、[スコア](/en/user_manual/polls/score)、[配分](/en/user_manual/polls/allocate)、[ランク](/en/user_manual/polls/rank)です。
 
-同じアンケートで、加重投票と[匿名投票](/en/user_manual/polls/anonymous_voting)を併用することはできません。
+これらの同じアンケート形式で、加重投票と[匿名投票](/en/user_manual/polls/anonymous_voting)を併用できます。両方の設定がオンの場合、投票が開始されるとLoomioは票の重みをロックし、個別の投票内容を保存する代わりに、各投票を重みを適用した合計に直接加算します。結果には重みを適用した合計のみが表示され、選択肢ごとの投票者数は表示されません。
 
-1人の投票者の票の重みを変更するには、**有権者の管理**を選択し、その人の名前の横にある票の重みを選択します。全員の票の重みを変更するには、**すべての投票の重みを設定する**を選択します。グループから各メンバーの票の重みをコピーするか、全員に同じ値を設定できます。グループのメンバーではない投票者の票の重みは `1` になります。
+記名アンケートでは、**有権者の管理**を選択し、名前の横にある票の重みを選択して1人の投票者の票の重みを変更するか、**すべての投票の重みを設定する**を選択して全員の票の重みを変更します。グループから各メンバーの票の重みをコピーするか、全員に同じ値を設定できます。グループのメンバーではない投票者の票の重みは `1` になります。
 
 ![個別の票の重みが設定されたアンケートの投票者](poll-voter-weights.png)
 
@@ -61,10 +61,12 @@ translated:
 
 ## 結果
 
-結果では、重みを適用しない合計と、重みを適用した合計が並んで表示されます。
+記名アンケートでは、結果に重みを適用しない合計と、重みを適用した合計が並んで表示されます。
 
 - 提案と選択のアンケートでは、**投票**と**加重投票**が表示されます。
 - スコア、配分、ランクのアンケートでは、**ポイント**と**加重ポイント**が表示されます。
+
+匿名の加重投票アンケートでは、結果に重みを適用した合計と割合のみが表示されるため、選択肢ごとの投票者数と重みを適用した合計を組み合わせて個々の投票者を特定することはできません。
 
 グラフには、重みを適用した結果が表示されます。列の見出しを選択すると、その列のデータをグラフに表示できます。投票を閲覧できる人は、各投票者の票の重みも閲覧できます。
 

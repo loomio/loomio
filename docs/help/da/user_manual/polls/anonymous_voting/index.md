@@ -5,11 +5,11 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -23,11 +23,11 @@ generated:
   while-voting-is-open: a8a988ca32c45855
   votes-cannot-be-changed: 15e9cde930838df7
   why-anonymous-votes-do-not-have-reasons: 94777a15eda9760a
-  results-and-exports: 0f813bc3a4b0cd12
+  results-and-exports: 57b89bfe922ad6ba
   participation-verification: 503acd2ee1d4cd12
   reminders: 3e87d6a3ca2d871f
   what-coordinators-and-administrators-can-see: a6777712b51b69f4
-  limits-of-anonymous-voting: 0d543541d32441d9
+  limits-of-anonymous-voting: ceef72cc67c32870
   questions: 4bca2844ca6809d2
   can-a-coordinator-see-how-i-voted: 90a16be0fa2c6d7a
   can-i-see-my-vote-after-submitting-it: 8d7318bc2f0c060d
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 45d344b741697a5e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,6 +116,8 @@ Når afstemningen er lukket, beregner Loomio resultatet ud fra de adskilte stemm
 
 Loomio offentliggør ikke stemme-ID'er, rækkefølgen af stemmeafgivelsen eller tidspunkter for stemmeafgivelsen. Eksporter af afstemninger indeholder kun samlede resultater frem for en række for hver stemme. Den eneste undtagelse er et lukket STV-valg, som kan eksporteres i BLT-format til genoptælling. En BLT-eksport viser rangordningerne af kandidaterne (grupperet, når flere stemmesedler er ens) uden vælgernes identitet eller metadata om stemmesedlerne.
 
+Når [vægtet afstemning](/en/user_manual/polls/weighted_voting) også er aktiveret for en anonym afstemning, registrerer Loomio hver stemmeberettiget vælgers stemmevægt, når de tilføjes, og låser stemmevægtene, så snart afstemningen åbner. I stedet for at gemme enkelte stemmesedler lægges hver afgivet stemme direkte til de vægtede totaler for hver mulighed. Når afstemningen er lukket, viser resultatet kun de vægtede totaler uden antal vælgere pr. mulighed.
+
 En anonym afstemning kan ikke genåbnes, når den er lukket.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ De kan ikke bruge appen til at se:
 
 Anonym stemmeafgivning forhindrer Loomio-brugere i at knytte en stemme til en vælger. Det er ikke en kryptografisk beskyttelse mod en serveroperatør, der kan undersøge databasen, sikkerhedskopier, serverlogfiler, proceshukommelse, netværkstrafik eller ændret kode.
 
-Selve resultatet kan også give fingerpeg. En lille gruppe, en enstemmig afstemning, en unik kombination af valg eller kommentarer delt uden for afstemningen kan gøre det lettere at udlede, hvad en person har stemt.
+Selve resultatet kan også give fingerpeg. En lille gruppe, en enstemmig afstemning, en unik kombination af valg, særlige eller store stemmevægte eller kommentarer delt uden for afstemningen kan gøre det lettere at udlede, hvad en person har stemt.
 
 Overvej gruppens størrelse, og hvor følsom beslutningen er, før du baserer dig på anonym stemmeafgivning på applikationsniveau.
 

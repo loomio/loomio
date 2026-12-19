@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 293d7f7aee47e6d3
   set-members-vote-weights: 9320a72bba146ed6
-  use-weighted-voting-in-a-poll: a7cdcc5c947bd058
-  results: 3c1f1621685522ab
+  use-weighted-voting-in-a-poll: 97253199b013f22e
+  results: d352fb1dd4d797f5
 title: Gewogen stemmen
 title_source: 0b971991dfcacbab
 title_generated: ae4290c895e6ff10
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,9 +51,9 @@ Als jouw groep gewogen stemmen gebruikt voor een vast proces, schakel dan **Gewo
 
 Gewogen stemmen werkt met deze peilingtypen: [Voorstel](/en/user_manual/polls/proposals), [Kiezen](/en/user_manual/polls/choose), [Beoordelen](/en/user_manual/polls/score), [Verdelen](/en/user_manual/polls/allocate) en [Rangschikken](/en/user_manual/polls/rank).
 
-Je kunt gewogen stemmen en [anoniem stemmen](/en/user_manual/polls/anonymous_voting) niet in dezelfde peiling gebruiken.
+Je kunt gewogen stemmen combineren met [anoniem stemmen](/en/user_manual/polls/anonymous_voting) in diezelfde peilingtypen. Wanneer beide instellingen aan staan, vergrendelt Loomio de stemgewichten zodra het stemmen begint en telt elke stem direct op bij de gewogen totalen in plaats van individuele stemmen op te slaan. De resultaten tonen alleen de gewogen totalen, zonder het aantal kiezers per optie.
 
-Selecteer **Kiezers beheren** en selecteer vervolgens het stemgewicht naast de naam van een kiezer om dat stemgewicht te wijzigen. Selecteer **Alle stemgewichten instellen** om de stemgewichten van iedereen te wijzigen. Je kunt het stemgewicht van elk lid uit de groep kopiëren of iedereen dezelfde waarde geven. Kiezers die geen lid van de groep zijn, krijgen een stemgewicht van `1`.
+Bij peilingen op naam selecteer je **Kiezers beheren** en vervolgens het stemgewicht naast de naam van een kiezer om dat stemgewicht te wijzigen, of selecteer je **Alle stemgewichten instellen** om de stemgewichten van iedereen te wijzigen. Je kunt het stemgewicht van elk lid uit de groep kopiëren of iedereen dezelfde waarde geven. Kiezers die geen lid van de groep zijn, krijgen een stemgewicht van `1`.
 
 ![Kiezers in een peiling met individuele stemgewichten](poll-voter-weights.png)
 
@@ -61,10 +61,12 @@ Selecteer **Kiezers beheren** en selecteer vervolgens het stemgewicht naast de n
 
 ## Resultaten
 
-De resultaten tonen de ongewogen en gewogen totalen naast elkaar:
+Bij peilingen op naam tonen de resultaten de ongewogen en gewogen totalen naast elkaar:
 
 - Peilingen van de typen Voorstel en Kiezen tonen **Stemmen** en **Gewogen stemmen**.
 - Peilingen van de typen Beoordelen, Verdelen en Rangschikken tonen **Punten** en **Gewogen punten**.
+
+Bij anonieme gewogen peilingen tonen de resultaten alleen de gewogen totalen en percentages, zodat het aantal kiezers per optie niet kan worden gecombineerd met de gewogen totalen om individuele kiezers te identificeren.
 
 De grafiek toont het gewogen resultaat. Selecteer een kolomkop om die kolom in de grafiek weer te geven. Iedereen die de stemmen kan zien, kan het stemgewicht van elke kiezer zien.
 

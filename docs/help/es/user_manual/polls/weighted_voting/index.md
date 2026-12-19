@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 690e7cad0a0a7613
   set-members-vote-weights: 9d1a5999e6499888
-  use-weighted-voting-in-a-poll: d3d7ae52d0d7cdad
-  results: 896a19061257f962
+  use-weighted-voting-in-a-poll: dcb444b872d325a5
+  results: 74adcfd0156c799d
 title: Votación ponderada
 title_source: 0b971991dfcacbab
 title_generated: 9c00eabb8b2b3ef6
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,9 +51,9 @@ Si tu grupo usa votación ponderada para un proceso habitual, activa **Usar vota
 
 La votación ponderada funciona con estos tipos de encuesta: [Propuesta](/en/user_manual/polls/proposals), [Elegir](/en/user_manual/polls/choose), [Puntuar](/en/user_manual/polls/score), [Repartir](/en/user_manual/polls/allocate) y [Ordenar](/en/user_manual/polls/rank).
 
-No puedes usar votación ponderada y [votación anónima](/en/user_manual/polls/anonymous_voting) en la misma encuesta.
+Puedes combinar la votación ponderada con la [votación anónima](/en/user_manual/polls/anonymous_voting) en esos mismos tipos de encuesta. Cuando ambos ajustes están activados, Loomio bloquea los pesos del voto una vez que se abre la votación y suma cada voto directamente a los totales ponderados en lugar de guardar votos individuales. Los resultados muestran solo los totales ponderados, sin el número de votantes por opción.
 
-Para cambiar el peso del voto de un votante, selecciona **Gestionar a los votantes** y luego selecciona el peso del voto junto al nombre de esa persona. Para cambiar el de todos, selecciona **Establecer todos los pesos de voto**. Puedes copiar del grupo el peso del voto de cada miembro o dar a todos el mismo valor. Los votantes que no son miembros del grupo reciben un peso del voto de `1`.
+En las encuestas no anónimas, selecciona **Gestionar a los votantes** y luego selecciona el peso del voto junto al nombre de alguien para cambiar el peso de un votante, o selecciona **Establecer todos los pesos de voto** para cambiar el de todos. Puedes copiar del grupo el peso del voto de cada miembro o dar a todos el mismo valor. Los votantes que no son miembros del grupo reciben un peso del voto de `1`.
 
 ![Votantes en una encuesta con pesos del voto individuales](poll-voter-weights.png)
 
@@ -61,10 +61,12 @@ Para cambiar el peso del voto de un votante, selecciona **Gestionar a los votant
 
 ## Resultados
 
-Los resultados muestran los totales sin ponderar y los totales ponderados uno al lado del otro:
+En las encuestas no anónimas, los resultados muestran los totales sin ponderar y los totales ponderados uno al lado del otro:
 
 - Las encuestas de tipo Propuesta y Elegir muestran **Votos** y **Votos ponderados**.
 - Las encuestas de tipo Puntuar, Repartir y Ordenar muestran **Puntos** y **Puntos ponderados**.
+
+En las encuestas ponderadas anónimas, los resultados muestran solo los totales ponderados y los porcentajes, de modo que el número de votantes por opción no pueda combinarse con los totales ponderados para identificar a votantes individuales.
 
 El gráfico muestra el resultado ponderado. Selecciona el encabezado de una columna para mostrar esa columna en el gráfico. Cualquier persona que pueda ver los votos puede ver el peso del voto de cada votante.
 

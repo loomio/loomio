@@ -1,21 +1,21 @@
 ---
 title: Anonyme Abstimmung
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: d7336b77689df7ce
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -29,11 +29,11 @@ generated:
   while-voting-is-open: 261e14c3349cc8ab
   votes-cannot-be-changed: bdc6a2381af7a784
   why-anonymous-votes-do-not-have-reasons: 88915d03a526c74e
-  results-and-exports: 6177b414e4f65245
+  results-and-exports: 54f38fc00d8e6d08
   participation-verification: 1d679d9c208f85c2
   reminders: 229b2f29a527df20
   what-coordinators-and-administrators-can-see: f081886e3d48c939
-  limits-of-anonymous-voting: 865440939c18a07f
+  limits-of-anonymous-voting: dcffcaf8a2356b73
   questions: 35697f4e2def282c
   can-a-coordinator-see-how-i-voted: b7b2a0f33163d87c
   can-i-see-my-vote-after-submitting-it: 9399d73b5edcfc15
@@ -116,6 +116,8 @@ Nachdem die Abstimmung beendet wurde, berechnet Loomio das Ergebnis aus den getr
 
 Loomio veröffentlicht keine Stimmenkennungen, keine Reihenfolge der Stimmabgabe und keine Zeitpunkte der Stimmabgabe. Exporte von Abstimmungen enthalten nur zusammengefasste Ergebnisse statt einer Zeile für jede Stimme. Die einzige Ausnahme ist eine beendete STV-Wahl, die für eine erneute Auszählung im BLT-Format exportiert werden kann. Ein BLT-Export listet die Rangfolgen der Kandidierenden auf, wobei übereinstimmende Stimmzettel zusammengefasst werden. Identitäten der Abstimmenden und Metadaten der Stimmzettel sind nicht enthalten.
 
+Wenn bei einer anonymen Abstimmung auch die [gewichtete Abstimmung](/en/user_manual/polls/weighted_voting) aktiviert ist, speichert Loomio das Stimmgewicht jeder stimmberechtigten Person beim Hinzufügen und sperrt die Stimmgewichte, sobald die Abstimmung beginnt. Statt einzelner Stimmzettel wird jede Stimmabgabe direkt zu den gewichteten Summen der jeweiligen Optionen addiert. Nachdem die Abstimmung beendet wurde, zeigt das Ergebnis nur die gewichteten Summen an, ohne die Anzahl der Abstimmenden pro Option.
+
 Eine anonyme Abstimmung kann nach ihrem Ende nicht wieder geöffnet werden.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ Mit den Funktionen der Anwendung können sie Folgendes nicht sehen:
 
 Anonymes Abstimmen verhindert, dass Personen, die Loomio nutzen, eine Stimme mit der abstimmenden Person verknüpfen. Es bietet keinen kryptografischen Schutz gegenüber Personen, die den Server betreiben und die Datenbank, Sicherungskopien, Serverprotokolle, den Prozessspeicher, den Netzwerkverkehr oder veränderten Code untersuchen können.
 
-Auch das Ergebnis selbst kann Hinweise liefern. Eine kleine Gruppe, ein einstimmiges Ergebnis, eine einzigartige Kombination ausgewählter Optionen oder Kommentare, die außerhalb der Abstimmung geteilt werden, können Rückschlüsse auf die Stimme einer Person erleichtern.
+Auch das Ergebnis selbst kann Hinweise liefern. Eine kleine Gruppe, ein einstimmiges Ergebnis, eine einzigartige Kombination ausgewählter Optionen, eindeutige oder große Stimmgewichte oder Kommentare, die außerhalb der Abstimmung geteilt werden, können Rückschlüsse auf die Stimme einer Person erleichtern.
 
 Berücksichtige die Größe der Gruppe und die Sensibilität der Entscheidung, bevor du dich auf anonymes Abstimmen auf Anwendungsebene verlässt.
 

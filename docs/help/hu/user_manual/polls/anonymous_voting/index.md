@@ -1,21 +1,21 @@
 ---
 title: Névtelen szavazás
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: d7336b77689df7ce
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -29,11 +29,11 @@ generated:
   while-voting-is-open: 7604b313c0ec6cfb
   votes-cannot-be-changed: 57bb9827fe8f0e38
   why-anonymous-votes-do-not-have-reasons: 7ddc57348428c53e
-  results-and-exports: c7a8e8613826506f
+  results-and-exports: 204108f41aea024e
   participation-verification: ae0e05ea8ca49fae
   reminders: 234357493d6bf65d
   what-coordinators-and-administrators-can-see: 2cc05897d00305ab
-  limits-of-anonymous-voting: 4e48659f4729c86c
+  limits-of-anonymous-voting: 9f0af331b0b522a8
   questions: da64f98c28ad9eee
   can-a-coordinator-see-how-i-voted: 259abba0bba12b82
   can-i-see-my-vote-after-submitting-it: 42f92f0098159367
@@ -116,6 +116,8 @@ A szavazás lezárása után a Loomio az elkülönített szavazatokból számít
 
 A Loomio nem teszi közzé a szavazatok azonosítóit, leadási sorrendjét vagy leadási időpontját. A szavazások exportjai csak összesített eredményeket tartalmaznak, nem pedig minden szavazathoz külön sort. Az egyetlen kivétel a lezárt STV-választás, amely újraszámláláshoz BLT formátumban exportálható. A BLT-export a jelöltek rangsorait sorolja fel, az egyező szavazólapokat csoportosítva, a szavazók személyazonossága és a szavazólapok metaadatai nélkül.
 
+Ha egy névtelen szavazásnál a [súlyozott szavazás](/en/user_manual/polls/weighted_voting) is engedélyezve van, a Loomio a hozzáadásukkor rögzíti az egyes jogosult szavazók szavazati súlyát, és a szavazás megnyitásakor zárolja a súlyokat. Az egyéni szavazólapok tárolása helyett minden leadott szavazat közvetlenül hozzáadódik az egyes lehetőségek súlyozott összesítéséhez. A szavazás lezárása után az eredmények csak a súlyozott összesítéseket mutatják, az egyes lehetőségekre jutó szavazószámok nélkül.
+
 A névtelen szavazás a lezárása után nem nyitható újra.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ Az alkalmazáson keresztül nem láthatják:
 
 A névtelen szavazás megakadályozza, hogy a Loomio felhasználói összekapcsolják a szavazatot a szavazóval. Nem nyújt kriptográfiai védelmet olyan szerverüzemeltetővel szemben, aki megvizsgálhatja az adatbázist, a biztonsági mentéseket, a szervernaplókat, a folyamatok memóriáját, a hálózati forgalmat vagy a módosított kódot.
 
-Maguk az eredmények is adhatnak támpontokat. Egy kis csoport, az egyhangú eredmény, a kiválasztott lehetőségek egyedi kombinációja vagy a szavazáson kívül megosztott hozzászólások megkönnyíthetik annak kikövetkeztetését, hogy valaki hogyan szavazott.
+Maguk az eredmények is adhatnak támpontokat. Egy kis csoport, az egyhangú eredmény, a kiválasztott lehetőségek egyedi kombinációja, az eltérő vagy nagy szavazati súlyok, vagy a szavazáson kívül megosztott hozzászólások megkönnyíthetik annak kikövetkeztetését, hogy valaki hogyan szavazott.
 
 Vedd figyelembe a csoport méretét és a döntés érzékenységét, mielőtt az alkalmazásszintű névtelen szavazásra támaszkodsz.
 

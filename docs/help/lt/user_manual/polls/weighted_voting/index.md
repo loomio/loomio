@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 15231f4c665c0b2c
   set-members-vote-weights: c5748483f3524277
-  use-weighted-voting-in-a-poll: 6852abd0d631d099
-  results: 163d44fdfbac351d
+  use-weighted-voting-in-a-poll: c630a3913d6a2446
+  results: 8d8d54527c8dfa16
 title: Svertinis balsavimas
 title_source: 0b971991dfcacbab
 title_generated: b0bab86206ea101e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,9 +51,9 @@ Jei tavo grupė naudoja svertinį balsavimą įprastam procesui, įjunk **Naudot
 
 Svertinis balsavimas veikia su šiais apklausų tipais: [Pasiūlymas](/en/user_manual/polls/proposals), [Pasirinkimas](/en/user_manual/polls/choose), [Įvertinimas](/en/user_manual/polls/score), [Paskirstymas](/en/user_manual/polls/allocate) ir [Reitingavimas](/en/user_manual/polls/rank).
 
-Toje pačioje apklausoje negalima naudoti svertinio balsavimo ir [anoniminio balsavimo](/en/user_manual/polls/anonymous_voting).
+Svertinį balsavimą gali derinti su [anoniminiu balsavimu](/en/user_manual/polls/anonymous_voting) tuose pačiuose apklausų tipuose. Kai abu nustatymai įjungti, prasidėjus balsavimui Loomio užrakina balsų svorius ir prideda kiekvieną balsą tiesiai prie svertinių sumų, užuot saugojusi atskirus balsus. Rezultatuose rodomos tik svertinės sumos, be balsuotojų skaičiaus prie kiekvienos parinkties.
 
-Norint pakeisti vieno balsuotojo svorį, pasirink **Tvarkyti balsuotojus**, tada pasirink svorį šalia jo vardo. Norint pakeisti visų svorius, pasirink **Nustatyti visus balsų svorius**. Gali nukopijuoti kiekvieno nario svorį iš grupės arba visiems suteikti tą pačią reikšmę. Balsuotojai, kurie nėra grupės nariai, gauna `1` svorį.
+Vardinėse apklausose pasirink **Tvarkyti balsuotojus**, tada pasirink svorį šalia kieno nors vardo, kad pakeistum vieno balsuotojo svorį, arba pasirink **Nustatyti visus balsų svorius**, kad pakeistum visų svorius. Gali nukopijuoti kiekvieno nario svorį iš grupės arba visiems suteikti tą pačią reikšmę. Balsuotojai, kurie nėra grupės nariai, gauna `1` svorį.
 
 ![Apklausos balsuotojai su individualiais balsų svoriais](poll-voter-weights.png)
 
@@ -61,10 +61,12 @@ Norint pakeisti vieno balsuotojo svorį, pasirink **Tvarkyti balsuotojus**, tada
 
 ## Rezultatai
 
-Rezultatuose greta rodomos paprastos ir svertinės sumos:
+Vardinėse apklausose rezultatuose greta rodomos paprastos ir svertinės sumos:
 
 - Pasiūlymo ir Pasirinkimo apklausose rodomi **Balsai** ir **Svertiniai balsai**.
 - Įvertinimo, Paskirstymo ir Reitingavimo apklausose rodomi **Taškai** ir **Svertiniai taškai**.
+
+Anoniminėse svertinėse apklausose rezultatuose rodomos tik svertinės sumos ir procentai, kad balsuotojų skaičiaus prie kiekvienos parinkties nebūtų galima suderinti su svertinėmis sumomis ir taip atpažinti atskirų balsuotojų.
 
 Diagramoje rodomas svertinis rezultatas. Pasirink stulpelio antraštę, kad diagramoje būtų rodomas tas stulpelis. Kiekvienas, kuris gali matyti balsus, gali matyti ir kiekvieno balsuotojo svorį.
 

@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: b77ab2912141b84a
   set-members-vote-weights: e3bf3ea70ce0c177
-  use-weighted-voting-in-a-poll: 308d637be01a5992
-  results: 226df35ecedea152
+  use-weighted-voting-in-a-poll: e10a9c759f2aedc6
+  results: 2367e6aaa9642898
 title: Viktad röstning
 title_source: 0b971991dfcacbab
 title_generated: 5403629e85828c8e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 needs_review:
   results: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -53,9 +53,9 @@ Om din grupp använder viktad röstning i en återkommande process kan du aktive
 
 Viktad röstning fungerar med dessa omröstningstyper: [Förslag](/en/user_manual/polls/proposals), [Val](/en/user_manual/polls/choose), [Poäng](/en/user_manual/polls/score), [Fördelning](/en/user_manual/polls/allocate) och [Rangordning](/en/user_manual/polls/rank).
 
-Du kan inte använda viktad röstning och [anonym röstning](/en/user_manual/polls/anonymous_voting) i samma omröstning.
+Du kan kombinera viktad röstning med [anonym röstning](/en/user_manual/polls/anonymous_voting) i samma omröstningstyper. När båda inställningarna är aktiverade låser Loomio röstvikterna så snart röstningen öppnar och lägger varje röst direkt i de viktade totalsummorna i stället för att spara enskilda röstsedlar. Resultaten visar bara viktade totalsummor, utan antal väljare per alternativ.
 
-För att ändra en väljares röstvikt väljer du **Hantera väljare** och sedan röstvikten bredvid väljarens namn. För att ändra allas röstvikter väljer du **Ange alla röstvikter**. Du kan kopiera varje medlems röstvikt från gruppen eller ge alla samma värde. Väljare som inte är medlemmar i gruppen får en röstvikt på `1`.
+För omröstningar med namn väljer du **Hantera väljare** och sedan röstvikten bredvid någons namn för att ändra en väljares röstvikt, eller **Ange alla röstvikter** för att ändra allas. Du kan kopiera varje medlems röstvikt från gruppen eller ge alla samma värde. Väljare som inte är medlemmar i gruppen får en röstvikt på `1`.
 
 ![Väljare i en omröstning med individuella röstvikter](poll-voter-weights.png)
 
@@ -63,10 +63,12 @@ För att ändra en väljares röstvikt väljer du **Hantera väljare** och sedan
 
 ## Resultat
 
-Resultaten visar oviktade och viktade totalsummor sida vid sida:
+För namngivna omröstningar visar resultaten oviktade och viktade totalsummor sida vid sida:
 
 - Omröstningar av typerna Förslag och Val visar **Röster** och **Viktade röster**.
 - Omröstningar av typerna Poäng, Fördelning och Rangordning visar **Poäng** och **Viktade poäng**.
+
+För anonyma viktade omröstningar visar resultaten endast de viktade totalsummorna och procentsatserna, så att antalet väljare per alternativ inte kan kombineras med de viktade totalsummorna för att identifiera enskilda väljare.
 
 Diagrammet visar det viktade resultatet. Välj en kolumnrubrik för att visa den kolumnen i diagrammet i stället. Alla som kan se rösterna kan se varje väljares röstvikt.
 

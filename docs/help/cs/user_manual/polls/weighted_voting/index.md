@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 7e901ae76d30ea6d
   set-members-vote-weights: 34b49428058d247b
-  use-weighted-voting-in-a-poll: cab7e7a9d4e4f9fa
-  results: b7f16518da6ccdca
+  use-weighted-voting-in-a-poll: b7d70be983f53574
+  results: fcf4962909b6c474
 title: Vážené hlasování
 title_source: 0b971991dfcacbab
 title_generated: e3c8d29b358800f5
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,9 +51,9 @@ Pokud tvoje skupina používá vážené hlasování při pravidelném procesu, 
 
 Vážené hlasování funguje s těmito typy anket: [Návrh](/en/user_manual/polls/proposals), [Výběr](/en/user_manual/polls/choose), [Hodnocení](/en/user_manual/polls/score), [Rozdělení](/en/user_manual/polls/allocate) a [Seřazení](/en/user_manual/polls/rank).
 
-V jedné anketě nelze současně používat vážené hlasování a [anonymní hlasování](/en/user_manual/polls/anonymous_voting).
+Vážené hlasování můžeš u těchto stejných typů anket zkombinovat s [anonymním hlasováním](/en/user_manual/polls/anonymous_voting). Když jsou zapnutá obě nastavení, Loomio po zahájení hlasování uzamkne váhy hlasů a každý hlas přičte přímo k váženým součtům, místo aby ukládalo jednotlivé hlasy. Výsledky zobrazují pouze vážené součty, bez počtu hlasujících u jednotlivých možností.
 
-Pokud chceš změnit váhu hlasu jednoho hlasujícího, vyber **Spravovat hlasující** a pak vyber váhu vedle jeho jména. Pokud chceš změnit váhy všech hlasujících, vyber **Nastavit všechny váhy hlasu**. Můžeš zkopírovat váhu hlasu každého člena ze skupiny nebo všem přiřadit stejnou hodnotu. Hlasující, kteří nejsou členy skupiny, dostanou váhu hlasu `1`.
+U jmenných anket vyber **Spravovat hlasující** a pak vyber váhu vedle něčího jména, pokud chceš změnit váhu jednoho hlasujícího, nebo vyber **Nastavit všechny váhy hlasu**, pokud chceš změnit váhy všech. Můžeš zkopírovat váhu hlasu každého člena ze skupiny nebo všem přiřadit stejnou hodnotu. Hlasující, kteří nejsou členy skupiny, dostanou váhu hlasu `1`.
 
 ![Hlasující v anketě s individuálními vahami hlasů](poll-voter-weights.png)
 
@@ -61,10 +61,12 @@ Pokud chceš změnit váhu hlasu jednoho hlasujícího, vyber **Spravovat hlasuj
 
 ## Výsledky
 
-Výsledky zobrazují vedle sebe běžné a vážené součty:
+U jmenných anket zobrazují výsledky vedle sebe běžné a vážené součty:
 
 - Ankety typu Návrh a Výběr zobrazují **Hlasy** a **Vážené hlasy**.
 - Ankety typu Hodnocení, Rozdělení a Seřazení zobrazují **Body** a **Vážené body**.
+
+U anonymních vážených anket zobrazují výsledky pouze vážené součty a procenta, aby nebylo možné kombinovat počty hlasujících u jednotlivých možností s váženými součty a identifikovat tak jednotlivé hlasující.
 
 Graf zobrazuje vážený výsledek. Pokud chceš v grafu zobrazit jiný sloupec, vyber jeho záhlaví. Každý, kdo vidí hlasy, vidí i váhu hlasu každého hlasujícího.
 
