@@ -2,23 +2,23 @@
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 6ff832269c09430c
   add-a-checklist: 83d4fe7a0dd7347d
-  checklists-views: fcf09e580dcf6ca8
+  checklists-views: a5b130ca9d57007a
   working-with-items: 4d41f9aee0748982
   intended-limits: f8b2ca558d2e9a28
 title: Kontroliniai sąrašai
 title_source: 4d03ed9d62c879a9
 title_generated: 47208e56afa3ad20
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Priskirtame kontrolinio sąrašo punkte įrašyk vieną ar daugiau datų formatu
 
 Loomio surenka kontrolinių sąrašų punktus iš neužrakintų gijų į du rodinius, sugrupuotus pagal giją, apklausą ar komentarą, kuriam jie priklauso:
 
-- **Visos grupės → Kontroliniai sąrašai** rodo kontrolinių sąrašų punktus visose tavo grupėse, kuriuose yra tavo **@paminėjimas**.
+- **Visos grupės → Kontroliniai sąrašai** pagal numatytuosius nustatymus rodo kontrolinių sąrašų punktus visose tavo grupėse, kuriuose yra tavo **@paminėjimas**, su filtru, leidžiančiu perjungti į **Iš mano įrašų** arba **Priskirta arba iš mano įrašų**.
 - **Grupės puslapis → Kontroliniai sąrašai** rodo kontrolinių sąrašų punktus visoje grupėje (ir pasirinktinai pogrupiuose) su filtrais pagal būseną (**Atlikti**, **Atlikta**, **Atmesta** arba **Visi**), asmenį, pogrupį, kategorijos žymą ir paiešką.
 
 Kiekvienas punktas turi tiesioginę nuorodą į pradinį įrašą, kad galėtum perskaityti aplinkinį kontekstą. Gijose ir įrašuose su kontroliniais sąrašais gijų peržiūrose, punktų antraštėse ir Kontrolinių sąrašų kortelėse taip pat rodomas kompaktiškas atlikimo skaitiklis (pavyzdžiui, **2/5**), kuris skaičiuoja nebaigtus ir atliktus punktus, neįtraukdamas atmestų. Kai gija užrakinama, jos kontrolinių sąrašų punktai automatiškai pašalinami iš aktyvių Kontrolinių sąrašų rodinių, bet lieka nepakitę pačioje gijoje.

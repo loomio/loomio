@@ -1,20 +1,20 @@
 ---
 title: Checklists
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 7ea99d2f2f64dff5
   add-a-checklist: 3fdf755b2192b3be
-  checklists-views: 90034f3cc26cf244
+  checklists-views: abfec49d71d48598
   working-with-items: a394e43d9ec80762
   intended-limits: 3775cef0dd0d07db
 title_source: 4d03ed9d62c879a9
@@ -55,7 +55,7 @@ Inclua uma ou mais datas no formato `YYYY-MM-DD` (por exemplo, `2026-12-18`, ou 
 
 O Loomio reúne itens de checklist de conversas desbloqueadas em duas visualizações, agrupados pela conversa, enquete ou comentário a que pertencem:
 
-- **Todos os grupos → Checklists** mostra itens de checklist em todos os seus grupos nos quais você recebeu uma **@menção**.
+- **Todos os grupos → Checklists** mostra por padrão itens de checklist em todos os seus grupos nos quais você recebeu uma **@menção**, com um filtro para alternar para **Das minhas publicações** ou **Atribuídos ou das minhas publicações**.
 - **Página do grupo → Checklists** mostra itens de checklist de todo o grupo (e, opcionalmente, de subgrupos), com filtros de status (**A fazer**, **Concluídas**, **Dispensadas** ou **Todos**), pessoa, subgrupo, tag de categoria e busca.
 
 Cada item leva diretamente de volta à publicação de origem para que você possa ler o contexto ao redor. Conversas e publicações com checklists também exibem um contador compacto de progresso (como **2/5**) nas prévias de conversas, nos cabeçalhos de itens e nos cartões de Checklists, contando itens em aberto e concluídos e excluindo os dispensados. Quando uma conversa é bloqueada, seus itens de checklist saem automaticamente das visualizações ativas de Checklists, mas permanecem intactos na conversa.

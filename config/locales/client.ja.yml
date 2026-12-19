@@ -43,6 +43,13 @@ ja:
     task_placeholder: 項目を追加（{'@'}メンションで担当指定、YYYY-MM-DDでリマインダー）
     set_reminder: リマインダーを設定
     reminder_date_tooltip: この日に担当者全員へリマインダーが送信されます
+    from_my_posts: 自分の投稿から
+    assigned_or_from_my_posts: 担当または自分の投稿
+    scope_hint_assigned: "{'@'}メンションされているチェックリスト項目を表示します。グループの「チェックリスト」タブを開くと、そのグループの全項目を確認できます。"
+    scope_hint_from_my_posts: 作成した投稿内のチェックリスト項目を表示します。グループの「チェックリスト」タブを開くと、そのグループの全項目を確認できます。
+    scope_hint_all: "{'@'}メンションされている項目や作成した投稿内のチェックリスト項目を表示します。グループの「チェックリスト」タブを開くと、そのグループの全項目を確認できます。"
+    no_tasks_from_my_posts: 作成した投稿内にチェックリスト項目はありません
+    no_tasks_assigned_or_from_my_posts: 担当または作成した投稿内のチェックリスト項目はありません
   templates:
     template_gallery: テンプレートギャラリー
     title_template: "%{title} テンプレート"

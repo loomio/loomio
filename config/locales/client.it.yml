@@ -44,6 +44,13 @@ it:
     task_placeholder: Aggiungi una voce ({'@'}menziona per assegnare, AAAA-MM-GG per un promemoria)
     set_reminder: Imposta promemoria
     reminder_date_tooltip: In questa data verrà inviato un promemoria a tutte le persone assegnate
+    from_my_posts: Dai miei post
+    assigned_or_from_my_posts: Assegnati o dai miei post
+    scope_hint_assigned: Mostra le voci della checklist in cui sei {'@'}menzionato. Apri la scheda Checklist di un gruppo per vedere tutte le voci di quel gruppo.
+    scope_hint_from_my_posts: Mostra le voci della checklist nei post che hai creato. Apri la scheda Checklist di un gruppo per vedere tutte le voci di quel gruppo.
+    scope_hint_all: Mostra le voci della checklist in cui sei {'@'}menzionato o nei post che hai creato. Apri la scheda Checklist di un gruppo per vedere tutte le voci di quel gruppo.
+    no_tasks_from_my_posts: Non ci sono voci della checklist nei post che hai creato
+    no_tasks_assigned_or_from_my_posts: Non ci sono voci della checklist assegnate a te o nei post che hai creato
   templates:
     template_gallery: Galleria di modelli
     title_template: "%{title} Modello"

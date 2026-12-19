@@ -44,6 +44,13 @@ pt_BR:
     task_placeholder: Adicione um item ({'@'}menção para atribuir, AAAA-MM-DD para lembrete)
     set_reminder: Definir lembrete
     reminder_date_tooltip: Um lembrete será enviado nesta data para todas as pessoas atribuídas
+    from_my_posts: Das minhas publicações
+    assigned_or_from_my_posts: Atribuídas ou das minhas publicações
+    scope_hint_assigned: Mostra itens de checklist com {'@'}menção a você. Abra a aba Checklists de um grupo para ver todos os itens desse grupo.
+    scope_hint_from_my_posts: Mostra itens de checklist em publicações que você criou. Abra a aba Checklists de um grupo para ver todos os itens desse grupo.
+    scope_hint_all: Mostra itens de checklist com {'@'}menção a você ou em publicações que você criou. Abra a aba Checklists de um grupo para ver todos os itens desse grupo.
+    no_tasks_from_my_posts: Não há itens de checklist em publicações que você criou
+    no_tasks_assigned_or_from_my_posts: Não há itens de checklist atribuídos a você ou em publicações que você criou
   templates:
     template_gallery: Galeria de modelos
     title_template: "%{title} Modelo"

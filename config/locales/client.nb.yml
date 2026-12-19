@@ -42,6 +42,13 @@ nb:
     task_placeholder: Legg til et punkt ({'@'}omtale for å tildele, ÅÅÅÅ-MM-DD for påminnelse)
     set_reminder: Sett påminnelse
     reminder_date_tooltip: En påminnelse vil bli sendt på denne datoen til alle som er tildelt
+    from_my_posts: Fra mine innlegg
+    assigned_or_from_my_posts: Tildelt eller fra mine innlegg
+    scope_hint_assigned: Viser sjekklistepunkter der du er {'@'}omtalt. Åpne Sjekklister-fanen i en gruppe for å se alle punkter i den gruppen.
+    scope_hint_from_my_posts: Viser sjekklistepunkter i innlegg du har opprettet. Åpne Sjekklister-fanen i en gruppe for å se alle punkter i den gruppen.
+    scope_hint_all: Viser sjekklistepunkter der du er {'@'}omtalt eller i innlegg du har opprettet. Åpne Sjekklister-fanen i en gruppe for å se alle punkter i den gruppen.
+    no_tasks_from_my_posts: Ingen sjekklistepunkter i innlegg du har opprettet
+    no_tasks_assigned_or_from_my_posts: Ingen sjekklistepunkter er tildelt deg eller i innlegg du har opprettet
   tips:
     get_started_here: Opplev Loomio i 4 enkle trinn
     youve_completed_all_the_steps: "\U0001F389 Du har fullført alle trinnene"

@@ -1,20 +1,20 @@
 ---
 title: Ellenőrzőlisták
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 369ca396ee8ee204
   add-a-checklist: b7c8a1e635e579a6
-  checklists-views: 3015aaf6f36b01f5
+  checklists-views: 7d4cbf322c4e07d9
   working-with-items: b45c6ab8ae797f33
   intended-limits: abdd37d20dfd32d6
 title_source: 4d03ed9d62c879a9
@@ -55,7 +55,7 @@ Adj meg egy vagy több dátumot `YYYY-MM-DD` formátumban (például `2026-12-18
 
 A Loomio a nem zárolt szálak ellenőrzőlista-elemeit két nézetben gyűjti össze, annak a szálnak, szavazásnak vagy hozzászólásnak megfelelően csoportosítva, amelyhez tartoznak:
 
-- A **Minden csoport → Ellenőrzőlisták** nézet a csoportjaidból azokat az ellenőrzőlista-elemeket mutatja, amelyekben **@említve** vagy.
+- A **Minden csoport → Ellenőrzőlisták** nézet alapértelmezés szerint a csoportjaidból azokat az ellenőrzőlista-elemeket mutatja, amelyekben **@említve** vagy, és egy szűrővel átválthatsz a **Bejegyzéseimből** vagy a **Hozzám rendelt vagy a bejegyzéseimből** lehetőségre.
 - A **Csoportoldal → Ellenőrzőlisták** nézet a csoport (és opcionálisan az alcsoportok) ellenőrzőlista-elemeit mutatja állapot (**Teendő**, **Kész**, **Elvetve** vagy **Minden**), személy, alcsoport, kategóriacímke és keresés szerinti szűrőkkel.
 
 Minden elem közvetlenül visszamutat a forrásbejegyzésre, így elolvashatod a környező szövegkörnyezetet. Az ellenőrzőlistát tartalmazó szálak és bejegyzések egy tömör készültségi számlálót is megjelenítenek (például **2/5**) a szálak előnézetén, az elemek fejlécében és az Ellenőrzőlisták kártyáin, amely a nyitott és a kész elemeket számolja, az elvetetteket pedig nem. Ha egy szálat zárolnak, az ellenőrzőlista-elemei automatikusan kikerülnek az aktív Ellenőrzőlisták nézetekből, miközben a szálban érintetlenül megmaradnak.

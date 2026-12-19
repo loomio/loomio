@@ -44,6 +44,13 @@ sl:
     task_placeholder: Dodajte točko ({'@'}omemba za dodelitev, LLLL-MM-DD za opomnik)
     set_reminder: Nastavite opomnik
     reminder_date_tooltip: Na ta datum bo vsem dodeljenim poslan opomnik
+    from_my_posts: Iz mojih objav
+    assigned_or_from_my_posts: Dodeljeno ali iz mojih objav
+    scope_hint_assigned: Prikaže točke kontrolnih seznamov, v katerih ste {'@'}omenjeni. Odprite zavihek Kontrolni seznami skupine, da vidite vse točke v tej skupini.
+    scope_hint_from_my_posts: Prikaže točke kontrolnih seznamov v objavah, ki ste jih ustvarili. Odprite zavihek Kontrolni seznami skupine, da vidite vse točke v tej skupini.
+    scope_hint_all: Prikaže točke kontrolnih seznamov, v katerih ste {'@'}omenjeni, ali tiste v objavah, ki ste jih ustvarili. Odprite zavihek Kontrolni seznami skupine, da vidite vse točke v tej skupini.
+    no_tasks_from_my_posts: V objavah, ki ste jih ustvarili, ni točk kontrolnih seznamov
+    no_tasks_assigned_or_from_my_posts: Ni točk kontrolnih seznamov, dodeljenih vam ali v objavah, ki ste jih ustvarili
   templates:
     template_gallery: Galerija predlog
     title_template: Predloga %{title}

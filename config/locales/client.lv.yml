@@ -42,6 +42,13 @@ lv:
     task_placeholder: Pievienot vienumu ({'@'}piemini, lai piešķirtu, GGGG-MM-DD atgādinājumam)
     set_reminder: Iestatīt atgādinājumu
     reminder_date_tooltip: Šajā datumā visiem piešķirtajiem dalībniekiem tiks nosūtīts atgādinājums
+    from_my_posts: No maniem ierakstiem
+    assigned_or_from_my_posts: Piešķirti vai no maniem ierakstiem
+    scope_hint_assigned: Rāda kontrolsaraksta vienumus, kuros esi {'@'}pieminēts. Atver grupas cilni Kontrolsaraksti, lai redzētu visus vienumus šajā grupā.
+    scope_hint_from_my_posts: Rāda kontrolsaraksta vienumus tavos izveidotajos ierakstos. Atver grupas cilni Kontrolsaraksti, lai redzētu visus vienumus šajā grupā.
+    scope_hint_all: Rāda kontrolsaraksta vienumus, kuros esi {'@'}pieminēts vai kuri ir tavos izveidotajos ierakstos. Atver grupas cilni Kontrolsaraksti, lai redzētu visus vienumus šajā grupā.
+    no_tasks_from_my_posts: Tavos izveidotajos ierakstos nav neviena kontrolsaraksta vienuma
+    no_tasks_assigned_or_from_my_posts: Nav neviena kontrolsaraksta vienuma, kas piešķirts tev vai ir tavos izveidotajos ierakstos
   tips:
     get_started_here: Iepazīsti Loomio 4 vienkāršos soļos
     youve_completed_all_the_steps: "\U0001F389 Visi soļi ir izpildīti!"

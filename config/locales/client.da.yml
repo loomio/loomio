@@ -44,6 +44,13 @@ da:
     task_placeholder: Tilføj et punkt ({'@'}nævn for at tildele, ÅÅÅÅ-MM-DD for påmindelse)
     set_reminder: Indstil påmindelse
     reminder_date_tooltip: En påmindelse vil blive sendt på denne dato til alle tildelte
+    from_my_posts: Fra mine indlæg
+    assigned_or_from_my_posts: Tildelt eller fra mine indlæg
+    scope_hint_assigned: Viser tjeklistepunkter, hvor du er {'@'}nævnt. Åbn en gruppes Tjeklister-fane for at se alle punkter i den gruppe.
+    scope_hint_from_my_posts: Viser tjeklistepunkter i indlæg, du har oprettet. Åbn en gruppes Tjeklister-fane for at se alle punkter i den gruppe.
+    scope_hint_all: Viser tjeklistepunkter, hvor du er {'@'}nævnt, eller i indlæg, du har oprettet. Åbn en gruppes Tjeklister-fane for at se alle punkter i den gruppe.
+    no_tasks_from_my_posts: Der er ingen tjeklistepunkter i indlæg, du har oprettet
+    no_tasks_assigned_or_from_my_posts: Der er ingen tjeklistepunkter tildelt dig eller i indlæg, du har oprettet
   templates:
     template_gallery: Skabelongalleri
     title_template: "%{title} skabelon"

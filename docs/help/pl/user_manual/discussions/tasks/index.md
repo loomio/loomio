@@ -2,23 +2,23 @@
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: c1b3915d1578c00e
   add-a-checklist: 682f070f89a46c6f
-  checklists-views: acf77f105c5d01a6
+  checklists-views: 00a2e1160478de5a
   working-with-items: 9739850bc20dd87b
   intended-limits: 020c4f1589a1c43a
 title: Listy kontrolne
 title_source: 4d03ed9d62c879a9
 title_generated: 86588da609236acd
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Dodaj jedną lub więcej dat w formacie `YYYY-MM-DD` (na przykład `2026-12-18` 
 
 Loomio zbiera elementy list kontrolnych z odblokowanych wątków w dwóch widokach, pogrupowane według wątku, ankiety lub komentarza, do którego należą:
 
-- **Wszystkie grupy → Listy kontrolne** pokazuje elementy list kontrolnych ze wszystkich twoich grup, w których **wspomniano o tobie za pomocą @**.
+- **Wszystkie grupy → Listy kontrolne** domyślnie pokazuje elementy list kontrolnych ze wszystkich twoich grup, w których **wspomniano o tobie za pomocą @**, z filtrem pozwalającym przełączyć na **Z moich wpisów** lub **Przypisane lub z moich wpisów**.
 - **Strona grupy → Listy kontrolne** pokazuje elementy list kontrolnych z całej grupy (oraz opcjonalnie podgrup), z filtrami według statusu (**Do zrobienia**, **Wykonane**, **Odrzucone** lub **Wszystko**), osoby, podgrupy, tagu kategorii i wyszukiwania.
 
 Każdy element prowadzi bezpośrednio do źródłowego wpisu, dzięki czemu możesz przeczytać otaczający go kontekst. Wątki i wpisy z listami kontrolnymi wyświetlają również kompaktowy licznik ukończenia (na przykład **2/5**) na podglądach wątków, nagłówkach elementów oraz kartach Listy kontrolne, zliczający otwarte i wykonane elementy z pominięciem odrzuconych. Gdy wątek zostanie zablokowany, jego elementy list kontrolnych automatycznie znikają z aktywnych widoków Listy kontrolne, pozostając nienaruszone w samym wątku.

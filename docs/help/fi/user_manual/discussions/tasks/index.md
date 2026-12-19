@@ -1,20 +1,20 @@
 ---
 title: Tarkistuslistat
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 2ae0fa31848ad513
   add-a-checklist: '092a579cf55faa93'
-  checklists-views: 56a5081a13532294
+  checklists-views: 9ee5ee6eb0dad0c2
   working-with-items: f6cceb400336e932
   intended-limits: c56fbcc4373065a2
 title_source: 4d03ed9d62c879a9
@@ -55,7 +55,7 @@ Sisällytä määrättyyn tarkistuslistan kohtaan yksi tai useampi päivämäär
 
 Loomio kokoaa tarkistuslistojen kohdat lukitsemattomista ketjuista kahteen näkymään ryhmiteltyinä sen ketjun, kyselyn tai kommentin mukaan, johon ne kuuluvat:
 
-- **Kaikki ryhmät → Tarkistuslistat** näyttää kaikista ryhmistäsi tarkistuslistojen kohdat, joissa sinut on **@mainittu**.
+- **Kaikki ryhmät → Tarkistuslistat** näyttää oletuksena kaikista ryhmistäsi tarkistuslistojen kohdat, joissa sinut on **@mainittu**, ja suodattimella voit vaihtaa näkymäksi **Omista julkaisuistani** tai **Osoitetut tai omista julkaisuistani**.
 - **Ryhmän sivu → Tarkistuslistat** näyttää tarkistuslistojen kohdat koko ryhmästä (ja haluttaessa alaryhmistä) sekä suodattimet tilalle (**Tekemättä**, **Tehty**, **Ohitettu** tai **Kaikki**), henkilölle, alaryhmälle, luokkatunnisteelle ja haulle.
 
 Jokainen kohta linkittää suoraan takaisin alkuperäiseen julkaisuun, jotta voit lukea ympäröivän kontekstin. Ketjut ja julkaisut, joissa on tarkistuslistoja, näyttävät myös tiiviin edistymislaskurin (kuten **2/5**) ketjujen esikatseluissa, kohteiden otsikoissa ja Tarkistuslistat-korteissa; laskuri laskee avoimet ja tehdyt kohdat ja jättää ohitetut pois. Kun ketju lukitaan, sen tarkistuslistojen kohdat poistuvat automaattisesti aktiivisista Tarkistuslistat-näkymistä, mutta säilyvät ennallaan ketjussa.

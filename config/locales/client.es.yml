@@ -44,6 +44,13 @@ es:
     task_placeholder: Añade un elemento ({'@'}menciona para asignar, AAAA-MM-DD para un recordatorio)
     set_reminder: Pon un recordatorio
     reminder_date_tooltip: Se enviará un recordatorio en esta fecha a todas las personas asignadas
+    from_my_posts: De mis publicaciones
+    assigned_or_from_my_posts: Asignadas o de mis publicaciones
+    scope_hint_assigned: Muestra los elementos de listas donde se te {'@'}menciona. Abre la pestaña Listas de tareas de un grupo para ver todos los elementos de ese grupo.
+    scope_hint_from_my_posts: Muestra los elementos de listas en publicaciones que creaste. Abre la pestaña Listas de tareas de un grupo para ver todos los elementos de ese grupo.
+    scope_hint_all: Muestra los elementos de listas donde se te {'@'}menciona o en publicaciones que creaste. Abre la pestaña Listas de tareas de un grupo para ver todos los elementos de ese grupo.
+    no_tasks_from_my_posts: No hay elementos de listas en publicaciones que creaste
+    no_tasks_assigned_or_from_my_posts: No hay elementos de listas asignados a ti ni en publicaciones que creaste
   templates:
     template_gallery: Galería de plantillas
     title_template: "%{title} Plantilla"

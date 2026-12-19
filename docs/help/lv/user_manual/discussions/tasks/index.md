@@ -2,23 +2,23 @@
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 490f55509159dd7e
   add-a-checklist: 52f4687d9590d102
-  checklists-views: 9b64337e49351889
+  checklists-views: a21860b236f5e302
   working-with-items: 33c4660ae769ac43
   intended-limits: 9078940c78084dde
 title: Kontrolsaraksti
 title_source: 4d03ed9d62c879a9
 title_generated: ab7edff699785836
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Iekļauj vienu vai vairākus datumus formātā `YYYY-MM-DD` (piemēram, `2026-12
 
 Loomio apkopo kontrolsarakstu vienumus no neaizslēgtiem pavedieniem divos skatos, grupējot tos pēc pavediena, aptaujas vai komentāra, kuram tie pieder:
 
-- **Visas grupas → Kontrolsaraksti** parāda kontrolsarakstu vienumus visās tavās grupās, kuros tu esi **@pieminēts**.
+- **Visas grupas → Kontrolsaraksti** pēc noklusējuma rāda kontrolsarakstu vienumus visās tavās grupās, kuros tu esi **@pieminēts**, ar filtru pārslēgšanai uz **No maniem ierakstiem** vai **Piešķirti vai no maniem ierakstiem**.
 - **Grupas lapa → Kontrolsaraksti** parāda kontrolsarakstu vienumus visā grupā (un pēc izvēles apakšgrupās) ar filtriem pēc statusa (**Darāms**, **Izpildīts**, **Noraidīts** vai **Visi**), personas, apakšgrupas, kategorijas birkas un meklēšanas.
 
 Katrs vienums ved tieši atpakaļ uz avota ierakstu, lai tu varētu izlasīt apkārtējo kontekstu. Pavedieni un ieraksti ar kontrolsarakstiem rāda arī kompaktu izpildes skaitītāju (piemēram, **2/5**) pavedienu priekšskatījumos, vienumu galvenēs un Kontrolsarakstu kartītēs, skaitot atvērtos un izpildītos vienumus, bet izslēdzot noraidītos. Kad pavediens tiek aizslēgts, tā kontrolsaraksta vienumi automātiski pazūd no aktīvajiem Kontrolsarakstu skatiem, taču paliek neskarti pašā pavedienā.

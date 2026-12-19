@@ -42,6 +42,13 @@ et:
     task_placeholder: Lisa punkt ({'@'}maini määramiseks, AAAA-KK-PP meeldetuletuseks)
     set_reminder: Määra meeldetuletus
     reminder_date_tooltip: Sellel kuupäeval saadetakse meeldetuletus kõigile määratud inimestele
+    from_my_posts: Minu postitustest
+    assigned_or_from_my_posts: Määratud või minu postitustest
+    scope_hint_assigned: Näitab kontrollnimekirja punkte, kus sind on {'@'}mainitud. Kõigi grupi punktide nägemiseks ava grupi vahekaart Kontrollnimekirjad.
+    scope_hint_from_my_posts: Näitab kontrollnimekirja punkte sinu loodud postitustes. Kõigi grupi punktide nägemiseks ava grupi vahekaart Kontrollnimekirjad.
+    scope_hint_all: Näitab kontrollnimekirja punkte, kus sind on {'@'}mainitud või mis on sinu loodud postitustes. Kõigi grupi punktide nägemiseks ava grupi vahekaart Kontrollnimekirjad.
+    no_tasks_from_my_posts: Sinu loodud postitustes pole ühtegi kontrollnimekirja punkti
+    no_tasks_assigned_or_from_my_posts: Ühtegi kontrollnimekirja punkti pole sulle määratud ega sinu loodud postitustes
   tips:
     get_started_here: Tutvu Loomioga 4 lihtsa sammuga
     youve_completed_all_the_steps: "\U0001F389 Oled kõik sammud läbinud!"

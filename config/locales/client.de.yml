@@ -44,6 +44,13 @@ de:
     task_placeholder: Punkt hinzufügen ({'@'}erwähnen zum Zuweisen, JJJJ-MM-TT für Erinnerung)
     set_reminder: Erinnerung setzen
     reminder_date_tooltip: An diesem Datum wird eine Erinnerung an alle zugewiesenen Personen gesendet
+    from_my_posts: Aus meinen Beiträgen
+    assigned_or_from_my_posts: Zugewiesen oder aus meinen Beiträgen
+    scope_hint_assigned: Zeigt Checklistenpunkte, in denen du {'@'}erwähnt bist. Öffne den Tab „Checklisten“ einer Gruppe, um alle Punkte dieser Gruppe zu sehen.
+    scope_hint_from_my_posts: Zeigt Checklistenpunkte in Beiträgen, die du erstellt hast. Öffne den Tab „Checklisten“ einer Gruppe, um alle Punkte dieser Gruppe zu sehen.
+    scope_hint_all: Zeigt Checklistenpunkte, in denen du {'@'}erwähnt bist, oder aus Beiträgen, die du erstellt hast. Öffne den Tab „Checklisten“ einer Gruppe, um alle Punkte dieser Gruppe zu sehen.
+    no_tasks_from_my_posts: Es gibt keine Checklistenpunkte in Beiträgen, die du erstellt hast
+    no_tasks_assigned_or_from_my_posts: Es gibt keine Checklistenpunkte, die dir zugewiesen sind, und keine in Beiträgen, die du erstellt hast
   templates:
     template_gallery: Vorlagengalerie
     title_template: "%{title}-Vorlage"

@@ -44,6 +44,13 @@ fi:
     task_placeholder: Lisää kohta ({'@'}mainitse osoittaaksesi, VVVV-KK-PP muistutusta varten)
     set_reminder: Aseta muistutus
     reminder_date_tooltip: Tänä päivänä lähetetään muistutus kaikille nimetyille henkilöille
+    from_my_posts: Omista julkaisuistani
+    assigned_or_from_my_posts: Osoitetut tai omista julkaisuistani
+    scope_hint_assigned: Näyttää tarkistuslistan kohdat, joissa sinut on {'@'}mainittu. Avaa ryhmän Tarkistuslistat-välilehti nähdäksesi kaikki ryhmän kohdat.
+    scope_hint_from_my_posts: Näyttää tarkistuslistan kohdat luomissasi julkaisuissa. Avaa ryhmän Tarkistuslistat-välilehti nähdäksesi kaikki ryhmän kohdat.
+    scope_hint_all: Näyttää tarkistuslistan kohdat, joissa sinut on {'@'}mainittu tai jotka ovat luomissasi julkaisuissa. Avaa ryhmän Tarkistuslistat-välilehti nähdäksesi kaikki ryhmän kohdat.
+    no_tasks_from_my_posts: Luomissasi julkaisuissa ei ole tarkistuslistan kohtia
+    no_tasks_assigned_or_from_my_posts: Sinulle osoitettuja tai luomissasi julkaisuissa olevia tarkistuslistan kohtia ei ole
   templates:
     template_gallery: Malli galleria
     title_template: "%{title} Malli"

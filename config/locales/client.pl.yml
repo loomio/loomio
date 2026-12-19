@@ -44,6 +44,13 @@ pl:
     task_placeholder: Dodaj element ({'@'}wzmianka, aby przypisać, RRRR-MM-DD dla przypomnienia)
     set_reminder: Ustaw przypomnienie
     reminder_date_tooltip: W tym dniu do wszystkich przypisanych osób zostanie wysłane przypomnienie
+    from_my_posts: Z moich wpisów
+    assigned_or_from_my_posts: Przypisane lub z moich wpisów
+    scope_hint_assigned: Pokazuje elementy list kontrolnych ze {'@'}wzmianką o Tobie. Otwórz zakładkę Listy kontrolne w grupie, aby zobaczyć wszystkie elementy w tej grupie.
+    scope_hint_from_my_posts: Pokazuje elementy list kontrolnych w Twoich wpisach. Otwórz zakładkę Listy kontrolne w grupie, aby zobaczyć wszystkie elementy w tej grupie.
+    scope_hint_all: Pokazuje elementy list kontrolnych ze {'@'}wzmianką o Tobie lub w Twoich wpisach. Otwórz zakładkę Listy kontrolne w grupie, aby zobaczyć wszystkie elementy w tej grupie.
+    no_tasks_from_my_posts: Brak elementów list kontrolnych w Twoich wpisach
+    no_tasks_assigned_or_from_my_posts: Brak elementów list kontrolnych przypisanych do Ciebie lub w Twoich wpisach
   templates:
     template_gallery: Galeria szablonów
     title_template: Szablon %{title}

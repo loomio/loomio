@@ -42,6 +42,13 @@ ko:
     task_placeholder: 항목 추가 ({'@'}멘션으로 배정, YYYY-MM-DD로 알림)
     set_reminder: 알림 설정
     reminder_date_tooltip: 이 날짜에 담당자 모두에게 알림이 전송됩니다
+    from_my_posts: 내 글에서
+    assigned_or_from_my_posts: 내게 배정됨 또는 내 글에서
+    scope_hint_assigned: "{'@'}멘션된 체크리스트 항목을 표시합니다. 그룹의 체크리스트 탭을 열면 해당 그룹의 모든 항목을 볼 수 있습니다."
+    scope_hint_from_my_posts: 작성한 글에 있는 체크리스트 항목을 표시합니다. 그룹의 체크리스트 탭을 열면 해당 그룹의 모든 항목을 볼 수 있습니다.
+    scope_hint_all: "{'@'}멘션되었거나 작성한 글에 있는 체크리스트 항목을 표시합니다. 그룹의 체크리스트 탭을 열면 해당 그룹의 모든 항목을 볼 수 있습니다."
+    no_tasks_from_my_posts: 작성한 글에 체크리스트 항목이 없습니다
+    no_tasks_assigned_or_from_my_posts: 내게 배정되었거나 작성한 글에 있는 체크리스트 항목이 없습니다
   tips:
     get_started_here: 간단한 4단계로 Loomio를 경험해 보세요
     youve_completed_all_the_steps: "\U0001F389 모든 단계를 완료했습니다"

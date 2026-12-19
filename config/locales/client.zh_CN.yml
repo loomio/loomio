@@ -43,6 +43,13 @@ zh_CN:
     task_placeholder: 添加清单项（{'@'}提及以分配，YYYY-MM-DD 设置提醒）
     set_reminder: 设置提醒
     reminder_date_tooltip: 将于该日期向所有被指派人发送提醒
+    from_my_posts: 来自我的帖子
+    assigned_or_from_my_posts: 分配给我或来自我的帖子
+    scope_hint_assigned: 显示{'@'}提及您的清单项。打开群组的“清单”标签页可查看该群组中的所有清单项。
+    scope_hint_from_my_posts: 显示您创建的帖子中的清单项。打开群组的“清单”标签页可查看该群组中的所有清单项。
+    scope_hint_all: 显示{'@'}提及您或您创建的帖子中的清单项。打开群组的“清单”标签页可查看该群组中的所有清单项。
+    no_tasks_from_my_posts: 您创建的帖子中没有清单项
+    no_tasks_assigned_or_from_my_posts: 没有分配给您或您创建的帖子中的清单项
   tips:
     get_started_here: 只需 4 个简单步骤即可体验 Loomio
     youve_completed_all_the_steps: "\U0001F389 您已完成所有步骤！"

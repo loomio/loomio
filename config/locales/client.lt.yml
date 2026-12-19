@@ -42,6 +42,13 @@ lt:
     task_placeholder: Pridėk punktą ({'@'}paminėk priskyrimui, MMMM-MM-DD priminimui)
     set_reminder: Nustatyti priminimą
     reminder_date_tooltip: Šią dieną visiems priskirtiems žmonėms bus išsiųstas priminimas
+    from_my_posts: Iš mano įrašų
+    assigned_or_from_my_posts: Priskirta arba iš mano įrašų
+    scope_hint_assigned: Rodo kontrolinio sąrašo punktus, kuriuose tave {'@'}paminėjo. Atidaryk grupės skirtuką „Kontroliniai sąrašai“, kad matytum visus tos grupės punktus.
+    scope_hint_from_my_posts: Rodo kontrolinio sąrašo punktus tavo sukurtuose įrašuose. Atidaryk grupės skirtuką „Kontroliniai sąrašai“, kad matytum visus tos grupės punktus.
+    scope_hint_all: Rodo kontrolinio sąrašo punktus, kuriuose tave {'@'}paminėjo, arba tavo sukurtuose įrašuose. Atidaryk grupės skirtuką „Kontroliniai sąrašai“, kad matytum visus tos grupės punktus.
+    no_tasks_from_my_posts: Tavo sukurtuose įrašuose nėra kontrolinio sąrašo punktų
+    no_tasks_assigned_or_from_my_posts: Nėra tau priskirtų ar tavo sukurtuose įrašuose esančių kontrolinio sąrašo punktų
   tips:
     get_started_here: Išbandyk Loomio per 4 paprastus žingsnius
     youve_completed_all_the_steps: "\U0001F389 Atlikai visus žingsnius!"

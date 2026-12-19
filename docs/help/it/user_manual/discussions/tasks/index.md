@@ -1,20 +1,20 @@
 ---
 title: Checklist
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 10848bcfe0af5884
   add-a-checklist: 3ab6d598a88a0a26
-  checklists-views: 48b7bde0246a2716
+  checklists-views: 66bc45620b19a21a
   working-with-items: 9472ff405d3a17fc
   intended-limits: 12c3347fbb73b705
 title_source: 4d03ed9d62c879a9
@@ -55,7 +55,7 @@ Includi una o più date nel formato `YYYY-MM-DD` (ad esempio, `2026-12-18`, oppu
 
 Loomio raccoglie le voci delle checklist dalle conversazioni sbloccate in due viste, raggruppate per la conversazione, il sondaggio o il commento a cui appartengono:
 
-- **Tutti i gruppi → Checklist** mostra le voci delle checklist nei tuoi gruppi in cui sei stato **@menzionato**.
+- **Tutti i gruppi → Checklist** mostra per impostazione predefinita le voci delle checklist nei tuoi gruppi in cui sei stato **@menzionato**, con un filtro per passare a **Dai miei post** o **Assegnati o dai miei post**.
 - **Pagina del gruppo → Checklist** mostra le voci delle checklist in tutto il gruppo (e facoltativamente nei sottogruppi), con filtri per stato (**Da fare**, **Eseguiti**, **Ignorati** o **Tutte**), persona, sottogruppo, tag di categoria e ricerca.
 
 Ogni voce rimanda direttamente al post di origine così puoi leggere il contesto circostante. Le conversazioni e i post con checklist mostrano anche un contatore compatto di completamento (come **2/5**) nelle anteprime delle conversazioni, nelle intestazioni delle voci e nelle schede Checklist, contando le voci aperte e completate ed escludendo quelle ignorate. Quando una conversazione viene bloccata, le voci della sua checklist scompaiono automaticamente dalle viste attive delle Checklist pur rimanendo intatte nella conversazione.

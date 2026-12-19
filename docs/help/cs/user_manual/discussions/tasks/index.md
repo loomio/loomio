@@ -2,23 +2,23 @@
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 82732fab3ec759b1
   add-a-checklist: 1982c6885cffa299
-  checklists-views: 98fec1f89f1fbee7
+  checklists-views: 5bc3d21a8520e32f
   working-with-items: 350d73534b748367
   intended-limits: ff15c020817041f1
 title: Seznamy úkolů
 title_source: 4d03ed9d62c879a9
 title_generated: 0efc133eb2ec4304
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Pokud do přiřazené položky seznamu úkolů uvedeš jedno nebo více dat ve f
 
 Loomio shromažďuje položky seznamů úkolů z odemčených vláken do dvou zobrazení, seskupených podle vlákna, ankety nebo komentáře, ke kterému patří:
 
-- **Všechny skupiny → Seznamy úkolů** zobrazuje položky seznamů úkolů napříč tvými skupinami, ve kterých máš **@zmínku**.
+- **Všechny skupiny → Seznamy úkolů** ve výchozím nastavení zobrazuje položky seznamů úkolů napříč tvými skupinami, ve kterých máš **@zmínku**, s filtrem pro přepnutí na **Z mých příspěvků** nebo **Přiřazené nebo z mých příspěvků**.
 - **Stránka skupiny → Seznamy úkolů** zobrazuje položky seznamů úkolů napříč skupinou (a volitelně podskupinami) s filtry podle stavu (**K vyřízení**, **Hotovo**, **Zavrhnuto** nebo **Vše**), osoby, podskupiny, štítku kategorie a vyhledávání.
 
 Každá položka odkazuje přímo zpět na zdrojový příspěvek, takže si můžeš přečíst okolní kontext. Vlákna a příspěvky se seznamy úkolů také zobrazují stručný ukazatel dokončení (například **2/5**) v náhledech vláken, záhlavích položek a na kartách Seznamy úkolů, který počítá otevřené a dokončené položky a vylučuje zavrhnuté. Když se vlákno zamkne, jeho položky seznamů úkolů z aktivních zobrazení Seznamy úkolů automaticky zmizí, zatímco ve vlákně zůstanou nedotčené.

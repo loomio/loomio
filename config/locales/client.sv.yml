@@ -44,6 +44,13 @@ sv:
     task_placeholder: Lägg till en punkt ({'@'}nämn för att tilldela, ÅÅÅÅ-MM-DD för påminnelse)
     set_reminder: Ställ in påminnelse
     reminder_date_tooltip: En påminnelse kommer att skickas detta datum till alla tilldelade
+    from_my_posts: Från mina inlägg
+    assigned_or_from_my_posts: Tilldelade eller från mina inlägg
+    scope_hint_assigned: Visar checklistepunkter där du {'@'}nämns. Öppna fliken Checklistor i en grupp för att se alla punkter i gruppen.
+    scope_hint_from_my_posts: Visar checklistepunkter i inlägg du skapat. Öppna fliken Checklistor i en grupp för att se alla punkter i gruppen.
+    scope_hint_all: Visar checklistepunkter där du {'@'}nämns eller i inlägg du skapat. Öppna fliken Checklistor i en grupp för att se alla punkter i gruppen.
+    no_tasks_from_my_posts: Det finns inga checklistepunkter i inlägg du skapat
+    no_tasks_assigned_or_from_my_posts: Det finns inga checklistepunkter tilldelade dig eller i inlägg du skapat
   templates:
     template_gallery: Mallgalleri
     title_template: "%{title} mall"

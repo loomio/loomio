@@ -44,6 +44,13 @@ hr:
     task_placeholder: Dodajte stavku ({'@'}spomenite za dodjelu, GGGG-MM-DD za podsjetnik)
     set_reminder: Postavite podsjetnik
     reminder_date_tooltip: Na ovaj datum bit će poslan podsjetnik svima kojima je zadatak dodijeljen
+    from_my_posts: Iz mojih objava
+    assigned_or_from_my_posts: Dodijeljeno ili iz mojih objava
+    scope_hint_assigned: Prikazuje stavke kontrolne liste u kojima ste {'@'}spomenuti. Otvorite karticu Kontrolne liste grupe da biste vidjeli sve stavke u toj grupi.
+    scope_hint_from_my_posts: Prikazuje stavke kontrolne liste u objavama koje ste izradili. Otvorite karticu Kontrolne liste grupe da biste vidjeli sve stavke u toj grupi.
+    scope_hint_all: Prikazuje stavke kontrolne liste u kojima ste {'@'}spomenuti ili u objavama koje ste izradili. Otvorite karticu Kontrolne liste grupe da biste vidjeli sve stavke u toj grupi.
+    no_tasks_from_my_posts: Nema stavki kontrolne liste u objavama koje ste izradili
+    no_tasks_assigned_or_from_my_posts: Nema stavki kontrolne liste koje su vam dodijeljene ili u objavama koje ste izradili
   templates:
     template_gallery: Galerija predložaka
     title_template: Predložak %{title}

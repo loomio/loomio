@@ -44,6 +44,13 @@ tr:
     task_placeholder: Öğe ekle (atamak için {'@'}bahsedin, hatırlatma için YYYY-AA-GG)
     set_reminder: Hatırlatma ayarla
     reminder_date_tooltip: Bu tarihte atanan herkese bir hatırlatma gönderilecek
+    from_my_posts: Gönderilerimden
+    assigned_or_from_my_posts: Atanan veya gönderilerimden
+    scope_hint_assigned: Sizden {'@'}bahsedilen kontrol listesi öğelerini gösterir. Bir gruptaki tüm öğeleri görmek için o grubun Kontrol listeleri sekmesini açın.
+    scope_hint_from_my_posts: Oluşturduğunuz gönderilerdeki kontrol listesi öğelerini gösterir. Bir gruptaki tüm öğeleri görmek için o grubun Kontrol listeleri sekmesini açın.
+    scope_hint_all: Sizden {'@'}bahsedilen veya oluşturduğunuz gönderilerdeki kontrol listesi öğelerini gösterir. Bir gruptaki tüm öğeleri görmek için o grubun Kontrol listeleri sekmesini açın.
+    no_tasks_from_my_posts: Oluşturduğunuz gönderilerde kontrol listesi öğesi yok
+    no_tasks_assigned_or_from_my_posts: Size atanmış veya oluşturduğunuz gönderilerde kontrol listesi öğesi yok
   templates:
     template_gallery: Şablon galerisi
     title_template: "%{title} Şablonu"

@@ -1,20 +1,20 @@
 ---
 title: Listas de tareas
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 36849ddc541956d9
   add-a-checklist: ec98b0616eb9317d
-  checklists-views: c84d23aa05654046
+  checklists-views: 14d5e4ddf98dd54f
   working-with-items: 0123474d81c5e5ad
   intended-limits: 432c7ec15a329f57
 title_source: 4d03ed9d62c879a9
@@ -55,7 +55,7 @@ Incluye una o más fechas en el formato `YYYY-MM-DD` (por ejemplo, `2026-12-18`,
 
 Loomio reúne los elementos de listas de tareas de los hilos desbloqueados en dos vistas, agrupados por el hilo, la encuesta o el comentario al que pertenecen:
 
-- **Todos los grupos → Listas de tareas** muestra los elementos de listas de tareas de tus grupos en los que se te **@menciona**.
+- **Todos los grupos → Listas de tareas** muestra de forma predeterminada los elementos de listas de tareas de tus grupos en los que se te **@menciona**, con un filtro para cambiar a **De mis publicaciones** o **Asignadas o de mis publicaciones**.
 - **Página del grupo → Listas de tareas** muestra los elementos de listas de tareas del grupo (y opcionalmente de los subgrupos), con filtros por estado (**Por hacer**, **Hechas**, **Descartadas** o **Todo**), persona, subgrupo, etiqueta de categoría y búsqueda.
 
 Cada elemento enlaza directamente a la publicación original para que puedas leer el contexto que lo rodea. Los hilos y las publicaciones con listas de tareas también muestran un contador compacto de progreso (como **2/5**) en las vistas previas de los hilos, los encabezados de elementos y las tarjetas de Listas de tareas, contando los elementos pendientes y completados pero excluyendo los descartados. Cuando se bloquea un hilo, sus elementos de listas de tareas desaparecen automáticamente de las vistas activas de Listas de tareas, pero permanecen intactos en el hilo.

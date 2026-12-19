@@ -44,6 +44,13 @@ hu:
     task_placeholder: Adj hozzá egy elemet ({'@'}említés a kiosztáshoz, ÉÉÉÉ-HH-NN emlékeztetőhöz)
     set_reminder: Emlékeztető beállítása
     reminder_date_tooltip: Ezen a napon emlékeztetőt küldünk minden hozzárendelt személynek
+    from_my_posts: Saját bejegyzéseimből
+    assigned_or_from_my_posts: Kiosztva vagy saját bejegyzéseimből
+    scope_hint_assigned: Azokat az ellenőrzőlista-elemeket mutatja, amelyekben {'@'}említést kaptál. Nyisd meg egy csoport Ellenőrzőlisták fülét a csoport összes elemének megtekintéséhez.
+    scope_hint_from_my_posts: Az általad írt bejegyzésekben lévő ellenőrzőlista-elemeket mutatja. Nyisd meg egy csoport Ellenőrzőlisták fülét a csoport összes elemének megtekintéséhez.
+    scope_hint_all: Azokat az ellenőrzőlista-elemeket mutatja, amelyekben {'@'}említést kaptál, vagy amelyek az általad írt bejegyzésekben vannak. Nyisd meg egy csoport Ellenőrzőlisták fülét a csoport összes elemének megtekintéséhez.
+    no_tasks_from_my_posts: Nincsenek ellenőrzőlista-elemek az általad írt bejegyzésekben
+    no_tasks_assigned_or_from_my_posts: Nincsenek neked kiosztott vagy az általad írt bejegyzésekben lévő ellenőrzőlista-elemek
   templates:
     template_gallery: Sablongaléria
     title_template: "%{title} Sablon"

@@ -36,11 +36,18 @@ en:
     status_dismissed: Dismissed
     assigned_anyone: Anyone
     assigned_me: Assigned to me
+    from_my_posts: From my posts
+    assigned_or_from_my_posts: Assigned or from my posts
+    scope_hint_assigned: Shows checklist items where you are {'@'}mentioned. Open a group's Checklists tab to see all items in that group.
+    scope_hint_from_my_posts: Shows checklist items in posts you created. Open a group's Checklists tab to see all items in that group.
+    scope_hint_all: Shows checklist items where you are {'@'}mentioned or in posts you created. Open a group's Checklists tab to see all items in that group.
     search_members: Search members
     search_tasks: Search checklists
     no_open_tasks: You don't have any open checklist items
     no_matching_tasks: No checklist items match your filters
     no_tasks_assigned: There are no checklist items assigned to you
+    no_tasks_from_my_posts: There are no checklist items in posts you created
+    no_tasks_assigned_or_from_my_posts: There are no checklist items assigned to you or in posts you created
     progress_label: "{done} of {total} complete"
   tips:
     get_started_here: Experience Loomio in 4 easy steps

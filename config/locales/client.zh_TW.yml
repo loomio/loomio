@@ -45,6 +45,13 @@ zh_TW:
     task_placeholder: 新增項目（{'@'}提及以指派，YYYY-MM-DD 設定提醒）
     set_reminder: 設定提醒
     reminder_date_tooltip: 將於該日期向所有被指派人傳送提醒
+    from_my_posts: 來自我的貼文
+    assigned_or_from_my_posts: 指派給我或來自我的貼文
+    scope_hint_assigned: 顯示{'@'}提及您的檢查清單項目。開啟群組的「檢查清單」分頁可查看該群組的所有項目。
+    scope_hint_from_my_posts: 顯示您建立的貼文中的檢查清單項目。開啟群組的「檢查清單」分頁可查看該群組的所有項目。
+    scope_hint_all: 顯示{'@'}提及您或您建立的貼文中的檢查清單項目。開啟群組的「檢查清單」分頁可查看該群組的所有項目。
+    no_tasks_from_my_posts: 您建立的貼文中沒有檢查清單項目
+    no_tasks_assigned_or_from_my_posts: 沒有指派給您或您建立的貼文中的檢查清單項目
   templates:
     template_gallery: 範本庫
     title_template: "%{title} 模板"

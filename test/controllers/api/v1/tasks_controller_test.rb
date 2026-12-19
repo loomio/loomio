@@ -51,6 +51,99 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
     assert_empty tasks
   end
 
+  test "personal index supports scope=authored and scope=all across record types" do
+    topic = @discussion.topic
+    topic.update!(polls_one_at_a_time: false)
+
+    authored_comment = CommentService.create(
+      comment: Comment.new(parent: @discussion, body: checklist_html(text: "Author comment item"), body_format: 'html'),
+      actor: @author
+    )
+    authored_poll = PollService.create(
+      params: {
+        topic_id: topic.id, title: "Author poll", poll_type: "proposal",
+        details: checklist_html(text: "Author poll item"), details_format: "html",
+        poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now
+      },
+      actor: @author
+    )
+    PollService.close(poll: authored_poll, actor: @author)
+    authored_outcome = OutcomeService.create(
+      outcome: Outcome.new(poll: authored_poll, statement: checklist_html(text: "Author outcome item"), statement_format: "html"),
+      actor: @author
+    )
+    authored_group = Group.create!(
+      name: "Author Checklist Group",
+      creator: @author,
+      description: checklist_html(text: "Author group item"),
+      description_format: "html"
+    )
+    authored_group.add_admin!(@author)
+    other_comment_assigning_author = CommentService.create(
+      comment: Comment.new(parent: @discussion, body: checklist_html(text: "Doer assigned to author", assignee: @author), body_format: 'html'),
+      actor: @doer
+    )
+    self_mentioned_comment = CommentService.create(
+      comment: Comment.new(parent: @discussion, body: checklist_html(text: "Self mentioned item", assignee: @author), body_format: 'html'),
+      actor: @author
+    )
+
+    sign_in @author
+
+    get :index
+    assert_response :success
+    default_names = response.parsed_body.fetch('tasks').map { |t| t['name'] }
+    assert_equal [ "@author Doer assigned to author", "@author Self mentioned item" ].sort, default_names.sort
+
+    get :index, params: { scope: 'authored' }
+    assert_response :success
+    authored_names = response.parsed_body.fetch('tasks').map { |t| t['name'] }
+    assert_includes authored_names, "@doer do the dishes"
+    assert_includes authored_names, "Author comment item"
+    assert_includes authored_names, "Author poll item"
+    assert_includes authored_names, "Author outcome item"
+    assert_includes authored_names, "Author group item"
+    assert_includes authored_names, "@author Self mentioned item"
+    refute_includes authored_names, "@author Doer assigned to author"
+
+    get :index, params: { scope: 'all' }
+    assert_response :success
+    all_tasks = response.parsed_body.fetch('tasks')
+    all_ids = all_tasks.map { |t| t['id'] }
+    assert_equal all_ids.uniq, all_ids, "Expected no duplicate tasks when both assigned and authored"
+    all_names = all_tasks.map { |t| t['name'] }
+    assert_includes all_names, "Author comment item"
+    assert_includes all_names, "@author Doer assigned to author"
+    assert_includes all_names, "@author Self mentioned item"
+  end
+
+  test "personal index with scope=authored excludes locked threads, discarded records, and revoked groups" do
+    locked_disc = DiscussionService.create(params: { title: "Locked authored disc", group_id: @group.id }, actor: @author)
+    locked_disc.update!(description_format: 'html', description: checklist_html(text: "Locked item"))
+    locked_disc.topic.update!(locked_at: Time.current)
+
+    discarded_comment = CommentService.create(
+      comment: Comment.new(parent: @discussion, body: checklist_html(text: "Discarded comment item"), body_format: 'html'),
+      actor: @author
+    )
+    discarded_comment.discard!
+
+    other_group = Group.create!(name: "Revoked Checklist Group", group_privacy: "secret", is_visible_to_public: false)
+    other_group.add_admin!(@author)
+    revoked_disc = DiscussionService.create(params: { title: "Revoked disc", group_id: other_group.id }, actor: @author)
+    revoked_disc.update!(description_format: 'html', description: checklist_html(text: "Revoked group item"))
+    Membership.where(group_id: other_group.id, user_id: @author.id).update_all(revoked_at: Time.current)
+
+    sign_in @author
+    get :index, params: { scope: 'authored' }
+    assert_response :success
+    names = response.parsed_body.fetch('tasks').map { |t| t['name'] }
+    assert_includes names, "@doer do the dishes"
+    refute_includes names, "Locked item"
+    refute_includes names, "Discarded comment item"
+    refute_includes names, "Revoked group item"
+  end
+
   test "index excludes checklist items from locked threads" do
     @discussion.topic.update!(locked_at: Time.current)
 

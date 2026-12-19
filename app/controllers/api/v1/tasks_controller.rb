@@ -1,4 +1,29 @@
 class Api::V1::TasksController < Api::V1::RestfulController
+  AUTHORED_TASK_IDS_SQL = <<~SQL.squish.freeze
+    SELECT tasks.id FROM tasks
+    INNER JOIN discussions ON tasks.record_type = 'Discussion' AND tasks.record_id = discussions.id
+    WHERE tasks.discarded_at IS NULL AND discussions.discarded_at IS NULL AND discussions.author_id = :uid
+    UNION
+    SELECT tasks.id FROM tasks
+    INNER JOIN polls ON tasks.record_type = 'Poll' AND tasks.record_id = polls.id
+    WHERE tasks.discarded_at IS NULL AND polls.discarded_at IS NULL AND polls.author_id = :uid
+    UNION
+    SELECT tasks.id FROM tasks
+    INNER JOIN comments ON tasks.record_type = 'Comment' AND tasks.record_id = comments.id
+    WHERE tasks.discarded_at IS NULL AND comments.discarded_at IS NULL AND comments.user_id = :uid
+    UNION
+    SELECT tasks.id FROM tasks
+    INNER JOIN outcomes ON tasks.record_type = 'Outcome' AND tasks.record_id = outcomes.id
+    INNER JOIN polls ON polls.id = outcomes.poll_id
+    WHERE tasks.discarded_at IS NULL AND polls.discarded_at IS NULL AND outcomes.author_id = :uid
+    UNION
+    SELECT tasks.id FROM tasks
+    INNER JOIN groups ON tasks.record_type = 'Group' AND tasks.record_id = groups.id
+    WHERE tasks.discarded_at IS NULL AND groups.discarded_at IS NULL AND groups.creator_id = :uid
+  SQL
+  AUTHORED_TASKS_WHERE_SQL = "tasks.id IN (#{AUTHORED_TASK_IDS_SQL})".freeze
+  ALL_PERSONAL_TASKS_WHERE_SQL = "tasks.id IN (SELECT task_id FROM tasks_users WHERE user_id = :uid UNION #{AUTHORED_TASK_IDS_SQL})".freeze
+
   def index
     if params[:group_id].present?
       group = Group.kept.find(params[:group_id])
@@ -18,7 +43,7 @@ class Api::V1::TasksController < Api::V1::RestfulController
 
       self.collection = filter_visible_tasks(scope.includes(:record, :tasks_users).order(:record_type, :record_id, :position).to_a)
     else
-      tasks = tasks_for_user(Task.kept, current_user.id)
+      tasks = personal_tasks_scope(current_user.id, params[:scope])
           .includes(:record, :tasks_users)
           .order(:record_type, :record_id, :position)
           .to_a
@@ -66,6 +91,22 @@ class Api::V1::TasksController < Api::V1::RestfulController
   end
 
   private
+
+  # Scopes personal checklists by @mention assignment and/or post authorship.
+  # Record visibility, locked-thread exclusion, and membership checks run in
+  # filter_visible_tasks afterwards.
+  def personal_tasks_scope(user_id, scope_param)
+    return Task.none if user_id.blank?
+
+    case scope_param
+    when 'authored'
+      Task.kept.where(AUTHORED_TASKS_WHERE_SQL, uid: user_id)
+    when 'all'
+      Task.kept.where(ALL_PERSONAL_TASKS_WHERE_SQL, uid: user_id)
+    else
+      tasks_for_user(Task.kept, user_id)
+    end
+  end
 
   def tasks_for_user(scope, user_id)
     scope.where(

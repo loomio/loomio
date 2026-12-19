@@ -42,6 +42,13 @@ cs:
     task_placeholder: Přidat položku ({'@'}zmínka pro přiřazení, RRRR-MM-DD pro připomínku)
     set_reminder: Nastavit připomínku
     reminder_date_tooltip: V tento den bude všem přiřazeným osobám odeslána připomínka
+    from_my_posts: Z mých příspěvků
+    assigned_or_from_my_posts: Přiřazené nebo z mých příspěvků
+    scope_hint_assigned: Zobrazuje položky seznamu, kde máš {'@'}zmínku. Pro zobrazení všech položek ve skupině otevři její kartu Seznamy úkolů.
+    scope_hint_from_my_posts: Zobrazuje položky seznamu ve tvých příspěvcích. Pro zobrazení všech položek ve skupině otevři její kartu Seznamy úkolů.
+    scope_hint_all: Zobrazuje položky seznamu, kde máš {'@'}zmínku nebo které jsou ve tvých příspěvcích. Pro zobrazení všech položek ve skupině otevři její kartu Seznamy úkolů.
+    no_tasks_from_my_posts: Ve tvých příspěvcích nejsou žádné položky seznamu
+    no_tasks_assigned_or_from_my_posts: Nemáš žádné přiřazené položky seznamu ani položky ve tvých příspěvcích
   tips:
     get_started_here: Poznej Loomio ve 4 snadných krocích
     youve_completed_all_the_steps: "\U0001F389 Všechny kroky máš hotové!"

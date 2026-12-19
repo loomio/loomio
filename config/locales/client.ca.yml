@@ -44,6 +44,13 @@ ca:
     task_placeholder: Afegeix un element ({'@'}menció per assignar, AAAA-MM-DD per a un recordatori)
     set_reminder: Defineix un recordatori
     reminder_date_tooltip: S'enviarà un recordatori en aquesta data a totes les persones assignades
+    from_my_posts: De les meves publicacions
+    assigned_or_from_my_posts: Assignades o de les meves publicacions
+    scope_hint_assigned: Mostra els elements de llista on se t'ha {'@'}mencionat. Obre la pestanya Llistes de comprovació d'un grup per veure tots els elements d'aquest grup.
+    scope_hint_from_my_posts: Mostra els elements de llista de les publicacions que has creat. Obre la pestanya Llistes de comprovació d'un grup per veure tots els elements d'aquest grup.
+    scope_hint_all: Mostra els elements de llista on se t'ha {'@'}mencionat o de les publicacions que has creat. Obre la pestanya Llistes de comprovació d'un grup per veure tots els elements d'aquest grup.
+    no_tasks_from_my_posts: No hi ha cap element de llista a les publicacions que has creat
+    no_tasks_assigned_or_from_my_posts: No hi ha cap element de llista assignat a tu ni a les publicacions que has creat
   templates:
     template_gallery: Galeria de plantilles
     title_template: Plantilla %{title}

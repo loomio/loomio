@@ -1,20 +1,20 @@
 ---
 title: Checklists
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 6f5946ad48176a35
   add-a-checklist: b0fca7d5515482fc
-  checklists-views: ff3b4ffad531e945
+  checklists-views: 0a9b546d4b12b3cb
   working-with-items: 8a47269e035c25a0
   intended-limits: 715ada6cbf244504
 title_source: 4d03ed9d62c879a9
@@ -55,7 +55,7 @@ Voeg een of meer datums in de indeling `YYYY-MM-DD` (bijvoorbeeld `2026-12-18`, 
 
 Loomio verzamelt checklistitems uit ontgrendelde threads in twee weergaven, gegroepeerd op de thread, peiling of reactie waartoe ze behoren:
 
-- **Alle groepen → Checklists** toont checklistitems uit al je groepen waarin je bent **@vermeld**.
+- **Alle groepen → Checklists** toont standaard checklistitems uit al je groepen waarin je bent **@vermeld**, met een filter om over te schakelen naar **Uit mijn berichten** of **Toegewezen of uit mijn berichten**.
 - **Groepspagina → Checklists** toont checklistitems uit de groep (en optioneel subgroepen), met filters voor status (**Te doen**, **Voltooid**, **Afgewezen** of **Alle**), persoon, subgroep, categorielabel en zoeken.
 
 Elk item linkt direct terug naar het oorspronkelijke bericht, zodat je de omliggende context kunt lezen. Threads en berichten met checklists tonen ook een compacte voltooiingsteller (zoals **2/5**) op threadvoorbeelden, kopteksten van items en Checklists-kaarten, waarbij openstaande en voltooide items worden meegeteld en afgewezen items buiten beschouwing blijven. Wanneer een thread wordt vergrendeld, verdwijnen de bijbehorende checklistitems automatisch uit de actieve Checklists-weergaven, terwijl ze in de thread behouden blijven.

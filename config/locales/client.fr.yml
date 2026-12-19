@@ -44,6 +44,13 @@ fr:
     task_placeholder: Ajouter un élément ({'@'}mention pour attribuer, AAAA-MM-JJ pour un rappel)
     set_reminder: Définir un rappel
     reminder_date_tooltip: Un rappel sera envoyé à cette date à toutes les personnes assignées
+    from_my_posts: De mes publications
+    assigned_or_from_my_posts: Attribuées ou de mes publications
+    scope_hint_assigned: Affiche les éléments de liste où vous êtes {'@'}mentionné. Ouvrez l’onglet Listes de tâches d’un groupe pour voir tous ses éléments.
+    scope_hint_from_my_posts: Affiche les éléments de liste dans les publications que vous avez créées. Ouvrez l’onglet Listes de tâches d’un groupe pour voir tous ses éléments.
+    scope_hint_all: Affiche les éléments de liste où vous êtes {'@'}mentionné ou dans les publications que vous avez créées. Ouvrez l’onglet Listes de tâches d’un groupe pour voir tous ses éléments.
+    no_tasks_from_my_posts: Aucun élément de liste dans les publications que vous avez créées
+    no_tasks_assigned_or_from_my_posts: Aucun élément de liste ne vous est attribué ou ne figure dans les publications que vous avez créées
   templates:
     template_gallery: Galerie de modèles
     title_template: "%{title} Modèle"
