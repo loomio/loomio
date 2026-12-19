@@ -38,7 +38,7 @@ describe('TagAbility.canCreate', () => {
     };
 
     // Viewing a poll before opening the discussion form must not break tags.
-    PollAbility.canAnnounce({groupId: 1, group: () => group});
+    PollAbility.canAnnounce({groupId: 1, group: () => group, adminsInclude: () => false, membersInclude: () => member});
     expect(TagAbility.canCreate(group)).toBe(allowed);
   });
 
