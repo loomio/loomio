@@ -414,6 +414,7 @@ ko:
       customize: 맞춤 설정
       undo: 실행 취소
       dismiss: 무시
+      select: 선택
     formatting_help:
       label: 서식
       title: Markdown으로 글 서식을 지정하는 방법을 알아보세요
@@ -1695,7 +1696,6 @@ ko:
     parent_group_members_can_see_private_threads: 상위 그룹 멤버가 비공개 스레드를 볼 수 있습니다
     parent_group_members_can_see_private_threads_help: "%{parent}의 멤버가 이 그룹의 스레드와 투표를 볼 수 있도록 허용합니다. 참여는 할 수 없습니다"
     members_can_announce: 멤버가 그룹 전체에 알릴 수 있습니다
-    members_can_announce_help: 멤버가 스레드나 투표를 그룹 전체에 알릴 수 있도록 허용합니다
     members_can_add_members: 멤버가 멤버를 초대할 수 있습니다
     members_can_add_members_help: 멤버가 이 그룹에 가입할 사람을 초대할 수 있도록 허용합니다
     members_can_add_guests: 멤버가 게스트를 초대할 수 있습니다
@@ -1741,6 +1741,7 @@ ko:
     role_option_members: 모든 멤버
     role_option_moderators: 모더레이터 및 그룹 관리자
     role_option_admins: 그룹 관리자만
+    members_can_announce_help: 멤버가 스레드나 그룹 @멘션으로 그룹의 모든 사람에게 알림을 보낼 수 있도록 허용합니다
   export_data_modal:
     title: 데이터를 어떻게 사용하시겠어요?
     as_csv: 스프레드시트에서 열기

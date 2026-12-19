@@ -394,6 +394,7 @@ zh_CN:
       save_as_template: 保存为模板
       undo: 撤销
       dismiss: 忽略
+      select: 选择
     formatting_help:
       label: 格式化
       title: 学习如何使用 Markdown 格式化文本
@@ -1617,7 +1618,6 @@ zh_CN:
     parent_group_members_can_see_private_threads: 上级群组成员可查看私密帖子
     parent_group_members_can_see_private_threads_help: 允许 %{parent} 的成员查看本群组内的帖子和投票，但不能参与
     members_can_announce: 成员可以通知群里的所有人。
-    members_can_announce_help: 允许成员通知群组中的所有人有关帖子或投票的信息。
     members_can_add_members: 成员可以邀请其他成员
     members_can_add_members_help: 允许成员邀请其他人加入此群组
     members_can_add_guests: 成员可以邀请访客
@@ -1672,6 +1672,7 @@ zh_CN:
     role_option_members: 所有成员
     role_option_moderators: 版主和群组管理员
     role_option_admins: 仅群组管理员
+    members_can_announce_help: 允许成员就帖子或通过 @提及 群组来通知群组内所有人
   group_export_modal:
     title: 导出组数据
     body: <p>您可以随时下载您所在子群组的数据副本。<a href="https://help.loomio.org/en/user_manual/groups/data_export/">了解更多信息。</a></p><p>根据子群组人数，完成此操作大约需要几分钟。完成后，您将收到一封包含文件下载链接的电子邮件。</p>

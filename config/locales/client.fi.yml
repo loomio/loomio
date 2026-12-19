@@ -368,6 +368,7 @@ fi:
       save_as_template: Tallenna mallina
       undo: Kumoa
       dismiss: Ohita
+      select: Valitse
     formatting_help:
       label: Muotoilu
       title: Opi käyttämään Markdownia tekstin muotoiluun
@@ -1530,7 +1531,6 @@ fi:
     parent_group_members_can_see_private_threads: Pääryhmän jäsenet näkevät yksityiset ketjut
     parent_group_members_can_see_private_threads_help: Salli ryhmän %{parent} jäsenten nähdä tämän ryhmän ketjut ja kyselyt, mutta ei osallistua niihin
     members_can_announce: Jäsenet voivat ilmoittaa kaikille ryhmän jäsenille
-    members_can_announce_help: Salli jäsenten ilmoittaa kaikille ryhmän jäsenille viestiketjusta tai kyselystä
     members_can_add_members: Jäsenet voivat kutsua jäseniä
     members_can_add_members_help: Salli jäsenten kutsua ihmisiä liittymään tähän ryhmään
     members_can_add_guests: Jäsenet voivat kutsua vieraita
@@ -1590,6 +1590,7 @@ fi:
     role_option_members: Kaikki jäsenet
     role_option_moderators: Moderaattorit ja ryhmän ylläpitäjät
     role_option_admins: Vain ryhmän ylläpitäjät
+    members_can_announce_help: Salli jäsenten ilmoittaa kaikille ryhmässä ketjusta tai @mainitsemalla ryhmän
   group_export_modal:
     title: Vie ryhmätiedot
     body: <p>Voit ladata kopion ryhmäsi tiedoista milloin tahansa. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Lue lisää.</a></p><p> Suorittaminen kestää muutaman minuutin ryhmäsi koosta riippuen. Kun se on valmis, saat sähköpostin, jossa on linkki tiedoston lataamiseen.</p>

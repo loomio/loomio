@@ -370,6 +370,7 @@ hu:
       save_as_template: Mentés sablonként
       undo: Visszavonás
       dismiss: Elvetés
+      select: Kiválasztás
     formatting_help:
       label: Formázás
       title: Így használhatod a Markdown-t a szöveg formázására
@@ -1536,7 +1537,6 @@ hu:
     parent_group_members_can_see_private_threads: A szülőcsoport tagjai láthatják a privát szálakat
     parent_group_members_can_see_private_threads_help: Engedd meg a(z) %{parent} tagjainak, hogy lássák a csoport szálait és szavazásait, de ne vehessenek részt bennük
     members_can_announce: A tagok mindenkit értesíthetnek a csoportban
-    members_can_announce_help: Lehetővé teszi a tagok számára, hogy értesítsenek mindenkit a csoportban egy témaszálról vagy szavazásról
     members_can_add_members: A tagok meghívhatnak tagokat
     members_can_add_members_help: A tagok meghívhatnak másokat a csoportba
     members_can_add_guests: A tagok meghívhatnak vendégeket
@@ -1596,6 +1596,7 @@ hu:
     role_option_members: Minden tag
     role_option_moderators: Moderátorok és csoportadminok
     role_option_admins: Csak csoportadminok
+    members_can_announce_help: Engedélyezd a tagoknak, hogy értesítsék a csoport minden tagját egy szálról vagy a csoport @említésével
   group_export_modal:
     title: Csoport adatok letöltése
     body: <p>A csoport adatainak másolatát bármikor letöltheti. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Tudj meg többet.</a></p><p> A kitöltése a csoport méretétől függően néhány percet vesz igénybe. Ha készen áll, e-mailben kap egy linket a fájl letöltéséhez.</p>

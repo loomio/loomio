@@ -368,6 +368,7 @@ sv:
       save_as_template: Spara som mall
       undo: Ångra
       dismiss: Avfärda
+      select: Välj
     formatting_help:
       label: Utformning
       title: Lär dig hur du använder Märkspråk för att formatera din text
@@ -1538,7 +1539,6 @@ sv:
     parent_group_members_can_see_private_threads: Huvudgruppens medlemmar kan se privata trådar
     parent_group_members_can_see_private_threads_help: Låt medlemmar i %{parent} se trådar och omröstningar i den här gruppen, men inte delta
     members_can_announce: Medlemmar kan meddela alla i gruppen
-    members_can_announce_help: Tillåt medlemmar att meddela alla i gruppen om en tråd eller omröstning
     members_can_add_members: Medlemmar kan bjuda in medlemmar
     members_can_add_members_help: Tillåt medlemmar att bjuda in personer att gå med i den här gruppen
     members_can_add_guests: Medlemmar kan bjuda in gäster
@@ -1598,6 +1598,7 @@ sv:
     role_option_members: Alla medlemmar
     role_option_moderators: Moderatorer och gruppadmins
     role_option_admins: Endast gruppadmins
+    members_can_announce_help: Tillåt medlemmar att meddela alla i gruppen om en tråd eller genom att @nämna gruppen
   group_export_modal:
     title: Exportera gruppdata
     body: <p>Du kan ladda ner en kopia av din grupps data när som helst. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Få reda på mer.</a></p><p> Det tar några minuter att slutföra, beroende på storleken på din grupp. När den är klar får du ett e-postmeddelande med en länk för att ladda ner filen.</p>

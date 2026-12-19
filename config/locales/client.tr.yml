@@ -368,6 +368,7 @@ tr:
       save_as_template: Şablon olarak kaydet
       undo: Geri al
       dismiss: Yoksay
+      select: Seç
     formatting_help:
       label: Biçimlendirme
       title: Metninizi biçimlendirmek için Markdown'u nasıl kullanacağınızı öğrenin
@@ -1530,7 +1531,6 @@ tr:
     parent_group_members_can_see_private_threads: Ana grup üyeleri özel ileti dizilerini görebilir
     parent_group_members_can_see_private_threads_help: "%{parent} üyelerinin bu gruptaki ileti dizilerini ve anketleri görmesine izin verin; katılamazlar"
     members_can_announce: Üyeler gruptaki herkese bildirimde bulunabilir
-    members_can_announce_help: Üyelerin gruptaki herkesi bir konu veya anket hakkında bilgilendirmesine izin ver
     members_can_add_members: Üyeler üye davet edebilir
     members_can_add_members_help: Üyelerin, kişileri bu gruba katılmaya davet etmesine izin ver
     members_can_add_guests: Üyeler misafir davet edebilir
@@ -1590,6 +1590,7 @@ tr:
     role_option_members: Tüm üyeler
     role_option_moderators: Moderatörler ve grup yöneticileri
     role_option_admins: Yalnızca grup yöneticileri
+    members_can_announce_help: Üyelerin bir ileti dizisi hakkında veya gruptan @bahsederek gruptaki herkese bildirim göndermesine izin verin
   group_export_modal:
     title: Grup verilerini dışa aktar
     body: <p>Grubunuzun verilerinin bir kopyasını istediğiniz zaman indirebilirsiniz. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Daha fazlasını bul.</a></p><p> Grubunuzun büyüklüğüne bağlı olarak tamamlanması birkaç dakika sürer. Hazır olduğunda dosyayı indirme bağlantısını içeren bir e-posta alacaksınız.</p>

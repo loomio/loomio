@@ -370,6 +370,7 @@ zh_TW:
       save_as_template: 另存為範本
       undo: 復原
       dismiss: 忽略
+      select: 選擇
     formatting_help:
       label: 格式化
       title: 學習如何使用 Markdown 來格式化您的文字
@@ -1538,7 +1539,6 @@ zh_TW:
     parent_group_members_can_see_private_threads: 上層群組成員可查看私人對話串
     parent_group_members_can_see_private_threads_help: 允許 %{parent} 的成員查看此群組的對話串與投票，但不能參與
     members_can_announce: 成員可以通知任何在群組裡的人
-    members_can_announce_help: 允許成員通知所有在群組中的人關於討論串或投票的訊息
     members_can_add_members: 成員可以邀請成員
     members_can_add_members_help: 允許成員邀請夥伴加入此群組
     members_can_add_guests: 成員可以邀請訪客
@@ -1599,6 +1599,7 @@ zh_TW:
     role_option_members: 所有成員
     role_option_moderators: 版主與群組管理員
     role_option_admins: 僅群組管理員
+    members_can_announce_help: 允許成員就對話串或透過 @提及群組，通知群組所有人
   group_export_modal:
     title: 匯出群組資料
     body: |

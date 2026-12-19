@@ -376,6 +376,7 @@ pt_BR:
       save_as_template: Salvar como modelo
       undo: Desfazer
       dismiss: Dispensar
+      select: Selecionar
     formatting_help:
       label: Formatação
       title: Aprenda como usar Markdown para formatar seu texto
@@ -1557,7 +1558,6 @@ pt_BR:
     parent_group_members_can_see_private_threads: Membros do grupo principal podem ver conversas privadas
     parent_group_members_can_see_private_threads_help: Permitir que membros de %{parent} vejam conversas e enquetes deste grupo, sem participar
     members_can_announce: Os membros podem notificar todos no grupo
-    members_can_announce_help: Permitir que os membros notifiquem todos no grupo sobre um tópico ou enquete
     members_can_add_members: Os membros podem convidar membros
     members_can_add_members_help: Permitir que os membros convidem pessoas para participar deste grupo
     members_can_add_guests: Os membros podem convidar convidados
@@ -1617,6 +1617,7 @@ pt_BR:
     role_option_members: Todos os membros
     role_option_moderators: Moderadores e admins do grupo
     role_option_admins: Apenas admins do grupo
+    members_can_announce_help: Permite que membros notifiquem todos no grupo sobre uma conversa ou @mencionando o grupo
   group_export_modal:
     title: Exportar data do grupo
     body: |

@@ -16,6 +16,8 @@ export default {
   AuthSigninForm: 'auth/signin_form',
   AuthSignupForm: 'auth/signup_form',
   ActiveTimeAgo: 'common/active_time_ago',
+  BatchBar: 'common/batch_bar',
+  BatchSelectButton: 'common/batch_select_button',
   ChangePasswordForm: 'profile/change_password_form',
   PasskeySettings: 'profile/passkey_settings',
   ChangePictureForm: 'profile/change_picture_form',

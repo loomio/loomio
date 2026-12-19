@@ -368,6 +368,7 @@ ca:
       save_as_template: Desa com a plantilla
       undo: Desfés
       dismiss: Descarta
+      select: Selecciona
     formatting_help:
       label: Formatació
       title: Aprèn a escriure el text en format Markdown
@@ -1536,7 +1537,6 @@ ca:
     parent_group_members_can_see_private_threads: Els membres del grup principal poden veure els fils privats
     parent_group_members_can_see_private_threads_help: Permet als membres de %{parent} veure els fils i les enquestes d'aquest grup, però no participar-hi
     members_can_announce: Els membres poden notificar a tots els membres del grup
-    members_can_announce_help: Permet als membres notificar a tots els membres del grup sobre un fil o una enquesta
     members_can_add_members: Els membres poden convidar membres
     members_can_add_members_help: Permet als membres convidar persones a unir-se a aquest grup
     members_can_add_guests: Els membres poden convidar convidats
@@ -1596,6 +1596,7 @@ ca:
     role_option_members: Tots els membres
     role_option_moderators: Moderadors i admins del grup
     role_option_admins: Només admins del grup
+    members_can_announce_help: Permet als membres notificar tothom del grup sobre un fil o @mencionant el grup
   group_export_modal:
     title: Exporta dades del grup
     body: |

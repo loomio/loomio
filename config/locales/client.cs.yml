@@ -414,6 +414,7 @@ cs:
       customize: Přizpůsobit
       undo: Vrátit
       dismiss: Zavrhnout
+      select: Vybrat
     formatting_help:
       label: Formátování
       title: Nauč se formátovat text pomocí Markdownu
@@ -1863,7 +1864,6 @@ cs:
     parent_group_members_can_see_private_threads: Členové nadřazené skupiny vidí soukromá vlákna
     parent_group_members_can_see_private_threads_help: Povolit členům skupiny %{parent} prohlížet vlákna a ankety v této skupině, ale ne se jich účastnit
     members_can_announce: Členové mohou upozornit všechny ve skupině
-    members_can_announce_help: Povolit členům upozornit všechny ve skupině na vlákno nebo anketu
     members_can_add_members: Členové mohou zvát členy
     members_can_add_members_help: Povolit členům zvát lidi do této skupiny
     members_can_add_guests: Členové mohou zvát hosty
@@ -1908,6 +1908,7 @@ cs:
     role_option_members: Všichni členové
     role_option_moderators: Moderátoři a správci skupiny
     role_option_admins: Jen správci skupiny
+    members_can_announce_help: Povolit členům upozornit všechny ve skupině na vlákno nebo @zmínkou skupiny
   group_export_modal:
     title: Exportovat data skupiny
     body: |

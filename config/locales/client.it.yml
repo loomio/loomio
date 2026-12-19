@@ -376,6 +376,7 @@ it:
       save_as_template: Salva come modello
       undo: Annulla
       dismiss: Ignora
+      select: Seleziona
     formatting_help:
       label: Formattazione
       title: Impara come usare il Markdown per formattare il tuo testo
@@ -1556,7 +1557,6 @@ it:
     parent_group_members_can_see_private_threads: I membri del gruppo principale possono vedere le conversazioni private
     parent_group_members_can_see_private_threads_help: Consenti ai membri di %{parent} di vedere le conversazioni e i sondaggi di questo gruppo, senza partecipare
     members_can_announce: I membri possono avvisare tutti i membri del gruppo
-    members_can_announce_help: Consenti ai membri di notificare a tutti i membri del gruppo un thread o un sondaggio
     members_can_add_members: I membri possono invitare i membri
     members_can_add_members_help: Consenti ai membri di invitare persone a unirsi a questo gruppo
     members_can_add_guests: I membri possono invitare gli ospiti
@@ -1616,6 +1616,7 @@ it:
     role_option_members: Tutti i membri
     role_option_moderators: Moderatori e amministratori del gruppo
     role_option_admins: Solo amministratori del gruppo
+    members_can_announce_help: Permetti ai membri di avvisare tutti nel gruppo di una conversazione o @menzionando il gruppo
   group_export_modal:
     title: Esporta i dati del gruppo
     body: <p>Puoi scaricare una copia dei dati del tuo gruppo in qualsiasi momento. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Scopri di più.</a></p><p> Il completamento richiede alcuni minuti, a seconda delle dimensioni del gruppo. Quando sarà pronto riceverai un'e-mail con un link per scaricare il file.</p>

@@ -368,6 +368,7 @@ he:
       save_as_template: שמירה כתבנית
       undo: ביטול פעולה
       dismiss: דחייה
+      select: בחירה
     formatting_help:
       label: פורמט
       title: למד איך להשתמש בMarkdown כדי לסגנן את הטקסט שלך
@@ -1534,7 +1535,6 @@ he:
     parent_group_members_can_see_private_threads: חברי קבוצת האם יכולים לראות שרשורים פרטיים
     parent_group_members_can_see_private_threads_help: לאפשר לחברי %{parent} לראות שרשורים וסקרים בקבוצה זו, אך לא להשתתף בהם
     members_can_announce: חברים יכולים להודיע לכולם בקבוצה
-    members_can_announce_help: אפשר לחברים להודיע לכולם בקבוצה על שרשור או סקר
     members_can_add_members: חברים יכולים להזמין חברים
     members_can_add_members_help: אפשר לחברים להזמין אנשים להצטרף לקבוצה זו
     members_can_add_guests: חברים יכולים להזמין אורחים
@@ -1594,6 +1594,7 @@ he:
     role_option_moderators: מודרטורים ומנהלי קבוצה
     role_option_admins: מנהלי קבוצה בלבד
     who_can_add_members_help: בחירה אילו תפקידים יכולים להזמין אנשים להצטרף לקבוצה זו ולבדוק בקשות הצטרפות. מודרטורים עם הרשאה זו יכולים גם להסיר חברים רגילים.
+    members_can_announce_help: לאפשר לחברים ליידע את כולם בקבוצה על שרשור או באמצעות אזכור הקבוצה עם @
   group_export_modal:
     title: יצוא נתונים מהקבוצה
     body: |

@@ -368,6 +368,7 @@ pl:
       save_as_template: Zapisz jako szablon
       undo: Cofnij
       dismiss: Odrzuć
+      select: Wybierz
     formatting_help:
       label: Formatowanie
       title: Naucz się używać Markdown, by sformatować swój tekst
@@ -1536,7 +1537,6 @@ pl:
     parent_group_members_can_see_private_threads: Członkowie grupy nadrzędnej mogą widzieć prywatne wątki
     parent_group_members_can_see_private_threads_help: Pozwól członkom grupy %{parent} przeglądać wątki i ankiety w tej grupie, ale bez możliwości udziału
     members_can_announce: Członkowie mogą powiadomić wszystkich w grupie
-    members_can_announce_help: Zezwalaj członkom na powiadamianie wszystkich członków grupy o wątku lub ankiecie
     members_can_add_members: Członkowie mogą zapraszać członków
     members_can_add_members_help: Zezwalaj członkom na zapraszanie osób do dołączenia do tej grupy
     members_can_add_guests: Członkowie mogą zapraszać gości
@@ -1596,6 +1596,7 @@ pl:
     role_option_members: Wszyscy członkowie
     role_option_moderators: Moderatorzy i administratorzy grupy
     role_option_admins: Tylko administratorzy grupy
+    members_can_announce_help: Pozwól członkom powiadamiać wszystkich w grupie o wątku lub przez @wzmiankę o grupie
   group_export_modal:
     title: Eksportuj dane grupy
     body: |

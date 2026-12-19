@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, onBeforeUnmount, onMounted, ref, toRef } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref, toRef, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import Session from '@/shared/services/session';
 import EventBus from '@/shared/services/event_bus';
@@ -16,10 +16,12 @@ const props = defineProps({
   showGroupName: { type: Boolean, default: true },
   group: { type: Object, default: null },
   filterParams: { type: Object, default: null },
-  scopeLabel: { type: String, default: '' }
+  scopeLabel: { type: String, default: '' },
+  selecting: { type: Boolean, default: false },
+  toolbarTarget: { type: Object, default: null }
 });
 
-const emit = defineEmits(['refresh']);
+const emit = defineEmits(['refresh', 'update:selecting']);
 const { t } = useI18n();
 const busy = ref(false);
 
@@ -38,6 +40,7 @@ const {
   effectiveCount,
   canSelectAllMatching,
   isSelected,
+  setSelecting,
   toggle,
   togglePage,
   confirmSelectAllMatching,
@@ -48,6 +51,18 @@ const {
   total: totalRef,
   filterParams: filterParamsRef,
   scopeKey
+});
+
+watch(() => props.selecting, (val) => {
+  if (val !== selectionMode.value) {
+    setSelecting(val);
+  }
+}, { immediate: true });
+
+watch(selectionMode, (val) => {
+  if (val !== props.selecting) {
+    emit('update:selecting', val);
+  }
 });
 
 const effectiveScopeLabel = computed(() => props.scopeLabel || t('batch_topics.matching_threads'));
@@ -239,127 +254,117 @@ onBeforeUnmount(() => {
 
 <template lang="pug">
 .topic-preview-list
-  .topic-batch-bar.d-flex.align-center.flex-wrap.ga-1.px-4.py-1(v-if="isSignedIn && selectionMode")
-    v-checkbox-btn.topic-batch-bar__select-all(
-      inline
-      :model-value="allPageSelected || selectAllMatching"
+  Teleport(:to="toolbarTarget" :disabled="!toolbarTarget")
+    batch-bar(
+      v-if="isSignedIn && selectionMode"
+      prefix="topic-batch-bar"
+      :count="effectiveCount"
+      :all-selected="allPageSelected || selectAllMatching"
       :indeterminate="somePageSelected && !selectAllMatching"
-      :aria-label="t('batch_topics.select_all_on_page')"
-      @click="togglePage"
+      :inline="!toolbarTarget"
+      @toggle-all="togglePage"
+      @clear="clear"
     )
-    span.topic-batch-bar__count.text-body-medium.font-weight-medium.ml-2.mr-2
-      | {{ t('batch_topics.selected_count', { count: effectiveCount }) }}
+      v-btn.topic-batch-bar__dismiss(
+        v-if="canDismiss"
+        size="small"
+        variant="text"
+        :disabled="busy"
+        @click="runAction('batch_topics.mark_as_read', (p, o) => TopicService.dismissBatch(p, o))"
+      )
+        common-icon.mr-1(name="mdi-check" size="small" color="currentColor")
+        span {{ t('batch_topics.mark_as_read') }}
 
-    v-btn.topic-batch-bar__dismiss(
-      v-if="canDismiss"
-      size="small"
-      variant="text"
-      :disabled="busy"
-      @click="runAction('batch_topics.mark_as_read', (p, o) => TopicService.dismissBatch(p, o))"
-    )
-      common-icon.mr-1(name="mdi-check" size="small" color="currentColor")
-      span {{ t('batch_topics.mark_as_read') }}
+      v-btn.topic-batch-bar__recall(
+        v-if="canRecall"
+        size="small"
+        variant="text"
+        :disabled="busy"
+        @click="runAction('batch_topics.mark_as_unread', (p, o) => TopicService.recallBatch(p, o))"
+      )
+        common-icon.mr-1(name="mdi-email-outline" size="small" color="currentColor")
+        span {{ t('batch_topics.mark_as_unread') }}
 
-    v-btn.topic-batch-bar__recall(
-      v-if="canRecall"
-      size="small"
-      variant="text"
-      :disabled="busy"
-      @click="runAction('batch_topics.mark_as_unread', (p, o) => TopicService.recallBatch(p, o))"
-    )
-      common-icon.mr-1(name="mdi-email-outline" size="small" color="currentColor")
-      span {{ t('batch_topics.mark_as_unread') }}
+      v-btn.topic-batch-bar__pin(
+        v-if="showPin"
+        size="small"
+        variant="text"
+        :disabled="busy"
+        @click="runAction('batch_topics.pin', (p, o) => TopicService.pinBatch(p, o))"
+      )
+        common-icon.mr-1(name="mdi-pin-outline" size="small" color="currentColor")
+        span {{ t('batch_topics.pin') }}
 
-    v-btn.topic-batch-bar__pin(
-      v-if="showPin"
-      size="small"
-      variant="text"
-      :disabled="busy"
-      @click="runAction('batch_topics.pin', (p, o) => TopicService.pinBatch(p, o))"
-    )
-      common-icon.mr-1(name="mdi-pin-outline" size="small" color="currentColor")
-      span {{ t('batch_topics.pin') }}
+      v-btn.topic-batch-bar__unpin(
+        v-if="showUnpin"
+        size="small"
+        variant="text"
+        :disabled="busy"
+        @click="runAction('batch_topics.unpin', (p, o) => TopicService.unpinBatch(p, o))"
+      )
+        common-icon.mr-1(name="mdi-pin-off" size="small" color="currentColor")
+        span {{ t('batch_topics.unpin') }}
 
-    v-btn.topic-batch-bar__unpin(
-      v-if="showUnpin"
-      size="small"
-      variant="text"
-      :disabled="busy"
-      @click="runAction('batch_topics.unpin', (p, o) => TopicService.unpinBatch(p, o))"
-    )
-      common-icon.mr-1(name="mdi-pin-off" size="small" color="currentColor")
-      span {{ t('batch_topics.unpin') }}
+      v-tooltip(v-if="showLock && lockDisabledByPolls" :text="t('action_dock.lock_thread_disabled_open_polls')")
+        template(v-slot:activator="{ props: tipProps }")
+          span(v-bind="tipProps")
+            v-btn.topic-batch-bar__lock(
+              size="small"
+              variant="text"
+              disabled
+            )
+              common-icon.mr-1(name="mdi-lock-outline" size="small" color="currentColor")
+              span {{ t('batch_topics.lock') }}
+      v-btn.topic-batch-bar__lock(
+        v-else-if="showLock"
+        size="small"
+        variant="text"
+        :disabled="busy"
+        @click="runAction('batch_topics.lock', (p, o) => TopicService.lockBatch(p, o))"
+      )
+        common-icon.mr-1(name="mdi-lock-outline" size="small" color="currentColor")
+        span {{ t('batch_topics.lock') }}
 
-    v-tooltip(v-if="showLock && lockDisabledByPolls" :text="t('action_dock.lock_thread_disabled_open_polls')")
-      template(v-slot:activator="{ props: tipProps }")
-        span(v-bind="tipProps")
-          v-btn.topic-batch-bar__lock(
-            size="small"
-            variant="text"
-            disabled
-          )
-            common-icon.mr-1(name="mdi-lock-outline" size="small" color="currentColor")
-            span {{ t('batch_topics.lock') }}
-    v-btn.topic-batch-bar__lock(
-      v-else-if="showLock"
-      size="small"
-      variant="text"
-      :disabled="busy"
-      @click="runAction('batch_topics.lock', (p, o) => TopicService.lockBatch(p, o))"
-    )
-      common-icon.mr-1(name="mdi-lock-outline" size="small" color="currentColor")
-      span {{ t('batch_topics.lock') }}
+      v-btn.topic-batch-bar__unlock(
+        v-if="showUnlock"
+        size="small"
+        variant="text"
+        :disabled="busy"
+        @click="runAction('batch_topics.unlock', (p, o) => TopicService.unlockBatch(p, o))"
+      )
+        common-icon.mr-1(name="mdi-lock-open-outline" size="small" color="currentColor")
+        span {{ t('batch_topics.unlock') }}
 
-    v-btn.topic-batch-bar__unlock(
-      v-if="showUnlock"
-      size="small"
-      variant="text"
-      :disabled="busy"
-      @click="runAction('batch_topics.unlock', (p, o) => TopicService.unlockBatch(p, o))"
-    )
-      common-icon.mr-1(name="mdi-lock-open-outline" size="small" color="currentColor")
-      span {{ t('batch_topics.unlock') }}
+      v-btn.topic-batch-bar__tags(
+        v-if="canUpdateTags"
+        size="small"
+        variant="text"
+        :disabled="busy"
+        @click="openBatchTags"
+      )
+        common-icon.mr-1(name="mdi-tag-plus-outline" size="small" color="currentColor")
+        span {{ t('batch_topics.tags') }}
 
-    v-btn.topic-batch-bar__tags(
-      v-if="canUpdateTags"
-      size="small"
-      variant="text"
-      :disabled="busy"
-      @click="openBatchTags"
-    )
-      common-icon.mr-1(name="mdi-tag-plus-outline" size="small" color="currentColor")
-      span {{ t('batch_topics.tags') }}
+      v-btn.topic-batch-bar__move(
+        v-if="canMove"
+        size="small"
+        variant="text"
+        :disabled="busy"
+        @click="openBatchMove"
+      )
+        common-icon.mr-1(name="mdi-file-move-outline" size="small" color="currentColor")
+        span {{ t('batch_topics.move') }}
 
-    v-btn.topic-batch-bar__move(
-      v-if="canMove"
-      size="small"
-      variant="text"
-      :disabled="busy"
-      @click="openBatchMove"
-    )
-      common-icon.mr-1(name="mdi-file-move-outline" size="small" color="currentColor")
-      span {{ t('batch_topics.move') }}
-
-    v-btn.topic-batch-bar__discard(
-      v-if="canDiscard"
-      size="small"
-      variant="text"
-      color="error"
-      :disabled="busy"
-      @click="openBatchDiscard"
-    )
-      common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
-      span {{ t('batch_topics.delete') }}
-
-    v-spacer
-    v-btn.topic-batch-bar__clear(
-      icon
-      size="small"
-      variant="text"
-      :aria-label="t('batch_topics.clear_selection')"
-      @click="clear"
-    )
-      common-icon(name="mdi-close")
+      v-btn.topic-batch-bar__discard(
+        v-if="canDiscard"
+        size="small"
+        variant="text"
+        color="error"
+        :disabled="busy"
+        @click="openBatchDiscard"
+      )
+        common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
+        span {{ t('batch_topics.delete') }}
 
   .topic-batch-banner.d-flex.align-center.justify-center.flex-wrap.ga-2.px-4.py-2(
     v-if="isSignedIn && (canSelectAllMatching || selectAllMatching)"
@@ -396,20 +401,6 @@ onBeforeUnmount(() => {
 </template>
 
 <style>
-.topic-batch-bar {
-  position: sticky;
-  top: 64px;
-  z-index: 2;
-  background-color: rgb(var(--v-theme-surface));
-  border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
-}
-
-.topic-batch-bar__select-all {
-  flex: 0 0 auto;
-  width: 36px;
-  justify-content: center;
-}
-
 .v-card:has(.topic-preview-list) {
   overflow: clip;
 }

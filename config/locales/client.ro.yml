@@ -368,6 +368,7 @@ ro:
       save_as_template: Salvează ca șablon
       undo: Anulează
       dismiss: Ignoră
+      select: Selectează
     formatting_help:
       label: Formatare
       title: Invață să folosești Markdown pentru a formata textul
@@ -1530,7 +1531,6 @@ ro:
     parent_group_members_can_see_private_threads: Membrii grupului părinte pot vedea firele private
     parent_group_members_can_see_private_threads_help: Permite membrilor din %{parent} să vadă firele și sondajele din acest grup, fără să participe
     members_can_announce: Membrii pot notifica pe toți membrii grupului
-    members_can_announce_help: Permiteți membrilor să notifice pe toți cei din grup despre o discuție sau un sondaj
     members_can_add_members: Membrii pot invita membri
     members_can_add_members_help: Permite membrilor să invite persoane să se alăture acestui grup
     members_can_add_guests: Membrii pot invita oaspeți
@@ -1590,6 +1590,7 @@ ro:
     role_option_members: Toți membrii
     role_option_moderators: Moderatori și admini de grup
     role_option_admins: Doar admini de grup
+    members_can_announce_help: Permite membrilor să notifice pe toată lumea din grup despre un fir sau @menționând grupul
   group_export_modal:
     title: Exportați datele grupului
     body: <p>Puteți descărca oricând o copie a datelor grupului dvs. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Află mai multe.</a></p><p> Este nevoie de câteva minute pentru a finaliza, în funcție de dimensiunea grupului dvs. Când este gata, veți primi un e-mail cu un link pentru a descărca fișierul.</p>

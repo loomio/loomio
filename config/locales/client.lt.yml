@@ -414,6 +414,7 @@ lt:
       customize: Tinkinti
       undo: Atšaukti
       dismiss: Atmesti
+      select: Pasirinkti
     formatting_help:
       label: Formatavimas
       title: Sužinok, kaip formatuoti tekstą naudojant „Markdown“
@@ -1863,7 +1864,6 @@ lt:
     parent_group_members_can_see_private_threads: Pagrindinės grupės nariai gali matyti privačias gijas
     parent_group_members_can_see_private_threads_help: Leisti %{parent} nariams matyti šios grupės gijas ir apklausas, bet jose nedalyvauti
     members_can_announce: Nariai gali pranešti visiems grupėje
-    members_can_announce_help: Leisti nariams pranešti visiems grupėje apie giją arba apklausą
     members_can_add_members: Nariai gali kviesti narius
     members_can_add_members_help: Leisti nariams kviesti žmones prisijungti prie šios grupės
     members_can_add_guests: Nariai gali kviesti svečius
@@ -1908,6 +1908,7 @@ lt:
     role_option_members: Visi nariai
     role_option_moderators: Moderatoriai ir grupės administratoriai
     role_option_admins: Tik grupės administratoriai
+    members_can_announce_help: Leisk nariams pranešti visiems grupėje apie giją arba paminint grupę su @
   group_export_modal:
     title: Eksportuoti grupės duomenis
     body: |

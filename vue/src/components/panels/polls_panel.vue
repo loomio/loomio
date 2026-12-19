@@ -39,11 +39,14 @@ const pollTypes = AppConfig.pollTypes;
 const searchResults = ref([]);
 const searching = ref(false);
 const searchOpen = ref(Boolean(route.query.q));
+const selecting = ref(false);
+const batchBarTarget = ref(null);
 let searchRequestId = 0;
 const { loadPendingPolls, findPendingPolls, loading: pendingPollsLoading } = usePendingPolls();
 
 const searchQuery = computed(() => (route.query.q || '').toString().trim());
 const isSearching = computed(() => searchQuery.value.length > 0);
+watch(isSearching, (val) => { if (val) { selecting.value = false; } });
 const searchOrder = computed(() => (['best_match', 'oldest'].includes(route.query.sort) ? route.query.sort : 'newest'));
 const searchSortOptions = computed(() => [
   { value: 'newest', label: t('pagination.sort.newest') },
@@ -313,47 +316,56 @@ watch(() => route.query.page, fetch);
 .polls-panel
   loading(v-if="!isAggregate && !group")
   div(v-if="isAggregate || group")
-    .d-flex.align-center.flex-wrap.ga-2.pb-3
-      subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
-      v-menu(v-if="!isSearching")
-        template(v-slot:activator="{ props }")
-          v-btn.polls-panel__status-filter.text-medium-emphasis(v-bind="props" variant="tonal")
-            span(v-if="effectiveStatus == 'active'") {{ t('polls_panel.open') }}
-            span(v-if="effectiveStatus == 'closed'") {{ t('polls_panel.closed') }}
-            span(v-if="effectiveStatus == 'vote'") {{ t('polls_panel.need_vote') }}
-            span(v-if="!effectiveStatus") {{ t('polls_panel.any_status') }}
-            common-icon(name="mdi-menu-down")
-        v-list
-          v-list-item.polls-panel__status-any(:to="mergeQuery({status: defaultStatus ? '' : null })") {{ t('polls_panel.any_status') }}
-          v-list-item.polls-panel__status-active(:to="mergeQuery({status: 'active'})") {{ t('polls_panel.open') }}
-          v-list-item.polls-panel__status-closed(:to="mergeQuery({status: 'closed'})") {{ t('polls_panel.closed') }}
-          v-list-item.polls-panel__status-vote(:to="mergeQuery({status: 'vote'})") {{ t('polls_panel.need_vote') }}
-      v-menu(v-if="!isSearching")
-        template(v-slot:activator="{ props }")
-          v-btn.polls-panel__type-filter.text-medium-emphasis(v-bind="props" variant="tonal")
-            span(v-if="route.query.poll_type") {{ t('poll_types.' + route.query.poll_type) }}
-            span(v-if="!route.query.poll_type") {{ t('polls_panel.any_type') }}
-            common-icon(name="mdi-menu-down")
-        v-list
-          v-list-item.polls-panel__type-any(:to="mergeQuery({poll_type: null})")
-            v-list-item-title {{ t('polls_panel.any_type') }}
-          v-list-item.polls-panel__type-option(
-            v-for="pollType in Object.keys(pollTypes)"
-            :key="pollType"
-            :data-poll-type="pollType"
-            :to="mergeQuery({poll_type: pollType})"
+    .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pb-3(
+      :class="{ 'list-toolbar--selecting': selecting, 'list-toolbar--aligned': !selecting && isLoggedIn && !isSearching && !searchOpen && polls.length }"
+    )
+      .list-toolbar__batch(v-show="selecting" ref="batchBarTarget")
+      template(v-if="!selecting")
+        batch-select-button.polls-panel__select-toggle(
+          v-if="isLoggedIn && !isSearching && !searchOpen && polls.length"
+          @click="selecting = true"
+        )
+        .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
+          subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
+          v-menu(v-if="!isSearching")
+            template(v-slot:activator="{ props }")
+              v-btn.polls-panel__status-filter.text-medium-emphasis(v-bind="props" variant="tonal")
+                span(v-if="effectiveStatus == 'active'") {{ t('polls_panel.open') }}
+                span(v-if="effectiveStatus == 'closed'") {{ t('polls_panel.closed') }}
+                span(v-if="effectiveStatus == 'vote'") {{ t('polls_panel.need_vote') }}
+                span(v-if="!effectiveStatus") {{ t('polls_panel.any_status') }}
+                common-icon(name="mdi-menu-down")
+            v-list
+              v-list-item.polls-panel__status-any(:to="mergeQuery({status: defaultStatus ? '' : null })") {{ t('polls_panel.any_status') }}
+              v-list-item.polls-panel__status-active(:to="mergeQuery({status: 'active'})") {{ t('polls_panel.open') }}
+              v-list-item.polls-panel__status-closed(:to="mergeQuery({status: 'closed'})") {{ t('polls_panel.closed') }}
+              v-list-item.polls-panel__status-vote(:to="mergeQuery({status: 'vote'})") {{ t('polls_panel.need_vote') }}
+          v-menu(v-if="!isSearching")
+            template(v-slot:activator="{ props }")
+              v-btn.polls-panel__type-filter.text-medium-emphasis(v-bind="props" variant="tonal")
+                span(v-if="route.query.poll_type") {{ t('poll_types.' + route.query.poll_type) }}
+                span(v-if="!route.query.poll_type") {{ t('polls_panel.any_type') }}
+                common-icon(name="mdi-menu-down")
+            v-list
+              v-list-item.polls-panel__type-any(:to="mergeQuery({poll_type: null})")
+                v-list-item-title {{ t('polls_panel.any_type') }}
+              v-list-item.polls-panel__type-option(
+                v-for="pollType in Object.keys(pollTypes)"
+                :key="pollType"
+                :data-poll-type="pollType"
+                :to="mergeQuery({poll_type: pollType})"
+              )
+                v-list-item-title {{ t('poll_types.' + pollType) }}
+          tags-filter-menu(:group="group" :direct="isDirect" :selected-tag="route.query.tag" @select="selectTag")
+          inline-search(v-if="isLoggedIn" v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
+          v-spacer(v-if="!searchOpen")
+          v-btn.polls-panel__new-poll-button(
+            v-if="canStartPoll && !searchOpen"
+            color="primary"
+            variant="elevated"
+            @click="startNewPoll"
           )
-            v-list-item-title {{ t('poll_types.' + pollType) }}
-      tags-filter-menu(:group="group" :direct="isDirect" :selected-tag="route.query.tag" @select="selectTag")
-      inline-search(v-if="isLoggedIn" v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
-      v-spacer(v-if="!searchOpen")
-      v-btn.polls-panel__new-poll-button(
-        v-if="canStartPoll && !searchOpen"
-        color="primary"
-        variant="elevated"
-        @click="startNewPoll"
-      )
-        span {{ isDirect ? t('polls_panel.new_direct_poll') : t('polls_panel.new_poll') }}
+            span {{ isDirect ? t('polls_panel.new_direct_poll') : t('polls_panel.new_poll') }}
     v-card(variant="flat")
       template(v-if="isSearching")
         loading(v-if="searching")
@@ -368,6 +380,8 @@ watch(() => route.query.page, fetch);
         div(v-else)
           poll-preview-list(
             v-if="polls.length"
+            v-model:selecting="selecting"
+            :toolbar-target="batchBarTarget"
             :polls="polls"
             :total="isLivePendingPolls ? polls.length : (loader?.total || polls.length)"
             :display-group-name="isAllGroups || includeSubgroups"

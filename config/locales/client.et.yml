@@ -414,6 +414,7 @@ et:
       customize: Kohanda
       undo: Võta tagasi
       dismiss: Jäta kõrvale
+      select: Vali
     formatting_help:
       label: Vormindus
       title: Vaata, kuidas teksti Markdowniga vormindada
@@ -1863,7 +1864,6 @@ et:
     parent_group_members_can_see_private_threads: Põhigrupi liikmed näevad privaatseid lõimi
     parent_group_members_can_see_private_threads_help: Luba %{parent} liikmetel selle grupi lõimi ja hääletusi näha, kuid mitte neis osaleda
     members_can_announce: Liikmed saavad teavitada kõiki grupis
-    members_can_announce_help: Luba liikmetel teavitada kõiki grupis lõimest või hääletusest
     members_can_add_members: Liikmed saavad liikmeid kutsuda
     members_can_add_members_help: Luba liikmetel kutsuda inimesi selle grupiga liituma
     members_can_add_guests: Liikmed saavad külalisi kutsuda
@@ -1908,6 +1908,7 @@ et:
     role_option_members: Kõik liikmed
     role_option_moderators: Moderaatorid ja grupi administraatorid
     role_option_admins: Ainult grupi administraatorid
+    members_can_announce_help: Luba liikmetel teavitada kõiki grupis lõimest või gruppi @mainides
   group_export_modal:
     title: Ekspordi grupi andmed
     body: |

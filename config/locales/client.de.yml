@@ -374,6 +374,7 @@ de:
       save_as_template: Als Vorlage speichern
       undo: Rückgängig
       dismiss: Verwerfen
+      select: Auswählen
     formatting_help:
       label: Markdown-Formatierung
       title: Mehr über die Textformatierung mit Markdown lernen
@@ -1544,7 +1545,6 @@ de:
     parent_group_members_can_see_private_threads: Mitglieder der Hauptgruppe können private Threads sehen
     parent_group_members_can_see_private_threads_help: Erlaube Mitgliedern von %{parent}, Threads und Abstimmungen in dieser Gruppe zu sehen, ohne daran teilzunehmen
     members_can_announce: Mitglieder können alle Mitglieder der Gruppe benachrichtigen
-    members_can_announce_help: Mitgliedern erlauben, alle in der Gruppe über einen Thread oder eine Abstimmung zu benachrichtigen
     members_can_add_members: Mitglieder können andere Mitglieder einladen
     members_can_add_members_help: Erlaube Mitgliedern, andere Mitglieder in diese Gruppe einzuladen
     members_can_add_guests: Mitglieder können Gäste einladen
@@ -1604,6 +1604,7 @@ de:
     role_option_members: Alle Mitglieder
     role_option_moderators: Moderatoren und Gruppen-Admins
     role_option_admins: Nur Gruppen-Admins
+    members_can_announce_help: Mitgliedern erlauben, alle in der Gruppe über einen Thread oder per @Erwähnung der Gruppe zu benachrichtigen
   group_export_modal:
     title: Gruppendaten exportieren
     body: |

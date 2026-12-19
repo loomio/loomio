@@ -368,6 +368,7 @@ nl_NL:
       save_as_template: Bewaren als sjabloon
       undo: Ongedaan maken
       dismiss: Afwijzen
+      select: Selecteer
     formatting_help:
       label: Aan het formatteren
       title: Leer hoe je Markdown kan gebruiken om tekst op te maken
@@ -1536,7 +1537,6 @@ nl_NL:
     parent_group_members_can_see_private_threads: Leden van de hoofdgroep kunnen privéthreads zien
     parent_group_members_can_see_private_threads_help: Laat leden van %{parent} threads en peilingen in deze groep zien, maar niet deelnemen
     members_can_announce: Leden kunnen iedereen in de groep op de hoogte stellen
-    members_can_announce_help: Leden toestaan iedereen in de groep op de hoogte te stellen van een gesprek of peiling
     members_can_add_members: Leden kunnen leden uitnodigen
     members_can_add_members_help: Sta leden toe om mensen uit te nodigen om lid te worden van deze groep
     members_can_add_guests: Leden kunnen gasten uitnodigen
@@ -1596,6 +1596,7 @@ nl_NL:
     role_option_members: Alle leden
     role_option_moderators: Moderators en groepsadmins
     role_option_admins: Alleen groepsadmins
+    members_can_announce_help: Sta leden toe iedereen in de groep op de hoogte te brengen van een thread of door de groep te @vermelden
   group_export_modal:
     title: Groepsdata exporteren
     body: |

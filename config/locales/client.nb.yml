@@ -414,6 +414,7 @@ nb:
       customize: Tilpass
       undo: Angre
       dismiss: Avvis
+      select: Velg
     formatting_help:
       label: Formatering
       title: Lær å bruke Markdown til å formatere teksten din
@@ -1863,7 +1864,6 @@ nb:
     parent_group_members_can_see_private_threads: Medlemmer av hovedgruppen kan se private tråder
     parent_group_members_can_see_private_threads_help: Tillat medlemmer av %{parent} å se tråder og avstemninger i denne gruppen, men ikke delta
     members_can_announce: Medlemmer kan varsle alle i gruppen
-    members_can_announce_help: Tillat medlemmer å varsle alle i gruppen om en tråd eller avstemning
     members_can_add_members: Medlemmer kan invitere medlemmer
     members_can_add_members_help: Tillat medlemmer å invitere folk til å bli med i denne gruppen
     members_can_add_guests: Medlemmer kan invitere gjester
@@ -1908,6 +1908,7 @@ nb:
     role_option_members: Alle medlemmer
     role_option_moderators: Moderatorer og gruppeadmins
     role_option_admins: Bare gruppeadmins
+    members_can_announce_help: La medlemmer varsle alle i gruppen om en tråd eller ved å @omtale gruppen
   group_export_modal:
     title: Eksporter gruppedata
     body: |

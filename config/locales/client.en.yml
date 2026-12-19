@@ -373,6 +373,7 @@ en:
       pin: Pin
       unpin: Unpin
       search: Search
+      select: Select
       filter: Filter
       back: Back
       next: Next

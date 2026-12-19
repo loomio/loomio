@@ -349,7 +349,7 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
   template(v-slot:append)
     help-btn.text-medium-emphasis.mr-2(path="en/user_manual/polls/manage_voters#invite-people-to-vote" variant="text")
     dismiss-modal-button
-  .px-4.pt-4
+  .px-4.pt-4(:class="{ 'pb-4': someRecipients }")
     v-alert.poll-members-form__no-delegates-hint.mb-3(v-if="noDelegatesHint && !someRecipients" density="compact" type="info" variant="tonal")
       span {{ t('poll_common_form.no_delegates_in_group_hint') }}
     recipients-autocomplete(
@@ -366,24 +366,44 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
       @update:search="newQuery"
       includeActor
       :excludeMembers="true")
-    .mt-3(v-if="!poll.closedAt && !isScheduled && someRecipients")
-      v-textarea(v-if="poll.notifyRecipients" filled rows="3" hide-details v-model="message" :label="t('announcement.form.invitation_message_label')" :placeholder="t('announcement.form.invitation_message_placeholder')")
-      v-alert(v-else density="compact" type="info" variant="outlined" color="grey" text)
-        span {{ t('poll_common_form.voters_will_not_be_notified') }}
-    v-checkbox.poll-members-form__issue-to-new-members.mt-2(
+    v-checkbox.poll-members-form__issue-to-new-members.mt-1(
       v-if="!poll.closedAt && someRecipients && selectedPollHomeAudience && poll.specifiedVotersOnly"
       v-model="issueVotesToNewMembers"
       :label="t(poll.groupId ? 'poll_common_form.issue_votes_to_new_group_members' : 'poll_common_form.issue_votes_to_new_thread_members')"
+      density="compact"
       hide-details
     )
-    .d-flex.align-center.mt-4(v-if="!poll.closedAt && someRecipients")
+    .mt-2(v-if="!poll.closedAt && someRecipients")
       v-checkbox.poll-members-form__notify-on-open(
         v-if="isScheduled"
         :label="t('poll_common_form.notify_voters_when_voting_opens', {poll_type: poll.translatedPollType()})"
         v-model="poll.notifyOnOpen"
+        density="compact"
         hide-details
       )
-      v-checkbox(v-else :label="t('poll_common_form.notify_invitees')" v-model="poll.notifyRecipients" hide-details)
+      template(v-else)
+        v-checkbox.poll-members-form__notify-invitees(
+          :label="t('poll_common_form.notify_invitees')"
+          v-model="poll.notifyRecipients"
+          density="compact"
+          hide-details
+        )
+        .poll-members-form__notification-slot.mt-2
+          v-textarea.poll-members-form__message(
+            :class="{ 'poll-members-form__slot-hidden': !poll.notifyRecipients }"
+            :tabindex="poll.notifyRecipients ? undefined : -1"
+            :aria-hidden="!poll.notifyRecipients"
+            rows="2"
+            auto-grow
+            hide-details
+            v-model="message"
+            :label="t('announcement.form.invitation_message_label')"
+            :placeholder="t('announcement.form.invitation_message_placeholder')"
+          )
+          .poll-members-form__no-notify.d-flex.align-center(v-if="!poll.notifyRecipients")
+            v-alert.w-100(density="compact" type="info" variant="tonal")
+              span {{ t('poll_common_form.voters_will_not_be_notified') }}
+    .d-flex.align-center.mt-4(v-if="!poll.closedAt && someRecipients")
       v-spacer
       v-btn.poll-members-form__submit(color="primary" :loading="saving" @click="inviteRecipients")
         span(v-if="isScheduled || !poll.notifyRecipients") {{ t('poll_common_form.add_voters') }}
@@ -394,6 +414,7 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
       :model-value="!poll.specifiedVotersOnly"
       :disabled="autoIssueSaving"
       :label="t(poll.groupId ? 'poll_common_form.new_group_members_receive_votes' : 'poll_common_form.new_thread_members_receive_votes')"
+      density="compact"
       hide-details
       @update:model-value="setAutoIssueToNewMembers"
     )
@@ -402,6 +423,7 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
       :model-value="poll.notifyOnOpen"
       :disabled="notifyOnOpenSaving"
       :label="t('poll_common_form.notify_voters_when_voting_opens', {poll_type: poll.translatedPollType()})"
+      density="compact"
       hide-details
       @update:model-value="setNotifyOnOpen"
     )
@@ -496,6 +518,19 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
 </template>
 
 <style>
+.poll-members-form__notification-slot {
+  display: grid;
+}
+
+.poll-members-form__notification-slot > * {
+  grid-area: 1 / 1;
+}
+
+.poll-members-form__slot-hidden {
+  visibility: hidden;
+  pointer-events: none;
+}
+
 .poll-members-form__weight {
   min-width: 56px;
   max-width: 112px;

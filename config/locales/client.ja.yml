@@ -366,6 +366,7 @@ ja:
       save_as_template: テンプレートとして保存
       undo: 元に戻す
       dismiss: 却下
+      select: 選択
     formatting_help:
       label: 書式設定
       title: Markdown を使用してテキストの書式を設定する方法を学びます
@@ -1529,7 +1530,6 @@ ja:
     parent_group_members_can_see_private_threads: 親グループのメンバーは非公開スレッドを閲覧できます
     parent_group_members_can_see_private_threads_help: "%{parent}のメンバーがこのグループ内のスレッドとアンケートを閲覧できるようにしますが、参加はできません"
     members_can_announce: メンバーはグループ内の全員に通知できます
-    members_can_announce_help: メンバーがグループ内の全員にスレッドまたは投票について通知できるようにする
     members_can_add_members: メンバーはメンバーを招待できます
     members_can_add_members_help: メンバーが他の人をこのグループに招待できるようにする
     members_can_add_guests: メンバーはゲストを招待できます
@@ -1589,6 +1589,7 @@ ja:
     role_option_members: すべてのメンバー
     role_option_moderators: モデレーターとグループ管理者
     role_option_admins: グループ管理者のみ
+    members_can_announce_help: メンバーがスレッドについて、またはグループを@メンションしてグループ全員に通知できるようにします
   group_export_modal:
     title: グループデータのエクスポート
     body: <p>グループのデータのコピーはいつでもダウンロードできます。<a href="https://help.loomio.org/en/user_manual/groups/data_export/">もっと詳しく調べてください。</a></p><p>グループの規模に応じて、完了までに数分かかります。準備が完了すると、ファイルをダウンロードするためのリンクが記載された電子メールが届きます。</p>

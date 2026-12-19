@@ -28,6 +28,13 @@ const urlFor = (model) => LmoUrlService.route({ model });
 
 const topicable = computed(() => topic.topicable());
 const isPoll = computed(() => topic.topicableType === 'Poll');
+const needsVote = computed(() => (
+  isPoll.value &&
+  typeof topicable.value?.iCanVote === 'function' &&
+  typeof topicable.value?.iHaveVoted === 'function' &&
+  topicable.value.iCanVote() &&
+  !topicable.value.iHaveVoted()
+));
 const isUnread = computed(() => topic.isUnread());
 const isMuted = computed(() => typeof topic.isMuted === 'function' && topic.isMuted());
 
@@ -76,12 +83,19 @@ function onSelectClick(event) {
   if (!selectable) { return; }
   emit('toggle-select', topic, event);
 }
+
+function onRowClick(event) {
+  if (!selectable || !selectionMode) { return; }
+  emit('toggle-select', topic, event);
+}
 </script>
 
 <template lang="pug">
 v-list-item.topic-preview.topic-preview__link(
-  :to="urlFor(topic)"
-  :class="{ 'topic-preview--selected': selected, 'topic-preview--unread': isUnread }"
+  :to="selectionMode ? undefined : urlFor(topic)"
+  :link="selectable && selectionMode ? true : undefined"
+  :class="{ 'topic-preview--selected': selected, 'topic-preview--selecting': selectable && selectionMode, 'topic-preview--unread': isUnread }"
+  @click="onRowClick"
 )
   template(v-slot:prepend)
     .topic-preview__prepend(
@@ -98,6 +112,7 @@ v-list-item.topic-preview.topic-preview__link(
       v-checkbox-btn.topic-preview__checkbox(
         v-if="selectionMode"
         inline
+        density="comfortable"
         :model-value="selected"
         readonly
         tabindex="-1"
@@ -108,7 +123,7 @@ v-list-item.topic-preview.topic-preview__link(
             poll-common-icon-panel(:poll="topicable" show-my-stance :size="36")
           user-avatar(v-else :user="topic.author()" :size="36" no-link)
         .topic-preview__hover-check(aria-hidden="true")
-          v-checkbox-btn(inline :model-value="false" readonly tabindex="-1")
+          v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
     template(v-else)
       v-avatar(v-if="isPoll" :size="36" style="overflow: visible")
         poll-common-icon-panel(:poll="topicable" show-my-stance :size="36")
@@ -128,7 +143,9 @@ v-list-item.topic-preview.topic-preview__link(
   v-list-item-subtitle.topic-preview__meta-row.text-body-small
     span.topic-preview__group-name(v-if="showGroupName") {{ topic.group().name }}
     span.topic-preview__dot(v-if="showGroupName" aria-hidden="true") ·
-    span.topic-preview__items-count {{ t('thread_preview.items_count', { count: topic.itemsCount }, topic.itemsCount) }}
+    span.topic-preview__counts
+      span.topic-preview__items-count {{ t('thread_preview.items_count', { count: topic.itemsCount }, topic.itemsCount) }}
+      span.topic-preview__unread-count(v-if="topic.hasUnreadActivity()") , {{ t('thread_preview.unread_count', { count: topic.unreadItemsCount() }) }}
     span.topic-preview__tasks-progress(
       v-if="topic.tasksTotalCount > 0"
       :class="{ 'topic-preview__tasks-progress--complete': topic.tasksDoneCount === topic.tasksTotalCount }"
@@ -144,22 +161,21 @@ v-list-item.topic-preview.topic-preview__link(
       span.topic-preview__dot(aria-hidden="true") ·
       common-icon(size="x-small" name="mdi-poll")
       span {{ topic.activePollsCount }}
+    span.topic-preview__poll-closing(v-if="isPoll")
+      span.topic-preview__dot(aria-hidden="true") ·
+      poll-common-closing-at(:poll="topicable" approximate)
     span.topic-preview__muted-icon(v-if="isMuted" :title="t('thread_preview.muted')")
       span.topic-preview__dot(aria-hidden="true") ·
       common-icon(size="x-small" name="mdi-bell-off-outline")
     span.topic-preview__mobile-time.d-inline-flex.d-sm-none.align-center.ga-1
       span.topic-preview__dot(aria-hidden="true") ·
-      template(v-if="isPoll")
-        poll-common-closing-at(:poll="topicable" approximate)
-      template(v-else)
-        span {{ compactActivityTime }}
-    v-chip.topic-preview__unread-mobile.d-inline-flex.d-sm-none(
-      v-if="topic.hasUnreadActivity()"
+      span {{ compactActivityTime }}
+    v-chip.topic-preview__needs-vote-mobile.d-inline-flex.d-sm-none(
+      v-if="needsVote"
       size="x-small"
       color="primary"
       variant="tonal"
-    ) {{ t('thread_preview.unread_count', { count: topic.unreadItemsCount() }) }}
-    span.topic-preview__unread-dot.d-inline-block.d-sm-none(v-else-if="isUnread" aria-hidden="true")
+    ) {{ t('poll_common.vote') }}
     tags-display.topic-preview__tags(
       v-if="topic.tags && topic.tags.length"
       :tags="topic.tags"
@@ -178,18 +194,14 @@ v-list-item.topic-preview.topic-preview__link(
       )
         template(v-slot:item="{ props }")
           user-avatar(:key="props.id" :user="participantById[props.id]" :size="24" no-link)
-      v-chip.topic-preview__unread-count(
-        v-if="topic.hasUnreadActivity()"
+      v-chip.topic-preview__needs-vote(
+        v-if="needsVote"
         size="x-small"
         color="primary"
         variant="tonal"
-      ) {{ t('thread_preview.unread_count', { count: topic.unreadItemsCount() }) }}
-      span.topic-preview__unread-dot(v-else-if="isUnread" aria-hidden="true")
+      ) {{ t('poll_common.vote') }}
       .topic-preview__time.text-body-small
-        template(v-if="isPoll")
-          poll-common-closing-at(:poll="topicable" approximate)
-        template(v-else)
-          span.text-medium-emphasis(:title="exactActivityTime") {{ compactActivityTime }}
+        span.text-medium-emphasis(:title="exactActivityTime") {{ compactActivityTime }}
 </template>
 
 <style>
@@ -218,6 +230,10 @@ v-list-item.topic-preview.topic-preview__link(
 
 .topic-preview--selected {
   background-color: rgba(var(--v-theme-primary), 0.08);
+}
+
+.topic-preview--selecting .topic-preview__tags {
+  pointer-events: none;
 }
 
 .topic-preview__prepend {
@@ -256,11 +272,12 @@ v-list-item.topic-preview.topic-preview__link(
 
 .topic-preview__title {
   font-weight: 400;
-  color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity));
+  color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity));
 }
 
 .topic-preview__title--unread {
   font-weight: 500;
+  color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity));
 }
 
 .topic-preview__pin-icon {
@@ -290,10 +307,11 @@ v-list-item.topic-preview.topic-preview__link(
 }
 
 .topic-preview__status-pill,
+.topic-preview__poll-closing,
 .topic-preview__muted-icon {
   display: inline-flex;
   align-items: center;
-  gap: 3px;
+  gap: 5px;
 }
 
 .topic-preview__tags {
@@ -307,17 +325,9 @@ v-list-item.topic-preview.topic-preview__link(
   flex-shrink: 0;
 }
 
-.topic-preview__unread-count,
-.topic-preview__unread-mobile {
+.topic-preview__needs-vote,
+.topic-preview__needs-vote-mobile {
   font-weight: 600;
-}
-
-.topic-preview__unread-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: rgb(var(--v-theme-primary));
-  flex-shrink: 0;
 }
 
 .topic-preview__time {

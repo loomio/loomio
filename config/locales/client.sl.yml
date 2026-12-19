@@ -368,6 +368,7 @@ sl:
       save_as_template: Shranite kot predlogo
       undo: Razveljavite
       dismiss: Opustite
+      select: Izberite
     formatting_help:
       label: Oblikovanje
       title: Naučite se uporabljati Markdown za oblikovanje besedila
@@ -1530,7 +1531,6 @@ sl:
     parent_group_members_can_see_private_threads: Člani nadrejene skupine lahko vidijo zasebne niti
     parent_group_members_can_see_private_threads_help: Dovolite članom skupine %{parent}, da vidijo niti in ankete v tej skupini, vendar v njih ne sodelujejo
     members_can_announce: Člani lahko obvestijo vse v skupini
-    members_can_announce_help: Omogočite članom, da vse v skupini obvestijo o niti ali anketi
     members_can_add_members: Člani lahko povabijo člane
     members_can_add_members_help: Dovolite članom, da povabijo ljudi, da se pridružijo tej skupini
     members_can_add_guests: Člani lahko povabijo goste
@@ -1590,6 +1590,7 @@ sl:
     role_option_moderators: Moderatorji in skrbniki skupine
     role_option_admins: Samo skrbniki skupine
     who_can_add_members_help: Določite, katere vloge lahko povabijo ljudi v to skupino in pregledujejo prošnje za pridružitev. Moderatorji s tem dovoljenjem lahko odstranijo tudi navadne člane.
+    members_can_announce_help: Dovolite članom, da obvestijo vse v skupini o niti ali z @omembo skupine
   group_export_modal:
     title: Izvoz podatkov skupine
     body: <p>Kopijo podatkov svoje skupine lahko prenesete kadar koli. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Izvedi več.</a></p><p> Izpolnitev traja nekaj minut, odvisno od velikosti vaše skupine. Ko bo pripravljena, boste prejeli e-poštno sporočilo s povezavo za prenos datoteke.</p>

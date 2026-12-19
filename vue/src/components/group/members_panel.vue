@@ -314,6 +314,7 @@ const {
   effectiveCount,
   canSelectAllMatching,
   isSelected,
+  toggleSelecting,
   toggle,
   togglePage,
   confirmSelectAllMatching,
@@ -610,237 +611,233 @@ watch(() => route.params.key, initGroup);
     v-alert.my-4(v-if="showAdminWarning" color="info" type="info" variant="tonal")
       span {{ t('memberships_page.only_one_admin') }}
 
-    .d-flex.align-center.flex-wrap.ga-2.pb-3
-      subgroups-filter-menu(:group="group" :selected="subgroupsFilter" @select="selectSubgroups")
-      v-menu
-        template(v-slot:activator="{ props }")
-          v-btn.members-panel__filters.text-capitalize.text-medium-emphasis(v-bind="props" variant="tonal")
-            span(v-if="route.query.filter == 'admin'") {{ t('members_panel.order_by_admin_desc') }}
-            span(v-else-if="route.query.filter == 'moderator'") {{ t('members_panel.moderators') }}
-            span(v-else-if="route.query.filter == 'delegate'") {{ t('members_panel.delegates') }}
-            span(v-else-if="route.query.filter == 'pending'") {{ t('members_panel.invitations') }}
-            span(v-else-if="route.query.filter == 'accepted'") {{ t('members_panel.accepted') }}
-            span(v-else) {{ t('members_panel.all') }}
-            common-icon(name="mdi-menu-down")
-        v-list
-          v-list-item.members-panel__filters-everyone(:to="mergeQuery({filter: null, page: null})")
-            v-list-item-title {{ t('members_panel.all') }}
-          v-list-item.members-panel__filters-everyone(:to="mergeQuery({filter: 'accepted', page: null})")
-            v-list-item-title {{ t('members_panel.accepted') }}
-          v-list-item.members-panel__filters-admins(:to="mergeQuery({filter: 'admin', page: null})")
-            v-list-item-title {{ t('members_panel.order_by_admin_desc') }}
-          v-list-item.members-panel__filters-moderators(:to="mergeQuery({filter: 'moderator', page: null})")
-            v-list-item-title {{ t('members_panel.moderators') }}
-          v-list-item.members-panel__filters-delegates(:to="mergeQuery({filter: 'delegate', page: null})")
-            v-list-item-title {{ t('members_panel.delegates') }}
-          v-list-item.members-panel__filters-invitations(:to="mergeQuery({filter: 'pending', page: null})")
-            v-list-item-title {{ t('members_panel.invitations') }}
-      v-tooltip(v-if="!searchState.searchOpen" location="bottom" :text="t('navbar.search_members_short')")
-        template(#activator="{ props }")
-          v-btn.members-panel__search-button.text-medium-emphasis(
-            v-bind="props"
-            icon
-            density="comfortable"
-            variant="tonal"
-            :aria-label="t('navbar.search_members_short')"
-            @click="openSearch"
-          )
-            common-icon(name="mdi-magnify")
-      v-text-field.members-panel__search-input(
-        v-if="searchState.searchOpen"
-        ref="memberSearch"
-        v-model="searchState.searchQuery"
-        hide-details
-        single-line
-        variant="solo-filled"
-        flat
-        rounded="pill"
-        density="compact"
-        @update:model-value="onQueryInput"
-        :placeholder="t('navbar.search_members_short')"
-        :prepend-inner-icon="mdiMagnify"
-        :append-inner-icon="mdiClose"
-        @click:append-inner="closeSearch"
-        @keyup.esc="closeSearch"
+    .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pb-3(
+      :class="{ 'list-toolbar--selecting': canBatchSelect && selectionMode, 'list-toolbar--aligned': !(canBatchSelect && selectionMode) && canBatchSelect && !searchState.searchOpen && selectableMemberships.length }"
+    )
+      batch-bar(
+        v-if="canBatchSelect && selectionMode"
+        prefix="member-batch-bar"
+        :count="effectiveCount"
+        :all-selected="allPageSelected || selectAllMatching"
+        :indeterminate="somePageSelected && !selectAllMatching"
+        @toggle-all="togglePage"
+        @clear="clear"
       )
-      template(v-if="!searchState.searchOpen")
-        v-spacer
-        v-btn.membership-card__invite(
-          color="primary"
-          variant="elevated"
-          v-if="canAddMembers"
-          @click="invite()"
-        )
-          span {{ t('common.action.invite') }}
-        v-btn.members-panel__edit-weights(v-if="canManageWeights" variant="tonal" :to="urlFor(group, 'members/weights')") {{ t('members_panel.edit_vote_weights') }}
-        v-btn.group-page__requests-tab.text-medium-emphasis(
-          v-if="group.isVisibleToPublic && canAddMembers"
-          :to="urlFor(group, 'membership_requests')"
+        v-btn.member-batch-bar__resend(
+          v-if="canResendBatch"
+          size="small"
           variant="text"
+          :disabled="batchBusy"
+          @click="openBatchResend"
         )
-          span {{ t('members_panel.requests') }}
-        help-btn.members-panel__help(path="user_manual/groups/member_management")
+          common-icon.mr-1(name="mdi-email-outline" size="small" color="currentColor")
+          span {{ t('batch_members.resend') }}
+
+        v-menu(v-if="canSetRoleBatch")
+          template(v-slot:activator="{ props }")
+            v-btn.member-batch-bar__role(
+              v-bind="props"
+              size="small"
+              variant="text"
+              :disabled="batchBusy"
+            )
+              common-icon.mr-1(name="mdi-shield-account-outline" size="small" color="currentColor")
+              span {{ t('batch_members.role') }}
+              common-icon(name="mdi-menu-down" size="small" color="currentColor")
+          v-list(density="compact")
+            .d-flex.align-center.justify-space-between.px-4.pt-1.pb-1.member-batch-bar__role-header(v-if="singleSelected")
+              span.text-body-small.text-medium-emphasis.font-weight-medium {{ t('membership_dropdown.role_heading') }}
+              a.text-body-small.text-medium-emphasis.text-decoration-underline.member-batch-bar__roles-help(
+                :href="manualUrl('user_manual/groups/settings/permissions', locale)"
+                target="_blank"
+                rel="noopener noreferrer"
+                @click.stop
+              ) {{ t('common.help') }}
+            v-list-item(
+              v-for="option in roleOptions"
+              :key="option.value"
+              :class="`member-batch-bar__role-${option.value}`"
+              :active="singleSelected ? singleSelected.role() === option.value : false"
+              :disabled="isRoleOptionDisabled(option.value)"
+              @click="runBatchSetRole(option.value)"
+            )
+              template(v-if="singleSelected" v-slot:prepend)
+                common-icon.mr-2(
+                  size="small"
+                  :name="singleSelected.role() === option.value ? 'mdi-radiobox-marked' : 'mdi-radiobox-blank'"
+                  :color="singleSelected.role() === option.value ? 'primary' : undefined"
+                )
+              v-list-item-title {{ option.title }}
+
+        v-btn.member-batch-bar__set-title(
+          v-if="canSetTitleBatch"
+          size="small"
+          variant="text"
+          :disabled="batchBusy"
+          @click="openBatchSetTitle"
+        )
+          common-icon.mr-1(name="mdi-pencil" size="small" color="currentColor")
+          span {{ t('batch_members.set_title') }}
+
+        v-btn.member-batch-bar__set-name(
+          v-if="canSetNameSingle"
+          size="small"
+          variant="text"
+          :disabled="batchBusy"
+          @click="openSingleSetName"
+        )
+          common-icon.mr-1(name="mdi-card-account-details-outline" size="small" color="currentColor")
+          span {{ t('batch_members.set_name') }}
+
+        v-btn.member-batch-bar__make-delegate(
+          v-if="canToggleDelegateBatch && delegateBatchMode === 'make'"
+          size="small"
+          variant="text"
+          :disabled="batchBusy"
+          @click="runBatchSetDelegate(true)"
+        )
+          common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
+          span {{ t('batch_members.make_delegate') }}
+
+        v-btn.member-batch-bar__remove-delegate(
+          v-else-if="canToggleDelegateBatch && delegateBatchMode === 'remove'"
+          size="small"
+          variant="text"
+          :disabled="batchBusy"
+          @click="runBatchSetDelegate(false)"
+        )
+          common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
+          span {{ t('batch_members.remove_delegate') }}
+
+        v-menu(v-else-if="canToggleDelegateBatch")
+          template(v-slot:activator="{ props }")
+            v-btn.member-batch-bar__delegate(
+              v-bind="props"
+              size="small"
+              variant="text"
+              :disabled="batchBusy"
+            )
+              common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
+              span {{ t('batch_members.delegate') }}
+              common-icon(name="mdi-menu-down" size="small" color="currentColor")
+          v-list(density="compact")
+            v-list-item.member-batch-bar__make-delegate(@click="runBatchSetDelegate(true)")
+              v-list-item-title {{ t('batch_members.make_delegate') }}
+            v-list-item.member-batch-bar__remove-delegate(@click="runBatchSetDelegate(false)")
+              v-list-item-title {{ t('batch_members.remove_delegate') }}
+
+        v-btn.member-batch-bar__subgroup(
+          v-if="canAddToSubgroupBatch"
+          size="small"
+          variant="text"
+          :disabled="batchBusy"
+          @click="openBatchAddToSubgroup"
+        )
+          common-icon.mr-1(name="mdi-account-multiple-plus" size="small" color="currentColor")
+          span {{ t('batch_members.add_to_subgroup') }}
+
+        v-btn.member-batch-bar__notification-history(
+          v-if="canViewHistorySingle"
+          size="small"
+          variant="text"
+          :disabled="batchBusy"
+          :title="t('membership_notification_history.invitation_delivery_history')"
+          @click="openSingleHistory"
+        )
+          common-icon.mr-1(name="mdi-history" size="small" color="currentColor")
+          span {{ t('batch_members.history') }}
+
+        v-btn.member-batch-bar__remove(
+          v-if="canRevokeBatch"
+          size="small"
+          variant="text"
+          color="error"
+          :disabled="batchBusy"
+          @click="openBatchRevoke"
+        )
+          common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
+          span {{ t('batch_members.remove') }}
+
+      template(v-else)
+        batch-select-button.members-panel__select-toggle(
+          v-if="canBatchSelect && !searchState.searchOpen && selectableMemberships.length"
+          @click="toggleSelecting"
+        )
+        .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
+          subgroups-filter-menu(:group="group" :selected="subgroupsFilter" @select="selectSubgroups")
+          v-menu
+            template(v-slot:activator="{ props }")
+              v-btn.members-panel__filters.text-capitalize.text-medium-emphasis(v-bind="props" variant="tonal")
+                span(v-if="route.query.filter == 'admin'") {{ t('members_panel.order_by_admin_desc') }}
+                span(v-else-if="route.query.filter == 'moderator'") {{ t('members_panel.moderators') }}
+                span(v-else-if="route.query.filter == 'delegate'") {{ t('members_panel.delegates') }}
+                span(v-else-if="route.query.filter == 'pending'") {{ t('members_panel.invitations') }}
+                span(v-else-if="route.query.filter == 'accepted'") {{ t('members_panel.accepted') }}
+                span(v-else) {{ t('members_panel.all') }}
+                common-icon(name="mdi-menu-down")
+            v-list
+              v-list-item.members-panel__filters-everyone(:to="mergeQuery({filter: null, page: null})")
+                v-list-item-title {{ t('members_panel.all') }}
+              v-list-item.members-panel__filters-everyone(:to="mergeQuery({filter: 'accepted', page: null})")
+                v-list-item-title {{ t('members_panel.accepted') }}
+              v-list-item.members-panel__filters-admins(:to="mergeQuery({filter: 'admin', page: null})")
+                v-list-item-title {{ t('members_panel.order_by_admin_desc') }}
+              v-list-item.members-panel__filters-moderators(:to="mergeQuery({filter: 'moderator', page: null})")
+                v-list-item-title {{ t('members_panel.moderators') }}
+              v-list-item.members-panel__filters-delegates(:to="mergeQuery({filter: 'delegate', page: null})")
+                v-list-item-title {{ t('members_panel.delegates') }}
+              v-list-item.members-panel__filters-invitations(:to="mergeQuery({filter: 'pending', page: null})")
+                v-list-item-title {{ t('members_panel.invitations') }}
+          v-tooltip(v-if="!searchState.searchOpen" location="bottom" :text="t('navbar.search_members_short')")
+            template(#activator="{ props }")
+              v-btn.members-panel__search-button.text-medium-emphasis(
+                v-bind="props"
+                icon
+                density="comfortable"
+                variant="tonal"
+                :aria-label="t('navbar.search_members_short')"
+                @click="openSearch"
+              )
+                common-icon(name="mdi-magnify")
+          v-text-field.members-panel__search-input(
+            v-if="searchState.searchOpen"
+            ref="memberSearch"
+            v-model="searchState.searchQuery"
+            hide-details
+            single-line
+            variant="solo-filled"
+            flat
+            rounded="pill"
+            density="compact"
+            @update:model-value="onQueryInput"
+            :placeholder="t('navbar.search_members_short')"
+            :prepend-inner-icon="mdiMagnify"
+            :append-inner-icon="mdiClose"
+            @click:append-inner="closeSearch"
+            @keyup.esc="closeSearch"
+          )
+          template(v-if="!searchState.searchOpen")
+            v-spacer
+            v-btn.membership-card__invite(
+              color="primary"
+              variant="elevated"
+              v-if="canAddMembers"
+              @click="invite()"
+            )
+              span {{ t('common.action.invite') }}
+            v-btn.members-panel__edit-weights(v-if="canManageWeights" variant="tonal" :to="urlFor(group, 'members/weights')") {{ t('members_panel.edit_vote_weights') }}
+            v-btn.group-page__requests-tab.text-medium-emphasis(
+              v-if="group.isVisibleToPublic && canAddMembers"
+              :to="urlFor(group, 'membership_requests')"
+              variant="text"
+            )
+              span {{ t('members_panel.requests') }}
+            help-btn.members-panel__help(path="user_manual/groups/member_management")
 
     v-card(variant="flat")
       div(v-if="loader && loader.status == 403")
         p.pa-4.text-center {{ t('error_page.forbidden') }}
       .members-panel__list(v-else)
-        .member-batch-bar.d-flex.align-center.flex-wrap.ga-1.px-4.py-1(v-if="canBatchSelect && selectionMode")
-          v-checkbox-btn.member-batch-bar__select-all(
-            inline
-            :model-value="allPageSelected || selectAllMatching"
-            :indeterminate="somePageSelected && !selectAllMatching"
-            :aria-label="t('batch_topics.select_all_on_page')"
-            @click="togglePage"
-          )
-          span.member-batch-bar__count.text-body-medium.font-weight-medium.ml-2.mr-2
-            | {{ t('batch_topics.selected_count', { count: effectiveCount }) }}
-
-          v-btn.member-batch-bar__resend(
-            v-if="canResendBatch"
-            size="small"
-            variant="text"
-            :disabled="batchBusy"
-            @click="openBatchResend"
-          )
-            common-icon.mr-1(name="mdi-email-outline" size="small" color="currentColor")
-            span {{ t('batch_members.resend') }}
-
-          v-menu(v-if="canSetRoleBatch")
-            template(v-slot:activator="{ props }")
-              v-btn.member-batch-bar__role(
-                v-bind="props"
-                size="small"
-                variant="text"
-                :disabled="batchBusy"
-              )
-                common-icon.mr-1(name="mdi-shield-account-outline" size="small" color="currentColor")
-                span {{ t('batch_members.role') }}
-                common-icon(name="mdi-menu-down" size="small" color="currentColor")
-            v-list(density="compact")
-              .d-flex.align-center.justify-space-between.px-4.pt-1.pb-1.member-batch-bar__role-header(v-if="singleSelected")
-                span.text-body-small.text-medium-emphasis.font-weight-medium {{ t('membership_dropdown.role_heading') }}
-                a.text-body-small.text-medium-emphasis.text-decoration-underline.member-batch-bar__roles-help(
-                  :href="manualUrl('user_manual/groups/settings/permissions', locale)"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  @click.stop
-                ) {{ t('common.help') }}
-              v-list-item(
-                v-for="option in roleOptions"
-                :key="option.value"
-                :class="`member-batch-bar__role-${option.value}`"
-                :active="singleSelected ? singleSelected.role() === option.value : false"
-                :disabled="isRoleOptionDisabled(option.value)"
-                @click="runBatchSetRole(option.value)"
-              )
-                template(v-if="singleSelected" v-slot:prepend)
-                  common-icon.mr-2(
-                    size="small"
-                    :name="singleSelected.role() === option.value ? 'mdi-radiobox-marked' : 'mdi-radiobox-blank'"
-                    :color="singleSelected.role() === option.value ? 'primary' : undefined"
-                  )
-                v-list-item-title {{ option.title }}
-
-          v-btn.member-batch-bar__set-title(
-            v-if="canSetTitleBatch"
-            size="small"
-            variant="text"
-            :disabled="batchBusy"
-            @click="openBatchSetTitle"
-          )
-            common-icon.mr-1(name="mdi-pencil" size="small" color="currentColor")
-            span {{ t('batch_members.set_title') }}
-
-          v-btn.member-batch-bar__set-name(
-            v-if="canSetNameSingle"
-            size="small"
-            variant="text"
-            :disabled="batchBusy"
-            @click="openSingleSetName"
-          )
-            common-icon.mr-1(name="mdi-card-account-details-outline" size="small" color="currentColor")
-            span {{ t('batch_members.set_name') }}
-
-          v-btn.member-batch-bar__make-delegate(
-            v-if="canToggleDelegateBatch && delegateBatchMode === 'make'"
-            size="small"
-            variant="text"
-            :disabled="batchBusy"
-            @click="runBatchSetDelegate(true)"
-          )
-            common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
-            span {{ t('batch_members.make_delegate') }}
-
-          v-btn.member-batch-bar__remove-delegate(
-            v-else-if="canToggleDelegateBatch && delegateBatchMode === 'remove'"
-            size="small"
-            variant="text"
-            :disabled="batchBusy"
-            @click="runBatchSetDelegate(false)"
-          )
-            common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
-            span {{ t('batch_members.remove_delegate') }}
-
-          v-menu(v-else-if="canToggleDelegateBatch")
-            template(v-slot:activator="{ props }")
-              v-btn.member-batch-bar__delegate(
-                v-bind="props"
-                size="small"
-                variant="text"
-                :disabled="batchBusy"
-              )
-                common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
-                span {{ t('batch_members.delegate') }}
-                common-icon(name="mdi-menu-down" size="small" color="currentColor")
-            v-list(density="compact")
-              v-list-item.member-batch-bar__make-delegate(@click="runBatchSetDelegate(true)")
-                v-list-item-title {{ t('batch_members.make_delegate') }}
-              v-list-item.member-batch-bar__remove-delegate(@click="runBatchSetDelegate(false)")
-                v-list-item-title {{ t('batch_members.remove_delegate') }}
-
-          v-btn.member-batch-bar__subgroup(
-            v-if="canAddToSubgroupBatch"
-            size="small"
-            variant="text"
-            :disabled="batchBusy"
-            @click="openBatchAddToSubgroup"
-          )
-            common-icon.mr-1(name="mdi-account-multiple-plus" size="small" color="currentColor")
-            span {{ t('batch_members.add_to_subgroup') }}
-
-          v-btn.member-batch-bar__notification-history(
-            v-if="canViewHistorySingle"
-            size="small"
-            variant="text"
-            :disabled="batchBusy"
-            :title="t('membership_notification_history.invitation_delivery_history')"
-            @click="openSingleHistory"
-          )
-            common-icon.mr-1(name="mdi-history" size="small" color="currentColor")
-            span {{ t('batch_members.history') }}
-
-          v-btn.member-batch-bar__remove(
-            v-if="canRevokeBatch"
-            size="small"
-            variant="text"
-            color="error"
-            :disabled="batchBusy"
-            @click="openBatchRevoke"
-          )
-            common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
-            span {{ t('batch_members.remove') }}
-
-          v-spacer
-          v-btn.member-batch-bar__clear(
-            icon
-            size="small"
-            variant="text"
-            :aria-label="t('batch_topics.clear_selection')"
-            @click="clear"
-          )
-            common-icon(name="mdi-close")
-
         .member-batch-banner.d-flex.align-center.justify-center.flex-wrap.ga-2.px-4.py-2(
           v-if="canBatchSelect && (canSelectAllMatching || selectAllMatching)"
         )
@@ -867,7 +864,9 @@ watch(() => route.params.key, initGroup);
           v-list-item.members-panel__member(
             v-for="membership in memberships"
             :key="membership.id"
-            :class="{ 'members-panel__member--selected': isSelected(membership) }"
+            :link="selectionMode && canActOnMembership(membership) ? true : undefined"
+            :class="{ 'members-panel__member--selected': isSelected(membership), 'members-panel__member--selecting': selectionMode && canActOnMembership(membership) }"
+            @click="selectionMode && canActOnMembership(membership) && onMemberAvatarClick(membership, $event)"
           )
             template(v-slot:prepend)
               .members-panel__prepend(
@@ -883,6 +882,7 @@ watch(() => route.params.key, initGroup);
                 v-checkbox-btn.members-panel__checkbox(
                   v-if="selectionMode"
                   inline
+                  density="comfortable"
                   :model-value="isSelected(membership)"
                   readonly
                   tabindex="-1"
@@ -891,7 +891,7 @@ watch(() => route.params.key, initGroup);
                   .members-panel__avatar-wrap
                     user-avatar(:user="membership.user()" :size="36" no-link)
                   .members-panel__hover-check(aria-hidden="true")
-                    v-checkbox-btn(inline :model-value="false" readonly tabindex="-1")
+                    v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
               user-avatar(v-else :user="membership.user()" :size="36")
             v-list-item-title
               template(v-if="membership.acceptedAt")
@@ -974,20 +974,6 @@ watch(() => route.params.key, initGroup);
 </style>
 
 <style>
-.member-batch-bar {
-  position: sticky;
-  top: 64px;
-  z-index: 2;
-  background-color: rgb(var(--v-theme-surface));
-  border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
-}
-
-.member-batch-bar__select-all {
-  flex: 0 0 auto;
-  width: 36px;
-  justify-content: center;
-}
-
 .member-batch-banner {
   background-color: rgba(var(--v-theme-primary), 0.06);
   border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
@@ -1018,6 +1004,10 @@ watch(() => route.params.key, initGroup);
 
 .members-panel__member--selected {
   background-color: rgba(var(--v-theme-primary), 0.08);
+}
+
+.members-panel__member--selecting a {
+  pointer-events: none;
 }
 
 .members-panel__prepend {

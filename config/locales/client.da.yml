@@ -368,6 +368,7 @@ da:
       save_as_template: Gem som skabelon
       undo: Fortryd
       dismiss: Afvis
+      select: Vælg
     formatting_help:
       label: Formatering
       title: Lær, hvordan du bruger Markdown til at formatere din tekst
@@ -1540,7 +1541,6 @@ da:
     parent_group_members_can_see_private_threads: Hovedgruppens medlemmer kan se private tråde
     parent_group_members_can_see_private_threads_help: Lad medlemmer af %{parent} se tråde og afstemninger i denne gruppe uden at deltage
     members_can_announce: Medlemmer kan underrette alle i gruppen
-    members_can_announce_help: Tillad medlemmer at underrette alle i gruppen om en tråd eller afstemning
     members_can_add_members: Medlemmer kan invitere medlemmer
     members_can_add_members_help: Tillad medlemmer at invitere folk til at deltage i denne gruppe
     members_can_add_guests: Medlemmer kan invitere gæster
@@ -1600,6 +1600,7 @@ da:
     role_option_members: Alle medlemmer
     role_option_moderators: Moderatorer og gruppeadmins
     role_option_admins: Kun gruppeadmins
+    members_can_announce_help: Lad medlemmer give alle i gruppen besked om en tråd eller ved at @nævne gruppen
   group_export_modal:
     title: Eksporter gruppedata
     body: <p>Du kan til enhver tid downloade en kopi af din gruppes data. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Find ud af mere.</a></p><p> Det tager et par minutter at gennemføre, afhængigt af størrelsen på din gruppe. Når den er klar, modtager du en e-mail med et link til at downloade filen.</p>
