@@ -185,9 +185,9 @@ export default {
     },
 
     votingMethodsItems() {
-      return without(Object.keys(this.votingMethodsI18n), 'count').map(key => {
-        return {title: this.$t(this.votingMethodsI18n[key].title), value: key};
-      });
+      return Object.keys(this.votingMethodsI18n)
+        .filter(key => !AppConfig.pollTypes[key]?.deprecated || key === this.pollTemplate.pollType)
+        .map(key => ({title: this.$t(this.votingMethodsI18n[key].title), value: key}));
     },
 
     knownOptions() {

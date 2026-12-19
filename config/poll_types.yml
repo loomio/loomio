@@ -1,4 +1,7 @@
+# Deprecated: kept for rendering historical polls only.
+# Use poll_type: proposal with opt-in options (accept, decline) instead.
 count:
+  deprecated: true
   ballot_rule: bounded
   prevent_anonymous: true
   material_icon: mdi-human-greeting-variant
@@ -87,7 +90,9 @@ check:
       color: "#C8E56E"
       default: true
 
+# Deprecated: kept for rendering historical polls only.
 question:
+  deprecated: true
   ballot_rule: reason_only
   prevent_anonymous: true
   material_icon: chat-question
