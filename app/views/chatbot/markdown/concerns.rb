@@ -117,13 +117,13 @@ module Views::Chatbot::Markdown::Concerns
     md "**#{t('poll_common_action_panel.for_this_poll_type_to_be_valid', poll_type: t("poll_types.#{poll.poll_type}"))}**\n"
 
     if poll.quorum_pct
-      met = poll.quorum_reached?
-      md "- #{met ? '✓' : '✗'} #{t(poll.quorum_requirement_key, pct: poll.quorum_pct)}\n"
+      text = t(poll.quorum_requirement_key, pct: poll.quorum_pct)
+      md "- #{poll.participation_visible? ? "#{poll.quorum_reached? ? '✓' : '✗'} " : ''}#{text}\n"
     end
 
     poll.results.select { |r| r['test_operator'] }.each do |option|
-      met = option['test_result']
-      md "- #{met ? '✓' : '✗'} #{t(option['test_requirement_key'], percent: option['test_percent'], name: option['name'])}\n"
+      text = t(option['test_requirement_key'], percent: option['test_percent'], name: option['name'])
+      md "- #{poll.results_available? ? "#{option['test_result'] ? '✓' : '✗'} " : ''}#{text}\n"
     end
   end
 
@@ -315,6 +315,8 @@ module Views::Chatbot::Markdown::Concerns
   end
 
   def render_uncast(poll)
+    return unless poll.participation_visible?
+
     nom = poll.vote_count_cast
     dnom = poll.vote_count_eligible
     pct = poll.participation_pct

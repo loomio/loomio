@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: fc4c20a76aeac3fb
   set-members-vote-weights: f8f5788c57d411b2
-  use-weighted-voting-in-a-poll: 80b9215d5b9e8593
-  results: 8869a2fceacf8424
+  use-weighted-voting-in-a-poll: b15b6731d9a69408
+  results: 667b00e3021da953
 title: Painotettu äänestys
 title_source: 0b971991dfcacbab
 title_generated: 6c6d53a110e6e406
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 needs_review:
   results: use "Pisteytys" instead of "pisteet" for "Score"
 ---
@@ -49,13 +49,13 @@ Avaa kyselylomakkeen **Lisää asetuksia** ja valitse **Käytä painotettua ää
 
 Jos ryhmäsi käyttää painotettua äänestystä vakiintuneessa prosessissa, ota [kyselymallissa](/en/user_manual/polls/poll_templates) käyttöön **Käytä painotettua äänestystä**. Tästä mallista aloitetut kyselyt käyttävät painotettua äänestystä oletusarvoisesti.
 
-![Kyselyn Käytä painotettua äänestystä -asetus](poll-setting.png)
+![Kyselyn Käytä painotettua äänestystä -valinta](poll-setting.png)
 
 Painotettu äänestys toimii seuraavissa kyselytyypeissä: [Ehdotus](/en/user_manual/polls/proposals), [Valinta](/en/user_manual/polls/choose), [Pisteytys](/en/user_manual/polls/score), [Pistejako](/en/user_manual/polls/allocate) ja [Järjestys](/en/user_manual/polls/rank).
 
-Et voi käyttää painotettua äänestystä ja [anonyymiä äänestystä](/en/user_manual/polls/anonymous_voting) samassa kyselyssä.
+Voit yhdistää painotetun äänestyksen ja [anonyymin äänestyksen](/en/user_manual/polls/anonymous_voting) näissä samoissa kyselytyypeissä. Kun molemmat ovat käytössä, Loomio lukitsee äänipainot äänestyksen alkaessa ja lisää jokaisen äänen suoraan painotettuihin kokonaismääriin sen sijaan, että yksittäiset äänestysliput tallennettaisiin. Tuloksissa näkyvät vain painotetut kokonaismäärät ilman vaihtoehtokohtaisia äänestäjämääriä.
 
-Jos haluat muuttaa yhden äänestäjän äänipainoa, valitse **Hallitse äänestäjiä** ja valitse sitten hänen nimensä vieressä oleva äänipaino. Jos haluat muuttaa kaikkien äänipainoja, valitse **Aseta kaikki äänipainotukset**. Voit kopioida kunkin jäsenen äänipainon ryhmästä tai antaa kaikille saman arvon. Äänestäjät, jotka eivät ole ryhmän jäseniä, saavat äänipainon `1`.
+Nimetyissä kyselyissä voit muuttaa yhden äänestäjän äänipainoa valitsemalla **Hallitse äänestäjiä** ja sitten hänen nimensä vieressä olevan äänipainon, tai muuttaa kaikkien äänipainoja valitsemalla **Aseta kaikki äänipainotukset**. Voit kopioida kunkin jäsenen äänipainon ryhmästä tai antaa kaikille saman arvon. Äänestäjät, jotka eivät ole ryhmän jäseniä, saavat äänipainon `1`.
 
 ![Kyselyn äänestäjät ja heidän yksilölliset äänipainonsa](poll-voter-weights.png)
 
@@ -63,10 +63,12 @@ Jos haluat muuttaa yhden äänestäjän äänipainoa, valitse **Hallitse äänes
 
 ## Tulokset
 
-Tuloksissa näkyvät painottamattomat ja painotetut kokonaismäärät rinnakkain:
+Nimetyissä kyselyissä tuloksissa näkyvät painottamattomat ja painotetut kokonaismäärät rinnakkain:
 
 - Ehdotus- ja Valinta-kyselyissä näkyvät **Äänet** ja **Painotetut äänet**.
 - Pisteytys-, Pistejako- ja Järjestys-kyselyissä näkyvät **Pisteet** ja **Painotetut pisteet**.
+
+Anonyymeissä painotetuissa kyselyissä tuloksissa näkyvät vain painotetut kokonaismäärät ja prosenttiosuudet, jotta vaihtoehtokohtaisia äänestäjämääriä ei voida yhdistää painotettuihin kokonaismääriin yksittäisten äänestäjien tunnistamiseksi.
 
 Kaavio näyttää painotetun tuloksen. Valitse sarakkeen otsikko, jos haluat näyttää kyseisen sarakkeen kaaviossa. Jokainen, joka näkee äänet, näkee myös kunkin äänestäjän äänipainon.
 

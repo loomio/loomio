@@ -6,14 +6,21 @@ class AnonymousPollVoter < ApplicationRecord
   belongs_to :inviter, class_name: "User", optional: true
 
   validates :voter_id, uniqueness: { scope: :poll_id }
+  validates :weight, numericality: { greater_than_or_equal_to: 0 }
   validate :poll_is_anonymous
   validate :identity_cannot_change, on: :update
   validate :ballot_submission_cannot_be_reversed, on: :update
+  validate :weight_cannot_change_after_voting_opens, on: :update
+  before_validation :clamp_weight_without_vote_weights
 
   private
 
   def poll_is_anonymous
     errors.add(:poll, :invalid) unless poll&.anonymous?
+  end
+
+  def clamp_weight_without_vote_weights
+    self.weight = 1 if poll && !poll.weighted_voting?
   end
 
   def identity_cannot_change
@@ -26,5 +33,12 @@ class AnonymousPollVoter < ApplicationRecord
     if will_save_change_to_ballot_submitted? && ballot_submitted_in_database
       errors.add(:ballot_submitted, :invalid)
     end
+  end
+
+  def weight_cannot_change_after_voting_opens
+    return unless will_save_change_to_weight?
+    return unless ballot_submitted_in_database || poll&.opened? || poll&.anonymous_votes_cast?
+
+    errors.add(:weight, :invalid)
   end
 end

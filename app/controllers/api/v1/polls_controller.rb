@@ -46,6 +46,7 @@ class Api::V1::PollsController < Api::V1::RestfulController
           row[:voter_email] = voter.email if @show_voter_email
         end
         row[:vote_cast] = eligible_voter.ballot_submitted if participation_status_visible
+        row[:weight] = VoteWeight.format(eligible_voter.weight) if @poll.weighted_voting?
         row
       end
     }, root: false

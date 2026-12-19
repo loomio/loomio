@@ -1,21 +1,21 @@
 ---
 title: Voto anonimo
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: d7336b77689df7ce
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -29,11 +29,11 @@ generated:
   while-voting-is-open: 2894716a4f824561
   votes-cannot-be-changed: f5b192b57a95c5b8
   why-anonymous-votes-do-not-have-reasons: 42552fae3e49278a
-  results-and-exports: 537355be5100b957
+  results-and-exports: 2699467004412f51
   participation-verification: ed4025bd68f017c2
   reminders: 436d497a4b8072dc
   what-coordinators-and-administrators-can-see: 4c230fdfefbef1bb
-  limits-of-anonymous-voting: a840cc3e7d335490
+  limits-of-anonymous-voting: 472e39d8e8f1811c
   questions: 5e4bf1632f15b07f
   can-a-coordinator-see-how-i-voted: f4acf289a1d0d3e5
   can-i-see-my-vote-after-submitting-it: d678b89b27885df5
@@ -116,6 +116,8 @@ Dopo la chiusura del sondaggio, Loomio calcola i risultati a partire dai voti se
 
 Loomio non pubblica gli identificatori dei voti, l'ordine di invio o gli orari di invio. Le esportazioni dei sondaggi contengono soltanto risultati aggregati anziché una riga per ogni voto. L'unica eccezione è un'elezione STV chiusa, che può essere esportata in formato BLT per ricontare i voti. Un'esportazione BLT elenca gli ordini di preferenza dei candidati (raggruppati quando più schede coincidono), senza le identità degli elettori o i metadati delle schede.
 
+Quando in un sondaggio anonimo è attivo anche il [voto ponderato](/en/user_manual/polls/weighted_voting), Loomio registra il peso del voto di ciascun elettore idoneo al momento dell'aggiunta e blocca i pesi di voto una volta aperta la votazione. Invece di memorizzare le singole schede, ogni voto inviato viene sommato direttamente ai totali ponderati di ciascuna opzione. Dopo la chiusura del sondaggio, i risultati mostrano solo i totali ponderati, senza il numero di elettori per opzione.
+
 Un sondaggio anonimo non può essere riaperto dopo la chiusura.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ Non può usare l'applicazione per vedere:
 
 Il voto anonimo impedisce agli utenti di Loomio di collegare un voto a un elettore. Non costituisce una protezione crittografica contro un operatore del server che può esaminare il database, i backup, i log del server, la memoria dei processi, il traffico di rete o il codice modificato.
 
-Anche i risultati stessi possono fornire indizi. Un gruppo piccolo, un voto unanime, una combinazione unica di scelte o commenti condivisi al di fuori del sondaggio possono rendere più facile dedurre il voto di una persona.
+Anche i risultati stessi possono fornire indizi. Un gruppo piccolo, un voto unanime, una combinazione unica di scelte, pesi di voto distinti o elevati, oppure commenti condivisi al di fuori del sondaggio possono rendere più facile dedurre il voto di una persona.
 
 Considera le dimensioni del gruppo e la delicatezza della decisione prima di affidarti al voto anonimo a livello di applicazione.
 

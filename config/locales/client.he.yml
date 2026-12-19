@@ -3142,6 +3142,7 @@ he:
     quorum_more_than: מעל
     quorum_vote_weight_placeholder_gt: אחוז ממשקל ההצבעה של בעלי זכות ההצבעה (0–99)
     quorum_voters_placeholder_gt: אחוז מהמצביעים בעלי זכות ההצבעה (0–99)
+    anonymous_weighted_voting_note: בהצבעה אנונימית, התוצאות מציגות רק סיכומים משוקללים, ומשקלי ההצבעה ננעלים עם פתיחת ההצבעה. משקלים ייחודיים או גדולים עדיין עלולים לחשוף כיצד חלק מהאנשים הצביעו.
   poll_receipts_page:
     participation_status_requires_min_votes: זה מראה מי היה זכאי להצביע. האם כל אדם הצביע מוצג רק לאחר שלפחות %{count} אנשים הצביעו.
     see_votes_if_quorum_reached: אם ההצבעה נסגרה והושג המניין החוקי, תראו מי הצביע.

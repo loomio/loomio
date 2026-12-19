@@ -3151,6 +3151,7 @@ it:
     quorum_more_than: Più di
     quorum_vote_weight_placeholder_gt: Percentuale del peso dei voti aventi diritto (0–99)
     quorum_voters_placeholder_gt: Percentuale degli elettori aventi diritto (0–99)
+    anonymous_weighted_voting_note: Con il voto anonimo, i risultati mostrano solo i totali ponderati e i pesi di voto si bloccano all'apertura del voto. Pesi distinti o elevati possono comunque rivelare come hanno votato alcune persone.
   poll_receipts_page:
     participation_status_requires_min_votes: Mostra chi aveva diritto di voto. Lo stato di partecipazione di ogni persona viene mostrato solo quando hanno votato almeno %{count} persone.
     see_votes_if_quorum_reached: Se la votazione è chiusa e il quorum è stato raggiunto, vedrai chi ha espresso il voto.

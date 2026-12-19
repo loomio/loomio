@@ -3068,6 +3068,7 @@ nb:
     quorum_more_than: Mer enn
     quorum_vote_weight_placeholder_gt: Prosent av stemmeberettiget stemmevekt (0–99)
     quorum_voters_placeholder_gt: Prosent av stemmeberettigede velgere (0–99)
+    anonymous_weighted_voting_note: Ved anonym avstemning viser resultatet bare vektede totaler, og stemmevektene låses når avstemningen åpner. Unike eller store vekter kan likevel avsløre hvordan noen stemte.
   poll_proposal_form:
     start_header: Start forslag
     edit_header: Rediger forslag

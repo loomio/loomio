@@ -555,10 +555,14 @@ class PollTest < ActiveSupport::TestCase
     assert poll.reload.weighted_voting?
   end
 
-  test "anonymous, STV, and time polls cannot enable vote weights" do
-    anonymous_poll = Poll.new(poll_params(anonymous: true, weighted_voting: true))
-    refute anonymous_poll.valid?
-    assert anonymous_poll.errors.added?(:weighted_voting, :invalid)
+  test "additive anonymous polls can enable vote weights while STV, meeting, and event polls cannot" do
+    %w[proposal poll dot_vote score ranked_choice].each do |poll_type|
+      attrs = { poll_type: poll_type, anonymous: true, hide_results: 'until_closed',
+                stance_reason_required: 'disabled', notify_on_closing_soon: 'voters_uncast',
+                weighted_voting: true, poll_option_names: %w[Alpha Beta Gamma] }
+      poll = Poll.new(poll_params(**attrs))
+      assert poll.valid?, "#{poll_type} should allow anonymous weighted voting: #{poll.errors.full_messages}"
+    end
 
     stv_poll = Poll.new(poll_params(poll_type: 'stv', stv_seats: 1, weighted_voting: true))
     refute stv_poll.valid?
@@ -616,13 +620,20 @@ class PollTest < ActiveSupport::TestCase
     assert poll.reload.closed_at
   end
 
-  test "an existing anonymous poll rejects enabling vote weights" do
-    poll = create_poll
-    poll.update_columns(anonymous: true)
+  test "an opened anonymous poll rejects changing vote weights while an unopened one can" do
+    opened_poll = create_poll(anonymous: true)
+    refute opened_poll.reload.update(weighted_voting: true)
+    assert opened_poll.errors.added?(:weighted_voting, :invalid)
+    refute opened_poll.reload.weighted_voting?
 
-    refute poll.reload.update(weighted_voting: true)
-    assert poll.errors.added?(:weighted_voting, :invalid)
-    refute poll.reload.weighted_voting?
+    unopened_poll = create_poll(anonymous: true, closing_at: nil, group_id: @group.id)
+    @group.membership_for(@admin).update!(weight: 3.5)
+    assert unopened_poll.update(weighted_voting: true)
+    assert unopened_poll.reload.weighted_voting?
+    assert_equal BigDecimal('3.5'), unopened_poll.anonymous_poll_voters.find_by!(voter: @admin).weight
+
+    assert unopened_poll.update(weighted_voting: false)
+    assert_equal BigDecimal('1'), unopened_poll.anonymous_poll_voters.find_by!(voter: @admin).weight
   end
 
   test "direct polls can enable vote weights" do

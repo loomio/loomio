@@ -3158,6 +3158,7 @@ de:
     quorum_more_than: Mehr als
     quorum_vote_weight_placeholder_gt: Prozent des Stimmgewichts der Stimmberechtigten (0–99)
     quorum_voters_placeholder_gt: Prozent der Stimmberechtigten (0–99)
+    anonymous_weighted_voting_note: Bei anonymen Stimmen zeigt das Ergebnis nur gewichtete Summen, und die Stimmgewichte werden gesperrt, sobald das Abstimmen beginnt. Eindeutige oder große Gewichte können trotzdem verraten, wie einzelne Personen abgestimmt haben.
   poll_receipts_page:
     participation_status_requires_min_votes: Hier wird angezeigt, wer teilnahmeberechtigt war. Ob die einzelnen Personen abgestimmt haben, wird nur angezeigt, wenn mindestens %{count} Personen abgestimmt haben.
     see_votes_if_quorum_reached: Wenn die Abstimmung beendet ist und das Quorum erreicht ist, siehst du, wer seine Stimme abgegeben hat.

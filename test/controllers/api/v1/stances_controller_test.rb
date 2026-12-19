@@ -1012,6 +1012,30 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
     assert_equal [0, 0], @poll.reload.scores_by_option
   end
 
+  test "anonymous weighted poll users endpoint returns read-only weights and reset_weights is denied" do
+    @group.membership_for(@user).update!(weight: BigDecimal("2.75"))
+    poll = PollService.create(params: {
+      title: "Anonymous weighted voters meta",
+      poll_type: "proposal",
+      group_id: @group.id,
+      anonymous: true,
+      weighted_voting: true,
+      poll_option_names: %w[Agree Disagree],
+      closing_at: 5.days.from_now
+    }, actor: @admin)
+    sign_in @admin
+
+    get :users, params: { poll_id: poll.id }
+    assert_response :success
+    meta = JSON.parse(response.body).fetch("meta")
+    assert_nil meta["stance_ids_by_user_id"]
+    assert_equal "2.75", meta.fetch("weights_by_user_id").fetch(@user.id.to_s)
+
+    patch :reset_weights, params: { poll_id: poll.id, mode: "value", weight: "1" }
+    assert_response :forbidden
+    assert_equal BigDecimal("2.75"), poll.anonymous_poll_voters.find_by!(voter: @user).weight
+  end
+
   private
 
   def create_detached_anonymous_poll

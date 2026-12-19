@@ -1010,6 +1010,34 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     assert poll.closed?
   end
 
+  test "closed anonymous weighted poll votes endpoint returns snapshotted voter weights without ballot choices" do
+    @group.membership_for(@admin).update!(weight: BigDecimal("3.5"))
+    @group.membership_for(@user).update!(weight: BigDecimal("1.25"))
+    poll = PollService.create(params: {
+      title: "Weighted anonymous votes list",
+      poll_type: "proposal",
+      anonymous: true,
+      weighted_voting: true,
+      group_id: @group.id,
+      poll_option_names: %w[agree disagree],
+      closing_at: 5.days.from_now
+    }, actor: @admin)
+    create_anonymous_ballot(poll: poll, voter: @user)
+
+    sign_in @admin
+    get :votes, params: { id: poll.key }
+    assert_response :forbidden
+
+    PollService.close(poll: poll, actor: @admin)
+    get :votes, params: { id: poll.key }
+    assert_response :success
+    voters = JSON.parse(response.body).fetch("voters")
+    by_id = voters.index_by { |row| row.fetch("voter_id") }
+    assert_equal "3.5", by_id.fetch(@admin.id).fetch("weight")
+    assert_equal "1.25", by_id.fetch(@user.id).fetch("weight")
+    assert voters.none? { |row| row.key?("option_scores") }
+  end
+
   private
 
   def create_detached_anonymous_poll(title:)

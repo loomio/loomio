@@ -1,21 +1,21 @@
 ---
 title: Ананімнае галасаванне
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: d7336b77689df7ce
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -29,11 +29,11 @@ generated:
   while-voting-is-open: 0cf20817b09848f1
   votes-cannot-be-changed: 615dcf82b9289ddb
   why-anonymous-votes-do-not-have-reasons: 6cdb36047e39e7f0
-  results-and-exports: 8fcb8ed116961268
+  results-and-exports: ccb37d1c8153308d
   participation-verification: cb30574e5f32925e
   reminders: 1d040eb38a90a9f8
   what-coordinators-and-administrators-can-see: e0bb939dbeed0b00
-  limits-of-anonymous-voting: 3c9ac44299ba721d
+  limits-of-anonymous-voting: bc07cdd344819522
   questions: fb1641dc2c872559
   can-a-coordinator-see-how-i-voted: 75b1124d62b6e841
   can-i-see-my-vote-after-submitting-it: 6c5b18dcff1d959f
@@ -116,6 +116,8 @@ title_generated: 9dfbd5bbbb70bfe8
 
 Loomio не публікуе ідэнтыфікатары галасоў, парадак або час іх падачы. Экспарт апытанняў утрымлівае толькі зводныя вынікі, а не асобны радок для кожнага голасу. Адзінае выключэнне — закрытыя выбары па STV, якія можна экспартаваць у фармаце BLT для перападліку. Экспарт у фармаце BLT утрымлівае парадак перавагі кандыдатур (з аб'яднаннем у групы, калі некалькі бюлетэняў супадаюць) без звестак пра асобы выбаршчыкаў або метаданых бюлетэняў.
 
+Калі ў ананімным апытанні таксама ўключана [узважанае галасаванне](/en/user_manual/polls/weighted_voting), Loomio фіксуе вагу голасу выбаршчыкаў у момант іх дадання і блакіруе вагі галасоў пасля адкрыцця галасавання. Замест захавання асобных бюлетэняў кожны пададзены голас дадаецца непасрэдна да ўзважаных падлікаў па кожным варыянце. Пасля закрыцця апытання ў выніках паказваюцца толькі ўзважаныя падлікі, без колькасці выбаршчыкаў па кожным варыянце.
+
 Ананімнае апытанне нельга адкрыць зноў пасля закрыцця.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ Loomio выбірае атрымальнікаў толькі паводле з�
 
 Ананімнае галасаванне не дазваляе карыстальнікам Loomio звязаць голас з асобай, якая яго падала. Яно не забяспечвае крыптаграфічнай абароны ад аператараў сервера, якія могуць праглядаць базу даных, рэзервовыя копіі, журналы сервера, памяць працэсаў, сеткавы трафік або зменены код.
 
-Самі вынікі таксама могуць даваць падказкі. Невялікая група, аднагалосны вынік, унікальнае спалучэнне выбраных варыянтаў або каментарыі па-за апытаннем могуць палегчыць высновы пра голас пэўнай асобы.
+Самі вынікі таксама могуць даваць падказкі. Невялікая група, аднагалосны вынік, унікальнае спалучэнне выбраных варыянтаў, адметныя або вялікія вагі галасоў або каментарыі па-за апытаннем могуць палегчыць высновы пра голас пэўнай асобы.
 
 Улічвайце памер групы і адчувальнасць рашэння, перш чым спадзявацца на ананімнае галасаванне з абаронай на ўзроўні праграмы.
 

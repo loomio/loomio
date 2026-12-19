@@ -94,7 +94,6 @@ export default {
     titleVisible(visible) { EventBus.$emit('content-title-visible', visible); },
     setAnonymousVoting(value) {
       if (!value) { return; }
-      this.pollTemplate.weightedVoting = false;
       this.pollTemplate.hideResults = 'until_closed';
       this.pollTemplate.stanceReasonRequired = 'disabled';
       this.pollTemplate.notifyOnClosingSoon = 'voters_uncast';
@@ -186,9 +185,9 @@ export default {
     },
 
     votingMethodsItems() {
-      return without(Object.keys(this.votingMethodsI18n), 'count').map(key => {
-        return {title: this.$t(this.votingMethodsI18n[key].title), value: key};
-      });
+      return Object.keys(this.votingMethodsI18n)
+        .filter(key => !AppConfig.pollTypes[key]?.deprecated || key === this.pollTemplate.pollType)
+        .map(key => ({title: this.$t(this.votingMethodsI18n[key].title), value: key}));
     },
 
     knownOptions() {
@@ -500,10 +499,9 @@ export default {
             help-link.ml-1(path="user_manual/polls/weighted_voting")
           v-checkbox.poll-settings-weighted-voting(
             hide-details
-            :disabled="pollTemplate.anonymous"
             v-model="pollTemplate.weightedVoting"
             :label="$t('poll_common_form.use_weighted_voting')")
-          p.text-body-small.text-medium-emphasis.mt-1(v-if="pollTemplate.anonymous") {{ $t('poll_common_form.weighted_voting_is_not_available_with_anonymous_voting') }}
+          p.poll-common-form__anonymous-weighted-note.text-body-small.text-medium-emphasis.mt-1(v-if="pollTemplate.anonymous && pollTemplate.weightedVoting") {{ t('poll_common_form.anonymous_weighted_voting_note') }}
 
         template(v-if="pollTemplate.config().allow_quorum")
           v-divider.mb-4

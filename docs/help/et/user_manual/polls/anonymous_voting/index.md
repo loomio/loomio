@@ -5,11 +5,11 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -23,11 +23,11 @@ generated:
   while-voting-is-open: 1db35bc0ba0d3002
   votes-cannot-be-changed: 4a0cd268957e24bb
   why-anonymous-votes-do-not-have-reasons: 373151905e1f4eed
-  results-and-exports: 34865ea599d7095c
+  results-and-exports: 3760faf6713d2cc4
   participation-verification: b754fba1ac8ed55c
   reminders: 42a673fb0ec9711e
   what-coordinators-and-administrators-can-see: a0105b80b71d0d8f
-  limits-of-anonymous-voting: 527b9fc609935d5c
+  limits-of-anonymous-voting: 4d8ffbb149f3f109
   questions: 01641f1ea7175b92
   can-a-coordinator-see-how-i-voted: b404f5052ac22245
   can-i-see-my-vote-after-submitting-it: 5604a31bdd189171
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: eef0f924cd215439
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,6 +116,8 @@ Pärast hääletuse sulgemist arvutab Loomio tulemused eraldatud häälte põhja
 
 Loomio ei avalda häälte ID-sid, esitamise järjekorda ega esitamise aegu. Hääletuste eksportfailid sisaldavad ainult koondtulemusi, mitte iga hääle kohta eraldi rida. Ainus erand on suletud STV-valimised, mida saab ülelugemiseks eksportida BLT-vormingus. BLT-eksport loetleb kandidaatide pingeread (grupeerituna, kui mitu sedelit kattuvad) ilma hääletajate isikuandmete või sedeli metaandmeteta.
 
+Kui anonüümsel hääletusel on lubatud ka [kaalutud hääletamine](/en/user_manual/polls/weighted_voting), salvestab Loomio iga hääleõigusliku hääletaja hääle kaalu tema lisamisel ja lukustab kaalud hääletuse avamisel. Üksikute sedelite salvestamise asemel liidetakse iga esitatud hääl otse iga valiku kaalutud kogusummale. Pärast hääletuse sulgemist näitavad tulemused ainult kaalutud kogusummasid, ilma hääletajate arvuta valikute kaupa.
+
 Anonüümset hääletust ei saa pärast sulgemist uuesti avada.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ Nad ei saa rakenduse kaudu näha:
 
 Anonüümne hääletamine takistab Loomio kasutajatel hääle sidumist hääletajaga. See ei ole krüptograafiline kaitse serveri halduri vastu, kes pääseb ligi andmebaasile, varukoopiatele, serveri logidele, protsessimälule, võrguliiklusele või muudetud koodile.
 
-Ka tulemused ise võivad anda vihjeid. Väike grupp, üksmeelne hääletus, ainulaadne valikute kombinatsioon või väljaspool hääletust jagatud kommentaarid võivad muuta inimese hääle tuletamise lihtsamaks.
+Ka tulemused ise võivad anda vihjeid. Väike grupp, üksmeelne hääletus, ainulaadne valikute kombinatsioon, eristuvad või suured hääle kaalud või väljaspool hääletust jagatud kommentaarid võivad muuta inimese hääle tuletamise lihtsamaks.
 
 Enne rakenduse tasemel anonüümsele hääletamisele tuginemist kaalu grupi suurust ja otsuse tundlikkust.
 

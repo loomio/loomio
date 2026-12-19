@@ -5,11 +5,11 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -23,11 +23,11 @@ generated:
   while-voting-is-open: d331b5e37ca5cbb6
   votes-cannot-be-changed: bdeea3c029c9ec69
   why-anonymous-votes-do-not-have-reasons: 3a82fe7ab4b01223
-  results-and-exports: ca574d2fac9a33b1
+  results-and-exports: 184144ae7175070e
   participation-verification: b5112c7360c87915
   reminders: 255c083053887ab8
   what-coordinators-and-administrators-can-see: 5bff22ff8b8a727f
-  limits-of-anonymous-voting: 21f3eff9df261b0d
+  limits-of-anonymous-voting: f1b2a7c223d83c7e
   questions: b2d0b5953300eb81
   can-a-coordinator-see-how-i-voted: e6b377ce90e14f72
   can-i-see-my-vote-after-submitting-it: 63c7e0162239d580
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: e275d144949dd51a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,6 +116,8 @@ Po uzavření ankety Loomio vypočítá výsledky z oddělených hlasů a zobraz
 
 Loomio nezveřejňuje identifikátory hlasů, pořadí odevzdání ani časy odevzdání. Exporty anket obsahují pouze souhrnné výsledky, nikoli samostatný řádek pro každý hlas. Jedinou výjimkou jsou uzavřené volby STV, které lze exportovat ve formátu BLT pro přepočítání hlasů. Export BLT uvádí pořadí kandidátů na hlasovacích lístcích (shodné lístky jsou seskupené), bez totožnosti hlasujících a bez metadat hlasovacích lístků.
 
+Když je u anonymní ankety zároveň zapnuté [vážené hlasování](/en/user_manual/polls/weighted_voting), Loomio zaznamená váhu hlasu každého oprávněného hlasujícího v okamžiku jeho přidání a po zahájení hlasování váhy uzamkne. Místo ukládání jednotlivých hlasovacích lístků se každý odevzdaný hlas přičte přímo k váženým součtům pro jednotlivé možnosti. Po uzavření ankety zobrazují výsledky pouze vážené součty, bez počtu hlasujících u jednotlivých možností.
+
 Anonymní anketu nelze po uzavření znovu otevřít.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ V aplikaci nemohou zjistit:
 
 Anonymní hlasování brání uživatelům Loomia propojit hlas s hlasujícím. Nejde o kryptografickou ochranu před provozovatelem serveru, který může zkoumat databázi, zálohy, serverové protokoly, paměť procesů, síťový provoz nebo upravený kód.
 
-Vodítka mohou poskytnout i samotné výsledky. Malá skupina, jednomyslné hlasování, jedinečná kombinace voleb nebo komentáře sdílené mimo anketu mohou usnadnit odhad toho, jak konkrétní osoba hlasovala.
+Vodítka mohou poskytnout i samotné výsledky. Malá skupina, jednomyslné hlasování, jedinečná kombinace voleb, odlišné či velké váhy hlasů nebo komentáře sdílené mimo anketu mohou usnadnit odhad toho, jak konkrétní osoba hlasovala.
 
 Než se spolehneš na anonymní hlasování na úrovni aplikace, zvaž velikost skupiny a citlivost rozhodnutí.
 

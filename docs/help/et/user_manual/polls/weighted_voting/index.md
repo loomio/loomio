@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 2f86728a42519ef4
   set-members-vote-weights: 44110aacc0ba3c08
-  use-weighted-voting-in-a-poll: f20b19d4ff2102b2
-  results: 2f51bc84928ef7a5
+  use-weighted-voting-in-a-poll: eb8c7ecc1ccd781f
+  results: 1f26f5545acdc8b3
 title: Kaalutud hääletamine
 title_source: 0b971991dfcacbab
 title_generated: 63e691652570e686
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,9 +51,9 @@ Kui su grupp kasutab kaalutud hääletamist korduva protsessi jaoks, luba **Kasu
 
 Kaalutud hääletamine töötab järgmiste hääletusetüüpidega: [Ettepanek](/en/user_manual/polls/proposals), [Valik](/en/user_manual/polls/choose), [Hindamine](/en/user_manual/polls/score), [Jagamine](/en/user_manual/polls/allocate) ja [Järjestamine](/en/user_manual/polls/rank).
 
-Samas hääletuses ei saa kasutada kaalutud hääletamist ja [anonüümset hääletamist](/en/user_manual/polls/anonymous_voting).
+Saad kombineerida kaalutud hääletamist [anonüümse hääletamisega](/en/user_manual/polls/anonymous_voting) samades hääletusetüüpides. Kui mõlemad seaded on sisse lülitatud, lukustab Loomio hääle kaalud pärast hääletamise avamist ja lisab iga hääle otse kaalutud kogusummadesse, mitte ei salvesta üksikuid hääletussedeleid. Tulemused näitavad ainult kaalutud kogusummasid ilma valikupõhiste hääletajate arvudeta.
 
-Ühe hääletaja kaalu muutmiseks vali **Halda hääletajaid** ja seejärel tema nime kõrval olev kaal. Kõigi kaalu muutmiseks vali **Määra kõigi hääle kaalud**. Saad kopeerida iga liikme kaalu grupist või anda kõigile sama väärtuse. Hääletajad, kes ei ole grupi liikmed, saavad kaaluks `1`.
+Nimeliste hääletuste puhul vali **Halda hääletajaid** ja seejärel kellegi nime kõrval olev kaal, et muuta ühe hääletaja kaalu, või vali **Määra kõigi hääle kaalud**, et muuta kõigi kaalu. Saad kopeerida iga liikme kaalu grupist või anda kõigile sama väärtuse. Hääletajad, kes ei ole grupi liikmed, saavad kaaluks `1`.
 
 ![Hääletajad hääletuses individuaalsete hääle kaaludega](poll-voter-weights.png)
 
@@ -61,10 +61,12 @@ Samas hääletuses ei saa kasutada kaalutud hääletamist ja [anonüümset hää
 
 ## Tulemused
 
-Tulemused näitavad tavalisi ja kaalutud kogusummasid kõrvuti:
+Nimeliste hääletuste puhul näitavad tulemused tavalisi ja kaalutud kogusummasid kõrvuti:
 
 - Ettepaneku ja Valiku hääletused näitavad veerge **Hääled** ja **Kaalutud hääled**.
 - Hindamise, Jagamise ja Järjestamise hääletused näitavad veerge **Punktid** ja **Kaalutud punktid**.
+
+Anonüümsete kaalutud hääletuste puhul näitavad tulemused ainult kaalutud kogusummasid ja protsente, nii et valikupõhiseid hääletajate arve ei saa üksikute hääletajate tuvastamiseks kaalutud kogusummadega kombineerida.
 
 Diagramm kuvab kaalutud tulemust. Vali mõni veerupäis, et kuvada diagrammil hoopis see veerg. Kõik, kes näevad hääli, näevad ka iga hääletaja kaalu.
 

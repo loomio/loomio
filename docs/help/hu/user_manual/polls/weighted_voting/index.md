@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 4d2034489a1f39a2
   set-members-vote-weights: 4f2d5c59e716ade5
-  use-weighted-voting-in-a-poll: b8a121e506e25d14
-  results: e574c693cd328f4e
+  use-weighted-voting-in-a-poll: d66fb041e6c92ef8
+  results: f5eceaa9ee89abba
 title: Súlyozott szavazás
 title_source: 0b971991dfcacbab
 title_generated: 0d7fde4370c0d725
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,9 +51,9 @@ Ha a csoportod egy rendszeres folyamatban súlyozott szavazást használ, kapcso
 
 A súlyozott szavazás ezekkel a szavazástípusokkal használható: [Javaslat](/en/user_manual/polls/proposals), [Kiválasztás](/en/user_manual/polls/choose), [Pontozás](/en/user_manual/polls/score), [Pontelosztás](/en/user_manual/polls/allocate) és [Rangsorolás](/en/user_manual/polls/rank).
 
-Ugyanabban a szavazásban nem használhatsz súlyozott szavazást és [névtelen szavazást](/en/user_manual/polls/anonymous_voting).
+Ugyanezeknél a szavazástípusoknál a súlyozott szavazást [névtelen szavazással](/en/user_manual/polls/anonymous_voting) is kombinálhatod. Ha mindkét beállítás be van kapcsolva, a Loomio a szavazás megnyitásakor zárolja a szavazati súlyokat, és az egyéni szavazatok tárolása helyett minden szavazatot közvetlenül a súlyozott összesítésekhez ad hozzá. Az eredmények csak a súlyozott összesítéseket mutatják, az egyes lehetőségekre szavazók száma nélkül.
 
-Egy szavazó szavazati súlyának módosításához válaszd ki a **Szavazók kezelése** lehetőséget, majd a neve melletti szavazati súlyt. Ha mindenkiét módosítani szeretnéd, válaszd ki **Az összes szavazati súly beállítása** lehetőséget. Átmásolhatod minden tag szavazati súlyát a csoportból, vagy mindenkinek ugyanazt az értéket adhatod meg. Azok a szavazók, akik nem tagjai a csoportnak, `1` szavazati súlyt kapnak.
+Név szerinti szavazásoknál válaszd ki a **Szavazók kezelése** lehetőséget, majd egy szavazó szavazati súlyának módosításához a neve melletti súlyt, vagy mindenkiének módosításához **Az összes szavazati súly beállítása** lehetőséget. Átmásolhatod minden tag szavazati súlyát a csoportból, vagy mindenkinek ugyanazt az értéket adhatod meg. Azok a szavazók, akik nem tagjai a csoportnak, `1` szavazati súlyt kapnak.
 
 ![Egy szavazás szavazói egyéni szavazati súlyokkal](poll-voter-weights.png)
 
@@ -61,10 +61,12 @@ Egy szavazó szavazati súlyának módosításához válaszd ki a **Szavazók ke
 
 ## Eredmények
 
-Az eredmények egymás mellett mutatják a súlyozás nélküli és a súlyozott összesítéseket:
+Név szerinti szavazásoknál az eredmények egymás mellett mutatják a súlyozás nélküli és a súlyozott összesítéseket:
 
 - A Javaslat és a Kiválasztás típusú szavazások a **Szavazatok** és a **Súlyozott szavazatok** értékeit mutatják.
 - A Pontozás, a Pontelosztás és a Rangsorolás típusú szavazások a **Pont** és a **Súlyozott pontok** értékeit mutatják.
+
+Névtelen súlyozott szavazásoknál az eredmények csak a súlyozott összesítéseket és százalékokat mutatják, így az egyes lehetőségekre szavazók száma nem kombinálható a súlyozott összesítésekkel az egyes szavazók azonosításához.
 
 A diagram a súlyozott eredményt mutatja. Válaszd ki egy oszlop fejlécét, ha annak az oszlopnak az adatait szeretnéd megjeleníteni a diagramon. Aki láthatja a szavazatokat, az minden szavazó szavazati súlyát is láthatja.
 

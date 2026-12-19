@@ -3068,6 +3068,7 @@ lt:
     quorum_more_than: Daugiau nei
     quorum_vote_weight_placeholder_gt: Teisę balsuoti turinčių balsų svorio procentas (0–99)
     quorum_voters_placeholder_gt: Teisę balsuoti turinčių balsuotojų procentas (0–99)
+    anonymous_weighted_voting_note: Naudojant anoniminį balsavimą, rezultatuose rodomi tik svertiniai skaičiai, o balsavimui prasidėjus balsų svoriai užrakinami. Išskirtiniai ar dideli svoriai vis tiek gali atskleisti, kaip kai kurie žmonės balsavo.
   poll_proposal_form:
     start_header: Pradėti pasiūlymą
     edit_header: Redaguoti pasiūlymą

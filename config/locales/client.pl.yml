@@ -3150,6 +3150,7 @@ pl:
     quorum_more_than: Ponad
     quorum_vote_weight_placeholder_gt: Procent wagi głosów uprawnionych głosujących (0–99)
     quorum_voters_placeholder_gt: Procent uprawnionych głosujących (0–99)
+    anonymous_weighted_voting_note: Przy anonimowym głosowaniu wyniki pokazują tylko sumy ważone, a wagi głosów blokują się po rozpoczęciu głosowania. Wyróżniające się lub duże wagi mogą nadal ujawnić, jak głosowały niektóre osoby.
   poll_receipts_page:
     participation_status_requires_min_votes: Pokazuje, kto był uprawniony do głosowania. Informacja o tym, czy poszczególne osoby zagłosowały, jest wyświetlana tylko wtedy, gdy zagłosowały co najmniej %{count} osoby.
     see_votes_if_quorum_reached: Jeśli głosowanie zostało zamknięte i osiągnięto kworum, zobaczysz, kto oddał głos.

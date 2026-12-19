@@ -149,7 +149,6 @@ const addOption = () => {
 
 const setAnonymousVoting = (value) => {
   if (!value) { return; }
-  props.poll.weightedVoting = false;
   props.poll.hideResults = 'until_closed';
   props.poll.stanceReasonRequired = 'disabled';
   props.poll.notifyOnClosingSoon = 'voters_uncast';
@@ -587,10 +586,10 @@ v-form.poll-common-form(ref="form" @submit.prevent="submit")
             help-link.ml-1(path="user_manual/polls/weighted_voting")
           v-checkbox.poll-settings-weighted-voting(
             hide-details
-            :disabled="poll.anonymous"
+            :disabled="poll.anonymous && !!poll.openedAt"
             v-model="poll.weightedVoting"
             :label="t('poll_common_form.use_weighted_voting')")
-          p.text-body-small.text-medium-emphasis.mt-1(v-if="poll.anonymous") {{ t('poll_common_form.weighted_voting_is_not_available_with_anonymous_voting') }}
+          p.poll-common-form__anonymous-weighted-note.text-body-small.text-medium-emphasis.mt-1(v-if="poll.anonymous && poll.weightedVoting") {{ t('poll_common_form.anonymous_weighted_voting_note') }}
           v-alert.mt-2(v-if="willTurnOffWeightedVoting" type="warning" variant="tonal" density="compact")
             span.mr-1(v-if="poll.openedAt") {{ t('poll_common_form.issued_vote_weights_will_change') }}
             span {{ t('poll_common_form.weighted_voting_off_warning') }}

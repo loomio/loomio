@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 9c9f0746e90be4a7
   set-members-vote-weights: '0726764038fe5708'
-  use-weighted-voting-in-a-poll: 726302968f8ea2a2
-  results: 36547a1ced68c896
+  use-weighted-voting-in-a-poll: 1c34cf6a9b47a0b1
+  results: 24fe908d4732a1fb
 title: Vot ponderat
 title_source: 0b971991dfcacbab
 title_generated: d4742e98ab7f8a0d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,9 +51,9 @@ Si el teu grup utilitza el vot ponderat per a un procés habitual, activa **Util
 
 El vot ponderat funciona amb aquests tipus d'enquesta: [Proposta](/en/user_manual/polls/proposals), [Tria](/en/user_manual/polls/choose), [Puntua](/en/user_manual/polls/score), [Reparteix](/en/user_manual/polls/allocate) i [Ordena](/en/user_manual/polls/rank).
 
-No pots utilitzar el vot ponderat i la [votació anònima](/en/user_manual/polls/anonymous_voting) en una mateixa enquesta.
+Pots combinar el vot ponderat amb la [votació anònima](/en/user_manual/polls/anonymous_voting) en aquests mateixos tipus d'enquesta. Quan totes dues configuracions estan activades, Loomio bloqueja els pesos dels vots un cop s'obre la votació i suma cada vot directament als totals ponderats en lloc d'emmagatzemar paperetes individuals. Els resultats només mostren els totals ponderats, sense el recompte de votants per opció.
 
-Per canviar el pes d'un votant, selecciona **Gestiona els votants** i després selecciona el pes al costat del seu nom. Per canviar el pes de tothom, selecciona **Estableix tots els pesos dels vots**. Pots copiar el pes de cada membre del grup o donar el mateix valor a tothom. Els votants que no són membres del grup reben un pes de `1`.
+En les enquestes nominals, selecciona **Gestiona els votants** i després selecciona el pes al costat del nom d'algú per canviar el pes d'un votant, o selecciona **Estableix tots els pesos dels vots** per canviar el de tothom. Pots copiar el pes de cada membre del grup o donar el mateix valor a tothom. Els votants que no són membres del grup reben un pes de `1`.
 
 ![Votants d'una enquesta amb pesos dels vots individuals](poll-voter-weights.png)
 
@@ -61,10 +61,12 @@ Per canviar el pes d'un votant, selecciona **Gestiona els votants** i després s
 
 ## Resultats
 
-Els resultats mostren els totals sense ponderar i els totals ponderats de costat:
+En les enquestes nominals, els resultats mostren els totals sense ponderar i els totals ponderats de costat:
 
 - Les enquestes Proposta i Tria mostren **Vots** i **Vots ponderats**.
 - Les enquestes Puntua, Reparteix i Ordena mostren **Puntuació** i **Punts ponderats**.
+
+En les enquestes anònimes amb vot ponderat, els resultats només mostren els totals ponderats i els percentatges, de manera que el recompte de votants per opció no es pot combinar amb els totals ponderats per identificar votants individuals.
 
 El gràfic mostra el resultat ponderat. Selecciona la capçalera d'una columna per representar aquella columna al gràfic. Qualsevol persona que pugui veure els vots pot veure el pes de cada votant.
 

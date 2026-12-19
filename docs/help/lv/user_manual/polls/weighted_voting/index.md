@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 19be70450f987ad7
   set-members-vote-weights: 07df86f2d8a3e6f0
-  use-weighted-voting-in-a-poll: a6b01bc54d2d7a56
-  results: ec9136f76d5e47b3
+  use-weighted-voting-in-a-poll: 8b2c9fe42fcd9f52
+  results: 8be098950303e295
 title: Svērtā balsošana
 title_source: 0b971991dfcacbab
 title_generated: 02ddbf03ff0d4ed8
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,9 +51,9 @@ Ja tava grupa regulāri izmanto svērto balsošanu kādā procesā, ieslēdz **I
 
 Svērtā balsošana darbojas ar šiem aptauju veidiem: [Priekšlikums](/en/user_manual/polls/proposals), [Izvēle](/en/user_manual/polls/choose), [Vērtējums](/en/user_manual/polls/score), [Sadale](/en/user_manual/polls/allocate) un [Sarindošana](/en/user_manual/polls/rank).
 
-Vienā aptaujā nevar vienlaikus izmantot svērto balsošanu un [anonīmo balsošanu](/en/user_manual/polls/anonymous_voting).
+Svērto balsošanu vari apvienot ar [anonīmo balsošanu](/en/user_manual/polls/anonymous_voting) tajos pašos aptauju veidos. Kad abi iestatījumi ir ieslēgti, Loomio pēc balsošanas sākuma fiksē balsu svarus un pieskaita katru balsi tieši svērtajām kopsummām, nevis saglabā individuālus biļetenus. Rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita par katru variantu.
 
-Lai mainītu viena balsotāja svaru, izvēlies **Pārvaldīt balsotājus** un pēc tam izvēlies svaru blakus viņa vārdam. Lai mainītu svaru visiem, izvēlies **Iestatīt visus balss svarus**. Vari nokopēt katra dalībnieka svaru no grupas vai piešķirt visiem vienādu vērtību. Balsotāji, kuri nav grupas dalībnieki, saņem svaru `1`.
+Neanonīmās aptaujās izvēlies **Pārvaldīt balsotājus** un pēc tam izvēlies svaru blakus kāda vārdam, lai mainītu viena balsotāja svaru, vai izvēlies **Iestatīt visus balss svarus**, lai mainītu svaru visiem. Vari nokopēt katra dalībnieka svaru no grupas vai piešķirt visiem vienādu vērtību. Balsotāji, kuri nav grupas dalībnieki, saņem svaru `1`.
 
 ![Balsotāji aptaujā ar individuāliem balsu svariem](poll-voter-weights.png)
 
@@ -61,10 +61,12 @@ Lai mainītu viena balsotāja svaru, izvēlies **Pārvaldīt balsotājus** un p�
 
 ## Rezultāti
 
-Rezultātos līdzās tiek rādītas parastās kopsummas un svērtās kopsummas:
+Neanonīmās aptaujās rezultātos līdzās tiek rādītas parastās kopsummas un svērtās kopsummas:
 
 - Priekšlikuma un Izvēles aptaujās tiek rādītas **Balsis** un **Svērtās balsis**.
 - Vērtējuma, Sadales un Sarindošanas aptaujās tiek rādīti **Punkti** un **Svērtie punkti**.
+
+Anonīmās svērtajās aptaujās rezultātos tiek rādītas tikai svērtās kopsummas un procenti, lai balsotāju skaitu par katru variantu nevarētu apvienot ar svērtajām kopsummām un tādējādi identificēt atsevišķus balsotājus.
 
 Diagrammā tiek attēloti svērtie rezultāti. Izvēlies citas kolonnas virsrakstu, lai diagrammā attēlotu to. Ikviens, kurš var redzēt balsis, var redzēt arī katra balsotāja svaru.
 

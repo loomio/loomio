@@ -30,9 +30,9 @@ If your group uses weighted voting for a regular process, enable **Use weighted 
 
 Weighted voting works with these poll types: [Proposal](/en/user_manual/polls/proposals), [Choose](/en/user_manual/polls/choose), [Score](/en/user_manual/polls/score), [Allocate](/en/user_manual/polls/allocate), and [Rank](/en/user_manual/polls/rank).
 
-You cannot use weighted voting and [anonymous voting](/en/user_manual/polls/anonymous_voting) in the same poll.
+You can combine weighted voting with [anonymous voting](/en/user_manual/polls/anonymous_voting) in those same poll types. When both settings are on, Loomio locks vote weights once voting opens and adds each vote straight into the weighted totals rather than storing individual ballots. Results show weighted totals only, without per-option voter counts.
 
-To change one voter's weight, select **Manage voters**, then select the weight beside their name. To change everyone's, select **Set all vote weights**. You can copy each member's weight from the group or give everyone the same value. Voters who are not group members receive a weight of `1`.
+For named polls, select **Manage voters**, then select the weight beside someone's name to change one voter's weight, or select **Set all vote weights** to change everyone's. You can copy each member's weight from the group or give everyone the same value. Voters who are not group members receive a weight of `1`.
 
 ![Voters in a poll with individual vote weights](poll-voter-weights.png)
 
@@ -40,10 +40,12 @@ To change one voter's weight, select **Manage voters**, then select the weight b
 
 ## Results
 
-Results show plain totals and weighted totals side by side:
+For named polls, results show plain totals and weighted totals side by side:
 
 - Proposal and Choose polls show **Votes** and **Weighted votes**.
 - Score, Allocate, and Rank polls show **Points** and **Weighted points**.
+
+For anonymous weighted polls, results show only the weighted totals and percentages, so per-option voter counts cannot be combined with weighted totals to identify individual voters.
 
 The chart displays the weighted result. Select a column heading to chart that column instead. Anyone who can see the votes can see each voter's weight.
 

@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 567d556259d6c7fa
   set-members-vote-weights: 12171f3499dd051e
-  use-weighted-voting-in-a-poll: '00284e091278d8bd'
-  results: 7b1ba2d4243055ab
+  use-weighted-voting-in-a-poll: 28bbac190b6bb0fa
+  results: ba6f32c23c1794b8
 title: Vægtet afstemning
 title_source: 0b971991dfcacbab
 title_generated: 28f8805cdd8c7ea6
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 needs_review:
   results: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -53,9 +53,9 @@ Hvis din gruppe bruger vægtet afstemning i en tilbagevendende proces, skal du a
 
 Vægtet afstemning fungerer med disse afstemningstyper: [Forslag](/en/user_manual/polls/proposals), [Valg](/en/user_manual/polls/choose), [Score](/en/user_manual/polls/score), [Fordeling](/en/user_manual/polls/allocate) og [Rangering](/en/user_manual/polls/rank).
 
-Du kan ikke bruge vægtet afstemning og [anonym afstemning](/en/user_manual/polls/anonymous_voting) i samme afstemning.
+Du kan kombinere vægtet afstemning med [anonym afstemning](/en/user_manual/polls/anonymous_voting) i de samme afstemningstyper. Når begge indstillinger er slået til, låser Loomio stemmevægtene, så snart afstemningen åbner, og lægger hver stemme direkte til de vægtede totaler i stedet for at gemme individuelle stemmesedler. Resultaterne viser kun vægtede totaler uden antal vælgere pr. mulighed.
 
-Vælg **Administrer vælgere**, og vælg derefter vægten ud for vælgerens navn for at ændre en enkelt vælgers vægt. Vælg **Angiv alle stemmevægte** for at ændre alles vægt. Du kan kopiere hvert medlems vægt fra gruppen eller give alle samme værdi. Vælgere, der ikke er medlemmer af gruppen, får en vægt på `1`.
+I navngivne afstemninger skal du vælge **Administrer vælgere** og derefter vælge vægten ud for en persons navn for at ændre en enkelt vælgers vægt, eller vælge **Angiv alle stemmevægte** for at ændre alles vægt. Du kan kopiere hvert medlems vægt fra gruppen eller give alle samme værdi. Vælgere, der ikke er medlemmer af gruppen, får en vægt på `1`.
 
 ![Vælgere i en afstemning med individuelle stemmevægte](poll-voter-weights.png)
 
@@ -63,10 +63,12 @@ Vælg **Administrer vælgere**, og vælg derefter vægten ud for vælgerens navn
 
 ## Resultater
 
-Resultater viser almindelige totaler og vægtede totaler side om side:
+For navngivne afstemninger viser resultaterne almindelige totaler og vægtede totaler side om side:
 
 - Afstemninger af typen Forslag og Valg viser **Stemmer** og **Vægtede stemmer**.
 - Afstemninger af typen Score, Fordeling og Rangering viser **Points** og **Vægtede point**.
+
+For anonyme vægtede afstemninger viser resultaterne kun de vægtede totaler og procenter, så antallet af vælgere pr. mulighed ikke kan kombineres med vægtede totaler for at identificere individuelle vælgere.
 
 Diagrammet viser det vægtede resultat. Vælg en kolonneoverskrift for at vise den kolonne i diagrammet i stedet. Alle, der kan se stemmerne, kan se hver vælgers stemmevægt.
 

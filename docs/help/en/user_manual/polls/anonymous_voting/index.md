@@ -69,6 +69,8 @@ After the poll closes, Loomio calculates the results from the detached votes and
 
 Loomio does not publish vote IDs, submission order, or submission times. Poll exports contain only aggregate results rather than a row for each vote. The one exception is a closed STV election, which can be exported in BLT format for recounting. A BLT export lists the candidate rankings (grouped when multiple ballots match) without voter identities or ballot metadata.
 
+When [weighted voting](/en/user_manual/polls/weighted_voting) is also enabled on an anonymous poll, Loomio snapshots each eligible voter's weight when they are added and locks weights once voting opens. Instead of storing individual ballots, each submission is added directly to the weighted totals for each option. After the poll closes, results show weighted totals only, without per-option voter counts.
+
 An anonymous poll cannot be reopened after it closes.
 
 <!-- translation-section: participation-verification -->
@@ -120,7 +122,7 @@ They cannot use the application to see:
 
 Anonymous voting prevents Loomio users from linking a vote to a voter. It is not cryptographic protection against a server operator who can inspect the database, backups, server logs, process memory, network traffic, or modified code.
 
-The results themselves can also give clues. A small group, a unanimous vote, a unique combination of choices, or comments shared outside the poll can make a person's vote easier to infer.
+The results themselves can also give clues. A small group, a unanimous vote, a unique combination of choices, distinct or large vote weights, or comments shared outside the poll can make a person's vote easier to infer.
 
 Consider the size of the group and how sensitive the decision is before relying on application-level anonymous voting.
 

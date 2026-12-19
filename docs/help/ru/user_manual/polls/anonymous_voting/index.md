@@ -1,21 +1,21 @@
 ---
 title: Анонимное голосование
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: d7336b77689df7ce
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -29,11 +29,11 @@ generated:
   while-voting-is-open: 2de5ae73e17330a3
   votes-cannot-be-changed: b9526e6d801ce898
   why-anonymous-votes-do-not-have-reasons: a6bcdb7830ed5502
-  results-and-exports: be2c530309cbb7b0
+  results-and-exports: d1cb890bf978db23
   participation-verification: b00164b53964272c
   reminders: a6bd0a119bec8617
   what-coordinators-and-administrators-can-see: 2ca4beaec2d7b62a
-  limits-of-anonymous-voting: a9ac79f1cbd1cdba
+  limits-of-anonymous-voting: 925b22f3082a4b76
   questions: 2780c52ad15014e4
   can-a-coordinator-see-how-i-voted: de573327f80b300b
   can-i-see-my-vote-after-submitting-it: 2430233fe6c70a50
@@ -116,6 +116,8 @@ title_generated: 594e50e8ce3a747f
 
 Loomio не публикует идентификаторы голосов, порядок или время их подачи. Экспорт опроса содержит только сводные результаты, а не отдельную строку для каждого голоса. Единственное исключение — закрытые выборы STV, которые можно экспортировать в формате BLT для повторного подсчёта. Экспорт BLT содержит ранжирования кандидатов (бюллетени с одинаковым ранжированием объединяются) без сведений о личности голосующих и метаданных бюллетеней.
 
+Когда в анонимном опросе также включено [взвешенное голосование](/en/user_manual/polls/weighted_voting), Loomio фиксирует вес голоса каждого голосующего, имеющего право голоса, при его добавлении и блокирует веса после начала голосования. Вместо сохранения отдельных бюллетеней каждый поданный голос добавляется напрямую к взвешенным итогам по каждому варианту. После закрытия опроса в результатах отображаются только взвешенные итоги без количества голосующих по каждому варианту.
+
 После закрытия анонимного опроса возобновить голосование нельзя.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ Loomio выбирает получателей только по записям 
 
 Анонимное голосование не позволяет пользователям Loomio связать голос с голосующим. Оно не обеспечивает криптографическую защиту от оператора сервера, который может просматривать базу данных, резервные копии, журналы сервера, память процессов, сетевой трафик или изменённый код.
 
-Сами результаты также могут дать подсказки. Небольшая группа, единогласный результат, уникальное сочетание выбранных вариантов или комментарии, опубликованные вне опроса, могут облегчить определение выбора человека.
+Сами результаты также могут дать подсказки. Небольшая группа, единогласный результат, уникальное сочетание выбранных вариантов, отличающиеся или большие веса голосов или комментарии, опубликованные вне опроса, могут облегчить определение выбора человека.
 
 Прежде чем полагаться на анонимное голосование на уровне приложения, учитывайте размер группы и чувствительность решения.
 

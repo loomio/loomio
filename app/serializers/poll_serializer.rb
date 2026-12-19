@@ -139,7 +139,7 @@ class PollSerializer < ApplicationSerializer
   end
 
   def participation_visible?
-    !object.anonymous? || object.closed?
+    object.participation_visible?
   end
 
   def include_participation_pct?

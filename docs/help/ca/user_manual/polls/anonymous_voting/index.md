@@ -5,11 +5,11 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -23,11 +23,11 @@ generated:
   while-voting-is-open: '083f672b85924634'
   votes-cannot-be-changed: d4258ac9f8509976
   why-anonymous-votes-do-not-have-reasons: 3ceeac34fd84a951
-  results-and-exports: e6d895c527ed033b
+  results-and-exports: 27eac63b56285434
   participation-verification: 777768cdccb675c2
   reminders: 2d8b4b1402c147f3
   what-coordinators-and-administrators-can-see: 90cd8fe5b2c3dbb1
-  limits-of-anonymous-voting: e9be7a0f2387ea6b
+  limits-of-anonymous-voting: ab35eff2517706ed
   questions: 8b346a9ee98ff42b
   can-a-coordinator-see-how-i-voted: 8c1d8e967ea30b9a
   can-i-see-my-vote-after-submitting-it: fc7a704a5c3ea674
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: ac3dc0f2ad0a3a56
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,6 +116,8 @@ Un cop es tanca l'enquesta, Loomio calcula els resultats a partir dels vots desv
 
 Loomio no publica els identificadors dels vots, l'ordre d'emissió ni les hores d'emissió. Les exportacions de les enquestes només contenen resultats agregats, en lloc d'una fila per cada vot. L'única excepció són unes eleccions STV tancades, que es poden exportar en format BLT per fer un recompte. Una exportació BLT mostra les classificacions dels candidats (agrupades quan coincideixen diverses paperetes) sense la identitat dels votants ni metadades de les paperetes.
 
+Quan el [vot ponderat](/en/user_manual/polls/weighted_voting) també està activat en una enquesta anònima, Loomio registra una instantània del pes del vot de cada votant elegible quan se l'afegeix i bloqueja els pesos un cop s'obre la votació. En lloc d'emmagatzemar paperetes individuals, cada vot emès se suma directament als totals ponderats de cada opció. Un cop es tanca l'enquesta, els resultats només mostren els totals ponderats, sense el recompte de votants per opció.
+
 Una enquesta anònima no es pot reobrir un cop tancada.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ No poden fer servir l'aplicació per veure:
 
 La votació anònima impedeix que els usuaris de Loomio vinculin un vot amb un votant. No ofereix protecció criptogràfica davant d'un operador del servidor que pugui inspeccionar la base de dades, les còpies de seguretat, els registres del servidor, la memòria dels processos, el trànsit de xarxa o el codi modificat.
 
-Els resultats mateixos també poden donar pistes. Un grup petit, una votació unànime, una combinació única d'opcions o comentaris compartits fora de l'enquesta poden facilitar que es dedueixi el vot d'una persona.
+Els resultats mateixos també poden donar pistes. Un grup petit, una votació unànime, una combinació única d'opcions, pesos del vot diferents o elevats, o comentaris compartits fora de l'enquesta poden facilitar que es dedueixi el vot d'una persona.
 
 Tingues en compte la mida del grup i com de delicada és la decisió abans de confiar en la votació anònima a nivell d'aplicació.
 

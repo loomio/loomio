@@ -1,21 +1,21 @@
 ---
 title: Anoniem stemmen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: d7336b77689df7ce
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -29,11 +29,11 @@ generated:
   while-voting-is-open: bd10e0784a4142cd
   votes-cannot-be-changed: 103c65b001448bca
   why-anonymous-votes-do-not-have-reasons: 06aaae08f7750ba3
-  results-and-exports: f9d8880aec3794da
+  results-and-exports: 8d6756cd7c4fec7d
   participation-verification: d0f809a02a8d4655
   reminders: 34717b18d320ebb6
   what-coordinators-and-administrators-can-see: fcf15decc17ad31f
-  limits-of-anonymous-voting: 6cb2569de703f312
+  limits-of-anonymous-voting: 624a4ea495217dbb
   questions: 81dbe0d658bb53fe
   can-a-coordinator-see-how-i-voted: 66fb8e7327d4f7fa
   can-i-see-my-vote-after-submitting-it: c453d2642b9142a7
@@ -116,6 +116,8 @@ Nadat de peiling is gesloten, berekent Loomio het resultaat uit de losgekoppelde
 
 Loomio publiceert geen identificatiecodes van stemmen, volgorde van indiening of tijdstippen van indiening. Peilingexports bevatten alleen samengevoegde resultaten in plaats van een rij voor elke stem. De enige uitzondering is een gesloten STV-verkiezing, die voor een hertelling in BLT-formaat kan worden geëxporteerd. Een BLT-export bevat de rangschikkingen van kandidaten (gegroepeerd wanneer meerdere stembiljetten overeenkomen), zonder de identiteit van kiezers of metadata van stembiljetten.
 
+Wanneer [gewogen stemmen](/en/user_manual/polls/weighted_voting) ook is ingeschakeld voor een anonieme peiling, legt Loomio het stemgewicht van elke stemgerechtigde kiezer vast op het moment dat deze wordt toegevoegd en vergrendelt de stemgewichten zodra het stemmen begint. In plaats van individuele stembiljetten op te slaan, wordt elke inzending direct opgeteld bij de gewogen totalen voor elke optie. Nadat de peiling is gesloten, toont het resultaat alleen gewogen totalen, zonder het aantal kiezers per optie.
+
 Een anonieme peiling kan na het sluiten niet worden heropend.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ Via de applicatie kunnen zij niet zien:
 
 Anoniem stemmen voorkomt dat Loomio-gebruikers een stem aan een kiezer kunnen koppelen. Het biedt geen cryptografische bescherming tegen een serveroperator die de database, back-ups, serverlogs, het procesgeheugen, netwerkverkeer of aangepaste code kan inspecteren.
 
-Het resultaat zelf kan ook aanwijzingen geven. Een kleine groep, een unanieme stemuitslag, een unieke combinatie van keuzes of reacties die buiten de peiling worden gedeeld, kunnen het gemakkelijker maken om iemands stem af te leiden.
+Het resultaat zelf kan ook aanwijzingen geven. Een kleine groep, een unanieme stemuitslag, een unieke combinatie van keuzes, afwijkende of grote stemgewichten of reacties die buiten de peiling worden gedeeld, kunnen het gemakkelijker maken om iemands stem af te leiden.
 
 Houd rekening met de grootte van de groep en de gevoeligheid van het besluit voordat je vertrouwt op anoniem stemmen op applicatieniveau.
 

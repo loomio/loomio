@@ -11,6 +11,7 @@ module GroupExportRelations
     has_many :exportable_poll_options,          through: :exportable_polls, source: :poll_options
     has_many :exportable_anonymous_ballots,     through: :exportable_polls, source: :anonymous_ballots
     has_many :exportable_anonymous_ballot_choices, through: :exportable_anonymous_ballots, source: :anonymous_ballot_choices
+    has_many :exportable_anonymous_option_tallies, through: :exportable_polls, source: :anonymous_option_tallies
     has_many :exportable_anonymous_poll_voters, through: :exportable_polls, source: :anonymous_poll_voters
     has_many :exportable_legacy_anonymous_vote_reasons, through: :exportable_anonymous_ballots, source: :legacy_anonymous_vote_reason
     has_many :exportable_outcomes,              through: :exportable_polls, source: :outcomes

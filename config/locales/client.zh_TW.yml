@@ -3151,6 +3151,7 @@ zh_TW:
     quorum_more_than: 超過
     quorum_vote_weight_placeholder_gt: 合格投票權重百分比（0–99）
     quorum_voters_placeholder_gt: 合格投票者百分比（0–99）
+    anonymous_weighted_voting_note: 匿名投票時，結果僅顯示加權總計，且投票開始後投票權重會鎖定。獨特或較大的權重仍可能讓人看出部分人的投票內容。
   poll_receipts_page:
     participation_status_requires_min_votes: 這裡顯示哪些人有資格投票。只有在至少%{count}人投票後，才會顯示每個人是否投票。
     see_votes_if_quorum_reached: 如果投票已結束且達到法定人數，您將看到誰投了票。

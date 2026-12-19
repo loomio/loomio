@@ -1,21 +1,21 @@
 ---
 title: Anonyymi äänestys
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: d7336b77689df7ce
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -29,11 +29,11 @@ generated:
   while-voting-is-open: 491eda22af269ec2
   votes-cannot-be-changed: 32a49fe0086b6011
   why-anonymous-votes-do-not-have-reasons: 5e2ed14b4b27af28
-  results-and-exports: 4bc36258351da14b
+  results-and-exports: edfeba491f9f3010
   participation-verification: ee5a199b6f1b8cd2
   reminders: 7e521bf7769ab340
   what-coordinators-and-administrators-can-see: c25b19d34d40fd42
-  limits-of-anonymous-voting: fe4df8405b87a0b7
+  limits-of-anonymous-voting: 3092e6172dd294dd
   questions: b868ae945415823c
   can-a-coordinator-see-how-i-voted: 38ea72bc1a684724
   can-i-see-my-vote-after-submitting-it: 45705ac2bdb901ff
@@ -116,6 +116,8 @@ Kyselyn sulkeuduttua Loomio laskee tulokset osallistumistiedoista erillään ole
 
 Loomio ei julkaise äänten tunnisteita, lähetysjärjestystä eikä lähetysaikoja. Kyselyn vientitiedostot sisältävät vain yhteistulokset yksittäisten äänten rivien sijaan. Ainoa poikkeus ovat suljetut STV-vaalit, jotka voi viedä BLT-muodossa uudelleenlaskentaa varten. BLT-vienti sisältää ehdokkaiden paremmuusjärjestykset ilman äänestäjien henkilöllisyyksiä tai äänten metatietoja. Äänet ryhmitellään, kun useassa äänessä on sama järjestys.
 
+Kun anonyymissä kyselyssä on käytössä myös [painotettu äänestys](/en/user_manual/polls/weighted_voting), Loomio tallentaa kunkin äänioikeutetun äänestäjän äänipainon lisäyshetkellä ja lukitsee äänipainot, kun äänestys alkaa. Yksittäisten äänten tallentamisen sijaan jokainen annettu ääni lisätään suoraan kunkin vaihtoehdon painotettuihin yhteistuloksiin. Kyselyn sulkeuduttua tulokset näyttävät vain painotetut yhteistulokset ilman vaihtoehtokohtaisia äänestäjämääriä.
+
 Anonyymiä kyselyä ei voi avata uudelleen sen sulkeuduttua.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ He eivät voi sovelluksen avulla nähdä:
 
 Anonyymi äänestys estää Loomion käyttäjiä yhdistämästä ääntä äänestäjään. Se ei tarjoa kryptografista suojaa palvelimen ylläpidosta vastaavaa henkilöä vastaan, jos hän voi tarkastella tietokantaa, varmuuskopioita, palvelinlokeja, prosessin muistia, verkkoliikennettä tai muokattua koodia.
 
-Myös itse tulokset voivat antaa vihjeitä. Pieni ryhmä, yksimielinen tulos, erottuva valintojen yhdistelmä tai kyselyn ulkopuolella jaetut kommentit voivat helpottaa henkilön äänen päättelemistä.
+Myös itse tulokset voivat antaa vihjeitä. Pieni ryhmä, yksimielinen tulos, erottuva valintojen yhdistelmä, erottuvat tai suuret äänipainot tai kyselyn ulkopuolella jaetut kommentit voivat helpottaa henkilön äänen päättelemistä.
 
 Ota huomioon ryhmän koko ja päätöksen arkaluonteisuus ennen kuin luotat sovellustason anonyymiin äänestykseen.
 

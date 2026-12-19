@@ -112,7 +112,7 @@ class PollService
       poll.assign_attributes_and_files(params.except(:poll_template_id, :poll_template_key, :source_outcome_id))
       if poll.will_save_change_to_anonymous? && poll.anonymous?
         poll.assign_attributes(hide_results: :until_closed, stance_reason_required: :disabled,
-          notify_on_closing_soon: :voters_uncast, weighted_voting: false)
+          notify_on_closing_soon: :voters_uncast)
       end
       actor.ability.authorize!(:update, poll.topic) if poll.will_save_change_to_topic_id?
       actor.ability.authorize! :update, poll
@@ -265,8 +265,9 @@ class PollService
     end
 
     existing_voter_ids = poll.anonymous_poll_voters.where(voter_id: users.select(:id)).pluck(:voter_id)
-    users = users.where.not(id: existing_voter_ids)
-    group_member_ids = poll.group.members.where(id: users.select(:id)).pluck(:id).to_set
+    users = users.where.not(id: existing_voter_ids).to_a
+    group_member_ids = poll.group.members.where(id: users.map(&:id)).pluck(:id).to_set
+    weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(users.map(&:id)) : {}
     invited_at = Time.current
     rows = users.map do |user|
       {
@@ -275,11 +276,12 @@ class PollService
         inviter_id: actor.id,
         invited_at: invited_at,
         group_member: group_member_ids.include?(user.id),
-        ballot_submitted: false
+        ballot_submitted: false,
+        weight: weights_by_user_id.fetch(user.id, 1)
       }
     end
     AnonymousPollVoter.insert_all(rows, unique_by: [:poll_id, :voter_id]) if rows.any?
-    poll.anonymous_poll_voters.where(voter_id: users.select(:id))
+    poll.anonymous_poll_voters.where(voter_id: users.map(&:id))
   end
 
   def self.remind(poll:, actor:, params:)
@@ -633,6 +635,7 @@ class PollService
     total_score = poll_options.sum(&:total_score)
     maximum_score = poll_options.map(&:total_score).max
     weighted_results = poll.weighted_voting?
+    anonymous_weighted = poll.anonymous_weighted?
     electorate_total = weighted_results ? (vote_weight_eligible || poll.vote_weight_eligible) : poll.vote_count_eligible
 
     l = sorted_poll_options.each_with_index.map do |option, index|
@@ -665,7 +668,7 @@ class PollService
         icon: option.icon,
         rank: index+1,
         score: result_number(option.total_score),
-        unweighted_score: weighted_results ? option.unweighted_score : option.total_score.to_i,
+        unweighted_score: anonymous_weighted ? nil : (weighted_results ? option.unweighted_score : option.total_score.to_i),
         target_percent: ((option.icon == 'agree') && (poll.agree_target.to_i > 0)) ? ((option.total_score.to_f / poll.agree_target.to_f) * 100) : 0,
         score_percent: score_percent.to_f,
         max_score_percent: total_score > 0 ? ((option.total_score / maximum_score) * 100).to_f : 0,
@@ -673,7 +676,7 @@ class PollService
         average: weighted_results ? option.weighted_average_score : option.average_score,
         scores_by_voter: option.scores_by_voter_for_results,
         voter_ids: option.result_voter_ids,
-        vote_count: option.vote_count,
+        vote_count: anonymous_weighted ? nil : option.vote_count,
         color: option.color,
         test_operator: option.test_operator,
         test_against: option.test_against,
@@ -685,6 +688,7 @@ class PollService
 
     if poll.show_none_of_the_above
       none_of_the_above_total = weighted_results ? (vote_weight_none_of_the_above || poll.vote_weight_none_of_the_above) : poll.vote_count_none_of_the_above
+      none_of_the_above_score = anonymous_weighted && poll.one_point_choices? ? result_number(none_of_the_above_total) : 0
       l.push(
         {
           id: 0,
@@ -692,16 +696,16 @@ class PollService
           name: 'poll_common_form.none_of_the_above',
           name_format: 'i18n',
           rank: nil,
-          score: 0,
-          unweighted_score: 0,
+          score: none_of_the_above_score,
+          unweighted_score: anonymous_weighted ? nil : 0,
           score_percent: 0,
           max_score_percent: 0,
-          target_percent: poll.vote_count_eligible > 0 ? (poll.vote_count_none_of_the_above.to_f / poll.vote_count_eligible.to_f * 100) : 0,
+          target_percent: anonymous_weighted ? 0 : (poll.vote_count_eligible > 0 ? (poll.vote_count_none_of_the_above.to_f / poll.vote_count_eligible.to_f * 100) : 0),
           voter_percent: electorate_total > 0 ? (none_of_the_above_total.to_d / electorate_total * 100).to_f : 0,
           average: 0,
           scores_by_voter: {},
           voter_ids: (voter_ids_none_of_the_above || poll.voters_none_of_the_above.ids).take(Poll::RESULT_VOTER_IDS_MAX),
-          vote_count: poll.vote_count_none_of_the_above,
+          vote_count: anonymous_weighted ? nil : poll.vote_count_none_of_the_above,
           color: '#BBBBBB',
           test_result: nil
         }.with_indifferent_access.freeze
@@ -721,7 +725,7 @@ class PollService
           name_format: 'i18n',
           rank: nil,
           score: uncast_score,
-          unweighted_score: 0,
+          unweighted_score: anonymous_weighted ? nil : 0,
           score_percent: nil,
           max_score_percent: 0,
           target_percent: poll.vote_count_eligible > 0 ? (poll.vote_count_uncast.to_f / poll.vote_count_eligible.to_f * 100) : 0,

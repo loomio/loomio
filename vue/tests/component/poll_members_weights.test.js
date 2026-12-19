@@ -105,4 +105,19 @@ describe('poll voter weights', () => {
     expect(state.weightsByUserId[7]).toBe('1.5');
     expect(state.weightDialog).toBe(false);
   });
+
+  it('shows read-only voter weights without edit controls on anonymous weighted polls', async () => {
+    mocks.fetch.mockResolvedValue({
+      users: [mocks.users[7]],
+      meta: {total: 1, guest_ids: [], group_admin_ids: [], topic_admin_ids: [], weights_by_user_id: {7: '2.5'}}
+    });
+    const wrapper = await mountMembers(buildPoll({anonymous: true}));
+    const state = wrapper.vm.$.setupState;
+
+    expect(state.canManageWeights).toBe(false);
+    expect(state.showReadOnlyWeights).toBe(true);
+    expect(state.weightsByUserId[7]).toBe('2.5');
+    expect(wrapper.find('.poll-members-form__set-all').exists()).toBe(false);
+    expect(wrapper.find('.poll-members-form__weight').exists()).toBe(false);
+  });
 });

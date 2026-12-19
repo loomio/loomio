@@ -3124,6 +3124,7 @@ hr:
     quorum_more_than: Više od
     quorum_vote_weight_placeholder_gt: Postotak težine glasova birača s pravom glasa (0–99)
     quorum_voters_placeholder_gt: Postotak birača s pravom glasa (0–99)
+    anonymous_weighted_voting_note: Kod anonimnog glasanja rezultati prikazuju samo ponderirane zbrojeve, a težine glasova zaključavaju se kad glasanje počne. Jedinstvene ili velike težine i dalje mogu otkriti kako su neki ljudi glasali.
   poll_receipts_page:
     participation_status_requires_min_votes: Ovo pokazuje tko je imao pravo glasa. Je li svaka osoba glasala prikazuje se tek kada su glasale najmanje %{count} osobe.
     see_votes_if_quorum_reached: Ako je glasanje zatvoreno i postignut je kvorum, vidjet ćete tko je glasao.

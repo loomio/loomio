@@ -3135,6 +3135,7 @@ da:
     quorum_more_than: Mere end
     quorum_vote_weight_placeholder_gt: Procentdel af stemmeberettiget stemmevægt (0–99)
     quorum_voters_placeholder_gt: Procentdel af stemmeberettigede vælgere (0–99)
+    anonymous_weighted_voting_note: Ved anonym afstemning viser resultatet kun vægtede totaler, og stemmevægte låses, når afstemningen åbner. Unikke eller store vægte kan stadig afsløre, hvordan nogle har stemt.
   poll_receipts_page:
     participation_status_requires_min_votes: Dette viser, hvem der var stemmeberettigede. Om hver person stemte, vises kun, når mindst %{count} personer har stemt.
     see_votes_if_quorum_reached: Hvis afstemningen er afsluttet, og kvorum er nået, kan du se, hvem der stemte

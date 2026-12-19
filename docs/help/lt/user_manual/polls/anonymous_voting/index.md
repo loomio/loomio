@@ -5,11 +5,11 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
+  results-and-exports: d041b7186abd813f
   participation-verification: c35fa506937c50d6
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -23,11 +23,11 @@ generated:
   while-voting-is-open: acd5c89a62f35fe8
   votes-cannot-be-changed: ef13382e9084667e
   why-anonymous-votes-do-not-have-reasons: '0964036291bf4edd'
-  results-and-exports: d33ac52d1bf4d899
+  results-and-exports: 8ac5be2ef57622bc
   participation-verification: 10fe1ea2d9bc961f
   reminders: e5344614e9b52224
   what-coordinators-and-administrators-can-see: 53c9d4baf88e32f0
-  limits-of-anonymous-voting: 425abf69b9c9f182
+  limits-of-anonymous-voting: eacce02a548cdbf0
   questions: '0596ae8895979a0d'
   can-a-coordinator-see-how-i-voted: 7209232e9ba170d8
   can-i-see-my-vote-after-submitting-it: b2fd6565f30f788b
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 98df6e37cb94228b
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,6 +116,8 @@ Uždarius apklausą, „Loomio“ apskaičiuoja rezultatus iš atskirtų balsų 
 
 „Loomio“ neskelbia balsų ID, pateikimo tvarkos ar pateikimo laiko. Apklausų eksportuose yra tik apibendrinti rezultatai, o ne po eilutę kiekvienam balsui. Vienintelė išimtis – uždaryti STV rinkimai, kuriuos galima eksportuoti BLT formatu perskaičiavimui. BLT eksporte pateikiami kandidatų reitingai (sugrupuoti, kai keli biuleteniai sutampa) be balsuotojų tapatybių ar biuletenių metaduomenų.
 
+Kai anoniminėje apklausoje taip pat įjungtas [svertinis balsavimas](/en/user_manual/polls/weighted_voting), „Loomio“ užfiksuoja kiekvieno teisę balsuoti turinčio balsuotojo svorį jį pridedant ir užrakina svorius prasidėjus balsavimui. Užuot saugojus atskirus biuletenius, kiekvienas pateiktas balsas pridedamas tiesiogiai prie kiekvienos parinkties svertinių sumų. Uždarius apklausą, rezultatuose rodomos tik svertinės sumos, be balsuotojų skaičiaus prie kiekvienos parinkties.
+
 Uždarytos anoniminės apklausos negalima vėl atidaryti.
 
 <!-- translation-section: participation-verification -->
@@ -167,7 +169,7 @@ Programoje jie negali matyti:
 
 Anoniminis balsavimas neleidžia „Loomio“ naudotojams susieti balso su balsuotoju. Tai nėra kriptografinė apsauga nuo serverio operatoriaus, galinčio tikrinti duomenų bazę, atsargines kopijas, serverio žurnalus, procesų atmintį, tinklo srautą ar pakeistą kodą.
 
-Patys rezultatai taip pat gali suteikti užuominų. Maža grupė, vieningas balsavimas, unikalus pasirinkimų derinys arba komentarai, pasidalyti už apklausos ribų, gali padėti lengviau nuspėti asmens balsą.
+Patys rezultatai taip pat gali suteikti užuominų. Maža grupė, vieningas balsavimas, unikalus pasirinkimų derinys, išskirtiniai ar dideli balsų svoriai arba komentarai, pasidalyti už apklausos ribų, gali padėti lengviau nuspėti asmens balsą.
 
 Prieš pasikliaudamas programos lygmens anoniminiu balsavimu, įvertink grupės dydį ir sprendimo jautrumą.
 

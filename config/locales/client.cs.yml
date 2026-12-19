@@ -3068,6 +3068,7 @@ cs:
     quorum_more_than: Více než
     quorum_vote_weight_placeholder_gt: Procento oprávněné váhy hlasu (0–99)
     quorum_voters_placeholder_gt: Procento oprávněných hlasujících (0–99)
+    anonymous_weighted_voting_note: Při anonymním hlasování ukazují výsledky jen vážené součty a váhy hlasu se po zahájení hlasování uzamknou. Odlišné nebo velké váhy mohou přesto prozradit, jak někteří lidé hlasovali.
   poll_proposal_form:
     start_header: Zahájit návrh
     edit_header: Upravit návrh

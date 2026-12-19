@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  results: cbb438f53925b3c1
 generated:
   introduction: 12bc0992e435812e
   set-members-vote-weights: 8107a1ded72998ce
-  use-weighted-voting-in-a-poll: 6672947dcc75afaf
-  results: 89878f9962ef3056
+  use-weighted-voting-in-a-poll: f8a3002ce12aa5f7
+  results: 9ff4ba167553dca4
 title: 가중 투표
 title_source: 0b971991dfcacbab
 title_generated: 2f10f1e6de83dcd5
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,9 +51,9 @@ translated:
 
 가중 투표는 다음 투표 유형에서 사용할 수 있습니다. [제안](/en/user_manual/polls/proposals), [선택](/en/user_manual/polls/choose), [점수](/en/user_manual/polls/score), [배분](/en/user_manual/polls/allocate), [순위](/en/user_manual/polls/rank).
 
-같은 투표에서 가중 투표와 [익명 투표](/en/user_manual/polls/anonymous_voting)를 함께 사용할 수는 없습니다.
+같은 투표 유형에서 가중 투표와 [익명 투표](/en/user_manual/polls/anonymous_voting)를 함께 사용할 수 있습니다. 두 설정이 모두 켜져 있으면 투표가 시작될 때 Loomio가 투표 가중치를 고정하고, 개별 표를 저장하는 대신 각 표를 가중 합계에 바로 더합니다. 결과에는 선택지별 투표자 수 없이 가중 합계만 표시됩니다.
 
-한 투표자의 가중치를 변경하려면 **투표자 관리**를 선택한 다음 이름 옆의 가중치를 선택하세요. 모든 투표자의 가중치를 변경하려면 **전체 투표 가중치 설정**을 선택하세요. 그룹에서 각 멤버의 가중치를 복사하거나 모두에게 같은 값을 부여할 수 있습니다. 그룹 멤버가 아닌 투표자에게는 가중치 `1`이 부여됩니다.
+기명 투표에서는 **투표자 관리**를 선택한 다음 이름 옆의 가중치를 선택해 한 투표자의 가중치를 변경하거나, **전체 투표 가중치 설정**을 선택해 모든 투표자의 가중치를 변경할 수 있습니다. 그룹에서 각 멤버의 가중치를 복사하거나 모두에게 같은 값을 부여할 수 있습니다. 그룹 멤버가 아닌 투표자에게는 가중치 `1`이 부여됩니다.
 
 ![개별 투표 가중치가 설정된 투표자](poll-voter-weights.png)
 
@@ -61,10 +61,12 @@ translated:
 
 ## 결과
 
-결과에는 가중치를 적용하지 않은 합계와 가중치를 적용한 합계가 나란히 표시됩니다.
+기명 투표에서는 결과에 가중치를 적용하지 않은 합계와 가중치를 적용한 합계가 나란히 표시됩니다.
 
 - 제안 및 선택 투표에는 **표 수**와 **가중 표**가 표시됩니다.
 - 점수, 배분 및 순위 투표에는 **점수**와 **가중 점수**가 표시됩니다.
+
+익명 가중 투표에서는 선택지별 투표자 수와 가중 합계를 조합해 개별 투표자를 식별할 수 없도록 결과에 가중 합계와 비율만 표시됩니다.
 
 차트에는 가중치를 적용한 결과가 표시됩니다. 다른 열의 내용을 차트로 보려면 해당 열의 제목을 선택하세요. 표를 볼 수 있는 사람은 각 투표자의 가중치도 볼 수 있습니다.
 
