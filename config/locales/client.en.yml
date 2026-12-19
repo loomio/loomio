@@ -2517,7 +2517,16 @@ en:
     prompt_hint: A question to prompt voters to share their reasoning or reconsider their position. Optional
     of: of
     at_least: At least
+    more_than: More than
     no_more_than: No more than
+    less_than: Less than
+    must_be_less_than_100: Must be less than 100%
+    must_be_greater_than_0: Must be greater than 0%
+    exclude_from_votes_cast: Exclude from votes cast
+    exclude_from_votes_cast_hint: "Still counts toward quorum, but is excluded from '% of votes cast'"
+    exclude_from_vote_weight_cast_hint: "Still counts toward quorum, but is excluded from '% of vote weight cast'"
+    excluded_from_votes_cast: Excluded from votes cast
+    requirement_excluding: "%{requirement} (excluding %{excluded})"
     vote_share_requirement: Vote share requirement
     for_the_proposal_to_pass: For the proposal to pass, this option must receive…
     for_the_poll_to_be_valid: For the %{poll_type} to be valid, this option must receive…
@@ -2527,9 +2536,13 @@ en:
     eligible_vote_weight: Eligible vote weight
     vote_weight_cast: Vote weight cast
     name_gte_eligible_vote_weight: "%{name} needs at least %{percent}% of eligible vote weight"
+    name_gt_eligible_vote_weight: "%{name} needs more than %{percent}% of eligible vote weight"
     name_lte_eligible_vote_weight: "%{name} must not exceed %{percent}% of eligible vote weight"
+    name_lt_eligible_vote_weight: "%{name} must receive less than %{percent}% of eligible vote weight"
     name_gte_vote_weight_cast: "%{name} needs at least %{percent}% of vote weight cast"
+    name_gt_vote_weight_cast: "%{name} needs more than %{percent}% of vote weight cast"
     name_lte_vote_weight_cast: "%{name} must not exceed %{percent}% of vote weight cast"
+    name_lt_vote_weight_cast: "%{name} must receive less than %{percent}% of vote weight cast"
     total_assigned_vote_weight: Total assigned vote weight
     weighted_votes_cast: Weighted votes cast
     name_gte_assigned_vote_weight: "%{name} needs at least %{percent}% of the total assigned vote weight"
@@ -2537,13 +2550,21 @@ en:
     name_gte_weighted_votes_cast: "%{name} needs at least %{percent}% of weighted votes cast"
     name_lte_weighted_votes_cast: "%{name} must not exceed %{percent}% of weighted votes cast"
     gte_score_percent: Needs at least %{percent}% of votes cast
+    gt_score_percent: Needs more than %{percent}% of votes cast
     gte_voter_percent: Needs at least %{percent}% of eligible voters
+    gt_voter_percent: Needs more than %{percent}% of eligible voters
     lte_score_percent: Must not exceed %{percent}% of votes cast
+    lt_score_percent: Must receive less than %{percent}% of votes cast
     lte_voter_percent: Must not exceed %{percent}% of eligible voters
+    lt_voter_percent: Must receive less than %{percent}% of eligible voters
     name_gte_score_percent: "%{name} needs at least %{percent}% of votes cast"
+    name_gt_score_percent: "%{name} needs more than %{percent}% of votes cast"
     name_gte_voter_percent: "%{name} needs at least %{percent}% of eligible voters"
+    name_gt_voter_percent: "%{name} needs more than %{percent}% of eligible voters"
     name_lte_score_percent: "%{name} must not exceed %{percent}% of votes cast"
+    name_lt_score_percent: "%{name} must receive less than %{percent}% of votes cast"
     name_lte_voter_percent: "%{name} must not exceed %{percent}% of eligible voters"
+    name_lt_voter_percent: "%{name} must receive less than %{percent}% of eligible voters"
   poll_common:
     weighted_votes: Weighted votes
     weighted_points: Weighted points

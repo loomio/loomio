@@ -392,6 +392,132 @@ class PollQuorumTest < ActiveSupport::TestCase
     assert_equal 'gt', exported['quorum_operator']
   end
 
+  test 'gt and lt vote share operators compare exact shares for unweighted and weighted polls' do
+    @stances.zip(%w[2 2 1]).each { |stance, weight| stance.update!(weight: weight) }
+    agree = @poll.poll_options.first
+    disagree = @poll.poll_options.last
+    cast(@stances[0], agree)
+    cast(@stances[1], disagree)
+
+    # Weighted 2 vs 2 (50% of cast weight, 40% of eligible weight).
+    agree.update!(test_operator: 'gt', test_against: 'score_percent', test_percent: 50)
+    assert_equal false, result_for(agree)[:test_result]
+    assert_equal 'poll_option_form.name_gt_vote_weight_cast', result_for(agree)[:test_requirement_key]
+
+    agree.update!(test_operator: 'lt', test_against: 'score_percent', test_percent: 50)
+    assert_equal false, result_for(agree)[:test_result]
+    assert_equal 'poll_option_form.name_lt_vote_weight_cast', result_for(agree)[:test_requirement_key]
+
+    agree.update!(test_operator: 'gt', test_against: 'voter_percent', test_percent: 40)
+    assert_equal false, result_for(agree)[:test_result]
+    assert_equal 'poll_option_form.name_gt_eligible_vote_weight', result_for(agree)[:test_requirement_key]
+
+    agree.update!(test_operator: 'lt', test_against: 'voter_percent', test_percent: 41)
+    assert_equal true, result_for(agree)[:test_result]
+    assert_equal 'poll_option_form.name_lt_eligible_vote_weight', result_for(agree)[:test_requirement_key]
+
+    # Tip the balance by 0.001 so agree is strictly > 50% of cast weight.
+    @stances[0].update!(weight: '2.001')
+    @poll.update_counts!
+    agree.update!(test_operator: 'gt', test_against: 'score_percent', test_percent: 50)
+    assert_equal true, result_for(agree)[:test_result]
+
+    # Exact integer ratio: 51 vs 50 is strictly > 50%.
+    @poll.update!(weighted_voting: false)
+    agree.update_columns(total_score: 51, vote_count: 51)
+    disagree.update_columns(total_score: 50, vote_count: 50)
+    assert_equal true, result_for(agree)[:test_result]
+    assert_equal 'poll_option_form.name_gt_score_percent', result_for(agree)[:test_requirement_key]
+
+    agree.update_columns(total_score: 50, vote_count: 50)
+    assert_equal false, result_for(agree)[:test_result]
+  end
+
+  test 'excluding an option from votes cast keeps it in quorum and eligible share while omitting it from vote share' do
+    Stance.create!(poll: @poll, participant: users(:alien), weight: 1)
+    @poll.update!(weighted_voting: false, quorum_pct: 50, quorum_operator: 'gt')
+    yes = @poll.poll_options.first
+    no = @poll.poll_options.last
+    abstain = @poll.poll_options.create!(name: 'Abstain', icon: 'abstain', priority: 2, exclude_from_votes_cast: true)
+    yes.update!(test_operator: 'gt', test_against: 'score_percent', test_percent: 50)
+    abstain.update!(test_operator: 'lte', test_against: 'voter_percent', test_percent: 50)
+    @poll.update_counts!
+
+    # 2 abstentions + 1 yes out of 4 eligible: quorum reached (>50%), yes = 100% of counted votes cast.
+    cast(@stances[0], abstain)
+    cast(@stances[1], abstain)
+    cast(@stances[2], yes)
+
+    assert @poll.quorum_reached?
+    yes_row = result_for(yes)
+    abstain_row = result_for(abstain)
+    assert_equal 100.0, yes_row[:score_percent]
+    assert_equal true, yes_row[:test_result]
+    assert_equal ['Abstain'], yes_row[:test_excluded_names]
+    assert_nil abstain_row[:score_percent]
+    assert_equal 50.0, abstain_row[:voter_percent]
+    assert_equal true, abstain_row[:test_result]
+    assert_equal [], abstain_row[:test_excluded_names]
+
+    # Adding 1 No makes Yes vs No a 1-1 tie (50%), which fails > 50%.
+    alien_stance = @poll.stances.latest.find_by!(participant: users(:alien))
+    cast(alien_stance, no)
+    assert_equal 50.0, result_for(yes)[:score_percent]
+    assert_equal false, result_for(yes)[:test_result]
+
+    # All abstentions (0 counted votes cast) fails > 50%.
+    yes.update_columns(total_score: 0, vote_count: 0)
+    no.update_columns(total_score: 0, vote_count: 0)
+    assert_equal 0.0, result_for(yes)[:score_percent]
+    assert_equal false, result_for(yes)[:test_result]
+  end
+
+  test 'poll options, templates, and majority default validate strict operators and excluded-option rules' do
+    option = @poll.poll_options.first
+    option.assign_attributes(test_operator: 'gt', test_percent: 100, test_against: 'score_percent')
+    refute option.valid?
+    assert_includes option.errors.attribute_names, :test_percent
+
+    option.assign_attributes(test_operator: 'gt', test_percent: 99, test_against: 'score_percent')
+    assert option.valid?
+
+    option.assign_attributes(test_operator: 'lt', test_percent: 0, test_against: 'score_percent')
+    refute option.valid?
+    assert_includes option.errors.attribute_names, :test_percent
+
+    option.assign_attributes(test_operator: 'lt', test_percent: 1, test_against: 'score_percent')
+    assert option.valid?
+
+    option.assign_attributes(exclude_from_votes_cast: true, test_operator: 'lte', test_percent: 30, test_against: 'score_percent')
+    refute option.valid?
+    assert_includes option.errors.attribute_names, :test_against
+
+    option.assign_attributes(exclude_from_votes_cast: true, test_operator: 'lte', test_percent: 30, test_against: 'voter_percent')
+    assert option.valid?
+
+    template = PollTemplate.new(
+      group: groups(:group), author: users(:admin), poll_type: 'proposal',
+      process_name: 'Majority with abstain', process_subtitle: 'Exclude abstain', default_duration_in_days: 7,
+      poll_options: [
+        { 'name' => 'Yes', 'icon' => 'agree', 'test_operator' => 'gt', 'test_percent' => 100, 'test_against' => 'score_percent' }
+      ]
+    )
+    refute template.valid?
+
+    template.poll_options = [
+      { 'name' => 'Yes', 'icon' => 'agree', 'test_operator' => 'gt', 'test_percent' => 50, 'test_against' => 'score_percent' },
+      { 'name' => 'Abstain', 'icon' => 'abstain', 'exclude_from_votes_cast' => true }
+    ]
+    assert template.valid?
+    template.save!
+    exported_options = TemplateFileService.export(template: template).dig('loomio_template', 'template', 'poll_options')
+    assert_equal true, exported_options.last['exclude_from_votes_cast']
+
+    majority = PollTemplateService.default_templates.find { |t| t.key == 'majority' }
+    assert_equal 'gt', majority.poll_options.first['test_operator']
+    assert_equal 50, majority.poll_options.first['test_percent']
+  end
+
   private
 
   def result_for(option)

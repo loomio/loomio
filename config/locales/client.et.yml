@@ -2510,6 +2510,27 @@ et:
     name_gte_voter_percent: "%{name} vajab vähemalt %{percent}% hääleõiguslikest hääletajatest"
     name_lte_score_percent: "%{name} ei tohi ületada %{percent}% antud häältest"
     name_lte_voter_percent: "%{name} ei tohi ületada %{percent}% hääleõiguslikest hääletajatest"
+    more_than: Rohkem kui
+    less_than: Vähem kui
+    must_be_less_than_100: Peab olema alla 100%
+    must_be_greater_than_0: Peab olema üle 0%
+    exclude_from_votes_cast: Jäta antud häältest välja
+    exclude_from_votes_cast_hint: Loeb endiselt kvoorumi hulka, kuid jäetakse välja arvestusest „% antud häältest”
+    exclude_from_vote_weight_cast_hint: Loeb endiselt kvoorumi hulka, kuid jäetakse välja arvestusest „% antud hääle kaalust”
+    excluded_from_votes_cast: Antud häältest välja jäetud
+    requirement_excluding: "%{requirement} (välja arvatud %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} vajab rohkem kui %{percent}% hääleõiguslikust hääle kaalust"
+    name_lt_eligible_vote_weight: "%{name} peab saama vähem kui %{percent}% hääleõiguslikust hääle kaalust"
+    name_gt_vote_weight_cast: "%{name} vajab rohkem kui %{percent}% antud hääle kaalust"
+    name_lt_vote_weight_cast: "%{name} peab saama vähem kui %{percent}% antud hääle kaalust"
+    gt_score_percent: Vajab rohkem kui %{percent}% antud häältest
+    gt_voter_percent: Vajab rohkem kui %{percent}% hääleõiguslikest hääletajatest
+    lt_score_percent: Peab saama vähem kui %{percent}% antud häältest
+    lt_voter_percent: Peab saama vähem kui %{percent}% hääleõiguslikest hääletajatest
+    name_gt_score_percent: "%{name} vajab rohkem kui %{percent}% antud häältest"
+    name_gt_voter_percent: "%{name} vajab rohkem kui %{percent}% hääleõiguslikest hääletajatest"
+    name_lt_score_percent: "%{name} peab saama vähem kui %{percent}% antud häältest"
+    name_lt_voter_percent: "%{name} peab saama vähem kui %{percent}% hääleõiguslikest hääletajatest"
   poll_common:
     weighted_votes: Kaalutud hääled
     weighted_points: Kaalutud punktid

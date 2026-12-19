@@ -38,6 +38,44 @@ describe('weighted poll rules', () => {
     const choices = wrapper.findAll('.choices').at(-1).text();
     expect(choices).toContain(weightedVoting ? 'poll_option_form.vote_weight_cast' : 'poll_option_form.votes_cast');
     expect(choices).toContain(weightedVoting ? 'poll_option_form.eligible_vote_weight' : 'poll_option_form.eligible_voters');
+
+    const operators = wrapper.findAll('.choices').at(-2).text();
+    for (const key of ['at_least', 'more_than', 'no_more_than', 'less_than']) {
+      expect(operators).toContain(`poll_option_form.${key}`);
+    }
+  });
+
+  it('disables votes cast as a requirement basis when an option is excluded from votes cast', () => {
+    const pollOption = {name: 'Abstain', excludeFromVotesCast: true};
+    const wrapper = shallowMount(OptionForm, {
+      global,
+      props: {
+        poll: {weightedVoting: false, pollType: 'proposal', config: () => ({allow_vote_share_requirement: true})},
+        pollOption, submitFn: vi.fn()
+      }
+    });
+
+    expect(pollOption.testAgainst).toBe('voter_percent');
+    const againstItems = wrapper.findComponent('.poll-option-form__test-against').props('items');
+    expect(againstItems.find(item => item.value === 'score_percent').disabled).toBe(true);
+    expect(againstItems.find(item => item.value === 'voter_percent').disabled).toBeUndefined();
+  });
+
+  it('appends excluded option names to vote share requirements in the chart panel', () => {
+    const wrapper = shallowMount(ChartPanel, {
+      global: {
+        ...global,
+        mocks: {$t: (key, args) => args ? `${key}:${JSON.stringify(args)}` : key}
+      },
+      props: {poll: {
+        id: 1, pollType: 'proposal', weightedVoting: false, quorumPct: null,
+        results: [{name: 'Yes', test_operator: 'gt', test_percent: 50, test_result: true,
+          test_requirement_key: 'poll_option_form.name_gt_score_percent', test_excluded_names: ['Abstain']}],
+        config: () => ({has_options: false}), showResults: () => true, isClosed: () => false
+      }}
+    });
+
+    expect(wrapper.text()).toContain('poll_option_form.requirement_excluding');
   });
 
   it('shows weighted quorum, support, and turnout labels and uses the server quorum status', () => {

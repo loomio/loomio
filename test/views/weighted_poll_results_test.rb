@@ -114,6 +114,9 @@ class WeightedPollResultsTest < ActiveSupport::TestCase
     end
 
     poll.update!(quorum_operator: 'gt')
+    poll.poll_options.create!(name: 'Abstain', icon: 'abstain', priority: 2, exclude_from_votes_cast: true)
+    poll.poll_options.first.update!(test_operator: 'gt', test_against: 'score_percent', test_percent: 50)
+    poll.poll_options.second.update!(test_operator: 'lt', test_against: 'voter_percent', test_percent: 50)
     [
       Views::NotificationMailer::Poll::Rules.new(poll: poll),
       Views::Chatbot::Matrix::Rules.new(poll: poll),
@@ -121,6 +124,8 @@ class WeightedPollResultsTest < ActiveSupport::TestCase
     ].each do |component|
       output = ApplicationController.renderer.render(component, layout: false)
       assert_includes output, 'More than 50% of eligible vote weight must participate'
+      assert_includes output.downcase, 'agree needs more than 50% of vote weight cast (excluding abstain)'
+      assert_includes output.downcase, 'disagree must receive less than 50% of eligible vote weight'
     end
 
     components = [

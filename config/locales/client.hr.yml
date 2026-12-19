@@ -2121,6 +2121,27 @@ hr:
     name_lte_assigned_vote_weight: "%{name} ne smije prelaziti %{percent}% ukupne dodijeljene težine glasova"
     name_gte_weighted_votes_cast: "%{name} treba barem %{percent}% danih ponderiranih glasova"
     name_lte_weighted_votes_cast: "%{name} ne smije prelaziti %{percent}% danih ponderiranih glasova"
+    more_than: Više od
+    less_than: Manje od
+    must_be_less_than_100: Mora biti manje od 100%
+    must_be_greater_than_0: Mora biti veće od 0%
+    exclude_from_votes_cast: Isključite iz danih glasova
+    exclude_from_votes_cast_hint: I dalje se računa za kvorum, ali je isključeno iz '% danih glasova'
+    exclude_from_vote_weight_cast_hint: I dalje se računa za kvorum, ali je isključeno iz '% težine danih glasova'
+    excluded_from_votes_cast: Isključeno iz danih glasova
+    requirement_excluding: "%{requirement} (isključujući %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} treba više od %{percent}% težine glasova s pravom glasa"
+    name_lt_eligible_vote_weight: "%{name} mora dobiti manje od %{percent}% težine glasova s pravom glasa"
+    name_gt_vote_weight_cast: "%{name} treba više od %{percent}% težine danih glasova"
+    name_lt_vote_weight_cast: "%{name} mora dobiti manje od %{percent}% težine danih glasova"
+    gt_score_percent: Potrebno je više od %{percent}% danih glasova
+    gt_voter_percent: Potrebno je više od %{percent}% birača s pravom glasa
+    lt_score_percent: Mora dobiti manje od %{percent}% danih glasova
+    lt_voter_percent: Mora dobiti manje od %{percent}% birača s pravom glasa
+    name_gt_score_percent: "%{name} treba više od %{percent}% danih glasova"
+    name_gt_voter_percent: "%{name} treba više od %{percent}% birača s pravom glasa"
+    name_lt_score_percent: "%{name} mora dobiti manje od %{percent}% danih glasova"
+    name_lt_voter_percent: "%{name} mora dobiti manje od %{percent}% birača s pravom glasa"
   poll_common:
     write_your_response: Napišite svoj odgovor
     rank_at_least_one_candidate: Rangirajte barem jednog kandidata

@@ -2510,6 +2510,27 @@ lv:
     name_gte_voter_percent: "%{name}: nepieciešami vismaz %{percent}% no balsstiesīgajiem balsotājiem"
     name_lte_score_percent: "%{name}: nedrīkst pārsniegt %{percent}% no nodotajām balsīm"
     name_lte_voter_percent: "%{name}: nedrīkst pārsniegt %{percent}% no balsstiesīgajiem balsotājiem"
+    more_than: Vairāk nekā
+    less_than: Mazāk nekā
+    must_be_less_than_100: Jābūt mazāk nekā 100%
+    must_be_greater_than_0: Jābūt vairāk nekā 0%
+    exclude_from_votes_cast: Izslēgt no nodotajām balsīm
+    exclude_from_votes_cast_hint: Joprojām tiek ieskaitīts kvorumā, bet tiek izslēgts no '% no nodotajām balsīm'
+    exclude_from_vote_weight_cast_hint: Joprojām tiek ieskaitīts kvorumā, bet tiek izslēgts no '% no nodotā balss svara'
+    excluded_from_votes_cast: Izslēgts no nodotajām balsīm
+    requirement_excluding: "%{requirement} (neskaitot %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} nepieciešams vairāk nekā %{percent}% no balsstiesīgā balss svara"
+    name_lt_eligible_vote_weight: "%{name} jāsaņem mazāk nekā %{percent}% no balsstiesīgā balss svara"
+    name_gt_vote_weight_cast: "%{name} nepieciešams vairāk nekā %{percent}% no nodotā balss svara"
+    name_lt_vote_weight_cast: "%{name} jāsaņem mazāk nekā %{percent}% no nodotā balss svara"
+    gt_score_percent: Nepieciešams vairāk nekā %{percent}% no nodotajām balsīm
+    gt_voter_percent: Nepieciešams vairāk nekā %{percent}% no balsstiesīgajiem balsotājiem
+    lt_score_percent: Jāsaņem mazāk nekā %{percent}% no nodotajām balsīm
+    lt_voter_percent: Jāsaņem mazāk nekā %{percent}% no balsstiesīgajiem balsotājiem
+    name_gt_score_percent: "%{name} nepieciešams vairāk nekā %{percent}% no nodotajām balsīm"
+    name_gt_voter_percent: "%{name} nepieciešams vairāk nekā %{percent}% no balsstiesīgajiem balsotājiem"
+    name_lt_score_percent: "%{name} jāsaņem mazāk nekā %{percent}% no nodotajām balsīm"
+    name_lt_voter_percent: "%{name} jāsaņem mazāk nekā %{percent}% no balsstiesīgajiem balsotājiem"
   poll_common:
     weighted_votes: Svērtās balsis
     weighted_points: Svērtie punkti

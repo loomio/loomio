@@ -9,9 +9,13 @@ class PollOption < ApplicationRecord
   has_many :stances, -> { where("stances.revoked_at IS NULL") }, through: :stance_choices
   has_many :anonymous_ballot_choices, dependent: :restrict_with_error
 
-  validates :test_operator, inclusion: { in: [ 'gte', 'lte' ] }, allow_nil: true
+  TEST_OPERATORS = %w[gte gt lte lt].freeze
+
+  validates :test_operator, inclusion: { in: TEST_OPERATORS }, allow_nil: true
   normalizes :test_percent, with: ->(v) { v.nil? ? nil : [ [ v, 0 ].max, 100 ].min }
   validates :test_against, inclusion: { in: [ 'score_percent', 'voter_percent' ] }, allow_nil: true
+  validate :test_percent_within_operator_bounds
+  validate :excluded_option_cannot_test_against_votes_cast
   validate :cannot_change_after_anonymous_ballot, on: :update
 
   delegate :content_locale, to: :poll
@@ -105,6 +109,19 @@ class PollOption < ApplicationRecord
   end
 
   private
+
+  def test_percent_within_operator_bounds
+    return unless test_operator.present? && test_percent.present?
+
+    errors.add(:test_percent, :less_than, count: 100) if test_operator == 'gt' && test_percent >= 100
+    errors.add(:test_percent, :greater_than, count: 0) if test_operator == 'lt' && test_percent <= 0
+  end
+
+  def excluded_option_cannot_test_against_votes_cast
+    if exclude_from_votes_cast? && test_operator.present? && test_against == 'score_percent'
+      errors.add(:test_against, :invalid)
+    end
+  end
 
   def cannot_change_after_anonymous_ballot
     return unless poll.anonymous? && poll.anonymous_ballots.exists?

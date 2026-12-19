@@ -2140,6 +2140,27 @@ pl:
     name_lte_assigned_vote_weight: "%{name} nie może przekroczyć %{percent}% łącznej przydzielonej wagi głosów"
     name_gte_weighted_votes_cast: "%{name} potrzebuje co najmniej %{percent}% oddanych głosów ważonych"
     name_lte_weighted_votes_cast: "%{name} nie może przekroczyć %{percent}% oddanych głosów ważonych"
+    more_than: Więcej niż
+    less_than: Mniej niż
+    must_be_less_than_100: Musi być mniejsze niż 100%
+    must_be_greater_than_0: Musi być większe niż 0%
+    exclude_from_votes_cast: Wyklucz z oddanych głosów
+    exclude_from_votes_cast_hint: Nadal liczy się do kworum, ale nie wlicza się do „% oddanych głosów”
+    exclude_from_vote_weight_cast_hint: Nadal liczy się do kworum, ale nie wlicza się do „% oddanej wagi głosów”
+    excluded_from_votes_cast: Wykluczone z oddanych głosów
+    requirement_excluding: "%{requirement} (z wyłączeniem: %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} potrzebuje więcej niż %{percent}% uprawnionej wagi głosów"
+    name_lt_eligible_vote_weight: "%{name} musi otrzymać mniej niż %{percent}% uprawnionej wagi głosów"
+    name_gt_vote_weight_cast: "%{name} potrzebuje więcej niż %{percent}% oddanej wagi głosów"
+    name_lt_vote_weight_cast: "%{name} musi otrzymać mniej niż %{percent}% oddanej wagi głosów"
+    gt_score_percent: Potrzeba więcej niż %{percent}% oddanych głosów
+    gt_voter_percent: Potrzeba więcej niż %{percent}% uprawnionych głosujących
+    lt_score_percent: Musi otrzymać mniej niż %{percent}% oddanych głosów
+    lt_voter_percent: Musi otrzymać mniej niż %{percent}% uprawnionych głosujących
+    name_gt_score_percent: "%{name} potrzebuje więcej niż %{percent}% oddanych głosów"
+    name_gt_voter_percent: "%{name} potrzebuje więcej niż %{percent}% uprawnionych głosujących"
+    name_lt_score_percent: "%{name} musi otrzymać mniej niż %{percent}% oddanych głosów"
+    name_lt_voter_percent: "%{name} musi otrzymać mniej niż %{percent}% uprawnionych głosujących"
   poll_common:
     write_your_response: Napisz odpowiedź
     rank_at_least_one_candidate: Umieść w rankingu co najmniej jednego kandydata

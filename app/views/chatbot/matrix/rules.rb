@@ -14,7 +14,7 @@ class Views::Chatbot::Matrix::Rules < Views::Chatbot::Base
         li { t(@poll.quorum_requirement_key, pct: @poll.quorum_pct) }
       end
       @poll.results.select { |r| r['test_operator'] }.each do |option|
-        li { t(option['test_requirement_key'], percent: option['test_percent'], name: option['name']) }
+        li { @poll.format_vote_share_requirement(option) }
       end
     end
   end

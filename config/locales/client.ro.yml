@@ -2117,6 +2117,27 @@ ro:
     name_lte_assigned_vote_weight: "%{name} nu trebuie să depășească %{percent}% din ponderea totală alocată a voturilor"
     name_gte_weighted_votes_cast: "%{name} are nevoie de cel puțin %{percent}% din voturile ponderate exprimate"
     name_lte_weighted_votes_cast: "%{name} nu trebuie să depășească %{percent}% din voturile ponderate exprimate"
+    more_than: Mai mult de
+    less_than: Mai puțin de
+    must_be_less_than_100: Trebuie să fie mai mic de 100%
+    must_be_greater_than_0: Trebuie să fie mai mare de 0%
+    exclude_from_votes_cast: Exclude din voturile exprimate
+    exclude_from_votes_cast_hint: Contează în continuare pentru cvorum, dar este exclus din „% din voturile exprimate”
+    exclude_from_vote_weight_cast_hint: Contează în continuare pentru cvorum, dar este exclus din „% din ponderea voturilor exprimate”
+    excluded_from_votes_cast: Exclus din voturile exprimate
+    requirement_excluding: "%{requirement} (excluzând %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} are nevoie de mai mult de %{percent}% din ponderea voturilor eligibile"
+    name_lt_eligible_vote_weight: "%{name} trebuie să primească mai puțin de %{percent}% din ponderea voturilor eligibile"
+    name_gt_vote_weight_cast: "%{name} are nevoie de mai mult de %{percent}% din ponderea voturilor exprimate"
+    name_lt_vote_weight_cast: "%{name} trebuie să primească mai puțin de %{percent}% din ponderea voturilor exprimate"
+    gt_score_percent: Necesită mai mult de %{percent}% din voturile exprimate
+    gt_voter_percent: Necesită mai mult de %{percent}% din alegătorii eligibili
+    lt_score_percent: Trebuie să primească mai puțin de %{percent}% din voturile exprimate
+    lt_voter_percent: Trebuie să primească mai puțin de %{percent}% din alegătorii eligibili
+    name_gt_score_percent: "%{name} are nevoie de mai mult de %{percent}% din voturile exprimate"
+    name_gt_voter_percent: "%{name} are nevoie de mai mult de %{percent}% din alegătorii eligibili"
+    name_lt_score_percent: "%{name} trebuie să primească mai puțin de %{percent}% din voturile exprimate"
+    name_lt_voter_percent: "%{name} trebuie să primească mai puțin de %{percent}% din alegătorii eligibili"
   poll_common:
     write_your_response: Scrie răspunsul tău
     rank_at_least_one_candidate: Ordonează cel puțin un candidat

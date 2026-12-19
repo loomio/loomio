@@ -2117,6 +2117,27 @@ fi:
     name_lte_assigned_vote_weight: "%{name} ei saa ylittää %{percent}% jaetusta kokonaisäänipainosta"
     name_gte_weighted_votes_cast: "%{name} tarvitsee vähintään %{percent}% annetuista painotetuista äänistä"
     name_lte_weighted_votes_cast: "%{name} ei saa ylittää %{percent}% annetuista painotetuista äänistä"
+    more_than: Yli
+    less_than: Alle
+    must_be_less_than_100: On oltava alle 100%
+    must_be_greater_than_0: On oltava yli 0%
+    exclude_from_votes_cast: Jätä pois annetuista äänistä
+    exclude_from_votes_cast_hint: Lasketaan silti päätösvaltaisuuteen, mutta jätetään pois kohdasta '% annetuista äänistä'
+    exclude_from_vote_weight_cast_hint: Lasketaan silti päätösvaltaisuuteen, mutta jätetään pois kohdasta '% annetusta äänipainosta'
+    excluded_from_votes_cast: Jätetty pois annetuista äänistä
+    requirement_excluding: "%{requirement} (pois lukien %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} tarvitsee yli %{percent}% äänioikeutetusta äänipainosta"
+    name_lt_eligible_vote_weight: "%{name} ei saa saavuttaa %{percent}% äänioikeutetusta äänipainosta"
+    name_gt_vote_weight_cast: "%{name} tarvitsee yli %{percent}% annetusta äänipainosta"
+    name_lt_vote_weight_cast: "%{name} ei saa saavuttaa %{percent}% annetusta äänipainosta"
+    gt_score_percent: Tarvitsee yli %{percent}% annetuista äänistä
+    gt_voter_percent: Tarvitsee yli %{percent}% äänioikeutetuista
+    lt_score_percent: On saatava alle %{percent}% annetuista äänistä
+    lt_voter_percent: On saatava alle %{percent}% äänioikeutetuista
+    name_gt_score_percent: "%{name} tarvitsee yli %{percent}% annetuista äänistä"
+    name_gt_voter_percent: "%{name} tarvitsee yli %{percent}% äänioikeutetuista"
+    name_lt_score_percent: "%{name} ei saa saavuttaa %{percent}% annetuista äänistä"
+    name_lt_voter_percent: "%{name} ei saa saavuttaa %{percent}% äänioikeutetuista"
   poll_common:
     write_your_response: Kirjoita vastauksesi
     rank_at_least_one_candidate: Aseta vähintään yksi ehdokas järjestykseen

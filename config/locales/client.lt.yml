@@ -2510,6 +2510,27 @@ lt:
     name_gte_voter_percent: "%{name} reikia bent %{percent}% balsavimo teisę turinčių balsuotojų"
     name_lte_score_percent: "%{name} negali viršyti %{percent}% atiduotų balsų"
     name_lte_voter_percent: "%{name} negali viršyti %{percent}% balsavimo teisę turinčių balsuotojų"
+    more_than: Daugiau nei
+    less_than: Mažiau nei
+    must_be_less_than_100: Turi būti mažiau nei 100%
+    must_be_greater_than_0: Turi būti daugiau nei 0%
+    exclude_from_votes_cast: Neįtraukti į atiduotus balsus
+    exclude_from_votes_cast_hint: Vis tiek skaičiuojama į kvorumą, bet neįtraukiama į „% atiduotų balsų“
+    exclude_from_vote_weight_cast_hint: Vis tiek skaičiuojama į kvorumą, bet neįtraukiama į „% atiduoto balso svorio“
+    excluded_from_votes_cast: Neįtraukta į atiduotus balsus
+    requirement_excluding: "%{requirement} (neįskaitant %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} reikia daugiau nei %{percent}% galimo balso svorio"
+    name_lt_eligible_vote_weight: "%{name} turi gauti mažiau nei %{percent}% galimo balso svorio"
+    name_gt_vote_weight_cast: "%{name} reikia daugiau nei %{percent}% atiduoto balso svorio"
+    name_lt_vote_weight_cast: "%{name} turi gauti mažiau nei %{percent}% atiduoto balso svorio"
+    gt_score_percent: Reikia daugiau nei %{percent}% atiduotų balsų
+    gt_voter_percent: Reikia daugiau nei %{percent}% turinčių teisę balsuoti
+    lt_score_percent: Turi gauti mažiau nei %{percent}% atiduotų balsų
+    lt_voter_percent: Turi gauti mažiau nei %{percent}% turinčių teisę balsuoti
+    name_gt_score_percent: "%{name} reikia daugiau nei %{percent}% atiduotų balsų"
+    name_gt_voter_percent: "%{name} reikia daugiau nei %{percent}% turinčių teisę balsuoti"
+    name_lt_score_percent: "%{name} turi gauti mažiau nei %{percent}% atiduotų balsų"
+    name_lt_voter_percent: "%{name} turi gauti mažiau nei %{percent}% turinčių teisę balsuoti"
   poll_common:
     weighted_votes: Svertiniai balsai
     weighted_points: Svertiniai taškai

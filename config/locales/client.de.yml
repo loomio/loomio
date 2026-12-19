@@ -2148,6 +2148,27 @@ de:
     name_lte_assigned_vote_weight: "%{name} darf %{percent}% des gesamten zugewiesenen Stimmgewichts nicht überschreiten"
     name_gte_weighted_votes_cast: "%{name} benötigt mindestens %{percent}% der abgegebenen gewichteten Stimmen"
     name_lte_weighted_votes_cast: "%{name} darf %{percent}% der abgegebenen gewichteten Stimmen nicht überschreiten"
+    more_than: Mehr als
+    less_than: Weniger als
+    must_be_less_than_100: Muss unter 100% liegen
+    must_be_greater_than_0: Muss über 0% liegen
+    exclude_from_votes_cast: Von abgegebenen Stimmen ausschließen
+    exclude_from_votes_cast_hint: Zählt weiterhin zum Quorum, wird aber von „% der abgegebenen Stimmen“ ausgeschlossen
+    exclude_from_vote_weight_cast_hint: Zählt weiterhin zum Quorum, wird aber von „% des abgegebenen Stimmgewichts“ ausgeschlossen
+    excluded_from_votes_cast: Von abgegebenen Stimmen ausgeschlossen
+    requirement_excluding: "%{requirement} (ohne %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} benötigt mehr als %{percent}% des wahlberechtigten Stimmgewichts"
+    name_lt_eligible_vote_weight: "%{name} muss weniger als %{percent}% des wahlberechtigten Stimmgewichts erhalten"
+    name_gt_vote_weight_cast: "%{name} benötigt mehr als %{percent}% des abgegebenen Stimmgewichts"
+    name_lt_vote_weight_cast: "%{name} muss weniger als %{percent}% des abgegebenen Stimmgewichts erhalten"
+    gt_score_percent: Benötigt mehr als %{percent}% der abgegebenen Stimmen
+    gt_voter_percent: Benötigt mehr als %{percent}% der Wahlberechtigten
+    lt_score_percent: Muss weniger als %{percent}% der abgegebenen Stimmen erhalten
+    lt_voter_percent: Muss weniger als %{percent}% der Wahlberechtigten erhalten
+    name_gt_score_percent: "%{name} benötigt mehr als %{percent}% der abgegebenen Stimmen"
+    name_gt_voter_percent: "%{name} benötigt mehr als %{percent}% der Wahlberechtigten"
+    name_lt_score_percent: "%{name} muss weniger als %{percent}% der abgegebenen Stimmen erhalten"
+    name_lt_voter_percent: "%{name} muss weniger als %{percent}% der Wahlberechtigten erhalten"
   poll_common:
     write_your_response: Schreibe deine Antwort
     rank_at_least_one_candidate: Ordne mindestens eine kandidierende Person ein

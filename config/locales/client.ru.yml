@@ -2117,6 +2117,27 @@ ru:
     name_lte_assigned_vote_weight: "%{name} не должен превышать %{percent}% общего назначенного веса голосов"
     name_gte_weighted_votes_cast: "%{name} необходимо набрать не менее %{percent}% поданных голосов с учётом веса"
     name_lte_weighted_votes_cast: "%{name} не должен превышать %{percent}% поданных голосов с учётом веса"
+    more_than: Более
+    less_than: Менее
+    must_be_less_than_100: Должно быть меньше 100%
+    must_be_greater_than_0: Должно быть больше 0%
+    exclude_from_votes_cast: Исключить из поданных голосов
+    exclude_from_votes_cast_hint: Учитывается в кворуме, но исключается из «% поданных голосов»
+    exclude_from_vote_weight_cast_hint: Учитывается в кворуме, но исключается из «% поданного веса голосов»
+    excluded_from_votes_cast: Исключено из поданных голосов
+    requirement_excluding: "%{requirement} (исключая %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} требуется более %{percent}% допустимого веса голосов"
+    name_lt_eligible_vote_weight: "%{name} должен получить менее %{percent}% допустимого веса голосов"
+    name_gt_vote_weight_cast: "%{name} требуется более %{percent}% поданного веса голосов"
+    name_lt_vote_weight_cast: "%{name} должен получить менее %{percent}% поданного веса голосов"
+    gt_score_percent: Требуется более %{percent}% поданных голосов
+    gt_voter_percent: Требуется более %{percent}% голосующих с правом голоса
+    lt_score_percent: Должен получить менее %{percent}% поданных голосов
+    lt_voter_percent: Должен получить менее %{percent}% голосующих с правом голоса
+    name_gt_score_percent: "%{name} требуется более %{percent}% поданных голосов"
+    name_gt_voter_percent: "%{name} требуется более %{percent}% голосующих с правом голоса"
+    name_lt_score_percent: "%{name} должен получить менее %{percent}% поданных голосов"
+    name_lt_voter_percent: "%{name} должен получить менее %{percent}% голосующих с правом голоса"
   poll_common:
     write_your_response: Напишите ваш ответ
     rank_at_least_one_candidate: Включите в ранжирование хотя бы одного кандидата

@@ -2129,6 +2129,27 @@ da:
     name_lte_assigned_vote_weight: "%{name} må ikke overstige %{percent}% af den samlede tildelte stemmevægt"
     name_gte_weighted_votes_cast: "%{name} skal have mindst %{percent}% af de afgivne vægtede stemmer"
     name_lte_weighted_votes_cast: "%{name} må ikke overstige %{percent}% af de afgivne vægtede stemmer"
+    more_than: Mere end
+    less_than: Mindre end
+    must_be_less_than_100: Skal være mindre end 100%
+    must_be_greater_than_0: Skal være større end 0%
+    exclude_from_votes_cast: Udelad fra afgivne stemmer
+    exclude_from_votes_cast_hint: Tæller stadig med til kvorum, men udelades fra '% af afgivne stemmer'
+    exclude_from_vote_weight_cast_hint: Tæller stadig med til kvorum, men udelades fra '% af afgiven stemmevægt'
+    excluded_from_votes_cast: Udeladt fra afgivne stemmer
+    requirement_excluding: "%{requirement} (ekskl. %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} skal have mere end %{percent}% af den berettigede stemmevægt"
+    name_lt_eligible_vote_weight: "%{name} skal have mindre end %{percent}% af den berettigede stemmevægt"
+    name_gt_vote_weight_cast: "%{name} skal have mere end %{percent}% af den afgivne stemmevægt"
+    name_lt_vote_weight_cast: "%{name} skal have mindre end %{percent}% af den afgivne stemmevægt"
+    gt_score_percent: Kræver mere end %{percent}% af de afgivne stemmer
+    gt_voter_percent: Kræver mere end %{percent}% af de berettigede vælgere
+    lt_score_percent: Skal have mindre end %{percent}% af de afgivne stemmer
+    lt_voter_percent: Skal have mindre end %{percent}% af de berettigede vælgere
+    name_gt_score_percent: "%{name} skal have mere end %{percent}% af de afgivne stemmer"
+    name_gt_voter_percent: "%{name} skal have mere end %{percent}% af de berettigede vælgere"
+    name_lt_score_percent: "%{name} skal have mindre end %{percent}% af de afgivne stemmer"
+    name_lt_voter_percent: "%{name} skal have mindre end %{percent}% af de berettigede vælgere"
   poll_common:
     write_your_response: Skriv dit svar
     rank_at_least_one_candidate: Ranger mindst én kandidat

@@ -2161,6 +2161,27 @@ pt_BR:
     name_lte_assigned_vote_weight: "%{name} não deve exceder %{percent}% do peso total atribuído aos votos"
     name_gte_weighted_votes_cast: "%{name} precisa de pelo menos %{percent}% dos votos ponderados emitidos"
     name_lte_weighted_votes_cast: "%{name} não deve exceder %{percent}% dos votos ponderados emitidos"
+    more_than: Mais de
+    less_than: Menos de
+    must_be_less_than_100: Deve ser menor que 100%
+    must_be_greater_than_0: Deve ser maior que 0%
+    exclude_from_votes_cast: Excluir dos votos emitidos
+    exclude_from_votes_cast_hint: Ainda conta para o quórum, mas é excluída de '% dos votos emitidos'
+    exclude_from_vote_weight_cast_hint: Ainda conta para o quórum, mas é excluída de '% do peso do voto emitido'
+    excluded_from_votes_cast: Excluída dos votos emitidos
+    requirement_excluding: "%{requirement} (excluindo %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} precisa de mais de %{percent}% do peso do voto elegível"
+    name_lt_eligible_vote_weight: "%{name} deve receber menos de %{percent}% do peso do voto elegível"
+    name_gt_vote_weight_cast: "%{name} precisa de mais de %{percent}% do peso do voto emitido"
+    name_lt_vote_weight_cast: "%{name} deve receber menos de %{percent}% do peso do voto emitido"
+    gt_score_percent: Precisa de mais de %{percent}% dos votos emitidos
+    gt_voter_percent: Precisa de mais de %{percent}% dos eleitores elegíveis
+    lt_score_percent: Deve receber menos de %{percent}% dos votos emitidos
+    lt_voter_percent: Deve receber menos de %{percent}% dos eleitores elegíveis
+    name_gt_score_percent: "%{name} precisa de mais de %{percent}% dos votos emitidos"
+    name_gt_voter_percent: "%{name} precisa de mais de %{percent}% dos eleitores elegíveis"
+    name_lt_score_percent: "%{name} deve receber menos de %{percent}% dos votos emitidos"
+    name_lt_voter_percent: "%{name} deve receber menos de %{percent}% dos eleitores elegíveis"
   poll_common:
     write_your_response: Escreva sua resposta
     rank_at_least_one_candidate: Classifique pelo menos um candidato

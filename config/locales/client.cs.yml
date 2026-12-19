@@ -2510,6 +2510,27 @@ cs:
     name_gte_voter_percent: "%{name} potřebuje alespoň %{percent}% oprávněných hlasujících"
     name_lte_score_percent: "%{name} nesmí překročit %{percent}% odevzdaných hlasů"
     name_lte_voter_percent: "%{name} nesmí překročit %{percent}% oprávněných hlasujících"
+    more_than: Více než
+    less_than: Méně než
+    must_be_less_than_100: Musí být méně než 100 %
+    must_be_greater_than_0: Musí být více než 0 %
+    exclude_from_votes_cast: Vyloučit z odevzdaných hlasů
+    exclude_from_votes_cast_hint: Stále se započítává do kvóra, ale nezapočítává se do '% odevzdaných hlasů'
+    exclude_from_vote_weight_cast_hint: Stále se započítává do kvóra, ale nezapočítává se do '% váhy odevzdaných hlasů'
+    excluded_from_votes_cast: Vyloučeno z odevzdaných hlasů
+    requirement_excluding: "%{requirement} (bez %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} potřebuje více než %{percent}% váhy hlasů oprávněných hlasujících"
+    name_lt_eligible_vote_weight: "%{name} musí získat méně než %{percent}% váhy hlasů oprávněných hlasujících"
+    name_gt_vote_weight_cast: "%{name} potřebuje více než %{percent}% váhy odevzdaných hlasů"
+    name_lt_vote_weight_cast: "%{name} musí získat méně než %{percent}% váhy odevzdaných hlasů"
+    gt_score_percent: Potřebuje více než %{percent}% odevzdaných hlasů
+    gt_voter_percent: Potřebuje více než %{percent}% oprávněných hlasujících
+    lt_score_percent: Musí získat méně než %{percent}% odevzdaných hlasů
+    lt_voter_percent: Musí získat méně než %{percent}% oprávněných hlasujících
+    name_gt_score_percent: "%{name} potřebuje více než %{percent}% odevzdaných hlasů"
+    name_gt_voter_percent: "%{name} potřebuje více než %{percent}% oprávněných hlasujících"
+    name_lt_score_percent: "%{name} musí získat méně než %{percent}% odevzdaných hlasů"
+    name_lt_voter_percent: "%{name} musí získat méně než %{percent}% oprávněných hlasujících"
   poll_common:
     weighted_votes: Vážené hlasy
     weighted_points: Vážené body

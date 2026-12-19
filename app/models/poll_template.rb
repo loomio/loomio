@@ -66,6 +66,7 @@ class PollTemplate < ApplicationRecord
     test_operator
     test_percent
     test_against
+    exclude_from_votes_cast
   ].freeze
 
   attribute :example, :boolean, default: false
@@ -109,6 +110,7 @@ class PollTemplate < ApplicationRecord
   validate :quorum_gt_below_100
   normalizes :comment_length_max, with: ->(v) { v.presence&.to_i }
   validate :weighted_voting_available
+  validate :poll_options_vote_share_valid
   validate :event_attendance_configuration, if: -> { poll_type == 'event' }
 
   has_paper_trail only: [
@@ -192,6 +194,25 @@ class PollTemplate < ApplicationRecord
 
   def quorum_gt_below_100
     errors.add(:quorum_pct, :less_than, count: 100) if quorum_operator == 'gt' && quorum_pct.present? && quorum_pct >= 100
+  end
+
+  def poll_options_vote_share_valid
+    Array(poll_options).each do |raw_option|
+      option = raw_option.with_indifferent_access
+      operator = option[:test_operator].presence
+      percent = option[:test_percent].present? ? option[:test_percent].to_i : nil
+      excluded = ActiveModel::Type::Boolean.new.cast(option[:exclude_from_votes_cast])
+
+      if operator && !PollOption::TEST_OPERATORS.include?(operator)
+        errors.add(:poll_options, :invalid)
+      elsif operator == 'gt' && percent && percent >= 100
+        errors.add(:poll_options, :invalid)
+      elsif operator == 'lt' && percent && percent <= 0
+        errors.add(:poll_options, :invalid)
+      elsif excluded && operator && option[:test_against] == 'score_percent'
+        errors.add(:poll_options, :invalid)
+      end
+    end
   end
 
   def event_attendance_configuration

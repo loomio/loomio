@@ -2253,6 +2253,27 @@ be:
     name_lte_assigned_vote_weight: "%{name}: не больш за %{percent}% агульнай прызначанай вагі голасу"
     name_gte_weighted_votes_cast: "%{name} патрабуе як мінімум %{percent}% аддадзеных узважаных галасоў"
     name_lte_weighted_votes_cast: "%{name}: не больш за %{percent}% аддадзеных узважаных галасоў"
+    more_than: Больш за
+    less_than: Менш за
+    must_be_less_than_100: Павінна быць менш за 100%
+    must_be_greater_than_0: Павінна быць больш за 0%
+    exclude_from_votes_cast: Выключыць з аддадзеных галасоў
+    exclude_from_votes_cast_hint: Усё яшчэ ўлічваецца ў кворум, але выключаецца з «% аддадзеных галасоў»
+    exclude_from_vote_weight_cast_hint: Усё яшчэ ўлічваецца ў кворум, але выключаецца з «% аддадзенай вагі голасу»
+    excluded_from_votes_cast: Выключана з аддадзеных галасоў
+    requirement_excluding: "%{requirement} (без уліку %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} патрабуе больш за %{percent}% даступнай вагі голасу"
+    name_lt_eligible_vote_weight: "%{name} павінна атрымаць менш за %{percent}% даступнай вагі голасу"
+    name_gt_vote_weight_cast: "%{name} патрабуе больш за %{percent}% аддадзенай вагі голасу"
+    name_lt_vote_weight_cast: "%{name} павінна атрымаць менш за %{percent}% аддадзенай вагі голасу"
+    gt_score_percent: Патрабуецца больш за %{percent}% аддадзеных галасоў
+    gt_voter_percent: Патрабуецца больш за %{percent}% выбаршчыкаў, якія маюць права голасу
+    lt_score_percent: Павінна атрымаць менш за %{percent}% аддадзеных галасоў
+    lt_voter_percent: Павінна атрымаць менш за %{percent}% выбаршчыкаў, якія маюць права голасу
+    name_gt_score_percent: "%{name} патрабуе больш за %{percent}% аддадзеных галасоў"
+    name_gt_voter_percent: "%{name} патрабуе больш за %{percent}% выбаршчыкаў, якія маюць права голасу"
+    name_lt_score_percent: "%{name} павінна атрымаць менш за %{percent}% аддадзеных галасоў"
+    name_lt_voter_percent: "%{name} павінна атрымаць менш за %{percent}% выбаршчыкаў, якія маюць права голасу"
   poll_common:
     write_your_response: Напішыце ваш адказ
     rank_at_least_one_candidate: Ранжыруйце хаця б адну кандыдатуру

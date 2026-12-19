@@ -2140,6 +2140,27 @@ nl_NL:
     name_lte_assigned_vote_weight: "%{name} mag niet meer dan %{percent}% van het totale toegewezen stemgewicht bedragen"
     name_gte_weighted_votes_cast: "%{name} heeft minimaal %{percent}% van de uitgebrachte gewogen stemmen nodig"
     name_lte_weighted_votes_cast: "%{name} mag niet meer dan %{percent}% van de uitgebrachte gewogen stemmen bedragen"
+    more_than: Meer dan
+    less_than: Minder dan
+    must_be_less_than_100: Moet minder dan 100% zijn
+    must_be_greater_than_0: Moet meer dan 0% zijn
+    exclude_from_votes_cast: Uitsluiten van uitgebrachte stemmen
+    exclude_from_votes_cast_hint: Telt nog mee voor het quorum, maar wordt uitgesloten van '% van uitgebrachte stemmen'
+    exclude_from_vote_weight_cast_hint: Telt nog mee voor het quorum, maar wordt uitgesloten van '% van uitgebracht stemgewicht'
+    excluded_from_votes_cast: Uitgesloten van uitgebrachte stemmen
+    requirement_excluding: "%{requirement} (exclusief %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} heeft meer dan %{percent}% van het stemgerechtigde stemgewicht nodig"
+    name_lt_eligible_vote_weight: "%{name} moet minder dan %{percent}% van het stemgerechtigde stemgewicht krijgen"
+    name_gt_vote_weight_cast: "%{name} heeft meer dan %{percent}% van het uitgebrachte stemgewicht nodig"
+    name_lt_vote_weight_cast: "%{name} moet minder dan %{percent}% van het uitgebrachte stemgewicht krijgen"
+    gt_score_percent: Heeft meer dan %{percent}% van de uitgebrachte stemmen nodig
+    gt_voter_percent: Heeft meer dan %{percent}% van de stemgerechtigde kiezers nodig
+    lt_score_percent: Moet minder dan %{percent}% van de uitgebrachte stemmen krijgen
+    lt_voter_percent: Moet minder dan %{percent}% van de stemgerechtigde kiezers krijgen
+    name_gt_score_percent: "%{name} heeft meer dan %{percent}% van de uitgebrachte stemmen nodig"
+    name_gt_voter_percent: "%{name} heeft meer dan %{percent}% van de stemgerechtigde kiezers nodig"
+    name_lt_score_percent: "%{name} moet minder dan %{percent}% van de uitgebrachte stemmen krijgen"
+    name_lt_voter_percent: "%{name} moet minder dan %{percent}% van de stemgerechtigde kiezers krijgen"
   poll_common:
     write_your_response: Schrijf je reactie
     rank_at_least_one_candidate: Rangschik minstens één kandidaat

@@ -2510,6 +2510,27 @@ nb:
     name_gte_voter_percent: "%{name} trenger minst %{percent}% av stemmeberettigede velgere"
     name_lte_score_percent: "%{name} må ikke overstige %{percent}% av avgitte stemmer"
     name_lte_voter_percent: "%{name} må ikke overstige %{percent}% av stemmeberettigede velgere"
+    more_than: Mer enn
+    less_than: Mindre enn
+    must_be_less_than_100: Må være mindre enn 100%
+    must_be_greater_than_0: Må være større enn 0%
+    exclude_from_votes_cast: Utelat fra avgitte stemmer
+    exclude_from_votes_cast_hint: Teller fortsatt mot kvorum, men utelates fra '% av avgitte stemmer'
+    exclude_from_vote_weight_cast_hint: Teller fortsatt mot kvorum, men utelates fra '% av avgitt stemmevekt'
+    excluded_from_votes_cast: Utelatt fra avgitte stemmer
+    requirement_excluding: "%{requirement} (uten %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} trenger mer enn %{percent}% av stemmeberettiget stemmevekt"
+    name_lt_eligible_vote_weight: "%{name} må få mindre enn %{percent}% av stemmeberettiget stemmevekt"
+    name_gt_vote_weight_cast: "%{name} trenger mer enn %{percent}% av avgitt stemmevekt"
+    name_lt_vote_weight_cast: "%{name} må få mindre enn %{percent}% av avgitt stemmevekt"
+    gt_score_percent: Trenger mer enn %{percent}% av avgitte stemmer
+    gt_voter_percent: Trenger mer enn %{percent}% av stemmeberettigede velgere
+    lt_score_percent: Må få mindre enn %{percent}% av avgitte stemmer
+    lt_voter_percent: Må få mindre enn %{percent}% av stemmeberettigede velgere
+    name_gt_score_percent: "%{name} trenger mer enn %{percent}% av avgitte stemmer"
+    name_gt_voter_percent: "%{name} trenger mer enn %{percent}% av stemmeberettigede velgere"
+    name_lt_score_percent: "%{name} må få mindre enn %{percent}% av avgitte stemmer"
+    name_lt_voter_percent: "%{name} må få mindre enn %{percent}% av stemmeberettigede velgere"
   poll_common:
     weighted_votes: Vektede stemmer
     weighted_points: Vektede poeng

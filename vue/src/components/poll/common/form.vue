@@ -128,7 +128,8 @@ const addOption = () => {
     icon: null,
     testOperator: null,
     testPercent: null,
-    testAgainst: null
+    testAgainst: null,
+    excludeFromVotesCast: false
   };
 
   EventBus.$emit('openModal', {
@@ -156,7 +157,7 @@ const setAnonymousVoting = (value) => {
 };
 
 const editOption = (option) => {
-  const clone = pick(option, 'name', 'icon', 'meaning', 'prompt', 'testOperator', 'testPercent', 'testAgainst');
+  const clone = pick(option, 'name', 'icon', 'meaning', 'prompt', 'testOperator', 'testPercent', 'testAgainst', 'excludeFromVotesCast');
 
   EventBus.$emit('openModal', {
     component: 'PollOptionForm',
@@ -370,6 +371,7 @@ v-form.poll-common-form(ref="form" @submit.prevent="submit")
             span(v-if="optionFormat == 'iso8601'")
               poll-meeting-time(:name="option.name" :zone="currentTimeZone")
           v-list-item-subtitle.poll-common-vote-form__allow-wrap
+            p.font-italic.mb-1(v-if="option.excludeFromVotesCast") {{ t('poll_option_form.excluded_from_votes_cast') }}
             p.font-italic.mb-1(v-t="{path: `poll_option_form.${option.testOperator}_${option.testAgainst}`, args: {percent: option.testPercent} }" v-if="option.testOperator")
             p {{option.meaning}}
 

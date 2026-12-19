@@ -108,7 +108,8 @@ export default class PollTemplateModel extends BaseModel {
       icon: o.icon,
       testOperator: o.test_operator,
       testPercent: o.test_percent,
-      testAgainst: o.test_against
+      testAgainst: o.test_against,
+      excludeFromVotesCast: Boolean(o.exclude_from_votes_cast)
     }));
   }
 
