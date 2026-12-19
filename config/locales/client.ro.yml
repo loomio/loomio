@@ -2387,6 +2387,7 @@ ro:
     legacy_vote_reasons_description: Motivele voturilor exprimate folosind formatul de vot anonim tradițional sunt afișate ca text simplu
     anonymous_voting_participant_notice: Votarea este anonimă. Nu puteți revizui sau modifica votul după ce l-ați trimis. Rezultatele nu sunt disponibile până la închiderea votării.
     votes_have_different_weights: Voturile din acest sondaj au ponderi diferite, așa că unele contează mai mult decât altele.
+    no_voters_yet: Încă nu au fost adăugați alegători la acest %{poll_type}.
   poll_common_collapsed:
     by_who: dupa %{name}
   poll_common_calendar_invite:
@@ -2986,6 +2987,10 @@ ro:
     short_reason_can_be_helpful: Motivele scurte pentru vot sunt mai ușor de înțeles. O colecție de motive concise este o resursă excelentă pentru luarea unei decizii.
     shuffle_options: Opțiuni aleatorii
     selected_people_only: Doar persoane selectate
+    voter_audience_group: Toți din grup
+    voter_audience_delegates: Delegați
+    voter_audience_none: Doar persoane selectate
+    voter_audience_hint: Preselectat în Gestionează alegătorii când începi un sondaj din acest șablon
   poll_common_form:
     quorum: Cvorum
     participation_quorum: Cvorum de participare
@@ -3144,6 +3149,11 @@ ro:
     quorum_more_than: Mai mult de
     quorum_vote_weight_placeholder_gt: Procent din ponderea voturilor eligibile (0–99)
     quorum_voters_placeholder_gt: Procent din alegătorii eligibili (0–99)
+    issue_votes_to_new_group_members: Acordă vot și persoanelor care se alătură acestui grup mai târziu
+    issue_votes_to_new_thread_members: Acordă vot și persoanelor care se alătură acestui fir mai târziu
+    new_group_members_receive_votes: Noii membri ai grupului primesc automat un vot
+    new_thread_members_receive_votes: Noii membri ai firului primesc automat un vot
+    no_delegates_in_group_hint: Acest șablon selectează implicit delegații, dar niciun membru al acestui grup nu este marcat încă drept delegat.
   poll_receipts_page:
     participation_status_requires_min_votes: Aceasta arată cine a avut drept de vot. Informația despre participarea fiecărei persoane este afișată numai după ce au votat cel puțin %{count} persoane.
     see_votes_if_quorum_reached: Dacă votarea s-a închis și s-a atins cvorumul, veți vedea cine a votat.

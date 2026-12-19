@@ -2391,6 +2391,7 @@ hr:
     legacy_vote_reasons_description: Razlozi glasova danih korištenjem starog anonimnog formata glasanja prikazani su kao običan tekst
     anonymous_voting_participant_notice: Glasanje je anonimno. Ne možete pregledati ili promijeniti svoj glas nakon što ga pošaljete. Rezultati nisu dostupni dok se glasanje ne završi.
     votes_have_different_weights: Glasovi u ovoj anketi imaju različitu težinu, pa neki vrijede više od drugih.
+    no_voters_yet: Još nisu dodani birači za ovaj %{poll_type}.
   poll_common_collapsed:
     by_who: "%{name}"
   poll_common_calendar_invite:
@@ -2987,6 +2988,10 @@ hr:
     short_reason_can_be_helpful: Kratke razloge za glasovanje lakše je razumjeti. Zbirka sažetih razloga izvrstan je resurs za donošenje odluke.
     shuffle_options: Opcije nasumičnog reproduciranja
     selected_people_only: Samo odabrane osobe
+    voter_audience_group: Svi u grupi
+    voter_audience_delegates: Delegati
+    voter_audience_none: Samo odabrane osobe
+    voter_audience_hint: Unaprijed odabrano u Upravljanju biračima pri pokretanju ankete iz ovog predloška
   poll_common_form:
     quorum: Kvorum
     participation_quorum: Kvorum za sudjelovanje
@@ -3145,6 +3150,11 @@ hr:
     quorum_more_than: Više od
     quorum_vote_weight_placeholder_gt: Postotak težine glasova birača s pravom glasa (0–99)
     quorum_voters_placeholder_gt: Postotak birača s pravom glasa (0–99)
+    issue_votes_to_new_group_members: Dodijelite glasove i osobama koje se kasnije pridruže ovoj grupi
+    issue_votes_to_new_thread_members: Dodijelite glasove i osobama koje se kasnije pridruže ovoj niti
+    new_group_members_receive_votes: Novi članovi grupe automatski dobivaju glas
+    new_thread_members_receive_votes: Novi članovi niti automatski dobivaju glas
+    no_delegates_in_group_hint: Ovaj predložak zadano odabire delegate, ali još nijedan član ove grupe nije označen kao delegat.
   poll_receipts_page:
     participation_status_requires_min_votes: Ovo pokazuje tko je imao pravo glasa. Je li svaka osoba glasala prikazuje se tek kada su glasale najmanje %{count} osobe.
     see_votes_if_quorum_reached: Ako je glasanje zatvoreno i postignut je kvorum, vidjet ćete tko je glasao.

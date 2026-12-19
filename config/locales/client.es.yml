@@ -2421,6 +2421,7 @@ es:
     legacy_vote_reasons_description: Los motivos de los votos emitidos mediante el formato de votación anónima anterior se muestran como texto sin formato
     anonymous_voting_participant_notice: La votación es anónima. No puedes revisar ni cambiar tu voto después de enviarlo. Los resultados no estarán disponibles hasta que haya finalizado la votación.
     votes_have_different_weights: En esta encuesta, los votos tienen diferente ponderación, por lo que algunos cuentan más que otros.
+    no_voters_yet: Aún no se han añadido votantes a esta %{poll_type}.
   poll_common_collapsed:
     by_who: por %{name}
   poll_common_calendar_invite:
@@ -3022,6 +3023,10 @@ es:
     short_reason_can_be_helpful: Las razones de voto breves son más fáciles de entender. Una colección de razones concisas es un excelente recurso para tomar una decisión.
     shuffle_options: Opciones de reproducción aleatoria
     selected_people_only: Solo para personas seleccionadas
+    voter_audience_group: Todos en el grupo
+    voter_audience_delegates: Delegados
+    voter_audience_none: Solo personas seleccionadas
+    voter_audience_hint: Preseleccionado en Gestionar votantes al iniciar una encuesta desde esta plantilla
   poll_common_form:
     quorum: Quórum
     participation_quorum: Cuórum de participación
@@ -3180,6 +3185,11 @@ es:
     quorum_more_than: Más de
     quorum_vote_weight_placeholder_gt: Porcentaje del peso del voto elegible (0–99)
     quorum_voters_placeholder_gt: Porcentaje de votantes elegibles (0–99)
+    issue_votes_to_new_group_members: Dar votos también a quienes se unan a este grupo después
+    issue_votes_to_new_thread_members: Dar votos también a quienes se unan a este hilo después
+    new_group_members_receive_votes: Los nuevos miembros del grupo reciben un voto automáticamente
+    new_thread_members_receive_votes: Los nuevos miembros del hilo reciben un voto automáticamente
+    no_delegates_in_group_hint: Esta plantilla selecciona delegados por defecto, pero aún no hay miembros de este grupo marcados como delegados.
   poll_receipts_page:
     participation_status_requires_min_votes: Esto muestra quién tenía derecho a votar. Solo se muestra si cada persona votó cuando han votado al menos %{count} personas.
     see_votes_if_quorum_reached: Si la votación se ha cerrado y se ha alcanzado el quórum, podrás ver quién emitió tu voto.

@@ -174,7 +174,12 @@ const editOption = (option) => {
 
 const submit = () => {
   loading.value = true;
-  const actionName = props.poll.isNew() ? 'created' : 'updated';
+  const isNew = props.poll.isNew();
+  const wasDraft = !isNew && !props.poll.openedAt && !props.poll.openingAt;
+  const actionName = isNew ? 'created' : 'updated';
+  if (isNew) {
+    props.poll.specifiedVotersOnly = true;
+  }
   props.poll.setErrors({});
   setPollOptionPriority();
   props.poll.pollOptionsAttributes = pollOptions.value.map((o) => mapKeys(o, (_, k) => k === '_destroy' ? k : snakeCase(k)))
@@ -192,11 +197,14 @@ const submit = () => {
       Flash.success("poll_common_form.poll_type_updated", {poll_type: poll.translatedPollTypeCaps()});
     }
 
-    if ((actionName == 'created') && poll.specifiedVotersOnly && (poll.openedAt || poll.openingAt)) {
+    if ((actionName == 'created' || (wasDraft && poll.voteCountEligible === 0)) && (poll.openedAt || poll.openingAt)) {
       EventBus.$emit('openModal', {
         component: 'PollMembers',
         persistent: false,
-        props: { poll }
+        props: {
+          poll,
+          initialVoterAudience: pollTemplate.value?.voterAudience || null
+        }
       });
     }
   }).catch(error => {
@@ -535,33 +543,6 @@ v-form.poll-common-form(ref="form" @submit.prevent="submit")
     poll-common-opening-at-field.pb-4(v-if="!votingOpensImmediately" :poll="poll")
 
   poll-common-closing-at-field.pb-4(:poll="poll" :min-date="poll.openingAt")
-
-  v-divider.my-4
-  .text-body-large.pb-2.poll-common-form__voters-heading(v-t="'poll_common_settings.who_can_vote'")
-  v-radio-group.poll-common-form__who-can-vote(
-    v-model="poll.specifiedVotersOnly"
-    :disabled="!poll.closingAt"
-  )
-    v-radio.poll-common-settings__all-voters(
-      v-if="!poll.groupId"
-      :value="false"
-      :label="$t('poll_common_settings.specified_voters_only_false_discussion')")
-    v-radio.poll-common-settings__all-voters(
-      v-if="poll.groupId"
-      :value="false"
-      :label="$t('poll_common_settings.specified_voters_only_false_group')")
-    v-radio.poll-common-settings__specified-voters-only(
-      :value="true"
-      :label="$t('poll_common_settings.selected_people_only')")
-
-  div(style="height: 64px" v-if="poll.specifiedVotersOnly")
-    .text-body-medium.font-italic.text-medium-emphasis.mt-n4.py-4(
-      v-t="{path: 'poll_common_settings.invite_people_next', args: {poll_type: poll.translatedPollType()}}")
-
-  div(style="height: 64px" v-if="!poll.openedAt && !(poll.specifiedVotersOnly && votingOpensImmediately)")
-    v-checkbox.mt-n4.pb-0(
-      :label="$t('poll_common_form.notify_voters_when_voting_opens', {poll_type: poll.translatedPollType()})"
-      v-model="poll.notifyOnOpen")
 
   v-expansion-panels.my-4(variant="accordion")
     v-expansion-panel

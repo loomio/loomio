@@ -2781,6 +2781,7 @@ nb:
     voting_opens_at: Denne %{poll_type} åpner for stemmegivning %{time}
     for_this_proposal_to_pass: 'For at dette forslaget skal vedtas:'
     for_this_poll_type_to_be_valid: 'For at denne %{poll_type} skal være gyldig:'
+    no_voters_yet: Ingen velgere er lagt til i denne %{poll_type} ennå.
   poll_common_collapsed:
     by_who: av %{name}
   poll_common_calendar_invite:
@@ -2835,6 +2836,10 @@ nb:
     hide_results_until_closed:
       title: Skjul resultat til avstemningen er lukket
       helptext_on: Ikke vis hvordan folk har stemt før avstemningen er lukket
+    voter_audience_group: Alle i gruppen
+    voter_audience_delegates: Delegater
+    voter_audience_none: Bare utvalgte personer
+    voter_audience_hint: Forhåndsvalgt i Administrer velgere når du starter en avstemning fra denne malen
   poll_common_close_form:
     title: Lukke %{poll_type} nå?
     helptext: Er du sikker på at du vil lukke %{poll_type} tidlig og dele en konklusjon?
@@ -3089,6 +3094,11 @@ nb:
     quorum_more_than: Mer enn
     quorum_vote_weight_placeholder_gt: Prosent av stemmeberettiget stemmevekt (0–99)
     quorum_voters_placeholder_gt: Prosent av stemmeberettigede velgere (0–99)
+    issue_votes_to_new_group_members: Gi også stemme til personer som blir med i denne gruppen senere
+    issue_votes_to_new_thread_members: Gi også stemme til personer som blir med i denne tråden senere
+    new_group_members_receive_votes: Nye gruppemedlemmer får automatisk en stemme
+    new_thread_members_receive_votes: Nye medlemmer i tråden får automatisk en stemme
+    no_delegates_in_group_hint: Denne malen bruker delegater som standard, men ingen medlemmer i denne gruppen er merket som delegater ennå.
   poll_proposal_form:
     start_header: Start forslag
     edit_header: Rediger forslag

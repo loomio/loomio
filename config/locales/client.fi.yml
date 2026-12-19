@@ -2387,6 +2387,7 @@ fi:
     legacy_vote_reasons_description: Vanhaa anonyymiä äänestysmuotoa käyttäen annettujen äänten perustelut näytetään pelkkänä tekstinä
     anonymous_voting_participant_notice: Äänestäminen on anonyymiä. Et voi tarkastella tai muuttaa ääntäsi sen lähettämisen jälkeen. Tulokset eivät ole saatavilla ennen äänestyksen päättymistä.
     votes_have_different_weights: Tässä äänestyksessä äänillä on eri painoarvo, joten jotkut äänestykset painavat enemmän kuin toiset.
+    no_voters_yet: Tähän %{poll_type} -kyselyyn ei ole vielä lisätty äänestäjiä.
   poll_common_collapsed:
     by_who: "%{name}"
   poll_common_calendar_invite:
@@ -2986,6 +2987,10 @@ fi:
     short_reason_can_be_helpful: Lyhyet äänestysperustelut ovat helpompia ymmärtää. Ytimekkäiden perustelujen kokoelma on loistava resurssi päätöksentekoon.
     shuffle_options: Sekoita vaihtoehdot
     selected_people_only: Vain valitut henkilöt
+    voter_audience_group: Kaikki ryhmässä
+    voter_audience_delegates: Edustajat
+    voter_audience_none: Vain valitut henkilöt
+    voter_audience_hint: Esivalittu kohdassa Hallinnoi äänestäjiä, kun kysely aloitetaan tästä mallista
   poll_common_form:
     quorum: Päätösvaltaisuus
     participation_quorum: Osallistumispäätösvaltaisuus
@@ -3144,6 +3149,11 @@ fi:
     quorum_more_than: Yli
     quorum_vote_weight_placeholder_gt: Prosenttia äänioikeutettujen äänipainosta (0–99)
     quorum_voters_placeholder_gt: Prosenttia äänioikeutetuista (0–99)
+    issue_votes_to_new_group_members: Anna ääni myös tähän ryhmään myöhemmin liittyville
+    issue_votes_to_new_thread_members: Anna ääni myös tähän ketjuun myöhemmin liittyville
+    new_group_members_receive_votes: Uudet ryhmän jäsenet saavat äänen automaattisesti
+    new_thread_members_receive_votes: Uudet ketjun jäsenet saavat äänen automaattisesti
+    no_delegates_in_group_hint: Tämän mallin oletusäänestäjät ovat edustajat, mutta ketään tämän ryhmän jäsenistä ei ole vielä merkitty edustajaksi.
   poll_receipts_page:
     participation_status_requires_min_votes: Tämä näyttää, ketkä olivat äänioikeutettuja. Se, äänestikö kukin henkilö, näytetään vasta, kun vähintään %{count} henkilöä on äänestänyt.
     see_votes_if_quorum_reached: Jos äänestys on päättynyt ja päätösvaltainen määrä on saavutettu, näet ketkä äänestivät.

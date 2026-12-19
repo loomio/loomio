@@ -2781,6 +2781,7 @@ lv:
     voting_opens_at: Balsošana (%{poll_type}) tiks atvērta %{time}
     for_this_proposal_to_pass: 'Lai šis priekšlikums tiktu pieņemts:'
     for_this_poll_type_to_be_valid: 'Lai %{poll_type} būtu spēkā:'
+    no_voters_yet: Šim (%{poll_type}) vēl nav pievienoti balsotāji.
   poll_common_collapsed:
     by_who: 'autors: %{name}'
   poll_common_calendar_invite:
@@ -2835,6 +2836,10 @@ lv:
     hide_results_until_closed:
       title: Slēpt rezultātus līdz slēgšanai
       helptext_on: Nerādīt, kā citi balsojuši, līdz aptauja tiek slēgta
+    voter_audience_group: Ikviens grupā
+    voter_audience_delegates: Delegāti
+    voter_audience_none: Tikai izvēlētie cilvēki
+    voter_audience_hint: Iepriekš izvēlēts sadaļā «Pārvaldīt balsotājus», sākot aptauju no šīs veidnes
   poll_common_close_form:
     title: Slēgt %{poll_type} tagad?
     helptext: Vai tiešām vēlies slēgt šo %{poll_type} priekšlaicīgi un dalīties ar secinājumu?
@@ -3089,6 +3094,11 @@ lv:
     quorum_more_than: Vairāk nekā
     quorum_vote_weight_placeholder_gt: Procenti no balsstiesīgā balss svara (0–99)
     quorum_voters_placeholder_gt: Procenti no balsstiesīgajiem balsotājiem (0–99)
+    issue_votes_to_new_group_members: Piešķirt balsis arī cilvēkiem, kuri pievienosies šai grupai vēlāk
+    issue_votes_to_new_thread_members: Piešķirt balsis arī cilvēkiem, kuri pievienosies šim pavedienam vēlāk
+    new_group_members_receive_votes: Jaunie grupas dalībnieki automātiski saņem balsi
+    new_thread_members_receive_votes: Jaunie pavediena dalībnieki automātiski saņem balsi
+    no_delegates_in_group_hint: Šajā veidnē pēc noklusējuma ir izvēlēti delegāti, bet neviens šīs grupas dalībnieks vēl nav atzīmēts kā delegāts.
   poll_proposal_form:
     start_header: Sākt priekšlikumu
     edit_header: Rediģēt priekšlikumu

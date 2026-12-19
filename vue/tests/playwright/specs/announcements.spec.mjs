@@ -159,10 +159,11 @@ test('a poll for selected voters offers people but not the whole thread', async 
   await page.goto('/dev/setup_discussion');
   await openPollForm(page, 'check');
   await fillPollForm(page);
-  await page.locator('.poll-common-settings__specified-voters-only input').check();
   await page.locator('.poll-common-form__submit').click();
   await expect(flash).toContainText('Proposal started');
 
+  await expect(page.locator('.poll-members-form')).toBeVisible();
+  await page.locator('.poll-members-form .recipients-autocomplete .v-chip__close').click();
   await recipientsInput(page).click();
   await expect(suggestions(page).first()).toBeVisible();
   await expect(page.locator('.v-autocomplete__content')).not.toContainText('Everyone in the thread');

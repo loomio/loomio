@@ -182,6 +182,7 @@ class PollService
   end
 
   def self.invite(poll:, actor:, params:)
+    actor.ability.authorize!(:add_voters, poll)
     UserInviter.authorize!(
       user_ids: params[:recipient_user_ids],
       emails: params[:recipient_emails],
@@ -192,10 +193,12 @@ class PollService
 
     stances = nil
     voters = nil
+    notify_recipients = ActiveModel::Type::Boolean.new.cast(params[:notify_recipients])
+    issue_votes_to_new_members = ActiveModel::Type::Boolean.new.cast(params[:issue_votes_to_new_members])
 
     poll.with_topic_lock do
       poll.lock!
-      raise CanCan::AccessDenied if poll.anonymous? && !poll.active?
+      raise CanCan::AccessDenied if poll.anonymous? && !(poll.active? || (poll.kept? && !poll.closed? && poll.scheduled?))
 
       TopicService.add_users(
         topic:  poll.topic,
@@ -203,6 +206,7 @@ class PollService
         user_ids: params[:recipient_user_ids],
         emails: params[:recipient_emails],
         audience: params[:recipient_audience],
+        model: poll,
       )
 
       if poll.anonymous?
@@ -213,12 +217,21 @@ class PollService
           poll: poll, actor: actor,
           user_ids: params[:recipient_user_ids],
           emails: params[:recipient_emails],
-          include_actor: params[:include_actor],
+          include_actor: ActiveModel::Type::Boolean.new.cast(params[:include_actor]),
           audience: params[:recipient_audience]
         )
       end
 
-      if params[:notify_recipients] && !poll.anonymous?
+      updates = {}
+      if issue_votes_to_new_members && audience_includes_poll_home?(poll: poll, audience: params[:recipient_audience])
+        updates[:specified_voters_only] = false
+      end
+      if poll.scheduled? && params.key?(:notify_on_open)
+        updates[:notify_on_open] = ActiveModel::Type::Boolean.new.cast(params[:notify_on_open])
+      end
+      poll.update!(updates) if updates.any?
+
+      if notify_recipients && !poll.scheduled? && !poll.anonymous?
         create_poll_announced_notification!(
           poll: poll,
           actor: actor,
@@ -228,7 +241,7 @@ class PollService
           recipient_audience: params[:recipient_audience],
           recipient_message:  params[:recipient_message],
         )
-      elsif params[:notify_recipients] && poll.anonymous? && voters.any?
+      elsif notify_recipients && !poll.scheduled? && poll.anonymous? && voters.any?
         create_poll_announced_notification!(
           poll: poll,
           actor: actor,
@@ -244,6 +257,16 @@ class PollService
     poll.anonymous? ? voters : stances
   end
 
+  def self.audience_includes_poll_home?(poll:, audience:)
+    kinds = NotificationAudienceService.normalize_kinds(audience)
+    if poll.group_id
+      kinds.include?("group") || kinds.include?("group-#{poll.group_id}")
+    else
+      kinds.include?("topic")
+    end
+  end
+  private_class_method :audience_includes_poll_home?
+
   def self.create_anonymous_poll_voters(poll:, actor:, params:)
     users = if poll.specified_voters_only?
       UserInviter.authorize!(
@@ -258,7 +281,8 @@ class PollService
         model: poll,
         user_ids: params[:recipient_user_ids],
         emails: params[:recipient_emails],
-        audience: params[:recipient_audience]
+        audience: params[:recipient_audience],
+        include_actor: ActiveModel::Type::Boolean.new.cast(params[:include_actor])
       )
     else
       poll.members.humans.where.not(id: poll.stances.revoked.select(:participant_id))

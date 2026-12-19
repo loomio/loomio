@@ -2502,6 +2502,7 @@ zh_CN:
     legacy_vote_reasons_description: 使用传统匿名投票方式投出的选票的理由以纯文本形式显示
     anonymous_voting_participant_notice: 投票是匿名的。提交投票后，您将无法查看或更改您的投票。投票结束后才会公布结果。
     votes_have_different_weights: 本次投票中，每张选票的权重不同，因此有些选票比其他选票更重要。
+    no_voters_yet: 此 %{poll_type} 尚未添加投票者。
   poll_common_collapsed:
     by_who: 由 %{name}
   poll_common_calendar_invite:
@@ -2556,6 +2557,10 @@ zh_CN:
       title: 关闭后才会显示结果
       helptext_on: 投票结束前不要公布投票结果。
     selected_people_only: 仅限特定人员
+    voter_audience_group: 群组中的所有人
+    voter_audience_delegates: 代表
+    voter_audience_none: 仅限选定人员
+    voter_audience_hint: 使用此模板发起投票时，在“管理投票者”中预先选中
   poll_common_close_form:
     title: 现在关闭 %{poll_type} 吗？
     helptext: 您确定要提前结束此 %{poll_type} 并分享结论吗？
@@ -2793,6 +2798,11 @@ zh_CN:
     quorum_more_than: 超过
     quorum_vote_weight_placeholder_gt: 符合条件的投票权重百分比（0–99）
     quorum_voters_placeholder_gt: 符合条件的投票者百分比（0–99）
+    issue_votes_to_new_group_members: 同时向之后加入此群组的人员发放投票权
+    issue_votes_to_new_thread_members: 同时向之后加入此帖子的人员发放投票权
+    new_group_members_receive_votes: 新的群组成员自动获得投票权
+    new_thread_members_receive_votes: 新的帖子成员自动获得投票权
+    no_delegates_in_group_hint: 此模板默认选择代表，但此群组中尚未有成员被标记为代表。
   poll_proposal_form:
     start_header: 开始提案
     edit_header: 编辑提案

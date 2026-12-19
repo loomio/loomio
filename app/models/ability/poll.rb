@@ -62,7 +62,7 @@ module Ability::Poll
       group = topic.group
       next false if topic.locked_at
       if topic.group_id
-        group.admins_or_moderators_include?(user) || (group.members_can_announce && can_manage_poll.call(poll))
+        group.admins_or_moderators_include?(user) || can_manage_poll.call(poll)
       else
         can_manage_poll.call(poll) || (!poll.specified_voters_only && topic.members.exists?(user.id))
       end
@@ -71,8 +71,7 @@ module Ability::Poll
     can [ :remind ], ::Poll do |poll|
       poll.opened? && !poll.topic.locked_at &&
       if poll.group_id
-        poll.group.admins_or_moderators_include?(user) ||
-        (poll.group.members_can_announce && can_manage_poll.call(poll))
+        poll.group.admins_or_moderators_include?(user) || can_manage_poll.call(poll)
       else
         can_manage_poll.call(poll) ||
         (!poll.specified_voters_only && poll.members.exists?(user.id))

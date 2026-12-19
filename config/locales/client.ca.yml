@@ -2412,6 +2412,7 @@ ca:
     legacy_vote_reasons_description: Els motius dels vots emesos mitjançant el format de votació anònima antic es mostren com a text sense format
     anonymous_voting_participant_notice: La votació és anònima. No podeu revisar ni canviar el vostre vot després d'enviar-lo. Els resultats no estaran disponibles fins que s'hagi tancat la votació.
     votes_have_different_weights: Els vots en aquesta enquesta tenen pesos diferents, per la qual cosa alguns compten més que altres.
+    no_voters_yet: Encara no s'ha afegit cap votant a aquest %{poll_type}.
   poll_common_collapsed:
     by_who: per %{name}
   poll_common_calendar_invite:
@@ -3013,6 +3014,10 @@ ca:
     short_reason_can_be_helpful: Les raons de vot breus són més fàcils d'entendre. Un conjunt de raons concises és un gran recurs per prendre una decisió.
     shuffle_options: Opcions de reproducció aleatòria
     selected_people_only: Només persones seleccionades
+    voter_audience_group: Tothom del grup
+    voter_audience_delegates: Delegats
+    voter_audience_none: Només persones seleccionades
+    voter_audience_hint: Preseleccionat a Gestiona els votants en iniciar una enquesta des d'aquesta plantilla
   poll_common_form:
     quorum: Quòrum
     participation_quorum: Quòrum de participació
@@ -3171,6 +3176,11 @@ ca:
     quorum_more_than: Més de
     quorum_vote_weight_placeholder_gt: Percentatge del pes del vot amb dret a vot (0–99)
     quorum_voters_placeholder_gt: Percentatge de votants amb dret a vot (0–99)
+    issue_votes_to_new_group_members: Assigna vots també a qui s'uneixi a aquest grup més endavant
+    issue_votes_to_new_thread_members: Assigna vots també a qui s'uneixi a aquest fil més endavant
+    new_group_members_receive_votes: Els nous membres del grup reben un vot automàticament
+    new_thread_members_receive_votes: Els nous membres del fil reben un vot automàticament
+    no_delegates_in_group_hint: Aquesta plantilla usa els delegats per defecte, però encara no hi ha cap membre d'aquest grup marcat com a delegat.
   poll_receipts_page:
     participation_status_requires_min_votes: Això mostra qui tenia dret a votar. Només es mostra si cada persona ha votat quan almenys %{count} persones han votat.
     see_votes_if_quorum_reached: Si la votació s'ha tancat i s'ha arribat al quòrum, veureu qui ha votat.

@@ -2781,6 +2781,7 @@ cs:
     voting_opens_at: Hlasování v anketě typu %{poll_type} začne %{time}
     for_this_proposal_to_pass: 'Aby tento návrh prošel:'
     for_this_poll_type_to_be_valid: 'Aby hlasování typu %{poll_type} bylo platné:'
+    no_voters_yet: Do ankety typu %{poll_type} zatím nebyli přidáni žádní hlasující.
   poll_common_collapsed:
     by_who: od %{name}
   poll_common_calendar_invite:
@@ -2835,6 +2836,10 @@ cs:
     hide_results_until_closed:
       title: Skrýt výsledky do uzavření
       helptext_on: Nezobrazovat, jak lidé hlasovali, dokud se anketa neuzavře
+    voter_audience_group: Všichni ve skupině
+    voter_audience_delegates: Delegáti
+    voter_audience_none: Jen vybraní lidé
+    voter_audience_hint: Předvybráno ve Správě hlasujících při spuštění ankety z této šablony
   poll_common_close_form:
     title: Uzavřít %{poll_type} teď?
     helptext: Opravdu chceš předčasně uzavřít %{poll_type} a sdílet závěr?
@@ -3089,6 +3094,11 @@ cs:
     quorum_more_than: Více než
     quorum_vote_weight_placeholder_gt: Procento oprávněné váhy hlasu (0–99)
     quorum_voters_placeholder_gt: Procento oprávněných hlasujících (0–99)
+    issue_votes_to_new_group_members: Přidělit hlas také lidem, kteří se ke skupině připojí později
+    issue_votes_to_new_thread_members: Přidělit hlas také lidem, kteří se k vláknu připojí později
+    new_group_members_receive_votes: Noví členové skupiny automaticky dostanou hlas
+    new_thread_members_receive_votes: Noví členové vlákna automaticky dostanou hlas
+    no_delegates_in_group_hint: Tato šablona má jako výchozí delegáty, ale žádní členové této skupiny zatím nejsou označeni jako delegáti.
   poll_proposal_form:
     start_header: Zahájit návrh
     edit_header: Upravit návrh

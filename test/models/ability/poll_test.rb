@@ -155,14 +155,14 @@ class Ability::PollTest < ActiveSupport::TestCase
     assert user.can?(:announce, poll)
   end
 
-  test "group member topic admin with members_can_announce false" do
+  test "group member topic admin can announce poll even with members_can_announce false" do
     user = users(:user)
     group = groups(:group)
     group.update_columns(members_can_announce: false)
     poll = PollService.create(params: poll_params(group_id: group.id, specified_voters_only: true), actor: users(:admin))
     poll.stances.create!(participant_id: user.id, latest: true)
     poll.topic.topic_readers.find_or_create_by!(user: user).update!(admin: true)
-    assert_not user.can?(:announce, poll)
+    assert user.can?(:announce, poll)
   end
 
   # Poll in group - voting permissions
@@ -301,7 +301,7 @@ class Ability::PollTest < ActiveSupport::TestCase
     assert guest.can?(:announce, guest_poll)
   end
 
-  test "topic guest cannot announce when members_cannot_announce" do
+  test "topic guest cannot announce discussion but can announce own poll when members_cannot_announce" do
     guest = users(:alien)
     group = groups(:group)
     group.update_columns(members_can_announce: false, members_can_raise_motions: true)
@@ -310,7 +310,7 @@ class Ability::PollTest < ActiveSupport::TestCase
     guest_poll = PollService.create(params: poll_params(topic: discussion.topic), actor: users(:admin))
     guest_poll.update_columns(author_id: guest.id)
     assert_not guest.can?(:announce, discussion)
-    assert_not guest.can?(:announce, guest_poll)
+    assert guest.can?(:announce, guest_poll)
   end
 
   test "revoked guest poll author loses poll management rights" do

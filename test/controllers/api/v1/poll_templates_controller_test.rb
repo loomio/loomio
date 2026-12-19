@@ -114,7 +114,39 @@ class Api::V1::PollTemplatesControllerTest < ActionController::TestCase
     template = PollTemplate.last
     assert_equal "New Poll Process", template.process_name
     assert_equal @admin.id, template.author_id
+    assert_equal "group", template.voter_audience
     refute template.hidden?, "admin-created template should not be auto-hidden"
+  end
+
+  test "create and update persist voter_audience on a poll template" do
+    sign_in @admin
+
+    post :create, params: {
+      poll_template: {
+        group_id: @group.id,
+        process_name: "Delegates vote",
+        process_subtitle: "Only delegates vote",
+        poll_type: "proposal",
+        default_duration_in_days: 5,
+        voter_audience: "delegates"
+      }
+    }
+
+    assert_response :success
+    template = PollTemplate.last
+    assert_equal "delegates", template.voter_audience
+    assert template.specified_voters_only
+    json = JSON.parse(response.body)
+    assert_equal "delegates", json["poll_templates"][0]["voter_audience"]
+
+    patch :update, params: {
+      id: template.id,
+      poll_template: { voter_audience: "group" }
+    }
+
+    assert_response :success
+    assert_equal "group", template.reload.voter_audience
+    assert_not template.specified_voters_only
   end
 
   test "customizing a built-in template hides the original for the group" do

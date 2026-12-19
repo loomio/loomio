@@ -2429,6 +2429,7 @@ fr:
     legacy_vote_reasons_description: Les motifs des votes exprimés selon l'ancien format de vote anonyme sont affichés en texte brut
     anonymous_voting_participant_notice: Le vote est anonyme. Vous ne pouvez ni consulter ni modifier votre vote après l'avoir soumis. Les résultats ne sont disponibles qu'après la clôture du vote.
     votes_have_different_weights: Dans ce sondage, les votes ont des pondérations différentes, certains comptent donc plus que d'autres.
+    no_voters_yet: Aucun électeur n'a encore été ajouté à ce %{poll_type}.
   poll_common_collapsed:
     by_who: par %{name}
   poll_common_calendar_invite:
@@ -3030,6 +3031,10 @@ fr:
     short_reason_can_be_helpful: Les motifs de vote concis sont plus faciles à comprendre. Un recueil concis de motifs constitue une excellente ressource pour prendre une décision.
     shuffle_options: Options de lecture aléatoire
     selected_people_only: Personnes sélectionnées uniquement
+    voter_audience_group: Tout le monde dans le groupe
+    voter_audience_delegates: Délégués
+    voter_audience_none: Personnes sélectionnées uniquement
+    voter_audience_hint: Présélectionné dans Gérer les électeurs lors du démarrage d'un sondage à partir de ce modèle
   poll_common_form:
     quorum: Quorum
     participation_quorum: Quorum de participation
@@ -3188,6 +3193,11 @@ fr:
     quorum_more_than: Plus de
     quorum_vote_weight_placeholder_gt: Pourcentage du poids des votes éligibles (0–99)
     quorum_voters_placeholder_gt: Pourcentage d'électeurs éligibles (0–99)
+    issue_votes_to_new_group_members: Attribuer aussi un vote aux personnes qui rejoignent ce groupe plus tard
+    issue_votes_to_new_thread_members: Attribuer aussi un vote aux personnes qui rejoignent ce fil plus tard
+    new_group_members_receive_votes: Les nouveaux membres du groupe reçoivent automatiquement un vote
+    new_thread_members_receive_votes: Les nouveaux membres du fil reçoivent automatiquement un vote
+    no_delegates_in_group_hint: Ce modèle sélectionne les délégués par défaut, mais aucun membre de ce groupe n'est encore désigné comme délégué.
   poll_receipts_page:
     participation_status_requires_min_votes: Cette liste indique qui avait le droit de voter. Le statut de participation de chaque personne n'est affiché que lorsqu'au moins %{count} personnes ont voté.
     verify_participants: Vérifier les participants

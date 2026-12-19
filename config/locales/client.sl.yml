@@ -2387,6 +2387,7 @@ sl:
     legacy_vote_reasons_description: Razlogi za glasove, oddane z uporabo starejše anonimne oblike glasovanja, so prikazani kot navadno besedilo
     anonymous_voting_participant_notice: Glasovanje je anonimno. Po oddaji glasu ga ne morete pregledati ali spremeniti. Rezultati niso na voljo, dokler glasovanje ni zaključeno.
     votes_have_different_weights: Glasovi v tej anketi imajo različno težo, zato nekateri štejejo več kot drugi.
+    no_voters_yet: V ta %{poll_type} še ni dodanih volivcev.
   poll_common_collapsed:
     by_who: avtor %{name}
   poll_common_calendar_invite:
@@ -2986,6 +2987,10 @@ sl:
     short_reason_can_be_helpful: Kratke razloge za glasovanje je lažje razumeti. Zbirka jedrnatih razlogov je odličen vir za sprejemanje odločitev.
     shuffle_options: Možnosti naključnega predvajanja
     selected_people_only: Samo izbrane osebe
+    voter_audience_group: Vsi v skupini
+    voter_audience_delegates: Delegati
+    voter_audience_none: Samo izbrane osebe
+    voter_audience_hint: Vnaprej izbrano v Upravljanju volivcev ob začetku ankete iz te predloge
   poll_common_form:
     quorum: Kvorum
     participation_quorum: Kvorum za udeležbo
@@ -3144,6 +3149,11 @@ sl:
     quorum_more_than: Več kot
     quorum_vote_weight_placeholder_gt: Odstotek teže upravičenih glasov (0–99)
     quorum_voters_placeholder_gt: Odstotek upravičenih volivcev (0–99)
+    issue_votes_to_new_group_members: Dodelite glasove tudi osebam, ki se tej skupini pridružijo pozneje
+    issue_votes_to_new_thread_members: Dodelite glasove tudi osebam, ki se tej niti pridružijo pozneje
+    new_group_members_receive_votes: Novi člani skupine samodejno prejmejo glas
+    new_thread_members_receive_votes: Novi člani niti samodejno prejmejo glas
+    no_delegates_in_group_hint: Ta predloga privzeto uporablja delegate, vendar noben član te skupine še ni označen kot delegat.
   poll_receipts_page:
     participation_status_requires_min_votes: To prikazuje, kdo je bil upravičen do glasovanja. Ali je posamezna oseba glasovala, se prikaže šele, ko glasujejo vsaj %{count} osebe.
     see_votes_if_quorum_reached: Če je glasovanje končano in je dosežen kvorum, boste videli, kdo je glasoval.

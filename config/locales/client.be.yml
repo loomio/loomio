@@ -2520,6 +2520,7 @@ be:
     for_this_proposal_to_pass: 'Каб гэтая прапанова была прынята:'
     for_this_poll_type_to_be_valid: 'Каб гэты %{poll_type} быў дзейсным:'
     votes_have_different_weights: Галасы ў гэтым апытанні маюць розную вагу, таму некаторыя з іх маюць большую вагу, чым іншыя.
+    no_voters_yet: У гэты %{poll_type} пакуль не дадалі выбаршчыкаў.
   poll_common_collapsed:
     by_who: ад %{name}
   poll_common_calendar_invite:
@@ -2574,6 +2575,10 @@ be:
     hide_results_until_closed:
       title: Схаваць вынікі да закрыцця
       helptext_on: Не паказвайце, як галасавалі людзі, пакуль выбары не будуць завершаны
+    voter_audience_group: Усе ў групе
+    voter_audience_delegates: Дэлегаты
+    voter_audience_none: Толькі выбраныя людзі
+    voter_audience_hint: Папярэдне выбрана ў «Кіраванні выбаршчыкамі» пры стварэнні апытання з гэтага шаблона
   poll_common_close_form:
     title: Закрыць %{poll_type} зараз?
     helptext: Вы ўпэўненыя, што хочаце закрыць гэты %{poll_type} раней і падзяліцца высновай?
@@ -2826,6 +2831,11 @@ be:
     quorum_more_than: Больш за
     quorum_vote_weight_placeholder_gt: Працэнт дапушчальнай вагі голасу (0–99)
     quorum_voters_placeholder_gt: Працэнт выбаршчыкаў з правам голасу (0–99)
+    issue_votes_to_new_group_members: Таксама выдаваць галасы тым, хто далучыцца да гэтай групы пазней
+    issue_votes_to_new_thread_members: Таксама выдаваць галасы тым, хто далучыцца да гэтай тэмы пазней
+    new_group_members_receive_votes: Новыя ўдзельнікі групы аўтаматычна атрымліваюць голас
+    new_thread_members_receive_votes: Новыя ўдзельнікі тэмы аўтаматычна атрымліваюць голас
+    no_delegates_in_group_hint: У гэтым шаблоне па змаўчанні выбраны дэлегаты, але ў гэтай групе пакуль няма ўдзельнікаў, пазначаных як дэлегаты.
   poll_proposal_form:
     start_header: Пачаць прапанову
     edit_header: Рэдагаваць прапанову

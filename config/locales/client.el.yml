@@ -2387,6 +2387,7 @@ el:
     legacy_vote_reasons_description: Οι λόγοι για τις ψήφους που δόθηκαν χρησιμοποιώντας την παλαιότερη μορφή ανώνυμης ψηφοφορίας εμφανίζονται ως απλό κείμενο
     anonymous_voting_participant_notice: Η ψηφοφορία είναι ανώνυμη. Δεν μπορείτε να ελέγξετε ή να αλλάξετε την ψήφο σας μετά την υποβολή της. Τα αποτελέσματα δεν είναι διαθέσιμα μέχρι να ολοκληρωθεί η ψηφοφορία.
     votes_have_different_weights: Οι ψήφοι σε αυτήν την δημοσκόπηση έχουν διαφορετική βαρύτητα, επομένως κάποιες μετράνε περισσότερο από άλλες.
+    no_voters_yet: Δεν έχουν προστεθεί ακόμη ψηφοφόροι σε αυτό το %{poll_type}.
   poll_common_collapsed:
     by_who: από %{name}
   poll_common_calendar_invite:
@@ -2986,6 +2987,10 @@ el:
     short_reason_can_be_helpful: Οι σύντομες αιτιολογήσεις ψήφου είναι πιο εύκολα κατανοητές. Μια συλλογή συνοπτικών αιτιολογήσεων αποτελεί εξαιρετική πηγή για τη λήψη μιας απόφασης.
     shuffle_options: Επιλογές τυχαίας αναπαραγωγής
     selected_people_only: Μόνο επιλεγμένα άτομα
+    voter_audience_group: Όλοι στην ομάδα
+    voter_audience_delegates: Αντιπρόσωποι
+    voter_audience_none: Μόνο επιλεγμένα άτομα
+    voter_audience_hint: Προεπιλεγμένο στη Διαχείριση ψηφοφόρων κατά την έναρξη δημοσκόπησης από αυτό το πρότυπο
   poll_common_form:
     quorum: Απαρτία
     participation_quorum: Απαρτία συμμετοχής
@@ -3144,6 +3149,11 @@ el:
     quorum_more_than: Πάνω από
     quorum_vote_weight_placeholder_gt: Ποσοστό επιλέξιμου βάρους ψήφου (0–99)
     quorum_voters_placeholder_gt: Ποσοστό επιλέξιμων ψηφοφόρων (0–99)
+    issue_votes_to_new_group_members: Δώστε ψήφο και σε άτομα που θα μπουν στην ομάδα αργότερα
+    issue_votes_to_new_thread_members: Δώστε ψήφο και σε άτομα που θα μπουν στο νήμα αργότερα
+    new_group_members_receive_votes: Τα νέα μέλη της ομάδας λαμβάνουν αυτόματα ψήφο
+    new_thread_members_receive_votes: Τα νέα μέλη του νήματος λαμβάνουν αυτόματα ψήφο
+    no_delegates_in_group_hint: Αυτό το πρότυπο έχει προεπιλογή τους αντιπροσώπους, αλλά κανένα μέλος της ομάδας δεν έχει οριστεί ακόμη ως αντιπρόσωπος.
   poll_receipts_page:
     participation_status_requires_min_votes: Αυτό δείχνει ποιος είχε δικαίωμα ψήφου. Το αν ψήφισε κάθε άτομο εμφανίζεται μόνο όταν έχουν ψηφίσει τουλάχιστον %{count} άτομα.
     see_votes_if_quorum_reached: Εάν η ψηφοφορία έχει ολοκληρωθεί και έχει επιτευχθεί απαρτία, θα δείτε ποιος ψήφισε.

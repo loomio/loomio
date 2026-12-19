@@ -192,8 +192,12 @@ export default class PollModel extends BaseModel {
     // Copy reusable configuration only; voting records, results, and lifecycle
     // timestamps belong to the source poll and must never become template data.
     const template = Records.pollTemplates.build();
-    const settings = AppConfig.templateSettings.poll_template.filter(name => name !== 'poll_options');
+    const settings = AppConfig.templateSettings.poll_template.filter(name => !['poll_options', 'voter_audience'].includes(name));
     const attrs = cloneDeep(pick(this, settings.map(camelCase)));
+    const sourceTemplate = this.pollTemplateKeyOrId() && Records.pollTemplates?.find?.(this.pollTemplateKeyOrId());
+    attrs.voterAudience = this.specifiedVotersOnly
+      ? (sourceTemplate?.voterAudience === 'delegates' ? 'delegates' : 'none')
+      : 'group';
     const topic = this.topic();
     Object.assign(attrs, pick(topic, ['allowComments', 'allowReactions', 'commentLengthMax', 'attachmentsAdminOnly']));
     attrs.tags = this.createdTopicItem().tags.slice();

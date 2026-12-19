@@ -2399,6 +2399,7 @@ da:
     legacy_vote_reasons_description: Begrundelser fra stemmer afgivet ved hjælp af det ældre anonyme afstemningsformat vises som almindelig tekst
     anonymous_voting_participant_notice: Afstemningen er anonym. Du kan ikke gennemgå eller ændre din stemme efter afgivelse. Resultaterne er ikke tilgængelige, før afstemningen er afsluttet.
     votes_have_different_weights: Stemmer i denne afstemning har forskellig vægt, så nogle tæller mere end andre.
+    no_voters_yet: Der er endnu ikke tilføjet nogen vælgere til denne %{poll_type}.
   poll_common_collapsed:
     by_who: af %{name}
   poll_common_calendar_invite:
@@ -2998,6 +2999,10 @@ da:
     short_reason_can_be_helpful: Korte begrundelser for stemmeafgivning er lettere at forstå. En samling af præcise begrundelser er en god ressource til at træffe en beslutning.
     shuffle_options: Blandingsmuligheder
     selected_people_only: Kun udvalgte personer
+    voter_audience_group: Alle i gruppen
+    voter_audience_delegates: Delegerede
+    voter_audience_none: Kun valgte personer
+    voter_audience_hint: Forvalgt i Administrer vælgere, når en afstemning startes fra denne skabelon
   poll_common_form:
     quorum: Kvorum
     participation_quorum: Deltagelsesquorum
@@ -3156,6 +3161,11 @@ da:
     quorum_more_than: Mere end
     quorum_vote_weight_placeholder_gt: Procentdel af stemmeberettiget stemmevægt (0–99)
     quorum_voters_placeholder_gt: Procentdel af stemmeberettigede vælgere (0–99)
+    issue_votes_to_new_group_members: Giv også stemmer til personer, der slutter sig til denne gruppe senere
+    issue_votes_to_new_thread_members: Giv også stemmer til personer, der slutter sig til denne tråd senere
+    new_group_members_receive_votes: Nye gruppemedlemmer får automatisk en stemme
+    new_thread_members_receive_votes: Nye trådmedlemmer får automatisk en stemme
+    no_delegates_in_group_hint: Denne skabelon har delegerede som standard, men ingen medlemmer i denne gruppe er markeret som delegerede endnu.
   poll_receipts_page:
     participation_status_requires_min_votes: Dette viser, hvem der var stemmeberettigede. Om hver person stemte, vises kun, når mindst %{count} personer har stemt.
     see_votes_if_quorum_reached: Hvis afstemningen er afsluttet, og kvorum er nået, kan du se, hvem der stemte

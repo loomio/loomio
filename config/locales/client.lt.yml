@@ -2781,6 +2781,7 @@ lt:
     voting_opens_at: Balsavimas (%{poll_type}) prasidės %{time}
     for_this_proposal_to_pass: 'Kad šis pasiūlymas būtų priimtas:'
     for_this_poll_type_to_be_valid: 'Kad %{poll_type} galiotų:'
+    no_voters_yet: Balsuotojų dar nepridėta (%{poll_type}).
   poll_common_collapsed:
     by_who: sukūrė %{name}
   poll_common_calendar_invite:
@@ -2835,6 +2836,10 @@ lt:
     hide_results_until_closed:
       title: Slėpti rezultatus iki uždarymo
       helptext_on: Nerodyti, kaip žmonės balsavo, kol apklausa neuždaryta
+    voter_audience_group: Visi grupėje
+    voter_audience_delegates: Delegatai
+    voter_audience_none: Tik pasirinkti žmonės
+    voter_audience_hint: Iš anksto pažymėta skiltyje „Tvarkyti balsuotojus“ pradedant apklausą iš šio šablono
   poll_common_close_form:
     title: Uždaryti %{poll_type} dabar?
     helptext: Ar tikrai nori uždaryti %{poll_type} anksčiau ir pasidalinti išvada?
@@ -3089,6 +3094,11 @@ lt:
     quorum_more_than: Daugiau nei
     quorum_vote_weight_placeholder_gt: Teisę balsuoti turinčių balsų svorio procentas (0–99)
     quorum_voters_placeholder_gt: Teisę balsuoti turinčių balsuotojų procentas (0–99)
+    issue_votes_to_new_group_members: Suteikti balsus ir vėliau prie šios grupės prisijungusiems žmonėms
+    issue_votes_to_new_thread_members: Suteikti balsus ir vėliau prie šios gijos prisijungusiems žmonėms
+    new_group_members_receive_votes: Nauji grupės nariai automatiškai gauna balsą
+    new_thread_members_receive_votes: Nauji gijos nariai automatiškai gauna balsą
+    no_delegates_in_group_hint: Šiame šablone numatytieji balsuotojai yra delegatai, bet nė vienas šios grupės narys dar nėra pažymėtas kaip delegatas.
   poll_proposal_form:
     start_header: Pradėti pasiūlymą
     edit_header: Redaguoti pasiūlymą

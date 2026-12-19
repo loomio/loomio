@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.2].define(version: 2026_12_19_100000) do
+ActiveRecord::Schema[8.2].define(version: 2026_12_19_170000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -808,12 +808,14 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_100000) do
     t.boolean "weighted_voting", default: false, null: false
     t.boolean "attachments_admin_only", default: false, null: false
     t.string "quorum_operator", default: "gte", null: false
+    t.string "voter_audience", default: "group", null: false
     t.index ["discarded_at"], name: "index_poll_templates_on_discarded_at"
     t.index ["discarded_by"], name: "index_poll_templates_on_discarded_by"
     t.index ["hidden_at"], name: "index_poll_templates_on_hidden_at"
     t.index ["hider_id"], name: "index_poll_templates_on_hider_id"
     t.check_constraint "quorum_operator::text = ANY (ARRAY['gte'::character varying::text, 'gt'::character varying::text])", name: "poll_templates_quorum_operator"
     t.check_constraint "quorum_pct IS NULL OR quorum_operator::text <> 'gt'::text OR quorum_pct < 100", name: "poll_templates_quorum_gt_below_100"
+    t.check_constraint "voter_audience::text = ANY (ARRAY['group'::character varying::text, 'delegates'::character varying::text, 'none'::character varying::text])", name: "poll_templates_voter_audience"
   end
 
   create_table "polls", id: :serial, force: :cascade do |t|
