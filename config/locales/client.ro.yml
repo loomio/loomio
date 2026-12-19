@@ -3123,6 +3123,7 @@ ro:
     quorum_more_than: Mai mult de
     quorum_vote_weight_placeholder_gt: Procent din ponderea voturilor eligibile (0–99)
     quorum_voters_placeholder_gt: Procent din alegătorii eligibili (0–99)
+    anonymous_weighted_voting_note: Cu vot anonim, rezultatele arată doar totalurile ponderate, iar ponderile voturilor se blochează când începe votul. Ponderile distincte sau mari pot totuși dezvălui cum au votat unele persoane.
   poll_receipts_page:
     participation_status_requires_min_votes: Aceasta arată cine a avut drept de vot. Informația despre participarea fiecărei persoane este afișată numai după ce au votat cel puțin %{count} persoane.
     see_votes_if_quorum_reached: Dacă votarea s-a închis și s-a atins cvorumul, veți vedea cine a votat.

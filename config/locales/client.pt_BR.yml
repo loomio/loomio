@@ -3168,6 +3168,7 @@ pt_BR:
     quorum_more_than: Mais de
     quorum_vote_weight_placeholder_gt: Porcentagem do peso dos votos elegíveis (0–99)
     quorum_voters_placeholder_gt: Porcentagem de eleitores elegíveis (0–99)
+    anonymous_weighted_voting_note: Com votação anônima, os resultados mostram apenas os totais ponderados e os pesos dos votos são bloqueados quando a votação abre. Pesos distintos ou altos ainda podem revelar como algumas pessoas votaram.
   poll_receipts_page:
     participation_status_requires_min_votes: Isso mostra quem tinha direito a voto. A informação sobre se cada pessoa votou só é exibida quando pelo menos %{count} pessoas tiverem votado.
     see_votes_if_quorum_reached: Se a votação for encerrada e o quórum for atingido, você verá quem votou.

@@ -3122,6 +3122,7 @@ ja:
     quorum_more_than: を超える
     quorum_vote_weight_placeholder_gt: 投票可能な票の重みの割合（0〜99）
     quorum_voters_placeholder_gt: 投票可能な投票者の割合（0〜99）
+    anonymous_weighted_voting_note: 匿名投票では、結果には重み付きの合計のみが表示され、投票開始後は票の重みが固定されます。他と異なる重みや大きな重みがあると、一部の人の投票内容が分かる場合があります。
   poll_receipts_page:
     participation_status_requires_min_votes: 投票資格があった人を表示します。各人が投票したかどうかは、少なくとも%{count}人が投票した場合にのみ表示されます。
     see_votes_if_quorum_reached: 投票が終了し、定足数に達した場合は、誰が投票したかが表示されます。

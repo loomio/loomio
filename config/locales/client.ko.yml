@@ -2787,6 +2787,7 @@ ko:
     quorum_more_than: 초과
     quorum_vote_weight_placeholder_gt: 자격 있는 투표 가중치 비율 (0–99)
     quorum_voters_placeholder_gt: 자격 있는 투표자 비율 (0–99)
+    anonymous_weighted_voting_note: 익명 투표에서는 결과에 가중 합계만 표시되며, 투표가 시작되면 투표 가중치가 고정됩니다. 고유하거나 큰 가중치는 일부 투표자가 어떻게 투표했는지 드러낼 수 있습니다.
   poll_common_action_panel:
     votes_have_different_weights: 이 투표는 표마다 가중치가 달라 일부 표가 더 크게 반영됩니다.
     from_the_group: 그룹 제공

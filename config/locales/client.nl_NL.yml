@@ -3150,6 +3150,7 @@ nl_NL:
     quorum_more_than: Meer dan
     quorum_vote_weight_placeholder_gt: Percentage van het stemgerechtigde stemgewicht (0–99)
     quorum_voters_placeholder_gt: Percentage van de stemgerechtigde kiezers (0–99)
+    anonymous_weighted_voting_note: Bij anoniem stemmen toont het resultaat alleen gewogen totalen en staan stemgewichten vast zodra het stemmen begint. Afwijkende of grote stemgewichten kunnen nog steeds onthullen hoe sommige mensen hebben gestemd.
   poll_receipts_page:
     participation_status_requires_min_votes: Dit laat zien wie stemgerechtigd was. Of elke persoon heeft gestemd, wordt alleen getoond wanneer minstens %{count} mensen hebben gestemd.
     see_votes_if_quorum_reached: Als de stemming is gesloten en het quorum is bereikt, ziet u wie er gestemd heeft.

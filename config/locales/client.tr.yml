@@ -3120,6 +3120,7 @@ tr:
     quorum_more_than: Daha fazla
     quorum_vote_weight_placeholder_gt: Uygun oy ağırlığı yüzdesi (0–99)
     quorum_voters_placeholder_gt: Uygun seçmen yüzdesi (0–99)
+    anonymous_weighted_voting_note: Anonim oylamada sonuçlar yalnızca ağırlıklı toplamları gösterir ve oylama açıldığında oy ağırlıkları kilitlenir. Farklı veya yüksek ağırlıklar yine de bazı kişilerin nasıl oy verdiğini ortaya çıkarabilir.
   poll_receipts_page:
     participation_status_requires_min_votes: Bu, kimlerin oy kullanma hakkına sahip olduğunu gösterir. Her kişinin oy kullanıp kullanmadığı yalnızca en az %{count} kişi oy verdiğinde gösterilir.
     see_votes_if_quorum_reached: Oylama sona ermiş ve yeter sayı sağlanmışsa, kimin oy kullandığını göreceksiniz.

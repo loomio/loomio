@@ -3134,6 +3134,7 @@ hu:
     quorum_more_than: Több mint
     quorum_vote_weight_placeholder_gt: A jogosult szavazati súly százaléka (0–99)
     quorum_voters_placeholder_gt: A jogosult szavazók százaléka (0–99)
+    anonymous_weighted_voting_note: Névtelen szavazásnál az eredmények csak a súlyozott összesítéseket mutatják, a szavazati súlyok pedig a szavazás megnyitásakor rögzülnek. Az egyedi vagy nagy súlyok így is felfedhetik, hogyan szavaztak egyesek.
   poll_receipts_page:
     participation_status_requires_min_votes: Ez megmutatja, hogy ki volt jogosult szavazni. Az, hogy egyes személyek szavaztak-e, csak akkor jelenik meg, ha legalább %{count} ember szavazott.
     see_votes_if_quorum_reached: Ha a szavazás lezárult és létrejött a határozatképző létszám, akkor láthatja, hogy kik szavaztak.

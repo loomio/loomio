@@ -2772,6 +2772,7 @@ zh_CN:
     quorum_more_than: 超过
     quorum_vote_weight_placeholder_gt: 符合条件的投票权重百分比（0–99）
     quorum_voters_placeholder_gt: 符合条件的投票者百分比（0–99）
+    anonymous_weighted_voting_note: 匿名投票时，结果仅显示加权总计，且投票开始后投票权重将被锁定。独特或较大的权重仍可能暴露部分人的投票情况。
   poll_proposal_form:
     start_header: 开始提案
     edit_header: 编辑提案

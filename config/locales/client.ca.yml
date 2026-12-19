@@ -3150,6 +3150,7 @@ ca:
     quorum_more_than: Més de
     quorum_vote_weight_placeholder_gt: Percentatge del pes del vot amb dret a vot (0–99)
     quorum_voters_placeholder_gt: Percentatge de votants amb dret a vot (0–99)
+    anonymous_weighted_voting_note: Amb la votació anònima, els resultats només mostren els totals ponderats i els pesos dels vots es bloquegen quan s'obre la votació. Els pesos diferents o grans encara poden revelar com han votat algunes persones.
   poll_receipts_page:
     participation_status_requires_min_votes: Això mostra qui tenia dret a votar. Només es mostra si cada persona ha votat quan almenys %{count} persones han votat.
     see_votes_if_quorum_reached: Si la votació s'ha tancat i s'ha arribat al quòrum, veureu qui ha votat.

@@ -3068,6 +3068,7 @@ lv:
     quorum_more_than: Vairāk nekā
     quorum_vote_weight_placeholder_gt: Procenti no balsstiesīgā balss svara (0–99)
     quorum_voters_placeholder_gt: Procenti no balsstiesīgajiem balsotājiem (0–99)
+    anonymous_weighted_voting_note: Ar anonīmo balsošanu rezultāti rāda tikai svērtās kopsummas, un balss svari tiek bloķēti, tiklīdz sākas balsošana. Atšķirīgi vai lieli svari tik un tā var atklāt, kā daži cilvēki balsoja.
   poll_proposal_form:
     start_header: Sākt priekšlikumu
     edit_header: Rediģēt priekšlikumu

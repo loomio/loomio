@@ -3131,6 +3131,7 @@ sv:
     quorum_more_than: Mer än
     quorum_vote_weight_placeholder_gt: Procent av de röstberättigades röstvikt (0–99)
     quorum_voters_placeholder_gt: Procent av de röstberättigade (0–99)
+    anonymous_weighted_voting_note: Vid anonym röstning visar resultatet bara viktade summor och röstvikterna låses när röstningen öppnar. Unika eller stora vikter kan ändå avslöja hur vissa röstade.
   poll_receipts_page:
     participation_status_requires_min_votes: Detta visar vilka som var röstberättigade. Om varje person har röstat visas endast när minst %{count} personer har röstat.
     see_votes_if_quorum_reached: Om omröstningen har avslutats och beslutsmässighet uppnåtts ser du vem som avgav en röst.

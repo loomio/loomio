@@ -3068,6 +3068,7 @@ et:
     quorum_more_than: Üle
     quorum_vote_weight_placeholder_gt: Protsent hääleõiguslikust hääle kaalust (0–99)
     quorum_voters_placeholder_gt: Protsent hääleõiguslikest hääletajatest (0–99)
+    anonymous_weighted_voting_note: Anonüümse hääletamise korral kuvatakse tulemustes ainult kaalutud kogusummad ja hääle kaalud lukustuvad hääletuse avamisel. Eristuvad või suured kaalud võivad siiski paljastada, kuidas mõned inimesed hääletasid.
   poll_proposal_form:
     start_header: Alusta ettepanekut
     edit_header: Muuda ettepanekut
