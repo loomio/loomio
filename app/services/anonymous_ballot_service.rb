@@ -12,7 +12,13 @@ class AnonymousBallotService
       voter.lock!
       raise CanCan::AccessDenied if voter.ballot_submitted?
 
-      anonymous_ballot.save!
+      if poll.anonymous_weighted?
+        raise ActiveRecord::RecordInvalid.new(anonymous_ballot) unless anonymous_ballot.valid?
+
+        record_weighted_tally!(poll: poll, anonymous_ballot: anonymous_ballot, weight: voter.weight)
+      else
+        anonymous_ballot.save!
+      end
       voter.update_columns(ballot_submitted: true)
       poll.update_counts!
     end
@@ -20,4 +26,23 @@ class AnonymousBallotService
     EventBus.broadcast("vote_cast", poll.group, poll)
     anonymous_ballot
   end
+
+  # Fold a weighted anonymous ballot straight into per-option tallies so no
+  # individual ballot row or unweighted headcount is ever written to the database.
+  def self.record_weighted_tally!(poll:, anonymous_ballot:, weight:)
+    if anonymous_ballot.none_of_the_above?
+      Poll.where(id: poll.id).update_all(
+        [ "vote_weight_none_of_the_above = vote_weight_none_of_the_above + ?", BigDecimal(weight.to_s) ]
+      )
+      poll.reload
+      return
+    end
+
+    AnonymousOptionTally.record_choices!(
+      poll: poll,
+      choices: anonymous_ballot.anonymous_ballot_choices,
+      weight: weight
+    )
+  end
+  private_class_method :record_weighted_tally!
 end

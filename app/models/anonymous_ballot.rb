@@ -8,6 +8,7 @@ class AnonymousBallot < ApplicationRecord
 
   accepts_nested_attributes_for :anonymous_ballot_choices
 
+  before_create { throw(:abort) if poll&.weighted_voting? }
   before_update { throw(:abort) }
   before_destroy { throw(:abort) }
 

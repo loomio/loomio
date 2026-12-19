@@ -60,6 +60,7 @@ class GroupExportService
     exportable_poll_options
     exportable_anonymous_ballots
     exportable_anonymous_ballot_choices
+    exportable_anonymous_option_tallies
     exportable_anonymous_poll_voters
     exportable_legacy_anonymous_vote_reasons
     exportable_outcomes
@@ -134,6 +135,7 @@ class GroupExportService
     poll_options: {
       stance_choices: %w[poll_option_id],
       anonymous_ballot_choices: %w[poll_option_id],
+      anonymous_option_tallies: %w[poll_option_id],
       topic_items: %w[itemable]
     },
     anonymous_ballots: {
@@ -153,6 +155,7 @@ class GroupExportService
     },
     polls: {
       anonymous_ballots: %w[poll_id],
+      anonymous_option_tallies: %w[poll_id],
       anonymous_poll_voters: %w[poll_id],
       comments: %w[parent],
       topics: %w[topicable],
@@ -235,6 +238,7 @@ class GroupExportService
       PollOption.where(poll_id: polls.select(:id)),
       anonymous_ballots,
       AnonymousBallotChoice.where(anonymous_ballot_id: anonymous_ballots.select(:id)),
+      AnonymousOptionTally.where(poll_id: polls.select(:id)),
       AnonymousPollVoter.where(poll_id: polls.select(:id)),
       LegacyAnonymousVoteReason.where(anonymous_ballot_id: anonymous_ballots.select(:id)),
       outcomes,

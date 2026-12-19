@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.2].define(version: 2026_12_19_000000) do
+ActiveRecord::Schema[8.2].define(version: 2026_12_19_160000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -86,6 +86,17 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_000000) do
     t.index ["poll_id"], name: "index_anonymous_ballots_on_poll_id"
   end
 
+  create_table "anonymous_option_tallies", force: :cascade do |t|
+    t.bigint "poll_id", null: false
+    t.bigint "poll_option_id", null: false
+    t.decimal "total_score", precision: 30, scale: 3, default: "0.0", null: false
+    t.decimal "vote_weight", precision: 30, scale: 3, default: "0.0", null: false
+    t.index ["poll_id"], name: "index_anonymous_option_tallies_on_poll_id"
+    t.index ["poll_option_id"], name: "index_anonymous_option_tallies_on_poll_option_id", unique: true
+    t.check_constraint "total_score >= 0::numeric", name: "anonymous_option_tallies_total_score_nonnegative"
+    t.check_constraint "vote_weight >= 0::numeric", name: "anonymous_option_tallies_vote_weight_nonnegative"
+  end
+
   create_table "anonymous_poll_voters", force: :cascade do |t|
     t.boolean "ballot_submitted", default: false, null: false
     t.boolean "group_member", default: false
@@ -93,10 +104,12 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_000000) do
     t.bigint "inviter_id"
     t.bigint "poll_id", null: false
     t.bigint "voter_id", null: false
+    t.decimal "weight", precision: 12, scale: 3, default: "1.0", null: false
     t.index ["inviter_id"], name: "index_anonymous_poll_voters_on_inviter_id"
     t.index ["poll_id", "voter_id"], name: "index_anonymous_poll_voters_on_poll_id_and_voter_id", unique: true
     t.index ["poll_id"], name: "index_anonymous_poll_voters_on_poll_id"
     t.index ["voter_id"], name: "index_anonymous_poll_voters_on_voter_id"
+    t.check_constraint "weight >= 0::numeric", name: "anonymous_poll_voters_weight_nonnegative"
   end
 
   create_table "bookmarks", force: :cascade do |t|
@@ -876,6 +889,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_000000) do
     t.integer "calendar_sequence", default: 0, null: false
     t.bigint "source_outcome_id"
     t.string "quorum_operator", default: "gte", null: false
+    t.decimal "vote_weight_none_of_the_above", precision: 30, scale: 3, default: "0.0", null: false
     t.index ["author_id"], name: "index_polls_on_author_id"
     t.index ["calendar_uid"], name: "index_polls_on_calendar_uid", unique: true
     t.index ["closed_at", "closing_at"], name: "index_polls_on_closed_at_and_closing_at"
@@ -889,6 +903,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_000000) do
     t.index ["topic_id"], name: "index_polls_on_topic_id"
     t.check_constraint "quorum_operator::text = ANY (ARRAY['gte'::character varying, 'gt'::character varying]::text[])", name: "polls_quorum_operator"
     t.check_constraint "quorum_pct IS NULL OR quorum_operator::text <> 'gt'::text OR quorum_pct < 100", name: "polls_quorum_gt_below_100"
+    t.check_constraint "vote_weight_none_of_the_above >= 0::numeric", name: "polls_vote_weight_none_of_the_above_nonnegative"
   end
 
   create_table "push_subscriptions", force: :cascade do |t|
@@ -1482,6 +1497,8 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_000000) do
   add_foreign_key "anonymous_ballot_choices", "anonymous_ballots"
   add_foreign_key "anonymous_ballot_choices", "poll_options"
   add_foreign_key "anonymous_ballots", "polls"
+  add_foreign_key "anonymous_option_tallies", "poll_options"
+  add_foreign_key "anonymous_option_tallies", "polls"
   add_foreign_key "anonymous_poll_voters", "polls"
   add_foreign_key "anonymous_poll_voters", "users", column: "inviter_id"
   add_foreign_key "anonymous_poll_voters", "users", column: "voter_id"

@@ -12,12 +12,12 @@ class Views::NotificationMailer::Poll::Rules < Views::ApplicationMailer::Compone
     h3 { plain t('poll_common_action_panel.for_this_poll_type_to_be_valid', poll_type: t("poll_types.#{@poll.poll_type}")) }
     ul do
       if @poll.quorum_pct
-        met = @poll.quorum_reached?
-        li { plain "#{met ? '✓' : '✗'} #{t(@poll.quorum_requirement_key, pct: @poll.quorum_pct)}" }
+        text = t(@poll.quorum_requirement_key, pct: @poll.quorum_pct)
+        li { plain(@poll.participation_visible? ? "#{@poll.quorum_reached? ? '✓' : '✗'} #{text}" : text) }
       end
       @poll.results.select { |r| r['test_operator'] }.each do |option|
-        met = option['test_result']
-        li { plain "#{met ? '✓' : '✗'} #{t(option['test_requirement_key'], percent: option['test_percent'], name: option['name'])}" }
+        text = t(option['test_requirement_key'], percent: option['test_percent'], name: option['name'])
+        li { plain(@poll.results_available? ? "#{option['test_result'] ? '✓' : '✗'} #{text}" : text) }
       end
     end
   end

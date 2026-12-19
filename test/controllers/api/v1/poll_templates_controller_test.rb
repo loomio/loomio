@@ -180,16 +180,34 @@ class Api::V1::PollTemplatesControllerTest < ActionController::TestCase
     assert_equal true, JSON.parse(response.body).fetch('poll_templates').first.fetch('weighted_voting')
   end
 
-  test "create rejects weighted voting with anonymous voting" do
+  test "create allows weighted voting with anonymous voting on additive poll types and rejects it on STV" do
     sign_in @admin
 
-    assert_no_difference 'PollTemplate.count' do
+    assert_difference 'PollTemplate.count', 1 do
       post :create, params: {
         poll_template: {
           group_id: @group.id,
           process_name: "Secret board vote",
           process_subtitle: "Anonymous",
           poll_type: "proposal",
+          default_duration_in_days: 5,
+          anonymous: true,
+          weighted_voting: true
+        }
+      }
+    end
+
+    assert_response :success
+    assert PollTemplate.last.anonymous?
+    assert PollTemplate.last.weighted_voting?
+
+    assert_no_difference 'PollTemplate.count' do
+      post :create, params: {
+        poll_template: {
+          group_id: @group.id,
+          process_name: "Weighted STV",
+          process_subtitle: "STV",
+          poll_type: "stv",
           default_duration_in_days: 5,
           anonymous: true,
           weighted_voting: true

@@ -223,6 +223,7 @@ module PurgeService
     ballot_ids = ballots.select(:id)
     AnonymousBallotChoice.where(anonymous_ballot_id: ballot_ids).delete_all
     LegacyAnonymousVoteReason.where(anonymous_ballot_id: ballot_ids).delete_all
+    AnonymousOptionTally.where(poll_id: poll_ids).delete_all
     ballots.delete_all
   end
 

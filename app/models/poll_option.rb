@@ -8,6 +8,7 @@ class PollOption < ApplicationRecord
   has_many :stance_choices, dependent: :destroy
   has_many :stances, -> { where("stances.revoked_at IS NULL") }, through: :stance_choices
   has_many :anonymous_ballot_choices, dependent: :restrict_with_error
+  has_one :anonymous_option_tally, dependent: :restrict_with_error
 
   validates :test_operator, inclusion: { in: [ 'gte', 'lte' ] }, allow_nil: true
   normalizes :test_percent, with: ->(v) { v.nil? ? nil : [ [ v, 0 ].max, 100 ].min }
@@ -17,6 +18,17 @@ class PollOption < ApplicationRecord
   delegate :content_locale, to: :poll
 
   def update_counts!
+    if poll.anonymous_weighted?
+      tally = anonymous_option_tally
+      return update_columns(
+        scores_by_voter: {},
+        total_score: tally&.total_score || 0,
+        unweighted_score: 0,
+        vote_count: 0,
+        vote_weight: tally&.vote_weight || 0
+      )
+    end
+
     if poll.anonymous?
       choices = anonymous_ballot_choices
       score_total = choices.sum(:score)
@@ -107,7 +119,7 @@ class PollOption < ApplicationRecord
   private
 
   def cannot_change_after_anonymous_ballot
-    return unless poll.anonymous? && poll.anonymous_ballots.exists?
+    return unless poll.anonymous? && poll.anonymous_votes_cast?
     return unless changes_to_save.except("updated_at").any?
 
     errors.add(:base, :anonymous_ballot_configuration_frozen)

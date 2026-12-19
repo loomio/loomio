@@ -45,7 +45,8 @@ const someRecipients = computed(() => poll.recipientAudience ||
   poll.recipientUserIds.length ||
   poll.recipientEmails.length ||
   poll.recipientChatbotIds.length);
-const canManageWeights = computed(() => poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
+const canManageWeights = computed(() => !poll.anonymous && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
+const showReadOnlyWeights = computed(() => poll.anonymous && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
 const canRemoveVoters = computed(() => !poll.anonymous && poll.adminsInclude(Session.user()));
 const canUseMemberWeights = computed(() => Boolean(poll.groupId));
 const totalPages = computed(() => Math.max(1, Math.ceil(voterTotal.value / limit)));
@@ -89,6 +90,8 @@ const fetchStances = debounce(() => {
     isTopicAdmin.value = toHash(data.meta.topic_admin_ids);
     if (canManageWeights.value) {
       Object.assign(stanceIdsByUserId.value, data.meta.stance_ids_by_user_id);
+      Object.assign(weightsByUserId.value, data.meta.weights_by_user_id);
+    } else if (showReadOnlyWeights.value && data.meta.weights_by_user_id) {
       Object.assign(weightsByUserId.value, data.meta.weights_by_user_id);
     }
     userIds.value = map(data.users, 'id');
@@ -267,6 +270,8 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
           :aria-label="t('poll_common_form.edit_vote_weight_for', {name: user.nameOrEmail(), weight: weightsByUserId[user.id]})"
           @click="openWeightDialog(user)")
           span {{ weightsByUserId[user.id] }}
+        span.poll-members-form__weight-readonly.text-body-medium.text-medium-emphasis.mr-2(
+          v-else-if="showReadOnlyWeights && weightsByUserId[user.id] != null") {{ weightsByUserId[user.id] }}
         v-btn.poll-members-form__remove(
           v-if="canRemoveVoters"
           variant="text"
