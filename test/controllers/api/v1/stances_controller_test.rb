@@ -12,7 +12,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       topic_id: @discussion.topic.id,
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
   end
 
@@ -353,7 +353,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       author: @admin,
       weighted_voting: true,
       poll_option_names: ['Agree', 'Disagree'],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     )
     public_stance = Stance.create!(poll: public_poll, participant: @user, weight: 2)
     get :index, params: {poll_id: public_poll.id}
@@ -397,7 +397,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
     existing = @poll.stances.latest.find_by!(participant: participant).id
     pending = [topics(:discussion_topic), topics(:direct_topic)].map do |topic|
       poll = Poll.create!(title: "Pending vote", poll_type: "proposal", topic: topic, author: @admin,
-                          specified_voters_only: true, opened_at: Time.current, closing_at: 1.day.from_now,
+                          specified_voters_only: true, opened_at: Time.current, opening_at: Time.current, closing_at: 1.day.from_now,
                           poll_option_names: %w[Agree Disagree])
       Stance.create!(poll: poll, participant: other, reason: "Another participant's private draft")
       Stance.create!(poll: poll, participant: participant)
@@ -529,7 +529,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       topic: discussions(:public_discussion).topic,
       author: @admin,
       poll_option_names: ['Agree', 'Disagree'],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     )
     public_viewer = users(:alien)
     assert public_viewer.ability.can?(:show, public_poll)
@@ -555,7 +555,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @group.id,
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: @user)
     source_stance = source_poll.stances.find_by!(participant_id: @user.id)
 
@@ -586,7 +586,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: target_group.id,
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: owner)
 
     sign_in @user
@@ -991,7 +991,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @group.id,
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     sign_in @user
     stance = @poll.stances.find_by!(participant_id: @user.id)
@@ -1021,7 +1021,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       anonymous: true,
       weighted_voting: true,
       poll_option_names: %w[Agree Disagree],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     sign_in @admin
 
@@ -1046,7 +1046,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
         group_id: @group.id,
         anonymous: true,
         poll_option_names: ["Agree", "Disagree"],
-        closing_at: 5.days.from_now
+        opening_at: Time.current, closing_at: 5.days.from_now
       },
       actor: @admin
     )

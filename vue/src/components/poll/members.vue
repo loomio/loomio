@@ -5,6 +5,7 @@ import { map, debounce } from 'lodash-es';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
 import Flash from '@/shared/services/flash';
+import EventBus from '@/shared/services/event_bus';
 import RecipientsAutocomplete from '@/components/common/recipients_autocomplete';
 import StanceService from '@/shared/services/stance_service';
 import { voteWeightValid } from '@/shared/helpers/vote_weight';
@@ -53,6 +54,7 @@ const page = ref(1);
 let fetchSequence = 0;
 
 const isScheduled = computed(() => poll.isScheduled());
+const isUnopened = computed(() => !poll.openedAt && !poll.closedAt);
 const someRecipients = computed(() => poll.recipientAudience ||
   poll.recipientUserIds.length ||
   poll.recipientEmails.length ||
@@ -69,7 +71,7 @@ const selectedPollHomeAudience = computed(() => {
 });
 const canManageWeights = computed(() => (!poll.anonymous || !poll.openedAt) && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
 const showReadOnlyWeights = computed(() => poll.anonymous && !!poll.openedAt && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
-const canRemoveVoters = computed(() => !poll.anonymous && poll.adminsInclude(Session.user()));
+const canRemoveVoters = computed(() => (!poll.anonymous || !poll.openedAt) && !poll.closedAt && poll.adminsInclude(Session.user()));
 const canEditPollSettings = computed(() => !poll.closedAt && (poll.adminsInclude(Session.user()) || poll.authorId === Session.user().id));
 const canUseMemberWeights = computed(() => Boolean(poll.groupId));
 const totalPages = computed(() => Math.max(1, Math.ceil(voterTotal.value / limit)));
@@ -152,10 +154,14 @@ function saveWeight() {
   if (weightsSaving.value || !voteWeightValid(weightValue.value)) return;
   const user = weightUser.value;
   weightsSaving.value = true;
-  Records.remote.patch(`stances/${stanceIdsByUserId.value[user.id]}/set_weight`, {weight: weightValue.value}).then(data => {
-    weightsByUserId.value[user.id] = data.stances[0].weight;
-    return Records.polls.remote.fetchById(poll.id);
-  }).then(() => {
+  const request = poll.anonymous
+    ? Records.remote.patch(`polls/${poll.id}/set_voter_weight`, {voter_id: user.id, weight: weightValue.value}).then(data => {
+        weightsByUserId.value[user.id] = data.weight;
+      })
+    : Records.remote.patch(`stances/${stanceIdsByUserId.value[user.id]}/set_weight`, {weight: weightValue.value}).then(data => {
+        weightsByUserId.value[user.id] = data.stances[0].weight;
+      });
+  request.then(() => Records.polls.remote.fetchById(poll.id)).then(() => {
     weightDialog.value = false;
     Flash.success('poll_common_form.vote_weights_updated');
   }).catch(error => {
@@ -293,6 +299,16 @@ function setNotifyOnOpen(enabled) {
   });
 }
 
+function clearPendingRecipients() {
+  noDelegatesHint.value = false;
+  initialRecipients.value = [];
+  poll.recipientAudience = null;
+  poll.recipientUserIds = [];
+  poll.recipientEmails = [];
+  poll.recipientChatbotIds = [];
+  nextTick(() => { reset.value = !reset.value; });
+}
+
 function inviteRecipients() {
   saving.value = true;
   const enableAutoIssue = selectedPollHomeAudience.value && issueVotesToNewMembers.value && poll.specifiedVotersOnly;
@@ -305,15 +321,12 @@ function inviteRecipients() {
     include_actor: true,
     recipient_message: message.value,
     exclude_members: true,
-    notify_recipients: !isScheduled.value && poll.notifyRecipients,
+    notify_recipients: !isUnopened.value && poll.notifyRecipients,
     issue_votes_to_new_members: enableAutoIssue
   };
-  if (isScheduled.value) {
-    payload.notify_on_open = poll.notifyOnOpen;
-  }
-  Records.remote.post('announcements', payload).then(data => {
+  return Records.remote.post('announcements', payload).then(data => {
     const count = (data.stances || data.users || []).length;
-    if (!isScheduled.value && poll.notifyRecipients) {
+    if (!isUnopened.value && poll.notifyRecipients) {
       Flash.success('announcement.flash.success', { count });
     } else {
       Flash.success('poll_common_form.count_voters_added', { count });
@@ -322,17 +335,11 @@ function inviteRecipients() {
       poll.specifiedVotersOnly = false;
       showAutoIssueControl.value = true;
     }
-    noDelegatesHint.value = false;
-    initialRecipients.value = [];
-    poll.recipientAudience = null;
-    poll.recipientUserIds = [];
-    poll.recipientEmails = [];
-    poll.recipientChatbotIds = [];
-    nextTick(() => { reset.value = !reset.value; });
-    if (Records.polls?.remote?.fetchById) {
-      Records.polls.remote.fetchById(poll.id).catch(() => {});
-    }
-    fetchStances();
+    clearPendingRecipients();
+    const refresh = Records.polls?.remote?.fetchById
+      ? Records.polls.remote.fetchById(poll.id).catch(() => {})
+      : Promise.resolve();
+    return refresh.then(() => fetchStances());
   }).catch(error => {
     Flash.fromServer(error.flash || error);
   }).finally(() => {
@@ -341,14 +348,17 @@ function inviteRecipients() {
 }
 
 onMounted(() => {
-  poll.notifyRecipients = !poll.isScheduled();
+  poll.notifyRecipients = !isUnopened.value;
   loadInitialAudience();
   fetchStances();
 });
 </script>
 
 <template lang="pug">
-v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max-height: 90vh; display: flex; flex-direction: column; overflow-y: auto")
+v-card.poll-members-form(
+  :title="t('poll_common_form.manage_voters')"
+  style="max-height: 90vh; display: flex; flex-direction: column; overflow-y: auto"
+)
   template(v-slot:append)
     help-btn.text-medium-emphasis.mr-2(path="en/user_manual/polls/manage_voters#invite-people-to-vote" variant="text")
     dismiss-modal-button
@@ -368,6 +378,7 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
       preserveSearchOnBlur
       @update:search="newQuery"
       includeActor
+      :without-notification="isUnopened"
       :excludeMembers="true")
     v-checkbox.poll-members-form__issue-to-new-members.mt-1(
       v-if="!poll.closedAt && someRecipients && selectedPollHomeAudience && poll.specifiedVotersOnly"
@@ -376,59 +387,41 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
       density="compact"
       hide-details
     )
-    .mt-2(v-if="!poll.closedAt && someRecipients")
-      v-checkbox.poll-members-form__notify-on-open(
-        v-if="isScheduled"
-        :label="t('poll_common_form.notify_voters_when_voting_opens', {poll_type: poll.translatedPollType()})"
-        v-model="poll.notifyOnOpen"
+    .mt-2(v-if="!poll.closedAt && someRecipients && !isUnopened")
+      v-checkbox.poll-members-form__notify-invitees(
+        :label="t('poll_common_form.notify_invitees')"
+        v-model="poll.notifyRecipients"
         density="compact"
         hide-details
       )
-      template(v-else)
-        v-checkbox.poll-members-form__notify-invitees(
-          :label="t('poll_common_form.notify_invitees')"
-          v-model="poll.notifyRecipients"
-          density="compact"
+      .poll-members-form__notification-slot.mt-2
+        v-textarea.poll-members-form__message(
+          :class="{ 'poll-members-form__slot-hidden': !poll.notifyRecipients }"
+          :tabindex="poll.notifyRecipients ? undefined : -1"
+          :aria-hidden="!poll.notifyRecipients"
+          rows="2"
+          auto-grow
           hide-details
+          v-model="message"
+          :label="t('announcement.form.invitation_message_label')"
+          :placeholder="t('announcement.form.invitation_message_placeholder')"
         )
-        .poll-members-form__notification-slot.mt-2
-          v-textarea.poll-members-form__message(
-            :class="{ 'poll-members-form__slot-hidden': !poll.notifyRecipients }"
-            :tabindex="poll.notifyRecipients ? undefined : -1"
-            :aria-hidden="!poll.notifyRecipients"
-            rows="2"
-            auto-grow
-            hide-details
-            v-model="message"
-            :label="t('announcement.form.invitation_message_label')"
-            :placeholder="t('announcement.form.invitation_message_placeholder')"
-          )
-          .poll-members-form__no-notify.d-flex.align-center(v-if="!poll.notifyRecipients")
-            v-alert.w-100(density="compact" type="info" variant="tonal")
-              span {{ t('poll_common_form.voters_will_not_be_notified') }}
+        .poll-members-form__no-notify.d-flex.align-center(v-if="!poll.notifyRecipients")
+          v-alert.w-100(density="compact" type="info" variant="tonal")
+            span {{ t('poll_common_form.voters_will_not_be_notified') }}
     .d-flex.align-center.mt-4(v-if="!poll.closedAt && someRecipients")
       v-spacer
-      v-btn.poll-members-form__submit(color="primary" :loading="saving" @click="inviteRecipients")
-        span(v-if="isScheduled || !poll.notifyRecipients") {{ t('poll_common_form.add_voters') }}
+      v-btn.poll-members-form__submit(color="primary" variant="elevated" :loading="saving" @click="inviteRecipients()")
+        span(v-if="isUnopened || !poll.notifyRecipients") {{ t('poll_common_form.add_voters') }}
         span(v-else) {{ t('common.action.invite') }}
-  .px-4.pt-2(v-if="!someRecipients && canEditPollSettings && (showAutoIssueControl || (isScheduled && voterTotal > 0))")
+  .px-4.pt-2(v-if="!someRecipients && canEditPollSettings && showAutoIssueControl")
     v-checkbox.poll-members-form__auto-issue-toggle(
-      v-if="showAutoIssueControl"
       :model-value="!poll.specifiedVotersOnly"
       :disabled="autoIssueSaving"
       :label="t(poll.groupId ? 'poll_common_form.new_group_members_receive_votes' : 'poll_common_form.new_thread_members_receive_votes')"
       density="compact"
       hide-details
       @update:model-value="setAutoIssueToNewMembers"
-    )
-    v-checkbox.poll-members-form__scheduled-notify-toggle(
-      v-if="isScheduled && voterTotal > 0"
-      :model-value="poll.notifyOnOpen"
-      :disabled="notifyOnOpenSaving"
-      :label="t('poll_common_form.notify_voters_when_voting_opens', {poll_type: poll.translatedPollType()})"
-      density="compact"
-      hide-details
-      @update:model-value="setNotifyOnOpen"
     )
   .d-flex.flex-wrap.align-center.ga-3.px-4.pt-4(v-if="!someRecipients && canManageWeights")
     v-spacer

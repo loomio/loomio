@@ -268,6 +268,7 @@ module Dev::Scenarios::AllHandsSailing
         details_format: "html",
         poll_type: "proposal",
         poll_option_names: %w[agree abstain disagree],
+        opening_at: Time.current,
         closing_at: 3.days.from_now
       },
       actor: jo
@@ -389,6 +390,7 @@ module Dev::Scenarios::AllHandsSailing
             title: "#{tag} approval (#{month_name})",
             poll_type: "proposal",
             poll_option_names: %w[agree abstain disagree],
+            opening_at: Time.current,
             closing_at: 1.week.from_now
           },
           actor: author
@@ -670,6 +672,7 @@ module Dev::Scenarios::AllHandsSailing
       choice_count_max: template.choice_count_max,
       points_per_voter: template.points_per_voter,
       stance_reason_required: template.stance_reason_required,
+      opening_at: Time.current,
       closing_at: 1.week.from_now
     }
     if template.poll_options.any?
@@ -737,6 +740,7 @@ module Dev::Scenarios::AllHandsSailing
         choice_count_max: cfg["choice_count_max"],
         score_min: cfg["score_min"],
         score_max: cfg["score_max"],
+        opening_at: Time.current,
         closing_at: 1.week.from_now
       }.compact,
       actor: actor
@@ -793,6 +797,7 @@ module Dev::Scenarios::AllHandsSailing
         poll_type: "meeting",
         poll_option_names: times.map(&:iso8601),
         meeting_duration: cfg.fetch("meeting_duration"),
+        opening_at: Time.current,
         closing_at: 4.days.from_now
       },
       actor: actor
@@ -886,6 +891,7 @@ module Dev::Scenarios::AllHandsSailing
         quorum_pct: base_stv.fetch("quorum_pct"),
         anonymous: true,
         hide_results: "until_closed",
+        opening_at: Time.current,
         closing_at: 9.days.from_now,
         notify_on_open: false
       },
@@ -929,6 +935,7 @@ module Dev::Scenarios::AllHandsSailing
         poll_option_names: %w[agree abstain disagree],
         quorum_pct: q_cfg.fetch("quorum_pct"),
         specified_voters_only: true,
+        opening_at: Time.current,
         closing_at: 5.days.from_now
       },
       actor: ctx[:jo]
@@ -967,6 +974,7 @@ module Dev::Scenarios::AllHandsSailing
         poll_option_names: %w[agree abstain disagree],
         quorum_pct: vs_cfg.fetch("quorum_pct"),
         specified_voters_only: true,
+        opening_at: Time.current,
         closing_at: 9.days.from_now
       },
       actor: ctx[:jo]
@@ -1020,6 +1028,7 @@ module Dev::Scenarios::AllHandsSailing
         specified_voters_only: true,
         weighted_voting: true,
         quorum_pct: 60,
+        opening_at: Time.current,
         closing_at: 1.week.from_now
       },
       actor: ctx[:jo]
@@ -1074,6 +1083,7 @@ module Dev::Scenarios::AllHandsSailing
         poll_type: "proposal",
         poll_option_names: %w[agree abstain disagree],
         specified_voters_only: true,
+        opening_at: Time.current,
         closing_at: 6.days.from_now
       },
       actor: ctx[:jo]
@@ -1433,6 +1443,7 @@ module Dev::Scenarios::AllHandsSailing
           details: all_hands_html(p.fetch("details"), people: people),
           details_format: "html",
           poll_option_names: p.fetch("options"),
+          opening_at: Time.current,
           closing_at: p.fetch("closing_in_days").days.from_now,
           notify_on_open: false
         }.merge(poll_cfg),
@@ -1579,6 +1590,7 @@ module Dev::Scenarios::AllHandsSailing
         event_ends_at: ends_at,
         event_all_day: all_day,
         event_location: location,
+        opening_at: Time.current,
         closing_at: ends_at,
         poll_options_attributes: options.each_with_index.map { |opt, idx| opt.merge(priority: idx) },
         specified_voters_only: true

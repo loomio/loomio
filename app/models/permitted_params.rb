@@ -53,6 +53,7 @@ class PermittedParams < Struct.new(:params)
       :allow_reactions,
       :recipient_audience,
       :recipient_message,
+      :include_actor,
       :comment_length_max,
       :attachments_admin_only,
       :tags, {tags: []},

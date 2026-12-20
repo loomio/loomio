@@ -23,7 +23,7 @@ No shared ID connects these records. Submitted votes also omit submission times,
 
 This separation happens when the vote is saved—it does not rely on merely hiding names in the interface.
 
-![The Anonymous voting setting in More settings when creating a poll](anonymous_setting.png)
+![The Anonymous voting setting when creating a poll](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -69,7 +69,7 @@ After the poll closes, Loomio calculates the results from the detached votes and
 
 Loomio does not publish vote IDs, submission order, or submission times. Poll exports contain only aggregate results rather than a row for each vote. The one exception is a closed STV election, which can be exported in BLT format for recounting. A BLT export lists the candidate rankings (grouped when multiple ballots match) without voter identities or ballot metadata.
 
-When [weighted voting](/en/user_manual/polls/weighted_voting) is also enabled on an anonymous poll, Loomio snapshots each eligible voter's weight when they are added and locks weights once voting opens. Instead of storing individual ballots, each submission is added directly to the weighted totals for each option. After the poll closes, results show weighted totals only, without per-option voter counts.
+When [weighted voting](/en/user_manual/polls/weighted_voting) is also enabled on an anonymous poll, you can add voters, adjust individual weights, or remove voters in **Manage voters** before voting opens. Once voting opens, weights lock permanently and each submission is added directly to the weighted totals for each option rather than stored as an individual ballot. After the poll closes, results show weighted totals only, without per-option voter counts.
 
 An anonymous poll cannot be reopened after it closes.
 
@@ -87,7 +87,7 @@ Group members and the poll's voters also see when each person joined the group a
 
 Because everyone who can see the results can see who voted, a one-sided result can reveal how people voted. For example, if every vote is Agree, everyone who voted agreed.
 
-Admins can add eligible voters while voting is open, even after others have voted. Existing voters cannot be removed from an anonymous poll.
+Admins can add eligible voters before or while voting is open, even after others have voted. Voters can only be removed from an anonymous poll before voting opens.
 
 <!-- translation-section: reminders -->
 

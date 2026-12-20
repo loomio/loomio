@@ -81,7 +81,7 @@ class Api::V1::NotificationsControllerTest < ActionController::TestCase
       title: "Notification preload poll",
       poll_type: "poll",
       group_id: groups(:group).id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: [ "Agree", "Disagree" ]
     }, actor: @admin)
     comment = comments(:public_discussion_comment)
@@ -116,7 +116,7 @@ class Api::V1::NotificationsControllerTest < ActionController::TestCase
         title: "Notification URL poll #{index}",
         poll_type: "poll",
         topic: topics(:discussion_topic),
-        closing_at: 5.days.from_now,
+        opening_at: Time.current, closing_at: 5.days.from_now,
         poll_option_names: ["Agree", "Disagree"]
       }, actor: @admin)
       outcome = Outcome.create!(poll: poll, author: @admin, statement: "Conclusion")
@@ -230,7 +230,7 @@ class Api::V1::NotificationsControllerTest < ActionController::TestCase
         title: "Accessible notification poll #{index}",
         poll_type: "poll",
         group_id: groups(:group).id,
-        closing_at: 5.days.from_now,
+        opening_at: Time.current, closing_at: 5.days.from_now,
         poll_option_names: [ "Agree", "Disagree" ]
       }, actor: @admin)
     end
@@ -241,7 +241,7 @@ class Api::V1::NotificationsControllerTest < ActionController::TestCase
       title: "Discarded notification poll",
       poll_type: "poll",
       group_id: groups(:group).id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: [ "Agree", "Disagree" ]
     }, actor: @admin)
     discarded_notification = create_notification(
@@ -258,7 +258,7 @@ class Api::V1::NotificationsControllerTest < ActionController::TestCase
       poll_type: "poll",
       private: true,
       group_id: private_group.id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: [ "Agree", "Disagree" ]
     }, actor: users(:alien))
     inaccessible_notification = create_notification(

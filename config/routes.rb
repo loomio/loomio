@@ -412,7 +412,9 @@ Rails.application.routes.draw do
           post :remind
           delete :discard
           post :close
+          post :open
           post :reopen
+          patch :set_voter_weight
           get :voters
           get :legacy_vote_reasons
         end

@@ -104,11 +104,11 @@ class Api::V1::GroupCalendarsTest < ActionController::TestCase
   test 'includes both open and past closed polls spanning their active duration' do
     open_poll = PollService.create(actor: users(:admin), params: {
       title: 'Budget allocation', poll_type: 'poll', group_id: @group.id,
-      poll_option_names: %w[OptionA OptionB], closing_at: 5.days.from_now, notify_on_open: false
+      poll_option_names: %w[OptionA OptionB], opening_at: Time.current, closing_at: 5.days.from_now, notify_on_open: false
     })
     closed_poll = PollService.create(actor: users(:admin), params: {
       title: 'Past decision', poll_type: 'proposal', group_id: @group.id,
-      poll_option_names: %w[agree abstain disagree], closing_at: 2.days.from_now, notify_on_open: false
+      poll_option_names: %w[agree abstain disagree], opening_at: Time.current, closing_at: 2.days.from_now, notify_on_open: false
     })
     closed_poll.update_columns(opened_at: 10.days.ago, closed_at: 4.days.ago)
 

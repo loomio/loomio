@@ -111,7 +111,7 @@ class TopicItemTagsTest < ActiveSupport::TestCase
 
   test 'member editing permits tagging the opening poll and replies in a standalone poll thread' do
     poll = PollService.create(params: {group_id: @topic.group_id, poll_type: 'proposal', title: 'Standalone poll',
-      poll_option_names: ['Agree'], closing_at: 2.days.from_now}, actor: @admin)
+      poll_option_names: ['Agree'], opening_at: Time.current, closing_at: 2.days.from_now}, actor: @admin)
     comment = CommentService.create(comment: Comment.new(parent: poll, body: 'Follow up'), actor: @admin)
     editor = users(:member_quiet)
     @topic.group.update!(members_can_edit_discussions: false)
@@ -349,7 +349,7 @@ class TopicItemTagsTest < ActiveSupport::TestCase
 
   test 'anonymous poll tagging changes no ballots results or quorum settings' do
     poll = PollService.create(params: {topic_id: @topic.id, poll_type: 'proposal', title: 'Anonymous decision',
-      anonymous: true, quorum_pct: 50, poll_option_names: ['Agree'], closing_at: 2.days.from_now}, actor: @admin)
+      anonymous: true, quorum_pct: 50, poll_option_names: ['Agree'], opening_at: Time.current, closing_at: 2.days.from_now}, actor: @admin)
     snapshot = poll.reload.attributes
     tag(poll.created_topic_item, ['Decision'], @admin)
     assert_equal snapshot, poll.reload.attributes
@@ -434,6 +434,6 @@ class TopicItemTagsTest < ActiveSupport::TestCase
 
   def make_poll
     PollService.create(params: {topic_id: @topic.id, poll_type: 'proposal', title: 'Budget poll',
-      poll_option_names: ['Agree', 'Disagree'], closing_at: 2.days.from_now}, actor: @admin)
+      poll_option_names: ['Agree', 'Disagree'], opening_at: Time.current, closing_at: 2.days.from_now}, actor: @admin)
   end
 end

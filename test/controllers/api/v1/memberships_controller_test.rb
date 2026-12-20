@@ -584,7 +584,7 @@ class Api::V1::MembershipsControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @test_group.id,
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: @user)
 
     hex = SecureRandom.hex(4)

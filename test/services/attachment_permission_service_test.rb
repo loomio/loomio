@@ -182,6 +182,6 @@ class AttachmentPermissionServiceTest < ActiveSupport::TestCase
   private
 
   def poll_params
-    {topic_id: @topic.id, title: 'Proposal', poll_type: 'proposal', closing_at: 2.days.from_now, poll_option_names: ['Agree', 'Disagree']}
+    {topic_id: @topic.id, title: 'Proposal', poll_type: 'proposal', opening_at: Time.current, closing_at: 2.days.from_now, poll_option_names: ['Agree', 'Disagree']}
   end
 end

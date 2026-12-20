@@ -22,7 +22,7 @@ A member's vote weight is copied into each poll when they are added. Changing it
 
 ## Use weighted voting in a poll
 
-Open **More settings** in the poll form and select **Use weighted voting**. You can turn weighted voting on or off after voting opens. Turning it off resets every vote weight in the poll to `1`, and any custom weights for that poll are lost.
+In the poll form, select **Use weighted voting**. You can turn weighted voting on or off after voting opens. Turning it off resets every vote weight in the poll to `1`, and any custom weights for that poll are lost.
 
 If your group uses weighted voting for a regular process, enable **Use weighted voting** in a [poll template](/en/user_manual/polls/poll_templates). Polls started from that template will use weighted voting by default.
 
@@ -30,9 +30,9 @@ If your group uses weighted voting for a regular process, enable **Use weighted 
 
 Weighted voting works with these poll types: [Proposal](/en/user_manual/polls/proposals), [Choose](/en/user_manual/polls/choose), [Score](/en/user_manual/polls/score), [Allocate](/en/user_manual/polls/allocate), and [Rank](/en/user_manual/polls/rank).
 
-You can combine weighted voting with [anonymous voting](/en/user_manual/polls/anonymous_voting) in those same poll types. When both settings are on, Loomio locks vote weights once voting opens and adds each vote straight into the weighted totals rather than storing individual ballots. Results show weighted totals only, without per-option voter counts.
+You can combine weighted voting with [anonymous voting](/en/user_manual/polls/anonymous_voting) in those same poll types. When both settings are on, you can add voters, adjust individual vote weights, or remove voters in **Manage voters** before opening voting. Once voting opens, vote weights lock and each vote is added straight into the weighted totals rather than stored as an individual ballot. Results show weighted totals only, without per-option voter counts.
 
-For named polls, select **Manage voters**, then select the weight beside someone's name to change one voter's weight, or select **Set all vote weights** to change everyone's. You can copy each member's weight from the group or give everyone the same value. Voters who are not group members receive a weight of `1`.
+Select **Manage voters**, then select the weight beside someone's name to change one voter's weight, or select **Set all vote weights** to change everyone's. You can copy each member's weight from the group or give everyone the same value. Voters who are not group members receive a weight of `1`. On anonymous weighted polls, vote weights can only be changed before voting opens.
 
 ![Voters in a poll with individual vote weights](poll-voter-weights.png)
 

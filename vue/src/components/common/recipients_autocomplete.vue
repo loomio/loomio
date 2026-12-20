@@ -24,6 +24,7 @@ export default {
     existingOnly: Boolean,
     includeActor: Boolean,
     excludeMembers: Boolean,
+    withoutNotification: Boolean,
     hideCount: Boolean,
     hideEmptyMenu: Boolean,
     preserveSearchOnBlur: Boolean,
@@ -82,8 +83,12 @@ export default {
 
     suggestions() { this.syncMenu(); },
 
-    recipients(val) {
-      this.syncMenu();
+    recipients(val, oldVal) {
+      if (val.length > (oldVal?.length || 0)) {
+        this.menu = false;
+      } else {
+        this.syncMenu();
+      }
       this.newRecipients(val);
       this.$emit('new-recipients', val);
       this.updateSuggestions();
@@ -109,8 +114,7 @@ export default {
     // menu closed, so open it when results arrive for a query being typed.
     // Otherwise Vuetify opens the menu on focus and click as usual.
     updateMenu(open) {
-      if (!this.hideEmptyMenu) { return; }
-      this.menu = open && this.hasShownSuggestions;
+      this.menu = this.hideEmptyMenu ? (open && this.hasShownSuggestions) : open;
     },
     syncMenu() {
       if (!this.hideEmptyMenu) { return; }
@@ -315,10 +319,21 @@ export default {
       // Order: poll voter audiences, this group and its delegates, chat rooms, then other groups.
       const group = this.model.isA('group') ? this.model : this.model.group();
       const ownGroupIds = group ? ['group', `group-${group.id}`, `delegates-${group.id}`] : [];
-      const otherGroups = audiences.filter(a => ['group', 'delegates'].includes(a.kind) && !ownGroupIds.includes(a.id));
-      const leading = audiences.filter(a => !otherGroups.includes(a));
+      const ownGroupAudienceIds = group ? ['group', `group-${group.id}`] : [];
+      const isSelected = (item) => this.recipients.some(r => {
+        if (r.type !== item.type) { return false; }
+        if (r.id === item.id) { return true; }
+        return item.type === 'audience' && ownGroupAudienceIds.includes(r.id) && ownGroupAudienceIds.includes(item.id);
+      });
+      const unselectedAudiences = audiences.filter(a => !isSelected(a));
+      const otherGroups = unselectedAudiences.filter(a => ['group', 'delegates'].includes(a.kind) && !ownGroupIds.includes(a.id));
+      const leading = unselectedAudiences.filter(a => !otherGroups.includes(a));
 
-      this.suggestions = this.recipients.concat(leading).concat(chatbots).concat(otherGroups).concat(members);
+      this.suggestions = this.recipients
+        .concat(leading)
+        .concat(chatbots.filter(b => !isSelected(b)))
+        .concat(otherGroups)
+        .concat(members.filter(m => !isSelected(m)));
     }
   },
 
@@ -346,9 +361,6 @@ export default {
       return DiscussionAbility.canAnnounce(model);
     },
     modelName() { return this.model.constructor.singular; },
-    // Bind menu only in hideEmptyMenu mode: Vuetify treats any bound menu prop,
-    // even undefined, as controlled, which would keep other forms' menus closed.
-    menuProps() { return this.hideEmptyMenu ? {menu: this.menu} : {}; },
     // Selected recipients stay in suggestions but hide-selected keeps them out of the menu.
     hasShownSuggestions() {
       return this.suggestions.some(s => !this.recipients.some(r => r.type === s.type && r.id === s.id));
@@ -384,7 +396,8 @@ div.recipients-autocomplete
     clear-on-select
     v-model='recipients'
     :search="query"
-    v-bind="menuProps"
+    :menu="menu"
+    :menu-props="{ location: 'bottom', maxHeight: 240 }"
     @update:search="updateQuery"
     @update:menu="updateMenu"
     @click:clear="clearSearch"
@@ -402,7 +415,8 @@ div.recipients-autocomplete
         v-if="!hideCount && recipients.length"
         :model="model"
         :exclude-members="excludeMembers"
-        :include-actor="includeActor")
+        :include-actor="includeActor"
+        :without-notification="withoutNotification")
     template(v-slot:no-data)
       v-list-item.recipients-autocomplete__no-data
         template(v-slot:prepend)

@@ -20,11 +20,10 @@ async function setTextarea(textarea, value) {
 
 test('quorum_section', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_quorum?view=edit');
-  await page.locator('.poll-common-form__more-settings').click();
   await expect(page.locator('.poll-common-form__quorum-tip')).toBeVisible();
   await screenshot.captureRegion(
     'polls/quorum/quorum-section',
-    ['.poll-common-form__more-settings', '.poll-common-form__quorum-tip'],
+    ['.poll-common-form__settings', '.poll-common-form__quorum-tip'],
     {
       padding: 16,
       width: 1200,
@@ -70,11 +69,10 @@ test('weighted_member_weights', async ({ page, manual: screenshot }) => {
 
 test('weighted_poll_setting', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_weighted_voting?view=edit');
-  await page.locator('.poll-common-form__more-settings').click();
   await expect(page.locator('.poll-settings-weighted-voting')).toBeVisible();
   await screenshot.captureRegion(
     'polls/weighted_voting/poll-setting',
-    ['.poll-common-form__more-settings', '.poll-common-form__quorum-tip'],
+    ['.poll-common-form__settings', '.poll-common-form__quorum-tip'],
     {
       padding: 16,
       width: 1200,
@@ -147,7 +145,7 @@ for (const [name, votes] of [['first-vote-breakdown', 2], ['final-vote-breakdown
 
 test('settings_proposal_new', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=edit');
-  await expect(page.locator('.poll-common-form__more-settings')).toBeAttached();
+  await expect(page.locator('.poll-common-form__settings')).toBeAttached();
   await page.locator('.poll-common-form > .v-card-title').click();
   await screenshot.captureElement('polls/settings/proposal_new', '.poll-common-form', {
     width: 1100,
@@ -168,9 +166,8 @@ test('settings_edit_option', async ({ page, manual: screenshot }) => {
 
 test('settings_advanced', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=edit');
-  await page.locator('.poll-common-form__more-settings').click();
-  await expect(page.locator('.poll-common-form .v-expansion-panel')).toBeVisible();
-  await screenshot.captureElement('polls/settings/settings_advanced', '.poll-common-form .v-expansion-panel', {
+  await expect(page.locator('.poll-common-form__settings')).toBeVisible();
+  await screenshot.captureElement('polls/settings/settings_advanced', '.poll-common-form__settings', {
     width: 1100,
     height: 1600
   });

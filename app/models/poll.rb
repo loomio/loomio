@@ -232,7 +232,7 @@ class Poll < ApplicationRecord
   scope :closed, -> { kept.where("polls.closed_at IS NOT NULL") }
   scope :recent, -> { kept.where("polls.opened_at IS NOT NULL").where("polls.closed_at IS NULL or polls.closed_at > ?", 7.days.ago) }
   scope :search_for, ->(fragment) { kept.where("polls.title ilike :fragment", fragment: "%#{fragment}%") }
-  scope :lapsed_but_not_closed, -> { kept.where(closed_at: nil).where("polls.closing_at <= ?", Time.current) }
+  scope :lapsed_but_not_closed, -> { kept.where(closed_at: nil).where("polls.opened_at IS NOT NULL OR polls.opening_at IS NOT NULL").where("polls.closing_at <= ?", Time.current) }
   scope :active_or_closed_after, ->(since) { kept.where("polls.closed_at IS NULL OR polls.closed_at > ?", since) }
   scope :closing_soon_not_published, ->(timeframe) do
      active
@@ -893,8 +893,10 @@ class Poll < ApplicationRecord
     opening_at.present? && !opened?
   end
 
+  # A poll that has neither opened nor been scheduled to open is still a draft,
+  # even when a closing deadline has already been chosen.
   def wip?
-    closing_at.nil?
+    !opened? && !scheduled? && !closed?
   end
 
   def closed?
@@ -1083,6 +1085,7 @@ class Poll < ApplicationRecord
   end
 
   def opening_at_before_closing_at
+    return if closed_at
     return if opening_at.nil?
     if closing_at.nil?
       errors.add(:closing_at, I18n.t(:"poll.error.must_be_in_the_future"))

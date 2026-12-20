@@ -82,7 +82,7 @@ class WeightedPollResultsTest < ActiveSupport::TestCase
   test 'unweighted results print whole scores without a decimal point' do
     poll = PollService.create(params: {
       title: 'Plain score', poll_type: 'score', group_id: @group.id,
-      poll_option_names: %w[Alpha Beta], closing_at: 1.day.from_now, notify_on_open: false
+      poll_option_names: %w[Alpha Beta], opening_at: Time.current, closing_at: 1.day.from_now, notify_on_open: false
     }, actor: @admin)
     option = poll.poll_options.first
     poll.stances.latest.find_by!(participant: @voter).update!(
@@ -144,7 +144,7 @@ class WeightedPollResultsTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: 'Weighted result', poll_type: poll_type, group_id: @group.id,
       poll_option_names: option_names, weighted_voting: true,
-      closing_at: 1.day.from_now, notify_on_open: false
+      opening_at: Time.current, closing_at: 1.day.from_now, notify_on_open: false
     }, actor: @admin)
     option = poll.poll_options.first
     poll.stances.latest.find_by!(participant: @voter).update!(

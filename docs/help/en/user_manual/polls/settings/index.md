@@ -14,7 +14,7 @@ Configure how a proposal or poll works, who can vote, and how results appear. Mo
 
 Choose the proposal or poll template you want to use.
 
-![The proposal form, from its title and details through voting options, duration, and the collapsed More settings panel](proposal_new.png)
+![The proposal form, from its title and details through voting options and settings](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -49,7 +49,7 @@ Select the pencil icon beside a voting option to edit it:
 - **Icon:** An icon for the option, such as thumbs up, thumbs down, abstain, or block.
 - **Meaning:** A sentence explaining what choosing this option means.
 - **Reason prompt:** A question prompting voters to explain their choice.
-- **Vote share requirement** and **Exclude from votes cast:** Available on proposals to set pass/fail thresholds or exclude an option such as **Abstain** from votes cast. See [Vote share requirements](/en/user_manual/polls/vote_share_requirements/).
+- **Vote share requirement** and **Count toward quorum only:** Available on proposals to set pass/fail thresholds or have an option such as **Abstain** count toward quorum without diluting the percentages of other options. See [Vote share requirements](/en/user_manual/polls/vote_share_requirements/).
 
 ![The Edit voting option dialog showing Option name, Icon, Meaning, and Reason prompt](proposal_edit_option.png)
 
@@ -57,29 +57,31 @@ Select the pencil icon beside a voting option to edit it:
 
 ### Duration
 
-By default, voting opens immediately when you start the poll. To schedule it for later, uncheck **Voting opens immediately** and choose an opening date and time.
+New polls are set up in three steps: **1. Details**, **2. Voters**, and **3. Open & close**. Nothing is saved until you complete step 3, so you can move back and forth freely while drafting.
 
-Scheduling lets you give people time to discuss before voting opens, or prepare polls and add voters in advance. People can see a scheduled poll before it opens, but they cannot vote until the opening time. You can choose whether voters are notified when voting opens in [Manage voters](/en/user_manual/polls/manage_voters).
+In **Open & close**:
 
-To open a scheduled poll early, select **Edit poll**, check **Voting opens immediately**, and save.
+- **When does voting open?** Choose **Open voting now** to start right away, **Schedule opening time** to open voting later (optionally notifying voters when it opens), or **Save as draft (open later)** to save the poll unopened so you can collaborate on details or adjust vote weights before opening. People who can read the thread can see a draft or scheduled poll, but they cannot vote until voting opens.
+- **When does voting close?** Choose when voting closes (prefilled from the template's default duration). Allow enough time for people to vote—for example, closing before a meeting or avoiding weekends so reminders arrive at a useful time.
+- **Notifications:** When opening now, leave **Send notifications** checked to notify voters with an optional message, or uncheck it to open quietly.
 
-- **Closing date and time:** Choose when voting closes. Allow enough time for people to vote—for example, closing before a meeting or avoiding weekends so reminders arrive at a useful time. You can close a poll early or extend its closing time while it is open.
+A poll needs at least one voter and a future closing time before voting can open. To open a draft or scheduled poll, adjust its schedule, or change the closing time of an open poll, select **Open voting**, **Open & close**, or **Change closing time** from the poll.
 
 <!-- translation-section: who-can-vote -->
 
 ### Who can vote?
 
-After you start or schedule a poll, **Manage voters** opens automatically so you can issue votes and optionally notify voters. The recipient field starts prefilled with the template's default voter audience—**Everyone in the group** (or **Everyone in the thread** in a direct thread), **Delegates**, or empty for **Selected people only**.
+In step 2 (**Voters**), the recipient field starts prefilled with the template's default voter audience—**Everyone in the group** (or **Everyone in the thread** in a direct thread), **Delegates**, or empty for **Selected people only**.
 
-You can adjust who receives a vote before inviting them, choose whether new group or thread members automatically receive a vote when inviting your own group or thread, and add or remove voters later. See [Manage voters](/en/user_manual/polls/manage_voters).
+You can adjust who receives a vote before moving on to **Open & close**, choose whether new group or thread members automatically receive a vote when inviting your own group or thread, and add or remove voters later in [Manage voters](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 
-## More settings
+## Poll settings
 
-Open **More settings** to configure reminders, anonymous voting, vote reasons, result visibility, [quorum](/en/user_manual/polls/quorum/), [weighted voting](/en/user_manual/polls/weighted_voting/), and **Show options in random order** (available on Choose, Score, Allocate, and Rank polls to reduce order bias).
+Configure reminders, anonymous voting, vote reasons, result visibility, [quorum](/en/user_manual/polls/quorum/), [weighted voting](/en/user_manual/polls/weighted_voting/), and **Show options in random order** (available on Choose, Score, Allocate, and Rank polls to reduce order bias) directly in the poll form.
 
-![The expanded More settings panel showing reminders, anonymous voting, vote reasons, result visibility, quorum, and weighted voting](settings_advanced.png)
+![Poll settings showing reminders, anonymous voting, vote reasons, result visibility, quorum, and weighted voting](settings_advanced.png)
 
 <!-- translation-section: reminder -->
 

@@ -24,6 +24,12 @@ export default {
       return this.poll.isScheduled();
     },
 
+    isWip() {
+      if (typeof this.poll.isWip === 'function') { return this.poll.isWip(); }
+      const opened = typeof this.poll.isOpened === 'function' ? this.poll.isOpened() : Boolean(this.poll.openedAt);
+      return !opened && !this.isScheduled && !this.poll.closedAt;
+    },
+
     time() {
       if (this.isScheduled) { return this.poll.openingAt; }
       if (this.poll.isVotable()) { return this.poll.closingAt; }
@@ -42,7 +48,7 @@ export default {
     },
 
     color() {
-      if (this.isScheduled) {
+      if (this.isScheduled || this.isWip) {
         return '';
       } else if (this.poll.isVotable()) {
         if (differenceInHours(this.poll.closingAt, new Date) < 48) {
@@ -69,7 +75,8 @@ export default {
 
 <template lang="pug">
 span(:style="styles")
-  abbr.closing-in.timeago--inline(v-if="poll.closingAt")
+  span(v-if="isWip") {{ $t('poll_common_wip_field.past_tense') }}
+  abbr.closing-in.timeago--inline(v-else-if="poll.closingAt")
     span(v-t="{ path: translationKey, args: { time: timeMethod(time) } }" :title="exact(time)")
   span(v-else v-t="'poll_common_wip_field.past_tense'")
 </template>

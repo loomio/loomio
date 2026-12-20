@@ -24,7 +24,7 @@ class StanceAbilityContractTest < ActiveSupport::TestCase
     topic.update_columns(polls_one_at_a_time: false)
     poll = PollService.create(params: {
       title: "Stance contract", poll_type: "proposal", poll_option_names: %w[Agree Disagree],
-      closing_at: 3.days.from_now, topic_id: topic.id, notify_on_open: false
+      opening_at: Time.current, closing_at: 3.days.from_now, topic_id: topic.id, notify_on_open: false
     }, actor: coordinator)
     poll.stances.latest.update_all(cast_at: 1.hour.ago, reason: "A reason")
     poll.stances.latest.where.not(participant_id: coordinator.id).update_all(cast_at: nil, reason: nil)

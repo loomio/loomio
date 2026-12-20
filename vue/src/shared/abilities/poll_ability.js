@@ -58,6 +58,9 @@ export default {
   canAnnounce(poll) {
     const user = Session.user();
     if (poll.discardedAt || (poll.topicId && poll.topic().lockedAt)) { return false; }
+    if (!poll.id && !poll.topicId && typeof poll.topic === 'function' && !poll.topic()) {
+      return poll.groupId ? this.canCreateInGroup(poll.group()) : true;
+    }
     if (poll.groupId) {
       return poll.group().isEnabled() && (poll.group().adminsOrModeratorsInclude(user) || canManagePoll(poll, user));
     } else {
@@ -75,7 +78,16 @@ export default {
 
   // Poll guests join the poll's thread, so the thread's rule applies.
   canAddGuests(poll) {
-    return TopicAbility.canAddGuests(poll.topic());
+    if (poll.topicId && poll.topic()) {
+      return TopicAbility.canAddGuests(poll.topic());
+    }
+    if (poll.groupId) {
+      const user = Session.user();
+      const group = poll.group();
+      return group.isEnabled() && !!group.parentOrSelf().subscription?.allow_guests &&
+        (group.adminsOrModeratorsInclude(user) || (group.membersCanAddGuests && group.membersInclude(user)));
+    }
+    return !poll.id;
   },
 
   canViewAnonymousVoters(poll) {

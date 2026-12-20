@@ -69,6 +69,6 @@ class ConcurrentPollDefaultsTest < ActiveSupport::TestCase
   private
 
   def poll_params(topic)
-    {topic_id: topic.id, title: 'A decision', poll_type: 'proposal', poll_option_names: %w[Agree Disagree], closing_at: 2.days.from_now}
+    {topic_id: topic.id, title: 'A decision', poll_type: 'proposal', poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 2.days.from_now}
   end
 end

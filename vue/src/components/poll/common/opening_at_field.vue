@@ -5,7 +5,7 @@ import { addDays, format, formatDistance, isValid, parse, startOfDay, startOfHou
 import { hoursOfDay, timeFormat } from '@/shared/helpers/format_time';
 import { mdiClockOutline } from '@mdi/js';
 
-const { t } = useI18n();
+const { t, locale } = useI18n();
 
 const { poll, disabled = false } = defineProps({
   poll: Object,
@@ -31,9 +31,24 @@ function updateOpeningAt() {
 
 const twelvehour = computed(() => timeFormat() !== 'HH:mm');
 
+function shortTimeZone(date) {
+  try {
+    const parts = new Intl.DateTimeFormat(locale.value || undefined, { timeZoneName: 'short' }).formatToParts(date || new Date());
+    return parts.find(p => p.type === 'timeZoneName')?.value || null;
+  } catch (_error) {
+    return null;
+  }
+}
+
 const openingAtHint = computed(() => {
-  if (!isValid(poll.openingAt)) return null;
-  return format(poll.openingAt, timeFormat());
+  const parts = [];
+  const validDate = isValid(poll.openingAt) ? poll.openingAt : null;
+  if (twelvehour.value && validDate) {
+    parts.push(format(validDate, timeFormat()));
+  }
+  const tz = shortTimeZone(validDate);
+  if (tz) { parts.push(tz); }
+  return parts.join(' · ') || null;
 });
 
 const label = computed(() => {
@@ -47,9 +62,11 @@ watch([openingDate, openingHour], updateOpeningAt);
 
 <template lang="pug">
 .poll-common-opening-at-field
-  .poll-common-opening-at-field__inputs.d-flex
-    v-date-input.mr-2(
+  .poll-common-opening-at-field__inputs(style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px")
+    v-date-input(
       v-model="openingDate"
+      :prepend-icon="null"
+      prepend-inner-icon="$calendar"
       input-format="yyyy-mm-dd"
       :label="t('poll_common_opening_at_field.opening_date')"
       :hint="label ? t('common.opening_in', { time: label }) : ''"
@@ -64,8 +81,8 @@ watch([openingDate, openingHour], updateOpeningAt);
       v-model="openingHour"
       :label="t('poll_common_opening_at_field.opening_hour')"
       :items="times"
-      :hint="twelvehour ? openingAtHint : null"
-      :persistent-hint="twelvehour"
+      :hint="openingAtHint"
+      :persistent-hint="Boolean(openingAtHint)"
       :disabled="disabled"
     )
 </template>

@@ -35,7 +35,7 @@ Set both limits to 1 when participants must choose exactly one option. Set a hig
 
 Select the pencil icon beside an option to add a meaning or further explanation. This helps when a short option name could be read in different ways.
 
-Under **More settings**, turn on **Show options in random order** to avoid giving an advantage to the first option.
+Turn on **Show options in random order** in the poll form to avoid giving an advantage to the first option.
 
 <!-- translation-section: vote -->
 

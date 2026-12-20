@@ -98,7 +98,11 @@ class UserInviter
       emails: emails,
       user_ids: user_ids.concat(audience_user_ids)
     )
-    users = users.where.not(id: model.voter_ids) if exclude_members && model.respond_to?(:voter_ids)
+    if exclude_members && model.respond_to?(:voters_unmasked)
+      users = users.where.not(id: model.voters_unmasked.select(:id))
+    elsif exclude_members && model.respond_to?(:voter_ids)
+      users = users.where.not(id: model.voter_ids)
+    end
     email_count + users.count + chatbot_ids.length
   end
 

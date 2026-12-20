@@ -11,7 +11,7 @@ class Ability::LockedThreadTest < ActiveSupport::TestCase
     @topic.add_admin!(@thread_admin, @group_admin)
     @poll = PollService.create(params: {
       title: "Locked notify", poll_type: "proposal", poll_option_names: %w[Agree Disagree],
-      closing_at: 3.days.from_now, topic_id: @topic.id, notify_on_open: false
+      opening_at: Time.current, closing_at: 3.days.from_now, topic_id: @topic.id, notify_on_open: false
     }, actor: @group_admin)
   end
 

@@ -8,7 +8,7 @@ class Ability::StanceTest < ActiveSupport::TestCase
       author = name == :direct_topic ? users(:guest_admin_normal) : users(:admin)
       poll = PollService.create(params: {
         topic_id: topics(name).id, title: 'Stance permission delegation', poll_type: 'proposal',
-        poll_option_names: %w[Yes No], closing_at: 1.day.from_now
+        poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 1.day.from_now
       }, actor: author)
       stance = poll.stances.latest.first!
 
@@ -25,7 +25,7 @@ class Ability::StanceTest < ActiveSupport::TestCase
   test "only an outstanding eligible voter invitation is redeemable" do
     poll = PollService.create(params: {
       topic_id: topics(:discussion_topic).id, title: 'Redeemable invitation', poll_type: 'proposal',
-      poll_option_names: %w[Yes No], closing_at: 1.day.from_now
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: users(:admin))
     invitee = users(:guest_normal)
     stance = poll.stances.latest.find_by!(participant: invitee)
@@ -43,7 +43,7 @@ class Ability::StanceTest < ActiveSupport::TestCase
     group.add_admin!(coordinator)
     poll = PollService.create(params: {
       topic_id: topics(:discussion_topic).id, title: 'Suspended stance management', poll_type: 'proposal',
-      poll_option_names: %w[Yes No], closing_at: 1.day.from_now
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: coordinator)
     stance = poll.stances.latest.find_by!(participant: invitee)
     stance.update!(inviter: coordinator, accepted_at: nil)

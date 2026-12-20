@@ -5,7 +5,7 @@ class PollQuorumTest < ActiveSupport::TestCase
     @poll = PollService.create(params: {
       title: 'Weighted quorum', poll_type: 'proposal', poll_option_names: %w[Agree Disagree],
       weighted_voting: true, quorum_pct: 60,
-      specified_voters_only: true, closing_at: 1.day.from_now, notify_on_open: false
+      specified_voters_only: true, opening_at: Time.current, closing_at: 1.day.from_now, notify_on_open: false
     }, actor: users(:admin))
     @stances = [users(:admin), users(:user), users(:member)].zip(%w[0.125 0.375 0.5]).map do |voter, weight|
       Stance.create!(poll: @poll, participant: voter, weight: weight)
@@ -239,7 +239,7 @@ class PollQuorumTest < ActiveSupport::TestCase
     @poll = PollService.create(params: {
       title: 'Anonymous quorum', poll_type: 'proposal', poll_option_names: %w[Agree Disagree],
       anonymous: true, quorum_pct: 60, specified_voters_only: true, show_none_of_the_above: true,
-      closing_at: 1.day.from_now, notify_on_open: false
+      opening_at: Time.current, closing_at: 1.day.from_now, notify_on_open: false
     }, actor: users(:admin))
     PollService.invite(poll: @poll, actor: users(:admin), params: {
       recipient_user_ids: [users(:admin).id, users(:user).id, users(:member).id], notify_recipients: false
@@ -341,7 +341,7 @@ class PollQuorumTest < ActiveSupport::TestCase
       title: 'Anonymous strict quorum', poll_type: 'proposal', poll_option_names: %w[Agree Disagree],
       group_id: groups(:group).id,
       anonymous: true, quorum_pct: 50, quorum_operator: 'gt', specified_voters_only: true,
-      closing_at: 1.day.from_now, notify_on_open: false
+      opening_at: Time.current, closing_at: 1.day.from_now, notify_on_open: false
     }, actor: users(:admin))
     PollService.invite(poll: anon, actor: users(:admin), params: {
       recipient_user_ids: [users(:admin).id, users(:user).id, users(:member).id, users(:member_normal).id],

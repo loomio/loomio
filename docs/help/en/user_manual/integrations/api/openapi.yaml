@@ -1336,6 +1336,10 @@ components:
           enum: [disabled, optional, required, required_for_disagree_or_block, required_for_block]
           default: optional
           description: Whether voters must give a reason. Conditional requirements apply to disagree/block icons. Anonymous polls disable voting reasons.
+        opening_at:
+          type: [string, "null"]
+          format: date-time
+          description: Leave null to create an unopened draft. Set to the current or a past time (with a future closing_at) to open immediately, or a future time to schedule opening.
         closing_at:
           type: [string, "null"]
           format: date-time

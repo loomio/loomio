@@ -16,7 +16,7 @@ class Api::V1::OutcomesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       topic_id: @discussion.topic.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: %w[agree disagree]
     }, actor: @user)
     @poll.update!(closed_at: 1.day.ago)
@@ -27,7 +27,7 @@ class Api::V1::OutcomesControllerTest < ActionController::TestCase
       poll_type: "meeting",
       topic_id: @discussion.topic.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["2026-01-15"]
     }, actor: @user)
     @meeting_poll.update!(closed_at: 1.day.ago)
@@ -38,7 +38,7 @@ class Api::V1::OutcomesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       topic_id: @discussion.topic.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: %w[agree disagree]
     }, actor: @user)
     @another_poll.update!(closed_at: 1.day.ago)
@@ -132,7 +132,7 @@ class Api::V1::OutcomesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       topic_id: @discussion.topic.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["Maybe"]
     }, actor: @user)
 
@@ -245,7 +245,7 @@ class Api::V1::OutcomesControllerTest < ActionController::TestCase
       topic_id: @discussion.topic.id,
       anonymous: true,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @user)
     poll.anonymous_poll_voters.find_by!(voter: @user).update!(ballot_submitted: true)
     poll.update_counts!

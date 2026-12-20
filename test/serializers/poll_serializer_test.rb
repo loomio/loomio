@@ -9,7 +9,7 @@ class PollSerializerTest < ActiveSupport::TestCase
       poll = PollService.create(params: {
         topic_id: topic.id, title: 'Significant decision consent process', poll_type: 'proposal',
         anonymous: anonymous, tags: ['Consent', 'Significant decisions'],
-        poll_option_names: %w[Consent Objection], closing_at: 3.days.from_now
+        poll_option_names: %w[Consent Objection], opening_at: Time.current, closing_at: 3.days.from_now
       }, actor: users(:admin))
       cache = RecordCache.for_collection([poll], users(:admin).id)
       [{}, {cache: cache}].each do |scope|
@@ -23,7 +23,7 @@ class PollSerializerTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: 'Live weighted serialization', poll_type: 'proposal', weighted_voting: true,
       specified_voters_only: true, quorum_pct: 60, show_none_of_the_above: true, poll_option_names: %w[Agree Disagree],
-      closing_at: 1.day.from_now, notify_on_open: false
+      opening_at: Time.current, closing_at: 1.day.from_now, notify_on_open: false
     }, actor: users(:admin))
     voters = [users(:admin), users(:user), users(:member)]
     stances = voters.zip([2, 1, 1]).map do |voter, weight|
@@ -56,7 +56,7 @@ class PollSerializerTest < ActiveSupport::TestCase
       params: {
         title: "Detached anonymous poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: groups(:group).id,
         anonymous: true,
         poll_option_names: ["Agree", "Disagree"]
@@ -89,7 +89,7 @@ class PollSerializerTest < ActiveSupport::TestCase
   test "identified poll payload uses the new participation contract and still hides option totals" do
     poll = PollService.create(params: {
       title: 'Participation contract', poll_type: 'poll', group_id: groups(:group).id,
-      hide_results: 'until_closed', poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+      hide_results: 'until_closed', poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: users(:admin))
     stance = poll.stances.latest.find_by!(participant: users(:admin))
     stance.choice = 'Yes'
@@ -117,7 +117,7 @@ class PollSerializerTest < ActiveSupport::TestCase
     polls = [false, true].map do |anonymous|
       PollService.create(params: {
         title: 'Public voting access', poll_type: 'poll', group_id: group.id,
-        private: false, anonymous: anonymous, poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+        private: false, anonymous: anonymous, poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
       }, actor: users(:admin))
     end
     polls.each do |poll|
@@ -143,7 +143,7 @@ class PollSerializerTest < ActiveSupport::TestCase
     polls = 3.times.map do
       PollService.create(params: {
         title: 'Batched voting access', poll_type: 'poll', group_id: groups(:group).id,
-        poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+        poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
       }, actor: users(:admin))
     end
     queries = []
@@ -167,7 +167,7 @@ class PollSerializerTest < ActiveSupport::TestCase
   test "full poll responses reuse cached membership presence and absence for voting access" do
     poll = PollService.create(params: {
       title: 'Cached voting access', poll_type: 'poll', topic: topics(:discussion_topic),
-      poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: users(:admin))
     queries = []
     subscriber = ActiveSupport::Notifications.subscribe('sql.active_record') do |_name, _start, _end, _id, payload|

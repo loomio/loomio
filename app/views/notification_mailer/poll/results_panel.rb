@@ -9,7 +9,7 @@ class Views::NotificationMailer::Poll::ResultsPanel < Views::ApplicationMailer::
   end
 
   def view_template
-    return if @poll.scheduled?
+    return unless @poll.opened? || @poll.closed?
 
     my_stance = @current_user && ::Stance.latest.find_by(poll_id: @poll.id, participant_id: @current_user.id)
 

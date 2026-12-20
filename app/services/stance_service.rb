@@ -115,18 +115,31 @@ class StanceService
   def self.reset_weights(poll:, actor:, mode: 'value', weight: nil)
     poll.with_topic_lock do
       poll.lock!
-      actor.ability.authorize! :set_weight, Stance.new(poll: poll)
-      case mode
-      when 'membership'
-        raise ActionController::BadRequest, 'group membership weights require a group poll' unless poll.group_id
-        PaperTrail.request(whodunnit: actor.id) { poll.reset_stance_weights_from_memberships! }
-      when 'value'
-        scope = poll.stances.latest
-        WeightHistory.record(scope, actor_id: actor.id, event: Stance::WEIGHT_EVENT) do
-          scope.update_all(weight: VoteWeight.parse!(weight))
+      if poll.anonymous?
+        actor.ability.authorize! :manage_anonymous_voter_weights, poll
+        case mode
+        when 'membership'
+          raise ActionController::BadRequest, 'group membership weights require a group poll' unless poll.group_id
+          poll.reset_anonymous_voter_weights_from_memberships!
+        when 'value'
+          poll.anonymous_poll_voters.update_all(weight: VoteWeight.parse!(weight))
+        else
+          raise ActionController::BadRequest, 'invalid weight mode'
         end
       else
-        raise ActionController::BadRequest, 'invalid weight mode'
+        actor.ability.authorize! :set_weight, Stance.new(poll: poll)
+        case mode
+        when 'membership'
+          raise ActionController::BadRequest, 'group membership weights require a group poll' unless poll.group_id
+          PaperTrail.request(whodunnit: actor.id) { poll.reset_stance_weights_from_memberships! }
+        when 'value'
+          scope = poll.stances.latest
+          WeightHistory.record(scope, actor_id: actor.id, event: Stance::WEIGHT_EVENT) do
+            scope.update_all(weight: VoteWeight.parse!(weight))
+          end
+        else
+          raise ActionController::BadRequest, 'invalid weight mode'
+        end
       end
       poll.update_counts!
     end

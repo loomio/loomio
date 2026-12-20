@@ -26,7 +26,7 @@ With [weighted voting](/en/user_manual/polls/weighted_voting), both bases use vo
 
 ## Exclude an option from votes cast
 
-Check **Exclude from votes cast** on a response option—most commonly **Abstain**—when your rules count abstentions toward participation and quorum, but leave them out of the percentage of votes cast.
+Check **Count toward quorum only** on an **Abstain** option when your rules count abstentions toward participation and quorum without diluting the percentage of votes cast for other options.
 
 For example, in a proposal with **Yes**, **No**, and **Abstain**, excluding **Abstain** from votes cast and setting **Yes** to **More than 50% of Votes cast** means the proposal passes whenever more people vote **Yes** than **No**, regardless of how many choose **Abstain**. Anyone who votes **Abstain** still counts toward participation and quorum.
 

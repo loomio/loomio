@@ -94,6 +94,35 @@ module Ability::Poll
       can_manage_poll.call(poll)
     end
 
+    can :open, ::Poll do |poll|
+      !poll.opened? &&
+      !poll.closed? &&
+      !poll.discarded? &&
+      !poll.topic.locked_at &&
+      can_manage_poll.call(poll)
+    end
+
+    can :manage_anonymous_voter_weights, ::Poll do |poll|
+      poll.anonymous? &&
+      poll.weighted_voting? &&
+      !poll.opened? &&
+      !poll.closed? &&
+      !poll.discarded? &&
+      !poll.topic.locked_at &&
+      !poll.anonymous_votes_cast? &&
+      poll.admins.exists?(user.id)
+    end
+
+    can :remove_anonymous_voter, ::Poll do |poll|
+      poll.anonymous? &&
+      !poll.opened? &&
+      !poll.closed? &&
+      !poll.discarded? &&
+      !poll.topic.locked_at &&
+      !poll.anonymous_votes_cast? &&
+      poll.admins.exists?(user.id)
+    end
+
     can :close, ::Poll do |poll|
       poll.active? &&
       can_manage_poll.call(poll)

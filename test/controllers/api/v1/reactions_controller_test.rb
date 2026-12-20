@@ -74,7 +74,7 @@ class Api::V1::ReactionsControllerTest < ActionController::TestCase
       poll_type: "proposal",
       topic_id: discussion.topic.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: %w[agree disagree]
     }, actor: user)
     poll.update!(closed_at: 1.day.ago)
@@ -110,7 +110,7 @@ class Api::V1::ReactionsControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: group.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: %w[agree disagree]
     }, actor: user)
     comment = Comment.new(body: "Test poll comment", parent: poll, author: user)
@@ -250,7 +250,7 @@ class Api::V1::ReactionsControllerTest < ActionController::TestCase
       title: "Test Poll",
       poll_type: "proposal",
       topic_id: topic.id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: %w[agree disagree]
     }, actor: actor)
   end

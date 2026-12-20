@@ -323,7 +323,7 @@ class TopicQueryTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: "Standalone #{SecureRandom.hex(4)}",
       poll_type: 'proposal',
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: ['agree', 'disagree'],
       group_id: @group.id
     }, actor: @author)

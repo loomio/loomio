@@ -11,7 +11,7 @@ Use **Manage voters** to give people a vote and invite them to take part in a pr
 
 ## Invite people to vote
 
-After you start or schedule a poll, **Manage voters** opens automatically, prefilled with the template's default voter audience—your group (or thread), its [delegates](/en/user_manual/groups/delegated_voters), or blank so you can pick specific people. If you close the window without adding voters, the poll shows a prompt to reopen **Manage voters** and issue votes. You can also open it at any time by selecting **Manage voters** on the poll.
+When you create a poll, step 2 (**Voters**) starts prefilled with the template's default voter audience—your group (or thread), its [delegates](/en/user_manual/groups/delegated_voters), or blank so you can pick specific people. Nothing is saved until step 3 (**Open & close**), where you can open voting now, schedule it for later, or choose **Save as draft (open later)** if you want to review details or adjust individual vote weights before opening. After a poll is saved, you can open **Manage voters** at any time from the poll.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -61,9 +61,9 @@ Guests receive access to this poll. If the poll is inside a thread, they can als
 
 When your poll's own group (or thread, in a direct thread) is selected, **Also issue votes to people who join this group later** (or **this thread later**) is checked by default so future members automatically receive a vote. Uncheck it when you want a fixed voter roll, such as for a cutoff-date election. When inviting delegates or individual people, new group members do not automatically receive a vote.
 
-Add a message explaining what you are asking people to decide, then select **Invite**. Leave **Send notifications** checked to notify the people you are inviting, or uncheck it to add voters without sending a notification—for example, when you want to adjust [vote weights](/en/user_manual/polls/weighted_voting) before notifying voters.
+When creating a poll, select **Next: Open & close** to choose **Open voting now** (optionally with **Send notifications** and an invitation message), **Schedule opening time** (optionally with **Notify voters when voting opens**), or **Save as draft (open later)**. If you need to set custom [vote weights](/en/user_manual/polls/weighted_voting) on an anonymous poll before voting opens, save it as a draft first, edit weights in **Manage voters**, and then select **Open voting** on the poll. A poll must have at least one voter and a closing time in the future before voting can open.
 
-For a scheduled poll (including a scheduled anonymous poll), leave **Notify voters when voting opens** checked to notify voters automatically at the opening time, or uncheck it to open voting quietly, then select **Add voters**.
+On an already saved unopened poll, select **Add voters** in **Manage voters** to add people quietly without notifying them, and use **Open voting** or **Open & close** on the poll when you are ready to open or schedule voting. While voting is open, add an optional message explaining what you are asking people to decide, then select **Invite**. Leave **Send notifications** checked to notify the people you are inviting, or uncheck it to add voters without sending a notification.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -85,7 +85,7 @@ Select the trash button beside a person and confirm **Remove voter** to take awa
 
 ![The Manage voters window showing existing voters, with a voter's trash button highlighted](proposal_invite_remove.png)
 
-People cannot be removed from an anonymous poll. In polls with [vote weights](/en/user_manual/polls/weighted_voting), thread admins can also review and edit weights here.
+Voters cannot be removed from an anonymous poll after voting opens. In polls with [vote weights](/en/user_manual/polls/weighted_voting), thread admins can also review and edit weights here (for anonymous weighted polls, weights can only be edited before voting opens).
 
 <!-- translation-section: remind-people-to-vote -->
 

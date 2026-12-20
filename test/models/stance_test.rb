@@ -11,6 +11,7 @@ class StanceTest < ActiveSupport::TestCase
       poll_type: 'poll',
       title: 'Test poll',
       poll_option_names: %w[Yes No],
+      opening_at: Time.current,
       closing_at: 1.day.from_now,
       notify_on_open: false
     }.merge(overrides)

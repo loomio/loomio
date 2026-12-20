@@ -121,6 +121,7 @@ module Dev::Scenarios::Discussion
       title: 'Topical proposal to move',
       details: 'Poll details that should move with the proposal',
       poll_type: 'proposal',
+      opening_at: Time.current,
       closing_at: 3.days.from_now,
       poll_option_names: ['agree', 'disagree', 'abstain'],
       group_id: create_group.id
@@ -161,6 +162,7 @@ module Dev::Scenarios::Discussion
     standalone = PollService.create(params: {
       title: 'Standalone proposal',
       poll_type: 'proposal',
+      opening_at: Time.current,
       closing_at: 3.days.from_now,
       poll_option_names: ['agree', 'disagree', 'abstain'],
       group_id: create_group.id
@@ -309,6 +311,7 @@ module Dev::Scenarios::Discussion
       title: 'Should we go to the moon?',
       details: 'Poll details for the invitation email.',
       poll_option_names: %w[agree abstain disagree block],
+      opening_at: Time.current,
       closing_at: 3.days.from_now,
       topic_id: discussion.topic_id
     }, actor: patrick)

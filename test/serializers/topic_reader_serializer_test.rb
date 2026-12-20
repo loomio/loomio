@@ -7,7 +7,7 @@ class TopicReaderSerializerTest < ActiveSupport::TestCase
     @reader.update!(last_read_at: 1.hour.ago, read_ranges_string: '0-0')
     @poll = PollService.create(params: {
       title: 'Anonymous reading history', poll_type: 'proposal', topic_id: @topic.id,
-      anonymous: true, poll_option_names: %w[agree disagree], closing_at: 1.day.from_now
+      anonymous: true, poll_option_names: %w[agree disagree], opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: users(:admin))
   end
 

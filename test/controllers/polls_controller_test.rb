@@ -16,7 +16,7 @@ class PollsControllerTest < ActionController::TestCase
       title: "Poll #{hex}",
       poll_type: 'proposal',
       topic_id: @discussion.topic.id,
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: %w[agree disagree abstain]
     }, actor: @user)
     ActionMailer::Base.deliveries.clear

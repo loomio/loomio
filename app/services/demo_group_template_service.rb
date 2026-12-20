@@ -482,6 +482,7 @@ class DemoGroupTemplateService
           details: render_html(definition.fetch("details"), people: people),
           details_format: "html",
           poll_option_names: poll_option_names(definition),
+          opening_at: Time.current,
           closing_at: definition.fetch("closing_in_days").days.from_now,
           notify_on_open: false
         }.merge(poll_config),

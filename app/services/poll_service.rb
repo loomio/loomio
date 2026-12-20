@@ -42,7 +42,9 @@ class PollService
 
     if !poll.opened_at &&
         poll.closing_at &&
-        (poll.opening_at.blank? || poll.opening_at <= Time.now)
+        poll.closing_at > Time.now &&
+        poll.opening_at.present? &&
+        poll.opening_at <= Time.now
       poll.opened_at = Time.now
     end
 
@@ -50,6 +52,7 @@ class PollService
   end
 
   def self.create(params:, actor:, &on_topic_item)
+    params = params.to_h.with_indifferent_access
     poll = build(params: params, actor: actor)
     actor.ability.authorize!(:create, poll)
     AttachmentPermissionService.authorize!(record: poll, actor: actor)
@@ -57,6 +60,8 @@ class PollService
     return poll unless TopicService.validate_topicable(poll)
 
     new_topic = poll.topic.new_record?
+    has_recipients = params.values_at(:recipient_user_ids, :recipient_emails, :recipient_audience).any?(&:present?)
+    has_explicit_recipients = params.values_at(:recipient_user_ids, :recipient_emails).any?(&:present?)
 
     topic_item = Poll.transaction do
       poll.save!
@@ -71,10 +76,66 @@ class PollService
         )
       end
 
+      if has_recipients
+        UserInviter.authorize!(
+          user_ids: params[:recipient_user_ids],
+          emails: params[:recipient_emails],
+          audience: params[:recipient_audience],
+          model: poll,
+          actor: actor
+        )
+        TopicService.add_users(
+          topic: poll.topic,
+          actor: actor,
+          user_ids: params[:recipient_user_ids],
+          emails: params[:recipient_emails],
+          audience: params[:recipient_audience],
+          model: poll
+        )
+      end
+
       if poll.anonymous?
         create_anonymous_poll_voters(poll: poll, actor: actor, params: params)
+        if !poll.specified_voters_only? && has_explicit_recipients
+          extra_users = UserInviter.where_or_create!(
+            actor: actor,
+            model: poll,
+            user_ids: params[:recipient_user_ids],
+            emails: params[:recipient_emails],
+            include_actor: ActiveModel::Type::Boolean.new.cast(params[:include_actor])
+          )
+          existing_voter_ids = poll.anonymous_poll_voters.where(voter_id: extra_users.select(:id)).pluck(:voter_id)
+          extra_users = extra_users.where.not(id: existing_voter_ids).to_a
+          if extra_users.any?
+            group_member_ids = poll.group_id ? poll.group.members.where(id: extra_users.map(&:id)).pluck(:id).to_set : Set.new
+            weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(extra_users.map(&:id)) : {}
+            invited_at = Time.current
+            rows = extra_users.map do |user|
+              {
+                poll_id: poll.id,
+                voter_id: user.id,
+                inviter_id: actor.id,
+                invited_at: invited_at,
+                group_member: group_member_ids.include?(user.id),
+                ballot_submitted: false,
+                weight: weights_by_user_id.fetch(user.id, 1)
+              }
+            end
+            AnonymousPollVoter.insert_all(rows, unique_by: [:poll_id, :voter_id])
+          end
+        end
       else
-        create_anyone_can_vote_stances(poll) if !poll.specified_voters_only
+        create_anyone_can_vote_stances(poll) unless poll.specified_voters_only
+        if has_recipients
+          create_stances(
+            poll: poll,
+            actor: actor,
+            user_ids: params[:recipient_user_ids],
+            emails: params[:recipient_emails],
+            include_actor: ActiveModel::Type::Boolean.new.cast(params[:include_actor]),
+            audience: params[:recipient_audience]
+          )
+        end
       end
       poll.update_counts!
 
@@ -88,10 +149,18 @@ class PollService
         subject: topic_item,
         actor: actor
       )
-      announce_poll_opened(poll) if poll.opened_at && poll.notify_on_open
+      should_notify = params.key?(:notify_recipients) ? ActiveModel::Type::Boolean.new.cast(params[:notify_recipients]) : poll.notify_on_open
+      if poll.opened_at && should_notify
+        announce_poll_opened(
+          poll,
+          actor: actor,
+          recipient_chatbot_ids: params[:recipient_chatbot_ids],
+          recipient_message: params[:recipient_message]
+        )
+      end
       topic_item
     end
-    publish_topic_if_active(poll) if poll.opened_at
+    publish_topic_if_active(poll)
     on_topic_item&.call(topic_item)
     poll
   end
@@ -207,7 +276,7 @@ class PollService
 
     poll.with_topic_lock do
       poll.lock!
-      raise CanCan::AccessDenied if poll.anonymous? && !(poll.active? || (poll.kept? && !poll.closed? && poll.scheduled?))
+      raise CanCan::AccessDenied if poll.anonymous? && !(poll.kept? && !poll.closed? && (poll.active? || !poll.opened?))
 
       TopicService.add_users(
         topic:  poll.topic,
@@ -235,12 +304,12 @@ class PollService
       if issue_votes_to_new_members && audience_includes_poll_home?(poll: poll, audience: params[:recipient_audience])
         updates[:specified_voters_only] = false
       end
-      if poll.scheduled? && params.key?(:notify_on_open)
+      if !poll.opened? && params.key?(:notify_on_open)
         updates[:notify_on_open] = ActiveModel::Type::Boolean.new.cast(params[:notify_on_open])
       end
       poll.update!(updates) if updates.any?
 
-      if notify_recipients && !poll.scheduled? && !poll.anonymous?
+      if notify_recipients && poll.opened? && !poll.anonymous?
         create_poll_announced_notification!(
           poll: poll,
           actor: actor,
@@ -250,7 +319,7 @@ class PollService
           recipient_audience: params[:recipient_audience],
           recipient_message:  params[:recipient_message],
         )
-      elsif notify_recipients && !poll.scheduled? && poll.anonymous? && voters.any?
+      elsif notify_recipients && poll.opened? && poll.anonymous? && voters.any?
         create_poll_announced_notification!(
           poll: poll,
           actor: actor,
@@ -299,7 +368,7 @@ class PollService
 
     existing_voter_ids = poll.anonymous_poll_voters.where(voter_id: users.select(:id)).pluck(:voter_id)
     users = users.where.not(id: existing_voter_ids).to_a
-    group_member_ids = poll.group.members.where(id: users.map(&:id)).pluck(:id).to_set
+    group_member_ids = poll.group_id ? poll.group.members.where(id: users.map(&:id)).pluck(:id).to_set : Set.new
     weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(users.map(&:id)) : {}
     invited_at = Time.current
     rows = users.map do |user|
@@ -459,6 +528,9 @@ class PollService
       actor.ability.authorize! :reopen, current_poll
       poll.reload
       poll.assign_attributes(closing_at: params[:closing_at], closed_at: nil, opening_at: nil, opened_at: Time.now)
+      if params.key?(:notify_on_closing_soon) && params[:notify_on_closing_soon].present? && !poll.anonymous?
+        poll.notify_on_closing_soon = params[:notify_on_closing_soon]
+      end
       poll.stv_results = nil if poll.poll_type == 'stv'
       if poll.valid?
         poll.save!
@@ -578,7 +650,7 @@ class PollService
   def self.expire(poll:)
     expired = poll.with_topic_lock do
       poll.lock!
-      next false unless poll.kept? && poll.closing_at && poll.closing_at <= Time.current
+      next false unless poll.kept? && (poll.opened? || poll.opening_at.present?) && poll.closing_at && poll.closing_at <= Time.current
 
       do_closing_work(poll: poll)
 
@@ -839,6 +911,122 @@ class PollService
     end
   end
 
+  # Open or schedule an unopened poll atomically after adding any pending
+  # recipients. Requires at least one voter and a future closing deadline.
+  def self.open(poll:, actor:, params: {})
+    actor.ability.authorize!(:open, poll)
+    params = params.to_h.with_indifferent_access
+    has_recipients = params.values_at(:recipient_user_ids, :recipient_emails, :recipient_audience, :recipient_chatbot_ids).any?(&:present?)
+    if has_recipients
+      UserInviter.authorize!(
+        user_ids: params[:recipient_user_ids],
+        emails: params[:recipient_emails],
+        audience: params[:recipient_audience],
+        model: poll,
+        actor: actor
+      )
+    end
+
+    notify_recipients = params.key?(:notify_recipients) ? ActiveModel::Type::Boolean.new.cast(params[:notify_recipients]) : true
+    issue_votes_to_new_members = ActiveModel::Type::Boolean.new.cast(params[:issue_votes_to_new_members])
+    requested_opening_at = params[:opening_at].present? ? Time.zone.parse(params[:opening_at].to_s) : nil
+    scheduling = requested_opening_at.present? && requested_opening_at > Time.current
+
+    opened_now = false
+    poll.with_topic_lock do
+      Poll.transaction(requires_new: true) do
+        poll.reload
+        poll.lock!
+        actor.ability.authorize!(:open, poll)
+
+        if has_recipients
+          TopicService.add_users(
+            topic: poll.topic,
+            actor: actor,
+            user_ids: params[:recipient_user_ids],
+            emails: params[:recipient_emails],
+            audience: params[:recipient_audience],
+            model: poll
+          )
+          if poll.anonymous?
+            create_anonymous_poll_voters(poll: poll, actor: actor, params: params)
+          else
+            create_stances(
+              poll: poll, actor: actor,
+              user_ids: params[:recipient_user_ids],
+              emails: params[:recipient_emails],
+              include_actor: ActiveModel::Type::Boolean.new.cast(params[:include_actor]),
+              audience: params[:recipient_audience]
+            )
+          end
+        end
+
+        unless poll.voters_unmasked.exists?
+          poll.errors.add(:base, I18n.t("poll.error.must_have_voters"))
+          raise ActiveRecord::Rollback
+        end
+
+        if params.key?(:closing_at)
+          poll.closing_at = params[:closing_at].present? ? Time.zone.parse(params[:closing_at].to_s) : nil
+        end
+
+        if params.key?(:notify_on_closing_soon) && params[:notify_on_closing_soon].present? && !poll.anonymous?
+          poll.notify_on_closing_soon = params[:notify_on_closing_soon]
+        end
+
+        if poll.closing_at.nil? || poll.closing_at <= Time.current
+          poll.errors.add(:closing_at, I18n.t("poll.error.must_be_in_the_future"))
+          raise ActiveRecord::Rollback
+        end
+
+        if issue_votes_to_new_members && audience_includes_poll_home?(poll: poll, audience: params[:recipient_audience])
+          poll.specified_voters_only = false
+        end
+
+        if scheduling
+          poll.opening_at = requested_opening_at
+          poll.notify_on_open = ActiveModel::Type::Boolean.new.cast(params[:notify_on_open]) if params.key?(:notify_on_open)
+        else
+          now = Time.current
+          poll.opening_at = now
+          poll.opened_at = now
+          poll.notify_on_open = notify_recipients
+        end
+
+        raise ActiveRecord::Rollback unless poll.valid?
+
+        poll.save!
+        poll.update_counts!
+        opened_now = poll.opened?
+
+        if opened_now && notify_recipients
+          announce_poll_opened(
+            poll,
+            actor: actor,
+            recipient_chatbot_ids: params[:recipient_chatbot_ids],
+            recipient_message: params[:recipient_message]
+          )
+        end
+      end
+    end
+
+    publish_topic_if_active(poll) if opened_now && poll.errors.empty?
+    poll
+  end
+
+  def self.set_anonymous_voter_weight(poll:, voter_id:, weight:, actor:)
+    voter = nil
+    poll.with_topic_lock do
+      poll.reload
+      poll.lock!
+      actor.ability.authorize!(:manage_anonymous_voter_weights, poll)
+      voter = poll.anonymous_poll_voters.find_by!(voter_id: voter_id)
+      voter.update!(weight: VoteWeight.parse!(weight))
+      poll.update_counts!
+    end
+    voter
+  end
+
   def self.open_poll_if_ready(poll)
     # Share the topic-then-poll lock order with voting, editing and closing.
     # Recheck persisted times so a queued job respects rescheduling and discard.
@@ -846,7 +1034,8 @@ class PollService
       poll.lock!
       next false if poll.opened? || poll.closed? || poll.discarded?
       next false unless poll.closing_at && poll.closing_at > Time.current
-      next false if poll.opening_at.present? && poll.opening_at > Time.current
+      next false unless poll.opening_at.present? && poll.opening_at <= Time.current
+      next false unless poll.voters_unmasked.exists?
 
       poll.update!(opened_at: Time.current)
       announce_poll_opened(poll) if poll.notify_on_open
@@ -858,27 +1047,31 @@ class PollService
     MessageChannelService.publish_topic_model(poll.topic, exclude_types: ['group'])
   end
 
-  def self.announce_poll_opened(poll)
+  def self.announce_poll_opened(poll, actor: poll.author, recipient_chatbot_ids: [], recipient_message: nil)
     if poll.anonymous?
-      recipient_user_ids = poll.anonymous_poll_voters.where.not(voter_id: poll.author_id).pluck(:voter_id)
-      return if recipient_user_ids.empty?
+      recipient_user_ids = poll.anonymous_poll_voters.where.not(voter_id: actor.id).pluck(:voter_id)
+      return if recipient_user_ids.empty? && Array(recipient_chatbot_ids).compact.empty?
 
       create_poll_announced_notification!(
         poll: poll,
-        actor: poll.author,
+        actor: actor,
         stances: [],
         recipient_user_ids: recipient_user_ids,
+        recipient_chatbot_ids: Array(recipient_chatbot_ids).compact,
+        recipient_message: recipient_message
       )
       return
     end
 
-    stances = poll.stances.latest.where.not(participant_id: poll.author_id)
-    return if stances.empty?
+    stances = poll.stances.latest.where.not(participant_id: actor.id)
+    return if stances.empty? && Array(recipient_chatbot_ids).compact.empty?
 
     create_poll_announced_notification!(
       poll: poll,
-      actor: poll.author,
+      actor: actor,
       stances: stances,
+      recipient_chatbot_ids: Array(recipient_chatbot_ids).compact,
+      recipient_message: recipient_message
     )
   end
 

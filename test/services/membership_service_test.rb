@@ -447,7 +447,7 @@ class MembershipServiceTest < ActiveSupport::TestCase
     member = users(:member_normal)
     poll = PollService.create(params: {
       title: 'Return to an active poll', poll_type: 'poll', private: true,
-      group_id: groups(:group).id, poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+      group_id: groups(:group).id, poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: users(:admin))
     stance = poll.stances.latest.find_by!(participant: member)
     MembershipService.revoke(membership: groups(:group).membership_for(member), actor: member)
@@ -468,7 +468,7 @@ class MembershipServiceTest < ActiveSupport::TestCase
     group = groups(:group)
     poll = PollService.create(params: {
       title: 'Atomic removal', poll_type: 'poll', group_id: group.id,
-      poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: users(:admin))
     reader = TopicReader.for(user: member, topic: topics(:discussion_topic))
     reader.update!(guest: true)
@@ -547,7 +547,7 @@ class MembershipServiceTest < ActiveSupport::TestCase
     group = groups(:group)
     poll = PollService.create(params: {
       title: 'Return by invitation', poll_type: 'poll', private: true,
-      group_id: group.id, poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+      group_id: group.id, poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: users(:admin))
     stance = poll.stances.latest.find_by!(participant: member)
     StanceService.update(stance: stance, actor: member, params: {
@@ -602,7 +602,7 @@ class MembershipServiceTest < ActiveSupport::TestCase
       title: "Membership poll #{SecureRandom.hex(4)}",
       poll_type: "proposal",
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: group.id,
       specified_voters_only: true
     }, actor: @admin).tap do |poll|

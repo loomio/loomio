@@ -196,6 +196,7 @@ module Dev::FakeDataHelper
     names = option_names(args.delete(:option_count) || (2..7).to_a.sample)
     is_wip = args.delete(:wip)
     closing_at = is_wip ? nil : (args.delete(:closing_at) || 3.days.from_now)
+    opening_at = is_wip ? nil : (args.key?(:opening_at) ? args.delete(:opening_at) : Time.current)
 
     {
       poll_type: 'poll',
@@ -208,6 +209,7 @@ module Dev::FakeDataHelper
         Faker::Movies::Lebowski.quote,
         Faker::Movies::HitchhikersGuideToTheGalaxy.quote].sample,
       poll_option_names: names[args.fetch(:poll_type, :poll)],
+      opening_at: opening_at,
       closing_at: closing_at,
       specified_voters_only: false,
       custom_fields: {}

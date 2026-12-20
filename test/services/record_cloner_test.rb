@@ -38,7 +38,7 @@ class RecordClonerTest < ActiveSupport::TestCase
     @poll = PollService.create(params: {
       title: 'Test Poll',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: ['agree', 'disagree'],
       group_id: @group.id,
       topic_id: @discussion.topic_id
@@ -115,7 +115,7 @@ class RecordClonerTest < ActiveSupport::TestCase
     PollService.create(params: {
       title: 'Standalone Poll',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: ['agree', 'disagree'],
       group_id: @group.id
     }, actor: @user)
@@ -224,7 +224,7 @@ class RecordClonerTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: "Weighted poll",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: [ "agree", "disagree" ],
       group_id: @group.id,
       weighted_voting: true
@@ -261,7 +261,7 @@ class RecordClonerTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: "Anonymous poll",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: [ "agree", "disagree" ],
       group_id: @group.id,
       anonymous: true

@@ -4,7 +4,7 @@ module Views::Chatbot::Slack::Concerns
   private
 
   def render_slack_results(poll)
-    return if poll.scheduled?
+    return unless poll.opened? || poll.closed?
 
     if poll.results_visible?
       sd "**#{t(poll.closed_at ? :'poll_common.results' : :'poll_common.current_results')}**"

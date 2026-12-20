@@ -40,7 +40,15 @@ function buildPoll(overrides = {}) {
 }
 
 async function mountMembers(poll) {
-  const wrapper = shallowMount(PollMembers, {props: {poll}});
+  const wrapper = shallowMount(PollMembers, {
+    props: {poll},
+    global: {
+      stubs: {
+        'v-card': {template: '<div class="poll-members-form"><slot /></div>'},
+        'v-list': {template: '<div><slot /></div>'}
+      }
+    }
+  });
   vi.advanceTimersByTime(300);
   await flushPromises();
   return wrapper;
@@ -106,7 +114,7 @@ describe('poll voter weights', () => {
     expect(state.weightDialog).toBe(false);
   });
 
-  it('shows read-only voter weights without edit controls on anonymous weighted polls', async () => {
+  it('shows read-only voter weights without edit controls on opened anonymous weighted polls', async () => {
     mocks.fetch.mockResolvedValue({
       users: [mocks.users[7]],
       meta: {total: 1, guest_ids: [], group_admin_ids: [], topic_admin_ids: [], weights_by_user_id: {7: '2.5'}}
@@ -116,8 +124,33 @@ describe('poll voter weights', () => {
 
     expect(state.canManageWeights).toBe(false);
     expect(state.showReadOnlyWeights).toBe(true);
+    expect(state.canRemoveVoters).toBe(false);
     expect(state.weightsByUserId[7]).toBe('2.5');
     expect(wrapper.find('.poll-members-form__set-all').exists()).toBe(false);
     expect(wrapper.find('.poll-members-form__weight').exists()).toBe(false);
+  });
+
+  it('allows editing weights and removing voters on unopened anonymous weighted polls', async () => {
+    mocks.fetch.mockResolvedValue({
+      users: [mocks.users[7]],
+      meta: {total: 1, guest_ids: [], group_admin_ids: [], topic_admin_ids: [], weights_by_user_id: {7: '2.5'}}
+    });
+    mocks.patch.mockResolvedValue({voter_id: 7, weight: '3.25'});
+    const wrapper = await mountMembers(buildPoll({anonymous: true, openedAt: null, openingAt: null}));
+    const state = wrapper.vm.$.setupState;
+
+    expect(state.canManageWeights).toBe(true);
+    expect(state.showReadOnlyWeights).toBe(false);
+    expect(state.canRemoveVoters).toBe(true);
+    expect(wrapper.find('.poll-members-form__set-all').exists()).toBe(true);
+
+    state.openWeightDialog(mocks.users[7]);
+    state.weightValue = '3.25';
+    state.saveWeight();
+    await flushPromises();
+
+    expect(mocks.patch).toHaveBeenCalledWith('polls/42/set_voter_weight', {voter_id: 7, weight: '3.25'});
+    expect(state.weightsByUserId[7]).toBe('3.25');
+    expect(state.weightDialog).toBe(false);
   });
 });

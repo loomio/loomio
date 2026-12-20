@@ -77,7 +77,7 @@ export default
             this.makeCloneStance();
           }
         }
-      } else if (this.isScheduled && !this.stance) {
+      } else if (this.isUnopened && !this.stance) {
         // build a temporary stance so the vote form preview can render
         this.stance = Records.stances.build({pollId: this.poll.id});
       } else if (this.isPublicDemoPreview && !this.stance) {
@@ -100,8 +100,24 @@ export default
       return this.poll.isScheduled();
     },
 
+    isWip() {
+      if (typeof this.poll.isWip === 'function') { return this.poll.isWip(); }
+      const opened = typeof this.poll.isOpened === 'function' ? this.poll.isOpened() : Boolean(this.poll.openedAt);
+      return !opened && !this.isScheduled && !this.poll.closedAt;
+    },
+
+    isUnopened() {
+      if (typeof this.poll.isUnopened === 'function') { return this.poll.isUnopened(); }
+      const opened = typeof this.poll.isOpened === 'function' ? this.poll.isOpened() : Boolean(this.poll.openedAt);
+      return !opened && !this.poll.closedAt;
+    },
+
+    canManageVoters() {
+      return !this.poll.discardedAt && !this.poll.isClosed() && PollAbility.canAddVoters(this.poll);
+    },
+
     needsVoters() {
-      return (this.poll.isVotable() || this.isScheduled) &&
+      return this.poll.isVotable() &&
         this.poll.voteCountEligible === 0 &&
         PollAbility.canAddVoters(this.poll);
     },
@@ -155,6 +171,13 @@ export default
         persistent: false,
         props: { poll: this.poll }
       });
+    },
+    openScheduleModal() {
+      EventBus.$emit('openModal', {
+        component: 'PollScheduleModal',
+        persistent: false,
+        props: { poll: this.poll }
+      });
     }
   }
 };
@@ -163,13 +186,30 @@ export default
 
 <template lang="pug">
 .poll-common-action-panel(style="position: relative")
+  v-alert.poll-common-action-panel__draft.my-4(
+    v-if="isWip"
+    density="compact"
+    variant="tonal"
+    type="info"
+  )
+    .d-flex.flex-wrap.align-center.ga-2
+      span {{ $t('poll_common_action_panel.voting_not_open_yet') }}
+      v-spacer
+      v-btn.poll-common-action-panel__add-voters(v-if="canManageVoters && poll.voteCountEligible === 0" variant="elevated" color="primary" size="small" @click="openManageVoters()")
+        span {{ $t('poll_common_form.add_voters') }}
+      v-btn.poll-common-action-panel__open-voting(v-else-if="canManageVoters" variant="elevated" color="primary" size="small" @click="openScheduleModal()")
+        span {{ $t('poll_common_form.open_voting') }}
   v-alert.poll-common-action-panel__scheduled.my-4(
     v-if="isScheduled"
     density="compact"
     variant="tonal"
     type="info"
   )
-    span(v-t="{path: 'poll_common_action_panel.voting_opens_at', args: {poll_type: poll.translatedPollType(), time: exact(poll.openingAt)}}")
+    .d-flex.flex-wrap.align-center.ga-2
+      span {{ $t('poll_common_action_panel.voting_opens_at', {poll_type: poll.translatedPollType(), time: exact(poll.openingAt)}) }}
+      v-spacer
+      v-btn.poll-common-action-panel__schedule(v-if="canManageVoters" variant="tonal" color="primary" size="small" @click="openScheduleModal()")
+        span {{ $t('poll_common_form.open_and_close') }}
   v-alert.poll-common-action-panel__anonymous-closed-message.my-4(
     v-if="poll.anonymous && poll.isClosed()"
     density="compact"
@@ -177,16 +217,16 @@ export default
     type="info"
   )
     span(v-t="'poll_common_action_panel.anonymous'")
-  template(v-if="poll.isVotable() || isScheduled")
+  template(v-if="poll.isVotable() || isUnopened")
     v-alert.poll-common-action-panel__anonymous-message.my-4(
-      v-if='poll.anonymous && (stance || poll.anonymousBallotSubmitted) && !isScheduled'
+      v-if='poll.anonymous && (stance || poll.anonymousBallotSubmitted) && !isUnopened'
       density="compact"
       variant="tonal"
       type="warning"
     )
       span(v-t="'poll_common_action_panel.anonymous_voting_participant_notice'")
     v-alert.poll-common-action-panel__anonymous-message.my-4(
-      v-else-if='poll.anonymous && !isScheduled'
+      v-else-if='poll.anonymous && !isUnopened'
       density="compact"
       variant="tonal"
       type="info"
@@ -194,12 +234,12 @@ export default
       span(v-t="'poll_common_action_panel.anonymous_votes_are_stored_separately_from_voter_identities'")
     .poll-common-vote-form(
       v-if="stance && !stance.castAt && !poll.anonymousBallotSubmitted"
-      :class="{'poll-common-vote-form--preview': isScheduled}"
-      :style="isScheduled ? 'position: relative' : ''"
+      :class="{'poll-common-vote-form--preview': isUnopened}"
+      :style="isUnopened ? 'position: relative' : ''"
     )
-      h3.text-title-large.py-3.text-high-emphasis(v-if="!isScheduled" v-t="'poll_common.have_your_say'")
+      h3.text-title-large.py-3.text-high-emphasis(v-if="!isUnopened" v-t="'poll_common.have_your_say'")
       poll-common-directive(:stance='stance' name='vote-form' :key="poll.id")
-      v-overlay(v-if="isScheduled" contained model-value persistent opacity="0.25")
+      v-overlay(v-if="isUnopened" contained model-value persistent opacity="0.25")
 
     v-alert.poll-common-action-panel__no-voters.my-4(
       v-if="needsVoters"
@@ -212,7 +252,7 @@ export default
         v-btn.poll-common-action-panel__manage-voters(variant="tonal" color="primary" size="small" @click="openManageVoters")
           span(v-t="'poll_common_form.manage_voters'")
 
-    .poll-common-unable-to-vote(v-if='!stance && !isScheduled && !poll.anonymousBallotSubmitted && !needsVoters')
+    .poll-common-unable-to-vote(v-if='!stance && !isUnopened && !poll.anonymousBallotSubmitted && !needsVoters')
       v-alert.my-4(
         color="warning"
         variant="tonal"

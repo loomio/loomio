@@ -633,7 +633,7 @@ class PollServiceTest < ActiveSupport::TestCase
 
   test "result visibility can change in the same edit that opens a scheduled poll" do
     poll = create_poll(opening_at: 3.days.from_now, closing_at: 5.days.from_now, hide_results: 'until_closed')
-    PollService.update(poll: poll, actor: @user, params: {hide_results: 'off', opening_at: nil})
+    PollService.update(poll: poll, actor: @user, params: {hide_results: 'off', opening_at: Time.current})
     assert_empty poll.errors
     assert poll.reload.opened?
     assert_equal 'off', poll.hide_results
@@ -642,7 +642,7 @@ class PollServiceTest < ActiveSupport::TestCase
   test "an edit loaded before opening cannot reveal results after voting opens" do
     poll = create_poll(opening_at: 3.days.from_now, closing_at: 5.days.from_now, hide_results: 'until_closed')
     stale = Poll.find(poll.id)
-    PollService.update(poll: poll, actor: @user, params: {opening_at: nil})
+    PollService.update(poll: poll, actor: @user, params: {opening_at: Time.current})
     assert poll.reload.opened?
 
     PollService.update(poll: stale, actor: @user, params: {hide_results: 'off'})
@@ -653,7 +653,7 @@ class PollServiceTest < ActiveSupport::TestCase
   test "a stale result setting cannot bypass the current privacy lock" do
     poll = create_poll(opening_at: 3.days.from_now, closing_at: 5.days.from_now, hide_results: 'off')
     stale = Poll.find(poll.id)
-    PollService.update(poll: poll, actor: @user, params: {opening_at: nil, hide_results: 'until_closed'})
+    PollService.update(poll: poll, actor: @user, params: {opening_at: Time.current, hide_results: 'until_closed'})
     assert poll.reload.opened?
 
     PollService.update(poll: stale, actor: @user, params: {hide_results: 'until_vote'})
@@ -1104,6 +1104,7 @@ class PollServiceTest < ActiveSupport::TestCase
       title: "Test Poll #{SecureRandom.hex(4)}",
       poll_type: "proposal",
       poll_option_names: ["Agree", "Disagree"],
+      opening_at: Time.current,
       closing_at: 3.days.from_now,
       group_id: @group.id
     }.merge(overrides)

@@ -7,6 +7,7 @@ import UrlFor from '@/mixins/url_for';
 import { HandleDirective } from 'vue-slicksort';
 import { useI18n } from 'vue-i18n';
 import { pollReminderItems } from '@/shared/helpers/poll_reminder_items';
+import { mdiGreaterThan, mdiGreaterThanOrEqual } from '@mdi/js';
 
 export default {
   setup() {
@@ -221,8 +222,8 @@ export default {
 
     quorumOperatorItems() {
       return [
-        { title: this.$t('poll_common_form.quorum_at_least'), value: 'gte' },
-        { title: this.$t('poll_common_form.quorum_more_than'), value: 'gt' }
+        { title: this.$t('poll_common_form.quorum_at_least'), value: 'gte', icon: mdiGreaterThanOrEqual },
+        { title: this.$t('poll_common_form.quorum_more_than'), value: 'gt', icon: mdiGreaterThan }
       ];
     },
 
@@ -521,9 +522,16 @@ export default {
               :items="quorumOperatorItems"
               :label="t('poll_common_form.quorum_operator')"
               :rules="validate('quorumOperator')"
-              style="flex: 0 1 180px"
+              style="flex: 0 1 190px"
               hide-details="auto"
             )
+              template(v-slot:item="{ props: itemProps, item }")
+                v-list-item(v-bind="itemProps")
+                  template(v-slot:prepend)
+                    v-icon.mr-2.text-medium-emphasis(:icon="item.icon" size="small")
+              template(v-slot:selection="{ item }")
+                v-icon.mr-2.text-medium-emphasis(:icon="item.icon" size="small")
+                span {{ item.title }}
             v-number-input.poll-common-form__quorum(
               v-model="pollTemplate.quorumPct"
               :label="t('poll_common_form.quorum')"
@@ -576,8 +584,7 @@ export default {
           v-if="pollTemplate.stanceReasonRequired != 'disabled' && (!pollTemplate.config().per_option_reason_prompt)"
           v-model="pollTemplate.reasonPrompt"
           :label="$t('poll_common_form.reason_prompt')"
-          :hint="$t('poll_option_form.prompt_hint')"
-          :placeholder="$t('poll_common.reason_placeholder')")
+          :placeholder="$t('poll_option_form.prompt_hint')")
 
         v-checkbox(
           v-if="pollTemplate.stanceReasonRequired != 'disabled'"

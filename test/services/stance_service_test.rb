@@ -12,7 +12,7 @@ class StanceServiceTest < ActiveSupport::TestCase
     @poll = PollService.create(params: {
       title: 'Test Poll',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id,
       weighted_voting: true,
       poll_option_names: ['Agree', 'Disagree']
@@ -375,7 +375,7 @@ class StanceServiceTest < ActiveSupport::TestCase
     target_poll = PollService.create(params: {
       title: 'Target Poll',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id,
       poll_option_names: ['Agree', 'Disagree']
     }, actor: @admin)

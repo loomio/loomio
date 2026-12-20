@@ -12,7 +12,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
 
   test "reopen endpoint refuses closed polls whose results were hidden until close" do
     poll = PollService.create(params: {topic_id: topics(:discussion_topic).id, title: 'No reopening',
-      poll_type: 'proposal', poll_option_names: ['Agree'], closing_at: 2.days.from_now,
+      poll_type: 'proposal', poll_option_names: ['Agree'], opening_at: Time.current, closing_at: 2.days.from_now,
       hide_results: 'until_closed'}, actor: @admin)
     PollService.close(poll: poll, actor: @admin)
     sign_in @admin
@@ -49,7 +49,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     poll = PollService.create(params: {
       title: 'Working group election', poll_type: 'stv', group_id: @group.id,
       poll_option_names: %w[Alex Blair Casey], stv_seats: 1,
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: author)
     MembershipService.revoke(membership: @group.membership_for(author), actor: author)
     sign_in author.reload
@@ -71,7 +71,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       topic_id: @discussion.topic_id,
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     invitee = User.create!(name: "Invitee", email: "poll-invitee@example.test", email_verified: true)
     membership = @group.memberships.create!(user: invitee, inviter: @admin)
@@ -119,7 +119,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
   test "the API cannot switch voting mode after voting opens" do
     poll = PollService.create(params: {
       title: 'Open decision', poll_type: 'poll', topic_id: topics(:discussion_topic).id,
-      poll_option_names: %w[Yes No], closing_at: 5.days.from_now
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     sign_in @admin
 
@@ -137,7 +137,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       topic_id: @discussion.topic_id,
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
 
     sign_in @user
@@ -153,7 +153,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     poll = PollService.create(params: {
       title: 'Weighted choices', poll_type: 'poll', group_id: @group.id,
       poll_option_names: %w[Yes No], weighted_voting: true,
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     option = poll.poll_options.find_by!(name: 'Yes')
     poll.stances.latest.find_by!(participant: @user).update!(
@@ -182,7 +182,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       topic_id: @discussion.topic_id,
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
 
     sign_in @user
@@ -198,7 +198,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     poll = PollService.create(params: {
       title: 'Weighted rules', poll_type: 'proposal', group_id: @group.id,
       poll_option_names: %w[Agree Disagree], weighted_voting: true,
-      quorum_pct: 60, closing_at: 3.days.from_now
+      quorum_pct: 60, opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     poll.stances.latest.update_all(weight: 0)
     poll.stances.latest.find_by!(participant: @admin).update!(weight: 3)
@@ -232,7 +232,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     poll = PollService.create(params: {
       title: 'Fractional weighted results', poll_type: 'poll', group_id: @group.id,
       poll_option_names: %w[Yes No], weighted_voting: true, show_none_of_the_above: true,
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     poll.stances.latest.update_all(weight: 0)
     poll.stances.latest.find_by!(participant: @admin).update!(weight: '0.25')
@@ -274,7 +274,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       topic_id: @discussion.topic_id,
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       anonymous: true
     }, actor: @admin)
     poll.update_columns(closed_at: Time.current)
@@ -326,7 +326,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     viewer = users(:member_normal)
     poll = PollService.create(params: {
       title: 'Still needs my vote', poll_type: 'poll', group_id: @group.id,
-      poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     other_stance = poll.stances.latest.find_by!(participant: users(:member_loud))
     StanceService.update(stance: other_stance, actor: users(:member_loud), params: {choice: {'Yes' => 1}})
@@ -354,7 +354,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
           title: 'Pending invitation', poll_type: 'proposal', topic_id: topic.id,
           anonymous: anonymous, specified_voters_only: true,
           recipient_user_ids: [viewer.id, other.id], hide_results: 'until_closed',
-          poll_option_names: %w[Agree Disagree], closing_at: 3.days.from_now
+          poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 3.days.from_now
         }, actor: actor)
         PollService.invite(poll: poll, actor: actor,
                            params: {recipient_user_ids: [viewer.id, other.id]}) unless anonymous
@@ -403,7 +403,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       poll = PollService.create(params: {
         title: 'Revoked invitation', poll_type: 'proposal', topic_id: topic.id,
         anonymous: anonymous, specified_voters_only: true, recipient_user_ids: [viewer.id],
-        poll_option_names: %w[Agree Disagree], closing_at: 3.days.from_now
+        poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 3.days.from_now
       }, actor: @admin)
       PollService.invite(poll: poll, actor: @admin,
                          params: {recipient_user_ids: [viewer.id]}) unless anonymous
@@ -427,7 +427,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       topic_id: @discussion.topic_id,
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
 
     sign_in @user
@@ -445,7 +445,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       poll_type: "poll",
       private: true,
       group_id: private_group.id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["engage"]
     }, actor: poll_author)
     guest_poll.add_guest!(@user, poll_author)
@@ -454,7 +454,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       poll_type: "poll",
       private: true,
       group_id: private_group.id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["ignore"]
     }, actor: poll_author)
 
@@ -484,7 +484,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       poll_type: "poll",
       private: false,
       group_id: public_group.id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["engage"]
     }, actor: poll_author)
 
@@ -507,7 +507,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     assert_difference ["Poll.count", "Topic.count"], 1 do
       post :create, params: {poll: {
         title: "Direct decision", poll_type: "proposal", options: %w[agree disagree],
-        closing_at: 3.days.from_now
+        opening_at: Time.current, closing_at: 3.days.from_now
       }}
     end
 
@@ -549,7 +549,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
           group_id: @group.id,
           options: %w[agree abstain disagree],
           weighted_voting: true,
-          closing_at: 3.days.from_now.at_beginning_of_hour
+          opening_at: Time.current, closing_at: 3.days.from_now.at_beginning_of_hour
         }
       }
     end
@@ -575,7 +575,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
           poll_type: 'proposal',
           group_id: @group.id,
           options: %w[agree disagree],
-          closing_at: 3.days.from_now.at_beginning_of_hour
+          opening_at: Time.current, closing_at: 3.days.from_now.at_beginning_of_hour
         }
       }
     end
@@ -594,7 +594,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       topic_id: @discussion.topic_id,
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
 
     sign_in @admin
@@ -680,7 +680,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     group.add_admin!(@admin)
     poll = PollService.create(params: {
       title: "public anonymous poll", poll_type: "proposal", anonymous: true, group_id: group.id,
-      poll_option_names: %w[agree disagree], closing_at: 5.days.from_now
+      poll_option_names: %w[agree disagree], opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     PollService.close(poll: poll, actor: @admin)
     assert LoggedOutUser.new.can?(:show, poll)
@@ -715,7 +715,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     TopicReader.for(user: @admin, topic: @discussion.topic).update!(admin: true, guest: true)
     poll = PollService.create(params: {
       title: "direct anonymous poll", poll_type: "proposal", anonymous: true, specified_voters_only: true,
-      topic_id: @discussion.topic_id, poll_option_names: %w[agree disagree], closing_at: 5.days.from_now
+      topic_id: @discussion.topic_id, poll_option_names: %w[agree disagree], opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     PollService.invite(poll: poll, actor: @admin, params: {recipient_user_ids: [@user.id]})
     PollService.close(poll: poll, actor: @admin)
@@ -828,7 +828,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @group.id,
       poll_option_names: %w[agree disagree abstain],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
 
     sign_in @admin
@@ -842,7 +842,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
   test "identified votes search without exposing email to an ordinary member" do
     poll = PollService.create(params: {
       title: 'Search voters', poll_type: 'proposal', group_id: @group.id,
-      poll_option_names: %w[Agree Disagree], closing_at: 5.days.from_now
+      poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     sign_in @user
 
@@ -862,7 +862,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
   test "identified votes page through voters invited at the same moment without repeats" do
     poll = PollService.create(params: {
       title: 'Bulk invited voters', poll_type: 'proposal', group_id: @group.id,
-      poll_option_names: %w[Agree Disagree], closing_at: 5.days.from_now
+      poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     poll.stances.update_all(created_at: Time.zone.parse('2026-09-01 12:00'), cast_at: nil)
     sign_in @admin
@@ -886,7 +886,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
   test "identified votes deny a viewer without access to the poll" do
     poll = PollService.create(params: {
       title: 'Private voters', poll_type: 'proposal', group_id: @group.id,
-      poll_option_names: %w[Agree Disagree], closing_at: 5.days.from_now
+      poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     sign_in @alien
 
@@ -898,7 +898,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
   test "identified public poll votes omit private voter details for an outside viewer" do
     poll = Poll.create!(
       title: 'Public voters', poll_type: 'proposal', topic: discussions(:public_discussion).topic,
-      author: @admin, poll_option_names: %w[Agree Disagree], closing_at: 5.days.from_now
+      author: @admin, poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 5.days.from_now
     )
     Stance.create!(poll: poll, participant: @user, inviter: @admin)
     sign_in @alien
@@ -915,7 +915,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
   test "identified direct-topic votes do not use group voter details" do
     poll = Poll.create!(
       title: 'Direct voters', poll_type: 'proposal', topic: topics(:direct_topic),
-      author: @admin, poll_option_names: %w[Agree Disagree], closing_at: 5.days.from_now
+      author: @admin, poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 5.days.from_now
     )
     Stance.create!(poll: poll, participant: @admin, inviter: @admin)
     sign_in @admin
@@ -933,7 +933,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     poll = PollService.create(params: {
       title: 'Weighted voters', poll_type: 'proposal', group_id: @group.id,
       poll_option_names: %w[Agree Disagree], weighted_voting: true,
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     poll.stances.latest.find_by!(participant: @user).update!(weight: '2.5')
     sign_in @admin
@@ -949,7 +949,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
   test "identified votes hide choices and ignore option filtering until the viewer votes" do
     poll = PollService.create(params: {
       title: 'Hidden results', poll_type: 'proposal', group_id: @group.id,
-      hide_results: 'until_vote', poll_option_names: %w[Agree Disagree], closing_at: 5.days.from_now
+      hide_results: 'until_vote', poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     option = poll.poll_options.first
     stance = poll.stances.latest.find_by!(participant: @admin)
@@ -974,7 +974,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
   test "identified votes in a hidden-until-closed poll show only the viewer's row while open" do
     poll = PollService.create(params: {
       title: 'Closed results only', poll_type: 'proposal', group_id: @group.id,
-      hide_results: 'until_closed', poll_option_names: %w[Agree Disagree], closing_at: 5.days.from_now
+      hide_results: 'until_closed', poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     option = poll.poll_options.first
     poll.stances.latest.find_by!(participant: @admin).update!(
@@ -999,7 +999,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       topic_id: @discussion.topic_id,
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
 
     sign_in @admin
@@ -1020,7 +1020,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       weighted_voting: true,
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     create_anonymous_ballot(poll: poll, voter: @user)
 
@@ -1047,7 +1047,7 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
       anonymous: true,
       group_id: @group.id,
       poll_option_names: %w[agree disagree abstain],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
   end
 

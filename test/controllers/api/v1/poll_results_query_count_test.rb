@@ -107,7 +107,7 @@ class Api::V1::PollResultsQueryCountTest < ActionController::TestCase
     params = {
       title: 'Query count', poll_type: 'poll', group_id: @group.id,
       poll_option_names: Array.new(options_count) { |i| "Option #{i}" },
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }
     params[:weighted_voting] = true if weighted
     poll = PollService.create(params:, actor: @admin)

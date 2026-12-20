@@ -87,17 +87,13 @@ A proposal or poll goes through these stages.
 
 ### 1. Create it
 
-Give it a title and details, check its options and settings, and set a closing time. Then choose when voting opens:
-
-- **Voting opens immediately** opens it as soon as you start it.
-- An **Opening date** schedules it. People can see it before then, but they cannot vote until it opens.
-- If you do neither, it is saved as a draft.
+Give it a title and details, check its options and settings, then select **Next: Voters** to choose who can vote and **Next: Open & close** to open voting now, schedule it for later, or save it as a draft. Nothing is saved or sent until you finish step 3.
 
 <!-- translation-section: 2-voting-opens -->
 
 ### 2. Voting opens
 
-When voting opens, Loomio notifies the people you invited. See [Manage voters](../manage_voters/).
+If you save a poll as a draft or schedule it for later, people who can read the thread can see the poll, and admins can still edit details, add or remove voters, or adjust vote weights in [Manage voters](../manage_voters/) before voting opens. People cannot vote until voting opens.
 
 <!-- translation-section: 3-people-vote -->
 

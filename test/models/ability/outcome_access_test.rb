@@ -6,7 +6,7 @@ class Ability::OutcomeAccessTest < ActiveSupport::TestCase
       coordinator = fixture == :discussion_topic ? users(:admin) : users(:guest_admin_normal)
       poll = PollService.create(params: {
         title: 'Outcome announcement boundary', poll_type: 'proposal',
-        poll_option_names: %w[Yes No], closing_at: 1.day.from_now,
+        poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 1.day.from_now,
         topic_id: topics(fixture).id, notify_on_open: false
       }, actor: coordinator)
       outcome = Outcome.new(poll: poll, author: coordinator, statement: 'Proposed conclusion')
@@ -26,7 +26,7 @@ class Ability::OutcomeAccessTest < ActiveSupport::TestCase
     build = ->(**params) {
       PollService.create(params: {
         title: 'Outcome timing', poll_type: 'proposal', poll_option_names: %w[Yes No],
-        closing_at: 1.day.from_now, group_id: groups(:group).id, notify_on_open: false, **params
+        opening_at: Time.current, closing_at: 1.day.from_now, group_id: groups(:group).id, notify_on_open: false, **params
       }, actor: admin)
     }
     outcome_on = ->(poll) { Outcome.new(poll: poll, author: admin, statement: 'Conclusion') }

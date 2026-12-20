@@ -56,7 +56,7 @@ class Api::V1::VersionsControllerTest < ActionController::TestCase
         title: "Hidden results poll",
         poll_type: "proposal",
         poll_option_names: %w[Agree Disagree],
-        closing_at: 2.days.from_now,
+        opening_at: Time.current, closing_at: 2.days.from_now,
         hide_results: "off"
       },
       actor: admin
@@ -104,7 +104,7 @@ class Api::V1::VersionsControllerTest < ActionController::TestCase
         title: "Revoked stance poll",
         poll_type: "proposal",
         poll_option_names: %w[Agree Disagree],
-        closing_at: 2.days.from_now,
+        opening_at: Time.current, closing_at: 2.days.from_now,
         hide_results: "off"
       },
       actor: admin

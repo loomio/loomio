@@ -192,7 +192,7 @@ class AccountPollHistoryTest < ActiveSupport::TestCase
   def create_poll(**overrides)
     poll = PollService.create(params: {
       title: 'Account history poll', topic_id: @topic.id, poll_type: 'proposal',
-      closing_at: 3.days.from_now, poll_option_names: ['One', 'Two', 'Three']
+      opening_at: Time.current, closing_at: 3.days.from_now, poll_option_names: ['One', 'Two', 'Three']
     }.merge(overrides), actor: @admin)
     assert poll.persisted?, poll.errors.full_messages.join(', ')
     poll

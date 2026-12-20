@@ -130,6 +130,20 @@ class Api::V1::StancesController < Api::V1::RestfulController
   end
 
   def revoke
+    poll = Poll.find(params[:poll_id])
+    if poll.anonymous?
+      poll.with_topic_lock do
+        poll.reload
+        poll.lock!
+        current_user.ability.authorize! :remove_anonymous_voter, poll
+        poll.anonymous_poll_voters.where(voter_id: params[:participant_id]).delete_all
+        poll.update!(specified_voters_only: true) unless poll.specified_voters_only?
+        poll.update_counts!
+      end
+      render json: { removed: true }
+      return
+    end
+
     @stance = Stance.latest.find_by(participant_id: params[:participant_id], poll_id: params[:poll_id])
     current_user.ability.authorize! :remove, @stance
 

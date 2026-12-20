@@ -56,7 +56,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
       topic_id: @discussion.topic_id,
       hide_results: 'until_closed',
       poll_option_names: %w[agree disagree],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: users(:admin))
 
     component = Views::Topics::Show.new(
@@ -91,7 +91,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Pages Test Proposal",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree abstain]
@@ -110,7 +110,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Stance Test Proposal",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree abstain],
@@ -158,7 +158,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Poll Created Component Test",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree abstain]
@@ -179,7 +179,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Stance Proposal",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree abstain],
@@ -204,7 +204,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Revoked Stance Proposal",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree abstain],
@@ -253,7 +253,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
       poll_type: 'proposal',
       topic_id: @discussion.topic_id,
       poll_option_names: %w[agree disagree],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: users(:admin))
     stance = poll.stances.find_by!(participant_id: @user.id)
     stance.update!(
@@ -277,7 +277,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Poll Type Stance",
       poll_type: "poll",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[Apple Banana],
@@ -302,7 +302,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Dot Vote Stance",
       poll_type: "dot_vote",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[Red Blue],
@@ -331,7 +331,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Score Stance",
       poll_type: "score",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[Alpha Beta],
@@ -357,7 +357,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Ranked Choice Stance",
       poll_type: "ranked_choice",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[First Second Third],
@@ -412,7 +412,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Exported poll",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree]
@@ -449,7 +449,7 @@ class PagesPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Export Test Proposal",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree abstain]

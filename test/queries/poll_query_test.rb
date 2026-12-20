@@ -11,7 +11,7 @@ class PollQueryTest < ActiveSupport::TestCase
         poll_type: "poll",
         title: "Test poll #{SecureRandom.hex(4)}",
         poll_option_names: ["engage"],
-        closing_at: 5.days.from_now,
+        opening_at: Time.current, closing_at: 5.days.from_now,
         notify_on_closing_soon: "voters"
       }
       p = PollService.build(params: defaults.merge(attrs), actor: attrs[:author] || @user)
@@ -33,15 +33,15 @@ class PollQueryTest < ActiveSupport::TestCase
     @participated.stances.create!(participant_id: @user.id, inviter: @authored.author)
     @participated.add_guest!(@user, @authored.author)
 
-    @in_a_discussion = make_poll(topic: @discussion.topic, closing_at: 5.days.from_now)
-    @in_a_group = PollService.create(params: { title: "In group #{SecureRandom.hex(4)}", poll_type: 'poll', group_id: @group.id, closing_at: 5.days.from_now, poll_option_names: ['engage'] }, actor: @user)
+    @in_a_discussion = make_poll(topic: @discussion.topic, opening_at: Time.current, closing_at: 5.days.from_now)
+    @in_a_group = PollService.create(params: { title: "In group #{SecureRandom.hex(4)}", poll_type: 'poll', group_id: @group.id, opening_at: Time.current, closing_at: 5.days.from_now, poll_option_names: ['engage'] }, actor: @user)
 
     hex2 = SecureRandom.hex(4)
     rando_author = User.create!(name: "rando#{hex2}", email: "rando#{hex2}@example.com", username: "rando#{hex2}")
-    @rando = make_poll(author: rando_author, closing_at: 5.days.from_now)
+    @rando = make_poll(author: rando_author, opening_at: Time.current, closing_at: 5.days.from_now)
     other_group = Group.create!(name: "Other Group #{hex2}", handle: "othergroup#{hex2}")
     other_group.add_admin!(rando_author)
-    @rando_in_group = PollService.create(params: { title: "Rando group #{SecureRandom.hex(4)}", poll_type: 'poll', group_id: other_group.id, closing_at: 5.days.from_now, poll_option_names: ['engage'] }, actor: rando_author)
+    @rando_in_group = PollService.create(params: { title: "Rando group #{SecureRandom.hex(4)}", poll_type: 'poll', group_id: other_group.id, opening_at: Time.current, closing_at: 5.days.from_now, poll_option_names: ['engage'] }, actor: rando_author)
 
     ActionMailer::Base.deliveries.clear
   end
@@ -134,7 +134,7 @@ class PollQueryTest < ActiveSupport::TestCase
       title: 'Anonymous pending votes', poll_type: 'poll', anonymous: true,
       group_id: @group.id, specified_voters_only: true,
       recipient_user_ids: [viewer.id, users(:member_loud).id],
-      poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: users(:admin))
     pending = ->(user) {
       PollQuery.filter(chain: PollQuery.relevant_to(user: user), params: {status: 'vote'}, user: user)
@@ -153,7 +153,7 @@ class PollQueryTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: 'Working group election', poll_type: 'stv', group_id: @group.id,
       poll_option_names: %w[Alex Blair Casey], stv_seats: 1,
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: author)
     assert PollQuery.relevant_to(user: author).exists?(poll.id)
     assert_not poll.stances.latest.cast.exists?(participant_id: author.id)
@@ -184,7 +184,7 @@ class PollQueryTest < ActiveSupport::TestCase
       poll = PollService.create(params: {
         title: 'Private group poll', poll_type: 'proposal',
         topic_id: topics(:discussion_topic).id, anonymous: anonymous,
-        poll_option_names: %w[agree disagree], closing_at: 3.days.from_now
+        poll_option_names: %w[agree disagree], opening_at: Time.current, closing_at: 3.days.from_now
       }, actor: users(:admin))
       hide_results_modes = anonymous ? %w[until_closed] : %w[off until_vote until_closed]
 
@@ -337,7 +337,7 @@ class PollQueryTest < ActiveSupport::TestCase
       poll_type: "poll",
       private: true,
       group_id: private_group.id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["engage"]
     }, actor: poll_author)
     guest_poll.add_guest!(@user, poll_author)
@@ -347,7 +347,7 @@ class PollQueryTest < ActiveSupport::TestCase
       poll_type: "poll",
       private: true,
       group_id: private_group.id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["ignore"]
     }, actor: poll_author)
 
@@ -371,7 +371,7 @@ class PollQueryTest < ActiveSupport::TestCase
       poll_type: "poll",
       private: false,
       group_id: public_group.id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["engage"]
     }, actor: public_author)
 
@@ -458,7 +458,7 @@ class PollQueryTest < ActiveSupport::TestCase
       poll_type: "poll",
       private: true,
       group_id: child.id,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: [ "engage" ]
     }, actor: users(:admin))
     [ child, poll ]

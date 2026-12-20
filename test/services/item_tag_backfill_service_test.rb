@@ -10,7 +10,7 @@ class ItemTagBackfillServiceTest < ActiveSupport::TestCase
     discussion.update_pg_search_document
     comment = CommentService.create(comment: Comment.new(parent: discussion, body: 'Tagged comment'), actor: actor)
     poll = PollService.create(params: {topic_id: topic.id, title: 'Tagged poll', poll_type: 'proposal',
-      poll_option_names: ['Agree'], closing_at: 2.days.from_now}, actor: actor)
+      poll_option_names: ['Agree'], opening_at: Time.current, closing_at: 2.days.from_now}, actor: actor)
     stance = poll.stances.latest.find_by!(participant: actor)
     stance.choice = 'Agree'
     stance.reason = 'Vote reason'

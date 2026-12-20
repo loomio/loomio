@@ -7,12 +7,14 @@ class PollTest < ActiveSupport::TestCase
   end
 
   def poll_params(**overrides)
+    closing_at = overrides.key?(:closing_at) ? overrides[:closing_at] : 5.days.from_now
     {
       poll_type: "poll",
       title: "Test poll",
       details: "with a description",
       poll_option_names: ["engage"],
-      closing_at: 5.days.from_now,
+      opening_at: (Time.current if closing_at),
+      closing_at: closing_at,
       notify_on_closing_soon: "voters",
       notify_on_open: false
     }.merge(overrides)

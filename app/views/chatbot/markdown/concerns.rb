@@ -128,7 +128,7 @@ module Views::Chatbot::Markdown::Concerns
   end
 
   def render_results(poll)
-    return if poll.scheduled?
+    return unless poll.opened? || poll.closed?
 
     if (poll.vote_count_cast > 0) || poll.closed_at
       if poll.results_visible?

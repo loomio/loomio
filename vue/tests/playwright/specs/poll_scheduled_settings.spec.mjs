@@ -8,7 +8,6 @@ const disabled = /v-input--disabled/;
 
 async function openSettings(page) {
   await pollAction(page, 'edit_poll');
-  await page.locator('.poll-common-form__more-settings').click();
 }
 
 // Saves the form and reloads, so later checks see what was saved.

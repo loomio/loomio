@@ -87,6 +87,7 @@ export default class PollModel extends BaseModel {
       recipientUserIds: [],
       recipientChatbotIds: [],
       recipientEmails: [],
+      includeActor: true,
       notifyRecipients: true,
       shuffleOptions: false,
       showNoneOfTheAbove: false,
@@ -285,8 +286,11 @@ export default class PollModel extends BaseModel {
   }
 
   bestNamedId() {
-    const target = (this.id && this) || (this.discussionId && this.discussion()) || (this.groupId && this.group());
-    return target ? target.namedId() : {};
+    if (this.id) { return { poll_id: this.id }; }
+    if (this.discussionId) { return { discussion_id: this.discussionId }; }
+    if (this.topicId) { return { topic_id: this.topicId }; }
+    if (this.groupId) { return { group_id: this.groupId }; }
+    return {};
   }
 
   voters() {
@@ -401,6 +405,15 @@ export default class PollModel extends BaseModel {
     return !!this.openingAt && !this.isOpened();
   }
 
+  // Matches the server's Poll#wip?.
+  isWip() {
+    return !this.isOpened() && !this.isScheduled() && !this.isClosed();
+  }
+
+  isUnopened() {
+    return !this.isOpened() && !this.isClosed();
+  }
+
   // Match the server's Poll#active?: voting ends at closingAt, even before the
   // expiry job sets closedAt.
   isVotable() {
@@ -412,6 +425,12 @@ export default class PollModel extends BaseModel {
     return (this.closedAt != null);
   }
 
+  open(params = {}) {
+    this.processing = true;
+    return Records.polls.remote.postMember(this.key, 'open', params)
+      .finally(() => { return this.processing = false; });
+  }
+
   close() {
     this.processing = true;
     return Records.polls.remote.postMember(this.key, 'close')
@@ -420,8 +439,13 @@ export default class PollModel extends BaseModel {
 
   reopen() {
     this.processing = true;
-    return Records.polls.remote.postMember(this.key, 'reopen', {poll: {closing_at: this.closingAt, opening_at: this.openingAt}})
-    .finally(() => { return this.processing = false; });
+    return Records.polls.remote.postMember(this.key, 'reopen', {
+      poll: {
+        closing_at: this.closingAt,
+        opening_at: this.openingAt,
+        notify_on_closing_soon: this.notifyOnClosingSoon
+      }
+    }).finally(() => { return this.processing = false; });
   }
 
   notifyAction() {

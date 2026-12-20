@@ -164,7 +164,7 @@ export default new class PollService {
 
       edit_poll: {
         name: 'action_dock.edit_poll_type',
-        menu: true,
+        ...(poll.isWip?.() ? { dock: 2 } : { menu: true }),
         nameArgs() { return {pollType: poll.translatedPollType()}; },
         icon: 'mdi-pencil',
         canPerform() { return PollAbility.canUpdate(poll); },
@@ -216,7 +216,7 @@ export default new class PollService {
         name: 'poll_common_form.manage_voters',
         dock: 2,
         canPerform() {
-          if (poll.discardedAt || poll.closedAt || (!poll.isOpened() && !poll.isScheduled())) { return false; }
+          if (poll.discardedAt || poll.closedAt) { return false; }
           return PollAbility.canAddVoters(poll);
         },
         perform() {
@@ -278,6 +278,29 @@ export default new class PollService {
         }
       },
 
+      schedule_poll: {
+        icon: 'mdi-calendar-clock',
+        name: (poll.openedAt ? 'poll_common_form.change_closing_time' : 'poll_common_form.open_and_close'),
+        menu: true,
+        canPerform() {
+          return !poll.discardedAt && !poll.closedAt && PollAbility.canUpdate(poll);
+        },
+        perform() {
+          if (!poll.openedAt && poll.voteCountEligible === 0) {
+            return openModal({
+              component: 'PollMembers',
+              persistent: false,
+              props: { poll }
+            });
+          }
+          return openModal({
+            component: 'PollScheduleModal',
+            persistent: false,
+            props: { poll }
+          });
+        }
+      },
+
       reopen_poll: {
         icon: 'mdi-refresh',
         name: 'common.action.reopen',
@@ -287,7 +310,7 @@ export default new class PollService {
         },
         perform() {
           return openModal({
-            component: 'PollCommonReopenModal',
+            component: 'PollScheduleModal',
             props: { poll }});
         }
       },

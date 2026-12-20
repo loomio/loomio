@@ -35,7 +35,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
     @poll = PollService.create(
       params: {
         title: "Direct anonymous poll", topic_id: topics(:direct_topic).id,
-        poll_type: "proposal", closing_at: 3.days.from_now, anonymous: true,
+        poll_type: "proposal", opening_at: Time.current, closing_at: 3.days.from_now, anonymous: true,
         poll_option_names: ["Agree", "Disagree"]
       },
       actor: users(:guest_admin_normal)
@@ -79,7 +79,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Identified voter relations",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         poll_option_names: [ "Agree", "Disagree" ]
       },
@@ -109,7 +109,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Incremental anonymous electorate",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -150,7 +150,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Existing anonymous electorate",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -181,7 +181,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Atomic anonymous invitation",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -208,7 +208,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
     legacy_poll = Poll.new(
       title: "Legacy anonymous poll",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @poll.topic,
       author: @admin,
       anonymous: true,
@@ -224,7 +224,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Identified poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         poll_option_names: ["Agree", "Disagree"]
       },
@@ -332,7 +332,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Short detached anonymous poll",
         poll_type: "proposal",
-        closing_at: 23.hours.from_now,
+        opening_at: Time.current, closing_at: 23.hours.from_now,
         group_id: @group.id,
         anonymous: true,
         poll_option_names: ["Agree", "Disagree"]
@@ -535,7 +535,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Specified anonymous poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -586,7 +586,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Specified anonymous poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -627,7 +627,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Specified anonymous poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -670,7 +670,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Direct anonymous poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         topic_id: topic.id,
         anonymous: true,
         specified_voters_only: true,
@@ -701,7 +701,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Other poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         poll_option_names: ["Agree", "Disagree"]
       },
@@ -756,7 +756,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Anonymous ranked poll",
         poll_type: "ranked_choice",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         choice_count_min: 3,
@@ -820,7 +820,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
 
   def create_anonymous_poll(**settings)
     PollService.create(params: {
-      title: "Detached anonymous poll", poll_type: "proposal", closing_at: 3.days.from_now,
+      title: "Detached anonymous poll", poll_type: "proposal", opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id, anonymous: true, poll_option_names: ["Agree", "Disagree"], **settings
     }, actor: @admin)
   end

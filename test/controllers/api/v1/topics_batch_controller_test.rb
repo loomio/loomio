@@ -126,7 +126,7 @@ class Api::V1::TopicsBatchControllerTest < ActionDispatch::IntegrationTest
       title: "Open poll",
       poll_type: "proposal",
       poll_option_names: %w[Agree Disagree],
-      closing_at: 2.days.from_now,
+      opening_at: Time.current, closing_at: 2.days.from_now,
       topic_id: @t2.id,
       group_id: @group.id
     }, actor: @admin)
@@ -197,14 +197,14 @@ class Api::V1::TopicsBatchControllerTest < ActionDispatch::IntegrationTest
     old_discard_time = 2.days.ago.change(usec: 0)
     old_poll = PollService.create(params: {
       title: "Already deleted poll", poll_type: "proposal",
-      poll_option_names: %w[Yes No], closing_at: 2.days.from_now,
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 2.days.from_now,
       topic_id: @t1.id, group_id: @group.id
     }, actor: @admin)
     old_poll.update_columns(discarded_at: old_discard_time, discarded_by: @admin.id)
 
     live_poll = PollService.create(params: {
       title: "Live poll", poll_type: "proposal",
-      poll_option_names: %w[Yes No], closing_at: 2.days.from_now,
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 2.days.from_now,
       topic_id: @t1.id, group_id: @group.id
     }, actor: @admin)
 
@@ -282,7 +282,7 @@ class Api::V1::TopicsBatchControllerTest < ActionDispatch::IntegrationTest
   test "batch move to direct rejects whole batch when any topic has an anonymous poll" do
     PollService.create(params: {
       title: "Anon poll", poll_type: "proposal",
-      poll_option_names: %w[Yes No], closing_at: 2.days.from_now,
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 2.days.from_now,
       topic_id: @t2.id, group_id: @group.id, anonymous: true
     }, actor: @admin)
     sign_in_as @admin

@@ -331,6 +331,7 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
         anonymous: true,
         weighted_voting: true,
         poll_option_names: poll_option_names,
+        opening_at: Time.current,
         closing_at: 3.days.from_now,
         notify_on_open: false,
         **extra

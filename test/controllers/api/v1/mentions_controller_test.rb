@@ -329,7 +329,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
       params: {
         title: "Standalone Poll #{SecureRandom.hex(4)}",
         poll_type: "proposal",
-        closing_at: 2.days.from_now,
+        opening_at: Time.current, closing_at: 2.days.from_now,
         group_id: group.id
       },
       actor: admin
@@ -338,7 +338,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
       params: {
         title: "Embedded Poll #{SecureRandom.hex(4)}",
         poll_type: "proposal",
-        closing_at: 2.days.from_now,
+        opening_at: Time.current, closing_at: 2.days.from_now,
         topic_id: sibling_discussion.topic_id
       },
       actor: admin
@@ -570,7 +570,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
       params: {
         title: "Approve Q3 budget",
         poll_type: "proposal",
-        closing_at: 2.days.from_now,
+        opening_at: Time.current, closing_at: 2.days.from_now,
         topic_id: discussion.topic_id
       },
       actor: admin
@@ -651,7 +651,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
         title: "Hidden results poll",
         poll_type: "proposal",
         hide_results: "until_closed",
-        closing_at: 2.days.from_now,
+        opening_at: Time.current, closing_at: 2.days.from_now,
         topic_id: discussion.topic_id
       },
       actor: admin

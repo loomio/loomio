@@ -43,7 +43,7 @@ class Api::V1::InvitationLimitTest < ActionController::TestCase
   test 'a rejected poll invitation batch rolls back voters readers and notifications' do
     poll = PollService.create(params: {
       title: 'Vote invitation', poll_type: 'proposal', topic_id: @discussion.topic_id,
-      specified_voters_only: true, poll_option_names: [ 'Agree' ], closing_at: 3.days.from_now
+      specified_voters_only: true, poll_option_names: [ 'Agree' ], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @actor)
 
     assert_rejected_without_changes(poll_id: poll.id, notify_recipients: true)
@@ -53,7 +53,7 @@ class Api::V1::InvitationLimitTest < ActionController::TestCase
     poll = PollService.create(params: {
       title: 'Anonymous invitation', poll_type: 'proposal', topic_id: @discussion.topic_id,
       specified_voters_only: true, anonymous: true,
-      poll_option_names: [ 'Agree' ], closing_at: 3.days.from_now
+      poll_option_names: [ 'Agree' ], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @actor)
 
     assert_rejected_without_changes(poll_id: poll.id, notify_recipients: true)
@@ -63,7 +63,7 @@ class Api::V1::InvitationLimitTest < ActionController::TestCase
     poll = PollService.create(params: {
       title: 'Silent invitation', poll_type: 'proposal', topic_id: @discussion.topic_id,
       specified_voters_only: true, anonymous: true,
-      poll_option_names: [ 'Agree' ], closing_at: 3.days.from_now
+      poll_option_names: [ 'Agree' ], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @actor)
 
     assert_rejected_without_changes(poll_id: poll.id, notify_recipients: false)

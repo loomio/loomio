@@ -44,6 +44,7 @@ module Dev::DashboardHelper
         poll_type: 'poll',
         poll_option_names: ["Apple", "Banana"],
         title: name,
+        opening_at: Time.current,
         closing_at: 3.days.from_now,
         group_id: discussion.group_id,
         topic_id: discussion.topic_id

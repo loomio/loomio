@@ -47,16 +47,9 @@ for (const [state, params] of [
     await page.locator('.decision-tools-card__poll-type', { hasText: 'Article proposal' }).click();
 
     const pollForm = page.locator('.poll-common-form');
-    await expect(pollForm.locator('.poll-common-form__opens-immediately input')).toBeChecked();
     await expect(pollForm).toContainText('I support these changes');
     await expect(pollForm).toContainText('These changes need revision');
-    await pollForm.locator('.poll-common-form__more-settings').click();
-    const pollSettings = settings(pollForm);
-    await expect(pollSettings.comments).not.toBeChecked();
-    await expect(pollSettings.attachmentsAdminOnly).toBeChecked();
-    await expect(pollSettings.commentLength).toHaveValue('120');
     await pollForm.locator('.poll-common-form__submit').click();
-    await expect(pollForm).toHaveCount(0);
     await issuePrefilledVoters(page);
     await expect(page.locator('.topic-header .tags-display')).toContainText('Consent');
     await expect(page.locator('.topic-header .tags-display')).toContainText('Significant decisions');

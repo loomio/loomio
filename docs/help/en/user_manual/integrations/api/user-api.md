@@ -565,7 +565,8 @@ Create a poll as the API-key user.
 | `poll_options_attributes` | Alternative to `options`: an array of option objects with names, meanings, prompts, icons, and ordering. See [Create a poll with detailed options](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | String, optional. Shared prompt for the voting reason, used by poll types without per-option prompts, such as `poll`, `score`, and `ranked_choice` |
 | `stance_reason_required` | String, default `optional`. Values: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. The last two apply to the `disagree` and `block` icons. Anonymous polls disable voting reasons |
-| `closing_at` | ISO 8601 string or null, default null. Example: `2026-09-01T12:00:00Z`. If null, voting is disabled and poll is considered work in progress |
+| `opening_at` | ISO 8601 string or null, default null. Example: `2026-08-25T12:00:00Z`. If null, voting stays closed as a draft. Set to the current or a past time (with a future `closing_at`) to open immediately, or a future time to schedule opening |
+| `closing_at` | ISO 8601 string or null, default null. Example: `2026-09-01T12:00:00Z`. Must be in the future for voting to open |
 | `specified_voters_only` | Boolean, optional, default false. If true, only specified people can vote. If false, everyone in the group will be invited to vote |
 | `hide_results` | String, optional, default `off`. Values: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Boolean, default false. Display options to voters in random order |
@@ -592,6 +593,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -603,7 +605,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Create a draft poll with many options
 
-Send all option names in the `options` array. Omitting `closing_at` creates a work-in-progress poll with voting disabled; it does not hide the poll from people who can read its thread. Add a future `closing_at` when you are ready to open voting.
+Send all option names in the `options` array. Omitting `opening_at` (or `closing_at`) creates an unopened draft poll with voting disabled; it does not hide the poll from people who can read its thread. Set `opening_at` and a future `closing_at` when you are ready to open voting.
 
 Add all your option names to the array:
 
@@ -698,7 +700,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-These examples omit `closing_at`, so voting stays disabled until a future closing date is set.
+These examples omit `opening_at` and `closing_at`, so voting stays disabled until they are set.
 
 <!-- translation-section: show-poll -->
 
@@ -725,7 +727,7 @@ List polls visible to the API-key user in a group, including standalone polls an
 
 To display decision status alongside discussions, fetch discussions and polls for the same group (using `status=all` for polls) and match their `topic_id` values. Fetch every page using `limit` and `offset`. A discussion can have several polls, so choose which poll determines your displayed status, such as the most recently created poll.
 
-A non-null `closed_at` identifies a closed poll, and a null `closing_at` indicates a draft. When a poll has an outcome, its `current_outcome_id` identifies a record in the response's `outcomes` array; match that record's `poll_id` to the poll's `id`.
+A non-null `closed_at` identifies a closed poll, and a null `opened_at` indicates an unopened poll (scheduled if `opening_at` is set, otherwise a draft). When a poll has an outcome, its `current_outcome_id` identifies a record in the response's `outcomes` array; match that record's `poll_id` to the poll's `id`.
 
 For a single discussion, you can also [read its thread items](#read-thread) using `GET /api/user0/threads/:topic_id/items`. This returns the thread's polls and outcomes alongside its other items. Fetch every page to include the complete thread.
 
@@ -774,6 +776,7 @@ Edit a poll as the API-key user. The same permissions apply as in Loomio: the us
 | `poll_options_attributes` | Alternative to `options`. Update detailed option objects by `id`, add objects without an `id`, or remove an option with `id` and `_destroy: true`. Omitted options remain unchanged |
 | `reason_prompt` | Updated shared reason prompt for poll types without per-option prompts |
 | `stance_reason_required` | Updated reason requirement; the same values apply as when creating a poll |
+| `opening_at` | ISO 8601 string or null. Set to the current or a past time (with at least one voter and a future `closing_at`) to open voting immediately, or a future time to schedule opening |
 | `closing_at` | ISO 8601 string or null |
 | `recipient_audience` | `group` or null. If `group`, the whole group will be notified |
 | `recipient_user_ids` | Array of user IDs to notify or invite |

@@ -89,7 +89,7 @@ class CommentTest < ActiveSupport::TestCase
   def cast_vote_in_new_poll(hide_results:)
     poll = PollService.create(
       params: {topic_id: @discussion.topic_id, title: "Reply check", poll_type: "proposal",
-               poll_option_names: ["Agree", "Disagree"], closing_at: 3.days.from_now, hide_results: hide_results},
+               poll_option_names: ["Agree", "Disagree"], opening_at: Time.current, closing_at: 3.days.from_now, hide_results: hide_results},
       actor: @admin
     )
     stance = poll.stances.latest.find_by!(participant_id: @user.id)

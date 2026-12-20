@@ -8,7 +8,7 @@ class Api::V1::AnonymousBallotsControllerTest < ActionController::TestCase
       params: {
         title: "Anonymous controller poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: groups(:group).id,
         anonymous: true,
         poll_option_names: ["Agree", "Disagree"]
@@ -138,7 +138,7 @@ class Api::V1::AnonymousBallotsControllerTest < ActionController::TestCase
       params: {
         title: "Weighted anonymous controller poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: groups(:group).id,
         anonymous: true,
         weighted_voting: true,

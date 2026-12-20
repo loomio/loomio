@@ -16,7 +16,7 @@ class Api::V1::SearchControllerTest < ActionController::TestCase
       poll_type: "proposal",
       topic_id: @discussion.topic.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: [ "findme" ]
     }, actor: @user)
     @poll.update!(closed_at: 1.day.ago)
@@ -101,7 +101,7 @@ class Api::V1::SearchControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @group.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: [ "agree", "disagree" ]
     }, actor: @user)
     poll.update_pg_search_document
@@ -323,7 +323,7 @@ class Api::V1::SearchControllerTest < ActionController::TestCase
       poll_type: 'proposal',
       group_id: groups(:alien_group).id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: %w[agree disagree]
     }, actor: author)
     inaccessible_poll.update_pg_search_document

@@ -3,6 +3,7 @@ import Records from '@/shared/services/records';
 import EventBus from '@/shared/services/event_bus';
 import { I18n } from '@/i18n';
 import { useI18n } from 'vue-i18n';
+import { mdiGreaterThan, mdiGreaterThanOrEqual, mdiLessThan, mdiLessThanOrEqual } from '@mdi/js';
 
 export default {
   setup() {
@@ -37,10 +38,10 @@ export default {
     cardTitle() { return this.edit ? 'poll_option_form.edit_option' : 'poll_poll_form.add_option_placeholder' },
     testOperatorItems() {
       return [
-        {title: this.t('poll_option_form.at_least'), value: 'gte'},
-        {title: this.t('poll_option_form.more_than'), value: 'gt'},
-        {title: this.t('poll_option_form.no_more_than'), value: 'lte'},
-        {title: this.t('poll_option_form.less_than'), value: 'lt'}
+        {title: this.t('poll_option_form.at_least'), value: 'gte', icon: mdiGreaterThanOrEqual},
+        {title: this.t('poll_option_form.more_than'), value: 'gt', icon: mdiGreaterThan},
+        {title: this.t('poll_option_form.no_more_than'), value: 'lte', icon: mdiLessThanOrEqual},
+        {title: this.t('poll_option_form.less_than'), value: 'lt', icon: mdiLessThan}
       ];
     },
     testAgainstItems() {
@@ -117,6 +118,7 @@ export default {
 form(v-on:submit.prevent='submit()')
   v-card.poll-common-option-form(:title="$t(cardTitle)")
     template(v-slot:append)
+      help-btn.text-medium-emphasis.mr-2(path="en/user_manual/polls/settings#edit-voting-options" variant="text")
       dismiss-modal-button
     v-card-text
       div(v-if="hasOptionIcon")
@@ -138,21 +140,20 @@ form(v-on:submit.prevent='submit()')
         autofocus
         :label="$t('poll_option_form.option_name')"
         v-model="pollOption.name"
-        :hint="$t('poll_option_form.option_name_hint')"
+        :placeholder="$t('poll_option_form.option_name_hint')"
         counter
         :rules="nameRules"
       )
       v-textarea(
         v-if="hasOptionMeaning"
         :label="$t('poll_option_form.meaning')"
-        :hint="$t('poll_option_form.meaning_hint')"
+        :placeholder="$t('poll_option_form.meaning_hint')"
         v-model="pollOption.meaning"
         counter="280")
       v-text-field(
         v-if="hasOptionPrompt"
         :label="$t('poll_option_form.prompt')"
-        :hint="$t('poll_option_form.prompt_hint')"
-        :placeholder="$t('poll_common.reason_placeholder')"
+        :placeholder="$t('poll_option_form.prompt_hint')"
         v-model="pollOption.prompt")
 
       template(v-if="poll.config().allow_vote_share_requirement")
@@ -161,7 +162,7 @@ form(v-on:submit.prevent='submit()')
           v-if="isAbstainOption"
           v-model="pollOption.excludeFromVotesCast"
           :label="t('poll_option_form.exclude_from_votes_cast')"
-          :hint="t(poll.weightedVoting ? 'poll_option_form.exclude_from_vote_weight_cast_hint' : 'poll_option_form.exclude_from_votes_cast_hint')"
+          :hint="t('poll_option_form.exclude_from_votes_cast_hint')"
           persistent-hint
         )
         template(v-else)
@@ -176,6 +177,13 @@ form(v-on:submit.prevent='submit()')
               v-model="pollOption.testOperator"
               :items="testOperatorItems"
             )
+              template(v-slot:item="{ props: itemProps, item }")
+                v-list-item(v-bind="itemProps")
+                  template(v-slot:prepend)
+                    v-icon.mr-2.text-medium-emphasis(:icon="item.icon" size="small")
+              template(v-slot:selection="{ item }")
+                v-icon.mr-2.text-medium-emphasis(:icon="item.icon" size="small")
+                span {{ item.title }}
 
             v-number-input.poll-option-form__test-percent(
               :disabled="!testEnabled"

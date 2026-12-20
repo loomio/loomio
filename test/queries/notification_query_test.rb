@@ -55,7 +55,7 @@ class NotificationQueryTest < ActiveSupport::TestCase
   test "batched authorization retains poll access for reactions on standalone poll comments" do
     poll = PollService.create(params: {
       title: "Private poll notifications", poll_type: "poll", private: true,
-      group_id: groups(:group).id, closing_at: 5.days.from_now,
+      group_id: groups(:group).id, opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["Agree"]
     }, actor: users(:admin))
     comment = CommentService.create(comment: Comment.new(parent: poll, body: "Poll comment"), actor: users(:admin))
@@ -82,7 +82,7 @@ class NotificationQueryTest < ActiveSupport::TestCase
     member = users(:member_normal)
     poll = PollService.create(params: {
       title: 'Historical poll reminder', poll_type: 'poll', private: true,
-      group_id: groups(:group).id, closing_at: 3.days.from_now,
+      group_id: groups(:group).id, opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: ['Agree']
     }, actor: users(:admin))
     notification = Notification.create!(kind: 'poll_closing_soon', actor: users(:admin), subject: poll)

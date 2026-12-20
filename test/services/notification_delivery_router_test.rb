@@ -11,7 +11,7 @@ class NotificationDeliveryRouterTest < ActiveSupport::TestCase
         title: "Routing test poll",
         poll_type: "proposal",
         poll_option_names: [ "Yes", "No" ],
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: groups(:group).id
       },
       actor: @author

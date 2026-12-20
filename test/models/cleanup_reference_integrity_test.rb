@@ -11,7 +11,7 @@ class CleanupReferenceIntegrityTest < ActiveSupport::TestCase
       actor = topic_name == :direct_topic ? users(:guest_admin_normal) : users(:admin)
       poll = PollService.create(params: {
         topic_id: topic.id, title: "Retained vote", poll_type: "proposal",
-        poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now
+        poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 1.day.from_now
       }, actor: actor)
       stance = poll.stances.find_by!(participant: actor)
       stance.stance_choices.create!(poll_option: poll.poll_options.first, score: 1)

@@ -1268,6 +1268,8 @@ en:
       notified_none: Nobody will be notified.
       added: "%{count} people will be added."
       added_singular: 1 person will be added.
+      added_without_notification: "%{count} people will be added without notification."
+      added_without_notification_singular: 1 person will be added without notification.
       added_none: Nobody will be added.
       group_title: "%{name} (%{count} people)"
       click_group_to_see_individuals: Click group to see individuals
@@ -2523,9 +2525,9 @@ en:
     icon: Icon
     meaning: Meaning
     please_select_an_icon: Please select an icon
-    meaning_hint: A sentence or two explaining what choosing this option means. Optional
+    meaning_hint: Optional sentence or two explaining what choosing this option means
     prompt: Reason prompt
-    prompt_hint: A question to prompt voters to share their reasoning or reconsider their position. Optional
+    prompt_hint: Optional prompt shown to voters when explaining their vote
     of: of
     at_least: At least
     more_than: More than
@@ -2533,10 +2535,9 @@ en:
     less_than: Less than
     must_be_less_than_100: Must be less than 100%
     must_be_greater_than_0: Must be greater than 0%
-    exclude_from_votes_cast: Exclude from votes cast
-    exclude_from_votes_cast_hint: "Still counts toward quorum, but is excluded from '% of votes cast'"
-    exclude_from_vote_weight_cast_hint: "Still counts toward quorum, but is excluded from '% of vote weight cast'"
-    excluded_from_votes_cast: Excluded from votes cast
+    exclude_from_votes_cast: Count toward quorum only
+    exclude_from_votes_cast_hint: "Does not dilute the percentages of other options"
+    excluded_from_votes_cast: Counts toward quorum only
     requirement_excluding: "%{requirement} (excluding %{excluded})"
     vote_share_requirement: Vote share requirement
     for_the_proposal_to_pass: For the proposal to pass, this option must receive…
@@ -2825,6 +2826,7 @@ en:
     no_voters_yet: No voters have been added to this %{poll_type} yet.
     draft_mode: Voting disabled. This is not open for voting yet.
     voting_opens_at: "This %{poll_type} opens for voting %{time}"
+    voting_not_open_yet: "Voting has not opened yet"
     for_this_proposal_to_pass: "For this proposal to pass:"
     for_this_poll_type_to_be_valid: "For this %{poll_type} to be valid:"
   poll_common_collapsed:
@@ -2988,6 +2990,7 @@ en:
     remove_voter_and_any_vote_confirmation: Remove %{name} from this poll? This also removes any vote they cast.
     voter_page_count: "%{first}–%{last} of %{total}"
     weighted_voting: Weighted voting
+    anonymous_weighted_voting_note: "With anonymous voting, results show only weighted totals and vote weights lock once voting opens. Distinct or large weights can still reveal how some people voted."
     weighted_voting_is_not_available_with_anonymous_voting: "Weighted voting is not available with anonymous voting"
     give_voters_different_vote_weights: Give voters different vote weights. Results show both the plain and the weighted totals.
     use_weighted_voting: Use weighted voting
@@ -3121,6 +3124,30 @@ en:
     count_voters_added: "%{count} voters added"
     notify_voters_when_voting_opens: Notify voters when voting opens
     voters_notified_when_opens: Voters will be notified when voting opens
+    wizard_steps_label: "Poll setup steps"
+    wizard_step_details: "Details"
+    wizard_step_voters: "Voters"
+    wizard_step_open_and_close: "Open & close"
+    next_voters: "Next: Voters"
+    next_open_and_close: "Next: Open & close"
+    open_and_close: "Open & close"
+    change_closing_time: "Change closing time"
+    when_does_voting_open: "When does voting open?"
+    when_does_voting_close: "When does voting close?"
+    voting_opened_at: "Voting opened %{time}"
+    open_voting: "Open voting"
+    open_voting_now: "Open voting now"
+    schedule_opening_time: "Schedule opening time"
+    schedule_voting: "Schedule voting"
+    save_as_draft_open_later: "Save as draft (open later)"
+    save_draft: "Save draft"
+    poll_saved_as_draft: "Saved as draft"
+    save_as_draft_hint: "The poll will be saved unopened without notifying anyone. You can edit details, adjust vote weights, and open voting when you are ready."
+    custom_weights_draft_hint: "To set custom vote weights before voting opens, choose Save as draft on the next step."
+    direct_poll_self_voter_hint: "You will be included as a voter automatically. Add anyone else you want to invite by name or email."
+    add_voters_before_opening: "Add at least one voter before opening voting"
+    voting_opened: "Voting opened"
+    voting_scheduled: "Voting scheduled"
     issue_votes_to_new_group_members: Also issue votes to people who join this group later
     issue_votes_to_new_thread_members: Also issue votes to people who join this thread later
     new_group_members_receive_votes: New group members automatically receive a vote
