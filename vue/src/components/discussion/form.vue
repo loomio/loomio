@@ -20,7 +20,8 @@ import { useCurrentUserGroups } from '@/composables/useCurrentUserGroups';
 const props = defineProps({
   discussion: Object,
   isPage: Boolean,
-  user: Object
+  user: Object,
+  users: { type: Array, default: () => [] }
 });
 
 const router = useRouter();
@@ -153,12 +154,19 @@ const isMovingItems = computed(() => {
 
 // Watcher
 watch(() => props.discussion.groupId, (groupId) => {
-  const users = compact([props.user]).map(u => ({
-    id: u.id,
-    type: 'user',
-    name: u.nameOrEmail(),
-    user: u
-  }));
+  const seen = new Set();
+  const users = compact([props.user, ...(props.users || [])])
+    .filter(u => {
+      if (seen.has(u.id)) { return false; }
+      seen.add(u.id);
+      return true;
+    })
+    .map(u => ({
+      id: u.id,
+      type: 'user',
+      name: u.nameOrEmail(),
+      user: u
+    }));
   initialRecipients.value = [];
   initialRecipients.value = initialRecipients.value.concat(users);
   props.discussion.private = props.discussion.privateDefaultValue();

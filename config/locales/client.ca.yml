@@ -3814,3 +3814,38 @@ ca:
     added_to_subgroup: S'ha afegit 1 membre a %{subgroup} | S'han afegit %{count} membres a %{subgroup}
     added_to_subgroup_some_existing: S'han afegit %{added} a %{subgroup} (%{existing} ja n'eren membres)
     all_already_in_subgroup: Tots els membres seleccionats ja són a %{subgroup}
+  batch_requests:
+    select_request: Selecciona la sol·licitud d'afiliació
+    page_selected_notice: S'han seleccionat totes les %{page_count} sol·licituds d'aquesta pàgina.
+    select_all_matching: Selecciona totes les %{total} sol·licituds pendents a %{name}
+    all_matching_selected_notice: S'han seleccionat totes les %{count} sol·licituds pendents a %{name}.
+    approve_title: Aprova 1 sol·licitud d'afiliació | Aprova %{count} sol·licituds d'afiliació
+    approve_confirm: Vols aprovar 1 sol·licitud d'afiliació i afegir la persona a %{group}? | Vols aprovar %{count} sol·licituds d'afiliació i afegir les persones a %{group}?
+    decline_title: Rebutja la sol·licitud d'afiliació | Rebutja %{count} sol·licituds d'afiliació
+    decline_help: En rebutjar-la, s'envia el teu motiu a la persona sol·licitant per correu electrònic. Pot enviar una nova sol·licitud. | En rebutjar-les, s'envia el teu motiu a les %{count} persones sol·licitants per correu electrònic. Poden enviar una nova sol·licitud.
+    approved: Sol·licitud d'afiliació aprovada | S'han aprovat %{count} sol·licituds d'afiliació
+    declined: Sol·licitud d'afiliació rebutjada | S'han rebutjat %{count} sol·licituds d'afiliació
+    ignored: Sol·licitud d'afiliació ignorada | S'han ignorat %{count} sol·licituds d'afiliació
+  batch_files:
+    select_file: Selecciona el fitxer
+    page_selected_notice: S'han seleccionat tots els %{page_count} fitxers d'aquesta pàgina.
+    select_all_matching: Selecciona tots els %{total} %{scope}
+    all_matching_selected_notice: S'han seleccionat tots els %{count} %{scope}.
+    files_in_group: fitxers a %{name}
+    matching_files_in_group: fitxers coincidents a %{name}
+    delete_title: Suprimeix 1 fitxer | Suprimeix %{count} fitxers
+    delete_confirm: Segur que vols suprimir 1 fitxer? S'eliminarà del comentari o fil associat. Aquesta acció no es pot desfer. | Segur que vols suprimir %{count} fitxers? S'eliminaran dels comentaris o fils associats. Aquesta acció no es pot desfer.
+    deleted: S'ha suprimit 1 fitxer | S'han suprimit %{count} fitxers
+  batch_bookmarks:
+    select_bookmark: Selecciona el marcador
+    remove: Elimina
+    removed: Marcador eliminat | S'han eliminat %{count} marcadors
+  batch_emails:
+    select_email: Selecciona el correu
+    select_alias: Selecciona l'àlies de correu
+    block_title: Bloqueja 1 remitent de correu | Bloqueja %{count} remitents de correu
+    block_confirm: Vols bloquejar %{count} remitents? Els futurs correus d'aquestes adreces s'ignoraran.
+    blocked: Remitent de correu bloquejat | S'han bloquejat %{count} remitents de correu
+    aliases_deleted: S'ha suprimit 1 àlies de correu | S'han suprimit %{count} àlies de correu
+  batch_people:
+    select_person: Selecciona la persona

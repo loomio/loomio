@@ -1,20 +1,20 @@
 ---
 title: Favoritos
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: a96893e25ce23601
   save-a-bookmark: bf5562f4c25d0f53
-  view-your-bookmarks: 8dfa919003fd8c5d
-  remove-a-bookmark: c4d683eae5798b70
+  view-your-bookmarks: 38ace432deeb8a6f
+  remove-a-bookmark: fb7eee808ba2e60d
 title_source: 96316f0f6404dbe1
 title_generated: ad2c8ba9ac94925f
 ---
@@ -49,12 +49,12 @@ Abra **Favoritos** em **Todos os grupos** para ver tudo o que você salvou nos s
 
 A página Favoritos lista primeiro os itens que você salvou mais recentemente. Cada linha mostra o tipo de item e seu autor. Selecione uma linha para acessar novamente o item salvo nos favoritos.
 
-![A página Favoritos listando conclusões, votos, enquetes, comentários e discussões salvos com botões para remover](bookmarks_page.png)
+![A página Favoritos listando conclusões, votos, enquetes, comentários e discussões salvos](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## Remover um marcador
 
-Na página Favoritos, selecione o botão de remover marcador no final de uma linha. Você também pode abrir o menu de ações do item salvo nos favoritos e selecionar **Remover marcador**.
+Na página Favoritos, selecione o ícone ao lado de um ou mais favoritos (ou use o botão de seleção acima da lista) e escolha **Remover**. Você pode selecionar **Desfazer** no banner de confirmação para restaurar os favoritos removidos. Você também pode abrir o menu de ações de um item salvo nos favoritos e selecionar **Remover marcador**.
 
 Remover um marcador afeta apenas sua lista pessoal. Você pode salvar o item novamente mais tarde.

@@ -14,7 +14,35 @@ class Api::V1::BookmarksController < Api::V1::RestfulController
     respond_with_collection
   end
 
+  def discard
+    result = service.destroy_batch(
+      selection: BookmarkSelection.from_params(params, actor: current_user, discarded: false),
+      actor: current_user
+    )
+    respond_with_batch(result)
+  end
+
+  def undiscard
+    result = service.undiscard_batch(
+      selection: BookmarkSelection.from_params(params, actor: current_user, discarded: true),
+      actor: current_user
+    )
+    respond_with_batch(result)
+  end
+
   private
+
+  def respond_with_batch(result)
+    bookmarks = Array(result[:bookmarks])
+    meta = result[:meta] || {}
+    if bookmarks.any?
+      meta.except(:root).each { |key, value| add_meta(key, value) }
+      self.collection = bookmarks
+      respond_with_collection
+    else
+      render json: { bookmarks: [], meta: meta }
+    end
+  end
 
   def accessible_records
     current_user.bookmarks

@@ -60,10 +60,18 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
   end
 
   def people
-    group_ids = current_user.group_ids
-    return render json: { users: [], total: 0, recently_online_count: 0 } if group_ids.empty?
+    if ActiveModel::Type::Boolean.new.cast(params[:direct])
+      direct_topic_ids = TopicReader.where(user_id: current_user.id)
+                                    .joins(:topic)
+                                    .where(topics: { group_id: nil, discarded_at: nil })
+                                    .select(:topic_id)
+      member_user_ids = TopicReader.where(topic_id: direct_topic_ids).select(:user_id)
+    else
+      group_ids = current_user.group_ids
+      return render json: { users: [], total: 0, recently_online_count: 0 } if group_ids.empty?
 
-    member_user_ids = Membership.active.accepted.where(group_id: group_ids).select(:user_id)
+      member_user_ids = Membership.active.accepted.where(group_id: group_ids).select(:user_id)
+    end
     scope = User.active.where(bot: false).where.not(id: current_user.id).where(id: member_user_ids)
     recently_online_count = scope.where("users.last_seen_at > ?", 24.hours.ago).count
 

@@ -1,12 +1,12 @@
 ---
 title: メンバー
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -16,13 +16,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: b548a827e5bfeb3f
+  introduction: 863ca2d3de815658
   removing-members: '0557269d50213243'
   leaving-group: 0f9b092d4e29cf5c
   set-title: 628347fef9c2d4e2
@@ -32,7 +32,7 @@ generated:
   invite-people-to-subgroups: 89673b820c0c9425
   share-a-link-to-your-group: d36f54ee8f24da8e
   request-to-join-group: 00e1b390ab12654f
-  review-membership-requests: 34312b95327c992f
+  review-membership-requests: 82658ee916051375
   managing-invitations: 9ad0b74e6c4dea99
   invitation-notification-history: 4abb7bb46c342596
   re-send-invitations: 6968e49b966180df
@@ -51,7 +51,7 @@ title_generated: 3857b0fa5dfd1478
 - **[代理投票者](/en/user_manual/groups/delegated_voters):** メンバーを代理人に指定すると、投票の対象者として招待できるようになります。
 - **[加重投票](/en/user_manual/polls/weighted_voting):** **投票の重みを編集する**を使用して、メンバーのデフォルトの票の重みを設定します。
 
-**メンバー**タブでアバターを選択すると、チェックボックスと操作ツールバーが表示されます。1人に対して操作するほか、複数人を選択したり、ページ全体の選択を現在のフィルターに一致するすべてのメンバーに拡張したりできます。役割、タイトル、代理人の変更時には、確認バナーに**元に戻す**ボタンが表示されます。
+**メンバー**タブでメンバーの行をクリックするとプロフィールを表示でき、アバターを選択するとチェックボックスと操作ツールバーが表示されます。1人に対して操作するほか、複数人を選択したり、ページ全体の選択を現在のフィルターに一致するすべてのメンバーに拡張したりできます。役割、タイトル、代理人の変更時には、確認バナーに**元に戻す**ボタンが表示されます。
 
 ![All Hands Sailing Clubのメンバーページにあるメンバー選択ツールバー](member_management.png)
 
@@ -108,15 +108,15 @@ title_generated: 3857b0fa5dfd1478
 
 ### 参加申請を確認する
 
-グループ管理者およびメンバーを追加する権限を持つメンバーは、**メンバー**タブの**参加申請**から申請を確認できます。
+グループ管理者およびメンバーを追加する権限を持つメンバーは、**メンバー**タブの**参加申請**から申請を確認できます。保留中の申請を1件以上選択すると、操作ツールバーが開きます（またはリストの上にある選択ボタンを使用します）。
 
-![承認と衰退の操作が強調表示された参加申請パネル](group_review_request_to_join.png)
+![承認、衰退、拒否のツールバーが強調表示された参加申請パネル](group_review_request_to_join.png)
 
-各申請に対して、次の操作を行えます。
+ツールバーから次の操作を行えます。
 
-- **承認**すると、申請者をメンバーとして追加し、通知を送信します。
-- **拒否**すると、申請者に通知せず、再申請も許可せずに申請を終了します。
-- **衰退**すると、メールと通知で理由を送信します。申請者は後で新しい申請を送信できます。
+- **承認**：申請者をメンバーとして追加し、通知を送信します。
+- **衰退**：メールと通知で共通の理由を送信します。申請者は後で新しい申請を送信できます。
+- **拒否**：申請者に通知せず、再申請も許可せずに申請を終了します（確認バナーに**元に戻す**の選択肢が表示されます）。
 
 <!-- translation-section: managing-invitations -->
 

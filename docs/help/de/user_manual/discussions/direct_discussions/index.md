@@ -1,15 +1,15 @@
 ---
 title: Direkte Threads
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
-  introduction: 6050e5135815c165
+  introduction: d3b38c880c761208
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: b2e6fe20722d50fd
+  introduction: cd6430a763af3b8d
   contacting-someone-via-a-direct-discussion: c0aac438400ee8d4
 title_source: 565588ff02b16f9f
 title_generated: 346ab1982e584ae5
@@ -21,9 +21,9 @@ title_generated: 346ab1982e584ae5
 
 Nutze einen direkten Thread, um bestimmte Personen privat zu kontaktieren. Nur du und die Personen, die du einlädst, haben Zugriff. Da ein direkter Thread zu keiner Gruppe gehört, können Gruppenmitglieder und Gruppen-Admins ihn nicht sehen, sofern sie nicht eingeladen werden, und eingeladene Personen müssen keiner Loomio-Gruppe angehören.
 
-Wähle **Direkt** in der Seitenleiste (oder im Gruppenwechsler oben auf der Seite, wenn die Seitenleiste geschlossen ist), um deine direkten Threads und direkten Abstimmungen zu sehen. Direkte Threads und Abstimmungen bleiben getrennt von **Alle Gruppen** und haben eigene Zähler für ungelesene Beiträge und Stimmen.
+Wähle **Direkt** in der Seitenleiste (oder im Gruppenwechsler oben auf der Seite, wenn die Seitenleiste geschlossen ist), um deine direkten Threads, deine direkten Abstimmungen und die Personen zu sehen, mit denen du direkte Gespräche führst. Wenn du direkte Termine oder Aufgaben hast, erscheinen unter **Direkt** auch die Tabs **Kalender** und **Aufgaben**. Direkte Threads und Abstimmungen bleiben getrennt von **Alle Gruppen** und haben eigene Zähler für ungelesene Beiträge und Stimmen.
 
-Wähle unter **Direkt** die Option **Neuer direkter Thread**, um ein privates Gespräch zu starten. Wenn in einer deiner Gruppen Vorlagen für direkte Threads eingerichtet sind, kannst du in Loomio zwischen einem leeren Thread und diesen Vorlagen wählen; andernfalls öffnet sich direkt das Formular für einen direkten Thread. Du kannst auch unter **Alle Gruppen** den Bereich **Personen** öffnen und neben dem Namen einer Person **Direkter Thread** wählen.
+Wähle unter **Direkt** die Option **Neuer direkter Thread**, um ein privates Gespräch zu starten. Wenn in einer deiner Gruppen Vorlagen für direkte Threads eingerichtet sind, kannst du in Loomio zwischen einem leeren Thread und diesen Vorlagen wählen; andernfalls öffnet sich direkt das Formular für einen direkten Thread. Du kannst auch **Personen** öffnen (unter **Alle Gruppen** oder **Direkt**), eine oder mehrere Personen auswählen, indem du auf ihren Avatar oder auf **Auswählen** klickst, und in der Aktionsleiste **Direkter Thread** wählen.
 
 Das Formular für direkte Threads platziert **Einladen** ganz oben und lässt die Gruppenauswahl weg, damit private Nachrichten nicht versehentlich in einer Gruppe gepostet werden. Füge Personen oder E-Mail-Adressen zu **Einladen** hinzu, um festzulegen, wer den Thread sehen und daran teilnehmen kann. Du kannst weiterhin [Schlagwörter](/en/user_manual/discussions/tags) vergeben und direkte Threads nach Schlagwörtern filtern.
 

@@ -44,9 +44,13 @@ test('save_bookmark', async ({ page, manual: screenshot }) => {
 
 test('bookmarks_page', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_bookmarks');
-  await page.goto('/dashboard/bookmarks');
+  await page.goto('/groups/bookmarks');
   await expect(page.locator('.bookmarks-page__bookmark').first()).toBeVisible();
-  await screenshot.captureElement('users/bookmarks/bookmarks_page', '.dashboard-page', { width: 1280, height: 1800 });
+  await screenshot.captureRegion('users/bookmarks/bookmarks_page', [
+    '.dashboard-page h1',
+    '.dashboard-cards',
+    '.bookmarks-page'
+  ], { width: 1280, height: 1200, padding: 16 });
 });
 
 // --- 5.4 Notifications ---

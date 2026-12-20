@@ -3787,3 +3787,38 @@ sl:
     added_to_subgroup_some_existing: Dodanih %{added} v %{subgroup} (%{existing} že članov)
     all_already_in_subgroup: Vsi izbrani člani so že v %{subgroup}
     subgroup_select_label: Izbira podskupine
+  batch_requests:
+    select_request: Izberite zahtevo za članstvo
+    page_selected_notice: Izbranih je vseh %{page_count} zahtev na tej strani.
+    select_all_matching: Izberite vseh %{total} čakajočih zahtev v %{name}
+    all_matching_selected_notice: Izbranih je vseh %{count} čakajočih zahtev v %{name}.
+    approve_title: Odobrite 1 zahtevo za članstvo | Odobrite %{count} zahtev za članstvo
+    approve_confirm: Želite odobriti 1 zahtevo za članstvo in osebo dodati v %{group}? | Želite odobriti %{count} zahtev za članstvo in osebe dodati v %{group}?
+    decline_title: Zavrnite zahtevo za članstvo | Zavrnite %{count} zahtev za članstvo
+    decline_help: Zavrnitev pošlje vaš razlog prosilcu po e-pošti. Odda lahko novo zahtevo. | Zavrnitev pošlje vaš razlog vsem %{count} prosilcem po e-pošti. Oddajo lahko novo zahtevo.
+    approved: Zahteva za članstvo je odobrena | Odobrenih je %{count} zahtev za članstvo
+    declined: Zahteva za članstvo je zavrnjena | Zavrnjenih je %{count} zahtev za članstvo
+    ignored: Zahteva za članstvo je prezrta | Prezrtih je %{count} zahtev za članstvo
+  batch_files:
+    select_file: Izberite datoteko
+    page_selected_notice: Izbranih je vseh %{page_count} datotek na tej strani.
+    select_all_matching: Izberite vseh %{total} %{scope}
+    all_matching_selected_notice: Izbranih je vseh %{count} %{scope}.
+    files_in_group: datotek v %{name}
+    matching_files_in_group: ujemajočih se datotek v %{name}
+    delete_title: Izbrišite 1 datoteko | Izbrišite %{count} datotek
+    delete_confirm: Ali ste prepričani, da želite izbrisati 1 datoteko? Odstranjena bo iz povezanega komentarja ali niti. Tega dejanja ni mogoče razveljaviti. | Ali ste prepričani, da želite izbrisati %{count} datotek? Odstranjene bodo iz povezanih komentarjev ali niti. Tega dejanja ni mogoče razveljaviti.
+    deleted: Izbrisana je 1 datoteka | Izbrisanih je %{count} datotek
+  batch_bookmarks:
+    select_bookmark: Izberite zaznamek
+    remove: Odstranite
+    removed: Zaznamek je odstranjen | Odstranjenih je %{count} zaznamkov
+  batch_emails:
+    select_email: Izberite e-pošto
+    select_alias: Izberite e-poštni vzdevek
+    block_title: Blokirajte 1 pošiljatelja e-pošte | Blokirajte %{count} pošiljateljev e-pošte
+    block_confirm: Blokirate %{count} pošiljateljev? Prihodnja e-sporočila s teh naslovov bodo prezrta.
+    blocked: Pošiljatelj e-pošte blokiran | Blokiranih %{count} pošiljateljev e-pošte
+    aliases_deleted: Izbrisan 1 e-poštni vzdevek | Izbrisanih %{count} e-poštnih vzdevkov
+  batch_people:
+    select_person: Izberite osebo

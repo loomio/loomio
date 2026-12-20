@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 6050e5135815c165
+  introduction: d3b38c880c761208
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 1b0362962c54c8dd
+  introduction: fab7962bc7c21d43
   contacting-someone-via-a-direct-discussion: 759d04ad0d7d6661
 title: Bezpośrednie wątki
 title_source: 565588ff02b16f9f
 title_generated: f60ce0bb5a02cd78
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,9 +21,9 @@ translated:
 
 Użyj bezpośredniego wątku, aby skontaktować się prywatnie z określonymi osobami. Dostęp masz tylko ty oraz zaproszone przez ciebie osoby. Ponieważ bezpośredni wątek nie należy do żadnej grupy, członkowie grupy i administratorzy grupy nie mogą go zobaczyć, dopóki nie zostaną zaproszeni, a zaproszone osoby nie muszą należeć do żadnej grupy w Loomio.
 
-Wybierz **Bezpośrednie** na pasku bocznym (lub z przełącznika grup u góry strony, gdy pasek boczny jest zamknięty), aby zobaczyć swoje bezpośrednie wątki i ankiety bezpośrednie. Bezpośrednie wątki i ankiety są oddzielone od widoku **Wszystkie grupy** i mają własne liczniki nieprzeczytanych oraz głosów.
+Wybierz **Bezpośrednie** na pasku bocznym (lub z przełącznika grup u góry strony, gdy pasek boczny jest zamknięty), aby zobaczyć swoje bezpośrednie wątki, ankiety bezpośrednie oraz osoby, z którymi prowadzisz bezpośrednie rozmowy. Gdy masz bezpośrednie wydarzenia lub zadania, w sekcji **Bezpośrednie** pojawiają się także karty **Kalendarz** i **Zadania**. Bezpośrednie wątki i ankiety są oddzielone od widoku **Wszystkie grupy** i mają własne liczniki nieprzeczytanych oraz głosów.
 
-W sekcji **Bezpośrednie** wybierz **Nowy wątek bezpośredni**, aby rozpocząć prywatną rozmowę. Jeśli któraś z twoich grup ma skonfigurowane szablony dla bezpośrednich wątków, Loomio pozwoli ci wybrać między pustym wątkiem a tymi szablonami; w przeciwnym razie od razu otworzy formularz bezpośredniego wątku. Możesz też otworzyć **Osoby** w widoku **Wszystkie grupy** i wybrać **Bezpośredni wątek** obok imienia i nazwiska danej osoby.
+W sekcji **Bezpośrednie** wybierz **Nowy wątek bezpośredni**, aby rozpocząć prywatną rozmowę. Jeśli któraś z twoich grup ma skonfigurowane szablony dla bezpośrednich wątków, Loomio pozwoli ci wybrać między pustym wątkiem a tymi szablonami; w przeciwnym razie od razu otworzy formularz bezpośredniego wątku. Możesz też otworzyć **Osoby** (w sekcji **Wszystkie grupy** lub **Bezpośrednie**), zaznaczyć jedną lub więcej osób, klikając ich awatar albo **Wybierz**, a następnie wybrać **Bezpośredni wątek** z paska akcji.
 
 Formularz bezpośredniego wątku umieszcza pole **Zaproś** na górze i pomija wybór grupy, dzięki czemu prywatne wiadomości nie mogą zostać przypadkowo opublikowane w grupie. Dodaj osoby lub adresy e-mail w polu **Zaproś**, aby wybrać, kto może przeglądać wątek i brać w nim udział. Nadal możesz dodawać [tagi](/en/user_manual/discussions/tags) i filtrować bezpośrednie wątki według tagów.
 

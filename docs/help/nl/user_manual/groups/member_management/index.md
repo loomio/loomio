@@ -1,12 +1,12 @@
 ---
 title: Leden
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -16,13 +16,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: b48b0053924fa184
+  introduction: ff93225e9a22dcc2
   removing-members: cb1851d1b967a938
   leaving-group: 24a6a865fc952134
   set-title: 9b2454eff3940b6b
@@ -32,7 +32,7 @@ generated:
   invite-people-to-subgroups: a80b83dfbcece745
   share-a-link-to-your-group: 6c4ae5a0dcf930f8
   request-to-join-group: 641cef5acf341371
-  review-membership-requests: 0adef344fae4fc2a
+  review-membership-requests: bd97a9ef03fcea41
   managing-invitations: edccc4ee7c6c7442
   invitation-notification-history: dc7a951ac46ca4b2
   re-send-invitations: 27fddb82fe3934a4
@@ -51,7 +51,7 @@ Op het tabblad **Leden** op je groepspagina kun je de ledenlijst bekijken en doo
 - **[Gedelegeerde kiezers](/en/user_manual/groups/delegated_voters):** Markeer leden als gedelegeerde zodat ze kunnen worden uitgenodigd als kiezersgroep.
 - **[Gewogen stemmen](/en/user_manual/polls/weighted_voting):** Gebruik **Stemgewichten bewerken** om standaard stemgewichten voor leden in te stellen.
 
-Selecteer de avatar van een persoon op het tabblad **Leden** om selectievakjes en de actiebalk weer te geven. Je kunt een actie uitvoeren voor één persoon, meerdere personen selecteren of een selectie van een volledige pagina uitbreiden naar alle overeenkomende leden onder de huidige filters. Wijzigingen in rol, titel en gedelegeerde bevatten een knop **Ongedaan maken** in de bevestigingsbalk.
+Klik op de rij van een lid op het tabblad **Leden** om hun profiel te bekijken, of selecteer hun avatar om selectievakjes en de actiebalk weer te geven. Je kunt een actie uitvoeren voor één persoon, meerdere personen selecteren of een selectie van een volledige pagina uitbreiden naar alle overeenkomende leden onder de huidige filters. Wijzigingen in rol, titel en gedelegeerde bevatten een knop **Ongedaan maken** in de bevestigingsbalk.
 
 ![Werkbalk voor ledenselectie op de ledenpagina van All Hands Sailing Club](member_management.png)
 
@@ -108,15 +108,15 @@ Kies onder [Groepsprivacy](/en/user_manual/groups/settings/privacy#how-people-jo
 
 ### Lidmaatschapsverzoeken beoordelen
 
-Groepsadmins en leden met toestemming om leden toe te voegen kunnen verzoeken beoordelen onder **Lidmaatschapsverzoeken** op het tabblad **Leden**.
+Groepsadmins en leden met toestemming om leden toe te voegen kunnen verzoeken beoordelen onder **Lidmaatschapsverzoeken** op het tabblad **Leden**. Selecteer een of meer openstaande verzoeken om de actiebalk te openen (of gebruik de selectieknop boven de lijst).
 
-![Paneel met lidmaatschapsverzoeken met de acties Goedkeuren en Afwijzen gemarkeerd](group_review_request_to_join.png)
+![Paneel met lidmaatschapsverzoeken met de werkbalk Goedkeuren, Afwijzen en Negeer gemarkeerd](group_review_request_to_join.png)
 
-Voor elk verzoek kun je:
+Vanuit de werkbalk kun je:
 
 - **Goedkeuren** om de aanvrager als lid toe te voegen en een melding te sturen.
-- **Negeer** om het verzoek te sluiten zonder de aanvrager op de hoogte te stellen of een nieuw verzoek toe te staan.
-- **Afwijzen** om een uitleg te sturen via e-mail en melding; de aanvrager kan later een nieuw verzoek indienen.
+- **Afwijzen** om een gedeelde uitleg te sturen via e-mail en melding; de aanvrager kan later een nieuw verzoek indienen.
+- **Negeer** om het verzoek te sluiten zonder de aanvrager op de hoogte te stellen of een nieuw verzoek toe te staan (met een optie **Ongedaan maken** in de bevestigingsbalk).
 
 <!-- translation-section: managing-invitations -->
 

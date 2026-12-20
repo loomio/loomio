@@ -161,7 +161,6 @@ const stubs = {
   CommonIcon: true,
   Loading: true,
   HelpBtn: true,
-  MembershipDropdown: true,
   SubgroupsFilterMenu: true,
   ListPagination: true,
   DismissModalButton: true,
@@ -344,6 +343,32 @@ describe('GroupMembersPanel batch actions', () => {
       { membership_ids: [102], delegate: false },
       expect.objectContaining({ onComplete: expect.any(Function) })
     );
+  });
+
+  it('links accepted member rows to profiles when not selecting and selects pending invitations on row click', async () => {
+    const group = makeGroup();
+    const accepted = makeMembership(group, { id: 101, acceptedAt: new Date('2026-10-01T00:00:00Z') });
+    const pending = makeMembership(group, { id: 102, acceptedAt: null });
+    mocks.group = group;
+    mocks.membershipsById = { 101: accepted, 102: pending };
+    mocks.pageIds = [101, 102];
+    mocks.total = 2;
+
+    wrapper = mount(GroupMembersPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    const rows = wrapper.findAll('.members-panel__member');
+    const items = wrapper.findAllComponents({ name: 'VListItem' });
+    expect(items[0].props('to')).toBe('/u/101');
+    expect(items[1].props('to')).toBeUndefined();
+
+    // Clicking the pending invitation row toggles selection
+    await rows[1].trigger('click');
+    expect(wrapper.find('.member-batch-bar').exists()).toBe(true);
+    expect(wrapper.find('.member-batch-bar__count').text()).toContain('1 selected');
+    expect(items[0].props('to')).toBeUndefined();
   });
 });
 

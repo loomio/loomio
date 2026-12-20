@@ -63,6 +63,43 @@ class AttachmentQuery
     count_for_sql(union_sql(group_ids, query, user: user))
   end
 
+  def self.group_ids_for(user:, group_id: nil, subgroups: nil)
+    if group_id.present?
+      group = user.groups.find_by(id: group_id)
+      raise CanCan::AccessDenied unless group
+
+      case subgroups
+      when 'mine', 'all'
+        [ group.id ] | (user.group_ids & group.id_and_subgroup_ids)
+      else
+        [ group.id ]
+      end
+    else
+      user.group_ids
+    end
+  end
+
+  def self.ids_for(group_ids, query, user:)
+    return [] if group_ids.blank?
+
+    sql = union_sql(group_ids, query, user: user)
+    ApplicationRecord.connection.select_values(
+      Arel.sql("SELECT DISTINCT id FROM (#{sql}) matching_attachments ORDER BY id ASC")
+    ).map(&:to_i)
+  end
+
+  def self.visible_ids(ids, user:)
+    return [] if ids.blank? || user.group_ids.blank?
+
+    sql = union_sql(user.group_ids, nil, user: user)
+    ApplicationRecord.connection.select_values(
+      ActiveRecord::Base.sanitize_sql_array([
+        "SELECT DISTINCT id FROM (#{sql}) matching_attachments WHERE id IN (:ids) ORDER BY id ASC",
+        { ids: ids }
+      ])
+    ).map(&:to_i)
+  end
+
   def self.count_for_sql(sql)
     ApplicationRecord.connection.select_value(
       Arel.sql("SELECT COUNT(*) FROM (#{sql}) matching_attachments")

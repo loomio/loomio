@@ -1,12 +1,12 @@
 ---
 title: Membres
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -16,13 +16,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: bea6a455d2fd535a
+  introduction: 1141355de11b21e9
   removing-members: 71a4525ae6dae97c
   leaving-group: 02f14941fc9e83eb
   set-title: 158cdc9c684fb8ab
@@ -32,7 +32,7 @@ generated:
   invite-people-to-subgroups: 9a52228e63ca0bce
   share-a-link-to-your-group: 4d3e6347a5e2aead
   request-to-join-group: 92482ba28f589818
-  review-membership-requests: e5a40474ff052c2c
+  review-membership-requests: d75dc8715528a106
   managing-invitations: 580f548a390f7d10
   invitation-notification-history: a9f2be9bb316b682
   re-send-invitations: 07e9fb83291f2eb7
@@ -51,7 +51,7 @@ L’onglet **Membres** sur la page de votre groupe vous permet de consulter et d
 - **[Électeurs délégués](/en/user_manual/groups/delegated_voters) :** désignez des membres comme délégués afin qu’ils puissent être invités en tant que groupe d’électeurs.
 - **[Vote pondéré](/en/user_manual/polls/weighted_voting) :** utilisez **Modifier les pondérations des votes** pour définir le poids du vote par défaut des membres.
 
-Sélectionnez l’avatar d’une personne dans l’onglet **Membres** pour afficher les cases à cocher et la barre d’outils d’actions. Vous pouvez agir sur une seule personne, en sélectionner plusieurs ou étendre la sélection d’une page entière à tous les membres correspondant aux filtres actuels. Les modifications de rôle, de titre et de statut de délégué incluent un bouton **Annuler** dans la bannière de confirmation.
+Cliquez sur la ligne d’un membre dans l’onglet **Membres** pour consulter son profil, ou sélectionnez son avatar pour afficher les cases à cocher et la barre d’outils d’actions. Vous pouvez agir sur une seule personne, en sélectionner plusieurs ou étendre la sélection d’une page entière à tous les membres correspondant aux filtres actuels. Les modifications de rôle, de titre et de statut de délégué incluent un bouton **Annuler** dans la bannière de confirmation.
 
 ![Barre d’outils de sélection des membres sur la page des membres de All Hands Sailing Club](member_management.png)
 
@@ -108,15 +108,15 @@ Dans [Confidentialité du groupe](/en/user_manual/groups/settings/privacy#how-pe
 
 ### Examiner les demandes d’adhésion
 
-Les administrateurs du groupe et les membres autorisés à ajouter des membres peuvent examiner les demandes sous **Demandes d’adhésion** dans l’onglet **Membres**.
+Les administrateurs du groupe et les membres autorisés à ajouter des membres peuvent examiner les demandes sous **Demandes d’adhésion** dans l’onglet **Membres**. Sélectionnez une ou plusieurs demandes en attente pour ouvrir la barre d’outils d’actions (ou utilisez le bouton de sélection au-dessus de la liste).
 
-![Panneau des demandes d’adhésion mettant en évidence les actions Approuver et Refuser](group_review_request_to_join.png)
+![Panneau des demandes d’adhésion mettant en évidence la barre d’outils Approuver, Refuser et Ignorer](group_review_request_to_join.png)
 
-Pour chaque demande, vous pouvez :
+Depuis la barre d’outils, vous pouvez :
 
 - **Approuver** pour ajouter le candidat comme membre et le prévenir.
-- **Ignorer** pour classer la demande sans prévenir le candidat ni autoriser une nouvelle demande.
-- **Refuser** pour envoyer une explication par e-mail et par notification ; le candidat pourra soumettre une nouvelle demande ultérieurement.
+- **Refuser** pour envoyer une explication commune par e-mail et par notification ; le candidat pourra soumettre une nouvelle demande ultérieurement.
+- **Ignorer** pour classer la demande sans prévenir le candidat ni autoriser une nouvelle demande (avec une option **Annuler** dans la bannière de confirmation).
 
 <!-- translation-section: managing-invitations -->
 

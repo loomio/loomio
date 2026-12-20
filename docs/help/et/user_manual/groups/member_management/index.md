@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -10,13 +10,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 573866692e28484f
+  introduction: 8758f4a56941ef38
   removing-members: b609cfa4af178210
   leaving-group: f21b3f1a5436abc4
   set-title: 87f71ac430e01f54
@@ -26,7 +26,7 @@ generated:
   invite-people-to-subgroups: 8cbce59da885984c
   share-a-link-to-your-group: '3592418077988292'
   request-to-join-group: 3c4dc915de9859dc
-  review-membership-requests: a23c6a6b2f22d3c0
+  review-membership-requests: f1fe4716fd47bb04
   managing-invitations: ffbb165ade730024
   invitation-notification-history: d1bfb21aa1275919
   re-send-invitations: 167c0776d6ff427a
@@ -34,11 +34,11 @@ generated:
 title: Liikmed
 title_source: 1044a4c056d0d685
 title_generated: f556be7e365601f2
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +51,7 @@ Sinu grupi lehe vahekaardil **Liikmed** saad vaadata ja otsida liikmete nimekirj
 - **[Delegeeritud hääletajad](/en/user_manual/groups/delegated_voters):** Märgi liikmed delegaatideks, et neid saaks kutsuda hääletajate sihtrühmana.
 - **[Kaalutud hääletamine](/en/user_manual/polls/weighted_voting):** Kasuta valikut **Muuda hääle kaale**, et määrata liikmetele vaikimisi hääle kaalud.
 
-Vali vahekaardil **Liikmed** inimese avatar, et kuvada märkeruudud ja tegevuste tööriistariba. Saad teha toiminguid ühe inimesega, valida mitu inimest või laiendada kogu lehe valiku kõigile praegustele filtritele vastavatele liikmetele. Rolli, tiitli ja delegaadi muudatuste kinnitusribalt leiad nupu **Võta tagasi**.
+Klõpsa vahekaardil **Liikmed** liikme real, et vaadata tema profiili, või vali tema avatar, et kuvada märkeruudud ja tegevuste tööriistariba. Saad teha toiminguid ühe inimesega, valida mitu inimest või laiendada kogu lehe valiku kõigile praegustele filtritele vastavatele liikmetele. Rolli, tiitli ja delegaadi muudatuste kinnitusribalt leiad nupu **Võta tagasi**.
 
 ![Liikmete valimise tööriistariba All Hands Sailing Clubi liikmete lehel](member_management.png)
 
@@ -108,15 +108,15 @@ Jaotises [Grupi privaatsus](/en/user_manual/groups/settings/privacy#how-people-j
 
 ### Vaata liitumistaotlused üle
 
-Grupi administraatorid ja liikmed, kellel on õigus liikmeid lisada, saavad taotlusi üle vaadata vahekaardil **Liikmed** jaotises **Liitumistaotlused**.
+Grupi administraatorid ja liikmed, kellel on õigus liikmeid lisada, saavad taotlusi üle vaadata vahekaardil **Liikmed** jaotises **Liitumistaotlused**. Tegevuste tööriistariba avamiseks vali üks või mitu ootel taotlust (või kasuta loendi kohal olevat valimisnuppu).
 
-![Liitumistaotluste paneel, kus on esile tõstetud tegevused Kinnita ja Lükka tagasi](group_review_request_to_join.png)
+![Liitumistaotluste paneel, kus on esile tõstetud Kinnita, Lükka tagasi ja Eira tööriistariba](group_review_request_to_join.png)
 
-Iga taotluse puhul saad:
+Tööriistaribalt saad valida:
 
 - **Kinnita** – lisab taotleja liikmeks ja saadab talle teavituse.
-- **Eira** – sulgeb taotluse taotlejat teavitamata ega luba tal uut taotlust esitada.
-- **Lükka tagasi** – saadab selgituse e-kirja ja teavitusega; taotleja saab hiljem esitada uue taotluse.
+- **Lükka tagasi** – saadab ühise selgituse e-kirja ja teavitusega; taotleja saab hiljem esitada uue taotluse.
+- **Eira** – sulgeb taotluse taotlejat teavitamata ega luba tal uut taotlust esitada (kinnitusribal on valik **Võta tagasi**).
 
 <!-- translation-section: managing-invitations -->
 

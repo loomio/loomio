@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: 0dfe868e0f179bef
-  preventing-unauthorized-emails: c0ae834b6557a5e3
+  preventing-unauthorized-emails: 343538fc71803220
 title: El. pašto adresas
 title_source: f2488fd4ef4adbc6
 title_generated: b3be99c6c04c4490
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -35,8 +35,8 @@ Loomio naudoja el. laiško „Nuo“ („From“) adresą, kad susietų siuntėj
 
 Kad gijų negalėtų pradėti asmenys, nesantys grupės nariais, Loomio reikalauja, kad gaunamo el. laiško „Nuo“ („From“) adresas sutaptų su grupės nario el. pašto adresu.
 
-Jei narys išsiunčia el. laišką iš neatpažinto adreso, Loomio sulaiko laišką ir praneša grupės administratoriams. Grupės administratorius gali patvirtinti el. laišką ir pridėti adresą kaip alternatyvų to nario adresą arba atmesti tolesnius el. laiškus iš to adreso.
+Jei narys išsiunčia el. laišką iš neatpažinto adreso, Loomio sulaiko laišką ir praneša grupės administratoriams. Grupės puslapyje **Gauti el. laiškai** spustelėk sulaikytą el. laišką, kad jį pasirinktum, tada pasirink **Patvirtinti**, kad pridėtum adresą kaip alternatyvų to nario adresą, arba pasirink vieną ar kelis el. laiškus ir pasirink **Blokuoti adresą**, kad atmestum tolesnius el. laiškus iš tų adresų.
 
 Pridėjus alternatyvų adresą, būsimi el. laiškai iš to adreso iš karto pradės gijas.
 
-![Neatpažinto el. laiško patvirtinimo ir atmetimo mygtukai](email_unreleased_emails.png)
+![Mygtukai Patvirtinti ir Blokuoti adresą pasirinkto neatpažinto el. laiško veiksmų juostoje](email_unreleased_emails.png)

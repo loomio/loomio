@@ -3832,3 +3832,38 @@ pt_BR:
     added_to_subgroup: 1 membro adicionado a %{subgroup} | %{count} membros adicionados a %{subgroup}
     added_to_subgroup_some_existing: "%{added} adicionados a %{subgroup} (%{existing} já eram membros)"
     all_already_in_subgroup: Todos os membros selecionados já estão em %{subgroup}
+  batch_requests:
+    select_request: Selecionar pedido de adesão
+    page_selected_notice: Todos os %{page_count} pedidos desta página estão selecionados.
+    select_all_matching: Selecionar todos os %{total} pedidos pendentes em %{name}
+    all_matching_selected_notice: Todos os %{count} pedidos pendentes em %{name} estão selecionados.
+    approve_title: Aprovar 1 pedido de adesão | Aprovar %{count} pedidos de adesão
+    approve_confirm: Aprovar 1 pedido de adesão e adicionar a pessoa a %{group}? | Aprovar %{count} pedidos de adesão e adicionar essas pessoas a %{group}?
+    decline_title: Recusar pedido de adesão | Recusar %{count} pedidos de adesão
+    decline_help: Recusar envia seu motivo por e-mail para quem solicitou. A pessoa pode enviar um novo pedido. | Recusar envia seu motivo por e-mail para todas as %{count} pessoas solicitantes. Elas podem enviar um novo pedido.
+    approved: Pedido de adesão aprovado | %{count} pedidos de adesão aprovados
+    declined: Pedido de adesão recusado | %{count} pedidos de adesão recusados
+    ignored: Pedido de adesão ignorado | %{count} pedidos de adesão ignorados
+  batch_files:
+    select_file: Selecionar arquivo
+    page_selected_notice: Todos os %{page_count} arquivos desta página estão selecionados.
+    select_all_matching: Selecionar todos os %{total} %{scope}
+    all_matching_selected_notice: Todos os %{count} %{scope} estão selecionados.
+    files_in_group: arquivos em %{name}
+    matching_files_in_group: arquivos correspondentes em %{name}
+    delete_title: Excluir 1 arquivo | Excluir %{count} arquivos
+    delete_confirm: Tem certeza de que deseja excluir 1 arquivo? Ele será removido do comentário ou da conversa associada. Essa ação não pode ser desfeita. | Tem certeza de que deseja excluir %{count} arquivos? Eles serão removidos dos comentários ou das conversas associadas. Essa ação não pode ser desfeita.
+    deleted: 1 arquivo excluído | %{count} arquivos excluídos
+  batch_bookmarks:
+    select_bookmark: Selecionar favorito
+    remove: Remover
+    removed: Favorito removido | %{count} favoritos removidos
+  batch_emails:
+    select_email: Selecionar e-mail
+    select_alias: Selecionar alias de e-mail
+    block_title: Bloquear 1 remetente de e-mail | Bloquear %{count} remetentes de e-mail
+    block_confirm: Bloquear %{count} remetentes? Futuros e-mails desses endereços serão ignorados.
+    blocked: Remetente de e-mail bloqueado | %{count} remetentes de e-mail bloqueados
+    aliases_deleted: 1 alias de e-mail excluído | %{count} aliases de e-mail excluídos
+  batch_people:
+    select_person: Selecionar pessoa

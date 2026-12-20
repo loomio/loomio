@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -10,13 +10,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 41c7619b7dc7661d
+  introduction: 8d948ca22347ced1
   removing-members: 9078408d5435b04d
   leaving-group: b7ddaa2f06a61306
   set-title: 1a381ea8003813fb
@@ -26,7 +26,7 @@ generated:
   invite-people-to-subgroups: fb7e7daeb035e29a
   share-a-link-to-your-group: 492a212a77c7414b
   request-to-join-group: 9c6292aa04fc1fed
-  review-membership-requests: 04abca90bfd628ed
+  review-membership-requests: 1e59b8cc90299393
   managing-invitations: bbba5380a202a014
   invitation-notification-history: d66437f2adc48678
   re-send-invitations: 268c9a5de5119535
@@ -34,11 +34,11 @@ generated:
 title: Medlemmer
 title_source: 1044a4c056d0d685
 title_generated: b831ba316ad9972e
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +51,7 @@ På fanen **Medlemmer** på din gruppeside kan du se og søge i medlemslisten, i
 - **[Delegerede vælgere](/en/user_manual/groups/delegated_voters):** Marker medlemmer som delegerede, så de kan inviteres som stemmeberettiget målgruppe.
 - **[Vægtet afstemning](/en/user_manual/polls/weighted_voting):** Brug **Rediger stemmevægte** til at indstille standardstemmevægte for medlemmer.
 
-Vælg en persons avatar på fanen **Medlemmer** for at vise afkrydsningsfelter og handlingsværktøjslinjen. Du kan udføre handlinger for en enkelt person, vælge flere personer eller udvide en markering af hele siden til alle matchende medlemmer under de aktuelle filtre. Ændringer af rolle, titel og delegeret har knappen **Fortryd** i bekræftelsesbanneret.
+Klik på et medlems række på fanen **Medlemmer** for at se deres profil, eller vælg deres avatar for at vise afkrydsningsfelter og handlingsværktøjslinjen. Du kan udføre handlinger for en enkelt person, vælge flere personer eller udvide en markering af hele siden til alle matchende medlemmer under de aktuelle filtre. Ændringer af rolle, titel og delegeret har knappen **Fortryd** i bekræftelsesbanneret.
 
 ![Værktøjslinje til valg af medlemmer på All Hands Sailing Clubs medlemsside](member_management.png)
 
@@ -108,15 +108,15 @@ Under [Gruppens privatliv](/en/user_manual/groups/settings/privacy#how-people-jo
 
 ### Gennemgå medlemsanmodninger
 
-Gruppeadmins og medlemmer med tilladelse til at tilføje medlemmer kan gennemgå anmodninger under **Medlemsanmodninger** på fanen **Medlemmer**.
+Gruppeadmins og medlemmer med tilladelse til at tilføje medlemmer kan gennemgå anmodninger under **Medlemsanmodninger** på fanen **Medlemmer**. Vælg en eller flere afventende anmodninger for at åbne handlingsværktøjslinjen (eller brug valgknappen over listen).
 
-![Panel for medlemsanmodninger, der fremhæver handlingerne Godkend og Nedgang](group_review_request_to_join.png)
+![Panel for medlemsanmodninger, der fremhæver værktøjslinjen med Godkend, Nedgang og Ignorér](group_review_request_to_join.png)
 
-For hver anmodning kan du:
+Fra værktøjslinjen kan du:
 
 - **Godkend** for at tilføje ansøgeren som medlem og give vedkommende besked.
-- **Ignorér** for at lukke anmodningen uden at give ansøgeren besked eller tillade en ny anmodning.
-- **Nedgang** for at sende en forklaring via e-mail og notifikation; ansøgeren kan sende en ny anmodning senere.
+- **Nedgang** for at sende en fælles forklaring via e-mail og notifikation; ansøgeren kan sende en ny anmodning senere.
+- **Ignorér** for at lukke anmodningen uden at give ansøgeren besked eller tillade en ny anmodning (med en **Fortryd**-mulighed i bekræftelsesbanneret).
 
 <!-- translation-section: managing-invitations -->
 

@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -10,13 +10,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 603f49687b620056
+  introduction: f0b1b91e6022b0f6
   removing-members: d08815ed1e83dcfb
   leaving-group: 7ce569c7c57e81e6
   set-title: d07ab60c61ce80df
@@ -26,7 +26,7 @@ generated:
   invite-people-to-subgroups: 78f3d160467ef4be
   share-a-link-to-your-group: ad4b84af0b4b4b15
   request-to-join-group: 2138abc4536a9f6e
-  review-membership-requests: 9838dd64a367b0ea
+  review-membership-requests: 8073300432f6e188
   managing-invitations: b5c115a29c5a86c5
   invitation-notification-history: 6c487a5ca4cdd4d5
   re-send-invitations: bbddc04baa854628
@@ -34,11 +34,11 @@ generated:
 title: Členové
 title_source: 1044a4c056d0d685
 title_generated: e2b5ba23e5724c63
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +51,7 @@ Na kartě **Členové** na stránce své skupiny můžeš zobrazit a prohledáva
 - **[Delegovaní hlasující](/en/user_manual/groups/delegated_voters):** Označ členy jako delegáty, aby je bylo možné pozvat jako hlasující skupinu.
 - **[Vážené hlasování](/en/user_manual/polls/weighted_voting):** Pomocí **Upravit váhy hlasů** nastav výchozí váhy hlasů pro členy.
 
-Výběrem avataru osoby na kartě **Členové** zobrazíš zaškrtávací políčka a panel akcí. Můžeš provést akci pro jednu osobu, vybrat více lidí nebo rozšířit výběr celé stránky na všechny odpovídající členy podle aktuálních filtrů. Změny role, označení a delegátů obsahují v potvrzovacím pruhu tlačítko **Vrátit**.
+Kliknutím na řádek člena na kartě **Členové** zobrazíš jeho profil, nebo výběrem jeho avataru zobrazíš zaškrtávací políčka a panel akcí. Můžeš provést akci pro jednu osobu, vybrat více lidí nebo rozšířit výběr celé stránky na všechny odpovídající členy podle aktuálních filtrů. Změny role, označení a delegátů obsahují v potvrzovacím pruhu tlačítko **Vrátit**.
 
 ![Panel pro výběr členů na stránce členů skupiny All Hands Sailing Club](member_management.png)
 
@@ -108,15 +108,15 @@ V části [Soukromí skupiny](/en/user_manual/groups/settings/privacy#how-people
 
 ### Posuzování žádostí o členství
 
-Správci skupiny a členové s oprávněním přidávat členy mohou žádosti posuzovat v části **Žádosti o členství** na kartě **Členové**.
+Správci skupiny a členové s oprávněním přidávat členy mohou žádosti posuzovat v části **Žádosti o členství** na kartě **Členové**. Vyber jednu nebo více čekajících žádostí pro otevření panelu akcí (nebo použij tlačítko výběru nad seznamem).
 
-![Panel žádostí o členství se zvýrazněnými akcemi Schválit a Zamítnout](group_review_request_to_join.png)
+![Panel žádostí o členství se zvýrazněným panelem akcí Schválit, Zamítnout a Ignorovat](group_review_request_to_join.png)
 
-U každé žádosti můžeš zvolit:
+Z panelu akcí můžeš zvolit:
 
 - **Schválit**, čímž žadatele přidáš jako člena a pošleš mu oznámení.
-- **Ignorovat**, čímž žádost uzavřeš bez oznámení žadateli a bez možnosti podat další žádost.
-- **Zamítnout**, čímž odešleš vysvětlení e-mailem i jako oznámení; žadatel může později podat novou žádost.
+- **Zamítnout**, čímž odešleš společné vysvětlení e-mailem i jako oznámení; žadatel může později podat novou žádost.
+- **Ignorovat**, čímž žádost uzavřeš bez oznámení žadateli a bez možnosti podat další žádost (s možností **Vrátit** v potvrzovacím pruhu).
 
 <!-- translation-section: managing-invitations -->
 

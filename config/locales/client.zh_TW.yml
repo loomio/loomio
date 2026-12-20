@@ -3815,3 +3815,38 @@ zh_TW:
     added_to_subgroup: 已將 1 位成員加入 %{subgroup} | 已將 %{count} 位成員加入 %{subgroup}
     added_to_subgroup_some_existing: 已將 %{added} 位加入 %{subgroup}（%{existing} 位已是成員）
     all_already_in_subgroup: 所選成員皆已在 %{subgroup} 中
+  batch_requests:
+    select_request: 選取加入申請
+    page_selected_notice: 已選取本頁全部 %{page_count} 筆申請。
+    select_all_matching: 選取 %{name} 中全部 %{total} 筆待審核申請
+    all_matching_selected_notice: 已選取 %{name} 中全部 %{count} 筆待審核申請。
+    approve_title: 核准 1 筆加入申請 | 核准 %{count} 筆加入申請
+    approve_confirm: 核准 1 筆加入申請並將其加入 %{group}？ | 核准 %{count} 筆加入申請並將他們加入 %{group}？
+    decline_title: 婉拒加入申請 | 婉拒 %{count} 筆加入申請
+    decline_help: 婉拒會透過電子郵件將您的理由寄給申請人，對方仍可重新提出申請。 | 婉拒會透過電子郵件將您的理由寄給全部 %{count} 位申請人，他們仍可重新提出申請。
+    approved: 已核准加入申請 | 已核准 %{count} 筆加入申請
+    declined: 已婉拒加入申請 | 已婉拒 %{count} 筆加入申請
+    ignored: 已忽略加入申請 | 已忽略 %{count} 筆加入申請
+  batch_files:
+    select_file: 選取檔案
+    page_selected_notice: 已選取本頁全部 %{page_count} 個檔案。
+    select_all_matching: 選取全部 %{total} 個 %{scope}
+    all_matching_selected_notice: 已選取全部 %{count} 個 %{scope}。
+    files_in_group: "%{name} 中的檔案"
+    matching_files_in_group: "%{name} 中符合條件的檔案"
+    delete_title: 刪除 1 個檔案 | 刪除 %{count} 個檔案
+    delete_confirm: 確定要刪除 1 個檔案嗎？此檔案將從相關的評論或對話串中移除，且無法復原。 | 確定要刪除 %{count} 個檔案嗎？這些檔案將從相關的評論或對話串中移除，且無法復原。
+    deleted: 已刪除 1 個檔案 | 已刪除 %{count} 個檔案
+  batch_bookmarks:
+    select_bookmark: 選取書籤
+    remove: 移除
+    removed: 已移除書籤 | 已移除 %{count} 個書籤
+  batch_emails:
+    select_email: 選取電子郵件
+    select_alias: 選取電子郵件別名
+    aliases_deleted: 已刪除 1 個電子郵件別名 | 已刪除 %{count} 個電子郵件別名
+    block_title: 否決 1 位電子郵件寄件者 | 否決 %{count} 位電子郵件寄件者
+    block_confirm: 否決 %{count} 位寄件者？日後來自這些地址的電子郵件將被忽略。
+    blocked: 已否決電子郵件寄件者 | 已否決 %{count} 位電子郵件寄件者
+  batch_people:
+    select_person: 選取人員

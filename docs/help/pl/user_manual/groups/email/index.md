@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: 31bca5da3bb2299c
-  preventing-unauthorized-emails: 1fa760ea1b3b4f71
+  preventing-unauthorized-emails: 87349b925bff5324
 title: Adres e-mail
 title_source: f2488fd4ef4adbc6
 title_generated: 61b796e91d6a4e85
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -35,8 +35,8 @@ Loomio używa adresu z pola „Od” wiadomości, aby dopasować nadawcę do cz�
 
 Aby zapobiec rozpoczynaniu wątków przez osoby spoza grupy, Loomio wymaga, by adres z pola „Od” przychodzącej wiadomości był zgodny z adresem e-mail członka grupy.
 
-Jeśli członek grupy wyśle wiadomość z nierozpoznanego adresu, Loomio wstrzyma wiadomość i powiadomi administratorów grupy. Administrator grupy może zatwierdzić wiadomość i dodać adres jako alias tego członka lub zablokować kolejne wiadomości z tego adresu.
+Jeśli członek grupy wyśle wiadomość z nierozpoznanego adresu, Loomio wstrzyma wiadomość i powiadomi administratorów grupy. Na stronie grupy **Odebrane wiadomości e-mail** kliknij wstrzymaną wiadomość, aby ją zaznaczyć, a następnie wybierz **Zatwierdź**, aby dodać adres jako alias tego członka, albo zaznacz jedną lub więcej wiadomości i wybierz **Zablokuj adres**, aby odrzucać kolejne wiadomości z tych adresów.
 
 Po dodaniu aliasu kolejne wiadomości z tego adresu od razu rozpoczynają nowe wątki.
 
-![Przyciski zatwierdzania i odrzucania wiadomości z nierozpoznanego adresu e-mail](email_unreleased_emails.png)
+![Przyciski Zatwierdź i Zablokuj adres na pasku akcji dla zaznaczonej wiadomości z nierozpoznanego adresu e-mail](email_unreleased_emails.png)

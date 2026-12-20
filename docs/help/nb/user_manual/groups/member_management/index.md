@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -10,13 +10,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 3db389710a27edd7
+  introduction: df062855e88601b7
   removing-members: 0533bc0725959c0e
   leaving-group: f9a93fa1bc021918
   set-title: 29115ffe001007fa
@@ -26,7 +26,7 @@ generated:
   invite-people-to-subgroups: ddabb725e60ff011
   share-a-link-to-your-group: 5f88cc9c2da4d23e
   request-to-join-group: 320915bb09abfd10
-  review-membership-requests: 335cf71c7d95fd14
+  review-membership-requests: aef632f03aec6fa0
   managing-invitations: 2e89a887a189521e
   invitation-notification-history: d59e128e8caca126
   re-send-invitations: 4bf7e59ddb3428fa
@@ -34,11 +34,11 @@ generated:
 title: Medlemmer
 title_source: 1044a4c056d0d685
 title_generated: b831ba316ad9972e
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +51,7 @@ På fanen **Medlemmer** på gruppesiden din kan du se og søke i medlemslisten, 
 - **[Delegerte velgere](/en/user_manual/groups/delegated_voters):** Merk medlemmer som delegater slik at de kan inviteres som stemmeberettigede.
 - **[Vektet avstemning](/en/user_manual/polls/weighted_voting):** Bruk **Rediger stemmevekter** for å angi standard stemmevekt for medlemmer.
 
-Velg avataren til en person på fanen **Medlemmer** for å vise avkrysningsbokser og handlingslinjen. Du kan utføre handlinger på én person, velge flere personer eller utvide et helsides utvalg til alle samsvarende medlemmer under de gjeldende filtrene. Endringer i rolle, tittel og delegatstatus inkluderer en **Angre**-knapp i bekreftelsesbanneret.
+Klikk på raden til et medlem på fanen **Medlemmer** for å se profilen deres, eller velg avataren deres for å vise avkrysningsbokser og handlingslinjen. Du kan utføre handlinger på én person, velge flere personer eller utvide et helsides utvalg til alle samsvarende medlemmer under de gjeldende filtrene. Endringer i rolle, tittel og delegatstatus inkluderer en **Angre**-knapp i bekreftelsesbanneret.
 
 ![Verktøylinje for medlemsvalg på medlemssiden til All Hands Sailing Club](member_management.png)
 
@@ -108,15 +108,15 @@ Under [Personvern for gruppe](/en/user_manual/groups/settings/privacy#how-people
 
 ### Gjennomgå medlemsforespørsler
 
-Gruppeadministratorer og medlemmer med tillatelse til å legge til medlemmer kan gjennomgå forespørsler under **Medlemsforespørsler** på fanen **Medlemmer**.
+Gruppeadministratorer og medlemmer med tillatelse til å legge til medlemmer kan gjennomgå forespørsler under **Medlemsforespørsler** på fanen **Medlemmer**. Velg én eller flere ventende forespørsler for å åpne handlingslinjen (eller bruk valgknappen over listen).
 
-![Panelet Medlemsforespørsler med handlingene Godkjenn og Avslå fremhevet](group_review_request_to_join.png)
+![Panelet Medlemsforespørsler med verktøylinjen for Godkjenn, Avslå og Ignorer fremhevet](group_review_request_to_join.png)
 
-For hver forespørsel kan du:
+Fra verktøylinjen kan du:
 
 - **Godkjenn** for å legge til søkeren som medlem og varsle vedkommende.
-- **Ignorer** for å lukke forespørselen uten å varsle søkeren eller tillate en ny forespørsel.
-- **Avslå** for å sende en forklaring på e-post og som varsel; søkeren kan sende inn en ny forespørsel senere.
+- **Avslå** for å sende en felles forklaring på e-post og som varsel; søkeren kan sende inn en ny forespørsel senere.
+- **Ignorer** for å lukke forespørselen uten å varsle søkeren eller tillate en ny forespørsel (med et **Angre**-alternativ i bekreftelsesbanneret).
 
 <!-- translation-section: managing-invitations -->
 

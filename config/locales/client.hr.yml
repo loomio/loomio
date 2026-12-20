@@ -3788,3 +3788,38 @@ hr:
     added_to_subgroup_some_existing: Dodano %{added} u %{subgroup} (%{existing} su već članovi)
     all_already_in_subgroup: Svi odabrani članovi već su u %{subgroup}
     subgroup_select_label: Odabir podgrupe
+  batch_requests:
+    select_request: Odaberite zahtjev za članstvo
+    page_selected_notice: Odabrano je svih %{page_count} zahtjeva na ovoj stranici.
+    select_all_matching: Odaberite svih %{total} zahtjeva na čekanju u %{name}
+    all_matching_selected_notice: Odabrano je svih %{count} zahtjeva na čekanju u %{name}.
+    approve_title: Odobrite 1 zahtjev za članstvo | Odobrite %{count} zahtjeva za članstvo
+    approve_confirm: Odobriti 1 zahtjev za članstvo i dodati osobu u %{group}? | Odobriti %{count} zahtjeva za članstvo i dodati ih u %{group}?
+    decline_title: Odbijte zahtjev za članstvo | Odbijte %{count} zahtjeva za članstvo
+    decline_help: Odbijanjem šaljete vaš razlog podnositelju e-poštom. Može poslati novi zahtjev. | Odbijanjem šaljete vaš razlog svim podnositeljima (%{count}) e-poštom. Mogu poslati novi zahtjev.
+    approved: Zahtjev za članstvo je odobren | Odobreno je %{count} zahtjeva za članstvo
+    declined: Zahtjev za članstvo je odbijen | Odbijeno je %{count} zahtjeva za članstvo
+    ignored: Zahtjev za članstvo je zanemaren | Zanemareno je %{count} zahtjeva za članstvo
+  batch_files:
+    select_file: Odaberite datoteku
+    page_selected_notice: Odabrano je svih %{page_count} datoteka na ovoj stranici.
+    select_all_matching: Odaberite svih %{total} %{scope}
+    all_matching_selected_notice: Odabrano je svih %{count} %{scope}.
+    files_in_group: datoteka u %{name}
+    matching_files_in_group: podudarajućih datoteka u %{name}
+    delete_title: Izbrišite 1 datoteku | Izbrišite %{count} datoteka
+    delete_confirm: Jeste li sigurni da želite izbrisati 1 datoteku? Bit će uklonjena iz povezanog komentara ili niti. Ova radnja se ne može poništiti. | Jeste li sigurni da želite izbrisati %{count} datoteka? Bit će uklonjene iz povezanih komentara ili niti. Ova radnja se ne može poništiti.
+    deleted: Izbrisana je 1 datoteka | Izbrisano je %{count} datoteka
+  batch_bookmarks:
+    select_bookmark: Odaberite oznaku
+    remove: Uklonite
+    removed: Oznaka je uklonjena | Uklonjeno je %{count} oznaka
+  batch_emails:
+    select_email: Odaberite e-poštu
+    select_alias: Odaberite alias e-pošte
+    block_title: Blokirajte 1 pošiljatelja e-pošte | Blokirajte %{count} pošiljatelja e-pošte
+    block_confirm: Blokirati %{count} pošiljatelja? Buduće poruke s ovih adresa bit će zanemarene.
+    blocked: Pošiljatelj e-pošte blokiran | Blokirano %{count} pošiljatelja e-pošte
+    aliases_deleted: Izbrisan 1 alias e-pošte | Izbrisano %{count} aliasa e-pošte
+  batch_people:
+    select_person: Odaberite osobu

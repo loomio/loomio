@@ -1,16 +1,16 @@
 ---
 title: E-mail-cím
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: fd1957bdb871f379
-  preventing-unauthorized-emails: 3e9042929d6c2a49
+  preventing-unauthorized-emails: 57b5fefdeea263fe
 title_source: f2488fd4ef4adbc6
 title_generated: '032933089746e946'
 ---
@@ -35,8 +35,8 @@ Az e-mail „Feladó” címe alapján a Loomio azonosítja a feladót a csoport
 
 Hogy csak a csoport tagjai indíthassanak szálakat, a Loomio megköveteli, hogy a beérkező e-mail „Feladó” címe megegyezzen valamelyik csoporttag e-mail-címével.
 
-Ha egy tag ismeretlen címről küld e-mailt, a Loomio visszatartja az e-mailt, és értesíti a csoportadminokat. Egy csoportadmin jóváhagyhatja az e-mailt, és aliasként hozzáadhatja a címet az adott taghoz, vagy elutasíthatja az erről a címről érkező további e-maileket.
+Ha egy tag ismeretlen címről küld e-mailt, a Loomio visszatartja az e-mailt, és értesíti a csoportadminokat. A csoport **Beérkezett e-mailek** oldalán kattints egy visszatartott e-mailre a kijelöléséhez, majd válaszd az **Érvényesítés** lehetőséget, hogy aliasként hozzáadd a címet az adott taghoz, vagy jelölj ki egy vagy több e-mailt, és válaszd a **Cím letiltása** lehetőséget, hogy elutasítsd az ezekről a címekről érkező további e-maileket.
 
 Az alias hozzáadása után az erről a címről érkező e-mailek azonnal szálakat indítanak.
 
-![Az ismeretlen címről érkező e-mail jóváhagyására és elutasítására szolgáló gombok](email_unreleased_emails.png)
+![Az Érvényesítés és a Cím letiltása gombok egy kijelölt, ismeretlen címről érkező e-mail műveletsávjában](email_unreleased_emails.png)

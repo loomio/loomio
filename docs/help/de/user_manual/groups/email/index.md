@@ -1,18 +1,20 @@
 ---
 title: E-Mail-Adresse
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: 63e705302331c0d3
-  preventing-unauthorized-emails: 9a7418111d0446f1
+  preventing-unauthorized-emails: 7a5a769cda3b7726
 title_source: f2488fd4ef4adbc6
 title_generated: c2f9765ad5cefe3a
+needs_review:
+  preventing-unauthorized-emails: use "Veto" instead of "sperren" for "block"
 ---
 
 <!-- translation-section: introduction -->
@@ -35,8 +37,8 @@ Anhand der Absenderadresse der E-Mail ordnet Loomio die absendende Person einem 
 
 Damit nur Gruppenmitglieder Threads per E-Mail starten können, muss die Absenderadresse einer eingehenden E-Mail mit der E-Mail-Adresse eines Gruppenmitglieds übereinstimmen.
 
-Wenn ein Mitglied eine E-Mail von einer unbekannten Adresse sendet, hält Loomio die E-Mail zurück und benachrichtigt die Gruppen-Admins. Ein Gruppen-Admin kann die E-Mail genehmigen und die Adresse als Alias für dieses Mitglied hinzufügen oder weitere E-Mails von dieser Adresse ablehnen.
+Wenn ein Mitglied eine E-Mail von einer unbekannten Adresse sendet, hält Loomio die E-Mail zurück und benachrichtigt die Gruppen-Admins. Klicke auf der Gruppenseite **Empfangene E-Mails** auf eine zurückgehaltene E-Mail, um sie auszuwählen, und wähle dann **Zustimmen**, um die Adresse als Alias für dieses Mitglied hinzuzufügen, oder wähle eine oder mehrere E-Mails aus und wähle **Adresse sperren**, um weitere E-Mails von diesen Adressen abzulehnen.
 
 Sobald ein Alias hinzugefügt wurde, starten künftige E-Mails von dieser Adresse sofort neue Threads.
 
-![Schaltflächen zum Genehmigen und Ablehnen einer E-Mail von einer unbekannten Adresse](email_unreleased_emails.png)
+![Schaltflächen „Zustimmen“ und „Adresse sperren“ in der Aktionsleiste für eine ausgewählte E-Mail von einer unbekannten Adresse](email_unreleased_emails.png)

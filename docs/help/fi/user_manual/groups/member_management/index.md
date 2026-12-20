@@ -1,12 +1,12 @@
 ---
 title: Jäsenet
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -16,13 +16,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 276e797f5a855594
+  introduction: 68cd2d967a5e5892
   removing-members: 4c9e0e116ba5b216
   leaving-group: 299ef3d33f2bfb9c
   set-title: b83dc9c8990d0b08
@@ -32,7 +32,7 @@ generated:
   invite-people-to-subgroups: a93550a77df01759
   share-a-link-to-your-group: 0f394b461b36bf38
   request-to-join-group: 73ab19526704997f
-  review-membership-requests: afcdb88e2d31273d
+  review-membership-requests: c52c50d7321656e0
   managing-invitations: a6e9d9968efc2866
   invitation-notification-history: c203d9e28caa42ee
   re-send-invitations: ff5af16f7a457656
@@ -51,7 +51,7 @@ Ryhmän sivun **Jäsenet**-välilehdellä voit tarkastella ja hakea jäsenluette
 - **[Valtuutetut äänestäjät](/en/user_manual/groups/delegated_voters):** Merkitse jäseniä edustajiksi, jotta heidät voidaan kutsua äänestämään.
 - **[Painotettu äänestys](/en/user_manual/polls/weighted_voting):** Aseta jäsenten oletusäänipainot valitsemalla **Muokkaa äänimääriä**.
 
-Valitse henkilön profiilikuva **Jäsenet**-välilehdellä, niin valintaruudut ja toimintopalkki tulevat näkyviin. Voit kohdistaa toiminnon yhteen henkilöön, valita useita henkilöitä tai laajentaa koko sivun valinnan koskemaan kaikkia nykyisiä suodattimia vastaavia jäseniä. Rooli-, otsikko- ja edustajamuutoksissa on **Kumoa**-painike vahvistuspalkissa.
+Napsauta jäsenen riviä **Jäsenet**-välilehdellä tarkastellaksesi hänen profiiliaan, tai valitse hänen profiilikuvansa, niin valintaruudut ja toimintopalkki tulevat näkyviin. Voit kohdistaa toiminnon yhteen henkilöön, valita useita henkilöitä tai laajentaa koko sivun valinnan koskemaan kaikkia nykyisiä suodattimia vastaavia jäseniä. Rooli-, otsikko- ja edustajamuutoksissa on **Kumoa**-painike vahvistuspalkissa.
 
 ![Jäsenten valintatyökalupalkki All Hands Sailing Clubin jäsensivulla](member_management.png)
 
@@ -108,15 +108,15 @@ Valitse kohdassa [Ryhmän yksityisyys](/en/user_manual/groups/settings/privacy#h
 
 ### Jäsenyyspyyntöjen käsittely
 
-Ryhmän ylläpitäjät ja jäsenet, joilla on oikeus lisätä jäseniä, voivat tarkastella pyyntöjä **Jäsenet**-välilehden kohdassa **Jäsenyyspyynnöt**.
+Ryhmän ylläpitäjät ja jäsenet, joilla on oikeus lisätä jäseniä, voivat tarkastella pyyntöjä **Jäsenet**-välilehden kohdassa **Jäsenyyspyynnöt**. Valitse yksi tai useampi odottava pyyntö avataksesi toimintopalkin (tai käytä luettelon yläpuolella olevaa valintapainiketta).
 
-![Jäsenyyspyyntöjen paneeli, jossa korostetaan Hyväksyä- ja Hylkää-toimintoja](group_review_request_to_join.png)
+![Jäsenyyspyyntöjen paneeli, jossa korostetaan Hyväksyä-, Hylkää- ja Jättää huomiotta -toimintopalkkia](group_review_request_to_join.png)
 
-Kunkin pyynnön kohdalla voit:
+Toimintopalkista voit:
 
 - **Hyväksyä** lisätäksesi hakijan jäseneksi ja ilmoittaaksesi siitä hänelle.
-- **Jättää huomiotta** sulkeaksesi pyynnön ilmoittamatta hakijalle tai sallimatta uutta pyyntöä.
-- **Hylkää** lähettääksesi perustelun sähköpostitse ja ilmoituksena; hakija voi lähettää uuden pyynnön myöhemmin.
+- **Hylkää** lähettääksesi yhteisen perustelun sähköpostitse ja ilmoituksena; hakija voi lähettää uuden pyynnön myöhemmin.
+- **Jättää huomiotta** sulkeaksesi pyynnön ilmoittamatta hakijalle tai sallimatta uutta pyyntöä (vahvistuspalkissa on **Kumoa**-vaihtoehto).
 
 <!-- translation-section: managing-invitations -->
 

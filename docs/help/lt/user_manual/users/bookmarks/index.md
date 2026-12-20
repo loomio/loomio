@@ -2,21 +2,21 @@
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: 3d7ec6f84548d232
   save-a-bookmark: f9feebad6f313460
-  view-your-bookmarks: ae8fa8cdc6776145
-  remove-a-bookmark: 9a337737707d2293
+  view-your-bookmarks: 11ab8eeb6d2e00f3
+  remove-a-bookmark: c7d83a7c790b001a
 title: Žymės
 title_source: 96316f0f6404dbe1
 title_generated: c7aa11abf9e2302e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,12 +49,12 @@ Atidaryk **Žymės** skiltyje **Visos grupės**, kad pamatytum viską, ką išsa
 
 Puslapyje „Žymės“ naujausiai išsaugoti elementai rodomi viršuje. Kiekvienoje eilutėje matomas elemento tipas ir jo autorius. Pasirink eilutę, kad grįžtum prie pažymėto elemento.
 
-![Puslapis „Žymės“, kuriame pateiktos išsaugotos išvados, balsai, apklausos, komentarai ir diskusijos su pašalinimo mygtukais](bookmarks_page.png)
+![Puslapis „Žymės“, kuriame pateiktos išsaugotos išvados, balsai, apklausos, komentarai ir diskusijos](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## Pašalink žymę
 
-Puslapyje „Žymės“ pasirink žymės pašalinimo mygtuką eilutės pabaigoje. Taip pat gali atidaryti pažymėto elemento veiksmų meniu ir pasirinkti **Pašalinti žymę**.
+Puslapyje „Žymės“ pasirink piktogramą šalia vienos ar kelių žymių (arba naudok pasirinkimo mygtuką virš sąrašo) ir pasirink **Pašalinti**. Patvirtinimo juostoje gali pasirinkti **Atšaukti**, kad atkurtum pašalintas žymes. Taip pat gali atidaryti pažymėto elemento veiksmų meniu ir pasirinkti **Pašalinti žymę**.
 
 Žymės pašalinimas paveikia tik tavo asmeninį sąrašą. Elementą vėliau galėsi išsaugoti dar kartą.

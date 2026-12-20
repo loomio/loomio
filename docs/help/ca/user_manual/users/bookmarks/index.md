@@ -2,21 +2,21 @@
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: a55f67defd0b1791
   save-a-bookmark: 73745f5965940af1
-  view-your-bookmarks: 987fd2aa7015fb63
-  remove-a-bookmark: f8032d8a145d3340
+  view-your-bookmarks: 72b4e2967a0337d1
+  remove-a-bookmark: 8f6f05f8ad33b2c5
 title: Adreces d'interès
 title_source: 96316f0f6404dbe1
 title_generated: 49fe7b282fe51288
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,12 +49,12 @@ Obre **Adreces d'interès** a **Tots els grups** per veure tot el que has desat 
 
 La pàgina d'adreces d'interès mostra primer els elements que has desat més recentment. Cada fila mostra el tipus d'element i qui n'és l'autor. Tria una fila per tornar a l'element desat.
 
-![La pàgina d'Adreces d'interès amb la llista de conclusions, vots, enquestes, comentaris i discussions desats amb botons per eliminar-los](bookmarks_page.png)
+![La pàgina d'Adreces d'interès amb la llista de conclusions, vots, enquestes, comentaris i discussions desats](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## Elimina un marcador
 
-A la pàgina d'adreces d'interès, prem el botó per eliminar el marcador que hi ha al final d'una fila. També pots obrir el menú d'accions de l'element desat i triar **Elimina el marcador**.
+A la pàgina d'adreces d'interès, tria la icona al costat d'un o més marcadors (o fes servir el botó de selecció a sobre de la llista) i tria **Elimina**. Pots triar **Desfés** al bàner de confirmació per restaurar els marcadors eliminats. També pots obrir el menú d'accions d'un element desat i triar **Elimina el marcador**.
 
 Eliminar un marcador només afecta la teva llista personal. Pots tornar a desar l'element més endavant.

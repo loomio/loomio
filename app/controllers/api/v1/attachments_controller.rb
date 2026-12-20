@@ -20,6 +20,15 @@ class Api::V1::AttachmentsController < Api::V1::RestfulController
   end
 
   def destroy
+    if params[:id].blank?
+      result = AttachmentService.destroy_batch(
+        selection: AttachmentSelection.from_params(params, actor: current_user),
+        actor: current_user
+      )
+      render json: { meta: result[:meta] }
+      return
+    end
+
     attachment = load_and_authorize :attachment, :destroy
     record = attachment.record
     attachment.purge_later
@@ -33,10 +42,6 @@ class Api::V1::AttachmentsController < Api::V1::RestfulController
       each_serializer: serializer,
       root: root
     ).as_json
-  end
-
-  def serializer_root
-    :attachments
   end
 
   def serializer_class

@@ -1,15 +1,15 @@
 ---
 title: Suorat ketjut
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
-  introduction: 6050e5135815c165
+  introduction: d3b38c880c761208
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: cd78174400c71b4e
+  introduction: 5613acdd0d466ad6
   contacting-someone-via-a-direct-discussion: e07b6d30f701b0e7
 title_source: 565588ff02b16f9f
 title_generated: a149b3c3ecd5e83c
@@ -21,9 +21,9 @@ title_generated: a149b3c3ecd5e83c
 
 Käytä suoraa ketjua ottaaksesi yhteyttä tiettyihin ihmisiin yksityisesti. Vain sinulla ja kutsumillasi ihmisillä on pääsy siihen. Koska suora ketju ei kuulu mihinkään ryhmään, ryhmän jäsenet ja ryhmän ylläpitäjät eivät näe sitä, ellei heitä kutsuta, eikä kutsuttujen ihmisten tarvitse kuulua mihinkään Loomio-ryhmään.
 
-Valitse sivupalkista **Suorat** (tai sivun yläreunan ryhmänvalitsimesta, kun sivupalkki on suljettu), niin näet suorat ketjusi ja suorat kyselysi. Suorat ketjut ja kyselyt pysyvät erillään **Kaikki ryhmät** -näkymästä, ja niillä on omat lukemattomien ja äänien laskurinsa.
+Valitse sivupalkista **Suorat** (tai sivun yläreunan ryhmänvalitsimesta, kun sivupalkki on suljettu), niin näet suorat ketjusi, suorat kyselysi ja ihmiset, joiden kanssa käyt suoria keskusteluja. Kun sinulla on suoria tapahtumia tai tehtäviä, **Suorat**-näkymässä näkyvät myös **Kalenteri**- ja **Tehtävät**-välilehdet. Suorat ketjut ja kyselyt pysyvät erillään **Kaikki ryhmät** -näkymästä, ja niillä on omat lukemattomien ja äänien laskurinsa.
 
-Aloita yksityinen keskustelu valitsemalla **Suorat**-näkymässä **Uusi suora ketju**. Jos jossakin ryhmässäsi on määritetty malleja suoria ketjuja varten, Loomio antaa sinun valita tyhjän ketjun ja kyseisten mallien välillä; muuten se avaa suoran ketjun lomakkeen suoraan. Voit myös avata **Kaikki ryhmät** -näkymässä **Ihmiset** ja valita henkilön nimen vierestä **Suora ketju**.
+Aloita yksityinen keskustelu valitsemalla **Suorat**-näkymässä **Uusi suora ketju**. Jos jossakin ryhmässäsi on määritetty malleja suoria ketjuja varten, Loomio antaa sinun valita tyhjän ketjun ja kyseisten mallien välillä; muuten se avaa suoran ketjun lomakkeen suoraan. Voit myös avata **Ihmiset** (**Kaikki ryhmät**- tai **Suorat**-näkymässä), valita yhden tai useamman henkilön napsauttamalla heidän profiilikuvaansa tai **Valitse**-painiketta ja valita toimintopalkista **Suora ketju**.
 
 Suoran ketjun lomakkeessa **Kutsu**-kenttä on ylimpänä eikä ryhmänvalitsinta ole, jotta yksityisiä viestejä ei voi julkaista ryhmään vahingossa. Valitse, kuka voi nähdä ketjun ja osallistua siihen, lisäämällä ihmisiä tai sähköpostiosoitteita **Kutsu**-kenttään. Voit silti lisätä [tunnisteita](/en/user_manual/discussions/tags) ja suodattaa suoria ketjuja tunnisteen mukaan.
 

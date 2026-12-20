@@ -3711,3 +3711,38 @@ zh_CN:
     added_to_subgroup: 已将 1 位成员添加到 %{subgroup} | 已将 %{count} 位成员添加到 %{subgroup}
     added_to_subgroup_some_existing: 已将 %{added} 位成员添加到 %{subgroup}（%{existing} 位已是成员）
     all_already_in_subgroup: 所选成员均已在 %{subgroup} 中
+  batch_requests:
+    select_request: 选择加入申请
+    page_selected_notice: 已选择本页全部 %{page_count} 条申请。
+    select_all_matching: 选择 %{name} 中的全部 %{total} 条待处理申请
+    all_matching_selected_notice: 已选择 %{name} 中的全部 %{count} 条待处理申请。
+    approve_title: 批准 1 条加入申请 | 批准 %{count} 条加入申请
+    approve_confirm: 批准 1 条加入申请并将其添加到 %{group}？ | 批准 %{count} 条加入申请并将他们添加到 %{group}？
+    decline_title: 拒绝加入申请 | 拒绝 %{count} 条加入申请
+    decline_help: 拒绝后，您的理由将通过电子邮件发送给申请人。对方可以重新提交申请。 | 拒绝后，您的理由将通过电子邮件发送给全部 %{count} 位申请人。他们可以重新提交申请。
+    approved: 已批准加入申请 | 已批准 %{count} 条加入申请
+    declined: 已拒绝加入申请 | 已拒绝 %{count} 条加入申请
+    ignored: 已忽略加入申请 | 已忽略 %{count} 条加入申请
+  batch_files:
+    select_file: 选择文件
+    page_selected_notice: 已选择本页全部 %{page_count} 个文件。
+    select_all_matching: 选择全部 %{total} 个%{scope}
+    all_matching_selected_notice: 已选择全部 %{count} 个%{scope}。
+    files_in_group: "%{name} 中的文件"
+    matching_files_in_group: "%{name} 中匹配的文件"
+    delete_title: 删除 1 个文件 | 删除 %{count} 个文件
+    delete_confirm: 确定要删除 1 个文件吗？它将从关联的评论或帖子中移除。此操作无法撤销。 | 确定要删除 %{count} 个文件吗？它们将从关联的评论或帖子中移除。此操作无法撤销。
+    deleted: 已删除 1 个文件 | 已删除 %{count} 个文件
+  batch_bookmarks:
+    select_bookmark: 选择书签
+    remove: 移除
+    removed: 已移除书签 | 已移除 %{count} 个书签
+  batch_emails:
+    select_email: 选择邮件
+    select_alias: 选择邮件别名
+    block_title: 屏蔽 1 位发件人 | 屏蔽 %{count} 位发件人
+    block_confirm: 屏蔽 %{count} 位发件人？之后来自这些地址的邮件将被忽略。
+    blocked: 已屏蔽发件人 | 已屏蔽 %{count} 位发件人
+    aliases_deleted: 已删除 1 个邮件别名 | 已删除 %{count} 个邮件别名
+  batch_people:
+    select_person: 选择人员

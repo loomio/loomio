@@ -1,15 +1,15 @@
 ---
 title: Közvetlen szálak
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
-  introduction: 6050e5135815c165
+  introduction: d3b38c880c761208
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 0e8c72acab9148c4
+  introduction: 33329356d71cf86c
   contacting-someone-via-a-direct-discussion: 47bf3ad4c1aaf34c
 title_source: 565588ff02b16f9f
 title_generated: a1c349ac404129d1
@@ -21,9 +21,9 @@ title_generated: a1c349ac404129d1
 
 Használj közvetlen szálat meghatározott személyekkel való privát kapcsolatfelvételhez. Csak te és a meghívott személyek férhettek hozzá. Mivel a közvetlen szál nem tartozik egyetlen csoporthoz sem, a csoporttagok és a csoportadminok nem látják, hacsak nincsenek meghívva, és a meghívottaknak egyetlen Loomio-csoporthoz sem kell tartozniuk.
 
-Válaszd ki a **Közvetlen** lehetőséget az oldalsávban (vagy az oldal tetején található csoportváltóban, ha az oldalsáv be van zárva) a közvetlen szálaid és közvetlen szavazásaid megtekintéséhez. A közvetlen szálak és szavazások elkülönülnek az **Összes csoport** nézettől, és saját olvasatlan- és szavazatszámlálóval rendelkeznek.
+Válaszd ki a **Közvetlen** lehetőséget az oldalsávban (vagy az oldal tetején található csoportváltóban, ha az oldalsáv be van zárva) a közvetlen szálaid, a közvetlen szavazásaid és azoknak a személyeknek a megtekintéséhez, akikkel közvetlen beszélgetéseid vannak. Ha vannak közvetlen eseményeid vagy feladataid, a **Naptár** és a **Feladatok** lapok is megjelennek a **Közvetlen** nézetben. A közvetlen szálak és szavazások elkülönülnek az **Összes csoport** nézettől, és saját olvasatlan- és szavazatszámlálóval rendelkeznek.
 
-A **Közvetlen** nézetben válaszd ki az **Új közvetlen szál** lehetőséget privát beszélgetés indításához. Ha bármelyik csoportodban vannak közvetlen szálakhoz beállított sablonok, a Loomio lehetővé teszi, hogy válassz egy üres szál és ezek a sablonok között; ellenkező esetben azonnal megnyitja a közvetlen szál űrlapját. Az **Összes csoport** nézetben az **Emberek** részt is megnyithatod, majd valakinek a neve mellett kiválaszthatod a **Közvetlen szál** lehetőséget.
+A **Közvetlen** nézetben válaszd ki az **Új közvetlen szál** lehetőséget privát beszélgetés indításához. Ha bármelyik csoportodban vannak közvetlen szálakhoz beállított sablonok, a Loomio lehetővé teszi, hogy válassz egy üres szál és ezek a sablonok között; ellenkező esetben azonnal megnyitja a közvetlen szál űrlapját. Az **Emberek** részt is megnyithatod (az **Összes csoport** vagy a **Közvetlen** nézetben), kijelölhetsz egy vagy több személyt az avatárjukra vagy a **Kiválasztás** gombra kattintva, majd a műveletsávon kiválaszthatod a **Közvetlen szál** lehetőséget.
 
 A közvetlen szál űrlapján a **Meghív** mező felül található, és nincs rajta csoportválasztó, így a privát üzeneteket nem lehet véletlenül csoportba küldeni. Adj hozzá embereket vagy e-mail-címeket a **Meghív** mezőhöz annak meghatározásához, hogy ki láthatja a szálat és ki vehet részt benne. Továbbra is használhatsz [címkéket](/en/user_manual/discussions/tags), és címke szerint szűrheted a közvetlen szálakat.
 

@@ -115,9 +115,11 @@ test('group_email_address', async ({ page, manual: screenshot }) => {
 test('unreleased_email_actions', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_unreleased_email');
   await expect(page.locator('.group-emails-panel')).toContainText(content.core_additions.unreleased_email.subject);
+  await page.locator('.group-emails-panel__email').first().click();
+  await expect(page.locator('.email-batch-bar')).toBeVisible();
   await screenshot.captureElement('groups/email/email_unreleased_emails', '.group-emails-panel', {
     height: 800,
-    spotlight: spotlight(['.group-emails-panel__approve', '.group-emails-panel__delete'])
+    spotlight: spotlight(['.email-batch-bar__approve', '.email-batch-bar__block'])
   });
 });
 

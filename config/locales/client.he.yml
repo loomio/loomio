@@ -3806,3 +3806,38 @@ he:
     added_to_subgroup: נוסף חבר אחד ל-%{subgroup} | נוספו %{count} חברים ל-%{subgroup}
     added_to_subgroup_some_existing: נוספו %{added} ל-%{subgroup} (%{existing} כבר חברים)
     all_already_in_subgroup: כל החברים שנבחרו כבר נמצאים ב-%{subgroup}
+  batch_requests:
+    select_request: בחירת בקשת הצטרפות
+    page_selected_notice: כל %{page_count} הבקשות בעמוד זה נבחרו.
+    select_all_matching: בחירת כל %{total} הבקשות הממתינות ב-%{name}
+    all_matching_selected_notice: כל %{count} הבקשות הממתינות ב-%{name} נבחרו.
+    approve_title: אישור בקשת הצטרפות אחת | אישור %{count} בקשות הצטרפות
+    approve_confirm: לאשר בקשת הצטרפות אחת ולהוסיף ל-%{group}? | לאשר %{count} בקשות הצטרפות ולהוסיף ל-%{group}?
+    decline_title: דחיית בקשת הצטרפות | דחיית %{count} בקשות הצטרפות
+    decline_help: דחייה שולחת את הנימוק בדוא"ל. ניתן יהיה להגיש בקשה חדשה. | דחייה שולחת את הנימוק בדוא"ל לכל %{count} הפונים. ניתן יהיה להגיש בקשה חדשה.
+    approved: בקשת ההצטרפות אושרה | אושרו %{count} בקשות הצטרפות
+    declined: בקשת ההצטרפות נדחתה | נדחו %{count} בקשות הצטרפות
+    ignored: בוצעה התעלמות מבקשת ההצטרפות | בוצעה התעלמות מ-%{count} בקשות הצטרפות
+  batch_files:
+    select_file: בחירת קובץ
+    page_selected_notice: כל %{page_count} הקבצים בעמוד זה נבחרו.
+    select_all_matching: בחירת כל %{total} %{scope}
+    all_matching_selected_notice: כל %{count} %{scope} נבחרו.
+    files_in_group: הקבצים ב-%{name}
+    matching_files_in_group: הקבצים התואמים ב-%{name}
+    delete_title: מחיקת קובץ אחד | מחיקת %{count} קבצים
+    delete_confirm: למחוק קובץ אחד? הקובץ יוסר מהתגובה או מהשרשור המשויכים. לא ניתן לבטל פעולה זו. | למחוק %{count} קבצים? הקבצים יוסרו מהתגובות או מהשרשורים המשויכים. לא ניתן לבטל פעולה זו.
+    deleted: קובץ אחד נמחק | נמחקו %{count} קבצים
+  batch_bookmarks:
+    select_bookmark: בחירת סימנייה
+    remove: הסרה
+    removed: הסימנייה הוסרה | הוסרו %{count} סימניות
+  batch_emails:
+    select_email: בחירת אימייל
+    select_alias: בחירת כינוי אימייל
+    block_title: חסימת שולח אימייל אחד | חסימת %{count} שולחי אימייל
+    block_confirm: לחסום %{count} שולחים? נתעלם מאימיילים עתידיים מכתובות אלה.
+    blocked: שולח האימייל נחסם | נחסמו %{count} שולחי אימייל
+    aliases_deleted: נמחק כינוי אימייל אחד | נמחקו %{count} כינויי אימייל
+  batch_people:
+    select_person: בחירת אדם

@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 6050e5135815c165
+  introduction: d3b38c880c761208
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 50f69ab13f547e35
+  introduction: f2872fbd2429f730
   contacting-someone-via-a-direct-discussion: f2338b5e060e6e93
 title: Otselõimed
 title_source: 565588ff02b16f9f
 title_generated: 7bd9c3a1a0450c06
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,9 +21,9 @@ translated:
 
 Kasuta otselõime, et võtta kindlate inimestega privaatselt ühendust. Ligipääs on ainult sinul ja inimestel, keda sa kutsud. Kuna otselõim ei kuulu ühtegi gruppi, ei näe grupi liikmed ega grupi administraatorid seda, kui neid pole kutsutud, ning kutsutud inimesed ei pea kuuluma ühtegi Loomio gruppi.
 
-Vali külgribal **Otselõimed** (või lehe ülaosas asuvast grupivahetajast, kui külgriba on suletud), et näha oma otselõimi ja otsehääletusi. Otselõimed ja -hääletused jäävad jaotisest **Kõik grupid** eraldi ning neil on oma lugemata sõnumite ja häälte loendurid.
+Vali külgribal **Otselõimed** (või lehe ülaosas asuvast grupivahetajast, kui külgriba on suletud), et näha oma otselõimi, otsehääletusi ja inimesi, kellega sul on otsevestlused. Kui sul on otseseid sündmusi või ülesandeid, ilmuvad jaotisesse **Otselõimed** ka vahekaardid **Kalender** ja **Ülesanded**. Otselõimed ja -hääletused jäävad jaotisest **Kõik grupid** eraldi ning neil on oma lugemata sõnumite ja häälte loendurid.
 
-Vali jaotises **Otselõimed** nupp **Uus otselõim**, et alustada privaatset vestlust. Kui mõnel sinu grupil on otselõimede jaoks mallid seadistatud, laseb Loomio sul valida tühja lõime ja nende mallide vahel; vastasel juhul avab see kohe otselõime vormi. Saad ka avada jaotise **Inimesed** lehel **Kõik grupid** ja valida kellegi nime kõrval **Otselõim**.
+Vali jaotises **Otselõimed** nupp **Uus otselõim**, et alustada privaatset vestlust. Kui mõnel sinu grupil on otselõimede jaoks mallid seadistatud, laseb Loomio sul valida tühja lõime ja nende mallide vahel; vastasel juhul avab see kohe otselõime vormi. Saad ka avada jaotise **Inimesed** (jaotises **Kõik grupid** või **Otselõimed**), valida ühe või mitu inimest, klõpsates nende avataril või nupul **Vali**, ning valida tegevusribalt **Otselõim**.
 
 Otselõime vorm paigutab välja **Kutsu** ülaossa ja jätab grupivalija välja, et privaatseid sõnumeid ei saaks kogemata gruppi postitada. Lisa inimesi või e-posti aadresse väljale **Kutsu**, et valida, kes saavad lõime näha ja selles osaleda. Saad siiski lisada [silte](/en/user_manual/discussions/tags) ja filtreerida otselõimi sildi järgi.
 

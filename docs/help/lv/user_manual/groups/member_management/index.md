@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -10,13 +10,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 204f47b6cdb4e304
+  introduction: 8b1e888eaed75da7
   removing-members: d39ffa3c68d6f746
   leaving-group: 3b521a417e144434
   set-title: 953acd77055cc983
@@ -26,7 +26,7 @@ generated:
   invite-people-to-subgroups: '4181288960196695'
   share-a-link-to-your-group: 3303c558fe0e45a4
   request-to-join-group: 61a0b5d721010d8c
-  review-membership-requests: d06e0520df2974c5
+  review-membership-requests: 90887d794a54ea3a
   managing-invitations: c51e486b0e2df8c9
   invitation-notification-history: b9cfc6cc79b6715a
   re-send-invitations: e455739383f66c5f
@@ -34,11 +34,11 @@ generated:
 title: Dalībnieki
 title_source: 1044a4c056d0d685
 title_generated: ff093d401dc76da3
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +51,7 @@ Grupas lapas cilnē **Dalībnieki** vari skatīt un meklēt dalībnieku sarakstu
 - **[Deleģētie balsotāji](/en/user_manual/groups/delegated_voters):** Atzīmē dalībniekus kā delegātus, lai viņus varētu uzaicināt kā balsošanas auditoriju.
 - **[Svērtā balsošana](/en/user_manual/polls/weighted_voting):** Izmanto **Rediģēt balsu svarus**, lai iestatītu noklusējuma balsu svarus dalībniekiem.
 
-Cilnē **Dalībnieki** atlasi personas avatāru, lai atvērtu izvēles rūtiņas un darbību rīkjoslu. Vari veikt darbības ar vienu personu, atlasīt vairākus cilvēkus vai paplašināt visas lapas atlasi uz visiem atbilstošajiem dalībniekiem pašreizējos filtros. Lomas, amata un delegāta izmaiņām apstiprinājuma joslā ir poga **Atsaukt**.
+Cilnē **Dalībnieki** noklikšķini uz dalībnieka rindas, lai skatītu viņa profilu, vai atlasi viņa avatāru, lai atvērtu izvēles rūtiņas un darbību rīkjoslu. Vari veikt darbības ar vienu personu, atlasīt vairākus cilvēkus vai paplašināt visas lapas atlasi uz visiem atbilstošajiem dalībniekiem pašreizējos filtros. Lomas, amata un delegāta izmaiņām apstiprinājuma joslā ir poga **Atsaukt**.
 
 ![Dalībnieku atlases rīkjosla All Hands Sailing Club dalībnieku lapā](member_management.png)
 
@@ -108,15 +108,15 @@ Sadaļā [Grupas privātums](/en/user_manual/groups/settings/privacy#how-people-
 
 ### Dalības pieprasījumu pārskatīšana
 
-Grupas administratori un dalībnieki, kuriem ir atļauja pievienot dalībniekus, var pārskatīt pieprasījumus cilnes **Dalībnieki** sadaļā **Dalības pieprasījumi**.
+Grupas administratori un dalībnieki, kuriem ir atļauja pievienot dalībniekus, var pārskatīt pieprasījumus cilnes **Dalībnieki** sadaļā **Dalības pieprasījumi**. Atlasi vienu vai vairākus gaidošos pieprasījumus, lai atvērtu darbību rīkjoslu (vai izmanto atlases pogu virs saraksta).
 
-![Dalības pieprasījumu panelis ar izceltām darbībām Apstiprināt un Noraidīt](group_review_request_to_join.png)
+![Dalības pieprasījumu panelis ar izceltu rīkjoslu Apstiprināt, Noraidīt un Ignorēt](group_review_request_to_join.png)
 
-Katram pieprasījumam vari izvēlēties:
+Rīkjoslā vari izvēlēties:
 
 - **Apstiprināt**, lai pievienotu pieteicēju kā dalībnieku un paziņotu viņam.
-- **Ignorēt**, lai slēgtu pieprasījumu, neinformējot pieteicēju un neļaujot iesniegt jaunu pieprasījumu.
-- **Noraidīt**, lai nosūtītu paskaidrojumu pa e-pastu un ar paziņojumu; pieteicējs vēlāk var iesniegt jaunu pieprasījumu.
+- **Noraidīt**, lai nosūtītu kopīgu paskaidrojumu pa e-pastu un ar paziņojumu; pieteicējs vēlāk var iesniegt jaunu pieprasījumu.
+- **Ignorēt**, lai slēgtu pieprasījumu, neinformējot pieteicēju un neļaujot iesniegt jaunu pieprasījumu (apstiprinājuma joslā ir pieejama iespēja **Atsaukt**).
 
 <!-- translation-section: managing-invitations -->
 
