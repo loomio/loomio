@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   create-a-poll-template: 0fafc6275b6c9153
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   edit-a-default-template: 1b5ee9581264bcc9
   configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
+  response-options: 23c2535aeeb6fe69
   duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
-  introduction: 333e9373dca1ad63
+  introduction: 2c67f49097d2c95e
   create-a-poll-template: 1b5cbbd607a38c0c
   save-a-poll-as-a-template: c12dc3337fdf7372
   start-a-new-template: 4e534a332e031e6d
   edit-a-default-template: 745649dfa470c1db
   configure-the-template: 7351c4ac4facdbba
   template-title-subtitle-and-help: 4c03f012077d8afc
-  voting-method: 5e699b98c5b47c88
+  voting-method: 072342ceaa44e202
   example-title-details-and-tags: aa8e477371a630b5
-  response-options: c992e2ebb29cff6c
+  response-options: db8850e5d43efae2
   duration-and-settings: 486cc935da261578
   manage-the-template-list: ae55436ea558d15f
   who-can-manage-templates: 486a7a736dbf142f
@@ -33,7 +33,7 @@ title_generated: cdd11f53cf087033
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -45,7 +45,7 @@ Apklausų šablonai yra pakartotinai naudojami pradiniai ruošiniai, rodomi pasi
 
 Šiame puslapyje gali sukonfigūruoti, kurie šablonai prieinami grupei, arba sukurti šabloną savo procesui. Norint pasirinkti šabloną konkrečiam balsavimui, žr. [Pasiūlymai](../proposals/) arba [Apklausos](../proposal_types/). Kaip vesti visą sprendimų priėmimo procesą, žr. [Sprendimų priėmimas](/guides/making-decisions/).
 
-Pradedant balsavimą, pasirink skirtuką **Pasiūlymas** arba **Apklausa** ir pasirink grupei prieinamą šabloną.
+Pradedant balsavimą, pasirink šabloną iš skilties **Pasiūlymai** arba **Apklausos**.
 
 Šablonas užpildo įvadą, pavyzdinį turinį, parinktis ir nustatymus. Prieš pradedant balsavimą, peržiūrėk ir redaguok juos pagal savo sprendimą. Naujo balsavimo redagavimas šablono nepakeičia.
 
@@ -98,12 +98,13 @@ Pavadinime ir paantraštėje paaiškink, kada pasirinkti šabloną. Proceso nuro
 Pasirink, ką dalyviai turi išreikšti ir kaip turi būti apskaičiuoti rezultatai:
 
 - **Pasiūlymas**: atsakyti į teiginį naudojant apibrėžtas pozicijas;
-- **Pasirinkimas**: pasirinkti vieną ar daugiau parinkčių;
-- **Įvertinimas**: įvertinti kiekvieną parinktį pagal skalę;
-- **Paskirstymas**: paskirstyti ribotą taškų biudžetą;
-- **Reitingavimas**: išrikiuoti parinktis pagal pirmenybę;
-- **Laiko apklausa**: nurodyti užimtumą; ir
-- **STV**: išrikiuoti kandidatus proporciniuose kelių laimėtojų rinkimuose.
+- **Keli pasirinkimai**: pasirinkti vieną ar daugiau parinkčių;
+- **Laiko apklausa**: nurodyti užimtumą;
+- **Dalyvavimas renginyje**: suplanuoti renginį ir patvirtinti, kas dalyvaus;
+- **Taškų skirstymas**: paskirstyti ribotą taškų biudžetą;
+- **Vertinimo apklausa**: įvertinti kiekvieną parinktį pagal skalę;
+- **Reitingavimas**: išrikiuoti parinktis pagal pirmenybę; ir
+- **Rinkimai**: išrikiuoti kandidatus vieno perkeliamojo balso (STV) rinkimuose.
 
 Pakeitus balsavimo būdą, pasikeičia šablone prieinami laukai ir rezultatų skaičiavimas.
 
@@ -117,7 +118,7 @@ Naudok užuominas pavyzdiniam pavadinimui ir išsamiai informacijai, kai kiekvie
 
 ### Atsakymo parinktys
 
-Tokie būdai kaip Pasiūlymas ir Pasirinkimas leidžia konfigūruoti atsakymo parinktis. Pasirink pieštuko piktogramą šalia parinkties, kad galėtum redaguoti:
+Tokie būdai kaip Pasiūlymas ir Keli pasirinkimai leidžia konfigūruoti atsakymo parinktis. Pasirink pieštuko piktogramą šalia parinkties, kad galėtum redaguoti:
 
 - **Parinkties pavadinimas**: trumpa atsakymo etiketė;
 - **Piktograma**: jos vizualinis ženklas;

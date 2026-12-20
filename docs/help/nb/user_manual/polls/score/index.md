@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: ce7d1db7267a28df
-  when-to-use-score: 7ed29b1787ce28b2
+  introduction: 0d294fe9dec06f9c
+  when-to-use-score: '09aa97476d1a287b'
   example-score-possible-trial-locations: a0f8dcaff4d0f40f
   set-up-the-poll: be0e33af471bdaa9
   vote: d3bdcd51996bae9a
   read-the-results: e336f22178f976b4
   share-an-outcome: 62a124f7ffd13646
-title: Poeng
-title_source: 38e5a46cbc5ad328
-title_generated: 27991aa297a60bf1
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Poengavstemning
+title_source: 450f616716c0c7a5
+title_generated: def9fee6c677a8a5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Poeng
+# Poengavstemning
 
-Poeng måler hvordan deltakerne vurderer hvert alternativ på en felles tallskala. I motsetning til Valg ber Poeng deltakerne om å vurdere alle alternativene, og viser både hva de foretrekker og hvor sterkt de foretrekker det.
+En poengavstemning måler hvordan deltakerne vurderer hvert alternativ med en poengsum på en felles tallskala. I motsetning til Flervalg ber den deltakerne om å svare på alle alternativene, og viser både hva de foretrekker og hvor sterkt de foretrekker det.
 
 <!-- translation-section: when-to-use-score -->
 
-## Når du bør bruke Poeng
+## Når du bør bruke en poengavstemning
 
-Bruk Poeng når hvert alternativ kan vurderes uavhengig ut fra det samme spørsmålet. Det passer godt til å:
+Bruk en poengavstemning når hvert alternativ kan vurderes uavhengig ut fra det samme spørsmålet. Det passer godt til å:
 
 - vurdere hvor klar hver del av et prosjekt er;
 - vurdere hvor viktige ulike prinsipper er;
@@ -43,7 +43,7 @@ Bruk Poeng når hvert alternativ kan vurderes uavhengig ut fra det samme spørsm
 - vurdere søknader om tilskudd ut fra et felles kriterium; eller
 - sammenligne hvor godt ulike forslag egner seg.
 
-Definer hva den laveste og høyeste verdien på skalaen betyr, slik at alle tolker tallene likt. Bruk [Valg](/en/user_manual/polls/choose/) når du bare trenger at deltakerne velger alternativer, eller [Fordeling](/en/user_manual/polls/allocate/) når deltakerne må prioritere innenfor et begrenset budsjett.
+Definer hva den laveste og høyeste verdien på skalaen betyr, slik at alle tolker tallene likt. Bruk [Flervalg](/en/user_manual/polls/choose/) når du bare trenger at deltakerne velger alternativer, eller [Prikkavstemning](/en/user_manual/polls/allocate/) når deltakerne må prioritere innenfor et begrenset budsjett.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 

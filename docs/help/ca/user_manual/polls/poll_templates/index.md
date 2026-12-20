@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   create-a-poll-template: 0fafc6275b6c9153
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   edit-a-default-template: 1b5ee9581264bcc9
   configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
+  response-options: 23c2535aeeb6fe69
   duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
-  introduction: c3121e9c5bc476bf
+  introduction: 72a5c1f5de583a10
   create-a-poll-template: a2dfa8b95747f2b0
   save-a-poll-as-a-template: e5cfa8361e1d0aef
   start-a-new-template: 1cbda8b39b6e96da
   edit-a-default-template: bf619867b2959c1f
   configure-the-template: 115dcd5c9193069f
   template-title-subtitle-and-help: 375dc713e57f3c82
-  voting-method: 95fb4919960acf6a
+  voting-method: bdd0834bff5196da
   example-title-details-and-tags: ea6516d2da77d7c4
-  response-options: e583d47719c232ac
+  response-options: af4a37aad47cd346
   duration-and-settings: 6a18046d7c841818
   manage-the-template-list: 3d5436e16757d59b
   who-can-manage-templates: ff9a68b5de572c44
@@ -33,7 +33,7 @@ title_generated: 583f03a696070208
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -45,7 +45,7 @@ Les plantilles d'enquesta són punts de partida reutilitzables que es mostren qu
 
 Fes servir aquesta pàgina per configurar quines plantilles estan disponibles per a un grup o crear-ne una per al teu propi procés. Per triar una plantilla per a una votació concreta, consulta [Propostes](../proposals/) o [Enquestes](../proposal_types/). Per facilitar un procés de decisió complet, consulta [Prendre decisions](/guides/making-decisions/).
 
-Quan iniciïs una votació, selecciona la pestanya **Proposta** o **Enquesta** i tria una plantilla disponible per al grup.
+Quan iniciïs una votació, tria una plantilla de la secció **Propostes** o **Enquestes**.
 
 La plantilla omple una introducció, contingut d'exemple, opcions i configuracions. Revisa i edita aquests elements per adaptar-los a la teva decisió abans d'iniciar la votació. Editar una votació nova no modifica la plantilla.
 
@@ -98,12 +98,13 @@ Fes servir el títol i el subtítol per explicar quan cal triar la plantilla. In
 Tria què han d'expressar els participants i com s'ha de calcular el resultat:
 
 - **Proposta**: respondre a una afirmació amb posicions definides;
-- **Tria**: seleccionar una o més opcions;
-- **Puntuació**: avaluar cada opció en una escala;
-- **Reparteix**: distribuir una quantitat limitada de punts;
-- **Ordena**: ordenar les opcions per preferència;
-- **Enquesta d'horari**: indicar la disponibilitat; i
-- **STV**: ordenar els candidats en una elecció proporcional amb múltiples guanyadors.
+- **Opció múltiple**: seleccionar una o més opcions;
+- **Enquesta d'horari**: indicar la disponibilitat;
+- **Confirmació d'assistència**: programar un esdeveniment i confirmar qui hi assistirà;
+- **Vot per punts**: distribuir una quantitat limitada de punts;
+- **Enquesta de valoració**: valorar cada opció en una escala;
+- **Vot preferencial**: ordenar les opcions per preferència; i
+- **Elecció**: ordenar els candidats en una elecció de vot únic transferible (STV).
 
 Canviar el mètode de votació modifica els camps i el càlcul del resultat disponibles a la plantilla.
 
@@ -117,7 +118,7 @@ Fes servir indicacions per al títol i els detalls d'exemple quan cada votació 
 
 ### Opcions de resposta
 
-Els mètodes com Proposta i Tria et permeten configurar les opcions de resposta. Selecciona la icona del llapis al costat d'una opció per editar:
+Els mètodes com Proposta i Opció múltiple et permeten configurar les opcions de resposta. Selecciona la icona del llapis al costat d'una opció per editar:
 
 - **Nom de l'opció**: l'etiqueta breu de la resposta;
 - **Icona**: el seu marcador visual;

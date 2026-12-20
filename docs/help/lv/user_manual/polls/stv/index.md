@@ -1,8 +1,8 @@
 ---
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -15,9 +15,9 @@ sections:
   share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
-  introduction: 4b6d1d876dba0294
-  when-to-use-stv: 457dcb07076068ca
-  creating-an-stv-election: bfbebadafd87afe4
+  introduction: d51f2cb77e96499a
+  when-to-use-stv: ac1c41af3bd8ba74
+  creating-an-stv-election: 769be36f93b82200
   number-of-seats: 2709b02a346fd367
   counting-method: 808874fa3fc70054
   quota-type: '0780d13b834270fa'
@@ -29,27 +29,27 @@ generated:
   round-by-round-details: 6289255ef0afa5ba
   share-an-outcome: 87e4cafd87495c3d
   exporting-ballots: 57583a00d5b2f4ef
-title: STV vēlēšanas
-title_source: cd3e1a4cdc2456a6
-title_generated: aac933a6a8929ccc
+title: Vēlēšanas
+title_source: 4e5c805d417e4c1e
+title_generated: 5a20a92f9c3351ea
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
 <!-- translation-section: introduction -->
 
-# STV vēlēšanas
+# Vēlēšanas
 
-**Vienas nododamās balss sistēma (STV)** ir sarindošanas balsošanas metode viena vai vairāku uzvarētāju ievēlēšanai no kandidātu saraksta. Vēlēšanās ar vairākiem uzvarētājiem tā nodrošina proporcionālu pārstāvniecību, gādājot, lai ievēlētie kandidāti atspoguļotu balsotāju uzskatu dažādību. Vēlēšanās ar vienu uzvarētāju tā darbojas kā tūlītējas otrās kārtas balsošana.
+Loomio aptauja **Vēlēšanas** izmanto **vienas nododamās balss sistēmu (STV)** — sarindošanas balsošanas metodi viena vai vairāku uzvarētāju ievēlēšanai no kandidātu saraksta. Vēlēšanās ar vairākiem uzvarētājiem tā nodrošina proporcionālu pārstāvniecību, gādājot, lai ievēlētie kandidāti atspoguļotu balsotāju uzskatu dažādību. Vēlēšanās ar vienu uzvarētāju tā darbojas kā tūlītējas otrās kārtas balsošana.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Kad izmantot STV
+## Kad izmantot vēlēšanas
 
-Izmanto STV vēlēšanas, kad tev nepieciešams:
+Izmanto vēlēšanas, kad tev nepieciešams:
 
 - Ievēlēt **komiteju, valdi vai delegātu sarakstu** no izvirzīto kandidātu loka
 - Nodrošināt **proporcionālu pārstāvniecību**, kur mazākuma grupas var iegūt vietas proporcionāli savam atbalstam
@@ -60,13 +60,13 @@ Izmanto STV vēlēšanas, kad tev nepieciešams:
 
 <!-- translation-section: creating-an-stv-election -->
 
-## STV vēlēšanu izveide
+## Vēlēšanu izveide
 
-Uzsākot aptauju, kā aptaujas veidu izvēlies **STV vēlēšanas** un pēc tam pievieno kandidātus kā aptaujas variantus. Tu vari pielāgot aptauju, iestatot **vietu skaitu**, **skaitīšanas metodi** un **kvotas veidu**.
+Uzsākot aptauju, kā aptaujas veidu izvēlies **Vēlēšanas** un pēc tam pievieno kandidātus kā aptaujas variantus. Tu vari pielāgot vēlēšanas, iestatot **vietu skaitu**, **skaitīšanas metodi** un **kvotas veidu**.
 
 Šajā piemērā All Hands Sailing Club ievēl trīs komitejas dalībniekus uz divu gadu termiņu. Veidlapa izskaidro šo lomu, uzskaita piecus kandidātus un izmanto Skotijas STV ar Drūpa kvotu.
 
-![STV vēlēšanu veidlapa, kurā redzamas trīs vietas, Skotijas STV, Drūpa kvota un pieci kandidāti](form.png)
+![Vēlēšanu veidlapa, kurā redzamas trīs vietas, Skotijas STV, Drūpa kvota un pieci kandidāti](form.png)
 
 <!-- translation-section: number-of-seats -->
 

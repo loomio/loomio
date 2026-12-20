@@ -1,12 +1,12 @@
 ---
 title: Impostazioni
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -27,12 +27,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 0e567235a43da12d
+  introduction: 130efcd4bf1c449c
   add-content: f010beb09c7c9061
   voting-options: 25bd7b625df43ca7
   edit-voting-options: 01a162cf59db7a50
@@ -53,9 +53,9 @@ generated:
   poll-settings: 304de30e410acbb1
   weighted-voting: b8dbd215113bbed1
   quorum: fac3a76ef5470099
-  shuffle-options: 2fe831d40cf7b08b
-  step-2-voters: 34dce2531569fd02
-  step-3-open-and-close: 8328356114ade252
+  shuffle-options: fbaa6cdcf384c2c4
+  step-2-voters: 87c6c8140012f1ba
+  step-3-open-and-close: 4ec41431ccc77dba
   open-change-closing-time-close-and-reopen: 021021ef189d95dc
 title_source: 74a883a037bc227f
 title_generated: 7b855ce7525ebc18
@@ -65,7 +65,13 @@ title_generated: 7b855ce7525ebc18
 
 # Impostazioni di proposte e sondaggi
 
-La creazione di una proposta o di un sondaggio segue tre passaggi: **1. Dettagli**, **2. Elettori** e **3. Apertura e chiusura**. Nulla viene salvato o inviato finché non completi il passaggio 3, quindi puoi spostarti liberamente avanti e indietro mentre configuri il voto.
+La creazione di una proposta o di un sondaggio segue tre passaggi:
+
+1. **Dettagli** — titolo, dettagli, opzioni di voto e impostazioni del sondaggio.
+2. **Elettori** — chi può votare.
+3. **Apertura e chiusura** — quando la votazione si apre e si chiude, e se inviare notifiche agli elettori.
+
+Nulla viene salvato o inviato finché non completi il passaggio 3, quindi puoi spostarti liberamente avanti e indietro mentre configuri il voto.
 
 Dopo il salvataggio di un sondaggio, gli amministratori della conversazione possono riaprirne i dettagli, gestire gli elettori o modificare la programmazione di apertura e chiusura dalla scheda del sondaggio.
 
@@ -174,7 +180,7 @@ Nascondi i risultati del sondaggio per permettere alle persone di votare senza v
 
 #### Mescola le opzioni
 
-Seleziona **Mostra le opzioni in ordine casuale** (disponibile per i sondaggi Scelta, Punteggio, Ripartizione, Classifica e STV) per ridurre il bias dovuto all'ordine.
+Seleziona **Mostra le opzioni in ordine casuale** (disponibile per i sondaggi a scelta multipla, voto a punti, sondaggi a punteggio, classifica delle preferenze ed elezioni) per ridurre il bias dovuto all'ordine.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Quando i dettagli e le impostazioni sono pronti, seleziona **Avanti: Elettori**.
 
 Scegli chi riceverà un voto. Il campo **Trovare o invitare gli elettori** è precompilato con il pubblico di elettori predefinito del modello: **Tutti nel gruppo** (o **Tutti nella conversazione** in una conversazione diretta), **Delegati** oppure vuoto per **Solo persone selezionate**.
 
+![Passaggio 2 della creazione di un sondaggio che mostra la sezione Elettori con All Hands Sailing Club selezionato](proposal_voters.png)
+
 Puoi modificare i gruppi di destinatari, espandere un gruppo per rimuovere singole persone o aggiungere persone per nome o indirizzo email. Quando è selezionato il gruppo o la conversazione del sondaggio, l'opzione **Assegna voti anche a chi si unisce a questo gruppo in seguito** (o **a questa conversazione in seguito**) è selezionata per impostazione predefinita; deselezionala per avere un elenco fisso di elettori.
 
 Consulta [Gestire gli elettori](/en/user_manual/polls/manage_voters) per tutti i dettagli su come scegliere i destinatari, invitare ospiti e regolare i pesi del voto individuali.
@@ -217,7 +225,7 @@ Seleziona **Avanti: Apertura e chiusura** quando sei pronto a impostare tempisti
 
 Decidi quando si apre la votazione, quando si chiude e se inviare notifiche agli elettori.
 
-![La finestra di dialogo Apertura e chiusura che mostra le opzioni di apertura, la data e l'ora di chiusura e le impostazioni delle notifiche](proposal_open_and_close.png)
+![Passaggio 3 della creazione di un sondaggio che mostra le impostazioni di apertura, chiusura e notifica](proposal_open_and_close.png)
 
 - **Quando si apre la votazione?**
   - **Apri subito la votazione:** salva il sondaggio e apre immediatamente le votazioni.

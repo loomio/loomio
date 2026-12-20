@@ -36,14 +36,15 @@ See [Proposals](../proposals/) to compare them.
 
 ## Polls
 
-Use a poll when participants need to select, score, allocate, rank, state their availability, or cast an election ballot:
+Use a poll when participants need to select options, state availability, RSVP to an event, allocate points, rate options, rank preferences, or cast an election ballot:
 
-- [Choose](../choose/) finds popular options;
-- [Score](../score/) evaluates every option on a scale;
-- [Allocate](../allocate/) distributes a limited budget of points;
-- [Rank](../rank/) finds an overall order of preference;
-- [Time poll](../meeting_polls/) finds when people are available; and
-- [STV Election](../stv/) elects multiple winners proportionally.
+- [Multiple choice](../choose/) finds popular options;
+- [Time poll](../meeting_polls/) finds when people are available;
+- [Event RSVP](../events/) schedules an event and confirms who's coming;
+- [Dot vote](../allocate/) allocates a limited budget of points;
+- [Rating poll](../score/) evaluates every option on a scale;
+- [Ranked choice](../rank/) finds an overall order of preference; and
+- [Election](../stv/) elects one or more winners using Single Transferable Vote (STV).
 
 See [Polls](../proposal_types/) to compare them.
 

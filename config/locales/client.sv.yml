@@ -209,14 +209,14 @@ sv:
     proposal: förslag
     count: opt-in
     check: stämningskoll
-    poll: omröstning
     dot_vote: prickomröstning
     meeting: tidsomröstning
     ranked_choice: rankat val
-    score: poängomröstning
     question: frågerundan
-    stv: STV-valet
     event: händelse
+    poll: flerval
+    stv: val
+    score: betygsomröstning
   common:
     value: "%{value}"
     admin_menu: Admin meny
@@ -2086,14 +2086,14 @@ sv:
     check_title: Sense check
     poll_title: Omröstning
     meeting: Möte
-    score_title: Poängomröstning
     dot_vote_title: Prickomröstning
     meeting_title: Tidsröstning
     ranked_choice_title: Rangordning
     gradients_of_agreement_title: Gradienter av överensstämmelse
     majority_title: Majoritet
-    stv_title: STV-val
     event_title: Händelse
+    score_title: Betygsomröstning
+    stv_title: Val
   poll_option_form:
     edit_option: Redigera alternativ
     option_name: Alternativets namn
@@ -3048,21 +3048,22 @@ sv:
       question_hint: Be om frågor och kommentarer om ditt förslag
       show_thumbs: Räcka upp tummar
       show_thumbs_hint: Väljarna väljer tummen upp, ner, åt sidan eller handen upp
-      choose: Val
       simple_poll: Enkel omröstning
       choose_hint: Väljarna väljer det bästa alternativet (eller alternativen)
-      score: Poäng
       score_hint: Väljarna tilldelar en poäng till varje alternativ
-      allocate: Fördela
       allocate_hint: Väljarna fördelar en budget på poäng mellan alternativen
       ranked_choice: Rankat val
       ranked_choice_hint: Väljarna ordnar alternativen i ordning från mest till minst föredragna
       time_poll: Tidsomröstning
       time_poll_hint: Väljarna anger när de är tillgängliga för att mötas
-      rank: Rangordning
       time: Tid
-      stv: STV-val
-      stv_hint: Välj flera vinnare proportionellt med hjälp av enkel överförbar röst
+      choose: Flerval
+      rank: Rangordning
+      score: Betygsomröstning
+      allocate: Prickomröstning
+      stv: Val
+      stv_hint: Välj en eller flera vinnare med enkel överförbar röst (STV)
+      event_rsvp: O.s.a. för händelse
     process: Behandla
     process_name: Malltitel
     process_name_hint: Vad kallar du den här mallen? T.ex. rollrådgivning, temperaturkontroll, godkännande av protokoll

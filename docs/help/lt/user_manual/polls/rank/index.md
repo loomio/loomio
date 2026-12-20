@@ -1,28 +1,28 @@
 ---
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: e6456031342efee6
-  when-to-use-rank: 7f0c60ec0f591a5f
+  when-to-use-rank: cb35dc31cc9658a7
   example-rank-bottle-designs: 3ebd9c134136538a
   set-up-the-poll: dd5c35ea1477fe71
   vote: e936638f062398b4
   read-the-results: 0ee081d02f45bfde
   share-an-outcome: c7ab813a4d5ba815
 title: Reitingavimas
-title_source: a4130d7d2c3a137f
+title_source: 256dc1a57370350e
 title_generated: 2ba1554e7bbf55aa
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Naudok Reitingavimą, kai svarbi pirmenybės tvarka ir nori gauti vieną bendrą
 - pasirenkant atsargines parinktis greta pirmojo pasirinkimo; arba
 - paverčiant ilgą sąrašą surikiuotu trumpuoju sąrašu.
 
-Reitingavimas naudoja taškais pagrįstą rikiavimą, o ne proporcinį atstovavimą. Norint išrinkti kelis žmones ir kartu atstovauti skirtingoms balsuotojų grupėms, naudok [STV rinkimus](/en/user_manual/polls/stv/).
+Reitingavimas naudoja taškais pagrįstą rikiavimą, o ne proporcinį atstovavimą. Norint išrinkti vieną ar kelis žmones naudojant vieno perleidžiamo balso metodą (STV), naudok [Rinkimus](/en/user_manual/polls/stv/).
 
 <!-- translation-section: example-rank-bottle-designs -->
 

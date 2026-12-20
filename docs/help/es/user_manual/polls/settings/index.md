@@ -1,12 +1,12 @@
 ---
 title: Configuración
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -27,12 +27,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: f7535a3d82880f4d
+  introduction: a3809919fbc250a4
   add-content: 1cf82942a86417e8
   voting-options: 59756df51daf3893
   edit-voting-options: 1c232a00f41896c6
@@ -53,9 +53,9 @@ generated:
   poll-settings: 7c3deed6d958598e
   weighted-voting: e361269438e84a0b
   quorum: dcedd6b699d87027
-  shuffle-options: 6d8db11629522b4f
-  step-2-voters: 253cefd8eb823f72
-  step-3-open-and-close: aadb47ad541567c5
+  shuffle-options: daadb5931276175e
+  step-2-voters: 53454e448b9f08ff
+  step-3-open-and-close: fc1e9262ee957878
   open-change-closing-time-close-and-reopen: a37d8d5dc47fb88d
 title_source: 74a883a037bc227f
 title_generated: bb507137e3631379
@@ -67,7 +67,13 @@ needs_review:
 
 # Configuración de propuestas y encuestas
 
-La creación de una propuesta o encuesta sigue tres pasos: **1. Detalles**, **2. Votantes** y **3. Apertura y cierre**. Nada se guarda ni se envía hasta que terminas el paso 3, así que puedes avanzar y retroceder libremente mientras configuras tu votación.
+La creación de una propuesta o encuesta sigue tres pasos:
+
+1. **Detalles**: título, detalles, opciones de votación y configuración de la encuesta.
+2. **Votantes**: quién puede votar.
+3. **Apertura y cierre**: cuándo se abre y se cierra la votación, y si se notifica a los votantes.
+
+Nada se guarda ni se envía hasta que terminas el paso 3, así que puedes avanzar y retroceder libremente mientras configuras tu votación.
 
 Una vez guardada una encuesta, los admins del hilo pueden volver a abrir sus detalles, gestionar los votantes o ajustar el horario de apertura y cierre desde la tarjeta de la encuesta.
 
@@ -176,7 +182,7 @@ Oculta los resultados de la encuesta para que las personas puedan votar sin ver 
 
 #### Mezclar opciones
 
-Selecciona **Mostrar opciones en orden aleatorio** (disponible en encuestas de tipo Elegir, Puntuar, Repartir, Ordenar y STV) para reducir el sesgo por el orden.
+Selecciona **Mostrar opciones en orden aleatorio** (disponible en encuestas de Opción múltiple, Votación por puntos, Encuesta de valoración, Votación preferencial y Elección) para reducir el sesgo por el orden.
 
 <!-- translation-section: vote-reason -->
 
@@ -204,6 +210,8 @@ Cuando tus detalles y tu configuración estén listos, selecciona **Siguiente: V
 
 Elige quién recibirá un voto. El campo **Buscar o invitar a los votantes** aparece prellenado con la audiencia de votantes predeterminada de la plantilla: **Todos en el grupo** (o **Todos en el hilo** en un hilo directo), **Delegados**, o en blanco para **Solo personas seleccionadas**.
 
+![Paso 2 al crear una encuesta que muestra el paso Votantes con All Hands Sailing Club seleccionado](proposal_voters.png)
+
 Puedes ajustar las audiencias, expandir un grupo para quitar personas o añadir personas por nombre o correo electrónico. Cuando está seleccionado el grupo o hilo de tu encuesta, **Dar votos también a quienes se unan a este grupo después** (o **a este hilo después**) viene marcado de forma predeterminada; desmárcalo si quieres una lista fija de votantes.
 
 Consulta [Gestionar votantes](/en/user_manual/polls/manage_voters) para ver todos los detalles sobre cómo elegir audiencias, invitar a invitados y ajustar el peso del voto de cada persona.
@@ -219,7 +227,7 @@ Selecciona **Siguiente: Apertura y cierre** cuando todo esté listo para configu
 
 Decide cuándo se abre la votación, cuándo se cierra y si quieres notificar a los votantes.
 
-![El cuadro de diálogo Apertura y cierre que muestra las opciones de apertura, la fecha y hora de cierre y la configuración de notificaciones](proposal_open_and_close.png)
+![Paso 3 al crear una encuesta que muestra los ajustes de horarios y notificaciones de Apertura y cierre](proposal_open_and_close.png)
 
 - **¿Cuándo se abre la votación?**
   - **Abrir votación ahora:** Guarda la encuesta y abre la votación de inmediato.

@@ -1,6 +1,6 @@
 ---
 title: Propuestas y sondeos
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,7 +9,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -24,7 +24,7 @@ generated:
   introduction: 9cab586e878ed071
   find-the-right-help: c95e79227dbc5d01
   proposals: a4393d874d146d89
-  polls: 9739208cf5c628e4
+  polls: d2689c3deb8893d3
   start-a-proposal-or-poll: d771346fa476332a
   choose-whether-to-use-a-discussion: cabdb10bbc402b1f
   in-a-discussion: c583086a58f3571e
@@ -77,14 +77,15 @@ Consulta [Propuestas](../proposals/) para compararlas.
 
 ## Encuestas
 
-Usa una encuesta cuando los participantes necesiten elegir, puntuar, repartir, ordenar, indicar su disponibilidad o votar en una elección:
+Usa una encuesta cuando los participantes necesiten seleccionar opciones, indicar su disponibilidad, confirmar asistencia a un evento, asignar puntos, puntuar opciones, ordenar preferencias o votar en una elección:
 
-- [Elegir](../choose/) identifica las opciones más populares;
-- [Puntuar](../score/) evalúa cada opción en una escala;
-- [Repartir](../allocate/) distribuye una cantidad limitada de puntos;
-- [Ordenar](../rank/) establece un orden general de preferencia;
-- [Encuesta de horario](../meeting_polls/) identifica cuándo están disponibles las personas; y
-- [Elección STV](../stv/) elige a varios ganadores de forma proporcional.
+- [Opción múltiple](../choose/) identifica las opciones más populares;
+- [Encuesta de horario](../meeting_polls/) identifica cuándo están disponibles las personas;
+- [Confirmación de asistencia](../events/) programa un evento y confirma quién asistirá;
+- [Votación por puntos](../allocate/) distribuye una cantidad limitada de puntos;
+- [Encuesta de puntuación](../score/) evalúa cada opción en una escala;
+- [Votación preferencial](../rank/) establece un orden general de preferencia; y
+- [Elección](../stv/) elige a uno o más ganadores mediante el voto único transferible (STV).
 
 Consulta [Encuestas](../proposal_types/) para compararlas.
 

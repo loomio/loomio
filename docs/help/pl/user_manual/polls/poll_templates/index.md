@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   create-a-poll-template: 0fafc6275b6c9153
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   edit-a-default-template: 1b5ee9581264bcc9
   configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
+  response-options: 23c2535aeeb6fe69
   duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
-  introduction: 7d419388c20bacca
+  introduction: 4bb056e7df8cebdb
   create-a-poll-template: 675ac034e20b17a2
   save-a-poll-as-a-template: 2032ab336b26521a
   start-a-new-template: d2c7e117b1f57715
   edit-a-default-template: ac8780799f71a5a4
   configure-the-template: 052c149ec50bb750
   template-title-subtitle-and-help: 7cd52f7a5b94db05
-  voting-method: 78fd8675691c8bef
+  voting-method: 71a945430def8957
   example-title-details-and-tags: f2decdd10b7a41d4
-  response-options: 8415e12f8ebe7595
+  response-options: fb45ece552364aa9
   duration-and-settings: f7176e8b857bc657
   manage-the-template-list: c60cc51770ade559
   who-can-manage-templates: 6cbf7985b01aef8b
@@ -33,7 +33,7 @@ title_generated: fa0b655389efd447
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -45,7 +45,7 @@ Szablony ankiet to punkty wyjścia wielokrotnego użytku, które pojawiają się
 
 Na tej stronie dowiesz się, jak określić, które szablony są dostępne dla grupy, lub utworzyć szablon do własnego procesu. Aby wybrać szablon do konkretnego głosowania, zobacz [Propozycje](../proposals/) lub [Ankiety](../proposal_types/). Aby przeprowadzić cały proces decyzyjny, zobacz [Podejmowanie decyzji](/guides/making-decisions/).
 
-Rozpoczynając głosowanie, wybierz kartę **Propozycja** lub **Ankieta** i wybierz szablon dostępny dla grupy.
+Rozpoczynając głosowanie, wybierz szablon z sekcji **Propozycje** lub **Ankiety**.
 
 Szablon uzupełnia wprowadzenie, przykładową treść, opcje i ustawienia. Przed rozpoczęciem głosowania przejrzyj je i dostosuj do podejmowanej decyzji. Edycja nowego głosowania nie zmienia szablonu.
 
@@ -98,12 +98,13 @@ Użyj tytułu i podtytułu, aby wyjaśnić, kiedy wybrać szablon. W polu **Pomo
 Wybierz, co uczestnicy mają wyrazić i jak mają być obliczane wyniki:
 
 - **Propozycja**: odpowiedź na stwierdzenie za pomocą określonych stanowisk;
-- **Wybór**: wybór jednej lub kilku opcji;
-- **Ocena**: ocena każdej opcji na skali;
-- **Podział**: rozdzielenie ograniczonej puli punktów;
-- **Ranking**: uporządkowanie opcji według preferencji;
-- **Wybór terminu**: wskazanie dostępności; oraz
-- **STV**: uporządkowanie kandydatów według preferencji w wyborach proporcjonalnych z wieloma zwycięzcami.
+- **Wielokrotny wybór**: wybór jednej lub kilku opcji;
+- **Wybór terminu**: wskazanie dostępności;
+- **Potwierdzenie obecności**: zaplanowanie wydarzenia i potwierdzenie, kto przyjdzie;
+- **Podział punktów**: rozdzielenie ograniczonej puli punktów;
+- **Ankieta ocen**: ocena każdej opcji na skali;
+- **Ranking**: uporządkowanie opcji według preferencji; oraz
+- **Wybory**: uporządkowanie kandydatów według preferencji w wyborach metodą pojedynczego głosu przechodniego (STV).
 
 Zmiana metody głosowania zmienia pola dostępne w szablonie oraz sposób obliczania wyników.
 
@@ -117,7 +118,7 @@ Jeśli każde głosowanie wymaga innej treści, wpisz wskazówki w przykładowym
 
 ### Opcje odpowiedzi
 
-Metody takie jak Propozycja i Wybór pozwalają skonfigurować opcje odpowiedzi. Wybierz ikonę ołówka obok opcji, aby edytować:
+Metody takie jak Propozycja i Wielokrotny wybór pozwalają skonfigurować opcje odpowiedzi. Wybierz ikonę ołówka obok opcji, aby edytować:
 
 - **Nazwa opcji**: krótka nazwa odpowiedzi;
 - **Ikona**: jej oznaczenie graficzne;

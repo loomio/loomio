@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 15231f4c665c0b2c
   set-members-vote-weights: c5748483f3524277
-  use-weighted-voting-in-a-poll: 645724154a84d6d4
-  results: 8d8d54527c8dfa16
+  use-weighted-voting-in-a-poll: 5674b682f476e581
+  results: 60c6f069eed70944
 title: Svertinis balsavimas
 title_source: 0b971991dfcacbab
 title_generated: b0bab86206ea101e
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ Jei tavo grupė naudoja svertinį balsavimą įprastam procesui, įjunk **Naudot
 
 ![Nustatymas „Naudoti svertinį balsavimą“ apklausoje](poll-setting.png)
 
-Svertinis balsavimas veikia su šiais apklausų tipais: [Pasiūlymas](/en/user_manual/polls/proposals), [Pasirinkimas](/en/user_manual/polls/choose), [Įvertinimas](/en/user_manual/polls/score), [Paskirstymas](/en/user_manual/polls/allocate) ir [Reitingavimas](/en/user_manual/polls/rank).
+Svertinis balsavimas veikia su šiais apklausų tipais: [Pasiūlymas](/en/user_manual/polls/proposals), [Keli pasirinkimai](/en/user_manual/polls/choose), [Taškų skirstymas](/en/user_manual/polls/allocate), [Vertinimo apklausa](/en/user_manual/polls/score) ir [Reitingavimas](/en/user_manual/polls/rank).
 
 Svertinį balsavimą gali derinti su [anoniminiu balsavimu](/en/user_manual/polls/anonymous_voting) tuose pačiuose apklausų tipuose. Kai įjungti abu nustatymai, nustatyk apklausą taip:
 
@@ -70,14 +70,14 @@ Pasirink **Tvarkyti balsuotojus**, tada pasirink svorį šalia kieno nors vardo,
 
 Vardinėse apklausose rezultatuose greta rodomos paprastos ir svertinės sumos:
 
-- Pasiūlymo ir Pasirinkimo apklausose rodomi **Balsai** ir **Svertiniai balsai**.
-- Įvertinimo, Paskirstymo ir Reitingavimo apklausose rodomi **Taškai** ir **Svertiniai taškai**.
+- Pasiūlymo ir kelių pasirinkimų apklausose rodomi **Balsai** ir **Svertiniai balsai**.
+- Taškų skirstymo, vertinimo ir reitingavimo apklausose rodomi **Taškai** ir **Svertiniai taškai**.
 
 Anoniminėse svertinėse apklausose rezultatuose rodomos tik svertinės sumos ir procentai, kad balsuotojų skaičiaus prie kiekvienos parinkties nebūtų galima suderinti su svertinėmis sumomis ir taip atpažinti atskirų balsuotojų.
 
 Diagramoje rodomas svertinis rezultatas. Pasirink stulpelio antraštę, kad diagramoje būtų rodomas tas stulpelis. Kiekvienas, kuris gali matyti balsus, gali matyti ir kiekvieno balsuotojo svorį.
 
-Pasiūlymo ir Pasirinkimo apklausose **Nebalsavo** rodo likusį balsuotojų skaičių skiltyje **Balsai** ir likusį svorį skiltyje **Svertiniai balsai**. Šie stulpeliai ir **% galimo balso svorio** įtraukia nebalsavusius žmones į diagramą. **% atiduoto balso svorio** palieka eilutę **Nebalsavo** tuščią ir neįtraukia jos į diagramą.
+Pasiūlymo ir kelių pasirinkimų apklausose **Nebalsavo** rodo likusį balsuotojų skaičių skiltyje **Balsai** ir likusį svorį skiltyje **Svertiniai balsai**. Šie stulpeliai ir **% galimo balso svorio** įtraukia nebalsavusius žmones į diagramą. **% atiduoto balso svorio** palieka eilutę **Nebalsavo** tuščią ir neįtraukia jos į diagramą.
 
 Balsų svoriai taip pat taikomi [kvorumui](/en/user_manual/polls/quorum) ir [balsų dalies reikalavimams](/en/user_manual/polls/vote_share_requirements).
 

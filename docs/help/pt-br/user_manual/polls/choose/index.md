@@ -1,48 +1,48 @@
 ---
-title: Escolher
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+title: Múltipla escolha
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 3570d7d235e7bfad
-  when-to-use-choose: 68cfcf5f85ef14c6
+  introduction: 289415c221723e45
+  when-to-use-choose: '09f04e9f7f9ff38e'
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: e20d385ffbe15ae0
-  vote: 396dbdb92bce1473
-  read-the-results: 7460ec3cc864d30d
+  set-up-the-poll: cfe78e99eb7e0614
+  vote: 075e7e10014f6754
+  read-the-results: 392108f0ed0e6916
   share-an-outcome: 24ba9ecf805d20c8
 generated:
-  introduction: 52fb094541d5954c
-  when-to-use-choose: 908fd8712fb9a0cd
+  introduction: c608eec34eb228dc
+  when-to-use-choose: e6694ce903c1d758
   example-set-a-planning-meeting-agenda: db4358cef15804db
-  set-up-the-poll: e980b6cb64b105de
-  vote: d2c78d47398b0fa8
-  read-the-results: 6f9bc370f6a16731
+  set-up-the-poll: 5c31d0a153f9d615
+  vote: c36d194fa3914855
+  read-the-results: bc3acfc103c06d5d
   share-an-outcome: 1c49a600dfca2009
-title_source: c7f937836f5d82d5
-title_generated: f1fbc08af75d979e
+title_source: 79fefc32357d38fa
+title_generated: e5317ff5195a1d23
 ---
 
 <!-- translation-section: introduction -->
 
-# Escolher
+# Múltipla escolha
 
-Escolher é uma enquete simples para identificar a opção mais popular ou criar uma lista de opções selecionadas. Os participantes selecionam uma ou mais opções, dependendo dos limites que você definir. Esse método de votação também é conhecido como múltipla escolha.
+Múltipla escolha é uma enquete simples para identificar a opção mais popular ou criar uma lista de opções selecionadas. Os participantes selecionam uma ou mais opções, dependendo dos limites que você definir.
 
 <!-- translation-section: when-to-use-choose -->
 
-## Quando usar Escolher
+## Quando usar Múltipla escolha
 
-Use Escolher quando as opções forem distintas e você precisar contar quantas pessoas selecionam cada uma. Esse método funciona bem para:
+Use Múltipla escolha quando as opções forem distintas e você precisar contar quantas pessoas selecionam cada uma. Esse método funciona bem para:
 
 - escolher um local entre opções selecionadas;
 - selecionar até três assuntos para uma pauta;
 - decidir qual proposta de design deve avançar para a próxima rodada; ou
 - verificar quais serviços os membros pretendem usar.
 
-Escolher registra as seleções, não a intensidade nem a ordem das preferências. Use [Pontuar](/en/user_manual/polls/score/) para medir a intensidade do apoio das pessoas a cada opção, [Distribuir](/en/user_manual/polls/allocate/) quando houver um orçamento limitado ou [Classificar](/en/user_manual/polls/rank/) quando a ordem de preferência for importante.
+Múltipla escolha registra as seleções, não a intensidade nem a ordem das preferências. Use uma [enquete de avaliação](/en/user_manual/polls/score/) para medir a intensidade do apoio das pessoas a cada opção, uma [enquete de distribuição](/en/user_manual/polls/allocate/) quando houver um orçamento limitado ou uma [enquete de classificação](/en/user_manual/polls/rank/) quando a ordem de preferência for importante.
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
@@ -56,7 +56,7 @@ O All Hands Sailing Club precisa decidir quais assuntos precisam de mais tempo n
 
 Use uma pergunta específica como título da enquete. Em **Detalhes**, explique o que os participantes devem considerar e como o resultado será usado. Adicione cada opção e defina **Escolhas mínimas** e **Máxima escolha**.
 
-![Formulário da enquete Escolher mostrando o título, os detalhes, as opções e os limites mínimo e máximo de escolhas](form.png)
+![Formulário da enquete de múltipla escolha mostrando o título, os detalhes, as opções e os limites mínimo e máximo de escolhas](form.png)
 
 Defina os dois limites como 1 quando os participantes precisarem escolher exatamente uma opção. Defina um máximo maior quando você quiser criar uma lista de opções selecionadas. Evite permitir tantas escolhas que os participantes possam selecionar quase todas as opções, pois isso torna o resultado menos útil.
 
@@ -70,7 +70,7 @@ Ative **Mostrar opções em ordem aleatória** no formulário da enquete para ev
 
 Os participantes selecionam suas opções preferidas dentro dos limites mínimo e máximo. Neste exemplo, o eleitor seleciona **Calendário de regatas de inverno** e **Critérios da bolsa juvenil** e adiciona um motivo do voto explicando por que ambos precisam do alinhamento do comitê.
 
-![Votação em uma enquete Escolher com dois assuntos da pauta selecionados e um motivo do voto preenchido](voting.png)
+![Votação em uma enquete de múltipla escolha com dois assuntos da pauta selecionados e um motivo do voto preenchido](voting.png)
 
 Um motivo do voto pode explicar por que uma opção é importante e quais atividades os participantes esperam que ela abranja. Se os motivos forem importantes para a decisão, defina a exigência de um motivo do voto antes de iniciar a enquete.
 
@@ -80,7 +80,7 @@ Um motivo do voto pode explicar por que uma opção é importante e quais ativid
 
 Os resultados mostram a proporção do total de seleções recebida por cada opção, quantos eleitores a selecionaram e quem ainda não votou. Como cada pessoa podia escolher duas opções, as porcentagens representam uma proporção das seleções, e não uma porcentagem de pessoas.
 
-![Resultados da enquete Escolher mostrando a proporção de seleções e a contagem de eleitores de cada assunto da pauta](results.png)
+![Resultados da enquete de múltipla escolha mostrando a proporção de seleções e a contagem de eleitores de cada assunto da pauta](results.png)
 
 Neste exemplo, **Calendário de regatas de inverno** recebeu quatro seleções, **Critérios da bolsa juvenil** recebeu três, **Reparos do guincho da rampa** recebeu duas e **Escala do churrasco de sexta ao entardecer** recebeu uma. Os resultados indicam que o calendário de regatas de inverno e os critérios da bolsa juvenil devem receber mais tempo na pauta.
 

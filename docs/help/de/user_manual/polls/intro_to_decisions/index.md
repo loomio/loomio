@@ -1,6 +1,6 @@
 ---
 title: Vorschläge und Umfragen
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,7 +9,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -24,7 +24,7 @@ generated:
   introduction: 0c37c35bf6ee9ca8
   find-the-right-help: 513e91eade2811b1
   proposals: '6083800300439521'
-  polls: 854ea55dcc25d285
+  polls: f3b2700954a97afb
   start-a-proposal-or-poll: 37ba841d9df62ed8
   choose-whether-to-use-a-discussion: 2ce230d967414070
   in-a-discussion: fcf38b4025abd6e0
@@ -77,14 +77,15 @@ Unter [Vorschläge](../proposals/) kannst du sie vergleichen.
 
 ## Abstimmungen
 
-Nutze eine Abstimmung, wenn Teilnehmende Optionen auswählen, bewerten oder ordnen, Punkte verteilen, ihre Verfügbarkeit angeben oder eine Stimme bei einer Wahl abgeben sollen:
+Nutze eine Abstimmung, wenn Teilnehmende Optionen auswählen, ihre Verfügbarkeit angeben, zu einer Veranstaltung zu- oder absagen, Punkte verteilen, Optionen bewerten, Präferenzen ordnen oder eine Stimme bei einer Wahl abgeben sollen:
 
-- [Auswählen](../choose/) ermittelt beliebte Optionen;
-- [Bewerten](../score/) bewertet jede Option auf einer Skala;
-- [Verteilen](../allocate/) verteilt ein begrenztes Budget an Punkten;
-- [Ordnen](../rank/) ermittelt eine gemeinsame Rangfolge der Präferenzen;
-- [Terminfindung](../meeting_polls/) ermittelt, wann Menschen Zeit haben; und
-- [STV-Wahl](../stv/) wählt mehrere Personen nach dem Verhältniswahlprinzip.
+- [Mehrfachauswahl](../choose/) ermittelt beliebte Optionen;
+- [Terminfindung](../meeting_polls/) ermittelt, wann Menschen Zeit haben;
+- [Veranstaltungseinladung](../events/) plant eine Veranstaltung und bestätigt, wer kommt;
+- [Punktabstimmung](../allocate/) verteilt ein begrenztes Budget an Punkten;
+- [Bewertungsabstimmung](../score/) bewertet jede Option auf einer Skala;
+- [Rangfolge](../rank/) ermittelt eine gemeinsame Rangfolge der Präferenzen; und
+- [Wahl](../stv/) wählt eine oder mehrere Personen mittels übertragbarer Einzelstimmgebung (STV).
 
 Unter [Abstimmungen](../proposal_types/) kannst du sie vergleichen.
 

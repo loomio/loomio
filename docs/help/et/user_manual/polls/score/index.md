@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: 0a69ffdd43a5ea00
-  when-to-use-score: 3b8c1616af338fec
+  introduction: 6cd79dcc016eadac
+  when-to-use-score: '0609b859840c59c6'
   example-score-possible-trial-locations: 8eb4e76b612ec16a
   set-up-the-poll: 237273497ee60d45
   vote: 5ddb43d182d2a41e
   read-the-results: 5b8e99291e520a62
   share-an-outcome: 1b66af5a834b8832
-title: Hindamine
-title_source: 38e5a46cbc5ad328
-title_generated: d37ca7816abcf806
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Hindamishääletus
+title_source: 450f616716c0c7a5
+title_generated: 483295da9f58f358
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Hindamine
+# Hindamishääletus
 
-Hindamine mõõdab, kuidas osalejad hindavad iga valikut ühisel arvulise väärtusega skaalal. Erinevalt Valikust palub see inimestel vastata igale valikule, näidates nii seda, mida nad eelistavad, kui ka seda, kui tugevalt nad seda eelistavad.
+Hindamishääletus mõõdab, kuidas osalejad hindavad iga valikut hindega ühisel arvulise väärtusega skaalal. Erinevalt valikvastustega hääletusest palub see inimestel vastata igale valikule, näidates nii seda, mida nad eelistavad, kui ka seda, kui tugevalt nad seda eelistavad.
 
 <!-- translation-section: when-to-use-score -->
 
-## Millal kasutada Hindamist
+## Millal kasutada hindamishääletust
 
-Kasuta Hindamist, kui iga valikut saab sama küsimuse alusel sõltumatult hinnata. See sobib hästi:
+Kasuta hindamishääletust, kui iga valikut saab sama küsimuse alusel sõltumatult hinnata. See sobib hästi:
 
 - projekti iga osa valmisoleku hindamiseks;
 - mitme põhimõtte olulisuse hindamiseks;
@@ -43,7 +43,7 @@ Kasuta Hindamist, kui iga valikut saab sama küsimuse alusel sõltumatult hinnat
 - toetustaotluste hindamiseks ühise kriteeriumi alusel; või
 - mitme ettepaneku sobivuse võrdlemiseks.
 
-Määratle, mida skaala alumine ja ülemine ots tähendavad, et kõik tõlgendaksid numbreid ühtemoodi. Kasuta [Valikut](/en/user_manual/polls/choose/), kui vajad ainult eelistatud valikuid, või [Jagamist](/en/user_manual/polls/allocate/), kui osalejad peavad tegema kompromisse piiratud eelarve piires.
+Määratle, mida skaala alumine ja ülemine ots tähendavad, et kõik tõlgendaksid numbreid ühtemoodi. Kasuta [valikvastustega hääletust](/en/user_manual/polls/choose/), kui vajad ainult eelistatud valikuid, või [punktide jagamist](/en/user_manual/polls/allocate/), kui osalejad peavad tegema kompromisse piiratud eelarve piires.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 

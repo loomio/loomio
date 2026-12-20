@@ -1,6 +1,6 @@
 ---
 title: Javaslatok és szavazások
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,7 +9,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -24,7 +24,7 @@ generated:
   introduction: 7e98ee48f235ca26
   find-the-right-help: 90c2f6fb19e96ada
   proposals: c8a187c463c5f544
-  polls: 98039b00e7e9bd34
+  polls: 8dd2a1e8b0f2845a
   start-a-proposal-or-poll: '0968465bb756317c'
   choose-whether-to-use-a-discussion: d4b1899a91734f9c
   in-a-discussion: ff9dac4f38fa5a85
@@ -77,14 +77,15 @@ Az összehasonlításukhoz olvasd el a [Javaslatok](../proposals/) oldalt.
 
 ## Szavazások
 
-Használj szavazást, ha a résztvevőknek lehetőségeket kell kiválasztaniuk, pontozniuk vagy rangsorolniuk, pontokat kell elosztaniuk, jelezniük kell, mikor érnek rá, vagy képviselőkre kell szavazniuk:
+Használj szavazást, ha a résztvevőknek lehetőségeket kell kiválasztaniuk, jelezniük kell, mikor érnek rá, vissza kell igazolniuk egy eseményen való részvételt, pontokat kell elosztaniuk, lehetőségeket kell értékelniük, preferenciákat kell rangsorolniuk, vagy választáson kell szavazniuk:
 
-- A [Kiválasztás](../choose/) megmutatja a népszerű lehetőségeket;
-- a [Pontozás](../score/) minden lehetőséget egy skálán értékel;
-- a [Pontelosztás](../allocate/) korlátozott számú pontot oszt el;
-- a [Rangsorolás](../rank/) meghatározza a preferenciák összesített sorrendjét;
-- az [Időpontszavazás](../meeting_polls/) megmutatja, mikor érnek rá az emberek; és
-- az [STV-választás](../stv/) arányos képviseletet biztosítva választ meg több jelöltet.
+- A [Feleletválasztós szavazás](../choose/) megmutatja a népszerű lehetőségeket;
+- az [Időpontszavazás](../meeting_polls/) megmutatja, mikor érnek rá az emberek;
+- az [Esemény visszajelzés](../events/) egy eseményt ütemez és visszaigazolja, ki vesz részt rajta;
+- a [Pontszavazás](../allocate/) korlátozott számú pontot oszt el;
+- az [Értékelő szavazás](../score/) minden lehetőséget egy skálán értékel;
+- a [Rangsorolás](../rank/) meghatározza a preferenciák összesített sorrendjét; és
+- a [Választás](../stv/) egy vagy több nyertest választ meg az egyetlen átruházható szavazat (STV) módszerével.
 
 Az összehasonlításukhoz olvasd el a [Szavazások](../proposal_types/) oldalt.
 

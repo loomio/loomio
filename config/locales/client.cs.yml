@@ -242,14 +242,14 @@ cs:
     proposal: návrh
     count: přihlášení
     check: průzkum postojů
-    poll: anketa
     dot_vote: rozdělení bodů
     meeting: výběr termínu
     ranked_choice: seřazení možností
-    stv: volby STV
-    score: bodování
     question: kolo otázek
     event: událost
+    poll: výběr z možností
+    stv: volby
+    score: hodnoticí anketa
   mention_notifications_count:
     nobody_will_be_notified: Nikdo nedostane upozornění
     one_person_will_be_notified: 1 člověk dostane upozornění
@@ -2471,14 +2471,14 @@ cs:
     check_title: Průzkum postojů
     poll_title: Anketa
     meeting: Schůzka
-    score_title: Bodování
     dot_vote_title: Rozdělení bodů
     meeting_title: Výběr termínu
     ranked_choice_title: Seřazení možností
-    stv_title: Volby STV
     majority_title: Většina
     gradients_of_agreement_title: Stupně souhlasu
     event_title: Událost
+    score_title: Hodnoticí anketa
+    stv_title: Volby
   poll_option_form:
     thumb_up: Palec nahoru
     thumb_down: Palec dolů
@@ -3018,21 +3018,22 @@ cs:
       question_hint: Vyzvi k otázkám a komentářům k tvému návrhu
       show_thumbs: Palce
       show_thumbs_hint: Hlasující volí palec nahoru, dolů, do strany nebo zvednutou ruku
-      choose: Výběr
       simple_poll: Jednoduchá anketa
       choose_hint: Hlasující vybírají nejlepší možnost (nebo možnosti)
-      score: Hodnocení
       score_hint: Hlasující přidělují každé možnosti hodnocení
-      allocate: Rozdělení
       allocate_hint: Hlasující rozdělují přidělené body mezi možnosti
-      rank: Seřazení
       ranked_choice: Seřazení možností
       ranked_choice_hint: Hlasující řadí možnosti od nejvíce po nejméně oblíbenou
-      stv: Volby STV
-      stv_hint: Zvol poměrně více vítězů pomocí jednoho přenosného hlasu
       time: Čas
       time_poll: Výběr termínu
       time_poll_hint: Hlasující uvádějí, kdy se mohou sejít
+      choose: Výběr z možností
+      rank: Seřazení možností
+      score: Hodnoticí anketa
+      allocate: Rozdělení bodů
+      stv: Volby
+      stv_hint: Zvol jednoho nebo více vítězů pomocí jednoho přenosného hlasu (STV)
+      event_rsvp: Účast na události
     process: Postup
     process_name: Název šablony
     process_name_hint: Jak šablonu nazveš? Např. Konzultace role, Zjištění nálady, Schválení zápisu

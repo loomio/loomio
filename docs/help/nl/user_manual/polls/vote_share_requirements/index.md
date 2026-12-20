@@ -1,6 +1,6 @@
 ---
 title: Vereisten voor het stemmenaandeel
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,13 +9,13 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
+  detailed-example: 6d0ad050c296a5ae
   exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 37559e4d6503d09b
   eligible-voters-and-votes-cast: 1587b94f61fe3e54
   different-vote-share-requirements: ac2f2b0c241d2db0
-  detailed-example: aff5618a7b1f3581
+  detailed-example: b4b0a2364fcc6d43
   exclude-from-votes-cast: 6859cd6a4356cdce
 title_source: a654891ca817844e
 title_generated: 5730833b95912bf9
@@ -77,14 +77,14 @@ Je kunt ook vereisten toevoegen aan een [peilingssjabloon](/en/user_manual/polls
 
 All Hands Sailing Club stemt over een voorstel tot statutenwijziging om de jaarlijkse contributie voor 2026–27 vast te stellen op $165 standaard en $75 voor studenten en bij financiële moeilijkheden. Vijf commissieleden mogen stemmen.
 
-De statuten van de club vereisen dat minstens 75 procent van de kiesgerechtigde kiezers het eens is. Ryan bewerkt de optie **Eens** van het voorstel, schakelt het vereiste stemmenaandeel in en stelt dit in op **Minstens 75% van de kiesgerechtigde kiezers**.
+De statuten van de club vereisen een **quorum van 60 procent** (ten minste drie van de vijf leden die stemmen) en **ten minste 75 procent van de uitgebrachte stemmen** die het eens zijn. Ryan bewerkt de optie **Eens** van het voorstel, schakelt het vereiste stemmenaandeel in en stelt dit in op **Ten minste 75% van de uitgebrachte stemmen**.
 
-![De optie Eens waarvoor minstens 75 procent van de kiesgerechtigde kiezers vereist is, met de keuzelijst voor Kiesgerechtigde kiezers en Uitgebrachte stemmen](./agree-vote-option.png)
+![De optie Eens waarvoor ten minste 75 procent van de uitgebrachte stemmen vereist is, met de keuzelijst voor Uitgebrachte stemmen en Kiesgerechtigde kiezers](./agree-vote-option.png)
 
-Ryan stelt ook een quorum van 60 procent in. Ryan en Jo stemmen op Eens. Alle ingediende stemmen steunen het voorstel, maar vertegenwoordigen slechts 40 procent van de kiesgerechtigde kiezers. Aan geen van beide vereisten is dus voldaan.
+Ryan stelt ook een quorum van 60 procent in. Ryan en Jo stemmen op Eens. **Eens** bereikt 100 procent van de uitgebrachte stemmen — waarmee aan het vereiste stemmenaandeel van 75 procent is voldaan — maar de opkomst is slechts 40 procent, dus het quorum van 60 procent is nog niet bereikt.
 
-![Twee van de vijf mensen hebben op Eens gestemd en aan geen van beide vereisten is voldaan](./first-vote-breakdown.png)
+![Twee van de vijf mensen hebben op Eens gestemd, waarmee aan het vereiste stemmenaandeel van 75 procent is voldaan maar niet aan het quorum van 60 procent](./first-vote-breakdown.png)
 
-Daarna stemmen Hannah en Tessa op Eens, terwijl Liam op Oneens stemt. Alle vijf mensen hebben gestemd, waardoor het quorum is bereikt, en vier van de vijf kiesgerechtigde kiezers zijn het eens. De instemming van 80 procent ligt boven het vereiste stemmenaandeel van 75 procent, dus bij beide vereisten verschijnt een groen vinkje.
+Daarna stemmen Hannah en Tessa op Eens, terwijl Liam op Oneens stemt. Alle vijf mensen hebben gestemd (100 procent opkomst, waarmee het quorum van 60 procent is bereikt) en vier van de vijf uitgebrachte stemmen zijn het eens (80 procent, wat boven het vereiste stemmenaandeel van 75 procent ligt), dus bij beide vereisten verschijnt een groen vinkje.
 
 ![Alle vijf mensen hebben gestemd en aan beide vereisten is voldaan](./final-vote-breakdown.png)

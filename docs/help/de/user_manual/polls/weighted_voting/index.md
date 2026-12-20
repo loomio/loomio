@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: dc8571803812d9b6
   set-members-vote-weights: e9f77a9fb4733baa
-  use-weighted-voting-in-a-poll: 7a74c5116f1e99f3
-  results: 95c054bd208c05a0
+  use-weighted-voting-in-a-poll: e96205987f1ed804
+  results: 5c7ecfb095fd7d78
 title: Gewichtete Abstimmung
 title_source: 0b971991dfcacbab
 title_generated: b8d6b85d250e6095
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -51,7 +51,7 @@ Wenn deine Gruppe für einen regelmäßigen Ablauf gewichtete Abstimmungen verwe
 
 ![Die Einstellung Gewichtete Abstimmung verwenden in einer Abstimmung](poll-setting.png)
 
-Gewichtete Abstimmung funktioniert mit diesen Abstimmungstypen: [Vorschlag](/en/user_manual/polls/proposals), [Auswählen](/en/user_manual/polls/choose), [Bewerten](/en/user_manual/polls/score), [Verteilen](/en/user_manual/polls/allocate) und [Ordnen](/en/user_manual/polls/rank).
+Gewichtete Abstimmung funktioniert mit diesen Abstimmungstypen: [Vorschlag](/en/user_manual/polls/proposals), [Mehrfachauswahl](/en/user_manual/polls/choose), [Punktabstimmung](/en/user_manual/polls/allocate), [Bewertungsabstimmung](/en/user_manual/polls/score) und [Rangfolge](/en/user_manual/polls/rank).
 
 Du kannst gewichtete Abstimmung in denselben Abstimmungstypen mit [anonymer Stimmabgabe](/en/user_manual/polls/anonymous_voting) kombinieren. Wenn beide Einstellungen aktiviert sind, richte die Abstimmung wie folgt ein:
 
@@ -72,14 +72,14 @@ Wähle **Abstimmende verwalten** und anschließend das Stimmgewicht neben dem Na
 
 Bei namentlichen Abstimmungen zeigt das Ergebnis die ungewichteten und die gewichteten Summen nebeneinander:
 
-- Abstimmungen der Typen Vorschlag und Auswählen zeigen **Abstimmungsbeiträge** und **Gewichtete Stimmen**.
-- Abstimmungen der Typen Bewerten, Verteilen und Ordnen zeigen **Punkte** und **Gewichtete Punkte**.
+- Abstimmungen der Typen Vorschlag und Mehrfachauswahl zeigen **Abstimmungsbeiträge** und **Gewichtete Stimmen**.
+- Abstimmungen der Typen Punktabstimmung, Bewertungsabstimmung und Rangfolge zeigen **Punkte** und **Gewichtete Punkte**.
 
 Bei anonymen gewichteten Abstimmungen zeigt das Ergebnis nur die gewichteten Summen und Prozentwerte, sodass die Anzahl der Abstimmenden pro Option nicht mit den gewichteten Summen kombiniert werden kann, um einzelne Abstimmende zu identifizieren.
 
 Das Diagramm zeigt das gewichtete Ergebnis. Wähle eine Spaltenüberschrift, um stattdessen die Werte dieser Spalte im Diagramm anzuzeigen. Wer die Stimmen sehen kann, kann auch das Stimmgewicht jeder abstimmenden Person sehen.
 
-Bei Abstimmungen der Typen Vorschlag und Auswählen zeigt **Nicht abgestimmt** unter **Abstimmungsbeiträge** die Anzahl der Personen, die noch nicht abgestimmt haben, und unter **Gewichtete Stimmen** deren gesamtes Stimmgewicht. Diese Spalten und **% des Stimmgewichts der Stimmberechtigten** berücksichtigen im Diagramm auch diejenigen, die noch nicht abgestimmt haben. Bei **% des abgegebenen Stimmgewichts** bleibt **Nicht abgestimmt** leer und wird im Diagramm nicht berücksichtigt.
+Bei Abstimmungen der Typen Vorschlag und Mehrfachauswahl zeigt **Nicht abgestimmt** unter **Abstimmungsbeiträge** die Anzahl der Personen, die noch nicht abgestimmt haben, und unter **Gewichtete Stimmen** deren gesamtes Stimmgewicht. Diese Spalten und **% des Stimmgewichts der Stimmberechtigten** berücksichtigen im Diagramm auch diejenigen, die noch nicht abgestimmt haben. Bei **% des abgegebenen Stimmgewichts** bleibt **Nicht abgestimmt** leer und wird im Diagramm nicht berücksichtigt.
 
 Stimmgewichte gelten auch für das [Quorum](/en/user_manual/polls/quorum) und die [Anforderungen an den Stimmenanteil](/en/user_manual/polls/vote_share_requirements).
 

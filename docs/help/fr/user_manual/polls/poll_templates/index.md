@@ -1,18 +1,18 @@
 ---
 title: Modèles de sondage
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   who-can-manage-templates: 2f0ab3bdaf9d093a
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
+  response-options: 23c2535aeeb6fe69
   duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
@@ -20,13 +20,13 @@ sections:
   configure-the-template: 3c475f5b34fb061d
   edit-a-default-template: 1b5ee9581264bcc9
 generated:
-  introduction: 93ee82f7bbc205e2
+  introduction: 850fdb4bb987fa36
   who-can-manage-templates: 8415575d22a226aa
   create-a-poll-template: 1334d2e3d3d73853
   template-title-subtitle-and-help: 344248e8b3992859
-  voting-method: 0a2ab7a142743e7e
+  voting-method: 1e6439743b57eccc
   example-title-details-and-tags: acd0018624924a32
-  response-options: 5f2c5d8ecc724304
+  response-options: 52ab715e3d96aa30
   duration-and-settings: a808d4ee356d757b
   manage-the-template-list: 39810a037889eafd
   save-a-poll-as-a-template: 7226b25b0f17695f
@@ -45,7 +45,7 @@ Les modèles de sondage sont des points de départ réutilisables qui s’affich
 
 Utilisez cette page pour configurer les modèles disponibles dans un groupe ou en créer un pour votre propre processus. Pour choisir un modèle pour un vote particulier, consultez [Propositions](../proposals/) ou [Sondages](../proposal_types/). Pour faciliter un processus de décision complet, consultez [Prendre des décisions](/guides/making-decisions/).
 
-Lorsque vous lancez un vote, sélectionnez l’onglet **Proposition** ou **Sondage** et choisissez un modèle disponible dans le groupe.
+Lorsque vous lancez un vote, choisissez un modèle dans la section **Décisions** ou **Sondages**.
 
 Le modèle fournit une introduction, un exemple de contenu, des options et des paramètres. Vérifiez et adaptez ces éléments à votre décision avant de lancer le vote. Modifier un nouveau vote ne change pas le modèle.
 
@@ -98,12 +98,13 @@ Utilisez le titre et le sous-titre pour expliquer quand choisir le modèle. Ajou
 Choisissez ce que les participants doivent exprimer et comment le résultat doit être calculé :
 
 - **Proposition** : répondre à un énoncé en utilisant des positions définies ;
-- **Choisir** : sélectionner une ou plusieurs options ;
-- **Score** : évaluer chaque option sur une échelle ;
-- **Allouer** : répartir un nombre limité de points ;
-- **Classer** : ranger les options par ordre de préférence ;
-- **Sondage horaire** : indiquer les disponibilités ; et
-- **STV** : classer les candidats dans une élection proportionnelle à plusieurs sièges.
+- **Choix multiples** : sélectionner une ou plusieurs options ;
+- **Sondage horaire** : indiquer les disponibilités ;
+- **Réponse à un événement** : planifier un événement et confirmer qui y participe ;
+- **Vote à points** : répartir un nombre limité de points ;
+- **Sondage par notation** : noter chaque option sur une échelle ;
+- **Classement par préférence** : ranger les options par ordre de préférence ; et
+- **Élection** : classer les candidats dans une élection au scrutin à vote unique transférable (STV).
 
 Changer la méthode de vote modifie les champs et le calcul du résultat disponibles dans le modèle.
 
@@ -117,7 +118,7 @@ Utilisez des consignes pour le titre et les détails de l’exemple lorsque chaq
 
 ### Options de réponse
 
-Les méthodes telles que Proposition et Choisir vous permettent de configurer les options de réponse. Sélectionnez l’icône de crayon à côté d’une option pour modifier :
+Les méthodes telles que Proposition et Choix multiples vous permettent de configurer les options de réponse. Sélectionnez l’icône de crayon à côté d’une option pour modifier :
 
 - **Nom de l’option** : le libellé court de la réponse ;
 - **Icône** : son repère visuel ;

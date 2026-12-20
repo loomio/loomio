@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -21,12 +21,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: f024c922c4ff948f
+  introduction: 8bd2b4ceee763a31
   add-content: 0b5f513c5cf69172
   voting-options: 38af9975945599c4
   edit-voting-options: 356599d46db875d5
@@ -47,9 +47,9 @@ generated:
   poll-settings: d67621592719b36d
   weighted-voting: 3494163fee276022
   quorum: 7bc7ed923df2d16e
-  shuffle-options: caff8ff8bbcbb176
-  step-2-voters: d239afeb542152bb
-  step-3-open-and-close: 1713f2c528ea43bb
+  shuffle-options: 1187a52960ca2e31
+  step-2-voters: a195a19715a187ca
+  step-3-open-and-close: 8e79e121e909e422
   open-change-closing-time-close-and-reopen: abba3ceab4005ee0
 title: Iestatījumi
 title_source: 74a883a037bc227f
@@ -57,7 +57,7 @@ title_generated: 7e19b792ad94a678
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -65,9 +65,15 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Priekšlikumu un aptauju iestatījumi
 
-Priekšlikuma vai aptaujas izveide sastāv no trim soļiem: **1. Apraksts**, **2. Balsotāji** un **3. Atvēršana un slēgšana**. Nekas netiek saglabāts vai nosūtīts, kamēr neesi pabeidzis 3. soli, tāpēc balsojuma iestatīšanas laikā vari brīvi pārvietoties uz priekšu un atpakaļ.
+Priekšlikuma vai aptaujas izveide sastāv no trim soļiem:
 
-Kad aptauja ir saglabāta, pavediena administratori no aptaujas kartītes var atvērt tās aprakstu rediģēšanai, pārvaldīt balsotājus vai pielāgot tās atvēršanas un slēgšanas grafiku.
+1. **Detaļas** — nosaukums, detaļas, balsošanas varianti un aptaujas iestatījumi.
+2. **Balsotāji** — kuri cilvēki var balsot.
+3. **Atvēršana un slēgšana** — kad balsošana tiek atvērta un slēgta, un vai paziņot balsotājiem.
+
+Nekas netiek saglabāts vai nosūtīts, kamēr neesi pabeidzis 3. soli, tāpēc balsojuma iestatīšanas laikā vari brīvi pārvietoties uz priekšu un atpakaļ.
+
+Kad aptauja ir saglabāta, pavediena administratori no aptaujas kartītes var atvērt tās detaļas rediģēšanai, pārvaldīt balsotājus vai pielāgot tās atvēršanas un slēgšanas grafiku.
 
 <!-- translation-section: step-1-details -->
 
@@ -174,7 +180,7 @@ Paslēp aptaujas rezultātus, lai cilvēki varētu balsot, neredzot, kā balsoju
 
 #### Sajaukt variantus
 
-Izvēlies **Rādīt variantus nejaušā secībā** (pieejams aptaujās ar metodēm Izvēle, Vērtējums, Sadale, Sarindošana un STV), lai mazinātu secības ietekmi.
+Izvēlies **Rādīt variantus nejaušā secībā** (pieejams daudzizvēļu, punktu sadales, vērtējuma, sarindošanas un vēlēšanu aptaujās), lai mazinātu secības ietekmi.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Kad apraksts un iestatījumi ir gatavi, izvēlies **Tālāk: Balsotāji**.
 
 Izvēlies, kuri cilvēki saņems balsi. Lauks **Atrast vai uzaicināt balsotājus** sākotnēji ir aizpildīts ar veidnes noklusējuma balsotāju auditoriju — **Visi grupā** (vai **Visi pavedienā** tiešajā pavedienā), **Delegāti** vai tukšs iespējai **Tikai izvēlētie cilvēki**.
 
+![Aptaujas izveides 2. solis, kurā redzams solis Balsotāji ar izvēlētu grupu All Hands Sailing Club](proposal_voters.png)
+
 Vari pielāgot auditorijas, izvērst grupu, lai noņemtu atsevišķus cilvēkus, vai pievienot cilvēkus pēc vārda vai e-pasta adreses. Kad ir izvēlēta aptaujas grupa vai pavediens, pēc noklusējuma ir atzīmēta iespēja **Piešķirt balsis arī cilvēkiem, kuri pievienosies šai grupai vēlāk** (vai **šim pavedienam vēlāk**); noņem atzīmi, lai izveidotu fiksētu balsotāju sarakstu.
 
 Plašāku informāciju par auditoriju izvēli, viesu uzaicināšanu un individuālo balsu svaru pielāgošanu skati sadaļā [Balsotāju pārvaldība](/en/user_manual/polls/manage_voters).
@@ -217,7 +225,7 @@ Kad esi gatavs iestatīt laiku un paziņojumus, izvēlies **Tālāk: Atvēršana
 
 Izlem, kad balsošana tiek atvērta, kad tā tiek slēgta un vai paziņot balsotājiem.
 
-![Logs Atvēršana un slēgšana, kurā redzamas atvēršanas iespējas, beigu datums un laiks, kā arī paziņojumu iestatījumi](proposal_open_and_close.png)
+![Aptaujas izveides 3. solis, kurā redzami atvēršanas un slēgšanas laika un paziņojumu iestatījumi](proposal_open_and_close.png)
 
 - **Kad tiek atvērta balsošana?**
   - **Atvērt balsošanu tūlīt:** saglabā aptauju un nekavējoties atver balsošanu.

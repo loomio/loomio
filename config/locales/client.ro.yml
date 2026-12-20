@@ -209,14 +209,14 @@ ro:
     proposal: propunere
     count: înscriere
     check: tatonare
-    poll: sondaj
     dot_vote: vot cu puncte
     meeting: sondaj pe perioadă
     ranked_choice: prioritizarea variantelor
-    score: sondaj cu scor
     question: runda de intrebari
-    stv: Alegerile STV
     event: eveniment
+    poll: alegere multiplă
+    stv: alegeri
+    score: sondaj cu punctaj
   common:
     value: "%{value}"
     admin_menu: meniul admin
@@ -2078,14 +2078,14 @@ ro:
     check_title: Tatonare
     poll_title: Sondaj
     meeting: Întâlnire
-    score_title: Sondaj cu scor
     dot_vote_title: Vot cu puncte
     meeting_title: Sondaj de timp
     ranked_choice_title: Vot preferențial
     gradients_of_agreement_title: Gradiente de acord
     majority_title: Majoritate
-    stv_title: Alegeri STV
     event_title: Eveniment
+    score_title: Sondaj cu punctaj
+    stv_title: Alegeri
   poll_option_form:
     edit_option: Opțiune de editare
     option_name: Numele opțiunii
@@ -3040,21 +3040,22 @@ ro:
       question_hint: Invitați întrebări și comentarii la propunerea dumneavoastră
       show_thumbs: Aruncarea degetelor mari
       show_thumbs_hint: Alegătorii aleg degetul mare în sus, în jos, lateral sau mâna în sus
-      choose: Alege
       simple_poll: Sondaj simplu
       choose_hint: Alegătorii aleg cea mai bună opțiune (sau opțiuni)
-      score: Scor
       score_hint: Alegătorii atribuie un scor fiecărei opțiuni
-      allocate: Distribuie
       allocate_hint: Alegătorii alocă un buget de puncte între opțiuni
       ranked_choice: Vot preferențial
       ranked_choice_hint: Alegătorii își ordonează opțiunile de la cea mai preferată la cea mai puțin preferată
       time_poll: Sondaj de timp
       time_poll_hint: Alegătorii indică când sunt disponibili să se întâlnească
-      rank: Ordonează
       time: Timp
-      stv: Alegeri STV
-      stv_hint: Alegeți mai mulți câștigători proporțional folosind votul unic transferabil
+      choose: Alegere multiplă
+      rank: Vot preferențial
+      score: Sondaj cu punctaj
+      allocate: Vot cu puncte
+      stv: Alegeri
+      stv_hint: Alege unul sau mai mulți câștigători prin vot unic transferabil (STV)
+      event_rsvp: Confirmare prezență
     process: Proces
     process_name: Titlul șablonului
     process_name_hint: Cum se numește acest șablon? De exemplu, sfaturi despre rol, verificarea temperaturii, aprobarea proceselor-verbale

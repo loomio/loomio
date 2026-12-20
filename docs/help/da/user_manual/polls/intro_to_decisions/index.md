@@ -3,7 +3,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -18,7 +18,7 @@ generated:
   introduction: 128eb7a32c77cf3c
   find-the-right-help: 1491d7cc35eb97c9
   proposals: d51b7addc506dcbc
-  polls: 249ceaf5639ec658
+  polls: 0bb22cb534fd2e94
   start-a-proposal-or-poll: a9cd32911d01109c
   choose-whether-to-use-a-discussion: ab00ba39d4bc4495
   in-a-discussion: ef3dcd98d43be8ea
@@ -37,8 +37,7 @@ translated:
   'on': '2026-12-21'
 needs_review:
   find-the-right-help: use "Valg" instead of "Vælge" for "Choose"
-  polls: use "Valg" instead of "Vælge" for "Choose"
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -80,14 +79,15 @@ Se [Forslag](../proposals/) for at sammenligne dem.
 
 ## Afstemninger
 
-Brug en afstemning, når deltagerne skal vælge, give point, fordele point, rangere, angive, hvornår de kan deltage, eller stemme ved et valg:
+Brug en afstemning, når deltagerne skal vælge muligheder, angive, hvornår de kan deltage, tilmelde sig en begivenhed, fordele point, vurdere muligheder, rangere præferencer eller stemme ved et valg:
 
-- [Valg](../choose/) finder populære muligheder;
-- [Score](../score/) vurderer hver mulighed på en skala;
-- [Fordeling](../allocate/) fordeler et begrænset antal point;
-- [Rangering](../rank/) finder en samlet præferencerækkefølge;
-- [Tidsafstemning](../meeting_polls/) finder tidspunkter, hvor folk kan deltage; og
-- [STV-valg](../stv/) vælger flere vindere efter forholdstalsprincippet.
+- [Flervalg](../choose/) finder populære muligheder;
+- [Tidsafstemning](../meeting_polls/) finder tidspunkter, hvor folk kan deltage;
+- [Begivenhedstilmelding](../events/) planlægger en begivenhed og bekræfter, hvem der kommer;
+- [Prikafstemning](../allocate/) fordeler et begrænset antal point;
+- [Vurderingsafstemning](../score/) vurderer hver mulighed på en skala;
+- [Rangering](../rank/) finder en samlet præferencerækkefølge; og
+- [Valg](../stv/) vælger en eller flere vindere ved hjælp af Single Transferable Vote (STV).
 
 Se [Afstemninger](../proposal_types/) for at sammenligne dem.
 

@@ -17,7 +17,6 @@ test('starts a direct poll from Direct threads and invites voters', async ({ pag
   await page.goto('/direct');
   await page.locator('.direct-cards__polls').click();
   await page.locator('.polls-panel__new-poll-button').click();
-  await page.locator('.poll-common-choose-template__poll').click();
   await page.locator('.decision-tools-card__template--poll').click();
   await expect(page.locator('.poll-common-form__group-select')).toHaveCount(0);
   await expect(page.locator('.poll-common-form__direct-hint')).toBeVisible();

@@ -1,41 +1,41 @@
 ---
 title: Оціночне опитування
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: f0a0a1e2c0dd16a8
-  when-to-use-score: 6d9f6ef197fc09e2
+  introduction: dcbf853ceef8e271
+  when-to-use-score: acc13420f43af0a2
   example-score-possible-trial-locations: bda4e4ffe5839dc6
   set-up-the-poll: e9b3b0a8c50cae63
   vote: 4e43d567f988e1af
   read-the-results: a76cb22ec933bb90
   share-an-outcome: cb693c2ab2605bff
-title_source: 38e5a46cbc5ad328
+title_source: 450f616716c0c7a5
 title_generated: 0e51cfb06b32beb3
 ---
 
 <!-- translation-section: introduction -->
 
-# Оцінка
+# Оціночне опитування
 
-Оцінка показує, як учасники оцінюють кожен варіант за спільною числовою шкалою. На відміну від Вибору, цей метод передбачає оцінювання кожного варіанта, показуючи і те, яким варіантам люди віддають перевагу, і те, наскільки сильно.
+Оціночне опитування показує, як учасники оцінюють кожен варіант балами за спільною числовою шкалою. На відміну від опитування з множинним вибором, воно передбачає оцінювання кожного варіанта, показуючи і те, яким варіантам люди віддають перевагу, і те, наскільки сильно.
 
 <!-- translation-section: when-to-use-score -->
 
-## Коли використовувати Оцінку
+## Коли використовувати оціночне опитування
 
-Використовуйте Оцінку, коли кожен варіант можна оцінити незалежно за одним і тим самим питанням. Цей метод підходить для:
+Використовуйте оціночне опитування, коли кожен варіант можна оцінити незалежно за одним і тим самим питанням. Воно підходить для:
 
 - оцінювання готовності кожної частини проєкту;
 - оцінювання важливості кількох принципів;
@@ -43,7 +43,7 @@ title_generated: 0e51cfb06b32beb3
 - оцінювання заявок на гранти за спільним критерієм; або
 - порівняння відповідності кількох пропозицій поставленій меті.
 
-Визначте, що означають нижня та верхня межі шкали, щоб усі однаково тлумачили числа. Використовуйте [Вибір](/en/user_manual/polls/choose/), коли потрібно лише вибрати варіанти, або [Розподіл](/en/user_manual/polls/allocate/), коли учасники мають визначити пріоритети в межах обмеженого бюджету.
+Визначте, що означають нижня та верхня межі шкали, щоб усі однаково тлумачили числа. Використовуйте [множинний вибір](/en/user_manual/polls/choose/), коли потрібно лише вибрати варіанти, або [розподіл балів](/en/user_manual/polls/allocate/), коли учасники мають визначити пріоритети в межах обмеженого бюджету.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 

@@ -1,6 +1,6 @@
 ---
 title: Proposte e votazioni
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,7 +9,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -24,7 +24,7 @@ generated:
   introduction: 899d1f51d9c170a2
   find-the-right-help: 23d4d4c7b65e980e
   proposals: caec5d61bd5f2da9
-  polls: bb7e1518a10fe043
+  polls: f28f76c137f73642
   start-a-proposal-or-poll: e40991256f7ef875
   choose-whether-to-use-a-discussion: 77220a25ee030986
   in-a-discussion: 7961f651393cc660
@@ -77,14 +77,15 @@ Consulta [Proposte](../proposals/) per confrontarle.
 
 ## Sondaggi
 
-Usa un sondaggio quando i partecipanti devono selezionare opzioni, attribuire punteggi, ripartire punti, ordinare le opzioni per preferenza, indicare la propria disponibilità o votare in un'elezione:
+Usa un sondaggio quando i partecipanti devono selezionare opzioni, indicare la propria disponibilità, confermare la partecipazione a un evento, assegnare punti, valutare opzioni, ordinare le preferenze o votare in un'elezione:
 
-- [Scelta](../choose/) individua le opzioni più popolari;
-- [Punteggio](../score/) valuta ogni opzione su una scala;
-- [Ripartizione](../allocate/) distribuisce un numero limitato di punti;
-- [Classifica](../rank/) individua un ordine complessivo di preferenza;
-- [Sondaggio appuntamento](../meeting_polls/) individua quando le persone sono disponibili; e
-- [Elezione STV](../stv/) elegge più candidati in modo proporzionale.
+- [Scelta multipla](../choose/) individua le opzioni più popolari;
+- [Sondaggio appuntamento](../meeting_polls/) individua quando le persone sono disponibili;
+- [Conferma partecipazione evento](../events/) programma un evento e conferma chi partecipa;
+- [Voto a punti](../allocate/) assegna un budget limitato di punti;
+- [Sondaggio di valutazione](../score/) valuta ogni opzione su una scala;
+- [Classifica delle preferenze](../rank/) individua un ordine complessivo di preferenza; e
+- [Elezione](../stv/) elegge uno o più vincitori usando il Voto Singolo Trasferibile (STV).
 
 Consulta [Sondaggi](../proposal_types/) per confrontarli.
 

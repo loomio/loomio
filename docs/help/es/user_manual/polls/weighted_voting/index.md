@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 690e7cad0a0a7613
   set-members-vote-weights: 9d1a5999e6499888
-  use-weighted-voting-in-a-poll: a6acfe570d96024b
-  results: 74adcfd0156c799d
+  use-weighted-voting-in-a-poll: '0290d45ec0c9b3e9'
+  results: 9985d5076dcff992
 title: Votación ponderada
 title_source: 0b971991dfcacbab
 title_generated: 9c00eabb8b2b3ef6
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ Si tu grupo usa votación ponderada para un proceso habitual, activa **Usar vota
 
 ![El ajuste Usar votación ponderada en una encuesta](poll-setting.png)
 
-La votación ponderada funciona con estos tipos de encuesta: [Propuesta](/en/user_manual/polls/proposals), [Elegir](/en/user_manual/polls/choose), [Puntuar](/en/user_manual/polls/score), [Repartir](/en/user_manual/polls/allocate) y [Ordenar](/en/user_manual/polls/rank).
+La votación ponderada funciona con estos tipos de encuesta: [Propuesta](/en/user_manual/polls/proposals), [Opción múltiple](/en/user_manual/polls/choose), [Votación por puntos](/en/user_manual/polls/allocate), [Encuesta de valoración](/en/user_manual/polls/score) y [Votación preferencial](/en/user_manual/polls/rank).
 
 Puedes combinar la votación ponderada con la [votación anónima](/en/user_manual/polls/anonymous_voting) en esos mismos tipos de encuesta. Cuando ambos ajustes están activados, configura la encuesta así:
 
@@ -70,14 +70,14 @@ Selecciona **Gestionar a los votantes** y luego selecciona el peso del voto junt
 
 En las encuestas no anónimas, los resultados muestran los totales sin ponderar y los totales ponderados uno al lado del otro:
 
-- Las encuestas de tipo Propuesta y Elegir muestran **Votos** y **Votos ponderados**.
-- Las encuestas de tipo Puntuar, Repartir y Ordenar muestran **Puntos** y **Puntos ponderados**.
+- Las encuestas de tipo Propuesta y Opción múltiple muestran **Votos** y **Votos ponderados**.
+- Las encuestas de tipo Votación por puntos, Encuesta de valoración y Votación preferencial muestran **Puntos** y **Puntos ponderados**.
 
 En las encuestas ponderadas anónimas, los resultados muestran solo los totales ponderados y los porcentajes, de modo que el número de votantes por opción no pueda combinarse con los totales ponderados para identificar a votantes individuales.
 
 El gráfico muestra el resultado ponderado. Selecciona el encabezado de una columna para mostrar esa columna en el gráfico. Cualquier persona que pueda ver los votos puede ver el peso del voto de cada votante.
 
-En las encuestas de tipo Propuesta y Elegir, **No votó** muestra el número de votantes que aún no han votado en **Votos** y el peso del voto restante en **Votos ponderados**. Estas columnas y **% del peso del voto elegible** incluyen en el gráfico a quienes no han votado. **% del peso del voto emitido** deja **No votó** en blanco y lo excluye del gráfico.
+En las encuestas de tipo Propuesta y Opción múltiple, **No votó** muestra el número de votantes que aún no han votado en **Votos** y el peso del voto restante en **Votos ponderados**. Estas columnas y **% del peso del voto elegible** incluyen en el gráfico a quienes no han votado. **% del peso del voto emitido** deja **No votó** en blanco y lo excluye del gráfico.
 
 Los pesos del voto también se aplican al [quórum](/en/user_manual/polls/quorum) y a los [requisitos de porcentaje de votos](/en/user_manual/polls/vote_share_requirements).
 

@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 293d7f7aee47e6d3
   set-members-vote-weights: 9320a72bba146ed6
-  use-weighted-voting-in-a-poll: '043882adcc524d8f'
-  results: d352fb1dd4d797f5
+  use-weighted-voting-in-a-poll: 24d4d27b54dea924
+  results: 034c2cc0b873d545
 title: Gewogen stemmen
 title_source: 0b971991dfcacbab
 title_generated: ae4290c895e6ff10
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ Als jouw groep gewogen stemmen gebruikt voor een vast proces, schakel dan **Gewo
 
 ![De instelling Gewogen stemmen gebruiken in een peiling](poll-setting.png)
 
-Gewogen stemmen werkt met deze peilingtypen: [Voorstel](/en/user_manual/polls/proposals), [Kiezen](/en/user_manual/polls/choose), [Beoordelen](/en/user_manual/polls/score), [Verdelen](/en/user_manual/polls/allocate) en [Rangschikken](/en/user_manual/polls/rank).
+Gewogen stemmen werkt met deze peilingtypen: [Voorstel](/en/user_manual/polls/proposals), [Meerkeuze](/en/user_manual/polls/choose), [Puntenverdeling](/en/user_manual/polls/allocate), [Beoordelingspeiling](/en/user_manual/polls/score) en [Ranking](/en/user_manual/polls/rank).
 
 Je kunt gewogen stemmen combineren met [anoniem stemmen](/en/user_manual/polls/anonymous_voting) in diezelfde peilingtypen. Wanneer beide instellingen zijn ingeschakeld, stel je de peiling als volgt in:
 
@@ -70,14 +70,14 @@ Selecteer **Kiezers beheren** en vervolgens het stemgewicht naast de naam van ee
 
 Bij peilingen op naam tonen de resultaten de ongewogen en gewogen totalen naast elkaar:
 
-- Peilingen van de typen Voorstel en Kiezen tonen **Stemmen** en **Gewogen stemmen**.
-- Peilingen van de typen Beoordelen, Verdelen en Rangschikken tonen **Punten** en **Gewogen punten**.
+- Peilingen van de typen Voorstel en Meerkeuze tonen **Stemmen** en **Gewogen stemmen**.
+- Peilingen van de typen Puntenverdeling, Beoordelingspeiling en Ranking tonen **Punten** en **Gewogen punten**.
 
 Bij anonieme gewogen peilingen tonen de resultaten alleen de gewogen totalen en percentages, zodat het aantal kiezers per optie niet kan worden gecombineerd met de gewogen totalen om individuele kiezers te identificeren.
 
 De grafiek toont het gewogen resultaat. Selecteer een kolomkop om die kolom in de grafiek weer te geven. Iedereen die de stemmen kan zien, kan het stemgewicht van elke kiezer zien.
 
-Bij peilingen van de typen Voorstel en Kiezen toont **Niet gestemd** het aantal kiezers dat nog niet heeft gestemd onder **Stemmen** en hun totale stemgewicht onder **Gewogen stemmen**. Deze kolommen en **% van het stemgerechtigde stemgewicht** nemen mensen die nog niet hebben gestemd mee in de grafiek. Bij **% van het uitgebrachte stemgewicht** blijft **Niet gestemd** leeg en wordt het niet meegenomen in de grafiek.
+Bij peilingen van de typen Voorstel en Meerkeuze toont **Niet gestemd** het aantal kiezers dat nog niet heeft gestemd onder **Stemmen** en hun totale stemgewicht onder **Gewogen stemmen**. Deze kolommen en **% van het stemgerechtigde stemgewicht** nemen mensen die nog niet hebben gestemd mee in de grafiek. Bij **% van het uitgebrachte stemgewicht** blijft **Niet gestemd** leeg en wordt het niet meegenomen in de grafiek.
 
 Stemgewichten gelden ook voor het [quorum](/en/user_manual/polls/quorum) en de [vereisten voor het stemmenaandeel](/en/user_manual/polls/vote_share_requirements).
 

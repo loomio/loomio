@@ -43,7 +43,6 @@ for (const [state, params] of [
     const response = await page.request.get(`/api/v1/polls/${pollId}`);
     const groupId = (await response.json()).polls[0].group_id;
     await page.goto(`/p/new?group_id=${groupId}`);
-    if (state === 'a ranked choice poll') { await page.locator('.poll-common-choose-template__poll').click(); }
     await page.locator('.decision-tools-card__poll-type', { hasText: 'Article proposal' }).click();
 
     const pollForm = page.locator('.poll-common-form');

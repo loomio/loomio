@@ -1,6 +1,6 @@
 ---
 title: 提案と投票
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,7 +9,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -24,7 +24,7 @@ generated:
   introduction: 9e423a22b4cace2e
   find-the-right-help: 8a752c002e450a8f
   proposals: 16eeeaa75652f77e
-  polls: a2c28fa2bcf2cecc
+  polls: a342900c8fc60358
   start-a-proposal-or-poll: 2aaa4ed0e64eff8d
   choose-whether-to-use-a-discussion: f8b4fc92b70f69a9
   in-a-discussion: f84077a7ed372e89
@@ -77,14 +77,15 @@ title_generated: be4107aa6d3ae949
 
 ## アンケート
 
-参加者が選択、スコアの付与、ポイントの配分、順位付け、参加可能な日時の回答、選挙での投票を行う場合は、アンケートを使います。
+参加者が選択肢を選ぶ、参加可能な日時を回答する、イベントの出欠を回答する、ポイントを配分する、選択肢を評価する、優先順位を付ける、または選挙で投票する場合は、アンケートを使います。
 
-- [選択](../choose/)では、支持の多い選択肢を見つけます。
-- [スコア](../score/)では、すべての選択肢を尺度に沿って評価します。
-- [配分](../allocate/)では、限られたポイントを配分します。
-- [ランク](../rank/)では、全体としての優先順位を把握します。
+- [複数選択](../choose/)では、支持の多い選択肢を見つけます。
 - [日程調整](../meeting_polls/)では、参加可能な日時を確認します。
-- [STV選挙](../stv/)では、得票の割合に応じて複数の当選者を選出します。
+- [イベント出欠確認](../events/)では、イベントの日程を設定し、参加者を確認します。
+- [ドット投票](../allocate/)では、限られたポイントを配分します。
+- [評価アンケート](../score/)では、すべての選択肢を尺度に沿って評価します。
+- [ランク投票](../rank/)では、全体としての優先順位を把握します。
+- [選挙](../stv/)では、単記移譲式投票（STV）を用いて1人以上の当選者を選出します。
 
 それぞれの違いは[アンケート](../proposal_types/)を参照してください。
 

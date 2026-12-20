@@ -3,7 +3,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -18,7 +18,7 @@ generated:
   introduction: 6a8f89f9adca3846
   find-the-right-help: 2e1de0485600ff7d
   proposals: 2c7770d0f6383a46
-  polls: 00fc900a9e9a5a35
+  polls: c35984dc78572e36
   start-a-proposal-or-poll: e36e3dca647d5edd
   choose-whether-to-use-a-discussion: dd29aa11aaf6a38d
   in-a-discussion: '049a1257bd001645'
@@ -35,7 +35,7 @@ title_generated: 7850635851e59fdb
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ Jejich porovnání najdeš v části [Návrhy](../proposals/).
 
 ## Ankety
 
-Použij anketu, když mají účastníci vybírat, hodnotit, rozdělovat body, řadit možnosti, uvést svou časovou dostupnost nebo hlasovat ve volbách:
+Použij anketu, když mají účastníci vybrat možnosti, uvést svou časovou dostupnost, potvrdit účast na události, rozdělit body, ohodnotit možnosti, seřadit preference nebo hlasovat ve volbách:
 
-- [Výběr](../choose/) zjišťuje oblíbené možnosti;
+- [Výběr z možností](../choose/) zjišťuje oblíbené možnosti;
+- [Výběr termínu](../meeting_polls/) zjišťuje, kdy mají lidé čas;
+- [Potvrzení účasti](../events/) naplánuje událost a potvrdí, kdo přijde;
+- [Rozdělení bodů](../allocate/) rozděluje omezený počet bodů;
 - [Hodnocení](../score/) hodnotí každou možnost na stupnici;
-- [Rozdělení](../allocate/) rozděluje omezený počet bodů;
-- [Seřazení](../rank/) zjišťuje celkové pořadí preferencí;
-- [Výběr termínu](../meeting_polls/) zjišťuje, kdy mají lidé čas; a
-- [Volby STV](../stv/) volí více vítězů podle poměrného zastoupení.
+- [Seřazení možností](../rank/) zjišťuje celkové pořadí preferencí; a
+- [Volby](../stv/) volí jednoho nebo více vítězů pomocí jednoho přenosného hlasu (STV).
 
 Jejich porovnání najdeš v části [Ankety](../proposal_types/).
 

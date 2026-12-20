@@ -1,8 +1,8 @@
 ---
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -15,9 +15,9 @@ sections:
   share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
-  introduction: 85bcf8268b227342
-  when-to-use-stv: 285e04454d3e72c1
-  creating-an-stv-election: 36d93c1c8a183a83
+  introduction: e34dcdf274f001cc
+  when-to-use-stv: e203f1e9015c8792
+  creating-an-stv-election: f9e4fd7d6af94dbf
   number-of-seats: fb422306a13dd119
   counting-method: 1dda63a6a1d24921
   quota-type: cb2f2b11322c2ae0
@@ -29,27 +29,27 @@ generated:
   round-by-round-details: 6e3be16ae30af27d
   share-an-outcome: 24f9e6b1d73be84f
   exporting-ballots: 9473ec840b7c57d4
-title: STV rinkimai
-title_source: cd3e1a4cdc2456a6
-title_generated: 121cc043e3151fbb
+title: Rinkimai
+title_source: 4e5c805d417e4c1e
+title_generated: feeeded0a4354185
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
 <!-- translation-section: introduction -->
 
-# STV rinkimai
+# Rinkimai
 
-**Vieno perkeliamo balso (STV)** sistema yra reitinguojamas balsavimo būdas, skirtas išrinkti vieną ar daugiau laimėtojų iš kandidatų sąrašo. Rinkimuose su keliais laimėtojais jis užtikrina proporcinį atstovavimą, todėl išrinkti kandidatai atspindi balsuotojų požiūrių įvairovę. Esant vienam laimėtojui, jis veikia kaip momentinio pakartotinio balsavimo sistema.
+Loomio apklausa **Rinkimai** naudoja **vieno perkeliamo balso (STV)** sistemą – reitinguojamą balsavimo būdą, skirtą išrinkti vieną ar daugiau laimėtojų iš kandidatų sąrašo. Rinkimuose su keliais laimėtojais jis užtikrina proporcinį atstovavimą, todėl išrinkti kandidatai atspindi balsuotojų požiūrių įvairovę. Esant vienam laimėtojui, jis veikia kaip momentinio pakartotinio balsavimo sistema.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Kada naudoti STV
+## Kada naudoti rinkimus
 
-Naudok STV rinkimus, kai reikia:
+Naudok rinkimus, kai reikia:
 
 - Išrinkti **komitetą, valdybą arba delegatų sąrašą** iš pasiūlytų kandidatų
 - Užtikrinti **proporcinį atstovavimą**, kad mažumos galėtų laimėti vietas proporcingai savo palaikymui
@@ -60,13 +60,13 @@ Naudok STV rinkimus, kai reikia:
 
 <!-- translation-section: creating-an-stv-election -->
 
-## STV rinkimų kūrimas
+## Rinkimų kūrimas
 
-Kurdamas apklausą kaip apklausos tipą pasirink **STV rinkimai**, tada pridėk kandidatus kaip apklausos parinktis. Apklausą gali pritaikyti nustatydamas **vietų skaičių**, **skaičiavimo metodą** ir **kvotos tipą**.
+Kai kuri apklausą, kaip apklausos tipą pasirink **Rinkimai**, tada pridėk kandidatus kaip apklausos parinktis. Rinkimus gali pritaikyti: nustatyk **vietų skaičių**, **skaičiavimo metodą** ir **kvotos tipą**.
 
 Šiame pavyzdyje „All Hands Sailing Club“ renka tris komiteto narius dvejų metų kadencijai. Formoje paaiškinamas vaidmuo, išvardijami penki kandidatai ir naudojamas Škotijos STV su Droop kvota.
 
-![STV rinkimų forma, kurioje rodomos trys vietos, Škotijos STV, Droop kvota ir penki kandidatai](form.png)
+![Rinkimų forma, kurioje rodomos trys vietos, Škotijos STV, Droop kvota ir penki kandidatai](form.png)
 
 <!-- translation-section: number-of-seats -->
 

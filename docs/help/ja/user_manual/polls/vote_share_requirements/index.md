@@ -1,6 +1,6 @@
 ---
 title: 投票割合の要件
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,13 +9,13 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
+  detailed-example: 6d0ad050c296a5ae
   exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: afa7e7d85f85e090
   eligible-voters-and-votes-cast: ca29e82530f7d57d
   different-vote-share-requirements: 5925399073b8c8d9
-  detailed-example: 5614fbc4b343ab18
+  detailed-example: a98d05a6d3b23efa
   exclude-from-votes-cast: f098e4e5358f7706
 title_source: a654891ca817844e
 title_generated: 1ded9d960ce79938
@@ -77,14 +77,14 @@ title_generated: 1ded9d960ce79938
 
 All Hands Sailing Clubでは、2026–27年度の年会費を一般165ドル、学生および経済的支援対象者75ドルに設定する規約改定案について投票しています。投票資格のある委員会メンバーは5人です。
 
-このクラブの規約では、投票資格のある人の少なくとも75パーセントが賛成する必要があります。Ryanは提案の**賛成**の選択肢を編集し、投票割合の要件を有効にして、**有権者の75%以上**に設定します。
+このクラブの規約では、**60パーセントの定足数**（5人のメンバーのうち少なくとも3人が投票すること）と、**投票数の75パーセント以上**の賛成が必要です。Ryanは提案の**賛成**の選択肢を編集し、投票割合の要件を有効にして、**投票数の75%以上**に設定します。
 
-![投票資格のある人の75パーセント以上を必要とする賛成の選択肢と、有権者・投票数の選択欄](./agree-vote-option.png)
+![投票数の75パーセント以上を必要とする賛成の選択肢と、投票数・有権者の選択欄](./agree-vote-option.png)
 
-Ryanは定足数も60パーセントに設定します。RyanとJoが賛成に投票します。提出された票はすべて提案に賛成していますが、投票資格のある人の40パーセントにとどまるため、どちらの要件も満たしていません。
+Ryanは定足数も60パーセントに設定します。RyanとJoが賛成に投票します。**賛成**は投票数の100パーセントに達し、75パーセントの投票割合の要件を満たしていますが、参加率は40パーセントにとどまるため、60パーセントの定足数にはまだ達していません。
 
-![5人中2人が賛成に投票し、どちらの要件も満たしていない状態](./first-vote-breakdown.png)
+![5人中2人が賛成に投票し、75パーセントの投票割合の要件は満たしているものの、60パーセントの定足数には達していない状態](./first-vote-breakdown.png)
 
-その後、HannahとTessaが賛成に、Liamが反対に投票します。5人全員が投票したため定足数を満たし、投票資格のある5人中4人が賛成しています。賛成の割合は80パーセントで、投票割合の要件である75パーセントを上回るため、両方の要件に緑色のチェックマークが表示されます。
+その後、HannahとTessaが賛成に、Liamが反対に投票します。5人全員が投票し（参加率100パーセント、60パーセントの定足数を達成）、投票された5票のうち4票が賛成（80パーセント、75パーセントの投票割合の要件を上回る）となるため、両方の要件に緑色のチェックマークが表示されます。
 
 ![5人全員が投票し、両方の要件を満たした状態](./final-vote-breakdown.png)

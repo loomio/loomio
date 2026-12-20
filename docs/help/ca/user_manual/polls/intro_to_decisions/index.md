@@ -3,7 +3,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -18,7 +18,7 @@ generated:
   introduction: 01c5c32e252fa44a
   find-the-right-help: dd12a19436835965
   proposals: 59a0fe5b25b3aca6
-  polls: e9c6dba5a131065f
+  polls: 714ca076c7bcfd5e
   start-a-proposal-or-poll: 3178b12c4f84aa9a
   choose-whether-to-use-a-discussion: c4adaefb95005ede
   in-a-discussion: 385fd2862654f2ab
@@ -35,7 +35,7 @@ title_generated: f5fa9cc97f101323
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ Consulta [Propostes](../proposals/) per comparar-les.
 
 ## Enquestes
 
-Fes servir una enquesta quan els participants hagin de triar, puntuar, repartir punts, ordenar, indicar la seva disponibilitat o emetre un vot en unes eleccions:
+Fes servir una enquesta quan els participants hagin de triar opcions, indicar la seva disponibilitat, confirmar assistència a un esdeveniment, repartir punts, puntuar opcions, ordenar preferències o emetre un vot en unes eleccions:
 
-- [Tria](../choose/) identifica les opcions més populars;
-- [Puntua](../score/) avalua cada opció en una escala;
-- [Reparteix](../allocate/) distribueix una quantitat limitada de punts;
-- [Ordena](../rank/) estableix un ordre general de preferència;
-- [Enquesta d'horari](../meeting_polls/) identifica quan estan disponibles les persones; i
-- [Eleccions STV](../stv/) elegeix diversos candidats de manera proporcional.
+- [Opció múltiple](../choose/) identifica les opcions més populars;
+- [Enquesta d'horari](../meeting_polls/) identifica quan estan disponibles les persones;
+- [Confirmació d'assistència a un esdeveniment](../events/) programa un esdeveniment i confirma qui hi assistirà;
+- [Vot per punts](../allocate/) distribueix una quantitat limitada de punts;
+- [Enquesta de puntuació](../score/) avalua cada opció en una escala;
+- [Vot preferencial](../rank/) estableix un ordre general de preferència; i
+- [Eleccions](../stv/) elegeix una o més persones guanyadores mitjançant el vot únic transferible (STV).
 
 Consulta [Enquestes](../proposal_types/) per comparar-les.
 

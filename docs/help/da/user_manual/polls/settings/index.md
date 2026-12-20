@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -21,12 +21,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: d75c3387b7f3b3ad
+  introduction: '0094f92b26a11eec'
   add-content: b043035ac396cfa2
   voting-options: d9f0d0aeb9bd0495
   edit-voting-options: 4d4843e75d5055fc
@@ -47,9 +47,9 @@ generated:
   poll-settings: be4546f2066a21e1
   weighted-voting: 100891062a8d0d38
   quorum: 81c0ddd037ebf878
-  shuffle-options: a8a107743959b297
-  step-2-voters: e0b218b68034b1b1
-  step-3-open-and-close: da8f813acb9d091c
+  shuffle-options: 0d8368ed015eb762
+  step-2-voters: d7689f45990fd13e
+  step-3-open-and-close: 239bd0239ddb23c0
   open-change-closing-time-close-and-reopen: 6531e95183a01540
 title: Indstillinger
 title_source: 74a883a037bc227f
@@ -59,7 +59,7 @@ translated:
   'on': '2026-12-21'
 needs_review:
   quorum: use "kvorum" instead of "quorum" for "quorum"
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -67,7 +67,13 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Indstillinger for forslag og afstemninger
 
-Oprettelse af et forslag eller en afstemning følger tre trin: **1. Detaljer**, **2. Vælgere** og **3. Åbn og luk**. Intet gemmes eller sendes, før du afslutter trin 3, så du kan bevæge dig frit frem og tilbage, mens du opsætter din afstemning.
+Oprettelse af et forslag eller en afstemning følger tre trin:
+
+1. **Detaljer** – titel, detaljer, valgmuligheder og afstemningsindstillinger.
+2. **Vælgere** – hvem der kan stemme.
+3. **Åbn og luk** – hvornår afstemningen åbner og lukker, og om vælgerne skal have besked.
+
+Intet gemmes eller sendes, før du afslutter trin 3, så du kan bevæge dig frit frem og tilbage, mens du opsætter din afstemning.
 
 Når en afstemning er gemt, kan trådadmins åbne dens detaljer igen, administrere vælgere eller justere dens åbnings- og lukketider fra afstemningskortet.
 
@@ -176,7 +182,7 @@ Skjul afstemningens resultater, så folk kan stemme uden at se, hvordan andre ha
 
 #### Bland muligheder
 
-Vælg **Vis muligheder i tilfældig rækkefølge** (tilgængelig for afstemningerne Valg, Score, Fordeling, Rangering og STV) for at mindske rækkefølgepåvirkning.
+Vælg **Vis muligheder i tilfældig rækkefølge** (tilgængelig for Flervalg, Prikafstemning, Vurderingsafstemning, Rangering og Valg) for at mindske rækkefølgepåvirkning.
 
 <!-- translation-section: vote-reason -->
 
@@ -204,6 +210,8 @@ Når dine detaljer og indstillinger er klar, skal du vælge **Næste: Vælgere**
 
 Vælg, hvem der skal modtage en stemme. Feltet **Find eller inviter vælgere** er på forhånd udfyldt med skabelonens standardmålgruppe af vælgere – **Alle i gruppen** (eller **Alle i tråden** i en direkte tråd), **Delegerede** eller tomt for **Kun valgte personer**.
 
+![Trin 2 i oprettelsen af en afstemning, der viser trinnet Vælgere med All Hands Sailing Club valgt](proposal_voters.png)
+
 Du kan justere målgrupper, udvide en gruppe for at fjerne enkeltpersoner eller tilføje personer efter navn eller e-mailadresse. Når afstemningens egen gruppe eller tråd er valgt, er **Giv også stemmer til personer, der slutter sig til denne gruppe senere** (eller **denne tråd senere**) markeret som standard; fjern markeringen for at bruge en fast vælgerliste.
 
 Se [Administrer vælgere](/en/user_manual/polls/manage_voters) for alle detaljer om valg af målgrupper, invitation af gæster og justering af individuelle stemmevægte.
@@ -219,7 +227,7 @@ Vælg **Næste: Åbn og luk**, når du er klar til at indstille tidspunkter og n
 
 Beslut, hvornår afstemningen åbner, hvornår den lukker, og om vælgerne skal have besked.
 
-![Dialogboksen Åbn og luk med muligheder for åbning, slutdato og -tidspunkt samt notifikationsindstillinger](proposal_open_and_close.png)
+![Trin 3 i oprettelsen af en afstemning, der viser indstillinger for åbnings- og lukketider samt notifikationer](proposal_open_and_close.png)
 
 - **Hvornår åbner afstemningen?**
   - **Åbn afstemningen nu:** Gemmer afstemningen og åbner den med det samme.

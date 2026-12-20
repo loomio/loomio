@@ -3,18 +3,18 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
+  detailed-example: 6d0ad050c296a5ae
   exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: f2a44f2792f5bdce
   eligible-voters-and-votes-cast: 620336730aaa937b
   different-vote-share-requirements: 581d2b2ed28c3bc7
-  detailed-example: e94e09ab642a6d28
+  detailed-example: 695f49c57b333c85
   exclude-from-votes-cast: 9b2bc914512d9ca6
 title: Balsų dalies reikalavimai
 title_source: a654891ca817844e
 title_generated: 7096936a9c776bce
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -77,14 +77,14 @@ Reikalavimus taip pat gali pridėti prie [apklausos šablono](/en/user_manual/po
 
 „All Hands Sailing Club“ balsuoja dėl įstatų pakeitimo pasiūlymo nustatyti 2026–27 m. metinį nario mokestį: 165 $ standartinį ir 75 $ studentams bei patiriantiems finansinių sunkumų. Balsuoti turi teisę penki komiteto nariai.
 
-Klubo įstatai reikalauja, kad pritartų bent 75 procentai turinčių teisę balsuoti. Ryan redaguoja pasiūlymo parinktį **Pritariu**, įjungia jos balsų dalies reikalavimą ir nustato jį į **Bent 75 % turinčių teisę balsuoti**.
+Klubo įstatai reikalauja **60 procentų kvorumo** (kad balsuotų bent trys iš penkių narių) ir kad pritartų **bent 75 procentai atiduotų balsų**. Ryan redaguoja pasiūlymo parinktį **Pritariu**, įjungia jos balsų dalies reikalavimą ir nustato jį į **Bent 75 % atiduotų balsų**.
 
-![Parinktis Pritariu, reikalaujanti bent 75 procentų turinčių teisę balsuoti, rodanti parinkiklį Turintys teisę balsuoti ir Atiduoti balsai](./agree-vote-option.png)
+![Parinktis Pritariu, reikalaujanti bent 75 procentų atiduotų balsų, rodanti parinkiklį Atiduoti balsai ir Turintys teisę balsuoti](./agree-vote-option.png)
 
-Ryan taip pat nustato 60 procentų kvorumą. Ryan ir Jo balsuoja už pritarimą. Visi pateikti balsai palaiko pasiūlymą, tačiau jie sudaro tik 40 procentų turinčių teisę balsuoti, todėl nė vienas reikalavimas nėra pasiektas.
+Ryan taip pat nustato 60 procentų kvorumą. Ryan ir Jo balsuoja už pritarimą. **Pritariu** pasiekia 100 procentų atiduotų balsų – taip įvykdomas 75 procentų balsų dalies reikalavimas, – tačiau dalyvavimas siekia tik 40 procentų, todėl 60 procentų kvorumas dar nepasiektas.
 
-![Du iš penkių žmonių balsavo už pritarimą ir nė vienas reikalavimas nėra pasiektas](./first-vote-breakdown.png)
+![Du iš penkių žmonių balsavo už pritarimą, įvykdydami 75 procentų balsų dalies reikalavimą, bet nepasiekdami 60 procentų kvorumo](./first-vote-breakdown.png)
 
-Tada Hannah ir Tessa pritaria, o Liam nepritaria. Balsavo visi penki žmonės, todėl kvorumas pasiektas, o keturi iš penkių turinčių teisę balsuoti pritaria. 80 procentų pritarimas viršija 75 procentų balsų dalies reikalavimą, todėl prie abiejų reikalavimų rodomos žalios varnelės.
+Tada Hannah ir Tessa pritaria, o Liam nepritaria. Balsavo visi penki žmonės (100 procentų dalyvavimas, pasiekiantis 60 procentų kvorumą), o keturi iš penkių atiduotų balsų pritaria (80 procentų, viršijančių 75 procentų balsų dalies reikalavimą), todėl prie abiejų reikalavimų rodomos žalios varnelės.
 
 ![Balsavo visi penki žmonės ir pasiekti abu reikalavimai](./final-vote-breakdown.png)

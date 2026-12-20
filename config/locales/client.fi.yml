@@ -209,14 +209,14 @@ fi:
     proposal: ehdotus
     count: ilmoittautuminen
     check: tunnustelu
-    poll: kysely
     dot_vote: pisteäänestys
     meeting: aikakysely
     ranked_choice: etusijajärjestys
-    score: pisteytys
     question: kysymyskierros
-    stv: STV-vaalit
     event: tapahtuma
+    poll: monivalinta
+    stv: vaali
+    score: arviointikysely
   common:
     value: "%{value}"
     admin_menu: Admin valikko
@@ -2078,14 +2078,14 @@ fi:
     check_title: Tunnustelu
     poll_title: Poll
     meeting: Tapaaminen
-    score_title: Pisteytys
     dot_vote_title: Pisteäänestys
     meeting_title: Aikakysely
     ranked_choice_title: Etusijajärjestys
     gradients_of_agreement_title: Sopimuksen gradientit
     majority_title: Enemmistö
-    stv_title: STV-vaalit
     event_title: Tapahtuma
+    score_title: Arviointikysely
+    stv_title: Vaali
   poll_option_form:
     edit_option: Muokkaa vaihtoehtoa
     option_name: Vaihtoehdon nimi
@@ -3040,21 +3040,22 @@ fi:
       question_hint: Pyydä kysymyksiä ja kommentteja ehdotuksestasi
       show_thumbs: Peukkuäänestys
       show_thumbs_hint: Äänestäjät valitsevat peukalon ylös, alas, sivuttain tai käden ylös
-      choose: Valita
       simple_poll: Yksinkertainen kysely
       choose_hint: Äänestäjät valitsevat parhaan vaihtoehdon (tai vaihtoehdot)
-      score: Pisteytys
       score_hint: Äänestäjät antavat pistemäärän jokaiselle vaihtoehdolle
-      allocate: Pistejako
       allocate_hint: Äänestäjät jakavat pisteistä koostuvan budjetin vaihtoehtojen kesken
       ranked_choice: Etusijajärjestys
       ranked_choice_hint: Äänestäjät järjestävät vaihtoehdot mieluisimman ja vähiten toivotun mukaiseen järjestykseen
       time_poll: Aikakysely
       time_poll_hint: Äänestäjät ilmoittavat, milloin he ovat käytettävissä tapaamiseen
-      rank: Järjestys
       time: Aika
-      stv: STV-vaalit
-      stv_hint: Valitse useita voittajaa suhteellisesti käyttämällä yhtä siirrettävää ääntä
+      choose: Monivalinta
+      rank: Etusijajärjestys
+      score: Arviointikysely
+      allocate: Pisteäänestys
+      stv: Vaali
+      stv_hint: Valitse yksi tai useampi voittaja siirtoäänivaalitavalla (STV)
+      event_rsvp: Tapahtumailmoittautuminen
     process: Käsitellä
     process_name: Mallipohjan otsikko
     process_name_hint: Mikä tämän mallin nimi on? Esim. Rooliohjeet, Lämpötilan tarkistus, Pöytäkirjan hyväksyntä

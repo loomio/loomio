@@ -1,41 +1,41 @@
 ---
 title: סקר ציון
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: 15523f1cdedfbe15
-  when-to-use-score: b259d97b6076bfd3
+  introduction: 5799d6f41da214ac
+  when-to-use-score: 9caf913272d643f9
   example-score-possible-trial-locations: c1c1fa79d94444f7
   set-up-the-poll: a2cf16cba0e272a4
   vote: 61e9aa612290efc3
   read-the-results: 7213757aba60a4fa
   share-an-outcome: 0522503f638166f2
-title_source: 38e5a46cbc5ad328
+title_source: 450f616716c0c7a5
 title_generated: a51273fd441cad71
 ---
 
 <!-- translation-section: introduction -->
 
-# ציון
+# סקר ציון
 
-ציון מודד כיצד המשתתפים מדרגים כל אפשרות בסולם מספרי משותף. בניגוד לבחירה, בשיטה זו יש להתייחס לכל אפשרות, וכך ניתן לראות גם מה אנשים מעדיפים וגם עד כמה הם מעדיפים זאת.
+סקר ציון מודד כיצד המשתתפים מדרגים כל אפשרות באמצעות ציון בסולם מספרי משותף. בניגוד לבחירה מרובה, בסקר זה יש להתייחס לכל אפשרות, וכך ניתן לראות גם מה אנשים מעדיפים וגם עד כמה הם מעדיפים זאת.
 
 <!-- translation-section: when-to-use-score -->
 
-## מתי להשתמש בציון
+## מתי להשתמש בסקר ציון
 
-ניתן להשתמש בציון כאשר אפשר לדרג כל אפשרות בנפרד לפי אותה שאלה. השיטה מתאימה למטרות הבאות:
+ניתן להשתמש בסקר ציון כאשר אפשר לדרג כל אפשרות בנפרד לפי אותה שאלה. הסקר מתאים למטרות הבאות:
 
 - הערכת מידת המוכנות של כל חלק בפרויקט;
 - דירוג החשיבות של כמה עקרונות;
@@ -43,7 +43,7 @@ title_generated: a51273fd441cad71
 - הערכת בקשות למענקים לפי קריטריון משותף; או
 - השוואת מידת ההתאמה של כמה הצעות.
 
-יש להגדיר את המשמעות של הקצה התחתון והקצה העליון של הסולם, כדי שהמספרים יתפרשו באותו אופן אצל כולם. ניתן להשתמש ב[בחירה](/en/user_manual/polls/choose/) כאשר נדרשת רק בחירת אפשרויות, או ב[הקצאה](/en/user_manual/polls/allocate/) כאשר המשתתפים צריכים להחליט על מה לוותר במסגרת תקציב מוגבל.
+יש להגדיר את המשמעות של הקצה התחתון והקצה העליון של הסולם, כדי שהמספרים יתפרשו באותו אופן אצל כולם. ניתן להשתמש ב[בחירה מרובה](/en/user_manual/polls/choose/) כאשר נדרשת רק בחירת אפשרויות, או ב[הצבעת נקודות](/en/user_manual/polls/allocate/) כאשר המשתתפים צריכים להחליט על מה לוותר במסגרת תקציב מוגבל.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 

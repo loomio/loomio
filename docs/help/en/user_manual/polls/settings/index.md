@@ -2,7 +2,13 @@
 
 # Proposal and poll settings
 
-Creating a proposal or poll follows three steps: **1. Details**, **2. Voters**, and **3. Open & close**. Nothing is saved or sent until you finish step 3, so you can move back and forth freely while setting up your vote.
+Creating a proposal or poll follows three steps:
+
+1. **Details** — title, details, voting options, and poll settings.
+2. **Voters** — who can vote.
+3. **Open & close** — when voting opens and closes, and whether to notify voters.
+
+Nothing is saved or sent until you finish step 3, so you can move back and forth freely while setting up your vote.
 
 After a poll is saved, thread admins can reopen its details, manage voters, or adjust its opening and closing schedule from the poll card.
 
@@ -111,7 +117,7 @@ Hide poll results so people can vote without seeing how others voted:
 
 #### Shuffle options
 
-Select **Show options in random order** (available on Choose, Score, Allocate, Rank, and STV polls) to reduce order bias.
+Select **Show options in random order** (available on Multiple choice, Dot vote, Rating poll, Ranked choice, and Election polls) to reduce order bias.
 
 <!-- translation-section: vote-reason -->
 
@@ -139,6 +145,8 @@ When your details and settings are ready, select **Next: Voters**.
 
 Choose who will receive a vote. The **Find or invite voters** field starts prefilled with the template's default voter audience—**Everyone in the group** (or **Everyone in the thread** in a direct thread), **Delegates**, or blank for **Selected people only**.
 
+![Step 2 of creating a poll showing the Voters step with All Hands Sailing Club selected](proposal_voters.png)
+
 You can adjust audiences, expand a group to remove individuals, or add people by name or email address. When your poll's own group or thread is selected, **Also issue votes to people who join this group later** (or **this thread later**) is checked by default; uncheck it for a fixed voter roll.
 
 See [Manage voters](/en/user_manual/polls/manage_voters) for full details on choosing audiences, inviting guests, and adjusting individual vote weights.
@@ -154,7 +162,7 @@ Select **Next: Open & close** when you are ready to set timing and notifications
 
 Decide when voting opens, when it closes, and whether to notify voters.
 
-![The Open and close dialog showing opening options, closing date and time, and notification settings](proposal_open_and_close.png)
+![Step 3 of creating a poll showing Open and close timing and notification settings](proposal_open_and_close.png)
 
 - **When does voting open?**
   - **Open voting now:** Saves the poll and opens voting immediately.

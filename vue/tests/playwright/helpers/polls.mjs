@@ -1,16 +1,10 @@
 import { expect } from '../fixtures.mjs';
 import { editor } from './editor.mjs';
 
-// Template keys under the chooser's "Poll" filter; the rest are proposals.
-const POLL_TEMPLATES = ['poll', 'score', 'dot_vote', 'ranked_choice', 'stv', 'meeting'];
-
 // Opens the new poll form for a template (config/poll_templates.yml key) from
 // the thread's activity panel.
 export async function openPollForm(page, template) {
   await page.locator('.activity-panel__add-poll').click();
-  if (POLL_TEMPLATES.includes(template)) {
-    await page.locator('.poll-common-choose-template__poll').click();
-  }
   await page.locator(`.decision-tools-card__template--${template}`).click();
 }
 

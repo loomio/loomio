@@ -1,6 +1,6 @@
 ---
 title: Ehdotukset ja kyselyt
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,7 +9,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -24,7 +24,7 @@ generated:
   introduction: b1e2bd5810f17a2e
   find-the-right-help: 7f5d052770a78dbe
   proposals: acdd32847dc30b10
-  polls: ea855636ce50eae6
+  polls: 7bed91089e8f15de
   start-a-proposal-or-poll: bf672d3d4112087e
   choose-whether-to-use-a-discussion: 523b6160834ac6a5
   in-a-discussion: 6d329246f8da5fcd
@@ -79,14 +79,15 @@ Vertaa malleja sivulla [Ehdotukset](../proposals/).
 
 ## Kyselyt
 
-Käytä kyselyä, kun osallistujien pitää valita vaihtoehtoja, pisteyttää niitä, jakaa pisteitä, asettaa vaihtoehdot järjestykseen, ilmoittaa sopivat ajankohdat tai äänestää vaaleissa:
+Käytä kyselyä, kun osallistujien pitää valita vaihtoehtoja, ilmoittaa sopivat ajankohdat, ilmoittautua tapahtumaan, jakaa pisteitä, arvioida vaihtoehtoja, asettaa mieltymykset järjestykseen tai äänestää vaaleissa:
 
-- [Valinta](../choose/) selvittää suositut vaihtoehdot;
-- [Pisteytys](../score/) arvioi jokaisen vaihtoehdon asteikolla;
-- [Pistejako](../allocate/) jakaa rajallisen määrän pisteitä vaihtoehtojen kesken;
-- [Järjestys](../rank/) selvittää vaihtoehtojen yhteisen etusijajärjestyksen;
-- [Aikakysely](../meeting_polls/) selvittää, mitkä ajankohdat sopivat ihmisille; ja
-- [STV-vaalit](../stv/) valitsee useita voittajia suhteellisella vaalitavalla.
+- [Monivalinta](../choose/) selvittää suositut vaihtoehdot;
+- [Aikakysely](../meeting_polls/) selvittää, mitkä ajankohdat sopivat ihmisille;
+- [Tapahtumaan ilmoittautuminen](../events/) aikatauluttaa tapahtuman ja vahvistaa, ketkä ovat tulossa;
+- [Pisteäänestys](../allocate/) jakaa rajallisen määrän pisteitä vaihtoehtojen kesken;
+- [Arviointikysely](../score/) arvioi jokaisen vaihtoehdon asteikolla;
+- [Etusijajärjestys](../rank/) selvittää vaihtoehtojen yhteisen etusijajärjestyksen; ja
+- [Vaalit](../stv/) valitsee yhden tai useamman voittajan siirtoäänivaalitavalla (STV).
 
 Vertaa niitä sivulla [Kyselyt](../proposal_types/).
 

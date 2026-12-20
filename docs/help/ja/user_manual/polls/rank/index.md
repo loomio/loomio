@@ -1,41 +1,41 @@
 ---
-title: ランク
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: ランク投票
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
-  introduction: 16840fa933c3cddd
-  when-to-use-rank: 8f0fc894016c3f21
+  introduction: 696b1c254912dcdb
+  when-to-use-rank: 2534f996978e0b62
   example-rank-bottle-designs: a71fc5ec29a3ae08
-  set-up-the-poll: 0f84787f82e41b80
+  set-up-the-poll: 9d49feec6277a491
   vote: 9b87b0757fae8a8d
-  read-the-results: d745ee85ae9e7be1
+  read-the-results: 446c7c5b6e6faf38
   share-an-outcome: 82951d2ff5786efa
-title_source: a4130d7d2c3a137f
-title_generated: 6843c4068dd41a9c
+title_source: 256dc1a57370350e
+title_generated: 42ea0cde5717b745
 ---
 
 <!-- translation-section: introduction -->
 
-# ランク
+# ランク投票
 
-ランクでは、グループ全体の希望順位を求めます。参加者は選択肢を希望する順に並べ、Loomioは上位の選択肢により多くのポイントを付与します。
+ランク投票では、グループ全体の希望順位を求めます。参加者は選択肢を希望する順に並べ、Loomioは上位の選択肢により多くのポイントを付与します。
 
 <!-- translation-section: when-to-use-rank -->
 
-## ランクを使う場面
+## ランク投票を使う場面
 
-希望順位が重要で、全体としての順位を一つにまとめたい場合にランクを使います。次のような用途に適しています。
+希望順位が重要で、全体としての順位を一つにまとめたい場合にランク投票を使います。次のような用途に適しています。
 
 - 役職に就く候補者を1人選びます。
 - 作業計画に含めるプロジェクトの順序を決めます。
@@ -43,7 +43,7 @@ title_generated: 6843c4068dd41a9c
 - 第一希望に加えて、代替の選択肢を選びます。
 - 多数の候補を絞り込み、順位付きの候補一覧にまとめます。
 
-ランクはポイントに基づいて順位を決める方式で、比例代表制ではありません。投票者のさまざまな集団の意向を反映しながら複数の人を選出するには、[STV選挙](/en/user_manual/polls/stv/)を使います。
+ランク投票はポイントに基づいて順位を決める方式で、比例代表制ではありません。単記移譲式投票（STV）を使って1人以上の人を選出するには、[選挙](/en/user_manual/polls/stv/)を使います。
 
 <!-- translation-section: example-rank-bottle-designs -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Clubは、次の艇数拡大に向けて、4つのディンギ
 
 順位付けによって何を決めるのかを示し、選択肢を追加します。**選択肢の数**を設定して、各参加者が順位を付けられる選択肢の数を指定します。例えば、投票者が最大3つの選択肢に順位を付けられる場合、第一希望には3ポイント、第二希望には2ポイント、第三希望には1ポイントが付与され、順位を付けなかった選択肢は0ポイントになります。
 
-![4つの練習用ディンギーのクラスと選択肢の数が表示されたランクアンケートのフォーム](form.png)
+![4つの練習用ディンギーのクラスと選択肢の数が表示されたランク投票アンケートのフォーム](form.png)
 
 すべての選択肢の順位が必要な場合は、すべてに順位を付けることを必須にします。参加者がすべてに順位を付けるための情報を十分に持っていない可能性がある場合は、少ない数の選択肢でも投票できるようにします。選択肢をランダムな順序で表示すると、先に表示される選択肢が有利になるのを防ぐのに役立ちます。
 
@@ -81,9 +81,9 @@ All Hands Sailing Clubは、次の艇数拡大に向けて、4つのディンギ
 - **ポイントの割合**：順位付けで付与された全ポイントに占める割合です。
 - **ポイント**：すべての投票で付与されたポイントの合計です。
 - **平均**：投票者1人当たりの平均ポイントです。
-- **有権者**：その選択肢に順位を付けた人数です。
+- **投票者**：その選択肢に順位を付けた人数です。
 
-![順位、ポイントの割合、合計ポイント、平均、投票者数が表示されたランクアンケートの結果](results.png)
+![順位、ポイントの割合、合計ポイント、平均、投票者数が表示されたランク投票アンケートの結果](results.png)
 
 この例では、**RS Feva**が1位で、**Optimist**、**ILCA / Laser**が続きます。クラブは1位のクラスを最初に検討し、残りを順位順に代替の選択肢として残しておけます。
 

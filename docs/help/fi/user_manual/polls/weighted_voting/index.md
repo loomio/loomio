@@ -2,23 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: fc4c20a76aeac3fb
   set-members-vote-weights: f8f5788c57d411b2
-  use-weighted-voting-in-a-poll: 0cfc5f5742316bcf
-  results: 667b00e3021da953
+  use-weighted-voting-in-a-poll: 39df96e3a2e5bbbb
+  results: c5a5bd45f0a2b669
 title: Painotettu äänestys
 title_source: 0b971991dfcacbab
 title_generated: 6c6d53a110e6e406
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-needs_review:
-  results: use "Pisteytys" instead of "pisteet" for "Score"
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +49,7 @@ Jos ryhmäsi käyttää painotettua äänestystä vakiintuneessa prosessissa, ot
 
 ![Kyselyn Käytä painotettua äänestystä -valinta](poll-setting.png)
 
-Painotettu äänestys toimii seuraavissa kyselytyypeissä: [Ehdotus](/en/user_manual/polls/proposals), [Valinta](/en/user_manual/polls/choose), [Pisteytys](/en/user_manual/polls/score), [Pistejako](/en/user_manual/polls/allocate) ja [Järjestys](/en/user_manual/polls/rank).
+Painotettu äänestys toimii seuraavissa kyselytyypeissä: [Ehdotus](/en/user_manual/polls/proposals), [Monivalinta](/en/user_manual/polls/choose), [Pisteäänestys](/en/user_manual/polls/allocate), [Arviointikysely](/en/user_manual/polls/score) ja [Etusijajärjestys](/en/user_manual/polls/rank).
 
 Voit yhdistää painotetun äänestyksen ja [anonyymin äänestyksen](/en/user_manual/polls/anonymous_voting) näissä samoissa kyselytyypeissä. Kun molemmat ovat käytössä, määritä kysely seuraavasti:
 
@@ -72,14 +70,14 @@ Valitse **Hallitse äänestäjiä** ja sitten äänipaino henkilön nimen vieres
 
 Nimetyissä kyselyissä tuloksissa näkyvät painottamattomat ja painotetut kokonaismäärät rinnakkain:
 
-- Ehdotus- ja Valinta-kyselyissä näkyvät **Äänet** ja **Painotetut äänet**.
-- Pisteytys-, Pistejako- ja Järjestys-kyselyissä näkyvät **Pisteet** ja **Painotetut pisteet**.
+- Ehdotus- ja Monivalinta-kyselyissä näkyvät **Äänet** ja **Painotetut äänet**.
+- Pisteäänestys-, Arviointikysely- ja Etusijajärjestys-kyselyissä näkyvät **Pisteet** ja **Painotetut pisteet**.
 
 Anonyymeissä painotetuissa kyselyissä tuloksissa näkyvät vain painotetut kokonaismäärät ja prosenttiosuudet, jotta vaihtoehtokohtaisia äänestäjämääriä ei voida yhdistää painotettuihin kokonaismääriin yksittäisten äänestäjien tunnistamiseksi.
 
 Kaavio näyttää painotetun tuloksen. Valitse sarakkeen otsikko, jos haluat näyttää kyseisen sarakkeen kaaviossa. Jokainen, joka näkee äänet, näkee myös kunkin äänestäjän äänipainon.
 
-Ehdotus- ja Valinta-kyselyissä **Ei äänestänyt** näyttää vielä äänestämättömien määrän sarakkeessa **Äänet** ja heidän yhteenlasketun äänipainonsa sarakkeessa **Painotetut äänet**. Nämä sarakkeet ja **% äänioikeutettujen äänipainosta** sisällyttävät kaavioon myös ne, jotka eivät ole äänestäneet. **% annettujen äänten äänipainosta** jättää **Ei äänestänyt** -kohdan tyhjäksi ja pois kaaviosta.
+Ehdotus- ja Monivalinta-kyselyissä **Ei äänestänyt** näyttää vielä äänestämättömien määrän sarakkeessa **Äänet** ja heidän yhteenlasketun äänipainonsa sarakkeessa **Painotetut äänet**. Nämä sarakkeet ja **% äänioikeutettujen äänipainosta** sisällyttävät kaavioon myös ne, jotka eivät ole äänestäneet. **% annettujen äänten äänipainosta** jättää **Ei äänestänyt** -kohdan tyhjäksi ja pois kaaviosta.
 
 Äänipainot koskevat myös [päätösvaltaisuutta](/en/user_manual/polls/quorum) ja [ääniosuusvaatimuksia](/en/user_manual/polls/vote_share_requirements).
 

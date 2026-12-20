@@ -3,7 +3,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -18,7 +18,7 @@ generated:
   introduction: a567f429c47f1b3d
   find-the-right-help: b94252ed6b3e0dd6
   proposals: aac902ce794239e5
-  polls: d17625095911f45c
+  polls: 7ea149da7f2dde52
   start-a-proposal-or-poll: 0d3f8d368bd8f9f9
   choose-whether-to-use-a-discussion: bfa102421267cd5a
   in-a-discussion: 3d77a98b9aad87d0
@@ -35,7 +35,7 @@ title_generated: 55f3db90a2155f01
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ Nende võrdlemiseks vaata jaotist [Ettepanekud](../proposals/).
 
 ## Hääletused
 
-Kasuta hääletust, kui osalejad peavad valima, hindama, jagama, järjestama, märkima oma kättesaadavuse või andma valimishääle:
+Kasuta hääletust, kui osalejad peavad valima valikute seast, märkima oma kättesaadavuse, kinnitama osalemise sündmusel, jagama punkte, hindama valikuid, järjestama eelistusi või andma valimishääle:
 
-- [Valik](../choose/) leiab populaarsed valikud;
-- [Hindamine](../score/) hindab iga valikut skaalal;
-- [Jagamine](../allocate/) jaotab piiratud punktieelarve;
-- [Järjestamine](../rank/) leiab üldise eelistusjärjekorra;
-- [Ajahääletus](../meeting_polls/) leiab, millal inimesed on kättesaadavad; ja
-- [STV-valimised](../stv/) valib proportsionaalselt mitu võitjat.
+- [Valikvastustega hääletus](../choose/) leiab populaarsed valikud;
+- [Ajahääletus](../meeting_polls/) leiab, millal inimesed on kättesaadavad;
+- [Sündmusele registreerumine](../events/) planeerib sündmuse ja kinnitab, kes tulevad;
+- [Punktide jagamine](../allocate/) jaotab piiratud punktieelarve;
+- [Hindamishääletus](../score/) hindab iga valikut skaalal;
+- [Järjestamine](../rank/) leiab üldise eelistusjärjekorra; ja
+- [Valimised](../stv/) valib ühe või mitu võitjat üksiku ülekantava hääle (STV) meetodil.
 
 Nende võrdlemiseks vaata jaotist [Hääletused](../proposal_types/).
 

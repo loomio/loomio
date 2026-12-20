@@ -242,14 +242,14 @@ lt:
     proposal: pasiūlymas
     count: registracija
     check: nuomonių patikra
-    poll: apklausa
     dot_vote: taškų skirstymas
     meeting: laiko apklausa
     ranked_choice: reitingavimas
-    stv: STV rinkimai
-    score: vertinimo apklausa
     question: klausimų ratas
     event: renginys
+    poll: kelių parinkčių apklausa
+    stv: rinkimai
+    score: vertinimo apklausa
   mention_notifications_count:
     nobody_will_be_notified: Niekam nebus pranešta
     one_person_will_be_notified: 1 žmogui bus pranešta
@@ -2471,14 +2471,14 @@ lt:
     check_title: Nuomonių patikra
     poll_title: Apklausa
     meeting: Susitikimas
-    score_title: Vertinimo apklausa
     dot_vote_title: Taškų skirstymas
     meeting_title: Laiko apklausa
     ranked_choice_title: Reitingavimas
-    stv_title: STV rinkimai
     majority_title: Dauguma
     gradients_of_agreement_title: Pritarimo skalė
     event_title: Renginys
+    score_title: Vertinimo apklausa
+    stv_title: Rinkimai
   poll_option_form:
     thumb_up: Nykštys aukštyn
     thumb_down: Nykštys žemyn
@@ -3018,21 +3018,22 @@ lt:
       question_hint: Pakviesk užduoti klausimų ir palikti komentarų apie tavo pasiūlymą
       show_thumbs: Nykščių balsavimas
       show_thumbs_hint: Balsuotojai pasirenka nykštį aukštyn, žemyn, į šoną arba pakeltą ranką
-      choose: Pasirinkimas
       simple_poll: Paprasta apklausa
       choose_hint: Balsuotojai pasirenka geriausią parinktį (ar parinktis)
-      score: Įvertinimas
       score_hint: Balsuotojai skiria balą kiekvienai parinkčiai
-      allocate: Paskirstymas
       allocate_hint: Balsuotojai paskirsto taškų biudžetą tarp parinkčių
-      rank: Reitingavimas
       ranked_choice: Reitingavimas
       ranked_choice_hint: Balsuotojai surikiuoja parinktis nuo labiausiai iki mažiausiai pageidaujamos
-      stv: STV rinkimai
-      stv_hint: Išrink kelis laimėtojus proporcingai naudojant vieno perkeliamo balso sistemą
       time: Laikas
       time_poll: Laiko apklausa
       time_poll_hint: Balsuotojai nurodo, kada gali susitikti
+      choose: Pasirinkimas iš kelių
+      rank: Reitingavimas
+      score: Vertinimo apklausa
+      allocate: Taškų skirstymas
+      stv: Rinkimai
+      stv_hint: Išrink vieną ar kelis laimėtojus vieno perleidžiamojo balso (STV) metodu
+      event_rsvp: Dalyvavimas renginyje
     process: Procesas
     process_name: Šablono pavadinimas
     process_name_hint: Kaip pavadinsi šį šabloną? Pvz., Patarimas dėl vaidmens, Nuotaikų patikrinimas, Protokolo tvirtinimas

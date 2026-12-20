@@ -1,6 +1,6 @@
 ---
 title: Requisiti di quota di voto
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,13 +9,13 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
+  detailed-example: 6d0ad050c296a5ae
   exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: faf4b0923d9fd93a
   eligible-voters-and-votes-cast: 411372fd31b6070d
   different-vote-share-requirements: 4617ef87a78ba9b6
-  detailed-example: 8ef22f18704da712
+  detailed-example: 78dddee6a3d68f01
   exclude-from-votes-cast: 60a573fc47a64585
 title_source: a654891ca817844e
 title_generated: d852e35efaa49f9a
@@ -77,14 +77,14 @@ Puoi anche aggiungere requisiti a un [modello di sondaggio](/en/user_manual/poll
 
 All Hands Sailing Club sta votando una mozione statutaria per fissare la quota associativa annuale 2026–27 a 165 $ (tariffa standard) e 75 $ (studenti e tariffa agevolata). Cinque membri del comitato hanno diritto di voto.
 
-Lo statuto del club richiede che almeno il 75 percento degli elettori aventi diritto esprima accordo. Ryan modifica l'opzione **Favorevole** della proposta, attiva il relativo requisito di quota di voto e lo imposta su **Almeno il 75% degli Elettori aventi diritto**.
+Lo statuto del club richiede un **quorum del 60 percento** (almeno tre membri su cinque devono votare) e **almeno il 75 percento dei voti espressi** in accordo. Ryan modifica l'opzione **Favorevole** della proposta, attiva il relativo requisito di quota di voto e lo imposta su **Almeno il 75% dei Voti espressi**.
 
-![L'opzione Accordo con un requisito di almeno il 75 percento degli elettori aventi diritto, con il selettore tra Elettori aventi diritto e Voti espressi](./agree-vote-option.png)
+![L'opzione Accordo con un requisito di almeno il 75 percento dei voti espressi, con il selettore tra Voti espressi ed Elettori aventi diritto](./agree-vote-option.png)
 
-Ryan imposta anche un quorum del 60 percento. Ryan e Jo votano Accordo. Tutti i voti inviati sostengono la proposta, ma rappresentano solo il 40 percento degli elettori aventi diritto, quindi nessuno dei due requisiti è soddisfatto.
+Ryan imposta anche un quorum del 60 percento. Ryan e Jo votano Accordo. **Favorevole** raggiunge il 100 percento dei voti espressi — superando il requisito di quota di voto del 75 percento — ma la partecipazione è solo del 40 percento, quindi il quorum del 60 percento non è ancora raggiunto.
 
-![Due persone su cinque hanno votato Accordo e nessuno dei due requisiti è soddisfatto](./first-vote-breakdown.png)
+![Due persone su cinque hanno votato Accordo, soddisfacendo il requisito di quota di voto del 75 percento ma non il quorum del 60 percento](./first-vote-breakdown.png)
 
-Hannah e Tessa votano poi Accordo, mentre Liam vota Disaccordo. Tutte e cinque le persone hanno votato, raggiungendo il quorum, e quattro elettori aventi diritto su cinque hanno espresso accordo. L'accordo dell'80 percento supera il requisito di quota di voto del 75 percento, quindi entrambi i requisiti mostrano un segno di spunta verde.
+Hannah e Tessa votano poi Accordo, mentre Liam vota Disaccordo. Tutte e cinque le persone hanno votato (partecipazione del 100 percento, soddisfacendo il quorum del 60 percento) e quattro dei cinque voti espressi sono in accordo (80 percento, superando il requisito di quota di voto del 75 percento), quindi entrambi i requisiti mostrano un segno di spunta verde.
 
 ![Tutte e cinque le persone hanno votato ed entrambi i requisiti sono soddisfatti](./final-vote-breakdown.png)

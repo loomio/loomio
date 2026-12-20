@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 7e901ae76d30ea6d
   set-members-vote-weights: 34b49428058d247b
-  use-weighted-voting-in-a-poll: 8426f2d30ee42085
-  results: fcf4962909b6c474
+  use-weighted-voting-in-a-poll: 301cb60c35cd5bbd
+  results: 5ada54b25f310c22
 title: Vážené hlasování
 title_source: 0b971991dfcacbab
 title_generated: e3c8d29b358800f5
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ Pokud tvoje skupina používá vážené hlasování při pravidelném procesu, 
 
 ![Nastavení Použít vážené hlasování v anketě](poll-setting.png)
 
-Vážené hlasování funguje s těmito typy anket: [Návrh](/en/user_manual/polls/proposals), [Výběr](/en/user_manual/polls/choose), [Hodnocení](/en/user_manual/polls/score), [Rozdělení](/en/user_manual/polls/allocate) a [Seřazení](/en/user_manual/polls/rank).
+Vážené hlasování funguje s těmito typy anket: [Návrh](/en/user_manual/polls/proposals), [Výběr z možností](/en/user_manual/polls/choose), [Rozdělení bodů](/en/user_manual/polls/allocate), [Hodnotící anketa](/en/user_manual/polls/score) a [Seřazení možností](/en/user_manual/polls/rank).
 
 Vážené hlasování můžeš u těchto stejných typů anket zkombinovat s [anonymním hlasováním](/en/user_manual/polls/anonymous_voting). Když jsou zapnutá obě nastavení, nastav anketu takto:
 
@@ -70,14 +70,14 @@ Vyber **Spravovat hlasující** a pak vyber váhu vedle něčího jména, pokud 
 
 U jmenných anket zobrazují výsledky vedle sebe běžné a vážené součty:
 
-- Ankety typu Návrh a Výběr zobrazují **Hlasy** a **Vážené hlasy**.
-- Ankety typu Hodnocení, Rozdělení a Seřazení zobrazují **Body** a **Vážené body**.
+- Ankety typu Návrh a Výběr z možností zobrazují **Hlasy** a **Vážené hlasy**.
+- Ankety typu Rozdělení bodů, Hodnotící anketa a Seřazení možností zobrazují **Body** a **Vážené body**.
 
 U anonymních vážených anket zobrazují výsledky pouze vážené součty a procenta, aby nebylo možné kombinovat počty hlasujících u jednotlivých možností s váženými součty a identifikovat tak jednotlivé hlasující.
 
 Graf zobrazuje vážený výsledek. Pokud chceš v grafu zobrazit jiný sloupec, vyber jeho záhlaví. Každý, kdo vidí hlasy, vidí i váhu hlasu každého hlasujícího.
 
-U anket typu Návrh a Výběr zobrazuje řádek **Nehlasovali** ve sloupci **Hlasy** počet zbývajících hlasujících a ve sloupci **Vážené hlasy** zbývající váhu hlasů. Tyto sloupce a sloupec **% váhy oprávněných hlasů** zahrnují do grafu i lidi, kteří ještě nehlasovali. Sloupec **% váhy odevzdaných hlasů** ponechává řádek **Nehlasovali** prázdný a do grafu ho nezahrnuje.
+U anket typu Návrh a Výběr z možností zobrazuje řádek **Nehlasovali** ve sloupci **Hlasy** počet zbývajících hlasujících a ve sloupci **Vážené hlasy** zbývající váhu hlasů. Tyto sloupce a sloupec **% váhy oprávněných hlasů** zahrnují do grafu i lidi, kteří ještě nehlasovali. Sloupec **% váhy odevzdaných hlasů** ponechává řádek **Nehlasovali** prázdný a do grafu ho nezahrnuje.
 
 Váhy hlasů se uplatňují také u [kvóra](/en/user_manual/polls/quorum) a [požadavků na podíl hlasů](/en/user_manual/polls/vote_share_requirements).
 

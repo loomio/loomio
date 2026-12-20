@@ -1,6 +1,6 @@
 ---
 title: Propostas e enquetes
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,7 +9,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -24,7 +24,7 @@ generated:
   introduction: 0e19c4496e3b162d
   find-the-right-help: 7b9561a97afbe650
   proposals: d5aa93cc7c794ec1
-  polls: 532ae5aefbe19c11
+  polls: 1859dad09e21bd04
   start-a-proposal-or-poll: 6249174107e14824
   choose-whether-to-use-a-discussion: 82b1898585e5d6ad
   in-a-discussion: 6c71f1e7047c8d12
@@ -77,14 +77,15 @@ Consulte [Propostas](../proposals/) para compará-las.
 
 ## Enquetes
 
-Use uma enquete quando os participantes precisarem selecionar, pontuar, distribuir, classificar, informar sua disponibilidade ou votar em uma eleição:
+Use uma enquete quando os participantes precisarem selecionar opções, informar disponibilidade, confirmar presença em um evento, distribuir pontos, avaliar opções, classificar preferências ou votar em uma eleição:
 
-- [Escolher](../choose/) identifica opções populares;
-- [Pontuar](../score/) avalia cada opção em uma escala;
-- [Distribuir](../allocate/) distribui uma quantidade limitada de pontos;
-- [Classificar](../rank/) identifica uma ordem geral de preferência;
-- [Enquete de horário](../meeting_polls/) identifica quando as pessoas estão disponíveis; e
-- [Eleição STV](../stv/) elege vários candidatos de forma proporcional.
+- [Múltipla escolha](../choose/) identifica opções populares;
+- [Enquete de horário](../meeting_polls/) identifica quando as pessoas estão disponíveis;
+- [Confirmação de presença em evento](../events/) agenda um evento e confirma quem vai comparecer;
+- [Enquete de distribuição](../allocate/) distribui uma quantidade limitada de pontos;
+- [Enquete de avaliação](../score/) avalia cada opção em uma escala;
+- [Enquete de classificação](../rank/) identifica uma ordem geral de preferência; e
+- [Eleição](../stv/) elege um ou mais vencedores usando o Voto Único Transferível (STV).
 
 Consulte [Enquetes](../proposal_types/) para compará-las.
 

@@ -1,18 +1,18 @@
 ---
 title: Modelli di sondaggio
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   who-can-manage-templates: 2f0ab3bdaf9d093a
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
+  response-options: 23c2535aeeb6fe69
   duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
@@ -20,13 +20,13 @@ sections:
   configure-the-template: 3c475f5b34fb061d
   edit-a-default-template: 1b5ee9581264bcc9
 generated:
-  introduction: becd5d6817fcf299
+  introduction: 1edb594b06ecd9e4
   who-can-manage-templates: 0cdd889436df0e8b
   create-a-poll-template: 7ae714a8da3ec346
   template-title-subtitle-and-help: 6aeb7ead94a4e606
-  voting-method: 74a5de19e7ab4900
+  voting-method: 57d1481835286b7f
   example-title-details-and-tags: 6dd2e2c3fc8b3fb1
-  response-options: 9de8111f144d24d2
+  response-options: f595c6617a6ae3d9
   duration-and-settings: 9cdc92c829e96511
   manage-the-template-list: cf794fe63a5d6460
   save-a-poll-as-a-template: 05e1dba1e3a6b7b5
@@ -45,7 +45,7 @@ I modelli di sondaggio sono punti di partenza riutilizzabili mostrati quando qua
 
 Usa questa pagina per configurare quali modelli sono disponibili per un gruppo o per crearne uno per il tuo processo. Per scegliere un modello per una votazione specifica, consulta [Proposte](../proposals/) o [Sondaggi](../proposal_types/). Per facilitare un intero processo decisionale, consulta [Prendere decisioni](/guides/making-decisions/).
 
-Quando avvii una votazione, seleziona la scheda **Proposta** o **Sondaggio** e scegli un modello disponibile per il gruppo.
+Quando avvii una votazione, scegli un modello dalla sezione **Proposte** o **Sondaggi**.
 
 Il modello inserisce un'introduzione, contenuti di esempio, opzioni e impostazioni. Controllali e modificali in base alla tua decisione prima di avviare la votazione. Modificare una nuova votazione non cambia il modello.
 
@@ -98,12 +98,13 @@ Usa il titolo e il sottotitolo per spiegare quando scegliere il modello. Inseris
 Scegli cosa devono esprimere i partecipanti e come deve essere calcolato il risultato:
 
 - **Proposta**: rispondere a un'affermazione usando posizioni definite;
-- **Scegliere**: selezionare una o più opzioni;
-- **Punteggio**: valutare ogni opzione su una scala;
-- **Ripartizione**: distribuire un numero limitato di punti;
-- **Classifica**: ordinare le opzioni per preferenza;
-- **Sondaggio appuntamento**: indicare la disponibilità; e
-- **STV**: ordinare i candidati per preferenza in un'elezione proporzionale con più eletti.
+- **Scelta multipla**: selezionare una o più opzioni;
+- **Sondaggio appuntamento**: indicare la disponibilità;
+- **RSVP evento**: programmare un evento e confermare chi parteciperà;
+- **Voto a punti**: distribuire un numero limitato di punti;
+- **Sondaggio a punteggio**: valutare ogni opzione su una scala;
+- **Classifica delle preferenze**: ordinare le opzioni per preferenza; e
+- **Elezione**: ordinare i candidati per preferenza in un'elezione a voto singolo trasferibile (STV).
 
 Cambiare il metodo di voto modifica i campi e il calcolo del risultato disponibili per il modello.
 
@@ -117,7 +118,7 @@ Usa suggerimenti per la compilazione del titolo e dei dettagli di esempio quando
 
 ### Opzioni di risposta
 
-Metodi come Proposta e Scelta ti permettono di configurare le opzioni di risposta. Seleziona l'icona della matita accanto a un'opzione per modificare:
+Metodi come Proposta e Scelta multipla ti permettono di configurare le opzioni di risposta. Seleziona l'icona della matita accanto a un'opzione per modificare:
 
 - **Nome dell'opzione**: il testo breve della risposta;
 - **Icona**: il suo simbolo visivo;

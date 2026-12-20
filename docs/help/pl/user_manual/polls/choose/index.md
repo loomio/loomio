@@ -1,24 +1,24 @@
 ---
 sections:
-  introduction: 3570d7d235e7bfad
-  when-to-use-choose: 68cfcf5f85ef14c6
+  introduction: 289415c221723e45
+  when-to-use-choose: '09f04e9f7f9ff38e'
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: e20d385ffbe15ae0
-  vote: 396dbdb92bce1473
-  read-the-results: 7460ec3cc864d30d
+  set-up-the-poll: cfe78e99eb7e0614
+  vote: 075e7e10014f6754
+  read-the-results: 392108f0ed0e6916
   share-an-outcome: 24ba9ecf805d20c8
 generated:
-  introduction: e9366a9b555a327b
-  when-to-use-choose: ba8e02c50f4d5c08
+  introduction: 486e14b19f662fb1
+  when-to-use-choose: ccc3f3185761de50
   example-set-a-planning-meeting-agenda: 0f7865785b5491a3
-  set-up-the-poll: 548abe4726f906e8
-  vote: fbcd036bae690c47
-  read-the-results: 6a37349e4719e687
+  set-up-the-poll: 55aa85d66fc0112f
+  vote: 3ffd3076a1bf0437
+  read-the-results: 1d4e95df32885a59
   share-an-outcome: 1a71bf4d28965106
-title: Wybór
-title_source: c7f937836f5d82d5
-title_generated: 21db2efa91f8acbe
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+title: Wielokrotny wybór
+title_source: 79fefc32357d38fa
+title_generated: ea1b2b56b2fca236
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -27,22 +27,22 @@ translated:
 
 <!-- translation-section: introduction -->
 
-# Wybór
+# Wielokrotny wybór
 
-Wybór to prosta ankieta do znajdowania najpopularniejszej opcji lub tworzenia krótkiej listy. Uczestnicy wybierają jedną lub więcej opcji, zależnie od ustawionych przez ciebie limitów. Ta metoda głosowania jest też znana jako wielokrotny wybór.
+Wielokrotny wybór to prosta ankieta do znajdowania najpopularniejszej opcji lub tworzenia krótkiej listy. Uczestnicy wybierają jedną lub więcej opcji, zależnie od ustawionych przez ciebie limitów.
 
 <!-- translation-section: when-to-use-choose -->
 
-## Kiedy używać metody Wybór
+## Kiedy używać metody Wielokrotny wybór
 
-Użyj metody Wybór, gdy opcje wyraźnie się od siebie różnią i chcesz policzyć, ile osób wybiera każdą z nich. Sprawdza się przy:
+Użyj metody Wielokrotny wybór, gdy opcje wyraźnie się od siebie różnią i chcesz policzyć, ile osób wybiera każdą z nich. Sprawdza się przy:
 
 - wybieraniu jednego miejsca z krótkiej listy;
 - wybieraniu do trzech tematów do porządku obrad;
 - decydowaniu, który projekt powinien przejść do następnej rundy; lub
 - sprawdzaniu, z których usług zamierzają korzystać członkowie.
 
-Wybór rejestruje wybrane opcje, a nie siłę ani kolejność preferencji. Użyj metody [Ocena](/en/user_manual/polls/score/), aby zmierzyć siłę poparcia dla każdej opcji, metody [Podział](/en/user_manual/polls/allocate/), gdy budżet jest ograniczony, lub metody [Ranking](/en/user_manual/polls/rank/), gdy liczy się kolejność preferencji.
+Wielokrotny wybór rejestruje wybrane opcje, a nie siłę ani kolejność preferencji. Użyj [ankiety z oceną](/en/user_manual/polls/score/), aby zmierzyć siłę poparcia dla każdej opcji, [podziału punktów](/en/user_manual/polls/allocate/), gdy budżet jest ograniczony, lub [rankingu](/en/user_manual/polls/rank/), gdy liczy się kolejność preferencji.
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
@@ -56,7 +56,7 @@ All Hands Sailing Club musi zdecydować, którym tematom poświęcić najwięcej
 
 Nadaj ankiecie tytuł w formie konkretnego pytania. W polu **Szczegóły** wyjaśnij, co uczestnicy powinni wziąć pod uwagę i jak zostanie wykorzystany wynik. Dodaj każdą opcję, a następnie ustaw **Minimalny wybór** i **Maksymalny wybór**.
 
-![Formularz ankiety Wybór pokazujący tytuł, szczegóły, opcje oraz minimalny i maksymalny wybór](form.png)
+![Formularz ankiety Wielokrotny wybór pokazujący tytuł, szczegóły, opcje oraz minimalny i maksymalny wybór](form.png)
 
 Ustaw oba limity na 1, gdy uczestnicy muszą wybrać dokładnie jedną opcję. Ustaw wyższe maksimum, gdy chcesz utworzyć krótką listę. Unikaj dopuszczania tak wielu wyborów, że uczestnicy mogą zaznaczyć niemal każdą opcję, ponieważ zmniejsza to użyteczność wyniku.
 
@@ -70,7 +70,7 @@ W formularzu ankiety włącz **Pokaż opcje w kolejności losowej**, aby pierwsz
 
 Uczestnicy wybierają preferowane opcje w granicach minimalnego i maksymalnego limitu. W tym przykładzie osoba głosująca wybiera **Kalendarz regat zimowych** i **Kryteria stypendiów młodzieżowych**, a następnie dodaje powód głosu wyjaśniający, dlaczego oba tematy wymagają uzgodnienia w komitecie.
 
-![Głosowanie w ankiecie Wybór z wybranymi dwoma tematami porządku obrad i wpisanym powodem głosu](voting.png)
+![Głosowanie w ankiecie Wielokrotny wybór z wybranymi dwoma tematami porządku obrad i wpisanym powodem głosu](voting.png)
 
 Powód głosu może wyjaśniać, dlaczego opcja jest ważna i jakie prace zdaniem uczestników powinna obejmować. Jeśli powody są ważne dla decyzji, ustaw wymóg podania powodu głosu przed rozpoczęciem ankiety.
 
@@ -80,7 +80,7 @@ Powód głosu może wyjaśniać, dlaczego opcja jest ważna i jakie prace zdanie
 
 Wyniki pokazują udział każdej opcji we wszystkich wskazaniach, liczbę głosujących, którzy ją wybrali, oraz osoby, które jeszcze nie głosowały. Ponieważ każda osoba mogła wybrać dwie opcje, wartości procentowe pokazują udział we wskazaniach, a nie odsetek osób.
 
-![Wyniki ankiety Wybór pokazujące udział we wskazaniach i liczbę głosujących dla każdego tematu porządku obrad](results.png)
+![Wyniki ankiety Wielokrotny wybór pokazujące udział we wskazaniach i liczbę głosujących dla każdego tematu porządku obrad](results.png)
 
 W tym przykładzie **Kalendarz regat zimowych** ma cztery wskazania, **Kryteria stypendiów młodzieżowych** mają trzy, **Naprawa wyciągarki na slipie** ma dwa, a **Grafik piątkowego wieczornego grilla** ma jedno. Wynik przemawia za poświęceniem największej części spotkania kalendarzowi regat zimowych oraz kryteriom stypendiów młodzieżowych.
 

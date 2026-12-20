@@ -1,43 +1,41 @@
 ---
 sections:
-  introduction: d10125de19b0e07a
-  when-to-use-allocate: 31bd4a88c84bfaf2
+  introduction: b95e03383e52bcfb
+  when-to-use-allocate: c98330f133bef48c
   example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
-  set-up-the-poll: 2cb6f394ee5170b8
+  set-up-the-poll: f1cccd6ca9873b41
   vote: 4f38bd9f706584ba
-  read-the-results: 5dba3c34d374e462
+  read-the-results: dbbe36219ea86a38
   share-an-outcome: 3d4840a8b6bd9d2c
 generated:
-  introduction: 5df1c93d45487525
-  when-to-use-allocate: 14f77968c75f3060
+  introduction: abc4e74d0a5928c7
+  when-to-use-allocate: bb7e16f68466bc6f
   example-set-priorities-for-an-annual-strategy-review: d4a391bc6d126b25
-  set-up-the-poll: 04adc59691f327ce
+  set-up-the-poll: a72a91129781f2cb
   vote: b8891872a034ed23
-  read-the-results: 387dcfa7f6b4d2a6
+  read-the-results: 7e1d7e6da871b591
   share-an-outcome: 9292ff0093ffffe4
-title: Podział
-title_source: c927a8a7c2ce230c
-title_generated: 22f2f83869649a4b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Podział punktów
+title_source: cfb6448820cbc815
+title_generated: b14e97335ab75f1f
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-needs_review:
-  when-to-use-allocate: use "Podział" instead of "Przeznaczyć" for "Allocate"
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Podział
+# Podział punktów
 
-Podział, znany też jako podział punktów, pokazuje priorytety, gdy konieczne są kompromisy. Każdy uczestnik otrzymuje określoną liczbę punktów do rozdzielenia między opcje. Przyznanie większej liczby punktów jednej opcji pozostawia mniej punktów dla pozostałych.
+Podział punktów pokazuje priorytety, gdy konieczne są kompromisy. Każdy uczestnik otrzymuje określoną liczbę punktów do rozdzielenia między opcje. Przyznanie większej liczby punktów jednej opcji pozostawia mniej punktów dla pozostałych.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## Kiedy korzystać z Podziału
+## Kiedy korzystać z podziału punktów
 
-Korzystaj z Podziału, gdy czas, pieniądze, uwaga lub inne zasoby są ograniczone. Sprawdza się przy:
+Korzystaj z podziału punktów, gdy czas, pieniądze, uwaga lub inne zasoby są ograniczone. Sprawdza się przy:
 
 - ustalaniu priorytetów prac na kolejny okres planowania;
 - dzieleniu budżetu partycypacyjnego między projekty;
@@ -45,7 +43,7 @@ Korzystaj z Podziału, gdy czas, pieniądze, uwaga lub inne zasoby są ograniczo
 - rozdzielaniu określonej liczby godzin pracy wolontariuszy; lub
 - wskazywaniu, które usprawnienia są najważniejsze dla członków.
 
-Punkty pokazują względne priorytety, a nie ilość zasobów, którą Loomio przydzieli automatycznie. Korzystaj z [Oceny](/en/user_manual/polls/score/), gdy każda opcja może otrzymać wysoką ocenę bez zmniejszania poparcia dla innej.
+Punkty pokazują względne priorytety, a nie ilość zasobów, którą Loomio przydzieli automatycznie. Korzystaj z [ankiety Ocena](/en/user_manual/polls/score/), gdy każda opcja może otrzymać wysoką ocenę bez zmniejszania poparcia dla innej.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -59,7 +57,7 @@ Klub Żeglarski All Hands ma 12 000 USD nadwyżki środków, które chce zainwes
 
 Opisz decyzję i wyjaśnij, co oznaczają punkty. Dodaj opcje o podobnym zakresie, a następnie ustaw **Punktów na osobę**. W tym przykładzie każdy głosujący otrzymuje sześć punktów do rozdzielenia między pięć priorytetów floty klubowej.
 
-![Formularz ankiety Podział przedstawiający pięć priorytetów klubowych i sześć punktów na osobę](form.png)
+![Formularz ankiety Podział punktów przedstawiający pięć priorytetów klubowych i sześć punktów na osobę](form.png)
 
 Bardzo duża pula punktów może stwarzać pozory precyzji. Wybierz pulę wystarczająco dużą, by pokazać różnice, ale na tyle małą, by wymagała kompromisów. Wyraźnie określ, czy można przyznać wszystkie punkty jednej opcji.
 
@@ -84,7 +82,7 @@ Wyniki porządkują opcje według łącznej liczby otrzymanych punktów. Pokazuj
 - **Mieć na myśli**: średnią wśród głosujących, którzy przyznali danej opcji punkty; oraz
 - **Głosujący**: liczbę osób, które przyznały danej opcji co najmniej jeden punkt.
 
-![Wyniki ankiety Podział przedstawiające procent punktów, łączną liczbę punktów, średnią i liczbę głosujących dla każdego projektu](results.png)
+![Wyniki ankiety Podział punktów przedstawiające procent punktów, łączną liczbę punktów, średnią i liczbę głosujących dla każdego projektu](results.png)
 
 W tym przykładzie najwięcej punktów łącznie otrzymuje **Serwis silnika zaburtowego łodzi ratunkowej RIB i ręczne radiotelefony VHF** (14 punktów od czterech głosujących), a tuż za nim znajdują się **Stypendia żeglarskie dla młodzieży i uczniów szkół średnich** (13 punktów od pięciu głosujących). Porównanie sum punktów z liczbą głosujących pokazuje zarówno silne poparcie dla konserwacji sprzętu ratunkowego, jak i szerokie wsparcie dla stypendiów młodzieżowych.
 

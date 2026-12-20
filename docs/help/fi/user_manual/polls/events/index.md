@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 9b379c50d421d48d
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 156fb2f1ab37111e
+  introduction: 7b3fa947f8a4bf49
   schedule: 0d6004805ae950fd
   attendance: e73bd68a9bfd5aba
   changes: ca7909970ac98c8d
-title: Tapahtumat
-title_source: 8d14f6e72de8f18a
-title_generated: 5fb3f6dde3a6ed9b
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Tapahtumailmoittautuminen
+title_source: f9d5e50989eec0cc
+title_generated: 9743606612ae55e5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
 # Tapahtumat
 
-Käytä **Tapahtumaa** tapahtuman aikatauluttamiseen ja osallistujien vahvistamiseen. Tapahtumiin sisältyy kattava kalenteri-integraatio: kutsutut saavat vakiomuotoisen kalenterikutsun (`.ics`) ja voivat hyväksyä, merkitä alustavaksi tai hylätä kutsun suoraan kalenterisovelluksessaan — tai vastata Loomiossa vaihtoehdolla **Osallistuu**, **Ehkä** tai **Ei osallistu**.
+Käytä **Tapahtuma**-kyselyä tapahtuman aikatauluttamiseen ja osallistujien vahvistamiseen. Tapahtumiin sisältyy kattava kalenteri-integraatio: kutsutut saavat vakiomuotoisen kalenterikutsun (`.ics`) ja voivat hyväksyä, merkitä alustavaksi tai hylätä kutsun suoraan kalenterisovelluksessaan — tai vastata Loomiossa vaihtoehdolla **Osallistuu**, **Ehkä** tai **Ei osallistu**.
 
-Valitse **Tapahtuma**, kun aloitat kyselyn, valitse **Luo tapahtuma** [ryhmän tai yleiskatsauksen kalenterista](/en/user_manual/groups/calendar) tai valitse **Luo tapahtuma** [aikakyselyn johtopäätöksessä](/en/user_manual/polls/meeting_polls#share-an-outcome). Aikakysely etsii parhaan ajankohdan; tapahtuma pyytää ihmisiä vahvistamaan osallistumisensa valittuna ajankohtana.
+Valitse **Tapahtumailmoittautuminen**, kun aloitat kyselyn, valitse **Luo tapahtuma** [ryhmän tai yleiskatsauksen kalenterista](/en/user_manual/groups/calendar) tai valitse **Luo tapahtuma** [aikakyselyn johtopäätöksessä](/en/user_manual/polls/meeting_polls#share-an-outcome). Aikakysely etsii parhaan ajankohdan; tapahtuma pyytää ihmisiä vahvistamaan osallistumisensa valittuna ajankohtana.
 
 <!-- translation-section: schedule -->
 

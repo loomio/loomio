@@ -242,14 +242,14 @@ ko:
     proposal: 제안
     count: 참여 신청
     check: 의견 확인
-    poll: 투표
     dot_vote: 점 배분 투표
     meeting: 일정 투표
     ranked_choice: 선호 순위 투표
-    stv: 단기이양식 선거
-    score: 점수 투표
     question: 질문 라운드
     event: 일정
+    poll: 객관식 투표
+    stv: 선거
+    score: 평점 투표
   mention_notifications_count:
     nobody_will_be_notified: 아무에게도 알림을 보내지 않습니다
     one_person_will_be_notified: 1명에게 알림을 보냅니다
@@ -2278,14 +2278,14 @@ ko:
     check_title: 의견 확인
     poll_title: 투표
     meeting: 회의
-    score_title: 점수 투표
     dot_vote_title: 점 배분 투표
     meeting_title: 일정 투표
     ranked_choice_title: 선호 순위 투표
-    stv_title: 단기이양식 선거
     majority_title: 다수결
     gradients_of_agreement_title: 동의 수준
     event_title: 일정
+    score_title: 평점 투표
+    stv_title: 선거
   poll_common:
     write_your_response: 응답을 작성하세요
     rank_at_least_one_candidate: 후보 하나 이상에 순위를 매기세요
@@ -2734,21 +2734,22 @@ ko:
       question_hint: 제안에 대한 질문과 댓글을 요청하세요
       show_thumbs: 엄지 투표
       show_thumbs_hint: 투표자는 엄지 올리기, 내리기, 옆으로 향하기 또는 손들기를 선택합니다
-      choose: 선택
       simple_poll: 간단한 투표
       choose_hint: 투표자는 가장 좋은 선택지를 하나 이상 고릅니다
-      score: 점수
       score_hint: 투표자는 각 선택지에 점수를 매깁니다
-      allocate: 배분
       allocate_hint: 투표자는 주어진 점수를 선택지에 나누어 배분합니다
-      rank: 순위
       ranked_choice: 선호 순위 투표
       ranked_choice_hint: 투표자는 선호하는 순서대로 선택지를 정렬합니다
-      stv: 단기이양식 선거
-      stv_hint: 단기이양식 투표로 여러 당선자를 비례 선출합니다
       time: 시간
       time_poll: 일정 투표
       time_poll_hint: 투표자는 모임에 참석할 수 있는 시간을 표시합니다
+      choose: 선택형
+      rank: 선호 순위 투표
+      score: 평점 투표
+      allocate: 점 배분 투표
+      stv: 선거
+      stv_hint: 단기이양식 투표(STV)로 한 명 이상의 당선자를 선출합니다
+      event_rsvp: 일정 참석 응답
     process: 진행 방식
     process_name: 템플릿 제목
     process_name_hint: '템플릿 이름을 정하세요. 예: 역할 조언, 의견 확인, 회의록 승인'

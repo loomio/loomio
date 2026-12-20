@@ -1,41 +1,41 @@
 ---
-title: Sondage pondéré
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Sondage de notation
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: ac9d713c6e4e282b
-  when-to-use-score: b030d6a9cf9e7be7
+  introduction: 2a42a17b52faf2cf
+  when-to-use-score: 5cf7dcf2e132902a
   example-score-possible-trial-locations: d304472847e119de
   set-up-the-poll: c86ae01a3ab8e3d1
   vote: c681fd49d71320d8
   read-the-results: 7c7b93a555ffcb5c
   share-an-outcome: e106a0e2a5bd83ff
-title_source: 38e5a46cbc5ad328
-title_generated: 1bdde296e82fb8bd
+title_source: 450f616716c0c7a5
+title_generated: dcd3e8c578341c33
 ---
 
 <!-- translation-section: introduction -->
 
-# Noter
+# Sondage de notation
 
-Noter mesure la manière dont les participants notent chaque option sur une échelle numérique commune. Contrairement à Choisir, cette méthode demande à chacun de répondre à toutes les options, ce qui montre à la fois les préférences des participants et leur intensité.
+Un sondage de notation mesure la manière dont les participants évaluent chaque option avec une note sur une échelle numérique commune. Contrairement au choix multiple, il demande à chacun de répondre à toutes les options, ce qui montre à la fois les préférences des participants et leur intensité.
 
 <!-- translation-section: when-to-use-score -->
 
-## Quand utiliser Noter
+## Quand utiliser un sondage de notation
 
-Utilisez Noter lorsque chaque option peut être notée indépendamment à partir de la même question. Cette méthode convient pour :
+Utilisez un sondage de notation lorsque chaque option peut être notée indépendamment à partir de la même question. Il convient pour :
 
 - évaluer l’état de préparation de chaque partie d’un projet ;
 - noter l’importance de plusieurs principes ;
@@ -43,7 +43,7 @@ Utilisez Noter lorsque chaque option peut être notée indépendamment à partir
 - évaluer des demandes de subvention selon un critère commun ; ou
 - comparer la pertinence de plusieurs propositions.
 
-Définissez ce que signifient les deux extrémités de l’échelle pour que tout le monde interprète les nombres de la même manière. Utilisez [Choisir](/en/user_manual/polls/choose/) lorsque vous avez seulement besoin de sélections, ou [Répartir](/en/user_manual/polls/allocate/) lorsque les participants doivent faire des arbitrages dans un budget limité.
+Définissez ce que signifient les deux extrémités de l’échelle pour que tout le monde interprète les nombres de la même manière. Utilisez [Choix multiple](/en/user_manual/polls/choose/) lorsque vous avez seulement besoin de sélections, ou [Vote à points](/en/user_manual/polls/allocate/) lorsque les participants doivent faire des arbitrages dans un budget limité.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 

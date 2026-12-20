@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 567d556259d6c7fa
   set-members-vote-weights: 12171f3499dd051e
-  use-weighted-voting-in-a-poll: 4d704630a00da7e1
-  results: ba6f32c23c1794b8
+  use-weighted-voting-in-a-poll: dafb551c0bcc8799
+  results: 97ec79f994026353
 title: Vægtet afstemning
 title_source: 0b971991dfcacbab
 title_generated: 28f8805cdd8c7ea6
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -51,7 +51,7 @@ Hvis din gruppe bruger vægtet afstemning i en tilbagevendende proces, skal du a
 
 ![Indstillingen Brug vægtet afstemning i en afstemning](poll-setting.png)
 
-Vægtet afstemning fungerer med disse afstemningstyper: [Forslag](/en/user_manual/polls/proposals), [Valg](/en/user_manual/polls/choose), [Score](/en/user_manual/polls/score), [Fordeling](/en/user_manual/polls/allocate) og [Rangering](/en/user_manual/polls/rank).
+Vægtet afstemning fungerer med disse afstemningstyper: [Forslag](/en/user_manual/polls/proposals), [Flervalg](/en/user_manual/polls/choose), [Prikafstemning](/en/user_manual/polls/allocate), [Bedømmelsesafstemning](/en/user_manual/polls/score) og [Rangering](/en/user_manual/polls/rank).
 
 Du kan kombinere vægtet afstemning med [anonym afstemning](/en/user_manual/polls/anonymous_voting) i de samme afstemningstyper. Når begge indstillinger er aktiveret, opsætter du afstemningen sådan:
 
@@ -72,14 +72,14 @@ Vælg **Administrer vælgere**, og vælg derefter vægten ud for en persons navn
 
 For navngivne afstemninger viser resultaterne almindelige totaler og vægtede totaler side om side:
 
-- Afstemninger af typen Forslag og Valg viser **Stemmer** og **Vægtede stemmer**.
-- Afstemninger af typen Score, Fordeling og Rangering viser **Points** og **Vægtede point**.
+- Afstemninger af typen Forslag og Flervalg viser **Stemmer** og **Vægtede stemmer**.
+- Afstemninger af typen Prikafstemning, Bedømmelsesafstemning og Rangering viser **Points** og **Vægtede point**.
 
 For anonyme vægtede afstemninger viser resultaterne kun de vægtede totaler og procenter, så antallet af vælgere pr. mulighed ikke kan kombineres med vægtede totaler for at identificere individuelle vælgere.
 
 Diagrammet viser det vægtede resultat. Vælg en kolonneoverskrift for at vise den kolonne i diagrammet i stedet. Alle, der kan se stemmerne, kan se hver vælgers stemmevægt.
 
-For afstemninger af typen Forslag og Valg viser **Ikke stemt** antallet af vælgere, der endnu ikke har stemt, under **Stemmer** og deres samlede stemmevægt under **Vægtede stemmer**. Disse kolonner og **% af stemmeberettiget stemmevægt** medtager personer, der ikke har stemt, i diagrammet. **% af afgivet stemmevægt** lader **Ikke stemt** stå tomt og udelader det fra diagrammet.
+For afstemninger af typen Forslag og Flervalg viser **Ikke stemt** antallet af vælgere, der endnu ikke har stemt, under **Stemmer** og deres samlede stemmevægt under **Vægtede stemmer**. Disse kolonner og **% af stemmeberettiget stemmevægt** medtager personer, der ikke har stemt, i diagrammet. **% af afgivet stemmevægt** lader **Ikke stemt** stå tomt og udelader det fra diagrammet.
 
 Stemmevægte gælder også for [kvorum](/en/user_manual/polls/quorum) og [krav til stemmeandel](/en/user_manual/polls/vote_share_requirements).
 

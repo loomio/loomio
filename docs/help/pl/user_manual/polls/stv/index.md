@@ -1,8 +1,8 @@
 ---
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -15,9 +15,9 @@ sections:
   share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
-  introduction: c6cc1c72a4c9a811
-  when-to-use-stv: b33bfa4105670126
-  creating-an-stv-election: d35c37df4a726d84
+  introduction: 57d4ffbd58106b66
+  when-to-use-stv: 20b7350ab299dc71
+  creating-an-stv-election: b1e65b33738ab61d
   number-of-seats: e4049b9145f40746
   counting-method: c421da40618d0ff7
   quota-type: ef123eb7c9e7eec9
@@ -29,27 +29,27 @@ generated:
   round-by-round-details: b355f6ce778fd283
   share-an-outcome: d5b63c92bb18c897
   exporting-ballots: f19f8d60a2068701
-title: Wybory STV
-title_source: cd3e1a4cdc2456a6
-title_generated: effa13479d4af3fe
+title: Wybory
+title_source: 4e5c805d417e4c1e
+title_generated: 9cbaa269b68b190f
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
 <!-- translation-section: introduction -->
 
-# Wybory STV
+# Wybory
 
-**Pojedynczy głos przechodni (STV)** to metoda głosowania oparta na rankingu, która służy do wyłaniania jednej lub kilku osób spośród kandydatów. W wyborach z kilkoma miejscami zapewnia proporcjonalną reprezentację, dzięki czemu wybrane osoby odzwierciedlają różnorodność poglądów głosujących. Przy jednym miejscu działa jak głosowanie z natychmiastową dogrywką.
+Ankieta **Wybory** w Loomio wykorzystuje **pojedynczy głos przechodni (STV)** — metodę głosowania opartą na rankingu, która służy do wyłaniania jednej lub kilku osób spośród kandydatów. W wyborach z kilkoma miejscami zapewnia proporcjonalną reprezentację, dzięki czemu wybrane osoby odzwierciedlają różnorodność poglądów głosujących. Przy jednym miejscu działa jak głosowanie z natychmiastową dogrywką.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Kiedy korzystać z STV
+## Kiedy korzystać z Wyborów
 
-Użyj wyborów STV, gdy chcesz:
+Użyj Wyborów, gdy chcesz:
 
 - Wybrać **komisję, zarząd lub zespół delegatów** spośród zgłoszonych kandydatów
 - Zapewnić **proporcjonalną reprezentację**, w której mniejszości mogą zdobyć liczbę miejsc proporcjonalną do swojego poparcia
@@ -60,13 +60,13 @@ Użyj wyborów STV, gdy chcesz:
 
 <!-- translation-section: creating-an-stv-election -->
 
-## Tworzenie wyborów STV
+## Tworzenie wyborów
 
-Tworząc ankietę, wybierz **Wybory STV** jako jej typ, a następnie dodaj kandydatów jako opcje ankiety. Możesz dostosować ankietę, ustawiając **liczbę miejsc**, **metodę liczenia głosów** i **typ kwoty**.
+Tworząc ankietę, wybierz **Wybory** jako jej typ, a następnie dodaj kandydatów jako opcje ankiety. Możesz dostosować wybory, ustawiając **liczbę miejsc**, **metodę liczenia głosów** i **typ kwoty**.
 
 W tym przykładzie All Hands Sailing Club wybiera troje członków komitetu na dwuletnią kadencję. Formularz opisuje tę rolę, wymienia pięcioro kandydatów i wykorzystuje szkockie STV z kwotą Droopa.
 
-![Formularz wyborów STV pokazujący trzy miejsca, szkockie STV, kwotę Droopa i pięcioro kandydatów](form.png)
+![Formularz Wyborów pokazujący trzy miejsca, szkockie STV, kwotę Droopa i pięcioro kandydatów](form.png)
 
 <!-- translation-section: number-of-seats -->
 

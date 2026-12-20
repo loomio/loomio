@@ -1,18 +1,18 @@
 ---
 title: 投票テンプレート
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   who-can-manage-templates: 2f0ab3bdaf9d093a
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
+  response-options: 23c2535aeeb6fe69
   duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
@@ -20,13 +20,13 @@ sections:
   configure-the-template: 3c475f5b34fb061d
   edit-a-default-template: 1b5ee9581264bcc9
 generated:
-  introduction: 340ca0b3853cd75d
+  introduction: d78280501378208b
   who-can-manage-templates: ca9ce236b6e42ea8
   create-a-poll-template: 4231b06a60e5dd40
   template-title-subtitle-and-help: 54d6c9a919de49b7
-  voting-method: a09300b8f89542b7
+  voting-method: 51b0509aa4ea7865
   example-title-details-and-tags: 555bddc190301689
-  response-options: 3ee5bf511729a9dc
+  response-options: f37e232e8d270cc1
   duration-and-settings: c5df5089cd996ee3
   manage-the-template-list: 7f00b45d34ec1c8e
   save-a-poll-as-a-template: 75acd8acfcc3bc3c
@@ -45,7 +45,7 @@ title_generated: 9112f2db22c72b79
 
 このページでは、グループで利用できるテンプレートを設定する方法や、独自の進め方に合わせてテンプレートを作成する方法を説明します。個別の投票に使うテンプレートを選ぶには、[提案](../proposals/)または[アンケート](../proposal_types/)を参照してください。意思決定のプロセス全体を進めるには、[決定を行う](/guides/making-decisions/)を参照してください。
 
-投票を開始するときは、**提案**または**アンケート**タブを選択し、グループで利用できるテンプレートを選びます。
+投票を開始するときは、**提案**または**アンケート**セクションからテンプレートを選びます。
 
 テンプレートによって、導入文、内容の例、選択肢、設定が入力されます。投票を開始する前に、決定の内容に合わせてこれらを確認し、編集してください。新しい投票を編集しても、テンプレートは変更されません。
 
@@ -98,12 +98,13 @@ title_generated: 9112f2db22c72b79
 参加者に何を表明してもらうかと、結果をどのように計算するかを選びます。
 
 - **提案**: あらかじめ定めた立場を選んで、提示された内容に回答します。
-- **選ぶ**: 1つ以上の選択肢を選びます。
-- **スコア**: すべての選択肢を尺度に沿って評価します。
-- **配分**: 限られた持ち点を配分します。
-- **ランク**: 選択肢を希望順に並べます。
+- **複数選択**: 1つ以上の選択肢を選びます。
 - **日程調整**: 都合のよい日時を示します。
-- **STV**: 複数の当選者を比例的に選ぶ選挙で、候補者を希望順に並べます。
+- **イベント出欠**: イベントの日程を決め、参加できる人を確認します。
+- **ドット投票**: 限られた持ち点を配分します。
+- **スコア投票**: すべての選択肢を尺度に沿って評価します。
+- **ランク投票**: 選択肢を希望順に並べます。
+- **選挙**: 単記移譲式（STV）選挙で候補者を希望順に並べます。
 
 投票方法を変更すると、テンプレートで利用できる項目と結果の計算方法が変わります。
 
@@ -117,7 +118,7 @@ title_generated: 9112f2db22c72b79
 
 ### 回答の選択肢
 
-提案や選択などの投票方法では、回答の選択肢を設定できます。選択肢の横にある鉛筆アイコンを選択すると、次の項目を編集できます。
+提案や複数選択などの投票方法では、回答の選択肢を設定できます。選択肢の横にある鉛筆アイコンを選択すると、次の項目を編集できます。
 
 - **選択肢名**: 回答を示す短いラベルです。
 - **アイコン**: 選択肢を視覚的に示す目印です。

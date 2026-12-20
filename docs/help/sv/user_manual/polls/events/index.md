@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 9b379c50d421d48d
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 566a5d3b78008094
+  introduction: fbdb91053e27dc35
   schedule: c413d8b91e6e8fb0
   attendance: b3ca0aac33b3d0d1
   changes: 2f26cf0b695b1061
-title: Händelser
-title_source: 8d14f6e72de8f18a
-title_generated: 0c4af93fbc22bd59
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: O.s.a. för händelse
+title_source: f9d5e50989eec0cc
+title_generated: 3ce4158ba72d7fef
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ translated:
 
 Använd en **Händelse** för att schemalägga en händelse och bekräfta vilka som kommer. Händelser har fullständig kalenderintegration: inbjudna får vanliga kalenderinbjudningar (`.ics`) och kan tacka ja, markera preliminärt eller tacka nej direkt i sin kalenderapp – eller svara i Loomio med **Kommer**, **Kanske** eller **Deltar inte**.
 
-Välj **Händelse** när du startar en omröstning, välj **Skapa händelse** i [grupp- eller översiktskalendern](/en/user_manual/groups/calendar), eller välj **Skapa händelse** på en [slutsats för en tidsomröstning](/en/user_manual/polls/meeting_polls#share-an-outcome). En tidsomröstning hittar den bästa tiden; en händelse ber personer att bekräfta sitt deltagande vid den valda tiden.
+Välj **O.s.a. för händelse** när du startar en omröstning, välj **Skapa händelse** i [grupp- eller översiktskalendern](/en/user_manual/groups/calendar), eller välj **Skapa händelse** på en [slutsats för en tidsomröstning](/en/user_manual/polls/meeting_polls#share-an-outcome). En tidsomröstning hittar den bästa tiden; en händelse ber personer att bekräfta sitt deltagande vid den valda tiden.
 
 <!-- translation-section: schedule -->
 

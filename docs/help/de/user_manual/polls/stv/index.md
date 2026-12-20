@@ -1,14 +1,14 @@
 ---
-title: STV-Wahlen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Wahl
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -21,9 +21,9 @@ sections:
   exporting-ballots: 582555dd13633bf0
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
-  introduction: 1796d4cc53987dc6
-  when-to-use-stv: 25b6b97630f4c71f
-  creating-an-stv-election: 763aeb811a31baa3
+  introduction: d7dae201e7c0d021
+  when-to-use-stv: 07745b80cb4b4531
+  creating-an-stv-election: 190f2528ad909888
   number-of-seats: 8a0edc4390ad4ad8
   counting-method: 93e9aa71254df7f2
   quota-type: 40cade293e4f407e
@@ -35,38 +35,38 @@ generated:
   round-by-round-details: 06e99ac5e0657ee4
   exporting-ballots: 422a14ecb67f3754
   share-an-outcome: b4028ac7f52dae31
-title_source: cd3e1a4cdc2456a6
-title_generated: d3db61f29b5753db
+title_source: 4e5c805d417e4c1e
+title_generated: a9985530aa4e7e54
 ---
 
 <!-- translation-section: introduction -->
 
-# STV-Wahlen
+# Wahl
 
-**Single Transferable Vote (STV)** ist eine Abstimmungsart mit Rangfolge, bei der eine oder mehrere Personen aus einem Kreis von Kandidierenden gewählt werden. Bei Wahlen mit mehreren zu wählenden Personen sorgt sie für eine proportionale Vertretung, sodass die gewählten Personen die Vielfalt der Ansichten unter den Abstimmenden widerspiegeln. Wenn nur eine Person gewählt wird, funktioniert sie als Wahl mit integrierter Stichwahl.
+Loomios Abstimmung **Wahl** verwendet **Single Transferable Vote (STV)**, eine Abstimmungsart mit Rangfolge, bei der eine oder mehrere Personen aus einem Kreis von Kandidierenden gewählt werden. Bei Wahlen mit mehreren zu wählenden Personen sorgt sie für eine proportionale Vertretung, sodass die gewählten Personen die Vielfalt der Ansichten unter den Abstimmenden widerspiegeln. Wenn nur eine Person gewählt wird, funktioniert sie als Wahl mit integrierter Stichwahl.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Wann du STV verwenden solltest
+## Wann du eine Wahl verwenden solltest
 
-Verwende eine STV-Wahl, wenn du:
+Verwende eine Wahl, wenn du:
 
 - einen **Ausschuss, einen Vorstand oder eine Gruppe von Delegierten** aus vorgeschlagenen Personen wählen möchtest
 - eine **proportionale Vertretung** sicherstellen möchtest, bei der Minderheiten Sitze entsprechend ihrer Unterstützung gewinnen können
 - **eine einzelne Person** mit integrierter Stichwahl wählen möchtest, bei der Stimmen für die Option mit den wenigsten Stimmen auf die nächsten Präferenzen der Abstimmenden übertragen werden, bis eine Option eine Mehrheit erreicht
 
 >[!NOTE]
->STV ist **nicht** dasselbe wie Loomios [Abstimmung zum Ordnen](/en/user_manual/polls/rank). Ordnen addiert die Punkte aller gewählten Optionen zu einer Gesamtrangfolge. STV verwendet Ausschlussrunden und Stimmenübertragungen und eignet sich sowohl für Wahlen mit einer als auch mit mehreren zu wählenden Personen.
+>STV ist **nicht** dasselbe wie Loomios [Rangfolge-Abstimmung](/en/user_manual/polls/rank). Die Rangfolge addiert die Punkte aller gewählten Optionen zu einer Gesamtrangfolge. STV verwendet Ausschlussrunden und Stimmenübertragungen und eignet sich sowohl für Wahlen mit einer als auch mit mehreren zu wählenden Personen.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## Eine STV-Wahl erstellen
+## Eine Wahl erstellen
 
-Wähle beim Starten einer Abstimmung **STV-Wahl** als Abstimmungstyp und füge die Kandidierenden als Optionen hinzu. Du kannst die Abstimmung anpassen, indem du die **Anzahl der Sitze**, die **Auszählungsmethode** und den **Quotentyp** festlegst.
+Wähle beim Starten einer Abstimmung **Wahl** als Abstimmungstyp und füge die Kandidierenden als Optionen hinzu. Du kannst die Wahl anpassen, indem du die **Anzahl der Sitze**, die **Auszählungsmethode** und den **Quotentyp** festlegst.
 
 In diesem Beispiel wählt All Hands Sailing Club drei Ausschussmitglieder für eine zweijährige Amtszeit. Das Formular beschreibt die Aufgabe, listet fünf Kandidierende auf und verwendet Scottish STV mit der Droop-Quote.
 
-![Das Formular für die STV-Wahl mit drei Sitzen, Scottish STV, Droop-Quote und fünf Kandidierenden](form.png)
+![Das Formular für die Wahl mit drei Sitzen, Scottish STV, Droop-Quote und fünf Kandidierenden](form.png)
 
 <!-- translation-section: number-of-seats -->
 

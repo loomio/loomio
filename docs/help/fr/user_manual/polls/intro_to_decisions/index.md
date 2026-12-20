@@ -1,6 +1,6 @@
 ---
 title: Propositions et sondages
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,7 +9,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -24,7 +24,7 @@ generated:
   introduction: 3c677d3d3da46165
   find-the-right-help: 469b6689dacb0ef9
   proposals: 9a9e3027c52cd7f5
-  polls: aaa4daa92aa85724
+  polls: 8fa0b1523504478c
   start-a-proposal-or-poll: 18e0fc338b53cb3a
   choose-whether-to-use-a-discussion: 542bbb79d75fa5f8
   in-a-discussion: 032413d9848f7cf0
@@ -77,14 +77,15 @@ Consultez [Propositions](../proposals/) pour les comparer.
 
 ## Sondages
 
-Utilisez un sondage lorsque les participants doivent choisir, noter, répartir des points, classer, indiquer leurs disponibilités ou voter à une élection :
+Utilisez un sondage lorsque les participants doivent choisir des options, indiquer leurs disponibilités, confirmer leur présence à un événement, répartir des points, noter des options, classer des préférences ou voter à une élection :
 
-- [Choisir](../choose/) identifie les options populaires ;
-- [Noter](../score/) évalue chaque option sur une échelle ;
-- [Répartir](../allocate/) distribue un nombre limité de points ;
-- [Classer](../rank/) établit un ordre de préférence global ;
-- [Sondage horaire](../meeting_polls/) identifie les disponibilités des personnes ; et
-- [Élection STV](../stv/) élit plusieurs candidats de manière proportionnelle.
+- [Choix multiple](../choose/) identifie les options populaires ;
+- [Sondage horaire](../meeting_polls/) identifie les disponibilités des personnes ;
+- [Réponse à un événement](../events/) planifie un événement et confirme qui participe ;
+- [Vote à points](../allocate/) répartit un nombre limité de points ;
+- [Sondage par notation](../score/) évalue chaque option sur une échelle ;
+- [Classement par préférence](../rank/) établit un ordre de préférence global ; et
+- [Élection](../stv/) élit un ou plusieurs gagnants à l'aide du vote unique transférable (STV).
 
 Consultez [Sondages](../proposal_types/) pour les comparer.
 

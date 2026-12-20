@@ -656,32 +656,32 @@ zh_TW:
       process_introduction: <p>透過單選或多選投票，找出最受歡迎的選項。</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#simple-poll">閱讀更多關於簡單投票的資訊</a>。</p>
       title: 我們的策略方向重點應該放在哪裡？
       details: <h3 id="what-is-this-poll-about"><strong>這次投票的內容是什麼？</strong></h3><p></p><h3 id="why-is-this-important"><strong>為什麼這很重要？</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>您要求人們做什麼？</strong></h3><p></p><p>選擇您喜歡的選項。</p>
-      process_introduction_v2: <p><strong>「選擇」功能</strong>可協助您找到最受歡迎的選項。參與者從清單中選擇—您可以設定他們可以選擇一個或多個選項。</p><p> <a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">閱讀更多關於「選擇」的資訊</a>。</p>
       process_subtitle_v2: 透過單選或多選投票來衡量受歡迎程度
+      process_introduction_v2: <p><strong>多重選擇</strong>可協助您找出最受歡迎的選項。參與者從清單中挑選，您可以設定要單選或多選。</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">閱讀更多關於多重選擇的資訊</a>。</p>
     score_poll:
       process_subtitle: 衡量每個選項的支持程度
       process_introduction: <p>使用分數投票，了解大家對各選項的意願、偏好或興趣。</p><p><span>參與者評估各選項，並沿著刻度移動滑桿給分。</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">閱讀更多關於分數投票的資訊</a>。</p>
       title: 評估我們組織中的決策方式
       details: <h3 id="what-is-this-poll-about"><strong>這次投票的內容是什麼？</strong></h3><p></p><h3 id="why-is-this-important"><strong>為什麼這很重要？</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>您要求人們做什麼？</strong></h3><p></p><p>選擇您喜歡的選項。</p>
       process_subtitle_v2: 衡量每項選擇的支持程度
-      process_introduction_v2: <p><strong>評分功能</strong>可以衡量群體對每個選項的支持程度。參與者透過滑動標尺為每個選項評分來評估，因此您不僅可以了解人們的偏好，還可以了解他們的偏好程度。</p><p> <a target="_blank" href="/docs/en/user_manual/polls/proposal_types#score-poll">閱讀更多關於評分投票的資訊</a>。</p>
       process_subtitle_v3: 請選民對每個選項的支持程度進行評分
+      process_introduction_v2: <p><strong>評分投票</strong>可讓您衡量群組對每個選項的支持程度。參與者透過滑桿為每個選項評分，您不僅能看出大家的偏好，還能了解支持的強度。</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#score-poll">進一步了解評分投票</a>。</p>
     dot_vote:
       process_subtitle: 分配預算點數以揭示優先事項
       process_introduction: <p>對於需要將有限資源分配給多個選項的團體來說，點投票非常有用。它超越了簡單的投票，幫助參與者認識到選擇選項時的限制。</p><p>每位參與者都會獲得一定數量的點數。具體數量由你決定。</p><p>他們將圓點放在自己喜歡的選項旁邊。參與者可以將所有圓點放在一個選項上，也可以分散放在多個選項上。</p><p>當參與者分配點數時，他們可能會超出點數預算限制，因此鼓勵他們仔細考慮如何花費點數。</p><p>點數最多的選項「獲勝」。結果表提供額外數據，助您分析結果。</p><ul><li><p> % 點數</p></li><li><p>積分</p></li><li><p>意思是</p></li><li><p>選民</p></li></ul><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#dot-vote">閱讀有關 Dot vote 的更多資訊</a>。</p>
       title: 選擇會議主題
       details: <h3 id="what-is-this-poll-about"><strong>這次投票的內容是什麼？</strong></h3><p></p><h3 id="why-is-this-important"><strong>為什麼這很重要？</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>您要求人們做什麼？</strong></h3><p></p><p>本次投票提供固定點數，可分配給您喜歡的選項。您可以將所有點數分配給一個選項，也可以分散分配。</p>
       process_subtitle_v2: 當需要權衡取捨時，要明確優先事項。
-      process_introduction_v2: <p><strong>「分配」功能</strong>可以幫助您了解團隊在權衡取捨時的優先事項。每位參與者都會獲得一定數量的點數，用於分配到各個選項上——他們可以全力投入一個選項，也可以將點數分散到多個選項中。由於點數有限，因此每一分的花費都真實地反映了優先順序。</p><p> <a target="_blank" href="/docs/en/user_manual/polls/proposal_types#dot-vote">閱讀更多關於分配的資訊</a>。</p>
-      process_subtitle_v3: 當需要權衡取捨時，要明確優先順序。也稱為點投票法。
+      process_subtitle_v3: 分配點數預算以呈現優先順序
+      process_introduction_v2: <p><strong>點投票</strong>有助於在需要取捨時了解群組的優先順序。每位參與者都會獲得一定的點數預算，可全數投給單一選項，或分配給多個選項。由於預算有限，投出的每一點都真實反映優先順序。</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#dot-vote">進一步了解點投票</a>。</p>
     ranked_choice:
       process_subtitle: 理解選項的有序偏好
       process_introduction: <p>排序選擇適用於選項較多或舉行選舉時。</p><p>投票者拖放選項，依偏好順序排列。</p><p>結果依排名顯示。</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#ranked-choice">閱讀更多關於排序選擇的資訊</a>。</p>
       title: 選舉董事進入治理委員會
       details: <h3 id="what-is-this-poll-about"><strong>這次投票的內容是什麼？</strong></h3><p></p><h3 id="why-is-this-important"><strong>為什麼這很重要？</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>您要求人們做什麼？</strong></h3><p></p><p>依照偏好排列選項來投票。  結果中排名第一的選項獲勝。</p>
       process_subtitle_v2: 找出該群體的偏好順序
-      process_introduction_v2: <p><strong>排名</strong>顯示了小組的偏好順序。參與者透過拖放選項來按偏好程度從高到低排序，結果顯示了總體排名。</p><p> <a target="_blank" href="/docs/en/user_manual/polls/proposal_types#ranked-choice">了解更多關於排名的資訊</a>。</p>
       process_subtitle_v3: 依偏好程度從高到低排序
+      process_introduction_v2: <p><strong>排序選擇</strong>能呈現群組的偏好順序。參與者拖放選項，依偏好從高到低排列，結果會顯示整體排名。</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#ranked-choice">閱讀更多關於排序選擇的資訊</a>。</p>
     time_poll:
       process_subtitle: 尋找人們何時有空見面
       process_introduction: <p>快速找出最適合會議或活動的時間。新增標題、詳細資訊，以及您所在時區的日期和時間選項。參與者會看到換算成各自時區的時間。</p><p>時間投票截止後，設定結論，填入最適合的時間及會議說明。Loomio 會寄送結論通知電子郵件，附上行事曆邀請，讓參與者加入行事曆。</p><p><a target="_blank" href="/docs/en/user_manual/polls/meeting_polls#time-poll">閱讀更多關於時間投票的資訊</a>。</p>
@@ -721,10 +721,10 @@ zh_TW:
       no_prompt: 為什麼不支持這項提議？
       outcome_statement: "<p>感謝您參與此多數投票。</p>"
     stv:
-      process_subtitle: 按比例選出多位得獎者。
-      process_introduction: <p>單記可轉移投票制（STV）是一種適用於多席次選舉的比例代表制投票方式。選民依偏好順序對候選人進行排序。達到規定得票數的候選人當選，剩餘或被淘汰的選票將轉入下一輪投票。</p><p>配置席位數、計票方式（蘇格蘭式或米克式）和配額類型（德魯普式或黑爾式）。結果會逐輪顯示選票轉移。</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">閱讀更多關於單記可轉移投票制（STV）選舉的資訊</a>。</p>
       title: 選舉委員會成員
       details: <h3 id="what-is-this-election-about"><strong>這次選舉的內容是什麼？</strong></h3><p></p><h3 id="how-many-seats"><strong>要選出多少席次？</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>候選人有哪些？</strong></h3><p></p><p>拖曳候選人，依照偏好排序來投票。排名第一的是您最喜歡的候選人。您可以自行決定要排列多少位候選人。</p>
+      process_subtitle: 使用單記可讓渡投票制（STV）選出一位或多位當選者
+      process_introduction: <p>STV（單記可讓渡投票制）是一種適用於複數當選選舉的比例代表制。投票者依偏好順序排列候選人。達到配額的候選人即當選，多餘票或遭淘汰候選人的選票會轉移給下一順位偏好。</p><p>可設定席次數、計票方式（Scottish 或 Meek）及配額類型（Droop 或 Hare）。結果會逐輪顯示選票的轉移明細。</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">進一步了解選舉</a>。</p>
   forward_mailer:
     bounce:
       subject: 您發送給 Loomio 的訊息未送達

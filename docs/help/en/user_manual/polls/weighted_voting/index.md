@@ -28,7 +28,7 @@ If your group uses weighted voting for a regular process, enable **Use weighted 
 
 ![The Use weighted voting setting in a poll](poll-setting.png)
 
-Weighted voting works with these poll types: [Proposal](/en/user_manual/polls/proposals), [Choose](/en/user_manual/polls/choose), [Score](/en/user_manual/polls/score), [Allocate](/en/user_manual/polls/allocate), and [Rank](/en/user_manual/polls/rank).
+Weighted voting works with these poll types: [Proposal](/en/user_manual/polls/proposals), [Multiple choice](/en/user_manual/polls/choose), [Dot vote](/en/user_manual/polls/allocate), [Rating poll](/en/user_manual/polls/score), and [Ranked choice](/en/user_manual/polls/rank).
 
 You can combine weighted voting with [anonymous voting](/en/user_manual/polls/anonymous_voting) in those same poll types. When both settings are enabled, set up the poll as follows:
 
@@ -49,14 +49,14 @@ Select **Manage voters**, then select the weight beside someone's name to change
 
 For named polls, results show plain totals and weighted totals side by side:
 
-- Proposal and Choose polls show **Votes** and **Weighted votes**.
-- Score, Allocate, and Rank polls show **Points** and **Weighted points**.
+- Proposal and Multiple choice polls show **Votes** and **Weighted votes**.
+- Dot vote, Rating poll, and Ranked choice polls show **Points** and **Weighted points**.
 
 For anonymous weighted polls, results show only the weighted totals and percentages, so per-option voter counts cannot be combined with weighted totals to identify individual voters.
 
 The chart displays the weighted result. Select a column heading to chart that column instead. Anyone who can see the votes can see each voter's weight.
 
-For Proposal and Choose polls, **Not voted** shows the remaining voter count under **Votes** and the remaining weight under **Weighted votes**. Those columns and **% of eligible vote weight** include people who have not voted in the chart. **% of vote weight cast** leaves **Not voted** blank and excludes it from the chart.
+For Proposal and Multiple choice polls, **Not voted** shows the remaining voter count under **Votes** and the remaining weight under **Weighted votes**. Those columns and **% of eligible vote weight** include people who have not voted in the chart. **% of vote weight cast** leaves **Not voted** blank and excludes it from the chart.
 
 Vote weights also apply to [quorum](/en/user_manual/polls/quorum) and [vote share requirements](/en/user_manual/polls/vote_share_requirements).
 

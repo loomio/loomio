@@ -1,43 +1,41 @@
 ---
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: bb1d57154f20f893
-  when-to-use-score: cc0459073ef853d9
+  introduction: 69f599e7f14f0e54
+  when-to-use-score: f02737b5f0247855
   example-score-possible-trial-locations: 6c4417e8f6a4870e
   set-up-the-poll: fe9c6c0463b9d29f
   vote: f58c449992509d43
   read-the-results: 91cb2da29885f274
   share-an-outcome: 4a0482dde1c622b3
-title: Score
-title_source: 38e5a46cbc5ad328
-title_generated: 38e5a46cbc5ad328
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Scoreafstemning
+title_source: 450f616716c0c7a5
+title_generated: 64da6cad9be502e2
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-needs_review:
-  when-to-use-score: use "Valg" instead of "Vælge" for "Choose"
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Score
+# Scoreafstemning
 
-Score måler, hvordan deltagerne vurderer hver mulighed på en fælles numerisk skala. I modsætning til Valg beder Score deltagerne om at vurdere alle muligheder og viser dermed både, hvad de foretrækker, og hvor stærkt de foretrækker det.
+En scoreafstemning måler, hvordan deltagerne vurderer hver mulighed med en score på en fælles numerisk skala. I modsætning til Flervalg beder den deltagerne om at tage stilling til alle muligheder og viser dermed både, hvad de foretrækker, og hvor stærkt de foretrækker det.
 
 <!-- translation-section: when-to-use-score -->
 
-## Hvornår skal du bruge Score
+## Hvornår skal du bruge en scoreafstemning
 
-Brug Score, når hver mulighed kan vurderes uafhængigt ud fra det samme spørgsmål. Det fungerer godt til at:
+Brug en scoreafstemning, når hver mulighed kan vurderes uafhængigt ud fra det samme spørgsmål. Det fungerer godt til at:
 
 - vurdere, hvor klar hver del af et projekt er;
 - vurdere vigtigheden af flere principper;
@@ -45,7 +43,7 @@ Brug Score, når hver mulighed kan vurderes uafhængigt ud fra det samme spørgs
 - vurdere ansøgninger om tilskud ud fra et fælles kriterium; eller
 - sammenligne, hvor egnede flere forslag er.
 
-Definer, hvad bunden og toppen af skalaen betyder, så alle fortolker tallene på samme måde. Brug [Valg](/en/user_manual/polls/choose/), når du kun har brug for at vælge muligheder, eller [Fordeling](/en/user_manual/polls/allocate/), når deltagerne skal prioritere inden for et begrænset budget.
+Definer, hvad bunden og toppen af skalaen betyder, så alle fortolker tallene på samme måde. Brug [Flervalg](/en/user_manual/polls/choose/), når du kun har brug for at vælge muligheder, eller [Prikafstemning](/en/user_manual/polls/allocate/), når deltagerne skal prioritere inden for et begrænset budget.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 

@@ -1,8 +1,8 @@
 ---
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -15,9 +15,9 @@ sections:
   share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
-  introduction: 8b1ae02ff84e555b
-  when-to-use-stv: 4f1c0e1659e9494a
-  creating-an-stv-election: b7352e185f85216c
+  introduction: 3bd58d8ae25ae4e1
+  when-to-use-stv: 83bdc6991c6e9b92
+  creating-an-stv-election: 3ae78732cce2d1c9
   number-of-seats: 881fb1f79cb3262e
   counting-method: 04d73f24153c8d92
   quota-type: 52e1939d99623730
@@ -29,44 +29,44 @@ generated:
   round-by-round-details: 6b9af3de9f68e650
   share-an-outcome: fb158d1462b0da40
   exporting-ballots: ea0f93179f5acf83
-title: 단기이양식 선거
-title_source: cd3e1a4cdc2456a6
-title_generated: 2ae8a42d74c65803
+title: 선거
+title_source: 4e5c805d417e4c1e
+title_generated: c091c2a2a2efa68e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
 <!-- translation-section: introduction -->
 
-# 단기이양식 선거
+# 선거
 
-**단기이양식 투표(STV)**는 여러 후보 중에서 한 명 이상의 당선자를 선출하는 순위 기반 투표 방식입니다. 여러 당선자를 선출하는 선거에서는 비례대표성을 제공하여 당선자가 투표자의 다양한 견해를 반영하도록 합니다. 한 명을 선출할 때는 즉석 결선 투표 방식으로 작동합니다.
+Loomio의 **선거** 투표는 여러 후보 중에서 한 명 이상의 당선자를 선출하는 순위 기반 투표 방식인 **단기이양식 투표(STV)**를 사용합니다. 여러 당선자를 선출하는 선거에서는 비례대표성을 제공하여 당선자가 투표자의 다양한 견해를 반영하도록 합니다. 한 명을 선출할 때는 즉석 결선 투표 방식으로 작동합니다.
 
 <!-- translation-section: when-to-use-stv -->
 
-## 단기이양식 선거를 사용하는 경우
+## 선거를 사용하는 경우
 
-다음과 같은 경우에 단기이양식 선거를 사용하세요.
+다음과 같은 경우에 선거를 사용하세요.
 
 - 추천된 후보 중에서 **위원회, 이사회 또는 대표단**을 선출할 때
 - 소수 집단도 지지 비율에 따라 의석을 확보할 수 있도록 **비례대표성**을 보장할 때
 - 최저 득표 선택지의 표를 투표자의 차순위 선택지로 이양하고, 한 선택지가 과반수를 얻을 때까지 이 과정을 반복하는 즉석 결선 투표로 **한 명의 당선자**를 선출할 때
 
 >[!NOTE]
->단기이양식 선거는 Loomio의 [순위 투표](/en/user_manual/polls/rank)와 **다릅니다**. 순위 투표는 모든 선택지의 점수를 합산하여 전체 선호 순위를 정합니다. 단기이양식 선거는 탈락 라운드와 표 이양을 사용하며, 한 명 또는 여러 명의 당선자를 선출하는 선거에 모두 사용할 수 있습니다.
+>STV는 Loomio의 [선호 순위 투표](/en/user_manual/polls/rank)와 **다릅니다**. 선호 순위 투표는 모든 선택지의 점수를 합산하여 전체 선호 순위를 정합니다. STV는 탈락 라운드와 표 이양을 사용하며, 한 명 또는 여러 명의 당선자를 선출하는 선거에 모두 사용할 수 있습니다.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## 단기이양식 선거 만들기
+## 선거 만들기
 
-투표를 시작할 때 투표 유형으로 **단기이양식 선거**를 선택한 다음 후보를 투표 선택지로 추가하세요. **의석 수**, **개표 방식**, **당선 기준표 유형**을 설정하여 투표를 조정할 수 있습니다.
+투표를 시작할 때 투표 유형으로 **선거**를 선택한 다음 후보를 투표 선택지로 추가하세요. **의석 수**, **개표 방식**, **당선 기준표 유형**을 설정하여 선거를 조정할 수 있습니다.
 
 이 예시에서 All Hands 세일링 클럽은 2년 임기의 위원회 멤버 세 명을 선출합니다. 양식에는 역할 설명과 후보 다섯 명이 표시되며, Droop 당선 기준표를 적용한 스코틀랜드식 STV를 사용합니다.
 
-![의석 세 개, 스코틀랜드식 STV, Droop 당선 기준표, 후보 다섯 명이 표시된 단기이양식 선거 양식](form.png)
+![의석 세 개, 스코틀랜드식 STV, Droop 당선 기준표, 후보 다섯 명이 표시된 선거 양식](form.png)
 
 <!-- translation-section: number-of-seats -->
 

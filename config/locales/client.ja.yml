@@ -208,14 +208,14 @@ ja:
     proposal: 提案
     count: オプトイン
     check: 意向確認
-    poll: アンケート
     dot_vote: ドット投票
     meeting: 時間投票
     ranked_choice: ランク投票
-    score: スコア投票
     question: 質問ラウンド
-    stv: STV選挙
     event: イベント
+    poll: 複数選択
+    stv: 選挙
+    score: スコア投票
   common:
     value: "%{value}"
     admin_menu: 管理者メニュー
@@ -2077,14 +2077,14 @@ ja:
     check_title: 意向確認
     poll_title: 投票
     meeting: ミーティング
-    score_title: スコア投票
     dot_vote_title: ドット投票
     meeting_title: 日程調整
     ranked_choice_title: ランク投票
     gradients_of_agreement_title: 一致の勾配
     majority_title: 過半数
-    stv_title: STV選挙
     event_title: イベント
+    score_title: スコア投票
+    stv_title: 選挙
   poll_option_form:
     edit_option: 選択肢を編集します
     option_name: 選択肢名
@@ -3039,21 +3039,22 @@ ja:
       question_hint: 提案に対する質問やコメントを募集する
       show_thumbs: 親指を立てる
       show_thumbs_hint: 投票者は親指を立てるか、下げるか、横向きにするか、手を上げるかを選択する
-      choose: 選ぶ
       simple_poll: 簡単なアンケート
       choose_hint: 有権者は最良の選択肢（または選択肢群）を選択する
-      score: スコア
       score_hint: 有権者はそれぞれの選択肢にスコアを割り当てる
-      allocate: 配分
       allocate_hint: 投票者が決められた数のポイントを選択肢に配分します
       ranked_choice: 順位付け選択
       ranked_choice_hint: 有権者は選択肢を最も好むものから最も好まないものの順に並べる
       time_poll: 日程調整
       time_poll_hint: 有権者はいつ会えるかを示す
-      rank: ランク
       time: 時間
-      stv: STV選挙
-      stv_hint: 単記移譲式投票方式で複数の当選者を比例配分で選出する
+      choose: 選択式
+      rank: ランク投票
+      score: スコア投票
+      allocate: ドット投票
+      stv: 選挙
+      stv_hint: 単記移譲式投票（STV）で1人以上の当選者を選出します
+      event_rsvp: イベント出欠
     process: プロセス
     process_name: テンプレートのタイトル
     process_name_hint: このテンプレートの名前は何ですか？ 例：役割のアドバイス、体温チェック、議事録の承認

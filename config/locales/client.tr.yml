@@ -209,14 +209,14 @@ tr:
     proposal: öneri
     count: katılım
     check: nabız yoklaması
-    poll: anket
     dot_vote: nokta oylaması
     meeting: zaman anketi
     ranked_choice: sıralı tercih
-    score: puanlama anketi
     question: soru turu
-    stv: STV seçimi
     event: etkinlik
+    poll: çoktan seçmeli
+    stv: seçim
+    score: puanlama anketi
   common:
     value: "%{value}"
     admin_menu: Yönetici menüsü
@@ -2078,14 +2078,14 @@ tr:
     check_title: Nabız yoklaması
     poll_title: Anket
     meeting: Toplantı
-    score_title: Puan anketi
     dot_vote_title: Nokta oylaması
     meeting_title: Zaman anketi
     ranked_choice_title: Sıralı tercih
     gradients_of_agreement_title: Anlaşmanın gradyanları
     majority_title: Çoğunluk
-    stv_title: STV Seçimi
     event_title: Etkinlik
+    score_title: Puanlama anketi
+    stv_title: Seçim
   poll_option_form:
     edit_option: Düzenleme seçeneği
     option_name: Seçenek adı
@@ -3037,21 +3037,22 @@ tr:
       question_hint: Teklifinizle ilgili soru ve yorumlarınızı davet edin
       show_thumbs: Başparmak oylaması
       show_thumbs_hint: Seçmenler başparmak yukarı, aşağı, yan veya el yukarıyı seçiyor
-      choose: Seçmek
       simple_poll: Basit anket
       choose_hint: Seçmenler en iyi seçeneği (veya seçenekleri) seçer
-      score: Puanla
       score_hint: Seçmenler her seçeneğe bir puan atar
-      allocate: Tahsis etmek
       allocate_hint: Seçmenler, seçenekler arasında puan bütçesi ayırırlar
       ranked_choice: Sıralı tercih
       ranked_choice_hint: Seçmenler seçenekleri en çok tercih edilenden en az tercih edilene doğru sıralarlar
       time_poll: Zaman anketi
       time_poll_hint: Seçmenler toplantıya ne zaman hazır olduklarını belirtirler
-      rank: Sırala
       time: Zaman
-      stv: STV Seçimi
-      stv_hint: Tek Devredilebilir Oy Sistemi kullanarak orantılı olarak birden fazla kazanan seçin.
+      choose: Çoktan seçmeli
+      rank: Sıralı tercih
+      score: Puanlama anketi
+      allocate: Nokta oylaması
+      stv: Seçim
+      stv_hint: Devredilebilir Tek Oy (STV) ile bir veya daha fazla kazanan seçin
+      event_rsvp: Etkinlik katılımı
     process: İşlem
     process_name: Şablon başlığı
     process_name_hint: Bu şablona ne ad veriyorsunuz? Örneğin; Rol tavsiyesi, Sıcaklık kontrolü, Tutanak onayı.

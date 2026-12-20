@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 19be70450f987ad7
   set-members-vote-weights: 07df86f2d8a3e6f0
-  use-weighted-voting-in-a-poll: 1a86adf283073183
-  results: 8be098950303e295
+  use-weighted-voting-in-a-poll: 023f1f4a883664f0
+  results: a0742c3d33500c27
 title: Svērtā balsošana
 title_source: 0b971991dfcacbab
 title_generated: 02ddbf03ff0d4ed8
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ Ja tava grupa regulāri izmanto svērto balsošanu kādā procesā, ieslēdz **I
 
 ![Iestatījums Izmantot svērto balsošanu aptaujā](poll-setting.png)
 
-Svērtā balsošana darbojas ar šiem aptauju veidiem: [Priekšlikums](/en/user_manual/polls/proposals), [Izvēle](/en/user_manual/polls/choose), [Vērtējums](/en/user_manual/polls/score), [Sadale](/en/user_manual/polls/allocate) un [Sarindošana](/en/user_manual/polls/rank).
+Svērtā balsošana darbojas ar šiem aptauju veidiem: [Priekšlikums](/en/user_manual/polls/proposals), [Vairāku variantu izvēle](/en/user_manual/polls/choose), [Punktu sadale](/en/user_manual/polls/allocate), [Vērtēšanas aptauja](/en/user_manual/polls/score) un [Sarindošana](/en/user_manual/polls/rank).
 
 Svērto balsošanu vari apvienot ar [anonīmo balsošanu](/en/user_manual/polls/anonymous_voting) tajos pašos aptauju veidos. Kad abi iestatījumi ir ieslēgti, iestati aptauju šādi:
 
@@ -70,14 +70,14 @@ Izvēlies **Pārvaldīt balsotājus** un pēc tam izvēlies svaru blakus kāda v
 
 Neanonīmās aptaujās rezultātos līdzās tiek rādītas parastās kopsummas un svērtās kopsummas:
 
-- Priekšlikuma un Izvēles aptaujās tiek rādītas **Balsis** un **Svērtās balsis**.
-- Vērtējuma, Sadales un Sarindošanas aptaujās tiek rādīti **Punkti** un **Svērtie punkti**.
+- Priekšlikuma un Vairāku variantu izvēles aptaujās tiek rādītas **Balsis** un **Svērtās balsis**.
+- Punktu sadales, Vērtēšanas un Sarindošanas aptaujās tiek rādīti **Punkti** un **Svērtie punkti**.
 
 Anonīmās svērtajās aptaujās rezultātos tiek rādītas tikai svērtās kopsummas un procenti, lai balsotāju skaitu par katru variantu nevarētu apvienot ar svērtajām kopsummām un tādējādi identificēt atsevišķus balsotājus.
 
 Diagrammā tiek attēloti svērtie rezultāti. Izvēlies citas kolonnas virsrakstu, lai diagrammā attēlotu to. Ikviens, kurš var redzēt balsis, var redzēt arī katra balsotāja svaru.
 
-Priekšlikuma un Izvēles aptaujās rinda **Nav balsojis** kolonnā **Balsis** rāda atlikušo balsotāju skaitu, bet kolonnā **Svērtās balsis** — atlikušo svaru. Šīs kolonnas un **% no balsstiesīgā balss svara** diagrammā iekļauj arī tos, kuri nav balsojuši. Kolonna **% no nodotā balss svara** atstāj rindu **Nav balsojis** tukšu un neiekļauj to diagrammā.
+Priekšlikuma un Vairāku variantu izvēles aptaujās rinda **Nav balsojis** kolonnā **Balsis** rāda atlikušo balsotāju skaitu, bet kolonnā **Svērtās balsis** — atlikušo svaru. Šīs kolonnas un **% no balsstiesīgā balss svara** diagrammā iekļauj arī tos, kuri nav balsojuši. Kolonna **% no nodotā balss svara** atstāj rindu **Nav balsojis** tukšu un neiekļauj to diagrammā.
 
 Balsu svari attiecas arī uz [kvorumu](/en/user_manual/polls/quorum) un [balsu īpatsvara prasībām](/en/user_manual/polls/vote_share_requirements).
 

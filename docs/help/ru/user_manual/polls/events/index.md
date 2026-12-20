@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 9b379c50d421d48d
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 49846f6be6fcf104
+  introduction: 2326a8718270d358
   schedule: a880869f45fabea2
   attendance: bb931cae3695d372
   changes: 891c42ba2180d83b
-title: События
-title_source: 8d14f6e72de8f18a
-title_generated: 210d9860bdff4211
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Подтверждение участия
+title_source: f9d5e50989eec0cc
+title_generated: 77fad3a6c24a14d9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ translated:
 
 Используйте **Событие**, чтобы запланировать мероприятие и подтвердить, кто придёт. События включают полноценную интеграцию с календарём: приглашённые получают стандартные календарные приглашения (`.ics`) и могут принять, отметить как предварительное или отклонить его прямо в своём приложении календаря — или ответить в Loomio вариантами **Пойду**, **Возможно** или **Не участвуют**.
 
-Выберите **Событие** при создании опроса, выберите **Создать событие** в [календаре группы или ленты](/en/user_manual/groups/calendar) или выберите **Создать событие** в [выводе опроса времени](/en/user_manual/polls/meeting_polls#share-an-outcome). Опрос времени помогает найти лучшее время, а Событие просит людей подтвердить участие в выбранное время.
+Выберите **Подтверждение участия** при создании опроса, выберите **Создать событие** в [календаре группы или ленты](/en/user_manual/groups/calendar) или выберите **Создать событие** в [выводе опроса времени](/en/user_manual/polls/meeting_polls#share-an-outcome). Опрос времени помогает найти лучшее время, а Событие просит людей подтвердить участие в выбранное время.
 
 <!-- translation-section: schedule -->
 

@@ -215,14 +215,14 @@ de:
     proposal: Vorschlag
     count: Opt-in
     check: Stimmungsbild
-    poll: Abstimmung
     dot_vote: Punktabstimmung
     meeting: Terminfindung
     ranked_choice: Prioritäten setzen
-    score: Bewertung
     question: Fragerunde
-    stv: STV-Wahl
     event: Termin
+    poll: Mehrfachauswahl
+    stv: Wahl
+    score: Bewertungsabstimmung
   common:
     value: "%{value}"
     admin_menu: Admin-Menü
@@ -2109,14 +2109,14 @@ de:
     check_title: Stimmungsbild
     poll_title: Abstimmung
     meeting: Treffen
-    score_title: Bewertung
     dot_vote_title: Punktabstimmung
     meeting_title: Terminfindung
     ranked_choice_title: Prioritätensetzung
     gradients_of_agreement_title: Übereinstimmungsgradienten
     majority_title: Mehrheitlich
-    stv_title: STV-Wahl
     event_title: Termin
+    score_title: Bewertungsabstimmung
+    stv_title: Wahl
   poll_option_form:
     edit_option: Option bearbeiten
     option_name: Optionsname
@@ -3075,21 +3075,22 @@ de:
       question_hint: Bitte um Fragen und Kommentare zu deinem Vorschlag
       show_thumbs: Daumen zeigen
       show_thumbs_hint: Die Abstimmenden wählen Daumen hoch, runter, zur Seite oder Hand hoch
-      choose: Wählen
       simple_poll: Einfache Abstimmung
       choose_hint: Die Abstimmenden wählen die beste Option (oder Optionen)
-      score: Bewerten
       score_hint: Die Abstimmenden vergeben für jede Option eine Punktzahl
-      allocate: Verteilen
       allocate_hint: Die Abstimmenden verteilen ein Punktebudget auf die Optionen
       ranked_choice: Rangfolge
       ranked_choice_hint: Die Abstimmenden ordnen die Optionen von der beliebtesten bis zur unbeliebtesten
       time_poll: Terminfindung
       time_poll_hint: Abstimmende geben an, wann sie für ein Treffen verfügbar sind
-      rank: Ordnen
       time: Zeit
-      stv: STV-Wahl
-      stv_hint: Mehrere Gewinner proportional mittels übertragbarer Einzelstimme wählen
+      choose: Mehrfachauswahl
+      rank: Rangfolge
+      score: Bewertungsabstimmung
+      allocate: Punktabstimmung
+      stv: Wahl
+      stv_hint: Wähle eine oder mehrere Personen per übertragbarer Einzelstimmgebung (STV)
+      event_rsvp: Termin-Rückmeldung
     process: Verfahren
     process_name: Vorlagentitel
     process_name_hint: Wie nennt man diese Vorlage? Z. B. Rollenberatung, Temperaturkontrolle, Protokollgenehmigung

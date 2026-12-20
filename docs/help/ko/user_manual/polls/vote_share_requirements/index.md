@@ -3,18 +3,18 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
+  detailed-example: 6d0ad050c296a5ae
   exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 0e355eb0c03ef900
   eligible-voters-and-votes-cast: e32033e0b0833deb
   different-vote-share-requirements: 55e8b32d921809a7
-  detailed-example: edf23399be153cbd
+  detailed-example: 963a4137489756fa
   exclude-from-votes-cast: 982703fb2d1ed474
 title: 득표율 요건
 title_source: a654891ca817844e
 title_generated: bf76eecf7222a9ec
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -77,14 +77,14 @@ translated:
 
 All Hands Sailing Club은 2026–27년 연회비를 일반 $165, 학생 및 경제적 어려움 대상 $75로 정하는 정관 개정안에 대해 투표하고 있습니다. 위원회 멤버 다섯 명에게 투표권이 있습니다.
 
-클럽의 정관에 따르면 투표권이 있는 투표자의 최소 75%가 동의해야 합니다. Ryan은 제안의 **동의** 선택지를 편집하여 득표율 요건을 활성화하고 **투표권이 있는 투표자의 75% 이상**으로 설정합니다.
+클럽의 정관에 따르면 **60% 정족수**(멤버 다섯 명 중 최소 세 명 투표)와 **투표한 표의 최소 75%** 동의가 필요합니다. Ryan은 제안의 **동의** 선택지를 편집하여 득표율 요건을 활성화하고 **투표한 표의 75% 이상**으로 설정합니다.
 
-![투표권이 있는 투표자와 투표한 표 선택기를 보여주며 투표권이 있는 투표자의 최소 75%를 요구하는 동의 선택지](./agree-vote-option.png)
+![투표한 표와 투표권이 있는 투표자 선택기를 보여주며 투표한 표의 최소 75%를 요구하는 동의 선택지](./agree-vote-option.png)
 
-Ryan은 정족수도 60%로 설정합니다. Ryan과 Jo가 동의에 투표합니다. 제출된 표는 모두 제안을 지지하지만, 투표권이 있는 투표자의 40%에 불과하므로 두 요건 모두 충족되지 않습니다.
+Ryan은 정족수도 60%로 설정합니다. Ryan과 Jo가 동의에 투표합니다. **동의**가 투표한 표의 100%에 도달하여 75% 득표율 요건은 충족하지만, 참여율이 40%에 불과하므로 60% 정족수는 아직 충족되지 않습니다.
 
-![다섯 명 중 두 명이 동의에 투표했으며 두 요건 모두 충족되지 않은 상태](./first-vote-breakdown.png)
+![다섯 명 중 두 명이 동의에 투표하여 75% 득표율 요건은 충족했지만 60% 정족수는 충족하지 못한 상태](./first-vote-breakdown.png)
 
-이후 Hannah와 Tessa는 동의에, Liam은 반대에 투표합니다. 다섯 명 모두 투표하여 정족수를 충족했고, 투표권이 있는 다섯 명 중 네 명이 동의했습니다. 동의 비율 80%가 득표율 요건인 75%를 초과하므로 두 요건 모두에 초록색 확인 표시가 나타납니다.
+이후 Hannah와 Tessa는 동의에, Liam은 반대에 투표합니다. 다섯 명 모두 투표했고(참여율 100%, 60% 정족수 충족), 투표한 다섯 표 중 네 표가 동의했으므로(80%, 75% 득표율 요건 초과) 두 요건 모두에 초록색 확인 표시가 나타납니다.
 
 ![다섯 명 모두 투표했으며 두 요건 모두 충족된 상태](./final-vote-breakdown.png)

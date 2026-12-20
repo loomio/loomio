@@ -1,8 +1,8 @@
 ---
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -15,9 +15,9 @@ sections:
   share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
-  introduction: 756df0c418deb518
-  when-to-use-stv: 2db2854069aed42a
-  creating-an-stv-election: 4fae6552c5e61265
+  introduction: 427f31fed7552b24
+  when-to-use-stv: 3c77df376dd17d9d
+  creating-an-stv-election: 8ad00c63b3e1bc49
   number-of-seats: 227723c2e3141af6
   counting-method: 5f65acb64509e34a
   quota-type: 451cac36af357823
@@ -29,27 +29,27 @@ generated:
   round-by-round-details: e8a38026a66718b5
   share-an-outcome: b0fe32dc7ddb52b4
   exporting-ballots: 50039d098d6f7db4
-title: STV-valg
-title_source: cd3e1a4cdc2456a6
-title_generated: 8fcdddc1e1837ee9
+title: Valg
+title_source: 4e5c805d417e4c1e
+title_generated: d0e504e5e106b98e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
 <!-- translation-section: introduction -->
 
-# STV-valg
+# Valg
 
-**Single Transferable Vote (STV)** er en afstemningsmetode med rangering til at vælge en eller flere vindere blandt flere kandidater. Ved valg med flere vindere giver metoden forholdsmæssig repræsentation, så de valgte kandidater afspejler de forskellige holdninger blandt vælgerne. Med én vinder fungerer den som et valg med øjeblikkelig omvalg.
+Loomios afstemningstype **Valg** bruger **Single Transferable Vote (STV)**, en afstemningsmetode med rangering til at vælge en eller flere vindere blandt flere kandidater. Ved valg med flere vindere giver metoden forholdsmæssig repræsentation, så de valgte kandidater afspejler de forskellige holdninger blandt vælgerne. Med én vinder fungerer den som et valg med øjeblikkelig omvalg.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Hvornår skal du bruge STV?
+## Hvornår skal du bruge Valg
 
-Brug et STV-valg, når du har brug for at:
+Brug Valg, når du har brug for at:
 
 - Vælge et **udvalg, en bestyrelse eller en gruppe delegerede** blandt opstillede kandidater
 - Sikre **forholdsmæssig repræsentation**, hvor mindretal kan vinde pladser i forhold til deres opbakning
@@ -60,13 +60,13 @@ Brug et STV-valg, når du har brug for at:
 
 <!-- translation-section: creating-an-stv-election -->
 
-## Opret et STV-valg
+## Opret et valg
 
-Når du starter en afstemning, skal du vælge **STV-valg** som afstemningstype og derefter tilføje kandidaterne som afstemningens muligheder. Du kan tilpasse afstemningen ved at indstille **antal pladser**, **optællingsmetode** og **kvotetype**.
+Når du starter en afstemning, skal du vælge **Valg** som afstemningstype og derefter tilføje kandidaterne som afstemningens muligheder. Du kan tilpasse valget ved at indstille **antal pladser**, **optællingsmetode** og **kvotetype**.
 
 I dette eksempel vælger All Hands Sailing Club tre udvalgsmedlemmer for en toårig periode. Formularen forklarer rollen, angiver fem kandidater og bruger skotsk STV med Droop-kvoten.
 
-![Formularen til STV-valg med tre pladser, skotsk STV, Droop-kvoten og fem kandidater](form.png)
+![Formularen til Valg med tre pladser, skotsk STV, Droop-kvoten og fem kandidater](form.png)
 
 <!-- translation-section: number-of-seats -->
 

@@ -1,28 +1,28 @@
 ---
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: a03f271d12433891
-  when-to-use-rank: c941f6c1da21e79f
+  when-to-use-rank: 1e0a8948c6fc779f
   example-rank-bottle-designs: 8a349d870ad4e30a
   set-up-the-poll: edbd3bd45a77153c
   vote: 62da62b50520ec44
   read-the-results: 77c2c17ca25ee1ea
   share-an-outcome: 35e95665299d159a
 title: Järjestamine
-title_source: a4130d7d2c3a137f
+title_source: 256dc1a57370350e
 title_generated: 81162f77e8f857cf
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Kasuta järjestamist, kui eelistusjärjekord on oluline ja soovid üht üldist j
 - varuvalikute leidmiseks esimese valiku kõrvale; või
 - pika nimekirja muutmiseks järjestatud lühinimekirjaks.
 
-Järjestamine kasutab punktidel põhinevat järjestust, mitte proportsionaalset esindatust. Mitme inimese valimiseks nii, et esindatud oleksid erinevad hääletajate grupid, kasuta [STV-valimisi](/en/user_manual/polls/stv/).
+Järjestamine kasutab punktidel põhinevat järjestust, mitte proportsionaalset esindatust. Ühe või mitme inimese valimiseks üksiku ülekantava hääle (STV) meetodil kasuta [valimisi](/en/user_manual/polls/stv/).
 
 <!-- translation-section: example-rank-bottle-designs -->
 

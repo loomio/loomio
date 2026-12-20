@@ -217,14 +217,14 @@ fr:
     proposal: Proposition
     count: inscription
     check: prise de température
-    poll: Sondage
     dot_vote: Vote à points
     meeting: Sondage horaire de réunion
     ranked_choice: 'Classement par préférence '
-    score: notation
     question: tour de questions
-    stv: Élection STV
     event: événement
+    poll: choix multiple
+    stv: élection
+    score: sondage par notation
   common:
     value: "%{value}"
     admin_menu: Menu administrateur
@@ -2120,14 +2120,14 @@ fr:
     check_title: Prise de température
     poll_title: Sondage
     meeting: Réunion
-    score_title: Notation
     dot_vote_title: Vote à points
     meeting_title: Sondage horaire de réunion
     ranked_choice_title: Classement par préférence
     gradients_of_agreement_title: Gradients d’accord
     majority_title: Majorité
-    stv_title: Élection STV
     event_title: Événement
+    score_title: Sondage par notation
+    stv_title: Élection
   poll_option_form:
     edit_option: Option Modifier
     option_name: Nom de l’option
@@ -3084,21 +3084,22 @@ fr:
       question_hint: Invitez des questions et des commentaires sur votre proposition
       show_thumbs: Montrer les pouces
       show_thumbs_hint: Les électeurs choisissent le pouce vers le haut, vers le bas, sur le côté ou la main levée
-      choose: Choisir
       simple_poll: Sondage simple
       choose_hint: Les électeurs choisissent la meilleure option (ou les meilleures options)
-      score: Score
       score_hint: Les électeurs attribuent un score à chaque option
-      allocate: Allouer
       allocate_hint: Les électeurs répartissent un budget de points entre les options
       ranked_choice: Classement par préférence
       ranked_choice_hint: Les électeurs classent les options par ordre décroissant de préférence.
       time_poll: Sondage horaire
       time_poll_hint: Les électeurs indiquent quand ils sont disponibles pour se réunir
-      rank: Classer
       time: Temps
-      stv: Élection STV
-      stv_hint: Élire plusieurs vainqueurs proportionnellement au moyen du vote unique transférable
+      choose: Choix multiple
+      rank: Classement par préférence
+      score: Sondage par notation
+      allocate: Vote à points
+      stv: Élection
+      stv_hint: Élisez un ou plusieurs candidats par vote unique transférable (VUT)
+      event_rsvp: Réponse à un événement
     process: Processus
     process_name: Titre du modèle
     process_name_hint: 'Comment appelle-t-on ce modèle ? Par exemple : « Conseils sur les rôles », « Vérification de la température », « Approbation du compte rendu ».'

@@ -3,18 +3,18 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
+  detailed-example: 6d0ad050c296a5ae
   exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 3bfc53466228dee6
   eligible-voters-and-votes-cast: 803c48d3c60399c6
   different-vote-share-requirements: b5f8be345b0b7cad
-  detailed-example: c8f7824757067654
+  detailed-example: ea307660c9db9f8f
   exclude-from-votes-cast: 1fc7a37a106063d0
 title: Wymagania dotyczące udziału głosów
 title_source: a654891ca817844e
 title_generated: 21ceb94db06b2a1c
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -77,14 +77,14 @@ Możesz też dodać wymagania do [szablonu ankiety](/en/user_manual/polls/poll_t
 
 All Hands Sailing Club głosuje nad wnioskiem statutowym dotyczącym ustalenia rocznych składek na lata 2026–27 w wysokości 165 $ (stawka standardowa) oraz 75 $ (stawka studencka i ulgowa). Pięciu członków komitetu jest uprawnionych do głosowania.
 
-Statut klubu wymaga poparcia co najmniej 75 procent uprawnionych głosujących. Ryan edytuje opcję **Zgoda** w propozycji, włącza wymaganie dotyczące udziału głosów i ustawia je na **Co najmniej 75% uprawnionych wyborców**.
+Statut klubu wymaga **60-procentowego kworum** (głosu co najmniej trzech z pięciu członków) oraz **co najmniej 75 procent oddanych głosów** poparcia. Ryan edytuje opcję **Zgoda** w propozycji, włącza wymaganie dotyczące udziału głosów i ustawia je na **Co najmniej 75% oddanych głosów**.
 
-![Opcja Zgadzam się wymagająca poparcia co najmniej 75 procent uprawnionych głosujących, z widocznym przełącznikiem Uprawnieni wyborcy i Oddane głosy](./agree-vote-option.png)
+![Opcja Zgadzam się wymagająca co najmniej 75 procent oddanych głosów, z widocznym przełącznikiem Oddane głosy i Uprawnieni wyborcy](./agree-vote-option.png)
 
-Ryan ustawia też kworum na 60 procent. Ryan i Jo oddają głosy „Zgadzam się”. Wszystkie przesłane głosy popierają propozycję, ale stanowią tylko 40 procent głosów uprawnionych głosujących, więc żadne z wymagań nie jest spełnione.
+Ryan ustawia też kworum na 60 procent. Ryan i Jo oddają głosy „Zgadzam się”. Opcja **Zgoda** osiąga 100 procent oddanych głosów — spełniając wymaganie 75 procent udziału głosów — ale frekwencja wynosi tylko 40 procent, więc 60-procentowe kworum nie zostało jeszcze osiągnięte.
 
-![Dwie z pięciu osób oddały głosy Zgadzam się i żadne z wymagań nie jest spełnione](./first-vote-breakdown.png)
+![Dwie z pięciu osób oddały głosy Zgadzam się, spełniając wymaganie 75 procent udziału głosów, ale nie osiągając 60-procentowego kworum](./first-vote-breakdown.png)
 
-Następnie Hannah i Tessa wybierają „Zgadzam się”, a Liam wybiera „Nie zgadzam się”. Wszystkie pięć osób oddaje głos, dzięki czemu kworum zostaje osiągnięte, a cztery z pięciu uprawnionych osób popierają propozycję. Poparcie na poziomie 80 procent przekracza wymagany udział głosów wynoszący 75 procent, więc przy obu wymaganiach pojawiają się zielone znaczniki wyboru.
+Następnie Hannah i Tessa wybierają „Zgadzam się”, a Liam wybiera „Nie zgadzam się”. Wszystkie pięć osób oddaje głos (100 procent frekwencji, co spełnia 60-procentowe kworum), a cztery z pięciu oddanych głosów popierają propozycję (80 procent, co przekracza wymagany udział głosów wynoszący 75 procent), więc przy obu wymaganiach pojawiają się zielone znaczniki wyboru.
 
 ![Wszystkie pięć osób oddało głos i oba wymagania są spełnione](./final-vote-breakdown.png)

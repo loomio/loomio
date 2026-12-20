@@ -211,14 +211,14 @@ hu:
     proposal: javaslat
     count: jelentkezés
     check: hangulatfelmérés
-    poll: szavazás
     dot_vote: pont-szavazás
     meeting: időpontszavazás
     ranked_choice: rangsorolás
-    score: pontozás
     question: kérdezési kör
-    stv: STV-választás
     event: esemény
+    poll: feleletválasztós
+    stv: választás
+    score: értékelő szavazás
   common:
     value: "%{value}"
     admin_menu: Admin menü
@@ -2089,14 +2089,14 @@ hu:
     check_title: Hangulatfelmérés
     poll_title: Szavazás
     meeting: Találkozó
-    score_title: Pontozás
     dot_vote_title: Pont szavazás
     meeting_title: Időpont választás
     ranked_choice_title: Sorrend választás
     gradients_of_agreement_title: Az egyetértés gradiensei
     majority_title: Többség
-    stv_title: STV választás
     event_title: Esemény
+    score_title: Értékelő szavazás
+    stv_title: Választás
   poll_option_form:
     edit_option: Szerkesztési lehetőség
     option_name: Opció neve
@@ -3051,21 +3051,22 @@ hu:
       question_hint: Kérjen kérdéseket és észrevételeket a javaslatával kapcsolatban
       show_thumbs: Hüvelykujj felmutatása
       show_thumbs_hint: A szavazók a hüvelykujjukat felfelé, lefelé, oldalra vagy a kéz felfelé állítását választhatják.
-      choose: Kiválasztás
       simple_poll: Egyszerű szavazás
       choose_hint: A szavazók a legjobb opciót (vagy opciókat) választják
-      score: Pontozás
       score_hint: A szavazók pontszámot rendelnek minden opcióhoz
-      allocate: Kiosztás
       allocate_hint: A szavazók pontokat osztanak szét a lehetőségek között.
       ranked_choice: Rangsorolt választás
       ranked_choice_hint: A választók a leginkább preferálttól a legkevésbé preferáltig rendezik a lehetőségeket
       time_poll: Időpontszavazás
       time_poll_hint: A választók jelzik, mikor tudnak találkozni
-      rank: Rangsorolás
       time: Idő
-      stv: STV választás
-      stv_hint: Több nyertest arányosan válasszon ki egyetlen átruházható szavazat alapján
+      choose: Feleletválasztós
+      rank: Rangsorolás
+      score: Értékelő szavazás
+      allocate: Pontszavazás
+      stv: Választás
+      stv_hint: Válassz egy vagy több nyertest egyetlen átruházható szavazattal (STV)
+      event_rsvp: Esemény visszajelzés
     process: Folyamat
     process_name: Sablon címe
     process_name_hint: 'Hogy hívják ezt a sablont? Pl.: Szerepköri tanácsadás, Hőmérséklet-ellenőrzés, Jegyzőkönyv jóváhagyása'

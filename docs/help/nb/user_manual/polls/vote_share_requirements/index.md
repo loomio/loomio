@@ -3,18 +3,18 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
+  detailed-example: 6d0ad050c296a5ae
   exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 2d559557ccb54d1d
   eligible-voters-and-votes-cast: eca766e70e059b97
   different-vote-share-requirements: '08f6bc890aa7e83b'
-  detailed-example: a4f46bad29c9712a
+  detailed-example: 2b37e4b3c1e4e21a
   exclude-from-votes-cast: 2af588e0bea219a2
 title: Krav til stemmeandel
 title_source: a654891ca817844e
 title_generated: 778ab67ce1681a57
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -77,14 +77,14 @@ Du kan også legge til krav i en [avstemningsmal](/en/user_manual/polls/poll_tem
 
 All Hands Sailing Club stemmer over et vedtektsforslag om å sette årskontingenten for 2026–27 til $165 ordinært og $75 for studenter og ved økonomiske vansker. Fem komitémedlemmer har stemmerett.
 
-Klubbens vedtekter krever at minst 75 prosent av de stemmeberettigede velgerne er enige. Ryan redigerer alternativet **Enig** i forslaget, aktiverer kravet til stemmeandel og setter det til **Minst 75 % av stemmeberettigede velgere**.
+Klubbens vedtekter krever et **kvorum på 60 prosent** (at minst tre av fem medlemmer stemmer) og at **minst 75 prosent av avgitte stemmer** er enige. Ryan redigerer alternativet **Enig** i forslaget, aktiverer kravet til stemmeandel og setter det til **Minst 75 % av avgitte stemmer**.
 
-![Alternativet Enig med krav om minst 75 prosent av de stemmeberettigede velgerne, som viser valget mellom Stemmeberettigede velgere og Avgitte stemmer](./agree-vote-option.png)
+![Alternativet Enig med krav om minst 75 prosent av avgitte stemmer, som viser valget mellom Avgitte stemmer og Stemmeberettigede velgere](./agree-vote-option.png)
 
-Ryan setter også et kvorum på 60 prosent. Ryan og Jo stemmer Enig. Alle avgitte stemmer støtter forslaget, men de utgjør bare 40 prosent av de stemmeberettigede velgerne, så ingen av kravene er oppfylt.
+Ryan setter også et kvorum på 60 prosent. Ryan og Jo stemmer Enig. **Enig** når 100 prosent av avgitte stemmer – som oppfyller kravet til stemmeandel på 75 prosent – men deltakelsen er bare 40 prosent, så kvorumet på 60 prosent er ennå ikke nådd.
 
-![To av fem personer har stemt Enig, og ingen av kravene er oppfylt](./first-vote-breakdown.png)
+![To av fem personer har stemt Enig, noe som oppfyller kravet til stemmeandel på 75 prosent, men ikke kvorumet på 60 prosent](./first-vote-breakdown.png)
 
-Hannah og Tessa stemmer deretter Enig, mens Liam stemmer Uenig. Alle fem har stemt, slik at kvorumet er nådd, og fire av fem stemmeberettigede velgere er enige. Enigheten på 80 prosent overstiger kravet til stemmeandel på 75 prosent, så begge kravene vises med grønne hakemerker.
+Hannah og Tessa stemmer deretter Enig, mens Liam stemmer Uenig. Alle fem har stemt (100 prosent deltakelse, noe som oppfyller kvorumet på 60 prosent), og fire av fem avgitte stemmer er enige (80 prosent, som overstiger kravet til stemmeandel på 75 prosent), så begge kravene vises med grønne hakemerker.
 
 ![Alle fem har stemt, og begge kravene er oppfylt](./final-vote-breakdown.png)

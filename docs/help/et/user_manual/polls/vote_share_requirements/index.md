@@ -3,18 +3,18 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
+  detailed-example: 6d0ad050c296a5ae
   exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 3d3d82176a5309af
   eligible-voters-and-votes-cast: 14f05cdae1221176
   different-vote-share-requirements: d64609757db444ce
-  detailed-example: 6600fcbe151d6fc8
+  detailed-example: 96775be540455f76
   exclude-from-votes-cast: d9ae1b10059d2c98
 title: Häälte osakaalu nõuded
 title_source: a654891ca817844e
 title_generated: e02f2971f81bc9a8
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -77,14 +77,14 @@ Nõudeid saad lisada ka [hääletuse mallile](/en/user_manual/polls/poll_templat
 
 All Hands Sailing Club hääletab põhikirja ettepaneku üle, millega määratakse 2026.–2027. aasta liikmemaksuks 165 $ tavaliikmele ja 75 $ üliõpilastele ning majanduslikes raskustes liikmetele. Viis komitee liiget on hääleõiguslikud.
 
-Klubi põhikiri nõuab, et vähemalt 75 protsenti hääleõiguslikest hääletajatest oleks nõus. Ryan muudab ettepaneku valikut **Nõus**, lubab selle häälte osakaalu nõude ja määrab selleks **Vähemalt 75% hääleõiguslikest hääletajatest**.
+Klubi põhikiri nõuab **60-protsendilist kvoorumit** (hääletab vähemalt kolm viiest liikmest) ja **vähemalt 75 protsenti antud häältest** nõusoleku poolt. Ryan muudab ettepaneku valikut **Nõus**, lubab selle häälte osakaalu nõude ja määrab selleks **Vähemalt 75% antud häältest**.
 
-![Valik Nõus, mis nõuab vähemalt 75 protsenti hääleõiguslikest hääletajatest ning näitab hääleõiguslike hääletajate ja antud häälte valijat](./agree-vote-option.png)
+![Valik Nõus, mis nõuab vähemalt 75 protsenti antud häältest ning näitab antud häälte ja hääleõiguslike hääletajate valijat](./agree-vote-option.png)
 
-Ryan määrab ka 60-protsendilise kvoorumi. Ryan ja Jo hääletavad nõusoleku poolt. Kõik esitatud hääled toetavad ettepanekut, kuid need moodustavad ainult 40 protsenti hääleõiguslikest hääletajatest, seega ei ole kumbki nõue täidetud.
+Ryan määrab ka 60-protsendilise kvoorumi. Ryan ja Jo hääletavad nõusoleku poolt. **Nõus** saavutab 100 protsenti antud häältest – täites 75-protsendilise häälte osakaalu nõude –, kuid osalus on ainult 40 protsenti, seega ei ole 60-protsendiline kvoorum veel täidetud.
 
-![Kaks viiest inimesest on hääletanud nõusoleku poolt ja kumbki nõue ei ole täidetud](./first-vote-breakdown.png)
+![Kaks viiest inimesest on hääletanud nõusoleku poolt, täites 75-protsendilise häälte osakaalu nõude, kuid mitte 60-protsendilist kvoorumit](./first-vote-breakdown.png)
 
-Seejärel on Hannah ja Tessa nõus, samal ajal kui Liam on vastu. Kõik viis inimest on hääletanud, saavutades kvoorumi, ja neli viiest hääleõiguslikust hääletajast on nõus. 80-protsendiline nõusolek ületab 75-protsendilise häälte osakaalu nõude, nii et mõlema nõude juures kuvatakse roheline linnuke.
+Seejärel on Hannah ja Tessa nõus, samal ajal kui Liam on vastu. Kõik viis inimest on hääletanud (100-protsendiline osalus, täites 60-protsendilise kvoorumi) ja neli viiest antud häälest on nõus (80 protsenti, ületades 75-protsendilise häälte osakaalu nõude), nii et mõlema nõude juures kuvatakse roheline linnuke.
 
 ![Kõik viis inimest on hääletanud ja mõlemad nõuded on täidetud](./final-vote-breakdown.png)

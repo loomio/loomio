@@ -1,14 +1,14 @@
 <!-- translation-section: introduction -->
 
-# Score
+# Rating poll
 
-Score measures how participants rate each option on a shared numeric scale. Unlike Choose, it asks people to respond to every option, showing both what people prefer and how strongly they prefer it.
+A Rating poll measures how participants rate each option with a score on a shared numeric scale. Unlike Multiple choice, it asks people to respond to every option, showing both what people prefer and how strongly they prefer it.
 
 <!-- translation-section: when-to-use-score -->
 
-## When to use Score
+## When to use a Rating poll
 
-Use Score when every option can be rated independently against the same question. It works well for:
+Use a Rating poll when every option can be rated independently against the same question. It works well for:
 
 - assessing how ready each part of a project is;
 - rating the importance of several principles;
@@ -16,7 +16,7 @@ Use Score when every option can be rated independently against the same question
 - evaluating grant applications against a common criterion; or
 - comparing the suitability of several proposals.
 
-Define what the bottom and top of the scale mean, so everyone interprets the numbers the same way. Use [Choose](/en/user_manual/polls/choose/) when you only need selections, or [Allocate](/en/user_manual/polls/allocate/) when participants must make trade-offs within a limited budget.
+Define what the bottom and top of the scale mean, so everyone interprets the numbers the same way. Use [Multiple choice](/en/user_manual/polls/choose/) when you only need selections, or [Dot vote](/en/user_manual/polls/allocate/) when participants must make trade-offs within a limited budget.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
@@ -30,7 +30,7 @@ All Hands Sailing Club is choosing a host venue for the Spring Inter-Club Regatt
 
 State one question that applies equally to every option. Add the items to be assessed, set the **Minimum score** and **Maximum score**, and explain the endpoints in the details. You can add an option meaning to clarify the scope of each item.
 
-![The Score poll form showing four venues and the minimum and maximum score range](form.png)
+![The Rating poll form showing four venues and the minimum and maximum score range](form.png)
 
 Choose a scale participants can apply consistently. A 0–5 scale is quick to use; a 0–10 scale allows finer distinctions. Use the shortest scale that fits your question—a wider range does not always give better results.
 
@@ -56,7 +56,7 @@ For each option, the results show:
 - **Mean**: the average score; and
 - **Voters**: how many people scored the option.
 
-![Score poll results showing total points, mean score, and voter count for each venue](results.png)
+![Rating poll results showing total points, mean score, and voter count for each venue](results.png)
 
 In this example, **Sheltered Inner Bay** has the highest mean at 8.5, followed by **Outer Harbour Course** at 7.5 and **East Point Marina** at 7, while **South Cove Beach** has the lowest mean at 5.25.
 

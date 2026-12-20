@@ -3,7 +3,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -18,7 +18,7 @@ generated:
   introduction: f4fae68f21aef868
   find-the-right-help: f193dd9d459e1dc5
   proposals: 79fb569a3589526c
-  polls: 9c6e2ad33f5174bf
+  polls: 75f67e923b7dffab
   start-a-proposal-or-poll: cfc5405ae5c42d46
   choose-whether-to-use-a-discussion: 46ecc0baa7f053e5
   in-a-discussion: be40b3bdd9fa4086
@@ -35,7 +35,7 @@ title_generated: 1086d64deae9c839
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ Skati [Priekšlikumi](../proposals/), lai tos salīdzinātu.
 
 ## Aptaujas
 
-Izmanto aptauju, kad dalībniekiem jāizvēlas, jāvērtē, jāsadala punkti, jāsarindo, jānorāda sava pieejamība vai jānodod balss vēlēšanās:
+Izmanto aptauju, kad dalībniekiem jāizvēlas varianti, jānorāda pieejamība, jāapstiprina dalība pasākumā, jāsadala punkti, jānovērtē varianti, jāsarindo prioritātes vai jānodod balss vēlēšanās:
 
-- [Izvēle](../choose/) noskaidro populārākos variantus;
-- [Vērtējums](../score/) novērtē katru variantu skalā;
-- [Sadale](../allocate/) sadala ierobežotu punktu budžetu;
-- [Sarindošana](../rank/) noskaidro kopējo prioritāšu secību;
-- [Laika aptauja](../meeting_polls/) noskaidro, kad cilvēki ir pieejami; un
-- [STV vēlēšanas](../stv/) proporcionāli ievēl vairākus uzvarētājus.
+- [Vairāku variantu izvēle](../choose/) noskaidro populārākos variantus;
+- [Laika aptauja](../meeting_polls/) noskaidro, kad cilvēki ir pieejami;
+- [Dalība pasākumā](../events/) ieplāno pasākumu un apstiprina, kuri ieradīsies;
+- [Punktu sadale](../allocate/) sadala ierobežotu punktu budžetu;
+- [Vērtēšanas aptauja](../score/) novērtē katru variantu skalā;
+- [Sarindošana](../rank/) noskaidro kopējo prioritāšu secību; un
+- [Vēlēšanas](../stv/) ievēl vienu vai vairākus uzvarētājus, izmantojot vienas nododamās balss sistēmu (STV).
 
 Skati [Aptaujas](../proposal_types/), lai tās salīdzinātu.
 

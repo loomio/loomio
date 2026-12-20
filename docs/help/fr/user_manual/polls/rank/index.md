@@ -1,41 +1,41 @@
 ---
-title: Classer
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Classement par préférence
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
-  introduction: 486dd5ba58df4852
-  when-to-use-rank: 264dcb4f11dde71e
+  introduction: ac397fe789c73355
+  when-to-use-rank: 031eb71478d6c40f
   example-rank-bottle-designs: 65e6902307874c77
-  set-up-the-poll: 3942bc8f488ec203
+  set-up-the-poll: faa78dc02f59021a
   vote: 617758bcfac2a8d3
-  read-the-results: 37cded46aa6c7479
+  read-the-results: f4514e9034ee5f8a
   share-an-outcome: 835d154402b4ce19
-title_source: a4130d7d2c3a137f
-title_generated: '08878e1e10d07b7b'
+title_source: 256dc1a57370350e
+title_generated: 60b74d4e083d9ae4
 ---
 
 <!-- translation-section: introduction -->
 
-# Classer
+# Classement par préférence
 
-Classer détermine l’ordre de préférence global du groupe. Les participants classent les options de la plus appréciée à la moins appréciée, et Loomio attribue davantage de points aux options les mieux classées.
+Le classement par préférence détermine l’ordre de préférence global du groupe. Les participants classent les options de la plus appréciée à la moins appréciée, et Loomio attribue davantage de points aux options les mieux classées.
 
 <!-- translation-section: when-to-use-rank -->
 
-## Quand utiliser Classer
+## Quand utiliser le classement par préférence
 
-Utilisez Classer lorsque l’ordre de préférence compte et que vous souhaitez obtenir un classement global. Cet outil convient pour :
+Utilisez le classement par préférence lorsque l’ordre de préférence compte et que vous souhaitez obtenir un classement global. Cet outil convient pour :
 
 - sélectionner une personne pour un poste ;
 - classer les projets d’un plan de travail ;
@@ -43,7 +43,7 @@ Utilisez Classer lorsque l’ordre de préférence compte et que vous souhaitez 
 - choisir des options de repli en plus d’un premier choix ; ou
 - réduire une longue liste à une sélection ordonnée.
 
-Classer établit un classement fondé sur les points, sans représentation proportionnelle. Pour élire plusieurs personnes tout en représentant différents groupes d’électeurs, utilisez une [élection STV](/en/user_manual/polls/stv/).
+Le classement par préférence établit un classement fondé sur les points, sans représentation proportionnelle. Pour élire une ou plusieurs personnes à l’aide du scrutin à vote unique transférable (STV), utilisez une [Élection](/en/user_manual/polls/stv/).
 
 <!-- translation-section: example-rank-bottle-designs -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Club demande aux entraîneurs et aux navigateurs de classer qu
 
 Précisez ce que le classement permettra de décider et ajoutez les options. Réglez le **Nombre de choix** pour définir combien d’options chaque personne peut classer. Par exemple, si les électeurs peuvent classer jusqu’à 3 options, leur premier choix reçoit 3 points, leur deuxième choix reçoit 2 points, leur troisième choix reçoit 1 point, et les options non classées reçoivent 0 point.
 
-![Le formulaire du sondage Classer affichant quatre classes de dériveurs d’entraînement et le nombre de choix](form.png)
+![Le formulaire du sondage de classement par préférence affichant quatre classes de dériveurs d’entraînement et le nombre de choix](form.png)
 
 Exigez que toutes les options soient classées lorsque vous avez besoin d’un classement complet. Autorisez un nombre de choix plus faible lorsque les participants ne disposent pas forcément des informations nécessaires pour tout classer. Présenter les options dans un ordre aléatoire permet d’éviter de donner un avantage aux options affichées en premier.
 
@@ -83,7 +83,7 @@ Les résultats regroupent tous les bulletins de vote dans un classement global f
 - **Moyenne** : sa moyenne de points par électeur ; et
 - **Votants** : le nombre de personnes qui l’ont classée.
 
-![Résultats du sondage Classer indiquant l’ordre du classement, le pourcentage de points, le total des points, la moyenne et le nombre de votants](results.png)
+![Résultats du sondage de classement par préférence indiquant l’ordre du classement, le pourcentage de points, le total des points, la moyenne et le nombre de votants](results.png)
 
 Dans cet exemple, **RS Feva** arrive en tête, suivi de **Optimist** et de **ILCA / Laser**. Le club peut d’abord s’orienter vers la classe arrivée en tête et conserver les autres comme options de repli dans l’ordre du classement.
 

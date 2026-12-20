@@ -235,14 +235,14 @@ zh_CN:
     proposal: 提议
     count: 报名
     check: 意见征询
-    poll: 投票
     dot_vote: 投票
     meeting: 时间投票
     ranked_choice: 排序选择
-    score: 评分投票
     question: 问答环节
-    stv: 单记可转移投票制选举
     event: 活动
+    poll: 多项选择
+    stv: 选举
+    score: 评分投票
   common:
     value: "%{value}"
     admin_menu: 管理员菜单
@@ -2194,14 +2194,14 @@ zh_CN:
     check_title: 意见征询
     poll_title: 投票
     meeting: 会议
-    score_title: 评分投票
     dot_vote_title: 请投票
     meeting_title: 时间投票
     ranked_choice_title: 排名选择
     gradients_of_agreement_title: 一致性梯度
     majority_title: 多数
-    stv_title: 单记可转移投票制选举
     event_title: 活动
+    score_title: 评分投票
+    stv_title: 选举
   poll_option_form:
     thumb_up: 点赞
     thumb_down: 差评
@@ -2695,21 +2695,22 @@ zh_CN:
       question_hint: 欢迎就您的提案提出问题和评论。
       show_thumbs: 竖起大拇指
       show_thumbs_hint: 投票者可以选择竖起大拇指、向下、侧放或举手
-      choose: 选择
       simple_poll: 简单投票
       choose_hint: 投票者选择最佳方案（或多个方案）。
-      score: 分数
       score_hint: 投票者给每个选项打分
-      allocate: 分配
       allocate_hint: 投票者在各个选项之间分配一定的分数预算。
       ranked_choice: 排名选择
       ranked_choice_hint: 投票者按喜好程度从高到低排列选项。
       time_poll: 时间投票
       time_poll_hint: 投票者需表明他们何时可以加入会议。
-      rank: 排名
       time: 时间
-      stv: 单记可转移投票制选举
-      stv_hint: 使用单记可转移投票制按比例选出多名获胜者
+      choose: 多项选择
+      rank: 排名选择
+      score: 评分投票
+      allocate: 点投票
+      stv: 选举
+      stv_hint: 使用单记可转移投票（STV）选出一位或多位当选者
+      event_rsvp: 活动回复
     process: 过程
     process_name: 模板标题
     process_name_hint: 这个模板叫什么？例如：角色建议、温度检查、会议纪要审批

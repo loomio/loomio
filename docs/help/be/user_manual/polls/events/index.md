@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 9b379c50d421d48d
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 511de66811e0cb22
+  introduction: 1ef7509fd1f334c7
   schedule: ef8bd06d47e3a432
   attendance: cec302bf914fd786
   changes: 82f661c037c4a845
-title: Падзеі
-title_source: 8d14f6e72de8f18a
-title_generated: 3510df3c1d2f6185
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Пацвярджэнне ўдзелу ў падзеі
+title_source: f9d5e50989eec0cc
+title_generated: 11f802c47f9e7b90
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ translated:
 
 Выкарыстоўвайце апытанне **Падзея**, каб запланаваць падзею і пацвердзіць, хто прыйдзе. Падзеі ўключаюць поўнафункцыянальную інтэграцыю з календаром: запрошаныя атрымліваюць стандартныя каляндарныя запрашэнні (`.ics`) і могуць прыняць іх, адзначыць як папярэднюю згоду або адмовіцца непасрэдна ў сваёй праграме календара — або адказаць у Loomio варыянтамі **Прыйду**, **Магчыма** ці **Не ўдзельнічаюць**.
 
-Абярыце **Падзея** пры стварэнні апытання, абярыце **Стварыць падзею** ў [календары групы або стужкі](/en/user_manual/groups/calendar) або націсніце **Стварыць падзею** ў [выснове апытання пра час](/en/user_manual/polls/meeting_polls#share-an-outcome). Апытанне пра час дапамагае знайсці найлепшы час, а Падзея просіць людзей пацвердзіць удзел у абраны час.
+Абярыце **Пацвярджэнне ўдзелу ў падзеі** пры стварэнні апытання, абярыце **Стварыць падзею** ў [календары групы або стужкі](/en/user_manual/groups/calendar) або абярыце **Стварыць падзею** ў [выснове апытання пра час](/en/user_manual/polls/meeting_polls#share-an-outcome). Апытанне пра час дапамагае знайсці найлепшы час, а Падзея просіць людзей пацвердзіць удзел у абраны час.
 
 <!-- translation-section: schedule -->
 

@@ -1,8 +1,8 @@
 ---
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -15,9 +15,9 @@ sections:
   share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
-  introduction: c299ac047a6dfd39
-  when-to-use-stv: 2c46417b2d424072
-  creating-an-stv-election: 13db0bab9a79c035
+  introduction: 5e4933b1b6b83fc9
+  when-to-use-stv: 70287599ca00d1f1
+  creating-an-stv-election: 71c4e374c48355bb
   number-of-seats: 549be8778b3a8e46
   counting-method: 512668a4f91674d9
   quota-type: 5147e97195362ca1
@@ -29,44 +29,44 @@ generated:
   round-by-round-details: 2258a1f7d14ee513
   share-an-outcome: 632b7a2a33ce3fac
   exporting-ballots: d6026ed8fe250fcf
-title: STV-valimised
-title_source: cd3e1a4cdc2456a6
-title_generated: 7cd722eff464c1e2
+title: Valimised
+title_source: 4e5c805d417e4c1e
+title_generated: 643a58b6793045cc
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
 <!-- translation-section: introduction -->
 
-# STV-valimised
+# Valimised
 
-**Üksiku ülekantava hääle meetod (STV)** on järjestamisel põhinev hääletusviis, millega valitakse kandidaatide seast üks või mitu võitjat. Mitme võitjaga valimistel tagab see proportsionaalse esindatuse, nii et valitud kandidaadid peegeldavad hääletajate vaadete mitmekesisust. Ühe võitja puhul toimib see kohese järelvalimisena (instant-runoff voting).
+Loomio **Valimised**-hääletus kasutab **üksiku ülekantava hääle meetodit (STV)**, mis on järjestamisel põhinev hääletusviis kandidaatide seast ühe või mitme võitja valimiseks. Mitme võitjaga valimistel tagab see proportsionaalse esindatuse, nii et valitud kandidaadid peegeldavad hääletajate vaadete mitmekesisust. Ühe võitja puhul toimib see kohese järelvalimisena (instant-runoff voting).
 
 <!-- translation-section: when-to-use-stv -->
 
-## Millal STV-d kasutada
+## Millal valimisi kasutada
 
-Kasuta STV-valimisi, kui pead:
+Kasuta valimisi, kui pead:
 
 - Valima nominentide seast **komisjoni, juhatuse või delegaatide koosseisu**
 - Tagama **proportsionaalse esindatuse**, kus vähemusrühmad saavad oma toetusele vastava arvu kohti
 - Valima **ühe võitja** kohese järelvalimisega, kus kõige vähem hääli saanud valiku hääled kantakse üle hääletajate järgmistele eelistustele, kuni üks valik saavutab enamuse
 
 >[!NOTE]
->STV ei ole **sama**, mis Loomio [Järjestamine-hääletus](/en/user_manual/polls/rank). Järjestamine liidab kõigi valikute punktid, et saada üldine eelistusjärjekord. STV kasutab väljalangemisvoore ja häälte ülekandmist ning sobib nii ühe kui ka mitme võitjaga valimisteks.
+>STV ei ole **sama**, mis Loomio [järjestamishääletus](/en/user_manual/polls/rank). Järjestamine liidab kõigi valikute punktid, et saada üldine eelistusjärjekord. STV kasutab väljalangemisvoore ja häälte ülekandmist ning sobib nii ühe kui ka mitme võitjaga valimisteks.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## STV-valimiste loomine
+## Valimiste loomine
 
-Hääletuse alustamisel vali hääletuse tüübiks **STV-valimised** ja lisa kandidaadid hääletuse valikutena. Saad hääletust kohandada, määrates **kohtade arvu**, **lugemismeetodi** ja **kvoodi tüübi**.
+Hääletuse alustamisel vali hääletuse tüübiks **Valimised** ja lisa kandidaadid hääletuse valikutena. Saad valimisi kohandada, määrates **kohtade arvu**, **lugemismeetodi** ja **kvoodi tüübi**.
 
 Selles näites valib All Hands Sailing Club kolm komisjoni liiget kaheaastaseks ametiajaks. Vorm selgitab rolli, loetleb viis kandidaati ning kasutab Šoti STV-d Droopi kvoodiga.
 
-![STV-valimiste vorm, mis näitab kolme kohta, Šoti STV-d, Droopi kvooti ja viit kandidaati](form.png)
+![Valimiste vorm, mis näitab kolme kohta, Šoti STV-d, Droopi kvooti ja viit kandidaati](form.png)
 
 <!-- translation-section: number-of-seats -->
 

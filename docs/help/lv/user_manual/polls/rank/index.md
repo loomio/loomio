@@ -1,28 +1,28 @@
 ---
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: d7bbd815b26de013
-  when-to-use-rank: 5be77d9e183e166f
+  when-to-use-rank: 87dbbe9cecb6715a
   example-rank-bottle-designs: 332d9dd593b9401f
   set-up-the-poll: f6aace34a64b971f
   vote: e7137cb44be2dc6c
   read-the-results: 5c196f8c798fc94f
   share-an-outcome: 1b565de276d73771
 title: Sarindošana
-title_source: a4130d7d2c3a137f
+title_source: 256dc1a57370350e
 title_generated: ccd2a2ec762a74c4
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Izmanto sarindošanu, ja priekšroku secība ir svarīga un tev nepieciešama vi
 - līdzās pirmajai izvēlei noteiktu arī rezerves variantus; vai
 - pārvērstu garu sarakstu sakārtotā īsajā sarakstā.
 
-Sarindošana izmanto punktos balstītu secību, nevis proporcionālu pārstāvniecību. Lai ievēlētu vairākus cilvēkus, pārstāvot dažādas balsotāju grupas, izmanto [STV vēlēšanas](/en/user_manual/polls/stv/).
+Sarindošana izmanto punktos balstītu secību, nevis proporcionālu pārstāvniecību. Lai ievēlētu vienu vai vairākus cilvēkus, izmantojot vienas nododamās balss sistēmu (STV), izmanto [vēlēšanas](/en/user_manual/polls/stv/).
 
 <!-- translation-section: example-rank-bottle-designs -->
 

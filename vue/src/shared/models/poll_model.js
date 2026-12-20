@@ -461,6 +461,9 @@ export default class PollModel extends BaseModel {
   }
 
   translatedPollTypeCaps() {
+    if (this.pollType === 'poll') {
+      return I18n.global.t('poll_common_form.voting_methods.choose');
+    }
     return I18n.global.t(`decision_tools_card.${this.pollType}_title`);
   }
 

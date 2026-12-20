@@ -242,14 +242,14 @@ et:
     proposal: ettepanek
     count: registreerumine
     check: meelsuskontroll
-    poll: hääletus
     dot_vote: punktide jagamine
     meeting: ajahääletus
     ranked_choice: järjestamine
-    stv: STV-valimised
-    score: hindamishääletus
     question: küsimuste voor
     event: sündmus
+    poll: valikvastustega hääletus
+    stv: valimised
+    score: hindamishääletus
   mention_notifications_count:
     nobody_will_be_notified: Kedagi ei teavitata
     one_person_will_be_notified: Teavitatakse 1 inimest
@@ -2471,14 +2471,14 @@ et:
     check_title: Meelsuskontroll
     poll_title: Hääletus
     meeting: Koosolek
-    score_title: Hindamishääletus
     dot_vote_title: Punktide jagamine
     meeting_title: Ajahääletus
     ranked_choice_title: Järjestamine
-    stv_title: STV-valimised
     majority_title: Enamus
     gradients_of_agreement_title: Nõustumise astmed
     event_title: Sündmus
+    score_title: Hindamishääletus
+    stv_title: Valimised
   poll_option_form:
     thumb_up: Pöial püsti
     thumb_down: Pöial alla
@@ -3018,21 +3018,22 @@ et:
       question_hint: Kutsu esitama küsimusi ja kommentaare oma ettepaneku kohta
       show_thumbs: Pöidlahääletus
       show_thumbs_hint: Hääletajad valivad pöial püsti, alla, külili või käsi püsti
-      choose: Valik
       simple_poll: Lihthääletus
       choose_hint: Hääletajad valivad parima valiku (või valikud)
-      score: Hindamine
       score_hint: Hääletajad annavad igale valikule hinde
-      allocate: Jagamine
       allocate_hint: Hääletajad jagavad punktid valikute vahel
-      rank: Järjestamine
       ranked_choice: Järjestamine
       ranked_choice_hint: Hääletajad järjestavad valikud kõige eelistatumast vähim eelistatuni
-      stv: STV-valimised
-      stv_hint: Vali mitu võitjat proportsionaalselt üksiku ülekantava hääle meetodil
       time: Aeg
       time_poll: Ajahääletus
       time_poll_hint: Hääletajad märgivad, millal nad saavad kohtuda
+      choose: Mitmikvalik
+      rank: Järjestamine
+      score: Hindamishääletus
+      allocate: Punktide jagamine
+      stv: Valimised
+      stv_hint: Vali üks või mitu võitjat üksiku ülekantava hääle meetodiga (STV)
+      event_rsvp: Sündmusele registreerumine
     process: Protsess
     process_name: Malli pealkiri
     process_name_hint: Kuidas seda malli nimetada? Nt Rollinõuanne, Meeleolu kontroll, Protokolli kinnitamine

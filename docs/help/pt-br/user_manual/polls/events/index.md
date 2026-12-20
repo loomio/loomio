@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 9b379c50d421d48d
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: be8fc970c7a82f0f
+  introduction: c1457d83769b3705
   schedule: 288ad41887bcfb17
   attendance: e8356d530cec7976
   changes: 662edf6256f298b3
-title: Eventos
-title_source: 8d14f6e72de8f18a
-title_generated: aef5bda4f67e1171
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Confirmação de presença
+title_source: f9d5e50989eec0cc
+title_generated: 2ab466fb05889625
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ translated:
 
 Use um **Evento** para agendar um evento e confirmar quem vai comparecer. Os Eventos incluem integração nativa com calendário: os convidados recebem convites de calendário padrão (`.ics`) e podem aceitar, marcar como provisório ou recusar diretamente pelo aplicativo de calendário — ou responder no Loomio com **Vai**, **Talvez** ou **Não vai**.
 
-Escolha **Evento** ao iniciar uma enquete, escolha **Criar evento** no [calendário do grupo ou do painel](/en/user_manual/groups/calendar) ou escolha **Criar um evento** na [conclusão de uma enquete de horário](/en/user_manual/polls/meeting_polls#share-an-outcome). Uma enquete de horário encontra o melhor horário; um Evento pede às pessoas que confirmem presença no horário escolhido.
+Escolha **Confirmação de presença** ao iniciar uma enquete, escolha **Criar evento** no [calendário do grupo ou do painel](/en/user_manual/groups/calendar) ou escolha **Criar um evento** na [conclusão de uma enquete de horário](/en/user_manual/polls/meeting_polls#share-an-outcome). Uma enquete de horário encontra o melhor horário; um Evento pede às pessoas que confirmem presença no horário escolhido.
 
 <!-- translation-section: schedule -->
 

@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: b77ab2912141b84a
   set-members-vote-weights: e3bf3ea70ce0c177
-  use-weighted-voting-in-a-poll: e483ccf58a9daee0
-  results: 2367e6aaa9642898
+  use-weighted-voting-in-a-poll: 62c585bc27c5c5a8
+  results: 77ce881ddd1c1bc6
 title: Viktad röstning
 title_source: 0b971991dfcacbab
 title_generated: 5403629e85828c8e
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -51,7 +51,7 @@ Om din grupp använder viktad röstning i en återkommande process kan du aktive
 
 ![Inställningen Använd viktad röstning i en omröstning](poll-setting.png)
 
-Viktad röstning fungerar med dessa omröstningstyper: [Förslag](/en/user_manual/polls/proposals), [Val](/en/user_manual/polls/choose), [Poäng](/en/user_manual/polls/score), [Fördelning](/en/user_manual/polls/allocate) och [Rangordning](/en/user_manual/polls/rank).
+Viktad röstning fungerar med dessa omröstningstyper: [Förslag](/en/user_manual/polls/proposals), [Flerval](/en/user_manual/polls/choose), [Prickomröstning](/en/user_manual/polls/allocate), [Betygsomröstning](/en/user_manual/polls/score) och [Rangordning](/en/user_manual/polls/rank).
 
 Du kan kombinera viktad röstning med [anonym röstning](/en/user_manual/polls/anonymous_voting) i samma omröstningstyper. När båda inställningarna är aktiverade ställer du in omröstningen så här:
 
@@ -72,14 +72,14 @@ Välj **Hantera väljare** och sedan röstvikten bredvid någons namn för att �
 
 För namngivna omröstningar visar resultaten oviktade och viktade totalsummor sida vid sida:
 
-- Omröstningar av typerna Förslag och Val visar **Röster** och **Viktade röster**.
-- Omröstningar av typerna Poäng, Fördelning och Rangordning visar **Poäng** och **Viktade poäng**.
+- Omröstningar av typerna Förslag och Flerval visar **Röster** och **Viktade röster**.
+- Omröstningar av typerna Prickomröstning, Betygsomröstning och Rangordning visar **Poäng** och **Viktade poäng**.
 
 För anonyma viktade omröstningar visar resultaten endast de viktade totalsummorna och procentsatserna, så att antalet väljare per alternativ inte kan kombineras med de viktade totalsummorna för att identifiera enskilda väljare.
 
 Diagrammet visar det viktade resultatet. Välj en kolumnrubrik för att visa den kolumnen i diagrammet i stället. Alla som kan se rösterna kan se varje väljares röstvikt.
 
-För omröstningar av typerna Förslag och Val visar **Röstade inte** antalet väljare som inte har röstat under **Röster** och deras sammanlagda röstvikt under **Viktade röster**. Dessa kolumner och **% av de röstberättigades röstvikt** inkluderar personer som inte har röstat i diagrammet. **% av den avgivna röstvikten** lämnar **Röstade inte** tomt och utesluter det från diagrammet.
+För omröstningar av typerna Förslag och Flerval visar **Röstade inte** antalet väljare som inte har röstat under **Röster** och deras sammanlagda röstvikt under **Viktade röster**. Dessa kolumner och **% av de röstberättigades röstvikt** inkluderar personer som inte har röstat i diagrammet. **% av den avgivna röstvikten** lämnar **Röstade inte** tomt och utesluter det från diagrammet.
 
 Röstvikter gäller även för [kvorum](/en/user_manual/polls/quorum) och [krav på röstandel](/en/user_manual/polls/vote_share_requirements).
 

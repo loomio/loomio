@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -21,12 +21,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 15b1f0647af85485
+  introduction: ea19e382cbc3f2e9
   add-content: df03fbc394709786
   voting-options: 1ff9eaac73b5ab58
   edit-voting-options: bb69c2ef8183217c
@@ -47,9 +47,9 @@ generated:
   poll-settings: c040159a3bb7e68a
   weighted-voting: 023fc5a5c187c6ec
   quorum: f3e0601765fb4100
-  shuffle-options: 400cc569c5592f8b
-  step-2-voters: cf32f242bf823253
-  step-3-open-and-close: 03eae50aa841ef57
+  shuffle-options: 5240e56c41dead8c
+  step-2-voters: 9eab12f2ba3120ab
+  step-3-open-and-close: cf69fa1a61c75c70
   open-change-closing-time-close-and-reopen: 64b30ed69b66a1e7
 title: Inställningar
 title_source: 74a883a037bc227f
@@ -59,7 +59,7 @@ translated:
   'on': '2026-12-21'
 needs_review:
   quorum: use "kvorum" instead of "quorum" for "quorum"
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -67,7 +67,13 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Inställningar för förslag och omröstningar
 
-Att skapa ett förslag eller en omröstning sker i tre steg: **1. Detaljer**, **2. Väljare** och **3. Öppna och stäng**. Ingenting sparas eller skickas förrän du har slutfört steg 3, så du kan gå fram och tillbaka fritt medan du ställer in din omröstning.
+Att skapa ett förslag eller en omröstning sker i tre steg:
+
+1. **Detaljer** – titel, detaljer, röstningsalternativ och omröstningsinställningar.
+2. **Väljare** – vem som kan rösta.
+3. **Öppna och stäng** – när omröstningen öppnar och stänger samt om väljarna ska få notiser.
+
+Ingenting sparas eller skickas förrän du har slutfört steg 3, så du kan gå fram och tillbaka fritt medan du ställer in din omröstning.
 
 När en omröstning har sparats kan trådadministratörer öppna dess detaljer igen, hantera väljare eller justera schemat för öppning och stängning från omröstningskortet.
 
@@ -176,7 +182,7 @@ Dölj omröstningens resultat så att personer kan rösta utan att se hur andra 
 
 #### Blanda alternativ
 
-Välj **Visa alternativ i slumpmässig ordning** (tillgängligt för omröstningarna Val, Poäng, Fördelning, Rangordning och STV) för att minska ordningseffekter.
+Välj **Visa alternativ i slumpmässig ordning** (tillgängligt för omröstningarna Flerval, Prickomröstning, Betygsomröstning, Rangordning och Val) för att minska ordningseffekter.
 
 <!-- translation-section: vote-reason -->
 
@@ -204,6 +210,8 @@ När dina detaljer och inställningar är klara väljer du **Nästa: Väljare**.
 
 Välj vem som ska få en röst. Fältet **Hitta eller bjud in väljare** är förifyllt med mallens standardmålgrupp för väljare – **Alla i gruppen** (eller **Alla i tråden** i en direkt tråd), **Delegater** eller tomt för **Endast valda personer**.
 
+![Steg 2 i att skapa en omröstning som visar steget Väljare med All Hands Sailing Club valt](proposal_voters.png)
+
 Du kan justera målgrupper, expandera en grupp för att ta bort enskilda personer eller lägga till personer med namn eller e-postadress. När omröstningens egen grupp eller tråd är vald är **Ge även röster till personer som går med i denna grupp senare** (eller **i denna tråd senare**) ikryssad som standard; avmarkera den om du vill ha en fast röstlängd.
 
 Se [Hantera väljare](/en/user_manual/polls/manage_voters) för fullständig information om att välja målgrupper, bjuda in gäster och justera individuella röstvikter.
@@ -219,7 +227,7 @@ Välj **Nästa: Öppna och stäng** när du är redo att ställa in tider och no
 
 Bestäm när omröstningen öppnar, när den stänger och om väljarna ska få notiser.
 
-![Dialogrutan Öppna och stäng som visar öppningsalternativ, slutdatum och tid samt notisinställningar](proposal_open_and_close.png)
+![Steg 3 i att skapa en omröstning som visar tids- och notisinställningarna för Öppna och stäng](proposal_open_and_close.png)
 
 - **När öppnar omröstningen?**
   - **Öppna röstningen nu:** Sparar omröstningen och öppnar röstningen direkt.

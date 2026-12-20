@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -21,12 +21,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 4aa9c3ea04f66223
+  introduction: adceb0d952840f64
   add-content: 91b12ddaaa55a457
   voting-options: fe953a03bf4186a2
   edit-voting-options: 13bd7efc4e8a856c
@@ -47,9 +47,9 @@ generated:
   poll-settings: dc9bbbad95dc5b01
   weighted-voting: 347b2eaa50799edb
   quorum: 86aedb74264ccbb7
-  shuffle-options: 2cbb6e9dada00258
-  step-2-voters: c1f8d39f9b818427
-  step-3-open-and-close: cc91e89a042c5c50
+  shuffle-options: 6cf7d32b36213d5b
+  step-2-voters: 93565d47ad8b88c4
+  step-3-open-and-close: 70cc33914749f519
   open-change-closing-time-close-and-reopen: 7ac7ad8f4bcd0c52
 title: Seaded
 title_source: 74a883a037bc227f
@@ -57,7 +57,7 @@ title_generated: 2c87d10e4889a9bb
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -65,7 +65,13 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Ettepaneku ja hääletuse seaded
 
-Ettepaneku või hääletuse loomine toimub kolmes etapis: **1. Üksikasjad**, **2. Hääletajad** ja **3. Avamine ja sulgemine**. Midagi ei salvestata ega saadeta enne, kui oled 3. etapi lõpetanud, seega saad hääletuse seadistamisel vabalt edasi ja tagasi liikuda.
+Ettepaneku või hääletuse loomine toimub kolmes sammus:
+
+1. **Üksikasjad** — pealkiri, üksikasjad, hääletusvalikud ja hääletuse seaded.
+2. **Hääletajad** — kes saavad hääletada.
+3. **Avamine ja sulgemine** — millal hääletamine avaneb ja sulgub ning kas hääletajaid teavitatakse.
+
+Midagi ei salvestata ega saadeta enne, kui oled 3. sammu lõpetanud, seega saad hääletuse seadistamisel vabalt edasi ja tagasi liikuda.
 
 Pärast hääletuse salvestamist saavad lõime administraatorid hääletuse kaardilt uuesti avada selle üksikasjad, hallata hääletajaid või muuta selle avamis- ja sulgemisgraafikut.
 
@@ -174,7 +180,7 @@ Peida hääletuse tulemused, et inimesed saaksid hääletada nägemata, kuidas t
 
 #### Valikute segamine
 
-Vali **Näita valikuid juhuslikus järjekorras** (saadaval Valiku, Hindamise, Jagamise, Järjestamise ja STV hääletustes), et vähendada järjekorrast tulenevat kallutatust.
+Vali **Näita valikuid juhuslikus järjekorras** (saadaval mitmikvaliku, punktide jagamise, hindamishääletuse, järjestamise ja valimishääletuse puhul), et vähendada järjekorrast tulenevat kallutatust.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Kui üksikasjad ja seaded on valmis, vali **Edasi: Hääletajad**.
 
 Vali, kes saavad hääle. Väli **Otsi või kutsu hääletajaid** on eeltäidetud malli vaikimisi hääletajate sihtrühmaga – **Kõik grupis** (või **Kõik lõimes** otselõimes), **Delegaadid** või tühi valiku **Ainult valitud inimesed** korral.
 
+![Hääletuse loomise 2. samm, mis näitab sammu Hääletajad, kus on valitud All Hands Sailing Club](proposal_voters.png)
+
 Saad sihtrühmi kohandada, grupi üksikisikute eemaldamiseks laiendada või inimesi nime või e-posti aadressi järgi lisada. Kui valitud on hääletuse enda grupp või lõim, on valik **Anna hääl ka neile, kes liituvad selle grupiga hiljem** (või **selle lõimega hiljem**) vaikimisi märgitud; eemalda märge, kui soovid fikseeritud hääletajate nimekirja.
 
 Vaata jaotist [Hääletajate haldamine](/en/user_manual/polls/manage_voters), et saada üksikasjalikku teavet sihtrühmade valimise, külaliste kutsumise ja individuaalsete hääle kaalude kohandamise kohta.
@@ -217,7 +225,7 @@ Kui oled valmis määrama ajastuse ja teavitused, vali **Edasi: Avamine ja sulge
 
 Otsusta, millal hääletamine avaneb, millal see sulgub ja kas hääletajaid teavitatakse.
 
-![Avamise ja sulgemise dialoog, mis näitab avamisvalikuid, lõppkuupäeva ja -aega ning teavituste seadeid](proposal_open_and_close.png)
+![Hääletuse loomise 3. samm, mis näitab avamise ja sulgemise ajastuse ning teavituste seadeid](proposal_open_and_close.png)
 
 - **Millal hääletamine avaneb?**
   - **Ava hääletamine kohe:** Salvestab hääletuse ja avab hääletamise kohe.

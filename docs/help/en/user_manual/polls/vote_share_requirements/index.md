@@ -54,14 +54,14 @@ You can also add requirements to a [poll template](/en/user_manual/polls/poll_te
 
 All Hands Sailing Club is voting on a bylaw motion to set 2026–27 annual dues at $165 standard and $75 student and hardship. Five committee members are eligible to vote.
 
-The club's bylaws require at least 75 percent of eligible voters to agree. Ryan edits the proposal's **Agree** option, enables its vote share requirement, and sets it to **At least 75% of Eligible voters**.
+The club's bylaws require a **60 percent quorum** (at least three of five members voting) and **at least 75 percent of votes cast** in agreement. Ryan edits the proposal's **Agree** option, enables its vote share requirement, and sets it to **At least 75% of Votes cast**.
 
-![The Agree option requiring at least 75 percent of eligible voters, showing the Eligible voters and Votes cast selector](./agree-vote-option.png)
+![The Agree option requiring at least 75 percent of votes cast, showing the Votes cast and Eligible voters selector](./agree-vote-option.png)
 
-Ryan also sets a 60 percent quorum. Ryan and Jo vote in agreement. All submitted votes support the proposal, but they represent only 40 percent of eligible voters, so neither requirement is reached.
+Ryan also sets a 60 percent quorum. Ryan and Jo vote in agreement. **Agree** reaches 100 percent of votes cast—passing the 75 percent vote share requirement—but participation is only 40 percent, so the 60 percent quorum is not yet reached.
 
-![Two of five people have voted in agreement and neither requirement is reached](./first-vote-breakdown.png)
+![Two of five people have voted in agreement, meeting the 75 percent vote share requirement but not the 60 percent quorum](./first-vote-breakdown.png)
 
-Hannah and Tessa then agree, while Liam disagrees. All five people have voted, reaching the quorum, and four of five eligible voters agree. The 80 percent agreement exceeds the 75 percent vote share requirement, so both requirements show green check marks.
+Hannah and Tessa then agree, while Liam disagrees. All five people have voted (100 percent participation, meeting the 60 percent quorum), and four of five votes cast agree (80 percent, exceeding the 75 percent vote share requirement), so both requirements show green check marks.
 
 ![All five people have voted and both requirements are reached](./final-vote-breakdown.png)

@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: 378ebc414b1b169d
-  when-to-use-score: 30aa02dd2f87c964
+  introduction: d0794128b7e311fd
+  when-to-use-score: 473610a17ac2a546
   example-score-possible-trial-locations: ffb2937a0946f300
   set-up-the-poll: 1a0f17de819cc39c
   vote: 072c33bf891bf1cf
   read-the-results: 62b370fa71fb77cd
   share-an-outcome: 4814a6e3c2f92966
-title: 점수
-title_source: 38e5a46cbc5ad328
-title_generated: 276516218c1cd127
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: 점수 투표
+title_source: 450f616716c0c7a5
+title_generated: 2107b283942af0b4
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# 점수
+# 점수 투표
 
-점수는 참여자가 공통된 숫자 척도로 각 선택지를 어떻게 평가하는지 측정합니다. 선택과 달리 모든 선택지를 평가하도록 하므로, 어떤 선택지를 선호하는지와 얼마나 강하게 선호하는지를 모두 확인할 수 있습니다.
+점수 투표는 참여자가 공통된 숫자 척도로 각 선택지에 점수를 매겨 어떻게 평가하는지 측정합니다. 객관식 투표와 달리 모든 선택지에 응답하도록 하므로, 어떤 선택지를 선호하는지와 얼마나 강하게 선호하는지를 모두 확인할 수 있습니다.
 
 <!-- translation-section: when-to-use-score -->
 
-## 점수를 사용할 때
+## 점수 투표를 사용할 때
 
-동일한 질문을 기준으로 각 선택지를 독립적으로 평가할 수 있을 때 점수를 사용하세요. 다음과 같은 경우에 적합합니다.
+동일한 질문을 기준으로 각 선택지를 독립적으로 평가할 수 있을 때 점수 투표를 사용하세요. 다음과 같은 경우에 적합합니다.
 
 - 프로젝트의 각 부분이 얼마나 준비되었는지 평가할 때
 - 여러 원칙의 중요도를 평가할 때
@@ -43,7 +43,7 @@ translated:
 - 공통 기준으로 지원금 신청서를 평가할 때
 - 여러 제안의 적합성을 비교할 때
 
-모두가 숫자를 같은 의미로 해석할 수 있도록 척도의 최저점과 최고점이 무엇을 의미하는지 정의하세요. 선택지를 고르기만 하면 될 때는 [선택](/en/user_manual/polls/choose/)을, 참여자가 제한된 예산 안에서 배분을 조정해야 할 때는 [배분](/en/user_manual/polls/allocate/)을 사용하세요.
+모두가 숫자를 같은 의미로 해석할 수 있도록 척도의 최저점과 최고점이 무엇을 의미하는지 정의하세요. 선택지를 고르기만 하면 될 때는 [객관식 투표](/en/user_manual/polls/choose/)를, 참여자가 제한된 예산 안에서 배분을 조정해야 할 때는 [점 배분 투표](/en/user_manual/polls/allocate/)를 사용하세요.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 

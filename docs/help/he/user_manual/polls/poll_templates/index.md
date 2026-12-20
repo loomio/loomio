@@ -1,18 +1,18 @@
 ---
 title: תבניות סקר
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   who-can-manage-templates: 2f0ab3bdaf9d093a
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
+  response-options: 23c2535aeeb6fe69
   duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
@@ -20,13 +20,13 @@ sections:
   configure-the-template: 3c475f5b34fb061d
   edit-a-default-template: 1b5ee9581264bcc9
 generated:
-  introduction: '095709ff555ee445'
+  introduction: b5265cca549817d4
   who-can-manage-templates: bbbcabd18f41454d
   create-a-poll-template: 93377a41bc54bac4
   template-title-subtitle-and-help: 24119aba5f92c5a0
-  voting-method: '0699b397b9001692'
+  voting-method: 7c2de08aaf027136
   example-title-details-and-tags: c5c66ec400734669
-  response-options: db297eacc8c85324
+  response-options: d8339e536db91000
   duration-and-settings: 2d91d152708db3c0
   manage-the-template-list: fa6fb5681da699e2
   save-a-poll-as-a-template: b529135f465aac8d
@@ -35,8 +35,6 @@ generated:
   edit-a-default-template: e353fb1714144b9b
 title_source: 114cca246e357304
 title_generated: 9e12dfd46f55c441
-needs_review:
-  voting-method: use "בחירה" instead of "לבחור" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +45,7 @@ needs_review:
 
 ניתן להשתמש בעמוד זה כדי להגדיר אילו תבניות זמינות לקבוצה או ליצור תבנית לתהליך הרצוי. לבחירת תבנית להצבעה מסוימת, ניתן לעיין בעמוד [הצעות](../proposals/) או [סקרים](../proposal_types/). להנחיית תהליך החלטה שלם, ניתן לעיין בעמוד [קבלת החלטות](/guides/making-decisions/).
 
-בעת פתיחת הצבעה, יש לבחור בלשונית **הצעה** או **סקר** ולבחור תבנית הזמינה לקבוצה.
+בעת פתיחת הצבעה, יש לבחור תבנית מהחלק **הצעות** או **סקרים**.
 
 התבנית ממלאת מבוא, תוכן לדוגמה, אפשרויות והגדרות. לפני פתיחת ההצבעה, יש לבדוק ולערוך אותם בהתאם להחלטה. עריכת הצבעה חדשה אינה משנה את התבנית.
 
@@ -97,15 +95,16 @@ needs_review:
 
 ### שיטת הצבעה
 
-יש לבחור מה המשתתפים צריכים להביע וכיצד יש לחשב את התוצאה:
+יש לקבוע מה המשתתפים צריכים להביע וכיצד יש לחשב את התוצאה:
 
 - **הצעה**: להגיב להצהרה באמצעות עמדות מוגדרות;
-- **בחירה**: לבחור אפשרות אחת או יותר;
-- **ציון**: להעריך כל אפשרות לפי סולם ציונים;
-- **לְהַקְצוֹת**: לחלק כמות מוגבלת של נקודות;
-- **דַרגָה**: לסדר אפשרויות לפי סדר העדפה;
-- **סקר זמן**: לציין זמינות; וכן
-- **STV**: לדרג מועמדים בבחירות יחסיות שבהן נבחרים כמה מועמדים.
+- **בחירה מרובה**: לסמן אפשרות אחת או יותר;
+- **סקר זמן**: לציין זמינות;
+- **אישור הגעה לאירוע**: לתזמן אירוע ולאשר מי מגיע;
+- **הצבעת נקודות**: להקצות תקציב מוגבל של נקודות;
+- **סקר דירוג**: לדרג כל אפשרות לפי סולם;
+- **בחירה מדורגת**: לסדר אפשרויות לפי סדר העדפה; וכן
+- **בחירות**: לדרג מועמדים בבחירות בשיטת הקול היחיד הנייד (STV).
 
 שינוי שיטת ההצבעה משנה את השדות ואת אופן חישוב התוצאה הזמינים בתבנית.
 
@@ -119,7 +118,7 @@ needs_review:
 
 ### אפשרויות תגובה
 
-שיטות כגון הצעה ובחירה מאפשרות להגדיר אפשרויות תגובה. יש ללחוץ על סמל העיפרון שלצד אפשרות כדי לערוך:
+שיטות כגון הצעה ובחירה מרובה מאפשרות להגדיר אפשרויות תגובה. יש ללחוץ על סמל העיפרון שלצד אפשרות כדי לערוך:
 
 - **שם האופציה**: התווית הקצרה של התגובה;
 - **סמל**: הסימן החזותי שלה;

@@ -4,7 +4,7 @@
 
 Use an **Event** to schedule an event and confirm who’s coming. Events include first-class calendar integration: invitees receive standard calendar invitations (`.ics`) and can accept, mark tentative, or decline directly from their calendar app — or respond in Loomio with **Going**, **Maybe**, or **Not attending**.
 
-Choose **Event** when starting a poll, choose **Create event** from the [group or dashboard calendar](/en/user_manual/groups/calendar), or choose **Create an event** on a [Time poll outcome](/en/user_manual/polls/meeting_polls#share-an-outcome). A Time poll finds the best time; an Event asks people to confirm attendance at the chosen time.
+Choose **Event RSVP** when starting a poll, choose **Create event** from the [group or dashboard calendar](/en/user_manual/groups/calendar), or choose **Create an event** on a [Time poll outcome](/en/user_manual/polls/meeting_polls#share-an-outcome). A Time poll finds the best time; an Event asks people to confirm attendance at the chosen time.
 
 <!-- translation-section: schedule -->
 

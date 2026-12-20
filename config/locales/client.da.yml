@@ -209,14 +209,14 @@ da:
     proposal: forslag
     count: Tilmeld
     check: stemningstjek
-    poll: afstemning
     dot_vote: prikafstemning
     meeting: tidsafstemning
     ranked_choice: rangeret valg
-    score: scoreafstemning
     question: spørgsmålsrunde
-    stv: STV-valg
     event: begivenhed
+    poll: flervalg
+    stv: valg
+    score: vurderingsafstemning
   common:
     value: "%{value}"
     admin_menu: Admin menu
@@ -2090,14 +2090,14 @@ da:
     check_title: Sense check
     poll_title: Afstemning
     meeting: Møde
-    score_title: Scoreafstemning
     dot_vote_title: Prik afstemning
     meeting_title: Find et tidspunkt
     ranked_choice_title: Rangeret valg
     gradients_of_agreement_title: Gradienter af enighed
     majority_title: Flertal
-    stv_title: STV-valg
     event_title: Begivenhed
+    score_title: Vurderingsafstemning
+    stv_title: Valg
   poll_option_form:
     edit_option: Rediger mulighed
     option_name: Mulighedens navn
@@ -3052,21 +3052,22 @@ da:
       question_hint: Indbyd til spørgsmål og kommentarer til dit forslag
       show_thumbs: Tommelfingervisning
       show_thumbs_hint: Vælgerne vælger tommelfingeren op, ned, til siden eller hånden op
-      choose: Valg
       simple_poll: Simpel afstemning
       choose_hint: Vælgerne vælger den bedste mulighed (eller muligheder)
-      score: Score
       score_hint: Vælgerne tildeler en score til hver mulighed
-      allocate: Fordeling
       allocate_hint: Vælgerne fordeler et budget på point mellem mulighederne
       ranked_choice: Rangeret valg
       ranked_choice_hint: Vælgerne arrangerer mulighederne i rækkefølge fra mest til mindst foretrukken
       time_poll: Tidsafstemning
       time_poll_hint: Vælgerne angiver, hvornår de er til rådighed til at mødes
-      rank: Rangering
       time: Tid
-      stv: STV-valg
-      stv_hint: Vælg flere vindere proportionalt ved hjælp af Single Transferable Vote
+      choose: Flervalg
+      rank: Rangering
+      score: Vurderingsafstemning
+      allocate: Prikafstemning
+      stv: Valg
+      stv_hint: Vælg en eller flere vindere med Single Transferable Vote (STV)
+      event_rsvp: Begivenhedstilmelding
     process: Behandle
     process_name: Skabelontitel
     process_name_hint: Hvad kalder du denne skabelon? F.eks. rollerådgivning, temperaturmåling, godkendelse af referat

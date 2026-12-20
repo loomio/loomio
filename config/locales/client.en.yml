@@ -259,12 +259,12 @@ en:
     proposal: proposal
     count: opt-in
     check: sense check
-    poll: poll
+    poll: multiple choice
     dot_vote: dot vote
     meeting: time poll
     ranked_choice: ranked choice
-    stv: STV election
-    score: score poll
+    stv: election
+    score: rating poll
     question: question round
   mention_notifications_count:
     nobody_will_be_notified: Nobody will be notified
@@ -2506,11 +2506,11 @@ en:
     check_title: Sense check
     poll_title: Poll
     meeting: Meeting
-    score_title: Score poll
+    score_title: Rating poll
     dot_vote_title: Dot vote
     meeting_title: Time poll
     ranked_choice_title: Ranked choice
-    stv_title: STV Election
+    stv_title: Election
     majority_title: Majority
     gradients_of_agreement_title: Gradients of agreement
   poll_option_form:
@@ -3058,21 +3058,22 @@ en:
       question_hint: Invite questions and comments on your proposal
       show_thumbs: Show of thumbs
       show_thumbs_hint: Voters choose thumb up, down, sideways, or hand up
-      choose: Choose
+      choose: Multiple choice
       simple_poll: Simple poll
       choose_hint: Voters choose the best option (or options)
-      score: Score
+      score: Rating poll
       score_hint: Voters assign a score to each option
-      allocate: Allocate
+      allocate: Dot vote
       allocate_hint: Voters allocate a budget of points between the options
-      rank: Rank
+      rank: Ranked choice
       ranked_choice: Ranked choice
       ranked_choice_hint: Voters arrange options in order from most to least preferred
-      stv: STV Election
-      stv_hint: Elect multiple winners proportionally using Single Transferable Vote
+      stv: Election
+      stv_hint: Elect one or more winners using Single Transferable Vote (STV)
       time: Time
       time_poll: Time poll
       time_poll_hint: Voters indicate when they are available to meet
+      event_rsvp: Event RSVP
     process: Process
     process_name: Template title
     process_name_hint: What do you call this template? E.g. Role advice, Temperature check, Minutes approval

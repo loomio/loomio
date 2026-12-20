@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -21,12 +21,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 16598ebf9e57af09
+  introduction: 0616bf457c736b3b
   add-content: f82ec6a2ce19bf7e
   voting-options: 19b1331f4c61f584
   edit-voting-options: 10c57368bddf8a33
@@ -47,9 +47,9 @@ generated:
   poll-settings: d0e5619f4895e3eb
   weighted-voting: 7a7b791f1b545aed
   quorum: 0e0a516cebfe42fb
-  shuffle-options: 7ce6fb0b91a54e06
-  step-2-voters: 60c349958bc3c55b
-  step-3-open-and-close: a814be3a6926efc4
+  shuffle-options: 4f64a39ee6be7e89
+  step-2-voters: a7af5bfd0fa6afc8
+  step-3-open-and-close: c2fff82aa129dbee
   open-change-closing-time-close-and-reopen: 335a05589a6e8e79
 title: 설정
 title_source: 74a883a037bc227f
@@ -57,7 +57,7 @@ title_generated: 115bced49291a6a0
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -65,7 +65,13 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # 제안 및 투표 설정
 
-제안이나 투표를 만드는 과정은 **1. 세부 정보**, **2. 투표자**, **3. 시작 및 마감**의 세 단계로 진행됩니다. 3단계를 완료하기 전에는 아무것도 저장되거나 전송되지 않으므로, 투표를 설정하는 동안 자유롭게 앞뒤로 이동할 수 있습니다.
+제안이나 투표를 만드는 과정은 세 단계로 진행됩니다.
+
+1. **세부 정보** — 제목, 세부 내용, 투표 선택지 및 투표 설정.
+2. **투표자** — 투표할 수 있는 사람.
+3. **시작 및 마감** — 투표를 시작하고 마감하는 시점과 투표자에게 알림을 보낼지 여부.
+
+3단계를 완료하기 전에는 아무것도 저장되거나 전송되지 않으므로, 투표를 설정하는 동안 자유롭게 앞뒤로 이동할 수 있습니다.
 
 투표가 저장된 후에도 스레드 관리자는 투표 카드에서 세부 정보를 다시 열거나, 투표자를 관리하거나, 시작 및 마감 일정을 조정할 수 있습니다.
 
@@ -174,7 +180,7 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 #### 선택지 무작위 배치
 
-순서 편향을 줄이려면 **선택지를 무작위 순서로 표시**(선택, 점수, 배분, 순위, STV 투표에서 사용 가능)를 선택하세요.
+순서 편향을 줄이려면 **선택지를 무작위 순서로 표시**(객관식, 점 배분 투표, 평점 투표, 선호 순위 투표, 선거 투표에서 사용 가능)를 선택하세요.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 투표권을 받을 사람을 선택하세요. **투표자 찾기 또는 초대** 필드에는 템플릿의 기본 투표 대상인 **그룹의 모든 멤버**(다이렉트 스레드에서는 **스레드의 모든 참여자**), **대의원**, 또는 **선택한 사람만**에 해당하는 빈 값이 미리 채워져 있습니다.
 
+![All Hands Sailing Club이 선택된 투표 생성 2단계 투표자 화면](proposal_voters.png)
+
 투표 대상을 조정하거나, 그룹을 펼쳐 개별 사용자를 제외하거나, 이름 또는 이메일 주소로 사람을 추가할 수 있습니다. 투표가 속한 그룹이나 스레드가 선택되어 있으면 **나중에 이 그룹에 참여하는 사람에게도 투표권 부여**(또는 **이 스레드에 참여하는 사람에게도**)가 기본적으로 선택되어 있습니다. 투표자 명단을 고정하려면 이 항목의 선택을 해제하세요.
 
 투표 대상 선택, 게스트 초대, 개별 투표 가중치 조정에 대한 자세한 내용은 [투표자 관리](/en/user_manual/polls/manage_voters)를 참고하세요.
@@ -217,7 +225,7 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 투표를 언제 시작하고 마감할지, 투표자에게 알림을 보낼지 결정하세요.
 
-![시작 옵션, 마감일 및 시간, 알림 설정이 표시된 시작 및 마감 대화상자](proposal_open_and_close.png)
+![시작 및 마감 일정과 알림 설정이 표시된 투표 생성 3단계 화면](proposal_open_and_close.png)
 
 - **투표는 언제 시작하나요?**
   - **지금 투표 시작:** 투표를 저장하고 즉시 투표를 시작합니다.

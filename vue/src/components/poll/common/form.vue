@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { ref, computed, onMounted, watch } from 'vue';
+import { ref, computed, nextTick, onMounted, watch } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import AppConfig from '@/shared/services/app_config';
@@ -55,7 +55,9 @@ const issueVotesToNewMembers = ref(true);
 const recipientsReset = ref(false);
 
 const scrollWizardTop = () => {
-  rootEl.value?.scrollIntoView?.({ behavior: 'smooth', block: 'nearest' });
+  nextTick(() => {
+    rootEl.value?.scrollIntoView?.({ behavior: 'smooth', block: 'start' });
+  });
 };
 
 const someRecipients = computed(() => Boolean(
@@ -917,3 +919,9 @@ defineOptions({
         span(v-else) {{ t('common.action.save_changes') }}
 
 </template>
+
+<style scoped>
+.poll-common-form {
+  scroll-margin-top: 72px;
+}
+</style>

@@ -3,7 +3,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -18,7 +18,7 @@ generated:
   introduction: 8795c2db16b2d3b3
   find-the-right-help: 34516684458f7f40
   proposals: 5296311a6385a628
-  polls: 3749e9a00f0b40fe
+  polls: 0b78742b031191be
   start-a-proposal-or-poll: 421754bddc44a3b4
   choose-whether-to-use-a-discussion: 125e244dc62f4f30
   in-a-discussion: 68799f59261845b9
@@ -35,7 +35,7 @@ title_generated: 2d9c6d235f23661b
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ Se [Forslag](../proposals/) for å sammenligne dem.
 
 ## Avstemninger
 
-Bruk en avstemning når deltakerne skal velge, gi poeng, fordele, rangere, oppgi når de er tilgjengelige eller avgi en stemme i et valg:
+Bruk en avstemning når deltakerne skal velge alternativer, oppgi når de er tilgjengelige, svare på en arrangementsinvitasjon, fordele poeng, vurdere alternativer, rangere preferanser eller avgi en stemme i et valg:
 
-- [Valg](../choose/) finner populære alternativer;
-- [Poeng](../score/) vurderer hvert alternativ på en skala;
-- [Fordeling](../allocate/) fordeler et begrenset antall poeng;
-- [Rangering](../rank/) finner en samlet preferanserekkefølge;
-- [Tidsavstemning](../meeting_polls/) finner ut når folk er tilgjengelige; og
-- [STV-valg](../stv/) velger flere vinnere etter forholdstallsprinsippet.
+- [Flervalg](../choose/) finner populære alternativer;
+- [Tidsavstemning](../meeting_polls/) finner ut når folk er tilgjengelige;
+- [Påmelding til arrangement](../events/) planlegger et arrangement og bekrefter hvem som kommer;
+- [Prikkavstemning](../allocate/) fordeler et begrenset antall poeng;
+- [Poengavstemning](../score/) vurderer hvert alternativ på en skala;
+- [Rangering](../rank/) finner en samlet preferanserekkefølge; og
+- [Valg](../stv/) velger én eller flere vinnere ved hjelp av Single Transferable Vote (STV).
 
 Se [Avstemninger](../proposal_types/) for å sammenligne dem.
 

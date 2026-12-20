@@ -1,14 +1,14 @@
 <!-- translation-section: introduction -->
 
-# Rank
+# Ranked choice
 
-Rank finds the group's overall order of preference. Participants arrange options from most to least preferred, and Loomio gives more points to higher-ranked options.
+Ranked choice finds the group's overall order of preference. Participants arrange options from most to least preferred, and Loomio gives more points to higher-ranked options.
 
 <!-- translation-section: when-to-use-rank -->
 
-## When to use Rank
+## When to use Ranked choice
 
-Use Rank when preference order matters and you want one overall ordering. It works well for:
+Use Ranked choice when preference order matters and you want one overall ordering. It works well for:
 
 - selecting one candidate for a position;
 - ordering projects for a work plan;
@@ -16,7 +16,7 @@ Use Rank when preference order matters and you want one overall ordering. It wor
 - choosing backup options alongside a first choice; or
 - turning a long list into an ordered shortlist.
 
-Rank uses points-based ordering, not proportional representation. To elect several people while representing different groups of voters, use an [STV Election](/en/user_manual/polls/stv/).
+Ranked choice uses points-based ordering, not proportional representation. To elect one or more people using Single Transferable Vote (STV), use an [Election](/en/user_manual/polls/stv/).
 
 <!-- translation-section: example-rank-bottle-designs -->
 
@@ -30,7 +30,7 @@ All Hands Sailing Club asks coaches and sailors to rank four dinghy classes for 
 
 State what the ranking will decide and add the options. Set **Number of choices** to control how many options each person can rank. For example, if voters can rank up to 3 options, their first choice gets 3 points, their second choice gets 2 points, their third choice gets 1 point, and unranked options get 0 points.
 
-![The Rank poll form showing four training dinghy classes and the number of choices](form.png)
+![The Ranked choice poll form showing four training dinghy classes and the number of choices](form.png)
 
 Require all options to be ranked when you need a complete order. Allow fewer choices when participants may not know enough to rank everything. Showing options in random order helps avoid giving an advantage to options listed first.
 
@@ -56,7 +56,7 @@ The results combine all ballots into an overall points-based ranking. For each o
 - **Mean**: its average points per voter; and
 - **Voters**: how many people ranked it.
 
-![Rank poll results showing rank order, percentage of points, total points, mean, and voter count](results.png)
+![Ranked choice poll results showing rank order, percentage of points, total points, mean, and voter count](results.png)
 
 In this example, **RS Feva** ranks first, followed by **Optimist** and **ILCA / Laser**. The club can pursue the top-ranked class first and keep the rest in order as backup options.
 

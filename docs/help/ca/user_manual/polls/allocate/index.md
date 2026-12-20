@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: d10125de19b0e07a
-  when-to-use-allocate: 31bd4a88c84bfaf2
+  introduction: b95e03383e52bcfb
+  when-to-use-allocate: c98330f133bef48c
   example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
-  set-up-the-poll: 2cb6f394ee5170b8
+  set-up-the-poll: f1cccd6ca9873b41
   vote: 4f38bd9f706584ba
-  read-the-results: 5dba3c34d374e462
+  read-the-results: dbbe36219ea86a38
   share-an-outcome: 3d4840a8b6bd9d2c
 generated:
-  introduction: 8559f427f1a47c69
-  when-to-use-allocate: edc79dce8ee1fef0
+  introduction: 2bea529a15c601bf
+  when-to-use-allocate: de94a2faffea0f5e
   example-set-priorities-for-an-annual-strategy-review: 58f8206a0693cd57
-  set-up-the-poll: 3b426b74f1d257b8
+  set-up-the-poll: 3b12e9ed3c118cc8
   vote: d284687a9f8212bf
-  read-the-results: 6c3dff10e4084e2b
+  read-the-results: c809c4552c4c0e8f
   share-an-outcome: ee34dea39c5c87e9
-title: Reparteix
-title_source: c927a8a7c2ce230c
-title_generated: a6daec4db2726752
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Vot per punts
+title_source: cfb6448820cbc815
+title_generated: de0994695cbad2b0
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Reparteix
+# Vot per punts
 
-Reparteix, també conegut com a vot per punts, mostra les prioritats quan cal fer concessions. Cada participant rep un nombre fix de punts per repartir entre les opcions. Donar més punts a una opció en deixa menys per a les altres.
+El vot per punts mostra les prioritats quan cal fer concessions. Cada participant rep un nombre fix de punts per repartir entre les opcions. Donar més punts a una opció en deixa menys per a les altres.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## Quan fer servir Reparteix
+## Quan fer servir el vot per punts
 
-Fes servir Reparteix quan el temps, els diners, l'atenció o un altre recurs siguin limitats. Funciona bé per a:
+Fes servir el vot per punts quan el temps, els diners, l'atenció o un altre recurs siguin limitats. Funciona bé per a:
 
 - prioritzar la feina del proper període de planificació;
 - repartir un pressupost participatiu entre projectes;
@@ -43,7 +43,7 @@ Fes servir Reparteix quan el temps, els diners, l'atenció o un altre recurs sig
 - repartir un nombre fix d'hores de voluntariat; o
 - identificar quines millores són més importants per als membres.
 
-Els punts mostren la prioritat relativa, no una quantitat que Loomio assignarà automàticament. Fes servir [Puntua](/en/user_manual/polls/score/) quan totes les opcions puguin rebre una puntuació alta sense reduir el suport a les altres.
+Els punts mostren la prioritat relativa, no una quantitat que Loomio assignarà automàticament. Fes servir una [enquesta de puntuació](/en/user_manual/polls/score/) quan totes les opcions puguin rebre una puntuació alta sense reduir el suport a les altres.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Club té un excedent de 12.000 $ per reinvertir en el club dur
 
 Descriu la decisió i què representen els punts. Afegeix opcions d'un abast similar i, després, configura els **Punts per usuari**. En aquest exemple, cada votant rep sis punts per repartir entre cinc prioritats de la flota del club.
 
-![El formulari de l'enquesta Reparteix amb cinc prioritats del club i sis punts per usuari](form.png)
+![El formulari de l'enquesta de vot per punts amb cinc prioritats del club i sis punts per usuari](form.png)
 
 Un nombre molt elevat de punts pot crear una falsa sensació de precisió. Tria un nombre de punts prou gran per mostrar diferències, però prou petit per obligar a fer concessions. Deixa clar si es poden posar tots els punts en una sola opció.
 
@@ -82,7 +82,7 @@ Els resultats ordenen les opcions segons el total de punts rebuts. També mostre
 - **Significar**: la mitjana entre els votants que han donat punts a l'opció; i
 - **Votants**: quantes persones han donat almenys un punt a l'opció.
 
-![Resultats de l'enquesta Reparteix que mostren el percentatge de punts, el total de punts, la mitjana i els votants de cada projecte](results.png)
+![Resultats de l'enquesta de vot per punts que mostren el percentatge de punts, el total de punts, la mitjana i els votants de cada projecte](results.png)
 
 En aquest exemple, **Revisió del motor forabord de la llanxa semirígida de rescat i ràdios VHF portàtils** rep el nombre més alt de punts totals (14 punts de quatre votants), seguida de ben a prop per **Beques d'iniciació a la vela per a joves i instituts** (13 punts de cinc votants). Comparar els totals amb el nombre de votants mostra tant un suport intens al manteniment de la seguretat com un suport ampli a les beques per a joves.
 

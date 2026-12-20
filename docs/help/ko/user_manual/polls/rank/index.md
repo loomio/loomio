@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
-  introduction: d14fac033bec19cf
-  when-to-use-rank: 5f54ef4a6dff5e4c
+  introduction: 754a73bd87402316
+  when-to-use-rank: 7982de8fccd8b308
   example-rank-bottle-designs: 0a025ae146baaa35
-  set-up-the-poll: 8df3b22530b282d8
+  set-up-the-poll: 6908cdc80ff57f05
   vote: 1aaa902fb8230020
-  read-the-results: 260ec2811f57f5b9
+  read-the-results: 5bf3ea198896e3bb
   share-an-outcome: 52cf159512d7f7ac
-title: 순위
-title_source: a4130d7d2c3a137f
-title_generated: 8f363885a3ff887a
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: 선호 순위 투표
+title_source: 256dc1a57370350e
+title_generated: 1bfa6f274eb64bbf
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# 순위
+# 선호 순위 투표
 
-순위는 그룹의 전체적인 선호 순서를 파악합니다. 참여자가 선택지를 가장 선호하는 것부터 가장 덜 선호하는 것까지 순서대로 배치하면, Loomio는 순위가 높은 선택지에 더 많은 점수를 부여합니다.
+선호 순위 투표는 그룹의 전체적인 선호 순서를 파악합니다. 참여자가 선택지를 가장 선호하는 것부터 가장 덜 선호하는 것까지 순서대로 배치하면, Loomio는 순위가 높은 선택지에 더 많은 점수를 부여합니다.
 
 <!-- translation-section: when-to-use-rank -->
 
-## 순위는 언제 사용하나요
+## 선호 순위 투표는 언제 사용하나요
 
-선호 순서가 중요하고 전체 선택지를 하나의 순서로 정렬하려면 순위를 사용하세요. 다음과 같은 경우에 적합합니다.
+선호 순서가 중요하고 전체 선택지를 하나의 순서로 정렬하려면 선호 순위 투표를 사용하세요. 다음과 같은 경우에 적합합니다.
 
 - 직책을 맡을 후보자 한 명 선정;
 - 업무 계획에 포함할 프로젝트의 순서 정하기;
@@ -43,7 +43,7 @@ translated:
 - 첫 번째 선택지와 함께 예비 선택지 정하기; 또는
 - 긴 목록을 순서가 있는 최종 후보 목록으로 줄이기.
 
-순위는 비례대표 방식이 아니라 점수를 기준으로 순서를 정하는 방식입니다. 서로 다른 투표자 집단을 대표할 여러 사람을 선출하려면 [단기이양식 선거](/en/user_manual/polls/stv/)를 사용하세요.
+선호 순위 투표는 비례대표 방식이 아니라 점수를 기준으로 순서를 정하는 방식입니다. 단기이양식(STV)으로 한 명 이상의 사람을 선출하려면 [선거](/en/user_manual/polls/stv/)를 사용하세요.
 
 <!-- translation-section: example-rank-bottle-designs -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Club은 다음 선단 확장을 위해 코치와 세일러들�
 
 순위를 통해 무엇을 결정할지 명시하고 선택지를 추가하세요. **선택지 수**를 설정해 각 사람이 순위를 매길 수 있는 선택지의 수를 정하세요. 예를 들어, 투표자가 최대 3개의 선택지에 순위를 매길 수 있다면 첫 번째 선택지는 3점, 두 번째 선택지는 2점, 세 번째 선택지는 1점을 받고, 순위가 매겨지지 않은 선택지는 0점을 받습니다.
 
-![네 가지 교육용 딩기 클래스와 선택지 수를 보여 주는 순위 투표 양식](form.png)
+![네 가지 교육용 딩기 클래스와 선택지 수를 보여 주는 선호 순위 투표 양식](form.png)
 
 전체 선택지의 순서가 필요하면 모든 선택지에 순위를 매기도록 설정하세요. 참여자가 모든 선택지에 순위를 매길 만큼 충분한 정보를 갖고 있지 않을 수 있다면 더 적은 수의 선택지를 고를 수 있도록 허용하세요. 선택지를 무작위 순서로 표시하면 먼저 나열된 선택지가 유리해지는 것을 방지하는 데 도움이 됩니다.
 
@@ -83,7 +83,7 @@ All Hands Sailing Club은 다음 선단 확장을 위해 코치와 세일러들�
 - **평균**: 투표자 한 명당 평균 점수; 그리고
 - **투표자**: 해당 선택지에 순위를 매긴 사람 수.
 
-![순위, 총점 대비 %, 점수, 평균, 투표자 수를 보여 주는 순위 투표 결과](results.png)
+![순위, 총점 대비 %, 점수, 평균, 투표자 수를 보여 주는 선호 순위 투표 결과](results.png)
 
 이 예시에서는 **RS Feva**가 1위이며, **Optimist**와 **ILCA / Laser**가 그 뒤를 잇습니다. 클럽은 가장 높은 순위의 클래스를 먼저 추진하고, 나머지는 순서대로 예비 선택지로 유지할 수 있습니다.
 

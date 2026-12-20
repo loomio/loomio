@@ -1,6 +1,6 @@
 ---
 title: Ääniosuusvaatimukset
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,13 +9,13 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
+  detailed-example: 6d0ad050c296a5ae
   exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 59fa7db70b8a8d2c
   eligible-voters-and-votes-cast: 274a57145a5d91f6
   different-vote-share-requirements: 193f63d7b17e6492
-  detailed-example: 88ddf1a0b7697b25
+  detailed-example: c041ec537c009998
   exclude-from-votes-cast: a6c7c478c1ba43ac
 title_source: a654891ca817844e
 title_generated: 49e9c181193d6bed
@@ -77,14 +77,14 @@ Voit lisätä vaatimuksia myös [kyselymalliin](/en/user_manual/polls/poll_templ
 
 All Hands Sailing Club äänestää sääntömuutosehdotuksesta, jossa kauden 2026–27 vuosimaksuksi asetetaan 165 $ (perusmaksu) ja 75 $ (opiskelija- ja alennusmaksu). Viidellä toimikunnan jäsenellä on äänioikeus.
 
-Seuran säännöt edellyttävät, että vähintään 75 prosenttia äänestäjäoikeutetuista on samaa mieltä. Ryan muokkaa ehdotuksen **Samaa mieltä** -vaihtoehtoa, ottaa sen ääniosuusvaatimuksen käyttöön ja asettaa sen arvoon **Vähintään 75 % äänestäjäoikeutetuista**.
+Seuran säännöt edellyttävät **60 prosentin päätösvaltaisuutta** (vähintään kolme viidestä jäsenestä äänestää) ja että **vähintään 75 prosenttia annetuista äänistä** kannattaa ehdotusta. Ryan muokkaa ehdotuksen **Samaa mieltä** -vaihtoehtoa, ottaa sen ääniosuusvaatimuksen käyttöön ja asettaa sen arvoon **Vähintään 75 % annetuista äänistä**.
 
-![Samaa mieltä -vaihtoehto, joka edellyttää vähintään 75 prosentin kannatusta äänestäjäoikeutetuilta ja näyttää Äänestäjäoikeutetut- ja Annetut äänet -valitsimen](./agree-vote-option.png)
+![Samaa mieltä -vaihtoehto, joka edellyttää vähintään 75 prosenttia annetuista äänistä ja näyttää Annetut äänet - ja Äänestäjäoikeutetut-valitsimen](./agree-vote-option.png)
 
-Ryan asettaa myös 60 prosentin päätösvaltaisuusvaatimuksen. Ryan ja Jo äänestävät Samaa mieltä -vaihtoehtoa. Kaikki annetut äänet tukevat ehdotusta, mutta ne edustavat vain 40 prosenttia äänestäjäoikeutetuista, joten kumpikaan vaatimus ei täyty.
+Ryan asettaa myös 60 prosentin päätösvaltaisuusvaatimuksen. Ryan ja Jo äänestävät Samaa mieltä -vaihtoehtoa. **Samaa mieltä** saa 100 prosenttia annetuista äänistä – mikä täyttää 75 prosentin ääniosuusvaatimuksen – mutta osallistumisaste on vain 40 prosenttia, joten 60 prosentin päätösvaltaisuus ei vielä täyty.
 
-![Kaksi viidestä henkilöstä on äänestänyt Samaa mieltä -vaihtoehtoa, eikä kumpikaan vaatimus täyty](./first-vote-breakdown.png)
+![Kaksi viidestä henkilöstä on äänestänyt Samaa mieltä -vaihtoehtoa, mikä täyttää 75 prosentin ääniosuusvaatimuksen mutta ei 60 prosentin päätösvaltaisuutta](./first-vote-breakdown.png)
 
-Seuraavaksi Hannah ja Tessa äänestävät Samaa mieltä -vaihtoehtoa ja Liam Eri mieltä -vaihtoehtoa. Kaikki viisi henkilöä ovat äänestäneet, joten päätösvaltaisuusvaatimus täyttyy, ja neljä viidestä äänestäjäoikeutetusta on samaa mieltä. 80 prosentin kannatus ylittää 75 prosentin ääniosuusvaatimuksen, joten kummankin vaatimuksen kohdalla näkyy vihreä valintamerkki.
+Seuraavaksi Hannah ja Tessa äänestävät Samaa mieltä -vaihtoehtoa ja Liam Eri mieltä -vaihtoehtoa. Kaikki viisi henkilöä ovat äänestäneet (100 prosentin osallistumisaste, mikä täyttää 60 prosentin päätösvaltaisuuden), ja neljä viidestä annetusta äänestä on Samaa mieltä -ääniä (80 prosenttia, mikä ylittää 75 prosentin ääniosuusvaatimuksen), joten kummankin vaatimuksen kohdalla näkyy vihreä valintamerkki.
 
 ![Kaikki viisi henkilöä ovat äänestäneet, ja molemmat vaatimukset täyttyvät](./final-vote-breakdown.png)

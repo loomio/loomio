@@ -1,41 +1,41 @@
 ---
-title: Punkte verteilen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Punktabstimmung
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: d10125de19b0e07a
-  when-to-use-allocate: 31bd4a88c84bfaf2
+  introduction: b95e03383e52bcfb
+  when-to-use-allocate: c98330f133bef48c
   example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
-  set-up-the-poll: 2cb6f394ee5170b8
+  set-up-the-poll: f1cccd6ca9873b41
   vote: 4f38bd9f706584ba
-  read-the-results: 5dba3c34d374e462
+  read-the-results: dbbe36219ea86a38
   share-an-outcome: 3d4840a8b6bd9d2c
 generated:
-  introduction: c72ebf374ac16e50
-  when-to-use-allocate: 0c9d14850f0566e1
+  introduction: 29425a285f227736
+  when-to-use-allocate: dbb5cce580d82b4b
   example-set-priorities-for-an-annual-strategy-review: 55946f1e00769d3a
-  set-up-the-poll: ea7eedfa72bcbd2f
+  set-up-the-poll: c51908fe8bc1c672
   vote: 149733e58a54eba8
-  read-the-results: 4359bd2aa59ff462
+  read-the-results: 959a40ab0d509369
   share-an-outcome: d7f5d78357847b86
-title_source: c927a8a7c2ce230c
-title_generated: 42b7ab2170081617
+title_source: cfb6448820cbc815
+title_generated: eb66aee8f4d1726a
 ---
 
 <!-- translation-section: introduction -->
 
-# Verteilen
+# Punktabstimmung
 
-Verteilen, auch als Punktabstimmung bekannt, zeigt Prioritäten, wenn Abwägungen nötig sind. Alle Teilnehmenden erhalten ein festes Punktebudget, das sie auf die Optionen verteilen können. Wer einer Option mehr Punkte gibt, hat weniger Punkte für die anderen übrig.
+Die Punktabstimmung zeigt Prioritäten, wenn Abwägungen nötig sind. Alle Teilnehmenden erhalten ein festes Punktebudget, das sie auf die Optionen verteilen können. Wer einer Option mehr Punkte gibt, hat weniger Punkte für die anderen übrig.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## Wann du Verteilen verwendest
+## Wann du die Punktabstimmung verwendest
 
-Verwende Verteilen, wenn Zeit, Geld, Aufmerksamkeit oder andere Ressourcen begrenzt sind. Es eignet sich gut dafür:
+Verwende die Punktabstimmung, wenn Zeit, Geld, Aufmerksamkeit oder andere Ressourcen begrenzt sind. Sie eignet sich gut dafür:
 
 - Aufgaben für den nächsten Planungszeitraum zu priorisieren;
 - ein Beteiligungsbudget auf Projekte aufzuteilen;
@@ -43,7 +43,7 @@ Verwende Verteilen, wenn Zeit, Geld, Aufmerksamkeit oder andere Ressourcen begre
 - eine feste Anzahl ehrenamtlicher Arbeitsstunden zu verteilen; oder
 - herauszufinden, welche Verbesserungen den Mitgliedern am wichtigsten sind.
 
-Die Punkte zeigen relative Prioritäten, keine Menge, die Loomio automatisch zuteilt. Verwende [Bewerten](/en/user_manual/polls/score/), wenn jede Option eine hohe Bewertung erhalten können soll, ohne dass dadurch die Unterstützung für eine andere sinkt.
+Die Punkte zeigen relative Prioritäten, keine Menge, die Loomio automatisch zuteilt. Verwende eine [Bewertungsabstimmung](/en/user_manual/polls/score/), wenn jede Option eine hohe Bewertung erhalten können soll, ohne dass dadurch die Unterstützung für eine andere sinkt.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -57,7 +57,7 @@ Der All Hands Sailing Club verfügt über 12.000 $ Überschuss, die für die Sai
 
 Beschreibe die Entscheidung und was die Punkte darstellen. Füge Optionen mit vergleichbarem Umfang hinzu und lege dann **Punkte pro Person** fest. In diesem Beispiel erhält jede abstimmende Person sechs Punkte, die sie auf fünf Prioritäten der Vereinsflotte verteilen kann.
 
-![Das Formular der Abstimmung „Punkte verteilen“ mit fünf Vereinsprioritäten und sechs Punkten pro Person](form.png)
+![Das Formular der Punktabstimmung mit fünf Vereinsprioritäten und sechs Punkten pro Person](form.png)
 
 Ein sehr großes Punktebudget kann eine falsche Genauigkeit vermitteln. Wähle ein Budget, das groß genug ist, um Unterschiede sichtbar zu machen, aber klein genug, um Abwägungen zu erfordern. Stelle klar, ob alle Punkte auf eine einzige Option verteilt werden dürfen.
 
@@ -82,7 +82,7 @@ Im Ergebnis werden die Optionen nach der Gesamtzahl der erhaltenen Punkte geordn
 - **Bedeuten**: der Durchschnitt unter den Abstimmenden, die der Option Punkte gegeben haben; und
 - **Abstimmende**: wie viele Personen der Option mindestens einen Punkt gegeben haben.
 
-![Ergebnis der Abstimmung „Punkte verteilen“ mit prozentualem Anteil der Punkte, Gesamtpunktzahl, Durchschnitt und Anzahl der Abstimmenden pro Projekt](results.png)
+![Ergebnis der Punktabstimmung mit prozentualem Anteil der Punkte, Gesamtpunktzahl, Durchschnitt und Anzahl der Abstimmenden pro Projekt](results.png)
 
 In diesem Beispiel erhält **Wartung des Außenbordmotors für das Rettungs-RIB & UKW-Handfunkgeräte** die meisten Punkte insgesamt (14 Punkte von vier Abstimmenden), dicht gefolgt von **Segelkurs-Stipendien für Kinder und Jugendliche** (13 Punkte von fünf Abstimmenden). Der Vergleich der Gesamtpunktzahlen mit der Anzahl der Abstimmenden zeigt sowohl starke Unterstützung für die Sicherheitswartung als auch breiten Rückhalt für die Jugendstipendien.
 

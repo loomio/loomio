@@ -1,12 +1,12 @@
 ---
 title: Einstellungen
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -27,12 +27,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 007a87d6f1526077
+  introduction: 97c5eeb3085091b4
   add-content: a64ce78ce9df8c34
   voting-options: 9fb73d344e5d337c
   edit-voting-options: 4451e758354b19e5
@@ -53,9 +53,9 @@ generated:
   poll-settings: '094fe9bf1144a0b6'
   weighted-voting: c6b70e294473deb0
   quorum: 595990dd9eae40dd
-  shuffle-options: eb90257e21439ca7
-  step-2-voters: 9123790c2de46379
-  step-3-open-and-close: 162a728191eb2b86
+  shuffle-options: 60b6a2410892f064
+  step-2-voters: 0ffa117adb725bdb
+  step-3-open-and-close: e0500f0a047084cb
   open-change-closing-time-close-and-reopen: c7a95967f27d6679
 title_source: 74a883a037bc227f
 title_generated: f5750a5d7231e1f7
@@ -65,7 +65,13 @@ title_generated: f5750a5d7231e1f7
 
 # Einstellungen für Vorschläge und Abstimmungen
 
-Das Erstellen eines Vorschlags oder einer Abstimmung erfolgt in drei Schritten: **1. Details**, **2. Abstimmende** und **3. Öffnen & beenden**. Nichts wird gespeichert oder gesendet, bevor du Schritt 3 abgeschlossen hast. Du kannst also beim Einrichten deiner Abstimmung frei vor- und zurückgehen.
+Das Erstellen eines Vorschlags oder einer Abstimmung erfolgt in drei Schritten:
+
+1. **Details** – Titel, Details, Abstimmungsoptionen und Abstimmungseinstellungen.
+2. **Abstimmende** – wer abstimmen kann.
+3. **Öffnen & beenden** – wann die Abstimmung öffnet und endet und ob Abstimmende benachrichtigt werden.
+
+Nichts wird gespeichert oder gesendet, bevor du Schritt 3 abgeschlossen hast. Du kannst also beim Einrichten deiner Abstimmung frei vor- und zurückgehen.
 
 Nachdem eine Abstimmung gespeichert wurde, können Thread-Admins über die Abstimmungskarte die Details erneut öffnen, Abstimmende verwalten oder den Zeitplan zum Öffnen und Beenden anpassen.
 
@@ -174,7 +180,7 @@ Blende das Ergebnis der Abstimmung aus, damit Teilnehmende abstimmen können, oh
 
 #### Optionen mischen
 
-Wähle **Optionen in zufälliger Reihenfolge anzeigen** (verfügbar für Abstimmungen der Typen Auswählen, Bewerten, Verteilen, Ordnen und STV), um Reihenfolgeeffekte zu verringern.
+Wähle **Optionen in zufälliger Reihenfolge anzeigen** (verfügbar bei Mehrfachauswahl, Punktabstimmung, Bewertungsabstimmung, Rangfolge und Wahlen), um Reihenfolgeeffekte zu verringern.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Wenn deine Details und Einstellungen fertig sind, wähle **Weiter: Abstimmende**
 
 Wähle aus, wer eine Stimme erhält. Das Feld **Abstimmende finden oder einladen** ist mit der Standard-Zielgruppe der Vorlage vorausgefüllt – **Alle in der Gruppe** (oder **Jeder in der Diskussion** in einem direkten Thread), **Delegierte** oder leer für **Nur ausgewählte Personen**.
 
+![Schritt 2 beim Erstellen einer Abstimmung mit dem Schritt Abstimmende und ausgewähltem All Hands Sailing Club](proposal_voters.png)
+
 Du kannst Zielgruppen anpassen, eine Gruppe aufklappen, um einzelne Personen zu entfernen, oder Personen nach Namen oder E-Mail-Adresse hinzufügen. Wenn die eigene Gruppe oder der eigene Thread deiner Abstimmung ausgewählt ist, ist **Stimmen auch an Personen vergeben, die dieser Gruppe später beitreten** (bzw. **diesem Thread später**) standardmäßig aktiviert; deaktiviere die Option für eine feste Liste der Abstimmenden.
 
 Siehe [Abstimmende verwalten](/en/user_manual/polls/manage_voters) für alle Details zum Auswählen von Zielgruppen, Einladen von Gästen und Anpassen individueller Stimmgewichte.
@@ -217,7 +225,7 @@ Wähle **Weiter: Öffnen & beenden**, sobald du bereit bist, Zeitplan und Benach
 
 Lege fest, wann die Abstimmung öffnet, wann sie endet und ob Abstimmende benachrichtigt werden sollen.
 
-![Der Dialog Öffnen & beenden mit Öffnungsoptionen, Enddatum und Endzeit sowie Benachrichtigungseinstellungen](proposal_open_and_close.png)
+![Schritt 3 beim Erstellen einer Abstimmung mit den Einstellungen für Öffnen & beenden sowie Benachrichtigungen](proposal_open_and_close.png)
 
 - **Wann öffnet die Abstimmung?**
   - **Abstimmung jetzt öffnen:** Speichert die Abstimmung und öffnet die Stimmabgabe sofort.

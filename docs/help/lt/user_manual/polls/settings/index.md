@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -21,12 +21,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 1ecd10e3bbd17383
+  introduction: cf6740720c7b70e1
   add-content: f8337485786e96b9
   voting-options: 7b5c09fa1ab23f2a
   edit-voting-options: a8b39b0aae034b6d
@@ -47,9 +47,9 @@ generated:
   poll-settings: 4596655424a86c17
   weighted-voting: b9a9a82b1bbcbdc7
   quorum: 845c5c6629e422a9
-  shuffle-options: 910d181a015b8db1
-  step-2-voters: aaf0de77a416c831
-  step-3-open-and-close: 14fc79e846559359
+  shuffle-options: 8cbc71d91ddc29d1
+  step-2-voters: 262f0365d6a331e0
+  step-3-open-and-close: 271ad6f57353295e
   open-change-closing-time-close-and-reopen: 6d4c0b738db51b13
 title: Nustatymai
 title_source: 74a883a037bc227f
@@ -57,7 +57,7 @@ title_generated: e3cb9a92bc7a8184
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -65,7 +65,13 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Pasiūlymo ir apklausos nustatymai
 
-Pasiūlymo ar apklausos kūrimas susideda iš trijų žingsnių: **1. Išsami informacija**, **2. Balsuotojai** ir **3. Atidarymas ir uždarymas**. Niekas neišsaugoma ir neišsiunčiama, kol neužbaigi 3 žingsnio, todėl kol nustatai balsavimą, gali laisvai judėti pirmyn ir atgal.
+Pasiūlymo ar apklausos kūrimas susideda iš trijų žingsnių:
+
+1. **Išsami informacija** — pavadinimas, išsami informacija, balsavimo parinktys ir apklausos nustatymai.
+2. **Balsuotojai** — kas gali balsuoti.
+3. **Atidarymas ir uždarymas** — kada balsavimas prasideda ir užsidaro, ir ar pranešti balsuotojams.
+
+Niekas neišsaugoma ir neišsiunčiama, kol neužbaigi 3 žingsnio, todėl kol nustatai balsavimą, gali laisvai judėti pirmyn ir atgal.
 
 Išsaugojus apklausą, gijos administratoriai apklausos kortelėje gali vėl atidaryti jos išsamią informaciją, valdyti balsuotojus arba koreguoti atidarymo ir uždarymo grafiką.
 
@@ -174,7 +180,7 @@ Paslėpk apklausos rezultatus, kad žmonės galėtų balsuoti nematydami, kaip b
 
 #### Maišyti parinktis
 
-Pasirink **Rodyti parinktis atsitiktine tvarka** (pasiekiama Pasirinkimo, Įvertinimo, Paskirstymo, Reitingavimo ir STV apklausose), kad sumažintum eiliškumo šališkumą.
+Pasirink **Rodyti parinktis atsitiktine tvarka** (pasiekiama Kelių pasirinkimų, Taškų skirstymo, Įvertinimo, Reitingavimo ir Rinkimų apklausose), kad sumažintum eiliškumo šališkumą.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,11 +208,13 @@ Kai išsami informacija ir nustatymai bus paruošti, pasirink **Toliau: Balsuoto
 
 Pasirink, kas gaus balsą. Laukas **Rasti arba pakviesti balsuotojus** iš anksto užpildytas numatytąja šablono balsuotojų auditorija – **Visi grupėje** (arba **Visi gijoje** tiesioginėje gijoje), **Delegatai** arba paliktas tuščias parinkčiai **Tik pasirinkti žmonės**.
 
+![2 apklausos kūrimo žingsnis, rodantis Balsuotojų žingsnį su pasirinkta grupe „All Hands Sailing Club“](proposal_voters.png)
+
 Gali koreguoti auditorijas, išskleisti grupę, kad pašalintum atskirus žmones, arba pridėti žmonių pagal vardą ar el. pašto adresą. Kai pasirinkta pačios apklausos grupė arba gija, pagal numatytuosius nustatymus pažymėta **Suteikti balsus ir vėliau prie šios grupės prisijungusiems žmonėms** (arba **prie šios gijos**); nuimk žymėjimą, jei nori fiksuoto balsuotojų sąrašo.
 
 Daugiau informacijos apie auditorijų pasirinkimą, svečių kvietimą ir individualių balso svorių koregavimą rasi puslapyje [Balsuotojų valdymas](/en/user_manual/polls/manage_voters).
 
-Pasirink **Toliau: Atidarymas ir uždarymas**, kad nustatytum laiką ir pranešimus.
+Pasirink **Toliau: Atidarymas ir uždarymas**, kai norėsi nustatyti laiką ir pranešimus.
 
 <!-- translation-section: step-3-open-and-close -->
 
@@ -217,7 +225,7 @@ Pasirink **Toliau: Atidarymas ir uždarymas**, kad nustatytum laiką ir praneši
 
 Nuspręsk, kada prasidės balsavimas, kada jis užsidarys ir ar pranešti balsuotojams.
 
-![Atidarymo ir uždarymo dialogo langas, rodantis atidarymo parinktis, pabaigos datą ir laiką bei pranešimų nustatymus](proposal_open_and_close.png)
+![3 apklausos kūrimo žingsnis, rodantis Atidarymo ir uždarymo laiko bei pranešimų nustatymus](proposal_open_and_close.png)
 
 - **Kada prasideda balsavimas?**
   - **Atidaryti balsavimą dabar:** išsaugo apklausą ir iškart pradeda balsavimą.

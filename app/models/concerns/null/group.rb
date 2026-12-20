@@ -227,11 +227,13 @@ module Null::Group
       'consensus' => 4,
       'gradients_of_agreement' => 5,
       'poll' => 6,
-      'score' => 7,
-      'dot_vote' => 8,
-      'ranked_choice' => 9,
-      'meeting' => 10,
-      'count' => 11,
+      'meeting' => 7,
+      'event' => 8,
+      'dot_vote' => 9,
+      'score' => 10,
+      'ranked_choice' => 11,
+      'stv' => 12,
+      'count' => 13,
     }
   end
 

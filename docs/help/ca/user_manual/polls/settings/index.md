@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -21,12 +21,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: bd2317c51c1e499e
+  introduction: 235eae56bd7269bc
   add-content: 0dc028d218d1648c
   voting-options: bc07439e3b6e0808
   edit-voting-options: bcf04efdb45c059a
@@ -47,9 +47,9 @@ generated:
   poll-settings: f75c3f5f9693d1ab
   weighted-voting: 9ee3f3510a645cf3
   quorum: 35bc90a142131310
-  shuffle-options: d8abc4a422073989
-  step-2-voters: b90c667e465eda3c
-  step-3-open-and-close: 7c4cad6feb2da0d4
+  shuffle-options: 5917a75c139e91ff
+  step-2-voters: 5cf94e9721f85251
+  step-3-open-and-close: f4f4656b92b0870b
   open-change-closing-time-close-and-reopen: 86ecc1d5ca7f6a46
 title: Configuració
 title_source: 74a883a037bc227f
@@ -57,7 +57,7 @@ title_generated: 32797c3505790a86
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -65,7 +65,13 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Configuració de propostes i enquestes
 
-Crear una proposta o enquesta segueix tres passos: **1. Detalls**, **2. Votants** i **3. Obertura i tancament**. No es desa ni s'envia res fins que acabes el pas 3, de manera que pots anar endavant i enrere lliurement mentre configures la votació.
+Crear una proposta o enquesta segueix tres passos:
+
+1. **Detalls** — títol, detalls, opcions de vot i configuració de l'enquesta.
+2. **Votants** — qui pot votar.
+3. **Obertura i tancament** — quan s'obre i es tanca la votació, i si cal notificar els votants.
+
+No es desa ni s'envia res fins que acabes el pas 3, de manera que pots anar endavant i enrere lliurement mentre configures la votació.
 
 Després de desar una enquesta, els admins del fil poden tornar a obrir-ne els detalls, gestionar els votants o ajustar l'horari d'obertura i tancament des de la targeta de l'enquesta.
 
@@ -174,7 +180,7 @@ Amaga els resultats de l'enquesta perquè les persones puguin votar sense veure 
 
 #### Barreja les opcions
 
-Selecciona **Mostra les opcions en ordre aleatori** (disponible en enquestes de tipus Tria, Puntua, Reparteix, Ordena i STV) per reduir el biaix d'ordre.
+Selecciona **Mostra les opcions en ordre aleatori** (disponible en enquestes d'Opció múltiple, Vot per punts, Enquesta de puntuació, Vot preferencial i Elecció) per reduir el biaix d'ordre.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Quan tinguis llestos els detalls i la configuració, selecciona **Següent: Vota
 
 Tria qui rebrà un vot. El camp **Trobar o convidar votants** comença emplenat amb el públic votant predeterminat de la plantilla: **Tothom del grup** (o **Tothom que sigui part del fil** en un fil directe), **Delegats** o en blanc per a **Només persones seleccionades**.
 
+![Pas 2 de la creació d'una enquesta que mostra el pas Votants amb All Hands Sailing Club seleccionat](proposal_voters.png)
+
 Pots ajustar els públics, desplegar un grup per eliminar persones concretes o afegir-hi persones per nom o adreça electrònica. Quan se selecciona el grup o el fil propi de l'enquesta, **Assigna vots també a qui s'uneixi a aquest grup més endavant** (o **a aquest fil més endavant**) està marcat per defecte; desmarca-ho per tenir una llista fixa de votants.
 
 Consulta [Gestionar els votants](/en/user_manual/polls/manage_voters) per obtenir tots els detalls sobre com triar públics, convidar convidats i ajustar els pesos del vot individuals.
@@ -217,7 +225,7 @@ Tria **Següent: Obertura i tancament** quan estiguis a punt per definir el cale
 
 Decideix quan s'obre la votació, quan es tanca i si cal notificar els votants.
 
-![El quadre de diàleg Obertura i tancament que mostra les opcions d'obertura, la data i hora de tancament i la configuració de notificacions](proposal_open_and_close.png)
+![Pas 3 de la creació d'una enquesta que mostra la configuració d'horaris d'Obertura i tancament i de notificacions](proposal_open_and_close.png)
 
 - **Quan s'obre la votació?**
   - **Obre la votació ara:** Desa l'enquesta i obre la votació immediatament.

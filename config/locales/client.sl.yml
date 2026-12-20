@@ -209,14 +209,14 @@ sl:
     proposal: predlog
     count: zbiranje prijav
     check: preverjanje čuta
-    poll: anketa
     dot_vote: glasovanje s pikami
     meeting: časovna anketa
     ranked_choice: prednostno razvrščanje
-    score: ocenjevalna anketa
     question: krog vprašanj
-    stv: Volitve STV
     event: dogodek
+    poll: večizbirna anketa
+    stv: volitve
+    score: ocenjevalna anketa
   common:
     value: "%{value}"
     admin_menu: Administratorski meni
@@ -2078,14 +2078,14 @@ sl:
     check_title: Preverjanje smisla
     poll_title: Anketa
     meeting: Srečanje
-    score_title: Ocenjevalna anketa
     dot_vote_title: Glasovanje s pikami
     meeting_title: Časovna anketa
     ranked_choice_title: Prednostno razvrščanje
     gradients_of_agreement_title: Gradienti soglasja
     majority_title: Večina
-    stv_title: Volitve STV
     event_title: Dogodek
+    score_title: Ocenjevalna anketa
+    stv_title: Volitve
   poll_option_form:
     edit_option: Možnost urejanja
     option_name: Ime možnosti
@@ -3040,21 +3040,22 @@ sl:
       question_hint: Povabite k postavljanju vprašanj in komentarjev na vaš predlog
       show_thumbs: Pokaži palec
       show_thumbs_hint: Volivci izbirajo med palcem gor, dol, vstran ali roko gor
-      choose: Izbira
       simple_poll: Preprosta anketa
       choose_hint: Volivci izberejo najboljšo možnost (ali možnosti)
-      score: Ocenjevanje
       score_hint: Volivci vsaki možnosti dodelijo oceno
-      allocate: Razdelitev
       allocate_hint: Volivci razdelijo določeno število točk med možnostmi
       ranked_choice: Prednostno razvrščanje
       ranked_choice_hint: Volivci razvrstijo možnosti od najbolj priljubljene do najmanj priljubljene
       time_poll: Časovna anketa
       time_poll_hint: Volivci navedejo, kdaj so na voljo za sestanek
-      rank: Razvrščanje
       time: Čas
-      stv: Volitve STV
-      stv_hint: Sorazmerno izvolite več zmagovalcev z uporabo enega prenosljivega glasu
+      choose: Večkratna izbira
+      rank: Prednostno razvrščanje
+      score: Ocenjevalna anketa
+      allocate: Glasovanje s pikami
+      stv: Volitve
+      stv_hint: Izvolite enega ali več zmagovalcev s sistemom enojnega prenosljivega glasu (STV)
+      event_rsvp: Prijava na dogodek
     process: Postopek
     process_name: Naslov predloge
     process_name_hint: Kako se imenuje ta predloga? Npr. nasvet o vlogi, preverjanje temperature, odobritev zapisnika

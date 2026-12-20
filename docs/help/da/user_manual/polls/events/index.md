@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 9b379c50d421d48d
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 35e0e773a630d603
+  introduction: 3c2c5c3f26aeb310
   schedule: 9e7a5f601a7e119a
   attendance: 3d6a2d9fd5260b5a
   changes: 07effe53558f46eb
-title: Begivenheder
-title_source: 8d14f6e72de8f18a
-title_generated: 497b88f55e2ca807
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Begivenhedstilmelding
+title_source: f9d5e50989eec0cc
+title_generated: 49cec3f833ba66c5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ translated:
 
 Brug en **Begivenhed** til at planlægge en begivenhed og bekræfte, hvem der kommer. Begivenheder har fuld kalenderintegration: inviterede modtager standard kalenderinvitationer (`.ics`) og kan acceptere, markere som foreløbig eller afvise direkte fra deres kalenderapp – eller svare i Loomio med **Deltager**, **Måske** eller **Deltager ikke**.
 
-Vælg **Begivenhed**, når du starter en afstemning, vælg **Opret begivenhed** i [gruppe- eller oversigtskalenderen](/en/user_manual/groups/calendar), eller vælg **Opret en begivenhed** på en [konklusion for en tidsafstemning](/en/user_manual/polls/meeting_polls#share-an-outcome). En tidsafstemning finder det bedste tidspunkt; en begivenhed beder folk om at bekræfte deltagelse på det valgte tidspunkt.
+Vælg **Begivenhedstilmelding**, når du starter en afstemning, vælg **Opret begivenhed** i [gruppe- eller oversigtskalenderen](/en/user_manual/groups/calendar), eller vælg **Opret en begivenhed** på en [konklusion for en tidsafstemning](/en/user_manual/polls/meeting_polls#share-an-outcome). En tidsafstemning finder det bedste tidspunkt; en begivenhed beder folk om at bekræfte deltagelse på det valgte tidspunkt.
 
 <!-- translation-section: schedule -->
 

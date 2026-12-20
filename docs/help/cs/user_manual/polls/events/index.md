@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 9b379c50d421d48d
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 0d53004d99a45c73
+  introduction: e24183f50de7df95
   schedule: ffd7aabff6581c3f
   attendance: eb6d4e190ac6af65
   changes: 39f8eb4542b586c6
-title: Události
-title_source: 8d14f6e72de8f18a
-title_generated: b650fa1a4ebe67a0
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Účast na události
+title_source: f9d5e50989eec0cc
+title_generated: 853c35acfc8bf57c
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
 # Události
 
-Pomocí **Události** naplánuj událost a potvrď, kdo přijde. Události zahrnují plnohodnotnou integraci s kalendářem: pozvaní obdrží standardní kalendářové pozvánky (`.ics`) a mohou je přijmout, označit jako nezávazné nebo odmítnout přímo ve své kalendářové aplikaci — nebo odpovědět v Loomiu možnostmi **Přijdu**, **Možná** nebo **Neúčastní se**.
+Použij **Událost** k naplánování události a potvrzení, kdo přijde. Události zahrnují plnohodnotnou integraci s kalendářem: pozvaní obdrží standardní kalendářové pozvánky (`.ics`) a mohou je přijmout, označit jako nezávazné nebo odmítnout přímo ve své kalendářové aplikaci — nebo odpovědět v Loomiu možnostmi **Přijdu**, **Možná** nebo **Neúčastní se**.
 
-Při zakládání ankety vyber **Událost**, zvol **Vytvořit událost** v [kalendáři skupiny nebo přehledu](/en/user_manual/groups/calendar), nebo vyber **Vytvořit událost** u [závěru výběru termínu](/en/user_manual/polls/meeting_polls#share-an-outcome). Výběr termínu najde nejlepší čas; Událost požádá lidi o potvrzení účasti ve zvoleném čase.
+Při zakládání ankety vyber **Účast na události**, zvol **Vytvořit událost** v [kalendáři skupiny nebo přehledu](/en/user_manual/groups/calendar), nebo vyber **Vytvořit událost** u [závěru výběru termínu](/en/user_manual/polls/meeting_polls#share-an-outcome). Výběr termínu najde nejlepší čas; Událost požádá lidi o potvrzení účasti ve zvoleném čase.
 
 <!-- translation-section: schedule -->
 

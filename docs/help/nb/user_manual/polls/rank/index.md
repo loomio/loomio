@@ -1,28 +1,28 @@
 ---
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: 483eb0ef11c17d85
-  when-to-use-rank: 06fe7eb34e592fd3
+  when-to-use-rank: 67c31c158bf16a05
   example-rank-bottle-designs: a622753861b4e0dd
   set-up-the-poll: f6e33fca07e24335
   vote: b7dd2712b86af9fe
   read-the-results: 5f4b11703e54928b
   share-an-outcome: 6115a69c21bb9464
 title: Rangering
-title_source: a4130d7d2c3a137f
+title_source: 256dc1a57370350e
 title_generated: 10dcdd9404eef8b2
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Bruk Rangering når preferanserekkefølgen er viktig og du ønsker én samlet re
 - velge reservealternativer i tillegg til et førstevalg; eller
 - gjøre en lang liste om til en rangert kortliste.
 
-Rangering bruker en poengbasert rekkefølge, ikke forholdstallsvalg. For å velge flere personer og samtidig sikre representasjon for ulike grupper av velgere, bruk et [STV-valg](/en/user_manual/polls/stv/).
+Rangering bruker en poengbasert rekkefølge, ikke forholdstallsvalg. For å velge én eller flere personer ved hjelp av preferansevalg (STV), bruk et [Valg](/en/user_manual/polls/stv/).
 
 <!-- translation-section: example-rank-bottle-designs -->
 

@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 2f86728a42519ef4
   set-members-vote-weights: 44110aacc0ba3c08
-  use-weighted-voting-in-a-poll: eaa7c20c30b196c9
-  results: 1f26f5545acdc8b3
+  use-weighted-voting-in-a-poll: 3c1e67f4ffee02f7
+  results: 7b95536f642da73b
 title: Kaalutud hääletamine
 title_source: 0b971991dfcacbab
 title_generated: 63e691652570e686
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ Kui su grupp kasutab kaalutud hääletamist korduva protsessi jaoks, luba **Kasu
 
 ![Seade Kasuta kaalutud hääletamist hääletuses](poll-setting.png)
 
-Kaalutud hääletamine töötab järgmiste hääletusetüüpidega: [Ettepanek](/en/user_manual/polls/proposals), [Valik](/en/user_manual/polls/choose), [Hindamine](/en/user_manual/polls/score), [Jagamine](/en/user_manual/polls/allocate) ja [Järjestamine](/en/user_manual/polls/rank).
+Kaalutud hääletamine töötab järgmiste hääletusetüüpidega: [Ettepanek](/en/user_manual/polls/proposals), [Valikvastustega hääletus](/en/user_manual/polls/choose), [Punktide jagamine](/en/user_manual/polls/allocate), [Hindamishääletus](/en/user_manual/polls/score) ja [Järjestamine](/en/user_manual/polls/rank).
 
 Saad kombineerida kaalutud hääletamist [anonüümse hääletamisega](/en/user_manual/polls/anonymous_voting) samades hääletusetüüpides. Kui mõlemad seaded on lubatud, seadista hääletus järgmiselt:
 
@@ -70,14 +70,14 @@ Vali **Halda hääletajaid** ja seejärel kellegi nime kõrval olev kaal, et muu
 
 Nimeliste hääletuste puhul näitavad tulemused tavalisi ja kaalutud kogusummasid kõrvuti:
 
-- Ettepaneku ja Valiku hääletused näitavad veerge **Hääled** ja **Kaalutud hääled**.
-- Hindamise, Jagamise ja Järjestamise hääletused näitavad veerge **Punktid** ja **Kaalutud punktid**.
+- Ettepaneku ja valikvastustega hääletused näitavad veerge **Hääled** ja **Kaalutud hääled**.
+- Punktide jagamise, hindamishääletuse ja järjestamise hääletused näitavad veerge **Punktid** ja **Kaalutud punktid**.
 
 Anonüümsete kaalutud hääletuste puhul näitavad tulemused ainult kaalutud kogusummasid ja protsente, nii et valikupõhiseid hääletajate arve ei saa üksikute hääletajate tuvastamiseks kaalutud kogusummadega kombineerida.
 
 Diagramm kuvab kaalutud tulemust. Vali mõni veerupäis, et kuvada diagrammil hoopis see veerg. Kõik, kes näevad hääli, näevad ka iga hääletaja kaalu.
 
-Ettepaneku ja Valiku hääletustes näitab **Ei ole hääletanud** ülejäänud hääletajate arvu veerus **Hääled** ja ülejäänud kaalu veerus **Kaalutud hääled**. Need veerud ja **% hääleõiguslikust hääle kaalust** hõlmavad diagrammil ka inimesi, kes ei ole hääletanud. **% antud hääle kaalust** jätab rea **Ei ole hääletanud** tühjaks ja jätab selle diagrammilt välja.
+Ettepaneku ja valikvastustega hääletustes näitab **Ei ole hääletanud** ülejäänud hääletajate arvu veerus **Hääled** ja ülejäänud kaalu veerus **Kaalutud hääled**. Need veerud ja **% hääleõiguslikust hääle kaalust** hõlmavad diagrammil ka inimesi, kes ei ole hääletanud. **% antud hääle kaalust** jätab rea **Ei ole hääletanud** tühjaks ja jätab selle diagrammilt välja.
 
 Hääle kaalud kehtivad ka [kvoorumi](/en/user_manual/polls/quorum) ja [häälte osakaalu nõuete](/en/user_manual/polls/vote_share_requirements) puhul.
 

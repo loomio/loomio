@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 9b379c50d421d48d
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: e2d1eccb72c5c86a
+  introduction: 9fbd75487b00f73e
   schedule: d436db0049e6d6bc
   attendance: fe81708b0421da60
   changes: 89f7479cd70e7c0c
-title: Esdeveniments
-title_source: 8d14f6e72de8f18a
-title_generated: cc64370a942bcf63
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Confirmació d'assistència
+title_source: f9d5e50989eec0cc
+title_generated: 195b62c405678b34
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ translated:
 
 Fes servir un **Esdeveniment** per programar un esdeveniment i confirmar qui hi assistirà. Els Esdeveniments inclouen una integració completa amb el calendari: les persones convidades reben invitacions de calendari estàndard (`.ics`) i poden acceptar, marcar com a provisional o rebutjar directament des de la seva aplicació de calendari — o respondre a Loomio amb **Hi vaig**, **Potser** o **No assisteixen**.
 
-Tria **Esdeveniment** quan iniciïs una enquesta, tria **Crea un esdeveniment** des del [calendari del grup o del tauler](/en/user_manual/groups/calendar) o tria **Crea un esdeveniment** a la [conclusió d'una enquesta d'horari](/en/user_manual/polls/meeting_polls#share-an-outcome). Una enquesta d'horari troba el millor horari; un Esdeveniment demana a les persones que confirmin l'assistència a l'horari triat.
+Tria **Confirmació d'assistència** quan iniciïs una enquesta, tria **Crea un esdeveniment** des del [calendari del grup o del tauler](/en/user_manual/groups/calendar) o tria **Crea un esdeveniment** a la [conclusió d'una enquesta d'horari](/en/user_manual/polls/meeting_polls#share-an-outcome). Una enquesta d'horari troba el millor horari; un Esdeveniment demana a les persones que confirmin l'assistència a l'horari triat.
 
 <!-- translation-section: schedule -->
 

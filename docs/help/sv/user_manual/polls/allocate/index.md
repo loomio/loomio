@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: d10125de19b0e07a
-  when-to-use-allocate: 31bd4a88c84bfaf2
+  introduction: b95e03383e52bcfb
+  when-to-use-allocate: c98330f133bef48c
   example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
-  set-up-the-poll: 2cb6f394ee5170b8
+  set-up-the-poll: f1cccd6ca9873b41
   vote: 4f38bd9f706584ba
-  read-the-results: 5dba3c34d374e462
+  read-the-results: dbbe36219ea86a38
   share-an-outcome: 3d4840a8b6bd9d2c
 generated:
-  introduction: 566b19c4d935a620
-  when-to-use-allocate: 2552be520e7f07ba
+  introduction: 04565e09f1aaad22
+  when-to-use-allocate: cd449beb3e9af1b1
   example-set-priorities-for-an-annual-strategy-review: 0b300f8244fc3911
-  set-up-the-poll: b997f05da0d10a6c
+  set-up-the-poll: d5d4b7574d4c8dd5
   vote: bbc569c27be60db9
-  read-the-results: 90e04b63e175ff8b
+  read-the-results: b98d350e72a1ca8f
   share-an-outcome: '03480c652bbb0c66'
-title: Fördelning
-title_source: c927a8a7c2ce230c
-title_generated: 8397a03869c6825c
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Prickomröstning
+title_source: cfb6448820cbc815
+title_generated: aa3950f0409b4a39
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Fördelning
+# Prickomröstning
 
-Fördelning, ibland kallad prickomröstning, visar prioriteringar när avvägningar behövs. Varje deltagare får ett fast antal poäng att fördela mellan alternativen. Fler poäng till ett alternativ innebär färre poäng till de andra.
+Prickomröstning visar prioriteringar när avvägningar behövs. Varje deltagare får ett fast antal poäng att fördela mellan alternativen. Fler poäng till ett alternativ innebär färre poäng till de andra.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## När du ska använda Fördelning
+## När du ska använda prickomröstning
 
-Använd Fördelning när tid, pengar, uppmärksamhet eller någon annan resurs är begränsad. Det passar bra för att:
+Använd prickomröstning när tid, pengar, uppmärksamhet eller någon annan resurs är begränsad. Det passar bra för att:
 
 - prioritera arbete inför nästa planeringsperiod;
 - fördela en medborgarbudget mellan projekt;
@@ -43,7 +43,7 @@ Använd Fördelning när tid, pengar, uppmärksamhet eller någon annan resurs �
 - fördela ett fast antal volontärtimmar; eller
 - identifiera vilka förbättringar som är viktigast för medlemmarna.
 
-Poängen visar relativa prioriteringar, inte en mängd som Loomio fördelar automatiskt. Använd [Poäng](/en/user_manual/polls/score/) när varje alternativ kan få ett högt betyg utan att stödet för ett annat minskar.
+Poängen visar relativa prioriteringar, inte en mängd som Loomio fördelar automatiskt. Använd en [betygsomröstning](/en/user_manual/polls/score/) när varje alternativ kan få ett högt betyg utan att stödet för ett annat minskar.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Club har 12 000 dollar i överskottsmedel att investera tillba
 
 Beskriv beslutet och vad poängen representerar. Lägg till alternativ med liknande omfattning och ställ sedan in **Poäng per person**. I det här exemplet får varje väljare sex poäng att fördela mellan fem prioriteringar för klubbens flotta.
 
-![Formuläret för Fördelning som visar fem klubbprioriteringar och sex poäng per person](form.png)
+![Formuläret för prickomröstning som visar fem klubbprioriteringar och sex poäng per person](form.png)
 
 Ett mycket stort antal poäng kan ge en falsk bild av precision. Välj ett antal som är tillräckligt stort för att visa skillnader, men tillräckligt litet för att kräva avvägningar. Förtydliga om det är tillåtet att lägga alla poäng på ett alternativ.
 
@@ -82,7 +82,7 @@ Resultaten ordnar alternativen efter det totala antalet poäng de fått. De visa
 - **Betyda**: genomsnittet bland de väljare som gav alternativet poäng; och
 - **Väljare**: hur många personer som gav alternativet minst en poäng.
 
-![Resultat från en Fördelning-omröstning som visar andel poäng, totalt antal poäng, medelvärde och antal väljare för varje projekt](results.png)
+![Resultat från en prickomröstning som visar andel poäng, totalt antal poäng, medelvärde och antal väljare för varje projekt](results.png)
 
 I det här exemplet får **Service av utombordsmotor på räddnings-RIB och handhållna VHF-radioapparater** flest poäng totalt (14 poäng från fyra väljare), tätt följt av **Seglingsstipendier för ungdomar och gymnasieelever** (13 poäng från fem väljare). Att jämföra totalsummorna med antalet väljare visar både starkt stöd för säkerhetsunderhåll och brett stöd för ungdomsstipendier.
 

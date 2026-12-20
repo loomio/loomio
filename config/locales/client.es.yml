@@ -209,14 +209,14 @@ es:
     proposal: propuesta
     count: Apuntarse
     check: toma de pulso
-    poll: sondeo
     dot_vote: votación por puntos
     meeting: Coordinación de horario
     ranked_choice: votación preferencial
-    score: Encuesta de puntuación
     question: ronda de preguntas
-    stv: Elecciones STV
     event: evento
+    poll: opción múltiple
+    stv: elección
+    score: encuesta de puntuación
   common:
     value: "%{value}"
     admin_menu: Menú de administración
@@ -2112,14 +2112,14 @@ es:
     check_title: Toma de pulso
     poll_title: 'Encuesta '
     meeting: Reunión
-    score_title: Encuesta de puntuación
     dot_vote_title: Voto de puntos
     meeting_title: Coordinar horario
     ranked_choice_title: Votación preferencial
     gradients_of_agreement_title: Gradientes de concordancia
     majority_title: Mayoría
-    stv_title: Elecciones STV
     event_title: Evento
+    score_title: Encuesta de puntuación
+    stv_title: Elección
   poll_option_form:
     edit_option: Opción editar
     option_name: Nombre de la opción
@@ -3076,21 +3076,22 @@ es:
       question_hint: Invita preguntas y comentarios sobre tu propuesta.
       show_thumbs: Muestra de pulgares
       show_thumbs_hint: Los votantes eligen entre el pulgar hacia arriba, hacia abajo, hacia un lado o la mano hacia arriba.
-      choose: Elegir
       simple_poll: Encuesta simple
       choose_hint: Los votantes eligen la mejor opción (u opciones)
-      score: Puntuar
       score_hint: Los votantes asignan una puntuación a cada opción
-      allocate: Asignar
       allocate_hint: Los votantes asignan un presupuesto de puntos entre las opciones
       ranked_choice: Elección ordenada
       ranked_choice_hint: Los votantes ordenan las opciones desde la más preferida hasta la menos preferida
       time_poll: Encuesta de horario
       time_poll_hint: Los votantes indican cuándo están disponibles para reunirse
-      rank: Ordenar
       time: Tiempo
-      stv: Elecciones STV
-      stv_hint: Elegir a varios ganadores proporcionalmente mediante el voto único transferible.
+      choose: Opción múltiple
+      rank: Votación preferencial
+      score: Encuesta de puntuación
+      allocate: Votación por puntos
+      stv: Elección
+      stv_hint: Elige a uno o más ganadores con voto único transferible (STV)
+      event_rsvp: Asistencia al evento
     process: Proceso
     process_name: Título de la plantilla
     process_name_hint: "¿Cómo se llama esta plantilla? Por ejemplo, asesoramiento sobre roles, control de temperatura, aprobación de actas."

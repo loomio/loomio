@@ -209,14 +209,14 @@ ca:
     proposal: proposta
     count: inscripció
     check: tempteig
-    poll: enquesta
     dot_vote: vot per punts
     meeting: enquesta d'horari
     ranked_choice: vot preferencial
-    score: vot amb puntuació
     question: ronda de preguntes
-    stv: Eleccions STV
     event: esdeveniment
+    poll: opció múltiple
+    stv: elecció
+    score: enquesta de valoració
   common:
     value: "%{value}"
     admin_menu: Menú d'administració
@@ -2101,14 +2101,14 @@ ca:
     check_title: Tempteig
     poll_title: Enquesta
     meeting: Reunió
-    score_title: Enquesta per puntuació
     dot_vote_title: Vot per punts
     meeting_title: Enquesta d'horari
     ranked_choice_title: vot preferencial
     gradients_of_agreement_title: Gradients d'acord
     majority_title: Majoria
-    stv_title: Eleccions STV
     event_title: Esdeveniment
+    score_title: Enquesta de valoració
+    stv_title: Elecció
   poll_option_form:
     edit_option: Opció d'edició
     option_name: Nom de l'opció
@@ -3067,21 +3067,22 @@ ca:
       question_hint: Convida a preguntes i comentaris sobre la teva proposta
       show_thumbs: Mostrar els polzes
       show_thumbs_hint: Els votants trien polze amunt, avall, de costat o mà amunt
-      choose: Tria
       simple_poll: Enquesta senzilla
       choose_hint: Els votants trien la millor opció (o opcions)
-      score: Puntuació
       score_hint: Els votants assignen una puntuació a cada opció
-      allocate: Reparteix
       allocate_hint: Els votants assignen un pressupost de punts entre les opcions
       ranked_choice: Vot preferencial
       ranked_choice_hint: Els votants ordenen les opcions de més a menys preferides
       time_poll: Enquesta d'horari
       time_poll_hint: Els votants indiquen quan estan disponibles per reunir-se
-      rank: Ordena
       time: Temps
-      stv: Eleccions STV
-      stv_hint: Elegir diversos guanyadors proporcionalment mitjançant el vot únic transferible
+      choose: Opció múltiple
+      rank: Vot preferencial
+      score: Enquesta de valoració
+      allocate: Vot per punts
+      stv: Elecció
+      stv_hint: Elegeix un o més guanyadors amb el vot únic transferible (STV)
+      event_rsvp: Confirmació d'assistència
     process: Procés
     process_name: Títol de la plantilla
     process_name_hint: Com s'anomena aquesta plantilla? Per exemple, consells sobre rols, control de temperatura, aprovació d'actes.

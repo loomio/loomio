@@ -1,18 +1,18 @@
 ---
 title: Szavazási sablonok
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   who-can-manage-templates: 2f0ab3bdaf9d093a
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
+  response-options: 23c2535aeeb6fe69
   duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
@@ -20,13 +20,13 @@ sections:
   configure-the-template: 3c475f5b34fb061d
   edit-a-default-template: 1b5ee9581264bcc9
 generated:
-  introduction: a569cb56b3ea91ad
+  introduction: ae58044b65eb547e
   who-can-manage-templates: 224feac4774869e0
   create-a-poll-template: 40e0eddc7f902d7c
   template-title-subtitle-and-help: 6513075b3eba60ff
-  voting-method: b1e7952e8b2f712d
+  voting-method: 05dae96b9092b566
   example-title-details-and-tags: c40bcf44faa3517c
-  response-options: b7c87e2f6e9d8a96
+  response-options: 8bdf544974547d79
   duration-and-settings: 571453b5a6955245
   manage-the-template-list: adf11b272d172003
   save-a-poll-as-a-template: 3e9a9846193ef885
@@ -45,7 +45,7 @@ A szavazási sablonok újra felhasználható kiindulópontok, amelyek a **Szavaz
 
 Ezen az oldalon beállíthatod, hogy mely sablonok legyenek elérhetők egy csoport számára, vagy létrehozhatsz egyet a saját folyamatodhoz. Egy adott szavazáshoz a [Javaslatok](../proposals/) vagy a [Szavazások](../proposal_types/) oldalon találsz segítséget a sablon kiválasztásához. Egy teljes döntési folyamat támogatásához lásd a [Döntéshozatal](/guides/making-decisions/) oldalt.
 
-Szavazás indításakor válaszd ki a **Javaslat** vagy a **Szavazás** fület, majd válassz a csoport számára elérhető sablonok közül.
+Szavazás indításakor válassz egy sablont a **Javaslatok** vagy a **Szavazások** szakaszból.
 
 A sablon kitölti a bevezetőt, a mintatartalmat, a lehetőségeket és a beállításokat. A szavazás indítása előtt tekintsd át és igazítsd ezeket az adott döntéshez. Az új szavazás szerkesztése nem módosítja a sablont.
 
@@ -98,12 +98,13 @@ A címmel és az alcímmel magyarázd el, mikor érdemes a sablont választani. 
 Válaszd ki, mit kell kifejezniük a résztvevőknek, és hogyan kell kiszámítani az eredményt:
 
 - **Javaslat**: válaszolj egy állításra a meghatározott álláspontok egyikével;
-- **Kiválasztás**: válassz ki egy vagy több lehetőséget;
-- **Pontozás**: értékelj minden lehetőséget egy skálán;
-- **Pontelosztás**: oszd el a rendelkezésre álló korlátozott számú pontot;
-- **Rangsorolás**: rendezd a lehetőségeket a preferenciáid sorrendjébe;
-- **Időpontszavazás**: jelezd, mikor érsz rá; és
-- **STV**: rangsorold a jelölteket egy arányos, több győztest választó szavazáson.
+- **Feleletválasztós**: válassz ki egy vagy több lehetőséget;
+- **Időpontszavazás**: jelezd, mikor érsz rá;
+- **Esemény visszajelzés**: ütemezz be egy eseményt, és erősítsd meg, kik vesznek részt;
+- **Pontszavazás**: oszd el a rendelkezésre álló korlátozott számú pontot;
+- **Értékelő szavazás**: értékelj minden lehetőséget egy skálán;
+- **Rangsorolás**: rendezd a lehetőségeket a preferenciáid sorrendjébe; és
+- **Választás**: rangsorold a jelölteket egy átruházható szavazatos (STV) választáson.
 
 A szavazási mód megváltoztatása módosítja a sablonban elérhető mezőket és az eredmény kiszámítását.
 
@@ -117,7 +118,7 @@ Használj segítő kérdéseket vagy útmutatást a mintacímhez és a részlete
 
 ### Válaszlehetőségek
 
-Az olyan szavazási módoknál, mint a Javaslat és a Kiválasztás, beállíthatod a válaszlehetőségeket. Válaszd ki a lehetőség melletti ceruza ikont az alábbiak szerkesztéséhez:
+Az olyan szavazási módoknál, mint a Javaslat és a Feleletválasztós, beállíthatod a válaszlehetőségeket. Válaszd ki a lehetőség melletti ceruza ikont az alábbiak szerkesztéséhez:
 
 - **Opció neve**: a válasz rövid megnevezése;
 - **Ikon**: a válasz vizuális jelölése;

@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -21,12 +21,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: e6848e0a6a67800c
+  introduction: 657c8777ebdc279e
   add-content: 863e77a90c82609d
   voting-options: e2eca3c954fe6aaf
   edit-voting-options: 79ebb6f2de1bc72a
@@ -47,9 +47,9 @@ generated:
   poll-settings: '09b067acb9653fc4'
   weighted-voting: 78a8b1ac6cba8af0
   quorum: 1eb6fca61937e468
-  shuffle-options: aa16a7b23703f41a
-  step-2-voters: dbd6ad9a95403956
-  step-3-open-and-close: 4861ab14739a87e0
+  shuffle-options: 4b67cd71e6d5c12f
+  step-2-voters: 2f19a6519e2593cc
+  step-3-open-and-close: adfab3dc84fce02c
   open-change-closing-time-close-and-reopen: ef7bf159e5e5187a
 title: Innstillinger
 title_source: 74a883a037bc227f
@@ -57,7 +57,7 @@ title_generated: f61135856052856a
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -65,7 +65,13 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Innstillinger for forslag og avstemninger
 
-Å opprette et forslag eller en avstemning følger tre trinn: **1. Detaljer**, **2. Velgere** og **3. Åpne og lukke**. Ingenting lagres eller sendes før du fullfører trinn 3, så du kan bevege deg fritt frem og tilbake mens du setter opp avstemningen.
+Å opprette et forslag eller en avstemning følger tre steg:
+
+1. **Detaljer** – tittel, detaljer, stemmealternativer og avstemningsinnstillinger.
+2. **Velgere** – hvem som kan stemme.
+3. **Åpne og lukke** – når avstemningen åpner og lukker, og om velgerne skal varsles.
+
+Ingenting lagres eller sendes før du fullfører steg 3, så du kan bevege deg fritt frem og tilbake mens du setter opp avstemningen.
 
 Etter at en avstemning er lagret, kan trådadministratorer åpne detaljene igjen, administrere velgere eller justere tidspunktene for åpning og lukking fra avstemningskortet.
 
@@ -174,7 +180,7 @@ Skjul resultatene fra avstemningen slik at folk kan stemme uten å se hva andre 
 
 #### Bland alternativer
 
-Velg **Vis alternativene i tilfeldig rekkefølge** (tilgjengelig for avstemningstypene Valg, Poeng, Fordeling, Rangering og STV) for å redusere rekkefølgeeffekt.
+Velg **Vis alternativene i tilfeldig rekkefølge** (tilgjengelig for flervalg, prikkavstemning, poengavstemning, rangering og valg) for å redusere rekkefølgeeffekt.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Når detaljene og innstillingene er klare, velger du **Neste: Velgere**.
 
 Velg hvem som skal få en stemme. Feltet **Finn eller inviter velgere** er forhåndsutfylt med malens standardmålgruppe for velgere – **Alle i gruppen** (eller **Alle i tråden** i en direktetråd), **Delegater** eller tomt for **Bare utvalgte personer**.
 
+![Steg 2 i opprettelsen av en avstemning som viser Velgere-steget med All Hands Sailing Club valgt](proposal_voters.png)
+
 Du kan justere målgrupper, utvide en gruppe for å fjerne enkeltpersoner eller legge til personer etter navn eller e-postadresse. Når avstemningens egen gruppe eller tråd er valgt, er **Gi også stemme til personer som blir med i denne gruppen senere** (eller **denne tråden senere**) avkrysset som standard; fjern avkrysningen for en fast velgerliste.
 
 Se [Administrer velgere](/en/user_manual/polls/manage_voters) for fullstendige detaljer om hvordan du velger målgrupper, inviterer gjester og justerer individuelle stemmevekter.
@@ -217,7 +225,7 @@ Velg **Neste: Åpne og lukke** når du er klar til å angi tidspunkt og varsler.
 
 Bestem når avstemningen åpner, når den lukker, og om velgerne skal varsles.
 
-![Dialogboksen Åpne og lukke som viser åpningsalternativer, sluttdato og -tidspunkt og varselinnstillinger](proposal_open_and_close.png)
+![Steg 3 i opprettelsen av en avstemning som viser innstillinger for åpning, lukking og varsler](proposal_open_and_close.png)
 
 - **Når åpner avstemningen?**
   - **Åpne avstemningen nå:** Lagrer avstemningen og åpner stemmegivningen umiddelbart.

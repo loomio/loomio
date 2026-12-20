@@ -1,41 +1,41 @@
 ---
 title: Encuesta de puntuación
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: 8f0c377c79424f9d
-  when-to-use-score: 5bf1fe33b1c5a855
+  introduction: '0913b7460fe0000f'
+  when-to-use-score: ebce10cfa75a674a
   example-score-possible-trial-locations: f8302b368a93f17b
   set-up-the-poll: 30fa1da883c36384
   vote: 5584c04aad5f81ce
   read-the-results: b9bd3ddc3e6fd78d
   share-an-outcome: db72fd2cddb8fdd5
-title_source: 38e5a46cbc5ad328
+title_source: 450f616716c0c7a5
 title_generated: 15bc5583496aa329
 ---
 
 <!-- translation-section: introduction -->
 
-# Puntuar
+# Encuesta de puntuación
 
-Puntuar mide cómo valoran los participantes cada opción en una escala numérica común. A diferencia de Elegir, pide que cada persona responda a todas las opciones, mostrando tanto qué prefieren las personas como la intensidad de esa preferencia.
+Una encuesta de puntuación mide cómo valoran los participantes cada opción con una puntuación en una escala numérica común. A diferencia de la opción múltiple, pide que cada persona responda a todas las opciones, mostrando tanto qué prefieren las personas como la intensidad de esa preferencia.
 
 <!-- translation-section: when-to-use-score -->
 
-## Cuándo usar Puntuar
+## Cuándo usar una encuesta de puntuación
 
-Usa Puntuar cuando cada opción pueda valorarse de forma independiente con la misma pregunta. Funciona bien para:
+Usa una encuesta de puntuación cuando cada opción pueda valorarse de forma independiente con la misma pregunta. Funciona bien para:
 
 - evaluar cuánto ha avanzado cada parte de un proyecto;
 - valorar la importancia de varios principios;
@@ -43,7 +43,7 @@ Usa Puntuar cuando cada opción pueda valorarse de forma independiente con la mi
 - evaluar solicitudes de subvención con un criterio común; o
 - comparar la idoneidad de varias propuestas.
 
-Define qué significan los extremos inferior y superior de la escala para que todos interpreten los números de la misma manera. Usa [Elegir](/en/user_manual/polls/choose/) cuando solo necesites que se seleccionen opciones, o [Repartir](/en/user_manual/polls/allocate/) cuando los participantes deban priorizar dentro de un presupuesto limitado.
+Define qué significan los extremos inferior y superior de la escala para que todos interpreten los números de la misma manera. Usa [Opción múltiple](/en/user_manual/polls/choose/) cuando solo necesites que se seleccionen opciones, o [Votación por puntos](/en/user_manual/polls/allocate/) cuando los participantes deban priorizar dentro de un presupuesto limitado.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 

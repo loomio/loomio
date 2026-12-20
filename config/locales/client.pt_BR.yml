@@ -217,14 +217,14 @@ pt_BR:
     proposal: proposta
     count: opt-in
     check: Verificação de opinião
-    poll: enquete de escolha
     dot_vote: enquete de distribuição
     meeting: enquete de horário
     ranked_choice: enquete de classificação
-    score: enquete de pontuação
     question: rodada de perguntas
-    stv: Eleição STV
     event: evento
+    poll: múltipla escolha
+    stv: eleição
+    score: enquete de avaliação
   common:
     value: "%{value}"
     admin_menu: Menu de administração
@@ -2122,14 +2122,14 @@ pt_BR:
     check_title: Verificação de opinião
     poll_title: Consulta
     meeting: Reunião
-    score_title: Enquete de pontuação
     dot_vote_title: Enquete de distribuição
     meeting_title: Enquete de horário
     ranked_choice_title: Enquete de classificação
     gradients_of_agreement_title: Gradientes de concordância
     majority_title: Maioria
-    stv_title: Eleição STV
     event_title: Evento
+    score_title: Enquete de avaliação
+    stv_title: Eleição
   poll_option_form:
     edit_option: Editar opção
     option_name: Nome da opção
@@ -3085,21 +3085,22 @@ pt_BR:
       question_hint: Convide perguntas e comentários sobre sua proposta
       show_thumbs: Mostrar os polegares
       show_thumbs_hint: Os eleitores escolhem polegar para cima, para baixo, para o lado ou mão para cima
-      choose: Escolher
       simple_poll: Enquete simples
       choose_hint: Os eleitores escolhem a melhor opção (ou opções)
-      score: Pontuação
       score_hint: Os eleitores atribuem uma pontuação a cada opção
-      allocate: Alocar
       allocate_hint: Os eleitores alocam um orçamento de pontos entre as opções
       ranked_choice: Enquete de classificação
       ranked_choice_hint: Os eleitores organizam as opções em ordem da mais para a menos preferida
       time_poll: Enquete de horário
       time_poll_hint: Os eleitores indicam quando estão disponíveis para se reunir
-      rank: Classificação
       time: Tempo
-      stv: Eleição STV
-      stv_hint: Eleger vários vencedores proporcionalmente usando o Voto Único Transferível.
+      choose: Múltipla escolha
+      rank: Enquete de classificação
+      score: Enquete de avaliação
+      allocate: Enquete de distribuição
+      stv: Eleição
+      stv_hint: Eleja um ou mais vencedores usando o Voto Único Transferível (STV)
+      event_rsvp: Confirmação de presença
     process: Processo
     process_name: Título do modelo
     process_name_hint: 'Como você chama este modelo? Por exemplo: aconselhamento de funções, verificação de temperatura, aprovação de atas.'

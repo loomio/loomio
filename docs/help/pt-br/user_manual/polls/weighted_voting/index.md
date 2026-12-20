@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 16977f9bd761517a
   set-members-vote-weights: 3cf52eb56e817b15
-  use-weighted-voting-in-a-poll: 5d7dddef46f52872
-  results: 57d55102be589ac3
+  use-weighted-voting-in-a-poll: 11e5eb2e9701c535
+  results: ae41b56d30f39002
 title: Votação ponderada
 title_source: 0b971991dfcacbab
 title_generated: 217338839311fe74
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ Se seu grupo usa votação ponderada em um processo regular, ative **Usar votaç
 
 ![A configuração Usar votação ponderada em uma enquete](poll-setting.png)
 
-A votação ponderada funciona com estes tipos de enquete: [Proposta](/en/user_manual/polls/proposals), [Escolher](/en/user_manual/polls/choose), [Pontuar](/en/user_manual/polls/score), [Distribuir](/en/user_manual/polls/allocate) e [Classificar](/en/user_manual/polls/rank).
+A votação ponderada funciona com estes tipos de enquete: [Proposta](/en/user_manual/polls/proposals), [Múltipla escolha](/en/user_manual/polls/choose), [Enquete de distribuição](/en/user_manual/polls/allocate), [Enquete de avaliação](/en/user_manual/polls/score) e [Enquete de classificação](/en/user_manual/polls/rank).
 
 Você pode combinar a votação ponderada com a [votação anônima](/en/user_manual/polls/anonymous_voting) nesses mesmos tipos de enquete. Quando ambas as configurações estiverem ativadas, configure a enquete da seguinte forma:
 
@@ -70,14 +70,14 @@ Selecione **Gerenciar eleitores** e, em seguida, selecione o peso ao lado do nom
 
 Em enquetes nominais, os resultados mostram os totais sem ponderação e os totais ponderados lado a lado:
 
-- As enquetes dos tipos Proposta e Escolher mostram **Votos** e **Votos ponderados**.
-- As enquetes dos tipos Pontuar, Distribuir e Classificar mostram **Pontos** e **Pontos ponderados**.
+- As enquetes dos tipos Proposta e Múltipla escolha mostram **Votos** e **Votos ponderados**.
+- As enquetes de distribuição, de avaliação e de classificação mostram **Pontos** e **Pontos ponderados**.
 
 Em enquetes anônimas ponderadas, os resultados mostram apenas os totais e percentuais ponderados, para que a contagem de eleitores por opção não possa ser combinada com os totais ponderados para identificar eleitores individuais.
 
 O gráfico mostra o resultado ponderado. Selecione o cabeçalho de uma coluna para mostrar os dados dessa coluna no gráfico. Qualquer pessoa que possa ver os votos pode ver o peso do voto de cada eleitor.
 
-Nas enquetes dos tipos Proposta e Escolher, **Não votou** mostra o número de eleitores que ainda não votaram em **Votos** e a soma dos pesos dos votos desses eleitores em **Votos ponderados**. Essas colunas e **% do peso dos votos elegíveis** incluem no gráfico quem ainda não votou. **% do peso dos votos emitidos** deixa **Não votou** em branco e exclui essa categoria do gráfico.
+Nas enquetes dos tipos Proposta e Múltipla escolha, **Não votou** mostra o número de eleitores que ainda não votaram em **Votos** e a soma dos pesos dos votos desses eleitores em **Votos ponderados**. Essas colunas e **% do peso dos votos elegíveis** incluem no gráfico quem ainda não votou. **% do peso dos votos emitidos** deixa **Não votou** em branco e exclui essa categoria do gráfico.
 
 Os pesos de voto também se aplicam ao [quórum](/en/user_manual/polls/quorum) e aos [requisitos de proporção de votos](/en/user_manual/polls/vote_share_requirements).
 

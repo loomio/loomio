@@ -1,12 +1,12 @@
 ---
 title: Asetukset
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -27,12 +27,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: cbe3a2025f33c48e
+  introduction: a6722059ad07dc7c
   add-content: be4987337d7f8bd0
   voting-options: f573f9fd8501a46b
   edit-voting-options: b1f58bdf01b72c19
@@ -53,19 +53,27 @@ generated:
   poll-settings: 6cd3b6a2452e6591
   weighted-voting: 5e8470605074422a
   quorum: a9c05f288b3ad1b3
-  shuffle-options: 2c96b9e89bc64a27
-  step-2-voters: 6c18ce738be6f95d
-  step-3-open-and-close: 9de5f64088ed9a46
+  shuffle-options: 14545db7671c514c
+  step-2-voters: 67c3c9b710a7917e
+  step-3-open-and-close: 79d8aa6ed35df54e
   open-change-closing-time-close-and-reopen: e6d35eaf6ec360e1
 title_source: 74a883a037bc227f
 title_generated: 8af481aba70ae8df
+needs_review:
+  introduction: use "vaihtoehto" instead of "asetukset" for "option"
 ---
 
 <!-- translation-section: introduction -->
 
 # Ehdotusten ja kyselyjen asetukset
 
-Ehdotuksen tai kyselyn luominen etenee kolmessa vaiheessa: **1. Tiedot**, **2. Äänestäjät** ja **3. Avaa ja sulje**. Mitään ei tallenneta tai lähetetä ennen kuin suoritat vaiheen 3 loppuun, joten voit liikkua vapaasti edestakaisin äänestystä määrittäessäsi.
+Ehdotuksen tai kyselyn luominen etenee kolmessa vaiheessa:
+
+1. **Tiedot** – otsikko, tiedot, äänestysvaihtoehdot ja kyselyn asetukset.
+2. **Äänestäjät** – ketkä voivat äänestää.
+3. **Avaa ja sulje** – milloin äänestys avautuu ja sulkeutuu sekä ilmoitetaanko äänestäjille.
+
+Mitään ei tallenneta tai lähetetä ennen kuin suoritat vaiheen 3 loppuun, joten voit liikkua vapaasti edestakaisin äänestystä määrittäessäsi.
 
 Kun kysely on tallennettu, ketjun ylläpitäjät voivat avata sen tiedot uudelleen, hallita äänestäjiä tai muuttaa sen avautumis- ja sulkeutumisaikataulua kyselykortista.
 
@@ -174,7 +182,7 @@ Piilota kyselyn tulokset, jotta ihmiset voivat äänestää näkemättä, miten 
 
 #### Sekoita vaihtoehdot
 
-Valitse **Näytä vaihtoehdot satunnaisessa järjestyksessä** (käytettävissä Valinta-, Pisteytys-, Pistejako-, Järjestys- ja STV-kyselyissä) vähentääksesi järjestyksestä johtuvaa vinoumaa.
+Valitse **Näytä vaihtoehdot satunnaisessa järjestyksessä** (käytettävissä monivalinta-, pisteäänestys-, arviointi-, etusijajärjestys- ja vaalikyselyissä) vähentääksesi järjestyksestä johtuvaa vinoumaa.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +210,8 @@ Kun tiedot ja määritykset ovat valmiit, valitse **Seuraava: Äänestäjät**.
 
 Valitse, ketkä saavat äänen. **Etsi tai kutsu äänestäjiä** -kenttä on esitäytetty mallin oletusyleisöllä: **Kaikki ryhmässä** (tai **Kaikki ketjussa** suorassa ketjussa), **Edustajat** tai tyhjänä vaihtoehtoa **Vain valitut henkilöt** varten.
 
+![Kyselyn luomisen vaihe 2, jossa näkyy Äänestäjät-vaihe ja valittuna All Hands Sailing Club](proposal_voters.png)
+
 Voit muokata kohderyhmiä, avata ryhmän poistaaksesi yksittäisiä henkilöitä tai lisätä henkilöitä nimen tai sähköpostiosoitteen perusteella. Kun kyselyn oma ryhmä tai ketju on valittuna, **Anna ääni myös tähän ryhmään myöhemmin liittyville** (tai **tähän ketjuun myöhemmin liittyville**) on oletuksena valittuna; poista valinta, jos haluat kiinteän äänestäjäluettelon.
 
 Katso [Äänestäjien hallinta](/en/user_manual/polls/manage_voters) saadaksesi tarkemmat tiedot kohderyhmien valitsemisesta, vieraiden kutsumisesta ja yksittäisten äänipainojen säätämisestä.
@@ -217,7 +227,7 @@ Valitse **Seuraava: Avaa ja sulje**, kun olet valmis asettamaan ajankohdat ja il
 
 Päätä, milloin äänestys avautuu, milloin se sulkeutuu ja ilmoitetaanko äänestäjille.
 
-![Avaa ja sulje -valintaikkuna, jossa näkyvät avausvaihtoehdot, sulkemispäivä ja -aika sekä ilmoitusasetukset](proposal_open_and_close.png)
+![Kyselyn luomisen vaihe 3, jossa näkyvät Avaa ja sulje -aikataulu- ja ilmoitusasetukset](proposal_open_and_close.png)
 
 - **Milloin äänestys avautuu?**
   - **Avaa äänestys nyt:** Tallentaa kyselyn ja avaa äänestyksen heti.

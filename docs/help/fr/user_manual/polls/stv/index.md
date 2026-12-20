@@ -1,14 +1,14 @@
 ---
-title: Élections STV
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Élection
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -21,9 +21,9 @@ sections:
   exporting-ballots: 582555dd13633bf0
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
-  introduction: e6627ec3ca77987d
-  when-to-use-stv: 64a78fd465a346ae
-  creating-an-stv-election: bd3df0965fda3457
+  introduction: c5462df11965d57e
+  when-to-use-stv: 2d17c346e6f42cea
+  creating-an-stv-election: 6eccdc0161170448
   number-of-seats: e8537a6fc1f0d842
   counting-method: 869065671aae17b0
   quota-type: 44bbb7cc4a74eb53
@@ -35,38 +35,38 @@ generated:
   round-by-round-details: aef956d0a5924f98
   exporting-ballots: 6498997f3f958bd0
   share-an-outcome: 7c61d23625a7eb68
-title_source: cd3e1a4cdc2456a6
-title_generated: b63ff19253676749
+title_source: 4e5c805d417e4c1e
+title_generated: 9be277ff2a13f2da
 ---
 
 <!-- translation-section: introduction -->
 
-# Élections STV
+# Élection
 
-Le **vote unique transférable (STV)** est une méthode de vote par classement permettant d’élire une ou plusieurs personnes parmi un ensemble de candidats. Lors des élections à plusieurs sièges, il assure une représentation proportionnelle, de sorte que les candidats élus reflètent la diversité des points de vue des électeurs. Lorsqu’une seule personne est à élire, il fonctionne comme un vote à élimination instantanée.
+Le sondage **Élection** de Loomio utilise le **vote unique transférable (STV)**, une méthode de vote par classement permettant d’élire une ou plusieurs personnes parmi un ensemble de candidats. Lors des élections à plusieurs sièges, il assure une représentation proportionnelle, de sorte que les candidats élus reflètent la diversité des points de vue des électeurs. Lorsqu’une seule personne est à élire, il fonctionne comme un vote à élimination instantanée.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Quand utiliser le STV
+## Quand utiliser Élection
 
-Utilisez une élection STV lorsque vous souhaitez :
+Utilisez une Élection lorsque vous souhaitez :
 
 - Élire un **comité, un conseil d’administration ou une délégation** parmi un ensemble de candidats
 - Assurer une **représentation proportionnelle**, permettant aux courants minoritaires de remporter des sièges proportionnellement à leur soutien
 - Élire **une seule personne** par un vote à élimination instantanée, où les votes pour l’option ayant le moins de voix sont transférés vers les choix suivants des électeurs jusqu’à ce qu’une option obtienne la majorité
 
 >[!NOTE]
->Le STV est **différent** du [sondage Classer](/en/user_manual/polls/rank) de Loomio. Classer additionne les points de tous les choix pour produire un ordre de préférence global. Le STV utilise des tours d’élimination et des transferts de votes, et permet d’élire une ou plusieurs personnes.
+>Le STV est **différent** du [sondage de classement par préférence](/en/user_manual/polls/rank) de Loomio. Le classement par préférence additionne les points de tous les choix pour produire un ordre de préférence global. Le STV utilise des tours d’élimination et des transferts de votes, et permet d’élire une ou plusieurs personnes.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## Créer une élection STV
+## Créer une élection
 
-Lorsque vous lancez un sondage, choisissez **Élection STV** comme type de sondage, puis ajoutez les candidats comme options du sondage. Vous pouvez personnaliser le sondage en définissant le **nombre de sièges**, la **méthode de dépouillement** et le **type de quota**.
+Lorsque vous lancez un sondage, choisissez **Élection** comme type de sondage, puis ajoutez les candidats comme options du sondage. Vous pouvez personnaliser l’élection en définissant le **nombre de sièges**, la **méthode de dépouillement** et le **type de quota**.
 
 Dans cet exemple, All Hands Sailing Club élit trois membres du comité pour des mandats de deux ans. Le formulaire explique le rôle, présente cinq candidats et utilise le STV écossais avec le quota de Droop.
 
-![Le formulaire d’élection STV affichant trois sièges, le STV écossais, le quota de Droop et cinq candidats](form.png)
+![Le formulaire Élection affichant trois sièges, le STV écossais, le quota de Droop et cinq candidats](form.png)
 
 <!-- translation-section: number-of-seats -->
 

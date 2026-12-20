@@ -1,12 +1,12 @@
 ---
 title: Paramètres
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -27,12 +27,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: dc0180d482db248a
+  introduction: 9007940a264542dd
   add-content: f9a493a050be972b
   voting-options: e9aea39b70c7f5b9
   edit-voting-options: 72f7d97b6890edae
@@ -53,9 +53,9 @@ generated:
   poll-settings: 5490f95b060931a8
   weighted-voting: 8738d4107b2f8852
   quorum: 4adf582b3b1ef05b
-  shuffle-options: adb8657e11983628
-  step-2-voters: ee5950aeef12e472
-  step-3-open-and-close: ffcc972ef16e4293
+  shuffle-options: 17e729f1bbde9333
+  step-2-voters: fd9354ff3cfbb9c1
+  step-3-open-and-close: 600f927514683c73
   open-change-closing-time-close-and-reopen: 3b1f407d1c1212a7
 title_source: 74a883a037bc227f
 title_generated: '01923df7a446c42f'
@@ -65,7 +65,13 @@ title_generated: '01923df7a446c42f'
 
 # Paramètres des propositions et des sondages
 
-La création d’une proposition ou d’un sondage suit trois étapes : **1. Détails**, **2. Électeurs** et **3. Ouverture et clôture**. Rien n’est enregistré ni envoyé tant que vous n’avez pas terminé l’étape 3 ; vous pouvez donc revenir en arrière librement pendant la configuration de votre vote.
+La création d’une proposition ou d’un sondage suit trois étapes :
+
+1. **Détails** — titre, détails, options de vote et paramètres du sondage.
+2. **Électeurs** — qui peut voter.
+3. **Ouverture et clôture** — quand le vote s’ouvre et se clôture, et s’il faut avertir les électeurs.
+
+Rien n’est enregistré ni envoyé tant que vous n’avez pas terminé l’étape 3 ; vous pouvez donc revenir en arrière librement pendant la configuration de votre vote.
 
 Une fois un sondage enregistré, les administrateurs du fil peuvent rouvrir ses détails, gérer les électeurs ou ajuster ses horaires d’ouverture et de clôture depuis la carte du sondage.
 
@@ -174,7 +180,7 @@ Masquez les résultats du sondage pour que les personnes puissent voter sans voi
 
 #### Mélanger les options
 
-Sélectionnez **Afficher les options dans un ordre aléatoire** (disponible pour les sondages Choisir, Noter, Répartir, Classer et STV) afin de réduire le biais lié à l’ordre des options.
+Sélectionnez **Afficher les options dans un ordre aléatoire** (disponible pour les sondages Choix multiple, Vote à points, Sondage par notation, Classement par préférence et Élection) afin de réduire le biais lié à l’ordre des options.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Lorsque vos détails et paramètres sont prêts, sélectionnez **Suivant : Él
 
 Choisissez qui recevra un vote. Le champ **Trouver ou inviter des électeurs** est prérempli avec le public d’électeurs par défaut du modèle : **Tout le monde dans le groupe** (ou **Participants à la discussion** dans un fil direct), **Délégués**, ou laissé vide pour **Personnes sélectionnées uniquement**.
 
+![Étape 2 de la création d’un sondage affichant l’étape Électeurs avec All Hands Sailing Club sélectionné](proposal_voters.png)
+
 Vous pouvez ajuster les publics, développer un groupe pour retirer des personnes individuellement, ou ajouter des personnes par leur nom ou leur adresse e-mail. Lorsque le groupe ou le fil du sondage est sélectionné, l’option **Attribuer aussi un vote aux personnes qui rejoignent ce groupe plus tard** (ou **ce fil plus tard**) est cochée par défaut ; décochez-la pour obtenir une liste d’électeurs fixe.
 
 Consultez [Gérer les électeurs](/en/user_manual/polls/manage_voters) pour plus de détails sur le choix des publics, l’invitation d’invités et l’ajustement du poids du vote de chaque personne.
@@ -217,7 +225,7 @@ Sélectionnez **Suivant : Ouverture et clôture** lorsque vous êtes prêt à 
 
 Décidez quand le vote s’ouvre, quand il se clôture et s’il faut avertir les électeurs.
 
-![La boîte de dialogue Ouverture et clôture affichant les options d’ouverture, la date et l’heure de clôture et les paramètres de notification](proposal_open_and_close.png)
+![Étape 3 de la création d’un sondage affichant les paramètres d’horaires d’ouverture et de clôture ainsi que de notification](proposal_open_and_close.png)
 
 - **Quand le vote s'ouvre-t-il ?**
   - **Ouvrir le vote maintenant :** Enregistre le sondage et ouvre le vote immédiatement.

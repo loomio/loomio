@@ -3,7 +3,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -18,7 +18,7 @@ generated:
   introduction: 73042dbdee0df1b2
   find-the-right-help: f0038364ce4faa03
   proposals: 27b3068b4da557bc
-  polls: bdbb6bc59af00378
+  polls: 4453a5ce0803b3a7
   start-a-proposal-or-poll: b941a6a583bb91c8
   choose-whether-to-use-a-discussion: 2a29ab0de662684d
   in-a-discussion: 983ae5eb9e9d325c
@@ -35,7 +35,7 @@ title_generated: '085703a43c5772ed'
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 
 ## 투표
 
-참여자가 선택하거나, 점수를 매기거나, 배분하거나, 순위를 정하거나, 가능한 시간을 표시하거나, 선거에서 투표해야 할 때 투표를 사용하세요.
+참여자가 선택지를 고르거나, 가능한 시간을 표시하거나, 행사 참석 여부를 응답하거나, 점수를 배분하거나, 선택지를 평가하거나, 선호 순위를 매기거나, 선거에서 투표해야 할 때 투표를 사용하세요.
 
-- [선택](../choose/)은 선호도가 높은 선택지를 찾습니다.
-- [점수](../score/)는 정해진 척도로 모든 선택지를 평가합니다.
-- [배분](../allocate/)은 한정된 총점을 나누어 배분합니다.
-- [순위](../rank/)는 전체적인 선호 순서를 파악합니다.
+- [객관식 투표](../choose/)는 선호도가 높은 선택지를 찾습니다.
 - [일정 투표](../meeting_polls/)는 사람들이 참여할 수 있는 시간을 찾습니다.
-- [단기이양식 선거](../stv/)는 득표 비율에 따라 여러 당선자를 선출합니다.
+- [행사 참석 여부](../events/)는 일정을 잡고 누가 참석하는지 확인합니다.
+- [점 배분 투표](../allocate/)는 한정된 총점을 나누어 배분합니다.
+- [평점 투표](../score/)는 정해진 척도로 모든 선택지를 평가합니다.
+- [선호 순위 투표](../rank/)는 전체적인 선호 순서를 파악합니다.
+- [선거](../stv/)는 단기이양식 투표제(STV)를 사용하여 한 명 이상의 당선자를 선출합니다.
 
 각 투표를 비교하려면 [투표](../proposal_types/)를 참고하세요.
 

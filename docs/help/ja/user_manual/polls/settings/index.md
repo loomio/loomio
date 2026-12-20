@@ -1,12 +1,12 @@
 ---
 title: 設定
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -27,12 +27,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: f78f0ab37bd6eb0c
+  introduction: af66f073268feab5
   add-content: b7f5f3a9ae176d8a
   voting-options: 8621a4e07c409922
   edit-voting-options: f4cd770d45eeb9ab
@@ -53,9 +53,9 @@ generated:
   poll-settings: 7eb42318deff3cb6
   weighted-voting: a08382d5deae8945
   quorum: 204afa1dc5f00aa0
-  shuffle-options: 2bdfb9812231db96
-  step-2-voters: 54444da2aab81b6b
-  step-3-open-and-close: d6e745d0033b1eb8
+  shuffle-options: 75ceac953ba8e8da
+  step-2-voters: 87d8b1c05f81797b
+  step-3-open-and-close: 913a772838b61ceb
   open-change-closing-time-close-and-reopen: daf744c473dbb33e
 title_source: 74a883a037bc227f
 title_generated: 0d8619aae051ae34
@@ -65,7 +65,13 @@ title_generated: 0d8619aae051ae34
 
 # 提案とアンケートの設定
 
-提案やアンケートの作成は、**1. 詳細**、**2. 投票者**、**3. 開始と締め切り**の3つのステップで行います。ステップ3を完了するまで何も保存・送信されないため、投票の設定中は自由に前後のステップを行き来できます。
+提案やアンケートの作成は、3つのステップで行います。
+
+1. **詳細** — タイトル、詳細、投票の選択肢、およびアンケート設定。
+2. **投票者** — 誰が投票できるか。
+3. **開始と締め切り** — 投票の開始・締め切り日時と、投票者に通知するかどうか。
+
+ステップ3を完了するまで何も保存・送信されないため、投票の設定中は自由に前後のステップを行き来できます。
 
 アンケートの保存後も、スレッド管理者はアンケートカードから詳細を開き直したり、投票者を管理したり、開始・締め切りスケジュールを調整したりできます。
 
@@ -174,7 +180,7 @@ title_generated: 0d8619aae051ae34
 
 #### 選択肢をシャッフルする
 
-順序による偏りを減らすには、**選択肢をランダムな順序で表示する**を選択します（選択、スコア、配分、ランク、STVのアンケートで利用できます）。
+順序による偏りを減らすには、**選択肢をランダムな順序で表示する**を選択します（複数選択、ドット投票、評価アンケート、ランク投票、および選挙アンケートで利用できます）。
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ title_generated: 0d8619aae051ae34
 
 誰に投票権を付与するかを選択します。**有権者を探す、または招待する**欄には、テンプレートのデフォルトの対象者である**グループ内の全員**（ダイレクトスレッドの場合は**スレッド内の全員**）または**代表者**があらかじめ入力されています。**選択した人のみ**の場合は空欄になります。
 
+![All Hands Sailing Club が選択されたアンケート作成のステップ2（投票者）の画面](proposal_voters.png)
+
 対象者を調整したり、グループを展開して特定のメンバーを除外したり、名前やメールアドレスで人を追加したりできます。アンケートが属するグループまたはスレッドが選択されている場合、デフォルトで**後からこのグループに参加した人にも投票権を付与します**（または**このスレッドに参加した人**）にチェックが入っています。投票者を固定したい場合はチェックを外してください。
 
 対象者の選択、ゲストの招待、個別の票の重みの調整についての詳細は、[投票者の管理](/en/user_manual/polls/manage_voters)をご覧ください。
@@ -217,7 +225,7 @@ title_generated: 0d8619aae051ae34
 
 投票の開始日時、締め切り日時、および投票者への通知の有無を決めます。
 
-![開始の選択肢、締め切り日時、および通知設定が表示された「開始と締め切り」ダイアログ](proposal_open_and_close.png)
+![開始と締め切りの日時および通知設定が表示されたアンケート作成のステップ3の画面](proposal_open_and_close.png)
 
 - **投票はいつ開始しますか？**
   - **今すぐ投票を開始：** アンケートを保存し、すぐに投票を開始します。

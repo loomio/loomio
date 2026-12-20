@@ -209,14 +209,14 @@ nl_NL:
     proposal: voorstel
     count: opt-in
     check: gevoelscheck
-    poll: peiling
     dot_vote: puntenverdeling
     meeting: tijd peiling
     ranked_choice: gerangschikte keuze
-    score: scorepeiling
     question: vragen ronde
-    stv: STV-verkiezing
     event: evenement
+    poll: meerkeuze
+    stv: verkiezing
+    score: scorepeiling
   common:
     value: "%{value}"
     admin_menu: Beheerdersmenu
@@ -2101,14 +2101,14 @@ nl_NL:
     check_title: Gevoelscontrole
     poll_title: Peiling
     meeting: Ontmoeting
-    score_title: Peiling scoren
     dot_vote_title: Puntenverdeling
     meeting_title: Tijdpeiling
     ranked_choice_title: Keuzes rangschikken
     gradients_of_agreement_title: Gradiënten van overeenkomst
     majority_title: Meerderheid
-    stv_title: STV-verkiezing
     event_title: Evenement
+    score_title: Scorepeiling
+    stv_title: Verkiezing
   poll_option_form:
     edit_option: Optie bewerken
     option_name: Optie naam
@@ -3067,21 +3067,22 @@ nl_NL:
       question_hint: Nodig vragen en opmerkingen over uw voorstel uit
       show_thumbs: Duimen opsteken
       show_thumbs_hint: Kiezers kiezen voor duim omhoog, omlaag, zijwaarts of hand omhoog
-      choose: Kiezen
       simple_poll: Eenvoudige peiling
       choose_hint: Kiezers kiezen de beste optie (of opties)
-      score: Score
       score_hint: Kiezers kennen aan elke optie een score toe
-      allocate: Verdelen
       allocate_hint: Kiezers verdelen een budget van punten tussen de opties
       ranked_choice: Gerangschikte keuze
       ranked_choice_hint: Kiezers rangschikken de opties in volgorde van meest naar minst geprefereerd
       time_poll: Tijd peiling
       time_poll_hint: Kiezers geven aan wanneer zij beschikbaar zijn om te vergaderen
-      rank: Rangschikken
       time: Tijd
-      stv: STV-verkiezing
-      stv_hint: Kies meerdere winnaars proportioneel met behulp van de Single Transferable Vote.
+      choose: Meerkeuze
+      rank: Ranking
+      score: Scorepeiling
+      allocate: Puntenverdeling
+      stv: Verkiezing
+      stv_hint: Kies een of meer winnaars met Single Transferable Vote (STV)
+      event_rsvp: Evenement-RSVP
     process: Proces
     process_name: Sjabloontitel
     process_name_hint: 'Hoe noem je deze template? Bijvoorbeeld: Roladvies, Temperatuurcontrole, Goedkeuring van notulen.'

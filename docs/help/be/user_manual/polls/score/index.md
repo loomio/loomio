@@ -1,41 +1,41 @@
 ---
-title: Ацэнка
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Ацэначнае апытанне
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: eb099222fc6938c1
-  when-to-use-score: 9d19b6fecf01d3e5
+  introduction: d921f71be087d8f7
+  when-to-use-score: 94aa79b955190431
   example-score-possible-trial-locations: 361466bb6f260042
   set-up-the-poll: 628f5348241a3d77
   vote: 99b2198069c0cb24
   read-the-results: 844b5308d54360e8
   share-an-outcome: 66ea4cea63b7c631
-title_source: 38e5a46cbc5ad328
-title_generated: 1546ecfbfc911b4c
+title_source: 450f616716c0c7a5
+title_generated: 367c8c20a36b5a48
 ---
 
 <!-- translation-section: introduction -->
 
-# Ацэнка
+# Ацэначнае апытанне
 
-Ацэнка паказвае, як удзельнікі ацэньваюць кожны варыянт паводле агульнай лікавай шкалы. У адрозненне ад Выбару, гэты метад патрабуе ацаніць кожны варыянт, паказваючы і тое, якім варыянтам людзі аддаюць перавагу, і тое, наколькі моцная гэтая перавага.
+Ацэначнае апытанне паказвае, як удзельнікі ацэньваюць кожны варыянт баламі паводле агульнай лікавай шкалы. У адрозненне ад множнага выбару, яно патрабуе ацаніць кожны варыянт, паказваючы і тое, якім варыянтам людзі аддаюць перавагу, і тое, наколькі моцная гэтая перавага.
 
 <!-- translation-section: when-to-use-score -->
 
-## Калі выкарыстоўваць Ацэнку
+## Калі выкарыстоўваць ацэначнае апытанне
 
-Выкарыстоўвайце Ацэнку, калі кожны варыянт можна ацаніць незалежна паводле аднаго і таго ж пытання. Яна добра падыходзіць для:
+Выкарыстоўвайце ацэначнае апытанне, калі кожны варыянт можна ацаніць незалежна паводле аднаго і таго ж пытання. Яно добра падыходзіць для:
 
 - ацэнкі гатоўнасці кожнай часткі праекта;
 - ацэнкі важнасці некалькіх прынцыпаў;
@@ -43,7 +43,7 @@ title_generated: 1546ecfbfc911b4c
 - ацэнкі заявак на гранты паводле агульнага крытэрыю; або
 - параўнання прыдатнасці некалькіх прапаноў.
 
-Вызначце, што азначаюць ніжняя і верхняя межы шкалы, каб усе аднолькава разумелі лікі. Выкарыстоўвайце [Выбар](/en/user_manual/polls/choose/), калі трэба толькі выбраць варыянты, або [Размеркаванне](/en/user_manual/polls/allocate/), калі ўдзельнікі павінны расставіць прыярытэты ў межах абмежаванага бюджэту.
+Вызначце, што азначаюць ніжняя і верхняя межы шкалы, каб усе аднолькава разумелі лікі. Выкарыстоўвайце [Множны выбар](/en/user_manual/polls/choose/), калі трэба толькі выбраць варыянты, або [Размеркаванне балаў](/en/user_manual/polls/allocate/), калі ўдзельнікі павінны расставіць прыярытэты ў межах абмежаванага бюджэту.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 

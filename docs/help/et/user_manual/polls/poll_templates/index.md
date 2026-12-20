@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   create-a-poll-template: 0fafc6275b6c9153
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   edit-a-default-template: 1b5ee9581264bcc9
   configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
+  response-options: 23c2535aeeb6fe69
   duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
-  introduction: 71b5b6839a416818
+  introduction: 94f6c7901378bfa9
   create-a-poll-template: e87ada81605def30
   save-a-poll-as-a-template: 3ad126be1688a47d
   start-a-new-template: c754e9260fd3a8ed
   edit-a-default-template: 63c8296398a717f6
   configure-the-template: ecb4998a54dea4c5
   template-title-subtitle-and-help: f3b629af192c7394
-  voting-method: e132e3eabe725912
+  voting-method: 9f434a3d371d8c64
   example-title-details-and-tags: 251dcccdf09ad76e
-  response-options: 9ec284d09238d88a
+  response-options: 0f2080d25befd9e1
   duration-and-settings: 103d7a973e452df3
   manage-the-template-list: d53515f7f78ff143
   who-can-manage-templates: 6fb6a6a124851069
@@ -33,7 +33,7 @@ title_generated: 33b0b56543b76c9f
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -45,7 +45,7 @@ Hääletuse mallid on korduvkasutatavad lähtepunktid, mida kuvatakse, kui keegi
 
 Kasuta seda lehte, et seadistada, millised mallid on grupile kättesaadavad, või luua mall oma protsessi jaoks. Konkreetse hääletuse jaoks malli valimise kohta vaata [Ettepanekud](../proposals/) või [Hääletused](../proposal_types/). Tervikliku otsustusprotsessi läbiviimise kohta vaata [Otsuste tegemine](/guides/making-decisions/).
 
-Hääletuse alustamisel vali vahekaart **Ettepanek** või **Hääletus** ja vali grupile kättesaadav mall.
+Hääletuse alustamisel vali mall jaotisest **Ettepanekud** või **Hääletused**.
 
 Mall täidab eeltäidetud sissejuhatuse, näidissisu, valikud ja sätted. Vaata need enne hääletuse alustamist üle ja kohanda oma otsuse jaoks. Uue hääletuse muutmine ei muuda malli.
 
@@ -98,12 +98,13 @@ Kasuta pealkirja ja alapealkirja, et selgitada, millal malli valida. Lisa protse
 Vali, mida osalejad peavad väljendama ja kuidas tulemused arvutatakse:
 
 - **Ettepanek**: vasta väitele etteantud seisukohtadega;
-- **Valik**: vali üks või mitu valikut;
-- **Hindamine**: hinda iga valikut skaalal;
-- **Jagamine**: jaga piiratud punktieelarve valikute vahel;
-- **Järjestamine**: sea valikud eelistusjärjekorda;
-- **Ajahääletus**: märgi oma sobivad ajad; ja
-- **STV**: järjesta kandidaadid proportsionaalsel mitme võitjaga valimisel.
+- **Mitu valikut**: vali üks või mitu valikut;
+- **Ajahääletus**: märgi oma sobivad ajad;
+- **Sündmusele registreerumine**: planeeri sündmus ja kinnita, kes osaleb;
+- **Punktide jagamine**: jaga piiratud punktieelarve valikute vahel;
+- **Hindamishääletus**: hinda iga valikut skaalal;
+- **Järjestamine**: sea valikud eelistusjärjekorda; ja
+- **Valimised**: järjesta kandidaadid üksiku ülekantava hääle (STV) valimistel.
 
 Hääletusviisi muutmine muudab mallis saadaolevaid välju ja tulemuste arvutamist.
 
@@ -117,7 +118,7 @@ Kasuta näidispealkirja ja üksikasjade jaoks juhistekste, kui iga hääletus va
 
 ### Vastusevalikud
 
-Sellised hääletusviisid nagu Ettepanek ja Valik võimaldavad sul vastusevalikuid seadistada. Vali valiku kõrval olev pliiatsiikoon, et muuta:
+Sellised hääletusviisid nagu Ettepanek ja Mitu valikut võimaldavad sul vastusevalikuid seadistada. Vali valiku kõrval olev pliiatsiikoon, et muuta:
 
 - **Valiku nimi**: lühike vastusesilt;
 - **Ikoon**: selle visuaalne tähis;

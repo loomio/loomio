@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -21,12 +21,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 7e3799edaef41aca
+  introduction: 407e93a6588e4ab4
   add-content: ca8deefb6c5768c3
   voting-options: '085e7cc5a8e6a3e6'
   edit-voting-options: 831c839fa009a456
@@ -47,9 +47,9 @@ generated:
   poll-settings: 1186931d0c78f39e
   weighted-voting: 70c203d130ac2f7a
   quorum: ec46f121e84e6144
-  shuffle-options: fb5f8771ebe4fb7a
-  step-2-voters: cf998b2d29eff292
-  step-3-open-and-close: 409d9c761f2978d1
+  shuffle-options: 2dc33c378c1b1408
+  step-2-voters: 0312eaf0a8f107d8
+  step-3-open-and-close: 32a1c081350c8996
   open-change-closing-time-close-and-reopen: 071c99758d49f0c8
 title: Nastavení
 title_source: 74a883a037bc227f
@@ -57,7 +57,7 @@ title_generated: e01356eccc8f89e7
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -65,7 +65,13 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Nastavení návrhů a anket
 
-Vytvoření návrhu nebo ankety má tři kroky: **1. Podrobnosti**, **2. Hlasující** a **3. Otevření a uzavření**. Dokud nedokončíš krok 3, nic se neuloží ani neodešle, takže se při nastavování hlasování můžeš volně vracet zpět a pokračovat dál.
+Vytvoření návrhu nebo ankety má tři kroky:
+
+1. **Podrobnosti** – název, podrobnosti, možnosti hlasování a nastavení ankety.
+2. **Hlasující** – kdo může hlasovat.
+3. **Otevření a uzavření** – kdy se hlasování otevře a uzavře a jestli se mají hlasující upozornit.
+
+Dokud nedokončíš krok 3, nic se neuloží ani neodešle, takže se při nastavování hlasování můžeš volně vracet zpět a pokračovat dál.
 
 Po uložení ankety mohou správci vlákna na kartě ankety znovu otevřít její podrobnosti, spravovat hlasující nebo upravit plán jejího otevření a uzavření.
 
@@ -174,7 +180,7 @@ Skryj výsledky ankety, aby lidé mohli hlasovat, aniž by viděli, jak hlasoval
 
 #### Zamíchat možnosti
 
-Vyber **Zobrazit možnosti v náhodném pořadí** (dostupné u anket typu Výběr, Hodnocení, Rozdělení, Seřazení a STV), aby se omezilo zkreslení dané pořadím možností.
+Vyber **Zobrazit možnosti v náhodném pořadí** (dostupné u anket typu Výběr z více možností, Rozdělení bodů, Hodnocení, Seřazení možností a Volby), aby se omezilo zkreslení dané pořadím možností.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Až budou podrobnosti a nastavení připravené, vyber **Další: Hlasující**.
 
 Vyber, kdo dostane hlas. Pole **Najít nebo pozvat hlasující** je předvyplněné výchozím okruhem hlasujících podle šablony – **Všichni ve skupině** (nebo **Všichni ve vlákně** v přímém vlákně), **Delegáti**, nebo prázdné pro **Jen vybraní lidé**.
 
+![Krok 2 vytváření ankety s krokem Hlasující a vybranou skupinou All Hands Sailing Club](proposal_voters.png)
+
 Okruhy můžeš upravit, rozbalit skupinu a odebrat jednotlivce, nebo přidat lidi podle jména či e-mailové adresy. Když je vybraná vlastní skupina nebo vlákno ankety, je ve výchozím nastavení zaškrtnutá možnost **Přidělit hlas také lidem, kteří se ke skupině připojí později** (nebo **k tomuto vláknu později**); odškrtni ji, pokud chceš pevný seznam hlasujících.
 
 Podrobnosti o výběru okruhů, zvaní hostů a úpravě individuálních vah hlasů najdeš v sekci [Správa hlasujících](/en/user_manual/polls/manage_voters).
@@ -217,7 +225,7 @@ Až budeš mít hotovo a budeš chtít nastavit časování a oznámení, vyber 
 
 Rozhodni, kdy se hlasování otevře, kdy se uzavře a jestli se mají hlasující upozornit.
 
-![Dialog Otevření a uzavření s možnostmi otevření, datem a časem uzavření a nastavením oznámení](proposal_open_and_close.png)
+![Krok 3 vytváření ankety s nastavením času otevření, uzavření a oznámení](proposal_open_and_close.png)
 
 - **Kdy se hlasování otevře?**
   - **Otevřít hlasování hned:** Uloží anketu a okamžitě otevře hlasování.

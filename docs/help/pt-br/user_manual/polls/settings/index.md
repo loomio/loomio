@@ -1,12 +1,12 @@
 ---
 title: Configurações
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -27,12 +27,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 1bc5ae8c9b0d7e00
+  introduction: b9bc1aeaa7a0231e
   add-content: d27e0f64df3f018e
   voting-options: 521327d96da1b2bf
   edit-voting-options: 38407880001460c0
@@ -53,9 +53,9 @@ generated:
   poll-settings: e8812fbfc873c03f
   weighted-voting: a322cf57d2c2f47f
   quorum: aad98cdd3f1506c7
-  shuffle-options: 41e317f1f15c6b28
-  step-2-voters: f2bed766f257f40d
-  step-3-open-and-close: 24fd75c12432d95b
+  shuffle-options: 762f09179d414589
+  step-2-voters: 3afc1bc26a01d102
+  step-3-open-and-close: 101c651abb4a75b3
   open-change-closing-time-close-and-reopen: '092bb522079ed82f'
 title_source: 74a883a037bc227f
 title_generated: 76b0fb6ad18939ac
@@ -65,7 +65,13 @@ title_generated: 76b0fb6ad18939ac
 
 # Configurações de propostas e enquetes
 
-A criação de uma proposta ou enquete segue três etapas: **1. Detalhes**, **2. Eleitores** e **3. Abertura e encerramento**. Nada é salvo ou enviado até que você conclua a etapa 3, portanto você pode avançar e voltar livremente enquanto configura sua votação.
+A criação de uma proposta ou enquete segue três etapas:
+
+1. **Detalhes** — título, detalhes, opções de voto e configurações da enquete.
+2. **Eleitores** — quem pode votar.
+3. **Abertura e encerramento** — quando a votação abre e encerra, e se os eleitores devem ser notificados.
+
+Nada é salvo ou enviado até que você conclua a etapa 3, portanto você pode avançar e voltar livremente enquanto configura sua votação.
 
 Depois que uma enquete é salva, os admins da conversa podem reabrir seus detalhes, gerenciar eleitores ou ajustar a programação de abertura e encerramento no cartão da enquete.
 
@@ -174,7 +180,7 @@ Oculte os resultados da enquete para que as pessoas possam votar sem ver como ou
 
 #### Embaralhar opções
 
-Selecione **Mostrar opções em ordem aleatória** (disponível em enquetes do tipo Escolher, Pontuar, Distribuir, Classificar e STV) para reduzir o viés de ordem.
+Selecione **Mostrar opções em ordem aleatória** (disponível em enquetes de múltipla escolha, enquetes de distribuição, enquetes de avaliação, enquetes de classificação e eleições) para reduzir o viés de ordem.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Quando seus detalhes e configurações estiverem prontos, selecione **Próximo: 
 
 Escolha quem receberá um voto. O campo **Encontre ou convide eleitores** começa preenchido com o público de eleitores padrão do modelo — **Todos no grupo** (ou **Todos no tópico** em uma conversa direta), **Delegados**, ou em branco para **Somente pessoas selecionadas**.
 
+![Etapa 2 da criação de uma enquete mostrando a etapa Eleitores com All Hands Sailing Club selecionado](proposal_voters.png)
+
 Você pode ajustar os públicos, expandir um grupo para remover pessoas individualmente ou adicionar pessoas por nome ou endereço de e-mail. Quando o próprio grupo ou a própria conversa da enquete está selecionado, a opção **Também conceder voto a quem entrar neste grupo depois** (ou **nesta conversa depois**) fica marcada por padrão; desmarque-a para manter uma lista fixa de eleitores.
 
 Consulte [Gerenciar eleitores](/en/user_manual/polls/manage_voters) para obter detalhes completos sobre como escolher públicos, convidar pessoas como convidados e ajustar pesos de voto individuais.
@@ -217,7 +225,7 @@ Selecione **Próximo: Abertura e encerramento** quando estiver pronto para defin
 
 Decida quando a votação abre, quando encerra e se deseja notificar os eleitores.
 
-![A caixa de diálogo Abertura e encerramento mostrando opções de abertura, data e hora de encerramento e configurações de notificação](proposal_open_and_close.png)
+![Etapa 3 da criação de uma enquete mostrando as configurações de horários e notificações de Abertura e encerramento](proposal_open_and_close.png)
 
 - **Quando a votação abre?**
   - **Abrir votação agora:** Salva a enquete e abre a votação imediatamente.

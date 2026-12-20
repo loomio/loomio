@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 5f8734be8ce698f3
   set-members-vote-weights: 7c548673db89ca9f
-  use-weighted-voting-in-a-poll: d59c7f79c27a33f9
-  results: 0ae9e3024c71cd26
+  use-weighted-voting-in-a-poll: e2fa737f2842d952
+  results: e7e11d9217affe1a
 title: 加重投票
 title_source: 0b971991dfcacbab
 title_generated: c3ab3c21bb14998e
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ translated:
 
 ![アンケートの「加重投票を使用する」設定](poll-setting.png)
 
-加重投票は、次のアンケート形式で使用できます。[提案](/en/user_manual/polls/proposals)、[選択](/en/user_manual/polls/choose)、[スコア](/en/user_manual/polls/score)、[配分](/en/user_manual/polls/allocate)、[ランク](/en/user_manual/polls/rank)です。
+加重投票は、次のアンケート形式で使用できます。[提案](/en/user_manual/polls/proposals)、[複数選択](/en/user_manual/polls/choose)、[ドット投票](/en/user_manual/polls/allocate)、[スコア投票](/en/user_manual/polls/score)、[ランク投票](/en/user_manual/polls/rank)です。
 
 これらの同じアンケート形式で、加重投票と[匿名投票](/en/user_manual/polls/anonymous_voting)を併用できます。両方の設定を有効にする場合は、次の手順でアンケートを設定します。
 
@@ -70,14 +70,14 @@ translated:
 
 記名アンケートでは、結果に重みを適用しない合計と、重みを適用した合計が並んで表示されます。
 
-- 提案と選択のアンケートでは、**投票**と**加重投票**が表示されます。
-- スコア、配分、ランクのアンケートでは、**ポイント**と**加重ポイント**が表示されます。
+- 提案と複数選択のアンケートでは、**投票**と**加重投票**が表示されます。
+- ドット投票、スコア投票、ランク投票のアンケートでは、**ポイント**と**加重ポイント**が表示されます。
 
 匿名の加重投票アンケートでは、結果に重みを適用した合計と割合のみが表示されるため、選択肢ごとの投票者数と重みを適用した合計を組み合わせて個々の投票者を特定することはできません。
 
 グラフには、重みを適用した結果が表示されます。列の見出しを選択すると、その列のデータをグラフに表示できます。投票を閲覧できる人は、各投票者の票の重みも閲覧できます。
 
-提案と選択のアンケートでは、**未投票**の行の**投票**列に未投票の人数が、**加重投票**列に未投票の票の重みの合計が表示されます。これらの列と**投票可能な票の重みに対する%**では、未投票の人もグラフに含まれます。**投票済みの票の重みに対する%**では、**未投票**の欄は空白になり、グラフからも除外されます。
+提案と複数選択のアンケートでは、**未投票**の行の**投票**列に未投票の人数が、**加重投票**列に未投票の票の重みの合計が表示されます。これらの列と**投票可能な票の重みに対する%**では、未投票の人もグラフに含まれます。**投票済みの票の重みに対する%**では、**未投票**の欄は空白になり、グラフからも除外されます。
 
 票の重みは、[定足数](/en/user_manual/polls/quorum)と[得票率の要件](/en/user_manual/polls/vote_share_requirements)にも適用されます。
 

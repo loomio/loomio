@@ -1,22 +1,22 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 9b379c50d421d48d
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: b0c291c9eab1de1c
+  introduction: 1ffe16842f650617
   schedule: b8459b0eb2d60edf
   attendance: 563368e2e2663ba9
   changes: 1bf38cb76a048138
-title: Eventi
-title_source: 8d14f6e72de8f18a
-title_generated: 4ee1a4bd1bc1828f
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: RSVP evento
+title_source: f9d5e50989eec0cc
+title_generated: 9e44a2346d391056
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -25,7 +25,7 @@ translated:
 
 Usa un **Evento** per programmare un evento e confermare chi parteciperà. Gli Eventi includono un'integrazione completa con il calendario: gli invitati ricevono inviti di calendario standard (`.ics`) e possono accettare, indicare una risposta provvisoria o rifiutare direttamente dalla propria app di calendario, oppure rispondere in Loomio con **Partecipo**, **Forse** o **Non partecipa**.
 
-Scegli **Evento** quando avvii un sondaggio, scegli **Crea evento** dal [calendario del gruppo o della dashboard](/en/user_manual/groups/calendar) oppure scegli **Crea un evento** nella [conclusione di un sondaggio appuntamento](/en/user_manual/polls/meeting_polls#share-an-outcome). Un sondaggio appuntamento trova l'orario migliore; un Evento chiede alle persone di confermare la partecipazione all'orario scelto.
+Scegli **RSVP evento** quando avvii un sondaggio, scegli **Crea evento** dal [calendario del gruppo o della dashboard](/en/user_manual/groups/calendar) oppure scegli **Crea un evento** nella [conclusione di un sondaggio appuntamento](/en/user_manual/polls/meeting_polls#share-an-outcome). Un sondaggio appuntamento trova l'orario migliore; un Evento chiede alle persone di confermare la partecipazione all'orario scelto.
 
 <!-- translation-section: schedule -->
 

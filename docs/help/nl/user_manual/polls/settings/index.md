@@ -1,12 +1,12 @@
 ---
 title: Instellingen
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -27,12 +27,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 4451386436e56208
+  introduction: 3ec0705c76ddc4c7
   add-content: 4e4ec55d80845feb
   voting-options: a11999af9a05f932
   edit-voting-options: 591c6b5211c9db18
@@ -53,9 +53,9 @@ generated:
   poll-settings: fd418f390595c02b
   weighted-voting: 96009de68dfae4ff
   quorum: 7c7461918972c3b3
-  shuffle-options: ca3d0eb181ee8995
-  step-2-voters: 0f72d434994c48ea
-  step-3-open-and-close: 3bd18b7570c5cf28
+  shuffle-options: 5984c1f4ba1793b2
+  step-2-voters: dd3b2438003c1e01
+  step-3-open-and-close: f71ccef258161b32
   open-change-closing-time-close-and-reopen: d39dea211029bf1c
 title_source: 74a883a037bc227f
 title_generated: 2701873dad7cb276
@@ -65,7 +65,13 @@ title_generated: 2701873dad7cb276
 
 # Instellingen voor voorstellen en peilingen
 
-Het maken van een voorstel of peiling verloopt in drie stappen: **1. Details**, **2. Kiezers** en **3. Openen & sluiten**. Er wordt niets opgeslagen of verzonden totdat je stap 3 hebt afgerond, zodat je vrij heen en weer kunt gaan terwijl je de peiling instelt.
+Het maken van een voorstel of peiling verloopt in drie stappen:
+
+1. **Details** — titel, details, stemopties en peilinginstellingen.
+2. **Kiezers** — wie kan stemmen.
+3. **Openen & sluiten** — wanneer het stemmen opent en sluit, en of kiezers een melding krijgen.
+
+Er wordt niets opgeslagen of verzonden totdat je stap 3 hebt afgerond, zodat je vrij heen en weer kunt gaan terwijl je de peiling instelt.
 
 Nadat een peiling is opgeslagen, kunnen thread-admins de details opnieuw openen, kiezers beheren of de openings- en sluitingstijd aanpassen vanaf de peilingkaart.
 
@@ -174,7 +180,7 @@ Verberg het resultaat van de peiling zodat mensen kunnen stemmen zonder te zien 
 
 #### Opties willekeurig ordenen
 
-Selecteer **Opties in willekeurige volgorde weergeven** (beschikbaar bij peilingen van het type Kiezen, Beoordelen, Verdelen, Rangschikken en STV) om volgordevertekening te verminderen.
+Selecteer **Opties in willekeurige volgorde weergeven** (beschikbaar bij peilingen van het type Meerkeuze, Puntenverdeling, Beoordelingspeiling, Ranking en Verkiezing) om volgordevertekening te verminderen.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Wanneer je details en instellingen klaar zijn, selecteer je **Volgende: Kiezers*
 
 Kies wie een stem krijgt. Het veld **Zoek of nodig kiezers uit** is vooraf ingevuld met de standaarddoelgroep van het sjabloon: **Iedereen in de groep** (of **Iedereen in de thread** in een directe thread), **Afgevaardigden**, of leeg voor **Alleen geselecteerde mensen**.
 
+![Stap 2 van het maken van een peiling met de stap Kiezers en All Hands Sailing Club geselecteerd](proposal_voters.png)
+
 Je kunt doelgroepen aanpassen, een groep uitklappen om personen te verwijderen, of mensen toevoegen op naam of e-mailadres. Wanneer de eigen groep of thread van je peiling is geselecteerd, staat **Geef ook stemmen aan mensen die later lid worden van deze groep** (of **deze thread later**) standaard aangevinkt; vink dit uit voor een vaste kiezerslijst.
 
 Zie [Kiezers beheren](/en/user_manual/polls/manage_voters) voor alle details over het kiezen van doelgroepen, het uitnodigen van gasten en het aanpassen van individuele stemgewichten.
@@ -217,7 +225,7 @@ Selecteer **Volgende: Openen & sluiten** wanneer je klaar bent om de timing en m
 
 Bepaal wanneer het stemmen opent, wanneer het sluit en of je kiezers een melding wilt sturen.
 
-![Het dialoogvenster Openen & sluiten met openingsopties, sluitingsdatum en -tijd en meldingsinstellingen](proposal_open_and_close.png)
+![Stap 3 van het maken van een peiling met de timing- en meldingsinstellingen voor Openen & sluiten](proposal_open_and_close.png)
 
 - **Wanneer opent het stemmen?**
   - **Stemmen nu openen:** Slaat de peiling op en opent het stemmen direct.

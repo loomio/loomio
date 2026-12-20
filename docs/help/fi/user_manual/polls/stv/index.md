@@ -1,14 +1,14 @@
 ---
-title: STV-vaalit
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Vaali
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -21,9 +21,9 @@ sections:
   exporting-ballots: 582555dd13633bf0
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
-  introduction: bc06642c6c0f3473
-  when-to-use-stv: 8214e8b0ce31bf99
-  creating-an-stv-election: 96759ec018441d9e
+  introduction: be5307846518a7a6
+  when-to-use-stv: c24a05554b7078d5
+  creating-an-stv-election: e9d9b6a29523f534
   number-of-seats: bdd6aab84899e0fc
   counting-method: f2ce1d1650138002
   quota-type: e63140a9d1894713
@@ -35,38 +35,38 @@ generated:
   round-by-round-details: ddf31a0c232d1f9d
   exporting-ballots: d226f324af38bbd6
   share-an-outcome: fd8a4bd35d814934
-title_source: cd3e1a4cdc2456a6
-title_generated: 5db74b13bec93710
+title_source: 4e5c805d417e4c1e
+title_generated: 592ffaff6ceb6dd3
 ---
 
 <!-- translation-section: introduction -->
 
-# STV-vaalit
+# Vaali
 
-**Siirtoäänivaali (STV)** on mieltymysjärjestykseen perustuva äänestystapa, jolla valitaan yksi tai useampi voittaja ehdokkaiden joukosta. Kun valitaan useita voittajia, se tuottaa suhteellisen edustuksen ja varmistaa, että valitut ehdokkaat edustavat äänestäjien erilaisia näkemyksiä. Kun valitaan yksi voittaja, se toimii siirtoäänimenettelynä, jossa vähiten ääniä saaneet ehdokkaat putoavat kierros kerrallaan.
+Loomion **Vaali**-kysely käyttää **siirtoäänivaalia (STV)**, joka on mieltymysjärjestykseen perustuva äänestystapa yhden tai useamman voittajan valitsemiseksi ehdokkaiden joukosta. Kun valitaan useita voittajia, se tuottaa suhteellisen edustuksen ja varmistaa, että valitut ehdokkaat edustavat äänestäjien erilaisia näkemyksiä. Kun valitaan yksi voittaja, se toimii siirtoäänimenettelynä, jossa vähiten ääniä saaneet ehdokkaat putoavat kierros kerrallaan.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Milloin STV-vaaleja kannattaa käyttää
+## Milloin Vaali-kyselyä kannattaa käyttää
 
-Käytä STV-vaaleja, kun haluat:
+Käytä Vaali-kyselyä, kun haluat:
 
 - Valita **toimikunnan, hallituksen tai edustajajoukon** ehdokkaiden joukosta
 - Varmistaa **suhteellisen edustuksen**, jossa vähemmistöryhmät voivat saada paikkoja kannatuksensa suhteessa
 - Valita **yhden voittajan** siirtoäänimenettelyllä, jossa vähiten ääniä saaneen vaihtoehdon äänet siirtyvät äänestäjien seuraaville valinnoille, kunnes jokin vaihtoehto saa enemmistön
 
 >[!NOTE]
->STV **ei** ole sama kuin Loomion [Järjestys-kysely](/en/user_manual/polls/rank). Järjestys laskee kaikkien valintojen pisteet yhteen ja muodostaa niiden perusteella vaihtoehtojen mieltymysjärjestyksen. STV käyttää pudotuskierroksia ja äänten siirtoja, ja se sopii sekä yhden että usean voittajan vaaleihin.
+>STV **ei** ole sama kuin Loomion [etusijajärjestyskysely](/en/user_manual/polls/rank). Etusijajärjestys laskee kaikkien valintojen pisteet yhteen ja muodostaa niiden perusteella vaihtoehtojen mieltymysjärjestyksen. STV käyttää pudotuskierroksia ja äänten siirtoja, ja se sopii sekä yhden että usean voittajan vaaleihin.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## STV-vaalien luominen
+## Vaalin luominen
 
-Kun aloitat kyselyn, valitse kyselytyypiksi **STV-vaalit** ja lisää sitten ehdokkaat kyselyn vaihtoehdoiksi. Voit mukauttaa kyselyä määrittämällä **paikkojen määrän**, **laskentamenetelmän** ja **kiintiötyypin**.
+Kun aloitat kyselyn, valitse kyselytyypiksi **Vaali** ja lisää sitten ehdokkaat kyselyn vaihtoehdoiksi. Voit mukauttaa vaalia määrittämällä **paikkojen määrän**, **laskentamenetelmän** ja **kiintiötyypin**.
 
 Tässä esimerkissä All Hands Sailing Club valitsee kolme toimikunnan jäsentä kaksivuotiskaudeksi. Lomakkeessa kuvataan tehtävä, luetellaan viisi ehdokasta ja käytetään skotlantilaista STV-menetelmää sekä Droopin kiintiötä.
 
-![STV-vaalien lomake, jossa näkyvät kolme paikkaa, skotlantilainen STV, Droopin kiintiö ja viisi ehdokasta](form.png)
+![Vaalilomake, jossa näkyvät kolme paikkaa, skotlantilainen STV, Droopin kiintiö ja viisi ehdokasta](form.png)
 
 <!-- translation-section: number-of-seats -->
 

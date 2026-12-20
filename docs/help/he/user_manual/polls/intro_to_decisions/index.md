@@ -1,6 +1,6 @@
 ---
 title: הצעות וסקרים
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,7 +9,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -24,7 +24,7 @@ generated:
   introduction: b302816fe97258ad
   find-the-right-help: eb70d02b90d39734
   proposals: fd377ff15e44f5a4
-  polls: 7b9bb76028c45e33
+  polls: '001738f0e6160d29'
   start-a-proposal-or-poll: 900753a7ab87d9b6
   choose-whether-to-use-a-discussion: 9ca9785b04823971
   in-a-discussion: 23cd846828bc584b
@@ -79,14 +79,15 @@ needs_review:
 
 ## סקרים
 
-ניתן להשתמש בסקר כשנדרשת מהמשתתפים בחירה, מתן ציון, הקצאת נקודות, דירוג, ציון זמינות או הצבעה בבחירות:
+ניתן להשתמש בסקר כשנדרש מהמשתתפים לבחור אפשרויות, לציין זמינות, לאשר הגעה לאירוע, להקצות נקודות, להעריך אפשרויות, לדרג העדפות או להצביע בבחירות:
 
-- [בחירה](../choose/) מזהה אפשרויות פופולריות;
-- [ציון](../score/) מעריך כל אפשרות לפי סולם ציונים;
-- [הקצאה](../allocate/) מחלקת תקציב מוגבל של נקודות;
-- [דירוג](../rank/) קובע סדר העדפה כולל;
+- [בחירה מרובה](../choose/) מזהה אפשרויות פופולריות;
 - [סקר זמן](../meeting_polls/) מוצא מתי אנשים זמינים;
-- [בחירות STV](../stv/) בוחרות כמה מועמדים באופן יחסי לתמיכה בהם.
+- [אישור הגעה לאירוע](../events/) מתזמן אירוע ומאשר מי מגיעים;
+- [הצבעת נקודות](../allocate/) מקצה תקציב מוגבל של נקודות;
+- [סקר דירוג](../score/) מעריך כל אפשרות לפי סולם ציונים;
+- [בחירה מדורגת](../rank/) קובעת סדר העדפה כולל;
+- [בחירות](../stv/) בוחרות זוכה אחד או יותר באמצעות הצבעה יחידה ניתנת להעברה (STV).
 
 להשוואה ביניהם, ניתן לעיין ב[סקרים](../proposal_types/).
 

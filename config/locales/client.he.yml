@@ -209,14 +209,14 @@ he:
     proposal: הצעה
     count: הרשמה
     check: בדיקת כיוון
-    poll: מִשׁאָל
     dot_vote: הצבעת נקודות
     meeting: סקר זמן
     ranked_choice: בחירה מדורגת
-    score: סקר ציון
     question: סבב שאלות
-    stv: בחירות STV
     event: אירוע
+    poll: בחירה מרובה
+    stv: בחירות
+    score: סקר דירוג
   common:
     value: "%{value}"
     admin_menu: תפריט ניהול
@@ -2097,14 +2097,14 @@ he:
     check_title: בדיקת כיוון
     poll_title: סקר
     meeting: פְּגִישָׁה
-    score_title: סקר ציון
     dot_vote_title: הצבעת נקודות
     meeting_title: סקר זמן
     ranked_choice_title: בחירה מדורגת
     gradients_of_agreement_title: שיפועים של הסכמה
     majority_title: רוֹב
-    stv_title: בחירות STV
     event_title: אירוע
+    score_title: סקר דירוג
+    stv_title: בחירות
   poll_option_form:
     edit_option: אפשרות עריכה
     option_name: שם האופציה
@@ -3059,21 +3059,22 @@ he:
       question_hint: הזמינו שאלות והערות על ההצעה שלכם
       show_thumbs: הרמת אגודלים
       show_thumbs_hint: הבוחרים בוחרים אגודל למעלה, למטה, הצידה או יד למעלה
-      choose: לִבחוֹר
       simple_poll: סקר פשוט
       choose_hint: הבוחרים בוחרים באפשרות (או האפשרויות) הטובה ביותר
-      score: צִיוּן
       score_hint: הבוחרים מקצים ניקוד לכל אפשרות
-      allocate: לְהַקְצוֹת
       allocate_hint: הבוחרים מקצים תקציב של נקודות בין האפשרויות
       ranked_choice: בחירה מדורגת
       ranked_choice_hint: הבוחרים מסדרים את האפשרויות לפי סדר מהמועדף ביותר לפחות
       time_poll: סקר זמן
       time_poll_hint: הבוחרים מציינים מתי הם זמינים להיפגש
-      rank: דַרגָה
       time: זְמַן
-      stv: בחירות STV
-      stv_hint: בחרו מספר זוכים באופן יחסי באמצעות הצבעה יחידה להעברה
+      choose: בחירה מרובה
+      rank: בחירה מדורגת
+      score: סקר דירוג
+      allocate: הצבעת נקודות
+      stv: בחירות
+      stv_hint: בחירת זוכה אחד או יותר בשיטת הקול היחיד הנייד (STV)
+      event_rsvp: אישור הגעה לאירוע
     process: תַהֲלִיך
     process_name: כותרת התבנית
     process_name_hint: 'איך קוראים לתבנית הזו? לדוגמה: ייעוץ לתפקיד, בדיקת חום, אישור פרוטוקול'

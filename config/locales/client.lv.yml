@@ -242,14 +242,14 @@ lv:
     proposal: priekšlikums
     count: pieteikšanās
     check: noskaņojuma pārbaude
-    poll: aptauja
     dot_vote: punktu sadale
     meeting: laika aptauja
     ranked_choice: sarindošana
-    stv: STV vēlēšanas
-    score: vērtēšanas aptauja
     question: jautājumu kārta
     event: pasākums
+    poll: vairāku variantu izvēle
+    stv: vēlēšanas
+    score: vērtēšanas aptauja
   mention_notifications_count:
     nobody_will_be_notified: Neviens netiks informēts
     one_person_will_be_notified: Tiks informēts 1 cilvēks
@@ -2471,14 +2471,14 @@ lv:
     check_title: Noskaņojuma pārbaude
     poll_title: Aptauja
     meeting: Tikšanās
-    score_title: Vērtēšanas aptauja
     dot_vote_title: Punktu sadale
     meeting_title: Laika aptauja
     ranked_choice_title: Sarindošana
-    stv_title: STV vēlēšanas
     majority_title: Vairākums
     gradients_of_agreement_title: Piekrišanas pakāpes
     event_title: Pasākums
+    score_title: Vērtēšanas aptauja
+    stv_title: Vēlēšanas
   poll_option_form:
     thumb_up: Īkšķis uz augšu
     thumb_down: Īkšķis uz leju
@@ -3018,21 +3018,22 @@ lv:
       question_hint: Aicini uzdot jautājumus un pievienot komentārus par savu priekšlikumu
       show_thumbs: Īkšķu balsojums
       show_thumbs_hint: Balsotāji izvēlas īkšķi uz augšu, uz leju, sānis vai paceltu roku
-      choose: Izvēle
       simple_poll: Vienkārša aptauja
       choose_hint: Balsotāji izvēlas labāko variantu (vai variantus)
-      score: Vērtējums
       score_hint: Balsotāji piešķir vērtējumu katram variantam
-      allocate: Sadale
       allocate_hint: Balsotāji sadala punktu budžetu starp variantiem
-      rank: Sarindošana
       ranked_choice: Sarindošana
       ranked_choice_hint: Balsotāji sakārto variantus secībā no vēlamākā līdz mazāk vēlamajam
-      stv: STV vēlēšanas
-      stv_hint: Ievēlēt vairākus uzvarētājus proporcionāli, izmantojot vienu nododamu balsi
       time: Laiks
       time_poll: Laika aptauja
       time_poll_hint: Balsotāji norāda, kad var tikties
+      choose: Vairāku izvēļu aptauja
+      rank: Sarindošana
+      score: Vērtēšanas aptauja
+      allocate: Punktu sadale
+      stv: Vēlēšanas
+      stv_hint: Ievēli vienu vai vairākus uzvarētājus, izmantojot vienas nododamās balss metodi (STV)
+      event_rsvp: Dalība pasākumā
     process: Process
     process_name: Veidnes nosaukums
     process_name_hint: Kā nosaukt šo veidni? Piem., Lomas padoms, Noskaņojuma pārbaude, Protokola apstiprināšana

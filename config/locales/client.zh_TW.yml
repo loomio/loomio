@@ -210,14 +210,14 @@ zh_TW:
     proposal: 提議
     count: 報名
     check: 意見徵詢
-    poll: 投票
     dot_vote: 點投票
     meeting: 時間投票
     ranked_choice: 排序選擇
-    score: 分數投票
     question: 問答環節
-    stv: 單記可轉移投票制選舉
     event: 活動
+    poll: 多項選擇
+    stv: 選舉
+    score: 評分投票
   common:
     value: "%{value}"
     admin_menu: 管理選單
@@ -2104,14 +2104,14 @@ zh_TW:
     check_title: 意見徵詢
     poll_title: 投票
     meeting: 會議
-    score_title: 分數投票
     dot_vote_title: 點投票
     meeting_title: 時間投票
     ranked_choice_title: 排序選擇
     gradients_of_agreement_title: 一致性梯度
     majority_title: 多數
-    stv_title: 單記可轉移投票制選舉
     event_title: 活動
+    score_title: 評分投票
+    stv_title: 選舉
   poll_option_form:
     edit_option: 編輯選項
     option_name: 選項名稱
@@ -3068,21 +3068,22 @@ zh_TW:
       question_hint: 歡迎就你的提案提出問題和評論
       show_thumbs: 豎起大拇指
       show_thumbs_hint: 選民選擇豎起大拇指、向下、側向或舉起手
-      choose: 選擇
       simple_poll: 簡單投票
       choose_hint: 選民選擇最佳選項（或多個選項）
-      score: 分數
       score_hint: 選民為每個選項分配一個分數
-      allocate: 分配
       allocate_hint: 選民在選項之間分配預算點數
       ranked_choice: 排序選擇
       ranked_choice_hint: 選民按從最喜歡到最不喜歡的順序排列選項
       time_poll: 時間投票
       time_poll_hint: 選民表明何時可以見面
-      rank: 排序
       time: 時間
-      stv: 單記可轉移投票制選舉
-      stv_hint: 使用單記可轉移投票制按比例選出多名獲勝者
+      choose: 多重選擇
+      rank: 排序選擇
+      score: 評分投票
+      allocate: 點投票
+      stv: 選舉
+      stv_hint: 使用單記可讓渡投票制（STV）選出一位或多位當選者
+      event_rsvp: 活動出席回覆
     process: 流程
     process_name: 模板標題
     process_name_hint: 這個模板叫什麼？例如：角色建議、體溫檢查、會議記錄審批

@@ -209,14 +209,14 @@ pl:
     proposal: propozycja
     count: zapisy
     check: sondowanie nastrojów
-    poll: głosowanie
     dot_vote: podział punktów
     meeting: wybór terminu
     ranked_choice: wybór rankingowy
-    score: ocena
     question: runda pytań
-    stv: Wybory STV
     event: wydarzenie
+    poll: wielokrotny wybór
+    stv: wybory
+    score: ankieta ocen
   common:
     value: "%{value}"
     admin_menu: Menu administratora
@@ -2101,14 +2101,14 @@ pl:
     check_title: Sondowanie nastrojów
     poll_title: Ankieta
     meeting: Spotkanie
-    score_title: Ocena
     dot_vote_title: Podział punktów
     meeting_title: Wybór terminu
     ranked_choice_title: Wybór rankingowy
     gradients_of_agreement_title: Gradienty zgodności
     majority_title: Większość
-    stv_title: Wybory STV
     event_title: Wydarzenie
+    score_title: Ankieta ocen
+    stv_title: Wybory
   poll_option_form:
     edit_option: Edytuj opcję
     option_name: Nazwa opcji
@@ -3067,21 +3067,22 @@ pl:
       question_hint: Zaproś do zadawania pytań i komentowania swojej propozycji
       show_thumbs: Pokazanie kciuków
       show_thumbs_hint: Wyborcy wybierają kciuk skierowany w górę, w dół, na bok lub rękę w górę
-      choose: Wybór
       simple_poll: Prosta ankieta
       choose_hint: Wyborcy wybierają najlepszą opcję (lub opcje)
-      score: Ocena
       score_hint: Wyborcy przypisują punktację każdej opcji
-      allocate: Podział
       allocate_hint: Wyborcy rozdzielają budżet punktów pomiędzy opcje
       ranked_choice: Wybór rankingowy
       ranked_choice_hint: Wyborcy porządkują opcje od najbardziej do najmniej preferowanych
       time_poll: Wybór terminu
       time_poll_hint: Wyborcy wskazują, kiedy są dostępni na spotkanie
-      rank: Ranking
       time: Czas
-      stv: Wybory STV
-      stv_hint: Wybierz wielu zwycięzców proporcjonalnie, korzystając z jednego głosu przenoszalnego
+      choose: Wielokrotny wybór
+      rank: Ranking
+      score: Ankieta ocen
+      allocate: Podział punktów
+      stv: Wybory
+      stv_hint: Wybierz jednego lub więcej zwycięzców metodą pojedynczego głosu przechodniego (STV)
+      event_rsvp: Potwierdzenie obecności
     process: Proces
     process_name: Tytuł szablonu
     process_name_hint: 'Jak nazywa się ten szablon? Np.: porady dotyczące roli, kontrola temperatury, zatwierdzenie protokołu'

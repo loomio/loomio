@@ -988,7 +988,7 @@ module Dev::Scenarios::AllHandsSailing
     poll.poll_options.find_by!(icon: "agree").update!(
       test_operator: "gte",
       test_percent: vs_cfg.fetch("agree_min_pct"),
-      test_against: "voter_percent"
+      test_against: "score_percent"
     )
 
     count = params.fetch(:votes, 0).to_i.clamp(0, vs_cfg.fetch("votes").length)

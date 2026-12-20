@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -21,12 +21,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 2f7ca76ab0cd55aa
+  introduction: aa1f770b28d9e9a1
   add-content: fcdf159f6e83c43a
   voting-options: b5639b12cc3c6dbc
   edit-voting-options: '013992eacab2d1ef'
@@ -47,9 +47,9 @@ generated:
   poll-settings: 3f915b71515bec51
   weighted-voting: ccda06b44cce1ae6
   quorum: 67eaf9473f59e602
-  shuffle-options: 41a66a3fce293841
-  step-2-voters: '093a4d14af0e48a6'
-  step-3-open-and-close: 3291bd319e6ddb3f
+  shuffle-options: 9d568ac9eaebf20e
+  step-2-voters: 2d81f719850b19bc
+  step-3-open-and-close: 043d40249a1620e3
   open-change-closing-time-close-and-reopen: c92ffad037da11d9
 title: Ustawienia
 title_source: 74a883a037bc227f
@@ -57,7 +57,7 @@ title_generated: cbe8870c0411fa6c
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -65,7 +65,13 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Ustawienia propozycji i ankiet
 
-Tworzenie propozycji lub ankiety składa się z trzech kroków: **1. Szczegóły**, **2. Głosujący** i **3. Otwarcie i zamknięcie**. Nic nie jest zapisywane ani wysyłane do momentu zakończenia kroku 3, więc możesz swobodnie wracać i przechodzić dalej podczas konfigurowania głosowania.
+Tworzenie propozycji lub ankiety składa się z trzech kroków:
+
+1. **Szczegóły** — tytuł, szczegóły, opcje głosowania i ustawienia ankiety.
+2. **Głosujący** — kto może głosować.
+3. **Otwarcie i zamknięcie** — kiedy głosowanie się otwiera i zamyka oraz czy powiadomić głosujących.
+
+Nic nie jest zapisywane ani wysyłane do momentu zakończenia kroku 3, więc możesz swobodnie wracać i przechodzić dalej podczas konfigurowania głosowania.
 
 Po zapisaniu ankiety administratorzy wątku mogą ponownie otworzyć jej szczegóły, zarządzać głosującymi lub zmienić harmonogram jej otwarcia i zamknięcia z poziomu karty ankiety.
 
@@ -174,7 +180,7 @@ Ukryj wyniki ankiety, aby można było głosować bez sprawdzania, jak głosują
 
 #### Losowa kolejność opcji
 
-Wybierz **Pokaż opcje w kolejności losowej** (dostępne w ankietach typu Wybór, Ocena, Podział, Ranking i STV), aby ograniczyć wpływ kolejności na wybór.
+Wybierz **Pokaż opcje w kolejności losowej** (dostępne w ankietach typu Wielokrotny wybór, Podział punktów, Ocena, Ranking i Wybory), aby ograniczyć wpływ kolejności na wybór.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Gdy szczegóły i ustawienia będą gotowe, wybierz **Dalej: Głosujący**.
 
 Wybierz, kto otrzyma głos. Pole **Znajdź lub zaproś wyborców** jest wstępnie wypełnione domyślną grupą głosujących z szablonu — **Wszyscy w grupie** (lub **Wszyscy w wątku** w bezpośrednim wątku), **Delegaci** albo pozostaje puste dla opcji **Tylko wybrane osoby**.
 
+![Krok 2 tworzenia ankiety pokazujący krok Głosujący z wybraną grupą All Hands Sailing Club](proposal_voters.png)
+
 Możesz dostosować odbiorców, rozwinąć grupę, aby usunąć poszczególne osoby, lub dodać osoby według nazwy albo adresu e-mail. Gdy wybrana jest własna grupa lub wątek ankiety, opcja **Przyznaj głosy również osobom, które dołączą do tej grupy później** (lub **do tego wątku później**) jest domyślnie zaznaczona; odznacz ją, aby ustalić stałą listę głosujących.
 
 Zobacz [Zarządzanie głosującymi](/en/user_manual/polls/manage_voters), aby uzyskać pełne informacje na temat wyboru odbiorców, zapraszania gości i dostosowywania indywidualnych wag głosów.
@@ -217,7 +225,7 @@ Wybierz **Dalej: Otwarcie i zamknięcie**, gdy wszystko będzie gotowe do ustawi
 
 Zdecyduj, kiedy głosowanie się otworzy, kiedy się zamknie i czy powiadomić głosujących.
 
-![Okno dialogowe Otwarcie i zamknięcie pokazujące opcje otwarcia, datę i godzinę zamknięcia oraz ustawienia powiadomień](proposal_open_and_close.png)
+![Krok 3 tworzenia ankiety pokazujący ustawienia czasu otwarcia i zamknięcia oraz powiadomień](proposal_open_and_close.png)
 
 - **Kiedy otworzyć głosowanie?**
   - **Otwórz głosowanie teraz:** Zapisuje ankietę i natychmiast otwiera głosowanie.

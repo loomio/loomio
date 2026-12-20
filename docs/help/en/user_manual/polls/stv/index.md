@@ -1,31 +1,31 @@
 <!-- translation-section: introduction -->
 
-# STV Elections
+# Election
 
-**Single Transferable Vote (STV)** is a ranked voting method for electing one or more winners from a field of candidates. In multi-winner elections it provides proportional representation, ensuring elected candidates reflect the range of views among voters. With one winner, it works as instant-runoff voting.
+Loomio's **Election** poll uses **Single Transferable Vote (STV)**, a ranked voting method for electing one or more winners from a field of candidates. In multi-winner elections it provides proportional representation, ensuring elected candidates reflect the range of views among voters. With one winner, it works as instant-runoff voting.
 
 <!-- translation-section: when-to-use-stv -->
 
-## When to use STV
+## When to use Election
 
-Use an STV Election when you need to:
+Use an Election when you need to:
 
 - Elect a **committee, board, or slate of delegates** from a pool of nominees
 - Ensure **proportional representation**, where minority factions can win seats proportional to their support
 - Choose a **single winner** with instant-runoff voting, where votes for the lowest-scoring option transfer to voters' backup choices until one option reaches a majority
 
 >[!NOTE]
->STV is **not** the same as Loomio's [Rank poll](/en/user_manual/polls/rank). Rank adds up points across all choices to produce an overall preference order. STV uses elimination rounds and vote transfers, and works for both single-winner and multi-winner elections.
+>STV is **not** the same as Loomio's [Ranked choice poll](/en/user_manual/polls/rank). Ranked choice adds up points across all choices to produce an overall preference order. STV uses elimination rounds and vote transfers, and works for both single-winner and multi-winner elections.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## Creating an STV Election
+## Creating an Election
 
-When starting a poll, select **STV Election** as the poll type, then add the candidates as the poll options. You can customize the poll by setting the **number of seats**, the **counting method**, and the **quota type**.
+When starting a poll, select **Election** as the poll type, then add the candidates as the poll options. You can customize the election by setting the **number of seats**, the **counting method**, and the **quota type**.
 
 In this example, All Hands Sailing Club is electing three committee members for two-year terms. The form explains the role, lists five candidates, and uses Scottish STV with the Droop quota.
 
-![The STV Election form showing three seats, Scottish STV, Droop quota, and five candidates](form.png)
+![The Election form showing three seats, Scottish STV, Droop quota, and five candidates](form.png)
 
 <!-- translation-section: number-of-seats -->
 

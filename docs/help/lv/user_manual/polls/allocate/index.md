@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: d10125de19b0e07a
-  when-to-use-allocate: 31bd4a88c84bfaf2
+  introduction: b95e03383e52bcfb
+  when-to-use-allocate: c98330f133bef48c
   example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
-  set-up-the-poll: 2cb6f394ee5170b8
+  set-up-the-poll: f1cccd6ca9873b41
   vote: 4f38bd9f706584ba
-  read-the-results: 5dba3c34d374e462
+  read-the-results: dbbe36219ea86a38
   share-an-outcome: 3d4840a8b6bd9d2c
 generated:
-  introduction: 65f3315d1acfc90c
-  when-to-use-allocate: 2e4e6f55defdc581
+  introduction: db6ed4da838f929c
+  when-to-use-allocate: d4a08c8ff6f3b7fd
   example-set-priorities-for-an-annual-strategy-review: 062ed4c2d6767e89
-  set-up-the-poll: 39afeb3f703e295c
+  set-up-the-poll: 9c8238c92a0f0362
   vote: 53ef1e139beee424
-  read-the-results: 9c0526de840a6c90
+  read-the-results: 5a701e5b1c949eca
   share-an-outcome: ea961d51387abcc9
-title: Sadale
-title_source: c927a8a7c2ce230c
-title_generated: 217257647cfd816d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Punktu sadale
+title_source: cfb6448820cbc815
+title_generated: ef12ec9f69c37bb4
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Sadale
+# Punktu sadale
 
-Sadale, ko dažkārt dēvē par punktu sadali, atklāj prioritātes, kad jāizdara kompromisi. Katrs dalībnieks saņem fiksētu punktu budžetu, ko sadalīt starp variantiem. Piešķirot vairāk punktu vienam variantam, citiem paliek mazāk punktu.
+Punktu sadale atklāj prioritātes, kad jāizdara kompromisi. Katrs dalībnieks saņem fiksētu punktu budžetu, ko sadalīt starp variantiem. Piešķirot vairāk punktu vienam variantam, citiem paliek mazāk punktu.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## Kad izmantot Sadali
+## Kad izmantot punktu sadali
 
-Izmanto Sadali, kad laiks, nauda, uzmanība vai cits resurss ir ierobežots. Tā labi noder, lai:
+Izmanto punktu sadali, kad laiks, nauda, uzmanība vai cits resurss ir ierobežots. Tā labi noder, lai:
 
 - noteiktu darbu prioritātes nākamajam plānošanas periodam;
 - sadalītu līdzdalības budžetu starp projektiem;
@@ -43,7 +43,7 @@ Izmanto Sadali, kad laiks, nauda, uzmanība vai cits resurss ir ierobežots. Tā
 - sadalītu fiksētu brīvprātīgā darba stundu skaitu; vai
 - noskaidrotu, kuri uzlabojumi dalībniekiem ir vissvarīgākie.
 
-Punkti parāda relatīvo prioritāti, nevis summu, ko Loomio piešķirs automātiski. Izmanto [Vērtējumu](/en/user_manual/polls/score/), kad katrs variants var saņemt augstu vērtējumu, nesamazinot atbalstu citam.
+Punkti parāda relatīvo prioritāti, nevis summu, ko Loomio piešķirs automātiski. Izmanto [vērtējuma aptauju](/en/user_manual/polls/score/), kad katrs variants var saņemt augstu vērtējumu, nesamazinot atbalstu citam.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Club ir 12 000 USD pārpalikuma līdzekļu, ko ieguldīt atpak
 
 Apraksti lēmumu un to, ko punkti apzīmē. Pievieno līdzīga mēroga variantus, tad iestati **Punkti uz cilvēku**. Šajā piemērā katrs balsotājs saņem sešus punktus, ko sadalīt starp piecām kluba flotes prioritātēm.
 
-![Sadales aptaujas veidlapa, kurā redzamas piecas kluba prioritātes un seši punkti uz cilvēku](form.png)
+![Punktu sadales aptaujas veidlapa, kurā redzamas piecas kluba prioritātes un seši punkti uz cilvēku](form.png)
 
 Ļoti liels budžets var radīt maldīgu precizitāti. Izvēlies pietiekami lielu budžetu, lai parādītu atšķirības, bet pietiekami mazu, lai būtu jāizdara kompromisi. Skaidri norādi, vai ir pieņemami piešķirt visus punktus vienam variantam.
 
@@ -82,7 +82,7 @@ Rezultāti sakārto variantus pēc kopējā saņemto punktu skaita. Tie parāda 
 - **Vidējā vērtība**: vidējais rādītājs starp balsotājiem, kuri piešķīra variantam punktus; un
 - **Balsotāji**: cik cilvēku piešķīra variantam vismaz vienu punktu.
 
-![Sadales aptaujas rezultāti, kuros katram projektam redzams punktu procents, kopējais punktu skaits, vidējā vērtība un balsotāji](results.png)
+![Punktu sadales aptaujas rezultāti, kuros katram projektam redzams punktu procents, kopējais punktu skaits, vidējā vērtība un balsotāji](results.png)
 
 Šajā piemērā visvairāk kopējo punktu saņem **Glābšanas RIB laivas piekarināmā motora apkope un pārnēsājamās VHF rācijas** (14 punkti no četriem balsotājiem), kam cieši seko **Jauniešu un vidusskolēnu burāšanas apmācības stipendijas** (13 punkti no pieciem balsotājiem). Salīdzinot kopsummas ar balsotāju skaitu, redzams gan spēcīgs atbalsts drošības uzturēšanai, gan plašs atbalsts jauniešu stipendijām.
 

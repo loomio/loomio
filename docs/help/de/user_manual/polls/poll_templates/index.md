@@ -1,18 +1,18 @@
 ---
 title: Umfragevorlagen
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   who-can-manage-templates: 2f0ab3bdaf9d093a
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
+  response-options: 23c2535aeeb6fe69
   duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
@@ -20,13 +20,13 @@ sections:
   configure-the-template: 3c475f5b34fb061d
   edit-a-default-template: 1b5ee9581264bcc9
 generated:
-  introduction: 8a761f08e8962989
+  introduction: b9487e583e744011
   who-can-manage-templates: de8db62bde2438d5
   create-a-poll-template: 9b5594433fc6e4d9
   template-title-subtitle-and-help: a4ab5501c937d468
-  voting-method: ae03bf8a8c3cc448
+  voting-method: 2033643d2407f991
   example-title-details-and-tags: 7054bc26fb5b2e04
-  response-options: 209e0cd124b7d4dd
+  response-options: e9dcc4e77c71d758
   duration-and-settings: '0978f1a92e038bd1'
   manage-the-template-list: 7fd6bc44424f441b
   save-a-poll-as-a-template: fd694ff828586246
@@ -35,8 +35,6 @@ generated:
   edit-a-default-template: bb49e4c7c0ecc34e
 title_source: 114cca246e357304
 title_generated: 2f338bb1d4e6c8b2
-needs_review:
-  voting-method: use "Bewerten" instead of "Ergebnis" for "Score"
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +45,7 @@ Abstimmungsvorlagen sind wiederverwendbare Ausgangspunkte, die angezeigt werden,
 
 Auf dieser Seite erfährst du, wie du festlegst, welche Vorlagen einer Gruppe zur Verfügung stehen, oder eine Vorlage für deinen eigenen Prozess erstellst. Wie du eine Vorlage für eine bestimmte Abstimmung auswählst, erfährst du unter [Vorschläge](../proposals/) oder [Abstimmungen](../proposal_types/). Hinweise zur Begleitung eines vollständigen Entscheidungsprozesses findest du unter [Entscheidungen treffen](/guides/making-decisions/).
 
-Wähle beim Starten einer Abstimmung den Reiter **Vorschlag** oder **Abstimmung** und dann eine Vorlage, die der Gruppe zur Verfügung steht.
+Wähle beim Starten einer Abstimmung eine Vorlage aus dem Bereich **Vorschläge** oder **Abstimmungen**.
 
 Die Vorlage enthält eine Einführung, Beispielinhalte, Optionen und Einstellungen. Prüfe diese und passe sie an deine Entscheidung an, bevor du die Abstimmung startest. Wenn du eine neue Abstimmung bearbeitest, ändert sich die Vorlage dadurch nicht.
 
@@ -100,12 +98,13 @@ Erkläre mit dem Titel und Untertitel, wann die Vorlage gewählt werden sollte. 
 Wähle, was Teilnehmende ausdrücken sollen und wie das Ergebnis berechnet werden soll:
 
 - **Vorschlag**: mit festgelegten Positionen auf eine Aussage antworten;
-- **Wählen**: eine oder mehrere Optionen auswählen;
-- **Bewerten**: jede Option auf einer Skala bewerten;
-- **Verteilen**: ein begrenztes Kontingent an Punkten verteilen;
-- **Ordnen**: Optionen nach Präferenz ordnen;
-- **Terminfindung**: die eigene Verfügbarkeit angeben; und
-- **STV**: Kandidierende bei einer Verhältniswahl mit mehreren zu besetzenden Plätzen nach Präferenz ordnen.
+- **Mehrfachauswahl**: eine oder mehrere Optionen auswählen;
+- **Terminfindung**: die eigene Verfügbarkeit angeben;
+- **Termin-Rückmeldung**: einen Termin planen und bestätigen, wer teilnimmt;
+- **Punktabstimmung**: ein begrenztes Kontingent an Punkten verteilen;
+- **Bewertungsabstimmung**: jede Option auf einer Skala bewerten;
+- **Rangfolge**: Optionen nach Präferenz ordnen; und
+- **Wahl**: Kandidierende in einer Wahl mit übertragbarer Einzelstimmgebung (STV) nach Präferenz ordnen.
 
 Wenn du die Abstimmungsart änderst, ändern sich die verfügbaren Felder und die Ergebnisberechnung der Vorlage.
 
@@ -119,7 +118,7 @@ Verwende Formulierungshilfen für den Beispieltitel und die Details, wenn für j
 
 ### Antwortoptionen
 
-Bei Abstimmungsarten wie Vorschlag und Auswählen kannst du Antwortoptionen konfigurieren. Wähle das Stiftsymbol neben einer Option, um Folgendes zu bearbeiten:
+Bei Abstimmungsarten wie Vorschlag und Mehrfachauswahl kannst du Antwortoptionen konfigurieren. Wähle das Stiftsymbol neben einer Option, um Folgendes zu bearbeiten:
 
 - **Optionsname**: die kurze Bezeichnung der Antwort;
 - **Symbol**: ihre visuelle Kennzeichnung;

@@ -3,7 +3,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -18,7 +18,7 @@ generated:
   introduction: 49a65f10e9a37bc9
   find-the-right-help: 7539ffce07080b31
   proposals: 0e71579f034704ad
-  polls: 0fb2f5dff9194e2f
+  polls: a4f559dd6b15e373
   start-a-proposal-or-poll: ef7e50dca3543b12
   choose-whether-to-use-a-discussion: 0535bd6057c18ce4
   in-a-discussion: 31952e19293df447
@@ -35,7 +35,7 @@ title_generated: 69eb55719c8ff618
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ Zobacz [Propozycje](../proposals/), aby je porównać.
 
 ## Ankiety
 
-Użyj ankiety, gdy uczestnicy mają dokonać wyboru, przyznać oceny, podzielić punkty, ustalić ranking, podać swoją dostępność lub oddać głos w wyborach:
+Użyj ankiety, gdy uczestnicy mają wybrać opcje, podać dostępność, potwierdzić obecność na wydarzeniu, rozdzielić punkty, ocenić opcje, ustalić ranking preferencji lub oddać głos w wyborach:
 
-- [Wybór](../choose/) wskazuje popularne opcje;
-- [Ocena](../score/) pozwala ocenić każdą opcję na skali;
-- [Podział](../allocate/) pozwala rozdzielić ograniczoną pulę punktów;
-- [Ranking](../rank/) ustala ogólną kolejność preferencji;
+- [Wybór wielokrotny](../choose/) wskazuje popularne opcje;
 - [Wybór terminu](../meeting_polls/) wskazuje, kiedy ludzie są dostępni;
-- [Wybory STV](../stv/) pozwalają proporcjonalnie wybrać kilka osób.
+- [Potwierdzenie obecności na wydarzeniu](../events/) pozwala zaplanować wydarzenie i potwierdzić, kto przyjdzie;
+- [Podział punktów](../allocate/) pozwala rozdzielić ograniczoną pulę punktów;
+- [Ankieta z oceną](../score/) pozwala ocenić każdą opcję na skali;
+- [Ranking](../rank/) ustala ogólną kolejność preferencji; oraz
+- [Wybory](../stv/) pozwalają wybrać jedną lub więcej osób metodą pojedynczego głosu przechodniego (STV).
 
 Zobacz [Ankiety](../proposal_types/), aby je porównać.
 

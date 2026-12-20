@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 9c9f0746e90be4a7
   set-members-vote-weights: '0726764038fe5708'
-  use-weighted-voting-in-a-poll: aa898f7ecf77b2a3
-  results: 24fe908d4732a1fb
+  use-weighted-voting-in-a-poll: 454a5f0ce70e0b2e
+  results: f8555f976688a54a
 title: Vot ponderat
 title_source: 0b971991dfcacbab
 title_generated: d4742e98ab7f8a0d
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ Si el teu grup utilitza el vot ponderat per a un procés habitual, activa **Util
 
 ![L'opció Utilitza el vot ponderat en una enquesta](poll-setting.png)
 
-El vot ponderat funciona amb aquests tipus d'enquesta: [Proposta](/en/user_manual/polls/proposals), [Tria](/en/user_manual/polls/choose), [Puntua](/en/user_manual/polls/score), [Reparteix](/en/user_manual/polls/allocate) i [Ordena](/en/user_manual/polls/rank).
+El vot ponderat funciona amb aquests tipus d'enquesta: [Proposta](/en/user_manual/polls/proposals), [Opció múltiple](/en/user_manual/polls/choose), [Vot per punts](/en/user_manual/polls/allocate), [Enquesta de valoració](/en/user_manual/polls/score) i [Vot preferencial](/en/user_manual/polls/rank).
 
 Pots combinar el vot ponderat amb la [votació anònima](/en/user_manual/polls/anonymous_voting) en aquests mateixos tipus d'enquesta. Quan totes dues configuracions estan activades, configura l'enquesta així:
 
@@ -70,14 +70,14 @@ Selecciona **Gestiona els votants** i després selecciona el pes al costat del n
 
 En les enquestes nominals, els resultats mostren els totals sense ponderar i els totals ponderats de costat:
 
-- Les enquestes Proposta i Tria mostren **Vots** i **Vots ponderats**.
-- Les enquestes Puntua, Reparteix i Ordena mostren **Puntuació** i **Punts ponderats**.
+- Les enquestes de Proposta i Opció múltiple mostren **Vots** i **Vots ponderats**.
+- Les enquestes de Vot per punts, Enquesta de valoració i Vot preferencial mostren **Puntuació** i **Punts ponderats**.
 
 En les enquestes anònimes amb vot ponderat, els resultats només mostren els totals ponderats i els percentatges, de manera que el recompte de votants per opció no es pot combinar amb els totals ponderats per identificar votants individuals.
 
 El gràfic mostra el resultat ponderat. Selecciona la capçalera d'una columna per representar aquella columna al gràfic. Qualsevol persona que pugui veure els vots pot veure el pes de cada votant.
 
-A les enquestes Proposta i Tria, **No votat** mostra el nombre de votants que queden sense votar a **Vots** i el pes que queda sense votar a **Vots ponderats**. Aquestes columnes i **% del pes del vot amb dret a vot** inclouen al gràfic les persones que encara no han votat. **% del pes del vot emès** deixa **No votat** en blanc i l'exclou del gràfic.
+A les enquestes de Proposta i Opció múltiple, **No votat** mostra el nombre de votants que queden sense votar a **Vots** i el pes que queda sense votar a **Vots ponderats**. Aquestes columnes i **% del pes del vot amb dret a vot** inclouen al gràfic les persones que encara no han votat. **% del pes del vot emès** deixa **No votat** en blanc i l'exclou del gràfic.
 
 Els pesos dels vots també s'apliquen al [quòrum](/en/user_manual/polls/quorum) i als [requisits de proporció de vots](/en/user_manual/polls/vote_share_requirements).
 

@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 9b379c50d421d48d
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: b12e036ea02c6240
+  introduction: 890b4d36c3dd51f2
   schedule: 378d6ba5a74769c9
   attendance: 6df79de1f92e2df9
   changes: b8cf18c76bfbca4f
-title: Sündmused
-title_source: 8d14f6e72de8f18a
-title_generated: 84eea21342005ed2
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Sündmusele registreerumine
+title_source: f9d5e50989eec0cc
+title_generated: 8ba1b00cabea3c35
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
 # Sündmused
 
-Kasuta **Sündmust**, et sündmus ajastada ja kinnitada, kes on tulemas. Sündmused sisaldavad täielikku kalendriintegratsiooni: kutsutud saavad standardsed kalendrikutsed (`.ics`) ning saavad nendega nõustuda, märkida osalemise esialgseks või keelduda otse oma kalendrirakenduses — või vastata Loomios valikutega **Osalen**, **Võib-olla** või **Ei osale**.
+Kasuta valikut **Sündmus**, et sündmus ajastada ja kinnitada, kes on tulemas. Sündmused sisaldavad täielikku kalendriintegratsiooni: kutsutud saavad standardsed kalendrikutsed (`.ics`) ning saavad nendega nõustuda, märkida osalemise esialgseks või keelduda otse oma kalendrirakenduses — või vastata Loomios valikutega **Osalen**, **Võib-olla** või **Ei osale**.
 
-Vali hääletuse alustamisel **Sündmus**, vali **Loo sündmus** [grupi või töölaua kalendris](/en/user_manual/groups/calendar) või vali **Loo sündmus** [ajahääletuse järelduse](/en/user_manual/polls/meeting_polls#share-an-outcome) juures. Ajahääletus leiab parima aja; Sündmus palub inimestel valitud ajal osalemist kinnitada.
+Vali hääletuse alustamisel **Sündmusele registreerumine**, vali **Loo sündmus** [grupi või töölaua kalendris](/en/user_manual/groups/calendar) või vali **Loo sündmus** [ajahääletuse järelduse](/en/user_manual/polls/meeting_polls#share-an-outcome) juures. Ajahääletus leiab parima aja; Sündmus palub inimestel valitud ajal osalemist kinnitada.
 
 <!-- translation-section: schedule -->
 

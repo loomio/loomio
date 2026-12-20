@@ -1,12 +1,12 @@
 ---
 title: Beállítások
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
 sections:
-  introduction: 00ff0845f0f8f6fd
+  introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
   voting-options: 21a5a182cf6ae979
   edit-voting-options: a72bf7042ff1898c
@@ -27,12 +27,12 @@ sections:
   poll-settings: 232775bd14deff83
   weighted-voting: e58747a73ac730f0
   quorum: 4a03e782f0049b22
-  shuffle-options: d43937b617719c18
-  step-2-voters: e1c3e376538b6d84
-  step-3-open-and-close: bb510df97abc8cc7
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
   open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: a96a869f1f2c4a1c
+  introduction: 4de4b39cc886293e
   add-content: 9b2b63a0d846cda7
   voting-options: 1434d9dae35e2a41
   edit-voting-options: e10b6b09a4d1c613
@@ -53,9 +53,9 @@ generated:
   poll-settings: 3095db27541bb044
   weighted-voting: '08012da946e27d87'
   quorum: 17511c9c641fabd0
-  shuffle-options: dba9b41443facdff
-  step-2-voters: 794bc30b52dc7a5a
-  step-3-open-and-close: ebef44bf9ce700fc
+  shuffle-options: 1fa5d528ce1a58a5
+  step-2-voters: c402797f8b336aff
+  step-3-open-and-close: a8ddcf3c445fcf85
   open-change-closing-time-close-and-reopen: c5dab30692abe46d
 title_source: 74a883a037bc227f
 title_generated: 109d0914682650db
@@ -65,7 +65,13 @@ title_generated: 109d0914682650db
 
 # Javaslatok és szavazások beállításai
 
-Egy javaslat vagy szavazás létrehozása három lépésből áll: **1. Részletek**, **2. Szavazók** és **3. Nyitás és lezárás**. Semmi sem kerül mentésre vagy elküldésre, amíg be nem fejezed a 3. lépést, így a szavazás beállítása közben szabadon lépkedhetsz előre-hátra.
+Egy javaslat vagy szavazás létrehozása három lépésből áll:
+
+1. **Részletek** — cím, részletek, szavazási lehetőségek és a szavazás beállításai.
+2. **Szavazók** — kik szavazhatnak.
+3. **Nyitás és lezárás** — mikor nyílik meg és zárul le a szavazás, és kapjanak-e értesítést a szavazók.
+
+Semmi sem kerül mentésre vagy elküldésre, amíg be nem fejezed a 3. lépést, így a szavazás beállítása közben szabadon lépkedhetsz előre-hátra.
 
 A szavazás mentése után a szál adminjai a szavazás kártyájáról újranyithatják a részleteit, kezelhetik a szavazókat, vagy módosíthatják a nyitás és lezárás ütemezését.
 
@@ -174,7 +180,7 @@ Rejtsd el a szavazás eredményeit, hogy az emberek anélkül szavazhassanak, ho
 
 #### Lehetőségek megkeverése
 
-Válaszd az **Opciók megjelenítése véletlenszerű sorrendben** beállítást (Kiválasztás, Pontozás, Pontelosztás, Rangsorolás és STV típusú szavazásoknál érhető el) a sorrendből adódó torzítás csökkentéséhez.
+Válaszd az **Opciók megjelenítése véletlenszerű sorrendben** beállítást (Feleletválasztós, Pontszavazás, Értékelő szavazás, Rangsorolás és Választás típusú szavazásoknál érhető el) a sorrendből adódó torzítás csökkentéséhez.
 
 <!-- translation-section: vote-reason -->
 
@@ -202,6 +208,8 @@ Ha elkészültél a részletekkel és a beállításokkal, válaszd a **Tovább:
 
 Válaszd ki, kik kapnak szavazati jogot. A **Szavazók keresése vagy meghívása** mező alapértelmezés szerint a sablon alapértelmezett szavazói körével van előre kitöltve: **Mindenki a csoportban** (vagy közvetlen szál esetén **Mindenki ebben a témában**), **Küldöttek**, vagy üres a **Csak a kiválasztottak** beállításhoz.
 
+![A szavazás létrehozásának 2. lépése, amely a Szavazók lépést mutatja az All Hands Sailing Club kiválasztásával](proposal_voters.png)
+
 Módosíthatod a célközönséget, kibonthatsz egy csoportot egyes személyek eltávolításához, vagy név, illetve e-mail-cím alapján is hozzáadhatsz személyeket. Amikor a szavazás saját csoportja vagy szála van kiválasztva, a **Szavazat biztosítása a csoporthoz később csatlakozóknak is** (vagy **a szálhoz később csatlakozóknak is**) jelölőnégyzet alapértelmezés szerint be van jelölve; rögzített szavazói névjegyzékhez vedd ki a pipát.
 
 A célközönség kiválasztásáról, a vendégek meghívásáról és az egyéni szavazati súlyok beállításáról bővebben a [Szavazók kezelése](/en/user_manual/polls/manage_voters) oldalon olvashatsz.
@@ -217,14 +225,14 @@ Válaszd a **Tovább: Nyitás és lezárás** gombot, amikor készen állsz az i
 
 Döntsd el, mikor nyíljon meg a szavazás, mikor záruljon le, és hogy küldjön-e értesítést a szavazóknak.
 
-![A Nyitás és lezárás párbeszédablak a nyitási lehetőségekkel, a záró dátummal és időponttal, valamint az értesítési beállításokkal](proposal_open_and_close.png)
+![A szavazás létrehozásának 3. lépése, amely a Nyitás és lezárás időzítési és értesítési beállításait mutatja](proposal_open_and_close.png)
 
 - **Mikor nyíljon meg a szavazás?**
   - **Szavazás megnyitása most:** Elmenti a szavazást, és azonnal megnyitja a szavazást.
-  - **Nyitási időpont ütemezése:** Elmenti a szavazást, és az általad választott dátumon és időpontban automatikusan megnyitja. Hagyd bejelölve az **Értesítsék a szavazókat a szavazás megkezdéséről** opciót, hogy a megnyitáskor automatikusan értesítést kapjanak, vagy vedd ki a pipát a csendes megnyitáshoz.
+  - **Nyitási időpont ütemezése:** Elmenti a szavazást, és az általad választott dátumon és időpontban automatikusan megnyitja. Hagyd bejelölve az **Értesítsék a szavazókat a szavazás megkezdéséről** beállítást, hogy a megnyitáskor automatikusan értesítést kapjanak, vagy vedd ki a pipát a csendes megnyitáshoz.
   - **Mentés piszkozatként (megnyitás később):** Megnyitás és nyitási időpont nélkül menti el a szavazást. Akkor használd, ha a szavazás megnyitása előtt még közösen dolgoznátok a részleteken, fokozatosan hívnád meg a szavazókat, vagy egyéni szavazati súlyokat állítanál be.
 - **Mikor záruljon le a szavazás?** A sablon alapértelmezett időtartamával van előre kitöltve, és a helyi időzónádban jelenik meg. Hagyj elég időt a szavazásra — például időzítsd a lezárást egy megbeszélés elé, vagy kerüld a hétvégéket, hogy az emlékeztetők hasznos időpontban érkezzenek meg.
-- **Értesítések küldése:** Ha most nyitod meg a szavazást, hagyd bejelölve az **Értesítések küldése** opciót a kiválasztott szavazók értesítéséhez, és opcionálisan írj egy rövid üzenetet arról, miről döntenek. Vedd ki a pipát, ha értesítések küldése nélkül szeretnéd megnyitni a szavazást.
+- **Értesítések küldése:** Ha most nyitod meg a szavazást, hagyd bejelölve az **Értesítések küldése** beállítást a kiválasztott szavazók értesítéséhez, és opcionálisan írj egy rövid üzenetet arról, miről döntenek. Vedd ki a pipát, ha értesítések küldése nélkül szeretnéd megnyitni a szavazást.
 
 A szavazás megnyitásához legalább egy szavazóra és egy jövőbeli zárási időpontra van szükség.
 

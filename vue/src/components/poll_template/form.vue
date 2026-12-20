@@ -65,7 +65,7 @@ export default {
           hint: 'poll_common_form.voting_methods.time_poll_hint'
         },
         event: {
-          title: 'calendar.event',
+          title: 'poll_common_form.voting_methods.event_rsvp',
           hint: 'calendar.event_description'
         },
         count: {

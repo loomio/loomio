@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 006425ac049d5861
   set-members-vote-weights: e4b403711e83ed7b
-  use-weighted-voting-in-a-poll: e774594954821b21
-  results: 9c6671d4c52c675a
+  use-weighted-voting-in-a-poll: a0b88602009920c8
+  results: 8f1e5243195471ea
 title: הצבעה משוקללת
 title_source: 0b971991dfcacbab
 title_generated: 5bb0f41db7dbb90f
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ translated:
 
 ![ההגדרה לשימוש בהצבעה משוקללת בסקר](poll-setting.png)
 
-הצבעה משוקללת זמינה בסוגי הסקרים הבאים: [הצעה](/en/user_manual/polls/proposals), [בחירה](/en/user_manual/polls/choose), [ציון](/en/user_manual/polls/score), [הקצאה](/en/user_manual/polls/allocate) ו[דירוג](/en/user_manual/polls/rank).
+הצבעה משוקללת זמינה בסוגי הסקרים הבאים: [הצעה](/en/user_manual/polls/proposals), [בחירה מרובה](/en/user_manual/polls/choose), [הצבעת נקודות](/en/user_manual/polls/allocate), [סקר דירוג](/en/user_manual/polls/score) ו[בחירה מדורגת](/en/user_manual/polls/rank).
 
 ניתן לשלב הצבעה משוקללת עם [הצבעה אנונימית](/en/user_manual/polls/anonymous_voting) באותם סוגי סקרים. כאשר שתי ההגדרות מופעלות, יש להגדיר את הסקר כך:
 
@@ -70,14 +70,14 @@ translated:
 
 בסקרים גלויים, התוצאות מציגות את הסכומים ללא שקלול ואת הסכומים המשוקללים זה לצד זה:
 
-- סקרים מסוג הצעה ובחירה מציגים **הצבעות** ו**קולות משוקללים**.
-- סקרים מסוג ציון, הקצאה ודירוג מציגים **נקודות** ו**נקודות משוקללות**.
+- סקרים מסוג הצעה ובחירה מרובה מציגים **הצבעות** ו**קולות משוקללים**.
+- סקרים מסוג הצבעת נקודות, סקר דירוג ובחירה מדורגת מציגים **נקודות** ו**נקודות משוקללות**.
 
 בסקרים אנונימיים עם הצבעה משוקללת, התוצאות מציגות רק את הסכומים המשוקללים ואת האחוזים, כך שלא ניתן לשלב ספירת מצביעים לכל אפשרות עם הסכומים המשוקללים כדי לזהות מצביעים בודדים.
 
 התרשים מציג את התוצאה המשוקללת. כדי להציג בתרשים עמודה אחרת, יש ללחוץ על כותרת העמודה. כל מי שיש להם גישה לצפייה בהצבעות יכולים לראות את משקל ההצבעה של כל מצביע.
 
-בסקרים מסוג הצעה ובחירה, **לא הצביעו** מציג את מספר המצביעים שטרם הצביעו תחת **הצבעות**, ואת משקל ההצבעה שטרם מומש תחת **קולות משוקללים**. עמודות אלה והעמודה **% ממשקל ההצבעה של בעלי זכות ההצבעה** כוללות בתרשים את מי שטרם הצביעו. בעמודה **% ממשקל ההצבעה שמומש**, התא של **לא הצביעו** נשאר ריק, ונתון זה אינו נכלל בתרשים.
+בסקרים מסוג הצעה ובחירה מרובה, **לא הצביעו** מציג את מספר המצביעים שטרם הצביעו תחת **הצבעות**, ואת משקל ההצבעה שטרם מומש תחת **קולות משוקללים**. עמודות אלה והעמודה **% ממשקל ההצבעה של בעלי זכות ההצבעה** כוללות בתרשים את מי שטרם הצביעו. בעמודה **% ממשקל ההצבעה שמומש**, התא של **לא הצביעו** נשאר ריק, ונתון זה אינו נכלל בתרשים.
 
 משקלי ההצבעה חלים גם על [מניין](/en/user_manual/polls/quorum) ועל [דרישות לשיעור התמיכה](/en/user_manual/polls/vote_share_requirements).
 

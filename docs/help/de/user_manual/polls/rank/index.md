@@ -1,41 +1,41 @@
 ---
-title: Rang
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Rangfolge
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
-  introduction: 51bcda72e2ce9f47
-  when-to-use-rank: e44e2e2c1a009a53
+  introduction: 62a3133860adcbac
+  when-to-use-rank: 66395e1669a8850e
   example-rank-bottle-designs: b8997429403158be
-  set-up-the-poll: e52b8d35deb732b8
+  set-up-the-poll: a91c4002b3c3fd40
   vote: 63530dcbc2fa6930
-  read-the-results: 01d5658665cfcba7
+  read-the-results: 40917fa0997eac8e
   share-an-outcome: '059141e3fb1c7d57'
-title_source: a4130d7d2c3a137f
-title_generated: 7186e02bc731a8e5
+title_source: 256dc1a57370350e
+title_generated: 27e8538743c9c1dc
 ---
 
 <!-- translation-section: introduction -->
 
-# Ordnen
+# Rangfolge
 
-Ordnen ermittelt die gemeinsame Präferenzreihenfolge der Gruppe. Teilnehmende ordnen die Optionen von der bevorzugtesten bis zur am wenigsten bevorzugten, und Loomio vergibt mehr Punkte für höher platzierte Optionen.
+Rangfolge ermittelt die gemeinsame Präferenzreihenfolge der Gruppe. Teilnehmende ordnen die Optionen von der bevorzugtesten bis zur am wenigsten bevorzugten, und Loomio vergibt mehr Punkte für höher platzierte Optionen.
 
 <!-- translation-section: when-to-use-rank -->
 
-## Wann du Ordnen verwendest
+## Wann du Rangfolge verwendest
 
-Verwende Ordnen, wenn die Präferenzreihenfolge wichtig ist und du eine gemeinsame Rangfolge ermitteln möchtest. Es eignet sich gut, um:
+Verwende Rangfolge, wenn die Präferenzreihenfolge wichtig ist und du eine gemeinsame Reihenfolge ermitteln möchtest. Sie eignet sich gut, um:
 
 - eine Person für eine Position auszuwählen;
 - Projekte für einen Arbeitsplan zu ordnen;
@@ -43,7 +43,7 @@ Verwende Ordnen, wenn die Präferenzreihenfolge wichtig ist und du eine gemeinsa
 - neben einer ersten Wahl auch Ersatzoptionen auszuwählen; oder
 - eine lange Liste auf eine geordnete engere Auswahl zu reduzieren.
 
-Ordnen erstellt eine Rangfolge anhand von Punkten und verwendet kein Verhältniswahlverfahren. Um mehrere Personen zu wählen und dabei verschiedene Gruppen von Abstimmenden zu berücksichtigen, verwende eine [STV-Wahl](/en/user_manual/polls/stv/).
+Rangfolge erstellt eine Reihenfolge anhand von Punkten und verwendet kein Verhältniswahlverfahren. Um eine oder mehrere Personen mit übertragbarer Einzelstimmgebung (STV) zu wählen, verwende eine [Wahl](/en/user_manual/polls/stv/).
 
 <!-- translation-section: example-rank-bottle-designs -->
 
@@ -57,7 +57,7 @@ Der All Hands Sailing Club bittet Coaches und Segelnde, vier Jollenklassen für 
 
 Beschreibe, was die Rangfolge entscheiden soll, und füge die Optionen hinzu. Lege mit **Anzahl der Auswahlmöglichkeiten** fest, wie viele Optionen jede Person ordnen kann. Wenn Abstimmende beispielsweise bis zu 3 Optionen ordnen können, erhält ihre erste Wahl 3 Punkte, ihre zweite Wahl 2 Punkte und ihre dritte Wahl 1 Punkt. Nicht eingeordnete Optionen erhalten 0 Punkte.
 
-![Das Formular für eine Abstimmung vom Typ Ordnen mit vier Ausbildungs-Jollenklassen und der Anzahl der Auswahlmöglichkeiten](form.png)
+![Das Formular für eine Abstimmung vom Typ Rangfolge mit vier Ausbildungs-Jollenklassen und der Anzahl der Auswahlmöglichkeiten](form.png)
 
 Verlange, dass alle Optionen eingeordnet werden, wenn du eine vollständige Rangfolge brauchst. Erlaube weniger Auswahlmöglichkeiten, wenn Teilnehmende möglicherweise nicht genug wissen, um alle Optionen einzuordnen. Eine zufällige Anzeigereihenfolge der Optionen hilft zu vermeiden, dass zuerst aufgeführte Optionen einen Vorteil erhalten.
 
@@ -83,7 +83,7 @@ Das Ergebnis führt alle Stimmzettel zu einer gemeinsamen Rangfolge anhand von P
 - **Bedeuten**: ihre durchschnittliche Punktzahl pro abstimmender Person; und
 - **Abstimmende**: wie viele Personen sie eingeordnet haben.
 
-![Ergebnis einer Abstimmung vom Typ Ordnen mit Rangfolge, Anteil der Punkte, Gesamtpunktzahl, Durchschnitt und Anzahl der Abstimmenden](results.png)
+![Ergebnis einer Abstimmung vom Typ Rangfolge mit Rangfolge, Anteil der Punkte, Gesamtpunktzahl, Durchschnitt und Anzahl der Abstimmenden](results.png)
 
 In diesem Beispiel steht **RS Feva** an erster Stelle, gefolgt von **Optimist** und **ILCA / Laser**. Der Verein kann zuerst die erstplatzierte Klasse weiterverfolgen und die übrigen in ihrer Reihenfolge als Ersatzoptionen beibehalten.
 

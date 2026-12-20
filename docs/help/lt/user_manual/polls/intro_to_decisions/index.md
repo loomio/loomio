@@ -3,7 +3,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -18,7 +18,7 @@ generated:
   introduction: 37bddc477d7f1716
   find-the-right-help: 671b2710e30581a1
   proposals: 34a5760dd1a78329
-  polls: 9a86f183acedbea3
+  polls: b5d8d8466f7c01e0
   start-a-proposal-or-poll: 13389f6669df6e0f
   choose-whether-to-use-a-discussion: 3122585fe339e67d
   in-a-discussion: 90a6ffe01dc6e0fc
@@ -35,7 +35,7 @@ title_generated: 51855314adef8725
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ Jei nori juos palyginti, žr. [Pasiūlymai](../proposals/).
 
 ## Apklausos
 
-Naudok apklausą, kai dalyviams reikia pasirinkti, įvertinti, paskirstyti, reitinguoti, nurodyti savo prieinamumą arba balsuoti rinkimuose:
+Naudok apklausą, kai dalyviams reikia pasirinkti parinktis, nurodyti prieinamumą, patvirtinti dalyvavimą renginyje, paskirstyti taškus, įvertinti parinktis, reitinguoti pirmenybes arba balsuoti rinkimuose:
 
-- [Pasirinkimas](../choose/) padeda rasti populiariausias parinktis;
-- [Įvertinimas](../score/) įvertina kiekvieną parinktį pagal skalę;
-- [Paskirstymas](../allocate/) paskirsto ribotą taškų biudžetą;
-- [Reitingavimas](../rank/) nustato bendrą pirmenybės tvarką;
+- [Kelių pasirinkimų apklausa](../choose/) padeda rasti populiariausias parinktis;
 - [Laiko apklausa](../meeting_polls/) padeda rasti, kada žmonės gali dalyvauti;
-- [STV rinkimai](../stv/) proporcingai išrenka kelis laimėtojus.
+- [Renginio RSVP](../events/) suplanuoja renginį ir patvirtina, kas dalyvaus;
+- [Taškų skirstymas](../allocate/) paskirsto ribotą taškų biudžetą;
+- [Įvertinimo apklausa](../score/) įvertina kiekvieną parinktį pagal skalę;
+- [Reitingavimas](../rank/) nustato bendrą pirmenybės tvarką;
+- [Rinkimai](../stv/) išrenka vieną ar daugiau laimėtojų taikant vieno perkeliamojo balso (STV) sistemą.
 
 Jei nori jas palyginti, žr. [Apklausos](../proposal_types/).
 

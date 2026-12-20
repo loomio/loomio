@@ -3,7 +3,7 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
@@ -18,7 +18,7 @@ generated:
   introduction: 484933b1d318659a
   find-the-right-help: 377d4f0109a25b80
   proposals: 8adc31725615dd93
-  polls: 0f12a3a24165b1ce
+  polls: b26915e0a09fca4b
   start-a-proposal-or-poll: 1e13e1554fc5473f
   choose-whether-to-use-a-discussion: ac8f13e1f404269d
   in-a-discussion: a17c859cfe867d91
@@ -37,8 +37,7 @@ translated:
   'on': '2026-12-21'
 needs_review:
   find-the-right-help: use "Val" instead of "Välja" for "Choose"
-  polls: use "Val" instead of "Välja" for "Choose"
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -80,14 +79,15 @@ Se [Förslag](../proposals/) för att jämföra dem.
 
 ## Omröstningar
 
-Använd en omröstning när deltagarna behöver välja, poängsätta, fördela, rangordna, ange när de är tillgängliga eller rösta i ett val:
+Använd en omröstning när deltagarna behöver välja alternativ, ange när de är tillgängliga, svara på en evenemangsinbjudan, fördela poäng, betygsätta alternativ, rangordna preferenser eller rösta i ett val:
 
-- [Val](../choose/) hittar populära alternativ;
-- [Poäng](../score/) bedömer varje alternativ på en skala;
-- [Fördelning](../allocate/) fördelar en begränsad mängd poäng;
-- [Rangordning](../rank/) tar fram en samlad preferensordning;
-- [Tidsomröstning](../meeting_polls/) hittar tider då deltagarna är tillgängliga; och
-- [STV-val](../stv/) utser flera vinnare proportionellt.
+- [Flerval](../choose/) hittar populära alternativ;
+- [Tidsomröstning](../meeting_polls/) hittar tider då deltagarna är tillgängliga;
+- [Evenemangsanmälan](../events/) schemalägger ett evenemang och bekräftar vilka som kommer;
+- [Prickomröstning](../allocate/) fördelar en begränsad mängd poäng;
+- [Betygsomröstning](../score/) bedömer varje alternativ på en skala;
+- [Rangordning](../rank/) tar fram en samlad preferensordning; och
+- [Val](../stv/) utser en eller flera vinnare med hjälp av Single Transferable Vote (STV).
 
 Se [Omröstningar](../proposal_types/) för att jämföra dem.
 

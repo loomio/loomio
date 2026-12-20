@@ -1,6 +1,6 @@
 ---
 title: Stimmenanteilsanforderungen
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -9,13 +9,13 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
+  detailed-example: 6d0ad050c296a5ae
   exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 67c7bdab669646b8
   eligible-voters-and-votes-cast: 9535e64ef16f18b4
   different-vote-share-requirements: 5fad6458d05d2f91
-  detailed-example: f9d8d0da95a0755a
+  detailed-example: e14fa765d86d6fda
   exclude-from-votes-cast: 728c87358eaa113d
 title_source: a654891ca817844e
 title_generated: 35ba3ce6df488414
@@ -77,14 +77,14 @@ Du kannst auch einer [Abstimmungsvorlage](/en/user_manual/polls/poll_templates/)
 
 Der All Hands Sailing Club stimmt über einen Satzungsantrag ab, die Jahresbeiträge für 2026–27 auf 165 $ (regulär) und 75 $ (Studierende und Härtefälle) festzulegen. Fünf Ausschussmitglieder sind wahlberechtigt.
 
-Die Satzung des Clubs setzt voraus, dass mindestens 75 Prozent der Wahlberechtigten zustimmen. Ryan bearbeitet die Option **Zustimmung** des Vorschlags, aktiviert die Stimmenanteilsanforderung und setzt sie auf **Mindestens 75% der Wahlberechtigten**.
+Die Satzung des Clubs erfordert ein **Quorum von 60 Prozent** (mindestens drei von fünf Mitgliedern müssen abstimmen) und **mindestens 75 Prozent der abgegebenen Stimmen** als Zustimmung. Ryan bearbeitet die Option **Zustimmung** des Vorschlags, aktiviert die Stimmenanteilsanforderung und setzt sie auf **Mindestens 75% der abgegebenen Stimmen**.
 
-![Die Option Zustimmung mit einer Anforderung von mindestens 75 Prozent der Wahlberechtigten und der Auswahl zwischen Wahlberechtigten und abgegebenen Stimmen](./agree-vote-option.png)
+![Die Option Zustimmung mit einer Anforderung von mindestens 75 Prozent der abgegebenen Stimmen und der Auswahl zwischen abgegebenen Stimmen und Wahlberechtigten](./agree-vote-option.png)
 
-Ryan legt außerdem ein Quorum von 60 Prozent fest. Ryan und Jo stimmen zu. Alle abgegebenen Stimmen unterstützen den Vorschlag, stammen aber von nur 40 Prozent der Wahlberechtigten. Daher ist keine der beiden Anforderungen erfüllt.
+Ryan legt außerdem ein Quorum von 60 Prozent fest. Ryan und Jo stimmen zu. **Zustimmung** erreicht 100 Prozent der abgegebenen Stimmen – womit die Stimmenanteilsanforderung von 75 Prozent erfüllt ist –, aber die Beteiligung liegt nur bei 40 Prozent, sodass das Quorum von 60 Prozent noch nicht erreicht ist.
 
-![Zwei von fünf Personen haben zugestimmt und keine der beiden Anforderungen ist erfüllt](./first-vote-breakdown.png)
+![Zwei von fünf Personen haben zugestimmt und damit die Stimmenanteilsanforderung von 75 Prozent erfüllt, aber nicht das Quorum von 60 Prozent](./first-vote-breakdown.png)
 
-Anschließend stimmen Hannah und Tessa zu, während Liam widerspricht. Alle fünf Personen haben abgestimmt, womit das Quorum erreicht ist, und vier von fünf Wahlberechtigten stimmen zu. Die Zustimmung von 80 Prozent übersteigt die Stimmenanteilsanforderung von 75 Prozent, sodass beide Anforderungen mit grünen Häkchen angezeigt werden.
+Anschließend stimmen Hannah und Tessa zu, während Liam widerspricht. Alle fünf Personen haben abgestimmt (100 Prozent Beteiligung, womit das Quorum von 60 Prozent erreicht ist), und vier von fünf abgegebenen Stimmen stimmen zu (80 Prozent, womit die Stimmenanteilsanforderung von 75 Prozent übertroffen wird), sodass beide Anforderungen mit grünen Häkchen angezeigt werden.
 
 ![Alle fünf Personen haben abgestimmt und beide Anforderungen sind erfüllt](./final-vote-breakdown.png)

@@ -2,17 +2,17 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
-  results: cbb438f53925b3c1
+  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
+  results: 4a9b3c6cd193b136
 generated:
   introduction: 05c6976a2059a073
   set-members-vote-weights: 9b5065b02a503136
-  use-weighted-voting-in-a-poll: 10d90970146f3dba
-  results: bdf41a714500549b
+  use-weighted-voting-in-a-poll: b87854f4556e33c1
+  results: b27ce85f792843dd
 title: Vote pondéré
 title_source: 0b971991dfcacbab
 title_generated: 2f371212e65b0c61
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -49,7 +49,7 @@ Si votre groupe utilise le vote pondéré dans le cadre d’un processus réguli
 
 ![Le paramètre Utiliser le vote pondéré dans un sondage](poll-setting.png)
 
-Le vote pondéré fonctionne avec les types de sondages suivants : [Proposition](/en/user_manual/polls/proposals), [Choisir](/en/user_manual/polls/choose), [Noter](/en/user_manual/polls/score), [Répartir](/en/user_manual/polls/allocate) et [Classer](/en/user_manual/polls/rank).
+Le vote pondéré fonctionne avec les types de sondages suivants : [Proposition](/en/user_manual/polls/proposals), [Choix multiple](/en/user_manual/polls/choose), [Vote à points](/en/user_manual/polls/allocate), [Sondage d’évaluation](/en/user_manual/polls/score) et [Classement par préférence](/en/user_manual/polls/rank).
 
 Vous pouvez combiner le vote pondéré avec le [vote anonyme](/en/user_manual/polls/anonymous_voting) dans ces mêmes types de sondages. Lorsque ces deux paramètres sont activés, configurez le sondage comme suit :
 
@@ -70,14 +70,14 @@ Sélectionnez **Gérer les électeurs**, puis sélectionnez le poids du vote à 
 
 Pour les sondages nominatifs, les résultats affichent côte à côte les totaux non pondérés et les totaux pondérés :
 
-- Les sondages Proposition et Choisir affichent **Votes** et **Votes pondérés**.
-- Les sondages Noter, Répartir et Classer affichent **Points** et **Points pondérés**.
+- Les sondages Proposition et Choix multiple affichent **Votes** et **Votes pondérés**.
+- Les sondages Vote à points, Sondage d’évaluation et Classement par préférence affichent **Points** et **Points pondérés**.
 
 Pour les sondages pondérés anonymes, les résultats affichent uniquement les totaux pondérés et les pourcentages, afin que le nombre d’électeurs par option ne puisse pas être combiné avec les totaux pondérés pour identifier des électeurs individuels.
 
 Le graphique affiche le résultat pondéré. Sélectionnez l’en-tête d’une colonne pour afficher les données de cette colonne dans le graphique. Toute personne qui peut voir les votes peut voir le poids du vote de chaque électeur.
 
-Pour les sondages Proposition et Choisir, la ligne **N’a pas voté** affiche le nombre d’électeurs qui n’ont pas encore voté dans la colonne **Votes** et le poids total de leurs votes dans la colonne **Votes pondérés**. Ces colonnes et **% du poids des votes éligibles** incluent les personnes qui n’ont pas voté dans le graphique. **% du poids des votes exprimés** laisse la ligne **N’a pas voté** vide et l’exclut du graphique.
+Pour les sondages Proposition et Choix multiple, la ligne **N’a pas voté** affiche le nombre d’électeurs qui n’ont pas encore voté dans la colonne **Votes** et le poids total de leurs votes dans la colonne **Votes pondérés**. Ces colonnes et **% du poids des votes éligibles** incluent les personnes qui n’ont pas voté dans le graphique. **% du poids des votes exprimés** laisse la ligne **N’a pas voté** vide et l’exclut du graphique.
 
 Les poids des votes s’appliquent également au [quorum](/en/user_manual/polls/quorum) et aux [exigences de part des votes](/en/user_manual/polls/vote_share_requirements).
 

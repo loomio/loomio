@@ -209,14 +209,14 @@ hr:
     proposal: prijedlog
     count: uključiti se
     check: provjera stava
-    poll: anketa
     dot_vote: raspodjela bodova
     meeting: anketa o terminu
     ranked_choice: rangirani izbor
-    score: ocjenjivanje
     question: krug pitanja
-    stv: STV izbori
     event: događaj
+    poll: višestruki izbor
+    stv: izbori
+    score: anketa s ocjenama
   common:
     value: "%{value}"
     admin_menu: Admin menu
@@ -2082,14 +2082,14 @@ hr:
     check_title: Provjera stava
     poll_title: Anketa
     meeting: Sastanak
-    score_title: Ocjenjivanje
     dot_vote_title: Raspodjela bodova
     meeting_title: Anketa o terminu
     ranked_choice_title: Rangirani izbor
     gradients_of_agreement_title: Gradijenti slaganja
     majority_title: Većina
-    stv_title: STV izbori
     event_title: Događaj
+    score_title: Anketa s ocjenama
+    stv_title: Izbori
   poll_option_form:
     edit_option: Opcija uređivanja
     option_name: Naziv opcije
@@ -3041,21 +3041,22 @@ hr:
       question_hint: Pozovite nas da postavljamo pitanja i komentare o vašem prijedlogu
       show_thumbs: Pokazivanje palčeva
       show_thumbs_hint: Birači biraju palac gore, dolje, bočno ili ruku gore
-      choose: Odabir
       simple_poll: Jednostavna anketa
       choose_hint: Birači biraju najbolju opciju (ili opcije)
-      score: Ocjenjivanje
       score_hint: Birači dodjeljuju bodove svakoj opciji
-      allocate: Raspodjela
       allocate_hint: Birači raspoređuju određeni broj bodova između opcija
       ranked_choice: Rangirani izbor
       ranked_choice_hint: Birači slažu opcije redom od najpoželjnijih do najmanje poželjnih
       time_poll: Anketa o terminu
       time_poll_hint: Birači navode kada su dostupni za sastanak
-      rank: Rangiranje
       time: Vrijeme
-      stv: STV izbori
-      stv_hint: Proporcionalno odaberite više pobjednika koristeći jedan prenosivi glas
+      choose: Višestruki izbor
+      rank: Rangiranje
+      score: Anketa s ocjenama
+      allocate: Raspodjela bodova
+      stv: Izbori
+      stv_hint: Izaberite jednog ili više pobjednika metodom jednog prenosivog glasa (STV)
+      event_rsvp: Potvrda dolaska na događaj
     process: Proces
     process_name: Naslov predloška
     process_name_hint: Kako se zove ovaj predložak? Npr. Savjet o ulozi, Provjera temperature, Odobrenje zapisnika
