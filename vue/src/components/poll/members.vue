@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, onMounted, ref } from 'vue';
+import { computed, nextTick, onMounted, ref } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { map, debounce } from 'lodash-es';
 import Records from '@/shared/services/records';
@@ -9,11 +9,23 @@ import RecipientsAutocomplete from '@/components/common/recipients_autocomplete'
 import StanceService from '@/shared/services/stance_service';
 import { voteWeightValid } from '@/shared/helpers/vote_weight';
 
-const { poll } = defineProps({ poll: Object });
+const { poll, initialVoterAudience = null } = defineProps({
+  poll: Object,
+  initialVoterAudience: {
+    type: String,
+    default: null
+  }
+});
 const { t } = useI18n();
 
 const limit = 50;
-const initialRecipients = [];
+const initialRecipients = ref([]);
+const prefillReady = ref(poll.voteCountEligible !== 0 || Boolean(poll.closedAt));
+const noDelegatesHint = ref(false);
+const issueVotesToNewMembers = ref(true);
+const showAutoIssueControl = ref(Boolean(!poll.specifiedVotersOnly));
+const autoIssueSaving = ref(false);
+const notifyOnOpenSaving = ref(false);
 const userIds = ref([]);
 const users = computed(() => userIds.value.map(id => Records.users.findById(id)));
 const isGuest = ref({});
@@ -45,9 +57,20 @@ const someRecipients = computed(() => poll.recipientAudience ||
   poll.recipientUserIds.length ||
   poll.recipientEmails.length ||
   poll.recipientChatbotIds.length);
-const canManageWeights = computed(() => !poll.anonymous && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
-const showReadOnlyWeights = computed(() => poll.anonymous && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
+const selectedPollHomeAudience = computed(() => {
+  const kinds = String(poll.recipientAudience || '')
+    .split(',')
+    .map(kind => kind.trim())
+    .filter(Boolean);
+  if (poll.groupId) {
+    return kinds.includes('group') || kinds.includes(`group-${poll.groupId}`);
+  }
+  return kinds.includes('topic');
+});
+const canManageWeights = computed(() => (!poll.anonymous || !poll.openedAt) && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
+const showReadOnlyWeights = computed(() => poll.anonymous && !!poll.openedAt && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
 const canRemoveVoters = computed(() => !poll.anonymous && poll.adminsInclude(Session.user()));
+const canEditPollSettings = computed(() => !poll.closedAt && (poll.adminsInclude(Session.user()) || poll.authorId === Session.user().id));
 const canUseMemberWeights = computed(() => Boolean(poll.groupId));
 const totalPages = computed(() => Math.max(1, Math.ceil(voterTotal.value / limit)));
 const pageFirst = computed(() => voterTotal.value ? (page.value - 1) * limit + 1 : 0);
@@ -179,9 +202,101 @@ function removeVoter() {
   });
 }
 
+function audienceLabel(audience) {
+  switch (audience.kind) {
+    case 'group':
+      return t('announcement.audiences.group', { name: audience.name });
+    case 'delegates':
+      return t('announcement.audiences.delegates_of_group', { name: audience.name });
+    case 'topic':
+      return t('announcement.audiences.topic');
+    default:
+      return audience.name;
+  }
+}
+
+async function loadInitialAudience() {
+  if (poll.voteCountEligible !== 0 || poll.closedAt) {
+    prefillReady.value = true;
+    return;
+  }
+
+  try {
+    let preferred = initialVoterAudience;
+    const templateKeyOrId = poll.pollTemplateKeyOrId?.();
+    if (!preferred && templateKeyOrId && Records.pollTemplates?.findOrFetchByKeyOrId) {
+      const template = await Records.pollTemplates.findOrFetchByKeyOrId(templateKeyOrId);
+      preferred = template?.voterAudience || null;
+    }
+    preferred ||= 'group';
+
+    if (preferred === 'none') {
+      initialRecipients.value = [];
+      return;
+    }
+
+    const targetId = preferred === 'delegates'
+      ? (poll.groupId ? `delegates-${poll.groupId}` : null)
+      : (poll.groupId ? `group-${poll.groupId}` : 'topic');
+    if (!targetId) { return; }
+
+    const targetParams = poll.bestNamedId ? poll.bestNamedId() : { poll_id: poll.id };
+    const data = await Records.fetch({
+      path: 'announcements/available_audiences',
+      params: {
+        include_actor: 1,
+        exclude_members: 1,
+        ...targetParams
+      }
+    });
+    const match = (data?.audiences || []).find(a => a.id === targetId);
+    if (match) {
+      initialRecipients.value = [{
+        id: match.id,
+        type: 'audience',
+        kind: match.kind,
+        icon: 'mdi-account-group',
+        name: audienceLabel(match),
+        size: match.size
+      }];
+    } else if (preferred === 'delegates') {
+      noDelegatesHint.value = true;
+    }
+  } catch (_error) {
+    // Leave the voter picker empty if prefill cannot be loaded.
+  } finally {
+    prefillReady.value = true;
+  }
+}
+
+function setAutoIssueToNewMembers(enabled) {
+  autoIssueSaving.value = true;
+  const specifiedVotersOnly = !enabled;
+  Records.remote.patch(`polls/${poll.id}`, { poll: { specified_voters_only: specifiedVotersOnly } }).then(() => {
+    poll.specifiedVotersOnly = specifiedVotersOnly;
+    return Records.polls?.remote?.fetchById?.(poll.id);
+  }).catch(error => {
+    Flash.fromServer(error);
+  }).finally(() => {
+    autoIssueSaving.value = false;
+  });
+}
+
+function setNotifyOnOpen(enabled) {
+  notifyOnOpenSaving.value = true;
+  Records.remote.patch(`polls/${poll.id}`, { poll: { notify_on_open: enabled } }).then(() => {
+    poll.notifyOnOpen = enabled;
+  }).catch(error => {
+    Flash.fromServer(error);
+  }).finally(() => {
+    notifyOnOpenSaving.value = false;
+  });
+}
+
 function inviteRecipients() {
   saving.value = true;
-  Records.remote.post('announcements', {
+  const enableAutoIssue = selectedPollHomeAudience.value && issueVotesToNewMembers.value && poll.specifiedVotersOnly;
+  const payload = {
     poll_id: poll.id,
     recipient_audience: poll.recipientAudience,
     recipient_user_ids: poll.recipientUserIds,
@@ -190,16 +305,34 @@ function inviteRecipients() {
     include_actor: true,
     recipient_message: message.value,
     exclude_members: true,
-    notify_recipients: poll.notifyRecipients
-  }).then(data => {
-    const count = (data.stances || data.users).length;
-    if (poll.notifyRecipients) {
+    notify_recipients: !isScheduled.value && poll.notifyRecipients,
+    issue_votes_to_new_members: enableAutoIssue
+  };
+  if (isScheduled.value) {
+    payload.notify_on_open = poll.notifyOnOpen;
+  }
+  Records.remote.post('announcements', payload).then(data => {
+    const count = (data.stances || data.users || []).length;
+    if (!isScheduled.value && poll.notifyRecipients) {
       Flash.success('announcement.flash.success', { count });
     } else {
       Flash.success('poll_common_form.count_voters_added', { count });
     }
+    if (enableAutoIssue) {
+      poll.specifiedVotersOnly = false;
+      showAutoIssueControl.value = true;
+    }
+    noDelegatesHint.value = false;
+    initialRecipients.value = [];
+    poll.recipientAudience = null;
+    poll.recipientUserIds = [];
+    poll.recipientEmails = [];
+    poll.recipientChatbotIds = [];
+    nextTick(() => { reset.value = !reset.value; });
+    if (Records.polls?.remote?.fetchById) {
+      Records.polls.remote.fetchById(poll.id).catch(() => {});
+    }
     fetchStances();
-    reset.value = !reset.value;
   }).catch(error => {
     Flash.fromServer(error.flash || error);
   }).finally(() => {
@@ -209,6 +342,7 @@ function inviteRecipients() {
 
 onMounted(() => {
   poll.notifyRecipients = !poll.isScheduled();
+  loadInitialAudience();
   fetchStances();
 });
 </script>
@@ -218,9 +352,11 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
   template(v-slot:append)
     help-btn.text-medium-emphasis.mr-2(path="en/user_manual/polls/manage_voters#invite-people-to-vote" variant="text")
     dismiss-modal-button
-  .px-4.pt-4
+  .px-4.pt-4(:class="{ 'pb-4': someRecipients }")
+    v-alert.poll-members-form__no-delegates-hint.mb-3(v-if="noDelegatesHint && !someRecipients" density="compact" type="info" variant="tonal")
+      span {{ t('poll_common_form.no_delegates_in_group_hint') }}
     recipients-autocomplete(
-      v-if="!poll.closedAt"
+      v-if="!poll.closedAt && prefillReady"
       :label="t('poll_common_form.find_or_invite_voters')"
       :placeholder="t('announcement.form.placeholder')"
       :model="poll"
@@ -233,18 +369,67 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
       @update:search="newQuery"
       includeActor
       :excludeMembers="true")
-    v-alert(density="compact" type="info" text v-if="!poll.closedAt && isScheduled && someRecipients")
-      span {{ t('poll_common_form.voters_notified_when_opens') }}
-    .mt-3(v-if="!poll.closedAt && !isScheduled && someRecipients")
-      v-textarea(v-if="poll.notifyRecipients" filled rows="3" hide-details v-model="message" :label="t('announcement.form.invitation_message_label')" :placeholder="t('announcement.form.invitation_message_placeholder')")
-      v-alert(v-else density="compact" type="info" variant="outlined" color="grey" text)
-        span {{ t('poll_common_form.voters_will_not_be_notified') }}
+    v-checkbox.poll-members-form__issue-to-new-members.mt-1(
+      v-if="!poll.closedAt && someRecipients && selectedPollHomeAudience && poll.specifiedVotersOnly"
+      v-model="issueVotesToNewMembers"
+      :label="t(poll.groupId ? 'poll_common_form.issue_votes_to_new_group_members' : 'poll_common_form.issue_votes_to_new_thread_members')"
+      density="compact"
+      hide-details
+    )
+    .mt-2(v-if="!poll.closedAt && someRecipients")
+      v-checkbox.poll-members-form__notify-on-open(
+        v-if="isScheduled"
+        :label="t('poll_common_form.notify_voters_when_voting_opens', {poll_type: poll.translatedPollType()})"
+        v-model="poll.notifyOnOpen"
+        density="compact"
+        hide-details
+      )
+      template(v-else)
+        v-checkbox.poll-members-form__notify-invitees(
+          :label="t('poll_common_form.notify_invitees')"
+          v-model="poll.notifyRecipients"
+          density="compact"
+          hide-details
+        )
+        .poll-members-form__notification-slot.mt-2
+          v-textarea.poll-members-form__message(
+            :class="{ 'poll-members-form__slot-hidden': !poll.notifyRecipients }"
+            :tabindex="poll.notifyRecipients ? undefined : -1"
+            :aria-hidden="!poll.notifyRecipients"
+            rows="2"
+            auto-grow
+            hide-details
+            v-model="message"
+            :label="t('announcement.form.invitation_message_label')"
+            :placeholder="t('announcement.form.invitation_message_placeholder')"
+          )
+          .poll-members-form__no-notify.d-flex.align-center(v-if="!poll.notifyRecipients")
+            v-alert.w-100(density="compact" type="info" variant="tonal")
+              span {{ t('poll_common_form.voters_will_not_be_notified') }}
     .d-flex.align-center.mt-4(v-if="!poll.closedAt && someRecipients")
-      v-checkbox(v-if="!isScheduled" :label="t('poll_common_form.notify_invitees')" v-model="poll.notifyRecipients" hide-details)
       v-spacer
       v-btn.poll-members-form__submit(color="primary" :loading="saving" @click="inviteRecipients")
         span(v-if="isScheduled || !poll.notifyRecipients") {{ t('poll_common_form.add_voters') }}
         span(v-else) {{ t('common.action.invite') }}
+  .px-4.pt-2(v-if="!someRecipients && canEditPollSettings && (showAutoIssueControl || (isScheduled && voterTotal > 0))")
+    v-checkbox.poll-members-form__auto-issue-toggle(
+      v-if="showAutoIssueControl"
+      :model-value="!poll.specifiedVotersOnly"
+      :disabled="autoIssueSaving"
+      :label="t(poll.groupId ? 'poll_common_form.new_group_members_receive_votes' : 'poll_common_form.new_thread_members_receive_votes')"
+      density="compact"
+      hide-details
+      @update:model-value="setAutoIssueToNewMembers"
+    )
+    v-checkbox.poll-members-form__scheduled-notify-toggle(
+      v-if="isScheduled && voterTotal > 0"
+      :model-value="poll.notifyOnOpen"
+      :disabled="notifyOnOpenSaving"
+      :label="t('poll_common_form.notify_voters_when_voting_opens', {poll_type: poll.translatedPollType()})"
+      density="compact"
+      hide-details
+      @update:model-value="setNotifyOnOpen"
+    )
   .d-flex.flex-wrap.align-center.ga-3.px-4.pt-4(v-if="!someRecipients && canManageWeights")
     v-spacer
     v-btn.poll-members-form__set-all(v-if="canManageWeights" variant="tonal" :disabled="weightsSaving" @click="openSetAllDialog") {{ t('poll_common_form.set_all_vote_weights') }}
@@ -338,6 +523,19 @@ v-card.poll-members-form(:title="t('poll_common_form.manage_voters')" style="max
 </template>
 
 <style>
+.poll-members-form__notification-slot {
+  display: grid;
+}
+
+.poll-members-form__notification-slot > * {
+  grid-area: 1 / 1;
+}
+
+.poll-members-form__slot-hidden {
+  visibility: hidden;
+  pointer-events: none;
+}
+
 .poll-members-form__weight {
   min-width: 56px;
   max-width: 112px;

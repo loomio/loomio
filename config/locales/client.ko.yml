@@ -42,6 +42,13 @@ ko:
     task_placeholder: 항목 추가 ({'@'}멘션으로 배정, YYYY-MM-DD로 알림)
     set_reminder: 알림 설정
     reminder_date_tooltip: 이 날짜에 담당자 모두에게 알림이 전송됩니다
+    from_my_posts: 내 글에서
+    assigned_or_from_my_posts: 내게 배정됨 또는 내 글에서
+    scope_hint_assigned: "{'@'}멘션된 체크리스트 항목을 표시합니다. 그룹의 체크리스트 탭을 열면 해당 그룹의 모든 항목을 볼 수 있습니다."
+    scope_hint_from_my_posts: 작성한 글에 있는 체크리스트 항목을 표시합니다. 그룹의 체크리스트 탭을 열면 해당 그룹의 모든 항목을 볼 수 있습니다.
+    scope_hint_all: "{'@'}멘션되었거나 작성한 글에 있는 체크리스트 항목을 표시합니다. 그룹의 체크리스트 탭을 열면 해당 그룹의 모든 항목을 볼 수 있습니다."
+    no_tasks_from_my_posts: 작성한 글에 체크리스트 항목이 없습니다
+    no_tasks_assigned_or_from_my_posts: 내게 배정되었거나 작성한 글에 있는 체크리스트 항목이 없습니다
   tips:
     get_started_here: 간단한 4단계로 Loomio를 경험해 보세요
     youve_completed_all_the_steps: "\U0001F389 모든 단계를 완료했습니다"
@@ -412,7 +419,9 @@ ko:
       zoom: 확대
       align: 정렬
       customize: 맞춤 설정
+      undo: 실행 취소
       dismiss: 무시
+      select: 선택
     formatting_help:
       label: 서식
       title: Markdown으로 글 서식을 지정하는 방법을 알아보세요
@@ -1694,7 +1703,6 @@ ko:
     parent_group_members_can_see_private_threads: 상위 그룹 멤버가 비공개 스레드를 볼 수 있습니다
     parent_group_members_can_see_private_threads_help: "%{parent}의 멤버가 이 그룹의 스레드와 투표를 볼 수 있도록 허용합니다. 참여는 할 수 없습니다"
     members_can_announce: 멤버가 그룹 전체에 알릴 수 있습니다
-    members_can_announce_help: 멤버가 스레드나 투표를 그룹 전체에 알릴 수 있도록 허용합니다
     members_can_add_members: 멤버가 멤버를 초대할 수 있습니다
     members_can_add_members_help: 멤버가 이 그룹에 가입할 사람을 초대할 수 있도록 허용합니다
     members_can_add_guests: 멤버가 게스트를 초대할 수 있습니다
@@ -1740,6 +1748,7 @@ ko:
     role_option_members: 모든 멤버
     role_option_moderators: 모더레이터 및 그룹 관리자
     role_option_admins: 그룹 관리자만
+    members_can_announce_help: 멤버가 스레드나 그룹 @멘션으로 그룹의 모든 사람에게 알림을 보낼 수 있도록 허용합니다
   export_data_modal:
     title: 데이터를 어떻게 사용하시겠어요?
     as_csv: 스프레드시트에서 열기
@@ -2056,6 +2065,8 @@ ko:
     replies_count: 답글 %{count}개
     items_count: 항목 %{count}개
     unread_count: 읽지 않음 %{count}개
+    active_polls: 진행 중인 투표 1개 | 진행 중인 투표 %{count}개
+    muted: 알림 꺼짐
   dashboard_page:
     dashboard: 대시보드
     polls_to_vote_on: 참여할 투표
@@ -2444,6 +2455,27 @@ ko:
     gte_voter_percent: 투표권이 있는 투표자 중 최소 %{percent}%가 필요합니다
     lte_score_percent: 투표한 표 중 %{percent}%를 넘으면 안 됩니다
     lte_voter_percent: 투표권이 있는 투표자 중 %{percent}%를 넘으면 안 됩니다
+    more_than: 초과
+    less_than: 미만
+    must_be_less_than_100: 100% 미만이어야 합니다
+    must_be_greater_than_0: 0%보다 커야 합니다
+    exclude_from_votes_cast: 행사된 표에서 제외
+    exclude_from_votes_cast_hint: 정족수에는 포함되지만 '행사된 표의 %'에서는 제외됩니다
+    exclude_from_vote_weight_cast_hint: 정족수에는 포함되지만 '행사된 투표 가중치의 %'에서는 제외됩니다
+    excluded_from_votes_cast: 행사된 표에서 제외됨
+    requirement_excluding: "%{requirement} (%{excluded} 제외)"
+    name_gt_eligible_vote_weight: "%{name}에 투표 가능한 총 투표 가중치의 %{percent}% 초과가 필요합니다"
+    name_lt_eligible_vote_weight: "%{name}은 투표 가능한 총 투표 가중치의 %{percent}% 미만이어야 합니다"
+    name_gt_vote_weight_cast: "%{name}에 행사된 투표 가중치의 %{percent}% 초과가 필요합니다"
+    name_lt_vote_weight_cast: "%{name}은 행사된 투표 가중치의 %{percent}% 미만이어야 합니다"
+    gt_score_percent: 행사된 표의 %{percent}% 초과가 필요합니다
+    gt_voter_percent: 투표 자격이 있는 투표자의 %{percent}% 초과가 필요합니다
+    lt_score_percent: 행사된 표의 %{percent}% 미만이어야 합니다
+    lt_voter_percent: 투표 자격이 있는 투표자의 %{percent}% 미만이어야 합니다
+    name_gt_score_percent: "%{name}에 행사된 표의 %{percent}% 초과가 필요합니다"
+    name_gt_voter_percent: "%{name}에 투표 자격이 있는 투표자의 %{percent}% 초과가 필요합니다"
+    name_lt_score_percent: "%{name}은 행사된 표의 %{percent}% 미만이어야 합니다"
+    name_lt_voter_percent: "%{name}은 투표 자격이 있는 투표자의 %{percent}% 미만이어야 합니다"
   delete_discussion_form:
     body: 이 스레드를 삭제할까요?
     discussion_deleted: 토론이 삭제되었습니다
@@ -2787,7 +2819,11 @@ ko:
     quorum_more_than: 초과
     quorum_vote_weight_placeholder_gt: 자격 있는 투표 가중치 비율 (0–99)
     quorum_voters_placeholder_gt: 자격 있는 투표자 비율 (0–99)
-    anonymous_weighted_voting_note: 익명 투표에서는 결과에 가중 합계만 표시되며, 투표가 시작되면 투표 가중치가 고정됩니다. 고유하거나 큰 가중치는 일부 투표자가 어떻게 투표했는지 드러낼 수 있습니다.
+    issue_votes_to_new_group_members: 나중에 이 그룹에 참여하는 사람에게도 투표권 부여
+    issue_votes_to_new_thread_members: 나중에 이 스레드에 참여하는 사람에게도 투표권 부여
+    new_group_members_receive_votes: 새 그룹 멤버는 자동으로 투표권을 받습니다
+    new_thread_members_receive_votes: 새 스레드 멤버는 자동으로 투표권을 받습니다
+    no_delegates_in_group_hint: 이 템플릿의 기본 대상은 대의원이지만, 이 그룹에는 아직 대의원으로 지정된 멤버가 없습니다.
   poll_common_action_panel:
     votes_have_different_weights: 이 투표는 표마다 가중치가 달라 일부 표가 더 크게 반영됩니다.
     from_the_group: 그룹 제공
@@ -2812,6 +2848,7 @@ ko:
     voting_opens_at: 이 %{poll_type}의 투표는 %{time}에 시작됩니다
     for_this_proposal_to_pass: '이 제안의 통과 조건:'
     for_this_poll_type_to_be_valid: '이 %{poll_type}의 유효 조건:'
+    no_voters_yet: 이 %{poll_type}에 추가된 투표자가 아직 없습니다.
   poll_common_collapsed:
     by_who: '작성: %{name}'
   poll_common_calendar_invite:
@@ -2866,6 +2903,10 @@ ko:
     hide_results_until_closed:
       title: 마감까지 결과 숨기기
       helptext_on: 투표가 마감될 때까지 사람들이 어떻게 투표했는지 표시하지 않습니다
+    voter_audience_group: 그룹의 모든 멤버
+    voter_audience_delegates: 대의원
+    voter_audience_none: 선택한 사람만
+    voter_audience_hint: 이 템플릿으로 투표를 시작할 때 투표자 관리에서 미리 선택됩니다
   poll_common_close_form:
     title: "%{poll_type} 지금 마감할까요?"
     helptext: "%{poll_type} 조기 마감 후 결론을 공유할까요?"
@@ -3583,3 +3624,120 @@ ko:
     back: 뒤로
     notify: 알림
     link_to: 링크
+  batch_topics:
+    select_thread: 스레드 선택
+    selected_count: "%{count}개 선택됨"
+    select_all_on_page: 이 페이지 전체 선택
+    clear_selection: 선택 해제
+    page_selected_notice: 이 페이지의 스레드 %{page_count}개가 모두 선택되었습니다.
+    select_all_matching: "%{scope} %{total}개 모두 선택"
+    all_matching_selected_notice: "%{scope} %{count}개가 모두 선택되었습니다."
+    threads_in_group: "%{name}의 스레드"
+    matching_threads_in_group: "%{name}의 일치하는 스레드"
+    matching_threads: 일치하는 스레드
+    direct_threads: 다이렉트 스레드
+    mark_as_read: 읽음으로 표시
+    mark_as_unread: 읽지 않음으로 표시
+    pin: 고정
+    unpin: 고정 해제
+    lock: 잠금
+    unlock: 잠금 해제
+    tags: 태그
+    move: 이동
+    delete: 삭제
+    apply: 적용
+    add_tags: 태그 추가
+    remove_tags: 태그 제거
+    tags_title: 태그 변경 (스레드 %{count}개)
+    tags_scope_hint: "%{scope} %{count}개에 변경 사항이 적용됩니다"
+    move_title: 스레드 %{count}개 이동
+    move_scope_hint: "%{scope} %{count}개 이동 중"
+    move_private_to_public_warning: 비공개 스레드 %{count}개가 %{group_name}에서 공개됩니다
+    move_direct_anonymous_warning: 선택한 스레드 %{count}개에 익명 투표가 포함되어 있어 다이렉트 스레드로 전환할 수 없습니다
+    delete_title: 스레드 %{count}개 삭제
+    delete_confirm_with_days: 스레드 %{count}개를 삭제하시겠습니까? %{days}일 후에 영구적으로 삭제됩니다
+    delete_confirm_reversible: 스레드 %{count}개를 삭제하시겠습니까? 이 작업은 실행 취소할 수 있습니다
+    confirm_action_title: 스레드 %{count}개에 적용
+    confirm_action_body: "%{scope} %{count}개에 %{action} 작업을 적용하시겠습니까?"
+    queued: 백그라운드에서 스레드 %{count}개를 업데이트하는 중입니다
+    dismissed: 스레드 %{count}개를 읽음으로 표시했습니다
+    recalled: 스레드 %{count}개를 읽지 않음으로 표시했습니다
+    pinned: 스레드 %{count}개를 고정했습니다
+    unpinned: 스레드 %{count}개의 고정을 해제했습니다
+    locked: 스레드 %{count}개를 잠갔습니다
+    unlocked: 스레드 %{count}개의 잠금을 해제했습니다
+    tags_updated: 스레드 %{count}개의 태그를 업데이트했습니다
+    moved: 스레드 %{count}개를 이동했습니다
+    discarded: 스레드 %{count}개를 삭제했습니다
+    undiscarded: 스레드 %{count}개를 복원했습니다
+    undone: 작업을 실행 취소했습니다
+    completed: 스레드 %{count}개를 업데이트했습니다
+  batch_polls:
+    select_poll: 투표 선택
+    page_selected_notice: 이 페이지의 투표 %{page_count}개가 모두 선택되었습니다.
+    select_all_matching: "%{scope} %{total}개 모두 선택"
+    all_matching_selected_notice: "%{scope} %{count}개가 모두 선택되었습니다."
+    polls_in_group: "%{name}의 투표"
+    matching_polls_in_group: "%{name}의 일치하는 투표"
+    matching_polls: 일치하는 투표
+    remind: 알림 보내기
+    close: 마감
+    delete: 삭제
+    remind_title: 알림 보내기 (투표 %{count}개)
+    remind_scope_hint: "%{scope} %{count}개에 알림을 보냅니다"
+    remind_who: 누구에게 알림을 보낼까요?
+    remind_uncast_label: 미투표 참여자
+    remind_uncast_with_count: 미투표 참여자 (%{count})
+    remind_all_label: 투표에 초대된 모든 사람
+    remind_all_with_count: 투표에 초대된 모든 사람 (%{count})
+    remind_anonymous_uncast_disabled: 익명 투표가 선택되어 투표에 초대된 모든 사람에게만 알림을 보낼 수 있습니다
+    remind_inactive_warning: 선택한 투표 중 %{count}개는 마감되었거나 아직 시작되지 않아 알림을 보낼 수 없습니다
+    remind_no_recipients: 이 투표에서 선택한 대상에 해당하는 사람이 없습니다
+    remind_preview_error: 알림 세부 정보를 불러올 수 없습니다
+    remind_submit: 알림 보내기
+    reminded: 투표 %{count}개에서 %{users}명에게 알림을 보냈습니다
+    close_title: 투표 %{count}개 마감
+    close_confirm: 투표 %{count}개를 마감할까요? 마감하면 투표가 종료되며 되돌릴 수 없습니다
+    closed: 투표 %{count}개를 마감했습니다
+    delete_title: 투표 %{count}개 삭제
+    delete_confirm: 투표 %{count}개를 삭제할까요? 이 작업은 실행 취소할 수 있습니다
+    discarded: 투표 %{count}개를 삭제했습니다
+    undiscarded: 투표 %{count}개를 복원했습니다
+  batch_members:
+    select_member: 멤버 선택
+    page_selected_notice: 이 페이지의 멤버 %{page_count}명이 모두 선택되었습니다.
+    select_all_matching: "%{scope} %{total}명 모두 선택"
+    all_matching_selected_notice: "%{scope} %{count}명이 모두 선택되었습니다."
+    members_in_group: "%{name}의 멤버"
+    matching_members_in_group: "%{name}의 일치하는 멤버"
+    resend: 다시 보내기
+    role: 역할
+    delegate: 대리인
+    make_delegate: 대리인으로 지정
+    remove_delegate: 대리인 해제
+    add_to_subgroup: 하위 그룹에 추가
+    set_title: 직책 설정
+    set_name: 이름 설정
+    history: 기록
+    remove: 제거
+    resend_title: 초대 1건 다시 보내기 | 초대 %{count}건 다시 보내기
+    resend_confirm: 1명에게 초대 이메일을 다시 보낼까요? | %{count}명에게 초대 이메일을 다시 보낼까요?
+    resent: 초대 1건을 다시 보냈습니다 | 초대 %{count}건을 다시 보냈습니다
+    role_updated: 멤버 1명의 역할을 변경했습니다 | 멤버 %{count}명의 역할을 변경했습니다
+    title_modal_title: 멤버 1명의 직책 설정 | 멤버 %{count}명의 직책 설정
+    title_scope_hint: "%{scope} %{count}명 모두의 직책이 설정됩니다"
+    title_clear_hint: 기존 직책을 지우려면 비워 두세요
+    title_updated: 멤버 1명의 직책을 변경했습니다 | 멤버 %{count}명의 직책을 변경했습니다
+    delegate_added: 멤버 1명을 대리인으로 지정했습니다 | 멤버 %{count}명을 대리인으로 지정했습니다
+    delegate_removed: 멤버 1명의 대리인 역할을 해제했습니다 | 멤버 %{count}명의 대리인 역할을 해제했습니다
+    remove_title: 멤버 1명 제거 | 멤버 %{count}명 제거
+    remove_confirm_group: "%{group}에서 멤버 1명을 제거할까요? 모든 하위 그룹에서도 제거됩니다. | %{group}에서 멤버 %{count}명을 제거할까요? 모든 하위 그룹에서도 제거됩니다."
+    remove_confirm_subgroup: "%{group}에서 멤버 1명을 제거할까요? 상위 그룹에는 계속 남습니다. | %{group}에서 멤버 %{count}명을 제거할까요? 상위 그룹에는 계속 남습니다."
+    removed: 멤버 1명을 제거했습니다 | 멤버 %{count}명을 제거했습니다
+    subgroup_title: 하위 그룹에 멤버 1명 추가 | 하위 그룹에 멤버 %{count}명 추가
+    subgroup_scope_hint: "%{scope} %{count}명 모두를 선택한 하위 그룹에 추가합니다"
+    subgroup_select_label: 하위 그룹 선택
+    subgroup_submit: 하위 그룹에 추가
+    added_to_subgroup: "%{subgroup}에 멤버 1명을 추가했습니다 | %{subgroup}에 멤버 %{count}명을 추가했습니다"
+    added_to_subgroup_some_existing: "%{subgroup}에 %{added}명을 추가했습니다 (%{existing}명은 이미 멤버)"
+    all_already_in_subgroup: 선택한 멤버가 모두 이미 %{subgroup}에 속해 있습니다

@@ -38,6 +38,67 @@ describe('weighted poll rules', () => {
     const choices = wrapper.findAll('.choices').at(-1).text();
     expect(choices).toContain(weightedVoting ? 'poll_option_form.vote_weight_cast' : 'poll_option_form.votes_cast');
     expect(choices).toContain(weightedVoting ? 'poll_option_form.eligible_vote_weight' : 'poll_option_form.eligible_voters');
+
+    const operators = wrapper.findAll('.choices').at(-2).text();
+    for (const key of ['at_least', 'more_than', 'no_more_than', 'less_than']) {
+      expect(operators).toContain(`poll_option_form.${key}`);
+    }
+  });
+
+  it('shows Exclude from votes cast only on Abstain options and hides Vote share requirement on Abstain', () => {
+    const submitFn = vi.fn();
+    const abstainOption = {name: 'Abstain', icon: 'abstain', excludeFromVotesCast: true, testOperator: 'gte', testPercent: 50, testAgainst: 'voter_percent'};
+    const abstainWrapper = shallowMount(OptionForm, {
+      global,
+      props: {
+        poll: {weightedVoting: false, pollType: 'proposal', config: () => ({allow_vote_share_requirement: true, has_option_icon: true})},
+        pollOption: abstainOption,
+        submitFn
+      }
+    });
+
+    expect(abstainWrapper.find('.poll-option-form__exclude-from-votes-cast').exists()).toBe(true);
+    expect(abstainWrapper.find('.poll-option-form__vote-share-heading').exists()).toBe(false);
+    expect(abstainWrapper.find('.poll-option-form__vote-share-fields').exists()).toBe(false);
+
+    abstainWrapper.vm.submit();
+    expect(submitFn).toHaveBeenCalledWith(expect.objectContaining({
+      excludeFromVotesCast: true,
+      testOperator: null,
+      testPercent: null,
+      testAgainst: null
+    }));
+
+    const agreeOption = {name: 'Agree', icon: 'agree', excludeFromVotesCast: false};
+    const agreeWrapper = shallowMount(OptionForm, {
+      global,
+      props: {
+        poll: {weightedVoting: false, pollType: 'proposal', config: () => ({allow_vote_share_requirement: true, has_option_icon: true})},
+        pollOption: agreeOption,
+        submitFn: vi.fn()
+      }
+    });
+
+    expect(agreeWrapper.find('.poll-option-form__exclude-from-votes-cast').exists()).toBe(false);
+    expect(agreeWrapper.find('.poll-option-form__vote-share-heading').exists()).toBe(true);
+    expect(agreeWrapper.find('.poll-option-form__vote-share-fields').exists()).toBe(true);
+  });
+
+  it('appends excluded option names to vote share requirements in the chart panel', () => {
+    const wrapper = shallowMount(ChartPanel, {
+      global: {
+        ...global,
+        mocks: {$t: (key, args) => args ? `${key}:${JSON.stringify(args)}` : key}
+      },
+      props: {poll: {
+        id: 1, pollType: 'proposal', weightedVoting: false, quorumPct: null,
+        results: [{name: 'Yes', test_operator: 'gt', test_percent: 50, test_result: true,
+          test_requirement_key: 'poll_option_form.name_gt_score_percent', test_excluded_names: ['Abstain']}],
+        config: () => ({has_options: false}), showResults: () => true, isClosed: () => false
+      }}
+    });
+
+    expect(wrapper.text()).toContain('poll_option_form.requirement_excluding');
   });
 
   it('shows weighted quorum, support, and turnout labels and uses the server quorum status', () => {

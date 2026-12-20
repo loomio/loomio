@@ -44,6 +44,13 @@ pt_BR:
     task_placeholder: Adicione um item ({'@'}menção para atribuir, AAAA-MM-DD para lembrete)
     set_reminder: Definir lembrete
     reminder_date_tooltip: Um lembrete será enviado nesta data para todas as pessoas atribuídas
+    from_my_posts: Das minhas publicações
+    assigned_or_from_my_posts: Atribuídas ou das minhas publicações
+    scope_hint_assigned: Mostra itens de checklist com {'@'}menção a você. Abra a aba Checklists de um grupo para ver todos os itens desse grupo.
+    scope_hint_from_my_posts: Mostra itens de checklist em publicações que você criou. Abra a aba Checklists de um grupo para ver todos os itens desse grupo.
+    scope_hint_all: Mostra itens de checklist com {'@'}menção a você ou em publicações que você criou. Abra a aba Checklists de um grupo para ver todos os itens desse grupo.
+    no_tasks_from_my_posts: Não há itens de checklist em publicações que você criou
+    no_tasks_assigned_or_from_my_posts: Não há itens de checklist atribuídos a você ou em publicações que você criou
   templates:
     template_gallery: Galeria de modelos
     title_template: "%{title} Modelo"
@@ -374,7 +381,9 @@ pt_BR:
       export_json: Exportar JSON
       import_json: Importar JSON
       save_as_template: Salvar como modelo
+      undo: Desfazer
       dismiss: Dispensar
+      select: Selecionar
     formatting_help:
       label: Formatação
       title: Aprenda como usar Markdown para formatar seu texto
@@ -1556,7 +1565,6 @@ pt_BR:
     parent_group_members_can_see_private_threads: Membros do grupo principal podem ver conversas privadas
     parent_group_members_can_see_private_threads_help: Permitir que membros de %{parent} vejam conversas e enquetes deste grupo, sem participar
     members_can_announce: Os membros podem notificar todos no grupo
-    members_can_announce_help: Permitir que os membros notifiquem todos no grupo sobre um tópico ou enquete
     members_can_add_members: Os membros podem convidar membros
     members_can_add_members_help: Permitir que os membros convidem pessoas para participar deste grupo
     members_can_add_guests: Os membros podem convidar convidados
@@ -1616,6 +1624,7 @@ pt_BR:
     role_option_members: Todos os membros
     role_option_moderators: Moderadores e admins do grupo
     role_option_admins: Apenas admins do grupo
+    members_can_announce_help: Permite que membros notifiquem todos no grupo sobre uma conversa ou @mencionando o grupo
   group_export_modal:
     title: Exportar data do grupo
     body: |
@@ -1880,6 +1889,8 @@ pt_BR:
     replies_count: "%{count} respostas"
     unread_count: "%{count} Não lida"
     items_count: "%{count} itens"
+    active_polls: 1 enquete aberta | %{count} enquetes abertas
+    muted: Silenciada
   dashboard_page:
     polls_to_vote_on: Enquetes para votar
     no_polls_to_vote_on: Não há enquetes nas quais você precisa votar
@@ -2161,6 +2172,27 @@ pt_BR:
     name_lte_assigned_vote_weight: "%{name} não deve exceder %{percent}% do peso total atribuído aos votos"
     name_gte_weighted_votes_cast: "%{name} precisa de pelo menos %{percent}% dos votos ponderados emitidos"
     name_lte_weighted_votes_cast: "%{name} não deve exceder %{percent}% dos votos ponderados emitidos"
+    more_than: Mais de
+    less_than: Menos de
+    must_be_less_than_100: Deve ser menor que 100%
+    must_be_greater_than_0: Deve ser maior que 0%
+    exclude_from_votes_cast: Excluir dos votos emitidos
+    exclude_from_votes_cast_hint: Ainda conta para o quórum, mas é excluída de '% dos votos emitidos'
+    exclude_from_vote_weight_cast_hint: Ainda conta para o quórum, mas é excluída de '% do peso do voto emitido'
+    excluded_from_votes_cast: Excluída dos votos emitidos
+    requirement_excluding: "%{requirement} (excluindo %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} precisa de mais de %{percent}% do peso do voto elegível"
+    name_lt_eligible_vote_weight: "%{name} deve receber menos de %{percent}% do peso do voto elegível"
+    name_gt_vote_weight_cast: "%{name} precisa de mais de %{percent}% do peso do voto emitido"
+    name_lt_vote_weight_cast: "%{name} deve receber menos de %{percent}% do peso do voto emitido"
+    gt_score_percent: Precisa de mais de %{percent}% dos votos emitidos
+    gt_voter_percent: Precisa de mais de %{percent}% dos eleitores elegíveis
+    lt_score_percent: Deve receber menos de %{percent}% dos votos emitidos
+    lt_voter_percent: Deve receber menos de %{percent}% dos eleitores elegíveis
+    name_gt_score_percent: "%{name} precisa de mais de %{percent}% dos votos emitidos"
+    name_gt_voter_percent: "%{name} precisa de mais de %{percent}% dos eleitores elegíveis"
+    name_lt_score_percent: "%{name} deve receber menos de %{percent}% dos votos emitidos"
+    name_lt_voter_percent: "%{name} deve receber menos de %{percent}% dos eleitores elegíveis"
   poll_common:
     write_your_response: Escreva sua resposta
     rank_at_least_one_candidate: Classifique pelo menos um candidato
@@ -2412,6 +2444,7 @@ pt_BR:
     legacy_vote_reasons_description: As justificativas dos votos feitos no formato anterior de votação anônima são exibidas como texto simples
     anonymous_voting_participant_notice: A votação é anônima. Você não poderá revisar ou alterar seu voto após enviá-lo. Os resultados só serão divulgados após o encerramento da votação.
     votes_have_different_weights: Os votos nesta enquete têm pesos diferentes, portanto alguns contam mais do que outros.
+    no_voters_yet: Nenhum eleitor foi adicionado a esta %{poll_type} ainda.
   poll_common_collapsed:
     by_who: por %{name}
   poll_common_calendar_invite:
@@ -3010,6 +3043,10 @@ pt_BR:
     short_reason_can_be_helpful: Justificativas de voto breves são mais fáceis de entender. Uma coleção de justificativas concisas é um ótimo recurso para tomar uma decisão.
     shuffle_options: Opções de embaralhamento
     selected_people_only: Apenas para pessoas selecionadas
+    voter_audience_group: Todos no grupo
+    voter_audience_delegates: Delegados
+    voter_audience_none: Somente pessoas selecionadas
+    voter_audience_hint: Pré-selecionado em Gerenciar eleitores ao iniciar uma enquete com este modelo
   poll_common_form:
     quorum: Quorum
     participation_quorum: Quórum de participação
@@ -3168,7 +3205,11 @@ pt_BR:
     quorum_more_than: Mais de
     quorum_vote_weight_placeholder_gt: Porcentagem do peso dos votos elegíveis (0–99)
     quorum_voters_placeholder_gt: Porcentagem de eleitores elegíveis (0–99)
-    anonymous_weighted_voting_note: Com votação anônima, os resultados mostram apenas os totais ponderados e os pesos dos votos são bloqueados quando a votação abre. Pesos distintos ou altos ainda podem revelar como algumas pessoas votaram.
+    issue_votes_to_new_group_members: Também conceder voto a quem entrar neste grupo depois
+    issue_votes_to_new_thread_members: Também conceder voto a quem entrar nesta conversa depois
+    new_group_members_receive_votes: Novos membros do grupo recebem um voto automaticamente
+    new_thread_members_receive_votes: Novos membros da conversa recebem um voto automaticamente
+    no_delegates_in_group_hint: Este modelo usa delegados por padrão, mas nenhum membro deste grupo está marcado como delegado ainda.
   poll_receipts_page:
     participation_status_requires_min_votes: Isso mostra quem tinha direito a voto. A informação sobre se cada pessoa votou só é exibida quando pelo menos %{count} pessoas tiverem votado.
     see_votes_if_quorum_reached: Se a votação for encerrada e o quórum for atingido, você verá quem votou.
@@ -3674,3 +3715,120 @@ pt_BR:
     back: Voltar
     notify: Notificar
     link_to: Link para
+  batch_topics:
+    select_thread: Selecionar conversa
+    selected_count: "%{count} selecionadas"
+    select_all_on_page: Selecionar todas nesta página
+    clear_selection: Limpar seleção
+    page_selected_notice: Todas as %{page_count} conversas nesta página estão selecionadas.
+    select_all_matching: Selecionar todas as %{total} %{scope}
+    all_matching_selected_notice: Todas as %{count} %{scope} estão selecionadas.
+    threads_in_group: conversas em %{name}
+    matching_threads_in_group: conversas correspondentes em %{name}
+    matching_threads: conversas correspondentes
+    direct_threads: conversas diretas
+    mark_as_read: Marcar como lida
+    mark_as_unread: Marcar como não lida
+    pin: Fixar
+    unpin: Desafixar
+    lock: Bloquear
+    unlock: Desbloquear
+    tags: Tags
+    move: Mover
+    delete: Excluir
+    apply: Aplicar
+    add_tags: Adicionar tags
+    remove_tags: Remover tags
+    tags_title: Atualizar tags (%{count} conversas)
+    tags_scope_hint: As alterações serão aplicadas a %{count} %{scope}
+    move_title: Mover %{count} conversas
+    move_scope_hint: Movendo %{count} %{scope}
+    move_private_to_public_warning: "%{count} conversas privadas ficarão públicas em %{group_name}"
+    move_direct_anonymous_warning: "%{count} conversas selecionadas contêm enquetes anônimas e não podem ser convertidas em conversas diretas"
+    delete_title: Excluir %{count} conversas
+    delete_confirm_with_days: Tem certeza de que deseja excluir %{count} conversas? Elas serão excluídas permanentemente após %{days} dias
+    delete_confirm_reversible: Tem certeza de que deseja excluir %{count} conversas? Você pode desfazer esta ação
+    confirm_action_title: Aplicar a %{count} conversas
+    confirm_action_body: Aplicar %{action} a %{count} %{scope}?
+    queued: Atualizando %{count} conversas em segundo plano
+    dismissed: "%{count} conversas marcadas como lidas"
+    recalled: "%{count} conversas marcadas como não lidas"
+    pinned: "%{count} conversas fixadas"
+    unpinned: "%{count} conversas desafixadas"
+    locked: "%{count} conversas bloqueadas"
+    unlocked: "%{count} conversas desbloqueadas"
+    tags_updated: Tags atualizadas em %{count} conversas
+    moved: "%{count} conversas movidas"
+    discarded: "%{count} conversas excluídas"
+    undiscarded: "%{count} conversas restauradas"
+    undone: Ação desfeita
+    completed: "%{count} conversas atualizadas"
+  batch_polls:
+    select_poll: Selecionar enquete
+    page_selected_notice: Todas as %{page_count} enquetes desta página estão selecionadas.
+    select_all_matching: Selecionar todas as %{total} %{scope}
+    all_matching_selected_notice: Todas as %{count} %{scope} estão selecionadas.
+    polls_in_group: enquetes em %{name}
+    matching_polls_in_group: enquetes correspondentes em %{name}
+    matching_polls: enquetes correspondentes
+    remind: Lembrar
+    close: Encerrar
+    delete: Excluir
+    remind_title: Enviar lembrete (%{count} enquetes)
+    remind_scope_hint: Enviando lembrete para %{count} %{scope}
+    remind_who: Quem você quer lembrar?
+    remind_uncast_label: Pessoas que não votaram
+    remind_uncast_with_count: Pessoas que não votaram (%{count})
+    remind_all_label: Todos os convidados para votar
+    remind_all_with_count: Todos os convidados para votar (%{count})
+    remind_anonymous_uncast_disabled: Há enquetes anônimas selecionadas, então os lembretes só podem ser enviados a todos os convidados para votar
+    remind_inactive_warning: "%{count} enquetes selecionadas estão encerradas ou ainda não abriram e não podem receber lembretes"
+    remind_no_recipients: Ninguém corresponde ao público selecionado para estas enquetes
+    remind_preview_error: Não foi possível carregar os detalhes do lembrete
+    remind_submit: Enviar lembrete
+    reminded: Lembretes enviados para %{users} pessoas em %{count} enquetes
+    close_title: Encerrar %{count} enquetes
+    close_confirm: Tem certeza de que deseja encerrar %{count} enquetes? Encerrar finaliza a votação e não pode ser desfeito
+    closed: "%{count} enquetes encerradas"
+    delete_title: Excluir %{count} enquetes
+    delete_confirm: Tem certeza de que deseja excluir %{count} enquetes? Você pode desfazer esta ação
+    discarded: "%{count} enquetes excluídas"
+    undiscarded: "%{count} enquetes restauradas"
+  batch_members:
+    select_member: Selecionar membro
+    page_selected_notice: Todos os %{page_count} membros nesta página estão selecionados.
+    select_all_matching: Selecionar todos os %{total} %{scope}
+    all_matching_selected_notice: Todos os %{count} %{scope} estão selecionados.
+    members_in_group: membros em %{name}
+    matching_members_in_group: membros correspondentes em %{name}
+    resend: Reenviar
+    role: Função
+    delegate: Delegado
+    make_delegate: Tornar delegado
+    remove_delegate: Remover delegado
+    add_to_subgroup: Adicionar ao subgrupo
+    set_title: Definir título
+    set_name: Definir nome
+    history: Histórico
+    remove: Remover
+    resend_title: Reenviar 1 convite | Reenviar %{count} convites
+    resend_confirm: Reenviar o e-mail de convite para 1 pessoa? | Reenviar o e-mail de convite para %{count} pessoas?
+    resent: 1 convite reenviado | %{count} convites reenviados
+    role_updated: Função atualizada para 1 membro | Função atualizada para %{count} membros
+    title_modal_title: Definir título para 1 membro | Definir título para %{count} membros
+    title_scope_hint: Isso definirá o título para todos os %{count} %{scope}
+    title_clear_hint: Deixe em branco para limpar os títulos existentes
+    title_updated: Título atualizado para 1 membro | Título atualizado para %{count} membros
+    delegate_added: 1 membro tornado delegado | %{count} membros tornados delegados
+    delegate_removed: Função de delegado removida de 1 membro | Função de delegado removida de %{count} membros
+    remove_title: Remover 1 membro | Remover %{count} membros
+    remove_confirm_group: Tem certeza de que deseja remover 1 membro de %{group}? Essa pessoa também será removida de quaisquer subgrupos. | Tem certeza de que deseja remover %{count} membros de %{group}? Eles também serão removidos de quaisquer subgrupos.
+    remove_confirm_subgroup: Tem certeza de que deseja remover 1 membro de %{group}? Essa pessoa permanecerá no grupo principal. | Tem certeza de que deseja remover %{count} membros de %{group}? Eles permanecerão no grupo principal.
+    removed: 1 membro removido | %{count} membros removidos
+    subgroup_title: Adicionar 1 membro ao subgrupo | Adicionar %{count} membros ao subgrupo
+    subgroup_scope_hint: Isso adicionará todos os %{count} %{scope} ao subgrupo selecionado
+    subgroup_select_label: Escolha um subgrupo
+    subgroup_submit: Adicionar ao subgrupo
+    added_to_subgroup: 1 membro adicionado a %{subgroup} | %{count} membros adicionados a %{subgroup}
+    added_to_subgroup_some_existing: "%{added} adicionados a %{subgroup} (%{existing} já eram membros)"
+    all_already_in_subgroup: Todos os membros selecionados já estão em %{subgroup}

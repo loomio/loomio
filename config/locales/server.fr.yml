@@ -158,6 +158,15 @@ fr:
     invitation_rate_limit_reached_contact_support: Limite d’invitations atteinte. Contactez l’assistance.
     subscription_thread_limit_reached: Cette organisation a atteint sa limite de discussions. Passez à une offre supérieure pour continuer à utiliser Loomio.
     attachments_admin_only: Seuls les administrateurs du fil et du groupe peuvent ajouter des pièces jointes à ce fil
+    lock_thread_open_polls: Clôturez les sondages ouverts avant de verrouiller un fil
+    pin_locked_thread: Déverrouillez un fil avant de l’épingler
+    pin_direct_thread: Les fils directs ne peuvent pas être épinglés
+    remind_inactive_poll: Les rappels ne peuvent être envoyés que pour les sondages ouverts
+    remind_anonymous_uncast: Les rappels aux personnes n'ayant pas voté ne peuvent pas être envoyés pour les sondages anonymes
+    remind_invalid_audience: Choisissez des destinataires valides pour le rappel
+    cannot_remove_last_admin: Un groupe doit conserver au moins un administrateur
+    add_to_subgroup_invalid_group: Les membres sélectionnés doivent appartenir au groupe parent
+    add_to_subgroup_pending_member: Les invitations en attente ne peuvent pas être ajoutées à un sous-groupe avant d'être acceptées
   group:
     error:
       handle_must_begin_with_parent_handle: Doit commencer par %{parent_handle}

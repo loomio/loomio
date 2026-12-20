@@ -2,23 +2,23 @@
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 288109d9d3aa0816
   add-a-checklist: d785b12e13765254
-  checklists-views: 51cbaf4720c1cfce
+  checklists-views: 92086a27743e190d
   working-with-items: 8eee063526a2812c
   intended-limits: 65355a7fe1d07772
 title: 체크리스트
 title_source: 4d03ed9d62c879a9
 title_generated: c1ccf498b9d46c70
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Markdown으로 작성하는 경우 표준 체크박스 문법을 사용해 체�
 
 Loomio는 잠기지 않은 스레드의 체크리스트 항목을 소속된 스레드, 투표 또는 댓글별로 묶어 두 가지 보기로 모아 보여 줍니다.
 
-- **모든 그룹 → 체크리스트**에서는 소속된 모든 그룹에서 본인이 **@멘션**된 체크리스트 항목을 보여 줍니다.
+- **모든 그룹 → 체크리스트**에서는 기본적으로 소속된 모든 그룹에서 본인이 **@멘션**된 체크리스트 항목을 보여 주며, 필터를 사용해 **내 게시물에서** 또는 **할당됨 또는 내 게시물에서**로 전환할 수 있습니다.
 - **그룹 페이지 → 체크리스트**에서는 해당 그룹(및 선택적으로 하위 그룹)의 체크리스트 항목을 보여 주며, 상태(**미완료**, **완료**, **무시됨**, **전체**), 사람, 하위 그룹, 카테고리 태그, 검색으로 필터링할 수 있습니다.
 
 각 항목은 원래 게시물로 바로 연결되므로 주변 배경을 함께 확인할 수 있습니다. 체크리스트가 포함된 스레드와 게시물은 스레드 미리 보기, 항목 헤더, 체크리스트 카드에 간단한 완료 카운터(예: **2/5**)도 표시하며, 무시된 항목은 제외하고 미완료 및 완료된 항목만 집계합니다. 스레드가 잠기면 해당 스레드의 체크리스트 항목은 스레드 안에 그대로 유지되면서 활성 체크리스트 보기에서는 자동으로 제외됩니다.

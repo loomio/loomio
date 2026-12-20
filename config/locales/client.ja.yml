@@ -43,6 +43,13 @@ ja:
     task_placeholder: 項目を追加（{'@'}メンションで担当指定、YYYY-MM-DDでリマインダー）
     set_reminder: リマインダーを設定
     reminder_date_tooltip: この日に担当者全員へリマインダーが送信されます
+    from_my_posts: 自分の投稿から
+    assigned_or_from_my_posts: 担当または自分の投稿
+    scope_hint_assigned: "{'@'}メンションされているチェックリスト項目を表示します。グループの「チェックリスト」タブを開くと、そのグループの全項目を確認できます。"
+    scope_hint_from_my_posts: 作成した投稿内のチェックリスト項目を表示します。グループの「チェックリスト」タブを開くと、そのグループの全項目を確認できます。
+    scope_hint_all: "{'@'}メンションされている項目や作成した投稿内のチェックリスト項目を表示します。グループの「チェックリスト」タブを開くと、そのグループの全項目を確認できます。"
+    no_tasks_from_my_posts: 作成した投稿内にチェックリスト項目はありません
+    no_tasks_assigned_or_from_my_posts: 担当または作成した投稿内のチェックリスト項目はありません
   templates:
     template_gallery: テンプレートギャラリー
     title_template: "%{title} テンプレート"
@@ -364,7 +371,9 @@ ja:
       export_json: JSONをエクスポート
       import_json: JSONをインポート
       save_as_template: テンプレートとして保存
+      undo: 元に戻す
       dismiss: 却下
+      select: 選択
     formatting_help:
       label: 書式設定
       title: Markdown を使用してテキストの書式を設定する方法を学びます
@@ -1528,7 +1537,6 @@ ja:
     parent_group_members_can_see_private_threads: 親グループのメンバーは非公開スレッドを閲覧できます
     parent_group_members_can_see_private_threads_help: "%{parent}のメンバーがこのグループ内のスレッドとアンケートを閲覧できるようにしますが、参加はできません"
     members_can_announce: メンバーはグループ内の全員に通知できます
-    members_can_announce_help: メンバーがグループ内の全員にスレッドまたは投票について通知できるようにする
     members_can_add_members: メンバーはメンバーを招待できます
     members_can_add_members_help: メンバーが他の人をこのグループに招待できるようにする
     members_can_add_guests: メンバーはゲストを招待できます
@@ -1588,6 +1596,7 @@ ja:
     role_option_members: すべてのメンバー
     role_option_moderators: モデレーターとグループ管理者
     role_option_admins: グループ管理者のみ
+    members_can_announce_help: メンバーがスレッドについて、またはグループを@メンションしてグループ全員に通知できるようにします
   group_export_modal:
     title: グループデータのエクスポート
     body: <p>グループのデータのコピーはいつでもダウンロードできます。<a href="https://help.loomio.org/en/user_manual/groups/data_export/">もっと詳しく調べてください。</a></p><p>グループの規模に応じて、完了までに数分かかります。準備が完了すると、ファイルをダウンロードするためのリンクが記載された電子メールが届きます。</p>
@@ -1844,6 +1853,8 @@ ja:
     replies_count: "%{count} 件の返信"
     unread_count: "%{count} 件が未読です"
     items_count: "%{count}個のアイテム"
+    active_polls: 進行中のアンケート 1 件 | 進行中のアンケート %{count} 件
+    muted: ミュート中
   dashboard_page:
     polls_to_vote_on: 投票するアンケート
     no_polls_to_vote_on: 投票する必要のあるアンケートはありません
@@ -2116,6 +2127,27 @@ ja:
     name_lte_assigned_vote_weight: "%{name}は割り当てられた票の重みの合計の%{percent}%を超えてはいけません"
     name_gte_weighted_votes_cast: "%{name}には重み付きの投票数の%{percent}%以上が必要です"
     name_lte_weighted_votes_cast: "%{name}は重み付きの投票数の%{percent}%を超えてはいけません"
+    more_than: より多い
+    less_than: 未満
+    must_be_less_than_100: 100%未満にしてください
+    must_be_greater_than_0: 0%より大きくしてください
+    exclude_from_votes_cast: 投票数から除外する
+    exclude_from_votes_cast_hint: 定足数には含まれますが、「投票数の%」からは除外されます
+    exclude_from_vote_weight_cast_hint: 定足数には含まれますが、「投票された票の重みの%」からは除外されます
+    excluded_from_votes_cast: 投票数から除外
+    requirement_excluding: "%{requirement}（%{excluded}を除く）"
+    name_gt_eligible_vote_weight: "%{name}には対象の票の重みの%{percent}%超が必要です"
+    name_lt_eligible_vote_weight: "%{name}は対象の票の重みの%{percent}%未満である必要があります"
+    name_gt_vote_weight_cast: "%{name}には投票された票の重みの%{percent}%超が必要です"
+    name_lt_vote_weight_cast: "%{name}は投票された票の重みの%{percent}%未満である必要があります"
+    gt_score_percent: 投票数の%{percent}%超が必要です
+    gt_voter_percent: 対象の投票者の%{percent}%超が必要です
+    lt_score_percent: 投票数の%{percent}%未満である必要があります
+    lt_voter_percent: 対象の投票者の%{percent}%未満である必要があります
+    name_gt_score_percent: "%{name}には投票数の%{percent}%超が必要です"
+    name_gt_voter_percent: "%{name}には対象の投票者の%{percent}%超が必要です"
+    name_lt_score_percent: "%{name}は投票数の%{percent}%未満である必要があります"
+    name_lt_voter_percent: "%{name}は対象の投票者の%{percent}%未満である必要があります"
   poll_common:
     write_your_response: 回答を入力してください
     rank_at_least_one_candidate: 候補を1つ以上ランク付けしてください
@@ -2365,6 +2397,7 @@ ja:
     legacy_vote_reasons_description: 従来の匿名投票形式で行われた投票の理由は、プレーンテキストで表示されます
     anonymous_voting_participant_notice: 投票は匿名で行われます。投票送信後は、投票内容を確認したり変更したりすることはできません。投票結果は、投票締め切り後に公開されます。
     votes_have_different_weights: この投票では、投票ごとに重みが異なるため、一部の投票は他の投票よりも重要度が高くなります。
+    no_voters_yet: この%{poll_type}にはまだ投票者が追加されていません。
   poll_common_collapsed:
     by_who: "%{name} による"
   poll_common_calendar_invite:
@@ -2964,6 +2997,10 @@ ja:
     short_reason_can_be_helpful: 投票理由は簡潔な方が理解しやすいです。簡潔な理由をまとめたものは、意思決定の優れたリソースとなります。
     shuffle_options: 選択肢を並べ替える
     selected_people_only: 選ばれた人のみ
+    voter_audience_group: グループ内の全員
+    voter_audience_delegates: 代議員
+    voter_audience_none: 選択した人のみ
+    voter_audience_hint: このテンプレートからアンケートを開始するとき、「投票者の管理」で最初から選択されます
   poll_common_form:
     quorum: 定足数
     participation_quorum: 参加定足数
@@ -3122,7 +3159,11 @@ ja:
     quorum_more_than: を超える
     quorum_vote_weight_placeholder_gt: 投票可能な票の重みの割合（0〜99）
     quorum_voters_placeholder_gt: 投票可能な投票者の割合（0〜99）
-    anonymous_weighted_voting_note: 匿名投票では、結果には重み付きの合計のみが表示され、投票開始後は票の重みが固定されます。他と異なる重みや大きな重みがあると、一部の人の投票内容が分かる場合があります。
+    issue_votes_to_new_group_members: 後からこのグループに参加した人にも投票権を付与します
+    issue_votes_to_new_thread_members: 後からこのスレッドに参加した人にも投票権を付与します
+    new_group_members_receive_votes: 新しいグループメンバーには自動的に投票権が付与されます
+    new_thread_members_receive_votes: 新しいスレッドメンバーには自動的に投票権が付与されます
+    no_delegates_in_group_hint: このテンプレートはデフォルトで代議員を対象としていますが、このグループにはまだ代議員に設定されたメンバーがいません。
   poll_receipts_page:
     participation_status_requires_min_votes: 投票資格があった人を表示します。各人が投票したかどうかは、少なくとも%{count}人が投票した場合にのみ表示されます。
     see_votes_if_quorum_reached: 投票が終了し、定足数に達した場合は、誰が投票したかが表示されます。
@@ -3628,3 +3669,120 @@ ja:
     back: 戻る
     notify: 通知
     link_to: リンク先
+  batch_topics:
+    select_thread: スレッドを選択
+    selected_count: "%{count} 件を選択中"
+    select_all_on_page: このページをすべて選択
+    clear_selection: 選択を解除
+    page_selected_notice: このページの %{page_count} 件のスレッドすべてが選択されています。
+    select_all_matching: "%{scope}（全 %{total} 件）を選択"
+    all_matching_selected_notice: "%{scope}（全 %{count} 件）が選択されています。"
+    threads_in_group: "%{name} 内のスレッド"
+    matching_threads_in_group: "%{name} 内の該当スレッド"
+    matching_threads: 該当スレッド
+    direct_threads: ダイレクトスレッド
+    mark_as_read: 既読にする
+    mark_as_unread: 未読にする
+    pin: ピン留め
+    unpin: ピン留めを外す
+    lock: ロック
+    unlock: ロック解除
+    tags: タグ
+    move: 移動
+    delete: 削除
+    apply: 適用
+    add_tags: タグを追加
+    remove_tags: タグを削除
+    tags_title: タグを更新（%{count} 件のスレッド）
+    tags_scope_hint: 変更は %{scope}（%{count} 件）に適用されます
+    move_title: "%{count} 件のスレッドを移動"
+    move_scope_hint: "%{scope}（%{count} 件）を移動します"
+    move_private_to_public_warning: "%{count} 件の非公開スレッドが %{group_name} で公開されます"
+    move_direct_anonymous_warning: 選択された %{count} 件のスレッドには匿名アンケートが含まれているため、ダイレクトスレッドに変換できません
+    delete_title: "%{count} 件のスレッドを削除"
+    delete_confirm_with_days: "%{count} 件のスレッドを削除してもよろしいですか？%{days} 日後に完全に削除されます"
+    delete_confirm_reversible: "%{count} 件のスレッドを削除してもよろしいですか？この操作は元に戻せます"
+    confirm_action_title: "%{count} 件のスレッドに適用"
+    confirm_action_body: "%{scope}（%{count} 件）に「%{action}」を適用しますか？"
+    queued: "%{count} 件のスレッドをバックグラウンドで更新しています"
+    dismissed: "%{count} 件のスレッドを既読にしました"
+    recalled: "%{count} 件のスレッドを未読にしました"
+    pinned: "%{count}件のスレッドを固定しました"
+    unpinned: "%{count}件のスレッドの固定を解除しました"
+    locked: "%{count}件のスレッドをロックしました"
+    unlocked: "%{count}件のスレッドのロックを解除しました"
+    tags_updated: "%{count}件のスレッドのタグを更新しました"
+    moved: "%{count}件のスレッドを移動しました"
+    discarded: "%{count}件のスレッドを削除しました"
+    undiscarded: "%{count}件のスレッドを復元しました"
+    undone: 操作を取り消しました
+    completed: "%{count}件のスレッドを更新しました"
+  batch_polls:
+    select_poll: アンケートを選択
+    page_selected_notice: このページのアンケート%{page_count}件がすべて選択されています。
+    select_all_matching: "%{scope}（全%{total}件）を選択"
+    all_matching_selected_notice: "%{scope}（全%{count}件）が選択されています。"
+    polls_in_group: "%{name}のアンケート"
+    matching_polls_in_group: "%{name}の一致するアンケート"
+    matching_polls: 一致するアンケート
+    remind: リマインド
+    close: 締め切る
+    delete: 削除
+    remind_title: リマインダーを送信（%{count}件のアンケート）
+    remind_scope_hint: "%{scope}（%{count}件）のリマインダーを送信します"
+    remind_who: 誰にリマインドしますか？
+    remind_uncast_label: 未投票の人
+    remind_uncast_with_count: 未投票の人（%{count}）
+    remind_all_label: 投票に招待された全員
+    remind_all_with_count: 投票に招待された全員（%{count}）
+    remind_anonymous_uncast_disabled: 匿名アンケートが選択されているため、投票に招待された全員にのみリマインダーを送信できます
+    remind_inactive_warning: 選択されたアンケートのうち%{count}件は締め切り済みまたは開始前のため、リマインドできません
+    remind_no_recipients: これらのアンケートで選択された対象に該当する人がいません
+    remind_preview_error: リマインダーの詳細を読み込めませんでした
+    remind_submit: リマインダーを送信
+    reminded: "%{count}件のアンケートで%{users}人にリマインダーを送信しました"
+    close_title: "%{count}件のアンケートを締め切る"
+    close_confirm: "%{count}件のアンケートを締め切りますか？締め切ると投票は終了し、元に戻せません"
+    closed: "%{count}件のアンケートを締め切りました"
+    delete_title: "%{count}件のアンケートを削除"
+    delete_confirm: "%{count}件のアンケートを削除しますか？この操作は取り消せます"
+    discarded: "%{count}件のアンケートを削除しました"
+    undiscarded: "%{count}件のアンケートを復元しました"
+  batch_members:
+    select_member: メンバーを選択
+    page_selected_notice: このページのメンバー%{page_count}人全員が選択されています。
+    select_all_matching: "%{scope}の%{total}人全員を選択"
+    all_matching_selected_notice: "%{scope}の%{count}人全員が選択されています。"
+    members_in_group: "%{name}のメンバー"
+    matching_members_in_group: "%{name}の一致するメンバー"
+    resend: 再送信
+    role: 役割
+    delegate: 代表者
+    make_delegate: 代表者にする
+    remove_delegate: 代表者を解除
+    add_to_subgroup: サブグループに追加
+    set_title: 肩書きを設定
+    set_name: 名前を設定
+    history: 履歴
+    remove: 削除
+    resend_title: 1件の招待を再送信 | %{count}件の招待を再送信
+    resend_confirm: 1人に招待メールを再送信しますか？ | %{count}人に招待メールを再送信しますか？
+    resent: 1件の招待を再送信しました | %{count}件の招待を再送信しました
+    role_updated: 1人のメンバーの役割を更新しました | %{count}人のメンバーの役割を更新しました
+    title_modal_title: 1人のメンバーに肩書きを設定 | %{count}人のメンバーに肩書きを設定
+    title_scope_hint: "%{scope}の%{count}人全員に肩書きを設定します"
+    title_clear_hint: 既存の肩書きを消去するには空欄のままにします
+    title_updated: 1人のメンバーの肩書きを更新しました | %{count}人のメンバーの肩書きを更新しました
+    delegate_added: 1人のメンバーを代表者にしました | %{count}人のメンバーを代表者にしました
+    delegate_removed: 1人のメンバーの代表者を解除しました | %{count}人のメンバーの代表者を解除しました
+    remove_title: 1人のメンバーを削除 | %{count}人のメンバーを削除
+    remove_confirm_group: "%{group}から1人のメンバーを削除してもよろしいですか？サブグループからも削除されます。 | %{group}から%{count}人のメンバーを削除してもよろしいですか？サブグループからも削除されます。"
+    remove_confirm_subgroup: "%{group}から1人のメンバーを削除してもよろしいですか？親グループには残ります。 | %{group}から%{count}人のメンバーを削除してもよろしいですか？親グループには残ります。"
+    removed: 1人のメンバーを削除しました | %{count}人のメンバーを削除しました
+    subgroup_title: 1人のメンバーをサブグループに追加 | %{count}人のメンバーをサブグループに追加
+    subgroup_scope_hint: "%{scope}の%{count}人全員を選択したサブグループに追加します"
+    subgroup_select_label: サブグループを選択
+    subgroup_submit: サブグループに追加
+    added_to_subgroup: 1人のメンバーを%{subgroup}に追加しました | %{count}人のメンバーを%{subgroup}に追加しました
+    added_to_subgroup_some_existing: "%{added}人を%{subgroup}に追加しました（%{existing}人は既にメンバーです）"
+    all_already_in_subgroup: 選択したメンバーは全員既に%{subgroup}に参加しています

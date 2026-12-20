@@ -5,24 +5,24 @@ sections:
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  group-permissions: 5eacb8eb702f10d8
+  changing-roles: a1fff77354081569
 generated:
   introduction: fdf1330c31eeea25
   group-admin: a896201974b126d7
   moderator: cee185fd74f6106b
   member: 0addd692b5212d24
   comparing-roles: 8456e21cd32836ef
-  group-permissions: f193c8156fedcb6a
-  changing-roles: 3e6c78a13787a336
+  group-permissions: dd9101f7a0f8d457
+  changing-roles: 66299d4df271f928
 title: Role a oprávnění
 title_source: 17060310ffb1e91b
 title_generated: 0c40bdde669d8bc3
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -82,7 +82,7 @@ Pomocí nastavení **Kdo může zvát členy a schvalovat žádosti** vyber, zda
 Další oprávnění určují, zda členové mohou:
 
 - Zvát hosty
-- Posílat oznámení
+- Upozorňovat všechny ve skupině na vlákno nebo zmínkou skupiny pomocí `@mentioning` (autoři anket mohou u anket, které vytvoří, vždy zvát a upozorňovat hlasující)
 - Vytvářet podskupiny
 - Zahajovat a spravovat diskuse
 - Vytvářet a spravovat štítky
@@ -98,6 +98,6 @@ Nastavení **Správci mohou upravovat komentáře členů** umožňuje správců
 
 ## Změna role člena
 
-Chceš-li změnit něčí roli, otevři na stránce skupiny kartu **Členové**, otevři nabídku akcí vedle jeho jména a v části **Role** vyber **Správce**, **Moderátor** nebo **Člen**.
+Chceš-li změnit něčí roli, otevři na stránce skupiny kartu **Členové**, vyber jednoho nebo více členů kliknutím na jejich avatary a zvol **Role → Správce**, **Moderátor** nebo **Člen**. Ve skupině musí zůstat alespoň jeden správce.
 
-Správci a moderátoři mohou také otevřít vlastní nabídku akcí a přejít na nižší roli. V podskupině, která není tajná, může správce nadřazené skupiny po vstupu do podskupiny otevřít vlastní nabídku akcí a vybrat **Správce**, aby se stal správcem podskupiny.
+Správci a moderátoři mohou také vybrat vlastní avatar, otevřít **Role** a přejít na nižší roli. V podskupině, která není tajná, může správce nadřazené skupiny po vstupu do podskupiny vybrat vlastní avatar a zvolit **Role → Správce**, aby se stal správcem podskupiny.

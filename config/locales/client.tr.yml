@@ -44,6 +44,13 @@ tr:
     task_placeholder: Öğe ekle (atamak için {'@'}bahsedin, hatırlatma için YYYY-AA-GG)
     set_reminder: Hatırlatma ayarla
     reminder_date_tooltip: Bu tarihte atanan herkese bir hatırlatma gönderilecek
+    from_my_posts: Gönderilerimden
+    assigned_or_from_my_posts: Atanan veya gönderilerimden
+    scope_hint_assigned: Sizden {'@'}bahsedilen kontrol listesi öğelerini gösterir. Bir gruptaki tüm öğeleri görmek için o grubun Kontrol listeleri sekmesini açın.
+    scope_hint_from_my_posts: Oluşturduğunuz gönderilerdeki kontrol listesi öğelerini gösterir. Bir gruptaki tüm öğeleri görmek için o grubun Kontrol listeleri sekmesini açın.
+    scope_hint_all: Sizden {'@'}bahsedilen veya oluşturduğunuz gönderilerdeki kontrol listesi öğelerini gösterir. Bir gruptaki tüm öğeleri görmek için o grubun Kontrol listeleri sekmesini açın.
+    no_tasks_from_my_posts: Oluşturduğunuz gönderilerde kontrol listesi öğesi yok
+    no_tasks_assigned_or_from_my_posts: Size atanmış veya oluşturduğunuz gönderilerde kontrol listesi öğesi yok
   templates:
     template_gallery: Şablon galerisi
     title_template: "%{title} Şablonu"
@@ -366,7 +373,9 @@ tr:
       export_json: JSON'u dışa aktar
       import_json: JSON'u içe aktar
       save_as_template: Şablon olarak kaydet
+      undo: Geri al
       dismiss: Yoksay
+      select: Seç
     formatting_help:
       label: Biçimlendirme
       title: Metninizi biçimlendirmek için Markdown'u nasıl kullanacağınızı öğrenin
@@ -1529,7 +1538,6 @@ tr:
     parent_group_members_can_see_private_threads: Ana grup üyeleri özel ileti dizilerini görebilir
     parent_group_members_can_see_private_threads_help: "%{parent} üyelerinin bu gruptaki ileti dizilerini ve anketleri görmesine izin verin; katılamazlar"
     members_can_announce: Üyeler gruptaki herkese bildirimde bulunabilir
-    members_can_announce_help: Üyelerin gruptaki herkesi bir konu veya anket hakkında bilgilendirmesine izin ver
     members_can_add_members: Üyeler üye davet edebilir
     members_can_add_members_help: Üyelerin, kişileri bu gruba katılmaya davet etmesine izin ver
     members_can_add_guests: Üyeler misafir davet edebilir
@@ -1589,6 +1597,7 @@ tr:
     role_option_members: Tüm üyeler
     role_option_moderators: Moderatörler ve grup yöneticileri
     role_option_admins: Yalnızca grup yöneticileri
+    members_can_announce_help: Üyelerin bir ileti dizisi hakkında veya gruptan @bahsederek gruptaki herkese bildirim göndermesine izin verin
   group_export_modal:
     title: Grup verilerini dışa aktar
     body: <p>Grubunuzun verilerinin bir kopyasını istediğiniz zaman indirebilirsiniz. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Daha fazlasını bul.</a></p><p> Grubunuzun büyüklüğüne bağlı olarak tamamlanması birkaç dakika sürer. Hazır olduğunda dosyayı indirme bağlantısını içeren bir e-posta alacaksınız.</p>
@@ -1845,6 +1854,8 @@ tr:
     replies_count: "%{count} yanıt"
     unread_count: "%{count} okunmamış"
     items_count: "%{count} öğe"
+    active_polls: 1 açık anket | %{count} açık anket
+    muted: Sessize alındı
   dashboard_page:
     polls_to_vote_on: Oy verilecek anketler
     no_polls_to_vote_on: Oy vermeniz gereken anket yok
@@ -2117,6 +2128,27 @@ tr:
     name_lte_assigned_vote_weight: "%{name}, atanan toplam oy ağırlığının %{percent}%'ini aşmamalı"
     name_gte_weighted_votes_cast: "%{name}, verilen ağırlıklı oyların en az %{percent}%'ini almalı"
     name_lte_weighted_votes_cast: "%{name}, verilen ağırlıklı oyların %{percent}%'ini aşmamalı"
+    more_than: Daha fazla
+    less_than: Daha az
+    must_be_less_than_100: "%100'den az olmalıdır"
+    must_be_greater_than_0: "%0'dan büyük olmalıdır"
+    exclude_from_votes_cast: Verilen oylardan hariç tut
+    exclude_from_votes_cast_hint: Yeter sayıya dahil edilir, ancak 'verilen oyların yüzdesi' hesabından hariç tutulur
+    exclude_from_vote_weight_cast_hint: Yeter sayıya dahil edilir, ancak 'verilen oy ağırlığının yüzdesi' hesabından hariç tutulur
+    excluded_from_votes_cast: Verilen oylardan hariç tutuldu
+    requirement_excluding: "%{requirement} (%{excluded} hariç)"
+    name_gt_eligible_vote_weight: "%{name}, uygun oy ağırlığının %{percent}%'inden fazlasını almalıdır"
+    name_lt_eligible_vote_weight: "%{name}, uygun oy ağırlığının %{percent}%'inden azını almalıdır"
+    name_gt_vote_weight_cast: "%{name}, verilen oy ağırlığının %{percent}%'inden fazlasını almalıdır"
+    name_lt_vote_weight_cast: "%{name}, verilen oy ağırlığının %{percent}%'inden azını almalıdır"
+    gt_score_percent: Verilen oyların %{percent}%'inden fazlası gerekiyor
+    gt_voter_percent: Uygun seçmenlerin %{percent}%'inden fazlası gerekiyor
+    lt_score_percent: Verilen oyların %{percent}%'inden azını almalıdır
+    lt_voter_percent: Uygun seçmenlerin %{percent}%'inden azını almalıdır
+    name_gt_score_percent: "%{name}, verilen oyların %{percent}%'inden fazlasını almalıdır"
+    name_gt_voter_percent: "%{name}, uygun seçmenlerin %{percent}%'inden fazlasını almalıdır"
+    name_lt_score_percent: "%{name}, verilen oyların %{percent}%'inden azını almalıdır"
+    name_lt_voter_percent: "%{name}, uygun seçmenlerin %{percent}%'inden azını almalıdır"
   poll_common:
     write_your_response: Yanıtınızı yazın
     rank_at_least_one_candidate: En az bir adayı sıralayın
@@ -2366,6 +2398,7 @@ tr:
     legacy_vote_reasons_description: Eski anonim oylama formatı kullanılarak verilen oyların gerekçeleri düz metin olarak gösterilir
     anonymous_voting_participant_notice: Oylama anonimdir. Oy verdikten sonra oyunuzu gözden geçiremez veya değiştiremezsiniz. Sonuçlar, oylama sona erene kadar açıklanmaz.
     votes_have_different_weights: Bu ankette oyların ağırlıkları farklıdır, bu nedenle bazı oylar diğerlerinden daha fazla önem taşır.
+    no_voters_yet: Bu %{poll_type} için henüz seçmen eklenmedi.
   poll_common_collapsed:
     by_who: "%{name}"
   poll_common_calendar_invite:
@@ -2962,6 +2995,10 @@ tr:
     short_reason_can_be_helpful: Kısa oy gerekçelerini anlamak daha kolaydır. Özlü gerekçelerden oluşan bir koleksiyon, karar vermek için harika bir kaynaktır.
     shuffle_options: Karıştırma seçenekleri
     selected_people_only: Sadece seçilmiş kişiler
+    voter_audience_group: Gruptaki herkes
+    voter_audience_delegates: Delegeler
+    voter_audience_none: Yalnızca seçili kişiler
+    voter_audience_hint: Bu şablondan anket başlatırken Seçmenleri yönet bölümünde önceden seçilidir
   poll_common_form:
     quorum: Yeter sayı
     participation_quorum: Katılım yeter sayısı
@@ -3120,7 +3157,11 @@ tr:
     quorum_more_than: Daha fazla
     quorum_vote_weight_placeholder_gt: Uygun oy ağırlığı yüzdesi (0–99)
     quorum_voters_placeholder_gt: Uygun seçmen yüzdesi (0–99)
-    anonymous_weighted_voting_note: Anonim oylamada sonuçlar yalnızca ağırlıklı toplamları gösterir ve oylama açıldığında oy ağırlıkları kilitlenir. Farklı veya yüksek ağırlıklar yine de bazı kişilerin nasıl oy verdiğini ortaya çıkarabilir.
+    issue_votes_to_new_group_members: Bu gruba sonradan katılan kişilere de oy hakkı ver
+    issue_votes_to_new_thread_members: Bu ileti dizisine sonradan katılan kişilere de oy hakkı ver
+    new_group_members_receive_votes: Yeni grup üyeleri otomatik olarak oy hakkı alır
+    new_thread_members_receive_votes: Yeni ileti dizisi üyeleri otomatik olarak oy hakkı alır
+    no_delegates_in_group_hint: Bu şablon varsayılan olarak delegeleri seçer, ancak bu grupta henüz delege olarak işaretlenmiş üye yok.
   poll_receipts_page:
     participation_status_requires_min_votes: Bu, kimlerin oy kullanma hakkına sahip olduğunu gösterir. Her kişinin oy kullanıp kullanmadığı yalnızca en az %{count} kişi oy verdiğinde gösterilir.
     see_votes_if_quorum_reached: Oylama sona ermiş ve yeter sayı sağlanmışsa, kimin oy kullandığını göreceksiniz.
@@ -3626,3 +3667,120 @@ tr:
     back: Geri
     notify: Bildir
     link_to: Bağlantı ver
+  batch_topics:
+    select_thread: İleti dizisini seç
+    selected_count: "%{count} seçili"
+    select_all_on_page: Bu sayfadaki tümünü seç
+    clear_selection: Seçimi temizle
+    page_selected_notice: Bu sayfadaki %{page_count} ileti dizisinin tümü seçildi.
+    select_all_matching: Tüm %{total} %{scope} seç
+    all_matching_selected_notice: Tüm %{count} %{scope} seçildi.
+    threads_in_group: "%{name} içindeki ileti dizisi"
+    matching_threads_in_group: "%{name} içindeki eşleşen ileti dizisi"
+    matching_threads: eşleşen ileti dizisi
+    direct_threads: doğrudan ileti dizisi
+    mark_as_read: Okundu olarak işaretle
+    mark_as_unread: Okunmadı olarak işaretle
+    pin: Sabitle
+    unpin: Sabitlemeyi kaldır
+    lock: Kilitle
+    unlock: Kilidi aç
+    tags: Etiketler
+    move: Taşı
+    delete: Sil
+    apply: Uygula
+    add_tags: Etiket ekle
+    remove_tags: Etiket kaldır
+    tags_title: Etiketleri güncelle (%{count} ileti dizisi)
+    tags_scope_hint: Değişiklikler %{count} %{scope} için uygulanacak
+    move_title: "%{count} ileti dizisini taşı"
+    move_scope_hint: "%{count} %{scope} taşınıyor"
+    move_private_to_public_warning: "%{count} gizli ileti dizisi %{group_name} içinde herkese açık olacak"
+    move_direct_anonymous_warning: Seçili %{count} ileti dizisi anonim anket içeriyor ve doğrudan ileti dizisine dönüştürülemez
+    delete_title: "%{count} ileti dizisini sil"
+    delete_confirm_with_days: "%{count} ileti dizisini silmek istediğinizden emin misiniz? %{days} gün sonra kalıcı olarak silinecekler"
+    delete_confirm_reversible: "%{count} ileti dizisini silmek istediğinizden emin misiniz? Bu işlemi geri alabilirsiniz"
+    confirm_action_title: "%{count} ileti dizisine uygula"
+    confirm_action_body: "%{action} işlemi %{count} %{scope} için uygulansın mı?"
+    queued: "%{count} ileti dizisi arka planda güncelleniyor"
+    dismissed: "%{count} ileti dizisi okundu olarak işaretlendi"
+    recalled: "%{count} ileti dizisi okunmadı olarak işaretlendi"
+    pinned: "%{count} ileti dizisi sabitlendi"
+    unpinned: "%{count} ileti dizisinin sabitlemesi kaldırıldı"
+    locked: "%{count} ileti dizisi kilitlendi"
+    unlocked: "%{count} ileti dizisinin kilidi açıldı"
+    tags_updated: "%{count} ileti dizisinin etiketleri güncellendi"
+    moved: "%{count} ileti dizisi taşındı"
+    discarded: "%{count} ileti dizisi silindi"
+    undiscarded: "%{count} ileti dizisi geri yüklendi"
+    undone: İşlem geri alındı
+    completed: "%{count} ileti dizisi güncellendi"
+  batch_polls:
+    select_poll: Anket seç
+    page_selected_notice: Bu sayfadaki %{page_count} anketin tümü seçildi.
+    select_all_matching: Tümünü seç (%{total} %{scope})
+    all_matching_selected_notice: Tümü seçildi (%{count} %{scope}).
+    polls_in_group: "%{name} grubundaki anket"
+    matching_polls_in_group: "%{name} grubundaki eşleşen anket"
+    matching_polls: eşleşen anket
+    remind: Hatırlat
+    close: Kapat
+    delete: Sil
+    remind_title: Hatırlatma gönder (%{count} anket)
+    remind_scope_hint: "%{count} %{scope} için hatırlatma gönderiliyor"
+    remind_who: Kime hatırlatma göndermek istersiniz?
+    remind_uncast_label: Henüz oy vermeyenler
+    remind_uncast_with_count: Henüz oy vermeyenler (%{count})
+    remind_all_label: Oy vermeye davet edilen herkes
+    remind_all_with_count: Oy vermeye davet edilen herkes (%{count})
+    remind_anonymous_uncast_disabled: Anonim anketler seçili olduğundan hatırlatma yalnızca oy vermeye davet edilen herkese gönderilebilir
+    remind_inactive_warning: Seçili %{count} anket kapalı veya henüz açılmadığı için hatırlatma gönderilemez
+    remind_no_recipients: Bu anketler için seçilen kitlede kimse yok
+    remind_preview_error: Hatırlatma ayrıntıları yüklenemedi
+    remind_submit: Hatırlatma gönder
+    reminded: "%{count} anket için %{users} kişiye hatırlatma gönderildi"
+    close_title: "%{count} anketi kapat"
+    close_confirm: "%{count} anketi kapatmak istediğinizden emin misiniz? Kapatma işlemi oylamayı sonlandırır ve geri alınamaz"
+    closed: "%{count} anket kapatıldı"
+    delete_title: "%{count} anketi sil"
+    delete_confirm: "%{count} anketi silmek istediğinizden emin misiniz? Bu işlemi geri alabilirsiniz"
+    discarded: "%{count} anket silindi"
+    undiscarded: "%{count} anket geri yüklendi"
+  batch_members:
+    select_member: Üye seç
+    page_selected_notice: Bu sayfadaki %{page_count} üyenin tamamı seçildi.
+    select_all_matching: Tüm %{total} üyeyi seç (%{scope})
+    all_matching_selected_notice: 'Tümü seçildi: %{count} (%{scope}).'
+    members_in_group: "%{name} grubundaki üyeler"
+    matching_members_in_group: "%{name} grubundaki eşleşen üyeler"
+    resend: Tekrar gönder
+    role: Rol
+    delegate: Delege
+    make_delegate: Delege yap
+    remove_delegate: Delegeliği kaldır
+    add_to_subgroup: Alt gruba ekle
+    set_title: Unvan belirle
+    set_name: Ad belirle
+    history: Geçmiş
+    remove: Kaldır
+    resend_title: 1 daveti tekrar gönder | %{count} daveti tekrar gönder
+    resend_confirm: Davet e-postası 1 kişiye tekrar gönderilsin mi? | Davet e-postası %{count} kişiye tekrar gönderilsin mi?
+    resent: 1 davet tekrar gönderildi | %{count} davet tekrar gönderildi
+    role_updated: 1 üyenin rolü güncellendi | %{count} üyenin rolü güncellendi
+    title_modal_title: 1 üye için unvan belirle | %{count} üye için unvan belirle
+    title_scope_hint: 'Bu işlem unvanı şu %{count} üye için belirler: %{scope}'
+    title_clear_hint: Mevcut unvanları temizlemek için boş bırakın
+    title_updated: 1 üyenin unvanı güncellendi | %{count} üyenin unvanı güncellendi
+    delegate_added: 1 üye delege yapıldı | %{count} üye delege yapıldı
+    delegate_removed: 1 üyenin delege rolü kaldırıldı | %{count} üyenin delege rolü kaldırıldı
+    remove_title: 1 üyeyi kaldır | %{count} üyeyi kaldır
+    remove_confirm_group: 1 üyeyi %{group} grubundan kaldırmak istediğinizden emin misiniz? Tüm alt gruplardan da kaldırılacaklar. | %{count} üyeyi %{group} grubundan kaldırmak istediğinizden emin misiniz? Tüm alt gruplardan da kaldırılacaklar.
+    remove_confirm_subgroup: 1 üyeyi %{group} grubundan kaldırmak istediğinizden emin misiniz? Ana grupta kalmaya devam edecekler. | %{count} üyeyi %{group} grubundan kaldırmak istediğinizden emin misiniz? Ana grupta kalmaya devam edecekler.
+    removed: 1 üye kaldırıldı | %{count} üye kaldırıldı
+    subgroup_title: 1 üyeyi alt gruba ekle | %{count} üyeyi alt gruba ekle
+    subgroup_scope_hint: 'Bu işlem şu %{count} üyeyi seçili alt gruba ekler: %{scope}'
+    subgroup_select_label: Bir alt grup seçin
+    subgroup_submit: Alt gruba ekle
+    added_to_subgroup: 1 üye %{subgroup} alt grubuna eklendi | %{count} üye %{subgroup} alt grubuna eklendi
+    added_to_subgroup_some_existing: "%{added} üye %{subgroup} alt grubuna eklendi (%{existing} kişi zaten üye)"
+    all_already_in_subgroup: Seçili tüm üyeler zaten %{subgroup} alt grubunda

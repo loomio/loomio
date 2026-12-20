@@ -1,26 +1,26 @@
 ---
 title: Roolit ja käyttöoikeudet
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 sections:
   introduction: 9b0d2d0cf0c8f5c8
   group-admin: a688a5dd6895966c
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  group-permissions: 5eacb8eb702f10d8
+  changing-roles: a1fff77354081569
 generated:
   introduction: 5a0547c53ca46b52
   group-admin: 1f4dbb9ae789e79c
   moderator: 85a9898184d3cb3e
   member: 8489a29f642cfeb8
   comparing-roles: b56f1680d38ef897
-  group-permissions: 840d55b865201c0a
-  changing-roles: 0b1720e8c2ac352c
+  group-permissions: '08d13db4063b2db5'
+  changing-roles: cb927eaaec566145
 title_source: 17060310ffb1e91b
 title_generated: 06b1ed2787bb1cd1
 ---
@@ -82,7 +82,7 @@ Valitse asetuksella **Kuka voi kutsua jäseniä ja hyväksyä pyyntöjä**, hoit
 Muilla käyttöoikeuksilla määritetään, voivatko jäsenet:
 
 - kutsua vieraita
-- lähettää tiedotteita
+- ilmoittaa kaikille ryhmän jäsenille ketjusta tai ryhmän `@mentioning`-maininnalla (kyselyn tekijät voivat aina kutsua äänestäjiä ja ilmoittaa heille aloittamistaan kyselyistä)
 - luoda alaryhmiä
 - aloittaa ja hallita keskusteluja
 - luoda ja hallita tunnisteita
@@ -98,6 +98,6 @@ Ryhmissä, jotka eivät ole salaisia, ylläpitäjät voivat myös sallia keskust
 
 ## Jäsenen roolin vaihtaminen
 
-Voit vaihtaa henkilön roolin avaamalla ryhmän sivulla **Jäsenet**-välilehden, avaamalla hänen nimensä vieressä olevan toimintovalikon ja valitsemalla kohdasta **Rooli** vaihtoehdon **Ylläpitäjä**, **Moderaattori** tai **Jäsen**.
+Voit vaihtaa henkilön roolin avaamalla ryhmän sivulla **Jäsenet**-välilehden, valitsemalla yhden tai useamman jäsenen napsauttamalla heidän profiilikuviaan ja valitsemalla **Rooli → Ylläpitäjä**, **Moderaattori** tai **Jäsen**. Ryhmässä on oltava vähintään yksi ylläpitäjä.
 
-Ylläpitäjät ja moderaattorit voivat myös avata oman toimintovalikkonsa siirtyäkseen alempaan rooliin. Alaryhmässä, joka ei ole salainen, alaryhmään liittyvä pääryhmän ylläpitäjä voi avata oman toimintovalikkonsa ja valita **Ylläpitäjä** tullakseen alaryhmän ylläpitäjäksi.
+Ylläpitäjät ja moderaattorit voivat myös valita oman profiilikuvansa ja avata **Rooli**-valikon siirtyäkseen alempaan rooliin. Alaryhmässä, joka ei ole salainen, alaryhmään liittyvä pääryhmän ylläpitäjä voi valita oman profiilikuvansa ja valita **Rooli → Ylläpitäjä** tullakseen alaryhmän ylläpitäjäksi.

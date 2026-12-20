@@ -811,6 +811,12 @@ class Poll < ApplicationRecord
     "poll_option_form.name_#{option.test_operator}_#{basis}"
   end
 
+  def format_vote_share_requirement(option)
+    text = I18n.t(option['test_requirement_key'], percent: option['test_percent'], name: option['name'])
+    excluded = Array(option['test_excluded_names'])
+    excluded.any? ? I18n.t('poll_option_form.requirement_excluding', requirement: text, excluded: excluded.join(', ')) : text
+  end
+
   # Result data for until-vote polls may be sent to the client, which owns that
   # presentation rule. Until-closed polls remain protected at the backend.
   def results_available?

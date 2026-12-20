@@ -31,6 +31,8 @@ const group = computed(() => (
 
 const isLoading = ref(true);
 const groupTaskIds = ref([]);
+const scopedTaskIds = ref([]);
+let fetchSeq = 0;
 const memberMenuOpen = ref(false);
 const memberSearch = ref('');
 const memberOptions = ref([]);
@@ -42,6 +44,14 @@ const statusFilter = computed({
   set: (val) => {
     const query = { ...route.query };
     if (val === 'todo') { delete query.status; } else { query.status = val; }
+    router.replace({ query });
+  }
+});
+const personalScope = computed({
+  get: () => (!group.value && ['authored', 'all'].includes(route.query?.scope) ? route.query.scope : 'assigned'),
+  set: (val) => {
+    const query = { ...route.query };
+    if (val === 'assigned') { delete query.scope; } else { query.scope = val; }
     router.replace({ query });
   }
 });
@@ -133,25 +143,36 @@ function scheduleRemovalIfFilteredOut(task) {
   removalTimers.set(task.id, { fade, remove });
 }
 
-watch([statusFilter, assigneeId, subgroupsFilter, selectedTag, searchQuery, () => group.value?.id], clearAllRemovalTimers);
+watch([statusFilter, personalScope, assigneeId, subgroupsFilter, selectedTag, searchQuery, () => group.value?.id], clearAllRemovalTimers);
 
 onUnmounted(clearAllRemovalTimers);
 
 function fetchCurrentTasks() {
+  const seq = ++fetchSeq;
   if (group.value) {
     const params = { group_id: group.value.id };
     if (assigneeId.value) { params.user_id = assigneeId.value; }
     if (subgroupsFilter.value) { params.subgroups = subgroupsFilter.value; }
     isLoading.value = groupTaskIds.value.length === 0;
     Records.tasks.fetch({ params }).then(data => {
+      if (seq !== fetchSeq) { return; }
       groupTaskIds.value = (data?.tasks || []).map(t => t.id);
     }).finally(() => {
-      isLoading.value = false;
+      if (seq === fetchSeq) { isLoading.value = false; }
     });
-  } else {
+  } else if (personalScope.value === 'assigned') {
     isLoading.value = taskIds.value.length === 0;
     loadTasks().finally(() => {
-      isLoading.value = false;
+      if (seq === fetchSeq) { isLoading.value = false; }
+    });
+  } else {
+    scopedTaskIds.value = [];
+    isLoading.value = true;
+    Records.tasks.fetch({ params: { scope: personalScope.value } }).then(data => {
+      if (seq !== fetchSeq) { return; }
+      scopedTaskIds.value = (data?.tasks || []).map(t => t.id);
+    }).finally(() => {
+      if (seq === fetchSeq) { isLoading.value = false; }
     });
   }
 }
@@ -187,7 +208,7 @@ watch(memberSearch, val => {
   if (memberMenuOpen.value) { fetchGroupMembers(val || ''); }
 });
 
-watch([() => group.value?.id, assigneeId, subgroupsFilter], fetchCurrentTasks);
+watch([() => group.value?.id, personalScope, assigneeId, subgroupsFilter], fetchCurrentTasks);
 
 onMounted(() => {
   EventBus.$emit('content-title-visible', false);
@@ -236,7 +257,9 @@ function taskUrlFor(record) {
 }
 
 const allTasks = computed(() => {
-  const ids = group.value ? groupTaskIds.value : taskIds.value;
+  const ids = group.value
+    ? groupTaskIds.value
+    : (personalScope.value === 'assigned' ? taskIds.value : scopedTaskIds.value);
   if (ids.length === 0) { return []; }
   return Records.tasks.find(ids).filter(task => task.record() != null);
 });
@@ -307,8 +330,32 @@ const statusLabel = computed(() => {
   return t('tasks.status_todo');
 });
 
+const personalScopeLabel = computed(() => {
+  if (personalScope.value === 'authored') { return t('tasks.from_my_posts'); }
+  if (personalScope.value === 'all') { return t('tasks.assigned_or_from_my_posts'); }
+  return t('tasks.assigned_me');
+});
+
+const personalScopeHint = computed(() => {
+  if (personalScope.value === 'authored') { return t('tasks.scope_hint_from_my_posts'); }
+  if (personalScope.value === 'all') { return t('tasks.scope_hint_all'); }
+  return t('tasks.scope_hint_assigned');
+});
+
+const emptyTasksMessage = computed(() => {
+  if (!group.value) {
+    if (personalScope.value === 'authored') { return t('tasks.no_tasks_from_my_posts'); }
+    if (personalScope.value === 'all') { return t('tasks.no_tasks_assigned_or_from_my_posts'); }
+  }
+  return t('tasks.no_tasks_assigned');
+});
+
 const hasActiveFilters = computed(() => (
-  statusFilter.value !== 'todo' || Boolean(assigneeId.value) || Boolean(selectedTag.value) || Boolean(searchQuery.value.trim())
+  statusFilter.value !== 'todo' ||
+  personalScope.value !== 'assigned' ||
+  Boolean(assigneeId.value) ||
+  Boolean(selectedTag.value) ||
+  Boolean(searchQuery.value.trim())
 ));
 
 function canUpdateTask(task) {
@@ -389,6 +436,24 @@ component(:is="embedded ? 'div' : 'v-main'")
           v-list-item(:active="statusFilter === 'all'" @click="statusFilter = 'all'")
             v-list-item-title {{ t('discussions_panel.all') }}
 
+      v-menu(v-if="!group")
+        template(#activator="{ props }")
+          v-btn.tasks-page__scope-filter(
+            v-bind="props"
+            variant="tonal"
+            :color="personalScope !== 'assigned' ? 'primary' : undefined"
+            :class="{ 'text-medium-emphasis': personalScope === 'assigned' }"
+          )
+            span {{ personalScopeLabel }}
+            common-icon(name="mdi-menu-down" color="currentColor")
+        v-list(density="compact")
+          v-list-item(:active="personalScope === 'assigned'" @click="personalScope = 'assigned'")
+            v-list-item-title {{ t('tasks.assigned_me') }}
+          v-list-item(:active="personalScope === 'authored'" @click="personalScope = 'authored'")
+            v-list-item-title {{ t('tasks.from_my_posts') }}
+          v-list-item(:active="personalScope === 'all'" @click="personalScope = 'all'")
+            v-list-item-title {{ t('tasks.assigned_or_from_my_posts') }}
+
       v-menu(v-if="group" v-model="memberMenuOpen" :close-on-content-click="false")
         template(#activator="{ props }")
           v-btn.tasks-page__assignee-filter(
@@ -442,6 +507,8 @@ component(:is="embedded ? 'div' : 'v-main'")
         hide-details
         style="max-width: 260px; min-width: 180px"
       )
+
+    p.tasks-page__scope-hint.text-caption.text-medium-emphasis.pb-3.mb-0(v-if="!group") {{ personalScopeHint }}
 
     v-card(v-if="isLoading && allTasks.length === 0" variant="flat")
       loading
@@ -520,7 +587,7 @@ component(:is="embedded ? 'div' : 'v-main'")
 
     v-card(v-else variant="flat")
       v-card-text.text-center.text-medium-emphasis.pa-6
-        template(v-if="allTasks.length === 0") {{ t('tasks.no_tasks_assigned') }}
+        template(v-if="allTasks.length === 0") {{ emptyTasksMessage }}
         template(v-else-if="hasActiveFilters") {{ t('tasks.no_matching_tasks') }}
         template(v-else) {{ t('tasks.no_open_tasks') }}
 </template>

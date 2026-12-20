@@ -11,13 +11,13 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: e61dd99c32d53f96
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: a36f3a34e69a0856
   thread-anatomy: f5c8f12d3ab40bce
@@ -30,20 +30,20 @@ generated:
   seen-by: 788f9d404a17fcfe
   notified: 88a55403578c05b4
   thread-settings-and-display: 0a8fed1afca57473
-  actions: 4fa43727e95ee755
+  actions: 2282363d5b45b92d
   print: 28c18853132519ef
   markdown: 82c5850e32b04ad7
-  pin-or-unpin-a-thread: 64ee5f790013a8fc
-  move-a-thread: f34e503fcc9332d4
-  lock-or-unlock-a-thread: 8630a6a731dc9952
-  delete-a-thread: f7cc09073a049eab
+  pin-or-unpin-a-thread: f88be109ac468066
+  move-a-thread: 811c040b78082305
+  lock-or-unlock-a-thread: a0c3947401bba94b
+  delete-a-thread: 1831fca11ad62cde
 title: Gijų naudojimas
 title_source: 99e2d1eb313f35c4
 title_generated: 43c986b2db31e2be
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Iš viso**" for "**Total**"; check the interface label "**Pritariu**" for "**Agree**"; check the interface label "**Pritariu**" for "**Agree**"
@@ -178,7 +178,7 @@ Nustatyk didžiausią simbolių skaičių viename komentare, kad atsakymai būt�
 
 ## Veiksmai
 
-Dešiniojoje šoninėje juostoje pateikiami visos gijos veiksmai. Kai kurie veiksmai taip pat rodomi trijų taškų meniu (**⋯**) šalia gijos grupės puslapyje.
+Dešiniojoje šoninėje juostoje pateikiami visos gijos veiksmai. Taip pat gali atlikti veiksmus su viena ar keliomis gijomis bet kuriame sąraše **Gijos**, pasirinkus gijos autoriaus avatarą (arba apklausos piktogramą), kad būtų parodyti žymimieji langeliai ir masinių veiksmų įrankių juosta. Pasirinkus visas puslapio gijas, pasirinkimą galima išplėsti į visas dabartinius filtrus atitinkančias gijas, o dauguma veiksmų patvirtinimo pranešime siūlo mygtuką **Atšaukti**.
 
 Matomi veiksmai priklauso nuo tavo leidimų. Grupės administratoriai gali valdyti gijas, o grupės nustatymai gali leisti nariams naudoti kai kuriuos valdymo veiksmus. Žr. [Grupės leidimai](/en/user_manual/groups/settings/permissions).
 
@@ -264,15 +264,15 @@ Antraštėse ir etiketėse naudojama tavo pasirinkta kalba. Dalyvių turinys lie
 
 Prisegtos gijos lieka grupės puslapio viršuje. Grupės dažnai prisega pasisveikinimo diskusijas, naujienas ir pranešimus.
 
-Atidaryk trijų taškų meniu (**⋯**) šalia gijos grupės puslapyje ir pasirink **Prisegti giją**. Prisegtos gijos rikiuojamos pagal tai, kada buvo prisegtos. Norint pakeisti jų tvarką, atsek ir vėl prisek jas.
+Grupės sąraše **Gijos** pasirink vieną ar kelias gijas ir pasirink **Prisegti** (arba atidaryk giją ir pasirink **Prisegti giją**). Prisegtos gijos rikiuojamos pagal tai, kada buvo prisegtos. Norint pakeisti jų tvarką, atsek ir vėl prisek jas.
 
-Pasirink **Atsegti giją**, kad grąžintum giją į įprastą veiklos tvarką.
+Pasirink **Atsegti**, kad grąžintum giją į įprastą veiklos tvarką.
 
 <!-- translation-section: move-a-thread -->
 
 ### Perkelti giją
 
-Pasirink **Perkelti giją**, kad perkeltum giją į kitą grupę, pogrupį arba tiesioginę giją. Ji tampa matoma paskirties grupės nariams ir visiems į ją pakviestiems žmonėms.
+Gijos šoninėje juostoje pasirink **Perkelti giją** – arba sąraše **Gijos** pasirink vieną ar kelias gijas ir pasirink **Perkelti** – kad perkeltum gijas į kitą grupę, pogrupį arba tiesioginę giją. Perkeltos gijos tampa matomos paskirties grupės nariams ir visiems į jas pakviestiems žmonėms.
 
 Prieš perkeliant, „Loomio“ parodo, kiek žmonių prarastų prieigą. Gali pasirinkti palikti juos kaip svečius nesiunčiant pranešimų:
 
@@ -292,14 +292,14 @@ Norint perkelti konkrečius įrašus, o ne visą giją, žr. [Įrašų perkėlim
 
 Užrakink giją, kad archyvuotum ją tokią, kokia yra. Užrakintoje gijoje niekas negali skelbti, redaguoti ar kviesti žmonių. Prieš užrakinant giją, visos aktyvios apklausos turi būti uždarytos.
 
-Skiltyje **Veiksmai** pasirink **Užrakinti giją**. Užrakintos gijos perkeliamos iš atvirų diskusijų sąrašo ir pažymimos žyma **Užrakinta**.
+Skiltyje **Veiksmai** pasirink **Užrakinti giją** arba sąraše **Gijos** pasirink vieną ar kelias gijas ir pasirink **Užrakinti**. Užrakintos gijos perkeliamos iš atvirų diskusijų sąrašo ir pažymimos žyma **Užrakintos**.
 
-Norint rasti užrakintą giją, grupės puslapyje atidaryk diskusijų filtrą ir pasirink **Užrakinta**. Atidaryk giją ir pasirink **Atrakinti giją**, kad vėl atidarytum ją komentarams ir pakeitimams.
+Norint rasti užrakintas gijas, grupės puslapyje atidaryk diskusijų filtrą ir pasirink **Užrakintos**. Atidaryk giją ir pasirink **Atrakinti giją**, arba sąraše pasirink užrakintas gijas ir pasirink **Atrakinti**, kad vėl atidarytum jas komentarams ir pakeitimams.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Ištrinti giją
 
-Ištrynus giją ji pašalinama visam laikui ir šio veiksmo negalima atšaukti. Jei jos gali prireikti vėliau, verčiau ją užrakink.
+Ištrynus giją ji pašalinama iš grupės. Jei nori išsaugoti giją archyve kaip nuorodą, verčiau ją užrakink.
 
-Pasirink **Ištrinti giją** ir patvirtink.
+Gijos šoninėje juostoje pasirink **Ištrinti giją** ir patvirtink, arba sąraše **Gijos** pasirink vieną ar kelias gijas ir pasirink **Ištrinti**. Trinant iš gijų sąrašo, patvirtinimo juostoje gali pasirinkti **Atšaukti**, kad atkurtum ištrintas gijas.

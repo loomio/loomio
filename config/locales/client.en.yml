@@ -36,11 +36,18 @@ en:
     status_dismissed: Dismissed
     assigned_anyone: Anyone
     assigned_me: Assigned to me
+    from_my_posts: From my posts
+    assigned_or_from_my_posts: Assigned or from my posts
+    scope_hint_assigned: Shows checklist items where you are {'@'}mentioned. Open a group's Checklists tab to see all items in that group.
+    scope_hint_from_my_posts: Shows checklist items in posts you created. Open a group's Checklists tab to see all items in that group.
+    scope_hint_all: Shows checklist items where you are {'@'}mentioned or in posts you created. Open a group's Checklists tab to see all items in that group.
     search_members: Search members
     search_tasks: Search checklists
     no_open_tasks: You don't have any open checklist items
     no_matching_tasks: No checklist items match your filters
     no_tasks_assigned: There are no checklist items assigned to you
+    no_tasks_from_my_posts: There are no checklist items in posts you created
+    no_tasks_assigned_or_from_my_posts: There are no checklist items assigned to you or in posts you created
     progress_label: "{done} of {total} complete"
   tips:
     get_started_here: Experience Loomio in 4 easy steps
@@ -373,6 +380,7 @@ en:
       pin: Pin
       unpin: Unpin
       search: Search
+      select: Select
       filter: Filter
       back: Back
       next: Next
@@ -392,6 +400,7 @@ en:
       edit: Edit
       rearrange: Rearrange
       remove: Remove
+      undo: Undo
       undo_remove: Undo remove
       like: Like
       unlike: Unlike
@@ -1895,7 +1904,7 @@ en:
     parent_group_members_can_see_private_threads: Parent group members can see private threads
     parent_group_members_can_see_private_threads_help: Allow members of %{parent} to see, but not participate in, threads and polls within this group
     members_can_announce: Members can notify everyone in the group
-    members_can_announce_help: Allow members to notify everyone in the group about a thread or poll
+    members_can_announce_help: Allow members to notify everyone in the group about a thread or by @mentioning the group
     members_can_add_members: Members can invite members
     members_can_add_members_help: Allow members to invite people to join this group
     who_can_add_members: Who can invite members and approve requests
@@ -2227,8 +2236,10 @@ en:
     learn_more: Learn more about email settings...
   thread_preview:
     replies_count: "%{count} replies"
-    items_count: "%{count} items"
+    items_count: "0 items | 1 item | %{count} items"
     unread_count: "%{count} unread"
+    active_polls: "1 open poll | %{count} open polls"
+    muted: Muted
   dashboard_page:
     dashboard: Dashboard
     polls_to_vote_on: Polls to vote on
@@ -2517,7 +2528,16 @@ en:
     prompt_hint: A question to prompt voters to share their reasoning or reconsider their position. Optional
     of: of
     at_least: At least
+    more_than: More than
     no_more_than: No more than
+    less_than: Less than
+    must_be_less_than_100: Must be less than 100%
+    must_be_greater_than_0: Must be greater than 0%
+    exclude_from_votes_cast: Exclude from votes cast
+    exclude_from_votes_cast_hint: "Still counts toward quorum, but is excluded from '% of votes cast'"
+    exclude_from_vote_weight_cast_hint: "Still counts toward quorum, but is excluded from '% of vote weight cast'"
+    excluded_from_votes_cast: Excluded from votes cast
+    requirement_excluding: "%{requirement} (excluding %{excluded})"
     vote_share_requirement: Vote share requirement
     for_the_proposal_to_pass: For the proposal to pass, this option must receive…
     for_the_poll_to_be_valid: For the %{poll_type} to be valid, this option must receive…
@@ -2527,9 +2547,13 @@ en:
     eligible_vote_weight: Eligible vote weight
     vote_weight_cast: Vote weight cast
     name_gte_eligible_vote_weight: "%{name} needs at least %{percent}% of eligible vote weight"
+    name_gt_eligible_vote_weight: "%{name} needs more than %{percent}% of eligible vote weight"
     name_lte_eligible_vote_weight: "%{name} must not exceed %{percent}% of eligible vote weight"
+    name_lt_eligible_vote_weight: "%{name} must receive less than %{percent}% of eligible vote weight"
     name_gte_vote_weight_cast: "%{name} needs at least %{percent}% of vote weight cast"
+    name_gt_vote_weight_cast: "%{name} needs more than %{percent}% of vote weight cast"
     name_lte_vote_weight_cast: "%{name} must not exceed %{percent}% of vote weight cast"
+    name_lt_vote_weight_cast: "%{name} must receive less than %{percent}% of vote weight cast"
     total_assigned_vote_weight: Total assigned vote weight
     weighted_votes_cast: Weighted votes cast
     name_gte_assigned_vote_weight: "%{name} needs at least %{percent}% of the total assigned vote weight"
@@ -2537,13 +2561,21 @@ en:
     name_gte_weighted_votes_cast: "%{name} needs at least %{percent}% of weighted votes cast"
     name_lte_weighted_votes_cast: "%{name} must not exceed %{percent}% of weighted votes cast"
     gte_score_percent: Needs at least %{percent}% of votes cast
+    gt_score_percent: Needs more than %{percent}% of votes cast
     gte_voter_percent: Needs at least %{percent}% of eligible voters
+    gt_voter_percent: Needs more than %{percent}% of eligible voters
     lte_score_percent: Must not exceed %{percent}% of votes cast
+    lt_score_percent: Must receive less than %{percent}% of votes cast
     lte_voter_percent: Must not exceed %{percent}% of eligible voters
+    lt_voter_percent: Must receive less than %{percent}% of eligible voters
     name_gte_score_percent: "%{name} needs at least %{percent}% of votes cast"
+    name_gt_score_percent: "%{name} needs more than %{percent}% of votes cast"
     name_gte_voter_percent: "%{name} needs at least %{percent}% of eligible voters"
+    name_gt_voter_percent: "%{name} needs more than %{percent}% of eligible voters"
     name_lte_score_percent: "%{name} must not exceed %{percent}% of votes cast"
+    name_lt_score_percent: "%{name} must receive less than %{percent}% of votes cast"
     name_lte_voter_percent: "%{name} must not exceed %{percent}% of eligible voters"
+    name_lt_voter_percent: "%{name} must receive less than %{percent}% of eligible voters"
   poll_common:
     weighted_votes: Weighted votes
     weighted_points: Weighted points
@@ -2790,6 +2822,7 @@ en:
     results_hidden_until_closed: Results will be shown after voting has closed
     results_hidden_until_vote: Results will be shown after you vote
     unable_to_vote: You have not been invited to vote on this %{poll_type}
+    no_voters_yet: No voters have been added to this %{poll_type} yet.
     draft_mode: Voting disabled. This is not open for voting yet.
     voting_opens_at: "This %{poll_type} opens for voting %{time}"
     for_this_proposal_to_pass: "For this proposal to pass:"
@@ -2810,6 +2843,10 @@ en:
     location_placeholder: Where will this meeting take place?
   poll_common_settings:
     who_can_vote: Who can vote?
+    voter_audience_group: Everyone in the group
+    voter_audience_delegates: Delegates
+    voter_audience_none: Selected people only
+    voter_audience_hint: Preselected in Manage voters when starting a poll from this template
     short_reason_can_be_helpful: Short vote reasons are easier to understand. A collection of concise reasons is a great resource for making a decision.
     specified_voters_only_true: Invited people only
     selected_people_only: Selected people only
@@ -2951,7 +2988,6 @@ en:
     remove_voter_and_any_vote_confirmation: Remove %{name} from this poll? This also removes any vote they cast.
     voter_page_count: "%{first}–%{last} of %{total}"
     weighted_voting: Weighted voting
-    anonymous_weighted_voting_note: "With anonymous voting, results show only weighted totals and vote weights lock once voting opens. Distinct or large weights can still reveal how some people voted."
     weighted_voting_is_not_available_with_anonymous_voting: "Weighted voting is not available with anonymous voting"
     give_voters_different_vote_weights: Give voters different vote weights. Results show both the plain and the weighted totals.
     use_weighted_voting: Use weighted voting
@@ -3085,6 +3121,11 @@ en:
     count_voters_added: "%{count} voters added"
     notify_voters_when_voting_opens: Notify voters when voting opens
     voters_notified_when_opens: Voters will be notified when voting opens
+    issue_votes_to_new_group_members: Also issue votes to people who join this group later
+    issue_votes_to_new_thread_members: Also issue votes to people who join this thread later
+    new_group_members_receive_votes: New group members automatically receive a vote
+    new_thread_members_receive_votes: New thread members automatically receive a vote
+    no_delegates_in_group_hint: This template defaults to delegates, but no members of this group are marked as delegates yet.
     poll_type_created: "%{poll_type} created"
     poll_type_started: "%{poll_type} started"
     poll_type_updated: "%{poll_type} updated"
@@ -3600,3 +3641,120 @@ en:
     external_events_count: '%{count} events'
     open_external_event: Open event link
     external_source: External calendar
+  batch_topics:
+    select_thread: Select thread
+    selected_count: '%{count} selected'
+    select_all_on_page: Select all on this page
+    clear_selection: Clear selection
+    page_selected_notice: 'All %{page_count} threads on this page are selected.'
+    select_all_matching: 'Select all %{total} %{scope}'
+    all_matching_selected_notice: 'All %{count} %{scope} are selected.'
+    threads_in_group: 'threads in %{name}'
+    matching_threads_in_group: 'matching threads in %{name}'
+    matching_threads: matching threads
+    direct_threads: direct threads
+    mark_as_read: Mark as read
+    mark_as_unread: Mark as unread
+    pin: Pin
+    unpin: Unpin
+    lock: Lock
+    unlock: Unlock
+    tags: Tags
+    move: Move
+    delete: Delete
+    apply: Apply
+    add_tags: Add tags
+    remove_tags: Remove tags
+    tags_title: 'Update tags (%{count} threads)'
+    tags_scope_hint: 'Changes will apply to %{count} %{scope}'
+    move_title: 'Move %{count} threads'
+    move_scope_hint: 'Moving %{count} %{scope}'
+    move_private_to_public_warning: '%{count} private threads will become public in %{group_name}'
+    move_direct_anonymous_warning: '%{count} selected threads contain anonymous polls and cannot be converted to direct threads'
+    delete_title: 'Delete %{count} threads'
+    delete_confirm_with_days: 'Are you sure you want to delete %{count} threads? They will be permanently deleted after %{days} days'
+    delete_confirm_reversible: 'Are you sure you want to delete %{count} threads? You can undo this action'
+    confirm_action_title: 'Apply to %{count} threads'
+    confirm_action_body: 'Apply %{action} to %{count} %{scope}?'
+    queued: 'Updating %{count} threads in the background'
+    dismissed: 'Marked %{count} threads as read'
+    recalled: 'Marked %{count} threads as unread'
+    pinned: 'Pinned %{count} threads'
+    unpinned: 'Unpinned %{count} threads'
+    locked: 'Locked %{count} threads'
+    unlocked: 'Unlocked %{count} threads'
+    tags_updated: 'Updated tags on %{count} threads'
+    moved: 'Moved %{count} threads'
+    discarded: 'Deleted %{count} threads'
+    undiscarded: 'Restored %{count} threads'
+    undone: Action undone
+    completed: 'Updated %{count} threads'
+  batch_polls:
+    select_poll: Select poll
+    page_selected_notice: 'All %{page_count} polls on this page are selected.'
+    select_all_matching: 'Select all %{total} %{scope}'
+    all_matching_selected_notice: 'All %{count} %{scope} are selected.'
+    polls_in_group: 'polls in %{name}'
+    matching_polls_in_group: 'matching polls in %{name}'
+    matching_polls: matching polls
+    remind: Remind
+    close: Close
+    delete: Delete
+    remind_title: 'Send reminder (%{count} polls)'
+    remind_scope_hint: 'Sending reminder for %{count} %{scope}'
+    remind_who: Who do you want to remind?
+    remind_uncast_label: People who have not voted
+    remind_uncast_with_count: 'People who have not voted (%{count})'
+    remind_all_label: Everyone invited to vote
+    remind_all_with_count: 'Everyone invited to vote (%{count})'
+    remind_anonymous_uncast_disabled: Anonymous polls are selected, so reminders can only be sent to everyone invited to vote
+    remind_inactive_warning: '%{count} selected polls are closed or not yet open and cannot be reminded'
+    remind_no_recipients: Nobody matches the selected audience for these polls
+    remind_preview_error: Could not load reminder details
+    remind_submit: Send reminder
+    reminded: 'Sent reminders to %{users} people across %{count} polls'
+    close_title: 'Close %{count} polls'
+    close_confirm: 'Are you sure you want to close %{count} polls? Closing ends voting and cannot be undone'
+    closed: 'Closed %{count} polls'
+    delete_title: 'Delete %{count} polls'
+    delete_confirm: 'Are you sure you want to delete %{count} polls? You can undo this action'
+    discarded: 'Deleted %{count} polls'
+    undiscarded: 'Restored %{count} polls'
+  batch_members:
+    select_member: Select member
+    page_selected_notice: 'All %{page_count} members on this page are selected.'
+    select_all_matching: 'Select all %{total} %{scope}'
+    all_matching_selected_notice: 'All %{count} %{scope} are selected.'
+    members_in_group: 'members in %{name}'
+    matching_members_in_group: 'matching members in %{name}'
+    resend: Resend
+    role: Role
+    delegate: Delegate
+    make_delegate: Make delegate
+    remove_delegate: Remove delegate
+    add_to_subgroup: Add to subgroup
+    set_title: Set title
+    set_name: Set name
+    history: History
+    remove: Remove
+    resend_title: 'Resend 1 invitation | Resend %{count} invitations'
+    resend_confirm: 'Resend the invitation email to 1 person? | Resend the invitation email to %{count} people?'
+    resent: 'Resent 1 invitation | Resent %{count} invitations'
+    role_updated: 'Updated role for 1 member | Updated role for %{count} members'
+    title_modal_title: 'Set title for 1 member | Set title for %{count} members'
+    title_scope_hint: 'This will set the title for all %{count} %{scope}'
+    title_clear_hint: Leave blank to clear existing titles
+    title_updated: 'Updated title for 1 member | Updated title for %{count} members'
+    delegate_added: 'Made 1 member a delegate | Made %{count} members delegates'
+    delegate_removed: 'Removed delegate role from 1 member | Removed delegate role from %{count} members'
+    remove_title: 'Remove 1 member | Remove %{count} members'
+    remove_confirm_group: 'Are you sure you want to remove 1 member from %{group}? They will also be removed from any subgroups. | Are you sure you want to remove %{count} members from %{group}? They will also be removed from any subgroups.'
+    remove_confirm_subgroup: 'Are you sure you want to remove 1 member from %{group}? They will remain in the parent group. | Are you sure you want to remove %{count} members from %{group}? They will remain in the parent group.'
+    removed: 'Removed 1 member | Removed %{count} members'
+    subgroup_title: 'Add 1 member to subgroup | Add %{count} members to subgroup'
+    subgroup_scope_hint: 'This will add all %{count} %{scope} to the selected subgroup'
+    subgroup_select_label: Choose a subgroup
+    subgroup_submit: Add to subgroup
+    added_to_subgroup: 'Added 1 member to %{subgroup} | Added %{count} members to %{subgroup}'
+    added_to_subgroup_some_existing: 'Added %{added} to %{subgroup} (%{existing} already members)'
+    all_already_in_subgroup: 'All selected members are already in %{subgroup}'

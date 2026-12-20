@@ -1,26 +1,26 @@
 ---
 title: 役割と権限
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 sections:
   introduction: 9b0d2d0cf0c8f5c8
   group-admin: a688a5dd6895966c
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  group-permissions: 5eacb8eb702f10d8
+  changing-roles: a1fff77354081569
 generated:
   introduction: 46e85b363a2e9c02
   group-admin: 46d9e59902d7c3ba
   moderator: a0a9618e51f0378d
   member: 162e5fcec51cab5a
   comparing-roles: eb2f588ba458630e
-  group-permissions: 2d2be2a4996032d8
-  changing-roles: d04a700bb023ce9c
+  group-permissions: e59d201785903dc3
+  changing-roles: c1f44e719393db47
 title_source: 17060310ffb1e91b
 title_generated: d2d42dd30ae931fb
 ---
@@ -82,7 +82,7 @@ title_generated: d2d42dd30ae931fb
 その他の権限では、メンバーが次の操作を行えるかどうかを設定できます。
 
 - ゲストの招待
-- お知らせの送信
+- スレッドやグループの `@mentioning` によるグループ全員への通知（アンケートの作成者は、自分が開始したアンケートでいつでも投票者を招待して通知できます）
 - サブグループの作成
 - ディスカッションの開始と管理
 - タグの作成と管理
@@ -98,6 +98,6 @@ title_generated: d2d42dd30ae931fb
 
 ## メンバーの役割を変更する
 
-メンバーの役割を変更するには、グループのページで **メンバー** タブを開き、対象者の名前の横にある操作メニューを開いて、**役割** の下から **管理者**、**モデレーター**、または **メンバー** を選択します。
+メンバーの役割を変更するには、グループのページで **メンバー** タブを開き、アバターをクリックして1人以上のメンバーを選択し、**役割 → 管理者**、**モデレーター**、または **メンバー** を選択します。グループには少なくとも1人の管理者が残っている必要があります。
 
-管理者とモデレーターは、自分の操作メニューを開いて下位の役割に降格することもできます。秘密のグループ以外のサブグループでは、サブグループに参加している親グループの管理者が自分の操作メニューを開き、**管理者** を選択することでサブグループの管理者になることができます。
+管理者とモデレーターは、自分のアバターを選択して **役割** を開き、下位の役割に降格することもできます。秘密のグループ以外のサブグループでは、サブグループに参加している親グループの管理者が自分のアバターを選択し、**役割 → 管理者** を選択することでサブグループの管理者になることができます。

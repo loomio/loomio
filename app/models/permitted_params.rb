@@ -98,6 +98,7 @@ class PermittedParams < Struct.new(:params)
          :test_operator,
          :test_percent,
          :test_against,
+         :exclude_from_votes_cast,
          :_destroy]
       },
       :link_previews, :files, :image_files, {link_previews: [:image, :title, :description, :url, :hostname, :fit, :align]}, {files: []}, {image_files: []}

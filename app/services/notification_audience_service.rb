@@ -57,13 +57,12 @@ class NotificationAudienceService
     when /\Agroup-(\d+)\z/
       id = Regexp.last_match(1).to_i
       group = group_audience_scope(model).find(id)
-      action = model.is_a?(Group) ? :members_autocomplete : :notify
-      raise CanCan::AccessDenied unless actor.can?(action, group)
+      authorize_group_audience!(model: model, group: group, actor: actor)
       group.members
     when /\Adelegates-(\d+)\z/
       id = Regexp.last_match(1).to_i
       group = group_audience_scope(model).find(id)
-      raise CanCan::AccessDenied unless actor.can?(:notify, group)
+      authorize_group_audience!(model: model, group: group, actor: actor, allow_group_members_autocomplete: false)
       group.delegates
     when "group"
       authorize_notify!(model: model, actor: actor)
@@ -92,16 +91,33 @@ class NotificationAudienceService
   end
   private_class_method :resolve_one
 
-  # Group-backed audiences share the group's notification permission regardless
-  # of whether their members come from the group or the current topic.
+  # Poll and outcome announcements are governed by poll management permissions
+  # rather than the group's discussion-announcement setting. Other group-backed
+  # audiences (discussions, threads, cross-group invites) use the target group's
+  # notification permission.
   def self.authorize_notify!(model:, actor:)
     group = group_for(model)
-    if group.present?
+    if model.is_a?(Poll) || model.is_a?(Outcome)
+      raise CanCan::AccessDenied if group&.is_demo?
+      actor.ability.authorize!(:announce, model)
+    elsif group.present?
       actor.ability.authorize!(:notify, group)
     else
       actor.ability.authorize!(:announce, model)
     end
   end
+
+  def self.authorize_group_audience!(model:, group:, actor:, allow_group_members_autocomplete: true)
+    if allow_group_members_autocomplete && model.is_a?(Group)
+      raise CanCan::AccessDenied unless actor.can?(:members_autocomplete, group)
+    elsif (model.is_a?(Poll) || model.is_a?(Outcome)) && group.id == group_for(model)&.id
+      raise CanCan::AccessDenied if group.is_demo?
+      raise CanCan::AccessDenied unless actor.can?(:announce, model)
+    else
+      raise CanCan::AccessDenied unless actor.can?(:notify, group)
+    end
+  end
+  private_class_method :authorize_group_audience!
 
   def self.audience_candidates(model)
     candidates = []

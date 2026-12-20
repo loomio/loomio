@@ -44,6 +44,13 @@ fr:
     task_placeholder: Ajouter un élément ({'@'}mention pour attribuer, AAAA-MM-JJ pour un rappel)
     set_reminder: Définir un rappel
     reminder_date_tooltip: Un rappel sera envoyé à cette date à toutes les personnes assignées
+    from_my_posts: De mes publications
+    assigned_or_from_my_posts: Attribuées ou de mes publications
+    scope_hint_assigned: Affiche les éléments de liste où vous êtes {'@'}mentionné. Ouvrez l’onglet Listes de tâches d’un groupe pour voir tous ses éléments.
+    scope_hint_from_my_posts: Affiche les éléments de liste dans les publications que vous avez créées. Ouvrez l’onglet Listes de tâches d’un groupe pour voir tous ses éléments.
+    scope_hint_all: Affiche les éléments de liste où vous êtes {'@'}mentionné ou dans les publications que vous avez créées. Ouvrez l’onglet Listes de tâches d’un groupe pour voir tous ses éléments.
+    no_tasks_from_my_posts: Aucun élément de liste dans les publications que vous avez créées
+    no_tasks_assigned_or_from_my_posts: Aucun élément de liste ne vous est attribué ou ne figure dans les publications que vous avez créées
   templates:
     template_gallery: Galerie de modèles
     title_template: "%{title} Modèle"
@@ -374,7 +381,9 @@ fr:
       export_json: Exporter au format JSON
       import_json: Importer du JSON
       save_as_template: Enregistrer comme modèle
+      undo: Annuler
       dismiss: Ignorer
+      select: Sélectionner
     formatting_help:
       label: Mise en forme
       title: Apprenez à utiliser Markdown pour mettre en forme votre texte
@@ -1556,7 +1565,6 @@ fr:
     parent_group_members_can_see_private_threads: Les membres du groupe parent peuvent voir les fils privés
     parent_group_members_can_see_private_threads_help: Autoriser les membres de %{parent} à voir les fils et sondages de ce groupe, sans y participer
     members_can_announce: Les membres peuvent notifier n'importe qui dans le groupe
-    members_can_announce_help: Autoriser les membres à notifier tout le monde dans le groupe à propos d'une discussion ou d'un sondage
     members_can_add_members: Les membres peuvent envoyer des invitations à d'autres membres
     members_can_add_members_help: Permettre aux membres d’inviter des personnes à rejoindre ce groupe
     members_can_add_guests: Les membres peuvent envoyer des invitations à participer à une discussion ou à un sondage
@@ -1616,6 +1624,7 @@ fr:
     role_option_members: Tous les membres
     role_option_moderators: Modérateurs et administrateurs de groupe
     role_option_admins: Administrateurs de groupe uniquement
+    members_can_announce_help: Autoriser les membres à notifier tout le groupe à propos d’un fil ou en @mentionnant le groupe
   group_export_modal:
     title: Exporter les données de votre groupe
     body: |
@@ -1880,6 +1889,8 @@ fr:
     replies_count: "%{count} réponses"
     unread_count: "%{count}non lus"
     items_count: "%{count} articles"
+    active_polls: 1 sondage ouvert | %{count} sondages ouverts
+    muted: En sourdine
   dashboard_page:
     polls_to_vote_on: Sondages sur les votes
     no_polls_to_vote_on: Il n’y a pas de sondages sur lesquels vous devez voter
@@ -2159,6 +2170,27 @@ fr:
     name_lte_assigned_vote_weight: "%{name} ne doit pas dépasser %{percent}% du poids total des votes attribués"
     name_gte_weighted_votes_cast: "%{name} nécessite au moins %{percent}% des votes pondérés exprimés"
     name_lte_weighted_votes_cast: "%{name} ne doit pas dépasser %{percent}% des votes pondérés exprimés"
+    more_than: Plus de
+    less_than: Moins de
+    must_be_less_than_100: Doit être inférieur à 100%
+    must_be_greater_than_0: Doit être supérieur à 0%
+    exclude_from_votes_cast: Exclure des votes exprimés
+    exclude_from_votes_cast_hint: Compte toujours pour le quorum, mais est exclu du « % des votes exprimés »
+    exclude_from_vote_weight_cast_hint: Compte toujours pour le quorum, mais est exclu du « % du poids du vote exprimé »
+    excluded_from_votes_cast: Exclu des votes exprimés
+    requirement_excluding: "%{requirement} (hors %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} a besoin de plus de %{percent}% du poids du vote éligible"
+    name_lt_eligible_vote_weight: "%{name} doit recevoir moins de %{percent}% du poids du vote éligible"
+    name_gt_vote_weight_cast: "%{name} a besoin de plus de %{percent}% du poids du vote exprimé"
+    name_lt_vote_weight_cast: "%{name} doit recevoir moins de %{percent}% du poids du vote exprimé"
+    gt_score_percent: Nécessite plus de %{percent}% des votes exprimés
+    gt_voter_percent: Nécessite plus de %{percent}% des électeurs éligibles
+    lt_score_percent: Doit recevoir moins de %{percent}% des votes exprimés
+    lt_voter_percent: Doit recevoir moins de %{percent}% des électeurs éligibles
+    name_gt_score_percent: "%{name} a besoin de plus de %{percent}% des votes exprimés"
+    name_gt_voter_percent: "%{name} a besoin de plus de %{percent}% des électeurs éligibles"
+    name_lt_score_percent: "%{name} doit recevoir moins de %{percent}% des votes exprimés"
+    name_lt_voter_percent: "%{name} doit recevoir moins de %{percent}% des électeurs éligibles"
   poll_common:
     write_your_response: Écrivez votre réponse
     rank_at_least_one_candidate: Classez au moins un candidat
@@ -2408,6 +2440,7 @@ fr:
     legacy_vote_reasons_description: Les motifs des votes exprimés selon l'ancien format de vote anonyme sont affichés en texte brut
     anonymous_voting_participant_notice: Le vote est anonyme. Vous ne pouvez ni consulter ni modifier votre vote après l'avoir soumis. Les résultats ne sont disponibles qu'après la clôture du vote.
     votes_have_different_weights: Dans ce sondage, les votes ont des pondérations différentes, certains comptent donc plus que d'autres.
+    no_voters_yet: Aucun électeur n'a encore été ajouté à ce %{poll_type}.
   poll_common_collapsed:
     by_who: par %{name}
   poll_common_calendar_invite:
@@ -3009,6 +3042,10 @@ fr:
     short_reason_can_be_helpful: Les motifs de vote concis sont plus faciles à comprendre. Un recueil concis de motifs constitue une excellente ressource pour prendre une décision.
     shuffle_options: Options de lecture aléatoire
     selected_people_only: Personnes sélectionnées uniquement
+    voter_audience_group: Tout le monde dans le groupe
+    voter_audience_delegates: Délégués
+    voter_audience_none: Personnes sélectionnées uniquement
+    voter_audience_hint: Présélectionné dans Gérer les électeurs lors du démarrage d'un sondage à partir de ce modèle
   poll_common_form:
     quorum: Quorum
     participation_quorum: Quorum de participation
@@ -3167,7 +3204,11 @@ fr:
     quorum_more_than: Plus de
     quorum_vote_weight_placeholder_gt: Pourcentage du poids des votes éligibles (0–99)
     quorum_voters_placeholder_gt: Pourcentage d'électeurs éligibles (0–99)
-    anonymous_weighted_voting_note: Avec le vote anonyme, les résultats n'affichent que les totaux pondérés et les poids des votes sont verrouillés dès l'ouverture du vote. Des poids distincts ou élevés peuvent toutefois révéler comment certaines personnes ont voté.
+    issue_votes_to_new_group_members: Attribuer aussi un vote aux personnes qui rejoignent ce groupe plus tard
+    issue_votes_to_new_thread_members: Attribuer aussi un vote aux personnes qui rejoignent ce fil plus tard
+    new_group_members_receive_votes: Les nouveaux membres du groupe reçoivent automatiquement un vote
+    new_thread_members_receive_votes: Les nouveaux membres du fil reçoivent automatiquement un vote
+    no_delegates_in_group_hint: Ce modèle sélectionne les délégués par défaut, mais aucun membre de ce groupe n'est encore désigné comme délégué.
   poll_receipts_page:
     participation_status_requires_min_votes: Cette liste indique qui avait le droit de voter. Le statut de participation de chaque personne n'est affiché que lorsqu'au moins %{count} personnes ont voté.
     verify_participants: Vérifier les participants
@@ -3674,3 +3715,120 @@ fr:
     back: Retour
     notify: Notifier
     link_to: Lier à
+  batch_topics:
+    select_thread: Sélectionner le fil
+    selected_count: "%{count} sélectionné(s)"
+    select_all_on_page: Tout sélectionner sur cette page
+    clear_selection: Effacer la sélection
+    page_selected_notice: Les %{page_count} fils de cette page sont sélectionnés.
+    select_all_matching: Sélectionner les %{total} %{scope}
+    all_matching_selected_notice: Les %{count} %{scope} sont sélectionnés.
+    threads_in_group: fils dans %{name}
+    matching_threads_in_group: fils correspondants dans %{name}
+    matching_threads: fils correspondants
+    direct_threads: fils directs
+    mark_as_read: Marquer comme lu
+    mark_as_unread: Marquer comme non lu
+    pin: Épingler
+    unpin: Ne plus épingler
+    lock: Verrouiller
+    unlock: Déverrouiller
+    tags: Tags
+    move: Déplacer
+    delete: Supprimer
+    apply: Appliquer
+    add_tags: Ajouter des tags
+    remove_tags: Retirer des tags
+    tags_title: Mettre à jour les tags (%{count} fils)
+    tags_scope_hint: Les modifications s’appliqueront à %{count} %{scope}
+    move_title: Déplacer %{count} fils
+    move_scope_hint: Déplacement de %{count} %{scope}
+    move_private_to_public_warning: "%{count} fils privés deviendront publics dans %{group_name}"
+    move_direct_anonymous_warning: "%{count} fils sélectionnés contiennent des sondages anonymes et ne peuvent pas être convertis en fils directs"
+    delete_title: Supprimer %{count} fils
+    delete_confirm_with_days: Voulez-vous vraiment supprimer %{count} fils ? Ils seront définitivement supprimés après %{days} jours
+    delete_confirm_reversible: Voulez-vous vraiment supprimer %{count} fils ? Vous pourrez annuler cette action
+    confirm_action_title: Appliquer à %{count} fils
+    confirm_action_body: Appliquer %{action} à %{count} %{scope} ?
+    queued: Mise à jour de %{count} fils en arrière-plan
+    dismissed: "%{count} fils marqués comme lus"
+    recalled: "%{count} fils marqués comme non lus"
+    pinned: "%{count} fils épinglés"
+    unpinned: "%{count} fils désépinglés"
+    locked: "%{count} fils verrouillés"
+    unlocked: "%{count} fils déverrouillés"
+    tags_updated: Tags mis à jour sur %{count} fils
+    moved: "%{count} fils déplacés"
+    discarded: "%{count} fils supprimés"
+    undiscarded: "%{count} fils restaurés"
+    undone: Action annulée
+    completed: "%{count} fils mis à jour"
+  batch_polls:
+    select_poll: Sélectionner le sondage
+    page_selected_notice: Les %{page_count} sondages de cette page sont sélectionnés.
+    select_all_matching: Sélectionner les %{total} %{scope}
+    all_matching_selected_notice: Les %{count} %{scope} sont sélectionnés.
+    polls_in_group: sondages dans %{name}
+    matching_polls_in_group: sondages correspondants dans %{name}
+    matching_polls: sondages correspondants
+    remind: Rappeler
+    close: Clôturer
+    delete: Supprimer
+    remind_title: Envoyer un rappel (%{count} sondages)
+    remind_scope_hint: Envoi d'un rappel pour %{count} %{scope}
+    remind_who: À qui voulez-vous envoyer un rappel ?
+    remind_uncast_label: Personnes n'ayant pas voté
+    remind_uncast_with_count: Personnes n'ayant pas voté (%{count})
+    remind_all_label: Toutes les personnes invitées à voter
+    remind_all_with_count: Toutes les personnes invitées à voter (%{count})
+    remind_anonymous_uncast_disabled: Des sondages anonymes sont sélectionnés, les rappels ne peuvent donc être envoyés qu'à toutes les personnes invitées à voter
+    remind_inactive_warning: "%{count} sondages sélectionnés sont clôturés ou pas encore ouverts et ne peuvent pas faire l'objet d'un rappel"
+    remind_no_recipients: Personne ne correspond au public sélectionné pour ces sondages
+    remind_preview_error: Impossible de charger les détails du rappel
+    remind_submit: Envoyer un rappel
+    reminded: Rappels envoyés à %{users} personnes sur %{count} sondages
+    close_title: Clôturer %{count} sondages
+    close_confirm: Voulez-vous vraiment clôturer %{count} sondages ? La clôture met fin au vote et ne peut pas être annulée
+    closed: "%{count} sondages clôturés"
+    delete_title: Supprimer %{count} sondages
+    delete_confirm: Voulez-vous vraiment supprimer %{count} sondages ? Vous pourrez annuler cette action
+    discarded: "%{count} sondages supprimés"
+    undiscarded: "%{count} sondages restaurés"
+  batch_members:
+    select_member: Sélectionner un membre
+    page_selected_notice: Les %{page_count} membres de cette page sont sélectionnés.
+    select_all_matching: Sélectionner les %{total} %{scope}
+    all_matching_selected_notice: Les %{count} %{scope} sont sélectionnés.
+    members_in_group: membres de %{name}
+    matching_members_in_group: membres correspondants de %{name}
+    resend: Renvoyer
+    role: Rôle
+    delegate: Délégué
+    make_delegate: Nommer délégué
+    remove_delegate: Retirer le rôle de délégué
+    add_to_subgroup: Ajouter au sous-groupe
+    set_title: Définir le titre
+    set_name: Définir le nom
+    history: Historique
+    remove: Retirer
+    resend_title: Renvoyer 1 invitation | Renvoyer %{count} invitations
+    resend_confirm: Renvoyer l’e-mail d’invitation à 1 personne ? | Renvoyer l’e-mail d’invitation à %{count} personnes ?
+    resent: 1 invitation renvoyée | %{count} invitations renvoyées
+    role_updated: Rôle mis à jour pour 1 membre | Rôle mis à jour pour %{count} membres
+    title_modal_title: Définir le titre pour 1 membre | Définir le titre pour %{count} membres
+    title_scope_hint: Cela définira le titre pour les %{count} %{scope}
+    title_clear_hint: Laissez vide pour effacer les titres existants
+    title_updated: Titre mis à jour pour 1 membre | Titre mis à jour pour %{count} membres
+    delegate_added: 1 membre nommé délégué | %{count} membres nommés délégués
+    delegate_removed: Rôle de délégué retiré à 1 membre | Rôle de délégué retiré à %{count} membres
+    remove_title: Retirer 1 membre | Retirer %{count} membres
+    remove_confirm_group: Voulez-vous vraiment retirer 1 membre de %{group} ? Il sera également retiré de tous les sous-groupes. | Voulez-vous vraiment retirer %{count} membres de %{group} ? Ils seront également retirés de tous les sous-groupes.
+    remove_confirm_subgroup: Voulez-vous vraiment retirer 1 membre de %{group} ? Il restera dans le groupe parent. | Voulez-vous vraiment retirer %{count} membres de %{group} ? Ils resteront dans le groupe parent.
+    removed: 1 membre retiré | %{count} membres retirés
+    subgroup_title: Ajouter 1 membre au sous-groupe | Ajouter %{count} membres au sous-groupe
+    subgroup_scope_hint: Cela ajoutera les %{count} %{scope} au sous-groupe sélectionné
+    subgroup_select_label: Choisissez un sous-groupe
+    subgroup_submit: Ajouter au sous-groupe
+    added_to_subgroup: 1 membre ajouté à %{subgroup} | %{count} membres ajoutés à %{subgroup}
+    added_to_subgroup_some_existing: "%{added} ajouté(s) à %{subgroup} (%{existing} déjà membres)"
+    all_already_in_subgroup: Tous les membres sélectionnés sont déjà dans %{subgroup}

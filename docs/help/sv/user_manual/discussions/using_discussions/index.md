@@ -11,13 +11,13 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: e61dd99c32d53f96
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: 8fdd5c96d80fa882
   thread-anatomy: 31eeec7a0318970c
@@ -30,22 +30,22 @@ generated:
   seen-by: 97ba6060c8df0804
   notified: 6245f0c8da2b988b
   thread-settings-and-display: 0e792adaf5126c17
-  actions: eeeccfe951b5af9f
+  actions: 43534a163bed1594
   print: ec1defcc5c9e2391
   markdown: 9e02f5356f84399e
-  pin-or-unpin-a-thread: c23a2c2cfecb0577
-  move-a-thread: a048e9717fef4dc1
-  lock-or-unlock-a-thread: 79834b999b5edb25
-  delete-a-thread: 8176530351fafe1a
+  pin-or-unpin-a-thread: 627a15a166212710
+  move-a-thread: 21b228ff7479a34b
+  lock-or-unlock-a-thread: edbf1680a4bd036e
+  delete-a-thread: 993cc05982d2382b
 title: Använda trådar
 title_source: 99e2d1eb313f35c4
 title_generated: 566a1e9ce9df2aff
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 needs_review:
   markdown: check the interface label "**Totalt**" for "**Total**"
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -178,7 +178,7 @@ Ange ett högsta antal tecken per kommentar för att hålla svaren kortfattade. 
 
 ## Åtgärder
 
-Den högra sidopanelen visar åtgärder för hela tråden. Vissa åtgärder finns också i trepunktsmenyn (**⋯**) bredvid en tråd på gruppsidan.
+Den högra sidopanelen visar åtgärder för hela tråden. Du kan också utföra åtgärder på en eller flera trådar från valfri **Trådar**-lista genom att välja en tråds författaravatar (eller omröstningsikon) för att visa kryssrutor och verktygsfältet för massåtgärder. Om du väljer alla trådar på sidan kan du utöka markeringen till alla matchande trådar under de aktuella filtren, och de flesta åtgärder har en **Ångra**-knapp i bekräftelsemeddelandet.
 
 Vilka åtgärder du ser beror på dina behörigheter. Gruppadministratörer kan hantera trådar, och gruppinställningarna kan tillåta medlemmar att använda vissa hanteringsåtgärder. Se [Gruppbehörigheter](/en/user_manual/groups/settings/permissions).
 
@@ -264,15 +264,15 @@ Rubriker och etiketter visas på det språk du har valt. Deltagarnas innehåll b
 
 Fästa trådar ligger kvar högst upp på gruppsidan. Grupper fäster ofta välkomstdiskussioner, nyheter och meddelanden.
 
-Öppna menyn med tre punkter (**⋯**) bredvid tråden på gruppsidan och välj **Fäst tråd**. Fästa trådar sorteras efter när de fästes. Ändra ordningen genom att lossa dem och fästa dem igen.
+Välj en eller flera trådar i gruppens **Trådar**-lista och välj **Fäst** (eller öppna en tråd och välj **Fäst tråd**). Fästa trådar sorteras efter när de fästes. Ändra ordningen genom att lossa dem och fästa dem igen.
 
-Välj **Lossa tråd** för att återställa trådens placering i den vanliga aktivitetsordningen.
+Välj **Lossa** för att återställa en tråd till den vanliga aktivitetsordningen.
 
 <!-- translation-section: move-a-thread -->
 
 ### Flytta en tråd
 
-Välj **Flytta tråd** för att flytta en tråd till en annan grupp, en undergrupp eller en direkt tråd. Den blir synlig för medlemmarna i målgruppen och alla som bjudits in till tråden.
+Välj **Flytta tråd** i en tråds sidopanel – eller välj en eller flera trådar i en **Trådar**-lista och välj **Flytta** – för att flytta trådar till en annan grupp, en undergrupp eller en direkt tråd. Flyttade trådar blir synliga för medlemmarna i målgruppen och alla som bjudits in till dem.
 
 Innan tråden flyttas visar Loomio hur många personer som skulle förlora åtkomsten. Du kan välja att behålla dem som gäster utan att skicka notiser:
 
@@ -292,14 +292,14 @@ För att flytta enskilda inlägg i stället för hela tråden, se [Flytta inläg
 
 Lås en tråd för att arkivera den i befintligt skick. Ingen kan publicera, redigera eller bjuda in personer i en låst tråd. Alla aktiva omröstningar måste stängas innan du kan låsa en tråd.
 
-Välj **Lås tråden** under **Handlingar**. Låsta trådar tas bort från listan över öppna diskussioner och får taggen **Låst**.
+Välj **Lås tråden** under **Handlingar**, eller välj en eller flera trådar i **Trådar**-listan och välj **Lås**. Låsta trådar tas bort från listan över öppna diskussioner och får taggen **Låst**.
 
-För att hitta en låst tråd, öppna diskussionsfiltret på gruppsidan och välj **Låst**. Öppna tråden och välj **Lås upp tråden** för att öppna den för kommentarer och ändringar igen.
+För att hitta låsta trådar, öppna diskussionsfiltret på gruppsidan och välj **Låst**. Öppna en tråd och välj **Lås upp tråden**, eller välj låsta trådar i listan och välj **Lås upp**, för att öppna dem för kommentarer och ändringar igen.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Ta bort en tråd
 
-Om du tar bort en tråd försvinner den permanent och det går inte att ångra. Lås tråden i stället om du kan behöva den senare.
+Om du tar bort en tråd tas den bort från gruppen. Lås tråden i stället om du vill behålla den arkiverad som referens.
 
-Välj **Ta bort tråd** och bekräfta.
+Välj **Ta bort tråd** i trådens sidopanel och bekräfta, eller välj en eller flera trådar i **Trådar**-listan och välj **Ta bort**. När du tar bort från trådlistan kan du välja **Ångra** i bekräftelsebanderollen för att återställa de borttagna trådarna.

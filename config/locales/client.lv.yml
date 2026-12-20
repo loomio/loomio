@@ -42,6 +42,13 @@ lv:
     task_placeholder: Pievienot vienumu ({'@'}piemini, lai piešķirtu, GGGG-MM-DD atgādinājumam)
     set_reminder: Iestatīt atgādinājumu
     reminder_date_tooltip: Šajā datumā visiem piešķirtajiem dalībniekiem tiks nosūtīts atgādinājums
+    from_my_posts: No maniem ierakstiem
+    assigned_or_from_my_posts: Piešķirti vai no maniem ierakstiem
+    scope_hint_assigned: Rāda kontrolsaraksta vienumus, kuros esi {'@'}pieminēts. Atver grupas cilni Kontrolsaraksti, lai redzētu visus vienumus šajā grupā.
+    scope_hint_from_my_posts: Rāda kontrolsaraksta vienumus tavos izveidotajos ierakstos. Atver grupas cilni Kontrolsaraksti, lai redzētu visus vienumus šajā grupā.
+    scope_hint_all: Rāda kontrolsaraksta vienumus, kuros esi {'@'}pieminēts vai kuri ir tavos izveidotajos ierakstos. Atver grupas cilni Kontrolsaraksti, lai redzētu visus vienumus šajā grupā.
+    no_tasks_from_my_posts: Tavos izveidotajos ierakstos nav neviena kontrolsaraksta vienuma
+    no_tasks_assigned_or_from_my_posts: Nav neviena kontrolsaraksta vienuma, kas piešķirts tev vai ir tavos izveidotajos ierakstos
   tips:
     get_started_here: Iepazīsti Loomio 4 vienkāršos soļos
     youve_completed_all_the_steps: "\U0001F389 Visi soļi ir izpildīti!"
@@ -412,7 +419,9 @@ lv:
       zoom: Tālummaiņa
       align: Līdzināt
       customize: Pielāgot
+      undo: Atsaukt
       dismiss: Noraidīt
+      select: Atlasīt
     formatting_help:
       label: Formatēšana
       title: Uzzini, kā formatēt tekstu ar Markdown
@@ -1862,7 +1871,6 @@ lv:
     parent_group_members_can_see_private_threads: Pamatgrupas dalībnieki var redzēt privātus pavedienus
     parent_group_members_can_see_private_threads_help: Atļaut %{parent} dalībniekiem redzēt šīs grupas pavedienus un aptaujas, bet tajos nepiedalīties
     members_can_announce: Dalībnieki var paziņot visiem grupā
-    members_can_announce_help: Atļaut dalībniekiem paziņot visiem grupā par pavedienu vai aptauju
     members_can_add_members: Dalībnieki var uzaicināt dalībniekus
     members_can_add_members_help: Atļaut dalībniekiem uzaicināt cilvēkus pievienoties šai grupai
     members_can_add_guests: Dalībnieki var uzaicināt viesus
@@ -1907,6 +1915,7 @@ lv:
     role_option_members: Visi dalībnieki
     role_option_moderators: Moderatori un grupas administratori
     role_option_admins: Tikai grupas administratori
+    members_can_announce_help: Atļaut dalībniekiem paziņot visiem grupā par pavedienu vai @pieminot grupu
   group_export_modal:
     title: Eksportēt grupas datus
     body: |
@@ -2199,6 +2208,8 @@ lv:
     replies_count: "%{count} atbildes"
     items_count: "%{count} vienumi"
     unread_count: "%{count} nelasīti"
+    active_polls: 1 atvērta aptauja | %{count} atvērtas aptaujas
+    muted: Skaņa izslēgta
   dashboard_page:
     dashboard: Pārskats
     polls_to_vote_on: Aptaujas, kurās balsot
@@ -2510,6 +2521,27 @@ lv:
     name_gte_voter_percent: "%{name}: nepieciešami vismaz %{percent}% no balsstiesīgajiem balsotājiem"
     name_lte_score_percent: "%{name}: nedrīkst pārsniegt %{percent}% no nodotajām balsīm"
     name_lte_voter_percent: "%{name}: nedrīkst pārsniegt %{percent}% no balsstiesīgajiem balsotājiem"
+    more_than: Vairāk nekā
+    less_than: Mazāk nekā
+    must_be_less_than_100: Jābūt mazāk nekā 100%
+    must_be_greater_than_0: Jābūt vairāk nekā 0%
+    exclude_from_votes_cast: Izslēgt no nodotajām balsīm
+    exclude_from_votes_cast_hint: Joprojām tiek ieskaitīts kvorumā, bet tiek izslēgts no '% no nodotajām balsīm'
+    exclude_from_vote_weight_cast_hint: Joprojām tiek ieskaitīts kvorumā, bet tiek izslēgts no '% no nodotā balss svara'
+    excluded_from_votes_cast: Izslēgts no nodotajām balsīm
+    requirement_excluding: "%{requirement} (neskaitot %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} nepieciešams vairāk nekā %{percent}% no balsstiesīgā balss svara"
+    name_lt_eligible_vote_weight: "%{name} jāsaņem mazāk nekā %{percent}% no balsstiesīgā balss svara"
+    name_gt_vote_weight_cast: "%{name} nepieciešams vairāk nekā %{percent}% no nodotā balss svara"
+    name_lt_vote_weight_cast: "%{name} jāsaņem mazāk nekā %{percent}% no nodotā balss svara"
+    gt_score_percent: Nepieciešams vairāk nekā %{percent}% no nodotajām balsīm
+    gt_voter_percent: Nepieciešams vairāk nekā %{percent}% no balsstiesīgajiem balsotājiem
+    lt_score_percent: Jāsaņem mazāk nekā %{percent}% no nodotajām balsīm
+    lt_voter_percent: Jāsaņem mazāk nekā %{percent}% no balsstiesīgajiem balsotājiem
+    name_gt_score_percent: "%{name} nepieciešams vairāk nekā %{percent}% no nodotajām balsīm"
+    name_gt_voter_percent: "%{name} nepieciešams vairāk nekā %{percent}% no balsstiesīgajiem balsotājiem"
+    name_lt_score_percent: "%{name} jāsaņem mazāk nekā %{percent}% no nodotajām balsīm"
+    name_lt_voter_percent: "%{name} jāsaņem mazāk nekā %{percent}% no balsstiesīgajiem balsotājiem"
   poll_common:
     weighted_votes: Svērtās balsis
     weighted_points: Svērtie punkti
@@ -2760,6 +2792,7 @@ lv:
     voting_opens_at: Balsošana (%{poll_type}) tiks atvērta %{time}
     for_this_proposal_to_pass: 'Lai šis priekšlikums tiktu pieņemts:'
     for_this_poll_type_to_be_valid: 'Lai %{poll_type} būtu spēkā:'
+    no_voters_yet: Šim (%{poll_type}) vēl nav pievienoti balsotāji.
   poll_common_collapsed:
     by_who: 'autors: %{name}'
   poll_common_calendar_invite:
@@ -2814,6 +2847,10 @@ lv:
     hide_results_until_closed:
       title: Slēpt rezultātus līdz slēgšanai
       helptext_on: Nerādīt, kā citi balsojuši, līdz aptauja tiek slēgta
+    voter_audience_group: Ikviens grupā
+    voter_audience_delegates: Delegāti
+    voter_audience_none: Tikai izvēlētie cilvēki
+    voter_audience_hint: Iepriekš izvēlēts sadaļā «Pārvaldīt balsotājus», sākot aptauju no šīs veidnes
   poll_common_close_form:
     title: Slēgt %{poll_type} tagad?
     helptext: Vai tiešām vēlies slēgt šo %{poll_type} priekšlaicīgi un dalīties ar secinājumu?
@@ -3068,7 +3105,11 @@ lv:
     quorum_more_than: Vairāk nekā
     quorum_vote_weight_placeholder_gt: Procenti no balsstiesīgā balss svara (0–99)
     quorum_voters_placeholder_gt: Procenti no balsstiesīgajiem balsotājiem (0–99)
-    anonymous_weighted_voting_note: Ar anonīmo balsošanu rezultāti rāda tikai svērtās kopsummas, un balss svari tiek bloķēti, tiklīdz sākas balsošana. Atšķirīgi vai lieli svari tik un tā var atklāt, kā daži cilvēki balsoja.
+    issue_votes_to_new_group_members: Piešķirt balsis arī cilvēkiem, kuri pievienosies šai grupai vēlāk
+    issue_votes_to_new_thread_members: Piešķirt balsis arī cilvēkiem, kuri pievienosies šim pavedienam vēlāk
+    new_group_members_receive_votes: Jaunie grupas dalībnieki automātiski saņem balsi
+    new_thread_members_receive_votes: Jaunie pavediena dalībnieki automātiski saņem balsi
+    no_delegates_in_group_hint: Šajā veidnē pēc noklusējuma ir izvēlēti delegāti, bet neviens šīs grupas dalībnieks vēl nav atzīmēts kā delegāts.
   poll_proposal_form:
     start_header: Sākt priekšlikumu
     edit_header: Rediģēt priekšlikumu
@@ -3578,3 +3619,120 @@ lv:
     back: Atpakaļ
     notify: Paziņot
     link_to: Saite uz
+  batch_topics:
+    select_thread: Atlasīt pavedienu
+    selected_count: "%{count} atlasīti"
+    select_all_on_page: Atlasīt visus šajā lapā
+    clear_selection: Notīrīt atlasi
+    page_selected_notice: Ir atlasīti visi %{page_count} pavedieni šajā lapā.
+    select_all_matching: Atlasīt visus %{total} (%{scope})
+    all_matching_selected_notice: Ir atlasīti visi %{count} %{scope}.
+    threads_in_group: pavedieni grupā %{name}
+    matching_threads_in_group: atbilstošie pavedieni grupā %{name}
+    matching_threads: atbilstošie pavedieni
+    direct_threads: tiešie pavedieni
+    mark_as_read: Atzīmēt kā lasītu
+    mark_as_unread: Atzīmēt kā nelasītu
+    pin: Piespraust
+    unpin: Atspraust
+    lock: Bloķēt
+    unlock: Atbloķēt
+    tags: Birkas
+    move: Pārvietot
+    delete: Dzēst
+    apply: Piemērot
+    add_tags: Pievienot birkas
+    remove_tags: Noņemt birkas
+    tags_title: Atjaunināt birkas (%{count} pavedieni)
+    tags_scope_hint: 'Izmaiņas tiks piemērotas: %{count} %{scope}'
+    move_title: Pārvietot %{count} pavedienus
+    move_scope_hint: Tiek pārvietoti %{count} %{scope}
+    move_private_to_public_warning: "%{count} privāti pavedieni kļūs publiski grupā %{group_name}"
+    move_direct_anonymous_warning: "%{count} atlasītajos pavedienos ir anonīmas aptaujas, un tos nevar pārveidot par tiešajiem pavedieniem"
+    delete_title: Dzēst %{count} pavedienus
+    delete_confirm_with_days: Vai tiešām vēlies dzēst %{count} pavedienus? Pēc %{days} dienām tie tiks neatgriezeniski dzēsti
+    delete_confirm_reversible: Vai tiešām vēlies dzēst %{count} pavedienus? Šo darbību var atsaukt
+    confirm_action_title: Piemērot %{count} pavedieniem
+    confirm_action_body: Piemērot "%{action}" (%{count} %{scope})?
+    queued: Fona režīmā tiek atjaunināti %{count} pavedieni
+    dismissed: "%{count} pavedieni atzīmēti kā lasīti"
+    recalled: "%{count} pavedieni atzīmēti kā nelasīti"
+    pinned: Piesprausti %{count} pavedieni
+    unpinned: Atsprausti %{count} pavedieni
+    locked: Aizslēgti %{count} pavedieni
+    unlocked: Atslēgti %{count} pavedieni
+    tags_updated: Atjauninātas birkas %{count} pavedienos
+    moved: Pārvietoti %{count} pavedieni
+    discarded: Izdzēsti %{count} pavedieni
+    undiscarded: Atjaunoti %{count} pavedieni
+    undone: Darbība atsaukta
+    completed: Atjaunināti %{count} pavedieni
+  batch_polls:
+    select_poll: Atlasīt aptauju
+    page_selected_notice: Ir atlasītas visas %{page_count} aptaujas šajā lapā.
+    select_all_matching: Atlasīt visas %{total} %{scope}
+    all_matching_selected_notice: Ir atlasītas visas %{count} %{scope}.
+    polls_in_group: aptaujas grupā %{name}
+    matching_polls_in_group: atbilstošās aptaujas grupā %{name}
+    matching_polls: atbilstošās aptaujas
+    remind: Atgādināt
+    close: Slēgt
+    delete: Dzēst
+    remind_title: Nosūtīt atgādinājumu (%{count} aptaujas)
+    remind_scope_hint: Sūta atgādinājumu par %{count} %{scope}
+    remind_who: Kam vēlies atgādināt?
+    remind_uncast_label: Cilvēkiem, kuri nav balsojuši
+    remind_uncast_with_count: Cilvēkiem, kuri nav balsojuši (%{count})
+    remind_all_label: Visiem, kas uzaicināti balsot
+    remind_all_with_count: Visiem, kas uzaicināti balsot (%{count})
+    remind_anonymous_uncast_disabled: Ir atlasītas anonīmas aptaujas, tāpēc atgādinājumus var nosūtīt tikai visiem, kas uzaicināti balsot
+    remind_inactive_warning: "%{count} atlasītās aptaujas ir slēgtas vai vēl nav atvērtas, tāpēc tām nevar nosūtīt atgādinājumu"
+    remind_no_recipients: Šajās aptaujās neviens neatbilst atlasītajai auditorijai
+    remind_preview_error: Neizdevās ielādēt atgādinājuma informāciju
+    remind_submit: Nosūtīt atgādinājumu
+    reminded: Nosūtīti atgādinājumi %{users} cilvēkiem %{count} aptaujās
+    close_title: Slēgt %{count} aptaujas
+    close_confirm: Vai tiešām vēlies slēgt %{count} aptaujas? Slēgšana pārtrauc balsošanu un to nevar atsaukt
+    closed: Slēgtas %{count} aptaujas
+    delete_title: Dzēst %{count} aptaujas
+    delete_confirm: Vai tiešām vēlies dzēst %{count} aptaujas? Šo darbību var atsaukt
+    discarded: Izdzēstas %{count} aptaujas
+    undiscarded: Atjaunotas %{count} aptaujas
+  batch_members:
+    select_member: Atlasīt dalībnieku
+    page_selected_notice: Ir atlasīti visi %{page_count} dalībnieki šajā lapā.
+    select_all_matching: Atlasīt visus %{total} %{scope}
+    all_matching_selected_notice: Ir atlasīti visi %{count} %{scope}.
+    members_in_group: dalībnieki grupā %{name}
+    matching_members_in_group: atbilstošie dalībnieki grupā %{name}
+    resend: Nosūtīt vēlreiz
+    role: Loma
+    delegate: Delegāts
+    make_delegate: Padarīt par delegātu
+    remove_delegate: Noņemt delegāta lomu
+    add_to_subgroup: Pievienot apakšgrupai
+    set_title: Iestatīt amatu
+    set_name: Iestatīt vārdu
+    history: Vēsture
+    remove: Noņemt
+    resend_title: Nosūtīt vēlreiz 1 ielūgumu | Nosūtīt vēlreiz %{count} ielūgumus
+    resend_confirm: Vai nosūtīt ielūguma e-pastu vēlreiz 1 personai? | Vai nosūtīt ielūguma e-pastu vēlreiz %{count} personām?
+    resent: Vēlreiz nosūtīts 1 ielūgums | Vēlreiz nosūtīti %{count} ielūgumi
+    role_updated: Atjaunināta loma 1 dalībniekam | Atjaunināta loma %{count} dalībniekiem
+    title_modal_title: Iestatīt amatu 1 dalībniekam | Iestatīt amatu %{count} dalībniekiem
+    title_scope_hint: Tas iestatīs amatu visiem %{count} %{scope}
+    title_clear_hint: Atstāj tukšu, lai notīrītu esošos amatus
+    title_updated: Atjaunināts amats 1 dalībniekam | Atjaunināts amats %{count} dalībniekiem
+    delegate_added: 1 dalībnieks padarīts par delegātu | %{count} dalībnieki padarīti par delegātiem
+    delegate_removed: Noņemta delegāta loma 1 dalībniekam | Noņemta delegāta loma %{count} dalībniekiem
+    remove_title: Noņemt 1 dalībnieku | Noņemt %{count} dalībniekus
+    remove_confirm_group: Vai tiešām vēlies noņemt 1 dalībnieku no grupas %{group}? Viņš tiks noņemts arī no visām apakšgrupām. | Vai tiešām vēlies noņemt %{count} dalībniekus no grupas %{group}? Viņi tiks noņemti arī no visām apakšgrupām.
+    remove_confirm_subgroup: Vai tiešām vēlies noņemt 1 dalībnieku no grupas %{group}? Viņš paliks pamatgrupā. | Vai tiešām vēlies noņemt %{count} dalībniekus no grupas %{group}? Viņi paliks pamatgrupā.
+    removed: Noņemts 1 dalībnieks | Noņemti %{count} dalībnieki
+    subgroup_title: Pievienot 1 dalībnieku apakšgrupai | Pievienot %{count} dalībniekus apakšgrupai
+    subgroup_scope_hint: Tas pievienos visus %{count} %{scope} izvēlētajai apakšgrupai
+    subgroup_select_label: Izvēlies apakšgrupu
+    subgroup_submit: Pievienot apakšgrupai
+    added_to_subgroup: Pievienots 1 dalībnieks apakšgrupai %{subgroup} | Pievienoti %{count} dalībnieki apakšgrupai %{subgroup}
+    added_to_subgroup_some_existing: Pievienoti %{added} apakšgrupai %{subgroup} (%{existing} jau ir dalībnieki)
+    all_already_in_subgroup: Visi atlasītie dalībnieki jau ir apakšgrupā %{subgroup}

@@ -1,14 +1,14 @@
 ---
 title: Äänioikeutetut edustajat
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: a47f7ecbf275422a
+  introduction: 5fc3136a686828e8
 title_source: 71bebf9802e7d67d
 title_generated: 3dc44ba45156cbe3
 ---
@@ -21,16 +21,16 @@ Käytä edustajia, kun kaikkien ryhmän jäsenten pitäisi voida osallistua samo
 
 Käytä yksityistä alaryhmää, jos nämä jäsenet tarvitsevat myös keskusteluja, tiedostoja tai jäsenluettelon, joita muut jäsenet eivät saa nähdä.
 
-Vain ryhmän ylläpitäjä voi myöntää tai poistaa edustajan aseman. Avaa ryhmäsivusi **Jäsenet**-välilehdellä henkilön nimen vieressä oleva toimintovalikko ja valitse **Tee valtuutettu**. Poista edustajan asema valitsemalla samasta valikosta **Peruuta edustaja**.
+Vain ryhmän ylläpitäjä voi myöntää tai poistaa edustajan aseman. Valitse ryhmäsivusi **Jäsenet**-välilehdellä yksi tai useampi jäsen napsauttamalla heidän profiilikuviaan ja valitse sitten **Tee edustajaksi** (tai **Poista edustajuus** poistaaksesi aseman).
 
-![Tee valtuutettu -toiminto jäsenen valikossa](member_make_delegate.png)
+![Tee edustajaksi -toiminto jäsenvalinnan työkalupalkissa](member_make_delegate.png)
 
-Jos haluat luoda kyselyn tai ehdotuksen, jossa vain edustajat voivat äänestää, valitse kyselyn asetuksista **Vain valitut henkilöt**.
+Jos haluat tehdä edustajista oletusäänestäjiä toistuvassa päätösprosessissa, valitse [kyselymallissa](/en/user_manual/polls/poll_templates) kohdassa **Kuka voi äänestää?** vaihtoehdoksi **Edustajat**. Aina kun joku aloittaa äänestyksen kyseisestä mallista, **Ryhmän [group name] edustajat** on esivalittuna **Hallitse äänestäjiä** -näkymässä.
 
-![Vain valitut henkilöt -valinta ehdotusta luotaessa](poll_invited_people_only.png)
+![Kuka voi äänestää? -kohdan arvoksi on valittu Edustajat kyselymallissa](poll_invited_people_only.png)
 
-Kun valitset, ketkä kutsut äänestämään, valitse **Ryhmän [group name] edustajat**.
+Yksittäisessä kyselyssä, kun **Hallitse äänestäjiä** avautuu kyselyn aloittamisen jälkeen, poista esivalittu ryhmä ja valitse **Ryhmän [group name] edustajat**.
 
-![All Hands Sailing Club -ryhmän edustajat -vaihtoehto äänestyskutsulomakkeessa](poll_invite_delegates_group.png)
+![All Hands Sailing Club -ryhmän edustajat -vaihtoehto Hallitse äänestäjiä -näkymässä](poll_invite_delegates_group.png)
 
 Näet kaikki ryhmän edustajat avaamalla **Jäsenet**-välilehden ja valitsemalla suodatusvalikosta **Edustajat**.

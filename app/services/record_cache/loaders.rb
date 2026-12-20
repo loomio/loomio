@@ -16,6 +16,7 @@ module RecordCache::Loaders
       poll_ids = records.filter_map { |topic| topic.topicable_id if topic.topicable_type == 'Poll' }
 
       cache.add_topics(records)
+      cache.add_recent_participants(topic_ids)
       add_topic_readers(topic_ids)
       cache.add_discussions(::Discussion.where(id: discussion_ids)) if discussion_ids.any?
       if poll_ids.any?

@@ -1,22 +1,24 @@
 ---
 sections:
   introduction: bfe672c0f61b33dd
-  eligible-voters-and-votes-cast: 3da20b2702f969f3
-  different-vote-share-requirements: 0707fe507dfba2b9
+  eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
+  different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
+  exclude-from-votes-cast: c5ad27129c142f8e
 generated:
   introduction: f2a44f2792f5bdce
-  eligible-voters-and-votes-cast: 51e9053ee02fe4a2
-  different-vote-share-requirements: cb23ce4388832ca9
+  eligible-voters-and-votes-cast: 620336730aaa937b
+  different-vote-share-requirements: 581d2b2ed28c3bc7
   detailed-example: e94e09ab642a6d28
+  exclude-from-votes-cast: b303d0cfb2419486
 title: Balsų dalies reikalavimai
 title_source: a654891ca817844e
 title_generated: 7096936a9c776bce
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,15 +35,25 @@ Pasiūlymo formoje pasirink redagavimo piktogramą šalia parinkties.
 
 ## Turintys teisę balsuoti ir atiduoti balsai
 
-Procentinė dalis gali būti skaičiuojama nuo **Atiduotų balsų** arba nuo **Turinčių teisę balsuoti**.
+Procentinė dalis gali būti skaičiuojama nuo **Atiduotų balsų** arba nuo **Turinčių teisę balsuoti**, naudojant vieną iš keturių palyginimų: **Bent**, **Daugiau nei**, **Ne daugiau kaip** arba **Mažiau nei**.
 
 **Turintys teisę balsuoti** reiškia visus, kurie gali balsuoti dėl pasiūlymo. **Atiduoti balsai** reiškia tik pateiktus balsus.
 
-Reikalavimas gauti 75 procentus pritarimo iš turinčių teisę balsuoti įvykdomas tik tada, kai šią parinktį pasirenka bent 75 procentai visų turinčių teisę balsuoti.
+Reikalavimas **Bent 75 %** turinčių teisę balsuoti įvykdomas tada, kai šią parinktį pasirenka 75 procentai ar daugiau visų turinčių teisę balsuoti. Reikalavimas **Daugiau nei 50 %** atiduotų balsų reikalauja griežtai daugiau nei pusės pateiktų balsų, todėl lygus pasiskirstymas 50–50 nepraeina.
 
-Reikalavimas gauti 60 procentų pritarimo iš atiduotų balsų įvykdomas tada, kai šią parinktį palaiko 60 procentų pateiktų balsų, nepriklausomai nuo bendro aktyvumo. Pridėk kvorumą, jei tavo procesui taip pat reikia minimalaus dalyvavimo lygio.
+Reikalavimas, pagrįstas atiduotais balsais, vertina tik pateiktus balsus, nepriklausomai nuo bendro aktyvumo. Pridėk [kvorumą](/en/user_manual/polls/quorum/), kai tavo procesui taip pat reikia minimalaus dalyvavimo lygio.
 
 Naudojant [svertinį balsavimą](/en/user_manual/polls/weighted_voting), abiem atvejais naudojami balsų svoriai. **Atiduotas balso svoris** palygina parinkties svertinę sumą su visu atiduotu balso svoriu. **Galimas balso svoris** palygina ją su visų turinčių teisę balsuoti svoriu, įskaitant žmones, kurie nebalsavo. Pavyzdžiui, vienas balsuotojas, turintis 70 iš 100 galimo balso svorio, gali įvykdyti 60 procentų pritarimo reikalavimą, pagrįstą galimu balso svoriu.
+
+<!-- translation-section: exclude-from-votes-cast -->
+
+## Parinkties neįtraukimas į atiduotus balsus
+
+Pažymėk **Neįtraukti į atiduotus balsus** prie atsakymo parinkties – dažniausiai **Susilaikau** – kai tavo taisyklėse susilaikymai įskaičiuojami į dalyvavimą ir kvorumą, bet neįtraukiami į atiduotų balsų procentinę dalį.
+
+Pavyzdžiui, pasiūlyme su parinktimis **Taip**, **Ne** ir **Susilaikau**, neįtraukus **Susilaikau** į atiduotus balsus ir nustačius parinkčiai **Taip** reikalavimą **Daugiau nei 50 % atiduotų balsų**, pasiūlymas priimamas tada, kai daugiau žmonių balsuoja **Taip** nei **Ne**, nepriklausomai nuo to, kiek jų pasirenka **Susilaikau**. Kiekvienas, kuris balsuoja **Susilaikau**, vis tiek įskaičiuojamas į dalyvavimą ir kvorumą.
+
+Parinkties, neįtrauktos į atiduotus balsus, negalima tikrinti pagal rodiklį **Atiduoti balsai** (arba **Atiduotas balso svoris**), tačiau ją vis tiek galima tikrinti pagal rodiklį **Turintys teisę balsuoti** (arba **Galimas balso svoris**).
 
 <!-- translation-section: different-vote-share-requirements -->
 
@@ -53,7 +65,7 @@ Pasiūlymas gali turėti reikalavimus daugiau nei vienai parinkčiai. Pavyzdžiu
 - Susilaikymas negali viršyti 30 procentų atiduotų balsų.
 - Blokavimas negali viršyti 0 procentų atiduotų balsų.
 
-Parinkties nustatymas į **Ne daugiau kaip 0 %** yra dažnas sprendimas. Tai reiškia, kad pasiūlymas negali būti priimtas, jei kas nors pasirenka šią parinktį. Naudok tai parinkčiai **Blokuoju**, kad vienas blokavimas sustabdytų pasiūlymą.
+Parinkties nustatymas į **Ne daugiau kaip 0 %** yra dažnas sprendimas. Tai reiškia, kad pasiūlymas negali būti priimtas, jei kas nors pasirenka šią parinktį. Naudok tai parinkčiai **Blokuoju**, kad vienas blokavimas sustabdytų pasiūlymą. Integruotas šablonas **Dauguma** parinkčiai **Taip** naudoja reikalavimą **Daugiau nei 50 % atiduotų balsų**.
 
 Naudojant svertinį balsavimą, 0 procentų reikalavimą viršija tik blokavimas, turintis teigiamą balso svorį. Blokavimas, kurio svoris yra `0`, rezultatui svorio neprideda.
 

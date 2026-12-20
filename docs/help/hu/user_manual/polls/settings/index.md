@@ -1,18 +1,18 @@
 ---
 title: Beállítások
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -26,16 +26,16 @@ sections:
   delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: c9cb72fec8cea6aa
+  who-can-vote: ed1f0dd8bef42c67
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
 generated:
   introduction: 0500dc0b6d46d663
   setting-up-a-proposal-or-poll: 156be3b6b9961477
-  proposal-and-poll-templates: 47d5067cc702521a
+  proposal-and-poll-templates: 983cce96c3d49022
   add-content: 5ba38e93c0aef620
   voting-options: 8aabbdbfc0a71bbb
-  edit-voting-options: 5d1217e26d63fea0
-  opening-time: d4c3d4191d304b8e
+  edit-voting-options: 61171816b896cffc
+  opening-time: 502bf5360828002b
   more-settings: f7701a6ecbc7658a
   reminder: b418e1b07c808ef9
   anonymous-voting: 034b2bb4c46e97de
@@ -49,7 +49,7 @@ generated:
   delete: 507c0aaa2836f3e7
   save-bookmark: accae8fb3809ff17
   save-as-template: 13e0bb860b114c59
-  who-can-vote: 06eb08d3a8425c30
+  who-can-vote: 541f5dec1f99426b
   editing-settings-before-voting-opens: f2fa5132731da473
 title_source: 74a883a037bc227f
 title_generated: 109d0914682650db
@@ -71,7 +71,7 @@ title_generated: 109d0914682650db
 
 Válaszd ki a használni kívánt javaslat- vagy szavazássablont.
 
-![A javaslat űrlapja a címtől és a részletektől a szavazási lehetőségeken, az időtartamon és a szavazásra jogosultak körén át az összecsukott További beállítások panelig](proposal_new.png)
+![A javaslat űrlapja a címtől és a részletektől a szavazási lehetőségeken és az időtartamon át az összecsukott További beállítások panelig](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Kattints a szavazási lehetőség melletti ceruza ikonra a szerkesztéséhez:
 - **Ikon:** A lehetőség ikonja, például felfelé vagy lefelé mutató hüvelykujj, a Tartózkodom vagy a Vétózom ikon.
 - **Jelentés:** Egy mondat, amely elmagyarázza, mit jelent ennek a lehetőségnek a kiválasztása.
 - **Indoklást segítő kérdés:** Egy kérdés, amely arra kéri a szavazókat, hogy magyarázzák el a választásukat.
+- **Szavazati arány követelmény** és **Kizárás a leadott szavazatokból:** Javaslatoknál érhető el az elfogadási/elutasítási küszöbértékek beállításához, vagy egy lehetőség, például a **Tartózkodik** kizárásához a leadott szavazatokból. Lásd: [Szavazati arány követelmények](/en/user_manual/polls/vote_share_requirements/).
 
 ![A Szavazási lehetőség szerkesztése párbeszédablak a Lehetőség neve, Ikon, Jelentés és Indoklást segítő kérdés mezőkkel](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Kattints a szavazási lehetőség melletti ceruza ikonra a szerkesztéséhez:
 
 Alapértelmezés szerint a szavazás azonnal megnyílik, amikor elindítod. Ha későbbre szeretnéd ütemezni, vedd ki a jelölést az **A szavazás azonnal megnyílik** jelölőnégyzetből, és válaszd ki a megnyitás dátumát és időpontját.
 
-Az ütemezéssel időt adhatsz az embereknek a beszélgetésre a szavazás megnyitása előtt, vagy előre elkészítheted a szavazásokat és hozzáadhatod a szavazókat. Az emberek a megnyitás előtt is láthatják az ütemezett szavazást, de a megnyitás időpontjáig nem szavazhatnak. A szavazók a szavazás megnyitásakor kapnak értesítést, nem a hozzáadásukkor.
+Az ütemezéssel időt adhatsz az embereknek a beszélgetésre a szavazás megnyitása előtt, vagy előre elkészítheted a szavazásokat és hozzáadhatod a szavazókat. Az emberek a megnyitás előtt is láthatják az ütemezett szavazást, de a megnyitás időpontjáig nem szavazhatnak. A [Szavazók kezelése](/en/user_manual/polls/manage_voters) oldalon választhatod ki, hogy a szavazók kapjanak-e értesítést a szavazás megnyitásakor.
 
 Ha az ütemezett időpont előtt szeretnéd megnyitni a szavazást, válaszd a **Szavazás szerkesztése** menüpontot, jelöld be az **A szavazás azonnal megnyílik** jelölőnégyzetet, és mentsd a módosítást.
 
-- **Szavazók értesítése a szavazás megnyitásakor:** Alapértelmezés szerint be van jelölve, így minden szavazó értesítést kap a szavazás megnyitásakor. Vedd ki a jelölést, ha értesítések küldése nélkül szeretnéd megnyitni a szavazást.
 - **Záró dátum és időpont:** Válaszd ki, mikor záruljon le a szavazás. Adj elegendő időt az embereknek a szavazásra: például időzítsd a lezárást egy találkozó elé, vagy kerüld a hétvégét, hogy az emlékeztetők megfelelő időben érkezzenek. Amíg a szavazás nyitva van, a tervezett időpont előtt is lezárhatod, vagy későbbre tolhatod a lezárását.
 
 <!-- translation-section: who-can-vote -->
 
 ### Ki szavazhat?
 
-Válaszd ki, ki szavazhat a szavazáson:
+Miután elindítasz vagy ütemezel egy szavazást, a **Szavazók kezelése** automatikusan megnyílik, hogy szavazatokat oszthass ki, és opcionálisan értesíthesd a szavazókat. A címzett mező alapértelmezés szerint a sablon alapértelmezett szavazói körével van előre kitöltve: **Mindenki a csoportban** (vagy **Mindenki ebben a témában** egy közvetlen szálban), **Küldöttek**, vagy üres a **Csak kiválasztott személyek** esetén.
 
-- **Bárki a csoportban** (vagy **Bárki a témában**): Mindenki szavazhat, aki hozzáfér a szavazáshoz, beleértve a később csatlakozókat is.
-- **Csak kiválasztott személyek:** Csak azok szavazhatnak, akiket hozzáadsz. Akkor használd ezt, ha csak bizonyos tagoknak kell szavazniuk, például egy vezetőség vagy bizottság tagjainak.
-
-Miután elindítasz egy **Csak kiválasztott személyek** beállítású szavazást, megnyílik a **Szavazók kezelése**, ahol hozzáadhatod a szavazókat. Később is hozzáadhatsz vagy eltávolíthatsz szavazókat. Lásd: [Szavazók kezelése](/en/user_manual/polls/manage_voters).
+A meghívásuk előtt módosíthatod, ki kapjon szavazatot, kiválaszthatod, hogy a saját csoportod vagy szálad meghívásakor az új csoport- vagy száltagok automatikusan kapjanak-e szavazatot, és később is hozzáadhatsz vagy eltávolíthatsz szavazókat. Lásd: [Szavazók kezelése](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

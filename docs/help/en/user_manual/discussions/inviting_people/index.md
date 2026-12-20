@@ -65,7 +65,7 @@ Type a person's name and select them from the list, or enter an email address to
 
 Guests can read the thread, including earlier comments, and post comments and replies. Inviting someone to a thread does not make them a group member or give them access to other private discussions in the group.
 
-Guests can vote in polls set to **Anyone in the thread**. For polls set to **Selected people only**, add them separately through [Manage voters](/en/user_manual/polls/manage_voters).
+Guests automatically receive a vote in open polls configured to issue votes to new thread members. For other polls, add them separately through [Manage voters](/en/user_manual/polls/manage_voters).
 
 Group admins can invite guests when the group's plan supports guest access. Group members can also invite guests if the group allows it. See [Group permissions](/en/user_manual/groups/settings/permissions).
 

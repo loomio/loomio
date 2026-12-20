@@ -10,7 +10,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
@@ -24,7 +24,7 @@ generated:
   voting-method: 2b86ae818b005926
   example-title-details-and-tags: 13cf504714baf1a5
   response-options: 508ba4957f2a5ffb
-  duration-and-settings: 244efaa2f509f9e8
+  duration-and-settings: 4f36fe7de743726a
   manage-the-template-list: a425a69c57966b01
   who-can-manage-templates: c13b795093d134d9
 title: Afstemningsskabeloner
@@ -32,9 +32,11 @@ title_source: 114cca246e357304
 title_generated: f5378f565b00696f
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
+needs_review:
+  duration-and-settings: use "kvorum" instead of "quorum" for "quorum"
 ---
 
 <!-- translation-section: introduction -->
@@ -132,7 +134,9 @@ Definer mulighederne, så deltagerne kan skelne dem fra hinanden uden at gætte.
 
 Angiv en standardvarighed, der passer til de fleste anvendelser af skabelonen. Forfatteren kan ændre sluttidspunktet for den enkelte afstemning.
 
-Andre standardindstillinger styrer resultaternes synlighed, anonym afstemning, [vægtet afstemning](../weighted_voting/), krav om stemmebegrundelser, påmindelser, kvorum og adfærd for den enkelte afstemningsmetode. Se [Indstillinger for forslag og afstemninger](../settings/) for flere oplysninger.
+Brug **Hvem kan stemme?** til at vælge, hvilken målgruppe der er forhåndsvalgt i [Administrer vælgere](../manage_voters/), når nogen starter en afstemning fra denne skabelon: **Alle i gruppen**, **Delegerede** eller **Kun udvalgte personer**.
+
+Andre standardindstillinger styrer resultaternes synlighed, anonym afstemning, [vægtet afstemning](../weighted_voting/), krav om stemmebegrundelser, påmindelser, [kvorum](../quorum/), [krav til stemmeandel](../vote_share_requirements/) og adfærd for den enkelte afstemningsmetode. Se [Indstillinger for forslag og afstemninger](../settings/) for flere oplysninger.
 
 <!-- translation-section: manage-the-template-list -->
 

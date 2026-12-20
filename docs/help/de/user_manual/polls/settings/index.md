@@ -1,18 +1,18 @@
 ---
 title: Einstellungen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -26,16 +26,16 @@ sections:
   delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: c9cb72fec8cea6aa
+  who-can-vote: ed1f0dd8bef42c67
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
 generated:
   introduction: d19c704e7908b1e7
   setting-up-a-proposal-or-poll: 5d0a4490518b7ba9
-  proposal-and-poll-templates: fa81b62d286daddf
+  proposal-and-poll-templates: d9ad89c4720b035f
   add-content: de8fb8c5c1fb1638
   voting-options: 9fb73d344e5d337c
-  edit-voting-options: b77b34f766c2c87d
-  opening-time: fba311e281d66c67
+  edit-voting-options: 5e47acdbf6ac59c5
+  opening-time: f515d22aa80412c5
   more-settings: 80f8b6e443610caf
   reminder: bb9535cc27e10e22
   anonymous-voting: c7df3b32716078d9
@@ -49,7 +49,7 @@ generated:
   delete: c331184369ac733c
   save-bookmark: e5fe80c710dcb4bb
   save-as-template: ae58e0c0f69a622b
-  who-can-vote: a348ad8e82761b45
+  who-can-vote: 4b55e2be144aec08
   editing-settings-before-voting-opens: 230ef5d0fb08da39
 title_source: 74a883a037bc227f
 title_generated: f5750a5d7231e1f7
@@ -71,7 +71,7 @@ Lege fest, wie ein Vorschlag oder eine Abstimmung funktioniert, wer abstimmen da
 
 Wähle die Vorlage für den Vorschlag oder die Abstimmung aus, die du verwenden möchtest.
 
-![Das Vorschlagsformular mit Titel und Details, Abstimmungsoptionen, Dauer, der Auswahl der Abstimmenden und dem eingeklappten Bereich „Weitere Einstellungen“](proposal_new.png)
+![Das Vorschlagsformular mit Titel und Details, Abstimmungsoptionen, Dauer und dem eingeklappten Bereich „Weitere Einstellungen“](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Wähle das Stiftsymbol neben einer Abstimmungsoption, um sie zu bearbeiten:
 - **Symbol:** Ein Symbol für die Option, etwa Daumen hoch, Daumen runter, Enthaltung oder Veto.
 - **Bedeutung:** Ein Satz, der erklärt, was die Auswahl dieser Option bedeutet.
 - **Aufforderung zur Begründung:** Eine Frage, die Abstimmende auffordert, ihre Wahl zu erklären.
+- **Stimmenanteilsanforderung** und **Von abgegebenen Stimmen ausschließen:** Bei Vorschlägen verfügbar, um Schwellenwerte für Annahme oder Ablehnung festzulegen oder eine Option wie **Enthaltung** von den abgegebenen Stimmen auszuschließen. Siehe [Stimmenanteilsanforderungen](/en/user_manual/polls/vote_share_requirements/).
 
 ![Das Dialogfeld „Abstimmungsoption bearbeiten“ mit Optionsname, Symbol, Bedeutung und Aufforderung zur Begründung](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Wähle das Stiftsymbol neben einer Abstimmungsoption, um sie zu bearbeiten:
 
 Standardmäßig beginnt die Abstimmung sofort, wenn du sie startest. Wenn du einen späteren Beginn planen möchtest, entferne das Häkchen bei **Die Abstimmung beginnt sofort.** und wähle ein Startdatum und eine Startzeit.
 
-So kannst du vor Beginn der Abstimmung Zeit für eine Diskussion einplanen oder Abstimmungen vorbereiten und Abstimmende im Voraus hinzufügen. Teilnehmende können eine geplante Abstimmung vor ihrem Beginn sehen, aber erst ab der Startzeit abstimmen. Abstimmende werden benachrichtigt, wenn die Abstimmung beginnt, statt beim Hinzufügen.
+So kannst du vor Beginn der Abstimmung Zeit für eine Diskussion einplanen oder Abstimmungen vorbereiten und Abstimmende im Voraus hinzufügen. Teilnehmende können eine geplante Abstimmung vor ihrem Beginn sehen, aber erst ab der Startzeit abstimmen. Unter [Abstimmende verwalten](/en/user_manual/polls/manage_voters) kannst du festlegen, ob Abstimmende benachrichtigt werden, wenn die Abstimmung beginnt.
 
 Um eine geplante Abstimmung vorzeitig zu starten, wähle **Abstimmung bearbeiten**, setze das Häkchen bei **Die Abstimmung beginnt sofort.** und speichere die Änderung.
 
-- **Abstimmende benachrichtigen, wenn die Abstimmung beginnt:** Standardmäßig aktiviert, damit alle Abstimmenden beim Beginn der Abstimmung eine Benachrichtigung erhalten. Entferne das Häkchen, um die Abstimmung ohne Benachrichtigungen zu starten.
 - **Enddatum und Endzeit:** Wähle, wann die Abstimmung endet. Gib den Teilnehmenden genügend Zeit zum Abstimmen. Plane beispielsweise das Ende vor einem Treffen oder vermeide ein Ende am Wochenende, damit Erinnerungen zu einem sinnvollen Zeitpunkt ankommen. Solange die Abstimmung läuft, kannst du sie vorzeitig beenden oder die Endzeit nach hinten verschieben.
 
 <!-- translation-section: who-can-vote -->
 
 ### Wer darf abstimmen?
 
-Wähle aus, wer an der Abstimmung teilnehmen darf:
+Nachdem du eine Abstimmung gestartet oder geplant hast, öffnet sich automatisch **Abstimmende verwalten**, damit du Stimmen vergeben und Abstimmende optional benachrichtigen kannst. Das Empfängerfeld ist mit der standardmäßigen Gruppe der Abstimmenden aus der Vorlage vorausgefüllt – **Alle in der Gruppe** (oder **Jeder in der Diskussion** in einem direkten Thread), **Delegierte** oder leer für **Nur ausgewählte Personen**.
 
-- **Jeder in der Gruppe** (oder **Jeder im Thread**): Alle mit Zugriff auf die Abstimmung dürfen abstimmen, auch Personen, die später hinzukommen.
-- **Nur für ausgewählte Personen:** Nur die Personen, die du hinzufügst, dürfen abstimmen. Verwende diese Einstellung, wenn nur bestimmte Mitglieder abstimmen sollen, etwa ein Vorstand oder ein Ausschuss.
-
-Nachdem du eine Abstimmung mit der Einstellung **Nur für ausgewählte Personen** gestartet hast, öffnet sich **Abstimmende verwalten**, damit du Abstimmende hinzufügen kannst. Du kannst später Abstimmende hinzufügen oder entfernen. Siehe [Abstimmende verwalten](/en/user_manual/polls/manage_voters).
+Du kannst vor dem Einladen anpassen, wer eine Stimme erhält, festlegen, ob neue Gruppen- oder Thread-Mitglieder automatisch eine Stimme erhalten, wenn du deine eigene Gruppe oder deinen eigenen Thread einlädst, und später Abstimmende hinzufügen oder entfernen. Siehe [Abstimmende verwalten](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

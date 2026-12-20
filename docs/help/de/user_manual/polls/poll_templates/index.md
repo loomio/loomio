@@ -1,10 +1,10 @@
 ---
 title: Umfragevorlagen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: ae03bf8a8c3cc448
   example-title-details-and-tags: 7054bc26fb5b2e04
   response-options: 209e0cd124b7d4dd
-  duration-and-settings: 3762a3842743eb5b
+  duration-and-settings: b3b60eaedd55ad87
   manage-the-template-list: 7fd6bc44424f441b
   save-a-poll-as-a-template: fd694ff828586246
   start-a-new-template: 28d2fe1f4d0c18a5
@@ -134,7 +134,9 @@ Definiere Optionen so, dass Teilnehmende sie unterscheiden können, ohne raten z
 
 Lege eine voreingestellte Dauer fest, die für die meisten Verwendungen der Vorlage geeignet ist. Die erstellende Person kann den Schlusszeitpunkt für eine einzelne Abstimmung ändern.
 
-Weitere Voreinstellungen steuern die Sichtbarkeit der Ergebnisse, die anonyme Stimmabgabe, die [gewichtete Abstimmung](../weighted_voting/), Anforderungen an die Begründung einer Stimme, Erinnerungen, das Quorum und das Verhalten der jeweiligen Abstimmungsart. Einzelheiten findest du unter [Einstellungen für Vorschläge und Abstimmungen](../settings/).
+Wähle unter **Wer darf wählen?**, welcher Personenkreis unter [Abstimmende verwalten](../manage_voters/) vorausgewählt ist, wenn jemand eine Abstimmung aus dieser Vorlage startet: **Alle in der Gruppe**, **Delegierte** oder **Nur ausgewählte Personen**.
+
+Weitere Voreinstellungen steuern die Sichtbarkeit der Ergebnisse, die anonyme Stimmabgabe, die [gewichtete Abstimmung](../weighted_voting/), Anforderungen an die Begründung einer Stimme, Erinnerungen, das [Quorum](../quorum/), [Anforderungen an den Stimmenanteil](../vote_share_requirements/) und das Verhalten der jeweiligen Abstimmungsart. Einzelheiten findest du unter [Einstellungen für Vorschläge und Abstimmungen](../settings/).
 
 <!-- translation-section: manage-the-template-list -->
 

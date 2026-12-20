@@ -1,26 +1,26 @@
 ---
 title: Funções e permissões
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 sections:
   introduction: 9b0d2d0cf0c8f5c8
   group-admin: a688a5dd6895966c
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  group-permissions: 5eacb8eb702f10d8
+  changing-roles: a1fff77354081569
 generated:
   introduction: 8463175e575c7db0
   group-admin: 2e11e772cede5e3b
   moderator: 99c8b85c206b7541
   member: 443fac6c32b3c514
   comparing-roles: 032fdbea88352883
-  group-permissions: aad73740bf3a0930
-  changing-roles: fdaeec7bd728317a
+  group-permissions: f74bbf8f1cb08245
+  changing-roles: d97594b9d42c4327
 title_source: 17060310ffb1e91b
 title_generated: 109b33f75ba86155
 ---
@@ -82,7 +82,7 @@ Use **Quem pode convidar membros e aprovar pedidos** para escolher se convites e
 Outras permissões definem se os membros podem:
 
 - Convidar convidados
-- Enviar anúncios
+- Notificar todos no grupo sobre uma conversa ou ao usar `@mentioning` no grupo (autores de enquetes sempre podem convidar e notificar eleitores nas enquetes que iniciam)
 - Criar subgrupos
 - Iniciar e gerenciar discussões
 - Criar e gerenciar tags
@@ -98,6 +98,6 @@ A configuração **Os administradores podem editar os comentários dos membros**
 
 ## Alterar a função de um membro
 
-Para alterar a função de alguém, abra a aba **Membros** na página do grupo, abra o menu de ações ao lado do nome da pessoa e escolha **Admin**, **Moderador** ou **Membro** em **Função**.
+Para alterar a função de alguém, abra a aba **Membros** na página do grupo, selecione um ou mais membros clicando em seus avatares e escolha **Função → Admin**, **Moderador** ou **Membro**. Um grupo deve manter pelo menos um admin.
 
-Os admins e os moderadores também podem abrir seu próprio menu de ações para passar para uma função inferior. Em um subgrupo que não seja secreto, um admin do grupo principal que entrar no subgrupo pode abrir seu próprio menu de ações e selecionar **Admin** para se tornar admin do subgrupo.
+Os admins e os moderadores também podem selecionar seu próprio avatar e abrir **Função** para passar para uma função inferior. Em um subgrupo que não seja secreto, um admin do grupo principal que entrar no subgrupo pode selecionar seu próprio avatar e escolher **Função → Admin** para se tornar admin do subgrupo.

@@ -1,7 +1,9 @@
 class Api::V1::MembershipsController < Api::V1::RestfulController
   rescue_from(ActionController::BadRequest) { |e| respond_with_standard_error e, 400 }
   load_resource only: [:set_volume]
-  before_action :require_current_user, only: [ :notification_history, :people ]
+  before_action :require_current_user, only: [
+    :notification_history, :people, :resend, :set_role, :set_title, :set_delegate, :revoke, :add_to_subgroup
+  ]
 
   def index
     model
@@ -91,8 +93,13 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
   end
 
   def resend
-    service.resend membership: load_resource, actor: current_user
-    respond_with_resource
+    if batch_request?
+      result = service.resend_batch(selection: membership_selection, actor: current_user)
+      respond_with_batch(result)
+    else
+      service.resend membership: load_resource, actor: current_user
+      respond_with_resource
+    end
   end
 
   def notification_history
@@ -125,8 +132,52 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
   end
 
   def set_role
-    service.set_role(membership: load_resource, role: params.require(:role), actor: current_user)
-    respond_with_resource
+    if batch_request?
+      result = service.set_role_batch(
+        selection: membership_selection,
+        role: params[:role],
+        roles: params[:roles],
+        actor: current_user
+      )
+      respond_with_batch(result)
+    else
+      service.set_role(membership: load_resource, role: params.require(:role), actor: current_user)
+      respond_with_resource
+    end
+  end
+
+  def set_title
+    result = service.set_title_batch(
+      selection: membership_selection,
+      title: params[:title],
+      titles: params[:titles],
+      actor: current_user
+    )
+    respond_with_batch(result)
+  end
+
+  def set_delegate
+    result = service.set_delegate_batch(
+      selection: membership_selection,
+      delegate: params[:delegate],
+      delegates: params[:delegates],
+      actor: current_user
+    )
+    respond_with_batch(result)
+  end
+
+  def revoke
+    result = service.revoke_batch(selection: membership_selection, actor: current_user)
+    respond_with_batch(result)
+  end
+
+  def add_to_subgroup
+    result = service.add_to_subgroup_batch(
+      selection: membership_selection,
+      subgroup_id: params.require(:subgroup_id),
+      actor: current_user
+    )
+    respond_with_batch(result)
   end
 
   def make_admin
@@ -251,5 +302,25 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
 
   def accessible_records
     MembershipQuery.visible_to(user: current_user)
+  end
+
+  def batch_request?
+    params[:id].blank?
+  end
+
+  def membership_selection
+    MembershipSelection.from_params(params, actor: current_user)
+  end
+
+  def respond_with_batch(result)
+    memberships = Array(result[:memberships])
+    meta = result[:meta] || {}
+    if memberships.any?
+      meta.except(:root).each { |key, value| add_meta(key, value) }
+      self.collection = memberships
+      respond_with_collection(scope: index_scope)
+    else
+      render json: { memberships: [], meta: meta }
+    end
   end
 end

@@ -158,6 +158,15 @@ pt_BR:
     invitation_rate_limit_reached_contact_support: Limite de convites atingido. Entre em contato com o suporte.
     subscription_thread_limit_reached: Esta organização atingiu o limite de tópicos. Atualize seu plano para continuar usando o Loomio.
     attachments_admin_only: Só admins da conversa e do grupo podem adicionar anexos a esta conversa
+    lock_thread_open_polls: Encerre as enquetes abertas antes de bloquear uma conversa
+    pin_locked_thread: Desbloqueie uma conversa antes de fixá-la
+    pin_direct_thread: Conversas diretas não podem ser fixadas
+    remind_inactive_poll: Lembretes só podem ser enviados para enquetes abertas
+    remind_anonymous_uncast: Não é possível enviar lembretes para quem não votou em enquetes anônimas
+    remind_invalid_audience: Selecione um público válido para o lembrete
+    cannot_remove_last_admin: Um grupo deve manter pelo menos um admin
+    add_to_subgroup_invalid_group: Os membros selecionados devem pertencer ao grupo principal
+    add_to_subgroup_pending_member: Convites pendentes não podem ser adicionados a um subgrupo antes de serem aceitos
   group:
     error:
       handle_must_begin_with_parent_handle: Deve começar com %{parent_handle}-

@@ -44,6 +44,13 @@ ru:
     task_placeholder: Добавьте пункт ({'@'}упоминание для назначения, ГГГГ-ММ-ДД для напоминания)
     set_reminder: Задать напоминание
     reminder_date_tooltip: В этот день всем назначенным участникам будет отправлено напоминание
+    from_my_posts: Из моих публикаций
+    assigned_or_from_my_posts: Назначенные или из моих публикаций
+    scope_hint_assigned: Показаны пункты чек-листа, где вас {'@'}упомянули. Откройте вкладку «Чек-листы» группы, чтобы увидеть все пункты этой группы.
+    scope_hint_from_my_posts: Показаны пункты чек-листа из созданных вами публикаций. Откройте вкладку «Чек-листы» группы, чтобы увидеть все пункты этой группы.
+    scope_hint_all: Показаны пункты чек-листа, где вас {'@'}упомянули, или пункты из созданных вами публикаций. Откройте вкладку «Чек-листы» группы, чтобы увидеть все пункты этой группы.
+    no_tasks_from_my_posts: Нет пунктов чек-листа в созданных вами публикациях
+    no_tasks_assigned_or_from_my_posts: Нет пунктов чек-листа, назначенных вам или в созданных вами публикациях
   templates:
     template_gallery: Галерея шаблонов
     title_template: "%{title} Шаблон"
@@ -366,7 +373,9 @@ ru:
       export_json: Экспорт в формате JSON
       import_json: Импортировать json
       save_as_template: Сохранить как шаблон
+      undo: Отменить
       dismiss: Отклонить
+      select: Выбрать
     formatting_help:
       label: Форматирование
       title: Узнайте, как использовать Markdown для форматирования текста.
@@ -1529,7 +1538,6 @@ ru:
     parent_group_members_can_see_private_threads: Участники родительской группы могут видеть закрытые ветки
     parent_group_members_can_see_private_threads_help: Разрешить участникам группы %{parent} просматривать ветки и опросы в этой группе, но не участвовать в них
     members_can_announce: Участники могут уведомлять всех в группе
-    members_can_announce_help: Разрешить участникам уведомлять всех в группе о теме или опросе
     members_can_add_members: Участники могут приглашать участников
     members_can_add_members_help: Разрешить участникам приглашать людей присоединиться к этой группе
     members_can_add_guests: Участники могут приглашать гостей
@@ -1589,6 +1597,7 @@ ru:
     role_option_members: Все участники
     role_option_moderators: Модераторы и администраторы группы
     role_option_admins: Только администраторы группы
+    members_can_announce_help: Разрешить участникам уведомлять всех в группе о ветке или через @упоминание группы
   group_export_modal:
     title: Экспортировать данные группы
     body: <p>Вы можете загрузить копию данных вашей группы в любое время. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Узнать больше.</a></p><p> Это займет несколько минут, в зависимости от размера вашей группы. Когда он будет готов, вы получите электронное письмо со ссылкой для загрузки файла.</p>
@@ -1845,6 +1854,8 @@ ru:
     replies_count: "%{count} ответов"
     unread_count: "%{count} непрочитано"
     items_count: "%{count} товаров"
+    active_polls: 1 открытый опрос | %{count} открытых опросов
+    muted: Без звука
   dashboard_page:
     polls_to_vote_on: Опросы для голосования
     no_polls_to_vote_on: Нет опросов, в которых нужно голосовать
@@ -2117,6 +2128,27 @@ ru:
     name_lte_assigned_vote_weight: "%{name} не должен превышать %{percent}% общего назначенного веса голосов"
     name_gte_weighted_votes_cast: "%{name} необходимо набрать не менее %{percent}% поданных голосов с учётом веса"
     name_lte_weighted_votes_cast: "%{name} не должен превышать %{percent}% поданных голосов с учётом веса"
+    more_than: Более
+    less_than: Менее
+    must_be_less_than_100: Должно быть меньше 100%
+    must_be_greater_than_0: Должно быть больше 0%
+    exclude_from_votes_cast: Исключить из поданных голосов
+    exclude_from_votes_cast_hint: Учитывается в кворуме, но исключается из «% поданных голосов»
+    exclude_from_vote_weight_cast_hint: Учитывается в кворуме, но исключается из «% поданного веса голосов»
+    excluded_from_votes_cast: Исключено из поданных голосов
+    requirement_excluding: "%{requirement} (исключая %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} требуется более %{percent}% допустимого веса голосов"
+    name_lt_eligible_vote_weight: "%{name} должен получить менее %{percent}% допустимого веса голосов"
+    name_gt_vote_weight_cast: "%{name} требуется более %{percent}% поданного веса голосов"
+    name_lt_vote_weight_cast: "%{name} должен получить менее %{percent}% поданного веса голосов"
+    gt_score_percent: Требуется более %{percent}% поданных голосов
+    gt_voter_percent: Требуется более %{percent}% голосующих с правом голоса
+    lt_score_percent: Должен получить менее %{percent}% поданных голосов
+    lt_voter_percent: Должен получить менее %{percent}% голосующих с правом голоса
+    name_gt_score_percent: "%{name} требуется более %{percent}% поданных голосов"
+    name_gt_voter_percent: "%{name} требуется более %{percent}% голосующих с правом голоса"
+    name_lt_score_percent: "%{name} должен получить менее %{percent}% поданных голосов"
+    name_lt_voter_percent: "%{name} должен получить менее %{percent}% голосующих с правом голоса"
   poll_common:
     write_your_response: Напишите ваш ответ
     rank_at_least_one_candidate: Включите в ранжирование хотя бы одного кандидата
@@ -2366,6 +2398,7 @@ ru:
     legacy_vote_reasons_description: Причины голосов, поданных с использованием устаревшего формата анонимного голосования, отображаются в виде обычного текста
     anonymous_voting_participant_notice: Голосование анонимное. После отправки своего голоса вы не сможете его проверить или изменить. Результаты станут доступны только после завершения голосования.
     votes_have_different_weights: Голоса в этом опросе имеют разный вес, поэтому некоторые из них учитываются сильнее, чем другие.
+    no_voters_yet: В этот %{poll_type} пока не добавлены голосующие.
   poll_common_collapsed:
     by_who: по %{name}
   poll_common_calendar_invite:
@@ -2965,6 +2998,10 @@ ru:
     short_reason_can_be_helpful: Краткие аргументы в пользу голосования легче понять. Сборник кратких аргументов — отличный ресурс для принятия решения.
     shuffle_options: Параметры перемешивания
     selected_people_only: Только для избранных
+    voter_audience_group: Все в группе
+    voter_audience_delegates: Делегаты
+    voter_audience_none: Только выбранные люди
+    voter_audience_hint: Выбрано по умолчанию в «Управлении голосующими» при создании опроса из этого шаблона
   poll_common_form:
     quorum: Кворум
     participation_quorum: Кворум участия
@@ -3123,7 +3160,11 @@ ru:
     quorum_more_than: Более
     quorum_vote_weight_placeholder_gt: Процент доступного веса голосов (0–99)
     quorum_voters_placeholder_gt: Процент голосующих с правом голоса (0–99)
-    anonymous_weighted_voting_note: При анонимном голосовании в результатах показаны только взвешенные итоги, а веса голосов фиксируются после начала голосования. Уникальные или большие веса всё равно могут раскрыть, как проголосовали некоторые люди.
+    issue_votes_to_new_group_members: Также выдавать голоса тем, кто присоединится к этой группе позже
+    issue_votes_to_new_thread_members: Также выдавать голоса тем, кто присоединится к этой ветке позже
+    new_group_members_receive_votes: Новые участники группы автоматически получают голос
+    new_thread_members_receive_votes: Новые участники ветки автоматически получают голос
+    no_delegates_in_group_hint: В этом шаблоне по умолчанию выбраны делегаты, но среди участников этой группы пока никто не отмечен как делегат.
   poll_receipts_page:
     participation_status_requires_min_votes: Здесь показано, кто имел право голоса. Сведения о том, проголосовал ли каждый участник, отображаются только после того, как проголосуют не менее %{count} человек.
     see_votes_if_quorum_reached: Если голосование закрыто и кворум достигнут, вы увидите, кто отдал свой голос.
@@ -3629,3 +3670,120 @@ ru:
     back: Назад
     notify: Уведомить
     link_to: Ссылка на
+  batch_topics:
+    select_thread: Выбрать ветку
+    selected_count: 'Выбрано: %{count}'
+    select_all_on_page: Выбрать все на странице
+    clear_selection: Снять выбор
+    page_selected_notice: Выбраны все ветки на этой странице (%{page_count}).
+    select_all_matching: Выбрать все %{total} %{scope}
+    all_matching_selected_notice: Выбраны все %{count} %{scope}.
+    threads_in_group: веток в %{name}
+    matching_threads_in_group: подходящих веток в %{name}
+    matching_threads: подходящих веток
+    direct_threads: личных веток
+    mark_as_read: Отметить прочитанными
+    mark_as_unread: Отметить непрочитанными
+    pin: Закрепить
+    unpin: Открепить
+    lock: Заблокировать
+    unlock: Разблокировать
+    tags: Теги
+    move: Переместить
+    delete: Удалить
+    apply: Применить
+    add_tags: Добавить теги
+    remove_tags: Удалить теги
+    tags_title: 'Обновить теги (веток: %{count})'
+    tags_scope_hint: Изменения затронут %{count} %{scope}
+    move_title: Переместить ветки (%{count})
+    move_scope_hint: Перемещение %{count} %{scope}
+    move_private_to_public_warning: Приватные ветки (%{count}) станут публичными в %{group_name}
+    move_direct_anonymous_warning: Выбранные ветки (%{count}) содержат анонимные опросы и не могут стать личными ветками
+    delete_title: Удалить ветки (%{count})
+    delete_confirm_with_days: Удалить выбранные ветки (%{count})? Они будут окончательно удалены через %{days} дн.
+    delete_confirm_reversible: Удалить выбранные ветки (%{count})? Это действие можно отменить
+    confirm_action_title: Применить к веткам (%{count})
+    confirm_action_body: Применить «%{action}» для %{count} %{scope}?
+    queued: Обновление веток в фоне (%{count})
+    dismissed: Отмечены прочитанными (%{count})
+    recalled: Отмечены непрочитанными (%{count})
+    pinned: 'Закреплено веток: %{count}'
+    unpinned: 'Откреплено веток: %{count}'
+    locked: 'Заблокировано веток: %{count}'
+    unlocked: 'Разблокировано веток: %{count}'
+    tags_updated: 'Обновлены теги для веток: %{count}'
+    moved: 'Перемещено веток: %{count}'
+    discarded: 'Удалено веток: %{count}'
+    undiscarded: 'Восстановлено веток: %{count}'
+    undone: Действие отменено
+    completed: 'Обновлено веток: %{count}'
+  batch_polls:
+    select_poll: Выбрать опрос
+    page_selected_notice: Выбраны все опросы на этой странице (%{page_count}).
+    select_all_matching: Выбрать все %{scope} (%{total})
+    all_matching_selected_notice: Выбраны все %{scope} (%{count}).
+    polls_in_group: опросы в %{name}
+    matching_polls_in_group: подходящие опросы в %{name}
+    matching_polls: подходящие опросы
+    remind: Напомнить
+    close: Закрыть
+    delete: Удалить
+    remind_title: 'Отправить напоминание (опросов: %{count})'
+    remind_scope_hint: 'Отправка напоминания: %{scope} (%{count})'
+    remind_who: Кому отправить напоминание?
+    remind_uncast_label: Тем, кто не проголосовал
+    remind_uncast_with_count: Тем, кто не проголосовал (%{count})
+    remind_all_label: Всем приглашённым проголосовать
+    remind_all_with_count: Всем приглашённым проголосовать (%{count})
+    remind_anonymous_uncast_disabled: Выбраны анонимные опросы, поэтому напоминание можно отправить только всем приглашённым проголосовать
+    remind_inactive_warning: Некоторые выбранные опросы (%{count}) закрыты или ещё не открыты — для них нельзя отправить напоминание
+    remind_no_recipients: Для этих опросов нет получателей в выбранной аудитории
+    remind_preview_error: Не удалось загрузить данные напоминания
+    remind_submit: Отправить напоминание
+    reminded: 'Напоминания отправлены %{users} участникам (опросов: %{count})'
+    close_title: Закрыть опросы (%{count})
+    close_confirm: Вы уверены, что хотите закрыть выбранные опросы (%{count})? Закрытие завершит приём голосов, и это действие нельзя отменить
+    closed: 'Закрыто опросов: %{count}'
+    delete_title: Удалить опросы (%{count})
+    delete_confirm: Вы уверены, что хотите удалить выбранные опросы (%{count})? Это действие можно отменить
+    discarded: 'Удалено опросов: %{count}'
+    undiscarded: 'Восстановлено опросов: %{count}'
+  batch_members:
+    select_member: Выбрать участника
+    page_selected_notice: Выбраны все %{page_count} участников на этой странице.
+    select_all_matching: Выбрать всех %{total} %{scope}
+    all_matching_selected_notice: Выбраны все %{count} %{scope}.
+    members_in_group: участников в %{name}
+    matching_members_in_group: подходящих участников в %{name}
+    resend: Отправить снова
+    role: Роль
+    delegate: Делегат
+    make_delegate: Назначить делегатом
+    remove_delegate: Снять роль делегата
+    add_to_subgroup: Добавить в подгруппу
+    set_title: Задать должность
+    set_name: Задать имя
+    history: История
+    remove: Удалить
+    resend_title: Повторно отправить 1 приглашение | Повторно отправить %{count} приглашений
+    resend_confirm: Отправить письмо с приглашением повторно 1 человеку? | Отправить письмо с приглашением повторно %{count} людям?
+    resent: Повторно отправлено 1 приглашение | Повторно отправлено %{count} приглашений
+    role_updated: Роль обновлена для 1 участника | Роль обновлена для %{count} участников
+    title_modal_title: Задать должность для 1 участника | Задать должность для %{count} участников
+    title_scope_hint: Должность будет задана для всех %{count} %{scope}
+    title_clear_hint: Оставьте пустым, чтобы очистить текущие должности
+    title_updated: Должность обновлена для 1 участника | Должность обновлена для %{count} участников
+    delegate_added: 1 участник назначен делегатом | %{count} участников назначены делегатами
+    delegate_removed: Роль делегата снята с 1 участника | Роль делегата снята с %{count} участников
+    remove_title: Удалить 1 участника | Удалить %{count} участников
+    remove_confirm_group: Вы уверены, что хотите удалить 1 участника из %{group}? Он также будет удалён из всех подгрупп. | Вы уверены, что хотите удалить %{count} участников из %{group}? Они также будут удалены из всех подгрупп.
+    remove_confirm_subgroup: Вы уверены, что хотите удалить 1 участника из %{group}? Он останется в родительской группе. | Вы уверены, что хотите удалить %{count} участников из %{group}? Они останутся в родительской группе.
+    removed: Удалён 1 участник | Удалено %{count} участников
+    subgroup_title: Добавить 1 участника в подгруппу | Добавить %{count} участников в подгруппу
+    subgroup_scope_hint: Это добавит всех %{count} %{scope} в выбранную подгруппу
+    subgroup_select_label: Выберите подгруппу
+    subgroup_submit: Добавить в подгруппу
+    added_to_subgroup: Добавлен 1 участник в %{subgroup} | Добавлено %{count} участников в %{subgroup}
+    added_to_subgroup_some_existing: Добавлено %{added} в %{subgroup} (%{existing} уже участники)
+    all_already_in_subgroup: Все выбранные участники уже в %{subgroup}

@@ -135,7 +135,7 @@ majority:
       meaning_i18n: poll_templates.majority.yes_meaning
       prompt_i18n: poll_templates.majority.yes_prompt
       color: '#70C9F8'
-      test_operator: gte
+      test_operator: gt
       test_percent: 50
       test_against: score_percent
     - key: 'no'

@@ -1,9 +1,9 @@
 ---
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -11,15 +11,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: b384699ef1535f86
-  removing-members: 428324bb1275fce8
+  introduction: 204f47b6cdb4e304
+  removing-members: d39ffa3c68d6f746
   leaving-group: 3b521a417e144434
-  set-title: 4cb5cab74ac8b05a
+  set-title: 953acd77055cc983
   member-email-addresses: 50654a13513386df
   send-invitations-via-email: b6f3602875294fb3
   invite-many-at-once: 276856b1ceabd386
@@ -27,18 +27,18 @@ generated:
   share-a-link-to-your-group: 3303c558fe0e45a4
   request-to-join-group: 61a0b5d721010d8c
   review-membership-requests: d06e0520df2974c5
-  managing-invitations: 74dce6ca2df3e76f
-  invitation-notification-history: 16601f3b9ace8451
-  re-send-invitations: 577f39303ee7dccc
-  cancelling-invitations: db11b990d70fa301
+  managing-invitations: c51e486b0e2df8c9
+  invitation-notification-history: b9cfc6cc79b6715a
+  re-send-invitations: e455739383f66c5f
+  cancelling-invitations: b66220d1a6caee06
 title: Dalībnieki
 title_source: 1044a4c056d0d685
 title_generated: ff093d401dc76da3
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,11 +47,13 @@ translated:
 
 Grupas lapas cilnē **Dalībnieki** vari skatīt un meklēt dalībnieku sarakstu, uzaicināt jaunus cilvēkus, pārskatīt pievienošanās pieprasījumus un pārvaldīt dalību.
 
-- **[Lomas un atļaujas](/en/user_manual/groups/settings/permissions):** Piešķir lomu **Administrators**, **Moderators** vai **Dalībnieks** personas darbību izvēlnē un salīdzini, ko katra loma var darīt.
+- **[Lomas un atļaujas](/en/user_manual/groups/settings/permissions):** Cilnē **Dalībnieki** atlasi vienu vai vairākus dalībniekus un izmanto **Loma**, lai piešķirtu **Administrators**, **Moderators** vai **Dalībnieks**, un salīdzini, ko katra loma var darīt.
 - **[Deleģētie balsotāji](/en/user_manual/groups/delegated_voters):** Atzīmē dalībniekus kā delegātus, lai viņus varētu uzaicināt kā balsošanas auditoriju.
 - **[Svērtā balsošana](/en/user_manual/polls/weighted_voting):** Izmanto **Rediģēt balsu svarus**, lai iestatītu noklusējuma balsu svarus dalībniekiem.
 
-![Dalībnieka darbību izvēlne All Hands Sailing Club dalībnieku lapā](member_management.png)
+Cilnē **Dalībnieki** atlasi personas avatāru, lai atvērtu izvēles rūtiņas un darbību rīkjoslu. Vari veikt darbības ar vienu personu, atlasīt vairākus cilvēkus vai paplašināt visas lapas atlasi uz visiem atbilstošajiem dalībniekiem pašreizējos filtros. Lomas, amata un delegāta izmaiņām apstiprinājuma joslā ir poga **Atsaukt**.
+
+![Dalībnieku atlases rīkjosla All Hands Sailing Club dalībnieku lapā](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,35 +122,35 @@ Katram pieprasījumam vari izvēlēties:
 
 ## Ielūgumu pārvaldība
 
-Atver filtra izvēlni cilnē **Dalībnieki** un izvēlies **Ielūgumi**, lai redzētu neapstiprinātos ielūgumus. Izmanto darbību izvēlni blakus ielūgumam, lai to pārvaldītu.
+Atver filtra izvēlni cilnē **Dalībnieki** un izvēlies **Ielūgumi**, lai redzētu neapstiprinātos ielūgumus. Atlasi vienu vai vairākus neapstiprinātos ielūgumus, noklikšķinot uz to avatāriem, lai tos pārvaldītu darbību rīkjoslā.
 
-![Neapstiprināta ielūguma darbību izvēlne ar piegādes vēstures, atkārtotas nosūtīšanas un atcelšanas iespējām](group_invite_actions.png)
+![Neapstiprināto ielūgumu rīkjosla ar atkārtotas nosūtīšanas, lomas, amata, vēstures un noņemšanas iespējām](group_invite_actions.png)
 
-Pirms uzaicinātā persona pieņem ielūgumu, vari arī padarīt viņu par grupas administratoru vai iestatīt viņas amatu (piemēram, "Sacīkšu vadītājs").
+Pirms uzaicinātā persona pieņem ielūgumu, vari arī piešķirt lomu vai iestatīt amatu (piemēram, "Sacīkšu vadītājs").
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Ielūgumu piegādes vēsture
 
-Ja kāds nesaņem ielūguma e-pastu, grupas administrators var pārbaudīt tā piegādes statusu. Cilnē **Dalībnieki** atver darbību izvēlni blakus personas vārdam un izvēlies **Ielūgumu piegādes vēsture**, lai redzētu, kad ielūgumi nosūtīti un vai reģistrētas piegādes problēmas.
+Ja kāds nesaņem ielūguma e-pastu, grupas administrators var pārbaudīt tā piegādes statusu. Cilnē **Dalībnieki** atlasi šīs personas avatāru un izvēlies **Vēsture**, lai redzētu, kad ielūgumi nosūtīti un vai reģistrētas piegādes problēmas.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Ielūgumu atkārtota nosūtīšana
 
-Ja kāds pazaudējis vai palaidis garām ielūguma e-pastu, cilnē **Dalībnieki** atver darbību izvēlni blakus personas vārdam un izvēlies **Nosūtīt ielūgumu atkārtoti**.
+Ja cilvēki pazaudējuši vai palaiduši garām ielūguma e-pastu, cilnē **Dalībnieki** atlasi vienu vai vairākus neapstiprinātos ielūgumus un izvēlies **Nosūtīt vēlreiz**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Ielūgumu atcelšana
 
-Ja ievadīji nepareizu e-pasta adresi vai vairs nevēlies kādu uzaicināt, cilnē **Dalībnieki** atver darbību izvēlni blakus attiecīgajam ielūgumam un izvēlies **Atcelt ielūgumu**.
+Ja ievadīji nepareizu e-pasta adresi vai vairs nevēlies kādu uzaicināt, cilnē **Dalībnieki** atlasi vienu vai vairākus neapstiprinātos ielūgumus un izvēlies **Noņemt**.
 
 <!-- translation-section: set-title -->
 
 ## Amata iestatīšana
 
-Dalībnieka amats parāda viņa lomu grupā vai organizāciju, kuru viņš pārstāv. Tu vai grupas administrators varat iestatīt vai mainīt tavu amatu, cilnē **Dalībnieki** blakus tavam vārdam esošajā darbību izvēlnē izvēloties **Iestatīt amatu**.
+Dalībnieka amats parāda viņa lomu grupā vai organizāciju, kuru viņš pārstāv. Cilnē **Dalībnieki** atlasi savu avatāru un izvēlies **Iestatīt amatu**, lai atjauninātu savu amatu. Grupas administratori var atlasīt vienu vai vairākus dalībniekus un izvēlēties **Iestatīt amatu**, lai iestatītu vai notīrītu amatus vairākiem cilvēkiem vienlaikus.
 
 ![Amata iestatīšanas logs ar dalībnieka amata nosaukumu grupā All Hands Sailing Club](member_set_title_modal.png)
 
@@ -170,7 +172,7 @@ Cilnē **Dalībnieki** vari arī meklēt dalībniekus pēc e-pasta adreses, lai 
 
 Grupas administratori var izņemt no grupas jebkuru dalībnieku. Moderatori, kuriem ir atļauja uzaicināt dalībniekus un apstiprināt pievienošanās pieprasījumus, var arī izņemt parastos dalībniekus un atcelt neapstiprinātos ielūgumus, taču tikai grupas administratori var izņemt grupas administratorus vai moderatorus.
 
-Lai kādu izņemtu, atver darbību izvēlni blakus viņa vārdam un izvēlies **Izņemt no grupas**.
+Lai izņemtu vienu vai vairākus cilvēkus, cilnē **Dalībnieki** atlasi viņu avatārus un izvēlies **Noņemt**. Pamatgrupā ar apakšgrupām vari arī atlasīt apstiprinātos dalībniekus un izvēlēties **Pievienot apakšgrupai**, lai pievienotu viņus apakšgrupai kopā.
 
 Izņemot no grupas:
 

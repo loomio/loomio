@@ -11,13 +11,13 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: e61dd99c32d53f96
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: b0e8ed1236441e9b
   thread-anatomy: 6901254f0647a80b
@@ -30,20 +30,20 @@ generated:
   seen-by: f3d4b5b2cf0411d5
   notified: e1e48fe3e7a0bc85
   thread-settings-and-display: eb80068e22fa772a
-  actions: 7abaa801777abcb5
+  actions: 7f82637b4e1a2b9b
   print: a91cfdf557bf20b4
   markdown: 508c610c77a4ff58
-  pin-or-unpin-a-thread: c1f8765d3bec5364
-  move-a-thread: ba124f3fecb49409
-  lock-or-unlock-a-thread: 24f2c04bcfde6a4c
-  delete-a-thread: 5d825df6c9f18ff6
+  pin-or-unpin-a-thread: e1dc67731e040fa7
+  move-a-thread: d7f325307cb26e92
+  lock-or-unlock-a-thread: 742dd7a7779ad1e5
+  delete-a-thread: fdf3fe1b154ca1b6
 title: Pavedienu lietošana
 title_source: 99e2d1eb313f35c4
 title_generated: 729471c57085c0c8
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Kopā**" for "**Total**"; check the interface label "**Piekrītu**" for "**Agree**"; check the interface label "**Piekrītu**" for "**Agree**"
@@ -178,7 +178,7 @@ Iestati maksimālo rakstzīmju skaitu vienā komentārā, lai atbildes būtu kod
 
 ## Darbības
 
-Labajā sānjoslā ir uzskaitītas darbības visam pavedienam. Dažas darbības parādās arī trīs punktu izvēlnē (**⋯**) blakus pavedienam grupas lapā.
+Labajā sānjoslā ir uzskaitītas darbības visam pavedienam. Vari arī veikt darbības ar vienu vai vairākiem pavedieniem jebkurā sarakstā **Pavedieni**, izvēloties pavediena autora attēlu (vai aptaujas ikonu), lai parādītu izvēles rūtiņas un masveida darbību rīkjoslu. Izvēloties visus pavedienus lapā, vari paplašināt atlasi uz visiem atbilstošajiem pavedieniem pašreizējos filtros, un lielākā daļa darbību apstiprinājuma ziņojumā piedāvā pogu **Atsaukt**.
 
 Redzamās darbības ir atkarīgas no tavām atļaujām. Grupas administratori var pārvaldīt pavedienus, un grupas iestatījumi var ļaut dalībniekiem izmantot dažas pārvaldības darbības. Skatīt [Grupas atļaujas](/en/user_manual/groups/settings/permissions).
 
@@ -264,15 +264,15 @@ Virsraksti un etiķetes izmanto tavu izvēlēto valodu. Dalībnieku saturs palie
 
 Piespraustie pavedieni paliek grupas lapas augšdaļā. Grupas bieži piesprauž iepazīšanās diskusijas, jaunumus un paziņojumus.
 
-Atver trīs punktu izvēlni (**⋯**) blakus pavedienam grupas lapā un izvēlies **Piespraust pavedienu**. Piespraustie pavedieni tiek sakārtoti pēc to piespraušanas laika. Lai mainītu to secību, atspraud un piespraud tos no jauna.
+Izvēlies vienu vai vairākus pavedienus grupas sarakstā **Pavedieni** un nospied **Piespraust** (vai atver pavedienu un izvēlies **Piespraust pavedienu**). Piespraustie pavedieni tiek sakārtoti pēc to piespraušanas laika. Lai mainītu to secību, atspraud un piespraud tos no jauna.
 
-Izvēlies **Atspraust pavedienu**, lai atgrieztu pavedienu parastajā aktivitātes secībā.
+Izvēlies **Atspraust**, lai atgrieztu pavedienu parastajā aktivitātes secībā.
 
 <!-- translation-section: move-a-thread -->
 
 ### Pavediena pārvietošana
 
-Izvēlies **Pārvietot pavedienu**, lai pārvietotu pavedienu uz citu grupu, apakšgrupu vai tiešo pavedienu. Tas kļūst redzams mērķa grupas dalībniekiem un ikvienam, kas tajā ir uzaicināts.
+Izvēlies **Pārvietot pavedienu** pavediena sānjoslā — vai izvēlies vienu vai vairākus pavedienus sarakstā **Pavedieni** un nospied **Pārvietot** —, lai pārvietotu pavedienus uz citu grupu, apakšgrupu vai tiešo pavedienu. Pārvietotie pavedieni kļūst redzami mērķa grupas dalībniekiem un ikvienam, kas tajos ir uzaicināts.
 
 Pirms pārvietošanas Loomio parāda, cik cilvēku zaudētu piekļuvi. Tu vari izvēlēties paturēt viņus kā viesus, nesūtot paziņojumus:
 
@@ -292,14 +292,14 @@ Lai pārvietotu atsevišķus vienumus, nevis visu pavedienu, skati [Vienumu pār
 
 Aizslēdz pavedienu, lai to arhivētu tādu, kāds tas ir. Aizslēgtā pavedienā neviens nevar publicēt, rediģēt vai ielūgt cilvēkus. Visām aktīvajām aptaujām jābūt slēgtām, pirms vari aizslēgt pavedienu.
 
-Izvēlies **Aizslēgt pavedienu** sadaļā **Darbības**. Aizslēgtie pavedieni tiek pārvietoti prom no atvērto diskusiju saraksta un saņem birku **Aizslēgts**.
+Izvēlies **Aizslēgt pavedienu** sadaļā **Darbības** vai izvēlies vienu vai vairākus pavedienus sarakstā **Pavedieni** un nospied **Bloķēt**. Aizslēgtie pavedieni tiek pārvietoti prom no atvērto diskusiju saraksta un saņem birku **Aizslēgti**.
 
-Lai atrastu aizslēgtu pavedienu, atver diskusiju filtru grupas lapā un izvēlies **Aizslēgts**. Atver pavedienu un izvēlies **Atslēgt pavedienu**, lai to atvērtu no jauna komentāriem un izmaiņām.
+Lai atrastu aizslēgtus pavedienus, atver diskusiju filtru grupas lapā un izvēlies **Aizslēgti**. Atver pavedienu un izvēlies **Atslēgt pavedienu**, vai izvēlies aizslēgtos pavedienus sarakstā un nospied **Atbloķēt**, lai tos atvērtu no jauna komentāriem un izmaiņām.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Pavediena dzēšana
 
-Pavediena dzēšana to noņem neatgriezeniski, un šo darbību nevar atsaukt. Tā vietā aizslēdz pavedienu, ja tas tev varētu būt nepieciešams vēlāk.
+Pavediena dzēšana noņem to no grupas. Tā vietā aizslēdz pavedienu, ja vēlies to saglabāt arhivētu uzziņai.
 
-Izvēlies **Dzēst pavedienu** un apstiprini.
+Izvēlies **Dzēst pavedienu** pavediena sānjoslā un apstiprini, vai izvēlies vienu vai vairākus pavedienus sarakstā **Pavedieni** un nospied **Dzēst**. Dzēšot no pavedienu saraksta, vari izvēlēties **Atsaukt** apstiprinājuma joslā, lai atjaunotu dzēstos pavedienus.

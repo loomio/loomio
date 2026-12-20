@@ -127,7 +127,7 @@ Set a maximum number of characters per comment to keep replies concise. Leave it
 
 ## Actions
 
-The right sidebar lists actions for the whole thread. Some actions also appear in the three-dot menu (**⋯**) beside a thread on the group page.
+The right sidebar lists actions for the whole thread. You can also act on one or more threads from any **Threads** list by selecting a thread's author avatar (or poll icon) to reveal checkboxes and the batch action toolbar. Selecting every thread on the page lets you extend the selection to all matching threads under the current filters, and most actions offer an **Undo** button in the confirmation message.
 
 The actions you see depend on your permissions. Group admins can manage threads, and group settings may allow members to use some management actions. See [Group permissions](/en/user_manual/groups/settings/permissions).
 
@@ -213,15 +213,15 @@ Headings and labels use your selected language. Participant content stays in its
 
 Pinned threads stay at the top of the group page. Groups often pin welcome discussions, news, and announcements.
 
-Open the three-dot menu (**⋯**) beside the thread on the group page and select **Pin thread**. Pinned threads are ordered by when they were pinned. To reorder them, unpin and pin them again.
+Select one or more threads from the group's **Threads** list and choose **Pin** (or open a thread and select **Pin thread**). Pinned threads are ordered by when they were pinned. To reorder them, unpin and pin them again.
 
-Select **Unpin thread** to return a thread to normal activity order.
+Select **Unpin** to return a thread to normal activity order.
 
 <!-- translation-section: move-a-thread -->
 
 ### Move a thread
 
-Select **Move thread** to move a thread to another group, a subgroup, or a direct thread. It becomes visible to members of the destination group and anyone invited to it.
+Select **Move thread** from a thread's sidebar—or select one or more threads on a **Threads** list and choose **Move**—to move threads to another group, a subgroup, or a direct thread. Moved threads become visible to members of the destination group and anyone invited to them.
 
 Before moving, Loomio shows how many people would lose access. You can choose to keep them as guests without sending notifications:
 
@@ -241,14 +241,14 @@ To move specific items rather than the whole thread, see [Moving items between t
 
 Lock a thread to archive it as-is. No one can post, edit, or invite people in a locked thread. All active polls must close before you can lock a thread.
 
-Select **Lock thread** under **Actions**. Locked threads move out of the open discussions list and carry a **Locked** tag.
+Select **Lock thread** under **Actions**, or select one or more threads on the **Threads** list and choose **Lock**. Locked threads move out of the open discussions list and carry a **Locked** tag.
 
-To find a locked thread, open the discussion filter on the group page and select **Locked**. Open the thread and select **Unlock thread** to reopen it for comments and changes.
+To find locked threads, open the discussion filter on the group page and select **Locked**. Open a thread and select **Unlock thread**, or select locked threads in the list and choose **Unlock**, to reopen them for comments and changes.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Delete a thread
 
-Deleting a thread removes it permanently and cannot be undone. Lock the thread instead if you might need it later.
+Deleting a thread removes it from the group. Lock the thread instead if you want to keep it archived for reference.
 
-Select **Delete thread** and confirm.
+Select **Delete thread** in the thread sidebar and confirm, or select one or more threads on the **Threads** list and choose **Delete**. When deleting from the thread list, you can select **Undo** in the confirmation banner to restore the deleted threads.

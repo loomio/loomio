@@ -44,6 +44,13 @@ fi:
     task_placeholder: Lisää kohta ({'@'}mainitse osoittaaksesi, VVVV-KK-PP muistutusta varten)
     set_reminder: Aseta muistutus
     reminder_date_tooltip: Tänä päivänä lähetetään muistutus kaikille nimetyille henkilöille
+    from_my_posts: Omista julkaisuistani
+    assigned_or_from_my_posts: Osoitetut tai omista julkaisuistani
+    scope_hint_assigned: Näyttää tarkistuslistan kohdat, joissa sinut on {'@'}mainittu. Avaa ryhmän Tarkistuslistat-välilehti nähdäksesi kaikki ryhmän kohdat.
+    scope_hint_from_my_posts: Näyttää tarkistuslistan kohdat luomissasi julkaisuissa. Avaa ryhmän Tarkistuslistat-välilehti nähdäksesi kaikki ryhmän kohdat.
+    scope_hint_all: Näyttää tarkistuslistan kohdat, joissa sinut on {'@'}mainittu tai jotka ovat luomissasi julkaisuissa. Avaa ryhmän Tarkistuslistat-välilehti nähdäksesi kaikki ryhmän kohdat.
+    no_tasks_from_my_posts: Luomissasi julkaisuissa ei ole tarkistuslistan kohtia
+    no_tasks_assigned_or_from_my_posts: Sinulle osoitettuja tai luomissasi julkaisuissa olevia tarkistuslistan kohtia ei ole
   templates:
     template_gallery: Malli galleria
     title_template: "%{title} Malli"
@@ -366,7 +373,9 @@ fi:
       export_json: Vie JSON-tiedosto
       import_json: Tuo JSON-tiedosto
       save_as_template: Tallenna mallina
+      undo: Kumoa
       dismiss: Ohita
+      select: Valitse
     formatting_help:
       label: Muotoilu
       title: Opi käyttämään Markdownia tekstin muotoiluun
@@ -1529,7 +1538,6 @@ fi:
     parent_group_members_can_see_private_threads: Pääryhmän jäsenet näkevät yksityiset ketjut
     parent_group_members_can_see_private_threads_help: Salli ryhmän %{parent} jäsenten nähdä tämän ryhmän ketjut ja kyselyt, mutta ei osallistua niihin
     members_can_announce: Jäsenet voivat ilmoittaa kaikille ryhmän jäsenille
-    members_can_announce_help: Salli jäsenten ilmoittaa kaikille ryhmän jäsenille viestiketjusta tai kyselystä
     members_can_add_members: Jäsenet voivat kutsua jäseniä
     members_can_add_members_help: Salli jäsenten kutsua ihmisiä liittymään tähän ryhmään
     members_can_add_guests: Jäsenet voivat kutsua vieraita
@@ -1589,6 +1597,7 @@ fi:
     role_option_members: Kaikki jäsenet
     role_option_moderators: Moderaattorit ja ryhmän ylläpitäjät
     role_option_admins: Vain ryhmän ylläpitäjät
+    members_can_announce_help: Salli jäsenten ilmoittaa kaikille ryhmässä ketjusta tai @mainitsemalla ryhmän
   group_export_modal:
     title: Vie ryhmätiedot
     body: <p>Voit ladata kopion ryhmäsi tiedoista milloin tahansa. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Lue lisää.</a></p><p> Suorittaminen kestää muutaman minuutin ryhmäsi koosta riippuen. Kun se on valmis, saat sähköpostin, jossa on linkki tiedoston lataamiseen.</p>
@@ -1845,6 +1854,8 @@ fi:
     replies_count: "%{count} vastausta"
     unread_count: "%{count} lukematonta"
     items_count: "%{count} kohdetta"
+    active_polls: 1 avoin kysely | %{count} avointa kyselyä
+    muted: Mykistetty
   dashboard_page:
     polls_to_vote_on: Äänestykset, joista äänestää
     no_polls_to_vote_on: Ei ole kyselyjä, joista sinun pitäisi äänestää
@@ -2117,6 +2128,27 @@ fi:
     name_lte_assigned_vote_weight: "%{name} ei saa ylittää %{percent}% jaetusta kokonaisäänipainosta"
     name_gte_weighted_votes_cast: "%{name} tarvitsee vähintään %{percent}% annetuista painotetuista äänistä"
     name_lte_weighted_votes_cast: "%{name} ei saa ylittää %{percent}% annetuista painotetuista äänistä"
+    more_than: Yli
+    less_than: Alle
+    must_be_less_than_100: On oltava alle 100%
+    must_be_greater_than_0: On oltava yli 0%
+    exclude_from_votes_cast: Jätä pois annetuista äänistä
+    exclude_from_votes_cast_hint: Lasketaan silti päätösvaltaisuuteen, mutta jätetään pois kohdasta '% annetuista äänistä'
+    exclude_from_vote_weight_cast_hint: Lasketaan silti päätösvaltaisuuteen, mutta jätetään pois kohdasta '% annetusta äänipainosta'
+    excluded_from_votes_cast: Jätetty pois annetuista äänistä
+    requirement_excluding: "%{requirement} (pois lukien %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} tarvitsee yli %{percent}% äänioikeutetusta äänipainosta"
+    name_lt_eligible_vote_weight: "%{name} ei saa saavuttaa %{percent}% äänioikeutetusta äänipainosta"
+    name_gt_vote_weight_cast: "%{name} tarvitsee yli %{percent}% annetusta äänipainosta"
+    name_lt_vote_weight_cast: "%{name} ei saa saavuttaa %{percent}% annetusta äänipainosta"
+    gt_score_percent: Tarvitsee yli %{percent}% annetuista äänistä
+    gt_voter_percent: Tarvitsee yli %{percent}% äänioikeutetuista
+    lt_score_percent: On saatava alle %{percent}% annetuista äänistä
+    lt_voter_percent: On saatava alle %{percent}% äänioikeutetuista
+    name_gt_score_percent: "%{name} tarvitsee yli %{percent}% annetuista äänistä"
+    name_gt_voter_percent: "%{name} tarvitsee yli %{percent}% äänioikeutetuista"
+    name_lt_score_percent: "%{name} ei saa saavuttaa %{percent}% annetuista äänistä"
+    name_lt_voter_percent: "%{name} ei saa saavuttaa %{percent}% äänioikeutetuista"
   poll_common:
     write_your_response: Kirjoita vastauksesi
     rank_at_least_one_candidate: Aseta vähintään yksi ehdokas järjestykseen
@@ -2366,6 +2398,7 @@ fi:
     legacy_vote_reasons_description: Vanhaa anonyymiä äänestysmuotoa käyttäen annettujen äänten perustelut näytetään pelkkänä tekstinä
     anonymous_voting_participant_notice: Äänestäminen on anonyymiä. Et voi tarkastella tai muuttaa ääntäsi sen lähettämisen jälkeen. Tulokset eivät ole saatavilla ennen äänestyksen päättymistä.
     votes_have_different_weights: Tässä äänestyksessä äänillä on eri painoarvo, joten jotkut äänestykset painavat enemmän kuin toiset.
+    no_voters_yet: Tähän %{poll_type} -kyselyyn ei ole vielä lisätty äänestäjiä.
   poll_common_collapsed:
     by_who: "%{name}"
   poll_common_calendar_invite:
@@ -2965,6 +2998,10 @@ fi:
     short_reason_can_be_helpful: Lyhyet äänestysperustelut ovat helpompia ymmärtää. Ytimekkäiden perustelujen kokoelma on loistava resurssi päätöksentekoon.
     shuffle_options: Sekoita vaihtoehdot
     selected_people_only: Vain valitut henkilöt
+    voter_audience_group: Kaikki ryhmässä
+    voter_audience_delegates: Edustajat
+    voter_audience_none: Vain valitut henkilöt
+    voter_audience_hint: Esivalittu kohdassa Hallinnoi äänestäjiä, kun kysely aloitetaan tästä mallista
   poll_common_form:
     quorum: Päätösvaltaisuus
     participation_quorum: Osallistumispäätösvaltaisuus
@@ -3123,7 +3160,11 @@ fi:
     quorum_more_than: Yli
     quorum_vote_weight_placeholder_gt: Prosenttia äänioikeutettujen äänipainosta (0–99)
     quorum_voters_placeholder_gt: Prosenttia äänioikeutetuista (0–99)
-    anonymous_weighted_voting_note: Anonyymissä äänestyksessä tuloksissa näkyvät vain painotetut yhteismäärät, ja äänipainot lukittuvat äänestyksen alkaessa. Poikkeavat tai suuret äänipainot voivat silti paljastaa, miten jotkut äänestivät.
+    issue_votes_to_new_group_members: Anna ääni myös tähän ryhmään myöhemmin liittyville
+    issue_votes_to_new_thread_members: Anna ääni myös tähän ketjuun myöhemmin liittyville
+    new_group_members_receive_votes: Uudet ryhmän jäsenet saavat äänen automaattisesti
+    new_thread_members_receive_votes: Uudet ketjun jäsenet saavat äänen automaattisesti
+    no_delegates_in_group_hint: Tämän mallin oletusäänestäjät ovat edustajat, mutta ketään tämän ryhmän jäsenistä ei ole vielä merkitty edustajaksi.
   poll_receipts_page:
     participation_status_requires_min_votes: Tämä näyttää, ketkä olivat äänioikeutettuja. Se, äänestikö kukin henkilö, näytetään vasta, kun vähintään %{count} henkilöä on äänestänyt.
     see_votes_if_quorum_reached: Jos äänestys on päättynyt ja päätösvaltainen määrä on saavutettu, näet ketkä äänestivät.
@@ -3629,3 +3670,120 @@ fi:
     back: Takaisin
     notify: Ilmoita
     link_to: Linkitä
+  batch_topics:
+    select_thread: Valitse ketju
+    selected_count: "%{count} valittu"
+    select_all_on_page: Valitse kaikki tältä sivulta
+    clear_selection: Tyhjennä valinta
+    page_selected_notice: Kaikki tämän sivun %{page_count} ketjua on valittu.
+    select_all_matching: Valitse kaikki %{total} %{scope}
+    all_matching_selected_notice: Kaikki %{count} %{scope} on valittu.
+    threads_in_group: ketjua ryhmässä %{name}
+    matching_threads_in_group: vastaavaa ketjua ryhmässä %{name}
+    matching_threads: vastaavaa ketjua
+    direct_threads: suoraa ketjua
+    mark_as_read: Merkitse luetuksi
+    mark_as_unread: Merkitse lukemattomaksi
+    pin: Kiinnitä
+    unpin: Irrota
+    lock: Lukitse
+    unlock: Avaa lukitus
+    tags: Tunnisteet
+    move: Siirrä
+    delete: Poista
+    apply: Käytä
+    add_tags: Lisää tunnisteita
+    remove_tags: Poista tunnisteita
+    tags_title: Päivitä tunnisteet (%{count} ketjua)
+    tags_scope_hint: Muutokset koskevat %{count} %{scope}
+    move_title: Siirrä %{count} ketjua
+    move_scope_hint: Siirretään %{count} %{scope}
+    move_private_to_public_warning: "%{count} yksityistä ketjua muuttuu julkiseksi ryhmässä %{group_name}"
+    move_direct_anonymous_warning: "%{count} valittua ketjua sisältää anonyymejä kyselyitä, eikä niitä voi muuttaa suoriksi ketjuiksi"
+    delete_title: Poista %{count} ketjua
+    delete_confirm_with_days: Haluatko varmasti poistaa %{count} ketjua? Ne poistetaan pysyvästi %{days} päivän kuluttua
+    delete_confirm_reversible: Haluatko varmasti poistaa %{count} ketjua? Voit kumota tämän toiminnon
+    confirm_action_title: Käytä %{count} ketjuun
+    confirm_action_body: Käytetäänkö toimintoa %{action} (%{count} %{scope})?
+    queued: Päivitetään %{count} ketjua taustalla
+    dismissed: "%{count} ketjua merkittiin luetuksi"
+    recalled: "%{count} ketjua merkittiin lukemattomaksi"
+    pinned: Kiinnitettiin %{count} ketjua
+    unpinned: Poistettiin kiinnitys %{count} ketjusta
+    locked: Lukittiin %{count} ketjua
+    unlocked: Poistettiin lukitus %{count} ketjusta
+    tags_updated: Päivitettiin tunnisteet %{count} ketjussa
+    moved: Siirrettiin %{count} ketjua
+    discarded: Poistettiin %{count} ketjua
+    undiscarded: Palautettiin %{count} ketjua
+    undone: Toiminto kumottu
+    completed: Päivitettiin %{count} ketjua
+  batch_polls:
+    select_poll: Valitse kysely
+    page_selected_notice: Kaikki tämän sivun %{page_count} kyselyä on valittu.
+    select_all_matching: Valitse kaikki %{total} %{scope}
+    all_matching_selected_notice: Kaikki %{count} %{scope} on valittu.
+    polls_in_group: kyselyä ryhmässä %{name}
+    matching_polls_in_group: vastaavaa kyselyä ryhmässä %{name}
+    matching_polls: vastaavaa kyselyä
+    remind: Muistuta
+    close: Sulje
+    delete: Poista
+    remind_title: Lähetä muistutus (%{count} kyselyä)
+    remind_scope_hint: 'Lähetetään muistutus: %{count} %{scope}'
+    remind_who: Ketä haluat muistuttaa?
+    remind_uncast_label: Äänestämättä jättäneet
+    remind_uncast_with_count: Äänestämättä jättäneet (%{count})
+    remind_all_label: Kaikki äänestämään kutsutut
+    remind_all_with_count: Kaikki äänestämään kutsutut (%{count})
+    remind_anonymous_uncast_disabled: Valittuna on anonyymeja kyselyitä, joten muistutuksen voi lähettää vain kaikille äänestämään kutsutuille
+    remind_inactive_warning: "%{count} valittua kyselyä on suljettu tai ei vielä avoinna, eikä niistä voi muistuttaa"
+    remind_no_recipients: Kukaan ei vastaa valittua kohderyhmää näissä kyselyissä
+    remind_preview_error: Muistutuksen tietoja ei voitu ladata
+    remind_submit: Lähetä muistutus
+    reminded: Lähetettiin muistutus %{users} henkilölle %{count} kyselystä
+    close_title: Sulje %{count} kyselyä
+    close_confirm: Haluatko varmasti sulkea %{count} kyselyä? Sulkeminen päättää äänestyksen, eikä sitä voi kumota
+    closed: Suljettiin %{count} kyselyä
+    delete_title: Poista %{count} kyselyä
+    delete_confirm: Haluatko varmasti poistaa %{count} kyselyä? Voit kumota tämän toiminnon
+    discarded: Poistettiin %{count} kyselyä
+    undiscarded: Palautettiin %{count} kyselyä
+  batch_members:
+    select_member: Valitse jäsen
+    page_selected_notice: Kaikki tämän sivun %{page_count} jäsentä on valittu.
+    select_all_matching: Valitse kaikki %{total} %{scope}
+    all_matching_selected_notice: Kaikki %{count} %{scope} on valittu.
+    members_in_group: jäsentä ryhmässä %{name}
+    matching_members_in_group: hakua vastaavaa jäsentä ryhmässä %{name}
+    resend: Lähetä uudelleen
+    role: Rooli
+    delegate: Edustaja
+    make_delegate: Tee edustajaksi
+    remove_delegate: Poista edustajuus
+    add_to_subgroup: Lisää alaryhmään
+    set_title: Aseta titteli
+    set_name: Aseta nimi
+    history: Historia
+    remove: Poista
+    resend_title: Lähetä 1 kutsu uudelleen | Lähetä %{count} kutsua uudelleen
+    resend_confirm: Lähetetäänkö kutsusähköposti uudelleen 1 henkilölle? | Lähetetäänkö kutsusähköposti uudelleen %{count} henkilölle?
+    resent: 1 kutsu lähetetty uudelleen | %{count} kutsua lähetetty uudelleen
+    role_updated: Rooli päivitetty 1 jäsenelle | Rooli päivitetty %{count} jäsenelle
+    title_modal_title: Aseta titteli 1 jäsenelle | Aseta titteli %{count} jäsenelle
+    title_scope_hint: 'Tämä asettaa tittelin: %{count} %{scope}'
+    title_clear_hint: Jätä tyhjäksi tyhjentääksesi nykyiset tittelit
+    title_updated: Titteli päivitetty 1 jäsenelle | Titteli päivitetty %{count} jäsenelle
+    delegate_added: 1 jäsen tehty edustajaksi | %{count} jäsentä tehty edustajiksi
+    delegate_removed: Edustajuus poistettu 1 jäseneltä | Edustajuus poistettu %{count} jäseneltä
+    remove_title: Poista 1 jäsen | Poista %{count} jäsentä
+    remove_confirm_group: Haluatko varmasti poistaa 1 jäsenen ryhmästä %{group}? Hänet poistetaan myös kaikista alaryhmistä. | Haluatko varmasti poistaa %{count} jäsentä ryhmästä %{group}? Heidät poistetaan myös kaikista alaryhmistä.
+    remove_confirm_subgroup: Haluatko varmasti poistaa 1 jäsenen ryhmästä %{group}? Hän pysyy pääryhmässä. | Haluatko varmasti poistaa %{count} jäsentä ryhmästä %{group}? He pysyvät pääryhmässä.
+    removed: 1 jäsen poistettu | %{count} jäsentä poistettu
+    subgroup_title: Lisää 1 jäsen alaryhmään | Lisää %{count} jäsentä alaryhmään
+    subgroup_scope_hint: Valittuun alaryhmään lisätään kaikki %{count} %{scope}
+    subgroup_select_label: Valitse alaryhmä
+    subgroup_submit: Lisää alaryhmään
+    added_to_subgroup: 1 jäsen lisätty alaryhmään %{subgroup} | %{count} jäsentä lisätty alaryhmään %{subgroup}
+    added_to_subgroup_some_existing: "%{added} lisätty alaryhmään %{subgroup} (%{existing} jo jäseniä)"
+    all_already_in_subgroup: Kaikki valitut jäsenet ovat jo alaryhmässä %{subgroup}

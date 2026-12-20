@@ -2,23 +2,23 @@
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: b3ea07f64e435a21
   add-a-checklist: 9bd77669b247f375
-  checklists-views: c5c03fa95ae53a6d
+  checklists-views: 4600b56318809a6d
   working-with-items: 68f4722b83423e0d
   intended-limits: 67d72501331066b5
 title: Kontrollnimekirjad
 title_source: 4d03ed9d62c879a9
 title_generated: 96c9c3806cd281ad
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Lisa määratud kontrollnimekirja punkti üks või mitu kuupäeva vormingus `YYY
 
 Loomio koondab lukustamata lõimede kontrollnimekirja punktid kahte vaatesse, rühmitatuna lõime, hääletuse või kommentaari järgi, kuhu need kuuluvad:
 
-- **Kõik grupid → Kontrollnimekirjad** näitab sinu gruppide kontrollnimekirja punkte, kus sind on **@mainitud**.
+- **Kõik grupid → Kontrollnimekirjad** näitab vaikimisi sinu gruppide kontrollnimekirja punkte, kus sind on **@mainitud**, ning filtriga saad lülituda vaatele **Minu postitustest** või **Määratud või minu postitustest**.
 - **Grupi leht → Kontrollnimekirjad** näitab kontrollnimekirja punkte kogu grupis (ja soovi korral alamgruppides), koos filtritega oleku (**Teha**, **Tehtud**, **Kõrvale jäetud** või **Kõik**), inimese, alamgrupi, kategooria sildi ja otsingu jaoks.
 
 Iga punkt viib otse tagasi algse postituse juurde, et saaksid lugeda ümbritsevat konteksti. Kontrollnimekirjadega lõimed ja postitused kuvavad lõime eelvaadetes, punktide päistes ja Kontrollnimekirjade kaartidel ka kompaktset täitmise loendurit (näiteks **2/5**), mis loeb kokku avatud ja tehtud punktid, jättes kõrvale jäetud punktid välja. Kui lõim lukustatakse, kaovad selle kontrollnimekirja punktid automaatselt aktiivsetest kontrollnimekirjade vaadetest, kuid jäävad lõimes alles.

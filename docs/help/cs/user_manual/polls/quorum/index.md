@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 1fbd8870fffa4778
-  example-scenario: 3d9a26fb11dffb60
+  introduction: 636ef6d4a8c3243e
+  example-scenario: 4d7f0deadb9e92ec
 generated:
-  introduction: 28215927d8f1c2d5
-  example-scenario: 36f536aa8260ee8c
+  introduction: 98513d9d4c25a280
+  example-scenario: 1c91485a1d4672c3
 title: Kvórum
 title_source: 18ed8b6c5ab90343
 title_generated: 956f750153bd9930
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 ---
 
 <!-- translation-section: introduction -->
@@ -23,7 +23,7 @@ Kvórum je minimální procento oprávněných hlasujících, kteří se musí z
 
 Při [váženém hlasování](/en/user_manual/polls/weighted_voting) se kvórum počítá podle vah hlasů. Například Mateo má váhu hlasu `2`, Ryan `1` a Jo `1`. Pokud hlasuje pouze Mateo, účast odpovídá polovině celkové váhy hlasů oprávněných hlasujících. Pokud hlasuje i Ryan, účast dosáhne 75 procent, čímž je splněno kvórum 60 procent.
 
-Při vytváření ankety otevři **Další nastavení** a do pole **Kvórum** zadej požadované procento. Pokud kvórum není potřeba, nech pole prázdné.
+Při vytváření ankety otevři **Další nastavení**, v sekci **Kvórum** vyber **Alespoň** nebo **Více než** a zadej požadované procento. Možnost **Alespoň** použij, když ke splnění kvóra stačí dosáhnout přesně zadaného procenta (například 60 procent a více), a **Více než**, když účast musí být vyšší než zadané procento (například více než 50 procent pro nadpoloviční většinu). Pokud kvórum není potřeba, nech pole prázdné.
 
 ![Nastavení kvóra s požadovanou účastí 60 procent](./quorum-section.png)
 
@@ -37,7 +37,7 @@ Pokud se anketa uzavře bez dosažení kvóra, Loomio zobrazí, že kvórum neby
 
 Jachtařský klub All Hands hlasuje o 2 800 $ z klubové rezervy na regaty pro regionální pobřežní mistrovství.
 
-Mateo vybere **Zahájit hlasování**, zvolí šablonu návrhu, vyplní název, podrobnosti, možnosti a délku hlasování a omezí hlasování na pět členů výboru odpovědných za financování regat. Protože klub u výdajů z rezervy vyžaduje účast 60 procent, Mateo zadá v sekci **Další nastavení** do pole **Kvórum** hodnotu **60** a zahájí hlasování o návrhu.
+Mateo vybere **Zahájit hlasování**, zvolí šablonu návrhu, vyplní název, podrobnosti, možnosti a délku hlasování, v sekci **Další nastavení** u položky **Kvórum** zadá **60** s možností **Alespoň**, zahájí hlasování o návrhu a v sekci **Spravovat hlasující** pozve pět členů výboru odpovědných za financování regat.
 
 Mateo a Ryan souhlasí. Graf se aktualizuje, ale dva z pěti oprávněných hlasujících představují účast pouze 40 procent, takže kvóra zatím nebylo dosaženo.
 

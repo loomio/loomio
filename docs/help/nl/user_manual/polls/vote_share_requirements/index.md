@@ -1,20 +1,22 @@
 ---
 title: Vereisten voor het stemmenaandeel
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: bfe672c0f61b33dd
-  eligible-voters-and-votes-cast: 3da20b2702f969f3
-  different-vote-share-requirements: 0707fe507dfba2b9
+  eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
+  different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
+  exclude-from-votes-cast: c5ad27129c142f8e
 generated:
   introduction: 37559e4d6503d09b
-  eligible-voters-and-votes-cast: 6c4d9a611a2ab3ef
-  different-vote-share-requirements: 0b6f77b7ad289995
+  eligible-voters-and-votes-cast: 1587b94f61fe3e54
+  different-vote-share-requirements: ac2f2b0c241d2db0
   detailed-example: aff5618a7b1f3581
+  exclude-from-votes-cast: 146879b5c61a176e
 title_source: a654891ca817844e
 title_generated: 5730833b95912bf9
 ---
@@ -33,15 +35,25 @@ Selecteer in het voorstelformulier het bewerkingspictogram naast een optie.
 
 ## Kiesgerechtigde kiezers en uitgebrachte stemmen
 
-Het percentage kan worden gebaseerd op **Uitgebrachte stemmen** of **Kiesgerechtigde kiezers**.
+Het percentage kan worden gebaseerd op **Uitgebrachte stemmen** of **Kiesgerechtigde kiezers**, met een van vier vergelijkingen: **Ten minste**, **Meer dan**, **Niet meer dan** of **Minder dan**.
 
 **Kiesgerechtigde kiezers** zijn alle mensen die over het voorstel mogen stemmen. **Uitgebrachte stemmen** zijn alleen de stemmen die zijn ingediend.
 
-Bij een vereiste van 75 procent instemming onder kiesgerechtigde kiezers kan het voorstel alleen worden aangenomen als minstens 75 procent van alle kiesgerechtigde kiezers op die optie stemt.
+Een vereiste van **Ten minste 75%** van de kiesgerechtigde kiezers wordt gehaald wanneer 75 procent of meer van alle kiesgerechtigde kiezers voor die optie kiest. Een vereiste van **Meer dan 50%** van de uitgebrachte stemmen vereist strikt meer dan de helft van de ingediende stemmen, waardoor een exacte 50–50-verdeling niet wordt gehaald.
 
-Bij een vereiste van 60 procent instemming onder uitgebrachte stemmen kan het voorstel worden aangenomen als 60 procent van de ingediende stemmen de optie steunt, ongeacht de totale opkomst. Voeg een quorum toe als jouw besluitvormingsproces ook een minimale deelname vereist.
+Een vereiste op basis van uitgebrachte stemmen beoordeelt alleen ingediende stemmen, ongeacht de totale opkomst. Voeg een [quorum](/en/user_manual/polls/quorum/) toe als jouw proces ook een minimale deelname vereist.
 
-Bij [gewogen stemmen](/en/user_manual/polls/weighted_voting) wordt voor beide berekeningsgrondslagen het stemgewicht gebruikt. **Uitgebracht stemgewicht** vergelijkt het gewogen totaal van de optie met al het uitgebrachte stemgewicht. **Stemgerechtigd stemgewicht** vergelijkt het gewogen totaal van de optie met het stemgewicht van alle kiesgerechtigde kiezers, inclusief mensen die nog niet hebben gestemd. Eén kiezer met 70 van de 100 eenheden stemgerechtigd stemgewicht kan bijvoorbeeld voldoen aan een vereiste van 60 procent instemming op basis van stemgerechtigd stemgewicht.
+Bij [gewogen stemmen](/en/user_manual/polls/weighted_voting) gebruiken beide grondslagen het stemgewicht. **Uitgebracht stemgewicht** vergelijkt het gewogen totaal van een optie met al het uitgebrachte stemgewicht. **Stemgerechtigd stemgewicht** vergelijkt dit met het stemgewicht van alle kiesgerechtigde kiezers, inclusief mensen die nog niet hebben gestemd. Eén kiezer met 70 van de 100 eenheden stemgerechtigd stemgewicht kan bijvoorbeeld voldoen aan een vereiste van 60 procent instemming op basis van stemgerechtigd stemgewicht.
+
+<!-- translation-section: exclude-from-votes-cast -->
+
+## Een optie uitsluiten van uitgebrachte stemmen
+
+Vink **Uitsluiten van uitgebrachte stemmen** aan bij een antwoordoptie — meestal **Onthouden** — wanneer jouw regels onthoudingen wel meetellen voor de deelname en het quorum, maar buiten het percentage uitgebrachte stemmen laten.
+
+In een voorstel met **Ja**, **Nee** en **Onthouden** betekent het uitsluiten van **Onthouden** van uitgebrachte stemmen en het instellen van **Ja** op **Meer dan 50% van Uitgebrachte stemmen** bijvoorbeeld dat het voorstel wordt aangenomen zodra meer mensen **Ja** stemmen dan **Nee**, ongeacht hoeveel mensen voor **Onthouden** kiezen. Iedereen die **Onthouden** stemt, telt nog steeds mee voor de deelname en het quorum.
+
+Een optie die is uitgesloten van uitgebrachte stemmen kan zelf niet worden getoetst aan **Uitgebrachte stemmen** (of **Uitgebracht stemgewicht**), maar kan nog wel worden getoetst aan **Kiesgerechtigde kiezers** (of **Stemgerechtigd stemgewicht**).
 
 <!-- translation-section: different-vote-share-requirements -->
 
@@ -53,7 +65,7 @@ Een voorstel kan vereisten hebben voor meer dan één optie. Bijvoorbeeld:
 - Onthoudingen mogen niet meer dan 30 procent van de uitgebrachte stemmen vormen.
 - Veto's mogen niet meer dan 0 procent van de uitgebrachte stemmen vormen.
 
-Een optie instellen op **Niet meer dan 0%** is gebruikelijk. Dit betekent dat het voorstel niet kan worden aangenomen als iemand die optie kiest. Gebruik deze instelling voor **Veto**, zodat één veto het voorstel tegenhoudt.
+Een optie instellen op **Niet meer dan 0%** is gebruikelijk. Dit betekent dat het voorstel niet kan worden aangenomen als iemand die optie kiest. Gebruik deze instelling voor **Veto**, zodat één veto het voorstel tegenhoudt. Het ingebouwde sjabloon **Meerderheid** gebruikt **Meer dan 50% van Uitgebrachte stemmen** voor **Ja**.
 
 Bij gewogen stemmen overschrijdt alleen een veto met een positief stemgewicht een vereiste van 0 procent. Een veto met stemgewicht `0` voegt geen stemgewicht toe aan het resultaat.
 

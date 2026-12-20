@@ -16,7 +16,7 @@ class Views::NotificationMailer::Poll::Rules < Views::ApplicationMailer::Compone
         li { plain(@poll.participation_visible? ? "#{@poll.quorum_reached? ? '✓' : '✗'} #{text}" : text) }
       end
       @poll.results.select { |r| r['test_operator'] }.each do |option|
-        text = t(option['test_requirement_key'], percent: option['test_percent'], name: option['name'])
+        text = @poll.format_vote_share_requirement(option)
         li { plain(@poll.results_available? ? "#{option['test_result'] ? '✓' : '✗'} #{text}" : text) }
       end
     end

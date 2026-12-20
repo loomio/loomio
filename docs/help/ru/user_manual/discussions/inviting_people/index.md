@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: ffe25bdd88197b31
   check-your-recipients: 6f019de774d5d7ac
   invite-by-name-or-email: d30b020e0d971acd
-  guest-access: 11d74b26fe5dce3f
+  guest-access: 2105f4c8c5f685a1
   send-invitations-and-notifications: 2bb666f471f96777
   manage-thread-members: 979d809b5d908521
 title: Приглашение людей
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: 74f19aba73e43553
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 Гости могут читать ветку, включая предыдущие комментарии, а также добавлять комментарии и ответы. Приглашение в ветку не делает человека участником группы и не даёт ему доступа к другим закрытым обсуждениям группы.
 
-Гости могут голосовать в опросах с настройкой **Любой участник темы**. Для опросов с настройкой **Только для избранных** добавьте их отдельно через [Управление голосующими](/en/user_manual/polls/manage_voters).
+Гости автоматически получают голос в открытых опросах, настроенных на выдачу голосов новым участникам ветки. Для других опросов добавьте их отдельно через [Управление голосующими](/en/user_manual/polls/manage_voters).
 
 Администраторы группы могут приглашать гостей, если тариф группы предусматривает гостевой доступ. Участники группы также могут приглашать гостей, если это разрешено в группе. См. [Права доступа в группе](/en/user_manual/groups/settings/permissions).
 

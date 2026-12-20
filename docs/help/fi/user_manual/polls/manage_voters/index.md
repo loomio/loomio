@@ -1,38 +1,38 @@
 ---
 title: Hallitse äänestäjiä
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
 generated:
   introduction: 71dcb23e826f8935
-  invite-people-to-vote-in-a-poll: 2ba8c87fd42c0e71
+  invite-people-to-vote-in-a-poll: 8f25c693887a2daf
   invite-guests-or-experts: aba122e2bbf9dc40
   engage-people-while-a-poll-is-running: 2ff05dc4463cf45e
-  add-voters-to-the-poll: adb76228f3a54557
+  add-voters-to-the-poll: 6316307c4b470339
   remove-people-from-the-poll: '09aaf630adf706bf'
-  remind-people-to-vote: ec61f64a9e1db38c
+  remind-people-to-vote: 2e579d5c17b7b994
   view-notification-history: c52869bf664ac52a
   close-early: 9b093d1c42825567
   reopen: 3a3a0def40521d37
   choose-an-audience: d8e199bdfc4e03a5
   check-your-recipients: d3722479bd0244ea
-  send-the-invitations: 1844bdaf3ad52cea
+  send-the-invitations: 6d410cdca52c6069
 title_source: 10858faa0464257e
 title_generated: 731ba3b8553d08e4
 ---
@@ -50,7 +50,7 @@ Anna henkilöille oikeus äänestää ja kutsu heidät osallistumaan ehdotukseen
 
 ## Kutsu ihmisiä äänestämään
 
-Kun aloitat kyselyn asetuksella **Vain valitut henkilöt**, **Hallitse äänestäjiä** -ikkuna avautuu automaattisesti. Voit avata sen myös valitsemalla kyselystä **Hallitse äänestäjiä**.
+Kun aloitat tai ajastat kyselyn, **Hallitse äänestäjiä** -ikkuna avautuu automaattisesti esitäytettynä mallin oletusäänestäjäryhmällä – ryhmälläsi (tai ketjulla), sen [edustajilla](/en/user_manual/groups/delegated_voters) tai tyhjänä, jotta voit valita tietyt henkilöt. Jos suljet ikkunan lisäämättä äänestäjiä, kyselyssä näkyy kehote avata **Hallitse äänestäjiä** -ikkuna uudelleen ja antaa ääniä. Voit avata sen myös milloin tahansa valitsemalla kyselystä **Hallitse äänestäjiä**.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ Vieraat saavat pääsyn tähän kyselyyn. Jos kysely on ketjussa, he voivat myö
 
 ### Lähetä kutsut
 
-Lisää viesti, jossa kerrot, mistä pyydät ihmisiä päättämään, ja valitse sitten **Kutsu**. Jätä **Lähetä ilmoituksia** valituksi, jotta kutsuttavat saavat ilmoituksen, tai poista valinta, jos haluat lisätä äänestäjiä lähettämättä ilmoitusta.
+Kun kyselyn oma ryhmä (tai ketju suorassa ketjussa) on valittuna, **Anna ääni myös tähän ryhmään myöhemmin liittyville** (tai **tähän ketjuun myöhemmin liittyville**) on valittuna oletuksena, jotta tulevat jäsenet saavat äänen automaattisesti. Poista valinta, kun haluat kiinteän äänestäjäluettelon esimerkiksi määräpäivään sidottua äänestystä varten. Kun kutsut edustajia tai yksittäisiä henkilöitä, uudet ryhmän jäsenet eivät saa ääntä automaattisesti.
 
-Jos kysely on ajastettu, valitse **Lisää äänestäjiä**. Henkilöt saavat kutsunsa, kun äänestys avautuu.
+Lisää viesti, jossa kerrot, mistä pyydät ihmisiä päättämään, ja valitse sitten **Kutsu**. Jätä **Lähetä ilmoituksia** valituksi, jotta kutsuttavat saavat ilmoituksen, tai poista valinta, jos haluat lisätä äänestäjiä lähettämättä ilmoitusta – esimerkiksi kun haluat säätää [äänipainoja](/en/user_manual/polls/weighted_voting) ennen ilmoitusten lähettämistä äänestäjille.
+
+Jos kysely on ajastettu (mukaan lukien ajastettu anonyymi kysely), jätä **Ilmoita äänestäjille äänestyksen alkamisesta** valituksi, jotta äänestäjille ilmoitetaan automaattisesti alkamisaikana, tai poista valinta avataksesi äänestyksen hiljaisesti, ja valitse sitten **Lisää äänestäjiä**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ Jos kysely on ajastettu, valitse **Lisää äänestäjiä**. Henkilöt saavat ku
 
 ### Lisää äänestäjiä
 
-Voit avata **Hallitse äänestäjiä** -ikkunan uudelleen ja lisätä henkilöitä milloin tahansa, myös ennen ajastetun kyselyn avautumista. Ikkunassa näkyvät myös nykyiset äänestäjät, viimeksi lisätyt ensin. Etsi henkilö kirjoittamalla nimi tai selaa pidempää luetteloa sivutuspainikkeilla.
+Voit avata **Hallitse äänestäjiä** -ikkunan uudelleen ja lisätä henkilöitä milloin tahansa, myös ennen ajastetun kyselyn avautumista. Kun uusien jäsenten automaattinen äänioikeus on käytössä, voit myös poistaa sen käytöstä täällä, ja ajastetuissa kyselyissä voit muuttaa, ilmoitetaanko äänestäjille äänestyksen alkamisesta. Ikkunassa näkyvät myös nykyiset äänestäjät, viimeksi lisätyt ensin. Etsi henkilö kirjoittamalla nimi tai selaa pidempää luetteloa sivutuspainikkeilla.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
@@ -129,6 +131,8 @@ Anonyymistä kyselystä ei voi poistaa henkilöitä. [Äänipainoja](/en/user_ma
 ### Muistuta ihmisiä äänestämään
 
 Valitse kyselystä **Muistuttaa**, valitse vastaanottajat (esimerkiksi **Äänestämättä olevat**), lisää viesti ja lähetä muistutus valitsemalla **Muistuttaa**.
+
+Jos haluat muistuttaa äänestäjiä useasta avoimesta kyselystä kerralla, avaa **Kyselyt**-välilehti, valitse mukaan otettavien kyselyjen kuvakkeet ja valitse **Muistuttaa**. Voit muistuttaa äänestämättä olevia tai kaikkia äänestämään kutsuttuja; jos yksikin valituista kyselyistä on anonyymi, muistutuksen voi lähettää vain kaikille äänestämään kutsutuille.
 
 ![Äänestämättä oleville osoitettu muistutus, jonka viestissä kerrotaan päätöksen määräajasta](proposal_remind.png)
 

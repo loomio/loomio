@@ -44,6 +44,13 @@ it:
     task_placeholder: Aggiungi una voce ({'@'}menziona per assegnare, AAAA-MM-GG per un promemoria)
     set_reminder: Imposta promemoria
     reminder_date_tooltip: In questa data verrà inviato un promemoria a tutte le persone assegnate
+    from_my_posts: Dai miei post
+    assigned_or_from_my_posts: Assegnati o dai miei post
+    scope_hint_assigned: Mostra le voci della checklist in cui sei {'@'}menzionato. Apri la scheda Checklist di un gruppo per vedere tutte le voci di quel gruppo.
+    scope_hint_from_my_posts: Mostra le voci della checklist nei post che hai creato. Apri la scheda Checklist di un gruppo per vedere tutte le voci di quel gruppo.
+    scope_hint_all: Mostra le voci della checklist in cui sei {'@'}menzionato o nei post che hai creato. Apri la scheda Checklist di un gruppo per vedere tutte le voci di quel gruppo.
+    no_tasks_from_my_posts: Non ci sono voci della checklist nei post che hai creato
+    no_tasks_assigned_or_from_my_posts: Non ci sono voci della checklist assegnate a te o nei post che hai creato
   templates:
     template_gallery: Galleria di modelli
     title_template: "%{title} Modello"
@@ -374,7 +381,9 @@ it:
       export_json: Esporta in formato JSON
       import_json: Importa JSON
       save_as_template: Salva come modello
+      undo: Annulla
       dismiss: Ignora
+      select: Seleziona
     formatting_help:
       label: Formattazione
       title: Impara come usare il Markdown per formattare il tuo testo
@@ -1555,7 +1564,6 @@ it:
     parent_group_members_can_see_private_threads: I membri del gruppo principale possono vedere le conversazioni private
     parent_group_members_can_see_private_threads_help: Consenti ai membri di %{parent} di vedere le conversazioni e i sondaggi di questo gruppo, senza partecipare
     members_can_announce: I membri possono avvisare tutti i membri del gruppo
-    members_can_announce_help: Consenti ai membri di notificare a tutti i membri del gruppo un thread o un sondaggio
     members_can_add_members: I membri possono invitare i membri
     members_can_add_members_help: Consenti ai membri di invitare persone a unirsi a questo gruppo
     members_can_add_guests: I membri possono invitare gli ospiti
@@ -1615,6 +1623,7 @@ it:
     role_option_members: Tutti i membri
     role_option_moderators: Moderatori e amministratori del gruppo
     role_option_admins: Solo amministratori del gruppo
+    members_can_announce_help: Permetti ai membri di avvisare tutti nel gruppo di una conversazione o @menzionando il gruppo
   group_export_modal:
     title: Esporta i dati del gruppo
     body: <p>Puoi scaricare una copia dei dati del tuo gruppo in qualsiasi momento. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Scopri di più.</a></p><p> Il completamento richiede alcuni minuti, a seconda delle dimensioni del gruppo. Quando sarà pronto riceverai un'e-mail con un link per scaricare il file.</p>
@@ -1871,6 +1880,8 @@ it:
     replies_count: "%{count} repliche"
     unread_count: "%{count} non letti"
     items_count: "%{count} elementi"
+    active_polls: 1 sondaggio aperto | %{count} sondaggi aperti
+    muted: Silenziata
   dashboard_page:
     polls_to_vote_on: Sondaggi da votare
     no_polls_to_vote_on: Non ci sono sondaggi su cui devi votare
@@ -2145,6 +2156,27 @@ it:
     name_lte_assigned_vote_weight: "%{name} non deve superare il %{percent}% del peso totale dei voti assegnati"
     name_gte_weighted_votes_cast: "%{name} richiede almeno il %{percent}% dei voti ponderati espressi"
     name_lte_weighted_votes_cast: "%{name} non deve superare il %{percent}% dei voti ponderati espressi"
+    more_than: Più di
+    less_than: Meno di
+    must_be_less_than_100: Deve essere inferiore al 100%
+    must_be_greater_than_0: Deve essere superiore allo 0%
+    exclude_from_votes_cast: Escludi dai voti espressi
+    exclude_from_votes_cast_hint: Conta comunque per il quorum, ma è esclusa da '% dei voti espressi'
+    exclude_from_vote_weight_cast_hint: Conta comunque per il quorum, ma è esclusa da '% del peso dei voti espressi'
+    excluded_from_votes_cast: Esclusa dai voti espressi
+    requirement_excluding: "%{requirement} (escludendo %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} richiede più del %{percent}% del peso dei voti aventi diritto"
+    name_lt_eligible_vote_weight: "%{name} deve ricevere meno del %{percent}% del peso dei voti aventi diritto"
+    name_gt_vote_weight_cast: "%{name} richiede più del %{percent}% del peso dei voti espressi"
+    name_lt_vote_weight_cast: "%{name} deve ricevere meno del %{percent}% del peso dei voti espressi"
+    gt_score_percent: Richiede più del %{percent}% dei voti espressi
+    gt_voter_percent: Richiede più del %{percent}% degli elettori aventi diritto
+    lt_score_percent: Deve ricevere meno del %{percent}% dei voti espressi
+    lt_voter_percent: Deve ricevere meno del %{percent}% degli elettori aventi diritto
+    name_gt_score_percent: "%{name} richiede più del %{percent}% dei voti espressi"
+    name_gt_voter_percent: "%{name} richiede più del %{percent}% degli elettori aventi diritto"
+    name_lt_score_percent: "%{name} deve ricevere meno del %{percent}% dei voti espressi"
+    name_lt_voter_percent: "%{name} deve ricevere meno del %{percent}% degli elettori aventi diritto"
   poll_common:
     write_your_response: Scrivi la tua risposta
     rank_at_least_one_candidate: Classifica almeno un candidato
@@ -2394,6 +2426,7 @@ it:
     legacy_vote_reasons_description: Le motivazioni dei voti espressi utilizzando il vecchio formato di voto anonimo sono visualizzate in testo semplice
     anonymous_voting_participant_notice: Il voto è anonimo. Non è possibile rivedere o modificare il proprio voto dopo averlo inviato. I risultati saranno disponibili solo al termine delle votazioni.
     votes_have_different_weights: In questo sondaggio i voti hanno pesi diversi, quindi alcuni contano più di altri.
+    no_voters_yet: Non sono ancora stati aggiunti elettori a questo %{poll_type}.
   poll_common_collapsed:
     by_who: di %{name}
   poll_common_calendar_invite:
@@ -2993,6 +3026,10 @@ it:
     short_reason_can_be_helpful: Le motivazioni di voto brevi sono più facili da comprendere. Una raccolta di motivazioni concise è un'ottima risorsa per prendere una decisione.
     shuffle_options: Opzioni di riproduzione casuale
     selected_people_only: Solo persone selezionate
+    voter_audience_group: Tutti nel gruppo
+    voter_audience_delegates: Delegati
+    voter_audience_none: Solo persone selezionate
+    voter_audience_hint: Preselezionato in Gestisci elettori quando avvii un sondaggio da questo modello
   poll_common_form:
     quorum: Quorum
     participation_quorum: Quorum di partecipazione
@@ -3151,7 +3188,11 @@ it:
     quorum_more_than: Più di
     quorum_vote_weight_placeholder_gt: Percentuale del peso dei voti aventi diritto (0–99)
     quorum_voters_placeholder_gt: Percentuale degli elettori aventi diritto (0–99)
-    anonymous_weighted_voting_note: Con il voto anonimo, i risultati mostrano solo i totali ponderati e i pesi di voto si bloccano all'apertura del voto. Pesi distinti o elevati possono comunque rivelare come hanno votato alcune persone.
+    issue_votes_to_new_group_members: Assegna voti anche a chi si unisce a questo gruppo in seguito
+    issue_votes_to_new_thread_members: Assegna voti anche a chi si unisce a questa conversazione in seguito
+    new_group_members_receive_votes: I nuovi membri del gruppo ricevono automaticamente un voto
+    new_thread_members_receive_votes: I nuovi membri della conversazione ricevono automaticamente un voto
+    no_delegates_in_group_hint: Questo modello usa i delegati per impostazione predefinita, ma nessun membro di questo gruppo è ancora indicato come delegato.
   poll_receipts_page:
     participation_status_requires_min_votes: Mostra chi aveva diritto di voto. Lo stato di partecipazione di ogni persona viene mostrato solo quando hanno votato almeno %{count} persone.
     see_votes_if_quorum_reached: Se la votazione è chiusa e il quorum è stato raggiunto, vedrai chi ha espresso il voto.
@@ -3657,3 +3698,120 @@ it:
     back: Indietro
     notify: Notifica
     link_to: Collega a
+  batch_topics:
+    select_thread: Seleziona conversazione
+    selected_count: "%{count} selezionate"
+    select_all_on_page: Seleziona tutte in questa pagina
+    clear_selection: Deseleziona tutto
+    page_selected_notice: Tutte le %{page_count} conversazioni in questa pagina sono selezionate.
+    select_all_matching: Seleziona tutte le %{total} %{scope}
+    all_matching_selected_notice: Tutte le %{count} %{scope} sono selezionate.
+    threads_in_group: conversazioni in %{name}
+    matching_threads_in_group: conversazioni corrispondenti in %{name}
+    matching_threads: conversazioni corrispondenti
+    direct_threads: conversazioni dirette
+    mark_as_read: Segna come lette
+    mark_as_unread: Segna come non lette
+    pin: Fissa in alto
+    unpin: Rimuovi da in alto
+    lock: Blocca
+    unlock: Sblocca
+    tags: Tag
+    move: Sposta
+    delete: Elimina
+    apply: Applica
+    add_tags: Aggiungi tag
+    remove_tags: Rimuovi tag
+    tags_title: Aggiorna tag (%{count} conversazioni)
+    tags_scope_hint: Le modifiche verranno applicate a %{count} %{scope}
+    move_title: Sposta %{count} conversazioni
+    move_scope_hint: Spostamento di %{count} %{scope}
+    move_private_to_public_warning: "%{count} conversazioni private diventeranno pubbliche in %{group_name}"
+    move_direct_anonymous_warning: "%{count} conversazioni selezionate contengono sondaggi anonimi e non possono essere convertite in conversazioni dirette"
+    delete_title: Elimina %{count} conversazioni
+    delete_confirm_with_days: Vuoi eliminare %{count} conversazioni? Verranno eliminate definitivamente dopo %{days} giorni
+    delete_confirm_reversible: Vuoi eliminare %{count} conversazioni? Puoi annullare questa azione
+    confirm_action_title: Applica a %{count} conversazioni
+    confirm_action_body: Applicare %{action} a %{count} %{scope}?
+    queued: Aggiornamento di %{count} conversazioni in background
+    dismissed: "%{count} conversazioni segnate come lette"
+    recalled: "%{count} conversazioni segnate come non lette"
+    pinned: Fissate %{count} conversazioni
+    unpinned: Tolte da in evidenza %{count} conversazioni
+    locked: Bloccate %{count} conversazioni
+    unlocked: Sbloccate %{count} conversazioni
+    tags_updated: Tag aggiornati su %{count} conversazioni
+    moved: Spostate %{count} conversazioni
+    discarded: Eliminate %{count} conversazioni
+    undiscarded: Ripristinate %{count} conversazioni
+    undone: Azione annullata
+    completed: Aggiornate %{count} conversazioni
+  batch_polls:
+    select_poll: Seleziona sondaggio
+    page_selected_notice: Tutti i %{page_count} sondaggi in questa pagina sono selezionati.
+    select_all_matching: Seleziona tutti i %{total} %{scope}
+    all_matching_selected_notice: Tutti i %{count} %{scope} sono selezionati.
+    polls_in_group: sondaggi in %{name}
+    matching_polls_in_group: sondaggi corrispondenti in %{name}
+    matching_polls: sondaggi corrispondenti
+    remind: Promemoria
+    close: Chiudi
+    delete: Elimina
+    remind_title: Invia promemoria (%{count} sondaggi)
+    remind_scope_hint: Invio promemoria per %{count} %{scope}
+    remind_who: A chi vuoi inviare il promemoria?
+    remind_uncast_label: Persone che non hanno votato
+    remind_uncast_with_count: Persone che non hanno votato (%{count})
+    remind_all_label: Tutti gli invitati al voto
+    remind_all_with_count: Tutti gli invitati al voto (%{count})
+    remind_anonymous_uncast_disabled: Sono selezionati sondaggi anonimi, quindi il promemoria può essere inviato solo a tutti gli invitati al voto
+    remind_inactive_warning: "%{count} sondaggi selezionati sono chiusi o non ancora aperti e non possono ricevere promemoria"
+    remind_no_recipients: Nessuno corrisponde ai destinatari selezionati per questi sondaggi
+    remind_preview_error: Impossibile caricare i dettagli del promemoria
+    remind_submit: Invia promemoria
+    reminded: Promemoria inviato a %{users} persone per %{count} sondaggi
+    close_title: Chiudi %{count} sondaggi
+    close_confirm: Vuoi davvero chiudere %{count} sondaggi? La chiusura termina il voto e non può essere annullata
+    closed: Chiusi %{count} sondaggi
+    delete_title: Elimina %{count} sondaggi
+    delete_confirm: Vuoi davvero eliminare %{count} sondaggi? Puoi annullare questa azione
+    discarded: Eliminati %{count} sondaggi
+    undiscarded: Ripristinati %{count} sondaggi
+  batch_members:
+    select_member: Seleziona membro
+    page_selected_notice: Tutti i %{page_count} membri di questa pagina sono selezionati.
+    select_all_matching: Seleziona tutti i %{total} %{scope}
+    all_matching_selected_notice: Tutti i %{count} %{scope} sono selezionati.
+    members_in_group: membri in %{name}
+    matching_members_in_group: membri corrispondenti in %{name}
+    resend: Reinvia
+    role: Ruolo
+    delegate: Delegato
+    make_delegate: Rendi delegato
+    remove_delegate: Rimuovi delegato
+    add_to_subgroup: Aggiungi al sottogruppo
+    set_title: Imposta titolo
+    set_name: Imposta nome
+    history: Cronologia
+    remove: Rimuovi
+    resend_title: Reinvia 1 invito | Reinvia %{count} inviti
+    resend_confirm: Reinviare l'email di invito a 1 persona? | Reinviare l'email di invito a %{count} persone?
+    resent: 1 invito reinviato | %{count} inviti reinviati
+    role_updated: Ruolo aggiornato per 1 membro | Ruolo aggiornato per %{count} membri
+    title_modal_title: Imposta titolo per 1 membro | Imposta titolo per %{count} membri
+    title_scope_hint: Imposterà il titolo per tutti i %{count} %{scope}
+    title_clear_hint: Lascia vuoto per rimuovere i titoli esistenti
+    title_updated: Titolo aggiornato per 1 membro | Titolo aggiornato per %{count} membri
+    delegate_added: 1 membro nominato delegato | %{count} membri nominati delegati
+    delegate_removed: Ruolo di delegato rimosso da 1 membro | Ruolo di delegato rimosso da %{count} membri
+    remove_title: Rimuovi 1 membro | Rimuovi %{count} membri
+    remove_confirm_group: Vuoi davvero rimuovere 1 membro da %{group}? Verrà rimosso anche da eventuali sottogruppi. | Vuoi davvero rimuovere %{count} membri da %{group}? Verranno rimossi anche da eventuali sottogruppi.
+    remove_confirm_subgroup: Vuoi davvero rimuovere 1 membro da %{group}? Resterà nel gruppo principale. | Vuoi davvero rimuovere %{count} membri da %{group}? Resteranno nel gruppo principale.
+    removed: 1 membro rimosso | %{count} membri rimossi
+    subgroup_title: Aggiungi 1 membro al sottogruppo | Aggiungi %{count} membri al sottogruppo
+    subgroup_scope_hint: Aggiungerà tutti i %{count} %{scope} al sottogruppo selezionato
+    subgroup_select_label: Scegli un sottogruppo
+    subgroup_submit: Aggiungi al sottogruppo
+    added_to_subgroup: 1 membro aggiunto a %{subgroup} | %{count} membri aggiunti a %{subgroup}
+    added_to_subgroup_some_existing: Aggiunti %{added} a %{subgroup} (%{existing} già membri)
+    all_already_in_subgroup: Tutti i membri selezionati sono già in %{subgroup}

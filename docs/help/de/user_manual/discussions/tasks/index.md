@@ -1,20 +1,20 @@
 ---
 title: Checklisten
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 65197815928adf8a
   add-a-checklist: 7a3ce80e2c33b3b3
-  checklists-views: 1cdb49c1e6ce972e
+  checklists-views: 720a8ad82fbafd63
   working-with-items: a42a535c2de76541
   intended-limits: 51c393faba5e3a8f
 title_source: 4d03ed9d62c879a9
@@ -55,7 +55,7 @@ Füge in einem zugewiesenen Checklisten-Eintrag ein oder mehrere Daten im Format
 
 Loomio sammelt Checklisten-Einträge aus nicht gesperrten Threads in zwei Ansichten, gruppiert nach dem Thread, der Abstimmung oder dem Kommentar, zu dem sie gehören:
 
-- **Alle Gruppen → Checklisten** zeigt Checklisten-Einträge aus allen deinen Gruppen, in denen du **@erwähnt** wurdest.
+- **Alle Gruppen → Checklisten** zeigt standardmäßig Checklisten-Einträge aus allen deinen Gruppen, in denen du **@erwähnt** wurdest, mit einem Filter zum Wechseln zu **Aus meinen Beiträgen** oder **Zugewiesen oder aus meinen Beiträgen**.
 - **Gruppenseite → Checklisten** zeigt Checklisten-Einträge aus der gesamten Gruppe (und optional aus Untergruppen), mit Filtern für Status (**Zu erledigen**, **Erledigt**, **Verworfen** oder **Alle**), Person, Untergruppe, Kategorie-Schlagwort und Suche.
 
 Jeder Eintrag verlinkt direkt zurück zum ursprünglichen Beitrag, damit du den umgebenden Kontext lesen kannst. Threads und Beiträge mit Checklisten zeigen außerdem einen kompakten Fortschrittszähler (zum Beispiel **2/5**) in Thread-Vorschauen, Eintrags-Überschriften und Checklisten-Karten an, der offene und erledigte Einträge zählt und verworfene ausschließt. Wenn ein Thread gesperrt wird, verschwinden seine Checklisten-Einträge automatisch aus den aktiven Checklisten-Ansichten, bleiben aber im Thread erhalten.

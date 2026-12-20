@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: 3b69051d296e65c3
-  invite-people-to-vote-in-a-poll: 0dd851a2dd26cd89
+  invite-people-to-vote-in-a-poll: caa6d37a82d507d4
   choose-an-audience: 63902b8626f1b322
   check-your-recipients: 526c9daace8a74ed
   invite-guests-or-experts: 25a9081fd52aca0a
-  send-the-invitations: 5277c5bfa465308e
+  send-the-invitations: 40fb79b189c00ce0
   engage-people-while-a-poll-is-running: 72c6d92c44886746
-  add-voters-to-the-poll: 043e3edbba00807a
+  add-voters-to-the-poll: e6c9e5e4b2bdde8c
   remove-people-from-the-poll: 2860929c3695ae8f
-  remind-people-to-vote: ad0a021ece1071c7
+  remind-people-to-vote: 4240c32535fd04ff
   view-notification-history: f8e8d33788f60532
   close-early: 5450e4ffd3288806
   reopen: 461dbf0bceeace64
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: 12413a04979f4789
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -50,7 +50,7 @@ Bruk **Administrer velgere** for å gi personer stemmerett og invitere dem til �
 
 ## Inviter personer til å stemme
 
-Når du starter en avstemning med **Bare utvalgte personer**, åpnes **Administrer velgere** automatisk. Du kan også åpne vinduet ved å velge **Administrer velgere** i avstemningen.
+Når du starter eller planlegger en avstemning, åpnes **Administrer velgere** automatisk, forhåndsutfylt med malens standard velgergruppe – gruppen din (eller tråden), dens [delegater](/en/user_manual/groups/delegated_voters), eller tomt slik at du kan velge bestemte personer. Hvis du lukker vinduet uten å legge til velgere, viser avstemningen en melding om å åpne **Administrer velgere** igjen og gi stemmer. Du kan også åpne vinduet når som helst ved å velge **Administrer velgere** i avstemningen.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ Gjester får tilgang til denne avstemningen. Hvis avstemningen er i en tråd, ka
 
 ### Send invitasjonene
 
-Legg til en melding som forklarer hva du ber personene om å ta stilling til, og velg deretter **Inviter**. La **Send varsler** være merket av for å varsle dem du inviterer, eller fjern avmerkingen for å legge til velgere uten å sende et varsel.
+Når avstemningens egen gruppe (eller tråd, i en direktetråd) er valgt, er **Gi også stemme til personer som blir med i denne gruppen senere** (eller **denne tråden senere**) merket av som standard, slik at fremtidige medlemmer automatisk får en stemme. Fjern avmerkingen når du ønsker et fast manntall, for eksempel ved valg med en skjæringsdato. Når du inviterer delegater eller enkeltpersoner, får nye gruppemedlemmer ikke automatisk en stemme.
 
-For en planlagt avstemning velger du **Legg til velgere**. Personene mottar invitasjonen når avstemningen åpner.
+Legg til en melding som forklarer hva du ber personene om å ta stilling til, og velg deretter **Inviter**. La **Send varsler** være merket av for å varsle dem du inviterer, eller fjern avmerkingen for å legge til velgere uten å sende et varsel – for eksempel når du vil justere [stemmevekter](/en/user_manual/polls/weighted_voting) før du varsler velgerne.
+
+For en planlagt avstemning (inkludert en planlagt anonym avstemning) lar du **Varsle velgerne når avstemningen åpner** være merket av for å varsle velgerne automatisk når avstemningen åpner, eller fjerner avmerkingen for å åpne avstemningen uten varsel, og velger deretter **Legg til velgere**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ For en planlagt avstemning velger du **Legg til velgere**. Personene mottar invi
 
 ### Legg til flere velgere
 
-Du kan når som helst åpne **Administrer velgere** igjen for å legge til personer, også før en planlagt avstemning åpner. Vinduet viser også eksisterende velgere, med de sist tillagte personene først. Skriv inn et navn for å finne noen, eller bruk sideknappene for å bla gjennom en lengre liste.
+Du kan når som helst åpne **Administrer velgere** igjen for å legge til personer, også før en planlagt avstemning åpner. Når automatisk stemmerett for nye medlemmer er slått på, kan du også slå det av her, og for planlagte avstemninger kan du endre om velgerne skal varsles når avstemningen åpner. Vinduet viser også eksisterende velgere, med de sist tillagte personene først. Skriv inn et navn for å finne noen, eller bruk sideknappene for å bla gjennom en lengre liste.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
@@ -129,6 +131,8 @@ Personer kan ikke fjernes fra en anonym avstemning. I avstemninger med [stemmeve
 ### Minn personer på å stemme
 
 Velg **Minn på** i avstemningen, velg mottakerne (for eksempel **Personer som ikke har stemt**), legg til en melding og velg **Minn på** for å sende den.
+
+For å minne velgere på flere åpne avstemninger samtidig åpner du fanen **Avstemninger**, velger avstemningsikonene for avstemningene du vil inkludere, og velger **Minn på**. Du kan minne personer som ikke har stemt, eller alle som er invitert til å stemme; hvis noen av de valgte avstemningene er anonyme, kan påminnelser bare sendes til alle som er invitert til å stemme.
 
 ![En påminnelse adressert til personer som ikke har stemt, med en melding om fristen for beslutningen](proposal_remind.png)
 

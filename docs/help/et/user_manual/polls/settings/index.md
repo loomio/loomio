@@ -2,12 +2,12 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
-  who-can-vote: c9cb72fec8cea6aa
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
+  who-can-vote: ed1f0dd8bef42c67
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -25,12 +25,12 @@ sections:
 generated:
   introduction: 0cdc9e453444ccfb
   setting-up-a-proposal-or-poll: 6d1e1356bdde702f
-  proposal-and-poll-templates: 5c8e19f329fab2b9
+  proposal-and-poll-templates: f1e3728e4fed1aa8
   add-content: d5c143f5f12aae31
   voting-options: fe953a03bf4186a2
-  edit-voting-options: 5f11d3d4d4554a9e
-  opening-time: c6ad21b417f6d0c4
-  who-can-vote: 2c0470567cc4e14e
+  edit-voting-options: 0a05c756fab34119
+  opening-time: f20dbf69e3c71bff
+  who-can-vote: be2c5cc59c939f00
   more-settings: 5a039f189ba87f89
   reminder: dde7fe49d31b68ac
   anonymous-voting: 1ce10c6f8620e520
@@ -50,8 +50,8 @@ title_source: 74a883a037bc227f
 title_generated: 2c87d10e4889a9bb
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -71,7 +71,7 @@ Seadista, kuidas ettepanek või hääletus toimib, kes saab hääletada ja kuida
 
 Vali ettepaneku või hääletuse mall, mida soovid kasutada.
 
-![Ettepaneku vorm alates pealkirjast ja üksikasjadest kuni hääletusvalikute, kestuse, hääletamisõiguse ja kokkupandud paneelini Rohkem seadeid](proposal_new.png)
+![Ettepaneku vorm alates pealkirjast ja üksikasjadest kuni hääletusvalikute, kestuse ja kokkupandud paneelini Rohkem seadeid](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Vali hääletusvaliku kõrval olev pliiatsiikoon, et seda muuta:
 - **Ikoon:** Valiku ikoon, näiteks pöial üles, pöial alla, erapooletu või blokeerin.
 - **Tähendus:** Lause, mis selgitab, mida selle valiku tegemine tähendab.
 - **Põhjenduse küsimus:** Küsimus, mis suunab hääletajaid oma valikut selgitama.
+- **Hääleosakaalu nõue** ja **Välista antud häältest:** Saadaval ettepanekutes, et määrata vastuvõtmise või tagasilükkamise lävendid või välistada antud häältest mõni valik, näiteks **Erapooletu**. Vaata [Hääleosakaalu nõuded](/en/user_manual/polls/vote_share_requirements/).
 
 ![Hääletusvaliku muutmise dialoog, kus on näha väljad Valiku nimi, Ikoon, Tähendus ja Põhjenduse küsimus](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Vali hääletusvaliku kõrval olev pliiatsiikoon, et seda muuta:
 
 Vaikimisi avaneb hääletamine kohe, kui hääletuse alustad. Kui soovid selle hilisemaks ajastada, eemalda märge valikult **Hääletamine avaneb kohe** ja vali avamise kuupäev ja kellaaeg.
 
-Ajastamine annab inimestele enne hääletamise avamist aega aruteluks või võimaldab sul hääletused ette valmistada ja hääletajad eelnevalt lisada. Inimesed näevad ajastatud hääletust enne selle avamist, kuid ei saa hääletada enne avamisaega. Hääletajatele saadetakse teavitus hääletamise avamisel, mitte nende lisamisel.
+Ajastamine annab inimestele enne hääletamise avamist aega aruteluks või võimaldab sul hääletused ette valmistada ja hääletajad eelnevalt lisada. Inimesed näevad ajastatud hääletust enne selle avamist, kuid ei saa hääletada enne avamisaega. Saad valida, kas hääletajaid teavitatakse hääletamise avamisel, vaates [Halda hääletajaid](/en/user_manual/polls/manage_voters).
 
 Ajastatud hääletuse varasemaks avamiseks vali **Muuda hääletust**, märgi **Hääletamine avaneb kohe** ja salvesta.
 
-- **Teavita hääletajaid hääletuse avamisel:** Vaikimisi märgitud, et kõik hääletajad saaksid hääletamise avamisel teavituse. Eemalda märge, et avada hääletamine teavitusi saatmata.
 - **Lõppkuupäev ja -kellaaeg:** Vali, millal hääletamine sulgub. Jäta inimestele hääletamiseks piisavalt aega – näiteks sulge hääletus enne koosolekut või väldi nädalavahetusi, et meeldetuletused jõuaksid kohale sobival ajal. Saad hääletuse varem sulgeda või selle lõppaega pikendada, kuni see on avatud.
 
 <!-- translation-section: who-can-vote -->
 
 ### Kes saab hääletada?
 
-Vali, kes saab hääletusel hääletada:
+Pärast hääletuse alustamist või ajastamist avaneb automaatselt **Halda hääletajaid**, kus saad väljastada hääli ja soovi korral hääletajaid teavitada. Saajate väli on eeltäidetud malli vaikimisi hääletajate sihtrühmaga – **Kõik grupis** (või otselõimes **Kõik lõimes**), **Delegaadid** või tühi valiku **Ainult valitud inimesed** korral.
 
-- **Kõik grupis** (või **Kõik lõimes**): Hääletada saavad kõik, kellel on hääletusele juurdepääs, sealhulgas hiljem liituvad inimesed.
-- **Ainult valitud inimesed:** Hääletada saavad ainult sinu lisatud inimesed. Kasuta seda, kui hääletama peaksid vaid osa liikmetest, näiteks juhatus või komisjon.
-
-Pärast **Ainult valitud inimesed** hääletuse alustamist avaneb **Halda hääletajaid**, kus saad hääletajaid lisada. Hääletajaid saad lisada või eemaldada ka hiljem. Vaata [Halda hääletajaid](/en/user_manual/polls/manage_voters).
+Enne kutsumist saad muuta, kes hääle saab, valida, kas uued grupi või lõime liikmed saavad oma grupi või lõime kutsumisel automaatselt hääle, ning hääletajaid ka hiljem lisada või eemaldada. Vaata [Halda hääletajaid](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

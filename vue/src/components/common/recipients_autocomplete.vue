@@ -75,6 +75,8 @@ export default {
     reset() {
       this.query = '';
       this.recipients = this.initialRecipients;
+      this.newRecipients(this.recipients);
+      this.fetchAvailableAudiences();
       this.fetchAndUpdateSuggestions();
     },
 

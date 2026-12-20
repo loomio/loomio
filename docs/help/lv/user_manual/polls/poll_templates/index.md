@@ -10,7 +10,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
@@ -24,7 +24,7 @@ generated:
   voting-method: 0d0db2afb4a53d3d
   example-title-details-and-tags: 1141b94f40ac8413
   response-options: 2b2c02dc5c72ba27
-  duration-and-settings: c3f75142f99efbc4
+  duration-and-settings: 93e948a00f78b34a
   manage-the-template-list: '0673809856fcddb2'
   who-can-manage-templates: 609e93f22ec97b06
 title: Aptauju veidnes
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: 1d19fd2fc589bb4e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -132,7 +132,9 @@ Definē variantus tā, lai dalībnieki tos varētu atšķirt bez minēšanas. No
 
 Iestati noklusējuma ilgumu, kas atbilst lielākajai daļai veidnes lietojumu. Autors var mainīt slēgšanas laiku atsevišķam balsojumam.
 
-Citi noklusējuma iestatījumi kontrolē rezultātu redzamību, anonīmu balsošanu, [svērto balsošanu](../weighted_voting/), balss pamatojuma prasības, atgādinājumus, kvorumu un metodei specifisku darbību. Plašāku informāciju skati [Priekšlikumu un aptauju iestatījumi](../settings/).
+Izmanto **Kas var balsot?**, lai izvēlētos, kura auditorija ir iepriekš atlasīta sadaļā [Balsotāju pārvaldība](../manage_voters/), kad kāds sāk balsošanu no šīs veidnes: **Visi grupā**, **Delegāti** vai **Tikai izvēlētie cilvēki**.
+
+Citi noklusējuma iestatījumi kontrolē rezultātu redzamību, anonīmu balsošanu, [svērto balsošanu](../weighted_voting/), balss pamatojuma prasības, atgādinājumus, [kvorumu](../quorum/), [balsu īpatsvara prasības](../vote_share_requirements/) un metodei specifisku darbību. Plašāku informāciju skati [Priekšlikumu un aptauju iestatījumi](../settings/).
 
 <!-- translation-section: manage-the-template-list -->
 

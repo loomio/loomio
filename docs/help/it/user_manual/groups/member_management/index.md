@@ -1,15 +1,15 @@
 ---
 title: Membri
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: c3332a7f31fd933f
-  removing-members: 94afe17a706cb773
+  introduction: 53ba796f1396a4b6
+  removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
-  set-title: b860d251a5d7e6e8
+  set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
@@ -17,15 +17,15 @@ sections:
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
   review-membership-requests: adb2b38a2093dabe
-  managing-invitations: b169967a7433ee8c
-  invitation-notification-history: edfe660cfce18887
-  re-send-invitations: eeaab3068492c3d1
-  cancelling-invitations: 90a59e1905eafbf6
+  managing-invitations: 144f5ae0beb7f29b
+  invitation-notification-history: 653e004e90fc7151
+  re-send-invitations: 340ee726e7700efa
+  cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 42800242ae0780bd
-  removing-members: a1a2cef61dc87c9f
+  introduction: dc3b9e6129292095
+  removing-members: de1450c9cd1a8bc4
   leaving-group: 156554937222eff4
-  set-title: c71554e5a1219b2d
+  set-title: 7ec3dc07818feae0
   member-email-addresses: 1dfd13726221e7ea
   send-invitations-via-email: d650a44d08044583
   invite-many-at-once: fe8d294d06ae5dcf
@@ -33,10 +33,10 @@ generated:
   share-a-link-to-your-group: e83e3283abbae2f1
   request-to-join-group: dd61031a670c0586
   review-membership-requests: 7cc9981fa0dbaaed
-  managing-invitations: 43afc750571410c8
-  invitation-notification-history: 83f346b0b6791383
-  re-send-invitations: 9f2d6ab41f156727
-  cancelling-invitations: 3ed95976da953ff0
+  managing-invitations: b5255f1c71a5ed96
+  invitation-notification-history: 7c5d36d2266c5f6d
+  re-send-invitations: 0b226860e8376177
+  cancelling-invitations: 4109b44e08351d69
 title_source: 1044a4c056d0d685
 title_generated: 5c5d29d2390a12bb
 ---
@@ -47,11 +47,13 @@ title_generated: 5c5d29d2390a12bb
 
 La scheda **Membri** nella pagina del tuo gruppo è il luogo in cui puoi visualizzare e cercare nell'elenco dei membri, invitare nuove persone, esaminare le richieste di adesione e gestire l'adesione.
 
-- **[Ruoli e permessi](/en/user_manual/groups/settings/permissions):** assegna **Amministratore**, **Moderatore** o **Membro** dal menu delle azioni di una persona e confronta cosa può fare ciascun ruolo.
+- **[Ruoli e permessi](/en/user_manual/groups/settings/permissions):** seleziona uno o più membri nella scheda **Membri** e usa **Ruolo** per assegnare **Amministratore**, **Moderatore** o **Membro**, e confronta cosa può fare ciascun ruolo.
 - **[Elettori delegati](/en/user_manual/groups/delegated_voters):** contrassegna i membri come delegati in modo che possano essere invitati come pubblico votante.
 - **[Voto ponderato](/en/user_manual/polls/weighted_voting):** usa **Modifica i pesi di voto** per impostare i pesi di voto predefiniti per i membri.
 
-![Menu delle azioni per un membro nella pagina dei membri di All Hands Sailing Club](member_management.png)
+Seleziona l'avatar di una persona nella scheda **Membri** per mostrare le caselle di controllo e la barra degli strumenti delle azioni. Puoi agire su una singola persona, selezionare più persone o estendere la selezione di un'intera pagina a tutti i membri corrispondenti ai filtri correnti. Le modifiche a ruolo, titolo e stato di delegato includono un pulsante **Annulla** nel banner di conferma.
+
+![Barra degli strumenti di selezione dei membri nella pagina dei membri di All Hands Sailing Club](member_management.png)
 
 <!-- translation-section: send-invitations-via-email -->
 
@@ -120,35 +122,35 @@ Per ciascuna richiesta puoi:
 
 ## Gestione degli inviti
 
-Apri il menu dei filtri nella scheda **Membri** e seleziona **Inviti** per visualizzare gli inviti in sospeso. Usa il menu delle azioni accanto a un invito per gestirlo.
+Apri il menu dei filtri nella scheda **Membri** e seleziona **Inviti** per visualizzare gli inviti in sospeso. Seleziona uno o più inviti in sospeso cliccando sui loro avatar per gestirli dalla barra degli strumenti delle azioni.
 
-![Menu delle azioni per un invito in sospeso che mostra le opzioni di cronologia di consegna, nuovo invio e revoca](group_invite_actions.png)
+![Barra degli strumenti per gli inviti in sospeso che mostra le opzioni reinvia, ruolo, titolo, cronologia e rimuovi](group_invite_actions.png)
 
-Puoi anche rendere una persona invitata amministratore del gruppo o impostare il suo titolo (ad esempio, "Ufficiale di regata") prima che accetti.
+Puoi anche assegnare un ruolo o impostare un titolo (ad esempio, "Ufficiale di regata") prima che qualcuno accetti.
 
 <!-- translation-section: invitation-notification-history -->
 
 ### Cronologia di consegna degli inviti
 
-Se qualcuno non riceve l'email di invito, un amministratore del gruppo può verificarne lo stato di consegna. Apri il menu delle azioni accanto al suo nome nella scheda **Membri** e seleziona **Cronologia di consegna degli inviti** per vedere quando sono stati inviati gli inviti ed eventuali problemi di consegna registrati.
+Se qualcuno non riceve l'email di invito, un amministratore del gruppo può verificarne lo stato di consegna. Seleziona l'avatar di quella persona nella scheda **Membri** e scegli **Cronologia** per vedere quando sono stati inviati gli inviti ed eventuali problemi di consegna registrati.
 
 <!-- translation-section: re-send-invitations -->
 
 ### Invia di nuovo gli inviti
 
-Se qualcuno ha perso o non ha ricevuto l'email di invito, apri il menu delle azioni accanto al suo nome nella scheda **Membri** e seleziona **Invia di nuovo invito**.
+Se qualcuno ha perso o non ha ricevuto l'email di invito, seleziona uno o più inviti in sospeso nella scheda **Membri** e scegli **Reinvia**.
 
 <!-- translation-section: cancelling-invitations -->
 
 ### Revoca degli inviti
 
-Se hai inserito l'indirizzo email sbagliato o non desideri più invitare qualcuno, apri il menu delle azioni accanto al suo invito nella scheda **Membri** e seleziona **Revoca invito**.
+Se hai inserito l'indirizzo email sbagliato o non desideri più invitare qualcuno, seleziona uno o più inviti in sospeso nella scheda **Membri** e scegli **Rimuovi**.
 
 <!-- translation-section: set-title -->
 
 ## Imposta titolo
 
-Il titolo di un membro indica il suo ruolo nel gruppo o l'organizzazione che rappresenta. Tu o un amministratore del gruppo potete impostare o modificare il tuo titolo selezionando **Imposta titolo** dal menu delle azioni accanto al tuo nome nella scheda **Membri**.
+Il titolo di un membro indica il suo ruolo nel gruppo o l'organizzazione che rappresenta. Seleziona il tuo avatar nella scheda **Membri** e scegli **Imposta titolo** per aggiornare il tuo titolo. Gli amministratori del gruppo possono selezionare uno o più membri e scegliere **Imposta titolo** per impostare o rimuovere i titoli di più persone contemporaneamente.
 
 ![Finestra modale Imposta titolo che mostra il titolo del ruolo di un membro in All Hands Sailing Club](member_set_title_modal.png)
 
@@ -170,7 +172,7 @@ Puoi anche cercare i membri per indirizzo email nella scheda **Membri** per trov
 
 Gli amministratori del gruppo possono rimuovere chiunque dal gruppo. I moderatori che hanno il permesso di invitare membri e approvare le richieste di iscrizione possono anche rimuovere i membri normali e annullare gli inviti in sospeso, ma solo gli amministratori del gruppo possono rimuovere altri amministratori del gruppo o moderatori.
 
-Per rimuovere una persona, apri il menu delle azioni accanto al suo nome e seleziona **Rimuovi dal gruppo**.
+Per rimuovere una o più persone, seleziona i loro avatar nella scheda **Membri** e scegli **Rimuovi**. In un gruppo principale con sottogruppi, puoi anche selezionare i membri accettati e scegliere **Aggiungi al sottogruppo** per aggiungerli insieme a un sottogruppo.
 
 Quando una persona viene rimossa da un gruppo:
 

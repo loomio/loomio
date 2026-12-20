@@ -1,10 +1,10 @@
 ---
 title: Шаблоны голосований
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: 73e88598c4f52376
   example-title-details-and-tags: 111c6f62b4c7035d
   response-options: 1e3799666f0faaf0
-  duration-and-settings: a84635f43d39201d
+  duration-and-settings: a27b29868de8802c
   manage-the-template-list: ce1a6b8d38481600
   save-a-poll-as-a-template: 17d0c07a171c4f6b
   start-a-new-template: 234608ce324623fc
@@ -132,7 +132,9 @@ title_generated: 791f225f6cb4ad29
 
 Задайте продолжительность по умолчанию, которая подходит для большинства случаев использования шаблона. Автор может изменить время закрытия отдельного опроса.
 
-Другие настройки по умолчанию определяют видимость результатов, анонимное голосование, [взвешенное голосование](../weighted_voting/), требования к указанию причины выбора, напоминания, кворум и особенности конкретного способа голосования. Подробнее см. [Настройки предложений и опросов](../settings/).
+Используйте настройку **Кто может голосовать?**, чтобы выбрать, какая аудитория будет выбрана по умолчанию в разделе [Управление голосующими](../manage_voters/) каждый раз, когда кто-то начинает голосование по этому шаблону: **Все в группе**, **Делегаты** или **Только выбранные люди**.
+
+Другие настройки по умолчанию определяют видимость результатов, анонимное голосование, [взвешенное голосование](../weighted_voting/), требования к указанию причины выбора, напоминания, [кворум](../quorum/), [требования к доле голосов](../vote_share_requirements/) и особенности конкретного способа голосования. Подробнее см. [Настройки предложений и опросов](../settings/).
 
 <!-- translation-section: manage-the-template-list -->
 

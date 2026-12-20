@@ -20,7 +20,16 @@ export var approximate = function(date, zone, dateTimePref) {
   if (differenceInHours(now, date) < 24) {
     return formatDistanceStrict(date, new Date(), {addSuffix: true, locale: dateLocale});
   } else if (isSameYear(date, now)) {
-    return format(date, "MMMM d", {locale: dateLocale});
+    try {
+      const bcp47 = (I18n.global.locale?.value || I18n.global.locale || 'en').replace('_', '-');
+      return new Intl.DateTimeFormat(bcp47, {
+        month: 'short',
+        day: 'numeric',
+        timeZone: zone || undefined
+      }).format(date);
+    } catch (_e) {
+      return format(date, "MMM d", {locale: dateLocale});
+    }
   } else {
     switch (dateTimePref) {
       case 'day_iso': case 'iso':

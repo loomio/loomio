@@ -1,14 +1,14 @@
 ---
 title: Membres délégués au vote
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 31bd83e879cf3c1f
+  introduction: ad354b90c6cb3651
 title_source: 71bebf9802e7d67d
 title_generated: 318a12845c98f263
 ---
@@ -21,16 +21,16 @@ Utilisez les délégués lorsque tous les membres d’un groupe doivent partager
 
 Utilisez plutôt un sous-groupe privé lorsque ces membres ont également besoin de discussions, de fichiers ou d’une liste des membres auxquels les autres membres ne doivent pas avoir accès.
 
-Seul un administrateur du groupe peut attribuer ou retirer le statut de délégué. Dans l’onglet **Membres** de la page de votre groupe, ouvrez le menu d’actions à côté du nom d’une personne et sélectionnez **Faire déléguer**. Sélectionnez **Révoquer le délégué** dans le même menu pour retirer cette désignation.
+Seul un administrateur du groupe peut attribuer ou retirer le statut de délégué. Dans l’onglet **Membres** de la page de votre groupe, sélectionnez un ou plusieurs membres en cliquant sur leur avatar, puis choisissez **Nommer délégué** (ou **Retirer le rôle de délégué** pour retirer cette désignation).
 
-![Action Faire déléguer dans le menu d’un membre](member_make_delegate.png)
+![Action Nommer délégué dans la barre d’outils de sélection des membres](member_make_delegate.png)
 
-Pour créer un sondage ou une proposition où seuls les délégués peuvent voter, sélectionnez **Personnes sélectionnées uniquement** dans les paramètres du sondage.
+Pour faire des délégués les électeurs par défaut d’un processus de décision récurrent, définissez **Qui peut voter ?** sur **Délégués** dans un [modèle de sondage](/en/user_manual/polls/poll_templates). Chaque fois qu’une personne lance un vote à partir de ce modèle, **Délégués de [nom du groupe]** est présélectionné dans **Gérer les électeurs**.
 
-![Paramètre Personnes sélectionnées uniquement lors de la création d’une proposition](poll_invited_people_only.png)
+![Paramètre Qui peut voter défini sur Délégués dans un modèle de sondage](poll_invited_people_only.png)
 
-Lorsque vous choisissez les personnes à inviter à voter, sélectionnez **Délégués de [nom du groupe]**.
+Pour un sondage individuel, lorsque **Gérer les électeurs** s’ouvre après le lancement du sondage, retirez le groupe présélectionné et sélectionnez **Délégués de [nom du groupe]**.
 
-![Option Délégués de All Hands Sailing Club dans le formulaire d’invitation à voter](poll_invite_delegates_group.png)
+![Option Délégués de All Hands Sailing Club dans Gérer les électeurs](poll_invite_delegates_group.png)
 
 Pour consulter la liste de tous les délégués d’un groupe, ouvrez l’onglet **Membres** et sélectionnez **Délégués** dans le menu de filtrage.

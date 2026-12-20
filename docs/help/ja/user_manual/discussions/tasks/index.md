@@ -1,20 +1,20 @@
 ---
 title: チェックリスト
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 436a8873d6a59ff9
   add-a-checklist: 422895c71c78cbd2
-  checklists-views: 82e715a4735fcacb
+  checklists-views: 281b598627cfe512
   working-with-items: eef734778f7df3a4
   intended-limits: 61ed08eb2ccc56b8
 title_source: 4d03ed9d62c879a9
@@ -55,7 +55,7 @@ Markdownで記述する場合は、標準のチェックボックス構文を使
 
 Loomioでは、ロックされていないスレッドのチェックリスト項目が2つのビューにまとめられ、所属するスレッド、アンケート、またはコメントごとにグループ化されます。
 
-- **全てのグループ → チェックリスト** には、参加している全グループのうち、自分が **@メンション** されているチェックリスト項目が表示されます。
+- **全てのグループ → チェックリスト** では、デフォルトで参加している全グループのうち、自分が **@メンション** されているチェックリスト項目が表示され、フィルターで **自分の投稿から** または **割り当てまたは自分の投稿から** に切り替えられます。
 - **グループページ → チェックリスト** には、グループ全体（および必要に応じてサブグループ）のチェックリスト項目が表示され、ステータス（**未完了**、**完了**、**却下**、**全て**）、担当者、サブグループ、カテゴリータグ、検索で絞り込めます。
 
 各項目は元の投稿に直接リンクしているため、前後の背景説明を確認できます。また、チェックリストを含むスレッドや投稿では、スレッドのプレビュー、項目のヘッダー、およびチェックリストのカードにコンパクトな完了カウンター（**2/5** など）が表示され、却下された項目を除いた未完了および完了済みの項目数が集計されます。スレッドがロックされると、そのチェックリスト項目はスレッド内にそのまま残りますが、アクティブなチェックリストビューからは自動的に除外されます。

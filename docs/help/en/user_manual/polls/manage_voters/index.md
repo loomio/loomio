@@ -11,7 +11,7 @@ Use **Manage voters** to give people a vote and invite them to take part in a pr
 
 ## Invite people to vote
 
-After you start a poll with **Selected people only**, **Manage voters** opens automatically. You can also open it by selecting **Manage voters** on the poll.
+After you start or schedule a poll, **Manage voters** opens automatically, prefilled with the template's default voter audience—your group (or thread), its [delegates](/en/user_manual/groups/delegated_voters), or blank so you can pick specific people. If you close the window without adding voters, the poll shows a prompt to reopen **Manage voters** and issue votes. You can also open it at any time by selecting **Manage voters** on the poll.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -59,9 +59,11 @@ Guests receive access to this poll. If the poll is inside a thread, they can als
 
 ### Send the invitations
 
-Add a message explaining what you are asking people to decide, then select **Invite**. Leave **Send notifications** checked to notify the people you are inviting, or uncheck it to add voters without sending a notification.
+When your poll's own group (or thread, in a direct thread) is selected, **Also issue votes to people who join this group later** (or **this thread later**) is checked by default so future members automatically receive a vote. Uncheck it when you want a fixed voter roll, such as for a cutoff-date election. When inviting delegates or individual people, new group members do not automatically receive a vote.
 
-For a scheduled poll, select **Add voters**. People receive their invitation when voting opens.
+Add a message explaining what you are asking people to decide, then select **Invite**. Leave **Send notifications** checked to notify the people you are inviting, or uncheck it to add voters without sending a notification—for example, when you want to adjust [vote weights](/en/user_manual/polls/weighted_voting) before notifying voters.
+
+For a scheduled poll (including a scheduled anonymous poll), leave **Notify voters when voting opens** checked to notify voters automatically at the opening time, or uncheck it to open voting quietly, then select **Add voters**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -73,7 +75,7 @@ For a scheduled poll, select **Add voters**. People receive their invitation whe
 
 ### Add more voters
 
-You can reopen **Manage voters** to add people at any time, including before a scheduled poll opens. The window also lists existing voters, with the most recently added people first. Type a name to find someone, or use the page controls to browse a longer list.
+You can reopen **Manage voters** to add people at any time, including before a scheduled poll opens. When automatic voting for new members is enabled, you can also turn it off here, and for scheduled polls you can change whether voters are notified when voting opens. The window also lists existing voters, with the most recently added people first. Type a name to find someone, or use the page controls to browse a longer list.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
@@ -90,6 +92,8 @@ People cannot be removed from an anonymous poll. In polls with [vote weights](/e
 ### Remind people to vote
 
 Select **Remind** on the poll, choose the recipients (such as **People who haven't voted**), add a message, and select **Remind** to send it.
+
+To remind voters across several open polls at once, open the **Polls** tab, select the poll icons for the polls you want to include, and choose **Remind**. You can remind people who have not voted or everyone invited to vote; if any selected poll is anonymous, reminders can only be sent to everyone invited to vote.
 
 ![A reminder addressed to people who have not voted, with a message about the decision deadline](proposal_remind.png)
 

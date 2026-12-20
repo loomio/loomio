@@ -2,23 +2,23 @@
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 7940c3016bea1c9c
   add-a-checklist: 71baa0073e26cd93
-  checklists-views: 98b93b18f4d7629f
+  checklists-views: b2a0bbea31b2bd63
   working-with-items: 0a2eeb02686bfabf
   intended-limits: a207700a12b2fff7
 title: Tjeklister
 title_source: 4d03ed9d62c879a9
 title_generated: d61596e0f6a7a4c6
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Inkluder en eller flere datoer i formatet `YYYY-MM-DD` (for eksempel `2026-12-18
 
 Loomio samler tjeklistepunkter fra ulåste tråde i to visninger, grupperet efter den tråd, afstemning eller kommentar, de tilhører:
 
-- **Alle grupper → Tjeklister** viser tjeklistepunkter på tværs af dine grupper, hvor du er **@nævnt**.
+- **Alle grupper → Tjeklister** viser som standard tjeklistepunkter på tværs af dine grupper, hvor du er **@nævnt**, med et filter til at skifte til **Fra mine indlæg** eller **Tildelt eller fra mine indlæg**.
 - **Gruppeside → Tjeklister** viser tjeklistepunkter på tværs af gruppen (og eventuelt undergrupper) med filtre for status (**Skal gøres**, **Udført**, **Afvist** eller **Alle**), person, undergruppe, kategoritag og søgning.
 
 Hvert punkt linker direkte tilbage til kildeindlægget, så du kan læse den omkringliggende kontekst. Tråde og indlæg med tjeklister viser også en kompakt fuldførelsestæller (såsom **2/5**) på forhåndsvisninger af tråde, overskrifter på punkter og Tjeklister-kort, som tæller åbne og udførte punkter, mens afviste punkter udelades. Når en tråd låses, forsvinder dens tjeklistepunkter automatisk fra de aktive Tjeklister-visninger, mens de forbliver intakte i tråden.

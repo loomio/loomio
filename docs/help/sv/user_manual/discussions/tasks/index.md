@@ -2,23 +2,23 @@
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 1a04e8b6bca0b1d2
   add-a-checklist: 5a98fe86415bcb34
-  checklists-views: c78561b407f99109
+  checklists-views: 05bee48907f48671
   working-with-items: ac9e4cdb2beb3d1b
   intended-limits: 02d193dd5ef2ecc4
 title: Checklistor
 title_source: 4d03ed9d62c879a9
 title_generated: 7f1874c21bbac4c5
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Lägg till ett eller flera datum i formatet `YYYY-MM-DD` (till exempel `2026-12-
 
 Loomio samlar checklistepunkter från olåsta trådar i två vyer, grupperade efter den tråd, omröstning eller kommentar de tillhör:
 
-- **Alla grupper → Checklistor** visar checklistepunkter i alla dina grupper där du är **@nämnd**.
+- **Alla grupper → Checklistor** visar som standard checklistepunkter i alla dina grupper där du är **@nämnd**, med ett filter för att byta till **Från mina inlägg** eller **Tilldelade eller från mina inlägg**.
 - **Gruppsida → Checklistor** visar checklistepunkter i hela gruppen (och valfritt undergrupper), med filter för status (**Att göra**, **Klar**, **Avfärdad** eller **Alla**), person, undergrupp, kategoritagg och sökning.
 
 Varje punkt länkar direkt tillbaka till källinlägget så att du kan läsa den omgivande kontexten. Trådar och inlägg med checklistor visar också en kompakt framstegsräknare (till exempel **2/5**) på trådförhandsvisningar, rubriker och kort i Checklistor, som räknar öppna och klara punkter och exkluderar avfärdade. När en tråd låses försvinner dess checklistepunkter automatiskt från aktiva vyer för Checklistor samtidigt som de finns kvar i tråden.

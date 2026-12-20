@@ -44,6 +44,13 @@ sl:
     task_placeholder: Dodajte točko ({'@'}omemba za dodelitev, LLLL-MM-DD za opomnik)
     set_reminder: Nastavite opomnik
     reminder_date_tooltip: Na ta datum bo vsem dodeljenim poslan opomnik
+    from_my_posts: Iz mojih objav
+    assigned_or_from_my_posts: Dodeljeno ali iz mojih objav
+    scope_hint_assigned: Prikaže točke kontrolnih seznamov, v katerih ste {'@'}omenjeni. Odprite zavihek Kontrolni seznami skupine, da vidite vse točke v tej skupini.
+    scope_hint_from_my_posts: Prikaže točke kontrolnih seznamov v objavah, ki ste jih ustvarili. Odprite zavihek Kontrolni seznami skupine, da vidite vse točke v tej skupini.
+    scope_hint_all: Prikaže točke kontrolnih seznamov, v katerih ste {'@'}omenjeni, ali tiste v objavah, ki ste jih ustvarili. Odprite zavihek Kontrolni seznami skupine, da vidite vse točke v tej skupini.
+    no_tasks_from_my_posts: V objavah, ki ste jih ustvarili, ni točk kontrolnih seznamov
+    no_tasks_assigned_or_from_my_posts: Ni točk kontrolnih seznamov, dodeljenih vam ali v objavah, ki ste jih ustvarili
   templates:
     template_gallery: Galerija predlog
     title_template: Predloga %{title}
@@ -366,7 +373,9 @@ sl:
       export_json: Izvozi JSON
       import_json: Uvozi JSON
       save_as_template: Shranite kot predlogo
+      undo: Razveljavite
       dismiss: Opustite
+      select: Izberite
     formatting_help:
       label: Oblikovanje
       title: Naučite se uporabljati Markdown za oblikovanje besedila
@@ -1529,7 +1538,6 @@ sl:
     parent_group_members_can_see_private_threads: Člani nadrejene skupine lahko vidijo zasebne niti
     parent_group_members_can_see_private_threads_help: Dovolite članom skupine %{parent}, da vidijo niti in ankete v tej skupini, vendar v njih ne sodelujejo
     members_can_announce: Člani lahko obvestijo vse v skupini
-    members_can_announce_help: Omogočite članom, da vse v skupini obvestijo o niti ali anketi
     members_can_add_members: Člani lahko povabijo člane
     members_can_add_members_help: Dovolite članom, da povabijo ljudi, da se pridružijo tej skupini
     members_can_add_guests: Člani lahko povabijo goste
@@ -1589,6 +1597,7 @@ sl:
     role_option_moderators: Moderatorji in skrbniki skupine
     role_option_admins: Samo skrbniki skupine
     who_can_add_members_help: Določite, katere vloge lahko povabijo ljudi v to skupino in pregledujejo prošnje za pridružitev. Moderatorji s tem dovoljenjem lahko odstranijo tudi navadne člane.
+    members_can_announce_help: Dovolite članom, da obvestijo vse v skupini o niti ali z @omembo skupine
   group_export_modal:
     title: Izvoz podatkov skupine
     body: <p>Kopijo podatkov svoje skupine lahko prenesete kadar koli. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Izvedi več.</a></p><p> Izpolnitev traja nekaj minut, odvisno od velikosti vaše skupine. Ko bo pripravljena, boste prejeli e-poštno sporočilo s povezavo za prenos datoteke.</p>
@@ -1845,6 +1854,8 @@ sl:
     replies_count: "%{count} odgovorov"
     unread_count: "%{count} neprebranih"
     items_count: "%{count} elementov"
+    active_polls: 1 odprta anketa | %{count} odprtih anket
+    muted: Utišano
   dashboard_page:
     polls_to_vote_on: Ankete za glasovanje
     no_polls_to_vote_on: Ni anket, za katere bi morali glasovati
@@ -2117,6 +2128,27 @@ sl:
     name_lte_assigned_vote_weight: "%{name} ne sme preseči %{percent}% skupne dodeljene teže glasov"
     name_gte_weighted_votes_cast: "%{name} potrebuje vsaj %{percent}% oddanih uteženih glasov"
     name_lte_weighted_votes_cast: "%{name} ne sme preseči %{percent}% oddanih uteženih glasov"
+    more_than: Več kot
+    less_than: Manj kot
+    must_be_less_than_100: Mora biti manj kot 100 %
+    must_be_greater_than_0: Mora biti več kot 0 %
+    exclude_from_votes_cast: Izključite iz oddanih glasov
+    exclude_from_votes_cast_hint: Še vedno šteje za kvorum, vendar je izključeno iz »% oddanih glasov«
+    exclude_from_vote_weight_cast_hint: Še vedno šteje za kvorum, vendar je izključeno iz »% oddane teže glasov«
+    excluded_from_votes_cast: Izključeno iz oddanih glasov
+    requirement_excluding: "%{requirement} (brez %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} potrebuje več kot %{percent} % upravičene teže glasov"
+    name_lt_eligible_vote_weight: "%{name} mora prejeti manj kot %{percent} % upravičene teže glasov"
+    name_gt_vote_weight_cast: "%{name} potrebuje več kot %{percent} % oddane teže glasov"
+    name_lt_vote_weight_cast: "%{name} mora prejeti manj kot %{percent} % oddane teže glasov"
+    gt_score_percent: Potrebuje več kot %{percent} % oddanih glasov
+    gt_voter_percent: Potrebuje več kot %{percent} % upravičenih volivcev
+    lt_score_percent: Mora prejeti manj kot %{percent} % oddanih glasov
+    lt_voter_percent: Mora prejeti manj kot %{percent} % upravičenih volivcev
+    name_gt_score_percent: "%{name} potrebuje več kot %{percent} % oddanih glasov"
+    name_gt_voter_percent: "%{name} potrebuje več kot %{percent} % upravičenih volivcev"
+    name_lt_score_percent: "%{name} mora prejeti manj kot %{percent} % oddanih glasov"
+    name_lt_voter_percent: "%{name} mora prejeti manj kot %{percent} % upravičenih volivcev"
   poll_common:
     write_your_response: Napišite svoj odgovor
     rank_at_least_one_candidate: Razvrstite vsaj enega kandidata
@@ -2366,6 +2398,7 @@ sl:
     legacy_vote_reasons_description: Razlogi za glasove, oddane z uporabo starejše anonimne oblike glasovanja, so prikazani kot navadno besedilo
     anonymous_voting_participant_notice: Glasovanje je anonimno. Po oddaji glasu ga ne morete pregledati ali spremeniti. Rezultati niso na voljo, dokler glasovanje ni zaključeno.
     votes_have_different_weights: Glasovi v tej anketi imajo različno težo, zato nekateri štejejo več kot drugi.
+    no_voters_yet: V ta %{poll_type} še ni dodanih volivcev.
   poll_common_collapsed:
     by_who: avtor %{name}
   poll_common_calendar_invite:
@@ -2965,6 +2998,10 @@ sl:
     short_reason_can_be_helpful: Kratke razloge za glasovanje je lažje razumeti. Zbirka jedrnatih razlogov je odličen vir za sprejemanje odločitev.
     shuffle_options: Možnosti naključnega predvajanja
     selected_people_only: Samo izbrane osebe
+    voter_audience_group: Vsi v skupini
+    voter_audience_delegates: Delegati
+    voter_audience_none: Samo izbrane osebe
+    voter_audience_hint: Vnaprej izbrano v Upravljanju volivcev ob začetku ankete iz te predloge
   poll_common_form:
     quorum: Kvorum
     participation_quorum: Kvorum za udeležbo
@@ -3123,7 +3160,11 @@ sl:
     quorum_more_than: Več kot
     quorum_vote_weight_placeholder_gt: Odstotek teže upravičenih glasov (0–99)
     quorum_voters_placeholder_gt: Odstotek upravičenih volivcev (0–99)
-    anonymous_weighted_voting_note: Pri anonimnem glasovanju rezultati prikazujejo le utežene seštevke, teže glasov pa se zaklenejo, ko se glasovanje začne. Edinstvene ali velike teže lahko vseeno razkrijejo, kako so nekateri glasovali.
+    issue_votes_to_new_group_members: Dodelite glasove tudi osebam, ki se tej skupini pridružijo pozneje
+    issue_votes_to_new_thread_members: Dodelite glasove tudi osebam, ki se tej niti pridružijo pozneje
+    new_group_members_receive_votes: Novi člani skupine samodejno prejmejo glas
+    new_thread_members_receive_votes: Novi člani niti samodejno prejmejo glas
+    no_delegates_in_group_hint: Ta predloga privzeto uporablja delegate, vendar noben član te skupine še ni označen kot delegat.
   poll_receipts_page:
     participation_status_requires_min_votes: To prikazuje, kdo je bil upravičen do glasovanja. Ali je posamezna oseba glasovala, se prikaže šele, ko glasujejo vsaj %{count} osebe.
     see_votes_if_quorum_reached: Če je glasovanje končano in je dosežen kvorum, boste videli, kdo je glasoval.
@@ -3629,3 +3670,120 @@ sl:
     back: Nazaj
     notify: Obvestite
     link_to: Povezava do
+  batch_topics:
+    select_thread: Izberite nit
+    selected_count: "%{count} izbranih"
+    select_all_on_page: Izberite vse na tej strani
+    clear_selection: Počistite izbor
+    page_selected_notice: Izbranih je vseh %{page_count} niti na tej strani.
+    select_all_matching: Izberite vseh %{total} %{scope}
+    all_matching_selected_notice: Izbranih je vseh %{count} %{scope}.
+    threads_in_group: niti v %{name}
+    matching_threads_in_group: ujemajočih se niti v %{name}
+    matching_threads: ujemajočih se niti
+    direct_threads: neposrednih niti
+    mark_as_read: Označite kot prebrano
+    mark_as_unread: Označite kot neprebrano
+    pin: Pripnite
+    unpin: Odpnite
+    lock: Zaklenite
+    unlock: Odklenite
+    tags: Oznake
+    move: Premaknite
+    delete: Izbrišite
+    apply: Uporabite
+    add_tags: Dodajte oznake
+    remove_tags: Odstranite oznake
+    tags_title: Posodobite oznake (%{count} niti)
+    tags_scope_hint: Spremembe bodo veljale za %{count} %{scope}
+    move_title: Premaknite %{count} niti
+    move_scope_hint: Premikanje %{count} %{scope}
+    move_private_to_public_warning: "%{count} zasebnih niti bo postalo javnih v %{group_name}"
+    move_direct_anonymous_warning: "%{count} izbranih niti vsebuje anonimne ankete in jih ni mogoče pretvoriti v neposredne niti"
+    delete_title: Izbrišite %{count} niti
+    delete_confirm_with_days: Ali ste prepričani, da želite izbrisati %{count} niti? Trajno bodo izbrisane čez %{days} dni
+    delete_confirm_reversible: Ali ste prepričani, da želite izbrisati %{count} niti? To dejanje lahko razveljavite
+    confirm_action_title: Uporabite za %{count} niti
+    confirm_action_body: Uporabite %{action} za %{count} %{scope}?
+    queued: Posodabljanje %{count} niti v ozadju
+    dismissed: "%{count} niti označenih kot prebranih"
+    recalled: "%{count} niti označenih kot neprebranih"
+    pinned: Pripetih %{count} niti
+    unpinned: Odpetih %{count} niti
+    locked: Zaklenjenih %{count} niti
+    unlocked: Odklenjenih %{count} niti
+    tags_updated: Posodobljene oznake za %{count} niti
+    moved: Premaknjenih %{count} niti
+    discarded: Izbrisanih %{count} niti
+    undiscarded: Obnovljenih %{count} niti
+    undone: Dejanje razveljavljeno
+    completed: Posodobljenih %{count} niti
+  batch_polls:
+    select_poll: Izberite anketo
+    page_selected_notice: Izbranih je vseh %{page_count} anket na tej strani.
+    select_all_matching: Izberite vseh %{total} %{scope}
+    all_matching_selected_notice: Izbranih je vseh %{count} %{scope}.
+    polls_in_group: anket v %{name}
+    matching_polls_in_group: ustreznih anket v %{name}
+    matching_polls: ustreznih anket
+    remind: Opomnite
+    close: Zaprite
+    delete: Izbrišite
+    remind_title: Pošljite opomnik (%{count} anket)
+    remind_scope_hint: Pošiljanje opomnika za %{count} %{scope}
+    remind_who: Koga želite opomniti?
+    remind_uncast_label: Osebe, ki še niso glasovale
+    remind_uncast_with_count: Osebe, ki še niso glasovale (%{count})
+    remind_all_label: Vsi povabljeni h glasovanju
+    remind_all_with_count: Vsi povabljeni h glasovanju (%{count})
+    remind_anonymous_uncast_disabled: Izbrane so anonimne ankete, zato je opomnike mogoče poslati le vsem povabljenim h glasovanju
+    remind_inactive_warning: "%{count} izbranih anket je zaprtih ali še ni odprtih, zato opomnika ni mogoče poslati"
+    remind_no_recipients: Nihče ne ustreza izbranim prejemnikom za te ankete
+    remind_preview_error: Podrobnosti opomnika ni bilo mogoče naložiti
+    remind_submit: Pošljite opomnik
+    reminded: Opomniki poslani %{users} osebam za %{count} anket
+    close_title: Zaprite %{count} anket
+    close_confirm: Ali ste prepričani, da želite zapreti %{count} anket? Zaprtje zaključi glasovanje in ga ni mogoče razveljaviti
+    closed: Zaprtih %{count} anket
+    delete_title: Izbrišite %{count} anket
+    delete_confirm: Ali ste prepričani, da želite izbrisati %{count} anket? To dejanje lahko razveljavite
+    discarded: Izbrisanih %{count} anket
+    undiscarded: Obnovljenih %{count} anket
+  batch_members:
+    select_member: Izberite člana
+    page_selected_notice: Izbranih je vseh %{page_count} članov na tej strani.
+    select_all_matching: Izberite vseh %{total} %{scope}
+    all_matching_selected_notice: Izbranih je vseh %{count} %{scope}.
+    members_in_group: članov v %{name}
+    matching_members_in_group: ustreznih članov v %{name}
+    resend: Pošljite znova
+    role: Vloga
+    delegate: Delegat
+    make_delegate: Določite kot delegata
+    remove_delegate: Odstranite vlogo delegata
+    add_to_subgroup: Dodajte v podskupino
+    set_title: Nastavite naziv
+    set_name: Nastavite ime
+    history: Zgodovina
+    remove: Odstranite
+    resend_title: Znova pošljite 1 povabilo | Znova pošljite %{count} povabil
+    resend_confirm: Znova pošljete e-poštno povabilo 1 osebi? | Znova pošljete e-poštno povabilo %{count} osebam?
+    resent: Znova poslano 1 povabilo | Znova poslanih %{count} povabil
+    role_updated: Vloga posodobljena za 1 člana | Vloga posodobljena za %{count} članov
+    title_modal_title: Nastavite naziv za 1 člana | Nastavite naziv za %{count} članov
+    title_scope_hint: To bo nastavilo naziv za vseh %{count} %{scope}
+    title_clear_hint: Pustite prazno, da počistite obstoječe nazive
+    title_updated: Naziv posodobljen za 1 člana | Naziv posodobljen za %{count} članov
+    delegate_added: 1 član določen kot delegat | %{count} članov določenih kot delegati
+    delegate_removed: Vloga delegata odstranjena 1 članu | Vloga delegata odstranjena %{count} članom
+    remove_title: Odstranite 1 člana | Odstranite %{count} članov
+    remove_confirm_group: Ali ste prepričani, da želite odstraniti 1 člana iz %{group}? Odstranjen bo tudi iz vseh podskupin. | Ali ste prepričani, da želite odstraniti %{count} članov iz %{group}? Odstranjeni bodo tudi iz vseh podskupin.
+    remove_confirm_subgroup: Ali ste prepričani, da želite odstraniti 1 člana iz %{group}? Ostal bo v nadrejeni skupini. | Ali ste prepričani, da želite odstraniti %{count} članov iz %{group}? Ostali bodo v nadrejeni skupini.
+    removed: Odstranjen 1 član | Odstranjenih %{count} članov
+    subgroup_title: Dodajte 1 člana v podskupino | Dodajte %{count} članov v podskupino
+    subgroup_scope_hint: To bo dodalo vseh %{count} %{scope} v izbrano podskupino
+    subgroup_submit: Dodajte v podskupino
+    added_to_subgroup: Dodan 1 član v %{subgroup} | Dodanih %{count} članov v %{subgroup}
+    added_to_subgroup_some_existing: Dodanih %{added} v %{subgroup} (%{existing} že članov)
+    all_already_in_subgroup: Vsi izbrani člani so že v %{subgroup}
+    subgroup_select_label: Izbira podskupine

@@ -2,12 +2,12 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
-  who-can-vote: c9cb72fec8cea6aa
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
+  who-can-vote: ed1f0dd8bef42c67
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -25,12 +25,12 @@ sections:
 generated:
   introduction: 40230917aeeefd26
   setting-up-a-proposal-or-poll: 538397b76c86383c
-  proposal-and-poll-templates: e3e0487c0415c778
+  proposal-and-poll-templates: 2ca30322b4c01454
   add-content: 3e0d36455c63dbc9
   voting-options: 19b1331f4c61f584
-  edit-voting-options: 933da8269ec994b6
-  opening-time: 66f12026e717a06b
-  who-can-vote: 75793eb6a11c56cc
+  edit-voting-options: 8946586397286bd3
+  opening-time: 9ba962773d9c02b9
+  who-can-vote: 0ec357d6a732f9d8
   more-settings: 7225763e04f2e022
   reminder: 1748ac8c32a84779
   anonymous-voting: ad6e1503eebd5d29
@@ -50,8 +50,8 @@ title_source: 74a883a037bc227f
 title_generated: 115bced49291a6a0
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -71,7 +71,7 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 사용할 제안 또는 투표 템플릿을 선택하세요.
 
-![제목과 상세 내용부터 투표 선택지, 기간, 투표 가능 대상, 접힌 추가 설정 패널까지 표시된 제안 양식](proposal_new.png)
+![제목과 상세 내용부터 투표 선택지, 기간, 접힌 추가 설정 패널까지 표시된 제안 양식](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 - **아이콘:** 찬성, 반대, 기권, 거부 등 선택지에 사용할 아이콘입니다.
 - **의미:** 이 선택지를 고르는 것이 어떤 의미인지 설명하는 문장입니다.
 - **이유 안내 질문:** 투표자가 선택한 이유를 설명하도록 하는 질문입니다.
+- **득표율 요건** 및 **투표 수에서 제외:** 제안에서 통과/부결 기준을 설정하거나 **기권**과 같은 선택지를 투표 수에서 제외할 때 사용할 수 있습니다. [득표율 요건](/en/user_manual/polls/vote_share_requirements/)을 참고하세요.
 
 ![선택지 이름, 아이콘, 의미, 이유 안내 질문이 표시된 투표 선택지 편집 대화 상자](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 기본적으로 투표를 시작하면 즉시 투표할 수 있습니다. 나중에 시작하도록 예약하려면 **즉시 투표 시작**을 선택 해제하고 시작 날짜와 시간을 선택하세요.
 
-예약 기능을 사용하면 투표 시작 전에 토론할 시간을 주거나 미리 투표를 준비하고 투표자를 추가할 수 있습니다. 사람들은 예약된 투표가 시작되기 전에도 볼 수 있지만, 시작 시간이 되어야 투표할 수 있습니다. 투표자에게는 추가된 시점이 아니라 투표가 시작될 때 알림이 전송됩니다.
+예약 기능을 사용하면 투표 시작 전에 토론할 시간을 주거나 미리 투표를 준비하고 투표자를 추가할 수 있습니다. 사람들은 예약된 투표가 시작되기 전에도 볼 수 있지만, 시작 시간이 되어야 투표할 수 있습니다. 투표가 시작될 때 투표자에게 알림을 보낼지 여부는 [투표자 관리](/en/user_manual/polls/manage_voters)에서 선택할 수 있습니다.
 
 예약된 투표를 일찍 시작하려면 **투표 편집**을 선택하고 **즉시 투표 시작**을 선택한 뒤 저장하세요.
 
-- **투표 시작 시 투표자에게 알림:** 기본적으로 선택되어 있어 투표가 시작될 때 모든 투표자에게 알림이 전송됩니다. 알림을 보내지 않고 투표를 시작하려면 선택 해제하세요.
 - **마감일 및 시간:** 투표를 마감할 시점을 선택하세요. 사람들이 투표할 수 있도록 충분한 시간을 주세요. 예를 들어 회의 전에 마감하거나 주말을 피해 마감하면 적절한 시점에 알림을 받을 수 있습니다. 투표가 진행 중일 때는 일찍 마감하거나 마감 시간을 연장할 수 있습니다.
 
 <!-- translation-section: who-can-vote -->
 
 ### 누가 투표할 수 있나요?
 
-투표할 수 있는 사람을 선택하세요.
+투표를 시작하거나 예약하면 **투표자 관리**가 자동으로 열려 투표권을 부여하고 원하는 경우 투표자에게 알림을 보낼 수 있습니다. 받는 사람 입력란은 템플릿의 기본 투표자 대상인 **그룹의 모든 멤버**(다이렉트 스레드에서는 **스레드의 모든 참여자**) 또는 **대의원**으로 미리 채워지며, **선택한 사람만**인 경우 비어 있습니다.
 
-- **그룹의 모든 사람**(또는 **스레드의 모든 사람**): 나중에 참여하는 사람을 포함해 투표에 접근할 수 있는 모든 사람이 투표할 수 있습니다.
-- **선택한 사람만:** 추가한 사람만 투표할 수 있습니다. 이사회나 위원회처럼 일부 멤버만 투표해야 할 때 사용하세요.
-
-**선택한 사람만** 투표할 수 있는 투표를 시작하면 **투표자 관리**가 열려 투표자를 추가할 수 있습니다. 나중에도 투표자를 추가하거나 제외할 수 있습니다. [투표자 관리](/en/user_manual/polls/manage_voters)를 참고하세요.
+초대하기 전에 누가 투표권을 받을지 조정할 수 있으며, 본인 그룹이나 스레드를 초대할 때 새로 합류한 그룹 멤버나 스레드 참여자에게 자동으로 투표권을 부여할지 선택할 수 있고, 나중에 투표자를 추가하거나 제외할 수도 있습니다. [투표자 관리](/en/user_manual/polls/manage_voters)를 참고하세요.
 
 <!-- translation-section: more-settings -->
 

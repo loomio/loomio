@@ -44,6 +44,16 @@ export default {
     }
   },
 
+  methods: {
+    voteShareRequirementText(option) {
+      const requirement = this.t(option.test_requirement_key, {percent: option.test_percent, name: option.name});
+      const excluded = option.test_excluded_names || [];
+      return excluded.length
+        ? this.t('poll_option_form.requirement_excluding', {requirement, excluded: excluded.join(', ')})
+        : requirement;
+    }
+  },
+
   created() {
     if (this.poll.pollType !== 'event' && Session.isSignedIn() && (!this.hideVoters || this.poll.chartType == 'grid')) {
       Records.fetch({path: "polls/"+this.poll.id+"/voters"})
@@ -86,7 +96,7 @@ export default {
             :name="option.test_result ? 'mdiCheckboxMarkedOutline' : 'mdiCheckboxBlankOutline'"
             :color="option.test_result ? 'success' : (poll.isClosed() ? 'error' : undefined)"
           )
-          span {{ t(option.test_requirement_key, {percent: option.test_percent, name: option.name}) }}
+          span {{ voteShareRequirementText(option) }}
     template(v-if="poll.config().has_options")
       poll-event-attendance(v-if="poll.pollType === 'event'" :poll="poll" :hide-voters="hideVoters")
       poll-stv-chart-panel(v-else-if="poll.pollType == 'stv'" :poll="poll")

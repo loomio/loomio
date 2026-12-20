@@ -338,7 +338,7 @@ class Dev::PollsController < Dev::ScenariosController
           can_respond_maybe: template.can_respond_maybe
         )
         poll_params[:poll_options_attributes] = template.poll_options.each_with_index.map do |option, priority|
-          option.slice('name', 'icon', 'meaning', 'prompt', 'test_operator', 'test_percent', 'test_against').merge(priority: priority)
+          option.slice('name', 'icon', 'meaning', 'prompt', 'test_operator', 'test_percent', 'test_against', 'exclude_from_votes_cast').merge(priority: priority)
         end if template.poll_options.any?
         poll_params[:poll_option_names] = spec[:options] if spec[:options]
         poll_params[:stv_seats] = 2 if template.poll_type == 'stv'

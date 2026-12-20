@@ -34,66 +34,119 @@ class Api::V1::TopicsController < Api::V1::RestfulController
   end
 
   def dismiss
-    load_resource
-    TopicService.dismiss(topic: resource, actor: current_user)
-    respond_ok
+    if batch_request?
+      result = TopicService.dismiss_batch(selection: topic_selection, actor: current_user)
+      respond_with_batch(result)
+    else
+      load_resource
+      TopicService.dismiss(topic: resource, actor: current_user)
+      respond_ok
+    end
   end
 
   def recall
-    load_resource
-    TopicService.recall(topic: resource, actor: current_user)
-    respond_with_resource
+    if batch_request?
+      result = TopicService.recall_batch(selection: topic_selection, actor: current_user)
+      respond_with_batch(result)
+    else
+      load_resource
+      TopicService.recall(topic: resource, actor: current_user)
+      respond_with_resource
+    end
   end
 
   def set_volume
-    load_resource
-    TopicService.update_reader(
-      topic: resource,
-      params: params.slice(:volume_email, :volume_push),
-      actor: current_user
-    )
-    respond_with_resource
+    if batch_request?
+      result = TopicService.set_volume_batch(
+        selection: topic_selection,
+        params: params.slice(:volume_email, :volume_push, :volumes),
+        actor: current_user
+      )
+      respond_with_batch(result)
+    else
+      load_resource
+      TopicService.update_reader(
+        topic: resource,
+        params: params.slice(:volume_email, :volume_push),
+        actor: current_user
+      )
+      respond_with_resource
+    end
   end
 
   def tags
-    load_resource
-    TopicService.update_tags(topic: resource, tags: params[:tags], actor: current_user)
-    respond_with_resource
+    if batch_request?
+      result = TopicService.update_tags_batch(selection: topic_selection, params: params, actor: current_user)
+      respond_with_batch(result)
+    else
+      load_resource
+      TopicService.update_tags(topic: resource, tags: params[:tags], actor: current_user)
+      respond_with_resource
+    end
   end
 
   def pin
-    load_resource
-    TopicService.pin(topic: resource, actor: current_user)
-    respond_with_resource
+    if batch_request?
+      result = TopicService.pin_batch(selection: topic_selection, actor: current_user)
+      respond_with_batch(result)
+    else
+      load_resource
+      TopicService.pin(topic: resource, actor: current_user)
+      respond_with_resource
+    end
   end
 
   def unpin
-    load_resource
-    TopicService.unpin(topic: resource, actor: current_user)
-    respond_with_resource
+    if batch_request?
+      result = TopicService.unpin_batch(selection: topic_selection, actor: current_user)
+      respond_with_batch(result)
+    else
+      load_resource
+      TopicService.unpin(topic: resource, actor: current_user)
+      respond_with_resource
+    end
   end
 
   def lock
-    load_resource
-    TopicService.lock(topic: resource, actor: current_user)
-    respond_with_resource
+    if batch_request?
+      result = TopicService.lock_batch(selection: topic_selection, actor: current_user)
+      respond_with_batch(result)
+    else
+      load_resource
+      TopicService.lock(topic: resource, actor: current_user)
+      respond_with_resource
+    end
   end
 
   def unlock
-    load_resource
-    TopicService.unlock(topic: resource, actor: current_user)
-    respond_with_resource
+    if batch_request?
+      result = TopicService.unlock_batch(selection: topic_selection, actor: current_user)
+      respond_with_batch(result)
+    else
+      load_resource
+      TopicService.unlock(topic: resource, actor: current_user)
+      respond_with_resource
+    end
   end
 
   def move
-    load_resource
-    TopicService.move(topic: resource, params: params, actor: current_user)
-    respond_with_resource
+    if batch_request?
+      result = TopicService.move_batch(selection: topic_selection, params: params, actor: current_user)
+      respond_with_batch(result)
+    else
+      load_resource
+      TopicService.move(topic: resource, params: params, actor: current_user)
+      respond_with_resource
+    end
   end
 
   def move_access
-    load_resource
-    render root: false, json: TopicService.move_access(topic: resource, params: params, actor: current_user)
+    if batch_request?
+      render root: false, json: TopicService.move_access_batch(selection: topic_selection, params: params, actor: current_user)
+    else
+      load_resource
+      render root: false, json: TopicService.move_access(topic: resource, params: params, actor: current_user)
+    end
   end
 
   def move_comments
@@ -103,9 +156,23 @@ class Api::V1::TopicsController < Api::V1::RestfulController
   end
 
   def discard
-    load_resource
-    TopicService.discard(topic: resource, actor: current_user)
-    respond_with_resource
+    if batch_request?
+      result = TopicService.discard_batch(selection: topic_selection, actor: current_user)
+      respond_with_batch(result)
+    else
+      load_resource
+      TopicService.discard(topic: resource, actor: current_user)
+      respond_with_resource
+    end
+  end
+
+  def undiscard
+    result = TopicService.undiscard_batch(
+      selection: topic_selection(include_discarded: true),
+      params: params,
+      actor: current_user
+    )
+    respond_with_batch(result)
   end
 
   def history
@@ -128,6 +195,33 @@ class Api::V1::TopicsController < Api::V1::RestfulController
   end
 
   private
+
+  def batch_request?
+    params[:id].blank?
+  end
+
+  def topic_selection(include_discarded: false)
+    TopicSelection.from_params(params, actor: current_user, include_discarded: include_discarded)
+  end
+
+  def respond_with_batch(result)
+    if result.queued?
+      render json: { meta: { root: :topics, queued: true, total: result.updated_count } }, status: :accepted
+      return
+    end
+
+    if result.refresh?
+      meta = { root: :topics, updated_count: result.updated_count, refresh: true }
+      meta[:undo] = result.undo if result.undo
+      render json: { topics: [], meta: meta }
+      return
+    end
+
+    add_meta(:updated_count, result.updated_count)
+    add_meta(:undo, result.undo) if result.undo
+    self.collection = result.topics
+    respond_with_collection
+  end
 
   def accessible_records
 

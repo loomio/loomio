@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
   invite-guests-or-experts: 8cad53202bef398e
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
 generated:
   introduction: e7a570dd422ee729
-  invite-people-to-vote-in-a-poll: ceff6e4dc2c68409
+  invite-people-to-vote-in-a-poll: 555775f6c4e4c995
   choose-an-audience: 3d28db6104cb8045
   check-your-recipients: c6e56efa2b70dfda
   invite-guests-or-experts: 6323ca31a72f091a
-  send-the-invitations: 91aab7495559edb6
+  send-the-invitations: 512b7c7463f1d35f
   engage-people-while-a-poll-is-running: 8f387c66aa5a6e67
-  add-voters-to-the-poll: 02c33c8647b31400
+  add-voters-to-the-poll: c2baaf68fb89ac0f
   remove-people-from-the-poll: 9001396c9df97c11
-  remind-people-to-vote: 4ca9188a99481ef5
+  remind-people-to-vote: 7d91ca29446918d7
   view-notification-history: bf7be9387fc484ea
   close-early: 7cb053765e2241fc
   reopen: 3539224d1646fc4d
@@ -32,8 +32,8 @@ title_source: 10858faa0464257e
 title_generated: b831b5e0b2c268a5
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -50,7 +50,7 @@ Brug **Administrer vælgere** til at give personer stemmeret og invitere dem til
 
 ## Inviter personer til at stemme
 
-Når du starter en afstemning med **Kun udvalgte personer**, åbnes **Administrer vælgere** automatisk. Du kan også åbne vinduet ved at vælge **Administrer vælgere** på afstemningen.
+Når du starter eller planlægger en afstemning, åbnes **Administrer vælgere** automatisk og er på forhånd udfyldt med skabelonens standardmålgruppe af vælgere – din gruppe (eller tråd), dens [delegerede](/en/user_manual/groups/delegated_voters) eller tom, så du kan vælge bestemte personer. Hvis du lukker vinduet uden at tilføje vælgere, viser afstemningen en opfordring til at åbne **Administrer vælgere** igen og tildele stemmer. Du kan også åbne vinduet når som helst ved at vælge **Administrer vælgere** på afstemningen.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ Gæster får adgang til denne afstemning. Hvis afstemningen ligger i en tråd, k
 
 ### Send invitationerne
 
-Tilføj en besked, der forklarer, hvad du beder personerne om at beslutte, og vælg derefter **Inviter**. Lad **Send notifikationer** være markeret for at give de inviterede besked, eller fjern markeringen for at tilføje vælgere uden at sende en notifikation.
+Når afstemningens egen gruppe (eller tråd, i en direkte tråd) er valgt, er **Giv også stemmer til personer, der slutter sig til denne gruppe senere** (eller **denne tråd senere**) markeret som standard, så fremtidige medlemmer automatisk får en stemme. Fjern markeringen, hvis du vil have en fast vælgerliste, for eksempel ved et valg med en skæringsdato. Når du inviterer delegerede eller enkeltpersoner, får nye gruppemedlemmer ikke automatisk en stemme.
 
-Vælg **Tilføj vælgere** ved en planlagt afstemning. Personerne modtager deres invitation, når afstemningen åbner.
+Tilføj en besked, der forklarer, hvad du beder personerne om at beslutte, og vælg derefter **Inviter**. Lad **Send notifikationer** være markeret for at give de inviterede besked, eller fjern markeringen for at tilføje vælgere uden at sende en notifikation – for eksempel når du vil justere [stemmevægte](/en/user_manual/polls/weighted_voting), før du giver vælgerne besked.
+
+Ved en planlagt afstemning (herunder en planlagt anonym afstemning) skal du lade **Giv vælgerne besked, når afstemningen åbner** være markeret for automatisk at give vælgerne besked på åbningstidspunktet, eller fjerne markeringen for at åbne afstemningen uden besked, og derefter vælge **Tilføj vælgere**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ Vælg **Tilføj vælgere** ved en planlagt afstemning. Personerne modtager deres
 
 ### Tilføj flere vælgere
 
-Du kan til enhver tid åbne **Administrer vælgere** igen for at tilføje personer, også før en planlagt afstemning åbner. Vinduet viser også eksisterende vælgere med de senest tilføjede personer først. Skriv et navn for at finde en person, eller brug sideknapperne til at bladre i en længere liste.
+Du kan til enhver tid åbne **Administrer vælgere** igen for at tilføje personer, også før en planlagt afstemning åbner. Når automatisk stemmeret for nye medlemmer er aktiveret, kan du også slå den fra her, og ved planlagte afstemninger kan du ændre, om vælgerne får besked, når afstemningen åbner. Vinduet viser også eksisterende vælgere med de senest tilføjede personer først. Skriv et navn for at finde en person, eller brug sideknapperne til at bladre i en længere liste.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
@@ -129,6 +131,8 @@ Personer kan ikke fjernes fra en anonym afstemning. I afstemninger med [stemmev�
 ### Mind personer om at stemme
 
 Vælg **Minde om** på afstemningen, vælg modtagerne (f.eks. **Personer, der ikke har stemt**), tilføj en besked, og vælg **Minde om** for at sende den.
+
+For at minde vælgere på tværs af flere åbne afstemninger på én gang skal du åbne fanen **Afstemninger**, vælge afstemningsikonerne for de afstemninger, du vil inkludere, og vælge **Minde om**. Du kan minde personer, der ikke har stemt, eller alle, der er inviteret til at stemme; hvis en af de valgte afstemninger er anonym, kan påmindelser kun sendes til alle, der er inviteret til at stemme.
 
 ![En påmindelse til personer, der ikke har stemt, med en besked om fristen for beslutningen](proposal_remind.png)
 

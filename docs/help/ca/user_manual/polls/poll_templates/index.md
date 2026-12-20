@@ -10,7 +10,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
@@ -24,7 +24,7 @@ generated:
   voting-method: 95fb4919960acf6a
   example-title-details-and-tags: ea6516d2da77d7c4
   response-options: e583d47719c232ac
-  duration-and-settings: 4fcb3d2fec57b62a
+  duration-and-settings: e75ffff399ee94d1
   manage-the-template-list: 3d5436e16757d59b
   who-can-manage-templates: ff9a68b5de572c44
 title: Plantilles d'enquesta
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: 583f03a696070208
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -132,7 +132,9 @@ Defineix les opcions perquè els participants les puguin distingir sense haver d
 
 Estableix una durada predeterminada que s'ajusti a la majoria d'usos de la plantilla. L'autor pot canviar l'hora de tancament d'una votació concreta.
 
-Altres valors predeterminats controlen la visibilitat dels resultats, la votació anònima, el [vot ponderat](../weighted_voting/), els requisits sobre el motiu del vot, els recordatoris, el quòrum i el comportament específic de cada mètode. Consulta [Configuració de propostes i enquestes](../settings/) per a més detalls.
+Fes servir **Qui pot votar?** per triar quin públic queda preseleccionat a [Gestiona els votants](../manage_voters/) sempre que algú iniciï una votació a partir d'aquesta plantilla: **Tothom del grup**, **Delegats** o **Només persones seleccionades**.
+
+Altres valors predeterminats controlen la visibilitat dels resultats, la votació anònima, el [vot ponderat](../weighted_voting/), els requisits sobre el motiu del vot, els recordatoris, el [quòrum](../quorum/), els [requisits de proporció de vots](../vote_share_requirements/) i el comportament específic de cada mètode. Consulta [Configuració de propostes i enquestes](../settings/) per a més detalls.
 
 <!-- translation-section: manage-the-template-list -->
 

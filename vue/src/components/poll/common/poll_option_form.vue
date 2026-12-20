@@ -33,21 +33,66 @@ export default {
     hasOptionIcon() { return this.poll.config().has_option_icon; },
     hasOptionPrompt() { return this.poll.config().per_option_reason_prompt; },
     hasOptionMeaning() { return this.poll.config().options_have_meaning; },
-    cardTitle() { return this.edit ? 'poll_option_form.edit_option' : 'poll_poll_form.add_option_placeholder' }
+    isAbstainOption() { return this.pollOption.icon === 'abstain'; },
+    cardTitle() { return this.edit ? 'poll_option_form.edit_option' : 'poll_poll_form.add_option_placeholder' },
+    testOperatorItems() {
+      return [
+        {title: this.t('poll_option_form.at_least'), value: 'gte'},
+        {title: this.t('poll_option_form.more_than'), value: 'gt'},
+        {title: this.t('poll_option_form.no_more_than'), value: 'lte'},
+        {title: this.t('poll_option_form.less_than'), value: 'lt'}
+      ];
+    },
+    testAgainstItems() {
+      return [
+        {
+          title: this.t(this.poll.weightedVoting ? 'poll_option_form.vote_weight_cast' : 'poll_option_form.votes_cast'),
+          value: 'score_percent'
+        },
+        {
+          title: this.t(this.poll.weightedVoting ? 'poll_option_form.eligible_vote_weight' : 'poll_option_form.eligible_voters'),
+          value: 'voter_percent'
+        }
+      ];
+    },
+    testPercentMin() { return this.pollOption.testOperator === 'lt' ? 1 : 0; },
+    testPercentMax() { return this.pollOption.testOperator === 'gt' ? 99 : 100; },
+    testPercentValid() {
+      const value = Number(this.pollOption.testPercent);
+      if (this.pollOption.testPercent === null || this.pollOption.testPercent === '' || Number.isNaN(value)) return false;
+      return value >= this.testPercentMin && value <= this.testPercentMax;
+    },
+    testPercentRules() {
+      return [
+        () => !this.testEnabled || this.pollOption.testOperator !== 'gt' || Number(this.pollOption.testPercent) < 100 || this.t('poll_option_form.must_be_less_than_100'),
+        () => !this.testEnabled || this.pollOption.testOperator !== 'lt' || Number(this.pollOption.testPercent) > 0 || this.t('poll_option_form.must_be_greater_than_0')
+      ];
+    }
   },
 
   methods: {
     submit() {
-      if (!this.testEnabled) {
+      if (!this.isAbstainOption && this.testEnabled && !this.testPercentValid) return;
+
+      if (this.isAbstainOption) {
+        this.pollOption.excludeFromVotesCast = Boolean(this.pollOption.excludeFromVotesCast);
         this.pollOption.testOperator = null;
         this.pollOption.testPercent = null;
         this.pollOption.testAgainst = null;
+      } else {
+        this.pollOption.excludeFromVotesCast = false;
+        if (!this.testEnabled) {
+          this.pollOption.testOperator = null;
+          this.pollOption.testPercent = null;
+          this.pollOption.testAgainst = null;
+        }
       }
       this.submitFn(this.pollOption);
       EventBus.$emit('closeModal');
     }
   },
   mounted() {
+    this.pollOption.excludeFromVotesCast = this.isAbstainOption && Boolean(this.pollOption.excludeFromVotesCast);
     this.pollOption.testOperator = this.pollOption.testOperator || 'gte';
     this.pollOption.testPercent = this.pollOption.testPercent ?? 50;
     this.pollOption.testAgainst = this.pollOption.testAgainst || 'score_percent';
@@ -55,6 +100,11 @@ export default {
 
   watch: {
     'pollOption.icon'(val) {
+      if (val === 'abstain') {
+        this.testEnabled = false;
+      } else {
+        this.pollOption.excludeFromVotesCast = false;
+      }
       if (!this.pollOption.name || this.icons.map(icon => icon.text).includes(this.pollOption.name) ) {
         this.pollOption.name = this.icons.find(icon => icon.value == val).text
       }
@@ -107,45 +157,54 @@ form(v-on:submit.prevent='submit()')
 
       template(v-if="poll.config().allow_vote_share_requirement")
         v-divider.pb-4
-        .text-body-large.pb-2.poll-option-form__vote-share-heading(v-t="'poll_option_form.vote_share_requirement'")
-        v-checkbox.poll-option-form__vote-share-enabled(
-          v-model="testEnabled"
-          :label="poll.pollType == 'proposal' ? $t('poll_option_form.for_the_proposal_to_pass') : $t('poll_option_form.for_the_poll_to_be_valid', { poll_type: poll.translatedPollType() })"
+        v-checkbox.poll-option-form__exclude-from-votes-cast(
+          v-if="isAbstainOption"
+          v-model="pollOption.excludeFromVotesCast"
+          :label="t('poll_option_form.exclude_from_votes_cast')"
+          :hint="t(poll.weightedVoting ? 'poll_option_form.exclude_from_vote_weight_cast_hint' : 'poll_option_form.exclude_from_votes_cast_hint')"
+          persistent-hint
         )
-        .poll-option-form__vote-share-fields.d-flex.flex-column.flex-sm-row
-          v-select.mr-4(
-            :disabled="!testEnabled"
-            v-model="pollOption.testOperator"
-            :items="[{title: $t('poll_option_form.at_least'), value: 'gte'}, {title: $t('poll_option_form.no_more_than'), value: 'lte'}]"
+        template(v-else)
+          .text-body-large.pb-2.poll-option-form__vote-share-heading(v-t="'poll_option_form.vote_share_requirement'")
+          v-checkbox.poll-option-form__vote-share-enabled(
+            v-model="testEnabled"
+            :label="poll.pollType == 'proposal' ? $t('poll_option_form.for_the_proposal_to_pass') : $t('poll_option_form.for_the_poll_to_be_valid', { poll_type: poll.translatedPollType() })"
           )
+          .poll-option-form__vote-share-fields.d-flex.flex-column.flex-sm-row
+            v-select.poll-option-form__test-operator.mr-4(
+              :disabled="!testEnabled"
+              v-model="pollOption.testOperator"
+              :items="testOperatorItems"
+            )
 
-          v-number-input.poll-option-form__test-percent(
-            :disabled="!testEnabled"
-            v-model="pollOption.testPercent"
-            :min="0"
-            :max="100"
-            :precision="0"
-            control-variant="hidden"
-            autocomplete="off"
-          )
-            template(v-slot:append-inner)
-              span.mr-4 %
-            template(v-slot:append)
-              span.mr-4(v-t="'poll_option_form.of'")
+            v-number-input.poll-option-form__test-percent(
+              :disabled="!testEnabled"
+              v-model="pollOption.testPercent"
+              :min="testPercentMin"
+              :max="testPercentMax"
+              :precision="0"
+              :rules="testPercentRules"
+              control-variant="hidden"
+              autocomplete="off"
+            )
+              template(v-slot:append-inner)
+                span.mr-4 %
+              template(v-slot:append)
+                span.mr-4(v-t="'poll_option_form.of'")
 
-          v-select.poll-option-form__test-against(
-            :disabled="!testEnabled"
-            v-model="pollOption.testAgainst"
-            :items="[{title: t(poll.weightedVoting ? 'poll_option_form.vote_weight_cast' : 'poll_option_form.votes_cast'), value: 'score_percent'}, {title: t(poll.weightedVoting ? 'poll_option_form.eligible_vote_weight' : 'poll_option_form.eligible_voters'), value: 'voter_percent'}]"
-            :item-props="item => ({class: 'poll-option-form__test-against--' + item.value})"
-          )
+            v-select.poll-option-form__test-against(
+              :disabled="!testEnabled"
+              v-model="pollOption.testAgainst"
+              :items="testAgainstItems"
+              :item-props="item => ({class: 'poll-option-form__test-against--' + item.value})"
+            )
 
     v-divider
     v-card-actions
       v-btn.poll-option-form__done-btn(
         color="primary" variant="elevated"
         type="submit"
-        :disabled="(hasOptionIcon && !pollOption.icon) || !pollOption.name"
+        :disabled="(hasOptionIcon && !pollOption.icon) || !pollOption.name || (!isAbstainOption && testEnabled && !testPercentValid)"
       )
         span(v-t="'common.action.done'")
 </template>

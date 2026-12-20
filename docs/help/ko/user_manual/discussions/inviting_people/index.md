@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: 55eee503c89c19b3
   check-your-recipients: fe772c9ece85e782
   invite-by-name-or-email: e8805652e4a592b2
-  guest-access: de8dfe290721fcd0
+  guest-access: b5b1c440226b9ad4
   send-invitations-and-notifications: 71ee4551a7a9fd0e
   manage-thread-members: 9580762d78bca197
 title: 사람 초대
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: 51ea04dad1706cb0
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 게스트는 이전 댓글을 포함한 스레드를 읽고 댓글과 답글을 작성할 수 있습니다. 스레드에 초대된다고 해서 그룹 멤버가 되거나 그룹의 다른 비공개 토론에 대한 접근 권한을 얻는 것은 아닙니다.
 
-게스트는 **스레드의 모든 사람**으로 설정된 투표에 참여할 수 있습니다. **선택한 사람만**으로 설정된 투표에는 [투표자 관리](/en/user_manual/polls/manage_voters)를 통해 게스트를 별도로 추가하세요.
+게스트는 새 스레드 멤버에게 표를 부여하도록 설정된 진행 중인 투표에서 자동으로 표를 받습니다. 다른 투표에는 [투표자 관리](/en/user_manual/polls/manage_voters)를 통해 게스트를 별도로 추가하세요.
 
 그룹 요금제가 게스트 접근을 지원하면 그룹 관리자가 게스트를 초대할 수 있습니다. 그룹에서 허용하는 경우 그룹 멤버도 게스트를 초대할 수 있습니다. [그룹 권한](/en/user_manual/groups/settings/permissions)을 참고하세요.
 

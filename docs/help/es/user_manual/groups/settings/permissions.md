@@ -1,26 +1,26 @@
 ---
 title: Roles y permisos
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 sections:
   introduction: 9b0d2d0cf0c8f5c8
   group-admin: a688a5dd6895966c
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  group-permissions: 5eacb8eb702f10d8
+  changing-roles: a1fff77354081569
 generated:
   introduction: 37a749b3dbd45d5c
   group-admin: dc679ea05c9e551b
   moderator: a2dac2e8c3167f0c
   member: 045faec90ff005a8
   comparing-roles: 6fe4052a0f38bd29
-  group-permissions: fef8acb60077c7c9
-  changing-roles: d2f7b3cc0d63555b
+  group-permissions: a2a2031eb272e05c
+  changing-roles: 766a5af55095bab7
 title_source: 17060310ffb1e91b
 title_generated: b204a18d73d9ecd8
 needs_review:
@@ -84,7 +84,7 @@ Usa **Quién puede invitar miembros y aprobar solicitudes** para elegir si las i
 Otros permisos controlan si los miembros pueden:
 
 - Invitar a invitados
-- Enviar anuncios
+- Notificar a todas las personas del grupo sobre un hilo o mediante `@mentioning` al grupo (quienes crean una encuesta siempre pueden invitar y notificar a los votantes en las encuestas que inician)
 - Crear subgrupos
 - Iniciar y gestionar discusiones
 - Crear y gestionar etiquetas
@@ -100,6 +100,6 @@ La opción **Los administradores pueden editar comentarios de los miembros** per
 
 ## Cambiar el rol de un miembro
 
-Para cambiar el rol de alguien, abre la pestaña **Integrantes** en la página del grupo, abre el menú de acciones junto a su nombre y elige **Admin**, **Moderador** o **Miembro** en **Rol**.
+Para cambiar el rol de alguien, abre la pestaña **Integrantes** en la página del grupo, selecciona uno o más miembros haciendo clic en sus avatares y elige **Rol → Admin**, **Moderador** o **Miembro**. Un grupo debe conservar al menos un admin.
 
-Los admins y los moderadores también pueden abrir su propio menú de acciones para pasar a un rol inferior. En un subgrupo que no es secreto, un admin del grupo principal que se una al subgrupo puede abrir su propio menú de acciones y seleccionar **Admin** para convertirse en admin del subgrupo.
+Los admins y los moderadores también pueden seleccionar su propio avatar y abrir **Rol** para pasar a un rol inferior. En un subgrupo que no es secreto, un admin del grupo principal que se una al subgrupo puede seleccionar su propio avatar y elegir **Rol → Admin** para convertirse en admin del subgrupo.

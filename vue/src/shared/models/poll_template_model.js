@@ -26,6 +26,7 @@ export default class PollTemplateModel extends BaseModel {
       detailsFormat: 'html',
       defaultDurationInDays: 7,
       specifiedVotersOnly: false,
+      voterAudience: 'group',
       pollType: null,
       chartType: null,
       scoreMin: null,
@@ -85,8 +86,8 @@ export default class PollTemplateModel extends BaseModel {
   buildPoll() {
     const poll = Records.polls.build();
 
-    // Options are copied as nested attributes below, not as a plain setting.
-    const settings = AppConfig.templateSettings.poll_template.filter(name => name !== 'poll_options');
+    // Options are copied as nested attributes below, and voter_audience stays on the template.
+    const settings = AppConfig.templateSettings.poll_template.filter(name => !['poll_options', 'voter_audience'].includes(name));
     const attrs = pick(this, settings.map(camelCase));
     attrs.tags = this.tags.slice();
     attrs.groupId = this.groupId;
@@ -108,7 +109,8 @@ export default class PollTemplateModel extends BaseModel {
       icon: o.icon,
       testOperator: o.test_operator,
       testPercent: o.test_percent,
-      testAgainst: o.test_against
+      testAgainst: o.test_against,
+      excludeFromVotesCast: Boolean(o.exclude_from_votes_cast)
     }));
   }
 

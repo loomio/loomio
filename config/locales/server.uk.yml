@@ -155,6 +155,15 @@ uk:
     invitation_rate_limit_reached_contact_support: Досягнуто ліміту запрошень. Зверніться до служби підтримки.
     subscription_thread_limit_reached: Ця організація досягла ліміту обговорень. Перейдіть на інший тарифний план, щоб продовжити користуватися Loomio.
     attachments_admin_only: Лише адміністратори теми та групи можуть додавати вкладення до цієї теми
+    lock_thread_open_polls: Закрийте відкриті опитування перед блокуванням теми
+    pin_locked_thread: Розблокуйте тему перед закріпленням
+    pin_direct_thread: Прямі теми не можна закріпити
+    remind_inactive_poll: Нагадування можна надсилати лише для відкритих опитувань
+    remind_anonymous_uncast: Для анонімних опитувань не можна надсилати нагадування людям, які не проголосували
+    remind_invalid_audience: Виберіть коректну аудиторію для нагадування
+    cannot_remove_last_admin: У групі має залишатися щонайменше один адміністратор
+    add_to_subgroup_invalid_group: Вибрані учасники мають належати до батьківської групи
+    add_to_subgroup_pending_member: Запрошення в очікуванні не можна додати до підгрупи, доки їх не прийнято
   group:
     error:
       handle_must_begin_with_parent_handle: Має починатись з %{parent_handle}-

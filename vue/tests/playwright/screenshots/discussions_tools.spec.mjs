@@ -273,6 +273,7 @@ test('tags_view', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_tags?view=group');
   await page.locator('.tags-filter-menu__button').click();
   await expect(page.locator('.tags-filter-menu__card')).toBeVisible();
+  await page.mouse.move(640, 10);
   await screenshot.captureRegion('discussions/tags/tags_view', [
     '.discussions-panel',
     '.tags-filter-menu__card'

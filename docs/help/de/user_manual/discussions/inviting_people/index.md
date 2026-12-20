@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: 8d976ef8c0be4b1f
   check-your-recipients: e855a73dc92b8a95
   invite-by-name-or-email: 8e5404794bdc8564
-  guest-access: 4e0b761102eebfdc
+  guest-access: bb26f8a584f58f53
   send-invitations-and-notifications: 2aaa8a791273ddec
   manage-thread-members: bce79b66c61d6595
 title: Leute einladen
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: 3e0831d8f76bf916
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ Gib den Namen einer Person ein und wähle sie aus der Liste aus, oder gib eine E
 
 Gäste können den Thread einschließlich früherer Kommentare lesen und Kommentare sowie Antworten hinzufügen. Wenn du jemanden zu einem Thread einlädst, wird diese Person dadurch weder Gruppenmitglied noch erhält sie Zugang zu anderen privaten Diskussionen der Gruppe.
 
-Gäste können bei Abstimmungen mit der Einstellung **Jeder im Thread** abstimmen. Füge sie bei Abstimmungen mit der Einstellung **Nur für ausgewählte Personen** separat über [Abstimmende verwalten](/en/user_manual/polls/manage_voters) hinzu.
+Gäste erhalten automatisch eine Stimme in offenen Abstimmungen, die Stimmen an neue Thread-Mitglieder vergeben. Füge sie bei anderen Abstimmungen separat über [Abstimmende verwalten](/en/user_manual/polls/manage_voters) hinzu.
 
 Gruppen-Admins können Gäste einladen, wenn der Tarif der Gruppe Gastzugang unterstützt. Gruppenmitglieder können ebenfalls Gäste einladen, wenn die Gruppe dies erlaubt. Siehe [Gruppenberechtigungen](/en/user_manual/groups/settings/permissions).
 

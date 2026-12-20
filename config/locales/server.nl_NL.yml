@@ -159,6 +159,15 @@ nl_NL:
     invitation_rate_limit_reached_contact_support: De uitnodigingslimiet is bereikt. Neem contact op met de ondersteuning.
     subscription_thread_limit_reached: Deze organisatie heeft de limiet voor discussies bereikt. Upgrade je abonnement om Loomio te blijven gebruiken.
     attachments_admin_only: Alleen threadadmins en groepsadmins kunnen bijlagen aan deze thread toevoegen
+    lock_thread_open_polls: Sluit open peilingen voordat je een thread vergrendelt
+    pin_locked_thread: Ontgrendel een thread voordat je deze vastzet
+    pin_direct_thread: Directe threads kunnen niet worden vastgezet
+    remind_inactive_poll: Herinneringen kunnen alleen worden verstuurd voor open peilingen
+    remind_anonymous_uncast: Herinneringen aan mensen die nog niet gestemd hebben kunnen niet worden verstuurd voor anonieme peilingen
+    remind_invalid_audience: Selecteer een geldige doelgroep voor de herinnering
+    cannot_remove_last_admin: Een groep moet minstens één admin houden
+    add_to_subgroup_invalid_group: Geselecteerde leden moeten lid zijn van de hoofdgroep
+    add_to_subgroup_pending_member: Openstaande uitnodigingen kunnen pas aan een subgroep worden toegevoegd nadat ze zijn geaccepteerd
   group:
     error:
       handle_must_begin_with_parent_handle: Moet beginnen met %{parent_handle}-

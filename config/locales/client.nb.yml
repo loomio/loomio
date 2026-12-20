@@ -42,6 +42,13 @@ nb:
     task_placeholder: Legg til et punkt ({'@'}omtale for å tildele, ÅÅÅÅ-MM-DD for påminnelse)
     set_reminder: Sett påminnelse
     reminder_date_tooltip: En påminnelse vil bli sendt på denne datoen til alle som er tildelt
+    from_my_posts: Fra mine innlegg
+    assigned_or_from_my_posts: Tildelt eller fra mine innlegg
+    scope_hint_assigned: Viser sjekklistepunkter der du er {'@'}omtalt. Åpne Sjekklister-fanen i en gruppe for å se alle punkter i den gruppen.
+    scope_hint_from_my_posts: Viser sjekklistepunkter i innlegg du har opprettet. Åpne Sjekklister-fanen i en gruppe for å se alle punkter i den gruppen.
+    scope_hint_all: Viser sjekklistepunkter der du er {'@'}omtalt eller i innlegg du har opprettet. Åpne Sjekklister-fanen i en gruppe for å se alle punkter i den gruppen.
+    no_tasks_from_my_posts: Ingen sjekklistepunkter i innlegg du har opprettet
+    no_tasks_assigned_or_from_my_posts: Ingen sjekklistepunkter er tildelt deg eller i innlegg du har opprettet
   tips:
     get_started_here: Opplev Loomio i 4 enkle trinn
     youve_completed_all_the_steps: "\U0001F389 Du har fullført alle trinnene"
@@ -412,7 +419,9 @@ nb:
       zoom: Zoom
       align: Juster
       customize: Tilpass
+      undo: Angre
       dismiss: Avvis
+      select: Velg
     formatting_help:
       label: Formatering
       title: Lær å bruke Markdown til å formatere teksten din
@@ -1862,7 +1871,6 @@ nb:
     parent_group_members_can_see_private_threads: Medlemmer av hovedgruppen kan se private tråder
     parent_group_members_can_see_private_threads_help: Tillat medlemmer av %{parent} å se tråder og avstemninger i denne gruppen, men ikke delta
     members_can_announce: Medlemmer kan varsle alle i gruppen
-    members_can_announce_help: Tillat medlemmer å varsle alle i gruppen om en tråd eller avstemning
     members_can_add_members: Medlemmer kan invitere medlemmer
     members_can_add_members_help: Tillat medlemmer å invitere folk til å bli med i denne gruppen
     members_can_add_guests: Medlemmer kan invitere gjester
@@ -1907,6 +1915,7 @@ nb:
     role_option_members: Alle medlemmer
     role_option_moderators: Moderatorer og gruppeadmins
     role_option_admins: Bare gruppeadmins
+    members_can_announce_help: La medlemmer varsle alle i gruppen om en tråd eller ved å @omtale gruppen
   group_export_modal:
     title: Eksporter gruppedata
     body: |
@@ -2199,6 +2208,8 @@ nb:
     replies_count: "%{count} svar"
     items_count: "%{count} elementer"
     unread_count: "%{count} uleste"
+    active_polls: 1 åpen avstemning | %{count} åpne avstemninger
+    muted: Dempet
   dashboard_page:
     dashboard: Oversikt
     polls_to_vote_on: Avstemninger å stemme i
@@ -2510,6 +2521,27 @@ nb:
     name_gte_voter_percent: "%{name} trenger minst %{percent}% av stemmeberettigede velgere"
     name_lte_score_percent: "%{name} må ikke overstige %{percent}% av avgitte stemmer"
     name_lte_voter_percent: "%{name} må ikke overstige %{percent}% av stemmeberettigede velgere"
+    more_than: Mer enn
+    less_than: Mindre enn
+    must_be_less_than_100: Må være mindre enn 100%
+    must_be_greater_than_0: Må være større enn 0%
+    exclude_from_votes_cast: Utelat fra avgitte stemmer
+    exclude_from_votes_cast_hint: Teller fortsatt mot kvorum, men utelates fra '% av avgitte stemmer'
+    exclude_from_vote_weight_cast_hint: Teller fortsatt mot kvorum, men utelates fra '% av avgitt stemmevekt'
+    excluded_from_votes_cast: Utelatt fra avgitte stemmer
+    requirement_excluding: "%{requirement} (uten %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} trenger mer enn %{percent}% av stemmeberettiget stemmevekt"
+    name_lt_eligible_vote_weight: "%{name} må få mindre enn %{percent}% av stemmeberettiget stemmevekt"
+    name_gt_vote_weight_cast: "%{name} trenger mer enn %{percent}% av avgitt stemmevekt"
+    name_lt_vote_weight_cast: "%{name} må få mindre enn %{percent}% av avgitt stemmevekt"
+    gt_score_percent: Trenger mer enn %{percent}% av avgitte stemmer
+    gt_voter_percent: Trenger mer enn %{percent}% av stemmeberettigede velgere
+    lt_score_percent: Må få mindre enn %{percent}% av avgitte stemmer
+    lt_voter_percent: Må få mindre enn %{percent}% av stemmeberettigede velgere
+    name_gt_score_percent: "%{name} trenger mer enn %{percent}% av avgitte stemmer"
+    name_gt_voter_percent: "%{name} trenger mer enn %{percent}% av stemmeberettigede velgere"
+    name_lt_score_percent: "%{name} må få mindre enn %{percent}% av avgitte stemmer"
+    name_lt_voter_percent: "%{name} må få mindre enn %{percent}% av stemmeberettigede velgere"
   poll_common:
     weighted_votes: Vektede stemmer
     weighted_points: Vektede poeng
@@ -2760,6 +2792,7 @@ nb:
     voting_opens_at: Denne %{poll_type} åpner for stemmegivning %{time}
     for_this_proposal_to_pass: 'For at dette forslaget skal vedtas:'
     for_this_poll_type_to_be_valid: 'For at denne %{poll_type} skal være gyldig:'
+    no_voters_yet: Ingen velgere er lagt til i denne %{poll_type} ennå.
   poll_common_collapsed:
     by_who: av %{name}
   poll_common_calendar_invite:
@@ -2814,6 +2847,10 @@ nb:
     hide_results_until_closed:
       title: Skjul resultat til avstemningen er lukket
       helptext_on: Ikke vis hvordan folk har stemt før avstemningen er lukket
+    voter_audience_group: Alle i gruppen
+    voter_audience_delegates: Delegater
+    voter_audience_none: Bare utvalgte personer
+    voter_audience_hint: Forhåndsvalgt i Administrer velgere når du starter en avstemning fra denne malen
   poll_common_close_form:
     title: Lukke %{poll_type} nå?
     helptext: Er du sikker på at du vil lukke %{poll_type} tidlig og dele en konklusjon?
@@ -3068,7 +3105,11 @@ nb:
     quorum_more_than: Mer enn
     quorum_vote_weight_placeholder_gt: Prosent av stemmeberettiget stemmevekt (0–99)
     quorum_voters_placeholder_gt: Prosent av stemmeberettigede velgere (0–99)
-    anonymous_weighted_voting_note: Ved anonym avstemning viser resultatet bare vektede totaler, og stemmevektene låses når avstemningen åpner. Unike eller store vekter kan likevel avsløre hvordan noen stemte.
+    issue_votes_to_new_group_members: Gi også stemme til personer som blir med i denne gruppen senere
+    issue_votes_to_new_thread_members: Gi også stemme til personer som blir med i denne tråden senere
+    new_group_members_receive_votes: Nye gruppemedlemmer får automatisk en stemme
+    new_thread_members_receive_votes: Nye medlemmer i tråden får automatisk en stemme
+    no_delegates_in_group_hint: Denne malen bruker delegater som standard, men ingen medlemmer i denne gruppen er merket som delegater ennå.
   poll_proposal_form:
     start_header: Start forslag
     edit_header: Rediger forslag
@@ -3578,3 +3619,120 @@ nb:
     back: Tilbake
     notify: Varsle
     link_to: Lenk til
+  batch_topics:
+    select_thread: Velg tråd
+    selected_count: "%{count} valgt"
+    select_all_on_page: Velg alle på denne siden
+    clear_selection: Fjern valg
+    page_selected_notice: Alle %{page_count} tråder på denne siden er valgt.
+    select_all_matching: Velg alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} er valgt.
+    threads_in_group: tråder i %{name}
+    matching_threads_in_group: samsvarende tråder i %{name}
+    matching_threads: samsvarende tråder
+    direct_threads: direktetråder
+    mark_as_read: Merk som lest
+    mark_as_unread: Merk som ulest
+    pin: Fest
+    unpin: Løsne
+    lock: Lås
+    unlock: Lås opp
+    tags: Tagger
+    move: Flytt
+    delete: Slett
+    apply: Bruk
+    add_tags: Legg til tagger
+    remove_tags: Fjern tagger
+    tags_title: Oppdater tagger (%{count} tråder)
+    tags_scope_hint: Endringene gjelder for %{count} %{scope}
+    move_title: Flytt %{count} tråder
+    move_scope_hint: Flytter %{count} %{scope}
+    move_private_to_public_warning: "%{count} private tråder blir offentlige i %{group_name}"
+    move_direct_anonymous_warning: "%{count} valgte tråder inneholder anonyme avstemninger og kan ikke gjøres om til direktetråder"
+    delete_title: Slett %{count} tråder
+    delete_confirm_with_days: Er du sikker på at du vil slette %{count} tråder? De blir slettet permanent etter %{days} dager
+    delete_confirm_reversible: Er du sikker på at du vil slette %{count} tråder? Du kan angre denne handlingen
+    confirm_action_title: Bruk på %{count} tråder
+    confirm_action_body: Bruk %{action} på %{count} %{scope}?
+    queued: Oppdaterer %{count} tråder i bakgrunnen
+    dismissed: Merket %{count} tråder som lest
+    recalled: Merket %{count} tråder som ulest
+    pinned: Festet %{count} tråder
+    unpinned: Løsnet %{count} tråder
+    locked: Låste %{count} tråder
+    unlocked: Låste opp %{count} tråder
+    tags_updated: Oppdaterte tagger på %{count} tråder
+    moved: Flyttet %{count} tråder
+    discarded: Slettet %{count} tråder
+    undiscarded: Gjenopprettet %{count} tråder
+    undone: Handling angret
+    completed: Oppdaterte %{count} tråder
+  batch_polls:
+    select_poll: Velg avstemning
+    page_selected_notice: Alle %{page_count} avstemninger på denne siden er valgt.
+    select_all_matching: Velg alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} er valgt.
+    polls_in_group: avstemninger i %{name}
+    matching_polls_in_group: samsvarende avstemninger i %{name}
+    matching_polls: samsvarende avstemninger
+    remind: Påminn
+    close: Lukk
+    delete: Slett
+    remind_title: Send påminnelse (%{count} avstemninger)
+    remind_scope_hint: Sender påminnelse for %{count} %{scope}
+    remind_who: Hvem vil du påminne?
+    remind_uncast_label: Personer som ikke har stemt
+    remind_uncast_with_count: Personer som ikke har stemt (%{count})
+    remind_all_label: Alle som er invitert til å stemme
+    remind_all_with_count: Alle som er invitert til å stemme (%{count})
+    remind_anonymous_uncast_disabled: Anonyme avstemninger er valgt, så påminnelser kan bare sendes til alle som er invitert til å stemme
+    remind_inactive_warning: "%{count} valgte avstemninger er lukket eller ikke åpnet ennå og kan ikke få påminnelse"
+    remind_no_recipients: Ingen samsvarer med valgt målgruppe for disse avstemningene
+    remind_preview_error: Kunne ikke laste påminnelsesdetaljer
+    remind_submit: Send påminnelse
+    reminded: Sendte påminnelser til %{users} personer på tvers av %{count} avstemninger
+    close_title: Lukk %{count} avstemninger
+    close_confirm: Er du sikker på at du vil lukke %{count} avstemninger? Lukking avslutter avstemningen og kan ikke angres
+    closed: Lukket %{count} avstemninger
+    delete_title: Slett %{count} avstemninger
+    delete_confirm: Er du sikker på at du vil slette %{count} avstemninger? Du kan angre denne handlingen
+    discarded: Slettet %{count} avstemninger
+    undiscarded: Gjenopprettet %{count} avstemninger
+  batch_members:
+    select_member: Velg medlem
+    page_selected_notice: Alle %{page_count} medlemmer på denne siden er valgt.
+    select_all_matching: Velg alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} er valgt.
+    members_in_group: medlemmer i %{name}
+    matching_members_in_group: samsvarende medlemmer i %{name}
+    resend: Send på nytt
+    role: Rolle
+    delegate: Delegat
+    make_delegate: Gjør til delegat
+    remove_delegate: Fjern delegat
+    add_to_subgroup: Legg til i undergruppe
+    set_title: Sett tittel
+    set_name: Sett navn
+    history: Historikk
+    remove: Fjern
+    resend_title: Send 1 invitasjon på nytt | Send %{count} invitasjoner på nytt
+    resend_confirm: Sende invitasjons-e-posten på nytt til 1 person? | Sende invitasjons-e-posten på nytt til %{count} personer?
+    resent: Sendte 1 invitasjon på nytt | Sendte %{count} invitasjoner på nytt
+    role_updated: Oppdaterte rolle for 1 medlem | Oppdaterte rolle for %{count} medlemmer
+    title_modal_title: Sett tittel for 1 medlem | Sett tittel for %{count} medlemmer
+    title_scope_hint: Dette setter tittelen for alle %{count} %{scope}
+    title_clear_hint: La stå tomt for å fjerne eksisterende titler
+    title_updated: Oppdaterte tittel for 1 medlem | Oppdaterte tittel for %{count} medlemmer
+    delegate_added: Gjorde 1 medlem til delegat | Gjorde %{count} medlemmer til delegater
+    delegate_removed: Fjernet delegatrollen fra 1 medlem | Fjernet delegatrollen fra %{count} medlemmer
+    remove_title: Fjern 1 medlem | Fjern %{count} medlemmer
+    remove_confirm_group: Er du sikker på at du vil fjerne 1 medlem fra %{group}? Vedkommende blir også fjernet fra alle undergrupper. | Er du sikker på at du vil fjerne %{count} medlemmer fra %{group}? De blir også fjernet fra alle undergrupper.
+    remove_confirm_subgroup: Er du sikker på at du vil fjerne 1 medlem fra %{group}? Vedkommende blir værende i hovedgruppen. | Er du sikker på at du vil fjerne %{count} medlemmer fra %{group}? De blir værende i hovedgruppen.
+    removed: Fjernet 1 medlem | Fjernet %{count} medlemmer
+    subgroup_title: Legg til 1 medlem i undergruppe | Legg til %{count} medlemmer i undergruppe
+    subgroup_scope_hint: Dette legger alle %{count} %{scope} til i valgt undergruppe
+    subgroup_select_label: Velg en undergruppe
+    subgroup_submit: Legg til i undergruppe
+    added_to_subgroup: La til 1 medlem i %{subgroup} | La til %{count} medlemmer i %{subgroup}
+    added_to_subgroup_some_existing: La til %{added} i %{subgroup} (%{existing} er allerede medlemmer)
+    all_already_in_subgroup: Alle valgte medlemmer er allerede i %{subgroup}

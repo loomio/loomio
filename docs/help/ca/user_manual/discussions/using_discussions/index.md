@@ -11,13 +11,13 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: e61dd99c32d53f96
-  actions: 22746686ff95df3c
+  actions: 4f36516c8e5cef17
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  pin-or-unpin-a-thread: 69ad7a0ff29b1c17
-  move-a-thread: 5ba69aa1ab40356a
-  lock-or-unlock-a-thread: 5702025c2201f41f
-  delete-a-thread: 6f5d63ebb8840a92
+  pin-or-unpin-a-thread: 1552f7bc52cddac9
+  move-a-thread: c4cccf5d107e33c6
+  lock-or-unlock-a-thread: a176946bd11047ef
+  delete-a-thread: ac241ce8262e4da4
 generated:
   introduction: da93ce2e344639ab
   thread-anatomy: cdec411f7e1f0516
@@ -30,20 +30,20 @@ generated:
   seen-by: e52c948c4613a9ab
   notified: 4b1f570590fa4518
   thread-settings-and-display: 99ae94b10fedba52
-  actions: d7edbf16e0a3afcc
+  actions: a58afe46df37179e
   print: 9ed755119409df90
   markdown: 797f2bbe34ea895f
-  pin-or-unpin-a-thread: bf974714d5f24a48
-  move-a-thread: 771e755a8626d9e1
-  lock-or-unlock-a-thread: ab5e8c3bb8b5be34
-  delete-a-thread: b8c1972ba88a35fa
+  pin-or-unpin-a-thread: faf3cd2278c91edf
+  move-a-thread: 60f010d66397bac3
+  lock-or-unlock-a-thread: f948a7e5666b90a6
+  delete-a-thread: 8ea79dadba0d73c0
 title: Ús dels fils
 title_source: 99e2d1eb313f35c4
 title_generated: ef30c710f7212e21
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**D'acord**" for "**Agree**"; check the interface label "**D'acord**" for "**Agree**"
@@ -178,7 +178,7 @@ Estableix un nombre màxim de caràcters per comentari per mantenir les resposte
 
 ## Accions
 
-La barra lateral dreta mostra les accions per a tot el fil. Algunes accions també apareixen al menú de tres punts (**⋯**) al costat d'un fil a la pàgina del grup.
+La barra lateral dreta mostra les accions per a tot el fil. També pots actuar sobre un o més fils des de qualsevol llista de **Fils** seleccionant l'avatar de l'autor d'un fil (o la icona d'enquesta) per mostrar les caselles de selecció i la barra d'eines d'accions en lot. Si selecciones tots els fils de la pàgina, pots ampliar la selecció a tots els fils que coincideixin amb els filtres actuals, i la majoria d'accions ofereixen un botó **Desfés** al missatge de confirmació.
 
 Les accions que veus depenen dels teus permisos. Els admins del grup poden gestionar els fils, i la configuració del grup pot permetre que els membres utilitzin algunes accions de gestió. Consulta [Permisos del grup](/en/user_manual/groups/settings/permissions).
 
@@ -264,17 +264,17 @@ Els encapçalaments i les etiquetes fan servir l'idioma que has seleccionat. El 
 
 Els fils fixats es mantenen a la part superior de la pàgina del grup. Els grups sovint fixen discussions de benvinguda, notícies i anuncis.
 
-Obre el menú de tres punts (**⋯**) al costat del fil a la pàgina del grup i selecciona **Fixa el fil**. Els fils fixats s'ordenen segons el moment en què es van fixar. Per canviar-ne l'ordre, desfixa'ls i torna'ls a fixar.
+Selecciona un o més fils de la llista de **Fils** del grup i tria **Fixa** (o obre un fil i selecciona **Fixa el fil**). Els fils fixats s'ordenen segons el moment en què es van fixar. Per canviar-ne l'ordre, desfixa'ls i torna'ls a fixar.
 
-Selecciona **Desfixa el fil** perquè el fil torni a l'ordre habitual segons l'activitat.
+Selecciona **Desfixa** perquè un fil torni a l'ordre habitual segons l'activitat.
 
 <!-- translation-section: move-a-thread -->
 
 ### Mou un fil
 
-Selecciona **Mou el fil** per moure un fil a un altre grup, a un subgrup o convertir-lo en un fil directe. El fil passa a ser visible per als membres del grup de destinació i per a qualsevol persona que hi estigui convidada.
+Selecciona **Mou el fil** a la barra lateral d'un fil —o selecciona un o més fils en una llista de **Fils** i tria **Mou**— per moure fils a un altre grup, a un subgrup o a un fil directe. Els fils moguts passen a ser visibles per als membres del grup de destinació i per a qualsevol persona que hi estigui convidada.
 
-Abans de moure'l, Loomio mostra quantes persones perdrien l'accés. Pots triar que el mantinguin com a convidats sense enviar notificacions:
+Abans de moure'ls, Loomio mostra quantes persones perdrien l'accés. Pots triar que el mantinguin com a convidats sense enviar notificacions:
 
 - **Moure a un altre grup o subgrup:** Per mantenir les persones com a convidats, cal tenir permís per convidar convidats al grup de destinació. Els convidats existents mantenen l'accés.
 - **Convertir en un fil directe:** Les persones que ja hi han participat mantenen l'accés automàticament. Si tries l'opció de convidats, la resta de membres i convidats actuals també el mantenen. Tu i la persona que va crear el fil passeu a ser admins del fil.
@@ -292,14 +292,14 @@ Per moure elements concrets en lloc del fil sencer, consulta [Moure elements ent
 
 Bloqueja un fil per arxivar-lo tal com està. Ningú no pot publicar, editar ni convidar persones en un fil bloquejat. Totes les enquestes actives s'han de tancar abans que puguis bloquejar un fil.
 
-Selecciona **Bloqueja el fil** a **Accions**. Els fils bloquejats deixen d'aparèixer a la llista de discussions obertes i porten l'etiqueta **Bloquejat**.
+Selecciona **Bloqueja el fil** a **Accions**, o selecciona un o més fils a la llista de **Fils** i tria **Bloqueja**. Els fils bloquejats deixen d'aparèixer a la llista de discussions obertes i porten l'etiqueta **Bloquejat**.
 
-Per trobar un fil bloquejat, obre el filtre de discussions a la pàgina del grup i selecciona **Bloquejat**. Obre el fil i selecciona **Desbloqueja el fil** per tornar-hi a permetre comentaris i canvis.
+Per trobar fils bloquejats, obre el filtre de discussions a la pàgina del grup i selecciona **Bloquejat**. Obre un fil i selecciona **Desbloqueja el fil**, o selecciona fils bloquejats a la llista i tria **Desbloqueja**, per tornar-hi a permetre comentaris i canvis.
 
 <!-- translation-section: delete-a-thread -->
 
 ### Elimina un fil
 
-Eliminar un fil l'esborra permanentment i no es pot desfer. Bloqueja'l si el pots necessitar més endavant.
+Eliminar un fil el treu del grup. Bloqueja'l en lloc d'eliminar-lo si el vols mantenir arxivat com a referència.
 
-Selecciona **Elimina el fil** i confirma.
+Selecciona **Elimina el fil** a la barra lateral del fil i confirma-ho, o selecciona un o més fils a la llista de **Fils** i tria **Elimina**. Quan elimines des de la llista de fils, pots seleccionar **Desfés** al bàner de confirmació per restaurar els fils eliminats.

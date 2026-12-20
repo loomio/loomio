@@ -2,12 +2,12 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
-  who-can-vote: c9cb72fec8cea6aa
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
+  who-can-vote: ed1f0dd8bef42c67
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -25,12 +25,12 @@ sections:
 generated:
   introduction: 36c9c13e277bc043
   setting-up-a-proposal-or-poll: 0b294e658ae172f0
-  proposal-and-poll-templates: c9b0bf2fad0c3e12
+  proposal-and-poll-templates: fc4c935d89edd00c
   add-content: 653f3d8212df15c6
   voting-options: 38af9975945599c4
-  edit-voting-options: f4d1f2b398a7dfd6
-  opening-time: 4cab32ca2892a9ae
-  who-can-vote: b5f0f3216a84d7ca
+  edit-voting-options: 29d253b872c869ca
+  opening-time: 299e3a01082fe506
+  who-can-vote: b573269230968638
   more-settings: 6b9dfbba9249a864
   reminder: 87b7a88053892983
   anonymous-voting: c61d283cb3809671
@@ -50,8 +50,8 @@ title_source: 74a883a037bc227f
 title_generated: 7e19b792ad94a678
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -71,7 +71,7 @@ Konfigurē, kā darbojas priekšlikums vai aptauja, kas var balsot un kā tiek r
 
 Izvēlies priekšlikuma vai aptaujas veidni, kuru vēlies izmantot.
 
-![Priekšlikuma veidlapa no nosaukuma un apraksta līdz balsošanas variantiem, ilgumam, tam, kas var balsot, un sakļautajam panelim Vairāk iestatījumu](proposal_new.png)
+![Priekšlikuma veidlapa no nosaukuma un apraksta līdz balsošanas variantiem, ilgumam un sakļautajam panelim Vairāk iestatījumu](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Izvēlies zīmuļa ikonu blakus balsošanas variantam, lai to rediģētu:
 - **Ikona:** Varianta ikona, piemēram, īkšķis uz augšu, īkšķis uz leju, Atturos vai Bloķēju.
 - **Nozīme:** Teikums, kas paskaidro, ko nozīmē šī varianta izvēle.
 - **Pamatojuma jautājums:** Jautājums, kas mudina balsotājus paskaidrot savu izvēli.
+- **Balsu īpatsvara prasība** un **Izslēgt no nodotajām balsīm:** Pieejams priekšlikumos, lai iestatītu pieņemšanas/noraidīšanas sliekšņus vai izslēgtu kādu variantu, piemēram, **Atturos**, no nodotajām balsīm. Skati [Balsu īpatsvara prasības](/en/user_manual/polls/vote_share_requirements/).
 
 ![Dialoglodziņš Rediģēt balsošanas variantu, kurā redzams Varianta nosaukums, Ikona, Nozīme un Pamatojuma jautājums](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Izvēlies zīmuļa ikonu blakus balsošanas variantam, lai to rediģētu:
 
 Pēc noklusējuma balsošana sākas uzreiz pēc aptaujas sākšanas. Lai to ieplānotu vēlākam laikam, noņem atzīmi no **Balsošana sākas uzreiz** un izvēlies sākuma datumu un laiku.
 
-Ieplānošana ļauj dot cilvēkiem laiku diskusijai pirms balsošanas sākuma vai sagatavot aptaujas un pievienot balsotājus iepriekš. Cilvēki var redzēt ieplānotu aptauju pirms tās sākuma, bet nevar balsot līdz sākuma laikam. Balsotāji saņem paziņojumu, kad balsošana sākas, nevis tad, kad tu viņus pievieno.
+Ieplānošana ļauj dot cilvēkiem laiku diskusijai pirms balsošanas sākuma vai sagatavot aptaujas un pievienot balsotājus iepriekš. Cilvēki var redzēt ieplānotu aptauju pirms tās sākuma, bet nevar balsot līdz sākuma laikam. Sadaļā [Pārvaldīt balsotājus](/en/user_manual/polls/manage_voters) vari izvēlēties, vai balsotājiem tiek nosūtīts paziņojums, kad balsošana sākas.
 
 Lai ieplānotu aptauju atvērtu agrāk, izvēlies **Rediģēt aptauju**, atzīmē **Balsošana sākas uzreiz** un saglabā.
 
-- **Paziņot balsotājiem, kad aptauja sākas:** Atzīmēts pēc noklusējuma, lai visi balsotāji saņemtu paziņojumu, kad balsošana sākas. Noņem šo atzīmi, lai sāktu balsošanu bez paziņojumu sūtīšanas.
 - **Beigu datums un laiks:** Izvēlies, kad balsošana tiek slēgta. Atvēli pietiekami daudz laika balsošanai — piemēram, slēdz pirms sanāksmes vai izvairies no nedēļas nogalēm, lai atgādinājumi pienāktu piemērotā laikā. Kamēr aptauja ir atvērta, vari to slēgt agrāk vai pagarināt tās beigu laiku.
 
 <!-- translation-section: who-can-vote -->
 
 ### Kas var balsot?
 
-Izvēlies, kas var balsot aptaujā:
+Pēc tam, kad sāc vai ieplāno aptauju, automātiski atveras **Pārvaldīt balsotājus**, lai tu varētu piešķirt balsis un pēc izvēles paziņot balsotājiem. Saņēmēju lauks sākotnēji ir aizpildīts ar veidnes noklusējuma balsotāju auditoriju — **Visi grupā** (vai **Visi pavedienā** tiešajā pavedienā), **Delegāti** vai tukšs iespējai **Tikai izvēlētie cilvēki**.
 
-- **Ikviens grupā** (vai **Ikviens pavedienā**): Ikviens, kam ir piekļuve aptaujai, var balsot, tostarp cilvēki, kas pievienojas vēlāk.
-- **Tikai izvēlētie cilvēki:** Balsot var tikai tie cilvēki, kurus tu pievieno. Izmanto šo iespēju, ja jābalso tikai daļai dalībnieku, piemēram, valdei vai komitejai.
-
-Pēc tam, kad sāc aptauju **Tikai izvēlētie cilvēki**, atveras **Pārvaldīt balsotājus**, lai tu varētu pievienot balsotājus. Balsotājus vari pievienot vai noņemt arī vēlāk. Skati [Pārvaldīt balsotājus](/en/user_manual/polls/manage_voters).
+Pirms uzaicināšanas vari pielāgot, kas saņem balsi, izvēlēties, vai jaunie grupas vai pavediena dalībnieki automātiski saņem balsi, kad uzaicini savu grupu vai pavedienu, kā arī pievienot vai noņemt balsotājus vēlāk. Skati [Pārvaldīt balsotājus](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

@@ -2,12 +2,12 @@
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
-  who-can-vote: c9cb72fec8cea6aa
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
+  who-can-vote: ed1f0dd8bef42c67
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -25,12 +25,12 @@ sections:
 generated:
   introduction: 73b32078b20d8f61
   setting-up-a-proposal-or-poll: ec0f28bb2181b179
-  proposal-and-poll-templates: 986cdd7fe8abfc32
+  proposal-and-poll-templates: 9e33f17c5f968116
   add-content: 321d57252d4094b0
   voting-options: 3763f1f88920aafe
-  edit-voting-options: ca5837f38b78ab4d
-  opening-time: 7fe6ca9d5299b742
-  who-can-vote: 46b80c3e154f258e
+  edit-voting-options: 9ffbf89d6269b188
+  opening-time: 3165f3122c643cd9
+  who-can-vote: a6a3a124093b30b3
   more-settings: 3d241a114637136b
   reminder: 9b8f46928149c9ee
   anonymous-voting: 87b768ce01077ce0
@@ -50,10 +50,10 @@ title_source: 74a883a037bc227f
 title_generated: 8a545ebb6beb86ab
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 needs_review:
   more-settings: use "kvorum" instead of "quorum" for "quorum"
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -73,7 +73,7 @@ Ställ in hur ett förslag eller en omröstning fungerar, vem som kan rösta och
 
 Välj den mall för förslag eller omröstning som du vill använda.
 
-![Formuläret för förslag, från titel och detaljer till röstningsalternativ, varaktighet, vem som kan rösta och den hopfällda panelen Fler inställningar](proposal_new.png)
+![Formuläret för förslag, från titel och detaljer till röstningsalternativ, varaktighet och den hopfällda panelen Fler inställningar](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -108,6 +108,7 @@ Välj pennikonen bredvid ett röstningsalternativ för att redigera det:
 - **Ikon:** En ikon för alternativet, till exempel tummen upp, tummen ner, Avstår eller Veto.
 - **Betydelse:** En mening som förklarar vad det innebär att välja alternativet.
 - **Fråga om anledning:** En fråga som uppmanar väljare att förklara sitt val.
+- **Krav på röstandel** och **Uteslut från avgivna röster:** Tillgängligt för förslag för att ange tröskelvärden för godkännande/avslag eller utesluta ett alternativ som **Avstå** från avgivna röster. Se [Krav på röstandel](/en/user_manual/polls/vote_share_requirements/).
 
 ![Dialogrutan Redigera röstningsalternativ som visar Alternativets namn, Ikon, Betydelse och Fråga om anledning](proposal_edit_option.png)
 
@@ -117,23 +118,19 @@ Välj pennikonen bredvid ett röstningsalternativ för att redigera det:
 
 Som standard öppnar röstningen omedelbart när du startar omröstningen. Om du vill schemalägga den till senare avmarkerar du **Röstningen öppnar omedelbart** och väljer ett startdatum och en starttid.
 
-Med schemaläggning kan du ge deltagarna tid att diskutera innan röstningen öppnar, eller förbereda omröstningar och lägga till väljare i förväg. Deltagarna kan se en schemalagd omröstning innan den öppnar, men de kan inte rösta förrän vid starttiden. Väljarna får en notis när röstningen öppnar, i stället för när du lägger till dem.
+Med schemaläggning kan du ge deltagarna tid att diskutera innan röstningen öppnar, eller förbereda omröstningar och lägga till väljare i förväg. Deltagarna kan se en schemalagd omröstning innan den öppnar, men de kan inte rösta förrän vid starttiden. Du kan välja om väljarna ska meddelas när röstningen öppnar i [Hantera väljare](/en/user_manual/polls/manage_voters).
 
 För att öppna en schemalagd omröstning i förtid väljer du **Redigera omröstning**, markerar **Röstningen öppnar omedelbart** och sparar.
 
-- **Meddela väljare när omröstningen öppnar:** Markerat som standard så att alla väljare får en notis när röstningen öppnar. Avmarkera detta för att öppna röstningen utan att skicka notiser.
 - **Slutdatum och tid:** Välj när röstningen stänger. Ge deltagarna tillräckligt med tid att rösta, till exempel genom att stänga före ett möte eller undvika helger så att påminnelser kommer vid en lämplig tidpunkt. Du kan stänga en omröstning i förtid eller förlänga röstningstiden medan den är öppen.
 
 <!-- translation-section: who-can-vote -->
 
 ### Vem kan rösta?
 
-Välj vem som kan rösta i omröstningen:
+När du har startat eller schemalagt en omröstning öppnas **Hantera väljare** automatiskt så att du kan dela ut röster och välja om du vill meddela väljarna. Mottagarfältet är förifyllt med mallens standardmålgrupp för väljare – **Alla i gruppen** (eller **Alla i tråden** i en direkt tråd), **Delegater**, eller tomt för **Endast utvalda personer**.
 
-- **Vem som helst i gruppen** (eller **Vem som helst i tråden**): Alla som har tillgång till omröstningen kan rösta, även personer som ansluter senare.
-- **Endast utvalda personer:** Bara de personer du lägger till kan rösta. Använd detta när bara vissa medlemmar ska rösta, till exempel en styrelse eller kommitté.
-
-När du har startat en omröstning med **Endast utvalda personer** öppnas **Hantera väljare** så att du kan lägga till väljare. Du kan lägga till eller ta bort väljare senare. Se [Hantera väljare](/en/user_manual/polls/manage_voters).
+Du kan justera vilka som får en röst innan du bjuder in dem, välja om nya grupp- eller trådmedlemmar automatiskt ska få en röst när du bjuder in din egen grupp eller tråd, samt lägga till eller ta bort väljare senare. Se [Hantera väljare](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

@@ -155,6 +155,15 @@ sv:
     invitation_rate_limit_reached_contact_support: Inbjudningsgränsen har nåtts. Kontakta supporten.
     subscription_thread_limit_reached: Den här organisationen har nått sin trådgräns. Uppgradera för att fortsätta använda Loomio.
     attachments_admin_only: Bara trådadmin och gruppadmin kan lägga till bilagor i den här tråden
+    lock_thread_open_polls: Stäng öppna omröstningar innan du låser en tråd
+    pin_locked_thread: Lås upp en tråd innan du fäster den
+    pin_direct_thread: Direkta trådar kan inte fästas
+    remind_inactive_poll: Påminnelser kan bara skickas för öppna omröstningar
+    remind_anonymous_uncast: Påminnelser till personer som inte har röstat kan inte skickas för anonyma omröstningar
+    remind_invalid_audience: Välj en giltig målgrupp för påminnelsen
+    cannot_remove_last_admin: En grupp måste ha minst en admin
+    add_to_subgroup_invalid_group: Valda medlemmar måste tillhöra huvudgruppen
+    add_to_subgroup_pending_member: Väntande inbjudningar kan inte läggas till i en undergrupp innan de har accepterats
   group:
     error:
       handle_must_begin_with_parent_handle: Måste börja med %{parent_handle}-

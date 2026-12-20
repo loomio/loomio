@@ -34,10 +34,13 @@ const isMember = ref(false);
 const searchResults = ref([]);
 const searching = ref(false);
 const searchOpen = ref(Boolean(route.query.q));
+const selecting = ref(false);
+const batchBarTarget = ref(null);
 let searchRequestId = 0;
 
 const searchQuery = computed(() => (route.query.q || '').toString().trim());
 const isSearching = computed(() => searchQuery.value.length > 0);
+watch(isSearching, (val) => { if (val) { selecting.value = false; } });
 const searchType = computed(() => (['Discussion', 'Comment', 'Poll', 'Stance', 'Outcome'].includes(route.query.type) ? route.query.type : null));
 const searchOrder = computed(() => (['best_match', 'oldest'].includes(route.query.sort) ? route.query.sort : 'newest'));
 const searchSortOptions = computed(() => [
@@ -218,6 +221,34 @@ const newThreadRoute = computed(() => (
 ));
 
 const isLoggedIn = computed(() => Session.isSignedIn());
+
+const batchFilterParams = computed(() => {
+  const params = {
+    filter: lockFilter.value === 'all' ? undefined : (lockFilter.value || 'unlocked'),
+    unread: isUnreadFilter.value ? 1 : undefined,
+    last_activity_gte: isUnreadFilter.value ? unreadCutoffDate().toISOString() : undefined,
+    tags: route.query.tag || undefined
+  };
+  if (isDirect.value) {
+    params.direct = 1;
+  } else if (isAllGroups.value) {
+    params.exclude_direct = 1;
+  } else if (group.value) {
+    params.group_id = group.value.id;
+    params.subgroups = subgroupsFilter.value || undefined;
+  }
+  return pickBy(params, v => v !== undefined);
+});
+
+const batchScopeLabel = computed(() => {
+  if (group.value) {
+    return hasActiveFilters.value || subgroupsFilter.value
+      ? t('batch_topics.matching_threads_in_group', { name: group.value.name })
+      : t('batch_topics.threads_in_group', { name: group.value.name });
+  }
+  if (isDirect.value) { return t('batch_topics.direct_threads'); }
+  return t('batch_topics.matching_threads');
+});
 
 function mergeQuery(obj) {
   return { query: pickBy(Object.assign({}, route.query, obj), identity) };
@@ -404,43 +435,52 @@ watch(() => route.params.key, refresh);
 
 <template lang="pug">
 div.discussions-panel(v-if="isAggregate || group")
-  .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
-    subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
-    v-menu(v-if="!isSearching")
-      template(v-slot:activator="{ props }")
-        v-btn.discussions-panel__filters.text-medium-emphasis(v-bind="props" variant="tonal")
-          span {{ t(filterName(lockFilter)) }}
-          common-icon(name="mdi-menu-down")
-      v-list(density="compact")
-        v-list-item.discussions-panel__filters-all(:active="lockFilter === 'all'" @click="routeQuery({t: 'all'})")
-          v-list-item-title {{ t('discussions_panel.all') }}
-        v-list-item.discussions-panel__filters-locked(:active="lockFilter === 'locked'" @click="routeQuery({t: 'locked'})")
-          v-list-item-title {{ t('discussions_panel.locked') }}
-        v-list-item.discussions-panel__filters-unlocked(:active="!lockFilter" @click="routeQuery({t: null})")
-          v-list-item-title {{ t('discussions_panel.unlocked') }}
+  .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pb-3(
+    :class="{ 'list-toolbar--selecting': selecting, 'list-toolbar--aligned': !selecting && isLoggedIn && !isSearching && !searchOpen && topics.length }"
+  )
+    .list-toolbar__batch(v-show="selecting" ref="batchBarTarget")
+    template(v-if="!selecting")
+      batch-select-button.discussions-panel__select-toggle(
+        v-if="isLoggedIn && !isSearching && !searchOpen && topics.length"
+        @click="selecting = true"
+      )
+      .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
+        subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
+        v-menu(v-if="!isSearching")
+          template(v-slot:activator="{ props }")
+            v-btn.discussions-panel__filters.text-medium-emphasis(v-bind="props" variant="tonal")
+              span {{ t(filterName(lockFilter)) }}
+              common-icon(name="mdi-menu-down")
+          v-list(density="compact")
+            v-list-item.discussions-panel__filters-all(:active="lockFilter === 'all'" @click="routeQuery({t: 'all'})")
+              v-list-item-title {{ t('discussions_panel.all') }}
+            v-list-item.discussions-panel__filters-locked(:active="lockFilter === 'locked'" @click="routeQuery({t: 'locked'})")
+              v-list-item-title {{ t('discussions_panel.locked') }}
+            v-list-item.discussions-panel__filters-unlocked(:active="!lockFilter" @click="routeQuery({t: null})")
+              v-list-item-title {{ t('discussions_panel.unlocked') }}
 
-    v-btn.discussions-panel__unread-toggle(
-      v-if="isLoggedIn && !isSearching"
-      variant="tonal"
-      :color="isUnreadFilter ? 'primary' : undefined"
-      :class="{ 'text-medium-emphasis': !isUnreadFilter }"
-      :aria-pressed="isUnreadFilter"
-      @click="toggleUnread"
-    )
-      common-icon.mr-1(v-if="isUnreadFilter" name="mdi-check" size="small" color="currentColor")
-      span {{ t('common.unread') }}
+        v-btn.discussions-panel__unread-toggle(
+          v-if="isLoggedIn && !isSearching"
+          variant="tonal"
+          :color="isUnreadFilter ? 'primary' : undefined"
+          :class="{ 'text-medium-emphasis': !isUnreadFilter }"
+          :aria-pressed="isUnreadFilter"
+          @click="toggleUnread"
+        )
+          common-icon.mr-1(v-if="isUnreadFilter" name="mdi-check" size="small" color="currentColor")
+          span {{ t('common.unread') }}
 
-    tags-filter-menu(:group="group" :direct="isDirect" :selected-tag="route.query.tag" @select="selectTag")
-    search-type-filter-menu(v-if="isSearching" :model-value="searchType" @update:model-value="selectSearchType")
-    inline-search(v-if="isLoggedIn" v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
-    v-spacer(v-if="!searchOpen")
-    v-btn.discussions-panel__new-topic-button(
-      v-if="canStartThread && !searchOpen"
-      :to="newThreadRoute"
-      variant="elevated"
-      color="primary"
-    )
-      span {{ isDirect ? t('discussions_panel.new_direct_thread') : t('discussions_panel.new_thread') }}
+        tags-filter-menu(:group="group" :direct="isDirect" :selected-tag="route.query.tag" @select="selectTag")
+        search-type-filter-menu(v-if="isSearching" :model-value="searchType" @update:model-value="selectSearchType")
+        inline-search(v-if="isLoggedIn" v-model:open="searchOpen" :model-value="searchQuery" @update:model-value="setSearchQuery")
+        v-spacer(v-if="!searchOpen")
+        v-btn.discussions-panel__new-topic-button(
+          v-if="canStartThread && !searchOpen"
+          :to="newThreadRoute"
+          variant="elevated"
+          color="primary"
+        )
+          span {{ isDirect ? t('discussions_panel.new_direct_thread') : t('discussions_panel.new_thread') }}
 
   v-card.discussions-panel(v-if="isSearching" variant="flat")
     .discussions-panel__content
@@ -479,14 +519,18 @@ div.discussions-panel(v-if="isAggregate || group")
             p.text-center(v-if="canViewPrivateContent") {{ t('group_page.no_discussions_here') }}
             p.text-center(v-if="!canViewPrivateContent") {{ t('group_page.private_discussions') }}
         .discussions-panel__list.topic-preview-collection__container(v-if="topics.length")
-          v-list.topic-previews(lines="two")
-            topic-preview(
-              v-for="topic in topics"
-              :show-group-name="isAllGroups || includeSubgroups"
-              :key="topic.id"
-              :topic="topic"
-              :group-page="Boolean(group)"
-            )
+          topic-preview-list(
+            v-model:selecting="selecting"
+            :toolbar-target="batchBarTarget"
+            :topics="topics"
+            :total="loader?.total || topics.length"
+            :show-group-name="isAllGroups || includeSubgroups"
+            :group-page="Boolean(group)"
+            :group="group"
+            :filter-params="batchFilterParams"
+            :scope-label="batchScopeLabel"
+            @refresh="refresh"
+          )
 
         loading(v-if="isLoading && topics.length == 0")
 

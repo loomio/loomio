@@ -1,14 +1,14 @@
 ---
 title: Delegierte mit Stimmrecht
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
-  introduction: cd0cbe48687ab37a
+  introduction: 8112fb2a271c7dd6
 generated:
-  introduction: 19e680a826434400
+  introduction: '08dca1e11db6f82b'
 title_source: 71bebf9802e7d67d
 title_generated: ecbaeb51974ecbce
 ---
@@ -21,16 +21,16 @@ Nutze Delegierte, wenn alle in einer Gruppe denselben Raum für Diskussionen nut
 
 Nutze stattdessen eine private Untergruppe, wenn diese Mitglieder auch Diskussionen, Dateien oder eine Mitgliederliste benötigen, die andere Mitglieder nicht sehen sollen.
 
-Nur ein Gruppenadmin kann den Delegiertenstatus vergeben oder entziehen. Öffne im Reiter **Mitglieder** auf deiner Gruppenseite das Aktionsmenü neben dem Namen einer Person und wähle **Delegieren**. Wähle im selben Menü **Delegierten widerrufen**, um die Kennzeichnung zu entfernen.
+Nur ein Gruppenadmin kann den Delegiertenstatus vergeben oder entziehen. Wähle im Reiter **Mitglieder** auf deiner Gruppenseite ein oder mehrere Mitglieder aus, indem du auf ihre Avatare klickst, und wähle dann **Delegieren** (oder **Delegiertenrolle entfernen**, um die Kennzeichnung zu entfernen).
 
-![Aktion „Delegieren“ im Menü eines Mitglieds](member_make_delegate.png)
+![Aktion „Delegieren“ in der Symbolleiste für die Mitgliederauswahl](member_make_delegate.png)
 
-Um eine Abstimmung oder einen Vorschlag zu erstellen, bei dem nur Delegierte abstimmen können, wähle in den Abstimmungseinstellungen **Nur für ausgewählte Personen**.
+Um Delegierte als standardmäßige Abstimmende für einen wiederkehrenden Entscheidungsprozess festzulegen, stelle in einer [Abstimmungsvorlage](/en/user_manual/polls/poll_templates) **Wer darf wählen?** auf **Delegierte**. Immer wenn jemand eine Abstimmung aus dieser Vorlage startet, ist **Delegierte von [Gruppenname]** unter **Abstimmende verwalten** vorausgewählt.
 
-![Einstellung „Nur für ausgewählte Personen“ beim Starten eines Vorschlags](poll_invited_people_only.png)
+![Einstellung „Wer darf wählen?“ auf „Delegierte“ in einer Abstimmungsvorlage](poll_invited_people_only.png)
 
-Wenn du auswählst, wen du zur Stimmabgabe einladen möchtest, wähle **Delegierte von [Gruppenname]**.
+Entferne bei einer einzelnen Abstimmung, sobald sich nach dem Starten **Abstimmende verwalten** öffnet, die vorausgewählte Gruppe und wähle **Delegierte von [Gruppenname]** aus.
 
-![Option „Delegierte von All Hands Sailing Club“ im Formular zur Einladung zur Stimmabgabe](poll_invite_delegates_group.png)
+![Option „Delegierte von All Hands Sailing Club“ in „Abstimmende verwalten“](poll_invite_delegates_group.png)
 
 Um alle Delegierten einer Gruppe zu sehen, öffne den Reiter **Mitglieder** und wähle im Filtermenü **Delegierte**.

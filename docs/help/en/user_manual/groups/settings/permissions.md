@@ -55,7 +55,7 @@ Use **Who can invite members and approve requests** to choose whether invitation
 Other permissions control whether members can:
 
 - Invite guests
-- Send announcements
+- Notify everyone in the group about a thread or by `@mentioning` the group (poll authors can always invite and notify voters on polls they start)
 - Create subgroups
 - Start and manage discussions
 - Create and manage tags
@@ -71,6 +71,6 @@ The **Admins can edit members' comments** setting lets admins edit content writt
 
 ## Changing a member's role
 
-To change someone's role, open the **Members** tab on the group page, open the actions menu beside their name, and choose **Admin**, **Moderator**, or **Member** under **Role**.
+To change someone's role, open the **Members** tab on the group page, select one or more members by clicking their avatars, and choose **Role → Admin**, **Moderator**, or **Member**. A group must keep at least one admin.
 
-Admins and moderators can also open their own actions menu to step down to a lower role. In a non-secret subgroup, a parent group admin who joins the subgroup can open their own actions menu and select **Admin** to become a subgroup admin.
+Admins and moderators can also select their own avatar and open **Role** to step down to a lower role. In a non-secret subgroup, a parent group admin who joins the subgroup can select their own avatar and choose **Role → Admin** to become a subgroup admin.

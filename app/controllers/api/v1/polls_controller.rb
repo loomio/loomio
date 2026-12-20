@@ -1,5 +1,5 @@
 class Api::V1::PollsController < Api::V1::RestfulController
-  before_action :require_current_user, only: :create
+  before_action :require_current_user, only: [:create, :remind_preview, :undiscard]
 
   # The votes page has one row shape for both voting modes. Anonymous rows
   # come only from the electorate; ballot choices are never joined to voters.
@@ -82,9 +82,20 @@ class Api::V1::PollsController < Api::V1::RestfulController
     respond_with_resource
   end
 
+  def remind_preview
+    render root: false, json: service.remind_preview_batch(selection: poll_selection, actor: current_user)
+  end
+
   def remind
-    notification = service.remind(poll: load_and_authorize(:poll), actor: current_user, params: resource_params)
-    render json: {count: notification.recipient_user_ids.count}
+    if batch_request?
+      require_current_user
+      return if performed?
+      result = service.remind_batch(selection: poll_selection, params: params, actor: current_user)
+      respond_with_batch(result)
+    else
+      notification = service.remind(poll: load_and_authorize(:poll), actor: current_user, params: resource_params)
+      render json: {count: notification.recipient_user_ids.count}
+    end
   end
 
   def index
@@ -103,8 +114,15 @@ class Api::V1::PollsController < Api::V1::RestfulController
   end
 
   def close
-    service.close(poll: load_resource, actor: current_user) { |topic_item| @topic_item = topic_item }
-    respond_with_resource
+    if batch_request?
+      require_current_user
+      return if performed?
+      result = service.close_batch(selection: poll_selection, actor: current_user)
+      respond_with_batch(result)
+    else
+      service.close(poll: load_resource, actor: current_user) { |topic_item| @topic_item = topic_item }
+      respond_with_resource
+    end
   end
 
   def cancel_event
@@ -118,9 +136,25 @@ class Api::V1::PollsController < Api::V1::RestfulController
   end
 
   def discard
-    load_resource
-    service.discard(poll: resource, actor: current_user) { |topic_item| @topic_item = topic_item }
-    respond_with_resource
+    if batch_request?
+      require_current_user
+      return if performed?
+      result = service.discard_batch(selection: poll_selection, actor: current_user)
+      respond_with_batch(result)
+    else
+      load_resource
+      service.discard(poll: resource, actor: current_user) { |topic_item| @topic_item = topic_item }
+      respond_with_resource
+    end
+  end
+
+  def undiscard
+    result = service.undiscard_batch(
+      selection: poll_selection(include_discarded: true),
+      params: params,
+      actor: current_user
+    )
+    respond_with_batch(result)
   end
 
   def voters
@@ -140,6 +174,35 @@ class Api::V1::PollsController < Api::V1::RestfulController
   end
 
   private
+
+  def batch_request?
+    params[:id].blank?
+  end
+
+  def poll_selection(include_discarded: false)
+    PollSelection.from_params(params, actor: current_user, include_discarded: include_discarded)
+  end
+
+  def respond_with_batch(result)
+    meta = { root: :polls, updated_count: result.updated_count }
+    meta.merge!(result.extra_meta) if result.extra_meta.present?
+    meta[:undo] = result.undo if result.undo
+
+    if result.refresh?
+      meta[:refresh] = true
+      render json: { polls: [], meta: meta }
+      return
+    end
+
+    if result.polls.empty?
+      render json: { polls: [], meta: meta }
+      return
+    end
+
+    meta.except(:root).each { |key, value| add_meta(key, value) }
+    self.collection = result.polls
+    respond_with_collection
+  end
 
   # Callers join from the poll's voters to users, so name searches start from
   # the poll's electorate rather than scanning every user.

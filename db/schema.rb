@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.2].define(version: 2026_12_19_160000) do
+ActiveRecord::Schema[8.2].define(version: 2026_12_19_170000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -754,7 +754,12 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_160000) do
     t.integer "vote_count", default: 0, null: false
     t.jsonb "scores_by_voter", default: {}, null: false
     t.decimal "vote_weight", precision: 30, scale: 3, default: "0.0", null: false
+    t.boolean "exclude_from_votes_cast", default: false, null: false
     t.index ["poll_id"], name: "index_poll_options_on_poll_id"
+    t.check_constraint "NOT (exclude_from_votes_cast AND test_operator IS NOT NULL AND test_against::text = 'score_percent'::text)", name: "poll_options_excluded_not_tested_against_votes_cast"
+    t.check_constraint "test_operator IS NULL OR (test_operator::text = ANY (ARRAY['gte'::character varying, 'gt'::character varying, 'lte'::character varying, 'lt'::character varying]::text[]))", name: "poll_options_test_operator"
+    t.check_constraint "test_operator::text IS DISTINCT FROM 'gt'::text OR test_percent IS NULL OR test_percent < 100", name: "poll_options_test_gt_below_100"
+    t.check_constraint "test_operator::text IS DISTINCT FROM 'lt'::text OR test_percent IS NULL OR test_percent > 0", name: "poll_options_test_lt_above_0"
   end
 
   create_table "poll_templates", force: :cascade do |t|
@@ -816,12 +821,14 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_160000) do
     t.boolean "weighted_voting", default: false, null: false
     t.boolean "attachments_admin_only", default: false, null: false
     t.string "quorum_operator", default: "gte", null: false
+    t.string "voter_audience", default: "group", null: false
     t.index ["discarded_at"], name: "index_poll_templates_on_discarded_at"
     t.index ["discarded_by"], name: "index_poll_templates_on_discarded_by"
     t.index ["hidden_at"], name: "index_poll_templates_on_hidden_at"
     t.index ["hider_id"], name: "index_poll_templates_on_hider_id"
-    t.check_constraint "quorum_operator::text = ANY (ARRAY['gte'::character varying, 'gt'::character varying]::text[])", name: "poll_templates_quorum_operator"
+    t.check_constraint "quorum_operator::text = ANY (ARRAY['gte'::character varying::text, 'gt'::character varying::text])", name: "poll_templates_quorum_operator"
     t.check_constraint "quorum_pct IS NULL OR quorum_operator::text <> 'gt'::text OR quorum_pct < 100", name: "poll_templates_quorum_gt_below_100"
+    t.check_constraint "voter_audience::text = ANY (ARRAY['group'::character varying::text, 'delegates'::character varying::text, 'none'::character varying::text])", name: "poll_templates_voter_audience"
   end
 
   create_table "polls", id: :serial, force: :cascade do |t|
@@ -901,7 +908,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_160000) do
     t.index ["source_outcome_id"], name: "index_polls_on_source_outcome_id"
     t.index ["tags"], name: "index_polls_on_tags", using: :gin
     t.index ["topic_id"], name: "index_polls_on_topic_id"
-    t.check_constraint "quorum_operator::text = ANY (ARRAY['gte'::character varying, 'gt'::character varying]::text[])", name: "polls_quorum_operator"
+    t.check_constraint "quorum_operator::text = ANY (ARRAY['gte'::character varying::text, 'gt'::character varying::text])", name: "polls_quorum_operator"
     t.check_constraint "quorum_pct IS NULL OR quorum_operator::text <> 'gt'::text OR quorum_pct < 100", name: "polls_quorum_gt_below_100"
     t.check_constraint "vote_weight_none_of_the_above >= 0::numeric", name: "polls_vote_weight_none_of_the_above_nonnegative"
   end

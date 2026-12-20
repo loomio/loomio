@@ -2,23 +2,23 @@
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: 92c1edfe590c26ff
   add-a-checklist: 208bea268909bc91
-  checklists-views: 776a2a931d5215bb
+  checklists-views: 2254d5374ecfc68f
   working-with-items: aa59ee8d7d491ba8
   intended-limits: 1f71f6f9fbf7ac5f
 title: Sjekklister
 title_source: 4d03ed9d62c879a9
 title_generated: 3c26a3ea2e4d3ff2
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Ta med én eller flere datoer i formatet `YYYY-MM-DD` (for eksempel `2026-12-18`
 
 Loomio samler sjekklistepunkter fra ulåste tråder i to visninger, gruppert etter tråden, avstemningen eller kommentaren de tilhører:
 
-- **Alle grupper → Sjekklister** viser sjekklistepunkter på tvers av gruppene dine der du er **@omtalt**.
+- **Alle grupper → Sjekklister** viser som standard sjekklistepunkter på tvers av gruppene dine der du er **@omtalt**, med et filter for å bytte til **Fra mine innlegg** eller **Tildelt eller fra mine innlegg**.
 - **Gruppeside → Sjekklister** viser sjekklistepunkter på tvers av gruppen (og eventuelt undergrupper), med filtre for status (**Å gjøre**, **Fullført**, **Avvist** eller **Alle**), person, undergruppe, kategoritagg og søk.
 
 Hvert punkt lenker direkte tilbake til kildeinnlegget slik at du kan lese konteksten rundt. Tråder og innlegg med sjekklister viser også en kompakt fullføringsteller (for eksempel **2/5**) på trådforhåndsvisninger, punktoverskrifter og Sjekklister-kort, som teller åpne og fullførte punkter, men utelater avviste. Når en tråd låses, forsvinner sjekklistepunktene automatisk fra aktive Sjekklister-visninger, men forblir intakte i tråden.

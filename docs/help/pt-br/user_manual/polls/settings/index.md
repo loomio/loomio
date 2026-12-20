@@ -1,18 +1,18 @@
 ---
 title: Configurações
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: 4dfc411e9ec40783
   setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: 67499372b111a8cb
+  proposal-and-poll-templates: a5eba2fc53c4cfff
   add-content: 6811509f271e7050
   voting-options: b47ac1f6083b1a21
-  edit-voting-options: 4b5fc1436de19858
-  opening-time: e9a9ca1825565db3
+  edit-voting-options: 62c5302c9244cb78
+  opening-time: fb9825029ffac66d
   more-settings: '09680b2824446948'
   reminder: 673e6181f026afe0
   anonymous-voting: 70e89af6ff170bc8
@@ -26,16 +26,16 @@ sections:
   delete: 6c23f5be74bf5b7f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: c9cb72fec8cea6aa
+  who-can-vote: ed1f0dd8bef42c67
   editing-settings-before-voting-opens: a3e52c6542c3eb4c
 generated:
   introduction: d85318664be6562e
   setting-up-a-proposal-or-poll: dfd4131bed6df169
-  proposal-and-poll-templates: b17632c2d0f9575c
+  proposal-and-poll-templates: 81a6b6089bd19ea3
   add-content: 3a870956ae619af7
   voting-options: c8c768e7b38e6505
-  edit-voting-options: c70d382fc67153ab
-  opening-time: 2ffaa61808c543ef
+  edit-voting-options: d8daa8c830469be7
+  opening-time: 6106133c6f43907c
   more-settings: 897cc59cd6fb98a5
   reminder: 7f921be9136e8f95
   anonymous-voting: ba691ac21da878be
@@ -49,7 +49,7 @@ generated:
   delete: 9249b0d00c19909d
   save-bookmark: 05f469469c0b85f8
   save-as-template: 66153a89098bf6e8
-  who-can-vote: 10e7a415bb9c72d3
+  who-can-vote: 8e4cad6697804ef1
   editing-settings-before-voting-opens: f6f6d92f5408e038
 title_source: 74a883a037bc227f
 title_generated: 76b0fb6ad18939ac
@@ -71,7 +71,7 @@ Configure como uma proposta ou enquete funciona, quem pode votar e como os resul
 
 Escolha o modelo de proposta ou enquete que você quer usar.
 
-![O formulário de proposta, do título e dos detalhes às opções de voto, à duração, à definição de quem pode votar e ao painel Mais configurações recolhido](proposal_new.png)
+![O formulário de proposta, do título e dos detalhes às opções de voto, à duração e ao painel Mais configurações recolhido](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -106,6 +106,7 @@ Selecione o ícone de lápis ao lado de uma opção de voto para editá-la:
 - **Ícone:** Um ícone para a opção, como polegar para cima, polegar para baixo, Me abstenho ou Bloqueio.
 - **Significado:** Uma frase que explica o que significa escolher essa opção.
 - **Pergunta sobre o motivo:** Uma pergunta que incentive os eleitores a explicar sua escolha.
+- **Requisito de participação nos votos** e **Excluir dos votos computados:** Disponíveis em propostas para definir limites de aprovação/reprovação ou excluir uma opção como **Abstenção** dos votos computados. Consulte [Requisitos de participação nos votos](/en/user_manual/polls/vote_share_requirements/).
 
 ![A caixa de diálogo Editar opção de voto mostrando Nome da opção, Ícone, Significado e Pergunta sobre o motivo](proposal_edit_option.png)
 
@@ -115,23 +116,19 @@ Selecione o ícone de lápis ao lado de uma opção de voto para editá-la:
 
 Por padrão, a votação começa imediatamente quando você inicia a enquete. Para agendá-la para mais tarde, desmarque **A votação começa imediatamente.** e escolha uma data e um horário de abertura.
 
-O agendamento permite dar tempo às pessoas para discutir antes do início da votação ou preparar enquetes e adicionar eleitores com antecedência. As pessoas podem ver uma enquete agendada antes da abertura, mas só podem votar a partir do horário de abertura. Os eleitores recebem uma notificação quando a votação começa, em vez de quando você os adiciona.
+O agendamento permite dar tempo às pessoas para discutir antes do início da votação ou preparar enquetes e adicionar eleitores com antecedência. As pessoas podem ver uma enquete agendada antes da abertura, mas só podem votar a partir do horário de abertura. Você pode escolher se os eleitores serão notificados quando a votação começar em [Gerenciar eleitores](/en/user_manual/polls/manage_voters).
 
 Para abrir uma enquete agendada antes do horário previsto, selecione **Editar enquete de escolha**, marque **A votação começa imediatamente.** e salve.
 
-- **Notificar eleitores quando a enquete abrir:** Esta opção está marcada por padrão para que todos os eleitores recebam uma notificação quando a votação começar. Desmarque-a para iniciar a votação sem enviar notificações.
 - **Data e horário de encerramento:** Escolha quando a votação será encerrada. Dê tempo suficiente para as pessoas votarem — por exemplo, encerrando antes de uma reunião ou evitando fins de semana para que os lembretes cheguem em um momento útil. Você pode encerrar uma enquete antecipadamente ou adiar seu horário de encerramento enquanto ela estiver aberta.
 
 <!-- translation-section: who-can-vote -->
 
 ### Quem pode votar?
 
-Escolha quem pode votar na enquete:
+Depois que você inicia ou agenda uma enquete, **Gerenciar eleitores** é aberto automaticamente para que você possa emitir votos e, opcionalmente, notificar os eleitores. O campo de destinatários começa preenchido com o público de eleitores padrão do modelo — **Todos no grupo** (ou **Todos no tópico** em uma conversa direta), **Delegados** ou vazio para **Somente pessoas selecionadas**.
 
-- **Alguém no grupo** (ou **Qualquer pessoa no tópico**): Todas as pessoas com acesso à enquete podem votar, incluindo aquelas que entrarem depois.
-- **Apenas para pessoas selecionadas:** Somente as pessoas que você adicionar podem votar. Use esta opção quando apenas alguns membros devem votar, como um conselho ou um comitê.
-
-Depois que você inicia uma enquete **Apenas para pessoas selecionadas**, a tela **Gerenciar eleitores** é aberta para que você possa adicionar eleitores. Você pode adicionar ou remover eleitores depois. Consulte [Gerenciar eleitores](/en/user_manual/polls/manage_voters).
+Você pode ajustar quem recebe um voto antes de convidá-los, escolher se novos membros do grupo ou da conversa recebem automaticamente um voto ao convidar seu próprio grupo ou conversa, e adicionar ou remover eleitores depois. Consulte [Gerenciar eleitores](/en/user_manual/polls/manage_voters).
 
 <!-- translation-section: more-settings -->
 

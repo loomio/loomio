@@ -122,7 +122,7 @@ module Views::Chatbot::Markdown::Concerns
     end
 
     poll.results.select { |r| r['test_operator'] }.each do |option|
-      text = t(option['test_requirement_key'], percent: option['test_percent'], name: option['name'])
+      text = poll.format_vote_share_requirement(option)
       md "- #{poll.results_available? ? "#{option['test_result'] ? '✓' : '✗'} " : ''}#{text}\n"
     end
   end

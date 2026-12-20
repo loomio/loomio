@@ -10,7 +10,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: 9b3c78d3c0d4986a
+  duration-and-settings: e8a112a7ad486589
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
@@ -24,7 +24,7 @@ generated:
   voting-method: e132e3eabe725912
   example-title-details-and-tags: 251dcccdf09ad76e
   response-options: 9ec284d09238d88a
-  duration-and-settings: fa23b8df63e7baa3
+  duration-and-settings: d952566b955f6248
   manage-the-template-list: d53515f7f78ff143
   who-can-manage-templates: 6fb6a6a124851069
 title: Hääletuse mallid
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: 33b0b56543b76c9f
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -132,7 +132,9 @@ Määratle valikud nii, et osalejad saaksid neid oletamata eristada. Tähendused
 
 Määra vaikekestus, mis sobib enamiku selle malli kasutusjuhtude jaoks. Autor saab üksiku hääletuse sulgemisaega muuta.
 
-Teised vaikesätted juhivad tulemuste nähtavust, anonüümset hääletamist, [kaalutud hääletamist](../weighted_voting/), hääle põhjendamise nõudeid, meeldetuletusi, kvoorumit ja hääletusviisipõhist käitumist. Üksikasju vaata lehelt [Ettepaneku ja hääletuse sätted](../settings/).
+Kasuta sätet **Kes saab hääletada?**, et valida, milline sihtrühm on jaotises [Hääletajate haldamine](../manage_voters/) eelvalitud iga kord, kui keegi alustab selle malli põhjal hääletust: **Kõik grupis**, **Delegaadid** või **Ainult valitud inimesed**.
+
+Teised vaikesätted juhivad tulemuste nähtavust, anonüümset hääletamist, [kaalutud hääletamist](../weighted_voting/), hääle põhjendamise nõudeid, meeldetuletusi, [kvoorumit](../quorum/), [häälte osakaalu nõudeid](../vote_share_requirements/) ja hääletusviisipõhist käitumist. Üksikasju vaata lehelt [Ettepaneku ja hääletuse sätted](../settings/).
 
 <!-- translation-section: manage-the-template-list -->
 

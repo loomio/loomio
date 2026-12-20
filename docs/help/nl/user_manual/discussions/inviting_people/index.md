@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: 0ed35712431ef099
   check-your-recipients: 7c92af3d6c023c65
   invite-by-name-or-email: d2b06b9f54189785
-  guest-access: e1e9e55b7c1afdbb
+  guest-access: d71a10473174585e
   send-invitations-and-notifications: b6c9ca5d6c32af32
   manage-thread-members: 8d0bb1beadfa9348
 title: Mensen uitnodigen
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: 5cf9fd03683405f5
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ Typ de naam van een persoon en selecteer die uit de lijst, of voer een e-mailadr
 
 Gasten kunnen de thread lezen, inclusief eerdere reacties, en reacties en antwoorden plaatsen. Iemand uitnodigen voor een thread maakt die persoon geen groepslid en geeft geen toegang tot de andere besloten discussies van de groep.
 
-Gasten kunnen stemmen in peilingen die zijn ingesteld op **Iedereen in de thread**. Voor peilingen met de instelling **Alleen voor geselecteerde personen.** voeg je hen apart toe via [Kiezers beheren](/en/user_manual/polls/manage_voters).
+Gasten krijgen automatisch een stem in open peilingen die zijn ingesteld om nieuwe threadleden een stem te geven. Voor andere peilingen voeg je hen apart toe via [Kiezers beheren](/en/user_manual/polls/manage_voters).
 
 Groepsadmins kunnen gasten uitnodigen als het abonnement van de groep gasttoegang ondersteunt. Groepsleden kunnen ook gasten uitnodigen als de groep dit toestaat. Zie [Groepsrechten](/en/user_manual/groups/settings/permissions).
 

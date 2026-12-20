@@ -44,6 +44,13 @@ nl_NL:
     task_placeholder: Item toevoegen ({'@'}vermeld om toe te wijzen, JJJJ-MM-DD voor een herinnering)
     set_reminder: Herinnering instellen
     reminder_date_tooltip: Op deze datum wordt een herinnering gestuurd naar iedereen die is toegewezen
+    from_my_posts: Uit mijn berichten
+    assigned_or_from_my_posts: Toegewezen of uit mijn berichten
+    scope_hint_assigned: Toont checklist-items waarin je wordt {'@'}vermeld. Open het tabblad Checklists van een groep om alle items in die groep te zien.
+    scope_hint_from_my_posts: Toont checklist-items in berichten die je hebt gemaakt. Open het tabblad Checklists van een groep om alle items in die groep te zien.
+    scope_hint_all: Toont checklist-items waarin je wordt {'@'}vermeld of in berichten die je hebt gemaakt. Open het tabblad Checklists van een groep om alle items in die groep te zien.
+    no_tasks_from_my_posts: Er zijn geen checklist-items in berichten die je hebt gemaakt
+    no_tasks_assigned_or_from_my_posts: Er zijn geen checklist-items aan jou toegewezen of in berichten die je hebt gemaakt
   templates:
     template_gallery: Sjabloongalerij
     title_template: "%{title} sjabloon"
@@ -366,7 +373,9 @@ nl_NL:
       export_json: Exporteer JSON
       import_json: Importeer json
       save_as_template: Bewaren als sjabloon
+      undo: Ongedaan maken
       dismiss: Afwijzen
+      select: Selecteer
     formatting_help:
       label: Aan het formatteren
       title: Leer hoe je Markdown kan gebruiken om tekst op te maken
@@ -1535,7 +1544,6 @@ nl_NL:
     parent_group_members_can_see_private_threads: Leden van de hoofdgroep kunnen privéthreads zien
     parent_group_members_can_see_private_threads_help: Laat leden van %{parent} threads en peilingen in deze groep zien, maar niet deelnemen
     members_can_announce: Leden kunnen iedereen in de groep op de hoogte stellen
-    members_can_announce_help: Leden toestaan iedereen in de groep op de hoogte te stellen van een gesprek of peiling
     members_can_add_members: Leden kunnen leden uitnodigen
     members_can_add_members_help: Sta leden toe om mensen uit te nodigen om lid te worden van deze groep
     members_can_add_guests: Leden kunnen gasten uitnodigen
@@ -1595,6 +1603,7 @@ nl_NL:
     role_option_members: Alle leden
     role_option_moderators: Moderators en groepsadmins
     role_option_admins: Alleen groepsadmins
+    members_can_announce_help: Sta leden toe iedereen in de groep op de hoogte te brengen van een thread of door de groep te @vermelden
   group_export_modal:
     title: Groepsdata exporteren
     body: |
@@ -1859,6 +1868,8 @@ nl_NL:
     replies_count: "%{count} antwoorden"
     unread_count: "%{count} ongelezen"
     items_count: "%{count} items"
+    active_polls: 1 open peiling | %{count} open peilingen
+    muted: Gedempt
   dashboard_page:
     polls_to_vote_on: Polls om op te stemmen
     no_polls_to_vote_on: Er zijn geen polls waar je op moet stemmen
@@ -2140,6 +2151,27 @@ nl_NL:
     name_lte_assigned_vote_weight: "%{name} mag niet meer dan %{percent}% van het totale toegewezen stemgewicht bedragen"
     name_gte_weighted_votes_cast: "%{name} heeft minimaal %{percent}% van de uitgebrachte gewogen stemmen nodig"
     name_lte_weighted_votes_cast: "%{name} mag niet meer dan %{percent}% van de uitgebrachte gewogen stemmen bedragen"
+    more_than: Meer dan
+    less_than: Minder dan
+    must_be_less_than_100: Moet minder dan 100% zijn
+    must_be_greater_than_0: Moet meer dan 0% zijn
+    exclude_from_votes_cast: Uitsluiten van uitgebrachte stemmen
+    exclude_from_votes_cast_hint: Telt nog mee voor het quorum, maar wordt uitgesloten van '% van uitgebrachte stemmen'
+    exclude_from_vote_weight_cast_hint: Telt nog mee voor het quorum, maar wordt uitgesloten van '% van uitgebracht stemgewicht'
+    excluded_from_votes_cast: Uitgesloten van uitgebrachte stemmen
+    requirement_excluding: "%{requirement} (exclusief %{excluded})"
+    name_gt_eligible_vote_weight: "%{name} heeft meer dan %{percent}% van het stemgerechtigde stemgewicht nodig"
+    name_lt_eligible_vote_weight: "%{name} moet minder dan %{percent}% van het stemgerechtigde stemgewicht krijgen"
+    name_gt_vote_weight_cast: "%{name} heeft meer dan %{percent}% van het uitgebrachte stemgewicht nodig"
+    name_lt_vote_weight_cast: "%{name} moet minder dan %{percent}% van het uitgebrachte stemgewicht krijgen"
+    gt_score_percent: Heeft meer dan %{percent}% van de uitgebrachte stemmen nodig
+    gt_voter_percent: Heeft meer dan %{percent}% van de stemgerechtigde kiezers nodig
+    lt_score_percent: Moet minder dan %{percent}% van de uitgebrachte stemmen krijgen
+    lt_voter_percent: Moet minder dan %{percent}% van de stemgerechtigde kiezers krijgen
+    name_gt_score_percent: "%{name} heeft meer dan %{percent}% van de uitgebrachte stemmen nodig"
+    name_gt_voter_percent: "%{name} heeft meer dan %{percent}% van de stemgerechtigde kiezers nodig"
+    name_lt_score_percent: "%{name} moet minder dan %{percent}% van de uitgebrachte stemmen krijgen"
+    name_lt_voter_percent: "%{name} moet minder dan %{percent}% van de stemgerechtigde kiezers krijgen"
   poll_common:
     write_your_response: Schrijf je reactie
     rank_at_least_one_candidate: Rangschik minstens één kandidaat
@@ -2391,6 +2423,7 @@ nl_NL:
     legacy_vote_reasons_description: De redenen bij stemmen die met het oude anonieme stemsysteem zijn uitgebracht, worden als platte tekst weergegeven
     anonymous_voting_participant_notice: Stemmen is anoniem. Je kunt je stem niet meer bekijken of wijzigen nadat je die hebt uitgebracht. De resultaten zijn pas beschikbaar nadat de stemming is gesloten.
     votes_have_different_weights: In deze peiling hebben de stemmen een verschillende weging, waardoor sommige stemmen zwaarder wegen dan andere.
+    no_voters_yet: Er zijn nog geen kiezers toegevoegd aan deze %{poll_type}.
   poll_common_collapsed:
     by_who: door %{name}
   poll_common_calendar_invite:
@@ -2992,6 +3025,10 @@ nl_NL:
     short_reason_can_be_helpful: Korte stemredenen zijn gemakkelijker te begrijpen. Een verzameling beknopte redenen is een goede bron voor het nemen van een beslissing.
     shuffle_options: Shuffle-opties
     selected_people_only: Alleen voor geselecteerde personen.
+    voter_audience_group: Iedereen in de groep
+    voter_audience_delegates: Afgevaardigden
+    voter_audience_none: Alleen geselecteerde mensen
+    voter_audience_hint: Voorgeselecteerd in Kiezers beheren bij het starten van een peiling vanuit dit sjabloon
   poll_common_form:
     quorum: Quorum
     participation_quorum: Deelnamequorum
@@ -3150,7 +3187,11 @@ nl_NL:
     quorum_more_than: Meer dan
     quorum_vote_weight_placeholder_gt: Percentage van het stemgerechtigde stemgewicht (0–99)
     quorum_voters_placeholder_gt: Percentage van de stemgerechtigde kiezers (0–99)
-    anonymous_weighted_voting_note: Bij anoniem stemmen toont het resultaat alleen gewogen totalen en staan stemgewichten vast zodra het stemmen begint. Afwijkende of grote stemgewichten kunnen nog steeds onthullen hoe sommige mensen hebben gestemd.
+    issue_votes_to_new_group_members: Geef ook stemmen aan mensen die later lid worden van deze groep
+    issue_votes_to_new_thread_members: Geef ook stemmen aan mensen die later deelnemen aan deze thread
+    new_group_members_receive_votes: Nieuwe groepsleden krijgen automatisch een stem
+    new_thread_members_receive_votes: Nieuwe leden van de thread krijgen automatisch een stem
+    no_delegates_in_group_hint: Dit sjabloon staat standaard op afgevaardigden, maar er zijn nog geen leden van deze groep gemarkeerd als afgevaardigde.
   poll_receipts_page:
     participation_status_requires_min_votes: Dit laat zien wie stemgerechtigd was. Of elke persoon heeft gestemd, wordt alleen getoond wanneer minstens %{count} mensen hebben gestemd.
     see_votes_if_quorum_reached: Als de stemming is gesloten en het quorum is bereikt, ziet u wie er gestemd heeft.
@@ -3656,3 +3697,120 @@ nl_NL:
     back: Terug
     notify: Melding sturen
     link_to: Link naar
+  batch_topics:
+    select_thread: Selecteer thread
+    selected_count: "%{count} geselecteerd"
+    select_all_on_page: Alles op deze pagina selecteren
+    clear_selection: Selectie wissen
+    page_selected_notice: Alle %{page_count} threads op deze pagina zijn geselecteerd.
+    select_all_matching: Alle %{total} %{scope} selecteren
+    all_matching_selected_notice: Alle %{count} %{scope} zijn geselecteerd.
+    threads_in_group: threads in %{name}
+    matching_threads_in_group: overeenkomende threads in %{name}
+    matching_threads: overeenkomende threads
+    direct_threads: directe threads
+    mark_as_read: Markeren als gelezen
+    mark_as_unread: Markeren als ongelezen
+    pin: Vastzetten
+    unpin: Losmaken
+    lock: Vergrendelen
+    unlock: Ontgrendelen
+    tags: Labels
+    move: Verplaatsen
+    delete: Verwijderen
+    apply: Toepassen
+    add_tags: Labels toevoegen
+    remove_tags: Labels verwijderen
+    tags_title: Labels bijwerken (%{count} threads)
+    tags_scope_hint: Wijzigingen gelden voor %{count} %{scope}
+    move_title: "%{count} threads verplaatsen"
+    move_scope_hint: "%{count} %{scope} verplaatsen"
+    move_private_to_public_warning: "%{count} privéthreads worden openbaar in %{group_name}"
+    move_direct_anonymous_warning: "%{count} geselecteerde threads bevatten anonieme peilingen en kunnen niet worden omgezet naar directe threads"
+    delete_title: "%{count} threads verwijderen"
+    delete_confirm_with_days: Weet je zeker dat je %{count} threads wilt verwijderen? Ze worden na %{days} dagen definitief verwijderd
+    delete_confirm_reversible: Weet je zeker dat je %{count} threads wilt verwijderen? Je kunt deze actie ongedaan maken
+    confirm_action_title: Toepassen op %{count} threads
+    confirm_action_body: "%{action} toepassen op %{count} %{scope}?"
+    queued: "%{count} threads worden op de achtergrond bijgewerkt"
+    dismissed: "%{count} threads als gelezen gemarkeerd"
+    recalled: "%{count} threads als ongelezen gemarkeerd"
+    pinned: "%{count} threads vastgezet"
+    unpinned: "%{count} threads losgemaakt"
+    locked: "%{count} threads vergrendeld"
+    unlocked: "%{count} threads ontgrendeld"
+    tags_updated: Labels bijgewerkt voor %{count} threads
+    moved: "%{count} threads verplaatst"
+    discarded: "%{count} threads verwijderd"
+    undiscarded: "%{count} threads hersteld"
+    undone: Actie ongedaan gemaakt
+    completed: "%{count} threads bijgewerkt"
+  batch_polls:
+    select_poll: Selecteer peiling
+    page_selected_notice: Alle %{page_count} peilingen op deze pagina zijn geselecteerd.
+    select_all_matching: Selecteer alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} zijn geselecteerd.
+    polls_in_group: peilingen in %{name}
+    matching_polls_in_group: overeenkomende peilingen in %{name}
+    matching_polls: overeenkomende peilingen
+    remind: Herinneren
+    close: Sluiten
+    delete: Verwijderen
+    remind_title: Herinnering sturen (%{count} peilingen)
+    remind_scope_hint: Herinnering sturen voor %{count} %{scope}
+    remind_who: Wie wil je herinneren?
+    remind_uncast_label: Mensen die nog niet gestemd hebben
+    remind_uncast_with_count: Mensen die nog niet gestemd hebben (%{count})
+    remind_all_label: Iedereen die is uitgenodigd om te stemmen
+    remind_all_with_count: Iedereen die is uitgenodigd om te stemmen (%{count})
+    remind_anonymous_uncast_disabled: Er zijn anonieme peilingen geselecteerd, dus herinneringen kunnen alleen naar iedereen worden gestuurd die is uitgenodigd om te stemmen
+    remind_inactive_warning: "%{count} geselecteerde peilingen zijn gesloten of nog niet open en kunnen geen herinnering krijgen"
+    remind_no_recipients: Niemand valt binnen de geselecteerde doelgroep voor deze peilingen
+    remind_preview_error: Kan herinneringsgegevens niet laden
+    remind_submit: Herinnering sturen
+    reminded: Herinneringen gestuurd naar %{users} mensen voor %{count} peilingen
+    close_title: "%{count} peilingen sluiten"
+    close_confirm: Weet je zeker dat je %{count} peilingen wilt sluiten? Sluiten beëindigt het stemmen en kan niet ongedaan worden gemaakt
+    closed: "%{count} peilingen gesloten"
+    delete_title: "%{count} peilingen verwijderen"
+    delete_confirm: Weet je zeker dat je %{count} peilingen wilt verwijderen? Je kunt deze actie ongedaan maken
+    discarded: "%{count} peilingen verwijderd"
+    undiscarded: "%{count} peilingen hersteld"
+  batch_members:
+    select_member: Selecteer lid
+    page_selected_notice: Alle %{page_count} leden op deze pagina zijn geselecteerd.
+    select_all_matching: Selecteer alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} zijn geselecteerd.
+    members_in_group: leden in %{name}
+    matching_members_in_group: overeenkomende leden in %{name}
+    resend: Opnieuw verzenden
+    role: Rol
+    delegate: Afgevaardigde
+    make_delegate: Afgevaardigde maken
+    remove_delegate: Afgevaardigde verwijderen
+    add_to_subgroup: Toevoegen aan subgroep
+    set_title: Titel instellen
+    set_name: Naam instellen
+    history: Geschiedenis
+    remove: Verwijderen
+    resend_title: 1 uitnodiging opnieuw verzenden | %{count} uitnodigingen opnieuw verzenden
+    resend_confirm: De uitnodigingsmail opnieuw verzenden naar 1 persoon? | De uitnodigingsmail opnieuw verzenden naar %{count} personen?
+    resent: 1 uitnodiging opnieuw verzonden | %{count} uitnodigingen opnieuw verzonden
+    role_updated: Rol bijgewerkt voor 1 lid | Rol bijgewerkt voor %{count} leden
+    title_modal_title: Titel instellen voor 1 lid | Titel instellen voor %{count} leden
+    title_scope_hint: Hiermee stel je de titel in voor alle %{count} %{scope}
+    title_clear_hint: Laat leeg om bestaande titels te wissen
+    title_updated: Titel bijgewerkt voor 1 lid | Titel bijgewerkt voor %{count} leden
+    delegate_added: 1 lid afgevaardigde gemaakt | %{count} leden afgevaardigde gemaakt
+    delegate_removed: Rol van afgevaardigde verwijderd bij 1 lid | Rol van afgevaardigde verwijderd bij %{count} leden
+    remove_title: 1 lid verwijderen | %{count} leden verwijderen
+    remove_confirm_group: Weet je zeker dat je 1 lid uit %{group} wilt verwijderen? Dit lid wordt ook uit alle subgroepen verwijderd. | Weet je zeker dat je %{count} leden uit %{group} wilt verwijderen? Ze worden ook uit alle subgroepen verwijderd.
+    remove_confirm_subgroup: Weet je zeker dat je 1 lid uit %{group} wilt verwijderen? Dit lid blijft in de hoofdgroep. | Weet je zeker dat je %{count} leden uit %{group} wilt verwijderen? Ze blijven in de hoofdgroep.
+    removed: 1 lid verwijderd | %{count} leden verwijderd
+    subgroup_title: 1 lid toevoegen aan subgroep | %{count} leden toevoegen aan subgroep
+    subgroup_scope_hint: Hiermee voeg je alle %{count} %{scope} toe aan de geselecteerde subgroep
+    subgroup_select_label: Kies een subgroep
+    subgroup_submit: Toevoegen aan subgroep
+    added_to_subgroup: 1 lid toegevoegd aan %{subgroup} | %{count} leden toegevoegd aan %{subgroup}
+    added_to_subgroup_some_existing: "%{added} toegevoegd aan %{subgroup} (%{existing} al lid)"
+    all_already_in_subgroup: Alle geselecteerde leden zitten al in %{subgroup}

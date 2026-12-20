@@ -644,6 +644,42 @@ class RecordCache
     scope[:active_polls_counts_by_topic_id].merge!(ids.index_with { |id| counts.fetch(id, 0) })
   end
 
+  def add_recent_participants(topic_ids, limit: 4)
+    return if exclude_types.include?('user')
+
+    scope[:recent_participant_ids_by_topic_id] ||= {}
+    ids = topic_ids.compact.uniq - scope[:recent_participant_ids_by_topic_id].keys
+    return if ids.empty?
+
+    # Exclude Stance items so anonymous or secret-ballot voters are never exposed in previews.
+    rows = ActiveRecord::Base.connection.select_rows(
+      ActiveRecord::Base.sanitize_sql_array([<<~SQL, ids, limit])
+        SELECT topic_id, user_id
+        FROM (
+          SELECT topic_id, user_id,
+                 ROW_NUMBER() OVER (PARTITION BY topic_id ORDER BY last_seq DESC) AS rn
+          FROM (
+            SELECT topic_id, user_id, MAX(sequence_id) AS last_seq
+            FROM topic_items
+            WHERE topic_id IN (?)
+              AND user_id IS NOT NULL
+              AND itemable_type IN ('Discussion', 'Comment', 'Poll', 'Outcome')
+            GROUP BY topic_id, user_id
+          ) per_user
+        ) ranked
+        WHERE rn <= ?
+        ORDER BY topic_id, rn
+      SQL
+    )
+
+    by_topic = ids.index_with { [] }
+    rows.each do |topic_id, user_id|
+      by_topic[topic_id.to_i] << user_id.to_i
+      @user_ids << user_id.to_i
+    end
+    scope[:recent_participant_ids_by_topic_id].merge!(by_topic)
+  end
+
   def add_tasks_counts(topic_ids)
     scope[:tasks_counts_by_topic_id] ||= {}
     ids = topic_ids.compact.uniq - scope[:tasks_counts_by_topic_id].keys
@@ -661,7 +697,6 @@ class RecordCache
     end
     scope[:tasks_counts_by_topic_id].merge!(ids.index_with { |id| counts.fetch(id, { done: 0, total: 0 }) })
   end
-
   def add_discussions(collection)
     return if exclude_types.include?('discussion')
     @user_ids.concat collection.map(&:author_id)

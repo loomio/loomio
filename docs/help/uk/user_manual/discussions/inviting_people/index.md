@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: cc3d45ec5a65da6f
   check-your-recipients: 82a089eb2393eba9
   invite-by-name-or-email: 218ef835e320b21a
-  guest-access: 278b77213b1c3956
+  guest-access: c26aa14ecb4615b0
   send-invitations-and-notifications: e6795e76dde8ca01
   manage-thread-members: dcf5f1aff21650ed
 title: Запрошення людей
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: 596ec23ae41c2feb
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 Гості можуть читати тему, зокрема попередні коментарі, а також додавати коментарі й відповіді. Запрошення до теми не робить людину учасником групи й не надає їй доступу до інших приватних обговорень групи.
 
-Гості можуть голосувати в опитуваннях із налаштуванням **Будь-хто в темі**. Для опитувань із налаштуванням **Тільки вибрані люди** додайте їх окремо через [Керування виборцями](/en/user_manual/polls/manage_voters).
+Гості автоматично отримують голос у відкритих опитуваннях, налаштованих надавати голоси новим учасникам теми. Для інших опитувань додайте їх окремо через [Керування виборцями](/en/user_manual/polls/manage_voters).
 
 Адміністратори групи можуть запрошувати гостей, якщо тарифний план групи підтримує гостьовий доступ. Учасники групи також можуть запрошувати гостей, якщо група це дозволяє. Див. [Дозволи групи](/en/user_manual/groups/settings/permissions).
 

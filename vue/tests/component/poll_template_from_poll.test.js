@@ -26,9 +26,9 @@ vi.mock('@/shared/services/app_config', () => ({default: {
   pollTypes: {proposal: {}, stv: {}},
   templateSettings: {
     poll_template: ['poll_type', 'title', 'details', 'details_format', 'anonymous', 'weighted_voting',
-      'hide_results', 'specified_voters_only', 'quorum_pct', 'quorum_operator', 'stance_reason_required',
+      'hide_results', 'specified_voters_only', 'voter_audience', 'quorum_pct', 'quorum_operator', 'stance_reason_required',
       'notify_on_open', 'tags', 'poll_options', 'attachments_admin_only', 'stv_seats', 'stv_method', 'stv_quota'],
-    poll_option: ['name', 'meaning', 'prompt', 'icon', 'priority', 'test_operator', 'test_percent', 'test_against']
+    poll_option: ['name', 'meaning', 'prompt', 'icon', 'priority', 'test_operator', 'test_percent', 'test_against', 'exclude_from_votes_cast']
   }
 }}));
 vi.mock('@/i18n', () => ({I18n: {global: {t: key => key}}}));
@@ -64,8 +64,11 @@ beforeEach(() => {
     mocks.findTopicItems.mockReturnValue([creationItem]);
   });
   options = [{id: 30, pollId: 10, name: 'Consent', meaning: 'I support this proposal',
-    prompt: 'Any concerns?', icon: 'consent', priority: 0, testOperator: 'gte',
-    testPercent: 80, testAgainst: 'score_percent', totalScore: 4, voterIds: [5]}];
+    prompt: 'Any concerns?', icon: 'consent', priority: 0, testOperator: 'gt',
+    testPercent: 80, testAgainst: 'score_percent', excludeFromVotesCast: false, totalScore: 4, voterIds: [5]},
+  {id: 31, pollId: 10, name: 'Abstain', meaning: 'I abstain',
+    prompt: 'Why?', icon: 'abstain', priority: 1, testOperator: null,
+    testPercent: null, testAgainst: null, excludeFromVotesCast: true, totalScore: 0, voterIds: []}];
   source = new PollModel({id: 10, key: 'source', groupId: 7, topicId: 8, authorId: 1,
     title: 'Consent proposal', details: '<p>Proposed changes</p>', detailsFormat: 'html',
     openedAt: new Date(2026, 9, 20), closingAt: new Date(2026, 9, 23),
@@ -99,7 +102,10 @@ describe('saving a poll as a template', () => {
     }
     expect(template.pollOptions).toEqual([{name: 'Consent', meaning: options[0].meaning,
       prompt: options[0].prompt, icon: 'consent', priority: 0,
-      test_operator: 'gte', test_percent: 80, test_against: 'score_percent'}]);
+      test_operator: 'gt', test_percent: 80, test_against: 'score_percent', exclude_from_votes_cast: false},
+    {name: 'Abstain', meaning: options[1].meaning,
+      prompt: options[1].prompt, icon: 'abstain', priority: 1,
+      test_operator: null, test_percent: null, test_against: null, exclude_from_votes_cast: true}]);
     template.tags.push('Template only');
     template.pollOptions[0].meaning = 'Revised meaning';
     expect(source.tags).toEqual([]);
@@ -124,7 +130,8 @@ describe('saving a poll as a template', () => {
       quorumPct: 60, quorumOperator: 'gt',
       openingAt: null, openedAt: null, anonymousBallotSubmitted: false, voteCountCast: 0});
     expect(poll.pollOptionsAttributes[0]).toMatchObject({meaning: options[0].meaning,
-      prompt: options[0].prompt, testOperator: 'gte', testPercent: 80});
+      prompt: options[0].prompt, testOperator: 'gt', testPercent: 80, excludeFromVotesCast: false});
+    expect(poll.pollOptionsAttributes[1]).toMatchObject({name: 'Abstain', excludeFromVotesCast: true});
   });
 
   it('retains weighted and STV configuration without election results', () => {

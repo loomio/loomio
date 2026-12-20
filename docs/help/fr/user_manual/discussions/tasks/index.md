@@ -1,20 +1,20 @@
 ---
 title: Listes de tâches
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: bfcb1c8b30c16df7
   add-a-checklist: b70d96134db83a66
-  checklists-views: 3d49fb6a8dc0527e
+  checklists-views: 9d86a48a8d12be01
   working-with-items: 647590473d56bee0
   intended-limits: e20c6ff2d8ac4333
 title_source: 4d03ed9d62c879a9
@@ -55,7 +55,7 @@ Incluez une ou plusieurs dates au format `YYYY-MM-DD` (par exemple, `2026-12-18`
 
 Loomio rassemble les éléments des listes de tâches provenant des fils non verrouillés dans deux vues, regroupés selon le fil, le sondage ou le commentaire auquel ils appartiennent :
 
-- **Tous les groupes → Listes de tâches** affiche les éléments de liste de tâches de l’ensemble de vos groupes dans lesquels vous êtes **@mentionné**.
+- **Tous les groupes → Listes de tâches** affiche par défaut les éléments de liste de tâches de l’ensemble de vos groupes dans lesquels vous êtes **@mentionné**, avec un filtre permettant de passer à **De mes publications** ou **Assignés ou de mes publications**.
 - **Page du groupe → Listes de tâches** affiche les éléments de liste de tâches du groupe (et éventuellement des sous-groupes), avec des filtres par statut (**À faire**, **Terminées**, **Ignorées** ou **Tous**), personne, sous-groupe, tag de catégorie et recherche.
 
 Chaque élément renvoie directement vers la publication source afin que vous puissiez lire le contexte environnant. Les fils et publications contenant des listes de tâches affichent également un compteur d’avancement compact (tel que **2/5**) sur les aperçus de fils, les en-têtes d’éléments et les cartes Listes de tâches, comptant les éléments ouverts et terminés tout en excluant les éléments ignorés. Lorsqu’un fil est verrouillé, ses éléments de liste de tâches disparaissent automatiquement des vues actives des listes de tâches tout en restant intacts dans le fil.

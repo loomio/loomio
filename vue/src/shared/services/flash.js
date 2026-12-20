@@ -2,20 +2,22 @@ import EventBus from '@/shared/services/event_bus';
 import SubscriptionService from '@/shared/services/subscription_service';
 import NativeBridge from '@/shared/services/native_bridge.mjs';
 
-const createFlashLevel = (level, duration) => (function(translateKey, translateValues, actionKey, actionFn) {
+const createFlashLevel = (level, duration, actionIcon = null) => (function(translateKey, translateValues, actionKey, actionFn) {
   if (translateKey) { return EventBus.$emit("flashMessage", {
     level,
-    duration:  duration || 4000,
-    message:   translateKey,
-    options:   translateValues,
-    action:    actionKey,
-    actionFn
+    duration:   duration || 4000,
+    message:    translateKey,
+    options:    translateValues,
+    action:     actionKey,
+    actionFn,
+    actionIcon
   }
   ); }
 });
 
 export default class Flash {
   static success = createFlashLevel('success');
+  static undo =    createFlashLevel('success', 10000, 'mdi-undo');
   static info =    createFlashLevel('info');
   static warning = createFlashLevel('warning');
   static error =   createFlashLevel('error');

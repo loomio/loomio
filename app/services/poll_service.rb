@@ -1,4 +1,13 @@
 class PollService
+  BATCH_SYNC_SERIALIZE_LIMIT = 100
+  BATCH_REMIND_AUDIENCES = %w[voters voters_uncast].freeze
+
+  BatchResult = Struct.new(:polls, :updated_count, :undo, :extra_meta, :refresh, keyword_init: true) do
+    def refresh?
+      !!refresh
+    end
+  end
+
   def self.build(params:, actor:)
     params = params.to_h.with_indifferent_access
     topic_params = params.extract!(*DiscussionService::TOPIC_ATTRS)
@@ -182,6 +191,7 @@ class PollService
   end
 
   def self.invite(poll:, actor:, params:)
+    actor.ability.authorize!(:add_voters, poll)
     UserInviter.authorize!(
       user_ids: params[:recipient_user_ids],
       emails: params[:recipient_emails],
@@ -192,10 +202,12 @@ class PollService
 
     stances = nil
     voters = nil
+    notify_recipients = ActiveModel::Type::Boolean.new.cast(params[:notify_recipients])
+    issue_votes_to_new_members = ActiveModel::Type::Boolean.new.cast(params[:issue_votes_to_new_members])
 
     poll.with_topic_lock do
       poll.lock!
-      raise CanCan::AccessDenied if poll.anonymous? && !poll.active?
+      raise CanCan::AccessDenied if poll.anonymous? && !(poll.active? || (poll.kept? && !poll.closed? && poll.scheduled?))
 
       TopicService.add_users(
         topic:  poll.topic,
@@ -203,6 +215,7 @@ class PollService
         user_ids: params[:recipient_user_ids],
         emails: params[:recipient_emails],
         audience: params[:recipient_audience],
+        model: poll,
       )
 
       if poll.anonymous?
@@ -213,12 +226,21 @@ class PollService
           poll: poll, actor: actor,
           user_ids: params[:recipient_user_ids],
           emails: params[:recipient_emails],
-          include_actor: params[:include_actor],
+          include_actor: ActiveModel::Type::Boolean.new.cast(params[:include_actor]),
           audience: params[:recipient_audience]
         )
       end
 
-      if params[:notify_recipients] && !poll.anonymous?
+      updates = {}
+      if issue_votes_to_new_members && audience_includes_poll_home?(poll: poll, audience: params[:recipient_audience])
+        updates[:specified_voters_only] = false
+      end
+      if poll.scheduled? && params.key?(:notify_on_open)
+        updates[:notify_on_open] = ActiveModel::Type::Boolean.new.cast(params[:notify_on_open])
+      end
+      poll.update!(updates) if updates.any?
+
+      if notify_recipients && !poll.scheduled? && !poll.anonymous?
         create_poll_announced_notification!(
           poll: poll,
           actor: actor,
@@ -228,7 +250,7 @@ class PollService
           recipient_audience: params[:recipient_audience],
           recipient_message:  params[:recipient_message],
         )
-      elsif params[:notify_recipients] && poll.anonymous? && voters.any?
+      elsif notify_recipients && !poll.scheduled? && poll.anonymous? && voters.any?
         create_poll_announced_notification!(
           poll: poll,
           actor: actor,
@@ -244,6 +266,16 @@ class PollService
     poll.anonymous? ? voters : stances
   end
 
+  def self.audience_includes_poll_home?(poll:, audience:)
+    kinds = NotificationAudienceService.normalize_kinds(audience)
+    if poll.group_id
+      kinds.include?("group") || kinds.include?("group-#{poll.group_id}")
+    else
+      kinds.include?("topic")
+    end
+  end
+  private_class_method :audience_includes_poll_home?
+
   def self.create_anonymous_poll_voters(poll:, actor:, params:)
     users = if poll.specified_voters_only?
       UserInviter.authorize!(
@@ -258,7 +290,8 @@ class PollService
         model: poll,
         user_ids: params[:recipient_user_ids],
         emails: params[:recipient_emails],
-        audience: params[:recipient_audience]
+        audience: params[:recipient_audience],
+        include_actor: ActiveModel::Type::Boolean.new.cast(params[:include_actor])
       )
     else
       poll.members.humans.where.not(id: poll.stances.revoked.select(:participant_id))
@@ -610,6 +643,21 @@ class PollService
 
   # Result scores are numbers in every output: whole numbers stay integers, and
   # weighted totals keep the three decimal places weights are stored with.
+  # Exact decimal cross-multiplication avoids float rounding at strict > / < boundaries.
+  def self.compare_share(numerator, denominator, operator, percent)
+    return nil unless operator && percent
+
+    lhs = denominator.positive? ? numerator.to_d * 100 : 0.to_d
+    rhs = denominator.positive? ? percent.to_d * denominator.to_d : percent.to_d
+    case operator
+    when 'gte' then lhs >= rhs
+    when 'gt'  then lhs > rhs
+    when 'lte' then lhs <= rhs
+    when 'lt'  then lhs < rhs
+    end
+  end
+  private_class_method :compare_share
+
   def self.result_number(value)
     number = value.to_d.round(3)
     number.frac.zero? ? number.to_i : number.to_f
@@ -632,7 +680,11 @@ class PollService
       poll_options.sort_by {|o| -(o.total_score)}
     end
 
-    total_score = poll_options.sum(&:total_score)
+    all_total_score = poll_options.sum(&:total_score)
+    counted_total_score = poll_options.reject(&:exclude_from_votes_cast?).sum(&:total_score)
+    excluded_option_names = sorted_poll_options.select(&:exclude_from_votes_cast?).map do |option|
+      poll.poll_option_name_format == 'i18n' ? I18n.t("poll_#{poll.poll_type}_options.#{option.name}") : option.name
+    end
     maximum_score = poll_options.map(&:total_score).max
     weighted_results = poll.weighted_voting?
     anonymous_weighted = poll.anonymous_weighted?
@@ -640,24 +692,22 @@ class PollService
 
     l = sorted_poll_options.each_with_index.map do |option, index|
       option_name = poll.poll_option_name_format == 'i18n' ? "poll_#{poll.poll_type}_options."+option.name : option.name
-      score_percent = total_score > 0 ? ((option.total_score / total_score) * 100) : 0
-      option_voters = weighted_results ? option.vote_weight : option.vote_count
-      voter_percent = electorate_total > 0 ? (option_voters.to_d / electorate_total * 100) : 0
-
-      test_result = if option.test_operator == 'gte'
-        if option.test_against == 'score_percent'
-          score_percent >= option.test_percent.to_f
-        else
-          voter_percent >= option.test_percent.to_d
-        end
-      elsif option.test_operator == 'lte'
-        if option.test_against == 'score_percent'
-          score_percent <= option.test_percent.to_f
-        else
-          voter_percent <= option.test_percent.to_d
-        end
-      else
+      score_percent = if option.exclude_from_votes_cast?
         nil
+      elsif counted_total_score > 0
+        (option.total_score.to_d / counted_total_score) * 100
+      else
+        0.to_d
+      end
+      option_voters = weighted_results ? option.vote_weight : option.vote_count
+      voter_percent = electorate_total > 0 ? (option_voters.to_d / electorate_total * 100) : 0.to_d
+
+      test_result = if option.test_operator.present?
+        if option.test_against == 'score_percent'
+          option.exclude_from_votes_cast? ? nil : compare_share(option.total_score, counted_total_score, option.test_operator, option.test_percent)
+        else
+          compare_share(option_voters, electorate_total, option.test_operator, option.test_percent)
+        end
       end
 
       {
@@ -670,18 +720,20 @@ class PollService
         score: result_number(option.total_score),
         unweighted_score: anonymous_weighted ? nil : (weighted_results ? option.unweighted_score : option.total_score.to_i),
         target_percent: ((option.icon == 'agree') && (poll.agree_target.to_i > 0)) ? ((option.total_score.to_f / poll.agree_target.to_f) * 100) : 0,
-        score_percent: score_percent.to_f,
-        max_score_percent: total_score > 0 ? ((option.total_score / maximum_score) * 100).to_f : 0,
+        score_percent: score_percent&.to_f,
+        max_score_percent: all_total_score > 0 ? ((option.total_score / maximum_score) * 100).to_f : 0,
         voter_percent: voter_percent.to_f,
         average: weighted_results ? option.weighted_average_score : option.average_score,
         scores_by_voter: option.scores_by_voter_for_results,
         voter_ids: option.result_voter_ids,
         vote_count: anonymous_weighted ? nil : option.vote_count,
         color: option.color,
+        exclude_from_votes_cast: option.exclude_from_votes_cast?,
         test_operator: option.test_operator,
         test_against: option.test_against,
         test_percent: option.test_percent,
         test_requirement_key: poll.vote_share_requirement_key(option),
+        test_excluded_names: (option.test_operator.present? && option.test_against == 'score_percent') ? excluded_option_names : [],
         test_result: test_result
       }.with_indifferent_access.freeze
     end
@@ -845,4 +897,241 @@ class PollService
       recipient_message: recipient_message
     )
   end
+
+  def self.remind_preview_batch(selection:, actor:)
+    ids = selection.authorize!(:remind)
+    if ids.empty?
+      return {
+        polls_count: 0,
+        active_polls_count: 0,
+        inactive_polls_count: 0,
+        anonymous_polls_count: 0,
+        voters_count: 0,
+        uncast_voters_count: 0
+      }
+    end
+
+    polls = Poll.where(id: ids).order(:id).to_a
+    active_polls = polls.select(&:active?)
+    anonymous_polls_count = active_polls.count(&:anonymous?)
+
+    voter_ids = Set.new
+    uncast_ids = anonymous_polls_count.zero? ? Set.new : nil
+
+    active_polls.each do |poll|
+      voter_ids.merge(poll.voters_unmasked.active.humans.where.not(id: actor.id).pluck(:id))
+      if uncast_ids
+        uncast_ids.merge(poll.voters_uncast_unmasked.active.humans.where.not(id: actor.id).pluck(:id))
+      end
+    end
+
+    {
+      polls_count: polls.size,
+      active_polls_count: active_polls.size,
+      inactive_polls_count: polls.size - active_polls.size,
+      anonymous_polls_count: anonymous_polls_count,
+      voters_count: voter_ids.size,
+      uncast_voters_count: uncast_ids&.size
+    }
+  end
+
+  def self.remind_batch(selection:, params:, actor:)
+    ids = selection.authorize!(:remind)
+    return empty_batch_result if ids.empty?
+
+    raw = params.respond_to?(:to_unsafe_h) ? params.to_unsafe_h : params.to_h
+    raw = raw.with_indifferent_access
+    audience = raw[:recipient_audience].to_s
+    unless BATCH_REMIND_AUDIENCES.include?(audience)
+      poll = Poll.new
+      poll.errors.add(:base, I18n.t("errors.remind_invalid_audience"))
+      raise ActiveRecord::RecordInvalid, poll
+    end
+
+    polls = Poll.where(id: ids).order(:id).to_a
+    inactive_poll = polls.find { |poll| !poll.active? }
+    if inactive_poll
+      inactive_poll.errors.add(:base, I18n.t("errors.remind_inactive_poll"))
+      raise ActiveRecord::RecordInvalid, inactive_poll
+    end
+
+    if audience == "voters_uncast"
+      anonymous_poll = polls.find(&:anonymous?)
+      if anonymous_poll
+        anonymous_poll.errors.add(:base, I18n.t("errors.remind_anonymous_uncast"))
+        raise ActiveRecord::RecordInvalid, anonymous_poll
+      end
+    end
+
+    message = raw[:recipient_message].to_s.strip.presence
+    notified_user_ids = Set.new
+    reminded_polls_count = 0
+
+    Poll.transaction do
+      polls.each do |poll|
+        recipient_ids = if audience == "voters_uncast"
+          poll.voters_uncast_unmasked.active.humans.where.not(id: actor.id).pluck(:id)
+        else
+          poll.voters_unmasked.active.humans.where.not(id: actor.id).pluck(:id)
+        end
+        next if recipient_ids.empty?
+
+        NotificationService.create!(
+          kind: "poll_reminder",
+          subject: poll,
+          actor: actor,
+          recipient_user_ids: recipient_ids,
+          recipient_audience: audience,
+          recipient_message: message
+        )
+        notified_user_ids.merge(recipient_ids)
+        reminded_polls_count += 1
+      end
+    end
+
+    BatchResult.new(
+      polls: [],
+      updated_count: reminded_polls_count,
+      undo: nil,
+      extra_meta: { notified_users_count: notified_user_ids.size },
+      refresh: false
+    )
+  end
+
+  def self.close_batch(selection:, actor:)
+    ids = selection.authorize!(:close)
+    return empty_batch_result if ids.empty?
+
+    closed_ids = []
+    Poll.where(id: ids).includes(:topic).order(:id).each do |poll|
+      poll.with_topic_lock do |current_poll|
+        next if current_poll.closed_at.present?
+        actor.ability.authorize!(:close, current_poll)
+        do_closing_work(poll: current_poll)
+        TopicItems::PollClosedByUser.create!(
+          itemable: current_poll,
+          user: actor,
+          created_at: current_poll.closed_at
+        )
+        closed_ids << current_poll.id
+      end
+      publish_topic_if_active(poll.reload)
+    end
+
+    build_batch_result(ids: ids, updated_count: closed_ids.size, undo: nil)
+  end
+
+  def self.discard_batch(selection:, actor:)
+    ids = selection.authorize!(:destroy)
+    return empty_batch_result if ids.empty?
+
+    discarded_at = Time.current.change(usec: 0)
+    changed_ids = []
+
+    Poll.where(id: ids).includes(:topic).order(:id).each do |poll|
+      poll.with_topic_lock do |current_poll|
+        next if current_poll.discarded_at.present?
+        actor.ability.authorize!(:destroy, current_poll)
+        Sentry.metrics.count("poll.discard", attributes: { poll_type: current_poll.poll_type })
+
+        if current_poll.topic.topicable_type == "Poll" && current_poll.topic.topicable_id == current_poll.id
+          PaperTrail.request(whodunnit: actor.id) do
+            current_poll.topic.update!(discarded_at: discarded_at, discarded_by: actor.id)
+          end
+        end
+
+        attrs = { discarded_at: discarded_at, discarded_by: actor.id }
+        attrs[:calendar_sequence] = current_poll.calendar_sequence + 1 if current_poll.event?
+        current_poll.update!(attrs)
+        changed_ids << current_poll.id
+      end
+    end
+
+    if changed_ids.any?
+      ActiveRecord.after_all_transactions_commit do
+        changed_ids.each { |poll_id| ReindexPollWorker.perform_later(poll_id) }
+      end
+      publish_polls_by_ids(changed_ids, actor_id: actor.id)
+    end
+
+    undo = if changed_ids.any?
+      {
+        method: "patch",
+        path: "undiscard",
+        params: { poll_ids: changed_ids, discarded_at: discarded_at.iso8601 }
+      }
+    end
+    build_batch_result(ids: ids, updated_count: changed_ids.size, undo: undo)
+  end
+
+  def self.undiscard_batch(selection:, params: {}, actor:)
+    ids = selection.authorize!(:undiscard)
+    return empty_batch_result if ids.empty?
+
+    raw = params.respond_to?(:to_unsafe_h) ? params.to_unsafe_h : params.to_h
+    raw = raw.with_indifferent_access
+    expected_discarded_at = raw[:discarded_at].present? ? Time.zone.parse(raw[:discarded_at].to_s) : nil
+    restored_ids = []
+
+    Poll.where(id: ids).includes(:topic).order(:id).each do |poll|
+      poll.with_topic_lock do |current_poll|
+        next if current_poll.discarded_at.nil?
+        if expected_discarded_at && (current_poll.discarded_at.to_i != expected_discarded_at.to_i || current_poll.discarded_by != actor.id)
+          next
+        end
+
+        if current_poll.topic.topicable_type == "Poll" && current_poll.topic.topicable_id == current_poll.id && current_poll.topic.discarded_at.present?
+          PaperTrail.request(whodunnit: actor.id) do
+            current_poll.topic.update!(discarded_at: nil, discarded_by: nil)
+          end
+        end
+
+        attrs = { discarded_at: nil, discarded_by: nil }
+        attrs[:calendar_sequence] = current_poll.calendar_sequence + 1 if current_poll.event?
+        current_poll.update!(attrs)
+        restored_ids << current_poll.id
+      end
+    end
+
+    if restored_ids.any?
+      ActiveRecord.after_all_transactions_commit do
+        restored_ids.each { |poll_id| ReindexPollWorker.perform_later(poll_id) }
+      end
+      publish_polls_by_ids(restored_ids, actor_id: actor.id)
+    end
+
+    undo = restored_ids.any? ? { method: "delete", path: "discard", params: { poll_ids: restored_ids } } : nil
+    build_batch_result(ids: ids, updated_count: restored_ids.size, undo: undo)
+  end
+
+  def self.empty_batch_result
+    BatchResult.new(polls: [], updated_count: 0, undo: nil, extra_meta: {}, refresh: false)
+  end
+  private_class_method :empty_batch_result
+
+  def self.build_batch_result(ids:, updated_count:, undo:, extra_meta: {})
+    if ids.size > BATCH_SYNC_SERIALIZE_LIMIT
+      BatchResult.new(polls: [], updated_count: updated_count, undo: undo, extra_meta: extra_meta, refresh: true)
+    else
+      polls = Poll.where(id: ids).includes(:poll_options, :author, :topic).order(:id).to_a
+      BatchResult.new(polls: polls, updated_count: updated_count, undo: undo, extra_meta: extra_meta, refresh: false)
+    end
+  end
+  private_class_method :build_batch_result
+
+  def self.publish_polls_by_ids(poll_ids, actor_id: nil)
+    return if poll_ids.empty?
+
+    poll_ids.each_slice(BATCH_SYNC_SERIALIZE_LIMIT) do |slice_ids|
+      polls = Poll.where(id: slice_ids).includes(:topic).to_a
+      polls.group_by(&:group_id).each do |group_id, group_polls|
+        if group_id
+          MessageChannelService.publish_models(group_polls, group_id: group_id, user_id: actor_id)
+        elsif actor_id
+          MessageChannelService.publish_models(group_polls, user_id: actor_id)
+        end
+      end
+    end
+  end
+  private_class_method :publish_polls_by_ids
 end

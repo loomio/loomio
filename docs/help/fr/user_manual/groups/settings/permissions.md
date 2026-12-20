@@ -1,26 +1,26 @@
 ---
 title: Rôles et permissions
-source_revision: 25f7fe58f380a88907277212dd18f8092e48a6ff
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-17'
+  'on': '2026-12-19'
 sections:
   introduction: 9b0d2d0cf0c8f5c8
   group-admin: a688a5dd6895966c
   moderator: 36f6712ddfc5efa9
   member: 173368788bd3c9b5
   comparing-roles: 3a01dbceb05dc358
-  group-permissions: ad5fb0a330f380b5
-  changing-roles: 28f9d3976f5f0201
+  group-permissions: 5eacb8eb702f10d8
+  changing-roles: a1fff77354081569
 generated:
   introduction: 2e9da67c7207fc7f
   group-admin: 975c4604b882ab1c
   moderator: 8e8b62b5dcb6d401
   member: 74b68f69803aa115
   comparing-roles: 88171158b0203e31
-  group-permissions: 85e601ae30ea85bf
-  changing-roles: dead6d7494c5dc30
+  group-permissions: 4f654428ff2ea396
+  changing-roles: 9551a3f30f2cd123
 title_source: 17060310ffb1e91b
 title_generated: 4e3c17bf2a8ca34f
 ---
@@ -82,7 +82,7 @@ Utilisez **Qui peut inviter des membres et approuver les demandes** pour choisir
 Les autres permissions déterminent si les membres peuvent :
 
 - Inviter des invités
-- Envoyer des annonces
+- Notifier tout le monde dans le groupe à propos d’un fil ou en mentionnant le groupe avec `@mentioning` (les auteurs de sondage peuvent toujours inviter et notifier les électeurs sur les sondages qu’ils démarrent)
 - Créer des sous-groupes
 - Démarrer et gérer des discussions
 - Créer et gérer des tags
@@ -98,6 +98,6 @@ Le paramètre **Les administrateurs peuvent modifier les commentaires des membre
 
 ## Modifier le rôle d’un membre
 
-Pour modifier le rôle d’une personne, ouvrez l’onglet **Membres** sur la page du groupe, ouvrez le menu d’actions à côté de son nom, puis choisissez **Admin**, **Modérateur** ou **Membre** sous **Rôle**.
+Pour modifier le rôle d’une personne, ouvrez l’onglet **Membres** sur la page du groupe, sélectionnez un ou plusieurs membres en cliquant sur leur avatar, puis choisissez **Rôle → Admin**, **Modérateur** ou **Membre**. Un groupe doit conserver au moins un administrateur.
 
-Les administrateurs et les modérateurs peuvent également ouvrir leur propre menu d’actions pour passer à un rôle inférieur. Dans un sous-groupe qui n’est pas secret, un administrateur du groupe parent qui rejoint le sous-groupe peut ouvrir son propre menu d’actions et sélectionner **Admin** pour devenir administrateur du sous-groupe.
+Les administrateurs et les modérateurs peuvent également sélectionner leur propre avatar et ouvrir **Rôle** pour passer à un rôle inférieur. Dans un sous-groupe qui n’est pas secret, un administrateur du groupe parent qui rejoint le sous-groupe peut sélectionner son propre avatar et choisir **Rôle → Admin** pour devenir administrateur du sous-groupe.

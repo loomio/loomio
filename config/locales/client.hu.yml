@@ -44,6 +44,13 @@ hu:
     task_placeholder: Adj hozzá egy elemet ({'@'}említés a kiosztáshoz, ÉÉÉÉ-HH-NN emlékeztetőhöz)
     set_reminder: Emlékeztető beállítása
     reminder_date_tooltip: Ezen a napon emlékeztetőt küldünk minden hozzárendelt személynek
+    from_my_posts: Saját bejegyzéseimből
+    assigned_or_from_my_posts: Kiosztva vagy saját bejegyzéseimből
+    scope_hint_assigned: Azokat az ellenőrzőlista-elemeket mutatja, amelyekben {'@'}említést kaptál. Nyisd meg egy csoport Ellenőrzőlisták fülét a csoport összes elemének megtekintéséhez.
+    scope_hint_from_my_posts: Az általad írt bejegyzésekben lévő ellenőrzőlista-elemeket mutatja. Nyisd meg egy csoport Ellenőrzőlisták fülét a csoport összes elemének megtekintéséhez.
+    scope_hint_all: Azokat az ellenőrzőlista-elemeket mutatja, amelyekben {'@'}említést kaptál, vagy amelyek az általad írt bejegyzésekben vannak. Nyisd meg egy csoport Ellenőrzőlisták fülét a csoport összes elemének megtekintéséhez.
+    no_tasks_from_my_posts: Nincsenek ellenőrzőlista-elemek az általad írt bejegyzésekben
+    no_tasks_assigned_or_from_my_posts: Nincsenek neked kiosztott vagy az általad írt bejegyzésekben lévő ellenőrzőlista-elemek
   templates:
     template_gallery: Sablongaléria
     title_template: "%{title} Sablon"
@@ -368,7 +375,9 @@ hu:
       export_json: JSON exportálása
       import_json: JSON importálása
       save_as_template: Mentés sablonként
+      undo: Visszavonás
       dismiss: Elvetés
+      select: Kiválasztás
     formatting_help:
       label: Formázás
       title: Így használhatod a Markdown-t a szöveg formázására
@@ -1535,7 +1544,6 @@ hu:
     parent_group_members_can_see_private_threads: A szülőcsoport tagjai láthatják a privát szálakat
     parent_group_members_can_see_private_threads_help: Engedd meg a(z) %{parent} tagjainak, hogy lássák a csoport szálait és szavazásait, de ne vehessenek részt bennük
     members_can_announce: A tagok mindenkit értesíthetnek a csoportban
-    members_can_announce_help: Lehetővé teszi a tagok számára, hogy értesítsenek mindenkit a csoportban egy témaszálról vagy szavazásról
     members_can_add_members: A tagok meghívhatnak tagokat
     members_can_add_members_help: A tagok meghívhatnak másokat a csoportba
     members_can_add_guests: A tagok meghívhatnak vendégeket
@@ -1595,6 +1603,7 @@ hu:
     role_option_members: Minden tag
     role_option_moderators: Moderátorok és csoportadminok
     role_option_admins: Csak csoportadminok
+    members_can_announce_help: Engedélyezd a tagoknak, hogy értesítsék a csoport minden tagját egy szálról vagy a csoport @említésével
   group_export_modal:
     title: Csoport adatok letöltése
     body: <p>A csoport adatainak másolatát bármikor letöltheti. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Tudj meg többet.</a></p><p> A kitöltése a csoport méretétől függően néhány percet vesz igénybe. Ha készen áll, e-mailben kap egy linket a fájl letöltéséhez.</p>
@@ -1851,6 +1860,8 @@ hu:
     replies_count: "%{count} válasz"
     unread_count: "%{count} olvasatlan"
     items_count: "%{count} elem"
+    active_polls: 1 nyitott szavazás | %{count} nyitott szavazás
+    muted: Némítva
   dashboard_page:
     polls_to_vote_on: Szavazások, amelyekre szavazni kell
     no_polls_to_vote_on: Nincsenek olyan szavazások, amelyekre szavazni kell
@@ -2128,6 +2139,27 @@ hu:
     name_lte_assigned_vote_weight: "%{name}: nem haladhatja meg az összes kiosztott szavazati súly %{percent}%-át"
     name_gte_weighted_votes_cast: "%{name}: a leadott súlyozott szavazatok legalább %{percent}%-a szükséges"
     name_lte_weighted_votes_cast: "%{name}: nem haladhatja meg a leadott súlyozott szavazatok %{percent}%-át"
+    more_than: Több mint
+    less_than: Kevesebb mint
+    must_be_less_than_100: 100%-nál kevesebbnek kell lennie
+    must_be_greater_than_0: 0%-nál nagyobbnak kell lennie
+    exclude_from_votes_cast: Kizárás a leadott szavazatokból
+    exclude_from_votes_cast_hint: Továbbra is beleszámít a határozatképességbe, de kimarad a „leadott szavazatok %-a” számításból
+    exclude_from_vote_weight_cast_hint: Továbbra is beleszámít a határozatképességbe, de kimarad a „leadott szavazati súly %-a” számításból
+    excluded_from_votes_cast: Kizárva a leadott szavazatokból
+    requirement_excluding: "%{requirement} (kivéve: %{excluded})"
+    name_gt_eligible_vote_weight: "%{name}: a jogosult szavazati súly több mint %{percent}%-a szükséges"
+    name_lt_eligible_vote_weight: "%{name}: a jogosult szavazati súly %{percent}%-ánál kevesebbet kell kapnia"
+    name_gt_vote_weight_cast: "%{name}: a leadott szavazati súly több mint %{percent}%-a szükséges"
+    name_lt_vote_weight_cast: "%{name}: a leadott szavazati súly %{percent}%-ánál kevesebbet kell kapnia"
+    gt_score_percent: A leadott szavazatok több mint %{percent}%-a szükséges
+    gt_voter_percent: A jogosult szavazók több mint %{percent}%-a szükséges
+    lt_score_percent: A leadott szavazatok %{percent}%-ánál kevesebbet kell kapnia
+    lt_voter_percent: A jogosult szavazók %{percent}%-ánál kevesebbet kell kapnia
+    name_gt_score_percent: "%{name}: a leadott szavazatok több mint %{percent}%-a szükséges"
+    name_gt_voter_percent: "%{name}: a jogosult szavazók több mint %{percent}%-a szükséges"
+    name_lt_score_percent: "%{name}: a leadott szavazatok %{percent}%-ánál kevesebbet kell kapnia"
+    name_lt_voter_percent: "%{name}: a jogosult szavazók %{percent}%-ánál kevesebbet kell kapnia"
   poll_common:
     write_your_response: Írd meg a válaszod
     rank_at_least_one_candidate: Rangsorolj legalább egy jelöltet
@@ -2377,6 +2409,7 @@ hu:
     legacy_vote_reasons_description: A hagyományos anonim szavazási formátummal leadott szavazatok indokai egyszerű szövegként jelennek meg
     anonymous_voting_participant_notice: A szavazás névtelen. A szavazat beküldése után nem ellenőrizheti vagy módosíthatja azt. Az eredmények csak a szavazás lezárultával érhetők el.
     votes_have_different_weights: Ebben a szavazásban a szavazatok eltérő súllyal bírnak, így egyesek jobban számítanak, mint mások.
+    no_voters_yet: Még nem adtak hozzá szavazókat ehhez a(z) %{poll_type} elemhez.
   poll_common_collapsed:
     by_who: tőle %{name}
   poll_common_calendar_invite:
@@ -2976,6 +3009,10 @@ hu:
     short_reason_can_be_helpful: A rövid szavazati indoklások könnyebben érthetők. A tömör indoklások gyűjteménye nagyszerű forrás a döntéshozatalhoz.
     shuffle_options: Véletlenszerű lejátszási beállítások
     selected_people_only: Csak kiválasztott személyek
+    voter_audience_group: Mindenki a csoportban
+    voter_audience_delegates: Küldöttek
+    voter_audience_none: Csak a kiválasztottak
+    voter_audience_hint: Előre kiválasztva a Szavazók kezelése résznél, amikor ebből a sablonból indítasz szavazást
   poll_common_form:
     quorum: Határozatképesség
     participation_quorum: Részvételi határozatképesség
@@ -3134,7 +3171,11 @@ hu:
     quorum_more_than: Több mint
     quorum_vote_weight_placeholder_gt: A jogosult szavazati súly százaléka (0–99)
     quorum_voters_placeholder_gt: A jogosult szavazók százaléka (0–99)
-    anonymous_weighted_voting_note: Névtelen szavazásnál az eredmények csak a súlyozott összesítéseket mutatják, a szavazati súlyok pedig a szavazás megnyitásakor rögzülnek. Az egyedi vagy nagy súlyok így is felfedhetik, hogyan szavaztak egyesek.
+    issue_votes_to_new_group_members: Szavazat biztosítása a csoporthoz később csatlakozóknak is
+    issue_votes_to_new_thread_members: Szavazat biztosítása a szálhoz később csatlakozóknak is
+    new_group_members_receive_votes: Az új csoporttagok automatikusan kapnak szavazatot
+    new_thread_members_receive_votes: A szál új tagjai automatikusan kapnak szavazatot
+    no_delegates_in_group_hint: Ez a sablon alapértelmezés szerint a küldöttekre vonatkozik, de a csoportban még egyetlen tag sincs küldöttként megjelölve.
   poll_receipts_page:
     participation_status_requires_min_votes: Ez megmutatja, hogy ki volt jogosult szavazni. Az, hogy egyes személyek szavaztak-e, csak akkor jelenik meg, ha legalább %{count} ember szavazott.
     see_votes_if_quorum_reached: Ha a szavazás lezárult és létrejött a határozatképző létszám, akkor láthatja, hogy kik szavaztak.
@@ -3640,3 +3681,120 @@ hu:
     back: Vissza
     notify: Értesítés
     link_to: Hivatkozás
+  batch_topics:
+    select_thread: Szál kijelölése
+    selected_count: "%{count} kijelölve"
+    select_all_on_page: Összes kijelölése ezen az oldalon
+    clear_selection: Kijelölés törlése
+    page_selected_notice: Mind a(z) %{page_count} szál ki van jelölve ezen az oldalon.
+    select_all_matching: Összes kijelölése (%{total} %{scope})
+    all_matching_selected_notice: Mind a(z) %{count} %{scope} ki van jelölve.
+    threads_in_group: szál a(z) %{name} csoportban
+    matching_threads_in_group: egyező szál a(z) %{name} csoportban
+    matching_threads: egyező szál
+    direct_threads: közvetlen szál
+    mark_as_read: Megjelölés olvasottként
+    mark_as_unread: Megjelölés olvasatlanként
+    pin: Kitűzés
+    unpin: Kitűzés feloldása
+    lock: Zárolás
+    unlock: Zárolás feloldása
+    tags: Címkék
+    move: Áthelyezés
+    delete: Törlés
+    apply: Alkalmazás
+    add_tags: Címkék hozzáadása
+    remove_tags: Címkék eltávolítása
+    tags_title: Címkék frissítése (%{count} szál)
+    tags_scope_hint: 'A módosítások erre vonatkoznak: %{count} %{scope}'
+    move_title: "%{count} szál áthelyezése"
+    move_scope_hint: 'Áthelyezés: %{count} %{scope}'
+    move_private_to_public_warning: "%{count} privát szál nyilvánossá válik a(z) %{group_name} csoportban"
+    move_direct_anonymous_warning: "%{count} kijelölt szál névtelen szavazást tartalmaz, ezért nem alakítható át közvetlen szállá"
+    delete_title: "%{count} szál törlése"
+    delete_confirm_with_days: Biztosan törölni szeretnéd ezt a(z) %{count} szálat? %{days} nap múlva véglegesen törlődnek
+    delete_confirm_reversible: Biztosan törölni szeretnéd ezt a(z) %{count} szálat? Ezt a műveletet visszavonhatod
+    confirm_action_title: Alkalmazás %{count} szálra
+    confirm_action_body: 'Alkalmazod a(z) %{action} műveletet erre: %{count} %{scope}?'
+    queued: "%{count} szál frissítése a háttérben"
+    dismissed: "%{count} szál olvasottként megjelölve"
+    recalled: "%{count} szál olvasatlanként megjelölve"
+    pinned: "%{count} szál kitűzve"
+    unpinned: "%{count} szál kitűzése feloldva"
+    locked: "%{count} szál zárolva"
+    unlocked: "%{count} szál zárolása feloldva"
+    tags_updated: "%{count} szál címkéi frissítve"
+    moved: "%{count} szál áthelyezve"
+    discarded: "%{count} szál törölve"
+    undiscarded: "%{count} szál visszaállítva"
+    undone: Művelet visszavonva
+    completed: "%{count} szál frissítve"
+  batch_polls:
+    select_poll: Szavazás kijelölése
+    page_selected_notice: Az oldalon lévő %{page_count} szavazás mind ki van jelölve.
+    select_all_matching: 'Összes kijelölése: %{total} %{scope}'
+    all_matching_selected_notice: 'Mind kijelölve: %{count} %{scope}.'
+    polls_in_group: szavazás (%{name})
+    matching_polls_in_group: egyező szavazás (%{name})
+    matching_polls: egyező szavazás
+    remind: Emlékeztető
+    close: Lezárás
+    delete: Törlés
+    remind_title: Emlékeztető küldése (%{count} szavazás)
+    remind_scope_hint: 'Emlékeztető küldése: %{count} %{scope}'
+    remind_who: Kinek szeretnél emlékeztetőt küldeni?
+    remind_uncast_label: Akik még nem szavaztak
+    remind_uncast_with_count: Akik még nem szavaztak (%{count})
+    remind_all_label: Minden szavazásra meghívott
+    remind_all_with_count: Minden szavazásra meghívott (%{count})
+    remind_anonymous_uncast_disabled: Névtelen szavazások is ki vannak jelölve, ezért csak minden szavazásra meghívottnak küldhető emlékeztető
+    remind_inactive_warning: "%{count} kijelölt szavazás lezárt vagy még nem nyílt meg, így ezekhez nem küldhető emlékeztető"
+    remind_no_recipients: Nincs a kiválasztott címzetteknek megfelelő személy ezeknél a szavazásoknál
+    remind_preview_error: Az emlékeztető adatai nem tölthetők be
+    remind_submit: Emlékeztető küldése
+    reminded: Emlékeztető elküldve %{users} embernek %{count} szavazáshoz
+    close_title: "%{count} szavazás lezárása"
+    close_confirm: Biztosan lezárod ezt a %{count} szavazást? A lezárás befejezi a szavazást, és nem vonható vissza
+    closed: "%{count} szavazás lezárva"
+    delete_title: "%{count} szavazás törlése"
+    delete_confirm: Biztosan törlöd ezt a %{count} szavazást? Ez a művelet visszavonható
+    discarded: "%{count} szavazás törölve"
+    undiscarded: "%{count} szavazás visszaállítva"
+  batch_members:
+    select_member: Tag kijelölése
+    page_selected_notice: Az oldalon lévő összes (%{page_count}) tag ki van jelölve.
+    select_all_matching: Összes (%{total}) %{scope} kijelölése
+    all_matching_selected_notice: Mind a(z) %{count} %{scope} ki van jelölve.
+    members_in_group: tag (%{name})
+    matching_members_in_group: egyező tag (%{name})
+    resend: Újraküldés
+    role: Szerepkör
+    delegate: Küldött
+    make_delegate: Küldötté tétel
+    remove_delegate: Küldött eltávolítása
+    add_to_subgroup: Hozzáadás alcsoporthoz
+    set_title: Titulus beállítása
+    set_name: Név beállítása
+    history: Előzmények
+    remove: Eltávolítás
+    resend_title: 1 meghívó újraküldése | %{count} meghívó újraküldése
+    resend_confirm: Újraküldöd a meghívó e-mailt 1 személynek? | Újraküldöd a meghívó e-mailt %{count} személynek?
+    resent: 1 meghívó újraküldve | %{count} meghívó újraküldve
+    role_updated: Szerepkör frissítve 1 tagnál | Szerepkör frissítve %{count} tagnál
+    title_modal_title: Titulus beállítása 1 tagnak | Titulus beállítása %{count} tagnak
+    title_scope_hint: 'Ez beállítja a titulust az érintetteknek: %{count} %{scope}'
+    title_clear_hint: Hagyd üresen a meglévő titulusok törléséhez
+    title_updated: Titulus frissítve 1 tagnál | Titulus frissítve %{count} tagnál
+    delegate_added: 1 tag küldött lett | %{count} tag küldött lett
+    delegate_removed: Küldött szerepkör eltávolítva 1 tagtól | Küldött szerepkör eltávolítva %{count} tagtól
+    remove_title: 1 tag eltávolítása | %{count} tag eltávolítása
+    remove_confirm_group: 'Biztosan eltávolítasz 1 tagot innen: %{group}? Az alcsoportokból is el lesz távolítva. | Biztosan eltávolítasz %{count} tagot innen: %{group}? Az alcsoportokból is el lesznek távolítva.'
+    remove_confirm_subgroup: 'Biztosan eltávolítasz 1 tagot innen: %{group}? A szülőcsoportban megmarad. | Biztosan eltávolítasz %{count} tagot innen: %{group}? A szülőcsoportban megmaradnak.'
+    removed: 1 tag eltávolítva | %{count} tag eltávolítva
+    subgroup_title: 1 tag hozzáadása alcsoporthoz | %{count} tag hozzáadása alcsoporthoz
+    subgroup_scope_hint: 'Ez hozzáadja az érintetteket a kijelölt alcsoporthoz: %{count} %{scope}'
+    subgroup_select_label: Válassz alcsoportot
+    subgroup_submit: Hozzáadás alcsoporthoz
+    added_to_subgroup: '1 tag hozzáadva ehhez: %{subgroup} | %{count} tag hozzáadva ehhez: %{subgroup}'
+    added_to_subgroup_some_existing: "%{added} hozzáadva ehhez: %{subgroup} (%{existing} már tag)"
+    all_already_in_subgroup: 'Minden kijelölt tag már tagja ennek: %{subgroup}'

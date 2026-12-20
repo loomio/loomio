@@ -1,38 +1,38 @@
 ---
 title: Gerenciar eleitores
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-19'
 sections:
   introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: 33932fd94c96350f
+  invite-people-to-vote-in-a-poll: b17a019d31f661d9
   invite-guests-or-experts: 8cad53202bef398e
   engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 621bd4bf8ed67895
+  add-voters-to-the-poll: 17ff9099cc6d4e17
   remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: baa6578549be6f09
+  remind-people-to-vote: 8cd3732f96027e4d
   view-notification-history: 72cd5a6688cb36d2
   close-early: e09d92a63b72c516
   reopen: f80ab5f17351d679
   choose-an-audience: 1e834ad50b699686
   check-your-recipients: a3c7d47cd2674aed
-  send-the-invitations: f12fc1806394f916
+  send-the-invitations: cba897c1771abe8c
 generated:
   introduction: e1dbcbc60299a5de
-  invite-people-to-vote-in-a-poll: abb76b7e760c7cb4
+  invite-people-to-vote-in-a-poll: b195c12e788b93cb
   invite-guests-or-experts: 21af711b48e40082
   engage-people-while-a-poll-is-running: 800a7010da730ecb
-  add-voters-to-the-poll: 14a595eb9e3158e1
+  add-voters-to-the-poll: 700806f339d9bd52
   remove-people-from-the-poll: adc78e796eb00642
-  remind-people-to-vote: acaa7a5c80c259ed
+  remind-people-to-vote: 87ff98074cd54898
   view-notification-history: a41f0ffda5e9e97c
   close-early: 153ca47f91023247
   reopen: 472bb76bd04c33a3
   choose-an-audience: 751f08bf7681d3e0
   check-your-recipients: a1ac50f7a7ef0ea4
-  send-the-invitations: 428ef6468b257b0c
+  send-the-invitations: d7c6450ef179156d
 title_source: 10858faa0464257e
 title_generated: 3c945a1aef5e3b09
 ---
@@ -50,7 +50,7 @@ Use **Gerenciar eleitores** para dar às pessoas o direito de votar e convidá-l
 
 ## Convide pessoas a votar
 
-Depois que você iniciar uma enquete com **Apenas para pessoas selecionadas**, a janela **Gerenciar eleitores** será aberta automaticamente. Você também pode abri-la selecionando **Gerenciar eleitores** na enquete.
+Depois que você iniciar ou agendar uma enquete, a janela **Gerenciar eleitores** será aberta automaticamente, preenchida com o público padrão de eleitores do modelo — seu grupo (ou conversa), seus [delegados](/en/user_manual/groups/delegated_voters) ou em branco para você escolher pessoas específicas. Se você fechar a janela sem adicionar eleitores, a enquete exibirá um aviso para reabrir **Gerenciar eleitores** e conceder votos. Você também pode abri-la a qualquer momento selecionando **Gerenciar eleitores** na enquete.
 
 <!-- translation-section: choose-an-audience -->
 
@@ -98,9 +98,11 @@ Os convidados recebem acesso a esta enquete. Se a enquete estiver em uma convers
 
 ### Envie os convites
 
-Adicione uma mensagem explicando o que você está pedindo às pessoas que decidam e selecione **Convidar**. Deixe **Enviar notificações** marcado para notificar as pessoas que você está convidando, ou desmarque essa opção para adicionar eleitores sem enviar uma notificação.
+Quando o próprio grupo da enquete (ou a conversa, em uma conversa direta) estiver selecionado, a opção **Também conceder voto a quem entrar neste grupo depois** (ou **nesta conversa depois**) fica marcada por padrão para que futuros membros recebam um voto automaticamente. Desmarque-a quando quiser uma lista fixa de eleitores, como em uma eleição com data de corte. Ao convidar delegados ou pessoas individuais, novos membros do grupo não recebem um voto automaticamente.
 
-Para uma enquete agendada, selecione **Adicionar eleitores**. As pessoas receberão o convite quando a votação começar.
+Adicione uma mensagem explicando o que você está pedindo às pessoas que decidam e selecione **Convidar**. Deixe **Enviar notificações** marcado para notificar as pessoas que você está convidando, ou desmarque essa opção para adicionar eleitores sem enviar uma notificação — por exemplo, quando você quiser ajustar os [pesos dos votos](/en/user_manual/polls/weighted_voting) antes de notificar os eleitores.
+
+Para uma enquete agendada (incluindo uma enquete anônima agendada), deixe **Avise os eleitores quando a votação começar.** marcado para notificar os eleitores automaticamente no horário de início, ou desmarque essa opção para iniciar a votação silenciosamente, e depois selecione **Adicionar eleitores**.
 
 <!-- translation-section: engage-people-while-a-poll-is-running -->
 
@@ -112,7 +114,7 @@ Para uma enquete agendada, selecione **Adicionar eleitores**. As pessoas receber
 
 ### Adicione mais eleitores
 
-Você pode abrir novamente **Gerenciar eleitores** para adicionar pessoas a qualquer momento, inclusive antes do início de uma enquete agendada. A janela também lista os eleitores existentes, com as pessoas adicionadas mais recentemente primeiro. Digite um nome para encontrar alguém ou use os controles de paginação para percorrer uma lista mais longa.
+Você pode abrir novamente **Gerenciar eleitores** para adicionar pessoas a qualquer momento, inclusive antes do início de uma enquete agendada. Quando a concessão automática de voto para novos membros estiver ativada, você também pode desativá-la aqui e, para enquetes agendadas, pode alterar se os eleitores serão notificados quando a votação começar. A janela também lista os eleitores existentes, com as pessoas adicionadas mais recentemente primeiro. Digite um nome para encontrar alguém ou use os controles de paginação para percorrer uma lista mais longa.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
@@ -129,6 +131,8 @@ Não é possível remover pessoas de uma enquete anônima. Nas enquetes com [pes
 ### Lembre as pessoas de votar
 
 Selecione **Lembrar** na enquete, escolha os destinatários (como **Pessoas que não votaram**), adicione uma mensagem e selecione **Lembrar** para enviá-la.
+
+Para lembrar eleitores em várias enquetes abertas de uma vez, abra a aba **Enquetes**, selecione os ícones das enquetes que você deseja incluir e escolha **Lembrar**. Você pode lembrar as pessoas que não votaram ou todos os convidados para votar; se alguma enquete selecionada for anônima, os lembretes só poderão ser enviados para todos os convidados para votar.
 
 ![Um lembrete destinado às pessoas que não votaram, com uma mensagem sobre o prazo da decisão](proposal_remind.png)
 

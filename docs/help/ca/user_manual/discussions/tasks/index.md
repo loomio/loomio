@@ -2,23 +2,23 @@
 sections:
   introduction: 1ebb4ca7303b08b6
   add-a-checklist: d6bdf10fa968fe57
-  checklists-views: 19eae7c772cb9eb6
+  checklists-views: b9d2b04272de5769
   working-with-items: d74545d03e449a0c
   intended-limits: 2957594922ce7fe1
 generated:
   introduction: e311c833f836a057
   add-a-checklist: c2b5ca4f63a229ad
-  checklists-views: 4a37b5e17542ee91
+  checklists-views: 4379da026aeb9e6f
   working-with-items: 38e96a6f3f2ba9a8
   intended-limits: 77692269b645e11e
 title: Llistes de comprovació
 title_source: 4d03ed9d62c879a9
 title_generated: 25b25f20b0400508
-source_revision: 713305cc4169a854f8c8d52e6ca63f44cea22243
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/tasks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,7 +55,7 @@ Inclou una o més dates en el format `YYYY-MM-DD` (per exemple, `2026-12-18`, o 
 
 Loomio recull els elements de les llistes de comprovació dels fils desbloquejats en dues vistes, agrupats pel fil, l'enquesta o el comentari al qual pertanyen:
 
-- **Tots els grups → Llistes de comprovació** mostra els elements de llistes de comprovació de tots els teus grups on estàs **@mencionat**.
+- **Tots els grups → Llistes de comprovació** mostra per defecte els elements de llistes de comprovació de tots els teus grups on estàs **@mencionat**, amb un filtre per canviar a **De les meves publicacions** o **Assignades o de les meves publicacions**.
 - **Pàgina del grup → Llistes de comprovació** mostra els elements de llistes de comprovació de tot el grup (i opcionalment dels subgrups), amb filtres per estat (**Per fer**, **Fetes**, **Descartades** o **Tots**), persona, subgrup, etiqueta de categoria i cerca.
 
 Cada element enllaça directament a la publicació original perquè puguis llegir el context que l'envolta. Els fils i les publicacions amb llistes de comprovació també mostren un comptador compacte de compleció (com ara **2/5**) a les previsualitzacions de fils, a les capçaleres dels elements i a les targetes de Llistes de comprovació, comptant els elements oberts i completats i excloent els descartats. Quan un fil es bloqueja, els elements de les seves llistes de comprovació surten automàticament de les vistes actives de Llistes de comprovació mentre romanen intactes al fil.

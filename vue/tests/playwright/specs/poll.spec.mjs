@@ -5,7 +5,7 @@ import { box } from '../helpers/layout.mjs';
 import { editor } from '../helpers/editor.mjs';
 import { addRecipient } from '../helpers/recipients.mjs';
 import {
-  expectPoll, fillPollForm, openManageVoters, openPollForm, pollAction, startPoll, submitPollForm, submitVote, voteOption
+  expectPoll, fillPollForm, issuePrefilledVoters, openManageVoters, openPollForm, pollAction, startPoll, submitPollForm, submitVote, voteOption
 } from '../helpers/polls.mjs';
 
 const scenario = (pollType, name, extra = '') =>
@@ -184,39 +184,41 @@ test.describe('starting polls in a thread', () => {
     await page.goto('/dev/polls/test_discussion');
     await openPollForm(page, 'check');
     await fillPollForm(page);
-    await page.locator('.poll-common-settings__specified-voters-only input').check();
     await page.locator('.poll-common-form__submit').click();
 
     const voters = page.locator('.poll-members-form');
-    const notify = voters.locator('.v-checkbox');
+    const notify = voters.locator('.v-checkbox').last();
     const message = voters.locator('.v-textarea');
     const submit = voters.locator('.poll-members-form__submit');
     await expect(voters.locator('.help-link')).toContainText('Help');
+    // The default template prefills the group and offers the new-members toggle.
+    await expect(voters.locator('.poll-members-form__issue-to-new-members')).toBeVisible();
+    await voters.locator('.recipients-autocomplete .v-chip__close').click();
     await expect(submit).toHaveCount(0);
-    await expect(notify).toHaveCount(0);
+    await expect(voters.locator('.v-checkbox')).toHaveCount(0);
 
     await addRecipient(page, 'test@example.com');
+    await expect(voters.locator('.poll-members-form__issue-to-new-members')).toHaveCount(0);
     await expect(voters.locator('.poll-members-form__list')).toHaveCount(0);
     await expect(voters.locator('.poll-members-form__page-count')).toHaveCount(0);
     await page.keyboard.press('Escape');
     await expect(notify).toContainText('Send notifications');
     await expect(page.locator('.recipients-autocomplete .common-notifications-count')).toBeVisible();
 
-    // The message sits above the notification choice, which shares a row with the submit button.
+    // The notification toggle sits above the message, which sits above the submit button.
     const [messageBox, notifyBox, submitBox] = [await box(message), await box(notify), await box(submit)];
-    expect(messageBox.bottom).toBeLessThanOrEqual(notifyBox.y);
-    expect(notifyBox.x).toBeLessThan(submitBox.x);
-    expect(notifyBox.y).toBeLessThan(submitBox.bottom);
-    const messageGap = Math.min(notifyBox.y, submitBox.y) - messageBox.bottom;
+    expect(notifyBox.bottom).toBeLessThanOrEqual(messageBox.y);
+    expect(messageBox.bottom).toBeLessThanOrEqual(submitBox.y);
 
-    // Without notifications, a notice replaces the message at the same spacing.
+    // Without notifications, a notice replaces the message without shifting the modal height.
     await notify.locator('input').uncheck();
-    await expect(message).toHaveCount(0);
+    await expect(message).toBeHidden();
     const notice = voters.locator('.v-alert');
     await expect(notice).toContainText('Voters will not be notified. Let them know about the poll another way.');
     await expect(submit).toContainText('Add voters');
-    const [noticeBox, rowNotify, rowSubmit] = [await box(notice), await box(notify), await box(submit)];
-    expect(Math.abs(Math.min(rowNotify.y, rowSubmit.y) - noticeBox.bottom - messageGap)).toBeLessThanOrEqual(1);
+    const [rowNotify, rowSubmit] = [await box(notify), await box(submit)];
+    expect(Math.abs(rowNotify.y - notifyBox.y)).toBeLessThanOrEqual(1);
+    expect(Math.abs(rowSubmit.y - submitBox.y)).toBeLessThanOrEqual(1);
 
     await notify.locator('input').check();
     await expect(message).toBeVisible();
@@ -227,6 +229,25 @@ test.describe('starting polls in a thread', () => {
 
     await expectPoll(page);
     await expect(page.locator('.poll-common-unable-to-vote')).toContainText('You have not been invited to vote');
+  });
+
+  test('dismissing Manage voters shows an empty-voter prompt that reopens prefilled', async ({ page }) => {
+    await page.goto('/dev/polls/test_discussion');
+    await openPollForm(page, 'check');
+    await fillPollForm(page, { title: 'Unissued proposal' });
+    await page.locator('.poll-common-form__submit').click();
+
+    const voters = page.locator('.poll-members-form');
+    await expect(voters.locator('.poll-members-form__submit')).toBeVisible();
+    await voters.locator('.dismiss-modal-button').click();
+    await expect(voters).toHaveCount(0);
+
+    const noVoters = page.locator('.poll-common-action-panel__no-voters');
+    await expect(noVoters).toContainText('No voters have been added');
+    await noVoters.locator('.poll-common-action-panel__manage-voters').click();
+    await issuePrefilledVoters(page);
+    await expect(noVoters).toHaveCount(0);
+    await expect(voteOption(page, 'agree')).toBeVisible();
   });
 
   test('a scheduled proposal shows a preview until voting opens', async ({ page }) => {
@@ -247,7 +268,7 @@ test.describe('standalone polls', () => {
     await page.goto('/dev/polls/start_poll');
     await page.locator('.decision-tools-card__template--check').click();
     await fillPollForm(page, { title: 'A standalone proposal' });
-    await page.locator('.poll-common-form__submit').click();
+    await submitPollForm(page);
     await expect(page.locator('.context-panel__heading')).toContainText('A standalone proposal');
     await expect(page.locator('.poll-common-details-panel__details')).toContainText('Some details');
   });
@@ -348,6 +369,8 @@ test.describe('managing voters', () => {
   test('an audience is counted before it is expanded into people', async ({ page }) => {
     await page.goto('/dev/polls/test_scheduled_poll');
     const voters = await openManageVoters(page);
+    await expect(voters.locator('.recipients-autocomplete .chip--select-multi')).toBeVisible();
+    await voters.locator('.recipients-autocomplete .v-chip__close').click();
     await page.locator('.recipients-autocomplete input[type="text"]').click();
     await expect(page.locator('.v-autocomplete__content')).not.toContainText('Everyone in the thread');
     await page.locator('.recipients-autocomplete-suggestion').first().click();
@@ -502,6 +525,29 @@ test.describe('weighted voting settings', () => {
     await page.locator('.poll-common-form__more-settings').click();
     await expect(page.locator('.poll-common-form__quorum-operator')).toContainText('More than');
     await expect(quorum(page).locator('input')).toHaveValue('50');
+  });
+
+  test('author can exclude an abstain option from votes cast and require more than 50%', async ({ page }) => {
+    await page.goto('/dev/polls/test_discussion');
+    await openPollForm(page, 'check');
+    await fillPollForm(page, 'Majority excluding abstentions');
+
+    const agreeOption = page.locator('.poll-common-form__option--agree');
+    await agreeOption.locator('.poll-common-form__edit-option').click();
+    await page.locator('.poll-option-form__vote-share-enabled input').check();
+    await choose(page, '.poll-option-form__test-operator', /^More than$/);
+    await page.locator('.poll-option-form__test-percent input').fill('50');
+    await page.locator('.poll-option-form__done-btn').click();
+
+    const abstainOption = page.locator('.poll-common-form__option--abstain');
+    await abstainOption.locator('.poll-common-form__edit-option').click();
+    await page.locator('.poll-option-form__exclude-from-votes-cast input').check();
+    await page.locator('.poll-option-form__done-btn').click();
+    await expect(abstainOption).toContainText('Excluded from votes cast');
+
+    await submitPollForm(page);
+    await page.reload();
+    await expect(page.locator('.poll-common-chart-panel__requirements')).toContainText('needs more than 50% of votes cast (excluding Could be better)');
   });
 
   test('anonymous voting turns off weighted voting', async ({ page }) => {

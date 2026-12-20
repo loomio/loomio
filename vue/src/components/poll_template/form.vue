@@ -119,7 +119,8 @@ export default {
         icon: null,
         testOperator: null,
         testPercent: null,
-        testAgainst: null
+        testAgainst: null,
+        excludeFromVotesCast: false
       };
 
       EventBus.$emit('openModal', {
@@ -140,7 +141,7 @@ export default {
     },
 
     editOption(option) {
-      const clone = pick(option, 'name', 'icon', 'meaning', 'prompt', 'testOperator', 'testPercent', 'testAgainst');
+      const clone = pick(option, 'name', 'icon', 'meaning', 'prompt', 'testOperator', 'testPercent', 'testAgainst', 'excludeFromVotesCast');
 
       EventBus.$emit('openModal', {
         component: 'PollOptionForm',
@@ -222,6 +223,14 @@ export default {
       return [
         { title: this.$t('poll_common_form.quorum_at_least'), value: 'gte' },
         { title: this.$t('poll_common_form.quorum_more_than'), value: 'gt' }
+      ];
+    },
+
+    voterAudienceItems() {
+      return [
+        { title: this.$t('poll_common_settings.voter_audience_group'), value: 'group' },
+        { title: this.$t('poll_common_settings.voter_audience_delegates'), value: 'delegates' },
+        { title: this.$t('poll_common_settings.voter_audience_none'), value: 'none' }
       ];
     },
 
@@ -348,6 +357,7 @@ export default {
                   span(v-if="optionFormat == 'iso8601'")
                     poll-meeting-time(:name="option.name")
                 v-list-item-subtitle.poll-common-vote-form__allow-wrap
+                  p.font-italic.mb-1(v-if="option.excludeFromVotesCast") {{ t('poll_option_form.excluded_from_votes_cast') }}
                   p.font-italic.mb-1(v-t="{path: `poll_option_form.${option.testOperator}_${option.testAgainst}`, args: {percent: option.testPercent} }" v-if="option.testOperator")
                   p {{option.meaning}}
 
@@ -462,15 +472,13 @@ export default {
 
         v-divider.my-4
         .text-body-large.pb-2(v-t="'poll_common_settings.who_can_vote'")
-        v-radio-group(
-          v-model="pollTemplate.specifiedVotersOnly"
+        v-select.poll-template-form__voter-audience.mb-4(
+          v-model="pollTemplate.voterAudience"
+          :items="voterAudienceItems"
+          :label="$t('poll_common_settings.who_can_vote')"
+          :hint="$t('poll_common_settings.voter_audience_hint')"
+          persistent-hint
         )
-          v-radio(
-            :value="false"
-            :label="$t('poll_common_settings.specified_voters_only_false_group')")
-          v-radio.poll-common-settings__specified-voters-only(
-            :value="true"
-            :label="$t('poll_common_settings.selected_people_only')")
 
         v-divider.mb-4
         .text-body-large.pb-2(v-t="'poll_common_form.reminder_notification'")

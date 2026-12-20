@@ -5,7 +5,7 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 55ce2b30a1bf0ba7
+  guest-access: 45e687b20131aadb
   send-invitations-and-notifications: 9a2b42b6479c7241
   manage-thread-members: 180842248a05ca0a
 generated:
@@ -14,7 +14,7 @@ generated:
   choose-an-audience: e1a4b1827a099390
   check-your-recipients: 790dc5e519890db8
   invite-by-name-or-email: 433f8b71ed4cd648
-  guest-access: 19e2f8967f62ed9f
+  guest-access: 8a583f697651f886
   send-invitations-and-notifications: e362e44cbaf70f9a
   manage-thread-members: 0376b0837b0860eb
 title: Invitare persone
@@ -22,8 +22,8 @@ title_source: b926eb8921d85971
 title_generated: 4b6c1590d7342b55
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-19'
+source_revision: d93e440de695331315771f8508cf917397c142e9
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -94,7 +94,7 @@ Digita il nome di una persona e selezionala dall'elenco, oppure inserisci un ind
 
 Gli ospiti possono leggere la conversazione, compresi i commenti precedenti, e aggiungere commenti e risposte. Invitare una persona a una conversazione non la rende membro del gruppo né le dà accesso alle altre discussioni private del gruppo.
 
-Gli ospiti possono votare nei sondaggi impostati su **Chiunque nel thread**. Per i sondaggi impostati su **Solo persone selezionate**, aggiungili separatamente tramite [Gestisci gli elettori](/en/user_manual/polls/manage_voters).
+Gli ospiti ricevono automaticamente un voto nei sondaggi aperti configurati per assegnare voti ai nuovi membri della conversazione. Per gli altri sondaggi, aggiungili separatamente tramite [Gestisci gli elettori](/en/user_manual/polls/manage_voters).
 
 Gli amministratori del gruppo possono invitare ospiti quando il piano del gruppo prevede l'accesso per gli ospiti. Anche i membri del gruppo possono invitare ospiti, se il gruppo lo consente. Consulta [Permessi del gruppo](/en/user_manual/groups/settings/permissions).
 

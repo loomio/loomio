@@ -32,7 +32,7 @@ Include one or more dates in the format `YYYY-MM-DD` (for example, `2026-12-18`,
 
 Loomio gathers checklist items from unlocked threads into two views, grouped by the thread, poll, or comment they belong to:
 
-- **All groups → Checklists** shows checklist items across your groups where you are **@mentioned**.
+- **All groups → Checklists** defaults to checklist items across your groups where you are **@mentioned**, with a filter to switch to **From my posts** or **Assigned or from my posts**.
 - **Group page → Checklists** shows checklist items across the group (and optionally subgroups), with filters for status (**To do**, **Done**, **Dismissed**, or **All**), person, subgroup, category tag, and search.
 
 Each item links straight back to the source post so you can read the surrounding context. Threads and posts with checklists also display a compact completion counter (such as **2/5**) on thread previews, item headers, and Checklists cards, counting open and completed items while excluding dismissed ones. When a thread is locked, its checklist items drop out of active Checklists views automatically while remaining intact in the thread.

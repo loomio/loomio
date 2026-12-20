@@ -145,6 +145,7 @@ module Dev::Scenarios::Discussion
     poll.create_missing_created_topic_item!
     create_fake_stances(poll: poll)
     PollService.update(poll: poll, actor: patrick, params: {recipient_message: 'updated the poll here <br> newline'})
+    PollService.close(poll: poll, actor: patrick)
     TopicService.lock(topic: create_discussion.topic, actor: patrick)
     DigestMailer.digest(jennifer.id, 1.hour.ago).deliver_now
     last_email
