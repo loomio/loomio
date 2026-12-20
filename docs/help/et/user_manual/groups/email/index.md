@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: 2d76e1913ffbbb14
-  preventing-unauthorized-emails: b49c136bf9b5cf6c
+  preventing-unauthorized-emails: 61feff4204801a94
 title: E-posti aadress
 title_source: f2488fd4ef4adbc6
 title_generated: bf2dd48f56ee7bd3
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -35,8 +35,8 @@ Loomio kasutab e-kirja saatja aadressi ("From"), et siduda saatja grupi liikmega
 
 Et takistada mitteliikmetel lõimede alustamist, nõuab Loomio, et saabuva e-kirja saatja aadress ("From") kattuks grupi liikme e-posti aadressiga.
 
-Kui liige saadab e-kirja tundmatult aadressilt, peab Loomio e-kirja kinni ja teavitab grupi administraatoreid. Grupi administraator saab e-kirja kinnitada ja lisada aadressi selle liikme aliasena või lükata sellelt aadressilt tulevad edasised e-kirjad tagasi.
+Kui liige saadab e-kirja tundmatult aadressilt, peab Loomio e-kirja kinni ja teavitab grupi administraatoreid. Grupi lehel **Saabunud e-kirjad** klõpsa kinnipeetud e-kirjal selle valimiseks, seejärel vali **Kinnita**, et lisada aadress selle liikme aliasena, või vali üks või mitu e-kirja ja vali **Blokeeri aadress**, et lükata tagasi edasised e-kirjad nendelt aadressidelt.
 
 Kui alias on lisatud, alustavad sellelt aadressilt saabuvad tulevased e-kirjad lõimi kohe.
 
-![Kinnitamise ja tagasilükkamise nupud tundmatu e-kirja jaoks](email_unreleased_emails.png)
+![Nupud Kinnita ja Blokeeri aadress valitud tundmatu e-kirja toiminguribal](email_unreleased_emails.png)

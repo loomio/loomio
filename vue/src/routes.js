@@ -114,7 +114,10 @@ const router = createRouter({
       component: DirectPage,
       children: [
         { path: '', component: ThreadsPanel, props: { scope: 'direct' } },
-        { path: 'polls', component: PollsPanel, props: { scope: 'direct' } }
+        { path: 'polls', component: PollsPanel, props: { scope: 'direct' } },
+        { path: 'people', component: GroupsPeoplePage, props: { embedded: true, scope: 'direct' } },
+        { path: 'calendar', component: CalendarPanel, props: { scope: 'direct' } },
+        { path: 'tasks', component: TasksPage, props: { embedded: true, scope: 'direct' } }
       ]
     },
     {path: '/notifications', component: NotificationsPage},

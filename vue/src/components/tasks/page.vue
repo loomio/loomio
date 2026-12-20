@@ -16,15 +16,21 @@ import TagsFilterMenu from '@/components/tags/filter_menu.vue';
 import SubgroupsFilterMenu from '@/components/group/subgroups_filter_menu.vue';
 import GroupsCards from '@/components/groups/cards.vue';
 
-const { embedded } = defineProps({
-  embedded: { type: Boolean, default: false }
+const { embedded = false, scope = 'all_groups' } = defineProps({
+  embedded: { type: Boolean, default: false },
+  scope: {
+    type: String,
+    default: 'all_groups',
+    validator: value => ['group', 'all_groups', 'direct'].includes(value)
+  }
 });
 
 const route = useRoute();
 const router = useRouter();
 const { t } = useI18n();
-const { loadTasks, taskIds } = useTasks();
+const { loadTasks, taskIds, loadDirectTasks, directTaskIds } = useTasks();
 
+const isDirect = computed(() => scope === 'direct');
 const group = computed(() => (
   route.params.key ? Records.groups.fuzzyFind(route.params.key) : null
 ));
@@ -48,7 +54,7 @@ const statusFilter = computed({
   }
 });
 const personalScope = computed({
-  get: () => (!group.value && ['authored', 'all'].includes(route.query?.scope) ? route.query.scope : 'assigned'),
+  get: () => (!group.value && !isDirect.value && ['authored', 'all'].includes(route.query?.scope) ? route.query.scope : 'assigned'),
   set: (val) => {
     const query = { ...route.query };
     if (val === 'assigned') { delete query.scope; } else { query.scope = val; }
@@ -160,6 +166,11 @@ function fetchCurrentTasks() {
     }).finally(() => {
       if (seq === fetchSeq) { isLoading.value = false; }
     });
+  } else if (isDirect.value) {
+    isLoading.value = directTaskIds.value.length === 0;
+    loadDirectTasks({ force: true }).finally(() => {
+      if (seq === fetchSeq) { isLoading.value = false; }
+    });
   } else if (personalScope.value === 'assigned') {
     isLoading.value = taskIds.value.length === 0;
     loadTasks().finally(() => {
@@ -208,7 +219,7 @@ watch(memberSearch, val => {
   if (memberMenuOpen.value) { fetchGroupMembers(val || ''); }
 });
 
-watch([() => group.value?.id, personalScope, assigneeId, subgroupsFilter], fetchCurrentTasks);
+watch([() => group.value?.id, () => scope, personalScope, assigneeId, subgroupsFilter], fetchCurrentTasks);
 
 onMounted(() => {
   EventBus.$emit('content-title-visible', false);
@@ -259,7 +270,9 @@ function taskUrlFor(record) {
 const allTasks = computed(() => {
   const ids = group.value
     ? groupTaskIds.value
-    : (personalScope.value === 'assigned' ? taskIds.value : scopedTaskIds.value);
+    : (isDirect.value
+      ? directTaskIds.value
+      : (personalScope.value === 'assigned' ? taskIds.value : scopedTaskIds.value));
   if (ids.length === 0) { return []; }
   return Records.tasks.find(ids).filter(task => task.record() != null);
 });
@@ -343,7 +356,7 @@ const personalScopeHint = computed(() => {
 });
 
 const emptyTasksMessage = computed(() => {
-  if (!group.value) {
+  if (!group.value && !isDirect.value) {
     if (personalScope.value === 'authored') { return t('tasks.no_tasks_from_my_posts'); }
     if (personalScope.value === 'all') { return t('tasks.no_tasks_assigned_or_from_my_posts'); }
   }
@@ -436,7 +449,7 @@ component(:is="embedded ? 'div' : 'v-main'")
           v-list-item(:active="statusFilter === 'all'" @click="statusFilter = 'all'")
             v-list-item-title {{ t('discussions_panel.all') }}
 
-      v-menu(v-if="!group")
+      v-menu(v-if="!group && !isDirect")
         template(#activator="{ props }")
           v-btn.tasks-page__scope-filter(
             v-bind="props"
@@ -508,7 +521,7 @@ component(:is="embedded ? 'div' : 'v-main'")
         style="max-width: 260px; min-width: 180px"
       )
 
-    p.tasks-page__scope-hint.text-caption.text-medium-emphasis.pb-3.mb-0(v-if="!group") {{ personalScopeHint }}
+    p.tasks-page__scope-hint.text-caption.text-medium-emphasis.pb-3.mb-0(v-if="!group && !isDirect") {{ personalScopeHint }}
 
     v-card(v-if="isLoading && allTasks.length === 0" variant="flat")
       loading

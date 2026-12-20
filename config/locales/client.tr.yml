@@ -3784,3 +3784,38 @@ tr:
     added_to_subgroup: 1 üye %{subgroup} alt grubuna eklendi | %{count} üye %{subgroup} alt grubuna eklendi
     added_to_subgroup_some_existing: "%{added} üye %{subgroup} alt grubuna eklendi (%{existing} kişi zaten üye)"
     all_already_in_subgroup: Seçili tüm üyeler zaten %{subgroup} alt grubunda
+  batch_requests:
+    select_request: Üyelik talebini seç
+    page_selected_notice: Bu sayfadaki %{page_count} talebin tümü seçildi.
+    select_all_matching: "%{name} içindeki %{total} bekleyen talebin tümünü seç"
+    all_matching_selected_notice: "%{name} içindeki %{count} bekleyen talebin tümü seçildi."
+    approve_title: 1 üyelik talebini onayla | %{count} üyelik talebini onayla
+    approve_confirm: 1 üyelik talebi onaylanıp %{group} grubuna eklensin mi? | %{count} üyelik talebi onaylanıp %{group} grubuna eklensin mi?
+    decline_title: Üyelik talebini reddet | %{count} üyelik talebini reddet
+    decline_help: Reddettiğinizde gerekçeniz başvuru sahibine e-posta ile gönderilir. Yeni bir talep gönderebilirler. | Reddettiğinizde gerekçeniz %{count} başvuru sahibinin tümüne e-posta ile gönderilir. Yeni bir talep gönderebilirler.
+    approved: Üyelik talebi onaylandı | %{count} üyelik talebi onaylandı
+    declined: Üyelik talebi reddedildi | %{count} üyelik talebi reddedildi
+    ignored: Üyelik talebi yok sayıldı | %{count} üyelik talebi yok sayıldı
+  batch_files:
+    select_file: Dosyayı seç
+    page_selected_notice: Bu sayfadaki %{page_count} dosyanın tümü seçildi.
+    select_all_matching: 'Tümünü seç: %{scope} (%{total})'
+    all_matching_selected_notice: 'Tümü seçildi: %{scope} (%{count}).'
+    files_in_group: "%{name} içindeki dosyalar"
+    matching_files_in_group: "%{name} içindeki eşleşen dosyalar"
+    delete_title: 1 dosyayı sil | %{count} dosyayı sil
+    delete_confirm: 1 dosyayı silmek istediğinizden emin misiniz? İlgili yorumdan veya ileti dizisinden kaldırılacak. Bu işlem geri alınamaz. | %{count} dosyayı silmek istediğinizden emin misiniz? İlgili yorumlardan veya ileti dizilerinden kaldırılacaklar. Bu işlem geri alınamaz.
+    deleted: 1 dosya silindi | %{count} dosya silindi
+  batch_bookmarks:
+    select_bookmark: Yer imini seç
+    remove: Kaldır
+    removed: Yer imi kaldırıldı | %{count} yer imi kaldırıldı
+  batch_emails:
+    select_email: E-posta seç
+    select_alias: E-posta takma adı seç
+    block_title: 1 e-posta göndericisini engelle | %{count} e-posta göndericisini engelle
+    block_confirm: "%{count} gönderici engellensin mi? Bu adreslerden gelecek e-postalar yok sayılacak."
+    blocked: E-posta göndericisi engellendi | %{count} e-posta göndericisi engellendi
+    aliases_deleted: 1 e-posta takma adı silindi | %{count} e-posta takma adı silindi
+  batch_people:
+    select_person: Kişi seç

@@ -1,15 +1,15 @@
 ---
 title: Conversazioni dirette
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
-  introduction: 6050e5135815c165
+  introduction: d3b38c880c761208
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 9b4e56ec57c3ade4
+  introduction: ccfd2588d2b8c5c8
   contacting-someone-via-a-direct-discussion: dfb655038c874539
 title_source: 565588ff02b16f9f
 title_generated: 43f7820720ca3434
@@ -21,9 +21,9 @@ title_generated: 43f7820720ca3434
 
 Usa una conversazione diretta per contattare privatamente persone specifiche. Solo tu e le persone che inviti avete accesso. Poiché una conversazione diretta non appartiene a nessun gruppo, i membri del gruppo e gli amministratori del gruppo non possono vederla a meno che non vengano invitati, e le persone invitate non devono appartenere a nessun gruppo Loomio.
 
-Seleziona **Dirette** nella barra laterale (oppure dal selettore di gruppo nella parte superiore della pagina quando la barra laterale è chiusa) per vedere le tue conversazioni dirette e i tuoi sondaggi diretti. Le conversazioni dirette e i sondaggi diretti restano separati da **Tutti i gruppi** e hanno i propri conteggi di elementi non letti e di voti.
+Seleziona **Dirette** nella barra laterale (oppure dal selettore di gruppo nella parte superiore della pagina quando la barra laterale è chiusa) per vedere le tue conversazioni dirette, i tuoi sondaggi diretti e le persone con cui hai conversazioni dirette. Quando hai eventi o compiti diretti, in **Dirette** compaiono anche le schede **Calendario** e **Compiti**. Le conversazioni dirette e i sondaggi diretti restano separati da **Tutti i gruppi** e hanno i propri conteggi di elementi non letti e di voti.
 
-Da **Dirette**, seleziona **Nuova conversazione diretta** per avviare una conversazione privata. Se uno qualsiasi dei tuoi gruppi ha modelli configurati per le conversazioni dirette, Loomio ti permette di scegliere tra una conversazione vuota e quei modelli; altrimenti apre subito il modulo per la conversazione diretta. Puoi anche aprire **Persone** in **Tutti i gruppi** e selezionare **Conversazione diretta** accanto al nome di una persona.
+Da **Dirette**, seleziona **Nuova conversazione diretta** per avviare una conversazione privata. Se uno qualsiasi dei tuoi gruppi ha modelli configurati per le conversazioni dirette, Loomio ti permette di scegliere tra una conversazione vuota e quei modelli; altrimenti apre subito il modulo per la conversazione diretta. Puoi anche aprire **Persone** (sotto **Tutti i gruppi** o **Dirette**), selezionare una o più persone facendo clic sul loro avatar o su **Seleziona**, e scegliere **Conversazione diretta** dalla barra delle azioni.
 
 Il modulo per la conversazione diretta posiziona **Invita** in alto e omette il selettore di gruppo, così i messaggi privati non possono essere pubblicati in un gruppo per errore. Aggiungi persone o indirizzi email in **Invita** per scegliere chi può vedere e partecipare. Puoi comunque applicare [tag](/en/user_manual/discussions/tags) e filtrare le conversazioni dirette per tag.
 

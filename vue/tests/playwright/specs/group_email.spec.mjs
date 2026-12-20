@@ -5,7 +5,8 @@ test('approving a held email assigns its sender and releases it', async ({ page 
   const pending = page.locator('.group-emails-panel')
   await expect(pending).toContainText('Returnable bottle collection proposal')
 
-  await page.locator('.group-emails-panel__approve').click()
+  await page.locator('.group-emails-panel__email').first().click()
+  await page.locator('.email-batch-bar__approve').click()
   const modal = page.locator('.member-email-alias-modal')
   await modal.locator('.member-email-alias-modal__search input').fill('Jamie')
   await modal.locator('.member-email-alias-modal__user', { hasText: 'Jamie Chen' }).click()

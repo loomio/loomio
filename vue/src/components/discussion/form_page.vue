@@ -10,6 +10,7 @@ const route = useRoute();
 
 const discussion = ref(null);
 const user = ref(null);
+const users = ref([]);
 
 const loadDiscussion = async () => {
   let discussionId, templateId, templateKey, userId;
@@ -51,7 +52,21 @@ const loadDiscussion = async () => {
       descriptionFormat: Session.defaultFormat()
     });
 
+  } else if (route.query.user_ids) {
+    const ids = String(route.query.user_ids)
+      .split(',')
+      .map(id => parseInt(id, 10))
+      .filter(id => Number.isInteger(id) && id > 0);
+    users.value = (await Promise.all(ids.map(id => Records.users.findOrFetchById(id)))).filter(Boolean);
+    user.value = null;
+    return Records.discussions.build({
+      title: route.query.title,
+      groupId: null,
+      descriptionFormat: Session.defaultFormat()
+    });
+
   } else if ((userId = parseInt(route.query.user_id))) {
+    users.value = [];
     user.value = await Records.users.findOrFetchById(userId);
     return Records.discussions.build({
       title: route.query.title,
@@ -112,5 +127,6 @@ v-main
       :discussion='discussion'
       is-page
       :key="discussion.id"
-      :user="user")
+      :user="user"
+      :users="users")
 </template>

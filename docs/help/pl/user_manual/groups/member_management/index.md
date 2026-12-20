@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -10,13 +10,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 7fe61302bc3affe0
+  introduction: 85175f5fb5cd6d5d
   removing-members: bb3710823d06d3f1
   leaving-group: b854123555e2fe0d
   set-title: 7208051bb3555498
@@ -26,7 +26,7 @@ generated:
   invite-people-to-subgroups: 38e79657468d2cf6
   share-a-link-to-your-group: 823d7c881f7b8ebd
   request-to-join-group: 952c8873dddc1791
-  review-membership-requests: 46931a6b870c5899
+  review-membership-requests: 8293ef043c4cf09a
   managing-invitations: 6de214b150832eb3
   invitation-notification-history: 06d94c284f989688
   re-send-invitations: 0552bc93fc382609
@@ -34,11 +34,11 @@ generated:
 title: Członkowie
 title_source: 1044a4c056d0d685
 title_generated: 4d411956bd040859
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +51,7 @@ Na karcie **Członkowie** na stronie grupy możesz przeglądać i przeszukiwać 
 - **[Delegowani głosujący](/en/user_manual/groups/delegated_voters):** Oznacz członków jako delegatów, aby móc zapraszać ich jako grupę głosujących.
 - **[Głosowanie ważone](/en/user_manual/polls/weighted_voting):** Użyj opcji **Edytuj wagi głosów**, aby ustawić domyślne wagi głosów dla członków.
 
-Wybierz awatar danej osoby na karcie **Członkowie**, aby wyświetlić pola wyboru i pasek narzędzi działań. Możesz wykonać działanie dla jednej osoby, zaznaczyć kilka osób lub rozszerzyć zaznaczenie całej strony na wszystkich pasujących członków według bieżących filtrów. Zmiany roli, tytułu i statusu delegata zawierają przycisk **Cofnij** na banerze potwierdzenia.
+Kliknij wiersz członka na karcie **Członkowie**, aby wyświetlić jego profil, lub wybierz jego awatar, aby wyświetlić pola wyboru i pasek narzędzi działań. Możesz wykonać działanie dla jednej osoby, zaznaczyć kilka osób lub rozszerzyć zaznaczenie całej strony na wszystkich pasujących członków według bieżących filtrów. Zmiany roli, tytułu i statusu delegata zawierają przycisk **Cofnij** na banerze potwierdzenia.
 
 ![Pasek narzędzi wyboru członków na stronie członków All Hands Sailing Club](member_management.png)
 
@@ -108,15 +108,15 @@ W sekcji [Prywatność grupy](/en/user_manual/groups/settings/privacy#how-people
 
 ### Rozpatrywanie próśb o dołączenie
 
-Administratorzy grupy oraz członkowie z uprawnieniami do dodawania członków mogą rozpatrywać prośby w sekcji **Prośby o dołączenie** na karcie **Członkowie**.
+Administratorzy grupy oraz członkowie z uprawnieniami do dodawania członków mogą rozpatrywać prośby w sekcji **Prośby o dołączenie** na karcie **Członkowie**. Zaznacz jedną lub więcej oczekujących próśb, aby otworzyć pasek narzędzi działań (lub użyj przycisku zaznaczania nad listą).
 
-![Panel próśb o dołączenie z wyróżnionymi działaniami Zatwierdź i Odmowa](group_review_request_to_join.png)
+![Panel próśb o dołączenie z wyróżnionym paskiem narzędzi Zatwierdź, Odmowa i Ignoruj](group_review_request_to_join.png)
 
-Dla każdej prośby możesz wybrać:
+Na pasku narzędzi możesz wybrać:
 
 - **Zatwierdź**, aby dodać osobę jako członka i wysłać jej powiadomienie.
-- **Ignoruj**, aby zamknąć prośbę bez powiadamiania tej osoby i bez możliwości złożenia kolejnej prośby.
-- **Odmowa**, aby wysłać wyjaśnienie e-mailem i w powiadomieniu; osoba może później wysłać nową prośbę.
+- **Odmowa**, aby wysłać wspólne wyjaśnienie e-mailem i w powiadomieniu; osoba może później wysłać nową prośbę.
+- **Ignoruj**, aby zamknąć prośbę bez powiadamiania tej osoby i bez możliwości złożenia kolejnej prośby (z opcją **Cofnij** na banerze potwierdzenia).
 
 <!-- translation-section: managing-invitations -->
 

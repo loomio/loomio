@@ -1,16 +1,16 @@
 ---
 title: E-mailadres
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: 40736ca03de749e5
-  preventing-unauthorized-emails: f0488efa24cc4f6a
+  preventing-unauthorized-emails: a2a933eb740c027e
 title_source: f2488fd4ef4adbc6
 title_generated: ca351133d550c4ae
 ---
@@ -35,8 +35,8 @@ Loomio gebruikt het afzenderadres van de e-mail om de afzender aan een groepslid
 
 Om te voorkomen dat mensen die geen lid zijn threads starten, vereist Loomio dat het afzenderadres van een binnenkomende e-mail overeenkomt met het e-mailadres van een groepslid.
 
-Als een lid een e-mail vanaf een onbekend adres stuurt, houdt Loomio de e-mail vast en brengt de groepsadmins op de hoogte. Een groepsadmin kan de e-mail goedkeuren en het adres als alias voor dat lid toevoegen, of verdere e-mails van dat adres weigeren.
+Als een lid een e-mail vanaf een onbekend adres stuurt, houdt Loomio de e-mail vast en brengt de groepsadmins op de hoogte. Klik op de pagina **Ontvangen e-mails** van de groep op een vastgehouden e-mail om deze te selecteren en kies vervolgens **Goedkeuren** om het adres als alias voor dat lid toe te voegen, of selecteer een of meer e-mails en kies **Blokkeer adres** om verdere e-mails van die adressen te weigeren.
 
 Zodra een alias is toegevoegd, starten toekomstige e-mails vanaf dat adres direct een thread.
 
-![Knoppen om een e-mail van een onbekend adres goed te keuren of te weigeren](email_unreleased_emails.png)
+![Knoppen Goedkeuren en Blokkeer adres in de actiebalk voor een geselecteerde e-mail van een onbekend adres](email_unreleased_emails.png)

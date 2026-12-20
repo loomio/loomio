@@ -29,7 +29,8 @@ class Api::V1::GroupsController < Api::V1::RestfulController
     ends_at = Date.iso8601(params.fetch(:end)).in_time_zone(current_user.time_zone)
     raise ActionController::BadRequest unless ends_at > starts_at && ends_at <= starts_at + 370.days
 
-    render json: {entries: GroupCalendarService.new(group: group, user: current_user, starts_at: starts_at, ends_at: ends_at).entries}, root: false
+    direct = ActiveModel::Type::Boolean.new.cast(params[:direct])
+    render json: {entries: GroupCalendarService.new(group: group, user: current_user, starts_at: starts_at, ends_at: ends_at, direct: direct).entries}, root: false
   rescue ArgumentError, KeyError
     raise ActionController::BadRequest
   end

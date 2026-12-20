@@ -3787,3 +3787,38 @@ fi:
     added_to_subgroup: 1 jäsen lisätty alaryhmään %{subgroup} | %{count} jäsentä lisätty alaryhmään %{subgroup}
     added_to_subgroup_some_existing: "%{added} lisätty alaryhmään %{subgroup} (%{existing} jo jäseniä)"
     all_already_in_subgroup: Kaikki valitut jäsenet ovat jo alaryhmässä %{subgroup}
+  batch_requests:
+    select_request: Valitse jäsenyyspyyntö
+    page_selected_notice: Kaikki tämän sivun %{page_count} pyyntöä on valittu.
+    select_all_matching: Valitse kaikki %{total} odottavaa pyyntöä ryhmässä %{name}
+    all_matching_selected_notice: Kaikki %{count} odottavaa pyyntöä ryhmässä %{name} on valittu.
+    approve_title: Hyväksy 1 jäsenyyspyyntö | Hyväksy %{count} jäsenyyspyyntöä
+    approve_confirm: Hyväksytkö 1 jäsenyyspyynnön ja lisäätkö hakijan ryhmään %{group}? | Hyväksytkö %{count} jäsenyyspyyntöä ja lisäätkö hakijat ryhmään %{group}?
+    decline_title: Hylkää jäsenyyspyyntö | Hylkää %{count} jäsenyyspyyntöä
+    decline_help: Hylkääminen lähettää perustelusi hakijalle sähköpostitse. Hän voi lähettää uuden pyynnön. | Hylkääminen lähettää perustelusi kaikille %{count} hakijalle sähköpostitse. He voivat lähettää uuden pyynnön.
+    approved: Jäsenyyspyyntö hyväksytty | %{count} jäsenyyspyyntöä hyväksytty
+    declined: Jäsenyyspyyntö hylätty | %{count} jäsenyyspyyntöä hylätty
+    ignored: Jäsenyyspyyntö ohitettu | %{count} jäsenyyspyyntöä ohitettu
+  batch_files:
+    select_file: Valitse tiedosto
+    page_selected_notice: Kaikki tämän sivun %{page_count} tiedostoa on valittu.
+    select_all_matching: Valitse kaikki %{total} %{scope}
+    all_matching_selected_notice: Kaikki %{count} %{scope} on valittu.
+    files_in_group: tiedostoa ryhmässä %{name}
+    matching_files_in_group: vastaavaa tiedostoa ryhmässä %{name}
+    delete_title: Poista 1 tiedosto | Poista %{count} tiedostoa
+    delete_confirm: Haluatko varmasti poistaa 1 tiedoston? Se poistetaan siihen liittyvästä kommentista tai ketjusta. Tätä ei voi perua. | Haluatko varmasti poistaa %{count} tiedostoa? Ne poistetaan niihin liittyvistä kommenteista tai ketjuista. Tätä ei voi perua.
+    deleted: 1 tiedosto poistettu | %{count} tiedostoa poistettu
+  batch_bookmarks:
+    select_bookmark: Valitse kirjanmerkki
+    remove: Poista
+    removed: Kirjanmerkki poistettu | %{count} kirjanmerkkiä poistettu
+  batch_emails:
+    select_email: Valitse sähköposti
+    select_alias: Valitse sähköpostialias
+    block_title: Estä 1 sähköpostin lähettäjä | Estä %{count} sähköpostin lähettäjää
+    block_confirm: Estetäänkö %{count} lähettäjää? Näistä osoitteista tulevat sähköpostit ohitetaan jatkossa.
+    blocked: Sähköpostin lähettäjä estetty | %{count} sähköpostin lähettäjää estetty
+    aliases_deleted: Poistettiin 1 sähköpostialias | Poistettiin %{count} sähköpostialiasta
+  batch_people:
+    select_person: Valitse henkilö

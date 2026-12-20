@@ -6,6 +6,24 @@ import openModal from '@/shared/helpers/open_modal';
 import Flash from '@/shared/services/flash';
 
 export default new class AttachmentService {
+  destroyBatch(payload, { onComplete } = {}) {
+    return Records.remote.delete('attachments', payload).then(data => {
+      const meta = data?.meta || {};
+      const deletedIds = meta.deleted_attachment_ids || [];
+      deletedIds.forEach(id => {
+        const record = Records.attachments.findById(id);
+        if (record) { record.remove(); }
+      });
+      const count = meta.updated_count ?? deletedIds.length;
+      Flash.success('batch_files.deleted', { count });
+      if (onComplete) { onComplete(data); }
+      return data;
+    }).catch(error => {
+      Flash.serverError(error);
+      throw error;
+    });
+  }
+
   actions(attachment, group) {
     return {
       delete_attachment: {

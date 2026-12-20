@@ -1,41 +1,54 @@
 import { ref } from 'vue';
 import Records from '@/shared/services/records';
 
-let summaryPromise = null;
-const recentlyOnlineCount = ref(null);
-const cachedPeople = ref([]);
-const cachedTotal = ref(0);
+function createScopeState() {
+  return {
+    summaryPromise: null,
+    recentlyOnlineCount: ref(null),
+    cachedPeople: ref([]),
+    cachedTotal: ref(0)
+  };
+}
 
-export function usePeopleSummary() {
+const states = {
+  all_groups: createScopeState(),
+  direct: createScopeState()
+};
+
+export function usePeopleSummary(scope = 'all_groups') {
+  const key = scope === 'direct' ? 'direct' : 'all_groups';
+  const state = states[key];
+
   function setRecentlyOnlineCount(count) {
     if (typeof count === 'number') {
-      recentlyOnlineCount.value = count;
+      state.recentlyOnlineCount.value = count;
     }
   }
 
   function setCachedPeople(users, total) {
-    cachedPeople.value = users;
-    cachedTotal.value = total;
+    state.cachedPeople.value = users;
+    state.cachedTotal.value = total;
   }
 
   function loadPeopleSummary() {
-    if (!summaryPromise) {
-      summaryPromise = Records.remote.get('memberships/people', { limit: 1 }).then(data => {
+    if (!state.summaryPromise) {
+      const params = key === 'direct' ? { limit: 1, direct: 1 } : { limit: 1 };
+      state.summaryPromise = Records.remote.get('memberships/people', params).then(data => {
         setRecentlyOnlineCount(data?.recently_online_count);
         return data;
       }).catch(() => {
-        summaryPromise = null;
+        state.summaryPromise = null;
       });
     }
-    return summaryPromise;
+    return state.summaryPromise;
   }
 
   return {
     loadPeopleSummary,
-    recentlyOnlineCount,
+    recentlyOnlineCount: state.recentlyOnlineCount,
     setRecentlyOnlineCount,
-    cachedPeople,
-    cachedTotal,
+    cachedPeople: state.cachedPeople,
+    cachedTotal: state.cachedTotal,
     setCachedPeople
   };
 }

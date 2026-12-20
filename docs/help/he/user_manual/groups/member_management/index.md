@@ -1,12 +1,12 @@
 ---
 title: חברים
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -16,13 +16,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: a591f8437ea8b71a
+  introduction: dfe5daa20a676f70
   removing-members: f9fd7205d030af23
   leaving-group: 5ef182db978c840b
   set-title: 6dcd547db281a0c5
@@ -32,7 +32,7 @@ generated:
   invite-people-to-subgroups: '0911eb5643815e92'
   share-a-link-to-your-group: 2dde3ae08ce73d4d
   request-to-join-group: c94cf8c23458cc92
-  review-membership-requests: 9d117242d42789dd
+  review-membership-requests: aa6cdae58e8a3c4e
   managing-invitations: 99aa42e24dfdec80
   invitation-notification-history: a0186cdea80cfa89
   re-send-invitations: c58b93dd306b7d23
@@ -51,7 +51,7 @@ title_generated: 976333315b50ce48
 - **[מצביעים מיופי כוח](/en/user_manual/groups/delegated_voters):** סימון חברים כנציגים כדי שניתן יהיה להזמין אותם כקהל מצביעים.
 - **[הצבעה משוקללת](/en/user_manual/polls/weighted_voting):** שימוש באפשרות **עריכת משקלי קולות** כדי להגדיר משקלי הצבעה ברירת מחדל עבור חברים.
 
-יש לבחור בתמונת הפרופיל של אדם בלשונית **חברים** כדי להציג תיבות סימון ואת סרגל הפעולות. ניתן לבצע פעולה על אדם יחיד, לבחור מספר אנשים, או להרחיב בחירה של עמוד שלם לכל החברים התואמים תחת המסננים הנוכחיים. שינויים בתפקיד, בכותרת ובנציגים כוללים כפתור **ביטול פעולה** בהודעת האישור.
+יש ללחוץ על שורה של חבר בלשונית **חברים** כדי לצפות בפרופיל שלו, או לבחור בתמונת הפרופיל שלו כדי להציג תיבות סימון ואת סרגל הפעולות. ניתן לבצע פעולה על אדם יחיד, לבחור מספר אנשים, או להרחיב בחירה של עמוד שלם לכל החברים התואמים תחת המסננים הנוכחיים. שינויים בתפקיד, בכותרת ובנציגים כוללים כפתור **ביטול פעולה** בהודעת האישור.
 
 ![סרגל בחירת החברים בדף החברים של All Hands Sailing Club](member_management.png)
 
@@ -108,15 +108,15 @@ title_generated: 976333315b50ce48
 
 ### בחינת בקשות הצטרפות
 
-מנהלי קבוצה וחברים בעלי הרשאה להוסיף חברים יכולים לבחון בקשות תחת **בקשות הצטרפות** בלשונית **חברים**.
+מנהלי קבוצה וחברים בעלי הרשאה להוסיף חברים יכולים לבחון בקשות תחת **בקשות הצטרפות** בלשונית **חברים**. יש לבחור בקשה ממתינה אחת או יותר כדי לפתוח את סרגל הפעולות (או להשתמש בכפתור הבחירה שמעל הרשימה).
 
-![חלונית בקשות הצטרפות המדגישה את פעולות האישור והדחייה](group_review_request_to_join.png)
+![חלונית בקשות הצטרפות המדגישה את סרגל הפעולות אישור, דחייה והתעלמות](group_review_request_to_join.png)
 
-עבור כל בקשה, ניתן:
+מסרגל הפעולות, ניתן:
 
 - **אישור** כדי להוסיף את מבקש ההצטרפות כחבר ולשלוח התראה על כך.
-- **התעלמ/י** כדי לסגור את הבקשה מבלי לשלוח התראה למבקש ומבלי לאפשר הגשת בקשה נוספת.
-- **יְרִידָה** כדי לשלוח הסבר בדוא״ל ובהתראה; המבקש יוכל להגיש בקשה חדשה מאוחר יותר.
+- **יְרִידָה** כדי לשלוח הסבר משותף בדוא״ל ובהתראה; המבקש יוכל להגיש בקשה חדשה מאוחר יותר.
+- **התעלמ/י** כדי לסגור את הבקשה מבלי לשלוח התראה למבקש ומבלי לאפשר הגשת בקשה נוספת (עם אפשרות **ביטול פעולה** בהודעת האישור).
 
 <!-- translation-section: managing-invitations -->
 

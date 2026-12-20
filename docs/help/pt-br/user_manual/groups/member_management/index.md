@@ -1,12 +1,12 @@
 ---
 title: Membros
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -16,13 +16,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: f30cd5a2a7f0b7c2
+  introduction: b9c052b2125ba550
   removing-members: 0b60311f0bec8143
   leaving-group: de4b01ba0b1df727
   set-title: a71fe9ca943b259e
@@ -32,7 +32,7 @@ generated:
   invite-people-to-subgroups: 6fd56a60458b39cc
   share-a-link-to-your-group: cf3a597bc3f40439
   request-to-join-group: '0833b3a4acd03f79'
-  review-membership-requests: 955138254b3b869b
+  review-membership-requests: dbc7ae5fadc9d59e
   managing-invitations: 6210361a75b16ca0
   invitation-notification-history: 4ca736a6438be40d
   re-send-invitations: 9b30b1c399d0affa
@@ -53,7 +53,7 @@ A aba **Membros** na página do seu grupo é onde você visualiza e busca no dir
 - **[Eleitores delegados](/en/user_manual/groups/delegated_voters):** Marque membros como delegados para que possam ser convidados como público votante.
 - **[Votação ponderada](/en/user_manual/polls/weighted_voting):** Use **Editar pesos de voto** para definir os pesos de voto padrão dos membros.
 
-Selecione o avatar de uma pessoa na aba **Membros** para exibir caixas de seleção e a barra de ferramentas de ações. Você pode agir sobre uma única pessoa, selecionar várias pessoas ou estender uma seleção de página inteira para todos os membros correspondentes nos filtros atuais. Alterações de função, cargo e delegado incluem um botão **Desfazer** no banner de confirmação.
+Clique na linha de um membro na aba **Membros** para visualizar o perfil, ou selecione o avatar para exibir caixas de seleção e a barra de ferramentas de ações. Você pode agir sobre uma única pessoa, selecionar várias pessoas ou estender uma seleção de página inteira para todos os membros correspondentes nos filtros atuais. Alterações de função, cargo e delegado incluem um botão **Desfazer** no banner de confirmação.
 
 ![Barra de ferramentas de seleção de membros na página de membros do All Hands Sailing Club](member_management.png)
 
@@ -110,15 +110,15 @@ Em [Privacidade do grupo](/en/user_manual/groups/settings/privacy#how-people-joi
 
 ### Analisar pedidos de adesão
 
-Admins do grupo e membros com permissão para adicionar membros podem analisar os pedidos em **Pedidos de adesão** na aba **Membros**.
+Admins do grupo e membros com permissão para adicionar membros podem analisar os pedidos em **Pedidos de adesão** na aba **Membros**. Selecione um ou mais pedidos pendentes para abrir a barra de ferramentas de ações (ou use o botão de seleção acima da lista).
 
-![Painel de pedidos de adesão destacando as ações Aprovar e Recusar](group_review_request_to_join.png)
+![Painel de pedidos de adesão destacando a barra de ferramentas com Aprovar, Recusar e Ignorar](group_review_request_to_join.png)
 
-Para cada pedido, você pode:
+Na barra de ferramentas, você pode:
 
 - **Aprovar** para adicionar a pessoa solicitante como membro e notificá-la.
-- **Ignorar** para encerrar o pedido sem notificar a pessoa solicitante nem permitir um novo pedido.
-- **Recusar** para enviar uma explicação por email e notificação; a pessoa solicitante poderá enviar um novo pedido mais tarde.
+- **Recusar** para enviar uma explicação compartilhada por email e notificação; a pessoa solicitante poderá enviar um novo pedido mais tarde.
+- **Ignorar** para encerrar o pedido sem notificar a pessoa solicitante nem permitir um novo pedido (com uma opção **Desfazer** no banner de confirmação).
 
 <!-- translation-section: managing-invitations -->
 

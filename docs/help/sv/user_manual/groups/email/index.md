@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: 28e77e65e7d5948e
-  preventing-unauthorized-emails: 30fccd338668253d
+  preventing-unauthorized-emails: b33e98607ac6f92a
 title: E-postadress
 title_source: f2488fd4ef4adbc6
 title_generated: 638765c89fcf0fbb
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -35,8 +35,8 @@ Loomio använder e-postmeddelandets ”Från”-adress för att koppla avsändar
 
 För att förhindra att personer som inte är medlemmar startar trådar kräver Loomio att ”Från”-adressen i ett inkommande e-postmeddelande matchar en gruppmedlems e-postadress.
 
-Om en medlem skickar ett e-postmeddelande från en okänd adress håller Loomio kvar meddelandet och meddelar gruppens admin. En gruppadmin kan godkänna meddelandet och lägga till adressen som ett alias för medlemmen, eller avvisa framtida e-postmeddelanden från den adressen.
+Om en medlem skickar ett e-postmeddelande från en okänd adress håller Loomio kvar meddelandet och meddelar gruppens admin. På gruppens sida **Mottagna e-postmeddelanden** klickar du på ett kvarhållet e-postmeddelande för att markera det och väljer sedan **Godkänn** för att lägga till adressen som ett alias för medlemmen, eller markerar ett eller flera e-postmeddelanden och väljer **Blockera adress** för att avvisa framtida e-postmeddelanden från dessa adresser.
 
 När ett alias har lagts till startar framtida e-postmeddelanden från den adressen trådar direkt.
 
-![Knappar för att godkänna och avvisa ett e-postmeddelande från en okänd adress](email_unreleased_emails.png)
+![Knapparna Godkänn och Blockera adress i åtgärdsfältet för ett markerat e-postmeddelande från en okänd adress](email_unreleased_emails.png)

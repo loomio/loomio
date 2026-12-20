@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 6050e5135815c165
+  introduction: d3b38c880c761208
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 2e3b643ca88774fc
+  introduction: 2cf11fa89aade54d
   contacting-someone-via-a-direct-discussion: 2d930e0804bd3288
 title: Tiešie pavedieni
 title_source: 565588ff02b16f9f
 title_generated: 1aab015c1fe465d7
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,9 +21,9 @@ translated:
 
 Izmanto tiešo pavedienu, lai privāti sazinātos ar konkrētiem cilvēkiem. Piekļuve ir tikai tev un cilvēkiem, kurus tu uzaicini. Tā kā tiešais pavediens nepieder nevienai grupai, grupas dalībnieki un grupas administratori to nevar redzēt, ja vien netiek uzaicināti, un uzaicinātajiem cilvēkiem nav jāpieder nevienai Loomio grupai.
 
-Izvēlies **Tiešie** sānjoslā (vai grupu pārslēdzējā lapas augšdaļā, kad sānjosla ir aizvērta), lai redzētu savus tiešos pavedienus un tiešās aptaujas. Tiešie pavedieni un aptaujas ir nodalīti no sadaļas **Visas grupas**, un tiem ir savs nelasīto ziņu un balsu skaits.
+Izvēlies **Tiešie** sānjoslā (vai grupu pārslēdzējā lapas augšdaļā, kad sānjosla ir aizvērta), lai redzētu savus tiešos pavedienus, tiešās aptaujas un cilvēkus, ar kuriem tev ir tiešās sarunas. Kad tev ir tiešie pasākumi vai uzdevumi, sadaļā **Tiešie** parādās arī cilnes **Kalendārs** un **Uzdevumi**. Tiešie pavedieni un aptaujas ir nodalīti no sadaļas **Visas grupas**, un tiem ir savs nelasīto ziņu un balsu skaits.
 
-Sadaļā **Tiešie** izvēlies **Jauns tiešais pavediens**, lai sāktu privātu sarunu. Ja kādai no tavām grupām ir konfigurētas veidnes tiešajiem pavedieniem, Loomio ļauj izvēlēties starp tukšu pavedienu un šīm veidnēm; pretējā gadījumā uzreiz tiek atvērta tiešā pavediena forma. Vari arī atvērt **Cilvēki** sadaļā **Visas grupas** un blakus kāda cilvēka vārdam izvēlēties **Tiešais pavediens**.
+Sadaļā **Tiešie** izvēlies **Jauns tiešais pavediens**, lai sāktu privātu sarunu. Ja kādai no tavām grupām ir konfigurētas veidnes tiešajiem pavedieniem, Loomio ļauj izvēlēties starp tukšu pavedienu un šīm veidnēm; pretējā gadījumā uzreiz tiek atvērta tiešā pavediena forma. Vari arī atvērt **Cilvēki** (sadaļā **Visas grupas** vai **Tiešie**), atlasīt vienu vai vairākus cilvēkus, noklikšķinot uz viņu avatara vai **Atlasīt**, un darbību joslā izvēlēties **Tiešais pavediens**.
 
 Tiešā pavediena formā lauks **Uzaicināt** atrodas augšpusē, un grupas izvēlne nav iekļauta, lai privātas ziņas nevarētu nejauši publicēt grupā. Pievieno cilvēkus vai e-pasta adreses laukā **Uzaicināt**, lai izvēlētos, kurš var redzēt un piedalīties. Tu joprojām vari pievienot [birkas](/en/user_manual/discussions/tags) un filtrēt tiešos pavedienus pēc birkas.
 

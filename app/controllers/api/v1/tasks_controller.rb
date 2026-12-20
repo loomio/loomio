@@ -42,6 +42,11 @@ class Api::V1::TasksController < Api::V1::RestfulController
       scope = tasks_for_user(scope, params[:user_id].to_i) if params[:user_id].present?
 
       self.collection = filter_visible_tasks(scope.includes(:record, :tasks_users).order(:record_type, :record_id, :position).to_a)
+    elsif ActiveModel::Type::Boolean.new.cast(params[:direct])
+      scope = direct_tasks_scope
+      scope = tasks_for_user(scope, params[:user_id].to_i) if params[:user_id].present?
+
+      self.collection = filter_visible_tasks(scope.includes(:record, :tasks_users).order(:record_type, :record_id, :position).to_a)
     else
       tasks = personal_tasks_scope(current_user.id, params[:scope])
           .includes(:record, :tasks_users)
@@ -236,6 +241,31 @@ class Api::V1::TasksController < Api::V1::RestfulController
       comment_ids: comment_ids,
       outcome_ids: outcome_ids,
       group_ids: group_ids
+    )
+  end
+
+  def direct_tasks_scope
+    direct_topic_ids = TopicReader.where(user_id: current_user.id)
+                                  .joins(:topic)
+                                  .where(topics: { group_id: nil, discarded_at: nil, locked_at: nil })
+                                  .select(:topic_id)
+    discussion_ids = Discussion.kept.where(topic_id: direct_topic_ids).select(:id)
+    poll_ids = Poll.kept.where(topic_id: direct_topic_ids).select(:id)
+    comment_ids = Comment.kept
+      .joins("INNER JOIN topic_items ON topic_items.itemable_type = 'Comment' AND topic_items.itemable_id = comments.id")
+      .where(topic_items: { topic_id: direct_topic_ids })
+      .select(:id)
+    outcome_ids = Outcome.joins(:poll).where(polls: { topic_id: direct_topic_ids, discarded_at: nil }).select(:id)
+
+    Task.kept.where(
+      "(tasks.record_type = 'Discussion' AND tasks.record_id IN (:discussion_ids)) OR " \
+      "(tasks.record_type = 'Poll' AND tasks.record_id IN (:poll_ids)) OR " \
+      "(tasks.record_type = 'Comment' AND tasks.record_id IN (:comment_ids)) OR " \
+      "(tasks.record_type = 'Outcome' AND tasks.record_id IN (:outcome_ids))",
+      discussion_ids: discussion_ids,
+      poll_ids: poll_ids,
+      comment_ids: comment_ids,
+      outcome_ids: outcome_ids
     )
   end
 

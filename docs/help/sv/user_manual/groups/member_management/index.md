@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -10,13 +10,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: eb773673ae36b07b
+  introduction: c51f40c7bee01c09
   removing-members: 2d3e416c8d0c5ce2
   leaving-group: 0a10a9576a940227
   set-title: 3a86d112b4001a0a
@@ -26,7 +26,7 @@ generated:
   invite-people-to-subgroups: 604a1f518524f25a
   share-a-link-to-your-group: 449ee415796155e9
   request-to-join-group: a47f66e69a8b4aa3
-  review-membership-requests: 6300246ac9666d2e
+  review-membership-requests: c4f33cfc05d27a62
   managing-invitations: 4a1580b803421bef
   invitation-notification-history: 7b525edc949106b8
   re-send-invitations: d8b5089a220a8ff3
@@ -34,11 +34,11 @@ generated:
 title: Medlemmar
 title_source: 1044a4c056d0d685
 title_generated: 86b267b7c2145944
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +51,7 @@ På fliken **Medlemmar** på din gruppsida ser och söker du i medlemsförteckni
 - **[Delegerade väljare](/en/user_manual/groups/delegated_voters):** Markera medlemmar som delegater så att de kan bjudas in som en röstningsgrupp.
 - **[Viktad röstning](/en/user_manual/polls/weighted_voting):** Använd **Redigera röstvikter** för att ange standardröstvikter för medlemmar.
 
-Välj en persons avatar på fliken **Medlemmar** för att visa kryssrutor och åtgärdsfältet. Du kan utföra åtgärder för en enskild person, markera flera personer eller utöka en helsidesmarkering till alla matchande medlemmar under aktuella filter. Ändringar av roll, titel och delegatstatus har en **Ångra**-knapp i bekräftelsefältet.
+Klicka på en medlems rad på fliken **Medlemmar** för att visa personens profil, eller välj avataren för att visa kryssrutor och åtgärdsfältet. Du kan utföra åtgärder för en enskild person, markera flera personer eller utöka en helsidesmarkering till alla matchande medlemmar under aktuella filter. Ändringar av roll, titel och delegatstatus har en **Ångra**-knapp i bekräftelsefältet.
 
 ![Åtgärdsfält för medlemsmarkering på All Hands Sailing Clubs medlemssida](member_management.png)
 
@@ -108,15 +108,15 @@ Under [Gruppens sekretess](/en/user_manual/groups/settings/privacy#how-people-jo
 
 ### Granska medlemsförfrågningar
 
-Gruppadmins och medlemmar med behörighet att lägga till medlemmar kan granska förfrågningar under **Medlemsförfrågningar** på fliken **Medlemmar**.
+Gruppadmins och medlemmar med behörighet att lägga till medlemmar kan granska förfrågningar under **Medlemsförfrågningar** på fliken **Medlemmar**. Markera en eller flera väntande förfrågningar för att öppna åtgärdsfältet (eller använd markeringsknappen ovanför listan).
 
-![Panel för medlemsförfrågningar som visar åtgärderna Godkänn och Nedgång](group_review_request_to_join.png)
+![Panel för medlemsförfrågningar som visar åtgärdsfältet med Godkänn, Nedgång och Ignorera](group_review_request_to_join.png)
 
-För varje medlemsförfrågan kan du välja:
+Från åtgärdsfältet kan du välja:
 
 - **Godkänn** för att lägga till den sökande som medlem och skicka en notis till personen.
-- **Ignorera** för att stänga förfrågan utan att meddela den sökande eller tillåta en ny förfrågan.
-- **Nedgång** för att skicka en förklaring via e-post och notis; den sökande kan skicka en ny förfrågan senare.
+- **Nedgång** för att skicka en gemensam förklaring via e-post och notis; den sökande kan skicka en ny förfrågan senare.
+- **Ignorera** för att stänga förfrågan utan att meddela den sökande eller tillåta en ny förfrågan (med ett **Ångra**-alternativ i bekräftelsefältet).
 
 <!-- translation-section: managing-invitations -->
 

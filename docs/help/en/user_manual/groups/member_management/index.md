@@ -8,7 +8,7 @@ The **Members** tab on your group page is where you view and search the member d
 - **[Delegated voters](/en/user_manual/groups/delegated_voters):** Mark members as delegates so they can be invited as a voting audience.
 - **[Weighted voting](/en/user_manual/polls/weighted_voting):** Use **Edit vote weights** to set default vote weights for members.
 
-Select a person's avatar on the **Members** tab to reveal checkboxes and the action toolbar. You can act on a single person, select several people, or extend a full-page selection to all matching members under the current filters. Role, title, and delegate changes include an **Undo** button in the confirmation banner.
+Click a member's row on the **Members** tab to view their profile, or select their avatar to reveal checkboxes and the action toolbar. You can act on a single person, select several people, or extend a full-page selection to all matching members under the current filters. Role, title, and delegate changes include an **Undo** button in the confirmation banner.
 
 ![Member selection toolbar on the All Hands Sailing Club members page](member_management.png)
 
@@ -65,15 +65,15 @@ Under [Group privacy](/en/user_manual/groups/settings/privacy#how-people-join), 
 
 ### Review membership requests
 
-Group admins and members with permission to add members can review requests under **Membership requests** on the **Members** tab.
+Group admins and members with permission to add members can review requests under **Membership requests** on the **Members** tab. Select one or more pending requests to open the action toolbar (or use the select button above the list).
 
-![Membership requests panel highlighting the Approve and Decline actions](group_review_request_to_join.png)
+![Membership requests panel highlighting the Approve, Decline, and Ignore toolbar](group_review_request_to_join.png)
 
-For each request, you can:
+From the toolbar, you can:
 
 - **Approve** to add the applicant as a member and notify them.
-- **Ignore** to close the request without notifying the applicant or allowing another request.
-- **Decline** to send an explanation by email and notification; the applicant can submit a new request later.
+- **Decline** to send a shared explanation by email and notification; the applicant can submit a new request later.
+- **Ignore** to close the request without notifying the applicant or allowing another request (with an **Undo** option in the confirmation banner).
 
 <!-- translation-section: managing-invitations -->
 

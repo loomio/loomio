@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -10,13 +10,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: a088657b79241e4f
+  introduction: fd816cb6d4c1be90
   removing-members: 47ebad6e3922174c
   leaving-group: 59b078e7912c2ad3
   set-title: 0b9d7cd5c3477099
@@ -26,7 +26,7 @@ generated:
   invite-people-to-subgroups: 3a51b0eaad5ba3af
   share-a-link-to-your-group: a511abe02bfb4e9d
   request-to-join-group: 3df822340f35b717
-  review-membership-requests: '085a991eab6a070a'
+  review-membership-requests: b5d8a5663ac74cb0
   managing-invitations: 20bcbecb0e0be68e
   invitation-notification-history: 19cabf4080174d0c
   re-send-invitations: e92cccf48e56934c
@@ -34,11 +34,11 @@ generated:
 title: Membres
 title_source: 1044a4c056d0d685
 title_generated: aa52b1f704b746a8
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +51,7 @@ La pestanya **Membres** de la pàgina del teu grup és on pots veure i cercar al
 - **[Votants delegats](/en/user_manual/groups/delegated_voters):** Marca membres com a delegats perquè puguin ser convidats com a audiència de votació.
 - **[Vot ponderat](/en/user_manual/polls/weighted_voting):** Fes servir **Edita el pes dels vots** per establir el pes del vot per defecte dels membres.
 
-Selecciona l'avatar d'una persona a la pestanya **Membres** per mostrar les caselles de selecció i la barra d'accions. Pots actuar sobre una sola persona, seleccionar diverses persones o ampliar una selecció de tota la pàgina a tots els membres que coincideixin amb els filtres actuals. Els canvis de rol, títol i delegats inclouen un botó **Desfés** al bàner de confirmació.
+Fes clic a la fila d'un membre a la pestanya **Membres** per veure el seu perfil, o selecciona el seu avatar per mostrar les caselles de selecció i la barra d'accions. Pots actuar sobre una sola persona, seleccionar diverses persones o ampliar una selecció de tota la pàgina a tots els membres que coincideixin amb els filtres actuals. Els canvis de rol, títol i delegats inclouen un botó **Desfés** al bàner de confirmació.
 
 ![Barra de selecció de membres a la pàgina de membres d'All Hands Sailing Club](member_management.png)
 
@@ -108,15 +108,15 @@ A [Privacitat del grup](/en/user_manual/groups/settings/privacy#how-people-join)
 
 ### Revisa les sol·licituds d'afiliació
 
-Els admins del grup i els membres amb permís per afegir membres poden revisar les sol·licituds a **Sol·licituds d'afiliació** dins la pestanya **Membres**.
+Els admins del grup i els membres amb permís per afegir membres poden revisar les sol·licituds a **Sol·licituds d'afiliació** dins la pestanya **Membres**. Selecciona una o més sol·licituds pendents per obrir la barra d'accions (o fes servir el botó de selecció sobre la llista).
 
-![Panell de sol·licituds d'afiliació que destaca les accions Aprova i Rebutjar](group_review_request_to_join.png)
+![Panell de sol·licituds d'afiliació que destaca la barra d'accions amb Aprova, Rebutjar i Ignora](group_review_request_to_join.png)
 
-Per a cada sol·licitud, pots:
+Des de la barra d'accions, pots:
 
 - **Aprova** per afegir la persona sol·licitant com a membre i notificar-li-ho.
-- **Ignora** per tancar la sol·licitud sense notificar la persona sol·licitant ni permetre una altra sol·licitud.
-- **Rebutjar** per enviar una explicació per correu electrònic i notificació; la persona sol·licitant podrà enviar una nova sol·licitud més endavant.
+- **Rebutjar** per enviar una explicació compartida per correu electrònic i notificació; la persona sol·licitant podrà enviar una nova sol·licitud més endavant.
+- **Ignora** per tancar la sol·licitud sense notificar la persona sol·licitant ni permetre una altra sol·licitud (amb una opció **Desfés** al bàner de confirmació).
 
 <!-- translation-section: managing-invitations -->
 

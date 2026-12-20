@@ -1,16 +1,16 @@
 ---
 title: Endereço de e-mail
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: 56017e14427fb600
-  preventing-unauthorized-emails: 2f345f4404d7abeb
+  preventing-unauthorized-emails: 2c04f74a2c75633a
 title_source: f2488fd4ef4adbc6
 title_generated: 32c13b636f1f855f
 ---
@@ -35,8 +35,8 @@ O Loomio usa o endereço do campo "De" do e-mail para identificar o remetente co
 
 Para impedir que pessoas que não são membros iniciem conversas, o Loomio exige que o endereço do campo "De" de um e-mail recebido corresponda ao endereço de e-mail de um membro do grupo.
 
-Se um membro enviar um e-mail de um endereço não reconhecido, o Loomio retém o e-mail e notifica os admins do grupo. Um admin do grupo pode aprovar o e-mail e adicionar o endereço como endereço alternativo desse membro ou rejeitar os próximos e-mails desse endereço.
+Se um membro enviar um e-mail de um endereço não reconhecido, o Loomio retém o e-mail e notifica os admins do grupo. Na página **E-mails recebidos** do grupo, clique em um e-mail retido para selecioná-lo e escolha **Aprovar** para adicionar o endereço como endereço alternativo desse membro, ou selecione um ou mais e-mails e escolha **Bloquear endereço** para rejeitar os próximos e-mails desses endereços.
 
 Depois que um endereço alternativo é adicionado, os próximos e-mails desse endereço iniciam conversas imediatamente.
 
-![Botões para aprovar e rejeitar um e-mail não reconhecido](email_unreleased_emails.png)
+![Botões Aprovar e Bloquear endereço na barra de ações de um e-mail não reconhecido selecionado](email_unreleased_emails.png)

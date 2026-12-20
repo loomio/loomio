@@ -2,21 +2,21 @@
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: a9bd30529ce4d12c
   save-a-bookmark: 16a94073d32c4174
-  view-your-bookmarks: 9493ddd8221f2d2a
-  remove-a-bookmark: 9341eedf210c39ad
+  view-your-bookmarks: cd5339d155f89f35
+  remove-a-bookmark: 77ea2807cf8f51cf
 title: Bogmærker
 title_source: 96316f0f6404dbe1
 title_generated: 07a0a75cae4ca8d6
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,12 +49,12 @@ Du kan gemme bogmærker til:
 
 Siden Bogmærker viser det indhold, du senest har gemt, først. Hver række viser indholdets type og forfatter. Vælg en række for at vende tilbage til det indhold, du har gemt et bogmærke til.
 
-![Siden Bogmærker med en liste over gemte konklusioner, stemmer, afstemninger, kommentarer og diskussioner med knapper til at fjerne dem](bookmarks_page.png)
+![Siden Bogmærker med en liste over gemte konklusioner, stemmer, afstemninger, kommentarer og diskussioner](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## Fjern et bogmærke
 
-Vælg knappen til at fjerne bogmærket i slutningen af en række på siden Bogmærker. Du kan også åbne handlingsmenuen for det indhold, du har gemt et bogmærke til, og vælge **Fjern bogmærke**.
+Vælg ikonet ved siden af et eller flere bogmærker på siden Bogmærker (eller brug valgknappen over listen), og vælg **Fjern**. Du kan vælge **Fortryd** i bekræftelsesbanneret for at gendanne fjernede bogmærker. Du kan også åbne handlingsmenuen for det indhold, du har gemt et bogmærke til, og vælge **Fjern bogmærke**.
 
 Når du fjerner et bogmærke, påvirker det kun din personlige liste. Du kan gemme et bogmærke til indholdet igen senere.

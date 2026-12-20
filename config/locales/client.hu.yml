@@ -3798,3 +3798,38 @@ hu:
     added_to_subgroup: '1 tag hozzáadva ehhez: %{subgroup} | %{count} tag hozzáadva ehhez: %{subgroup}'
     added_to_subgroup_some_existing: "%{added} hozzáadva ehhez: %{subgroup} (%{existing} már tag)"
     all_already_in_subgroup: 'Minden kijelölt tag már tagja ennek: %{subgroup}'
+  batch_requests:
+    select_request: Tagsági kérelem kiválasztása
+    page_selected_notice: Ezen az oldalon mind a(z) %{page_count} kérelem ki van választva.
+    select_all_matching: Mind a(z) %{total} függőben lévő kérelem kiválasztása a(z) %{name} csoportban
+    all_matching_selected_notice: A(z) %{name} csoport mind a(z) %{count} függőben lévő kérelme ki van választva.
+    approve_title: 1 tagsági kérelem jóváhagyása | %{count} tagsági kérelem jóváhagyása
+    approve_confirm: Jóváhagysz 1 tagsági kérelmet, és hozzáadod a kérelmezőt a(z) %{group} csoporthoz? | Jóváhagysz %{count} tagsági kérelmet, és hozzáadod a kérelmezőket a(z) %{group} csoporthoz?
+    decline_title: Tagsági kérelem elutasítása | %{count} tagsági kérelem elutasítása
+    decline_help: Elutasításkor az indoklásodat e-mailben elküldjük a kérelmezőnek. Új kérelmet nyújthat be. | Elutasításkor az indoklásodat e-mailben elküldjük mind a(z) %{count} kérelmezőnek. Új kérelmet nyújthatnak be.
+    approved: Tagsági kérelem jóváhagyva | %{count} tagsági kérelem jóváhagyva
+    declined: Tagsági kérelem elutasítva | %{count} tagsági kérelem elutasítva
+    ignored: Tagsági kérelem mellőzve | %{count} tagsági kérelem mellőzve
+  batch_files:
+    select_file: Fájl kiválasztása
+    page_selected_notice: Ezen az oldalon mind a(z) %{page_count} fájl ki van választva.
+    select_all_matching: 'Összes kiválasztása: %{total} %{scope}'
+    all_matching_selected_notice: Mind a(z) %{count} %{scope} ki van választva.
+    files_in_group: fájl a(z) %{name} csoportban
+    matching_files_in_group: egyező fájl a(z) %{name} csoportban
+    delete_title: 1 fájl törlése | %{count} fájl törlése
+    delete_confirm: Biztosan törölni szeretnél 1 fájlt? A hozzá tartozó hozzászólásból vagy szálból is el lesz távolítva. Ez nem vonható vissza. | Biztosan törölni szeretnél %{count} fájlt? A hozzájuk tartozó hozzászólásokból vagy szálakból is el lesznek távolítva. Ez nem vonható vissza.
+    deleted: 1 fájl törölve | %{count} fájl törölve
+  batch_bookmarks:
+    select_bookmark: Könyvjelző kiválasztása
+    remove: Eltávolítás
+    removed: Könyvjelző eltávolítva | %{count} könyvjelző eltávolítva
+  batch_emails:
+    select_email: E-mail kiválasztása
+    select_alias: E-mail-álnév kiválasztása
+    block_title: 1 e-mail-feladó letiltása | %{count} e-mail-feladó letiltása
+    block_confirm: Letiltasz %{count} feladót? Az ezekről a címekről érkező jövőbeni e-maileket figyelmen kívül hagyjuk.
+    blocked: E-mail-feladó letiltva | %{count} e-mail-feladó letiltva
+    aliases_deleted: 1 e-mail-álnév törölve | %{count} e-mail-álnév törölve
+  batch_people:
+    select_person: Személy kiválasztása

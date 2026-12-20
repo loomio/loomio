@@ -1,15 +1,15 @@
 ---
 title: Directe threads
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
-  introduction: 6050e5135815c165
+  introduction: d3b38c880c761208
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: dd88e4e6fdf747a9
+  introduction: b3441b671fbaace9
   contacting-someone-via-a-direct-discussion: 68cbb2b2dccb7700
 title_source: 565588ff02b16f9f
 title_generated: fa46d80d295cf4de
@@ -21,9 +21,9 @@ title_generated: fa46d80d295cf4de
 
 Gebruik een directe thread om privé contact op te nemen met specifieke mensen. Alleen jij en de mensen die je uitnodigt hebben toegang. Omdat een directe thread niet bij een groep hoort, kunnen groepsleden en groepsadmins deze niet zien tenzij ze zijn uitgenodigd, en uitgenodigde mensen hoeven geen lid te zijn van een Loomio-groep.
 
-Selecteer **Direct** in de zijbalk (of via de groepswisselaar bovenaan de pagina wanneer de zijbalk gesloten is) om je directe threads en directe peilingen te bekijken. Directe threads en peilingen blijven gescheiden van **Alle groepen** en hebben hun eigen aantallen voor ongelezen berichten en stemmen.
+Selecteer **Direct** in de zijbalk (of via de groepswisselaar bovenaan de pagina wanneer de zijbalk gesloten is) om je directe threads, directe peilingen en de mensen met wie je directe gesprekken hebt te bekijken. Wanneer je directe evenementen of taken hebt, verschijnen de tabbladen **Agenda** en **Taken** ook in **Direct**. Directe threads en peilingen blijven gescheiden van **Alle groepen** en hebben hun eigen aantallen voor ongelezen berichten en stemmen.
 
-Selecteer vanuit **Direct** de optie **Nieuwe directe thread** om een privégesprek te starten. Als een van je groepen sjablonen voor directe threads heeft ingesteld, laat Loomio je kiezen tussen een lege thread en die sjablonen; anders wordt het formulier voor een directe thread meteen geopend. Je kunt ook **Mensen** openen onder **Alle groepen** en **Directe thread** naast iemands naam selecteren.
+Selecteer vanuit **Direct** de optie **Nieuwe directe thread** om een privégesprek te starten. Als een van je groepen sjablonen voor directe threads heeft ingesteld, laat Loomio je kiezen tussen een lege thread en die sjablonen; anders wordt het formulier voor een directe thread meteen geopend. Je kunt ook **Mensen** openen (onder **Alle groepen** of **Direct**), een of meer mensen selecteren door op hun avatar of **Selecteer** te klikken, en **Directe thread** kiezen uit de actiebalk.
 
 Het formulier voor een directe thread plaatst **Uitnodigen** bovenaan en laat de groepskiezer weg, zodat privéberichten niet per ongeluk in een groep kunnen worden geplaatst. Voeg mensen of e-mailadressen toe aan **Uitnodigen** om te bepalen wie de thread kan zien en eraan kan deelnemen. Je kunt nog steeds [labels](/en/user_manual/discussions/tags) toepassen en directe threads op label filteren.
 

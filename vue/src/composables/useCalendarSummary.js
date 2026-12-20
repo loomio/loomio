@@ -27,12 +27,14 @@ export function useCalendarSummary() {
       return Promise.resolve(countsByKey[key]);
     }
     if (!inflightByKey.has(key)) {
+      const isDirect = groupId === 'direct';
       const today = new Date();
       const params = {
         start: format(today, 'yyyy-MM-dd'),
         end: format(addDays(today, 90), 'yyyy-MM-dd')
       };
-      const path = groupId ? `groups/${groupId}/calendar` : 'groups/calendar';
+      if (isDirect) { params.direct = 1; }
+      const path = (groupId && !isDirect) ? `groups/${groupId}/calendar` : 'groups/calendar';
       const promise = Records.remote.get(path, params).then(data => {
         const entries = Array.isArray(data?.entries) ? data.entries : [];
         const count = entries.filter(entry => !entry.cancelled).length;

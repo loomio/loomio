@@ -53,10 +53,13 @@ test('review_request_to_join', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_membership_request');
   await openMembersTab(page);
   await page.locator('a[href$="/membership_requests"]').click();
-  await expect(page.locator('.requests-panel .membership-request__name')).toContainText(content.manual_people.nadia.name);
+  const row = page.locator('.requests-panel .membership-request', { hasText: content.manual_people.nadia.name });
+  await expect(row).toBeVisible();
+  await row.click();
+  await expect(page.locator('.request-batch-bar')).toBeVisible();
   await screenshot.captureElement('groups/member_management/group_review_request_to_join', '.requests-panel', {
     height: 900,
-    spotlight: spotlight(['.membership-requests-page__approve', '.membership-requests-page__decline'], 12, 14)
+    spotlight: spotlight('.request-batch-bar', 12, 14)
   });
 });
 

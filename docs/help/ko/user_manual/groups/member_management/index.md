@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -10,13 +10,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 56295329221e562f
+  introduction: 70ac1d408025b5f4
   removing-members: ed8ca3e74ac0ae34
   leaving-group: c29211ba7b300fc4
   set-title: 786bb3281abc7619
@@ -26,7 +26,7 @@ generated:
   invite-people-to-subgroups: 45e32b988e63c957
   share-a-link-to-your-group: c6100f354dd14714
   request-to-join-group: e0621486c255d23d
-  review-membership-requests: 817d65c372a9c8eb
+  review-membership-requests: a270fe109ccae790
   managing-invitations: faaddb6038ed7832
   invitation-notification-history: e5e81352d9b0032e
   re-send-invitations: 534b8a68747a1a77
@@ -34,11 +34,11 @@ generated:
 title: 멤버
 title_source: 1044a4c056d0d685
 title_generated: f1098f2d21eb2220
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +51,7 @@ translated:
 - **[대리 투표자](/en/user_manual/groups/delegated_voters):** 멤버를 대리인으로 지정하여 투표 대상으로 초대할 수 있도록 하세요.
 - **[가중 투표](/en/user_manual/polls/weighted_voting):** **투표 가중치 편집**을 사용하여 멤버의 기본 투표 가중치를 설정하세요.
 
-**멤버** 탭에서 사람의 아바타를 선택하면 체크박스와 작업 도구 모음이 나타납니다. 한 사람에게 작업을 적용하거나, 여러 사람을 선택하거나, 현재 필터와 일치하는 모든 멤버로 전체 페이지 선택을 확장할 수 있습니다. 역할, 직함 및 대리인 변경 사항에는 확인 배너에 **실행 취소** 버튼이 포함됩니다.
+**멤버** 탭에서 멤버 행을 클릭하여 프로필을 보거나, 아바타를 선택해 체크박스와 작업 도구 모음을 표시할 수 있습니다. 한 사람에게 작업을 적용하거나, 여러 사람을 선택하거나, 현재 필터와 일치하는 모든 멤버로 전체 페이지 선택을 확장할 수 있습니다. 역할, 직함 및 대리인 변경 사항에는 확인 배너에 **실행 취소** 버튼이 포함됩니다.
 
 ![All Hands Sailing Club 멤버 페이지의 멤버 선택 도구 모음](member_management.png)
 
@@ -108,15 +108,15 @@ translated:
 
 ### 가입 요청 검토하기
 
-그룹 관리자와 멤버 추가 권한이 있는 멤버는 **멤버** 탭의 **가입 요청**에서 요청을 검토할 수 있습니다.
+그룹 관리자와 멤버 추가 권한이 있는 멤버는 **멤버** 탭의 **가입 요청**에서 요청을 검토할 수 있습니다. 대기 중인 요청을 하나 이상 선택하여 작업 도구 모음을 여세요(또는 목록 위의 선택 버튼을 사용하세요).
 
-![승인 및 거절 작업이 강조된 가입 요청 패널](group_review_request_to_join.png)
+![승인, 거절, 무시 도구 모음이 강조된 가입 요청 패널](group_review_request_to_join.png)
 
-각 요청에 대해 다음 작업을 선택할 수 있습니다.
+도구 모음에서 다음 작업을 수행할 수 있습니다.
 
 - **승인**: 신청자를 멤버로 추가하고 알림을 보냅니다.
-- **무시**: 신청자에게 알리지 않고 요청을 닫으며, 다시 요청할 수 없도록 합니다.
-- **거절**: 이메일과 알림으로 사유를 전달합니다. 신청자는 나중에 새 요청을 제출할 수 있습니다.
+- **거절**: 이메일과 알림으로 공통 사유를 전달합니다. 신청자는 나중에 새 요청을 제출할 수 있습니다.
+- **무시**: 신청자에게 알리지 않고 요청을 닫으며, 다시 요청할 수 없도록 합니다(확인 배너에 **실행 취소** 옵션이 포함됩니다).
 
 <!-- translation-section: managing-invitations -->
 

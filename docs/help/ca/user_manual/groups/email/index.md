@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: ea91e3237bd839ab
-  preventing-unauthorized-emails: 54a10609eb3e9aed
+  preventing-unauthorized-emails: 656121048f142824
 title: Adreça electrònica
 title_source: f2488fd4ef4adbc6
 title_generated: 65bf492b9c8cb463
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -35,8 +35,8 @@ Loomio fa servir l'adreça del camp «De» del correu per identificar el remiten
 
 Per evitar que persones que no són membres iniciïn fils, Loomio requereix que l'adreça del camp «De» d'un correu entrant coincideixi amb l'adreça electrònica d'un membre del grup.
 
-Si un membre envia un correu des d'una adreça no reconeguda, Loomio reté el correu i avisa els admins del grup. Un admin del grup pot aprovar el correu i afegir l'adreça com a àlies d'aquest membre, o rebutjar els correus futurs d'aquesta adreça.
+Si un membre envia un correu des d'una adreça no reconeguda, Loomio reté el correu i avisa els admins del grup. A la pàgina **Correus electrònics rebuts** del grup, fes clic en un correu retingut per seleccionar-lo i tria **Aprova** per afegir l'adreça com a àlies d'aquest membre, o selecciona un o més correus i tria **Bloquejar l'adreça** per rebutjar els correus futurs d'aquestes adreces.
 
 Un cop afegit l'àlies, els correus futurs d'aquesta adreça inicien fils immediatament.
 
-![Botons per aprovar i rebutjar un correu electrònic no reconegut](email_unreleased_emails.png)
+![Botons Aprova i Bloquejar l'adreça a la barra d'accions per a un correu electrònic no reconegut seleccionat](email_unreleased_emails.png)

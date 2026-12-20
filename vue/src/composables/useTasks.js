@@ -3,6 +3,8 @@ import Records from '@/shared/services/records';
 
 let tasksPromise = null;
 const taskIds = ref([]);
+let directTasksPromise = null;
+const directTaskIds = ref([]);
 
 export function useTasks() {
   function loadTasks() {
@@ -17,5 +19,17 @@ export function useTasks() {
     return tasksPromise;
   }
 
-  return { loadTasks, taskIds };
+  function loadDirectTasks({ force = false } = {}) {
+    if (force || !directTasksPromise) {
+      directTasksPromise = Records.tasks.fetch({ params: { direct: 1 } }).then(data => {
+        directTaskIds.value = (data?.tasks || []).map(t => t.id);
+        return data;
+      }).catch(() => {
+        directTasksPromise = null;
+      });
+    }
+    return directTasksPromise;
+  }
+
+  return { loadTasks, taskIds, loadDirectTasks, directTaskIds };
 }

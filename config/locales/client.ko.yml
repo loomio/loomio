@@ -3741,3 +3741,38 @@ ko:
     added_to_subgroup: "%{subgroup}에 멤버 1명을 추가했습니다 | %{subgroup}에 멤버 %{count}명을 추가했습니다"
     added_to_subgroup_some_existing: "%{subgroup}에 %{added}명을 추가했습니다 (%{existing}명은 이미 멤버)"
     all_already_in_subgroup: 선택한 멤버가 모두 이미 %{subgroup}에 속해 있습니다
+  batch_requests:
+    select_request: 가입 요청 선택
+    page_selected_notice: 이 페이지의 요청 %{page_count}건이 모두 선택되었습니다.
+    select_all_matching: "%{name}의 대기 중인 요청 %{total}건 모두 선택"
+    all_matching_selected_notice: "%{name}의 대기 중인 요청 %{count}건이 모두 선택되었습니다."
+    approve_title: 가입 요청 1건 승인 | 가입 요청 %{count}건 승인
+    approve_confirm: 가입 요청 1건을 승인하고 %{group}에 추가할까요? | 가입 요청 %{count}건을 승인하고 %{group}에 추가할까요?
+    decline_title: 가입 요청 거절 | 가입 요청 %{count}건 거절
+    decline_help: 거절하면 신청자에게 이유를 이메일로 보냅니다. 신청자는 새 요청을 보낼 수 있습니다. | 거절하면 신청자 %{count}명 모두에게 이유를 이메일로 보냅니다. 신청자는 새 요청을 보낼 수 있습니다.
+    approved: 가입 요청을 승인했습니다 | 가입 요청 %{count}건을 승인했습니다
+    declined: 가입 요청을 거절했습니다 | 가입 요청 %{count}건을 거절했습니다
+    ignored: 가입 요청을 무시했습니다 | 가입 요청 %{count}건을 무시했습니다
+  batch_files:
+    select_file: 파일 선택
+    page_selected_notice: 이 페이지의 파일 %{page_count}개가 모두 선택되었습니다.
+    select_all_matching: "%{scope} %{total}개 모두 선택"
+    all_matching_selected_notice: "%{scope} %{count}개가 모두 선택되었습니다."
+    files_in_group: "%{name}의 파일"
+    matching_files_in_group: "%{name}의 일치하는 파일"
+    delete_title: 파일 1개 삭제 | 파일 %{count}개 삭제
+    delete_confirm: 파일 1개를 삭제할까요? 연결된 댓글이나 스레드에서도 제거됩니다. 이 작업은 되돌릴 수 없습니다. | 파일 %{count}개를 삭제할까요? 연결된 댓글이나 스레드에서도 제거됩니다. 이 작업은 되돌릴 수 없습니다.
+    deleted: 파일 1개를 삭제했습니다 | 파일 %{count}개를 삭제했습니다
+  batch_bookmarks:
+    select_bookmark: 북마크 선택
+    remove: 제거
+    removed: 북마크를 제거했습니다 | 북마크 %{count}개를 제거했습니다
+  batch_emails:
+    select_email: 이메일 선택
+    select_alias: 이메일 별칭 선택
+    aliases_deleted: 이메일 별칭 1개를 삭제했습니다 | 이메일 별칭 %{count}개를 삭제했습니다
+    block_title: 이메일 발신자 1명 거부 | 이메일 발신자 %{count}명 거부
+    block_confirm: 발신자 %{count}명을 거부할까요? 앞으로 이 주소에서 오는 이메일은 무시됩니다.
+    blocked: 이메일 발신자를 거부했습니다 | 이메일 발신자 %{count}명을 거부했습니다
+  batch_people:
+    select_person: 사람 선택

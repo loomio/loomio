@@ -3823,3 +3823,38 @@ es:
     added_to_subgroup: Se añadió 1 miembro a %{subgroup} | Se añadieron %{count} miembros a %{subgroup}
     added_to_subgroup_some_existing: Se añadieron %{added} a %{subgroup} (%{existing} ya eran miembros)
     all_already_in_subgroup: Todos los miembros seleccionados ya están en %{subgroup}
+  batch_requests:
+    select_request: Selecciona la solicitud de ingreso
+    page_selected_notice: Se seleccionaron las %{page_count} solicitudes de esta página.
+    select_all_matching: Selecciona las %{total} solicitudes pendientes en %{name}
+    all_matching_selected_notice: Se seleccionaron las %{count} solicitudes pendientes en %{name}.
+    approve_title: Aprobar 1 solicitud de ingreso | Aprobar %{count} solicitudes de ingreso
+    approve_confirm: "¿Aprobar 1 solicitud de ingreso y añadir a la persona a %{group}? | ¿Aprobar %{count} solicitudes de ingreso y añadir a estas personas a %{group}?"
+    decline_title: Rechazar solicitud de ingreso | Rechazar %{count} solicitudes de ingreso
+    decline_help: Al rechazar, tu motivo se envía por correo a quien envió la solicitud. Podrá enviar una nueva solicitud. | Al rechazar, tu motivo se envía por correo a las %{count} personas solicitantes. Podrán enviar una nueva solicitud.
+    approved: Solicitud de ingreso aprobada | Se aprobaron %{count} solicitudes de ingreso
+    declined: Solicitud de ingreso rechazada | Se rechazaron %{count} solicitudes de ingreso
+    ignored: Solicitud de ingreso ignorada | Se ignoraron %{count} solicitudes de ingreso
+  batch_files:
+    select_file: Selecciona el archivo
+    page_selected_notice: Se seleccionaron los %{page_count} archivos de esta página.
+    select_all_matching: Selecciona los %{total} %{scope}
+    all_matching_selected_notice: Se seleccionaron los %{count} %{scope}.
+    files_in_group: archivos en %{name}
+    matching_files_in_group: archivos coincidentes en %{name}
+    delete_title: Eliminar 1 archivo | Eliminar %{count} archivos
+    delete_confirm: "¿Seguro que quieres eliminar 1 archivo? Se quitará del comentario o hilo asociado. Esto no se puede deshacer. | ¿Seguro que quieres eliminar %{count} archivos? Se quitarán de los comentarios o hilos asociados. Esto no se puede deshacer."
+    deleted: Se eliminó 1 archivo | Se eliminaron %{count} archivos
+  batch_bookmarks:
+    select_bookmark: Selecciona el marcador
+    remove: Quitar
+    removed: Marcador quitado | Se quitaron %{count} marcadores
+  batch_emails:
+    select_email: Selecciona el correo
+    select_alias: Selecciona el alias de correo
+    block_title: Bloquear 1 remitente de correo | Bloquear %{count} remitentes de correo
+    block_confirm: "¿Bloquear %{count} remitentes? Se ignorarán los futuros correos de estas direcciones."
+    blocked: Remitente de correo bloqueado | %{count} remitentes de correo bloqueados
+    aliases_deleted: 1 alias de correo eliminado | %{count} alias de correo eliminados
+  batch_people:
+    select_person: Selecciona a la persona

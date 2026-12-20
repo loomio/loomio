@@ -3758,3 +3758,38 @@ en:
     added_to_subgroup: 'Added 1 member to %{subgroup} | Added %{count} members to %{subgroup}'
     added_to_subgroup_some_existing: 'Added %{added} to %{subgroup} (%{existing} already members)'
     all_already_in_subgroup: 'All selected members are already in %{subgroup}'
+  batch_requests:
+    select_request: Select membership request
+    page_selected_notice: 'All %{page_count} requests on this page are selected.'
+    select_all_matching: 'Select all %{total} pending requests in %{name}'
+    all_matching_selected_notice: 'All %{count} pending requests in %{name} are selected.'
+    approve_title: 'Approve 1 membership request | Approve %{count} membership requests'
+    approve_confirm: 'Approve 1 membership request and add them to %{group}? | Approve %{count} membership requests and add them to %{group}?'
+    decline_title: 'Decline membership request | Decline %{count} membership requests'
+    decline_help: 'Decline sends your reason to the applicant by email. They can submit a new request. | Decline sends your reason to all %{count} applicants by email. They can submit a new request.'
+    approved: 'Membership request approved | Approved %{count} membership requests'
+    declined: 'Membership request declined | Declined %{count} membership requests'
+    ignored: 'Membership request ignored | Ignored %{count} membership requests'
+  batch_files:
+    select_file: Select file
+    page_selected_notice: 'All %{page_count} files on this page are selected.'
+    select_all_matching: 'Select all %{total} %{scope}'
+    all_matching_selected_notice: 'All %{count} %{scope} are selected.'
+    files_in_group: 'files in %{name}'
+    matching_files_in_group: 'matching files in %{name}'
+    delete_title: 'Delete 1 file | Delete %{count} files'
+    delete_confirm: 'Are you sure you want to delete 1 file? It will be removed from its associated comment or thread. This cannot be undone. | Are you sure you want to delete %{count} files? They will be removed from their associated comments or threads. This cannot be undone.'
+    deleted: 'Deleted 1 file | Deleted %{count} files'
+  batch_bookmarks:
+    select_bookmark: Select bookmark
+    remove: Remove
+    removed: 'Bookmark removed | Removed %{count} bookmarks'
+  batch_emails:
+    select_email: Select email
+    select_alias: Select email alias
+    block_title: 'Block 1 email sender | Block %{count} email senders'
+    block_confirm: 'Block %{count} senders? Future emails from these addresses will be ignored.'
+    blocked: 'Email sender blocked | Blocked %{count} email senders'
+    aliases_deleted: 'Deleted 1 email alias | Deleted %{count} email aliases'
+  batch_people:
+    select_person: Select person

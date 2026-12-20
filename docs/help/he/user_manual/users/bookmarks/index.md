@@ -1,20 +1,20 @@
 ---
 title: סימניות
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: ffd570a15a67b45e
   save-a-bookmark: cf7461244b96010b
-  view-your-bookmarks: 73fc8058fd8e8609
-  remove-a-bookmark: 398141053fd2a57d
+  view-your-bookmarks: e43dbb81ea520437
+  remove-a-bookmark: adee5fce62e1b4f2
 title_source: 96316f0f6404dbe1
 title_generated: 37b18d9b8c7eac6c
 ---
@@ -49,12 +49,12 @@ title_generated: 37b18d9b8c7eac6c
 
 בדף הסימניות, הפריטים שנשמרו לאחרונה מופיעים בראש הרשימה. כל שורה מציגה את סוג הפריט ואת שם מי שיצרו אותו. יש לבחור שורה כדי לחזור לפריט שנשמר בסימניות.
 
-![דף הסימניות המציג מסקנות, הצבעות, סקרים, תגובות ודיונים שמורים עם כפתורי הסרה](bookmarks_page.png)
+![דף הסימניות המציג מסקנות, הצבעות, סקרים, תגובות ודיונים שמורים](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## הסרת סימניה
 
-בדף הסימניות, יש לבחור בכפתור להסרת הסימניה שבקצה השורה. ניתן גם לפתוח את תפריט הפעולות של הפריט שנשמר בסימניות ולבחור **הסר סימניה**.
+בדף הסימניות, יש לבחור בסמל שלצד סימניה אחת או יותר (או להשתמש בכפתור הבחירה שמעל הרשימה) ולבחור **הסרה**. ניתן לבחור **ביטול פעולה** בבאנר האישור כדי לשחזר סימניות שהוסרו. ניתן גם לפתוח את תפריט הפעולות של פריט שנשמר בסימניות ולבחור **הסר סימניה**.
 
 הסרת סימניה משפיעה רק על הרשימה האישית. ניתן לשמור את הפריט שוב בהמשך.
