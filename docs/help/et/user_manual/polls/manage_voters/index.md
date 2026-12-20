@@ -1,39 +1,37 @@
 ---
 sections:
-  introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: b17a019d31f661d9
-  choose-an-audience: 1e834ad50b699686
-  check-your-recipients: a3c7d47cd2674aed
-  invite-guests-or-experts: 8cad53202bef398e
-  send-the-invitations: cba897c1771abe8c
-  engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 17ff9099cc6d4e17
-  remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: 8cd3732f96027e4d
-  view-notification-history: 72cd5a6688cb36d2
-  close-early: e09d92a63b72c516
-  reopen: f80ab5f17351d679
+  introduction: f7d810a69d1f052c
+  invite-people-to-vote-in-a-poll: c559307ed1c2b261
+  choose-an-audience: 85a3ee35d89be524
+  check-your-recipients: 56d5d0f926eaec03
+  invite-guests-or-experts: f494b173ae42aad1
+  remove-people-from-the-poll: d38ccacc0fb87c04
+  remind-people-to-vote: 29d631b9a1237703
+  view-notification-history: 60811e3a8660b052
+  new-members-setting: 26e335af35ddf358
+  manage-voters-after-saving: 13bc32feee4ee9a8
+  adding-voters-before-vs-after-opening: 3d0ee99cd271ccae
+  remind: 2bec876826565be6
 generated:
-  introduction: 511352ddf0749cdc
-  invite-people-to-vote-in-a-poll: d87ad789bcf3fe91
-  choose-an-audience: c60ca156a74d72dc
-  check-your-recipients: a2d70cc6e4ba38e0
-  invite-guests-or-experts: 7df110eb169e0267
-  send-the-invitations: 9e77ceeb32bd16a6
-  engage-people-while-a-poll-is-running: 066415dc7cefad25
-  add-voters-to-the-poll: 021a2a24f8a1a7e9
-  remove-people-from-the-poll: 591429c489188a54
-  remind-people-to-vote: 8b3b184430c6065e
-  view-notification-history: e0caef092a4e67b1
-  close-early: 48fd2b00feb8460c
-  reopen: 152840fdafed2f56
+  introduction: 7059e9e502ef412e
+  invite-people-to-vote-in-a-poll: 4d2ac8cef1f857c7
+  choose-an-audience: 144a4bda9dff832f
+  check-your-recipients: 94b73b07410e1963
+  invite-guests-or-experts: 814c6cb31eda0aa2
+  remove-people-from-the-poll: a6c9eb7ebe693ebf
+  remind-people-to-vote: c0491c57ef2bd7d5
+  view-notification-history: ff50ae8060427b0a
+  new-members-setting: dae4b8ee34f8339d
+  manage-voters-after-saving: 02f1085598f25077
+  adding-voters-before-vs-after-opening: f582e060c64b74d8
+  remind: e1b562c5becfb476
 title: Halda hääletajaid
 title_source: 10858faa0464257e
 title_generated: 0da1f75542a5bda4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -41,16 +39,17 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 
 # Halda hääletajaid
 
-Kasuta valikut **Halda hääletajaid**, et anda inimestele hääl ja kutsuda neid ettepanekus või hääletuses osalema.
+Vali ettepaneku või hääletuse loomisel 2. sammus (**Hääletajad**), kes saavad hääletada, ja ava **Halda hääletajaid** hääletuse juures igal ajal hiljem uuesti, et hääletajaid üle vaadata, inimesi lisada või eemaldada või hääle kaale kohandada.
 
 <!-- translation-section: invite-people-to-vote-in-a-poll -->
 
+<a id="invite-people-to-vote"></a>
 <a id="invite-people-to-vote-in-a-poll"></a>
 <a id="add-voters-to-the-poll"></a>
 
-## Kutsu inimesi hääletama
+## Vali hääletajad
 
-Pärast hääletuse alustamist või ajastamist avaneb **Halda hääletajaid** automaatselt ja on eeltäidetud malli vaikimisi hääletajaskonnaga – sinu grupp (või lõim), selle [volitatud hääletajad](/en/user_manual/groups/delegated_voters) või tühi väli, et saaksid valida kindlad inimesed. Kui sulged akna hääletajaid lisamata, kuvatakse hääletuse juures teade, mis kutsub **Halda hääletajaid** uuesti avama ja hääli andma. Saad selle igal ajal avada ka hääletuse juures, valides **Halda hääletajaid**.
+Hääletuse loomisel on 2. samm (**Hääletajad**) eeltäidetud malli vaikimisi hääletajaskonnaga – sinu grupp (või lõim), selle [volitatud hääletajad](/en/user_manual/groups/delegated_voters) või tühi väli, et saaksid valida kindlad inimesed. Midagi ei salvestata ega saadeta enne 3. sammu (**Avamine ja sulgemine**).
 
 <!-- translation-section: choose-an-audience -->
 
@@ -70,15 +69,15 @@ Soovituste nägemiseks vali tühi väli **Otsi või kutsu hääletajaid**. Need 
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Vali sihtrühm, et kutsuda need inimesed korraga. Näiteks valiku **All Hands Sailing Club** valimine hõlmab kõiki selle grupi liikmeid. Saad valida ka ühendatud jututoa, et postitada kutse sinna — jututuppa postitamine ei lisa selle liikmeid hääletajateks.
+Vali sihtrühm, et need inimesed korraga kaasata. Näiteks valiku **All Hands Sailing Club** valimine hõlmab kõiki selle grupi liikmeid. Saad valida ka ühendatud jututoa, et postitada kutse sinna — jututuppa postitamine ei lisa selle liikmeid hääletajateks.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Kontrolli, kes on kaasatud
 
-Pärast sihtrühma valimist näitab väli selle nime ja kaasatud inimeste arvu. Kontrolli seda arvu enne kutse saatmist.
+Pärast sihtrühma valimist näitab väli selle nime ja kaasatud inimeste arvu. Kontrolli seda arvu enne jätkamist.
 
-Vali sihtrühma nimi, et laiendada see üksikuteks inimesteks. Seejärel saad valida inimese kõrval **×**, et ta sellest kutsest välja jätta. See ei eemalda teda grupist.
+Vali sihtrühma nimi, et laiendada see üksikuteks inimesteks. Seejärel saad valida inimese kõrval **×**, et ta sellest hääletusest välja jätta. See ei eemalda teda grupist.
 
 ![Grupi sihtrühm on laiendatud nimelisteks inimesteks, igaühe kõrval on eemaldamisnupp](proposal_invite_expand.png)
 
@@ -88,49 +87,58 @@ Vali sihtrühma nimi, et laiendada see üksikuteks inimesteks. Seejärel saad va
 
 ### Lisa inimesi nime või e-posti aadressi järgi
 
-Saad ka sisestada inimese nime ja valida ta soovituste hulgast või sisestada e-posti aadressi, et kutsuda keegi uus. Samale kutsele saad lisada mitu inimest.
+Saad ka sisestada inimese nime ja valida ta soovituste hulgast või sisestada e-posti aadressi, et kutsuda keegi uus. Saad lisada mitu inimest korraga.
 
 ![Kutse grupi liikmele ja e-posti teel kutsutud külalisele koos saatmiseks valmis sõnumiga](proposal_invite_guest.png)
 
 Külalised saavad ligipääsu sellele hääletusele. Kui hääletus asub lõimes, saavad nad lugeda ka seda lõime ja selle kommentaare. Kutse ei luba neil lõimes kommenteerida, teistes selle lõime hääletustes hääletada ega näha grupi teisi lõimi.
 
-<!-- translation-section: send-the-invitations -->
+<!-- translation-section: new-members-setting -->
 
-### Saada kutsed
+### Automaatsed hääled uutele liikmetele
 
-Kui valitud on sinu hääletuse enda grupp (või otselõimes selle lõim), on **Anna hääl ka neile, kes liituvad selle grupiga hiljem** (või **selle lõimega hiljem**) vaikimisi märgitud, nii et tulevased liikmed saavad automaatselt hääle. Eemalda märge, kui soovid kindlat hääletajate nimekirja, näiteks kindla kuupäeva seisuga valimisteks. Volitatud hääletajate või üksikute inimeste kutsumisel ei saa uued grupiliikmed automaatselt häält.
+Kui valitud on sinu hääletuse enda grupp (või otselõimes lõim), on **Anna hääl ka neile, kes liituvad selle grupiga hiljem** (või **selle lõimega hiljem**) vaikimisi märgitud, nii et tulevased liikmed saavad automaatselt hääle. Eemalda märge, kui soovid kindlat hääletajate nimekirja, näiteks kindla kuupäevaga valimiste jaoks. Volitatud hääletajate või üksikute inimeste kutsumisel ei saa uued grupi liikmed automaatselt häält.
 
-Lisa sõnum, mis selgitab, mida palud inimestel otsustada, ja vali seejärel **Kutsu**. Jäta ruut **Saada teavitused** märgituks, et kutsutud inimesi teavitada, või eemalda märge, et lisada hääletajad ilma teavitust saatmata – näiteks siis, kui soovid enne hääletajate teavitamist muuta [hääle kaale](/en/user_manual/polls/weighted_voting).
+Hääletuse loomisel vali **Edasi: Avamine ja sulgemine**, et avada hääletamine kohe, ajastada avamisaeg või valida **Salvesta mustandina (ava hiljem)** (näiteks kui soovid enne hääletamise avamist kohandada [hääle kaale](/en/user_manual/polls/weighted_voting)). Vaata [3. samm: Avamine ja sulgemine](../settings/#open-and-close).
 
-Ajastatud hääletuse (sealhulgas ajastatud anonüümse hääletuse) puhul jäta ruut **Teavita hääletajaid, kui hääletus algab** märgituks, et teavitada hääletajaid automaatselt algusajal, või eemalda märge, et alustada hääletust vaikselt, ja vali seejärel **Lisa hääletajaid**.
-
-<!-- translation-section: engage-people-while-a-poll-is-running -->
+<!-- translation-section: manage-voters-after-saving -->
 
 <a id="engage-people-while-a-poll-is-running"></a>
 
-## Pärast inimeste kutsumist
+## Halda hääletajaid salvestatud hääletusel
 
-<!-- translation-section: add-voters-to-the-poll -->
+Vali **Halda hääletajaid** mis tahes mustandi, ajastatud või avatud hääletuse juures, et näha praegust hääletajate nimekirja, lisada või eemaldada hääletajaid või kohandada hääle kaale. Olemasolevad hääletajad kuvatakse nii, et kõige hiljem lisatud inimesed on esimesed; nimekirja filtreerimiseks sisesta nimi väljale **Otsi või kutsu hääletajaid** või kasuta pikemate nimekirjade sirvimiseks leheküljenuppe.
 
-### Lisa veel hääletajaid
+<!-- translation-section: adding-voters-before-vs-after-opening -->
 
-Saad akna **Halda hääletajaid** igal ajal uuesti avada, et inimesi lisada, sealhulgas enne ajastatud hääletuse algust. Kui uutele liikmetele automaatne hääle andmine on lubatud, saad selle siin ka välja lülitada, ja ajastatud hääletuste puhul saad muuta, kas hääletajaid teavitatakse hääletuse algamisel. Aknas kuvatakse ka olemasolevad hääletajad, kõige hiljem lisatud inimesed eespool. Sisesta kellegi leidmiseks nimi või kasuta pikema loendi sirvimiseks leheküljenuppe.
+### Hääletajate lisamine enne hääletamise avamist ja selle ajal
+
+- **Enne hääletamise avamist (mustand või ajastatud):** Inimeste lisamine aknas **Halda hääletajaid** lisab nad vaikselt ilma teavitusi saatmata (**Lisa hääletajaid**). Kui oled valmis hääletajaid teavitama ja hääletamist alustama, kasuta hääletuse juures valikut **Ava hääletamine** või **Avamine ja sulgemine**.
+- **Hääletamise avatud oleku ajal:** Vali inimesed või sihtrühmad, lisa soovi korral sõnum, mis selgitab, mida otsustatakse, ja vali **Kutsu**. Jäta **Saada teavitused** märgituks, et kutsutavaid inimesi teavitada, või eemalda märge, et lisada nad ilma teavituseta.
+
+Kui uute liikmete automaatne hääleõigus on lubatud, saavad lõime administraatorid selle ka aknas **Halda hääletajaid** välja lülitada.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
-### Eemalda inimesi hääletusest
+### Eemalda hääletajaid ja muuda hääle kaale
 
 Vali inimese kõrval prügikasti nupp ja kinnita **Eemalda hääletaja**, et võtta temalt selles hääletuses hääl ära. Näiteks saab juhatuse hääletuse looja end eemaldada, kui tal ei ole hääleõigust.
 
 ![Aken Halda hääletajaid olemasolevate hääletajatega, kus ühe hääletaja prügikasti nupp on esile tõstetud](proposal_invite_remove.png)
 
-Anonüümsest hääletusest ei saa inimesi eemaldada. [Hääle kaaluga](/en/user_manual/polls/weighted_voting) hääletustes saavad lõime administraatorid siin ka kaale üle vaadata ja muuta.
+Pärast hääletamise avamist ei saa anonüümsest hääletusest hääletajaid eemaldada.
+
+[Kaalutud hääletamisega](/en/user_manual/polls/weighted_voting) hääletustes saavad lõime administraatorid valida selle muutmiseks mis tahes hääletaja nime kõrval oleva kaalu või valida **Määra kõigi hääle kaalud**, et kõigi kaal lähtestada. Anonüümsetes kaalutud hääletustes saab hääle kaale muuta ainult enne hääletamise avamist.
 
 <!-- translation-section: remind-people-to-vote -->
 
+## Tuleta hääletajatele meelde ja kontrolli ajalugu
+
+<!-- translation-section: remind -->
+
 ### Tuleta inimestele hääletamist meelde
 
-Vali hääletusel **Tuleta meelde**, vali saajad (näiteks **Inimesed, kes pole hääletanud**), lisa sõnum ja vali saatmiseks **Tuleta meelde**.
+Vali avatud hääletusel **Tuleta meelde**, vali saajad (näiteks **Inimesed, kes pole hääletanud**), lisa sõnum ja vali saatmiseks **Tuleta meelde**.
 
 Et tuletada hääletajatele meelde mitut avatud hääletust korraga, ava vahekaart **Hääletused**, vali hääletuste ikoonid nende hääletuste juures, mida soovid kaasata, ja vali **Tuleta meelde**. Saad meelde tuletada inimestele, kes ei ole hääletanud, või kõigile hääletama kutsututele; kui mõni valitud hääletus on anonüümne, saab meeldetuletusi saata ainult kõigile hääletama kutsututele.
 
@@ -144,14 +152,7 @@ Ava hääletuse kolme punktiga menüü (**⋯**) ja vali **Teavituste ajalugu**,
 
 ![Teavituste ajalugu, mis näitab hääletuse kutse saajaid](../settings/proposal_notification_history.png)
 
-<!-- translation-section: close-early -->
+<a id="close-early"></a>
+<a id="reopen"></a>
 
-### Sulge ennetähtaegselt
-
-Vali **Sulge ennetähtaegselt**, kui kõik on hääletanud või hääletust ei ole enam vaja avatuna hoida.
-
-<!-- translation-section: reopen -->
-
-### Ava uuesti
-
-Vali suletud hääletusel **Ava uuesti** ning määra uus lõppkuupäev ja -kellaaeg. Hääletusi, mis peidavad tulemused kuni hääletamise sulgemiseni, sealhulgas anonüümseid hääletusi, ei saa uuesti avada; saad nende sulgemisaega pikendada, kuni need on veel avatud.
+Hääletuse avamiseks, ümber ajastamiseks, ennetähtaegseks sulgemiseks või uuesti avamiseks vaata [Hääletuse haldamine](../settings/#open-reschedule-close-or-reopen).

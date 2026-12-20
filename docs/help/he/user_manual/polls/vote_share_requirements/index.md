@@ -1,22 +1,22 @@
 ---
 title: דרישות לשיעור הקולות
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 46cb02cc1006aca8
   eligible-voters-and-votes-cast: 134d102f78ae9d6d
   different-vote-share-requirements: a9de0573ab47025d
   detailed-example: 10199eea8d1ffe22
-  exclude-from-votes-cast: f333293a4be65a44
+  exclude-from-votes-cast: 82a3a8fdcb5a3690
 title_source: a654891ca817844e
 title_generated: a35103867891200c
 ---
@@ -49,7 +49,7 @@ title_generated: a35103867891200c
 
 ## החרגת אפשרות מהקולות שהושלכו
 
-יש לסמן **לא לכלול בקולות שניתנו** באפשרות תשובה — לרוב **נמנע** — כאשר הכללים סופרים הימנעויות לצורך השתתפות ומניין, אך אינם כוללים אותן בחישוב אחוז הקולות שהושלכו.
+יש לסמן **ספירה למניין בלבד** באפשרות **נמנע** כאשר הכללים סופרים הימנעויות לצורך השתתפות ומניין, מבלי לדלל את אחוז הקולות שהושלכו עבור אפשרויות אחרות.
 
 לדוגמה, בהצעה עם האפשרויות **כן**, **לא** ו**נמנע**, החרגת **נמנע** מהקולות שהושלכו והגדרת **כן** ל**יותר מ-50% מקולות שהושלכו** משמעותן שההצעה מתקבלת בכל מקרה שבו יותר אנשים מצביעים **כן** מאשר **לא**, ללא תלות במספר הבוחרים ב**נמנע**. כל מי שמצביעים **נמנע** עדיין נספרים לצורך השתתפות ומניין.
 

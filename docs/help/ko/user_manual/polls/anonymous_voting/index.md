@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 1b6cb7fbf82cd8d9
-  how-anonymous-voting-protects-voters: 65baa8ac38f8d26a
+  how-anonymous-voting-protects-voters: 2ae9f474bf37d016
   while-voting-is-open: aad1bf7309c962b0
   votes-cannot-be-changed: 4e735f220657e877
   why-anonymous-votes-do-not-have-reasons: 4ab5dbde015fef23
-  results-and-exports: 7054c43b567cb82e
-  participation-verification: 1a9e3484c80baa76
+  results-and-exports: ffc2a5ac69b67fe0
+  participation-verification: 9014b34c7ba6f8ea
   reminders: eb4b0576d62ead45
   what-coordinators-and-administrators-can-see: 3ea357f846329b0b
   limits-of-anonymous-voting: 7006765e8d56e155
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 3e2363e2c990f607
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 
 이러한 분리는 표를 저장할 때 적용됩니다. 화면에서 이름을 숨기는 것에만 의존하지 않습니다.
 
-![투표를 만들 때 추가 설정에 있는 익명 투표 설정](anonymous_setting.png)
+![투표를 만들 때의 익명 투표 설정](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 
 Loomio는 표의 ID, 제출 순서, 제출 시각을 공개하지 않습니다. 투표 내보내기에는 표마다 개별 행을 제공하는 대신 집계 결과만 포함합니다. 유일한 예외는 마감된 단기이양식 선거로, 재집계를 위해 BLT 형식으로 내보낼 수 있습니다. BLT 내보내기에는 후보자 선호 순위가 나열되며, 여러 표의 순위가 같으면 하나로 묶습니다. 투표자의 신원이나 표의 메타데이터는 포함되지 않습니다.
 
-익명 투표에서 [가중 투표](/en/user_manual/polls/weighted_voting)도 함께 사용하면, Loomio는 투표 자격이 있는 투표자가 추가될 때 각 투표자의 가중치를 기록하고 투표가 시작되면 가중치를 고정합니다. 개별 표를 저장하는 대신 각 제출 내용은 각 선택지의 가중 합계에 바로 더해집니다. 투표가 마감되면 결과에는 선택지별 투표자 수 없이 가중 합계만 표시됩니다.
+익명 투표에서 [가중 투표](/en/user_manual/polls/weighted_voting)도 함께 사용하면 투표가 시작되기 전에 **투표자 관리**에서 투표자를 추가하거나 개별 가중치를 조정하거나 투표자를 삭제할 수 있습니다. 투표가 시작되면 가중치는 영구적으로 고정되며, 각 제출 내용은 개별 표로 저장되지 않고 각 선택지의 가중 합계에 바로 더해집니다. 투표가 마감되면 결과에는 선택지별 투표자 수 없이 가중 합계만 표시됩니다.
 
 익명 투표는 마감 후 다시 열 수 없습니다.
 
@@ -134,7 +134,7 @@ Loomio는 표의 ID, 제출 순서, 제출 시각을 공개하지 않습니다. 
 
 결과를 볼 수 있는 모든 사람이 누가 투표했는지도 확인할 수 있으므로, 결과가 한쪽으로만 나오면 각 사람이 어떻게 투표했는지 드러날 수 있습니다. 예를 들어 모든 표가 동의라면 투표한 모든 사람이 동의한 것입니다.
 
-관리자는 투표가 진행 중인 동안 투표 자격이 있는 사람을 추가할 수 있습니다. 다른 사람이 이미 투표한 후에도 추가할 수 있습니다. 익명 투표에서 기존 투표자를 삭제할 수는 없습니다.
+관리자는 투표가 시작되기 전이나 진행 중인 동안 투표 자격이 있는 사람을 추가할 수 있습니다. 다른 사람이 이미 투표한 후에도 추가할 수 있습니다. 익명 투표에서 투표자를 삭제할 수 있는 것은 투표가 시작되기 전뿐입니다.
 
 <!-- translation-section: reminders -->
 

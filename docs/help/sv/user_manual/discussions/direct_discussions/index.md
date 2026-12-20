@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 4f8712bfb32b91fd
+  introduction: d259802f6cbf1e13
   contacting-someone-via-a-direct-discussion: 46873d1892f482ba
 title: Direkta trådar
 title_source: 565588ff02b16f9f
 title_generated: 1955c813c6132b89
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Direkta trådar har samma kommentarer, omröstningar och formateringsverktyg som
 
 ![Ett formulär för direkt tråd med Ryan Tane i fältet Bjud in och utan gruppväljare](direct-discussion-example.png)
 
-För att starta en fristående direkt omröstning öppnar du **Omröstningar** under **Direkt** och väljer **Ny direkt omröstning**. En direkt omröstning är bara synlig för de personer du bjuder in. När du har skapat den använder du [Hantera väljare](/en/user_manual/polls/manage_voters) för att bjuda in personer eller e-postadresser.
+För att starta en fristående direkt omröstning öppnar du **Omröstningar** under **Direkt** och väljer **Ny direkt omröstning**. En direkt omröstning är bara synlig för de personer du bjuder in. Lägg till personer eller e-postadresser i steg 2 (**Väljare**) när du skapar omröstningen, eller öppna [Hantera väljare](/en/user_manual/polls/manage_voters) efteråt.
 
 ![Direkt i sidopanelen som visar direkta trådar](direct-discussion-sidebar.png)
 

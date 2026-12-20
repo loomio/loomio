@@ -512,6 +512,7 @@ lv:
       templates_cannot_close: Veidnes nevar slēgt
       opening_at_before_closing_at: Sākuma datumam jābūt pirms beigu datuma
       poll_options_dont_match: Kļūda Loomio neļāva saglabāt tavu balsi. Mēs strādājam pie tās novēršanas. Lūdzu, pārlādē lapu un mēģini vēlreiz.
+      must_have_voters: Pirms atvēršanas jābūt vismaz vienam balsotājam
     export:
       title: Nosaukums
       author: Autors

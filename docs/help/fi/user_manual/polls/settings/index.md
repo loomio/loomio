@@ -1,56 +1,62 @@
 ---
 title: Asetukset
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: 4dfc411e9ec40783
-  setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: a5eba2fc53c4cfff
-  add-content: 6811509f271e7050
-  voting-options: b47ac1f6083b1a21
-  edit-voting-options: 62c5302c9244cb78
-  opening-time: fb9825029ffac66d
-  more-settings: '09680b2824446948'
-  reminder: 673e6181f026afe0
-  anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 7a344a90df78511e
-  hide-results: a59502626d4b75c6
-  managing-polls: 44d457c956ea2ae5
-  edit-poll: d544d21f39ce060f
+  introduction: 00ff0845f0f8f6fd
+  add-content: e3c7c62bb0425b9d
+  voting-options: 21a5a182cf6ae979
+  edit-voting-options: a72bf7042ff1898c
+  reminder: be3d4e7f9c1e3e29
+  anonymous-voting: e95c834d072182a3
+  vote-reason: b5e9bad6c0539705
+  hide-results: 70edb487a1a04223
+  managing-polls: ba0aa9f0f1421ef5
+  edit-poll: c3ad4afdb94744ec
   notification-history: d74b1b46e1d493c9
-  export-poll: d94d6cba846d9b25
+  export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
-  delete: 6c23f5be74bf5b7f
+  delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: ed1f0dd8bef42c67
-  editing-settings-before-voting-opens: a3e52c6542c3eb4c
+  editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
+  step-1-details: a787b535329cc1a7
+  poll-settings: 232775bd14deff83
+  weighted-voting: e58747a73ac730f0
+  quorum: 4a03e782f0049b22
+  shuffle-options: d43937b617719c18
+  step-2-voters: e1c3e376538b6d84
+  step-3-open-and-close: bb510df97abc8cc7
+  open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 40a56c2363ccd2fd
-  setting-up-a-proposal-or-poll: e63f3d4fd70d0824
-  proposal-and-poll-templates: dc223a36169dce71
-  add-content: dcb13bca5f8e9b1d
+  introduction: cbe3a2025f33c48e
+  add-content: be4987337d7f8bd0
   voting-options: f573f9fd8501a46b
-  edit-voting-options: 0a557f2a9874c401
-  opening-time: 99410ba837f5d1e4
-  more-settings: 640f3bb7480618e4
-  reminder: 2cdbf6c2fbe3c73d
-  anonymous-voting: 4a03003598003318
-  vote-reason: 8b88869c37aec3e4
-  hide-results: dab89aac4845a89d
-  managing-polls: cdbb0564d79755bb
-  edit-poll: 255183fe4fffac9b
+  edit-voting-options: b1f58bdf01b72c19
+  reminder: 1eef60e69a5286b6
+  anonymous-voting: 1ed7f8239a8bbd3d
+  vote-reason: f7eac08ac67fe164
+  hide-results: bf0a63f17f040b47
+  managing-polls: 62c4c72682b9e292
+  edit-poll: 6226833855e48aeb
   notification-history: b53d3467d725bda5
-  export-poll: ab6467c087018c13
+  export-poll: 3d6a5143372ec86a
   print: 39508057cef9c5ac
-  delete: 40b3b6e1b06df1f9
+  delete: 434283a720e58fd2
   save-bookmark: a8a3baefd1aba243
   save-as-template: 01e65d30084f242c
-  who-can-vote: 13226c240ded52ca
-  editing-settings-before-voting-opens: 4c6519696dc3dc8d
+  editing-settings-before-voting-opens: fc97488e7998dd4c
+  step-1-details: d4adb86c213c693c
+  poll-settings: 6cd3b6a2452e6591
+  weighted-voting: 5e8470605074422a
+  quorum: a9c05f288b3ad1b3
+  shuffle-options: 2c96b9e89bc64a27
+  step-2-voters: 6c18ce738be6f95d
+  step-3-open-and-close: 9de5f64088ed9a46
+  open-change-closing-time-close-and-reopen: e6d35eaf6ec360e1
 title_source: 74a883a037bc227f
 title_generated: 8af481aba70ae8df
 ---
@@ -59,19 +65,17 @@ title_generated: 8af481aba70ae8df
 
 # Ehdotusten ja kyselyjen asetukset
 
-Määritä, miten ehdotus tai kysely toimii, ketkä voivat äänestää ja miten tulokset näytetään. Useimmat asetukset ovat käytettävissä, kun luot kyselyn tai muokkaat sitä.
+Ehdotuksen tai kyselyn luominen etenee kolmessa vaiheessa: **1. Tiedot**, **2. Äänestäjät** ja **3. Avaa ja sulje**. Mitään ei tallenneta tai lähetetä ennen kuin suoritat vaiheen 3 loppuun, joten voit liikkua vapaasti edestakaisin äänestystä määrittäessäsi.
 
-<!-- translation-section: setting-up-a-proposal-or-poll -->
+Kun kysely on tallennettu, ketjun ylläpitäjät voivat avata sen tiedot uudelleen, hallita äänestäjiä tai muuttaa sen avautumis- ja sulkeutumisaikataulua kyselykortista.
 
-## Ehdotuksen tai kyselyn määrittäminen
+<!-- translation-section: step-1-details -->
 
-<!-- translation-section: proposal-and-poll-templates -->
+## Vaihe 1: Tiedot
 
-### Ehdotus- ja kyselymallit
+Aloita valitsemalla ehdotus- tai kyselymalli ja tarkista sitten sen otsikko, tiedot, äänestysvaihtoehdot ja kyselyn määritykset.
 
-Valitse ehdotus- tai kyselymalli, jota haluat käyttää.
-
-![Ehdotuslomake otsikosta ja tiedoista äänestysvaihtoehtoihin, kestoon ja supistettuun Lisää asetuksia -paneeliin](proposal_new.png)
+![Ehdotuslomake otsikosta ja tiedoista äänestysvaihtoehtoihin ja määrityksiin](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -79,7 +83,7 @@ Valitse ehdotus- tai kyselymalli, jota haluat käyttää.
 
 ### Otsikko ja tiedot
 
-- **Ryhmä:** Tarkista, että ehdotuksellesi tai kyselyllesi on valittu oikea ryhmä.
+- **Ryhmä:** Tarkista, että oikea ryhmä on valittuna, kun luot itsenäisen kyselyn.
 - **Otsikko:** Anna ehdotuksellesi tai kyselyllesi lyhyt, selkeä otsikko.
 - **Tiedot:** Selitä, mistä pyydät ihmisiä päättämään ja mitä tapahtuu, jos ehdotus hyväksytään.
 
@@ -106,41 +110,44 @@ Valitse äänestysvaihtoehdon vieressä oleva kynäkuvake muokataksesi vaihtoeht
 - **Kuvake:** Vaihtoehdon kuvake, esimerkiksi peukalo ylös, peukalo alas, Pidättäydyn tai Veto.
 - **Merkitys:** Lause, joka selittää, mitä tämän vaihtoehdon valitseminen tarkoittaa.
 - **Perustelukysymys:** Kysymys, joka kannustaa äänestäjiä perustelemaan valintansa.
-- **Ääniosuusvaatimus** ja **Jätä pois annetuista äänistä:** Saatavilla ehdotuksissa hyväksymis- tai hylkäämisrajojen asettamiseen tai vaihtoehdon, kuten **Pidättäydyn**, jättämiseen pois annetuista äänistä. Katso [Ääniosuusvaatimukset](/en/user_manual/polls/vote_share_requirements/).
+- **Ääniosuusvaatimus** ja **Laske vain päätösvaltaisuuteen:** Saatavilla ehdotuksissa hyväksymis- tai hylkäämisrajojen asettamiseen tai sen määrittämiseen, että vaihtoehto, kuten **Pidättäydyn**, lasketaan mukaan päätösvaltaisuuteen laimentamatta muiden vaihtoehtojen prosenttiosuuksia. Katso [Ääniosuusvaatimukset](/en/user_manual/polls/vote_share_requirements/).
 
 ![Muokkaa äänestysvaihtoehtoa -valintaikkuna, jossa näkyvät Vaihtoehdon nimi, Kuvake, Merkitys ja Perustelukysymys](proposal_edit_option.png)
 
-<!-- translation-section: opening-time -->
+<!-- translation-section: poll-settings -->
 
-### Kesto
+### Kyselyn määritykset
 
-Oletuksena äänestys alkaa heti, kun aloitat kyselyn. Jos haluat ajastaa sen alkamaan myöhemmin, poista valinta kohdasta **Äänestys alkaa heti** ja valitse alkamispäivä ja kellonaika.
+Määritä suoraan vaiheen 1 äänestysvaihtoehtojen alapuolella, miten äänet tallennetaan, lasketaan ja näytetään.
 
-Ajastamalla voit varata aikaa keskustelulle ennen äänestyksen alkamista tai valmistella kyselyt ja lisätä äänestäjät etukäteen. Ihmiset näkevät ajastetun kyselyn ennen sen avautumista, mutta voivat äänestää vasta alkamisajankohdasta lähtien. Voit valita kohdassa [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters), ilmoitetaanko äänestäjille äänestyksen alkaessa.
+![Kyselyn määritykset, joissa näkyvät anonyymi äänestys, painotettu äänestys, päätösvaltaisuus, muistutukset, tulosten näkyvyys ja äänten perustelut](settings_advanced.png)
 
-Jos haluat avata ajastetun kyselyn etuajassa, valitse **Muokkaa kyselyä**, valitse **Äänestys alkaa heti** ja tallenna.
+<!-- translation-section: anonymous-voting -->
 
-- **Sulkemispäivä ja kellonaika:** Valitse, milloin äänestys sulkeutuu. Varaa ihmisille riittävästi aikaa äänestää. Voit esimerkiksi ajastaa kyselyn sulkeutumaan ennen kokousta tai välttää viikonloppuja, jotta muistutukset saapuvat sopivaan aikaan. Voit sulkea kyselyn etuajassa tai siirtää sulkemisaikaa myöhemmäksi kyselyn ollessa avoinna.
+#### Anonyymi äänestys
 
-<!-- translation-section: who-can-vote -->
+Kun tämä asetus on käytössä, Loomio tallentaa äänet erilleen äänestäjien henkilöllisyystiedoista. Tulokset pysyvät piilossa äänestyksen sulkeutumiseen asti, eivätkä äänestäjät voi lisätä äänten perusteluja, tarkastella antamaansa ääntä tai muuttaa sitä.
 
-### Kuka voi äänestää?
+Katso sivulta [Anonyymi äänestys](/en/user_manual/polls/anonymous_voting), miten henkilöllisyystiedot erotetaan äänistä, mitä tietoja säilytetään ja mitkä ovat suojauksen rajat.
 
-Kun aloitat tai ajastat kyselyn, **Hallitse äänestäjiä** avautuu automaattisesti, jotta voit jakaa äänet ja halutessasi ilmoittaa äänestäjille. Vastaanottajakenttä on esitäytetty mallin oletusäänestäjäkunnalla – **Kaikki ryhmässä** (tai **Kaikki ketjussa** suorassa ketjussa), **Edustajat** tai tyhjänä asetukselle **Vain valitut henkilöt**.
+> [!WARNING]
+> Kun äänestys on alkanut, et voi ottaa anonyymiä äänestystä käyttöön tai poistaa sitä käytöstä. Et voi avata anonyymiä kyselyä uudelleen sen sulkeuduttua.
 
-Voit muuttaa sitä, ketkä saavat äänen, ennen heidän kutsumistaan, valita saavatko uudet ryhmän tai ketjun jäsenet automaattisesti äänen kutsuessasi oman ryhmäsi tai ketjusi, sekä lisätä tai poistaa äänestäjiä myöhemmin. Katso [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters).
+<!-- translation-section: weighted-voting -->
 
-<!-- translation-section: more-settings -->
+#### Painotettu äänestys
 
-## Lisää asetuksia
+Ota käyttöön **Käytä painotettua äänestystä**, jos haluat antaa äänestäjille eri äänipainot. Tuloksissa näkyvät sekä tavalliset että painotetut kokonaismäärät (tai vain painotetut kokonaismäärät, kun asetus yhdistetään anonyymiin äänestykseen). Katso [Painotettu äänestys](/en/user_manual/polls/weighted_voting/).
 
-Avaa **Lisää asetuksia** määrittääksesi muistutukset, anonyymin äänestyksen, äänten perustelut, tulosten näkyvyyden, [päätösvaltaisuuden](/en/user_manual/polls/quorum/), [painotetun äänestyksen](/en/user_manual/polls/weighted_voting/) ja asetuksen **Näytä vaihtoehdot satunnaisessa järjestyksessä** (käytettävissä Valinta-, Pisteytys-, Pistejako- ja Järjestys-kyselyissä vähentämään vaihtoehtojen järjestyksen vaikutusta ääniin).
+<!-- translation-section: quorum -->
 
-![Laajennettu Lisää asetuksia -paneeli, jossa näkyvät muistutukset, anonyymi äänestys, äänten perustelut, tulosten näkyvyys, päätösvaltaisuus ja painotettu äänestys](settings_advanced.png)
+#### Päätösvaltaisuus
+
+Aseta äänioikeutettujen äänestäjien (tai äänioikeutetun äänipainon) vähimmäisprosenttiosuus, jonka on osallistuttava, jotta tulos on pätevä. Jätä kenttä tyhjäksi, jos et tarvitse päätösvaltaisuutta. Katso [Päätösvaltaisuus](/en/user_manual/polls/quorum/).
 
 <!-- translation-section: reminder -->
 
-### Muistutus
+#### Muistutus
 
 Lähetä ”Sulkeutuu pian” -ilmoitus 24 tuntia ennen kyselyn sulkeutumista kannustaaksesi osallistumaan tai antaaksesi ihmisille mahdollisuuden tarkistaa oman äänensä.
 
@@ -153,20 +160,25 @@ Vaihtoehdot:
 
 Vähintään 24 tuntia kestävässä anonyymissä kyselyssä Loomio muistuttaa viimeisten 24 tunnin aikana automaattisesti äänioikeutettuja ihmisiä, jotka eivät ole vielä äänestäneet. Tätä muistutusta ei voi muuttaa kyselyn asetuksissa.
 
-<!-- translation-section: anonymous-voting -->
+<!-- translation-section: hide-results -->
 
-### Anonyymi äänestys
+#### Piilota tulokset
 
-Kun tämä asetus on käytössä, Loomio tallentaa äänet erilleen äänestäjien henkilöllisyystiedoista. Tulokset pysyvät piilossa äänestyksen sulkeutumiseen asti, eivätkä äänestäjät voi lisätä äänten perusteluja, tarkastella antamaansa ääntä tai muuttaa sitä.
+Piilota kyselyn tulokset, jotta ihmiset voivat äänestää näkemättä, miten muut ovat äänestäneet:
 
-Katso sivulta [Anonyymi äänestys](/en/user_manual/polls/anonymous_voting), miten henkilöllisyystiedot erotetaan äänistä, mitä tietoja säilytetään ja mitkä ovat suojauksen rajat.
+- **Älä piilota tuloksia:** Äänet ja perustelut tulevat näkyviin sitä mukaa, kun ihmiset äänestävät.
+- **Äänen antamiseen asti:** Ihmiset näkevät äänivalinnat ja äänten perustelut annettuaan oman äänensä.
+- **Äänestyksen sulkeutumiseen asti:** Tulokset, vastaukset ääniin ja maininnat äänten perusteluissa pysyvät piilossa kyselyn sulkeutumiseen asti. Voit siirtää sulkemisaikaa myöhemmäksi kyselyn ollessa avoinna, mutta et voi avata kyselyä uudelleen sen sulkeuduttua.
 
-> [!WARNING]
-> Kun äänestys on alkanut, et voi ottaa anonyymiä äänestystä käyttöön tai poistaa sitä käytöstä. Et voi avata anonyymiä kyselyä uudelleen sen sulkeuduttua.
+<!-- translation-section: shuffle-options -->
+
+#### Sekoita vaihtoehdot
+
+Valitse **Näytä vaihtoehdot satunnaisessa järjestyksessä** (käytettävissä Valinta-, Pisteytys-, Pistejako-, Järjestys- ja STV-kyselyissä) vähentääksesi järjestyksestä johtuvaa vinoumaa.
 
 <!-- translation-section: vote-reason -->
 
-### Äänen perustelu
+#### Äänen perustelu
 
 Pyydä äänestäjiä perustelemaan, miksi he äänestivät valitsemallaan tavalla. Käytettävissä olevat vaihtoehdot riippuvat mallista:
 
@@ -180,26 +192,55 @@ Ehdolliset valinnat määräytyvät äänestyskuvakkeen, eivät vaihtoehdon nime
 
 **Rajoita perustelu enintään 500 merkkiin:** Oletusarvoisesti valittuna, jotta äänten perustelut pysyvät tiiviinä. Poista valinta, jos haluat sallia pidemmät perustelut.
 
-<!-- translation-section: hide-results -->
+Kun tiedot ja määritykset ovat valmiit, valitse **Seuraava: Äänestäjät**.
 
-### Piilota tulokset
+<!-- translation-section: step-2-voters -->
 
-Piilota kyselyn tulokset, jotta ihmiset voivat äänestää näkemättä, miten muut ovat äänestäneet:
+<a id="who-can-vote"></a>
 
-- **Äänen antamiseen asti:** Ihmiset näkevät äänivalinnat ja äänten perustelut annettuaan oman äänensä.
-- **Äänestyksen sulkeutumiseen asti:** Tulokset, vastaukset ääniin ja maininnat äänten perusteluissa pysyvät piilossa kyselyn sulkeutumiseen asti. Voit siirtää sulkemisaikaa myöhemmäksi kyselyn ollessa avoinna, mutta et voi avata kyselyä uudelleen sen sulkeuduttua.
+## Vaihe 2: Äänestäjät
+
+Valitse, ketkä saavat äänen. **Etsi tai kutsu äänestäjiä** -kenttä on esitäytetty mallin oletusyleisöllä: **Kaikki ryhmässä** (tai **Kaikki ketjussa** suorassa ketjussa), **Edustajat** tai tyhjänä vaihtoehtoa **Vain valitut henkilöt** varten.
+
+Voit muokata kohderyhmiä, avata ryhmän poistaaksesi yksittäisiä henkilöitä tai lisätä henkilöitä nimen tai sähköpostiosoitteen perusteella. Kun kyselyn oma ryhmä tai ketju on valittuna, **Anna ääni myös tähän ryhmään myöhemmin liittyville** (tai **tähän ketjuun myöhemmin liittyville**) on oletuksena valittuna; poista valinta, jos haluat kiinteän äänestäjäluettelon.
+
+Katso [Äänestäjien hallinta](/en/user_manual/polls/manage_voters) saadaksesi tarkemmat tiedot kohderyhmien valitsemisesta, vieraiden kutsumisesta ja yksittäisten äänipainojen säätämisestä.
+
+Valitse **Seuraava: Avaa ja sulje**, kun olet valmis asettamaan ajankohdat ja ilmoitukset.
+
+<!-- translation-section: step-3-open-and-close -->
+
+<a id="open-and-close"></a>
+<a id="duration"></a>
+
+## Vaihe 3: Avaa ja sulje
+
+Päätä, milloin äänestys avautuu, milloin se sulkeutuu ja ilmoitetaanko äänestäjille.
+
+![Avaa ja sulje -valintaikkuna, jossa näkyvät avausvaihtoehdot, sulkemispäivä ja -aika sekä ilmoitusasetukset](proposal_open_and_close.png)
+
+- **Milloin äänestys avautuu?**
+  - **Avaa äänestys nyt:** Tallentaa kyselyn ja avaa äänestyksen heti.
+  - **Ajasta avautumisaika:** Tallentaa kyselyn ja avaa äänestyksen automaattisesti valitsemanasi päivänä ja kellonaikana. Jätä **Ilmoita äänestäjille äänestyksen alkamisesta** valituksi, jotta heille ilmoitetaan automaattisesti avautuessa, tai poista valinta avataksesi äänestyksen ilman ilmoitusta.
+  - **Tallenna luonnoksena (avaa myöhemmin):** Tallentaa kyselyn avaamattomana ilman asetettua avautumisaikaa. Käytä tätä, kun haluat työstää tietoja yhdessä, kutsua äänestäjiä vähitellen tai säätää mukautettuja äänipainoja ennen äänestyksen alkamista.
+- **Milloin äänestys sulkeutuu?** Esitäytetty mallin oletuskeston mukaan ja näytetty omalla aikavyöhykkeelläsi. Varaa ihmisille riittävästi aikaa äänestää – esimerkiksi sulkemalla kysely ennen kokousta tai välttämällä viikonloppuja, jotta muistutukset saapuvat hyödylliseen aikaan.
+- **Lähetä ilmoituksia:** Kun avaat äänestyksen nyt, jätä **Lähetä ilmoituksia** valituksi ilmoittaaksesi valitsemillesi äänestäjille, ja lisää halutessasi lyhyt viesti, joka selittää, mistä päätetään. Poista valinta, jos haluat avata äänestyksen lähettämättä ilmoituksia.
+
+Kyselyssä on oltava vähintään yksi äänestäjä ja tulevaisuudessa oleva sulkemisaika ennen kuin äänestys voidaan avata.
 
 <!-- translation-section: editing-settings-before-voting-opens -->
 
-### Asetusten muokkaaminen ennen äänestyksen alkamista
+### Ennen äänestyksen alkamista
 
-Ennen äänestyksen alkamista kuka tahansa, jolla on oikeus muokata kyselyä, voi muuttaa sen tietoja ja asetuksia, kuten anonyymiä äänestystä ja tulosten näkyvyyttä. Kun äänestys alkaa, anonyymiyttä ei voi enää muuttaa eikä äänestyksen päättymiseen asti piilotettuja tuloksia voi näyttää etuajassa.
+Ihmiset, jotka voivat lukea ketjua, näkevät luonnos- tai ajastetun kyselyn, mutta he eivät voi äänestää ennen kuin äänestys avautuu. Ennen äänestyksen alkamista kuka tahansa, jolla on oikeus muokata kyselyä, voi edelleen muuttaa sen tietoja, vaihtoehtoja ja asetuksia – mukaan lukien anonyymiä äänestystä ja tulosten näkyvyyttä – ja ketjun ylläpitäjät voivat lisätä tai poistaa äänestäjiä sekä muokata yksittäisiä äänipainoja kohdassa [Äänestäjien hallinta](/en/user_manual/polls/manage_voters).
+
+Kun äänestys avautuu, anonyymi äänestys lukitaan, sulkemiseen asti piilotettuja tuloksia ei voi näyttää etuajassa, ja anonyymeissä kyselyissä äänestäjien poistaminen ja äänipainot lukitaan pysyvästi.
 
 <!-- translation-section: managing-polls -->
 
-## Kyselyjen hallinta
+## Kyselyn hallinta
 
-Avaa kyselyn oikeassa alakulmassa oleva kolmen pisteen valikko.
+Käytä kyselykortin toimintopainikkeita tai avaa sen oikeassa alakulmassa oleva kolmen pisteen valikko (**⋯**).
 
 ![Kyselykortti, jonka kolmen pisteen hallintavalikko on avoinna](proposal_edit.png)
 
@@ -207,7 +248,19 @@ Avaa kyselyn oikeassa alakulmassa oleva kolmen pisteen valikko.
 
 ### Muokkaa kyselyä
 
-Valitse **Muokkaa kyselyä**, kun haluat muuttaa kyselyn sisältöä tai asetuksia.
+Valitse **Muokkaa** (luonnoskyselyjen toimintopalkista tai kolmen pisteen valikosta) muuttaaksesi kyselyn otsikkoa, tietoja, vaihtoehtoja tai asetuksia.
+
+<!-- translation-section: open-change-closing-time-close-and-reopen -->
+
+<a id="close-early"></a>
+<a id="reopen"></a>
+
+### Avaa, ajasta uudelleen, sulje tai avaa uudelleen
+
+- **Avaa äänestys / Avaa ja sulje:** Luonnos- tai ajastetussa kyselyssä voit avata äänestyksen heti, ajastaa avautumisajan tai muuttaa sulkemisaikaa ja avausilmoituksia.
+- **Muuta sulkemisaikaa:** Avoimessa kyselyssä voit pidentää tai aikaistaa sulkemispäivää ja -aikaa.
+- **Sulje etuajassa:** Lopeta äänestys heti, kun kaikki ovat äänestäneet tai kyselyn ei enää tarvitse pysyä avoinna.
+- **Avaa uudelleen:** Suljetussa kyselyssä voit asettaa uuden sulkemispäivän ja -ajan salliaksesi äänestämisen uudelleen. Kyselyjä, joissa tulokset ovat piilossa äänestyksen sulkeutumiseen asti, mukaan lukien anonyymit kyselyt, ei voi avata uudelleen; voit pidentää niiden sulkemisaikaa niiden ollessa vielä avoinna.
 
 <!-- translation-section: save-as-template -->
 
@@ -227,9 +280,9 @@ Ryhmän ylläpitäjät voivat tallentaa malleja. Myös jäsenet voivat tallentaa
 
 <!-- translation-section: export-poll -->
 
-### Vie kysely
+### Vie tulokset
 
-Valitse **Viedä**, kun haluat ladata kyselyn tilan ja tulokset taulukkotiedostona (.csv) analysointia tai arkistointia varten.
+Valitse **Vie tulokset (XLSX)** tai **Vie tulokset (CSV)** ladataksesi kyselyn tilan ja tulokset taulukkotiedostona analysointia tai arkistointia varten. Suljetut STV-vaalit voidaan viedä myös BLT-muodossa uudelleenlaskentaa varten.
 
 <!-- translation-section: print -->
 
@@ -243,7 +296,7 @@ Avaa ketjun kolmen pisteen valikko ja valitse **Tulosta**, niin keskustelusta ja
 
 ### Poista
 
-Valitse **Poistaa** ja vahvista, että haluat poistaa kyselyn pysyvästi. Poistettuja kyselyjä ei voi palauttaa. Ketjuun jää **Kohde poistettu** -merkintä.
+Valitse **Poista kysely** ja vahvista, että haluat poistaa kyselyn pysyvästi. Poistettuja kyselyjä ei voi palauttaa. Ketjuun jää **Kohde poistettu** -merkintä.
 
 <!-- translation-section: save-bookmark -->
 

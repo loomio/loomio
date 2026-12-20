@@ -1128,6 +1128,8 @@ zh_TW:
       poll_announced:
         title: 邀請投票
         helptext: 你想邀請誰來投票？
+      added_without_notification: 將新增 %{count} 人，但不發送通知。
+      added_without_notification_singular: 將新增 1 人，但不發送通知。
     members_list:
       title: 分享與
       last_notified: 已通知
@@ -2118,9 +2120,7 @@ zh_TW:
     icon: 圖示
     meaning: 意義
     please_select_an_icon: 請選擇一個圖標
-    meaning_hint: 用一兩句話解釋選擇此選項的含義。選修的
     prompt: 原因提示
-    prompt_hint: 促使選民分享他們的推理或重新考慮他們的立場的問題。選修的
     thumb_up: 豎起大拇指
     thumb_down: 拇指向下
     thumb_sideways: 大拇指側向
@@ -2158,10 +2158,6 @@ zh_TW:
     less_than: 少於
     must_be_less_than_100: 必須小於 100%
     must_be_greater_than_0: 必須大於 0%
-    exclude_from_votes_cast: 不計入投票數
-    exclude_from_votes_cast_hint: 仍計入法定人數，但不計入「投票數百分比」
-    exclude_from_vote_weight_cast_hint: 仍計入法定人數，但不計入「已投投票權重百分比」
-    excluded_from_votes_cast: 未計入投票數
     requirement_excluding: "%{requirement}（不含 %{excluded}）"
     name_gt_eligible_vote_weight: "%{name} 需要超過 %{percent}% 的合格投票權重"
     name_lt_eligible_vote_weight: "%{name} 必須少於 %{percent}% 的合格投票權重"
@@ -2175,6 +2171,11 @@ zh_TW:
     name_gt_voter_percent: "%{name} 需要超過 %{percent}% 的合格投票者"
     name_lt_score_percent: "%{name} 必須少於 %{percent}% 的投票數"
     name_lt_voter_percent: "%{name} 必須少於 %{percent}% 的合格投票者"
+    meaning_hint: 可選填一兩句話，說明選擇此選項的意義
+    prompt_hint: 可選填提示，在投票者說明投票理由時顯示
+    exclude_from_votes_cast: 僅計入法定人數
+    exclude_from_votes_cast_hint: 不會稀釋其他選項的百分比
+    excluded_from_votes_cast: 僅計入法定人數
   poll_common:
     write_your_response: 填寫回覆
     rank_at_least_one_candidate: 至少為一位候選人排序
@@ -2425,6 +2426,7 @@ zh_TW:
     anonymous_voting_participant_notice: 投票是匿名的。提交投票後，您將無法查看或更改您的投票。投票結束後才會公佈結果。
     votes_have_different_weights: 在本次投票中，每張選票的權重不同，因此有些選票比其他選票更重要。
     no_voters_yet: 此 %{poll_type} 尚未新增任何投票者。
+    voting_not_open_yet: 投票尚未開始
   poll_common_collapsed:
     by_who: 由 %{name}
   poll_common_calendar_invite:
@@ -2587,7 +2589,6 @@ zh_TW:
   poll_meeting_time_field:
     add_time_slot: 新增時間欄位
     new_time_slot: 新時間欄位
-    closing_hour: 關閉時間
   poll_proposal_vote_form:
     default_reason_placeholder: 請解釋您的理由
     abstain_reason_placeholder: 讓人們知道您為什麼作出了這個決定
@@ -3110,8 +3111,6 @@ zh_TW:
     stance_reason_disabled: 已停用
     stance_reason_is_required: 請提供投票理由
     limit_reason_length: 將原因限制為最多 500 個字符
-    save_poll: 保存投票
-    start_poll_type: 開始 %{poll_type}
     share_poll_type: 分享 %{poll_type}
     update: 更新
     add_voters: 添加選民
@@ -3119,7 +3118,6 @@ zh_TW:
     no_notifications_warning: 投票者不會收到通知。如果您正在進行大量投票，並計劃稍後通知所有人，此功能非常有用。
     count_voters_added: 已新增 %{count} 位元投票者
     poll_type_created: "%{poll_type} 已創建"
-    poll_type_started: "%{poll_type} 已開始"
     poll_type_updated: "%{poll_type} 已更新"
     reason_prompt: 原因提示
     each_option_has_own_reason_prompt: 每個選項都有其各自的原因提示。編輯選項以查看或變更其提示。
@@ -3136,10 +3134,6 @@ zh_TW:
     hide_results_description: 如果您希望人們投票時不看到其他人的投票情況，您可以隱藏結果。
     process_helptext: 命名並描述用於運行此投票的過程。
     reminder_helptext: 在截止日期前 24 小時發送「即將結束」通知。這可以提高參與度，並為人們創造重新考慮自己立場的機會。
-    voting_duration: 期間
-    voting_duration_hint: 投票何時開始，何時結束？
-    more_settings: 更多設定
-    create_poll_type: 建立 %{poll_type}
     notify_voters_when_voting_opens: 投票開始時通知選民
     voters_notified_when_opens: 投票開始時，選民將會收到通知。
     who_may_vote: 誰可以參與此次 %{poll_type} 投票？
@@ -3174,7 +3168,6 @@ zh_TW:
     set_all_vote_weights_the_same: 將所有投票權重設為相同
     member_vote_weights_hint: 沒有目前團體成員身分的選民投票權重為1
     weighted_voting: 加權投票
-    weighted_voting_is_not_available_with_anonymous_voting: 匿名投票不支援加權投票
     use_weighted_voting: 使用加權投票
     weighted_voting_off_warning: 關閉加權投票後，所有投票權重均為 1。您在此投票中更改的任何投票權重都將遺失。
     weighted_voting_on_group: 啟用加權投票後，每個成員的預設投票權重將會被複製。其他投票者的投票權重為 1。
@@ -3193,6 +3186,31 @@ zh_TW:
     new_group_members_receive_votes: 新群組成員將自動獲得投票權
     new_thread_members_receive_votes: 新對話串成員將自動獲得投票權
     no_delegates_in_group_hint: 此範本預設為代表，但此群組中尚未有成員被標記為代表。
+    anonymous_weighted_voting_note: 使用匿名投票時，結果僅顯示加權總計，且投票開始後投票權重便會鎖定。獨特或較大的權重仍可能透露部分人的投票選擇。
+    wizard_steps_label: 投票設定步驟
+    wizard_step_details: 詳細資訊
+    wizard_step_voters: 投票者
+    wizard_step_open_and_close: 開始與結束
+    next_voters: 下一步：投票者
+    next_open_and_close: 下一步：開始與結束
+    open_and_close: 開始與結束
+    change_closing_time: 變更結束時間
+    when_does_voting_open: 投票何時開始？
+    when_does_voting_close: 投票何時結束？
+    voting_opened_at: 投票已於 %{time} 開始
+    open_voting: 開始投票
+    open_voting_now: 立即開始投票
+    schedule_opening_time: 排定開始時間
+    schedule_voting: 排定投票
+    save_as_draft_open_later: 儲存為草稿（稍後開始）
+    save_draft: 儲存草稿
+    poll_saved_as_draft: 已儲存為草稿
+    save_as_draft_hint: 投票將以未開始狀態儲存，不會通知任何人。您可以編輯詳細資訊、調整投票權重，並在準備好時開始投票。
+    custom_weights_draft_hint: 若要在投票開始前自訂投票權重，請在下一步選擇「儲存為草稿」。
+    direct_poll_self_voter_hint: 您將自動納入為投票者。請輸入姓名或電子郵件，新增其他想邀請的人。
+    add_voters_before_opening: 開始投票前請至少新增一位投票者
+    voting_opened: 投票已開始
+    voting_scheduled: 已排定投票
   poll_receipts_page:
     participation_status_requires_min_votes: 這裡顯示哪些人有資格投票。只有在至少%{count}人投票後，才會顯示每個人是否投票。
     see_votes_if_quorum_reached: 如果投票已結束且達到法定人數，您將看到誰投了票。
@@ -3300,11 +3318,8 @@ zh_TW:
     oauth_cancelled: 登入已取消
     switching_accounts: 正在切換帳戶。請使用新帳號資訊登入。
   poll_common_opening_at_field:
-    voting_opens_immediately: 投票立即開始
     opening_date: 開業日期
     opening_hour: 營業時間
-    scheduled_hint: 投票將在開放時間前顯示，但無法投票。
-    draft_hint: 此投票將儲存為草稿。準備好投票時，請設定開始日期或勾選「立即開始投票」。
   strand_members_list:
     notify_members_or_invite_guests_info: 可以透過群組成員姓名通知他們，或透過電子郵件地址邀請非成員。受邀者可以參與此討論串，但無法存取群組的其他討論串。
     notify_members_info: 輸入群組成員姓名，即可通知他們此主題。

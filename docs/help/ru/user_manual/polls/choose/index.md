@@ -1,15 +1,15 @@
 ---
 title: Выбор
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: '09c5f664b36e7404'
   when-to-use-choose: dec8682521d41961
   example-set-a-planning-meeting-agenda: a8ab41cf6cb0060b
-  set-up-the-poll: e7ffa913faf5d64d
+  set-up-the-poll: 369f8ccefca81321
   vote: b27412cd0e3f3580
   read-the-results: 8c7dbad563559d20
   share-an-outcome: 9caa7a4cdef53c76
@@ -62,7 +62,7 @@ title_generated: e1ce0166da96ae9b
 
 Нажмите значок карандаша рядом с вариантом, чтобы пояснить его значение или добавить подробности. Это помогает, если короткое название варианта можно понять по-разному.
 
-В разделе **Дополнительные настройки** включите **Показывать варианты в случайном порядке**, чтобы не давать преимущество первому варианту.
+Включите **Показывать варианты в случайном порядке** в форме опроса, чтобы не давать преимущество первому варианту.
 
 <!-- translation-section: vote -->
 

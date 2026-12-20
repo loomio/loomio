@@ -1,10 +1,10 @@
 ---
 title: API utilisateur
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: 5418b127b0ba99ba
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: b59cf221768769d3
   example-11: b8cd74b3c1426efe
   create-poll: 5ea21ad0b19c63d3
-  params-9: 9d822d2a09cb1625
-  example-12: c90466eece69a890
+  params-9: 7d02c9ac0b90099a
+  example-12: 8a0832414b2d7816
   show-poll: 5557b95059b58037
   example-13: a14fc34d58896501
-  list-polls: 67991837262060ab
+  list-polls: 394c5cbd5df4e101
   params-10: 622d70d2d10f46ce
   example-14: 5a4e98817fc44a24
   edit-poll: b9a04dabb3564196
-  params-11: 82fe57c80bf7551b
+  params-11: 2b64be6d2ee897f8
   example-15: 18e7bf0c44536e3c
   soft-delete-poll: 35e7bda778c7ddfd
   example-16: 8596d2cacbf60d1a
@@ -154,8 +154,8 @@ generated:
   polls: 6e024ce43b74fd59
   threads: 519ee5dec8a27ec0
   request-bodies: 3508f2503ae0ac3c
-  poll-many-options: 8dfd6dc27152d800
-  poll-detailed-options: 7a14c95abd6eda83
+  poll-many-options: 3bbdb8c18ac32875
+  poll-detailed-options: b2bc16ad17acbc1e
   edit-poll-detailed-options: 3d3d63386727ce0e
 title_source: c23fb6526b722360
 title_generated: d78d191c914e4614
@@ -730,7 +730,8 @@ Créez un sondage en tant qu’utilisateur associé à la clé API.
 | `poll_options_attributes` | Alternative à `options` : un tableau d’objets décrivant les options avec leurs noms, significations, questions, icônes et ordre. Consultez [Créer un sondage avec des options détaillées](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Chaîne de caractères, facultative. Question commune demandant la raison du vote, utilisée par les types de sondage sans question propre à chaque option, comme `poll`, `score` et `ranked_choice` |
 | `stance_reason_required` | Chaîne de caractères, `optional` par défaut. Valeurs : `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Les deux dernières s’appliquent aux icônes `disagree` et `block`. Les sondages anonymes désactivent les raisons du vote |
-| `closing_at` | Chaîne de caractères au format ISO 8601 ou null, null par défaut. Exemple : `2026-09-01T12:00:00Z`. Si la valeur est null, le vote est désactivé et le sondage est considéré comme en cours de préparation |
+| `opening_at` | Chaîne de caractères au format ISO 8601 ou null, null par défaut. Exemple : `2026-08-25T12:00:00Z`. Si la valeur est null, le vote n’est pas ouvert et le sondage reste à l’état de brouillon. Définissez l’heure actuelle ou une heure passée (avec une valeur future pour `closing_at`) pour ouvrir immédiatement le vote, ou une heure future pour programmer son ouverture |
+| `closing_at` | Chaîne de caractères au format ISO 8601 ou null, null par défaut. Exemple : `2026-09-01T12:00:00Z`. Doit être dans le futur pour que le vote puisse s’ouvrir |
 | `specified_voters_only` | Booléen, facultatif, false par défaut. Si la valeur est true, seules les personnes désignées peuvent voter. Si la valeur est false, toutes les personnes du groupe seront invitées à voter |
 | `hide_results` | Chaîne de caractères, facultative, `off` par défaut. Valeurs : `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Booléen, false par défaut. Affiche les options aux électeurs dans un ordre aléatoire |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Créer un brouillon de sondage avec de nombreuses options
 
-Envoyez tous les noms des options dans le tableau `options`. Si vous omettez `closing_at`, le sondage est créé en cours de préparation et le vote est désactivé ; le sondage reste visible aux personnes qui peuvent lire son fil. Ajoutez une valeur future pour `closing_at` lorsque vous souhaitez ouvrir le vote.
+Envoyez tous les noms des options dans le tableau `options`. Si vous omettez `opening_at` (ou `closing_at`), le sondage est créé à l’état de brouillon non ouvert et le vote est désactivé ; le sondage reste visible aux personnes qui peuvent lire son fil. Définissez `opening_at` ainsi qu’une valeur future pour `closing_at` lorsque vous souhaitez ouvrir le vote.
 
 Ajoutez tous les noms de vos options au tableau :
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Ces exemples omettent `closing_at` ; le vote reste donc désactivé jusqu’à ce qu’une date de clôture future soit définie.
+Ces exemples omettent `opening_at` et `closing_at` ; le vote reste donc désactivé jusqu’à ce qu’ils soient définis.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ Listez les sondages d’un groupe visibles par l’utilisateur associé à la cl
 
 Pour afficher l’état des décisions à côté des discussions, récupérez les discussions et les sondages du même groupe (en utilisant `status=all` pour les sondages), puis faites correspondre leurs valeurs `topic_id`. Récupérez toutes les pages à l’aide de `limit` et `offset`. Une discussion peut contenir plusieurs sondages ; choisissez donc celui qui détermine l’état affiché, par exemple le sondage créé le plus récemment.
 
-Une valeur `closed_at` non nulle indique un sondage clôturé, et une valeur `closing_at` nulle indique un brouillon. Lorsqu’un sondage a une conclusion, son champ `current_outcome_id` identifie un enregistrement dans le tableau `outcomes` de la réponse ; faites correspondre le champ `poll_id` de cet enregistrement avec le champ `id` du sondage.
+Une valeur `closed_at` non nulle indique un sondage clôturé, et une valeur `opened_at` nulle indique un sondage non ouvert (programmé si `opening_at` est défini, sinon un brouillon). Lorsqu’un sondage a une conclusion, son champ `current_outcome_id` identifie un enregistrement dans le tableau `outcomes` de la réponse ; faites correspondre le champ `poll_id` de cet enregistrement avec le champ `id` du sondage.
 
 Pour une seule discussion, vous pouvez aussi [lire les éléments de son fil](#read-thread) à l’aide de `GET /api/user0/threads/:topic_id/items`. Cette requête renvoie les sondages et les conclusions du fil avec ses autres éléments. Récupérez toutes les pages pour inclure le fil complet.
 
@@ -939,6 +941,7 @@ Modifiez un sondage en tant qu’utilisateur de la clé API. Les mêmes permissi
 | `poll_options_attributes` | Alternative à `options`. Modifiez les objets d’options détaillées par leur `id`, ajoutez des objets sans `id` ou supprimez une option avec son `id` et `_destroy: true`. Les options omises restent inchangées |
 | `reason_prompt` | Question commune demandant la raison du vote mise à jour pour les types de sondage sans question propre à chaque option |
 | `stance_reason_required` | Exigence relative à la raison du vote mise à jour ; les mêmes valeurs s’appliquent que lors de la création d’un sondage |
+| `opening_at` | Chaîne de caractères au format ISO 8601 ou null. Définissez l’heure actuelle ou une heure passée (avec au moins un électeur et une valeur future pour `closing_at`) pour ouvrir immédiatement le vote, ou une heure future pour programmer son ouverture |
 | `closing_at` | Chaîne de caractères au format ISO 8601 ou null |
 | `recipient_audience` | `group` ou null. Si la valeur est `group`, tout le groupe recevra une notification |
 | `recipient_user_ids` | Tableau d’identifiants d’utilisateurs à notifier ou à inviter |

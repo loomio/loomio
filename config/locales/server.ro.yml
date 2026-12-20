@@ -206,6 +206,7 @@ ro:
       templates_cannot_close: Șabloanele nu se pot închide
       poll_options_dont_match: O eroare cu Loomio a împiedicat salvarea votului tău. Lucrăm la remedierea acestei probleme. Te rugăm să reîncarci pagina și să încerci din nou.
       opening_at_before_closing_at: Data de deschidere trebuie să fie anterioară datei de închidere
+      must_have_voters: Trebuie să existe cel puțin un alegător înainte de deschidere
     export:
       title: Titlu
       author: Autor

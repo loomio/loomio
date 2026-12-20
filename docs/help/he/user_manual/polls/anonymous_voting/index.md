@@ -1,18 +1,18 @@
 ---
 title: הצבעה אנונימית
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 56a080eff9bfc959
-  how-anonymous-voting-protects-voters: 04ffe1e0167d7c1d
+  how-anonymous-voting-protects-voters: 233604843cb38505
   while-voting-is-open: 5d1d98fcaca292f5
   votes-cannot-be-changed: 293d0d20aea71bae
   why-anonymous-votes-do-not-have-reasons: f14e05804034666c
-  results-and-exports: 75420f96e0277ce0
-  participation-verification: 7daf8735a7fc8212
+  results-and-exports: 5ee49d426ae6211a
+  participation-verification: ae5de5e6a8aa662d
   reminders: 8106da86be6a90dc
   what-coordinators-and-administrators-can-see: 4af2870b2a62cb27
   limits-of-anonymous-voting: 6001080d6c683df2
@@ -70,7 +70,7 @@ title_generated: 1097c4f1c00530f0
 
 ההפרדה הזאת מתבצעת בעת שמירת ההצבעה — היא אינה מסתמכת רק על הסתרת שמות בממשק.
 
-![הגדרת הצבעה אנונימית תחת הגדרות נוספות בעת יצירת סקר](anonymous_setting.png)
+![הגדרת הצבעה אנונימית בעת יצירת סקר](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ title_generated: 1097c4f1c00530f0
 
 Loomio אינו מפרסם מזהי הצבעות, סדר שליחה או זמני שליחה. ייצוא סקרים מכיל רק תוצאות מצטברות במקום שורה לכל הצבעה. החריג היחיד הוא בחירות STV סגורות, שניתן לייצא בפורמט BLT לצורך ספירה חוזרת. ייצוא BLT מציג את דירוגי המועמדים, עם קיבוץ של פתקי הצבעה זהים, ללא זהויות מצביעים או נתוני מטא של פתקי ההצבעה.
 
-כאשר גם [הצבעה משוקללת](/en/user_manual/polls/weighted_voting) מופעלת בסקר אנונימי, Loomio שומר תמונת מצב של משקל ההצבעה של כל מי שזכאים להצביע בעת הוספתם ונועל את משקלי ההצבעה מרגע פתיחת ההצבעה. במקום לשמור פתקי הצבעה נפרדים, כל שליחה נוספת ישירות לסיכומים המשוקללים של כל אפשרות. לאחר סגירת הסקר, התוצאות מציגות סיכומים משוקללים בלבד, ללא ספירת מצביעים לכל אפשרות.
+כאשר גם [הצבעה משוקללת](/en/user_manual/polls/weighted_voting) מופעלת בסקר אנונימי, ניתן להוסיף מצביעים, להתאים משקלי הצבעה אישיים או להסיר מצביעים תחת **ניהול מצביעים** לפני פתיחת ההצבעה. מרגע שההצבעה נפתחת, משקלי ההצבעה ננעלים לצמיתות, וכל שליחה נוספת ישירות לסיכומים המשוקללים של כל אפשרות במקום להישמר כפתק הצבעה נפרד. לאחר סגירת הסקר, התוצאות מציגות סיכומים משוקללים בלבד, ללא ספירת מצביעים לכל אפשרות.
 
 לא ניתן לפתוח מחדש סקר אנונימי לאחר סגירתו.
 
@@ -134,7 +134,7 @@ Loomio אינו מפרסם מזהי הצבעות, סדר שליחה או זמנ�
 
 מכיוון שכל מי שיש להם גישה לתוצאות יכולים לראות מי הצביעו, תוצאה חד־צדדית עשויה לחשוף כיצד הצביעו. לדוגמה, אם כל ההצבעות הן מסכים/ה, כל מי שהצביעו הסכימו.
 
-מנהלים יכולים להוסיף אנשים בעלי זכות הצבעה כל עוד ההצבעה פתוחה, גם לאחר שאחרים כבר הצביעו. לא ניתן להסיר מצביעים קיימים מסקר אנונימי.
+מנהלים יכולים להוסיף אנשים בעלי זכות הצבעה לפני פתיחת ההצבעה או כל עוד היא פתוחה, גם לאחר שאחרים כבר הצביעו. ניתן להסיר מצביעים מסקר אנונימי רק לפני פתיחת ההצבעה.
 
 <!-- translation-section: reminders -->
 

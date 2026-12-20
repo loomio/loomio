@@ -10,7 +10,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
@@ -24,7 +24,7 @@ generated:
   voting-method: 78fd8675691c8bef
   example-title-details-and-tags: f2decdd10b7a41d4
   response-options: 8415e12f8ebe7595
-  duration-and-settings: 30ff8d0798afff69
+  duration-and-settings: f7176e8b857bc657
   manage-the-template-list: c60cc51770ade559
   who-can-manage-templates: 6cbf7985b01aef8b
 title: Szablony ankiet
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: fa0b655389efd447
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -132,7 +132,7 @@ Zdefiniuj opcje tak, aby uczestnicy mogli je rozróżnić bez zgadywania. Ich zn
 
 Ustaw domyślny czas trwania odpowiedni dla większości zastosowań szablonu. Osoba tworząca ankietę może zmienić termin zakończenia konkretnego głosowania.
 
-Użyj opcji **Kto może głosować?**, aby wybrać, kto będzie wstępnie zaznaczony w [Zarządzaniu głosującymi](../manage_voters/) za każdym razem, gdy ktoś rozpocznie głosowanie z tego szablonu: **Wszyscy w grupie**, **Delegaci** lub **Tylko wybrane osoby**.
+Użyj opcji **Kto może głosować?**, aby wybrać, kto będzie wstępnie zaznaczony w kroku 2 (**Głosujący**) za każdym razem, gdy ktoś rozpocznie głosowanie z tego szablonu: **Wszyscy w grupie**, **Delegaci** lub **Tylko wybrane osoby**. Zobacz [Zarządzanie głosującymi](../manage_voters/).
 
 Pozostałe ustawienia domyślne określają widoczność wyników, anonimowe głosowanie, [głosowanie ważone](../weighted_voting/), wymagania dotyczące powodów oddania głosu, przypomnienia, [kworum](../quorum/), [wymagania dotyczące udziału głosów](../vote_share_requirements/) i działanie poszczególnych metod. Szczegóły znajdziesz w [Ustawieniach propozycji i ankiet](../settings/).
 

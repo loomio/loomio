@@ -1,10 +1,10 @@
 ---
 title: Felhasználói API
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: dc16154003ac725d
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: 852a047bcc41dc59
   example-11: c8e7511c17294df8
   create-poll: 2f2f31ba1de46124
-  params-9: 344133b952c6826a
-  example-12: 1feeabac751473fd
+  params-9: f920cb3757f301da
+  example-12: 0aba65fd501d4e66
   show-poll: '0683180c186571fe'
   example-13: bc3d9974c8a4b82f
-  list-polls: e150c45b38b7bbba
+  list-polls: 3b529567595db5d5
   params-10: 5080adb448889d76
   example-14: 63630211b3171020
   edit-poll: 69d53e7d23ecdc63
-  params-11: ae3c26b4c10fa15f
+  params-11: 2ad3c721ac30cfab
   example-15: 4cb69b8044eaf96b
   soft-delete-poll: ba487721433950a1
   example-16: 2e2e9582ba3b0fe2
@@ -154,8 +154,8 @@ generated:
   polls: 61b505f7ffd30544
   threads: c921d7ea18382db6
   request-bodies: 7e81246802ca0c44
-  poll-many-options: cff203528f837e36
-  poll-detailed-options: c15c675a5e58f980
+  poll-many-options: dd0745ee53bfc16a
+  poll-detailed-options: 5bf3a66b1ea58438
   edit-poll-detailed-options: 6178fae0f4046a28
 title_source: c23fb6526b722360
 title_generated: 788437eb515e46bd
@@ -730,7 +730,8 @@ Hozz létre egy szavazást az API-kulcshoz tartozó felhasználó nevében.
 | `poll_options_attributes` | Az `options` alternatívája: a lehetőségek nevét, jelentését, kérdését, ikonját és sorrendjét tartalmazó objektumok tömbje. Lásd: [Szavazás létrehozása részletes lehetőségekkel](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Karakterlánc, nem kötelező. A szavazat indoklását kérő közös kérdés azokhoz a szavazástípusokhoz, amelyeknél nincsenek lehetőségenkénti kérdések, például `poll`, `score` és `ranked_choice` |
 | `stance_reason_required` | Karakterlánc, alapértelmezés: `optional`. Értékek: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Az utolsó kettő a `disagree` és `block` ikonokra vonatkozik. Névtelen szavazásoknál a szavazatok indoklása le van tiltva |
-| `closing_at` | ISO 8601 formátumú karakterlánc vagy null, alapértelmezés: null. Példa: `2026-09-01T12:00:00Z`. Ha null, nem lehet szavazni, és a szavazás előkészítés alatt áll |
+| `opening_at` | ISO 8601 formátumú karakterlánc vagy null, alapértelmezés: null. Példa: `2026-08-25T12:00:00Z`. Ha null, a szavazás piszkozatként zárva marad. Az azonnali megnyitáshoz állítsd az aktuális vagy egy múltbeli időpontra (egy jövőbeli `closing_at` értékkel), vagy adj meg egy jövőbeli időpontot az ütemezett megnyitáshoz |
+| `closing_at` | ISO 8601 formátumú karakterlánc vagy null, alapértelmezés: null. Példa: `2026-09-01T12:00:00Z`. A szavazás megnyitásához jövőbeli időpontnak kell lennie |
 | `specified_voters_only` | Logikai érték, nem kötelező, alapértelmezés: false. Ha true, csak a megadott emberek szavazhatnak. Ha false, a csoport minden tagja meghívót kap a szavazásra |
 | `hide_results` | Karakterlánc, nem kötelező, alapértelmezés: `off`. Értékek: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Logikai érték, alapértelmezés: false. A lehetőségek véletlenszerű sorrendben jelennek meg a szavazóknak |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Szavazástervezet létrehozása sok lehetőséggel
 
-Küldd el az összes lehetőség nevét az `options` tömbben. A `closing_at` elhagyásával előkészítés alatt álló szavazás jön létre, amelyben nem lehet szavazni; ez nem rejti el a szavazást azok elől, akik olvashatják a szálát. Amikor készen állsz a szavazatok fogadására, adj meg egy jövőbeli `closing_at` értéket.
+Küldd el az összes lehetőség nevét az `options` tömbben. Az `opening_at` (vagy a `closing_at`) elhagyásával meg nem nyitott szavazástervezet jön létre, amelyben nem lehet szavazni; ez nem rejti el a szavazást azok elől, akik olvashatják a szálát. Amikor készen állsz a szavazás megnyitására, állítsd be az `opening_at` értéket és egy jövőbeli `closing_at` értéket.
 
 Add hozzá az összes lehetőség nevét a tömbhöz:
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Ezek a példák nem tartalmaznak `closing_at` értéket, ezért addig nem lehet szavazni, amíg be nem állítasz egy jövőbeli záró dátumot.
+Ezek a példák nem tartalmazzák az `opening_at` és a `closing_at` értéket, ezért addig nem lehet szavazni, amíg be nem állítod őket.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ Listázd egy csoport szavazásait, amelyek láthatók az API-kulcshoz tartozó f
 
 Ha a beszélgetések mellett a döntés állapotát is meg szeretnéd jeleníteni, kérd le ugyanannak a csoportnak a beszélgetéseit és szavazásait (a szavazásoknál a `status=all` paramétert használva), és párosítsd őket a `topic_id` értékük alapján. Kérd le az összes oldalt a `limit` és az `offset` használatával. Egy beszélgetéshez több szavazás is tartozhat, ezért válaszd ki, melyik szavazás határozza meg a megjelenített állapotot, például a legutóbb létrehozott szavazás.
 
-A nem null értékű `closed_at` lezárt szavazást jelöl, a null értékű `closing_at` pedig piszkozatot jelez. Ha egy szavazáshoz tartozik következtetés, a `current_outcome_id` értéke a válasz `outcomes` tömbjének egyik rekordját azonosítja; párosítsd ennek a rekordnak a `poll_id` értékét a szavazás `id` értékével.
+A nem null értékű `closed_at` lezárt szavazást jelöl, a null értékű `opened_at` pedig meg nem nyitott szavazást jelez (ütemezettet, ha az `opening_at` be van állítva, egyébként piszkozatot). Ha egy szavazáshoz tartozik következtetés, a `current_outcome_id` értéke a válasz `outcomes` tömbjének egyik rekordját azonosítja; párosítsd ennek a rekordnak a `poll_id` értékét a szavazás `id` értékével.
 
 Egyetlen beszélgetés esetén a `GET /api/user0/threads/:topic_id/items` használatával [a szál elemeit is elolvashatod](#read-thread). Ez a szál szavazásait és következtetéseit is visszaadja a többi elem mellett. Kérd le az összes oldalt, hogy a teljes szálat megkapd.
 
@@ -939,6 +941,7 @@ Szerkessz egy szavazást az API-kulcshoz tartozó felhasználóként. Ugyanazok 
 | `poll_options_attributes` | Az `options` alternatívája. Módosítsd a részletes lehetőségobjektumokat az `id` alapján, adj hozzá objektumokat `id` nélkül, vagy távolíts el egy lehetőséget az `id` és az `_destroy: true` megadásával. A kihagyott lehetőségek változatlanok maradnak |
 | `reason_prompt` | Az indoklást kérő módosított közös kérdés azokhoz a szavazástípusokhoz, amelyeknél nincsenek lehetőségenkénti kérdések |
 | `stance_reason_required` | Az indoklásra vonatkozó módosított követelmény; ugyanazok az értékek érvényesek, mint a szavazás létrehozásakor |
+| `opening_at` | ISO 8601 formátumú karakterlánc vagy null. Az azonnali megnyitáshoz állítsd az aktuális vagy egy múltbeli időpontra (legalább egy szavazóval és egy jövőbeli `closing_at` értékkel), vagy adj meg egy jövőbeli időpontot az ütemezett megnyitáshoz |
 | `closing_at` | ISO 8601 formátumú karakterlánc vagy null |
 | `recipient_audience` | `group` vagy null. Ha `group`, az egész csoport értesítést kap |
 | `recipient_user_ids` | Az értesítendő vagy meghívandó felhasználók azonosítóinak tömbje |

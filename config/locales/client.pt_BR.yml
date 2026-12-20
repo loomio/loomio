@@ -1135,6 +1135,8 @@ pt_BR:
       poll_announced:
         title: Convite para votar
         helptext: Quem você gostaria de convidar para votar?
+      added_without_notification: "%{count} pessoas serão adicionadas sem notificação."
+      added_without_notification_singular: 1 pessoa será adicionada sem notificação.
     members_list:
       title: Compartilhado com
       last_notified: Notificado
@@ -2136,9 +2138,7 @@ pt_BR:
     icon: Ícone
     meaning: Significado
     please_select_an_icon: Selecione um ícone
-    meaning_hint: Uma frase que explica o que significa escolher esta opção
     prompt: Incitar razão
-    prompt_hint: Uma pergunta para levar os eleitores a fornecer seu raciocínio ou reconsiderar sua posição.
     thumb_up: Polegar para cima
     thumb_down: Polegar para baixo
     thumb_sideways: Polegar para o lado
@@ -2176,10 +2176,6 @@ pt_BR:
     less_than: Menos de
     must_be_less_than_100: Deve ser menor que 100%
     must_be_greater_than_0: Deve ser maior que 0%
-    exclude_from_votes_cast: Excluir dos votos emitidos
-    exclude_from_votes_cast_hint: Ainda conta para o quórum, mas é excluída de '% dos votos emitidos'
-    exclude_from_vote_weight_cast_hint: Ainda conta para o quórum, mas é excluída de '% do peso do voto emitido'
-    excluded_from_votes_cast: Excluída dos votos emitidos
     requirement_excluding: "%{requirement} (excluindo %{excluded})"
     name_gt_eligible_vote_weight: "%{name} precisa de mais de %{percent}% do peso do voto elegível"
     name_lt_eligible_vote_weight: "%{name} deve receber menos de %{percent}% do peso do voto elegível"
@@ -2193,6 +2189,11 @@ pt_BR:
     name_gt_voter_percent: "%{name} precisa de mais de %{percent}% dos eleitores elegíveis"
     name_lt_score_percent: "%{name} deve receber menos de %{percent}% dos votos emitidos"
     name_lt_voter_percent: "%{name} deve receber menos de %{percent}% dos eleitores elegíveis"
+    meaning_hint: Uma ou duas frases opcionais explicando o que significa escolher esta opção
+    prompt_hint: Pergunta opcional exibida aos eleitores ao explicarem o voto
+    exclude_from_votes_cast: Contar apenas para o quórum
+    exclude_from_votes_cast_hint: Não dilui as porcentagens das outras opções
+    excluded_from_votes_cast: Conta apenas para o quórum
   poll_common:
     write_your_response: Escreva sua resposta
     rank_at_least_one_candidate: Classifique pelo menos um candidato
@@ -2445,6 +2446,7 @@ pt_BR:
     anonymous_voting_participant_notice: A votação é anônima. Você não poderá revisar ou alterar seu voto após enviá-lo. Os resultados só serão divulgados após o encerramento da votação.
     votes_have_different_weights: Os votos nesta enquete têm pesos diferentes, portanto alguns contam mais do que outros.
     no_voters_yet: Nenhum eleitor foi adicionado a esta %{poll_type} ainda.
+    voting_not_open_yet: A votação ainda não foi aberta
   poll_common_collapsed:
     by_who: por %{name}
   poll_common_calendar_invite:
@@ -2607,7 +2609,6 @@ pt_BR:
   poll_meeting_time_field:
     add_time_slot: Adicionar intervalo de tempo
     new_time_slot: Nova opção de horário
-    closing_hour: Hora de fechamento
   poll_proposal_vote_form:
     default_reason_placeholder: Explique seu raciocínio
     abstain_reason_placeholder: Deixe as pessoas saberem porque você está se abstendo dessa decisão
@@ -3127,8 +3128,6 @@ pt_BR:
     stance_reason_disabled: Desabilitado
     stance_reason_is_required: Por favor, forneça um motivo para seu voto
     limit_reason_length: Limite o motivo a no máximo 500 caracteres
-    save_poll: Salvar enquete
-    start_poll_type: Iniciar %{poll_type}
     share_poll_type: Compartilhar %{poll_type}
     update: Atualizar
     add_voters: Adicionar eleitores
@@ -3136,7 +3135,6 @@ pt_BR:
     no_notifications_warning: Os eleitores não serão notificados. Isso é útil se você estiver realizando muitas pesquisas e planeja notificar todos mais tarde.
     count_voters_added: "%{count} eleitores adicionados"
     poll_type_created: "%{poll_type} criado"
-    poll_type_started: "%{poll_type} iniciado"
     poll_type_updated: "%{poll_type} atualizado"
     reason_prompt: Motivo do prompt
     each_option_has_own_reason_prompt: Cada opção tem seu próprio prompt de motivo. Edite uma opção para visualizar ou alterar seu prompt.
@@ -3153,10 +3151,6 @@ pt_BR:
     hide_results_description: Se você quiser que as pessoas votem sem ver como os outros votaram, você pode ocultar os resultados.
     process_helptext: Nomeie e descreva o processo que está sendo usado para conduzir esta enquete.
     reminder_helptext: Envie uma notificação de "Fechamento em breve" 24 horas antes do prazo final. Isso pode aumentar a participação e criar uma oportunidade para as pessoas reconsiderarem suas posições.
-    voting_duration: Duração
-    voting_duration_hint: Quando começa e quando termina a votação?
-    more_settings: Mais configurações
-    create_poll_type: Criar %{poll_type}
     notify_voters_when_voting_opens: Avise os eleitores quando a votação começar.
     voters_notified_when_opens: Os eleitores serão notificados quando a votação começar.
     who_may_vote: Quem pode votar nesta %{poll_type}?
@@ -3191,7 +3185,6 @@ pt_BR:
     set_all_vote_weights_the_same: Defina o mesmo peso para todos os votos
     member_vote_weights_hint: Os eleitores que não são membros de nenhum grupo atualmente têm um peso de voto de 1
     weighted_voting: Votação ponderada
-    weighted_voting_is_not_available_with_anonymous_voting: A votação ponderada não está disponível com a votação anônima
     use_weighted_voting: Usar votação ponderada
     weighted_voting_off_warning: Desativar a votação ponderada define o peso de cada voto para 1. Quaisquer alterações na ponderação dos votos feitas para esta enquete serão perdidas.
     weighted_voting_on_group: Ao ativar a votação ponderada, o peso de voto padrão de cada membro é copiado. Os demais votantes recebem um peso de voto de 1.
@@ -3210,6 +3203,31 @@ pt_BR:
     new_group_members_receive_votes: Novos membros do grupo recebem um voto automaticamente
     new_thread_members_receive_votes: Novos membros da conversa recebem um voto automaticamente
     no_delegates_in_group_hint: Este modelo usa delegados por padrão, mas nenhum membro deste grupo está marcado como delegado ainda.
+    anonymous_weighted_voting_note: Com votação anônima, os resultados mostram apenas os totais ponderados e os pesos dos votos são travados quando a votação abre. Pesos distintos ou altos ainda podem revelar como algumas pessoas votaram.
+    wizard_steps_label: Etapas de configuração da enquete
+    wizard_step_details: Detalhes
+    wizard_step_voters: Eleitores
+    wizard_step_open_and_close: Abertura e encerramento
+    next_voters: 'Próximo: Eleitores'
+    next_open_and_close: 'Próximo: Abertura e encerramento'
+    open_and_close: Abertura e encerramento
+    change_closing_time: Alterar horário de encerramento
+    when_does_voting_open: Quando a votação abre?
+    when_does_voting_close: Quando a votação encerra?
+    voting_opened_at: Votação aberta %{time}
+    open_voting: Abrir votação
+    open_voting_now: Abrir votação agora
+    schedule_opening_time: Agendar horário de abertura
+    schedule_voting: Agendar votação
+    save_as_draft_open_later: Salvar como rascunho (abrir depois)
+    save_draft: Salvar rascunho
+    poll_saved_as_draft: Salva como rascunho
+    save_as_draft_hint: A enquete será salva sem abrir e sem notificar ninguém. Você pode editar os detalhes, ajustar os pesos dos votos e abrir a votação quando quiser.
+    custom_weights_draft_hint: Para definir pesos de voto personalizados antes de abrir a votação, escolha Salvar como rascunho na próxima etapa.
+    direct_poll_self_voter_hint: Você será incluído como eleitor automaticamente. Adicione quem mais quiser convidar por nome ou e-mail.
+    add_voters_before_opening: Adicione pelo menos um eleitor antes de abrir a votação
+    voting_opened: Votação aberta
+    voting_scheduled: Votação agendada
   poll_receipts_page:
     participation_status_requires_min_votes: Isso mostra quem tinha direito a voto. A informação sobre se cada pessoa votou só é exibida quando pelo menos %{count} pessoas tiverem votado.
     see_votes_if_quorum_reached: Se a votação for encerrada e o quórum for atingido, você verá quem votou.
@@ -3317,11 +3335,8 @@ pt_BR:
     oauth_cancelled: O login foi cancelado.
     switching_accounts: Mudando de conta. Por favor, faça login com os dados da sua nova conta.
   poll_common_opening_at_field:
-    voting_opens_immediately: A votação começa imediatamente.
     opening_date: Data de abertura
     opening_hour: Horário de funcionamento
-    scheduled_hint: A enquete ficará visível, mas não será possível votar nela até o horário de abertura.
-    draft_hint: Esta enquete será salva como rascunho. Defina uma data de abertura ou marque "A votação começa imediatamente" quando estiver pronto para começar a votar.
   strand_members_list:
     notify_members_or_invite_guests_info: Notifique os membros do grupo pelo nome ou convide pessoas que não são membros por endereço de e-mail. Os convidados podem participar desta discussão, mas não terão acesso às outras discussões do grupo.
     notify_members_info: Insira os nomes dos membros do grupo para notificá-los sobre esta conversa.

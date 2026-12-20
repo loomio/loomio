@@ -1,38 +1,36 @@
 ---
 title: Gerenciar eleitores
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: b17a019d31f661d9
-  invite-guests-or-experts: 8cad53202bef398e
-  engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 17ff9099cc6d4e17
-  remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: 8cd3732f96027e4d
-  view-notification-history: 72cd5a6688cb36d2
-  close-early: e09d92a63b72c516
-  reopen: f80ab5f17351d679
-  choose-an-audience: 1e834ad50b699686
-  check-your-recipients: a3c7d47cd2674aed
-  send-the-invitations: cba897c1771abe8c
+  introduction: f7d810a69d1f052c
+  invite-people-to-vote-in-a-poll: c559307ed1c2b261
+  invite-guests-or-experts: f494b173ae42aad1
+  remove-people-from-the-poll: d38ccacc0fb87c04
+  remind-people-to-vote: 29d631b9a1237703
+  view-notification-history: 60811e3a8660b052
+  choose-an-audience: 85a3ee35d89be524
+  check-your-recipients: 56d5d0f926eaec03
+  new-members-setting: 26e335af35ddf358
+  manage-voters-after-saving: 13bc32feee4ee9a8
+  adding-voters-before-vs-after-opening: 3d0ee99cd271ccae
+  remind: 2bec876826565be6
 generated:
-  introduction: e1dbcbc60299a5de
-  invite-people-to-vote-in-a-poll: b195c12e788b93cb
-  invite-guests-or-experts: 21af711b48e40082
-  engage-people-while-a-poll-is-running: 800a7010da730ecb
-  add-voters-to-the-poll: 700806f339d9bd52
-  remove-people-from-the-poll: adc78e796eb00642
-  remind-people-to-vote: 87ff98074cd54898
-  view-notification-history: a41f0ffda5e9e97c
-  close-early: 153ca47f91023247
-  reopen: 472bb76bd04c33a3
-  choose-an-audience: 751f08bf7681d3e0
-  check-your-recipients: a1ac50f7a7ef0ea4
-  send-the-invitations: d7c6450ef179156d
+  introduction: e0a303da14a3836f
+  invite-people-to-vote-in-a-poll: dd2180fd27c48bc4
+  invite-guests-or-experts: 4d77954155e5999d
+  remove-people-from-the-poll: b398f2ba9354c687
+  remind-people-to-vote: 620fb274592c2e6d
+  view-notification-history: b47c0506de0ea321
+  choose-an-audience: 0fb60da816a22df2
+  check-your-recipients: a0a7bfde7b34c9d6
+  new-members-setting: 0400046f31ef8794
+  manage-voters-after-saving: 76f55bb92363d48f
+  adding-voters-before-vs-after-opening: b03ce0df3fcf4697
+  remind: af328a0baac14b0e
 title_source: 10858faa0464257e
 title_generated: 3c945a1aef5e3b09
 ---
@@ -41,16 +39,17 @@ title_generated: 3c945a1aef5e3b09
 
 # Gerenciar eleitores
 
-Use **Gerenciar eleitores** para dar às pessoas o direito de votar e convidá-las a participar de uma proposta ou enquete.
+Escolha quem pode votar na etapa 2 (**Eleitores**) ao criar uma proposta ou enquete e reabra **Gerenciar eleitores** na enquete a qualquer momento depois para revisar os eleitores, adicionar ou remover pessoas ou ajustar os pesos do voto.
 
 <!-- translation-section: invite-people-to-vote-in-a-poll -->
 
+<a id="invite-people-to-vote"></a>
 <a id="invite-people-to-vote-in-a-poll"></a>
 <a id="add-voters-to-the-poll"></a>
 
-## Convide pessoas a votar
+## Escolha os eleitores
 
-Depois que você iniciar ou agendar uma enquete, a janela **Gerenciar eleitores** será aberta automaticamente, preenchida com o público padrão de eleitores do modelo — seu grupo (ou conversa), seus [delegados](/en/user_manual/groups/delegated_voters) ou em branco para você escolher pessoas específicas. Se você fechar a janela sem adicionar eleitores, a enquete exibirá um aviso para reabrir **Gerenciar eleitores** e conceder votos. Você também pode abri-la a qualquer momento selecionando **Gerenciar eleitores** na enquete.
+Ao criar uma enquete, a etapa 2 (**Eleitores**) começa preenchida com o público padrão de eleitores do modelo — seu grupo (ou conversa), seus [delegados](/en/user_manual/groups/delegated_voters) ou em branco para você escolher pessoas específicas. Nada é salvo ou enviado até a etapa 3 (**Abertura e encerramento**).
 
 <!-- translation-section: choose-an-audience -->
 
@@ -70,15 +69,15 @@ Em uma [conversa direta](/en/user_manual/discussions/direct_discussions), a list
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Selecione um público para convidar essas pessoas de uma só vez. Por exemplo, selecionar **All Hands Sailing Club** inclui todas as pessoas desse grupo. Você também pode selecionar uma sala de bate-papo conectada para publicar o convite nela — publicar em uma sala de bate-papo não adiciona seus membros como eleitores.
+Selecione um público para incluir essas pessoas de uma só vez. Por exemplo, selecionar **All Hands Sailing Club** inclui todas as pessoas desse grupo. Você também pode selecionar uma sala de bate-papo conectada para publicar o convite nela — publicar em uma sala de bate-papo não adiciona seus membros como eleitores.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Confira quem está incluído
 
-Depois que você selecionar um público, o campo mostrará o nome dele e quantas pessoas estão incluídas. Confira essa contagem antes de enviar o convite.
+Depois que você selecionar um público, o campo mostrará o nome dele e quantas pessoas serão incluídas. Confira essa contagem antes de continuar.
 
-Selecione o nome do público para expandir a lista e mostrar cada pessoa. Você poderá selecionar **×** ao lado de uma pessoa para deixá-la de fora deste convite. Isso não a remove do grupo.
+Selecione o nome do público para expandir a lista e mostrar cada pessoa. Você poderá selecionar **×** ao lado de uma pessoa para deixá-la de fora desta enquete. Isso não a remove do grupo.
 
 ![O público do grupo expandido em uma lista de pessoas identificadas pelo nome, cada uma com um controle para removê-la](proposal_invite_expand.png)
 
@@ -88,49 +87,58 @@ Selecione o nome do público para expandir a lista e mostrar cada pessoa. Você 
 
 ### Adicione pessoas pelo nome ou e-mail
 
-Você também pode digitar o nome de uma pessoa e selecioná-la nas sugestões, ou inserir um endereço de e-mail para convidar alguém novo. Você pode adicionar várias pessoas ao mesmo convite.
+Você também pode digitar o nome de uma pessoa e selecioná-la nas sugestões, ou inserir um endereço de e-mail para convidar alguém novo. Você pode adicionar várias pessoas de uma só vez.
 
 ![Um convite destinado a um membro do grupo e a um convidado por e-mail, com uma mensagem pronta para enviar](proposal_invite_guest.png)
 
 Os convidados recebem acesso a esta enquete. Se a enquete estiver em uma conversa, eles também poderão ler essa conversa e seus comentários. O convite não dá permissão para comentar na conversa, votar nas outras enquetes dela ou ver outras conversas do grupo.
 
-<!-- translation-section: send-the-invitations -->
+<!-- translation-section: new-members-setting -->
 
-### Envie os convites
+### Votos automáticos para novos membros
 
-Quando o próprio grupo da enquete (ou a conversa, em uma conversa direta) estiver selecionado, a opção **Também conceder voto a quem entrar neste grupo depois** (ou **nesta conversa depois**) fica marcada por padrão para que futuros membros recebam um voto automaticamente. Desmarque-a quando quiser uma lista fixa de eleitores, como em uma eleição com data de corte. Ao convidar delegados ou pessoas individuais, novos membros do grupo não recebem um voto automaticamente.
+Quando o próprio grupo da sua enquete (ou conversa, em uma conversa direta) estiver selecionado, a opção **Também conceder voto a quem entrar neste grupo depois** (ou **nesta conversa depois**) fica marcada por padrão para que futuros membros recebam um voto automaticamente. Desmarque-a quando quiser uma lista fixa de eleitores, como em uma eleição com data de corte. Ao convidar delegados ou pessoas individuais, novos membros do grupo não recebem um voto automaticamente.
 
-Adicione uma mensagem explicando o que você está pedindo às pessoas que decidam e selecione **Convidar**. Deixe **Enviar notificações** marcado para notificar as pessoas que você está convidando, ou desmarque essa opção para adicionar eleitores sem enviar uma notificação — por exemplo, quando você quiser ajustar os [pesos dos votos](/en/user_manual/polls/weighted_voting) antes de notificar os eleitores.
+Ao criar uma enquete, selecione **Próximo: Abertura e encerramento** para abrir a votação agora, agendar um horário de abertura ou escolher **Salvar como rascunho (abrir depois)** (por exemplo, se quiser ajustar [pesos do voto](/en/user_manual/polls/weighted_voting) personalizados antes de a votação abrir). Consulte [Etapa 3: Abertura e encerramento](../settings/#open-and-close).
 
-Para uma enquete agendada (incluindo uma enquete anônima agendada), deixe **Avise os eleitores quando a votação começar.** marcado para notificar os eleitores automaticamente no horário de início, ou desmarque essa opção para iniciar a votação silenciosamente, e depois selecione **Adicionar eleitores**.
-
-<!-- translation-section: engage-people-while-a-poll-is-running -->
+<!-- translation-section: manage-voters-after-saving -->
 
 <a id="engage-people-while-a-poll-is-running"></a>
 
-## Depois de convidar as pessoas
+## Gerencie eleitores em uma enquete salva
 
-<!-- translation-section: add-voters-to-the-poll -->
+Selecione **Gerenciar eleitores** em qualquer enquete em rascunho, agendada ou aberta para ver a lista atual de eleitores, adicionar ou remover eleitores ou ajustar os pesos do voto. Os eleitores existentes aparecem com as pessoas adicionadas mais recentemente primeiro; digite um nome em **Encontre ou convide eleitores** para filtrar a lista ou use os controles de página para navegar por listas maiores.
 
-### Adicione mais eleitores
+<!-- translation-section: adding-voters-before-vs-after-opening -->
 
-Você pode abrir novamente **Gerenciar eleitores** para adicionar pessoas a qualquer momento, inclusive antes do início de uma enquete agendada. Quando a concessão automática de voto para novos membros estiver ativada, você também pode desativá-la aqui e, para enquetes agendadas, pode alterar se os eleitores serão notificados quando a votação começar. A janela também lista os eleitores existentes, com as pessoas adicionadas mais recentemente primeiro. Digite um nome para encontrar alguém ou use os controles de paginação para percorrer uma lista mais longa.
+### Adicionar eleitores antes vs. enquanto a votação está aberta
+
+- **Antes de a votação abrir (rascunho ou agendada):** adicionar pessoas em **Gerenciar eleitores** inclui essas pessoas discretamente, sem enviar notificações (**Adicionar eleitores**). Quando você estiver pronto para notificar os eleitores e iniciar a votação, use **Abrir votação** ou **Abertura e encerramento** na enquete.
+- **Enquanto a votação está aberta:** selecione pessoas ou públicos, adicione uma mensagem opcional explicando o que está sendo decidido e selecione **Convidar**. Deixe **Enviar notificações** marcado para notificar as pessoas que você está convidando ou desmarque-o para adicioná-las sem notificação.
+
+Quando a concessão automática de votos para novos membros estiver ativada, os admins da conversa também podem desativá-la em **Gerenciar eleitores**.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
-### Remova pessoas da enquete
+### Remova eleitores e edite pesos do voto
 
 Selecione o botão de lixeira ao lado de uma pessoa e confirme **Remover eleitor** para retirar o direito dela de votar nesta enquete. Por exemplo, alguém que está preparando uma votação de um conselho pode remover a si mesmo se não tiver direito a voto.
 
 ![A janela Gerenciar eleitores mostrando os eleitores existentes, com o botão de lixeira de um eleitor destacado](proposal_invite_remove.png)
 
-Não é possível remover pessoas de uma enquete anônima. Nas enquetes com [pesos do voto](/en/user_manual/polls/weighted_voting), os admins da conversa também podem revisar e editar os pesos aqui.
+Não é possível remover eleitores de uma enquete anônima depois que a votação abre.
+
+Nas enquetes com [votação ponderada](/en/user_manual/polls/weighted_voting), os admins da conversa podem selecionar o peso ao lado do nome de qualquer eleitor para editá-lo ou selecionar **Defina todos os pesos de voto** para redefinir o peso de todos. Em enquetes anônimas com votação ponderada, os pesos do voto só podem ser editados antes de a votação abrir.
 
 <!-- translation-section: remind-people-to-vote -->
 
+## Lembre os eleitores e confira o histórico
+
+<!-- translation-section: remind -->
+
 ### Lembre as pessoas de votar
 
-Selecione **Lembrar** na enquete, escolha os destinatários (como **Pessoas que não votaram**), adicione uma mensagem e selecione **Lembrar** para enviá-la.
+Selecione **Lembrar** em uma enquete aberta, escolha os destinatários (como **Pessoas que não votaram**), adicione uma mensagem e selecione **Lembrar** para enviá-la.
 
 Para lembrar eleitores em várias enquetes abertas de uma vez, abra a aba **Enquetes**, selecione os ícones das enquetes que você deseja incluir e escolha **Lembrar**. Você pode lembrar as pessoas que não votaram ou todos os convidados para votar; se alguma enquete selecionada for anônima, os lembretes só poderão ser enviados para todos os convidados para votar.
 
@@ -144,14 +152,7 @@ Abra o menu de três pontos (**⋯**) da enquete e selecione **Histórico de not
 
 ![Histórico de notificações mostrando os destinatários de um convite para uma enquete](../settings/proposal_notification_history.png)
 
-<!-- translation-section: close-early -->
+<a id="close-early"></a>
+<a id="reopen"></a>
 
-### Encerre antecipadamente
-
-Selecione **Fechar cedo** quando todas as pessoas já tiverem votado ou quando a enquete não precisar mais permanecer aberta.
-
-<!-- translation-section: reopen -->
-
-### Reabra
-
-Selecione **Reabrir** em uma enquete encerrada e defina uma nova data e hora de encerramento. Enquetes que ocultam os resultados até o encerramento da votação, incluindo enquetes anônimas, não podem ser reabertas; você pode prorrogar o horário de encerramento enquanto elas ainda estiverem abertas.
+Para abrir, reagendar, encerrar antecipadamente ou reabrir uma enquete, consulte [Gerenciando uma enquete](../settings/#open-reschedule-close-or-reopen).

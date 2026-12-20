@@ -30,7 +30,14 @@ If your group uses weighted voting for a regular process, enable **Use weighted 
 
 Weighted voting works with these poll types: [Proposal](/en/user_manual/polls/proposals), [Choose](/en/user_manual/polls/choose), [Score](/en/user_manual/polls/score), [Allocate](/en/user_manual/polls/allocate), and [Rank](/en/user_manual/polls/rank).
 
-You can combine weighted voting with [anonymous voting](/en/user_manual/polls/anonymous_voting) in those same poll types. When both settings are on, you can add voters, adjust individual vote weights, or remove voters in **Manage voters** before opening voting. Once voting opens, vote weights lock and each vote is added straight into the weighted totals rather than stored as an individual ballot. Results show weighted totals only, without per-option voter counts.
+You can combine weighted voting with [anonymous voting](/en/user_manual/polls/anonymous_voting) in those same poll types. When both settings are enabled, set up the poll as follows:
+
+1. In step 1 (**Details**), enable both **Votes are anonymous** and **Use weighted voting**.
+2. In step 2 (**Voters**), choose who will vote.
+3. In step 3 (**Open & close**), select **Save as draft (open later)** if you need to adjust individual vote weights beyond your group's defaults.
+4. Open **Manage voters** on the draft poll to adjust individual weights or remove voters, then select **Open voting**.
+
+Once voting opens, vote weights lock permanently and each vote is added straight into the weighted totals rather than stored as an individual ballot. Results show weighted totals only, without per-option voter counts.
 
 Select **Manage voters**, then select the weight beside someone's name to change one voter's weight, or select **Set all vote weights** to change everyone's. You can copy each member's weight from the group or give everyone the same value. Voters who are not group members receive a weight of `1`. On anonymous weighted polls, vote weights can only be changed before voting opens.
 

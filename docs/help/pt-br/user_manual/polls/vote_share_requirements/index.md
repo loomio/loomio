@@ -1,22 +1,22 @@
 ---
 title: Requisitos de percentual de votos
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 20f476845c65dde0
   eligible-voters-and-votes-cast: b1f19f309c2e98e7
   different-vote-share-requirements: f232651ad65ae078
   detailed-example: d26fa9094f475697
-  exclude-from-votes-cast: 65d5acceb0de4db3
+  exclude-from-votes-cast: b5571138d7e6b6ad
 title_source: a654891ca817844e
 title_generated: 4b196ba8657cc416
 ---
@@ -49,7 +49,7 @@ Com a [votação ponderada](/en/user_manual/polls/weighted_voting), ambas as bas
 
 ## Excluir uma opção dos votos lançados
 
-Marque **Excluir dos votos emitidos** em uma opção de resposta — mais comumente **Abstenção** — quando suas regras contarem as abstenções para a participação e o quórum, mas as deixarem fora do percentual de votos lançados.
+Marque **Contar apenas para o quórum** em uma opção **Abstenção** quando suas regras contarem as abstenções para a participação e o quórum sem diluir o percentual de votos lançados para outras opções.
 
 Por exemplo, em uma proposta com **Sim**, **Não** e **Abstenção**, excluir **Abstenção** dos votos lançados e definir **Sim** como **Mais de 50% de Votos lançados** significa que a proposta é aprovada sempre que mais pessoas votam **Sim** do que **Não**, independentemente de quantas escolhem **Abstenção**. Quem vota **Abstenção** continua contando para a participação e o quórum.
 

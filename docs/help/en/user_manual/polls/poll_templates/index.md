@@ -93,7 +93,7 @@ Define options so participants can tell them apart without guessing. Meanings sh
 
 Set a default duration that fits most uses of the template. The author can change the closing time for an individual vote.
 
-Use **Who can vote?** to choose which audience is preselected in [Manage voters](../manage_voters/) whenever someone starts a vote from this template: **Everyone in the group**, **Delegates**, or **Selected people only**.
+Use **Who can vote?** to choose which audience is preselected in step 2 (**Voters**) whenever someone starts a vote from this template: **Everyone in the group**, **Delegates**, or **Selected people only**. See [Manage voters](../manage_voters/).
 
 Other defaults control result visibility, anonymous voting, [weighted voting](../weighted_voting/), vote-reason requirements, reminders, [quorum](../quorum/), [vote share requirements](../vote_share_requirements/), and method-specific behavior. See [Proposal and poll settings](../settings/) for details.
 

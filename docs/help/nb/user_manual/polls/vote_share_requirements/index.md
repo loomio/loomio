@@ -4,21 +4,21 @@ sections:
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 2d559557ccb54d1d
   eligible-voters-and-votes-cast: eca766e70e059b97
   different-vote-share-requirements: '08f6bc890aa7e83b'
   detailed-example: a4f46bad29c9712a
-  exclude-from-votes-cast: b91f627f9872170d
+  exclude-from-votes-cast: 2af588e0bea219a2
 title: Krav til stemmeandel
 title_source: a654891ca817844e
 title_generated: 778ab67ce1681a57
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Med [vektet avstemning](/en/user_manual/polls/weighted_voting) brukes stemmevekt
 
 ## Utelat et alternativ fra avgitte stemmer
 
-Kryss av for **Utelat fra avgitte stemmer** på et svaralternativ – som regel **Avstår** – når reglene dine teller avholdende stemmer med i deltakelse og kvorum, men utelater dem fra prosentandelen av avgitte stemmer.
+Kryss av for **Tell kun mot kvorum** på et **Avstår**-alternativ når reglene dine teller avholdende stemmer med i deltakelse og kvorum uten å vanne ut prosentandelen av avgitte stemmer for andre alternativer.
 
 For eksempel, i et forslag med **Ja**, **Nei** og **Avstår**, vil det å utelate **Avstår** fra avgitte stemmer og sette **Ja** til **Mer enn 50 % av Avgitte stemmer** bety at forslaget blir vedtatt når flere stemmer **Ja** enn **Nei**, uavhengig av hvor mange som velger **Avstår**. Alle som stemmer **Avstår**, teller fortsatt med i deltakelse og kvorum.
 

@@ -3,7 +3,7 @@ sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -11,18 +11,18 @@ generated:
   introduction: 9d911278efc9426c
   when-to-use-choose: 441a8ef1efee2b01
   example-set-a-planning-meeting-agenda: 5880506e13e878d2
-  set-up-the-poll: f804c63d30921b07
+  set-up-the-poll: 6c90b14565051294
   vote: 347a89f96e3f5646
   read-the-results: b8970e6b1aadafb2
   share-an-outcome: 69dfcd5d81f9538d
 title: Valik
 title_source: c7f937836f5d82d5
 title_generated: 79f57ab03d15c901
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -62,7 +62,7 @@ Määra mõlemad piirangud väärtusele 1, kui osalejad peavad valima täpselt �
 
 Valiku tähenduse või lisaselgituse lisamiseks klõpsa valiku kõrval oleval pliiatsiikoonil. See aitab, kui lühikest valiku nime võib mõista mitmeti.
 
-Jaotises **Rohkem seadeid** lülita sisse **Näita valikuid juhuslikus järjekorras**, et vältida esimesele valikule eelise andmist.
+Lülita hääletusvormis sisse **Näita valikuid juhuslikus järjekorras**, et vältida esimesele valikule eelise andmist.
 
 <!-- translation-section: vote -->
 

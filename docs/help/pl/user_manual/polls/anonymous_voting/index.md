@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 37c0afe6f2bf8e21
-  how-anonymous-voting-protects-voters: 440147a81d585126
+  how-anonymous-voting-protects-voters: 27f40403da0b7afd
   while-voting-is-open: 6d759063304d0138
   votes-cannot-be-changed: 7064ebfdad495cf7
   why-anonymous-votes-do-not-have-reasons: e26baf34422e9b4d
-  results-and-exports: bedf8f111250730f
-  participation-verification: bf071d6654df2284
+  results-and-exports: 6b014a3951097f64
+  participation-verification: d6deaa5c73d855da
   reminders: dffdf63f4ebbcf89
   what-coordinators-and-administrators-can-see: 38589278b49d7220
   limits-of-anonymous-voting: e251e6d72a8810a7
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 0da2ad9f7eabb7a4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Anonimowa ankieta przechowuje dwa oddzielne zbiory danych:
 
 To rozdzielenie następuje podczas zapisywania głosu — nie polega jedynie na ukrywaniu imion i nazwisk w interfejsie.
 
-![Ustawienie Anonimowe głosowanie w sekcji Więcej ustawień podczas tworzenia ankiety](anonymous_setting.png)
+![Ustawienie Anonimowe głosowanie podczas tworzenia ankiety](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Po zamknięciu ankiety Loomio oblicza wyniki na podstawie głosów oddzielonych 
 
 Loomio nie publikuje identyfikatorów głosów, kolejności ani czasu ich oddania. Eksporty ankiet zawierają tylko zbiorcze wyniki, bez osobnego wiersza dla każdego głosu. Jedynym wyjątkiem są zamknięte wybory STV, które można wyeksportować w formacie BLT w celu ponownego przeliczenia głosów. Eksport BLT zawiera rankingi kandydatów (zgrupowane, gdy kilka kart do głosowania jest identycznych), bez tożsamości głosujących ani metadanych kart do głosowania.
 
-Gdy w anonimowej ankiecie włączone jest również [głosowanie ważone](/en/user_manual/polls/weighted_voting), Loomio zapisuje wagę każdego uprawnionego głosującego w momencie jego dodania i blokuje wagi po otwarciu głosowania. Zamiast przechowywać pojedyncze karty do głosowania, każdy oddany głos jest bezpośrednio dodawany do sum ważonych dla poszczególnych opcji. Po zamknięciu ankiety wyniki pokazują wyłącznie sumy ważone, bez liczby głosujących dla poszczególnych opcji.
+Gdy w anonimowej ankiecie włączone jest również [głosowanie ważone](/en/user_manual/polls/weighted_voting), przed otwarciem głosowania możesz dodawać głosujących, dostosowywać indywidualne wagi lub usuwać głosujących w sekcji **Zarządzaj wyborcami**. Po otwarciu głosowania wagi są trwale blokowane, a każdy oddany głos jest bezpośrednio dodawany do sum ważonych dla poszczególnych opcji, zamiast być przechowywany jako pojedyncza karta do głosowania. Po zamknięciu ankiety wyniki pokazują wyłącznie sumy ważone, bez liczby głosujących dla poszczególnych opcji.
 
 Po zamknięciu anonimowej ankiety nie można wznowić w niej głosowania.
 
@@ -134,7 +134,7 @@ Członkowie grupy i głosujący w ankiecie widzą też, kiedy każda osoba doł�
 
 Ponieważ każdy, kto widzi wyniki, może sprawdzić, kto oddał głos, jednomyślny wynik może ujawnić wybory poszczególnych osób. Na przykład jeśli każdy głos to „Zgadzam się”, wszyscy głosujący wyrazili zgodę.
 
-Administratorzy mogą dodawać uprawnionych głosujących, gdy głosowanie trwa, nawet jeśli inni już oddali głos. Z anonimowej ankiety nie można usuwać osób już uprawnionych do głosowania.
+Administratorzy mogą dodawać uprawnionych głosujących przed otwarciem głosowania lub gdy głosowanie trwa, nawet jeśli inni już oddali głos. Głosujących można usuwać z anonimowej ankiety tylko przed otwarciem głosowania.
 
 <!-- translation-section: reminders -->
 

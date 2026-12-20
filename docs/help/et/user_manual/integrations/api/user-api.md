@@ -43,17 +43,17 @@ sections:
   example: 7cab9083deb72c59
   polls: 821dcd89b5460804
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   edit-poll-detailed-options: 2be9b78ff51be3ec
   soft-delete-poll: 740d74b8f48adfd8
@@ -119,17 +119,17 @@ generated:
   example: 6ffb9c12ceedbb6a
   polls: a89e0741b0f5fad0
   create-poll: 6696d57f049abd4e
-  params-9: fa933664461ca115
-  example-12: e700360d25d9ed37
-  poll-many-options: 5f12ed36e2eef4e1
-  poll-detailed-options: f3942e42502bfe2b
+  params-9: 605c1160b96bc4f8
+  example-12: 76863cb5c723c95a
+  poll-many-options: 4e97652bb445961e
+  poll-detailed-options: c8334db3ee211aec
   show-poll: c32010c21338596f
   example-13: 216fbfdd816b9d06
-  list-polls: 40bd421f4f7476e6
+  list-polls: 0d4f063a76a1613a
   params-10: 352c2de15416b377
   example-14: e3349d2ef0f1e840
   edit-poll: 55de43f936552542
-  params-11: f6de33f7a9427b40
+  params-11: 94378633399f9b1f
   example-15: 9e9c9ce179144ea4
   edit-poll-detailed-options: '08e124efbd22dbab'
   soft-delete-poll: cb597bba56f34aa2
@@ -156,8 +156,8 @@ title_source: c23fb6526b722360
 title_generated: cb1ff571badc8897
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 ---
 
@@ -728,7 +728,8 @@ Loo hääletus API-võtme kasutajana.
 | `poll_options_attributes` | Alternatiiv parameetrile `options`: valikuobjektide massiiv nimede, tähenduste, viipade, ikoonide ja järjekorraga. Vaata jaotist [Loo üksikasjalike valikutega hääletus](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Sõne, valikuline. Ühine viip hääle põhjenduse jaoks, mida kasutavad valikupõhiste viipadeta hääletusetüübid, näiteks `poll`, `score` ja `ranked_choice` |
 | `stance_reason_required` | Sõne, vaikimisi `optional`. Väärtused: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Kaks viimast kehtivad ikoonide `disagree` ja `block` puhul. Anonüümsed hääletused keelavad hääle põhjendused |
-| `closing_at` | ISO 8601 sõne või null, vaikimisi null. Näide: `2026-09-01T12:00:00Z`. Kui väärtus on null, on hääletamine keelatud ja hääletus loetakse pooleliolevaks |
+| `opening_at` | ISO 8601 sõne või null, vaikimisi null. Näide: `2026-08-25T12:00:00Z`. Kui väärtus on null, jääb hääletamine mustandina suletuks. Määra praegune või minevikus olev aeg (koos tulevase parameetriga `closing_at`), et avada kohe, või tulevane aeg, et ajastada avamine |
+| `closing_at` | ISO 8601 sõne või null, vaikimisi null. Näide: `2026-09-01T12:00:00Z`. Hääletamise avamiseks peab olema tulevikus |
 | `specified_voters_only` | Tõeväärtus, valikuline, vaikimisi väär. Kui tõene, saavad hääletada ainult määratud inimesed. Kui väär, kutsutakse hääletama kõik grupi liikmed |
 | `hide_results` | Sõne, valikuline, vaikimisi `off`. Väärtused: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Tõeväärtus, vaikimisi väär. Kuvab valikud hääletajatele juhuslikus järjekorras |
@@ -755,6 +756,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -766,7 +768,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Loo paljude valikutega mustandhääletus
 
-Saada kõik valikute nimed massiivis `options`. Parameetri `closing_at` väljajätmine loob poolelioleva hääletuse, kus hääletamine on keelatud; see ei peida hääletust inimeste eest, kes saavad selle lõime lugeda. Lisa tulevane `closing_at`, kui oled valmis hääletamise avama.
+Saada kõik valikute nimed massiivis `options`. Parameetri `opening_at` (või `closing_at`) väljajätmine loob avamata mustandhääletuse, kus hääletamine on keelatud; see ei peida hääletust inimeste eest, kes saavad selle lõime lugeda. Määra `opening_at` ja tulevane `closing_at`, kui oled valmis hääletamise avama.
 
 Lisa kõik oma valikute nimed massiivi:
 
@@ -861,7 +863,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Need näited jätavad parameetri `closing_at` välja, nii et hääletamine jääb keelatuks kuni tulevase lõppkuupäeva määramiseni.
+Need näited jätavad parameetrid `opening_at` ja `closing_at` välja, nii et hääletamine jääb keelatuks kuni nende määramiseni.
 
 <!-- translation-section: show-poll -->
 
@@ -888,7 +890,7 @@ Loetle grupis API-võtme kasutajale nähtavad hääletused, sealhulgas eraldisei
 
 Otsuse oleku kuvamiseks arutelude kõrval päri sama grupi arutelud ja hääletused (kasutades hääletuste jaoks `status=all`) ning sobita nende `topic_id` väärtused. Päri kõik leheküljed parameetrite `limit` ja `offset` abil. Arutelul võib olla mitu hääletust, seega vali, milline hääletus määrab kuvatava oleku, näiteks kõige hiljem loodud hääletus.
 
-Mitte-null `closed_at` tähistab suletud hääletust ja null `closing_at` tähistab mustandit. Kui hääletusel on järeldus, viitab selle `current_outcome_id` kirjele vastuse massiivis `outcomes`; sobita selle kirje `poll_id` hääletuse `id`-ga.
+Mitte-null `closed_at` tähistab suletud hääletust ja null `opened_at` tähistab avamata hääletust (ajastatud, kui `opening_at` on määratud, muidu mustand). Kui hääletusel on järeldus, viitab selle `current_outcome_id` kirjele vastuse massiivis `outcomes`; sobita selle kirje `poll_id` hääletuse `id`-ga.
 
 Ühe arutelu puhul saad ka [lugeda selle lõime üksusi](#read-thread) otspunktiga `GET /api/user0/threads/:topic_id/items`. See tagastab lõime hääletused ja järeldused koos selle muude üksustega. Kogu lõime kättesaamiseks päri kõik leheküljed.
 
@@ -937,6 +939,7 @@ Muuda hääletust API-võtme kasutajana. Kehtivad samad õigused nagu Loomios: k
 | `poll_options_attributes` | Alternatiiv parameetrile `options`. Uuenda üksikasjalikke valikuobjekte `id` järgi, lisa objekte ilma `id`-ta või eemalda valik parameetritega `id` ja `_destroy: true`. Välja jäetud valikud jäävad muutmata |
 | `reason_prompt` | Uuendatud ühine põhjenduse viip hääletustüüpidele, millel pole valikupõhiseid viipasid |
 | `stance_reason_required` | Uuendatud põhjenduse nõue; kehtivad samad väärtused nagu hääletuse loomisel |
+| `opening_at` | ISO 8601 sõne või null. Määra praegune või minevikus olev aeg (koos vähemalt ühe hääletaja ja tulevase parameetriga `closing_at`), et avada hääletamine kohe, või tulevane aeg, et ajastada avamine |
 | `closing_at` | ISO 8601 sõne või null |
 | `recipient_audience` | `group` või null. Kui `group`, teavitatakse kogu gruppi |
 | `recipient_user_ids` | Kasutajate ID-de massiiv, keda teavitada või kutsuda |

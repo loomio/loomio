@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
   results: cbb438f53925b3c1
 generated:
   introduction: fc4c20a76aeac3fb
   set-members-vote-weights: f8f5788c57d411b2
-  use-weighted-voting-in-a-poll: b15b6731d9a69408
+  use-weighted-voting-in-a-poll: 0cfc5f5742316bcf
   results: 667b00e3021da953
 title: Painotettu äänestys
 title_source: 0b971991dfcacbab
 title_generated: 6c6d53a110e6e406
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 needs_review:
   results: use "Pisteytys" instead of "pisteet" for "Score"
 ---
@@ -45,7 +45,7 @@ Jäsenen äänipaino kopioidaan jokaiseen kyselyyn, kun hänet lisätään siihe
 
 ## Käytä painotettua äänestystä kyselyssä
 
-Avaa kyselylomakkeen **Lisää asetuksia** ja valitse **Käytä painotettua äänestystä**. Voit ottaa painotetun äänestyksen käyttöön tai poistaa sen käytöstä äänestyksen alettua. Kun poistat sen käytöstä, kyselyn kaikkien äänipainojen arvoksi asetetaan `1`, ja kaikki kyseiseen kyselyyn määritetyt mukautetut äänipainot menetetään.
+Valitse kyselylomakkeessa **Käytä painotettua äänestystä**. Voit ottaa painotetun äänestyksen käyttöön tai poistaa sen käytöstä äänestyksen alettua. Kun poistat sen käytöstä, kyselyn kaikkien äänipainojen arvoksi asetetaan `1`, ja kaikki kyseiseen kyselyyn määritetyt mukautetut äänipainot menetetään.
 
 Jos ryhmäsi käyttää painotettua äänestystä vakiintuneessa prosessissa, ota [kyselymallissa](/en/user_manual/polls/poll_templates) käyttöön **Käytä painotettua äänestystä**. Tästä mallista aloitetut kyselyt käyttävät painotettua äänestystä oletusarvoisesti.
 
@@ -53,9 +53,16 @@ Jos ryhmäsi käyttää painotettua äänestystä vakiintuneessa prosessissa, ot
 
 Painotettu äänestys toimii seuraavissa kyselytyypeissä: [Ehdotus](/en/user_manual/polls/proposals), [Valinta](/en/user_manual/polls/choose), [Pisteytys](/en/user_manual/polls/score), [Pistejako](/en/user_manual/polls/allocate) ja [Järjestys](/en/user_manual/polls/rank).
 
-Voit yhdistää painotetun äänestyksen ja [anonyymin äänestyksen](/en/user_manual/polls/anonymous_voting) näissä samoissa kyselytyypeissä. Kun molemmat ovat käytössä, Loomio lukitsee äänipainot äänestyksen alkaessa ja lisää jokaisen äänen suoraan painotettuihin kokonaismääriin sen sijaan, että yksittäiset äänestysliput tallennettaisiin. Tuloksissa näkyvät vain painotetut kokonaismäärät ilman vaihtoehtokohtaisia äänestäjämääriä.
+Voit yhdistää painotetun äänestyksen ja [anonyymin äänestyksen](/en/user_manual/polls/anonymous_voting) näissä samoissa kyselytyypeissä. Kun molemmat ovat käytössä, määritä kysely seuraavasti:
 
-Nimetyissä kyselyissä voit muuttaa yhden äänestäjän äänipainoa valitsemalla **Hallitse äänestäjiä** ja sitten hänen nimensä vieressä olevan äänipainon, tai muuttaa kaikkien äänipainoja valitsemalla **Aseta kaikki äänipainotukset**. Voit kopioida kunkin jäsenen äänipainon ryhmästä tai antaa kaikille saman arvon. Äänestäjät, jotka eivät ole ryhmän jäseniä, saavat äänipainon `1`.
+1. Ota vaiheessa 1 (**Tiedot**) käyttöön sekä **Äänet ovat anonyymejä** että **Käytä painotettua äänestystä**.
+2. Valitse vaiheessa 2 (**Äänestäjät**), ketkä äänestävät.
+3. Valitse vaiheessa 3 (**Avaa ja sulje**) **Tallenna luonnoksena (avaa myöhemmin)**, jos sinun täytyy muokata yksittäisiä äänipainoja ryhmäsi oletusarvoista poikkeaviksi.
+4. Avaa luonnoskyselyssä **Hallitse äänestäjiä** muokataksesi yksittäisiä äänipainoja tai poistaaksesi äänestäjiä ja valitse sitten **Avaa äänestys**.
+
+Kun äänestys alkaa, äänipainot lukittuvat pysyvästi ja jokainen ääni lisätään suoraan painotettuihin kokonaismääriin sen sijaan, että yksittäiset äänestysliput tallennettaisiin. Tuloksissa näkyvät vain painotetut kokonaismäärät ilman vaihtoehtokohtaisia äänestäjämääriä.
+
+Valitse **Hallitse äänestäjiä** ja sitten äänipaino henkilön nimen vierestä muuttaaksesi yhden äänestäjän äänipainoa, tai valitse **Aseta kaikki äänipainotukset** muuttaaksesi kaikkien äänipainoja. Voit kopioida kunkin jäsenen äänipainon ryhmästä tai antaa kaikille saman arvon. Äänestäjät, jotka eivät ole ryhmän jäseniä, saavat äänipainon `1`. Anonyymeissä painotetuissa kyselyissä äänipainoja voi muuttaa vain ennen äänestyksen avaamista.
 
 ![Kyselyn äänestäjät ja heidän yksilölliset äänipainonsa](poll-voter-weights.png)
 

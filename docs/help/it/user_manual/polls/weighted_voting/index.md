@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
   results: cbb438f53925b3c1
 generated:
   introduction: 3e93dcac18860419
   set-members-vote-weights: 222fa7b354fd7f17
-  use-weighted-voting-in-a-poll: 9a37c9622ad8f344
+  use-weighted-voting-in-a-poll: 7a2ff1777dfc90b9
   results: 9c5a353e88aee2a5
 title: Voto ponderato
 title_source: 0b971991dfcacbab
 title_generated: bf17af91b8f4e433
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Il peso del voto di un membro viene copiato in ogni sondaggio quando il membro v
 
 ## Usa il voto ponderato in un sondaggio
 
-Apri **Altre impostazioni** nel modulo del sondaggio e seleziona **Usa il voto ponderato**. Puoi attivare o disattivare il voto ponderato dopo l'apertura della votazione. Disattivandolo, tutti i pesi di voto nel sondaggio vengono reimpostati a `1` e tutti i pesi personalizzati per quel sondaggio vengono persi.
+Nel modulo del sondaggio, seleziona **Usa il voto ponderato**. Puoi attivare o disattivare il voto ponderato dopo l'apertura della votazione. Disattivandolo, tutti i pesi di voto nel sondaggio vengono reimpostati a `1` e tutti i pesi personalizzati per quel sondaggio vengono persi.
 
 Se il tuo gruppo usa il voto ponderato per un processo regolare, attiva **Usa il voto ponderato** in un [modello di sondaggio](/en/user_manual/polls/poll_templates). I sondaggi avviati da quel modello useranno il voto ponderato per impostazione predefinita.
 
@@ -51,9 +51,16 @@ Se il tuo gruppo usa il voto ponderato per un processo regolare, attiva **Usa il
 
 Il voto ponderato funziona con questi tipi di sondaggio: [Proposta](/en/user_manual/polls/proposals), [Scelta](/en/user_manual/polls/choose), [Punteggio](/en/user_manual/polls/score), [Ripartizione](/en/user_manual/polls/allocate) e [Classifica](/en/user_manual/polls/rank).
 
-Puoi combinare il voto ponderato con il [voto anonimo](/en/user_manual/polls/anonymous_voting) negli stessi tipi di sondaggio. Quando entrambe le impostazioni sono attive, Loomio blocca i pesi di voto all'apertura della votazione e somma ogni voto direttamente nei totali ponderati, anziché salvare le singole schede. I risultati mostrano solo i totali ponderati, senza il numero di elettori per opzione.
+Puoi combinare il voto ponderato con il [voto anonimo](/en/user_manual/polls/anonymous_voting) negli stessi tipi di sondaggio. Quando entrambe le impostazioni sono attive, configura il sondaggio in questo modo:
 
-Nei sondaggi non anonimi, seleziona **Gestisci gli elettori**, poi seleziona il peso del voto accanto al nome di un elettore per modificarlo, oppure seleziona **Imposta tutti i pesi di voto** per modificare quello di tutti. Puoi copiare dal gruppo il peso del voto di ciascun membro oppure dare a tutti lo stesso valore. Gli elettori che non sono membri del gruppo ricevono un peso del voto di `1`.
+1. Nel passaggio 1 (**Dettagli**), attiva sia **I voti sono anonimi** sia **Usa il voto ponderato**.
+2. Nel passaggio 2 (**Elettori**), scegli chi voterà.
+3. Nel passaggio 3 (**Apertura e chiusura**), seleziona **Salva come bozza (apri più tardi)** se devi modificare i singoli pesi di voto rispetto ai valori predefiniti del tuo gruppo.
+4. Apri **Gestisci gli elettori** nella bozza del sondaggio per modificare i singoli pesi o rimuovere elettori, poi seleziona **Apri la votazione**.
+
+Una volta aperta la votazione, i pesi di voto si bloccano definitivamente e ogni voto viene sommato direttamente nei totali ponderati anziché essere salvato come scheda individuale. I risultati mostrano solo i totali ponderati, senza il numero di elettori per opzione.
+
+Seleziona **Gestisci gli elettori**, poi seleziona il peso del voto accanto al nome di un elettore per modificarlo, oppure seleziona **Imposta tutti i pesi di voto** per modificare quello di tutti. Puoi copiare dal gruppo il peso del voto di ciascun membro oppure dare a tutti lo stesso valore. Gli elettori che non sono membri del gruppo ricevono un peso del voto di `1`. Nei sondaggi anonimi ponderati, i pesi di voto possono essere modificati solo prima dell'apertura della votazione.
 
 ![Elettori in un sondaggio con pesi di voto individuali](poll-voter-weights.png)
 

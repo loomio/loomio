@@ -211,6 +211,7 @@ de:
       templates_cannot_close: Vorlagen können nicht geschlossen werden
       poll_options_dont_match: Ein Fehler in Loomio hat verhindert, dass deine Stimme gespeichert wurde. Wir arbeiten an der Behebung. Bitte lade die Seite neu und versuche es erneut.
       opening_at_before_closing_at: Das Startdatum muss vor dem Enddatum liegen
+      must_have_voters: Vor dem Öffnen muss mindestens eine abstimmende Person hinzugefügt werden
     export:
       title: Titel
       author: Autor

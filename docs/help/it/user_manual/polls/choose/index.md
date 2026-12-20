@@ -1,15 +1,15 @@
 ---
 title: Scegliere
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: a925643d878f8468
   when-to-use-choose: 9d8bba610e7a8579
   example-set-a-planning-meeting-agenda: 0d376448f3ceeb02
-  set-up-the-poll: 4e5c98568ebd9419
+  set-up-the-poll: 109ae411219035c6
   vote: f40f77d8754f2145
   read-the-results: a9da8de455833461
   share-an-outcome: 9f40d81be4b28aef
@@ -62,7 +62,7 @@ Imposta entrambi i limiti a 1 quando i partecipanti devono scegliere esattamente
 
 Seleziona l'icona della matita accanto a un'opzione per aggiungere un significato o un'ulteriore spiegazione. È utile quando un nome breve dell'opzione potrebbe essere interpretato in modi diversi.
 
-In **Altre impostazioni**, attiva **Mostra le opzioni in ordine casuale** per evitare di dare un vantaggio alla prima opzione.
+Attiva **Mostra le opzioni in ordine casuale** nel modulo del sondaggio per evitare di dare un vantaggio alla prima opzione.
 
 <!-- translation-section: vote -->
 

@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 2e3b643ca88774fc
+  introduction: 3380862ee01c4368
   contacting-someone-via-a-direct-discussion: 2d930e0804bd3288
 title: Tiešie pavedieni
 title_source: 565588ff02b16f9f
 title_generated: 1aab015c1fe465d7
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Tiešie pavedieni atbalsta tos pašus komentārus, aptaujas un formatēšanas r�
 
 ![Tiešā pavediena forma ar Raienu Tani laukā Uzaicināt un bez grupas izvēlnes](direct-discussion-example.png)
 
-Lai sāktu atsevišķu tiešo aptauju, atver **Aptaujas** sadaļā **Tiešie** un izvēlies **Jauna tiešā aptauja**. Tiešā aptauja ir redzama tikai tevis uzaicinātajiem cilvēkiem. Pēc tās izveides izmanto [Balsotāju pārvaldība](/en/user_manual/polls/manage_voters), lai uzaicinātu cilvēkus vai e-pasta adreses.
+Lai sāktu atsevišķu tiešo aptauju, atver **Aptaujas** sadaļā **Tiešie** un izvēlies **Jauna tiešā aptauja**. Tiešā aptauja ir redzama tikai tevis uzaicinātajiem cilvēkiem. Pievieno cilvēkus vai e-pasta adreses 2. solī (**Balsotāji**) aptaujas izveides laikā vai pēc tam atver [Balsotāju pārvaldība](/en/user_manual/polls/manage_voters).
 
 ![Sadaļa Tiešie sānjoslā, kurā redzami tiešie pavedieni](direct-discussion-sidebar.png)
 

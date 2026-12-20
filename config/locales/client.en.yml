@@ -2916,11 +2916,8 @@ en:
     closing_hour: Closing time
     invalid_date: Invalid date
   poll_common_opening_at_field:
-    voting_opens_immediately: Voting opens immediately
     opening_date: Opening date
     opening_hour: Opening time
-    scheduled_hint: The poll will be visible but not votable until the opening time.
-    draft_hint: This poll will be saved as a draft. Set an opening date or check "Voting opens immediately" when you're ready to start voting.
   poll_card:
     poll_type_by_name: "%{poll_type} by %{name}"
     started_by: Started by %{name}
@@ -2991,7 +2988,6 @@ en:
     voter_page_count: "%{first}–%{last} of %{total}"
     weighted_voting: Weighted voting
     anonymous_weighted_voting_note: "With anonymous voting, results show only weighted totals and vote weights lock once voting opens. Distinct or large weights can still reveal how some people voted."
-    weighted_voting_is_not_available_with_anonymous_voting: "Weighted voting is not available with anonymous voting"
     give_voters_different_vote_weights: Give voters different vote weights. Results show both the plain and the weighted totals.
     use_weighted_voting: Use weighted voting
     weighted_voting_off_warning: Turning off weighted voting sets every vote weight to 1. Any vote weights you changed for this poll will be lost.
@@ -3028,8 +3024,6 @@ en:
     quorum_tip_vote_share_requirement: 'Tip: You can also specify the level of agreement required for a proposal to pass. Edit an option to define vote share requirement'
     deadline: Deadline
     how_much_time_to_vote: How much time will you give people to vote?
-    voting_duration: Duration
-    voting_duration_hint: When does voting open and when does it close?
     notify_everyone_when_poll_starts: Notify everyone when %{poll_type} starts
     option_has_votes_confirm_delete: Some people have voted for this option, are you sure you want to delete it?
     example_title: Example title
@@ -3039,7 +3033,6 @@ en:
     advanced_settings: Advanced settings
     show_advanced_settings: Show advanced settings
     hide_advanced_settings: Hide advanced settings
-    more_settings: More settings
     choose_at_least: Choose at least
     choose_at_most: Choose at most
     please_review_the_form: Please review the form
@@ -3111,9 +3104,6 @@ en:
     stance_reason_disabled: Disabled
     stance_reason_is_required: Please provide a reason with your vote
     limit_reason_length: Limit reason to maximum 500 characters
-    save_poll: Save poll
-    start_poll_type: Start %{poll_type}
-    create_poll_type: Create %{poll_type}
     share_poll_type: Share %{poll_type}
     who_may_vote: Who may vote on this %{poll_type}?
     update: Update
@@ -3154,7 +3144,6 @@ en:
     new_thread_members_receive_votes: New thread members automatically receive a vote
     no_delegates_in_group_hint: This template defaults to delegates, but no members of this group are marked as delegates yet.
     poll_type_created: "%{poll_type} created"
-    poll_type_started: "%{poll_type} started"
     poll_type_updated: "%{poll_type} updated"
     reason_prompt: Reason prompt
     each_option_has_own_reason_prompt: Each option has its own reason prompt. Edit an option to view or change its prompt.
@@ -3238,7 +3227,6 @@ en:
   poll_meeting_time_field:
     add_time_slot: Add time slot
     new_time_slot: New time slot
-    closing_hour: Closing hour
   poll_proposal_vote_form:
     default_reason_placeholder: Please explain your reasoning
     abstain_reason_placeholder: Let people know why you’re opting out of this decision

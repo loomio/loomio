@@ -1,15 +1,15 @@
 ---
 title: Directe threads
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: dd88e4e6fdf747a9
+  introduction: d295614c2c8375f3
   contacting-someone-via-a-direct-discussion: 68cbb2b2dccb7700
 title_source: 565588ff02b16f9f
 title_generated: fa46d80d295cf4de
@@ -31,7 +31,7 @@ Directe threads ondersteunen dezelfde reacties, peilingen en opmaakhulpmiddelen 
 
 ![Een formulier voor een directe thread met Ryan Tane in het veld Uitnodigen en zonder groepskiezer](direct-discussion-example.png)
 
-Open **Peilingen** onder **Direct** en selecteer **Nieuwe directe peiling** om een op zichzelf staande directe peiling te starten. Een directe peiling is alleen zichtbaar voor de mensen die je uitnodigt. Gebruik na het aanmaken [Kiezers beheren](/en/user_manual/polls/manage_voters) om mensen of e-mailadressen uit te nodigen.
+Open **Peilingen** onder **Direct** en selecteer **Nieuwe directe peiling** om een op zichzelf staande directe peiling te starten. Een directe peiling is alleen zichtbaar voor de mensen die je uitnodigt. Voeg mensen of e-mailadressen toe in stap 2 (**Kiezers**) tijdens het aanmaken van de peiling, of open daarna [Kiezers beheren](/en/user_manual/polls/manage_voters).
 
 ![Direct in de zijbalk met directe threads](direct-discussion-sidebar.png)
 

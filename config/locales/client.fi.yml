@@ -1121,6 +1121,8 @@ fi:
       poll_announced:
         title: Kutsu äänestämään
         helptext: Kenet haluaisit kutsua äänestämään?
+      added_without_notification: "%{count} henkilöä lisätään ilman ilmoitusta."
+      added_without_notification_singular: 1 henkilö lisätään ilman ilmoitusta.
     members_list:
       title: Jaettu
       last_notified: Ilmoitettu
@@ -2092,9 +2094,7 @@ fi:
     icon: Kuvake
     meaning: Merkitys
     please_select_an_icon: Valitse kuvake
-    meaning_hint: Pari lausetta, joissa selitetään, mitä tämän vaihtoehdon valitseminen tarkoittaa. Valinnainen
     prompt: Syykehote
-    prompt_hint: Kysymys, joka kannustaa äänestäjiä jakamaan perustelunsa tai harkitsemaan uudelleen kantaansa. Valinnainen
     thumb_up: Peukalo ylös
     thumb_down: Peukalo alas
     thumb_sideways: Peukalo sivuttain
@@ -2132,10 +2132,6 @@ fi:
     less_than: Alle
     must_be_less_than_100: On oltava alle 100%
     must_be_greater_than_0: On oltava yli 0%
-    exclude_from_votes_cast: Jätä pois annetuista äänistä
-    exclude_from_votes_cast_hint: Lasketaan silti päätösvaltaisuuteen, mutta jätetään pois kohdasta '% annetuista äänistä'
-    exclude_from_vote_weight_cast_hint: Lasketaan silti päätösvaltaisuuteen, mutta jätetään pois kohdasta '% annetusta äänipainosta'
-    excluded_from_votes_cast: Jätetty pois annetuista äänistä
     requirement_excluding: "%{requirement} (pois lukien %{excluded})"
     name_gt_eligible_vote_weight: "%{name} tarvitsee yli %{percent}% äänioikeutetusta äänipainosta"
     name_lt_eligible_vote_weight: "%{name} ei saa saavuttaa %{percent}% äänioikeutetusta äänipainosta"
@@ -2149,6 +2145,11 @@ fi:
     name_gt_voter_percent: "%{name} tarvitsee yli %{percent}% äänioikeutetuista"
     name_lt_score_percent: "%{name} ei saa saavuttaa %{percent}% annetuista äänistä"
     name_lt_voter_percent: "%{name} ei saa saavuttaa %{percent}% äänioikeutetuista"
+    meaning_hint: Valinnainen lyhyt selitys siitä, mitä tämän vaihtoehdon valitseminen tarkoittaa
+    prompt_hint: Valinnainen kehote äänestäjille, kun he perustelevat ääntään
+    exclude_from_votes_cast: Laske vain päätösvaltaisuuteen
+    exclude_from_votes_cast_hint: Ei laimenna muiden vaihtoehtojen prosenttiosuuksia
+    excluded_from_votes_cast: Lasketaan vain päätösvaltaisuuteen
   poll_common:
     write_your_response: Kirjoita vastauksesi
     rank_at_least_one_candidate: Aseta vähintään yksi ehdokas järjestykseen
@@ -2399,6 +2400,7 @@ fi:
     anonymous_voting_participant_notice: Äänestäminen on anonyymiä. Et voi tarkastella tai muuttaa ääntäsi sen lähettämisen jälkeen. Tulokset eivät ole saatavilla ennen äänestyksen päättymistä.
     votes_have_different_weights: Tässä äänestyksessä äänillä on eri painoarvo, joten jotkut äänestykset painavat enemmän kuin toiset.
     no_voters_yet: Tähän %{poll_type} -kyselyyn ei ole vielä lisätty äänestäjiä.
+    voting_not_open_yet: Äänestys ei ole vielä avautunut
   poll_common_collapsed:
     by_who: "%{name}"
   poll_common_calendar_invite:
@@ -2561,7 +2563,6 @@ fi:
   poll_meeting_time_field:
     add_time_slot: Lisää aikaväli
     new_time_slot: Uusi aikaväli
-    closing_hour: sulkemisaika
   poll_proposal_vote_form:
     default_reason_placeholder: Perustele perustelusi
     abstain_reason_placeholder: Kerro muille, miksi kieltäydyt tästä päätöksestä
@@ -3082,8 +3083,6 @@ fi:
     stance_reason_disabled: Liikuntarajoitteinen
     stance_reason_is_required: Kerro äänellesi perustelut
     limit_reason_length: Rajoita syy enintään 500 merkkiin
-    save_poll: Tallenna kysely
-    start_poll_type: Aloita %{poll_type}
     share_poll_type: Jaa %{poll_type}
     update: Päivittää
     add_voters: Lisää äänestäjiä
@@ -3091,7 +3090,6 @@ fi:
     no_notifications_warning: Äänestäjille ei ilmoiteta. Tästä on hyötyä, jos järjestät paljon äänestyksiä ja aiot ilmoittaa kaikille myöhemmin.
     count_voters_added: "%{count} äänestäjää lisätty"
     poll_type_created: "%{poll_type} luotu"
-    poll_type_started: "%{poll_type} aloitettu"
     poll_type_updated: "%{poll_type} päivitetty"
     reason_prompt: Syy-kehote
     each_option_has_own_reason_prompt: Jokaisella vaihtoehdolla on oma syy-kehotteensa. Muokkaa vaihtoehtoa nähdäksesi tai muuttaaksesi sen kehotetta.
@@ -3108,10 +3106,6 @@ fi:
     hide_results_description: Jos haluat ihmisten äänestävän näkemättä, miten muut ovat äänestäneet, voit piilottaa tulokset.
     process_helptext: Nimeä ja kuvaile prosessi, jota käytetään tämän kyselyn suorittamiseen.
     reminder_helptext: Lähetä "Hakuaika päättyy pian" -ilmoitus 24 tuntia ennen määräaikaa. Tämä voi lisätä osallistumisprosenttia ja antaa ihmisille mahdollisuuden harkita kantaansa uudelleen.
-    voting_duration: Kesto
-    voting_duration_hint: Milloin äänestys alkaa ja milloin se sulkeutuu?
-    more_settings: Lisää asetuksia
-    create_poll_type: Luo %{poll_type}
     notify_voters_when_voting_opens: Ilmoita äänestäjille äänestyksen alkamisesta
     voters_notified_when_opens: Äänestäjille ilmoitetaan äänestyksen alkamisesta
     who_may_vote: Ketkä voivat äänestää tässä %{poll_type} -kyselyssä?
@@ -3146,7 +3140,6 @@ fi:
     set_all_vote_weights_the_same: Aseta kaikkien äänien painotukset samaksi
     member_vote_weights_hint: Äänestäjät, joilla ei ole nykyistä ryhmän jäsenyyttä, saavat äänen painoarvon 1
     weighted_voting: Painotettu äänestys
-    weighted_voting_is_not_available_with_anonymous_voting: Painotettu äänestys ei ole käytettävissä anonyymissä äänestyksessä
     use_weighted_voting: Käytä painotettua äänestystä
     weighted_voting_off_warning: Painotetun äänestyksen poistaminen käytöstä asettaa jokaisen äänen painoarvon arvoon 1. Tässä kyselyssä muuttamasi äänipainotukset menetetään.
     weighted_voting_on_group: Painotetun äänestyksen päälle ottaminen kopioi jokaisen jäsenen oletusäänipainotuksen. Muut äänestäjät saavat äänipainotuksen 1.
@@ -3165,6 +3158,31 @@ fi:
     new_group_members_receive_votes: Uudet ryhmän jäsenet saavat äänen automaattisesti
     new_thread_members_receive_votes: Uudet ketjun jäsenet saavat äänen automaattisesti
     no_delegates_in_group_hint: Tämän mallin oletusäänestäjät ovat edustajat, mutta ketään tämän ryhmän jäsenistä ei ole vielä merkitty edustajaksi.
+    anonymous_weighted_voting_note: Anonyymissa äänestyksessä tulokset näyttävät vain painotetut kokonaismäärät, ja äänipainot lukittuvat äänestyksen avautuessa. Erottuvat tai suuret äänipainot voivat silti paljastaa, miten jotkut äänestivät.
+    wizard_steps_label: Kyselyn vaiheet
+    wizard_step_details: Tiedot
+    wizard_step_voters: Äänestäjät
+    wizard_step_open_and_close: Avaa ja sulje
+    next_voters: 'Seuraava: Äänestäjät'
+    next_open_and_close: 'Seuraava: Avaa ja sulje'
+    open_and_close: Avaa ja sulje
+    change_closing_time: Muuta sulkemisaikaa
+    when_does_voting_open: Milloin äänestys avautuu?
+    when_does_voting_close: Milloin äänestys sulkeutuu?
+    voting_opened_at: Äänestys avattiin %{time}
+    open_voting: Avaa äänestys
+    open_voting_now: Avaa äänestys nyt
+    schedule_opening_time: Ajasta avaamisaika
+    schedule_voting: Ajasta äänestys
+    save_as_draft_open_later: Tallenna luonnoksena (avaa myöhemmin)
+    save_draft: Tallenna luonnos
+    poll_saved_as_draft: Tallennettu luonnoksena
+    save_as_draft_hint: Kysely tallennetaan avaamattomana lähettämättä ilmoituksia. Voit muokata tietoja, säätää äänipainoja ja avata äänestyksen, kun olet valmis.
+    custom_weights_draft_hint: Jos haluat asettaa mukautetut äänipainot ennen äänestyksen avautumista, valitse seuraavassa vaiheessa Tallenna luonnoksena.
+    direct_poll_self_voter_hint: Sinut lisätään äänestäjäksi automaattisesti. Lisää muut kutsuttavat nimen tai sähköpostiosoitteen perusteella.
+    add_voters_before_opening: Lisää vähintään yksi äänestäjä ennen äänestyksen avaamista
+    voting_opened: Äänestys avattu
+    voting_scheduled: Äänestys ajastettu
   poll_receipts_page:
     participation_status_requires_min_votes: Tämä näyttää, ketkä olivat äänioikeutettuja. Se, äänestikö kukin henkilö, näytetään vasta, kun vähintään %{count} henkilöä on äänestänyt.
     see_votes_if_quorum_reached: Jos äänestys on päättynyt ja päätösvaltainen määrä on saavutettu, näet ketkä äänestivät.
@@ -3272,11 +3290,8 @@ fi:
     oauth_cancelled: Kirjautuminen peruutettiin
     switching_accounts: Tilin vaihto. Kirjaudu sisään uusilla tilitiedoillasi.
   poll_common_opening_at_field:
-    voting_opens_immediately: Äänestys alkaa heti
     opening_date: Avajaispäivä
     opening_hour: Aukioloaika
-    scheduled_hint: Äänestys on näkyvissä, mutta sitä ei voi äänestää ennen sen alkamista.
-    draft_hint: Tämä kysely tallennetaan luonnoksena. Aseta aloituspäivämäärä tai valitse "Äänestys alkaa välittömästi", kun olet valmis aloittamaan äänestämisen.
   strand_members_list:
     notify_members_or_invite_guests_info: Ilmoita ryhmän jäsenille nimeltä tai kutsu muita kuin jäseniä sähköpostiosoitteella. Kutsutut vieraat voivat osallistua tähän keskusteluketjuun, mutta heillä ei ole pääsyä muihin ryhmän keskusteluketjuihin.
     notify_members_info: Anna ryhmän jäsenten nimet, jotta heille ilmoitetaan tästä keskusteluketjusta.

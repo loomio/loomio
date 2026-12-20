@@ -212,6 +212,7 @@ nl_NL:
       templates_cannot_close: Sjablonen kunnen niet worden gesloten
       poll_options_dont_match: Een bug in Loomio zorgde ervoor dat je stem niet werd opgeslagen. We werken aan een oplossing. Laad de pagina opnieuw en probeer het opnieuw.
       opening_at_before_closing_at: De openingsdatum moet vóór de sluitingsdatum liggen.
+      must_have_voters: Er moet minstens één kiezer zijn voordat je opent
     export:
       title: Titel
       author: Auteur

@@ -1121,6 +1121,8 @@ ro:
       poll_announced:
         title: Invitați la vot
         helptext: Pe cine ați dori să invitați la vot?
+      added_without_notification: "%{count} persoane vor fi adăugate fără notificare."
+      added_without_notification_singular: 1 persoană va fi adăugată fără notificare.
     members_list:
       title: Impartit cu
       last_notified: Notificată
@@ -2092,9 +2094,7 @@ ro:
     icon: Pictogramă
     meaning: Sens
     please_select_an_icon: Vă rugăm să selectați o pictogramă
-    meaning_hint: O propoziție sau două care explică ce înseamnă alegerea acestei opțiuni. Opțional
     prompt: Motivul prompt
-    prompt_hint: O întrebare pentru a determina alegătorii să-și împărtășească raționamentul sau să își reconsidere poziția. Opțional
     thumb_up: Degetul mare în sus
     thumb_down: Degetul mare în jos
     thumb_sideways: Degetul mare în lateral
@@ -2132,10 +2132,6 @@ ro:
     less_than: Mai puțin de
     must_be_less_than_100: Trebuie să fie mai mic de 100%
     must_be_greater_than_0: Trebuie să fie mai mare de 0%
-    exclude_from_votes_cast: Exclude din voturile exprimate
-    exclude_from_votes_cast_hint: Contează în continuare pentru cvorum, dar este exclus din „% din voturile exprimate”
-    exclude_from_vote_weight_cast_hint: Contează în continuare pentru cvorum, dar este exclus din „% din ponderea voturilor exprimate”
-    excluded_from_votes_cast: Exclus din voturile exprimate
     requirement_excluding: "%{requirement} (excluzând %{excluded})"
     name_gt_eligible_vote_weight: "%{name} are nevoie de mai mult de %{percent}% din ponderea voturilor eligibile"
     name_lt_eligible_vote_weight: "%{name} trebuie să primească mai puțin de %{percent}% din ponderea voturilor eligibile"
@@ -2149,6 +2145,11 @@ ro:
     name_gt_voter_percent: "%{name} are nevoie de mai mult de %{percent}% din alegătorii eligibili"
     name_lt_score_percent: "%{name} trebuie să primească mai puțin de %{percent}% din voturile exprimate"
     name_lt_voter_percent: "%{name} trebuie să primească mai puțin de %{percent}% din alegătorii eligibili"
+    meaning_hint: Una sau două propoziții opționale care explică ce înseamnă alegerea acestei opțiuni
+    prompt_hint: Îndemn opțional afișat alegătorilor când își explică votul
+    exclude_from_votes_cast: Numără doar pentru cvorum
+    exclude_from_votes_cast_hint: Nu diluează procentele celorlalte opțiuni
+    excluded_from_votes_cast: Se numără doar pentru cvorum
   poll_common:
     write_your_response: Scrie răspunsul tău
     rank_at_least_one_candidate: Ordonează cel puțin un candidat
@@ -2399,6 +2400,7 @@ ro:
     anonymous_voting_participant_notice: Votarea este anonimă. Nu puteți revizui sau modifica votul după ce l-ați trimis. Rezultatele nu sunt disponibile până la închiderea votării.
     votes_have_different_weights: Voturile din acest sondaj au ponderi diferite, așa că unele contează mai mult decât altele.
     no_voters_yet: Încă nu au fost adăugați alegători la acest %{poll_type}.
+    voting_not_open_yet: Votarea nu s-a deschis încă
   poll_common_collapsed:
     by_who: dupa %{name}
   poll_common_calendar_invite:
@@ -2561,7 +2563,6 @@ ro:
   poll_meeting_time_field:
     add_time_slot: Adăugați intervalul de timp
     new_time_slot: Nou interval orar
-    closing_hour: Ora de închidere
   poll_proposal_vote_form:
     default_reason_placeholder: Vă rugăm să explicați raționamentul dvs
     abstain_reason_placeholder: Spuneți-le oamenilor de ce renunțați la această decizie
@@ -3082,8 +3083,6 @@ ro:
     stance_reason_disabled: Persoane cu dizabilități
     stance_reason_is_required: Vă rugăm să oferiți un motiv pentru votul dumneavoastră
     limit_reason_length: Limitați motivul la maximum 500 de caractere
-    save_poll: Salvați sondajul
-    start_poll_type: Începeți %{poll_type}
     share_poll_type: Distribuie %{poll_type}
     update: Actualizare
     add_voters: Adăugați alegători
@@ -3091,7 +3090,6 @@ ro:
     no_notifications_warning: Alegătorii nu vor fi notificați. Acest lucru este util dacă desfășurați multe sondaje și intenționați să îi notificați pe toți ulterior.
     count_voters_added: "%{count} alegători adăugați"
     poll_type_created: "%{poll_type} creat"
-    poll_type_started: "%{poll_type} a început"
     poll_type_updated: "%{poll_type} a fost actualizat"
     reason_prompt: Motivul solicitării
     each_option_has_own_reason_prompt: Fiecare opțiune are propriul motiv. Editați o opțiune pentru a-i vizualiza sau modifica motivul.
@@ -3108,10 +3106,6 @@ ro:
     hide_results_description: Dacă vrei ca oamenii să voteze fără să vadă cum au votat alții, poți ascunde rezultatele.
     process_helptext: Numiți și descrieți procesul utilizat pentru a derula acest sondaj.
     reminder_helptext: Trimiteți o notificare „Se încheie în curând” cu 24 de ore înainte de termenul limită. Acest lucru poate crește participarea și poate crea o oportunitate pentru ca oamenii să își reconsidere poziția.
-    voting_duration: Durată
-    voting_duration_hint: Când se deschide și când se închide votul?
-    more_settings: Mai multe setări
-    create_poll_type: Creați %{poll_type}
     notify_voters_when_voting_opens: Anunță alegătorii când se deschide votul
     voters_notified_when_opens: Alegătorii vor fi anunțați când se va deschide votul
     who_may_vote: Cine poate vota pentru acest %{poll_type}?
@@ -3146,7 +3140,6 @@ ro:
     set_all_vote_weights_the_same: Setați toate ponderile voturilor la fel
     member_vote_weights_hint: Votanții care nu sunt membri ai unui grup primesc o pondere de vot de 1
     weighted_voting: Votul ponderat
-    weighted_voting_is_not_available_with_anonymous_voting: Votul ponderat nu este disponibil cu votul anonim
     use_weighted_voting: Folosește votul ponderat
     weighted_voting_off_warning: Dezactivarea votului ponderat setează ponderea fiecărei voturi la 1. Orice ponderi ale votului modificate pentru acest sondaj se vor pierde.
     weighted_voting_on_group: Activarea votului ponderat copiază ponderea implicită a voturilor fiecărui membru. Ceilalți votanți primesc o pondere de 1.
@@ -3165,6 +3158,31 @@ ro:
     new_group_members_receive_votes: Noii membri ai grupului primesc automat un vot
     new_thread_members_receive_votes: Noii membri ai firului primesc automat un vot
     no_delegates_in_group_hint: Acest șablon selectează implicit delegații, dar niciun membru al acestui grup nu este marcat încă drept delegat.
+    anonymous_weighted_voting_note: În cazul votării anonime, rezultatele arată doar totalurile ponderate, iar ponderile voturilor se blochează la deschiderea votării. Ponderile distincte sau mari pot dezvălui totuși cum au votat unele persoane.
+    wizard_steps_label: Pașii de configurare a sondajului
+    wizard_step_details: Detalii
+    wizard_step_voters: Alegători
+    wizard_step_open_and_close: Deschidere și închidere
+    next_voters: 'Următorul: Alegători'
+    next_open_and_close: 'Următorul: Deschidere și închidere'
+    open_and_close: Deschidere și închidere
+    change_closing_time: Schimbă ora de închidere
+    when_does_voting_open: Când se deschide votarea?
+    when_does_voting_close: Când se închide votarea?
+    voting_opened_at: Votarea s-a deschis %{time}
+    open_voting: Deschide votarea
+    open_voting_now: Deschide votarea acum
+    schedule_opening_time: Programează ora de deschidere
+    schedule_voting: Programează votarea
+    save_as_draft_open_later: Salvează ca ciornă (deschide mai târziu)
+    save_draft: Salvează ciorna
+    poll_saved_as_draft: Salvat ca ciornă
+    save_as_draft_hint: Sondajul va fi salvat nedeschis, fără a notifica pe nimeni. Poți edita detaliile, ajusta ponderile voturilor și deschide votarea când ești gata.
+    custom_weights_draft_hint: Pentru a seta ponderi personalizate ale voturilor înainte de deschiderea votării, alege Salvează ca ciornă la pasul următor.
+    direct_poll_self_voter_hint: Vei fi inclus automat ca alegător. Adaugă pe oricine altcineva vrei să inviți, după nume sau e-mail.
+    add_voters_before_opening: Adaugă cel puțin un alegător înainte de a deschide votarea
+    voting_opened: Votarea s-a deschis
+    voting_scheduled: Votarea a fost programată
   poll_receipts_page:
     participation_status_requires_min_votes: Aceasta arată cine a avut drept de vot. Informația despre participarea fiecărei persoane este afișată numai după ce au votat cel puțin %{count} persoane.
     see_votes_if_quorum_reached: Dacă votarea s-a închis și s-a atins cvorumul, veți vedea cine a votat.
@@ -3272,11 +3290,8 @@ ro:
     oauth_cancelled: Conectarea a fost anulată
     switching_accounts: Schimbarea conturilor. Vă rugăm să vă conectați cu detaliile noului cont.
   poll_common_opening_at_field:
-    voting_opens_immediately: Votarea se deschide imediat
     opening_date: Data deschiderii
     opening_hour: Ora de deschidere
-    scheduled_hint: Sondajul va fi vizibil, dar nu va putea fi votat până la ora deschiderii.
-    draft_hint: Acest sondaj va fi salvat ca schiță. Setați o dată de deschidere sau bifați „Votarea se deschide imediat” când sunteți gata să începeți să votați.
   strand_members_list:
     notify_members_or_invite_guests_info: Anunță membrii grupului pe nume sau invită persoane care nu sunt membre prin adresa de e-mail. Persoanele invitate pot participa la acest fir de discuție, dar nu vor avea acces la alte fire de discuție ale grupului.
     notify_members_info: Introduceți numele membrilor grupului pentru a-i notifica despre acest fir de discuție.

@@ -43,23 +43,23 @@ sections:
   example: 7cab9083deb72c59
   polls: 821dcd89b5460804
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   edit-poll-detailed-options: 2be9b78ff51be3ec
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
   search: 9f562d745e3eb6b2
   params: 9fa99390aca5fcce
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   threads: 19bc02fc1c26317b
   list-threads: 46509be0004f5b26
   params-5: 79b1cefac558effc
@@ -119,23 +119,23 @@ generated:
   example: bbf2ea0c49de0864
   polls: 00b60eb2faf6456a
   create-poll: 0e54fe1978f983a4
-  params-9: 6b4a5c3c5563ec50
-  example-12: 6806532d01368a53
-  poll-many-options: 4abc978d80027da3
-  poll-detailed-options: b10795596ed1c074
+  params-9: e58901b9965d00c9
+  example-12: b075ddb1cdbed1a7
+  poll-many-options: 90fe4ef1598f9768
+  poll-detailed-options: f34a32329b2d84ed
   show-poll: e0d3cafb277c7ebe
   example-13: ce0eab3a905aa737
   params-10: 459452cea1ad112d
   example-14: 3708aaca76b4971d
   edit-poll: af718e695fd872e2
-  params-11: 1f181d9f8b3dc5f0
+  params-11: ffe17c4c259d2107
   example-15: 97b4cf5056a2534a
   edit-poll-detailed-options: 133739b7d3392e03
   soft-delete-poll: 5a06c102bcf78bac
   example-16: 99f62cf24d57a13f
   search: 2b7931aa5368f30d
   params: 72ebc105572bf824
-  list-polls: 9254019c098fc6f0
+  list-polls: 91b9529f138d6f87
   threads: f1ef5c07a7644575
   list-threads: 759bcdf0b8be0e28
   params-5: f4dcebef5c45a635
@@ -156,8 +156,8 @@ title_source: c23fb6526b722360
 title_generated: 91539756e9f6dfdb
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 ---
 
@@ -728,7 +728,8 @@ Izveido aptauju kā API atslēgas lietotājs.
 | `poll_options_attributes` | Alternatīva parametram `options`: variantu objektu masīvs ar nosaukumiem, nozīmēm, uzvednēm, ikonām un secību. Skati [Izveidot aptauju ar detalizētiem variantiem](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Virkne, neobligāts. Kopīga uzvedne balsošanas pamatojumam, ko izmanto aptauju veidi bez atsevišķām uzvednēm katram variantam, piemēram, `poll`, `score` un `ranked_choice` |
 | `stance_reason_required` | Virkne, noklusējums `optional`. Vērtības: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Pēdējās divas attiecas uz ikonām `disagree` un `block`. Anonīmās aptaujās balsošanas pamatojumi ir atspējoti |
-| `closing_at` | ISO 8601 virkne vai null, noklusējums null. Piemērs: `2026-09-01T12:00:00Z`. Ja null, balsošana ir atspējota un aptauja tiek uzskatīta par melnrakstu |
+| `opening_at` | ISO 8601 virkne vai null, noklusējums null. Piemērs: `2026-08-25T12:00:00Z`. Ja null, balsošana paliek slēgta kā melnraksts. Iestati uz pašreizējo vai pagātnes laiku (kopā ar nākotnes `closing_at`), lai atvērtu nekavējoties, vai uz nākotnes laiku, lai ieplānotu atvēršanu |
+| `closing_at` | ISO 8601 virkne vai null, noklusējums null. Piemērs: `2026-09-01T12:00:00Z`. Jābūt nākotnē, lai balsošana tiktu atvērta |
 | `specified_voters_only` | Būla vērtība, neobligāts, noklusējums false. Ja true, balsot var tikai norādītās personas. Ja false, balsot tiks uzaicināti visi grupas dalībnieki |
 | `hide_results` | Virkne, neobligāts, noklusējums `off`. Vērtības: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Būla vērtība, noklusējums false. Rādīt variantus balsotājiem nejaušā secībā |
@@ -755,6 +756,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -766,7 +768,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Izveidot aptaujas melnrakstu ar daudziem variantiem
 
-Nosūti visus variantu nosaukumus masīvā `options`. Izlaist `closing_at` nozīmē izveidot izstrādes stadijā esošu aptauju ar atspējotu balsošanu; tas neslēpj aptauju no personām, kuras var lasīt tās pavedienu. Kad esi gatavs atvērt balsošanu, pievieno nākotnes `closing_at`.
+Nosūti visus variantu nosaukumus masīvā `options`. Izlaist `opening_at` (vai `closing_at`) nozīmē izveidot neatvērtu aptaujas melnrakstu ar atspējotu balsošanu; tas neslēpj aptauju no personām, kuras var lasīt tās pavedienu. Kad esi gatavs atvērt balsošanu, iestati `opening_at` un nākotnes `closing_at`.
 
 Pievieno visus savu variantu nosaukumus masīvam:
 
@@ -861,7 +863,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Šajos piemēros ir izlaists `closing_at`, tāpēc balsošana paliek atspējota, līdz tiek iestatīts nākotnes beigu datums.
+Šajos piemēros ir izlaisti `opening_at` un `closing_at`, tāpēc balsošana paliek atspējota, līdz tie tiek iestatīti.
 
 <!-- translation-section: show-poll -->
 
@@ -888,7 +890,7 @@ Attēlo grupā API atslēgas lietotājam redzamās aptaujas, tostarp atsevišķa
 
 Lai līdzās diskusijām parādītu lēmuma statusu, ielādē vienas un tās pašas grupas diskusijas un aptaujas (aptaujām izmantojot `status=all`) un saskaņo to `topic_id` vērtības. Ielādē visas lapas, izmantojot `limit` un `offset`. Diskusijā var būt vairākas aptaujas, tāpēc izvēlies, kura aptauja nosaka parādāmo statusu, piemēram, nesenāk izveidotā aptauja.
 
-Vērtība `closed_at`, kas nav null, norāda uz slēgtu aptauju, savukārt null vērtība laukā `closing_at` norāda uz melnrakstu. Kad aptaujai ir secinājums, tās `current_outcome_id` identificē ierakstu atbildes `outcomes` masīvā; saskaņo šī ieraksta `poll_id` ar aptaujas `id`.
+Vērtība `closed_at`, kas nav null, norāda uz slēgtu aptauju, savukārt null vērtība laukā `opened_at` norāda uz neatvērtu aptauju (ieplānotu, ja ir iestatīts `opening_at`, pretējā gadījumā — melnrakstu). Kad aptaujai ir secinājums, tās `current_outcome_id` identificē ierakstu atbildes `outcomes` masīvā; saskaņo šī ieraksta `poll_id` ar aptaujas `id`.
 
 Vienai diskusijai vari arī [lasīt tās pavediena vienumus](#read-thread), izmantojot `GET /api/user0/threads/:topic_id/items`. Tas atgriež pavediena aptaujas un secinājumus līdzās citiem vienumiem. Ielādē visas lapas, lai iekļautu visu pavedienu.
 
@@ -937,6 +939,7 @@ Rediģē aptauju kā API atslēgas lietotājs. Ir spēkā tās pašas atļaujas 
 | `poll_options_attributes` | Alternatīva parametram `options`. Atjaunini detalizētus variantu objektus pēc `id`, pievieno objektus bez `id` vai noņem variantu ar `id` un `_destroy: true`. Izlaistie varianti paliek nemainīti |
 | `reason_prompt` | Atjaunināts kopīgs pamatojuma aicinājums aptauju veidiem bez atsevišķiem aicinājumiem katram variantam |
 | `stance_reason_required` | Atjaunināta pamatojuma prasība; ir spēkā tās pašas vērtības kā izveidojot aptauju |
+| `opening_at` | ISO 8601 virkne vai null. Iestati uz pašreizējo vai pagātnes laiku (ar vismaz vienu balsotāju un nākotnes `closing_at`), lai atvērtu balsošanu nekavējoties, vai uz nākotnes laiku, lai ieplānotu atvēršanu |
 | `closing_at` | ISO 8601 virkne vai null |
 | `recipient_audience` | `group` vai null. Ja `group`, tiks informēta visa grupa |
 | `recipient_user_ids` | Lietotāju ID masīvs, kurus informēt vai uzaicināt |

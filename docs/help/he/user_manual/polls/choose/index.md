@@ -1,15 +1,15 @@
 ---
 title: בחירה
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: afafc18962b2490e
   when-to-use-choose: d04d568921e85355
   example-set-a-planning-meeting-agenda: ae534394cc040888
-  set-up-the-poll: 8dcdafef4178ad9b
+  set-up-the-poll: 3929903b59e1bbe8
   vote: 2786f2bcdfa6762b
   read-the-results: 7e34bb925f65bc51
   share-an-outcome: b36581979937cc22
@@ -62,7 +62,7 @@ title_generated: a46bb2a3ba94baa0
 
 יש ללחוץ על סמל העיפרון לצד אפשרות כדי להוסיף את משמעותה או הסבר נוסף. הדבר מועיל כאשר שם קצר של אפשרות עשוי להתפרש בדרכים שונות.
 
-תחת **הגדרות נוספות**, יש להפעיל את **הצג אפשרויות בסדר אקראי** כדי להימנע ממתן יתרון לאפשרות הראשונה.
+יש להפעיל את **הצג אפשרויות בסדר אקראי** בטופס הסקר כדי להימנע ממתן יתרון לאפשרות הראשונה.
 
 <!-- translation-section: vote -->
 

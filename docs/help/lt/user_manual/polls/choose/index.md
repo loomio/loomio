@@ -3,7 +3,7 @@ sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -11,18 +11,18 @@ generated:
   introduction: aad3cf91e1289cbd
   when-to-use-choose: 853ebe52cc2e6f88
   example-set-a-planning-meeting-agenda: 5fac8d8e004f93af
-  set-up-the-poll: 57ca7203ac0f4552
+  set-up-the-poll: 3525f6d1e1cc7071
   vote: 78df174643a6daf4
   read-the-results: 07b6ca28c9cad6d8
   share-an-outcome: 8ea4f7a26a40c7c2
 title: Pasirinkimas
 title_source: c7f937836f5d82d5
 title_generated: 488289ab6f3cdcdc
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -62,7 +62,7 @@ Nustatyk abi ribas į 1, kai dalyviai turi pasirinkti tiksliai vieną parinktį.
 
 Pasirink pieštuko piktogramą šalia parinkties, kad pridėtum jos reikšmę ar papildomą paaiškinimą. Tai padeda, kai trumpą parinkties pavadinimą galima suprasti skirtingai.
 
-Skiltyje **Daugiau nustatymų** įjunk **Rodyti parinktis atsitiktine tvarka**, kad pirmoji parinktis neturėtų pranašumo.
+Apklausos formoje įjunk **Rodyti parinktis atsitiktine tvarka**, kad pirmoji parinktis neturėtų pranašumo.
 
 <!-- translation-section: vote -->
 

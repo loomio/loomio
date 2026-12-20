@@ -206,6 +206,7 @@ tr:
       templates_cannot_close: Şablonlar kapatılamıyor
       poll_options_dont_match: Loomio'daki bir hata nedeniyle oylamanız kaydedilemedi. Bu sorunu düzeltmek için çalışıyoruz. Lütfen sayfayı yenileyip tekrar deneyin.
       opening_at_before_closing_at: Açılış tarihi kapanış tarihinden önce olmalıdır.
+      must_have_voters: Açmadan önce en az bir seçmen olmalıdır
     export:
       title: Başlık
       author: Yazar

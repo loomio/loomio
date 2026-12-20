@@ -1,15 +1,15 @@
 ---
 title: שרשורים ישירים
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: c26fd419659c2e2c
+  introduction: 94c4b13e936df460
   contacting-someone-via-a-direct-discussion: 7892759a51745ec0
 title_source: 565588ff02b16f9f
 title_generated: c306dc8b61235779
@@ -31,7 +31,7 @@ title_generated: c306dc8b61235779
 
 ![טופס שרשור ישיר עם ריאן טאנה בשדה הזמן וללא בורר קבוצות](direct-discussion-example.png)
 
-כדי להתחיל סקר ישיר עצמאי, יש לפתוח את **סקרים** תחת **ישירים** ולבחור **סקר ישיר חדש**. סקר ישיר גלוי רק לאנשים שהוזמנו אליו. לאחר יצירתו, ניתן להשתמש ב[ניהול מצביעים](/en/user_manual/polls/manage_voters) כדי להזמין אנשים או כתובות דוא״ל.
+כדי להתחיל סקר ישיר עצמאי, יש לפתוח את **סקרים** תחת **ישירים** ולבחור **סקר ישיר חדש**. סקר ישיר גלוי רק לאנשים שהוזמנו אליו. יש להוסיף אנשים או כתובות דוא״ל בשלב 2 (**מצביעים**) בזמן יצירת הסקר, או לפתוח את [ניהול מצביעים](/en/user_manual/polls/manage_voters) לאחר מכן.
 
 ![ישירים בסרגל הצד המציג שרשורים ישירים](direct-discussion-sidebar.png)
 

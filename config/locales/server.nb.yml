@@ -512,6 +512,7 @@ nb:
       templates_cannot_close: Maler kan ikke lukkes
       opening_at_before_closing_at: Startdato må være før sluttdato
       poll_options_dont_match: En feil i Loomio hindret at stemmen din ble lagret. Vi jobber med å rette feilen. Last siden på nytt og prøv igjen.
+      must_have_voters: Må ha minst én velger før åpning
     export:
       title: Tittel
       author: Forfatter

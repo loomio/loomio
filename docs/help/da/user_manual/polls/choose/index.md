@@ -3,7 +3,7 @@ sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -11,21 +11,20 @@ generated:
   introduction: 33de3256f4b4fabe
   when-to-use-choose: a0df085c0f30e7bf
   example-set-a-planning-meeting-agenda: 7f031912fe6ad8d4
-  set-up-the-poll: c62c2508dd9c43da
+  set-up-the-poll: 92acd5fbc9b596ae
   vote: c5ae73c9e10d71f5
   read-the-results: 9319a530e40a5049
   share-an-outcome: a7c64be05f370bda
 title: Valg
 title_source: c7f937836f5d82d5
 title_generated: d0e504e5e106b98e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 needs_review:
   when-to-use-choose: use "Valg" instead of "Vælge" for "Choose"
-  set-up-the-poll: use "Valg" instead of "Vælge" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -61,11 +60,11 @@ Giv afstemningen et konkret spørgsmål som titel. Forklar under **Detaljer**, h
 
 ![Formularen til en Valg-afstemning med titel, detaljer, muligheder samt minimumsvalg og maksimale valgmuligheder](form.png)
 
-Sæt begge grænser til 1, når deltagerne skal vælge præcis én mulighed. Sæt en højere øvre grænse, når du vil lave en kortliste. Undgå at tillade så mange valg, at deltagerne kan vælge næsten alle mulighederne, da det gør resultatet mindre nyttigt.
+Sæt begge grænser til 1, når deltagerne skal markere præcis én mulighed. Sæt en højere øvre grænse, når du vil lave en kortliste. Undgå at tillade så mange valg, at deltagerne kan markere næsten alle mulighederne, da det gør resultatet mindre nyttigt.
 
-Vælg blyantikonet ved siden af en mulighed for at tilføje en definition eller en uddybende forklaring. Det hjælper, når et kort navn på en mulighed kan forstås på flere måder.
+Klik på blyantikonet ved siden af en mulighed for at tilføje en definition eller en uddybende forklaring. Det hjælper, når et kort navn på en mulighed kan forstås på flere måder.
 
-Slå **Vis muligheder i tilfældig rækkefølge** til under **Flere indstillinger** for at undgå at give den første mulighed en fordel.
+Slå **Vis muligheder i tilfældig rækkefølge** til i afstemningsformularen for at undgå at give den første mulighed en fordel.
 
 <!-- translation-section: vote -->
 

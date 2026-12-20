@@ -1,22 +1,22 @@
 ---
 title: Vereisten voor het stemmenaandeel
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 37559e4d6503d09b
   eligible-voters-and-votes-cast: 1587b94f61fe3e54
   different-vote-share-requirements: ac2f2b0c241d2db0
   detailed-example: aff5618a7b1f3581
-  exclude-from-votes-cast: 146879b5c61a176e
+  exclude-from-votes-cast: 6859cd6a4356cdce
 title_source: a654891ca817844e
 title_generated: 5730833b95912bf9
 ---
@@ -49,7 +49,7 @@ Bij [gewogen stemmen](/en/user_manual/polls/weighted_voting) gebruiken beide gro
 
 ## Een optie uitsluiten van uitgebrachte stemmen
 
-Vink **Uitsluiten van uitgebrachte stemmen** aan bij een antwoordoptie — meestal **Onthouden** — wanneer jouw regels onthoudingen wel meetellen voor de deelname en het quorum, maar buiten het percentage uitgebrachte stemmen laten.
+Vink **Alleen meetellen voor quorum** aan bij een **Onthouden**-optie wanneer jouw regels onthoudingen meetellen voor de deelname en het quorum zonder het percentage uitgebrachte stemmen voor andere opties te verwateren.
 
 In een voorstel met **Ja**, **Nee** en **Onthouden** betekent het uitsluiten van **Onthouden** van uitgebrachte stemmen en het instellen van **Ja** op **Meer dan 50% van Uitgebrachte stemmen** bijvoorbeeld dat het voorstel wordt aangenomen zodra meer mensen **Ja** stemmen dan **Nee**, ongeacht hoeveel mensen voor **Onthouden** kiezen. Iedereen die **Onthouden** stemt, telt nog steeds mee voor de deelname en het quorum.
 

@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 4273570553ae26be
-  how-anonymous-voting-protects-voters: f9c6be8c62ba713e
+  how-anonymous-voting-protects-voters: 2183ad5bd45691aa
   while-voting-is-open: acd5c89a62f35fe8
   votes-cannot-be-changed: ef13382e9084667e
   why-anonymous-votes-do-not-have-reasons: '0964036291bf4edd'
-  results-and-exports: 8ac5be2ef57622bc
-  participation-verification: 10fe1ea2d9bc961f
+  results-and-exports: '08c8e0500b2e1e9c'
+  participation-verification: bacbd931506c8805
   reminders: e5344614e9b52224
   what-coordinators-and-administrators-can-see: 53c9d4baf88e32f0
   limits-of-anonymous-voting: eacce02a548cdbf0
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 98df6e37cb94228b
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Anoniminėje apklausoje saugomi du atskiri įrašų rinkiniai:
 
 Šis atskyrimas įvyksta išsaugant balsą – jis nesiremia vien tik vardų paslėpimu sąsajoje.
 
-![Nustatymas „Anoniminis balsavimas“ skiltyje „Daugiau nustatymų“ kuriant apklausą](anonymous_setting.png)
+![Nustatymas „Anoniminis balsavimas“ kuriant apklausą](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Uždarius apklausą, „Loomio“ apskaičiuoja rezultatus iš atskirtų balsų 
 
 „Loomio“ neskelbia balsų ID, pateikimo tvarkos ar pateikimo laiko. Apklausų eksportuose yra tik apibendrinti rezultatai, o ne po eilutę kiekvienam balsui. Vienintelė išimtis – uždaryti STV rinkimai, kuriuos galima eksportuoti BLT formatu perskaičiavimui. BLT eksporte pateikiami kandidatų reitingai (sugrupuoti, kai keli biuleteniai sutampa) be balsuotojų tapatybių ar biuletenių metaduomenų.
 
-Kai anoniminėje apklausoje taip pat įjungtas [svertinis balsavimas](/en/user_manual/polls/weighted_voting), „Loomio“ užfiksuoja kiekvieno teisę balsuoti turinčio balsuotojo svorį jį pridedant ir užrakina svorius prasidėjus balsavimui. Užuot saugojus atskirus biuletenius, kiekvienas pateiktas balsas pridedamas tiesiogiai prie kiekvienos parinkties svertinių sumų. Uždarius apklausą, rezultatuose rodomos tik svertinės sumos, be balsuotojų skaičiaus prie kiekvienos parinkties.
+Kai anoniminėje apklausoje taip pat įjungtas [svertinis balsavimas](/en/user_manual/polls/weighted_voting), prieš prasidedant balsavimui skiltyje **Tvarkyti balsuotojus** gali pridėti balsuotojų, koreguoti individualius svorius arba pašalinti balsuotojus. Prasidėjus balsavimui, svoriai užrakinami visam laikui, o kiekvienas pateiktas balsas pridedamas tiesiogiai prie kiekvienos parinkties svertinių sumų, užuot saugojus jį kaip atskirą biuletenį. Uždarius apklausą, rezultatuose rodomos tik svertinės sumos, be balsuotojų skaičiaus prie kiekvienos parinkties.
 
 Uždarytos anoniminės apklausos negalima vėl atidaryti.
 
@@ -134,7 +134,7 @@ Grupės nariai ir apklausos balsuotojai taip pat mato, kada kiekvienas asmuo pri
 
 Kadangi visi, matantys rezultatus, mato ir kas balsavo, vienpusis rezultatas gali atskleisti, kaip žmonės balsavo. Pavyzdžiui, jei kiekvienas balsas yra „Pritariu“, vadinasi, pritarė visi balsavusieji.
 
-Administratoriai gali pridėti teisę turinčių balsuotojų, kol vyksta balsavimas, net jei kiti jau balsavo. Esamų balsuotojų iš anoniminės apklausos pašalinti negalima.
+Administratoriai gali pridėti teisę turinčių balsuotojų prieš prasidedant balsavimui arba jam vykstant, net jei kiti jau balsavo. Balsuotojus iš anoniminės apklausos galima pašalinti tik prieš prasidedant balsavimui.
 
 <!-- translation-section: reminders -->
 

@@ -1,15 +1,15 @@
 ---
 title: Választás
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: 234f3aee0b31c625
   when-to-use-choose: 7598a12b784ccd67
   example-set-a-planning-meeting-agenda: 4607fd0266af47c3
-  set-up-the-poll: ef4417a1f1e0f9fb
+  set-up-the-poll: f51e020cd1e9869e
   vote: 155ff7d0fccd6931
   read-the-results: 91c645a3d2eaee1e
   share-an-outcome: 5ac8e53e7d446a54
@@ -62,7 +62,7 @@ Adj a szavazásnak egy konkrét kérdést címként. A **Részletek** mezőben m
 
 Kattints a lehetőség melletti ceruzaikonra, hogy megadd a jelentését vagy további magyarázatot fűzz hozzá. Ez akkor segít, ha a lehetőség rövid neve többféleképpen is értelmezhető.
 
-A **További beállítások** között kapcsold be az **Opciók megjelenítése véletlenszerű sorrendben** beállítást, hogy az első lehetőség ne kerüljön előnybe.
+Kapcsold be az **Opciók megjelenítése véletlenszerű sorrendben** beállítást a szavazás űrlapján, hogy az első lehetőség ne kerüljön előnybe.
 
 <!-- translation-section: vote -->
 

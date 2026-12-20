@@ -1239,6 +1239,8 @@ et:
       added_none: Kedagi ei lisata.
       group_title: "%{name} (%{count} inimest)"
       click_group_to_see_individuals: Klõpsa grupil, et näha inimesi
+      added_without_notification: "%{count} inimest lisatakse ilma teavituseta."
+      added_without_notification_singular: 1 inimene lisatakse ilma teavituseta.
     members_list:
       title: Jagatud
       last_notified: Teavitatud
@@ -2489,9 +2491,7 @@ et:
     icon: Ikoon
     meaning: Tähendus
     please_select_an_icon: Vali ikoon
-    meaning_hint: Lause või kaks, mis selgitab, mida selle valiku valimine tähendab. Valikuline
     prompt: Põhjenduse küsimus
-    prompt_hint: Küsimus, mis julgustab hääletajaid oma põhjendust jagama või seisukohta üle vaatama. Valikuline
     of: hulgast
     at_least: Vähemalt
     no_more_than: Kuni
@@ -2525,10 +2525,6 @@ et:
     less_than: Vähem kui
     must_be_less_than_100: Peab olema alla 100%
     must_be_greater_than_0: Peab olema üle 0%
-    exclude_from_votes_cast: Jäta antud häältest välja
-    exclude_from_votes_cast_hint: Loeb endiselt kvoorumi hulka, kuid jäetakse välja arvestusest „% antud häältest”
-    exclude_from_vote_weight_cast_hint: Loeb endiselt kvoorumi hulka, kuid jäetakse välja arvestusest „% antud hääle kaalust”
-    excluded_from_votes_cast: Antud häältest välja jäetud
     requirement_excluding: "%{requirement} (välja arvatud %{excluded})"
     name_gt_eligible_vote_weight: "%{name} vajab rohkem kui %{percent}% hääleõiguslikust hääle kaalust"
     name_lt_eligible_vote_weight: "%{name} peab saama vähem kui %{percent}% hääleõiguslikust hääle kaalust"
@@ -2542,6 +2538,11 @@ et:
     name_gt_voter_percent: "%{name} vajab rohkem kui %{percent}% hääleõiguslikest hääletajatest"
     name_lt_score_percent: "%{name} peab saama vähem kui %{percent}% antud häältest"
     name_lt_voter_percent: "%{name} peab saama vähem kui %{percent}% hääleõiguslikest hääletajatest"
+    meaning_hint: Valikuline lause või kaks, mis selgitab, mida selle valiku tegemine tähendab
+    prompt_hint: Valikuline küsimus hääletajatele hääle põhjendamisel
+    exclude_from_votes_cast: Arvesta ainult kvoorumi hulka
+    exclude_from_votes_cast_hint: Ei vähenda teiste valikute protsente
+    excluded_from_votes_cast: Arvestatakse ainult kvoorumi hulka
   poll_common:
     weighted_votes: Kaalutud hääled
     weighted_points: Kaalutud punktid
@@ -2793,6 +2794,7 @@ et:
     for_this_proposal_to_pass: 'Et see ettepanek vastu võetaks:'
     for_this_poll_type_to_be_valid: 'Et see %{poll_type} kehtiks:'
     no_voters_yet: Sellele hääletusele (%{poll_type}) pole veel hääletajaid lisatud.
+    voting_not_open_yet: Hääletamine pole veel avatud
   poll_common_collapsed:
     by_who: 'autor: %{name}'
   poll_common_calendar_invite:
@@ -2880,11 +2882,8 @@ et:
     closing_hour: Lõppkellaaeg
     invalid_date: Vigane kuupäev
   poll_common_opening_at_field:
-    voting_opens_immediately: Hääletamine avaneb kohe
     opening_date: Avamiskuupäev
     opening_hour: Avamisaeg
-    scheduled_hint: Hääletus on nähtav, kuid hääletada saab alles avamisajal.
-    draft_hint: See hääletus salvestatakse mustandina. Kui oled valmis hääletamist alustama, määra avamiskuupäev või märgi "Hääletamine avaneb kohe".
   poll_card:
     poll_type_by_name: "%{poll_type}, autor %{name}"
     started_by: Alustas %{name}
@@ -2954,7 +2953,6 @@ et:
     remove_voter_and_any_vote_confirmation: Kas eemaldada %{name} sellest hääletusest? See kustutab ka tema antud hääle.
     voter_page_count: "%{first}–%{last} / %{total}"
     weighted_voting: Kaalutud hääletamine
-    weighted_voting_is_not_available_with_anonymous_voting: Kaalutud hääletamine ei ole anonüümse hääletamisega saadaval
     give_voters_different_vote_weights: Määra hääletajatele erinev hääle kaal. Tulemustes kuvatakse nii tavalised kui ka kaalutud kogusummad.
     use_weighted_voting: Kasuta kaalutud hääletamist
     weighted_voting_off_warning: Kaalutud hääletamise väljalülitamine määrab kõigi hääle kaaluks 1. Kõik selle hääletuse jaoks muudetud hääle kaalud lähevad kaotsi.
@@ -2986,8 +2984,6 @@ et:
     quorum_tip_vote_share_requirement: 'Nipp: saad määrata ka ettepaneku vastuvõtmiseks vajaliku nõusoleku taseme. Häälte osakaalu nõude määramiseks muuda valikut'
     deadline: Tähtaeg
     how_much_time_to_vote: Kui palju aega annad inimestele hääletamiseks?
-    voting_duration: Kestus
-    voting_duration_hint: Millal hääletamine algab ja millal sulgub?
     notify_everyone_when_poll_starts: Teavita kõiki, kui %{poll_type} algab
     option_has_votes_confirm_delete: Mõned inimesed on selle valiku poolt hääletanud. Kas soovid selle kindlasti kustutada?
     example_title: Näidispealkiri
@@ -2997,7 +2993,6 @@ et:
     advanced_settings: Täpsemad seaded
     show_advanced_settings: Kuva täpsemad seaded
     hide_advanced_settings: Peida täpsemad seaded
-    more_settings: Rohkem seadeid
     choose_at_least: Vali vähemalt
     choose_at_most: Vali kõige rohkem
     please_review_the_form: Vaata vorm üle
@@ -3069,9 +3064,6 @@ et:
     stance_reason_disabled: Keelatud
     stance_reason_is_required: Lisa oma häälele põhjendus
     limit_reason_length: Piira põhjenduse pikkus 500 tähemärgiga
-    save_poll: Salvesta hääletus
-    start_poll_type: 'Alusta: %{poll_type}'
-    create_poll_type: 'Loo: %{poll_type}'
     share_poll_type: 'Jaga: %{poll_type}'
     who_may_vote: Kes saab hääletada (%{poll_type})?
     update: Uuenda
@@ -3083,7 +3075,6 @@ et:
     notify_voters_when_voting_opens: Teavita hääletajaid, kui hääletus algab
     voters_notified_when_opens: Hääletajaid teavitatakse, kui hääletus algab
     poll_type_created: "%{poll_type} on loodud"
-    poll_type_started: "%{poll_type} on alustatud"
     poll_type_updated: "%{poll_type} on uuendatud"
     reason_prompt: Põhjenduse küsimus
     each_option_has_own_reason_prompt: Igal valikul on oma põhjenduse küsimus. Muuda valikut, et seda näha või muuta.
@@ -3110,6 +3101,31 @@ et:
     new_group_members_receive_votes: Uued grupi liikmed saavad automaatselt hääle
     new_thread_members_receive_votes: Uued lõime liikmed saavad automaatselt hääle
     no_delegates_in_group_hint: Selle malli vaikevalik on delegaadid, kuid ühtegi selle grupi liiget pole veel delegaadiks märgitud.
+    anonymous_weighted_voting_note: Anonüümse hääletamise korral näitavad tulemused ainult kaalutud kogusummasid ja häälte kaalud lukustuvad hääletamise avamisel. Eristuvad või suured kaalud võivad siiski paljastada, kuidas mõned inimesed hääletasid.
+    wizard_steps_label: Hääletuse seadistamise sammud
+    wizard_step_details: Üksikasjad
+    wizard_step_voters: Hääletajad
+    wizard_step_open_and_close: Avamine ja sulgemine
+    next_voters: 'Edasi: Hääletajad'
+    next_open_and_close: 'Edasi: Avamine ja sulgemine'
+    open_and_close: Avamine ja sulgemine
+    change_closing_time: Muuda sulgemisaega
+    when_does_voting_open: Millal hääletamine avaneb?
+    when_does_voting_close: Millal hääletamine sulgub?
+    voting_opened_at: Hääletamine avanes %{time}
+    open_voting: Ava hääletamine
+    open_voting_now: Ava hääletamine kohe
+    schedule_opening_time: Määra avamisaeg
+    schedule_voting: Ajasta hääletamine
+    save_as_draft_open_later: Salvesta mustandina (ava hiljem)
+    save_draft: Salvesta mustand
+    poll_saved_as_draft: Salvestatud mustandina
+    save_as_draft_hint: Hääletus salvestatakse avamata ja kedagi ei teavitata. Saad muuta üksikasju, kohandada häälte kaale ja avada hääletamise, kui oled valmis.
+    custom_weights_draft_hint: Kohandatud häälte kaalude määramiseks enne hääletamise avamist vali järgmises sammus Salvesta mustandina.
+    direct_poll_self_voter_hint: Sind lisatakse hääletajaks automaatselt. Lisa teised kutsutavad nime või e-posti järgi.
+    add_voters_before_opening: Lisa enne hääletamise avamist vähemalt üks hääletaja
+    voting_opened: Hääletamine on avatud
+    voting_scheduled: Hääletamine on ajastatud
   poll_proposal_form:
     start_header: Alusta ettepanekut
     edit_header: Muuda ettepanekut
@@ -3177,7 +3193,6 @@ et:
   poll_meeting_time_field:
     add_time_slot: Lisa ajavahemik
     new_time_slot: Uus ajavahemik
-    closing_hour: Sulgemisaeg
   poll_proposal_vote_form:
     default_reason_placeholder: Palun selgita oma põhjendust
     abstain_reason_placeholder: Anna teada, miks sa sellest otsusest kõrvale jääd

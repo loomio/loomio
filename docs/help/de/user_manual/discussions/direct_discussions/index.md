@@ -1,15 +1,15 @@
 ---
 title: Direkte Threads
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: b2e6fe20722d50fd
+  introduction: 47dc7bc9c763bfb5
   contacting-someone-via-a-direct-discussion: c0aac438400ee8d4
 title_source: 565588ff02b16f9f
 title_generated: 346ab1982e584ae5
@@ -31,7 +31,7 @@ Direkte Threads unterstützen dieselben Kommentare, Abstimmungen und Formatierun
 
 ![Formular für einen direkten Thread mit Ryan Tane im Feld Einladen und ohne Gruppenauswahl](direct-discussion-example.png)
 
-Um eine eigenständige direkte Abstimmung zu starten, öffne **Abstimmungen** unter **Direkt** und wähle **Neue direkte Abstimmung**. Eine direkte Abstimmung ist nur für die Personen sichtbar, die du einlädst. Verwende nach dem Erstellen [Abstimmende verwalten](/en/user_manual/polls/manage_voters), um Personen oder E-Mail-Adressen einzuladen.
+Um eine eigenständige direkte Abstimmung zu starten, öffne **Abstimmungen** unter **Direkt** und wähle **Neue direkte Abstimmung**. Eine direkte Abstimmung ist nur für die Personen sichtbar, die du einlädst. Füge beim Erstellen der Abstimmung in Schritt 2 (**Abstimmende**) Personen oder E-Mail-Adressen hinzu oder öffne danach [Abstimmende verwalten](/en/user_manual/polls/manage_voters).
 
 ![Direkt in der Seitenleiste mit direkten Threads](direct-discussion-sidebar.png)
 

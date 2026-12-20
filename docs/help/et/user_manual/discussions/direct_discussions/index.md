@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 50f69ab13f547e35
+  introduction: 7350ac0d46679910
   contacting-someone-via-a-direct-discussion: f2338b5e060e6e93
 title: Otselõimed
 title_source: 565588ff02b16f9f
 title_generated: 7bd9c3a1a0450c06
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Otselõimed toetavad samu kommentaare, hääletusi ja vormindustööriistu nagu 
 
 ![Otselõime vorm, kus väljal Kutsu on Ryan Tane ja grupivalija puudub](direct-discussion-example.png)
 
-Eraldiseisva otsehääletuse alustamiseks ava jaotises **Otselõimed** vahekaart **Hääletused** ja vali **Uus otsehääletus**. Otsehääletus on nähtav ainult sinu kutsutud inimestele. Pärast selle loomist kasuta lehte [Hääletajate haldamine](/en/user_manual/polls/manage_voters), et kutsuda inimesi või e-posti aadresse.
+Eraldiseisva otsehääletuse alustamiseks ava jaotises **Otselõimed** vahekaart **Hääletused** ja vali **Uus otsehääletus**. Otsehääletus on nähtav ainult sinu kutsutud inimestele. Lisa inimesi või e-posti aadresse hääletuse loomise ajal 2. sammus (**Hääletajad**) või ava hiljem [Hääletajate haldamine](/en/user_manual/polls/manage_voters).
 
 ![Otselõimed külgribal, mis näitab otselõimi](direct-discussion-sidebar.png)
 

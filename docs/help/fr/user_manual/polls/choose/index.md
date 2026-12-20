@@ -1,15 +1,15 @@
 ---
 title: Choix
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: 14c47cb42ac324a5
   when-to-use-choose: a4a77bd6a856a323
   example-set-a-planning-meeting-agenda: 56fa58dcc042c76e
-  set-up-the-poll: 334d67ae5ea7c5d9
+  set-up-the-poll: 056f1965cf0115ec
   vote: 3d02a283238cda77
   read-the-results: e66f7ec8199fd2a4
   share-an-outcome: 6bba1d26373fcd02
@@ -62,7 +62,7 @@ Fixez les deux limites à 1 lorsque les participants doivent choisir exactement 
 
 Sélectionnez l’icône en forme de crayon à côté d’une option pour préciser son sens ou ajouter une explication. Cela est utile lorsqu’un intitulé court peut être interprété de différentes façons.
 
-Dans **Plus de paramètres**, activez **Afficher les options dans un ordre aléatoire** pour éviter d’avantager la première option.
+Activez **Afficher les options dans un ordre aléatoire** dans le formulaire du sondage pour éviter d’avantager la première option.
 
 <!-- translation-section: vote -->
 

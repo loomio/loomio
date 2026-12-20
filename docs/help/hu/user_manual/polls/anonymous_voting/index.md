@@ -1,18 +1,18 @@
 ---
 title: Névtelen szavazás
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 525d47463a6f267b
-  how-anonymous-voting-protects-voters: 1fdc7fa85dd915fa
+  how-anonymous-voting-protects-voters: b8762cec639f9e06
   while-voting-is-open: 7604b313c0ec6cfb
   votes-cannot-be-changed: 57bb9827fe8f0e38
   why-anonymous-votes-do-not-have-reasons: 7ddc57348428c53e
-  results-and-exports: 204108f41aea024e
-  participation-verification: ae0e05ea8ca49fae
+  results-and-exports: b847cc6d382b2e56
+  participation-verification: d7d7d2b11f7504bb
   reminders: 234357493d6bf65d
   what-coordinators-and-administrators-can-see: 2cc05897d00305ab
   limits-of-anonymous-voting: 9f0af331b0b522a8
@@ -70,7 +70,7 @@ Nincs közös azonosító, amely összekapcsolná ezeket az adatokat. A leadott 
 
 Az elkülönítés a szavazat mentésekor történik, nem csupán a nevek felületen való elrejtésén múlik.
 
-![A Névtelen szavazás beállítás a További beállítások között szavazás létrehozásakor](anonymous_setting.png)
+![A Névtelen szavazás beállítás szavazás létrehozásakor](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ A szavazás lezárása után a Loomio az elkülönített szavazatokból számít
 
 A Loomio nem teszi közzé a szavazatok azonosítóit, leadási sorrendjét vagy leadási időpontját. A szavazások exportjai csak összesített eredményeket tartalmaznak, nem pedig minden szavazathoz külön sort. Az egyetlen kivétel a lezárt STV-választás, amely újraszámláláshoz BLT formátumban exportálható. A BLT-export a jelöltek rangsorait sorolja fel, az egyező szavazólapokat csoportosítva, a szavazók személyazonossága és a szavazólapok metaadatai nélkül.
 
-Ha egy névtelen szavazásnál a [súlyozott szavazás](/en/user_manual/polls/weighted_voting) is engedélyezve van, a Loomio a hozzáadásukkor rögzíti az egyes jogosult szavazók szavazati súlyát, és a szavazás megnyitásakor zárolja a súlyokat. Az egyéni szavazólapok tárolása helyett minden leadott szavazat közvetlenül hozzáadódik az egyes lehetőségek súlyozott összesítéséhez. A szavazás lezárása után az eredmények csak a súlyozott összesítéseket mutatják, az egyes lehetőségekre jutó szavazószámok nélkül.
+Ha egy névtelen szavazásnál a [súlyozott szavazás](/en/user_manual/polls/weighted_voting) is engedélyezve van, a szavazás megnyitása előtt a **Szavazók kezelése** felületen hozzáadhatsz szavazókat, módosíthatod az egyéni súlyokat, vagy eltávolíthatsz szavazókat. Amint a szavazás megnyílik, a súlyok véglegesen zárolódnak, és minden leadott szavazat egyéni szavazólapként való tárolás helyett közvetlenül hozzáadódik az egyes lehetőségek súlyozott összesítéséhez. A szavazás lezárása után az eredmények csak a súlyozott összesítéseket mutatják, az egyes lehetőségekre jutó szavazószámok nélkül.
 
 A névtelen szavazás a lezárása után nem nyitható újra.
 
@@ -134,7 +134,7 @@ A csoport tagjai és a szavazás szavazói azt is látják, hogy az egyes szemé
 
 Mivel mindenki, aki látja az eredményeket, azt is láthatja, hogy ki szavazott, az egyoldalú eredmény felfedheti, hogy az emberek hogyan szavaztak. Ha például minden szavazat az Egyetértek lehetőségre érkezett, akkor minden szavazó egyetértett.
 
-Az adminok újabb szavazásra jogosult személyeket adhatnak hozzá, amíg a szavazás nyitva van, akkor is, ha mások már szavaztak. A meglévő szavazók nem távolíthatók el a névtelen szavazásból.
+Az adminok a szavazás megnyitása előtt vagy amíg a szavazás nyitva van, újabb szavazásra jogosult személyeket adhatnak hozzá, akkor is, ha mások már szavaztak. A szavazók csak a szavazás megnyitása előtt távolíthatók el a névtelen szavazásból.
 
 <!-- translation-section: reminders -->
 

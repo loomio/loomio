@@ -1,22 +1,22 @@
 ---
 title: Ääniosuusvaatimukset
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 59fa7db70b8a8d2c
   eligible-voters-and-votes-cast: 274a57145a5d91f6
   different-vote-share-requirements: 193f63d7b17e6492
   detailed-example: 88ddf1a0b7697b25
-  exclude-from-votes-cast: abebfbe79f59ada5
+  exclude-from-votes-cast: a6c7c478c1ba43ac
 title_source: a654891ca817844e
 title_generated: 49e9c181193d6bed
 ---
@@ -49,7 +49,7 @@ Annettuihin ääniin perustuva vaatimus arvioi vain annettuja ääniä kokonaiso
 
 ## Jätä vaihtoehto pois annetuista äänistä
 
-Valitse **Jätä pois annetuista äänistä** vastausvaihtoehdolle – yleisimmin **Pidättäydyn**-vaihtoehdolle – kun sääntöjesi mukaan tyhjät äänet lasketaan mukaan osallistumiseen ja päätösvaltaisuuteen, mutta ne jätetään pois annettujen äänten prosenttiosuudesta.
+Valitse **Laske vain päätösvaltaisuuteen** **Pidättäydyn**-vaihtoehdolle, kun sääntöjesi mukaan pidättäytymiset lasketaan mukaan osallistumiseen ja päätösvaltaisuuteen pienentämättä muiden vaihtoehtojen osuutta annetuista äänistä.
 
 Esimerkiksi ehdotuksessa, jonka vaihtoehdot ovat **Kyllä**, **Ei** ja **Pidättäydyn**, **Pidättäydyn**-vaihtoehdon jättäminen pois annetuista äänistä ja **Kyllä**-vaihtoehdon asettaminen arvoon **Yli 50 % annetuista äänistä** tarkoittaa, että ehdotus menee läpi aina, kun useampi äänestää **Kyllä** kuin **Ei**, riippumatta siitä, kuinka moni valitsee vaihtoehdon **Pidättäydyn**. Jokainen **Pidättäydyn**-vaihtoehtoa äänestävä lasketaan silti mukaan osallistumiseen ja päätösvaltaisuuteen.
 

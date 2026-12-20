@@ -512,6 +512,7 @@ cs:
       templates_cannot_close: Šablony nelze uzavřít
       opening_at_before_closing_at: Datum zahájení musí být před datem uzavření
       poll_options_dont_match: Kvůli chybě v Loomiu se tvůj hlas neuložil. Pracujeme na opravě. Načti stránku znovu a zkus to ještě jednou.
+      must_have_voters: Před otevřením musí být alespoň jeden hlasující
     export:
       title: Název
       author: Autor

@@ -1,22 +1,22 @@
 ---
 title: Вимоги до частки голосів
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: af1cc7469c54eb91
   eligible-voters-and-votes-cast: e13b901a306caa2b
   different-vote-share-requirements: b25404a2ed393b2c
   detailed-example: 82a8b68c173607cf
-  exclude-from-votes-cast: a988216b12377ae2
+  exclude-from-votes-cast: 3efbe07ace4ffd23
 title_source: a654891ca817844e
 title_generated: f6550dcc06719e4a
 ---
@@ -49,7 +49,7 @@ title_generated: f6550dcc06719e4a
 
 ## Виключення варіанта з відданих голосів
 
-Позначте **Виключити з відданих голосів** для варіанта відповіді — найчастіше для **Утриматися** — якщо ваші правила враховують утримання для участі та кворуму, але не включають їх до відсотка відданих голосів.
+Позначте **Враховувати лише для кворуму** для варіанта **Утриматися**, якщо ваші правила враховують утримання для участі та кворуму, не зменшуючи відсоток відданих голосів за інші варіанти.
 
 Наприклад, у пропозиції з варіантами **Так**, **Ні** та **Утриматися** виключення варіанта **Утриматися** з відданих голосів і встановлення для **Так** вимоги **Більше ніж 50% відданих голосів** означає, що пропозиція ухвалюється щоразу, коли більше людей голосують **Так**, ніж **Ні**, незалежно від того, скільки людей виберуть **Утриматися**. Кожен, хто голосує **Утриматися**, все одно враховується для участі та кворуму.
 

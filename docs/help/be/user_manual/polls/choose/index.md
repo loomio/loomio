@@ -1,15 +1,15 @@
 ---
 title: Выберыце
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: 8294d3be4fe0d6eb
   when-to-use-choose: d99f00fe235ab671
   example-set-a-planning-meeting-agenda: b101c58137c71485
-  set-up-the-poll: be0e5df91617a05f
+  set-up-the-poll: 8fddcc16ab5b50d4
   vote: eba131a50f0b9349
   read-the-results: 2b5533cf3cf36dc0
   share-an-outcome: 6c1fd8203ae83889
@@ -62,7 +62,7 @@ title_generated: d2a6b690e2efed9c
 
 Націсніце значок алоўка побач з варыянтам, каб дадаць яго значэнне або дадатковае тлумачэнне. Гэта дапамагае, калі кароткую назву варыянта можна зразумець па-рознаму.
 
-У раздзеле **Больш налад** уключыце **Паказаць параметры ў выпадковым парадку**, каб не даваць перавагі першаму варыянту.
+Уключыце **Паказаць параметры ў выпадковым парадку** ў форме апытання, каб не даваць перавагі першаму варыянту.
 
 <!-- translation-section: vote -->
 

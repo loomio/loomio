@@ -1,10 +1,10 @@
 ---
 title: Benutzer-API
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: 243f2d9312048210
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: 6caa1ac8487c3a48
   example-11: 7332abbffab8854a
   create-poll: 07b88ab9736527f3
-  params-9: 6d3d5b156b958520
-  example-12: 7dbf0f7d05d764f2
+  params-9: 28d9ce26d8f72cdb
+  example-12: e1ad010323cbf620
   show-poll: 5fb354af6b512b53
   example-13: eacbce94f01152be
-  list-polls: a9383b280fd1e557
+  list-polls: c61516ffdce02a97
   params-10: 3fb1ec0ee2ec56b6
   example-14: c1433ca8961065fa
   edit-poll: fcee506fc6cfefa2
-  params-11: 9efdbc14c2117bfd
+  params-11: 33421885f96af0f4
   example-15: cdd9cffce96810b8
   soft-delete-poll: 4aab9d34a03d258f
   example-16: a823d894388d94a2
@@ -154,8 +154,8 @@ generated:
   polls: 5c9a90865f265253
   threads: 19bc02fc1c26317b
   request-bodies: 96c7773db6d25f88
-  poll-many-options: a9864e30d53e4da8
-  poll-detailed-options: 89b8f9ed1ddf4955
+  poll-many-options: 8414537d42cedc2f
+  poll-detailed-options: 8eefe8ca88fdbcb4
   edit-poll-detailed-options: 6a6241e2f6a34155
 title_source: c23fb6526b722360
 title_generated: 69e07cde5ab8d5b0
@@ -733,7 +733,8 @@ Erstelle eine Abstimmung im Namen des Kontos, zu dem der API-Schlüssel gehört.
 | `poll_options_attributes` | Alternative zu `options`: ein Array von Optionsobjekten mit Namen, Bedeutungen, Aufforderungen, Symbolen und Reihenfolge. Siehe [Abstimmung mit detaillierten Optionen erstellen](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Zeichenfolge, optional. Gemeinsame Aufforderung zur Begründung der Stimme für Abstimmungstypen ohne eigene Aufforderungen pro Option, etwa `poll`, `score` und `ranked_choice` |
 | `stance_reason_required` | Zeichenfolge, Standardwert `optional`. Werte: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Die letzten beiden gelten für die Symbole `disagree` (Widerspruch) und `block` (Veto). Anonyme Abstimmungen deaktivieren Begründungen für Stimmen |
-| `closing_at` | ISO-8601-Zeichenfolge oder null, Standardwert null. Beispiel: `2026-09-01T12:00:00Z`. Bei null ist die Stimmabgabe deaktiviert und die Abstimmung gilt als in Bearbeitung |
+| `opening_at` | ISO-8601-Zeichenfolge oder null, Standardwert null. Beispiel: `2026-08-25T12:00:00Z`. Bei null bleibt die Stimmabgabe als Entwurf geschlossen. Setze den Wert auf den aktuellen oder einen vergangenen Zeitpunkt (zusammen mit einem zukünftigen `closing_at`), um sofort zu öffnen, oder auf einen zukünftigen Zeitpunkt, um die Öffnung zu planen |
+| `closing_at` | ISO-8601-Zeichenfolge oder null, Standardwert null. Beispiel: `2026-09-01T12:00:00Z`. Muss in der Zukunft liegen, damit die Stimmabgabe geöffnet werden kann |
 | `specified_voters_only` | Boolescher Wert, optional, Standardwert false. Bei true können nur die angegebenen Personen abstimmen. Bei false werden alle Personen in der Gruppe zur Stimmabgabe eingeladen |
 | `hide_results` | Zeichenfolge, optional, Standardwert `off`. Werte: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Boolescher Wert, Standardwert false. Zeigt den Abstimmenden die Optionen in zufälliger Reihenfolge an |
@@ -760,6 +761,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -771,7 +773,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Einen Abstimmungsentwurf mit vielen Optionen erstellen
 
-Sende alle Optionsnamen im `options`-Array. Wenn du `closing_at` weglässt, wird eine Abstimmung in Bearbeitung erstellt, bei der die Stimmabgabe deaktiviert ist; die Abstimmung bleibt für Personen sichtbar, die ihren Thread lesen können. Füge einen zukünftigen Wert für `closing_at` hinzu, wenn du die Stimmabgabe öffnen möchtest.
+Sende alle Optionsnamen im `options`-Array. Wenn du `opening_at` (oder `closing_at`) weglässt, wird ein ungeöffneter Abstimmungsentwurf erstellt, bei dem die Stimmabgabe deaktiviert ist; die Abstimmung bleibt für Personen sichtbar, die ihren Thread lesen können. Lege `opening_at` und einen zukünftigen Wert für `closing_at` fest, wenn du die Stimmabgabe öffnen möchtest.
 
 Füge alle deine Optionsnamen zum Array hinzu:
 
@@ -866,7 +868,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Diese Beispiele lassen `closing_at` weg. Die Stimmabgabe bleibt daher deaktiviert, bis ein zukünftiges Enddatum festgelegt wird.
+Diese Beispiele lassen `opening_at` und `closing_at` weg. Die Stimmabgabe bleibt daher deaktiviert, bis sie festgelegt werden.
 
 <!-- translation-section: show-poll -->
 
@@ -893,7 +895,7 @@ Liste die Abstimmungen einer Gruppe auf, die für die Person sichtbar sind, dere
 
 Um den Entscheidungsstatus neben Diskussionen anzuzeigen, rufe Diskussionen und Abstimmungen derselben Gruppe ab. Verwende dabei `status=all` für die Abstimmungen und ordne sie anhand ihrer `topic_id`-Werte zu. Rufe mit `limit` und `offset` jede Seite ab. Eine Diskussion kann mehrere Abstimmungen enthalten. Wähle daher aus, welche Abstimmung den angezeigten Status bestimmt, zum Beispiel die zuletzt erstellte Abstimmung.
 
-Ein Wert ungleich null für `closed_at` kennzeichnet eine beendete Abstimmung, und ein null-Wert für `closing_at` kennzeichnet einen Entwurf. Wenn eine Abstimmung ein Fazit hat, verweist ihre `current_outcome_id` auf einen Datensatz im `outcomes`-Array der Antwort. Ordne diesen Datensatz anhand seiner `poll_id` der `id` der Abstimmung zu.
+Ein Wert ungleich null für `closed_at` kennzeichnet eine beendete Abstimmung, und ein null-Wert für `opened_at` kennzeichnet eine ungeöffnete Abstimmung (geplant, wenn `opening_at` festgelegt ist, andernfalls ein Entwurf). Wenn eine Abstimmung ein Fazit hat, verweist ihre `current_outcome_id` auf einen Datensatz im `outcomes`-Array der Antwort. Ordne diesen Datensatz anhand seiner `poll_id` der `id` der Abstimmung zu.
 
 Für eine einzelne Diskussion kannst du auch mit `GET /api/user0/threads/:topic_id/items` [die Elemente ihres Threads lesen](#read-thread). Dadurch werden die Abstimmungen und Fazits des Threads zusammen mit seinen übrigen Elementen zurückgegeben. Rufe jede Seite ab, um den vollständigen Thread zu erhalten.
 
@@ -942,6 +944,7 @@ Bearbeite eine Abstimmung als die Person, deren API-Schlüssel verwendet wird. E
 | `poll_options_attributes` | Alternative zu `options`. Aktualisiere detaillierte Optionsobjekte anhand ihrer `id`, füge Objekte ohne `id` hinzu oder entferne eine Option mit `id` und `_destroy: true`. Nicht angegebene Optionen bleiben unverändert |
 | `reason_prompt` | Aktualisierte gemeinsame Aufforderung zur Begründung für Abstimmungstypen ohne eigene Aufforderungen pro Option |
 | `stance_reason_required` | Aktualisierte Anforderung an die Begründung; es gelten dieselben Werte wie beim Erstellen einer Abstimmung |
+| `opening_at` | ISO-8601-Zeichenfolge oder null. Setze den Wert auf den aktuellen oder einen vergangenen Zeitpunkt (mit mindestens einer abstimmenden Person und einem zukünftigen `closing_at`), um die Stimmabgabe sofort zu öffnen, oder auf einen zukünftigen Zeitpunkt, um die Öffnung zu planen |
 | `closing_at` | ISO-8601-Zeichenfolge oder null |
 | `recipient_audience` | `group` oder null. Bei `group` wird die gesamte Gruppe benachrichtigt |
 | `recipient_user_ids` | Array von Benutzer-IDs der Personen, die benachrichtigt oder eingeladen werden sollen |

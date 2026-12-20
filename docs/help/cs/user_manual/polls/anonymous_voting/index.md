@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 626236fc02a2e544
-  how-anonymous-voting-protects-voters: ed30afb8d7933d87
+  how-anonymous-voting-protects-voters: 4eabcd396ab5abb1
   while-voting-is-open: d331b5e37ca5cbb6
   votes-cannot-be-changed: bdeea3c029c9ec69
   why-anonymous-votes-do-not-have-reasons: 3a82fe7ab4b01223
-  results-and-exports: 184144ae7175070e
-  participation-verification: b5112c7360c87915
+  results-and-exports: d9171879b344c27a
+  participation-verification: de58624a3f24a377
   reminders: 255c083053887ab8
   what-coordinators-and-administrators-can-see: 5bff22ff8b8a727f
   limits-of-anonymous-voting: f1b2a7c223d83c7e
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: e275d144949dd51a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Tyto záznamy nespojuje žádný společný identifikátor. Odevzdané hlasy neo
 
 K tomuto oddělení dochází při uložení hlasu — ochrana nespočívá jen ve skrytí jmen v rozhraní.
 
-![Nastavení Anonymní hlasování v sekci Další nastavení při vytváření ankety](anonymous_setting.png)
+![Nastavení Anonymní hlasování při vytváření ankety](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Po uzavření ankety Loomio vypočítá výsledky z oddělených hlasů a zobraz
 
 Loomio nezveřejňuje identifikátory hlasů, pořadí odevzdání ani časy odevzdání. Exporty anket obsahují pouze souhrnné výsledky, nikoli samostatný řádek pro každý hlas. Jedinou výjimkou jsou uzavřené volby STV, které lze exportovat ve formátu BLT pro přepočítání hlasů. Export BLT uvádí pořadí kandidátů na hlasovacích lístcích (shodné lístky jsou seskupené), bez totožnosti hlasujících a bez metadat hlasovacích lístků.
 
-Když je u anonymní ankety zároveň zapnuté [vážené hlasování](/en/user_manual/polls/weighted_voting), Loomio zaznamená váhu hlasu každého oprávněného hlasujícího v okamžiku jeho přidání a po zahájení hlasování váhy uzamkne. Místo ukládání jednotlivých hlasovacích lístků se každý odevzdaný hlas přičte přímo k váženým součtům pro jednotlivé možnosti. Po uzavření ankety zobrazují výsledky pouze vážené součty, bez počtu hlasujících u jednotlivých možností.
+Když je u anonymní ankety zároveň zapnuté [vážené hlasování](/en/user_manual/polls/weighted_voting), můžeš před zahájením hlasování v sekci **Spravovat hlasující** přidávat hlasující, upravovat jednotlivé váhy nebo hlasující odebírat. Po zahájení hlasování se váhy trvale uzamknou a každý odevzdaný hlas se přičte přímo k váženým součtům pro jednotlivé možnosti, místo aby se ukládal jako samostatný hlasovací lístek. Po uzavření ankety zobrazují výsledky pouze vážené součty, bez počtu hlasujících u jednotlivých možností.
 
 Anonymní anketu nelze po uzavření znovu otevřít.
 
@@ -134,7 +134,7 @@ Seznam zobrazíš výběrem možnosti **Zobrazit hlasy**. Vždy ukazuje, kdo mě
 
 Protože každý s přístupem k výsledkům vidí, kdo hlasoval, může jednostranný výsledek odhalit, jak lidé hlasovali. Pokud například všechny hlasy znějí Souhlasím, všichni, kdo hlasovali, souhlasili.
 
-Správci mohou přidávat oprávněné hlasující, dokud je hlasování otevřené, i když už ostatní hlasovali. Stávající hlasující nelze z anonymní ankety odebrat.
+Správci mohou přidávat oprávněné hlasující před zahájením hlasování i během něj, a to i poté, co už ostatní hlasovali. Hlasující lze z anonymní ankety odebrat pouze před zahájením hlasování.
 
 <!-- translation-section: reminders -->
 

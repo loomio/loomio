@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: cb351331a86ae3a2
-  how-anonymous-voting-protects-voters: a4b9a171467eec36
+  how-anonymous-voting-protects-voters: 228bca04ba739c42
   while-voting-is-open: 63f7f461ce1f4d20
   votes-cannot-be-changed: 4f134b865b8d7d35
   why-anonymous-votes-do-not-have-reasons: bcc026dec5061a9c
-  results-and-exports: 94a1806a5d2b1472
-  participation-verification: 9af4a04b559f9ddc
+  results-and-exports: '085e0dddc6327117'
+  participation-verification: a9ee0240db69d92b
   reminders: 2206ae88f1e92a44
   what-coordinators-and-administrators-can-see: e6c343aeaec6de49
   limits-of-anonymous-voting: 4165b6292d08507e
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 44bea24035977dda
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Anonīmā aptaujā tiek uzturētas divas atsevišķas ierakstu kopas:
 
 Šī nodalīšana notiek brīdī, kad balss tiek saglabāta — tā nepaļaujas tikai uz vārdu paslēpšanu saskarnē.
 
-![Iestatījums Anonīma balsošana sadaļā Papildu iestatījumi, veidojot aptauju](anonymous_setting.png)
+![Iestatījums Anonīma balsošana, veidojot aptauju](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Pēc aptaujas slēgšanas Loomio aprēķina rezultātus no nodalītajām balsīm
 
 Loomio nepublicē balsu ID, iesniegšanas secību vai iesniegšanas laiku. Aptauju eksporta failos ir tikai apkopotie rezultāti, nevis atsevišķa rinda katrai balsij. Vienīgais izņēmums ir slēgtas STV vēlēšanas, kuras var eksportēt BLT formātā pārskaitīšanai. BLT eksportā ir uzskaitīti kandidātu sarindojumi (grupēti, ja vairāki biļeteni sakrīt) bez balsotāju identitātēm vai biļetenu metadatiem.
 
-Ja anonīmā aptaujā ir iespējota arī [svērtā balsošana](/en/user_manual/polls/weighted_voting), Loomio fiksē katra balsstiesīgā balsotāja balss svaru brīdī, kad viņš tiek pievienots, un bloķē svarus, tiklīdz sākas balsošana. Atsevišķu biļetenu glabāšanas vietā katrs iesniegums tiek tieši pieskaitīts katra varianta svērtajām kopsummām. Pēc aptaujas slēgšanas rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita pa variantiem.
+Ja anonīmā aptaujā ir iespējota arī [svērtā balsošana](/en/user_manual/polls/weighted_voting), pirms balsošanas sākuma sadaļā **Pārvaldīt balsotājus** vari pievienot balsotājus, pielāgot atsevišķus svarus vai noņemt balsotājus. Tiklīdz balsošana tiek atvērta, svari tiek neatgriezeniski bloķēti, un katrs iesniegums tiek tieši pieskaitīts katra varianta svērtajām kopsummām, nevis saglabāts kā atsevišķs biļetens. Pēc aptaujas slēgšanas rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita pa variantiem.
 
 Anonīmu aptauju pēc slēgšanas nevar atvērt no jauna.
 
@@ -134,7 +134,7 @@ Grupas dalībnieki un aptaujas balsotāji redz arī, kad katrs cilvēks pievieno
 
 Tā kā ikviens, kurš var redzēt rezultātus, var redzēt, kurš balsoja, vienpusējs rezultāts var atklāt, kā cilvēki balsoja. Piemēram, ja katra balss ir Piekrītu, tad visi, kuri balsoja, piekrita.
 
-Administratori var pievienot balsstiesīgos balsotājus, kamēr balsošana ir atvērta, pat pēc tam, kad citi jau ir balsojuši. Esošos balsotājus no anonīmas aptaujas nevar noņemt.
+Administratori var pievienot balsstiesīgos balsotājus pirms balsošanas sākuma vai kamēr balsošana ir atvērta, pat pēc tam, kad citi jau ir balsojuši. Balsotājus no anonīmas aptaujas var noņemt tikai pirms balsošanas sākuma.
 
 <!-- translation-section: reminders -->
 

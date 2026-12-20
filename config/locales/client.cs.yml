@@ -1239,6 +1239,8 @@ cs:
       added_none: Nikdo nebude přidán.
       group_title: "%{name} (%{count} lidí)"
       click_group_to_see_individuals: Kliknutím na skupinu zobrazíš jednotlivé členy
+      added_without_notification: 'Počet lidí přidaných bez oznámení: %{count}.'
+      added_without_notification_singular: 1 osoba bude přidána bez oznámení.
     members_list:
       title: Sdíleno s
       last_notified: Oznámení odesláno
@@ -2489,9 +2491,7 @@ cs:
     icon: Ikona
     meaning: Význam
     please_select_an_icon: Vyber prosím ikonu
-    meaning_hint: Věta či dvě vysvětlující, co volba této možnosti znamená. Nepovinné
     prompt: Otázka k důvodu
-    prompt_hint: Otázka, která hlasující vybídne ke sdílení důvodů nebo přehodnocení postoje. Nepovinné
     of: z
     at_least: Alespoň
     no_more_than: Nejvýše
@@ -2525,10 +2525,6 @@ cs:
     less_than: Méně než
     must_be_less_than_100: Musí být méně než 100 %
     must_be_greater_than_0: Musí být více než 0 %
-    exclude_from_votes_cast: Vyloučit z odevzdaných hlasů
-    exclude_from_votes_cast_hint: Stále se započítává do kvóra, ale nezapočítává se do '% odevzdaných hlasů'
-    exclude_from_vote_weight_cast_hint: Stále se započítává do kvóra, ale nezapočítává se do '% váhy odevzdaných hlasů'
-    excluded_from_votes_cast: Vyloučeno z odevzdaných hlasů
     requirement_excluding: "%{requirement} (bez %{excluded})"
     name_gt_eligible_vote_weight: "%{name} potřebuje více než %{percent}% váhy hlasů oprávněných hlasujících"
     name_lt_eligible_vote_weight: "%{name} musí získat méně než %{percent}% váhy hlasů oprávněných hlasujících"
@@ -2542,6 +2538,11 @@ cs:
     name_gt_voter_percent: "%{name} potřebuje více než %{percent}% oprávněných hlasujících"
     name_lt_score_percent: "%{name} musí získat méně než %{percent}% odevzdaných hlasů"
     name_lt_voter_percent: "%{name} musí získat méně než %{percent}% oprávněných hlasujících"
+    meaning_hint: Nepovinná věta nebo dvě vysvětlující, co volba této možnosti znamená
+    prompt_hint: Nepovinná výzva zobrazená hlasujícím při vysvětlování hlasu
+    exclude_from_votes_cast: Započítat jen do kvóra
+    exclude_from_votes_cast_hint: Nesnižuje procenta ostatních možností
+    excluded_from_votes_cast: Započítává se jen do kvóra
   poll_common:
     weighted_votes: Vážené hlasy
     weighted_points: Vážené body
@@ -2793,6 +2794,7 @@ cs:
     for_this_proposal_to_pass: 'Aby tento návrh prošel:'
     for_this_poll_type_to_be_valid: 'Aby hlasování typu %{poll_type} bylo platné:'
     no_voters_yet: Do ankety typu %{poll_type} zatím nebyli přidáni žádní hlasující.
+    voting_not_open_yet: Hlasování ještě není otevřené
   poll_common_collapsed:
     by_who: od %{name}
   poll_common_calendar_invite:
@@ -2880,11 +2882,8 @@ cs:
     closing_hour: Čas uzavření
     invalid_date: Neplatné datum
   poll_common_opening_at_field:
-    voting_opens_immediately: Hlasování začne ihned
     opening_date: Datum otevření
     opening_hour: Čas otevření
-    scheduled_hint: Anketa bude viditelná, ale hlasovat půjde až od času otevření.
-    draft_hint: Tato anketa se uloží jako koncept. Až budeš chtít zahájit hlasování, nastav datum otevření nebo zaškrtni "Hlasování začne ihned".
   poll_card:
     poll_type_by_name: "%{poll_type} od %{name}"
     started_by: 'Zahájeno: %{name}'
@@ -2954,7 +2953,6 @@ cs:
     remove_voter_and_any_vote_confirmation: Odebrat %{name} z této ankety? Tím se odstraní i případný hlas.
     voter_page_count: "%{first}–%{last} z %{total}"
     weighted_voting: Vážené hlasování
-    weighted_voting_is_not_available_with_anonymous_voting: Vážené hlasování není dostupné při anonymním hlasování
     give_voters_different_vote_weights: Přiřaď hlasujícím různé váhy hlasu. Výsledky ukazují prosté i vážené součty.
     use_weighted_voting: Použít vážené hlasování
     weighted_voting_off_warning: Vypnutím váženého hlasování se všechny váhy hlasu nastaví na 1. Veškeré úpravy vah hlasu pro tuto anketu se ztratí.
@@ -2986,8 +2984,6 @@ cs:
     quorum_tip_vote_share_requirement: 'Tip: Můžeš také určit míru souhlasu potřebnou k přijetí návrhu. Uprav možnost a nastav požadovaný podíl hlasů'
     deadline: Termín
     how_much_time_to_vote: Kolik času dáš lidem na hlasování?
-    voting_duration: Doba trvání
-    voting_duration_hint: Kdy hlasování začne a kdy se uzavře?
     notify_everyone_when_poll_starts: 'Oznámit všem zahájení: %{poll_type}'
     option_has_votes_confirm_delete: Pro tuto možnost už někdo hlasoval. Opravdu ji chceš smazat?
     example_title: Příklad názvu
@@ -2997,7 +2993,6 @@ cs:
     advanced_settings: Pokročilá nastavení
     show_advanced_settings: Zobrazit pokročilá nastavení
     hide_advanced_settings: Skrýt pokročilá nastavení
-    more_settings: Další nastavení
     choose_at_least: Vyber alespoň
     choose_at_most: Vyber nejvýše
     please_review_the_form: Zkontroluj prosím formulář
@@ -3069,9 +3064,6 @@ cs:
     stance_reason_disabled: Vypnutý
     stance_reason_is_required: Uveď k hlasu důvod
     limit_reason_length: Omezit důvod na 500 znaků
-    save_poll: Uložit anketu
-    start_poll_type: Zahájit %{poll_type}
-    create_poll_type: Vytvořit %{poll_type}
     share_poll_type: Sdílet %{poll_type}
     who_may_vote: Kdo může hlasovat v %{poll_type}?
     update: Aktualizovat
@@ -3083,7 +3075,6 @@ cs:
     notify_voters_when_voting_opens: Upozornit hlasující při zahájení hlasování
     voters_notified_when_opens: Hlasující dostanou oznámení při zahájení hlasování
     poll_type_created: 'Vytvořeno: %{poll_type}'
-    poll_type_started: 'Zahájeno: %{poll_type}'
     poll_type_updated: 'Aktualizováno: %{poll_type}'
     reason_prompt: Výzva k uvedení důvodu
     each_option_has_own_reason_prompt: Každá možnost má vlastní výzvu k uvedení důvodu. Uprav možnost, pokud chceš její výzvu zobrazit nebo změnit.
@@ -3110,6 +3101,31 @@ cs:
     new_group_members_receive_votes: Noví členové skupiny automaticky dostanou hlas
     new_thread_members_receive_votes: Noví členové vlákna automaticky dostanou hlas
     no_delegates_in_group_hint: Tato šablona má jako výchozí delegáty, ale žádní členové této skupiny zatím nejsou označeni jako delegáti.
+    anonymous_weighted_voting_note: U anonymního hlasování výsledky ukazují jen vážené součty a váhy hlasů se po otevření hlasování uzamknou. Odlišné nebo velké váhy mohou přesto prozradit, jak někteří lidé hlasovali.
+    wizard_steps_label: Kroky nastavení ankety
+    wizard_step_details: Podrobnosti
+    wizard_step_voters: Hlasující
+    wizard_step_open_and_close: Otevření a uzavření
+    next_voters: 'Další: Hlasující'
+    next_open_and_close: 'Další: Otevření a uzavření'
+    open_and_close: Otevření a uzavření
+    change_closing_time: Změnit čas uzavření
+    when_does_voting_open: Kdy se hlasování otevře?
+    when_does_voting_close: Kdy se hlasování uzavře?
+    voting_opened_at: Hlasování otevřeno %{time}
+    open_voting: Otevřít hlasování
+    open_voting_now: Otevřít hlasování hned
+    schedule_opening_time: Naplánovat čas otevření
+    schedule_voting: Naplánovat hlasování
+    save_as_draft_open_later: Uložit jako koncept (otevřít později)
+    save_draft: Uložit koncept
+    poll_saved_as_draft: Uloženo jako koncept
+    save_as_draft_hint: Anketa se uloží neotevřená bez oznámení komukoli. Můžeš upravit podrobnosti, nastavit váhy hlasů a otevřít hlasování, až bude vše připraveno.
+    custom_weights_draft_hint: Pokud chceš před otevřením hlasování nastavit vlastní váhy hlasů, v dalším kroku vyber Uložit jako koncept.
+    direct_poll_self_voter_hint: Mezi hlasující tě přidáme automaticky. Další lidi, které chceš pozvat, přidej podle jména nebo e-mailu.
+    add_voters_before_opening: Před otevřením hlasování přidej alespoň jednoho hlasujícího
+    voting_opened: Hlasování otevřeno
+    voting_scheduled: Hlasování naplánováno
   poll_proposal_form:
     start_header: Zahájit návrh
     edit_header: Upravit návrh
@@ -3177,7 +3193,6 @@ cs:
   poll_meeting_time_field:
     add_time_slot: Přidat termín
     new_time_slot: Nový termín
-    closing_hour: Hodina uzavření
   poll_proposal_vote_form:
     default_reason_placeholder: Vysvětli prosím své důvody
     abstain_reason_placeholder: Dej ostatním vědět, proč se tohoto rozhodnutí neúčastníš

@@ -206,6 +206,7 @@ da:
       templates_cannot_close: Skabeloner kan ikke lukkes
       poll_options_dont_match: En fejl med Loomio forhindrede din stemme i at blive gemt. Vi arbejder på at løse dette. Genindlæs venligst og prøv igen.
       opening_at_before_closing_at: Åbningsdatoen skal være før lukkedatoen
+      must_have_voters: Skal have mindst én vælger før åbning
     export:
       title: Titel
       author: Forfatter

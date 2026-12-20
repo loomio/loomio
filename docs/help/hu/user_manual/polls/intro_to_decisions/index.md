@@ -1,10 +1,10 @@
 ---
 title: Javaslatok és szavazások
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -15,10 +15,10 @@ sections:
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 7e98ee48f235ca26
@@ -30,10 +30,10 @@ generated:
   in-a-discussion: ff9dac4f38fa5a85
   without-a-discussion: 66bb5be23f66bc65
   what-happens-next: 6f9853d1ebd6c0cb
-  1-create-it: f3e8a61816e977ec
-  2-voting-opens: a8960e49d4634159
-  3-people-vote: aa6f6cbdc6c18f34
-  4-it-closes: de1e70dac49e283e
+  1-create-it: b09957e57df5cd6f
+  2-voting-opens: 431574792444a59a
+  3-people-vote: 5568a793453b4a30
+  4-it-closes: fc0222231c3d68e4
   5-share-an-outcome: 201759b80ac22d7d
 title_source: d45b4ba3cb7a27cb
 title_generated: b90b8b4620a81657
@@ -126,31 +126,33 @@ A javaslat vagy szavazás a következő szakaszokon halad végig.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Hozd létre
+### 1. Állítsd be a szavazást
 
-Adj meg egy címet és részletes leírást, ellenőrizd a lehetőségeket és a beállításokat, majd állítsd be a lezárás időpontját. Ezután válaszd ki, mikor nyíljon meg a szavazás:
+Egy szavazás létrehozása három lépésből áll:
 
-- **A szavazás azonnal megnyílik** beállítással a szavazás az indításkor rögtön megnyílik.
-- A **Nyitás dátuma** beállítással későbbre ütemezheted. Az emberek már előtte is láthatják, de csak a megnyitás után szavazhatnak.
-- Ha egyiket sem állítod be, piszkozatként menti a rendszer.
+1. **Részletek:** Adj meg egy címet és részleteket, ellenőrizd a szavazási lehetőségeket, és állítsd be az olyan beállításokat, mint a névtelen szavazás, a súlyozott szavazás, a határozatképesség, az emlékeztetők, az eredmények láthatósága és a szavazati indoklások.
+2. **Szavazók:** Ellenőrizd vagy módosítsd, kik kapnak szavazati jogot.
+3. **Nyitás és lezárás:** Válaszd a **Szavazás megnyitása most** (opcionálisan értesítések küldésével és üzenettel), a **Nyitási idő ütemezése** vagy a **Mentés piszkozatként (megnyitás később)** lehetőséget, és erősítsd meg a lezárási időpontot.
+
+A 3. lépés befejezéséig a rendszer semmit sem ment el és nem küld ki.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Megnyílik a szavazás
+### 2. A szavazás megnyitása előtt (piszkozat vagy ütemezett)
 
-Amikor megnyílik a szavazás, a Loomio értesíti azokat, akiket meghívtál. Olvasd el a [Szavazók kezelése](../manage_voters/) oldalt.
+Ha piszkozatként mented a szavazást, vagy későbbre ütemezed, azok, akik olvashatják a szálat, láthatják, de még nem szavazhatnak. A szavazás megnyitása előtt együtt dolgozhattok a részleteken, módosíthatod a beállításokat, például a névtelen szavazást, valamint hozzáadhatsz vagy eltávolíthatsz szavazókat, illetve módosíthatod a szavazati súlyokat a [Szavazók kezelése](../manage_voters/) oldalon. Válaszd a **Szavazás megnyitása** vagy a **Nyitás és lezárás** lehetőséget, amikor készen állsz az indításra.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Az emberek szavaznak
 
-Amíg a szavazás nyitva van, az emberek szavazhatnak, indoklást adhatnak a szavazatukhoz, és módosíthatják a szavazatukat. Az eredmények a szavazatok leadásával frissülnek, kivéve, ha a lezárásig rejtve maradnak. Alapértelmezés szerint azok, akik még nem szavaztak, a lezárás előtt 24 órával emlékeztetőt kapnak.
+Amíg a szavazás nyitva van, az emberek szavazhatnak, indoklást adhatnak a szavazatukhoz, és módosíthatják a szavazatukat (kivéve, ha a szavazás névtelen). Az eredmények a szavazatok leadásával frissülnek, kivéve, ha a lezárásig rejtve maradnak. Alapértelmezés szerint azok, akik még nem szavaztak, a lezárás előtt 24 órával emlékeztetőt kapnak. A szál adminjai a szavazás nyitva tartása alatt továbbra is meghívhatnak újabb szavazókat, vagy módosíthatják a lezárási időpontot.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Lezárul
 
-A szavazás automatikusan lezárul a lezárási időpontban, vagy a szál adminja korábban is lezárhatja. A lezárás után a szál adminja új lezárási időponttal újranyithatja. Azokat a szavazásokat, amelyek a szavazás lezárásáig elrejtik az eredményeket, köztük a névtelen szavazásokat, nem lehet újranyitni; amíg nyitva vannak, meghosszabbíthatod a lezárási idejüket.
+A szavazás automatikusan lezárul a lezárási időpontban, vagy a szál adminja kiválaszthatja a **Lezárás most** lehetőséget. A lezárás után a szál adminja új lezárási időponttal kiválaszthatja az **Újranyit** lehetőséget. Azokat a szavazásokat, amelyek a szavazás lezárásáig elrejtik az eredményeket, köztük a névtelen szavazásokat, nem lehet újranyitni; amíg nyitva vannak, meghosszabbíthatod a lezárási idejüket.
 
 <!-- translation-section: 5-share-an-outcome -->
 

@@ -1,59 +1,65 @@
 ---
 sections:
-  introduction: 4dfc411e9ec40783
-  setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: a5eba2fc53c4cfff
-  add-content: 6811509f271e7050
-  voting-options: b47ac1f6083b1a21
-  edit-voting-options: 62c5302c9244cb78
-  opening-time: fb9825029ffac66d
-  who-can-vote: ed1f0dd8bef42c67
-  more-settings: '09680b2824446948'
-  reminder: 673e6181f026afe0
-  anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 7a344a90df78511e
-  hide-results: a59502626d4b75c6
-  editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: 44d457c956ea2ae5
-  edit-poll: d544d21f39ce060f
+  introduction: 00ff0845f0f8f6fd
+  add-content: e3c7c62bb0425b9d
+  voting-options: 21a5a182cf6ae979
+  edit-voting-options: a72bf7042ff1898c
+  reminder: be3d4e7f9c1e3e29
+  anonymous-voting: e95c834d072182a3
+  vote-reason: b5e9bad6c0539705
+  hide-results: 70edb487a1a04223
+  editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
+  managing-polls: ba0aa9f0f1421ef5
+  edit-poll: c3ad4afdb94744ec
   save-as-template: 2ddaebfb13ea40e4
   notification-history: d74b1b46e1d493c9
-  export-poll: d94d6cba846d9b25
+  export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
-  delete: 6c23f5be74bf5b7f
+  delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
+  step-1-details: a787b535329cc1a7
+  poll-settings: 232775bd14deff83
+  weighted-voting: e58747a73ac730f0
+  quorum: 4a03e782f0049b22
+  shuffle-options: d43937b617719c18
+  step-2-voters: e1c3e376538b6d84
+  step-3-open-and-close: bb510df97abc8cc7
+  open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 73b32078b20d8f61
-  setting-up-a-proposal-or-poll: ec0f28bb2181b179
-  proposal-and-poll-templates: 9e33f17c5f968116
-  add-content: 321d57252d4094b0
-  voting-options: 3763f1f88920aafe
-  edit-voting-options: 9ffbf89d6269b188
-  opening-time: 3165f3122c643cd9
-  who-can-vote: a6a3a124093b30b3
-  more-settings: 3d241a114637136b
-  reminder: 9b8f46928149c9ee
-  anonymous-voting: 87b768ce01077ce0
-  vote-reason: 9aaf08f98a59e27b
-  hide-results: 492728f0d8ec521c
-  editing-settings-before-voting-opens: e96301e9c2a43b63
-  managing-polls: d9e1ca9b56e2bb90
-  edit-poll: 68990f47d36706e0
+  introduction: 15b1f0647af85485
+  add-content: df03fbc394709786
+  voting-options: 1ff9eaac73b5ab58
+  edit-voting-options: bb69c2ef8183217c
+  reminder: 33bafe19bb4af540
+  anonymous-voting: 8911401e9c35ed8d
+  vote-reason: 135f73881e625896
+  hide-results: b955fe4c2b7b66b5
+  editing-settings-before-voting-opens: 2aadcffe16acb426
+  managing-polls: 94a749e679a8e6c9
+  edit-poll: 7b2a714e8d252cc6
   save-as-template: 5ce51486179e5049
   notification-history: 5cb018011a486021
-  export-poll: e9acbac51d822b34
+  export-poll: eee76bd7dd70f270
   print: 84b719225f0ccf01
-  delete: 22d7e3f9d2cd4227
+  delete: 434b679e3976c776
   save-bookmark: 2ef7103a3895adbd
+  step-1-details: 234597d5fd48a052
+  poll-settings: c040159a3bb7e68a
+  weighted-voting: 023fc5a5c187c6ec
+  quorum: f3e0601765fb4100
+  shuffle-options: 400cc569c5592f8b
+  step-2-voters: cf32f242bf823253
+  step-3-open-and-close: 03eae50aa841ef57
+  open-change-closing-time-close-and-reopen: 64b30ed69b66a1e7
 title: Inställningar
 title_source: 74a883a037bc227f
 title_generated: 8a545ebb6beb86ab
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 needs_review:
-  more-settings: use "kvorum" instead of "quorum" for "quorum"
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  quorum: use "kvorum" instead of "quorum" for "quorum"
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -61,19 +67,17 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Inställningar för förslag och omröstningar
 
-Ställ in hur ett förslag eller en omröstning fungerar, vem som kan rösta och hur resultaten visas. De flesta inställningar är tillgängliga när du skapar eller redigerar en omröstning.
+Att skapa ett förslag eller en omröstning sker i tre steg: **1. Detaljer**, **2. Väljare** och **3. Öppna och stäng**. Ingenting sparas eller skickas förrän du har slutfört steg 3, så du kan gå fram och tillbaka fritt medan du ställer in din omröstning.
 
-<!-- translation-section: setting-up-a-proposal-or-poll -->
+När en omröstning har sparats kan trådadministratörer öppna dess detaljer igen, hantera väljare eller justera schemat för öppning och stängning från omröstningskortet.
 
-## Skapa ett förslag eller en omröstning
+<!-- translation-section: step-1-details -->
 
-<!-- translation-section: proposal-and-poll-templates -->
+## Steg 1: Detaljer
 
-### Mallar för förslag och omröstningar
+Börja med att välja en mall för förslag eller omröstning och granska sedan dess titel, detaljer, röstningsalternativ och inställningar för omröstningen.
 
-Välj den mall för förslag eller omröstning som du vill använda.
-
-![Formuläret för förslag, från titel och detaljer till röstningsalternativ, varaktighet och den hopfällda panelen Fler inställningar](proposal_new.png)
+![Formuläret för förslag, från titel och detaljer till röstningsalternativ och inställningar](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -81,7 +85,7 @@ Välj den mall för förslag eller omröstning som du vill använda.
 
 ### Titel och detaljer
 
-- **Grupp:** Kontrollera att rätt grupp är vald för ditt förslag eller din omröstning.
+- **Grupp:** Kontrollera att rätt grupp är vald när du skapar en fristående omröstning.
 - **Titel:** Ge ditt förslag eller din omröstning en kort och tydlig titel.
 - **Detaljer:** Förklara vad du ber deltagarna att besluta om och vad som händer om förslaget antas.
 
@@ -96,7 +100,7 @@ Varje mall har förinställda röstningsalternativ. Beroende på mallen kan du r
 - Välj pennikonen för att redigera ett röstningsalternativ.
 - Välj papperskorgsikonen för att ta bort ett röstningsalternativ.
 - Dra i handtaget för att ändra ordningen på röstningsalternativen.
-- Välj **Lägg till alternativ** för att lägga till ett röstningsalternativ när mallen tillåter egna alternativ.
+- Välj **Lägg till ett alternativ** för att lägga till ett röstningsalternativ när mallen tillåter egna alternativ.
 
 <!-- translation-section: edit-voting-options -->
 
@@ -108,41 +112,44 @@ Välj pennikonen bredvid ett röstningsalternativ för att redigera det:
 - **Ikon:** En ikon för alternativet, till exempel tummen upp, tummen ner, Avstår eller Veto.
 - **Betydelse:** En mening som förklarar vad det innebär att välja alternativet.
 - **Fråga om anledning:** En fråga som uppmanar väljare att förklara sitt val.
-- **Krav på röstandel** och **Uteslut från avgivna röster:** Tillgängligt för förslag för att ange tröskelvärden för godkännande/avslag eller utesluta ett alternativ som **Avstå** från avgivna röster. Se [Krav på röstandel](/en/user_manual/polls/vote_share_requirements/).
+- **Krav på röstandel** och **Räkna endast mot kvorum:** Tillgängligt för förslag för att ange tröskelvärden för godkännande/avslag eller låta ett alternativ som **Avstå** räknas mot kvorum utan att späda ut procentandelarna för andra alternativ. Se [Krav på röstandel](/en/user_manual/polls/vote_share_requirements/).
 
 ![Dialogrutan Redigera röstningsalternativ som visar Alternativets namn, Ikon, Betydelse och Fråga om anledning](proposal_edit_option.png)
 
-<!-- translation-section: opening-time -->
+<!-- translation-section: poll-settings -->
 
-### Varaktighet
+### Inställningar för omröstningen
 
-Som standard öppnar röstningen omedelbart när du startar omröstningen. Om du vill schemalägga den till senare avmarkerar du **Röstningen öppnar omedelbart** och väljer ett startdatum och en starttid.
+Ställ in hur röster registreras, räknas och visas direkt under röstningsalternativen i steg 1.
 
-Med schemaläggning kan du ge deltagarna tid att diskutera innan röstningen öppnar, eller förbereda omröstningar och lägga till väljare i förväg. Deltagarna kan se en schemalagd omröstning innan den öppnar, men de kan inte rösta förrän vid starttiden. Du kan välja om väljarna ska meddelas när röstningen öppnar i [Hantera väljare](/en/user_manual/polls/manage_voters).
+![Omröstningsinställningar som visar anonym röstning, viktad röstning, kvorum, påminnelser, synlighet för resultat och anledningar till röster](settings_advanced.png)
 
-För att öppna en schemalagd omröstning i förtid väljer du **Redigera omröstning**, markerar **Röstningen öppnar omedelbart** och sparar.
+<!-- translation-section: anonymous-voting -->
 
-- **Slutdatum och tid:** Välj när röstningen stänger. Ge deltagarna tillräckligt med tid att rösta, till exempel genom att stänga före ett möte eller undvika helger så att påminnelser kommer vid en lämplig tidpunkt. Du kan stänga en omröstning i förtid eller förlänga röstningstiden medan den är öppen.
+#### Anonym röstning
 
-<!-- translation-section: who-can-vote -->
+När anonym röstning är aktiverad lagrar Loomio röster separat från väljarnas identiteter. Resultaten förblir dolda tills röstningen stänger, och väljarna kan inte ange anledningar till sina röster, granska sin inskickade röst eller ändra den.
 
-### Vem kan rösta?
+Se [Anonym röstning](/en/user_manual/polls/anonymous_voting) för information om hur identiteter hålls åtskilda från röster, vad som sparas och vilka begränsningar skyddet har.
 
-När du har startat eller schemalagt en omröstning öppnas **Hantera väljare** automatiskt så att du kan dela ut röster och välja om du vill meddela väljarna. Mottagarfältet är förifyllt med mallens standardmålgrupp för väljare – **Alla i gruppen** (eller **Alla i tråden** i en direkt tråd), **Delegater**, eller tomt för **Endast utvalda personer**.
+> [!WARNING]
+> När röstningen har öppnat kan du inte aktivera eller inaktivera anonym röstning. Du kan inte återöppna en anonym omröstning efter att den har stängts.
 
-Du kan justera vilka som får en röst innan du bjuder in dem, välja om nya grupp- eller trådmedlemmar automatiskt ska få en röst när du bjuder in din egen grupp eller tråd, samt lägga till eller ta bort väljare senare. Se [Hantera väljare](/en/user_manual/polls/manage_voters).
+<!-- translation-section: weighted-voting -->
 
-<!-- translation-section: more-settings -->
+#### Viktad röstning
 
-## Fler inställningar
+Aktivera **Använd viktad röstning** för att ge väljare olika röstvikter. Resultaten visar både vanliga och viktade summor (eller enbart viktade summor i kombination med anonym röstning). Se [Viktad röstning](/en/user_manual/polls/weighted_voting/).
 
-Öppna **Fler inställningar** för att konfigurera påminnelser, anonym röstning, anledningar till röster, resultatens synlighet, [kvorum](/en/user_manual/polls/quorum/), [viktad röstning](/en/user_manual/polls/weighted_voting/) och **Visa alternativ i slumpmässig ordning** (tillgängligt för omröstningar med Val, Poäng, Fördelning och Rangordning för att minska påverkan av alternativens ordning).
+<!-- translation-section: quorum -->
 
-![Den expanderade panelen Fler inställningar som visar påminnelser, anonym röstning, anledningar till röster, resultatens synlighet, kvorum och viktad röstning](settings_advanced.png)
+#### Kvorum
+
+Ange den lägsta procentandelen röstberättigade väljare (eller röstberättigad röstvikt) som måste delta för att resultatet ska vara giltigt. Lämna fältet tomt om du inte behöver något kvorum. Se [Kvorum](/en/user_manual/polls/quorum/).
 
 <!-- translation-section: reminder -->
 
-### Påminnelse
+#### Påminnelse
 
 Skicka en notis med texten ”Stänger snart” 24 timmar innan omröstningen stänger för att uppmuntra deltagande eller ge deltagarna möjlighet att se över sin röst.
 
@@ -155,20 +162,25 @@ Alternativ:
 
 I en anonym omröstning som pågår i minst 24 timmar påminner Loomio automatiskt röstberättigade personer som inte har röstat under de sista 24 timmarna. Den här påminnelsen kan inte ändras i omröstningens inställningar.
 
-<!-- translation-section: anonymous-voting -->
+<!-- translation-section: hide-results -->
 
-### Anonym röstning
+#### Dölj resultat
 
-När anonym röstning är aktiverad lagrar Loomio röster separat från väljarnas identiteter. Resultaten förblir dolda tills röstningen stänger, och väljarna kan inte ange anledningar till sina röster, granska sin inskickade röst eller ändra den.
+Dölj omröstningens resultat så att personer kan rösta utan att se hur andra har röstat:
 
-Se [Anonym röstning](/en/user_manual/polls/anonymous_voting) för information om hur identiteter hålls åtskilda från röster, vad som sparas och vilka begränsningar skyddet har.
+- **Dölj inte resultat:** Röster och anledningar visas allteftersom personer röstar.
+- **Tills en röst har lagts:** Personer kan se röstval och anledningar till röster efter att ha lämnat sin egen röst.
+- **Tills röstningen stänger:** Resultat, svar på röster och omnämnanden i anledningar till röster förblir dolda tills omröstningen stänger. Du kan förlänga tiden medan omröstningen är öppen, men du kan inte återöppna den efter att den har stängt.
 
-> [!WARNING]
-> När röstningen har öppnat kan du inte aktivera eller inaktivera anonym röstning. Du kan inte återöppna en anonym omröstning efter att den har stängts.
+<!-- translation-section: shuffle-options -->
+
+#### Blanda alternativ
+
+Välj **Visa alternativ i slumpmässig ordning** (tillgängligt för omröstningarna Val, Poäng, Fördelning, Rangordning och STV) för att minska ordningseffekter.
 
 <!-- translation-section: vote-reason -->
 
-### Anledning till rösten
+#### Anledning till rösten
 
 Be väljarna förklara varför de röstade som de gjorde. Vilka inställningar som är tillgängliga beror på mallen:
 
@@ -182,26 +194,55 @@ De villkorade inställningarna följer röstningsikonen snarare än alternativet
 
 **Begränsa anledningen till högst 500 tecken:** Markerat som standard för att hålla anledningarna kortfattade. Avmarkera detta för att tillåta längre anledningar.
 
-<!-- translation-section: hide-results -->
+När dina detaljer och inställningar är klara väljer du **Nästa: Väljare**.
 
-### Dölj resultat
+<!-- translation-section: step-2-voters -->
 
-Dölj omröstningens resultat så att personer kan rösta utan att se hur andra har röstat:
+<a id="who-can-vote"></a>
 
-- **Tills en röst har lagts:** Personer kan se röstval och anledningar till röster efter att ha lämnat sin egen röst.
-- **Tills röstningen stänger:** Resultat, svar på röster och omnämnanden i anledningar till röster förblir dolda tills omröstningen stänger. Du kan förlänga tiden medan omröstningen är öppen, men du kan inte återöppna den efter att den har stängt.
+## Steg 2: Väljare
+
+Välj vem som ska få en röst. Fältet **Hitta eller bjud in väljare** är förifyllt med mallens standardmålgrupp för väljare – **Alla i gruppen** (eller **Alla i tråden** i en direkt tråd), **Delegater** eller tomt för **Endast valda personer**.
+
+Du kan justera målgrupper, expandera en grupp för att ta bort enskilda personer eller lägga till personer med namn eller e-postadress. När omröstningens egen grupp eller tråd är vald är **Ge även röster till personer som går med i denna grupp senare** (eller **i denna tråd senare**) ikryssad som standard; avmarkera den om du vill ha en fast röstlängd.
+
+Se [Hantera väljare](/en/user_manual/polls/manage_voters) för fullständig information om att välja målgrupper, bjuda in gäster och justera individuella röstvikter.
+
+Välj **Nästa: Öppna och stäng** när du är redo att ställa in tider och notiser.
+
+<!-- translation-section: step-3-open-and-close -->
+
+<a id="open-and-close"></a>
+<a id="duration"></a>
+
+## Steg 3: Öppna och stäng
+
+Bestäm när omröstningen öppnar, när den stänger och om väljarna ska få notiser.
+
+![Dialogrutan Öppna och stäng som visar öppningsalternativ, slutdatum och tid samt notisinställningar](proposal_open_and_close.png)
+
+- **När öppnar omröstningen?**
+  - **Öppna röstningen nu:** Sparar omröstningen och öppnar röstningen direkt.
+  - **Schemalägg öppningstid:** Sparar omröstningen och öppnar röstningen automatiskt vid det datum och den tid du väljer. Låt **Meddela väljarna när röstningen öppnar** vara ikryssad för att skicka notiser automatiskt när den öppnar, eller avmarkera den för att öppna utan notiser.
+  - **Spara som utkast (öppna senare):** Sparar omröstningen oöppnad utan någon inställd öppningstid. Använd detta när du vill samarbeta om detaljerna, bjuda in väljare stegvis eller justera anpassade röstvikter innan röstningen öppnar.
+- **När stänger omröstningen?** Förifylld utifrån mallens standardlängd och visas i din lokala tidszon. Ge tillräckligt med tid för att människor ska hinna rösta – till exempel genom att stänga före ett möte eller undvika helger så att påminnelser kommer vid en bra tidpunkt.
+- **Skicka aviseringar:** När du öppnar röstningen nu, låt **Skicka aviseringar** vara ikryssad för att skicka notiser till de väljare du valt, och lägg eventuellt till ett kort meddelande som förklarar vad de ska besluta om. Avmarkera den för att öppna röstningen utan att skicka notiser.
+
+En omröstning måste ha minst en väljare och en sluttid i framtiden innan röstningen kan öppna.
 
 <!-- translation-section: editing-settings-before-voting-opens -->
 
-### Redigera inställningar innan röstningen öppnar
+### Innan röstningen öppnar
 
-Innan röstningen öppnar kan alla som har behörighet att redigera omröstningen ändra dess innehåll och inställningar, inklusive anonym röstning och resultatens synlighet. När röstningen öppnar låses inställningen för anonymitet, och resultat som är dolda tills omröstningen stänger kan inte visas i förtid.
+Personer som kan läsa tråden kan se en omröstning som är sparad som utkast eller schemalagd, men de kan inte rösta förrän röstningen öppnar. Innan röstningen öppnar kan alla som har behörighet att redigera omröstningen fortfarande ändra dess innehåll, alternativ och inställningar – inklusive anonym röstning och resultatens synlighet – och trådadmins kan lägga till eller ta bort väljare samt redigera individuella röstvikter i [Hantera väljare](/en/user_manual/polls/manage_voters).
+
+När röstningen öppnar låses anonym röstning, dolda resultat som hålls dolda tills omröstningen stänger kan inte visas i förtid, och i anonyma omröstningar låses borttagning av väljare och röstvikter permanent.
 
 <!-- translation-section: managing-polls -->
 
-## Hantera omröstningar
+## Hantera en omröstning
 
-Öppna menyn med tre punkter längst ned till höger i omröstningen.
+Använd åtgärdsknapparna på omröstningskortet eller öppna menyn med tre punkter (**⋯**) längst ned till höger.
 
 ![Ett omröstningskort med hanteringsmenyn med tre punkter öppen](proposal_edit.png)
 
@@ -209,7 +250,19 @@ Innan röstningen öppnar kan alla som har behörighet att redigera omröstninge
 
 ### Redigera omröstning
 
-Välj **Redigera omröstning** för att ändra omröstningens innehåll eller inställningar.
+Välj **Redigera** (i åtgärdsfältet för utkast eller i menyn med tre punkter) för att ändra omröstningens titel, beskrivning, alternativ eller inställningar.
+
+<!-- translation-section: open-change-closing-time-close-and-reopen -->
+
+<a id="close-early"></a>
+<a id="reopen"></a>
+
+### Öppna, ändra tid, stäng eller återöppna
+
+- **Öppna röstning / Öppna och stäng:** För ett utkast eller en schemalagd omröstning kan du öppna röstningen direkt, schemalägga en öppningstid eller justera sluttid och öppningsnotiser.
+- **Ändra sluttid:** För en öppen omröstning kan du förlänga eller tidigarelägga slutdatum och tid.
+- **Stäng i förtid:** Avsluta röstningen direkt när alla har röstat eller omröstningen inte längre behöver vara öppen.
+- **Återöppna:** För en stängd omröstning kan du ange ett nytt slutdatum och en ny tid för att tillåta röstning igen. Omröstningar som har dolda resultat tills röstningen stänger, inklusive anonyma omröstningar, kan inte återöppnas; du kan förlänga deras sluttid medan de fortfarande är öppna.
 
 <!-- translation-section: save-as-template -->
 
@@ -229,9 +282,9 @@ Gruppadmins kan spara mallar. Medlemmar kan också spara dem när **Medlemmar ka
 
 <!-- translation-section: export-poll -->
 
-### Exportera omröstning
+### Exportera resultat
 
-Välj **Exportera** för att ladda ned omröstningens status och resultat som en kalkylbladsfil (.csv) för analys eller arkivering.
+Välj **Exportera resultat (XLSX)** eller **Exportera resultat (CSV)** för att ladda ned omröstningens status och resultat som ett kalkylblad för analys eller arkivering. Stängda STV-val kan även exporteras i BLT-format för omräkning.
 
 <!-- translation-section: print -->
 
@@ -243,9 +296,9 @@ Välj **Exportera** för att ladda ned omröstningens status och resultat som en
 
 <!-- translation-section: delete -->
 
-### Radera
+### Ta bort
 
-Välj **Radera** och bekräfta för att ta bort omröstningen permanent. Raderade omröstningar kan inte återställas. Markeringen **Objektet har tagits bort** finns kvar i tråden.
+Välj **Ta bort omröstning** och bekräfta för att ta bort omröstningen permanent. Borttagna omröstningar kan inte återställas. Markeringen **Objektet har tagits bort** finns kvar i tråden.
 
 <!-- translation-section: save-bookmark -->
 

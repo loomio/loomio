@@ -512,6 +512,7 @@ lt:
       templates_cannot_close: Šablonų negalima uždaryti
       opening_at_before_closing_at: Pradžios data turi būti ankstesnė nei pabaigos data
       poll_options_dont_match: Dėl Loomio klaidos tavo balso nepavyko išsaugoti. Dirbame, kad tai ištaisytume. Įkelk puslapį iš naujo ir bandyk dar kartą.
+      must_have_voters: Prieš atidarant turi būti bent vienas balsuotojas
     export:
       title: Pavadinimas
       author: Autorius

@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 7b7e6a5892d87240
+  introduction: f3be79870dd695c6
   contacting-someone-via-a-direct-discussion: 4fe63c69a9956bd0
 title: Tiesioginės gijos
 title_source: 565588ff02b16f9f
 title_generated: 1b23add8064ab6c2
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Tiesioginėse gijose veikia tie patys komentarai, apklausos ir formatavimo įran
 
 ![Tiesioginės gijos forma, kurioje lauke Pakviesti įrašytas Ryan Tane ir nėra grupės pasirinkimo](direct-discussion-example.png)
 
-Kad pradėtum atskirą tiesioginę apklausą, skiltyje **Tiesioginės** atidaryk **Apklausos** ir pasirink **Nauja tiesioginė apklausa**. Tiesioginė apklausa matoma tik tiems žmonėms, kuriuos pakvieti. Kai ją sukursi, naudok [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters), kad pakviestum žmones arba el. pašto adresus.
+Kad pradėtum atskirą tiesioginę apklausą, skiltyje **Tiesioginės** atidaryk **Apklausos** ir pasirink **Nauja tiesioginė apklausa**. Tiesioginė apklausa matoma tik tiems žmonėms, kuriuos pakvieti. Kuriant apklausą, 2 žingsnyje (**Balsuotojai**) pridėk žmones arba el. pašto adresus, arba vėliau atidaryk [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
 
 ![Skiltis Tiesioginės šoninėje juostoje, rodanti tiesiogines gijas](direct-discussion-sidebar.png)
 

@@ -512,6 +512,7 @@ et:
       templates_cannot_close: Malle ei saa sulgeda
       opening_at_before_closing_at: Alguskuupäev peab olema enne lõppkuupäeva
       poll_options_dont_match: Loomio vea tõttu jäi sinu hääl salvestamata. Töötame selle parandamise kallal. Palun laadi leht uuesti ja proovi veel.
+      must_have_voters: Enne avamist peab olema vähemalt üks hääletaja
     export:
       title: Pealkiri
       author: Autor

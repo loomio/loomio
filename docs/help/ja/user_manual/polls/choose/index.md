@@ -1,15 +1,15 @@
 ---
 title: 選ぶ
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: a00423155ee082c0
   when-to-use-choose: cdadd31baef171f6
   example-set-a-planning-meeting-agenda: 0c751f20d4dcfdbe
-  set-up-the-poll: 27f962f483c6e0ae
+  set-up-the-poll: 2fa6b09b093a5607
   vote: cee1b54c7f22a460
   read-the-results: '068a16f226d16f7c'
   share-an-outcome: 8eaaf84b2428fa05
@@ -62,7 +62,7 @@ All Hands Sailing Clubでは、来週の委員会でどの議題に最も時間�
 
 選択肢の横にある鉛筆アイコンを選択して、意味や補足説明を追加します。短い選択肢名が複数の意味に解釈される可能性がある場合に役立ちます。
 
-最初の選択肢が有利になるのを避けるため、**その他の設定**にある**選択肢をランダムな順序で表示する**をオンにします。
+最初の選択肢が有利になるのを避けるため、アンケートフォームで**選択肢をランダムな順序で表示する**をオンにします。
 
 <!-- translation-section: vote -->
 

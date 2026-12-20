@@ -1,57 +1,63 @@
 ---
 sections:
-  introduction: 4dfc411e9ec40783
-  setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: a5eba2fc53c4cfff
-  add-content: 6811509f271e7050
-  voting-options: b47ac1f6083b1a21
-  edit-voting-options: 62c5302c9244cb78
-  opening-time: fb9825029ffac66d
-  who-can-vote: ed1f0dd8bef42c67
-  more-settings: '09680b2824446948'
-  reminder: 673e6181f026afe0
-  anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 7a344a90df78511e
-  hide-results: a59502626d4b75c6
-  editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: 44d457c956ea2ae5
-  edit-poll: d544d21f39ce060f
+  introduction: 00ff0845f0f8f6fd
+  add-content: e3c7c62bb0425b9d
+  voting-options: 21a5a182cf6ae979
+  edit-voting-options: a72bf7042ff1898c
+  reminder: be3d4e7f9c1e3e29
+  anonymous-voting: e95c834d072182a3
+  vote-reason: b5e9bad6c0539705
+  hide-results: 70edb487a1a04223
+  editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
+  managing-polls: ba0aa9f0f1421ef5
+  edit-poll: c3ad4afdb94744ec
   save-as-template: 2ddaebfb13ea40e4
   notification-history: d74b1b46e1d493c9
-  export-poll: d94d6cba846d9b25
+  export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
-  delete: 6c23f5be74bf5b7f
+  delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
+  step-1-details: a787b535329cc1a7
+  poll-settings: 232775bd14deff83
+  weighted-voting: e58747a73ac730f0
+  quorum: 4a03e782f0049b22
+  shuffle-options: d43937b617719c18
+  step-2-voters: e1c3e376538b6d84
+  step-3-open-and-close: bb510df97abc8cc7
+  open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: f8ccf5ecb48b3899
-  setting-up-a-proposal-or-poll: 38134ef6a13562dc
-  proposal-and-poll-templates: 215275f07662a248
-  add-content: 7c9643c1b28f30bc
-  voting-options: 90460e1e3eb043c5
-  edit-voting-options: 9407bbc95ab0e183
-  opening-time: 31a760b0a4a56f75
-  who-can-vote: bd7cc481aee3804a
-  more-settings: ccd1b096ff89261c
-  reminder: 3fae416ed0b43abe
-  anonymous-voting: 363c09b4e7cf4ab9
-  vote-reason: d9ea6f73adc4c822
-  hide-results: 93fddbd412c5d05e
-  editing-settings-before-voting-opens: 43091992bda85cb6
-  managing-polls: 0b61d5126fb01119
-  edit-poll: 416d69e362c16b85
+  introduction: e6848e0a6a67800c
+  add-content: 863e77a90c82609d
+  voting-options: e2eca3c954fe6aaf
+  edit-voting-options: 79ebb6f2de1bc72a
+  reminder: 3bd593b0c015967a
+  anonymous-voting: 84d81a7d425dce5b
+  vote-reason: 506f9255497e08ee
+  hide-results: 2c96af4e3739ac58
+  editing-settings-before-voting-opens: 3a4be98a7ccc9995
+  managing-polls: f30e857d8b6fe603
+  edit-poll: e93974e50b0bbe49
   save-as-template: dd50098e84fc2598
   notification-history: bd04ae04a11cf5c3
-  export-poll: f97da10a6f040bfb
+  export-poll: 0c927bb43f59a16a
   print: 604ee918bd8b9d36
-  delete: 9001075d786f97cb
+  delete: 8d1d7d9cee571409
   save-bookmark: 0644dc60b33aaf06
+  step-1-details: '010638ec718df589'
+  poll-settings: '09b067acb9653fc4'
+  weighted-voting: 78a8b1ac6cba8af0
+  quorum: 1eb6fca61937e468
+  shuffle-options: aa16a7b23703f41a
+  step-2-voters: dbd6ad9a95403956
+  step-3-open-and-close: 4861ab14739a87e0
+  open-change-closing-time-close-and-reopen: ef7bf159e5e5187a
 title: Innstillinger
 title_source: 74a883a037bc227f
 title_generated: f61135856052856a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -59,19 +65,17 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Innstillinger for forslag og avstemninger
 
-Angi hvordan et forslag eller en avstemning fungerer, hvem som kan stemme, og hvordan resultatet vises. De fleste innstillingene er tilgjengelige når du oppretter eller redigerer en avstemning.
+Å opprette et forslag eller en avstemning følger tre trinn: **1. Detaljer**, **2. Velgere** og **3. Åpne og lukke**. Ingenting lagres eller sendes før du fullfører trinn 3, så du kan bevege deg fritt frem og tilbake mens du setter opp avstemningen.
 
-<!-- translation-section: setting-up-a-proposal-or-poll -->
+Etter at en avstemning er lagret, kan trådadministratorer åpne detaljene igjen, administrere velgere eller justere tidspunktene for åpning og lukking fra avstemningskortet.
 
-## Sette opp et forslag eller en avstemning
+<!-- translation-section: step-1-details -->
 
-<!-- translation-section: proposal-and-poll-templates -->
+## Trinn 1: Detaljer
 
-### Maler for forslag og avstemninger
+Start med å velge en mal for forslag eller avstemning, og gå deretter gjennom tittel, detaljer, stemmealternativer og avstemningsinnstillinger.
 
-Velg malen for forslag eller avstemning som du vil bruke.
-
-![Forslagsskjemaet, fra tittel og detaljer til stemmealternativer, varighet og det sammenfoldede panelet Flere innstillinger](proposal_new.png)
+![Forslagsskjemaet, fra tittel og detaljer til stemmealternativer og innstillinger](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -79,7 +83,7 @@ Velg malen for forslag eller avstemning som du vil bruke.
 
 ### Tittel og detaljer
 
-- **Gruppe:** Kontroller at riktig gruppe er valgt for forslaget eller avstemningen.
+- **Gruppe:** Kontroller at riktig gruppe er valgt når du oppretter en frittstående avstemning.
 - **Tittel:** Gi forslaget eller avstemningen en kort og tydelig tittel.
 - **Detaljer:** Forklar hva du ber folk ta stilling til, og hva som skjer hvis forslaget blir vedtatt.
 
@@ -94,7 +98,7 @@ Hver mal har standard stemmealternativer. Avhengig av malen kan du redigere, fje
 - Velg blyantikonet for å redigere et stemmealternativ.
 - Velg søppelbøtteikonet for å fjerne et stemmealternativ.
 - Dra i håndtaket for å endre rekkefølgen på stemmealternativene.
-- Velg **Legg til alternativ** for å legge til et stemmealternativ når malen tillater egendefinerte alternativer.
+- Velg **Legg til et alternativ** for å legge til et stemmealternativ når malen tillater egendefinerte alternativer.
 
 <!-- translation-section: edit-voting-options -->
 
@@ -106,41 +110,44 @@ Velg blyantikonet ved siden av et stemmealternativ for å redigere det:
 - **Ikon:** Et ikon for alternativet, for eksempel tommel opp, tommel ned, Avstår eller Blokkerer.
 - **Betydning:** En setning som forklarer hva det innebærer å velge dette alternativet.
 - **Spørsmål til begrunnelse:** Et spørsmål som oppfordrer velgerne til å forklare valget sitt.
-- **Krav til stemmeandel** og **Utelat fra avgitte stemmer:** Tilgjengelig på forslag for å angi grenser for vedtak eller avslag, eller for å utelate et alternativ som **Avstår** fra avgitte stemmer. Se [Krav til stemmeandel](/en/user_manual/polls/vote_share_requirements/).
+- **Krav til stemmeandel** og **Tell bare mot kvorum:** Tilgjengelig på forslag for å angi grenser for vedtak eller avslag, eller for å la et alternativ som **Avstår** telle mot kvorum uten å vanne ut prosentandelene til de andre alternativene. Se [Krav til stemmeandel](/en/user_manual/polls/vote_share_requirements/).
 
 ![Dialogboksen Rediger stemmealternativ med Alternativnavn, Ikon, Betydning og Spørsmål til begrunnelse](proposal_edit_option.png)
 
-<!-- translation-section: opening-time -->
+<!-- translation-section: poll-settings -->
 
-### Varighet
+### Avstemningsinnstillinger
 
-Som standard åpner stemmegivningen straks når du starter avstemningen. Hvis du vil planlegge den til senere, fjerner du avmerkingen for **Stemmegivningen åpner straks** og velger dato og klokkeslett for åpning.
+Angi hvordan stemmer registreres, telles og vises rett under stemmealternativene i trinn 1.
 
-Planlegging lar deg gi folk tid til å diskutere før stemmegivningen åpner, eller forberede avstemninger og legge til velgere på forhånd. Folk kan se en planlagt avstemning før den åpner, men de kan ikke stemme før åpningstidspunktet. Du kan velge om velgerne skal varsles når stemmegivningen åpner, i [Administrer velgere](/en/user_manual/polls/manage_voters).
+![Avstemningsinnstillinger som viser anonym stemmegivning, vektet avstemning, kvorum, påminnelser, synlighet for resultat og stemmebegrunnelser](settings_advanced.png)
 
-For å åpne en planlagt avstemning tidligere velger du **Rediger avstemning**, merker av for **Stemmegivningen åpner straks** og lagrer.
+<!-- translation-section: anonymous-voting -->
 
-- **Sluttdato og klokkeslett:** Velg når stemmegivningen lukkes. Gi folk nok tid til å stemme – for eksempel ved å lukke avstemningen før et møte eller unngå helger, slik at påminnelser kommer på et passende tidspunkt. Du kan lukke en avstemning tidligere eller utsette sluttidspunktet mens den er åpen.
+#### Anonym stemmegivning
 
-<!-- translation-section: who-can-vote -->
+Når dette er aktivert, lagrer Loomio stemmene atskilt fra velgernes identitet. Resultatet forblir skjult til stemmegivningen lukkes, og velgerne kan ikke legge til stemmebegrunnelser, se gjennom den innsendte stemmen sin eller endre den.
 
-### Hvem kan stemme?
+Se [Anonym stemmegivning](/en/user_manual/polls/anonymous_voting) for informasjon om hvordan identiteter holdes atskilt fra stemmer, hva som beholdes, og begrensningene ved denne beskyttelsen.
 
-Når du har startet eller planlagt en avstemning, åpnes **Administrer velgere** automatisk slik at du kan tildele stemmer og eventuelt varsle velgerne. Mottakerfeltet er forhåndsutfylt med malens standardmålgruppe for velgere – **Alle i gruppen** (eller **Alle i tråden** i en direktetråd), **Delegater**, eller tomt for **Bare utvalgte personer**.
+> [!WARNING]
+> Når stemmegivningen har åpnet, kan du ikke slå anonym stemmegivning av eller på. Du kan ikke gjenåpne en anonym avstemning etter at den er lukket.
 
-Du kan justere hvem som får stemme før du inviterer dem, velge om nye gruppe- eller trådmedlemmer automatisk skal få stemme når du inviterer din egen gruppe eller tråd, og legge til eller fjerne velgere senere. Se [Administrer velgere](/en/user_manual/polls/manage_voters).
+<!-- translation-section: weighted-voting -->
 
-<!-- translation-section: more-settings -->
+#### Vektet avstemning
 
-## Flere innstillinger
+Aktiver **Bruk vektet avstemning** for å gi velgerne ulike stemmevekter. Resultatet viser både vanlige og vektede totaler (eller bare vektede totaler når det kombineres med anonym stemmegivning). Se [Vektet avstemning](/en/user_manual/polls/weighted_voting/).
 
-Åpne **Flere innstillinger** for å konfigurere påminnelser, anonym stemmegivning, stemmebegrunnelser, resultatets synlighet, [kvorum](/en/user_manual/polls/quorum/), [vektet avstemning](/en/user_manual/polls/weighted_voting/) og **Vis alternativene i tilfeldig rekkefølge** (tilgjengelig for avstemninger med Valg, Poeng, Fordeling og Rangering for å redusere påvirkningen fra rekkefølgen).
+<!-- translation-section: quorum -->
 
-![Det utvidede panelet Flere innstillinger som viser påminnelser, anonym stemmegivning, stemmebegrunnelser, resultatets synlighet, kvorum og vektet avstemning](settings_advanced.png)
+#### Kvorum
+
+Angi minste prosentandel av stemmeberettigede velgere (eller stemmeberettiget stemmevekt) som må delta for at resultatet skal være gyldig. La feltet stå tomt hvis du ikke trenger kvorum. Se [Kvorum](/en/user_manual/polls/quorum/).
 
 <!-- translation-section: reminder -->
 
-### Påminnelse
+#### Påminnelse
 
 Send et varsel om at avstemningen «Lukkes snart» 24 timer før den lukkes, for å oppmuntre til deltakelse eller gi folk mulighet til å se gjennom stemmen sin.
 
@@ -153,20 +160,25 @@ Alternativer:
 
 For en anonym avstemning som varer i minst 24 timer, sender Loomio automatisk en påminnelse i løpet av de siste 24 timene til stemmeberettigede personer som ikke har stemt. Denne påminnelsen kan ikke endres i avstemningsinnstillingene.
 
-<!-- translation-section: anonymous-voting -->
+<!-- translation-section: hide-results -->
 
-### Anonym stemmegivning
+#### Skjul resultater
 
-Når dette er aktivert, lagrer Loomio stemmene atskilt fra velgernes identitet. Resultatet forblir skjult til stemmegivningen lukkes, og velgerne kan ikke legge til stemmebegrunnelser, se gjennom den innsendte stemmen sin eller endre den.
+Skjul resultatene fra avstemningen slik at folk kan stemme uten å se hva andre har stemt:
 
-Se [Anonym stemmegivning](/en/user_manual/polls/anonymous_voting) for informasjon om hvordan identiteter holdes atskilt fra stemmer, hva som beholdes, og begrensningene ved denne beskyttelsen.
+- **Ikke skjul resultater:** Stemmer og begrunnelser vises etter hvert som folk stemmer.
+- **Til en stemme er avgitt:** Folk kan se stemmevalg og begrunnelser etter at de har avgitt sin egen stemme.
+- **Til avstemningen lukkes:** Resultater, svar på stemmer og omtaler i begrunnelser holdes skjult til avstemningen lukkes. Du kan forlenge fristen mens avstemningen er åpen, men du kan ikke gjenåpne den etter at den er lukket.
 
-> [!WARNING]
-> Når stemmegivningen har åpnet, kan du ikke slå anonym stemmegivning av eller på. Du kan ikke gjenåpne en anonym avstemning etter at den er lukket.
+<!-- translation-section: shuffle-options -->
+
+#### Bland alternativer
+
+Velg **Vis alternativene i tilfeldig rekkefølge** (tilgjengelig for avstemningstypene Valg, Poeng, Fordeling, Rangering og STV) for å redusere rekkefølgeeffekt.
 
 <!-- translation-section: vote-reason -->
 
-### Stemmebegrunnelse
+#### Stemmebegrunnelse
 
 Be velgerne forklare hvorfor de stemte som de gjorde. Tilgjengelige innstillinger avhenger av malen:
 
@@ -180,26 +192,55 @@ De betingede innstillingene følger stemmeikonet og ikke alternativnavnet, så d
 
 **Begrens begrunnelsen til maksimalt 500 tegn:** Merket av som standard for å holde stemmebegrunnelsene korte. Fjern avmerkingen for å tillate lengre begrunnelser.
 
-<!-- translation-section: hide-results -->
+Når detaljene og innstillingene er klare, velger du **Neste: Velgere**.
 
-### Skjul resultater
+<!-- translation-section: step-2-voters -->
 
-Skjul resultatene fra avstemningen slik at folk kan stemme uten å se hva andre har stemt:
+<a id="who-can-vote"></a>
 
-- **Til en stemme er avgitt:** Folk kan se stemmevalg og begrunnelser etter at de har avgitt sin egen stemme.
-- **Til avstemningen lukkes:** Resultater, svar på stemmer og omtaler i begrunnelser holdes skjult til avstemningen lukkes. Du kan forlenge fristen mens avstemningen er åpen, men du kan ikke gjenåpne den etter at den er lukket.
+## Steg 2: Velgere
+
+Velg hvem som skal få en stemme. Feltet **Finn eller inviter velgere** er forhåndsutfylt med malens standardmålgruppe for velgere – **Alle i gruppen** (eller **Alle i tråden** i en direktetråd), **Delegater** eller tomt for **Bare utvalgte personer**.
+
+Du kan justere målgrupper, utvide en gruppe for å fjerne enkeltpersoner eller legge til personer etter navn eller e-postadresse. Når avstemningens egen gruppe eller tråd er valgt, er **Gi også stemme til personer som blir med i denne gruppen senere** (eller **denne tråden senere**) avkrysset som standard; fjern avkrysningen for en fast velgerliste.
+
+Se [Administrer velgere](/en/user_manual/polls/manage_voters) for fullstendige detaljer om hvordan du velger målgrupper, inviterer gjester og justerer individuelle stemmevekter.
+
+Velg **Neste: Åpne og lukke** når du er klar til å angi tidspunkt og varsler.
+
+<!-- translation-section: step-3-open-and-close -->
+
+<a id="open-and-close"></a>
+<a id="duration"></a>
+
+## Steg 3: Åpne og lukke
+
+Bestem når avstemningen åpner, når den lukker, og om velgerne skal varsles.
+
+![Dialogboksen Åpne og lukke som viser åpningsalternativer, sluttdato og -tidspunkt og varselinnstillinger](proposal_open_and_close.png)
+
+- **Når åpner avstemningen?**
+  - **Åpne avstemningen nå:** Lagrer avstemningen og åpner stemmegivningen umiddelbart.
+  - **Planlegg åpningstidspunkt:** Lagrer avstemningen og åpner stemmegivningen automatisk på datoen og tidspunktet du velger. La **Varsle velgerne når avstemningen åpner** være avkrysset for å varsle dem automatisk når den åpner, eller fjern avkrysningen for å åpne uten varsel.
+  - **Lagre som utkast (åpne senere):** Lagrer avstemningen uåpnet uten å angi et åpningstidspunkt. Bruk dette når du vil samarbeide om detaljer, invitere velgere gradvis eller justere egendefinerte stemmevekter før avstemningen åpner.
+- **Når lukker avstemningen?** Forhåndsutfylt fra malens standardvarighet og vist i din lokale tidssone. Sett av nok tid til at folk rekker å stemme – for eksempel ved å lukke før et møte eller unngå helger slik at påminnelser kommer på et nyttig tidspunkt.
+- **Send varsler:** Når du åpner avstemningen nå, lar du **Send varsler** være avkrysset for å varsle velgerne du valgte, og legger eventuelt til en kort melding som forklarer hva de skal ta stilling til. Fjern avkrysningen for å åpne avstemningen uten å sende varsler.
+
+En avstemning må ha minst én velger og et fremtidig lukketidspunkt før stemmegivningen kan åpne.
 
 <!-- translation-section: editing-settings-before-voting-opens -->
 
-### Rediger innstillinger før avstemningen åpner
+### Før avstemningen åpner
 
-Før avstemningen åpner, kan alle med tillatelse til å redigere avstemningen endre detaljene og innstillingene, inkludert anonym stemmegivning og synlighet for resultater. Når avstemningen åpner, låses innstillingen for anonymitet, og resultater som er skjult til avstemningen lukkes, kan ikke vises tidligere.
+Personer som kan lese tråden, kan se et utkast eller en planlagt avstemning, men de kan ikke stemme før avstemningen åpner. Før avstemningen åpner, kan alle med tillatelse til å redigere avstemningen fortsatt endre detaljer, alternativer og innstillinger – inkludert anonym avstemning og synlighet for resultat – og trådadminer kan legge til eller fjerne velgere og redigere individuelle stemmevekter under [Administrer velgere](/en/user_manual/polls/manage_voters).
+
+Når avstemningen åpner, låses anonym avstemning, skjulte resultater frem til lukking kan ikke vises tidligere, og i anonyme avstemninger låses fjerning av velgere og stemmevekter permanent.
 
 <!-- translation-section: managing-polls -->
 
-## Administrer avstemninger
+## Administrer en avstemning
 
-Åpne menyen med tre prikker nederst til høyre i avstemningen.
+Bruk handlingsknappene på avstemningskortet eller åpne menyen med tre prikker (**⋯**) nederst til høyre.
 
 ![Et avstemningskort med administrasjonsmenyen med tre prikker åpen](proposal_edit.png)
 
@@ -207,7 +248,19 @@ Før avstemningen åpner, kan alle med tillatelse til å redigere avstemningen e
 
 ### Rediger avstemning
 
-Velg **Rediger avstemning** for å endre innholdet eller innstillingene i avstemningen.
+Velg **Rediger** (på handlingslinjen for utkast til avstemninger, eller i menyen med tre prikker) for å endre avstemningens tittel, detaljer, alternativer eller innstillinger.
+
+<!-- translation-section: open-change-closing-time-close-and-reopen -->
+
+<a id="close-early"></a>
+<a id="reopen"></a>
+
+### Åpne, endre tidspunkt, lukke eller gjenåpne
+
+- **Åpne avstemning / Åpne og lukke:** På et utkast eller en planlagt avstemning kan du åpne avstemningen umiddelbart, planlegge et åpningstidspunkt eller justere lukketidspunktet og åpningsvarslene.
+- **Endre lukketidspunkt:** På en åpen avstemning kan du forlenge eller fremskynde sluttdatoen og -tidspunktet.
+- **Lukk tidlig:** Avslutt avstemningen med en gang når alle har stemt eller avstemningen ikke lenger trenger å være åpen.
+- **Gjenåpne:** På en lukket avstemning kan du angi en ny sluttdato og et nytt tidspunkt for å tillate stemmegivning igjen. Avstemninger som skjuler resultatet til avstemningen lukker, inkludert anonyme avstemninger, kan ikke gjenåpnes; du kan forlenge lukketidspunktet mens de fortsatt er åpne.
 
 <!-- translation-section: save-as-template -->
 
@@ -227,9 +280,9 @@ Gruppeadminer kan lagre maler. Medlemmer kan også lagre dem når **Medlemmer ka
 
 <!-- translation-section: export-poll -->
 
-### Eksporter avstemning
+### Eksporter resultat
 
-Velg **Eksporter** for å laste ned avstemningens status og resultater som en regnearkfil (.csv) for analyse eller arkivering.
+Velg **Eksporter resultat (XLSX)** eller **Eksporter resultat (CSV)** for å laste ned avstemningens status og resultat som et regneark for analyse eller arkivering. Lukkede STV-valg kan også eksporteres i BLT-format for omtelling.
 
 <!-- translation-section: print -->
 
@@ -243,7 +296,7 @@ Velg **Eksporter** for å laste ned avstemningens status og resultater som en re
 
 ### Slett
 
-Velg **Slett** og bekreft for å fjerne avstemningen permanent. Slettede avstemninger kan ikke gjenopprettes. En markør med teksten **Element fjernet** blir stående i tråden.
+Velg **Slett avstemning** og bekreft for å fjerne avstemningen permanent. Slettede avstemninger kan ikke gjenopprettes. En markør med teksten **Element fjernet** blir stående i tråden.
 
 <!-- translation-section: save-bookmark -->
 

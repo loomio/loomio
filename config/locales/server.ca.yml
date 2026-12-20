@@ -206,6 +206,7 @@ ca:
       templates_cannot_close: Les plantilles no es poden tancar
       poll_options_dont_match: Un error amb Loomio ha impedit que es desés el teu vot. Estem treballant per solucionar-ho. Torna a carregar i intenta-ho de nou.
       opening_at_before_closing_at: La data d'obertura ha de ser anterior a la data de tancament
+      must_have_voters: Cal tenir almenys un votant abans d'obrir
     export:
       title: Títol
       author: Autor

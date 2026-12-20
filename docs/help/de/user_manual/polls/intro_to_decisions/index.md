@@ -1,10 +1,10 @@
 ---
 title: Vorschläge und Umfragen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -15,10 +15,10 @@ sections:
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 0c37c35bf6ee9ca8
@@ -30,16 +30,13 @@ generated:
   in-a-discussion: fcf38b4025abd6e0
   without-a-discussion: 9527eb02f4717a81
   what-happens-next: f5f4c3be874ef3d1
-  1-create-it: 071ae177fa0a21dd
-  2-voting-opens: f03fa2c7e1bfaf8f
-  3-people-vote: 3beb5e2356c31326
-  4-it-closes: 38da220497b127a6
+  1-create-it: '089d1d0b54ea9e63'
+  2-voting-opens: dc8d57aaf4b413c9
+  3-people-vote: 7221b9841fe7ce38
+  4-it-closes: 89883280ebb4ffdb
   5-share-an-outcome: 517b97775f6337f3
 title_source: d45b4ba3cb7a27cb
 title_generated: 06a783699efefdc4
-needs_review:
-  1-create-it: use "Stimme" instead of "Abstimmung" for "vote"
-  3-people-vote: use "Stimme" instead of "Abstimmung" for "vote"
 ---
 
 <!-- translation-section: introduction -->
@@ -129,31 +126,33 @@ Ein Vorschlag oder eine Abstimmung durchläuft diese Phasen.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Erstelle sie
+### 1. Abstimmung einrichten
 
-Gib ihr einen Titel und eine Beschreibung, prüfe ihre Optionen und Einstellungen und lege einen Endzeitpunkt fest. Wähle dann, wann die Stimmabgabe beginnt:
+Das Erstellen einer Abstimmung erfolgt in drei Schritten:
 
-- **Die Abstimmung beginnt sofort.** ermöglicht die Stimmabgabe, sobald du sie startest.
-- Mit einem **Eröffnungsdatum** planst du den Beginn. Menschen können sie vorher sehen, aber ihre Stimme erst ab diesem Zeitpunkt abgeben.
-- Wenn du keines von beiden festlegst, wird sie als Entwurf gespeichert.
+1. **Details:** Gib einen Titel und Details ein, prüfe die Abstimmungsoptionen und konfiguriere Einstellungen wie anonyme Abstimmung, gewichtete Abstimmung, Quorum, Erinnerungen, Sichtbarkeit des Ergebnisses und Begründungen.
+2. **Abstimmende:** Prüfe oder passe an, wer eine Stimme erhält.
+3. **Öffnen & beenden:** Wähle **Abstimmung jetzt öffnen** (optional mit Benachrichtigungen und einer Nachricht), **Öffnungszeit planen** oder **Als Entwurf speichern (später öffnen)** und bestätige den Endzeitpunkt.
+
+Erst wenn du Schritt 3 abschließt, wird etwas gespeichert oder gesendet.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Die Stimmabgabe beginnt
+### 2. Bevor die Stimmabgabe beginnt (Entwurf oder geplant)
 
-Wenn die Stimmabgabe beginnt, benachrichtigt Loomio die Menschen, die du eingeladen hast. Siehe [Abstimmende verwalten](../manage_voters/).
+Wenn du eine Abstimmung als Entwurf speicherst oder für später planst, können Personen, die den Thread lesen dürfen, sie sehen, aber noch nicht abstimmen. Bevor die Stimmabgabe beginnt, kannst du gemeinsam an den Details arbeiten, Einstellungen wie anonyme Abstimmung ändern sowie unter [Abstimmende verwalten](../manage_voters/) Abstimmende hinzufügen oder entfernen oder Stimmgewichte anpassen. Wähle **Abstimmung öffnen** oder **Öffnen & beenden**, wenn du bereit bist zu starten.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Menschen geben ihre Stimme ab
 
-Solange die Abstimmung offen ist, können Menschen ihre Stimme abgeben, eine Begründung hinzufügen und ihre Stimme ändern. Das Ergebnis wird mit jeder Stimmabgabe aktualisiert, sofern es nicht bis zum Ende verborgen bleibt. Standardmäßig erhalten Menschen, die noch nicht abgestimmt haben, 24 Stunden vor dem Ende eine Erinnerung.
+Solange die Stimmabgabe offen ist, können Menschen abstimmen, eine Begründung hinzufügen und ihre Stimme ändern (außer die Abstimmung ist anonym). Das Ergebnis wird mit jeder Stimmabgabe aktualisiert, sofern es nicht bis zum Ende verborgen bleibt. Standardmäßig erhalten Menschen, die noch nicht abgestimmt haben, 24 Stunden vor dem Ende eine Erinnerung. Thread-Admins können während der offenen Stimmabgabe weiterhin weitere Abstimmende einladen oder den Endzeitpunkt anpassen.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Die Abstimmung endet
 
-Die Abstimmung wird automatisch zum festgelegten Endzeitpunkt beendet. Ein Thread-Admin kann sie auch vorzeitig beenden. Nach dem Ende kann ein Thread-Admin die Abstimmung mit einem neuen Endzeitpunkt wieder öffnen. Abstimmungen, deren Ergebnis bis zum Ende der Stimmabgabe verborgen bleibt, einschließlich anonymer Abstimmungen, können nicht wieder geöffnet werden. Du kannst ihren Endzeitpunkt verlängern, solange sie noch offen sind.
+Die Abstimmung wird automatisch zum Endzeitpunkt beendet, oder ein Thread-Admin kann **Früh schließen** wählen. Nach dem Ende kann ein Thread-Admin **Erneut öffnen** mit einem neuen Endzeitpunkt wählen. Abstimmungen, deren Ergebnis bis zum Ende der Stimmabgabe verborgen bleibt, einschließlich anonymer Abstimmungen, können nicht wieder geöffnet werden; du kannst ihren Endzeitpunkt verlängern, solange sie noch offen sind.
 
 <!-- translation-section: 5-share-an-outcome -->
 

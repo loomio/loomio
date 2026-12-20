@@ -9,10 +9,10 @@ sections:
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 01c5c32e252fa44a
@@ -24,18 +24,18 @@ generated:
   in-a-discussion: 385fd2862654f2ab
   without-a-discussion: 16026675b6e9280b
   what-happens-next: 91698ec415b833ef
-  1-create-it: 213477e2f130c56d
-  2-voting-opens: 320eee23cad05656
-  3-people-vote: 9aec83cab48fe0b8
-  4-it-closes: fa0db5d08b877d9a
+  1-create-it: c81eea61b291386d
+  2-voting-opens: 727f40ab2e35d81e
+  3-people-vote: f2396f2a9163f3c6
+  4-it-closes: f955de7513f1b5f4
   5-share-an-outcome: 317e601a9ba7010f
 title: Propostes i enquestes
 title_source: d45b4ba3cb7a27cb
 title_generated: f5fa9cc97f101323
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -126,31 +126,33 @@ Una proposta o una enquesta passa per aquestes etapes.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Crea-la
+### 1. Configura l'enquesta
 
-Posa-hi un títol i detalls, comprova les opcions i la configuració i estableix una hora de tancament. Després, tria quan s'obre la votació:
+Crear una enquesta consta de tres passos:
 
-- **La votació s'obre immediatament** l'obre tan bon punt la inicies.
-- Una **Data d'obertura** permet programar-la. Les persones la poden veure abans d'aquesta data, però no poden votar fins que s'obri.
-- Si no fas cap de les dues coses, es desa com a esborrany.
+1. **Detalls:** Introdueix un títol i els detalls, revisa les opcions de votació i configura paràmetres com la votació anònima, el vot ponderat, el quòrum, els recordatoris, la visibilitat dels resultats i els motius dels vots.
+2. **Votants:** Revisa o ajusta qui podrà votar.
+3. **Obertura i tancament:** Tria **Obre la votació ara** (opcionalment enviant notificacions amb un missatge), **Programa l'hora d'obertura** o **Desa com a esborrany (obre més tard)**, i confirma l'hora de tancament.
+
+No es desa ni s'envia res fins que acabes el pas 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. S'obre la votació
+### 2. Abans que s'obri la votació (esborrany o programada)
 
-Quan s'obre la votació, Loomio notifica les persones que has convidat. Consulta [Gestiona els votants](../manage_voters/).
+Si deses una enquesta com a esborrany o la programes per més endavant, les persones que poden llegir el fil la poden veure, però encara no poden votar. Abans que s'obri la votació, pots col·laborar en els detalls, canviar paràmetres com la votació anònima i afegir o eliminar votants o ajustar els pesos dels vots a [Gestiona els votants](../manage_voters/). Selecciona **Obre la votació** o **Obertura i tancament** quan ho tinguis tot a punt per començar.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Les persones voten
 
-Mentre l'enquesta és oberta, les persones poden votar, afegir un motiu al vot i canviar el seu vot. Els resultats s'actualitzen a mesura que les persones voten, tret que estiguin ocults fins al tancament. Per defecte, les persones que encara no han votat reben un recordatori 24 hores abans que es tanqui.
+Mentre la votació és oberta, les persones poden votar, afegir un motiu al vot i canviar el seu vot (tret que l'enquesta sigui anònima). Els resultats s'actualitzen a mesura que les persones voten, tret que estiguin ocults fins al tancament. Per defecte, les persones que encara no han votat reben un recordatori 24 hores abans que es tanqui. Els admins del fil encara poden convidar més votants o ajustar l'hora de tancament mentre la votació és oberta.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Es tanca
 
-L'enquesta es tanca automàticament a l'hora de tancament, o un admin del fil la pot tancar abans. Un cop tancada, un admin del fil la pot reobrir amb una nova hora de tancament. Les enquestes que amaguen els resultats fins que es tanca la votació, incloses les enquestes anònimes, no es poden reobrir; pots ampliar-ne el termini de tancament mentre encara són obertes.
+L'enquesta es tanca automàticament a l'hora de tancament, o un admin del fil pot seleccionar **Tancar aviat**. Un cop tancada, un admin del fil pot seleccionar **Reobre** amb una nova hora de tancament. Les enquestes que amaguen els resultats fins que es tanca la votació, incloses les enquestes anònimes, no es poden reobrir; pots ampliar-ne l'hora de tancament mentre encara són obertes.
 
 <!-- translation-section: 5-share-an-outcome -->
 

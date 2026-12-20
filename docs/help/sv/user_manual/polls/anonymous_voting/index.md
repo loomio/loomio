@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: f14702d6f6db8c59
-  how-anonymous-voting-protects-voters: f33221ffea04074d
+  how-anonymous-voting-protects-voters: 8a0a766aa3fd1326
   while-voting-is-open: d65bad442e5d6e85
   votes-cannot-be-changed: fa8dd85251a104bd
   why-anonymous-votes-do-not-have-reasons: 3df27031552db367
-  results-and-exports: 0161a4152de83c8b
-  participation-verification: 7a9e68f6ccce271f
+  results-and-exports: 65a5dbb1002171bf
+  participation-verification: 1b5854b821ed9c4d
   reminders: efc41cbf3628e3bf
   what-coordinators-and-administrators-can-see: 7d36ff21baab0c0a
   limits-of-anonymous-voting: 793c88a75914f180
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: d8c896284595acd4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Inget gemensamt ID kopplar ihop dessa uppgifter. Inlämnade röster saknar ocks�
 
 Uppgifterna skiljs åt när rösten sparas – skyddet bygger inte bara på att namn döljs i gränssnittet.
 
-![Inställningen Anonym röstning under Fler inställningar när du skapar en omröstning](anonymous_setting.png)
+![Inställningen Anonym röstning när du skapar en omröstning](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ När omröstningen har stängts beräknar Loomio resultatet från de fristående
 
 Loomio publicerar inte rösternas ID, inlämningsordning eller tidpunkter för inlämning. Exporter av omröstningar innehåller bara sammanställda resultat i stället för en rad per röst. Det enda undantaget är ett stängt STV-val, som kan exporteras i BLT-format för omräkning. En BLT-export visar kandidaternas rangordning (grupperad när flera valsedlar är likadana) utan väljarnas identiteter eller metadata om valsedlarna.
 
-När [viktad röstning](/en/user_manual/polls/weighted_voting) också är aktiverad för en anonym omröstning sparar Loomio varje röstberättigad väljares röstvikt när personen läggs till och låser röstvikterna så snart röstningen öppnar. I stället för att lagra enskilda valsedlar läggs varje inlämnad röst direkt till den viktade totalsumman för respektive alternativ. När omröstningen har stängts visar resultatet bara viktade totalsummor, utan antal väljare per alternativ.
+När [viktad röstning](/en/user_manual/polls/weighted_voting) också är aktiverad för en anonym omröstning kan du lägga till väljare, justera enskilda röstvikter eller ta bort väljare under **Hantera väljare** innan röstningen öppnar. När röstningen väl har öppnat låses röstvikterna permanent och varje inlämnad röst läggs direkt till den viktade totalsumman för respektive alternativ i stället för att lagras som en enskild valsedel. När omröstningen har stängts visar resultatet bara viktade totalsummor, utan antal väljare per alternativ.
 
 En anonym omröstning kan inte återöppnas efter att den har stängts.
 
@@ -134,7 +134,7 @@ Gruppens medlemmar och omröstningens väljare ser också när varje person gick
 
 Eftersom alla som kan se resultatet kan se vilka som röstade kan ett ensidigt resultat avslöja hur personer röstade. Om till exempel alla röster är Håller med, höll alla som röstade med.
 
-Admin kan lägga till röstberättigade väljare medan röstningen är öppen, även efter att andra har röstat. Befintliga väljare kan inte tas bort från en anonym omröstning.
+Admin kan lägga till röstberättigade väljare innan eller medan röstningen är öppen, även efter att andra har röstat. Väljare kan bara tas bort från en anonym omröstning innan röstningen öppnar.
 
 <!-- translation-section: reminders -->
 

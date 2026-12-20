@@ -1171,6 +1171,8 @@ zh_CN:
       added_none: 不会再增加任何人。
       group_title: "%{name}（%{count} 人）"
       click_group_to_see_individuals: 点击群组查看成员
+      added_without_notification: 将添加 %{count} 人，且不发送通知。
+      added_without_notification_singular: 将添加 1 人，且不发送通知。
     members_list:
       title: 共享
       last_notified: 已通知
@@ -2212,9 +2214,7 @@ zh_CN:
     icon: 图标
     meaning: 意义
     please_select_an_icon: 请选择一个图标
-    meaning_hint: 用一两句话解释选择此选项的含义。（可选）
     prompt: 原因提示
-    prompt_hint: 一个旨在引导投票者分享其理由或重新考虑其立场的问题。（可选）
     of: 的
     at_least: 至少
     no_more_than: 不超过
@@ -2248,10 +2248,6 @@ zh_CN:
     less_than: 少于
     must_be_less_than_100: 必须小于 100%
     must_be_greater_than_0: 必须大于 0%
-    exclude_from_votes_cast: 不计入已投票数
-    exclude_from_votes_cast_hint: 仍计入法定人数，但不计入“已投票数百分比”
-    exclude_from_vote_weight_cast_hint: 仍计入法定人数，但不计入“已投投票权重百分比”
-    excluded_from_votes_cast: 不计入已投票数
     requirement_excluding: "%{requirement}（不含 %{excluded}）"
     name_gt_eligible_vote_weight: "%{name} 需要超过 %{percent}% 的合格投票权重"
     name_lt_eligible_vote_weight: "%{name} 必须少于 %{percent}% 的合格投票权重"
@@ -2265,6 +2261,11 @@ zh_CN:
     name_gt_voter_percent: "%{name} 需要超过 %{percent}% 的合格投票者"
     name_lt_score_percent: "%{name} 必须少于 %{percent}% 的已投票数"
     name_lt_voter_percent: "%{name} 必须少于 %{percent}% 的合格投票者"
+    meaning_hint: 可选，用一两句话说明选择此选项的含义
+    prompt_hint: 可选，在投票者说明投票理由时显示的提示
+    exclude_from_votes_cast: 仅计入法定人数
+    exclude_from_votes_cast_hint: 不会稀释其他选项的百分比
+    excluded_from_votes_cast: 仅计入法定人数
   poll_common:
     write_your_response: 填写回应
     rank_at_least_one_candidate: 为至少一名候选人排名
@@ -2514,6 +2515,7 @@ zh_CN:
     anonymous_voting_participant_notice: 投票是匿名的。提交投票后，您将无法查看或更改您的投票。投票结束后才会公布结果。
     votes_have_different_weights: 本次投票中，每张选票的权重不同，因此有些选票比其他选票更重要。
     no_voters_yet: 此 %{poll_type} 尚未添加投票者。
+    voting_not_open_yet: 投票尚未开始
   poll_common_collapsed:
     by_who: 由 %{name}
   poll_common_calendar_invite:
@@ -2736,8 +2738,6 @@ zh_CN:
     stance_reason_disabled: 已禁用
     stance_reason_is_required: 请在投票时说明理由
     limit_reason_length: 理由字数限制：最多 500 个字符
-    save_poll: 保存投票
-    start_poll_type: 开始 %{poll_type}
     share_poll_type: 分享 %{poll_type}
     update: 更新
     add_voters: 添加投票者
@@ -2745,7 +2745,6 @@ zh_CN:
     no_notifications_warning: 投票者不会收到通知。如果您要进行大量投票并计划稍后通知所有人，这将非常有用。
     count_voters_added: "%{count} 位投票者已投票"
     poll_type_created: "%{poll_type} 已创建"
-    poll_type_started: "%{poll_type} 已启动"
     poll_type_updated: "%{poll_type} 已更新"
     reason_prompt: 原因提示
     each_option_has_own_reason_prompt: 每个选项都有其对应的提示信息。编辑选项即可查看或更改其提示信息。
@@ -2757,10 +2756,6 @@ zh_CN:
     hide_results_description: 如果您想让人们在不看到其他人投票结果的情况下投票，您可以隐藏投票结果。
     process_helptext: 请说出并描述用于运行此投票的过程。
     reminder_helptext: 在截止日期前24小时发送“即将截止”通知。这可以提高参与度，并让人们有机会重新考虑他们的立场。
-    voting_duration: 期间
-    voting_duration_hint: 投票何时开始，何时结束？
-    more_settings: 更多设置
-    create_poll_type: 创建 %{poll_type}
     notify_voters_when_voting_opens: 投票开始时通知选民
     voters_notified_when_opens: 投票开始时，选民将会收到通知。
     who_may_vote: 谁可以参与此次 %{poll_type} 投票？
@@ -2795,7 +2790,6 @@ zh_CN:
     set_all_vote_weights_the_same: 将所有投票权重设为相同
     member_vote_weights_hint: 没有当前团体成员身份的选民投票权重为1
     weighted_voting: 加权投票
-    weighted_voting_is_not_available_with_anonymous_voting: 匿名投票不支持加权投票
     use_weighted_voting: 使用加权投票
     weighted_voting_off_warning: 关闭加权投票后，所有投票权重均设为 1。您在此投票中更改的任何投票权重都将丢失。
     weighted_voting_on_group: 启用加权投票后，每个成员的默认投票权重将被复制。其他投票者的投票权重为 1。
@@ -2814,6 +2808,31 @@ zh_CN:
     new_group_members_receive_votes: 新的群组成员自动获得投票权
     new_thread_members_receive_votes: 新的帖子成员自动获得投票权
     no_delegates_in_group_hint: 此模板默认选择代表，但此群组中尚未有成员被标记为代表。
+    anonymous_weighted_voting_note: 匿名投票时，结果仅显示加权总计，投票开始后投票权重即锁定。独特或较大的权重仍可能暴露部分人的投票情况。
+    wizard_steps_label: 投票设置步骤
+    wizard_step_details: 详情
+    wizard_step_voters: 投票者
+    wizard_step_open_and_close: 开始与结束
+    next_voters: 下一步：投票者
+    next_open_and_close: 下一步：开始与结束
+    open_and_close: 开始与结束
+    change_closing_time: 修改结束时间
+    when_does_voting_open: 投票何时开始？
+    when_does_voting_close: 投票何时结束？
+    voting_opened_at: 投票开始于 %{time}
+    open_voting: 开始投票
+    open_voting_now: 立即开始投票
+    schedule_opening_time: 定时开始
+    schedule_voting: 定时开始投票
+    save_as_draft_open_later: 存为草稿（稍后开始）
+    save_draft: 保存草稿
+    poll_saved_as_draft: 已存为草稿
+    save_as_draft_hint: 投票将以未开始状态保存，且不通知任何人。您可以编辑详情、调整投票权重，准备好后再开始投票。
+    custom_weights_draft_hint: 如需在投票开始前自定义投票权重，请在下一步选择“存为草稿”。
+    direct_poll_self_voter_hint: 系统会自动将您列为投票者。您可以通过姓名或电子邮箱添加其他想邀请的人。
+    add_voters_before_opening: 开始投票前请至少添加一名投票者
+    voting_opened: 投票已开始
+    voting_scheduled: 已定时开始投票
   poll_proposal_form:
     start_header: 开始提案
     edit_header: 编辑提案
@@ -2881,7 +2900,6 @@ zh_CN:
   poll_meeting_time_field:
     add_time_slot: 添加时间段
     new_time_slot: 新时间段
-    closing_hour: 关门时间
   poll_proposal_vote_form:
     default_reason_placeholder: 请解释您的理由。
     abstain_reason_placeholder: 告诉大家您为什么选择不参与这项决定
@@ -3196,11 +3214,8 @@ zh_CN:
     oauth_cancelled: 登录已取消
     switching_accounts: 正在切换账户。请使用新账户信息登录。
   poll_common_opening_at_field:
-    voting_opens_immediately: 投票立即开始
     opening_date: 开业日期
     opening_hour: 营业时间
-    scheduled_hint: 投票将在开放时间前显示，但无法投票。
-    draft_hint: 此投票将保存为草稿。准备好投票时，请设置开始日期或勾选“立即开始投票”。
   strand_members_list:
     notify_members_or_invite_guests_info: 可以通过群组成员姓名通知他们，或者通过电子邮件地址邀请非成员。受邀访客可以参与此帖子，但无法访问群组的其他帖子。
     notify_members_info: 输入群组成员姓名，即可通知他们此主题。

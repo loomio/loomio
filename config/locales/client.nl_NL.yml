@@ -1127,6 +1127,8 @@ nl_NL:
       poll_announced:
         title: Uitnodiging om te stemmen
         helptext: Wie wilt u uitnodigen om te stemmen?
+      added_without_notification: "%{count} mensen worden zonder melding toegevoegd."
+      added_without_notification_singular: 1 persoon wordt zonder melding toegevoegd.
     members_list:
       title: Gedeeld met
       last_notified: Gemeld
@@ -2115,9 +2117,7 @@ nl_NL:
     icon: Icoon
     meaning: Betekenis
     please_select_an_icon: Selecteer een pictogram
-    meaning_hint: Een zin die uitlegt wat het kiezen van deze optie betekent
     prompt: Reden prompt
-    prompt_hint: Een vraag om kiezers ertoe aan te zetten hun redenering te geven of hun standpunt te heroverwegen.
     thumb_up: Duim omhoog
     thumb_down: Duim omlaag
     thumb_sideways: Duim zijwaarts
@@ -2155,10 +2155,6 @@ nl_NL:
     less_than: Minder dan
     must_be_less_than_100: Moet minder dan 100% zijn
     must_be_greater_than_0: Moet meer dan 0% zijn
-    exclude_from_votes_cast: Uitsluiten van uitgebrachte stemmen
-    exclude_from_votes_cast_hint: Telt nog mee voor het quorum, maar wordt uitgesloten van '% van uitgebrachte stemmen'
-    exclude_from_vote_weight_cast_hint: Telt nog mee voor het quorum, maar wordt uitgesloten van '% van uitgebracht stemgewicht'
-    excluded_from_votes_cast: Uitgesloten van uitgebrachte stemmen
     requirement_excluding: "%{requirement} (exclusief %{excluded})"
     name_gt_eligible_vote_weight: "%{name} heeft meer dan %{percent}% van het stemgerechtigde stemgewicht nodig"
     name_lt_eligible_vote_weight: "%{name} moet minder dan %{percent}% van het stemgerechtigde stemgewicht krijgen"
@@ -2172,6 +2168,11 @@ nl_NL:
     name_gt_voter_percent: "%{name} heeft meer dan %{percent}% van de stemgerechtigde kiezers nodig"
     name_lt_score_percent: "%{name} moet minder dan %{percent}% van de uitgebrachte stemmen krijgen"
     name_lt_voter_percent: "%{name} moet minder dan %{percent}% van de stemgerechtigde kiezers krijgen"
+    meaning_hint: Optionele korte uitleg over wat deze optie betekent
+    prompt_hint: Optionele vraag aan kiezers bij het toelichten van hun stem
+    exclude_from_votes_cast: Alleen meetellen voor quorum
+    exclude_from_votes_cast_hint: Verlaagt de percentages van andere opties niet
+    excluded_from_votes_cast: Telt alleen mee voor quorum
   poll_common:
     write_your_response: Schrijf je reactie
     rank_at_least_one_candidate: Rangschik minstens één kandidaat
@@ -2424,6 +2425,7 @@ nl_NL:
     anonymous_voting_participant_notice: Stemmen is anoniem. Je kunt je stem niet meer bekijken of wijzigen nadat je die hebt uitgebracht. De resultaten zijn pas beschikbaar nadat de stemming is gesloten.
     votes_have_different_weights: In deze peiling hebben de stemmen een verschillende weging, waardoor sommige stemmen zwaarder wegen dan andere.
     no_voters_yet: Er zijn nog geen kiezers toegevoegd aan deze %{poll_type}.
+    voting_not_open_yet: Stemmen is nog niet geopend
   poll_common_collapsed:
     by_who: door %{name}
   poll_common_calendar_invite:
@@ -2586,7 +2588,6 @@ nl_NL:
   poll_meeting_time_field:
     add_time_slot: Tijdvenster toevoegen
     new_time_slot: Nieuw tijdvenster
-    closing_hour: Sluitingsuur
   poll_proposal_vote_form:
     default_reason_placeholder: Licht je gedachtengang toe alsjeblieft
     abstain_reason_placeholder: Laat mensen weten waarom je niet meer meedoet in deze beslissing
@@ -3109,8 +3110,6 @@ nl_NL:
     stance_reason_disabled: Uitgeschakeld
     stance_reason_is_required: Geef een reden op voor uw stem
     limit_reason_length: Beperk de reden tot maximaal 500 tekens
-    save_poll: Poll opslaan
-    start_poll_type: Begin %{poll_type}
     share_poll_type: Deel %{poll_type}
     update: Update
     add_voters: Kiezers toevoegen
@@ -3118,7 +3117,6 @@ nl_NL:
     no_notifications_warning: Kiezers worden niet op de hoogte gebracht. Dit is handig als u veel peilingen organiseert en iedereen later op de hoogte wilt stellen.
     count_voters_added: "%{count} kiezers toegevoegd"
     poll_type_created: "%{poll_type} aangemaakt"
-    poll_type_started: "%{poll_type} is gestart"
     poll_type_updated: "%{poll_type} bijgewerkt"
     reason_prompt: Reden prompt
     each_option_has_own_reason_prompt: Elke optie heeft een eigen redenprompt. Bewerk een optie om de prompt te bekijken of te wijzigen.
@@ -3135,10 +3133,6 @@ nl_NL:
     hide_results_description: Als u wilt dat mensen stemmen zonder te zien wat anderen hebben gestemd, kunt u de resultaten verbergen.
     process_helptext: Benoem en beschrijf het proces dat wordt gebruikt om deze poll uit te voeren.
     reminder_helptext: Stuur 24 uur voor de deadline een melding 'Sluit binnenkort'. Dit kan de deelname vergroten en mensen de kans geven om hun standpunt te heroverwegen.
-    voting_duration: Duur
-    voting_duration_hint: Wanneer gaat de stemming open en wanneer sluit deze?
-    more_settings: Meer instellingen
-    create_poll_type: Maak %{poll_type} aan
     notify_voters_when_voting_opens: Informeer kiezers wanneer de stembussen opengaan.
     voters_notified_when_opens: Kiezers worden op de hoogte gesteld wanneer de stembussen opengaan.
     who_may_vote: Wie mag stemmen op deze %{poll_type}?
@@ -3173,7 +3167,6 @@ nl_NL:
     set_all_vote_weights_the_same: Alle stemgewichten gelijk instellen
     member_vote_weights_hint: Kiezers zonder huidig groepslidmaatschap krijgen een stemgewicht van 1
     weighted_voting: Gewogen stemmen
-    weighted_voting_is_not_available_with_anonymous_voting: Gewogen stemmen is niet beschikbaar bij anoniem stemmen
     use_weighted_voting: Gewogen stemmen gebruiken
     weighted_voting_off_warning: Als je gewogen stemmen uitschakelt, wordt het gewicht van elke stem op 1 gezet. Alle stemgewichten die je voor deze peiling hebt gewijzigd, gaan verloren.
     weighted_voting_on_group: Door gewogen stemmen in te schakelen, wordt het standaard stemgewicht van elk lid gekopieerd. Andere stemmers krijgen een stemgewicht van 1.
@@ -3192,6 +3185,31 @@ nl_NL:
     new_group_members_receive_votes: Nieuwe groepsleden krijgen automatisch een stem
     new_thread_members_receive_votes: Nieuwe leden van de thread krijgen automatisch een stem
     no_delegates_in_group_hint: Dit sjabloon staat standaard op afgevaardigden, maar er zijn nog geen leden van deze groep gemarkeerd als afgevaardigde.
+    anonymous_weighted_voting_note: Bij anoniem stemmen toont het resultaat alleen gewogen totalen en staan stemgewichten vast zodra het stemmen opent. Afwijkende of grote gewichten kunnen nog steeds onthullen hoe mensen hebben gestemd.
+    wizard_steps_label: Stappen voor peiling
+    wizard_step_details: Details
+    wizard_step_voters: Kiezers
+    wizard_step_open_and_close: Openen & sluiten
+    next_voters: 'Volgende: Kiezers'
+    next_open_and_close: 'Volgende: Openen & sluiten'
+    open_and_close: Openen & sluiten
+    change_closing_time: Sluitingstijd wijzigen
+    when_does_voting_open: Wanneer opent het stemmen?
+    when_does_voting_close: Wanneer sluit het stemmen?
+    voting_opened_at: Stemmen geopend %{time}
+    open_voting: Stemmen openen
+    open_voting_now: Stemmen nu openen
+    schedule_opening_time: Openingstijd inplannen
+    schedule_voting: Stemmen inplannen
+    save_as_draft_open_later: Opslaan als concept (later openen)
+    save_draft: Concept opslaan
+    poll_saved_as_draft: Opgeslagen als concept
+    save_as_draft_hint: De peiling wordt ongeopend opgeslagen zonder melding te sturen. Je kunt details bewerken, stemgewichten aanpassen en het stemmen openen wanneer je klaar bent.
+    custom_weights_draft_hint: Kies in de volgende stap voor Opslaan als concept om aangepaste stemgewichten in te stellen voordat het stemmen opent.
+    direct_poll_self_voter_hint: Je wordt automatisch als kiezer toegevoegd. Voeg anderen die je wilt uitnodigen toe op naam of e-mailadres.
+    add_voters_before_opening: Voeg minstens één kiezer toe voordat je het stemmen opent
+    voting_opened: Stemmen geopend
+    voting_scheduled: Stemmen ingepland
   poll_receipts_page:
     participation_status_requires_min_votes: Dit laat zien wie stemgerechtigd was. Of elke persoon heeft gestemd, wordt alleen getoond wanneer minstens %{count} mensen hebben gestemd.
     see_votes_if_quorum_reached: Als de stemming is gesloten en het quorum is bereikt, ziet u wie er gestemd heeft.
@@ -3299,11 +3317,8 @@ nl_NL:
     oauth_cancelled: Aanmelden is geannuleerd
     switching_accounts: Account overzetten. Log in met uw nieuwe accountgegevens.
   poll_common_opening_at_field:
-    voting_opens_immediately: De stemming is direct geopend.
     opening_date: Openingsdatum
     opening_hour: Openingstijd
-    scheduled_hint: De poll zal zichtbaar zijn, maar er kan pas gestemd worden vanaf het openingstijdstip.
-    draft_hint: Deze peiling wordt als concept opgeslagen. Stel een openingsdatum in of vink 'Stemmen opent direct' aan wanneer u klaar bent om te beginnen met stemmen.
   strand_members_list:
     notify_members_or_invite_guests_info: Stel groepsleden persoonlijk op de hoogte of nodig niet-leden uit via hun e-mailadres. Uitgenodigde gasten kunnen deelnemen aan deze discussie, maar hebben geen toegang tot andere groepsdiscussies.
     notify_members_info: Voer de namen van de groepsleden in om hen over dit onderwerp te informeren.

@@ -206,6 +206,7 @@ sl:
       templates_cannot_close: Predloge ni mogoče zapreti
       poll_options_dont_match: Napaka v programu Loomio je preprečila shranjevanje vašega glasu. Delamo na odpravi te težave. Ponovno naložite in poskusite znova.
       opening_at_before_closing_at: Datum odprtja mora biti pred datumom zaprtja
+      must_have_voters: Pred odprtjem mora biti dodan vsaj en volivec
     export:
       title: Naslov
       author: Avtor

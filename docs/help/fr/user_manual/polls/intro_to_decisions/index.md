@@ -1,10 +1,10 @@
 ---
 title: Propositions et sondages
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -15,10 +15,10 @@ sections:
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 3c677d3d3da46165
@@ -30,10 +30,10 @@ generated:
   in-a-discussion: 032413d9848f7cf0
   without-a-discussion: 5860f51c5a3f648c
   what-happens-next: d47b4a89a6f66aa8
-  1-create-it: d9a4de4a83aec885
-  2-voting-opens: 42eed4d6c45aacf0
-  3-people-vote: 4c8834d3c5f00306
-  4-it-closes: 1a7665450855c403
+  1-create-it: ec3a82e3561eaefe
+  2-voting-opens: 05f7815a75e05b3b
+  3-people-vote: ff1762b77e374238
+  4-it-closes: 65b6d692cb1552a7
   5-share-an-outcome: 962ce0b7b7c7b733
 title_source: d45b4ba3cb7a27cb
 title_generated: 177d8f0aa41e5dc7
@@ -126,31 +126,33 @@ Une proposition ou un sondage passe par les étapes suivantes.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Créez la proposition ou le sondage
+### 1. Configurez le sondage
 
-Donnez-lui un titre et des détails, vérifiez ses options et ses paramètres, puis définissez une heure de clôture. Choisissez ensuite quand le vote s’ouvre :
+La création d’un sondage comporte trois étapes :
 
-- **Le vote est ouvert immédiatement** ouvre le vote dès le lancement.
-- Une **Date d'ouverture** permet de programmer l’ouverture du vote. Les personnes peuvent consulter la proposition ou le sondage avant cette date, mais ne peuvent pas voter avant l’ouverture.
-- Si vous ne choisissez aucune de ces possibilités, la proposition ou le sondage est enregistré comme brouillon.
+1. **Détails :** Saisissez un titre et des détails, vérifiez les options de vote et configurez les paramètres tels que le vote anonyme, le vote pondéré, le quorum, les rappels, la visibilité des résultats et les raisons du vote.
+2. **Électeurs :** Vérifiez ou ajustez qui pourra voter.
+3. **Ouverture et clôture :** Choisissez **Ouvrir le vote maintenant** (en envoyant éventuellement des notifications accompagnées d’un message), **Planifier l'heure d'ouverture** ou **Enregistrer comme brouillon (ouvrir plus tard)**, puis confirmez l’heure de clôture.
+
+Rien n’est enregistré ni envoyé tant que vous n’avez pas terminé l’étape 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Le vote s’ouvre
+### 2. Avant l’ouverture du vote (brouillon ou planifié)
 
-Lorsque le vote s’ouvre, Loomio notifie les personnes que vous avez invitées. Consultez [Gérer les électeurs](../manage_voters/).
+Si vous enregistrez un sondage comme brouillon ou le planifiez pour plus tard, les personnes qui peuvent lire le fil peuvent le voir, mais elles ne peuvent pas encore voter. Avant l’ouverture du vote, vous pouvez collaborer sur les détails, modifier des paramètres tels que le vote anonyme, et ajouter ou supprimer des électeurs ou ajuster le poids du vote dans [Gérer les électeurs](../manage_voters/). Sélectionnez **Ouvrir le vote** ou **Ouverture et clôture** lorsque vous êtes prêt à commencer.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Les personnes votent
 
-Tant que le vote est ouvert, les personnes peuvent voter, ajouter une raison à leur vote et le modifier. Les résultats sont mis à jour au fur et à mesure des votes, sauf s’ils sont masqués jusqu’à la clôture. Par défaut, les personnes qui n’ont pas voté reçoivent un rappel 24 heures avant la clôture.
+Tant que le vote est ouvert, les personnes peuvent voter, ajouter une raison à leur vote et modifier leur vote (sauf si le sondage est anonyme). Les résultats sont mis à jour au fur et à mesure des votes, sauf s’ils sont masqués jusqu’à la clôture. Par défaut, les personnes qui n’ont pas voté reçoivent un rappel 24 heures avant la clôture. Les administrateurs du fil peuvent encore inviter d’autres électeurs ou ajuster l’heure de clôture tant que le vote est ouvert.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Le sondage est clôturé
 
-Le sondage est clôturé automatiquement à l’heure de clôture. Un administrateur du fil peut aussi le clôturer plus tôt. Après la clôture, un administrateur du fil peut le rouvrir en fixant une nouvelle heure de clôture. Les sondages qui masquent les résultats jusqu’à la clôture du vote, y compris les sondages anonymes, ne peuvent pas être rouverts ; vous pouvez prolonger leur durée de vote tant qu’ils sont encore ouverts.
+Le sondage est clôturé automatiquement à l’heure de clôture, ou un administrateur du fil peut sélectionner **Clôture anticipée**. Après la clôture, un administrateur du fil peut sélectionner **Rouvrir** en fixant une nouvelle heure de clôture. Les sondages qui masquent les résultats jusqu’à la clôture du vote, y compris les sondages anonymes, ne peuvent pas être rouverts ; vous pouvez prolonger leur durée de vote tant qu’ils sont encore ouverts.
 
 <!-- translation-section: 5-share-an-outcome -->
 

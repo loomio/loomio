@@ -1,10 +1,10 @@
 ---
 title: Voorstellen en peilingen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -15,10 +15,10 @@ sections:
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 9bb60268cce6ac50
@@ -30,10 +30,10 @@ generated:
   in-a-discussion: 220c7ec5c30719bf
   without-a-discussion: 4746e265d7a491e7
   what-happens-next: 73b669d773048305
-  1-create-it: '00008b55bb4ba4f6'
-  2-voting-opens: 6a19bea367ce4846
-  3-people-vote: f041319603b1d179
-  4-it-closes: 43427f8eebb60999
+  1-create-it: c2aa43ef86fb9e7a
+  2-voting-opens: 74d4b46d1cd2c6a0
+  3-people-vote: 55ebd2ff9843ddd2
+  4-it-closes: cf8c0dc0465adf8c
   5-share-an-outcome: '09dde4a261724d39'
 title_source: d45b4ba3cb7a27cb
 title_generated: 95457704989e4140
@@ -126,31 +126,33 @@ Een voorstel of peiling doorloopt deze stappen.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Maak het aan
+### 1. Stel de peiling in
 
-Geef het een titel en toelichting, controleer de opties en instellingen en stel een sluitingstijd in. Kies vervolgens wanneer de stemming opent:
+Een peiling aanmaken bestaat uit drie stappen:
 
-- **De stemming is direct geopend.** opent de stemming zodra je het voorstel of de peiling start.
-- Met een **Openingsdatum** plan je wanneer de stemming opent. Mensen kunnen het voorstel of de peiling al eerder bekijken, maar pas stemmen zodra de stemming opent.
-- Als je geen van beide kiest, wordt het als concept opgeslagen.
+1. **Details:** Vul een titel en toelichting in, controleer de stemopties en configureer instellingen zoals anoniem stemmen, gewogen stemmen, quorum, herinneringen, zichtbaarheid van het resultaat en redenen voor stemmen.
+2. **Kiezers:** Bekijk of pas aan wie een stem ontvangt.
+3. **Openen & sluiten:** Kies **Stemmen nu openen** (eventueel met meldingen en een bericht), **Openingstijd inplannen** of **Opslaan als concept (later openen)** en bevestig het sluitingstijdstip.
+
+Er wordt niets opgeslagen of verzonden totdat je stap 3 afrondt.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. De stemming opent
+### 2. Voordat het stemmen opent (concept of ingepland)
 
-Wanneer de stemming opent, stuurt Loomio een melding naar de mensen die je hebt uitgenodigd. Zie [Kiezers beheren](../manage_voters/).
+Als je een peiling als concept opslaat of voor later inplant, kunnen mensen die de thread kunnen lezen de peiling zien, maar nog niet stemmen. Voordat het stemmen opent, kun je samenwerken aan de details, instellingen zoals anoniem stemmen wijzigen en kiezers toevoegen of verwijderen of stemgewichten aanpassen in [Kiezers beheren](../manage_voters/). Selecteer **Stemmen openen** of **Openen & sluiten** wanneer je klaar bent om te beginnen.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Mensen stemmen
 
-Zolang het voorstel of de peiling open is, kunnen mensen stemmen, een reden voor hun stem toevoegen en hun stem wijzigen. Het resultaat wordt bijgewerkt wanneer mensen stemmen, tenzij het verborgen blijft tot de sluiting. Mensen die nog niet hebben gestemd, krijgen standaard 24 uur voor de sluiting een herinnering.
+Zolang het stemmen open is, kunnen mensen stemmen, een reden voor hun stem toevoegen en hun stem wijzigen (tenzij de peiling anoniem is). Het resultaat wordt bijgewerkt wanneer mensen stemmen, tenzij het verborgen blijft tot de sluiting. Mensen die nog niet hebben gestemd, krijgen standaard 24 uur voor de sluiting een herinnering. Thread admins kunnen nog steeds meer kiezers uitnodigen of het sluitingstijdstip aanpassen zolang het stemmen open is.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. De peiling sluit
 
-De peiling sluit automatisch op het sluitingstijdstip. Een thread admin kan de peiling ook eerder sluiten. Nadat de peiling is gesloten, kan een thread admin deze heropenen met een nieuw sluitingstijdstip. Peilingen waarbij het resultaat verborgen blijft totdat de stemming sluit, waaronder anonieme peilingen, kunnen niet worden heropend. Je kunt het sluitingstijdstip van deze peilingen verlengen zolang ze nog open zijn.
+De peiling sluit automatisch op het sluitingstijdstip, of een thread admin kan **Sluit vroeg** selecteren. Nadat de peiling is gesloten, kan een thread admin **Heropen** selecteren met een nieuw sluitingstijdstip. Peilingen waarbij het resultaat verborgen blijft totdat het stemmen sluit, waaronder anonieme peilingen, kunnen niet worden heropend; je kunt het sluitingstijdstip verlengen zolang ze nog open zijn.
 
 <!-- translation-section: 5-share-an-outcome -->
 

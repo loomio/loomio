@@ -402,6 +402,7 @@ ko:
       templates_cannot_close: 템플릿은 마감할 수 없습니다
       opening_at_before_closing_at: 시작일은 마감일보다 빨라야 합니다
       poll_options_dont_match: Loomio 오류로 표를 저장하지 못했습니다. 오류를 수정하고 있습니다. 새로고침한 뒤 다시 시도하세요.
+      must_have_voters: 투표를 시작하기 전에 투표자가 1명 이상 있어야 합니다
     export:
       title: 제목
       author: 작성자

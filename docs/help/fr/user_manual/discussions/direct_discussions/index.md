@@ -1,15 +1,15 @@
 ---
 title: Fils directs
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: cd65a94e22d7b8a2
+  introduction: 2ecde5f6b9dc9b7d
   contacting-someone-via-a-direct-discussion: 6ef477b9cde1dd18
 title_source: 565588ff02b16f9f
 title_generated: 18b413cbe13bbec7
@@ -31,7 +31,7 @@ Les fils directs proposent les mêmes commentaires, sondages et outils de mise e
 
 ![Un formulaire de fil direct avec Ryan Tane dans le champ Inviter et sans sélecteur de groupe](direct-discussion-example.png)
 
-Pour démarrer un sondage direct autonome, ouvrez **Sondages** sous **Directs** et sélectionnez **Nouveau sondage direct**. Un sondage direct est visible uniquement par les personnes que vous invitez. Après l’avoir créé, utilisez [Gérer les électeurs](/en/user_manual/polls/manage_voters) pour inviter des personnes ou des adresses e-mail.
+Pour démarrer un sondage direct autonome, ouvrez **Sondages** sous **Directs** et sélectionnez **Nouveau sondage direct**. Un sondage direct est visible uniquement par les personnes que vous invitez. Ajoutez des personnes ou des adresses e-mail à l’étape 2 (**Électeurs**) lors de la création du sondage, ou ouvrez [Gérer les électeurs](/en/user_manual/polls/manage_voters) par la suite.
 
 ![Directs dans la barre latérale affichant les fils directs](direct-discussion-sidebar.png)
 

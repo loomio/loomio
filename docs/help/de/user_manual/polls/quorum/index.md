@@ -1,16 +1,16 @@
 ---
 title: Quorum
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: 636ef6d4a8c3243e
-  example-scenario: 4d7f0deadb9e92ec
+  introduction: 0dc1d52da1b95d96
+  example-scenario: a9523607967e6165
 generated:
-  introduction: 48c5705d44076418
-  example-scenario: fe0eff4ff5d13e50
+  introduction: 006ebc02e86679f7
+  example-scenario: c5ba64a455a09e8c
 title_source: 18ed8b6c5ab90343
 title_generated: 18ed8b6c5ab90343
 ---
@@ -23,7 +23,7 @@ Ein Quorum ist der Mindestprozentsatz der stimmberechtigten Abstimmenden, die te
 
 Bei einer [gewichteten Abstimmung](/en/user_manual/polls/weighted_voting) berücksichtigt das Quorum die Stimmgewichte. Zum Beispiel hat Mateo das Stimmgewicht `2`, Ryan das Stimmgewicht `1` und Jo das Stimmgewicht `1`. Wenn nur Mateo abstimmt, ist die Hälfte des stimmberechtigten Stimmgewichts vertreten. Wenn auch Ryan abstimmt, erreicht die Beteiligung 75 Prozent und erfüllt damit ein Quorum von 60 Prozent.
 
-Öffne beim Erstellen einer Abstimmung **Weitere Einstellungen**, wähle unter **Quorum** **Mindestens** oder **Mehr als** aus und gib den erforderlichen Prozentsatz ein. Verwende **Mindestens**, wenn das Erreichen des genauen Prozentsatzes für das Quorum ausreicht (zum Beispiel 60 Prozent oder mehr), oder **Mehr als**, wenn die Beteiligung strikt über dem Prozentsatz liegen muss (zum Beispiel mehr als 50 Prozent für eine absolute Mehrheit). Lass den Prozentsatz leer, wenn kein Quorum erforderlich ist.
+Wähle beim Erstellen einer Abstimmung unter **Quorum** **Mindestens** oder **Mehr als** aus und gib den erforderlichen Prozentsatz ein. Verwende **Mindestens**, wenn das Erreichen des genauen Prozentsatzes für das Quorum ausreicht (zum Beispiel 60 Prozent oder mehr), oder **Mehr als**, wenn die Beteiligung strikt über dem Prozentsatz liegen muss (zum Beispiel mehr als 50 Prozent für eine absolute Mehrheit). Lass den Prozentsatz leer, wenn kein Quorum erforderlich ist.
 
 ![Die Quorum-Einstellung mit einem Teilnahmequorum von 60 Prozent](./quorum-section.png)
 
@@ -37,7 +37,7 @@ Wenn eine Abstimmung endet, ohne das Quorum zu erreichen, zeigt Loomio an, dass 
 
 Der All Hands Sailing Club stimmt über 2.800 $ aus der Club-Regatta-Rücklage für die Regional Coastal Championships ab.
 
-Mateo wählt **Jetzt abstimmen**, wählt eine Vorschlagsvorlage aus, füllt Titel, Details, Optionen und Dauer aus, trägt unter **Weitere Einstellungen** bei **Quorum** **60** mit **Mindestens** ein, startet den Vorschlag und lädt unter **Abstimmende verwalten** die fünf Ausschussmitglieder ein, die für die Regatta-Finanzierung zuständig sind.
+Mateo wählt **Jetzt abstimmen**, wählt eine Vorschlagsvorlage aus, füllt Titel, Details und Optionen aus, trägt unter **Quorum** **60** mit **Mindestens** ein, lädt unter **Abstimmende verwalten** die fünf Ausschussmitglieder ein, die für die Regatta-Finanzierung zuständig sind, und legt unter **Öffnen & beenden** die Abstimmungszeiten fest.
 
 Mateo und Ryan stimmen zu. Das Diagramm wird aktualisiert, aber zwei von fünf stimmberechtigten Abstimmenden entsprechen nur einer Beteiligung von 40 Prozent. Das Quorum ist daher noch nicht erreicht.
 

@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 2898db89183dbdb2
-  how-anonymous-voting-protects-voters: 38c1e139742857fc
+  how-anonymous-voting-protects-voters: 22703912fc318064
   while-voting-is-open: a8a988ca32c45855
   votes-cannot-be-changed: 15e9cde930838df7
   why-anonymous-votes-do-not-have-reasons: 94777a15eda9760a
-  results-and-exports: 57b89bfe922ad6ba
-  participation-verification: 503acd2ee1d4cd12
+  results-and-exports: dc7ffd72e2992d23
+  participation-verification: 1491816af939b880
   reminders: 3e87d6a3ca2d871f
   what-coordinators-and-administrators-can-see: a6777712b51b69f4
   limits-of-anonymous-voting: ceef72cc67c32870
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 45d344b741697a5e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Intet fælles ID forbinder disse registreringer. Afgivne stemmer indeholder hell
 
 Denne adskillelse sker, når stemmen gemmes – den bygger ikke blot på at skjule navne i brugerfladen.
 
-![Indstillingen Anonym stemmeafgivning under Flere indstillinger ved oprettelse af en afstemning](anonymous_setting.png)
+![Indstillingen Anonym stemmeafgivning ved oprettelse af en afstemning](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Når afstemningen er lukket, beregner Loomio resultatet ud fra de adskilte stemm
 
 Loomio offentliggør ikke stemme-ID'er, rækkefølgen af stemmeafgivelsen eller tidspunkter for stemmeafgivelsen. Eksporter af afstemninger indeholder kun samlede resultater frem for en række for hver stemme. Den eneste undtagelse er et lukket STV-valg, som kan eksporteres i BLT-format til genoptælling. En BLT-eksport viser rangordningerne af kandidaterne (grupperet, når flere stemmesedler er ens) uden vælgernes identitet eller metadata om stemmesedlerne.
 
-Når [vægtet afstemning](/en/user_manual/polls/weighted_voting) også er aktiveret for en anonym afstemning, registrerer Loomio hver stemmeberettiget vælgers stemmevægt, når de tilføjes, og låser stemmevægtene, så snart afstemningen åbner. I stedet for at gemme enkelte stemmesedler lægges hver afgivet stemme direkte til de vægtede totaler for hver mulighed. Når afstemningen er lukket, viser resultatet kun de vægtede totaler uden antal vælgere pr. mulighed.
+Når [vægtet afstemning](/en/user_manual/polls/weighted_voting) også er aktiveret for en anonym afstemning, kan du tilføje vælgere, justere individuelle stemmevægte eller fjerne vælgere under **Administrer vælgere**, før afstemningen åbner. Når afstemningen åbner, låses stemmevægtene permanent, og hver afgivet stemme lægges direkte til de vægtede totaler for hver mulighed i stedet for at blive gemt som en enkelt stemmeseddel. Når afstemningen er lukket, viser resultatet kun de vægtede totaler uden antal vælgere pr. mulighed.
 
 En anonym afstemning kan ikke genåbnes, når den er lukket.
 
@@ -134,7 +134,7 @@ Gruppens medlemmer og afstemningens vælgere kan også se, hvornår hver person 
 
 Da alle, der kan se resultatet, kan se, hvem der stemte, kan et ensidigt resultat afsløre, hvordan folk stemte. Hvis alle stemmer for eksempel er Enig, var alle, der stemte, enige.
 
-Admins kan tilføje stemmeberettigede vælgere, mens afstemningen er åben, også efter at andre har stemt. Eksisterende vælgere kan ikke fjernes fra en anonym afstemning.
+Admins kan tilføje stemmeberettigede vælgere før eller mens afstemningen er åben, også efter at andre har stemt. Vælgere kan kun fjernes fra en anonym afstemning, før afstemningen åbner.
 
 <!-- translation-section: reminders -->
 

@@ -1,15 +1,15 @@
 ---
 title: Прамыя тэмы
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 2148bf987936cab9
+  introduction: 9eee582419157673
   contacting-someone-via-a-direct-discussion: 874a98ca4a1e59ac
 title_source: 565588ff02b16f9f
 title_generated: 3ec947992de4b33e
@@ -31,7 +31,7 @@ title_generated: 3ec947992de4b33e
 
 ![Форма прамой тэмы з Раянам Тэйнам у полі «Запрасіць» і без выбару групы](direct-discussion-example.png)
 
-Каб пачаць асобнае прамое апытанне, адкрыйце **Апытанні** ў раздзеле **Прамыя** і выберыце **Новае прамое апытанне**. Прамое апытанне бачнае толькі людзям, якіх вы запрашаеце. Пасля яго стварэння скарыстайцеся пунктам [Кіраванне выбаршчыкамі](/en/user_manual/polls/manage_voters), каб запрасіць людзей або дадаць адрасы электроннай пошты.
+Каб пачаць асобнае прамое апытанне, адкрыйце **Апытанні** ў раздзеле **Прамыя** і выберыце **Новае прамое апытанне**. Прамое апытанне бачнае толькі людзям, якіх вы запрашаеце. Дадайце людзей або адрасы электроннай пошты на кроку 2 (**Выбаршчыкі**) падчас стварэння апытання або адкрыйце [Кіраванне выбаршчыкамі](/en/user_manual/polls/manage_voters) пазней.
 
 ![Раздзел «Прамыя» на бакавой панэлі, які паказвае прамыя тэмы](direct-discussion-sidebar.png)
 

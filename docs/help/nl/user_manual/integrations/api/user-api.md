@@ -1,10 +1,10 @@
 ---
 title: Gebruikers-API
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: e65c1be45dea4021
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: d4b3146c678545d9
   example-11: 8215af2016765047
   create-poll: b5ee128d314f1163
-  params-9: 72206bef7eeb111b
-  example-12: 1e6a6817c4dcbc48
+  params-9: 590965d5d328a221
+  example-12: 397a0057d2206790
   show-poll: a920e725b0dd4a54
   example-13: b1a654227f638c2c
-  list-polls: 2fc0cdf1bce5b1d3
+  list-polls: f8470932ddf235a3
   params-10: 3fa33e4f881d81ed
   example-14: 564e2b68fc9bca98
   edit-poll: f4620cdf3b9c2f3e
-  params-11: 78ae7f0547c1fb81
+  params-11: ae7d6c848d3c2de4
   example-15: c81c098fc82447c0
   soft-delete-poll: f971f5e9c9fe698e
   example-16: a0f9fb190fadfe4e
@@ -154,8 +154,8 @@ generated:
   polls: 53d53a20a696adf2
   threads: 19bc02fc1c26317b
   request-bodies: 70722ea4a3d5d3c6
-  poll-many-options: db25db5d49988b04
-  poll-detailed-options: 163dfe901aa4202b
+  poll-many-options: 23faf2052017ed9d
+  poll-detailed-options: a2b150fa3574c4c8
   edit-poll-detailed-options: 260b4d4491740b12
 title_source: c23fb6526b722360
 title_generated: d28b6e74f9b5edd3
@@ -730,7 +730,8 @@ Maak een peiling aan als de gebruiker van de API-sleutel.
 | `poll_options_attributes` | Alternatief voor `options`: een array van optieobjecten met namen, betekenissen, vragen, pictogrammen en volgorde. Zie [Een peiling met gedetailleerde opties aanmaken](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | String, optioneel. Gemeenschappelijke vraag naar de reden voor een stem, gebruikt bij peilingtypen zonder vragen per optie, zoals `poll`, `score` en `ranked_choice` |
 | `stance_reason_required` | String, standaard `optional`. Waarden: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. De laatste twee zijn van toepassing op de pictogrammen `disagree` en `block`. Bij anonieme peilingen zijn redenen voor stemmen uitgeschakeld |
-| `closing_at` | ISO 8601-string of null, standaard null. Voorbeeld: `2026-09-01T12:00:00Z`. Bij null is stemmen uitgeschakeld en wordt de peiling als concept beschouwd |
+| `opening_at` | ISO 8601-string of null, standaard null. Voorbeeld: `2026-08-25T12:00:00Z`. Bij null blijft het stemmen gesloten als concept. Stel in op het huidige tijdstip of een tijdstip in het verleden (met een `closing_at` in de toekomst) om direct te openen, of op een tijdstip in de toekomst om het openen in te plannen |
+| `closing_at` | ISO 8601-string of null, standaard null. Voorbeeld: `2026-09-01T12:00:00Z`. Moet in de toekomst liggen om het stemmen te openen |
 | `specified_voters_only` | Boolean, optioneel, standaard false. Bij true kunnen alleen opgegeven personen stemmen. Bij false wordt iedereen in de groep uitgenodigd om te stemmen |
 | `hide_results` | String, optioneel, standaard `off`. Waarden: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Boolean, standaard false. Toon opties aan kiezers in willekeurige volgorde |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Een conceptpeiling met veel opties aanmaken
 
-Stuur alle optienamen mee in de `options`-array. Als je `closing_at` weglaat, wordt een conceptpeiling aangemaakt waarin stemmen is uitgeschakeld; de peiling blijft zichtbaar voor personen die de thread kunnen lezen. Voeg een toekomstige `closing_at` toe wanneer je klaar bent om het stemmen te openen.
+Stuur alle optienamen mee in de `options`-array. Als je `opening_at` (of `closing_at`) weglaat, wordt een ongeopende conceptpeiling aangemaakt waarin stemmen is uitgeschakeld; de peiling blijft zichtbaar voor personen die de thread kunnen lezen. Stel `opening_at` en een toekomstige `closing_at` in wanneer je klaar bent om het stemmen te openen.
 
 Voeg al jouw optienamen toe aan de array:
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-In deze voorbeelden is `closing_at` weggelaten, dus stemmen blijft uitgeschakeld totdat een toekomstige sluitingsdatum is ingesteld.
+In deze voorbeelden zijn `opening_at` en `closing_at` weggelaten, dus stemmen blijft uitgeschakeld totdat deze zijn ingesteld.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ Geef de peilingen in een groep weer die zichtbaar zijn voor de gebruiker van de 
 
 Om de status van besluiten naast discussies weer te geven, haal je discussies en peilingen voor dezelfde groep op (met `status=all` voor peilingen) en koppel je ze aan elkaar op basis van hun `topic_id`-waarden. Haal elke pagina op met `limit` en `offset`. Een discussie kan meerdere peilingen hebben, dus kies welke peiling de weergegeven status bepaalt, bijvoorbeeld de meest recent aangemaakte peiling.
 
-Een `closed_at`-waarde die niet null is, duidt op een gesloten peiling, en een `closing_at`-waarde die null is, duidt op een concept. Als een peiling een conclusie heeft, verwijst de `current_outcome_id` naar een record in de `outcomes`-array van het antwoord; koppel de `poll_id` van dat record aan de `id` van de peiling.
+Een `closed_at`-waarde die niet null is, duidt op een gesloten peiling, en een `opened_at`-waarde die null is, duidt op een ongeopende peiling (ingepland als `opening_at` is ingesteld, anders een concept). Als een peiling een conclusie heeft, verwijst de `current_outcome_id` naar een record in de `outcomes`-array van het antwoord; koppel de `poll_id` van dat record aan de `id` van de peiling.
 
 Voor een afzonderlijke discussie kun je ook [de items in de thread lezen](#read-thread) met `GET /api/user0/threads/:topic_id/items`. Dit geeft de peilingen en conclusies van de thread terug, samen met de overige items. Haal elke pagina op om de volledige thread te verkrijgen.
 
@@ -939,6 +941,7 @@ Bewerk een peiling als de gebruiker van de API-sleutel. Dezelfde rechten gelden 
 | `poll_options_attributes` | Alternatief voor `options`. Werk gedetailleerde optieobjecten bij op basis van `id`, voeg objecten zonder `id` toe of verwijder een optie met `id` en `_destroy: true`. Weggelaten opties blijven ongewijzigd |
 | `reason_prompt` | Bijgewerkte gemeenschappelijke vraag naar de reden voor peilingtypen zonder vragen per optie |
 | `stance_reason_required` | Bijgewerkte vereiste voor de reden; dezelfde waarden gelden als bij het aanmaken van een peiling |
+| `opening_at` | ISO 8601-string of null. Stel in op het huidige tijdstip of een tijdstip in het verleden (met ten minste één kiezer en een `closing_at` in de toekomst) om het stemmen direct te openen, of op een tijdstip in de toekomst om het openen in te plannen |
 | `closing_at` | ISO 8601-string of null |
 | `recipient_audience` | `group` of null. Bij `group` ontvangt de hele groep een melding |
 | `recipient_user_ids` | Array van gebruikers-ID's van personen die een melding of uitnodiging moeten ontvangen |

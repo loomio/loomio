@@ -1,39 +1,37 @@
 ---
 sections:
-  introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: b17a019d31f661d9
-  choose-an-audience: 1e834ad50b699686
-  check-your-recipients: a3c7d47cd2674aed
-  invite-guests-or-experts: 8cad53202bef398e
-  send-the-invitations: cba897c1771abe8c
-  engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 17ff9099cc6d4e17
-  remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: 8cd3732f96027e4d
-  view-notification-history: 72cd5a6688cb36d2
-  close-early: e09d92a63b72c516
-  reopen: f80ab5f17351d679
+  introduction: f7d810a69d1f052c
+  invite-people-to-vote-in-a-poll: c559307ed1c2b261
+  choose-an-audience: 85a3ee35d89be524
+  check-your-recipients: 56d5d0f926eaec03
+  invite-guests-or-experts: f494b173ae42aad1
+  remove-people-from-the-poll: d38ccacc0fb87c04
+  remind-people-to-vote: 29d631b9a1237703
+  view-notification-history: 60811e3a8660b052
+  new-members-setting: 26e335af35ddf358
+  manage-voters-after-saving: 13bc32feee4ee9a8
+  adding-voters-before-vs-after-opening: 3d0ee99cd271ccae
+  remind: 2bec876826565be6
 generated:
-  introduction: d1f6c18a8b77fc29
-  invite-people-to-vote-in-a-poll: ad4452ac20491db5
-  choose-an-audience: 021e90958755a532
-  check-your-recipients: bc23379b6ec7b052
-  invite-guests-or-experts: ba513a0b19afa678
-  send-the-invitations: cd9873cf07f79e0f
-  engage-people-while-a-poll-is-running: '09e85d2bec7f584e'
-  add-voters-to-the-poll: 2e6b0ae9692fa0be
-  remove-people-from-the-poll: 2be821aa1491c3dc
-  remind-people-to-vote: 3c7b386e8f153e5c
-  view-notification-history: 59632041fb3c00a4
-  close-early: 6b41475db3872327
-  reopen: bc43474b31cf3b58
+  introduction: 223fe6045bc2f352
+  invite-people-to-vote-in-a-poll: 598d7ea57591d246
+  choose-an-audience: 42bb41f65892148a
+  check-your-recipients: 5c53fcf3671d872b
+  invite-guests-or-experts: eb81428c87d1b3c4
+  remove-people-from-the-poll: 623e9e6f94d5abdb
+  remind-people-to-vote: 496909e3b98882b6
+  view-notification-history: 41d0922f913f6141
+  new-members-setting: 7ac163b183a49737
+  manage-voters-after-saving: e55b71cb9d6e3746
+  adding-voters-before-vs-after-opening: 6606085ef50efcd4
+  remind: e73c2a47fa077f10
 title: Tvarkyti balsuotojus
 title_source: 10858faa0464257e
 title_generated: 74d18285729b2a27
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -41,16 +39,17 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 
 # Tvarkyti balsuotojus
 
-Naudok **Tvarkyti balsuotojus**, kad suteiktum žmonėms balsą ir pakviestum juos dalyvauti pasiūlyme arba apklausoje.
+Kuriant pasiūlymą arba apklausą, 2 žingsnyje (**Balsuotojai**) pasirink, kas gali balsuoti, o vėliau bet kada vėl atidaryk **Tvarkyti balsuotojus** apklausoje, kad peržiūrėtum balsuotojus, pridėtum ar pašalintum žmones arba pakoreguotum balsų svorius.
 
 <!-- translation-section: invite-people-to-vote-in-a-poll -->
 
+<a id="invite-people-to-vote"></a>
 <a id="invite-people-to-vote-in-a-poll"></a>
 <a id="add-voters-to-the-poll"></a>
 
-## Pakviesk žmones balsuoti
+## Pasirink balsuotojus
 
-Pradėjus arba suplanavus apklausą, langas **Tvarkyti balsuotojus** atsidaro automatiškai, iš anksto užpildytas numatytąja šablono balsuotojų auditorija – tavo grupe (arba gija), jos [delegatais](/en/user_manual/groups/delegated_voters) arba paliktas tuščias, kad galėtum pasirinkti konkrečius žmones. Uždarius langą nepridėjus balsuotojų, apklausoje rodomas raginimas vėl atidaryti **Tvarkyti balsuotojus** ir suteikti balsus. Jį taip pat gali bet kada atidaryti apklausoje pasirinkus **Tvarkyti balsuotojus**.
+Kuriant apklausą, 2 žingsnis (**Balsuotojai**) iš anksto užpildomas numatytąja šablono balsuotojų auditorija – tavo grupe (arba gija), jos [delegatais](/en/user_manual/groups/delegated_voters) arba paliekamas tuščias, kad galėtum pasirinkti konkrečius žmones. Nieko neišsaugoma ir nesiunčiama iki 3 žingsnio (**Atidarymas ir uždarymas**).
 
 <!-- translation-section: choose-an-audience -->
 
@@ -70,15 +69,15 @@ Pasirink tuščią lauką **Rasti arba pakviesti balsuotojus**, kad pamatytum pa
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Pasirink auditoriją, kad pakviestum tuos žmones kartu. Pavyzdžiui, pasirinkus **All Hands Sailing Club**, įtraukiami visi tos grupės nariai. Taip pat gali pasirinkti prijungtą pokalbių kambarį ir paskelbti kvietimą ten — paskelbus pokalbių kambaryje, jo nariai nepridedami kaip balsuotojai.
+Pasirink auditoriją, kad įtrauktum tuos žmones kartu. Pavyzdžiui, pasirinkus **All Hands Sailing Club**, įtraukiami visi tos grupės nariai. Taip pat gali pasirinkti prijungtą pokalbių kambarį ir paskelbti kvietimą ten – paskelbus pokalbių kambaryje, jo nariai nepridedami kaip balsuotojai.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Patikrink, kas įtraukta
 
-Pasirinkus auditoriją, lauke rodomas jos pavadinimas ir kiek žmonių įtraukta. Prieš siunčiant kvietimą, patikrink šį skaičių.
+Pasirinkus auditoriją, lauke rodomas jos pavadinimas ir kiek žmonių bus įtraukta. Prieš tęsiant patikrink šį skaičių.
 
-Pasirink auditorijos pavadinimą, kad išskleistum ją į atskirus žmones. Tada gali pasirinkti **×** šalia žmogaus, kad neįtrauktum jo į šį kvietimą. Tai nepašalina jo iš grupės.
+Pasirink auditorijos pavadinimą, kad išskleistum ją į atskirus žmones. Tada gali pasirinkti **×** šalia žmogaus, kad neįtrauktum jo į šią apklausą. Tai nepašalina jo iš grupės.
 
 ![Grupės auditorija išskleista į konkrečius žmones, šalia kiekvieno rodomas pašalinimo mygtukas](proposal_invite_expand.png)
 
@@ -88,49 +87,58 @@ Pasirink auditorijos pavadinimą, kad išskleistum ją į atskirus žmones. Tada
 
 ### Pridėk žmones pagal vardą arba el. paštą
 
-Taip pat gali įvesti žmogaus vardą ir pasirinkti jį iš pasiūlymų arba įvesti el. pašto adresą, kad pakviestum naują žmogų. Į tą patį kvietimą gali pridėti kelis žmones.
+Taip pat gali įvesti žmogaus vardą ir pasirinkti jį iš pasiūlymų arba įvesti el. pašto adresą, kad pakviestum naują žmogų. Vienu metu gali pridėti kelis žmones.
 
 ![Kvietimas, adresuotas grupės nariui ir svečiui el. paštu, su paruošta siųsti žinute](proposal_invite_guest.png)
 
 Svečiai gauna prieigą prie šios apklausos. Jei apklausa yra gijoje, jie taip pat gali skaityti tą giją ir jos komentarus. Kvietimas neleidžia jiems komentuoti gijoje, balsuoti kitose jos apklausose ar matyti kitų grupės gijų.
 
-<!-- translation-section: send-the-invitations -->
+<!-- translation-section: new-members-setting -->
 
-### Išsiųsk kvietimus
+### Automatiniai balsai naujiems nariams
 
-Kai pasirinkta pati apklausos grupė (arba gija, jei tai tiesioginė gija), pagal numatytuosius nustatymus pažymėta parinktis **Suteikti balsus ir vėliau prie šios grupės prisijungusiems žmonėms** (arba **vėliau prie šios gijos**), todėl būsimi nariai automatiškai gaus balsą. Nuimk žymėjimą, kai nori fiksuoto balsuotojų sąrašo, pavyzdžiui, rinkimams su nustatyta galutine data. Kviečiant delegatus ar pavienius žmones, nauji grupės nariai automatiškai balso negauna.
+Kai pasirenkama pati apklausos grupė (arba gija tiesioginėje gijoje), parinktis **Suteikti balsus ir vėliau prie šios grupės prisijungusiems žmonėms** (arba **vėliau prie šios gijos**) pagal numatytuosius nustatymus būna pažymėta, todėl būsimi nariai automatiškai gauna balsą. Nuimk žymėjimą, kai nori fiksuoto balsuotojų sąrašo, pavyzdžiui, rinkimams su nustatyta galutine data. Kviečiant delegatus arba atskirus žmones, nauji grupės nariai automatiškai balso negauna.
 
-Pridėk žinutę, paaiškinančią, dėl ko prašai žmonių priimti sprendimą, tada pasirink **Pakviesti**. Palik pažymėtą **Siųsti pranešimus**, kad praneštum kviečiamiems žmonėms, arba nuimk žymėjimą, kad pridėtum balsuotojų nesiunčiant pranešimo – pavyzdžiui, kai prieš pranešant balsuotojams nori pakoreguoti [balsų svorius](/en/user_manual/polls/weighted_voting).
+Kuriant apklausą, pasirink **Toliau: Atidarymas ir uždarymas**, kad atidarytum balsavimą dabar, suplanuotum atidarymo laiką arba pasirinktum **Išsaugoti kaip juodraštį (atidaryti vėliau)** (pavyzdžiui, jei prieš atidarant balsavimą nori pakoreguoti pasirinktinius [balsų svorius](/en/user_manual/polls/weighted_voting)). Žr. [3 žingsnis: Atidarymas ir uždarymas](../settings/#open-and-close).
 
-Suplanuotai apklausai (įskaitant suplanuotą anoniminę apklausą) palik pažymėtą **Pranešti balsuotojams, kai prasidės balsavimas**, kad balsuotojams būtų automatiškai pranešta prasidėjus balsavimui, arba nuimk žymėjimą, kad balsavimas prasidėtų tyliai, tada pasirink **Pridėti balsuotojų**.
-
-<!-- translation-section: engage-people-while-a-poll-is-running -->
+<!-- translation-section: manage-voters-after-saving -->
 
 <a id="engage-people-while-a-poll-is-running"></a>
 
-## Pakvietus žmones
+## Tvarkyk balsuotojus išsaugotoje apklausoje
 
-<!-- translation-section: add-voters-to-the-poll -->
+Bet kurioje juodraštinėje, suplanuotoje ar atviroje apklausoje pasirink **Tvarkyti balsuotojus**, kad peržiūrėtum esamą balsuotojų sąrašą, pridėtum ar pašalintum balsuotojus arba pakoreguotum balsų svorius. Esami balsuotojai rodomi pradedant nuo paskutinių pridėtų žmonių; įvesk vardą lauke **Rasti arba pakviesti balsuotojus**, kad filtruotum sąrašą, arba naudok puslapiavimo valdiklius ilgesniems sąrašams naršyti.
 
-### Pridėk daugiau balsuotojų
+<!-- translation-section: adding-voters-before-vs-after-opening -->
 
-Gali bet kada vėl atidaryti **Tvarkyti balsuotojus** ir pridėti žmonių, įskaitant laiką prieš prasidedant suplanuotai apklausai. Kai įjungtas automatinis balsų suteikimas naujiems nariams, čia jį taip pat gali išjungti, o suplanuotoms apklausoms gali pakeisti, ar balsuotojams bus pranešta prasidėjus balsavimui. Lange taip pat rodomi esami balsuotojai, pirmiausia pateikiant naujausiai pridėtus žmones. Įvesk vardą, kad ką nors rastum, arba naudok puslapiavimo valdiklius, kad peržiūrėtum ilgesnį sąrašą.
+### Balsuotojų pridėjimas prieš atidarant balsavimą ir jam vykstant
+
+- **Prieš atidarant balsavimą (juodraštis arba suplanuota):** Pridedant žmones skiltyje **Tvarkyti balsuotojus**, jie pridedami tyliai, nesiunčiant pranešimų (**Pridėti balsuotojų**). Kai norėsi pranešti balsuotojams ir pradėti balsavimą, apklausoje naudok **Atidaryti balsavimą** arba **Atidarymas ir uždarymas**.
+- **Vykstant balsavimui:** Pasirink žmones arba auditorijas, pridėk neprivalomą žinutę, paaiškinančią, dėl ko sprendžiama, ir pasirink **Pakviesti**. Palik pažymėtą **Siųsti pranešimus**, kad praneštum kviečiamiems žmonėms, arba nuimk žymėjimą, kad pridėtum juos be pranešimo.
+
+Kai įjungtas automatinis balsavimas naujiems nariams, gijos administratoriai jį taip pat gali išjungti skiltyje **Tvarkyti balsuotojus**.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
-### Pašalink žmones iš apklausos
+### Pašalink balsuotojus ir redaguok balsų svorius
 
 Pasirink šiukšliadėžės mygtuką šalia žmogaus ir patvirtink **Pašalinti balsuotoją**, kad atimtum jo balsą šioje apklausoje. Pavyzdžiui, valdybos balsavimą kuriantis asmuo gali pašalinti save, jei neturi teisės balsuoti.
 
 ![Langas „Tvarkyti balsuotojus“, rodantis esamus balsuotojus su paryškintu balsuotojo šiukšliadėžės mygtuku](proposal_invite_remove.png)
 
-Žmonių negalima pašalinti iš anoniminės apklausos. Apklausose su [balsų svoriais](/en/user_manual/polls/weighted_voting) gijos administratoriai čia taip pat gali peržiūrėti ir redaguoti svorius.
+Prasidėjus balsavimui, balsuotojų negalima pašalinti iš anoniminės apklausos.
+
+Apklausose su [svertiniu balsavimu](/en/user_manual/polls/weighted_voting) gijos administratoriai gali pasirinkti svorį šalia bet kurio balsuotojo vardo, kad jį redaguotų, arba pasirinkti **Nustatyti visus balsų svorius**, kad atstatytų visų svorius. Anoniminėse svertinio balsavimo apklausose balsų svorius galima redaguoti tik prieš atidarant balsavimą.
 
 <!-- translation-section: remind-people-to-vote -->
 
+## Primink balsuotojams ir patikrink istoriją
+
+<!-- translation-section: remind -->
+
 ### Primink žmonėms balsuoti
 
-Apklausoje pasirink **Priminti**, pasirink gavėjus (pavyzdžiui, **Nebalsavę žmonės**), pridėk žinutę ir pasirink **Priminti**, kad išsiųstum.
+Atviroje apklausoje pasirink **Priminti**, pasirink gavėjus (pavyzdžiui, **Nebalsavę žmonės**), pridėk žinutę ir pasirink **Priminti**, kad išsiųstum.
 
 Jei nori priminti balsuotojams keliose atvirose apklausose vienu metu, atidaryk skirtuką **Apklausos**, pasirink norimų įtraukti apklausų piktogramas ir pasirink **Priminti**. Gali priminti nebalsavusiems žmonėms arba visiems pakviestiems balsuoti; jei bent viena pasirinkta apklausa yra anoniminė, priminimus galima siųsti tik visiems pakviestiems balsuoti.
 
@@ -144,14 +152,7 @@ Atidaryk apklausos trijų taškų meniu (**⋯**) ir pasirink **Pranešimų isto
 
 ![Pranešimų istorija, rodanti apklausos kvietimo gavėjus](../settings/proposal_notification_history.png)
 
-<!-- translation-section: close-early -->
+<a id="close-early"></a>
+<a id="reopen"></a>
 
-### Uždaryk anksčiau
-
-Pasirink **Uždaryti anksčiau**, kai visi jau balsavo arba apklausai nebereikia likti atvirai.
-
-<!-- translation-section: reopen -->
-
-### Vėl atidaryti
-
-Uždarytoje apklausoje pasirink **Vėl atidaryti** ir nustatyk naują pabaigos datą bei laiką. Apklausų, kuriose rezultatai slepiami iki balsavimo pabaigos, įskaitant anonimines apklausas, negalima vėl atidaryti; jų pabaigos laiką gali pratęsti, kol jos dar atidarytos.
+Kaip atidaryti, perkelti laiką, uždaryti anksčiau arba vėl atidaryti apklausą, žr. [Apklausos tvarkymas](../settings/#open-reschedule-close-or-reopen).

@@ -207,6 +207,7 @@ es:
       templates_cannot_close: Las plantillas no se pueden cerrar
       poll_options_dont_match: Un error en Loomio impidió que se guardara tu voto. Estamos trabajando para solucionarlo. Recarga la página e inténtalo de nuevo.
       opening_at_before_closing_at: La fecha de apertura debe ser anterior a la fecha de cierre.
+      must_have_voters: Debe haber al menos un votante antes de abrir
     export:
       title: Título
       author: Autor

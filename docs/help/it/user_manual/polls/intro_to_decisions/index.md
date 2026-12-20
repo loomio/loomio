@@ -1,10 +1,10 @@
 ---
 title: Proposte e votazioni
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
@@ -15,10 +15,10 @@ sections:
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 899d1f51d9c170a2
@@ -30,10 +30,10 @@ generated:
   in-a-discussion: 7961f651393cc660
   without-a-discussion: 991b0454eebd9da7
   what-happens-next: 22a9d90c47fc7fc0
-  1-create-it: fdd3b95f0a68156d
-  2-voting-opens: 734ebbdb269aec2b
-  3-people-vote: '068243d7a26108ad'
-  4-it-closes: 59d73b5f4fe50fd7
+  1-create-it: d733fa5da103f817
+  2-voting-opens: 050340c9e70e3b40
+  3-people-vote: 5978e80e5c48e47c
+  4-it-closes: 3870350b9f05cc85
   5-share-an-outcome: c4062ab639fcd61d
 title_source: d45b4ba3cb7a27cb
 title_generated: e427868b8757c27c
@@ -126,31 +126,33 @@ Una proposta o un sondaggio attraversa queste fasi.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Crea la proposta o il sondaggio
+### 1. Configura il sondaggio
 
-Assegna un titolo e aggiungi i dettagli, controlla le opzioni e le impostazioni e imposta un orario di chiusura. Poi scegli quando si apre la votazione:
+La creazione di un sondaggio prevede tre passaggi:
 
-- **Le votazioni si aprono immediatamente** apre la votazione appena avvii la proposta o il sondaggio.
-- Una **Data di apertura** ne programma l'apertura. Le persone possono vedere la proposta o il sondaggio prima di quella data, ma non possono votare fino all'apertura.
-- Se non scegli nessuna delle due possibilità, la proposta o il sondaggio viene salvato come bozza.
+1. **Dettagli:** Inserisci un titolo e i dettagli, rivedi le opzioni di voto e configura impostazioni come il voto anonimo, il voto ponderato, il quorum, i promemoria, la visibilità dei risultati e i motivi del voto.
+2. **Elettori:** Rivedi o modifica chi riceverà un voto.
+3. **Apertura e chiusura:** Scegli **Apri la votazione ora** (inviando facoltativamente delle notifiche con un messaggio), **Programma l'orario di apertura** oppure **Salva come bozza (apri più tardi)** e conferma l'orario di chiusura.
+
+Nulla viene salvato o inviato finché non completi il passaggio 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Si apre la votazione
+### 2. Prima dell'apertura della votazione (bozza o programmata)
 
-Quando si apre la votazione, Loomio avvisa le persone che hai invitato. Consulta [Gestisci gli elettori](../manage_voters/).
+Se salvi un sondaggio come bozza o lo programmi per dopo, le persone che possono leggere la conversazione possono vederlo, ma non possono ancora votare. Prima che la votazione si apra, puoi collaborare sui dettagli, modificare impostazioni come il voto anonimo e aggiungere o rimuovere elettori o regolare i pesi di voto in [Gestisci gli elettori](../manage_voters/). Seleziona **Apri la votazione** o **Apertura e chiusura** quando è tutto pronto per iniziare.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Le persone votano
 
-Mentre il sondaggio è aperto, le persone possono votare, aggiungere un motivo per il proprio voto e modificarlo. I risultati si aggiornano man mano che le persone votano, a meno che non siano nascosti fino alla chiusura. Per impostazione predefinita, le persone che non hanno votato ricevono un promemoria 24 ore prima della chiusura.
+Mentre la votazione è aperta, le persone possono votare, aggiungere un motivo per il proprio voto e modificarlo (a meno che il sondaggio non sia anonimo). I risultati si aggiornano man mano che le persone votano, a meno che non siano nascosti fino alla chiusura. Per impostazione predefinita, le persone che non hanno votato ricevono un promemoria 24 ore prima della chiusura. Gli amministratori della conversazione possono comunque invitare altri elettori o modificare l'orario di chiusura mentre la votazione è aperta.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Si chiude
 
-Il sondaggio si chiude automaticamente all'orario di chiusura, oppure un amministratore della conversazione può chiuderlo in anticipo. Dopo la chiusura, un amministratore della conversazione può riaprirlo con un nuovo orario di chiusura. I sondaggi che nascondono i risultati fino alla chiusura delle votazioni, compresi i sondaggi anonimi, non possono essere riaperti; puoi posticiparne l'orario di chiusura mentre sono ancora aperti.
+Il sondaggio si chiude automaticamente all'orario di chiusura, oppure un amministratore della conversazione può selezionare **Chiudi in anticipo**. Dopo la chiusura, un amministratore della conversazione può selezionare **Riapri** con un nuovo orario di chiusura. I sondaggi che nascondono i risultati fino alla chiusura della votazione, compresi i sondaggi anonimi, non possono essere riaperti; puoi posticiparne l'orario di chiusura mentre sono ancora aperti.
 
 <!-- translation-section: 5-share-an-outcome -->
 

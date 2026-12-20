@@ -1239,6 +1239,8 @@ nb:
       added_none: Ingen blir lagt til.
       group_title: "%{name} (%{count} personer)"
       click_group_to_see_individuals: Klikk på gruppen for å se enkeltpersoner
+      added_without_notification: "%{count} personer blir lagt til uten varsel."
+      added_without_notification_singular: 1 person blir lagt til uten varsel.
     members_list:
       title: Delt med
       last_notified: Varslet
@@ -2489,9 +2491,7 @@ nb:
     icon: Ikon
     meaning: Betydning
     please_select_an_icon: Velg et ikon
-    meaning_hint: En setning eller to om hva det betyr å velge dette alternativet. Valgfritt
     prompt: Spørsmål om begrunnelse
-    prompt_hint: Et spørsmål som får velgere til å dele begrunnelsen sin eller revurdere standpunktet sitt. Valgfritt
     of: av
     at_least: Minst
     no_more_than: Høyst
@@ -2525,10 +2525,6 @@ nb:
     less_than: Mindre enn
     must_be_less_than_100: Må være mindre enn 100%
     must_be_greater_than_0: Må være større enn 0%
-    exclude_from_votes_cast: Utelat fra avgitte stemmer
-    exclude_from_votes_cast_hint: Teller fortsatt mot kvorum, men utelates fra '% av avgitte stemmer'
-    exclude_from_vote_weight_cast_hint: Teller fortsatt mot kvorum, men utelates fra '% av avgitt stemmevekt'
-    excluded_from_votes_cast: Utelatt fra avgitte stemmer
     requirement_excluding: "%{requirement} (uten %{excluded})"
     name_gt_eligible_vote_weight: "%{name} trenger mer enn %{percent}% av stemmeberettiget stemmevekt"
     name_lt_eligible_vote_weight: "%{name} må få mindre enn %{percent}% av stemmeberettiget stemmevekt"
@@ -2542,6 +2538,11 @@ nb:
     name_gt_voter_percent: "%{name} trenger mer enn %{percent}% av stemmeberettigede velgere"
     name_lt_score_percent: "%{name} må få mindre enn %{percent}% av avgitte stemmer"
     name_lt_voter_percent: "%{name} må få mindre enn %{percent}% av stemmeberettigede velgere"
+    meaning_hint: Valgfri setning eller to som forklarer hva dette alternativet betyr
+    prompt_hint: Valgfri ledetekst som vises til velgere når de begrunner stemmen sin
+    exclude_from_votes_cast: Tell kun mot kvorum
+    exclude_from_votes_cast_hint: Vanner ikke ut prosentandelene for andre alternativer
+    excluded_from_votes_cast: Telles kun mot kvorum
   poll_common:
     weighted_votes: Vektede stemmer
     weighted_points: Vektede poeng
@@ -2793,6 +2794,7 @@ nb:
     for_this_proposal_to_pass: 'For at dette forslaget skal vedtas:'
     for_this_poll_type_to_be_valid: 'For at denne %{poll_type} skal være gyldig:'
     no_voters_yet: Ingen velgere er lagt til i denne %{poll_type} ennå.
+    voting_not_open_yet: Avstemningen har ikke åpnet ennå
   poll_common_collapsed:
     by_who: av %{name}
   poll_common_calendar_invite:
@@ -2880,11 +2882,8 @@ nb:
     closing_hour: Sluttid
     invalid_date: Ugyldig dato
   poll_common_opening_at_field:
-    voting_opens_immediately: Stemmegivningen åpner straks
     opening_date: Startdato
     opening_hour: Starttid
-    scheduled_hint: Avstemningen er synlig, men du kan ikke stemme før starttiden.
-    draft_hint: Avstemningen lagres som et utkast. Angi en startdato eller kryss av for "Stemmegivningen åpner straks" når du er klar til å starte stemmegivningen.
   poll_card:
     poll_type_by_name: "%{poll_type} av %{name}"
     started_by: Startet av %{name}
@@ -2954,7 +2953,6 @@ nb:
     remove_voter_and_any_vote_confirmation: Fjerne %{name} fra denne avstemningen? Dette fjerner også eventuell stemme fra personen.
     voter_page_count: "%{first}–%{last} av %{total}"
     weighted_voting: Vektet avstemning
-    weighted_voting_is_not_available_with_anonymous_voting: Vektet avstemning er ikke tilgjengelig ved anonym avstemning
     give_voters_different_vote_weights: Gi velgere ulik stemmevekt. Resultatet viser både uvektede og vektede totaler.
     use_weighted_voting: Bruk vektet avstemning
     weighted_voting_off_warning: Hvis du slår av vektet avstemning, settes alle stemmevekter til 1. Alle stemmevekter du har endret for denne avstemningen, går tapt.
@@ -2986,8 +2984,6 @@ nb:
     quorum_tip_vote_share_requirement: 'Tips: Du kan også angi hvor stor enighet som kreves for at et forslag skal vedtas. Rediger et alternativ for å angi kravet til stemmeandel'
     deadline: Frist
     how_much_time_to_vote: Hvor lang tid vil du gi folk til å stemme?
-    voting_duration: Varighet
-    voting_duration_hint: Når åpner avstemningen, og når lukkes den?
     notify_everyone_when_poll_starts: Varsle alle når %{poll_type} starter
     option_has_votes_confirm_delete: Noen har stemt på dette alternativet. Er du sikker på at du vil slette det?
     example_title: Eksempeltittel
@@ -2997,7 +2993,6 @@ nb:
     advanced_settings: Avanserte innstillinger
     show_advanced_settings: Vis avanserte innstillinger
     hide_advanced_settings: Skjul avanserte innstillinger
-    more_settings: Flere innstillinger
     choose_at_least: Velg minst
     choose_at_most: Velg høyst
     please_review_the_form: Se over skjemaet
@@ -3069,9 +3064,6 @@ nb:
     stance_reason_disabled: Deaktivert
     stance_reason_is_required: Gi en begrunnelse for stemmen din
     limit_reason_length: Begrens begrunnelsen til maks 500 tegn
-    save_poll: Lagre avstemning
-    start_poll_type: Start %{poll_type}
-    create_poll_type: Opprett %{poll_type}
     share_poll_type: Del %{poll_type}
     who_may_vote: Hvem kan stemme i denne avstemningen (%{poll_type})?
     update: Oppdater
@@ -3083,7 +3075,6 @@ nb:
     notify_voters_when_voting_opens: Varsle velgerne når avstemningen åpner
     voters_notified_when_opens: Velgerne får varsel når avstemningen åpner
     poll_type_created: "%{poll_type} opprettet"
-    poll_type_started: "%{poll_type} startet"
     poll_type_updated: "%{poll_type} oppdatert"
     reason_prompt: Spørsmål til begrunnelsen
     each_option_has_own_reason_prompt: Hvert alternativ har sitt eget spørsmål til begrunnelsen. Rediger et alternativ for å se eller endre spørsmålet.
@@ -3110,6 +3101,31 @@ nb:
     new_group_members_receive_votes: Nye gruppemedlemmer får automatisk en stemme
     new_thread_members_receive_votes: Nye medlemmer i tråden får automatisk en stemme
     no_delegates_in_group_hint: Denne malen bruker delegater som standard, men ingen medlemmer i denne gruppen er merket som delegater ennå.
+    anonymous_weighted_voting_note: Ved anonym avstemning viser resultatet kun vektede totaler, og stemmevekter låses når avstemningen åpner. Unike eller store vekter kan likevel avsløre hvordan enkelte har stemt.
+    wizard_steps_label: Trinn for oppsett av avstemning
+    wizard_step_details: Detaljer
+    wizard_step_voters: Velgere
+    wizard_step_open_and_close: Åpne og lukke
+    next_voters: 'Neste: Velgere'
+    next_open_and_close: 'Neste: Åpne og lukke'
+    open_and_close: Åpne og lukke
+    change_closing_time: Endre lukketidspunkt
+    when_does_voting_open: Når åpner avstemningen?
+    when_does_voting_close: Når lukker avstemningen?
+    voting_opened_at: Avstemningen åpnet %{time}
+    open_voting: Åpne avstemning
+    open_voting_now: Åpne avstemning nå
+    schedule_opening_time: Planlegg åpningstidspunkt
+    schedule_voting: Planlegg avstemning
+    save_as_draft_open_later: Lagre som utkast (åpne senere)
+    save_draft: Lagre utkast
+    poll_saved_as_draft: Lagret som utkast
+    save_as_draft_hint: Avstemningen lagres uåpnet uten å varsle noen. Du kan redigere detaljer, justere stemmevekter og åpne avstemningen når du er klar.
+    custom_weights_draft_hint: For å angi egendefinerte stemmevekter før avstemningen åpner, velg Lagre som utkast i neste trinn.
+    direct_poll_self_voter_hint: Du legges automatisk til som velger. Legg til andre du vil invitere med navn eller e-post.
+    add_voters_before_opening: Legg til minst én velger før du åpner avstemningen
+    voting_opened: Avstemningen åpnet
+    voting_scheduled: Avstemningen planlagt
   poll_proposal_form:
     start_header: Start forslag
     edit_header: Rediger forslag
@@ -3177,7 +3193,6 @@ nb:
   poll_meeting_time_field:
     add_time_slot: Legg til tidspunkt
     new_time_slot: Nytt tidspunkt
-    closing_hour: Sluttid
   poll_proposal_vote_form:
     default_reason_placeholder: Forklar begrunnelsen din
     abstain_reason_placeholder: Fortell hvorfor du avstår fra denne beslutningen

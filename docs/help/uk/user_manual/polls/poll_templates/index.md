@@ -1,10 +1,10 @@
 ---
 title: Шаблони опитувань
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: 4837bd4fc536336f
   example-title-details-and-tags: d620184d97462f19
   response-options: '008479b7bb1b464d'
-  duration-and-settings: 58fc7fd84051c224
+  duration-and-settings: 13bf8ae2508bdda7
   manage-the-template-list: d730528018048ca1
   save-a-poll-as-a-template: 20bf881b9e8e11de
   start-a-new-template: fbb94744aa13f61a
@@ -132,7 +132,7 @@ title_generated: 63dfb2c360af57d6
 
 Установіть типову тривалість, яка підходить для більшості випадків використання шаблону. Автор може змінити час закриття окремого голосування.
 
-Використовуйте параметр **Хто може голосувати?**, щоб вибрати аудиторію, яка буде попередньо обрана в розділі [Керування виборцями](../manage_voters/), коли хтось розпочинає голосування за цим шаблоном: **Усі в групі**, **Делегати** або **Лише вибрані особи**.
+Використовуйте параметр **Хто може голосувати?**, щоб вибрати аудиторію, яка буде попередньо обрана на кроці 2 (**Виборці**), коли хтось розпочинає голосування за цим шаблоном: **Усі в групі**, **Делегати** або **Лише вибрані особи**. Див. [Керування виборцями](../manage_voters/).
 
 Інші типові налаштування визначають видимість результатів, анонімне голосування, [зважене голосування](../weighted_voting/), вимоги щодо зазначення причини голосу, нагадування, [кворум](../quorum/), [вимоги до частки голосів](../vote_share_requirements/) та особливості роботи конкретного методу. Докладніше читайте в розділі [Налаштування пропозицій та опитувань](../settings/).
 

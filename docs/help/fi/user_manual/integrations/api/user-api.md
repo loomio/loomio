@@ -1,10 +1,10 @@
 ---
 title: Käyttäjän API
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: b946bef967de910b
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: c12202e5c1a66067
   example-11: 2019a9feb8ff2fd9
   create-poll: 829b0e5fb9feed1f
-  params-9: aadc4a98a1bc3390
-  example-12: 1b6548c1968d0597
+  params-9: ad67c4a7c6a9af56
+  example-12: 77dbd3d8e8276c6a
   show-poll: 4d572c3f54c99239
   example-13: a983068cc0f86562
-  list-polls: a7e2a344991b5dd2
+  list-polls: 742f82123e75c53b
   params-10: 5e7c92669349a80e
   example-14: b12d281344b3d767
   edit-poll: d99856e72f782e4d
-  params-11: 2747b20e45a53e6b
+  params-11: d861ddb38a7f6964
   example-15: 89aff130e29cb599
   soft-delete-poll: 15043f4defe0f5ee
   example-16: ea4d82230113ad3f
@@ -154,8 +154,8 @@ generated:
   polls: 59769ed0da6b0cfb
   threads: 83a528e0bbcae4a6
   request-bodies: d9e08bef27b6bda7
-  poll-many-options: 2396cc2edc5fa78a
-  poll-detailed-options: c37eb76df08b4562
+  poll-many-options: 803e56ea57bd8d0a
+  poll-detailed-options: d636f3c8675b93a8
   edit-poll-detailed-options: b94d1a4c927bf6fd
 title_source: c23fb6526b722360
 title_generated: 5b15ba096ff57860
@@ -730,7 +730,8 @@ Luo kysely API-avaimen käyttäjänä.
 | `poll_options_attributes` | Vaihtoehto kentälle `options`: taulukko vaihtoehto-objekteista, joilla on nimet, merkitykset, kehotteet, kuvakkeet ja järjestys. Katso [Luo kysely, jonka vaihtoehdoilla on yksityiskohtaiset tiedot](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Merkkijono, valinnainen. Äänen perustelun yhteinen kehote kyselytyypeille, joilla ei ole vaihtoehtokohtaisia kehotteita, kuten `poll`, `score` ja `ranked_choice` |
 | `stance_reason_required` | Merkkijono, oletus `optional`. Arvot: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Kaksi viimeistä koskevat kuvakkeita `disagree` ja `block`. Anonyymeissä kyselyissä äänten perustelut ovat pois käytöstä |
-| `closing_at` | ISO 8601 -muotoinen merkkijono tai null, oletus null. Esimerkki: `2026-09-01T12:00:00Z`. Jos arvo on null, äänestäminen on pois käytöstä ja kysely katsotaan keskeneräiseksi |
+| `opening_at` | ISO 8601 -muotoinen merkkijono tai null, oletus null. Esimerkki: `2026-08-25T12:00:00Z`. Jos arvo on null, äänestäminen pysyy suljettuna luonnoksena. Aseta nykyiseksi tai menneeksi ajankohdaksi (tulevaisuuteen ajoittuvan `closing_at`-arvon kanssa), jos haluat avata äänestämisen heti, tai tulevaisuuden ajankohdaksi, jos haluat ajastaa avaamisen |
+| `closing_at` | ISO 8601 -muotoinen merkkijono tai null, oletus null. Esimerkki: `2026-09-01T12:00:00Z`. Arvon on oltava tulevaisuudessa, jotta äänestäminen voi avautua |
 | `specified_voters_only` | Totuusarvo, valinnainen, oletus false. Jos arvo on true, vain määritetyt henkilöt voivat äänestää. Jos arvo on false, kaikki ryhmän jäsenet kutsutaan äänestämään |
 | `hide_results` | Merkkijono, valinnainen, oletus `off`. Arvot: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Totuusarvo, oletus false. Näytä vaihtoehdot äänestäjille satunnaisessa järjestyksessä |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Luo kyselyluonnos, jossa on useita vaihtoehtoja
 
-Lähetä kaikkien vaihtoehtojen nimet `options`-taulukossa. Jos jätät kentän `closing_at` pois, luodaan keskeneräinen kysely, jossa äänestäminen on pois käytöstä. Tämä ei piilota kyselyä henkilöiltä, jotka voivat lukea sen ketjun. Lisää tulevaisuuteen ajoittuva `closing_at`, kun olet valmis avaamaan äänestämisen.
+Lähetä kaikkien vaihtoehtojen nimet `options`-taulukossa. Jos jätät kentän `opening_at` (tai `closing_at`) pois, luodaan avaamaton kyselyluonnos, jossa äänestäminen on pois käytöstä. Tämä ei piilota kyselyä henkilöiltä, jotka voivat lukea sen ketjun. Aseta `opening_at` ja tulevaisuuteen ajoittuva `closing_at`, kun olet valmis avaamaan äänestämisen.
 
 Lisää kaikkien vaihtoehtojesi nimet taulukkoon:
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Näistä esimerkeistä puuttuu `closing_at`, joten äänestäminen pysyy pois käytöstä, kunnes tulevaisuuteen ajoittuva sulkemispäivä on asetettu.
+Näistä esimerkeistä puuttuvat `opening_at` ja `closing_at`, joten äänestäminen pysyy pois käytöstä, kunnes ne on asetettu.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ Listaa ryhmän kyselyt, jotka näkyvät API-avaimen käyttäjälle, mukaan lukie
 
 Voit näyttää päätöksen tilan keskustelujen yhteydessä hakemalla saman ryhmän keskustelut ja kyselyt (käytä kyselyille parametria `status=all`) sekä yhdistämällä ne `topic_id`-arvojen perusteella. Hae kaikki sivut parametreilla `limit` ja `offset`. Keskustelussa voi olla useita kyselyjä, joten valitse, minkä kyselyn perusteella näytettävä tila määräytyy, esimerkiksi viimeksi luodun kyselyn.
 
-Jos `closed_at` ei ole null, kysely on suljettu. Jos `closing_at` on null, kysely on luonnos. Kun kyselyllä on johtopäätös, sen `current_outcome_id` yksilöi tietueen vastauksen `outcomes`-taulukossa. Yhdistä kyseisen tietueen `poll_id` kyselyn `id`-arvoon.
+Jos `closed_at` ei ole null, kysely on suljettu. Jos `opened_at` on null, kysely on avaamaton (ajastettu, jos `opening_at` on asetettu, muuten luonnos). Kun kyselyllä on johtopäätös, sen `current_outcome_id` yksilöi tietueen vastauksen `outcomes`-taulukossa. Yhdistä kyseisen tietueen `poll_id` kyselyn `id`-arvoon.
 
 Voit myös [lukea yksittäisen keskustelun ketjun kohteet](#read-thread) pyynnöllä `GET /api/user0/threads/:topic_id/items`. Tämä palauttaa ketjun kyselyt ja johtopäätökset sen muiden kohteiden ohella. Hae kaikki sivut, jotta saat koko ketjun mukaan.
 
@@ -939,6 +941,7 @@ Muokkaa kyselyä API-avaimen käyttäjänä. Samat käyttöoikeudet pätevät ku
 | `poll_options_attributes` | Vaihtoehto kentälle `options`. Päivitä yksityiskohtaisia vaihtoehto-objekteja tunnisteen `id` perusteella, lisää objekteja ilman tunnistetta `id` tai poista vaihtoehto antamalla `id` ja `_destroy: true`. Pois jätetyt vaihtoehdot pysyvät ennallaan |
 | `reason_prompt` | Päivitetty yhteinen perustelukehote kyselytyypeille, joilla ei ole vaihtoehtokohtaisia kehotteita |
 | `stance_reason_required` | Päivitetty perusteluvaatimus; samat arvot pätevät kuin kyselyä luotaessa |
+| `opening_at` | ISO 8601 -muotoinen merkkijono tai null. Aseta nykyiseksi tai menneeksi ajankohdaksi (kun äänestäjiä on vähintään yksi ja `closing_at` on tulevaisuudessa), jos haluat avata äänestämisen heti, tai tulevaisuuden ajankohdaksi, jos haluat ajastaa avaamisen |
 | `closing_at` | ISO 8601 -muotoinen merkkijono tai null |
 | `recipient_audience` | `group` tai null. Jos arvo on `group`, koko ryhmälle lähetetään ilmoitus |
 | `recipient_user_ids` | Taulukko niiden käyttäjien tunnisteista, joille lähetetään ilmoitus tai kutsu |

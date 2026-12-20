@@ -1,18 +1,18 @@
 ---
 title: Ананімнае галасаванне
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 758f189556206d83
-  how-anonymous-voting-protects-voters: eeaf543dbc7473a3
+  how-anonymous-voting-protects-voters: e9de50f0bc844799
   while-voting-is-open: 0cf20817b09848f1
   votes-cannot-be-changed: 615dcf82b9289ddb
   why-anonymous-votes-do-not-have-reasons: 6cdb36047e39e7f0
-  results-and-exports: ccb37d1c8153308d
-  participation-verification: cb30574e5f32925e
+  results-and-exports: 174ba2050ae71f76
+  participation-verification: df731a2d55d2ae45
   reminders: 1d040eb38a90a9f8
   what-coordinators-and-administrators-can-see: e0bb939dbeed0b00
   limits-of-anonymous-voting: bc07cdd344819522
@@ -70,7 +70,7 @@ title_generated: 9dfbd5bbbb70bfe8
 
 Гэтае раздзяленне адбываецца пры захаванні голасу і не залежыць толькі ад таго, што імёны схаваныя ў інтэрфейсе.
 
-![Налада «Ананімнае галасаванне» ў раздзеле «Дадатковыя налады» пры стварэнні апытання](anonymous_setting.png)
+![Налада «Ананімнае галасаванне» пры стварэнні апытання](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ title_generated: 9dfbd5bbbb70bfe8
 
 Loomio не публікуе ідэнтыфікатары галасоў, парадак або час іх падачы. Экспарт апытанняў утрымлівае толькі зводныя вынікі, а не асобны радок для кожнага голасу. Адзінае выключэнне — закрытыя выбары па STV, якія можна экспартаваць у фармаце BLT для перападліку. Экспарт у фармаце BLT утрымлівае парадак перавагі кандыдатур (з аб'яднаннем у групы, калі некалькі бюлетэняў супадаюць) без звестак пра асобы выбаршчыкаў або метаданых бюлетэняў.
 
-Калі ў ананімным апытанні таксама ўключана [узважанае галасаванне](/en/user_manual/polls/weighted_voting), Loomio фіксуе вагу голасу выбаршчыкаў у момант іх дадання і блакіруе вагі галасоў пасля адкрыцця галасавання. Замест захавання асобных бюлетэняў кожны пададзены голас дадаецца непасрэдна да ўзважаных падлікаў па кожным варыянце. Пасля закрыцця апытання ў выніках паказваюцца толькі ўзважаныя падлікі, без колькасці выбаршчыкаў па кожным варыянце.
+Калі ў ананімным апытанні таксама ўключана [узважанае галасаванне](/en/user_manual/polls/weighted_voting), вы можаце дадаваць выбаршчыкаў, змяняць індывідуальныя вагі галасоў або выдаляць выбаршчыкаў у раздзеле **Кіраванне выбаршчыкамі** да адкрыцця галасавання. Пасля адкрыцця галасавання вагі галасоў блакіруюцца назаўсёды, і кожны пададзены голас дадаецца непасрэдна да ўзважаных падлікаў па кожным варыянце замест таго, каб захоўвацца як асобны бюлетэнь. Пасля закрыцця апытання ў выніках паказваюцца толькі ўзважаныя падлікі, без колькасці выбаршчыкаў па кожным варыянце.
 
 Ананімнае апытанне нельга адкрыць зноў пасля закрыцця.
 
@@ -134,7 +134,7 @@ Loomio не публікуе ідэнтыфікатары галасоў, пар
 
 Паколькі ўсе, каму даступныя вынікі, могуць бачыць, хто ўдзельнічаў у галасаванні, аднабаковы вынік можа раскрыць, як галасавалі людзі. Напрыклад, калі ўсе галасы — «Пагаджаюся», усе ўдзельнікі галасавання падтрымалі прапанову.
 
-Адміністратары могуць дадаваць выбаршчыкаў з правам галасаваць, пакуль галасаванне адкрытае, нават пасля таго, як іншыя ўжо прагаласавалі. Выдаляць наяўных выбаршчыкаў з ананімнага апытання нельга.
+Адміністратары могуць дадаваць выбаршчыкаў з правам галасаваць да пачатку галасавання або пакуль яно адкрытае, нават пасля таго, як іншыя ўжо прагаласавалі. Выдаляць выбаршчыкаў з ананімнага апытання можна толькі да адкрыцця галасавання.
 
 <!-- translation-section: reminders -->
 

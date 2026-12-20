@@ -293,7 +293,7 @@ component.poll-schedule-modal(
   :style="inline ? undefined : 'max-height: 90vh; display: flex; flex-direction: column; overflow-y: auto'"
 )
   template(v-if="!inline" v-slot:append)
-    help-btn.text-medium-emphasis.mr-2(path="en/user_manual/polls/settings#duration" variant="text")
+    help-btn.text-medium-emphasis.mr-2(path="en/user_manual/polls/settings#open-and-close" variant="text")
     dismiss-modal-button
 
   component.poll-schedule-modal__body(:is="inline ? 'div' : VCardText" :class="inline ? 'pt-4' : undefined")

@@ -1,22 +1,22 @@
 ---
 title: Requisitos de porcentaje de votos
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 3f959ebbb4e9ae6d
   eligible-voters-and-votes-cast: 55893808cbdee78c
   different-vote-share-requirements: a63cb654da25ba31
   detailed-example: d39d0faef046dd4d
-  exclude-from-votes-cast: 2b5bf95d032e84f4
+  exclude-from-votes-cast: bd137ca970803a1d
 title_source: a654891ca817844e
 title_generated: 6c881bd77d508e47
 ---
@@ -49,7 +49,7 @@ Con la [votación ponderada](/en/user_manual/polls/weighted_voting), ambas bases
 
 ## Excluir una opción de los votos emitidos
 
-Marca **Excluir de los votos emitidos** en una opción de respuesta —generalmente **Abstenerse**— cuando tus reglas cuenten las abstenciones para la participación y el quórum, pero las dejen fuera del porcentaje de votos emitidos.
+Marca **Contar solo para el quórum** en una opción **Abstenerse** cuando tus reglas cuenten las abstenciones para la participación y el quórum sin diluir el porcentaje de votos emitidos para otras opciones.
 
 Por ejemplo, en una propuesta con **Sí**, **No** y **Abstenerse**, excluir **Abstenerse** de los votos emitidos y establecer **Sí** en **Más de 50% de Votos emitidos** significa que la propuesta se aprueba siempre que más personas voten **Sí** que **No**, sin importar cuántas elijan **Abstenerse**. Quien vote **Abstenerse** sigue contando para la participación y el quórum.
 

@@ -3,7 +3,7 @@ sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -11,18 +11,18 @@ generated:
   introduction: e9366a9b555a327b
   when-to-use-choose: ba8e02c50f4d5c08
   example-set-a-planning-meeting-agenda: 0f7865785b5491a3
-  set-up-the-poll: '084bc00f827a7ec3'
+  set-up-the-poll: 548abe4726f906e8
   vote: fbcd036bae690c47
   read-the-results: 6a37349e4719e687
   share-an-outcome: 1a71bf4d28965106
 title: Wybór
 title_source: c7f937836f5d82d5
 title_generated: 21db2efa91f8acbe
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -62,7 +62,7 @@ Ustaw oba limity na 1, gdy uczestnicy muszą wybrać dokładnie jedną opcję. U
 
 Wybierz ikonę ołówka obok opcji, aby dodać jej definicję lub dodatkowe wyjaśnienie. Pomaga to wtedy, gdy krótką nazwę opcji można rozumieć na różne sposoby.
 
-W sekcji **Więcej ustawień** włącz **Pokaż opcje w kolejności losowej**, aby pierwsza opcja nie miała przewagi.
+W formularzu ankiety włącz **Pokaż opcje w kolejności losowej**, aby pierwsza opcja nie miała przewagi.
 
 <!-- translation-section: vote -->
 

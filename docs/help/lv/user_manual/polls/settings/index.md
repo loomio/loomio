@@ -1,57 +1,63 @@
 ---
 sections:
-  introduction: 4dfc411e9ec40783
-  setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: a5eba2fc53c4cfff
-  add-content: 6811509f271e7050
-  voting-options: b47ac1f6083b1a21
-  edit-voting-options: 62c5302c9244cb78
-  opening-time: fb9825029ffac66d
-  who-can-vote: ed1f0dd8bef42c67
-  more-settings: '09680b2824446948'
-  reminder: 673e6181f026afe0
-  anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 7a344a90df78511e
-  hide-results: a59502626d4b75c6
-  editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: 44d457c956ea2ae5
-  edit-poll: d544d21f39ce060f
+  introduction: 00ff0845f0f8f6fd
+  add-content: e3c7c62bb0425b9d
+  voting-options: 21a5a182cf6ae979
+  edit-voting-options: a72bf7042ff1898c
+  reminder: be3d4e7f9c1e3e29
+  anonymous-voting: e95c834d072182a3
+  vote-reason: b5e9bad6c0539705
+  hide-results: 70edb487a1a04223
+  editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
+  managing-polls: ba0aa9f0f1421ef5
+  edit-poll: c3ad4afdb94744ec
   save-as-template: 2ddaebfb13ea40e4
   notification-history: d74b1b46e1d493c9
-  export-poll: d94d6cba846d9b25
+  export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
-  delete: 6c23f5be74bf5b7f
+  delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
+  step-1-details: a787b535329cc1a7
+  poll-settings: 232775bd14deff83
+  weighted-voting: e58747a73ac730f0
+  quorum: 4a03e782f0049b22
+  shuffle-options: d43937b617719c18
+  step-2-voters: e1c3e376538b6d84
+  step-3-open-and-close: bb510df97abc8cc7
+  open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 36c9c13e277bc043
-  setting-up-a-proposal-or-poll: 0b294e658ae172f0
-  proposal-and-poll-templates: fc4c935d89edd00c
-  add-content: 653f3d8212df15c6
+  introduction: f024c922c4ff948f
+  add-content: 0b5f513c5cf69172
   voting-options: 38af9975945599c4
-  edit-voting-options: 29d253b872c869ca
-  opening-time: 299e3a01082fe506
-  who-can-vote: b573269230968638
-  more-settings: 6b9dfbba9249a864
-  reminder: 87b7a88053892983
-  anonymous-voting: c61d283cb3809671
-  vote-reason: cfe15567959e9c45
-  hide-results: 0ffee3f841e48f8c
-  editing-settings-before-voting-opens: 18641dd4012cec65
-  managing-polls: 0da8212314ac74a3
-  edit-poll: 19450cba4c68e563
+  edit-voting-options: 356599d46db875d5
+  reminder: 2268f01a659b409c
+  anonymous-voting: b7c95704df7a58c3
+  vote-reason: 47f435800a745487
+  hide-results: 3519538beb6c9287
+  editing-settings-before-voting-opens: 4e2f0c5c87ee5013
+  managing-polls: 1867d550408f0689
+  edit-poll: e5b1bd5bbfee4479
   save-as-template: e3387adc37a6e56a
   notification-history: da045d80da9f6cf7
-  export-poll: 85890b29cd8b31c4
+  export-poll: c1111b429d6bb833
   print: d92a72f369e88b97
-  delete: a8c3f863838ead10
+  delete: e03b0eb6b87b8de2
   save-bookmark: ed1547ec2f0ca2d0
+  step-1-details: 05e90cc7f4842c66
+  poll-settings: d67621592719b36d
+  weighted-voting: 3494163fee276022
+  quorum: 7bc7ed923df2d16e
+  shuffle-options: caff8ff8bbcbb176
+  step-2-voters: d239afeb542152bb
+  step-3-open-and-close: 1713f2c528ea43bb
+  open-change-closing-time-close-and-reopen: abba3ceab4005ee0
 title: Iestatījumi
 title_source: 74a883a037bc227f
 title_generated: 7e19b792ad94a678
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -59,19 +65,17 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Priekšlikumu un aptauju iestatījumi
 
-Konfigurē, kā darbojas priekšlikums vai aptauja, kas var balsot un kā tiek rādīti rezultāti. Lielākā daļa iestatījumu ir pieejami, veidojot vai rediģējot aptauju.
+Priekšlikuma vai aptaujas izveide sastāv no trim soļiem: **1. Apraksts**, **2. Balsotāji** un **3. Atvēršana un slēgšana**. Nekas netiek saglabāts vai nosūtīts, kamēr neesi pabeidzis 3. soli, tāpēc balsojuma iestatīšanas laikā vari brīvi pārvietoties uz priekšu un atpakaļ.
 
-<!-- translation-section: setting-up-a-proposal-or-poll -->
+Kad aptauja ir saglabāta, pavediena administratori no aptaujas kartītes var atvērt tās aprakstu rediģēšanai, pārvaldīt balsotājus vai pielāgot tās atvēršanas un slēgšanas grafiku.
 
-## Priekšlikuma vai aptaujas izveide
+<!-- translation-section: step-1-details -->
 
-<!-- translation-section: proposal-and-poll-templates -->
+## 1. solis: Apraksts
 
-### Priekšlikumu un aptauju veidnes
+Sāc, izvēloties priekšlikuma vai aptaujas veidni, pēc tam pārskati tās nosaukumu, aprakstu, balsošanas variantus un aptaujas iestatījumus.
 
-Izvēlies priekšlikuma vai aptaujas veidni, kuru vēlies izmantot.
-
-![Priekšlikuma veidlapa no nosaukuma un apraksta līdz balsošanas variantiem, ilgumam un sakļautajam panelim Vairāk iestatījumu](proposal_new.png)
+![Priekšlikuma veidlapa no nosaukuma un apraksta līdz balsošanas variantiem un iestatījumiem](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -79,7 +83,7 @@ Izvēlies priekšlikuma vai aptaujas veidni, kuru vēlies izmantot.
 
 ### Nosaukums un apraksts
 
-- **Grupa:** Pārbaudi, vai priekšlikumam vai aptaujai ir izvēlēta pareizā grupa.
+- **Grupa:** Pārbaudi, vai, veidojot atsevišķu aptauju, ir izvēlēta pareizā grupa.
 - **Nosaukums:** Dod priekšlikumam vai aptaujai īsu, skaidru nosaukumu.
 - **Apraksts:** Paskaidro, par ko lūdz cilvēkiem lemt un kas notiks, ja priekšlikums tiks pieņemts.
 
@@ -106,41 +110,44 @@ Izvēlies zīmuļa ikonu blakus balsošanas variantam, lai to rediģētu:
 - **Ikona:** Varianta ikona, piemēram, īkšķis uz augšu, īkšķis uz leju, Atturos vai Bloķēju.
 - **Nozīme:** Teikums, kas paskaidro, ko nozīmē šī varianta izvēle.
 - **Pamatojuma jautājums:** Jautājums, kas mudina balsotājus paskaidrot savu izvēli.
-- **Balsu īpatsvara prasība** un **Izslēgt no nodotajām balsīm:** Pieejams priekšlikumos, lai iestatītu pieņemšanas/noraidīšanas sliekšņus vai izslēgtu kādu variantu, piemēram, **Atturos**, no nodotajām balsīm. Skati [Balsu īpatsvara prasības](/en/user_manual/polls/vote_share_requirements/).
+- **Balsu īpatsvara prasība** un **Skaitīt tikai kvorumam:** Pieejams priekšlikumos, lai iestatītu pieņemšanas/noraidīšanas sliekšņus vai panāktu, ka kāds variants, piemēram, **Atturos**, tiek ieskaitīts kvorumā, nesamazinot citu variantu procentuālo daļu. Skati [Balsu īpatsvara prasības](/en/user_manual/polls/vote_share_requirements/).
 
 ![Dialoglodziņš Rediģēt balsošanas variantu, kurā redzams Varianta nosaukums, Ikona, Nozīme un Pamatojuma jautājums](proposal_edit_option.png)
 
-<!-- translation-section: opening-time -->
+<!-- translation-section: poll-settings -->
 
-### Ilgums
+### Aptaujas iestatījumi
 
-Pēc noklusējuma balsošana sākas uzreiz pēc aptaujas sākšanas. Lai to ieplānotu vēlākam laikam, noņem atzīmi no **Balsošana sākas uzreiz** un izvēlies sākuma datumu un laiku.
+Konfigurē, kā balsis tiek reģistrētas, saskaitītas un rādītas, tieši zem balsošanas variantiem 1. solī.
 
-Ieplānošana ļauj dot cilvēkiem laiku diskusijai pirms balsošanas sākuma vai sagatavot aptaujas un pievienot balsotājus iepriekš. Cilvēki var redzēt ieplānotu aptauju pirms tās sākuma, bet nevar balsot līdz sākuma laikam. Sadaļā [Pārvaldīt balsotājus](/en/user_manual/polls/manage_voters) vari izvēlēties, vai balsotājiem tiek nosūtīts paziņojums, kad balsošana sākas.
+![Aptaujas iestatījumi ar anonīmo balsošanu, svērto balsošanu, kvorumu, atgādinājumiem, rezultātu redzamību un balss pamatojumiem](settings_advanced.png)
 
-Lai ieplānotu aptauju atvērtu agrāk, izvēlies **Rediģēt aptauju**, atzīmē **Balsošana sākas uzreiz** un saglabā.
+<!-- translation-section: anonymous-voting -->
 
-- **Beigu datums un laiks:** Izvēlies, kad balsošana tiek slēgta. Atvēli pietiekami daudz laika balsošanai — piemēram, slēdz pirms sanāksmes vai izvairies no nedēļas nogalēm, lai atgādinājumi pienāktu piemērotā laikā. Kamēr aptauja ir atvērta, vari to slēgt agrāk vai pagarināt tās beigu laiku.
+#### Anonīma balsošana
 
-<!-- translation-section: who-can-vote -->
+Kad šī iespēja ir ieslēgta, Loomio glabā balsis atsevišķi no balsotāju identitātēm. Rezultāti paliek paslēpti līdz balsošanas slēgšanai, un balsotāji nevar pievienot balss pamatojumus, pārskatīt savu iesniegto balsi vai to mainīt.
 
-### Kas var balsot?
+Skati [Anonīma balsošana](/en/user_manual/polls/anonymous_voting), lai uzzinātu, kā identitātes tiek atdalītas no balsīm, kas tiek saglabāts un kādi ir šīs aizsardzības ierobežojumi.
 
-Pēc tam, kad sāc vai ieplāno aptauju, automātiski atveras **Pārvaldīt balsotājus**, lai tu varētu piešķirt balsis un pēc izvēles paziņot balsotājiem. Saņēmēju lauks sākotnēji ir aizpildīts ar veidnes noklusējuma balsotāju auditoriju — **Visi grupā** (vai **Visi pavedienā** tiešajā pavedienā), **Delegāti** vai tukšs iespējai **Tikai izvēlētie cilvēki**.
+> [!WARNING]
+> Kad balsošana ir sākusies, anonīmu balsošanu vairs nevar ieslēgt vai izslēgt. Anonīmu aptauju pēc slēgšanas nevar atvērt no jauna.
 
-Pirms uzaicināšanas vari pielāgot, kas saņem balsi, izvēlēties, vai jaunie grupas vai pavediena dalībnieki automātiski saņem balsi, kad uzaicini savu grupu vai pavedienu, kā arī pievienot vai noņemt balsotājus vēlāk. Skati [Pārvaldīt balsotājus](/en/user_manual/polls/manage_voters).
+<!-- translation-section: weighted-voting -->
 
-<!-- translation-section: more-settings -->
+#### Svērtā balsošana
 
-## Vairāk iestatījumu
+Ieslēdz **Izmantot svērto balsošanu**, lai piešķirtu balsotājiem atšķirīgu balss svaru. Rezultātos tiek rādītas gan parastās, gan svērtās kopsummas (vai tikai svērtās kopsummas, ja tas tiek apvienots ar anonīmo balsošanu). Skati [Svērtā balsošana](/en/user_manual/polls/weighted_voting/).
 
-Atver **Vairāk iestatījumu**, lai konfigurētu atgādinājumus, anonīmu balsošanu, balss pamatojumus, rezultātu redzamību, [kvorumu](/en/user_manual/polls/quorum/), [svērto balsošanu](/en/user_manual/polls/weighted_voting/) un **Rādīt variantus nejaušā secībā** (pieejams Izvēles, Vērtējuma, Sadales un Sarindošanas aptaujās, lai mazinātu secības ietekmi).
+<!-- translation-section: quorum -->
 
-![Izvērstais panelis Vairāk iestatījumu, kurā redzami atgādinājumi, anonīma balsošana, balss pamatojumi, rezultātu redzamība, kvorums un svērtā balsošana](settings_advanced.png)
+#### Kvorums
+
+Iestati minimālo procentuālo daļu no tiesīgajiem balsotājiem (vai tiesīgā balss svara), kuriem jāpiedalās, lai rezultāts būtu spēkā. Atstāj šo lauku tukšu, ja kvorums nav nepieciešams. Skati [Kvorums](/en/user_manual/polls/quorum/).
 
 <!-- translation-section: reminder -->
 
-### Atgādinājums
+#### Atgādinājums
 
 Nosūti paziņojumu "Drīz noslēgsies" 24 stundas pirms aptaujas slēgšanas, lai veicinātu dalību vai dotu cilvēkiem iespēju pārskatīt savu balsi.
 
@@ -153,20 +160,25 @@ Varianti:
 
 Anonīmai aptaujai, kas ilgst vismaz 24 stundas, Loomio automātiski atgādina tiesīgajiem balsotājiem, kuri nav balsojuši, pēdējo 24 stundu laikā. Šo atgādinājumu nevar mainīt aptaujas iestatījumos.
 
-<!-- translation-section: anonymous-voting -->
+<!-- translation-section: hide-results -->
 
-### Anonīma balsošana
+#### Paslēpt rezultātus
 
-Kad šī iespēja ir ieslēgta, Loomio glabā balsis atsevišķi no balsotāju identitātēm. Rezultāti paliek paslēpti līdz balsošanas slēgšanai, un balsotāji nevar pievienot balss pamatojumus, pārskatīt savu iesniegto balsi vai to mainīt.
+Paslēp aptaujas rezultātus, lai cilvēki varētu balsot, neredzot, kā balsojuši citi:
 
-Skati [Anonīma balsošana](/en/user_manual/polls/anonymous_voting), lai uzzinātu, kā identitātes tiek atdalītas no balsīm, kas tiek saglabāts un kādi ir šīs aizsardzības ierobežojumi.
+- **Nepaslēpt rezultātus:** Balsis un pamatojumi parādās uzreiz, kad cilvēki nobalso.
+- **Līdz balss nodošanai:** Cilvēki var redzēt izvēlētos variantus un balsojuma pamatojumus pēc tam, kad paši ir nobalsojuši.
+- **Līdz balsošanas beigām:** Rezultāti, atbildes uz balsīm un pieminēšanas balsojumu pamatojumos paliek paslēpti līdz aptaujas slēgšanai. Kamēr aptauja ir atvērta, vari pagarināt tās slēgšanas laiku, bet pēc slēgšanas to nevar atvērt no jauna.
 
-> [!WARNING]
-> Kad balsošana ir sākusies, anonīmu balsošanu vairs nevar ieslēgt vai izslēgt. Anonīmu aptauju pēc slēgšanas nevar atvērt no jauna.
+<!-- translation-section: shuffle-options -->
+
+#### Sajaukt variantus
+
+Izvēlies **Rādīt variantus nejaušā secībā** (pieejams aptaujās ar metodēm Izvēle, Vērtējums, Sadale, Sarindošana un STV), lai mazinātu secības ietekmi.
 
 <!-- translation-section: vote-reason -->
 
-### Balss pamatojums
+#### Balss pamatojums
 
 Mudini balsotājus paskaidrot, kāpēc viņi balsoja tieši tā. Pieejamie iestatījumi ir atkarīgi no veidnes:
 
@@ -180,26 +192,55 @@ Nosacījuma iestatījumi ir piesaistīti balsošanas ikonai, nevis varianta nosa
 
 **Ierobežot pamatojumu līdz ne vairāk kā 500 rakstzīmēm:** Atzīmēts pēc noklusējuma, lai balss pamatojumi būtu kodolīgi. Noņem šo atzīmi, lai atļautu garākus pamatojumus.
 
-<!-- translation-section: hide-results -->
+Kad apraksts un iestatījumi ir gatavi, izvēlies **Tālāk: Balsotāji**.
 
-### Paslēpt rezultātus
+<!-- translation-section: step-2-voters -->
 
-Paslēp aptaujas rezultātus, lai cilvēki varētu balsot, neredzot, kā balsojuši citi:
+<a id="who-can-vote"></a>
 
-- **Līdz balss nodošanai:** Cilvēki var redzēt izvēlētos variantus un balsojuma pamatojumus pēc tam, kad paši ir nobalsojuši.
-- **Līdz balsošanas beigām:** Rezultāti, atbildes uz balsīm un pieminēšanas balsojumu pamatojumos paliek paslēpti līdz aptaujas slēgšanai. Kamēr aptauja ir atvērta, vari pagarināt tās slēgšanas laiku, bet pēc slēgšanas to nevar atvērt no jauna.
+## 2. solis: Balsotāji
+
+Izvēlies, kuri cilvēki saņems balsi. Lauks **Atrast vai uzaicināt balsotājus** sākotnēji ir aizpildīts ar veidnes noklusējuma balsotāju auditoriju — **Visi grupā** (vai **Visi pavedienā** tiešajā pavedienā), **Delegāti** vai tukšs iespējai **Tikai izvēlētie cilvēki**.
+
+Vari pielāgot auditorijas, izvērst grupu, lai noņemtu atsevišķus cilvēkus, vai pievienot cilvēkus pēc vārda vai e-pasta adreses. Kad ir izvēlēta aptaujas grupa vai pavediens, pēc noklusējuma ir atzīmēta iespēja **Piešķirt balsis arī cilvēkiem, kuri pievienosies šai grupai vēlāk** (vai **šim pavedienam vēlāk**); noņem atzīmi, lai izveidotu fiksētu balsotāju sarakstu.
+
+Plašāku informāciju par auditoriju izvēli, viesu uzaicināšanu un individuālo balsu svaru pielāgošanu skati sadaļā [Balsotāju pārvaldība](/en/user_manual/polls/manage_voters).
+
+Kad esi gatavs iestatīt laiku un paziņojumus, izvēlies **Tālāk: Atvēršana un slēgšana**.
+
+<!-- translation-section: step-3-open-and-close -->
+
+<a id="open-and-close"></a>
+<a id="duration"></a>
+
+## 3. solis: Atvēršana un slēgšana
+
+Izlem, kad balsošana tiek atvērta, kad tā tiek slēgta un vai paziņot balsotājiem.
+
+![Logs Atvēršana un slēgšana, kurā redzamas atvēršanas iespējas, beigu datums un laiks, kā arī paziņojumu iestatījumi](proposal_open_and_close.png)
+
+- **Kad tiek atvērta balsošana?**
+  - **Atvērt balsošanu tūlīt:** saglabā aptauju un nekavējoties atver balsošanu.
+  - **Ieplānot atvēršanas laiku:** saglabā aptauju un automātiski atver balsošanu izvēlētajā datumā un laikā. Atstāj atzīmētu iespēju **Paziņot balsotājiem, kad sākas balsošana**, lai viņiem automātiski tiktu nosūtīts paziņojums brīdī, kad tā sākas, vai noņem atzīmi, lai atvērtu klusi.
+  - **Saglabāt kā melnrakstu (atvērt vēlāk):** saglabā aptauju neatvērtu bez iestatīta atvēršanas laika. Izmanto šo iespēju, ja vēlies kopīgi precizēt informāciju, pakāpeniski uzaicināt balsotājus vai pielāgot individuālos balsu svarus pirms balsošanas sākuma.
+- **Kad tiek slēgta balsošana?** Sākotnēji aizpildīts ar veidnes noklusējuma ilgumu un parādīts tavā vietējā laika joslā. Atvēli pietiekami daudz laika balsošanai — piemēram, slēdzot aptauju pirms sanāksmes vai izvairoties no nedēļas nogalēm, lai atgādinājumi pienāktu noderīgā laikā.
+- **Sūtīt paziņojumus:** atverot balsošanu tūlīt, atstāj atzīmētu iespēju **Sūtīt paziņojumus**, lai paziņotu izvēlētajiem balsotājiem, un pēc izvēles pievieno īsu ziņojumu, paskaidrojot, par ko viņi lemj. Noņem atzīmi, lai atvērtu balsošanu bez paziņojumu sūtīšanas.
+
+Lai balsošanu varētu atvērt, aptaujai jābūt vismaz vienam balsotājam un nākotnes beigu laikam.
 
 <!-- translation-section: editing-settings-before-voting-opens -->
 
-### Iestatījumu rediģēšana pirms balsošanas sākuma
+### Pirms balsošanas sākuma
 
-Pirms balsošanas sākuma ikviens, kam ir atļauja rediģēt aptauju, var mainīt tās informāciju un iestatījumus, tostarp anonīmu balsošanu un rezultātu redzamību. Kad balsošana sākas, anonimitāte tiek bloķēta un līdz slēgšanai paslēptos rezultātus nevar atklāt priekšlaicīgi.
+Cilvēki, kuri var lasīt pavedienu, redz melnraksta vai ieplānoto aptauju, taču nevar balsot, līdz balsošana tiek atvērta. Pirms balsošanas sākuma ikviens, kam ir atļauja rediģēt aptauju, joprojām var mainīt tās informāciju, variantus un iestatījumus — tostarp anonīmu balsošanu un rezultātu redzamību —, un pavediena administratori var pievienot vai noņemt balsotājus un rediģēt individuālos balsu svarus sadaļā [Balsotāju pārvaldība](/en/user_manual/polls/manage_voters).
+
+Kad balsošana tiek atvērta, anonīmā balsošana tiek bloķēta, līdz slēgšanai paslēptos rezultātus nevar atklāt priekšlaicīgi, un anonīmās aptaujās balsotāju noņemšana un balsu svari tiek neatgriezeniski bloķēti.
 
 <!-- translation-section: managing-polls -->
 
-## Aptauju pārvaldība
+## Aptaujas pārvaldība
 
-Atver trīs punktu izvēlni aptaujas apakšējā labajā stūrī.
+Izmanto darbību pogas aptaujas kartītē vai atver tās trīs punktu izvēlni (**⋯**) apakšējā labajā stūrī.
 
 ![Aptaujas kartīte ar atvērtu trīs punktu pārvaldības izvēlni](proposal_edit.png)
 
@@ -207,7 +248,19 @@ Atver trīs punktu izvēlni aptaujas apakšējā labajā stūrī.
 
 ### Rediģēt aptauju
 
-Izvēlies **Rediģēt aptauju**, lai mainītu aptaujas saturu vai iestatījumus.
+Izvēlies **Rediģēt** (melnraksta aptauju darbību joslā vai trīs punktu izvēlnē), lai mainītu aptaujas nosaukumu, informāciju, variantus vai iestatījumus.
+
+<!-- translation-section: open-change-closing-time-close-and-reopen -->
+
+<a id="close-early"></a>
+<a id="reopen"></a>
+
+### Atvērt, pārplānot, slēgt vai atvērt no jauna
+
+- **Atvērt balsošanu / Atvēršana un slēgšana:** melnraksta vai ieplānotā aptaujā atver balsošanu tūlīt, ieplāno atvēršanas laiku vai pielāgo beigu laiku un atvēršanas paziņojumus.
+- **Mainīt beigu laiku:** atvērtā aptaujā pagarini vai pietuvini beigu datumu un laiku.
+- **Slēgt priekšlaicīgi:** nekavējoties pabeidz balsošanu, kad visi ir nobalsojuši vai aptaujai vairs nav jābūt atvērtai.
+- **Atvērt no jauna:** slēgtā aptaujā iestati jaunu beigu datumu un laiku, lai atkal ļautu balsot. Aptaujas, kurās rezultāti ir paslēpti līdz balsošanas slēgšanai, tostarp anonīmas aptaujas, nevar atvērt no jauna; to beigu laiku vari pagarināt, kamēr tās vēl ir atvērtas.
 
 <!-- translation-section: save-as-template -->
 
@@ -227,9 +280,9 @@ Grupas administratori var saglabāt veidnes. Arī dalībnieki tās var saglabāt
 
 <!-- translation-section: export-poll -->
 
-### Eksportēt aptauju
+### Eksportēt rezultātus
 
-Izvēlies **Eksportēt**, lai lejupielādētu aptaujas statusu un rezultātus izklājlapas (.csv) failā analīzei vai arhivēšanai.
+Izvēlies **Eksportēt rezultātus (XLSX)** vai **Eksportēt rezultātus (CSV)**, lai lejupielādētu aptaujas statusu un rezultātus izklājlapā analīzei vai arhivēšanai. Slēgtas STV vēlēšanas var eksportēt arī BLT formātā balsu pārskaitīšanai.
 
 <!-- translation-section: print -->
 
@@ -243,7 +296,7 @@ Atver pavediena trīs punktu izvēlni un izvēlies **Drukāt**, lai atvērtu dru
 
 ### Dzēst
 
-Izvēlies **Dzēst** un apstiprini, lai neatgriezeniski noņemtu aptauju. Dzēstas aptaujas nevar atjaunot. Pavedienā paliek atzīme **Vienums noņemts**.
+Izvēlies **Dzēst aptauju** un apstiprini, lai neatgriezeniski noņemtu aptauju. Dzēstas aptaujas nevar atjaunot. Pavedienā paliek atzīme **Vienums noņemts**.
 
 <!-- translation-section: save-bookmark -->
 

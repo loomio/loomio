@@ -476,6 +476,7 @@ zh_CN:
       templates_cannot_close: 模板无法关闭
       poll_options_dont_match: 由于 Loomio 的一个漏洞，您的投票未能保存。我们正在努力修复此问题。请刷新页面后重试。
       opening_at_before_closing_at: 开业日期必须早于关闭日期
+      must_have_voters: 开始前必须至少有一名投票者
     export:
       title: 标题
       author: 作者

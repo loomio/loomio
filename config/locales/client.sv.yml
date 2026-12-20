@@ -1121,6 +1121,8 @@ sv:
       poll_announced:
         title: Inbjudan att rösta
         helptext: Vem skulle du vilja bjuda in att rösta?
+      added_without_notification: "%{count} personer läggs till utan notis."
+      added_without_notification_singular: 1 person läggs till utan notis.
     members_list:
       title: Delad med
       last_notified: Aviserat
@@ -2100,9 +2102,7 @@ sv:
     icon: Ikon
     meaning: Menande
     please_select_an_icon: Välj en ikon
-    meaning_hint: En mening eller två som förklarar vad det betyder att välja detta alternativ. Frivillig
     prompt: Orsaksuppmaning
-    prompt_hint: En fråga för att få väljarna att dela med sig av sina resonemang eller ompröva sin ståndpunkt. Frivillig
     thumb_up: Tummen upp
     thumb_down: Tummen ner
     thumb_sideways: Tummen i sidled
@@ -2140,10 +2140,6 @@ sv:
     less_than: Mindre än
     must_be_less_than_100: Måste vara mindre än 100%
     must_be_greater_than_0: Måste vara större än 0%
-    exclude_from_votes_cast: Undanta från avgivna röster
-    exclude_from_votes_cast_hint: Räknas fortfarande mot kvorum, men undantas från '% av avgivna röster'
-    exclude_from_vote_weight_cast_hint: Räknas fortfarande mot kvorum, men undantas från '% av avgiven röstvikt'
-    excluded_from_votes_cast: Undantagen från avgivna röster
     requirement_excluding: "%{requirement} (exklusive %{excluded})"
     name_gt_eligible_vote_weight: "%{name} behöver mer än %{percent}% av den röstberättigade röstvikten"
     name_lt_eligible_vote_weight: "%{name} måste få mindre än %{percent}% av den röstberättigade röstvikten"
@@ -2157,6 +2153,11 @@ sv:
     name_gt_voter_percent: "%{name} behöver mer än %{percent}% av de röstberättigade"
     name_lt_score_percent: "%{name} måste få mindre än %{percent}% av de avgivna rösterna"
     name_lt_voter_percent: "%{name} måste få mindre än %{percent}% av de röstberättigade"
+    meaning_hint: Valfri förklaring på en eller två meningar om vad det här alternativet innebär
+    prompt_hint: Valfri uppmaning som visas för väljare när de förklarar sin röst
+    exclude_from_votes_cast: Räkna bara mot kvorum
+    exclude_from_votes_cast_hint: Späder inte ut procentsatserna för andra alternativ
+    excluded_from_votes_cast: Räknas bara mot kvorum
   poll_common:
     write_your_response: Skriv ditt svar
     rank_at_least_one_candidate: Rangordna minst en kandidat
@@ -2407,6 +2408,7 @@ sv:
     anonymous_voting_participant_notice: Röstningen är anonym. Du kan inte granska eller ändra din röst efter att du skickat in den. Resultaten är inte tillgängliga förrän omröstningen har avslutats.
     votes_have_different_weights: Rösterna i den här omröstningen har olika vikt, så vissa räknas mer än andra.
     no_voters_yet: Inga väljare har lagts till i denna %{poll_type} ännu.
+    voting_not_open_yet: Omröstningen har inte öppnat än
   poll_common_collapsed:
     by_who: vid %{name}
   poll_common_calendar_invite:
@@ -2569,7 +2571,6 @@ sv:
   poll_meeting_time_field:
     add_time_slot: Lägg till tidslucka
     new_time_slot: Ny tidslucka
-    closing_hour: Stängningstid
   poll_proposal_vote_form:
     default_reason_placeholder: Förklara gärna ditt resonemang
     abstain_reason_placeholder: Låt andra veta varför du väljer bort det här beslutet
@@ -3090,8 +3091,6 @@ sv:
     stance_reason_disabled: Funktionshindrad
     stance_reason_is_required: Vänligen ange en motivering med din röst
     limit_reason_length: Begränsa orsaken till maximalt 500 tecken
-    save_poll: Spara omröstning
-    start_poll_type: Starta %{poll_type}
     share_poll_type: Dela %{poll_type}
     update: Uppdatera
     add_voters: Lägg till väljare
@@ -3099,7 +3098,6 @@ sv:
     no_notifications_warning: Väljarna kommer inte att meddelas. Detta är användbart om du genomför många omröstningar och planerar att meddela alla senare.
     count_voters_added: "%{count} väljare tillagda"
     poll_type_created: "%{poll_type} skapad"
-    poll_type_started: "%{poll_type} har startat"
     poll_type_updated: "%{poll_type} uppdaterad"
     reason_prompt: Orsaksfråga
     each_option_has_own_reason_prompt: Varje alternativ har sin egen orsaksfråga. Redigera ett alternativ för att visa eller ändra dess fråga.
@@ -3116,10 +3114,6 @@ sv:
     hide_results_description: Om du vill att folk ska rösta utan att se hur andra har röstat kan du dölja resultaten.
     process_helptext: Namnge och beskriv processen som används för att köra den här omröstningen.
     reminder_helptext: Skicka ett meddelande om att ansökan avslutas snart 24 timmar före deadline. Detta kan öka deltagandet och skapa en möjlighet för personer att ompröva sin ståndpunkt.
-    voting_duration: Varaktighet
-    voting_duration_hint: När öppnar omröstningen och när stänger den?
-    more_settings: Fler inställningar
-    create_poll_type: Skapa %{poll_type}
     notify_voters_when_voting_opens: Meddela väljarna när röstningen öppnar
     voters_notified_when_opens: Väljarna kommer att meddelas när omröstningen öppnar
     who_may_vote: Vem får rösta på denna %{poll_type}?
@@ -3154,7 +3148,6 @@ sv:
     set_all_vote_weights_the_same: Sätt alla röstvikter lika
     member_vote_weights_hint: Väljare utan nuvarande gruppmedlemskap får röstvikten 1
     weighted_voting: Viktad röstning
-    weighted_voting_is_not_available_with_anonymous_voting: Viktad röstning är inte tillgänglig vid anonym röstning
     use_weighted_voting: Använd viktad röstning
     weighted_voting_off_warning: Om du stänger av viktad röstning sätts varje röstvikt till 1. Alla röstvikter du ändrade för den här omröstningen kommer att gå förlorade.
     weighted_voting_on_group: Om viktad röstning aktiveras kopieras varje medlems standardröstvikt. Andra väljare får röstvikten 1.
@@ -3173,6 +3166,31 @@ sv:
     new_group_members_receive_votes: Nya gruppmedlemmar får automatiskt en röst
     new_thread_members_receive_votes: Nya trådmedlemmar får automatiskt en röst
     no_delegates_in_group_hint: Denna mall har delegater som standard, men inga medlemmar i gruppen är markerade som delegater ännu.
+    anonymous_weighted_voting_note: Vid anonym röstning visar resultatet bara viktade summor, och röstvikterna låses när omröstningen öppnar. Unika eller stora vikter kan ändå avslöja hur vissa personer röstade.
+    wizard_steps_label: Steg för omröstningen
+    wizard_step_details: Detaljer
+    wizard_step_voters: Väljare
+    wizard_step_open_and_close: Öppna och stäng
+    next_voters: 'Nästa: Väljare'
+    next_open_and_close: 'Nästa: Öppna och stäng'
+    open_and_close: Öppna och stäng
+    change_closing_time: Ändra stängningstid
+    when_does_voting_open: När öppnar omröstningen?
+    when_does_voting_close: När stänger omröstningen?
+    voting_opened_at: Omröstningen öppnade %{time}
+    open_voting: Öppna omröstningen
+    open_voting_now: Öppna omröstningen nu
+    schedule_opening_time: Schemalägg öppningstid
+    schedule_voting: Schemalägg omröstning
+    save_as_draft_open_later: Spara som utkast (öppna senare)
+    save_draft: Spara utkast
+    poll_saved_as_draft: Sparad som utkast
+    save_as_draft_hint: Omröstningen sparas oöppnad utan att skicka notiser. Du kan redigera detaljer, justera röstvikter och öppna omröstningen när du är redo.
+    custom_weights_draft_hint: För att ange egna röstvikter innan omröstningen öppnar väljer du Spara som utkast i nästa steg.
+    direct_poll_self_voter_hint: Du inkluderas automatiskt som väljare. Lägg till andra du vill bjuda in med namn eller e-post.
+    add_voters_before_opening: Lägg till minst en väljare innan du öppnar omröstningen
+    voting_opened: Omröstningen har öppnat
+    voting_scheduled: Omröstningen är schemalagd
   poll_receipts_page:
     participation_status_requires_min_votes: Detta visar vilka som var röstberättigade. Om varje person har röstat visas endast när minst %{count} personer har röstat.
     see_votes_if_quorum_reached: Om omröstningen har avslutats och beslutsmässighet uppnåtts ser du vem som avgav en röst.
@@ -3280,11 +3298,8 @@ sv:
     oauth_cancelled: Inloggningen avbröts
     switching_accounts: Byter konto. Vänligen logga in med dina nya kontouppgifter.
   poll_common_opening_at_field:
-    voting_opens_immediately: Röstningen öppnar omedelbart
     opening_date: Öppningsdatum
     opening_hour: Öppettid
-    scheduled_hint: Omröstningen kommer att vara synlig men inte möjlig att rösta på förrän den öppnar.
-    draft_hint: Den här omröstningen sparas som ett utkast. Ange ett öppningsdatum eller markera "Röstningen öppnar omedelbart" när du är redo att börja rösta.
   strand_members_list:
     notify_members_or_invite_guests_info: Meddela gruppmedlemmar med namn eller bjud in icke-medlemmar via e-postadress. Inbjudna gäster kan delta i den här tråden men har inte tillgång till andra grupptrådar.
     notify_members_info: Ange namnen på gruppmedlemmarna för att meddela dem om den här tråden.

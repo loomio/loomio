@@ -212,6 +212,7 @@ it:
       templates_cannot_close: I modelli non possono chiudersi
       poll_options_dont_match: Un bug con Loomio ha impedito il salvataggio del tuo voto. Stiamo lavorando per risolvere il problema. Ricarica e riprova.
       opening_at_before_closing_at: La data di apertura deve essere precedente alla data di chiusura
+      must_have_voters: Deve esserci almeno un elettore prima dell'apertura
     export:
       title: Titolo
       author: Autore

@@ -1127,6 +1127,8 @@ ca:
       poll_announced:
         title: Convidar a votar
         helptext: A qui voldries convidar a votar?
+      added_without_notification: S'afegiran %{count} persones sense notificació.
+      added_without_notification_singular: S'afegirà 1 persona sense notificació.
     members_list:
       title: Compartit amb
       last_notified: Notificat
@@ -2115,9 +2117,7 @@ ca:
     icon: Icona
     meaning: Significat
     please_select_an_icon: Seleccioneu una icona
-    meaning_hint: Una o dues frases que expliquen què significa triar aquesta opció. Opcional
     prompt: Indicació de motiu
-    prompt_hint: Una pregunta per incitar als votants a compartir el seu raonament o reconsiderar la seva posició. Opcional
     thumb_up: Polze cap amunt
     thumb_down: Polze cap avall
     thumb_sideways: Polze de costat
@@ -2155,10 +2155,6 @@ ca:
     less_than: Menys de
     must_be_less_than_100: Ha de ser inferior al 100%
     must_be_greater_than_0: Ha de ser superior al 0%
-    exclude_from_votes_cast: Exclou dels vots emesos
-    exclude_from_votes_cast_hint: Continua comptant per al quòrum, però s'exclou del '% dels vots emesos'
-    exclude_from_vote_weight_cast_hint: Continua comptant per al quòrum, però s'exclou del '% del pes del vot emès'
-    excluded_from_votes_cast: Exclòs dels vots emesos
     requirement_excluding: "%{requirement} (excloent %{excluded})"
     name_gt_eligible_vote_weight: "%{name} necessita més del %{percent}% del pes del vot elegible"
     name_lt_eligible_vote_weight: "%{name} ha de rebre menys del %{percent}% del pes del vot elegible"
@@ -2172,6 +2168,11 @@ ca:
     name_gt_voter_percent: "%{name} necessita més del %{percent}% dels votants amb dret a vot"
     name_lt_score_percent: "%{name} ha de rebre menys del %{percent}% dels vots emesos"
     name_lt_voter_percent: "%{name} ha de rebre menys del %{percent}% dels votants amb dret a vot"
+    meaning_hint: Una o dues frases opcionals que expliquin què significa triar aquesta opció
+    prompt_hint: Indicació opcional que es mostra als votants en explicar el seu vot
+    exclude_from_votes_cast: Compta només per al quòrum
+    exclude_from_votes_cast_hint: No dilueix els percentatges de les altres opcions
+    excluded_from_votes_cast: Només compta per al quòrum
   poll_common:
     write_your_response: Escriu la teva resposta
     rank_at_least_one_candidate: Ordena almenys un candidat
@@ -2424,6 +2425,7 @@ ca:
     anonymous_voting_participant_notice: La votació és anònima. No podeu revisar ni canviar el vostre vot després d'enviar-lo. Els resultats no estaran disponibles fins que s'hagi tancat la votació.
     votes_have_different_weights: Els vots en aquesta enquesta tenen pesos diferents, per la qual cosa alguns compten més que altres.
     no_voters_yet: Encara no s'ha afegit cap votant a aquest %{poll_type}.
+    voting_not_open_yet: La votació encara no s'ha obert
   poll_common_collapsed:
     by_who: per %{name}
   poll_common_calendar_invite:
@@ -2586,7 +2588,6 @@ ca:
   poll_meeting_time_field:
     add_time_slot: Afegeix una franja horària
     new_time_slot: Nova franja horària
-    closing_hour: Hora de tancament
   poll_proposal_vote_form:
     default_reason_placeholder: Expliqueu el vostre raonament
     abstain_reason_placeholder: Expliqueu als usuaris per què no participeu en aquesta decisió
@@ -3109,8 +3110,6 @@ ca:
     stance_reason_disabled: Discapacitat
     stance_reason_is_required: Si us plau, indiqueu un motiu amb el vostre vot
     limit_reason_length: Limita el motiu a un màxim de 500 caràcters
-    save_poll: Desa l'enquesta
-    start_poll_type: Inicia %{poll_type}
     share_poll_type: Comparteix %{poll_type}
     update: Actualització
     add_voters: Afegeix votants
@@ -3118,7 +3117,6 @@ ca:
     no_notifications_warning: Els votants no rebran notificacions. Això és útil si esteu fent moltes enquestes i teniu previst notificar-ho a tothom més tard.
     count_voters_added: S'han afegit %{count} votants
     poll_type_created: "%{poll_type} creat"
-    poll_type_started: "%{poll_type} ha començat"
     poll_type_updated: "%{poll_type} actualitzat"
     reason_prompt: Sol·licitud de motiu
     each_option_has_own_reason_prompt: Cada opció té la seva pròpia indicació de motiu. Editeu una opció per veure o canviar la seva indicació.
@@ -3135,10 +3133,6 @@ ca:
     hide_results_description: Si voleu que la gent voti sense veure com han votat els altres, podeu amagar els resultats.
     process_helptext: Anomena i descriu el procés que s'utilitza per dur a terme aquesta enquesta.
     reminder_helptext: Envia una notificació de "Properament tancament" 24 hores abans de la data límit. Això pot augmentar la participació i crear una oportunitat perquè la gent reconsideri la seva posició.
-    voting_duration: Durada
-    voting_duration_hint: Quan s'obre i quan es tanca la votació?
-    more_settings: Més configuracions
-    create_poll_type: Crea %{poll_type}
     notify_voters_when_voting_opens: Avisar els votants quan s'obri la votació
     voters_notified_when_opens: Els votants seran notificats quan s'obri la votació
     who_may_vote: Qui pot votar en aquest %{poll_type}?
@@ -3173,7 +3167,6 @@ ca:
     set_all_vote_weights_the_same: Establir tots els pesos de vot iguals
     member_vote_weights_hint: Els votants que no són membres d'un grup actual reben un pes de vot d'1
     weighted_voting: Vot ponderat
-    weighted_voting_is_not_available_with_anonymous_voting: El vot ponderat no està disponible amb la votació anònima
     use_weighted_voting: Utilitza el vot ponderat
     weighted_voting_off_warning: Si desactiveu la votació ponderada, el pes de cada vot serà d'1. Es perdrà qualsevol pes de vot que hàgiu canviat per a aquesta enquesta.
     weighted_voting_on_group: En activar el vot ponderat, es copia el pes de vot predeterminat de cada membre. Els altres votants reben un pes de vot d'1.
@@ -3192,6 +3185,31 @@ ca:
     new_group_members_receive_votes: Els nous membres del grup reben un vot automàticament
     new_thread_members_receive_votes: Els nous membres del fil reben un vot automàticament
     no_delegates_in_group_hint: Aquesta plantilla usa els delegats per defecte, però encara no hi ha cap membre d'aquest grup marcat com a delegat.
+    anonymous_weighted_voting_note: Amb la votació anònima, els resultats només mostren els totals ponderats i els pesos dels vots es bloquegen quan s'obre la votació. Els pesos diferents o alts encara poden revelar què han votat algunes persones.
+    wizard_steps_label: Passos per configurar l'enquesta
+    wizard_step_details: Detalls
+    wizard_step_voters: Votants
+    wizard_step_open_and_close: Obertura i tancament
+    next_voters: 'Següent: Votants'
+    next_open_and_close: 'Següent: Obertura i tancament'
+    open_and_close: Obertura i tancament
+    change_closing_time: Canvia l'hora de tancament
+    when_does_voting_open: Quan s'obre la votació?
+    when_does_voting_close: Quan es tanca la votació?
+    voting_opened_at: Votació oberta %{time}
+    open_voting: Obre la votació
+    open_voting_now: Obre la votació ara
+    schedule_opening_time: Programa l'hora d'obertura
+    schedule_voting: Programa la votació
+    save_as_draft_open_later: Desa com a esborrany (obre més tard)
+    save_draft: Desa l'esborrany
+    poll_saved_as_draft: Desada com a esborrany
+    save_as_draft_hint: L'enquesta es desarà sense obrir ni notificar ningú. Pots editar els detalls, ajustar els pesos dels vots i obrir la votació quan estiguis a punt.
+    custom_weights_draft_hint: Per definir pesos del vot personalitzats abans que s'obri la votació, tria Desa com a esborrany al pas següent.
+    direct_poll_self_voter_hint: Se t'inclourà automàticament com a votant. Afegeix qui vulguis convidar per nom o correu electrònic.
+    add_voters_before_opening: Afegeix almenys un votant abans d'obrir la votació
+    voting_opened: Votació oberta
+    voting_scheduled: Votació programada
   poll_receipts_page:
     participation_status_requires_min_votes: Això mostra qui tenia dret a votar. Només es mostra si cada persona ha votat quan almenys %{count} persones han votat.
     see_votes_if_quorum_reached: Si la votació s'ha tancat i s'ha arribat al quòrum, veureu qui ha votat.
@@ -3299,11 +3317,8 @@ ca:
     oauth_cancelled: S'ha cancel·lat l'inici de sessió
     switching_accounts: Canvi de compte. Si us plau, inicia la sessió amb les dades del teu nou compte.
   poll_common_opening_at_field:
-    voting_opens_immediately: La votació s'obre immediatament
     opening_date: Data d'obertura
     opening_hour: Horari d'obertura
-    scheduled_hint: L'enquesta serà visible però no votable fins a l'hora d'obertura.
-    draft_hint: Aquesta enquesta es desarà com a esborrany. Estableix una data d'obertura o marca "La votació s'obre immediatament" quan estiguis a punt per començar a votar.
   strand_members_list:
     notify_members_or_invite_guests_info: Notifica els membres del grup pel seu nom o convida els que no són membres per correu electrònic. Els convidats poden participar en aquest fil però no tindran accés a altres fils del grup.
     notify_members_info: Introduïu els noms dels membres del grup per notificar-los sobre aquest fil.

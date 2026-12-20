@@ -40,6 +40,7 @@ class Api::V1::MentionsController < ApplicationController
   def count
     load_and_authorize(:topic, :members_autocomplete, optional: true)
     load_and_authorize(:group, :members_autocomplete, optional: true)
+    mentionable = load_and_authorize_mentionable
     group_id = @topic&.group_id || @group&.id
 
     user_ids = mentionable_users
@@ -52,6 +53,11 @@ class Api::V1::MentionsController < ApplicationController
       .where(id: group_id, handle: params_handles)
       .select { |group| current_user.can?(:notify, group) }
       .map(&:id)
+
+    if mentionable && (@topic.nil? || mentionable.topic&.id == @topic.id)
+      user_ids -= mentionable.already_mentioned_user_ids
+      group_ids -= mentionable.already_mentioned_group_ids
+    end
 
     group_user_ids = Membership
       .active
@@ -97,6 +103,16 @@ class Api::V1::MentionsController < ApplicationController
   end
 
   private
+
+  MENTIONABLE_PARAMS = %i[comment discussion poll outcome stance].freeze
+
+  def load_and_authorize_mentionable
+    MENTIONABLE_PARAMS.each do |name|
+      next unless params[:"#{name}_id"].present? || params[:"#{name}_key"].present?
+      return load_and_authorize(name, :show)
+    end
+    nil
+  end
 
   def params_query
     String(params[:q]).strip.delete("\u0000")

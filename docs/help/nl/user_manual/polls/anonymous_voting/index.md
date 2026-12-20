@@ -1,18 +1,18 @@
 ---
 title: Anoniem stemmen
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: abf0e5bc4894efeb
-  how-anonymous-voting-protects-voters: 30cd5b9363cec01b
+  how-anonymous-voting-protects-voters: e177449046bc70fb
   while-voting-is-open: bd10e0784a4142cd
   votes-cannot-be-changed: 103c65b001448bca
   why-anonymous-votes-do-not-have-reasons: 06aaae08f7750ba3
-  results-and-exports: 8d6756cd7c4fec7d
-  participation-verification: d0f809a02a8d4655
+  results-and-exports: 553372a73a850924
+  participation-verification: fc74bcea53ad0407
   reminders: 34717b18d320ebb6
   what-coordinators-and-administrators-can-see: fcf15decc17ad31f
   limits-of-anonymous-voting: 624a4ea495217dbb
@@ -70,7 +70,7 @@ Er is geen gedeelde identificatiecode die deze gegevens met elkaar verbindt. Ing
 
 Deze scheiding vindt plaats wanneer de stem wordt opgeslagen en berust niet op alleen het verbergen van namen in de interface.
 
-![De instelling Anoniem stemmen onder Meer instellingen bij het aanmaken van een peiling](anonymous_setting.png)
+![De instelling Anoniem stemmen bij het aanmaken van een peiling](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Nadat de peiling is gesloten, berekent Loomio het resultaat uit de losgekoppelde
 
 Loomio publiceert geen identificatiecodes van stemmen, volgorde van indiening of tijdstippen van indiening. Peilingexports bevatten alleen samengevoegde resultaten in plaats van een rij voor elke stem. De enige uitzondering is een gesloten STV-verkiezing, die voor een hertelling in BLT-formaat kan worden geëxporteerd. Een BLT-export bevat de rangschikkingen van kandidaten (gegroepeerd wanneer meerdere stembiljetten overeenkomen), zonder de identiteit van kiezers of metadata van stembiljetten.
 
-Wanneer [gewogen stemmen](/en/user_manual/polls/weighted_voting) ook is ingeschakeld voor een anonieme peiling, legt Loomio het stemgewicht van elke stemgerechtigde kiezer vast op het moment dat deze wordt toegevoegd en vergrendelt de stemgewichten zodra het stemmen begint. In plaats van individuele stembiljetten op te slaan, wordt elke inzending direct opgeteld bij de gewogen totalen voor elke optie. Nadat de peiling is gesloten, toont het resultaat alleen gewogen totalen, zonder het aantal kiezers per optie.
+Wanneer [gewogen stemmen](/en/user_manual/polls/weighted_voting) ook is ingeschakeld voor een anonieme peiling, kun je kiezers toevoegen, individuele stemgewichten aanpassen of kiezers verwijderen in **Kiezers beheren** voordat het stemmen begint. Zodra het stemmen begint, worden de stemgewichten permanent vergrendeld en wordt elke inzending direct opgeteld bij de gewogen totalen voor elke optie in plaats van opgeslagen als een individueel stembiljet. Nadat de peiling is gesloten, toont het resultaat alleen gewogen totalen, zonder het aantal kiezers per optie.
 
 Een anonieme peiling kan na het sluiten niet worden heropend.
 
@@ -134,7 +134,7 @@ Groepsleden en de kiezers van de peiling zien ook wanneer elke persoon lid werd 
 
 Omdat iedereen die het resultaat kan zien ook kan zien wie heeft gestemd, kan een eenzijdig resultaat onthullen hoe mensen hebben gestemd. Als bijvoorbeeld elke stem Eens is, was iedereen die heeft gestemd het eens.
 
-Admins kunnen stemgerechtigde kiezers toevoegen zolang stemmen mogelijk is, ook nadat anderen hebben gestemd. Bestaande kiezers kunnen niet uit een anonieme peiling worden verwijderd.
+Admins kunnen stemgerechtigde kiezers toevoegen voordat of terwijl stemmen mogelijk is, ook nadat anderen hebben gestemd. Kiezers kunnen alleen uit een anonieme peiling worden verwijderd voordat het stemmen begint.
 
 <!-- translation-section: reminders -->
 

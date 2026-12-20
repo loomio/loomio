@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 636ef6d4a8c3243e
-  example-scenario: 4d7f0deadb9e92ec
+  introduction: 0dc1d52da1b95d96
+  example-scenario: a9523607967e6165
 generated:
-  introduction: e4cd145af83ab8bb
-  example-scenario: 6c2741b24f01db06
+  introduction: 906ef54c04de3442
+  example-scenario: 282e008802a17538
 title: Kvorum
 title_source: 18ed8b6c5ab90343
 title_generated: 80154cb87cfa5ea2
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -25,7 +25,7 @@ Kvorum är den minsta andel röstberättigade väljare som måste delta för att
 
 Vid [viktad röstning](/en/user_manual/polls/weighted_voting) beräknas kvorum utifrån röstvikter. Mateo har till exempel röstvikten `2`, Ryan har röstvikten `1` och Jo har röstvikten `1`. Om bara Mateo röstar har hälften av den röstberättigade röstvikten deltagit. Om Ryan också röstar når deltagandet 75 procent, vilket uppfyller ett kvorum på 60 procent.
 
-När du skapar en omröstning öppnar du **Fler inställningar**, väljer **Minst** eller **Mer än** under **Kvorum** och anger den procentandel som krävs. Använd **Minst** när den exakta procentandelen uppfyller kvorum (till exempel 60 procent eller högre), eller **Mer än** när deltagandet måste ligga strikt över procentandelen (till exempel mer än 50 procent för absolut majoritet). Lämna procentfältet tomt om inget kvorum krävs.
+När du skapar en omröstning väljer du **Minst** eller **Mer än** under **Kvorum** och anger den procentandel som krävs. Använd **Minst** när den exakta procentandelen uppfyller kvorum (till exempel 60 procent eller högre), eller **Mer än** när deltagandet måste ligga strikt över procentandelen (till exempel mer än 50 procent för absolut majoritet). Lämna procentfältet tomt om inget kvorum krävs.
 
 ![Inställningen Kvorum med ett krav på 60 procents deltagande](./quorum-section.png)
 
@@ -39,7 +39,7 @@ Om en omröstning stängs utan att kvorum uppnås visar Loomio att kvorum inte h
 
 All Hands Sailing Club röstar om 2 800 dollar från klubbens regattareserv till Regional Coastal Championships.
 
-Mateo väljer **Starta en omröstning**, väljer en förslagsmall, fyller i titel, detaljer, alternativ och varaktighet, anger **60** med **Minst** i **Kvorum** under **Fler inställningar**, startar förslaget och bjuder in de fem kommittémedlemmar som ansvarar för regattafinansiering i **Hantera väljare**.
+Mateo väljer **Starta en omröstning**, väljer en förslagsmall, fyller i titel, detaljer och alternativ, anger **60** med **Minst** under **Kvorum**, bjuder in de fem kommittémedlemmar som ansvarar för regattafinansiering i **Hantera väljare** och ställer in omröstningstiderna i **Öppna och stäng**.
 
 Mateo och Ryan håller med. Diagrammet uppdateras, men två av fem röstberättigade väljare innebär bara 40 procents deltagande, så kvorum har ännu inte uppnåtts.
 

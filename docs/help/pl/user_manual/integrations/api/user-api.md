@@ -43,17 +43,17 @@ sections:
   example: 7cab9083deb72c59
   polls: 821dcd89b5460804
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   edit-poll-detailed-options: 2be9b78ff51be3ec
   soft-delete-poll: 740d74b8f48adfd8
@@ -119,17 +119,17 @@ generated:
   example: 36b1ac9d8015f919
   polls: 764acca2147bd924
   create-poll: 848b2840374cec4e
-  params-9: '09f3f6f3c5898fbb'
-  example-12: 4d2f019fba586662
-  poll-many-options: 1af77e48020511fd
-  poll-detailed-options: 76b66d9535a285e4
+  params-9: 56c9ccf1b157e81f
+  example-12: 5816f1683a5b2efd
+  poll-many-options: 6a6de4606a05167c
+  poll-detailed-options: b82d5efed5e6e361
   show-poll: 84600ec73b2cc514
   example-13: 37cf7e72580bb7db
-  list-polls: d58e8b0d364a548a
+  list-polls: a0389947b39efac4
   params-10: b72b3b5fc43d2b03
   example-14: 1ea6e4b3ae021e00
   edit-poll: 8568da2d3d9c47fc
-  params-11: f9101e3bb962cd1c
+  params-11: dd0e2ce17ff603a7
   example-15: 989db1fb46858907
   edit-poll-detailed-options: f903b43117605fe9
   soft-delete-poll: 5f5ef2b9167c188d
@@ -155,9 +155,9 @@ title: API użytkownika
 title_source: c23fb6526b722360
 title_generated: 1fd77ac673bfebd7
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 ---
 
@@ -728,7 +728,8 @@ Utwórz ankietę jako użytkownik, do którego należy klucz API.
 | `poll_options_attributes` | Alternatywa dla `options`: tablica obiektów opcji z nazwami, znaczeniami, pytaniami pomocniczymi, ikonami i kolejnością. Zobacz [Utwórz ankietę ze szczegółowo opisanymi opcjami](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Ciąg znaków, opcjonalny. Wspólne pytanie o powód oddania głosu, używane w typach ankiet bez osobnych pytań dla poszczególnych opcji, takich jak `poll`, `score` i `ranked_choice` |
 | `stance_reason_required` | Ciąg znaków, domyślnie `optional`. Wartości: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Dwie ostatnie dotyczą ikon `disagree` i `block`. W ankietach anonimowych podawanie powodów oddania głosu jest wyłączone |
-| `closing_at` | Ciąg znaków w formacie ISO 8601 lub null, domyślnie null. Przykład: `2026-09-01T12:00:00Z`. Jeśli ma wartość null, głosowanie jest wyłączone, a ankieta jest uznawana za wersję roboczą |
+| `opening_at` | Ciąg znaków w formacie ISO 8601 lub null, domyślnie null. Przykład: `2026-08-25T12:00:00Z`. Jeśli ma wartość null, głosowanie pozostaje zamknięte jako wersja robocza. Ustaw bieżący lub przeszły czas (z przyszłym `closing_at`), aby otworzyć od razu, albo przyszły czas, aby zaplanować otwarcie |
+| `closing_at` | Ciąg znaków w formacie ISO 8601 lub null, domyślnie null. Przykład: `2026-09-01T12:00:00Z`. Musi być w przyszłości, aby głosowanie mogło się otworzyć |
 | `specified_voters_only` | Wartość logiczna, opcjonalna, domyślnie false. Jeśli ma wartość true, głosować mogą tylko wskazane osoby. Jeśli ma wartość false, wszyscy członkowie grupy zostaną zaproszeni do głosowania |
 | `hide_results` | Ciąg znaków, opcjonalny, domyślnie `off`. Wartości: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Wartość logiczna, domyślnie false. Wyświetlaj opcje głosującym w losowej kolejności |
@@ -755,6 +756,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -766,7 +768,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Utwórz wersję roboczą ankiety z wieloma opcjami
 
-Wyślij wszystkie nazwy opcji w tablicy `options`. Pominięcie `closing_at` tworzy wersję roboczą ankiety z wyłączonym głosowaniem; nie ukrywa ankiety przed osobami, które mogą czytać jej wątek. Aby otworzyć głosowanie, dodaj `closing_at` z datą w przyszłości.
+Wyślij wszystkie nazwy opcji w tablicy `options`. Pominięcie `opening_at` (lub `closing_at`) tworzy nieotwartą wersję roboczą ankiety z wyłączonym głosowaniem; nie ukrywa ankiety przed osobami, które mogą czytać jej wątek. Ustaw `opening_at` oraz przyszłą datę `closing_at`, gdy wszystko będzie gotowe do otwarcia głosowania.
 
 Dodaj do tablicy wszystkie nazwy opcji:
 
@@ -861,7 +863,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-W tych przykładach pominięto `closing_at`, więc głosowanie pozostaje wyłączone do czasu ustawienia daty zamknięcia w przyszłości.
+W tych przykładach pominięto `opening_at` i `closing_at`, więc głosowanie pozostaje wyłączone, dopóki nie zostaną ustawione.
 
 <!-- translation-section: show-poll -->
 
@@ -888,7 +890,7 @@ Pobierz listę ankiet w grupie widocznych dla użytkownika, do którego należy 
 
 Aby wyświetlić status decyzji obok dyskusji, pobierz dyskusje i ankiety z tej samej grupy (używając `status=all` dla ankiet) i dopasuj ich wartości `topic_id`. Pobierz wszystkie strony za pomocą `limit` i `offset`. Dyskusja może zawierać kilka ankiet, więc wybierz, która ankieta określa wyświetlany status, na przykład ostatnio utworzona ankieta.
 
-Wartość `closed_at` inna niż null oznacza zamkniętą ankietę, a wartość null w `closing_at` oznacza wersję roboczą. Gdy ankieta ma konkluzję, jej `current_outcome_id` wskazuje rekord w tablicy `outcomes` w odpowiedzi; dopasuj `poll_id` tego rekordu do `id` ankiety.
+Wartość `closed_at` inna niż null oznacza zamkniętą ankietę, a wartość null w `opened_at` oznacza nieotwartą ankietę (zaplanowaną, jeśli ustawiono `opening_at`, w przeciwnym razie wersję roboczą). Gdy ankieta ma konkluzję, jej `current_outcome_id` wskazuje rekord w tablicy `outcomes` w odpowiedzi; dopasuj `poll_id` tego rekordu do `id` ankiety.
 
 W przypadku pojedynczej dyskusji możesz też [odczytać elementy jej wątku](#read-thread) za pomocą `GET /api/user0/threads/:topic_id/items`. Zwraca to ankiety i konkluzje wątku wraz z jego pozostałymi elementami. Pobierz wszystkie strony, aby uwzględnić cały wątek.
 
@@ -937,6 +939,7 @@ Edytuj ankietę jako użytkownik, do którego należy klucz API. Obowiązują te
 | `poll_options_attributes` | Alternatywa dla `options`. Zaktualizuj obiekty ze szczegółami opcji na podstawie `id`, dodaj obiekty bez `id` lub usuń opcję za pomocą `id` i `_destroy: true`. Pominięte opcje pozostają bez zmian |
 | `reason_prompt` | Zaktualizowane wspólne pytanie o powód dla typów ankiet bez osobnych pytań dla poszczególnych opcji |
 | `stance_reason_required` | Zaktualizowany wymóg podania powodu; obowiązują te same wartości co przy tworzeniu ankiety |
+| `opening_at` | Ciąg znaków w formacie ISO 8601 lub null. Ustaw bieżący lub przeszły czas (z co najmniej jednym głosującym i przyszłym `closing_at`), aby od razu otworzyć głosowanie, albo przyszły czas, aby zaplanować otwarcie |
 | `closing_at` | Ciąg znaków w formacie ISO 8601 lub null |
 | `recipient_audience` | `group` lub null. Jeśli `group`, cała grupa otrzyma powiadomienie |
 | `recipient_user_ids` | Tablica ID użytkowników, którzy mają otrzymać powiadomienie lub zaproszenie |

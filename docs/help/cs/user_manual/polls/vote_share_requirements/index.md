@@ -4,21 +4,21 @@ sections:
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: da418f9f585102e8
   eligible-voters-and-votes-cast: c2431fffde2ef572
   different-vote-share-requirements: 6a7ee48d297ec8b7
   detailed-example: 889d2c19de561161
-  exclude-from-votes-cast: 479ea5f779866760
+  exclude-from-votes-cast: b6d50eca3042c3cb
 title: Požadavky na podíl hlasů
 title_source: a654891ca817844e
 title_generated: 56cb31e94e155413
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Při [váženém hlasování](/en/user_manual/polls/weighted_voting) se v obou p
 
 ## Vyloučení možnosti z odevzdaných hlasů
 
-Zaškrtni **Vyloučit z odevzdaných hlasů** u některé z možností odpovědi – nejčastěji **Zdržuji se** –, pokud vaše pravidla započítávají zdržení se hlasování do účasti a kvóra, ale nezahrnují je do procenta odevzdaných hlasů.
+Zaškrtni **Započítat jen do kvóra** u možnosti **Zdržuji se**, pokud vaše pravidla započítávají zdržení se hlasování do účasti a kvóra, aniž by snižovala procento odevzdaných hlasů pro ostatní možnosti.
 
 Například v návrhu s možnostmi **Ano**, **Ne** a **Zdržuji se** znamená vyloučení možnosti **Zdržuji se** z odevzdaných hlasů a nastavení možnosti **Ano** na **Více než 50 %** ze základu **Odevzdané hlasy**, že návrh projde vždy, když více lidí hlasuje **Ano** než **Ne**, bez ohledu na to, kolik lidí zvolí **Zdržuji se**. Každý, kdo hlasuje **Zdržuji se**, se stále započítává do účasti a kvóra.
 

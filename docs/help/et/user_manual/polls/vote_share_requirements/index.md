@@ -4,21 +4,21 @@ sections:
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 3d3d82176a5309af
   eligible-voters-and-votes-cast: 14f05cdae1221176
   different-vote-share-requirements: d64609757db444ce
   detailed-example: 6600fcbe151d6fc8
-  exclude-from-votes-cast: 125ca7a78784b661
+  exclude-from-votes-cast: d9ae1b10059d2c98
 title: Häälte osakaalu nõuded
 title_source: a654891ca817844e
 title_generated: e02f2971f81bc9a8
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Antud häältel põhinev nõue hindab ainult esitatud hääli, sõltumata üldis
 
 ## Valiku väljajätmine antud häältest
 
-Märgi vastusevalikul – enamasti **Erapooletu** – ruut **Jäta antud häältest välja**, kui sinu reeglid arvestavad erapooletuks jäämist osaluse ja kvoorumi hulka, kuid jätavad selle antud häälte protsendist välja.
+Märgi valikul **Erapooletu** ruut **Arvesta ainult kvoorumi hulka**, kui sinu reeglid arvestavad erapooletuks jäämist osaluse ja kvoorumi hulka, vähendamata teiste valikute antud häälte protsenti.
 
 Näiteks kui ettepanekus on valikud **Jah**, **Ei** ja **Erapooletu**, siis valiku **Erapooletu** väljajätmine antud häältest ja valikule **Jah** nõude **Rohkem kui 50% antud häältest** seadmine tähendab, et ettepanek võetakse vastu alati, kui rohkem inimesi hääletab **Jah** kui **Ei**, olenemata sellest, kui paljud valivad **Erapooletu**. Kõik, kes hääletavad **Erapooletu**, arvestatakse siiski osaluse ja kvoorumi hulka.
 

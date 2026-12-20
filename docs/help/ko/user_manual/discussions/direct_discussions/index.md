@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 25385c70e02c6a86
+  introduction: 17fd70cc489af3e5
   contacting-someone-via-a-direct-discussion: e761b193fd485e90
 title: 다이렉트 스레드
 title_source: 565588ff02b16f9f
 title_generated: ed3ddceb3df3fe31
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ translated:
 
 ![초대 입력란에 Ryan Tane이 추가되고 그룹 선택기가 없는 다이렉트 스레드 양식](direct-discussion-example.png)
 
-독립적인 다이렉트 투표를 시작하려면 **다이렉트** 아래의 **투표**를 열고 **새 다이렉트 투표**를 선택하세요. 다이렉트 투표는 초대한 사람에게만 표시됩니다. 투표를 만든 후 [투표자 관리](/en/user_manual/polls/manage_voters)에서 사람이나 이메일 주소를 추가하여 초대하세요.
+독립적인 다이렉트 투표를 시작하려면 **다이렉트** 아래의 **투표**를 열고 **새 다이렉트 투표**를 선택하세요. 다이렉트 투표는 초대한 사람에게만 표시됩니다. 투표를 만들 때 2단계(**투표자**)에서 사람이나 이메일 주소를 추가하거나, 나중에 [투표자 관리](/en/user_manual/polls/manage_voters)를 여세요.
 
 ![다이렉트 스레드를 표시하는 사이드바의 다이렉트 항목](direct-discussion-sidebar.png)
 

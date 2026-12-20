@@ -1,10 +1,10 @@
 ---
 title: Шаблоны апытанняў
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: bea03c95e6f2f0fa
   example-title-details-and-tags: 8ddae6e7092f9aa2
   response-options: 18891acedc4d638a
-  duration-and-settings: f24d27176239004d
+  duration-and-settings: c28344709a857a53
   manage-the-template-list: 6ca46485b7a32fdf
   save-a-poll-as-a-template: 699c610f2311edb7
   start-a-new-template: eb9b791465c1023e
@@ -132,7 +132,7 @@ title_generated: 819e1c4bcf2cf380
 
 Задайце працягласць па змаўчанні, якая падыходзіць для большасці выпадкаў выкарыстання шаблону. Пры стварэнні асобнага галасавання можна змяніць час яго закрыцця.
 
-З дапамогай налады **Хто можа галасаваць?** выберыце, якая аўдыторыя будзе папярэдне выбрана ў раздзеле [Кіраванне выбаршчыкамі](../manage_voters/) кожны раз, калі пачынаецца галасаванне па гэтым шаблоне: **Усе ў групе**, **Дэлегаты** або **Толькі выбраныя людзі**.
+З дапамогай налады **Хто можа галасаваць?** выберыце, якая аўдыторыя будзе папярэдне выбрана на кроку 2 (**Выбаршчыкі**) кожны раз, калі пачынаецца галасаванне па гэтым шаблоне: **Усе ў групе**, **Дэлегаты** або **Толькі выбраныя людзі**. Глядзіце раздзел [Кіраванне выбаршчыкамі](../manage_voters/).
 
 Іншыя налады па змаўчанні вызначаюць бачнасць вынікаў, ананімнае галасаванне, [узважанае галасаванне](../weighted_voting/), патрабаванні да прычын галасоў, напаміны, [кворум](../quorum/), [патрабаванні да долі галасоў](../vote_share_requirements/) і асаблівасці асобнага спосабу галасавання. Падрабязнасці глядзіце ў раздзеле [Налады прапаноў і апытанняў](../settings/).
 

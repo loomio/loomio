@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 0377e063b99be85e
-  how-anonymous-voting-protects-voters: 4a2b3b320b5afd95
+  how-anonymous-voting-protects-voters: 1b4a01fc893034f0
   while-voting-is-open: 1db35bc0ba0d3002
   votes-cannot-be-changed: 4a0cd268957e24bb
   why-anonymous-votes-do-not-have-reasons: 373151905e1f4eed
-  results-and-exports: 3760faf6713d2cc4
-  participation-verification: b754fba1ac8ed55c
+  results-and-exports: 2814809f89693855
+  participation-verification: 8dd01c0f3daf9f22
   reminders: 42a673fb0ec9711e
   what-coordinators-and-administrators-can-see: a0105b80b71d0d8f
   limits-of-anonymous-voting: 4d8ffbb149f3f109
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: eef0f924cd215439
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Neid kirjeid ei ühenda ükski ühine ID. Esitatud häältest jäetakse välja k
 
 See eraldamine toimub hääle salvestamisel – see ei tugine pelgalt nimede peitmisele kasutajaliideses.
 
-![Seade Anonüümne hääletamine jaotises Rohkem seadeid hääletuse loomisel](anonymous_setting.png)
+![Seade Anonüümne hääletamine hääletuse loomisel](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Pärast hääletuse sulgemist arvutab Loomio tulemused eraldatud häälte põhja
 
 Loomio ei avalda häälte ID-sid, esitamise järjekorda ega esitamise aegu. Hääletuste eksportfailid sisaldavad ainult koondtulemusi, mitte iga hääle kohta eraldi rida. Ainus erand on suletud STV-valimised, mida saab ülelugemiseks eksportida BLT-vormingus. BLT-eksport loetleb kandidaatide pingeread (grupeerituna, kui mitu sedelit kattuvad) ilma hääletajate isikuandmete või sedeli metaandmeteta.
 
-Kui anonüümsel hääletusel on lubatud ka [kaalutud hääletamine](/en/user_manual/polls/weighted_voting), salvestab Loomio iga hääleõigusliku hääletaja hääle kaalu tema lisamisel ja lukustab kaalud hääletuse avamisel. Üksikute sedelite salvestamise asemel liidetakse iga esitatud hääl otse iga valiku kaalutud kogusummale. Pärast hääletuse sulgemist näitavad tulemused ainult kaalutud kogusummasid, ilma hääletajate arvuta valikute kaupa.
+Kui anonüümsel hääletusel on lubatud ka [kaalutud hääletamine](/en/user_manual/polls/weighted_voting), saad enne hääletamise avamist vaates **Halda hääletajaid** hääletajaid lisada, nende individuaalseid kaale muuta või hääletajaid eemaldada. Kui hääletamine avatakse, lukustuvad kaalud jäädavalt ja iga esitatud hääl liidetakse otse iga valiku kaalutud kogusummale, mitte ei salvestata üksiku sedelina. Pärast hääletuse sulgemist näitavad tulemused ainult kaalutud kogusummasid, ilma hääletajate arvuta valikute kaupa.
 
 Anonüümset hääletust ei saa pärast sulgemist uuesti avada.
 
@@ -134,7 +134,7 @@ Grupi liikmed ja hääletuse hääletajad näevad ka seda, millal iga inimene gr
 
 Kuna kõik, kes näevad tulemusi, näevad ka seda, kes hääletas, võib ühepoolne tulemus paljastada, kuidas inimesed hääletasid. Näiteks kui kõik hääled on Nõus, siis nõustusid kõik, kes hääletasid.
 
-Administraatorid saavad lisada hääleõiguslikke hääletajaid seni, kuni hääletamine on avatud, isegi pärast seda, kui teised on juba hääletanud. Olemasolevaid hääletajaid ei saa anonüümsest hääletusest eemaldada.
+Administraatorid saavad lisada hääleõiguslikke hääletajaid enne hääletamise avamist või seni, kuni hääletamine on avatud, isegi pärast seda, kui teised on juba hääletanud. Hääletajaid saab anonüümsest hääletusest eemaldada ainult enne hääletamise avamist.
 
 <!-- translation-section: reminders -->
 

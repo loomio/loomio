@@ -1121,6 +1121,8 @@ sl:
       poll_announced:
         title: Povabilo k glasovanju
         helptext: Koga bi želeli povabiti k glasovanju?
+      added_without_notification: "%{count} oseb bo dodanih brez obvestila."
+      added_without_notification_singular: 1 oseba bo dodana brez obvestila.
     members_list:
       title: V skupni rabi z
       last_notified: Obveščeni
@@ -2092,9 +2094,7 @@ sl:
     icon: Ikona
     meaning: Pomen
     please_select_an_icon: Izberite ikono
-    meaning_hint: Stavek ali dva, ki pojasnjujeta, kaj pomeni izbira te možnosti. Neobvezno
     prompt: Poziv za razlog
-    prompt_hint: Vprašanje, ki spodbudi volivce, da delijo svoje razloge ali ponovno razmislijo o svojem stališču. Neobvezno
     thumb_up: Palec gor
     thumb_down: Palec navzdol
     thumb_sideways: Palec vstran
@@ -2132,10 +2132,6 @@ sl:
     less_than: Manj kot
     must_be_less_than_100: Mora biti manj kot 100 %
     must_be_greater_than_0: Mora biti več kot 0 %
-    exclude_from_votes_cast: Izključite iz oddanih glasov
-    exclude_from_votes_cast_hint: Še vedno šteje za kvorum, vendar je izključeno iz »% oddanih glasov«
-    exclude_from_vote_weight_cast_hint: Še vedno šteje za kvorum, vendar je izključeno iz »% oddane teže glasov«
-    excluded_from_votes_cast: Izključeno iz oddanih glasov
     requirement_excluding: "%{requirement} (brez %{excluded})"
     name_gt_eligible_vote_weight: "%{name} potrebuje več kot %{percent} % upravičene teže glasov"
     name_lt_eligible_vote_weight: "%{name} mora prejeti manj kot %{percent} % upravičene teže glasov"
@@ -2149,6 +2145,11 @@ sl:
     name_gt_voter_percent: "%{name} potrebuje več kot %{percent} % upravičenih volivcev"
     name_lt_score_percent: "%{name} mora prejeti manj kot %{percent} % oddanih glasov"
     name_lt_voter_percent: "%{name} mora prejeti manj kot %{percent} % upravičenih volivcev"
+    meaning_hint: Neobvezen stavek ali dva o tem, kaj pomeni izbira te možnosti
+    prompt_hint: Neobvezen namig za volivce pri obrazložitvi glasu
+    exclude_from_votes_cast: Šteti samo za kvorum
+    exclude_from_votes_cast_hint: Ne zniža odstotkov drugih možnosti
+    excluded_from_votes_cast: Šteje samo za kvorum
   poll_common:
     write_your_response: Napišite svoj odgovor
     rank_at_least_one_candidate: Razvrstite vsaj enega kandidata
@@ -2399,6 +2400,7 @@ sl:
     anonymous_voting_participant_notice: Glasovanje je anonimno. Po oddaji glasu ga ne morete pregledati ali spremeniti. Rezultati niso na voljo, dokler glasovanje ni zaključeno.
     votes_have_different_weights: Glasovi v tej anketi imajo različno težo, zato nekateri štejejo več kot drugi.
     no_voters_yet: V ta %{poll_type} še ni dodanih volivcev.
+    voting_not_open_yet: Glasovanje se še ni odprlo
   poll_common_collapsed:
     by_who: avtor %{name}
   poll_common_calendar_invite:
@@ -2561,7 +2563,6 @@ sl:
   poll_meeting_time_field:
     add_time_slot: Dodajte časovni okvir
     new_time_slot: Nov termin
-    closing_hour: Zaključna ura
   poll_proposal_vote_form:
     default_reason_placeholder: Prosimo, razložite svojo utemeljitev
     abstain_reason_placeholder: Povejte ljudem, zakaj se ne strinjate s to odločitvijo
@@ -3082,8 +3083,6 @@ sl:
     stance_reason_disabled: Onemogočeno
     stance_reason_is_required: Prosimo, navedite razlog za svoj glas
     limit_reason_length: Omejite razlog na največ 500 znakov
-    save_poll: Shrani anketo
-    start_poll_type: Začni %{poll_type}
     share_poll_type: Deli %{poll_type}
     update: Posodobitev
     add_voters: Dodaj volivce
@@ -3091,7 +3090,6 @@ sl:
     no_notifications_warning: Volivci ne bodo obveščeni. To je uporabno, če izvajate veliko anket in nameravate vse obvestiti pozneje.
     count_voters_added: Dodanih je bilo %{count} volivcev
     poll_type_created: Ustvarjeno je bilo %{poll_type}
-    poll_type_started: "%{poll_type} se je začela"
     poll_type_updated: "%{poll_type} posodobljeno"
     reason_prompt: Razlog za poziv
     each_option_has_own_reason_prompt: Vsaka možnost ima svoj poziv za razlog. Uredite možnost, da si ogledate ali spremenite njen poziv.
@@ -3108,10 +3106,6 @@ sl:
     hide_results_description: Če želite, da ljudje glasujejo, ne da bi videli, kako so glasovali drugi, lahko rezultate skrijete.
     process_helptext: Poimenujte in opišite postopek, ki se uporablja za izvedbo te ankete.
     reminder_helptext: 24 ur pred rokom pošljite obvestilo »Kmalu se zapira«. To lahko poveča udeležbo in ustvari priložnost, da ljudje ponovno premislijo o svojem stališču.
-    voting_duration: Trajanje
-    voting_duration_hint: Kdaj se začne in kdaj se zaključi glasovanje?
-    more_settings: Več nastavitev
-    create_poll_type: Ustvari %{poll_type}
     notify_voters_when_voting_opens: Obvestite volivce, ko se začne glasovanje
     voters_notified_when_opens: Volivci bodo obveščeni, ko se bo glasovanje začelo
     who_may_vote: Kdo lahko glasuje na tej anketi %{poll_type}?
@@ -3146,7 +3140,6 @@ sl:
     set_all_vote_weights_the_same: Vse teže glasov nastavi na enako vrednost
     member_vote_weights_hint: Volivci brez trenutnega članstva v skupini dobijo težo glasu 1
     weighted_voting: Uteženo glasovanje
-    weighted_voting_is_not_available_with_anonymous_voting: Uteženo glasovanje ni na voljo pri anonimnem glasovanju
     use_weighted_voting: Uporabite uteženo glasovanje
     weighted_voting_off_warning: Če izklopite uteženo glasovanje, se utež vseh glasov nastavi na 1. Vse uteži glasov, ki ste jih spremenili za to anketo, bodo izgubljene.
     weighted_voting_on_group: Z vklopom uteženega glasovanja se kopira privzeta teža glasu vsakega člana. Drugi volivci dobijo težo glasu 1.
@@ -3165,6 +3158,31 @@ sl:
     new_group_members_receive_votes: Novi člani skupine samodejno prejmejo glas
     new_thread_members_receive_votes: Novi člani niti samodejno prejmejo glas
     no_delegates_in_group_hint: Ta predloga privzeto uporablja delegate, vendar noben član te skupine še ni označen kot delegat.
+    anonymous_weighted_voting_note: Pri anonimnem glasovanju rezultati prikažejo le utežene seštevke, teže glasov pa se zaklenejo ob odprtju glasovanja. Zelo različne ali velike teže lahko še vedno razkrijejo, kako so nekateri glasovali.
+    wizard_steps_label: Koraki nastavitve ankete
+    wizard_step_details: Podrobnosti
+    wizard_step_voters: Volivci
+    wizard_step_open_and_close: Odprtje in zaprtje
+    next_voters: 'Naprej: Volivci'
+    next_open_and_close: 'Naprej: Odprtje in zaprtje'
+    open_and_close: Odprtje in zaprtje
+    change_closing_time: Spremenite čas zaprtja
+    when_does_voting_open: Kdaj se glasovanje odpre?
+    when_does_voting_close: Kdaj se glasovanje zapre?
+    voting_opened_at: Glasovanje odprto %{time}
+    open_voting: Odprite glasovanje
+    open_voting_now: Odprite glasovanje zdaj
+    schedule_opening_time: Načrtujte čas odprtja
+    schedule_voting: Načrtujte glasovanje
+    save_as_draft_open_later: Shranite kot osnutek (odprite pozneje)
+    save_draft: Shranite osnutek
+    poll_saved_as_draft: Shranjeno kot osnutek
+    save_as_draft_hint: Anketa bo shranjena neodprta brez obvestila komur koli. Ko boste pripravljeni, lahko uredite podrobnosti, prilagodite teže glasov in odprete glasovanje.
+    custom_weights_draft_hint: Če želite pred odprtjem glasovanja nastaviti teže glasov po meri, na naslednjem koraku izberite Shranite kot osnutek.
+    direct_poll_self_voter_hint: Samodejno boste vključeni kot volivec. Vse ostale, ki jih želite povabiti, dodajte po imenu ali e-poštnem naslovu.
+    add_voters_before_opening: Pred odprtjem glasovanja dodajte vsaj enega volivca
+    voting_opened: Glasovanje je odprto
+    voting_scheduled: Glasovanje je načrtovano
   poll_receipts_page:
     participation_status_requires_min_votes: To prikazuje, kdo je bil upravičen do glasovanja. Ali je posamezna oseba glasovala, se prikaže šele, ko glasujejo vsaj %{count} osebe.
     see_votes_if_quorum_reached: Če je glasovanje končano in je dosežen kvorum, boste videli, kdo je glasoval.
@@ -3272,11 +3290,8 @@ sl:
     oauth_cancelled: Prijava je bila preklicana
     switching_accounts: Preklapljanje računov. Prijavite se z novimi podatki o računu.
   poll_common_opening_at_field:
-    voting_opens_immediately: Glasovanje se odpre takoj
     opening_date: Datum odprtja
     opening_hour: Odpiralni čas
-    scheduled_hint: Anketa bo vidna, vendar ne bo mogoče glasovati do odprtja.
-    draft_hint: Ta anketa bo shranjena kot osnutek. Nastavite datum odprtja ali označite možnost »Glasovanje se odpre takoj«, ko boste pripravljeni začeti glasovati.
   strand_members_list:
     notify_members_or_invite_guests_info: Obvesti člane skupine po imenu ali povabi nečlane po e-poštnem naslovu. Povabljeni gostje lahko sodelujejo v tej niti, vendar ne bodo imeli dostopa do drugih niti skupine.
     notify_members_info: Vnesite imena članov skupine, da jih obvestite o tej temi.

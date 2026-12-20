@@ -1,22 +1,22 @@
 ---
 title: 投票割合の要件
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: afa7e7d85f85e090
   eligible-voters-and-votes-cast: ca29e82530f7d57d
   different-vote-share-requirements: 5925399073b8c8d9
   detailed-example: 5614fbc4b343ab18
-  exclude-from-votes-cast: 992bea09b87f9d45
+  exclude-from-votes-cast: f098e4e5358f7706
 title_source: a654891ca817844e
 title_generated: 1ded9d960ce79938
 ---
@@ -49,7 +49,7 @@ title_generated: 1ded9d960ce79938
 
 ## 選択肢を投票数から除外する
 
-ルール上、棄権を参加率や定足数には含めるものの、投票数の割合からは除外したい場合は、回答の選択肢（最も一般的には**棄権**）で**投票数から除外する**にチェックを入れます。
+ルール上、棄権を参加率や定足数には含めるものの、他の選択肢の投票数の割合を薄めたくない場合は、**棄権**の選択肢で**定足数のみにカウント**にチェックを入れます。
 
 例えば、**はい**、**いいえ**、**棄権**の選択肢がある提案で、**棄権**を投票数から除外し、**はい**に**投票数の50%を超える**という要件を設定した場合、**棄権**を選んだ人数にかかわらず、**はい**に投票した人が**いいえ**より多ければ提案は可決されます。**棄権**に投票した人も、参加率と定足数には引き続きカウントされます。
 

@@ -201,6 +201,7 @@ ja:
       templates_cannot_close: テンプレートを閉じることができません
       poll_options_dont_match: Loomioのバグにより、投票を保存できませんでした。現在修正に取り組んでいます。再読み込みしてもう一度お試しください。
       opening_at_before_closing_at: 開始日は終了日より前にする必要があります
+      must_have_voters: 開始する前に、投票者を 1 人以上設定してください
     export:
       title: タイトル
       author: 作成者

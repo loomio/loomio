@@ -1,15 +1,15 @@
 ---
 title: Conversas diretas
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 8f050b8feca360a2
+  introduction: d5ef8e092536724f
   contacting-someone-via-a-direct-discussion: 4d359c4a3b584eda
 title_source: 565588ff02b16f9f
 title_generated: 352a4d13c6e51f7b
@@ -31,7 +31,7 @@ As conversas diretas oferecem os mesmos comentários, enquetes e ferramentas de 
 
 ![Um formulário de conversa direta com Ryan Tane no campo Convidar e sem seletor de grupo](direct-discussion-example.png)
 
-Para iniciar uma enquete direta independente, abra **Enquetes** em **Diretas** e selecione **Nova enquete direta**. Uma enquete direta fica visível apenas para as pessoas que você convida. Depois de criá-la, use [Gerenciar eleitores](/en/user_manual/polls/manage_voters) para convidar pessoas ou endereços de e-mail.
+Para iniciar uma enquete direta independente, abra **Enquetes** em **Diretas** e selecione **Nova enquete direta**. Uma enquete direta fica visível apenas para as pessoas que você convida. Adicione pessoas ou endereços de e-mail na etapa 2 (**Eleitores**) ao criar a enquete, ou abra [Gerenciar eleitores](/en/user_manual/polls/manage_voters) depois.
 
 ![Diretas na barra lateral mostrando conversas diretas](direct-discussion-sidebar.png)
 

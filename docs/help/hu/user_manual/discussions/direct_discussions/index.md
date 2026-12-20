@@ -1,15 +1,15 @@
 ---
 title: Közvetlen szálak
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 0e8c72acab9148c4
+  introduction: 418afd7abbf07f91
   contacting-someone-via-a-direct-discussion: 47bf3ad4c1aaf34c
 title_source: 565588ff02b16f9f
 title_generated: a1c349ac404129d1
@@ -31,7 +31,7 @@ A közvetlen szálakban ugyanazok a hozzászólások, szavazások és formázás
 
 ![Közvetlen szál űrlapja Ryan Tane-nel a Meghív mezőben, csoportválasztó nélkül](direct-discussion-example.png)
 
-Önálló közvetlen szavazás indításához nyisd meg a **Szavazások** részt a **Közvetlen** nézetben, majd válaszd ki az **Új közvetlen szavazás** lehetőséget. A közvetlen szavazást csak azok láthatják, akiket meghívsz. A létrehozása után a [Szavazók kezelése](/en/user_manual/polls/manage_voters) lehetőséggel hívhatsz meg embereket vagy e-mail-címeket.
+Önálló közvetlen szavazás indításához nyisd meg a **Szavazások** részt a **Közvetlen** nézetben, majd válaszd ki az **Új közvetlen szavazás** lehetőséget. A közvetlen szavazást csak azok láthatják, akiket meghívsz. Adj hozzá embereket vagy e-mail-címeket a 2. lépésben (**Szavazók**) a szavazás létrehozása közben, vagy utólag nyisd meg a [Szavazók kezelése](/en/user_manual/polls/manage_voters) lehetőséget.
 
 ![A Közvetlen nézet az oldalsávban, a közvetlen szálak listájával](direct-discussion-sidebar.png)
 

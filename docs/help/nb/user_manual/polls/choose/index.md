@@ -3,7 +3,7 @@ sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -11,18 +11,18 @@ generated:
   introduction: f7d3263214ef9e4d
   when-to-use-choose: fc7ccff360b779d2
   example-set-a-planning-meeting-agenda: c28303bc79a5903a
-  set-up-the-poll: d3df742531f01a61
+  set-up-the-poll: dc95a6f096b6f9ef
   vote: 4e8cb416037cc80c
   read-the-results: da9902092c70d0f6
   share-an-outcome: 1cb8aa51f37463ed
 title: Valg
 title_source: c7f937836f5d82d5
 title_generated: d0e504e5e106b98e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -62,7 +62,7 @@ Sett begge grensene til 1 når deltakerne må velge nøyaktig ett alternativ. Se
 
 Velg blyantikonet ved siden av et alternativ for å legge til en definisjon eller en nærmere forklaring. Dette er nyttig når et kort alternativnavn kan tolkes på ulike måter.
 
-Slå på **Vis alternativene i tilfeldig rekkefølge** under **Flere innstillinger** for å unngå å gi det første alternativet en fordel.
+Slå på **Vis alternativene i tilfeldig rekkefølge** i avstemningsskjemaet for å unngå å gi det første alternativet en fordel.
 
 <!-- translation-section: vote -->
 

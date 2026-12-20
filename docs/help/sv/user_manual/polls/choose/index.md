@@ -3,7 +3,7 @@ sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -11,21 +11,20 @@ generated:
   introduction: 1b878529cc58c38f
   when-to-use-choose: 62890009cb7f3b56
   example-set-a-planning-meeting-agenda: fd47ec0843bc5a52
-  set-up-the-poll: 4ccb213fcae13ef4
+  set-up-the-poll: 3f8da3e3f5664f3d
   vote: b5dc17898abdaa3d
   read-the-results: 166865ed35dcde8d
   share-an-outcome: c42790f2b3903f5e
 title: Val
 title_source: c7f937836f5d82d5
 title_generated: 9845196bfdd634f5
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 needs_review:
   when-to-use-choose: use "Val" instead of "Välja" for "Choose"
-  set-up-the-poll: use "Val" instead of "Välja" for "Choose"
 ---
 
 <!-- translation-section: introduction -->
@@ -61,11 +60,11 @@ Ge omröstningen en konkret fråga som rubrik. Förklara i **Detaljer** vad delt
 
 ![Formuläret för omröstningstypen Val som visar rubrik, detaljer, alternativ samt minimival och maximalt antal valmöjligheter](form.png)
 
-Ställ in båda gränserna på 1 när deltagarna ska välja exakt ett alternativ. Ange ett högre maxvärde när du vill ta fram ett mindre urval. Undvik att tillåta så många val att deltagarna kan välja nästan alla alternativ, eftersom det gör resultatet mindre användbart.
+Ställ in båda gränserna på 1 när deltagarna måste markera exakt ett alternativ. Ange ett högre maxvärde när du vill ta fram ett mindre urval. Undvik att tillåta så många val att deltagarna kan markera nästan alla alternativ, eftersom det gör resultatet mindre användbart.
 
-Välj pennikonen bredvid ett alternativ för att lägga till en definition eller en närmare förklaring. Det är till hjälp när ett kort alternativnamn kan tolkas på olika sätt.
+Klicka på pennikonen bredvid ett alternativ för att lägga till en definition eller en närmare förklaring. Det är till hjälp när ett kort alternativnamn kan tolkas på olika sätt.
 
-Aktivera **Visa alternativ i slumpmässig ordning** under **Fler inställningar** för att undvika att ge det första alternativet en fördel.
+Aktivera **Visa alternativ i slumpmässig ordning** i omröstningsformuläret för att undvika att ge det första alternativet en fördel.
 
 <!-- translation-section: vote -->
 

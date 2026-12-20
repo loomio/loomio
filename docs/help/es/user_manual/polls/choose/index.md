@@ -1,15 +1,15 @@
 ---
 title: Elegir
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: 9cf771d19bd6fd57
   when-to-use-choose: 3eb08fb0dc28be38
   example-set-a-planning-meeting-agenda: 37304be4a2142683
-  set-up-the-poll: 13310b0e7aee0988
+  set-up-the-poll: 341f0b66d5d36944
   vote: 9fd504278947eb34
   read-the-results: 2dff5f7c7dce7651
   share-an-outcome: 83a2940a365a2db6
@@ -62,7 +62,7 @@ Establece ambos límites en 1 cuando los participantes deban elegir exactamente 
 
 Selecciona el icono del lápiz junto a una opción para añadir una definición o una explicación más detallada. Esto resulta útil cuando el nombre breve de una opción puede interpretarse de distintas maneras.
 
-En **Más configuraciones**, activa **Mostrar opciones en orden aleatorio** para evitar dar ventaja a la primera opción.
+Activa **Mostrar opciones en orden aleatorio** en el formulario de la encuesta para evitar dar ventaja a la primera opción.
 
 <!-- translation-section: vote -->
 

@@ -4,21 +4,21 @@ sections:
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: a38d482f9a54ea77
   eligible-voters-and-votes-cast: 2fdde171d67ed5ea
   different-vote-share-requirements: 74df4633f5bfb3ba
   detailed-example: 021e6efbfc416ea3
-  exclude-from-votes-cast: cc248769e1d7131b
+  exclude-from-votes-cast: a6b6c072fb249cb0
 title: Krav til stemmeandel
 title_source: a654891ca817844e
 title_generated: 778ab67ce1681a57
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
   eligible-voters-and-votes-cast: use "kvorum" instead of "quorum" for "quorum"
@@ -52,7 +52,7 @@ Ved [vægtet afstemning](/en/user_manual/polls/weighted_voting) bruges stemmevæ
 
 ## Udelad en mulighed fra afgivne stemmer
 
-Markér **Udelad fra afgivne stemmer** på en svarmulighed – oftest **Stemmer blankt** – når dine regler tæller blanke stemmer med i deltagelse og kvorum, men holder dem ude af procentdelen af afgivne stemmer.
+Markér **Tæl kun med i kvorum** på en **Stemmer blankt**-mulighed, når dine regler tæller blanke stemmer med i deltagelse og kvorum uden at udvande procentdelen af afgivne stemmer for andre muligheder.
 
 I et forslag med **Ja**, **Nej** og **Stemmer blankt** betyder det for eksempel, at hvis du udelader **Stemmer blankt** fra afgivne stemmer og indstiller **Ja** til **Mere end 50% af Afgivne stemmer**, vedtages forslaget, når flere stemmer **Ja** end **Nej**, uanset hvor mange der vælger **Stemmer blankt**. Alle, der vælger **Stemmer blankt**, tæller stadig med i deltagelse og kvorum.
 

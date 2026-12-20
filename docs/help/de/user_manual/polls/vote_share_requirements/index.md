@@ -1,22 +1,22 @@
 ---
 title: Stimmenanteilsanforderungen
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 67c7bdab669646b8
   eligible-voters-and-votes-cast: 9535e64ef16f18b4
   different-vote-share-requirements: 5fad6458d05d2f91
   detailed-example: f9d8d0da95a0755a
-  exclude-from-votes-cast: e7644dec3077ef72
+  exclude-from-votes-cast: 728c87358eaa113d
 title_source: a654891ca817844e
 title_generated: 35ba3ce6df488414
 ---
@@ -49,7 +49,7 @@ Bei der [gewichteten Abstimmung](/en/user_manual/polls/weighted_voting) verwende
 
 ## Eine Option von abgegebenen Stimmen ausschließen
 
-Aktiviere **Von abgegebenen Stimmen ausschließen** bei einer Antwortoption – meist bei **Enthaltung** –, wenn deine Regeln Enthaltungen bei der Beteiligung und beim Quorum mitzählen, sie aber beim Prozentsatz der abgegebenen Stimmen unberücksichtigt lassen.
+Aktiviere **Nur für das Quorum zählen** bei einer Option **Enthaltung**, wenn deine Regeln Enthaltungen bei der Beteiligung und beim Quorum mitzählen, ohne den Prozentsatz der abgegebenen Stimmen für andere Optionen zu verwässern.
 
 Beispiel: Bei einem Vorschlag mit **Ja**, **Nein** und **Enthaltung** bedeutet der Ausschluss von **Enthaltung** von den abgegebenen Stimmen und die Einstellung **Mehr als 50 % der abgegebenen Stimmen** für **Ja**, dass der Vorschlag immer dann angenommen wird, wenn mehr Personen für **Ja** als für **Nein** stimmen, unabhängig davon, wie viele **Enthaltung** wählen. Wer mit **Enthaltung** stimmt, zählt weiterhin für die Beteiligung und das Quorum.
 

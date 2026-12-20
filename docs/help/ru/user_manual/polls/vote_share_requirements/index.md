@@ -1,22 +1,22 @@
 ---
 title: Требования к доле голосов
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: ba891eafa4a0b799
   eligible-voters-and-votes-cast: dc327d6418ff2760
   different-vote-share-requirements: 63b399fa00705ffb
   detailed-example: fe59733382504f85
-  exclude-from-votes-cast: e1722d663e0b6427
+  exclude-from-votes-cast: 69e08f530c0d701b
 title_source: a654891ca817844e
 title_generated: 735be600f6b03c10
 ---
@@ -49,7 +49,7 @@ title_generated: 735be600f6b03c10
 
 ## Исключение варианта из поданных голосов
 
-Установите флажок **Исключить из поданных голосов** для варианта ответа — чаще всего это **Воздержаться** — если ваши правила учитывают воздержавшихся при подсчёте участия и кворума, но не включают их в процент поданных голосов.
+Установите флажок **Учитывать только для кворума** для варианта **Воздержаться**, если ваши правила учитывают воздержавшихся при подсчёте участия и кворума, не уменьшая при этом процент поданных голосов за другие варианты.
 
 Например, в предложении с вариантами **Да**, **Нет** и **Воздержаться** исключение варианта **Воздержаться** из поданных голосов и установка для варианта **Да** требования **Более 50% от Поданных голосов** означает, что предложение принимается, когда больше людей голосуют **Да**, чем **Нет**, независимо от того, сколько человек выбрали **Воздержаться**. Каждый, кто голосует **Воздержаться**, по-прежнему учитывается при подсчёте участия и кворума.
 

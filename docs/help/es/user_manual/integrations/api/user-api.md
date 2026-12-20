@@ -1,10 +1,10 @@
 ---
 title: API de usuario
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: c1ed8d9579aeec96
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: fe2eaa8f3264a1da
   example-11: 2bae0f9a23d176c5
   create-poll: f5f4b311625296eb
-  params-9: 190f4563b339f7ee
-  example-12: 4e93dc26627a6fd4
+  params-9: 8694ae6cb4d93e2f
+  example-12: fca5ed2ce47ba409
   show-poll: f853ba0eb1702b7c
   example-13: 15f9cb73460815ca
-  list-polls: 2ab1a3f7a8e271e4
+  list-polls: ee6923bd2dc427cf
   params-10: f87fe79e309333f4
   example-14: 48fb25df253268d3
   edit-poll: 5c64b8aaa512f9d2
-  params-11: 61876514e0586f34
+  params-11: 6fa90a79b4ab3abb
   example-15: 27f27f9f42cd5116
   soft-delete-poll: c916f0b1cafcbf0b
   example-16: 03b41b26b585f21b
@@ -154,8 +154,8 @@ generated:
   polls: 7a7697d9ed7d7ebc
   threads: d445e2cafcaeba21
   request-bodies: 60c2fa5cf2f1f2d3
-  poll-many-options: 5b1553c5821f6189
-  poll-detailed-options: 8401aede7f014880
+  poll-many-options: bc1e3696e5f7071b
+  poll-detailed-options: 01d8c27467102a8f
   edit-poll-detailed-options: '082cf04c5ae031db'
 title_source: c23fb6526b722360
 title_generated: 5bccf15677959a14
@@ -730,7 +730,8 @@ Crea una encuesta como el usuario de la clave de API.
 | `poll_options_attributes` | Alternativa a `options`: un array de objetos de opciones con nombres, significados, preguntas, iconos y orden. Consulta [Crear una encuesta con opciones detalladas](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Cadena de texto, opcional. Pregunta compartida para el motivo del voto, utilizada por los tipos de encuesta sin preguntas por opción, como `poll`, `score` y `ranked_choice` |
 | `stance_reason_required` | Cadena de texto, `optional` por defecto. Valores: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Los dos últimos se aplican a los iconos `disagree` y `block`. Las encuestas anónimas deshabilitan los motivos del voto |
-| `closing_at` | Cadena de texto en formato ISO 8601 o null, null por defecto. Ejemplo: `2026-09-01T12:00:00Z`. Si es null, la votación está deshabilitada y la encuesta se considera en preparación |
+| `opening_at` | Cadena de texto en formato ISO 8601 o null, null por defecto. Ejemplo: `2026-08-25T12:00:00Z`. Si es null, la votación permanece cerrada como borrador. Establécelo en la hora actual o en una pasada (con un valor futuro de `closing_at`) para abrirla de inmediato, o en una hora futura para programar la apertura |
+| `closing_at` | Cadena de texto en formato ISO 8601 o null, null por defecto. Ejemplo: `2026-09-01T12:00:00Z`. Debe ser una fecha futura para que se abra la votación |
 | `specified_voters_only` | Booleano, opcional, false por defecto. Si es true, solo pueden votar las personas especificadas. Si es false, se invitará a votar a todas las personas del grupo |
 | `hide_results` | Cadena de texto, opcional, `off` por defecto. Valores: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Booleano, false por defecto. Muestra las opciones a los votantes en orden aleatorio |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Crear un borrador de encuesta con muchas opciones
 
-Envía todos los nombres de las opciones en el array `options`. Omitir `closing_at` crea una encuesta en preparación con la votación deshabilitada; no oculta la encuesta a las personas que pueden leer el hilo. Añade un valor futuro de `closing_at` cuando estés listo para abrir la votación.
+Envía todos los nombres de las opciones en el array `options`. Omitir `opening_at` (o `closing_at`) crea un borrador de encuesta sin abrir con la votación deshabilitada; no oculta la encuesta a las personas que pueden leer el hilo. Establece `opening_at` y un valor futuro de `closing_at` cuando estés listo para abrir la votación.
 
 Añade todos los nombres de tus opciones al array:
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Estos ejemplos omiten `closing_at`, por lo que la votación permanece deshabilitada hasta que se establezca una fecha de cierre futura.
+Estos ejemplos omiten `opening_at` y `closing_at`, por lo que la votación permanece deshabilitada hasta que se establezcan.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ Lista las encuestas de un grupo visibles para el usuario de la clave de API, inc
 
 Para mostrar el estado de las decisiones junto a las discusiones, obtén las discusiones y las encuestas del mismo grupo (usando `status=all` para las encuestas) y relaciona sus valores de `topic_id`. Obtén todas las páginas usando `limit` y `offset`. Una discusión puede tener varias encuestas, así que elige qué encuesta determina el estado que muestras, por ejemplo, la encuesta creada más recientemente.
 
-Un valor de `closed_at` distinto de null identifica una encuesta cerrada y un valor null en `closing_at` indica un borrador. Cuando una encuesta tiene una conclusión, su `current_outcome_id` identifica un registro en el array `outcomes` de la respuesta; relaciona el `poll_id` de ese registro con el `id` de la encuesta.
+Un valor de `closed_at` distinto de null identifica una encuesta cerrada y un valor null en `opened_at` indica una encuesta sin abrir (programada si `opening_at` está establecido; de lo contrario, un borrador). Cuando una encuesta tiene una conclusión, su `current_outcome_id` identifica un registro en el array `outcomes` de la respuesta; relaciona el `poll_id` de ese registro con el `id` de la encuesta.
 
 Para una sola discusión, también puedes [leer los elementos de su hilo](#read-thread) usando `GET /api/user0/threads/:topic_id/items`. Esto devuelve las encuestas y las conclusiones del hilo junto con sus otros elementos. Obtén todas las páginas para incluir el hilo completo.
 
@@ -939,6 +941,7 @@ Edita una encuesta como el usuario de la clave de API. Se aplican los mismos per
 | `poll_options_attributes` | Alternativa a `options`. Actualiza los objetos de opciones detalladas mediante `id`, añade objetos sin `id` o elimina una opción con `id` y `_destroy: true`. Las opciones omitidas permanecen sin cambios |
 | `reason_prompt` | Pregunta compartida actualizada para el motivo del voto en los tipos de encuesta sin preguntas por opción |
 | `stance_reason_required` | Requisito actualizado para el motivo del voto; se aplican los mismos valores que al crear una encuesta |
+| `opening_at` | Cadena de texto en formato ISO 8601 o null. Establécelo en la hora actual o en una pasada (con al menos un votante y un valor futuro de `closing_at`) para abrir la votación de inmediato, o en una hora futura para programar la apertura |
 | `closing_at` | Cadena de texto en formato ISO 8601 o null |
 | `recipient_audience` | `group` o null. Si es `group`, se notificará a todo el grupo |
 | `recipient_user_ids` | Array de IDs de usuarios a quienes notificar o invitar |

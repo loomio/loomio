@@ -1,22 +1,22 @@
 ---
 title: Патрабаванні да долі галасоў
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: c3a5b4a49eeda5cc
   eligible-voters-and-votes-cast: 634d1ecc3208770c
   different-vote-share-requirements: e8f1986fc0b0d6b1
   detailed-example: 4fd57c34ad17960c
-  exclude-from-votes-cast: 7945eef97edf2e0a
+  exclude-from-votes-cast: ab23ca3675558ba4
 title_source: a654891ca817844e
 title_generated: e7709507f111990f
 ---
@@ -49,7 +49,7 @@ title_generated: e7709507f111990f
 
 ## Выключэнне варыянта з аддадзеных галасоў
 
-Адзначце **Выключыць з аддадзеных галасоў** для варыянта адказу — часцей за ўсё **Устрымацца** — калі вашы правілы ўлічваюць устрыманні пры падліку ўдзелу і кворуму, але не ўключаюць іх у працэнт аддадзеных галасоў.
+Адзначце **Улічваць толькі для кворуму** для варыянта **Устрымацца**, калі вашы правілы ўлічваюць устрыманні пры падліку ўдзелу і кворуму, не памяншаючы працэнт аддадзеных галасоў за іншыя варыянты.
 
 Напрыклад, у прапанове з варыянтамі **Так**, **Не** і **Устрымацца** выключэнне варыянта **Устрымацца** з аддадзеных галасоў і ўсталяванне для **Так** патрабавання **Больш за 50% аддадзеных галасоў** азначае, што прапанова праходзіць кожны раз, калі за **Так** прагаласавалі больш людзей, чым за **Не**, незалежна ад таго, колькі выбралі **Устрымацца**. Усе, хто галасуе **Устрымацца**, усё роўна ўлічваюцца пры падліку ўдзелу і кворуму.
 

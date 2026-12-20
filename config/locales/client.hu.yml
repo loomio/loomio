@@ -1127,6 +1127,8 @@ hu:
       poll_announced:
         title: Szavazásra felhívás
         helptext: Kit szeretnél meghívni szavazásra?
+      added_without_notification: "%{count} fő értesítés nélkül lesz hozzáadva."
+      added_without_notification_singular: 1 fő értesítés nélkül lesz hozzáadva.
     members_list:
       title: Megosztva vele
       last_notified: Értesített
@@ -2103,9 +2105,7 @@ hu:
     icon: Ikon
     meaning: Jelentése
     please_select_an_icon: Kérjük, válasszon egy ikont
-    meaning_hint: Egy mondat, amely elmagyarázza, mit jelent ennek az opciónak a kiválasztása
     prompt: Indoklás
-    prompt_hint: Olyan kérdés, amely arra készteti a választókat, hogy mondják el érvelésüket vagy gondolják át álláspontjukat.
     thumb_up: hüvelykujj felfelé
     thumb_down: Hüvelykujj lefelé
     thumb_sideways: Hüvelykujj oldalra
@@ -2143,10 +2143,6 @@ hu:
     less_than: Kevesebb mint
     must_be_less_than_100: 100%-nál kevesebbnek kell lennie
     must_be_greater_than_0: 0%-nál nagyobbnak kell lennie
-    exclude_from_votes_cast: Kizárás a leadott szavazatokból
-    exclude_from_votes_cast_hint: Továbbra is beleszámít a határozatképességbe, de kimarad a „leadott szavazatok %-a” számításból
-    exclude_from_vote_weight_cast_hint: Továbbra is beleszámít a határozatképességbe, de kimarad a „leadott szavazati súly %-a” számításból
-    excluded_from_votes_cast: Kizárva a leadott szavazatokból
     requirement_excluding: "%{requirement} (kivéve: %{excluded})"
     name_gt_eligible_vote_weight: "%{name}: a jogosult szavazati súly több mint %{percent}%-a szükséges"
     name_lt_eligible_vote_weight: "%{name}: a jogosult szavazati súly %{percent}%-ánál kevesebbet kell kapnia"
@@ -2160,6 +2156,11 @@ hu:
     name_gt_voter_percent: "%{name}: a jogosult szavazók több mint %{percent}%-a szükséges"
     name_lt_score_percent: "%{name}: a leadott szavazatok %{percent}%-ánál kevesebbet kell kapnia"
     name_lt_voter_percent: "%{name}: a jogosult szavazók %{percent}%-ánál kevesebbet kell kapnia"
+    meaning_hint: Opcionális egy-két mondat arról, mit jelent ennek a lehetőségnek a választása
+    prompt_hint: Opcionális segítő kérdés a szavazóknak a szavazatuk indoklásához
+    exclude_from_votes_cast: Csak a határozatképességbe számít
+    exclude_from_votes_cast_hint: Nem csökkenti a többi lehetőség százalékos arányát
+    excluded_from_votes_cast: Csak a határozatképességbe számít
   poll_common:
     write_your_response: Írd meg a válaszod
     rank_at_least_one_candidate: Rangsorolj legalább egy jelöltet
@@ -2410,6 +2411,7 @@ hu:
     anonymous_voting_participant_notice: A szavazás névtelen. A szavazat beküldése után nem ellenőrizheti vagy módosíthatja azt. Az eredmények csak a szavazás lezárultával érhetők el.
     votes_have_different_weights: Ebben a szavazásban a szavazatok eltérő súllyal bírnak, így egyesek jobban számítanak, mint mások.
     no_voters_yet: Még nem adtak hozzá szavazókat ehhez a(z) %{poll_type} elemhez.
+    voting_not_open_yet: A szavazás még nem nyílt meg
   poll_common_collapsed:
     by_who: tőle %{name}
   poll_common_calendar_invite:
@@ -2572,7 +2574,6 @@ hu:
   poll_meeting_time_field:
     add_time_slot: Idősáv hozzáadása
     new_time_slot: Új időrés
-    closing_hour: Záró óra
   poll_proposal_vote_form:
     default_reason_placeholder: Kérjük, magyarázza meg érvelését
     abstain_reason_placeholder: Mondja meg az embereknek, hogy miért választja ezt a döntést
@@ -3093,8 +3094,6 @@ hu:
     stance_reason_disabled: Mozgáskorlátozott
     stance_reason_is_required: Kérjük, indokolja meg szavazatát
     limit_reason_length: Maximum 500 karakterben adhatja meg az indoklást
-    save_poll: Szavazás mentése
-    start_poll_type: "%{poll_type} indítása"
     share_poll_type: Megosztás %{poll_type}
     update: Frissítés
     add_voters: Szavazók hozzáadása
@@ -3102,7 +3101,6 @@ hu:
     no_notifications_warning: A szavazók nem kapnak értesítést. Ez akkor hasznos, ha sok szavazást futtatsz, és később tervezed, hogy mindenkit értesítesz.
     count_voters_added: "%{count} szavazó hozzáadva"
     poll_type_created: "%{poll_type} létrehozva"
-    poll_type_started: "%{poll_type} elindult"
     poll_type_updated: "%{poll_type} frissítve"
     reason_prompt: Indoklás kérése
     each_option_has_own_reason_prompt: Minden lehetőséghez saját indoklási kérdés tartozik. Szerkeszd a lehetőséget a kérdés megtekintéséhez vagy módosításához.
@@ -3119,10 +3117,6 @@ hu:
     hide_results_description: Ha azt szeretnéd, hogy az emberek ne lássák, hogyan szavaztak mások, elrejtheted az eredményeket.
     process_helptext: Nevezd meg és írd le a szavazás lebonyolításához használt folyamatot.
     reminder_helptext: Küldj egy „Hamarosan lezárul” értesítést 24 órával a határidő előtt. Ez növelheti a részvételt, és lehetőséget adhat az embereknek, hogy átgondolják álláspontjukat.
-    voting_duration: Időtartam
-    voting_duration_hint: Mikor kezdődik és mikor zárul a szavazás?
-    more_settings: További beállítások
-    create_poll_type: "%{poll_type} létrehozása"
     notify_voters_when_voting_opens: Értesítsék a szavazókat a szavazás megkezdéséről
     voters_notified_when_opens: A szavazókat értesíteni fogják, amikor megnyílik a szavazás
     who_may_vote: Kik szavazhatnak ezen a %{poll_type}-on?
@@ -3157,7 +3151,6 @@ hu:
     set_all_vote_weights_the_same: Minden szavazati súlyozásának azonosra állítása
     member_vote_weights_hint: Az aktuális csoporttagsággal nem rendelkező szavazók 1-es szavazati súlyt kapnak
     weighted_voting: Súlyozott szavazás
-    weighted_voting_is_not_available_with_anonymous_voting: A súlyozott szavazás névtelen szavazásnál nem érhető el
     use_weighted_voting: Súlyozott szavazás használata
     weighted_voting_off_warning: A súlyozott szavazás kikapcsolása minden szavazat súlyát 1-re állítja. Az ebben a szavazásban módosított szavazati súlyok elvesznek.
     weighted_voting_on_group: A súlyozott szavazás bekapcsolása minden tag alapértelmezett szavazati súlyát lemásolja. A többi szavazó 1-es szavazati súlyt kap.
@@ -3176,6 +3169,31 @@ hu:
     new_group_members_receive_votes: Az új csoporttagok automatikusan kapnak szavazatot
     new_thread_members_receive_votes: A szál új tagjai automatikusan kapnak szavazatot
     no_delegates_in_group_hint: Ez a sablon alapértelmezés szerint a küldöttekre vonatkozik, de a csoportban még egyetlen tag sincs küldöttként megjelölve.
+    anonymous_weighted_voting_note: Névtelen szavazásnál az eredmények csak a súlyozott összesítéseket mutatják, a szavazati súlyok pedig a szavazás megnyitásakor rögzülnek. Az egyedi vagy nagy súlyok így is elárulhatják, ki hogyan szavazott.
+    wizard_steps_label: Szavazás beállítási lépései
+    wizard_step_details: Részletek
+    wizard_step_voters: Szavazók
+    wizard_step_open_and_close: Nyitás és lezárás
+    next_voters: 'Tovább: Szavazók'
+    next_open_and_close: 'Tovább: Nyitás és lezárás'
+    open_and_close: Nyitás és lezárás
+    change_closing_time: Lezárási idő módosítása
+    when_does_voting_open: Mikor nyíljon meg a szavazás?
+    when_does_voting_close: Mikor záruljon le a szavazás?
+    voting_opened_at: 'A szavazás megnyílt: %{time}'
+    open_voting: Szavazás megnyitása
+    open_voting_now: Szavazás megnyitása most
+    schedule_opening_time: Nyitási idő ütemezése
+    schedule_voting: Szavazás ütemezése
+    save_as_draft_open_later: Mentés piszkozatként (megnyitás később)
+    save_draft: Piszkozat mentése
+    poll_saved_as_draft: Piszkozatként mentve
+    save_as_draft_hint: A szavazás megnyitás és értesítés nélkül lesz elmentve. Később szerkesztheted a részleteket, beállíthatod a szavazati súlyokat, és megnyithatod a szavazást, amikor készen állsz.
+    custom_weights_draft_hint: Ha a szavazás megnyitása előtt egyedi szavazati súlyokat szeretnél beállítani, válaszd a Mentés piszkozatként lehetőséget a következő lépésben.
+    direct_poll_self_voter_hint: Automatikusan szerepelsz a szavazók között. Név vagy e-mail-cím alapján hozzáadhatsz bárki mást, akit meg szeretnél hívni.
+    add_voters_before_opening: Adj hozzá legalább egy szavazót a szavazás megnyitása előtt
+    voting_opened: Szavazás megnyitva
+    voting_scheduled: Szavazás ütemezve
   poll_receipts_page:
     participation_status_requires_min_votes: Ez megmutatja, hogy ki volt jogosult szavazni. Az, hogy egyes személyek szavaztak-e, csak akkor jelenik meg, ha legalább %{count} ember szavazott.
     see_votes_if_quorum_reached: Ha a szavazás lezárult és létrejött a határozatképző létszám, akkor láthatja, hogy kik szavaztak.
@@ -3283,11 +3301,8 @@ hu:
     oauth_cancelled: Bejelentkezés megszakítva
     switching_accounts: Fiókváltás. Kérjük, jelentkezzen be az új fiókadataival.
   poll_common_opening_at_field:
-    voting_opens_immediately: A szavazás azonnal megnyílik
     opening_date: Nyitás dátuma
     opening_hour: Nyitvatartás
-    scheduled_hint: A szavazás látható lesz, de a nyitásig nem lehet rá szavazni.
-    draft_hint: Ez a szavazás vázlatként lesz mentve. Állítson be egy nyitási dátumot, vagy jelölje be a „A szavazás azonnal megnyílik” jelölőnégyzetet, amikor készen áll a szavazás megkezdésére.
   strand_members_list:
     notify_members_or_invite_guests_info: Értesítsd a csoport tagjait név szerint, vagy hívd meg a nem tagokat e-mail címükkel. A meghívott vendégek részt vehetnek ebben a beszélgetésben, de nem férhetnek hozzá a többi csoportbeszélgetéshez.
     notify_members_info: Add meg a csoport tagjainak nevét, hogy értesítsd őket erről a beszélgetésről.

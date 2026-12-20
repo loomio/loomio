@@ -1,22 +1,22 @@
 ---
 title: Szavazati arányra vonatkozó követelmények
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 3b2e52b67498843d
   eligible-voters-and-votes-cast: d34ee034114ffefd
   different-vote-share-requirements: bddc34750b236dbc
   detailed-example: b43da3e11cde793a
-  exclude-from-votes-cast: 40d887a915aa279e
+  exclude-from-votes-cast: 7e70b51b9056fa0f
 title_source: a654891ca817844e
 title_generated: 899d1458530748ec
 ---
@@ -49,7 +49,7 @@ A leadott szavazatokon alapuló követelmény csak a beküldött szavazatokat ve
 
 ## Lehetőség kizárása a leadott szavazatokból
 
-Jelöld be a **Kizárás a leadott szavazatokból** jelölőnégyzetet egy lehetőségnél – leggyakrabban a **Tartózkodik** lehetőségnél –, ha a szabályaitok szerint a tartózkodások beleszámítanak a részvételbe és a határozatképességbe, de nem számítanak bele a leadott szavazatok százalékos arányába.
+Jelöld be a **Csak a határozatképességbe számít** jelölőnégyzetet egy **Tartózkodik** lehetőségnél, ha a szabályaitok szerint a tartózkodások beleszámítanak a részvételbe és a határozatképességbe, anélkül hogy csökkentenék a többi lehetőségre leadott szavazatok százalékos arányát.
 
 Például egy **Igen**, **Nem** és **Tartózkodik** lehetőségeket tartalmazó javaslatban, ha kizárod a **Tartózkodik** lehetőséget a leadott szavazatokból, és az **Igen** lehetőségnél a **Leadott szavazatok** **Több mint 50%** követelményét állítod be, a javaslat akkor megy át, ha többen szavaznak az **Igen** lehetőségre, mint a **Nem** lehetőségre, függetlenül attól, hányan választják a **Tartózkodik** lehetőséget. Aki a **Tartózkodik** lehetőségre szavaz, továbbra is beleszámít a részvételbe és a határozatképességbe.
 

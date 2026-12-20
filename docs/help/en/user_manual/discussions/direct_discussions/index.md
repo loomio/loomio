@@ -14,7 +14,7 @@ Direct threads support the same comments, polls, and formatting tools as group t
 
 ![A direct thread form with Ryan Tane in the Invite field and no group selector](direct-discussion-example.png)
 
-To start a standalone direct poll, open **Polls** under **Direct** and select **New direct poll**. A direct poll is visible only to the people you invite. After creating it, use [Manage voters](/en/user_manual/polls/manage_voters) to invite people or email addresses.
+To start a standalone direct poll, open **Polls** under **Direct** and select **New direct poll**. A direct poll is visible only to the people you invite. Add people or email addresses in step 2 (**Voters**) while creating the poll, or open [Manage voters](/en/user_manual/polls/manage_voters) afterwards.
 
 ![Direct in the sidebar showing direct threads](direct-discussion-sidebar.png)
 

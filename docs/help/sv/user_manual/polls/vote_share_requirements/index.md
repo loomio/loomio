@@ -4,21 +4,21 @@ sections:
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: aa9bfeaff841efe0
   eligible-voters-and-votes-cast: 8f464816dc2371e5
   different-vote-share-requirements: 83a4c4f558b9a999
   detailed-example: deb0c0acc1ffa973
-  exclude-from-votes-cast: a8a054173d5b6f87
+  exclude-from-votes-cast: 7e22ca1a5f93d645
 title: Krav på röstandel
 title_source: a654891ca817844e
 title_generated: 99455ba4a6a229de
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
   eligible-voters-and-votes-cast: use "kvorum" instead of "quorum" for "quorum"
@@ -52,7 +52,7 @@ Med [viktad röstning](/en/user_manual/polls/weighted_voting) används röstvikt
 
 ## Undanta ett alternativ från avgivna röster
 
-Markera **Undanta från avgivna röster** på ett svarsalternativ – oftast **Avstå** – när dina regler räknar avståenden till deltagande och kvorum, men lämnar dem utanför procentandelen avgivna röster.
+Markera **Räkna bara mot kvorum** på ett **Avstå**-alternativ när dina regler räknar avståenden till deltagande och kvorum utan att späda ut procentandelen avgivna röster för andra alternativ.
 
 Till exempel, i ett förslag med **Ja**, **Nej** och **Avstå**, innebär det att om du undantar **Avstå** från avgivna röster och ställer in **Ja** på **Mer än 50 % av Avgivna röster** godkänns förslaget när fler röstar **Ja** än **Nej**, oavsett hur många som väljer **Avstå**. Alla som röstar **Avstå** räknas fortfarande in i deltagandet och kvorum.
 

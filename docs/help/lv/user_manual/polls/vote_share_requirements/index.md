@@ -4,21 +4,21 @@ sections:
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 63423307d9ad1eab
   eligible-voters-and-votes-cast: bbc008c3e93c4594
   different-vote-share-requirements: 5b7b6f1e4c8e2aea
   detailed-example: 7ddc37405b08731a
-  exclude-from-votes-cast: 90090b49a242aebd
+  exclude-from-votes-cast: 4e7f9a57fbf74ad1
 title: Balsu īpatsvara prasības
 title_source: a654891ca817844e
 title_generated: b3e7c9d94d593c1d
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Izmantojot [svērto balsošanu](/en/user_manual/polls/weighted_voting), abās b�
 
 ## Varianta izslēgšana no nodotajām balsīm
 
-Atzīmē **Izslēgt no nodotajām balsīm** pie atbildes varianta — visbiežāk **Atturos** —, ja tavi noteikumi ieskaita atturēšanos līdzdalībā un kvorumā, bet neiekļauj to nodoto balsu procentuālajā aprēķinā.
+Atzīmē **Ieskaitīt tikai kvorumā** pie varianta **Atturos**, ja tavi noteikumi ieskaita atturēšanos līdzdalībā un kvorumā, nesamazinot nodoto balsu procentuālo īpatsvaru citiem variantiem.
 
 Piemēram, priekšlikumā ar variantiem **Jā**, **Nē** un **Atturos**, izslēdzot **Atturos** no nodotajām balsīm un iestatot **Jā** uz **Vairāk nekā 50% no nodotajām balsīm**, priekšlikums tiek pieņemts vienmēr, kad vairāk cilvēku balso **Jā** nekā **Nē**, neatkarīgi no tā, cik daudzi izvēlas **Atturos**. Ikviens, kurš balso **Atturos**, joprojām tiek ieskaitīts līdzdalībā un kvorumā.
 

@@ -1,10 +1,10 @@
 ---
 title: API карыстальніка
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: 0d96054b1bdedfd0
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: a7d51cc04ea7b3ac
   example-11: 13fd898b22167ba3
   create-poll: 8fd53831115706a4
-  params-9: ddbe2b97bbba65fb
-  example-12: 0b1b934b79ccb576
+  params-9: 50f5ff609d4051c4
+  example-12: fa70fb71e3b3a8a8
   show-poll: 4cb01cb105899707
   example-13: 79a80624be3351b7
-  list-polls: ffd870f29a5876f5
+  list-polls: af65d630adc3fa3f
   params-10: 39852b43af2e4048
   example-14: 8834b452bf49f20b
   edit-poll: a2dbada4f26c36b5
-  params-11: d9d7995b76811c19
+  params-11: 2059236b3226d3cf
   example-15: cffbbbdcda903755
   soft-delete-poll: 6b6d400458139f4b
   example-16: 7354e7f8ccaead45
@@ -154,8 +154,8 @@ generated:
   polls: a9a87990e67b734b
   threads: 2e210208230c2de0
   request-bodies: ffa5cf4db166176a
-  poll-many-options: fb342e347c24d940
-  poll-detailed-options: 7fec8945af0dbc6f
+  poll-many-options: 4534252dce53cffd
+  poll-detailed-options: 7be3c3debe947079
   edit-poll-detailed-options: c48075ad27ecf450
 title_source: c23fb6526b722360
 title_generated: 142976b96af3aa95
@@ -730,7 +730,8 @@ curl 'https://www.loomio.com/api/user0/reports?section=users&group_scope=custom&
 | `poll_options_attributes` | Альтэрнатыва `options`: масіў аб’ектаў варыянтаў з назвамі, значэннямі, падказкамі, значкамі і парадкам. Глядзіце [Стварэнне апытання з падрабязнымі варыянтамі](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Радок, неабавязковы. Агульная падказка для прычыны голасу, якая выкарыстоўваецца ў тыпах апытанняў без асобных падказак для варыянтаў, такіх як `poll`, `score` і `ranked_choice` |
 | `stance_reason_required` | Радок, па змаўчанні `optional`. Значэнні: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Апошнія два прымяняюцца да значкоў `disagree` і `block`. У ананімных апытаннях прычыны галасоў адключаны |
-| `closing_at` | Радок у фармаце ISO 8601 або null, па змаўчанні null. Прыклад: `2026-09-01T12:00:00Z`. Калі значэнне null, галасаванне адключана, а апытанне лічыцца незавершаным |
+| `opening_at` | Радок у фармаце ISO 8601 або null, па змаўчанні null. Прыклад: `2026-08-25T12:00:00Z`. Калі null, галасаванне застаецца закрытым як чарнавік. Задайце бягучы або мінулы час (з будучым `closing_at`), каб адкрыць адразу, або будучы час, каб запланаваць адкрыццё |
+| `closing_at` | Радок у фармаце ISO 8601 або null, па змаўчанні null. Прыклад: `2026-09-01T12:00:00Z`. Павінен быць у будучыні, каб галасаванне адкрылася |
 | `specified_voters_only` | Лагічнае значэнне, неабавязковае, па змаўчанні false. Калі true, галасаваць могуць толькі ўказаныя людзі. Калі false, усе ўдзельнікі групы атрымаюць запрашэнне прагаласаваць |
 | `hide_results` | Радок, неабавязковы, па змаўчанні `off`. Значэнні: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Лагічнае значэнне, па змаўчанні false. Паказваць варыянты выбаршчыкам у выпадковым парадку |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Стварэнне чарнавіка апытання з вялікай колькасцю варыянтаў
 
-Перадайце ўсе назвы варыянтаў у масіве `options`. Калі не ўказаць `closing_at`, будзе створана незавершанае апытанне з адключаным галасаваннем; яно застанецца бачным для людзей, якія могуць чытаць яго тэму. Калі вы будзеце гатовыя адкрыць галасаванне, дадайце `closing_at` з датай у будучыні.
+Перадайце ўсе назвы варыянтаў у масіве `options`. Калі не ўказаць `opening_at` (або `closing_at`), будзе створаны неадкрыты чарнавік апытання з адключаным галасаваннем; ён застанецца бачным для людзей, якія могуць чытаць яго тэму. Калі вы будзеце гатовыя адкрыць галасаванне, задайце `opening_at` і будучы час `closing_at`.
 
 Дадайце ўсе назвы вашых варыянтаў у масіў:
 
@@ -802,7 +804,7 @@ curl https://www.loomio.com/api/user0/polls \
 | `prompt` | Радок, неабавязковы. Пытанне пра прычыну, якое паказваецца пры выбары гэтага варыянта ў `proposal`, `count` або `check`. Для іншых тыпаў апытанняў задайце `reason_prompt` для апытання |
 | `icon` | Радок, неабавязковы. Для `proposal`, `count` і `check` выкарыстоўвайце `agree`, `disagree`, `abstain` або `block` |
 | `priority` | Цэлы лік. Парадак варыянтаў, пачынаючы з `0`. Задайце асобнае значэнне прыярытэту для кожнага варыянта; варыянты сустрэчы ўпарадкоўваюцца па даце |
-| `test_operator` | Радок або null, неабавязковы. Патрабаванне да долі галасоў: `gte` азначае не менш за, `lte` — не больш за. Задайце null, каб адключыць патрабаванне |
+| `test_operator` | Радок або null, неабавязковы. Патрабаванне да долі галасоў: `gte` азначае не менш чым, `lte` — не больш чым. Задайце null, каб адключыць патрабаванне |
 | `test_percent` | Цэлы лік, неабавязковы. Працэнт для патрабавання да долі галасоў, ад `0` да `100` |
 | `test_against` | Радок, неабавязковы. `score_percent` параўноўвае долю варыянта ў агульнай суме выстаўленых ацэнак або размеркаваных балаў; `voter_percent` параўноўвае колькасць выбаршчыкаў гэтага варыянта з усімі, хто мае права галасаваць |
 | `id` | Цэлы лік. Уключыце пры рэдагаванні існуючага варыянта; для новага варыянта не ўключайце |
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-У гэтых прыкладах `closing_at` не зададзены, таму галасаванне застаецца адключаным, пакуль не будзе зададзена будучая дата закрыцця.
+У гэтых прыкладах `opening_at` і `closing_at` не зададзеныя, таму галасаванне застаецца адключаным, пакуль яны не будуць зададзеныя.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ curl https://www.loomio.com/api/user0/polls/abc123 \
 
 Каб паказваць стан рашэння побач з абмеркаваннямі, атрымайце абмеркаванні і апытанні адной і той жа групы (выкарыстоўваючы `status=all` для апытанняў) і супастаўце іх значэнні `topic_id`. Атрымайце ўсе старонкі з дапамогай `limit` і `offset`. У абмеркаванні можа быць некалькі апытанняў, таму выберыце, якое апытанне вызначае стан, што вы паказваеце, напрыклад апошняе створанае апытанне.
 
-Значэнне `closed_at`, адрознае ад null, пазначае закрытае апытанне, а значэнне null у `closing_at` пазначае чарнавік. Калі апытанне мае выснову, яго `current_outcome_id` вызначае запіс у масіве `outcomes` у адказе; супастаўце `poll_id` гэтага запісу з `id` апытання.
+Значэнне `closed_at`, адрознае ад null, пазначае закрытае апытанне, а значэнне null у `opened_at` пазначае неадкрытае апытанне (запланаванае, калі зададзены `opening_at`, інакш — чарнавік). Калі апытанне мае выснову, яго `current_outcome_id` вызначае запіс у масіве `outcomes` у адказе; супастаўце `poll_id` гэтага запісу з `id` апытання.
 
 Для асобнага абмеркавання вы таксама можаце [прачытаць элементы яго тэмы](#read-thread) з дапамогай `GET /api/user0/threads/:topic_id/items`. Адказ змяшчае апытанні і высновы тэмы разам з іншымі яе элементамі. Атрымайце ўсе старонкі, каб уключыць тэму цалкам.
 
@@ -939,6 +941,7 @@ curl 'https://www.loomio.com/api/user0/polls?group_id=123' \
 | `poll_options_attributes` | Альтэрнатыва `options`. Абнавіце аб’екты падрабязных варыянтаў па `id`, дадайце аб’екты без `id` або выдаліце варыянт з дапамогай `id` і `_destroy: true`. Варыянты, якія не ўказаны, застаюцца без змен |
 | `reason_prompt` | Абноўленая агульная падказка для прычыны для тыпаў апытанняў без асобных падказак для варыянтаў |
 | `stance_reason_required` | Абноўленае патрабаванне да прычыны; прымяняюцца тыя ж значэнні, што і пры стварэнні апытання |
+| `opening_at` | Радок у фармаце ISO 8601 або null. Задайце бягучы або мінулы час (з прынамсі адным выбаршчыкам і будучым `closing_at`), каб адкрыць галасаванне адразу, або будучы час, каб запланаваць адкрыццё |
 | `closing_at` | Радок у фармаце ISO 8601 або null |
 | `recipient_audience` | `group` або null. Калі `group`, уся група атрымае апавяшчэнне |
 | `recipient_user_ids` | Масіў ID карыстальнікаў, якім трэба даслаць апавяшчэнне або запрашэнне |

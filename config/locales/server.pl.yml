@@ -212,6 +212,7 @@ pl:
       templates_cannot_close: Szablony nie mogą zostać zamknięte
       poll_options_dont_match: Błąd w Loomio uniemożliwił zapisanie Twojego głosu. Pracujemy nad jego rozwiązaniem. Odśwież stronę i spróbuj ponownie.
       opening_at_before_closing_at: Data otwarcia musi być wcześniejsza niż data zamknięcia
+      must_have_voters: Przed otwarciem musi być co najmniej jedna osoba głosująca
     export:
       title: Tytuł
       author: Autor

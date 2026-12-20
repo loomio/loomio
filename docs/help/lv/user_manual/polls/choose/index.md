@@ -3,7 +3,7 @@ sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -11,18 +11,18 @@ generated:
   introduction: 581bd154e4e8e86b
   when-to-use-choose: f6c8fe3a36640a5e
   example-set-a-planning-meeting-agenda: 64b531ce103e3a6b
-  set-up-the-poll: ea98762ff92bc2ee
+  set-up-the-poll: ab32d763767dfe24
   vote: 31d8fc88282e119c
   read-the-results: 88c30ddddb6212de
   share-an-outcome: 9b35744e1815c278
 title: Izvēle
 title_source: c7f937836f5d82d5
 title_generated: 1e43c2c961930c46
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -62,7 +62,7 @@ Iestati abus ierobežojumus uz 1, ja dalībniekiem jāizvēlas tieši viens vari
 
 Noklikšķini uz zīmuļa ikonas blakus variantam, lai pievienotu tā nozīmi vai papildu skaidrojumu. Tas palīdz gadījumos, kad īsu varianta nosaukumu var saprast dažādi.
 
-Sadaļā **Vairāk iestatījumu** ieslēdz **Rādīt variantus nejaušā secībā**, lai nepiešķirtu priekšrocību pirmajam variantam.
+Aptaujas formā ieslēdz **Rādīt variantus nejaušā secībā**, lai nepiešķirtu priekšrocību pirmajam variantam.
 
 <!-- translation-section: vote -->
 

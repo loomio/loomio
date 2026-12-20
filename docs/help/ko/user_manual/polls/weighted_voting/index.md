@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
   results: cbb438f53925b3c1
 generated:
   introduction: 12bc0992e435812e
   set-members-vote-weights: 8107a1ded72998ce
-  use-weighted-voting-in-a-poll: f8a3002ce12aa5f7
+  use-weighted-voting-in-a-poll: 19ae923d2d5faff5
   results: 9ff4ba167553dca4
 title: 가중 투표
 title_source: 0b971991dfcacbab
 title_generated: 2f10f1e6de83dcd5
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ translated:
 
 ## 투표에서 가중 투표 사용
 
-투표 양식에서 **추가 설정**을 열고 **가중 투표 사용**을 선택하세요. 투표가 시작된 후에도 가중 투표를 켜거나 끌 수 있습니다. 가중 투표를 끄면 해당 투표의 모든 투표 가중치가 `1`로 초기화되며, 해당 투표에 별도로 설정한 가중치는 사라집니다.
+투표 양식에서 **가중 투표 사용**을 선택하세요. 투표가 시작된 후에도 가중 투표를 켜거나 끌 수 있습니다. 가중 투표를 끄면 해당 투표의 모든 투표 가중치가 `1`로 초기화되며, 해당 투표에 별도로 설정한 가중치는 사라집니다.
 
 그룹에서 정기적으로 진행하는 절차에 가중 투표를 사용한다면 [투표 템플릿](/en/user_manual/polls/poll_templates)에서 **가중 투표 사용**을 켜세요. 해당 템플릿으로 시작한 투표에는 기본적으로 가중 투표가 적용됩니다.
 
@@ -51,9 +51,16 @@ translated:
 
 가중 투표는 다음 투표 유형에서 사용할 수 있습니다. [제안](/en/user_manual/polls/proposals), [선택](/en/user_manual/polls/choose), [점수](/en/user_manual/polls/score), [배분](/en/user_manual/polls/allocate), [순위](/en/user_manual/polls/rank).
 
-같은 투표 유형에서 가중 투표와 [익명 투표](/en/user_manual/polls/anonymous_voting)를 함께 사용할 수 있습니다. 두 설정이 모두 켜져 있으면 투표가 시작될 때 Loomio가 투표 가중치를 고정하고, 개별 표를 저장하는 대신 각 표를 가중 합계에 바로 더합니다. 결과에는 선택지별 투표자 수 없이 가중 합계만 표시됩니다.
+같은 투표 유형에서 가중 투표와 [익명 투표](/en/user_manual/polls/anonymous_voting)를 함께 사용할 수 있습니다. 두 설정을 모두 켜는 경우 다음과 같이 투표를 설정하세요.
 
-기명 투표에서는 **투표자 관리**를 선택한 다음 이름 옆의 가중치를 선택해 한 투표자의 가중치를 변경하거나, **전체 투표 가중치 설정**을 선택해 모든 투표자의 가중치를 변경할 수 있습니다. 그룹에서 각 멤버의 가중치를 복사하거나 모두에게 같은 값을 부여할 수 있습니다. 그룹 멤버가 아닌 투표자에게는 가중치 `1`이 부여됩니다.
+1. 1단계(**상세 정보**)에서 **익명 투표입니다**와 **가중 투표 사용**을 모두 켜세요.
+2. 2단계(**투표자**)에서 투표할 사람을 선택하세요.
+3. 3단계(**시작 및 마감**)에서 그룹 기본값 외에 개별 투표 가중치를 조정해야 한다면 **임시 저장 (나중에 시작)**을 선택하세요.
+4. 임시 저장된 투표에서 **투표자 관리**를 열어 개별 가중치를 조정하거나 투표자를 삭제한 다음 **투표 시작**을 선택하세요.
+
+투표가 시작되면 투표 가중치가 영구적으로 고정되고, 개별 표로 저장되는 대신 각 표가 가중 합계에 바로 더해집니다. 결과에는 선택지별 투표자 수 없이 가중 합계만 표시됩니다.
+
+**투표자 관리**를 선택한 다음 이름 옆의 가중치를 선택해 한 투표자의 가중치를 변경하거나, **전체 투표 가중치 설정**을 선택해 모든 투표자의 가중치를 변경할 수 있습니다. 그룹에서 각 멤버의 가중치를 복사하거나 모두에게 같은 값을 부여할 수 있습니다. 그룹 멤버가 아닌 투표자에게는 가중치 `1`이 부여됩니다. 익명 가중 투표에서는 투표가 시작되기 전에만 투표 가중치를 변경할 수 있습니다.
 
 ![개별 투표 가중치가 설정된 투표자](poll-voter-weights.png)
 

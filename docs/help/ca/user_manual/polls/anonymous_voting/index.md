@@ -1,12 +1,12 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -19,12 +19,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: dedcb648762a225d
-  how-anonymous-voting-protects-voters: b1c6464269d08d72
+  how-anonymous-voting-protects-voters: 28a21679a477bf2c
   while-voting-is-open: '083f672b85924634'
   votes-cannot-be-changed: d4258ac9f8509976
   why-anonymous-votes-do-not-have-reasons: 3ceeac34fd84a951
-  results-and-exports: 27eac63b56285434
-  participation-verification: 777768cdccb675c2
+  results-and-exports: 0de0298f8b28be5e
+  participation-verification: 6377f2444e13f131
   reminders: 2d8b4b1402c147f3
   what-coordinators-and-administrators-can-see: 90cd8fe5b2c3dbb1
   limits-of-anonymous-voting: ab35eff2517706ed
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: ac3dc0f2ad0a3a56
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Cap identificador compartit connecta aquests registres. Els vots emesos tampoc n
 
 Aquesta separació es fa quan es desa el vot; no es basa simplement a amagar els noms a la interfície.
 
-![La configuració Votació anònima a Més configuracions en crear una enquesta](anonymous_setting.png)
+![La configuració Votació anònima en crear una enquesta](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Un cop es tanca l'enquesta, Loomio calcula els resultats a partir dels vots desv
 
 Loomio no publica els identificadors dels vots, l'ordre d'emissió ni les hores d'emissió. Les exportacions de les enquestes només contenen resultats agregats, en lloc d'una fila per cada vot. L'única excepció són unes eleccions STV tancades, que es poden exportar en format BLT per fer un recompte. Una exportació BLT mostra les classificacions dels candidats (agrupades quan coincideixen diverses paperetes) sense la identitat dels votants ni metadades de les paperetes.
 
-Quan el [vot ponderat](/en/user_manual/polls/weighted_voting) també està activat en una enquesta anònima, Loomio registra una instantània del pes del vot de cada votant elegible quan se l'afegeix i bloqueja els pesos un cop s'obre la votació. En lloc d'emmagatzemar paperetes individuals, cada vot emès se suma directament als totals ponderats de cada opció. Un cop es tanca l'enquesta, els resultats només mostren els totals ponderats, sense el recompte de votants per opció.
+Quan el [vot ponderat](/en/user_manual/polls/weighted_voting) també està activat en una enquesta anònima, pots afegir votants, ajustar els pesos individuals o eliminar votants a **Gestiona els votants** abans que s'obri la votació. Un cop s'obre la votació, els pesos es bloquegen permanentment i cada vot emès se suma directament als totals ponderats de cada opció en lloc d'emmagatzemar-se com una papereta individual. Un cop es tanca l'enquesta, els resultats només mostren els totals ponderats, sense el recompte de votants per opció.
 
 Una enquesta anònima no es pot reobrir un cop tancada.
 
@@ -134,7 +134,7 @@ Els membres del grup i els votants de l'enquesta també veuen quan es va unir ca
 
 Com que tothom que pot veure els resultats pot veure qui ha votat, un resultat en què tots els vots són per a la mateixa opció pot revelar com han votat les persones. Per exemple, si tots els vots són D'acord, totes les persones que han votat hi estaven d'acord.
 
-Els admins poden afegir votants amb dret a vot mentre la votació és oberta, fins i tot després que altres persones hagin votat. No es poden eliminar els votants existents d'una enquesta anònima.
+Els admins poden afegir votants amb dret a vot abans que s'obri la votació o mentre és oberta, fins i tot després que altres persones hagin votat. Només es poden eliminar votants d'una enquesta anònima abans que s'obri la votació.
 
 <!-- translation-section: reminders -->
 

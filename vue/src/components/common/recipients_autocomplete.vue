@@ -397,7 +397,7 @@ div.recipients-autocomplete
     v-model='recipients'
     :search="query"
     :menu="menu"
-    :menu-props="{ location: 'bottom', maxHeight: 240 }"
+    :menu-props="{ location: 'bottom', maxHeight: 310 }"
     @update:search="updateQuery"
     @update:menu="updateMenu"
     @click:clear="clearSearch"

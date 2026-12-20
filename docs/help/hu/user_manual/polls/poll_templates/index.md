@@ -1,10 +1,10 @@
 ---
 title: Szavazási sablonok
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: b1e7952e8b2f712d
   example-title-details-and-tags: c40bcf44faa3517c
   response-options: b7c87e2f6e9d8a96
-  duration-and-settings: 8c29428114ed309b
+  duration-and-settings: 571453b5a6955245
   manage-the-template-list: adf11b272d172003
   save-a-poll-as-a-template: 3e9a9846193ef885
   start-a-new-template: 96f489891aa67208
@@ -132,7 +132,7 @@ Az olyan szavazási módoknál, mint a Javaslat és a Kiválasztás, beállítha
 
 Állíts be olyan alapértelmezett időtartamot, amely a sablon legtöbb használatához megfelelő. A szerző az egyes szavazásoknál módosíthatja a lezárás időpontját.
 
-A **Ki szavazhat?** beállítással választhatod ki, melyik célcsoport legyen előre kiválasztva a [Szavazók kezelése](../manage_voters/) részben, amikor valaki ebből a sablonból indít szavazást: **Mindenki a csoportban**, **Küldöttek** vagy **Csak a kiválasztottak**.
+A **Ki szavazhat?** beállítással választhatod ki, melyik célcsoport legyen előre kiválasztva a 2. lépésben (**Szavazók**), amikor valaki ebből a sablonból indít szavazást: **Mindenki a csoportban**, **Küldöttek** vagy **Csak a kiválasztottak**. Lásd: [Szavazók kezelése](../manage_voters/).
 
 Más alapbeállítások az eredmények láthatóságát, a névtelen szavazást, a [súlyozott szavazást](../weighted_voting/), a szavazatok indoklásának követelményeit, az emlékeztetőket, a [határozatképességet](../quorum/), a [szavazatarányi követelményeket](../vote_share_requirements/) és az adott szavazási mód működését szabályozzák. A részletekről a [Javaslatok és szavazások beállításai](../settings/) oldalon olvashatsz.
 

@@ -1,56 +1,62 @@
 ---
 title: Einstellungen
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: 4dfc411e9ec40783
-  setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: a5eba2fc53c4cfff
-  add-content: 6811509f271e7050
-  voting-options: b47ac1f6083b1a21
-  edit-voting-options: 62c5302c9244cb78
-  opening-time: fb9825029ffac66d
-  more-settings: '09680b2824446948'
-  reminder: 673e6181f026afe0
-  anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 7a344a90df78511e
-  hide-results: a59502626d4b75c6
-  managing-polls: 44d457c956ea2ae5
-  edit-poll: d544d21f39ce060f
+  introduction: 00ff0845f0f8f6fd
+  add-content: e3c7c62bb0425b9d
+  voting-options: 21a5a182cf6ae979
+  edit-voting-options: a72bf7042ff1898c
+  reminder: be3d4e7f9c1e3e29
+  anonymous-voting: e95c834d072182a3
+  vote-reason: b5e9bad6c0539705
+  hide-results: 70edb487a1a04223
+  managing-polls: ba0aa9f0f1421ef5
+  edit-poll: c3ad4afdb94744ec
   notification-history: d74b1b46e1d493c9
-  export-poll: d94d6cba846d9b25
+  export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
-  delete: 6c23f5be74bf5b7f
+  delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: ed1f0dd8bef42c67
-  editing-settings-before-voting-opens: a3e52c6542c3eb4c
+  editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
+  step-1-details: a787b535329cc1a7
+  poll-settings: 232775bd14deff83
+  weighted-voting: e58747a73ac730f0
+  quorum: 4a03e782f0049b22
+  shuffle-options: d43937b617719c18
+  step-2-voters: e1c3e376538b6d84
+  step-3-open-and-close: bb510df97abc8cc7
+  open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: d19c704e7908b1e7
-  setting-up-a-proposal-or-poll: 5d0a4490518b7ba9
-  proposal-and-poll-templates: d9ad89c4720b035f
-  add-content: de8fb8c5c1fb1638
+  introduction: 007a87d6f1526077
+  add-content: a64ce78ce9df8c34
   voting-options: 9fb73d344e5d337c
-  edit-voting-options: 5e47acdbf6ac59c5
-  opening-time: f515d22aa80412c5
-  more-settings: 80f8b6e443610caf
-  reminder: bb9535cc27e10e22
-  anonymous-voting: c7df3b32716078d9
-  vote-reason: 2fc8847d40af8709
-  hide-results: 90e749fe8b1f779e
-  managing-polls: f3d5efad2f9c176d
-  edit-poll: 24ce6e403120e5b6
+  edit-voting-options: 4451e758354b19e5
+  reminder: 3123405a67a7dba7
+  anonymous-voting: 4abd5ab4d00750a7
+  vote-reason: 1a948e5c32df513b
+  hide-results: 10a2beb09ee3ccd2
+  managing-polls: 952a9c4aa2a129f8
+  edit-poll: c5386642e7441ac4
   notification-history: f652d8dd79d90bd1
-  export-poll: 704b091f0772c069
+  export-poll: 9e0535eda885e5da
   print: fe34fadb12265ed7
-  delete: c331184369ac733c
+  delete: bb666bea8fca88a1
   save-bookmark: e5fe80c710dcb4bb
   save-as-template: ae58e0c0f69a622b
-  who-can-vote: 4b55e2be144aec08
-  editing-settings-before-voting-opens: 230ef5d0fb08da39
+  editing-settings-before-voting-opens: 6ce119d0a3870404
+  step-1-details: d1d540014e661146
+  poll-settings: '094fe9bf1144a0b6'
+  weighted-voting: c6b70e294473deb0
+  quorum: 595990dd9eae40dd
+  shuffle-options: eb90257e21439ca7
+  step-2-voters: 9123790c2de46379
+  step-3-open-and-close: 162a728191eb2b86
+  open-change-closing-time-close-and-reopen: c7a95967f27d6679
 title_source: 74a883a037bc227f
 title_generated: f5750a5d7231e1f7
 ---
@@ -59,19 +65,17 @@ title_generated: f5750a5d7231e1f7
 
 # Einstellungen für Vorschläge und Abstimmungen
 
-Lege fest, wie ein Vorschlag oder eine Abstimmung funktioniert, wer abstimmen darf und wie das Ergebnis angezeigt wird. Die meisten Einstellungen stehen dir beim Erstellen oder Bearbeiten einer Abstimmung zur Verfügung.
+Das Erstellen eines Vorschlags oder einer Abstimmung erfolgt in drei Schritten: **1. Details**, **2. Abstimmende** und **3. Öffnen & beenden**. Nichts wird gespeichert oder gesendet, bevor du Schritt 3 abgeschlossen hast. Du kannst also beim Einrichten deiner Abstimmung frei vor- und zurückgehen.
 
-<!-- translation-section: setting-up-a-proposal-or-poll -->
+Nachdem eine Abstimmung gespeichert wurde, können Thread-Admins über die Abstimmungskarte die Details erneut öffnen, Abstimmende verwalten oder den Zeitplan zum Öffnen und Beenden anpassen.
 
-## Einen Vorschlag oder eine Abstimmung einrichten
+<!-- translation-section: step-1-details -->
 
-<!-- translation-section: proposal-and-poll-templates -->
+## Schritt 1: Details
 
-### Vorlagen für Vorschläge und Abstimmungen
+Wähle zunächst eine Vorlage für einen Vorschlag oder eine Abstimmung aus und prüfe dann Titel, Details, Abstimmungsoptionen und Abstimmungseinstellungen.
 
-Wähle die Vorlage für den Vorschlag oder die Abstimmung aus, die du verwenden möchtest.
-
-![Das Vorschlagsformular mit Titel und Details, Abstimmungsoptionen, Dauer und dem eingeklappten Bereich „Weitere Einstellungen“](proposal_new.png)
+![Das Vorschlagsformular mit Titel und Details sowie Abstimmungsoptionen und Einstellungen](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -79,7 +83,7 @@ Wähle die Vorlage für den Vorschlag oder die Abstimmung aus, die du verwenden 
 
 ### Titel und Details
 
-- **Gruppe:** Prüfe, ob die richtige Gruppe für deinen Vorschlag oder deine Abstimmung ausgewählt ist.
+- **Gruppe:** Prüfe beim Erstellen einer eigenständigen Abstimmung, ob die richtige Gruppe ausgewählt ist.
 - **Titel:** Gib deinem Vorschlag oder deiner Abstimmung einen kurzen, klaren Titel.
 - **Details:** Erkläre, worüber die Teilnehmenden entscheiden sollen und was passiert, wenn der Vorschlag angenommen wird.
 
@@ -106,41 +110,44 @@ Wähle das Stiftsymbol neben einer Abstimmungsoption, um sie zu bearbeiten:
 - **Symbol:** Ein Symbol für die Option, etwa Daumen hoch, Daumen runter, Enthaltung oder Veto.
 - **Bedeutung:** Ein Satz, der erklärt, was die Auswahl dieser Option bedeutet.
 - **Aufforderung zur Begründung:** Eine Frage, die Abstimmende auffordert, ihre Wahl zu erklären.
-- **Stimmenanteilsanforderung** und **Von abgegebenen Stimmen ausschließen:** Bei Vorschlägen verfügbar, um Schwellenwerte für Annahme oder Ablehnung festzulegen oder eine Option wie **Enthaltung** von den abgegebenen Stimmen auszuschließen. Siehe [Stimmenanteilsanforderungen](/en/user_manual/polls/vote_share_requirements/).
+- **Stimmenanteilsanforderung** und **Nur für das Quorum zählen:** Bei Vorschlägen verfügbar, um Schwellenwerte für Annahme oder Ablehnung festzulegen oder eine Option wie **Enthaltung** nur für das Quorum zählen zu lassen, ohne die Prozentanteile der anderen Optionen zu verwässern. Siehe [Stimmenanteilsanforderungen](/en/user_manual/polls/vote_share_requirements/).
 
 ![Das Dialogfeld „Abstimmungsoption bearbeiten“ mit Optionsname, Symbol, Bedeutung und Aufforderung zur Begründung](proposal_edit_option.png)
 
-<!-- translation-section: opening-time -->
+<!-- translation-section: poll-settings -->
 
-### Dauer
+### Abstimmungseinstellungen
 
-Standardmäßig beginnt die Abstimmung sofort, wenn du sie startest. Wenn du einen späteren Beginn planen möchtest, entferne das Häkchen bei **Die Abstimmung beginnt sofort.** und wähle ein Startdatum und eine Startzeit.
+Lege direkt unter den Abstimmungsoptionen in Schritt 1 fest, wie Stimmen erfasst, gezählt und angezeigt werden.
 
-So kannst du vor Beginn der Abstimmung Zeit für eine Diskussion einplanen oder Abstimmungen vorbereiten und Abstimmende im Voraus hinzufügen. Teilnehmende können eine geplante Abstimmung vor ihrem Beginn sehen, aber erst ab der Startzeit abstimmen. Unter [Abstimmende verwalten](/en/user_manual/polls/manage_voters) kannst du festlegen, ob Abstimmende benachrichtigt werden, wenn die Abstimmung beginnt.
+![Abstimmungseinstellungen mit anonymer Stimmabgabe, gewichteter Abstimmung, Quorum, Erinnerungen, Sichtbarkeit des Ergebnisses und Begründungen der Stimme](settings_advanced.png)
 
-Um eine geplante Abstimmung vorzeitig zu starten, wähle **Abstimmung bearbeiten**, setze das Häkchen bei **Die Abstimmung beginnt sofort.** und speichere die Änderung.
+<!-- translation-section: anonymous-voting -->
 
-- **Enddatum und Endzeit:** Wähle, wann die Abstimmung endet. Gib den Teilnehmenden genügend Zeit zum Abstimmen. Plane beispielsweise das Ende vor einem Treffen oder vermeide ein Ende am Wochenende, damit Erinnerungen zu einem sinnvollen Zeitpunkt ankommen. Solange die Abstimmung läuft, kannst du sie vorzeitig beenden oder die Endzeit nach hinten verschieben.
+#### Anonyme Stimmabgabe
 
-<!-- translation-section: who-can-vote -->
+Wenn diese Einstellung aktiviert ist, speichert Loomio Stimmen getrennt von der Identität der Abstimmenden. Das Ergebnis bleibt bis zum Ende der Abstimmung ausgeblendet. Abstimmende können keine Begründungen hinzufügen und ihre abgegebene Stimme weder einsehen noch ändern.
 
-### Wer darf abstimmen?
+Unter [Anonyme Stimmabgabe](/en/user_manual/polls/anonymous_voting) findest du Details dazu, wie die Identität der Abstimmenden von den abgegebenen Stimmen getrennt wird, welche Informationen erhalten bleiben und welche Grenzen dieser Schutz hat.
 
-Nachdem du eine Abstimmung gestartet oder geplant hast, öffnet sich automatisch **Abstimmende verwalten**, damit du Stimmen vergeben und Abstimmende optional benachrichtigen kannst. Das Empfängerfeld ist mit der standardmäßigen Gruppe der Abstimmenden aus der Vorlage vorausgefüllt – **Alle in der Gruppe** (oder **Jeder in der Diskussion** in einem direkten Thread), **Delegierte** oder leer für **Nur ausgewählte Personen**.
+> [!WARNING]
+> Sobald eine Abstimmung begonnen hat, kannst du die anonyme Stimmabgabe weder aktivieren noch deaktivieren. Du kannst eine anonyme Abstimmung nach ihrem Ende nicht wieder öffnen.
 
-Du kannst vor dem Einladen anpassen, wer eine Stimme erhält, festlegen, ob neue Gruppen- oder Thread-Mitglieder automatisch eine Stimme erhalten, wenn du deine eigene Gruppe oder deinen eigenen Thread einlädst, und später Abstimmende hinzufügen oder entfernen. Siehe [Abstimmende verwalten](/en/user_manual/polls/manage_voters).
+<!-- translation-section: weighted-voting -->
 
-<!-- translation-section: more-settings -->
+#### Gewichtete Abstimmung
 
-## Weitere Einstellungen
+Aktiviere **Gewichtete Abstimmung verwenden**, um Abstimmenden unterschiedliche Stimmgewichte zuzuweisen. Das Ergebnis zeigt sowohl die einfachen als auch die gewichteten Gesamtzahlen an (oder nur die gewichteten Gesamtzahlen, wenn sie mit anonymer Stimmabgabe kombiniert wird). Siehe [Gewichtete Abstimmung](/en/user_manual/polls/weighted_voting/).
 
-Öffne **Weitere Einstellungen**, um Erinnerungen, anonyme Stimmabgabe, Begründungen der Stimmen, die Sichtbarkeit des Ergebnisses, das [Quorum](/en/user_manual/polls/quorum/), die [gewichtete Abstimmung](/en/user_manual/polls/weighted_voting/) und **Optionen in zufälliger Reihenfolge anzeigen** zu konfigurieren. Letzteres ist bei Abstimmungen mit den Methoden Auswählen, Bewerten, Verteilen und Ordnen verfügbar, um den Einfluss der Reihenfolge auf die Stimmabgabe zu verringern.
+<!-- translation-section: quorum -->
 
-![Der aufgeklappte Bereich „Weitere Einstellungen“ mit Erinnerungen, anonymer Stimmabgabe, Begründungen der Stimmen, Sichtbarkeit des Ergebnisses, Quorum und gewichteter Abstimmung](settings_advanced.png)
+#### Quorum
+
+Lege den Mindestprozentsatz der stimmberechtigten Personen (oder des stimmberechtigten Stimmgewichts) fest, der sich beteiligen muss, damit das Ergebnis gültig ist. Lass das Feld leer, wenn du kein Quorum benötigst. Siehe [Quorum](/en/user_manual/polls/quorum/).
 
 <!-- translation-section: reminder -->
 
-### Erinnerung
+#### Erinnerung
 
 Sende 24 Stunden vor dem Ende der Abstimmung eine Benachrichtigung „Endet bald“, um die Beteiligung zu erhöhen oder Teilnehmenden die Gelegenheit zu geben, ihre Stimme zu überprüfen.
 
@@ -153,20 +160,25 @@ Optionen:
 
 Bei einer anonymen Abstimmung mit einer Dauer von mindestens 24 Stunden erinnert Loomio innerhalb der letzten 24 Stunden automatisch alle stimmberechtigten Personen, die noch nicht abgestimmt haben. Diese Erinnerung kann in den Abstimmungseinstellungen nicht geändert werden.
 
-<!-- translation-section: anonymous-voting -->
+<!-- translation-section: hide-results -->
 
-### Anonyme Stimmabgabe
+#### Ergebnis ausblenden
 
-Wenn diese Einstellung aktiviert ist, speichert Loomio Stimmen getrennt von der Identität der Abstimmenden. Das Ergebnis bleibt bis zum Ende der Abstimmung ausgeblendet. Abstimmende können keine Begründungen hinzufügen und ihre abgegebene Stimme weder einsehen noch ändern.
+Blende das Ergebnis der Abstimmung aus, damit Teilnehmende abstimmen können, ohne zu sehen, wie andere abgestimmt haben:
 
-Unter [Anonyme Stimmabgabe](/en/user_manual/polls/anonymous_voting) findest du Details dazu, wie die Identität der Abstimmenden von den abgegebenen Stimmen getrennt wird, welche Informationen erhalten bleiben und welche Grenzen dieser Schutz hat.
+- **Ergebnis nicht ausblenden:** Stimmen und Begründungen erscheinen, sobald Personen abstimmen.
+- **Bis zur Abgabe einer Stimme:** Teilnehmende können nach der Abgabe ihrer eigenen Stimme sehen, welche Optionen andere gewählt haben und welche Begründungen sie angegeben haben.
+- **Bis zum Ende der Abstimmung:** Das Ergebnis, Antworten auf Stimmen und Erwähnungen in Begründungen bleiben bis zum Ende der Abstimmung ausgeblendet. Du kannst die Endzeit nach hinten verschieben, solange die Abstimmung läuft, sie aber nach ihrem Ende nicht wieder öffnen.
 
-> [!WARNING]
-> Sobald eine Abstimmung begonnen hat, kannst du die anonyme Stimmabgabe weder aktivieren noch deaktivieren. Du kannst eine anonyme Abstimmung nach ihrem Ende nicht wieder öffnen.
+<!-- translation-section: shuffle-options -->
+
+#### Optionen mischen
+
+Wähle **Optionen in zufälliger Reihenfolge anzeigen** (verfügbar für Abstimmungen der Typen Auswählen, Bewerten, Verteilen, Ordnen und STV), um Reihenfolgeeffekte zu verringern.
 
 <!-- translation-section: vote-reason -->
 
-### Begründung der Stimme
+#### Begründung der Stimme
 
 Fordere Abstimmende auf zu erklären, warum sie so abgestimmt haben. Die verfügbaren Einstellungen hängen von der Vorlage ab:
 
@@ -180,26 +192,55 @@ Die bedingten Einstellungen richten sich nach dem Abstimmungssymbol und nicht na
 
 **Begründung auf höchstens 500 Zeichen begrenzen:** Standardmäßig aktiviert, damit Begründungen knapp bleiben. Entferne das Häkchen, um längere Begründungen zuzulassen.
 
-<!-- translation-section: hide-results -->
+Wenn deine Details und Einstellungen fertig sind, wähle **Weiter: Abstimmende**.
 
-### Ergebnis ausblenden
+<!-- translation-section: step-2-voters -->
 
-Blende das Ergebnis der Abstimmung aus, damit Teilnehmende abstimmen können, ohne zu sehen, wie andere abgestimmt haben:
+<a id="who-can-vote"></a>
 
-- **Bis zur Abgabe einer Stimme:** Teilnehmende können nach der Abgabe ihrer eigenen Stimme sehen, welche Optionen andere gewählt haben und welche Begründungen sie angegeben haben.
-- **Bis zum Ende der Abstimmung:** Das Ergebnis, Antworten auf Stimmen und Erwähnungen in Begründungen bleiben bis zum Ende der Abstimmung ausgeblendet. Du kannst die Endzeit nach hinten verschieben, solange die Abstimmung läuft, sie aber nach ihrem Ende nicht wieder öffnen.
+## Schritt 2: Abstimmende
+
+Wähle aus, wer eine Stimme erhält. Das Feld **Abstimmende finden oder einladen** ist mit der Standard-Zielgruppe der Vorlage vorausgefüllt – **Alle in der Gruppe** (oder **Jeder in der Diskussion** in einem direkten Thread), **Delegierte** oder leer für **Nur ausgewählte Personen**.
+
+Du kannst Zielgruppen anpassen, eine Gruppe aufklappen, um einzelne Personen zu entfernen, oder Personen nach Namen oder E-Mail-Adresse hinzufügen. Wenn die eigene Gruppe oder der eigene Thread deiner Abstimmung ausgewählt ist, ist **Stimmen auch an Personen vergeben, die dieser Gruppe später beitreten** (bzw. **diesem Thread später**) standardmäßig aktiviert; deaktiviere die Option für eine feste Liste der Abstimmenden.
+
+Siehe [Abstimmende verwalten](/en/user_manual/polls/manage_voters) für alle Details zum Auswählen von Zielgruppen, Einladen von Gästen und Anpassen individueller Stimmgewichte.
+
+Wähle **Weiter: Öffnen & beenden**, sobald du bereit bist, Zeitplan und Benachrichtigungen festzulegen.
+
+<!-- translation-section: step-3-open-and-close -->
+
+<a id="open-and-close"></a>
+<a id="duration"></a>
+
+## Schritt 3: Öffnen & beenden
+
+Lege fest, wann die Abstimmung öffnet, wann sie endet und ob Abstimmende benachrichtigt werden sollen.
+
+![Der Dialog Öffnen & beenden mit Öffnungsoptionen, Enddatum und Endzeit sowie Benachrichtigungseinstellungen](proposal_open_and_close.png)
+
+- **Wann öffnet die Abstimmung?**
+  - **Abstimmung jetzt öffnen:** Speichert die Abstimmung und öffnet die Stimmabgabe sofort.
+  - **Öffnungszeit planen:** Speichert die Abstimmung und öffnet die Stimmabgabe automatisch zu dem von dir gewählten Datum und Zeitpunkt. Lass **Abstimmende benachrichtigen, wenn die Abstimmung beginnt** aktiviert, um sie beim Öffnen automatisch zu benachrichtigen, oder deaktiviere die Option, um sie still zu öffnen.
+  - **Als Entwurf speichern (später öffnen):** Speichert die Abstimmung ungeöffnet ohne festgelegte Öffnungszeit. Nutze dies, wenn du gemeinsam an den Details arbeiten, Abstimmende nach und nach einladen oder individuelle Stimmgewichte anpassen möchtest, bevor die Stimmabgabe beginnt.
+- **Wann endet die Abstimmung?** Vorausgefüllt anhand der Standarddauer der Vorlage und in deiner lokalen Zeitzone angezeigt. Gib den Teilnehmenden genug Zeit zum Abstimmen – beende die Abstimmung zum Beispiel vor einem Treffen oder vermeide Wochenenden, damit Erinnerungen zu einem passenden Zeitpunkt eintreffen.
+- **Benachrichtigungen senden:** Wenn du die Abstimmung jetzt öffnest, lass **Benachrichtigungen senden** aktiviert, um die ausgewählten Abstimmenden zu benachrichtigen, und füge optional eine kurze Nachricht hinzu, die erklärt, worüber abgestimmt wird. Deaktiviere die Option, um die Abstimmung ohne Benachrichtigungen zu öffnen.
+
+Eine Abstimmung benötigt mindestens eine abstimmende Person und eine Endzeit in der Zukunft, bevor die Stimmabgabe beginnen kann.
 
 <!-- translation-section: editing-settings-before-voting-opens -->
 
-### Einstellungen vor Beginn der Stimmabgabe bearbeiten
+### Bevor die Stimmabgabe beginnt
 
-Bevor die Stimmabgabe beginnt, können alle Personen mit der Berechtigung, die Abstimmung zu bearbeiten, deren Details und Einstellungen ändern. Dazu gehören auch die anonyme Stimmabgabe und die Sichtbarkeit des Ergebnisses. Sobald die Stimmabgabe beginnt, lässt sich die Einstellung zur Anonymität nicht mehr ändern. Ergebnisse, die bis zum Ende der Abstimmung ausgeblendet sind, können dann nicht vorzeitig eingeblendet werden.
+Personen, die den Thread lesen können, sehen eine Entwurfs- oder geplante Abstimmung, können aber erst abstimmen, wenn die Stimmabgabe beginnt. Bevor die Stimmabgabe beginnt, können alle Personen mit der Berechtigung, die Abstimmung zu bearbeiten, noch deren Details, Optionen und Einstellungen ändern – einschließlich anonymer Stimmabgabe und der Sichtbarkeit des Ergebnisses –, und Thread-Admins können unter [Abstimmende verwalten](/en/user_manual/polls/manage_voters) Abstimmende hinzufügen oder entfernen sowie individuelle Stimmgewichte bearbeiten.
+
+Sobald die Stimmabgabe beginnt, ist die Einstellung zur anonymen Stimmabgabe gesperrt, Ergebnisse, die bis zum Ende der Abstimmung ausgeblendet sind, können nicht vorzeitig eingeblendet werden, und bei anonymen Abstimmungen sind das Entfernen von Abstimmenden sowie Stimmgewichte dauerhaft gesperrt.
 
 <!-- translation-section: managing-polls -->
 
-## Abstimmungen verwalten
+## Eine Abstimmung verwalten
 
-Öffne das Drei-Punkte-Menü unten rechts in der Abstimmung.
+Nutze die Aktionsschaltflächen auf der Abstimmungskarte oder öffne das Drei-Punkte-Menü (**⋯**) unten rechts.
 
 ![Eine Abstimmungskarte mit geöffnetem Drei-Punkte-Verwaltungsmenü](proposal_edit.png)
 
@@ -207,7 +248,19 @@ Bevor die Stimmabgabe beginnt, können alle Personen mit der Berechtigung, die A
 
 ### Abstimmung bearbeiten
 
-Wähle **Abstimmung bearbeiten**, um den Inhalt oder die Einstellungen der Abstimmung zu ändern.
+Wähle **Bearbeiten** (in der Aktionsleiste bei Entwurfsabstimmungen oder im Drei-Punkte-Menü), um Titel, Details, Optionen oder Einstellungen der Abstimmung zu ändern.
+
+<!-- translation-section: open-change-closing-time-close-and-reopen -->
+
+<a id="close-early"></a>
+<a id="reopen"></a>
+
+### Öffnen, umplanen, beenden oder wieder öffnen
+
+- **Abstimmung öffnen / Öffnen & beenden:** Bei einer Entwurfs- oder geplanten Abstimmung kannst du die Stimmabgabe sofort öffnen, eine Öffnungszeit planen oder die Endzeit und Öffnungsbenachrichtigungen anpassen.
+- **Endzeit ändern:** Bei einer offenen Abstimmung kannst du Enddatum und Endzeit verlängern oder vorverlegen.
+- **Vorzeitig beenden:** Beende die Stimmabgabe sofort, wenn alle abgestimmt haben oder die Abstimmung nicht mehr offen bleiben muss.
+- **Wieder öffnen:** Lege bei einer beendeten Abstimmung ein neues Enddatum und eine neue Endzeit fest, um wieder abstimmen zu können. Abstimmungen, deren Ergebnisse bis zum Ende der Abstimmung ausgeblendet sind – einschließlich anonymer Abstimmungen –, können nicht wieder geöffnet werden; du kannst ihre Endzeit jedoch verlängern, solange sie noch offen sind.
 
 <!-- translation-section: save-as-template -->
 
@@ -227,9 +280,9 @@ Der **Benachrichtigungsverlauf** zeigt, wer benachrichtigt wurde und ob die jewe
 
 <!-- translation-section: export-poll -->
 
-### Abstimmung exportieren
+### Ergebnis exportieren
 
-Wähle **Exportieren**, um den Status und das Ergebnis der Abstimmung als Tabellendatei (.csv) zur Analyse oder Archivierung herunterzuladen.
+Wähle **Ergebnis exportieren (XLSX)** oder **Ergebnis exportieren (CSV)**, um den Status und das Ergebnis der Abstimmung als Tabellendatei zur Analyse oder Archivierung herunterzuladen. Beendete STV-Wahlen können zum Nachzählen auch im BLT-Format exportiert werden.
 
 <!-- translation-section: print -->
 
@@ -243,7 +296,7 @@ Wähle **Exportieren**, um den Status und das Ergebnis der Abstimmung als Tabell
 
 ### Löschen
 
-Wähle **Löschen** und bestätige, um die Abstimmung dauerhaft zu entfernen. Gelöschte Abstimmungen können nicht wiederhergestellt werden. Im Thread bleibt eine Markierung **Element entfernt** zurück.
+Wähle **Abstimmung löschen** und bestätige, um die Abstimmung dauerhaft zu entfernen. Gelöschte Abstimmungen können nicht wiederhergestellt werden. Im Thread bleibt eine Markierung **Element entfernt** zurück.
 
 <!-- translation-section: save-bookmark -->
 

@@ -1,18 +1,18 @@
 ---
 title: Voto anonimo
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: f43c3ca84ef703cf
-  how-anonymous-voting-protects-voters: a956ba32acf73612
+  how-anonymous-voting-protects-voters: 5fa927bec7753864
   while-voting-is-open: 2894716a4f824561
   votes-cannot-be-changed: f5b192b57a95c5b8
   why-anonymous-votes-do-not-have-reasons: 42552fae3e49278a
-  results-and-exports: 2699467004412f51
-  participation-verification: ed4025bd68f017c2
+  results-and-exports: a35f9d4a1e602114
+  participation-verification: bbf56c6cf7d36fce
   reminders: 436d497a4b8072dc
   what-coordinators-and-administrators-can-see: 4c230fdfefbef1bb
   limits-of-anonymous-voting: 472e39d8e8f1811c
@@ -70,7 +70,7 @@ Nessun identificatore condiviso collega questi dati. I voti inviati non includon
 
 Questa separazione avviene quando il voto viene salvato e non si basa soltanto sul nascondere i nomi nell'interfaccia.
 
-![L'impostazione Voto anonimo in Altre impostazioni durante la creazione di un sondaggio](anonymous_setting.png)
+![L'impostazione Voto anonimo durante la creazione di un sondaggio](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Dopo la chiusura del sondaggio, Loomio calcola i risultati a partire dai voti se
 
 Loomio non pubblica gli identificatori dei voti, l'ordine di invio o gli orari di invio. Le esportazioni dei sondaggi contengono soltanto risultati aggregati anziché una riga per ogni voto. L'unica eccezione è un'elezione STV chiusa, che può essere esportata in formato BLT per ricontare i voti. Un'esportazione BLT elenca gli ordini di preferenza dei candidati (raggruppati quando più schede coincidono), senza le identità degli elettori o i metadati delle schede.
 
-Quando in un sondaggio anonimo è attivo anche il [voto ponderato](/en/user_manual/polls/weighted_voting), Loomio registra il peso del voto di ciascun elettore idoneo al momento dell'aggiunta e blocca i pesi di voto una volta aperta la votazione. Invece di memorizzare le singole schede, ogni voto inviato viene sommato direttamente ai totali ponderati di ciascuna opzione. Dopo la chiusura del sondaggio, i risultati mostrano solo i totali ponderati, senza il numero di elettori per opzione.
+Quando in un sondaggio anonimo è attivo anche il [voto ponderato](/en/user_manual/polls/weighted_voting), puoi aggiungere elettori, modificare i singoli pesi di voto o rimuovere elettori in **Gestisci gli elettori** prima dell'apertura della votazione. Una volta aperta la votazione, i pesi di voto si bloccano in modo permanente e ogni voto inviato viene sommato direttamente ai totali ponderati di ciascuna opzione anziché essere memorizzato come singola scheda. Dopo la chiusura del sondaggio, i risultati mostrano solo i totali ponderati, senza il numero di elettori per opzione.
 
 Un sondaggio anonimo non può essere riaperto dopo la chiusura.
 
@@ -134,7 +134,7 @@ I membri del gruppo e gli elettori del sondaggio vedono anche quando ogni person
 
 Poiché chiunque possa vedere i risultati può vedere chi ha votato, un risultato in cui tutti i voti sono per la stessa opzione può rivelare come hanno votato le persone. Per esempio, se ogni voto è Accordo, tutte le persone che hanno votato erano d'accordo.
 
-Gli amministratori possono aggiungere elettori aventi diritto mentre il sondaggio è aperto, anche dopo che altre persone hanno votato. Gli elettori già presenti non possono essere rimossi da un sondaggio anonimo.
+Gli amministratori possono aggiungere elettori aventi diritto prima dell'apertura della votazione o mentre è aperta, anche dopo che altre persone hanno votato. Gli elettori possono essere rimossi da un sondaggio anonimo solo prima dell'apertura della votazione.
 
 <!-- translation-section: reminders -->
 

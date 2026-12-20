@@ -1,10 +1,10 @@
 ---
 title: תבניות סקר
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: 6faf3959a24d633a
   who-can-manage-templates: 2f0ab3bdaf9d093a
@@ -13,7 +13,7 @@ sections:
   voting-method: 3ad5838dfcb67da0
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
   response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
@@ -27,7 +27,7 @@ generated:
   voting-method: '0699b397b9001692'
   example-title-details-and-tags: c5c66ec400734669
   response-options: db297eacc8c85324
-  duration-and-settings: 7eab7a11edbf5097
+  duration-and-settings: 2d91d152708db3c0
   manage-the-template-list: fa6fb5681da699e2
   save-a-poll-as-a-template: b529135f465aac8d
   start-a-new-template: dbcbe43e16014346
@@ -134,7 +134,7 @@ needs_review:
 
 יש להגדיר משך ברירת מחדל שמתאים לרוב השימושים בתבנית. מי שיצרו את ההצבעה יכולים לשנות את מועד הסגירה שלה.
 
-באמצעות **מי יכול להצביע?** ניתן לבחור איזה קהל יסומן מראש בעמוד [ניהול מצביעים](../manage_voters/) בכל פעם שמתחילים הצבעה מתבנית זו: **כולם בקבוצה**, **נציגים** או **רק אנשים נבחרים**.
+באמצעות **מי יכול להצביע?** ניתן לבחור איזה קהל יסומן מראש בשלב 2 (**מצביעים**) בכל פעם שמתחילים הצבעה מתבנית זו: **כולם בקבוצה**, **נציגים** או **רק אנשים נבחרים**. ניתן לעיין בעמוד [ניהול מצביעים](../manage_voters/).
 
 ברירות מחדל נוספות קובעות את נראות התוצאות, הצבעה אנונימית, [הצבעה משוקללת](../weighted_voting/), דרישות למתן נימוק להצבעה, תזכורות, [מניין](../quorum/), [דרישות שיעור קולות](../vote_share_requirements/) והתנהגות ייחודית לשיטת ההצבעה. לפרטים, ניתן לעיין בעמוד [הגדרות הצעות וסקרים](../settings/).
 

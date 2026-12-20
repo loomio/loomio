@@ -624,6 +624,10 @@ module Dev::Scenarios::AllHandsSailing
     poll_key = params[:poll].presence || "nationals_funding_vote"
     poll = ctx[:polls].fetch(poll_key)
 
+    if params[:draft] == "1"
+      poll.update_columns(opening_at: nil, opened_at: nil, closed_at: nil)
+    end
+
     if params[:uncast_jo] == "1"
       stance = poll.stances.latest.find_by(participant: ctx[:jo])
       StanceService.uncast(stance: stance, actor: ctx[:jo]) if stance&.cast_at?

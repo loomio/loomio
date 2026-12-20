@@ -1,15 +1,15 @@
 ---
 title: Escolher
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: 52fb094541d5954c
   when-to-use-choose: 908fd8712fb9a0cd
   example-set-a-planning-meeting-agenda: db4358cef15804db
-  set-up-the-poll: 5380f9a15b06349a
+  set-up-the-poll: e980b6cb64b105de
   vote: d2c78d47398b0fa8
   read-the-results: 6f9bc370f6a16731
   share-an-outcome: 1c49a600dfca2009
@@ -54,15 +54,15 @@ O All Hands Sailing Club precisa decidir quais assuntos precisam de mais tempo n
 
 ## Configure a enquete
 
-Use uma pergunta específica como título da enquete. Em **Detalhes**, explique o que os participantes devem considerar e como os resultados serão usados. Adicione cada opção e defina **Escolhas mínimas** e **Máxima escolha**.
+Use uma pergunta específica como título da enquete. Em **Detalhes**, explique o que os participantes devem considerar e como o resultado será usado. Adicione cada opção e defina **Escolhas mínimas** e **Máxima escolha**.
 
 ![Formulário da enquete Escolher mostrando o título, os detalhes, as opções e os limites mínimo e máximo de escolhas](form.png)
 
-Defina os dois limites como 1 quando os participantes precisarem escolher exatamente uma opção. Defina um máximo maior quando você quiser criar uma lista de opções selecionadas. Evite permitir tantas escolhas que os participantes possam selecionar quase todas as opções, pois isso torna os resultados menos úteis.
+Defina os dois limites como 1 quando os participantes precisarem escolher exatamente uma opção. Defina um máximo maior quando você quiser criar uma lista de opções selecionadas. Evite permitir tantas escolhas que os participantes possam selecionar quase todas as opções, pois isso torna o resultado menos útil.
 
 Selecione o ícone de lápis ao lado de uma opção para explicar seu significado ou adicionar mais informações. Isso ajuda quando o nome curto de uma opção pode ser interpretado de maneiras diferentes.
 
-Em **Mais configurações**, ative **Mostrar opções em ordem aleatória** para evitar dar vantagem à primeira opção.
+Ative **Mostrar opções em ordem aleatória** no formulário da enquete para evitar dar vantagem à primeira opção.
 
 <!-- translation-section: vote -->
 

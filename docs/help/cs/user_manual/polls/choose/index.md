@@ -3,7 +3,7 @@ sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -11,18 +11,18 @@ generated:
   introduction: 23cbaf80183760a7
   when-to-use-choose: abe9776e67a912ed
   example-set-a-planning-meeting-agenda: 061a2c6d4eb1d92b
-  set-up-the-poll: 3bda1a9db9be5ee8
+  set-up-the-poll: e42e8f4f713e291a
   vote: 72b4e210542331fa
   read-the-results: 65cbaea86ca90b0b
   share-an-outcome: 4ac9e6141cb3f011
 title: Výběr
 title_source: c7f937836f5d82d5
 title_generated: 2d4629ebdf70ba92
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -62,7 +62,7 @@ Nastav oba limity na 1, pokud účastníci musí vybrat právě jednu možnost. 
 
 Vyber ikonu tužky vedle možnosti a doplň její význam nebo další vysvětlení. To pomůže, pokud lze krátký název možnosti chápat různými způsoby.
 
-V části **Další nastavení** zapni **Zobrazit možnosti v náhodném pořadí**, aby první možnost nebyla zvýhodněná.
+Ve formuláři ankety zapni **Zobrazit možnosti v náhodném pořadí**, aby první možnost nebyla zvýhodněná.
 
 <!-- translation-section: vote -->
 

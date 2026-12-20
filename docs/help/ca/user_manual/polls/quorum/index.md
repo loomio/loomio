@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 636ef6d4a8c3243e
-  example-scenario: 4d7f0deadb9e92ec
+  introduction: 0dc1d52da1b95d96
+  example-scenario: a9523607967e6165
 generated:
-  introduction: 2268bbd593d7fc3b
-  example-scenario: 046aa4c3e8d67559
+  introduction: 40a58f6253b05af8
+  example-scenario: 2d5b030591c63734
 title: Quòrum
 title_source: 18ed8b6c5ab90343
 title_generated: 1f0cc25250f2fd10
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -23,7 +23,7 @@ El quòrum és el percentatge mínim de votants amb dret a vot que han de partic
 
 Amb el [vot ponderat](/en/user_manual/polls/weighted_voting), el quòrum es calcula amb els pesos dels vots. Per exemple, Mateo té un pes de `2`, Ryan té un pes d'`1` i Jo té un pes d'`1`. Si només vota Mateo, hi ha participat la meitat del pes total amb dret a vot. Si Ryan també vota, la participació arriba al 75 per cent i compleix un quòrum del 60 per cent.
 
-Quan creïs una enquesta, obre **Més configuracions**, tria **Almenys** o **Més de** a **Quòrum** i introdueix el percentatge requerit. Fes servir **Almenys** quan arribar al percentatge exacte compleixi el quòrum (per exemple, un 60 per cent o més), o **Més de** quan la participació hagi de superar estrictament el percentatge (per exemple, més del 50 per cent per a una majoria estricta). Deixa el percentatge en blanc si no cal quòrum.
+Quan creïs una enquesta, tria **Almenys** o **Més de** a **Quòrum** i introdueix el percentatge requerit. Fes servir **Almenys** quan arribar al percentatge exacte compleixi el quòrum (per exemple, un 60 per cent o més), o **Més de** quan la participació hagi de superar estrictament el percentatge (per exemple, més del 50 per cent per a una majoria estricta). Deixa el percentatge en blanc si no cal quòrum.
 
 ![La configuració de Quòrum amb un quòrum de participació del 60 per cent](./quorum-section.png)
 
@@ -37,7 +37,7 @@ Si una enquesta es tanca sense arribar al quòrum, Loomio mostra que no s'ha ass
 
 All Hands Sailing Club està votant si destina 2.800 $ de la reserva de regates del club als campionats costaners regionals.
 
-Mateo selecciona **Inicia una votació**, tria una plantilla de proposta, completa el títol, els detalls, les opcions i la durada, introdueix **60** amb **Almenys** a **Quòrum**, dins de **Més configuracions**, inicia la proposta i convida els cinc membres del comitè responsables del finançament de les regates a **Gestiona els votants**.
+Mateo selecciona **Inicia una votació**, tria una plantilla de proposta, completa el títol, els detalls i les opcions, introdueix **60** amb **Almenys** a **Quòrum**, convida els cinc membres del comitè responsables del finançament de les regates a **Gestiona els votants** i defineix els horaris de votació a **Obertura i tancament**.
 
 Mateo i Ryan voten D'acord. El gràfic s'actualitza, però dos dels cinc votants amb dret a vot representen només un 40 per cent de participació, de manera que encara no s'ha assolit el quòrum.
 

@@ -1,15 +1,15 @@
 ---
 title: Wählen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: 4d2314110ad86b28
   when-to-use-choose: c2603822f7797682
   example-set-a-planning-meeting-agenda: 7c1f92dfa3c8d2ee
-  set-up-the-poll: f417f9e74c16b0d2
+  set-up-the-poll: e88645ab46247eac
   vote: 2a68fc972b79f4e6
   read-the-results: 4a0d2d1a5fce5e2c
   share-an-outcome: 07a895cb46d18a3a
@@ -62,7 +62,7 @@ Setze beide Grenzen auf 1, wenn Teilnehmende genau eine Option auswählen müsse
 
 Wähle das Stiftsymbol neben einer Option, um ihre Bedeutung oder eine weitere Erklärung hinzuzufügen. Das ist hilfreich, wenn ein kurzer Optionsname unterschiedlich verstanden werden könnte.
 
-Aktiviere unter **Weitere Einstellungen** die Einstellung **Optionen in zufälliger Reihenfolge anzeigen**, damit die erste Option keinen Vorteil erhält.
+Aktiviere im Abstimmungsformular **Optionen in zufälliger Reihenfolge anzeigen**, damit die erste Option keinen Vorteil erhält.
 
 <!-- translation-section: vote -->
 

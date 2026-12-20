@@ -206,6 +206,7 @@ hr:
       templates_cannot_close: Predlošci se ne mogu zatvoriti
       poll_options_dont_match: Greška u Loomiu spriječila je spremanje vašeg glasa. Radimo na rješavanju problema. Molimo vas da ponovno učitate stranicu i pokušate ponovno.
       opening_at_before_closing_at: Datum otvaranja mora biti prije datuma zatvaranja
+      must_have_voters: Prije otvaranja mora postojati barem jedan birač
     export:
       title: Titula
       author: Autor

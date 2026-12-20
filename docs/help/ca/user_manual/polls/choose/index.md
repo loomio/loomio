@@ -3,7 +3,7 @@ sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -11,18 +11,18 @@ generated:
   introduction: '0019c4dd2962754a'
   when-to-use-choose: b168c1a9316c703a
   example-set-a-planning-meeting-agenda: c0f11d4e50483517
-  set-up-the-poll: 140f8767635a0070
+  set-up-the-poll: 4338288de9574583
   vote: 7034fccf34155515
   read-the-results: f03642c2b52dd723
   share-an-outcome: dada05d8f83468fd
 title: Tria
 title_source: c7f937836f5d82d5
 title_generated: d7d2ecb3a70f096b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -62,7 +62,7 @@ Estableix tots dos límits en 1 quan els participants hagin de triar exactament 
 
 Selecciona la icona del llapis al costat d'una opció per afegir-hi el significat o una explicació més detallada. Això és útil quan el nom breu d'una opció es pot interpretar de diverses maneres.
 
-A **Més configuracions**, activa **Mostra les opcions en ordre aleatori** per evitar donar avantatge a la primera opció.
+Activa **Mostra les opcions en ordre aleatori** al formulari de l'enquesta per evitar donar avantatge a la primera opció.
 
 <!-- translation-section: vote -->
 

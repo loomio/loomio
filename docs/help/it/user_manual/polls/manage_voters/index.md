@@ -1,38 +1,36 @@
 ---
 title: Gestisci gli elettori
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: b17a019d31f661d9
-  invite-guests-or-experts: 8cad53202bef398e
-  engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 17ff9099cc6d4e17
-  remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: 8cd3732f96027e4d
-  view-notification-history: 72cd5a6688cb36d2
-  close-early: e09d92a63b72c516
-  reopen: f80ab5f17351d679
-  choose-an-audience: 1e834ad50b699686
-  check-your-recipients: a3c7d47cd2674aed
-  send-the-invitations: cba897c1771abe8c
+  introduction: f7d810a69d1f052c
+  invite-people-to-vote-in-a-poll: c559307ed1c2b261
+  invite-guests-or-experts: f494b173ae42aad1
+  remove-people-from-the-poll: d38ccacc0fb87c04
+  remind-people-to-vote: 29d631b9a1237703
+  view-notification-history: 60811e3a8660b052
+  choose-an-audience: 85a3ee35d89be524
+  check-your-recipients: 56d5d0f926eaec03
+  new-members-setting: 26e335af35ddf358
+  manage-voters-after-saving: 13bc32feee4ee9a8
+  adding-voters-before-vs-after-opening: 3d0ee99cd271ccae
+  remind: 2bec876826565be6
 generated:
-  introduction: 2246b1dffee143a1
-  invite-people-to-vote-in-a-poll: da6fda264c2255b5
-  invite-guests-or-experts: 480f3e1f1d8b37b0
-  engage-people-while-a-poll-is-running: a756d6afc5095bd7
-  add-voters-to-the-poll: 6b6fa3be4c8ccf31
-  remove-people-from-the-poll: fb595fdcf94d6727
-  remind-people-to-vote: 1c229122cda8f552
-  view-notification-history: 26ef70d1ce3ab958
-  close-early: aebe094ccc27a73f
-  reopen: 86e7684e11835b57
-  choose-an-audience: 8fbb7ba6d4bb3659
-  check-your-recipients: 0662cce29b56b599
-  send-the-invitations: ddba6b830484824a
+  introduction: 231ddc4d796962a4
+  invite-people-to-vote-in-a-poll: 1f526e11313dcbf3
+  invite-guests-or-experts: e5b61a4e85e2a8b3
+  remove-people-from-the-poll: b0ac4ec92141867f
+  remind-people-to-vote: a3009ff1a25535e0
+  view-notification-history: 7cff147f55362c27
+  choose-an-audience: 3285a2eba02cc393
+  check-your-recipients: 5e493167579fd269
+  new-members-setting: 06c6761392b30e14
+  manage-voters-after-saving: 2c3351de82727b1a
+  adding-voters-before-vs-after-opening: b1889bde18d9bd88
+  remind: 14d8f8300dbe3032
 title_source: 10858faa0464257e
 title_generated: 7d4b9a38d73d8e7a
 ---
@@ -41,16 +39,17 @@ title_generated: 7d4b9a38d73d8e7a
 
 # Gestisci gli elettori
 
-Usa **Gestisci gli elettori** per dare alle persone il diritto di voto e invitarle a partecipare a una proposta o a un sondaggio.
+Scegli chi può votare nel passaggio 2 (**Elettori**) quando crei una proposta o un sondaggio, e riapri **Gestisci gli elettori** sul sondaggio in qualsiasi momento successivo per verificare gli elettori, aggiungere o rimuovere persone o modificare i pesi di voto.
 
 <!-- translation-section: invite-people-to-vote-in-a-poll -->
 
+<a id="invite-people-to-vote"></a>
 <a id="invite-people-to-vote-in-a-poll"></a>
 <a id="add-voters-to-the-poll"></a>
 
-## Invita le persone a votare
+## Scegli gli elettori
 
-Dopo aver avviato o programmato un sondaggio, si apre automaticamente **Gestisci gli elettori**, precompilata con il pubblico di elettori predefinito del modello: il tuo gruppo (o la tua conversazione), i suoi [delegati](/en/user_manual/groups/delegated_voters), oppure vuota per consentirti di scegliere persone specifiche. Se chiudi la finestra senza aggiungere elettori, il sondaggio mostra un avviso per riaprire **Gestisci gli elettori** e assegnare i voti. Puoi aprirla anche in qualsiasi momento selezionando **Gestisci gli elettori** nel sondaggio.
+Quando crei un sondaggio, il passaggio 2 (**Elettori**) è già precompilato con il pubblico di elettori predefinito del modello: il tuo gruppo (o la tua conversazione), i suoi [delegati](/en/user_manual/groups/delegated_voters), oppure vuoto per consentirti di scegliere persone specifiche. Nulla viene salvato o inviato fino al passaggio 3 (**Apertura e chiusura**).
 
 <!-- translation-section: choose-an-audience -->
 
@@ -70,15 +69,15 @@ In una [conversazione diretta](/en/user_manual/discussions/direct_discussions), 
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Seleziona un insieme di destinatari per invitare quelle persone insieme. Ad esempio, selezionando **All Hands Sailing Club** includi tutte le persone di quel gruppo. Puoi anche selezionare una chat collegata per pubblicare lì l'invito: pubblicare un invito in una chat non aggiunge i suoi membri come elettori.
+Seleziona un insieme di destinatari per includere quelle persone insieme. Ad esempio, selezionando **All Hands Sailing Club** includi tutte le persone di quel gruppo. Puoi anche selezionare una chat collegata per pubblicare lì l'invito: pubblicare un invito in una chat non aggiunge i suoi membri come elettori.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Controlla chi è incluso
 
-Dopo aver selezionato un insieme di destinatari, il campo ne mostra il nome e il numero di persone incluse. Controlla questo numero prima di inviare l'invito.
+Dopo aver selezionato un insieme di destinatari, il campo ne mostra il nome e il numero di persone che verranno incluse. Controlla questo numero prima di continuare.
 
-Seleziona il nome dei destinatari per visualizzare le singole persone. Puoi quindi selezionare **×** accanto a una persona per escluderla da questo invito. Questo non la rimuove dal gruppo.
+Seleziona il nome dei destinatari per visualizzare le singole persone. Puoi quindi selezionare **×** accanto a una persona per escluderla da questo sondaggio. Questo non la rimuove dal gruppo.
 
 ![I destinatari del gruppo visualizzati come singole persone, ciascuna con un comando di rimozione](proposal_invite_expand.png)
 
@@ -88,49 +87,58 @@ Seleziona il nome dei destinatari per visualizzare le singole persone. Puoi quin
 
 ### Aggiungi persone per nome o email
 
-Puoi anche digitare il nome di una persona e selezionarla dai suggerimenti, oppure inserire un indirizzo email per invitare una nuova persona. Puoi aggiungere più persone allo stesso invito.
+Puoi anche digitare il nome di una persona e selezionarla dai suggerimenti, oppure inserire un indirizzo email per invitare una nuova persona. Puoi aggiungere più persone contemporaneamente.
 
 ![Un invito indirizzato a un membro del gruppo e a un ospite tramite email, con un messaggio pronto per l'invio](proposal_invite_guest.png)
 
 Gli ospiti ricevono accesso a questo sondaggio. Se il sondaggio si trova all'interno di una conversazione, possono anche leggere quella conversazione e i suoi commenti. L'invito non permette loro di commentare nella conversazione, votare negli altri sondaggi della conversazione o vedere altre conversazioni del gruppo.
 
-<!-- translation-section: send-the-invitations -->
+<!-- translation-section: new-members-setting -->
 
-### Invia gli inviti
+### Voti automatici per i nuovi membri
 
-Quando è selezionato il gruppo del sondaggio (o la conversazione, in una conversazione diretta), l'opzione **Assegna voti anche a chi si unisce a questo gruppo in seguito** (o **a questa conversazione in seguito**) è selezionata per impostazione predefinita, così i futuri membri ricevono automaticamente un voto. Deselezionala quando vuoi un elenco fisso di elettori, ad esempio per un'elezione con una data limite. Quando inviti delegati o singole persone, i nuovi membri del gruppo non ricevono automaticamente un voto.
+Quando è selezionato il gruppo del sondaggio (o la conversazione, in una conversazione diretta), l'opzione **Assegna voti anche a chi si unisce a questo gruppo in seguito** (o **a questa conversazione in seguito**) è selezionata per impostazione predefinita, così i futuri membri ricevono automaticamente un voto. Deselezionala se vuoi un elenco fisso di elettori, ad esempio per un'elezione con una data limite. Quando inviti delegati o singole persone, i nuovi membri del gruppo non ricevono automaticamente un voto.
 
-Aggiungi un messaggio che spieghi cosa chiedi alle persone di decidere, poi seleziona **Invita**. Lascia selezionato **Invia notifiche** per avvisare le persone che stai invitando, oppure deselezionalo per aggiungere elettori senza inviare una notifica, ad esempio quando vuoi modificare i [pesi di voto](/en/user_manual/polls/weighted_voting) prima di avvisare gli elettori.
+Quando crei un sondaggio, seleziona **Avanti: Apertura e chiusura** per aprire la votazione ora, programmare un orario di apertura o scegliere **Salva come bozza (apri più tardi)** (ad esempio, se vuoi modificare i [pesi di voto](/en/user_manual/polls/weighted_voting) personalizzati prima dell'apertura della votazione). Consulta [Passaggio 3: Apertura e chiusura](../settings/#open-and-close).
 
-Per un sondaggio programmato (incluso un sondaggio anonimo programmato), lascia selezionato **Avvisare gli elettori quando si aprono le votazioni** per avvisare automaticamente gli elettori all'orario di apertura, oppure deselezionalo per aprire le votazioni senza inviare notifiche, poi seleziona **Aggiungi elettori**.
-
-<!-- translation-section: engage-people-while-a-poll-is-running -->
+<!-- translation-section: manage-voters-after-saving -->
 
 <a id="engage-people-while-a-poll-is-running"></a>
 
-## Dopo aver invitato le persone
+## Gestisci gli elettori di un sondaggio salvato
 
-<!-- translation-section: add-voters-to-the-poll -->
+Seleziona **Gestisci gli elettori** in qualsiasi sondaggio in bozza, programmato o aperto per visualizzare l'elenco attuale degli elettori, aggiungere o rimuovere elettori o modificare i pesi di voto. Gli elettori esistenti appaiono con le persone aggiunte più di recente in cima; digita un nome in **Trovare o invitare gli elettori** per filtrare l'elenco o usa i controlli di pagina per scorrere gli elenchi più lunghi.
 
-### Aggiungi altri elettori
+<!-- translation-section: adding-voters-before-vs-after-opening -->
 
-Puoi riaprire **Gestisci gli elettori** per aggiungere persone in qualsiasi momento, anche prima dell'apertura di un sondaggio programmato. Quando l'assegnazione automatica dei voti ai nuovi membri è attiva, puoi anche disattivarla qui e, per i sondaggi programmati, puoi cambiare l'impostazione per avvisare gli elettori all'apertura delle votazioni. La finestra elenca anche gli elettori già presenti, mostrando per prime le persone aggiunte più di recente. Digita un nome per trovare una persona oppure usa i controlli di paginazione per scorrere un elenco più lungo.
+### Aggiungere elettori prima e durante l'apertura della votazione
+
+- **Prima dell'apertura della votazione (bozza o programmato):** aggiungere persone in **Gestisci gli elettori** le inserisce senza inviare notifiche (**Aggiungi elettori**). Quando sei pronto a inviare le notifiche agli elettori e avviare la votazione, usa **Apri la votazione** o **Apertura e chiusura** sul sondaggio.
+- **Mentre la votazione è aperta:** seleziona persone o destinatari, aggiungi un messaggio facoltativo per spiegare cosa stanno decidendo e seleziona **Invita**. Lascia selezionata l'opzione **Invia notifiche** per avvisare le persone che stai invitando, oppure deselezionala per aggiungerle senza notifica.
+
+Quando il voto automatico per i nuovi membri è attivo, gli amministratori della conversazione possono anche disattivarlo in **Gestisci gli elettori**.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
-### Rimuovi persone dal sondaggio
+### Rimuovi elettori e modifica i pesi di voto
 
 Seleziona il pulsante con il cestino accanto a una persona e conferma **Rimuovere l'elettore** per toglierle il diritto di voto in questo sondaggio. Ad esempio, chi prepara un sondaggio per un consiglio può rimuovere sé stesso se non ha diritto di voto.
 
 ![La finestra Gestisci gli elettori con gli elettori già presenti e il pulsante con il cestino di un elettore evidenziato](proposal_invite_remove.png)
 
-Non è possibile rimuovere persone da un sondaggio anonimo. Nei sondaggi con [pesi di voto](/en/user_manual/polls/weighted_voting), gli amministratori della conversazione possono anche verificare e modificare i pesi qui.
+Non è possibile rimuovere elettori da un sondaggio anonimo dopo l'apertura della votazione.
+
+Nei sondaggi con [voto ponderato](/en/user_manual/polls/weighted_voting), gli amministratori della conversazione possono selezionare il peso accanto al nome di qualsiasi elettore per modificarlo, oppure selezionare **Imposta tutti i pesi di voto** per reimpostare il peso di tutti. Nei sondaggi anonimi ponderati, i pesi di voto possono essere modificati solo prima dell'apertura della votazione.
 
 <!-- translation-section: remind-people-to-vote -->
 
+## Ricorda agli elettori e controlla la cronologia
+
+<!-- translation-section: remind -->
+
 ### Ricorda alle persone di votare
 
-Seleziona **Ricorda** nel sondaggio, scegli i destinatari (ad esempio **Persone in attesa**), aggiungi un messaggio e seleziona **Ricorda** per inviarlo.
+Seleziona **Ricorda** in un sondaggio aperto, scegli i destinatari (ad esempio **Persone in attesa**), aggiungi un messaggio e seleziona **Ricorda** per inviarlo.
 
 Per inviare un promemoria agli elettori di più sondaggi aperti contemporaneamente, apri la scheda **Sondaggi**, seleziona le icone dei sondaggi che vuoi includere e scegli **Ricorda**. Puoi inviare il promemoria alle persone in attesa o a tutti gli invitati a votare; se uno dei sondaggi selezionati è anonimo, i promemoria possono essere inviati solo a tutti gli invitati a votare.
 
@@ -144,14 +152,7 @@ Apri il menu con i tre puntini (**⋯**) del sondaggio e seleziona **Cronologia 
 
 ![Cronologia delle notifiche con i destinatari di un invito a un sondaggio](../settings/proposal_notification_history.png)
 
-<!-- translation-section: close-early -->
+<a id="close-early"></a>
+<a id="reopen"></a>
 
-### Chiudi in anticipo
-
-Seleziona **Chiudi in anticipo** quando tutti hanno votato o il sondaggio non ha più bisogno di rimanere aperto.
-
-<!-- translation-section: reopen -->
-
-### Riapri
-
-Seleziona **Riapri** su un sondaggio chiuso e imposta una nuova data di chiusura con il relativo orario. I sondaggi che nascondono i risultati fino alla chiusura della votazione, inclusi i sondaggi anonimi, non possono essere riaperti; puoi posticipare il loro orario di chiusura mentre sono ancora aperti.
+Per aprire, riprogrammare, chiudere in anticipo o riaprire un sondaggio, consulta [Gestire un sondaggio](../settings/#open-reschedule-close-or-reopen).

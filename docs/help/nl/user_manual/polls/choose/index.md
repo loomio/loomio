@@ -1,15 +1,15 @@
 ---
 title: Kiezen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: bc2efa97f28cad48
   when-to-use-choose: 660c6517fb79a915
   example-set-a-planning-meeting-agenda: d71f6a66d65f083b
-  set-up-the-poll: 034f97dde99e9154
+  set-up-the-poll: 64c76ecdf5b2939a
   vote: eebe37d4d0a63064
   read-the-results: 3f330d9c201814ce
   share-an-outcome: 912403d6a37cac4a
@@ -62,7 +62,7 @@ Stel beide grenzen in op 1 wanneer deelnemers precies één optie moeten kiezen.
 
 Selecteer het potloodpictogram naast een optie om een betekenis of verdere uitleg toe te voegen. Dit helpt wanneer een korte optienaam op verschillende manieren kan worden opgevat.
 
-Schakel onder **Meer instellingen** de instelling **Opties in willekeurige volgorde weergeven** in om te voorkomen dat de eerste optie een voordeel krijgt.
+Schakel **Opties in willekeurige volgorde weergeven** in het peilingsformulier in om te voorkomen dat de eerste optie een voordeel krijgt.
 
 <!-- translation-section: vote -->
 

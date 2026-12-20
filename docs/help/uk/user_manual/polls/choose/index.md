@@ -1,15 +1,15 @@
 ---
 title: Виберіть
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: ee2bde14d497db50
   when-to-use-choose: c64513a768e719f9
   example-set-a-planning-meeting-agenda: 0a3195abfa66b3b6
-  set-up-the-poll: 0a7b3e47e10eec0b
+  set-up-the-poll: 8a4f6109db131e46
   vote: d6519b547cc8754f
   read-the-results: 6d6ad9a205512951
   share-an-outcome: d20a5d50ce71388a
@@ -62,7 +62,7 @@ title_generated: 6d14ab6d4dc97e52
 
 Натисніть значок олівця поруч із варіантом, щоб додати його значення або додаткове пояснення. Це допомагає, коли коротку назву варіанта можна тлумачити по-різному.
 
-У розділі **Більше налаштувань** увімкніть **Показати параметри у випадковому порядку**, щоб не надавати переваги першому варіанту.
+Увімкніть **Показати параметри у випадковому порядку** у формі опитування, щоб не надавати переваги першому варіанту.
 
 <!-- translation-section: vote -->
 

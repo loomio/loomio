@@ -1,18 +1,18 @@
 ---
 title: Анонімне голосування
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: b1600d6abba07866
-  how-anonymous-voting-protects-voters: da13e339ac4018fb
+  how-anonymous-voting-protects-voters: 8bf5d40f1d5feac8
   while-voting-is-open: 428d606929194fff
   votes-cannot-be-changed: be40495cdc59a0bb
   why-anonymous-votes-do-not-have-reasons: 1d78717705e80df4
-  results-and-exports: a73b5b2c56084cb8
-  participation-verification: 65c40dbf2b87d6c4
+  results-and-exports: '08a7662bb86c9fce'
+  participation-verification: 22badd66e4d26ae9
   reminders: fb3251cf755db5fe
   what-coordinators-and-administrators-can-see: 55ae1d389d5e0399
   limits-of-anonymous-voting: 6ad61bc18df77686
@@ -70,7 +70,7 @@ title_generated: 26e9df2720881bfd
 
 Це розділення відбувається під час збереження голосу й не залежить лише від приховування імен в інтерфейсі.
 
-![Налаштування «Анонімне голосування» в розділі «Більше налаштувань» під час створення опитування](anonymous_setting.png)
+![Налаштування «Анонімне голосування» під час створення опитування](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ title_generated: 26e9df2720881bfd
 
 Loomio не публікує ідентифікаторів голосів, порядку чи часу їх подання. Експорт опитувань містить лише сукупні результати, а не окремий рядок для кожного голосу. Єдиний виняток — закриті вибори за STV, які можна експортувати у форматі BLT для повторного підрахунку голосів. Експорт BLT містить ранжування кандидатів (згруповані, якщо кілька бюлетенів збігаються) без даних про особи виборців чи метаданих бюлетенів.
 
-Коли в анонімному опитуванні також увімкнено [зважене голосування](/en/user_manual/polls/weighted_voting), Loomio фіксує вагу голосу кожного виборця з правом голосу під час його додавання та блокує ваги голосів, щойно відкривається голосування. Замість збереження окремих бюлетенів кожен поданий голос додається безпосередньо до зважених підсумків для кожного варіанта. Після закриття опитування результати показують лише зважені підсумки, без кількості виборців для кожного варіанта.
+Коли в анонімному опитуванні також увімкнено [зважене голосування](/en/user_manual/polls/weighted_voting), ви можете додавати виборців, змінювати індивідуальні ваги голосів або вилучати виборців у розділі **Керування виборцями** до відкриття голосування. Щойно голосування відкривається, ваги голосів блокуються назавжди, а кожен поданий голос додається безпосередньо до зважених підсумків для кожного варіанта, а не зберігається як окремий бюлетень. Після закриття опитування результати показують лише зважені підсумки, без кількості виборців для кожного варіанта.
 
 Анонімне опитування не можна відкрити знову після його закриття.
 
@@ -134,7 +134,7 @@ Loomio не публікує ідентифікаторів голосів, по
 
 Оскільки всі, хто може бачити результати, можуть бачити, хто проголосував, одностайний результат може розкрити, як голосували люди. Наприклад, якщо кожен голос — «Погоджуюся», усі, хто проголосував, погодилися.
 
-Адміністратори можуть додавати виборців, які мають право голосувати, поки голосування відкрите, навіть після того, як інші вже проголосували. Наявних виборців не можна вилучити з анонімного опитування.
+Адміністратори можуть додавати виборців, які мають право голосувати, до або під час відкритого голосування, навіть після того, як інші вже проголосували. Вилучати виборців з анонімного опитування можна лише до відкриття голосування.
 
 <!-- translation-section: reminders -->
 

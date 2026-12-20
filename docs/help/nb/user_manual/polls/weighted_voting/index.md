@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
   results: cbb438f53925b3c1
 generated:
   introduction: 8b0f2989845abb6b
   set-members-vote-weights: 605c55bfa1ba9943
-  use-weighted-voting-in-a-poll: d211c43f77add866
+  use-weighted-voting-in-a-poll: 3204043668f7fc9e
   results: f0762280f222c34a
 title: Vektet avstemning
 title_source: 0b971991dfcacbab
 title_generated: 9d39924dd4e7ea21
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Et medlems stemmevekt kopieres til hver avstemning når medlemmet legges til. Se
 
 ## Bruk vektet avstemning i en avstemning
 
-Åpne **Flere innstillinger** i avstemningsskjemaet og velg **Bruk vektet avstemning**. Du kan slå vektet avstemning på eller av etter at stemmegivningen har åpnet. Hvis du slår den av, tilbakestilles alle stemmevektene i avstemningen til `1`, og eventuelle egendefinerte vekter for avstemningen går tapt.
+Velg **Bruk vektet avstemning** i avstemningsskjemaet. Du kan slå vektet avstemning på eller av etter at stemmegivningen har åpnet. Hvis du slår den av, tilbakestilles alle stemmevektene i avstemningen til `1`, og eventuelle egendefinerte vekter for avstemningen går tapt.
 
 Hvis gruppen din bruker vektet avstemning i en fast prosess, aktiver **Bruk vektet avstemning** i en [avstemningsmal](/en/user_manual/polls/poll_templates). Avstemninger som startes fra denne malen, vil bruke vektet avstemning som standard.
 
@@ -51,9 +51,16 @@ Hvis gruppen din bruker vektet avstemning i en fast prosess, aktiver **Bruk vekt
 
 Vektet avstemning fungerer med disse avstemningstypene: [Forslag](/en/user_manual/polls/proposals), [Valg](/en/user_manual/polls/choose), [Poeng](/en/user_manual/polls/score), [Fordeling](/en/user_manual/polls/allocate) og [Rangering](/en/user_manual/polls/rank).
 
-Du kan kombinere vektet avstemning med [anonym stemmegivning](/en/user_manual/polls/anonymous_voting) i de samme avstemningstypene. Når begge innstillingene er slått på, låser Loomio stemmevektene så snart stemmegivningen åpner, og legger hver stemme direkte til i de vektede totalene i stedet for å lagre individuelle stemmesedler. Resultatet viser bare vektede totaler, uten antall velgere per alternativ.
+Du kan kombinere vektet avstemning med [anonym stemmegivning](/en/user_manual/polls/anonymous_voting) i de samme avstemningstypene. Når begge innstillingene er aktivert, setter du opp avstemningen slik:
 
-For avstemninger med navn, velg **Administrer velgere**, og velg deretter vekten ved siden av noens navn for å endre én velgers vekt, eller velg **Angi alle stemmevekter** for å endre vekten til alle. Du kan kopiere hvert medlems vekt fra gruppen eller gi alle samme verdi. Velgere som ikke er gruppemedlemmer, får en vekt på `1`.
+1. I trinn 1 (**Detaljer**) aktiverer du både **Stemmene er anonyme** og **Bruk vektet avstemning**.
+2. I trinn 2 (**Velgere**) velger du hvem som skal stemme.
+3. I trinn 3 (**Åpne og lukke**) velger du **Lagre som utkast (åpne senere)** hvis du må justere individuelle stemmevekter utover gruppens standardverdier.
+4. Åpne **Administrer velgere** på avstemningsutkastet for å justere individuelle vekter eller fjerne velgere, og velg deretter **Åpne avstemning**.
+
+Så snart stemmegivningen åpner, låses stemmevektene permanent, og hver stemme legges direkte til i de vektede totalene i stedet for å lagres som en individuell stemmeseddel. Resultatet viser bare vektede totaler, uten antall velgere per alternativ.
+
+Velg **Administrer velgere**, og velg deretter vekten ved siden av noens navn for å endre én velgers vekt, eller velg **Angi alle stemmevekter** for å endre vekten til alle. Du kan kopiere hvert medlems vekt fra gruppen eller gi alle samme verdi. Velgere som ikke er gruppemedlemmer, får en vekt på `1`. I anonyme vektede avstemninger kan stemmevekter bare endres før stemmegivningen åpner.
 
 ![Velgere i en avstemning med individuelle stemmevekter](poll-voter-weights.png)
 

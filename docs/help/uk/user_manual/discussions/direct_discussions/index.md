@@ -1,15 +1,15 @@
 ---
 title: Прямі теми
-source_revision: 22896c274e53f34a06845a5a521f12db02b4b3c8
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 6050e5135815c165
+  introduction: cf2c87ba29384015
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: b331037b741d2db1
+  introduction: 6972cc8496e1bbaa
   contacting-someone-via-a-direct-discussion: 81064625d80b730c
 title_source: 565588ff02b16f9f
 title_generated: 282d54c7b823d736
@@ -31,7 +31,7 @@ title_generated: 282d54c7b823d736
 
 ![Форма прямої теми з Раяном Тейном у полі «Запросити» та без вибору групи](direct-discussion-example.png)
 
-Щоб розпочати окреме пряме опитування, відкрийте **Опитування** в розділі **Прямі** та виберіть **Нове пряме опитування**. Пряме опитування видиме лише людям, яких ви запросили. Після його створення скористайтеся пунктом [Керування виборцями](/en/user_manual/polls/manage_voters), щоб запросити людей або додати адреси електронної пошти.
+Щоб розпочати окреме пряме опитування, відкрийте **Опитування** в розділі **Прямі** та виберіть **Нове пряме опитування**. Пряме опитування видиме лише людям, яких ви запросили. Додайте людей або адреси електронної пошти на кроці 2 (**Виборці**) під час створення опитування або відкрийте [Керування виборцями](/en/user_manual/polls/manage_voters) пізніше.
 
 ![Розділ «Прямі» на бічній панелі, що показує прямі теми](direct-discussion-sidebar.png)
 

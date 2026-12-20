@@ -1120,6 +1120,8 @@ ja:
       poll_announced:
         title: 投票に招待する
         helptext: 誰に投票を依頼しますか?
+      added_without_notification: "%{count} 人が通知なしで追加されます。"
+      added_without_notification_singular: 1 人が通知なしで追加されます。
     members_list:
       title: 共有者
       last_notified: 通知済み
@@ -2090,9 +2092,7 @@ ja:
     option_name_validation: 名前は短くし、「意味」フィールドに詳細を入力することをお勧めします。
     icon: アイコン
     meaning: 意味
-    meaning_hint: この選択肢を選ぶ意味を1〜2文で説明します。任意
     prompt: 理由のプロンプト
-    prompt_hint: 有権者に自分の理由を共有したり、自分の立場を再考したりするよう促す質問。オプション
     please_select_an_icon: アイコンを選択してください
     thumb_up: 親指を立てる
     thumb_down: 親指を下に向ける
@@ -2131,10 +2131,6 @@ ja:
     less_than: 未満
     must_be_less_than_100: 100%未満にしてください
     must_be_greater_than_0: 0%より大きくしてください
-    exclude_from_votes_cast: 投票数から除外する
-    exclude_from_votes_cast_hint: 定足数には含まれますが、「投票数の%」からは除外されます
-    exclude_from_vote_weight_cast_hint: 定足数には含まれますが、「投票された票の重みの%」からは除外されます
-    excluded_from_votes_cast: 投票数から除外
     requirement_excluding: "%{requirement}（%{excluded}を除く）"
     name_gt_eligible_vote_weight: "%{name}には対象の票の重みの%{percent}%超が必要です"
     name_lt_eligible_vote_weight: "%{name}は対象の票の重みの%{percent}%未満である必要があります"
@@ -2148,6 +2144,11 @@ ja:
     name_gt_voter_percent: "%{name}には対象の投票者の%{percent}%超が必要です"
     name_lt_score_percent: "%{name}は投票数の%{percent}%未満である必要があります"
     name_lt_voter_percent: "%{name}は対象の投票者の%{percent}%未満である必要があります"
+    meaning_hint: この選択肢を選ぶ意味を説明する短い文章（任意）
+    prompt_hint: 投票理由を記入する際に投票者へ表示する案内文（任意）
+    exclude_from_votes_cast: 定足数のみにカウント
+    exclude_from_votes_cast_hint: 他の選択肢の割合には影響しません
+    excluded_from_votes_cast: 定足数のみにカウントされます
   poll_common:
     write_your_response: 回答を入力してください
     rank_at_least_one_candidate: 候補を1つ以上ランク付けしてください
@@ -2398,6 +2399,7 @@ ja:
     anonymous_voting_participant_notice: 投票は匿名で行われます。投票送信後は、投票内容を確認したり変更したりすることはできません。投票結果は、投票締め切り後に公開されます。
     votes_have_different_weights: この投票では、投票ごとに重みが異なるため、一部の投票は他の投票よりも重要度が高くなります。
     no_voters_yet: この%{poll_type}にはまだ投票者が追加されていません。
+    voting_not_open_yet: 投票はまだ開始されていません
   poll_common_collapsed:
     by_who: "%{name} による"
   poll_common_calendar_invite:
@@ -2560,7 +2562,6 @@ ja:
   poll_meeting_time_field:
     add_time_slot: 時間帯を追加する
     new_time_slot: 新しい時間帯
-    closing_hour: 閉店時間
   poll_proposal_vote_form:
     default_reason_placeholder: あなたの推論を説明してください
     abstain_reason_placeholder: この決定をオプトアウトする理由を人々に知らせてください
@@ -3081,8 +3082,6 @@ ja:
     stance_reason_disabled: 無効
     stance_reason_is_required: 投票理由をご記入ください
     limit_reason_length: 理由は最大500文字までに制限してください
-    save_poll: アンケートを保存
-    start_poll_type: "%{poll_type} を開始"
     share_poll_type: "%{poll_type} を共有"
     update: アップデート
     add_voters: 投票者を追加
@@ -3090,7 +3089,6 @@ ja:
     no_notifications_warning: 投票者には通知されません。これは、多数の投票を実施し、後で全員に通知する予定がある場合に便利です。
     count_voters_added: "%{count}人の投票者を追加しました"
     poll_type_created: "%{poll_type} が作成されました"
-    poll_type_started: "%{poll_type} が開始されました"
     poll_type_updated: "%{poll_type} が更新されました"
     reason_prompt: 理由プロンプト
     each_option_has_own_reason_prompt: 各選択肢には理由を尋ねる問いかけがあります。選択肢を編集して、問いかけを表示または変更してください。
@@ -3107,10 +3105,6 @@ ja:
     hide_results_description: 他の人の投票結果を見ずに投票したい場合は、結果を非表示にすることができます。
     process_helptext: このアンケートを実行するために使用されているプロセスに名前を付けて説明してください。
     reminder_helptext: 締め切りの24時間前に「まもなく締め切りです」という通知を送信してください。これにより、参加者が増え、自分の立場を再考する機会が生まれます。
-    voting_duration: 間隔
-    voting_duration_hint: 投票はいつ開始され、いつ終了しますか?
-    more_settings: その他の設定
-    create_poll_type: "%{poll_type} を作成"
     notify_voters_when_voting_opens: 投票開始時に有権者に通知する
     voters_notified_when_opens: 投票開始時に投票者に通知されます
     who_may_vote: この%{poll_type}に投票できるのは誰ですか？
@@ -3145,7 +3139,6 @@ ja:
     set_all_vote_weights_the_same: すべての投票の重みを同じに設定する
     member_vote_weights_hint: 現在グループのメンバーではない投票者の票の重みは1です
     weighted_voting: 加重投票
-    weighted_voting_is_not_available_with_anonymous_voting: 匿名投票では加重投票を使用できません
     use_weighted_voting: 加重投票を使用する
     weighted_voting_off_warning: 加重投票を無効にすると、すべての投票の重みが1に設定されます。この投票で変更した投票の重みはすべて失われます。
     weighted_voting_on_group: 加重投票を有効にすると、各メンバーのデフォルトの投票重みがコピーされます。その他の投票者には投票重み1が割り当てられます。
@@ -3164,6 +3157,31 @@ ja:
     new_group_members_receive_votes: 新しいグループメンバーには自動的に投票権が付与されます
     new_thread_members_receive_votes: 新しいスレッドメンバーには自動的に投票権が付与されます
     no_delegates_in_group_hint: このテンプレートはデフォルトで代議員を対象としていますが、このグループにはまだ代議員に設定されたメンバーがいません。
+    anonymous_weighted_voting_note: 匿名投票では、結果に重み付きの合計のみが表示され、投票開始後は票の重みを変更できません。特徴的な値や大きな重みがあると、誰の投票か推測される場合があります。
+    wizard_steps_label: アンケートの設定手順
+    wizard_step_details: 詳細
+    wizard_step_voters: 投票者
+    wizard_step_open_and_close: 開始と締め切り
+    next_voters: 次へ：投票者
+    next_open_and_close: 次へ：開始と締め切り
+    open_and_close: 開始と締め切り
+    change_closing_time: 締め切り日時を変更
+    when_does_voting_open: 投票はいつ開始しますか？
+    when_does_voting_close: 投票はいつ締め切りますか？
+    voting_opened_at: 投票開始：%{time}
+    open_voting: 投票を開始
+    open_voting_now: 今すぐ投票を開始
+    schedule_opening_time: 開始日時を予約
+    schedule_voting: 投票を予約
+    save_as_draft_open_later: 下書きとして保存（後で開始）
+    save_draft: 下書きを保存
+    poll_saved_as_draft: 下書きとして保存しました
+    save_as_draft_hint: アンケートは誰にも通知されず、未開始のまま保存されます。詳細の編集や票の重みの調整を行い、準備ができてから投票を開始できます。
+    custom_weights_draft_hint: 投票開始前に個別の票の重みを設定するには、次のステップで「下書きとして保存」を選択してください。
+    direct_poll_self_voter_hint: 作成者は自動的に投票者に含まれます。他に招待したい人を名前またはメールアドレスで追加してください。
+    add_voters_before_opening: 投票を開始する前に、投票者を 1 人以上追加してください
+    voting_opened: 投票を開始しました
+    voting_scheduled: 投票を予約しました
   poll_receipts_page:
     participation_status_requires_min_votes: 投票資格があった人を表示します。各人が投票したかどうかは、少なくとも%{count}人が投票した場合にのみ表示されます。
     see_votes_if_quorum_reached: 投票が終了し、定足数に達した場合は、誰が投票したかが表示されます。
@@ -3271,11 +3289,8 @@ ja:
     oauth_cancelled: サインインはキャンセルされました
     switching_accounts: アカウントを切り替えています。新しいアカウント情報でサインインしてください。
   poll_common_opening_at_field:
-    voting_opens_immediately: 投票はすぐに開始されます
     opening_date: 開業日
     opening_hour: 営業時間
-    scheduled_hint: アンケートは開始時間まで表示されますが、投票することはできません。
-    draft_hint: この投票は下書きとして保存されます。投票を開始する準備ができたら、開始日を設定するか、「すぐに投票を開始する」にチェックを入れてください。
   strand_members_list:
     notify_members_or_invite_guests_info: グループメンバーには名前で通知するか、非メンバーにはメールアドレスで招待してください。招待されたゲストはこのスレッドに参加できますが、他のグループスレッドにはアクセスできません。
     notify_members_info: このスレッドについて通知するグループメンバーの名前を入力してください。

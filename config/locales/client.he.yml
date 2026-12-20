@@ -1125,6 +1125,8 @@ he:
       poll_announced:
         title: הזמנה להצביע
         helptext: את מי היית רוצה להזמין להצביע?
+      added_without_notification: "%{count} אנשים יתווספו ללא התראה."
+      added_without_notification_singular: אדם אחד יתווסף ללא התראה.
     members_list:
       title: שותף עם
       last_notified: עודכן
@@ -2111,9 +2113,7 @@ he:
     icon: סמל
     meaning: מַשְׁמָעוּת
     please_select_an_icon: אנא בחר סמל
-    meaning_hint: משפט או שניים המסבירים מה המשמעות של בחירה באפשרות זו. אופציונאלי
     prompt: הנחיית סיבה
-    prompt_hint: שאלה כדי לעורר את המצביעים לשתף בנימוקיהם או לשקול מחדש את עמדתם. אופציונאלי
     thumb_up: אגודל למעלה
     thumb_down: אגודל למטה
     thumb_sideways: אגודל הצידה
@@ -2151,10 +2151,6 @@ he:
     less_than: פחות מ-
     must_be_less_than_100: חייב להיות פחות מ-100%
     must_be_greater_than_0: חייב להיות יותר מ-0%
-    exclude_from_votes_cast: לא לכלול בקולות שניתנו
-    exclude_from_votes_cast_hint: עדיין נספר במניין, אך לא נכלל ב-'% מהקולות שניתנו'
-    exclude_from_vote_weight_cast_hint: עדיין נספר במניין, אך לא נכלל ב-'% ממשקל ההצבעה שניתן'
-    excluded_from_votes_cast: לא נכלל בקולות שניתנו
     requirement_excluding: "%{requirement} (לא כולל %{excluded})"
     name_gt_eligible_vote_weight: על %{name} לקבל יותר מ-%{percent}% ממשקל ההצבעה הזכאי
     name_lt_eligible_vote_weight: על %{name} לקבל פחות מ-%{percent}% ממשקל ההצבעה הזכאי
@@ -2168,6 +2164,11 @@ he:
     name_gt_voter_percent: על %{name} לקבל יותר מ-%{percent}% מבעלי זכות ההצבעה
     name_lt_score_percent: על %{name} לקבל פחות מ-%{percent}% מהקולות שניתנו
     name_lt_voter_percent: על %{name} לקבל פחות מ-%{percent}% מבעלי זכות ההצבעה
+    meaning_hint: משפט או שניים (אופציונלי) המסבירים מה משמעות הבחירה באפשרות זו
+    prompt_hint: הנחיה אופציונלית המוצגת למצביעים בעת הסבר ההצבעה
+    exclude_from_votes_cast: ספירה למניין בלבד
+    exclude_from_votes_cast_hint: לא מדלל את האחוזים של שאר האפשרויות
+    excluded_from_votes_cast: נספר למניין בלבד
   poll_common:
     write_your_response: יש לכתוב תגובה
     rank_at_least_one_candidate: יש לדרג לפחות מועמד אחד
@@ -2418,6 +2419,7 @@ he:
     anonymous_voting_participant_notice: ההצבעה אנונימית. לא ניתן לעיין או לשנות את הצבעתך לאחר הגשתה. התוצאות אינן זמינות עד לסיום ההצבעה.
     votes_have_different_weights: לקולות בסקר זה יש משקלים שונים, כך שחלקם נחשבים יותר מאחרים.
     no_voters_yet: עדיין לא נוספו מצביעים ל-%{poll_type} הזה.
+    voting_not_open_yet: ההצבעה טרם נפתחה
   poll_common_collapsed:
     by_who: על פי %{name}
   poll_common_calendar_invite:
@@ -2580,7 +2582,6 @@ he:
   poll_meeting_time_field:
     add_time_slot: הוסף משבצת זמן
     new_time_slot: " משבצת זמן חדשה"
-    closing_hour: שעת סגירה
   poll_proposal_vote_form:
     default_reason_placeholder: אנא נמק
     abstain_reason_placeholder: תן לאנשים לדעת מדוע אתה משנה את החלטתך
@@ -3101,8 +3102,6 @@ he:
     stance_reason_disabled: נָכֶה
     stance_reason_is_required: אנא ציינו נימוק להצבעתכם
     limit_reason_length: הגבל את הסיבה ל-500 תווים לכל היותר
-    save_poll: שמור את הסקר
-    start_poll_type: התחל %{poll_type}
     share_poll_type: שתף %{poll_type}
     update: לְעַדְכֵּן
     add_voters: הוסף מצביעים
@@ -3110,7 +3109,6 @@ he:
     no_notifications_warning: המצביעים לא יקבלו הודעה. זה שימושי אם אתם עורכים הרבה סקרים ומתכננים להודיע לכולם בהמשך.
     count_voters_added: "%{count} מצביעים נוספו"
     poll_type_created: "%{poll_type} נוצר"
-    poll_type_started: "%{poll_type} התחיל"
     poll_type_updated: "%{poll_type} עודכן"
     reason_prompt: סיבה
     each_option_has_own_reason_prompt: לכל אפשרות יש סיבה משלה. ערוך אפשרות כדי להציג או לשנות את ההנחיה שלה.
@@ -3127,10 +3125,6 @@ he:
     hide_results_description: אם אתם רוצים שאנשים יצביעו בלי לראות איך אחרים הצביעו, אתם יכולים להסתיר את התוצאות.
     process_helptext: ציין ותאר את התהליך בו נעשה שימוש להפעלת סקר זה.
     reminder_helptext: שלחו הודעת "נסגר בקרוב" 24 שעות לפני המועד האחרון. פעולה זו יכולה להגביר את ההשתתפות וליצור הזדמנות לאנשים לשקול מחדש את עמדתם.
-    voting_duration: מֶשֶׁך
-    voting_duration_hint: מתי ההצבעה נפתחת ומתי היא נסגרת?
-    more_settings: הגדרות נוספות
-    create_poll_type: צור %{poll_type}
     notify_voters_when_voting_opens: הודעה לבוחרים עם פתיחת ההצבעה
     voters_notified_when_opens: המצביעים יקבלו הודעה עם פתיחת ההצבעה
     who_may_vote: מי רשאי להצביע ב%{poll_type} הזה?
@@ -3165,7 +3159,6 @@ he:
     set_all_vote_weights_the_same: קבע את משקלי הקולות של כל הקולות זהים
     member_vote_weights_hint: מצביעים ללא חברות קבוצתית נוכחית מקבלים משקל קולות של 1
     weighted_voting: הצבעה משוקללת
-    weighted_voting_is_not_available_with_anonymous_voting: הצבעה משוקללת אינה זמינה בהצבעה אנונימית
     use_weighted_voting: השתמש בהצבעה משוקללת
     weighted_voting_off_warning: כיבוי הצבעה משוקללת מגדיר את משקל כל הקולות ל-1. כל משקלי הקולות ששיניתם עבור סקר זה יאבדו.
     weighted_voting_on_group: הפעלת הצבעה משוקללת מעתיקה את משקל ההצבעה המוגדר כברירת מחדל של כל חבר. שאר המצביעים מקבלים משקל הצבעה של 1.
@@ -3184,6 +3177,31 @@ he:
     new_group_members_receive_votes: חברי קבוצה חדשים מקבלים זכות הצבעה באופן אוטומטי
     new_thread_members_receive_votes: חברי שרשור חדשים מקבלים זכות הצבעה באופן אוטומטי
     no_delegates_in_group_hint: ברירת המחדל של תבנית זו היא נציגים, אך עדיין אין חברים בקבוצה זו המסומנים כנציגים.
+    anonymous_weighted_voting_note: בהצבעה אנונימית, התוצאות מציגות רק סכומים משוקללים ומשקלי ההצבעה ננעלים עם פתיחת ההצבעה. משקלים ייחודיים או גדולים עדיין עלולים לחשוף כיצד חלק מהאנשים הצביעו.
+    wizard_steps_label: שלבי הגדרת הסקר
+    wizard_step_details: פרטים
+    wizard_step_voters: מצביעים
+    wizard_step_open_and_close: פתיחה וסגירה
+    next_voters: 'הבא: מצביעים'
+    next_open_and_close: 'הבא: פתיחה וסגירה'
+    open_and_close: פתיחה וסגירה
+    change_closing_time: שינוי מועד הסגירה
+    when_does_voting_open: מתי ההצבעה נפתחת?
+    when_does_voting_close: מתי ההצבעה נסגרת?
+    voting_opened_at: ההצבעה נפתחה %{time}
+    open_voting: פתיחת ההצבעה
+    open_voting_now: פתיחת ההצבעה כעת
+    schedule_opening_time: תזמון מועד פתיחה
+    schedule_voting: תזמון ההצבעה
+    save_as_draft_open_later: שמירה כטיוטה (פתיחה מאוחר יותר)
+    save_draft: שמירת טיוטה
+    poll_saved_as_draft: נשמר כטיוטה
+    save_as_draft_hint: הסקר יישמר ללא פתיחה ומבלי לשלוח התראה לאיש. ניתן לערוך פרטים, להתאים משקלי הצבעה ולפתוח את ההצבעה במועד המתאים.
+    custom_weights_draft_hint: כדי להגדיר משקלי הצבעה מותאמים אישית לפני פתיחת ההצבעה, יש לבחור בשמירה כטיוטה בשלב הבא.
+    direct_poll_self_voter_hint: חשבונך ייכלל בין המצביעים באופן אוטומטי. ניתן להוסיף כל אדם נוסף להזמנה לפי שם או אימייל.
+    add_voters_before_opening: יש להוסיף לפחות מצביע אחד לפני פתיחת ההצבעה
+    voting_opened: ההצבעה נפתחה
+    voting_scheduled: ההצבעה תוזמנה
   poll_receipts_page:
     participation_status_requires_min_votes: זה מראה מי היה זכאי להצביע. האם כל אדם הצביע מוצג רק לאחר שלפחות %{count} אנשים הצביעו.
     see_votes_if_quorum_reached: אם ההצבעה נסגרה והושג המניין החוקי, תראו מי הצביע.
@@ -3291,11 +3309,8 @@ he:
     oauth_cancelled: הכניסה בוטלה
     switching_accounts: החלפת חשבונות. אנא התחבר עם פרטי החשבון החדשים שלך.
   poll_common_opening_at_field:
-    voting_opens_immediately: ההצבעה נפתחת מיד
     opening_date: תאריך פתיחה
     opening_hour: זמן פתיחה
-    scheduled_hint: הסקר יהיה גלוי אך לא ניתן להצביע עליו עד לשעת הפתיחה.
-    draft_hint: סקר זה יישמר כטיוטה. הגדר תאריך פתיחה או סמן את "ההצבעה נפתחת באופן מיידי" כשתהיה מוכן להתחיל להצביע.
   strand_members_list:
     notify_members_or_invite_guests_info: הודע לחברי הקבוצה לפי שמם, או הזמן אנשים שאינם חברים לפי כתובת דוא"ל. אורחים מוזמנים יכולים להשתתף בשרשור זה אך לא תהיה להם גישה לשרשורי קבוצה אחרים.
     notify_members_info: הזן שמות של חברי הקבוצה כדי להודיע להם על שרשור זה.

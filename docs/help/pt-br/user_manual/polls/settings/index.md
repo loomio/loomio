@@ -1,56 +1,62 @@
 ---
 title: Configurações
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: 4dfc411e9ec40783
-  setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: a5eba2fc53c4cfff
-  add-content: 6811509f271e7050
-  voting-options: b47ac1f6083b1a21
-  edit-voting-options: 62c5302c9244cb78
-  opening-time: fb9825029ffac66d
-  more-settings: '09680b2824446948'
-  reminder: 673e6181f026afe0
-  anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 7a344a90df78511e
-  hide-results: a59502626d4b75c6
-  managing-polls: 44d457c956ea2ae5
-  edit-poll: d544d21f39ce060f
+  introduction: 00ff0845f0f8f6fd
+  add-content: e3c7c62bb0425b9d
+  voting-options: 21a5a182cf6ae979
+  edit-voting-options: a72bf7042ff1898c
+  reminder: be3d4e7f9c1e3e29
+  anonymous-voting: e95c834d072182a3
+  vote-reason: b5e9bad6c0539705
+  hide-results: 70edb487a1a04223
+  managing-polls: ba0aa9f0f1421ef5
+  edit-poll: c3ad4afdb94744ec
   notification-history: d74b1b46e1d493c9
-  export-poll: d94d6cba846d9b25
+  export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
-  delete: 6c23f5be74bf5b7f
+  delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: ed1f0dd8bef42c67
-  editing-settings-before-voting-opens: a3e52c6542c3eb4c
+  editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
+  step-1-details: a787b535329cc1a7
+  poll-settings: 232775bd14deff83
+  weighted-voting: e58747a73ac730f0
+  quorum: 4a03e782f0049b22
+  shuffle-options: d43937b617719c18
+  step-2-voters: e1c3e376538b6d84
+  step-3-open-and-close: bb510df97abc8cc7
+  open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: d85318664be6562e
-  setting-up-a-proposal-or-poll: dfd4131bed6df169
-  proposal-and-poll-templates: 81a6b6089bd19ea3
-  add-content: 3a870956ae619af7
-  voting-options: c8c768e7b38e6505
-  edit-voting-options: d8daa8c830469be7
-  opening-time: 6106133c6f43907c
-  more-settings: 897cc59cd6fb98a5
-  reminder: 7f921be9136e8f95
-  anonymous-voting: ba691ac21da878be
-  vote-reason: 8abf17c42c10242e
-  hide-results: 330c073dcd88f356
-  managing-polls: 310259befb109bae
-  edit-poll: c412d098171ef2fb
+  introduction: 1bc5ae8c9b0d7e00
+  add-content: d27e0f64df3f018e
+  voting-options: 521327d96da1b2bf
+  edit-voting-options: 38407880001460c0
+  reminder: 112fbab0a47c7815
+  anonymous-voting: 036a38d0138b113f
+  vote-reason: 74a04d88259d2bbd
+  hide-results: e41895ff53ffef59
+  managing-polls: f577b8b86229ae38
+  edit-poll: 0c9901b39b9b7bec
   notification-history: d0f9d441562126b7
-  export-poll: 40a82554eae4aede
+  export-poll: 3b647786453fcd11
   print: c08e930c39219921
-  delete: 9249b0d00c19909d
+  delete: e1a35da477897b95
   save-bookmark: 05f469469c0b85f8
   save-as-template: 66153a89098bf6e8
-  who-can-vote: 8e4cad6697804ef1
-  editing-settings-before-voting-opens: f6f6d92f5408e038
+  editing-settings-before-voting-opens: 8a7a9bb66b34f667
+  step-1-details: 319d456153fb8c49
+  poll-settings: e8812fbfc873c03f
+  weighted-voting: a322cf57d2c2f47f
+  quorum: aad98cdd3f1506c7
+  shuffle-options: 41e317f1f15c6b28
+  step-2-voters: f2bed766f257f40d
+  step-3-open-and-close: 24fd75c12432d95b
+  open-change-closing-time-close-and-reopen: '092bb522079ed82f'
 title_source: 74a883a037bc227f
 title_generated: 76b0fb6ad18939ac
 ---
@@ -59,19 +65,17 @@ title_generated: 76b0fb6ad18939ac
 
 # Configurações de propostas e enquetes
 
-Configure como uma proposta ou enquete funciona, quem pode votar e como os resultados aparecem. A maioria das configurações está disponível quando você cria ou edita uma enquete.
+A criação de uma proposta ou enquete segue três etapas: **1. Detalhes**, **2. Eleitores** e **3. Abertura e encerramento**. Nada é salvo ou enviado até que você conclua a etapa 3, portanto você pode avançar e voltar livremente enquanto configura sua votação.
 
-<!-- translation-section: setting-up-a-proposal-or-poll -->
+Depois que uma enquete é salva, os admins da conversa podem reabrir seus detalhes, gerenciar eleitores ou ajustar a programação de abertura e encerramento no cartão da enquete.
 
-## Configurar uma proposta ou enquete
+<!-- translation-section: step-1-details -->
 
-<!-- translation-section: proposal-and-poll-templates -->
+## Etapa 1: Detalhes
 
-### Modelos de propostas e enquetes
+Comece escolhendo um modelo de proposta ou enquete e, em seguida, revise o título, os detalhes, as opções de voto e as configurações da enquete.
 
-Escolha o modelo de proposta ou enquete que você quer usar.
-
-![O formulário de proposta, do título e dos detalhes às opções de voto, à duração e ao painel Mais configurações recolhido](proposal_new.png)
+![O formulário de proposta, do título e detalhes até as opções de voto e configurações](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -79,7 +83,7 @@ Escolha o modelo de proposta ou enquete que você quer usar.
 
 ### Título e detalhes
 
-- **Grupo:** Verifique se o grupo correto está selecionado para sua proposta ou enquete.
+- **Grupo:** Verifique se o grupo correto está selecionado ao criar uma enquete independente.
 - **Título:** Dê à sua proposta ou enquete um título curto e claro.
 - **Detalhes:** Explique o que você está pedindo às pessoas que decidam e o que acontece se a proposta for aprovada.
 
@@ -94,7 +98,7 @@ Cada modelo oferece opções de voto padrão. Dependendo do modelo, você pode e
 - Selecione o ícone de lápis para editar uma opção de voto.
 - Selecione o ícone de lixeira para remover uma opção de voto.
 - Arraste a alça para alterar a ordem das opções de voto.
-- Selecione **Adicionar opção** para adicionar uma opção de voto quando o modelo permitir opções personalizadas.
+- Selecione **Adicionar uma opção** para adicionar uma opção de voto quando o modelo permitir opções personalizadas.
 
 <!-- translation-section: edit-voting-options -->
 
@@ -106,41 +110,44 @@ Selecione o ícone de lápis ao lado de uma opção de voto para editá-la:
 - **Ícone:** Um ícone para a opção, como polegar para cima, polegar para baixo, Me abstenho ou Bloqueio.
 - **Significado:** Uma frase que explica o que significa escolher essa opção.
 - **Pergunta sobre o motivo:** Uma pergunta que incentive os eleitores a explicar sua escolha.
-- **Requisito de participação nos votos** e **Excluir dos votos computados:** Disponíveis em propostas para definir limites de aprovação/reprovação ou excluir uma opção como **Abstenção** dos votos computados. Consulte [Requisitos de participação nos votos](/en/user_manual/polls/vote_share_requirements/).
+- **Requisito de participação nos votos** e **Contar apenas para o quórum:** Disponíveis em propostas para definir limites de aprovação/reprovação ou fazer com que uma opção como **Abstenção** conte para o quórum sem diluir as porcentagens das outras opções. Consulte [Requisitos de participação nos votos](/en/user_manual/polls/vote_share_requirements/).
 
 ![A caixa de diálogo Editar opção de voto mostrando Nome da opção, Ícone, Significado e Pergunta sobre o motivo](proposal_edit_option.png)
 
-<!-- translation-section: opening-time -->
+<!-- translation-section: poll-settings -->
 
-### Duração
+### Configurações da enquete
 
-Por padrão, a votação começa imediatamente quando você inicia a enquete. Para agendá-la para mais tarde, desmarque **A votação começa imediatamente.** e escolha uma data e um horário de abertura.
+Configure como os votos são registrados, contabilizados e exibidos logo abaixo das opções de voto na etapa 1.
 
-O agendamento permite dar tempo às pessoas para discutir antes do início da votação ou preparar enquetes e adicionar eleitores com antecedência. As pessoas podem ver uma enquete agendada antes da abertura, mas só podem votar a partir do horário de abertura. Você pode escolher se os eleitores serão notificados quando a votação começar em [Gerenciar eleitores](/en/user_manual/polls/manage_voters).
+![Configurações da enquete mostrando votação anônima, votação ponderada, quórum, lembretes, visibilidade dos resultados e motivos dos votos](settings_advanced.png)
 
-Para abrir uma enquete agendada antes do horário previsto, selecione **Editar enquete de escolha**, marque **A votação começa imediatamente.** e salve.
+<!-- translation-section: anonymous-voting -->
 
-- **Data e horário de encerramento:** Escolha quando a votação será encerrada. Dê tempo suficiente para as pessoas votarem — por exemplo, encerrando antes de uma reunião ou evitando fins de semana para que os lembretes cheguem em um momento útil. Você pode encerrar uma enquete antecipadamente ou adiar seu horário de encerramento enquanto ela estiver aberta.
+#### Votação anônima
 
-<!-- translation-section: who-can-vote -->
+Quando esta opção está habilitada, o Loomio armazena os votos separadamente das identidades dos eleitores. Os resultados ficam ocultos até o encerramento da votação, e os eleitores não podem adicionar motivos aos votos, consultar o voto enviado nem alterá-lo.
 
-### Quem pode votar?
+Consulte [Votação anônima](/en/user_manual/polls/anonymous_voting) para saber como as identidades são separadas dos votos, quais informações são mantidas e quais são os limites dessa proteção.
 
-Depois que você inicia ou agenda uma enquete, **Gerenciar eleitores** é aberto automaticamente para que você possa emitir votos e, opcionalmente, notificar os eleitores. O campo de destinatários começa preenchido com o público de eleitores padrão do modelo — **Todos no grupo** (ou **Todos no tópico** em uma conversa direta), **Delegados** ou vazio para **Somente pessoas selecionadas**.
+> [!WARNING]
+> Depois que a votação começa, você não pode ativar nem desativar a votação anônima. Você não pode reabrir uma enquete anônima após seu encerramento.
 
-Você pode ajustar quem recebe um voto antes de convidá-los, escolher se novos membros do grupo ou da conversa recebem automaticamente um voto ao convidar seu próprio grupo ou conversa, e adicionar ou remover eleitores depois. Consulte [Gerenciar eleitores](/en/user_manual/polls/manage_voters).
+<!-- translation-section: weighted-voting -->
 
-<!-- translation-section: more-settings -->
+#### Votação ponderada
 
-## Mais configurações
+Ative **Usar votação ponderada** para dar aos eleitores diferentes pesos de voto. Os resultados mostram tanto os totais simples quanto os ponderados (ou apenas os totais ponderados quando combinados com a votação anônima). Consulte [Votação ponderada](/en/user_manual/polls/weighted_voting/).
 
-Abra **Mais configurações** para configurar lembretes, votação anônima, motivos dos votos, visibilidade dos resultados, [quórum](/en/user_manual/polls/quorum/), [votação ponderada](/en/user_manual/polls/weighted_voting/) e **Mostrar opções em ordem aleatória** (disponível nas enquetes Escolher, Pontuar, Distribuir e Classificar para reduzir a influência da ordem das opções).
+<!-- translation-section: quorum -->
 
-![O painel Mais configurações expandido mostrando lembretes, votação anônima, motivos dos votos, visibilidade dos resultados, quórum e votação ponderada](settings_advanced.png)
+#### Quórum
+
+Defina a porcentagem mínima de eleitores aptos a votar (ou do peso total dos votos aptos) que devem participar para que o resultado seja válido. Deixe em branco se não precisar de quórum. Consulte [Quórum](/en/user_manual/polls/quorum/).
 
 <!-- translation-section: reminder -->
 
-### Lembrete
+#### Lembrete
 
 Envie uma notificação de "Encerramento em breve" 24 horas antes do encerramento da enquete para incentivar a participação ou dar às pessoas a oportunidade de revisar seu voto.
 
@@ -153,20 +160,25 @@ Opções:
 
 Em uma enquete anônima com duração de pelo menos 24 horas, o Loomio envia automaticamente um lembrete às pessoas aptas a votar que ainda não votaram, durante as últimas 24 horas. Esse lembrete não pode ser alterado nas configurações da enquete.
 
-<!-- translation-section: anonymous-voting -->
+<!-- translation-section: hide-results -->
 
-### Votação anônima
+#### Ocultar resultados
 
-Quando esta opção está habilitada, o Loomio armazena os votos separadamente das identidades dos eleitores. Os resultados ficam ocultos até o encerramento da votação, e os eleitores não podem adicionar motivos aos votos, consultar o voto enviado nem alterá-lo.
+Oculte os resultados da enquete para que as pessoas possam votar sem ver como outras votaram:
 
-Consulte [Votação anônima](/en/user_manual/polls/anonymous_voting) para saber como as identidades são separadas dos votos, quais informações são mantidas e quais são os limites dessa proteção.
+- **Não ocultar resultados:** Os votos e os motivos aparecem à medida que as pessoas votam.
+- **Até votar:** As pessoas podem ver as opções escolhidas e os motivos dos votos depois de enviar seu próprio voto.
+- **Até o encerramento da votação:** Os resultados, as respostas aos votos e as menções nos motivos dos votos ficam ocultos até a enquete ser encerrada. Você pode adiar o horário de encerramento enquanto a enquete estiver aberta, mas não pode reabri-la depois de encerrada.
 
-> [!WARNING]
-> Depois que a votação começa, você não pode ativar nem desativar a votação anônima. Você não pode reabrir uma enquete anônima após seu encerramento.
+<!-- translation-section: shuffle-options -->
+
+#### Embaralhar opções
+
+Selecione **Mostrar opções em ordem aleatória** (disponível em enquetes do tipo Escolher, Pontuar, Distribuir, Classificar e STV) para reduzir o viés de ordem.
 
 <!-- translation-section: vote-reason -->
 
-### Motivo do voto
+#### Motivo do voto
 
 Peça aos eleitores que expliquem por que votaram como votaram. As configurações disponíveis dependem do modelo:
 
@@ -180,26 +192,55 @@ As configurações condicionais seguem o ícone de voto, e não o nome da opçã
 
 **Limitar o motivo a no máximo 500 caracteres:** Esta opção está marcada por padrão para manter os motivos dos votos concisos. Desmarque-a para permitir motivos mais longos.
 
-<!-- translation-section: hide-results -->
+Quando seus detalhes e configurações estiverem prontos, selecione **Próximo: Eleitores**.
 
-### Ocultar resultados
+<!-- translation-section: step-2-voters -->
 
-Oculte os resultados da enquete para que as pessoas possam votar sem ver como outras votaram:
+<a id="who-can-vote"></a>
 
-- **Até votar:** As pessoas podem ver as opções escolhidas e os motivos dos votos depois de enviar seu próprio voto.
-- **Até o encerramento da votação:** Os resultados, as respostas aos votos e as menções nos motivos dos votos ficam ocultos até a enquete ser encerrada. Você pode adiar o horário de encerramento enquanto a enquete estiver aberta, mas não pode reabri-la depois de encerrada.
+## Etapa 2: Eleitores
+
+Escolha quem receberá um voto. O campo **Encontre ou convide eleitores** começa preenchido com o público de eleitores padrão do modelo — **Todos no grupo** (ou **Todos no tópico** em uma conversa direta), **Delegados**, ou em branco para **Somente pessoas selecionadas**.
+
+Você pode ajustar os públicos, expandir um grupo para remover pessoas individualmente ou adicionar pessoas por nome ou endereço de e-mail. Quando o próprio grupo ou a própria conversa da enquete está selecionado, a opção **Também conceder voto a quem entrar neste grupo depois** (ou **nesta conversa depois**) fica marcada por padrão; desmarque-a para manter uma lista fixa de eleitores.
+
+Consulte [Gerenciar eleitores](/en/user_manual/polls/manage_voters) para obter detalhes completos sobre como escolher públicos, convidar pessoas como convidados e ajustar pesos de voto individuais.
+
+Selecione **Próximo: Abertura e encerramento** quando estiver pronto para definir os horários e as notificações.
+
+<!-- translation-section: step-3-open-and-close -->
+
+<a id="open-and-close"></a>
+<a id="duration"></a>
+
+## Etapa 3: Abertura e encerramento
+
+Decida quando a votação abre, quando encerra e se deseja notificar os eleitores.
+
+![A caixa de diálogo Abertura e encerramento mostrando opções de abertura, data e hora de encerramento e configurações de notificação](proposal_open_and_close.png)
+
+- **Quando a votação abre?**
+  - **Abrir votação agora:** Salva a enquete e abre a votação imediatamente.
+  - **Agendar horário de abertura:** Salva a enquete e abre a votação automaticamente na data e hora escolhidas. Deixe **Avise os eleitores quando a votação começar.** marcado para notificá-los automaticamente quando a votação abrir ou desmarque para abrir silenciosamente.
+  - **Salvar como rascunho (abrir mais tarde):** Salva a enquete sem abrir e sem horário de abertura definido. Use esta opção quando quiser colaborar nos detalhes, convidar eleitores gradualmente ou ajustar pesos de voto personalizados antes de a votação abrir.
+- **Quando a votação encerra?** Preenchido automaticamente com a duração padrão do modelo e exibido no seu fuso horário local. Dê tempo suficiente para as pessoas votarem — por exemplo, encerrando antes de uma reunião ou evitando fins de semana para que os lembretes cheguem em um horário útil.
+- **Enviar notificações:** Ao abrir a votação agora, deixe **Enviar notificações** marcado para notificar os eleitores selecionados e, opcionalmente, adicione uma mensagem curta explicando o que eles estão decidindo. Desmarque para abrir a votação sem enviar notificações.
+
+Uma enquete precisa de pelo menos um eleitor e de uma data e hora de encerramento no futuro para que a votação possa abrir.
 
 <!-- translation-section: editing-settings-before-voting-opens -->
 
-### Editar configurações antes do início da votação
+### Antes de a votação abrir
 
-Antes do início da votação, qualquer pessoa com permissão para editar a enquete pode alterar seus detalhes e configurações, incluindo a votação anônima e a visibilidade dos resultados. Depois que a votação começa, a configuração de anonimato não pode ser alterada e os resultados ocultos até o encerramento não podem ser revelados antes desse momento.
+As pessoas que podem ler a conversa conseguem ver uma enquete em rascunho ou agendada, mas não podem votar até que a votação abra. Antes de a votação abrir, qualquer pessoa com permissão para editar a enquete ainda pode alterar seus detalhes, opções e configurações — incluindo a votação anônima e a visibilidade dos resultados — e os admins da conversa podem adicionar ou remover eleitores e editar pesos de voto individuais em [Gerenciar eleitores](/en/user_manual/polls/manage_voters).
+
+Depois que a votação abre, a votação anônima fica bloqueada, os resultados ocultos até o encerramento não podem ser revelados antes da hora e, em enquetes anônimas, a remoção de eleitores e os pesos dos votos ficam bloqueados permanentemente.
 
 <!-- translation-section: managing-polls -->
 
-## Gerenciar enquetes
+## Gerenciar uma enquete
 
-Abra o menu de três pontos no canto inferior direito da enquete.
+Use os botões de ação no cartão da enquete ou abra o menu de três pontos (**⋯**) no canto inferior direito.
 
 ![Um cartão de enquete com seu menu de gerenciamento de três pontos aberto](proposal_edit.png)
 
@@ -207,7 +248,19 @@ Abra o menu de três pontos no canto inferior direito da enquete.
 
 ### Editar enquete
 
-Selecione **Editar enquete de escolha** para alterar o conteúdo ou as configurações da enquete.
+Selecione **Editar** (na barra de ações para enquetes em rascunho ou dentro do menu de três pontos) para alterar o título, os detalhes, as opções ou as configurações da enquete.
+
+<!-- translation-section: open-change-closing-time-close-and-reopen -->
+
+<a id="close-early"></a>
+<a id="reopen"></a>
+
+### Abrir, reagendar, encerrar ou reabrir
+
+- **Abrir votação / Abertura e encerramento:** Em uma enquete em rascunho ou agendada, abra a votação imediatamente, agende um horário de abertura ou ajuste o horário de encerramento e as notificações de abertura.
+- **Alterar horário de encerramento:** Em uma enquete aberta, prorrogue ou antecipe a data e a hora de encerramento.
+- **Encerrar antecipadamente:** Encerre a votação imediatamente quando todos já tiverem votado ou quando a enquete não precisar mais permanecer aberta.
+- **Reabrir:** Em uma enquete encerrada, defina uma nova data e hora de encerramento para permitir a votação novamente. Enquetes que mantêm os resultados ocultos até o encerramento da votação, incluindo enquetes anônimas, não podem ser reabertas; você pode prorrogar o horário de encerramento enquanto elas ainda estiverem abertas.
 
 <!-- translation-section: save-as-template -->
 
@@ -227,9 +280,9 @@ O **Histórico de notificações** mostra quem recebeu notificações e se cada 
 
 <!-- translation-section: export-poll -->
 
-### Exportar enquete
+### Exportar resultados
 
-Selecione **Exportar** para baixar o status e os resultados da enquete em um arquivo de planilha (.csv) para análise ou arquivamento.
+Selecione **Exportar resultados (XLSX)** ou **Exportar resultados (CSV)** para baixar o status e os resultados da enquete como uma planilha para análise ou arquivamento. Eleições STV encerradas também podem ser exportadas no formato BLT para recontagem.
 
 <!-- translation-section: print -->
 
@@ -241,9 +294,9 @@ Abra o menu de três pontos da conversa e selecione **Imprimir** para abrir uma 
 
 <!-- translation-section: delete -->
 
-### Deletar
+### Excluir
 
-Selecione **Deletar** e confirme para remover permanentemente a enquete. Enquetes excluídas não podem ser restauradas. Um marcador **Item removido** permanece na conversa.
+Selecione **Excluir enquete** e confirme para remover permanentemente a enquete. Enquetes excluídas não podem ser restauradas. Um marcador **Item removido** permanece na conversa.
 
 <!-- translation-section: save-bookmark -->
 

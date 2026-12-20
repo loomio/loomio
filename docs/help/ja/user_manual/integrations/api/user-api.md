@@ -1,10 +1,10 @@
 ---
 title: ユーザーAPI
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: 3da66c62b9f8bad8
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: b5517f1c192e797e
   example-11: e650c1d3bbf1b726
   create-poll: 22753bc7ecd7d858
-  params-9: 7303dd8a367f7187
-  example-12: 9caac9b478ea55c5
+  params-9: 409b74828534e4d8
+  example-12: 01dd4022349e77cb
   show-poll: d361bd6fa74339d7
   example-13: 717c34541ea8142c
-  list-polls: 9f619f97364bbcf7
+  list-polls: bc5f75f8a4a6312c
   params-10: d63c307be555d850
   example-14: '01695dc83aa0cfa8'
   edit-poll: 5c6e3a9ebd483296
-  params-11: 7960d9aba879021c
+  params-11: e4130e7a209c523a
   example-15: 3705fa94b135e0a6
   soft-delete-poll: 1f20374b41f82d9d
   example-16: ec7c4e73c4fb03a9
@@ -154,8 +154,8 @@ generated:
   polls: 53518c90603f9924
   threads: 61f8fceb9c2cc2e3
   request-bodies: 861faf64e2098ad2
-  poll-many-options: 769fcba2b8b09d6e
-  poll-detailed-options: 02ffece2849ba4a5
+  poll-many-options: eb55b00aa41db011
+  poll-detailed-options: 4af31765f11446d4
   edit-poll-detailed-options: 94f62c0dcc0c75bb
 title_source: c23fb6526b722360
 title_generated: 9d80e3857ccdabb2
@@ -730,7 +730,8 @@ APIキーのユーザーとしてアンケートを作成します。
 | `poll_options_attributes` | `options` の代わりに使います。名前、意味、入力を促す文、アイコン、表示順を持つ選択肢オブジェクトの配列です。[選択肢の詳細を設定してアンケートを作成する](#create-a-poll-with-detailed-options)を参照してください |
 | `reason_prompt` | 文字列、省略可能。投票の理由の入力を促す共通の文です。`poll`、`score`、`ranked_choice` など、選択肢ごとの入力を促す文がない種類のアンケートで使います |
 | `stance_reason_required` | 文字列、既定値は `optional`。値：`disabled`、`optional`、`required`、`required_for_disagree_or_block`、`required_for_block`。最後の2つは `disagree` と `block` のアイコンに適用されます。匿名アンケートでは投票の理由が無効になります |
-| `closing_at` | ISO 8601形式の文字列または null、既定値は null。例：`2026-09-01T12:00:00Z`。null の場合、投票は無効になり、アンケートは作成中として扱われます |
+| `opening_at` | ISO 8601形式の文字列または null、既定値は null。例：`2026-08-25T12:00:00Z`。null の場合、投票は下書きのまま開始されません。すぐに開始するには現在時刻または過去の日時を（未来の `closing_at` とともに）指定し、開始を予約するには未来の日時を指定します |
+| `closing_at` | ISO 8601形式の文字列または null、既定値は null。例：`2026-09-01T12:00:00Z`。投票を開始するには未来の日時を指定する必要があります |
 | `specified_voters_only` | 真偽値、省略可能、既定値は false。true の場合、指定された人だけが投票できます。false の場合、グループの全員が投票に招待されます |
 | `hide_results` | 文字列、省略可能、既定値は `off`。値：`off`、`until_vote`、`until_closed` |
 | `shuffle_options` | 真偽値、既定値は false。投票者に選択肢をランダムな順序で表示します |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### 多くの選択肢を持つアンケートの下書きを作成する
 
-すべての選択肢の名前を `options` 配列で送信します。`closing_at` を省略すると、投票が無効になった作成中のアンケートが作成されます。そのスレッドを閲覧できる人に対してアンケートが非表示になるわけではありません。投票を開始する準備ができたら、未来の日時を指定した `closing_at` を追加します。
+すべての選択肢の名前を `options` 配列で送信します。`opening_at`（または `closing_at`）を省略すると、投票が無効になった未開始の下書きアンケートが作成されます。そのスレッドを閲覧できる人に対してアンケートが非表示になるわけではありません。投票を開始する準備ができたら、`opening_at` と未来の日時を指定した `closing_at` を設定します。
 
 すべての選択肢の名前を配列に追加します。
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-これらの例では `closing_at` を省略しているため、未来の締め切り日時を設定するまで投票は無効のままです。
+これらの例では `opening_at` と `closing_at` を省略しているため、これらを設定するまで投票は無効のままです。
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ curl https://www.loomio.com/api/user0/polls/abc123 \
 
 ディスカッションと併せて決定の状況を表示するには、同じグループのディスカッションとアンケートを取得し（アンケートには `status=all` を使用します）、それぞれの `topic_id` の値を照合します。`limit` と `offset` を使用して、すべてのページを取得します。1つのディスカッションに複数のアンケートがある場合があるため、どのアンケートに基づいて状況を表示するかを選びます。例えば、最後に作成されたアンケートを使用できます。
 
-`closed_at` が null でない場合は締め切り済みのアンケートを示し、`closing_at` が null の場合は下書きを示します。アンケートに結論がある場合、その `current_outcome_id` はレスポンスの `outcomes` 配列内のレコードを識別します。そのレコードの `poll_id` をアンケートの `id` と照合します。
+`closed_at` が null でない場合は締め切り済みのアンケートを示し、`opened_at` が null の場合は未開始のアンケートを示します（`opening_at` が設定されていれば開始予約済み、そうでなければ下書きです）。アンケートに結論がある場合、その `current_outcome_id` はレスポンスの `outcomes` 配列内のレコードを識別します。そのレコードの `poll_id` をアンケートの `id` と照合します。
 
 1つのディスカッションについては、`GET /api/user0/threads/:topic_id/items` を使用して[スレッド内の項目を取得する](#read-thread)こともできます。スレッドのアンケートと結論が、その他の項目と併せて返されます。スレッド全体を含めるには、すべてのページを取得します。
 
@@ -939,6 +941,7 @@ APIキーのユーザーとしてアンケートを編集します。Loomioと�
 | `poll_options_attributes` | `options` の代わりに使います。`id` を指定して選択肢の詳細オブジェクトを更新し、`id` のないオブジェクトを追加し、または `id` と `_destroy: true` を指定して選択肢を削除します。省略した選択肢は変更されません |
 | `reason_prompt` | 選択肢ごとの入力を促す文がない種類のアンケートで使う、理由の入力を促す共通の文の更新内容です |
 | `stance_reason_required` | 更新後の理由の入力条件です。アンケートの作成時と同じ値を使います |
+| `opening_at` | ISO 8601形式の文字列または null。すぐに投票を開始するには現在時刻または過去の日時を（1人以上の投票者と未来の `closing_at` とともに）指定し、開始を予約するには未来の日時を指定します |
 | `closing_at` | ISO 8601形式の文字列または null |
 | `recipient_audience` | `group` または null。`group` の場合、グループ全体に通知されます |
 | `recipient_user_ids` | 通知または招待するユーザーのIDの配列です |

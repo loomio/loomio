@@ -9,10 +9,10 @@ sections:
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: f4fae68f21aef868
@@ -24,18 +24,18 @@ generated:
   in-a-discussion: be40b3bdd9fa4086
   without-a-discussion: 78123d6cae02f8d0
   what-happens-next: 44b508900ed51517
-  1-create-it: 6dd6fae84c3a404b
-  2-voting-opens: 710ca1a64fb9755c
-  3-people-vote: 257a53024966c686
-  4-it-closes: '0685060d0979b1b3'
+  1-create-it: 7c8d7b2b2aeffff9
+  2-voting-opens: be397d60ebcf6402
+  3-people-vote: ac2f97b3d05d67ba
+  4-it-closes: 61a299f973bdf96f
   5-share-an-outcome: c46a565a390e6ee7
 title: Priekšlikumi un aptaujas
 title_source: d45b4ba3cb7a27cb
 title_generated: 1086d64deae9c839
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -126,31 +126,33 @@ Priekšlikums vai aptauja iziet šādus posmus.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Izveido to
+### 1. Iestati aptauju
 
-Piešķir tai nosaukumu un aprakstu, pārbaudi tās variantus un iestatījumus, kā arī iestati slēgšanas laiku. Pēc tam izvēlies, kad sākas balsošana:
+Aptaujas izveidei ir trīs soļi:
 
-- **Balsošana sākas uzreiz** atver to, tiklīdz tu to sāc.
-- **Atvēršanas datums** to ieplāno. Cilvēki to var redzēt jau iepriekš, bet nevar balsot, kamēr tā nav atvērta.
-- Ja neizvēlies nevienu no tiem, tā tiek saglabāta kā melnraksts.
+1. **Informācija:** Ievadi nosaukumu un aprakstu, pārskati balsošanas variantus un konfigurē iestatījumus, piemēram, anonīmo balsošanu, svērto balsošanu, kvorumu, atgādinājumus, rezultātu redzamību un balsu pamatojumus.
+2. **Balsotāji:** Pārskati vai pielāgo, kuri saņems balsi.
+3. **Atvēršana un slēgšana:** Izvēlies **Atvērt balsošanu tagad** (pēc izvēles nosūtot paziņojumus ar ziņojumu), **Ieplānot atvēršanas laiku** vai **Saglabāt kā melnrakstu (atvērt vēlāk)** un apstiprini slēgšanas laiku.
+
+Nekas netiek saglabāts vai nosūtīts, kamēr nepabeidz 3. soli.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Sākas balsošana
+### 2. Pirms balsošanas atvēršanas (melnraksts vai ieplānota)
 
-Kad sākas balsošana, Loomio paziņo cilvēkiem, kurus tu ielūdzi. Skati [Balsotāju pārvaldība](../manage_voters/).
+Ja saglabā aptauju kā melnrakstu vai ieplāno to vēlākam laikam, cilvēki, kuri var lasīt pavedienu, var to redzēt, bet vēl nevar balsot. Pirms balsošanas atvēršanas vari sadarboties pie apraksta, mainīt iestatījumus, piemēram, anonīmo balsošanu, un pievienot vai noņemt balsotājus vai pielāgot balsu svarus sadaļā [Balsotāju pārvaldība](../manage_voters/). Kad esi gatavs sākt, izvēlies **Atvērt balsošanu** vai **Atvēršana un slēgšana**.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Cilvēki balso
 
-Kamēr tā ir atvērta, cilvēki var balsot, pievienot balss pamatojumu un mainīt savu balsi. Rezultāti tiek atjaunināti, cilvēkiem balsojot, ja vien rezultāti nav paslēpti līdz slēgšanai. Pēc noklusējuma cilvēki, kuri nav balsojuši, saņem atgādinājumu 24 stundas pirms slēgšanas.
+Kamēr balsošana ir atvērta, cilvēki var balsot, pievienot balss pamatojumu un mainīt savu balsi (ja vien aptauja nav anonīma). Rezultāti tiek atjaunināti, cilvēkiem balsojot, ja vien rezultāti nav paslēpti līdz slēgšanai. Pēc noklusējuma cilvēki, kuri nav balsojuši, saņem atgādinājumu 24 stundas pirms slēgšanas. Pavediena administratori joprojām var uzaicināt vairāk balsotāju vai pielāgot slēgšanas laiku, kamēr balsošana ir atvērta.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Tā tiek slēgta
 
-Aptauja tiek automātiski slēgta slēgšanas laikā, vai arī pavediena administrators to var slēgt priekšlaicīgi. Pēc slēgšanas pavediena administrators to var atvērt no jauna ar jaunu slēgšanas laiku. Aptaujas, kurās rezultāti ir paslēpti līdz balsošanas slēgšanai, tostarp anonīmās aptaujas, nevar atvērt no jauna; tu vari pagarināt to slēgšanas laiku, kamēr tās vēl ir atvērtas.
+Aptauja tiek automātiski slēgta slēgšanas laikā, vai arī pavediena administrators var izvēlēties **Slēgt priekšlaicīgi**. Pēc slēgšanas pavediena administrators var izvēlēties **Atvērt no jauna** ar jaunu slēgšanas laiku. Aptaujas, kurās rezultāti ir paslēpti līdz balsošanas slēgšanai, tostarp anonīmās aptaujas, nevar atvērt no jauna; tu vari pagarināt to slēgšanas laiku, kamēr tās vēl ir atvērtas.
 
 <!-- translation-section: 5-share-an-outcome -->
 

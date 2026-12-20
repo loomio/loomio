@@ -164,6 +164,17 @@ test('settings_edit_option', async ({ page, manual: screenshot }) => {
   });
 });
 
+test('settings_open_and_close', async ({ page, manual: screenshot }) => {
+  await page.setViewportSize({ width: 1100, height: 900 });
+  await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&draft=1');
+  await page.locator('.poll-common-action-panel__open-voting').click();
+  await expect(page.locator('.poll-schedule-modal')).toBeVisible();
+  await screenshot.captureElement('polls/settings/proposal_open_and_close', '.poll-schedule-modal', {
+    width: 1100,
+    height: 900
+  });
+});
+
 test('settings_advanced', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=edit');
   await expect(page.locator('.poll-common-form__settings')).toBeVisible();
@@ -222,6 +233,7 @@ async function openManageVoters(page, height = 800) {
 
 test('manage_voters_suggestions', async ({ page, manual: screenshot }) => {
   const form = await openManageVoters(page, 1000);
+  await expect(form.locator('.poll-members-form__list .v-list-item').first()).toBeVisible();
   await form.locator('.recipients-autocomplete input[type="text"]').click();
   await expect(page.locator(SUGGESTIONS)).toBeVisible();
   await screenshot.captureRegion(

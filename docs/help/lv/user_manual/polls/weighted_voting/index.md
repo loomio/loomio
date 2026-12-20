@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72010f67038b04c9
+  use-weighted-voting-in-a-poll: 8d095f2aa17dff8c
   results: cbb438f53925b3c1
 generated:
   introduction: 19be70450f987ad7
   set-members-vote-weights: 07df86f2d8a3e6f0
-  use-weighted-voting-in-a-poll: 8b2c9fe42fcd9f52
+  use-weighted-voting-in-a-poll: 1a86adf283073183
   results: 8be098950303e295
 title: Svērtā balsošana
 title_source: 0b971991dfcacbab
 title_generated: 02ddbf03ff0d4ed8
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Dalībnieka balss svars tiek nokopēts katrā aptaujā brīdī, kad viņš tiek 
 
 ## Izmanto svērto balsošanu aptaujā
 
-Aptaujas formā atver **Vairāk iestatījumu** un izvēlies **Izmantot svērto balsošanu**. Svērto balsošanu vari ieslēgt vai izslēgt arī pēc balsošanas sākuma. To izslēdzot, visu balsu svars aptaujā tiek atiestatīts uz `1`, un visi šai aptaujai pielāgotie svari tiek zaudēti.
+Aptaujas formā izvēlies **Izmantot svērto balsošanu**. Svērto balsošanu vari ieslēgt vai izslēgt arī pēc balsošanas sākuma. To izslēdzot, visu balsu svars aptaujā tiek atiestatīts uz `1`, un visi šai aptaujai pielāgotie svari tiek zaudēti.
 
 Ja tava grupa regulāri izmanto svērto balsošanu kādā procesā, ieslēdz **Izmantot svērto balsošanu** [aptaujas veidnē](/en/user_manual/polls/poll_templates). No šīs veidnes izveidotajās aptaujās svērtā balsošana būs ieslēgta pēc noklusējuma.
 
@@ -51,9 +51,16 @@ Ja tava grupa regulāri izmanto svērto balsošanu kādā procesā, ieslēdz **I
 
 Svērtā balsošana darbojas ar šiem aptauju veidiem: [Priekšlikums](/en/user_manual/polls/proposals), [Izvēle](/en/user_manual/polls/choose), [Vērtējums](/en/user_manual/polls/score), [Sadale](/en/user_manual/polls/allocate) un [Sarindošana](/en/user_manual/polls/rank).
 
-Svērto balsošanu vari apvienot ar [anonīmo balsošanu](/en/user_manual/polls/anonymous_voting) tajos pašos aptauju veidos. Kad abi iestatījumi ir ieslēgti, Loomio pēc balsošanas sākuma fiksē balsu svarus un pieskaita katru balsi tieši svērtajām kopsummām, nevis saglabā individuālus biļetenus. Rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita par katru variantu.
+Svērto balsošanu vari apvienot ar [anonīmo balsošanu](/en/user_manual/polls/anonymous_voting) tajos pašos aptauju veidos. Kad abi iestatījumi ir ieslēgti, iestati aptauju šādi:
 
-Neanonīmās aptaujās izvēlies **Pārvaldīt balsotājus** un pēc tam izvēlies svaru blakus kāda vārdam, lai mainītu viena balsotāja svaru, vai izvēlies **Iestatīt visus balss svarus**, lai mainītu svaru visiem. Vari nokopēt katra dalībnieka svaru no grupas vai piešķirt visiem vienādu vērtību. Balsotāji, kuri nav grupas dalībnieki, saņem svaru `1`.
+1. 1. solī (**Detaļas**) ieslēdz gan **Balsis ir anonīmas**, gan **Izmantot svērto balsošanu**.
+2. 2. solī (**Balsotāji**) izvēlies, kuri balsos.
+3. 3. solī (**Atvēršana un slēgšana**) izvēlies **Saglabāt kā melnrakstu (atvērt vēlāk)**, ja tev nepieciešams pielāgot individuālos balsu svarus ārpus grupas noklusējuma vērtībām.
+4. Melnraksta aptaujā atver **Pārvaldīt balsotājus**, lai pielāgotu individuālos svarus vai noņemtu balsotājus, un pēc tam izvēlies **Atvērt balsošanu**.
+
+Kad balsošana ir atvērta, balsu svari tiek neatgriezeniski fiksēti un katra balss tiek pieskaitīta tieši svērtajām kopsummām, nevis saglabāta kā individuāls biļetens. Rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita par katru variantu.
+
+Izvēlies **Pārvaldīt balsotājus** un pēc tam izvēlies svaru blakus kāda vārdam, lai mainītu viena balsotāja svaru, vai izvēlies **Iestatīt visus balss svarus**, lai mainītu svaru visiem. Vari nokopēt katra dalībnieka svaru no grupas vai piešķirt visiem vienādu vērtību. Balsotāji, kuri nav grupas dalībnieki, saņem svaru `1`. Anonīmās svērtajās aptaujās balsu svarus var mainīt tikai pirms balsošanas atvēršanas.
 
 ![Balsotāji aptaujā ar individuāliem balsu svariem](poll-voter-weights.png)
 

@@ -3,7 +3,7 @@ sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -11,18 +11,18 @@ generated:
   introduction: 29fc3fe59c4a3af5
   when-to-use-choose: f7e5999accadebf2
   example-set-a-planning-meeting-agenda: b9ea34988100ba3f
-  set-up-the-poll: eee444213aecfd3a
+  set-up-the-poll: 0efd903f1f0e50a0
   vote: d03713ee97d60367
   read-the-results: 61c7247216c31b84
   share-an-outcome: 2cae3adf5a8ce95b
 title: 선택
 title_source: c7f937836f5d82d5
 title_generated: 8d1a750c9351d1b8
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -62,7 +62,7 @@ translated:
 
 선택지 옆의 연필 아이콘을 선택해 의미나 추가 설명을 입력하세요. 짧은 선택지 이름이 여러 의미로 해석될 수 있을 때 유용합니다.
 
-첫 번째 선택지가 유리해지지 않도록 **추가 설정**에서 **선택지를 무작위 순서로 표시**를 켜세요.
+첫 번째 선택지가 유리해지지 않도록 투표 양식에서 **선택지를 무작위 순서로 표시**를 켜세요.
 
 <!-- translation-section: vote -->
 

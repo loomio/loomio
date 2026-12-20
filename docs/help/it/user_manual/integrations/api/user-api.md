@@ -1,10 +1,10 @@
 ---
 title: API utente
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,9 +78,9 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
+  poll-many-options: 3d2bee351eab5322
   edit-poll-detailed-options: 2be9b78ff51be3ec
-  poll-detailed-options: 1df1348a129c3991
+  poll-detailed-options: 3b925e1864349823
 generated:
   introduction: '09e1ba2383f99346'
   response-size-and-related-records: 9a81bb8b870c5dc0
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: dc3ab382605fa29f
   example-11: 1df7d3faa3e15076
   create-poll: e016c627915263d7
-  params-9: dc072678b62f0a63
-  example-12: ce6697249194c81c
+  params-9: e041d83755a37ff3
+  example-12: 7e9b98be211ff1bb
   show-poll: f3ef7928c7c0891e
   example-13: 8e071107fdac7a98
-  list-polls: 9fcc5f837f7ea716
+  list-polls: c63e8b89189360f2
   params-10: 1290c7d5f0446b29
   example-14: 9fb08ad647c1b7d5
   edit-poll: 512cb22b8e1e2eac
-  params-11: 4bb675a1d1751148
+  params-11: 3596aced8399cf8b
   example-15: 3c6256de2c0c8640
   soft-delete-poll: 005166d620bdb908
   example-16: c4148add8a29f0b0
@@ -154,9 +154,9 @@ generated:
   polls: 911474a0b5d9212d
   threads: d81a0e1890c2c86a
   request-bodies: 3113ce2c492e1525
-  poll-many-options: 49f1385f3419c65c
+  poll-many-options: a396339e19e74902
   edit-poll-detailed-options: 2a53a287b63eed17
-  poll-detailed-options: 26de229b060148fb
+  poll-detailed-options: 2793e38f2d411f3d
 title_source: c23fb6526b722360
 title_generated: 431e416c4c7bba9a
 ---
@@ -730,7 +730,8 @@ Crea un sondaggio come utente titolare della chiave API.
 | `poll_options_attributes` | Alternativa a `options`: un array di oggetti opzione con nomi, significati, domande, icone e ordine. Vedi [Crea un sondaggio con opzioni dettagliate](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Stringa, facoltativa. Domanda condivisa per il motivo del voto, usata dai tipi di sondaggio senza domande per le singole opzioni, come `poll`, `score` e `ranked_choice` |
 | `stance_reason_required` | Stringa, valore predefinito `optional`. Valori: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Gli ultimi due si applicano alle icone `disagree` e `block`. I sondaggi anonimi disabilitano i motivi del voto |
-| `closing_at` | Stringa ISO 8601 o null, valore predefinito null. Esempio: `2026-09-01T12:00:00Z`. Se null, il voto è disabilitato e il sondaggio è considerato in preparazione |
+| `opening_at` | Stringa ISO 8601 o null, valore predefinito null. Esempio: `2026-08-25T12:00:00Z`. Se null, il voto rimane chiuso come bozza. Impostalo sull'ora attuale o passata (con un `closing_at` futuro) per aprire subito, oppure su un'ora futura per programmare l'apertura |
+| `closing_at` | Stringa ISO 8601 o null, valore predefinito null. Esempio: `2026-09-01T12:00:00Z`. Deve essere nel futuro affinché il voto si apra |
 | `specified_voters_only` | Booleano, facoltativo, valore predefinito false. Se true, solo le persone specificate possono votare. Se false, tutte le persone del gruppo saranno invitate a votare |
 | `hide_results` | Stringa, facoltativa, valore predefinito `off`. Valori: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Booleano, valore predefinito false. Mostra le opzioni agli elettori in ordine casuale |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Crea una bozza di sondaggio con molte opzioni
 
-Invia tutti i nomi delle opzioni nell'array `options`. Omettendo `closing_at` crei un sondaggio in preparazione con il voto disabilitato; il sondaggio resta visibile alle persone che possono leggere la sua conversazione. Aggiungi un valore futuro per `closing_at` quando sei pronto ad aprire il voto.
+Invia tutti i nomi delle opzioni nell'array `options`. Omettendo `opening_at` (o `closing_at`) crei una bozza di sondaggio non aperta con il voto disabilitato; il sondaggio resta visibile alle persone che possono leggere la sua conversazione. Imposta `opening_at` e un valore futuro per `closing_at` quando sei pronto ad aprire il voto.
 
 Aggiungi tutti i nomi delle tue opzioni all'array:
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Questi esempi omettono `closing_at`, quindi il voto rimane disabilitato finché non viene impostata una data di chiusura futura.
+Questi esempi omettono `opening_at` e `closing_at`, quindi il voto rimane disabilitato finché non vengono impostati.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ Elenca i sondaggi di un gruppo visibili all'utente titolare della chiave API, in
 
 Per mostrare lo stato della decisione accanto alle discussioni, recupera le discussioni e i sondaggi dello stesso gruppo (usando `status=all` per i sondaggi) e associa i rispettivi valori di `topic_id`. Recupera tutte le pagine usando `limit` e `offset`. Una discussione può avere più sondaggi, quindi scegli quale sondaggio determina lo stato da mostrare, ad esempio quello creato più di recente.
 
-Un valore di `closed_at` diverso da null identifica un sondaggio chiuso e un valore null di `closing_at` indica una bozza. Quando un sondaggio ha una conclusione, il suo `current_outcome_id` identifica un record nell'array `outcomes` della risposta; associa il `poll_id` di quel record all'`id` del sondaggio.
+Un valore di `closed_at` diverso da null identifica un sondaggio chiuso e un valore null di `opened_at` indica un sondaggio non ancora aperto (programmato se `opening_at` è impostato, altrimenti una bozza). Quando un sondaggio ha una conclusione, il suo `current_outcome_id` identifica un record nell'array `outcomes` della risposta; associa il `poll_id` di quel record all'`id` del sondaggio.
 
 Per una singola discussione, puoi anche [leggere gli elementi della sua conversazione](#read-thread) usando `GET /api/user0/threads/:topic_id/items`. Questo restituisce i sondaggi e le conclusioni della conversazione insieme agli altri elementi. Recupera tutte le pagine per includere la conversazione completa.
 
@@ -939,6 +941,7 @@ Modifica un sondaggio come utente titolare della chiave API. Si applicano gli st
 | `poll_options_attributes` | Alternativa a `options`. Aggiorna gli oggetti opzione dettagliati tramite `id`, aggiungi oggetti senza `id` oppure rimuovi un'opzione con `id` e `_destroy: true`. Le opzioni omesse restano invariate |
 | `reason_prompt` | Domanda condivisa aggiornata per il motivo del voto, per i tipi di sondaggio senza domande per le singole opzioni |
 | `stance_reason_required` | Requisito aggiornato per il motivo del voto; si applicano gli stessi valori usati per la creazione di un sondaggio |
+| `opening_at` | Stringa ISO 8601 o null. Impostalo sull'ora attuale o passata (con almeno un elettore e un `closing_at` futuro) per aprire subito il voto, oppure su un'ora futura per programmare l'apertura |
 | `closing_at` | Stringa ISO 8601 o null |
 | `recipient_audience` | `group` o null. Se `group`, tutto il gruppo riceverà una notifica |
 | `recipient_user_ids` | Array di ID degli utenti a cui inviare una notifica o un invito |

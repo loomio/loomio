@@ -458,7 +458,7 @@ const helpPath = computed(() => {
     return 'en/user_manual/polls/manage_voters#invite-people-to-vote';
   }
   if (isWizard.value && wizardStep.value === 3) {
-    return 'en/user_manual/polls/settings#duration';
+    return 'en/user_manual/polls/settings#open-and-close';
   }
   return 'en/user_manual/polls/settings';
 });

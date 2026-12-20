@@ -1,18 +1,18 @@
 ---
 title: Anonyymi äänestys
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 7c77ce5b6535a4d2
-  how-anonymous-voting-protects-voters: 2c9891f738bf97ac
+  how-anonymous-voting-protects-voters: e675be19456b2b43
   while-voting-is-open: 491eda22af269ec2
   votes-cannot-be-changed: 32a49fe0086b6011
   why-anonymous-votes-do-not-have-reasons: 5e2ed14b4b27af28
-  results-and-exports: edfeba491f9f3010
-  participation-verification: ee5a199b6f1b8cd2
+  results-and-exports: b83ee62d5dfe837e
+  participation-verification: e44d6023431478d0
   reminders: 7e521bf7769ab340
   what-coordinators-and-administrators-can-see: c25b19d34d40fd42
   limits-of-anonymous-voting: 3092e6172dd294dd
@@ -70,7 +70,7 @@ Näillä tiedoilla ei ole yhteistä tunnistetta, joka yhdistäisi ne. Annettuihi
 
 Tiedot pidetään erillään jo ääntä tallennettaessa. Suoja ei perustu pelkästään nimien piilottamiseen käyttöliittymässä.
 
-![Anonyymi äänestys -valinta kohdassa Lisävalinnat kyselyä luotaessa](anonymous_setting.png)
+![Anonyymi äänestys -valinta kyselyä luotaessa](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Kyselyn sulkeuduttua Loomio laskee tulokset osallistumistiedoista erillään ole
 
 Loomio ei julkaise äänten tunnisteita, lähetysjärjestystä eikä lähetysaikoja. Kyselyn vientitiedostot sisältävät vain yhteistulokset yksittäisten äänten rivien sijaan. Ainoa poikkeus ovat suljetut STV-vaalit, jotka voi viedä BLT-muodossa uudelleenlaskentaa varten. BLT-vienti sisältää ehdokkaiden paremmuusjärjestykset ilman äänestäjien henkilöllisyyksiä tai äänten metatietoja. Äänet ryhmitellään, kun useassa äänessä on sama järjestys.
 
-Kun anonyymissä kyselyssä on käytössä myös [painotettu äänestys](/en/user_manual/polls/weighted_voting), Loomio tallentaa kunkin äänioikeutetun äänestäjän äänipainon lisäyshetkellä ja lukitsee äänipainot, kun äänestys alkaa. Yksittäisten äänten tallentamisen sijaan jokainen annettu ääni lisätään suoraan kunkin vaihtoehdon painotettuihin yhteistuloksiin. Kyselyn sulkeuduttua tulokset näyttävät vain painotetut yhteistulokset ilman vaihtoehtokohtaisia äänestäjämääriä.
+Kun anonyymissä kyselyssä on käytössä myös [painotettu äänestys](/en/user_manual/polls/weighted_voting), voit lisätä äänestäjiä, muuttaa yksittäisiä äänipainoja tai poistaa äänestäjiä kohdassa **Hallitse äänestäjiä** ennen äänestyksen alkamista. Kun äänestys alkaa, äänipainot lukittuvat pysyvästi, ja jokainen annettu ääni lisätään suoraan kunkin vaihtoehdon painotettuihin yhteistuloksiin yksittäisen äänen tallentamisen sijaan. Kyselyn sulkeuduttua tulokset näyttävät vain painotetut yhteistulokset ilman vaihtoehtokohtaisia äänestäjämääriä.
 
 Anonyymiä kyselyä ei voi avata uudelleen sen sulkeuduttua.
 
@@ -134,7 +134,7 @@ Ryhmän jäsenet ja kyselyn äänestäjät näkevät myös, milloin kukin henkil
 
 Koska kaikki tulokset näkevät henkilöt näkevät myös, ketkä äänestivät, yksipuolinen tulos voi paljastaa, miten ihmiset äänestivät. Jos esimerkiksi jokainen ääni on Samaa mieltä, kaikki äänestäneet olivat samaa mieltä.
 
-Ylläpitäjät voivat lisätä äänioikeutettuja henkilöitä äänestyksen ollessa avoinna myös sen jälkeen, kun muut ovat jo äänestäneet. Anonyymistä kyselystä ei voi poistaa siihen jo lisättyjä äänestäjiä.
+Ylläpitäjät voivat lisätä äänioikeutettuja henkilöitä ennen äänestyksen alkamista tai sen ollessa avoinna, myös sen jälkeen, kun muut ovat jo äänestäneet. Äänestäjiä voi poistaa anonyymistä kyselystä vain ennen äänestyksen alkamista.
 
 <!-- translation-section: reminders -->
 

@@ -9,10 +9,10 @@ sections:
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 8795c2db16b2d3b3
@@ -24,18 +24,18 @@ generated:
   in-a-discussion: 68799f59261845b9
   without-a-discussion: 52e1e2ee398cdd47
   what-happens-next: 19ccdb5000edfcdc
-  1-create-it: 012fd5fde5357679
-  2-voting-opens: 4ce93e28b831bd04
-  3-people-vote: 65deb3bfc2e8349c
-  4-it-closes: 61483027e93892a6
+  1-create-it: d2640f34690907e3
+  2-voting-opens: 576f00d2d31b14b4
+  3-people-vote: 296d2c302cf4f9cf
+  4-it-closes: 718e509ded936f94
   5-share-an-outcome: 80a23db22169845c
 title: Forslag og avstemninger
 title_source: d45b4ba3cb7a27cb
 title_generated: 2d9c6d235f23661b
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -126,31 +126,33 @@ Et forslag eller en avstemning går gjennom disse trinnene.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Opprett det
+### 1. Sett opp avstemningen
 
-Gi forslaget eller avstemningen en tittel og en beskrivelse, kontroller alternativene og innstillingene, og angi et lukketidspunkt. Velg deretter når stemmegivningen åpner:
+Å opprette en avstemning tar tre trinn:
 
-- **Stemmegivningen åpner umiddelbart** åpner den så snart du starter den.
-- En **Åpningsdato** planlegger åpningen. Folk kan se forslaget eller avstemningen før dette, men de kan ikke stemme før stemmegivningen åpner.
-- Hvis du ikke velger noen av delene, lagres forslaget eller avstemningen som et utkast.
+1. **Detaljer:** Skriv inn en tittel og detaljer, gå gjennom stemmealternativene, og konfigurer innstillinger som anonym avstemning, vektet avstemning, kvorum, påminnelser, synlighet av resultat og begrunnelser for stemmer.
+2. **Velgere:** Gå gjennom eller juster hvem som får en stemme.
+3. **Åpne og lukke:** Velg **Åpne avstemning nå** (eventuelt med varsler og en melding), **Planlegg åpningstidspunkt** eller **Lagre som utkast (åpne senere)**, og bekreft lukketidspunktet.
+
+Ingenting blir lagret eller sendt før du fullfører trinn 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Stemmegivningen åpner
+### 2. Før avstemningen åpner (utkast eller planlagt)
 
-Når stemmegivningen åpner, varsler Loomio dem du har invitert. Se [Administrer velgere](../manage_voters/).
+Hvis du lagrer en avstemning som et utkast eller planlegger den til senere, kan de som kan lese tråden se den, men de kan ikke stemme ennå. Før avstemningen åpner, kan du samarbeide om detaljene, endre innstillinger som anonym avstemning, og legge til eller fjerne velgere eller justere stemmevekter i [Administrer velgere](../manage_voters/). Velg **Åpne avstemning** eller **Åpne og lukke** når du er klar til å starte.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Folk stemmer
 
-Mens avstemningen er åpen, kan folk stemme, legge til en begrunnelse og endre stemmen sin. Resultatene oppdateres etter hvert som folk stemmer, med mindre resultatene er skjult frem til avstemningen lukkes. Som standard får de som ikke har stemt, en påminnelse 24 timer før avstemningen lukkes.
+Mens avstemningen er åpen, kan folk stemme, legge til en begrunnelse og endre stemmen sin (med mindre avstemningen er anonym). Resultatet oppdateres etter hvert som folk stemmer, med mindre resultatet er skjult frem til avstemningen lukkes. Som standard får de som ikke har stemt en påminnelse 24 timer før avstemningen lukkes. Trådadminer kan fortsatt invitere flere velgere eller justere lukketidspunktet mens avstemningen er åpen.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Avstemningen lukkes
 
-Avstemningen lukkes automatisk ved lukketidspunktet, eller en trådadmin kan lukke den tidligere. Etter at den er lukket, kan en trådadmin gjenåpne den med et nytt lukketidspunkt. Avstemninger som skjuler resultatet til avstemningen lukkes, inkludert anonyme avstemninger, kan ikke gjenåpnes. Du kan forlenge tiden frem til de lukkes mens de fortsatt er åpne.
+Avstemningen lukkes automatisk ved lukketidspunktet, eller en trådadmin kan velge **Lukk før tiden**. Etter at den er lukket, kan en trådadmin velge **Gjenåpne** med et nytt lukketidspunkt. Avstemninger som skjuler resultatet til avstemningen lukkes, inkludert anonyme avstemninger, kan ikke gjenåpnes. Du kan forlenge lukketidspunktet mens de fortsatt er åpne.
 
 <!-- translation-section: 5-share-an-outcome -->
 

@@ -1,18 +1,18 @@
 ---
 title: Votação anônima
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 6f5ee8edd522bfaa
-  how-anonymous-voting-protects-voters: 2ba8fdbbe010c008
+  how-anonymous-voting-protects-voters: df89a32d297ea4a7
   while-voting-is-open: e0dc41feb627cbec
   votes-cannot-be-changed: 97fa04673984f568
   why-anonymous-votes-do-not-have-reasons: fc238d0dac7e4ec3
-  results-and-exports: c12e52b2d0d2c4c1
-  participation-verification: 131204f5cc7ae58f
+  results-and-exports: 74e39d902a72fa33
+  participation-verification: 50fb30e8cb34d841
   reminders: 7b48bf435c4c43db
   what-coordinators-and-administrators-can-see: 0bee61e9947d9c44
   limits-of-anonymous-voting: c9cdf57ba0cae664
@@ -70,7 +70,7 @@ Nenhum identificador compartilhado conecta esses registros. Os votos enviados ta
 
 Essa separação acontece quando o voto é salvo — ela não depende apenas de ocultar nomes na interface.
 
-![A configuração Votação anônima em Mais configurações ao criar uma enquete](anonymous_setting.png)
+![A configuração Votação anônima ao criar uma enquete](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ Depois que a enquete é encerrada, o Loomio calcula os resultados a partir dos v
 
 O Loomio não publica identificadores dos votos, a ordem de envio ou os horários de envio. As exportações de enquetes contêm apenas resultados agregados em vez de uma linha para cada voto. A única exceção é uma eleição STV encerrada, que pode ser exportada no formato BLT para recontagem. Uma exportação BLT lista as classificações dos candidatos (agrupadas quando várias cédulas têm a mesma classificação), sem a identidade dos eleitores ou metadados das cédulas.
 
-Quando a [votação ponderada](/en/user_manual/polls/weighted_voting) também está ativada em uma enquete anônima, o Loomio registra o peso de cada eleitor elegível quando ele é adicionado e bloqueia os pesos assim que a votação é aberta. Em vez de armazenar cédulas individuais, cada envio é somado diretamente aos totais ponderados de cada opção. Depois que a enquete é encerrada, os resultados mostram apenas os totais ponderados, sem a contagem de eleitores por opção.
+Quando a [votação ponderada](/en/user_manual/polls/weighted_voting) também está ativada em uma enquete anônima, você pode adicionar eleitores, ajustar pesos individuais ou remover eleitores em **Gerenciar eleitores** antes de a votação abrir. Assim que a votação é aberta, os pesos são bloqueados permanentemente e cada envio é somado diretamente aos totais ponderados de cada opção, em vez de ser armazenado como uma cédula individual. Depois que a enquete é encerrada, os resultados mostram apenas os totais ponderados, sem a contagem de eleitores por opção.
 
 Uma enquete anônima não pode ser reaberta depois de encerrada.
 
@@ -134,7 +134,7 @@ Os membros do grupo e os eleitores da enquete também veem quando cada pessoa en
 
 Como todos que podem ver os resultados podem ver quem votou, um resultado em que todos os votos são para a mesma opção pode revelar como as pessoas votaram. Por exemplo, se todos os votos forem Concordo, todas as pessoas que votaram concordaram.
 
-Os admins podem adicionar eleitores aptos a votar enquanto a votação estiver aberta, inclusive depois que outras pessoas já tiverem votado. Os eleitores existentes não podem ser removidos de uma enquete anônima.
+Os admins podem adicionar eleitores aptos a votar antes ou enquanto a votação estiver aberta, inclusive depois que outras pessoas já tiverem votado. Os eleitores só podem ser removidos de uma enquete anônima antes de a votação abrir.
 
 <!-- translation-section: reminders -->
 

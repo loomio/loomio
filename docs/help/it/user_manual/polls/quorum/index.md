@@ -1,16 +1,16 @@
 ---
 title: Quorum
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: 636ef6d4a8c3243e
-  example-scenario: 4d7f0deadb9e92ec
+  introduction: 0dc1d52da1b95d96
+  example-scenario: a9523607967e6165
 generated:
-  introduction: a5946ddcea3fa31f
-  example-scenario: 6531758465a71082
+  introduction: 9762c8bef689ad74
+  example-scenario: 44be98dc8a17d535
 title_source: 18ed8b6c5ab90343
 title_generated: 18ed8b6c5ab90343
 ---
@@ -23,7 +23,7 @@ Il quorum è la percentuale minima di elettori aventi diritto che devono parteci
 
 Con il [voto ponderato](/en/user_manual/polls/weighted_voting), il quorum si basa sui pesi di voto. Per esempio, Mateo ha un peso del voto di `2`, Ryan di `1` e Jo di `1`. Se vota solo Mateo, ha partecipato la metà del peso totale dei voti degli elettori aventi diritto. Se vota anche Ryan, la partecipazione raggiunge il 75 percento, soddisfacendo un quorum del 60 percento.
 
-Quando crei un sondaggio, apri **Altre impostazioni**, scegli **Almeno** o **Più di** sotto **Quorum** e inserisci la percentuale richiesta. Usa **Almeno** quando il raggiungimento della percentuale esatta soddisfa il quorum (per esempio, il 60 percento o più), oppure **Più di** quando la partecipazione deve essere strettamente superiore alla percentuale (per esempio, più del 50 percento per una maggioranza assoluta). Lascia vuota la percentuale quando non è richiesto alcun quorum.
+Quando crei un sondaggio, scegli **Almeno** o **Più di** sotto **Quorum** e inserisci la percentuale richiesta. Usa **Almeno** quando il raggiungimento della percentuale esatta soddisfa il quorum (per esempio, il 60 percento o più), oppure **Più di** quando la partecipazione deve essere strettamente superiore alla percentuale (per esempio, più del 50 percento per una maggioranza assoluta). Lascia vuota la percentuale quando non è richiesto alcun quorum.
 
 ![L'impostazione Quorum con un quorum di partecipazione del 60 percento](./quorum-section.png)
 
@@ -37,7 +37,7 @@ Se un sondaggio si chiude senza raggiungere il quorum, Loomio mostra che il quor
 
 All Hands Sailing Club sta votando su 2.800 $ provenienti dalla Club Regatta Reserve per i Regional Coastal Championships.
 
-Mateo seleziona **Inizia una votazione**, sceglie un modello di proposta, compila il titolo, i dettagli, le opzioni e la durata, inserisce **60** con **Almeno** in **Quorum** sotto **Altre impostazioni**, avvia la proposta e invita i cinque membri del comitato responsabili dei finanziamenti per le regate in **Gestisci gli elettori**.
+Mateo seleziona **Inizia una votazione**, sceglie un modello di proposta, compila il titolo, i dettagli e le opzioni, inserisce **60** con **Almeno** sotto **Quorum**, invita i cinque membri del comitato responsabili dei finanziamenti per le regate in **Gestisci gli elettori** e imposta gli orari di votazione in **Apertura e chiusura**.
 
 Mateo e Ryan votano Accordo. Il grafico si aggiorna, ma due elettori aventi diritto su cinque rappresentano solo il 40 percento di partecipazione, quindi il quorum non è ancora raggiunto.
 

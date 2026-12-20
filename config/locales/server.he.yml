@@ -206,6 +206,7 @@ he:
       templates_cannot_close: לא ניתן לסגור תבניות
       poll_options_dont_match: באג עם Loomio מנע את שמירת ההצבעה שלך. אנו עובדים על תיקון הבעיה. אנא טען מחדש ונסה שוב.
       opening_at_before_closing_at: תאריך הפתיחה חייב להיות לפני תאריך הסגירה
+      must_have_voters: חובה להוסיף לפחות מצביע אחד לפני הפתיחה
     export:
       title: כותרת
       author: מחבר

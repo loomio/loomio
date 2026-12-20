@@ -1,18 +1,18 @@
 ---
 title: 匿名投票
-source_revision: 8100bfb740fe27d0aa2d4bfad5105eb8cf6c0cbe
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: d041b7186abd813f
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 459f0844539e4aa1
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -25,12 +25,12 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: c3fc10128329bf45
-  how-anonymous-voting-protects-voters: 142acc23074bb45a
+  how-anonymous-voting-protects-voters: cfe9363c969164af
   while-voting-is-open: a79819a39fe60d70
   votes-cannot-be-changed: 231a780179405c4d
   why-anonymous-votes-do-not-have-reasons: d624c1128f7b83f9
-  results-and-exports: 4d72d7255f613c52
-  participation-verification: d5e08a0f542dfb28
+  results-and-exports: 4e175ea177cbce83
+  participation-verification: f8dd73bfadc113dd
   reminders: ea39ed16fd1324d2
   what-coordinators-and-administrators-can-see: 9d0279678c8ac9de
   limits-of-anonymous-voting: 6f0e8efd18369c72
@@ -70,7 +70,7 @@ title_generated: 55edffe99178b192
 
 この分離は、投票を保存する時点で行われます。画面上で氏名を隠すことだけに依存するものではありません。
 
-![アンケート作成時の「詳細設定」にある「匿名投票」の設定](anonymous_setting.png)
+![アンケート作成時の「匿名投票」の設定](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,7 +116,7 @@ title_generated: 55edffe99178b192
 
 Loomioは、投票のID、送信順序、送信時刻を公開しません。アンケートのエクスポートには、投票ごとの行ではなく、集計結果のみが含まれます。唯一の例外は、締め切り済みのSTV選挙で、再集計のためにBLT形式でエクスポートできます。BLT形式のエクスポートには候補者の順位が記載され、同じ順位の票が複数ある場合はまとめられます。投票者の識別情報や票のメタデータは含まれません。
 
-匿名アンケートで[加重投票](/en/user_manual/polls/weighted_voting)も有効になっている場合、Loomioは投票資格のある各投票者が追加された時点で票の重みを記録し、投票が始まると重みを固定します。個別の票を保存する代わりに、各投票の送信内容は各選択肢の加重合計に直接加算されます。アンケートが締め切られると、選択肢ごとの投票者数は表示されず、結果には加重合計のみが表示されます。
+匿名アンケートで[加重投票](/en/user_manual/polls/weighted_voting)も有効になっている場合、投票開始前であれば**有権者の管理**で投票者の追加、個別の重みの調整、または投票者の削除ができます。投票が始まると重みは恒久的に固定され、各投票の送信内容は個別の票として保存されるのではなく、各選択肢の加重合計に直接加算されます。アンケートが締め切られると、選択肢ごとの投票者数は表示されず、結果には加重合計のみが表示されます。
 
 匿名アンケートは、締め切り後に再開できません。
 
@@ -134,7 +134,7 @@ Loomioは、投票のID、送信順序、送信時刻を公開しません。ア
 
 結果を閲覧できる人は誰でも、誰が投票したかを確認できるため、結果が一方に偏っていると、各人の投票内容が分かる場合があります。たとえば、すべての票が「賛成」であれば、投票した全員が賛成したことになります。
 
-管理者は、投票受付中であれば、他の人が投票した後でも、投票資格がある人を追加できます。匿名アンケートから既存の投票者を削除することはできません。
+管理者は、投票開始前や投票受付中であれば、他の人が投票した後でも、投票資格がある人を追加できます。匿名アンケートから投票者を削除できるのは、投票開始前のみです。
 
 <!-- translation-section: reminders -->
 

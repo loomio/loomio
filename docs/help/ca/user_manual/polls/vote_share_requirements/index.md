@@ -4,21 +4,21 @@ sections:
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 596fe61bf6f3e2d2
   eligible-voters-and-votes-cast: 340f45980ba31373
   different-vote-share-requirements: 5d97e83de2675aa1
   detailed-example: a65546a116c9e486
-  exclude-from-votes-cast: 393428241884cabb
+  exclude-from-votes-cast: ff2728d379dd858b
 title: Requisits de percentatge de vots
 title_source: a654891ca817844e
 title_generated: cd2bf1b83e090fe2
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Amb el [vot ponderat](/en/user_manual/polls/weighted_voting), totes dues bases d
 
 ## Exclou una opció dels vots emesos
 
-Marca **Exclou dels vots emesos** en una opció de resposta —habitualment **Abstenció**— quan les teves normes comptin les abstencions per a la participació i el quòrum, però les deixin fora del percentatge de vots emesos.
+Marca **Compta només per al quòrum** en una opció d'**Abstenció** quan les teves normes comptin les abstencions per a la participació i el quòrum sense diluir el percentatge de vots emesos per a altres opcions.
 
 Per exemple, en una proposta amb **Sí**, **No** i **Abstenció**, excloure **Abstenció** dels vots emesos i configurar **Sí** amb **Més del 50% dels Vots emesos** vol dir que la proposta s'aprova sempre que més persones votin **Sí** que **No**, independentment de quantes triïn **Abstenció**. Qualsevol persona que voti **Abstenció** continua comptant per a la participació i el quòrum.
 

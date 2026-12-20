@@ -1,15 +1,15 @@
 ---
 title: Valitse
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 3570d7d235e7bfad
   when-to-use-choose: 68cfcf5f85ef14c6
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
+  set-up-the-poll: e20d385ffbe15ae0
   vote: 396dbdb92bce1473
   read-the-results: 7460ec3cc864d30d
   share-an-outcome: 24ba9ecf805d20c8
@@ -17,7 +17,7 @@ generated:
   introduction: c5a7b0d4a2b37704
   when-to-use-choose: bf2a497a9fc4d76a
   example-set-a-planning-meeting-agenda: 95d22d71210bdc28
-  set-up-the-poll: f7854af4632c5202
+  set-up-the-poll: 7b40ea1385d6659e
   vote: 592b286fe5c5df0d
   read-the-results: aadd62caf30e5110
   share-an-outcome: 36814d2691c8d15f
@@ -62,7 +62,7 @@ Aseta molemmiksi rajoiksi 1, kun osallistujien on valittava täsmälleen yksi va
 
 Napsauta vaihtoehdon vieressä olevaa kynäkuvaketta ja lisää selitys vaihtoehdon merkityksestä tai muita lisätietoja. Tästä on hyötyä, jos vaihtoehdon lyhyen nimen voi tulkita eri tavoin.
 
-Ota **Lisää asetuksia** -kohdassa käyttöön **Näytä vaihtoehdot satunnaisessa järjestyksessä**, jotta ensimmäinen vaihtoehto ei saa etua sijainnistaan.
+Ota kyselylomakkeessa käyttöön **Näytä vaihtoehdot satunnaisessa järjestyksessä**, jotta ensimmäinen vaihtoehto ei saa etua sijainnistaan.
 
 <!-- translation-section: vote -->
 

@@ -1,22 +1,22 @@
 ---
 title: Exigences de répartition des votes
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: f75abda6751b0803
   eligible-voters-and-votes-cast: e79bdc7418280a96
   different-vote-share-requirements: 0f5f596e9eec9684
   detailed-example: 1b3c5e704bf7e5d9
-  exclude-from-votes-cast: a25f55d57711cc44
+  exclude-from-votes-cast: 6c8be4e0fb078cb5
 title_source: a654891ca817844e
 title_generated: '4123971380273484'
 ---
@@ -49,7 +49,7 @@ Avec le [vote pondéré](/en/user_manual/polls/weighted_voting), les deux bases 
 
 ## Exclure une option des votes exprimés
 
-Cochez **Exclure des votes exprimés** pour une option de réponse — le plus souvent **Abstention** — lorsque vos règles comptent les abstentions dans la participation et le quorum, mais les écartent du calcul du pourcentage des votes exprimés.
+Cochez **Compter uniquement pour le quorum** sur une option **Abstention** lorsque vos règles comptent les abstentions dans la participation et le quorum sans diluer le pourcentage des votes exprimés pour les autres options.
 
 Par exemple, dans une proposition comportant **Oui**, **Non** et **Abstention**, le fait d’exclure **Abstention** des votes exprimés et de définir **Oui** sur **Plus de 50 % des Votes exprimés** signifie que la proposition est adoptée dès lors que plus de personnes votent **Oui** que **Non**, quel que soit le nombre de personnes qui choisissent **Abstention**. Toute personne qui vote **Abstention** compte toujours dans la participation et le quorum.
 

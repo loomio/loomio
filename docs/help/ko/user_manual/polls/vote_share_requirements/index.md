@@ -4,21 +4,21 @@ sections:
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
   detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 0e355eb0c03ef900
   eligible-voters-and-votes-cast: e32033e0b0833deb
   different-vote-share-requirements: 55e8b32d921809a7
   detailed-example: edf23399be153cbd
-  exclude-from-votes-cast: b71a229fcade2ed1
+  exclude-from-votes-cast: 982703fb2d1ed474
 title: 득표율 요건
 title_source: a654891ca817844e
 title_generated: bf76eecf7222a9ec
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ translated:
 
 ## 투표한 표에서 선택지 제외
 
-규칙상 기권을 참여와 정족수에는 포함하되 투표한 표의 비율 계산에서는 제외해야 한다면, 응답 선택지(주로 **기권**)에서 **행사된 표에서 제외**를 선택하세요.
+규칙상 기권을 참여와 정족수에는 포함하되 다른 선택지에 대한 투표한 표 비율을 희석하지 않아야 한다면, **기권** 선택지에서 **정족수에만 포함**을 선택하세요.
 
 예를 들어 **예**, **아니요**, **기권**이 있는 제안에서 **기권**을 투표한 표에서 제외하고 **예**를 **투표한 표의 50% 초과**로 설정하면, 몇 명이 **기권**을 선택하든 **예**가 **아니요**보다 많으면 제안이 통과합니다. **기권**에 투표한 사람도 여전히 참여와 정족수에는 포함됩니다.
 

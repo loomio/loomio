@@ -206,6 +206,7 @@ sv:
       templates_cannot_close: Mallar kan inte stängas
       poll_options_dont_match: Ett fel med Loomio förhindrade att din röst sparades. Vi arbetar med att åtgärda detta. Vänligen ladda om och försök igen.
       opening_at_before_closing_at: Öppningsdatumet måste infalla före stängningsdatumet
+      must_have_voters: Måste ha minst en väljare innan den öppnas
     export:
       title: Titel
       author: Författare

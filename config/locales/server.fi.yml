@@ -206,6 +206,7 @@ fi:
       templates_cannot_close: Malleja ei voi sulkea
       poll_options_dont_match: Loomiossa oli bugi, joka esti äänesi tallentamisen. Työskentelemme parhaillaan ongelman korjaamiseksi. Lataa sivu uudelleen ja yritä uudelleen.
       opening_at_before_closing_at: Avauspäivämäärän on oltava ennen sulkemispäivämäärää
+      must_have_voters: Ennen avaamista on oltava vähintään yksi äänestäjä
     export:
       title: Otsikko
       author: Tekijä
