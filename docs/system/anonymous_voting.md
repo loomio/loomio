@@ -383,48 +383,11 @@ The electorate and ballots should not be placed in the same user-facing export u
 
 Raw database backups and operator exports are outside the application-level guarantee. Documentation must not claim that detached storage prevents an infrastructure operator from using transaction-level or backup-level correlation.
 
-## Migration of legacy stance votes
+## Legacy vote reasons
 
-Legacy anonymous polls must be migrated from stance-based votes to detached anonymous ballots. After migration, `Stance` is used only for identified voting and contains no anonymous-voting behavior.
+New detached anonymous votes do not support reasons. Historical non-empty reasons migrated from the pre-3.3 stance-based system are preserved in read-only `LegacyAnonymousVoteReason` records associated with their closed ballots.
 
-### Migration preconditions
-
-The migration applies only to polls where `anonymous` is true and `voting_system` is `stance`.
-
-Before migrating a poll:
-
-- the poll must be closed;
-- no participant may be able to submit, update, revoke, or replace a stance;
-- every stance `participant_id` and associated stance-event `user_id` must be null;
-- the existing poll totals, option scores, none-of-the-above count, STV input, current-vote count, and non-empty-reason count must be recorded for verification.
-
-Active or scheduled legacy anonymous polls must be allowed to close before migration. The migration must not silently close them or remove their electorate while voting is open.
-
-### Vote conversion
-
-Each current submitted vote, represented by a `latest`, non-revoked stance with `cast_at`, becomes one `AnonymousBallot`.
-
-The migration copies:
-
-- `poll_id`;
-- `none_of_the_above`; and
-- each current stance choice and score.
-
-It does not copy:
-
-- the stance ID;
-- participant, inviter, revoker, or redactor IDs;
-- tokens;
-- creation, update, submission, revocation, or redaction times; or
-- sequence or ordering metadata.
-
-Uncast, revoked, and superseded stances do not become ballots. A redacted stance that is still a current submitted vote does become a ballot so its choices continue contributing to the result, but its redacted reason is not restored. The poll's `voting_system` changes to `anonymous_ballot` only after every current vote has been converted and its results have been verified.
-
-### Legacy vote reasons
-
-New detached anonymous votes do not support reasons. Historical non-empty reasons are preserved in dedicated `LegacyAnonymousVoteReason` records associated with their migrated ballots.
-
-`LegacyAnonymousVoteReason` contains an `anonymous_ballot_id` foreign key and normalized plain-text body. It has no timestamps or application-visible identifier. A unique constraint permits at most one legacy reason per ballot.
+`LegacyAnonymousVoteReason` contains only an `anonymous_ballot_id` foreign key and normalized plain-text body, with no timestamps or application-visible identifier, and at most one reason per ballot.
 
 A legacy vote reason:
 
@@ -433,66 +396,9 @@ A legacy vote reason:
 - has no participant, timestamp, public ID, or ordering metadata;
 - cannot be created or edited through an application API;
 - does not support attachments, rich-text formatting, link previews, mentions, translations, reactions, bookmarks, tasks, version history, search indexing, events, notifications, or replies; and
-- is shown only after the poll has closed.
-
-HTML and Markdown reasons are converted directly to readable plain text. Paragraph and line-break boundaries are retained. Lists, emphasis, links, and mentions retain their readable text but lose formatting and interactive behavior. Redacted reasons are not restored.
-
-The poll results page displays migrated reasons in one read-only **Legacy vote reasons** section below the results. A reason may be displayed with the choices from its migrated vote because writing identifying information is a choice made by the voter. The response must still omit ballot UUIDs, database IDs, timestamps, submission ordering, and system-supplied voter metadata.
+- is shown only after the poll has closed, in one read-only **Legacy vote reasons** section below the results (omitting ballot UUIDs, database IDs, timestamps, submission ordering, and system-supplied voter metadata).
 
 This exception does not permit reasons on newly submitted detached anonymous votes and does not make individual ballots without legacy reasons application-visible.
-
-### Attachments and related content
-
-Files attached to a migrated legacy reason are moved to the poll before the stance is removed.
-
-The migration must:
-
-- preserve each Active Storage blob and filename;
-- attach the file to the poll without recording or implying a vote author;
-- handle duplicate filenames deterministically;
-- remove the old stance attachment after the poll attachment exists; and
-- purge a blob only when no remaining attachment references it.
-
-Attachment references are removed from the plain-text reason. Link previews, translations, reactions, bookmarks, tasks, versions, mention metadata, and stance search documents are not migrated.
-
-Stance timeline events are removed after any child comments have been moved to the poll's topic and reparented to the poll's root event. The comments remain ordinary poll discussion, but no event, reply relationship, or timestamp continues to associate them with an individual migrated vote.
-
-After removing the stance events, the migration repairs the complete topic event tree. Before committing, it verifies that every topic event has sequence and position metadata, every parent belongs to the same topic, every child has the expected depth and position-key ancestry, and every cached child count matches the events that remain. A failed repair rolls back the entire poll migration.
-
-### Electorate and participation records
-
-Where complete `StanceReceipt` records exist, they are used to populate `AnonymousPollVoter` without linking an electorate row to a ballot.
-
-The migration may copy:
-
-- `voter_id`;
-- `inviter_id`; and
-- submitted or not-submitted state from `vote_cast`.
-
-It must not infer historical group-membership state from current membership. If the historical value is unavailable, migrated electorate records must represent it as unknown rather than false.
-
-Some older polls may not have complete receipts. For those polls, the migration preserves the stored electorate and participation counts but does not invent named electorate rows. Named participation verification is unavailable when the named electorate could not be reconstructed. The later receipt cleanup removed the incomplete source rows after preserving all reliable participation information.
-
-### Verification and deletion
-
-Each poll is migrated in its own database transaction. Before deleting its stances, the migration must confirm that the detached ballots produce the same:
-
-- submitted-vote count;
-- per-option scores and voter counts;
-- none-of-the-above count;
-- ranked-choice and score results;
-- STV input and result; and
-- number of preserved non-redacted reasons.
-
-Any mismatch rolls back the entire poll migration.
-
-After successful verification:
-
-- stance choices and stances for the poll are deleted;
-- obsolete stance-owned rich-content records are deleted;
-- the repaired topic event tree passes its parent, depth, position, sequence, and child-count invariants;
-- the poll remains permanently closed and cannot be reopened; and
-- aggregate result caches are rebuilt from detached ballots.
 
 ## User interface requirements
 
@@ -551,32 +457,6 @@ Tests must check both direct disclosure and composition attacks across:
 - legacy anonymous poll paths.
 
 A regression test must demonstrate that no application-visible value can join an `AnonymousPollVoter` record to an `AnonymousBallot`.
-
-## Legacy transition
-
-The transition was divided across two releases so active and scheduled legacy
-polls could finish normally.
-
-Loomio 3.2 retained stance-based anonymous voting only for existing
-legacy polls. It cleans invalid legacy stances sequentially, then schedules one
-delayed, low-priority conversion job per topic. Each job converts the closed
-legacy polls in its topic; open and scheduled polls are skipped. Closing a
-legacy poll enqueues its topic for conversion. Only one conversion job per topic
-may run at a time.
-
-Each poll conversion is transactional and verifies its results, event tree, and
-deleted references before committing. Repeated jobs are harmless because a
-converted poll is no longer eligible.
-
-Loomio 3.3 refuses to migrate while any anonymous stance-based
-poll remains, including active, scheduled, closed, discarded, or archived
-records. Once none remain, it prevents the legacy combination at the database
-and model boundaries and removes stance-specific anonymous behavior
-from application code. Detached ballots, legacy reasons, source receipts, and
-poll-level attachments remain available.
-
-Exact upgrade instructions belong in the release notes and
-`deploy/UPGRADING.md`.
 
 ## Product decisions
 

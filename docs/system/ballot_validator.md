@@ -12,11 +12,15 @@ requests without changing the previous ballot, result counters, or events.
 
 ## Data paths
 
-Loomio stores ballots through two models:
+Loomio stores ballots through two ballot models and one aggregate tally model:
 
 - identified polls use `Stance` and `StanceChoice`;
-- detached anonymous polls use `AnonymousBallot` and
-  `AnonymousBallotChoice`.
+- unweighted detached anonymous polls use `AnonymousBallot` and
+  `AnonymousBallotChoice`;
+- weighted detached anonymous polls validate an unsaved `AnonymousBallot`
+  through the same `ValidatesBallot` boundary before atomically accumulating
+  weighted totals into `AnonymousOptionTally` (and never persist an
+  `AnonymousBallot` row).
 
 Both parent models include `ValidatesBallot`. This shared validation boundary
 prevents their score and choice-count rules from drifting apart. Choice models
@@ -109,7 +113,8 @@ poll counts inside database transactions. A validation failure must:
 - leave poll-option and poll counters unchanged;
 - create no stance event;
 - leave an anonymous electorate record unused; and
-- store no detached anonymous ballot or choices.
+- store no detached anonymous ballot or choices and leave `AnonymousOptionTally`
+  rows unchanged.
 
 Authorization and ballot integrity are separate boundaries. A participant,
 admin, group administrator, or instance administrator may have different
