@@ -1857,6 +1857,7 @@ ja:
     items_count: "%{count}個のアイテム"
     active_polls: 進行中のアンケート 1 件 | 進行中のアンケート %{count} 件
     muted: ミュート中
+    only_you: 自分のみ
   dashboard_page:
     polls_to_vote_on: 投票するアンケート
     no_polls_to_vote_on: 投票する必要のあるアンケートはありません
@@ -2846,7 +2847,6 @@ ja:
       manage_memberships: メンバーシップの管理 (グループメンバーの追加または削除)
     include_body_label: 通知にメッセージ本文を含める
   powered_by:
-    this_is_loomio_md: Loomio は、一緒に意思決定を行うためのアプリです。 【無料お試し】（https://www.loomio.com）
     slogan: より良い意思決定を一緒に行う
     powered_by_loomio: Loomioの提供
     about_loomio: Loomioについて

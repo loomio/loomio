@@ -2212,6 +2212,7 @@ et:
     unread_count: "%{count} lugemata"
     active_polls: 1 avatud hääletus | %{count} avatud hääletust
     muted: Vaigistatud
+    only_you: Ainult sina
   dashboard_page:
     dashboard: Töölaud
     polls_to_vote_on: Hääletused, kus hääletada
@@ -3518,7 +3519,6 @@ et:
       manage_memberships: halda liikmelisusi (lisa või eemalda grupi liikmeid)
     include_body_label: Lisa teavitusele sõnumi sisu
   powered_by:
-    this_is_loomio_md: Loomio on rakendus ühiste otsuste tegemiseks. [Proovi tasuta](https://www.loomio.com)
     slogan: Paremad otsused koos
     powered_by_loomio: Töötab Loomio platvormil
     about_loomio: Loomiost

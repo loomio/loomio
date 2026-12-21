@@ -1893,6 +1893,7 @@ pt_BR:
     items_count: "%{count} itens"
     active_polls: 1 enquete aberta | %{count} enquetes abertas
     muted: Silenciada
+    only_you: Só você
   dashboard_page:
     polls_to_vote_on: Enquetes para votar
     no_polls_to_vote_on: Não há enquetes nas quais você precisa votar
@@ -2895,7 +2896,6 @@ pt_BR:
       manage_memberships: gerenciar associações (adicionar ou remover membros do grupo)
     include_body_label: Incluir a mensagem na notificação.
   powered_by:
-    this_is_loomio_md: Loomio é um aplicativo para tomar decisões em conjunto. [Experimente gratuitamente](https://www.loomio.com)
     slogan: Decisões melhores juntos
     powered_by_loomio: Desenvolvido por Loomio
     about_loomio: Sobre o Loomio

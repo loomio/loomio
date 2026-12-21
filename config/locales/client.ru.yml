@@ -1858,6 +1858,7 @@ ru:
     items_count: "%{count} товаров"
     active_polls: 1 открытый опрос | %{count} открытых опросов
     muted: Без звука
+    only_you: Только вы
   dashboard_page:
     polls_to_vote_on: Опросы для голосования
     no_polls_to_vote_on: Нет опросов, в которых нужно голосовать
@@ -2847,7 +2848,6 @@ ru:
       manage_memberships: управлять членством (добавлять или удалять участников группы)
     include_body_label: Включить тело сообщения в уведомление
   powered_by:
-    this_is_loomio_md: Loomio — приложение для совместного принятия решений. [Попробуйте бесплатно](https://www.loomio.com)
     slogan: Лучшие решения вместе
     powered_by_loomio: При поддержке Лумио
     about_loomio: О Loomio

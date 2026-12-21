@@ -1868,6 +1868,7 @@ da:
     items_count: "%{count} varer"
     active_polls: 1 åben afstemning | %{count} åbne afstemninger
     muted: Lydløs
+    only_you: Kun dig
   dashboard_page:
     polls_to_vote_on: Afstemninger at stemme på
     no_polls_to_vote_on: Der er ingen meningsmålinger, du behøver at stemme på
@@ -2859,7 +2860,6 @@ da:
       manage_memberships: administrere medlemskaber (tilføj eller fjern gruppemedlemmer)
     include_body_label: Inkluder meddelelsestekst med meddelelse
   powered_by:
-    this_is_loomio_md: Loomio er en app til at træffe beslutninger sammen. [Prøv gratis](https://www.loomio.com)
     slogan: Bedre beslutninger sammen
     powered_by_loomio: Drevet af Loomio
     about_loomio: Om Loomio

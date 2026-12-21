@@ -2212,6 +2212,7 @@ cs:
     unread_count: 'Nepřečtené: %{count}'
     active_polls: 1 otevřená anketa | %{count} otevřených anket
     muted: Ztlumeno
+    only_you: Jen ty
   dashboard_page:
     dashboard: Přehled
     polls_to_vote_on: Ankety k hlasování
@@ -3518,7 +3519,6 @@ cs:
       manage_memberships: spravovat členství (přidávat nebo odebírat členy skupiny)
     include_body_label: Zahrnout do oznámení text zprávy
   powered_by:
-    this_is_loomio_md: Loomio je aplikace pro společné rozhodování. [Vyzkoušej zdarma](https://www.loomio.com)
     slogan: Lepší rozhodnutí společně
     powered_by_loomio: Běží na Loomio
     about_loomio: O Loomio

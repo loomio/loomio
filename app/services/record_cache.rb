@@ -624,6 +624,7 @@ class RecordCache
     add_anonymous_poll_flags(topic_ids)
     add_active_polls_counts(topic_ids)
     add_tasks_counts(topic_ids)
+    add_direct_members(collection)
   end
 
   def add_anonymous_poll_flags(topic_ids)
@@ -678,6 +679,50 @@ class RecordCache
       @user_ids << user_id.to_i
     end
     scope[:recent_participant_ids_by_topic_id].merge!(by_topic)
+  end
+
+  # Load up to 5 active guest members and the total active member count for
+  # direct topics (group_id IS NULL). Sending 5 raw user IDs (rather than
+  # filtering out the viewer on the server) keeps payloads user-agnostic while
+  # guaranteeing at least 4 other members after the client excludes itself.
+  def add_direct_members(collection, limit: 5)
+    return if exclude_types.include?('user')
+
+    scope[:direct_member_ids_by_topic_id] ||= {}
+    scope[:direct_members_count_by_topic_id] ||= {}
+    ids = collection.select { |topic| topic.group_id.nil? }.map(&:id).compact.uniq -
+          scope[:direct_member_ids_by_topic_id].keys
+    return if ids.empty?
+
+    rows = ActiveRecord::Base.connection.select_rows(
+      ActiveRecord::Base.sanitize_sql_array([<<~SQL, ids, limit])
+        SELECT topic_id, user_id, total_count
+        FROM (
+          SELECT tr.topic_id, tr.user_id,
+                 COUNT(*) OVER (PARTITION BY tr.topic_id) AS total_count,
+                 ROW_NUMBER() OVER (PARTITION BY tr.topic_id ORDER BY tr.id ASC) AS rn
+          FROM topic_readers tr
+          INNER JOIN users u ON u.id = tr.user_id AND u.deactivated_at IS NULL
+          WHERE tr.topic_id IN (?)
+            AND tr.guest = TRUE
+            AND tr.revoked_at IS NULL
+        ) ranked
+        WHERE rn <= ?
+        ORDER BY topic_id, rn
+      SQL
+    )
+
+    by_topic = ids.index_with { [] }
+    counts = ids.index_with { 0 }
+    rows.each do |topic_id, user_id, total_count|
+      tid = topic_id.to_i
+      uid = user_id.to_i
+      by_topic[tid] << uid
+      counts[tid] = total_count.to_i
+      @user_ids << uid
+    end
+    scope[:direct_member_ids_by_topic_id].merge!(by_topic)
+    scope[:direct_members_count_by_topic_id].merge!(counts)
   end
 
   def add_tasks_counts(topic_ids)

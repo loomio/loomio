@@ -2069,6 +2069,7 @@ ko:
     unread_count: 읽지 않음 %{count}개
     active_polls: 진행 중인 투표 1개 | 진행 중인 투표 %{count}개
     muted: 알림 꺼짐
+    only_you: 나만
   dashboard_page:
     dashboard: 대시보드
     polls_to_vote_on: 참여할 투표
@@ -3375,7 +3376,6 @@ ko:
     signed_out: 로그아웃했습니다
     email_verified: 이메일 인증을 완료했습니다
   powered_by:
-    this_is_loomio_md: Loomio는 함께 결정하는 앱입니다. [무료로 사용해 보세요](https://www.loomio.com)
     slogan: 함께 더 나은 결정
     powered_by_loomio: Loomio 제공
     about_loomio: Loomio 소개

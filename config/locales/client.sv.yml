@@ -1866,6 +1866,7 @@ sv:
     items_count: "%{count} artiklar"
     active_polls: 1 öppen omröstning | %{count} öppna omröstningar
     muted: Tystad
+    only_you: Bara du
   dashboard_page:
     polls_to_vote_on: Omröstningar att rösta på
     no_polls_to_vote_on: Det finns inga omröstningar du behöver rösta på
@@ -2855,7 +2856,6 @@ sv:
       manage_memberships: hantera medlemskap (lägg till eller ta bort gruppmedlemmar)
     include_body_label: Inkludera meddelandetext med avisering
   powered_by:
-    this_is_loomio_md: Loomio är en app för att fatta beslut tillsammans. [Prova gratis](https://www.loomio.com)
     slogan: Bättre beslut tillsammans
     powered_by_loomio: Drivs av Loomio
     about_loomio: Om Loomio

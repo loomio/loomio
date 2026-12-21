@@ -1965,6 +1965,7 @@ be:
     unread_count: "%{count} непрачытаных"
     active_polls: '1 адкрытае апытанне | Адкрытых апытанняў: %{count}'
     muted: Адключаны
+    only_you: Толькі вы
   dashboard_page:
     dashboard: Стужка
     polls_to_vote_on: Апытанні для галасавання
@@ -3253,7 +3254,6 @@ be:
       manage_memberships: кіраваць членствам (дадаваць або выдаляць удзельнікаў групы)
     include_body_label: Уключыць цела паведамлення ў апавяшчэнне
   powered_by:
-    this_is_loomio_md: Loomio — гэта праграма для сумеснага прыняцця рашэнняў. [Паспрабуйце бясплатна] (https://www.loomio.com)
     slogan: Лепшыя рашэнні разам
     powered_by_loomio: Працуе на базе Loomio
     about_loomio: Пра Луміа

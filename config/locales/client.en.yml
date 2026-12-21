@@ -2242,6 +2242,7 @@ en:
     unread_count: "%{count} unread"
     active_polls: "1 open poll | %{count} open polls"
     muted: Muted
+    only_you: Only you
   dashboard_page:
     dashboard: Dashboard
     polls_to_vote_on: Polls to vote on
@@ -3552,7 +3553,6 @@ en:
       manage_memberships: manage memberships (add or remove group members)
     include_body_label: Include message body with notification
   powered_by:
-    this_is_loomio_md: Loomio is an app for making decisions together. [Try for free](https://www.loomio.com)
     slogan: Better decisions together
     powered_by_loomio: Powered by Loomio
     about_loomio: About Loomio

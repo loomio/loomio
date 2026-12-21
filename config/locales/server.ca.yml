@@ -164,6 +164,7 @@ ca:
     cannot_remove_last_admin: Un grup ha de tenir almenys un admin
     add_to_subgroup_invalid_group: Els membres seleccionats han de pertànyer al grup principal
     add_to_subgroup_pending_member: Les invitacions pendents no es poden afegir a un subgrup abans que s'acceptin
+    voting_closed: La votació d'aquesta enquesta s'ha tancat
   group:
     error:
       handle_must_begin_with_parent_handle: Ha de començar per %{parent_handle}-

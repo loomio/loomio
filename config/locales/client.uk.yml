@@ -1875,6 +1875,7 @@ uk:
     items_count: "%{count} елементів"
     active_polls: 1 відкрите опитування | %{count} відкритих опитувань
     muted: Вимкнено
+    only_you: Лише ви
   dashboard_page:
     polls_to_vote_on: Опитування для голосування
     no_polls_to_vote_on: Немає опитувань, за які вам потрібно проголосувати
@@ -2877,7 +2878,6 @@ uk:
       manage_memberships: керувати членством (додавати або видаляти учасників групи)
     include_body_label: Включити тіло повідомлення в сповіщення
   powered_by:
-    this_is_loomio_md: Loomio — це програма для спільного прийняття рішень. [Спробуйте безкоштовно](https://www.loomio.com)
     slogan: Кращі рішення приймаються разом
     powered_by_loomio: Працює на Loomio
     about_loomio: Про Loomio

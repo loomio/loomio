@@ -431,6 +431,7 @@ en:
     pin_locked_thread: Unlock a thread before pinning it
     pin_direct_thread: Direct threads cannot be pinned
     remind_inactive_poll: Reminders can only be sent for open polls
+    voting_closed: Voting has closed for this poll
     remind_anonymous_uncast: Reminders to people who have not voted cannot be sent for anonymous polls
     remind_invalid_audience: Select a valid reminder audience
     cannot_remove_last_admin: A group must keep at least one admin

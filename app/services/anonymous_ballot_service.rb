@@ -6,7 +6,10 @@ class AnonymousBallotService
 
     AnonymousBallot.transaction do
       poll.lock!
-      raise CanCan::AccessDenied unless poll.active?
+      unless poll.active?
+        message = actor.ability.unauthorized_message(:vote_in, poll)
+        raise CanCan::AccessDenied.new(message, :vote_in, poll)
+      end
 
       voter = poll.anonymous_poll_voters.find_by!(voter_id: actor.id)
       voter.lock!

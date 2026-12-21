@@ -1893,6 +1893,7 @@ fr:
     items_count: "%{count} articles"
     active_polls: 1 sondage ouvert | %{count} sondages ouverts
     muted: En sourdine
+    only_you: Seulement vous
   dashboard_page:
     polls_to_vote_on: Sondages sur les votes
     no_polls_to_vote_on: Il n’y a pas de sondages sur lesquels vous devez voter
@@ -2891,7 +2892,6 @@ fr:
       manage_memberships: gérer les appartenances (ajouter ou supprimer des membres du groupe)
     include_body_label: Inclure le corps du message dans la notification
   powered_by:
-    this_is_loomio_md: Loomio est une application pour prendre des décisions ensemble. [Essayez gratuitement] (https://www.loomio.com)
     slogan: De meilleures décisions ensemble
     powered_by_loomio: Propulsé par Loomio
     about_loomio: À propos de Loomio

@@ -1858,6 +1858,7 @@ tr:
     items_count: "%{count} öğe"
     active_polls: 1 açık anket | %{count} açık anket
     muted: Sessize alındı
+    only_you: Sadece siz
   dashboard_page:
     polls_to_vote_on: Oy verilecek anketler
     no_polls_to_vote_on: Oy vermeniz gereken anket yok
@@ -2847,7 +2848,6 @@ tr:
       manage_memberships: üyelikleri yönetme (grup üyelerini ekleme veya kaldırma)
     include_body_label: Mesaj gövdesini bildirime dahil et
   powered_by:
-    this_is_loomio_md: Loomio, birlikte karar almaya yönelik bir uygulamadır. [Ücretsiz deneyin](https://www.loomio.com)
     slogan: Birlikte daha iyi kararlar
     powered_by_loomio: Loomio tarafından desteklenmektedir
     about_loomio: Loomio hakkında

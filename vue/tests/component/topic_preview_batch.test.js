@@ -273,6 +273,113 @@ describe('TopicPreview and TopicPreviewList', () => {
     expect(rows[1].find('.topic-preview__muted-icon').exists()).toBe(true);
   });
 
+  it('shows direct thread members cleanly for solo, 1:1, 2-person, and 3+ person direct threads', () => {
+    const kaitlin = { id: 1, name: 'Kaitlin' };
+    const delia = { id: 2, name: 'Delia Smith' };
+    const sam = { id: 3, name: 'Sam Jones' };
+    const alex = { id: 4, name: 'Alex Lee' };
+    const pat = { id: 5, name: 'Pat Kim' };
+
+    const makeDirectTopic = (overrides) => makeTopic({
+      groupId: null,
+      itemsCount: 1,
+      author: () => kaitlin,
+      group: () => ({ id: null, name: 'Direct', isNullGroup: true }),
+      recentParticipants: () => [kaitlin],
+      ...overrides
+    });
+
+    const soloDirect = makeDirectTopic({
+      id: 10,
+      directMemberIds: [1],
+      directMembersCount: 1,
+      otherDirectMembers: () => [],
+      otherDirectMembersCount: () => 0
+    });
+    const oneToOne = makeDirectTopic({
+      id: 11,
+      directMemberIds: [1, 2],
+      directMembersCount: 2,
+      otherDirectMembers: () => [delia],
+      otherDirectMembersCount: () => 1
+    });
+    const twoOthers = makeDirectTopic({
+      id: 12,
+      directMemberIds: [1, 2, 3],
+      directMembersCount: 3,
+      otherDirectMembers: () => [delia, sam],
+      otherDirectMembersCount: () => 2
+    });
+    const sixOthers = makeDirectTopic({
+      id: 13,
+      directMemberIds: [1, 2, 3, 4, 5],
+      directMembersCount: 7,
+      otherDirectMembers: () => [delia, sam, alex, pat],
+      otherDirectMembersCount: () => 6
+    });
+
+    wrapper = mount(TopicPreviewList, {
+      props: { topics: [soloDirect, oneToOne, twoOthers, sixOthers], total: 4, showGroupName: false },
+      global: { plugins: [vuetify, i18n], components: { TopicPreview }, stubs }
+    });
+
+    const rows = wrapper.findAll('.topic-preview');
+
+    // Solo direct thread: "Only you", no right-hand avatar group
+    expect(rows[0].find('.topic-preview__direct-members').text()).toBe('Only you');
+    expect(rows[0].find('.topic-preview__direct-members').classes()).not.toContain('d-sm-none');
+    expect(rows[0].find('.topic-preview__participants').exists()).toBe(false);
+
+    // 1:1 direct thread: author avatar stays on the left, Delia's name in subtitle, Delia's avatar on the right
+    expect(rows[1].find('.topic-preview__avatar-wrap .v-avatar').attributes('title')).toBe('Kaitlin');
+    expect(rows[1].find('.topic-preview__direct-members').text()).toBe('Delia Smith');
+    expect(rows[1].find('.topic-preview__direct-members').classes()).not.toContain('d-sm-none');
+    const oneToOneGroup = rows[1].findComponent({ name: 'VAvatarGroup' });
+    expect(oneToOneGroup.exists()).toBe(true);
+    expect(oneToOneGroup.props('items')).toEqual([{ id: 2 }]);
+    expect(oneToOneGroup.props('overflowText')).toBe('');
+
+    // 2 other members: author avatar on left, both names in subtitle, right-hand avatar group with both
+    expect(rows[2].find('.topic-preview__avatar-wrap .v-avatar').attributes('title')).toBe('Kaitlin');
+    expect(rows[2].find('.topic-preview__direct-members').text()).toBe('Delia Smith, Sam Jones');
+    expect(rows[2].find('.topic-preview__direct-members').classes()).not.toContain('d-sm-none');
+    const twoGroup = rows[2].findComponent({ name: 'VAvatarGroup' });
+    expect(twoGroup.exists()).toBe(true);
+    expect(twoGroup.props('items')).toEqual([{ id: 2 }, { id: 3 }]);
+    expect(twoGroup.props('overflowText')).toBe('');
+
+    // 6 other members: mobile-only text summary in subtitle, desktop avatar group with +2 overflow
+    expect(rows[3].find('.topic-preview__direct-members').text()).toBe('Delia Smith, Sam Jones +4');
+    expect(rows[3].find('.topic-preview__direct-members').classes()).toContain('d-sm-none');
+    const sixGroup = rows[3].findComponent({ name: 'VAvatarGroup' });
+    expect(sixGroup.exists()).toBe(true);
+    expect(sixGroup.props('items')).toEqual([{ id: 2 }, { id: 3 }, { id: 4 }, { id: 5 }]);
+    expect(sixGroup.props('overflowText')).toBe('+2');
+  });
+
+  it('keeps Direct first when showGroupName is true on aggregate lists', () => {
+    const delia = { id: 2, name: 'Delia Smith' };
+    const oneToOne = makeTopic({
+      id: 20,
+      groupId: null,
+      itemsCount: 1,
+      group: () => ({ id: null, name: 'Direct', isNullGroup: true }),
+      directMemberIds: [1, 2],
+      directMembersCount: 2,
+      otherDirectMembers: () => [delia],
+      otherDirectMembersCount: () => 1
+    });
+
+    wrapper = mount(TopicPreviewList, {
+      props: { topics: [oneToOne], total: 1, showGroupName: true },
+      global: { plugins: [vuetify, i18n], components: { TopicPreview }, stubs }
+    });
+
+    const row = wrapper.find('.topic-preview');
+    expect(row.find('.topic-preview__group-name').text()).toBe('Direct');
+    expect(row.find('.topic-preview__direct-members').text()).toBe('Delia Smith');
+  });
+
   it('shows a Vote chip and closing time in the meta row for standalone polls that need a vote', () => {
     const makePollTopicable = (overrides = {}) => ({
       id: 1,

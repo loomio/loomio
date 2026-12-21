@@ -164,6 +164,7 @@ el:
     cannot_remove_last_admin: Μια ομάδα πρέπει να έχει τουλάχιστον έναν διαχειριστή
     add_to_subgroup_invalid_group: Τα επιλεγμένα μέλη πρέπει να ανήκουν στη γονική ομάδα
     add_to_subgroup_pending_member: Οι εκκρεμείς προσκλήσεις δεν μπορούν να προστεθούν σε υποομάδα πριν γίνουν αποδεκτές
+    voting_closed: Η ψηφοφορία για αυτή τη δημοσκόπηση έκλεισε
   group:
     error:
       handle_must_begin_with_parent_handle: Πρέπει να ξεκινά με %{parent_handle}-

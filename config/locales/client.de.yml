@@ -1880,6 +1880,7 @@ de:
     items_count: "%{count} Elemente"
     active_polls: 1 offene Abstimmung | %{count} offene Abstimmungen
     muted: Stummgeschaltet
+    only_you: Nur du
   dashboard_page:
     polls_to_vote_on: Umfragen zum Abstimmen
     no_polls_to_vote_on: Es gibt keine Umfragen, über die du abstimmen musst
@@ -2882,7 +2883,6 @@ de:
       manage_memberships: Mitgliedschaften verwalten (Gruppenmitglieder hinzufügen oder entfernen)
     include_body_label: Nachrichtentext in die Benachrichtigung aufnehmen
   powered_by:
-    this_is_loomio_md: Loomio ist eine App zum gemeinsamen Treffen von Entscheidungen. [Kostenlos testen](https://www.loomio.com)
     slogan: Bessere Entscheidungen gemeinsam treffen
     powered_by_loomio: Powered by Loomio
     about_loomio: Über Loomio

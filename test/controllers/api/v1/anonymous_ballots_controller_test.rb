@@ -32,6 +32,22 @@ class Api::V1::AnonymousBallotsControllerTest < ActionController::TestCase
     assert_equal({ "recorded" => true }, JSON.parse(response.body))
   end
 
+  test "a late anonymous vote explains that voting has closed without recording a ballot" do
+    sign_in @voter
+    assert @voter.can?(:vote_in, @poll)
+    PollService.close(poll: @poll, actor: @admin)
+
+    post :create, params: { anonymous_ballot: {
+      poll_id: @poll.id,
+      anonymous_ballot_choices_attributes: [{ poll_option_id: @poll.poll_options.first.id, score: 1 }]
+    } }
+
+    assert_response :forbidden
+    assert_empty @poll.anonymous_ballots
+    assert_not @poll.anonymous_poll_voters.find_by!(voter: @voter).ballot_submitted?
+    assert_equal({ "error" => I18n.t!("errors.voting_closed") }, JSON.parse(response.body))
+  end
+
   test "create rejects reasons and attachments" do
     sign_in @voter
     post :create, params: {
@@ -49,11 +65,11 @@ class Api::V1::AnonymousBallotsControllerTest < ActionController::TestCase
     assert_empty @poll.anonymous_ballots
   end
 
-  test "create denies an ineligible user" do
+  test "an ineligible user gets the same denial before and after the poll closes" do
     outsider = users(:alien)
     sign_in outsider
 
-    post :create, params: {
+    params = {
       anonymous_ballot: {
         poll_id: @poll.id,
         anonymous_ballot_choices_attributes: [
@@ -62,7 +78,14 @@ class Api::V1::AnonymousBallotsControllerTest < ActionController::TestCase
       }
     }
 
+    post :create, params: params
     assert_response :forbidden
+    denial = JSON.parse(response.body)
+
+    PollService.close(poll: @poll, actor: @admin)
+    post :create, params: params
+    assert_response :forbidden
+    assert_equal denial, JSON.parse(response.body)
     assert_empty @poll.anonymous_ballots
   end
 

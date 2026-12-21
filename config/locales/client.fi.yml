@@ -1858,6 +1858,7 @@ fi:
     items_count: "%{count} kohdetta"
     active_polls: 1 avoin kysely | %{count} avointa kyselyä
     muted: Mykistetty
+    only_you: Vain sinä
   dashboard_page:
     polls_to_vote_on: Äänestykset, joista äänestää
     no_polls_to_vote_on: Ei ole kyselyjä, joista sinun pitäisi äänestää
@@ -2847,7 +2848,6 @@ fi:
       manage_memberships: hallita jäsenyyksiä (lisää tai poista ryhmän jäseniä)
     include_body_label: Liitä viestin tekstiosa ilmoitukseen
   powered_by:
-    this_is_loomio_md: Loomio on sovellus päätöksentekoon yhdessä. [Kokeile ilmaiseksi](https://www.loomio.com)
     slogan: Yhdessä parempia päätöksiä
     powered_by_loomio: Voimanlähteenä Loomio
     about_loomio: Tietoa Loomiosta

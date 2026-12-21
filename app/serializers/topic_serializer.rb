@@ -22,6 +22,7 @@ class TopicSerializer < ApplicationSerializer
              :topicable_type,
              :has_anonymous_polls,
              :seen_by_count,
+             :direct_members_count,
              :tags,
              :has_tagged_replies
 
@@ -40,6 +41,7 @@ class TopicSerializer < ApplicationSerializer
   has_one :poll, serializer: PollSerializer, root: :polls
   has_one :group, serializer: GroupSerializer, root: :groups
   has_many :recent_participants, serializer: UserSerializer, root: :users, key: :recent_participant_ids
+  has_many :direct_members, serializer: UserSerializer, root: :users, key: :direct_member_ids
 
   def discussion
     cache_fetch(:discussions_by_id, object.topicable_id) { object.topicable }
@@ -73,6 +75,27 @@ class TopicSerializer < ApplicationSerializer
 
   def include_recent_participants?
     include_type?('user') && scope[:cache]&.scope&.key?(:recent_participant_ids_by_topic_id)
+  end
+
+  def direct_members
+    ids = cache_fetch(:direct_member_ids_by_topic_id, object.id) || []
+    users_by_id = scope[:cache]&.scope&.fetch(:users_by_id, {}) || {}
+    ids.filter_map { |id| users_by_id[id] }
+  end
+
+  def include_direct_members?
+    object.group_id.nil? &&
+      include_type?('user') &&
+      scope[:cache]&.scope&.key?(:direct_member_ids_by_topic_id)
+  end
+
+  def direct_members_count
+    cache_fetch(:direct_members_count_by_topic_id, object.id) || 0
+  end
+
+  def include_direct_members_count?
+    object.group_id.nil? &&
+      scope[:cache]&.scope&.key?(:direct_members_count_by_topic_id)
   end
 
   def replies_count

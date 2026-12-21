@@ -605,6 +605,47 @@ class RecordCacheTest < ActiveSupport::TestCase
 
     serialized = TopicSerializer.new(topic, scope: { current_user_id: admin.id, cache: cache }).as_json
     assert_equal [admin.id, user.id, member.id], serialized[:topic][:recent_participant_ids]
+    refute serialized[:topic].key?(:direct_member_ids)
+    refute serialized[:topic].key?(:direct_members_count)
+  end
+
+  test "direct topics batch-load up to 5 active guest members and total count in reader order" do
+    creator = users(:admin)
+    invited = 5.times.map do |i|
+      User.create!(name: "Direct Member #{i}", email: "direct-member-#{i}@example.com", email_verified: true)
+    end
+    revoked_user = User.create!(name: "Revoked Member", email: "revoked-direct@example.com", email_verified: true)
+    deactivated_user = User.create!(
+      name: "Deactivated Member",
+      email: "deactivated-direct@example.com",
+      email_verified: true,
+      deactivated_at: 1.day.ago
+    )
+
+    discussion = DiscussionService.create(
+      params: { title: "Direct thread", description: "Hello" },
+      actor: creator
+    )
+    topic = discussion.topic
+    (invited + [revoked_user, deactivated_user]).each { |u| topic.add_guest!(u, creator) }
+    topic.topic_readers.find_by!(user: revoked_user).update!(revoked_at: Time.current)
+
+    group_discussion = DiscussionService.create(
+      params: { title: "Group thread", description: "Hi", group_id: groups(:group).id },
+      actor: creator
+    )
+
+    cache = RecordCache.for_collection([topic.reload, group_discussion.topic.reload], creator.id)
+
+    expected_ids = [creator.id] + invited.first(4).map(&:id)
+    assert_equal expected_ids, cache.scope[:direct_member_ids_by_topic_id][topic.id]
+    assert_equal 6, cache.scope[:direct_members_count_by_topic_id][topic.id]
+    refute cache.scope[:direct_member_ids_by_topic_id].key?(group_discussion.topic.id)
+
+    serialized = TopicSerializer.new(topic, scope: { current_user_id: creator.id, cache: cache }).as_json
+    assert_equal expected_ids, serialized[:topic][:direct_member_ids]
+    assert_equal 6, serialized[:topic][:direct_members_count]
+    assert_equal expected_ids.sort, serialized[:users].map { |u| u[:id] }.intersection(expected_ids).sort
   end
 
   private

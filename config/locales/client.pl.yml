@@ -1872,6 +1872,7 @@ pl:
     items_count: "%{count} elementów"
     active_polls: 1 otwarta ankieta | %{count} otwartych ankiet
     muted: Wyciszony
+    only_you: Tylko ty
   dashboard_page:
     polls_to_vote_on: Ankiety do głosowania
     no_polls_to_vote_on: Nie ma ankiet, w których musisz głosować
@@ -2874,7 +2875,6 @@ pl:
       manage_memberships: zarządzać członkostwem (dodawać lub usuwać członków grupy)
     include_body_label: 'Dołącz w powiadomieniu treść wiadomości '
   powered_by:
-    this_is_loomio_md: Loomio to aplikacja do wspólnego podejmowania decyzji. [Wypróbuj za darmo](https://www.loomio.com)
     slogan: Lepsze decyzje razem
     powered_by_loomio: Wspierany przez Loomio
     about_loomio: O Loomio

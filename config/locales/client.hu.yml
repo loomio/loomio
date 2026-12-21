@@ -1864,6 +1864,7 @@ hu:
     items_count: "%{count} elem"
     active_polls: 1 nyitott szavazás | %{count} nyitott szavazás
     muted: Némítva
+    only_you: Csak te
   dashboard_page:
     polls_to_vote_on: Szavazások, amelyekre szavazni kell
     no_polls_to_vote_on: Nincsenek olyan szavazások, amelyekre szavazni kell
@@ -2858,7 +2859,6 @@ hu:
       manage_memberships: tagságok kezelése (csoporttagok hozzáadása vagy eltávolítása)
     include_body_label: Az üzenet szövegrésze az értesítéshez
   powered_by:
-    this_is_loomio_md: A Loomio egy olyan alkalmazás, amellyel közösen hozhatnak döntéseket. [Próbáld ki ingyen](https://www.loomio.com)
     slogan: Jobb döntések közösen
     powered_by_loomio: A Loomio az oldal motorja
     about_loomio: A Loomióról

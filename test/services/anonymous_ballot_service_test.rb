@@ -401,17 +401,12 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
 
   test "rejects a ballot when the poll closes at the poll lock boundary" do
     ballot = build_ballot(@poll.poll_options.first)
-    locked = false
 
-    @poll.stub(:lock!, -> {
-      locked = true
-      @poll
-    }) do
-      @poll.stub(:active?, -> { !locked }) do
-        assert_raises(CanCan::AccessDenied) do
-          AnonymousBallotService.create(anonymous_ballot: ballot, actor: @voter)
-        end
+    @poll.stub(:lock!, -> { @poll.closed_at = Time.current }) do
+      error = assert_raises(CanCan::AccessDenied) do
+        AnonymousBallotService.create(anonymous_ballot: ballot, actor: @voter)
       end
+      assert_equal I18n.t!("errors.voting_closed"), error.message
     end
 
     assert_empty @poll.reload.anonymous_ballots

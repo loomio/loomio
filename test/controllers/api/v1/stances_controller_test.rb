@@ -807,6 +807,51 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
     assert_response :success
   end
 
+  test "a voter submitting a stale form is told the poll has closed" do
+    sign_in @user
+    stance = @poll.stances.latest.find_by!(participant: @user)
+    assert @user.can?(:update, stance)
+    PollService.close(poll: @poll, actor: @admin)
+
+    patch :update, params: { id: stance.id, stance: {
+      stance_choices_attributes: [{ poll_option_id: @poll.poll_options.first.id }]
+    } }
+
+    assert_response :forbidden
+    assert_nil stance.reload.cast_at
+    assert_empty stance.stance_choices
+    assert_equal I18n.t!("errors.voting_closed"), JSON.parse(response.body).fetch("error")
+  end
+
+  test "a vote at the deadline reports closure before the closing job runs" do
+    sign_in @user
+
+    travel_to @poll.reload.closing_at, with_usec: true do
+      post :create, params: { stance: {
+        poll_id: @poll.id,
+        stance_choices_attributes: [{ poll_option_id: @poll.poll_options.first.id }]
+      } }
+    end
+
+    assert_response :forbidden
+    assert_empty @poll.stances.cast
+    assert_equal I18n.t!("errors.voting_closed"), JSON.parse(response.body).fetch("error")
+  end
+
+  test "editing another voter's stance does not reveal the poll has closed" do
+    sign_in @user
+    stance = @poll.stances.latest.find_by!(participant: users(:member_normal))
+    params = { id: stance.id, stance: { reason: "Change" } }
+    patch :update, params: params
+    assert_response :forbidden
+    denial = JSON.parse(response.body)
+
+    PollService.close(poll: @poll, actor: @admin)
+    patch :update, params: params
+    assert_response :forbidden
+    assert_equal denial, JSON.parse(response.body)
+  end
+
   test "vote without a timeline item returns the saved stance" do
     sign_in @user
     stance = @poll.stances.find_by!(participant_id: @user.id)

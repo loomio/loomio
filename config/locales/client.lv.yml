@@ -2212,6 +2212,7 @@ lv:
     unread_count: "%{count} nelasīti"
     active_polls: 1 atvērta aptauja | %{count} atvērtas aptaujas
     muted: Skaņa izslēgta
+    only_you: Tikai tu
   dashboard_page:
     dashboard: Pārskats
     polls_to_vote_on: Aptaujas, kurās balsot
@@ -3518,7 +3519,6 @@ lv:
       manage_memberships: pārvaldīt dalību (pievienot vai noņemt grupas dalībniekus)
     include_body_label: Iekļaut paziņojumā ziņojuma tekstu
   powered_by:
-    this_is_loomio_md: Loomio ir lietotne kopīgai lēmumu pieņemšanai. [Izmēģini bez maksas](https://www.loomio.com)
     slogan: Labāki lēmumi kopā
     powered_by_loomio: Darbojas ar Loomio
     about_loomio: Par Loomio

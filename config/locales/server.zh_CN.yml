@@ -435,6 +435,7 @@ zh_CN:
     cannot_remove_last_admin: 群组至少需要保留一名管理员
     add_to_subgroup_invalid_group: 所选成员必须属于上级群组
     add_to_subgroup_pending_member: 待接受的邀请在接受前无法添加到子群组
+    voting_closed: 此投票已结束
   group:
     error:
       handle_must_begin_with_parent_handle: 必须以 %{parent_handle}- 开头

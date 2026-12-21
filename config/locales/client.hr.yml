@@ -1860,6 +1860,7 @@ hr:
     items_count: "%{count} stavki"
     active_polls: 1 otvorena anketa | %{count} otvorenih anketa
     muted: Utišano
+    only_you: Samo vi
   dashboard_page:
     polls_to_vote_on: Ankete za glasanje
     no_polls_to_vote_on: Nema anketa za koje morate glasati
@@ -2851,7 +2852,6 @@ hr:
       manage_memberships: upravljanje članstvom (dodavanje ili uklanjanje članova grupe)
     include_body_label: Uključi tijelo poruke s obavijesti
   powered_by:
-    this_is_loomio_md: Loomio je aplikacija za zajedničko donošenje odluka. [Isprobajte besplatno](https://www.loomio.com)
     slogan: Bolje odluke zajedno
     powered_by_loomio: Pokreće Loomio
     about_loomio: O Loomiju

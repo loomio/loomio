@@ -168,6 +168,7 @@ pl:
     cannot_remove_last_admin: Grupa musi mieć co najmniej jednego administratora
     add_to_subgroup_invalid_group: Wybrani członkowie muszą należeć do grupy nadrzędnej
     add_to_subgroup_pending_member: Oczekujących zaproszeń nie można dodać do podgrupy przed ich zaakceptowaniem
+    voting_closed: Głosowanie w tej ankiecie zostało zamknięte
   group:
     error:
       handle_must_begin_with_parent_handle: Musi zaczynać się od %{parent_handle}-

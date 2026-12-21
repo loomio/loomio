@@ -1938,6 +1938,7 @@ zh_CN:
     items_count: "%{count} 个项目"
     active_polls: 1 个进行中的投票 | %{count} 个进行中的投票
     muted: 已静音
+    only_you: 只有您
   dashboard_page:
     dashboard: 仪表板
     polls_to_vote_on: 待参与的投票
@@ -3182,7 +3183,6 @@ zh_CN:
       manage_memberships: 管理成员资格（添加或移除群组成员）
     include_body_label: 通知中包含消息正文
   powered_by:
-    this_is_loomio_md: Loomio 是一款用于共同决策的应用程序。[免费试用](https://www.loomio.com)
     slogan: 共同做出更好的决策
     powered_by_loomio: 由 Loomio 提供技术支持
     about_loomio: 关于 Loomio

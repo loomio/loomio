@@ -167,6 +167,7 @@ pt_BR:
     cannot_remove_last_admin: Um grupo deve manter pelo menos um admin
     add_to_subgroup_invalid_group: Os membros selecionados devem pertencer ao grupo principal
     add_to_subgroup_pending_member: Convites pendentes não podem ser adicionados a um subgrupo antes de serem aceitos
+    voting_closed: A votação desta enquete foi encerrada
   group:
     error:
       handle_must_begin_with_parent_handle: Deve começar com %{parent_handle}-

@@ -1858,6 +1858,7 @@ el:
     items_count: "%{count} στοιχεία"
     active_polls: 1 ανοιχτή δημοσκόπηση | %{count} ανοιχτές δημοσκοπήσεις
     muted: Σε σίγαση
+    only_you: Μόνο εσείς
   dashboard_page:
     polls_to_vote_on: Δημοσκοπήσεις για ψηφοφορία
     no_polls_to_vote_on: Δεν υπάρχουν δημοσκοπήσεις για τις οποίες χρειάζεται να ψηφίσετε
@@ -2847,7 +2848,6 @@ el:
       manage_memberships: διαχείριση συνδρομών (προσθήκη ή αφαίρεση μελών ομάδας)
     include_body_label: Συμπεριλάβετε το σώμα του μηνύματος με ειδοποίηση
   powered_by:
-    this_is_loomio_md: Το Loomio είναι μια εφαρμογή για τη λήψη αποφάσεων από κοινού. [Δοκιμάστε δωρεάν](https://www.loomio.com)
     slogan: Καλύτερες αποφάσεις μαζί
     powered_by_loomio: Με την υποστήριξη του Loomio
     about_loomio: Σχετικά με το Loomio

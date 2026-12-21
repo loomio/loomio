@@ -2212,6 +2212,7 @@ lt:
     unread_count: 'Neskaityta: %{count}'
     active_polls: '1 atvira apklausa | Atvirų apklausų: %{count}'
     muted: Nutildyta
+    only_you: Tik tu
   dashboard_page:
     dashboard: Suvestinė
     polls_to_vote_on: Apklausos, kuriose reikia balsuoti
@@ -3518,7 +3519,6 @@ lt:
       manage_memberships: tvarkyti narystes (pridėti arba pašalinti grupės narius)
     include_body_label: Įtraukti žinutės tekstą į pranešimą
   powered_by:
-    this_is_loomio_md: Loomio yra programėlė sprendimams priimti kartu. [Išbandyk nemokamai](https://www.loomio.com)
     slogan: Geresni sprendimai kartu
     powered_by_loomio: Veikia su Loomio
     about_loomio: Apie Loomio

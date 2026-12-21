@@ -164,6 +164,7 @@ tr:
     cannot_remove_last_admin: Bir grupta en az bir yönetici kalmalıdır
     add_to_subgroup_invalid_group: Seçilen üyeler ana gruba ait olmalıdır
     add_to_subgroup_pending_member: Bekleyen davetler kabul edilmeden bir alt gruba eklenemez
+    voting_closed: Bu anket için oylama kapandı
   group:
     error:
       handle_must_begin_with_parent_handle: "%{parent_handle}- ile başlamalıdır"

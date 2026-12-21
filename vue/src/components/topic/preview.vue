@@ -27,6 +27,7 @@ const { t } = useI18n();
 const urlFor = (model) => LmoUrlService.route({ model });
 
 const topicable = computed(() => topic.topicable());
+const isDirect = computed(() => !topic.groupId);
 const isPoll = computed(() => topic.topicableType === 'Poll');
 const needsVote = computed(() => (
   isPoll.value &&
@@ -38,17 +39,56 @@ const needsVote = computed(() => (
 const isUnread = computed(() => topic.isUnread());
 const isMuted = computed(() => typeof topic.isMuted === 'function' && topic.isMuted());
 
+const otherDirectMembers = computed(() => {
+  if (!isDirect.value || typeof topic.otherDirectMembers !== 'function') { return []; }
+  return topic.otherDirectMembers();
+});
+
+const otherDirectMembersCount = computed(() => {
+  if (!isDirect.value) { return 0; }
+  if (typeof topic.otherDirectMembersCount === 'function') { return topic.otherDirectMembersCount(); }
+  return otherDirectMembers.value.length;
+});
+
+const hasDirectMembersData = computed(() => (
+  isDirect.value && (
+    Boolean(topic.directMembersCount) ||
+    Boolean(topic.directMemberIds?.length) ||
+    otherDirectMembers.value.length > 0
+  )
+));
+
+const directParticipantsLabel = computed(() => {
+  if (!hasDirectMembersData.value) { return ''; }
+  if (otherDirectMembersCount.value === 0) { return t('thread_preview.only_you'); }
+  const names = otherDirectMembers.value.slice(0, 2).map(user => user.name).filter(Boolean).join(', ');
+  if (otherDirectMembersCount.value <= 2) { return names; }
+  const remaining = otherDirectMembersCount.value - Math.min(2, otherDirectMembers.value.length);
+  return remaining > 0 ? `${names} +${remaining}` : names;
+});
+
+const directParticipantsMobileOnly = computed(() => otherDirectMembersCount.value >= 3);
+
 const recentParticipants = computed(() => {
   if (typeof topic.recentParticipants !== 'function') { return []; }
   return topic.recentParticipants().slice(0, MAX_PARTICIPANT_AVATARS);
 });
 
 const displayParticipants = computed(() => {
+  if (isDirect.value) {
+    return otherDirectMembers.value.slice(0, MAX_PARTICIPANT_AVATARS);
+  }
   const list = recentParticipants.value;
   if (list.length === 0) { return []; }
   const authorId = topic.author?.()?.id;
   if (list.length === 1 && authorId && list[0].id === authorId) { return []; }
   return list;
+});
+
+const participantsOverflowText = computed(() => {
+  if (!isDirect.value || !displayParticipants.value.length) { return ''; }
+  const overflow = otherDirectMembersCount.value - displayParticipants.value.length;
+  return overflow > 0 ? `+${overflow}` : '';
 });
 
 const participantById = computed(() => {
@@ -143,6 +183,9 @@ v-list-item.topic-preview.topic-preview__link(
   v-list-item-subtitle.topic-preview__meta-row.text-body-small
     span.topic-preview__group-name(v-if="showGroupName") {{ topic.group().name }}
     span.topic-preview__dot(v-if="showGroupName" aria-hidden="true") ·
+    template(v-if="directParticipantsLabel")
+      span.topic-preview__direct-members(:class="{ 'd-inline d-sm-none': directParticipantsMobileOnly }") {{ directParticipantsLabel }}
+      span.topic-preview__dot(:class="{ 'd-inline d-sm-none': directParticipantsMobileOnly }" aria-hidden="true") ·
     span.topic-preview__counts
       span.topic-preview__items-count {{ t('thread_preview.items_count', { count: topic.itemsCount }, topic.itemsCount) }}
       span.topic-preview__unread-count(v-if="topic.hasUnreadActivity()") , {{ t('thread_preview.unread_count', { count: topic.unreadItemsCount() }) }}
@@ -188,6 +231,7 @@ v-list-item.topic-preview.topic-preview__link(
       v-avatar-group.topic-preview__participants(
         v-if="participantItems.length"
         :items="participantItems"
+        :overflow-text="participantsOverflowText"
         :size="24"
         :gap="-6"
         border
