@@ -2067,6 +2067,7 @@ ko:
     unread_count: 읽지 않음 %{count}개
     active_polls: 진행 중인 투표 1개 | 진행 중인 투표 %{count}개
     muted: 알림 꺼짐
+    only_you: 나만
   dashboard_page:
     dashboard: 대시보드
     polls_to_vote_on: 참여할 투표

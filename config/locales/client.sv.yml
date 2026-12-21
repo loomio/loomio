@@ -1864,6 +1864,7 @@ sv:
     items_count: "%{count} artiklar"
     active_polls: 1 öppen omröstning | %{count} öppna omröstningar
     muted: Tystad
+    only_you: Bara du
   dashboard_page:
     polls_to_vote_on: Omröstningar att rösta på
     no_polls_to_vote_on: Det finns inga omröstningar du behöver rösta på

@@ -1891,6 +1891,7 @@ fr:
     items_count: "%{count} articles"
     active_polls: 1 sondage ouvert | %{count} sondages ouverts
     muted: En sourdine
+    only_you: Seulement vous
   dashboard_page:
     polls_to_vote_on: Sondages sur les votes
     no_polls_to_vote_on: Il n’y a pas de sondages sur lesquels vous devez voter

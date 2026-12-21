@@ -17,6 +17,7 @@ const { topic } = defineProps({
 
 const group = computed(() => topic.group());
 const canAddGuests = computed(() => TopicAbility.canAddGuests(topic));
+const canInvite = computed(() => TopicAbility.canAnnounce(topic) || TopicAbility.canAddGuests(topic));
 const hasSpecifiedVotersOnlyPolls = computed(() =>
   Records.polls.collection.find({topicId: topic.id, specifiedVotersOnly: true}).length > 0
 );
@@ -145,6 +146,15 @@ const fetchReaders = debounce(function() {
       return;
     }
     readerIds.value = data.topic_readers.map(reader => reader.id);
+    if (!topic.groupId && !currentQuery && currentPage === 1) {
+      const guestReaders = readers.value.filter(reader => reader.guest && !reader.revokedAt);
+      const guestUserIds = guestReaders.slice().reverse().slice(0, 5).map(reader => reader.userId);
+      const nonGuestCount = readers.value.length - guestReaders.length;
+      const directMembersCount = data.meta.total <= per
+        ? guestReaders.length
+        : Math.max(guestReaders.length, data.meta.total - nonGuestCount);
+      topic.update({ directMemberIds: guestUserIds, directMembersCount });
+    }
     const userIds = readers.value.map(reader => reader.userId);
     if (group.value) {
       Records.memberships.fetch({
@@ -181,12 +191,12 @@ fetchReaders();
 </script>
 
 <template lang="pug">
-v-card.topic-members-list(:title="t('strand_members_list.manage_thread_members')" style="max-height: 90vh; flex: none; display: flex; flex-direction: column; overflow-y: auto")
+v-card.topic-members-list(:title="canInvite ? t('strand_members_list.manage_thread_members') : t('membership_card.thread_members')" style="max-height: 90vh; flex: none; display: flex; flex-direction: column; overflow-y: auto")
   template(v-slot:append)
     help-btn.text-medium-emphasis.mr-2(path="en/user_manual/discussions/using_discussions#invite-people" variant="text")
     dismiss-modal-button
 
-  v-card-text(style="flex: none")
+  v-card-text(v-if="canInvite" style="flex: none")
     v-alert.mb-2(v-if="group && canAddGuests && !groupInfoDismissed" type="info" variant="tonal" density="compact" closable @click:close="dismissGroupInfo")
       span {{ t('strand_members_list.guest_access_info') }}
     v-alert.mb-2(v-if="hasSpecifiedVotersOnlyPolls && !voterInfoDismissed" type="warning" variant="tonal" density="compact" closable @click:close="dismissVoterInfo")

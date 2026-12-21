@@ -2210,6 +2210,7 @@ lt:
     unread_count: 'Neskaityta: %{count}'
     active_polls: '1 atvira apklausa | Atvirų apklausų: %{count}'
     muted: Nutildyta
+    only_you: Tik tu
   dashboard_page:
     dashboard: Suvestinė
     polls_to_vote_on: Apklausos, kuriose reikia balsuoti

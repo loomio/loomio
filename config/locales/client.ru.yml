@@ -1856,6 +1856,7 @@ ru:
     items_count: "%{count} товаров"
     active_polls: 1 открытый опрос | %{count} открытых опросов
     muted: Без звука
+    only_you: Только вы
   dashboard_page:
     polls_to_vote_on: Опросы для голосования
     no_polls_to_vote_on: Нет опросов, в которых нужно голосовать

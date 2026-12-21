@@ -4,6 +4,49 @@ module Dev::Scenarios::Discussion
     redirect_to '/d/new'
   end
 
+  def setup_direct_threads
+    create_discussion
+    extra_members = [
+      ["Delia Morales", "delia@example.com"],
+      ["Sam Chen", "sam@example.com"],
+      ["Alex Rivera", "alex@example.com"],
+      ["Pat Okafor", "pat@example.com"]
+    ].map { |name, email| saved(fake_user(name: name, email: email)) }
+    delia, sam, alex, pat = extra_members
+
+    solo = DiscussionService.create(
+      params: { title: "Draft notes for next week", description: "Only me in this thread so far." },
+      actor: patrick
+    )
+
+    one_to_one = DiscussionService.create(
+      params: { title: "Quick check-in about Thursday", description: "Hey Delia, are you free to chat before the meeting?" },
+      actor: patrick
+    )
+    one_to_one.topic.add_guest!(delia, patrick)
+
+    incoming = DiscussionService.create(
+      params: { title: "Question on the budget sheet", description: "Could you take a look at row 14 when you have a moment?" },
+      actor: emilio
+    )
+    incoming.topic.add_guest!(patrick, emilio)
+
+    three_way = DiscussionService.create(
+      params: { title: "Coordinating welcome emails", description: "Looping you both in so we don't double-message folks." },
+      actor: patrick
+    )
+    [delia, sam].each { |u| three_way.topic.add_guest!(u, patrick) }
+
+    larger = DiscussionService.create(
+      params: { title: "Summer gathering planning", description: "Pulling everyone together to pick a weekend." },
+      actor: patrick
+    )
+    [jennifer, emilio, delia, sam, alex, pat].each { |u| larger.topic.add_guest!(u, patrick) }
+
+    sign_in patrick
+    redirect_to '/direct'
+  end
+
   def setup_discussion_template_browse
     sign_in patrick
     redirect_to '/discussion_templates/browse'

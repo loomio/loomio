@@ -1856,6 +1856,7 @@ tr:
     items_count: "%{count} öğe"
     active_polls: 1 açık anket | %{count} açık anket
     muted: Sessize alındı
+    only_you: Sadece siz
   dashboard_page:
     polls_to_vote_on: Oy verilecek anketler
     no_polls_to_vote_on: Oy vermeniz gereken anket yok

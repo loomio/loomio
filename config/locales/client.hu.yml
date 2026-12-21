@@ -1862,6 +1862,7 @@ hu:
     items_count: "%{count} elem"
     active_polls: 1 nyitott szavazás | %{count} nyitott szavazás
     muted: Némítva
+    only_you: Csak te
   dashboard_page:
     polls_to_vote_on: Szavazások, amelyekre szavazni kell
     no_polls_to_vote_on: Nincsenek olyan szavazások, amelyekre szavazni kell

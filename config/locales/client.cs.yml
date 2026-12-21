@@ -2210,6 +2210,7 @@ cs:
     unread_count: 'Nepřečtené: %{count}'
     active_polls: 1 otevřená anketa | %{count} otevřených anket
     muted: Ztlumeno
+    only_you: Jen ty
   dashboard_page:
     dashboard: Přehled
     polls_to_vote_on: Ankety k hlasování

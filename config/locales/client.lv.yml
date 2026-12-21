@@ -2210,6 +2210,7 @@ lv:
     unread_count: "%{count} nelasīti"
     active_polls: 1 atvērta aptauja | %{count} atvērtas aptaujas
     muted: Skaņa izslēgta
+    only_you: Tikai tu
   dashboard_page:
     dashboard: Pārskats
     polls_to_vote_on: Aptaujas, kurās balsot

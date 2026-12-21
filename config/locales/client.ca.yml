@@ -1870,6 +1870,7 @@ ca:
     items_count: "%{count} elements"
     active_polls: 1 enquesta oberta | %{count} enquestes obertes
     muted: Silenciat
+    only_you: Només tu
   dashboard_page:
     polls_to_vote_on: Enquestes per votar
     no_polls_to_vote_on: No hi ha enquestes que calgui votar

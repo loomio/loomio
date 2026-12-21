@@ -1891,6 +1891,7 @@ pt_BR:
     items_count: "%{count} itens"
     active_polls: 1 enquete aberta | %{count} enquetes abertas
     muted: Silenciada
+    only_you: Só você
   dashboard_page:
     polls_to_vote_on: Enquetes para votar
     no_polls_to_vote_on: Não há enquetes nas quais você precisa votar

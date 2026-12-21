@@ -1873,6 +1873,7 @@ zh_TW:
     items_count: "%{count} 個項目"
     active_polls: 1 個進行中的投票 | %{count} 個進行中的投票
     muted: 已靜音
+    only_you: 只有您
   dashboard_page:
     polls_to_vote_on: 投票表決
     no_polls_to_vote_on: 沒有您需要進行的投票

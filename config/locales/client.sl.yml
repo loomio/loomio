@@ -1856,6 +1856,7 @@ sl:
     items_count: "%{count} elementov"
     active_polls: 1 odprta anketa | %{count} odprtih anket
     muted: Utišano
+    only_you: Samo vi
   dashboard_page:
     polls_to_vote_on: Ankete za glasovanje
     no_polls_to_vote_on: Ni anket, za katere bi morali glasovati

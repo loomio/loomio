@@ -1936,6 +1936,7 @@ zh_CN:
     items_count: "%{count} 个项目"
     active_polls: 1 个进行中的投票 | %{count} 个进行中的投票
     muted: 已静音
+    only_you: 只有您
   dashboard_page:
     dashboard: 仪表板
     polls_to_vote_on: 待参与的投票
