@@ -3752,3 +3752,38 @@ cs:
     added_to_subgroup: Přidán 1 člen do podskupiny %{subgroup} | Přidáno %{count} členů do podskupiny %{subgroup}
     added_to_subgroup_some_existing: Přidáno %{added} do %{subgroup} (%{existing} už jsou členy)
     all_already_in_subgroup: Všichni vybraní členové už jsou v podskupině %{subgroup}
+  batch_requests:
+    select_request: Vybrat žádost o členství
+    page_selected_notice: Vybrány všechny žádosti na této stránce (%{page_count}).
+    select_all_matching: Vybrat všechny nevyřízené žádosti v %{name} (%{total})
+    all_matching_selected_notice: Vybrány všechny nevyřízené žádosti v %{name} (%{count}).
+    approve_title: Schválit 1 žádost o členství | Schválit žádosti o členství (%{count})
+    approve_confirm: Schválit 1 žádost o členství a přidat do %{group}? | Schválit žádosti o členství (%{count}) a přidat do %{group}?
+    decline_title: Zamítnout žádost o členství | Zamítnout žádosti o členství (%{count})
+    decline_help: Zamítnutí pošle tvůj důvod žadateli e-mailem. Může podat novou žádost. | Zamítnutí pošle tvůj důvod všem žadatelům (%{count}) e-mailem. Mohou podat novou žádost.
+    approved: 'Žádost o členství schválena | Schváleno žádostí o členství: %{count}'
+    declined: 'Žádost o členství zamítnuta | Zamítnuto žádostí o členství: %{count}'
+    ignored: 'Žádost o členství ignorována | Ignorováno žádostí o členství: %{count}'
+  batch_files:
+    select_file: Vybrat soubor
+    page_selected_notice: Vybrány všechny soubory na této stránce (%{page_count}).
+    select_all_matching: Vybrat všechny %{scope} (%{total})
+    all_matching_selected_notice: Vybrány všechny %{scope} (%{count}).
+    files_in_group: soubory v %{name}
+    matching_files_in_group: odpovídající soubory v %{name}
+    delete_title: Smazat 1 soubor | Smazat soubory (%{count})
+    delete_confirm: Opravdu chceš smazat 1 soubor? Bude odstraněn z přidruženého komentáře nebo vlákna. Tuto akci nelze vrátit zpět. | Opravdu chceš smazat vybrané soubory (%{count})? Budou odstraněny z přidružených komentářů nebo vláken. Tuto akci nelze vrátit zpět.
+    deleted: 'Smazán 1 soubor | Smazáno souborů: %{count}'
+  batch_bookmarks:
+    select_bookmark: Vybrat záložku
+    remove: Odebrat
+    removed: 'Záložka odebrána | Odebráno záložek: %{count}'
+  batch_emails:
+    select_email: Vybrat e-mail
+    select_alias: Vybrat e-mailový alias
+    block_title: Zablokovat 1 odesílatele e-mailu | Zablokovat odesílatele e-mailů (%{count})
+    block_confirm: Zablokovat odesílatele (%{count})? Budoucí e-maily z těchto adres budou ignorovány.
+    blocked: 'Odesílatel e-mailu zablokován | Zablokovaní odesílatelé e-mailů: %{count}'
+    aliases_deleted: 'Smazán 1 e-mailový alias | Smazané e-mailové aliasy: %{count}'
+  batch_people:
+    select_person: Vybrat osobu

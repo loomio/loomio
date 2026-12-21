@@ -3830,3 +3830,38 @@ pl:
     added_to_subgroup: Dodano 1 członka do %{subgroup} | Dodano %{count} członków do %{subgroup}
     added_to_subgroup_some_existing: Dodano %{added} do %{subgroup} (%{existing} już jest w podgrupie)
     all_already_in_subgroup: Wszyscy zaznaczeni członkowie są już w %{subgroup}
+  batch_requests:
+    select_request: Zaznacz prośbę o dołączenie
+    page_selected_notice: Zaznaczono wszystkie prośby na tej stronie (%{page_count}).
+    select_all_matching: Zaznacz wszystkie oczekujące prośby w %{name} (%{total})
+    all_matching_selected_notice: Zaznaczono wszystkie oczekujące prośby w %{name} (%{count}).
+    approve_title: Zatwierdź 1 prośbę o dołączenie | Zatwierdź prośby o dołączenie (%{count})
+    approve_confirm: Zatwierdzić 1 prośbę o dołączenie i dodać tę osobę do %{group}? | Zatwierdzić prośby o dołączenie (%{count}) i dodać te osoby do %{group}?
+    decline_title: Odrzuć prośbę o dołączenie | Odrzuć prośby o dołączenie (%{count})
+    decline_help: Odrzucenie wyśle Twój powód e-mailem do osoby wnioskującej. Może ona przesłać nową prośbę. | Odrzucenie wyśle Twój powód e-mailem do wszystkich osób wnioskujących (%{count}). Mogą one przesłać nową prośbę.
+    approved: Zatwierdzono prośbę o dołączenie | Zatwierdzono prośby o dołączenie (%{count})
+    declined: Odrzucono prośbę o dołączenie | Odrzucono prośby o dołączenie (%{count})
+    ignored: Zignorowano prośbę o dołączenie | Zignorowano prośby o dołączenie (%{count})
+  batch_files:
+    select_file: Zaznacz plik
+    page_selected_notice: Zaznaczono wszystkie pliki na tej stronie (%{page_count}).
+    select_all_matching: Zaznacz wszystkie %{scope} (%{total})
+    all_matching_selected_notice: Zaznaczono wszystkie %{scope} (%{count}).
+    files_in_group: pliki w %{name}
+    matching_files_in_group: pasujące pliki w %{name}
+    delete_title: Usuń 1 plik | Usuń pliki (%{count})
+    delete_confirm: Czy na pewno chcesz usunąć 1 plik? Zostanie usunięty z powiązanego komentarza lub wątku. Tego nie można cofnąć. | Czy na pewno chcesz usunąć pliki (%{count})? Zostaną usunięte z powiązanych komentarzy lub wątków. Tego nie można cofnąć.
+    deleted: Usunięto 1 plik | Usunięto pliki (%{count})
+  batch_bookmarks:
+    select_bookmark: Zaznacz zakładkę
+    remove: Usuń
+    removed: Usunięto zakładkę | Usunięto zakładki (%{count})
+  batch_emails:
+    select_email: Wybierz e-mail
+    select_alias: Wybierz alias e-mail
+    block_title: Zablokuj 1 nadawcę | Zablokuj %{count} nadawców
+    block_confirm: Zablokować %{count} nadawców? Przyszłe wiadomości z tych adresów będą ignorowane.
+    blocked: Zablokowano nadawcę | Zablokowano %{count} nadawców
+    aliases_deleted: Usunięto 1 alias e-mail | Usunięto %{count} aliasów e-mail
+  batch_people:
+    select_person: Wybierz osobę

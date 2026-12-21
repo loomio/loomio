@@ -3803,3 +3803,38 @@ el:
     added_to_subgroup: Προστέθηκε 1 μέλος στην υποομάδα %{subgroup} | Προστέθηκαν %{count} μέλη στην υποομάδα %{subgroup}
     added_to_subgroup_some_existing: Προστέθηκαν %{added} στην υποομάδα %{subgroup} (%{existing} είναι ήδη μέλη)
     all_already_in_subgroup: Όλα τα επιλεγμένα μέλη είναι ήδη στην υποομάδα %{subgroup}
+  batch_requests:
+    select_request: Επιλογή αιτήματος ένταξης
+    page_selected_notice: Επιλέχθηκαν όλα τα %{page_count} αιτήματα σε αυτή τη σελίδα.
+    select_all_matching: Επιλέξτε όλα τα %{total} εκκρεμή αιτήματα στην ομάδα %{name}
+    all_matching_selected_notice: Επιλέχθηκαν όλα τα %{count} εκκρεμή αιτήματα στην ομάδα %{name}.
+    approve_title: Έγκριση 1 αιτήματος ένταξης | Έγκριση %{count} αιτημάτων ένταξης
+    approve_confirm: Να εγκριθεί 1 αίτημα ένταξης και να προστεθεί το άτομο στην ομάδα %{group}; | Να εγκριθούν %{count} αιτήματα ένταξης και να προστεθούν τα άτομα στην ομάδα %{group};
+    decline_title: Απόρριψη αιτήματος ένταξης | Απόρριψη %{count} αιτημάτων ένταξης
+    decline_help: Η απόρριψη στέλνει τον λόγο σας στον αιτούντα με email. Μπορεί να υποβάλει νέο αίτημα. | Η απόρριψη στέλνει τον λόγο σας και στους %{count} αιτούντες με email. Μπορούν να υποβάλουν νέο αίτημα.
+    approved: Το αίτημα ένταξης εγκρίθηκε | Εγκρίθηκαν %{count} αιτήματα ένταξης
+    declined: Το αίτημα ένταξης απορρίφθηκε | Απορρίφθηκαν %{count} αιτήματα ένταξης
+    ignored: Το αίτημα ένταξης αγνοήθηκε | Αγνοήθηκαν %{count} αιτήματα ένταξης
+  batch_files:
+    select_file: Επιλογή αρχείου
+    page_selected_notice: Επιλέχθηκαν όλα τα %{page_count} αρχεία σε αυτή τη σελίδα.
+    select_all_matching: Επιλέξτε όλα τα %{total} %{scope}
+    all_matching_selected_notice: Επιλέχθηκαν όλα τα %{count} %{scope}.
+    files_in_group: αρχεία στην ομάδα %{name}
+    matching_files_in_group: αντίστοιχα αρχεία στην ομάδα %{name}
+    delete_title: Διαγραφή 1 αρχείου | Διαγραφή %{count} αρχείων
+    delete_confirm: Είστε βέβαιοι ότι θέλετε να διαγράψετε 1 αρχείο; Θα αφαιρεθεί από το σχετικό σχόλιο ή νήμα. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. | Είστε βέβαιοι ότι θέλετε να διαγράψετε %{count} αρχεία; Θα αφαιρεθούν από τα σχετικά σχόλια ή νήματα. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.
+    deleted: Διαγράφηκε 1 αρχείο | Διαγράφηκαν %{count} αρχεία
+  batch_bookmarks:
+    select_bookmark: Επιλογή σελιδοδείκτη
+    remove: Αφαίρεση
+    removed: Ο σελιδοδείκτης αφαιρέθηκε | Αφαιρέθηκαν %{count} σελιδοδείκτες
+  batch_emails:
+    select_email: Επιλέξτε email
+    select_alias: Επιλέξτε ψευδώνυμο email
+    block_title: Φραγή 1 αποστολέα email | Φραγή %{count} αποστολέων email
+    block_confirm: Φραγή %{count} αποστολέων; Τα μελλοντικά email από αυτές τις διευθύνσεις θα αγνοούνται.
+    blocked: Έγινε φραγή αποστολέα email | Έγινε φραγή %{count} αποστολέων email
+    aliases_deleted: Διαγράφηκε 1 ψευδώνυμο email | Διαγράφηκαν %{count} ψευδώνυμα email
+  batch_people:
+    select_person: Επιλέξτε άτομο

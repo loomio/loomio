@@ -3,8 +3,8 @@ class GroupCalendarService
 
   ITEMS_MAX = 1000
 
-  def initialize(user:, starts_at:, ends_at:, group: nil)
-    @group, @user, @starts_at, @ends_at = group, user, starts_at, ends_at
+  def initialize(user:, starts_at:, ends_at:, group: nil, direct: false)
+    @group, @user, @starts_at, @ends_at, @direct = group, user, starts_at, ends_at, direct
   end
 
   def entries
@@ -28,6 +28,10 @@ class GroupCalendarService
       polls = if @group
         PollQuery.visible_to(user: @user, chain: Poll.kept, group_ids: [@group.id])
           .joins(:topic).where('topics.group_id': @group.id)
+      elsif @direct
+        PollQuery.relevant_to(user: @user, chain: Poll.kept.includes(:topic))
+          .joins(:topic)
+          .where(topics: { group_id: nil })
       else
         enabled_group_ids = Group.where(calendar_enabled: true).select(:id)
         PollQuery.relevant_to(user: @user, chain: Poll.kept.includes(topic: :group))
@@ -85,6 +89,8 @@ class GroupCalendarService
   # External calendar feeds are shown only in Loomio's calendar UI and never
   # re-exported in /calendar/group.ics so subscribing cannot create sync loops.
   def external_entries
+    return [] if @direct
+
     calendars = if @group
       @group.group_external_calendars.order(:id)
     else

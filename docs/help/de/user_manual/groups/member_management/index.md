@@ -1,12 +1,12 @@
 ---
 title: Mitglieder
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -16,13 +16,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 9b2705ae3c2745a9
+  introduction: 428e64795d066e82
   removing-members: 88e807dcf6f4c7ea
   leaving-group: acaee5479caf4468
   set-title: 3351086642ea32b4
@@ -32,7 +32,7 @@ generated:
   invite-people-to-subgroups: cfbf33abd9866e5b
   share-a-link-to-your-group: 755a1b38a30f8fa6
   request-to-join-group: c8621f313ba7c109
-  review-membership-requests: 88e875ad656efb01
+  review-membership-requests: cc329c92d3ff8567
   managing-invitations: 2bf10d0f7c8679e5
   invitation-notification-history: 5ebc9be11d238012
   re-send-invitations: c755597deac3cb37
@@ -51,7 +51,7 @@ Im Tab **Mitglieder** auf deiner Gruppenseite kannst du das Mitgliederverzeichni
 - **[Delegierte Abstimmende](/en/user_manual/groups/delegated_voters):** Markiere Mitglieder als Delegierte, damit sie als Gruppe von Abstimmenden eingeladen werden können.
 - **[Gewichtete Abstimmung](/en/user_manual/polls/weighted_voting):** Verwende **Stimmgewichte bearbeiten**, um Standard-Stimmgewichte für Mitglieder festzulegen.
 
-Wähle im Tab **Mitglieder** den Avatar einer Person aus, um Kontrollkästchen und die Aktionsleiste einzublenden. Du kannst Aktionen für eine einzelne Person ausführen, mehrere Personen auswählen oder eine Auswahl über die gesamte Seite auf alle passenden Mitglieder unter den aktuellen Filtern ausweiten. Änderungen an Rolle, Titel und Delegiertenstatus enthalten eine Schaltfläche **Rückgängig** im Bestätigungsbanner.
+Klicke im Tab **Mitglieder** auf die Zeile einer Person, um ihr Profil anzuzeigen, oder wähle ihren Avatar aus, um Kontrollkästchen und die Aktionsleiste einzublenden. Du kannst Aktionen für eine einzelne Person ausführen, mehrere Personen auswählen oder eine Auswahl über die gesamte Seite auf alle passenden Mitglieder unter den aktuellen Filtern ausweiten. Änderungen an Rolle, Titel und Delegiertenstatus enthalten eine Schaltfläche **Rückgängig** im Bestätigungsbanner.
 
 ![Aktionsleiste zur Mitgliederauswahl auf der Mitgliederseite des All Hands Sailing Club](member_management.png)
 
@@ -108,15 +108,15 @@ Wähle unter [Datenschutz der Gruppe](/en/user_manual/groups/settings/privacy#ho
 
 ### Beitrittsanfragen prüfen
 
-Gruppenadmins und Mitglieder mit der Berechtigung, Mitglieder hinzuzufügen, können Anfragen unter **Beitrittsanfragen** im Tab **Mitglieder** prüfen.
+Gruppenadmins und Mitglieder mit der Berechtigung, Mitglieder hinzuzufügen, können Anfragen unter **Beitrittsanfragen** im Tab **Mitglieder** prüfen. Wähle eine oder mehrere ausstehende Anfragen aus, um die Aktionsleiste zu öffnen (oder verwende die Auswahlschaltfläche über der Liste).
 
-![Bereich für Beitrittsanfragen mit hervorgehobenen Aktionen Zustimmen und Ablehnen](group_review_request_to_join.png)
+![Bereich für Beitrittsanfragen mit hervorgehobener Aktionsleiste für Zustimmen, Ablehnen und Ignorieren](group_review_request_to_join.png)
 
-Für jede Anfrage kannst du:
+In der Aktionsleiste kannst du:
 
 - **Zustimmen**, um die anfragende Person als Mitglied hinzuzufügen und zu benachrichtigen.
-- **Ignorieren**, um die Anfrage zu schließen, ohne die anfragende Person zu benachrichtigen oder eine weitere Anfrage zuzulassen.
-- **Ablehnen**, um eine Begründung per E-Mail und Benachrichtigung zu senden; die anfragende Person kann später eine neue Anfrage stellen.
+- **Ablehnen**, um eine gemeinsame Begründung per E-Mail und Benachrichtigung zu senden; die anfragende Person kann später eine neue Anfrage stellen.
+- **Ignorieren**, um die Anfrage zu schließen, ohne die anfragende Person zu benachrichtigen oder eine weitere Anfrage zuzulassen (mit der Option **Rückgängig** im Bestätigungsbanner).
 
 <!-- translation-section: managing-invitations -->
 

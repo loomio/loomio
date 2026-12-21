@@ -1,20 +1,20 @@
 ---
 title: Marcadores
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: b98641d8a0fb364c
   save-a-bookmark: b05b0ee2f16faac6
-  view-your-bookmarks: ff59dde0c15498cd
-  remove-a-bookmark: 6aed92c4eedd0c52
+  view-your-bookmarks: fbd390678f45dcde
+  remove-a-bookmark: 152d5f408f3dbd6b
 title_source: 96316f0f6404dbe1
 title_generated: a0e10dff1a8de85c
 ---
@@ -49,12 +49,12 @@ Abre **Marcadores** en **Todos los grupos** para ver todo lo que has guardado en
 
 La página Marcadores muestra primero los elementos que has guardado más recientemente. Cada fila muestra el tipo de elemento y quién lo creó. Selecciona una fila para volver al elemento guardado como marcador.
 
-![La página Marcadores con una lista de conclusiones, votos, encuestas, comentarios y discusiones guardados, con botones para eliminar](bookmarks_page.png)
+![La página Marcadores con una lista de conclusiones, votos, encuestas, comentarios y discusiones guardados](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## Eliminar un marcador
 
-En la página Marcadores, selecciona el botón para eliminar el marcador al final de una fila. También puedes abrir el menú de acciones del elemento guardado como marcador y seleccionar **Eliminar marcador**.
+En la página Marcadores, selecciona el icono junto a uno o más marcadores (o usa el botón de selección encima de la lista) y elige **Eliminar**. Puedes seleccionar **Deshacer** en el aviso de confirmación para restaurar los marcadores eliminados. También puedes abrir el menú de acciones de un elemento guardado como marcador y seleccionar **Eliminar marcador**.
 
 Eliminar un marcador solo afecta a tu lista personal. Puedes volver a guardar el elemento más adelante.

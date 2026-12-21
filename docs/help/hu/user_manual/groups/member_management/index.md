@@ -1,12 +1,12 @@
 ---
 title: Tagok
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -16,13 +16,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: cf19fb37fa5b4b19
+  introduction: e5b384d31d61b65c
   removing-members: 2b7e0797e34ff2b7
   leaving-group: fa589159c5d36d1c
   set-title: b911800b92a82bb9
@@ -32,7 +32,7 @@ generated:
   invite-people-to-subgroups: 734e5326cfcad214
   share-a-link-to-your-group: 10bb3eb512bc8249
   request-to-join-group: 0f49b187e3e27387
-  review-membership-requests: 50a40d472cfac178
+  review-membership-requests: 0b586ded8a276a39
   managing-invitations: bf4b868a0fe353f7
   invitation-notification-history: 04faeb3f9d095821
   re-send-invitations: 8fdfee77c2280018
@@ -51,7 +51,7 @@ A csoportod oldalán található **Tagok** fülön tekintheted meg és kereshete
 - **[Delegált szavazók](/en/user_manual/groups/delegated_voters):** Jelölj meg tagokat delegáltként, hogy szavazói körként meghívhatók legyenek.
 - **[Súlyozott szavazás](/en/user_manual/polls/weighted_voting):** A **Szavazati súlyok szerkesztése** lehetőséggel állíts be alapértelmezett szavazati súlyokat a tagoknak.
 
-Válaszd ki egy személy profilképét a **Tagok** fülön a jelölőnégyzetek és a műveleti eszköztár megjelenítéséhez. Végezhetsz műveletet egyetlen személyen, kijelölhetsz több embert, vagy kiterjesztheted a teljes oldalas kijelölést az aktuális szűrőknek megfelelő összes tagra. A szerep, a cím és a delegált státusz módosításaihoz egy **Visszavonás** gomb is tartozik a megerősítő sávban.
+Kattints egy tag sorára a **Tagok** fülön a profilja megtekintéséhez, vagy válaszd ki a profilképét a jelölőnégyzetek és a műveleti eszköztár megjelenítéséhez. Végezhetsz műveletet egyetlen személyen, kijelölhetsz több embert, vagy kiterjesztheted a teljes oldalas kijelölést az aktuális szűrőknek megfelelő összes tagra. A szerep, a cím és a delegált státusz módosításaihoz egy **Visszavonás** gomb is tartozik a megerősítő sávban.
 
 ![Tagkijelölési eszköztár az All Hands Sailing Club tagjainak oldalán](member_management.png)
 
@@ -108,15 +108,15 @@ A [Csoport adatvédelme](/en/user_manual/groups/settings/privacy#how-people-join
 
 ### Tagsági kérelmek elbírálása
 
-A csoport adminjai és a tagok hozzáadására jogosult tagok a **Tagok** fül **Tagsági kérelmek** részében nézhetik át a kérelmeket.
+A csoport adminjai és a tagok hozzáadására jogosult tagok a **Tagok** fül **Tagsági kérelmek** részében nézhetik át a kérelmeket. Válassz ki egy vagy több függőben lévő kérelmet a műveleti eszköztár megnyitásához (vagy használd a lista feletti kijelölés gombot).
 
-![Tagsági kérelmek panelje, amely kiemeli az Érvényesítés és a Visszautasítás műveleteket](group_review_request_to_join.png)
+![Tagsági kérelmek panelje, amely kiemeli az Érvényesítés, Visszautasítás és Figyelmen kívül hagyás eszköztárat](group_review_request_to_join.png)
 
-Minden kérelemnél a következőket teheted:
+Az eszköztáron a következőket teheted:
 
 - **Érvényesítés** – a jelentkező tagként történő hozzáadásához és értesítéséhez.
-- **Figyelmen kívül hagyás** – a kérelem lezárásához anélkül, hogy értesítenéd a jelentkezőt, vagy újabb kérelmet engedélyeznél.
-- **Visszautasítás** – magyarázat küldéséhez e-mailben és értesítésben; a jelentkező később új kérelmet nyújthat be.
+- **Visszautasítás** – közös magyarázat küldéséhez e-mailben és értesítésben; a jelentkező később új kérelmet nyújthat be.
+- **Figyelmen kívül hagyás** – a kérelem lezárásához anélkül, hogy értesítenéd a jelentkezőt, vagy újabb kérelmet engedélyeznél (a megerősítő sávban található **Visszavonás** lehetőséggel).
 
 <!-- translation-section: managing-invitations -->
 

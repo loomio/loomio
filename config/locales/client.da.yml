@@ -3815,3 +3815,38 @@ da:
     added_to_subgroup: Tilføjede 1 medlem til %{subgroup} | Tilføjede %{count} medlemmer til %{subgroup}
     added_to_subgroup_some_existing: Tilføjede %{added} til %{subgroup} (%{existing} allerede medlemmer)
     all_already_in_subgroup: Alle valgte medlemmer er allerede i %{subgroup}
+  batch_requests:
+    select_request: Vælg medlemsanmodning
+    page_selected_notice: Alle %{page_count} anmodninger på denne side er valgt.
+    select_all_matching: Vælg alle %{total} afventende anmodninger i %{name}
+    all_matching_selected_notice: Alle %{count} afventende anmodninger i %{name} er valgt.
+    approve_title: Godkend 1 medlemsanmodning | Godkend %{count} medlemsanmodninger
+    approve_confirm: Godkend 1 medlemsanmodning og tilføj personen til %{group}? | Godkend %{count} medlemsanmodninger og tilføj dem til %{group}?
+    decline_title: Afvis medlemsanmodning | Afvis %{count} medlemsanmodninger
+    decline_help: Afvisning sender din begrundelse til ansøgeren via e-mail. De kan sende en ny anmodning. | Afvisning sender din begrundelse til alle %{count} ansøgere via e-mail. De kan sende en ny anmodning.
+    approved: Medlemsanmodning godkendt | Godkendte %{count} medlemsanmodninger
+    declined: Medlemsanmodning afvist | Afviste %{count} medlemsanmodninger
+    ignored: Medlemsanmodning ignoreret | Ignorerede %{count} medlemsanmodninger
+  batch_files:
+    select_file: Vælg fil
+    page_selected_notice: Alle %{page_count} filer på denne side er valgt.
+    select_all_matching: Vælg alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} er valgt.
+    files_in_group: filer i %{name}
+    matching_files_in_group: matchende filer i %{name}
+    delete_title: Slet 1 fil | Slet %{count} filer
+    delete_confirm: Er du sikker på, at du vil slette 1 fil? Den bliver fjernet fra sin tilknyttede kommentar eller tråd. Dette kan ikke fortrydes. | Er du sikker på, at du vil slette %{count} filer? De bliver fjernet fra deres tilknyttede kommentarer eller tråde. Dette kan ikke fortrydes.
+    deleted: Slettede 1 fil | Slettede %{count} filer
+  batch_bookmarks:
+    select_bookmark: Vælg bogmærke
+    remove: Fjern
+    removed: Bogmærke fjernet | Fjernede %{count} bogmærker
+  batch_emails:
+    select_email: Vælg e-mail
+    select_alias: Vælg e-mailalias
+    block_title: Bloker 1 e-mailafsender | Bloker %{count} e-mailafsendere
+    block_confirm: Bloker %{count} afsendere? Fremtidige e-mails fra disse adresser vil blive ignoreret.
+    blocked: E-mailafsender blokeret | Blokerede %{count} e-mailafsendere
+    aliases_deleted: Slettede 1 e-mailalias | Slettede %{count} e-mailaliasser
+  batch_people:
+    select_person: Vælg person

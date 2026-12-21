@@ -2,21 +2,21 @@
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: cfd22fc93d0beeaf
   save-a-bookmark: 2f2ebe38fd722519
-  view-your-bookmarks: d79b7714152a3bc9
-  remove-a-bookmark: 525035c813e2f9ad
+  view-your-bookmarks: 50d9bd2fa2713ac5
+  remove-a-bookmark: 8aae78eac9246242
 title: Bokmerker
 title_source: 96316f0f6404dbe1
 title_generated: add1e3e092c87390
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,12 +49,12 @@ Du kan bokmerke:
 
 Bokmerkesiden viser det du sist lagret, øverst. Hver rad viser innholdstypen og hvem som har skrevet innholdet. Velg en rad for å gå tilbake til det bokmerkede innholdet.
 
-![Bokmerkesiden med en liste over lagrede konklusjoner, stemmer, avstemninger, kommentarer og diskusjoner med knapper for å fjerne dem](bookmarks_page.png)
+![Bokmerkesiden med en liste over lagrede konklusjoner, stemmer, avstemninger, kommentarer og diskusjoner](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## Fjern et bokmerke
 
-Velg knappen for å fjerne bokmerket på slutten av en rad på bokmerkesiden. Du kan også åpne handlingsmenyen for det bokmerkede innholdet og velge **Fjern bokmerke**.
+På bokmerkesiden velger du ikonet ved siden av ett eller flere bokmerker (eller bruker valgknappen over listen) og velger **Fjern**. Du kan velge **Angre** i bekreftelsesbanneret for å gjenopprette fjernede bokmerker. Du kan også åpne handlingsmenyen for bokmerket innhold og velge **Fjern bokmerke**.
 
-Når du fjerner et bokmerke, påvirker det bare din personlige liste. Du kan lagre bokmerket på nytt senere.
+Når du fjerner et bokmerke, påvirker det bare din personlige liste. Du kan lagre innholdet på nytt senere.

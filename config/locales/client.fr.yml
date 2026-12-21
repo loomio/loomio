@@ -3848,3 +3848,38 @@ fr:
     added_to_subgroup: 1 membre ajouté à %{subgroup} | %{count} membres ajoutés à %{subgroup}
     added_to_subgroup_some_existing: "%{added} ajouté(s) à %{subgroup} (%{existing} déjà membres)"
     all_already_in_subgroup: Tous les membres sélectionnés sont déjà dans %{subgroup}
+  batch_requests:
+    select_request: Sélectionner la demande d’adhésion
+    page_selected_notice: Les %{page_count} demandes de cette page sont sélectionnées.
+    select_all_matching: Sélectionner les %{total} demandes en attente dans %{name}
+    all_matching_selected_notice: Les %{count} demandes en attente dans %{name} sont sélectionnées.
+    approve_title: Approuver 1 demande d’adhésion | Approuver %{count} demandes d’adhésion
+    approve_confirm: Approuver 1 demande d’adhésion et ajouter la personne à %{group} ? | Approuver %{count} demandes d’adhésion et ajouter ces personnes à %{group} ?
+    decline_title: Refuser la demande d’adhésion | Refuser %{count} demandes d’adhésion
+    decline_help: Le refus envoie votre raison par e-mail à la personne concernée. Elle pourra soumettre une nouvelle demande. | Le refus envoie votre raison par e-mail aux %{count} personnes concernées. Elles pourront soumettre une nouvelle demande.
+    approved: Demande d’adhésion approuvée | %{count} demandes d’adhésion approuvées
+    declined: Demande d’adhésion refusée | %{count} demandes d’adhésion refusées
+    ignored: Demande d’adhésion ignorée | %{count} demandes d’adhésion ignorées
+  batch_files:
+    select_file: Sélectionner le fichier
+    page_selected_notice: Les %{page_count} fichiers de cette page sont sélectionnés.
+    select_all_matching: Sélectionner les %{total} %{scope}
+    all_matching_selected_notice: Les %{count} %{scope} sont sélectionnés.
+    files_in_group: fichiers dans %{name}
+    matching_files_in_group: fichiers correspondants dans %{name}
+    delete_title: Supprimer 1 fichier | Supprimer %{count} fichiers
+    delete_confirm: Voulez-vous vraiment supprimer 1 fichier ? Il sera retiré du commentaire ou du fil associé. Cette action est irréversible. | Voulez-vous vraiment supprimer %{count} fichiers ? Ils seront retirés des commentaires ou des fils associés. Cette action est irréversible.
+    deleted: 1 fichier supprimé | %{count} fichiers supprimés
+  batch_bookmarks:
+    select_bookmark: Sélectionner le favori
+    remove: Retirer
+    removed: Favori retiré | %{count} favoris retirés
+  batch_emails:
+    select_email: Sélectionner l’e-mail
+    select_alias: Sélectionner l’alias e-mail
+    block_title: Bloquer 1 expéditeur d’e-mail | Bloquer %{count} expéditeurs d’e-mails
+    block_confirm: Bloquer %{count} expéditeurs ? Les futurs e-mails de ces adresses seront ignorés.
+    blocked: Expéditeur d’e-mail bloqué | %{count} expéditeurs d’e-mails bloqués
+    aliases_deleted: 1 alias e-mail supprimé | %{count} alias e-mail supprimés
+  batch_people:
+    select_person: Sélectionner la personne

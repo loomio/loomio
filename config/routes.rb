@@ -163,7 +163,9 @@ Rails.application.routes.draw do
 
       resources :reports, only: [:index]
       resources :trials, only: [:create]
-      resources :attachments, only: [:index, :destroy]
+      resources :attachments, only: [:index, :destroy] do
+        delete :destroy, on: :collection
+      end
       resources :push_subscriptions, only: [:index, :create, :destroy] do
         delete :destroy, on: :collection
         post :reconcile, on: :collection
@@ -270,6 +272,10 @@ Rails.application.routes.draw do
           get :mine
           get :pending
           get :previous
+          post :approve
+          post :decline
+          post :ignore
+          post :unignore
         end
         post :approve, on: :member
         post :decline, on: :member
@@ -351,6 +357,7 @@ Rails.application.routes.draw do
       resources :pending_emails, only: [:index] do
         collection do
           get :aliases
+          post :block
           delete :destroy_alias
         end
 
@@ -459,7 +466,12 @@ Rails.application.routes.draw do
         post :undiscard, on: :member
       end
       resources :reactions,   only: [:create, :update, :index, :destroy]
-      resources :bookmarks,   only: [:create, :update, :index, :destroy]
+      resources :bookmarks,   only: [:create, :update, :index, :destroy] do
+        collection do
+          delete :discard
+          patch :undiscard
+        end
+      end
 
       resource :translations, only: [] do
         get :inline, to: 'translations#inline'
@@ -565,7 +577,7 @@ Rails.application.routes.draw do
     request.query_string.present? ? "#{base}?#{request.query_string}" : base
   }
   get 'direct'                             => 'application#index', as: :direct_discussions
-  get 'direct/:section'                    => 'application#index', constraints: { section: /polls/ }
+  get 'direct/:section'                    => 'application#index', constraints: { section: /polls|people|calendar|tasks/ }
   get 'inbox'                              => redirect { |_params, request|
     query = Rack::Utils.parse_nested_query(request.query_string).merge('unread' => '1')
     "/groups?#{query.to_query}"

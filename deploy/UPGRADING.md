@@ -17,6 +17,20 @@ You can also run [`update.sh`](update.sh) from the deployment directory to clean
 ./update.sh
 ```
 
+## v3.21.0
+
+### Demo groups are now opt-in
+
+Demo groups are no longer enabled by default on self-hosted installations, and `LOOMIO_DISABLE_DEMO_GROUPS` is no longer read.
+
+- Set `LOOMIO_DEMO_GROUPS=1` in `.env` if you want personal cloneable demo groups (the sidebar **Start a demo** action and empty-dashboard welcome options).
+- Set `LOOMIO_PUBLIC_DEMO_GROUPS=1` in `.env` if you also want public showcase demo groups.
+- If you do not want demo groups, no action is needed and you can remove `LOOMIO_DISABLE_DEMO_GROUPS` from `.env`.
+
+### Rate-limit multiplier typo fix
+
+`deploy/env_template` previously misspelled `RACK_ATTACK_RATE_MULTIPLIER` as `RACK_ATTACK_RATE_MULTPLIER` and listed an unused `RACK_ATTACK_TIME_MULTPLIER` setting. If you customized the rate-limit multiplier in `.env`, update the variable name to `RACK_ATTACK_RATE_MULTIPLIER`.
+
 ## v3.18.0
 
 ### Sandboxed media processing with Hot Cell (recommended, optional)

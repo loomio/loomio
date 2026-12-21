@@ -3802,3 +3802,38 @@ ja:
     added_to_subgroup: 1人のメンバーを%{subgroup}に追加しました | %{count}人のメンバーを%{subgroup}に追加しました
     added_to_subgroup_some_existing: "%{added}人を%{subgroup}に追加しました（%{existing}人は既にメンバーです）"
     all_already_in_subgroup: 選択したメンバーは全員既に%{subgroup}に参加しています
+  batch_requests:
+    select_request: 参加申請を選択
+    page_selected_notice: このページの%{page_count}件の申請がすべて選択されています。
+    select_all_matching: "%{name}の保留中の申請%{total}件をすべて選択"
+    all_matching_selected_notice: "%{name}の保留中の申請%{count}件がすべて選択されています。"
+    approve_title: 1件の参加申請を承認 | %{count}件の参加申請を承認
+    approve_confirm: 1件の参加申請を承認して%{group}に追加しますか？ | %{count}件の参加申請を承認して%{group}に追加しますか？
+    decline_title: 参加申請を却下 | %{count}件の参加申請を却下
+    decline_help: 却下すると理由が申請者にメールで送信されます。申請者は再申請できます。 | 却下すると理由が%{count}名の申請者全員にメールで送信されます。申請者は再申請できます。
+    approved: 参加申請を承認しました | %{count}件の参加申請を承認しました
+    declined: 参加申請を却下しました | %{count}件の参加申請を却下しました
+    ignored: 参加申請を無視しました | %{count}件の参加申請を無視しました
+  batch_files:
+    select_file: ファイルを選択
+    page_selected_notice: このページの%{page_count}件のファイルがすべて選択されています。
+    select_all_matching: "%{scope}（全%{total}件）をすべて選択"
+    all_matching_selected_notice: "%{scope}（全%{count}件）がすべて選択されています。"
+    files_in_group: "%{name}のファイル"
+    matching_files_in_group: "%{name}の一致するファイル"
+    delete_title: 1件のファイルを削除 | %{count}件のファイルを削除
+    delete_confirm: 1件のファイルを削除してもよろしいですか？関連するコメントまたはスレッドからも削除されます。この操作は取り消せません。 | %{count}件のファイルを削除してもよろしいですか？関連するコメントまたはスレッドからも削除されます。この操作は取り消せません。
+    deleted: 1件のファイルを削除しました | %{count}件のファイルを削除しました
+  batch_bookmarks:
+    select_bookmark: ブックマークを選択
+    remove: 削除
+    removed: ブックマークを削除しました | %{count}件のブックマークを削除しました
+  batch_emails:
+    select_email: メールを選択
+    select_alias: メールエイリアスを選択
+    block_title: 1件のメール送信者をブロック | %{count}件のメール送信者をブロック
+    block_confirm: "%{count}件の送信者をブロックしますか？これらのアドレスからの今後のメールは無視されます。"
+    blocked: メール送信者をブロックしました | %{count}件のメール送信者をブロックしました
+    aliases_deleted: 1件のメールエイリアスを削除しました | %{count}件のメールエイリアスを削除しました
+  batch_people:
+    select_person: 人を選択

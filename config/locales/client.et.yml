@@ -3752,3 +3752,38 @@ et:
     added_to_subgroup: 1 liige lisatud alamgruppi %{subgroup} | %{count} liiget lisatud alamgruppi %{subgroup}
     added_to_subgroup_some_existing: "%{added} lisatud alamgruppi %{subgroup} (%{existing} juba liikmed)"
     all_already_in_subgroup: Kõik valitud liikmed on juba alamgrupis %{subgroup}
+  batch_requests:
+    select_request: Vali liitumistaotlus
+    page_selected_notice: Kõik %{page_count} taotlust sellel lehel on valitud.
+    select_all_matching: Vali kõik %{total} ootel taotlust grupis %{name}
+    all_matching_selected_notice: Kõik %{count} ootel taotlust grupis %{name} on valitud.
+    approve_title: Kinnita 1 liitumistaotlus | Kinnita %{count} liitumistaotlust
+    approve_confirm: Kas kinnitada 1 liitumistaotlus ja lisada taotleja gruppi %{group}? | Kas kinnitada %{count} liitumistaotlust ja lisada taotlejad gruppi %{group}?
+    decline_title: Lükka liitumistaotlus tagasi | Lükka %{count} liitumistaotlust tagasi
+    decline_help: Tagasilükkamisel saadetakse sinu põhjendus taotlejale e-postiga. Ta saab esitada uue taotluse. | Tagasilükkamisel saadetakse sinu põhjendus kõigile %{count} taotlejale e-postiga. Nad saavad esitada uue taotluse.
+    approved: Liitumistaotlus kinnitatud | Kinnitati %{count} liitumistaotlust
+    declined: Liitumistaotlus tagasi lükatud | Lükati tagasi %{count} liitumistaotlust
+    ignored: Liitumistaotlus eiratud | Eirati %{count} liitumistaotlust
+  batch_files:
+    select_file: Vali fail
+    page_selected_notice: Kõik %{page_count} faili sellel lehel on valitud.
+    select_all_matching: Vali kõik %{total} %{scope}
+    all_matching_selected_notice: Kõik %{count} %{scope} on valitud.
+    files_in_group: faili grupis %{name}
+    matching_files_in_group: sobivat faili grupis %{name}
+    delete_title: Kustuta 1 fail | Kustuta %{count} faili
+    delete_confirm: Kas oled kindel, et soovid kustutada 1 faili? See eemaldatakse seotud kommentaarist või lõimest. Seda ei saa tagasi võtta. | Kas oled kindel, et soovid kustutada %{count} faili? Need eemaldatakse seotud kommentaaridest või lõimedest. Seda ei saa tagasi võtta.
+    deleted: Kustutati 1 fail | Kustutati %{count} faili
+  batch_bookmarks:
+    select_bookmark: Vali järjehoidja
+    remove: Eemalda
+    removed: Järjehoidja eemaldatud | Eemaldati %{count} järjehoidjat
+  batch_emails:
+    select_email: Vali e-kiri
+    select_alias: Vali e-posti alias
+    block_title: Blokeeri 1 e-kirja saatja | Blokeeri %{count} e-kirja saatjat
+    block_confirm: Kas blokeerida %{count} saatjat? Tulevasi e-kirju neilt aadressidelt eiratakse.
+    blocked: E-kirja saatja blokeeritud | Blokeeriti %{count} e-kirja saatjat
+    aliases_deleted: Kustutati 1 e-posti alias | Kustutati %{count} e-posti aliast
+  batch_people:
+    select_person: Vali inimene

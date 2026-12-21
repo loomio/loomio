@@ -3752,3 +3752,38 @@ lv:
     added_to_subgroup: Pievienots 1 dalībnieks apakšgrupai %{subgroup} | Pievienoti %{count} dalībnieki apakšgrupai %{subgroup}
     added_to_subgroup_some_existing: Pievienoti %{added} apakšgrupai %{subgroup} (%{existing} jau ir dalībnieki)
     all_already_in_subgroup: Visi atlasītie dalībnieki jau ir apakšgrupā %{subgroup}
+  batch_requests:
+    select_request: Atlasīt dalības pieprasījumu
+    page_selected_notice: Ir atlasīti visi %{page_count} pieprasījumi šajā lapā.
+    select_all_matching: Atlasīt visus %{total} gaidošos pieprasījumus grupā %{name}
+    all_matching_selected_notice: Ir atlasīti visi %{count} gaidošie pieprasījumi grupā %{name}.
+    approve_title: Apstiprināt 1 dalības pieprasījumu | Apstiprināt %{count} dalības pieprasījumus
+    approve_confirm: Vai apstiprināt 1 dalības pieprasījumu un pievienot personu grupai %{group}? | Vai apstiprināt %{count} dalības pieprasījumus un pievienot personas grupai %{group}?
+    decline_title: Noraidīt dalības pieprasījumu | Noraidīt %{count} dalības pieprasījumus
+    decline_help: Noraidot tavs pamatojums tiks nosūtīts pieteicējam e-pastā. Viņš varēs iesniegt jaunu pieprasījumu. | Noraidot tavs pamatojums tiks nosūtīts visiem %{count} pieteicējiem e-pastā. Viņi varēs iesniegt jaunu pieprasījumu.
+    approved: Dalības pieprasījums apstiprināts | Apstiprināti %{count} dalības pieprasījumi
+    declined: Dalības pieprasījums noraidīts | Noraidīti %{count} dalības pieprasījumi
+    ignored: Dalības pieprasījums ignorēts | Ignorēti %{count} dalības pieprasījumi
+  batch_files:
+    select_file: Atlasīt failu
+    page_selected_notice: Ir atlasīti visi %{page_count} faili šajā lapā.
+    select_all_matching: 'Atlasīt visus: %{total} %{scope}'
+    all_matching_selected_notice: Ir atlasīti visi %{count} %{scope}.
+    files_in_group: faili grupā %{name}
+    matching_files_in_group: atbilstošie faili grupā %{name}
+    delete_title: Dzēst 1 failu | Dzēst %{count} failus
+    delete_confirm: Vai tiešām vēlies dzēst 1 failu? Tas tiks noņemts no saistītā komentāra vai pavediena. Šo darbību nevar atsaukt. | Vai tiešām vēlies dzēst %{count} failus? Tie tiks noņemti no saistītajiem komentāriem vai pavedieniem. Šo darbību nevar atsaukt.
+    deleted: Izdzēsts 1 fails | Izdzēsti %{count} faili
+  batch_bookmarks:
+    select_bookmark: Atlasīt grāmatzīmi
+    remove: Noņemt
+    removed: Grāmatzīme noņemta | Noņemtas %{count} grāmatzīmes
+  batch_emails:
+    select_email: Izvēlēties e-pastu
+    select_alias: Izvēlēties e-pasta aizstājvārdu
+    block_title: Bloķēt 1 e-pasta sūtītāju | Bloķēt %{count} e-pasta sūtītājus
+    block_confirm: Bloķēt %{count} sūtītājus? Turpmākie e-pasti no šīm adresēm tiks ignorēti.
+    blocked: E-pasta sūtītājs bloķēts | Bloķēti %{count} e-pasta sūtītāji
+    aliases_deleted: Dzēsts 1 e-pasta aizstājvārds | Dzēsti %{count} e-pasta aizstājvārdi
+  batch_people:
+    select_person: Izvēlēties personu

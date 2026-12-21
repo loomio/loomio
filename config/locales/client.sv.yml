@@ -3811,3 +3811,38 @@ sv:
     added_to_subgroup: Lade till 1 medlem i %{subgroup} | Lade till %{count} medlemmar i %{subgroup}
     added_to_subgroup_some_existing: Lade till %{added} i %{subgroup} (%{existing} redan medlemmar)
     all_already_in_subgroup: Alla valda medlemmar finns redan i %{subgroup}
+  batch_requests:
+    select_request: Markera medlemsförfrågan
+    page_selected_notice: Alla %{page_count} förfrågningar på den här sidan är markerade.
+    select_all_matching: Markera alla %{total} väntande förfrågningar i %{name}
+    all_matching_selected_notice: Alla %{count} väntande förfrågningar i %{name} är markerade.
+    approve_title: Godkänn 1 medlemsförfrågan | Godkänn %{count} medlemsförfrågningar
+    approve_confirm: Godkänn 1 medlemsförfrågan och lägg till personen i %{group}? | Godkänn %{count} medlemsförfrågningar och lägg till dem i %{group}?
+    decline_title: Avslå medlemsförfrågan | Avslå %{count} medlemsförfrågningar
+    decline_help: Om du avslår skickas din anledning till sökanden via e-post. Personen kan skicka en ny förfrågan. | Om du avslår skickas din anledning till alla %{count} sökande via e-post. De kan skicka en ny förfrågan.
+    approved: Medlemsförfrågan godkänd | Godkände %{count} medlemsförfrågningar
+    declined: Medlemsförfrågan avslagen | Avslog %{count} medlemsförfrågningar
+    ignored: Medlemsförfrågan ignorerad | Ignorerade %{count} medlemsförfrågningar
+  batch_files:
+    select_file: Markera fil
+    page_selected_notice: Alla %{page_count} filer på den här sidan är markerade.
+    select_all_matching: Markera alla %{total} %{scope}
+    all_matching_selected_notice: Alla %{count} %{scope} är markerade.
+    files_in_group: filer i %{name}
+    matching_files_in_group: matchande filer i %{name}
+    delete_title: Ta bort 1 fil | Ta bort %{count} filer
+    delete_confirm: Är du säker på att du vill ta bort 1 fil? Den tas bort från tillhörande kommentar eller tråd. Detta kan inte ångras. | Är du säker på att du vill ta bort %{count} filer? De tas bort från tillhörande kommentarer eller trådar. Detta kan inte ångras.
+    deleted: Tog bort 1 fil | Tog bort %{count} filer
+  batch_bookmarks:
+    select_bookmark: Markera bokmärke
+    remove: Ta bort
+    removed: Bokmärke borttaget | Tog bort %{count} bokmärken
+  batch_emails:
+    select_email: Välj e-post
+    select_alias: Välj e-postalias
+    block_title: Blockera 1 e-postavsändare | Blockera %{count} e-postavsändare
+    block_confirm: Blockera %{count} avsändare? Framtida e-post från dessa adresser kommer att ignoreras.
+    blocked: E-postavsändare blockerad | Blockerade %{count} e-postavsändare
+    aliases_deleted: Tog bort 1 e-postalias | Tog bort %{count} e-postalias
+  batch_people:
+    select_person: Välj person

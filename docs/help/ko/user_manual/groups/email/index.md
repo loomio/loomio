@@ -1,18 +1,20 @@
 ---
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: 4473d4a5925f1716
-  preventing-unauthorized-emails: 59b5ef35d4cfa0d1
+  preventing-unauthorized-emails: a80566b4dca373f5
 title: 이메일 주소
 title_source: f2488fd4ef4adbc6
 title_generated: e9abda44c42a3a28
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
+needs_review:
+  preventing-unauthorized-emails: check the interface label "**주소 차단**" for "**Block address**"
 ---
 
 <!-- translation-section: introduction -->
@@ -35,8 +37,8 @@ Loomio는 이메일의 "보낸 사람" 주소를 기준으로 발신자와 일�
 
 그룹 멤버가 아닌 사람이 스레드를 시작하지 못하도록, Loomio는 수신 이메일의 "보낸 사람" 주소가 그룹 멤버의 이메일 주소와 일치하는지 확인합니다.
 
-멤버가 인식되지 않은 주소로 이메일을 보내면 Loomio는 이메일을 보류하고 그룹 관리자에게 알립니다. 그룹 관리자는 이메일을 승인하고 해당 주소를 그 멤버의 별칭으로 추가하거나, 해당 주소에서 보내는 이후의 이메일을 거부할 수 있습니다.
+멤버가 인식되지 않은 주소로 이메일을 보내면 Loomio는 이메일을 보류하고 그룹 관리자에게 알립니다. 그룹의 **수신된 이메일** 페이지에서 보류된 이메일을 클릭하여 선택한 다음 **승인**을 선택해 해당 주소를 그 멤버의 별칭으로 추가하거나, 하나 이상의 이메일을 선택하고 **주소 거부**를 선택해 해당 주소에서 보내는 이후의 이메일을 거부할 수 있습니다.
 
 별칭이 추가되면 이후 해당 주소에서 보내는 이메일은 즉시 스레드를 생성합니다.
 
-![인식되지 않은 이메일의 승인 및 거부 버튼](email_unreleased_emails.png)
+![선택한 인식되지 않은 이메일의 작업 표시줄에 있는 승인 및 주소 거부 버튼](email_unreleased_emails.png)

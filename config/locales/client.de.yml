@@ -3838,3 +3838,38 @@ de:
     added_to_subgroup: 1 Mitglied zu %{subgroup} hinzugefügt | %{count} Mitglieder zu %{subgroup} hinzugefügt
     added_to_subgroup_some_existing: "%{added} zu %{subgroup} hinzugefügt (%{existing} bereits Mitglieder)"
     all_already_in_subgroup: Alle ausgewählten Mitglieder sind bereits in %{subgroup}
+  batch_requests:
+    select_request: Beitrittsanfrage auswählen
+    page_selected_notice: Alle %{page_count} Anfragen auf dieser Seite sind ausgewählt.
+    select_all_matching: Alle %{total} offenen Anfragen in %{name} auswählen
+    all_matching_selected_notice: Alle %{count} offenen Anfragen in %{name} sind ausgewählt.
+    approve_title: 1 Beitrittsanfrage annehmen | %{count} Beitrittsanfragen annehmen
+    approve_confirm: 1 Beitrittsanfrage annehmen und die Person zu %{group} hinzufügen? | %{count} Beitrittsanfragen annehmen und die Personen zu %{group} hinzufügen?
+    decline_title: Beitrittsanfrage ablehnen | %{count} Beitrittsanfragen ablehnen
+    decline_help: Beim Ablehnen wird deine Begründung per E-Mail an die anfragende Person gesendet. Sie kann eine neue Anfrage stellen. | Beim Ablehnen wird deine Begründung per E-Mail an alle %{count} anfragenden Personen gesendet. Sie können eine neue Anfrage stellen.
+    approved: Beitrittsanfrage angenommen | %{count} Beitrittsanfragen angenommen
+    declined: Beitrittsanfrage abgelehnt | %{count} Beitrittsanfragen abgelehnt
+    ignored: Beitrittsanfrage ignoriert | %{count} Beitrittsanfragen ignoriert
+  batch_files:
+    select_file: Datei auswählen
+    page_selected_notice: Alle %{page_count} Dateien auf dieser Seite sind ausgewählt.
+    select_all_matching: Alle %{total} %{scope} auswählen
+    all_matching_selected_notice: Alle %{count} %{scope} sind ausgewählt.
+    files_in_group: Dateien in %{name}
+    matching_files_in_group: passenden Dateien in %{name}
+    delete_title: 1 Datei löschen | %{count} Dateien löschen
+    delete_confirm: Möchtest du 1 Datei wirklich löschen? Sie wird aus dem zugehörigen Kommentar oder Thread entfernt. Das kann nicht rückgängig gemacht werden. | Möchtest du %{count} Dateien wirklich löschen? Sie werden aus den zugehörigen Kommentaren oder Threads entfernt. Das kann nicht rückgängig gemacht werden.
+    deleted: 1 Datei gelöscht | %{count} Dateien gelöscht
+  batch_bookmarks:
+    select_bookmark: Lesezeichen auswählen
+    remove: Entfernen
+    removed: Lesezeichen entfernt | %{count} Lesezeichen entfernt
+  batch_emails:
+    select_email: E-Mail auswählen
+    select_alias: E-Mail-Alias auswählen
+    block_title: 1 E-Mail-Absender blockieren | %{count} E-Mail-Absender blockieren
+    block_confirm: "%{count} Absender blockieren? Künftige E-Mails von diesen Adressen werden ignoriert."
+    blocked: E-Mail-Absender blockiert | %{count} E-Mail-Absender blockiert
+    aliases_deleted: 1 E-Mail-Alias gelöscht | %{count} E-Mail-Aliasse gelöscht
+  batch_people:
+    select_person: Person auswählen

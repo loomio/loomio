@@ -1,12 +1,12 @@
 ---
 title: Integrantes
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -16,13 +16,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: c9b5be1177164ee5
+  introduction: 2c6d2e48e1797319
   removing-members: 9c3eb41b463b2dba
   leaving-group: e8e6f4edb79ba95e
   set-title: 6fabbb5db52909fd
@@ -32,7 +32,7 @@ generated:
   invite-people-to-subgroups: e8fa784c1e2a3e71
   share-a-link-to-your-group: 9c3915e8a36a3b90
   request-to-join-group: 692ec0e354846ef6
-  review-membership-requests: 2d3189dfd11d72ea
+  review-membership-requests: f51985d4e8218d66
   managing-invitations: 90839be75e9a9071
   invitation-notification-history: cf65ea95b93ff0dd
   re-send-invitations: 246d39f63e0cfe9a
@@ -40,8 +40,8 @@ generated:
 title_source: 1044a4c056d0d685
 title_generated: 8f3231f2c4bec749
 needs_review:
-  review-membership-requests: check the interface label "**Aprobar **" for "**Approve**"
   leaving-group: check the interface label "**Configuración **" for "**Settings**"
+  review-membership-requests: check the interface label "**Aprobar **" for "**Approve**"
 ---
 
 <!-- translation-section: introduction -->
@@ -54,7 +54,7 @@ En la pestaña **Integrantes** de la página de tu grupo puedes ver y buscar en 
 - **[Votantes delegados](/en/user_manual/groups/delegated_voters):** Marca a los miembros como delegados para poder invitarlos como público votante.
 - **[Votación ponderada](/en/user_manual/polls/weighted_voting):** Usa **Editar ponderaciones de voto** para establecer el peso del voto predeterminado de los miembros.
 
-Selecciona el avatar de una persona en la pestaña **Integrantes** para mostrar las casillas de verificación y la barra de herramientas de acciones. Puedes actuar sobre una sola persona, seleccionar a varias personas o ampliar una selección de página completa a todos los miembros que coincidan con los filtros actuales. Los cambios de rol, título y delegado incluyen un botón **Deshacer** en el aviso de confirmación.
+Haz clic en la fila de un miembro en la pestaña **Integrantes** para ver su perfil, o selecciona su avatar para mostrar las casillas de verificación y la barra de herramientas de acciones. Puedes actuar sobre una sola persona, seleccionar a varias personas o ampliar una selección de página completa a todos los miembros que coincidan con los filtros actuales. Los cambios de rol, título y delegado incluyen un botón **Deshacer** en el aviso de confirmación.
 
 ![Barra de herramientas de selección de miembros en la página de integrantes de All Hands Sailing Club](member_management.png)
 
@@ -111,15 +111,15 @@ En [Privacidad del grupo](/en/user_manual/groups/settings/privacy#how-people-joi
 
 ### Revisar solicitudes de ingreso
 
-Los admins del grupo y los miembros con permiso para añadir miembros pueden revisar las solicitudes en **Solicitudes de ingreso** dentro de la pestaña **Integrantes**.
+Los admins del grupo y los miembros con permiso para añadir miembros pueden revisar las solicitudes en **Solicitudes de ingreso** dentro de la pestaña **Integrantes**. Selecciona una o más solicitudes pendientes para abrir la barra de herramientas de acciones (o usa el botón de selección que aparece sobre la lista).
 
-![Panel de solicitudes de ingreso destacando las acciones Aprobar y Rechazar](group_review_request_to_join.png)
+![Panel de solicitudes de ingreso destacando la barra de herramientas con Aprobar, Rechazar e Ignorar](group_review_request_to_join.png)
 
-Para cada solicitud, puedes:
+Desde la barra de herramientas, puedes:
 
 - **Aprobar** para añadir a la persona solicitante como miembro y notificarle.
-- **Ignorar** para cerrar la solicitud sin notificar a la persona solicitante ni permitir otra solicitud.
-- **Rechazar** para enviar una explicación por correo electrónico y notificación; la persona solicitante podrá enviar una nueva solicitud más adelante.
+- **Rechazar** para enviar una explicación compartida por correo electrónico y notificación; la persona solicitante podrá enviar una nueva solicitud más adelante.
+- **Ignorar** para cerrar la solicitud sin notificar a la persona solicitante ni permitir otra solicitud (con una opción **Deshacer** en el aviso de confirmación).
 
 <!-- translation-section: managing-invitations -->
 

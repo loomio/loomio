@@ -28,12 +28,12 @@ Open **Bookmarks** on **All groups** to see everything you have saved across you
 
 The Bookmarks page lists your most recently saved items first. Each row shows the kind of item and its author. Select a row to return to the bookmarked item.
 
-![The Bookmarks page listing saved outcomes, votes, polls, comments, and discussions with remove buttons](bookmarks_page.png)
+![The Bookmarks page listing saved outcomes, votes, polls, comments, and discussions](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## Remove a bookmark
 
-On the Bookmarks page, select the remove-bookmark button at the end of a row. You can also open the bookmarked item's action menu and select **Remove bookmark**.
+On the Bookmarks page, select the icon beside one or more bookmarks (or use the select button above the list) and choose **Remove**. You can select **Undo** in the confirmation banner to restore removed bookmarks. You can also open a bookmarked item's action menu and select **Remove bookmark**.
 
 Removing a bookmark affects only your personal list. You can save the item again later.

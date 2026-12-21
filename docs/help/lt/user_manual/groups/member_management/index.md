@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -10,13 +10,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 2d5a20865aaafb17
+  introduction: dea29adc466a4d3d
   removing-members: f866c0946fcb99e6
   leaving-group: abbb2ff34c156eb2
   set-title: 2464fd92a44dbea1
@@ -26,7 +26,7 @@ generated:
   invite-people-to-subgroups: 7bfa43b9db85522c
   share-a-link-to-your-group: 470df9cf2034180f
   request-to-join-group: b03edb3ccb43c2ed
-  review-membership-requests: 55e9c98673138ddd
+  review-membership-requests: 7666cd47133f5d91
   managing-invitations: 9bc97fd0f644d9ec
   invitation-notification-history: ecae702260b7cad9
   re-send-invitations: d465801097634cc1
@@ -34,11 +34,11 @@ generated:
 title: Nariai
 title_source: 1044a4c056d0d685
 title_generated: 84cc00231a25579a
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -51,7 +51,7 @@ Grupės puslapio skirtuke **Nariai** gali peržiūrėti narių sąrašą ir jame
 - **[Deleguoti balsuotojai](/en/user_manual/groups/delegated_voters):** Pažymėk narius kaip delegatus, kad juos būtų galima pakviesti kaip balsavimo auditoriją.
 - **[Svertinis balsavimas](/en/user_manual/polls/weighted_voting):** Naudok **Redaguoti balsų svorius**, kad nustatytum numatytuosius narių balsų svorius.
 
-Pasirink asmens avatarą skirtuke **Nariai**, kad būtų rodomi žymimieji langeliai ir veiksmų juosta. Gali atlikti veiksmus su vienu asmeniu, pasirinkti kelis žmones arba išplėsti viso puslapio pasirinkimą iki visų esamus filtrus atitinkančių narių. Vaidmens, pareigų ir delegato pakeitimai patvirtinimo juostoje turi mygtuką **Atšaukti**.
+Spustelėk nario eilutę skirtuke **Nariai**, kad peržiūrėtum jo profilį, arba pasirink jo avatarą, kad būtų rodomi žymimieji langeliai ir veiksmų juosta. Gali atlikti veiksmus su vienu asmeniu, pasirinkti kelis žmones arba išplėsti viso puslapio pasirinkimą iki visų esamus filtrus atitinkančių narių. Vaidmens, pareigų ir delegato pakeitimai patvirtinimo juostoje turi mygtuką **Atšaukti**.
 
 ![Narių pasirinkimo veiksmų juosta „All Hands Sailing Club“ narių puslapyje](member_management.png)
 
@@ -108,15 +108,15 @@ Skiltyje [Grupės privatumas](/en/user_manual/groups/settings/privacy#how-people
 
 ### Prašymų prisijungti peržiūra
 
-Grupės administratoriai ir nariai, turintys leidimą pridėti narius, gali peržiūrėti prašymus skiltyje **Prašymai prisijungti** skirtuke **Nariai**.
+Grupės administratoriai ir nariai, turintys leidimą pridėti narius, gali peržiūrėti prašymus skiltyje **Prašymai prisijungti** skirtuke **Nariai**. Pasirink vieną ar kelis laukiančius prašymus, kad atidarytum veiksmų juostą (arba naudok pasirinkimo mygtuką virš sąrašo).
 
-![Prašymų prisijungti skydelis, kuriame paryškinti veiksmai „Patvirtinti“ ir „Atmesti“](group_review_request_to_join.png)
+![Prašymų prisijungti skydelis, kuriame paryškinta veiksmų juosta su parinktimis „Patvirtinti“, „Atmesti“ ir „Ignoruoti“](group_review_request_to_join.png)
 
-Kiekvienam prašymui gali pasirinkti:
+Veiksmų juostoje gali pasirinkti:
 
 - **Patvirtinti**, kad pridėtum kandidatą kaip narį ir jam apie tai praneštum.
-- **Ignoruoti**, kad uždarytum prašymą nepranešant kandidatui ir neleidžiant pateikti naujo prašymo.
-- **Atmesti**, kad išsiųstum paaiškinimą el. paštu ir pranešimu; vėliau kandidatas galės pateikti naują prašymą.
+- **Atmesti**, kad išsiųstum bendrą paaiškinimą el. paštu ir pranešimu; vėliau kandidatas galės pateikti naują prašymą.
+- **Ignoruoti**, kad uždarytum prašymą nepranešant kandidatui ir neleidžiant pateikti naujo prašymo (su parinktimi **Atšaukti** patvirtinimo juostoje).
 
 <!-- translation-section: managing-invitations -->
 

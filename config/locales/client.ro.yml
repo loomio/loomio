@@ -3803,3 +3803,38 @@ ro:
     added_to_subgroup: 1 membru a fost adăugat în %{subgroup} | %{count} membri au fost adăugați în %{subgroup}
     added_to_subgroup_some_existing: S-au adăugat %{added} în %{subgroup} (%{existing} erau deja membri)
     all_already_in_subgroup: Toți membrii selectați sunt deja în %{subgroup}
+  batch_requests:
+    select_request: Selectează cererea de aderare
+    page_selected_notice: Toate cele %{page_count} cereri de pe această pagină sunt selectate.
+    select_all_matching: Selectează toate cele %{total} cereri în așteptare din %{name}
+    all_matching_selected_notice: Toate cele %{count} cereri în așteptare din %{name} sunt selectate.
+    approve_title: Aprobă 1 cerere de aderare | Aprobă %{count} cereri de aderare
+    approve_confirm: Aprobi 1 cerere de aderare și adaugi persoana în %{group}? | Aprobi %{count} cereri de aderare și adaugi persoanele în %{group}?
+    decline_title: Respinge cererea de aderare | Respinge %{count} cereri de aderare
+    decline_help: Respingerea trimite motivul tău solicitantului prin e-mail. Poate trimite o cerere nouă. | Respingerea trimite motivul tău tuturor celor %{count} solicitanți prin e-mail. Pot trimite o cerere nouă.
+    approved: Cerere de aderare aprobată | %{count} cereri de aderare aprobate
+    declined: Cerere de aderare respinsă | %{count} cereri de aderare respinse
+    ignored: Cerere de aderare ignorată | %{count} cereri de aderare ignorate
+  batch_files:
+    select_file: Selectează fișierul
+    page_selected_notice: Toate cele %{page_count} fișiere de pe această pagină sunt selectate.
+    select_all_matching: Selectează toate cele %{total} %{scope}
+    all_matching_selected_notice: Toate cele %{count} %{scope} sunt selectate.
+    files_in_group: fișiere din %{name}
+    matching_files_in_group: fișiere potrivite din %{name}
+    delete_title: Șterge 1 fișier | Șterge %{count} fișiere
+    delete_confirm: Sigur vrei să ștergi 1 fișier? Va fi eliminat din comentariul sau firul asociat. Această acțiune nu poate fi anulată. | Sigur vrei să ștergi %{count} fișiere? Vor fi eliminate din comentariile sau firele asociate. Această acțiune nu poate fi anulată.
+    deleted: 1 fișier șters | %{count} fișiere șterse
+  batch_bookmarks:
+    select_bookmark: Selectează marcajul
+    remove: Elimină
+    removed: Marcaj eliminat | %{count} marcaje eliminate
+  batch_emails:
+    select_email: Selectează e-mailul
+    select_alias: Selectează aliasul de e-mail
+    block_title: Blochează 1 expeditor de e-mail | Blochează %{count} expeditori de e-mail
+    block_confirm: Blochezi %{count} expeditori? E-mailurile viitoare de la aceste adrese vor fi ignorate.
+    blocked: Expeditor de e-mail blocat | %{count} expeditori de e-mail blocați
+    aliases_deleted: 1 alias de e-mail șters | %{count} aliasuri de e-mail șterse
+  batch_people:
+    select_person: Selectează persoana

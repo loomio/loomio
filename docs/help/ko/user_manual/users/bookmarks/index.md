@@ -2,21 +2,21 @@
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: 20d967e0d5cccf02
   save-a-bookmark: fa143258e087fc80
-  view-your-bookmarks: a312164b6e2bfcaa
-  remove-a-bookmark: 823d827cedb3ea07
+  view-your-bookmarks: ef74391118aa4d24
+  remove-a-bookmark: 4224c2bbf9559de0
 title: 북마크
 title_source: 96316f0f6404dbe1
 title_generated: c92d1efab72b5765
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,12 +49,12 @@ translated:
 
 북마크 페이지에는 가장 최근에 저장한 항목부터 표시됩니다. 각 행에는 항목 유형과 작성자가 표시됩니다. 행을 선택하면 북마크에 저장한 항목으로 돌아갑니다.
 
-![저장된 결론, 표, 투표, 댓글 및 토론과 삭제 버튼이 나열된 북마크 페이지](bookmarks_page.png)
+![저장된 결론, 표, 투표, 댓글 및 토론이 나열된 북마크 페이지](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## 북마크 삭제
 
-북마크 페이지에서 행 끝에 있는 북마크 삭제 버튼을 선택하세요. 북마크에 저장한 항목의 작업 메뉴를 열고 **북마크 삭제**를 선택할 수도 있습니다.
+북마크 페이지에서 하나 이상의 북마크 옆에 있는 아이콘을 선택(또는 목록 위의 선택 버튼 사용)하고 **삭제**를 선택하세요. 확인 배너에서 **실행 취소**를 선택하여 삭제한 북마크를 복원할 수 있습니다. 북마크에 저장한 항목의 작업 메뉴를 열고 **북마크 삭제**를 선택할 수도 있습니다.
 
 북마크를 삭제하면 개인 목록에서만 제거됩니다. 나중에 해당 항목을 다시 저장할 수 있습니다.

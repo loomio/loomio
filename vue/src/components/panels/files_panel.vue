@@ -3,7 +3,7 @@ const cachedAttachmentIds = new Map();
 </script>
 
 <script setup lang="js">
-import { computed, ref, watch } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { mdiMagnify } from '@mdi/js';
@@ -12,8 +12,12 @@ import Records from '@/shared/services/records';
 import PageLoader from '@/shared/services/page_loader';
 import EventBus from '@/shared/services/event_bus';
 import GroupAbility from '@/shared/abilities/group_ability';
+import AttachmentService from '@/shared/services/attachment_service';
+import { useBatchSelection } from '@/shared/composables/use_batch_selection';
 import SubgroupsFilterMenu from '@/components/group/subgroups_filter_menu.vue';
 import ListPagination from '@/components/common/list_pagination.vue';
+import BatchBar from '@/components/common/batch_bar.vue';
+import BatchSelectButton from '@/components/common/batch_select_button.vue';
 import { useFilesSummary } from '@/composables/useFilesSummary';
 
 const { scope = 'group' } = defineProps({
@@ -33,6 +37,7 @@ const { setFilesCount } = useFilesSummary();
 
 const group = computed(() => (isAllGroups.value ? null : Records.groups.fuzzyFind(route.params.key)));
 const searchQuery = ref(route.query.q || '');
+const batchBusy = ref(false);
 
 const subgroupsFilter = computed(() => {
   if (!group.value || !(group.value.subgroupsCount > 0)) { return null; }
@@ -68,7 +73,8 @@ const cacheKey = computed(() => (
 ));
 
 const attachmentLoader = ref(null);
-const totalPages = computed(() => Math.max(1, Math.ceil((attachmentLoader.value?.total || 0) / pageSize.value)));
+const loaderTotal = computed(() => attachmentLoader.value?.total || 0);
+const totalPages = computed(() => Math.max(1, Math.ceil(loaderTotal.value / pageSize.value)));
 
 function createLoader() {
   const params = {
@@ -116,23 +122,6 @@ function selectPageSize(val) {
   router.replace(mergeQuery({ limit: val === 25 ? null : val, page: null }));
 }
 
-function deleteAttachment(item) {
-  EventBus.$emit('openModal', {
-    component: 'ConfirmModal',
-    props: {
-      confirm: {
-        submit: () => item.destroy().then(fetchPage),
-        text: {
-          title: 'comment_form.attachments.remove_attachment',
-          helptext: 'group_files_panel.delete_confirmation',
-          submit: 'common.action.delete',
-          flash: 'poll_common_delete_modal.success'
-        }
-      }
-    }
-  });
-}
-
 const isLoading = computed(() => Boolean(attachmentLoader.value?.loading));
 
 const items = computed(() => {
@@ -162,6 +151,87 @@ const items = computed(() => {
 
 const canAdminister = computed(() => Boolean(group.value) && GroupAbility.canUpdate(group.value));
 
+const batchFilterParams = computed(() => {
+  if (!group.value) { return null; }
+  const params = { group_id: group.value.id };
+  if (subgroupsFilter.value) { params.subgroups = subgroupsFilter.value; }
+  if (searchQuery.value) { params.q = searchQuery.value; }
+  return params;
+});
+
+const batchScopeLabel = computed(() => {
+  const name = group.value?.name || '';
+  return searchQuery.value
+    ? t('batch_files.matching_files_in_group', { name })
+    : t('batch_files.files_in_group', { name });
+});
+
+const scopeKey = computed(() => `${group.value?.id || ''}|${subgroupsFilter.value || ''}|${route.query.q || ''}`);
+
+const {
+  selectionMode,
+  allPageSelected,
+  somePageSelected,
+  effectiveCount,
+  canSelectAllMatching,
+  selectAllMatching,
+  isSelected,
+  toggleSelecting,
+  toggle,
+  togglePage,
+  confirmSelectAllMatching,
+  clear,
+  buildPayload
+} = useBatchSelection({
+  items,
+  total: loaderTotal,
+  filterParams: batchFilterParams,
+  scopeKey,
+  idParamKey: 'attachment_ids',
+  excludedParamKey: 'excluded_attachment_ids'
+});
+
+const hasSelection = computed(() => effectiveCount.value > 0);
+
+function onFileToggle(item, event) {
+  if (!canAdminister.value) { return; }
+  toggle(item, event);
+}
+
+function openBatchDelete() {
+  if (!hasSelection.value || batchBusy.value) { return; }
+  const payload = buildPayload();
+  const count = effectiveCount.value;
+  EventBus.$emit('openModal', {
+    component: 'ConfirmModal',
+    props: {
+      confirm: {
+        submit: () => {
+          batchBusy.value = true;
+          return AttachmentService.destroyBatch(payload, {
+            onComplete: () => {
+              clear();
+              fetchPage();
+            }
+          }).finally(() => { batchBusy.value = false; });
+        },
+        text: {
+          title: t('batch_files.delete_title', { count }, count),
+          helptext: t('batch_files.delete_confirm', { count }, count),
+          submit: 'common.action.delete',
+          translated: true
+        }
+      }
+    }
+  });
+}
+
+function onKeydown(event) {
+  if (event.key === 'Escape' && selectionMode.value) {
+    clear();
+  }
+}
+
 function emitCurrentComponent() {
   if (group.value) {
     EventBus.$emit('currentComponent', {
@@ -190,45 +260,122 @@ watch(
 );
 
 watch(() => route.query.page, fetchPage);
+onMounted(() => window.addEventListener('keydown', onKeydown));
+onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
 </script>
 
 <template lang="pug">
-div
-  .d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2
-    subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
-    v-text-field.flex-grow-1(
-      :model-value="searchQuery"
-      clearable
-      hide-details
-      variant="solo"
-      density="compact"
-      @update:model-value="onQueryInput"
-      :placeholder="t('navbar.search_files_short')"
-      :prepend-inner-icon="mdiMagnify"
+.files-panel
+  .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pt-4.pb-3(
+    :class="{ 'list-toolbar--selecting': canAdminister && selectionMode, 'list-toolbar--aligned': !(canAdminister && selectionMode) && canAdminister && items.length }"
+  )
+    batch-bar(
+      v-if="canAdminister && selectionMode"
+      prefix="file-batch-bar"
+      :count="effectiveCount"
+      :all-selected="allPageSelected || selectAllMatching"
+      :indeterminate="somePageSelected && !selectAllMatching"
+      @toggle-all="togglePage"
+      @clear="clear"
     )
+      v-btn.file-batch-bar__delete(
+        v-if="hasSelection"
+        size="small"
+        variant="text"
+        color="error"
+        :disabled="batchBusy"
+        @click="openBatchDelete"
+      )
+        common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
+        span {{ t('common.action.delete') }}
+
+    template(v-else)
+      batch-select-button(
+        v-if="canAdminister && items.length"
+        :aria-pressed="selectionMode"
+        @click="toggleSelecting"
+      )
+      .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
+        subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
+        v-text-field.flex-grow-1(
+          :model-value="searchQuery"
+          clearable
+          hide-details
+          variant="solo"
+          density="compact"
+          @update:model-value="onQueryInput"
+          :placeholder="t('navbar.search_files_short')"
+          :prepend-inner-icon="mdiMagnify"
+        )
+
   v-card.group-files-panel(variant="flat")
-    div
-      loading(v-if="isLoading && !items.length")
-      p.text-center.pa-4(v-else-if="!isLoading && !items.length") {{ t('common.no_results_found') }}
-      v-table(v-else :items="items" hide-default-footer)
-        thead
-          tr
-            th {{ t('group_files_panel.filename') }}
-            th {{ t('group_files_panel.uploaded_by') }}
-            th {{ t('group_files_panel.uploaded_at') }}
-            th(v-if="canAdminister")
-        tbody
-          tr(v-for="item in items" :key="item.id")
-            td
-              v-layout(align-center)
-                common-icon.mr-2(:name="'mdi-' + item.icon")
-                a.text-medium-emphasis.text-decoration-none(:href="item.downloadUrl") {{ item.filename }}
-            td
-              user-avatar(:user="item.author()")
-            td
-              time-ago(:date="item.createdAt")
-            td(v-if="canAdminister")
-              action-button(variant="flat" :action="{ name: 'common.action.delete', icon: 'mdi-delete', dock: 1, perform: () => deleteAttachment(item) }")
+    .file-batch-banner.d-flex.align-center.justify-center.flex-wrap.ga-2.px-4.py-2(
+      v-if="canAdminister && (canSelectAllMatching || selectAllMatching)"
+    )
+      template(v-if="canSelectAllMatching")
+        span.text-body-small {{ t('batch_files.page_selected_notice', { page_count: items.length }) }}
+        v-btn.file-batch-banner__select-all(
+          size="small"
+          variant="text"
+          color="primary"
+          @click="confirmSelectAllMatching"
+        ) {{ t('batch_files.select_all_matching', { total: loaderTotal, scope: batchScopeLabel }) }}
+      template(v-else-if="selectAllMatching")
+        span.text-body-small {{ t('batch_files.all_matching_selected_notice', { count: effectiveCount, scope: batchScopeLabel }) }}
+        v-btn.file-batch-banner__clear(
+          size="small"
+          variant="text"
+          color="primary"
+          @click="clear"
+        ) {{ t('batch_topics.clear_selection') }}
+
+    loading(v-if="isLoading && !items.length")
+    p.text-center.pa-4.mb-0(v-else-if="!isLoading && !items.length") {{ t('common.no_results_found') }}
+    v-list.py-0(v-else lines="two")
+      v-list-item.files-panel__file(
+        v-for="item in items"
+        :key="item.id"
+        :link="canAdminister && selectionMode ? true : undefined"
+        :class="{ 'files-panel__file--selected': isSelected(item), 'files-panel__file--selecting': canAdminister && selectionMode }"
+        @click="canAdminister && selectionMode && onFileToggle(item, $event)"
+      )
+        template(v-slot:prepend)
+          .files-panel__prepend(
+            v-if="canAdminister"
+            role="button"
+            tabindex="0"
+            :aria-label="t('batch_files.select_file')"
+            :aria-pressed="isSelected(item)"
+            @click.prevent.stop="onFileToggle(item, $event)"
+            @keydown.enter.prevent.stop="onFileToggle(item, $event)"
+            @keydown.space.prevent.stop="onFileToggle(item, $event)"
+          )
+            v-checkbox-btn.files-panel__checkbox(
+              v-if="selectionMode"
+              inline
+              density="comfortable"
+              :model-value="isSelected(item)"
+              readonly
+              tabindex="-1"
+            )
+            template(v-else)
+              .files-panel__icon-wrap
+                common-icon(:name="'mdi-' + item.icon")
+              .files-panel__hover-check(aria-hidden="true")
+                v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
+          .files-panel__icon-static(v-else)
+            common-icon(:name="'mdi-' + item.icon")
+
+        v-list-item-title
+          a.files-panel__link.text-high-emphasis.text-decoration-none(:href="item.downloadUrl") {{ item.filename }}
+
+        v-list-item-subtitle.d-flex.align-center.ga-2.mt-1
+          user-avatar(v-if="item.author()" :user="item.author()" :size="18" no-link)
+          span(v-if="item.author()") {{ item.author().name }}
+
+        template(v-slot:append)
+          span.text-body-small.text-medium-emphasis.files-panel__date
+            time-ago(:date="item.createdAt")
 
   list-pagination(
     v-if="items.length"
@@ -243,3 +390,86 @@ div
     @update:sort="selectSort"
   )
 </template>
+
+<style>
+.file-batch-banner {
+  background-color: rgba(var(--v-theme-primary), 0.06);
+  border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+}
+
+.files-panel__file {
+  border-bottom: 1px solid rgba(var(--v-border-color), 0.08);
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+}
+
+.files-panel__file:last-child {
+  border-bottom: none;
+}
+
+.files-panel__file .v-list-item__prepend {
+  align-self: center;
+}
+
+.files-panel__file .v-list-item__prepend > .v-list-item__spacer {
+  width: 16px;
+}
+
+.files-panel__file--selected {
+  background-color: rgba(var(--v-theme-primary), 0.08);
+}
+
+.files-panel__file--selecting a {
+  pointer-events: none;
+}
+
+.files-panel__link:hover {
+  text-decoration: underline !important;
+}
+
+.files-panel__prepend,
+.files-panel__icon-static {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+
+.files-panel__prepend {
+  cursor: pointer;
+}
+
+.files-panel__hover-check {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+
+.files-panel__date {
+  white-space: nowrap;
+}
+
+@media (hover: hover) {
+  .files-panel__prepend:hover .files-panel__icon-wrap {
+    display: none;
+  }
+
+  .files-panel__prepend:hover .files-panel__hover-check {
+    display: flex;
+  }
+}
+
+@media (max-width: 599.98px) {
+  .files-panel__file {
+    padding-inline: 12px !important;
+  }
+
+  .files-panel__file .v-list-item__prepend > .v-list-item__spacer {
+    width: 12px;
+  }
+}
+</style>

@@ -1,20 +1,20 @@
 ---
 title: ブックマーク
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: a3de75974ca6b989
   save-a-bookmark: 3bab685333b5da22
-  view-your-bookmarks: 80c020568f74e42c
-  remove-a-bookmark: 6c81dedb2b687d06
+  view-your-bookmarks: 4a1f789af48f0c99
+  remove-a-bookmark: f532f96bc21ece8d
 title_source: 96316f0f6404dbe1
 title_generated: 316ad2473569c4e3
 ---
@@ -49,12 +49,12 @@ title_generated: 316ad2473569c4e3
 
 ブックマークページでは、最近保存した項目から順に表示されます。各行には、項目の種類と作成者が表示されます。行を選択すると、ブックマークした項目に戻ります。
 
-![保存した結論、投票、アンケート、コメント、ディスカッションが削除ボタン付きで一覧表示されたブックマークページ](bookmarks_page.png)
+![保存した結論、投票、アンケート、コメント、ディスカッションが一覧表示されたブックマークページ](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## ブックマークを削除する
 
-ブックマークページで、行の末尾にあるブックマーク削除ボタンを選択します。ブックマークした項目のアクションメニューを開き、**ブックマークを削除**を選択することもできます。
+ブックマークページで、1つ以上のブックマークの横にあるアイコンを選択し（または一覧の上にある選択ボタンを使用し）、**削除**を選択します。確認バナーで**元に戻す**を選択すると、削除したブックマークを復元できます。ブックマークした項目のアクションメニューを開き、**ブックマークを削除**を選択することもできます。
 
 ブックマークを削除しても、変更されるのは個人用の一覧だけです。その項目は後で再び保存できます。

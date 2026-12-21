@@ -864,9 +864,10 @@ watch(() => route.params.key, initGroup);
           v-list-item.members-panel__member(
             v-for="membership in memberships"
             :key="membership.id"
-            :link="selectionMode && canActOnMembership(membership) ? true : undefined"
+            :to="!selectionMode && membership.acceptedAt ? urlFor(membership.user()) : undefined"
+            :link="(membership.acceptedAt || canActOnMembership(membership)) ? true : undefined"
             :class="{ 'members-panel__member--selected': isSelected(membership), 'members-panel__member--selecting': selectionMode && canActOnMembership(membership) }"
-            @click="selectionMode && canActOnMembership(membership) && onMemberAvatarClick(membership, $event)"
+            @click="(selectionMode || !membership.acceptedAt) && canActOnMembership(membership) && onMemberAvatarClick(membership, $event)"
           )
             template(v-slot:prepend)
               .members-panel__prepend(
@@ -892,10 +893,10 @@ watch(() => route.params.key, initGroup);
                     user-avatar(:user="membership.user()" :size="36" no-link)
                   .members-panel__hover-check(aria-hidden="true")
                     v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
-              user-avatar(v-else :user="membership.user()" :size="36")
+              user-avatar(v-else :user="membership.user()" :size="36" no-link)
             v-list-item-title
               template(v-if="membership.acceptedAt")
-                router-link.text-medium-emphasis.text-decoration-none(:to="urlFor(membership.user())") {{ membership.user().name }}
+                span.text-high-emphasis {{ membership.user().name }}
                 span.text-medium-emphasis(v-if="membership.acceptedAt && membership.userEmail")
                   space
                   span &lt;{{ membership.userEmail }}&gt;

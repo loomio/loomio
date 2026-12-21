@@ -3752,3 +3752,38 @@ nb:
     added_to_subgroup: La til 1 medlem i %{subgroup} | La til %{count} medlemmer i %{subgroup}
     added_to_subgroup_some_existing: La til %{added} i %{subgroup} (%{existing} er allerede medlemmer)
     all_already_in_subgroup: Alle valgte medlemmer er allerede i %{subgroup}
+  batch_requests:
+    select_request: Velg medlemsforespørsel
+    page_selected_notice: Alle %{page_count} forespørsler på denne siden er valgt.
+    select_all_matching: Velg alle %{total} ventende forespørsler i %{name}
+    all_matching_selected_notice: Alle %{count} ventende forespørsler i %{name} er valgt.
+    approve_title: Godkjenn 1 medlemsforespørsel | Godkjenn %{count} medlemsforespørsler
+    approve_confirm: Godkjenn 1 medlemsforespørsel og legg personen til i %{group}? | Godkjenn %{count} medlemsforespørsler og legg dem til i %{group}?
+    decline_title: Avslå medlemsforespørsel | Avslå %{count} medlemsforespørsler
+    decline_help: Avslag sender begrunnelsen din til søkeren på e-post. Personen kan sende en ny forespørsel. | Avslag sender begrunnelsen din til alle %{count} søkerne på e-post. De kan sende en ny forespørsel.
+    approved: Medlemsforespørsel godkjent | Godkjente %{count} medlemsforespørsler
+    declined: Medlemsforespørsel avslått | Avslo %{count} medlemsforespørsler
+    ignored: Medlemsforespørsel ignorert | Ignorerte %{count} medlemsforespørsler
+  batch_files:
+    select_file: Velg fil
+    page_selected_notice: Alle %{page_count} filer på denne siden er valgt.
+    select_all_matching: Velg alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} er valgt.
+    files_in_group: filer i %{name}
+    matching_files_in_group: samsvarende filer i %{name}
+    delete_title: Slett 1 fil | Slett %{count} filer
+    delete_confirm: Er du sikker på at du vil slette 1 fil? Den blir fjernet fra tilhørende kommentar eller tråd. Dette kan ikke angres. | Er du sikker på at du vil slette %{count} filer? De blir fjernet fra tilhørende kommentarer eller tråder. Dette kan ikke angres.
+    deleted: Slettet 1 fil | Slettet %{count} filer
+  batch_bookmarks:
+    select_bookmark: Velg bokmerke
+    remove: Fjern
+    removed: Bokmerke fjernet | Fjernet %{count} bokmerker
+  batch_emails:
+    select_email: Velg e-post
+    select_alias: Velg e-postalias
+    block_title: Blokker 1 e-postavsender | Blokker %{count} e-postavsendere
+    block_confirm: Blokkere %{count} avsendere? Fremtidige e-poster fra disse adressene blir ignorert.
+    blocked: E-postavsender blokkert | Blokkerte %{count} e-postavsendere
+    aliases_deleted: Slettet 1 e-postalias | Slettet %{count} e-postaliaser
+  batch_people:
+    select_person: Velg person

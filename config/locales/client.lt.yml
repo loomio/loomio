@@ -3752,3 +3752,38 @@ lt:
     added_to_subgroup: '1 narys pridėtas į %{subgroup} | Į %{subgroup} pridėta narių: %{count}'
     added_to_subgroup_some_existing: Pridėta %{added} į %{subgroup} (%{existing} jau yra nariai)
     all_already_in_subgroup: Visi pasirinkti nariai jau yra pogrupyje %{subgroup}
+  batch_requests:
+    select_request: Pasirinkti prašymą prisijungti
+    page_selected_notice: Pasirinkti visi %{page_count} prašymai šiame puslapyje.
+    select_all_matching: Pasirinkti visus %{total} laukiančius prašymus grupėje %{name}
+    all_matching_selected_notice: Pasirinkti visi %{count} laukiantys prašymai grupėje %{name}.
+    approve_title: Patvirtinti 1 prašymą prisijungti | Patvirtinti %{count} prašymus prisijungti
+    approve_confirm: Patvirtinti 1 prašymą prisijungti ir pridėti prie %{group}? | Patvirtinti %{count} prašymus prisijungti ir pridėti prie %{group}?
+    decline_title: Atmesti prašymą prisijungti | Atmesti %{count} prašymus prisijungti
+    decline_help: Atmetus tavo priežastis bus išsiųsta pareiškėjui el. paštu. Bus galima pateikti naują prašymą. | Atmetus tavo priežastis bus išsiųsta visiems %{count} pareiškėjams el. paštu. Jie galės pateikti naują prašymą.
+    approved: Prašymas prisijungti patvirtintas | Patvirtinti %{count} prašymai prisijungti
+    declined: Prašymas prisijungti atmestas | Atmesti %{count} prašymai prisijungti
+    ignored: Prašymas prisijungti ignoruotas | Ignoruoti %{count} prašymai prisijungti
+  batch_files:
+    select_file: Pasirinkti failą
+    page_selected_notice: Pasirinkti visi %{page_count} failai šiame puslapyje.
+    select_all_matching: 'Pasirinkti visus (%{total}): %{scope}'
+    all_matching_selected_notice: Pasirinkti visi %{count} %{scope}.
+    files_in_group: failai grupėje %{name}
+    matching_files_in_group: atitinkantys failai grupėje %{name}
+    delete_title: Ištrinti 1 failą | Ištrinti %{count} failus
+    delete_confirm: Ar tikrai nori ištrinti 1 failą? Jis bus pašalintas iš susijusio komentaro ar gijos. Šio veiksmo negalima atšaukti. | Ar tikrai nori ištrinti %{count} failus? Jie bus pašalinti iš susijusių komentarų ar gijų. Šio veiksmo negalima atšaukti.
+    deleted: Ištrintas 1 failas | Ištrinti %{count} failai
+  batch_bookmarks:
+    select_bookmark: Pasirinkti žymę
+    remove: Pašalinti
+    removed: Žymė pašalinta | Pašalintos %{count} žymės
+  batch_emails:
+    select_email: Pasirinkti el. paštą
+    select_alias: Pasirinkti el. pašto slapyvardį
+    block_title: Blokuoti 1 el. pašto siuntėją | Blokuoti %{count} el. pašto siuntėjus
+    block_confirm: Blokuoti %{count} siuntėjus? Būsimi el. laiškai iš šių adresų bus ignoruojami.
+    blocked: 'El. pašto siuntėjas užblokuotas | Užblokuota el. pašto siuntėjų: %{count}'
+    aliases_deleted: 'Ištrintas 1 el. pašto slapyvardis | Ištrinta el. pašto slapyvardžių: %{count}'
+  batch_people:
+    select_person: Pasirinkti asmenį

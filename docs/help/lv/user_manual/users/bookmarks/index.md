@@ -2,21 +2,21 @@
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: fd2e6a3adee8e9b5
   save-a-bookmark: 1852af417ed71246
-  view-your-bookmarks: c31c0403b7791e79
-  remove-a-bookmark: 68fd8b89f5fa9835
+  view-your-bookmarks: 12df9ae290ea2999
+  remove-a-bookmark: 1a30510d592bda72
 title: Grāmatzīmes
 title_source: 96316f0f6404dbe1
 title_generated: 83c81befe5b11e1b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,12 +49,12 @@ Atver **Grāmatzīmes** sadaļā **Visas grupas**, lai redzētu visu, ko esi sag
 
 Lapā Grāmatzīmes vispirms tiek rādīti nesenāk saglabātie vienumi. Katrā rindā ir norādīts vienuma veids un tā autors. Izvēlies rindu, lai atgrieztos pie saglabātā vienuma.
 
-![Lapa Grāmatzīmes, kurā uzskaitīti saglabātie secinājumi, balsis, aptaujas, komentāri un diskusijas ar noņemšanas pogām](bookmarks_page.png)
+![Lapa Grāmatzīmes, kurā uzskaitīti saglabātie secinājumi, balsis, aptaujas, komentāri un diskusijas](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## Noņem grāmatzīmi
 
-Lapā Grāmatzīmes izvēlies grāmatzīmes noņemšanas pogu rindas beigās. Vari arī atvērt grāmatzīmē saglabātā vienuma darbību izvēlni un izvēlēties **Noņemt grāmatzīmi**.
+Lapā Grāmatzīmes izvēlies ikonu blakus vienai vai vairākām grāmatzīmēm (vai izmanto atlases pogu virs saraksta) un izvēlies **Noņemt**. Apstiprinājuma joslā vari izvēlēties **Atsaukt**, lai atjaunotu noņemtās grāmatzīmes. Vari arī atvērt grāmatzīmē saglabātā vienuma darbību izvēlni un izvēlēties **Noņemt grāmatzīmi**.
 
 Grāmatzīmes noņemšana ietekmē tikai tavu personīgo sarakstu. Vienumu varēsi saglabāt vēlāk vēlreiz.

@@ -46,7 +46,7 @@ section.topic-item__stance-created.stance-created
       .d-flex.text-body-medium.align-center.pb-1
         component.text-medium-emphasis.text-decoration-none(:is="componentType" :to="actor && urlFor(actor)") {{actorName}}
         space
-        poll-common-stance-choice(v-if="poll.showResults()" :poll="poll" :stance-choice="itemable.stanceChoice()")
+        poll-common-stance-choice(v-if="poll.showResults() && itemable.stanceChoice()" :poll="poll" :stance-choice="itemable.stanceChoice()")
         space
         router-link.text-medium-emphasis.text-decoration-none(:to='link')
           space

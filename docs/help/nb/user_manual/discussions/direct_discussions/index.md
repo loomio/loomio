@@ -1,14 +1,14 @@
 ---
 sections:
-  introduction: cf2c87ba29384015
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 58c31a7bdc9e2d4e
+  introduction: 73fbbdebc879df74
   contacting-someone-via-a-direct-discussion: 4ed9a92948a0658a
 title: Direktetråder
 title_source: 565588ff02b16f9f
 title_generated: d789050154ec3375
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -21,9 +21,9 @@ translated:
 
 Bruk en direktetråd for å kontakte bestemte personer privat. Bare du og personene du inviterer har tilgang. Siden en direktetråd ikke tilhører noen gruppe, kan ikke gruppemedlemmer og gruppeadministratorer se den med mindre de er invitert, og de inviterte trenger ikke å tilhøre noen Loomio-gruppe.
 
-Velg **Direkte** i sidepanelet (eller fra gruppevelgeren øverst på siden når sidepanelet er lukket) for å se direktetrådene og de direkte avstemningene dine. Direktetråder og direkte avstemninger holdes atskilt fra **Alle grupper** og har egne tellere for uleste meldinger og stemmer.
+Velg **Direkte** i sidepanelet (eller fra gruppevelgeren øverst på siden når sidepanelet er lukket) for å se direktetrådene dine, direkte avstemninger og personene du har direkte samtaler med. Når du har direkte hendelser eller oppgaver, vises også fanene **Kalender** og **Oppgaver** i **Direkte**. Direktetråder og direkte avstemninger holdes atskilt fra **Alle grupper** og har egne tellere for uleste meldinger og stemmer.
 
-Fra **Direkte** velger du **Ny direktetråd** for å starte en privat samtale. Hvis noen av gruppene dine har maler konfigurert for direktetråder, lar Loomio deg velge mellom en tom tråd og disse malene; ellers åpnes skjemaet for direktetråd med en gang. Du kan også åpne **Personer** under **Alle grupper** og velge **Direktetråd** ved siden av navnet til en person.
+Fra **Direkte** velger du **Ny direktetråd** for å starte en privat samtale. Hvis noen av gruppene dine har maler konfigurert for direktetråder, lar Loomio deg velge mellom en tom tråd og disse malene; ellers åpnes skjemaet for direktetråd med en gang. Du kan også åpne **Personer** (under **Alle grupper** eller **Direkte**), velge én eller flere personer ved å klikke på avataren deres eller **Velg**, og velge **Direktetråd** fra handlingslinjen.
 
 Skjemaet for direktetråd plasserer **Inviter** øverst og utelater gruppevelgeren, slik at private meldinger ikke kan publiseres i en gruppe ved en feil. Legg til personer eller e-postadresser i **Inviter** for å velge hvem som kan se og delta. Du kan fortsatt bruke [tagger](/en/user_manual/discussions/tags) og filtrere direktetråder etter tagg.
 
@@ -31,7 +31,7 @@ Direktetråder støtter de samme kommentarene, avstemningene og formateringsverk
 
 ![Et skjema for en direktetråd med Ryan Tane i Inviter-feltet og uten gruppevelger](direct-discussion-example.png)
 
-For å starte en frittstående direkte avstemning, åpne **Avstemninger** under **Direkte** og velg **Ny direkte avstemning**. En direkte avstemning er bare synlig for personene du inviterer. Legg til personer eller e-postadresser i trinn 2 (**Velgere**) mens du oppretter avstemningen, eller åpne [Administrer velgere](/en/user_manual/polls/manage_voters) etterpå.
+For å starte en frittstående direkte avstemning, åpne **Avstemninger** under **Direkte** og velg **Ny direkte avstemning**. En direkte avstemning er bare synlig for personene du inviterer. Legg til personer eller e-postadresser i steg 2 (**Velgere**) mens du oppretter avstemningen, eller åpne [Administrer velgere](/en/user_manual/polls/manage_voters) etterpå.
 
 ![Direkte i sidepanelet som viser direktetråder](direct-discussion-sidebar.png)
 

@@ -3830,3 +3830,38 @@ nl_NL:
     added_to_subgroup: 1 lid toegevoegd aan %{subgroup} | %{count} leden toegevoegd aan %{subgroup}
     added_to_subgroup_some_existing: "%{added} toegevoegd aan %{subgroup} (%{existing} al lid)"
     all_already_in_subgroup: Alle geselecteerde leden zitten al in %{subgroup}
+  batch_requests:
+    select_request: Selecteer lidmaatschapsverzoek
+    page_selected_notice: Alle %{page_count} verzoeken op deze pagina zijn geselecteerd.
+    select_all_matching: Selecteer alle %{total} openstaande verzoeken in %{name}
+    all_matching_selected_notice: Alle %{count} openstaande verzoeken in %{name} zijn geselecteerd.
+    approve_title: 1 lidmaatschapsverzoek goedkeuren | %{count} lidmaatschapsverzoeken goedkeuren
+    approve_confirm: 1 lidmaatschapsverzoek goedkeuren en deze persoon toevoegen aan %{group}? | %{count} lidmaatschapsverzoeken goedkeuren en hen toevoegen aan %{group}?
+    decline_title: Lidmaatschapsverzoek afwijzen | %{count} lidmaatschapsverzoeken afwijzen
+    decline_help: Bij afwijzen wordt je reden per e-mail naar de aanvrager gestuurd. Deze persoon kan een nieuw verzoek indienen. | Bij afwijzen wordt je reden per e-mail naar alle %{count} aanvragers gestuurd. Zij kunnen een nieuw verzoek indienen.
+    approved: Lidmaatschapsverzoek goedgekeurd | %{count} lidmaatschapsverzoeken goedgekeurd
+    declined: Lidmaatschapsverzoek afgewezen | %{count} lidmaatschapsverzoeken afgewezen
+    ignored: Lidmaatschapsverzoek genegeerd | %{count} lidmaatschapsverzoeken genegeerd
+  batch_files:
+    select_file: Selecteer bestand
+    page_selected_notice: Alle %{page_count} bestanden op deze pagina zijn geselecteerd.
+    select_all_matching: Selecteer alle %{total} %{scope}
+    all_matching_selected_notice: Alle %{count} %{scope} zijn geselecteerd.
+    files_in_group: bestanden in %{name}
+    matching_files_in_group: overeenkomende bestanden in %{name}
+    delete_title: 1 bestand verwijderen | %{count} bestanden verwijderen
+    delete_confirm: Weet je zeker dat je 1 bestand wilt verwijderen? Het wordt verwijderd uit de bijbehorende reactie of thread. Dit kan niet ongedaan worden gemaakt. | Weet je zeker dat je %{count} bestanden wilt verwijderen? Ze worden verwijderd uit de bijbehorende reacties of threads. Dit kan niet ongedaan worden gemaakt.
+    deleted: 1 bestand verwijderd | %{count} bestanden verwijderd
+  batch_bookmarks:
+    select_bookmark: Selecteer bladwijzer
+    remove: Verwijderen
+    removed: Bladwijzer verwijderd | %{count} bladwijzers verwijderd
+  batch_emails:
+    select_email: Selecteer e-mail
+    select_alias: Selecteer e-mailalias
+    block_title: Blokkeer 1 e-mailafzender | Blokkeer %{count} e-mailafzenders
+    block_confirm: "%{count} afzenders blokkeren? Toekomstige e-mails van deze adressen worden genegeerd."
+    blocked: E-mailafzender geblokkeerd | %{count} e-mailafzenders geblokkeerd
+    aliases_deleted: 1 e-mailalias verwijderd | %{count} e-mailaliassen verwijderd
+  batch_people:
+    select_person: Selecteer persoon

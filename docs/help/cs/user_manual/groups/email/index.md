@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: f885af156f0dd17f
-  preventing-unauthorized-emails: eca5e4056477761e
+  preventing-unauthorized-emails: 4b1aabff3f0fa58c
 title: E-mailová adresa
 title_source: f2488fd4ef4adbc6
 title_generated: 80d515880691eb37
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -35,8 +35,8 @@ Loomio podle adresy v poli „Od“ přiřadí odesílatele ke členovi skupiny 
 
 Aby vlákna nemohli zakládat lidé, kteří nejsou členy skupiny, Loomio vyžaduje, aby adresa v poli „Od“ příchozího e-mailu odpovídala e-mailové adrese některého člena skupiny.
 
-Pokud člen pošle e-mail z nerozpoznané adresy, Loomio e-mail pozdrží a upozorní správce skupiny. Správce skupiny může e-mail schválit a přidat adresu jako alias daného člena, nebo odmítnout další e-maily z této adresy.
+Pokud člen pošle e-mail z nerozpoznané adresy, Loomio e-mail pozdrží a upozorní správce skupiny. Na stránce skupiny **Přijaté e-maily** kliknutím vyber pozdržený e-mail a zvol **Schválit**, čímž adresu přidáš jako alias daného člena, nebo vyber jeden či více e-mailů a zvol **Zablokovat adresu**, čímž odmítneš další e-maily z těchto adres.
 
 Po přidání aliasu budou další e-maily z této adresy okamžitě zakládat vlákna.
 
-![Tlačítka pro schválení a odmítnutí e-mailu z nerozpoznané adresy](email_unreleased_emails.png)
+![Tlačítka Schválit a Zablokovat adresu na liště akcí pro vybraný e-mail z nerozpoznané adresy](email_unreleased_emails.png)

@@ -18,8 +18,8 @@ Loomio uses the email's "From" address to match the sender to a group member and
 
 To prevent non-members from starting threads, Loomio requires the "From" address of an incoming email to match a group member's email address.
 
-If a member sends an email from an unrecognized address, Loomio holds the email and notifies group admins. A group admin can approve the email and add the address as an alias for that member, or reject further emails from that address.
+If a member sends an email from an unrecognized address, Loomio holds the email and notifies group admins. On the group's **Received emails** page, click a held email to select it, then choose **Approve** to add the address as an alias for that member, or select one or more emails and choose **Block address** to reject further emails from those addresses.
 
 Once an alias is added, future emails from that address start threads immediately.
 
-![Approve and reject buttons for an unrecognized email](email_unreleased_emails.png)
+![Approve and Block address buttons in the action bar for a selected unrecognized email](email_unreleased_emails.png)

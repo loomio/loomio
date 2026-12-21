@@ -1,20 +1,20 @@
 ---
 title: Kirjanmerkit
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
-  view-your-bookmarks: 23a3dde1be726288
-  remove-a-bookmark: 5e66cedf4b86c3fa
+  view-your-bookmarks: c6c849389b587a34
+  remove-a-bookmark: 4d84ee823b4e77f3
 generated:
   introduction: 5f5ab5a7fe6fb692
   save-a-bookmark: 13f1ab20f3118106
-  view-your-bookmarks: 428b0df564e112e6
-  remove-a-bookmark: 27e15d3c4243080f
+  view-your-bookmarks: eb9c6ae51e9a61c7
+  remove-a-bookmark: 31226e7c01504448
 title_source: 96316f0f6404dbe1
 title_generated: 63c63432f2567c97
 ---
@@ -49,12 +49,12 @@ Avaa **Kirjanmerkit** **Kaikki ryhmät** -sivulla nähdäksesi kaikki ryhmissäs
 
 Kirjanmerkit-sivulla viimeksi tallentamasi kohteet näkyvät ensimmäisinä. Jokaisella rivillä näkyvät kohteen tyyppi ja tekijä. Valitse rivi palataksesi kirjanmerkkiin tallennettuun kohteeseen.
 
-![Kirjanmerkit-sivu, jossa näkyvät tallennetut johtopäätökset, äänet, kyselyt, kommentit ja keskustelut sekä poistopainikkeet](bookmarks_page.png)
+![Kirjanmerkit-sivu, jossa näkyvät tallennetut johtopäätökset, äänet, kyselyt, kommentit ja keskustelut](bookmarks_page.png)
 
 <!-- translation-section: remove-a-bookmark -->
 
 ## Poista kirjanmerkki
 
-Valitse Kirjanmerkit-sivulla rivin lopussa oleva kirjanmerkin poistopainike. Voit myös avata kirjanmerkkiin tallennetun kohteen toimintovalikon ja valita **Poista kirjanmerkki**.
+Valitse Kirjanmerkit-sivulla yhden tai useamman kirjanmerkin vieressä oleva kuvake (tai käytä listan yläpuolella olevaa valintapainiketta) ja valitse **Poista**. Voit valita vahvistuspalkissa **Kumoa** palauttaaksesi poistetut kirjanmerkit. Voit myös avata kirjanmerkkiin tallennetun kohteen toimintovalikon ja valita **Poista kirjanmerkki**.
 
 Kirjanmerkin poistaminen vaikuttaa vain henkilökohtaiseen listaasi. Voit tallentaa kohteen uudelleen myöhemmin.

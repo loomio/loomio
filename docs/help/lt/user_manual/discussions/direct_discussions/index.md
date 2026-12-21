@@ -1,14 +1,14 @@
 ---
 sections:
-  introduction: cf2c87ba29384015
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: f3be79870dd695c6
+  introduction: f889af931bec8e11
   contacting-someone-via-a-direct-discussion: 4fe63c69a9956bd0
 title: Tiesioginės gijos
 title_source: 565588ff02b16f9f
 title_generated: 1b23add8064ab6c2
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -21,9 +21,9 @@ translated:
 
 Naudok tiesioginę giją, kad privačiai susisiektum su konkrečiais žmonėmis. Prieigą turi tik tu ir žmonės, kuriuos pakvieti. Kadangi tiesioginė gija nepriklauso jokiai grupei, grupės nariai ir grupės administratoriai jos nemato, nebent yra pakviesti, o pakviesti žmonės neprivalo priklausyti jokiai Loomio grupei.
 
-Šoninėje juostoje (arba grupių perjungiklyje puslapio viršuje, kai šoninė juosta uždaryta) pasirink **Tiesioginės**, kad pamatytum savo tiesiogines gijas ir tiesiogines apklausas. Tiesioginės gijos ir apklausos yra atskirtos nuo **Visos grupės** ir turi savo neperskaitytų pranešimų bei balsų skaitiklius.
+Šoninėje juostoje (arba grupių perjungiklyje puslapio viršuje, kai šoninė juosta uždaryta) pasirink **Tiesioginės**, kad pamatytum savo tiesiogines gijas, tiesiogines apklausas ir žmones, su kuriais turi tiesioginių pokalbių. Kai turi tiesioginių įvykių ar užduočių, skiltyje **Tiesioginės** taip pat atsiranda skirtukai **Kalendorius** ir **Užduotys**. Tiesioginės gijos ir apklausos yra atskirtos nuo **Visos grupės** ir turi savo neperskaitytų pranešimų bei balsų skaitiklius.
 
-Skiltyje **Tiesioginės** pasirink **Nauja tiesioginė gija**, kad pradėtum privatų pokalbį. Jei kurioje nors tavo grupėje yra sukonfigūruoti tiesioginių gijų šablonai, Loomio leis pasirinkti tuščią giją arba vieną iš tų šablonų; kitu atveju iškart atvers tiesioginės gijos formą. Taip pat gali atidaryti **Žmonės** skiltyje **Visos grupės** ir šalia kieno nors vardo pasirinkti **Tiesioginė gija**.
+Skiltyje **Tiesioginės** pasirink **Nauja tiesioginė gija**, kad pradėtum privatų pokalbį. Jei kurioje nors tavo grupėje yra sukonfigūruoti tiesioginių gijų šablonai, Loomio leis pasirinkti tuščią giją arba vieną iš tų šablonų; kitu atveju iškart atvers tiesioginės gijos formą. Taip pat gali atidaryti **Žmonės** (skiltyje **Visos grupės** arba **Tiesioginės**), pasirinkti vieną ar kelis žmones spustelėjus jų avatarą arba **Pasirinkti** ir veiksmų juostoje pasirinkti **Tiesioginė gija**.
 
 Tiesioginės gijos formoje laukas **Pakviesti** yra viršuje, o grupės pasirinkimo nėra, kad privatūs pranešimai nebūtų netyčia paskelbti grupėje. Pridėk žmones arba el. pašto adresus į lauką **Pakviesti**, kad pasirinktum, kas gali matyti ir dalyvauti. Vis tiek gali pridėti [žymas](/en/user_manual/discussions/tags) ir filtruoti tiesiogines gijas pagal žymą.
 
@@ -31,7 +31,7 @@ Tiesioginėse gijose veikia tie patys komentarai, apklausos ir formatavimo įran
 
 ![Tiesioginės gijos forma, kurioje lauke Pakviesti įrašytas Ryan Tane ir nėra grupės pasirinkimo](direct-discussion-example.png)
 
-Kad pradėtum atskirą tiesioginę apklausą, skiltyje **Tiesioginės** atidaryk **Apklausos** ir pasirink **Nauja tiesioginė apklausa**. Tiesioginė apklausa matoma tik tiems žmonėms, kuriuos pakvieti. Kuriant apklausą, 2 žingsnyje (**Balsuotojai**) pridėk žmones arba el. pašto adresus, arba vėliau atidaryk [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
+Kad pradėtum atskirą tiesioginę apklausą, skiltyje **Tiesioginės** atidaryk **Apklausos** ir pasirink **Nauja tiesioginė apklausa**. Tiesioginė apklausa matoma tik tiems žmonėms, kuriuos pakvieti. Kuriant apklausą pridėk žmones arba el. pašto adresus 2 žingsnyje (**Balsuotojai**) arba vėliau atidaryk [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
 
 ![Skiltis Tiesioginės šoninėje juostoje, rodanti tiesiogines gijas](direct-discussion-sidebar.png)
 

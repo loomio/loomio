@@ -10,6 +10,7 @@ vi.mock('@/shared/services/lmo_url_service', () => ({default: {topic_item: () =>
 vi.mock('@/mixins/url_for', () => ({default: {}}));
 vi.mock('vue-i18n', () => ({useI18n: () => ({t: key => key})}));
 
+import StanceChoice from '@/components/poll/common/stance_choice.vue';
 import StanceCreated from '@/components/topic_items/stance_created.vue';
 import StanceUpdated from '@/components/topic_items/stance_updated.vue';
 
@@ -58,5 +59,20 @@ describe.each([
     render(component, attributes);
     expect(wrapper.find('.poll-common-stance-created__reason').exists()).toBe(false);
     expect(wrapper.text()).not.toContain('Final paragraph');
+  });
+
+  it('skips stance choice icon when stanceChoice is missing', () => {
+    render(component, {hasOptionIcon: () => true, stanceChoice: () => undefined});
+    expect(wrapper.findComponent(StanceChoice).exists()).toBe(false);
+  });
+
+  it('renders stance choice icon when stanceChoice is present', () => {
+    const choice = {pollOption: {icon: 'agree', name: 'agree'}};
+    render(component, {
+      hasOptionIcon: () => true,
+      stanceChoice: () => choice
+    });
+    expect(wrapper.findComponent(StanceChoice).exists()).toBe(true);
+    expect(wrapper.findComponent(StanceChoice).props('stanceChoice')).toEqual(choice);
   });
 });

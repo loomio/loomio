@@ -1,12 +1,12 @@
 ---
 title: Membri
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-20'
 sections:
-  introduction: 53ba796f1396a4b6
+  introduction: 420c12cb7a432c70
   removing-members: ae8745f8b9f55101
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
@@ -16,13 +16,13 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: adb2b38a2093dabe
+  review-membership-requests: 5330c65fc88d3dd5
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: dc3b9e6129292095
+  introduction: 4885ba689432a231
   removing-members: de1450c9cd1a8bc4
   leaving-group: 156554937222eff4
   set-title: 7ec3dc07818feae0
@@ -32,7 +32,7 @@ generated:
   invite-people-to-subgroups: f5ef0066a3fe8635
   share-a-link-to-your-group: e83e3283abbae2f1
   request-to-join-group: dd61031a670c0586
-  review-membership-requests: 7cc9981fa0dbaaed
+  review-membership-requests: fd406f2473a1b8f9
   managing-invitations: b5255f1c71a5ed96
   invitation-notification-history: 7c5d36d2266c5f6d
   re-send-invitations: 0b226860e8376177
@@ -51,7 +51,7 @@ La scheda **Membri** nella pagina del tuo gruppo è il luogo in cui puoi visuali
 - **[Elettori delegati](/en/user_manual/groups/delegated_voters):** contrassegna i membri come delegati in modo che possano essere invitati come pubblico votante.
 - **[Voto ponderato](/en/user_manual/polls/weighted_voting):** usa **Modifica i pesi di voto** per impostare i pesi di voto predefiniti per i membri.
 
-Seleziona l'avatar di una persona nella scheda **Membri** per mostrare le caselle di controllo e la barra degli strumenti delle azioni. Puoi agire su una singola persona, selezionare più persone o estendere la selezione di un'intera pagina a tutti i membri corrispondenti ai filtri correnti. Le modifiche a ruolo, titolo e stato di delegato includono un pulsante **Annulla** nel banner di conferma.
+Fai clic sulla riga di un membro nella scheda **Membri** per visualizzarne il profilo, oppure seleziona il suo avatar per mostrare le caselle di controllo e la barra degli strumenti delle azioni. Puoi agire su una singola persona, selezionare più persone o estendere la selezione di un'intera pagina a tutti i membri corrispondenti ai filtri correnti. Le modifiche a ruolo, titolo e stato di delegato includono un pulsante **Annulla** nel banner di conferma.
 
 ![Barra degli strumenti di selezione dei membri nella pagina dei membri di All Hands Sailing Club](member_management.png)
 
@@ -108,15 +108,15 @@ In [Privacy del gruppo](/en/user_manual/groups/settings/privacy#how-people-join)
 
 ### Esamina le richieste di adesione
 
-Gli amministratori del gruppo e i membri con il permesso di aggiungere membri possono esaminare le richieste in **Richieste di adesione** nella scheda **Membri**.
+Gli amministratori del gruppo e i membri con il permesso di aggiungere membri possono esaminare le richieste in **Richieste di adesione** nella scheda **Membri**. Seleziona una o più richieste in sospeso per aprire la barra degli strumenti delle azioni (oppure usa il pulsante di selezione sopra l'elenco).
 
-![Pannello delle richieste di adesione che evidenzia le azioni Approva e Rifiuta](group_review_request_to_join.png)
+![Pannello delle richieste di adesione che evidenzia la barra degli strumenti con Approva, Rifiuta e Ignora](group_review_request_to_join.png)
 
-Per ciascuna richiesta puoi:
+Dalla barra degli strumenti puoi:
 
 - **Approva** per aggiungere il richiedente come membro e inviargli una notifica.
-- **Ignora** per chiudere la richiesta senza inviare notifiche al richiedente né consentire un'altra richiesta.
-- **Rifiuta** per inviare una spiegazione tramite email e notifica; il richiedente potrà inviare una nuova richiesta in seguito.
+- **Rifiuta** per inviare una spiegazione condivisa tramite email e notifica; il richiedente potrà inviare una nuova richiesta in seguito.
+- **Ignora** per chiudere la richiesta senza inviare notifiche al richiedente né consentire un'altra richiesta (con un'opzione **Annulla** nel banner di conferma).
 
 <!-- translation-section: managing-invitations -->
 

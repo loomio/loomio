@@ -4,9 +4,9 @@
 
 Use a direct thread to contact specific people privately. Only you and the people you invite have access. Because a direct thread does not belong to any group, group members and group admins cannot see it unless they are invited, and invited people do not need to belong to any Loomio group.
 
-Select **Direct** in the sidebar (or from the group switcher at the top of the page when the sidebar is closed) to see your direct threads and direct polls. Direct threads and polls stay separate from **All groups** and have their own unread and vote counts.
+Select **Direct** in the sidebar (or from the group switcher at the top of the page when the sidebar is closed) to see your direct threads, direct polls, and the people you have direct conversations with. When you have direct events or tasks, **Calendar** and **Tasks** tabs appear in **Direct** too. Direct threads and polls stay separate from **All groups** and have their own unread and vote counts.
 
-From **Direct**, select **New direct thread** to start a private conversation. If any of your groups have templates configured for direct threads, Loomio lets you choose between a blank thread and those templates; otherwise it opens the direct thread form straight away. You can also open **People** on **All groups** and select **Direct thread** beside someone's name.
+From **Direct**, select **New direct thread** to start a private conversation. If any of your groups have templates configured for direct threads, Loomio lets you choose between a blank thread and those templates; otherwise it opens the direct thread form straight away. You can also open **People** (under **All groups** or **Direct**), select one or more people by clicking their avatar or **Select**, and choose **Direct thread** from the action bar.
 
 The direct thread form places **Invite** at the top and omits the group selector so private messages cannot be posted to a group by mistake. Add people or email addresses to **Invite** to choose who can see and participate. You can still apply [tags](/en/user_manual/discussions/tags) and filter direct threads by tag.
 

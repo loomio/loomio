@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: f4b8d2eaf0d79f01
+  preventing-unauthorized-emails: e58e75c9c03f2c86
 generated:
   introduction: 207239e4ca6efbba
-  preventing-unauthorized-emails: c50dc0a9fe50b562
+  preventing-unauthorized-emails: 41681d9ab49d259d
 title: E-postadresse
 title_source: f2488fd4ef4adbc6
 title_generated: 8b57546bc9508799
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-20'
 ---
 
 <!-- translation-section: introduction -->
@@ -35,8 +35,8 @@ Loomio bruker e-postens «Fra»-adresse til å knytte avsenderen til et gruppeme
 
 For å hindre at personer som ikke er medlemmer, starter tråder, krever Loomio at «Fra»-adressen i en innkommende e-post samsvarer med e-postadressen til et gruppemedlem.
 
-Hvis et medlem sender en e-post fra en ukjent adresse, holder Loomio e-posten tilbake og varsler gruppens administratorer. En gruppeadministrator kan godkjenne e-posten og legge til adressen som et alias for medlemmet, eller avvise flere e-poster fra denne adressen.
+Hvis et medlem sender en e-post fra en ukjent adresse, holder Loomio e-posten tilbake og varsler gruppens administratorer. På gruppens side **Mottatte e-poster** klikker du på en tilbakeholdt e-post for å velge den, og velger deretter **Godkjenn** for å legge til adressen som et alias for medlemmet, eller velger én eller flere e-poster og velger **Blokker adresse** for å avvise flere e-poster fra disse adressene.
 
 Når et alias er lagt til, starter fremtidige e-poster fra denne adressen tråder umiddelbart.
 
-![Knapper for å godkjenne og avvise en e-post fra en ukjent adresse](email_unreleased_emails.png)
+![Knappene Godkjenn og Blokker adresse i handlingslinjen for en valgt e-post fra en ukjent adresse](email_unreleased_emails.png)
