@@ -1,5 +1,8 @@
 class SearchQuery
   RESULT_LIMIT = 20
+  QUERY_LENGTH_MAX = 256
+  QUERY_TERM_LENGTH_MAX = 64
+  QUERY_TERMS_MAX = 16
   FUZZY_TERM_LENGTH_MIN = 4
   FUZZY_TERM_LENGTH_MAX = 64
   FUZZY_TERMS_MAX = 8
@@ -13,11 +16,13 @@ class SearchQuery
   def initialize(relation:, candidate_relation:, query:, order: nil)
     @relation = relation
     @candidate_relation = candidate_relation
-    @query = query.to_s
+    @query = normalize_query(query)
     @order = order
   end
 
   def results
+    return [] if query.blank?
+
     exact = exact_relation.limit(RESULT_LIMIT).with_pg_search_highlight.to_a
     return exact unless fuzzy_search?
 
@@ -34,6 +39,30 @@ class SearchQuery
   private
 
   attr_reader :relation, :candidate_relation, :query, :order
+
+  # Cap exact-search input before pg_search expands each whitespace token into a
+  # prefix to_tsquery() node in WHERE, ts_rank, and ts_headline. Unbounded pastes
+  # (such as full documents) can exhaust PostgreSQL backend memory.
+  def normalize_query(raw_query)
+    seen = {}
+    kept = []
+    length = 0
+
+    raw_query.to_s.lstrip.split(/\s+/, QUERY_TERMS_MAX + 1).first(QUERY_TERMS_MAX).each do |token|
+      truncated = token[0, QUERY_TERM_LENGTH_MAX]
+      key = truncated.downcase
+      next if seen[key]
+
+      separator_length = kept.empty? ? 0 : 1
+      break if kept.any? && length + separator_length + truncated.length > QUERY_LENGTH_MAX
+
+      seen[key] = true
+      kept << truncated
+      length += separator_length + truncated.length
+    end
+
+    kept.join(' ')
+  end
 
   def exact_relation
     apply_authored_order(PgSearch.multisearch(query).merge(relation))

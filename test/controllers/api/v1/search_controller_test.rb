@@ -515,4 +515,38 @@ class Api::V1::SearchControllerTest < ActionController::TestCase
     assert_includes fuzzy['highlight'], '&lt;img src=x onerror=&quot;alert(1)&quot;'
     assert_includes fuzzy['highlight'], '<b>democracia</b>'
   end
+
+  test "caps long pasted search queries to bounded terms and length" do
+    long_body = (1..20).map { |i| "policyterm#{i}" }.join(' ')
+    @discussion.update!(description: long_body)
+    @discussion.update_pg_search_document
+
+    # Pasting a large block of text keeps the leading terms and ignores trailing words
+    # beyond QUERY_TERMS_MAX instead of generating an unbounded tsquery chain.
+    pasted = "#{long_body} " + (21..250).map { |i| "unmatchedterm#{i}" }.join(' ')
+    sign_in @user
+
+    get :index, params: { query: pasted }
+    assert_response :success
+    results = JSON.parse(response.body).fetch('search_results')
+    assert results.any? { |r| r['searchable_type'] == 'Discussion' && r['searchable_id'] == @discussion.id }
+
+    # Total length and token count stay bounded across long tokens and duplicates.
+    long_tokens = (1..10).map { |i| "longprefix#{i}#{'x' * 50}" }.join(' ')
+    query_obj = SearchQuery.new(
+      relation: PgSearch::Document.none,
+      candidate_relation: PgSearch::Document.none,
+      query: long_tokens
+    )
+    normalized = query_obj.send(:query)
+    assert_operator normalized.length, :<=, SearchQuery::QUERY_LENGTH_MAX
+    assert_operator normalized.split.length, :<=, SearchQuery::QUERY_TERMS_MAX
+
+    dup_query = SearchQuery.new(
+      relation: PgSearch::Document.none,
+      candidate_relation: PgSearch::Document.none,
+      query: "Sport and sport AND physical Physical"
+    )
+    assert_equal "Sport and physical", dup_query.send(:query)
+  end
 end
