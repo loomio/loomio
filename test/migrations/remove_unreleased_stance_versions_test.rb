@@ -10,7 +10,7 @@ class RemoveUnreleasedStanceVersionsTest < ActiveSupport::TestCase
     open_hidden = PollService.create(
       params: {
         group_id: group.id, title: "Open hidden", poll_type: "proposal",
-        poll_option_names: %w[Agree Disagree], closing_at: 2.days.from_now,
+        poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 2.days.from_now,
         hide_results: "off", weighted_voting: true
       },
       actor: admin
@@ -25,7 +25,7 @@ class RemoveUnreleasedStanceVersionsTest < ActiveSupport::TestCase
     closed_hidden = PollService.create(
       params: {
         group_id: group.id, title: "Closed hidden", poll_type: "proposal",
-        poll_option_names: %w[Agree Disagree], closing_at: 2.days.from_now,
+        poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 2.days.from_now,
         hide_results: "off"
       },
       actor: admin
@@ -39,7 +39,7 @@ class RemoveUnreleasedStanceVersionsTest < ActiveSupport::TestCase
     visible_poll = PollService.create(
       params: {
         group_id: group.id, title: "Visible", poll_type: "proposal",
-        poll_option_names: %w[Agree Disagree], closing_at: 2.days.from_now,
+        poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 2.days.from_now,
         hide_results: "off"
       },
       actor: admin

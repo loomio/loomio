@@ -67,6 +67,7 @@ class GroupExporterTest < ActiveSupport::TestCase
       title: "Budget vote",
       poll_type: "proposal",
       group_id: @group.id,
+      opening_at: Time.current,
       closing_at: 2.days.from_now,
       weighted_voting: true,
       poll_option_names: %w[agree disagree]
@@ -77,6 +78,7 @@ class GroupExporterTest < ActiveSupport::TestCase
       title: "Hidden tally vote",
       poll_type: "proposal",
       group_id: @group.id,
+      opening_at: Time.current,
       closing_at: 2.days.from_now,
       hide_results: "until_closed",
       poll_option_names: %w[agree disagree]
@@ -87,6 +89,7 @@ class GroupExporterTest < ActiveSupport::TestCase
       title: "Secret ballot in progress",
       poll_type: "proposal",
       group_id: @group.id,
+      opening_at: Time.current,
       closing_at: 2.days.from_now,
       anonymous: true,
       poll_option_names: %w[agree disagree]
@@ -96,6 +99,7 @@ class GroupExporterTest < ActiveSupport::TestCase
       title: "Closed secret ballot",
       poll_type: "proposal",
       group_id: @group.id,
+      opening_at: Time.current,
       closing_at: 2.days.from_now,
       anonymous: true,
       poll_option_names: %w[agree disagree]

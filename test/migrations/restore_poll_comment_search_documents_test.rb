@@ -5,7 +5,7 @@ class RestorePollCommentSearchDocumentsTest < ActiveSupport::TestCase
   test 'restores open poll comments without indexing hidden vote reasons' do
     poll = PollService.create(params: {topic_id: topics(:discussion_topic).id,
       title: 'Restore comments', poll_type: 'proposal', hide_results: 'until_closed',
-      poll_option_names: ['Agree'], closing_at: 2.days.from_now}, actor: users(:admin))
+      poll_option_names: ['Agree'], opening_at: Time.current, closing_at: 2.days.from_now}, actor: users(:admin))
     stance = poll.stances.latest.find_by!(participant: users(:member_normal))
     stance.choice = 'Agree'
     stance.reason = 'Vote reason still hidden'

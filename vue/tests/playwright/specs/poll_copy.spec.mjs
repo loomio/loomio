@@ -1,5 +1,5 @@
 import { test, expect } from '../fixtures.mjs';
-import { issuePrefilledVoters } from '../helpers/polls.mjs';
+import { issuePrefilledVoters, openManageVoters } from '../helpers/polls.mjs';
 
 const openingAt = page => page.locator('.poll-common-opening-at-field');
 const scheduledNotice = page => page.locator('.poll-common-action-panel__scheduled');
@@ -34,6 +34,11 @@ for (const [state, scenario] of [
 test('opening a scheduled proposal immediately from Open & close', async ({ page }) => {
   await page.goto('/dev/polls/test_scheduled_poll');
   await expect(scheduledNotice(page)).toBeVisible();
+  const voters = await openManageVoters(page);
+  await expect(voters.locator('.recipients-autocomplete .chip--select-multi')).toBeVisible();
+  await voters.locator('.poll-members-form__submit').click();
+  await expect(voters.locator('.poll-members-form__list .v-list-item').first()).toBeVisible();
+  await voters.locator('.dismiss-modal-button').click();
   await page.locator('.poll-common-action-panel__schedule').click();
   const schedule = page.locator('.poll-schedule-modal');
   await expect(schedule).toBeVisible();

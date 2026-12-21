@@ -8,7 +8,7 @@ class RemoveHiddenVoteSearchDocumentsTest < ActiveSupport::TestCase
     topic = topics(:discussion_topic)
     poll = PollService.create(
       params: {topic_id: topic.id, title: 'Search migration', poll_type: 'proposal',
-               poll_option_names: ['Agree', 'Disagree'], closing_at: 2.days.from_now, hide_results: 'off'},
+               poll_option_names: ['Agree', 'Disagree'], opening_at: Time.current, closing_at: 2.days.from_now, hide_results: 'off'},
       actor: admin
     )
     stance = poll.stances.latest.find_by!(participant: user)
