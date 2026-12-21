@@ -167,6 +167,7 @@ zh_TW:
     cannot_remove_last_admin: 群組必須至少保留一位管理員
     add_to_subgroup_invalid_group: 所選成員必須屬於上層群組
     add_to_subgroup_pending_member: 待確認的邀請在接受前無法加入子群組
+    voting_closed: 此投票已結束
   group:
     error:
       handle_must_begin_with_parent_handle: 必須以 %{parent_handle} 開始。

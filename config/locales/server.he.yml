@@ -164,6 +164,7 @@ he:
     cannot_remove_last_admin: בקבוצה חייב להישאר לפחות מנהל אחד
     add_to_subgroup_invalid_group: החברים שנבחרו חייבים להשתייך לקבוצת האם
     add_to_subgroup_pending_member: לא ניתן להוסיף הזמנות ממתינות לתת־קבוצה לפני אישורן
+    voting_closed: ההצבעה בסקר זה נסגרה
   group:
     error:
       handle_must_begin_with_parent_handle: חייב להתחיל ב-%{parent_handle}-

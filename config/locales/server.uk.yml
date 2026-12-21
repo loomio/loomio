@@ -164,6 +164,7 @@ uk:
     cannot_remove_last_admin: У групі має залишатися щонайменше один адміністратор
     add_to_subgroup_invalid_group: Вибрані учасники мають належати до батьківської групи
     add_to_subgroup_pending_member: Запрошення в очікуванні не можна додати до підгрупи, доки їх не прийнято
+    voting_closed: Голосування в цьому опитуванні закрито
   group:
     error:
       handle_must_begin_with_parent_handle: Має починатись з %{parent_handle}-

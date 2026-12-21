@@ -164,6 +164,7 @@ hr:
     cannot_remove_last_admin: Grupa mora imati barem jednog admina
     add_to_subgroup_invalid_group: Odabrani članovi moraju pripadati matičnoj grupi
     add_to_subgroup_pending_member: Pozivnice na čekanju ne mogu se dodati u podgrupu prije nego što budu prihvaćene
+    voting_closed: Glasanje za ovu anketu je zatvoreno
   group:
     error:
       handle_must_begin_with_parent_handle: Mora započeti s %{parent_handle}-

@@ -3,21 +3,7 @@ module Ability::Poll
     super(user)
 
     can :vote_in, ::Poll do |poll|
-      user.is_logged_in? &&
-      user.deactivated_at.nil? &&
-      poll.active? &&
-      user.can?(:show, poll) &&
-      # Public visibility does not preserve a departed group member's vote.
-      (poll.group_id.nil? || poll.topic.members_include?(user)) &&
-      (
-        if poll.anonymous?
-          poll.anonymous_poll_voters.where(ballot_submitted: false).exists?(voter_id: user.id)
-        else
-          # Voting always updates an existing stance. Members of open polls get
-          # theirs when they join, which fixes their vote weight up front.
-          poll.voters_unmasked.exists?(user.id)
-        end
-      )
+      poll.active? && eligible_voter?(poll)
     end
 
     # Exports hold nothing the viewer cannot already see, so visitors to
@@ -106,6 +92,37 @@ module Ability::Poll
       !poll.anonymous? &&
       !poll.topic.locked_at &&
       can_manage_poll.call(poll)
+    end
+  end
+
+  # A form can outlive the voting period. Only explain the closure to someone
+  # who could otherwise submit this vote.
+  def unauthorized_message(action, subject)
+    if action == :vote_in && subject.is_a?(::Poll)
+      poll = subject
+    elsif action == :update && subject.is_a?(::Stance) && subject.participant_id == @user.id && subject.latest?
+      poll = subject.poll
+    end
+
+    return super unless poll && poll.kept? && poll.opened? && !poll.wip? && !poll.active?
+    return super if group_disabled_or_discarded?(poll.group) || !eligible_voter?(poll)
+
+    I18n.t('errors.voting_closed')
+  end
+
+  private
+
+  def eligible_voter?(poll)
+    return false unless @user.is_logged_in? && @user.deactivated_at.nil?
+    return false unless @user.can?(:show, poll)
+    # Public visibility does not preserve a departed group member's vote.
+    return false if poll.group_id && !poll.topic.members_include?(@user)
+
+    if poll.anonymous?
+      poll.anonymous_poll_voters.where(ballot_submitted: false).exists?(voter_id: @user.id)
+    else
+      # Members of open polls get a stance when they join, fixing their vote weight.
+      poll.voters_unmasked.exists?(@user.id)
     end
   end
 end

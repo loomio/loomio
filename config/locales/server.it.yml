@@ -168,6 +168,7 @@ it:
     cannot_remove_last_admin: Un gruppo deve avere almeno un amministratore
     add_to_subgroup_invalid_group: I membri selezionati devono appartenere al gruppo principale
     add_to_subgroup_pending_member: Gli inviti in sospeso non possono essere aggiunti a un sottogruppo prima di essere accettati
+    voting_closed: La votazione per questo sondaggio è chiusa
   group:
     error:
       handle_must_begin_with_parent_handle: Deve iniziare con%{parent_handle}-

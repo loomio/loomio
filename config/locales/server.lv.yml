@@ -469,6 +469,7 @@ lv:
     cannot_remove_last_admin: Grupā jāpaliek vismaz vienam administratoram
     add_to_subgroup_invalid_group: Izvēlētajiem dalībniekiem jāpieder pamatgrupai
     add_to_subgroup_pending_member: Neapstiprinātus ielūgumus nevar pievienot apakšgrupai, pirms tie ir pieņemti
+    voting_closed: Balsošana šajā aptaujā ir slēgta
   group:
     error:
       handle_must_begin_with_parent_handle: Jāsākas ar %{parent_handle}-

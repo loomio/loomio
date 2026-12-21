@@ -469,6 +469,7 @@ cs:
     cannot_remove_last_admin: Skupina musí mít alespoň jednoho správce
     add_to_subgroup_invalid_group: Vybraní členové musí patřit do nadřazené skupiny
     add_to_subgroup_pending_member: Čekající pozvánky nelze přidat do podskupiny před jejich přijetím
+    voting_closed: Hlasování v této anketě bylo uzavřeno
   group:
     error:
       handle_must_begin_with_parent_handle: Musí začínat na %{parent_handle}-
