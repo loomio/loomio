@@ -1963,6 +1963,7 @@ be:
     unread_count: "%{count} непрачытаных"
     active_polls: '1 адкрытае апытанне | Адкрытых апытанняў: %{count}'
     muted: Адключаны
+    only_you: Толькі вы
   dashboard_page:
     dashboard: Стужка
     polls_to_vote_on: Апытанні для галасавання

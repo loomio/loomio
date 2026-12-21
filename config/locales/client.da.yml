@@ -1866,6 +1866,7 @@ da:
     items_count: "%{count} varer"
     active_polls: 1 åben afstemning | %{count} åbne afstemninger
     muted: Lydløs
+    only_you: Kun dig
   dashboard_page:
     polls_to_vote_on: Afstemninger at stemme på
     no_polls_to_vote_on: Der er ingen meningsmålinger, du behøver at stemme på

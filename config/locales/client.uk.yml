@@ -1873,6 +1873,7 @@ uk:
     items_count: "%{count} елементів"
     active_polls: 1 відкрите опитування | %{count} відкритих опитувань
     muted: Вимкнено
+    only_you: Лише ви
   dashboard_page:
     polls_to_vote_on: Опитування для голосування
     no_polls_to_vote_on: Немає опитувань, за які вам потрібно проголосувати

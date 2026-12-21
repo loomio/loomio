@@ -2240,6 +2240,7 @@ en:
     unread_count: "%{count} unread"
     active_polls: "1 open poll | %{count} open polls"
     muted: Muted
+    only_you: Only you
   dashboard_page:
     dashboard: Dashboard
     polls_to_vote_on: Polls to vote on

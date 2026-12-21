@@ -47,6 +47,8 @@ export default class TopicModel extends BaseModel {
       recipientEmails: [],
       tags: [],
       recentParticipantIds: [],
+      directMemberIds: [],
+      directMembersCount: 0,
       hasTaggedReplies: false,
       selectedTopicItemIds: [],
       discardedAt: null,
@@ -86,6 +88,32 @@ export default class TopicModel extends BaseModel {
     return (this.recentParticipantIds || [])
       .map(id => Records.users.find(id))
       .filter(Boolean);
+  }
+
+  isDirect() {
+    return !this.groupId;
+  }
+
+  directMembers() {
+    return (this.directMemberIds || [])
+      .map(id => Records.users.find(id))
+      .filter(Boolean);
+  }
+
+  otherDirectMembers() {
+    const currentUserId = Session.userId;
+    return this.directMembers().filter(user => user.id !== currentUserId);
+  }
+
+  otherDirectMembersCount() {
+    const others = this.otherDirectMembers();
+    if (!this.directMembersCount) { return others.length; }
+    const currentUserId = Session.userId;
+    const selfIncluded = Boolean(currentUserId) && (
+      this.readerGuest ||
+      (this.directMemberIds || []).includes(currentUserId)
+    );
+    return Math.max(others.length, this.directMembersCount - (selfIncluded ? 1 : 0));
   }
 
   hasUnreadActivity() {

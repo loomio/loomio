@@ -1856,6 +1856,7 @@ ro:
     items_count: "%{count} articole"
     active_polls: 1 sondaj deschis | %{count} sondaje deschise
     muted: Silențios
+    only_you: Doar tu
   dashboard_page:
     polls_to_vote_on: Sondaje de votat
     no_polls_to_vote_on: Nu există sondaje la care trebuie să votați

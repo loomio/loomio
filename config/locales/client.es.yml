@@ -1879,6 +1879,7 @@ es:
     items_count: "%{count} artículos"
     active_polls: 1 encuesta abierta | %{count} encuestas abiertas
     muted: Silenciado
+    only_you: Solo tú
   dashboard_page:
     polls_to_vote_on: Sondeos para votar
     no_polls_to_vote_on: No hay encuestas en las que deba votar

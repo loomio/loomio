@@ -1856,6 +1856,7 @@ el:
     items_count: "%{count} στοιχεία"
     active_polls: 1 ανοιχτή δημοσκόπηση | %{count} ανοιχτές δημοσκοπήσεις
     muted: Σε σίγαση
+    only_you: Μόνο εσείς
   dashboard_page:
     polls_to_vote_on: Δημοσκοπήσεις για ψηφοφορία
     no_polls_to_vote_on: Δεν υπάρχουν δημοσκοπήσεις για τις οποίες χρειάζεται να ψηφίσετε

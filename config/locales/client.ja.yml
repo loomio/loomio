@@ -1855,6 +1855,7 @@ ja:
     items_count: "%{count}個のアイテム"
     active_polls: 進行中のアンケート 1 件 | 進行中のアンケート %{count} 件
     muted: ミュート中
+    only_you: 自分のみ
   dashboard_page:
     polls_to_vote_on: 投票するアンケート
     no_polls_to_vote_on: 投票する必要のあるアンケートはありません

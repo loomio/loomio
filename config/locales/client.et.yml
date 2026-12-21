@@ -2210,6 +2210,7 @@ et:
     unread_count: "%{count} lugemata"
     active_polls: 1 avatud hääletus | %{count} avatud hääletust
     muted: Vaigistatud
+    only_you: Ainult sina
   dashboard_page:
     dashboard: Töölaud
     polls_to_vote_on: Hääletused, kus hääletada

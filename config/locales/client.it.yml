@@ -1882,6 +1882,7 @@ it:
     items_count: "%{count} elementi"
     active_polls: 1 sondaggio aperto | %{count} sondaggi aperti
     muted: Silenziata
+    only_you: Solo tu
   dashboard_page:
     polls_to_vote_on: Sondaggi da votare
     no_polls_to_vote_on: Non ci sono sondaggi su cui devi votare

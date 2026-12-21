@@ -1870,6 +1870,7 @@ pl:
     items_count: "%{count} elementów"
     active_polls: 1 otwarta ankieta | %{count} otwartych ankiet
     muted: Wyciszony
+    only_you: Tylko ty
   dashboard_page:
     polls_to_vote_on: Ankiety do głosowania
     no_polls_to_vote_on: Nie ma ankiet, w których musisz głosować

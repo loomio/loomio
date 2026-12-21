@@ -1868,6 +1868,7 @@ he:
     items_count: "%{count} פריטים"
     active_polls: סקר פתוח אחד | %{count} סקרים פתוחים
     muted: מושתק
+    only_you: רק את/ה
   dashboard_page:
     polls_to_vote_on: סקרים להצביע עליהם
     no_polls_to_vote_on: אין סקרים שאתה צריך להצביע עליהם

@@ -1870,6 +1870,7 @@ nl_NL:
     items_count: "%{count} items"
     active_polls: 1 open peiling | %{count} open peilingen
     muted: Gedempt
+    only_you: Alleen jij
   dashboard_page:
     polls_to_vote_on: Polls om op te stemmen
     no_polls_to_vote_on: Er zijn geen polls waar je op moet stemmen

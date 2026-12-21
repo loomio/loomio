@@ -2210,6 +2210,7 @@ nb:
     unread_count: "%{count} uleste"
     active_polls: 1 åpen avstemning | %{count} åpne avstemninger
     muted: Dempet
+    only_you: Bare deg
   dashboard_page:
     dashboard: Oversikt
     polls_to_vote_on: Avstemninger å stemme i

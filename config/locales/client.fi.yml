@@ -1856,6 +1856,7 @@ fi:
     items_count: "%{count} kohdetta"
     active_polls: 1 avoin kysely | %{count} avointa kyselyä
     muted: Mykistetty
+    only_you: Vain sinä
   dashboard_page:
     polls_to_vote_on: Äänestykset, joista äänestää
     no_polls_to_vote_on: Ei ole kyselyjä, joista sinun pitäisi äänestää
