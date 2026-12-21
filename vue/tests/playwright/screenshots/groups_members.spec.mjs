@@ -124,8 +124,8 @@ test('invited_people_only', async ({ page, manual: screenshot }) => {
   const audience = page.locator('.poll-template-form__voter-audience');
   await expect(audience).toBeVisible();
   await audience.locator('.v-field').click();
-  await page.locator('.v-overlay--active .v-list-item', { hasText: /^Delegates$/ }).click();
-  await expect(audience).toContainText('Delegates');
+  await page.locator('.v-overlay--active .v-list-item').nth(1).click();
+  await expectLabel(audience, 'Delegates');
   await screenshot.captureRegion(
     'groups/delegated_voters/poll_invited_people_only',
     ['.poll-template-form-fields__duration', '.poll-template-form__voter-audience', '.poll-settings-anonymous'],
