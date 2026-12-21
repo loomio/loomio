@@ -24,29 +24,69 @@ y = [0, (Float(options.fetch('y')) - padding) * scale_y].max
 width = [(Float(options.fetch('width')) + (padding * 2)) * scale_x, image.width - x].min
 height = [(Float(options.fetch('height')) + (padding * 2)) * scale_y, image.height - y].min
 
-radius = Float(options.fetch('radius', 8)) * ((scale_x + scale_y) / 2)
-opacity = Float(options.fetch('opacity', 0.4)).clamp(0, 0.9)
-outline = options.fetch('outline', '#ffffff')
-outline_width = Float(options.fetch('outlineWidth', 0)) * ((scale_x + scale_y) / 2)
+scale = (scale_x + scale_y) / 2.0
+radius = Float(options.fetch('radius', 8)) * scale
+dark = options['theme'] == 'dark'
+opacity = Float(dark ? options.fetch('darkOpacity', 0.35) : options.fetch('opacity', 0.4)).clamp(0, 0.9)
+feather = Float(dark ? options.fetch('darkFeather', 10) : options.fetch('feather', 0)).clamp(0, 64) * scale
+lamp_opacity = Float(dark ? options.fetch('darkLampOpacity', 0.08) : options.fetch('lampOpacity', 0)).clamp(0, 0.5)
+outline = dark ? options.fetch('darkOutline', '#ffffff') : options.fetch('outline', '#ffffff')
+outline_opacity = Float(dark ? options.fetch('darkOutlineOpacity', 0.45) : options.fetch('outlineOpacity', 1.0)).clamp(0, 1.0)
+outline_width = Float(dark ? options.fetch('darkOutlineWidth', 0) : options.fetch('outlineWidth', 0)) * scale
 
 abort "Invalid spotlight outline: #{outline}" unless outline.match?(/\A#[0-9a-f]{3,8}\z/i)
 
-outline_svg = if outline_width.positive?
+feather_filter_svg = if feather.positive?
   <<~SVG
-    <rect x="#{x}" y="#{y}" width="#{width}" height="#{height}" rx="#{radius}"
-          fill="none" stroke="#{outline}" stroke-width="#{outline_width}"/>
+    <filter id="spotlight-feather" filterUnits="userSpaceOnUse" x="0" y="0" width="#{image.width}" height="#{image.height}">
+      <feGaussianBlur stdDeviation="#{feather}"/>
+    </filter>
+  SVG
+end
+feather_attr = feather.positive? ? ' filter="url(#spotlight-feather)"' : ''
+
+lamp_defs_svg, lamp_svg = if lamp_opacity.positive?
+  cx = x + (width / 2.0)
+  cy = y + (height / 2.0)
+  lamp_radius = [width * 0.72, height * 1.4].max
+  [
+    <<~SVG,
+      <radialGradient id="spotlight-lamp" gradientUnits="userSpaceOnUse" cx="#{cx}" cy="#{cy}" r="#{lamp_radius}">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="#{lamp_opacity}"/>
+        <stop offset="65%" stop-color="#ffffff" stop-opacity="#{lamp_opacity * 0.35}"/>
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+    SVG
+    %(<rect x="#{x}" y="#{y}" width="#{width}" height="#{height}" rx="#{radius}" fill="url(#spotlight-lamp)"#{feather_attr}/>)
+  ]
+else
+  ['', '']
+end
+
+outline_svg = if outline_width.positive?
+  half_stroke = outline_width / 2.0
+  stroke_x = [x, half_stroke].max
+  stroke_y = [y, half_stroke].max
+  stroke_width = [width - (stroke_x - x), image.width - stroke_x - half_stroke].min
+  stroke_height = [height - (stroke_y - y), image.height - stroke_y - half_stroke].min
+  <<~SVG
+    <rect x="#{stroke_x}" y="#{stroke_y}" width="#{stroke_width}" height="#{stroke_height}" rx="#{radius}"
+          fill="none" stroke="#{outline}" stroke-opacity="#{outline_opacity}" stroke-width="#{outline_width}"/>
   SVG
 end
 
 svg = <<~SVG
   <svg xmlns="http://www.w3.org/2000/svg" width="#{image.width}" height="#{image.height}">
     <defs>
+      #{feather_filter_svg}
       <mask id="spotlight-mask">
         <rect width="100%" height="100%" fill="white"/>
-        <rect x="#{x}" y="#{y}" width="#{width}" height="#{height}" rx="#{radius}" fill="black"/>
+        <rect x="#{x}" y="#{y}" width="#{width}" height="#{height}" rx="#{radius}" fill="black"#{feather_attr}/>
       </mask>
+      #{lamp_defs_svg}
     </defs>
     <rect width="100%" height="100%" fill="black" fill-opacity="#{opacity}" mask="url(#spotlight-mask)"/>
+    #{lamp_svg}
     #{outline_svg}
   </svg>
 SVG

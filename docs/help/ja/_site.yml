@@ -11,6 +11,10 @@ previous: 前へ
 next: 次へ
 image_alt: Loomio のヘルプとドキュメント
 languages: 言語
+theme: テーマ
+theme_light: ライト
+theme_dark: ダーク
+theme_system: OS
 copy: コピー
 copy_label: コードをクリップボードにコピー
 copied: コピーしました

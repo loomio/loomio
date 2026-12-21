@@ -10,26 +10,94 @@ const strings = {
   ...document.documentElement.dataset
 };
 const sidebarScrim = document.querySelector(".sidebar-scrim");
+const THEME_STORAGE_KEY = "loomio-theme";
+const VALID_THEMES = ["light", "dark", "system"];
+const colorSchemeMedia = window.matchMedia?.("(prefers-color-scheme: dark)");
 
-// English stays in the built HTML. Translated images can be filled later in
-// the existing client asset volume, without rebuilding or redeploying docs.
-document.querySelectorAll("img[data-screenshot-sources]").forEach((image) => {
-  const sources = [...new Set(JSON.parse(image.dataset.screenshotSources)
-    .map(source => new URL(source, window.location.href).href))];
-  let index = 0;
-  function loadNext() {
-    if (index === sources.length) {
-      image.removeEventListener("error", loadNext);
-      return;
+function resolveTheme(preference) {
+  if (preference === "dark" || preference === "light") return preference;
+  return colorSchemeMedia?.matches ? "dark" : "light";
+}
+
+function currentThemePreference() {
+  const pref = document.documentElement.dataset.themePreference;
+  return VALID_THEMES.includes(pref) ? pref : "system";
+}
+
+function loadScreenshotsForTheme(theme) {
+  // English stays in the built HTML. Translated and dark images can be filled
+  // later in the existing client asset volume, without rebuilding or redeploying docs.
+  document.querySelectorAll("img[data-screenshot-sources], img[data-screenshot-dark-sources]").forEach((image) => {
+    if (image._screenshotErrorHandler) {
+      image.removeEventListener("error", image._screenshotErrorHandler);
+      image._screenshotErrorHandler = null;
     }
-    const source = sources[index++];
-    // Changing src alone leaves the browser using the previous 2x srcset.
-    image.srcset = `${source} 2x`;
-    image.src = source;
+
+    const raw = (theme === "dark" && image.dataset.screenshotDarkSources) || image.dataset.screenshotSources;
+    if (!raw) return;
+
+    const sources = [...new Set(JSON.parse(raw)
+      .map(source => new URL(source, window.location.href).href))];
+    if (!sources.length) return;
+
+    // Skip reassigning if the highest-priority source is already loaded.
+    if (image.src === sources[0] && image.srcset === `${sources[0]} 2x`) return;
+
+    let index = 0;
+    function loadNext() {
+      if (index === sources.length) {
+        image.removeEventListener("error", loadNext);
+        image._screenshotErrorHandler = null;
+        return;
+      }
+      const source = sources[index++];
+      // Changing src alone leaves the browser using the previous 2x srcset.
+      image.srcset = `${source} 2x`;
+      image.src = source;
+    }
+    image._screenshotErrorHandler = loadNext;
+    image.addEventListener("error", loadNext);
+    loadNext();
+  });
+}
+
+function applyThemePreference(preference, { persist = false } = {}) {
+  const pref = VALID_THEMES.includes(preference) ? preference : "system";
+  const resolved = resolveTheme(pref);
+  document.documentElement.dataset.themePreference = pref;
+  document.documentElement.dataset.theme = resolved;
+
+  if (persist) {
+    try {
+      window.localStorage?.setItem(THEME_STORAGE_KEY, pref);
+    } catch (_) {}
   }
-  image.addEventListener("error", loadNext);
-  loadNext();
+
+  document.querySelectorAll("[data-theme-toggle] [data-theme-option]").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.themeOption === pref));
+  });
+
+  loadScreenshotsForTheme(resolved);
+}
+
+document.querySelectorAll("[data-theme-toggle] [data-theme-option]").forEach((button) => {
+  button.addEventListener("click", () => {
+    applyThemePreference(button.dataset.themeOption, { persist: true });
+  });
 });
+
+colorSchemeMedia?.addEventListener?.("change", () => {
+  if (currentThemePreference() === "system") {
+    applyThemePreference("system");
+  }
+});
+
+window.addEventListener?.("storage", (event) => {
+  if (event.key !== THEME_STORAGE_KEY) return;
+  applyThemePreference(VALID_THEMES.includes(event.newValue) ? event.newValue : "system");
+});
+
+applyThemePreference(currentThemePreference());
 
 function setNavigationOpen(open) {
   document.body.classList.toggle("navigation-open", open);

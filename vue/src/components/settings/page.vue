@@ -11,7 +11,7 @@ import Flash from '@/shared/services/flash';
 import UserService from '@/shared/services/user_service';
 import AuthService from '@/shared/services/auth_service';
 import NativeBridge from '@/shared/services/native_bridge.mjs';
-import { normalizeThemePreference, resolveThemeName } from '@/shared/helpers/theme.mjs';
+import { normalizeThemePreference, resolveThemeName, syncThemePreference } from '@/shared/helpers/theme.mjs';
 
 const { t } = useI18n();
 const theme = useTheme();
@@ -39,6 +39,7 @@ const themeIcon = computed(() => {
 function setTheme(value) {
   if (!value) return;
   themePreference.value = value;
+  syncThemePreference(value);
   const prefersDark = Boolean(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
   theme.change(resolveThemeName(value, AppConfig.theme, prefersDark));
   Records.users.saveExperience('theme', value);

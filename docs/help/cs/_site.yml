@@ -11,6 +11,10 @@ previous: Předchozí
 next: Další
 image_alt: Nápověda a dokumentace k Loomiu
 languages: Jazyky
+theme: Motiv
+theme_light: Světlý
+theme_dark: Tmavý
+theme_system: Systém
 copy: Kopírovat
 copy_label: Zkopírovat kód do schránky
 copied: Zkopírováno

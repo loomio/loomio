@@ -11,6 +11,10 @@ previous: Iepriekšējā
 next: Nākamā
 image_alt: Loomio palīdzība un dokumentācija
 languages: Valodas
+theme: Motīvs
+theme_light: Gaišs
+theme_dark: Tumšs
+theme_system: Sistēma
 copy: Kopēt
 copy_label: Kopēt kodu starpliktuvē
 copied: Nokopēts

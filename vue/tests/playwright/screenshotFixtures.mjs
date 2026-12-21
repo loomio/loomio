@@ -5,6 +5,7 @@ import { manualScreenshot } from './helpers/manualScreenshot.mjs';
 
 const require = createRequire(import.meta.url);
 const appLocale = process.env.DOCS_SCREENSHOT_APP_LOCALE;
+const screenshotTheme = process.env.DOCS_SCREENSHOT_THEME;
 const labels = process.env.DOCS_SCREENSHOT_LABELS ? require(process.env.DOCS_SCREENSHOT_LABELS) : null;
 const catalog = Boolean(globalThis.__manualScreenshotCatalog);
 
@@ -37,12 +38,13 @@ const catalogTest = catalog && Object.assign((title, run) => globalThis.__manual
 
 export const test = catalogTest || e2eTest.extend({
   page: async ({ page }, use) => {
-    // Translated runs load each dev scenario in the screenshot locale, so
-    // signed-out and server-rendered pages use it too.
-    if (appLocale) {
+    // Translated and dark-mode runs load each dev scenario with the active
+    // screenshot locale and theme so signed-out and server-rendered pages match.
+    if (appLocale || screenshotTheme) {
       await page.route('**/dev/**', route => {
         const url = new URL(route.request().url());
-        url.searchParams.set('locale', appLocale);
+        if (appLocale) url.searchParams.set('locale', appLocale);
+        if (screenshotTheme) url.searchParams.set('theme', screenshotTheme);
         return route.continue({ url: url.toString() });
       });
     }

@@ -11,6 +11,10 @@ previous: הקודם
 next: הבא
 image_alt: עזרה ותיעוד של Loomio
 languages: שפות
+theme: ערכת נושא
+theme_light: בהיר
+theme_dark: כהה
+theme_system: מערכת
 copy: העתקה
 copy_label: העתקת קוד ללוח הכתיבה
 copied: הועתק

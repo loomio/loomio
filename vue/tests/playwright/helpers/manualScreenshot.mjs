@@ -157,7 +157,8 @@ export function manualScreenshot(page, { outputDir } = {}) {
     if (!geometry) {
       return;
     }
-    runRuby(spotlightScript, [outputPath, JSON.stringify({ ...geometry.rect, ...geometry.options })], 'Could not apply screenshot spotlight');
+    const theme = process.env.DOCS_SCREENSHOT_THEME === 'dark' ? 'dark' : 'light';
+    runRuby(spotlightScript, [outputPath, JSON.stringify({ ...geometry.rect, ...geometry.options, theme })], 'Could not apply screenshot spotlight');
   }
 
   function applyCrop(outputPath, geometry, padding) {

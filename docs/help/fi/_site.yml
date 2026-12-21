@@ -11,6 +11,10 @@ previous: Edellinen
 next: Seuraava
 image_alt: Loomion ohjeet ja dokumentaatio
 languages: Kielet
+theme: Teema
+theme_light: Vaalea
+theme_dark: Tumma
+theme_system: OS
 copy: Kopioi
 copy_label: Kopioi koodi leikepöydälle
 copied: Kopioitu

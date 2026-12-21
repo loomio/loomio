@@ -11,6 +11,10 @@ previous: 이전
 next: 다음
 image_alt: Loomio 도움말 및 문서
 languages: 언어
+theme: 테마
+theme_light: 라이트
+theme_dark: 다크
+theme_system: OS
 copy: 복사
 copy_label: 클립보드에 코드 복사
 copied: 복사됨

@@ -11,6 +11,10 @@ previous: Eelmine
 next: Järgmine
 image_alt: Loomio abi ja dokumentatsioon
 languages: Keeled
+theme: Teema
+theme_light: Hele
+theme_dark: Tume
+theme_system: Süsteem
 copy: Kopeeri
 copy_label: Kopeeri kood lõikelauale
 copied: Kopeeritud

@@ -1339,6 +1339,11 @@ module Dev::Scenarios::AllHandsSailing
     params[:locale].presence || ENV["DOCS_SCREENSHOT_APP_LOCALE"].presence || "en"
   end
 
+  def manual_theme
+    theme = params[:theme].presence || (Rails.env.test? ? ENV["DOCS_SCREENSHOT_THEME"].presence : nil)
+    %w[light dark].include?(theme) ? theme : "light"
+  end
+
   def manual_content
     @manual_content ||= Docs::ScreenshotContent.load(manual_locale)
   end
@@ -1509,7 +1514,7 @@ module Dev::Scenarios::AllHandsSailing
       selected_locale: manual_app_locale,
       email_verified: true,
       legal_accepted: true,
-      experiences: { changePicture: true, hideOnboarding: true, theme: "light" }
+      experiences: { changePicture: true, hideOnboarding: true, theme: manual_theme }
     )
     if avatar.present?
       path = Rails.root.join(avatar)

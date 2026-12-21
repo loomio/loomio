@@ -626,26 +626,55 @@ module Docs
 
     # Keep English src/srcset usable without JavaScript and verifiable during
     # Docker builds. At runtime try the persistent local cache, then loomio.com.
-    # Only images with an approved capture recipe participate in this lookup.
+    # Dark mode falls back within the active language before falling back to
+    # English. Only images with an approved capture recipe participate.
     def mark_localized_screenshots(fragment, page)
-      return if page.locale == "en"
-
       fragment.css("img[src]").each do |image|
         source, = split_url(image["src"])
-        prefixes = ["#{BASE_PATH}/en/", "#{BASE_PATH}/#{page.locale}/"]
-        prefix = prefixes.find { |candidate| source.start_with?(candidate) }
-        next unless prefix
-        logical_path = source.delete_prefix(prefix)
-        next unless Screenshots.images.key?(logical_path)
+        logical_path = screenshot_logical_path(source, page)
+        next unless logical_path && Screenshots.images.key?(logical_path)
 
-        local = "#{Screenshots::URL_ROOT}/#{page.locale}/#{logical_path}"
-        hosted = "#{Screenshots::HOSTED_ROOT}/#{page.locale}/#{logical_path}"
-        english = "#{BASE_PATH}/en/#{logical_path}"
-        candidates = [local, hosted, english]
-        candidates.unshift(image["src"]) if prefix == "#{BASE_PATH}/#{page.locale}/"
-        image["data-screenshot-sources"] = JSON.generate(candidates.uniq)
+        english = page.locale == "en" ? image["src"] : "#{BASE_PATH}/en/#{logical_path}"
+        local_en_dark = "#{Screenshots::URL_ROOT}/en/dark/#{logical_path}"
+        hosted_en_dark = "#{Screenshots::HOSTED_ROOT}/en/dark/#{logical_path}"
+
+        if page.locale == "en"
+          light_candidates = [english]
+          dark_candidates = [local_en_dark, hosted_en_dark, english]
+        else
+          supplied = source.start_with?("#{BASE_PATH}/#{page.locale}/") ? image["src"] : nil
+          local_light = "#{Screenshots::URL_ROOT}/#{page.locale}/#{logical_path}"
+          hosted_light = "#{Screenshots::HOSTED_ROOT}/#{page.locale}/#{logical_path}"
+          local_dark = "#{Screenshots::URL_ROOT}/#{page.locale}/dark/#{logical_path}"
+          hosted_dark = "#{Screenshots::HOSTED_ROOT}/#{page.locale}/dark/#{logical_path}"
+
+          light_candidates = [supplied, local_light, hosted_light, english].compact.uniq
+          dark_candidates = [
+            local_dark,
+            hosted_dark,
+            supplied,
+            local_light,
+            hosted_light,
+            local_en_dark,
+            hosted_en_dark,
+            english
+          ].compact.uniq
+        end
+
+        image["data-screenshot-sources"] = JSON.generate(light_candidates)
+        image["data-screenshot-dark-sources"] = JSON.generate(dark_candidates)
         image["referrerpolicy"] = "no-referrer"
       end
+    end
+
+    def screenshot_logical_path(source, page)
+      prefixes = ["#{BASE_PATH}/en/", "#{BASE_PATH}/#{page.locale}/"].uniq
+      if (prefix = prefixes.find { |candidate| source.start_with?(candidate) })
+        return source.delete_prefix(prefix)
+      end
+      return unless relative_url?(source)
+
+      Pathname(page.source_path).dirname.join(source).cleanpath.to_s
     end
 
     def page_url_lookup(pages)

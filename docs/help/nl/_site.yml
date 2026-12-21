@@ -11,6 +11,10 @@ previous: Vorige
 next: Volgende
 image_alt: Hulp en documentatie voor Loomio
 languages: Talen
+theme: Thema
+theme_light: Licht
+theme_dark: Donker
+theme_system: Systeem
 copy: Kopiëren
 copy_label: Code naar klembord kopiëren
 copied: Gekopieerd

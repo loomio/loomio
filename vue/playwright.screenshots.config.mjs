@@ -11,7 +11,7 @@ export default defineConfig({
   use: {
     ...base.use,
     deviceScaleFactor: Number(process.env.SCREENSHOT_DEVICE_SCALE_FACTOR || 2),
-    colorScheme: 'light',
+    colorScheme: process.env.DOCS_SCREENSHOT_THEME === 'dark' ? 'dark' : 'light',
     trace: 'off',
   },
 });

@@ -11,6 +11,10 @@ previous: Forrige
 next: Næste
 image_alt: Hjælp og dokumentation til Loomio
 languages: Sprog
+theme: Tema
+theme_light: Lys
+theme_dark: Mørk
+theme_system: System
 copy: Kopiér
 copy_label: Kopiér kode til udklipsholder
 copied: Kopieret

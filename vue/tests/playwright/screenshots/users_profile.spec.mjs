@@ -20,7 +20,6 @@ test('user_profile', async ({ page, manual: screenshot }) => {
 // --- 5.2 Signing in ---
 
 test('sign_in_email', async ({ page, manual: screenshot }) => {
-  await page.emulateMedia({ colorScheme: 'light' });
   await page.goto('/dev/setup_manual_all_hands_signed_out');
   await expect(page.locator('.auth-form')).toBeVisible();
   await page.locator('.auth-email-form__email input').pressSequentially(content.base.people.jo.email);
@@ -38,7 +37,7 @@ test('save_bookmark', async ({ page, manual: screenshot }) => {
   await screenshot.captureRegion(
     'users/bookmarks/save_bookmark',
     ['.manual-bookmark-comment', '.v-overlay--active .v-list'],
-    { width: 1100, height: 1500, padding: 16, spotlight: spotlight('.v-overlay--active .action-dock__button--save_bookmark', 16, 16) }
+    { width: 1100, height: 1500, padding: 16, spotlight: spotlight('.v-overlay--active .action-dock__button--save_bookmark', 0, 8) }
   );
 });
 
@@ -56,7 +55,6 @@ test('bookmarks_page', async ({ page, manual: screenshot }) => {
 // --- 5.4 Notifications ---
 
 test('digest_email_example', async ({ page, manual: screenshot }) => {
-  await page.emulateMedia({ colorScheme: 'light' });
   await page.goto('/dev/setup_manual_all_hands_digest_email');
   await expectLabel(page.locator('main'), 'Notifications');
   await screenshot.captureElement('users/email_settings/digest_email_example', 'main', { width: 1100, height: 2600 });
@@ -96,7 +94,6 @@ test('thread_subscribe', async ({ page, manual: screenshot }) => {
 });
 
 test('proposal_invitation_email', async ({ page, manual: screenshot }) => {
-  await page.emulateMedia({ colorScheme: 'light' });
   await page.goto('/dev/setup_manual_all_hands_proposal_invitation_email');
   await expect(page.locator('main:not(:has(main))')).toContainText(content.base.polls.nationals_funding_vote.title);
   await screenshot.captureElement('users/email_settings/proposal_invitation_email', 'main:not(:has(main))', { width: 1100, height: 2600 });
@@ -116,7 +113,6 @@ test('push_notification_settings', async ({ page, manual: screenshot }) => {
 // --- 5.6 Merge accounts ---
 
 test('merge_accounts_email', async ({ page, manual: screenshot }) => {
-  await page.emulateMedia({ colorScheme: 'light' });
   await page.goto('/dev/setup_manual_all_hands_merge_accounts?view=email');
   await expect(page.locator('.email-button')).toBeVisible();
   await screenshot.captureRegion(
@@ -127,7 +123,6 @@ test('merge_accounts_email', async ({ page, manual: screenshot }) => {
 });
 
 test('merge_accounts_confirm', async ({ page, manual: screenshot }) => {
-  await page.emulateMedia({ colorScheme: 'light' });
   await page.goto('/dev/setup_manual_all_hands_merge_accounts?view=email');
   await page.locator('.email-button').click();
   await expect(page.locator('main.sistema')).toBeVisible();

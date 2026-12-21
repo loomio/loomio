@@ -11,6 +11,10 @@ previous: Előző
 next: Következő
 image_alt: Loomio súgó és dokumentáció
 languages: Nyelvek
+theme: Téma
+theme_light: Világos
+theme_dark: Sötét
+theme_system: Rendszer
 copy: Másolás
 copy_label: Kód másolása a vágólapra
 copied: Másolva

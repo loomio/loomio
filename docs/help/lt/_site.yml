@@ -11,6 +11,10 @@ previous: Ankstesnis
 next: Kitas
 image_alt: Loomio pagalba ir dokumentacija
 languages: Kalbos
+theme: Tema
+theme_light: Šviesi
+theme_dark: Tamsi
+theme_system: Sistema
 copy: Kopijuoti
 copy_label: Kopijuoti kodą į iškarpinę
 copied: Nukopijuota

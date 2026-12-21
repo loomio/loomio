@@ -2539,7 +2539,7 @@ module Dev::Scenarios::OatmilkCooperative
       detected_locale: Rails.env.test? ? ENV.fetch('DOCS_SCREENSHOT_APP_LOCALE', 'en') : 'en',
       email_verified: true,
       legal_accepted: true,
-      experiences: {changePicture: true, hideOnboarding: true, theme: 'light'}
+      experiences: {changePicture: true, hideOnboarding: true, theme: params[:theme].presence || (Rails.env.test? ? ENV['DOCS_SCREENSHOT_THEME'].presence : nil) || 'light'}
     )
 
     if avatar_filename

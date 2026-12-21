@@ -11,6 +11,10 @@ previous: Назад
 next: Далей
 image_alt: Даведка і дакументацыя Loomio
 languages: Мовы
+theme: Тэма
+theme_light: Светлая
+theme_dark: Цёмная
+theme_system: АС
 copy: Капіраваць
 copy_label: Скапіраваць код у буфер абмену
 copied: Скапіравана

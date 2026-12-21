@@ -20,6 +20,10 @@ class DocsTemplate < Phlex::HTML
     "next" => "Next",
     "image_alt" => "Loomio help and documentation",
     "languages" => "Languages",
+    "theme" => "Theme",
+    "theme_light" => "Light",
+    "theme_dark" => "Dark",
+    "theme_system" => "OS",
     "copy" => "Copy",
     "copy_label" => "Copy code to clipboard",
     "copied" => "Copied",
@@ -133,6 +137,7 @@ class DocsTemplate < Phlex::HTML
     end
     link(rel: "alternate", hreflang: "x-default", href: @alternates.first.last.canonical_url) if @alternates.any?
     link(rel: "icon", type: "image/svg+xml", href: Docs.site_path("/brand/favicon-yellow-on-transparent.svg"))
+    render_theme_init_script
     link(rel: "stylesheet", href: "/roboto.css")
     link(rel: "stylesheet", href: Docs.site_path("/pagefind/pagefind-component-ui.css"))
     link(rel: "stylesheet", href: Docs.site_path("/docs.css"))
@@ -166,6 +171,7 @@ class DocsTemplate < Phlex::HTML
       end
     end
 
+    render_theme_switch
     render_language_select
   end
 
@@ -246,6 +252,55 @@ class DocsTemplate < Phlex::HTML
   end
   def home_page_url
     @localize.call(@sections.flat_map(&:nodes).first.page).url
+  end
+
+  # Resolve the initial theme synchronously before CSS paints to avoid a
+  # light-mode flash. Accepts ?theme= from cross-origin Loomio instances,
+  # falling back to shared localStorage and the browser's color-scheme.
+  def render_theme_init_script
+    script do
+      raw safe(<<~JS.strip)
+        (() => {
+          const key = "loomio-theme";
+          const valid = ["light", "dark", "system"];
+          const params = new URLSearchParams(location.search);
+          const param = params.get("theme");
+          let pref = valid.includes(param) ? param : null;
+          if (pref) {
+            try { localStorage.setItem(key, pref); } catch (_) {}
+            params.delete("theme");
+            const query = params.toString();
+            history.replaceState(null, "", location.pathname + (query ? "?" + query : "") + location.hash);
+          } else {
+            try {
+              const saved = localStorage.getItem(key);
+              if (valid.includes(saved)) pref = saved;
+            } catch (_) {}
+          }
+          pref = pref || "system";
+          const resolved = pref === "system"
+            ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+            : pref;
+          document.documentElement.dataset.themePreference = pref;
+          document.documentElement.dataset.theme = resolved;
+        })();
+      JS
+    end
+  end
+
+  def render_theme_switch
+    div(class: "theme-select") do
+      span(id: "theme-select-label", class: "sidebar-control-label") { plain t("theme") }
+      div(class: "theme-toggle", role: "group", aria_labelledby: "theme-select-label", data_theme_toggle: true) do
+        [
+          ["light", t("theme_light")],
+          ["dark", t("theme_dark")],
+          ["system", t("theme_system")]
+        ].each do |value, label|
+          button(type: "button", data_theme_option: value, aria_pressed: "false") { plain label }
+        end
+      end
+    end
   end
 
   # Readers normally arrive from the app in their own language, so switching

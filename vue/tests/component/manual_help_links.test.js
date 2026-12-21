@@ -20,6 +20,7 @@ import HelpLink from '@/components/common/help_link.vue';
 import HelpButton from '@/components/common/help_btn.vue';
 import SidebarHelp from '@/components/sidebar/help.vue';
 import { manualUrl } from '@/shared/helpers/manual_url';
+import { syncThemePreference } from '@/shared/helpers/theme.mjs';
 
 function mountHelp(component, locale, props = {}) {
   const i18n = createI18n({
@@ -56,12 +57,24 @@ describe('manual URLs', () => {
     expect(manualUrl('policy/privacy', 'fr')).toBe('https://www.loomio.com/docs/en/policy/privacy');
     expect(manualUrl('user_manual/changelog', 'fr')).toBe('https://www.loomio.com/docs/en/user_manual/changelog');
   });
+
+  it('appends explicit light or dark theme preference before section anchors', () => {
+    expect(manualUrl('en/guides/making_decisions/consent_process#reaction-round', 'fr', 'dark'))
+      .toBe('https://www.loomio.com/docs/fr/guides/making_decisions/consent_process?theme=dark#reaction-round');
+    expect(manualUrl('user_manual/groups/settings', 'en', 'light'))
+      .toBe('https://www.loomio.com/docs/en/user_manual/groups/settings?theme=light');
+    expect(manualUrl('user_manual/groups/settings', 'en', 'system'))
+      .toBe('https://www.loomio.com/docs/en/user_manual/groups/settings');
+  });
 });
 
 describe('help entry points', () => {
-  beforeEach(() => { config.userManual = {}; });
+  beforeEach(() => {
+    config.userManual = {};
+    syncThemePreference('system', {persist: false});
+  });
 
-  it.each([HelpLink, HelpButton])('updates its URL when the active app language changes', async component => {
+  it.each([HelpLink, HelpButton])('updates its URL when the active app language or theme changes', async component => {
     const {wrapper, i18n} = mountHelp(component, 'fr', {path: 'en/user_manual/groups/settings'});
     if (component === HelpButton) expect(wrapper.find('.help-link').text()).toBe('Help');
     expect(wrapper.find('.help-link').attributes('href'))
@@ -70,12 +83,17 @@ describe('help entry points', () => {
     await wrapper.vm.$nextTick();
     expect(wrapper.find('.help-link').attributes('href'))
       .toBe('https://www.loomio.com/docs/de/user_manual/groups/settings');
+    syncThemePreference('dark', {persist: false});
+    await wrapper.vm.$nextTick();
+    expect(wrapper.find('.help-link').attributes('href'))
+      .toBe('https://www.loomio.com/docs/de/user_manual/groups/settings?theme=dark');
   });
 
-  it('opens the translated manual from the sidebar and retains the source host', () => {
+  it('opens the translated manual from the sidebar and retains the source host and theme', () => {
+    syncThemePreference('dark', {persist: false});
     const {wrapper} = mountHelp(SidebarHelp, 'he');
     expect(wrapper.find('[href]').attributes('href'))
-      .toBe('https://www.loomio.com/docs/he/user_manual/overview?utm_source=private.example.org');
+      .toBe('https://www.loomio.com/docs/he/user_manual/overview?theme=dark&utm_source=private.example.org');
   });
 
   it('preserves a host-specific manual URL', () => {

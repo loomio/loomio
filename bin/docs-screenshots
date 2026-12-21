@@ -7,10 +7,11 @@ require_relative "../docs/help/localization"
 require_relative "../docs/help/screenshots"
 require_relative "../docs/help/screenshot_content"
 
-options = {output: Docs::Screenshots::ROOT.join("public/docs-screenshots"), refresh: false, status: false, publish: false}
+options = {output: Docs::Screenshots::ROOT.join("public/docs-screenshots"), refresh: false, status: false, publish: false, theme: "light"}
 parser = OptionParser.new do |args|
   args.banner = "Usage: bin/docs-screenshots <locale,...|all> [image-or-directory...] [options]"
   args.on("--output DIRECTORY", "Cache directory (default: public/docs-screenshots)") { |value| options[:output] = value }
+  args.on("--theme THEME", "Theme to capture: light, dark, or all (default: light)") { |value| options[:theme] = value }
   args.on("--status", "Report missing/present images without generating") { options[:status] = true }
   args.on("--refresh", "Regenerate every selected image at its existing path") { options[:refresh] = true }
   args.on("--publish", "Upload selected captures via rsync using DOCS_SCREENSHOTS_RSYNC_TARGET") { options[:publish] = true }
@@ -18,9 +19,26 @@ parser = OptionParser.new do |args|
 end
 parser.parse!
 abort "--status cannot be combined with --publish" if options[:status] && options[:publish]
+themes = options[:theme] == "all" ? Docs::Screenshots::THEMES : [options[:theme]]
+themes.each do |theme|
+  abort "Unknown theme #{theme}; choose light, dark, or all" unless Docs::Screenshots::THEMES.include?(theme)
+end
 selection = ARGV.shift or abort parser.to_s
-locales = selection == "all" ? Docs::Localization.locales.select(&:published) : selection.split(",").map { |code| Docs::Localization.locale(code) }
-abort "English screenshots use bin/e2e-screenshots" if locales.any? { |locale| locale.code == "en" }
+published_locales = Docs::Localization.locales.select(&:published)
+requested_locales = selection == "all" ? nil : selection.split(",").map { |code| Docs::Localization.locale(code) }
+if themes == ["light"] && requested_locales&.any? { |locale| locale.code == "en" }
+  abort "English light screenshots use bin/e2e-screenshots"
+end
+targets = themes.flat_map do |theme|
+  locales = if selection == "all"
+    theme == "dark" ? [Docs::Localization::ENGLISH, *published_locales] : published_locales
+  elsif theme == "light"
+    requested_locales.reject { |locale| locale.code == "en" }
+  else
+    requested_locales
+  end
+  locales.map { |locale| [locale, theme] }
+end
 recipes = Docs::Screenshots.catalog
 unless ARGV.empty?
   filters = ARGV.map { |path| path.delete_prefix("docs/help/en/").delete_prefix("/").delete_suffix("/") }
@@ -33,11 +51,12 @@ FileUtils.mkdir_p(options[:output]) unless options[:status]
 failures = []
 generate = lambda do
   cache = Docs::Screenshots::Cache.new(options[:output])
-  locales.each do |locale|
+  targets.each do |locale, theme|
+    label = theme == "light" ? locale.code : "#{locale.code} (#{theme})"
     rows = recipes.map do |recipe|
-      [recipe, cache.status(locale.code, recipe)]
+      [recipe, cache.status(locale.code, recipe, theme: theme)]
     end
-    puts "#{locale.code}: #{%w[missing present].map { |status| "#{rows.count { |row| row.last == status }} #{status}" }.join(', ')}"
+    puts "#{label}: #{%w[missing present].map { |status| "#{rows.count { |row| row.last == status }} #{status}" }.join(', ')}"
     next if options[:status]
     pending = rows.select { |_, status| options[:refresh] || status == "missing" }
     next if pending.empty?
@@ -47,27 +66,31 @@ generate = lambda do
       # Select the pending specs and, within them, their test titles.
       specs = pending.map { |recipe, _| "tests/playwright/screenshots/#{recipe.fetch("spec")}" }.uniq
       titles = pending.map { |recipe, _| Regexp.escape(recipe.fetch("testcase")) }.uniq
-      labels = staging.join("labels.json")
-      labels.write(JSON.generate(Docs::Screenshots.labels(locale.app_locale)))
       content_file = staging.join("content.json")
       content_file.write(Docs::ScreenshotContent.export_json(locale.code))
       environment = {
-        "DOCS_SCREENSHOT_LOCALE" => locale.code, "DOCS_SCREENSHOT_APP_LOCALE" => locale.app_locale,
+        "DOCS_SCREENSHOT_LOCALE" => locale.code,
         "DOCS_SCREENSHOT_OUTPUT" => staging.join("images").to_s,
-        "DOCS_SCREENSHOT_LABELS" => labels.to_s,
         "DOCS_SCREENSHOT_CONTENT" => content_file.to_s,
+        "DOCS_SCREENSHOT_THEME" => theme,
         "SCREENSHOT_DEVICE_SCALE_FACTOR" => "2"
       }
+      if locale.code != "en"
+        labels = staging.join("labels.json")
+        labels.write(JSON.generate(Docs::Screenshots.labels(locale.app_locale)))
+        environment["DOCS_SCREENSHOT_APP_LOCALE"] = locale.app_locale
+        environment["DOCS_SCREENSHOT_LABELS"] = labels.to_s
+      end
       arguments = [*specs, "--grep", "(?:^| )(?:#{titles.join("|")})$"]
       success = system(environment, Docs::Screenshots::ROOT.join("bin/e2e-screenshots").to_s, *arguments, chdir: Docs::Screenshots::ROOT.to_s)
       # A capture is written only after its test reached the documented state,
       # so keep every completed image even if the rest of the run failed.
       captured = pending.select { |recipe, _| staging.join("images", recipe.fetch("image")).file? }
       captured.each do |recipe, _|
-        cache.store(locale.code, recipe, staging.join("images", recipe.fetch("image")))
+        cache.store(locale.code, recipe, staging.join("images", recipe.fetch("image")), theme: theme)
       end
-      puts "#{locale.code}: stored #{captured.length} of #{pending.length} compressed screenshots"
-      failures << locale.code unless success && captured.length == pending.length
+      puts "#{label}: stored #{captured.length} of #{pending.length} compressed screenshots"
+      failures << label unless success && captured.length == pending.length
     end
   end
 end
@@ -84,7 +107,8 @@ else
 end
 abort "Capture failed for #{failures.join(', ')}; completed images were kept" if failures.any?
 if options[:publish]
-  locales.each do |locale|
-    abort "Publishing failed for #{locale.code}" unless Docs::Screenshots.publish(locale.code, recipes, options[:output])
+  targets.each do |locale, theme|
+    label = theme == "light" ? locale.code : "#{locale.code} (#{theme})"
+    abort "Publishing failed for #{label}" unless Docs::Screenshots.publish(locale.code, recipes, options[:output], theme: theme)
   end
 end

@@ -11,6 +11,10 @@ previous: Anterior
 next: Següent
 image_alt: Ajuda i documentació de Loomio
 languages: Idiomes
+theme: Tema
+theme_light: Clar
+theme_dark: Fosc
+theme_system: Sistema
 copy: Copia
 copy_label: Copia el codi al porta-retalls
 copied: Copiat

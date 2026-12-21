@@ -105,6 +105,50 @@ class DocsScreenshotsTest < Minitest::Test
     end
   end
 
+  def test_dark_theme_cache_and_publishing_stay_separate_from_light
+    with_local_publisher do |directory, remote|
+      cache = Docs::Screenshots::Cache.new(directory)
+      source = File.join(directory, "dark_capture.png")
+      File.binwrite(source, "dark PNG")
+      assert_equal "missing", cache.status("en", recipe, theme: "dark")
+      assert_equal "missing", cache.status("fr", recipe, theme: "dark")
+      cache.store("en", recipe, source, theme: "dark")
+      cache.store("fr", recipe, source, theme: "dark")
+      assert_equal "present", cache.status("en", recipe, theme: "dark")
+      assert_equal "present", cache.status("fr", recipe, theme: "dark")
+
+      output, status = Open3.capture2(RbConfig.ruby, Docs::Screenshots::ROOT.join("bin/docs-screenshots").to_s,
+        "en,fr", recipe.fetch("image"), "--theme", "dark", "--publish", "--output", directory)
+      assert status.success?, output
+      assert_includes output, "en (dark): 0 missing, 1 present"
+      assert_includes output, "fr (dark): 0 missing, 1 present"
+
+      en_dark_key = "en/dark/#{recipe.fetch('image')}"
+      fr_dark_key = "fr/dark/#{recipe.fetch('image')}"
+      assert_equal "dark PNG", File.binread(File.join(remote, en_dark_key))
+      assert_equal "dark PNG", File.binread(File.join(remote, fr_dark_key))
+      assert_equal [en_dark_key], JSON.parse(File.read(File.join(remote, "en/dark/.generation.json"))).keys
+      assert_equal [fr_dark_key], JSON.parse(File.read(File.join(remote, "fr/dark/.generation.json"))).keys
+
+      assert Docs::Screenshots.publish("fr", [recipe], directory, theme: "light")
+      assert_equal ["fr/#{recipe.fetch('image')}"], JSON.parse(File.read(File.join(remote, "fr/.generation.json"))).keys
+    end
+  end
+
+  def test_english_is_rejected_for_light_theme_but_allowed_for_dark_theme
+    Dir.mktmpdir do |directory|
+      _out, err, status = Open3.capture3(RbConfig.ruby, Docs::Screenshots::ROOT.join("bin/docs-screenshots").to_s,
+        "en", recipe.fetch("image"), "--status", "--output", directory)
+      refute status.success?
+      assert_includes err, "English light screenshots use bin/e2e-screenshots"
+
+      out, _err, dark_status = Open3.capture3(RbConfig.ruby, Docs::Screenshots::ROOT.join("bin/docs-screenshots").to_s,
+        "en", recipe.fetch("image"), "--theme", "dark", "--status", "--output", directory)
+      assert dark_status.success?, out
+      assert_includes out, "en (dark): 1 missing, 0 present"
+    end
+  end
+
   private
 
   def with_local_publisher

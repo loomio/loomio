@@ -36,8 +36,12 @@ class DocsBuildTest < Minitest::Test
 
   def test_every_published_language_explains_machine_translation_with_the_feedback_email
     Docs::Localization.locales.select(&:published).each do |locale|
-      notice = Docs::Localization.site_strings(locale.code).fetch("machine_translation_notice")
+      strings = Docs::Localization.site_strings(locale.code)
+      notice = strings.fetch("machine_translation_notice")
       assert_includes notice, "%{email}", locale.code
+      %w[theme theme_light theme_dark theme_system].each do |key|
+        refute_empty strings.fetch(key).to_s.strip, "#{locale.code} missing #{key}"
+      end
     end
   end
 
@@ -96,7 +100,31 @@ class DocsBuildTest < Minitest::Test
       "https://user-manual-screenshots.loomio.com/fr/user_manual/users/bookmarks/save_bookmark.png",
       image["src"]
     ], JSON.parse(image["data-screenshot-sources"])
+    assert_equal [
+      "/docs-screenshots/fr/dark/user_manual/users/bookmarks/save_bookmark.png",
+      "https://user-manual-screenshots.loomio.com/fr/dark/user_manual/users/bookmarks/save_bookmark.png",
+      "/docs-screenshots/fr/user_manual/users/bookmarks/save_bookmark.png",
+      "https://user-manual-screenshots.loomio.com/fr/user_manual/users/bookmarks/save_bookmark.png",
+      "/docs-screenshots/en/dark/user_manual/users/bookmarks/save_bookmark.png",
+      "https://user-manual-screenshots.loomio.com/en/dark/user_manual/users/bookmarks/save_bookmark.png",
+      image["src"]
+    ], JSON.parse(image["data-screenshot-dark-sources"])
     assert_nil fragment.css("img").last["data-screenshot-sources"]
+    assert_nil fragment.css("img").last["data-screenshot-dark-sources"]
+  end
+
+  def test_english_screenshots_supply_dark_mode_fallbacks_for_relative_and_absolute_paths
+    fragment = render_markdown("![Save](save_bookmark.png)\n\n![Diagram](#{Docs::BASE_PATH}/en/guides/facilitators_guide/collaboration-process.png)\n")
+    page = Docs::Page.new(navigation_title: "Bookmarks", source_path: "user_manual/users/bookmarks/index.md", locale: "en")
+    Docs::Builder.new.send(:mark_localized_screenshots, fragment, page)
+    image = fragment.css("img").first
+    assert_equal ["save_bookmark.png"], JSON.parse(image["data-screenshot-sources"])
+    assert_equal [
+      "/docs-screenshots/en/dark/user_manual/users/bookmarks/save_bookmark.png",
+      "https://user-manual-screenshots.loomio.com/en/dark/user_manual/users/bookmarks/save_bookmark.png",
+      "save_bookmark.png"
+    ], JSON.parse(image["data-screenshot-dark-sources"])
+    assert_nil fragment.css("img").last["data-screenshot-dark-sources"]
   end
 
   def test_supplied_locale_asset_precedes_generated_cache_and_hosted_copy
@@ -105,6 +133,11 @@ class DocsBuildTest < Minitest::Test
     Docs::Builder.new.send(:mark_localized_screenshots, fragment, page)
     image = fragment.at_css("img")
     assert_equal image["src"], JSON.parse(image["data-screenshot-sources"]).first
+    assert_equal [
+      "/docs-screenshots/fr/dark/user_manual/users/bookmarks/save_bookmark.png",
+      "https://user-manual-screenshots.loomio.com/fr/dark/user_manual/users/bookmarks/save_bookmark.png",
+      image["src"]
+    ], JSON.parse(image["data-screenshot-dark-sources"]).first(3)
   end
 
   def test_changelog_expands_older_years_under_recent_changes

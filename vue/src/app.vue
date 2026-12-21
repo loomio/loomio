@@ -13,7 +13,7 @@ import { useTheme } from 'vuetify';
 import SidebarPanel from '@/components/sidebar/panel';
 import MobileNavigation from '@/components/common/mobile_navigation';
 import { prefetchNavigation } from '@/shared/services/navigation_data';
-import { normalizeThemePreference, resolveThemeName } from '@/shared/helpers/theme.mjs';
+import { normalizeThemePreference, resolveThemeName, syncThemePreference } from '@/shared/helpers/theme.mjs';
 
 const themeColorsApply = (theme, name, overrides) => {
   const colors = theme.themes.value[name].colors;
@@ -64,8 +64,10 @@ export default {
     const mediaQuery = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
     const applyResolvedTheme = () => {
       const pref = Session.user().experiences?.theme;
+      syncThemePreference(pref, { persist: Session.isSignedIn() });
       theme.change(resolveThemeName(pref, AppConfig.theme, Boolean(mediaQuery?.matches)));
     };
+    this._applyResolvedTheme = applyResolvedTheme;
     applyResolvedTheme();
 
     if (mediaQuery?.addEventListener) {
@@ -88,6 +90,7 @@ export default {
     EventBus.$on('pageError', error => { return this.pageError = error; });
     EventBus.$on('signedIn',          () => {
       this.pageError = null;
+      this._applyResolvedTheme?.();
       initLiveUpdate();
       prefetchNavigation(this.$route.path);
       try {

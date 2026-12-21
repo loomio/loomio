@@ -41,7 +41,7 @@ The default build includes English and languages marked `published` in `locales.
 
 Application help buttons, Read more links and the sidebar manual link use the active app language and the published locale mapping in `locales.yml`. Its `app_locale` field maps `pt_BR` to `pt-br` and `nl_NL` to `nl`; other published locale names match their documentation directories. Unsupported app languages use English. Policies and the changelog stay in English, and a host-specific `LOOMIO_HELP_URL` remains the sidebar destination when supplied.
 
-English images and downloads are shared. Only English screenshots are committed. Application screenshots with an approved capture recipe try local files under `/docs-screenshots/`, then `https://user-manual-screenshots.loomio.com/<locale>/...`, then the bundled English image. Photos, diagrams, downloads and images without a recipe remain shared English assets.
+English images and downloads are shared. Only English light screenshots are committed. Application screenshots with an approved capture recipe try local files under `/docs-screenshots/`, then `https://user-manual-screenshots.loomio.com/<locale>/...`, then the bundled English image. Dark mode screenshots (for English and translated languages) live under `/docs-screenshots/<locale>/dark/...` and fall back within the active language before falling back to English. Photos, diagrams, downloads and images without a recipe remain shared English assets.
 
 ## Optional translated screenshots
 
@@ -49,9 +49,12 @@ Generation runs separately from Docker builds and deployment. It uses the existi
 
 ```bash
 bin/docs-screenshots all --status
+bin/docs-screenshots en --theme dark users/bookmarks
+bin/docs-screenshots all --theme dark --status
 bin/docs-screenshots fr users/bookmarks
 bin/docs-screenshots fr users/bookmarks --refresh
 bin/docs-screenshots fr users/bookmarks --publish
+bin/docs-screenshots en,fr users/bookmarks --theme dark --publish
 bin/docs-screenshots fr,de --output /path/to/docs-screenshots
 ```
 

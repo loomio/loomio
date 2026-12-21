@@ -17,6 +17,31 @@ module Docs
     URL_ROOT = "/docs-screenshots"
     HOSTED_ROOT = "https://user-manual-screenshots.loomio.com"
     BUCKET = "user-manual-screenshots"
+    THEMES = %w[light dark].freeze
+
+    def self.validate_theme!(theme)
+      raise ArgumentError, "Unknown screenshot theme: #{theme}" unless THEMES.include?(theme)
+    end
+
+    def self.key(locale, recipe, theme: "light")
+      validate_theme!(theme)
+      image = recipe.fetch("image")
+      theme == "dark" ? "#{locale}/dark/#{image}" : "#{locale}/#{image}"
+    end
+
+    def self.manifest_key(locale, theme: "light")
+      validate_theme!(theme)
+      theme == "dark" ? "#{locale}/dark/.generation.json" : "#{locale}/.generation.json"
+    end
+
+    def self.manifest_entries(manifest, locale, theme: "light")
+      validate_theme!(theme)
+      if theme == "dark"
+        manifest.select { |entry_key, _| entry_key.start_with?("#{locale}/dark/") }
+      else
+        manifest.select { |entry_key, _| entry_key.start_with?("#{locale}/") && !entry_key.start_with?("#{locale}/dark/") }
+      end
+    end
 
     def self.catalog
       @catalog ||= begin
@@ -67,25 +92,27 @@ module Docs
 
     # Publish existing local captures via rsync, then their generation metadata.
     # A failed image upload leaves the previous hosted manifest in place.
-    def self.publish(locale, recipes, directory)
+    def self.publish(locale, recipes, directory, theme: "light")
+      validate_theme!(theme)
       target = rsync_target
       raise "Set DOCS_SCREENSHOTS_RSYNC_TARGET (in env or .env.development.local) before publishing" if target.to_s.empty?
 
       directory = Pathname(directory)
       destination = target.end_with?("/") ? target : "#{target}/"
-      relative_paths = recipes.map { |recipe| "#{locale}/#{recipe.fetch('image')}" }
+      relative_paths = recipes.map { |recipe| key(locale, recipe, theme: theme) }
       return false unless system("rsync", "-azR", "--chmod=Du=rwx,Dg=rx,Do=rx,Fu=rw,Fg=r,Fo=r",
         *relative_paths, destination, chdir: directory.to_s)
 
       manifest = JSON.parse(directory.join(".generation.json").read)
-      entries = manifest.select { |key, _| key.start_with?("#{locale}/") }
+      entries = manifest_entries(manifest, locale, theme: theme)
       entries.transform_values! { |entry| entry.slice("generated_at") }
+      manifest_relative = manifest_key(locale, theme: theme)
       Dir.mktmpdir("screenshot-manifest-") do |tmp|
-        locale_dir = Pathname(tmp).join(locale)
-        FileUtils.mkdir_p(locale_dir)
-        locale_dir.join(".generation.json").write(JSON.pretty_generate(entries) + "\n")
+        manifest_file = Pathname(tmp).join(manifest_relative)
+        FileUtils.mkdir_p(manifest_file.dirname)
+        manifest_file.write(JSON.pretty_generate(entries) + "\n")
         system("rsync", "-azR", "--chmod=Du=rwx,Dg=rx,Do=rx,Fu=rw,Fg=r,Fo=r",
-          "#{locale}/.generation.json", destination, chdir: tmp)
+          manifest_relative, destination, chdir: tmp)
       end
     end
 
@@ -96,13 +123,13 @@ module Docs
         @manifest = @manifest_path.file? ? JSON.parse(@manifest_path.read) : {}
       end
 
-      def status(locale, recipe)
-        key = "#{locale}/#{recipe.fetch('image')}"
+      def status(locale, recipe, theme: "light")
+        key = Screenshots.key(locale, recipe, theme: theme)
         @directory.join(key).file? ? "present" : "missing"
       end
 
-      def store(locale, recipe, source)
-        key = "#{locale}/#{recipe.fetch('image')}"
+      def store(locale, recipe, source, theme: "light")
+        key = Screenshots.key(locale, recipe, theme: theme)
         destination = @directory.join(key)
         raise "Capture missing: #{source}" unless Pathname(source).file?
         atomic_write(destination, File.binread(source))
