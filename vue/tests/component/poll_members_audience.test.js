@@ -66,7 +66,7 @@ function buildPoll(overrides = {}) {
     pollTemplateKeyOrId() { return this.pollTemplateId || this.pollTemplateKey; },
     translatedPollType: () => 'proposal',
     isScheduled() { return Boolean(this.openingAt && !this.openedAt); },
-    isWip() { return !this.openedAt && !this.openingAt && !this.closedAt; },
+    isDraft() { return !this.openedAt && !this.openingAt && !this.closedAt; },
     isUnopened() { return !this.openedAt && !this.closedAt; },
     isVotable() { return Boolean(this.openedAt && !this.closedAt); },
     isClosed() { return Boolean(this.closedAt); },

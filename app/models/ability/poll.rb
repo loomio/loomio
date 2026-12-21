@@ -133,7 +133,7 @@ module Ability::Poll
       poll = subject.poll
     end
 
-    return super unless poll && poll.kept? && poll.opened? && !poll.wip? && !poll.active?
+    return super unless poll && poll.kept? && poll.opened? && !poll.active?
     return super if group_disabled_or_discarded?(poll.group) || !eligible_voter?(poll)
 
     I18n.t('errors.voting_closed')

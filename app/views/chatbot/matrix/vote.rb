@@ -37,7 +37,7 @@ class Views::Chatbot::Matrix::Vote < Views::Chatbot::Base
       end
     end
 
-    if @poll.wip?
+    if @poll.draft?
       p { t(:"poll_common_action_panel.draft_mode", poll_type: t("poll_types.#{@poll.poll_type}")) }
     end
   end

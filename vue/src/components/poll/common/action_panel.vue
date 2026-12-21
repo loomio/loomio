@@ -100,8 +100,8 @@ export default
       return this.poll.isScheduled();
     },
 
-    isWip() {
-      if (typeof this.poll.isWip === 'function') { return this.poll.isWip(); }
+    isDraft() {
+      if (typeof this.poll.isDraft === 'function') { return this.poll.isDraft(); }
       const opened = typeof this.poll.isOpened === 'function' ? this.poll.isOpened() : Boolean(this.poll.openedAt);
       return !opened && !this.isScheduled && !this.poll.closedAt;
     },
@@ -187,7 +187,7 @@ export default
 <template lang="pug">
 .poll-common-action-panel(style="position: relative")
   v-alert.poll-common-action-panel__draft.my-4(
-    v-if="isWip"
+    v-if="isDraft"
     density="compact"
     variant="tonal"
     type="info"

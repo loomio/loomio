@@ -405,8 +405,8 @@ export default class PollModel extends BaseModel {
     return !!this.openingAt && !this.isOpened();
   }
 
-  // Matches the server's Poll#wip?.
-  isWip() {
+  // Matches the server's Poll#draft?.
+  isDraft() {
     return !this.isOpened() && !this.isScheduled() && !this.isClosed();
   }
 

@@ -106,7 +106,7 @@ module Views::Chatbot::Markdown::Concerns
       end
     end
 
-    if poll.wip?
+    if poll.draft?
       md "#{t(:"poll_common_action_panel.draft_mode", poll_type: t("poll_types.#{poll.poll_type}"))}\n"
     end
   end

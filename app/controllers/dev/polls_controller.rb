@@ -56,7 +56,7 @@ class Dev::PollsController < Dev::ScenariosController
                       admin: !!params[:admin],
                       guest: !!params[:guest],
                       standalone: !!params[:standalone],
-                      wip: !!params[:wip]
+                      draft: !!params[:draft]
                     })
 
     scenario[:group].add_admin! scenario[:observer]

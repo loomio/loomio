@@ -34,8 +34,8 @@ class Views::Topics::TopicItems::PollCreated < Views::Application::Component
                 plain " "
                 plain format_date_for_humans(poll.closed_at, @current_user.time_zone, @current_user.date_time_pref)
               end
-              if poll.wip?
-                plain t("poll_common_wip_field.title")
+              if poll.draft?
+                plain t("poll_common_wip_field.draft_mode")
               end
             end
             if poll.current_outcome

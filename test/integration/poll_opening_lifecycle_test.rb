@@ -23,7 +23,7 @@ class PollOpeningLifecycleTest < ActionDispatch::IntegrationTest
     )
 
     assert poll.persisted?
-    assert poll.wip?
+    assert poll.draft?
     assert_not poll.opened?
     assert_not poll.scheduled?
     assert_not poll.active?
@@ -130,7 +130,7 @@ class PollOpeningLifecycleTest < ActionDispatch::IntegrationTest
       },
       actor: @admin
     )
-    assert poll.wip?
+    assert poll.draft?
     assert_nil poll.group_id
 
     # Invite three voters while unopened — no notifications are sent yet.
@@ -254,7 +254,7 @@ class PollOpeningLifecycleTest < ActionDispatch::IntegrationTest
     }, headers: headers, as: :json
     assert_response :success
     draft = Poll.find(response.parsed_body.fetch("polls").first.fetch("id"))
-    assert draft.wip?
+    assert draft.draft?
     assert_nil draft.opened_at
 
     post "/api/user0/polls", params: {
@@ -268,7 +268,7 @@ class PollOpeningLifecycleTest < ActionDispatch::IntegrationTest
     assert_response :success
     opened = Poll.find(response.parsed_body.fetch("polls").first.fetch("id"))
     assert opened.opened?
-    assert_not opened.wip?
+    assert_not opened.draft?
   end
 
   test "3-step draft poll created without dates opens via API with closing_at and reminder" do
@@ -282,7 +282,7 @@ class PollOpeningLifecycleTest < ActionDispatch::IntegrationTest
       },
       actor: @admin
     )
-    assert poll.wip?
+    assert poll.draft?
     assert_nil poll.opening_at
     assert_nil poll.closing_at
 
@@ -372,7 +372,7 @@ class PollOpeningLifecycleTest < ActionDispatch::IntegrationTest
     poll = Poll.find(response.parsed_body.fetch("polls").first.fetch("id"))
     assert_includes response.parsed_body.fetch("topic_items").pluck("id"), poll.created_topic_item.id
     guest = User.find_by!(email: "direct-anon-guest@example.com")
-    assert poll.wip?
+    assert poll.draft?
     assert_nil poll.group_id
     assert_equal [ @admin.id, guest.id ].sort, poll.anonymous_poll_voters.pluck(:voter_id).sort
   end

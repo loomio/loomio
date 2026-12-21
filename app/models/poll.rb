@@ -895,7 +895,7 @@ class Poll < ApplicationRecord
 
   # A poll that has neither opened nor been scheduled to open is still a draft,
   # even when a closing deadline has already been chosen.
-  def wip?
+  def draft?
     !opened? && !scheduled? && !closed?
   end
 

@@ -194,9 +194,9 @@ module Dev::FakeDataHelper
 
   def fake_poll_params(args = {})
     names = option_names(args.delete(:option_count) || (2..7).to_a.sample)
-    is_wip = args.delete(:wip)
-    closing_at = is_wip ? nil : (args.delete(:closing_at) || 3.days.from_now)
-    opening_at = is_wip ? nil : (args.key?(:opening_at) ? args.delete(:opening_at) : Time.current)
+    is_draft = args.delete(:draft)
+    closing_at = is_draft ? nil : (args.delete(:closing_at) || 3.days.from_now)
+    opening_at = is_draft ? nil : (args.key?(:opening_at) ? args.delete(:opening_at) : Time.current)
 
     {
       poll_type: 'poll',
