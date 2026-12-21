@@ -2874,7 +2874,6 @@ zh_TW:
       manage_memberships: 管理成員資格（新增或移除群組成員）
     include_body_label: 在通知中包含訊息正文
   powered_by:
-    this_is_loomio_md: Loomio 是一款用於共同做出決策的應用程式。 [免費試用](https://www.loomio.com)
     slogan: 一起做出更好的決策
     powered_by_loomio: 威力本源 Loomio
     about_loomio: 關於 Loomio

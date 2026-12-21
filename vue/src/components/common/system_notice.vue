@@ -1,7 +1,6 @@
 <script setup lang="js">
 import { nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
-import { useRoute } from 'vue-router';
 import AppConfig from '@/shared/services/app_config';
 import EventBus from '@/shared/services/event_bus';
 import Session from '@/shared/services/session';
@@ -12,11 +11,9 @@ const MIN_BAR_HEIGHT = 40;
 const POLL_INTERVAL_MS = 1000 * 60 * 5;
 
 const { t } = useI18n();
-const route = useRoute();
 
 const notice = ref('');
 const showNotice = ref(false);
-const showDismiss = ref(false);
 const reload = ref(false);
 const barHeight = ref(MIN_BAR_HEIGHT);
 const contentEl = ref(null);
@@ -40,21 +37,14 @@ function syncBarHeight() {
 
 function eatData(data = {}) {
   reload.value = Boolean(data.reload);
-  const candidateNotice = data.notice || (
-    AppConfig.features.app.trials &&
-    route.path.startsWith('/d/') &&
-    !Session.isSignedIn() &&
-    t('powered_by.this_is_loomio_md')
-  ) || '';
+  const candidateNotice = data.notice || '';
   const hasUnreadNotice = Boolean(candidateNotice && !isNoticeDismissed(candidateNotice));
-  const hasExplicitNotice = Boolean(data.notice && !isNoticeDismissed(data.notice));
 
   // Show the app-update prompt whenever a reload is needed, rather than
   // re-showing an already-dismissed system notice or pairing an unread notice
   // with a Reload button.
   notice.value = reload.value ? '' : (hasUnreadNotice ? candidateNotice : '');
   showNotice.value = reload.value || hasUnreadNotice;
-  showDismiss.value = reload.value || hasExplicitNotice;
 
   if (showNotice.value) {
     nextTick(syncBarHeight);
@@ -62,7 +52,9 @@ function eatData(data = {}) {
 }
 
 function handleSignedIn() {
-  showNotice.value = false;
+  if (!reload.value && isNoticeDismissed(notice.value)) {
+    showNotice.value = false;
+  }
 }
 
 function accept() {
@@ -126,7 +118,6 @@ v-system-bar.system-notice(v-if="showNotice" app color="primary" :height="barHei
       div(v-if="notice" v-marked="notice")
       span(v-else) {{ t('global.messages.app_update') }}
     v-btn.system-notice__hide(
-      v-if="showDismiss"
       size="small"
       variant="tonal"
       @click="accept"

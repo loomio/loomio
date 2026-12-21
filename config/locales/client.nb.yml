@@ -3502,7 +3502,6 @@ nb:
       manage_memberships: administrer medlemskap (legg til eller fjern gruppemedlemmer)
     include_body_label: Ta med meldingsteksten i varselet
   powered_by:
-    this_is_loomio_md: Loomio er en app for å ta beslutninger sammen. [Prøv gratis](https://www.loomio.com)
     slogan: Bedre beslutninger sammen
     powered_by_loomio: Drevet av Loomio
     about_loomio: Om Loomio

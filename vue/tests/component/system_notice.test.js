@@ -11,16 +11,11 @@ const mocks = vi.hoisted(() => ({
     systemNotice: '',
     features: { app: { trials: false } }
   },
-  route: { path: '/dashboard' },
   signedIn: true,
   experiences: {},
   fetch: vi.fn(),
   saveExperience: vi.fn(),
   listeners: {}
-}));
-
-vi.mock('vue-router', () => ({
-  useRoute: () => mocks.route
 }));
 
 vi.mock('@/shared/services/app_config', () => ({
@@ -76,9 +71,6 @@ const i18n = createI18n({
       },
       dashboard_page: {
         dismiss: 'Dismiss'
-      },
-      powered_by: {
-        this_is_loomio_md: 'Loomio is an app for making decisions together.'
       }
     }
   }
@@ -94,7 +86,6 @@ beforeEach(() => {
   mocks.appConfig.release = 'release-1';
   mocks.appConfig.systemNotice = '';
   mocks.appConfig.features = { app: { trials: false } };
-  mocks.route.path = '/dashboard';
   mocks.signedIn = true;
   mocks.experiences = {};
   mocks.listeners = {};
@@ -268,6 +259,18 @@ describe('SystemNotice', () => {
       resizeCallbacks.forEach(cb => cb());
       await nextTick();
       expect(wrapper.find('.system-notice').attributes('data-height')).toBe('40');
+    } finally {
+      wrapper.unmount();
+    }
+  });
+
+  it('does not show a fallback notice to signed-out visitors when there is no system notice', () => {
+    mocks.signedIn = false;
+    mocks.appConfig.features = { app: { trials: true } };
+
+    const wrapper = mountNotice();
+    try {
+      expect(wrapper.find('.system-notice').exists()).toBe(false);
     } finally {
       wrapper.unmount();
     }

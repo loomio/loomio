@@ -2846,7 +2846,6 @@ sl:
       manage_memberships: upravljanje članstva (dodajanje ali odstranjevanje članov skupine)
     include_body_label: Vključi telo sporočila z obvestilom
   powered_by:
-    this_is_loomio_md: Loomio je aplikacija za skupno sprejemanje odločitev. [Poskusite brezplačno](https://www.loomio.com)
     slogan: Boljše odločitve skupaj
     powered_by_loomio: Poganja Loomio
     about_loomio: O Loomiu

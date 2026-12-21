@@ -2846,7 +2846,6 @@ tr:
       manage_memberships: üyelikleri yönetme (grup üyelerini ekleme veya kaldırma)
     include_body_label: Mesaj gövdesini bildirime dahil et
   powered_by:
-    this_is_loomio_md: Loomio, birlikte karar almaya yönelik bir uygulamadır. [Ücretsiz deneyin](https://www.loomio.com)
     slogan: Birlikte daha iyi kararlar
     powered_by_loomio: Loomio tarafından desteklenmektedir
     about_loomio: Loomio hakkında

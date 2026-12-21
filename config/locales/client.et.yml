@@ -3502,7 +3502,6 @@ et:
       manage_memberships: halda liikmelisusi (lisa või eemalda grupi liikmeid)
     include_body_label: Lisa teavitusele sõnumi sisu
   powered_by:
-    this_is_loomio_md: Loomio on rakendus ühiste otsuste tegemiseks. [Proovi tasuta](https://www.loomio.com)
     slogan: Paremad otsused koos
     powered_by_loomio: Töötab Loomio platvormil
     about_loomio: Loomiost

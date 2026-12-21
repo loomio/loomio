@@ -2846,7 +2846,6 @@ ro:
       manage_memberships: gestionați membrii (adăugați sau eliminați membrii grupului)
     include_body_label: Includeți corpul mesajului cu notificarea
   powered_by:
-    this_is_loomio_md: Loomio este o aplicație pentru a lua decizii împreună. [Încercați gratuit](https://www.loomio.com)
     slogan: Decizii mai bune împreună
     powered_by_loomio: Produs de Loomio
     about_loomio: Despre Loomio

@@ -2882,7 +2882,6 @@ es:
       manage_memberships: administrar pertenencias (agregar o quitar miembros del grupo)
     include_body_label: Incluye el cuerpo del mensaje con notificación
   powered_by:
-    this_is_loomio_md: Loomio es una aplicación para tomar decisiones juntos. [Pruébalo gratis] (https://www.loomio.com)
     slogan: Mejor decisiones juntos
     powered_by_loomio: Creado por Loomio
     about_loomio: Acerca de Loomio

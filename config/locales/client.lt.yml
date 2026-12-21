@@ -3502,7 +3502,6 @@ lt:
       manage_memberships: tvarkyti narystes (pridėti arba pašalinti grupės narius)
     include_body_label: Įtraukti žinutės tekstą į pranešimą
   powered_by:
-    this_is_loomio_md: Loomio yra programėlė sprendimams priimti kartu. [Išbandyk nemokamai](https://www.loomio.com)
     slogan: Geresni sprendimai kartu
     powered_by_loomio: Veikia su Loomio
     about_loomio: Apie Loomio

@@ -2873,7 +2873,6 @@ pl:
       manage_memberships: zarządzać członkostwem (dodawać lub usuwać członków grupy)
     include_body_label: 'Dołącz w powiadomieniu treść wiadomości '
   powered_by:
-    this_is_loomio_md: Loomio to aplikacja do wspólnego podejmowania decyzji. [Wypróbuj za darmo](https://www.loomio.com)
     slogan: Lepsze decyzje razem
     powered_by_loomio: Wspierany przez Loomio
     about_loomio: O Loomio
