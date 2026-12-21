@@ -359,6 +359,7 @@ ko:
     cannot_remove_last_admin: 그룹에는 최소 한 명의 관리자가 있어야 합니다
     add_to_subgroup_invalid_group: 선택한 멤버는 상위 그룹에 속해 있어야 합니다
     add_to_subgroup_pending_member: 대기 중인 초대는 수락되기 전에 하위 그룹에 추가할 수 없습니다
+    voting_closed: 이 투표는 마감되었습니다
   group:
     error:
       handle_must_begin_with_parent_handle: "%{parent_handle}-로 시작해야 합니다"

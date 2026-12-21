@@ -469,6 +469,7 @@ et:
     cannot_remove_last_admin: Grupil peab olema vähemalt üks administraator
     add_to_subgroup_invalid_group: Valitud liikmed peavad kuuluma põhigruppi
     add_to_subgroup_pending_member: Ootel kutseid ei saa alamgruppi lisada enne nende vastuvõtmist
+    voting_closed: See hääletus on suletud
   group:
     error:
       handle_must_begin_with_parent_handle: Peab algama eesliitega %{parent_handle}-

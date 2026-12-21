@@ -469,6 +469,7 @@ nb:
     cannot_remove_last_admin: En gruppe må ha minst én admin
     add_to_subgroup_invalid_group: Valgte medlemmer må tilhøre hovedgruppen
     add_to_subgroup_pending_member: Ventende invitasjoner kan ikke legges til i en undergruppe før de er godtatt
+    voting_closed: Denne avstemningen er lukket
   group:
     error:
       handle_must_begin_with_parent_handle: Må begynne med %{parent_handle}-

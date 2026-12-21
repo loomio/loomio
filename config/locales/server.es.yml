@@ -163,6 +163,7 @@ es:
     cannot_remove_last_admin: Un grupo debe tener al menos un admin
     add_to_subgroup_invalid_group: Los miembros seleccionados deben pertenecer al grupo principal
     add_to_subgroup_pending_member: No se pueden añadir invitaciones pendientes a un subgrupo antes de que se acepten
+    voting_closed: La votación de esta encuesta se ha cerrado
   group:
     error:
       handle_must_begin_with_parent_handle: Debe empezar con %{parent_handle}-

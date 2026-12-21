@@ -435,6 +435,7 @@ be:
     cannot_remove_last_admin: У групе павінен заставацца прынамсі адзін адміністратар
     add_to_subgroup_invalid_group: Выбраныя ўдзельнікі павінны належаць да бацькоўскай групы
     add_to_subgroup_pending_member: Запрашэнні ў чаканні нельга дадаваць у падгрупу, пакуль яны не прыняты
+    voting_closed: Галасаванне ў гэтым апытанні закрыта
   group:
     error:
       handle_must_begin_with_parent_handle: Павінен пачынацца з %{parent_handle}-

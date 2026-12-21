@@ -164,6 +164,7 @@ fi:
     cannot_remove_last_admin: Ryhmässä on oltava vähintään yksi ylläpitäjä
     add_to_subgroup_invalid_group: Valittujen jäsenten on kuuluttava pääryhmään
     add_to_subgroup_pending_member: Odottavia kutsuja ei voi lisätä alaryhmään ennen niiden hyväksymistä
+    voting_closed: Tämän kyselyn äänestys on suljettu
   group:
     error:
       handle_must_begin_with_parent_handle: Alkaa %{parent_handle}-
