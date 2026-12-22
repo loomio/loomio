@@ -60,7 +60,7 @@
     "@tiptap/pm": "3.35.2",
     "@tiptap/suggestion": "3.35.2",
     "@tiptap/vue-3": "3.35.2",
-    "@tiptap/y-tiptap": "3.3.2",
+    "@tiptap/y-tiptap": "3.3.3",
     "activestorage": "^5.2.8",
     "chart.js": "^3.9.1",
     "date-fns": "2.30.0",
