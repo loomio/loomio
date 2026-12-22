@@ -11,6 +11,14 @@ class PollsController < ApplicationController
     return respond_with_error 403 unless current_user.can?(:show, resource)
 
     assign_resource
+    if params[:print].present?
+      set_noindex_header
+      return render Views::Polls::Export.new(
+        poll: @poll,
+        recipient: @recipient,
+        for_export: current_user.can?(:export, @poll)
+      ), layout: false
+    end
     return boot_app(resource: @poll) unless params[:export] || browser.bot?
 
     # The poll page shows the poll's topic. A poll in a thread shares the thread's
@@ -27,9 +35,10 @@ class PollsController < ApplicationController
 
     respond_to do |format|
       format.html do
+        set_noindex_header
         render Views::Polls::Export.new(
           poll: @poll, exporter: @exporter, recipient: @recipient
-        )
+        ), layout: false
       end
       format.csv { send_data @exporter.to_csv, filename: @exporter.file_name }
       format.xlsx { send_data @exporter.to_xlsx, filename: @exporter.xlsx_file_name, type: XlsxExport::MIME_TYPE }

@@ -49,7 +49,10 @@ class GroupsController < ApplicationController
     if current_user.can? :show, @group
       respond_to do |format|
         format.html do
-          if params[:export] || browser.bot?
+          if params[:print].present?
+            set_noindex_header
+            render_printable_group(@group)
+          elsif params[:export] || browser.bot?
             page = [params[:page].to_i, 1].max
             render Views::Groups::Show.new(
               group: @group, recipient: @recipient, page: page,
@@ -67,6 +70,54 @@ class GroupsController < ApplicationController
     else
       respond_with_error 403
     end
+  end
+
+  def render_printable_group(group)
+    can_see_private = current_user.persisted? && current_user.can?(:see_private_content, group)
+
+    topics_scope = Topic.where(group_id: group.id, discarded_at: nil)
+      .with_topicable
+      .order(Arel.sql("topics.last_activity_at DESC NULLS LAST"), id: :desc)
+    topics_scope = topics_scope.where(private: false) unless can_see_private
+    topics = topics_scope.to_a
+    ActiveRecord::Associations::Preloader.new(records: topics, associations: :topicable).call
+    topics.reject! { |t| t.topicable.is_a?(Poll) && t.topicable.anonymous? && !t.topicable.closed? }
+    ActiveRecord::Associations::Preloader.new(
+      records: topics.map(&:topicable).compact,
+      associations: { author: { uploaded_avatar_attachment: :blob } }
+    ).call
+
+    polls_scope = Poll.kept
+      .includes(:author, :current_outcome)
+      .joins(:topic)
+      .where(topics: { group_id: group.id, discarded_at: nil })
+      .where("polls.anonymous = false OR polls.closed_at IS NOT NULL")
+      .order(created_at: :desc, id: :desc)
+    polls_scope = polls_scope.where(topics: { private: false }) unless can_see_private
+
+    subgroups_scope = group.subgroups.kept.order(:name)
+    subgroups = if current_user.can?(:export, group)
+                  subgroups_scope.where(id: GroupService.export_group_ids(group: group, actor: current_user)).to_a
+                elsif can_see_private
+                  subgroups_scope.where("groups.group_privacy != 'secret' OR groups.id IN (?)", current_user.memberships.active.select(:group_id)).to_a
+                else
+                  subgroups_scope.visible_to_public.to_a
+                end
+
+    render Views::Groups::Show.new(
+      group: group,
+      recipient: @recipient,
+      metadata: application_metadata,
+      export: true,
+      canonical_url: canonical_url_for(group),
+      robots: "noindex,nofollow",
+      topics: topics,
+      polls: polls_scope.to_a,
+      subgroups: subgroups,
+      include_members: can_see_private,
+      show_sections: true,
+      unpaginated: true
+    ), layout: false
   end
 
   def require_signed_in_user_for_explore

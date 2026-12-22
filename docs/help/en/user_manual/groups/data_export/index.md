@@ -33,7 +33,7 @@ Loomio prepares group exports in the background and emails you a download link w
 | **Polls (CSV)** | Single `.csv` file | Reviewing a decision register of polls, participation counts, settings, and outcomes |
 | **All group data (XLSX)** | Single `.xlsx` workbook (7 tabs) | Opening all group tables in LibreOffice, Google Sheets, Numbers, or Excel without unzipping |
 | **All group data (CSV zip)** | `.zip` of one `.csv` per table | Analyzing full group history in scripts or spreadsheets with no cell-length limit |
-| **HTML** | Single `.html` file | Saving a readable browser archive of your group's discussions and polls |
+| **HTML (zip)** | `.zip` of linked `.html` pages | Browsing your group, subgroups, threads, polls, and members offline in a web browser or printing pages |
 | **JSON** | Single `.json` file | Moving your group to a self-hosted Loomio server or taking a complete backup |
 
 <!-- translation-section: export-members-as-csv -->
@@ -97,9 +97,17 @@ Select **Export all group data as CSV (zip)** to prepare a background export. Wh
 
 <!-- translation-section: export-group-data-as-html -->
 
-### Export group data as HTML
+### Export group archive as HTML (zip)
 
-Select **Export group data as HTML** to generate a single readable HTML archive in the background. When it is ready, Loomio emails you a download link valid for one week. You can open the file offline in any web browser.
+Select **Export group archive as HTML (zip)** to generate a browsable offline HTML archive of your group in the background. When it is ready, Loomio emails you a download link valid for one week.
+
+Unzip the download and open `index.html` in any web browser. The archive mirrors your group's layout with linked pages for:
+
+- The main group and each included subgroup, with tabs and live filtering for **Threads**, **Polls**, **Members**, and **Subgroups**
+- Every kept discussion thread (`threads/`), including its full unpaginated activity stream, comments, embedded poll results, and links to each poll
+- Every exportable poll (`polls/`), showing voting rules, results, outcomes, individual votes and reasons (for non-anonymous polls), and comments on standalone polls
+
+Pages in the archive use the same printable layout you get when choosing **Print** on a thread or poll in Loomio. Member email addresses are omitted from the member directory.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -133,7 +141,7 @@ To protect member privacy and voting integrity, group exports (CSV, XLSX, HTML, 
 
 ## Export an individual poll
 
-To export detailed results and every vote for a single poll, open the poll's actions menu (`...`) and select **Export results (XLSX)** or **Export results (CSV)**. Anyone who can view the poll can export it once its results are available; polls set to hide results until voting is closed can only be exported after closing.
+To export detailed results and every vote for a single poll, open the poll's actions menu (`...`) and select **Print**, **Export results (XLSX)**, or **Export results (CSV)**. Anyone who can view the poll can print it, and anyone who can view it can export XLSX or CSV once its results are available; polls set to hide results until voting is closed hide results and votes until closing.
 
 **Export results (XLSX)** downloads a single `.xlsx` workbook immediately with three clean tabs:
 

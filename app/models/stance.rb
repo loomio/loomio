@@ -241,6 +241,10 @@ class Stance < ApplicationRecord
     end
   end
 
+  def visible_reason
+    redacted_at.present? ? nil : reason
+  end
+
   def score_for(option)
     option_scores[option.id] || 0
   end

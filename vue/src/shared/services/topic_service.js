@@ -299,9 +299,9 @@ export default new class TopicService {
         perform() {
           const topicable = topic.topicable();
           if (topicable.isA('poll')) {
-            return hardReload(LmoUrlService.poll(topicable, {export: 1}, {action: 'export', ext: 'html', absolute: true}));
+            return hardReload(LmoUrlService.poll(topicable, {print: 1}, {absolute: true}));
           } else {
-            return hardReload(LmoUrlService.discussion(topicable, {export: 1}, {absolute: true, print: true}));
+            return hardReload(LmoUrlService.discussion(topicable, {print: 1}, {absolute: true, print: true}));
           }
         }
       },

@@ -159,6 +159,38 @@ class GroupsControllerTest < ActionController::TestCase
     assert_select '#initial-data', count: 0
   end
 
+  test "print view renders group threads polls and members for members while hiding private data from outsiders" do
+    @group.update!(discussion_privacy_options: "public_or_private")
+    @group.add_admin!(@user)
+    public_discussion = DiscussionService.create(
+      params: { title: "Public print thread", group_id: @group.id, private: false },
+      actor: @user
+    )
+    private_discussion = DiscussionService.create(
+      params: { title: "Private print thread", group_id: @group.id, private: true },
+      actor: @user
+    )
+
+    # Logged-out visitor on a closed group sees only public thread and no member directory
+    get :show, params: { key: @group.key, print: 1 }
+    assert_response :success
+    assert_equal "noindex", response.headers["X-Robots-Tag"]
+    assert_match(/\A<!doctype html>/i, response.body)
+    assert_includes response.body, public_discussion.title
+    assert_not_includes response.body, private_discussion.title
+    assert_not_includes response.body, 'id="members"'
+
+    # Group member sees both public and private threads plus members directory
+    sign_in @user
+    get :show, params: { key: @group.key, print: 1 }
+    assert_response :success
+    assert_includes response.body, public_discussion.title
+    assert_includes response.body, private_discussion.title
+    assert_includes response.body, 'id="members"'
+    assert_includes response.body, @user.name
+    assert_not_includes response.body, @user.email
+  end
+
   test "show closed group 404 for non-existent" do
     get :show, params: { key: 'doesnotexist' }
     assert_response 404

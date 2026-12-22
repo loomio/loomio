@@ -62,7 +62,27 @@ class PollsControllerTest < ActionController::TestCase
     sign_in @user
     get :export, params: { key: @poll.key }
     assert_response 200
+    assert_equal "noindex", response.headers["X-Robots-Tag"]
+    assert_match(/\A<!doctype html>/i, response.body)
     assert_includes response.body, @poll.title
+  end
+
+  test "print view renders standalone poll and respects hidden until_closed results" do
+    @poll.update!(hide_results: "until_closed")
+    voter = @poll.stances.latest.find_by!(participant_id: @user.id)
+    voter.choice = @poll.poll_option_names.first
+    voter.reason = "Hidden until closed reason"
+    StanceService.create(stance: voter, actor: @user)
+    @group.add_member!(@alien)
+
+    sign_in @alien
+    get :show, params: { key: @poll.key, print: 1 }
+
+    assert_response :success
+    assert_equal "noindex", response.headers["X-Robots-Tag"]
+    assert_match(/\A<!doctype html>/i, response.body)
+    assert_includes response.body, @poll.title
+    assert_not_includes response.body, "Hidden until closed reason"
   end
 
   test "displays csv export" do
