@@ -218,8 +218,9 @@ class Views::Polls::Export < Views::Application::Layout
       if %w[agree abstain disagree block yes no].include?(icon_name)
         src = @links ? @links.img_href("#{icon_name}.svg") : "/img/#{icon_name}.svg"
         img(src: src, alt: label)
-      elsif option.color.present?
-        span(style: "display: inline-block; width: 10px; height: 10px; border-radius: 50%; background-color: #{option.color};")
+      elsif @poll.poll_type == "meeting"
+        dot_color = choice.score == 2 ? "#22b866" : (choice.score == 1 ? "#f5c401" : "#9e9e9e")
+        span(style: "display: inline-block; width: 10px; height: 10px; border-radius: 50%; background-color: #{dot_color};")
       end
       span { plain label }
     end

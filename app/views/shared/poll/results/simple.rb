@@ -105,12 +105,15 @@ class Views::Shared::Poll::Results::Simple < Views::Shared::Component
 
   def render_chart_cell(option, index, results)
     if !@email
-      pct = option[@poll.chart_column].to_f.clamp(0, 100)
-      color = option[:color].presence || "rgb(var(--v-theme-primary))"
-      td(class: "email-result-chart-cell", style: "width: 136px") do
-        div(class: "lmo-poll-bar-track") do
-          if pct > 0
-            div(class: "lmo-poll-bar-fill", style: "width: #{pct.round(1)}%; background-color: #{color};")
+      if @poll.chart_type == "pie"
+        render_inline_pie_chart(results) if index == 0
+      elsif @poll.chart_type == "bar"
+        pct = option[@poll.chart_column].to_f.clamp(0, 100)
+        td(class: "email-result-chart-cell", style: "width: 136px") do
+          div(class: "lmo-poll-bar-track") do
+            if pct > 0
+              div(class: "lmo-poll-bar-fill bg-info", style: "width: #{pct.round(1)}%; background-color: rgb(var(--v-theme-info));")
+            end
           end
         end
       end
@@ -144,5 +147,49 @@ class Views::Shared::Poll::Results::Simple < Views::Shared::Component
         end
       end
     end
+  end
+
+  def render_inline_pie_chart(results)
+    size = 128
+    radius = size / 2.0
+    total = results.sum { |row| row[@poll.chart_column].to_f.clamp(0, Float::INFINITY) }
+    slices = results.filter_map do |row|
+      val = row[@poll.chart_column].to_f
+      next unless val > 0 && total > 0
+
+      { color: row[:color].presence || "#BBBBBB", pct: (val / total) * 100.0 }
+    end
+
+    td(class: "email-result-chart-cell", rowspan: results.size, style: "vertical-align: top; width: 144px;") do
+      div(class: "email-result-chart") do
+        svg(
+          class: "poll-proposal-chart",
+          style: "width: #{size}px; height: #{size}px;",
+          viewBox: "0 0 #{size} #{size}",
+          aria_hidden: "true"
+        ) do |s|
+          if slices.length <= 1
+            s.circle(cx: radius, cy: radius, r: radius, fill: slices.first ? slices.first[:color] : "#BBBBBB", stroke_width: 0)
+          else
+            start_angle = 90.0
+            slices.each do |slice|
+              end_angle = start_angle + (360.0 * slice[:pct] / 100.0)
+              s.path(d: pie_arc_path(radius, start_angle, end_angle), fill: slice[:color], stroke_width: 0)
+              start_angle = end_angle
+            end
+          end
+        end
+      end
+    end
+  end
+
+  def pie_arc_path(radius, start_angle, end_angle)
+    rad = Math::PI / 180.0
+    x1 = (radius + (radius * Math.cos(-start_angle * rad))).round(2)
+    y1 = (radius + (radius * Math.sin(-start_angle * rad))).round(2)
+    x2 = (radius + (radius * Math.cos(-end_angle * rad))).round(2)
+    y2 = (radius + (radius * Math.sin(-end_angle * rad))).round(2)
+    large_arc = (end_angle - start_angle) > 180.0 ? 1 : 0
+    "M #{radius} #{radius} L #{x1} #{y1} A #{radius} #{radius} 0 #{large_arc} 0 #{x2} #{y2} z"
   end
 end

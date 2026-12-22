@@ -150,7 +150,7 @@ class Views::Topics::StanceBody < Views::Application::Component
           td do
             table(style: "width: #{dot_vote_stance_choice_percentage_for(@stance, stance_choice)}%") do
               tr do
-                td(height: "24px", style: "background-color: #{stance_choice.poll_option.color}")
+                td(height: "24px", class: "bg-info", style: "background-color: rgb(var(--v-theme-info)); border-radius: 4px;")
               end
             end
           end
@@ -181,7 +181,7 @@ class Views::Topics::StanceBody < Views::Application::Component
           td do
             table(style: "width: #{score_stance_choice_percentage_for(@stance, stance_choice)}%") do
               tr do
-                td(height: "24px", style: "background-color: #{stance_choice.poll_option.color}")
+                td(height: "24px", class: "bg-info", style: "background-color: rgb(var(--v-theme-info)); border-radius: 4px;")
               end
             end
           end
@@ -206,7 +206,6 @@ class Views::Topics::StanceBody < Views::Application::Component
     table(style: "width: 100%", cellspacing: 0) do
       @stance.stance_choices.order("score desc").each do |stance_choice|
         tr do
-          td { span(style: "display: inline-block; width: 12px; height: 12px; border-radius: 50%; background-color: #{stance_choice.poll_option.color}; margin-right: 6px;") }
           td { plain "#{stance_choice.rank} - #{stance_choice.poll_option.name}" }
         end
       end
@@ -229,7 +228,6 @@ class Views::Topics::StanceBody < Views::Application::Component
     table(style: "width: 100%", cellspacing: 0) do
       @stance.stance_choices.order("score asc").each do |stance_choice|
         tr do
-          td { span(style: "display: inline-block; width: 12px; height: 12px; border-radius: 50%; background-color: #{stance_choice.poll_option.color}; margin-right: 6px;") }
           td { plain "#{stance_choice.rank} - #{stance_choice.poll_option.name}" }
         end
       end
