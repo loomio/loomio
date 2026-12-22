@@ -24,6 +24,7 @@ vi.mock('vue-i18n', async importOriginal => ({
 }));
 
 import VotesPanel from '@/components/poll/common/votes_panel.vue';
+import CommonIcon from '@/components/common/icon.vue';
 
 const stubs = {
   VTable: {template: '<table><slot /></table>'},
@@ -136,6 +137,26 @@ describe('Poll votes panel', () => {
     expect(wrapper.text()).toContain('Monday, Tuesday (poll_meeting_vote_form.if_need_be)');
     expect(wrapper.text()).not.toContain('(2)');
     expect(wrapper.text()).not.toContain('Wednesday');
+  });
+
+  it('renders SVG check and close icons for anonymous participation status', async () => {
+    mocks.canViewAnonymousVoters.mockReturnValue(true);
+    mocks.fetch.mockResolvedValue({
+      voters: [
+        {voter_id: 1, voter_name: 'Alex', vote_cast: true},
+        {voter_id: 2, voter_name: 'Sam', vote_cast: false}
+      ],
+      meta: {total: 2, show_voter_email: false, show_voter_details: false, participation_status_visible: true}
+    });
+
+    const wrapper = mountPanel({anonymous: true, weightedVoting: false});
+    await flushPromises();
+    await nextTick();
+
+    const icons = wrapper.findAllComponents(CommonIcon);
+    expect(icons).toHaveLength(2);
+    expect(icons[0].props()).toMatchObject({name: 'mdi-check', color: 'success', size: 'small'});
+    expect(icons[1].props()).toMatchObject({name: 'mdi-close', color: 'error', size: 'small'});
   });
 
   it('shows the result range beside pagination', async () => {

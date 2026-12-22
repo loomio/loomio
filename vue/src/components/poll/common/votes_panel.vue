@@ -2,6 +2,7 @@
 import Records from '@/shared/services/records';
 import EventBus from '@/shared/services/event_bus';
 import PollAbility from '@/shared/abilities/poll_ability';
+import CommonIcon from '@/components/common/icon.vue';
 import { debounce } from 'lodash-es';
 import { computed, onMounted, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
@@ -142,7 +143,7 @@ watch([name, voteFilter], () => {
             td {{ voter.voter_name }}
             td(v-if="meta?.show_voter_email") {{ voter.voter_email }}
             td(v-if="poll.anonymous && meta?.participation_status_visible")
-              v-icon(:icon="voter.vote_cast ? 'mdi-check' : 'mdi-close'" :color="voter.vote_cast ? 'success' : 'error'" size="small" :aria-label="t(voter.vote_cast ? 'poll_receipts_page.voted' : 'poll_receipts_page.not_voted')")
+              common-icon(:name="voter.vote_cast ? 'mdi-check' : 'mdi-close'" :color="voter.vote_cast ? 'success' : 'error'" size="small" :aria-label="t(voter.vote_cast ? 'poll_receipts_page.voted' : 'poll_receipts_page.not_voted')")
             td(v-if="!poll.anonymous") {{ voteLabel(voter) }}
             td(v-if="poll.weightedVoting") {{ voter.weight }}
             td(v-if="meta?.show_voter_details") {{ voter.member_since }}
