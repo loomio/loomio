@@ -112,6 +112,6 @@ export default {
         poll-common-chart-table(:poll="poll" :hide-voters="hideVoters" @metric-change="chartMetric = $event")
       poll-common-chart-meeting(v-else :poll="poll")
 
-  p.text-medium-emphasis.my-2(v-if="poll.closingAt && !['count', 'event'].includes(poll.pollType)")
+  p.text-medium-emphasis.my-2(v-if="poll.closingAt && !['count', 'event'].includes(poll.pollType) && participationPct != null")
     span {{ t(participationWeighted ? 'poll_common_percent_voted.pct_vote_weight_participation' : 'poll_common_percent_voted.pct_participation', {num: poll.voteCountCast, total: poll.voteCountEligible, pct: participationPct}) }}
 </template>

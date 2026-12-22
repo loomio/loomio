@@ -156,7 +156,7 @@ fr:
     free_trial: Essai gratuit.  %{days} jours restants.
     trial_expired: Votre période d'essai est terminé. Passez dès maintenant en version premium pour continuer à utiliser Loomio en toute tranquillité.
     tooltip: Nos prix sont imbattables ! Passez en version premium dès aujourd'hui et profitez de toutes les fonctionnalités de Loomio pour votre travail en groupe.
-    was_gift_trial: Votre groupe utilise Loomio gratuitement depuis %{createdDate}}. Nous ne sommes pas en mesure de continuer à fournir un service gratuit. Changez d'offre pour continuer à utiliser Loomio. </a>En savoir plus ici.</a>
+    was_gift_trial: Votre groupe utilise Loomio gratuitement depuis %{createdDate}. Nous ne sommes pas en mesure de continuer à fournir un service gratuit. Changez d'offre pour continuer à utiliser Loomio. </a>En savoir plus ici.</a>
     was_gift_remaining: "%{days} jours restants."
     was_gift_expired: Votre forfait gratuit a maintenant expiré.
     was_gift_expired_or_mistake: 'Votre forfait gratuit a maintenant expiré. Si vous pensez qu''il y a eu une erreur, <a style=''text-decoration: underline'' href=''/contact''>contactez-nous</a> .'
@@ -574,7 +574,7 @@ fr:
     quiet_desc: Jamais
     loud_explained: Vous recevrez un e-mail chaque fois qu'il y aura un nouveau commentaire, que quelqu'un votera ou lancera un sondage ou un fil de discussion.
     when_would_you_like_to_be_emailed_poll_type: Quand souhaitez-vous recevoir un e-mail à propos de ce %{poll_type} ?
-    normal_excludes_mentioning_html: Il existe un paramètre distinct pour les mentions avec un @ (par exemple, lorsqu'on vous répond dans un commentaire). <a href="%{url}">Cliquez ici pour modifier les paramètres des @mentions.</a>
+    normal_excludes_mentioning_html: Il existe un paramètre distinct pour les mentions avec un {'@'} (par exemple, lorsqu'on vous répond dans un commentaire). <a href="%{url}">Cliquez ici pour modifier les paramètres des {'@'}mentions.</a>
     changes_all_threads_and_polls_in_group: Cela modifie les paramètres de tous les fils de discussion et sondages du groupe.
     when_do_you_want_to_be_emailed: Quand souhaitez-vous recevoir des e-mails ?
     what_the_options_mean: Que signifient les options ?
@@ -1626,7 +1626,7 @@ fr:
     role_option_members: Tous les membres
     role_option_moderators: Modérateurs et administrateurs de groupe
     role_option_admins: Administrateurs de groupe uniquement
-    members_can_announce_help: Autoriser les membres à notifier tout le groupe à propos d’un fil ou en @mentionnant le groupe
+    members_can_announce_help: Autoriser les membres à notifier tout le groupe à propos d’un fil ou en {'@'}mentionnant le groupe
   group_export_modal:
     title: Exporter les données de votre groupe
     body: |
@@ -2367,7 +2367,7 @@ fr:
     show_users_in_subgroups: Montrer aussi les utilisateurs des sous-groupes
     order_by_created_desc: Les plus récents
     order_by_admin_desc: Administrateurs
-    loaded_of_total: "%{loaded}} de %{total}}"
+    loaded_of_total: "%{loaded} de %{total}"
     topics_loaded_of_total: "%{loaded} de %{total}"
     view_requests: Consulter les requêtes
     header_name: Nom

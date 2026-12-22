@@ -565,7 +565,7 @@ es:
     normal_desc: Cuando alguien me avisa
     quiet_desc: Nunca
     when_would_you_like_to_be_emailed_poll_type: "¿Cuándo te gustaría recibir un correo electrónico sobre este %{poll_type}?"
-    normal_excludes_mentioning_html: Hay una configuración independiente para cuando alguien {'@'} te menciona (por ejemplo, al responderte en un comentario). <a href="%{url}">Haz clic aquí para editar la configuración de las @menciones.</a>
+    normal_excludes_mentioning_html: Hay una configuración independiente para cuando alguien {'@'} te menciona (por ejemplo, al responderte en un comentario). <a href="%{url}">Haz clic aquí para editar la configuración de las {'@'}menciones.</a>
     loud_explained: Recibirás un correo electrónico cada vez que haya un nuevo comentario, alguien vote o inicie una encuesta o hilo.
     changes_all_threads_and_polls_in_group: Esto cambia la configuración para todos los hilos y encuestas del grupo.
     when_do_you_want_to_be_emailed: "¿Cuándo deseas recibir correos electrónicos?"
@@ -1614,7 +1614,7 @@ es:
     role_option_members: Todos los miembros
     role_option_moderators: Moderadores y admins del grupo
     role_option_admins: Solo admins del grupo
-    members_can_announce_help: Permite a los miembros notificar a todo el grupo sobre un hilo o al @mencionar al grupo
+    members_can_announce_help: Permite a los miembros notificar a todo el grupo sobre un hilo o al {'@'}mencionar al grupo
   group_export_modal:
     title: Exportar la data grupal
     body: |

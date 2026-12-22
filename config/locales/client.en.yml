@@ -604,7 +604,7 @@ en:
     quiet_option: "No emails about this thread (Off)"
     quiet_explained: You will not be emailed, even when someone tries to notify you.
     normal_explained: When someone enters your name in the "Notify" field of a discussion or a poll, or they {'@'}mention the group.
-    normal_excludes_mentioning_html: There is a separate setting for when someone {'@'}mentions you (e.g. when a replying to you in a comment). <a href="%{url}">Click here to edit settings for @mentions</a>
+    normal_excludes_mentioning_html: There is a separate setting for when someone {'@'}mentions you (e.g. when a replying to you in a comment). <a href="%{url}">Click here to edit settings for {'@'}mentions</a>
     loud_explained: You will be emailed every time there is a new comment, someone votes, or starts a poll or thread.
     explain_scope:
       thread: This changes when you'll be notified about this thread
@@ -1906,7 +1906,7 @@ en:
     parent_group_members_can_see_private_threads: Parent group members can see private threads
     parent_group_members_can_see_private_threads_help: Allow members of %{parent} to see, but not participate in, threads and polls within this group
     members_can_announce: Members can notify everyone in the group
-    members_can_announce_help: Allow members to notify everyone in the group about a thread or by @mentioning the group
+    members_can_announce_help: Allow members to notify everyone in the group about a thread or by {'@'}mentioning the group
     members_can_add_members: Members can invite members
     members_can_add_members_help: Allow members to invite people to join this group
     who_can_add_members: Who can invite members and approve requests

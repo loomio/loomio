@@ -7,7 +7,7 @@ class GroupAbilityContractTest < ActiveSupport::TestCase
   include AbilityContractHelper
 
   ACTIONS = %i[show see_private_content update destroy set_volume add_members add_guests
-               manage_membership_requests notify add_subgroup join].freeze
+               manage_membership_requests notify add_subgroup join members_autocomplete].freeze
   GROUPS = %i[group subgroup parent_join_subgroup].freeze
   GROUP_ROLES = (ROLES + %i[subgroup_user server_admin]).freeze
   GROUP_FIELDS = %i[parent_id discarded_at is_visible_to_public is_visible_to_parent_members membership_granted_upon

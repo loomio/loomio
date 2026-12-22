@@ -529,8 +529,8 @@ zh_CN:
     loud_desc: 每次有人参与
     normal_desc: 当有人通知我时
     quiet_desc: 绝不
-    normal_explained: 当有人在讨论或投票的“通知”字段中输入您的名字，或者他们使用“@”提及该群组时。
-    normal_excludes_mentioning_html: 对于有人使用“@”提及您（例如，在评论中回复您）的情况，有一个单独的设置。<a href="%{url}">点击此处编辑“@提及”的设置</a>。
+    normal_explained: 当有人在讨论或投票的“通知”字段中输入您的名字，或者他们使用“{'@'}”提及该群组时。
+    normal_excludes_mentioning_html: 对于有人使用“{'@'}”提及您（例如，在评论中回复您）的情况，有一个单独的设置。<a href="%{url}">点击此处编辑“{'@'}提及”的设置</a>。
     loud_explained: 每当有新评论、有人投票或发起投票或话题时，您都会收到电子邮件通知。
     explain_scope:
       thread: 您收到此帖子通知的时间会有所变化。
@@ -1681,7 +1681,7 @@ zh_CN:
     role_option_members: 所有成员
     role_option_moderators: 版主和群组管理员
     role_option_admins: 仅群组管理员
-    members_can_announce_help: 允许成员就帖子或通过 @提及 群组来通知群组内所有人
+    members_can_announce_help: 允许成员就帖子或通过 {'@'}提及 群组来通知群组内所有人
   group_export_modal:
     title: 导出组数据
     body: <p>您可以随时下载您所在子群组的数据副本。<a href="https://help.loomio.org/en/user_manual/groups/data_export/">了解更多信息。</a></p><p>根据子群组人数，完成此操作大约需要几分钟。完成后，您将收到一封包含文件下载链接的电子邮件。</p>

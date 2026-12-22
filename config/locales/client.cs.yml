@@ -574,7 +574,7 @@ cs:
     quiet_option: Žádné e-maily o tomto vlákně (Vypnuto)
     quiet_explained: Nebudeš dostávat e-maily, ani když se tě někdo pokusí upozornit.
     normal_explained: Když někdo zadá tvé jméno do pole „Upozornit“ u diskuse nebo ankety nebo přes {'@'}zmíní skupinu.
-    normal_excludes_mentioning_html: Pro případy, kdy tě někdo {'@'}zmíní (např. v odpovědi na tvůj komentář), je samostatné nastavení. <a href="%{url}">Zde upravíš nastavení @zmínek</a>
+    normal_excludes_mentioning_html: Pro případy, kdy tě někdo {'@'}zmíní (např. v odpovědi na tvůj komentář), je samostatné nastavení. <a href="%{url}">Zde upravíš nastavení {'@'}zmínek</a>
     loud_explained: Dostaneš e-mail pokaždé, když přibude komentář, někdo hlasuje nebo založí anketu či vlákno.
     explain_scope:
       thread: Tím se změní, kdy dostaneš oznámení o tomto vlákně
@@ -1917,7 +1917,7 @@ cs:
     role_option_members: Všichni členové
     role_option_moderators: Moderátoři a správci skupiny
     role_option_admins: Jen správci skupiny
-    members_can_announce_help: Povolit členům upozornit všechny ve skupině na vlákno nebo @zmínkou skupiny
+    members_can_announce_help: Povolit členům upozornit všechny ve skupině na vlákno nebo {'@'}zmínkou skupiny
   group_export_modal:
     title: Exportovat data skupiny
     body: |

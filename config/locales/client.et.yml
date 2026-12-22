@@ -575,7 +575,7 @@ et:
     quiet_option: Selle lõime kohta e-kirju ei saadeta (Väljas)
     quiet_explained: Sulle ei saadeta e-kirju isegi siis, kui keegi püüab sind teavitada.
     normal_explained: Kui keegi sisestab sinu nime arutelu või hääletuse väljale „Teavita“ või {'@'}mainib gruppi.
-    normal_excludes_mentioning_html: Eraldi seade kehtib selle kohta, kui keegi sind {'@'}mainib (nt sulle kommentaaris vastates). <a href="%{url}">Klõpsa siia, et muuta @mainimiste seadeid</a>
+    normal_excludes_mentioning_html: Eraldi seade kehtib selle kohta, kui keegi sind {'@'}mainib (nt sulle kommentaaris vastates). <a href="%{url}">Klõpsa siia, et muuta {'@'}mainimiste seadeid</a>
     loud_explained: Sulle saadetakse e-kiri iga kord, kui lisatakse uus kommentaar, keegi hääletab või alustab hääletust või lõime.
     explain_scope:
       thread: See muudab, millal sind sellest lõimest teavitatakse
@@ -1917,7 +1917,7 @@ et:
     role_option_members: Kõik liikmed
     role_option_moderators: Moderaatorid ja grupi administraatorid
     role_option_admins: Ainult grupi administraatorid
-    members_can_announce_help: Luba liikmetel teavitada kõiki grupis lõimest või gruppi @mainides
+    members_can_announce_help: Luba liikmetel teavitada kõiki grupis lõimest või gruppi {'@'}mainides
   group_export_modal:
     title: Ekspordi grupi andmed
     body: |

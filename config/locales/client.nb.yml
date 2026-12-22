@@ -575,7 +575,7 @@ nb:
     quiet_option: Ingen e-post om denne tråden (Av)
     quiet_explained: Du får ikke e-post, selv når noen prøver å varsle deg.
     normal_explained: Når noen skriver navnet ditt i feltet "Varsle" i en diskusjon eller avstemning, eller {'@'}omtaler gruppen.
-    normal_excludes_mentioning_html: Det finnes en egen innstilling for når noen {'@'}omtaler deg (f.eks. når de svarer deg i en kommentar). <a href="%{url}">Klikk her for å endre innstillinger for @omtaler</a>
+    normal_excludes_mentioning_html: Det finnes en egen innstilling for når noen {'@'}omtaler deg (f.eks. når de svarer deg i en kommentar). <a href="%{url}">Klikk her for å endre innstillinger for {'@'}omtaler</a>
     loud_explained: Du får e-post hver gang det kommer en ny kommentar, noen stemmer eller starter en avstemning eller tråd.
     explain_scope:
       thread: Dette endrer når du får varsler om denne tråden
@@ -1917,7 +1917,7 @@ nb:
     role_option_members: Alle medlemmer
     role_option_moderators: Moderatorer og gruppeadmins
     role_option_admins: Bare gruppeadmins
-    members_can_announce_help: La medlemmer varsle alle i gruppen om en tråd eller ved å @omtale gruppen
+    members_can_announce_help: La medlemmer varsle alle i gruppen om en tråd eller ved å {'@'}omtale gruppen
   group_export_modal:
     title: Eksporter gruppedata
     body: |

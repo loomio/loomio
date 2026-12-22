@@ -575,7 +575,7 @@ lv:
     quiet_option: Nekādu e-pastu par šo pavedienu (Izslēgts)
     quiet_explained: Tu nesaņemsi e-pastus, pat ja kāds mēģinās tev paziņot.
     normal_explained: Kad kāds ievada tavu vārdu diskusijas vai aptaujas laukā "Paziņot" vai {'@'}piemin grupu.
-    normal_excludes_mentioning_html: Ir atsevišķs iestatījums gadījumiem, kad kāds tevi {'@'}piemin (piem., atbildot uz tavu komentāru). <a href="%{url}">Noklikšķini šeit, lai rediģētu @pieminēšanu iestatījumus</a>
+    normal_excludes_mentioning_html: Ir atsevišķs iestatījums gadījumiem, kad kāds tevi {'@'}piemin (piem., atbildot uz tavu komentāru). <a href="%{url}">Noklikšķini šeit, lai rediģētu {'@'}pieminēšanu iestatījumus</a>
     loud_explained: Tu saņemsi e-pastu katru reizi, kad būs jauns komentārs, kāds nobalsos vai sāks aptauju vai pavedienu.
     explain_scope:
       thread: Tas maina, kad saņemsi paziņojumus par šo pavedienu
@@ -1917,7 +1917,7 @@ lv:
     role_option_members: Visi dalībnieki
     role_option_moderators: Moderatori un grupas administratori
     role_option_admins: Tikai grupas administratori
-    members_can_announce_help: Atļaut dalībniekiem paziņot visiem grupā par pavedienu vai @pieminot grupu
+    members_can_announce_help: Atļaut dalībniekiem paziņot visiem grupā par pavedienu vai {'@'}pieminot grupu
   group_export_modal:
     title: Eksportēt grupas datus
     body: |

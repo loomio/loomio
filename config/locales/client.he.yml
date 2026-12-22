@@ -564,7 +564,7 @@ he:
     quiet_desc: לְעוֹלָם לֹא
     loud_explained: תישלח אליך אימייל בכל פעם שתהיה תגובה חדשה, מישהו יצביע או יתחיל סקר או שרשור.
     when_would_you_like_to_be_emailed_poll_type: מתי תרצה לקבל אימייל לגבי %{poll_type} זה?
-    normal_excludes_mentioning_html: יש הגדרה נפרדת עבור מתי מישהו {'@'}מזכיר אותך (למשל, כאשר הוא משיב לך בתגובה). <a href="%{url}">לחץ כאן כדי לערוך הגדרות עבור @אזכורים.</a>
+    normal_excludes_mentioning_html: יש הגדרה נפרדת עבור מתי מישהו {'@'}מזכיר אותך (למשל, כאשר הוא משיב לך בתגובה). <a href="%{url}">לחץ כאן כדי לערוך הגדרות עבור {'@'}אזכורים.</a>
     changes_all_threads_and_polls_in_group: זה משנה את ההגדרה עבור כל השרשורים והסקרים בקבוצה.
     when_do_you_want_to_be_emailed: מתי אתה רוצה לקבל אימייל?
     what_the_options_mean: מה המשמעות של האפשרויות
@@ -1603,7 +1603,7 @@ he:
     role_option_moderators: מודרטורים ומנהלי קבוצה
     role_option_admins: מנהלי קבוצה בלבד
     who_can_add_members_help: בחירה אילו תפקידים יכולים להזמין אנשים להצטרף לקבוצה זו ולבדוק בקשות הצטרפות. מודרטורים עם הרשאה זו יכולים גם להסיר חברים רגילים.
-    members_can_announce_help: לאפשר לחברים ליידע את כולם בקבוצה על שרשור או באמצעות אזכור הקבוצה עם @
+    members_can_announce_help: לאפשר לחברים ליידע את כולם בקבוצה על שרשור או באמצעות אזכור הקבוצה עם {'@'}
   group_export_modal:
     title: יצוא נתונים מהקבוצה
     body: |

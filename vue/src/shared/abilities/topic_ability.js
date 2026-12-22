@@ -59,5 +59,11 @@ export default {
     return Session.isSignedIn() && topic.group().isEnabled() && !topic.lockedAt && !topic.discardedAt &&
       topic.membersInclude(user) && (topic.adminsInclude(user) || topic.topicable().authorId === user.id ||
         topic.group().membersCanEditDiscussions);
+  },
+
+  canMembersAutocomplete(topic) {
+    const user = Session.user();
+    return Session.isSignedIn() && !topic.group().isDiscarded() &&
+      topic.membersInclude(user) && (!topic.groupId || !!user.emailVerified);
   }
 };

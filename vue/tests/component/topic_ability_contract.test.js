@@ -18,7 +18,8 @@ abilityContract('topic_abilities', {
   pin: topic => TopicAbility.canPin(topic),
   unpin: topic => TopicAbility.canUnpin(topic),
   discard: topic => TopicAbility.canDiscard(topic),
-  update_tags: topic => TopicAbility.canUpdateTags(topic)
+  update_tags: topic => TopicAbility.canUpdateTags(topic),
+  members_autocomplete: topic => TopicAbility.canMembersAutocomplete(topic)
 }, (testCase, roles) => {
   let group;
   if (Object.keys(testCase.group).length) {
@@ -27,6 +28,7 @@ abilityContract('topic_abilities', {
       ...clientAttributes(settings),
       subscription: {allow_guests},
       isEnabled: () => true,
+      isDiscarded: () => false,
       parentOrSelf() { return this; },
       adminsInclude: () => roles.group_admin,
       moderatorsInclude: () => roles.group_moderator,

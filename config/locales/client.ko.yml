@@ -1750,7 +1750,7 @@ ko:
     role_option_members: 모든 멤버
     role_option_moderators: 모더레이터 및 그룹 관리자
     role_option_admins: 그룹 관리자만
-    members_can_announce_help: 멤버가 스레드나 그룹 @멘션으로 그룹의 모든 사람에게 알림을 보낼 수 있도록 허용합니다
+    members_can_announce_help: 멤버가 스레드나 그룹 {'@'}멘션으로 그룹의 모든 사람에게 알림을 보낼 수 있도록 허용합니다
   export_data_modal:
     title: 데이터를 어떻게 사용하시겠어요?
     as_csv: 스프레드시트에서 열기

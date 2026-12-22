@@ -96,12 +96,11 @@ describe('chart participation follows the selected results column', () => {
   });
 
   it('does not mount the results table or expose anonymous participation before closing', () => {
-    const {wrapper, participation} = mountPanel({
+    const {wrapper} = mountPanel({
       anonymous: true, weightedVoting: false, hideResults: 'until_closed',
       showResults: () => false, voteCountCast: undefined, participationPct: undefined
     });
     expect(wrapper.findComponent(ChartTable).exists()).toBe(false);
-    expect(participation()).not.toContain('33%');
-    expect(participation()).not.toContain('80%');
+    expect(wrapper.find('p.text-medium-emphasis.my-2').exists()).toBe(false);
   });
 });

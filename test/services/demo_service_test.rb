@@ -328,18 +328,73 @@ class DemoServiceTest < ActiveSupport::TestCase
     assert_equal "all-hands-avatar-devon.png", stale.uploaded_avatar.filename.to_s
   end
 
-  test "public showcase groups refresh atomically at stable handles" do
+  test "public showcase groups refresh atomically at stable handles and stable record keys" do
     first = DemoService.ensure_public_showcase!(template_key: "housing", handle: "demo-housing")
     assert_equal "demo-housing", first.handle
     assert_equal "open", first.group_privacy
     assert first.info["demo_group_public"]
     assert first.discussions.all? { |d| !d.topic.private? }
+    first_discussion_keys = first.discussions.pluck(:key).sort
+    first_poll_keys = first.polls.pluck(:key).sort
+    assert first_discussion_keys.all? { |k| k.start_with?("demo-housing-") }
+    assert first_poll_keys.all? { |k| k.start_with?("demo-housing-") }
 
     second = DemoService.ensure_public_showcase!(template_key: "housing", handle: "demo-housing", force: true)
     refute_equal first.id, second.id
     assert_equal "demo-housing", second.reload.handle
+    assert_equal first_discussion_keys, second.discussions.pluck(:key).sort
+    assert_equal first_poll_keys, second.polls.pluck(:key).sort
     refute Group.exists?(first.id)
     assert_equal 0, GroupHandleRedirect.where(handle: "demo-housing").count
+  end
+
+  test "voting public showcase preserves standalone anonymous and blind polls across refreshes" do
+    first = DemoService.ensure_public_showcase!(template_key: "voting", handle: "demo-voting")
+    assert_equal "demo-voting", first.handle
+
+    secret = Poll.find_by!(key: "demo-voting-secret-ballot")
+    assert secret.anonymous?
+    assert secret.active?
+    assert_equal "until_closed", secret.hide_results
+    assert_equal "Poll", secret.topic.topicable_type
+    assert_equal 5, secret.anonymous_ballots.count
+    assert_equal 9, secret.anonymous_poll_voters.count
+    assert_equal 5, secret.anonymous_poll_voters.where(ballot_submitted: true).count
+
+    stv = Poll.find_by!(key: "demo-voting-stv-election")
+    assert stv.anonymous?
+    assert stv.closed?
+    assert_equal "stv", stv.poll_type
+    assert_equal 7, stv.anonymous_ballots.count
+    assert stv.outcomes.exists?
+
+    blind = Poll.find_by!(key: "demo-voting-blind-priorities")
+    refute blind.anonymous?
+    assert blind.active?
+    assert_equal "until_closed", blind.hide_results
+    assert blind.shuffle_options?
+    assert_equal "Poll", blind.topic.topicable_type
+
+    budget_discussion = Discussion.find_by!(key: "demo-voting-blind-budget")
+    budget_poll = Poll.find_by!(key: "demo-voting-blind-budget-poll")
+    assert_equal budget_discussion.topic_id, budget_poll.topic_id
+    assert budget_poll.closed?
+
+    # Force-refresh destroys the old anonymous ballots and preserves all stable keys
+    second = DemoService.ensure_public_showcase!(template_key: "voting", handle: "demo-voting", force: true)
+    refute_equal first.id, second.id
+    refute Group.exists?(first.id)
+    assert_equal second.id, Poll.find_by!(key: "demo-voting-secret-ballot").group_id
+    assert_equal second.id, Poll.find_by!(key: "demo-voting-stv-election").group_id
+    assert_equal second.id, Poll.find_by!(key: "demo-voting-blind-priorities").group_id
+    assert_equal second.id, Discussion.find_by!(key: "demo-voting-blind-budget").group_id
+
+    # Claiming a private voting demo adds the user as an eligible voter on open anonymous & blind polls
+    actor = users(:user)
+    private_demo = DemoService.take_demo(actor, template_key: "voting")
+    private_secret = private_demo.polls.find_by!(anonymous: true, closed_at: nil)
+    assert private_secret.anonymous_poll_voters.exists?(voter: actor, ballot_submitted: false)
+    assert actor.ability.can?(:vote_in, private_secret)
   end
 
   test "public showcase serves pre-cached source translations to signed-out non-English visitors and survives daily refresh" do

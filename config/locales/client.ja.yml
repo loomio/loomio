@@ -563,7 +563,7 @@ ja:
     quiet_desc: 一度もない
     loud_explained: 新しいコメントが追加されたり、誰かが投票したり、アンケートやスレッドが開始されたりするたびに、メールが届きます。
     when_would_you_like_to_be_emailed_poll_type: この %{poll_type} についていつメールを受け取りたいですか?
-    normal_excludes_mentioning_html: 誰かがあなたに{'@'}メンションした場合（コメントで返信した場合など）には、別の設定があります。 <a href="%{url}">@メンションの設定を編集するには、こちらをクリックしてください。</a>
+    normal_excludes_mentioning_html: 誰かがあなたに{'@'}メンションした場合（コメントで返信した場合など）には、別の設定があります。 <a href="%{url}">{'@'}メンションの設定を編集するには、こちらをクリックしてください。</a>
     changes_all_threads_and_polls_in_group: これにより、グループ内のすべてのスレッドと投票の設定が変更されます。
     when_do_you_want_to_be_emailed: いつメールを受け取りたいですか?
     what_the_options_mean: オプションの意味
@@ -1598,7 +1598,7 @@ ja:
     role_option_members: すべてのメンバー
     role_option_moderators: モデレーターとグループ管理者
     role_option_admins: グループ管理者のみ
-    members_can_announce_help: メンバーがスレッドについて、またはグループを@メンションしてグループ全員に通知できるようにします
+    members_can_announce_help: メンバーがスレッドについて、またはグループを{'@'}メンションしてグループ全員に通知できるようにします
   group_export_modal:
     title: グループデータのエクスポート
     body: <p>グループのデータのコピーはいつでもダウンロードできます。<a href="https://help.loomio.org/en/user_manual/groups/data_export/">もっと詳しく調べてください。</a></p><p>グループの規模に応じて、完了までに数分かかります。準備が完了すると、ファイルをダウンロードするためのリンクが記載された電子メールが届きます。</p>
@@ -2052,7 +2052,7 @@ ja:
     header: グループを探索する
     search_placeholder: 公開グループを検索する
     single_search_result: "<strong>%{searchTerm} に一致する公開グループ 1 件:</strong>"
-    multiple_search_results: "{ <strong>%{searchTerm} に一致する %{resultCount} 個の公開グループ:</strong>"
+    multiple_search_results: "<strong>%{searchTerm} に一致する %{resultCount} 個の公開グループ:</strong>"
     no_results_found: "<strong>探しているグループが見つかりませんか?</strong>グループのプライバシーが「秘密」に設定されている場合、ここには表示されません。"
     newest_first: 新しい順
     biggest_first: 一番大きいものから

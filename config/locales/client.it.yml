@@ -573,7 +573,7 @@ it:
     normal_desc: Quando qualcuno mi avvisa
     quiet_desc: Mai
     when_would_you_like_to_be_emailed_poll_type: Quando desideri ricevere un'e-mail su questo %{poll_type}?
-    normal_excludes_mentioning_html: Esiste un'impostazione separata per quando qualcuno ti menziona con un "@" (ad esempio quando ti risponde in un commento). <a href="%{url}">Clicca qui per modificare le impostazioni per le @menzioni.</a>
+    normal_excludes_mentioning_html: Esiste un'impostazione separata per quando qualcuno ti menziona con un "{'@'}" (ad esempio quando ti risponde in un commento). <a href="%{url}">Clicca qui per modificare le impostazioni per le {'@'}menzioni.</a>
     loud_explained: Riceverai un'e-mail ogni volta che c'è un nuovo commento, qualcuno vota o avvia un sondaggio o una discussione.
     changes_all_threads_and_polls_in_group: In questo modo vengono modificate le impostazioni per tutti i thread e i sondaggi nel gruppo.
     when_do_you_want_to_be_emailed: Quando vuoi ricevere la nostra email?
@@ -1625,7 +1625,7 @@ it:
     role_option_members: Tutti i membri
     role_option_moderators: Moderatori e amministratori del gruppo
     role_option_admins: Solo amministratori del gruppo
-    members_can_announce_help: Permetti ai membri di avvisare tutti nel gruppo di una conversazione o @menzionando il gruppo
+    members_can_announce_help: Permetti ai membri di avvisare tutti nel gruppo di una conversazione o {'@'}menzionando il gruppo
   group_export_modal:
     title: Esporta i dati del gruppo
     body: <p>Puoi scaricare una copia dei dati del tuo gruppo in qualsiasi momento. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Scopri di più.</a></p><p> Il completamento richiede alcuni minuti, a seconda delle dimensioni del gruppo. Quando sarà pronto riceverai un'e-mail con un link per scaricare il file.</p>

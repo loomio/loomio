@@ -575,7 +575,7 @@ lt:
     quiet_option: Jokių el. laiškų apie šią giją (Išjungta)
     quiet_explained: Negausi el. laiškų, net jei kas nors bandys tau pranešti.
     normal_explained: Kai kas nors įveda tavo vardą diskusijos ar apklausos lauke „Pranešti“ arba {'@'}pamini grupę.
-    normal_excludes_mentioning_html: Yra atskiras nustatymas tam atvejui, kai kas nors tave {'@'}pamini (pvz., atsakant į tavo komentarą). <a href="%{url}">Spustelėk čia, kad pakeistum @paminėjimų nustatymus</a>
+    normal_excludes_mentioning_html: Yra atskiras nustatymas tam atvejui, kai kas nors tave {'@'}pamini (pvz., atsakant į tavo komentarą). <a href="%{url}">Spustelėk čia, kad pakeistum {'@'}paminėjimų nustatymus</a>
     loud_explained: Gausi el. laišką kaskart, kai atsiras naujas komentaras, kas nors balsuos arba pradės apklausą ar giją.
     explain_scope:
       thread: Tai pakeičia, kada gausi pranešimus apie šią giją
@@ -1917,7 +1917,7 @@ lt:
     role_option_members: Visi nariai
     role_option_moderators: Moderatoriai ir grupės administratoriai
     role_option_admins: Tik grupės administratoriai
-    members_can_announce_help: Leisk nariams pranešti visiems grupėje apie giją arba paminint grupę su @
+    members_can_announce_help: Leisk nariams pranešti visiems grupėje apie giją arba paminint grupę su {'@'}
   group_export_modal:
     title: Eksportuoti grupės duomenis
     body: |

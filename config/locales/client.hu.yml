@@ -566,7 +566,7 @@ hu:
     quiet_desc: Soha
     loud_explained: Minden alkalommal e-mailt fog kapni, amikor új megjegyzés érkezik, valaki szavaz, vagy szavazást vagy témát indít.
     when_would_you_like_to_be_emailed_poll_type: 'Mikor szeretne e-mailt kapni erről: %{poll_type}?'
-    normal_excludes_mentioning_html: Külön beállítás vonatkozik arra az esetre, ha valaki {'@'}megemlít téged (pl. amikor valaki válaszol neked egy hozzászólásban). <a href="%{url}">Kattints ide az @megemlítések beállításainak szerkesztéséhez.</a>
+    normal_excludes_mentioning_html: Külön beállítás vonatkozik arra az esetre, ha valaki {'@'}megemlít téged (pl. amikor valaki válaszol neked egy hozzászólásban). <a href="%{url}">Kattints ide az {'@'}megemlítések beállításainak szerkesztéséhez.</a>
     changes_all_threads_and_polls_in_group: Ez megváltoztatja a csoport összes hozzászólásláncának és szavazásának beállítását.
     when_do_you_want_to_be_emailed: Mikor szeretnél e-mailt kapni?
     what_the_options_mean: Mit jelentenek a lehetőségek
@@ -1605,7 +1605,7 @@ hu:
     role_option_members: Minden tag
     role_option_moderators: Moderátorok és csoportadminok
     role_option_admins: Csak csoportadminok
-    members_can_announce_help: Engedélyezd a tagoknak, hogy értesítsék a csoport minden tagját egy szálról vagy a csoport @említésével
+    members_can_announce_help: Engedélyezd a tagoknak, hogy értesítsék a csoport minden tagját egy szálról vagy a csoport {'@'}említésével
   group_export_modal:
     title: Csoport adatok letöltése
     body: <p>A csoport adatainak másolatát bármikor letöltheti. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Tudj meg többet.</a></p><p> A kitöltése a csoport méretétől függően néhány percet vesz igénybe. Ha készen áll, e-mailben kap egy linket a fájl letöltéséhez.</p>

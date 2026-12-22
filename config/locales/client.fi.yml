@@ -564,7 +564,7 @@ fi:
     quiet_desc: Ei koskaan
     loud_explained: Saat sähköpostin aina, kun tulee uusi kommentti, joku äänestää tai aloittaa kyselyn tai viestiketjun.
     when_would_you_like_to_be_emailed_poll_type: Milloin haluaisit saada sähköpostia tästä %{poll_type}?
-    normal_excludes_mentioning_html: Maininnoille (esim. kommentissa vastaamiselle) on oma asetus. <a href="%{url}">Voit muokata @mainintojen asetuksia napsauttamalla tästä</a> .
+    normal_excludes_mentioning_html: Maininnoille (esim. kommentissa vastaamiselle) on oma asetus. <a href="%{url}">Voit muokata {'@'}mainintojen asetuksia napsauttamalla tästä</a> .
     changes_all_threads_and_polls_in_group: Tämä muuttaa asetuksia kaikille ryhmän keskusteluketjuille ja kyselyille.
     when_do_you_want_to_be_emailed: Milloin haluat sähköpostin?
     what_the_options_mean: Mitä vaihtoehdot tarkoittavat
@@ -1599,7 +1599,7 @@ fi:
     role_option_members: Kaikki jäsenet
     role_option_moderators: Moderaattorit ja ryhmän ylläpitäjät
     role_option_admins: Vain ryhmän ylläpitäjät
-    members_can_announce_help: Salli jäsenten ilmoittaa kaikille ryhmässä ketjusta tai @mainitsemalla ryhmän
+    members_can_announce_help: Salli jäsenten ilmoittaa kaikille ryhmässä ketjusta tai {'@'}mainitsemalla ryhmän
   group_export_modal:
     title: Vie ryhmätiedot
     body: <p>Voit ladata kopion ryhmäsi tiedoista milloin tahansa. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Lue lisää.</a></p><p> Suorittaminen kestää muutaman minuutin ryhmäsi koosta riippuen. Kun se on valmis, saat sähköpostin, jossa on linkki tiedoston lataamiseen.</p>
