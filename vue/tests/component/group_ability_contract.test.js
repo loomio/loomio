@@ -20,7 +20,8 @@ abilityContract('group_abilities', {
   notify: group => GroupAbility.canNotify(group),
   add_subgroup: group => GroupAbility.canAddSubgroup(group),
   join: group => GroupAbility.canJoin(group),
-  request_membership: group => GroupAbility.canRequestMembership(group)
+  request_membership: group => GroupAbility.canRequestMembership(group),
+  members_autocomplete: group => GroupAbility.canMembersAutocomplete(group)
 }, (testCase, roles) => {
   const {subscription, ...attributes} = testCase.group;
   const group = new GroupModel({...clientAttributes(attributes), subscription});

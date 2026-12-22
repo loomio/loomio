@@ -1,5 +1,6 @@
 <script lang="js">
 import { defineAsyncComponent } from 'vue'
+import { canMentionFor } from '@/components/lmo_textarea/composables/useMentioning'
 
 export default {
   emits: ['draft-text'],
@@ -25,6 +26,9 @@ export default {
   computed: {
     format() {
       return this.model[`${this.field}Format`];
+    },
+    mentionsAllowed() {
+      return this.allowMentions && canMentionFor(this.model);
     }
   }
 };
@@ -42,7 +46,7 @@ div
       :placeholder="placeholder"
       :maxLength="maxLength"
       :autofocus="autofocus"
-      :allow-mentions="allowMentions"
+      :allow-mentions="mentionsAllowed"
       @draft-text="$emit('draft-text', $event)"
     )
       template(v-for="(_, name) in $slots" v-slot:[name]="slotProps")
@@ -57,7 +61,7 @@ div
       :placeholder="placeholder"
       :maxLength="maxLength"
       :autofocus="autofocus"
-      :allow-mentions="allowMentions"
+      :allow-mentions="mentionsAllowed"
     )
       template(v-for="(_, name) in $slots" v-slot:[name]="slotProps")
         slot(v-if="slotProps" :name="name" v-bind="slotProps")

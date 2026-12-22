@@ -1,6 +1,9 @@
 import { ref, onMounted, unref, nextTick } from 'vue';
 import { uniqBy, debounce } from 'lodash-es';
 import Records from '@/shared/services/records';
+import Session from '@/shared/services/session';
+import TopicAbility from '@/shared/abilities/topic_ability';
+import GroupAbility from '@/shared/abilities/group_ability';
 import getCaretCoordinates from 'textarea-caret';
 import {
   extractMdMentionQuery,
@@ -11,6 +14,32 @@ import {
 } from '@/shared/helpers/mention_suggestions.mjs';
 
 export { mentionItemKey, mentionItemsMatching };
+
+export function canMentionFor(model) {
+  if (!model || !Session.isSignedIn()) { return false; }
+
+  if (model.isA('comment')) {
+    return TopicAbility.canMembersAutocomplete(model.topic());
+  }
+
+  if (model.isA('stance', 'outcome')) {
+    return TopicAbility.canMembersAutocomplete(model.poll().topic());
+  }
+
+  if (model.topicId) {
+    return TopicAbility.canMembersAutocomplete(model.topic());
+  }
+
+  if (model.groupId) {
+    return GroupAbility.canMembersAutocomplete(model.group());
+  }
+
+  if (model.isA('group') && model.id) {
+    return GroupAbility.canMembersAutocomplete(model);
+  }
+
+  return false;
+}
 
 export function mentionNamedIdFor(model) {
   if (model.isA('comment')) {
@@ -65,8 +94,10 @@ export function useCommonMentioning(model, allowMentions = true) {
   const suggestionListStyles = ref({});
   const fetchingMentions = ref(false);
 
+  const canMention = () => Boolean(unref(allowMentions) && canMentionFor(model.value));
+
   const fetchMentionableNow = () => {
-    if (!unref(allowMentions)) { return; }
+    if (!canMention()) { return; }
     if (!query.value && mentionsCache.value.length > 0) { return; }
     fetchingMentions.value = true;
     fetchMentionItems(model.value, (query.value || '').toLowerCase()).then(rows => {
@@ -80,7 +111,7 @@ export function useCommonMentioning(model, allowMentions = true) {
   const fetchMentionable = debounce(fetchMentionableNow, 500);
 
   onMounted(() => {
-    if (unref(allowMentions)) { fetchMentionableNow(); }
+    if (canMention()) { fetchMentionableNow(); }
   });
 
   const updateMentions = () => {

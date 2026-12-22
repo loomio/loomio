@@ -7,7 +7,7 @@ require_relative "ability_contract_helper"
 class TopicAbilityContractTest < ActiveSupport::TestCase
   include AbilityContractHelper
 
-  ACTIONS = %i[update announce add_guests move move_comments pin unpin discard update_tags attach_files].freeze
+  ACTIONS = %i[update announce add_guests move move_comments pin unpin discard update_tags attach_files members_autocomplete].freeze
   GROUP_SETTINGS = {
     "permissive" => {members_can_announce: true, members_can_add_guests: true, members_can_edit_discussions: true},
     "restrictive" => {members_can_announce: false, members_can_add_guests: false, members_can_edit_discussions: false}

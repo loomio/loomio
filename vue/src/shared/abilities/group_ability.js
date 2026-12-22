@@ -79,5 +79,10 @@ export default {
 
   canRequestMembership(group) {
     return group.isEnabled() && (group.membershipGrantedUpon === 'approval') && this.canShow(group);
+  },
+
+  canMembersAutocomplete(group) {
+    const user = Session.user();
+    return Session.isSignedIn() && group.isEnabled() && !!user.emailVerified && group.membersInclude(user);
   }
 };

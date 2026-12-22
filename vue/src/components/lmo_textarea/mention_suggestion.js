@@ -2,7 +2,7 @@ import { onMounted, reactive, unref } from 'vue';
 import { uniqBy } from 'lodash-es';
 import { VueRenderer } from '@tiptap/vue-3';
 import MentionSuggestionList from './mention_suggestion_list.vue';
-import { fetchMentionItems } from './composables/useMentioning';
+import { canMentionFor, fetchMentionItems } from './composables/useMentioning';
 import {
   isLinkableMention,
   isValidMentionQuery,
@@ -61,14 +61,17 @@ export function useMentionSuggestion(model, allowMentions = true) {
     itemsCached.splice(0, itemsCached.length, ...merged);
   };
 
+  const canMention = () => Boolean(unref(allowMentions) && canMentionFor(model.value));
+
   const loadItems = async query => {
-    if (!unref(allowMentions)) { return []; }
+    if (!canMention()) { return []; }
     const rows = await fetchMentionItems(model.value, query);
     mergeItems(rows);
     return mentionItemsMatching(itemsCached, query);
   };
 
   const loadInitialItems = () => {
+    if (!canMention()) { return Promise.resolve([]); }
     if (itemsCached.length) { return Promise.resolve(itemsCached); }
     if (itemsInitialPromise) { return itemsInitialPromise; }
 
@@ -79,7 +82,7 @@ export function useMentionSuggestion(model, allowMentions = true) {
   };
 
   onMounted(() => {
-    if (unref(allowMentions)) { loadInitialItems(); }
+    if (canMention()) { loadInitialItems(); }
   });
 
   const listProps = props => ({
@@ -96,7 +99,7 @@ export function useMentionSuggestion(model, allowMentions = true) {
     },
     suggestion: {
       allowSpaces: true,
-      shouldShow: ({ query }) => unref(allowMentions) && isValidMentionQuery(query),
+      shouldShow: ({ query }) => canMention() && isValidMentionQuery(query),
       command: insertMentionSelection,
       debounce: 500,
       initialItems: itemsCached,

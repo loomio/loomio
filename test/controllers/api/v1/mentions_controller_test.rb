@@ -1,14 +1,16 @@
 require 'test_helper'
 
 class Api::V1::MentionsControllerTest < ActionController::TestCase
-  test "returns redirect when signed out" do
+  test "returns unauthorized json when signed out" do
     topic = topics(:discussion_topic)
 
     get :index, params: { topic_id: topic.id }
-    assert_response :redirect
+    assert_response :unauthorized
+    assert_kind_of Hash, JSON.parse(response.body)
 
     get :count, params: { topic_id: topic.id, handles_cmr: users(:admin).username }
-    assert_response :redirect
+    assert_response :unauthorized
+    assert_kind_of Hash, JSON.parse(response.body)
   end
 
   test "public topic members cannot be enumerated by non-members" do
@@ -16,13 +18,15 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
 
     get :index, params: { topic_id: topics(:public_discussion_topic).id, q: '' }, format: :json
 
-    assert_response :redirect
+    assert_response :forbidden
+    assert_kind_of Hash, JSON.parse(response.body)
 
     get :count, params: {
       topic_id: topics(:public_discussion_topic).id,
       handles_cmr: users(:admin).username
     }
-    assert_response :redirect
+    assert_response :forbidden
+    assert_kind_of Hash, JSON.parse(response.body)
   end
 
   test "unverified direct-topic participants can use mention autocomplete" do
@@ -53,7 +57,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     sign_in users(:alien)
     get :index, params: { topic_id: discussion.topic_id }
 
-    assert_response :redirect
+    assert_response :forbidden
   end
 
   test "returns something when signed in" do
@@ -362,7 +366,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
       comment_id: comment.id,
       handles_cmr: newly_mentioned.username
     }
-    assert_response :redirect
+    assert_response :forbidden
   end
 
   test "returns filtered results" do
@@ -624,15 +628,15 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
 
   test "thread_targets requires sign-in and topic show permission" do
     get :thread_targets, params: { target_topic_id: topics(:discussion_topic).id }
-    assert_response :redirect
+    assert_response :unauthorized
 
     sign_in users(:alien)
     get :thread_targets, params: { target_topic_id: topics(:discussion_topic).id }
-    assert_response :redirect
+    assert_response :forbidden
 
     sign_in users(:former_guest_loud)
     get :thread_targets, params: { target_topic_id: topics(:discussion_topic).id }
-    assert_response :redirect
+    assert_response :forbidden
   end
 
   test "thread_targets returns headings, polls, pinned items, and comments with filtering" do
@@ -925,12 +929,12 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
 
     # Unauthenticated request is rejected
     get :group_targets, params: { target_group_id: group.id }
-    assert_response :redirect
+    assert_response :unauthorized
 
     # Non-member cannot inspect headings of a secret subgroup
     sign_in users(:member_normal)
     get :group_targets, params: { target_group_id: secret_subgroup.id }
-    assert_response :redirect
+    assert_response :forbidden
 
     # Visible group returns real and bold-line headings and supports q filtering
     get :group_targets, params: { target_group_id: group.id }

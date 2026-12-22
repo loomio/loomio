@@ -1,4 +1,7 @@
-class Api::V1::MentionsController < ApplicationController
+class Api::V1::MentionsController < Api::V1::RestfulController
+  include PrettyUrlHelper
+  before_action :require_current_user
+
   # return mentionables to the client
 
   def index
@@ -71,9 +74,6 @@ class Api::V1::MentionsController < ApplicationController
   end
 
   def thread_targets
-    authenticate_user!
-    return if performed?
-
     target_topic = Topic.find(params.require(:target_topic_id))
     current_user.ability.authorize!(:show, target_topic)
     topicable = target_topic.topicable
@@ -88,9 +88,6 @@ class Api::V1::MentionsController < ApplicationController
   end
 
   def group_targets
-    authenticate_user!
-    return if performed?
-
     target_group = Group.enabled.find(params.require(:target_group_id))
     current_user.ability.authorize!(:show, target_group)
 
