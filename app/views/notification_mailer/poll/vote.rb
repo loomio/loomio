@@ -54,7 +54,7 @@ class Views::NotificationMailer::Poll::Vote < Views::ApplicationMailer::Componen
         end
       end
 
-      if @poll.wip?
+      if @poll.draft?
         p { plain t(:"poll_common_action_panel.draft_mode", poll_type: t("poll_types.#{@poll.poll_type}")) }
       end
     end

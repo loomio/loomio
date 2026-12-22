@@ -209,14 +209,14 @@ hr:
     proposal: prijedlog
     count: uključiti se
     check: provjera stava
-    poll: anketa
     dot_vote: raspodjela bodova
     meeting: anketa o terminu
     ranked_choice: rangirani izbor
-    score: ocjenjivanje
     question: krug pitanja
-    stv: STV izbori
     event: događaj
+    poll: višestruki izbor
+    stv: izbori
+    score: anketa s ocjenama
   common:
     value: "%{value}"
     admin_menu: Admin menu
@@ -1123,6 +1123,8 @@ hr:
       poll_announced:
         title: Poziv na glasanje
         helptext: Koga biste željeli pozvati da glasa?
+      added_without_notification: "%{count} osoba bit će dodano bez obavijesti."
+      added_without_notification_singular: 1 osoba bit će dodana bez obavijesti.
     members_list:
       title: Podijeljeno sa
       last_notified: Obaviješten
@@ -2081,14 +2083,14 @@ hr:
     check_title: Provjera stava
     poll_title: Anketa
     meeting: Sastanak
-    score_title: Ocjenjivanje
     dot_vote_title: Raspodjela bodova
     meeting_title: Anketa o terminu
     ranked_choice_title: Rangirani izbor
     gradients_of_agreement_title: Gradijenti slaganja
     majority_title: Većina
-    stv_title: STV izbori
     event_title: Događaj
+    score_title: Anketa s ocjenama
+    stv_title: Izbori
   poll_option_form:
     edit_option: Opcija uređivanja
     option_name: Naziv opcije
@@ -2097,9 +2099,7 @@ hr:
     icon: Ikona
     meaning: Značenje
     please_select_an_icon: Odaberite ikonu
-    meaning_hint: Rečenica ili dvije koje objašnjavaju što znači odabir ove opcije. Neobavezno
     prompt: Upit za razlog
-    prompt_hint: Pitanje koje će potaknuti birače da podijele svoje obrazloženje ili preispitaju svoje stajalište. Neobavezno
     thumb_up: Palac gore
     thumb_down: Palac dolje
     thumb_sideways: Palac u stranu
@@ -2137,10 +2137,6 @@ hr:
     less_than: Manje od
     must_be_less_than_100: Mora biti manje od 100%
     must_be_greater_than_0: Mora biti veće od 0%
-    exclude_from_votes_cast: Isključite iz danih glasova
-    exclude_from_votes_cast_hint: I dalje se računa za kvorum, ali je isključeno iz '% danih glasova'
-    exclude_from_vote_weight_cast_hint: I dalje se računa za kvorum, ali je isključeno iz '% težine danih glasova'
-    excluded_from_votes_cast: Isključeno iz danih glasova
     requirement_excluding: "%{requirement} (isključujući %{excluded})"
     name_gt_eligible_vote_weight: "%{name} treba više od %{percent}% težine glasova s pravom glasa"
     name_lt_eligible_vote_weight: "%{name} mora dobiti manje od %{percent}% težine glasova s pravom glasa"
@@ -2154,6 +2150,11 @@ hr:
     name_gt_voter_percent: "%{name} treba više od %{percent}% birača s pravom glasa"
     name_lt_score_percent: "%{name} mora dobiti manje od %{percent}% danih glasova"
     name_lt_voter_percent: "%{name} mora dobiti manje od %{percent}% birača s pravom glasa"
+    meaning_hint: Neobavezna rečenica ili dvije koje objašnjavaju što znači odabir ove opcije
+    prompt_hint: Neobavezan upit prikazan biračima pri obrazlaganju njihova glasa
+    exclude_from_votes_cast: Ubrojite samo u kvorum
+    exclude_from_votes_cast_hint: Ne smanjuje postotke drugih opcija
+    excluded_from_votes_cast: Ubraja se samo u kvorum
   poll_common:
     write_your_response: Napišite svoj odgovor
     rank_at_least_one_candidate: Rangirajte barem jednog kandidata
@@ -2404,6 +2405,7 @@ hr:
     anonymous_voting_participant_notice: Glasanje je anonimno. Ne možete pregledati ili promijeniti svoj glas nakon što ga pošaljete. Rezultati nisu dostupni dok se glasanje ne završi.
     votes_have_different_weights: Glasovi u ovoj anketi imaju različitu težinu, pa neki vrijede više od drugih.
     no_voters_yet: Još nisu dodani birači za ovaj %{poll_type}.
+    voting_not_open_yet: Glasanje još nije otvoreno
   poll_common_collapsed:
     by_who: "%{name}"
   poll_common_calendar_invite:
@@ -2566,7 +2568,6 @@ hr:
   poll_meeting_time_field:
     add_time_slot: Dodajte vremenski odsjek
     new_time_slot: Novi termin
-    closing_hour: Zatvaranje
   poll_proposal_vote_form:
     default_reason_placeholder: Molimo objasnite svoje obrazloženje
     abstain_reason_placeholder: Obavijestite ljude zašto se odustajete od ove odluke
@@ -3040,21 +3041,22 @@ hr:
       question_hint: Pozovite nas da postavljamo pitanja i komentare o vašem prijedlogu
       show_thumbs: Pokazivanje palčeva
       show_thumbs_hint: Birači biraju palac gore, dolje, bočno ili ruku gore
-      choose: Odabir
       simple_poll: Jednostavna anketa
       choose_hint: Birači biraju najbolju opciju (ili opcije)
-      score: Ocjenjivanje
       score_hint: Birači dodjeljuju bodove svakoj opciji
-      allocate: Raspodjela
       allocate_hint: Birači raspoređuju određeni broj bodova između opcija
       ranked_choice: Rangirani izbor
       ranked_choice_hint: Birači slažu opcije redom od najpoželjnijih do najmanje poželjnih
       time_poll: Anketa o terminu
       time_poll_hint: Birači navode kada su dostupni za sastanak
-      rank: Rangiranje
       time: Vrijeme
-      stv: STV izbori
-      stv_hint: Proporcionalno odaberite više pobjednika koristeći jedan prenosivi glas
+      choose: Višestruki izbor
+      rank: Rangiranje
+      score: Anketa s ocjenama
+      allocate: Raspodjela bodova
+      stv: Izbori
+      stv_hint: Izaberite jednog ili više pobjednika metodom jednog prenosivog glasa (STV)
+      event_rsvp: Potvrda dolaska na događaj
     process: Proces
     process_name: Naslov predloška
     process_name_hint: Kako se zove ovaj predložak? Npr. Savjet o ulozi, Provjera temperature, Odobrenje zapisnika
@@ -3083,8 +3085,6 @@ hr:
     stance_reason_disabled: Onemogućeno
     stance_reason_is_required: Molimo vas da navedete razlog svog glasa
     limit_reason_length: Ograničite razlog na maksimalno 500 znakova
-    save_poll: Spremi anketu
-    start_poll_type: Početak %{poll_type}
     share_poll_type: Podijeli %{poll_type}
     update: Ažurirati
     add_voters: Dodaj birače
@@ -3092,7 +3092,6 @@ hr:
     no_notifications_warning: Birači neće biti obaviješteni. Ovo je korisno ako provodite puno anketa i planirate kasnije obavijestiti sve.
     count_voters_added: Dodano je %{count} birača
     poll_type_created: "%{poll_type} kreiran"
-    poll_type_started: "%{poll_type} je započeo"
     poll_type_updated: "%{poll_type} ažurirano"
     reason_prompt: Upit za razlog
     each_option_has_own_reason_prompt: Svaka opcija ima svoj upit za razlog. Uredite opciju da biste je vidjeli ili promijenili.
@@ -3109,10 +3108,6 @@ hr:
     hide_results_description: Ako želite da ljudi glasaju bez da vide kako su drugi glasali, možete sakriti rezultate.
     process_helptext: Navedite i opišite postupak koji se koristi za provođenje ove ankete.
     reminder_helptext: Pošaljite obavijest 'Uskoro zatvara' 24 sata prije roka. To može povećati sudjelovanje i stvoriti priliku ljudima da preispitaju svoj stav.
-    voting_duration: Trajanje
-    voting_duration_hint: Kada se otvara, a kada zatvara glasanje?
-    more_settings: Više postavki
-    create_poll_type: Kreiraj %{poll_type}
     notify_voters_when_voting_opens: Obavijestite birače kada je otvoreno glasanje
     voters_notified_when_opens: Birači će biti obaviješteni kada se otvori glasanje
     who_may_vote: Tko može glasati na ovom %{poll_type}?
@@ -3147,7 +3142,6 @@ hr:
     set_all_vote_weights_the_same: Postavi sve težine glasova na istu razinu
     member_vote_weights_hint: Birači bez trenutnog članstva u grupi dobivaju težinu glasa 1
     weighted_voting: Ponderirano glasanje
-    weighted_voting_is_not_available_with_anonymous_voting: Ponderirano glasanje nije dostupno uz anonimno glasanje
     use_weighted_voting: Koristite ponderirano glasanje
     weighted_voting_off_warning: Isključivanjem ponderiranog glasanja svaka težina glasa postavlja se na 1. Sve težine glasova koje ste promijenili za ovu anketu bit će izgubljene.
     weighted_voting_on_group: Uključivanjem ponderiranog glasanja kopira se zadana težina glasa svakog člana. Ostali glasači dobivaju težinu glasa od 1.
@@ -3166,6 +3160,31 @@ hr:
     new_group_members_receive_votes: Novi članovi grupe automatski dobivaju glas
     new_thread_members_receive_votes: Novi članovi niti automatski dobivaju glas
     no_delegates_in_group_hint: Ovaj predložak zadano odabire delegate, ali još nijedan član ove grupe nije označen kao delegat.
+    anonymous_weighted_voting_note: Kod anonimnog glasanja rezultati prikazuju samo ponderirane zbrojeve, a težine glasova zaključavaju se kad se glasanje otvori. Jedinstvene ili velike težine ipak mogu otkriti kako su neki ljudi glasali.
+    wizard_steps_label: Koraci postavljanja ankete
+    wizard_step_details: Pojedinosti
+    wizard_step_voters: Birači
+    wizard_step_open_and_close: Otvaranje i zatvaranje
+    next_voters: 'Dalje: Birači'
+    next_open_and_close: 'Dalje: Otvaranje i zatvaranje'
+    open_and_close: Otvaranje i zatvaranje
+    change_closing_time: Promijenite vrijeme zatvaranja
+    when_does_voting_open: Kada se glasanje otvara?
+    when_does_voting_close: Kada se glasanje zatvara?
+    voting_opened_at: Glasanje je otvoreno %{time}
+    open_voting: Otvorite glasanje
+    open_voting_now: Otvorite glasanje odmah
+    schedule_opening_time: Zakažite vrijeme otvaranja
+    schedule_voting: Zakažite glasanje
+    save_as_draft_open_later: Spremite kao skicu (otvorite kasnije)
+    save_draft: Spremite skicu
+    poll_saved_as_draft: Spremljeno kao skica
+    save_as_draft_hint: Anketa će biti spremljena neotvorena bez slanja obavijesti. Možete urediti pojedinosti, prilagoditi težine glasova i otvoriti glasanje kada budete spremni.
+    custom_weights_draft_hint: Za postavljanje prilagođenih težina glasova prije otvaranja glasanja odaberite Spremite kao skicu u sljedećem koraku.
+    direct_poll_self_voter_hint: Automatski ćete biti uključeni kao birač. Dodajte ostale koje želite pozvati po imenu ili e-adresi.
+    add_voters_before_opening: Dodajte barem jednog birača prije otvaranja glasanja
+    voting_opened: Glasanje je otvoreno
+    voting_scheduled: Glasanje je zakazano
   poll_receipts_page:
     participation_status_requires_min_votes: Ovo pokazuje tko je imao pravo glasa. Je li svaka osoba glasala prikazuje se tek kada su glasale najmanje %{count} osobe.
     see_votes_if_quorum_reached: Ako je glasanje zatvoreno i postignut je kvorum, vidjet ćete tko je glasao.
@@ -3273,11 +3292,8 @@ hr:
     oauth_cancelled: Prijava je otkazana
     switching_accounts: Prebacivanje računa. Prijavite se s novim podacima računa.
   poll_common_opening_at_field:
-    voting_opens_immediately: Glasanje se otvara odmah
     opening_date: Datum otvaranja
     opening_hour: Vrijeme otvaranja
-    scheduled_hint: Anketa će biti vidljiva, ali neće se moći glasati do vremena otvaranja.
-    draft_hint: Ova anketa bit će spremljena kao nacrt. Postavite datum otvaranja ili označite "Glasanje se otvara odmah" kada budete spremni za početak glasanja.
   strand_members_list:
     notify_members_or_invite_guests_info: Obavijestite članove grupe po imenu ili pozovite nečlanove putem adrese e-pošte. Pozvani gosti mogu sudjelovati u ovoj temi, ali neće imati pristup drugim temama grupe.
     notify_members_info: Unesite imena članova grupe kako biste ih obavijestili o ovoj temi.

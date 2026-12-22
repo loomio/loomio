@@ -82,6 +82,7 @@ function makePoll(overrides = {}) {
     isOpened: () => !closedAt && !discardedAt,
     isVotable: () => !closedAt && !discardedAt,
     isScheduled: () => false,
+    isDraft: () => false,
     closingAt: new Date('2027-01-01T00:00:00Z'),
     iCanVote: () => true,
     iHaveVoted: () => false,

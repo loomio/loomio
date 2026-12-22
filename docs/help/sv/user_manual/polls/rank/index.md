@@ -1,28 +1,28 @@
 ---
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: 5296961241b2ffce
-  when-to-use-rank: 2fbdf5f410363cfc
+  when-to-use-rank: 8e1a1297c478f3cc
   example-rank-bottle-designs: 524bfbb66a409226
   set-up-the-poll: 76f4c7fa3b35dbc8
   vote: 731decc06d28e32a
   read-the-results: 25904a21afad5ac2
   share-an-outcome: 4facade1da716ee9
 title: Rangordning
-title_source: a4130d7d2c3a137f
+title_source: 256dc1a57370350e
 title_generated: 77f8558d19425608
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Använd Rangordning när preferensordningen spelar roll och du vill ha en samlad
 - välja reservalternativ tillsammans med ett förstahandsval; eller
 - göra om en lång lista till en rangordnad kortlista.
 
-Rangordning använder en poängbaserad ordning, inte proportionell representation. Använd ett [STV-val](/en/user_manual/polls/stv/) för att välja flera personer och samtidigt låta olika grupper av väljare bli representerade.
+Rangordning använder en poängbaserad ordning, inte proportionell representation. Använd ett [Val](/en/user_manual/polls/stv/) för att välja en eller flera personer med Single Transferable Vote (STV).
 
 <!-- translation-section: example-rank-bottle-designs -->
 

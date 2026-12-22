@@ -238,11 +238,10 @@ test('stv_round_details', async ({ page, manual: screenshot }) => {
 
 test('anonymous_setting', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_anonymous_stv?mode=setting');
-  await page.locator('.poll-common-form__more-settings').click();
   await expect(page.locator('.poll-settings-anonymous')).toBeVisible();
   await screenshot.captureRegion(
     'polls/anonymous_voting/anonymous_setting',
-    ['.poll-common-form__more-settings', '.poll-settings-anonymous'],
+    ['.poll-common-form__settings', '.poll-settings-anonymous'],
     {
       width: 1100,
       height: 1500,

@@ -260,7 +260,7 @@ en:
       process_subtitle: Find the most popular option
       process_subtitle_v2: Measure popularity with a single or multiple choice poll
       process_introduction: <p>Find the most popular option or options with a single or multiple choice poll.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#simple-poll">Read more about Simple poll</a>.</p>
-      process_introduction_v2: "<p><strong>Choose</strong> helps you find the most popular option. Participants pick from a list — you can configure whether they select one or multiple options.</p><p><a target=\"_blank\" href=\"/docs/en/user_manual/polls/proposal_types#simple-poll\">Read more about Choose</a>.</p>"
+      process_introduction_v2: "<p><strong>Multiple choice</strong> helps you find the most popular option. Participants pick from a list — you can configure whether they select one or multiple options.</p><p><a target=\"_blank\" href=\"/docs/en/user_manual/polls/proposal_types#simple-poll\">Read more about Multiple choice</a>.</p>"
       title: Where should the focus of our strategic direction be?
       details: <h3 id="what-is-this-poll-about"><strong>What is this poll about?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Why is this important?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>What are you asking people to do?</strong></h3><p></p><p>Choose the option(s) you favor.</p>
     score_poll:
@@ -268,15 +268,15 @@ en:
       process_subtitle_v2: Measure the level of support for each option
       process_subtitle_v3: Ask voters to rate how much they support each option
       process_introduction: <p>Use Score poll when you want to survey people for their desire, preference or interest in each option.</p><p><span>Participants are asked to evaluate each option and assign a score by moving a slider along a scale.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Read more about Score poll</a>.</p>
-      process_introduction_v2: "<p><strong>Score</strong> lets you measure the group's level of support for each option. Participants evaluate every option by assigning a score on a sliding scale, so you can see not just what people prefer, but by how much.</p><p><a target=\"_blank\" href=\"/docs/en/user_manual/polls/proposal_types#score-poll\">Read more about Score poll</a>.</p>"
+      process_introduction_v2: "<p><strong>Rating poll</strong> lets you measure the group's level of support for each option. Participants evaluate every option by assigning a score on a sliding scale, so you can see not just what people prefer, but by how much.</p><p><a target=\"_blank\" href=\"/docs/en/user_manual/polls/proposal_types#score-poll\">Read more about Rating poll</a>.</p>"
       title: Assessing how decisions are made in our organization
       details: <h3 id="what-is-this-poll-about"><strong>What is this poll about?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Why is this important?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>What are you asking people to do?</strong></h3><p></p><p>Choose the option(s) you favor.</p>
     dot_vote:
       process_subtitle: Allocate a budget of points to reveal priorities
       process_subtitle_v2: Reveal priorities when there are trade-offs
-      process_subtitle_v3: Reveal priorities when there are trade-offs. Also known as dot voting.
+      process_subtitle_v3: Allocate a budget of points to reveal priorities
       process_introduction: <p>Dot vote can be used to allocate a limited resource across a number of options. It goes beyond a simple poll by helping participants appreciate there is a constraint when selecting options.</p><p>Participants are each given a budget of points to allocate.</p><p>Participants can allocate all their points to a single option or spread them over multiple options.</p><p>Participants may not exceed their budget so they must consider how they allocate their points carefully.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#dot-vote">Read more about Dot vote</a>.</p>
-      process_introduction_v2: "<p><strong>Allocate</strong> helps you understand a group's priorities when there are trade-offs. Each participant gets a budget of points to spread across the options — they can go all-in on one option or distribute their points across several. Because the budget is limited, every point spent is a genuine signal of priority.</p><p><a target=\"_blank\" href=\"/docs/en/user_manual/polls/proposal_types#dot-vote\">Read more about Allocate</a>.</p>"
+      process_introduction_v2: "<p><strong>Dot vote</strong> helps you understand a group's priorities when there are trade-offs. Each participant gets a budget of points to spread across the options — they can go all-in on one option or distribute their points across several. Because the budget is limited, every point spent is a genuine signal of priority.</p><p><a target=\"_blank\" href=\"/docs/en/user_manual/polls/proposal_types#dot-vote\">Read more about Dot vote</a>.</p>"
       title: Choosing themes for our conference
       details: <h3 id="what-is-this-poll-about"><strong>What is this poll about?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Why is this important?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>What are you asking people to do?</strong></h3><p></p><p>In this poll you have a budget of points to allocate to the options you prefer. You can allocate all points on one option or spread them out.</p>
     ranked_choice:
@@ -284,12 +284,12 @@ en:
       process_subtitle_v2: Find the group's order of preference
       process_subtitle_v3: Order options from most to least preferred
       process_introduction: <p>Ranked choice is useful when you have a large number of options, or are holding an election.</p><p>Voters drag and drop options to arrange them in order of preference.</p><p>Results are showed in ranked order.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Read more about Ranked choice</a>.</p>
-      process_introduction_v2: "<p><strong>Rank</strong> reveals the group's order of preference. Participants drag and drop the options to arrange them from most to least preferred, and results show the overall ranking.</p><p><a target=\"_blank\" href=\"/docs/en/user_manual/polls/proposal_types#ranked-choice\">Read more about Rank</a>.</p>"
+      process_introduction_v2: "<p><strong>Ranked choice</strong> reveals the group's order of preference. Participants drag and drop the options to arrange them from most to least preferred, and results show the overall ranking.</p><p><a target=\"_blank\" href=\"/docs/en/user_manual/polls/proposal_types#ranked-choice\">Read more about Ranked choice</a>.</p>"
       title: Elect directors to governance board
       details: <h3 id="what-is-this-poll-about"><strong>What is this poll about?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Why is this important?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>What are you asking people to do?</strong></h3><p></p><p>Vote by ranking the options in order of your preference.  The option that ranks first in the results wins.</p>
     stv:
-      process_subtitle: Elect multiple winners proportionally
-      process_introduction: <p>STV (Single Transferable Vote) is a proportional representation method for multi-winner elections. Voters rank candidates in order of preference. Candidates who reach a vote quota are elected, and surplus or eliminated votes transfer to next preferences.</p><p>Configure the number of seats, counting method (Scottish or Meek), and quota type (Droop or Hare). Results show a round-by-round breakdown of how votes transferred.</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">Read more about STV Elections</a>.</p>
+      process_subtitle: Elect one or more winners using Single Transferable Vote (STV)
+      process_introduction: <p>STV (Single Transferable Vote) is a proportional representation method for multi-winner elections. Voters rank candidates in order of preference. Candidates who reach a vote quota are elected, and surplus or eliminated votes transfer to next preferences.</p><p>Configure the number of seats, counting method (Scottish or Meek), and quota type (Droop or Hare). Results show a round-by-round breakdown of how votes transferred.</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">Read more about Elections</a>.</p>
       title: Elect committee members
       details: <h3 id="what-is-this-election-about"><strong>What is this election about?</strong></h3><p></p><h3 id="how-many-seats"><strong>How many seats are being filled?</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>Who are the candidates?</strong></h3><p></p><p>Vote by dragging candidates into your preferred order. Rank 1 is your most preferred candidate. You may rank as many or as few candidates as you like.</p>
     time_poll:
@@ -490,10 +490,10 @@ en:
       poll_types:
         proposal: Proposal
         count: Count
-        choose: Choose
-        allocate: Allocate
-        score: Score
-        rank: Rank
+        choose: Multiple choice
+        allocate: Dot vote
+        score: Rating poll
+        rank: Ranked choice
         time: Time poll
   user:
     deleted_user: Deleted User
@@ -510,6 +510,7 @@ en:
       cannot_add_options: Cannot add options to this poll
       cannot_remove_options: Cannot remove options from this poll
       must_have_options: Must have at least one poll option
+      must_have_voters: Must have at least one voter before opening
       must_be_in_the_future: Must be in the future
       templates_cannot_close: Templates cannot close
       opening_at_before_closing_at: Opening date must be before closing date

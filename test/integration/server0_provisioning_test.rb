@@ -305,7 +305,7 @@ class Server0ProvisioningTest < ActionDispatch::IntegrationTest
   def create_poll
     PollService.create(params: {
       title: 'Provisioning access', poll_type: 'poll', group_id: @group.id,
-      poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: users(:admin))
   end
 end

@@ -242,14 +242,14 @@ ko:
     proposal: 제안
     count: 참여 신청
     check: 의견 확인
-    poll: 투표
     dot_vote: 점 배분 투표
     meeting: 일정 투표
     ranked_choice: 선호 순위 투표
-    stv: 단기이양식 선거
-    score: 점수 투표
     question: 질문 라운드
     event: 일정
+    poll: 객관식 투표
+    stv: 선거
+    score: 평점 투표
   mention_notifications_count:
     nobody_will_be_notified: 아무에게도 알림을 보내지 않습니다
     one_person_will_be_notified: 1명에게 알림을 보냅니다
@@ -1181,6 +1181,8 @@ ko:
       added_none: 아무도 추가되지 않습니다.
       group_title: "%{name} (%{count}명)"
       click_group_to_see_individuals: 그룹을 클릭해 각 멤버를 확인하세요
+      added_without_notification: 알림 없이 %{count}명이 추가됩니다.
+      added_without_notification_singular: 알림 없이 1명이 추가됩니다.
     members_list:
       title: 공유 대상
       last_notified: 알림 전송됨
@@ -2277,14 +2279,14 @@ ko:
     check_title: 의견 확인
     poll_title: 투표
     meeting: 회의
-    score_title: 점수 투표
     dot_vote_title: 점 배분 투표
     meeting_title: 일정 투표
     ranked_choice_title: 선호 순위 투표
-    stv_title: 단기이양식 선거
     majority_title: 다수결
     gradients_of_agreement_title: 동의 수준
     event_title: 일정
+    score_title: 평점 투표
+    stv_title: 선거
   poll_common:
     write_your_response: 응답을 작성하세요
     rank_at_least_one_candidate: 후보 하나 이상에 순위를 매기세요
@@ -2428,9 +2430,7 @@ ko:
     icon: 아이콘
     meaning: 의미
     please_select_an_icon: 아이콘을 선택하세요
-    meaning_hint: 이 선택지를 고르는 것이 어떤 의미인지 한두 문장으로 설명하세요. 선택 사항
     prompt: 이유를 묻는 질문
-    prompt_hint: 투표자가 이유를 나누거나 입장을 다시 생각해 보도록 하는 질문. 선택 사항
     of: 중
     at_least: 최소
     no_more_than: 최대
@@ -2460,10 +2460,6 @@ ko:
     less_than: 미만
     must_be_less_than_100: 100% 미만이어야 합니다
     must_be_greater_than_0: 0%보다 커야 합니다
-    exclude_from_votes_cast: 행사된 표에서 제외
-    exclude_from_votes_cast_hint: 정족수에는 포함되지만 '행사된 표의 %'에서는 제외됩니다
-    exclude_from_vote_weight_cast_hint: 정족수에는 포함되지만 '행사된 투표 가중치의 %'에서는 제외됩니다
-    excluded_from_votes_cast: 행사된 표에서 제외됨
     requirement_excluding: "%{requirement} (%{excluded} 제외)"
     name_gt_eligible_vote_weight: "%{name}에 투표 가능한 총 투표 가중치의 %{percent}% 초과가 필요합니다"
     name_lt_eligible_vote_weight: "%{name}은 투표 가능한 총 투표 가중치의 %{percent}% 미만이어야 합니다"
@@ -2477,6 +2473,11 @@ ko:
     name_gt_voter_percent: "%{name}에 투표 자격이 있는 투표자의 %{percent}% 초과가 필요합니다"
     name_lt_score_percent: "%{name}은 행사된 표의 %{percent}% 미만이어야 합니다"
     name_lt_voter_percent: "%{name}은 투표 자격이 있는 투표자의 %{percent}% 미만이어야 합니다"
+    meaning_hint: 이 선택지를 고르는 의미를 설명하는 한두 문장 (선택)
+    prompt_hint: 투표자가 투표 이유를 적을 때 보여줄 안내 문구 (선택)
+    exclude_from_votes_cast: 정족수에만 포함
+    exclude_from_votes_cast_hint: 다른 선택지의 득표율에 영향을 주지 않습니다
+    excluded_from_votes_cast: 정족수에만 포함됨
   delete_discussion_form:
     body: 이 스레드를 삭제할까요?
     discussion_deleted: 토론이 삭제되었습니다
@@ -2669,7 +2670,6 @@ ko:
     remove_voter_and_any_vote_confirmation: 이 투표에서 %{name} 제외를 진행할까요? 이미 제출한 표도 삭제됩니다.
     voter_page_count: 총 %{total}명 중 %{first}–%{last}
     weighted_voting: 가중 투표
-    weighted_voting_is_not_available_with_anonymous_voting: 익명 투표에서는 가중 투표를 사용할 수 없습니다
     give_voters_different_vote_weights: 투표자마다 다른 투표 가중치를 부여하세요. 결과에는 단순 합계와 가중 합계가 모두 표시됩니다.
     use_weighted_voting: 가중 투표 사용
     weighted_voting_off_warning: 가중 투표를 끄면 모든 투표 가중치가 1로 설정됩니다. 이 투표에서 변경한 투표 가중치는 사라집니다.
@@ -2701,8 +2701,6 @@ ko:
     quorum_tip_vote_share_requirement: '도움말: 제안 통과에 필요한 찬성 비율도 정할 수 있습니다. 선택지를 수정해 필요한 득표율을 설정하세요'
     deadline: 마감일
     how_much_time_to_vote: 투표할 시간을 얼마나 주시겠어요?
-    voting_duration: 기간
-    voting_duration_hint: 투표는 언제 시작하고 언제 마감하나요?
     notify_everyone_when_poll_starts: "%{poll_type} 시작 시 모두에게 알림"
     option_has_votes_confirm_delete: 이 선택지에 투표한 사람이 있습니다. 삭제하시겠어요?
     example_title: 제목 예시
@@ -2712,7 +2710,6 @@ ko:
     advanced_settings: 고급 설정
     show_advanced_settings: 고급 설정 표시
     hide_advanced_settings: 고급 설정 숨기기
-    more_settings: 추가 설정
     choose_at_least: 최소 선택 수
     choose_at_most: 최대 선택 수
     please_review_the_form: 입력 내용을 확인하세요
@@ -2738,21 +2735,22 @@ ko:
       question_hint: 제안에 대한 질문과 댓글을 요청하세요
       show_thumbs: 엄지 투표
       show_thumbs_hint: 투표자는 엄지 올리기, 내리기, 옆으로 향하기 또는 손들기를 선택합니다
-      choose: 선택
       simple_poll: 간단한 투표
       choose_hint: 투표자는 가장 좋은 선택지를 하나 이상 고릅니다
-      score: 점수
       score_hint: 투표자는 각 선택지에 점수를 매깁니다
-      allocate: 배분
       allocate_hint: 투표자는 주어진 점수를 선택지에 나누어 배분합니다
-      rank: 순위
       ranked_choice: 선호 순위 투표
       ranked_choice_hint: 투표자는 선호하는 순서대로 선택지를 정렬합니다
-      stv: 단기이양식 선거
-      stv_hint: 단기이양식 투표로 여러 당선자를 비례 선출합니다
       time: 시간
       time_poll: 일정 투표
       time_poll_hint: 투표자는 모임에 참석할 수 있는 시간을 표시합니다
+      choose: 선택형
+      rank: 선호 순위 투표
+      score: 평점 투표
+      allocate: 점 배분 투표
+      stv: 선거
+      stv_hint: 단기이양식 투표(STV)로 한 명 이상의 당선자를 선출합니다
+      event_rsvp: 일정 참석 응답
     process: 진행 방식
     process_name: 템플릿 제목
     process_name_hint: '템플릿 이름을 정하세요. 예: 역할 조언, 의견 확인, 회의록 승인'
@@ -2784,9 +2782,6 @@ ko:
     stance_reason_disabled: 사용 안 함
     stance_reason_is_required: 투표할 때 이유를 작성하세요
     limit_reason_length: 이유를 최대 500자로 제한
-    save_poll: 투표 저장
-    start_poll_type: "%{poll_type} 시작"
-    create_poll_type: "%{poll_type} 만들기"
     share_poll_type: "%{poll_type} 공유"
     who_may_vote: 이 %{poll_type}에 누가 투표할 수 있나요?
     update: 업데이트
@@ -2798,7 +2793,6 @@ ko:
     notify_voters_when_voting_opens: 투표 시작 시 투표자에게 알림
     voters_notified_when_opens: 투표가 시작되면 투표자에게 알림을 보냅니다
     poll_type_created: "%{poll_type} 생성됨"
-    poll_type_started: "%{poll_type} 시작됨"
     poll_type_updated: "%{poll_type} 수정됨"
     reason_prompt: 이유 안내 문구
     each_option_has_own_reason_prompt: 선택지마다 이유 안내 문구가 있습니다. 문구를 보거나 바꾸려면 선택지를 수정하세요.
@@ -2825,6 +2819,31 @@ ko:
     new_group_members_receive_votes: 새 그룹 멤버는 자동으로 투표권을 받습니다
     new_thread_members_receive_votes: 새 스레드 멤버는 자동으로 투표권을 받습니다
     no_delegates_in_group_hint: 이 템플릿의 기본 대상은 대의원이지만, 이 그룹에는 아직 대의원으로 지정된 멤버가 없습니다.
+    anonymous_weighted_voting_note: 익명 투표에서는 결과에 가중치 합계만 표시되며, 투표가 시작되면 투표 가중치가 고정됩니다. 고유하거나 큰 가중치는 일부 투표자의 선택을 드러낼 수 있습니다.
+    wizard_steps_label: 투표 설정 단계
+    wizard_step_details: 세부 정보
+    wizard_step_voters: 투표자
+    wizard_step_open_and_close: 시작 및 마감
+    next_voters: '다음: 투표자'
+    next_open_and_close: '다음: 시작 및 마감'
+    open_and_close: 시작 및 마감
+    change_closing_time: 마감 시간 변경
+    when_does_voting_open: 투표는 언제 시작하나요?
+    when_does_voting_close: 투표는 언제 마감하나요?
+    voting_opened_at: "%{time}에 투표 시작됨"
+    open_voting: 투표 시작
+    open_voting_now: 지금 투표 시작
+    schedule_opening_time: 시작 시간 예약
+    schedule_voting: 투표 예약
+    save_as_draft_open_later: 임시 저장 (나중에 시작)
+    save_draft: 임시 저장
+    poll_saved_as_draft: 임시 저장됨
+    save_as_draft_hint: 투표는 시작되지 않은 상태로 저장되며 누구에게도 알림이 가지 않습니다. 준비되면 세부 정보를 수정하고 투표 가중치를 조정한 뒤 투표를 시작할 수 있습니다.
+    custom_weights_draft_hint: 투표 시작 전에 맞춤 투표 가중치를 설정하려면 다음 단계에서 임시 저장을 선택하세요.
+    direct_poll_self_voter_hint: 본인은 자동으로 투표자에 포함됩니다. 초대할 다른 사람을 이름이나 이메일로 추가하세요.
+    add_voters_before_opening: 투표를 시작하기 전에 투표자를 1명 이상 추가하세요
+    voting_opened: 투표가 시작되었습니다
+    voting_scheduled: 투표가 예약되었습니다
   poll_common_action_panel:
     votes_have_different_weights: 이 투표는 표마다 가중치가 달라 일부 표가 더 크게 반영됩니다.
     from_the_group: 그룹 제공
@@ -2850,6 +2869,7 @@ ko:
     for_this_proposal_to_pass: '이 제안의 통과 조건:'
     for_this_poll_type_to_be_valid: '이 %{poll_type}의 유효 조건:'
     no_voters_yet: 이 %{poll_type}에 추가된 투표자가 아직 없습니다.
+    voting_not_open_yet: 아직 투표가 시작되지 않았습니다
   poll_common_collapsed:
     by_who: '작성: %{name}'
   poll_common_calendar_invite:
@@ -2937,11 +2957,8 @@ ko:
     closing_hour: 마감 시간
     invalid_date: 잘못된 날짜
   poll_common_opening_at_field:
-    voting_opens_immediately: 즉시 투표 시작
     opening_date: 시작일
     opening_hour: 시작 시간
-    scheduled_hint: 투표는 표시되지만 시작 시간 전에는 투표할 수 없습니다.
-    draft_hint: 이 투표는 초안으로 저장됩니다. 투표할 준비가 되면 시작일을 설정하거나 "즉시 투표 시작"을 선택하세요.
   poll_card:
     poll_type_by_name: "%{name}의 %{poll_type}"
     started_by: '개설자: %{name}'
@@ -3016,7 +3033,6 @@ ko:
   poll_meeting_time_field:
     add_time_slot: 시간대 추가
     new_time_slot: 새 시간대
-    closing_hour: 마감 시각
   poll_remove_vote:
     confirm: 표 삭제
     success: 표가 삭제되었습니다

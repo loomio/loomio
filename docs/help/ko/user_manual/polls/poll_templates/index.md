@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   create-a-poll-template: 0fafc6275b6c9153
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   edit-a-default-template: 1b5ee9581264bcc9
   configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  response-options: 23c2535aeeb6fe69
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
-  introduction: a8d281b9b4640afb
+  introduction: 8bc6bbba920fed27
   create-a-poll-template: 6626ce903142565d
   save-a-poll-as-a-template: f73a43c20f10ae75
   start-a-new-template: 72d25e2f7c5e0651
   edit-a-default-template: 0f2f8272f6e1e5ec
   configure-the-template: a2552fc7cb97c709
   template-title-subtitle-and-help: 45fb44f4597d4c42
-  voting-method: 49fbe47dcaecc712
+  voting-method: 3d4e99835a8c6c9a
   example-title-details-and-tags: 1747f81d6f49577a
-  response-options: a4d14f927514daab
-  duration-and-settings: 50f59f8642b97235
+  response-options: 1ab431c2cb4e1a39
+  duration-and-settings: dcf085f48c355e31
   manage-the-template-list: 85b6e231702a2915
   who-can-manage-templates: b4df1aeba11e0d4b
 title: 투표 템플릿
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: 3b99639c25a115b0
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -45,7 +45,7 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 이 페이지에서는 그룹에서 사용할 수 있는 템플릿을 설정하거나 그룹의 의사결정 절차에 맞는 템플릿을 만드는 방법을 안내합니다. 특정 투표에 사용할 템플릿을 선택하려면 [제안](../proposals/) 또는 [투표](../proposal_types/)를 참고하세요. 전체 의사결정 절차를 진행하려면 [의사결정하기](/guides/making-decisions/)를 참고하세요.
 
-투표를 시작할 때 **제안** 또는 **투표** 탭을 선택하고 그룹에서 사용할 수 있는 템플릿을 선택하세요.
+투표를 시작할 때 **제안** 또는 **투표** 섹션에서 템플릿을 선택하세요.
 
 템플릿은 소개, 예시 내용, 선택지, 설정을 자동으로 채웁니다. 투표를 시작하기 전에 해당 결정에 맞게 검토하고 수정하세요. 새 투표를 수정해도 템플릿은 변경되지 않습니다.
 
@@ -98,12 +98,13 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 참여자가 무엇을 표현해야 하는지, 결과를 어떻게 계산할지 선택하세요.
 
 - **제안**: 정해진 입장 중 하나를 선택하여 제시된 내용에 응답합니다.
-- **선택**: 하나 이상의 선택지를 선택합니다.
-- **점수**: 모든 선택지를 척도에 따라 평가합니다.
-- **배분**: 정해진 총점 안에서 점수를 나누어 배분합니다.
-- **순위**: 선택지를 선호하는 순서대로 정렬합니다.
+- **복수 선택**: 하나 이상의 선택지를 선택합니다.
 - **일정 투표**: 참여 가능한 시간을 표시합니다.
-- **STV**: 여러 명을 비례 방식으로 선출하는 선거에서 후보자의 순위를 매깁니다.
+- **일정 참석 응답**: 일정을 잡고 참석 여부를 확인합니다.
+- **점 배분 투표**: 정해진 총점 안에서 점수를 나누어 배분합니다.
+- **평점 투표**: 모든 선택지를 척도에 따라 평가합니다.
+- **선호 순위 투표**: 선택지를 선호하는 순서대로 정렬합니다.
+- **선거**: 단기 이양식 투표(STV) 선거에서 후보자의 순위를 매깁니다.
 
 투표 방식을 변경하면 템플릿에서 사용할 수 있는 항목과 결과 계산 방식이 달라집니다.
 
@@ -117,7 +118,7 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 ### 응답 선택지
 
-제안과 선택 등의 방식에서는 응답 선택지를 설정할 수 있습니다. 선택지 옆의 연필 아이콘을 선택하여 다음 항목을 수정하세요.
+제안과 복수 선택 등의 방식에서는 응답 선택지를 설정할 수 있습니다. 선택지 옆의 연필 아이콘을 선택하여 다음 항목을 수정하세요.
 
 - **선택지 이름**: 응답을 나타내는 짧은 이름입니다.
 - **아이콘**: 선택지를 시각적으로 나타내는 표시입니다.
@@ -132,7 +133,7 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 템플릿을 사용하는 대부분의 경우에 적합한 기본 기간을 설정하세요. 작성자는 개별 투표의 마감 시간을 변경할 수 있습니다.
 
-**누가 투표할 수 있나요?**를 사용하여 이 템플릿으로 투표를 시작할 때 [투표자 관리](../manage_voters/)에서 미리 선택될 대상을 지정하세요. **그룹의 모든 멤버**, **대의원**, **선택한 사람만** 중에서 선택할 수 있습니다.
+**누가 투표할 수 있나요?**를 사용하여 이 템플릿으로 투표를 시작할 때 2단계(**투표자**)에서 미리 선택될 대상을 **그룹의 모든 멤버**, **대의원**, **선택한 사람만** 중에서 지정하세요. [투표자 관리](../manage_voters/)를 참고하세요.
 
 그 밖의 기본 설정으로는 결과 공개 여부, 익명 투표, [가중 투표](../weighted_voting/), 투표 이유 작성 요건, 알림, [정족수](../quorum/), [득표율 요건](../vote_share_requirements/), 투표 방식별 동작을 조정할 수 있습니다. 자세한 내용은 [제안 및 투표 설정](../settings/)을 참고하세요.
 

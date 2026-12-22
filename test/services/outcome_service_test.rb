@@ -10,7 +10,7 @@ class OutcomeServiceTest < ActiveSupport::TestCase
       title: "Test Poll",
       poll_type: "proposal",
       poll_option_names: [ "Yes", "No" ],
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id
     }, actor: @user)
     PollService.close(poll: @poll, actor: @user)
@@ -112,7 +112,7 @@ class OutcomeServiceTest < ActiveSupport::TestCase
     topic.group.update!(members_can_edit_discussions: true)
     poll = PollService.create(params: {
       title: 'Editable outcome', poll_type: 'proposal', poll_option_names: ['Yes', 'No'],
-      closing_at: 3.days.from_now, topic_id: topic.id
+      opening_at: Time.current, closing_at: 3.days.from_now, topic_id: topic.id
     }, actor: users(:admin))
     PollService.close(poll: poll, actor: users(:admin))
     outcome = Outcome.new(poll: poll, author: editor, statement: 'Member conclusion')

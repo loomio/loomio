@@ -1,48 +1,48 @@
 ---
 sections:
-  introduction: 3570d7d235e7bfad
-  when-to-use-choose: 68cfcf5f85ef14c6
+  introduction: 289415c221723e45
+  when-to-use-choose: '09f04e9f7f9ff38e'
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
-  vote: 396dbdb92bce1473
-  read-the-results: 7460ec3cc864d30d
+  set-up-the-poll: cfe78e99eb7e0614
+  vote: 075e7e10014f6754
+  read-the-results: 392108f0ed0e6916
   share-an-outcome: 24ba9ecf805d20c8
 generated:
-  introduction: aad3cf91e1289cbd
-  when-to-use-choose: 853ebe52cc2e6f88
+  introduction: 36ee6ca6949bedd3
+  when-to-use-choose: 70364951ff7d782c
   example-set-a-planning-meeting-agenda: 5fac8d8e004f93af
-  set-up-the-poll: 57ca7203ac0f4552
-  vote: 78df174643a6daf4
-  read-the-results: 07b6ca28c9cad6d8
+  set-up-the-poll: 7851b3ba4a2fd79b
+  vote: 37b81a76fb2fb92d
+  read-the-results: 43cb01b2f8bf75f9
   share-an-outcome: 8ea4f7a26a40c7c2
-title: Pasirinkimas
-title_source: c7f937836f5d82d5
-title_generated: 488289ab6f3cdcdc
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Keli pasirinkimai
+title_source: 79fefc32357d38fa
+title_generated: 9188059888a93557
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Pasirinkimas
+# Keli pasirinkimai
 
-Pasirinkimas – tai paprasta apklausa, skirta rasti populiariausią parinktį arba sudaryti trumpąjį sąrašą. Dalyviai pasirenka vieną ar daugiau parinkčių, priklausomai nuo tavo nustatytų ribų. Šis balsavimo būdas dar vadinamas kelių pasirinkimų klausimu.
+Keli pasirinkimai – tai paprasta apklausa, skirta rasti populiariausią parinktį arba sudaryti trumpąjį sąrašą. Dalyviai pasirenka vieną ar daugiau parinkčių, priklausomai nuo tavo nustatytų ribų.
 
 <!-- translation-section: when-to-use-choose -->
 
-## Kada naudoti Pasirinkimą
+## Kada naudoti Kelis pasirinkimus
 
-Naudok Pasirinkimą, kai parinktys aiškiai skiriasi ir tau reikia suskaičiuoti, kiek žmonių pasirenka kiekvieną iš jų. Jis gerai tinka:
+Naudok Kelis pasirinkimus, kai parinktys aiškiai skiriasi ir tau reikia suskaičiuoti, kiek žmonių pasirenka kiekvieną iš jų. Jie gerai tinka:
 
 - pasirinkti vieną vietą iš trumpojo sąrašo;
 - atrinkti iki trijų temų darbotvarkei;
 - nuspręsti, kuris dizainas turėtų pereiti į kitą turą; arba
 - patikrinti, kuriomis paslaugomis nariai ketina naudotis.
 
-Pasirinkimas fiksuoja pasirinkimus, o ne pirmenybių stiprumą ar eiliškumą. Naudok [Įvertinimą](/en/user_manual/polls/score/), jei nori išmatuoti, kaip stipriai žmonės palaiko kiekvieną parinktį, [Paskirstymą](/en/user_manual/polls/allocate/), kai biudžetas ribotas, arba [Reitingavimą](/en/user_manual/polls/rank/), kai svarbi pirmenybių tvarka.
+Keli pasirinkimai fiksuoja pasirinkimus, o ne pirmenybių stiprumą ar eiliškumą. Naudok [Vertinimo apklausą](/en/user_manual/polls/score/), jei nori išmatuoti, kaip stipriai žmonės palaiko kiekvieną parinktį, [Taškų skirstymą](/en/user_manual/polls/allocate/), kai biudžetas ribotas, arba [Reitingavimą](/en/user_manual/polls/rank/), kai svarbi pirmenybių tvarka.
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
@@ -56,13 +56,13 @@ Pasirinkimas fiksuoja pasirinkimus, o ne pirmenybių stiprumą ar eiliškumą. N
 
 Suteik apklausai konkretų klausimą kaip pavadinimą. Skiltyje **Išsami informacija** paaiškink, į ką dalyviai turėtų atsižvelgti ir kaip rezultatas bus panaudotas. Pridėk kiekvieną parinktį, tada nustatyk **Mažiausiai pasirinkimų** ir **Daugiausiai pasirinkimų**.
 
-![Pasirinkimo apklausos forma, kurioje matyti pavadinimas, išsami informacija, parinktys bei mažiausias ir didžiausias pasirinkimų skaičius](form.png)
+![Kelių pasirinkimų apklausos forma, kurioje matyti pavadinimas, išsami informacija, parinktys bei mažiausias ir didžiausias pasirinkimų skaičius](form.png)
 
 Nustatyk abi ribas į 1, kai dalyviai turi pasirinkti tiksliai vieną parinktį. Nustatyk didesnę maksimalią ribą, kai nori sudaryti trumpąjį sąrašą. Venk leisti tiek daug pasirinkimų, kad dalyviai galėtų pasirinkti beveik kiekvieną parinktį, nes tada rezultatas tampa mažiau naudingas.
 
 Pasirink pieštuko piktogramą šalia parinkties, kad pridėtum jos reikšmę ar papildomą paaiškinimą. Tai padeda, kai trumpą parinkties pavadinimą galima suprasti skirtingai.
 
-Skiltyje **Daugiau nustatymų** įjunk **Rodyti parinktis atsitiktine tvarka**, kad pirmoji parinktis neturėtų pranašumo.
+Apklausos formoje įjunk **Rodyti parinktis atsitiktine tvarka**, kad pirmoji parinktis neturėtų pranašumo.
 
 <!-- translation-section: vote -->
 
@@ -70,7 +70,7 @@ Skiltyje **Daugiau nustatymų** įjunk **Rodyti parinktis atsitiktine tvarka**, 
 
 Dalyviai pasirenka pageidaujamas parinktis laikydamiesi mažiausios ir didžiausios ribų. Šiame pavyzdyje balsuotojas pasirenka **Žiemos lenktynių kalendorius** ir **Jaunimo stipendijų kriterijai**, tada prideda balsavimo priežastį, paaiškinančią, kodėl abiem temoms reikia komiteto sutarimo.
 
-![Balsavimas Pasirinkimo apklausoje pasirinkus dvi darbotvarkės temas ir įvedus balsavimo priežastį](voting.png)
+![Balsavimas kelių pasirinkimų apklausoje pasirinkus dvi darbotvarkės temas ir įvedus balsavimo priežastį](voting.png)
 
 Balsavimo priežastis gali paaiškinti, kodėl parinktis yra svarbi ir kokius darbus dalyviai tikisi ja aprėpti. Jei priežastys yra svarbios sprendimui, prieš pradedant apklausą nustatyk reikalavimą nurodyti balsavimo priežastį.
 
@@ -80,7 +80,7 @@ Balsavimo priežastis gali paaiškinti, kodėl parinktis yra svarbi ir kokius da
 
 Rezultatai rodo kiekvienos parinkties gautą visų pasirinkimų dalį, kiek balsuotojų ją pasirinko ir kas nebalsavo. Kadangi kiekvienas žmogus galėjo pasirinkti dvi parinktis, procentai rodo pasirinkimų dalį, o ne žmonių procentą.
 
-![Pasirinkimo apklausos rezultatai, rodantys kiekvienos darbotvarkės temos pasirinkimų dalį ir balsuotojų skaičių](results.png)
+![Kelių pasirinkimų apklausos rezultatai, rodantys kiekvienos darbotvarkės temos pasirinkimų dalį ir balsuotojų skaičių](results.png)
 
 Šiame pavyzdyje **Žiemos lenktynių kalendorius** turi keturis pasirinkimus, **Jaunimo stipendijų kriterijai** – tris, **Slipo gervės remontas** – du, o **Penktadienio vakaro kepsnių budėjimo grafikas** – vieną. Rezultatas pagrindžia sprendimą žiemos lenktynių kalendoriui ir jaunimo stipendijų kriterijams skirti daugiausia darbotvarkės laiko.
 

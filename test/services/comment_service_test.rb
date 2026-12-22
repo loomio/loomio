@@ -69,7 +69,7 @@ class CommentServiceTest < ActiveSupport::TestCase
       title: "Reply target",
       poll_type: "proposal",
       topic_id: @discussion.topic_id,
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: %w[Agree Disagree]
     }, actor: @admin)
     stance = poll.stances.uncast.find_by!(participant: @user)
@@ -288,7 +288,7 @@ class CommentServiceTest < ActiveSupport::TestCase
         poll_type: "poll",
         group_id: @group.id,
         poll_option_names: ["yes"],
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         comment_length_max: 80
       },
       actor: @admin

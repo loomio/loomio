@@ -1,21 +1,21 @@
 ---
 title: Anonyymi äänestys
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -25,15 +25,15 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 7c77ce5b6535a4d2
-  how-anonymous-voting-protects-voters: 2c9891f738bf97ac
+  how-anonymous-voting-protects-voters: e675be19456b2b43
   while-voting-is-open: 491eda22af269ec2
   votes-cannot-be-changed: 32a49fe0086b6011
   why-anonymous-votes-do-not-have-reasons: 5e2ed14b4b27af28
-  results-and-exports: 4bc36258351da14b
-  participation-verification: ee5a199b6f1b8cd2
+  results-and-exports: b83ee62d5dfe837e
+  participation-verification: 7e8fd03a80c6b42b
   reminders: 7e521bf7769ab340
   what-coordinators-and-administrators-can-see: c25b19d34d40fd42
-  limits-of-anonymous-voting: fe4df8405b87a0b7
+  limits-of-anonymous-voting: 3092e6172dd294dd
   questions: b868ae945415823c
   can-a-coordinator-see-how-i-voted: 38ea72bc1a684724
   can-i-see-my-vote-after-submitting-it: 45705ac2bdb901ff
@@ -70,7 +70,7 @@ Näillä tiedoilla ei ole yhteistä tunnistetta, joka yhdistäisi ne. Annettuihi
 
 Tiedot pidetään erillään jo ääntä tallennettaessa. Suoja ei perustu pelkästään nimien piilottamiseen käyttöliittymässä.
 
-![Anonyymi äänestys -valinta kohdassa Lisävalinnat kyselyä luotaessa](anonymous_setting.png)
+![Anonyymi äänestys -valinta kyselyä luotaessa](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,6 +116,8 @@ Kyselyn sulkeuduttua Loomio laskee tulokset osallistumistiedoista erillään ole
 
 Loomio ei julkaise äänten tunnisteita, lähetysjärjestystä eikä lähetysaikoja. Kyselyn vientitiedostot sisältävät vain yhteistulokset yksittäisten äänten rivien sijaan. Ainoa poikkeus ovat suljetut STV-vaalit, jotka voi viedä BLT-muodossa uudelleenlaskentaa varten. BLT-vienti sisältää ehdokkaiden paremmuusjärjestykset ilman äänestäjien henkilöllisyyksiä tai äänten metatietoja. Äänet ryhmitellään, kun useassa äänessä on sama järjestys.
 
+Kun anonyymissä kyselyssä on käytössä myös [painotettu äänestys](/en/user_manual/polls/weighted_voting), voit lisätä äänestäjiä, muuttaa yksittäisiä äänipainoja tai poistaa äänestäjiä kohdassa **Hallitse äänestäjiä** ennen äänestyksen alkamista. Kun äänestys alkaa, äänipainot lukittuvat pysyvästi, ja jokainen annettu ääni lisätään suoraan kunkin vaihtoehdon painotettuihin yhteistuloksiin yksittäisen äänen tallentamisen sijaan. Kyselyn sulkeuduttua tulokset näyttävät vain painotetut yhteistulokset ilman vaihtoehtokohtaisia äänestäjämääriä.
+
 Anonyymiä kyselyä ei voi avata uudelleen sen sulkeuduttua.
 
 <!-- translation-section: participation-verification -->
@@ -128,11 +130,11 @@ Valitse **Näytä äänet**, niin näet luettelon. Siinä näkyy aina, kenellä 
 
 ![Suljetun anonyymin kyselyn Näytä äänet -osallistujaluettelo, jossa näkyvät äänioikeutetut paljastamatta heidän valintojaan](anonymous_view_votes.png)
 
-Ryhmän jäsenet ja kyselyn äänestäjät näkevät myös, milloin kukin henkilö liittyi ryhmään ja kuka hänet kutsui. Ryhmän ylläpitäjät näkevät lisäksi sähköpostiosoitteet, jotta he voivat erottaa samannimiset henkilöt toisistaan.
+Ryhmän jäsenet ja kyselyn äänestäjät näkevät myös, milloin kukin henkilö liittyi ryhmään ja kuka hänet kutsui. Ryhmän ylläpitäjät näkevät lisäksi sähköpostiosoitteet, jotta he voivat erottaa samannimiset henkilöt toisistaan. Painotetuissa anonyymeissä kyselyissä ylläpitäjät näkevät jokaisen äänestäjän painoarvon, ja kukin äänestäjä näkee oman painoarvonsa.
 
 Koska kaikki tulokset näkevät henkilöt näkevät myös, ketkä äänestivät, yksipuolinen tulos voi paljastaa, miten ihmiset äänestivät. Jos esimerkiksi jokainen ääni on Samaa mieltä, kaikki äänestäneet olivat samaa mieltä.
 
-Ylläpitäjät voivat lisätä äänioikeutettuja henkilöitä äänestyksen ollessa avoinna myös sen jälkeen, kun muut ovat jo äänestäneet. Anonyymistä kyselystä ei voi poistaa siihen jo lisättyjä äänestäjiä.
+Ylläpitäjät voivat lisätä äänioikeutettuja henkilöitä ennen äänestyksen alkamista tai sen ollessa avoinna, myös sen jälkeen, kun muut ovat jo äänestäneet. Äänestäjiä voi poistaa anonyymistä kyselystä vain ennen äänestyksen alkamista.
 
 <!-- translation-section: reminders -->
 
@@ -167,7 +169,7 @@ He eivät voi sovelluksen avulla nähdä:
 
 Anonyymi äänestys estää Loomion käyttäjiä yhdistämästä ääntä äänestäjään. Se ei tarjoa kryptografista suojaa palvelimen ylläpidosta vastaavaa henkilöä vastaan, jos hän voi tarkastella tietokantaa, varmuuskopioita, palvelinlokeja, prosessin muistia, verkkoliikennettä tai muokattua koodia.
 
-Myös itse tulokset voivat antaa vihjeitä. Pieni ryhmä, yksimielinen tulos, erottuva valintojen yhdistelmä tai kyselyn ulkopuolella jaetut kommentit voivat helpottaa henkilön äänen päättelemistä.
+Myös itse tulokset voivat antaa vihjeitä. Pieni ryhmä, yksimielinen tulos, erottuva valintojen yhdistelmä, erottuvat tai suuret äänipainot tai kyselyn ulkopuolella jaetut kommentit voivat helpottaa henkilön äänen päättelemistä.
 
 Ota huomioon ryhmän koko ja päätöksen arkaluonteisuus ennen kuin luotat sovellustason anonyymiin äänestykseen.
 

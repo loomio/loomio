@@ -1,71 +1,57 @@
 ---
 sections:
-  introduction: f09f705860b7a225
-  simple-poll: 6ade18c4042a9ce5
-  score-poll: 0ff1b5a4fb6f8d36
-  dot-vote: 25b1f6d9fba7b5de
-  ranked-choice: 84d21a711160209b
+  introduction: b1e47b79e1cf4c0c
+  simple-poll: d437badaa5e1ff1b
+  score-poll: d1c99e30207c139e
+  dot-vote: 03577c30860a5c31
+  ranked-choice: 7e607a1e888492bd
   time-poll: 2d3a0a815016193b
-  stv-election: e8407157d29424e4
+  stv-election: 9441a2e75914e095
+  event-rsvp: a5d00460f660076b
 generated:
-  introduction: 177ab5694be20879
-  simple-poll: c651626fb30a9a08
-  score-poll: 6530a9aca78e963f
-  dot-vote: 9a25dfb1f08ff7c8
+  introduction: 110bfc61feb12f69
+  simple-poll: f05ca00e5310c35b
+  score-poll: d7a565ac4e812782
+  dot-vote: 1c5f2f7552dcf754
   ranked-choice: 1cc79c45d2f4db42
   time-poll: 98489471582defc0
-  stv-election: c6d544a9028472b3
+  stv-election: 7785dd66670cf207
+  event-rsvp: 761bb4714141cb09
 title: Hääletused
 title_source: 996729458535904a
 title_generated: 8a98e813bd8b4d81
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
 # Hääletused
 
-Hääletused koguvad valikuid, hindeid, punktijaotusi, järjestusi, saadavust või valimissedeleid. Vali hääletusviis selle järgi, mida osalejad peavad väljendama ja kuidas kavatsed tulemust kasutada. Kasuta [ettepanekut](/en/user_manual/polls/proposals/), kui inimesed peavad vastama väitele või tegevussuunale.
+Hääletused koguvad valikuid, saadavust, osalemiskinnitusi, punktijaotusi, hindeid, järjestusi või valimissedeleid. Vali hääletusviis selle järgi, mida osalejad peavad väljendama ja kuidas kavatsed tulemust kasutada. Kasuta [ettepanekut](/en/user_manual/polls/proposals/), kui inimesed peavad vastama väitele või tegevussuunale.
 
-![Mallivalija vahekaart Hääletused, millel on kuvatud Valik, Hindamine, Jagamine, Järjestamine, Ajahääletus, Sündmus ja STV-valimised](poll_templates_list.png)
+![Mallivalija jaotis Hääletused, millel on kuvatud Valikvastustega hääletus, Ajahääletus, Sündmuse osalemiskinnitus, Punktide jagamine, Hindamishääletus, Järjestamine ja Valimised](poll_templates_list.png)
 
 | Mida soovid teha | Hääletusviis | Kuidas tulemus toimib |
 | --- | --- | --- |
-| Leida populaarsed valikud või koostada lühinimekiri | [Valik](/en/user_manual/polls/choose) (valikvastustega) | Loeb kokku iga valiku hääled |
-| Võrrelda valikute toetuse tugevust | [Hindamine](/en/user_manual/polls/score) | Ühendab hinded ühisel skaalal |
-| Seada prioriteedid piiratud arvu punktidega | [Jagamine](/en/user_manual/polls/allocate) (punktihääletus) | Liidab kokku igale valikule jagatud punktid |
-| Järjestada valikud eelistuse järgi | [Järjestamine](/en/user_manual/polls/rank) (eelistusjärjestus) | Ühendab järjestused punktidepõhiseks järjekorraks |
+| Leida populaarsed valikud või koostada lühinimekiri | [Valikvastustega hääletus](/en/user_manual/polls/choose) | Loeb kokku iga valiku hääled |
 | Leida koosoleku aeg | [Ajahääletus](/en/user_manual/polls/meeting_polls) | Näitab saadavust iga aja kohta |
-| Kinnitada osalemine planeeritud ajal | [Sündmus](/en/user_manual/polls/events) | Salvestab vastused „Osalen“, „Võib-olla“ ja „Ei osale“ |
-| Valida proportsionaalselt mitu esindajat | [STV-valimised](/en/user_manual/polls/stv) | Loeb kokku järjestatud sedelid mitme võitja valimiseks |
+| Kinnitada osalemine planeeritud ajal | [Sündmuse osalemiskinnitus](/en/user_manual/polls/events) | Salvestab vastused „Osalen“, „Võib-olla“ ja „Ei osale“ |
+| Seada prioriteedid piiratud arvu punktidega | [Punktide jagamine](/en/user_manual/polls/allocate) | Liidab kokku igale valikule jagatud punktid |
+| Võrrelda valikute toetuse tugevust | [Hindamishääletus](/en/user_manual/polls/score) | Ühendab hinded ühisel skaalal |
+| Järjestada valikud eelistuse järgi | [Järjestamine](/en/user_manual/polls/rank) | Ühendab järjestused punktidepõhiseks järjekorraks |
+| Valida proportsionaalselt üks või mitu võitjat | [Valimised](/en/user_manual/polls/stv) | Loeb kokku järjestatud sedelid üksiku ülekantava hääle meetodiga (STV) |
 
 <!-- translation-section: simple-poll -->
 
-## Valik
+<a id="simple-poll"></a>
 
-[Valik](/en/user_manual/polls/choose/) võimaldab osalejatel valida ühe või mitu valikut. Kasuta seda kõige populaarsema valiku leidmiseks või lühinimekirja koostamiseks.
+## Valikvastustega hääletus
 
-<!-- translation-section: score-poll -->
-
-## Hindamine
-
-[Hindamine](/en/user_manual/polls/score/) võimaldab osalejatel hinnata iga valikut samal skaalal. Kasuta seda toetuse tugevuse, valmisoleku, sobivuse või olulisuse võrdlemiseks valikute vahel.
-
-<!-- translation-section: dot-vote -->
-
-## Jagamine
-
-[Jagamine](/en/user_manual/polls/allocate/) annab igale osalejale jagamiseks kindla punktieelarve. Kasuta seda prioriteetide seadmiseks, kui ühe asja valimine tähendab teisele vähem tähelepanu või ressursse.
-
-<!-- translation-section: ranked-choice -->
-
-## Järjestamine
-
-[Järjestamine](/en/user_manual/polls/rank/) võimaldab osalejatel reastada valikud eelistuse järgi. Kasuta seda grupi üldise eelistusjärjekorra leidmiseks või ühe juhtiva valiku väljaselgitamiseks.
+[Valikvastustega hääletus](/en/user_manual/polls/choose/) võimaldab osalejatel valida ühe või mitu valikut. Kasuta seda kõige populaarsema valiku leidmiseks või lühinimekirja koostamiseks.
 
 <!-- translation-section: time-poll -->
 
@@ -73,8 +59,36 @@ Hääletused koguvad valikuid, hindeid, punktijaotusi, järjestusi, saadavust v�
 
 [Ajahääletus](/en/user_manual/polls/meeting_polls/) võimaldab osalejatel näidata, millal nad on saadaval. Kasuta seda koosoleku või ürituse planeerimiseks üle ajavööndite.
 
+<!-- translation-section: event-rsvp -->
+
+## Sündmuse osalemiskinnitus
+
+[Sündmuse osalemiskinnitus](/en/user_manual/polls/events/) planeerib sündmuse koos kalendrikutsetega (`.ics`) ja palub inimestel kinnitada, kas nad vastavad „Osalen“, „Võib-olla“ või „Ei osale“.
+
+<!-- translation-section: dot-vote -->
+
+<a id="dot-vote"></a>
+
+## Punktide jagamine
+
+[Punktide jagamine](/en/user_manual/polls/allocate/) annab igale osalejale kindla punktieelarve, mida valikute vahel jagada. Kasuta seda prioriteetide seadmiseks, kui ühe asja valimine tähendab teisele vähem tähelepanu või ressursse.
+
+<!-- translation-section: score-poll -->
+
+<a id="score-poll"></a>
+
+## Hindamishääletus
+
+[Hindamishääletus](/en/user_manual/polls/score/) võimaldab osalejatel hinnata iga valikut samal numbrilisel skaalal. Kasuta seda toetuse tugevuse, valmisoleku, sobivuse või olulisuse võrdlemiseks valikute vahel.
+
+<!-- translation-section: ranked-choice -->
+
+## Järjestamine
+
+[Järjestamine](/en/user_manual/polls/rank/) võimaldab osalejatel reastada valikud eelistuse järgi. Kasuta seda grupi üldise eelistusjärjekorra leidmiseks või ühe juhtiva valiku väljaselgitamiseks.
+
 <!-- translation-section: stv-election -->
 
-## STV-valimised
+## Valimised
 
-[STV-valimised](/en/user_manual/polls/stv/) võimaldavad osalejatel järjestada kandidaate proportsionaalsetel mitme võitjaga valimistel. Kasuta STV-d komitee, juhatuse või delegaatide grupi valimiseks.
+[Valimised](/en/user_manual/polls/stv/) kasutavad üksiku ülekantava hääle meetodit (STV), kus osalejad järjestavad kandidaadid eelistuse järgi. Kasuta seda komitee, juhatuse või delegaatide grupi proportsionaalseks valimiseks või ühe võitja valimiseks kohese teise vooru hääletusega.

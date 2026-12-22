@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 9abf3f7f04756c33
   set-members-vote-weights: '001782d09878d8ca'
-  use-weighted-voting-in-a-poll: 5cb976e299621739
-  results: f6756b7248053c5a
+  use-weighted-voting-in-a-poll: 0eb5dacb31fa3901
+  results: 0fabd48b3f235aaa
 title: Głosowanie ważone
 title_source: 0b971991dfcacbab
 title_generated: 1437e8c9ffd70664
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,17 +43,24 @@ Waga głosu członka jest kopiowana do każdej ankiety w momencie dodania go do 
 
 ## Użyj głosowania ważonego w ankiecie
 
-Otwórz **Więcej ustawień** w formularzu ankiety i wybierz **Użyj głosowania ważonego**. Możesz włączyć lub wyłączyć głosowanie ważone po rozpoczęciu głosowania. Wyłączenie go resetuje wszystkie wagi głosów w ankiecie do `1`, a wszelkie niestandardowe wagi w tej ankiecie zostają utracone.
+W formularzu ankiety wybierz **Użyj głosowania ważonego**. W ankietach jawnych możesz włączyć lub wyłączyć głosowanie ważone po rozpoczęciu głosowania (w ankietach anonimowych ustawienie to zostaje zablokowane po rozpoczęciu głosowania). Wyłączenie go resetuje wszystkie wagi głosów w ankiecie do `1`, a wszelkie niestandardowe wagi w tej ankiecie zostają utracone.
 
 Jeśli twoja grupa korzysta z głosowania ważonego w regularnym procesie, włącz **Użyj głosowania ważonego** w [szablonie ankiety](/en/user_manual/polls/poll_templates). Ankiety tworzone na podstawie tego szablonu będą domyślnie korzystać z głosowania ważonego.
 
 ![Ustawienie Użyj głosowania ważonego w ankiecie](poll-setting.png)
 
-Głosowanie ważone działa w następujących typach ankiet: [Propozycja](/en/user_manual/polls/proposals), [Wybór](/en/user_manual/polls/choose), [Ocena](/en/user_manual/polls/score), [Podział](/en/user_manual/polls/allocate) i [Ranking](/en/user_manual/polls/rank).
+Głosowanie ważone działa w następujących typach ankiet: [Propozycja](/en/user_manual/polls/proposals), [Wielokrotny wybór](/en/user_manual/polls/choose), [Podział punktów](/en/user_manual/polls/allocate), [Ocena](/en/user_manual/polls/score) i [Ranking](/en/user_manual/polls/rank).
 
-Nie możesz korzystać z głosowania ważonego i [głosowania anonimowego](/en/user_manual/polls/anonymous_voting) w tej samej ankiecie.
+Możesz łączyć głosowanie ważone z [głosowaniem anonimowym](/en/user_manual/polls/anonymous_voting) w tych samych typach ankiet. Gdy oba ustawienia są włączone, skonfiguruj ankietę w następujący sposób:
 
-Aby zmienić wagę głosu jednej osoby, wybierz **Zarządzaj wyborcami**, a następnie wybierz wagę obok jej imienia i nazwiska. Aby zmienić wagi wszystkich głosujących, wybierz **Ustaw wszystkie wagi głosów**. Możesz skopiować wagę każdego członka z grupy lub nadać wszystkim tę samą wartość. Głosujący, którzy nie są członkami grupy, otrzymują wagę `1`.
+1. W kroku 1 (**Szczegóły**) włącz jednocześnie **Głosy są anonimowe** i **Użyj głosowania ważonego**.
+2. W kroku 2 (**Głosujący**) wybierz osoby, które będą głosować.
+3. W kroku 3 (**Otwarcie i zamknięcie**) wybierz **Zapisz jako szkic (otwórz później)**, jeśli musisz dostosować indywidualne wagi głosów poza domyślnymi wartościami grupy.
+4. Otwórz **Zarządzaj wyborcami** w szkicu ankiety, aby dostosować indywidualne wagi lub usunąć głosujących, a następnie wybierz **Otwórz głosowanie**.
+
+Po rozpoczęciu głosowania wagi głosów zostają na stałe zablokowane, a każdy głos jest doliczany bezpośrednio do sum ważonych, zamiast być zapisywanym jako pojedynczy głos. Wyniki pokazują wyłącznie sumy ważone, bez liczby głosujących dla poszczególnych opcji.
+
+Wybierz **Zarządzaj wyborcami**, a następnie wybierz wagę obok imienia i nazwiska danej osoby, aby zmienić wagę głosu jednego głosującego, lub wybierz **Ustaw wszystkie wagi głosów**, aby zmienić wagi wszystkich. Możesz skopiować wagę każdego członka z grupy lub nadać wszystkim tę samą wartość. Głosujący, którzy nie są członkami grupy, otrzymują wagę `1`. W anonimowych ankietach z głosowaniem ważonym wagi głosów można zmieniać wyłącznie przed rozpoczęciem głosowania.
 
 ![Głosujący w ankiecie z indywidualnymi wagami głosów](poll-voter-weights.png)
 
@@ -61,14 +68,16 @@ Aby zmienić wagę głosu jednej osoby, wybierz **Zarządzaj wyborcami**, a nast
 
 ## Wyniki
 
-Wyniki pokazują obok siebie zwykłe sumy i sumy ważone:
+W ankietach jawnych wyniki pokazują obok siebie zwykłe sumy i sumy ważone:
 
-- Ankiety typu Propozycja i Wybór pokazują **Głosy** i **Głosy ważone**.
-- Ankiety typu Ocena, Podział i Ranking pokazują **Punkty** i **Punkty ważone**.
+- Ankiety typu Propozycja i Wielokrotny wybór pokazują **Głosy** i **Głosy ważone**.
+- Ankiety typu Podział punktów, Ocena i Ranking pokazują **Punkty** i **Punkty ważone**.
 
-Wykres przedstawia wynik ważony. Wybierz nagłówek kolumny, aby zamiast niego przedstawić na wykresie dane z tej kolumny. Każdy, kto widzi głosy, może też zobaczyć wagę głosu każdej osoby.
+W anonimowych ankietach ważonych wyniki pokazują wyłącznie sumy ważone i wartości procentowe, dzięki czemu liczby głosujących dla poszczególnych opcji nie można połączyć z sumami ważonymi w celu zidentyfikowania pojedynczych głosujących. Ankiety typu Podział punktów i Ranking pomijają również średnie dla poszczególnych opcji; ankiety typu Ocena zachowują średnie ważone.
 
-W ankietach typu Propozycja i Wybór wiersz **Nie zagłosował(a)** pokazuje liczbę osób, które jeszcze nie głosowały, w kolumnie **Głosy**, a sumę wag ich głosów w kolumnie **Głosy ważone**. Te kolumny oraz **% wagi głosów uprawnionych głosujących** uwzględniają na wykresie osoby, które jeszcze nie głosowały. Kolumna **% wagi oddanych głosów** pozostawia wiersz **Nie zagłosował(a)** pusty i pomija go na wykresie.
+Wykres przedstawia wynik ważony. Wybierz nagłówek kolumny, aby zamiast niego przedstawić na wykresie dane z tej kolumny. W ankietach jawnych każdy, kto widzi głosy, może zobaczyć wagę głosu każdego głosującego. W ankietach anonimowych administratorzy widzą wagę głosu każdego głosującego, a każdy głosujący widzi własną wagę.
+
+W ankietach typu Propozycja i Wielokrotny wybór wiersz **Nie zagłosował(a)** pokazuje liczbę osób, które jeszcze nie głosowały, w kolumnie **Głosy**, a sumę wag ich głosów w kolumnie **Głosy ważone**. Te kolumny oraz **% wagi głosów uprawnionych głosujących** uwzględniają na wykresie osoby, które jeszcze nie głosowały. Kolumna **% wagi oddanych głosów** pozostawia wiersz **Nie zagłosował(a)** pusty i pomija go na wykresie.
 
 Wagi głosów mają również zastosowanie do [kworum](/en/user_manual/polls/quorum) i [wymagań dotyczących udziału głosów](/en/user_manual/polls/vote_share_requirements).
 

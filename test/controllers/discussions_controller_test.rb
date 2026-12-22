@@ -120,7 +120,7 @@ class DiscussionsControllerTest < ActionController::TestCase
       modes.each do |mode|
         poll = PollService.create(params: {
           topic_id: @discussion.topic_id, title: "Results #{anonymous} #{mode}", poll_type: 'proposal',
-          anonymous: anonymous, hide_results: mode, poll_option_names: %w[Agree Disagree], closing_at: 3.days.from_now
+          anonymous: anonymous, hide_results: mode, poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 3.days.from_now
         }, actor: users(:admin))
         if anonymous
           ballot = poll.anonymous_ballots.build(anonymous_ballot_choices_attributes: [{poll_option_id: poll.poll_options.first.id, score: 1}])
@@ -196,7 +196,7 @@ class DiscussionsControllerTest < ActionController::TestCase
       comment = Comment.create!(parent: discussion, user: author, body: "Avatar comment #{index}", body_format: "html")
       TopicItem.create!(topic: discussion.topic, itemable: comment, user: author, kind: "new_comment", sequence_id: index + 2, position_key: "00000-#{format('%05d', index + 2)}", depth: 1)
     end
-    poll = PollService.create(params: {title: "Avatar poll", poll_type: "proposal", topic_id: discussion.topic.id, poll_option_names: ["Agree", "Disagree"], closing_at: 1.day.from_now}, actor: users(:admin))
+    poll = PollService.create(params: {title: "Avatar poll", poll_type: "proposal", topic_id: discussion.topic.id, poll_option_names: ["Agree", "Disagree"], opening_at: Time.current, closing_at: 1.day.from_now}, actor: users(:admin))
     authors.each do |author|
       stance = poll.stances.latest.find_or_initialize_by(participant: author)
       stance.update!(cast_at: Time.current, stance_choices_attributes: [{poll_option_id: poll.poll_options.first.id}])

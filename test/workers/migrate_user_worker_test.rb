@@ -43,7 +43,7 @@ class MigrateUserWorkerTest < ActiveSupport::TestCase
       title: "MigratePoll#{hex}",
       poll_type: 'proposal',
       group_id: @group.id,
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: %w[Agree Disagree Abstain]
     }, actor: @patrick)
 

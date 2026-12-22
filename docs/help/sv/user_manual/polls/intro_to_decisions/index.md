@@ -3,42 +3,41 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 484933b1d318659a
   find-the-right-help: 377d4f0109a25b80
   proposals: 8adc31725615dd93
-  polls: 0f12a3a24165b1ce
+  polls: b26915e0a09fca4b
   start-a-proposal-or-poll: 1e13e1554fc5473f
   choose-whether-to-use-a-discussion: ac8f13e1f404269d
   in-a-discussion: a17c859cfe867d91
   without-a-discussion: 7f685bb0ed117aa4
   what-happens-next: bf41bd9000bf9be1
-  1-create-it: b48ce9d8b3b6f772
-  2-voting-opens: cf4d735b204662e9
-  3-people-vote: 1a4b9fbc1c40fc09
-  4-it-closes: b29617b168186c03
+  1-create-it: 44dc43af37fa7617
+  2-voting-opens: c806af640161ef58
+  3-people-vote: 5e35aca060f24b19
+  4-it-closes: 67dec5ae7f7b1af5
   5-share-an-outcome: da10c12061ca3cae
 title: Förslag och omröstningar
 title_source: d45b4ba3cb7a27cb
 title_generated: 18de3da2eb8edd2a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 needs_review:
   find-the-right-help: use "Val" instead of "Välja" for "Choose"
-  polls: use "Val" instead of "Välja" for "Choose"
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -80,14 +79,15 @@ Se [Förslag](../proposals/) för att jämföra dem.
 
 ## Omröstningar
 
-Använd en omröstning när deltagarna behöver välja, poängsätta, fördela, rangordna, ange när de är tillgängliga eller rösta i ett val:
+Använd en omröstning när deltagarna behöver välja alternativ, ange när de är tillgängliga, svara på en evenemangsinbjudan, fördela poäng, betygsätta alternativ, rangordna preferenser eller rösta i ett val:
 
-- [Val](../choose/) hittar populära alternativ;
-- [Poäng](../score/) bedömer varje alternativ på en skala;
-- [Fördelning](../allocate/) fördelar en begränsad mängd poäng;
-- [Rangordning](../rank/) tar fram en samlad preferensordning;
-- [Tidsomröstning](../meeting_polls/) hittar tider då deltagarna är tillgängliga; och
-- [STV-val](../stv/) utser flera vinnare proportionellt.
+- [Flerval](../choose/) hittar populära alternativ;
+- [Tidsomröstning](../meeting_polls/) hittar tider då deltagarna är tillgängliga;
+- [Evenemangsanmälan](../events/) schemalägger ett evenemang och bekräftar vilka som kommer;
+- [Prickomröstning](../allocate/) fördelar en begränsad mängd poäng;
+- [Betygsomröstning](../score/) bedömer varje alternativ på en skala;
+- [Rangordning](../rank/) tar fram en samlad preferensordning; och
+- [Val](../stv/) utser en eller flera vinnare med hjälp av Single Transferable Vote (STV).
 
 Se [Omröstningar](../proposal_types/) för att jämföra dem.
 
@@ -129,31 +129,33 @@ Ett förslag eller en omröstning går igenom följande steg.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Skapa den
+### 1. Konfigurera omröstningen
 
-Ange en titel och detaljer, kontrollera alternativen och inställningarna och ange en stängningstid. Välj sedan när röstningen ska öppna:
+Att skapa en omröstning sker i tre steg:
 
-- **Röstningen öppnar omedelbart** öppnar röstningen så snart du startar den.
-- Ett **Öppningsdatum** schemalägger röstningen. Deltagarna kan se omröstningen innan dess, men de kan inte rösta förrän den öppnar.
-- Om du inte väljer något av dessa alternativ sparas den som ett utkast.
+1. **Detaljer:** Ange en titel och detaljer, granska röstningsalternativen och konfigurera inställningar som anonym röstning, viktad röstning, kvorum, påminnelser, synlighet för resultat och anledningar till röst.
+2. **Väljare:** Granska eller justera vem som får rösta.
+3. **Öppna och stäng:** Välj **Öppna omröstningen nu** (valfritt med notiser och ett meddelande), **Schemalägg öppningstid** eller **Spara som utkast (öppna senare)** och bekräfta stängningstiden.
+
+Ingenting sparas eller skickas förrän du slutför steg 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Röstningen öppnar
+### 2. Innan röstningen öppnar (utkast eller schemalagd)
 
-När röstningen öppnar aviserar Loomio dem du har bjudit in. Se [Hantera väljare](../manage_voters/).
+Om du sparar en omröstning som ett utkast eller schemalägger den för senare kan personer som kan läsa tråden se den, men de kan inte rösta ännu. Innan röstningen öppnar kan du samarbeta kring detaljerna, ändra inställningar som anonym röstning och lägga till eller ta bort väljare eller justera röstvikter i [Hantera väljare](../manage_voters/). Välj **Öppna omröstningen** eller **Öppna och stäng** när du är redo att börja.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Deltagarna röstar
 
-Medan omröstningen är öppen kan deltagarna rösta, ange en anledning till sin röst och ändra sin röst. Resultaten uppdateras när deltagarna röstar, om resultaten inte är dolda tills omröstningen stänger. Som standard får de som inte har röstat en påminnelse 24 timmar innan omröstningen stänger.
+Medan röstningen är öppen kan deltagarna rösta, ange en anledning till sin röst och ändra sin röst (om omröstningen inte är anonym). Resultaten uppdateras när deltagarna röstar, om resultaten inte är dolda tills omröstningen stänger. Som standard får de som inte har röstat en påminnelse 24 timmar innan omröstningen stänger. Trådadmins kan fortfarande bjuda in fler väljare eller justera stängningstiden medan röstningen är öppen.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Omröstningen stängs
 
-Omröstningen stängs automatiskt vid stängningstiden, eller så kan en trådadmin stänga den i förtid. När den har stängts kan en trådadmin återöppna den med en ny stängningstid. Omröstningar som döljer resultaten tills röstningen stängs, inklusive anonyma omröstningar, kan inte återöppnas. Du kan förlänga deras stängningstid medan de fortfarande är öppna.
+Omröstningen stängs automatiskt vid stängningstiden, eller så kan en trådadmin välja **Stäng tidigt**. När den har stängts kan en trådadmin välja **Öppna igen** med en ny stängningstid. Omröstningar som döljer resultaten tills röstningen stängs, inklusive anonyma omröstningar, kan inte återöppnas. Du kan förlänga deras stängningstid medan de fortfarande är öppna.
 
 <!-- translation-section: 5-share-an-outcome -->
 

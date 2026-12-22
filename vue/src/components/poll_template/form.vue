@@ -7,6 +7,7 @@ import UrlFor from '@/mixins/url_for';
 import { HandleDirective } from 'vue-slicksort';
 import { useI18n } from 'vue-i18n';
 import { pollReminderItems } from '@/shared/helpers/poll_reminder_items';
+import { mdiGreaterThan, mdiGreaterThanOrEqual } from '@mdi/js';
 
 export default {
   setup() {
@@ -64,7 +65,7 @@ export default {
           hint: 'poll_common_form.voting_methods.time_poll_hint'
         },
         event: {
-          title: 'calendar.event',
+          title: 'poll_common_form.voting_methods.event_rsvp',
           hint: 'calendar.event_description'
         },
         count: {
@@ -94,7 +95,6 @@ export default {
     titleVisible(visible) { EventBus.$emit('content-title-visible', visible); },
     setAnonymousVoting(value) {
       if (!value) { return; }
-      this.pollTemplate.weightedVoting = false;
       this.pollTemplate.hideResults = 'until_closed';
       this.pollTemplate.stanceReasonRequired = 'disabled';
       this.pollTemplate.notifyOnClosingSoon = 'voters_uncast';
@@ -187,9 +187,9 @@ export default {
     },
 
     votingMethodsItems() {
-      return without(Object.keys(this.votingMethodsI18n), 'count').map(key => {
-        return {title: this.$t(this.votingMethodsI18n[key].title), value: key};
-      });
+      return Object.keys(this.votingMethodsI18n)
+        .filter(key => !AppConfig.pollTypes[key]?.deprecated || key === this.pollTemplate.pollType)
+        .map(key => ({title: this.$t(this.votingMethodsI18n[key].title), value: key}));
     },
 
     knownOptions() {
@@ -222,8 +222,8 @@ export default {
 
     quorumOperatorItems() {
       return [
-        { title: this.$t('poll_common_form.quorum_at_least'), value: 'gte' },
-        { title: this.$t('poll_common_form.quorum_more_than'), value: 'gt' }
+        { title: this.$t('poll_common_form.quorum_at_least'), value: 'gte', icon: mdiGreaterThanOrEqual },
+        { title: this.$t('poll_common_form.quorum_more_than'), value: 'gt', icon: mdiGreaterThan }
       ];
     },
 
@@ -508,10 +508,9 @@ export default {
             help-link.ml-1(path="user_manual/polls/weighted_voting")
           v-checkbox.poll-settings-weighted-voting(
             hide-details
-            :disabled="pollTemplate.anonymous"
             v-model="pollTemplate.weightedVoting"
             :label="$t('poll_common_form.use_weighted_voting')")
-          p.text-body-small.text-medium-emphasis.mt-1(v-if="pollTemplate.anonymous") {{ $t('poll_common_form.weighted_voting_is_not_available_with_anonymous_voting') }}
+          p.poll-common-form__anonymous-weighted-note.text-body-small.text-medium-emphasis.mt-1(v-if="pollTemplate.anonymous && pollTemplate.weightedVoting") {{ t('poll_common_form.anonymous_weighted_voting_note') }}
 
         template(v-if="pollTemplate.config().allow_quorum")
           v-divider.mb-4
@@ -523,9 +522,16 @@ export default {
               :items="quorumOperatorItems"
               :label="t('poll_common_form.quorum_operator')"
               :rules="validate('quorumOperator')"
-              style="flex: 0 1 180px"
+              style="flex: 0 1 190px"
               hide-details="auto"
             )
+              template(v-slot:item="{ props: itemProps, item }")
+                v-list-item(v-bind="itemProps")
+                  template(v-slot:prepend)
+                    v-icon.mr-2.text-medium-emphasis(:icon="item.icon" size="small")
+              template(v-slot:selection="{ item }")
+                v-icon.mr-2.text-medium-emphasis(:icon="item.icon" size="small")
+                span {{ item.title }}
             v-number-input.poll-common-form__quorum(
               v-model="pollTemplate.quorumPct"
               :label="t('poll_common_form.quorum')"
@@ -578,8 +584,7 @@ export default {
           v-if="pollTemplate.stanceReasonRequired != 'disabled' && (!pollTemplate.config().per_option_reason_prompt)"
           v-model="pollTemplate.reasonPrompt"
           :label="$t('poll_common_form.reason_prompt')"
-          :hint="$t('poll_option_form.prompt_hint')"
-          :placeholder="$t('poll_common.reason_placeholder')")
+          :placeholder="$t('poll_option_form.prompt_hint')")
 
         v-checkbox(
           v-if="pollTemplate.stanceReasonRequired != 'disabled'"

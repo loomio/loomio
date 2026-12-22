@@ -8,7 +8,7 @@ class GroupExportServiceTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: 'Legacy participation export', poll_type: 'poll', group_id: group.id,
       poll_template_id: poll_template.id, notify_on_closing_soon: 'voters_uncast',
-      poll_option_names: %w[Yes No], closing_at: 1.day.from_now, notify_on_open: false
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 1.day.from_now, notify_on_open: false
     }, actor: admin)
     stance = poll.stances.latest.find_by!(participant: voter)
     stance.choice = 'Yes'
@@ -179,7 +179,7 @@ class GroupExportServiceTest < ActiveSupport::TestCase
       title: title,
       poll_type: "proposal",
       anonymous: true,
-      closing_at: 1.day.from_now,
+      opening_at: Time.current, closing_at: 1.day.from_now,
       notify_on_open: false,
       specified_voters_only: topic_id.present?,
       poll_option_names: %w[Agree Disagree]
@@ -236,9 +236,9 @@ class GroupExportServiceTest < ActiveSupport::TestCase
     sub_comment = Comment.new(parent: sub_discussion, body: 'export_sub_comment')
     CommentService.create(comment: sub_comment, actor: admin)
 
-    poll = PollService.create(params: { title: "export_poll#{SecureRandom.hex(4)}", group_id: group.id, poll_type: 'proposal', closing_at: 1.day.from_now, poll_option_names: %w[Agree Disagree], poll_template_id: poll_template.id }, actor: admin)
-    sub_poll = PollService.create(params: { title: "export_sub_poll#{SecureRandom.hex(4)}", group_id: subgroup.id, poll_type: 'proposal', closing_at: 1.day.from_now, poll_option_names: %w[Agree Disagree] }, actor: admin)
-    topic_poll = PollService.create(params: { title: "topic_poll#{SecureRandom.hex(4)}", topic_id: discussion.topic_id, poll_type: 'proposal', closing_at: 1.day.from_now, poll_option_names: %w[Agree Disagree] }, actor: admin)
+    poll = PollService.create(params: { title: "export_poll#{SecureRandom.hex(4)}", group_id: group.id, poll_type: 'proposal', opening_at: Time.current, closing_at: 1.day.from_now, poll_option_names: %w[Agree Disagree], poll_template_id: poll_template.id }, actor: admin)
+    sub_poll = PollService.create(params: { title: "export_sub_poll#{SecureRandom.hex(4)}", group_id: subgroup.id, poll_type: 'proposal', opening_at: Time.current, closing_at: 1.day.from_now, poll_option_names: %w[Agree Disagree] }, actor: admin)
+    topic_poll = PollService.create(params: { title: "topic_poll#{SecureRandom.hex(4)}", topic_id: discussion.topic_id, poll_type: 'proposal', opening_at: Time.current, closing_at: 1.day.from_now, poll_option_names: %w[Agree Disagree] }, actor: admin)
 
     # PollService.create already created poll options and stances for group members
     # Cast stances for the main poll

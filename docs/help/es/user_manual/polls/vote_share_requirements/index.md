@@ -1,22 +1,22 @@
 ---
 title: Requisitos de porcentaje de votos
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  detailed-example: 6d0ad050c296a5ae
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 3f959ebbb4e9ae6d
   eligible-voters-and-votes-cast: 55893808cbdee78c
   different-vote-share-requirements: a63cb654da25ba31
-  detailed-example: d39d0faef046dd4d
-  exclude-from-votes-cast: 2b5bf95d032e84f4
+  detailed-example: 871aea159e33698d
+  exclude-from-votes-cast: bd137ca970803a1d
 title_source: a654891ca817844e
 title_generated: 6c881bd77d508e47
 ---
@@ -49,7 +49,7 @@ Con la [votación ponderada](/en/user_manual/polls/weighted_voting), ambas bases
 
 ## Excluir una opción de los votos emitidos
 
-Marca **Excluir de los votos emitidos** en una opción de respuesta —generalmente **Abstenerse**— cuando tus reglas cuenten las abstenciones para la participación y el quórum, pero las dejen fuera del porcentaje de votos emitidos.
+Marca **Contar solo para el quórum** en una opción **Abstenerse** cuando tus reglas cuenten las abstenciones para la participación y el quórum sin diluir el porcentaje de votos emitidos para otras opciones.
 
 Por ejemplo, en una propuesta con **Sí**, **No** y **Abstenerse**, excluir **Abstenerse** de los votos emitidos y establecer **Sí** en **Más de 50% de Votos emitidos** significa que la propuesta se aprueba siempre que más personas voten **Sí** que **No**, sin importar cuántas elijan **Abstenerse**. Quien vote **Abstenerse** sigue contando para la participación y el quórum.
 
@@ -77,14 +77,14 @@ También puedes añadir requisitos a una [plantilla de encuesta](/en/user_manual
 
 All Hands Sailing Club está votando una moción estatutaria para fijar las cuotas anuales de 2026–27 en $165 para la tarifa estándar y $75 para estudiantes y tarifa reducida. Cinco miembros del comité pueden votar.
 
-Los estatutos del club requieren que al menos el 75 por ciento de los votantes elegibles esté de acuerdo. Ryan edita la opción **De acuerdo** de la propuesta, activa el requisito de porcentaje de votos y lo establece en **Al menos el 75% de los votantes elegibles**.
+Los estatutos del club requieren un **quórum del 60 por ciento** (al menos tres de los cinco miembros votando) y **al menos el 75 por ciento de los votos emitidos** de acuerdo. Ryan edita la opción **De acuerdo** de la propuesta, activa su requisito de porcentaje de votos y lo establece en **Al menos el 75% de los Votos emitidos**.
 
-![La opción De acuerdo requiere al menos el 75 por ciento de los votantes elegibles y muestra el selector de votantes elegibles y votos emitidos](./agree-vote-option.png)
+![La opción De acuerdo requiere al menos el 75 por ciento de los votos emitidos y muestra el selector de Votos emitidos y votantes elegibles](./agree-vote-option.png)
 
-Ryan también establece un quórum del 60 por ciento. Ryan y Jo votan De acuerdo. Todos los votos enviados apoyan la propuesta, pero representan solo el 40 por ciento de los votantes elegibles, por lo que no se cumple ninguno de los dos requisitos.
+Ryan también establece un quórum del 60 por ciento. Ryan y Jo votan De acuerdo. **De acuerdo** alcanza el 100 por ciento de los votos emitidos —superando el requisito de porcentaje de votos del 75 por ciento—, pero la participación es solo del 40 por ciento, por lo que aún no se alcanza el quórum del 60 por ciento.
 
-![Dos de las cinco personas han votado De acuerdo y no se ha cumplido ninguno de los dos requisitos](./first-vote-breakdown.png)
+![Dos de las cinco personas han votado De acuerdo, cumpliendo el requisito de porcentaje de votos del 75 por ciento pero no el quórum del 60 por ciento](./first-vote-breakdown.png)
 
-Después, Hannah y Tessa votan De acuerdo, mientras que Liam vota En desacuerdo. Las cinco personas han votado, con lo que se alcanza el quórum, y cuatro de los cinco votantes elegibles están de acuerdo. El 80 por ciento de acuerdo supera el requisito de porcentaje de votos del 75 por ciento, por lo que ambos requisitos muestran marcas de verificación verdes.
+Después, Hannah y Tessa votan De acuerdo, mientras que Liam vota En desacuerdo. Las cinco personas han votado (100 por ciento de participación, cumpliendo el quórum del 60 por ciento) y cuatro de los cinco votos emitidos están de acuerdo (80 por ciento, superando el requisito de porcentaje de votos del 75 por ciento), por lo que ambos requisitos muestran marcas de verificación verdes.
 
 ![Las cinco personas han votado y se han cumplido ambos requisitos](./final-vote-breakdown.png)

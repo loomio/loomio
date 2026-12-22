@@ -1,15 +1,15 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -19,15 +19,15 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 1b6cb7fbf82cd8d9
-  how-anonymous-voting-protects-voters: 65baa8ac38f8d26a
+  how-anonymous-voting-protects-voters: 2ae9f474bf37d016
   while-voting-is-open: aad1bf7309c962b0
   votes-cannot-be-changed: 4e735f220657e877
   why-anonymous-votes-do-not-have-reasons: 4ab5dbde015fef23
-  results-and-exports: 32dd10aab87ea995
-  participation-verification: 1a9e3484c80baa76
+  results-and-exports: ffc2a5ac69b67fe0
+  participation-verification: f676f3320c19e141
   reminders: eb4b0576d62ead45
   what-coordinators-and-administrators-can-see: 3ea357f846329b0b
-  limits-of-anonymous-voting: 1235dc8aeb5733f8
+  limits-of-anonymous-voting: 7006765e8d56e155
   questions: 5f2c4011a8bebb6c
   can-a-coordinator-see-how-i-voted: 38ce18fdf902a2ad
   can-i-see-my-vote-after-submitting-it: e4517b80b8688a79
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 3e2363e2c990f607
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-22'
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 
 이러한 분리는 표를 저장할 때 적용됩니다. 화면에서 이름을 숨기는 것에만 의존하지 않습니다.
 
-![투표를 만들 때 추가 설정에 있는 익명 투표 설정](anonymous_setting.png)
+![투표를 만들 때의 익명 투표 설정](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,6 +116,8 @@ source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 
 Loomio는 표의 ID, 제출 순서, 제출 시각을 공개하지 않습니다. 투표 내보내기에는 표마다 개별 행을 제공하는 대신 집계 결과만 포함합니다. 유일한 예외는 마감된 단기이양식 선거로, 재집계를 위해 BLT 형식으로 내보낼 수 있습니다. BLT 내보내기에는 후보자 선호 순위가 나열되며, 여러 표의 순위가 같으면 하나로 묶습니다. 투표자의 신원이나 표의 메타데이터는 포함되지 않습니다.
 
+익명 투표에서 [가중 투표](/en/user_manual/polls/weighted_voting)도 함께 사용하면 투표가 시작되기 전에 **투표자 관리**에서 투표자를 추가하거나 개별 가중치를 조정하거나 투표자를 삭제할 수 있습니다. 투표가 시작되면 가중치는 영구적으로 고정되며, 각 제출 내용은 개별 표로 저장되지 않고 각 선택지의 가중 합계에 바로 더해집니다. 투표가 마감되면 결과에는 선택지별 투표자 수 없이 가중 합계만 표시됩니다.
+
 익명 투표는 마감 후 다시 열 수 없습니다.
 
 <!-- translation-section: participation-verification -->
@@ -128,11 +130,11 @@ Loomio는 표의 ID, 제출 순서, 제출 시각을 공개하지 않습니다. 
 
 ![선택 내용을 공개하지 않고 투표 자격이 있는 사람을 보여 주는 마감된 익명 투표의 표 보기 참여자 목록](anonymous_view_votes.png)
 
-그룹 멤버와 해당 투표의 투표자는 각 사람이 그룹에 가입한 시점과 초대한 사람도 확인할 수 있습니다. 그룹 관리자는 이름이 같은 사람을 구별할 수 있도록 이메일 주소도 확인할 수 있습니다.
+그룹 멤버와 해당 투표의 투표자는 각 사람이 그룹에 가입한 시점과 초대한 사람도 확인할 수 있습니다. 그룹 관리자는 이름이 같은 사람을 구별할 수 있도록 이메일 주소도 확인할 수 있습니다. 가중 익명 투표에서는 관리자가 모든 투표자의 가중치를 확인할 수 있으며, 각 투표자는 자신의 가중치를 확인할 수 있습니다.
 
 결과를 볼 수 있는 모든 사람이 누가 투표했는지도 확인할 수 있으므로, 결과가 한쪽으로만 나오면 각 사람이 어떻게 투표했는지 드러날 수 있습니다. 예를 들어 모든 표가 동의라면 투표한 모든 사람이 동의한 것입니다.
 
-관리자는 투표가 진행 중인 동안 투표 자격이 있는 사람을 추가할 수 있습니다. 다른 사람이 이미 투표한 후에도 추가할 수 있습니다. 익명 투표에서 기존 투표자를 삭제할 수는 없습니다.
+관리자는 투표가 시작되기 전이나 진행 중인 동안 투표 자격이 있는 사람을 추가할 수 있습니다. 다른 사람이 이미 투표한 후에도 추가할 수 있습니다. 익명 투표에서 투표자를 삭제할 수 있는 것은 투표가 시작되기 전뿐입니다.
 
 <!-- translation-section: reminders -->
 
@@ -167,7 +169,7 @@ Loomio는 제출된 표를 확인하지 않고 참여 기록만으로 알림 대
 
 익명 투표는 Loomio 사용자가 표를 투표자와 연결하지 못하도록 합니다. 데이터베이스, 백업, 서버 로그, 프로세스 메모리, 네트워크 트래픽 또는 수정된 코드를 살펴볼 수 있는 서버 운영자를 상대로 암호학적 보호를 제공하지는 않습니다.
 
-결과 자체에서도 단서를 얻을 수 있습니다. 그룹 규모가 작거나, 투표가 만장일치이거나, 선택지 조합이 독특하거나, 투표 외부에서 댓글이 공유되면 특정 사람이 어떻게 투표했는지 추론하기 쉬워질 수 있습니다.
+결과 자체에서도 단서를 얻을 수 있습니다. 그룹 규모가 작거나, 투표가 만장일치이거나, 선택지 조합이 독특하거나, 투표 가중치가 뚜렷하게 다르거나 크거나, 투표 외부에서 댓글이 공유되면 특정 사람이 어떻게 투표했는지 추론하기 쉬워질 수 있습니다.
 
 애플리케이션 수준의 익명 투표에 의존하기 전에 그룹의 규모와 결정의 민감도를 고려하세요.
 

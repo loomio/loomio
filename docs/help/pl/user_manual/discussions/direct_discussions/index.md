@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: d3b38c880c761208
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: fab7962bc7c21d43
+  introduction: 70e445b168c81eec
   contacting-someone-via-a-direct-discussion: 759d04ad0d7d6661
 title: Bezpośrednie wątki
 title_source: 565588ff02b16f9f
 title_generated: f60ce0bb5a02cd78
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Bezpośrednie wątki obsługują te same komentarze, ankiety i narzędzia format
 
 ![Formularz bezpośredniego wątku z osobą Ryan Tane w polu Zaproś i bez wyboru grupy](direct-discussion-example.png)
 
-Aby rozpocząć samodzielną ankietę bezpośrednią, otwórz **Ankiety** w sekcji **Bezpośrednie** i wybierz **Nowa ankieta bezpośrednia**. Ankieta bezpośrednia jest widoczna tylko dla zaproszonych osób. Po jej utworzeniu skorzystaj z opcji [Zarządzaj głosującymi](/en/user_manual/polls/manage_voters), aby zaprosić osoby lub dodać adresy e-mail.
+Aby rozpocząć samodzielną ankietę bezpośrednią, otwórz **Ankiety** w sekcji **Bezpośrednie** i wybierz **Nowa ankieta bezpośrednia**. Ankieta bezpośrednia jest widoczna tylko dla zaproszonych osób. Dodaj osoby lub adresy e-mail w kroku 2 (**Głosujący**) podczas tworzenia ankiety albo otwórz [Zarządzaj głosującymi](/en/user_manual/polls/manage_voters) później.
 
 ![Sekcja Bezpośrednie na pasku bocznym pokazująca bezpośrednie wątki](direct-discussion-sidebar.png)
 

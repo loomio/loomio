@@ -12,7 +12,7 @@ class Dev::PollsController < Dev::ScenariosController
       poll = PollService.create(actor: admin, params: {
         title: 'Find a gathering time', poll_type: 'meeting', group_id: group.id,
         poll_template_key: 'meeting', poll_option_names: [start.iso8601, (start + 1.day).iso8601],
-        closing_at: 1.day.from_now, notify_on_open: false
+        opening_at: Time.current, closing_at: 1.day.from_now, notify_on_open: false
       })
       PollService.close(poll: poll, actor: admin)
       OutcomeService.create(actor: admin, outcome: Outcome.new(poll: poll,
@@ -23,7 +23,7 @@ class Dev::PollsController < Dev::ScenariosController
         title: 'Community gathering', details: '<p>Bring your ideas</p>', poll_type: 'event', group_id: group.id,
         poll_template_key: 'event', poll_options_attributes: template.poll_options.each_with_index.map { |option, index| option.except('key').merge('priority' => index) },
         event_starts_at: start, event_ends_at: start + 1.hour, event_location: 'Town hall',
-        time_zone: 'Pacific/Auckland', closing_at: start, notify_on_open: false
+        time_zone: 'Pacific/Auckland', opening_at: Time.current, closing_at: start, notify_on_open: false
       })
     end
     raise ActiveRecord::RecordInvalid, poll unless poll.persisted?
@@ -41,7 +41,7 @@ class Dev::PollsController < Dev::ScenariosController
     poll = PollService.create(params: {
       group_id: group.id, title: 'Scheduled decision', details: 'Review the choices before voting opens', details_format: 'md',
       poll_type: 'ranked_choice', poll_option_names: %w[First Second Third],
-      opening_at: (2.days.from_now unless params[:opened].present?), closing_at: 5.days.from_now,
+      opening_at: (params[:opened].present? ? Time.current : 2.days.from_now), closing_at: 5.days.from_now,
       hide_results: 'until_closed', anonymous: params[:anonymous].present?
     }, actor: admin)
     sign_in admin
@@ -56,7 +56,7 @@ class Dev::PollsController < Dev::ScenariosController
                       admin: !!params[:admin],
                       guest: !!params[:guest],
                       standalone: !!params[:standalone],
-                      wip: !!params[:wip]
+                      draft: !!params[:draft]
                     })
 
     scenario[:group].add_admin! scenario[:observer]
@@ -181,7 +181,7 @@ class Dev::PollsController < Dev::ScenariosController
     admin = group.admins.first
     poll = PollService.create(params: {
       title: 'Open weighted vote settings', poll_type: 'proposal', group_id: group.id,
-      poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now,
+      poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 1.day.from_now,
       weighted_voting: params[:weighted].present?
     }, actor: admin)
     sign_in admin
@@ -212,7 +212,7 @@ class Dev::PollsController < Dev::ScenariosController
       group_id: group.id, title: 'Article proposal', details: '<p>Proposed article changes</p>',
       details_format: 'html', poll_type: params[:poll_type] || 'proposal', closing_at: 3.days.from_now,
       tags: ['Consent', 'Significant decisions'],
-      opening_at: (1.day.from_now if params[:scheduled].present?),
+      opening_at: (params[:scheduled].present? ? 1.day.from_now : Time.current),
       poll_options_attributes: [
         {name: 'Consent', meaning: 'I support these changes', prompt: 'Any concerns?', icon: 'consent'},
         {name: 'Object', meaning: 'These changes need revision', prompt: 'What needs to change?', icon: 'objection'}
@@ -333,6 +333,7 @@ class Dev::PollsController < Dev::ScenariosController
         ]).symbolize_keys.merge(
           group_id: group.id, private: true, title: title, poll_template_key: template.key,
           anonymous: spec[:anonymous], specified_voters_only: true,
+          opening_at: Time.current,
           closing_at: template.default_duration_in_days.days.from_now,
           meeting_duration: template.meeting_duration,
           can_respond_maybe: template.can_respond_maybe
@@ -354,7 +355,7 @@ class Dev::PollsController < Dev::ScenariosController
       voters.first(spec[:votes]).each_with_index do |voter, index|
         choices = vote_table_matrix_choices(poll, index)
         if spec[:anonymous]
-          next if poll.anonymous_poll_voters.find_by!(voter_id: voter.id).ballot_submitted?
+          next if poll.anonymous_poll_voters.active.find_by!(voter_id: voter.id).ballot_submitted?
           ballot = poll.anonymous_ballots.build(anonymous_ballot_choices_attributes: choices)
           AnonymousBallotService.create(anonymous_ballot: ballot, actor: voter)
         else
@@ -423,6 +424,7 @@ class Dev::PollsController < Dev::ScenariosController
     AppConfig.poll_types.keys.each do |poll_type|
       params = {poll_type: poll_type, title: poll_type, details: 'fine print',
                  poll_option_names: options[poll_type.to_sym],
+                 opening_at: Time.current, closing_at: 3.days.from_now,
                  topic_id: discussion.topic_id}
       if poll_type == 'stv'
         params[:stv_seats] = 2
@@ -455,6 +457,7 @@ class Dev::PollsController < Dev::ScenariosController
       # create poll
       params2 = {poll_type: poll_type, title: 'Which one?', details: 'fine print',
                  poll_option_names: options[poll_type.to_sym],
+                 opening_at: Time.current, closing_at: 3.days.from_now,
                  topic_id: discussion.topic_id}
       if poll_type == 'stv'
         params2[:stv_seats] = 2

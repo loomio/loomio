@@ -24,7 +24,7 @@ module Dev::ScenariosHelper
         group_id: group.id,
         poll_type: params[:poll_type],
         hide_results: (params[:hide_results] || :off),
-        wip: params[:wip],
+        draft: params[:draft],
         anonymous: !!params[:anonymous]),
       actor: actor)
 
@@ -83,7 +83,7 @@ module Dev::ScenariosHelper
         anonymous: !!params[:anonymous],
         hide_results: (params[:hide_results] || :off),
         group_id: group.id,
-        wip: params[:wip]),
+        draft: params[:draft]),
       actor: observer)
     stance = poll.stances.latest.find_by!(participant: observer)
     StanceService.update(stance: stance, actor: observer, params: cast_stance_params(poll))
@@ -188,11 +188,11 @@ module Dev::ScenariosHelper
         poll_type: params[:poll_type],
         anonymous: !!params[:anonymous],
         hide_results: (params[:hide_results] || :off),
-        wip: params[:wip],
+        draft: params[:draft],
         notify_on_closing_soon: params[:notify_on_closing_soon] || 'voters',
         quorum_pct: 80,
         created_at: 6.days.ago.beginning_of_hour,
-        closing_at: if params[:wip] then nil else 1.day.from_now.beginning_of_hour end),
+        closing_at: if params[:draft] then nil else 1.day.from_now.beginning_of_hour end),
       actor: actor)
 
     create_fake_stances(poll: poll)
@@ -222,10 +222,10 @@ module Dev::ScenariosHelper
         poll_type: params[:poll_type],
         anonymous: !!params[:anonymous],
         hide_results: (params[:hide_results] || :off),
-        wip: params[:wip],
+        draft: params[:draft],
         notify_on_closing_soon: params[:notify_on_closing_soon] || 'voters',
         created_at: 6.days.ago.beginning_of_hour,
-        closing_at: if params[:wip] then nil else 1.day.from_now.beginning_of_hour end),
+        closing_at: if params[:draft] then nil else 1.day.from_now.beginning_of_hour end),
       actor: actor)
     create_fake_stances(poll: poll)
 
@@ -261,7 +261,7 @@ module Dev::ScenariosHelper
         hide_results: (params[:hide_results] || :off),
         notify_on_closing_soon: :voters,
         quorum_pct: 28,
-        closing_at: if params[:wip] then nil else 1.day.from_now.beginning_of_hour end),
+        closing_at: if params[:draft] then nil else 1.day.from_now.beginning_of_hour end),
       actor: actor)
     create_fake_stances(poll: poll)
 

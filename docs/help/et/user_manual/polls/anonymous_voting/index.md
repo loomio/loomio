@@ -1,15 +1,15 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -19,15 +19,15 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 0377e063b99be85e
-  how-anonymous-voting-protects-voters: 4a2b3b320b5afd95
+  how-anonymous-voting-protects-voters: 1b4a01fc893034f0
   while-voting-is-open: 1db35bc0ba0d3002
   votes-cannot-be-changed: 4a0cd268957e24bb
   why-anonymous-votes-do-not-have-reasons: 373151905e1f4eed
-  results-and-exports: 34865ea599d7095c
-  participation-verification: b754fba1ac8ed55c
+  results-and-exports: 2814809f89693855
+  participation-verification: d2e55577dbe1ace3
   reminders: 42a673fb0ec9711e
   what-coordinators-and-administrators-can-see: a0105b80b71d0d8f
-  limits-of-anonymous-voting: 527b9fc609935d5c
+  limits-of-anonymous-voting: 4d8ffbb149f3f109
   questions: 01641f1ea7175b92
   can-a-coordinator-see-how-i-voted: b404f5052ac22245
   can-i-see-my-vote-after-submitting-it: 5604a31bdd189171
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: eef0f924cd215439
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-22'
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Neid kirjeid ei ühenda ükski ühine ID. Esitatud häältest jäetakse välja k
 
 See eraldamine toimub hääle salvestamisel – see ei tugine pelgalt nimede peitmisele kasutajaliideses.
 
-![Seade Anonüümne hääletamine jaotises Rohkem seadeid hääletuse loomisel](anonymous_setting.png)
+![Seade Anonüümne hääletamine hääletuse loomisel](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,6 +116,8 @@ Pärast hääletuse sulgemist arvutab Loomio tulemused eraldatud häälte põhja
 
 Loomio ei avalda häälte ID-sid, esitamise järjekorda ega esitamise aegu. Hääletuste eksportfailid sisaldavad ainult koondtulemusi, mitte iga hääle kohta eraldi rida. Ainus erand on suletud STV-valimised, mida saab ülelugemiseks eksportida BLT-vormingus. BLT-eksport loetleb kandidaatide pingeread (grupeerituna, kui mitu sedelit kattuvad) ilma hääletajate isikuandmete või sedeli metaandmeteta.
 
+Kui anonüümsel hääletusel on lubatud ka [kaalutud hääletamine](/en/user_manual/polls/weighted_voting), saad enne hääletamise avamist vaates **Halda hääletajaid** hääletajaid lisada, nende individuaalseid kaale muuta või hääletajaid eemaldada. Kui hääletamine avatakse, lukustuvad kaalud jäädavalt ja iga esitatud hääl liidetakse otse iga valiku kaalutud kogusummale, mitte ei salvestata üksiku sedelina. Pärast hääletuse sulgemist näitavad tulemused ainult kaalutud kogusummasid, ilma hääletajate arvuta valikute kaupa.
+
 Anonüümset hääletust ei saa pärast sulgemist uuesti avada.
 
 <!-- translation-section: participation-verification -->
@@ -128,11 +130,11 @@ Loendi vaatamiseks vali **Vaata hääli**. See näitab alati, kellel oli õigus 
 
 ![Suletud anonüümse hääletuse osalejate loend Vaata hääli, mis näitab hääleõiguslikke hääletajaid ilma nende valikuid avaldamata](anonymous_view_votes.png)
 
-Grupi liikmed ja hääletuse hääletajad näevad ka seda, millal iga inimene grupiga liitus ja kes ta kutsus. Grupi administraatorid näevad ka e-posti aadresse, et eristada samanimelisi inimesi.
+Grupi liikmed ja hääletuse hääletajad näevad ka seda, millal iga inimene grupiga liitus ja kes ta kutsus. Grupi administraatorid näevad ka e-posti aadresse, et eristada samanimelisi inimesi. Kaalutud anonüümsetel hääletustel näevad administraatorid iga hääletaja kaalu ja iga hääletaja näeb oma kaalu.
 
 Kuna kõik, kes näevad tulemusi, näevad ka seda, kes hääletas, võib ühepoolne tulemus paljastada, kuidas inimesed hääletasid. Näiteks kui kõik hääled on Nõus, siis nõustusid kõik, kes hääletasid.
 
-Administraatorid saavad lisada hääleõiguslikke hääletajaid seni, kuni hääletamine on avatud, isegi pärast seda, kui teised on juba hääletanud. Olemasolevaid hääletajaid ei saa anonüümsest hääletusest eemaldada.
+Administraatorid saavad lisada hääleõiguslikke hääletajaid enne hääletamise avamist või seni, kuni hääletamine on avatud, isegi pärast seda, kui teised on juba hääletanud. Hääletajaid saab anonüümsest hääletusest eemaldada ainult enne hääletamise avamist.
 
 <!-- translation-section: reminders -->
 
@@ -167,7 +169,7 @@ Nad ei saa rakenduse kaudu näha:
 
 Anonüümne hääletamine takistab Loomio kasutajatel hääle sidumist hääletajaga. See ei ole krüptograafiline kaitse serveri halduri vastu, kes pääseb ligi andmebaasile, varukoopiatele, serveri logidele, protsessimälule, võrguliiklusele või muudetud koodile.
 
-Ka tulemused ise võivad anda vihjeid. Väike grupp, üksmeelne hääletus, ainulaadne valikute kombinatsioon või väljaspool hääletust jagatud kommentaarid võivad muuta inimese hääle tuletamise lihtsamaks.
+Ka tulemused ise võivad anda vihjeid. Väike grupp, üksmeelne hääletus, ainulaadne valikute kombinatsioon, eristuvad või suured hääle kaalud või väljaspool hääletust jagatud kommentaarid võivad muuta inimese hääle tuletamise lihtsamaks.
 
 Enne rakenduse tasemel anonüümsele hääletamisele tuginemist kaalu grupi suurust ja otsuse tundlikkust.
 

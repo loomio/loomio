@@ -6,7 +6,7 @@ module Dev::Scenarios::Tags
     CommentService.create(comment: Comment.new(parent: discussion, body: 'An unrelated contribution'), actor: emilio)
     TopicItemService.update_tags(topic_item: comment.created_topic_item, tags: ['Budget'], actor: patrick)
     poll = PollService.create(params: {topic_id: discussion.topic_id, poll_type: 'proposal', title: 'Approve the budget',
-      poll_option_names: ['Agree', 'Disagree'], closing_at: 2.days.from_now}, actor: patrick)
+      poll_option_names: ['Agree', 'Disagree'], opening_at: Time.current, closing_at: 2.days.from_now}, actor: patrick)
     TopicItemService.update_tags(topic_item: poll.created_topic_item, tags: ['Decision'], actor: patrick)
     poll.update!(closed_at: Time.current)
     outcome = OutcomeService.create(outcome: Outcome.new(poll: poll, statement: 'Budget approved'), actor: patrick)

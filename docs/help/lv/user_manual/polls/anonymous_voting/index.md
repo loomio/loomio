@@ -1,15 +1,15 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -19,15 +19,15 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: cb351331a86ae3a2
-  how-anonymous-voting-protects-voters: a4b9a171467eec36
+  how-anonymous-voting-protects-voters: 228bca04ba739c42
   while-voting-is-open: 63f7f461ce1f4d20
   votes-cannot-be-changed: 4f134b865b8d7d35
   why-anonymous-votes-do-not-have-reasons: bcc026dec5061a9c
-  results-and-exports: 8f0eb9a133f9982c
-  participation-verification: 9af4a04b559f9ddc
+  results-and-exports: '085e0dddc6327117'
+  participation-verification: 185967140f04f50a
   reminders: 2206ae88f1e92a44
   what-coordinators-and-administrators-can-see: e6c343aeaec6de49
-  limits-of-anonymous-voting: 97ea495face69799
+  limits-of-anonymous-voting: 4165b6292d08507e
   questions: 36f4dcdc220c553e
   can-a-coordinator-see-how-i-voted: eaf7f97143856577
   can-i-see-my-vote-after-submitting-it: cc96fdfe4a309769
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 44bea24035977dda
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-22'
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Anonīmā aptaujā tiek uzturētas divas atsevišķas ierakstu kopas:
 
 Šī nodalīšana notiek brīdī, kad balss tiek saglabāta — tā nepaļaujas tikai uz vārdu paslēpšanu saskarnē.
 
-![Iestatījums Anonīma balsošana sadaļā Papildu iestatījumi, veidojot aptauju](anonymous_setting.png)
+![Iestatījums Anonīma balsošana, veidojot aptauju](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,6 +116,8 @@ Pēc aptaujas slēgšanas Loomio aprēķina rezultātus no nodalītajām balsīm
 
 Loomio nepublicē balsu ID, iesniegšanas secību vai iesniegšanas laiku. Aptauju eksporta failos ir tikai apkopotie rezultāti, nevis atsevišķa rinda katrai balsij. Vienīgais izņēmums ir slēgtas STV vēlēšanas, kuras var eksportēt BLT formātā pārskaitīšanai. BLT eksportā ir uzskaitīti kandidātu sarindojumi (grupēti, ja vairāki biļeteni sakrīt) bez balsotāju identitātēm vai biļetenu metadatiem.
 
+Ja anonīmā aptaujā ir iespējota arī [svērtā balsošana](/en/user_manual/polls/weighted_voting), pirms balsošanas sākuma sadaļā **Pārvaldīt balsotājus** vari pievienot balsotājus, pielāgot atsevišķus svarus vai noņemt balsotājus. Tiklīdz balsošana tiek atvērta, svari tiek neatgriezeniski bloķēti, un katrs iesniegums tiek tieši pieskaitīts katra varianta svērtajām kopsummām, nevis saglabāts kā atsevišķs biļetens. Pēc aptaujas slēgšanas rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita pa variantiem.
+
 Anonīmu aptauju pēc slēgšanas nevar atvērt no jauna.
 
 <!-- translation-section: participation-verification -->
@@ -128,11 +130,11 @@ Izvēlies **Skatīt balsis**, lai redzētu sarakstu. Tajā vienmēr ir redzams, 
 
 ![Dalības saraksts Skatīt balsis slēgtā anonīmā aptaujā, kurā redzami balsstiesīgie balsotāji, neatklājot viņu izvēles](anonymous_view_votes.png)
 
-Grupas dalībnieki un aptaujas balsotāji redz arī, kad katrs cilvēks pievienojās grupai un kurš viņu uzaicināja. Grupas administratori redz arī e-pasta adreses, lai atšķirtu cilvēkus ar vienādu vārdu.
+Grupas dalībnieki un aptaujas balsotāji redz arī, kad katrs cilvēks pievienojās grupai un kurš viņu uzaicināja. Grupas administratori redz arī e-pasta adreses, lai atšķirtu cilvēkus ar vienādu vārdu. Svērtās anonīmās aptaujās administratori redz katra balsotāja svaru, un katrs balsotājs redz savu svaru.
 
 Tā kā ikviens, kurš var redzēt rezultātus, var redzēt, kurš balsoja, vienpusējs rezultāts var atklāt, kā cilvēki balsoja. Piemēram, ja katra balss ir Piekrītu, tad visi, kuri balsoja, piekrita.
 
-Administratori var pievienot balsstiesīgos balsotājus, kamēr balsošana ir atvērta, pat pēc tam, kad citi jau ir balsojuši. Esošos balsotājus no anonīmas aptaujas nevar noņemt.
+Administratori var pievienot balsstiesīgos balsotājus pirms balsošanas sākuma vai kamēr balsošana ir atvērta, pat pēc tam, kad citi jau ir balsojuši. Balsotājus no anonīmas aptaujas var noņemt tikai pirms balsošanas sākuma.
 
 <!-- translation-section: reminders -->
 
@@ -167,7 +169,7 @@ Viņi nevar izmantot lietotni, lai redzētu:
 
 Anonīma balsošana neļauj Loomio lietotājiem sasaistīt balsi ar balsotāju. Tā nav kriptogrāfiska aizsardzība pret servera operatoru, kurš var pārbaudīt datubāzi, dublējumkopijas, servera žurnālus, procesu atmiņu, tīkla trafiku vai modificētu kodu.
 
-Norādes var sniegt arī paši rezultāti. Maza grupa, vienbalsīgs balsojums, unikāla izvēļu kombinācija vai ārpus aptaujas izteikti komentāri var atvieglot secināšanu par kāda cilvēka balsi.
+Norādes var sniegt arī paši rezultāti. Maza grupa, vienbalsīgs balsojums, unikāla izvēļu kombinācija, atšķirīgi vai lieli balsu svari vai ārpus aptaujas izteikti komentāri var atvieglot secināšanu par kāda cilvēka balsi.
 
 Pirms paļauties uz lietotnes līmeņa anonīmu balsošanu, apsver grupas lielumu un lēmuma jutīgumu.
 

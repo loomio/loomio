@@ -67,4 +67,4 @@ The Docker image links `/public/vue` to the existing persistent `/public/client3
 
 Every host automatically tries its own `/docs-screenshots/<locale>/...` files before requesting R2's copy. Missing or unreachable copies fall back to English. Building locally supplies the first choice without configuration. With JavaScript disabled, the built English screenshot remains available. The client asset sync excludes `docs-screenshots/` from its 90-day pruning policy.
 
-See [the documentation instructions](../AGENTS.md) for builder, redirect and screenshot instructions and [the localization plan](../system/user_manual_localization_plan.md) for the design constraints.
+See [the documentation instructions](../AGENTS.md) for builder, redirect, translation, and screenshot instructions.

@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: a8d3da1fa6780e36
+  introduction: a3d6b34ae0947dd2
   schedule: 7da1b32bdfc0bb68
   attendance: 28721e8dd96ddb45
   changes: 468e5d4feb1c6fe2
-title: Événements
-title_source: 8d14f6e72de8f18a
-title_generated: 2c92e65f08fbed51
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Réponse à un événement
+title_source: f9d5e50989eec0cc
+title_generated: 492c79bc18e0e889
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Événements
 
-Utilisez un **Événement** pour planifier un événement et confirmer qui y participera. Les Événements incluent une intégration complète d’agenda : les personnes invitées reçoivent des invitations d’agenda standard (`.ics`) et peuvent accepter, indiquer une réponse provisoire ou refuser directement depuis leur application d’agenda — ou répondre dans Loomio par **Participe**, **Peut-être** ou **Ne participe pas**.
+Utilisez **Réponse à un événement** pour planifier un événement et confirmer qui y participera. Les Événements incluent une intégration complète d’agenda : les personnes invitées reçoivent des invitations d’agenda standard (`.ics`) et peuvent accepter, indiquer une réponse provisoire ou refuser directement depuis leur application d’agenda — ou répondre dans Loomio par **Participe**, **Peut-être** ou **Ne participe pas**.
 
-Choisissez **Événement** lors de la création d’un sondage, choisissez **Créer un événement** depuis le [calendrier du groupe ou du tableau de bord](/en/user_manual/groups/calendar), ou choisissez **Créer un événement** dans la [conclusion d’un sondage horaire](/en/user_manual/polls/meeting_polls#share-an-outcome). Un sondage horaire permet de trouver le meilleur créneau ; un Événement demande aux personnes de confirmer leur participation à l’horaire choisi.
+Choisissez **Réponse à un événement** lors de la création d’un sondage, choisissez **Créer un événement** depuis le [calendrier du groupe ou du tableau de bord](/en/user_manual/groups/calendar), ou choisissez **Créer un événement** dans la [conclusion d’un sondage horaire](/en/user_manual/polls/meeting_polls#share-an-outcome). Un sondage horaire permet de trouver le meilleur créneau ; un Événement demande aux personnes de confirmer leur participation à l’horaire choisi.
 
 <!-- translation-section: schedule -->
 

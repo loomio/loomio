@@ -54,7 +54,7 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
           details_format: 'html',
           poll_type: 'proposal',
           poll_option_names: ['Agree', 'Disagree'],
-          closing_at: 3.days.from_now
+          opening_at: Time.current, closing_at: 3.days.from_now
         },
         actor: @admin
       )
@@ -114,7 +114,7 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
         title: "Adopt the plan",
         poll_type: "proposal",
         poll_option_names: ["Agree", "Disagree"],
-        closing_at: 3.days.from_now
+        opening_at: Time.current, closing_at: 3.days.from_now
       },
       actor: @admin
     )
@@ -161,7 +161,7 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
         title: "Detached anonymous check",
         poll_type: "proposal",
         poll_option_names: ["Agree", "Disagree"],
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         anonymous: true
       },
       actor: @admin
@@ -199,7 +199,7 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
           title: 'Hidden result check',
           poll_type: 'proposal',
           poll_option_names: ['Agree', 'Disagree'],
-          closing_at: 3.days.from_now,
+          opening_at: Time.current, closing_at: 3.days.from_now,
           hide_results: 'until_closed'
         },
         actor: @admin
@@ -227,7 +227,7 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
         title: 'Vote before viewing',
         poll_type: 'proposal',
         poll_option_names: ['Agree', 'Disagree'],
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         hide_results: 'until_vote'
       },
       actor: @admin
@@ -262,7 +262,7 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
         title: "Adopt the plan",
         poll_type: "proposal",
         poll_option_names: ["Agree", "Disagree"],
-        closing_at: 3.days.from_now
+        opening_at: Time.current, closing_at: 3.days.from_now
       },
       actor: @admin
     )
@@ -299,7 +299,7 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
           tags: ['Decision'],
           poll_type: 'proposal',
           poll_option_names: ['Agree', 'Disagree'],
-          closing_at: 3.days.from_now
+          opening_at: Time.current, closing_at: 3.days.from_now
         },
         actor: @admin
       )
@@ -429,7 +429,7 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
         title: "Adopt the plan",
         poll_type: "proposal",
         poll_option_names: ["Agree", "Disagree"],
-        closing_at: 3.days.from_now
+        opening_at: Time.current, closing_at: 3.days.from_now
       }.merge(params),
       actor: @admin
     )

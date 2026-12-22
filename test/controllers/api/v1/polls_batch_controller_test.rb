@@ -11,7 +11,7 @@ class Api::V1::PollsBatchControllerTest < ActionDispatch::IntegrationTest
       title: "Standalone Poll 1",
       poll_type: "proposal",
       poll_option_names: %w[Agree Disagree],
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id
     }, actor: @admin)
 
@@ -19,7 +19,7 @@ class Api::V1::PollsBatchControllerTest < ActionDispatch::IntegrationTest
       title: "Embedded Poll 2",
       poll_type: "proposal",
       poll_option_names: %w[Agree Disagree],
-      closing_at: 4.days.from_now,
+      opening_at: Time.current, closing_at: 4.days.from_now,
       group_id: @group.id,
       topic_id: @discussion.topic.id
     }, actor: @admin)
@@ -56,7 +56,7 @@ class Api::V1::PollsBatchControllerTest < ActionDispatch::IntegrationTest
       title: "Secret Vote",
       poll_type: "proposal",
       poll_option_names: %w[Yes No],
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id,
       anonymous: true
     }, actor: @admin)
@@ -99,7 +99,7 @@ class Api::V1::PollsBatchControllerTest < ActionDispatch::IntegrationTest
       title: "Secret Vote",
       poll_type: "proposal",
       poll_option_names: %w[Yes No],
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id,
       anonymous: true
     }, actor: @admin)
@@ -128,7 +128,7 @@ class Api::V1::PollsBatchControllerTest < ActionDispatch::IntegrationTest
       title: "Excluded Poll",
       poll_type: "proposal",
       poll_option_names: %w[Yes No],
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       group_id: @group.id
     }, actor: @admin)
     sign_in_as @admin

@@ -73,7 +73,7 @@ class MoveCommentsWorkerTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: "Poll #{SecureRandom.hex(4)}",
       poll_type: 'proposal',
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: ['agree', 'disagree'],
       topic_id: @source.topic_id
     }, actor: @admin)
@@ -98,7 +98,7 @@ class MoveCommentsWorkerTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: "Moveable poll #{SecureRandom.hex(4)}",
       poll_type: 'proposal',
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: ['agree', 'disagree'],
       topic_id: @source.topic_id
     }, actor: @admin)
@@ -118,7 +118,7 @@ class MoveCommentsWorkerTest < ActiveSupport::TestCase
     target_group = groups(:alien_group)
     target = DiscussionService.create(params: { title: 'Cross-group target', group_id: target_group.id }, actor: users(:alien))
     poll = PollService.create(params: {
-      title: 'Cross-group poll', poll_type: 'proposal', closing_at: 3.days.from_now,
+      title: 'Cross-group poll', poll_type: 'proposal', opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: %w[agree disagree], topic_id: @source.topic_id
     }, actor: @admin)
     source_count = @group.reload.polls_count
@@ -136,7 +136,7 @@ class MoveCommentsWorkerTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: "Topical poll #{SecureRandom.hex(4)}",
       poll_type: 'proposal',
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: ['agree', 'disagree'],
       group_id: @group.id
     }, actor: @admin)

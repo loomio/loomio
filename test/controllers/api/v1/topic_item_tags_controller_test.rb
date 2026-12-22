@@ -49,7 +49,7 @@ class Api::V1::TopicItemTagsControllerTest < ActionController::TestCase
 
   test 'loading a reply includes the opening tags for discussion and poll topics' do
     poll = PollService.create(params: {group_id: @topic.group_id, poll_type: 'proposal', title: 'Standalone poll',
-      poll_option_names: ['Agree'], closing_at: 2.days.from_now}, actor: users(:admin))
+      poll_option_names: ['Agree'], opening_at: Time.current, closing_at: 2.days.from_now}, actor: users(:admin))
     sign_in @author
 
     [@topic, poll.topic].each do |topic|
@@ -70,7 +70,7 @@ class Api::V1::TopicItemTagsControllerTest < ActionController::TestCase
 
   test 'an author can tag their poll comment before voting in an until-vote poll' do
     poll = PollService.create(params: {topic_id: @topic.id, poll_type: 'proposal', title: 'Poll',
-      hide_results: 'until_vote', poll_option_names: ['Agree'], closing_at: 2.days.from_now}, actor: users(:admin))
+      hide_results: 'until_vote', poll_option_names: ['Agree'], opening_at: Time.current, closing_at: 2.days.from_now}, actor: users(:admin))
     comment = CommentService.create(comment: Comment.new(parent: poll, body: 'Before voting'), actor: @author)
     assert_not poll.stances.cast.exists?(participant_id: @author.id)
     sign_in @author

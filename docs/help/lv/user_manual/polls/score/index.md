@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: f4f5de9d38bd948f
-  when-to-use-score: de98ec00483fac26
+  introduction: dffdc9b64f7fc3a9
+  when-to-use-score: '0827f0fccd384943'
   example-score-possible-trial-locations: a08bbdb0b20a0928
   set-up-the-poll: 6982a1701dad0a49
   vote: 47c7f327906aa7aa
   read-the-results: 802b01d551a03329
   share-an-outcome: 5e41472d46e46685
-title: Vērtējums
-title_source: 38e5a46cbc5ad328
-title_generated: '0086fb7fe1ad477c'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Vērtēšanas aptauja
+title_source: 450f616716c0c7a5
+title_generated: 7a654eef0ea8053a
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Vērtējums
+# Vērtēšanas aptauja
 
-Vērtējums mēra, kā dalībnieki novērtē katru variantu vienotā skaitliskā skalā. Atšķirībā no Izvēles tas lūdz cilvēkiem sniegt atbildi par katru variantu, parādot gan to, kam cilvēki dod priekšroku, gan to, cik spēcīgi viņi tam dod priekšroku.
+Vērtēšanas aptauja mēra, kā dalībnieki novērtē katru variantu ar punktu skaitu vienotā skaitliskā skalā. Atšķirībā no vairāku variantu izvēles tā lūdz cilvēkiem sniegt atbildi par katru variantu, parādot gan to, kam cilvēki dod priekšroku, gan to, cik spēcīgi viņi tam dod priekšroku.
 
 <!-- translation-section: when-to-use-score -->
 
-## Kad izmantot Vērtējumu
+## Kad izmantot vērtēšanas aptauju
 
-Izmanto Vērtējumu, kad katru variantu var novērtēt neatkarīgi attiecībā pret vienu un to pašu jautājumu. Tas labi noder, lai:
+Izmanto vērtēšanas aptauju, kad katru variantu var novērtēt neatkarīgi attiecībā pret vienu un to pašu jautājumu. Tā labi noder, lai:
 
 - novērtētu, cik gatava ir katra projekta daļa;
 - novērtētu vairāku principu nozīmīgumu;
@@ -43,7 +43,7 @@ Izmanto Vērtējumu, kad katru variantu var novērtēt neatkarīgi attiecībā p
 - izvērtētu grantu pieteikumus pēc kopīga kritērija; vai
 - salīdzinātu vairāku priekšlikumu piemērotību.
 
-Nosaki, ko nozīmē skalas zemākā un augstākā vērtība, lai visi skaitļus saprastu vienādi. Izmanto [Izvēli](/en/user_manual/polls/choose/), ja vajadzīgas tikai izvēles, vai [Sadali](/en/user_manual/polls/allocate/), ja dalībniekiem jāizdara kompromisi ierobežota budžeta ietvaros.
+Nosaki, ko nozīmē skalas zemākā un augstākā vērtība, lai visi skaitļus saprastu vienādi. Izmanto [vairāku variantu izvēli](/en/user_manual/polls/choose/), ja vajadzīgas tikai izvēles, vai [punktu sadali](/en/user_manual/polls/allocate/), ja dalībniekiem jāizdara kompromisi ierobežota budžeta ietvaros.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 

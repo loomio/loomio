@@ -1,41 +1,41 @@
 ---
-title: Toewijzen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Puntenverdeling
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: d10125de19b0e07a
-  when-to-use-allocate: 31bd4a88c84bfaf2
+  introduction: b95e03383e52bcfb
+  when-to-use-allocate: c98330f133bef48c
   example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
-  set-up-the-poll: 2cb6f394ee5170b8
+  set-up-the-poll: f1cccd6ca9873b41
   vote: 4f38bd9f706584ba
-  read-the-results: 5dba3c34d374e462
+  read-the-results: dbbe36219ea86a38
   share-an-outcome: 3d4840a8b6bd9d2c
 generated:
-  introduction: be4426542e93ca00
-  when-to-use-allocate: 1d50aa591b796da4
+  introduction: 1849525d48e32090
+  when-to-use-allocate: cfd6ebac4460fe05
   example-set-priorities-for-an-annual-strategy-review: 267760110cbee8e2
-  set-up-the-poll: 9963ad6ee18fe047
+  set-up-the-poll: 485b0e28a41bb54a
   vote: 9339a0dfdd37ed61
-  read-the-results: 5294ffe73ee1b144
+  read-the-results: a6dbabe2daeede24
   share-an-outcome: ddee71ae70386f2b
-title_source: c927a8a7c2ce230c
-title_generated: 9c3bf5d8125beddb
+title_source: cfb6448820cbc815
+title_generated: 25d1a28593a90de1
 ---
 
 <!-- translation-section: introduction -->
 
-# Verdelen
+# Puntenverdeling
 
-Verdelen, ook bekend als puntenverdeling, maakt prioriteiten zichtbaar wanneer er afwegingen nodig zijn. Elke deelnemer krijgt een vast aantal punten om over de opties te verdelen. Meer punten voor de ene optie betekent minder punten voor de andere opties.
+Puntenverdeling maakt prioriteiten zichtbaar wanneer er afwegingen nodig zijn. Elke deelnemer krijgt een vast aantal punten om over de opties te verdelen. Meer punten voor de ene optie betekent minder punten voor de andere opties.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## Wanneer gebruik je Verdelen
+## Wanneer gebruik je Puntenverdeling
 
-Gebruik Verdelen wanneer tijd, geld, aandacht of een andere hulpbron beperkt is. Het werkt goed voor:
+Gebruik Puntenverdeling wanneer tijd, geld, aandacht of een andere hulpbron beperkt is. Het werkt goed voor:
 
 - prioriteiten stellen voor het werk in de volgende planningsperiode;
 - een participatief budget verdelen over projecten;
@@ -43,7 +43,7 @@ Gebruik Verdelen wanneer tijd, geld, aandacht of een andere hulpbron beperkt is.
 - een vast aantal vrijwilligersuren verdelen; of
 - bepalen welke verbeteringen voor leden het belangrijkst zijn.
 
-De punten geven de relatieve prioriteit aan, geen hoeveelheid die Loomio automatisch toewijst. Gebruik [Beoordelen](/en/user_manual/polls/score/) wanneer elke optie een hoge beoordeling kan krijgen zonder dat dit de steun voor een andere optie vermindert.
+De punten geven de relatieve prioriteit aan, geen hoeveelheid die Loomio automatisch toewijst. Gebruik een [Beoordelingspeiling](/en/user_manual/polls/score/) wanneer elke optie een hoge score kan krijgen zonder dat dit de steun voor een andere optie vermindert.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Club heeft een overschot van $ 12.000 om voor het seizoen 2026
 
 Beschrijf het besluit en wat de punten voorstellen. Voeg opties toe met een vergelijkbare reikwijdte en stel vervolgens **Punten per persoon** in. In dit voorbeeld krijgt elke kiezer zes punten om te verdelen over vijf prioriteiten voor de clubvloot.
 
-![Het formulier van een Verdelen-peiling met vijf clubprioriteiten en zes punten per persoon](form.png)
+![Het formulier van een Puntenverdeling-peiling met vijf clubprioriteiten en zes punten per persoon](form.png)
 
 Een heel groot puntenbudget kan schijnprecisie opleveren. Kies een puntenbudget dat groot genoeg is om verschillen te laten zien, maar klein genoeg om afwegingen te vereisen. Maak duidelijk of het acceptabel is om alle punten aan één optie te geven.
 
@@ -82,7 +82,7 @@ In het resultaat staan de opties op volgorde van het totale aantal ontvangen pun
 - **Gemeen**: het gemiddelde onder kiezers die de optie punten hebben gegeven; en
 - **Kiezers**: hoeveel mensen de optie minstens één punt hebben gegeven.
 
-![Het resultaat van een Verdelen-peiling met het percentage punten, het totale aantal punten, het gemiddelde en het aantal kiezers per project](results.png)
+![Het resultaat van een Puntenverdeling-peiling met het percentage punten, het totale aantal punten, het gemiddelde en het aantal kiezers per project](results.png)
 
 In dit voorbeeld krijgt **Onderhoud buitenboordmotor reddings-RIB en handmarifoons** de meeste punten in totaal (14 punten van vier kiezers), op de voet gevolgd door **Zeilbeurzen voor jeugd en middelbare scholieren** (13 punten van vijf kiezers). Door de totalen te vergelijken met het aantal kiezers zie je zowel sterke steun voor veiligheidsonderhoud als brede steun voor jeugdbeurzen.
 

@@ -3,22 +3,22 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  detailed-example: 6d0ad050c296a5ae
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: aa9bfeaff841efe0
   eligible-voters-and-votes-cast: 8f464816dc2371e5
   different-vote-share-requirements: 83a4c4f558b9a999
-  detailed-example: deb0c0acc1ffa973
-  exclude-from-votes-cast: a8a054173d5b6f87
+  detailed-example: 588635366d378345
+  exclude-from-votes-cast: 7e22ca1a5f93d645
 title: Krav på röstandel
 title_source: a654891ca817844e
 title_generated: 99455ba4a6a229de
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
   eligible-voters-and-votes-cast: use "kvorum" instead of "quorum" for "quorum"
@@ -52,7 +52,7 @@ Med [viktad röstning](/en/user_manual/polls/weighted_voting) används röstvikt
 
 ## Undanta ett alternativ från avgivna röster
 
-Markera **Undanta från avgivna röster** på ett svarsalternativ – oftast **Avstå** – när dina regler räknar avståenden till deltagande och kvorum, men lämnar dem utanför procentandelen avgivna röster.
+Markera **Räkna bara mot kvorum** på ett **Avstå**-alternativ när dina regler räknar avståenden till deltagande och kvorum utan att späda ut procentandelen avgivna röster för andra alternativ.
 
 Till exempel, i ett förslag med **Ja**, **Nej** och **Avstå**, innebär det att om du undantar **Avstå** från avgivna röster och ställer in **Ja** på **Mer än 50 % av Avgivna röster** godkänns förslaget när fler röstar **Ja** än **Nej**, oavsett hur många som väljer **Avstå**. Alla som röstar **Avstå** räknas fortfarande in i deltagandet och kvorum.
 
@@ -80,14 +80,14 @@ Du kan också lägga till krav i en [omröstningsmall](/en/user_manual/polls/pol
 
 All Hands Sailing Club röstar om ett stadgeförslag om att fastställa årsavgiften för 2026–27 till 165 USD som standard och 75 USD för studenter och medlemmar i ekonomisk utsatthet. Fem kommittémedlemmar är röstberättigade.
 
-Klubbens stadgar kräver att minst 75 procent av de röstberättigade håller med. Ryan redigerar förslagets alternativ **Håller med**, aktiverar dess krav på röstandel och ställer in det på **Minst 75 % av röstberättigade**.
+Klubbens stadgar kräver ett **kvorum på 60 procent** (minst tre av fem medlemmar röstar) och att **minst 75 procent av avgivna röster** håller med. Ryan redigerar förslagets alternativ **Håller med**, aktiverar dess krav på röstandel och ställer in det på **Minst 75 % av Avgivna röster**.
 
-![Alternativet Håller med med ett krav på minst 75 procent av de röstberättigade, som visar väljaren för Röstberättigade och Avgivna röster](./agree-vote-option.png)
+![Alternativet Håller med med ett krav på minst 75 procent av avgivna röster, som visar väljaren för Avgivna röster och Röstberättigade](./agree-vote-option.png)
 
-Ryan ställer också in ett kvorum på 60 procent. Ryan och Jo röstar på Håller med. Alla avgivna röster stöder förslaget, men de motsvarar bara 40 procent av de röstberättigade, så inget av kraven uppfylls.
+Ryan ställer också in ett kvorum på 60 procent. Ryan och Jo röstar på Håller med. **Håller med** når 100 procent av avgivna röster – vilket uppfyller kravet på 75 procents röstandel – men deltagandet är bara 40 procent, så kvorumet på 60 procent har ännu inte uppnåtts.
 
-![Två av fem personer har röstat på Håller med och inget av kraven uppfylls](./first-vote-breakdown.png)
+![Två av fem personer har röstat på Håller med, vilket uppfyller kravet på 75 procents röstandel men inte kvorumet på 60 procent](./first-vote-breakdown.png)
 
-Hannah och Tessa röstar sedan på Håller med, medan Liam röstar på Håller inte med. Alla fem har röstat, vilket uppfyller kvorumet, och fyra av fem röstberättigade håller med. Stödet på 80 procent överstiger kravet på 75 procents röstandel, så båda kraven visas med gröna bockar.
+Hannah och Tessa röstar sedan på Håller med, medan Liam röstar på Håller inte med. Alla fem har röstat (100 procents deltagande, vilket uppfyller kvorumet på 60 procent), och fyra av fem avgivna röster är Håller med (80 procent, vilket överstiger kravet på 75 procents röstandel), så båda kraven visas med gröna bockar.
 
 ![Alla fem har röstat och båda kraven uppfylls](./final-vote-breakdown.png)

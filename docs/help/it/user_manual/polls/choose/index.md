@@ -1,48 +1,48 @@
 ---
-title: Scegliere
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Scelta multipla
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 3570d7d235e7bfad
-  when-to-use-choose: 68cfcf5f85ef14c6
+  introduction: 289415c221723e45
+  when-to-use-choose: '09f04e9f7f9ff38e'
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
-  vote: 396dbdb92bce1473
-  read-the-results: 7460ec3cc864d30d
+  set-up-the-poll: cfe78e99eb7e0614
+  vote: 075e7e10014f6754
+  read-the-results: 392108f0ed0e6916
   share-an-outcome: 24ba9ecf805d20c8
 generated:
-  introduction: a925643d878f8468
-  when-to-use-choose: 9d8bba610e7a8579
+  introduction: 2add46fc058a7572
+  when-to-use-choose: 715c05ab203479a3
   example-set-a-planning-meeting-agenda: 0d376448f3ceeb02
-  set-up-the-poll: 4e5c98568ebd9419
-  vote: f40f77d8754f2145
-  read-the-results: a9da8de455833461
+  set-up-the-poll: 604e3d0f39c8d6cf
+  vote: 42436fdcd5c1d5d9
+  read-the-results: cb6372d8f05a5a17
   share-an-outcome: 9f40d81be4b28aef
-title_source: c7f937836f5d82d5
-title_generated: 5a5ef9386d918e39
+title_source: 79fefc32357d38fa
+title_generated: f8a6af78280b5124
 ---
 
 <!-- translation-section: introduction -->
 
-# Scelta
+# Scelta multipla
 
-Scelta è un sondaggio semplice per trovare l'opzione più popolare o creare una lista ristretta. I partecipanti selezionano una o più opzioni, in base ai limiti che imposti. Questo metodo di voto è noto anche come scelta multipla.
+Scelta multipla è un sondaggio semplice per trovare l'opzione più popolare o creare una lista ristretta. I partecipanti selezionano una o più opzioni, in base ai limiti che imposti.
 
 <!-- translation-section: when-to-use-choose -->
 
-## Quando usare Scelta
+## Quando usare Scelta multipla
 
-Usa Scelta quando le opzioni sono distinte e devi contare quante persone selezionano ciascuna opzione. È utile per:
+Usa Scelta multipla quando le opzioni sono distinte e devi contare quante persone selezionano ciascuna opzione. È utile per:
 
 - scegliere un luogo da una lista ristretta;
 - selezionare fino a tre argomenti per un ordine del giorno;
 - decidere quale progetto dovrebbe passare al turno successivo; oppure
 - verificare quali servizi i membri intendono usare.
 
-Scelta registra le selezioni, non l'intensità o l'ordine delle preferenze. Usa [Punteggio](/en/user_manual/polls/score/) per misurare quanto le persone sostengono ciascuna opzione, [Ripartizione](/en/user_manual/polls/allocate/) quando il budget è limitato oppure [Classifica](/en/user_manual/polls/rank/) quando conta l'ordine delle preferenze.
+Scelta multipla registra le selezioni, non l'intensità o l'ordine delle preferenze. Usa un [sondaggio con valutazione](/en/user_manual/polls/score/) per misurare quanto le persone sostengono ciascuna opzione, [Voto a punti](/en/user_manual/polls/allocate/) quando il budget è limitato oppure [Classifica delle preferenze](/en/user_manual/polls/rank/) quando conta l'ordine delle preferenze.
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
@@ -56,13 +56,13 @@ All Hands Sailing Club deve decidere a quali argomenti dedicare più tempo nella
 
 Usa una domanda specifica come titolo del sondaggio. In **Dettagli**, spiega cosa dovrebbero considerare i partecipanti e come verrà usato il risultato. Aggiungi ogni opzione, poi imposta **Scelte minime** e **Massima scelta**.
 
-![Il modulo del sondaggio Scelta che mostra il titolo, i dettagli, le opzioni e le scelte minime e massime](form.png)
+![Il modulo del sondaggio Scelta multipla che mostra il titolo, i dettagli, le opzioni e le scelte minime e massime](form.png)
 
 Imposta entrambi i limiti a 1 quando i partecipanti devono scegliere esattamente un'opzione. Imposta un massimo più alto quando vuoi ottenere una lista ristretta. Evita di consentire così tante scelte da permettere ai partecipanti di selezionare quasi tutte le opzioni, perché questo rende il risultato meno utile.
 
 Seleziona l'icona della matita accanto a un'opzione per aggiungere un significato o un'ulteriore spiegazione. È utile quando un nome breve dell'opzione potrebbe essere interpretato in modi diversi.
 
-In **Altre impostazioni**, attiva **Mostra le opzioni in ordine casuale** per evitare di dare un vantaggio alla prima opzione.
+Attiva **Mostra le opzioni in ordine casuale** nel modulo del sondaggio per evitare di dare un vantaggio alla prima opzione.
 
 <!-- translation-section: vote -->
 
@@ -70,7 +70,7 @@ In **Altre impostazioni**, attiva **Mostra le opzioni in ordine casuale** per ev
 
 I partecipanti selezionano le opzioni che preferiscono rispettando i limiti minimo e massimo. In questo esempio, l'elettore seleziona **Calendario delle regate invernali** e **Criteri per le borse di studio giovanili**, poi aggiunge un motivo del voto che spiega perché entrambi richiedono un allineamento del comitato.
 
-![Votazione in un sondaggio Scelta con due argomenti dell'ordine del giorno selezionati e un motivo del voto inserito](voting.png)
+![Votazione in un sondaggio Scelta multipla con due argomenti dell'ordine del giorno selezionati e un motivo del voto inserito](voting.png)
 
 Un motivo del voto può spiegare perché un'opzione è importante e quali attività i partecipanti si aspettano che comprenda. Se i motivi sono importanti per la decisione, imposta l'obbligo di indicare un motivo del voto prima di avviare il sondaggio.
 
@@ -80,7 +80,7 @@ Un motivo del voto può spiegare perché un'opzione è importante e quali attivi
 
 I risultati mostrano la quota di tutte le selezioni ricevuta da ciascuna opzione, quanti elettori l'hanno selezionata e chi è in attesa. Poiché ogni persona poteva scegliere due opzioni, le percentuali mostrano una quota delle selezioni anziché una percentuale delle persone.
 
-![Risultati del sondaggio Scelta che mostrano la quota di selezioni e il numero di elettori per ciascun argomento dell'ordine del giorno](results.png)
+![Risultati del sondaggio Scelta multipla che mostrano la quota di selezioni e il numero di elettori per ciascun argomento dell'ordine del giorno](results.png)
 
 In questo esempio, **Calendario delle regate invernali** ha quattro selezioni, **Criteri per le borse di studio giovanili** ne ha tre, **Riparazione dell'argano dello scalo di alaggio** ne ha due e **Turni per il barbecue serale del venerdì** ne ha una. Il risultato indica di dedicare più tempo nell'ordine del giorno al calendario delle regate invernali e ai criteri per le borse di studio giovanili.
 

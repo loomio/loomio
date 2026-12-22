@@ -160,7 +160,6 @@ test('a poll for selected voters offers people but not the whole thread', async 
   await openPollForm(page, 'check');
   await fillPollForm(page);
   await page.locator('.poll-common-form__submit').click();
-  await expect(flash).toContainText('Proposal started');
 
   await expect(page.locator('.poll-members-form')).toBeVisible();
   await page.locator('.poll-members-form .recipients-autocomplete .v-chip__close').click();
@@ -169,6 +168,9 @@ test('a poll for selected voters offers people but not the whole thread', async 
   await expect(page.locator('.v-autocomplete__content')).not.toContainText('Everyone in the thread');
   await addRecipient(page, 'test@example.com');
   await page.keyboard.press('Escape');
-  await page.locator('.poll-members-form__submit').click();
-  await expect(flash).toContainText('1 notifications sent');
+  await page.locator('.poll-members-form__next-btn').click();
+  const schedule = page.locator('.poll-schedule-modal');
+  await expect(schedule).toBeVisible();
+  await schedule.locator('.poll-schedule-modal__submit').click();
+  await expect(flash).toContainText('Voting opened');
 });

@@ -14,7 +14,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
   end
 
   test "show returns the requested private poll only to authorized active API users" do
-    record = PollService.create(params: { topic_id: topics(:discussion_topic).id, title: 'Private API poll', poll_type: 'proposal', poll_option_names: ['Yes', 'No'], closing_at: 3.days.from_now }, actor: users(:admin))
+    record = PollService.create(params: { topic_id: topics(:discussion_topic).id, title: 'Private API poll', poll_type: 'proposal', poll_option_names: ['Yes', 'No'], opening_at: Time.current, closing_at: 3.days.from_now }, actor: users(:admin))
     %i[member_normal guest_normal former_member_guest alien former_member_loud server_admin inactive_member_loud].each do |role|
       actor = users(role)
       actor.update_columns(api_key: "show-poll-#{SecureRandom.hex(8)}")
@@ -39,7 +39,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
       group_id: @group.id,
       title: 'test',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now.iso8601,
+      opening_at: Time.current, closing_at: 3.days.from_now.iso8601,
       options: ['agree', 'disagree'],
       api_key: @bot.api_key
     }
@@ -59,7 +59,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
       group_id: @group.id,
       title: 'test',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now.iso8601,
+      opening_at: Time.current, closing_at: 3.days.from_now.iso8601,
       options: ['agree', 'disagree'],
       recipient_emails: ['test@example.com'],
       api_key: @bot.api_key
@@ -78,7 +78,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
       group_id: @group.id,
       title: 'test',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now.iso8601,
+      opening_at: Time.current, closing_at: 3.days.from_now.iso8601,
       options: ['agree', 'disagree'],
       recipient_user_ids: [@member.id],
       api_key: @bot.api_key
@@ -97,7 +97,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
       group_id: @group.id,
       title: 'test',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now.iso8601,
+      opening_at: Time.current, closing_at: 3.days.from_now.iso8601,
       options: ['agree', 'disagree'],
       recipient_audience: 'group',
       api_key: @bot.api_key
@@ -122,7 +122,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
       group_id: bad_group.id,
       title: 'test',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now.iso8601,
+      opening_at: Time.current, closing_at: 3.days.from_now.iso8601,
       options: ['agree', 'disagree'],
       recipient_audience: 'group',
       api_key: @bot.api_key
@@ -135,7 +135,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
       group_id: @group.id,
       title: 'test',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now.iso8601,
+      opening_at: Time.current, closing_at: 3.days.from_now.iso8601,
       options: ['agree', 'disagree'],
       recipient_audience: 'group',
       api_key: '1234'
@@ -148,7 +148,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
       group_id: @group.id,
       title: 'test',
       poll_type: 'proposal',
-      closing_at: 3.days.from_now.iso8601,
+      opening_at: Time.current, closing_at: 3.days.from_now.iso8601,
       options: ['agree', 'disagree'],
       recipient_audience: 'group'
     }
@@ -161,7 +161,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
       title: 'test',
       poll_type: 'proposal',
       recipient_audience: 'group',
-      closing_at: 3.days.from_now.iso8601,
+      opening_at: Time.current, closing_at: 3.days.from_now.iso8601,
       options: ['agree', 'disagree'],
       api_key: ''
     }
@@ -314,7 +314,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
     subgroup_poll = make_poll(group: groups(:subgroup), topic: topics(:subgroup_discussion_topic))
     direct_poll = PollService.create(params: {
       topic_id: topics(:direct_topic).id, title: 'Direct discussion poll', poll_type: 'poll',
-      poll_option_names: ['engage'], closing_at: 3.days.from_now
+      poll_option_names: ['engage'], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: users(:guest_admin_normal))
     TopicReader.for(user: @admin, topic: direct_poll.topic).update!(guest: true)
     discarded_topic_poll = make_poll(group: @group)
@@ -336,7 +336,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
     [false, true].each do |anonymous|
       poll = PollService.create(params: {
         topic_id: topics(:discussion_topic).id, title: 'Discussion result visibility', poll_type: 'poll',
-        anonymous: anonymous, poll_option_names: ['engage'], closing_at: 3.days.from_now
+        anonymous: anonymous, poll_option_names: ['engage'], opening_at: Time.current, closing_at: 3.days.from_now
       }, actor: @admin)
 
       (anonymous ? %w[until_closed] : %w[off until_vote until_closed]).each do |hide_results|
@@ -467,7 +467,7 @@ class Api::User0::PollsControllerTest < ActionController::TestCase
       title: title,
       group_id: group.id,
       poll_option_names: ['engage'],
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       notify_on_closing_soon: 'nobody'
     }
     params[:topic_id] = topic.id if topic

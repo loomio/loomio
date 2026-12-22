@@ -43,17 +43,17 @@ sections:
   example: 7cab9083deb72c59
   polls: 821dcd89b5460804
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   edit-poll-detailed-options: 2be9b78ff51be3ec
   soft-delete-poll: 740d74b8f48adfd8
@@ -119,17 +119,17 @@ generated:
   example: 3ce8e1a4e07cff50
   polls: 3d2d3a9e710af0e9
   create-poll: c6032d0d3804aab7
-  params-9: accc19a3963f8609
-  example-12: 2d67b0a83679b4c9
-  poll-many-options: 1ab8baed311e7f99
-  poll-detailed-options: fa89a2a3e4694665
+  params-9: c359354461d117aa
+  example-12: 8c51658cb73ede22
+  poll-many-options: d1c2989e1a3ab3ae
+  poll-detailed-options: 96a2ec5f78ea6994
   show-poll: be2fd5789a21a8c8
   example-13: 75d46be6d6d5b5e8
-  list-polls: b123603b4e3e9d38
+  list-polls: a418c8d1b44eb32e
   params-10: 86189b49bfe93341
   example-14: b8248fbc5121aa81
   edit-poll: e7d6c04f6df961d1
-  params-11: d5955df1e7da0cab
+  params-11: 4e886948be7db80f
   example-15: '08edcb11f92adc9d'
   edit-poll-detailed-options: 4b0e2ee782c34ed5
   soft-delete-poll: 33d6dc455ed397b6
@@ -155,9 +155,9 @@ title: Uživatelské API
 title_source: c23fb6526b722360
 title_generated: ef91c13341437691
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-10'
-source_revision: c3468cd2cca41e549a30703466c65aedc94e697e
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 ---
 
@@ -728,7 +728,8 @@ Vytvoř anketu jménem uživatele, kterému patří klíč API.
 | `poll_options_attributes` | Alternativa k `options`: pole objektů možností s názvy, významy, výzvami, ikonami a pořadím. Viz [Vytvoření ankety s podrobnými možnostmi](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Řetězec, nepovinný. Společná výzva k uvedení důvodu hlasu, používaná u typů anket bez výzev pro jednotlivé možnosti, například `poll`, `score` a `ranked_choice` |
 | `stance_reason_required` | Řetězec, výchozí hodnota `optional`. Hodnoty: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Poslední dvě se vztahují k ikonám `disagree` a `block`. Anonymní ankety vypínají důvody hlasů |
-| `closing_at` | Řetězec ve formátu ISO 8601 nebo null, výchozí hodnota null. Příklad: `2026-09-01T12:00:00Z`. Pokud je null, hlasování je vypnuté a anketa se považuje za rozpracovanou |
+| `opening_at` | Řetězec ve formátu ISO 8601 nebo null, výchozí hodnota null. Příklad: `2026-08-25T12:00:00Z`. Pokud je null, hlasování zůstane uzavřené jako koncept. Nastav na aktuální nebo minulý čas (s budoucím `closing_at`) pro okamžité otevření, nebo na budoucí čas pro naplánování otevření |
+| `closing_at` | Řetězec ve formátu ISO 8601 nebo null, výchozí hodnota null. Příklad: `2026-09-01T12:00:00Z`. Aby se hlasování mohlo otevřít, musí být v budoucnosti |
 | `specified_voters_only` | Logická hodnota, nepovinná, výchozí hodnota false. Pokud je true, mohou hlasovat pouze určení lidé. Pokud je false, všichni ve skupině dostanou pozvánku k hlasování |
 | `hide_results` | Řetězec, nepovinný, výchozí hodnota `off`. Hodnoty: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Logická hodnota, výchozí hodnota false. Zobrazí možnosti hlasujícím v náhodném pořadí |
@@ -755,6 +756,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -766,7 +768,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Vytvoření rozpracované ankety s mnoha možnostmi
 
-Pošli všechny názvy možností v poli `options`. Vynecháním `closing_at` vytvoříš rozpracovanou anketu s vypnutým hlasováním; anketa se tím neskryje před lidmi, kteří mohou číst její vlákno. Až budeš chtít zahájit hlasování, přidej `closing_at` s budoucím datem a časem.
+Pošli všechny názvy možností v poli `options`. Vynecháním `opening_at` (nebo `closing_at`) vytvoříš neotevřený koncept ankety s vypnutým hlasováním; anketa se tím neskryje před lidmi, kteří mohou číst její vlákno. Až budeš chtít zahájit hlasování, nastav `opening_at` a budoucí `closing_at`.
 
 Přidej do pole všechny názvy svých možností:
 
@@ -861,7 +863,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Tyto příklady vynechávají `closing_at`, takže hlasování zůstává vypnuté, dokud nenastavíš budoucí datum uzavření.
+Tyto příklady vynechávají `opening_at` a `closing_at`, takže hlasování zůstává vypnuté, dokud je nenastavíš.
 
 <!-- translation-section: show-poll -->
 
@@ -888,7 +890,7 @@ Vypiš ankety ve skupině, které jsou viditelné pro uživatele, jemuž patří
 
 Pokud chceš vedle diskusí zobrazit stav rozhodnutí, načti diskuse a ankety ze stejné skupiny (u anket použij `status=all`) a propoj je podle hodnot `topic_id`. Pomocí `limit` a `offset` načti všechny stránky. Diskuse může obsahovat několik anket, proto vyber, která anketa určuje zobrazovaný stav, například naposledy vytvořená anketa.
 
-Hodnota `closed_at` odlišná od null označuje uzavřenou anketu a hodnota null v `closing_at` označuje koncept. Pokud má anketa závěr, její `current_outcome_id` označuje záznam v poli `outcomes` v odpovědi; propoj `poll_id` tohoto záznamu s `id` ankety.
+Hodnota `closed_at` odlišná od null označuje uzavřenou anketu a hodnota null v `opened_at` označuje neotevřenou anketu (naplánovanou, pokud je nastaveno `opening_at`, jinak koncept). Pokud má anketa závěr, její `current_outcome_id` označuje záznam v poli `outcomes` v odpovědi; propoj `poll_id` tohoto záznamu s `id` ankety.
 
 U jedné diskuse můžeš také [načíst položky jejího vlákna](#read-thread) pomocí `GET /api/user0/threads/:topic_id/items`. Tím získáš ankety a závěry vlákna spolu s jeho ostatními položkami. Načti všechny stránky, aby bylo zahrnuto celé vlákno.
 
@@ -937,6 +939,7 @@ Uprav anketu jménem uživatele, jemuž patří klíč API. Platí stejná oprá
 | `poll_options_attributes` | Alternativa k `options`. Aktualizuj podrobné objekty možností podle `id`, přidej objekty bez `id` nebo odstraň možnost pomocí `id` a `_destroy: true`. Vynechané možnosti zůstanou beze změny |
 | `reason_prompt` | Aktualizovaná společná výzva k uvedení důvodu pro typy anket bez výzev u jednotlivých možností |
 | `stance_reason_required` | Aktualizovaný požadavek na uvedení důvodu; platí stejné hodnoty jako při vytváření ankety |
+| `opening_at` | Řetězec ve formátu ISO 8601 nebo null. Nastav na aktuální nebo minulý čas (alespoň s jedním hlasujícím a budoucím `closing_at`) pro okamžité otevření hlasování, nebo na budoucí čas pro naplánování otevření |
 | `closing_at` | Řetězec ve formátu ISO 8601 nebo null |
 | `recipient_audience` | `group` nebo null. Pokud je hodnota `group`, dostane oznámení celá skupina |
 | `recipient_user_ids` | Pole ID uživatelů, kterým se má poslat oznámení nebo pozvánka |

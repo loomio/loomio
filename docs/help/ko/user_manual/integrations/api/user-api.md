@@ -43,17 +43,17 @@ sections:
   example: 7cab9083deb72c59
   polls: 821dcd89b5460804
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   edit-poll-detailed-options: 2be9b78ff51be3ec
   soft-delete-poll: 740d74b8f48adfd8
@@ -119,17 +119,17 @@ generated:
   example: 30a015a9cb15e321
   polls: 50dc53ca4ba5a28f
   create-poll: 5cd89d3593456f4d
-  params-9: 5100d9904667413e
-  example-12: 65557de2d5957015
-  poll-many-options: d9ab3d294d4d49e3
-  poll-detailed-options: 4e386674d98c6c75
+  params-9: 25d67d21018dd806
+  example-12: c4ceb355fda65614
+  poll-many-options: b44e8bb92f6e7ce8
+  poll-detailed-options: c04f4138e2ff9195
   show-poll: 81667481569509aa
   example-13: 8bca504dffd5732e
-  list-polls: 8e2f6a6d577b1c06
+  list-polls: c627474349395558
   params-10: 29cc7f8ca38837c9
   example-14: 7e75a89858ef2b30
   edit-poll: b04d8a3a6f2da608
-  params-11: 468e618b3a29be0a
+  params-11: b703d2744b2d1824
   example-15: ccd97c8538407640
   edit-poll-detailed-options: acee42bcb3f38626
   soft-delete-poll: aa7b477e160d51b8
@@ -155,9 +155,9 @@ title: 사용자 API
 title_source: c23fb6526b722360
 title_generated: 325fc2482e1f276b
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 needs_review:
   response-size-and-related-records: use "결론" instead of "결과" for "outcome"
@@ -730,7 +730,8 @@ API 키 소유 사용자로 투표를 생성합니다.
 | `poll_options_attributes` | `options` 대신 사용할 수 있는 선택지 객체 배열이며, 이름, 의미, 안내 문구, 아이콘, 순서가 포함됩니다. [세부 정보를 지정한 선택지로 투표 생성](#create-a-poll-with-detailed-options)을 참고하세요 |
 | `reason_prompt` | 문자열, 선택 사항. `poll`, `score`, `ranked_choice`처럼 선택지별 안내 문구가 없는 투표 유형에서 사용하는 공통 투표 이유 안내 문구입니다 |
 | `stance_reason_required` | 문자열, 기본값 `optional`. 값: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. 마지막 두 값은 `disagree` 및 `block` 아이콘에 적용됩니다. 익명 투표에서는 투표 이유가 비활성화됩니다 |
-| `closing_at` | ISO 8601 문자열 또는 null, 기본값 null. 예: `2026-09-01T12:00:00Z`. null이면 투표 참여가 비활성화되며 작성 중인 투표로 간주됩니다 |
+| `opening_at` | ISO 8601 문자열 또는 null, 기본값 null. 예: `2026-08-25T12:00:00Z`. null이면 투표 참여가 시작되지 않은 초안 상태로 유지됩니다. 현재 또는 과거 시점(미래 시점의 `closing_at`과 함께)으로 설정하면 즉시 시작되고, 미래 시점으로 설정하면 시작이 예약됩니다 |
+| `closing_at` | ISO 8601 문자열 또는 null, 기본값 null. 예: `2026-09-01T12:00:00Z`. 투표가 시작되려면 미래 시점이어야 합니다 |
 | `specified_voters_only` | 불리언, 선택 사항, 기본값 false. true이면 지정된 사람만 투표할 수 있습니다. false이면 그룹의 모든 사람이 투표에 초대됩니다 |
 | `hide_results` | 문자열, 선택 사항, 기본값 `off`. 값: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | 불리언, 기본값 false. 투표자에게 선택지를 무작위 순서로 표시합니다 |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### 선택지가 많은 투표 초안 생성
 
-모든 선택지 이름을 `options` 배열로 보내세요. `closing_at`을 생략하면 투표 참여가 비활성화된 작성 중 상태의 투표가 생성됩니다. 해당 스레드를 읽을 수 있는 사람에게 투표가 숨겨지지는 않습니다. 투표 참여를 시작할 준비가 되면 미래 시점의 `closing_at`을 추가하세요.
+모든 선택지 이름을 `options` 배열로 보내세요. `opening_at`(또는 `closing_at`)을 생략하면 투표 참여가 비활성화된 미개시 초안 투표가 생성됩니다. 해당 스레드를 읽을 수 있는 사람에게 투표가 숨겨지지는 않습니다. 투표 참여를 시작할 준비가 되면 `opening_at`과 미래 시점의 `closing_at`을 설정하세요.
 
 배열에 모든 선택지 이름을 추가하세요.
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-이 예시에서는 `closing_at`을 생략하므로 미래 시점의 마감일을 설정할 때까지 투표 참여가 비활성화된 상태로 유지됩니다.
+이 예시에서는 `opening_at`과 `closing_at`을 생략하므로 이를 설정할 때까지 투표 참여가 비활성화된 상태로 유지됩니다.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ curl https://www.loomio.com/api/user0/polls/abc123 \
 
 토론과 함께 결정 상태를 표시하려면 같은 그룹의 토론과 투표를 가져온 다음 `topic_id` 값을 대조하세요. 투표를 가져올 때는 `status=all`을 사용하세요. `limit`와 `offset`을 사용해 모든 페이지를 가져오세요. 하나의 토론에 여러 투표가 있을 수 있으므로, 가장 최근에 생성된 투표 등 표시할 상태의 기준이 되는 투표를 선택하세요.
 
-`closed_at`이 null이 아니면 마감된 투표이고, `closing_at`이 null이면 초안입니다. 투표에 결론이 있으면 `current_outcome_id`가 응답의 `outcomes` 배열에 있는 레코드를 가리킵니다. 해당 레코드의 `poll_id`를 투표의 `id`와 대조하세요.
+`closed_at`이 null이 아니면 마감된 투표이고, `opened_at`이 null이면 아직 시작되지 않은 투표입니다(`opening_at`이 설정되어 있으면 예약 상태, 그렇지 않으면 초안). 투표에 결론이 있으면 `current_outcome_id`가 응답의 `outcomes` 배열에 있는 레코드를 가리킵니다. 해당 레코드의 `poll_id`를 투표의 `id`와 대조하세요.
 
 개별 토론은 `GET /api/user0/threads/:topic_id/items`를 사용해 [스레드 항목을 읽을](#read-thread) 수도 있습니다. 이 요청은 스레드의 다른 항목과 함께 투표와 결론을 반환합니다. 전체 스레드를 포함하려면 모든 페이지를 가져오세요.
 
@@ -939,6 +941,7 @@ API 키 사용자로 투표를 수정합니다. Loomio에서와 같은 권한이
 | `poll_options_attributes` | `options` 대신 사용합니다. `id`로 상세 선택지 객체를 수정하거나, `id` 없이 객체를 추가하거나, `id`와 `_destroy: true`로 선택지를 삭제합니다. 생략한 선택지는 변경되지 않습니다 |
 | `reason_prompt` | 선택지별 안내 문구가 없는 투표 유형에서 사용할 공통 이유 안내 문구의 수정 내용 |
 | `stance_reason_required` | 수정할 이유 입력 요건. 투표 생성 시와 같은 값을 사용합니다 |
+| `opening_at` | ISO 8601 문자열 또는 null. 현재 또는 과거 시점(투표자 1명 이상과 미래 시점의 `closing_at` 포함)으로 설정하면 투표가 즉시 시작되고, 미래 시점으로 설정하면 시작이 예약됩니다 |
 | `closing_at` | ISO 8601 문자열 또는 null |
 | `recipient_audience` | `group` 또는 null. `group`이면 그룹 전체에 알림을 보냅니다 |
 | `recipient_user_ids` | 알림을 보내거나 초대할 사용자의 ID 배열 |

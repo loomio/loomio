@@ -147,7 +147,7 @@ majority:
 
 event:
   poll_type: event
-  process_name_i18n: calendar.event
+  process_name_i18n: poll_common_form.voting_methods.event_rsvp
   process_subtitle_i18n: calendar.event_description
   stance_reason_required: optional
   default_duration_in_days: 7

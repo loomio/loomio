@@ -39,7 +39,7 @@ class Api::V1::TrialInvitationIpLimitTest < ActionController::TestCase
     [ false, true ].each do |anonymous|
       poll = PollService.create(params: { title: 'IP electorate', topic_id: @discussion.topic_id,
         poll_type: 'proposal', specified_voters_only: true, anonymous: anonymous,
-        poll_option_names: [ 'Agree' ], closing_at: 2.days.from_now }, actor: @actor)
+        poll_option_names: [ 'Agree' ], opening_at: Time.current, closing_at: 2.days.from_now }, actor: @actor)
       assert_rejected(poll_id: poll.id, notify_recipients: true)
     end
   end

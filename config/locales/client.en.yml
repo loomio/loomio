@@ -259,12 +259,12 @@ en:
     proposal: proposal
     count: opt-in
     check: sense check
-    poll: poll
+    poll: multiple choice
     dot_vote: dot vote
     meeting: time poll
     ranked_choice: ranked choice
-    stv: STV election
-    score: score poll
+    stv: election
+    score: rating poll
     question: question round
   mention_notifications_count:
     nobody_will_be_notified: Nobody will be notified
@@ -1268,6 +1268,8 @@ en:
       notified_none: Nobody will be notified.
       added: "%{count} people will be added."
       added_singular: 1 person will be added.
+      added_without_notification: "%{count} people will be added without notification."
+      added_without_notification_singular: 1 person will be added without notification.
       added_none: Nobody will be added.
       group_title: "%{name} (%{count} people)"
       click_group_to_see_individuals: Click group to see individuals
@@ -2505,11 +2507,11 @@ en:
     check_title: Sense check
     poll_title: Poll
     meeting: Meeting
-    score_title: Score poll
+    score_title: Rating poll
     dot_vote_title: Dot vote
     meeting_title: Time poll
     ranked_choice_title: Ranked choice
-    stv_title: STV Election
+    stv_title: Election
     majority_title: Majority
     gradients_of_agreement_title: Gradients of agreement
   poll_option_form:
@@ -2524,9 +2526,9 @@ en:
     icon: Icon
     meaning: Meaning
     please_select_an_icon: Please select an icon
-    meaning_hint: A sentence or two explaining what choosing this option means. Optional
+    meaning_hint: Optional sentence or two explaining what choosing this option means
     prompt: Reason prompt
-    prompt_hint: A question to prompt voters to share their reasoning or reconsider their position. Optional
+    prompt_hint: Optional prompt shown to voters when explaining their vote
     of: of
     at_least: At least
     more_than: More than
@@ -2534,10 +2536,9 @@ en:
     less_than: Less than
     must_be_less_than_100: Must be less than 100%
     must_be_greater_than_0: Must be greater than 0%
-    exclude_from_votes_cast: Exclude from votes cast
-    exclude_from_votes_cast_hint: "Still counts toward quorum, but is excluded from '% of votes cast'"
-    exclude_from_vote_weight_cast_hint: "Still counts toward quorum, but is excluded from '% of vote weight cast'"
-    excluded_from_votes_cast: Excluded from votes cast
+    exclude_from_votes_cast: Count toward quorum only
+    exclude_from_votes_cast_hint: "Does not dilute the percentages of other options"
+    excluded_from_votes_cast: Counts toward quorum only
     requirement_excluding: "%{requirement} (excluding %{excluded})"
     vote_share_requirement: Vote share requirement
     for_the_proposal_to_pass: For the proposal to pass, this option must receive…
@@ -2826,6 +2827,7 @@ en:
     no_voters_yet: No voters have been added to this %{poll_type} yet.
     draft_mode: Voting disabled. This is not open for voting yet.
     voting_opens_at: "This %{poll_type} opens for voting %{time}"
+    voting_not_open_yet: "Voting has not opened yet"
     for_this_proposal_to_pass: "For this proposal to pass:"
     for_this_poll_type_to_be_valid: "For this %{poll_type} to be valid:"
   poll_common_collapsed:
@@ -2915,11 +2917,8 @@ en:
     closing_hour: Closing time
     invalid_date: Invalid date
   poll_common_opening_at_field:
-    voting_opens_immediately: Voting opens immediately
     opening_date: Opening date
     opening_hour: Opening time
-    scheduled_hint: The poll will be visible but not votable until the opening time.
-    draft_hint: This poll will be saved as a draft. Set an opening date or check "Voting opens immediately" when you're ready to start voting.
   poll_card:
     poll_type_by_name: "%{poll_type} by %{name}"
     started_by: Started by %{name}
@@ -2989,7 +2988,7 @@ en:
     remove_voter_and_any_vote_confirmation: Remove %{name} from this poll? This also removes any vote they cast.
     voter_page_count: "%{first}–%{last} of %{total}"
     weighted_voting: Weighted voting
-    weighted_voting_is_not_available_with_anonymous_voting: "Weighted voting is not available with anonymous voting"
+    anonymous_weighted_voting_note: "With anonymous voting, results show only weighted totals and vote weights lock once voting opens. Distinct or large weights can still reveal how some people voted."
     give_voters_different_vote_weights: Give voters different vote weights. Results show both the plain and the weighted totals.
     use_weighted_voting: Use weighted voting
     weighted_voting_off_warning: Turning off weighted voting sets every vote weight to 1. Any vote weights you changed for this poll will be lost.
@@ -3026,8 +3025,6 @@ en:
     quorum_tip_vote_share_requirement: 'Tip: You can also specify the level of agreement required for a proposal to pass. Edit an option to define vote share requirement'
     deadline: Deadline
     how_much_time_to_vote: How much time will you give people to vote?
-    voting_duration: Duration
-    voting_duration_hint: When does voting open and when does it close?
     notify_everyone_when_poll_starts: Notify everyone when %{poll_type} starts
     option_has_votes_confirm_delete: Some people have voted for this option, are you sure you want to delete it?
     example_title: Example title
@@ -3037,7 +3034,6 @@ en:
     advanced_settings: Advanced settings
     show_advanced_settings: Show advanced settings
     hide_advanced_settings: Hide advanced settings
-    more_settings: More settings
     choose_at_least: Choose at least
     choose_at_most: Choose at most
     please_review_the_form: Please review the form
@@ -3063,21 +3059,22 @@ en:
       question_hint: Invite questions and comments on your proposal
       show_thumbs: Show of thumbs
       show_thumbs_hint: Voters choose thumb up, down, sideways, or hand up
-      choose: Choose
+      choose: Multiple choice
       simple_poll: Simple poll
       choose_hint: Voters choose the best option (or options)
-      score: Score
+      score: Rating poll
       score_hint: Voters assign a score to each option
-      allocate: Allocate
+      allocate: Dot vote
       allocate_hint: Voters allocate a budget of points between the options
-      rank: Rank
+      rank: Ranked choice
       ranked_choice: Ranked choice
       ranked_choice_hint: Voters arrange options in order from most to least preferred
-      stv: STV Election
-      stv_hint: Elect multiple winners proportionally using Single Transferable Vote
+      stv: Election
+      stv_hint: Elect one or more winners using Single Transferable Vote (STV)
       time: Time
       time_poll: Time poll
       time_poll_hint: Voters indicate when they are available to meet
+      event_rsvp: Event RSVP
     process: Process
     process_name: Template title
     process_name_hint: What do you call this template? E.g. Role advice, Temperature check, Minutes approval
@@ -3109,9 +3106,6 @@ en:
     stance_reason_disabled: Disabled
     stance_reason_is_required: Please provide a reason with your vote
     limit_reason_length: Limit reason to maximum 500 characters
-    save_poll: Save poll
-    start_poll_type: Start %{poll_type}
-    create_poll_type: Create %{poll_type}
     share_poll_type: Share %{poll_type}
     who_may_vote: Who may vote on this %{poll_type}?
     update: Update
@@ -3122,13 +3116,36 @@ en:
     count_voters_added: "%{count} voters added"
     notify_voters_when_voting_opens: Notify voters when voting opens
     voters_notified_when_opens: Voters will be notified when voting opens
+    wizard_steps_label: "Poll setup steps"
+    wizard_step_details: "Details"
+    wizard_step_voters: "Voters"
+    wizard_step_open_and_close: "Open & close"
+    next_voters: "Next: Voters"
+    next_open_and_close: "Next: Open & close"
+    open_and_close: "Open & close"
+    change_closing_time: "Change closing time"
+    when_does_voting_open: "When does voting open?"
+    when_does_voting_close: "When does voting close?"
+    voting_opened_at: "Voting opened %{time}"
+    open_voting: "Open voting"
+    open_voting_now: "Open voting now"
+    schedule_opening_time: "Schedule opening time"
+    schedule_voting: "Schedule voting"
+    save_as_draft_open_later: "Save as draft (open later)"
+    save_draft: "Save draft"
+    poll_saved_as_draft: "Saved as draft"
+    save_as_draft_hint: "The poll will be saved unopened without notifying anyone. You can edit details, adjust vote weights, and open voting when you are ready."
+    custom_weights_draft_hint: "To set custom vote weights before voting opens, choose Save as draft on the next step."
+    direct_poll_self_voter_hint: "You will be included as a voter automatically. Add anyone else you want to invite by name or email."
+    add_voters_before_opening: "Add at least one voter before opening voting"
+    voting_opened: "Voting opened"
+    voting_scheduled: "Voting scheduled"
     issue_votes_to_new_group_members: Also issue votes to people who join this group later
     issue_votes_to_new_thread_members: Also issue votes to people who join this thread later
     new_group_members_receive_votes: New group members automatically receive a vote
     new_thread_members_receive_votes: New thread members automatically receive a vote
     no_delegates_in_group_hint: This template defaults to delegates, but no members of this group are marked as delegates yet.
     poll_type_created: "%{poll_type} created"
-    poll_type_started: "%{poll_type} started"
     poll_type_updated: "%{poll_type} updated"
     reason_prompt: Reason prompt
     each_option_has_own_reason_prompt: Each option has its own reason prompt. Edit an option to view or change its prompt.
@@ -3212,7 +3229,6 @@ en:
   poll_meeting_time_field:
     add_time_slot: Add time slot
     new_time_slot: New time slot
-    closing_hour: Closing hour
   poll_proposal_vote_form:
     default_reason_placeholder: Please explain your reasoning
     abstain_reason_placeholder: Let people know why you’re opting out of this decision

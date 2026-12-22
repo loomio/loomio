@@ -43,17 +43,17 @@ sections:
   example: 7cab9083deb72c59
   polls: 821dcd89b5460804
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   edit-poll-detailed-options: 2be9b78ff51be3ec
   soft-delete-poll: 740d74b8f48adfd8
@@ -119,17 +119,17 @@ generated:
   example: b36ea1de94dc4eea
   polls: e1e11382de00c436
   create-poll: cefb3ced0a3c17d8
-  params-9: 7d005eeb88a6232b
-  example-12: c90466eece69a890
-  poll-many-options: 32aaaf545684cdb2
-  poll-detailed-options: 032c831b9fe01c30
+  params-9: 649ff11b4ea9102e
+  example-12: 8a0832414b2d7816
+  poll-many-options: 6d85e3609546ecfd
+  poll-detailed-options: b04b0f87fd91963b
   show-poll: 664fe2a93a3530d1
   example-13: a14fc34d58896501
-  list-polls: df7beb76e2a5440b
+  list-polls: ff71c9f909d920ac
   params-10: 0707f624c2b959a4
   example-14: 5a4e98817fc44a24
   edit-poll: 8d3222d57810433f
-  params-11: a5bc0bccc08872c8
+  params-11: 1a5793c8721cba19
   example-15: 18e7bf0c44536e3c
   edit-poll-detailed-options: dc738f01a456df31
   soft-delete-poll: 5ee7a9b7be81917e
@@ -155,11 +155,9 @@ title: API d'usuari
 title_source: c23fb6526b722360
 title_generated: 24768b356c356dc0
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-needs_review:
-  poll-detailed-options: use "D'acord" instead of "Accepta" for "agree"
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 ---
 
@@ -730,7 +728,8 @@ Crea una enquesta com a usuari de la clau de l'API.
 | `poll_options_attributes` | Alternativa a `options`: una matriu d'objectes d'opció amb noms, significats, preguntes, icones i ordre. Consulta [Crea una enquesta amb opcions detallades](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Cadena, opcional. Pregunta compartida per demanar el motiu del vot, utilitzada pels tipus d'enquesta sense preguntes per opció, com ara `poll`, `score` i `ranked_choice` |
 | `stance_reason_required` | Cadena, per defecte `optional`. Valors: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Els dos últims s'apliquen a les icones `disagree` i `block`. Les enquestes anònimes desactiven els motius del vot |
-| `closing_at` | Cadena ISO 8601 o null, per defecte null. Exemple: `2026-09-01T12:00:00Z`. Si és null, la votació està desactivada i l'enquesta es considera en preparació |
+| `opening_at` | Cadena ISO 8601 o null, per defecte null. Exemple: `2026-08-25T12:00:00Z`. Si és null, la votació es manté tancada com a esborrany. Estableix-la a l'hora actual o a una hora passada (amb un `closing_at` futur) per obrir-la immediatament, o a una hora futura per programar-ne l'obertura |
+| `closing_at` | Cadena ISO 8601 o null, per defecte null. Exemple: `2026-09-01T12:00:00Z`. Ha de ser en el futur perquè la votació es pugui obrir |
 | `specified_voters_only` | Booleà, opcional, per defecte false. Si és true, només poden votar les persones especificades. Si és false, es convidarà tothom del grup a votar |
 | `hide_results` | Cadena, opcional, per defecte `off`. Valors: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Booleà, per defecte false. Mostra les opcions als votants en ordre aleatori |
@@ -757,6 +756,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +768,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Crea un esborrany d'enquesta amb moltes opcions
 
-Envia tots els noms de les opcions a la matriu `options`. Si omets `closing_at`, es crea una enquesta en preparació amb la votació desactivada; això no amaga l'enquesta a les persones que poden llegir-ne el fil. Afegeix un valor futur a `closing_at` quan vulguis obrir la votació.
+Envia tots els noms de les opcions a la matriu `options`. Si omets `opening_at` (o `closing_at`), es crea un esborrany d'enquesta sense obrir amb la votació desactivada; això no amaga l'enquesta a les persones que poden llegir-ne el fil. Estableix `opening_at` i un valor futur per a `closing_at` quan vulguis obrir la votació.
 
 Afegeix tots els noms de les teves opcions a la matriu:
 
@@ -793,7 +793,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 Fes servir `options` per a una llista de noms, o `poll_options_attributes` quan cada opció necessiti un significat, una pregunta per demanar el motiu o una icona. Tria un format per petició. Tots dos formats funcionen en un cos JSON pla o dins d'un objecte `poll`.
 
-Cada objecte de `poll_options_attributes` accepta aquests camps:
+Cada objecte de `poll_options_attributes` admet aquests camps:
 
 | Camp | Descripció |
 | --- | --- |
@@ -863,7 +863,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Aquests exemples ometen `closing_at`, de manera que la votació es manté desactivada fins que s'estableix una data de tancament futura.
+Aquests exemples ometen `opening_at` i `closing_at`, de manera que la votació es manté desactivada fins que s'estableixin.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +890,7 @@ Llista les enquestes d'un grup visibles per a l'usuari de la clau API, incloses 
 
 Per mostrar l'estat de la decisió al costat de les discussions, obtén les discussions i les enquestes del mateix grup (amb `status=all` per a les enquestes) i relaciona-les pels valors de `topic_id`. Obtén totes les pàgines amb `limit` i `offset`. Una discussió pot tenir diverses enquestes, així que tria quina enquesta determina l'estat que mostres, com ara l'enquesta creada més recentment.
 
-Un valor de `closed_at` diferent de null identifica una enquesta tancada, i un valor null de `closing_at` indica un esborrany. Quan una enquesta té una conclusió, el seu `current_outcome_id` identifica un registre de la matriu `outcomes` de la resposta; relaciona el `poll_id` d'aquest registre amb l'`id` de l'enquesta.
+Un valor de `closed_at` diferent de null identifica una enquesta tancada, i un valor null de `opened_at` indica una enquesta sense obrir (programada si `opening_at` està establert; si no, un esborrany). Quan una enquesta té una conclusió, el seu `current_outcome_id` identifica un registre de la matriu `outcomes` de la resposta; relaciona el `poll_id` d'aquest registre amb l'`id` de l'enquesta.
 
 Per a una sola discussió, també pots [llegir els elements del seu fil](#read-thread) amb `GET /api/user0/threads/:topic_id/items`. Això retorna les enquestes i les conclusions del fil juntament amb els altres elements. Obtén totes les pàgines per incloure el fil complet.
 
@@ -939,6 +939,7 @@ Edita una enquesta com a usuari de la clau API. S'apliquen els mateixos permisos
 | `poll_options_attributes` | Alternativa a `options`. Actualitza els objectes d'opció detallats per `id`, afegeix objectes sense `id` o elimina una opció amb `id` i `_destroy: true`. Les opcions omeses es mantenen sense canvis |
 | `reason_prompt` | Indicació compartida actualitzada per demanar el motiu en els tipus d'enquesta sense indicacions per opció |
 | `stance_reason_required` | Requisit actualitzat del motiu; s'apliquen els mateixos valors que quan es crea una enquesta |
+| `opening_at` | Cadena ISO 8601 o null. Estableix-la a l'hora actual o a una hora passada (amb almenys un votant i un `closing_at` futur) per obrir la votació immediatament, o a una hora futura per programar-ne l'obertura |
 | `closing_at` | Cadena ISO 8601 o null |
 | `recipient_audience` | `group` o null. Si és `group`, es notificarà tot el grup |
 | `recipient_user_ids` | Matriu d'ID d'usuaris que cal notificar o convidar |

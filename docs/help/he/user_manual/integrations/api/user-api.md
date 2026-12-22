@@ -1,10 +1,10 @@
 ---
 title: API למשתמש
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: 655714cdca573a29
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: ff4d94d0e32fe624
   example-11: 3fbf908aad4fed9d
   create-poll: b46773cf8728f920
-  params-9: 76f6564bc138d5b7
-  example-12: e22b71f1d652c7fe
+  params-9: df65d5f7b7b7dc14
+  example-12: f1b471d0a49f0ac5
   show-poll: 38cfb054fbfa3b41
   example-13: f320c0e4b17cb0ec
-  list-polls: 383f45fea5b31042
+  list-polls: 7a1de27b148fe357
   params-10: 742166bcb3fef909
   example-14: 0f3d83f38a422c75
   edit-poll: f859af198d6cbb10
-  params-11: d19c9282140f277a
+  params-11: 31d385cdb1ac7f01
   example-15: 911e2208b52ee23c
   soft-delete-poll: 5d2bef81f16f39ed
   example-16: 2126e13b054e369b
@@ -154,8 +154,8 @@ generated:
   polls: 6ecd728f820c96fe
   threads: 3cebe3ea615d00d3
   request-bodies: a28d9e0b0d5cb005
-  poll-many-options: 7ad95df354a37bf6
-  poll-detailed-options: 4239b8a55faa204a
+  poll-many-options: 81c31cfcc884b11a
+  poll-detailed-options: c3dd960a43c91bd0
   edit-poll-detailed-options: 1f66bd66e0880c08
 title_source: c23fb6526b722360
 title_generated: 2a1c5c279b64d7ea
@@ -728,9 +728,10 @@ curl 'https://www.loomio.com/api/user0/reports?section=users&group_scope=custom&
 | `details_format` | מחרוזת, לא חובה, ברירת המחדל היא `md`. ערכים: `md` או `html` |
 | `options` | שמות אפשרויות פשוטים כמערך מחרוזות. עבור `proposal`, יש להשתמש ב־`agree`, ב־`disagree`, ב־`abstain` או ב־`block` כדי לקבל את התוויות, הסמלים, המשמעויות וההנחיות המקובלים. עבור `meeting`, יש לספק מחרוזות תאריך או תאריך ושעה בפורמט ISO 8601. עבור סוגי סקרים אחרים, יש לספק שמות אפשרויות. לאפשרויות מפורטות, יש להשתמש במקום זאת ב־`poll_options_attributes` |
 | `poll_options_attributes` | חלופה ל־`options`: מערך של אובייקטי אפשרויות עם שמות, משמעויות, הנחיות, סמלים וסדר הצגה. ניתן לעיין ב־[יצירת סקר עם אפשרויות מפורטות](#create-a-poll-with-detailed-options) |
-| `reason_prompt` | מחרוזת, לא חובה. הנחיה משותפת לנימוק ההצבעה, המשמשת סוגי סקרים ללא הנחיות לכל אפשרות, כגון `poll`,‏ `score` ו־`ranked_choice` |
+| `reason_prompt` | מחרוזת, לא חובה. הנחיה משותפת לנימוק ההצבעה, המשמשת סוגי סקרים ללא הנחיות לכל אפשרות, כגון `poll`, `score` ו־`ranked_choice` |
 | `stance_reason_required` | מחרוזת, ברירת המחדל היא `optional`. ערכים: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. שני הערכים האחרונים חלים על הסמלים `disagree` ו־`block`. בסקרים אנונימיים נימוקי ההצבעה מושבתים |
-| `closing_at` | מחרוזת בפורמט ISO 8601 או null, ברירת המחדל היא null. דוגמה: `2026-09-01T12:00:00Z`. אם הערך הוא null, ההצבעה מושבתת והסקר נחשב לסקר בהכנה |
+| `opening_at` | מחרוזת בפורמט ISO 8601 או null, ברירת המחדל היא null. דוגמה: `2026-08-25T12:00:00Z`. אם הערך הוא null, ההצבעה נשארת סגורה כטיוטה. יש להגדיר לזמן הנוכחי או לזמן בעבר (יחד עם `closing_at` עתידי) כדי לפתוח מיד, או לזמן עתידי כדי לתזמן פתיחה |
+| `closing_at` | מחרוזת בפורמט ISO 8601 או null, ברירת המחדל היא null. דוגמה: `2026-09-01T12:00:00Z`. חייב להיות בעתיד כדי שההצבעה תיפתח |
 | `specified_voters_only` | ערך בוליאני, לא חובה, ברירת המחדל היא false. אם הערך הוא true, רק אנשים שצוינו יכולים להצביע. אם הערך הוא false, כל חברי הקבוצה יקבלו הזמנה להצביע |
 | `hide_results` | מחרוזת, לא חובה, ברירת המחדל היא `off`. ערכים: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | ערך בוליאני, ברירת המחדל היא false. הצגת האפשרויות למצביעים בסדר אקראי |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### יצירת טיוטת סקר עם אפשרויות רבות
 
-יש לשלוח את כל שמות האפשרויות במערך `options`. השמטת `closing_at` יוצרת סקר בהכנה שההצבעה בו מושבתת; היא אינה מסתירה את הסקר מאנשים שיכולים לקרוא את השרשור שלו. כדי לפתוח את ההצבעה, יש להוסיף ערך עתידי של `closing_at`.
+יש לשלוח את כל שמות האפשרויות במערך `options`. השמטת `opening_at` (או `closing_at`) יוצרת טיוטת סקר שלא נפתחה, שההצבעה בה מושבתת; היא אינה מסתירה את הסקר מאנשים שיכולים לקרוא את השרשור שלו. כדי לפתוח את ההצבעה, יש להגדיר `opening_at` וערך עתידי של `closing_at`.
 
 יש להוסיף את כל שמות האפשרויות למערך:
 
@@ -800,7 +802,7 @@ curl https://www.loomio.com/api/user0/polls \
 | `name` | מחרוזת, חובה לאפשרות חדשה. התווית המוצגת למצביעים |
 | `meaning` | מחרוזת, לא חובה. הסבר על משמעות הבחירה באפשרות זו |
 | `prompt` | מחרוזת, לא חובה. הנחיה לנימוק המוצגת כאשר אפשרות זו נבחרת ב־`proposal`, ב־`count` או ב־`check`. בסוגי סקרים אחרים, יש להגדיר `reason_prompt` בסקר |
-| `icon` | מחרוזת, לא חובה. עבור `proposal`,‏ `count` ו־`check`, יש להשתמש ב־`agree`, ב־`disagree`, ב־`abstain` או ב־`block` |
+| `icon` | מחרוזת, לא חובה. עבור `proposal`, `count` ו־`check`, יש להשתמש ב־`agree`, ב־`disagree`, ב־`abstain` או ב־`block` |
 | `priority` | מספר שלם. סדר האפשרויות, החל מ־`0`. יש לספק עדיפות שונה לכל אפשרות; אפשרויות של מפגש מסודרות לפי תאריך במקום זאת |
 | `test_operator` | מחרוזת או null, לא חובה. דרישה לשיעור הצבעה: `gte` פירושו לפחות, ו־`lte` פירושו לכל היותר. יש להגדיר null כדי להשבית את הדרישה |
 | `test_percent` | מספר שלם, לא חובה. האחוז הנדרש בדרישה לשיעור ההצבעה, מ־`0` עד `100` |
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-בדוגמאות אלה `closing_at` מושמט, ולכן ההצבעה נשארת מושבתת עד להגדרת תאריך סגירה עתידי.
+בדוגמאות אלה `opening_at` ו־`closing_at` מושמטים, ולכן ההצבעה נשארת מושבתת עד שהם מוגדרים.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ curl https://www.loomio.com/api/user0/polls/abc123 \
 
 כדי להציג את מצב ההחלטה לצד דיונים, יש לאחזר דיונים וסקרים מאותה קבוצה (באמצעות `status=all` עבור הסקרים) ולהתאים ביניהם לפי ערכי `topic_id`. יש לאחזר את כל העמודים באמצעות `limit` ו־`offset`. דיון יכול לכלול כמה סקרים, ולכן יש לבחור איזה סקר יקבע את המצב המוצג, למשל הסקר שנוצר לאחרונה.
 
-ערך `closed_at` שאינו null מציין סקר סגור, וערך null בשדה `closing_at` מציין טיוטה. כאשר לסקר יש מסקנה, השדה `current_outcome_id` שלו מזהה רשומה במערך `outcomes` שבתשובה; יש להתאים את השדה `poll_id` של אותה רשומה לשדה `id` של הסקר.
+ערך `closed_at` שאינו null מציין סקר סגור, וערך null בשדה `opened_at` מציין סקר שלא נפתח (מתוזמן אם `opening_at` מוגדר, ואחרת טיוטה). כאשר לסקר יש מסקנה, השדה `current_outcome_id` שלו מזהה רשומה במערך `outcomes` שבתשובה; יש להתאים את השדה `poll_id` של אותה רשומה לשדה `id` של הסקר.
 
 עבור דיון יחיד, ניתן גם [לקרוא את פריטי השרשור שלו](#read-thread) באמצעות `GET /api/user0/threads/:topic_id/items`. פעולה זו מחזירה את הסקרים והמסקנות של השרשור לצד שאר הפריטים שלו. יש לאחזר את כל העמודים כדי לכלול את השרשור המלא.
 
@@ -939,6 +941,7 @@ curl 'https://www.loomio.com/api/user0/polls?group_id=123' \
 | `poll_options_attributes` | חלופה ל־`options`. ניתן לעדכן אובייקטי אפשרויות מפורטות לפי `id`, להוסיף אובייקטים ללא `id`, או להסיר אפשרות באמצעות `id` ו־`_destroy: true`. אפשרויות שהושמטו נשארות ללא שינוי |
 | `reason_prompt` | הנחיה משותפת מעודכנת לנימוק עבור סוגי סקרים ללא הנחיות לכל אפשרות |
 | `stance_reason_required` | דרישה מעודכנת לנימוק; חלים אותם ערכים כמו ביצירת סקר |
+| `opening_at` | מחרוזת בפורמט ISO 8601 או null. יש להגדיר לזמן הנוכחי או לזמן בעבר (עם מצביע אחד לפחות ו־`closing_at` עתידי) כדי לפתוח את ההצבעה מיד, או לזמן עתידי כדי לתזמן פתיחה |
 | `closing_at` | מחרוזת בפורמט ISO 8601 או null |
 | `recipient_audience` | `group` או null. אם הערך הוא `group`, כל הקבוצה תקבל התראה |
 | `recipient_user_ids` | מערך מזהי משתמשים לשליחת התראה או הזמנה |

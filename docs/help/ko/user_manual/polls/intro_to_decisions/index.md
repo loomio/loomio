@@ -3,39 +3,39 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 73042dbdee0df1b2
   find-the-right-help: f0038364ce4faa03
   proposals: 27b3068b4da557bc
-  polls: bdbb6bc59af00378
+  polls: 4453a5ce0803b3a7
   start-a-proposal-or-poll: b941a6a583bb91c8
   choose-whether-to-use-a-discussion: 2a29ab0de662684d
   in-a-discussion: 983ae5eb9e9d325c
   without-a-discussion: 69b72b278b53d496
   what-happens-next: 24ef452e16153b88
-  1-create-it: '0780ad3c05e4417a'
-  2-voting-opens: 6fecfd176cbd3a0b
-  3-people-vote: e55cde6a2815ba2a
-  4-it-closes: bdc9c95f4db18e6b
+  1-create-it: c1dbd9bed69b1690
+  2-voting-opens: 1abaee37d9ee8274
+  3-people-vote: '019cf32f9f976c9c'
+  4-it-closes: 4ffacde7f53e2ffd
   5-share-an-outcome: 05d5285c3942cbf6
 title: 제안과 투표
 title_source: d45b4ba3cb7a27cb
 title_generated: '085703a43c5772ed'
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 
 ## 투표
 
-참여자가 선택하거나, 점수를 매기거나, 배분하거나, 순위를 정하거나, 가능한 시간을 표시하거나, 선거에서 투표해야 할 때 투표를 사용하세요.
+참여자가 선택지를 고르거나, 가능한 시간을 표시하거나, 행사 참석 여부를 응답하거나, 점수를 배분하거나, 선택지를 평가하거나, 선호 순위를 매기거나, 선거에서 투표해야 할 때 투표를 사용하세요.
 
-- [선택](../choose/)은 선호도가 높은 선택지를 찾습니다.
-- [점수](../score/)는 정해진 척도로 모든 선택지를 평가합니다.
-- [배분](../allocate/)은 한정된 총점을 나누어 배분합니다.
-- [순위](../rank/)는 전체적인 선호 순서를 파악합니다.
+- [객관식 투표](../choose/)는 선호도가 높은 선택지를 찾습니다.
 - [일정 투표](../meeting_polls/)는 사람들이 참여할 수 있는 시간을 찾습니다.
-- [단기이양식 선거](../stv/)는 득표 비율에 따라 여러 당선자를 선출합니다.
+- [행사 참석 여부](../events/)는 일정을 잡고 누가 참석하는지 확인합니다.
+- [점 배분 투표](../allocate/)는 한정된 총점을 나누어 배분합니다.
+- [평점 투표](../score/)는 정해진 척도로 모든 선택지를 평가합니다.
+- [선호 순위 투표](../rank/)는 전체적인 선호 순서를 파악합니다.
+- [선거](../stv/)는 단기이양식 투표제(STV)를 사용하여 한 명 이상의 당선자를 선출합니다.
 
 각 투표를 비교하려면 [투표](../proposal_types/)를 참고하세요.
 
@@ -126,31 +127,33 @@ source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 
 <!-- translation-section: 1-create-it -->
 
-### 1. 만들기
+### 1. 투표 설정
 
-제목과 상세 내용을 입력하고, 선택지와 설정을 확인한 다음 마감 시간을 설정하세요. 그런 다음 투표를 언제 시작할지 선택하세요.
+투표는 다음 세 단계로 만듭니다.
 
-- **즉시 투표 시작**을 선택하면 생성하는 즉시 투표가 시작됩니다.
-- **시작일**을 설정하면 투표 시작을 예약합니다. 시작일 전에도 내용을 볼 수 있지만, 투표가 시작될 때까지 투표할 수는 없습니다.
-- 둘 다 선택하지 않으면 초안으로 저장됩니다.
+1. **상세 내용:** 제목과 상세 내용을 입력하고, 투표 선택지를 확인하며, 익명 투표, 가중 투표, 정족수, 리마인더, 결과 공개 여부, 투표 이유 등의 설정을 구성합니다.
+2. **투표자:** 투표에 참여할 사람을 확인하거나 조정합니다.
+3. **시작 및 마감:** **지금 투표 시작**(메시지와 함께 알림을 보낼지 선택 가능), **시작 시간 예약**, 또는 **임시 저장 (나중에 시작)** 중 하나를 선택하고 마감 시각을 확인합니다.
+
+3단계를 완료하기 전에는 아무것도 저장되거나 전송되지 않습니다.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. 투표 시작
+### 2. 투표 시작 전(임시 저장 또는 예약됨)
 
-투표가 시작되면 Loomio가 초대한 사람들에게 알림을 보냅니다. [투표자 관리](../manage_voters/)를 참고하세요.
+투표를 임시 저장하거나 나중에 시작하도록 예약한 경우, 스레드를 읽을 수 있는 사람은 투표를 볼 수 있지만 아직 투표할 수는 없습니다. 투표가 시작되기 전에는 상세 내용을 함께 다듬고, 익명 투표와 같은 설정을 변경하며, [투표자 관리](../manage_voters/)에서 투표자를 추가·제거하거나 투표 가중치를 조정할 수 있습니다. 시작할 준비가 되면 **투표 시작** 또는 **시작 및 마감**을 선택하세요.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. 투표 참여
 
-투표가 진행되는 동안에는 투표하고, 투표 이유를 추가하고, 자신의 표를 변경할 수 있습니다. 마감될 때까지 결과를 숨기도록 설정하지 않았다면, 투표가 이루어질 때마다 결과가 갱신됩니다. 기본적으로 미투표자에게는 마감 24시간 전에 알림이 전송됩니다.
+투표가 진행되는 동안에는 투표하고, 투표 이유를 추가하며, 익명 투표가 아닌 경우 자신의 표를 변경할 수 있습니다. 마감될 때까지 결과를 숨기도록 설정하지 않았다면, 투표가 이루어질 때마다 결과가 갱신됩니다. 기본적으로 미투표자에게는 마감 24시간 전에 알림이 전송됩니다. 스레드 관리자는 투표가 진행되는 동안에도 투표자를 추가로 초대하거나 마감 시각을 조정할 수 있습니다.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. 마감
 
-투표는 마감 시각에 자동으로 마감되며, 스레드 관리자가 일찍 마감할 수도 있습니다. 마감 후에는 스레드 관리자가 새 마감 시각을 설정하고 투표를 다시 열 수 있습니다. 익명 투표를 포함하여 투표가 마감될 때까지 결과를 숨기는 투표는 다시 열 수 없습니다. 이러한 투표는 마감되기 전에 마감 시각을 연장할 수 있습니다.
+투표는 마감 시각에 자동으로 마감되며, 스레드 관리자가 **조기 마감**을 선택할 수도 있습니다. 마감 후에는 스레드 관리자가 **다시 열기**를 선택해 새 마감 시각을 설정할 수 있습니다. 익명 투표를 포함하여 투표가 마감될 때까지 결과를 숨기는 투표는 다시 열 수 없습니다. 이러한 투표는 마감되기 전에 마감 시각을 연장할 수 있습니다.
 
 <!-- translation-section: 5-share-an-outcome -->
 

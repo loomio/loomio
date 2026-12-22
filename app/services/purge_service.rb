@@ -6,7 +6,7 @@ module PurgeService
   DISCARDED_GROUP_DESTRUCTION_LIMIT = 500
 
   USER_REFERENCES = {
-    anonymous_poll_voters: %i[voter_id inviter_id],
+    anonymous_poll_voters: %i[voter_id inviter_id revoker_id],
     bookmarks: %i[user_id],
     chatbots: %i[author_id],
     comments: %i[user_id discarded_by],
@@ -223,6 +223,7 @@ module PurgeService
     ballot_ids = ballots.select(:id)
     AnonymousBallotChoice.where(anonymous_ballot_id: ballot_ids).delete_all
     LegacyAnonymousVoteReason.where(anonymous_ballot_id: ballot_ids).delete_all
+    AnonymousOptionTally.where(poll_id: poll_ids).delete_all
     ballots.delete_all
   end
 

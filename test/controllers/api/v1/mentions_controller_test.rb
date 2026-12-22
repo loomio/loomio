@@ -282,6 +282,89 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     assert_equal 2, JSON.parse(response.body)["count"]
   end
 
+  test "count excludes users and groups already notified on a saved comment" do
+    hex = SecureRandom.hex(4)
+    group = Group.create!(
+      name: "Mention edit #{hex}",
+      handle: "mentionedit#{hex}",
+      members_can_announce: true
+    )
+    actor = User.create!(
+      name: "Edit actor",
+      email: "edit-actor-#{hex}@example.com",
+      username: "editactor#{hex}",
+      email_verified: true
+    )
+    already_mentioned = User.create!(
+      name: "Already mentioned",
+      email: "already-mentioned-#{hex}@example.com",
+      username: "alreadymentioned#{hex}",
+      email_verified: true
+    )
+    newly_mentioned = User.create!(
+      name: "Newly mentioned",
+      email: "newly-mentioned-#{hex}@example.com",
+      username: "newlymentioned#{hex}",
+      email_verified: true
+    )
+    [actor, already_mentioned, newly_mentioned].each { |user| group.add_member!(user) }
+    group.add_admin!(actor)
+    discussion = DiscussionService.create(
+      params: { title: "Mention edit #{hex}", group_id: group.id },
+      actor:
+    )
+    comment = CommentService.create(
+      comment: Comment.new(
+        parent: discussion,
+        body: "Hello @#{already_mentioned.username}",
+        body_format: "md"
+      ),
+      actor:
+    )
+
+    sign_in actor
+    get :count, params: {
+      topic_id: discussion.topic_id,
+      comment_id: comment.id,
+      handles_cmr: already_mentioned.username
+    }
+    assert_response :success
+    assert_equal 0, JSON.parse(response.body)["count"]
+
+    get :count, params: {
+      topic_id: discussion.topic_id,
+      comment_id: comment.id,
+      handles_cmr: [already_mentioned.username, newly_mentioned.username].join(",")
+    }
+    assert_response :success
+    assert_equal 1, JSON.parse(response.body)["count"]
+
+    group_comment = CommentService.create(
+      comment: Comment.new(
+        parent: discussion,
+        body: "Hello @#{group.handle}",
+        body_format: "md"
+      ),
+      actor:
+    )
+
+    get :count, params: {
+      topic_id: discussion.topic_id,
+      comment_id: group_comment.id,
+      handles_cmr: group.handle
+    }
+    assert_response :success
+    assert_equal 0, JSON.parse(response.body)["count"]
+
+    sign_in users(:alien)
+    get :count, params: {
+      topic_id: discussion.topic_id,
+      comment_id: comment.id,
+      handles_cmr: newly_mentioned.username
+    }
+    assert_response :redirect
+  end
+
   test "returns filtered results" do
     filtered_user = User.create!(
       name: "aaidan",
@@ -329,7 +412,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
       params: {
         title: "Standalone Poll #{SecureRandom.hex(4)}",
         poll_type: "proposal",
-        closing_at: 2.days.from_now,
+        opening_at: Time.current, closing_at: 2.days.from_now,
         group_id: group.id
       },
       actor: admin
@@ -338,7 +421,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
       params: {
         title: "Embedded Poll #{SecureRandom.hex(4)}",
         poll_type: "proposal",
-        closing_at: 2.days.from_now,
+        opening_at: Time.current, closing_at: 2.days.from_now,
         topic_id: sibling_discussion.topic_id
       },
       actor: admin
@@ -570,7 +653,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
       params: {
         title: "Approve Q3 budget",
         poll_type: "proposal",
-        closing_at: 2.days.from_now,
+        opening_at: Time.current, closing_at: 2.days.from_now,
         topic_id: discussion.topic_id
       },
       actor: admin
@@ -651,7 +734,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
         title: "Hidden results poll",
         poll_type: "proposal",
         hide_results: "until_closed",
-        closing_at: 2.days.from_now,
+        opening_at: Time.current, closing_at: 2.days.from_now,
         topic_id: discussion.topic_id
       },
       actor: admin

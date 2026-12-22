@@ -3,42 +3,41 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 128eb7a32c77cf3c
   find-the-right-help: 1491d7cc35eb97c9
   proposals: d51b7addc506dcbc
-  polls: 249ceaf5639ec658
+  polls: 0bb22cb534fd2e94
   start-a-proposal-or-poll: a9cd32911d01109c
   choose-whether-to-use-a-discussion: ab00ba39d4bc4495
   in-a-discussion: ef3dcd98d43be8ea
   without-a-discussion: dc073c9dff628746
   what-happens-next: b3a1b3f069c950c6
-  1-create-it: 07a639f813f404f8
-  2-voting-opens: 7b0e6d6ff3e642e9
-  3-people-vote: e6d6473316bd7d90
-  4-it-closes: da46cdc66bb556b1
+  1-create-it: 21ac69df4547fbb3
+  2-voting-opens: eeeb1c4183eb1912
+  3-people-vote: 4441698d4d7d4b1f
+  4-it-closes: c291a007378a3ea1
   5-share-an-outcome: 13cfcb6a97b27efc
 title: Forslag og afstemninger
 title_source: d45b4ba3cb7a27cb
 title_generated: e44316304dd255e9
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 needs_review:
   find-the-right-help: use "Valg" instead of "Vælge" for "Choose"
-  polls: use "Valg" instead of "Vælge" for "Choose"
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -80,14 +79,15 @@ Se [Forslag](../proposals/) for at sammenligne dem.
 
 ## Afstemninger
 
-Brug en afstemning, når deltagerne skal vælge, give point, fordele point, rangere, angive, hvornår de kan deltage, eller stemme ved et valg:
+Brug en afstemning, når deltagerne skal vælge muligheder, angive, hvornår de kan deltage, tilmelde sig en begivenhed, fordele point, vurdere muligheder, rangere præferencer eller stemme ved et valg:
 
-- [Valg](../choose/) finder populære muligheder;
-- [Score](../score/) vurderer hver mulighed på en skala;
-- [Fordeling](../allocate/) fordeler et begrænset antal point;
-- [Rangering](../rank/) finder en samlet præferencerækkefølge;
-- [Tidsafstemning](../meeting_polls/) finder tidspunkter, hvor folk kan deltage; og
-- [STV-valg](../stv/) vælger flere vindere efter forholdstalsprincippet.
+- [Flervalg](../choose/) finder populære muligheder;
+- [Tidsafstemning](../meeting_polls/) finder tidspunkter, hvor folk kan deltage;
+- [Begivenhedstilmelding](../events/) planlægger en begivenhed og bekræfter, hvem der kommer;
+- [Prikafstemning](../allocate/) fordeler et begrænset antal point;
+- [Vurderingsafstemning](../score/) vurderer hver mulighed på en skala;
+- [Rangering](../rank/) finder en samlet præferencerækkefølge; og
+- [Valg](../stv/) vælger en eller flere vindere ved hjælp af Single Transferable Vote (STV).
 
 Se [Afstemninger](../proposal_types/) for at sammenligne dem.
 
@@ -129,31 +129,33 @@ Et forslag eller en afstemning gennemgår disse trin.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Opret den
+### 1. Opsæt afstemningen
 
-Giv den en titel og detaljer, kontrollér dens muligheder og indstillinger, og angiv et lukketidspunkt. Vælg derefter, hvornår afstemningen åbner:
+Det tager tre trin at oprette en afstemning:
 
-- **Afstemningen åbner med det samme** åbner den, så snart du starter den.
-- En **Åbningsdato** planlægger åbningen. Folk kan se den inden da, men de kan først stemme, når den åbner.
-- Hvis du ikke vælger nogen af delene, gemmes den som en kladde.
+1. **Detaljer:** Indtast en titel og detaljer, gennemgå stemmemulighederne, og konfigurer indstillinger som anonym afstemning, vægtet afstemning, kvorum, påmindelser, synlighed af resultat og begrundelser for stemmer.
+2. **Vælgere:** Gennemgå eller juster, hvem der skal have en stemme.
+3. **Åbn og luk:** Vælg **Åbn afstemning nu** (eventuelt med notifikationer og en besked), **Planlæg åbningstidspunkt** eller **Gem som kladde (åbn senere)**, og bekræft lukketidspunktet.
+
+Intet gemmes eller sendes, før du fuldfører trin 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Afstemningen åbner
+### 2. Før afstemningen åbner (kladde eller planlagt)
 
-Når afstemningen åbner, giver Loomio besked til dem, du har inviteret. Se [Administrer vælgere](../manage_voters/).
+Hvis du gemmer en afstemning som en kladde eller planlægger den til senere, kan personer, der kan læse tråden, se den, men de kan ikke stemme endnu. Før afstemningen åbner, kan du samarbejde om detaljerne, ændre indstillinger som anonym afstemning og tilføje eller fjerne vælgere eller justere stemmevægte i [Administrer vælgere](../manage_voters/). Vælg **Åbn afstemning** eller **Åbn og luk**, når du er klar til at starte.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Folk stemmer
 
-Mens afstemningen er åben, kan folk stemme, tilføje en begrundelse for deres stemme og ændre deres stemme. Resultatet opdateres, efterhånden som folk stemmer, medmindre resultatet er skjult, indtil afstemningen lukker. Som standard får folk, der ikke har stemt, en påmindelse 24 timer før afstemningen lukker.
+Mens afstemningen er åben, kan folk stemme, tilføje en begrundelse for deres stemme og ændre deres stemme (medmindre afstemningen er anonym). Resultatet opdateres, efterhånden som folk stemmer, medmindre resultatet er skjult, indtil afstemningen lukker. Som standard får folk, der ikke har stemt, en påmindelse 24 timer før afstemningen lukker. Trådadmins kan stadig invitere flere vælgere eller justere lukketidspunktet, mens afstemningen er åben.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Afstemningen lukkes
 
-Afstemningen lukkes automatisk på lukketidspunktet, eller en trådadmin kan lukke den tidligere. Når den er lukket, kan en trådadmin genåbne den med et nyt lukketidspunkt. Afstemninger, der skjuler resultaterne, indtil afstemningen lukkes, herunder anonyme afstemninger, kan ikke genåbnes; du kan forlænge deres lukketidspunkt, mens de stadig er åbne.
+Afstemningen lukkes automatisk på lukketidspunktet, eller en trådadmin kan vælge **Luk tidligt**. Når den er lukket, kan en trådadmin vælge **Åbn igen** med et nyt lukketidspunkt. Afstemninger, der skjuler resultatet, indtil afstemningen lukkes, herunder anonyme afstemninger, kan ikke genåbnes; du kan forlænge deres lukketidspunkt, mens de stadig er åbne.
 
 <!-- translation-section: 5-share-an-outcome -->
 

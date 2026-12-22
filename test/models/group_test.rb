@@ -44,7 +44,7 @@ class GroupTest < ActiveSupport::TestCase
     member = users(:member_normal)
     poll = PollService.create(params: {
       title: 'Setup helper', poll_type: 'poll', group_id: @group.id,
-      poll_option_names: %w[Yes No], closing_at: 3.days.from_now
+      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: users(:admin))
     stance = poll.stances.latest.find_by!(participant: member)
     reader = TopicReader.for(user: member, topic: topics(:discussion_topic))

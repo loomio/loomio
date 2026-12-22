@@ -242,14 +242,14 @@ lv:
     proposal: priekšlikums
     count: pieteikšanās
     check: noskaņojuma pārbaude
-    poll: aptauja
     dot_vote: punktu sadale
     meeting: laika aptauja
     ranked_choice: sarindošana
-    stv: STV vēlēšanas
-    score: vērtēšanas aptauja
     question: jautājumu kārta
     event: pasākums
+    poll: vairāku variantu izvēle
+    stv: vēlēšanas
+    score: vērtēšanas aptauja
   mention_notifications_count:
     nobody_will_be_notified: Neviens netiks informēts
     one_person_will_be_notified: Tiks informēts 1 cilvēks
@@ -1239,6 +1239,8 @@ lv:
       added_none: Neviens netiks pievienots.
       group_title: "%{name} (%{count} cilvēki)"
       click_group_to_see_individuals: Noklikšķini uz grupas, lai redzētu cilvēkus
+      added_without_notification: "%{count} cilvēki tiks pievienoti bez paziņojuma."
+      added_without_notification_singular: 1 cilvēks tiks pievienots bez paziņojuma.
     members_list:
       title: Koplietots ar
       last_notified: Paziņots
@@ -2470,14 +2472,14 @@ lv:
     check_title: Noskaņojuma pārbaude
     poll_title: Aptauja
     meeting: Tikšanās
-    score_title: Vērtēšanas aptauja
     dot_vote_title: Punktu sadale
     meeting_title: Laika aptauja
     ranked_choice_title: Sarindošana
-    stv_title: STV vēlēšanas
     majority_title: Vairākums
     gradients_of_agreement_title: Piekrišanas pakāpes
     event_title: Pasākums
+    score_title: Vērtēšanas aptauja
+    stv_title: Vēlēšanas
   poll_option_form:
     thumb_up: Īkšķis uz augšu
     thumb_down: Īkšķis uz leju
@@ -2490,9 +2492,7 @@ lv:
     icon: Ikona
     meaning: Nozīme
     please_select_an_icon: Lūdzu, izvēlies ikonu
-    meaning_hint: Viens vai divi teikumi, kas skaidro šī varianta nozīmi. Neobligāti
     prompt: Pamatojuma jautājums
-    prompt_hint: Jautājums, kas mudina balsotājus dalīties ar pamatojumu vai pārdomāt savu nostāju. Neobligāti
     of: 'no'
     at_least: Vismaz
     no_more_than: Ne vairāk kā
@@ -2526,10 +2526,6 @@ lv:
     less_than: Mazāk nekā
     must_be_less_than_100: Jābūt mazāk nekā 100%
     must_be_greater_than_0: Jābūt vairāk nekā 0%
-    exclude_from_votes_cast: Izslēgt no nodotajām balsīm
-    exclude_from_votes_cast_hint: Joprojām tiek ieskaitīts kvorumā, bet tiek izslēgts no '% no nodotajām balsīm'
-    exclude_from_vote_weight_cast_hint: Joprojām tiek ieskaitīts kvorumā, bet tiek izslēgts no '% no nodotā balss svara'
-    excluded_from_votes_cast: Izslēgts no nodotajām balsīm
     requirement_excluding: "%{requirement} (neskaitot %{excluded})"
     name_gt_eligible_vote_weight: "%{name} nepieciešams vairāk nekā %{percent}% no balsstiesīgā balss svara"
     name_lt_eligible_vote_weight: "%{name} jāsaņem mazāk nekā %{percent}% no balsstiesīgā balss svara"
@@ -2543,6 +2539,11 @@ lv:
     name_gt_voter_percent: "%{name} nepieciešams vairāk nekā %{percent}% no balsstiesīgajiem balsotājiem"
     name_lt_score_percent: "%{name} jāsaņem mazāk nekā %{percent}% no nodotajām balsīm"
     name_lt_voter_percent: "%{name} jāsaņem mazāk nekā %{percent}% no balsstiesīgajiem balsotājiem"
+    meaning_hint: Neobligāts teikums vai divi, kas paskaidro, ko nozīmē šī varianta izvēle
+    prompt_hint: Neobligāts aicinājums, ko rāda balsotājiem, kad viņi skaidro savu balsi
+    exclude_from_votes_cast: Ieskaitīt tikai kvorumā
+    exclude_from_votes_cast_hint: Nesamazina citu variantu procentus
+    excluded_from_votes_cast: Ieskaita tikai kvorumā
   poll_common:
     weighted_votes: Svērtās balsis
     weighted_points: Svērtie punkti
@@ -2794,6 +2795,7 @@ lv:
     for_this_proposal_to_pass: 'Lai šis priekšlikums tiktu pieņemts:'
     for_this_poll_type_to_be_valid: 'Lai %{poll_type} būtu spēkā:'
     no_voters_yet: Šim (%{poll_type}) vēl nav pievienoti balsotāji.
+    voting_not_open_yet: Balsošana vēl nav atvērta
   poll_common_collapsed:
     by_who: 'autors: %{name}'
   poll_common_calendar_invite:
@@ -2881,11 +2883,8 @@ lv:
     closing_hour: Beigu laiks
     invalid_date: Nederīgs datums
   poll_common_opening_at_field:
-    voting_opens_immediately: Balsošana sākas uzreiz
     opening_date: Sākuma datums
     opening_hour: Sākuma laiks
-    scheduled_hint: Aptauja būs redzama, bet balsot varēs tikai no sākuma laika.
-    draft_hint: Šī aptauja tiks saglabāta kā melnraksts. Kad būsi gatavs sākt balsošanu, iestati sākuma datumu vai atzīmē "Balsošana sākas uzreiz".
   poll_card:
     poll_type_by_name: "%{poll_type} — %{name}"
     started_by: Uzsāka %{name}
@@ -2955,7 +2954,6 @@ lv:
     remove_voter_and_any_vote_confirmation: Noņemt %{name} no šīs aptaujas? Tas noņems arī atdoto balsi.
     voter_page_count: "%{first}–%{last} no %{total}"
     weighted_voting: Svērtā balsošana
-    weighted_voting_is_not_available_with_anonymous_voting: Svērtā balsošana nav pieejama kopā ar anonīmo balsošanu
     give_voters_different_vote_weights: Piešķir balsotājiem dažādu balss svaru. Rezultāti rāda gan parasto, gan svērto kopsummu.
     use_weighted_voting: Izmantot svērto balsošanu
     weighted_voting_off_warning: Izslēdzot svērto balsošanu, katras balss svars tiek iestatīts uz 1. Visas šajā aptaujā veiktās balss svara izmaiņas tiks zaudētas.
@@ -2987,8 +2985,6 @@ lv:
     quorum_tip_vote_share_requirement: 'Padoms: vari arī norādīt priekšlikuma pieņemšanai nepieciešamo atbalsta līmeni. Rediģē variantu, lai iestatītu balsu īpatsvara prasību'
     deadline: Termiņš
     how_much_time_to_vote: Cik daudz laika dosi balsošanai?
-    voting_duration: Ilgums
-    voting_duration_hint: Kad balsošana sākas un kad tā tiek slēgta?
     notify_everyone_when_poll_starts: Paziņot visiem, kad sākas %{poll_type}
     option_has_votes_confirm_delete: Par šo variantu jau ir balsots. Vai tiešām vēlies to dzēst?
     example_title: Piemēra nosaukums
@@ -2998,7 +2994,6 @@ lv:
     advanced_settings: Papildu iestatījumi
     show_advanced_settings: Rādīt papildu iestatījumus
     hide_advanced_settings: Slēpt papildu iestatījumus
-    more_settings: Vairāk iestatījumu
     choose_at_least: Izvēlies vismaz
     choose_at_most: Izvēlies ne vairāk kā
     please_review_the_form: Pārbaudi veidlapu
@@ -3024,21 +3019,22 @@ lv:
       question_hint: Aicini uzdot jautājumus un pievienot komentārus par savu priekšlikumu
       show_thumbs: Īkšķu balsojums
       show_thumbs_hint: Balsotāji izvēlas īkšķi uz augšu, uz leju, sānis vai paceltu roku
-      choose: Izvēle
       simple_poll: Vienkārša aptauja
       choose_hint: Balsotāji izvēlas labāko variantu (vai variantus)
-      score: Vērtējums
       score_hint: Balsotāji piešķir vērtējumu katram variantam
-      allocate: Sadale
       allocate_hint: Balsotāji sadala punktu budžetu starp variantiem
-      rank: Sarindošana
       ranked_choice: Sarindošana
       ranked_choice_hint: Balsotāji sakārto variantus secībā no vēlamākā līdz mazāk vēlamajam
-      stv: STV vēlēšanas
-      stv_hint: Ievēlēt vairākus uzvarētājus proporcionāli, izmantojot vienu nododamu balsi
       time: Laiks
       time_poll: Laika aptauja
       time_poll_hint: Balsotāji norāda, kad var tikties
+      choose: Vairāku izvēļu aptauja
+      rank: Sarindošana
+      score: Vērtēšanas aptauja
+      allocate: Punktu sadale
+      stv: Vēlēšanas
+      stv_hint: Ievēli vienu vai vairākus uzvarētājus, izmantojot vienas nododamās balss metodi (STV)
+      event_rsvp: Dalība pasākumā
     process: Process
     process_name: Veidnes nosaukums
     process_name_hint: Kā nosaukt šo veidni? Piem., Lomas padoms, Noskaņojuma pārbaude, Protokola apstiprināšana
@@ -3070,9 +3066,6 @@ lv:
     stance_reason_disabled: Atspējots
     stance_reason_is_required: Lūdzu, pievieno pamatojumu savai balsij
     limit_reason_length: Ierobežo pamatojumu līdz 500 rakstzīmēm
-    save_poll: Saglabāt aptauju
-    start_poll_type: 'Sākt: %{poll_type}'
-    create_poll_type: 'Izveidot: %{poll_type}'
     share_poll_type: 'Kopīgot: %{poll_type}'
     who_may_vote: 'Kurš drīkst balsot par šo: %{poll_type}?'
     update: Atjaunināt
@@ -3084,7 +3077,6 @@ lv:
     notify_voters_when_voting_opens: Paziņot balsotājiem, kad sākas balsošana
     voters_notified_when_opens: Balsotāji saņems paziņojumu, kad sākas balsošana
     poll_type_created: "%{poll_type} — izveidots"
-    poll_type_started: "%{poll_type} — sākts"
     poll_type_updated: "%{poll_type} — atjaunināts"
     reason_prompt: Pamatojuma uzvedne
     each_option_has_own_reason_prompt: Katram variantam ir sava pamatojuma uzvedne. Rediģē variantu, lai to skatītu vai mainītu.
@@ -3111,6 +3103,31 @@ lv:
     new_group_members_receive_votes: Jaunie grupas dalībnieki automātiski saņem balsi
     new_thread_members_receive_votes: Jaunie pavediena dalībnieki automātiski saņem balsi
     no_delegates_in_group_hint: Šajā veidnē pēc noklusējuma ir izvēlēti delegāti, bet neviens šīs grupas dalībnieks vēl nav atzīmēts kā delegāts.
+    anonymous_weighted_voting_note: Anonīmā balsošanā rezultātos redzamas tikai svērtās summas, un balss svari tiek fiksēti, tiklīdz balsošana tiek atvērta. Atšķirīgi vai lieli svari joprojām var atklāt, kā daži cilvēki balsoja.
+    wizard_steps_label: Aptaujas iestatīšanas soļi
+    wizard_step_details: Detaļas
+    wizard_step_voters: Balsotāji
+    wizard_step_open_and_close: Atvēršana un slēgšana
+    next_voters: 'Tālāk: Balsotāji'
+    next_open_and_close: 'Tālāk: Atvēršana un slēgšana'
+    open_and_close: Atvēršana un slēgšana
+    change_closing_time: Mainīt slēgšanas laiku
+    when_does_voting_open: Kad tiek atvērta balsošana?
+    when_does_voting_close: Kad tiek slēgta balsošana?
+    voting_opened_at: Balsošana atvērta %{time}
+    open_voting: Atvērt balsošanu
+    open_voting_now: Atvērt balsošanu tagad
+    schedule_opening_time: Ieplānot atvēršanas laiku
+    schedule_voting: Ieplānot balsošanu
+    save_as_draft_open_later: Saglabāt kā melnrakstu (atvērt vēlāk)
+    save_draft: Saglabāt melnrakstu
+    poll_saved_as_draft: Saglabāts kā melnraksts
+    save_as_draft_hint: Aptauja tiks saglabāta neatvērta, nevienam nepaziņojot. Varēsi rediģēt detaļas, pielāgot balss svarus un atvērt balsošanu, kad vēlēsies.
+    custom_weights_draft_hint: Lai pirms balsošanas atvēršanas iestatītu pielāgotus balss svarus, nākamajā solī izvēlies Saglabāt kā melnrakstu.
+    direct_poll_self_voter_hint: Tu tiksi automātiski iekļauts kā balsotājs. Pievieno citus, kurus vēlies uzaicināt, pēc vārda vai e-pasta.
+    add_voters_before_opening: Pirms balsošanas atvēršanas pievieno vismaz vienu balsotāju
+    voting_opened: Balsošana atvērta
+    voting_scheduled: Balsošana ieplānota
   poll_proposal_form:
     start_header: Sākt priekšlikumu
     edit_header: Rediģēt priekšlikumu
@@ -3178,7 +3195,6 @@ lv:
   poll_meeting_time_field:
     add_time_slot: Pievienot laiku
     new_time_slot: Jauns laiks
-    closing_hour: Beigu stunda
   poll_proposal_vote_form:
     default_reason_placeholder: Paskaidro savu pamatojumu
     abstain_reason_placeholder: Pastāsti, kāpēc atturies no šī lēmuma

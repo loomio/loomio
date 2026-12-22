@@ -12,7 +12,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       topic_id: @discussion.topic.id,
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
   end
 
@@ -353,7 +353,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       author: @admin,
       weighted_voting: true,
       poll_option_names: ['Agree', 'Disagree'],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     )
     public_stance = Stance.create!(poll: public_poll, participant: @user, weight: 2)
     get :index, params: {poll_id: public_poll.id}
@@ -397,7 +397,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
     existing = @poll.stances.latest.find_by!(participant: participant).id
     pending = [topics(:discussion_topic), topics(:direct_topic)].map do |topic|
       poll = Poll.create!(title: "Pending vote", poll_type: "proposal", topic: topic, author: @admin,
-                          specified_voters_only: true, opened_at: Time.current, closing_at: 1.day.from_now,
+                          specified_voters_only: true, opened_at: Time.current, opening_at: Time.current, closing_at: 1.day.from_now,
                           poll_option_names: %w[Agree Disagree])
       Stance.create!(poll: poll, participant: other, reason: "Another participant's private draft")
       Stance.create!(poll: poll, participant: participant)
@@ -529,7 +529,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       topic: discussions(:public_discussion).topic,
       author: @admin,
       poll_option_names: ['Agree', 'Disagree'],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     )
     public_viewer = users(:alien)
     assert public_viewer.ability.can?(:show, public_poll)
@@ -555,7 +555,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @group.id,
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: @user)
     source_stance = source_poll.stances.find_by!(participant_id: @user.id)
 
@@ -586,7 +586,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: target_group.id,
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: owner)
 
     sign_in @user
@@ -1036,7 +1036,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @group.id,
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
     sign_in @user
     stance = @poll.stances.find_by!(participant_id: @user.id)
@@ -1057,6 +1057,65 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
     assert_equal [0, 0], @poll.reload.scores_by_option
   end
 
+  test "anonymous weighted poll users endpoint returns read-only weights and reset_weights is denied" do
+    @group.membership_for(@user).update!(weight: BigDecimal("2.75"))
+    poll = PollService.create(params: {
+      title: "Anonymous weighted voters meta",
+      poll_type: "proposal",
+      group_id: @group.id,
+      anonymous: true,
+      weighted_voting: true,
+      poll_option_names: %w[Agree Disagree],
+      opening_at: Time.current, closing_at: 5.days.from_now
+    }, actor: @admin)
+    sign_in @admin
+
+    get :users, params: { poll_id: poll.id }
+    assert_response :success
+    meta = JSON.parse(response.body).fetch("meta")
+    assert_nil meta["stance_ids_by_user_id"]
+    assert_equal "2.75", meta.fetch("weights_by_user_id").fetch(@user.id.to_s)
+
+    patch :reset_weights, params: { poll_id: poll.id, mode: "value", weight: "1" }
+    assert_response :forbidden
+    assert_equal BigDecimal("2.75"), poll.anonymous_poll_voters.find_by!(voter: @user).weight
+  end
+
+  test "users meta gates anonymous voter weights to poll admins and self" do
+    @group.update!(members_can_raise_motions: true)
+    @group.membership_for(@admin).update!(weight: BigDecimal("9.5"))
+    @group.membership_for(@user).update!(weight: BigDecimal("2.75"))
+    discussion = DiscussionService.create(params: { group_id: @group.id, title: "Admin thread" }, actor: @admin)
+    poll = PollService.create(
+      params: {
+        title: "Inline anonymous weighted poll",
+        poll_type: "proposal",
+        topic_id: discussion.topic_id,
+        anonymous: true,
+        weighted_voting: true,
+        poll_option_names: [ "Agree", "Disagree" ],
+        closing_at: 5.days.from_now
+      },
+      actor: @user
+    )
+
+    # Non-admin poll author can list voters, but sees only their own weight.
+    sign_in @user
+    get :users, params: { poll_id: poll.id }
+    assert_response :success
+    weights = JSON.parse(response.body).dig("meta", "weights_by_user_id")
+    assert_equal "2.75", weights[@user.id.to_s]
+    assert_nil weights[@admin.id.to_s]
+
+    # Group/thread admin sees all voters' weights.
+    sign_in @admin
+    get :users, params: { poll_id: poll.id }
+    assert_response :success
+    admin_weights = JSON.parse(response.body).dig("meta", "weights_by_user_id")
+    assert_equal "2.75", admin_weights[@user.id.to_s]
+    assert_equal "9.5", admin_weights[@admin.id.to_s]
+  end
+
   private
 
   def create_detached_anonymous_poll
@@ -1067,7 +1126,7 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
         group_id: @group.id,
         anonymous: true,
         poll_option_names: ["Agree", "Disagree"],
-        closing_at: 5.days.from_now
+        opening_at: Time.current, closing_at: 5.days.from_now
       },
       actor: @admin
     )

@@ -45,7 +45,7 @@ class PollAudienceAbilityContractTest < ActiveSupport::TestCase
     anonymous = state == "closed_anonymous"
     poll = PollService.create(params: {
       title: "Audience contract", poll_type: "proposal", poll_option_names: %w[Agree Disagree],
-      closing_at: 3.days.from_now, topic_id: topic.id, notify_on_open: false, specified_voters_only: specified,
+      opening_at: Time.current, closing_at: 3.days.from_now, topic_id: topic.id, notify_on_open: false, specified_voters_only: specified,
       anonymous: anonymous, hide_results: (anonymous ? "until_closed" : "off")
     }, actor: creator)
     poll.update_columns(author_id: author.id) if creator != author

@@ -43,17 +43,17 @@ sections:
   example: 7cab9083deb72c59
   polls: 821dcd89b5460804
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   edit-poll-detailed-options: 2be9b78ff51be3ec
   soft-delete-poll: 740d74b8f48adfd8
@@ -119,17 +119,17 @@ generated:
   example: fb579bd1c46f77a1
   polls: 12d11631942fc57b
   create-poll: 3b5e2f7e1695298b
-  params-9: 13fa60fbbb9ab547
-  example-12: d44c6d89d66ba7ad
-  poll-many-options: ac15a21bc07d3429
-  poll-detailed-options: b11f3a86e23b4fe6
+  params-9: 41b85aca83793043
+  example-12: 4d71c69a79b5aeea
+  poll-many-options: 44bdcf3a45d9a485
+  poll-detailed-options: 104d1d84ba883ffa
   show-poll: fea58b2cb4109945
   example-13: b22dbadeaec85f3b
-  list-polls: 36248e1ee864acbd
+  list-polls: b7b4b326826a5234
   params-10: be39746eb2c7f94b
   example-14: aef6545105c33aa6
   edit-poll: 336220ced7b4f1d3
-  params-11: 64459eb53d8c5151
+  params-11: af37c14f3d903027
   example-15: dfa40dd362a59019
   edit-poll-detailed-options: 2dfaba8bbd5867ab
   soft-delete-poll: b2deabe9949df132
@@ -155,11 +155,11 @@ title: Användar-API
 title_source: c23fb6526b722360
 title_generated: a946ba5dca9f4a03
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 needs_review:
   params: use "tagg" instead of "tag" for "tag"
-source_revision: 3a3c2bb70baa89a79af7f7fdda4e36919affbcc2
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 ---
 
@@ -730,7 +730,8 @@ Skapa en omröstning som användaren vars API-nyckel används.
 | `poll_options_attributes` | Alternativ till `options`: en array av alternativobjekt med namn, betydelser, frågor, ikoner och sorteringsordning. Se [Skapa en omröstning med detaljerade alternativ](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Sträng, valfri. Gemensam fråga om anledningen till rösten, som används av omröstningstyper utan frågor per alternativ, till exempel `poll`, `score` och `ranked_choice` |
 | `stance_reason_required` | Sträng, standardvärde `optional`. Värden: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. De två sista gäller ikonerna `disagree` och `block`. Anonyma omröstningar inaktiverar anledningar till röster |
-| `closing_at` | ISO 8601-sträng eller null, standardvärde null. Exempel: `2026-09-01T12:00:00Z`. Om null är röstning inaktiverad och omröstningen betraktas som ett utkast |
+| `opening_at` | ISO 8601-sträng eller null, standardvärde null. Exempel: `2026-08-25T12:00:00Z`. Om null förblir röstningen stängd som ett utkast. Ange aktuell eller passerad tidpunkt (med en framtida `closing_at`) för att öppna direkt, eller en framtida tidpunkt för att schemalägga öppningen |
+| `closing_at` | ISO 8601-sträng eller null, standardvärde null. Exempel: `2026-09-01T12:00:00Z`. Måste ligga i framtiden för att röstningen ska öppnas |
 | `specified_voters_only` | Booleskt värde, valfritt, standardvärde false. Om true kan endast angivna personer rösta. Om false bjuds alla i gruppen in att rösta |
 | `hide_results` | Sträng, valfri, standardvärde `off`. Värden: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Booleskt värde, standardvärde false. Visa alternativen för väljarna i slumpmässig ordning |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Skapa ett omröstningsutkast med många alternativ
 
-Skicka alla alternativnamn i arrayen `options`. Om du utelämnar `closing_at` skapas en omröstning som är ett utkast med röstning inaktiverad; omröstningen döljs inte för personer som kan läsa dess tråd. Lägg till ett framtida datum och klockslag i `closing_at` när du är redo att öppna röstningen.
+Skicka alla alternativnamn i arrayen `options`. Om du utelämnar `opening_at` (eller `closing_at`) skapas ett oöppnat omröstningsutkast med röstning inaktiverad; omröstningen döljs inte för personer som kan läsa dess tråd. Ange `opening_at` och en framtida `closing_at` när du är redo att öppna röstningen.
 
 Lägg till alla dina alternativnamn i arrayen:
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Dessa exempel utelämnar `closing_at`, så röstningen förblir inaktiverad tills ett framtida slutdatum anges.
+Dessa exempel utelämnar `opening_at` och `closing_at`, så röstningen förblir inaktiverad tills de anges.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ Lista omröstningar i en grupp som är synliga för användaren vars API-nyckel 
 
 För att visa beslutsstatus tillsammans med diskussioner hämtar du diskussioner och omröstningar för samma grupp (med `status=all` för omröstningar) och matchar deras `topic_id`-värden. Hämta varje sida med `limit` och `offset`. En diskussion kan ha flera omröstningar, så välj vilken omröstning som ska avgöra den status du visar, till exempel den senast skapade omröstningen.
 
-Ett `closed_at` som inte är null identifierar en stängd omröstning, och ett `closing_at` som är null anger ett utkast. När en omröstning har en slutsats identifierar dess `current_outcome_id` en post i svarets `outcomes`-array; matcha postens `poll_id` med omröstningens `id`.
+Ett `closed_at` som inte är null identifierar en stängd omröstning, och ett `opened_at` som är null anger en oöppnad omröstning (schemalagd om `opening_at` är angivet, annars ett utkast). När en omröstning har en slutsats identifierar dess `current_outcome_id` en post i svarets `outcomes`-array; matcha postens `poll_id` med omröstningens `id`.
 
 För en enskild diskussion kan du också [läsa objekten i dess tråd](#read-thread) med `GET /api/user0/threads/:topic_id/items`. Detta returnerar trådens omröstningar och slutsatser tillsammans med dess övriga objekt. Hämta varje sida för att få med hela tråden.
 
@@ -939,9 +941,10 @@ Redigera en omröstning som användaren vars API-nyckel används. Samma behörig
 | `poll_options_attributes` | Alternativ till `options`. Uppdatera detaljerade alternativobjekt med `id`, lägg till objekt utan `id` eller ta bort ett alternativ med `id` och `_destroy: true`. Utelämnade alternativ förblir oförändrade |
 | `reason_prompt` | Uppdaterad gemensam fråga om anledning för omröstningstyper utan separata frågor för varje alternativ |
 | `stance_reason_required` | Uppdaterat krav på anledning; samma värden gäller som när du skapar en omröstning |
+| `opening_at` | ISO 8601-sträng eller null. Ange aktuell eller passerad tidpunkt (med minst en väljare och en framtida `closing_at`) för att öppna röstningen direkt, eller en framtida tidpunkt för att schemalägga öppningen |
 | `closing_at` | ISO 8601-sträng eller null |
-| `recipient_audience` | `group` eller null. Om värdet är `group` får hela gruppen en avisering |
-| `recipient_user_ids` | Array med ID:n för användare som ska aviseras eller bjudas in |
+| `recipient_audience` | `group` eller null. Om värdet är `group` får hela gruppen en notis |
+| `recipient_user_ids` | Array med ID:n för användare som ska få en notis eller bjudas in |
 | `recipient_emails` | Array med e-postadresser till personer som ska bjudas in att rösta |
 | `recipient_message` | Meddelande som ska ingå i inbjudan via e-post |
 

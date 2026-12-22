@@ -687,7 +687,7 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
       group_id: @group.id,
       specified_voters_only: true,
       poll_option_names: %w[agree disagree],
-      closing_at: 5.days.from_now
+      opening_at: Time.current, closing_at: 5.days.from_now
     }.merge(extra), actor: @admin)
   end
 
@@ -1184,7 +1184,7 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     PollService.close(poll: poll, actor: @admin)
     outcome = Outcome.new(poll: poll, author: @admin, statement: "Test outcome")
@@ -1205,7 +1205,7 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
       group_id: @group.id,
       anonymous: true,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     poll.anonymous_poll_voters.find_by!(voter: voter).update!(ballot_submitted: true)
     poll.update_counts!
@@ -1241,7 +1241,7 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     poll.stances.latest.find_by!(participant: voter).update!(choice: poll.poll_option_names.first, cast_at: Time.current)
     poll.update_counts!

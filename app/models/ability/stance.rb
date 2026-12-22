@@ -13,6 +13,7 @@ module Ability::Stance
     end
 
     can :set_weight, ::Stance do |stance|
+      !stance.poll.anonymous? &&
       stance.poll.weighted_voting? &&
       stance.poll.closed_at.nil? &&
       stance.poll.admins.exists?(user.id)

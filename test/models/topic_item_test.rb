@@ -70,7 +70,7 @@ class EventTest < ActiveSupport::TestCase
       poll_type: 'proposal',
       title: "TopicItem Poll",
       poll_option_names: %w[agree disagree abstain],
-      closing_at: 1.day.from_now,
+      opening_at: Time.current, closing_at: 1.day.from_now,
       topic: @discussion.topic,
       details: @user_mentioned_text,
       specified_voters_only: true
@@ -550,7 +550,7 @@ class EventTest < ActiveSupport::TestCase
 
   test "outcome_created notifies the author and mentioned" do
     meeting_poll = Poll.new(poll_type: 'meeting', title: "Meeting #{SecureRandom.hex(4)}",
-                            closing_at: 5.days.from_now, author: @admin,
+                            opening_at: Time.current, closing_at: 5.days.from_now, author: @admin,
                             topic: @discussion.topic,
                             poll_option_names: ["2026-02-15"], specified_voters_only: true)
     meeting_poll.save!

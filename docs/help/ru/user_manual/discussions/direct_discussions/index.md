@@ -1,15 +1,15 @@
 ---
 title: Личные ветки
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-21'
 sections:
-  introduction: d3b38c880c761208
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 1655bfaa42b75289
+  introduction: 270f6435ff410ca8
   contacting-someone-via-a-direct-discussion: 16106a62459013eb
 title_source: 565588ff02b16f9f
 title_generated: 45cb48ae0a2624f8
@@ -31,7 +31,7 @@ title_generated: 45cb48ae0a2624f8
 
 ![Форма личной ветки с Райаном Тейном в поле «Приглашать» и без выбора группы](direct-discussion-example.png)
 
-Чтобы создать отдельный личный опрос, откройте **Опросы** в разделе **Личные** и выберите **Новый личный опрос**. Личный опрос виден только тем людям, которых вы приглашаете. После его создания используйте [Управление голосующими](/en/user_manual/polls/manage_voters), чтобы пригласить людей или добавить адреса электронной почты.
+Чтобы создать отдельный личный опрос, откройте **Опросы** в разделе **Личные** и выберите **Новый личный опрос**. Личный опрос виден только тем людям, которых вы приглашаете. Добавьте людей или адреса электронной почты на шаге 2 (**Голосующие**) при создании опроса или откройте [Управление голосующими](/en/user_manual/polls/manage_voters) позже.
 
 ![Раздел «Личные» на боковой панели, показывающий личные ветки](direct-discussion-sidebar.png)
 

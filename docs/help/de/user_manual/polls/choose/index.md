@@ -1,48 +1,48 @@
 ---
-title: Wählen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Mehrfachauswahl
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 3570d7d235e7bfad
-  when-to-use-choose: 68cfcf5f85ef14c6
+  introduction: 289415c221723e45
+  when-to-use-choose: '09f04e9f7f9ff38e'
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
-  vote: 396dbdb92bce1473
-  read-the-results: 7460ec3cc864d30d
+  set-up-the-poll: cfe78e99eb7e0614
+  vote: 075e7e10014f6754
+  read-the-results: 392108f0ed0e6916
   share-an-outcome: 24ba9ecf805d20c8
 generated:
-  introduction: 4d2314110ad86b28
-  when-to-use-choose: c2603822f7797682
+  introduction: fc911c8b85e73289
+  when-to-use-choose: '069cb707ea6966cb'
   example-set-a-planning-meeting-agenda: 7c1f92dfa3c8d2ee
-  set-up-the-poll: f417f9e74c16b0d2
-  vote: 2a68fc972b79f4e6
-  read-the-results: 4a0d2d1a5fce5e2c
+  set-up-the-poll: b482c5d0a081ce23
+  vote: ee33ea10b44e5881
+  read-the-results: 1f8ee580059cf216
   share-an-outcome: 07a895cb46d18a3a
-title_source: c7f937836f5d82d5
-title_generated: eda09c087d4db24d
+title_source: 79fefc32357d38fa
+title_generated: 1d8a827eb8696360
 ---
 
 <!-- translation-section: introduction -->
 
-# Auswählen
+# Mehrfachauswahl
 
-Auswählen ist eine einfache Abstimmung, mit der du die beliebteste Option finden oder eine engere Auswahl treffen kannst. Teilnehmende wählen eine oder mehrere Optionen aus, je nachdem, welche Grenzen du festlegst. Diese Abstimmungsart ist auch als Mehrfachauswahl bekannt.
+Mehrfachauswahl ist eine einfache Abstimmung, mit der du die beliebteste Option finden oder eine engere Auswahl treffen kannst. Teilnehmende wählen eine oder mehrere Optionen aus, je nachdem, welche Grenzen du festlegst.
 
 <!-- translation-section: when-to-use-choose -->
 
-## Wann du Auswählen verwendest
+## Wann du Mehrfachauswahl verwendest
 
-Verwende Auswählen, wenn sich die Optionen klar voneinander unterscheiden und du zählen möchtest, wie viele Personen jede einzelne auswählen. Das eignet sich gut, um:
+Verwende Mehrfachauswahl, wenn sich die Optionen klar voneinander unterscheiden und du zählen möchtest, wie viele Personen jede einzelne auswählen. Das eignet sich gut, um:
 
 - einen Veranstaltungsort aus einer engeren Auswahl auszuwählen;
 - bis zu drei Themen für eine Tagesordnung auszuwählen;
 - zu entscheiden, welcher Entwurf in die nächste Runde kommen soll; oder
 - zu prüfen, welche Angebote Mitglieder nutzen möchten.
 
-Auswählen erfasst die Auswahl, aber nicht die Stärke oder Reihenfolge der Präferenzen. Verwende [Bewerten](/en/user_manual/polls/score/), um zu messen, wie stark die einzelnen Optionen unterstützt werden, [Verteilen](/en/user_manual/polls/allocate/), wenn das Budget begrenzt ist, oder [Ordnen](/en/user_manual/polls/rank/), wenn die Reihenfolge der Präferenzen wichtig ist.
+Mehrfachauswahl erfasst die Auswahl, aber nicht die Stärke oder Reihenfolge der Präferenzen. Verwende eine [Bewertungsabstimmung](/en/user_manual/polls/score/), um zu messen, wie stark die einzelnen Optionen unterstützt werden, eine [Punktabstimmung](/en/user_manual/polls/allocate/), wenn das Budget begrenzt ist, oder eine [Rangfolge](/en/user_manual/polls/rank/), wenn die Reihenfolge der Präferenzen wichtig ist.
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
@@ -56,13 +56,13 @@ Der All Hands Sailing Club muss entscheiden, welche Themen beim Ausschusstreffen
 
 Gib der Abstimmung eine konkrete Frage als Titel. Erkläre unter **Details**, was Teilnehmende berücksichtigen sollen und wie das Ergebnis verwendet wird. Füge jede Option hinzu und lege dann die **Mindestauswahl** und die **Maximale Auswahl** fest.
 
-![Das Formular für die Abstimmung „Auswählen“ mit Titel, Details, Optionen sowie Mindestauswahl und Maximaler Auswahl](form.png)
+![Das Formular für die Abstimmung „Mehrfachauswahl“ mit Titel, Details, Optionen sowie Mindestauswahl und Maximaler Auswahl](form.png)
 
 Setze beide Grenzen auf 1, wenn Teilnehmende genau eine Option auswählen müssen. Lege eine höhere maximale Auswahl fest, wenn du eine engere Auswahl treffen möchtest. Erlaube nicht so viele Auswahlmöglichkeiten, dass Teilnehmende fast jede Option auswählen können, denn dadurch wird das Ergebnis weniger aussagekräftig.
 
 Wähle das Stiftsymbol neben einer Option, um ihre Bedeutung oder eine weitere Erklärung hinzuzufügen. Das ist hilfreich, wenn ein kurzer Optionsname unterschiedlich verstanden werden könnte.
 
-Aktiviere unter **Weitere Einstellungen** die Einstellung **Optionen in zufälliger Reihenfolge anzeigen**, damit die erste Option keinen Vorteil erhält.
+Aktiviere im Abstimmungsformular **Optionen in zufälliger Reihenfolge anzeigen**, damit die erste Option keinen Vorteil erhält.
 
 <!-- translation-section: vote -->
 
@@ -70,7 +70,7 @@ Aktiviere unter **Weitere Einstellungen** die Einstellung **Optionen in zufälli
 
 Teilnehmende wählen ihre bevorzugten Optionen innerhalb der festgelegten Mindest- und Höchstgrenzen aus. In diesem Beispiel wählt die abstimmende Person **Winterregattakalender** und **Kriterien für das Jugendstipendium** aus und fügt eine Begründung für ihre Stimme hinzu, die erklärt, warum beide Themen im Ausschuss geklärt werden müssen.
 
-![Abstimmen in einer Abstimmung „Auswählen“ mit zwei ausgewählten Tagesordnungsthemen und einer eingegebenen Begründung für die Stimme](voting.png)
+![Abstimmen in einer Abstimmung „Mehrfachauswahl“ mit zwei ausgewählten Tagesordnungsthemen und einer eingegebenen Begründung für die Stimme](voting.png)
 
 Eine Begründung für die Stimme kann erklären, warum eine Option wichtig ist und welche Arbeiten Teilnehmende damit verbinden. Wenn Begründungen für die Entscheidung wichtig sind, lege vor dem Start der Abstimmung fest, dass eine Begründung für die Stimme erforderlich ist.
 
@@ -80,7 +80,7 @@ Eine Begründung für die Stimme kann erklären, warum eine Option wichtig ist u
 
 Das Ergebnis zeigt für jede Option ihren Anteil an allen ausgewählten Optionen, die Anzahl der Abstimmenden, die sie ausgewählt haben, und wer noch nicht abgestimmt hat. Da jede Person zwei Optionen auswählen konnte, zeigen die Prozentangaben den Anteil an der gesamten Auswahl und nicht den Anteil der Personen.
 
-![Ergebnis einer Abstimmung „Auswählen“ mit dem Anteil an der Auswahl und der Anzahl der Abstimmenden für jedes Tagesordnungsthema](results.png)
+![Ergebnis einer Abstimmung „Mehrfachauswahl“ mit dem Anteil an der Auswahl und der Anzahl der Abstimmenden für jedes Tagesordnungsthema](results.png)
 
 In diesem Beispiel wurde **Winterregattakalender** viermal ausgewählt, **Kriterien für das Jugendstipendium** dreimal, **Reparatur der Slipanlagen-Winde** zweimal und **Dienstplan für das Freitags-Grillfest** einmal. Das Ergebnis spricht dafür, dem Winterregattakalender und den Kriterien für das Jugendstipendium die meiste Zeit auf der Tagesordnung einzuräumen.
 

@@ -1,14 +1,14 @@
 ---
-title: בחירות STV
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: בחירות
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -21,9 +21,9 @@ sections:
   exporting-ballots: 582555dd13633bf0
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
-  introduction: 1cb9a4b4de19eca1
-  when-to-use-stv: 5000690c14eb9cf2
-  creating-an-stv-election: 8124269c6d2191cb
+  introduction: a682559ca6c16011
+  when-to-use-stv: 7fca9400b12f0e1f
+  creating-an-stv-election: e855446290cfa5ca
   number-of-seats: d79cb800c98b2ff2
   counting-method: 1c927bededd90ef9
   quota-type: 03cb07310f6db880
@@ -35,40 +35,38 @@ generated:
   round-by-round-details: 58af502ff7c6ed32
   exporting-ballots: f662fc67fe578fe5
   share-an-outcome: e3198809771e2c86
-title_source: cd3e1a4cdc2456a6
-title_generated: 205a2c4b5a77b85a
-needs_review:
-  when-to-use-stv: use "בחירה" instead of "לבחור" for "Choose"
+title_source: 4e5c805d417e4c1e
+title_generated: c9eb9edec35f0772
 ---
 
 <!-- translation-section: introduction -->
 
-# בחירות STV
+# בחירות
 
-**הצבעה בקול יחיד הניתן להעברה (STV)** היא שיטת הצבעה מדורגת לבחירת נבחר אחד או יותר מתוך רשימת מועמדים. בבחירות עם כמה נבחרים, השיטה מספקת ייצוג יחסי ומבטיחה שהמועמדים שנבחרו ישקפו את מגוון הדעות בקרב המצביעים. בבחירות עם נבחר אחד, השיטה פועלת כהצבעה בסיבובי הכרעה מיידיים.
+סקר **בחירות** של Loomio משתמש ב**הצבעה בקול יחיד הניתן להעברה (STV)**, שיטת הצבעה מדורגת לבחירת נבחר אחד או יותר מתוך רשימת מועמדים. בבחירות עם כמה נבחרים, השיטה מספקת ייצוג יחסי ומבטיחה שהמועמדים שנבחרו ישקפו את מגוון הדעות בקרב המצביעים. בבחירות עם נבחר אחד, השיטה פועלת כהצבעה בסיבובי הכרעה מיידיים.
 
 <!-- translation-section: when-to-use-stv -->
 
-## מתי להשתמש ב־STV
+## מתי להשתמש בבחירות
 
-ניתן להשתמש בבחירות STV כאשר יש צורך:
+ניתן להשתמש בבחירות כאשר יש צורך:
 
-- לבחור **ועדה, דירקטוריון או רשימת נציגים** מתוך רשימת מועמדים
+- לקיים בחירה של **ועדה, דירקטוריון או רשימת נציגים** מתוך רשימת מועמדים
 - להבטיח **ייצוג יחסי**, שבו קבוצות מיעוט יכולות לזכות במושבים ביחס לתמיכה בהן
 - לאפשר בחירה ב**זוכה יחיד** באמצעות הצבעה בשיטת הכרעה מיידית, שבה הקולות של האפשרות שקיבלה את מספר הקולות הנמוך ביותר מועברים להעדפות הבאות של המצביעים, עד שאפשרות אחת זוכה ברוב
 
 >[!NOTE]
->STV **אינו** זהה ל[סקר דירוג](/en/user_manual/polls/rank) של Loomio. בסקר דירוג מחברים את הנקודות של כל האפשרויות כדי ליצור סדר העדפות כולל. STV משתמש בסיבובי הדחה ובהעברת קולות, ומתאים הן לבחירות עם זוכה יחיד והן לבחירות עם כמה זוכים.
+>STV **אינו** זהה ל[סקר בחירה מדורגת](/en/user_manual/polls/rank) של Loomio. בסקר בחירה מדורגת מחברים את הנקודות של כל האפשרויות כדי ליצור סדר העדפות כולל. STV משתמש בסיבובי הדחה ובהעברת קולות, ומתאים הן לבחירות עם זוכה יחיד והן לבחירות עם כמה זוכים.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## יצירת בחירות STV
+## יצירת בחירות
 
-בעת פתיחת סקר, יש לבחור **בחירות STV** כסוג הסקר, ולאחר מכן להוסיף את המועמדים כאפשרויות הסקר. ניתן להתאים את הסקר באמצעות הגדרת **מספר המושבים**, **שיטת הספירה** ו**סוג המכסה**.
+בעת פתיחת סקר, יש לבחור **בחירות** כסוג הסקר, ולאחר מכן להוסיף את המועמדים כאפשרויות הסקר. ניתן להתאים את הבחירות באמצעות הגדרת **מספר המושבים**, **שיטת הספירה** ו**סוג המכסה**.
 
 בדוגמה זו, מועדון השיט All Hands בוחר שלושה חברי ועדה לתקופת כהונה של שנתיים. הטופס מסביר את התפקיד, מציג חמישה מועמדים ומשתמש ב־Scottish STV עם מכסת Droop.
 
-![טופס בחירות STV המציג שלושה מושבים, Scottish STV, מכסת Droop וחמישה מועמדים](form.png)
+![טופס הבחירות המציג שלושה מושבים, Scottish STV, מכסת Droop וחמישה מועמדים](form.png)
 
 <!-- translation-section: number-of-seats -->
 

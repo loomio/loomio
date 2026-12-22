@@ -1,15 +1,15 @@
 ---
 title: Suorat ketjut
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-21'
 sections:
-  introduction: d3b38c880c761208
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 5613acdd0d466ad6
+  introduction: fde94eb0e86bdab7
   contacting-someone-via-a-direct-discussion: e07b6d30f701b0e7
 title_source: 565588ff02b16f9f
 title_generated: a149b3c3ecd5e83c
@@ -31,7 +31,7 @@ Suorissa ketjuissa voit käyttää samoja kommentteja, kyselyjä ja muotoilutyö
 
 ![Suoran ketjun lomake, jossa Kutsu-kentässä on Ryan Tane eikä ryhmänvalitsinta ole](direct-discussion-example.png)
 
-Aloita itsenäinen suora kysely avaamalla **Kyselyt** kohdassa **Suorat** ja valitsemalla **Uusi suora kysely**. Suora kysely näkyy vain kutsumillesi ihmisille. Kun olet luonut kyselyn, kutsu ihmisiä tai sähköpostiosoitteita [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters) -toiminnolla.
+Aloita itsenäinen suora kysely avaamalla **Kyselyt** kohdassa **Suorat** ja valitsemalla **Uusi suora kysely**. Suora kysely näkyy vain kutsumillesi ihmisille. Lisää ihmisiä tai sähköpostiosoitteita vaiheessa 2 (**Äänestäjät**) kyselyä luodessasi tai avaa [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters) myöhemmin.
 
 ![Sivupalkin Suorat-näkymä, joka näyttää suorat ketjut](direct-discussion-sidebar.png)
 

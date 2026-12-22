@@ -108,7 +108,7 @@ class Api::V1::TopicsControllerTest < ActionController::TestCase
   test "markdown is available before the reader votes" do
     poll = PollService.create(
       params: {topic_id: @topic.id, title: "Hidden until vote", poll_type: "proposal",
-               poll_option_names: ["Agree", "Disagree"], closing_at: 3.days.from_now, hide_results: "until_vote"},
+               poll_option_names: ["Agree", "Disagree"], opening_at: Time.current, closing_at: 3.days.from_now, hide_results: "until_vote"},
       actor: @admin
     )
     sign_in @user
@@ -127,7 +127,7 @@ class Api::V1::TopicsControllerTest < ActionController::TestCase
   test "markdown is available while results are hidden until the poll closes" do
     PollService.create(
       params: {topic_id: @topic.id, title: "Hidden until closed", poll_type: "proposal",
-               poll_option_names: ["Agree", "Disagree"], closing_at: 3.days.from_now, hide_results: "until_closed"},
+               poll_option_names: ["Agree", "Disagree"], opening_at: Time.current, closing_at: 3.days.from_now, hide_results: "until_closed"},
       actor: @admin
     )
     sign_in @user
@@ -262,7 +262,7 @@ class Api::V1::TopicsControllerTest < ActionController::TestCase
     poll = PollService.create(params: {
       title: "Soon discarded",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id,
       poll_option_names: %w[agree disagree abstain]
     }, actor: @admin)
@@ -312,7 +312,7 @@ class Api::V1::TopicsControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @group.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["Agree", "Disagree"]
     }, actor: @admin)
     sign_in @admin
@@ -615,7 +615,7 @@ class Api::V1::TopicsControllerTest < ActionController::TestCase
       topic_id: @topic.id,
       anonymous: true,
       poll_option_names: %w[agree disagree],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: @admin)
 
     get :history, params: { id: @topic.id }
@@ -630,7 +630,7 @@ class Api::V1::TopicsControllerTest < ActionController::TestCase
       topic.group.add_admin!(actor) if fixture == :public_discussion_topic
       poll = PollService.create(params: {
         title: "Discarded secret vote", poll_type: "proposal", topic_id: topic.id,
-        anonymous: true, poll_option_names: %w[agree disagree], closing_at: 1.day.from_now
+        anonymous: true, poll_option_names: %w[agree disagree], opening_at: Time.current, closing_at: 1.day.from_now
       }, actor: actor)
       PollService.discard(poll: poll, actor: actor)
       assert poll.reload.discarded?

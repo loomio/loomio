@@ -1,21 +1,21 @@
 ---
 title: Anoniem stemmen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -25,15 +25,15 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: abf0e5bc4894efeb
-  how-anonymous-voting-protects-voters: 30cd5b9363cec01b
+  how-anonymous-voting-protects-voters: e177449046bc70fb
   while-voting-is-open: bd10e0784a4142cd
   votes-cannot-be-changed: 103c65b001448bca
   why-anonymous-votes-do-not-have-reasons: 06aaae08f7750ba3
-  results-and-exports: f9d8880aec3794da
-  participation-verification: d0f809a02a8d4655
+  results-and-exports: 553372a73a850924
+  participation-verification: da549f38db7742c8
   reminders: 34717b18d320ebb6
   what-coordinators-and-administrators-can-see: fcf15decc17ad31f
-  limits-of-anonymous-voting: 6cb2569de703f312
+  limits-of-anonymous-voting: 624a4ea495217dbb
   questions: 81dbe0d658bb53fe
   can-a-coordinator-see-how-i-voted: 66fb8e7327d4f7fa
   can-i-see-my-vote-after-submitting-it: c453d2642b9142a7
@@ -70,7 +70,7 @@ Er is geen gedeelde identificatiecode die deze gegevens met elkaar verbindt. Ing
 
 Deze scheiding vindt plaats wanneer de stem wordt opgeslagen en berust niet op alleen het verbergen van namen in de interface.
 
-![De instelling Anoniem stemmen onder Meer instellingen bij het aanmaken van een peiling](anonymous_setting.png)
+![De instelling Anoniem stemmen bij het aanmaken van een peiling](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,6 +116,8 @@ Nadat de peiling is gesloten, berekent Loomio het resultaat uit de losgekoppelde
 
 Loomio publiceert geen identificatiecodes van stemmen, volgorde van indiening of tijdstippen van indiening. Peilingexports bevatten alleen samengevoegde resultaten in plaats van een rij voor elke stem. De enige uitzondering is een gesloten STV-verkiezing, die voor een hertelling in BLT-formaat kan worden geëxporteerd. Een BLT-export bevat de rangschikkingen van kandidaten (gegroepeerd wanneer meerdere stembiljetten overeenkomen), zonder de identiteit van kiezers of metadata van stembiljetten.
 
+Wanneer [gewogen stemmen](/en/user_manual/polls/weighted_voting) ook is ingeschakeld voor een anonieme peiling, kun je kiezers toevoegen, individuele stemgewichten aanpassen of kiezers verwijderen in **Kiezers beheren** voordat het stemmen begint. Zodra het stemmen begint, worden de stemgewichten permanent vergrendeld en wordt elke inzending direct opgeteld bij de gewogen totalen voor elke optie in plaats van opgeslagen als een individueel stembiljet. Nadat de peiling is gesloten, toont het resultaat alleen gewogen totalen, zonder het aantal kiezers per optie.
+
 Een anonieme peiling kan na het sluiten niet worden heropend.
 
 <!-- translation-section: participation-verification -->
@@ -128,11 +130,11 @@ Selecteer **Bekijk stemmen** om de lijst te zien. Deze toont altijd wie mocht st
 
 ![De deelnamelijst Bekijk stemmen bij een gesloten anonieme peiling met stemgerechtigde kiezers zonder hun keuzes te onthullen](anonymous_view_votes.png)
 
-Groepsleden en de kiezers van de peiling zien ook wanneer elke persoon lid werd van de groep en wie die persoon heeft uitgenodigd. Groepsadmins zien ook e-mailadressen om mensen met dezelfde naam te kunnen onderscheiden.
+Groepsleden en de kiezers van de peiling zien ook wanneer elke persoon lid werd van de groep en wie die persoon heeft uitgenodigd. Groepsadmins zien ook e-mailadressen om mensen met dezelfde naam te kunnen onderscheiden. Bij gewogen anonieme peilingen zien admins het gewicht van elke kiezer en ziet elke kiezer het eigen gewicht.
 
 Omdat iedereen die het resultaat kan zien ook kan zien wie heeft gestemd, kan een eenzijdig resultaat onthullen hoe mensen hebben gestemd. Als bijvoorbeeld elke stem Eens is, was iedereen die heeft gestemd het eens.
 
-Admins kunnen stemgerechtigde kiezers toevoegen zolang stemmen mogelijk is, ook nadat anderen hebben gestemd. Bestaande kiezers kunnen niet uit een anonieme peiling worden verwijderd.
+Admins kunnen stemgerechtigde kiezers toevoegen voordat of terwijl stemmen mogelijk is, ook nadat anderen hebben gestemd. Kiezers kunnen alleen uit een anonieme peiling worden verwijderd voordat het stemmen begint.
 
 <!-- translation-section: reminders -->
 
@@ -167,7 +169,7 @@ Via de applicatie kunnen zij niet zien:
 
 Anoniem stemmen voorkomt dat Loomio-gebruikers een stem aan een kiezer kunnen koppelen. Het biedt geen cryptografische bescherming tegen een serveroperator die de database, back-ups, serverlogs, het procesgeheugen, netwerkverkeer of aangepaste code kan inspecteren.
 
-Het resultaat zelf kan ook aanwijzingen geven. Een kleine groep, een unanieme stemuitslag, een unieke combinatie van keuzes of reacties die buiten de peiling worden gedeeld, kunnen het gemakkelijker maken om iemands stem af te leiden.
+Het resultaat zelf kan ook aanwijzingen geven. Een kleine groep, een unanieme stemuitslag, een unieke combinatie van keuzes, afwijkende of grote stemgewichten of reacties die buiten de peiling worden gedeeld, kunnen het gemakkelijker maken om iemands stem af te leiden.
 
 Houd rekening met de grootte van de groep en de gevoeligheid van het besluit voordat je vertrouwt op anoniem stemmen op applicatieniveau.
 

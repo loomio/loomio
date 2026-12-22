@@ -222,7 +222,7 @@ class User0PollRequestsTest < ActionDispatch::IntegrationTest
     assert_equal @attributes[:options], poll.poll_option_names
     options = response.parsed_body.fetch('poll_options').select { |option| option.fetch('poll_id') == poll.id }
     assert_equal @attributes[:options], options.sort_by { |option| option.fetch('priority') }.pluck('name')
-    assert poll.wip?
+    assert poll.draft?
     assert_not poll.active?
     assert_nil poll.opened_at
     assert @actor.can?(:show, poll)

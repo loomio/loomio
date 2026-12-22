@@ -228,6 +228,7 @@ module Dev::NintiesMoviesHelper
         poll_type: 'proposal',
         poll_option_names: %w[agree abstain disagree block],
         title: "Let's go to the moon!",
+        opening_at: Time.current,
         closing_at: 10.days.from_now,
         group_id: create_discussion.group_id,
         topic_id: create_discussion.topic_id
@@ -370,6 +371,7 @@ module Dev::NintiesMoviesHelper
         poll_option_names: %w[agree abstain disagree block],
         group_id: create_group.id,
         topic_id: create_discussion.topic_id,
+        opening_at: Time.current,
         closing_at: 24.hours.from_now,
         notify_on_closing_soon: 'voters',
         specified_voters_only: true
@@ -393,6 +395,7 @@ module Dev::NintiesMoviesHelper
         poll_option_names: %w[agree abstain disagree block],
         group_id: create_group.id,
         topic_id: create_discussion.topic_id,
+        opening_at: Time.current,
         closing_at: 3.days.from_now
       },
       actor: jennifer
@@ -412,6 +415,7 @@ module Dev::NintiesMoviesHelper
         poll_type: 'proposal',
         title: "Stance poll",
         poll_option_names: %w[agree abstain disagree block],
+        opening_at: Time.current,
         closing_at: 4.days.from_now,
         group_id: create_group.id,
         topic_id: create_discussion.topic_id

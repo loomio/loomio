@@ -209,14 +209,14 @@ tr:
     proposal: öneri
     count: katılım
     check: nabız yoklaması
-    poll: anket
     dot_vote: nokta oylaması
     meeting: zaman anketi
     ranked_choice: sıralı tercih
-    score: puanlama anketi
     question: soru turu
-    stv: STV seçimi
     event: etkinlik
+    poll: çoktan seçmeli
+    stv: seçim
+    score: puanlama anketi
   common:
     value: "%{value}"
     admin_menu: Yönetici menüsü
@@ -1121,6 +1121,8 @@ tr:
       poll_announced:
         title: Oy vermeye davet edin
         helptext: Oy vermeye kimi davet etmek istersiniz?
+      added_without_notification: "%{count} kişi bildirim gönderilmeden eklenecek."
+      added_without_notification_singular: 1 kişi bildirim gönderilmeden eklenecek.
     members_list:
       title: İle paylaştı
       last_notified: Bildirildi
@@ -2077,14 +2079,14 @@ tr:
     check_title: Nabız yoklaması
     poll_title: Anket
     meeting: Toplantı
-    score_title: Puan anketi
     dot_vote_title: Nokta oylaması
     meeting_title: Zaman anketi
     ranked_choice_title: Sıralı tercih
     gradients_of_agreement_title: Anlaşmanın gradyanları
     majority_title: Çoğunluk
-    stv_title: STV Seçimi
     event_title: Etkinlik
+    score_title: Puanlama anketi
+    stv_title: Seçim
   poll_option_form:
     edit_option: Düzenleme seçeneği
     option_name: Seçenek adı
@@ -2093,9 +2095,7 @@ tr:
     icon: Simge
     meaning: Anlam
     please_select_an_icon: Lütfen bir simge seçin
-    meaning_hint: Bu seçeneği seçmenin ne anlama geldiğini açıklayan bir veya iki cümle. İsteğe bağlı
     prompt: Neden istemi
-    prompt_hint: Seçmenleri gerekçelerini paylaşmaya veya konumlarını yeniden düşünmeye sevk edecek bir soru. İsteğe bağlı
     thumb_up: Baş parmak yukarı
     thumb_down: Başparmak aşağı
     thumb_sideways: Başparmak yanlara doğru
@@ -2133,10 +2133,6 @@ tr:
     less_than: Daha az
     must_be_less_than_100: "%100'den az olmalıdır"
     must_be_greater_than_0: "%0'dan büyük olmalıdır"
-    exclude_from_votes_cast: Verilen oylardan hariç tut
-    exclude_from_votes_cast_hint: Yeter sayıya dahil edilir, ancak 'verilen oyların yüzdesi' hesabından hariç tutulur
-    exclude_from_vote_weight_cast_hint: Yeter sayıya dahil edilir, ancak 'verilen oy ağırlığının yüzdesi' hesabından hariç tutulur
-    excluded_from_votes_cast: Verilen oylardan hariç tutuldu
     requirement_excluding: "%{requirement} (%{excluded} hariç)"
     name_gt_eligible_vote_weight: "%{name}, uygun oy ağırlığının %{percent}%'inden fazlasını almalıdır"
     name_lt_eligible_vote_weight: "%{name}, uygun oy ağırlığının %{percent}%'inden azını almalıdır"
@@ -2150,6 +2146,11 @@ tr:
     name_gt_voter_percent: "%{name}, uygun seçmenlerin %{percent}%'inden fazlasını almalıdır"
     name_lt_score_percent: "%{name}, verilen oyların %{percent}%'inden azını almalıdır"
     name_lt_voter_percent: "%{name}, uygun seçmenlerin %{percent}%'inden azını almalıdır"
+    meaning_hint: Bu seçeneği seçmenin ne anlama geldiğini açıklayan isteğe bağlı bir iki cümle
+    prompt_hint: Seçmenlere oylarını açıklarken gösterilen isteğe bağlı yönlendirme
+    exclude_from_votes_cast: Yalnızca yeter sayıya dahil et
+    exclude_from_votes_cast_hint: Diğer seçeneklerin yüzdelerini düşürmez
+    excluded_from_votes_cast: Yalnızca yeter sayıya dahil edilir
   poll_common:
     write_your_response: Yanıtınızı yazın
     rank_at_least_one_candidate: En az bir adayı sıralayın
@@ -2400,6 +2401,7 @@ tr:
     anonymous_voting_participant_notice: Oylama anonimdir. Oy verdikten sonra oyunuzu gözden geçiremez veya değiştiremezsiniz. Sonuçlar, oylama sona erene kadar açıklanmaz.
     votes_have_different_weights: Bu ankette oyların ağırlıkları farklıdır, bu nedenle bazı oylar diğerlerinden daha fazla önem taşır.
     no_voters_yet: Bu %{poll_type} için henüz seçmen eklenmedi.
+    voting_not_open_yet: Oylama henüz açılmadı
   poll_common_collapsed:
     by_who: "%{name}"
   poll_common_calendar_invite:
@@ -2562,7 +2564,6 @@ tr:
   poll_meeting_time_field:
     add_time_slot: Zaman aralığı ekle
     new_time_slot: Yeni zaman dilimi
-    closing_hour: Kapanış saati
   poll_proposal_vote_form:
     default_reason_placeholder: Lütfen gerekçenizi açıklayın
     abstain_reason_placeholder: İnsanlara bu karardan neden vazgeçtiğinizi bildirin
@@ -3036,21 +3037,22 @@ tr:
       question_hint: Teklifinizle ilgili soru ve yorumlarınızı davet edin
       show_thumbs: Başparmak oylaması
       show_thumbs_hint: Seçmenler başparmak yukarı, aşağı, yan veya el yukarıyı seçiyor
-      choose: Seçmek
       simple_poll: Basit anket
       choose_hint: Seçmenler en iyi seçeneği (veya seçenekleri) seçer
-      score: Puanla
       score_hint: Seçmenler her seçeneğe bir puan atar
-      allocate: Tahsis etmek
       allocate_hint: Seçmenler, seçenekler arasında puan bütçesi ayırırlar
       ranked_choice: Sıralı tercih
       ranked_choice_hint: Seçmenler seçenekleri en çok tercih edilenden en az tercih edilene doğru sıralarlar
       time_poll: Zaman anketi
       time_poll_hint: Seçmenler toplantıya ne zaman hazır olduklarını belirtirler
-      rank: Sırala
       time: Zaman
-      stv: STV Seçimi
-      stv_hint: Tek Devredilebilir Oy Sistemi kullanarak orantılı olarak birden fazla kazanan seçin.
+      choose: Çoktan seçmeli
+      rank: Sıralı tercih
+      score: Puanlama anketi
+      allocate: Nokta oylaması
+      stv: Seçim
+      stv_hint: Devredilebilir Tek Oy (STV) ile bir veya daha fazla kazanan seçin
+      event_rsvp: Etkinlik katılımı
     process: İşlem
     process_name: Şablon başlığı
     process_name_hint: Bu şablona ne ad veriyorsunuz? Örneğin; Rol tavsiyesi, Sıcaklık kontrolü, Tutanak onayı.
@@ -3079,8 +3081,6 @@ tr:
     stance_reason_disabled: Engelli
     stance_reason_is_required: Lütfen oyunuzu kullanırken bir neden belirtin
     limit_reason_length: Nedeni en fazla 500 karakterle sınırlayın
-    save_poll: Anketi kaydet
-    start_poll_type: "%{poll_type} başlat"
     share_poll_type: "%{poll_type} paylaş"
     update: Güncelleme
     add_voters: Seçmen ekle
@@ -3088,7 +3088,6 @@ tr:
     no_notifications_warning: Seçmenlere bildirim yapılmayacak. Çok sayıda anket düzenliyorsanız ve daha sonra herkesi bilgilendirmeyi planlıyorsanız bu özellik kullanışlıdır.
     count_voters_added: "%{count} seçmen eklendi"
     poll_type_created: "%{poll_type} oluşturuldu"
-    poll_type_started: "%{poll_type} başlatıldı"
     poll_type_updated: "%{poll_type} güncellendi"
     reason_prompt: Sebep istemi
     each_option_has_own_reason_prompt: Her seçeneğin kendine ait bir gerekçesi vardır. Bir seçeneği düzenleyerek gerekçesini görüntüleyebilir veya değiştirebilirsiniz.
@@ -3105,10 +3104,6 @@ tr:
     hide_results_description: Eğer insanların başkalarının nasıl oy kullandığını görmeden oy kullanmasını istiyorsanız sonuçları gizleyebilirsiniz.
     process_helptext: Bu anketi çalıştırmak için kullanılan işlemi adlandırın ve açıklayın.
     reminder_helptext: Son tarihten 24 saat önce "Yakında Kapanıyor" bildirimi gönderin. Bu, katılımı artırabilir ve insanların pozisyonlarını yeniden değerlendirmeleri için bir fırsat yaratabilir.
-    voting_duration: Süre
-    voting_duration_hint: Oy verme işlemi ne zaman başlıyor ve ne zaman sona eriyor?
-    more_settings: Daha fazla ayar
-    create_poll_type: "%{poll_type} oluşturun"
     notify_voters_when_voting_opens: Oy verme işleminin ne zaman başlayacağını seçmenlere bildirin.
     voters_notified_when_opens: Oy verme işleminin ne zaman başlayacağı seçmenlere bildirilecektir.
     who_may_vote: Bu %{poll_type} için kimler oy kullanabilir?
@@ -3143,7 +3138,6 @@ tr:
     set_all_vote_weights_the_same: Tüm oy ağırlıklarını aynı olarak ayarlayın
     member_vote_weights_hint: Mevcut bir gruba üye olmayan seçmenlerin oy ağırlığı 1'dir
     weighted_voting: Ağırlıklı oylama
-    weighted_voting_is_not_available_with_anonymous_voting: Ağırlıklı oylama anonim oylamada kullanılamaz
     use_weighted_voting: Ağırlıklı oylama kullanın
     weighted_voting_off_warning: Ağırlıklı oylamayı kapatmak, her oy ağırlığını 1'e ayarlar. Bu anket için değiştirdiğiniz tüm oy ağırlıkları kaybolacaktır.
     weighted_voting_on_group: Ağırlıklı oylamayı etkinleştirmek, her üyenin varsayılan oy ağırlığını kopyalar. Diğer seçmenler 1 oy ağırlığı alır.
@@ -3162,6 +3156,31 @@ tr:
     new_group_members_receive_votes: Yeni grup üyeleri otomatik olarak oy hakkı alır
     new_thread_members_receive_votes: Yeni ileti dizisi üyeleri otomatik olarak oy hakkı alır
     no_delegates_in_group_hint: Bu şablon varsayılan olarak delegeleri seçer, ancak bu grupta henüz delege olarak işaretlenmiş üye yok.
+    anonymous_weighted_voting_note: Anonim oylamada sonuçlar yalnızca ağırlıklı toplamları gösterir ve oylama açıldığında oy ağırlıkları kilitlenir. Farklı veya büyük ağırlıklar bazı kişilerin nasıl oy verdiğini yine de belli edebilir.
+    wizard_steps_label: Anket kurulum adımları
+    wizard_step_details: Ayrıntılar
+    wizard_step_voters: Seçmenler
+    wizard_step_open_and_close: Açılış ve kapanış
+    next_voters: 'İleri: Seçmenler'
+    next_open_and_close: 'İleri: Açılış ve kapanış'
+    open_and_close: Açılış ve kapanış
+    change_closing_time: Kapanış zamanını değiştir
+    when_does_voting_open: Oylama ne zaman açılır?
+    when_does_voting_close: Oylama ne zaman kapanır?
+    voting_opened_at: Oylama %{time} açıldı
+    open_voting: Oylamayı aç
+    open_voting_now: Oylamayı şimdi aç
+    schedule_opening_time: Açılış zamanını planla
+    schedule_voting: Oylamayı planla
+    save_as_draft_open_later: Taslak olarak kaydet (sonra aç)
+    save_draft: Taslağı kaydet
+    poll_saved_as_draft: Taslak olarak kaydedildi
+    save_as_draft_hint: Anket kimseye bildirim gönderilmeden açılmamış olarak kaydedilir. Hazır olduğunuzda ayrıntıları düzenleyebilir, oy ağırlıklarını ayarlayabilir ve oylamayı açabilirsiniz.
+    custom_weights_draft_hint: Oylama açılmadan önce özel oy ağırlıkları belirlemek için sonraki adımda Taslak olarak kaydet seçeneğini seçin.
+    direct_poll_self_voter_hint: Otomatik olarak seçmen olarak ekleneceksiniz. Davet etmek istediğiniz diğer kişileri ad veya e-posta ile ekleyin.
+    add_voters_before_opening: Oylamayı açmadan önce en az bir seçmen ekleyin
+    voting_opened: Oylama açıldı
+    voting_scheduled: Oylama planlandı
   poll_receipts_page:
     participation_status_requires_min_votes: Bu, kimlerin oy kullanma hakkına sahip olduğunu gösterir. Her kişinin oy kullanıp kullanmadığı yalnızca en az %{count} kişi oy verdiğinde gösterilir.
     see_votes_if_quorum_reached: Oylama sona ermiş ve yeter sayı sağlanmışsa, kimin oy kullandığını göreceksiniz.
@@ -3269,11 +3288,8 @@ tr:
     oauth_cancelled: Giriş işlemi iptal edildi.
     switching_accounts: Hesap değiştiriliyor. Lütfen yeni hesap bilgilerinizle giriş yapın.
   poll_common_opening_at_field:
-    voting_opens_immediately: Oylama hemen başlıyor
     opening_date: Açılış tarihi
     opening_hour: Açılış saati
-    scheduled_hint: Anket, açılış saatine kadar görülebilir ancak oy verilemez olacaktır.
-    draft_hint: Bu anket taslak olarak kaydedilecektir. Oylamaya başlamaya hazır olduğunuzda bir açılış tarihi belirleyin veya "Oylama hemen açılıyor" seçeneğini işaretleyin.
   strand_members_list:
     notify_members_or_invite_guests_info: Grup üyelerine isimleriyle bildirim gönderin veya üye olmayanları e-posta adresleriyle davet edin. Davet edilen misafirler bu tartışmaya katılabilir ancak diğer grup tartışmalarına erişemezler.
     notify_members_info: Bu konu hakkında bilgilendirmek istediğiniz grup üyelerinin adlarını girin.

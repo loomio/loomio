@@ -159,7 +159,7 @@ class Api::V1::BookmarksControllerTest < ActionController::TestCase
       group_id: groups(:group).id,
       hide_results: 'off',
       poll_option_names: %w[Agree Disagree],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: users(:admin))
     poll.stances.latest.find_by!(participant_id: voter.id)
   end

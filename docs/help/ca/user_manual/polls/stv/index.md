@@ -1,8 +1,8 @@
 ---
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -15,9 +15,9 @@ sections:
   share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
-  introduction: de4c1b6af1b144b0
-  when-to-use-stv: e2ae2c8442ba1971
-  creating-an-stv-election: e2df02e9fd79baee
+  introduction: 78e157a9cab21ed1
+  when-to-use-stv: a4a4a5e23cb6f8fd
+  creating-an-stv-election: d5619e9f11251c4b
   number-of-seats: fdaed98cc97b7f22
   counting-method: c891621ddd3d43d7
   quota-type: 6494175326eabeb8
@@ -29,44 +29,44 @@ generated:
   round-by-round-details: 1a465361d5a60119
   share-an-outcome: ae5f79b2d6e436f3
   exporting-ballots: 64b3aacda342929b
-title: Eleccions STV
-title_source: cd3e1a4cdc2456a6
-title_generated: c3c73d201cd8036a
+title: Elecció
+title_source: 4e5c805d417e4c1e
+title_generated: 1d747a690f6a2d8d
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
 <!-- translation-section: introduction -->
 
-# Eleccions STV
+# Elecció
 
-El **vot únic transferible (STV)** és un mètode de votació preferencial per elegir una o més persones entre diverses candidatures. En eleccions amb diverses places, ofereix representació proporcional i garanteix que les persones elegides reflecteixin la diversitat d'opinions dels votants. Amb una sola plaça, funciona com una votació de segona volta instantània.
+L'enquesta **Elecció** de Loomio fa servir el **vot únic transferible (STV)**, un mètode de votació preferencial per elegir una o més persones entre diverses candidatures. En eleccions amb diverses places, ofereix representació proporcional i garanteix que les persones elegides reflecteixin la diversitat d'opinions dels votants. Amb una sola plaça, funciona com una votació de segona volta instantània.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Quan cal fer servir STV
+## Quan cal fer servir Elecció
 
-Fes servir unes eleccions STV quan necessitis:
+Fes servir una Elecció quan necessitis:
 
 - Elegir un **comitè, una junta o un conjunt de delegats** entre diverses persones proposades
 - Garantir la **representació proporcional**, perquè els sectors minoritaris puguin obtenir places proporcionals al suport que tenen
 - Triar **una sola persona guanyadora** amb una votació de segona volta instantània, en què els vots de l'opció amb menys suport es transfereixen a les preferències següents dels votants fins que una opció assoleix la majoria
 
 >[!NOTE]
->STV **no** és el mateix que l'[enquesta Ordena](/en/user_manual/polls/rank) de Loomio. Ordena suma els punts de totes les opcions per obtenir un ordre de preferència global. STV fa servir rondes d'eliminació i transferències de vots, i serveix tant per a eleccions amb una sola plaça com amb diverses places.
+>STV **no** és el mateix que l'[enquesta de vot preferencial](/en/user_manual/polls/rank) de Loomio. El vot preferencial suma els punts de totes les opcions per obtenir un ordre de preferència global. STV fa servir rondes d'eliminació i transferències de vots, i serveix tant per a eleccions amb una sola plaça com amb diverses places.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## Crear unes eleccions STV
+## Crear una Elecció
 
-Quan iniciïs una enquesta, tria **Eleccions STV** com a tipus d'enquesta i afegeix les candidatures com a opcions de l'enquesta. Pots personalitzar l'enquesta definint el **nombre de places**, el **mètode de recompte** i el **tipus de quota**.
+Quan iniciïs una enquesta, tria **Elecció** com a tipus d'enquesta i afegeix les candidatures com a opcions de l'enquesta. Pots personalitzar l'elecció definint el **nombre de places**, el **mètode de recompte** i el **tipus de quota**.
 
 En aquest exemple, All Hands Sailing Club elegeix tres membres del comitè per a mandats de dos anys. El formulari explica la funció, enumera cinc candidatures i fa servir STV escocès amb la quota Droop.
 
-![El formulari d'Eleccions STV que mostra tres places, STV escocès, la quota Droop i cinc candidatures](form.png)
+![El formulari d'Elecció que mostra tres places, STV escocès, la quota Droop i cinc candidatures](form.png)
 
 <!-- translation-section: number-of-seats -->
 

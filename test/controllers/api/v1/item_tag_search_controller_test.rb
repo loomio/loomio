@@ -57,7 +57,7 @@ class Api::V1::ItemTagSearchControllerTest < ActionController::TestCase
 
   test 'poll comments and their tags stay searchable while results are hidden' do
     poll = PollService.create(params: {topic_id: @topic.id, poll_type: 'proposal', title: 'Budget poll',
-      poll_option_names: ['Agree'], hide_results: 'until_closed', closing_at: 2.days.from_now}, actor: users(:admin))
+      poll_option_names: ['Agree'], hide_results: 'until_closed', opening_at: Time.current, closing_at: 2.days.from_now}, actor: users(:admin))
     comment = CommentService.create(comment: Comment.new(parent: poll, body: 'Public insurance'), actor: @author)
     TopicItemService.update_tags(topic_item: comment.created_topic_item, tags: ['Insurance'], actor: @author)
     SearchService.reindex_by_comment_id(comment.id)
@@ -71,7 +71,7 @@ class Api::V1::ItemTagSearchControllerTest < ActionController::TestCase
 
   test 'standalone poll comments include a usable poll route' do
     poll = PollService.create(params: {group_id: @topic.group_id, poll_type: 'proposal', title: 'Standalone budget',
-      poll_option_names: ['Agree'], closing_at: 2.days.from_now}, actor: @author)
+      poll_option_names: ['Agree'], opening_at: Time.current, closing_at: 2.days.from_now}, actor: @author)
     comment = CommentService.create(comment: Comment.new(parent: poll, body: 'Standalone insurance'), actor: @author)
     TopicItemService.update_tags(topic_item: comment.created_topic_item, tags: ['Standalone'], actor: @author)
     perform_enqueued_jobs(only: [ReindexSearchDocumentWorker, ReindexPollWorker])

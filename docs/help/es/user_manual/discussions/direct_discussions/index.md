@@ -1,15 +1,15 @@
 ---
 title: Hilos directos
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-21'
 sections:
-  introduction: d3b38c880c761208
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: dc12cbdf2c85b5ef
+  introduction: 751976d3092e5856
   contacting-someone-via-a-direct-discussion: d6ea2823e2a742ce
 title_source: 565588ff02b16f9f
 title_generated: '078efde44f38a9c8'
@@ -31,7 +31,7 @@ Los hilos directos admiten los mismos comentarios, encuestas y herramientas de f
 
 ![Un formulario de hilo directo con Ryan Tane en el campo Invitar y sin selector de grupo](direct-discussion-example.png)
 
-Para iniciar una encuesta directa independiente, abre **Sondeos** dentro de **Directos** y selecciona **Nueva encuesta directa**. Una encuesta directa solo es visible para las personas que invites. Después de crearla, usa [Gestionar a los votantes](/en/user_manual/polls/manage_voters) para invitar a personas o direcciones de correo electrónico.
+Para iniciar una encuesta directa independiente, abre **Sondeos** dentro de **Directos** y selecciona **Nueva encuesta directa**. Una encuesta directa solo es visible para las personas que invites. Añade personas o direcciones de correo electrónico en el paso 2 (**Votantes**) al crear la encuesta, o abre [Gestionar a los votantes](/en/user_manual/polls/manage_voters) después.
 
 ![Directos en la barra lateral mostrando hilos directos](direct-discussion-sidebar.png)
 

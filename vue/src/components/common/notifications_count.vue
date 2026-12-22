@@ -6,7 +6,8 @@ export default {
   props: {
     model: Object,
     excludeMembers: Boolean,
-    includeActor: Boolean
+    includeActor: Boolean,
+    withoutNotification: Boolean
   },
 
   data() {
@@ -60,8 +61,8 @@ p.common-notifications-count.text-medium-emphasis.text-body-small.mb-0(v-if="cou
       span(v-if="count > 1" v-t="{path: 'announcement.form.multiple_notifications', args: {notified: count}}")
     template(v-else)
       span(v-if="count == 0" v-t="'announcement.form.added_none'")
-      span(v-if="count == 1" v-t="'announcement.form.added_singular'")
-      span(v-if="count > 1" v-t="{path: 'announcement.form.added', args: {count: count}}")
+      span(v-if="count == 1" v-t="withoutNotification ? 'announcement.form.added_without_notification_singular' : 'announcement.form.added_singular'")
+      span(v-if="count > 1" v-t="{path: withoutNotification ? 'announcement.form.added_without_notification' : 'announcement.form.added', args: {count: count}}")
     space
     span(v-if="model.recipientAudience && !model.anonymous" v-t="'announcement.form.click_group_to_see_individuals'")
 </template>

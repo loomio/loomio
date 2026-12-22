@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: d3b38c880c761208
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 7ee0ec59678ebc5e
+  introduction: 9f4e34ffb365bf29
   contacting-someone-via-a-direct-discussion: f509aa62e103f6cc
 title: Přímá vlákna
 title_source: 565588ff02b16f9f
 title_generated: 1a6dd68ee9e3d8e9
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Přímá vlákna podporují stejné komentáře, ankety a nástroje pro formáto
 
 ![Formulář pro přímé vlákno s Ryanem Tanem v poli Pozvat a bez výběru skupiny](direct-discussion-example.png)
 
-Chceš-li založit samostatnou přímou anketu, otevři **Ankety** v sekci **Přímá vlákna** a vyber **Nová přímá anketa**. Přímou anketu vidí jen lidé, které pozveš. Po jejím vytvoření použij [Správu hlasujících](/en/user_manual/polls/manage_voters) a pozvi lidi nebo přidej e-mailové adresy.
+Chceš-li založit samostatnou přímou anketu, otevři **Ankety** v sekci **Přímá vlákna** a vyber **Nová přímá anketa**. Přímou anketu vidí jen lidé, které pozveš. Přidej lidi nebo e-mailové adresy ve 2. kroku (**Hlasující**) při vytváření ankety, nebo potom otevři [Správu hlasujících](/en/user_manual/polls/manage_voters).
 
 ![Přímá vlákna v postranním panelu zobrazující přímá vlákna](direct-discussion-sidebar.png)
 

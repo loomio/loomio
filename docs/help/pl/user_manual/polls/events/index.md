@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 2f997826d3c6a579
+  introduction: 25919c1019dcea96
   schedule: 50585d24a6d6795d
   attendance: b1685970b56eab0f
   changes: ae0f8a2e4a95d81d
-title: Wydarzenia
-title_source: 8d14f6e72de8f18a
-title_generated: 9487c532741b1880
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Potwierdzenie obecności
+title_source: f9d5e50989eec0cc
+title_generated: 3136b0cfc76a2867
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Wydarzenia
 
-Użyj **Wydarzenia**, aby zaplanować wydarzenie i potwierdzić, kto przyjdzie. Wydarzenia obejmują pełną integrację z kalendarzem: zaproszone osoby otrzymują standardowe zaproszenia kalendarzowe (`.ics`) i mogą je zaakceptować, oznaczyć jako wstępne lub odrzucić bezpośrednio w swojej aplikacji kalendarza – albo odpowiedzieć w Loomio, wybierając **Będę**, **Może** lub **Nieobecni**.
+Użyj opcji **Potwierdzenie obecności**, aby zaplanować wydarzenie i potwierdzić, kto przyjdzie. Wydarzenia obejmują pełną integrację z kalendarzem: zaproszone osoby otrzymują standardowe zaproszenia kalendarzowe (`.ics`) i mogą je zaakceptować, oznaczyć jako wstępne lub odrzucić bezpośrednio w swojej aplikacji kalendarza – albo odpowiedzieć w Loomio, wybierając **Będę**, **Może** lub **Nieobecni**.
 
-Wybierz **Wydarzenie** podczas rozpoczynania ankiety, wybierz **Utwórz wydarzenie** w [kalendarzu grupy lub panelu](/en/user_manual/groups/calendar) albo wybierz **Utwórz wydarzenie** w [konkluzji wyboru terminu](/en/user_manual/polls/meeting_polls#share-an-outcome). Wybór terminu pozwala znaleźć najlepszą porę, a Wydarzenie służy do potwierdzenia obecności w wybranym terminie.
+Wybierz **Potwierdzenie obecności** podczas rozpoczynania ankiety, wybierz **Utwórz wydarzenie** w [kalendarzu grupy lub panelu](/en/user_manual/groups/calendar) albo wybierz **Utwórz wydarzenie** w [konkluzji wyboru terminu](/en/user_manual/polls/meeting_polls#share-an-outcome). Wybór terminu pozwala znaleźć najlepszą porę, a Wydarzenie służy do potwierdzenia obecności w wybranym terminie.
 
 <!-- translation-section: schedule -->
 

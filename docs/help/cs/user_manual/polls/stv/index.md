@@ -1,8 +1,8 @@
 ---
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -15,9 +15,9 @@ sections:
   share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
-  introduction: fccd5d60d02ca853
-  when-to-use-stv: 5dbe4ac4276ff9c7
-  creating-an-stv-election: 6d2b7956eb6bfdcc
+  introduction: 41f994c4157fb1ea
+  when-to-use-stv: 4e8ec1c91b236723
+  creating-an-stv-election: fbaa0a4d67d85c18
   number-of-seats: 17d446713197e944
   counting-method: 8ba4f6f891cffa11
   quota-type: 5dc8661df2af3e49
@@ -29,44 +29,44 @@ generated:
   round-by-round-details: b779afe6df64284d
   share-an-outcome: '019b8953f28fece9'
   exporting-ballots: 1191fd0d360f5b4a
-title: Volby STV
-title_source: cd3e1a4cdc2456a6
-title_generated: 7cffd944f4d875de
+title: Volby
+title_source: 4e5c805d417e4c1e
+title_generated: 4d48abc01660cd8c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
 <!-- translation-section: introduction -->
 
-# Volby STV
+# Volby
 
-**Systém jednoho přenosného hlasu (STV)** je metoda hlasování se seřazením kandidátů podle preferencí, která slouží k volbě jednoho nebo více vítězů z řady kandidátů. Ve volbách s více vítězi zajišťuje poměrné zastoupení, takže zvolení kandidáti odrážejí různé názory mezi hlasujícími. Při volbě jednoho vítěze funguje jako alternativní hlasování.
+Anketa **Volby** v Loomiu používá **systém jednoho přenosného hlasu (STV)**, metodu hlasování se seřazením kandidátů podle preferencí, která slouží k volbě jednoho nebo více vítězů z řady kandidátů. Ve volbách s více vítězi zajišťuje poměrné zastoupení, takže zvolení kandidáti odrážejí různé názory mezi hlasujícími. Při volbě jednoho vítěze funguje jako alternativní hlasování.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Kdy použít STV
+## Kdy použít Volby
 
-Volby STV použij, když potřebuješ:
+Volby použij, když potřebuješ:
 
 - Zvolit **výbor, správní radu nebo delegáty** z navržených kandidátů
 - Zajistit **poměrné zastoupení**, při kterém mohou menšinové názorové proudy získat počet míst odpovídající jejich podpoře
 - Vybrat **jednoho vítěze** pomocí alternativního hlasování, při kterém se hlasy pro možnost s nejmenším počtem hlasů přenášejí na další preferované možnosti hlasujících, dokud jedna možnost nezíská většinu
 
 >[!NOTE]
->STV **není** totéž jako [anketa Seřazení](/en/user_manual/polls/rank) v Loomiu. Seřazení sčítá body za všechny volby a vytváří celkové pořadí preferencí. STV používá vyřazovací kola a přenosy hlasů a funguje pro volby s jedním i více vítězi.
+>STV **není** totéž jako [anketa seřazení možností](/en/user_manual/polls/rank) v Loomiu. Seřazení možností sčítá body za všechny volby a vytváří celkové pořadí preferencí. STV používá vyřazovací kola a přenosy hlasů a funguje pro volby s jedním i více vítězi.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## Vytvoření voleb STV
+## Vytvoření voleb
 
-Při zakládání ankety vyber jako typ ankety **Volby STV** a poté přidej kandidáty jako možnosti ankety. Anketu si můžeš přizpůsobit nastavením **počtu míst**, **metody sčítání** a **typu kvóty**.
+Při zakládání ankety vyber jako typ ankety **Volby** a poté přidej kandidáty jako možnosti ankety. Volby si můžeš přizpůsobit nastavením **počtu míst**, **metody sčítání** a **typu kvóty**.
 
 V tomto příkladu volí klub All Hands Sailing Club tři členy výboru na dvouleté funkční období. Formulář vysvětluje náplň role, uvádí pět kandidátů a používá skotskou metodu STV s Droopovou kvótou.
 
-![Formulář pro volby STV zobrazující tři místa, skotskou metodu STV, Droopovu kvótu a pět kandidátů](form.png)
+![Formulář pro volby zobrazující tři místa, skotskou metodu STV, Droopovu kvótu a pět kandidátů](form.png)
 
 <!-- translation-section: number-of-seats -->
 

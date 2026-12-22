@@ -25,7 +25,7 @@ class TopicServiceTest < ActiveSupport::TestCase
       title: "Test Poll",
       poll_type: "proposal",
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       group_id: @group.id,
       topic_id: @topic.id
     }, actor: @user)
@@ -86,7 +86,7 @@ class TopicServiceTest < ActiveSupport::TestCase
       title: "Standalone Poll",
       poll_type: "proposal",
       poll_option_names: ["Agree", "Disagree"],
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       group_id: @group.id
     }, actor: @user)
     created_topic_item = poll.created_topic_item
@@ -265,7 +265,7 @@ class TopicServiceTest < ActiveSupport::TestCase
       topic_id: @topic.id,
       anonymous: true,
       poll_option_names: %w[Agree Disagree],
-      closing_at: 1.day.from_now
+      opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: users(:admin))
     group_id = @topic.group_id
     reader_attributes = @topic.topic_readers.order(:id).pluck(:id, :guest, :admin, :revoked_at)

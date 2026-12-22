@@ -7,6 +7,7 @@ const mocks = vi.hoisted(() => ({
   post: vi.fn(),
   patch: vi.fn(),
   fetchById: vi.fn(),
+  postMember: vi.fn(),
   findTemplate: vi.fn(),
   success: vi.fn(),
   fromServer: vi.fn(),
@@ -18,7 +19,7 @@ vi.mock('@/shared/services/records', () => ({
   default: {
     fetch: mocks.fetch,
     remote: {post: mocks.post, patch: mocks.patch},
-    polls: {remote: {fetchById: mocks.fetchById}},
+    polls: {remote: {fetchById: mocks.fetchById, postMember: mocks.postMember}},
     pollTemplates: {findOrFetchByKeyOrId: mocks.findTemplate},
     users: {findById: () => null},
     stances: {build: attrs => attrs}
@@ -41,6 +42,7 @@ import PollCommonActionPanel from '@/components/poll/common/action_panel.vue';
 function buildPoll(overrides = {}) {
   return reactive({
     id: 42,
+    key: 'poll-key-42',
     groupId: 8,
     authorId: 1,
     weightedVoting: false,
@@ -64,6 +66,8 @@ function buildPoll(overrides = {}) {
     pollTemplateKeyOrId() { return this.pollTemplateId || this.pollTemplateKey; },
     translatedPollType: () => 'proposal',
     isScheduled() { return Boolean(this.openingAt && !this.openedAt); },
+    isDraft() { return !this.openedAt && !this.openingAt && !this.closedAt; },
+    isUnopened() { return !this.openedAt && !this.closedAt; },
     isVotable() { return Boolean(this.openedAt && !this.closedAt); },
     isClosed() { return Boolean(this.closedAt); },
     myStance: () => null,
@@ -94,13 +98,17 @@ function mountMembers(poll) {
       stubs: {
         'v-card': {template: '<div class="poll-members-form"><slot /></div>'},
         'v-alert': {template: '<div><slot /></div>'},
-        'v-btn': {template: '<button @click="$emit(\'click\')"><slot /></button>'},
+        'v-btn': {props: ['disabled'], template: '<button :disabled="disabled" @click="$emit(\'click\')"><slot /></button>'},
         'v-checkbox': true,
         'v-textarea': true,
         'v-list': true,
         'v-dialog': true,
+        'v-divider': true,
+        'v-radio': true,
+        'v-radio-group': true,
         'v-spacer': true,
         'v-pagination': true,
+        'poll-common-wizard-steps': true,
         'help-btn': true,
         'dismiss-modal-button': true,
         RecipientsAutocomplete: StubRecipients
@@ -114,6 +122,7 @@ describe('PollMembers voter audience prefill and controls', () => {
     vi.useFakeTimers();
     vi.clearAllMocks();
     mocks.fetchById.mockResolvedValue({});
+    mocks.postMember.mockResolvedValue({});
     mocks.post.mockResolvedValue({stances: [{id: 101}]});
     mocks.patch.mockResolvedValue({});
     mocks.findTemplate.mockResolvedValue({voterAudience: 'group'});
@@ -211,19 +220,20 @@ describe('PollMembers voter audience prefill and controls', () => {
     expect(poll.recipientAudience).toBeNull();
   });
 
-  it('lets scheduled polls toggle notify_on_open instead of immediate notifications', async () => {
-    const poll = buildPoll({openedAt: null, openingAt: '2026-12-25T00:00:00Z', notifyOnOpen: false});
+  it('adds voters silently on unopened polls without immediate notifications or wizard footer', async () => {
+    const poll = buildPoll({openedAt: null, openingAt: '2026-12-25T00:00:00Z'});
     const wrapper = mountMembers(poll);
     vi.advanceTimersByTime(300);
     await flushPromises();
 
-    expect(wrapper.find('.poll-members-form__notify-on-open').exists()).toBe(true);
+    expect(poll.notifyRecipients).toBe(false);
+    expect(wrapper.find('.poll-members-form__notify-invitees').exists()).toBe(false);
+    expect(wrapper.find('.poll-members-form__wizard-footer').exists()).toBe(false);
     await wrapper.find('.poll-members-form__submit').trigger('click');
     await flushPromises();
 
     expect(mocks.post).toHaveBeenCalledWith('announcements', expect.objectContaining({
-      notify_recipients: false,
-      notify_on_open: false
+      notify_recipients: false
     }));
   });
 
@@ -245,5 +255,34 @@ describe('PollMembers voter audience prefill and controls', () => {
       component: 'PollMembers',
       props: {poll}
     }));
+  });
+
+  it('shows Add voters when a draft has 0 voters and Open voting when it has voters', () => {
+    const emptyDraft = buildPoll({openedAt: null, openingAt: null, voteCountEligible: 0});
+    const emptyWrapper = shallowMount(PollCommonActionPanel, {
+      props: {poll: emptyDraft},
+      global: {
+        mocks: {$route: {query: {}, params: {}}, $t: key => key},
+        directives: {t: () => {}},
+        stubs: {'v-alert': {template: '<div><slot /></div>'}}
+      }
+    });
+
+    expect(emptyWrapper.find('.poll-common-action-panel__draft').exists()).toBe(true);
+    expect(emptyWrapper.find('.poll-common-action-panel__add-voters').exists()).toBe(true);
+    expect(emptyWrapper.find('.poll-common-action-panel__open-voting').exists()).toBe(false);
+
+    const readyDraft = buildPoll({openedAt: null, openingAt: null, voteCountEligible: 3});
+    const readyWrapper = shallowMount(PollCommonActionPanel, {
+      props: {poll: readyDraft},
+      global: {
+        mocks: {$route: {query: {}, params: {}}, $t: key => key},
+        directives: {t: () => {}},
+        stubs: {'v-alert': {template: '<div><slot /></div>'}}
+      }
+    });
+
+    expect(readyWrapper.find('.poll-common-action-panel__add-voters').exists()).toBe(false);
+    expect(readyWrapper.find('.poll-common-action-panel__open-voting').exists()).toBe(true);
   });
 });

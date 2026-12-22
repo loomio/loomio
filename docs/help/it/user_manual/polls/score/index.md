@@ -1,41 +1,41 @@
 ---
-title: Punteggio
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Sondaggio di valutazione
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: a6fceb06074fed6b
-  when-to-use-score: 94b3aaff78ce3e0b
+  introduction: 13748e4822df1d62
+  when-to-use-score: f0d6dda6ceb09ed6
   example-score-possible-trial-locations: dc3fa4f3351f4271
-  set-up-the-poll: 48fbde0c7e360d3a
+  set-up-the-poll: 8dfde581821f3231
   vote: 179e9be5efa408f6
-  read-the-results: 721add3b407bd9e5
+  read-the-results: 5bbf253697a6ddc4
   share-an-outcome: df1aecbb04301f91
-title_source: 38e5a46cbc5ad328
-title_generated: 0b984d58dec985e1
+title_source: 450f616716c0c7a5
+title_generated: 9afe1ff17a7b40c1
 ---
 
 <!-- translation-section: introduction -->
 
-# Punteggio
+# Sondaggio di valutazione
 
-Punteggio misura come i partecipanti valutano ogni opzione su una scala numerica condivisa. A differenza di Scelta, chiede alle persone di rispondere a ogni opzione, mostrando sia cosa preferiscono sia quanto lo preferiscono.
+Un sondaggio di valutazione misura come i partecipanti valutano ogni opzione con un punteggio su una scala numerica condivisa. A differenza della Scelta multipla, chiede alle persone di rispondere a ogni opzione, mostrando sia cosa preferiscono sia quanto lo preferiscono.
 
 <!-- translation-section: when-to-use-score -->
 
-## Quando usare Punteggio
+## Quando usare un sondaggio di valutazione
 
-Usa Punteggio quando ogni opzione può essere valutata indipendentemente rispetto alla stessa domanda. È adatto per:
+Usa un sondaggio di valutazione quando ogni opzione può essere valutata indipendentemente rispetto alla stessa domanda. È adatto per:
 
 - valutare quanto è pronta ogni parte di un progetto;
 - valutare l'importanza di diversi principi;
@@ -43,7 +43,7 @@ Usa Punteggio quando ogni opzione può essere valutata indipendentemente rispett
 - valutare domande di finanziamento secondo un criterio comune; oppure
 - confrontare l'idoneità di diverse proposte.
 
-Definisci cosa significano gli estremi inferiore e superiore della scala, in modo che tutti interpretino i numeri allo stesso modo. Usa [Scelta](/en/user_manual/polls/choose/) quando ti servono solo selezioni, oppure [Ripartizione](/en/user_manual/polls/allocate/) quando i partecipanti devono fare compromessi entro un budget limitato.
+Definisci cosa significano gli estremi inferiore e superiore della scala, in modo che tutti interpretino i numeri allo stesso modo. Usa [Scelta multipla](/en/user_manual/polls/choose/) quando ti servono solo selezioni, oppure [Voto a punti](/en/user_manual/polls/allocate/) quando i partecipanti devono fare compromessi entro un budget limitato.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Club sta scegliendo la sede ospitante per la Spring Inter-Club
 
 Formula una domanda che si applichi allo stesso modo a ogni opzione. Aggiungi gli elementi da valutare, imposta il **Punteggio minimo** e il **Punteggio massimo** e spiega gli estremi della scala nei dettagli. Puoi aggiungere un significato all'opzione per chiarire cosa comprende ogni elemento.
 
-![Il modulo del sondaggio Punteggio che mostra quattro sedi e l'intervallo di punteggio minimo e massimo](form.png)
+![Il modulo del sondaggio di valutazione che mostra quattro sedi e l'intervallo di punteggio minimo e massimo](form.png)
 
 Scegli una scala che i partecipanti possano applicare in modo coerente. Una scala da 0 a 5 è rapida da usare; una scala da 0 a 10 permette distinzioni più precise. Usa la scala più breve adatta alla tua domanda: un intervallo più ampio non dà sempre risultati migliori.
 
@@ -83,7 +83,7 @@ Per ogni opzione, i risultati mostrano:
 - **Significare**: il punteggio medio; e
 - **Elettori**: quante persone hanno assegnato un punteggio all'opzione.
 
-![Risultati del sondaggio Punteggio che mostrano i punti totali, il punteggio medio e il numero di elettori per ogni sede](results.png)
+![Risultati del sondaggio di valutazione che mostrano i punti totali, il punteggio medio e il numero di elettori per ogni sede](results.png)
 
 In questo esempio, **Sheltered Inner Bay** ha la media più alta, pari a 8,5, seguita da **Outer Harbour Course** con 7,5 ed **East Point Marina** con 7, mentre **South Cove Beach** ha la media più bassa, pari a 5,25.
 

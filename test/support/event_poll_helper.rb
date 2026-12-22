@@ -7,7 +7,7 @@ module EventPollHelper
       title: 'Community gathering', details: '<p>Private meeting details</p>', details_format: 'html',
       poll_type: 'event', poll_template_key: 'event', topic_id: topic&.id,
       event_starts_at: start, event_ends_at: start + 1.hour, event_location: 'Town hall', time_zone: 'Pacific/Auckland',
-      closing_at: start, notify_on_open: false,
+      opening_at: Time.current, closing_at: start, notify_on_open: false,
       poll_options_attributes: [
         {name: 'Going', icon: 'agree', priority: 0},
         {name: 'Maybe', icon: 'abstain', priority: 1},

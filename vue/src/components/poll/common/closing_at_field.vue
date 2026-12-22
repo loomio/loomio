@@ -40,7 +40,20 @@ export default {
     twelvehour() { return timeFormat() !== 'HH:mm'; },
 
     closingAtHint() {
-      return format(this.poll.closingAt, timeFormat());
+      const parts = [];
+      const validDate = isValid(this.poll.closingAt) ? this.poll.closingAt : null;
+      if (this.twelvehour && validDate) {
+        parts.push(format(validDate, timeFormat()));
+      }
+      try {
+        const tz = new Intl.DateTimeFormat(this.$i18n?.locale || undefined, { timeZoneName: 'short' })
+          .formatToParts(validDate || new Date())
+          .find(p => p.type === 'timeZoneName')?.value;
+        if (tz) { parts.push(tz); }
+      } catch (_error) {
+        // Ignore unsupported Intl locale/timezone environments.
+      }
+      return parts.join(' · ') || null;
     },
 
     label() {
@@ -61,9 +74,11 @@ export default {
 
 <template lang="pug">
 .poll-common-closing-at-field
-  .poll-common-closing-at-field__inputs.d-flex
-    v-date-input.mr-2(
+  .poll-common-closing-at-field__inputs(style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px")
+    v-date-input(
       v-model='closingDate'
+      :prepend-icon="null"
+      prepend-inner-icon="$calendar"
       input-format="yyyy-mm-dd"
       :label="$t('poll_common_closing_at_field.closing_date')"
       :hint="$t('common.closing_in', { time: label })"
@@ -75,10 +90,10 @@ export default {
     v-select.poll-common-closing-at-field__timepicker(
       :prepend-inner-icon="mdiClockOutline"
       v-model='closingHour'
-      :label="$t('poll_meeting_time_field.closing_hour')"
+      :label="$t('poll_common_closing_at_field.closing_hour')"
       :items="times"
-      :hint="twelvehour ? closingAtHint : null"
-      :persistent-hint="twelvehour"
+      :hint="closingAtHint"
+      :persistent-hint="Boolean(closingAtHint)"
     )
 
 </template>

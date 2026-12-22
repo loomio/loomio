@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: 636ef6d4a8c3243e
-  example-scenario: 4d7f0deadb9e92ec
+  introduction: 0dc1d52da1b95d96
+  example-scenario: d39905e92c2fb1c4
 generated:
-  introduction: 98513d9d4c25a280
-  example-scenario: 1c91485a1d4672c3
+  introduction: b5c2910b1a1f64dc
+  example-scenario: 9db4a407401b76cd
 title: Kvórum
 title_source: 18ed8b6c5ab90343
 title_generated: 956f750153bd9930
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -23,7 +23,7 @@ Kvórum je minimální procento oprávněných hlasujících, kteří se musí z
 
 Při [váženém hlasování](/en/user_manual/polls/weighted_voting) se kvórum počítá podle vah hlasů. Například Mateo má váhu hlasu `2`, Ryan `1` a Jo `1`. Pokud hlasuje pouze Mateo, účast odpovídá polovině celkové váhy hlasů oprávněných hlasujících. Pokud hlasuje i Ryan, účast dosáhne 75 procent, čímž je splněno kvórum 60 procent.
 
-Při vytváření ankety otevři **Další nastavení**, v sekci **Kvórum** vyber **Alespoň** nebo **Více než** a zadej požadované procento. Možnost **Alespoň** použij, když ke splnění kvóra stačí dosáhnout přesně zadaného procenta (například 60 procent a více), a **Více než**, když účast musí být vyšší než zadané procento (například více než 50 procent pro nadpoloviční většinu). Pokud kvórum není potřeba, nech pole prázdné.
+Při vytváření ankety vyber v sekci **Kvórum** možnost **Alespoň** nebo **Více než** a zadej požadované procento. Možnost **Alespoň** použij, když ke splnění kvóra stačí dosáhnout přesně zadaného procenta (například 60 procent a více), a **Více než**, když účast musí být vyšší než zadané procento (například více než 50 procent pro nadpoloviční většinu). Pokud kvórum není potřeba, nech pole prázdné.
 
 ![Nastavení kvóra s požadovanou účastí 60 procent](./quorum-section.png)
 
@@ -37,7 +37,7 @@ Pokud se anketa uzavře bez dosažení kvóra, Loomio zobrazí, že kvórum neby
 
 Jachtařský klub All Hands hlasuje o 2 800 $ z klubové rezervy na regaty pro regionální pobřežní mistrovství.
 
-Mateo vybere **Zahájit hlasování**, zvolí šablonu návrhu, vyplní název, podrobnosti, možnosti a délku hlasování, v sekci **Další nastavení** u položky **Kvórum** zadá **60** s možností **Alespoň**, zahájí hlasování o návrhu a v sekci **Spravovat hlasující** pozve pět členů výboru odpovědných za financování regat.
+Mateo vybere **Zahájit hlasování**, zvolí šablonu návrhu, vyplní název, podrobnosti a možnosti, v sekci **Kvórum** zadá **60** s možností **Alespoň**, v sekci **Hlasující** vybere pět členů výboru odpovědných za financování regat a v sekci **Otevření a uzavření** nastaví dobu hlasování.
 
 Mateo a Ryan souhlasí. Graf se aktualizuje, ale dva z pěti oprávněných hlasujících představují účast pouze 40 procent, takže kvóra zatím nebylo dosaženo.
 

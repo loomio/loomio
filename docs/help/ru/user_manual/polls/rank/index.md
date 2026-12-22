@@ -1,28 +1,28 @@
 ---
-title: Классифицировать
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Ранжирование
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: a40b6ac3bb8a8b08
-  when-to-use-rank: e53619c73a74e4a4
+  when-to-use-rank: dcb5185f1888b67b
   example-rank-bottle-designs: 640b848d9958fb3d
   set-up-the-poll: 562dd5cba35d9b9d
   vote: 3f95c3b6d6b683f2
-  read-the-results: 85240c5cfbb87200
+  read-the-results: 656593d67423edb1
   share-an-outcome: 1af674eef9d8382f
-title_source: a4130d7d2c3a137f
-title_generated: a77e1e2c0c089aa3
+title_source: 256dc1a57370350e
+title_generated: 7b59eb859d6f9023
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ title_generated: a77e1e2c0c089aa3
 - выбора запасных вариантов наряду с основным; или
 - сокращения длинного списка до упорядоченного короткого списка.
 
-Ранжирование упорядочивает варианты по баллам, а не обеспечивает пропорциональное представительство. Чтобы выбрать нескольких людей с представительством разных групп голосующих, используйте [выборы STV](/en/user_manual/polls/stv/).
+Ранжирование упорядочивает варианты по баллам, а не обеспечивает пропорциональное представительство. Чтобы избрать одного или нескольких человек с помощью системы единого передаваемого голоса (STV), используйте [выборы](/en/user_manual/polls/stv/).
 
 <!-- translation-section: example-rank-bottle-designs -->
 
@@ -81,9 +81,9 @@ title_generated: a77e1e2c0c089aa3
 - **% баллов**: его доля от всех баллов ранжирования;
 - **Точки**: общее количество баллов из всех бюллетеней;
 - **Иметь в виду**: среднее количество баллов на одного голосующего; и
-- **Избиратели**: сколько людей включили его в ранжирование.
+- **Голосующие**: сколько людей включили его в ранжирование.
 
-![Результаты опроса «Ранжирование» с порядком ранжирования, процентом баллов, общим количеством баллов, средним значением и числом голосующих](results.png)
+![Результаты опроса «Ранжирование» с позициями, процентом баллов, общим количеством баллов, средним значением и числом голосующих](results.png)
 
 В этом примере **RS Feva** занимает первое место, за ним следуют **Optimist** и **ILCA / Laser**. Клуб может сначала рассмотреть класс, занявший первое место, а остальные сохранить в порядке предпочтения как запасные варианты.
 

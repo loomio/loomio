@@ -1,16 +1,16 @@
 ---
 title: Päätösvaltaisuus
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-22'
 sections:
-  introduction: 636ef6d4a8c3243e
-  example-scenario: 4d7f0deadb9e92ec
+  introduction: 0dc1d52da1b95d96
+  example-scenario: d39905e92c2fb1c4
 generated:
-  introduction: 5f1771a5c3f25774
-  example-scenario: 9f505a371368ec22
+  introduction: c3ceca52c136a773
+  example-scenario: 7dfc867cf80e3a35
 title_source: 18ed8b6c5ab90343
 title_generated: 231a357976471e5a
 ---
@@ -23,7 +23,7 @@ Päätösvaltaisuus tarkoittaa sitä vähimmäisprosenttia äänioikeutetuista �
 
 Kun käytät [painotettua äänestystä](/en/user_manual/polls/weighted_voting), päätösvaltaisuus lasketaan äänipainojen perusteella. Esimerkiksi Mateon äänipaino on `2`, Ryanin `1` ja Jon `1`. Jos vain Mateo äänestää, osallistuneiden osuus on puolet äänioikeutettujen yhteenlasketusta äänipainosta. Jos myös Ryan äänestää, osallistuminen nousee 75 prosenttiin, jolloin 60 prosentin päätösvaltaisuus saavutetaan.
 
-Kun luot kyselyn, avaa **Lisää asetuksia**, valitse **Päätösvaltaisuus**-kohdasta **Vähintään** tai **Yli** ja syötä vaadittu prosenttiosuus. Käytä vaihtoehtoa **Vähintään**, kun tarkan prosenttiosuuden saavuttaminen riittää päätösvaltaisuuteen (esimerkiksi 60 prosenttia tai enemmän), tai vaihtoehtoa **Yli**, kun osallistumisen on oltava prosenttiosuutta suurempi (esimerkiksi yli 50 prosenttia ehdottomaan enemmistöön). Jätä prosenttiosuus tyhjäksi, jos päätösvaltaisuutta ei edellytetä.
+Kun luot kyselyn, valitse **Päätösvaltaisuus**-kohdasta **Vähintään** tai **Yli** ja syötä vaadittu prosenttiosuus. Käytä vaihtoehtoa **Vähintään**, kun tarkan prosenttiosuuden saavuttaminen riittää päätösvaltaisuuteen (esimerkiksi 60 prosenttia tai enemmän), tai vaihtoehtoa **Yli**, kun osallistumisen on oltava prosenttiosuutta suurempi (esimerkiksi yli 50 prosenttia ehdottomaan enemmistöön). Jätä prosenttiosuus tyhjäksi, jos päätösvaltaisuutta ei edellytetä.
 
 ![Päätösvaltaisuusasetus, jossa vaadittu osallistuminen on 60 prosenttia](./quorum-section.png)
 
@@ -37,7 +37,7 @@ Jos kysely sulkeutuu ilman, että päätösvaltaisuus saavutetaan, Loomio näytt
 
 All Hands Sailing Club äänestää 2 800 dollarin käyttämisestä seuran regattarahastosta alueellisiin rannikkomestaruuskilpailuihin.
 
-Mateo valitsee **Aloita äänestys**, valitsee ehdotusmallin, täyttää otsikon, tiedot, vaihtoehdot ja keston, syöttää **Lisää asetuksia** -kohdan **Päätösvaltaisuus**-asetukseen arvon **60** vaihtoehdolla **Vähintään**, käynnistää ehdotuksen ja kutsuu **Hallitse äänestäjiä** -näkymässä viisi regattarahoituksesta vastaavaa toimikunnan jäsentä.
+Mateo valitsee **Aloita äänestys**, valitsee ehdotusmallin, täyttää otsikon, tiedot ja vaihtoehdot, syöttää **Päätösvaltaisuus**-kohtaan arvon **60** vaihtoehdolla **Vähintään**, valitsee **Äänestäjät**-kohdassa viisi regattarahoituksesta vastaavaa toimikunnan jäsentä ja asettaa äänestysajat **Avaa ja sulje** -kohdassa.
 
 Mateo ja Ryan valitsevat Samaa mieltä. Kaavio päivittyy, mutta kaksi viidestä äänioikeutetusta äänestäjästä tarkoittaa vain 40 prosentin osallistumista, joten päätösvaltaisuutta ei ole vielä saavutettu.
 

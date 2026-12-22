@@ -11,6 +11,7 @@ module GroupExportRelations
     has_many :exportable_poll_options,          through: :exportable_polls, source: :poll_options
     has_many :exportable_anonymous_ballots,     through: :exportable_polls, source: :anonymous_ballots
     has_many :exportable_anonymous_ballot_choices, through: :exportable_anonymous_ballots, source: :anonymous_ballot_choices
+    has_many :exportable_anonymous_option_tallies, through: :exportable_polls, source: :anonymous_option_tallies
     has_many :exportable_anonymous_poll_voters, through: :exportable_polls, source: :anonymous_poll_voters
     has_many :exportable_legacy_anonymous_vote_reasons, through: :exportable_anonymous_ballots, source: :legacy_anonymous_vote_reason
     has_many :exportable_outcomes,              through: :exportable_polls, source: :outcomes
@@ -49,6 +50,7 @@ module GroupExportRelations
     has_many :exportable_stance_authors,  through: :exportable_stances,             source: :participant
     has_many :exportable_anonymous_voters, through: :exportable_anonymous_poll_voters, source: :voter
     has_many :exportable_anonymous_voter_inviters, through: :exportable_anonymous_poll_voters, source: :inviter
+    has_many :exportable_anonymous_voter_revokers, through: :exportable_anonymous_poll_voters, source: :revoker
     has_many :reader_users,               through: :topic_readers,                  source: :user
 
     # topic_items
@@ -69,6 +71,7 @@ module GroupExportRelations
       self.exportable_stance_authors,
       self.exportable_anonymous_voters,
       self.exportable_anonymous_voter_inviters,
+      self.exportable_anonymous_voter_revokers,
       self.reaction_users,
       self.reader_users
     ])

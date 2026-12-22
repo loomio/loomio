@@ -1,33 +1,33 @@
 ---
 title: Kyselymallit
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   who-can-manage-templates: 2f0ab3bdaf9d093a
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  response-options: 23c2535aeeb6fe69
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   configure-the-template: 3c475f5b34fb061d
   edit-a-default-template: 1b5ee9581264bcc9
 generated:
-  introduction: 41ae9c6a8628d5a1
+  introduction: 8a811cad354d51e3
   who-can-manage-templates: ac0f1499dcd3fdb7
   create-a-poll-template: 78bc97e104c5da3e
   template-title-subtitle-and-help: 3ec0fb67dd959f51
-  voting-method: f9b84b65f73eceb3
+  voting-method: e443461ad5e895c7
   example-title-details-and-tags: ea5a7b3f71daa65b
-  response-options: 9bc751d7bab092d2
-  duration-and-settings: e24f0921abb45924
+  response-options: a81e3183a3cb9d84
+  duration-and-settings: 42c3a0c7a854a7fe
   manage-the-template-list: f75761fbd4a268e7
   save-a-poll-as-a-template: df9e3363939f1985
   start-a-new-template: 219de3fc439a9e59
@@ -35,8 +35,6 @@ generated:
   edit-a-default-template: 89dd780c2e02da55
 title_source: 114cca246e357304
 title_generated: 22a10edb0e6d9b26
-needs_review:
-  introduction: use "vaihtoehto" instead of "asetukset" for "option"
 ---
 
 <!-- translation-section: introduction -->
@@ -47,9 +45,9 @@ Kyselymallit ovat uudelleenkäytettäviä lähtökohtia, jotka näytetään, kun
 
 Tämän sivun ohjeilla voit määrittää, mitkä mallit ovat ryhmän käytettävissä, tai luoda mallin omaa prosessiasi varten. Jos haluat valita mallin tiettyyn äänestykseen, katso [Ehdotukset](../proposals/) tai [Kyselyt](../proposal_types/). Jos haluat ohjata koko päätöksentekoprosessia, katso [Päätösten tekeminen](/guides/making-decisions/).
 
-Kun aloitat äänestyksen, valitse **Ehdotus**- tai **Kysely**-välilehti ja valitse jokin ryhmän käytettävissä olevista malleista.
+Kun aloitat äänestyksen, valitse malli **ehdotuksia**- tai **Kyselyt**-osiosta.
 
-Malli täyttää johdannon, esimerkkisisällön, vaihtoehdot ja asetukset valmiiksi. Tarkista ja muokkaa ne päätökseesi sopiviksi ennen äänestyksen aloittamista. Uuden äänestyksen muokkaaminen ei muuta mallia.
+Malli täyttää johdannon, esimerkkisisällön, vaihtoehdot ja määritykset valmiiksi. Tarkista ja muokkaa ne päätökseesi sopiviksi ennen äänestyksen aloittamista. Uuden äänestyksen muokkaaminen ei muuta mallia.
 
 <!-- translation-section: create-a-poll-template -->
 
@@ -100,12 +98,13 @@ Kerro otsikossa ja alaotsikossa, milloin malli kannattaa valita. Lisää prosess
 Valitse, mitä osallistujien pitää ilmaista ja miten tulos lasketaan:
 
 - **Ehdotus**: vastaa väittämään ennalta määritetyillä kannoilla;
-- **Valita**: valitse yksi tai useampi vaihtoehto;
-- **Pisteytys**: arvioi jokainen vaihtoehto asteikolla;
-- **Pistejako**: jaa rajallinen määrä pisteitä;
-- **Järjestys**: aseta vaihtoehdot mieluisuusjärjestykseen;
-- **Aikakysely**: ilmoita, mitkä ajat sopivat sinulle; ja
-- **STV**: aseta ehdokkaat mieluisuusjärjestykseen suhteellisessa vaalissa, jossa valitaan useita henkilöitä.
+- **Monivalinta**: valitse yksi tai useampi vaihtoehto;
+- **Aikakysely**: ilmoita, mitkä ajat sopivat sinulle;
+- **Tapahtumailmoittautuminen**: ajoita tapahtuma ja vahvista, ketkä ovat tulossa;
+- **Pisteäänestys**: jaa rajallinen määrä pisteitä;
+- **Arviointikysely**: arvioi jokainen vaihtoehto asteikolla;
+- **Etusijajärjestys**: aseta vaihtoehdot mieluisuusjärjestykseen; ja
+- **Vaali**: aseta ehdokkaat järjestykseen siirtoäänivaalissa (STV).
 
 Äänestystavan vaihtaminen muuttaa mallin käytettävissä olevia kenttiä ja tuloksen laskentaa.
 
@@ -119,7 +118,7 @@ Käytä esimerkkiotsikossa ja kuvauksessa ohjaavia kysymyksiä tai ohjeita, kun 
 
 ### Vastausvaihtoehdot
 
-Äänestystavat, kuten Ehdotus ja Valinta, antavat sinun määrittää vastausvaihtoehdot. Napsauta vaihtoehdon vieressä olevaa kynäkuvaketta muokataksesi seuraavia tietoja:
+Äänestystavat, kuten Ehdotus ja Monivalinta, antavat sinun määrittää vastausvaihtoehdot. Napsauta vaihtoehdon vieressä olevaa kynäkuvaketta muokataksesi seuraavia tietoja:
 
 - **Vaihtoehdon nimi**: vastauksen lyhyt nimi;
 - **Kuvake**: vaihtoehdon visuaalinen merkki;
@@ -134,7 +133,7 @@ Määritä vaihtoehdot niin, että osallistujat ymmärtävät niiden erot arvail
 
 Aseta oletuskesto, joka sopii mallin useimpiin käyttötarkoituksiin. Laatija voi muuttaa yksittäisen äänestyksen päättymisaikaa.
 
-Valitse **Kuka voi äänestää?** -asetuksella, mikä yleisö esivalitaan kohdassa [Äänestäjien hallinta](../manage_voters/) aina, kun joku aloittaa äänestyksen tästä mallista: **Kaikki ryhmässä**, **Edustajat** tai **Vain valitut henkilöt**.
+Valitse **Kuka voi äänestää?** -asetuksella, mikä yleisö esivalitaan vaiheessa 2 (**Äänestäjät**) aina, kun joku aloittaa äänestyksen tästä mallista: **Kaikki ryhmässä**, **Edustajat** tai **Vain valitut henkilöt**. Katso [Äänestäjien hallinta](../manage_voters/).
 
 Muilla oletusasetuksilla määritetään tulosten näkyvyys, anonyymi äänestys, [painotettu äänestys](../weighted_voting/), äänen perusteluvaatimukset, muistutukset, [päätösvaltaisuus](../quorum/), [ääniosuusvaatimukset](../vote_share_requirements/) ja äänestystapakohtainen toiminta. Katso lisätietoja sivulta [Ehdotusten ja kyselyjen asetukset](../settings/).
 

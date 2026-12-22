@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: b675780699cf5bad
+  introduction: 20d71359e54f1816
   schedule: a2f19da1046b8440
   attendance: 28d5930e2d226da7
   changes: e5f29316fe0a5c8a
-title: 일정
-title_source: 8d14f6e72de8f18a
-title_generated: 510d062ea38e7953
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: 일정 참석 응답
+title_source: f9d5e50989eec0cc
+title_generated: 6e956846f6dbe19d
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # 일정
 
-**일정**을 사용하여 일정을 잡고 참석자를 확인하세요. 일정에는 기본 캘린더 연동 기능이 포함되어 있어 초대받은 사람은 표준 캘린더 초대(`.ics`)를 받게 되며, 캘린더 앱에서 직접 수락, 미정 표시 또는 거절하거나 Loomio에서 **참석**, **미정**, **불참**으로 응답할 수 있습니다.
+**일정 참석 응답**을 사용하여 일정을 잡고 참석자를 확인하세요. 일정에는 기본 캘린더 연동 기능이 포함되어 있어 초대받은 사람은 표준 캘린더 초대(`.ics`)를 받게 되며, 캘린더 앱에서 직접 수락, 미정 표시 또는 거절하거나 Loomio에서 **참석**, **미정**, **불참**으로 응답할 수 있습니다.
 
-투표를 시작할 때 **일정**을 선택하거나, [그룹 또는 대시보드 캘린더](/en/user_manual/groups/calendar)에서 **일정 만들기**를 선택하거나, [일정 투표 결론](/en/user_manual/polls/meeting_polls#share-an-outcome)에서 **일정 만들기**를 선택하세요. 일정 투표는 가장 적합한 시간을 찾는 데 사용되며, 일정은 정해진 시간에 참석 여부를 확인하도록 요청합니다.
+투표를 시작할 때 **일정 참석 응답**을 선택하거나, [그룹 또는 대시보드 캘린더](/en/user_manual/groups/calendar)에서 **일정 만들기**를 선택하거나, [일정 투표 결론](/en/user_manual/polls/meeting_polls#share-an-outcome)에서 **일정 만들기**를 선택하세요. 일정 투표는 가장 적합한 시간을 찾는 데 사용되며, 일정은 정해진 시간에 참석 여부를 확인하도록 요청합니다.
 
 <!-- translation-section: schedule -->
 

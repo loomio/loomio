@@ -6,7 +6,7 @@ Poll templates are reusable starting points shown when someone selects **Start a
 
 Use this page to configure which templates are available to a group or create one for your own process. To choose a template for a specific vote, see [Proposals](../proposals/) or [Polls](../proposal_types/). To facilitate a complete decision process, see [Making decisions](/guides/making-decisions/).
 
-When starting a vote, select the **Proposal** or **Poll** tab and choose a template available to the group.
+When starting a vote, choose a template from the **Proposals** or **Polls** section.
 
 The template fills in an introduction, example content, options, and settings. Review and edit these for your decision before starting the vote. Editing a new vote does not change the template.
 
@@ -59,12 +59,13 @@ Use the title and subtitle to explain when to choose the template. Put process g
 Choose what participants need to express and how the result should be calculated:
 
 - **Proposal**: respond to a statement using defined positions;
-- **Choose**: select one or more options;
-- **Score**: evaluate every option on a scale;
-- **Allocate**: distribute a limited budget of points;
-- **Rank**: arrange options in preference order;
-- **Time poll**: indicate availability; and
-- **STV**: rank candidates in a proportional, multi-winner election.
+- **Multiple choice**: select one or more options;
+- **Time poll**: indicate availability;
+- **Event RSVP**: schedule an event and confirm who's coming;
+- **Dot vote**: allocate a limited budget of points;
+- **Rating poll**: rate every option on a scale;
+- **Ranked choice**: arrange options in preference order; and
+- **Election**: rank candidates in a Single Transferable Vote (STV) election.
 
 Changing the voting method changes the fields and result calculation available to the template.
 
@@ -78,7 +79,7 @@ Use prompts for the example title and details when each vote needs different con
 
 ### Response options
 
-Methods such as Proposal and Choose let you configure response options. Select the pencil icon beside an option to edit:
+Methods such as Proposal and Multiple choice let you configure response options. Select the pencil icon beside an option to edit:
 
 - **Option name**: the short response label;
 - **Icon**: its visual marker;
@@ -93,7 +94,7 @@ Define options so participants can tell them apart without guessing. Meanings sh
 
 Set a default duration that fits most uses of the template. The author can change the closing time for an individual vote.
 
-Use **Who can vote?** to choose which audience is preselected in [Manage voters](../manage_voters/) whenever someone starts a vote from this template: **Everyone in the group**, **Delegates**, or **Selected people only**.
+Use **Who can vote?** to choose which audience is preselected in step 2 (**Voters**) whenever someone starts a vote from this template: **Everyone in the group**, **Delegates**, or **Selected people only**. See [Manage voters](../manage_voters/).
 
 Other defaults control result visibility, anonymous voting, [weighted voting](../weighted_voting/), vote-reason requirements, reminders, [quorum](../quorum/), [vote share requirements](../vote_share_requirements/), and method-specific behavior. See [Proposal and poll settings](../settings/) for details.
 

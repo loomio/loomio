@@ -101,6 +101,6 @@ class Ability::PollAccessTest < ActiveSupport::TestCase
   private
 
   def poll_params(**overrides)
-    {title: 'Poll permission boundary', poll_type: 'proposal', poll_option_names: %w[Yes No], closing_at: 1.day.from_now}.merge(overrides)
+    {title: 'Poll permission boundary', poll_type: 'proposal', poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 1.day.from_now}.merge(overrides)
   end
 end

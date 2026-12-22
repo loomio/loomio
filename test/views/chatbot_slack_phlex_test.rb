@@ -26,7 +26,7 @@ class ChatbotSlackPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Active Proposal",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree abstain]
@@ -47,7 +47,7 @@ class ChatbotSlackPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Closed Proposal",
       poll_type: "proposal",
-      closing_at: 1.day.from_now,
+      opening_at: Time.current, closing_at: 1.day.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree abstain],
@@ -110,7 +110,7 @@ class ChatbotSlackPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Test Proposal",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree abstain]
@@ -128,7 +128,7 @@ class ChatbotSlackPhlexTest < ActiveSupport::TestCase
     poll = Poll.create!(
       title: "Stance Notification Poll",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @discussion.topic,
       author: @user,
       poll_option_names: %w[agree disagree abstain],

@@ -1,33 +1,33 @@
 ---
 title: Plantillas de sondeo
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   who-can-manage-templates: 2f0ab3bdaf9d093a
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  response-options: 23c2535aeeb6fe69
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   configure-the-template: 3c475f5b34fb061d
   edit-a-default-template: 1b5ee9581264bcc9
 generated:
-  introduction: e94909e2eabd19f5
+  introduction: 419cbefe34024663
   who-can-manage-templates: 03b8ad97797ecd2b
   create-a-poll-template: dbea0ec62c363542
   template-title-subtitle-and-help: fcbd55cf1d5f0295
-  voting-method: 0a3b31db78df6cbb
+  voting-method: 1b9fd2c7dd741f88
   example-title-details-and-tags: 0652eba8176a1f5c
-  response-options: 066ef600391c8df9
-  duration-and-settings: bf604c4989f0c941
+  response-options: 30f13bf59d5de108
+  duration-and-settings: 21616b2c90ea38c2
   manage-the-template-list: 680017e1166a6026
   save-a-poll-as-a-template: 4f23641b2b6f0a9d
   start-a-new-template: 8d4bfe0ac68a95a3
@@ -45,7 +45,7 @@ Las plantillas de encuesta son puntos de partida reutilizables que aparecen cuan
 
 Usa esta página para configurar qué plantillas están disponibles para un grupo o crear una para tu propio proceso. Para elegir una plantilla para una votación concreta, consulta [Propuestas](../proposals/) o [Encuestas](../proposal_types/). Para facilitar un proceso de decisión completo, consulta [Tomar decisiones](/guides/making-decisions/).
 
-Al iniciar una votación, selecciona la pestaña **Propuesta** o **Encuesta** y elige una plantilla disponible para el grupo.
+Al iniciar una votación, elige una plantilla de la sección **Propuestas** o **Sondeos**.
 
 La plantilla proporciona una introducción, contenido de ejemplo, opciones y ajustes. Revísalos y edítalos para tu decisión antes de iniciar la votación. Editar una nueva votación no modifica la plantilla.
 
@@ -98,12 +98,13 @@ Usa el título y el subtítulo para explicar cuándo elegir la plantilla. Incluy
 Elige qué necesitan expresar los participantes y cómo debe calcularse el resultado:
 
 - **Propuesta**: responde a un enunciado usando posiciones definidas;
-- **Elegir**: selecciona una o varias opciones;
-- **Puntuar**: evalúa cada opción en una escala;
-- **Asignar**: reparte una cantidad limitada de puntos;
-- **Ordenar**: ordena las opciones según tus preferencias;
-- **Encuesta de horario**: indica tu disponibilidad; y
-- **STV**: ordena los candidatos en una elección proporcional con varios ganadores.
+- **Opción múltiple**: selecciona una o varias opciones;
+- **Encuesta de horario**: indica tu disponibilidad;
+- **Asistencia al evento**: programa un evento y confirma quién asistirá;
+- **Votación por puntos**: asigna una cantidad limitada de puntos;
+- **Encuesta de puntuación**: puntúa cada opción en una escala;
+- **Votación preferencial**: ordena las opciones según tus preferencias; y
+- **Elección**: ordena los candidatos en una elección por voto único transferible (STV).
 
 Cambiar el método de votación modifica los campos disponibles en la plantilla y la forma de calcular el resultado.
 
@@ -117,7 +118,7 @@ Usa indicaciones para el título y los detalles de ejemplo cuando cada votación
 
 ### Opciones de respuesta
 
-Métodos como Propuesta y Elegir te permiten configurar las opciones de respuesta. Selecciona el icono del lápiz junto a una opción para editar:
+Métodos como Propuesta y Opción múltiple te permiten configurar las opciones de respuesta. Selecciona el icono del lápiz junto a una opción para editar:
 
 - **Nombre de la opción**: la etiqueta breve de la respuesta;
 - **Icono**: su marcador visual;
@@ -132,7 +133,7 @@ Define las opciones para que los participantes puedan distinguirlas sin tener qu
 
 Establece una duración predeterminada adecuada para la mayoría de los usos de la plantilla. Quien crea la votación puede cambiar la hora de cierre de una votación concreta.
 
-Usa **¿Quién puede votar?** para elegir qué audiencia queda preseleccionada en [Gestionar votantes](../manage_voters/) cada vez que alguien inicia una votación a partir de esta plantilla: **Todos en el grupo**, **Delegados** o **Solo personas seleccionadas**.
+Usa **¿Quién puede votar?** para elegir qué audiencia queda preseleccionada en el paso 2 (**Votantes**) cada vez que alguien inicia una votación a partir de esta plantilla: **Todos en el grupo**, **Delegados** o **Solo personas seleccionadas**. Consulta [Gestionar votantes](../manage_voters/).
 
 Otros ajustes predeterminados controlan la visibilidad de los resultados, la votación anónima, la [votación ponderada](../weighted_voting/), los requisitos para explicar el motivo del voto, los recordatorios, el [quórum](../quorum/), los [requisitos de proporción de votos](../vote_share_requirements/) y el comportamiento específico del método. Consulta [Ajustes de propuestas y encuestas](../settings/) para obtener más detalles.
 

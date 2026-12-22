@@ -384,36 +384,54 @@ class RecordCache
     end
   end
 
-  # One grouped query supplies all weighted participation/result totals for a
-  # batch. Retain zero totals for empty electorates and reuse earlier batches.
+  # One grouped query per storage format supplies all weighted
+  # participation/result totals for a batch. Retain zero totals for empty
+  # electorates and reuse earlier batches.
   def add_poll_vote_weights_eligible(polls)
-    weighted_polls = polls.select(&:weighted_voting?).reject(&:anonymous?)
+    weighted_polls = polls.select(&:weighted_voting?)
     return if weighted_polls.empty?
 
     scope[:vote_weight_eligible_by_poll_id] ||= {}
     scope[:vote_weight_cast_by_poll_id] ||= {}
     scope[:vote_weight_uncast_by_poll_id] ||= {}
     scope[:vote_weight_none_of_the_above_by_poll_id] ||= {}
-    poll_ids = weighted_polls.map(&:id).uniq - scope[:vote_weight_eligible_by_poll_id].keys
-    return if poll_ids.empty?
+    uncached = weighted_polls.reject { |poll| scope[:vote_weight_eligible_by_poll_id].key?(poll.id) }.uniq(&:id)
+    return if uncached.empty?
 
-    poll_ids.each do |id|
-      scope[:vote_weight_eligible_by_poll_id][id] = 0
-      scope[:vote_weight_cast_by_poll_id][id] = 0
-      scope[:vote_weight_uncast_by_poll_id][id] = 0
-      scope[:vote_weight_none_of_the_above_by_poll_id][id] = 0
+    uncached.each do |poll|
+      scope[:vote_weight_eligible_by_poll_id][poll.id] = 0
+      scope[:vote_weight_cast_by_poll_id][poll.id] = 0
+      scope[:vote_weight_uncast_by_poll_id][poll.id] = 0
+      scope[:vote_weight_none_of_the_above_by_poll_id][poll.id] = poll.anonymous? ? poll.vote_weight_none_of_the_above : 0
     end
-    Stance.latest.where(poll_id: poll_ids).group(:poll_id).pluck(
-      :poll_id,
-      Arel.sql('SUM(weight)'),
-      Arel.sql('COALESCE(SUM(weight) FILTER (WHERE cast_at IS NOT NULL), 0)'),
-      Arel.sql('COALESCE(SUM(weight) FILTER (WHERE cast_at IS NULL), 0)'),
-      Arel.sql('COALESCE(SUM(weight) FILTER (WHERE cast_at IS NOT NULL AND none_of_the_above), 0)')
-    ).each do |id, total, cast, uncast, none_of_the_above|
-      scope[:vote_weight_eligible_by_poll_id][id] = total
-      scope[:vote_weight_cast_by_poll_id][id] = cast
-      scope[:vote_weight_uncast_by_poll_id][id] = uncast
-      scope[:vote_weight_none_of_the_above_by_poll_id][id] = none_of_the_above
+
+    anonymous_polls, named_polls = uncached.partition(&:anonymous?)
+    if named_polls.any?
+      Stance.latest.where(poll_id: named_polls.map(&:id)).group(:poll_id).pluck(
+        :poll_id,
+        Arel.sql('SUM(weight)'),
+        Arel.sql('COALESCE(SUM(weight) FILTER (WHERE cast_at IS NOT NULL), 0)'),
+        Arel.sql('COALESCE(SUM(weight) FILTER (WHERE cast_at IS NULL), 0)'),
+        Arel.sql('COALESCE(SUM(weight) FILTER (WHERE cast_at IS NOT NULL AND none_of_the_above), 0)')
+      ).each do |id, total, cast, uncast, none_of_the_above|
+        scope[:vote_weight_eligible_by_poll_id][id] = total
+        scope[:vote_weight_cast_by_poll_id][id] = cast
+        scope[:vote_weight_uncast_by_poll_id][id] = uncast
+        scope[:vote_weight_none_of_the_above_by_poll_id][id] = none_of_the_above
+      end
+    end
+
+    if anonymous_polls.any?
+      AnonymousPollVoter.active.where(poll_id: anonymous_polls.map(&:id)).group(:poll_id).pluck(
+        :poll_id,
+        Arel.sql('SUM(weight)'),
+        Arel.sql('COALESCE(SUM(weight) FILTER (WHERE ballot_submitted), 0)'),
+        Arel.sql('COALESCE(SUM(weight) FILTER (WHERE NOT ballot_submitted), 0)')
+      ).each do |id, total, cast, uncast|
+        scope[:vote_weight_eligible_by_poll_id][id] = total
+        scope[:vote_weight_cast_by_poll_id][id] = cast
+        scope[:vote_weight_uncast_by_poll_id][id] = uncast
+      end
     end
   end
 

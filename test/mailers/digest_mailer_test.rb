@@ -126,7 +126,7 @@ class DigestMailerTest < ActionMailer::TestCase
         title: "Policy documents #{SecureRandom.hex(4)}",
         poll_type: "proposal",
         group_id: @group.id,
-        closing_at: 3.days.from_now
+        opening_at: Time.current, closing_at: 3.days.from_now
       },
       actor: @inviter
     )
@@ -159,7 +159,7 @@ class DigestMailerTest < ActionMailer::TestCase
         poll_type: "proposal",
         group_id: @group.id,
         poll_option_names: %w[agree disagree],
-        closing_at: 5.days.from_now,
+        opening_at: Time.current, closing_at: 5.days.from_now,
         notify_on_open: false
       },
       actor: @inviter

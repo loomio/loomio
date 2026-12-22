@@ -1,33 +1,33 @@
 ---
 title: Peilingsjablonen
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   who-can-manage-templates: 2f0ab3bdaf9d093a
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  response-options: 23c2535aeeb6fe69
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   configure-the-template: 3c475f5b34fb061d
   edit-a-default-template: 1b5ee9581264bcc9
 generated:
-  introduction: 271b02d506ef55a9
+  introduction: cf11005df002812c
   who-can-manage-templates: '09e75aff055081ac'
   create-a-poll-template: 3dffa179fb78dc1a
   template-title-subtitle-and-help: c0a0f874a019a625
-  voting-method: be352deb14e23467
+  voting-method: e61f22d98d4a6566
   example-title-details-and-tags: d69b0bf54ef53d5f
-  response-options: 632d664cf213461f
-  duration-and-settings: f9d8ece2cfde071a
+  response-options: 94075f5eb4ce1f8c
+  duration-and-settings: 94030e46ce7dfbef
   manage-the-template-list: 6ad5fa4583998407
   save-a-poll-as-a-template: 40bae5444faef4e2
   start-a-new-template: 89e7b3e9037fc717
@@ -45,7 +45,7 @@ Peilingsjablonen zijn herbruikbare uitgangspunten die verschijnen wanneer iemand
 
 Gebruik deze pagina om in te stellen welke sjablonen beschikbaar zijn voor een groep of om een sjabloon voor jouw eigen proces te maken. Om een sjabloon voor een specifieke stemming te kiezen, zie [Voorstellen](../proposals/) of [Peilingen](../proposal_types/). Om een volledig besluitvormingsproces te begeleiden, zie [Besluiten nemen](/guides/making-decisions/).
 
-Selecteer bij het starten van een stemming het tabblad **Voorstel** of **Peiling** en kies een sjabloon dat beschikbaar is voor de groep.
+Kies bij het starten van een stemming een sjabloon uit de sectie **Voorstellen** of **Peilingen**.
 
 Het sjabloon vult een inleiding, voorbeeldinhoud, opties en instellingen in. Controleer deze en pas ze aan voor jouw besluit voordat je de stemming start. Het bewerken van een nieuwe stemming verandert het sjabloon niet.
 
@@ -98,12 +98,13 @@ Gebruik de titel en ondertitel om uit te leggen wanneer je het sjabloon kiest. Z
 Kies wat deelnemers moeten aangeven en hoe het resultaat moet worden berekend:
 
 - **Voorstel**: reageer op een stelling met vooraf bepaalde standpunten;
-- **Kiezen**: selecteer een of meer opties;
-- **Score**: beoordeel elke optie op een schaal;
-- **Verdelen**: verdeel een beperkt aantal punten;
-- **Rangschikken**: zet opties op volgorde van voorkeur;
-- **Tijdpeiling**: geef je beschikbaarheid aan; en
-- **STV**: rangschik kandidaten bij een evenredige verkiezing met meerdere winnaars.
+- **Meerkeuze**: selecteer een of meer opties;
+- **Tijdpeiling**: geef je beschikbaarheid aan;
+- **Evenement-RSVP**: plan een evenement en bevestig wie er komt;
+- **Puntenverdeling**: verdeel een beperkt aantal punten;
+- **Scorepeiling**: beoordeel elke optie op een schaal;
+- **Ranking**: zet opties op volgorde van voorkeur; en
+- **Verkiezing**: rangschik kandidaten in een Single Transferable Vote-verkiezing (STV).
 
 Als je de stemmethode verandert, veranderen ook de beschikbare velden en de resultaatberekening van het sjabloon.
 
@@ -117,7 +118,7 @@ Gebruik aanwijzingen voor de voorbeeldtitel en details als elke stemming andere 
 
 ### Antwoordopties
 
-Met methoden zoals Voorstel en Kiezen kun je antwoordopties instellen. Selecteer het potloodicoon naast een optie om het volgende te bewerken:
+Met methoden zoals Voorstel en Meerkeuze kun je antwoordopties instellen. Selecteer het potloodicoon naast een optie om het volgende te bewerken:
 
 - **Optie naam**: het korte label voor het antwoord;
 - **Icoon**: de visuele aanduiding;
@@ -132,7 +133,7 @@ Formuleer opties zodat deelnemers het verschil ertussen kunnen zien zonder te ho
 
 Stel een standaardduur in die geschikt is voor de meeste toepassingen van het sjabloon. De maker kan het sluitingstijdstip voor een afzonderlijke stemming aanpassen.
 
-Gebruik **Wie mag stemmen?** om te kiezen welke groep kiezers vooraf is geselecteerd in [Kiezers beheren](../manage_voters/) wanneer iemand een stemming start vanuit dit sjabloon: **Iedereen in de groep**, **Afgevaardigden** of **Alleen geselecteerde mensen**.
+Gebruik **Wie mag stemmen?** om te kiezen welke groep kiezers vooraf is geselecteerd in stap 2 (**Kiezers**) wanneer iemand een stemming start vanuit dit sjabloon: **Iedereen in de groep**, **Afgevaardigden** of **Alleen geselecteerde mensen**. Zie [Kiezers beheren](../manage_voters/).
 
 Andere standaardinstellingen bepalen of resultaten zichtbaar zijn, of mensen anoniem stemmen, of [gewogen stemmen](../weighted_voting/) wordt gebruikt, of een reden bij een stem verplicht is, welke herinneringen worden verstuurd, welk [quorum](../quorum/) geldt, welke [eisen voor het stemmenaandeel](../vote_share_requirements/) gelden en hoe de gekozen methode werkt. Zie [Instellingen voor voorstellen en peilingen](../settings/) voor meer informatie.
 

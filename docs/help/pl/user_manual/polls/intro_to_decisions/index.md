@@ -3,39 +3,39 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 49a65f10e9a37bc9
   find-the-right-help: 7539ffce07080b31
   proposals: 0e71579f034704ad
-  polls: 0fb2f5dff9194e2f
+  polls: a4f559dd6b15e373
   start-a-proposal-or-poll: ef7e50dca3543b12
   choose-whether-to-use-a-discussion: 0535bd6057c18ce4
   in-a-discussion: 31952e19293df447
   without-a-discussion: e537e2e2ba9d8e29
   what-happens-next: 1ad4c343ffb70592
-  1-create-it: 3f2ee8d9669914ac
-  2-voting-opens: b6fb1c1b544f9f11
-  3-people-vote: 43e3b548672c87fc
-  4-it-closes: 9b7f8733bad7fe3b
+  1-create-it: 9b924a050adad670
+  2-voting-opens: 30d2c5bd8145c80f
+  3-people-vote: 5413e32393594970
+  4-it-closes: 03f34b2a5d2d5e0c
   5-share-an-outcome: f5e2031fc3ef43a0
 title: Propozycje i ankiety
 title_source: d45b4ba3cb7a27cb
 title_generated: 69eb55719c8ff618
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ Zobacz [Propozycje](../proposals/), aby je porównać.
 
 ## Ankiety
 
-Użyj ankiety, gdy uczestnicy mają dokonać wyboru, przyznać oceny, podzielić punkty, ustalić ranking, podać swoją dostępność lub oddać głos w wyborach:
+Użyj ankiety, gdy uczestnicy mają wybrać opcje, podać dostępność, potwierdzić obecność na wydarzeniu, rozdzielić punkty, ocenić opcje, ustalić ranking preferencji lub oddać głos w wyborach:
 
-- [Wybór](../choose/) wskazuje popularne opcje;
-- [Ocena](../score/) pozwala ocenić każdą opcję na skali;
-- [Podział](../allocate/) pozwala rozdzielić ograniczoną pulę punktów;
-- [Ranking](../rank/) ustala ogólną kolejność preferencji;
+- [Wybór wielokrotny](../choose/) wskazuje popularne opcje;
 - [Wybór terminu](../meeting_polls/) wskazuje, kiedy ludzie są dostępni;
-- [Wybory STV](../stv/) pozwalają proporcjonalnie wybrać kilka osób.
+- [Potwierdzenie obecności na wydarzeniu](../events/) pozwala zaplanować wydarzenie i potwierdzić, kto przyjdzie;
+- [Podział punktów](../allocate/) pozwala rozdzielić ograniczoną pulę punktów;
+- [Ankieta z oceną](../score/) pozwala ocenić każdą opcję na skali;
+- [Ranking](../rank/) ustala ogólną kolejność preferencji; oraz
+- [Wybory](../stv/) pozwalają wybrać jedną lub więcej osób metodą pojedynczego głosu przechodniego (STV).
 
 Zobacz [Ankiety](../proposal_types/), aby je porównać.
 
@@ -126,31 +127,33 @@ Propozycja lub ankieta przechodzi przez następujące etapy.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Utwórz propozycję lub ankietę
+### 1. Skonfiguruj ankietę
 
-Dodaj tytuł i szczegóły, sprawdź opcje i ustawienia oraz ustal termin zamknięcia. Następnie wybierz, kiedy rozpocznie się głosowanie:
+Utworzenie ankiety składa się z trzech kroków:
 
-- **Głosowanie rozpoczyna się natychmiast** otwiera głosowanie od razu po uruchomieniu propozycji lub ankiety.
-- **Data otwarcia** pozwala zaplanować rozpoczęcie głosowania. Wcześniej ludzie mogą zobaczyć propozycję lub ankietę, ale nie mogą głosować do czasu jej otwarcia.
-- Jeśli nie wybierzesz żadnej z tych możliwości, propozycja lub ankieta zostanie zapisana jako wersja robocza.
+1. **Szczegóły:** Wpisz tytuł i szczegóły, sprawdź opcje głosowania oraz skonfiguruj ustawienia, takie jak głosowanie anonimowe, głosowanie ważone, kworum, przypomnienia, widoczność wyników i powody głosów.
+2. **Głosujący:** Sprawdź lub dostosuj, kto otrzyma prawo głosu.
+3. **Otwarcie i zamknięcie:** Wybierz **Otwórz głosowanie teraz** (opcjonalnie wysyłając powiadomienia z wiadomością), **Zaplanuj czas otwarcia** lub **Zapisz jako szkic (otwórz później)** i potwierdź czas zamknięcia.
+
+Nic nie zostanie zapisane ani wysłane, dopóki nie ukończysz kroku 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Rozpoczyna się głosowanie
+### 2. Przed rozpoczęciem głosowania (szkic lub zaplanowane)
 
-Gdy rozpoczyna się głosowanie, Loomio powiadamia zaproszone osoby. Zobacz [Zarządzanie głosującymi](../manage_voters/).
+Jeśli zapiszesz ankietę jako szkic lub zaplanujesz ją na później, osoby, które mogą czytać wątek, mogą ją zobaczyć, ale nie mogą jeszcze głosować. Przed rozpoczęciem głosowania możesz wspólnie dopracowywać szczegóły, zmieniać ustawienia, takie jak głosowanie anonimowe, a także dodawać lub usuwać głosujących albo dostosowywać wagi głosów w [Zarządzanie głosującymi](../manage_voters/). Wybierz **Otwórz głosowanie** lub **Otwarcie i zamknięcie**, gdy wszystko będzie gotowe do rozpoczęcia.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Ludzie głosują
 
-Dopóki propozycja lub ankieta jest otwarta, ludzie mogą głosować, dodawać powód swojego głosu i zmieniać głos. Wyniki aktualizują się w miarę oddawania głosów, chyba że są ukryte do zamknięcia. Domyślnie osoby, które jeszcze nie głosowały, otrzymują przypomnienie 24 godziny przed zamknięciem.
+Dopóki głosowanie jest otwarte, ludzie mogą głosować, dodawać powód swojego głosu i zmieniać głos (chyba że ankieta jest anonimowa). Wyniki aktualizują się w miarę oddawania głosów, chyba że są ukryte do zamknięcia. Domyślnie osoby, które jeszcze nie głosowały, otrzymują przypomnienie 24 godziny przed zamknięciem. Administratorzy wątku mogą wciąż zapraszać kolejnych głosujących lub dostosowywać czas zamknięcia, dopóki głosowanie jest otwarte.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Zamknięcie ankiety
 
-Ankieta zamyka się automatycznie o wyznaczonej porze, a administrator wątku może zamknąć ją wcześniej. Po jej zamknięciu administrator wątku może wznowić głosowanie, wyznaczając nowy termin zamknięcia. Nie można wznowić głosowania w ankietach, które ukrywają wyniki do czasu zamknięcia głosowania, w tym w ankietach anonimowych; możesz przedłużyć ich termin zamknięcia, dopóki są otwarte.
+Ankieta zamyka się automatycznie o wyznaczonej porze, a administrator wątku może wybrać **Zamknij wcześnie**. Po jej zamknięciu administrator wątku może wybrać **Otwórz ponownie** i wyznaczyć nowy termin zamknięcia. Nie można wznowić głosowania w ankietach, które ukrywają wyniki do czasu zamknięcia głosowania, w tym w ankietach anonimowych; możesz przedłużyć ich termin zamknięcia, dopóki są otwarte.
 
 <!-- translation-section: 5-share-an-outcome -->
 

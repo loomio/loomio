@@ -1,8 +1,8 @@
 ---
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -15,9 +15,9 @@ sections:
   share-an-outcome: fb4f8a3fd4f4322a
   exporting-ballots: 582555dd13633bf0
 generated:
-  introduction: 91371472ee34ee83
-  when-to-use-stv: 2d60ba212d3ef0e7
-  creating-an-stv-election: 47c9580183a4050d
+  introduction: a30635298ef79297
+  when-to-use-stv: d01b21732cfe66c4
+  creating-an-stv-election: 8001df6f39d4df30
   number-of-seats: ab503d29c1d4b0a3
   counting-method: cdaeca1fe8909926
   quota-type: 7e1a73e038f7970d
@@ -29,27 +29,27 @@ generated:
   round-by-round-details: fff210e6f1c179cc
   share-an-outcome: ebdd0ab624120c4d
   exporting-ballots: bec691960a098ba1
-title: STV-val
-title_source: cd3e1a4cdc2456a6
-title_generated: 8b2a0e1c1c75ff16
+title: Val
+title_source: 4e5c805d417e4c1e
+title_generated: 9845196bfdd634f5
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
 <!-- translation-section: introduction -->
 
-# STV-val
+# Val
 
-**Single Transferable Vote (STV)** är en röstningsmetod med rangordning för att välja en eller flera vinnare bland ett antal kandidater. I val med flera vinnare ger metoden proportionell representation, så att de valda kandidaterna speglar de olika åsikterna bland väljarna. Med en vinnare fungerar den som ett val med direkt överföring av röster mellan utslagningsrundor.
+Loomios omröstningstyp **Val** använder **Single Transferable Vote (STV)**, en röstningsmetod med rangordning för att välja en eller flera vinnare bland ett antal kandidater. I val med flera vinnare ger metoden proportionell representation, så att de valda kandidaterna speglar de olika åsikterna bland väljarna. Med en vinnare fungerar den som ett val med direkt överföring av röster mellan utslagningsrundor.
 
 <!-- translation-section: when-to-use-stv -->
 
-## När ska du använda STV?
+## När ska du använda Val?
 
-Använd ett STV-val när du behöver:
+Använd Val när du behöver:
 
 - Välja en **kommitté, styrelse eller grupp av delegater** bland nominerade kandidater
 - Säkerställa **proportionell representation**, där minoritetsgrupper kan vinna platser i proportion till sitt stöd
@@ -60,13 +60,13 @@ Använd ett STV-val när du behöver:
 
 <!-- translation-section: creating-an-stv-election -->
 
-## Skapa ett STV-val
+## Skapa ett val
 
-När du startar en omröstning väljer du **STV-val** som omröstningstyp och lägger sedan till kandidaterna som alternativ i omröstningen. Du kan anpassa omröstningen genom att ange **antal platser**, **räkningsmetod** och **kvottyp**.
+När du startar en omröstning väljer du **Val** som omröstningstyp och lägger sedan till kandidaterna som alternativ i omröstningen. Du kan anpassa valet genom att ange **antal platser**, **räkningsmetod** och **kvottyp**.
 
 I det här exemplet väljer All Hands Sailing Club tre kommittémedlemmar för tvååriga mandatperioder. Formuläret beskriver uppdraget, listar fem kandidater och använder skotsk STV med Droop-kvoten.
 
-![Formuläret för STV-val som visar tre platser, skotsk STV, Droop-kvoten och fem kandidater](form.png)
+![Formuläret för Val som visar tre platser, skotsk STV, Droop-kvoten och fem kandidater](form.png)
 
 <!-- translation-section: number-of-seats -->
 

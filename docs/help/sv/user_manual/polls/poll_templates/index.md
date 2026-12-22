@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   create-a-poll-template: 0fafc6275b6c9153
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   edit-a-default-template: 1b5ee9581264bcc9
   configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  response-options: 23c2535aeeb6fe69
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
-  introduction: 1ad35017129150de
+  introduction: ce50d870963e721b
   create-a-poll-template: 0f45a7ad047a2629
   save-a-poll-as-a-template: 21984df152c35d30
   start-a-new-template: d244c94e7d5412ea
   edit-a-default-template: 31ab2487b01f799b
   configure-the-template: d2289e2fc2da2dd1
   template-title-subtitle-and-help: 81d9f92e9c3d2111
-  voting-method: c107bbee95a5a73f
+  voting-method: 276f2c050569d579
   example-title-details-and-tags: 11df059e8583597d
-  response-options: 6ed4863f36fe86b0
-  duration-and-settings: 0b245b3569af6944
+  response-options: b6f54fcd8ad390d0
+  duration-and-settings: 901e70d7324f824c
   manage-the-template-list: e13999bd19011f62
   who-can-manage-templates: 12ac8de6d7c31643
 title: Omröstningsmallar
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: 31e8655901d220f4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 needs_review:
   duration-and-settings: use "kvorum" instead of "quorum" for "quorum"
@@ -47,7 +47,7 @@ Omröstningsmallar är återanvändbara utgångspunkter som visas när någon v�
 
 Använd den här sidan för att ställa in vilka mallar som är tillgängliga för en grupp eller skapa en mall för din egen process. För att välja en mall för en viss omröstning, se [Förslag](../proposals/) eller [Omröstningar](../proposal_types/). För att leda en hel beslutsprocess, se [Fatta beslut](/guides/making-decisions/).
 
-När du startar en omröstning väljer du fliken **Förslag** eller **Omröstning** och en mall som är tillgänglig för gruppen.
+När du startar en omröstning väljer du en mall från avsnittet **Förslag** eller **Omröstningar**.
 
 Mallen fyller i en introduktion, exempelinnehåll, alternativ och inställningar. Granska och redigera dessa utifrån ditt beslut innan du startar omröstningen. Att redigera en ny omröstning ändrar inte mallen.
 
@@ -100,12 +100,13 @@ Använd titeln och underrubriken för att förklara när mallen ska väljas. Lä
 Välj vad deltagarna behöver uttrycka och hur resultatet ska beräknas:
 
 - **Förslag**: ta ställning till ett påstående med fördefinierade ståndpunkter;
-- **Val**: välj ett eller flera alternativ;
-- **Poäng**: bedöm varje alternativ på en skala;
-- **Fördela**: fördela ett begränsat antal poäng;
-- **Rangordning**: ordna alternativen efter preferens;
-- **Tidsomröstning**: ange när du är tillgänglig; och
-- **STV**: rangordna kandidater i ett proportionellt val med flera vinnare.
+- **Flerval**: välj ett eller flera alternativ;
+- **Tidsomröstning**: ange när du är tillgänglig;
+- **O.s.a. för händelse**: schemalägg en händelse och bekräfta vilka som kommer;
+- **Prickomröstning**: fördela ett begränsat antal poäng;
+- **Betygsomröstning**: betygsätt varje alternativ på en skala;
+- **Rangordning**: ordna alternativen efter preferens; och
+- **Val**: rangordna kandidater i ett val med enkel överförbar röst (STV).
 
 När du ändrar röstningsmetoden ändras de fält och den resultatberäkning som är tillgängliga i mallen.
 
@@ -119,7 +120,7 @@ Använd hjälptexter i exempeltiteln och detaljfältet när varje omröstning be
 
 ### Svarsalternativ
 
-Metoder som Förslag och Val låter dig ställa in svarsalternativ. Välj pennikonen bredvid ett alternativ för att redigera:
+Metoder som Förslag och Flerval låter dig ställa in svarsalternativ. Välj pennikonen bredvid ett alternativ för att redigera:
 
 - **Alternativets namn**: den korta svarsetiketten;
 - **Ikon**: dess visuella markör;
@@ -134,7 +135,7 @@ Definiera alternativen så att deltagarna kan skilja dem åt utan att gissa. Bet
 
 Ange en standardvaraktighet som passar de flesta användningar av mallen. Författaren kan ändra stängningstiden för en enskild omröstning.
 
-Använd **Vem kan rösta?** för att välja vilken målgrupp som är förvald i [Hantera väljare](../manage_voters/) när någon startar en omröstning från den här mallen: **Alla i gruppen**, **Delegater** eller **Endast valda personer**.
+Använd **Vem kan rösta?** för att välja vilken målgrupp som är förvald i steg 2 (**Väljare**) när någon startar en omröstning från den här mallen: **Alla i gruppen**, **Delegater** eller **Endast valda personer**. Se [Hantera väljare](../manage_voters/).
 
 Andra standardinställningar styr resultatens synlighet, anonym röstning, [viktad röstning](../weighted_voting/), krav på anledning till rösten, påminnelser, [kvorum](../quorum/), [krav på röstandel](../vote_share_requirements/) och beteenden som är specifika för metoden. Se [Inställningar för förslag och omröstningar](../settings/) för mer information.
 

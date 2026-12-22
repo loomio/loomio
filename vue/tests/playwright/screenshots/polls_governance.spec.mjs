@@ -1,4 +1,5 @@
 import { test, expect, expectLabel, content } from '../screenshotFixtures.mjs';
+import { editor } from '../helpers/editor.mjs';
 
 const SUGGESTIONS = '.v-overlay--active .v-list:has(.recipients-autocomplete-suggestion)';
 const spotlight = (selector, padding = 14, radius = 16) => ({
@@ -20,11 +21,10 @@ async function setTextarea(textarea, value) {
 
 test('quorum_section', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_quorum?view=edit');
-  await page.locator('.poll-common-form__more-settings').click();
   await expect(page.locator('.poll-common-form__quorum-tip')).toBeVisible();
   await screenshot.captureRegion(
     'polls/quorum/quorum-section',
-    ['.poll-common-form__more-settings', '.poll-common-form__quorum-tip'],
+    ['.poll-common-form__settings', '.poll-common-form__quorum-tip'],
     {
       padding: 16,
       width: 1200,
@@ -61,20 +61,24 @@ test('weighted_member_weights', async ({ page, manual: screenshot }) => {
   await page.locator('.group-page-members-tab').click();
   await page.locator('.members-panel__edit-weights').click();
   await expect(page.locator('.member-weights-page')).toContainText(content.base.people.mateo.name);
-  await screenshot.captureElement('polls/weighted_voting/member-weights', '.group-page', {
-    width: 1200,
-    height: 1400,
-    spotlight: spotlight('.member-weights-page', 16, 16)
-  });
+  await screenshot.captureRegion(
+    'polls/weighted_voting/member-weights',
+    ['.group-page-members-tab', '.member-weights-page'],
+    {
+      padding: 16,
+      width: 1200,
+      height: 1400,
+      spotlight: spotlight('.member-weights-page', 16, 16)
+    }
+  );
 });
 
 test('weighted_poll_setting', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_weighted_voting?view=edit');
-  await page.locator('.poll-common-form__more-settings').click();
   await expect(page.locator('.poll-settings-weighted-voting')).toBeVisible();
   await screenshot.captureRegion(
     'polls/weighted_voting/poll-setting',
-    ['.poll-common-form__more-settings', '.poll-common-form__quorum-tip'],
+    ['.poll-common-form__settings', '.poll-common-form__quorum-tip'],
     {
       padding: 16,
       width: 1200,
@@ -146,12 +150,16 @@ for (const [name, votes] of [['first-vote-breakdown', 2], ['final-vote-breakdown
 // --- 4.18 Settings (P4) ---
 
 test('settings_proposal_new', async ({ page, manual: screenshot }) => {
-  await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=edit');
-  await expect(page.locator('.poll-common-form__more-settings')).toBeAttached();
+  await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=new');
+  await page.locator('.decision-tools-card__template--consensus').click();
+  await expect(page.locator('.poll-common-form__settings')).toBeVisible();
+  const poll = content.base.polls.winter_safety_motion;
+  await page.locator('.poll-common-form-fields__title input').fill(poll.title);
+  await editor(page.locator('.poll-common-form-fields__details')).fill(poll.details);
   await page.locator('.poll-common-form > .v-card-title').click();
   await screenshot.captureElement('polls/settings/proposal_new', '.poll-common-form', {
     width: 1100,
-    height: 2400,
+    height: 2800,
     clearSelection: true
   });
 });
@@ -166,11 +174,48 @@ test('settings_edit_option', async ({ page, manual: screenshot }) => {
   });
 });
 
+test('settings_voters', async ({ page, manual: screenshot }) => {
+  await page.setViewportSize({ width: 1100, height: 900 });
+  await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=new');
+  await page.locator('.decision-tools-card__template--consensus').click();
+  await expect(page.locator('.poll-common-form__settings')).toBeVisible();
+  const poll = content.base.polls.winter_safety_motion;
+  await page.locator('.poll-common-form-fields__title input').fill(poll.title);
+  await editor(page.locator('.poll-common-form-fields__details')).fill(poll.details);
+  await page.locator('.poll-common-form__submit').click();
+  await expect(page.locator('.poll-members-form .chip--select-multi')).toBeVisible();
+  await expect(page.locator('.poll-members-form .common-notifications-count')).toBeVisible();
+  await screenshot.captureElement('polls/settings/proposal_voters', '.poll-common-form', {
+    width: 1100,
+    height: 900,
+    clearSelection: true
+  });
+});
+
+test('settings_open_and_close', async ({ page, manual: screenshot }) => {
+  await page.setViewportSize({ width: 1100, height: 1000 });
+  await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=new');
+  await page.locator('.decision-tools-card__template--consensus').click();
+  await expect(page.locator('.poll-common-form__settings')).toBeVisible();
+  const poll = content.base.polls.winter_safety_motion;
+  await page.locator('.poll-common-form-fields__title input').fill(poll.title);
+  await editor(page.locator('.poll-common-form-fields__details')).fill(poll.details);
+  await page.locator('.poll-common-form__submit').click();
+  await expect(page.locator('.poll-members-form .chip--select-multi')).toBeVisible();
+  await page.locator('.poll-members-form__next-btn').click();
+  await expect(page.locator('.poll-schedule-modal')).toBeVisible();
+  await expect(page.locator('.poll-schedule-modal__notification-count')).toBeVisible();
+  await screenshot.captureElement('polls/settings/proposal_open_and_close', '.poll-common-form', {
+    width: 1100,
+    height: 1000,
+    clearSelection: true
+  });
+});
+
 test('settings_advanced', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=edit');
-  await page.locator('.poll-common-form__more-settings').click();
-  await expect(page.locator('.poll-common-form .v-expansion-panel')).toBeVisible();
-  await screenshot.captureElement('polls/settings/settings_advanced', '.poll-common-form .v-expansion-panel', {
+  await expect(page.locator('.poll-common-form__settings')).toBeVisible();
+  await screenshot.captureElement('polls/settings/settings_advanced', '.poll-common-form__settings', {
     width: 1100,
     height: 1600
   });
@@ -225,6 +270,7 @@ async function openManageVoters(page, height = 800) {
 
 test('manage_voters_suggestions', async ({ page, manual: screenshot }) => {
   const form = await openManageVoters(page, 1000);
+  await expect(form.locator('.poll-members-form__list .v-list-item').first()).toBeVisible();
   await form.locator('.recipients-autocomplete input[type="text"]').click();
   await expect(page.locator(SUGGESTIONS)).toBeVisible();
   await screenshot.captureRegion(

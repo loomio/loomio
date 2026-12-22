@@ -43,17 +43,17 @@ sections:
   example: 7cab9083deb72c59
   polls: 821dcd89b5460804
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   edit-poll-detailed-options: 2be9b78ff51be3ec
   soft-delete-poll: 740d74b8f48adfd8
@@ -119,17 +119,17 @@ generated:
   example: d59db1e3518d9a0d
   polls: f1a00b44fd6a22fd
   create-poll: 52dd41034481dc79
-  params-9: 897720b8d2e4be45
-  example-12: 6fc1c19591088e86
-  poll-many-options: 0070115d161308b7
-  poll-detailed-options: 278ded7c98673c51
+  params-9: fc16d6dc8f0294c8
+  example-12: 10a6c500676705e9
+  poll-many-options: 4a42d2859fcaece1
+  poll-detailed-options: 279846131cf8af8a
   show-poll: dea073ff5058b279
   example-13: ed4aedf21d9a563a
-  list-polls: 451d550e159e8e4a
+  list-polls: 6dfb232ac9242e88
   params-10: 9cd676b8ffd4f3be
   example-14: 7e254f0a6488b751
   edit-poll: 9c96cde3c5ad8e69
-  params-11: 0f2747f8298f5c46
+  params-11: 17bed77777247726
   example-15: 5aaa7a11bd600fe4
   edit-poll-detailed-options: 036d65d2676baf17
   soft-delete-poll: cfab86d2165523b5
@@ -155,9 +155,9 @@ title: Bruger-API
 title_source: c23fb6526b722360
 title_generated: bda74a17d9e0531b
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-12-09'
-source_revision: 193d8527ef01974a0182b345e261d711114e73dd
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 ---
 
@@ -728,7 +728,8 @@ Opret en afstemning som den bruger, API-nøglen tilhører.
 | `poll_options_attributes` | Alternativ til `options`: et array af objekter for muligheder med navne, betydninger, spørgsmål, ikoner og rækkefølge. Se [Opret en afstemning med detaljerede muligheder](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Streng, valgfri. Fælles spørgsmål til stemmebegrundelsen, som bruges af afstemningstyper uden særskilte spørgsmål til hver mulighed, såsom `poll`, `score` og `ranked_choice` |
 | `stance_reason_required` | Streng, standardværdi `optional`. Værdier: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. De sidste to gælder for ikonerne `disagree` og `block`. Anonyme afstemninger deaktiverer stemmebegrundelser |
-| `closing_at` | ISO 8601-streng eller null, standardværdi null. Eksempel: `2026-09-01T12:00:00Z`. Hvis null, er stemmeafgivelse deaktiveret, og afstemningen betragtes som under udarbejdelse |
+| `opening_at` | ISO 8601-streng eller null, standardværdi null. Eksempel: `2026-08-25T12:00:00Z`. Hvis null, forbliver stemmeafgivelsen lukket som et udkast. Angiv det aktuelle eller et tidligere tidspunkt (med en fremtidig `closing_at`) for at åbne med det samme, eller et fremtidigt tidspunkt for at planlægge åbningen |
+| `closing_at` | ISO 8601-streng eller null, standardværdi null. Eksempel: `2026-09-01T12:00:00Z`. Skal ligge i fremtiden, for at stemmeafgivelsen kan åbne |
 | `specified_voters_only` | Boolesk værdi, valgfri, standardværdi false. Hvis true, kan kun de angivne personer stemme. Hvis false, inviteres alle i gruppen til at stemme |
 | `hide_results` | Streng, valgfri, standardværdi `off`. Værdier: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Boolesk værdi, standardværdi false. Vis mulighederne for vælgerne i tilfældig rækkefølge |
@@ -755,6 +756,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -766,7 +768,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Opret et udkast til en afstemning med mange muligheder
 
-Send alle navne på muligheder i arrayet `options`. Hvis du udelader `closing_at`, oprettes en afstemning under udarbejdelse med stemmeafgivelse deaktiveret; det skjuler ikke afstemningen for personer, der kan læse dens tråd. Tilføj en fremtidig `closing_at`, når du er klar til at åbne for stemmeafgivelse.
+Send alle navne på muligheder i arrayet `options`. Hvis du udelader `opening_at` (eller `closing_at`), oprettes et uåbnet udkast til en afstemning med stemmeafgivelse deaktiveret; det skjuler ikke afstemningen for personer, der kan læse dens tråd. Angiv `opening_at` og en fremtidig `closing_at`, når du er klar til at åbne for stemmeafgivelse.
 
 Tilføj alle dine navne på muligheder til arrayet:
 
@@ -861,7 +863,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Disse eksempler udelader `closing_at`, så stemmeafgivelse forbliver deaktiveret, indtil en fremtidig slutdato er angivet.
+Disse eksempler udelader `opening_at` og `closing_at`, så stemmeafgivelse forbliver deaktiveret, indtil de er angivet.
 
 <!-- translation-section: show-poll -->
 
@@ -888,7 +890,7 @@ Vis de afstemninger i en gruppe, som brugeren med API-nøglen kan se, herunder s
 
 For at vise beslutningsstatus sammen med diskussioner skal du hente diskussioner og afstemninger for samme gruppe (brug `status=all` for afstemninger) og sammenholde deres `topic_id`-værdier. Hent alle sider med `limit` og `offset`. En diskussion kan have flere afstemninger, så vælg, hvilken afstemning der bestemmer den viste status, for eksempel den senest oprettede afstemning.
 
-En `closed_at`-værdi, der ikke er null, angiver en lukket afstemning, og en `closing_at`-værdi på null angiver en kladde. Når en afstemning har en konklusion, identificerer dens `current_outcome_id` en post i svarets `outcomes`-array; sammenhold denne posts `poll_id` med afstemningens `id`.
+En `closed_at`-værdi, der ikke er null, angiver en lukket afstemning, og en `opened_at`-værdi på null angiver en uåbnet afstemning (planlagt, hvis `opening_at` er angivet, ellers en kladde). Når en afstemning har en konklusion, identificerer dens `current_outcome_id` en post i svarets `outcomes`-array; sammenhold denne posts `poll_id` med afstemningens `id`.
 
 For en enkelt diskussion kan du også [læse elementerne i dens tråd](#read-thread) med `GET /api/user0/threads/:topic_id/items`. Dette returnerer trådens afstemninger og konklusioner sammen med dens øvrige elementer. Hent alle sider for at få hele tråden med.
 
@@ -937,6 +939,7 @@ Rediger en afstemning som brugeren med API-nøglen. De samme rettigheder gælder
 | `poll_options_attributes` | Alternativ til `options`. Opdater detaljerede objekter for muligheder via `id`, tilføj objekter uden et `id`, eller fjern en mulighed med `id` og `_destroy: true`. Udeladte muligheder forbliver uændrede |
 | `reason_prompt` | Opdateret fælles spørgsmål til begrundelsen for afstemningstyper uden særskilte spørgsmål for hver mulighed |
 | `stance_reason_required` | Opdateret krav til begrundelse; de samme værdier gælder som ved oprettelse af en afstemning |
+| `opening_at` | ISO 8601-streng eller null. Angiv det aktuelle eller et tidligere tidspunkt (med mindst én vælger og en fremtidig `closing_at`) for at åbne for stemmeafgivelse med det samme, eller et fremtidigt tidspunkt for at planlægge åbningen |
 | `closing_at` | ISO 8601-streng eller null |
 | `recipient_audience` | `group` eller null. Hvis værdien er `group`, får hele gruppen besked |
 | `recipient_user_ids` | Array af bruger-ID'er, der skal have besked eller inviteres |

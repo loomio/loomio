@@ -8,7 +8,7 @@ class VersionHistoryTest < ActiveSupport::TestCase
     @user = users(:user)
     @group = groups(:group)
     @poll = PollService.create(params: {
-      title: "Weighted", poll_type: "proposal", closing_at: 3.days.from_now,
+      title: "Weighted", poll_type: "proposal", opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id, weighted_voting: true, poll_option_names: %w[Agree Disagree]
     }, actor: @admin)
   end
@@ -100,7 +100,7 @@ class VersionHistoryTest < ActiveSupport::TestCase
 
   test "stances are not versioned while poll results are unavailable" do
     hidden_poll = PollService.create(params: {
-      title: "Hidden", poll_type: "proposal", closing_at: 3.days.from_now,
+      title: "Hidden", poll_type: "proposal", opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id, hide_results: "until_closed", weighted_voting: true,
       poll_option_names: %w[Agree Disagree]
     }, actor: @admin)

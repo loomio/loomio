@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: d3b38c880c761208
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 4a57460d6c174685
+  introduction: d3e51790594681f6
   contacting-someone-via-a-direct-discussion: 28efa91e6e7f8225
 title: Fils directes
 title_source: 565588ff02b16f9f
 title_generated: '0090bbe243dcb613'
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Els fils directes admeten els mateixos comentaris, enquestes i eines de format q
 
 ![Un formulari de fil directe amb Ryan Tane al camp Convida i sense selector de grup](direct-discussion-example.png)
 
-Per iniciar una enquesta directa independent, obre **Enquestes** dins de **Directes** i tria **Nova enquesta directa**. Una enquesta directa només és visible per a les persones que convides. Després de crear-la, fes servir [Gestiona els votants](/en/user_manual/polls/manage_voters) per convidar persones o adreces electròniques.
+Per iniciar una enquesta directa independent, obre **Enquestes** dins de **Directes** i tria **Nova enquesta directa**. Una enquesta directa només és visible per a les persones que convides. Afegeix persones o adreces electròniques al pas 2 (**Votants**) mentre crees l'enquesta, o obre [Gestiona els votants](/en/user_manual/polls/manage_voters) després.
 
 ![Directes a la barra lateral mostrant els fils directes](direct-discussion-sidebar.png)
 

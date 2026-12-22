@@ -1,22 +1,22 @@
 ---
 title: Szavazati arányra vonatkozó követelmények
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  detailed-example: 6d0ad050c296a5ae
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 3b2e52b67498843d
   eligible-voters-and-votes-cast: d34ee034114ffefd
   different-vote-share-requirements: bddc34750b236dbc
-  detailed-example: b43da3e11cde793a
-  exclude-from-votes-cast: 40d887a915aa279e
+  detailed-example: 2a6ca253c69aca77
+  exclude-from-votes-cast: 7e70b51b9056fa0f
 title_source: a654891ca817844e
 title_generated: 899d1458530748ec
 ---
@@ -49,7 +49,7 @@ A leadott szavazatokon alapuló követelmény csak a beküldött szavazatokat ve
 
 ## Lehetőség kizárása a leadott szavazatokból
 
-Jelöld be a **Kizárás a leadott szavazatokból** jelölőnégyzetet egy lehetőségnél – leggyakrabban a **Tartózkodik** lehetőségnél –, ha a szabályaitok szerint a tartózkodások beleszámítanak a részvételbe és a határozatképességbe, de nem számítanak bele a leadott szavazatok százalékos arányába.
+Jelöld be a **Csak a határozatképességbe számít** jelölőnégyzetet egy **Tartózkodik** lehetőségnél, ha a szabályaitok szerint a tartózkodások beleszámítanak a részvételbe és a határozatképességbe, anélkül hogy csökkentenék a többi lehetőségre leadott szavazatok százalékos arányát.
 
 Például egy **Igen**, **Nem** és **Tartózkodik** lehetőségeket tartalmazó javaslatban, ha kizárod a **Tartózkodik** lehetőséget a leadott szavazatokból, és az **Igen** lehetőségnél a **Leadott szavazatok** **Több mint 50%** követelményét állítod be, a javaslat akkor megy át, ha többen szavaznak az **Igen** lehetőségre, mint a **Nem** lehetőségre, függetlenül attól, hányan választják a **Tartózkodik** lehetőséget. Aki a **Tartózkodik** lehetőségre szavaz, továbbra is beleszámít a részvételbe és a határozatképességbe.
 
@@ -77,14 +77,14 @@ Egy [szavazási sablonhoz](/en/user_manual/polls/poll_templates/) is hozzáadhat
 
 Az All Hands Sailing Club egy alapszabály-módosító indítványról szavaz, amely a 2026–27-es éves tagdíjat 165 dollárban (normál) és 75 dollárban (diák- és szociális kedvezményes) állapítja meg. Öt bizottsági tag jogosult szavazni.
 
-A klub alapszabálya a jogosult szavazók legalább 75 százalékának egyetértését követeli meg. Ryan szerkeszti a javaslat **Egyetért** lehetőségét, bekapcsolja a szavazati arányra vonatkozó követelményt, és **A Jogosult szavazók legalább 75%-a** értékre állítja.
+A klub alapszabálya **60 százalékos határozatképességi küszöböt** (öt tagból legalább három szavazását) és **a leadott szavazatok legalább 75 százalékának** egyetértését követeli meg. Ryan szerkeszti a javaslat **Egyetért** lehetőségét, bekapcsolja a szavazati arányra vonatkozó követelményt, és **A Leadott szavazatok legalább 75%-a** értékre állítja.
 
-![Az Egyetértek lehetőség, amelyhez a jogosult szavazók legalább 75 százalékának támogatása szükséges, a Jogosult szavazók és a Leadott szavazatok választójával](./agree-vote-option.png)
+![Az Egyetért lehetőség, amelyhez a leadott szavazatok legalább 75 százalékának támogatása szükséges, a Leadott szavazatok és a Jogosult szavazók választójával](./agree-vote-option.png)
 
-Ryan 60 százalékos határozatképességi küszöböt is beállít. Ryan és Jo egyetértő szavazatot ad le. Minden beküldött szavazat támogatja a javaslatot, de ezek a jogosult szavazók mindössze 40 százalékát képviselik, így egyik követelmény sem teljesül.
+Ryan 60 százalékos határozatképességi küszöböt is beállít. Ryan és Jo egyetértő szavazatot ad le. Az **Egyetért** eléri a leadott szavazatok 100 százalékát – ezzel teljesíti a 75 százalékos szavazati arányra vonatkozó követelményt –, de a részvétel mindössze 40 százalékos, így a 60 százalékos határozatképességi küszöb még nem teljesül.
 
-![Öt emberből ketten adtak le egyetértő szavazatot, és egyik követelmény sem teljesült](./first-vote-breakdown.png)
+![Öt emberből ketten adtak le egyetértő szavazatot, teljesítve a 75 százalékos szavazati arányra vonatkozó követelményt, de a 60 százalékos határozatképességi küszöböt még nem](./first-vote-breakdown.png)
 
-Ezután Hannah és Tessa egyetért, Liam pedig nem ért egyet. Mind az öt ember szavazott, így teljesült a határozatképességi követelmény, és az öt jogosult szavazóból négy egyetért. A 80 százalékos egyetértési arány meghaladja az előírt 75 százalékos szavazati arányt, ezért mindkét követelmény mellett zöld pipa jelenik meg.
+Ezután Hannah és Tessa egyetért, Liam pedig nem ért egyet. Mind az öt ember szavazott (100 százalékos részvétel, amellyel teljesül a 60 százalékos határozatképességi küszöb), és az öt leadott szavazatból négy egyetértő (80 százalék, amely meghaladja az előírt 75 százalékos szavazati arányt), ezért mindkét követelmény mellett zöld pipa jelenik meg.
 
 ![Mind az öt ember szavazott, és mindkét követelmény teljesült](./final-vote-breakdown.png)

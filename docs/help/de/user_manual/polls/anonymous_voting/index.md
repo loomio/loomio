@@ -1,21 +1,21 @@
 ---
 title: Anonyme Abstimmung
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -25,15 +25,15 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: e64e1170824224fc
-  how-anonymous-voting-protects-voters: 843c7d2a1ff40c20
+  how-anonymous-voting-protects-voters: 4cb06d1bc52bfeac
   while-voting-is-open: 261e14c3349cc8ab
   votes-cannot-be-changed: bdc6a2381af7a784
   why-anonymous-votes-do-not-have-reasons: 88915d03a526c74e
-  results-and-exports: 6177b414e4f65245
-  participation-verification: 1d679d9c208f85c2
+  results-and-exports: 2c22dec680ef838a
+  participation-verification: b24191580c7eade2
   reminders: 229b2f29a527df20
   what-coordinators-and-administrators-can-see: f081886e3d48c939
-  limits-of-anonymous-voting: 865440939c18a07f
+  limits-of-anonymous-voting: dcffcaf8a2356b73
   questions: 35697f4e2def282c
   can-a-coordinator-see-how-i-voted: b7b2a0f33163d87c
   can-i-see-my-vote-after-submitting-it: 9399d73b5edcfc15
@@ -70,7 +70,7 @@ Keine gemeinsame Kennung verbindet diese Datensätze. Bei abgegebenen Stimmen we
 
 Diese Trennung erfolgt beim Speichern der Stimme. Sie beruht nicht allein darauf, Namen in der Benutzeroberfläche auszublenden.
 
-![Die Einstellung „Anonyme Abstimmung“ unter „Weitere Einstellungen“ beim Erstellen einer Abstimmung](anonymous_setting.png)
+![Die Einstellung „Anonyme Abstimmung“ beim Erstellen einer Abstimmung](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,6 +116,8 @@ Nachdem die Abstimmung beendet wurde, berechnet Loomio das Ergebnis aus den getr
 
 Loomio veröffentlicht keine Stimmenkennungen, keine Reihenfolge der Stimmabgabe und keine Zeitpunkte der Stimmabgabe. Exporte von Abstimmungen enthalten nur zusammengefasste Ergebnisse statt einer Zeile für jede Stimme. Die einzige Ausnahme ist eine beendete STV-Wahl, die für eine erneute Auszählung im BLT-Format exportiert werden kann. Ein BLT-Export listet die Rangfolgen der Kandidierenden auf, wobei übereinstimmende Stimmzettel zusammengefasst werden. Identitäten der Abstimmenden und Metadaten der Stimmzettel sind nicht enthalten.
 
+Wenn bei einer anonymen Abstimmung auch die [gewichtete Abstimmung](/en/user_manual/polls/weighted_voting) aktiviert ist, kannst du unter **Abstimmende verwalten** Abstimmende hinzufügen, einzelne Stimmgewichte anpassen oder Abstimmende entfernen, bevor die Abstimmung beginnt. Sobald die Abstimmung beginnt, werden die Stimmgewichte dauerhaft gesperrt und jede Stimmabgabe wird direkt zu den gewichteten Summen der jeweiligen Optionen addiert, statt als einzelner Stimmzettel gespeichert zu werden. Nachdem die Abstimmung beendet wurde, zeigt das Ergebnis nur die gewichteten Summen an, ohne die Anzahl der Abstimmenden pro Option.
+
 Eine anonyme Abstimmung kann nach ihrem Ende nicht wieder geöffnet werden.
 
 <!-- translation-section: participation-verification -->
@@ -128,11 +130,11 @@ Wähle **Stimmen ansehen**, um die Liste zu sehen. Sie zeigt immer, wer stimmber
 
 ![Die Teilnahmeliste unter „Stimmen ansehen“ bei einer beendeten anonymen Abstimmung, die die Stimmberechtigten zeigt, ohne ihre Auswahl offenzulegen](anonymous_view_votes.png)
 
-Mitglieder der Gruppe und die Abstimmenden sehen außerdem, wann die einzelnen Personen der Gruppe beigetreten sind und wer sie eingeladen hat. Gruppenadmins sehen auch die E-Mail-Adressen, um Personen mit demselben Namen unterscheiden zu können.
+Mitglieder der Gruppe und die Abstimmenden sehen außerdem, wann die einzelnen Personen der Gruppe beigetreten sind und wer sie eingeladen hat. Gruppenadmins sehen auch die E-Mail-Adressen, um Personen mit demselben Namen unterscheiden zu können. Bei gewichteten anonymen Abstimmungen sehen Admins das Stimmgewicht aller Abstimmenden, und alle Abstimmenden sehen ihr eigenes Stimmgewicht.
 
 Da alle, die das Ergebnis sehen können, auch sehen können, wer abgestimmt hat, kann ein einseitiges Ergebnis erkennen lassen, wie Personen abgestimmt haben. Wenn beispielsweise jede Stimme auf Zustimmung lautet, haben alle Personen, die abgestimmt haben, zugestimmt.
 
-Admins können stimmberechtigte Personen hinzufügen, solange die Abstimmung offen ist, auch nachdem andere Personen bereits abgestimmt haben. Bereits hinzugefügte Abstimmende können nicht aus einer anonymen Abstimmung entfernt werden.
+Admins können stimmberechtigte Personen hinzufügen, bevor oder solange die Abstimmung offen ist, auch nachdem andere Personen bereits abgestimmt haben. Abstimmende können aus einer anonymen Abstimmung nur entfernt werden, bevor die Abstimmung beginnt.
 
 <!-- translation-section: reminders -->
 
@@ -167,7 +169,7 @@ Mit den Funktionen der Anwendung können sie Folgendes nicht sehen:
 
 Anonymes Abstimmen verhindert, dass Personen, die Loomio nutzen, eine Stimme mit der abstimmenden Person verknüpfen. Es bietet keinen kryptografischen Schutz gegenüber Personen, die den Server betreiben und die Datenbank, Sicherungskopien, Serverprotokolle, den Prozessspeicher, den Netzwerkverkehr oder veränderten Code untersuchen können.
 
-Auch das Ergebnis selbst kann Hinweise liefern. Eine kleine Gruppe, ein einstimmiges Ergebnis, eine einzigartige Kombination ausgewählter Optionen oder Kommentare, die außerhalb der Abstimmung geteilt werden, können Rückschlüsse auf die Stimme einer Person erleichtern.
+Auch das Ergebnis selbst kann Hinweise liefern. Eine kleine Gruppe, ein einstimmiges Ergebnis, eine einzigartige Kombination ausgewählter Optionen, eindeutige oder große Stimmgewichte oder Kommentare, die außerhalb der Abstimmung geteilt werden, können Rückschlüsse auf die Stimme einer Person erleichtern.
 
 Berücksichtige die Größe der Gruppe und die Sensibilität der Entscheidung, bevor du dich auf anonymes Abstimmen auf Anwendungsebene verlässt.
 

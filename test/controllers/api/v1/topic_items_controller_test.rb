@@ -36,7 +36,7 @@ class Api::V1::TopicItemsControllerTest < ActionController::TestCase
     sign_in @user
     poll = PollService.create(params: {
       topic_id: @discussion.topic_id, title: 'Open poll outside the window', poll_type: 'proposal',
-      poll_option_names: %w[Agree Disagree], closing_at: 3.days.from_now
+      poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     comments = 35.times.map do |i|
       CommentService.create(comment: Comment.new(parent: @discussion, body: "Reply #{i}"), actor: @admin)
@@ -212,7 +212,7 @@ class Api::V1::TopicItemsControllerTest < ActionController::TestCase
       topic_id: @discussion.topic_id,
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     later_event = nil
     CommentService.create(comment: Comment.new(parent: @discussion, body: "After poll"), actor: @admin) { |created_topic_item| later_event = created_topic_item }
@@ -232,7 +232,7 @@ class Api::V1::TopicItemsControllerTest < ActionController::TestCase
       poll = PollService.create(params: {
         title: 'Template source', poll_type: 'proposal', group_id: @group.id,
         topic_id: (standalone ? nil : @discussion.topic_id),
-        poll_option_names: %w[Agree Disagree], tags: ['Consent'], closing_at: 3.days.from_now
+        poll_option_names: %w[Agree Disagree], tags: ['Consent'], opening_at: Time.current, closing_at: 3.days.from_now
       }, actor: @admin)
       CommentService.create(comment: Comment.new(parent: poll, body: 'Later activity'), actor: @admin)
       TopicReader.for(user: @user, topic: poll.topic).viewed!(poll.topic.items.pluck(:sequence_id))
@@ -259,7 +259,7 @@ class Api::V1::TopicItemsControllerTest < ActionController::TestCase
         topic_id: @discussion.topic_id,
         group_id: @group.id,
         poll_option_names: %w[agree disagree],
-        closing_at: 3.days.from_now
+        opening_at: Time.current, closing_at: 3.days.from_now
       }, actor: @admin)
     end
 
@@ -289,7 +289,7 @@ class Api::V1::TopicItemsControllerTest < ActionController::TestCase
       topic_id: @discussion.topic_id,
       group_id: @group.id,
       poll_option_names: %w[agree disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     unread_event = nil
     CommentService.create(
@@ -400,7 +400,7 @@ class Api::V1::TopicItemsControllerTest < ActionController::TestCase
       poll_type: "proposal",
       topic_id: @discussion.topic_id,
       specified_voters_only: true,
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: %w[agree disagree]
     }, actor: @user)
     poll.update!(closed_at: 1.day.ago)

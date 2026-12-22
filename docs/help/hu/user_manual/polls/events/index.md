@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 68d81fe3e473b83b
+  introduction: 04da7db2d83c6b55
   schedule: a27a6022edcb21e8
   attendance: e6815669b7cb15d9
   changes: 929c766f9d66b608
-title: Események
-title_source: 8d14f6e72de8f18a
-title_generated: 79c295f2bc76942a
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Esemény visszajelzés
+title_source: f9d5e50989eec0cc
+title_generated: 49f4a5e7ca4a617e
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Események
 
-Használd az **Esemény** funkciót egy esemény ütemezéséhez és a résztvevők visszaigazolásához. Az Események teljes körű naptárintegrációt kínálnak: a meghívottak szabványos naptármeghívót (`.ics`) kapnak, amelyet közvetlenül a naptáralkalmazásukban elfogadhatnak, bizonytalanként megjelölhetnek vagy elutasíthatnak – illetve válaszolhatnak a Loomióban a **Megyek**, **Talán** vagy **Nem vesz részt** lehetőséggel.
+Használd az **Esemény visszajelzés** funkciót egy esemény ütemezéséhez és a résztvevők visszaigazolásához. Az Események teljes körű naptárintegrációt kínálnak: a meghívottak szabványos naptármeghívót (`.ics`) kapnak, amelyet közvetlenül a naptáralkalmazásukban elfogadhatnak, bizonytalanként megjelölhetnek vagy elutasíthatnak – illetve válaszolhatnak a Loomióban a **Megyek**, **Talán** vagy **Nem vesz részt** lehetőséggel.
 
-Válaszd az **Esemény** lehetőséget szavazás indításakor, válaszd az **Esemény létrehozása** lehetőséget a [csoport- vagy áttekintési naptárból](/en/user_manual/groups/calendar), vagy válaszd az **Esemény létrehozása** lehetőséget egy [időpontszavazás következtetésénél](/en/user_manual/polls/meeting_polls#share-an-outcome). Az időpontszavazás megtalálja a legjobb időpontot; az Esemény pedig megkéri a résztvevőket, hogy igazolják vissza a részvételüket a kiválasztott időpontra.
+Válaszd az **Esemény visszajelzés** lehetőséget szavazás indításakor, válaszd az **Esemény létrehozása** lehetőséget a [csoport- vagy áttekintési naptárból](/en/user_manual/groups/calendar), vagy válaszd az **Esemény létrehozása** lehetőséget egy [időpontszavazás következtetésénél](/en/user_manual/polls/meeting_polls#share-an-outcome). Az időpontszavazás megtalálja a legjobb időpontot; az Esemény pedig megkéri a résztvevőket, hogy igazolják vissza a részvételüket a kiválasztott időpontra.
 
 <!-- translation-section: schedule -->
 

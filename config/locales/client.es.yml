@@ -209,14 +209,14 @@ es:
     proposal: propuesta
     count: Apuntarse
     check: toma de pulso
-    poll: sondeo
     dot_vote: votación por puntos
     meeting: Coordinación de horario
     ranked_choice: votación preferencial
-    score: Encuesta de puntuación
     question: ronda de preguntas
-    stv: Elecciones STV
     event: evento
+    poll: opción múltiple
+    stv: elección
+    score: encuesta de puntuación
   common:
     value: "%{value}"
     admin_menu: Menú de administración
@@ -1125,6 +1125,8 @@ es:
       poll_announced:
         title: Invitación a votar
         helptext: "¿A quién te gustaría invitar a votar?"
+      added_without_notification: Se añadirá a %{count} personas sin notificación.
+      added_without_notification_singular: Se añadirá a 1 persona sin notificación.
     members_list:
       title: Compartido con
       last_notified: Notificado
@@ -2111,14 +2113,14 @@ es:
     check_title: Toma de pulso
     poll_title: 'Encuesta '
     meeting: Reunión
-    score_title: Encuesta de puntuación
     dot_vote_title: Voto de puntos
     meeting_title: Coordinar horario
     ranked_choice_title: Votación preferencial
     gradients_of_agreement_title: Gradientes de concordancia
     majority_title: Mayoría
-    stv_title: Elecciones STV
     event_title: Evento
+    score_title: Encuesta de puntuación
+    stv_title: Elección
   poll_option_form:
     edit_option: Opción editar
     option_name: Nombre de la opción
@@ -2127,9 +2129,7 @@ es:
     icon: Icono
     meaning: Significado
     please_select_an_icon: Selecciona un icono
-    meaning_hint: Una frase que explique lo que significa elegir esta opción
     prompt: Mensaje de motivo
-    prompt_hint: Una pregunta para incitar a los votantes a proporcionar tu razonamiento o reconsiderar tu posición.
     thumb_up: Pulgar hacia arriba
     thumb_down: Pulgar hacia abajo
     thumb_sideways: Pulgar hacia un lado
@@ -2167,10 +2167,6 @@ es:
     less_than: Menos de
     must_be_less_than_100: Debe ser menor que 100%
     must_be_greater_than_0: Debe ser mayor que 0%
-    exclude_from_votes_cast: Excluir de los votos emitidos
-    exclude_from_votes_cast_hint: Sigue contando para el quórum, pero se excluye del '% de los votos emitidos'
-    exclude_from_vote_weight_cast_hint: Sigue contando para el quórum, pero se excluye del '% del peso del voto emitido'
-    excluded_from_votes_cast: Excluida de los votos emitidos
     requirement_excluding: "%{requirement} (excluyendo %{excluded})"
     name_gt_eligible_vote_weight: "%{name} necesita más del %{percent}% del peso del voto elegible"
     name_lt_eligible_vote_weight: "%{name} debe recibir menos del %{percent}% del peso del voto elegible"
@@ -2184,6 +2180,11 @@ es:
     name_gt_voter_percent: "%{name} necesita más del %{percent}% de los votantes elegibles"
     name_lt_score_percent: "%{name} debe recibir menos del %{percent}% de los votos emitidos"
     name_lt_voter_percent: "%{name} debe recibir menos del %{percent}% de los votantes elegibles"
+    meaning_hint: Una o dos frases opcionales que expliquen qué significa elegir esta opción
+    prompt_hint: Indicación opcional que ven los votantes al explicar su voto
+    exclude_from_votes_cast: Contar solo para el quórum
+    exclude_from_votes_cast_hint: No diluye los porcentajes de las demás opciones
+    excluded_from_votes_cast: Cuenta solo para el quórum
   poll_common:
     write_your_response: Escribe tu respuesta
     rank_at_least_one_candidate: Ordena al menos un candidato
@@ -2434,6 +2435,7 @@ es:
     anonymous_voting_participant_notice: La votación es anónima. No puedes revisar ni cambiar tu voto después de enviarlo. Los resultados no estarán disponibles hasta que haya finalizado la votación.
     votes_have_different_weights: En esta encuesta, los votos tienen diferente ponderación, por lo que algunos cuentan más que otros.
     no_voters_yet: Aún no se han añadido votantes a esta %{poll_type}.
+    voting_not_open_yet: La votación aún no se ha abierto
   poll_common_collapsed:
     by_who: por %{name}
   poll_common_calendar_invite:
@@ -2596,7 +2598,6 @@ es:
   poll_meeting_time_field:
     add_time_slot: Añadir intervalo de tiempo
     new_time_slot: Nuevo horario
-    closing_hour: Hora de finalización
   poll_proposal_vote_form:
     default_reason_placeholder: Explica tu razonamiento
     abstain_reason_placeholder: Deja que la gente sepa por qué te estás absteniéndote de esta decisión
@@ -3075,21 +3076,22 @@ es:
       question_hint: Invita preguntas y comentarios sobre tu propuesta.
       show_thumbs: Muestra de pulgares
       show_thumbs_hint: Los votantes eligen entre el pulgar hacia arriba, hacia abajo, hacia un lado o la mano hacia arriba.
-      choose: Elegir
       simple_poll: Encuesta simple
       choose_hint: Los votantes eligen la mejor opción (u opciones)
-      score: Puntuar
       score_hint: Los votantes asignan una puntuación a cada opción
-      allocate: Asignar
       allocate_hint: Los votantes asignan un presupuesto de puntos entre las opciones
       ranked_choice: Elección ordenada
       ranked_choice_hint: Los votantes ordenan las opciones desde la más preferida hasta la menos preferida
       time_poll: Encuesta de horario
       time_poll_hint: Los votantes indican cuándo están disponibles para reunirse
-      rank: Ordenar
       time: Tiempo
-      stv: Elecciones STV
-      stv_hint: Elegir a varios ganadores proporcionalmente mediante el voto único transferible.
+      choose: Opción múltiple
+      rank: Votación preferencial
+      score: Encuesta de puntuación
+      allocate: Votación por puntos
+      stv: Elección
+      stv_hint: Elige a uno o más ganadores con voto único transferible (STV)
+      event_rsvp: Asistencia al evento
     process: Proceso
     process_name: Título de la plantilla
     process_name_hint: "¿Cómo se llama esta plantilla? Por ejemplo, asesoramiento sobre roles, control de temperatura, aprobación de actas."
@@ -3118,8 +3120,6 @@ es:
     stance_reason_disabled: Desactivado
     stance_reason_is_required: Proporciona un motivo con tu voto
     limit_reason_length: Limitar el motivo a un máximo de 500 caracteres
-    save_poll: Guardar encuesta
-    start_poll_type: Inicio %{poll_type}
     share_poll_type: Compartir %{poll_type}
     update: Actualizar
     add_voters: Agregar votantes
@@ -3127,7 +3127,6 @@ es:
     no_notifications_warning: No se notificará a los votantes. Esto es útil si se realizan muchas encuestas y se planea notificar a todos más adelante.
     count_voters_added: "%{count} votantes añadidos"
     poll_type_created: "%{poll_type} creado"
-    poll_type_started: "%{poll_type} iniciado"
     poll_type_updated: "%{poll_type} actualizado"
     reason_prompt: Indicación de la razón
     each_option_has_own_reason_prompt: Cada opción tiene su propia explicación. Edita una opción para ver o cambiar tu explicación.
@@ -3144,10 +3143,6 @@ es:
     hide_results_description: Si quieres que la gente vote sin ver cómo han votado los demás, puedes ocultar los resultados.
     process_helptext: Nombra y describe el proceso que se está utilizando para ejecutar esta encuesta.
     reminder_helptext: Envía una notificación de "Cierre pronto" 24 horas antes de la fecha límite. Esto puede aumentar la participación y brindar una oportunidad para que las personas reconsideren tu postura.
-    voting_duration: Duración
-    voting_duration_hint: "¿Cuando se abre y cuando se cierra la votación?"
-    more_settings: Más configuraciones
-    create_poll_type: Crear %{poll_type}
     notify_voters_when_voting_opens: Notificar a los votantes cuando se abre la votación
     voters_notified_when_opens: Los votantes serán notificados cuando se abra la votación.
     who_may_vote: "¿Quién puede votar en esta %{poll_type}?"
@@ -3182,7 +3177,6 @@ es:
     set_all_vote_weights_the_same: Establecer todos los pesos de voto iguales
     member_vote_weights_hint: Los votantes que no pertenecen actualmente a ningún grupo obtienen un peso de voto de 1
     weighted_voting: Votación ponderada
-    weighted_voting_is_not_available_with_anonymous_voting: La votación ponderada no está disponible con la votación anónima
     use_weighted_voting: Usar votación ponderada
     weighted_voting_off_warning: Al desactivar la votación ponderada, el peso de cada voto se establece en 1. Cualquier peso de voto que hayas modificado para esta encuesta se perderá.
     weighted_voting_on_group: Al activar la votación ponderada, se copia el peso de voto predeterminado de cada miembro. Los demás votantes obtienen un peso de voto de 1.
@@ -3201,6 +3195,31 @@ es:
     new_group_members_receive_votes: Los nuevos miembros del grupo reciben un voto automáticamente
     new_thread_members_receive_votes: Los nuevos miembros del hilo reciben un voto automáticamente
     no_delegates_in_group_hint: Esta plantilla selecciona delegados por defecto, pero aún no hay miembros de este grupo marcados como delegados.
+    anonymous_weighted_voting_note: Con la votación anónima, los resultados muestran solo los totales ponderados y los pesos del voto se bloquean al abrirse la votación. Los pesos distintos o altos aún pueden revelar cómo votaron algunas personas.
+    wizard_steps_label: Pasos para configurar la encuesta
+    wizard_step_details: Detalles
+    wizard_step_voters: Votantes
+    wizard_step_open_and_close: Apertura y cierre
+    next_voters: 'Siguiente: Votantes'
+    next_open_and_close: 'Siguiente: Apertura y cierre'
+    open_and_close: Apertura y cierre
+    change_closing_time: Cambiar hora de cierre
+    when_does_voting_open: "¿Cuándo se abre la votación?"
+    when_does_voting_close: "¿Cuándo se cierra la votación?"
+    voting_opened_at: Votación abierta %{time}
+    open_voting: Abrir votación
+    open_voting_now: Abrir votación ahora
+    schedule_opening_time: Programar hora de apertura
+    schedule_voting: Programar votación
+    save_as_draft_open_later: Guardar como borrador (abrir después)
+    save_draft: Guardar borrador
+    poll_saved_as_draft: Guardada como borrador
+    save_as_draft_hint: La encuesta se guardará sin abrir y sin notificar a nadie. Puedes editar los detalles, ajustar los pesos del voto y abrir la votación cuando quieras.
+    custom_weights_draft_hint: Para definir pesos del voto personalizados antes de abrir la votación, elige Guardar como borrador en el siguiente paso.
+    direct_poll_self_voter_hint: Se te incluirá como votante automáticamente. Añade por nombre o correo a cualquier otra persona que quieras invitar.
+    add_voters_before_opening: Añade al menos un votante antes de abrir la votación
+    voting_opened: Votación abierta
+    voting_scheduled: Votación programada
   poll_receipts_page:
     participation_status_requires_min_votes: Esto muestra quién tenía derecho a votar. Solo se muestra si cada persona votó cuando han votado al menos %{count} personas.
     see_votes_if_quorum_reached: Si la votación se ha cerrado y se ha alcanzado el quórum, podrás ver quién emitió tu voto.
@@ -3308,11 +3327,8 @@ es:
     oauth_cancelled: Se canceló el inicio de sesión
     switching_accounts: Cambiando de cuenta. Inicia sesión con los datos de tu nueva cuenta.
   poll_common_opening_at_field:
-    voting_opens_immediately: La votación se abre inmediatamente
     opening_date: Fecha de apertura
     opening_hour: Horario de apertura
-    scheduled_hint: La encuesta será visible pero no se podrá votar hasta la hora de apertura.
-    draft_hint: Esta encuesta se guardará como borrador. Establece una fecha de inicio o marca "Votación inmediata" cuando estés listo para empezar a votar.
   strand_members_list:
     notify_members_or_invite_guests_info: Notifica a los miembros del grupo por su nombre o invita a quienes no sean miembros por su dirección de correo electrónico. Los invitados podrán participar en este hilo, pero no tendrán acceso a otros hilos del grupo.
     notify_members_info: Introduce los nombres de los miembros del grupo para notificarles sobre este hilo.

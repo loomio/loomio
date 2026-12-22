@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 16977f9bd761517a
   set-members-vote-weights: 3cf52eb56e817b15
-  use-weighted-voting-in-a-poll: 5deb752fe9ab1209
-  results: 9262ee666a72499b
+  use-weighted-voting-in-a-poll: 81c4d44368b635fb
+  results: 4993ea0ae438035e
 title: Votação ponderada
 title_source: 0b971991dfcacbab
 title_generated: 217338839311fe74
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,17 +43,24 @@ O peso do voto de um membro é copiado para cada enquete quando ele é adicionad
 
 ## Use votação ponderada em uma enquete
 
-Abra **Mais configurações** no formulário da enquete e selecione **Usar votação ponderada**. Você pode ativar ou desativar a votação ponderada depois que a votação começar. Desativá-la redefine todos os pesos de voto da enquete como `1`, e quaisquer pesos personalizados dessa enquete são perdidos.
+No formulário da enquete, selecione **Usar votação ponderada**. Em enquetes nominais, você pode ativar ou desativar a votação ponderada depois que a votação começar (em enquetes anônimas, essa configuração fica bloqueada quando a votação começa). Desativá-la redefine todos os pesos de voto da enquete como `1`, e quaisquer pesos personalizados dessa enquete são perdidos.
 
 Se seu grupo usa votação ponderada em um processo regular, ative **Usar votação ponderada** em um [modelo de enquete](/en/user_manual/polls/poll_templates). As enquetes iniciadas a partir desse modelo usarão votação ponderada por padrão.
 
 ![A configuração Usar votação ponderada em uma enquete](poll-setting.png)
 
-A votação ponderada funciona com estes tipos de enquete: [Proposta](/en/user_manual/polls/proposals), [Escolher](/en/user_manual/polls/choose), [Pontuar](/en/user_manual/polls/score), [Distribuir](/en/user_manual/polls/allocate) e [Classificar](/en/user_manual/polls/rank).
+A votação ponderada funciona com estes tipos de enquete: [Proposta](/en/user_manual/polls/proposals), [Múltipla escolha](/en/user_manual/polls/choose), [Enquete de distribuição](/en/user_manual/polls/allocate), [Enquete de avaliação](/en/user_manual/polls/score) e [Enquete de classificação](/en/user_manual/polls/rank).
 
-Você não pode usar votação ponderada e [votação anônima](/en/user_manual/polls/anonymous_voting) na mesma enquete.
+Você pode combinar a votação ponderada com a [votação anônima](/en/user_manual/polls/anonymous_voting) nesses mesmos tipos de enquete. Quando ambas as configurações estiverem ativadas, configure a enquete da seguinte forma:
 
-Para alterar o peso do voto de um eleitor, selecione **Gerenciar eleitores** e depois selecione o peso ao lado do nome dele. Para alterar o peso de todos, selecione **Defina todos os pesos de voto**. Você pode copiar do grupo o peso do voto de cada membro ou atribuir o mesmo valor a todos. Os eleitores que não são membros do grupo recebem um peso de `1`.
+1. Na etapa 1 (**Detalhes**), ative **Os votos são anônimos** e **Usar votação ponderada**.
+2. Na etapa 2 (**Eleitores**), escolha quem vai votar.
+3. Na etapa 3 (**Abertura e encerramento**), selecione **Salvar como rascunho (abrir depois)** se precisar ajustar pesos de voto individuais além dos padrões do seu grupo.
+4. Abra **Gerenciar eleitores** no rascunho da enquete para ajustar pesos individuais ou remover eleitores e, em seguida, selecione **Abrir votação**.
+
+Assim que a votação começa, os pesos de voto ficam bloqueados permanentemente e cada voto é adicionado diretamente aos totais ponderados, em vez de ser armazenado como um voto individual. Os resultados mostram apenas os totais ponderados, sem a contagem de eleitores por opção.
+
+Selecione **Gerenciar eleitores** e, em seguida, selecione o peso ao lado do nome de uma pessoa para alterar o peso do voto dela, ou selecione **Defina todos os pesos de voto** para alterar o de todos. Você pode copiar do grupo o peso do voto de cada membro ou atribuir o mesmo valor a todos. Os eleitores que não são membros do grupo recebem um peso de `1`. Em enquetes anônimas ponderadas, os pesos de voto só podem ser alterados antes que a votação comece.
 
 ![Eleitores em uma enquete com pesos de voto individuais](poll-voter-weights.png)
 
@@ -61,14 +68,16 @@ Para alterar o peso do voto de um eleitor, selecione **Gerenciar eleitores** e d
 
 ## Resultados
 
-Os resultados mostram os totais sem ponderação e os totais ponderados lado a lado:
+Em enquetes nominais, os resultados mostram os totais sem ponderação e os totais ponderados lado a lado:
 
-- As enquetes dos tipos Proposta e Escolher mostram **Votos** e **Votos ponderados**.
-- As enquetes dos tipos Pontuar, Distribuir e Classificar mostram **Pontos** e **Pontos ponderados**.
+- As enquetes dos tipos Proposta e Múltipla escolha mostram **Votos** e **Votos ponderados**.
+- As enquetes de distribuição, de avaliação e de classificação mostram **Pontos** e **Pontos ponderados**.
 
-O gráfico mostra o resultado ponderado. Selecione o cabeçalho de uma coluna para mostrar os dados dessa coluna no gráfico. Qualquer pessoa que possa ver os votos pode ver o peso do voto de cada eleitor.
+Em enquetes anônimas ponderadas, os resultados mostram apenas os totais e percentuais ponderados, para que a contagem de eleitores por opção não possa ser combinada com os totais ponderados para identificar eleitores individuais. As enquetes de distribuição e de classificação também omitem as médias por opção; as enquetes de avaliação mantêm as médias ponderadas.
 
-Nas enquetes dos tipos Proposta e Escolher, **Não votou** mostra o número de eleitores que ainda não votaram em **Votos** e a soma dos pesos dos votos desses eleitores em **Votos ponderados**. Essas colunas e **% do peso dos votos elegíveis** incluem no gráfico quem ainda não votou. **% do peso dos votos emitidos** deixa **Não votou** em branco e exclui essa categoria do gráfico.
+O gráfico mostra o resultado ponderado. Selecione o cabeçalho de uma coluna para mostrar os dados dessa coluna no gráfico. Em enquetes nominais, qualquer pessoa que possa ver os votos pode ver o peso do voto de cada eleitor. Em enquetes anônimas, os admins podem ver o peso do voto de cada eleitor e cada eleitor pode ver o próprio peso.
+
+Nas enquetes dos tipos Proposta e Múltipla escolha, **Não votou** mostra o número de eleitores que ainda não votaram em **Votos** e a soma dos pesos dos votos desses eleitores em **Votos ponderados**. Essas colunas e **% do peso dos votos elegíveis** incluem no gráfico quem ainda não votou. **% do peso dos votos emitidos** deixa **Não votou** em branco e exclui essa categoria do gráfico.
 
 Os pesos de voto também se aplicam ao [quórum](/en/user_manual/polls/quorum) e aos [requisitos de proporção de votos](/en/user_manual/polls/vote_share_requirements).
 

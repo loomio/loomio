@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: e53df81bb36dc3ce
+  introduction: a3bc7b59a5bf4051
   schedule: 62ddf87a75253b63
   attendance: 403e466a90d76cbd
   changes: 885a17b7b558cf02
-title: Evenementen
-title_source: 8d14f6e72de8f18a
-title_generated: 4e42236c956f9b5d
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Evenement-RSVP
+title_source: f9d5e50989eec0cc
+title_generated: 5a83ab1b8dff00d5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Evenementen
 
-Gebruik een **Evenement** om een evenement te plannen en te bevestigen wie er komt. Evenementen bieden uitgebreide agenda-integratie: genodigden ontvangen standaard agendauitnodigingen (`.ics`) en kunnen rechtstreeks vanuit hun agenda-app aanvaarden, als voorlopig markeren of weigeren — of in Loomio reageren met **Gaat**, **Misschien** of **Niet aanwezig**.
+Gebruik **Evenement-RSVP** om een evenement te plannen en te bevestigen wie er komt. Evenementen bieden uitgebreide agenda-integratie: genodigden ontvangen standaard agendauitnodigingen (`.ics`) en kunnen rechtstreeks vanuit hun agenda-app aanvaarden, als voorlopig markeren of weigeren — of in Loomio reageren met **Gaat**, **Misschien** of **Niet aanwezig**.
 
-Kies **Evenement** bij het starten van een peiling, kies **Evenement aanmaken** vanuit de [groeps- of dashboardagenda](/en/user_manual/groups/calendar), of kies **Evenement aanmaken** bij een [conclusie van een tijdpeiling](/en/user_manual/polls/meeting_polls#share-an-outcome). Een tijdpeiling vindt het beste tijdstip; een Evenement vraagt mensen om hun aanwezigheid op het gekozen tijdstip te bevestigen.
+Kies **Evenement-RSVP** bij het starten van een peiling, kies **Evenement aanmaken** vanuit de [groeps- of dashboardagenda](/en/user_manual/groups/calendar), of kies **Evenement aanmaken** bij een [conclusie van een tijdpeiling](/en/user_manual/polls/meeting_polls#share-an-outcome). Een tijdpeiling vindt het beste tijdstip; een Evenement vraagt mensen om hun aanwezigheid op het gekozen tijdstip te bevestigen.
 
 <!-- translation-section: schedule -->
 

@@ -5,7 +5,7 @@ class PollLifecycleTest < ActiveSupport::TestCase
     @actor = users(:admin)
     @params = {
       title: 'Scheduled decision', poll_type: 'proposal', group_id: groups(:group).id,
-      poll_option_names: %w[agree disagree], closing_at: 3.days.from_now
+      poll_option_names: %w[agree disagree], opening_at: Time.current, closing_at: 3.days.from_now
     }
   end
 
@@ -52,7 +52,7 @@ class PollLifecycleTest < ActiveSupport::TestCase
 
     assert_no_difference 'Notification.count' do
       CloseExpiredPollWorker.perform_now(poll.id)
-      poll.update!(closing_at: nil)
+      poll.update!(opening_at: nil, closing_at: nil)
       CloseExpiredPollWorker.perform_now(poll.id)
     end
     assert_nil poll.reload.closed_at

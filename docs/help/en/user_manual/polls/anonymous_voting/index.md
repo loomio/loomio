@@ -23,7 +23,7 @@ No shared ID connects these records. Submitted votes also omit submission times,
 
 This separation happens when the vote is saved—it does not rely on merely hiding names in the interface.
 
-![The Anonymous voting setting in More settings when creating a poll](anonymous_setting.png)
+![The Anonymous voting setting when creating a poll](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -69,6 +69,8 @@ After the poll closes, Loomio calculates the results from the detached votes and
 
 Loomio does not publish vote IDs, submission order, or submission times. Poll exports contain only aggregate results rather than a row for each vote. The one exception is a closed STV election, which can be exported in BLT format for recounting. A BLT export lists the candidate rankings (grouped when multiple ballots match) without voter identities or ballot metadata.
 
+When [weighted voting](/en/user_manual/polls/weighted_voting) is also enabled on an anonymous poll, you can add voters, adjust individual weights, or remove voters in **Manage voters** before voting opens. Once voting opens, weights lock permanently and each submission is added directly to the weighted totals for each option rather than stored as an individual ballot. After the poll closes, results show weighted totals only, without per-option voter counts.
+
 An anonymous poll cannot be reopened after it closes.
 
 <!-- translation-section: participation-verification -->
@@ -81,11 +83,11 @@ Select **View votes** to see the list. It always shows who was eligible to vote,
 
 ![The View votes participation list on a closed anonymous poll showing eligible voters without revealing their choices](anonymous_view_votes.png)
 
-Group members and the poll's voters also see when each person joined the group and who invited them. Group admins also see email addresses, to tell apart people with the same name.
+Group members and the poll's voters also see when each person joined the group and who invited them. Group admins also see email addresses, to tell apart people with the same name. On weighted anonymous polls, admins see every voter's weight and each voter sees their own weight.
 
 Because everyone who can see the results can see who voted, a one-sided result can reveal how people voted. For example, if every vote is Agree, everyone who voted agreed.
 
-Admins can add eligible voters while voting is open, even after others have voted. Existing voters cannot be removed from an anonymous poll.
+Admins can add eligible voters before or while voting is open, even after others have voted. Voters can only be removed from an anonymous poll before voting opens.
 
 <!-- translation-section: reminders -->
 
@@ -120,7 +122,7 @@ They cannot use the application to see:
 
 Anonymous voting prevents Loomio users from linking a vote to a voter. It is not cryptographic protection against a server operator who can inspect the database, backups, server logs, process memory, network traffic, or modified code.
 
-The results themselves can also give clues. A small group, a unanimous vote, a unique combination of choices, or comments shared outside the poll can make a person's vote easier to infer.
+The results themselves can also give clues. A small group, a unanimous vote, a unique combination of choices, distinct or large vote weights, or comments shared outside the poll can make a person's vote easier to infer.
 
 Consider the size of the group and how sensitive the decision is before relying on application-level anonymous voting.
 

@@ -57,3 +57,30 @@ it('refreshes the notification count only when the mention set changes', async (
     wrapper.unmount();
   }
 });
+
+it('passes the saved record id when editing an existing mentionable', async () => {
+  vi.useFakeTimers();
+  const fetch = vi.mocked(Records.remote.fetch).mockResolvedValue({count: 0});
+  const model = {
+    id: 99,
+    isA: (...types) => types.includes('comment'),
+    topic: () => ({namedId: () => ({topic_id: 42})}),
+    namedId: () => ({comment_id: 99})
+  };
+  const wrapper = mount(MentionNotificationsCount, {
+    props: {model, handles: ['alex']},
+    global: {directives: {t: (element, {value}) => { element.textContent = value.path || value; }}}
+  });
+
+  try {
+    await vi.advanceTimersByTimeAsync(150);
+    await flushPromises();
+    expect(fetch).toHaveBeenLastCalledWith({
+      path: 'mentions/count',
+      params: {handles_cmr: 'alex', topic_id: 42, comment_id: 99}
+    });
+    expect(wrapper.text()).toBe('mention_notifications_count.nobody_will_be_notified');
+  } finally {
+    wrapper.unmount();
+  }
+});

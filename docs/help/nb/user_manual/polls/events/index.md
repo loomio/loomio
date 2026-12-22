@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 2368da88420af6dd
+  introduction: 06e0e82220233857
   schedule: bd7c69fbc924a992
   attendance: c912459ea6c234ec
   changes: de24a6b41f9ca1ad
-title: Arrangementer
-title_source: 8d14f6e72de8f18a
-title_generated: 17bdecd2a2076821
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Påmelding til arrangement
+title_source: f9d5e50989eec0cc
+title_generated: 96f14ecdb4cd17df
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Arrangementer
 
-Bruk et **Arrangement** til å planlegge et arrangement og bekrefte hvem som kommer. Arrangementer har førsteklasses kalenderintegrasjon: de inviterte mottar standard kalenderinvitasjoner (`.ics`) og kan godta, merke som foreløpig eller avslå direkte fra kalenderappen sin – eller svare i Loomio med **Kommer**, **Kanskje** eller **Kommer ikke**.
+Bruk **Påmelding til arrangement** til å planlegge et arrangement og bekrefte hvem som kommer. Arrangementer har førsteklasses kalenderintegrasjon: de inviterte mottar standard kalenderinvitasjoner (`.ics`) og kan godta, merke som foreløpig eller avslå direkte fra kalenderappen sin – eller svare i Loomio med **Kommer**, **Kanskje** eller **Kommer ikke**.
 
-Velg **Arrangement** når du starter en avstemning, velg **Opprett arrangement** fra [gruppe- eller oversiktskalenderen](/en/user_manual/groups/calendar), eller velg **Opprett et arrangement** på en [konklusjon fra en tidsavstemning](/en/user_manual/polls/meeting_polls#share-an-outcome). En tidsavstemning finner det beste tidspunktet; et arrangement ber folk bekrefte oppmøte på det valgte tidspunktet.
+Velg **Påmelding til arrangement** når du starter en avstemning, velg **Opprett arrangement** fra [gruppe- eller oversiktskalenderen](/en/user_manual/groups/calendar), eller velg **Opprett et arrangement** på en [konklusjon fra en tidsavstemning](/en/user_manual/polls/meeting_polls#share-an-outcome). En tidsavstemning finner det beste tidspunktet; et arrangement ber folk bekrefte oppmøte på det valgte tidspunktet.
 
 <!-- translation-section: schedule -->
 

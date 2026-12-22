@@ -115,6 +115,7 @@ module Dev::Scenarios::Group
         poll_option_names: %w[agree abstain disagree block],
         title: 'Open important proposal needing a vote',
         tags: ['Important'],
+        opening_at: Time.current,
         closing_at: 3.days.from_now
       },
       actor: patrick
@@ -132,6 +133,7 @@ module Dev::Scenarios::Group
         poll_option_names: %w[Red Blue],
         title: 'Open other poll already voted on',
         tags: ['Other'],
+        opening_at: Time.current,
         closing_at: 3.days.from_now
       },
       actor: patrick
@@ -148,6 +150,7 @@ module Dev::Scenarios::Group
         poll_type: 'poll',
         poll_option_names: %w[Yes No],
         title: 'Closed untagged poll',
+        opening_at: Time.current,
         closing_at: 3.days.from_now
       },
       actor: patrick
@@ -361,6 +364,7 @@ module Dev::Scenarios::Group
     PollService.create(params: {
       title: 'Working group election', poll_type: 'stv', group_id: group.id,
       poll_option_names: %w[Alex Blair Casey], stv_seats: 1,
+      opening_at: Time.current,
       closing_at: 3.days.from_now
     }, actor: patrick)
     sign_in patrick

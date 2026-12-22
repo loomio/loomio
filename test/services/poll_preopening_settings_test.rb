@@ -46,7 +46,8 @@ class PollPreopeningSettingsTest < ActiveSupport::TestCase
 
   test "a named poll converted before opening can accept anonymous ballots once opened" do
     poll = create_poll
-    PollService.update(poll: poll, actor: @admin, params: {anonymous: true, opening_at: nil})
+    PollService.update(poll: poll, actor: @admin, params: {anonymous: true})
+    PollService.open(poll: poll, actor: @admin)
     assert_empty poll.errors
     assert poll.reload.opened?
 
@@ -64,8 +65,9 @@ class PollPreopeningSettingsTest < ActiveSupport::TestCase
   test "an anonymous poll converted before opening can accept named votes once opened" do
     poll = create_poll(anonymous: true)
     PollService.update(poll: poll, actor: @admin, params: {
-      anonymous: false, hide_results: 'off', stance_reason_required: 'optional', opening_at: nil
+      anonymous: false, hide_results: 'off', stance_reason_required: 'optional'
     })
+    PollService.open(poll: poll, actor: @admin)
     assert_empty poll.errors
     assert poll.reload.opened?
     stance = poll.stances.latest.find_by!(participant: @voters.first)
@@ -95,10 +97,10 @@ class PollPreopeningSettingsTest < ActiveSupport::TestCase
   test "conversion guards reject unsafe storage before changing electorate or vote records" do
     {
       opened: 'after voting has opened', cast: 'with cast stances', choices: 'with stance choices',
-      ballots: 'with anonymous ballots', submitted: 'with submitted anonymous voters',
+      ballots: 'with anonymous ballots', tallies: 'with anonymous option tallies', submitted: 'with submitted anonymous voters',
       anonymous_destination: 'into an existing anonymous electorate', named_destination: 'into existing active named stances'
     }.each do |state, message|
-      anonymous = %i[ballots submitted named_destination].include?(state)
+      anonymous = %i[ballots tallies submitted named_destination].include?(state)
       poll = create_poll(anonymous: anonymous)
       case state
       when :opened
@@ -109,6 +111,9 @@ class PollPreopeningSettingsTest < ActiveSupport::TestCase
         StanceChoice.create!(stance: poll.stances.first, poll_option: poll.poll_options.first, score: 1)
       when :ballots
         AnonymousBallot.insert_all!([{id: SecureRandom.uuid, poll_id: poll.id, none_of_the_above: false}])
+      when :tallies
+        poll.update_columns(weighted_voting: true)
+        AnonymousOptionTally.insert_all!([{poll_id: poll.id, poll_option_id: poll.poll_options.first.id, total_score: 2, vote_weight: 2}])
       when :submitted
         poll.anonymous_poll_voters.first.update_columns(ballot_submitted: true)
       when :anonymous_destination
@@ -131,7 +136,7 @@ class PollPreopeningSettingsTest < ActiveSupport::TestCase
     [false, true].each do |anonymous|
       poll = create_poll(anonymous: anonymous)
       stale = Poll.find(poll.id)
-      PollService.update(poll: poll, actor: @admin, params: {opening_at: nil})
+      PollService.open(poll: poll, actor: @admin)
       assert poll.reload.opened?
 
       PollService.update(poll: stale, actor: @admin, params: {anonymous: !anonymous})
@@ -148,7 +153,7 @@ class PollPreopeningSettingsTest < ActiveSupport::TestCase
     assert_empty poll.errors
     assert_equal 'ranked_choice', poll.reload.poll_type
 
-    PollService.update(poll: poll, actor: @admin, params: {opening_at: nil})
+    PollService.open(poll: poll, actor: @admin)
     PollService.update(poll: poll, actor: @admin, params: {poll_type: 'poll'})
     assert poll.errors.added?(:poll_type, :invalid)
     assert_equal 'ranked_choice', poll.reload.poll_type
@@ -156,7 +161,7 @@ class PollPreopeningSettingsTest < ActiveSupport::TestCase
 
   test "anonymous ballots cannot be converted even on a row missing its opening timestamp" do
     poll = create_poll(anonymous: true)
-    PollService.update(poll: poll, actor: @admin, params: {opening_at: nil})
+    PollService.open(poll: poll, actor: @admin)
     ballot = AnonymousBallot.new(poll: poll, anonymous_ballot_choices_attributes: [
       {poll_option_id: poll.poll_options.first.id, score: 1}
     ])
@@ -173,7 +178,7 @@ class PollPreopeningSettingsTest < ActiveSupport::TestCase
 
   test "named votes cannot be converted even on a row missing its opening timestamp" do
     poll = create_poll
-    PollService.update(poll: poll, actor: @admin, params: {opening_at: nil})
+    PollService.open(poll: poll, actor: @admin)
     stance = poll.stances.latest.find_by!(participant: @voters.first)
     stance.choice = 'Yes'
     StanceService.create(stance: stance, actor: @voters.first)
@@ -188,7 +193,7 @@ class PollPreopeningSettingsTest < ActiveSupport::TestCase
     assert_empty poll.anonymous_poll_voters
   end
 
-  test "switching mode restores current membership weights when named weighted voting is chosen" do
+  test "switching mode before opening preserves weighted voting and voter weights" do
     groups(:group).membership_for(@voters.first).update!(weight: 3)
     poll = create_poll
     PollService.update(poll: poll, actor: @admin, params: {weighted_voting: true})
@@ -196,8 +201,11 @@ class PollPreopeningSettingsTest < ActiveSupport::TestCase
 
     PollService.update(poll: poll, actor: @admin, params: {anonymous: true})
     assert_empty poll.errors
-    assert_not poll.reload.weighted_voting?
-    PollService.update(poll: poll, actor: @admin, params: {anonymous: false, weighted_voting: true})
+    assert poll.reload.weighted_voting?
+    assert_equal BigDecimal('3'), poll.anonymous_poll_voters.find_by!(voter: @voters.first).weight
+    assert_equal BigDecimal('1'), poll.anonymous_poll_voters.find_by!(voter: @voters.last).weight
+
+    PollService.update(poll: poll, actor: @admin, params: {anonymous: false})
     assert_empty poll.errors
     assert poll.reload.weighted_voting?
     assert_equal BigDecimal('3'), poll.stances.latest.find_by!(participant: @voters.first).weight

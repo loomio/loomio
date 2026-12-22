@@ -277,7 +277,7 @@ class EmailActionsControllerTest < ActionController::TestCase
       title: "Unsub Poll #{SecureRandom.hex(4)}",
       poll_type: 'proposal',
       topic_id: @topic.id,
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: %w[agree disagree abstain]
     }, actor: @author)
 
@@ -293,7 +293,7 @@ class EmailActionsControllerTest < ActionController::TestCase
       title: "Unsub Poll #{SecureRandom.hex(4)}",
       poll_type: 'proposal',
       topic_id: @topic.id,
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: %w[agree disagree abstain]
     }, actor: @author)
 
@@ -326,7 +326,7 @@ class EmailActionsControllerTest < ActionController::TestCase
       title: "Legacy Link Poll #{SecureRandom.hex(4)}",
       poll_type: 'proposal',
       topic_id: @topic.id,
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: %w[agree disagree abstain]
     }, actor: @author)
     stance = poll.stances.uncast.find_by!(participant: @author)
@@ -354,7 +354,7 @@ class EmailActionsControllerTest < ActionController::TestCase
       title: "Private poll #{SecureRandom.hex(4)}",
       poll_type: 'proposal',
       group_id: group.id,
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       poll_option_names: %w[agree disagree abstain],
       notify_on_open: false
     }, actor: @author)

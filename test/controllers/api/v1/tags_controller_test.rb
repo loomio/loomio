@@ -12,7 +12,7 @@ class Api::V1::TagsControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @group.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["Agree", "Disagree"],
       tags: ['apple', 'banana']
     }, actor: @admin)
@@ -23,7 +23,7 @@ class Api::V1::TagsControllerTest < ActionController::TestCase
       poll_type: "proposal",
       group_id: @subgroup.id,
       specified_voters_only: true,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: ["Agree", "Disagree"],
       tags: ['apple', 'banana']
     }, actor: @admin)

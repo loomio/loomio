@@ -8,7 +8,7 @@ class PollGroupMembersAddedWorkerTest < ActiveSupport::TestCase
     polls = 2.times.map do
       PollService.create(params: {
         title: 'Membership retry poll', group_id: group.id, poll_type: 'proposal',
-        closing_at: 1.day.from_now, poll_option_names: %w[agree disagree]
+        opening_at: Time.current, closing_at: 1.day.from_now, poll_option_names: %w[agree disagree]
       }, actor: actor)
     end
     stance = polls.first.stances.latest.find_by!(participant_id: actor.id)
@@ -59,7 +59,7 @@ class PollGroupMembersAddedWorkerTest < ActiveSupport::TestCase
     group.add_admin!(actor)
     poll = PollService.create(params: {
       title: 'Anonymous retry poll', group_id: group.id, poll_type: 'proposal', anonymous: true,
-      closing_at: 1.day.from_now, poll_option_names: %w[agree disagree]
+      opening_at: Time.current, closing_at: 1.day.from_now, poll_option_names: %w[agree disagree]
     }, actor: actor)
     ballot = AnonymousBallotService.create(
       anonymous_ballot: poll.anonymous_ballots.build(

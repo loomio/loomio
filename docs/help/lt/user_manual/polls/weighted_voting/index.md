@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 15231f4c665c0b2c
   set-members-vote-weights: c5748483f3524277
-  use-weighted-voting-in-a-poll: 6852abd0d631d099
-  results: 163d44fdfbac351d
+  use-weighted-voting-in-a-poll: a4a455fb54ca0290
+  results: ae5affc86a73fa89
 title: Svertinis balsavimas
 title_source: 0b971991dfcacbab
 title_generated: b0bab86206ea101e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,17 +43,24 @@ Nario balso svoris nukopijuojamas į kiekvieną apklausą, kai jis į ją įtrau
 
 ## Naudok svertinį balsavimą apklausoje
 
-Apklausos formoje atidaryk **Daugiau nustatymų** ir pasirink **Naudoti svertinį balsavimą**. Svertinį balsavimą gali įjungti arba išjungti ir prasidėjus balsavimui. Jį išjungus, visų balsų svoris apklausoje atstatomas į `1`, o visi individualūs tos apklausos svoriai prarandami.
+Apklausos formoje pasirink **Naudoti svertinį balsavimą**. Vardinėse apklausose svertinį balsavimą gali įjungti arba išjungti ir prasidėjus balsavimui (anoniminėse apklausose jis užrakinamas prasidėjus balsavimui). Jį išjungus, visų balsų svoris apklausoje atstatomas į `1`, o visi individualūs tos apklausos svoriai prarandami.
 
 Jei tavo grupė naudoja svertinį balsavimą įprastam procesui, įjunk **Naudoti svertinį balsavimą** [apklausos šablone](/en/user_manual/polls/poll_templates). Pagal tą šabloną pradėtose apklausose svertinis balsavimas bus naudojamas pagal numatytuosius nustatymus.
 
 ![Nustatymas „Naudoti svertinį balsavimą“ apklausoje](poll-setting.png)
 
-Svertinis balsavimas veikia su šiais apklausų tipais: [Pasiūlymas](/en/user_manual/polls/proposals), [Pasirinkimas](/en/user_manual/polls/choose), [Įvertinimas](/en/user_manual/polls/score), [Paskirstymas](/en/user_manual/polls/allocate) ir [Reitingavimas](/en/user_manual/polls/rank).
+Svertinis balsavimas veikia su šiais apklausų tipais: [Pasiūlymas](/en/user_manual/polls/proposals), [Keli pasirinkimai](/en/user_manual/polls/choose), [Taškų skirstymas](/en/user_manual/polls/allocate), [Vertinimo apklausa](/en/user_manual/polls/score) ir [Reitingavimas](/en/user_manual/polls/rank).
 
-Toje pačioje apklausoje negalima naudoti svertinio balsavimo ir [anoniminio balsavimo](/en/user_manual/polls/anonymous_voting).
+Svertinį balsavimą gali derinti su [anoniminiu balsavimu](/en/user_manual/polls/anonymous_voting) tuose pačiuose apklausų tipuose. Kai įjungti abu nustatymai, nustatyk apklausą taip:
 
-Norint pakeisti vieno balsuotojo svorį, pasirink **Tvarkyti balsuotojus**, tada pasirink svorį šalia jo vardo. Norint pakeisti visų svorius, pasirink **Nustatyti visus balsų svorius**. Gali nukopijuoti kiekvieno nario svorį iš grupės arba visiems suteikti tą pačią reikšmę. Balsuotojai, kurie nėra grupės nariai, gauna `1` svorį.
+1. 1 žingsnyje (**Detalės**) įjunk ir **Balsai yra anoniminiai**, ir **Naudoti svertinį balsavimą**.
+2. 2 žingsnyje (**Balsuotojai**) pasirink, kas balsuos.
+3. 3 žingsnyje (**Atidarymas ir uždarymas**) pasirink **Išsaugoti kaip juodraštį (atidaryti vėliau)**, jei reikia pakoreguoti individualius balsų svorius, kurie skiriasi nuo numatytųjų tavo grupės nustatymų.
+4. Juodraštinėje apklausoje atidaryk **Tvarkyti balsuotojus**, kad pakoreguotum individualius svorius arba pašalintum balsuotojus, tada pasirink **Atidaryti balsavimą**.
+
+Prasidėjus balsavimui, balsų svoriai užrakinami visam laikui ir kiekvienas balsas pridedamas tiesiai prie svertinių sumų, o ne saugomas kaip atskiras balsas. Rezultatuose rodomos tik svertinės sumos, be balsuotojų skaičiaus prie kiekvienos parinkties.
+
+Pasirink **Tvarkyti balsuotojus**, tada pasirink svorį šalia kieno nors vardo, kad pakeistum vieno balsuotojo svorį, arba pasirink **Nustatyti visus balsų svorius**, kad pakeistum visų svorius. Gali nukopijuoti kiekvieno nario svorį iš grupės arba visiems suteikti tą pačią reikšmę. Balsuotojai, kurie nėra grupės nariai, gauna `1` svorį. Anoniminėse svertinėse apklausose balsų svorius galima keisti tik prieš pradedant balsavimą.
 
 ![Apklausos balsuotojai su individualiais balsų svoriais](poll-voter-weights.png)
 
@@ -61,14 +68,16 @@ Norint pakeisti vieno balsuotojo svorį, pasirink **Tvarkyti balsuotojus**, tada
 
 ## Rezultatai
 
-Rezultatuose greta rodomos paprastos ir svertinės sumos:
+Vardinėse apklausose rezultatuose greta rodomos paprastos ir svertinės sumos:
 
-- Pasiūlymo ir Pasirinkimo apklausose rodomi **Balsai** ir **Svertiniai balsai**.
-- Įvertinimo, Paskirstymo ir Reitingavimo apklausose rodomi **Taškai** ir **Svertiniai taškai**.
+- Pasiūlymo ir kelių pasirinkimų apklausose rodomi **Balsai** ir **Svertiniai balsai**.
+- Taškų skirstymo, vertinimo ir reitingavimo apklausose rodomi **Taškai** ir **Svertiniai taškai**.
 
-Diagramoje rodomas svertinis rezultatas. Pasirink stulpelio antraštę, kad diagramoje būtų rodomas tas stulpelis. Kiekvienas, kuris gali matyti balsus, gali matyti ir kiekvieno balsuotojo svorį.
+Anoniminėse svertinėse apklausose rezultatuose rodomos tik svertinės sumos ir procentai, kad balsuotojų skaičiaus prie kiekvienos parinkties nebūtų galima suderinti su svertinėmis sumomis ir taip atpažinti atskirų balsuotojų. Taškų skirstymo ir reitingavimo apklausose taip pat nerodomi atskirų parinkčių vidurkiai; vertinimo apklausose išlaikomi svertiniai vidurkiai.
 
-Pasiūlymo ir Pasirinkimo apklausose **Nebalsavo** rodo likusį balsuotojų skaičių skiltyje **Balsai** ir likusį svorį skiltyje **Svertiniai balsai**. Šie stulpeliai ir **% galimo balso svorio** įtraukia nebalsavusius žmones į diagramą. **% atiduoto balso svorio** palieka eilutę **Nebalsavo** tuščią ir neįtraukia jos į diagramą.
+Diagramoje rodomas svertinis rezultatas. Pasirink stulpelio antraštę, kad diagramoje būtų rodomas tas stulpelis. Vardinėse apklausose kiekvienas, kuris gali matyti balsus, gali matyti ir kiekvieno balsuotojo svorį. Anoniminėse apklausose administratoriai gali matyti kiekvieno balsuotojo svorį, o kiekvienas balsuotojas gali matyti savo svorį.
+
+Pasiūlymo ir kelių pasirinkimų apklausose **Nebalsavo** rodo likusį balsuotojų skaičių skiltyje **Balsai** ir likusį svorį skiltyje **Svertiniai balsai**. Šie stulpeliai ir **% galimo balso svorio** įtraukia nebalsavusius žmones į diagramą. **% atiduoto balso svorio** palieka eilutę **Nebalsavo** tuščią ir neįtraukia jos į diagramą.
 
 Balsų svoriai taip pat taikomi [kvorumui](/en/user_manual/polls/quorum) ir [balsų dalies reikalavimams](/en/user_manual/polls/vote_share_requirements).
 

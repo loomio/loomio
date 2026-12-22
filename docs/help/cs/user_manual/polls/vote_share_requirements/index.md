@@ -3,22 +3,22 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  detailed-example: 6d0ad050c296a5ae
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: da418f9f585102e8
   eligible-voters-and-votes-cast: c2431fffde2ef572
   different-vote-share-requirements: 6a7ee48d297ec8b7
-  detailed-example: 889d2c19de561161
-  exclude-from-votes-cast: 479ea5f779866760
+  detailed-example: 4cc7c37424ac7c85
+  exclude-from-votes-cast: b6d50eca3042c3cb
 title: Požadavky na podíl hlasů
 title_source: a654891ca817844e
 title_generated: 56cb31e94e155413
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Při [váženém hlasování](/en/user_manual/polls/weighted_voting) se v obou p
 
 ## Vyloučení možnosti z odevzdaných hlasů
 
-Zaškrtni **Vyloučit z odevzdaných hlasů** u některé z možností odpovědi – nejčastěji **Zdržuji se** –, pokud vaše pravidla započítávají zdržení se hlasování do účasti a kvóra, ale nezahrnují je do procenta odevzdaných hlasů.
+Zaškrtni **Započítat jen do kvóra** u možnosti **Zdržuji se**, pokud vaše pravidla započítávají zdržení se hlasování do účasti a kvóra, aniž by snižovala procento odevzdaných hlasů pro ostatní možnosti.
 
 Například v návrhu s možnostmi **Ano**, **Ne** a **Zdržuji se** znamená vyloučení možnosti **Zdržuji se** z odevzdaných hlasů a nastavení možnosti **Ano** na **Více než 50 %** ze základu **Odevzdané hlasy**, že návrh projde vždy, když více lidí hlasuje **Ano** než **Ne**, bez ohledu na to, kolik lidí zvolí **Zdržuji se**. Každý, kdo hlasuje **Zdržuji se**, se stále započítává do účasti a kvóra.
 
@@ -77,14 +77,14 @@ Požadavky můžeš přidat také do [šablony ankety](/en/user_manual/polls/pol
 
 Jachtařský klub All Hands Sailing Club hlasuje o návrhu na změnu stanov, který stanovuje roční členské příspěvky na rok 2026–27 na 165 USD v běžné sazbě a 75 USD pro studenty a členy ve finanční tísni. Hlasovat může pět členů výboru.
 
-Stanovy klubu vyžadují souhlas alespoň 75 procent oprávněných hlasujících. Ryan upraví možnost **Souhlasím** v návrhu, zapne u ní požadavek na podíl hlasů a nastaví jej na **Alespoň 75 % oprávněných hlasujících**.
+Stanovy klubu vyžadují **60procentní kvórum** (hlasovat musí alespoň tři z pěti členů) a souhlas **alespoň 75 procent odevzdaných hlasů**. Ryan upraví možnost **Souhlasím** v návrhu, zapne u ní požadavek na podíl hlasů a nastaví jej na **Alespoň 75 % odevzdaných hlasů**.
 
-![Možnost Souhlasím vyžadující alespoň 75 procent oprávněných hlasujících, s volbou mezi oprávněnými hlasujícími a odevzdanými hlasy](./agree-vote-option.png)
+![Možnost Souhlasím vyžadující alespoň 75 procent odevzdaných hlasů, s volbou mezi odevzdanými hlasy a oprávněnými hlasujícími](./agree-vote-option.png)
 
-Ryan také nastaví kvórum na 60 procent. Ryan a Jo hlasují pro možnost Souhlasím. Všechny odevzdané hlasy podporují návrh, ale představují pouze 40 procent oprávněných hlasujících, takže není splněn ani jeden požadavek.
+Ryan také nastaví kvórum na 60 procent. Ryan a Jo hlasují pro možnost Souhlasím. Možnost **Souhlasím** dosáhne 100 procent odevzdaných hlasů – čímž splní 75procentní požadavek na podíl hlasů – ale účast je pouze 40 procent, takže 60procentní kvórum zatím není splněno.
 
-![Dva z pěti lidí hlasují pro možnost Souhlasím a není splněn ani jeden požadavek](./first-vote-breakdown.png)
+![Dva z pěti lidí hlasují pro možnost Souhlasím, což splňuje 75procentní požadavek na podíl hlasů, ale ne 60procentní kvórum](./first-vote-breakdown.png)
 
-Hannah a Tessa poté hlasují pro možnost Souhlasím, zatímco Liam zvolí Nesouhlasím. Nyní už hlasovalo všech pět lidí, takže je dosaženo kvóra, a čtyři z pěti oprávněných hlasujících souhlasí. Souhlas 80 procent překračuje požadovaný podíl hlasů 75 procent, takže se u obou požadavků zobrazí zelené zaškrtnutí.
+Hannah a Tessa poté hlasují pro možnost Souhlasím, zatímco Liam zvolí Nesouhlasím. Hlasovalo všech pět lidí (100procentní účast, která splňuje 60procentní kvórum) a čtyři z pěti odevzdaných hlasů jsou pro souhlas (80 procent, což překračuje 75procentní požadavek na podíl hlasů), takže se u obou požadavků zobrazí zelené zaškrtnutí.
 
 ![Všech pět lidí už hlasovalo a oba požadavky jsou splněny](./final-vote-breakdown.png)

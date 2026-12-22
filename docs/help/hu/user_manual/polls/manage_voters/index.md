@@ -1,38 +1,36 @@
 ---
 title: Szavazók kezelése
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: b17a019d31f661d9
-  invite-guests-or-experts: 8cad53202bef398e
-  engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 17ff9099cc6d4e17
-  remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: 8cd3732f96027e4d
-  view-notification-history: 72cd5a6688cb36d2
-  close-early: e09d92a63b72c516
-  reopen: f80ab5f17351d679
-  choose-an-audience: 1e834ad50b699686
-  check-your-recipients: a3c7d47cd2674aed
-  send-the-invitations: cba897c1771abe8c
+  introduction: f7d810a69d1f052c
+  invite-people-to-vote-in-a-poll: c559307ed1c2b261
+  invite-guests-or-experts: f494b173ae42aad1
+  remove-people-from-the-poll: d38ccacc0fb87c04
+  remind-people-to-vote: 29d631b9a1237703
+  view-notification-history: 60811e3a8660b052
+  choose-an-audience: 85a3ee35d89be524
+  check-your-recipients: 56d5d0f926eaec03
+  new-members-setting: 26e335af35ddf358
+  manage-voters-after-saving: 13bc32feee4ee9a8
+  adding-voters-before-vs-after-opening: 3d0ee99cd271ccae
+  remind: 2bec876826565be6
 generated:
-  introduction: ec35e6e9f4579e9a
-  invite-people-to-vote-in-a-poll: a1b75c0300b26eb4
-  invite-guests-or-experts: '053807ad6efb2899'
-  engage-people-while-a-poll-is-running: 0e96138790e25658
-  add-voters-to-the-poll: 3c6c5251cb690d8a
-  remove-people-from-the-poll: 99031bc8968afc76
-  remind-people-to-vote: c87e332b75c23e00
-  view-notification-history: '0691e614080e52ce'
-  close-early: b6b92deedf3693ee
-  reopen: 076ea1a20a92eed8
-  choose-an-audience: c87a13a4af32e1f4
-  check-your-recipients: 81f4118617eb6b0c
-  send-the-invitations: 7af556bdec61150d
+  introduction: 6ffbe632b9da2d8a
+  invite-people-to-vote-in-a-poll: 0a40df659052c741
+  invite-guests-or-experts: 99b2214701da3679
+  remove-people-from-the-poll: 5c43591845a0ffca
+  remind-people-to-vote: 42d0ae5e278cbb9f
+  view-notification-history: 81ee0d470d62b632
+  choose-an-audience: 8486fdcbb2f0d115
+  check-your-recipients: 6d8adb916743e2d8
+  new-members-setting: abe3de48a4060de2
+  manage-voters-after-saving: bf6987c701399cc8
+  adding-voters-before-vs-after-opening: b966f614a096661e
+  remind: 3348c08ce17f2196
 title_source: 10858faa0464257e
 title_generated: 12376556fe21b2f2
 ---
@@ -41,16 +39,17 @@ title_generated: 12376556fe21b2f2
 
 # Szavazók kezelése
 
-A **Szavazók kezelése** funkcióval szavazati jogot adhatsz embereknek, és meghívhatod őket egy javaslatban vagy szavazásban való részvételre.
+Javaslat vagy szavazás létrehozásakor a 2. lépésben (**Szavazók**) választhatod ki, ki szavazhat, majd később bármikor újra megnyithatod a **Szavazók kezelése** ablakot a szavazáson a szavazók áttekintéséhez, emberek hozzáadásához vagy eltávolításához, illetve a szavazati súlyok módosításához.
 
 <!-- translation-section: invite-people-to-vote-in-a-poll -->
 
+<a id="invite-people-to-vote"></a>
 <a id="invite-people-to-vote-in-a-poll"></a>
 <a id="add-voters-to-the-poll"></a>
 
-## Hívj meg embereket szavazni
+## Szavazók kiválasztása
 
-Miután elindítasz vagy időzítesz egy szavazást, automatikusan megnyílik a **Szavazók kezelése** ablak, előre kitöltve a sablon alapértelmezett szavazói körével – a csoportoddal (vagy a szállal), annak [küldötteivel](/en/user_manual/groups/delegated_voters), vagy üresen, hogy konkrét embereket választhass ki. Ha szavazók hozzáadása nélkül zárod be az ablakot, a szavazás figyelmeztetést jelenít meg, hogy nyisd meg újra a **Szavazók kezelése** ablakot és adj szavazati jogot. A szavazásnál a **Szavazók kezelése** lehetőséget választva bármikor meg is nyithatod.
+Szavazás létrehozásakor a 2. lépés (**Szavazók**) előre ki van töltve a sablon alapértelmezett szavazói körével – a csoportoddal (vagy a szállal), annak [küldötteivel](/en/user_manual/groups/delegated_voters), vagy üresen, hogy konkrét embereket választhass ki. Semmi sem kerül mentésre vagy elküldésre a 3. lépésig (**Nyitás és lezárás**).
 
 <!-- translation-section: choose-an-audience -->
 
@@ -70,15 +69,15 @@ Egy [közvetlen szálban](/en/user_manual/discussions/direct_discussions) a list
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Válassz ki egy címzetti kört, hogy egyszerre hívd meg az oda tartozó embereket. Az **All Hands Sailing Club** kiválasztásával például az adott csoport minden tagja bekerül a címzettek közé. Egy csatlakoztatott csevegőszobát is kiválaszthatsz, hogy ott tedd közzé a meghívót — a csevegőszobában való közzététel nem adja hozzá annak tagjait szavazóként.
+Válassz ki egy címzetti kört, hogy egyszerre add hozzá az oda tartozó embereket. Az **All Hands Sailing Club** kiválasztásával például az adott csoport minden tagja bekerül. Egy csatlakoztatott csevegőszobát is kiválaszthatsz, hogy ott tedd közzé a meghívót — a csevegőszobában való közzététel nem adja hozzá annak tagjait szavazóként.
 
 <!-- translation-section: check-your-recipients -->
 
-### Ellenőrizd, kik szerepelnek a címzettek között
+### Ellenőrizd, kik szerepelnek a listában
 
-Miután kiválasztasz egy címzetti kört, a mező megjeleníti a nevét és az oda tartozó emberek számát. Ellenőrizd ezt a számot a meghívó elküldése előtt.
+Miután kiválasztasz egy címzetti kört, a mező megjeleníti a nevét és az oda tartozó emberek számát. Ellenőrizd ezt a számot a folytatás előtt.
 
-Kattints a címzetti kör nevére az egyes emberek listájának kibontásához. Ezután a név melletti **×** kiválasztásával kihagyhatod az illetőt ebből a meghívóból. Ezzel nem távolítod el a csoportból.
+Kattints a címzetti kör nevére az egyes emberek listájának kibontásához. Ezután a név melletti **×** kiválasztásával kihagyhatod az illetőt ebből a szavazásból. Ezzel nem távolítod el a csoportból.
 
 ![A csoport címzettjeinek kibontott névlistája, minden név mellett eltávolítási gombbal](proposal_invite_expand.png)
 
@@ -88,49 +87,58 @@ Kattints a címzetti kör nevére az egyes emberek listájának kibontásához. 
 
 ### Adj hozzá embereket név vagy e-mail-cím alapján
 
-Beírhatod valakinek a nevét, és kiválaszthatod a javaslatok közül, vagy megadhatsz egy e-mail-címet, hogy új embert hívj meg. Ugyanahhoz a meghívóhoz több embert is hozzáadhatsz.
+Beírhatod valakinek a nevét, és kiválaszthatod a javaslatok közül, vagy megadhatsz egy e-mail-címet, hogy új embert hívj meg. Egyszerre több embert is hozzáadhatsz.
 
 ![Egy csoporttagnak és egy e-mail-címmel megadott vendégnek címzett meghívó, küldésre kész üzenettel](proposal_invite_guest.png)
 
 A vendégek hozzáférést kapnak ehhez a szavazáshoz. Ha a szavazás egy szálban található, a szálat és annak hozzászólásait is elolvashatják. A meghívó nem jogosítja fel őket arra, hogy hozzászóljanak a szálhoz, szavazzanak a szál más szavazásaiban, vagy lássák a csoport többi szálát.
 
-<!-- translation-section: send-the-invitations -->
+<!-- translation-section: new-members-setting -->
 
-### Küldd el a meghívókat
+### Automatikus szavazati jog új tagoknak
 
-Ha a szavazás saját csoportja (vagy közvetlen szál esetén maga a szál) van kiválasztva, a **Szavazat biztosítása a csoporthoz később csatlakozóknak is** (vagy **ehhez a szálhoz később csatlakozóknak is**) jelölőnégyzet alapértelmezés szerint be van jelölve, így a jövőbeli tagok automatikusan szavazatot kapnak. Töröld a jelölést, ha rögzített szavazói névjegyzéket szeretnél, például egy határidőhöz kötött szavazáshoz. Küldöttek vagy egyéni személyek meghívásakor az új csoporttagok nem kapnak automatikusan szavazatot.
+Amikor a szavazás saját csoportja (vagy közvetlen szál esetén maga a szál) van kiválasztva, a **Szavazat biztosítása a csoporthoz később csatlakozóknak is** (vagy **a szálhoz később csatlakozóknak is**) jelölőnégyzet alapértelmezés szerint be van pipálva, így a jövőbeli tagok automatikusan kapnak szavazati jogot. Vedd ki a pipát, ha rögzített szavazói névjegyzéket szeretnél, például egy meghatározott határidőhöz kötött szavazáshoz. Küldöttek vagy egyéni résztvevők meghívásakor az új csoporttagok nem kapnak automatikusan szavazati jogot.
 
-Írj egy üzenetet arról, hogy miben kéred az emberek döntését, majd válaszd a **Meghív** lehetőséget. Hagyd bejelölve az **Értesítések küldése** jelölőnégyzetet, hogy a meghívottak értesítést kapjanak, vagy töröld a jelölést, ha értesítés küldése nélkül szeretnél szavazókat hozzáadni – például ha a szavazók értesítése előtt módosítani szeretnéd a [szavazati súlyokat](/en/user_manual/polls/weighted_voting).
+Szavazás létrehozásakor válaszd a **Tovább: Nyitás és lezárás** lehetőséget a szavazás azonnali megnyitásához, későbbi megnyitás ütemezéséhez, vagy válaszd a **Mentés piszkozatként (megnyitás később)** lehetőséget (például ha a szavazás megnyitása előtt egyéni [szavazati súlyokat](/en/user_manual/polls/weighted_voting) szeretnél beállítani). Lásd: [3. lépés: Nyitás és lezárás](../settings/#open-and-close).
 
-Időzített szavazás (beleértve az időzített névtelen szavazást is) esetén hagyd bejelölve az **Értesítsék a szavazókat a szavazás megkezdéséről** jelölőnégyzetet, hogy a szavazók a megnyitás időpontjában automatikusan értesítést kapjanak, vagy töröld a jelölést a csendes megnyitáshoz, majd válaszd a **Szavazók hozzáadása** lehetőséget.
-
-<!-- translation-section: engage-people-while-a-poll-is-running -->
+<!-- translation-section: manage-voters-after-saving -->
 
 <a id="engage-people-while-a-poll-is-running"></a>
 
-## Az emberek meghívása után
+## Szavazók kezelése mentett szavazáson
 
-<!-- translation-section: add-voters-to-the-poll -->
+Válaszd a **Szavazók kezelése** lehetőséget bármely piszkozat, ütemezett vagy nyitott szavazáson az aktuális szavazói lista megtekintéséhez, szavazók hozzáadásához vagy eltávolításához, illetve a szavazati súlyok módosításához. A meglévő szavazók a legutóbb hozzáadottakkal kezdve jelennek meg; írj be egy nevet a **Szavazók keresése vagy meghívása** mezőbe a lista szűréséhez, vagy használd a lapozóvezérlőket a hosszabb listák böngészéséhez.
 
-### Adj hozzá további szavazókat
+<!-- translation-section: adding-voters-before-vs-after-opening -->
 
-Bármikor újra megnyithatod a **Szavazók kezelése** ablakot, hogy embereket adj hozzá, akár egy időzített szavazás megnyitása előtt is. Ha az új tagok automatikus szavazati joga be van kapcsolva, itt ki is kapcsolhatod, időzített szavazásoknál pedig módosíthatod, hogy a szavazók kapjanak-e értesítést a szavazás megkezdésekor. Az ablak a meglévő szavazókat is felsorolja, a legutóbb hozzáadott emberekkel az élen. Írj be egy nevet, hogy megtalálj valakit, vagy használd a lapozógombokat egy hosszabb lista böngészéséhez.
+### Szavazók hozzáadása a szavazás megnyitása előtt és közben
+
+- **A szavazás megnyitása előtt (piszkozat vagy ütemezett):** Ha embereket adsz hozzá a **Szavazók kezelése** ablakban, a rendszer csendben, értesítések küldése nélkül adja hozzá őket (**Szavazók hozzáadása**). Amikor készen állsz a szavazók értesítésére és a szavazás elindítására, használd a **Szavazás megnyitása** vagy a **Nyitás és lezárás** lehetőséget a szavazáson.
+- **Amíg a szavazás nyitva van:** Válaszd ki az embereket vagy címzetti köröket, adj hozzá egy opcionális üzenetet arról, miről döntenek, majd válaszd a **Meghív** lehetőséget. Hagyd bepipálva az **Értesítések küldése** jelölőnégyzetet, hogy értesítsd a meghívottakat, vagy vedd ki a pipát, ha értesítés nélkül szeretnéd hozzáadni őket.
+
+Ha az új tagok automatikus szavazati joga be van kapcsolva, a szál adminjai ezt a **Szavazók kezelése** ablakban ki is kapcsolhatják.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
-### Távolíts el embereket a szavazásból
+### Szavazók eltávolítása és szavazati súlyok szerkesztése
 
 Válaszd ki az illető melletti kuka gombot, majd erősítsd meg az eltávolítást a **Szavazó eltávolítása** lehetőséggel, hogy megvond a szavazati jogát ebben a szavazásban. Például egy vezetőségi szavazást létrehozó személy eltávolíthatja saját magát, ha nem jogosult szavazni.
 
 ![A Szavazók kezelése ablak a meglévő szavazókkal, az egyik szavazó kuka gombja kiemelve](proposal_invite_remove.png)
 
-Névtelen szavazásból nem lehet embereket eltávolítani. A [szavazati súlyokat](/en/user_manual/polls/weighted_voting) használó szavazásoknál a szál adminjai itt át is tekinthetik és módosíthatják a súlyokat.
+Névtelen szavazásból a szavazás megnyitása után már nem lehet szavazókat eltávolítani.
+
+A [súlyozott szavazást](/en/user_manual/polls/weighted_voting) használó szavazásoknál a szál adminjai bármelyik szavazó neve mellett a súlyra kattintva szerkeszthetik azt, vagy az **Az összes szavazati súly beállítása** lehetőséggel visszaállíthatják mindenki súlyát. Névtelen súlyozott szavazásoknál a szavazati súlyok csak a szavazás megnyitása előtt szerkeszthetők.
 
 <!-- translation-section: remind-people-to-vote -->
 
+## Szavazók emlékeztetése és előzmények megtekintése
+
+<!-- translation-section: remind -->
+
 ### Emlékeztesd az embereket a szavazásra
 
-Válaszd az **Emlékeztet** lehetőséget a szavazásnál, válaszd ki a címzetteket (például az **Akik még nem szavaztak** lehetőséget), írj egy üzenetet, majd válaszd az **Emlékeztet** lehetőséget az elküldéséhez.
+Válaszd az **Emlékeztet** lehetőséget egy nyitott szavazáson, válaszd ki a címzetteket (például az **Akik még nem szavaztak** lehetőséget), írj egy üzenetet, majd válaszd az **Emlékeztet** lehetőséget az elküldéséhez.
 
 Ha egyszerre több nyitott szavazás szavazóit szeretnéd emlékeztetni, nyisd meg a **Szavazások** lapot, jelöld ki a bevonni kívánt szavazások ikonjait, és válaszd az **Emlékeztet** lehetőséget. Emlékeztetheted azokat, akik még nem szavaztak, vagy mindenkit, akit meghívtak szavazni; ha bármelyik kiválasztott szavazás névtelen, emlékeztetőt csak minden meghívott szavazónak lehet küldeni.
 
@@ -144,14 +152,7 @@ Nyisd meg a szavazás hárompontos menüjét (**⋯**), és válaszd az **Értes
 
 ![Értesítési előzmények egy szavazási meghívó címzettjeivel](../settings/proposal_notification_history.png)
 
-<!-- translation-section: close-early -->
+<a id="close-early"></a>
+<a id="reopen"></a>
 
-### Lezárás most
-
-Válaszd a **Lezárás most** lehetőséget, ha már mindenki szavazott, vagy a szavazásnak már nem kell nyitva maradnia.
-
-<!-- translation-section: reopen -->
-
-### Újranyitás
-
-Egy lezárt szavazásnál válaszd az **Újranyit** lehetőséget, majd állíts be új záró dátumot és időpontot. Azokat a szavazásokat, amelyek a szavazás lezárásáig elrejtik az eredményeket, beleértve a névtelen szavazásokat is, nem lehet újranyitni; amíg nyitva vannak, meghosszabbíthatod a szavazási időt.
+A szavazás megnyitásához, átütemezéséhez, korai lezárásához vagy újranyitásához lásd: [Szavazás kezelése](../settings/#open-reschedule-close-or-reopen).

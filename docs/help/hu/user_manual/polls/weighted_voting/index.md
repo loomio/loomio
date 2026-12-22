@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 4d2034489a1f39a2
   set-members-vote-weights: 4f2d5c59e716ade5
-  use-weighted-voting-in-a-poll: b8a121e506e25d14
-  results: e574c693cd328f4e
+  use-weighted-voting-in-a-poll: 2e30694344feb172
+  results: 96cfb5fa2a961a4d
 title: Súlyozott szavazás
 title_source: 0b971991dfcacbab
 title_generated: 0d7fde4370c0d725
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,17 +43,24 @@ A tag szavazati súlya átmásolódik minden olyan szavazásba, amelyhez hozzáa
 
 ## Súlyozott szavazás használata egy szavazásban
 
-Nyisd meg a **További beállítások** részt a szavazás űrlapján, és válaszd ki a **Súlyozott szavazás használata** lehetőséget. A szavazás megnyitása után is be- vagy kikapcsolhatod a súlyozott szavazást. A kikapcsolás a szavazásban minden szavazati súlyt `1`-re állít vissza, és az adott szavazás egyéni szavazati súlyai elvesznek.
+A szavazás űrlapján válaszd ki a **Súlyozott szavazás használata** lehetőséget. Név szerinti szavazásoknál a szavazás megnyitása után is be- vagy kikapcsolhatod a súlyozott szavazást (névtelen szavazásoknál a szavazás megnyitásakor zárolódik). A kikapcsolás a szavazásban minden szavazati súlyt `1`-re állít vissza, és az adott szavazás egyéni szavazati súlyai elvesznek.
 
 Ha a csoportod egy rendszeres folyamatban súlyozott szavazást használ, kapcsold be a **Súlyozott szavazás használata** lehetőséget egy [szavazási sablonban](/en/user_manual/polls/poll_templates). Az ebből a sablonból indított szavazások alapértelmezés szerint súlyozott szavazást használnak.
 
 ![A Súlyozott szavazás használata beállítás egy szavazásban](poll-setting.png)
 
-A súlyozott szavazás ezekkel a szavazástípusokkal használható: [Javaslat](/en/user_manual/polls/proposals), [Kiválasztás](/en/user_manual/polls/choose), [Pontozás](/en/user_manual/polls/score), [Pontelosztás](/en/user_manual/polls/allocate) és [Rangsorolás](/en/user_manual/polls/rank).
+A súlyozott szavazás ezekkel a szavazástípusokkal használható: [Javaslat](/en/user_manual/polls/proposals), [Feleletválasztós](/en/user_manual/polls/choose), [Pontszavazás](/en/user_manual/polls/allocate), [Értékelő szavazás](/en/user_manual/polls/score) és [Rangsorolás](/en/user_manual/polls/rank).
 
-Ugyanabban a szavazásban nem használhatsz súlyozott szavazást és [névtelen szavazást](/en/user_manual/polls/anonymous_voting).
+Ugyanezeknél a szavazástípusoknál a súlyozott szavazást [névtelen szavazással](/en/user_manual/polls/anonymous_voting) is kombinálhatod. Ha mindkét beállítást bekapcsolod, állítsd be a szavazást a következőképpen:
 
-Egy szavazó szavazati súlyának módosításához válaszd ki a **Szavazók kezelése** lehetőséget, majd a neve melletti szavazati súlyt. Ha mindenkiét módosítani szeretnéd, válaszd ki **Az összes szavazati súly beállítása** lehetőséget. Átmásolhatod minden tag szavazati súlyát a csoportból, vagy mindenkinek ugyanazt az értéket adhatod meg. Azok a szavazók, akik nem tagjai a csoportnak, `1` szavazati súlyt kapnak.
+1. Az 1. lépésben (**Részletek**) kapcsold be **A szavazatok névtelenek** és a **Súlyozott szavazás használata** beállítást is.
+2. A 2. lépésben (**Szavazók**) válaszd ki, kik szavazhatnak.
+3. A 3. lépésben (**Nyitás és lezárás**) válaszd ki a **Mentés piszkozatként (megnyitás később)** lehetőséget, ha a csoport alapértelmezéseitől eltérő egyéni szavazati súlyokat szeretnél beállítani.
+4. A piszkozat szavazáson nyisd meg a **Szavazók kezelése** részt az egyéni súlyok módosításához vagy szavazók eltávolításához, majd válaszd ki a **Szavazás megnyitása** lehetőséget.
+
+Amint a szavazás megnyílik, a szavazati súlyok véglegesen zárolódnak, és az egyéni szavazatok tárolása helyett minden szavazat közvetlenül a súlyozott összesítésekhez adódik hozzá. Az eredmények csak a súlyozott összesítéseket mutatják, az egyes lehetőségekre szavazók száma nélkül.
+
+Válaszd ki a **Szavazók kezelése** lehetőséget, majd egy szavazó szavazati súlyának módosításához a neve melletti súlyt, vagy mindenkiének módosításához **Az összes szavazati súly beállítása** lehetőséget. Átmásolhatod minden tag szavazati súlyát a csoportból, vagy mindenkinek ugyanazt az értéket adhatod meg. Azok a szavazók, akik nem tagjai a csoportnak, `1` szavazati súlyt kapnak. A névtelen, súlyozott szavazásoknál a szavazati súlyok csak a szavazás megnyitása előtt módosíthatók.
 
 ![Egy szavazás szavazói egyéni szavazati súlyokkal](poll-voter-weights.png)
 
@@ -61,14 +68,16 @@ Egy szavazó szavazati súlyának módosításához válaszd ki a **Szavazók ke
 
 ## Eredmények
 
-Az eredmények egymás mellett mutatják a súlyozás nélküli és a súlyozott összesítéseket:
+Név szerinti szavazásoknál az eredmények egymás mellett mutatják a súlyozás nélküli és a súlyozott összesítéseket:
 
-- A Javaslat és a Kiválasztás típusú szavazások a **Szavazatok** és a **Súlyozott szavazatok** értékeit mutatják.
-- A Pontozás, a Pontelosztás és a Rangsorolás típusú szavazások a **Pont** és a **Súlyozott pontok** értékeit mutatják.
+- A Javaslat és a Feleletválasztós típusú szavazások a **Szavazatok** és a **Súlyozott szavazatok** értékeit mutatják.
+- A Pontszavazás, az Értékelő szavazás és a Rangsorolás típusú szavazások a **Pont** és a **Súlyozott pontok** értékeit mutatják.
 
-A diagram a súlyozott eredményt mutatja. Válaszd ki egy oszlop fejlécét, ha annak az oszlopnak az adatait szeretnéd megjeleníteni a diagramon. Aki láthatja a szavazatokat, az minden szavazó szavazati súlyát is láthatja.
+Névtelen súlyozott szavazásoknál az eredmények csak a súlyozott összesítéseket és százalékokat mutatják, így az egyes lehetőségekre szavazók száma nem kombinálható a súlyozott összesítésekkel az egyes szavazók azonosításához. A Pontszavazás és a Rangsorolás típusú szavazások a lehetőségenkénti átlagokat is elhagyják; az Értékelő szavazások megőrzik a súlyozott átlagokat.
 
-A Javaslat és a Kiválasztás típusú szavazásoknál a **Nem szavazott** sor a **Szavazatok** oszlopban a még nem szavazók számát, a **Súlyozott szavazatok** oszlopban pedig a még le nem adott szavazati súlyt mutatja. Ezek az oszlopok és az **a jogosultak szavazati súlyának %-a** oszlop a diagramon azokat is tartalmazzák, akik még nem szavaztak. Az **a leadott szavazati súly %-a** oszlop üresen hagyja a **Nem szavazott** sort, és kihagyja azt a diagramból.
+A diagram a súlyozott eredményt mutatja. Válaszd ki egy oszlop fejlécét, ha annak az oszlopnak az adatait szeretnéd megjeleníteni a diagramon. Név szerinti szavazásoknál aki láthatja a szavazatokat, az minden szavazó szavazati súlyát is láthatja. Névtelen szavazásoknál az adminok minden szavazó szavazati súlyát láthatják, minden szavazó pedig a sajátját.
+
+A Javaslat és a Feleletválasztós típusú szavazásoknál a **Nem szavazott** sor a **Szavazatok** oszlopban a még nem szavazók számát, a **Súlyozott szavazatok** oszlopban pedig a még le nem adott szavazati súlyt mutatja. Ezek az oszlopok és az **a jogosultak szavazati súlyának %-a** oszlop a diagramon azokat is tartalmazzák, akik még nem szavaztak. Az **a leadott szavazati súly %-a** oszlop üresen hagyja a **Nem szavazott** sort, és kihagyja azt a diagramból.
 
 A szavazati súlyok a [határozatképességre](/en/user_manual/polls/quorum) és a [szavazati arányra vonatkozó követelményekre](/en/user_manual/polls/vote_share_requirements) is érvényesek.
 

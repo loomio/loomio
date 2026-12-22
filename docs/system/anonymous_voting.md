@@ -10,11 +10,13 @@ requires that conversion to be complete and prevents anonymous stance polls
 from being stored. Vote choices and readable reason text remain preserved.
 
 The implementation distinguishes between identified polls, which use `Stance`,
-and anonymous polls, which use detached `AnonymousBallot` records. Anonymous
-polls converted from the legacy stance-based system may also contain read-only
-plain-text historical reasons.
+and anonymous polls, which use detached `AnonymousBallot` records (or running
+per-option `AnonymousOptionTally` aggregates when combined with weighted
+voting on additive poll types). Anonymous polls converted from the legacy
+stance-based system may also contain read-only plain-text historical reasons.
 
-The voting system is immutable after voting opens.
+The voting system, anonymity setting, and (for weighted polls) voter weights
+are immutable after voting opens.
 
 ## Purpose
 
@@ -38,11 +40,15 @@ voting system. Loomio 3.2 converted these records to detached ballots. Loomio
 
 ### Anonymous poll voter
 
-A named electorate record for a detached anonymous poll. It records eligibility, invitation provenance, group-membership state at invitation, and whether the person submitted a ballot. It contains no ballot identifier or ballot choices.
+A named electorate record for a detached anonymous poll. It records eligibility, invitation provenance, group-membership state at invitation, vote weight (when weighted voting is enabled), and whether the person submitted a ballot. It contains no ballot identifier or ballot choices.
 
 ### Anonymous ballot
 
-A detached response to an anonymous poll. It contains a random UUID, its poll, and its choices or scores. It contains no participant or electorate reference.
+A detached response to an unweighted anonymous poll. It contains a random UUID, its poll, and its choices or scores. It contains no participant or electorate reference.
+
+### Anonymous option tally
+
+A running per-option aggregate used instead of individual `AnonymousBallot` rows on weighted anonymous polls (Proposal, Multiple choice, Dot vote, Rating poll, and Ranked choice). It stores only cumulative weighted totals per option, with no ballot rows, timestamps, or unweighted per-option headcounts. STV Elections remain unweighted because they require individual ranked ballots.
 
 ## Security guarantee
 
@@ -79,7 +85,8 @@ The application-level guarantee does not protect against:
 - statistical inference from a small electorate;
 - aggregate subtraction when result viewers know every ballot except one, including when a voter is added after voting starts;
 - a one-sided result combined with the published list of who voted;
-- inference from a distinctive ballot pattern; or
+- inference from a distinctive ballot pattern;
+- inference from distinct or large vote weights; or
 - information voluntarily shared by voters.
 
 Protecting ballots from operators with infrastructure access requires a separate cryptographic design. That guarantee must not be implied by interface or user-manual copy.
@@ -95,7 +102,9 @@ It records only:
 - `poll_id`;
 - `voter_id`;
 - `inviter_id` when applicable;
-- whether the voter was a group member when invited; and
+- `revoked_at` and `revoker_id` when removed before voting opens (prevents automatic group enrolment from silently re-adding a removed voter; cannot be changed once voting opens or a ballot is submitted);
+- whether the voter was a group member when invited;
+- `weight` (non-negative decimal, editable before voting opens and immutable once voting opens or a vote is cast); and
 - whether a ballot has been submitted.
 
 It must have a unique database constraint on `poll_id` and `voter_id`.
@@ -146,6 +155,23 @@ It must not contain timestamps or user references.
 
 A unique constraint must prevent duplicate choices for the same ballot and option.
 
+### `AnonymousOptionTally`
+
+Weighted anonymous polls must not persist `AnonymousBallot` rows. Instead, each submission accumulates directly into `AnonymousOptionTally` (and `polls.vote_weight_none_of_the_above` for "None of the above").
+
+`AnonymousOptionTally` contains only:
+
+- `poll_option_id` (unique per option);
+- running weighted `total_score`; and
+- running `vote_weight` (stored as `0` for Dot vote and Ranked choice so per-option summed voter weight is never persisted or exported for those poll types).
+
+It must not contain:
+
+- individual ballot rows or submission order;
+- unweighted per-option voter counts (which could be paired with weighted totals to identify voters);
+- user references or electorate links; or
+- `created_at` or `updated_at` timestamps.
+
 ### Identified polls and receipts
 
 New identified polls do not need persisted participation receipts. Their named stances already record electorate, invitation, participant, and cast state.
@@ -194,7 +220,9 @@ When voting opens, Loomio must:
 4. make the poll eligible for the hourly automatic-reminder check; and
 5. avoid creating named or uncast stance records.
 
-Admins may add eligible voters while the poll is open, including after ballots have been submitted. Group members added to an unrestricted group poll also become eligible while it remains open. Existing electorate records cannot be removed, and late additions must not create a ballot-to-voter correlation path.
+Before voting opens (while a poll is saved as a draft or scheduled for a future opening time), admins may add or remove eligible voters and adjust individual vote weights. Once voting opens, anonymity, voter removal, and existing voter weights lock permanently.
+
+Admins may still add eligible voters while the poll is open, including after ballots have been submitted (new voters receive their default group weight or `1`). Group members added to an unrestricted group poll also become eligible while it remains open. Existing electorate records cannot be removed once voting opens, and late additions must not create a ballot-to-voter correlation path.
 
 ## Ballot submission
 
@@ -207,10 +235,10 @@ The submission path must:
 3. lock the poll row shared by submission, closing, and electorate changes;
 4. lock the voter's `AnonymousPollVoter` record;
 5. confirm that voting is open and the electorate record is unused;
-6. validate choices against the poll and poll options;
-7. create a detached `AnonymousBallot` and its choices without a user association;
-8. mark the electorate record as used without storing the ballot UUID;
-9. commit the ballot and participation-state change atomically.
+6. validate choices against the poll and poll options, rejecting any client-supplied `weight` parameter;
+7. for unweighted polls, create a detached `AnonymousBallot` and its choices without a user association; for weighted polls, atomically accumulate the voter's server-side `AnonymousPollVoter#weight` into `AnonymousOptionTally` (and `polls.vote_weight_none_of_the_above`) without creating an `AnonymousBallot`;
+8. mark the electorate record as used without storing any ballot identifier;
+9. commit the vote and participation-state change atomically.
 
 The shared poll lock must prevent a submission from crossing the closing boundary or racing the electorate freeze. The electorate-row lock must prevent duplicate or concurrent submissions by the same voter.
 
@@ -254,8 +282,9 @@ The voter may be told only that their vote was recorded.
 
 After the poll closes:
 
-- result calculations may consume detached anonymous ballots;
+- result calculations may consume detached anonymous ballots (or `AnonymousOptionTally` rows for weighted polls);
 - authorized users may receive results under ordinary poll access rules;
+- for weighted anonymous polls, results and exports must expose weighted totals and weighted percentages only, omitting per-option voter counts and unweighted scores so headcounts cannot be paired with weights; Dot vote and Ranked choice also omit per-option `average` and `voter_percent`, while Rating poll retains weighted `average` as its primary metric (and omits `voter_percent`);
 - individual ballots may be returned only if the product policy chooses to expose them;
 - exposed ballots use their UUID primary keys directly; and
 - no field-level anonymization should be necessary because the stored ballot contains no identifying metadata.
@@ -270,7 +299,7 @@ It must never expose or internally derive which ballot belongs to a participant.
 
 The named electorate is visible to everyone who can view the poll's results. Detached anonymous polls hide results until they close, so the electorate is visible only after closing. Because participation status and aggregate results are visible to the same people, a unanimous or otherwise one-sided result can reveal individual choices to every result viewer.
 
-Group members and the poll's voters may view membership duration and invitation provenance. Other result viewers, including signed-out visitors to a public poll, see names only. The API must omit each person's participation status until enough people have voted, including after a poll closes below the threshold. The threshold is the poll's quorum count if it has a quorum, otherwise half the electorate rounded up, and never fewer than three votes. Only group administrators may view participant email addresses; other admins receive no email value, and email domains are not used as a masked substitute. A missing historical inviter is displayed as unknown rather than preventing verification. Adding a specified voter must update the electorate and cached participation counts in the same poll transaction.
+Group members and the poll's voters may view membership duration and invitation provenance. Other result viewers, including signed-out visitors to a public poll, see names only. On weighted anonymous polls, individual voter weights in participation verification are returned only to poll or group admins and to each voter for their own row, matching `MembershipSerializer`. The API must omit each person's participation status until enough people have voted, including after a poll closes below the threshold. The threshold is measured in distinct voters (the poll's quorum voter count if it has a quorum, otherwise half the electorate rounded up, and never fewer than three distinct voters) even on weighted polls, so a single high-weight voter crossing a weighted quorum cannot reveal who voted. Only group administrators may view participant email addresses; other admins receive no email value, and email domains are not used as a masked substitute. A missing historical inviter is displayed as unknown rather than preventing verification. Adding a specified voter must update the electorate and cached participation counts in the same poll transaction.
 
 The UI must describe participation verification as named participation metadata, not ballot identity.
 
@@ -351,52 +380,15 @@ After closing, an authorized ballot export may contain only fields that are alre
 
 A named participation export may contain authorized `AnonymousPollVoter` fields but must not contain ballot identifiers or choices.
 
-The electorate and ballots should not be placed in the same user-facing export unless there is a documented operational requirement and a security review confirms that the files contain no joinable metadata. The JSON group portability archive is such an operational exception: it includes closed-poll ballots and the participant ledger as separate record sets so a group can be restored, but contains no ballot timestamps or shared vote-to-voter identifier. Ballot identifiers are replaced with export-local UUIDs on every export and replaced again on import.
+The electorate and ballots should not be placed in the same user-facing export unless there is a documented operational requirement and a security review confirms that the files contain no joinable metadata. The JSON group portability archive is such an operational exception: it omits open anonymous polls and includes closed-poll ballots (or closed `AnonymousOptionTally` aggregates for weighted polls) and the participant ledger as separate record sets so a group can be restored, with no ballot timestamps or shared vote-to-voter identifier. Ballot identifiers are replaced with export-local UUIDs on every export and replaced again on import.
 
 Raw database backups and operator exports are outside the application-level guarantee. Documentation must not claim that detached storage prevents an infrastructure operator from using transaction-level or backup-level correlation.
 
-## Migration of legacy stance votes
+## Legacy vote reasons
 
-Legacy anonymous polls must be migrated from stance-based votes to detached anonymous ballots. After migration, `Stance` is used only for identified voting and contains no anonymous-voting behavior.
+New detached anonymous votes do not support reasons. Historical non-empty reasons migrated from the pre-3.3 stance-based system are preserved in read-only `LegacyAnonymousVoteReason` records associated with their closed ballots.
 
-### Migration preconditions
-
-The migration applies only to polls where `anonymous` is true and `voting_system` is `stance`.
-
-Before migrating a poll:
-
-- the poll must be closed;
-- no participant may be able to submit, update, revoke, or replace a stance;
-- every stance `participant_id` and associated stance-event `user_id` must be null;
-- the existing poll totals, option scores, none-of-the-above count, STV input, current-vote count, and non-empty-reason count must be recorded for verification.
-
-Active or scheduled legacy anonymous polls must be allowed to close before migration. The migration must not silently close them or remove their electorate while voting is open.
-
-### Vote conversion
-
-Each current submitted vote, represented by a `latest`, non-revoked stance with `cast_at`, becomes one `AnonymousBallot`.
-
-The migration copies:
-
-- `poll_id`;
-- `none_of_the_above`; and
-- each current stance choice and score.
-
-It does not copy:
-
-- the stance ID;
-- participant, inviter, revoker, or redactor IDs;
-- tokens;
-- creation, update, submission, revocation, or redaction times; or
-- sequence or ordering metadata.
-
-Uncast, revoked, and superseded stances do not become ballots. A redacted stance that is still a current submitted vote does become a ballot so its choices continue contributing to the result, but its redacted reason is not restored. The poll's `voting_system` changes to `anonymous_ballot` only after every current vote has been converted and its results have been verified.
-
-### Legacy vote reasons
-
-New detached anonymous votes do not support reasons. Historical non-empty reasons are preserved in dedicated `LegacyAnonymousVoteReason` records associated with their migrated ballots.
-
-`LegacyAnonymousVoteReason` contains an `anonymous_ballot_id` foreign key and normalized plain-text body. It has no timestamps or application-visible identifier. A unique constraint permits at most one legacy reason per ballot.
+`LegacyAnonymousVoteReason` contains only an `anonymous_ballot_id` foreign key and normalized plain-text body, with no timestamps or application-visible identifier, and at most one reason per ballot.
 
 A legacy vote reason:
 
@@ -405,66 +397,9 @@ A legacy vote reason:
 - has no participant, timestamp, public ID, or ordering metadata;
 - cannot be created or edited through an application API;
 - does not support attachments, rich-text formatting, link previews, mentions, translations, reactions, bookmarks, tasks, version history, search indexing, events, notifications, or replies; and
-- is shown only after the poll has closed.
-
-HTML and Markdown reasons are converted directly to readable plain text. Paragraph and line-break boundaries are retained. Lists, emphasis, links, and mentions retain their readable text but lose formatting and interactive behavior. Redacted reasons are not restored.
-
-The poll results page displays migrated reasons in one read-only **Legacy vote reasons** section below the results. A reason may be displayed with the choices from its migrated vote because writing identifying information is a choice made by the voter. The response must still omit ballot UUIDs, database IDs, timestamps, submission ordering, and system-supplied voter metadata.
+- is shown only after the poll has closed, in one read-only **Legacy vote reasons** section below the results (omitting ballot UUIDs, database IDs, timestamps, submission ordering, and system-supplied voter metadata).
 
 This exception does not permit reasons on newly submitted detached anonymous votes and does not make individual ballots without legacy reasons application-visible.
-
-### Attachments and related content
-
-Files attached to a migrated legacy reason are moved to the poll before the stance is removed.
-
-The migration must:
-
-- preserve each Active Storage blob and filename;
-- attach the file to the poll without recording or implying a vote author;
-- handle duplicate filenames deterministically;
-- remove the old stance attachment after the poll attachment exists; and
-- purge a blob only when no remaining attachment references it.
-
-Attachment references are removed from the plain-text reason. Link previews, translations, reactions, bookmarks, tasks, versions, mention metadata, and stance search documents are not migrated.
-
-Stance timeline events are removed after any child comments have been moved to the poll's topic and reparented to the poll's root event. The comments remain ordinary poll discussion, but no event, reply relationship, or timestamp continues to associate them with an individual migrated vote.
-
-After removing the stance events, the migration repairs the complete topic event tree. Before committing, it verifies that every topic event has sequence and position metadata, every parent belongs to the same topic, every child has the expected depth and position-key ancestry, and every cached child count matches the events that remain. A failed repair rolls back the entire poll migration.
-
-### Electorate and participation records
-
-Where complete `StanceReceipt` records exist, they are used to populate `AnonymousPollVoter` without linking an electorate row to a ballot.
-
-The migration may copy:
-
-- `voter_id`;
-- `inviter_id`; and
-- submitted or not-submitted state from `vote_cast`.
-
-It must not infer historical group-membership state from current membership. If the historical value is unavailable, migrated electorate records must represent it as unknown rather than false.
-
-Some older polls may not have complete receipts. For those polls, the migration preserves the stored electorate and participation counts but does not invent named electorate rows. Named participation verification is unavailable when the named electorate could not be reconstructed. The later receipt cleanup removed the incomplete source rows after preserving all reliable participation information.
-
-### Verification and deletion
-
-Each poll is migrated in its own database transaction. Before deleting its stances, the migration must confirm that the detached ballots produce the same:
-
-- submitted-vote count;
-- per-option scores and voter counts;
-- none-of-the-above count;
-- ranked-choice and score results;
-- STV input and result; and
-- number of preserved non-redacted reasons.
-
-Any mismatch rolls back the entire poll migration.
-
-After successful verification:
-
-- stance choices and stances for the poll are deleted;
-- obsolete stance-owned rich-content records are deleted;
-- the repaired topic event tree passes its parent, depth, position, sequence, and child-count invariants;
-- the poll remains permanently closed and cannot be reopened; and
-- aggregate result caches are rebuilt from detached ballots.
 
 ## User interface requirements
 
@@ -524,38 +459,12 @@ Tests must check both direct disclosure and composition attacks across:
 
 A regression test must demonstrate that no application-visible value can join an `AnonymousPollVoter` record to an `AnonymousBallot`.
 
-## Legacy transition
-
-The transition was divided across two releases so active and scheduled legacy
-polls could finish normally.
-
-Loomio 3.2 retained stance-based anonymous voting only for existing
-legacy polls. It cleans invalid legacy stances sequentially, then schedules one
-delayed, low-priority conversion job per topic. Each job converts the closed
-legacy polls in its topic; open and scheduled polls are skipped. Closing a
-legacy poll enqueues its topic for conversion. Only one conversion job per topic
-may run at a time.
-
-Each poll conversion is transactional and verifies its results, event tree, and
-deleted references before committing. Repeated jobs are harmless because a
-converted poll is no longer eligible.
-
-Loomio 3.3 refuses to migrate while any anonymous stance-based
-poll remains, including active, scheduled, closed, discarded, or archived
-records. Once none remain, it prevents the legacy combination at the database
-and model boundaries and removes stance-specific anonymous behavior
-from application code. Detached ballots, legacy reasons, source receipts, and
-poll-level attachments remain available.
-
-Exact upgrade instructions belong in the release notes and
-`deploy/UPGRADING.md`.
-
 ## Product decisions
 
 1. Native detached results and ordinary user-facing application exports expose aggregates only. Closed STV polls are the ballot-pattern exception: authorized result viewers may export BLT files containing candidate rankings grouped by identical pattern, without ballot identifiers, timestamps, submission order, or electorate records. This disclosure is required for an independent recount and may permit inference when someone already knows a distinctive ranking. The closed-poll JSON group portability archive is the documented operational exception required for restoration. Migrated legacy polls may additionally display a plain-text legacy reason with the choices from that reason's historical vote, without exposing a ballot identifier or metadata.
 2. Everyone who can view the results may view the named electorate after the poll closes, and named participation status once the participation threshold is met. Group members and the poll's voters may also view invitation provenance.
-3. Group polls establish their initial electorate when the poll is created. Polls restricted to specified voters use an explicitly invited electorate.
-4. Admins may add specified voters while voting is open, including after ballots have been submitted. New group members become eligible in unrestricted group polls while voting remains open. Existing electorate records cannot be removed.
+3. Polls establish their initial electorate from the voters chosen when creating the poll (or before voting opens for draft and scheduled polls). Polls restricted to specified voters use an explicitly invited electorate.
+4. Before voting opens, admins may add or remove eligible voters and edit individual vote weights. Once voting opens, admins may still add specified voters (and new group members become eligible in unrestricted group polls), but existing electorate records and vote weights lock permanently and cannot be removed or changed.
 5. `closing_at` may be extended while voting is open. The hourly check uses the current deadline without maintaining queued-job state. A poll receives at most one automatic closing reminder, including after an extension.
 6. The automatic reminder is sent when a poll lasting at least 24 hours enters its final 24 hours. Polls lasting less than 24 hours receive no automatic closing reminder.
 7. There is no minimum electorate size.

@@ -48,7 +48,7 @@ class Dev::PollMailerTest < ActiveSupport::TestCase
       topic_id: @discussion.topic.id,
       anonymous: anonymous,
       hide_results: hide_results,
-      closing_at: 5.days.from_now,
+      opening_at: Time.current, closing_at: 5.days.from_now,
       poll_option_names: option_names_for(poll_type),
       specified_voters_only: false
     }.merge(poll_extra_config(poll_type)).merge(overrides)
@@ -165,7 +165,7 @@ class Dev::PollMailerTest < ActiveSupport::TestCase
   def build_poll_closing_soon(poll_type:, anonymous: false, hide_results: :off, notify_on_closing_soon: 'voters')
     @poll = PollService.create(params: build_poll_params(poll_type: poll_type, anonymous: anonymous, hide_results: hide_results,
                        opened_at: 6.days.ago,
-                       closing_at: 1.day.from_now.beginning_of_hour,
+                       opening_at: 6.days.ago, closing_at: 1.day.from_now.beginning_of_hour,
                        quorum_pct: 80,
                        notify_on_closing_soon: notify_on_closing_soon), actor: @actor)
     ActionMailer::Base.deliveries.clear

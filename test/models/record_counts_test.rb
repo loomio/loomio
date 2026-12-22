@@ -274,6 +274,6 @@ class RecordCountsTest < ActiveSupport::TestCase
   end
 
   def poll_params
-    { title: 'Counted poll', poll_type: 'proposal', poll_option_names: %w[agree disagree], closing_at: 1.day.from_now }
+    { title: 'Counted poll', poll_type: 'proposal', poll_option_names: %w[agree disagree], opening_at: Time.current, closing_at: 1.day.from_now }
   end
 end

@@ -1,14 +1,14 @@
 ---
-title: STV選挙
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: 選挙
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -21,9 +21,9 @@ sections:
   exporting-ballots: 582555dd13633bf0
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
-  introduction: 301a49c8f00f3b4c
-  when-to-use-stv: 1f2b903432f465a7
-  creating-an-stv-election: 6916983782153c50
+  introduction: 6ca0c0e00236d900
+  when-to-use-stv: bb47bf4e5c013507
+  creating-an-stv-election: 65b6ee0bd2c57738
   number-of-seats: 5d07edc03b125da5
   counting-method: a567de31faf6ff3c
   quota-type: 997c76b89ab9b477
@@ -35,21 +35,21 @@ generated:
   round-by-round-details: 8ae2b0ee6cd7277b
   exporting-ballots: 0f541a4e61a9f369
   share-an-outcome: 506cde5d62054738
-title_source: cd3e1a4cdc2456a6
-title_generated: 834e0eeeefc92e8e
+title_source: 4e5c805d417e4c1e
+title_generated: 79eff287df65c680
 ---
 
 <!-- translation-section: introduction -->
 
-# STV選挙
+# 選挙
 
-**単記移譲式投票（STV）**は、複数の候補者から1人以上の当選者を選ぶ、順位付けによる投票方法です。複数の当選者を選ぶ選挙では比例代表を実現し、当選者の構成に投票者の多様な意見が反映されるようにします。当選者が1人の場合は、即時決選投票として機能します。
+Loomioの**選挙**アンケートは、複数の候補者から1人以上の当選者を選ぶ、順位付けによる投票方法である**単記移譲式投票（STV）**を使用します。複数の当選者を選ぶ選挙では比例代表を実現し、当選者の構成に投票者の多様な意見が反映されるようにします。当選者が1人の場合は、即時決選投票として機能します。
 
 <!-- translation-section: when-to-use-stv -->
 
-## STVを使う場面
+## 選挙を使う場面
 
-次のような場合にSTV選挙を使います。
+次のような場合に選挙を使います。
 
 - 推薦された候補者の中から**委員会の委員、理事、または代表者の一団**を選びます
 - 少数派も支持の割合に応じて議席を獲得できる**比例代表**を実現します
@@ -60,13 +60,13 @@ title_generated: 834e0eeeefc92e8e
 
 <!-- translation-section: creating-an-stv-election -->
 
-## STV選挙の作成
+## 選挙の作成
 
-アンケートを開始するときに、アンケートの種類として**STV選挙**を選び、候補者を選択肢として追加します。**議席数**、**集計方法**、**クォータの種類**を設定して、アンケートを調整できます。
+アンケートを開始するときに、アンケートの種類として**選挙**を選び、候補者を選択肢として追加します。**議席数**、**集計方法**、**クォータの種類**を設定して、選挙を調整できます。
 
 この例では、All Hands Sailing Clubが、任期2年の委員会メンバー3人を選びます。フォームには役割の説明と5人の候補者が記載されており、Droopクォータを使うスコットランド式STVが設定されています。
 
-![3議席、スコットランド式STV、Droopクォータ、5人の候補者が設定されたSTV選挙フォーム](form.png)
+![3議席、スコットランド式STV、Droopクォータ、5人の候補者が設定された選挙フォーム](form.png)
 
 <!-- translation-section: number-of-seats -->
 

@@ -1,41 +1,41 @@
 ---
-title: Assegnare
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Voto a punti
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: d10125de19b0e07a
-  when-to-use-allocate: 31bd4a88c84bfaf2
+  introduction: b95e03383e52bcfb
+  when-to-use-allocate: c98330f133bef48c
   example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
-  set-up-the-poll: 2cb6f394ee5170b8
+  set-up-the-poll: f1cccd6ca9873b41
   vote: 4f38bd9f706584ba
-  read-the-results: 5dba3c34d374e462
+  read-the-results: dbbe36219ea86a38
   share-an-outcome: 3d4840a8b6bd9d2c
 generated:
-  introduction: 6a45d7b72434cc47
-  when-to-use-allocate: 69fb4fdfb305acba
+  introduction: c19ad874c25e10e2
+  when-to-use-allocate: e888f4b57808e5a0
   example-set-priorities-for-an-annual-strategy-review: a9b773003c481b94
-  set-up-the-poll: a794198ea6e1a513
+  set-up-the-poll: 1ea40f81d95a5458
   vote: 178de5239b3b27a8
-  read-the-results: 7c0184cd3a143d3b
+  read-the-results: dfa349dbb3814866
   share-an-outcome: eddd33814378da29
-title_source: c927a8a7c2ce230c
-title_generated: 856e5f404a844fb3
+title_source: cfb6448820cbc815
+title_generated: 99d490b6d9199278
 ---
 
 <!-- translation-section: introduction -->
 
-# Ripartizione
+# Voto a punti
 
-Ripartizione, talvolta chiamata voto a punti, fa emergere le priorità quando occorre fare dei compromessi. Ogni partecipante riceve un numero fisso di punti da distribuire tra le opzioni. Dare più punti a un'opzione ne lascia meno per le altre.
+Il voto a punti fa emergere le priorità quando occorre fare dei compromessi. Ogni partecipante riceve un numero fisso di punti da distribuire tra le opzioni. Dare più punti a un'opzione ne lascia meno per le altre.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## Quando usare Ripartizione
+## Quando usare il voto a punti
 
-Usa Ripartizione quando il tempo, il denaro, l'attenzione o un'altra risorsa sono limitati. È utile per:
+Usa il voto a punti quando il tempo, il denaro, l'attenzione o un'altra risorsa sono limitati. È utile per:
 
 - stabilire le priorità del lavoro per il prossimo periodo di pianificazione;
 - suddividere un bilancio partecipativo tra progetti;
@@ -43,7 +43,7 @@ Usa Ripartizione quando il tempo, il denaro, l'attenzione o un'altra risorsa son
 - distribuire un numero fisso di ore di volontariato; oppure
 - individuare i miglioramenti più importanti per i membri.
 
-I punti mostrano una priorità relativa, non una quantità che Loomio assegnerà automaticamente. Usa [Punteggio](/en/user_manual/polls/score/) quando ogni opzione può ricevere una valutazione alta senza ridurre il sostegno alle altre.
+I punti mostrano una priorità relativa, non una quantità che Loomio assegnerà automaticamente. Usa un [sondaggio di valutazione](/en/user_manual/polls/score/) quando ogni opzione può ricevere un punteggio alto senza ridurre il sostegno alle altre.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -57,7 +57,7 @@ L'All Hands Sailing Club dispone di 12.000 $ di fondi in eccedenza da reinvestir
 
 Descrivi la decisione e ciò che rappresentano i punti. Aggiungi opzioni di portata simile, poi imposta **Punti per persona**. In questo esempio, ogni elettore riceve sei punti da distribuire tra cinque priorità della flotta del club.
 
-![Il modulo del sondaggio di Ripartizione che mostra cinque priorità del club e sei punti per persona](form.png)
+![Il modulo del sondaggio di voto a punti che mostra cinque priorità del club e sei punti per persona](form.png)
 
 Un numero molto elevato di punti può creare una falsa precisione. Scegli un numero abbastanza grande da mostrare le differenze, ma abbastanza piccolo da richiedere dei compromessi. Chiarisci se è accettabile concentrare tutti i punti su una sola opzione.
 
@@ -82,7 +82,7 @@ I risultati ordinano le opzioni in base al totale dei punti ricevuti. Mostrano a
 - **Significare**: la media tra gli elettori che hanno assegnato punti all'opzione; e
 - **Elettori**: quante persone hanno assegnato almeno un punto all'opzione.
 
-![Risultati del sondaggio di Ripartizione che mostrano percentuale di punti, punti totali, media ed elettori per ciascun progetto](results.png)
+![Risultati del sondaggio di voto a punti che mostrano percentuale di punti, punti totali, media ed elettori per ciascun progetto](results.png)
 
 In questo esempio, **Manutenzione del motore fuoribordo del gommone di soccorso e radio VHF portatili** riceve il maggior numero di punti totali (14 punti da quattro elettori), seguita da vicino da **Borse di studio di vela per giovani e studenti delle superiori** (13 punti da cinque elettori). Confrontare i totali con il numero di elettori mostra sia un forte sostegno alla manutenzione della sicurezza sia un ampio supporto alle borse di studio per i giovani.
 

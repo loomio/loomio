@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: b77ab2912141b84a
   set-members-vote-weights: e3bf3ea70ce0c177
-  use-weighted-voting-in-a-poll: 308d637be01a5992
-  results: 226df35ecedea152
+  use-weighted-voting-in-a-poll: 11ff4bb76bd776c3
+  results: 97c26558501016de
 title: Viktad röstning
 title_source: 0b971991dfcacbab
 title_generated: 5403629e85828c8e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 needs_review:
   results: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -45,17 +45,24 @@ En medlems röstvikt kopieras till varje omröstning när medlemmen läggs till.
 
 ## Använd viktad röstning i en omröstning
 
-Öppna **Fler inställningar** i omröstningsformuläret och välj **Använd viktad röstning**. Du kan aktivera eller inaktivera viktad röstning efter att röstningen har öppnat. Om du inaktiverar den återställs alla röstvikter i omröstningen till `1`, och alla anpassade röstvikter för den omröstningen går förlorade.
+Välj **Använd viktad röstning** i omröstningsformuläret. I namngivna omröstningar kan du aktivera eller inaktivera viktad röstning efter att röstningen har öppnat (i anonyma omröstningar låses den när röstningen öppnar). Om du inaktiverar den återställs alla röstvikter i omröstningen till `1`, och alla anpassade röstvikter för den omröstningen går förlorade.
 
 Om din grupp använder viktad röstning i en återkommande process kan du aktivera **Använd viktad röstning** i en [omröstningsmall](/en/user_manual/polls/poll_templates). Omröstningar som startas från den mallen använder viktad röstning som standard.
 
 ![Inställningen Använd viktad röstning i en omröstning](poll-setting.png)
 
-Viktad röstning fungerar med dessa omröstningstyper: [Förslag](/en/user_manual/polls/proposals), [Val](/en/user_manual/polls/choose), [Poäng](/en/user_manual/polls/score), [Fördelning](/en/user_manual/polls/allocate) och [Rangordning](/en/user_manual/polls/rank).
+Viktad röstning fungerar med dessa omröstningstyper: [Förslag](/en/user_manual/polls/proposals), [Flerval](/en/user_manual/polls/choose), [Prickomröstning](/en/user_manual/polls/allocate), [Betygsomröstning](/en/user_manual/polls/score) och [Rangordning](/en/user_manual/polls/rank).
 
-Du kan inte använda viktad röstning och [anonym röstning](/en/user_manual/polls/anonymous_voting) i samma omröstning.
+Du kan kombinera viktad röstning med [anonym röstning](/en/user_manual/polls/anonymous_voting) i samma omröstningstyper. När båda inställningarna är aktiverade ställer du in omröstningen så här:
 
-För att ändra en väljares röstvikt väljer du **Hantera väljare** och sedan röstvikten bredvid väljarens namn. För att ändra allas röstvikter väljer du **Ange alla röstvikter**. Du kan kopiera varje medlems röstvikt från gruppen eller ge alla samma värde. Väljare som inte är medlemmar i gruppen får en röstvikt på `1`.
+1. I steg 1 (**Detaljer**), aktivera både **Rösterna är anonyma** och **Använd viktad röstning**.
+2. I steg 2 (**Väljare**), välj vem som ska rösta.
+3. I steg 3 (**Öppna och stäng**), välj **Spara som utkast (öppna senare)** om du behöver justera individuella röstvikter utöver gruppens standardvärden.
+4. Öppna **Hantera väljare** i utkastet till omröstningen för att justera individuella röstvikter eller ta bort väljare, och välj sedan **Öppna omröstningen**.
+
+Så snart röstningen öppnar låses röstvikterna permanent och varje röst läggs direkt till i de viktade totalsummorna i stället för att sparas som en enskild röstsedel. Resultaten visar bara viktade totalsummor, utan antal väljare per alternativ.
+
+Välj **Hantera väljare** och sedan röstvikten bredvid någons namn för att ändra en väljares röstvikt, eller välj **Ange alla röstvikter** för att ändra allas. Du kan kopiera varje medlems röstvikt från gruppen eller ge alla samma värde. Väljare som inte är medlemmar i gruppen får en röstvikt på `1`. I anonyma viktade omröstningar kan röstvikter bara ändras innan röstningen öppnar.
 
 ![Väljare i en omröstning med individuella röstvikter](poll-voter-weights.png)
 
@@ -63,14 +70,16 @@ För att ändra en väljares röstvikt väljer du **Hantera väljare** och sedan
 
 ## Resultat
 
-Resultaten visar oviktade och viktade totalsummor sida vid sida:
+För namngivna omröstningar visar resultaten oviktade och viktade totalsummor sida vid sida:
 
-- Omröstningar av typerna Förslag och Val visar **Röster** och **Viktade röster**.
-- Omröstningar av typerna Poäng, Fördelning och Rangordning visar **Poäng** och **Viktade poäng**.
+- Omröstningar av typerna Förslag och Flerval visar **Röster** och **Viktade röster**.
+- Omröstningar av typerna Prickomröstning, Betygsomröstning och Rangordning visar **Poäng** och **Viktade poäng**.
 
-Diagrammet visar det viktade resultatet. Välj en kolumnrubrik för att visa den kolumnen i diagrammet i stället. Alla som kan se rösterna kan se varje väljares röstvikt.
+För anonyma viktade omröstningar visar resultaten endast de viktade totalsummorna och procentsatserna, så att antalet väljare per alternativ inte kan kombineras med de viktade totalsummorna för att identifiera enskilda väljare. Prickomröstningar och rangordningar utelämnar också genomsnitt per alternativ; betygsomröstningar behåller viktade genomsnitt.
 
-För omröstningar av typerna Förslag och Val visar **Röstade inte** antalet väljare som inte har röstat under **Röster** och deras sammanlagda röstvikt under **Viktade röster**. Dessa kolumner och **% av de röstberättigades röstvikt** inkluderar personer som inte har röstat i diagrammet. **% av den avgivna röstvikten** lämnar **Röstade inte** tomt och utesluter det från diagrammet.
+Diagrammet visar det viktade resultatet. Välj en kolumnrubrik för att visa den kolumnen i diagrammet i stället. I namngivna omröstningar kan alla som kan se rösterna se varje väljares röstvikt. I anonyma omröstningar kan administratörer se varje väljares röstvikt och varje väljare kan se sin egen röstvikt.
+
+För omröstningar av typerna Förslag och Flerval visar **Röstade inte** antalet väljare som inte har röstat under **Röster** och deras sammanlagda röstvikt under **Viktade röster**. Dessa kolumner och **% av de röstberättigades röstvikt** inkluderar personer som inte har röstat i diagrammet. **% av den avgivna röstvikten** lämnar **Röstade inte** tomt och utesluter det från diagrammet.
 
 Röstvikter gäller även för [kvorum](/en/user_manual/polls/quorum) och [krav på röstandel](/en/user_manual/polls/vote_share_requirements).
 

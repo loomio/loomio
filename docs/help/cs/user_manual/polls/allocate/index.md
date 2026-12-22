@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: d10125de19b0e07a
-  when-to-use-allocate: 31bd4a88c84bfaf2
+  introduction: b95e03383e52bcfb
+  when-to-use-allocate: c98330f133bef48c
   example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
-  set-up-the-poll: 2cb6f394ee5170b8
+  set-up-the-poll: f1cccd6ca9873b41
   vote: 4f38bd9f706584ba
-  read-the-results: 5dba3c34d374e462
+  read-the-results: dbbe36219ea86a38
   share-an-outcome: 3d4840a8b6bd9d2c
 generated:
-  introduction: 59499615448e30c7
-  when-to-use-allocate: bf7a187ba1e17bef
+  introduction: cc11e23f8a7c13b6
+  when-to-use-allocate: c4471638953af050
   example-set-priorities-for-an-annual-strategy-review: a93128940ab3b7ed
-  set-up-the-poll: c184b5b9395546b2
+  set-up-the-poll: bdf7a975ea5abcbe
   vote: e5bc0b051065d0f7
-  read-the-results: 10b616f5eae9e6c3
+  read-the-results: 830fca75e23c2b6b
   share-an-outcome: e232ce8175f3ade8
-title: Rozdělení
-title_source: c927a8a7c2ce230c
-title_generated: 50871ce5f5e92ea5
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Rozdělení bodů
+title_source: cfb6448820cbc815
+title_generated: e16944925d02fb4d
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Rozdělení
+# Rozdělení bodů
 
-Rozdělení, někdy označované jako rozdělení bodů, odhaluje priority v situacích, kdy je nutné dělat kompromisy. Každý účastník dostane pevný počet bodů, které rozdělí mezi možnosti. Čím více bodů přidělí jedné možnosti, tím méně jich zbude na ostatní.
+Rozdělení bodů odhaluje priority v situacích, kdy je nutné dělat kompromisy. Každý účastník dostane pevný počet bodů, které rozdělí mezi možnosti. Čím více bodů přidělí jedné možnosti, tím méně jich zbude na ostatní.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## Kdy použít Rozdělení
+## Kdy použít Rozdělení bodů
 
-Použij Rozdělení, když je omezený čas, peníze, pozornost nebo jiný zdroj. Hodí se pro:
+Použij Rozdělení bodů, když je omezený čas, peníze, pozornost nebo jiný zdroj. Hodí se pro:
 
 - stanovení priorit práce na další plánovací období;
 - rozdělení participativního rozpočtu mezi projekty;
@@ -43,7 +43,7 @@ Použij Rozdělení, když je omezený čas, peníze, pozornost nebo jiný zdroj
 - rozdělení pevného počtu hodin dobrovolnické práce; nebo
 - zjištění, na kterých zlepšeních členům nejvíce záleží.
 
-Body ukazují relativní prioritu, nikoli množství, které Loomio automaticky přidělí. Použij [Hodnocení](/en/user_manual/polls/score/), pokud může každá možnost získat vysoké hodnocení, aniž by se tím snížila podpora jiné možnosti.
+Body ukazují relativní prioritu, nikoli množství, které Loomio automaticky přidělí. Použij [anketu s hodnocením](/en/user_manual/polls/score/), pokud může každá možnost získat vysoké hodnocení, aniž by se tím snížila podpora jiné možnosti.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -57,7 +57,7 @@ Jachtařský klub All Hands Sailing Club má přebytek 12 000 USD, který chce v
 
 Popiš rozhodnutí a vysvětli, co body představují. Přidej možnosti se srovnatelným rozsahem a pak nastav **Body na osobu**. V tomto příkladu dostane každý hlasující šest bodů k rozdělení mezi pět priorit klubové flotily.
 
-![Formulář ankety typu Rozdělení s pěti klubovými prioritami a šesti body na osobu](form.png)
+![Formulář ankety typu Rozdělení bodů s pěti klubovými prioritami a šesti body na osobu](form.png)
 
 Velmi vysoký počet bodů může vytvářet falešný dojem přesnosti. Zvol dostatek bodů, aby bylo možné vyjádřit rozdíly, ale zároveň tak málo, aby bylo nutné dělat kompromisy. Jasně uveď, zda je přijatelné přidělit všechny body jedné možnosti.
 
@@ -82,7 +82,7 @@ Výsledky řadí možnosti podle celkového počtu získaných bodů. Zobrazují
 - **Průměr**: průměr mezi hlasujícími, kteří možnosti přidělili body; a
 - **Hlasující**: kolik lidí přidělilo možnosti alespoň jeden bod.
 
-![Výsledky ankety typu Rozdělení zobrazující procento bodů, celkový počet bodů, průměr a počet hlasujících pro každý projekt](results.png)
+![Výsledky ankety typu Rozdělení bodů zobrazující procento bodů, celkový počet bodů, průměr a počet hlasujících pro každý projekt](results.png)
 
 V tomto příkladu získává nejvíce bodů **Servis závěsného motoru záchranného člunu RIB a ruční VHF vysílačky** (14 bodů od čtyř hlasujících), těsně následovaný možností **Stipendia na kurzy plachtění pro mládež a středoškoláky** (13 bodů od pěti hlasujících). Srovnání celkových počtů bodů s počtem hlasujících ukazuje jak silnou podporu pro bezpečnostní údržbu, tak širokou podporu pro stipendia pro mládež.
 

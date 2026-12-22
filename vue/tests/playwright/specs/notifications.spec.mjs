@@ -13,7 +13,7 @@ test('lists every kind of notification', async ({ page }) => {
     'mentioned you in',
     'replied to you in',
     'published a proposal outcome',
-    'poll closing in 24 hours',
+    'multiple choice closing in 24 hours',
     'invited you to vote',
     'reacted 🙂 to your comment',
     'made you an admin',

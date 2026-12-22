@@ -129,7 +129,7 @@ class Api::V1::CommentsControllerTest < ActionController::TestCase
 
   test "stance replies are forbidden until hidden results are revealed by closing" do
     poll = PollService.create(params: {topic_id: topics(:discussion_topic).id, title: 'Reply permissions',
-      poll_type: 'proposal', poll_option_names: ['Agree'], closing_at: 2.days.from_now,
+      poll_type: 'proposal', poll_option_names: ['Agree'], opening_at: Time.current, closing_at: 2.days.from_now,
       hide_results: 'until_closed'}, actor: @admin)
     stance = poll.stances.latest.find_by!(participant: @user)
     stance.choice = 'Agree'
@@ -214,7 +214,7 @@ class Api::V1::CommentsControllerTest < ActionController::TestCase
       poll_type: "poll",
       topic_id: @discussion.topic_id,
       poll_option_names: %w[Agree Disagree],
-      closing_at: 3.days.from_now
+      opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: @admin)
     PollService.discard(poll: poll, actor: @admin)
     sign_in @user

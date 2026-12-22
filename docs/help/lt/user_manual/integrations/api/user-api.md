@@ -43,10 +43,10 @@ sections:
   example: 7cab9083deb72c59
   polls: 821dcd89b5460804
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
   params-10: e68e8cf62b21488d
@@ -58,8 +58,8 @@ sections:
   example-16: aa8016ff2c0dcd5d
   search: 9f562d745e3eb6b2
   params: 9fa99390aca5fcce
-  list-polls: 6c48a5f6d1b7d01b
-  params-11: 70b594511872194a
+  list-polls: 478bf1b44b291905
+  params-11: c5c56d1324c8f744
   threads: 19bc02fc1c26317b
   list-threads: 46509be0004f5b26
   params-5: 79b1cefac558effc
@@ -119,10 +119,10 @@ generated:
   example: 702f8c1b2949cb89
   polls: d7a544e314b4dec9
   create-poll: 85112c89a9d8c231
-  params-9: a3ef552aec1ce3b8
-  example-12: 7009d11ab7e4be22
-  poll-many-options: 46ab6cd60483f490
-  poll-detailed-options: e8799d95dc2c8a94
+  params-9: 0226d506b6812fff
+  example-12: 68be0f6e987caf13
+  poll-many-options: 6473e84922df1a4c
+  poll-detailed-options: a6ccd83d90fd08d8
   show-poll: ba1239b15b09394f
   example-13: 424516c45408be7b
   params-10: b3b11787ba690d25
@@ -134,8 +134,8 @@ generated:
   example-16: 47496fcfef61ec9d
   search: 9a6531963865f69b
   params: 5be02900e9e89bec
-  list-polls: a42fd1ed46054f8f
-  params-11: 3d83605caddfdaca
+  list-polls: 52e7f0aeff233986
+  params-11: 48629702330a6d30
   threads: 580799a9031820e9
   list-threads: f0d671b788afe15f
   params-5: 91c5ebf8044f2267
@@ -156,8 +156,8 @@ title_source: c23fb6526b722360
 title_generated: 2435b0261288fe23
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-11'
-source_revision: cdf628c1c79e57dfc0b4cf64686a47e456b454e9
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 ---
 
@@ -728,7 +728,8 @@ Sukurk apklausą kaip API rakto naudotojas.
 | `poll_options_attributes` | Alternatyva `options`: parinkčių objektų masyvas su pavadinimais, reikšmėmis, raginimais, piktogramomis ir eiliškumu. Žr. [Sukurti apklausą su išsamiomis parinktimis](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Eilutė, nebūtina. Bendras balsavimo priežasties raginimas, naudojamas apklausų tipuose be atskirų parinkčių raginimų, tokiuose kaip `poll`, `score` ir `ranked_choice` |
 | `stance_reason_required` | Eilutė, numatytoji reikšmė `optional`. Reikšmės: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Paskutinės dvi taikomos `disagree` ir `block` piktogramoms. Anoniminėse apklausose balsavimo priežastys išjungiamos |
-| `closing_at` | ISO 8601 eilutė arba null, numatytoji reikšmė null. Pavyzdys: `2026-09-01T12:00:00Z`. Jei null, balsavimas išjungtas ir apklausa laikoma nebaigta |
+| `opening_at` | ISO 8601 eilutė arba null, numatytoji reikšmė null. Pavyzdys: `2026-08-25T12:00:00Z`. Jei null, balsavimas lieka uždarytas kaip juodraštis. Nustatyk dabartinį arba praeities laiką (su būsimu `closing_at`), kad atidarytum iš karto, arba būsimą laiką, kad suplanuotum atidarymą |
+| `closing_at` | ISO 8601 eilutė arba null, numatytoji reikšmė null. Pavyzdys: `2026-09-01T12:00:00Z`. Turi būti ateityje, kad balsavimas atsidarytų |
 | `specified_voters_only` | Loginė reikšmė, nebūtina, numatytoji reikšmė false. Jei true, balsuoti gali tik nurodyti žmonės. Jei false, balsuoti bus pakviesti visi grupės nariai |
 | `hide_results` | Eilutė, nebūtina, numatytoji reikšmė `off`. Reikšmės: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Loginė reikšmė, numatytoji reikšmė false. Rodyti parinktis balsuotojams atsitiktine tvarka |
@@ -755,6 +756,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -766,7 +768,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Sukurti apklausos juodraštį su daugybe parinkčių
 
-Siųsk visus parinkčių pavadinimus masyve `options`. Praleidus `closing_at`, sukuriama nebaigta apklausa su išjungtu balsavimu; tai nepaslepia apklausos nuo žmonių, kurie gali skaityti jos giją. Pridėk būsimą `closing_at`, kai norėsi atidaryti balsavimą.
+Siųsk visus parinkčių pavadinimus masyve `options`. Praleidus `opening_at` (arba `closing_at`), sukuriamas neatidarytas apklausos juodraštis su išjungtu balsavimu; tai nepaslepia apklausos nuo žmonių, kurie gali skaityti jos giją. Nustatyk `opening_at` ir būsimą `closing_at`, kai norėsi atidaryti balsavimą.
 
 Pridėk visus savo parinkčių pavadinimus į masyvą:
 
@@ -861,7 +863,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Šiuose pavyzdžiuose praleistas `closing_at`, todėl balsavimas lieka išjungtas, kol nenustatoma būsima pabaigos data.
+Šiuose pavyzdžiuose praleisti `opening_at` ir `closing_at`, todėl balsavimas lieka išjungtas, kol jie nenustatomi.
 
 <!-- translation-section: show-poll -->
 
@@ -888,7 +890,7 @@ Gauk grupėje esančių apklausų, kurias mato API rakto naudotojas, sąrašą, 
 
 Norint šalia diskusijų rodyti sprendimo būseną, gauk tos pačios grupės diskusijas ir apklausas (apklausoms naudok `status=all`) ir susiek jų `topic_id` reikšmes. Gauk kiekvieną puslapį su `limit` ir `offset`. Diskusijoje gali būti kelios apklausos, todėl pasirink, kuri apklausa lemia rodomą būseną, pavyzdžiui, naujausiai sukurta apklausa.
 
-Ne tuščia (non-null) `closed_at` reikšmė žymi uždarytą apklausą, o tuščia (null) `closing_at` reikšmė rodo juodraštį. Kai apklausa turi išvadą, jos `current_outcome_id` nurodo įrašą atsakymo `outcomes` masyve; susiek to įrašo `poll_id` su apklausos `id`.
+Ne tuščia (non-null) `closed_at` reikšmė žymi uždarytą apklausą, o tuščia (null) `opened_at` reikšmė rodo neatidarytą apklausą (suplanuotą, jei nustatytas `opening_at`, kitu atveju – juodraštį). Kai apklausa turi išvadą, jos `current_outcome_id` nurodo įrašą atsakymo `outcomes` masyve; susiek to įrašo `poll_id` su apklausos `id`.
 
 Vienai diskusijai taip pat gali [skaityti jos gijos elementus](#read-thread) per `GET /api/user0/threads/:topic_id/items`. Tai grąžina gijos apklausas ir išvadas kartu su kitais jos elementais. Gauk kiekvieną puslapį, kad įtrauktum visą giją.
 
@@ -937,6 +939,7 @@ Redaguok apklausą kaip API rakto naudotojas. Taikomi tie patys leidimai kaip ir
 | `poll_options_attributes` | Alternatyva `options`. Atnaujink išsamius parinkčių objektus pagal `id`, pridėk objektus be `id` arba pašalink parinktį su `id` ir `_destroy: true`. Nepaminėtos parinktys lieka nepakitusios |
 | `reason_prompt` | Atnaujintas bendras priežasties raginimas apklausų tipams be atskirų parinkčių raginimų |
 | `stance_reason_required` | Atnaujintas priežasties reikalavimas; galioja tos pačios reikšmės kaip kuriant apklausą |
+| `opening_at` | ISO 8601 eilutė arba null. Nustatyk dabartinį arba praeities laiką (su bent vienu balsuotoju ir būsimu `closing_at`), kad balsavimas atsidarytų iš karto, arba būsimą laiką, kad suplanuotum atidarymą |
 | `closing_at` | ISO 8601 eilutė arba null |
 | `recipient_audience` | `group` arba null. Jei `group`, bus informuota visa grupė |
 | `recipient_user_ids` | Naudotojų ID masyvas, kuriuos reikia informuoti arba pakviesti |

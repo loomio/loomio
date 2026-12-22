@@ -22,17 +22,24 @@ A member's vote weight is copied into each poll when they are added. Changing it
 
 ## Use weighted voting in a poll
 
-Open **More settings** in the poll form and select **Use weighted voting**. You can turn weighted voting on or off after voting opens. Turning it off resets every vote weight in the poll to `1`, and any custom weights for that poll are lost.
+In the poll form, select **Use weighted voting**. On named polls, you can turn weighted voting on or off after voting opens (on anonymous polls, it locks when voting opens). Turning it off resets every vote weight in the poll to `1`, and any custom weights for that poll are lost.
 
 If your group uses weighted voting for a regular process, enable **Use weighted voting** in a [poll template](/en/user_manual/polls/poll_templates). Polls started from that template will use weighted voting by default.
 
 ![The Use weighted voting setting in a poll](poll-setting.png)
 
-Weighted voting works with these poll types: [Proposal](/en/user_manual/polls/proposals), [Choose](/en/user_manual/polls/choose), [Score](/en/user_manual/polls/score), [Allocate](/en/user_manual/polls/allocate), and [Rank](/en/user_manual/polls/rank).
+Weighted voting works with these poll types: [Proposal](/en/user_manual/polls/proposals), [Multiple choice](/en/user_manual/polls/choose), [Dot vote](/en/user_manual/polls/allocate), [Rating poll](/en/user_manual/polls/score), and [Ranked choice](/en/user_manual/polls/rank).
 
-You cannot use weighted voting and [anonymous voting](/en/user_manual/polls/anonymous_voting) in the same poll.
+You can combine weighted voting with [anonymous voting](/en/user_manual/polls/anonymous_voting) in those same poll types. When both settings are enabled, set up the poll as follows:
 
-To change one voter's weight, select **Manage voters**, then select the weight beside their name. To change everyone's, select **Set all vote weights**. You can copy each member's weight from the group or give everyone the same value. Voters who are not group members receive a weight of `1`.
+1. In step 1 (**Details**), enable both **Votes are anonymous** and **Use weighted voting**.
+2. In step 2 (**Voters**), choose who will vote.
+3. In step 3 (**Open & close**), select **Save as draft (open later)** if you need to adjust individual vote weights beyond your group's defaults.
+4. Open **Manage voters** on the draft poll to adjust individual weights or remove voters, then select **Open voting**.
+
+Once voting opens, vote weights lock permanently and each vote is added straight into the weighted totals rather than stored as an individual ballot. Results show weighted totals only, without per-option voter counts.
+
+Select **Manage voters**, then select the weight beside someone's name to change one voter's weight, or select **Set all vote weights** to change everyone's. You can copy each member's weight from the group or give everyone the same value. Voters who are not group members receive a weight of `1`. On anonymous weighted polls, vote weights can only be changed before voting opens.
 
 ![Voters in a poll with individual vote weights](poll-voter-weights.png)
 
@@ -40,14 +47,16 @@ To change one voter's weight, select **Manage voters**, then select the weight b
 
 ## Results
 
-Results show plain totals and weighted totals side by side:
+For named polls, results show plain totals and weighted totals side by side:
 
-- Proposal and Choose polls show **Votes** and **Weighted votes**.
-- Score, Allocate, and Rank polls show **Points** and **Weighted points**.
+- Proposal and Multiple choice polls show **Votes** and **Weighted votes**.
+- Dot vote, Rating poll, and Ranked choice polls show **Points** and **Weighted points**.
 
-The chart displays the weighted result. Select a column heading to chart that column instead. Anyone who can see the votes can see each voter's weight.
+For anonymous weighted polls, results show only the weighted totals and percentages, so per-option voter counts cannot be combined with weighted totals to identify individual voters. Dot vote and Ranked choice polls also omit per-option averages; Rating polls retain weighted averages.
 
-For Proposal and Choose polls, **Not voted** shows the remaining voter count under **Votes** and the remaining weight under **Weighted votes**. Those columns and **% of eligible vote weight** include people who have not voted in the chart. **% of vote weight cast** leaves **Not voted** blank and excludes it from the chart.
+The chart displays the weighted result. Select a column heading to chart that column instead. On named polls, anyone who can see the votes can see each voter's weight. On anonymous polls, admins can see every voter's weight and each voter can see their own weight.
+
+For Proposal and Multiple choice polls, **Not voted** shows the remaining voter count under **Votes** and the remaining weight under **Weighted votes**. Those columns and **% of eligible vote weight** include people who have not voted in the chart. **% of vote weight cast** leaves **Not voted** blank and excludes it from the chart.
 
 Vote weights also apply to [quorum](/en/user_manual/polls/quorum) and [vote share requirements](/en/user_manual/polls/vote_share_requirements).
 

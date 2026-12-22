@@ -11,7 +11,7 @@ class Ability::PollOptionTest < ActiveSupport::TestCase
       author = topic_name == :direct_topic ? users(:guest_admin_normal) : users(:admin)
       topic.group.add_admin!(author) if topic_name == :public_discussion_topic
 
-      [[false, false], [false, true], [true, false]].each do |anonymous, weighted_voting|
+      [[false, false], [false, true], [true, false], [true, true]].each do |anonymous, weighted_voting|
         poll = PollService.create(params: {
           topic_id: topic.id, title: "Option visibility", poll_type: "proposal",
           poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now, anonymous: anonymous,

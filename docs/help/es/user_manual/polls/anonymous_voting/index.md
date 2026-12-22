@@ -1,21 +1,21 @@
 ---
 title: Votación anónima
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -25,15 +25,15 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 438342099e4da085
-  how-anonymous-voting-protects-voters: cfb9981d3b73a0a2
+  how-anonymous-voting-protects-voters: eea37354c194d0d4
   while-voting-is-open: 1ca6af9e33431210
   votes-cannot-be-changed: 9371bf1239c66be0
   why-anonymous-votes-do-not-have-reasons: 93f12eb7e26d5e91
-  results-and-exports: 5324f44c2363f79e
-  participation-verification: 28b627bcd19171d4
+  results-and-exports: 01e29165c1c72867
+  participation-verification: 952e26cb717b7176
   reminders: cc171b7029e13573
   what-coordinators-and-administrators-can-see: 71916806c2fe1116
-  limits-of-anonymous-voting: 789728a7cb9b1580
+  limits-of-anonymous-voting: 94d7bd0d4c9f4433
   questions: f388a65a94d4a089
   can-a-coordinator-see-how-i-voted: 07e25d63fdee75cb
   can-i-see-my-vote-after-submitting-it: f17b4682fbecb17e
@@ -70,7 +70,7 @@ No hay ningún identificador compartido que conecte estos registros. Los votos e
 
 Esta separación se aplica al guardar el voto; no depende únicamente de ocultar los nombres en la interfaz.
 
-![La configuración Votación anónima en Más configuraciones al crear una encuesta](anonymous_setting.png)
+![La configuración Votación anónima al crear una encuesta](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,6 +116,8 @@ Una vez que se cierra la encuesta, Loomio calcula los resultados a partir de los
 
 Loomio no publica los identificadores de los votos, el orden de envío ni las horas de envío. Las exportaciones de encuestas solo contienen resultados agregados en lugar de una fila por cada voto. La única excepción es una elección STV cerrada, que se puede exportar en formato BLT para volver a contar los votos. Una exportación BLT enumera los órdenes de preferencia de los candidatos (agrupados cuando varias papeletas coinciden), sin identidades de votantes ni metadatos de las papeletas.
 
+Cuando la [votación ponderada](/en/user_manual/polls/weighted_voting) también está habilitada en una encuesta anónima, puedes añadir votantes, ajustar los pesos individuales o eliminar votantes en **Gestionar a los votantes** antes de que se abra la votación. Una vez que se abre la votación, los pesos se bloquean de forma permanente y cada envío se suma directamente a los totales ponderados de cada opción en lugar de almacenarse como una papeleta individual. Una vez que se cierra la encuesta, los resultados muestran solo los totales ponderados, sin recuentos de votantes por opción.
+
 Una encuesta anónima no se puede reabrir después de cerrarse.
 
 <!-- translation-section: participation-verification -->
@@ -128,11 +130,11 @@ Selecciona **Ver votos** para ver la lista. Siempre muestra quién tenía derech
 
 ![La lista de participación de Ver votos en una encuesta anónima cerrada que muestra a los votantes con derecho a voto sin revelar sus selecciones](anonymous_view_votes.png)
 
-Los miembros del grupo y los votantes de la encuesta también ven cuándo se unió cada persona al grupo y quién la invitó. Los admins del grupo también ven las direcciones de correo electrónico para distinguir a las personas con el mismo nombre.
+Los miembros del grupo y los votantes de la encuesta también ven cuándo se unió cada persona al grupo y quién la invitó. Los admins del grupo también ven las direcciones de correo electrónico para distinguir a las personas con el mismo nombre. En las encuestas anónimas ponderadas, los admins ven el peso de cada votante y cada votante ve su propio peso.
 
 Como todas las personas que pueden ver los resultados pueden ver quién votó, un resultado en el que todos los votos coinciden puede revelar cómo votaron las personas. Por ejemplo, si todos los votos son De acuerdo, todas las personas que votaron estuvieron de acuerdo.
 
-Los admins pueden añadir personas con derecho a voto mientras la votación siga abierta, incluso después de que otras personas hayan votado. No se puede eliminar de una encuesta anónima a los votantes que ya forman parte de ella.
+Los admins pueden añadir personas con derecho a voto antes de que se abra la votación o mientras siga abierta, incluso después de que otras personas hayan votado. Solo se puede eliminar a los votantes de una encuesta anónima antes de que se abra la votación.
 
 <!-- translation-section: reminders -->
 
@@ -167,7 +169,7 @@ No pueden usar la aplicación para ver:
 
 La votación anónima impide que los usuarios de Loomio vinculen un voto con un votante. No ofrece protección criptográfica frente a un operador del servidor que pueda inspeccionar la base de datos, las copias de seguridad, los registros del servidor, la memoria de los procesos, el tráfico de red o el código modificado.
 
-Los propios resultados también pueden dar pistas. Un grupo pequeño, una votación unánime, una combinación única de selecciones o los comentarios compartidos fuera de la encuesta pueden facilitar que se deduzca el voto de una persona.
+Los propios resultados también pueden dar pistas. Un grupo pequeño, una votación unánime, una combinación única de selecciones, pesos del voto distintos o elevados, o los comentarios compartidos fuera de la encuesta pueden facilitar que se deduzca el voto de una persona.
 
 Considera el tamaño del grupo y la sensibilidad de la decisión antes de confiar en la votación anónima a nivel de la aplicación.
 

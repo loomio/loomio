@@ -20,7 +20,7 @@ class CrawlerPagesTest < ActionDispatch::IntegrationTest
 
   def poll_params(**extra)
     { title: 'Public question', details: 'Which **option**?', poll_type: 'proposal',
-      poll_option_names: %w[Agree Disagree], closing_at: 3.days.from_now, group_id: @group.id }.merge(extra)
+      poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 3.days.from_now, group_id: @group.id }.merge(extra)
   end
 
   def standalone_poll

@@ -8,7 +8,7 @@ class Api::V1::AnonymousBallotsControllerTest < ActionController::TestCase
       params: {
         title: "Anonymous controller poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: groups(:group).id,
         anonymous: true,
         poll_option_names: ["Agree", "Disagree"]
@@ -153,5 +153,77 @@ class Api::V1::AnonymousBallotsControllerTest < ActionController::TestCase
     assert_response :unprocessable_entity
     assert_empty @poll.anonymous_ballots
     refute @poll.anonymous_poll_voters.find_by!(voter: @voter).ballot_submitted?
+  end
+
+  test "create tallies a weighted anonymous ballot without persisting an anonymous ballot row" do
+    groups(:group).membership_for(@voter).update!(weight: BigDecimal("3.25"))
+    poll = PollService.create(
+      params: {
+        title: "Weighted anonymous controller poll",
+        poll_type: "proposal",
+        opening_at: Time.current, closing_at: 3.days.from_now,
+        group_id: groups(:group).id,
+        anonymous: true,
+        weighted_voting: true,
+        poll_option_names: [ "Agree", "Disagree" ]
+      },
+      actor: @admin
+    )
+    agree = poll.poll_options.order(:priority).first
+    sign_in @voter
+
+    assert_no_difference [ "AnonymousBallot.count", "AnonymousBallotChoice.count" ] do
+      post :create, params: {
+        anonymous_ballot: {
+          poll_id: poll.id,
+          anonymous_ballot_choices_attributes: [
+            { poll_option_id: agree.id, score: 1 }
+          ]
+        }
+      }
+    end
+
+    assert_response :success
+    assert_equal({ "recorded" => true }, JSON.parse(response.body))
+    assert poll.anonymous_poll_voters.find_by!(voter: @voter).ballot_submitted?
+    assert_equal BigDecimal("3.25"), agree.reload.total_score
+  end
+
+  test "revoked anonymous voter is denied until explicitly reinvited" do
+    poll = PollService.create(
+      params: {
+        title: "Revoked anonymous controller poll",
+        poll_type: "proposal",
+        closing_at: 3.days.from_now,
+        group_id: groups(:group).id,
+        anonymous: true,
+        poll_option_names: [ "Agree", "Disagree" ]
+      },
+      actor: @admin
+    )
+    poll.anonymous_poll_voters.active.find_by!(voter: @voter).update!(revoked_at: Time.current, revoker_id: @admin.id)
+    poll.update_counts!
+    PollService.open(poll: poll, actor: @admin, params: { notify_recipients: false })
+    agree = poll.poll_options.order(:priority).first
+
+    sign_in @voter
+    post :create, params: {
+      anonymous_ballot: {
+        poll_id: poll.id,
+        anonymous_ballot_choices_attributes: [ { poll_option_id: agree.id, score: 1 } ]
+      }
+    }
+    assert_response :forbidden
+    assert_empty poll.anonymous_ballots
+
+    PollService.invite(poll: poll, actor: @admin, params: { recipient_user_ids: [ @voter.id ], notify_recipients: false })
+    post :create, params: {
+      anonymous_ballot: {
+        poll_id: poll.id,
+        anonymous_ballot_choices_attributes: [ { poll_option_id: agree.id, score: 1 } ]
+      }
+    }
+    assert_response :success
+    assert_equal({ "recorded" => true }, JSON.parse(response.body))
   end
 end

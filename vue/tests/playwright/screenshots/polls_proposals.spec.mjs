@@ -16,7 +16,7 @@ test('process_run', async ({ page, manual: screenshot }) => {
   await expect(page.locator('.decision-tools-card__poll-types')).toBeVisible();
   await screenshot.captureElement('polls/intro_to_decisions/process_run', '.actions-panel', {
     width: 1280,
-    height: 1000
+    height: 1600
   });
 });
 
@@ -46,19 +46,18 @@ test('outcome_published', async ({ page, manual: screenshot }) => {
 test('proposal_templates_list', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_discussion?thread=winter_safety_policy');
   await page.locator('.activity-panel__add-poll').click();
-  await expect(page.locator('.poll-common-templates-list')).toBeVisible();
-  await screenshot.captureElement('polls/proposals/proposal_templates_list', '.poll-common-templates-list', {
+  await expect(page.locator('.poll-common-templates-list__proposals')).toBeVisible();
+  await screenshot.captureElement('polls/proposals/proposal_templates_list', '.poll-common-templates-list__proposals', {
     width: 1100,
-    height: 1400
+    height: 1200
   });
 });
 
 test('poll_templates_list', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_discussion?thread=winter_safety_policy');
   await page.locator('.activity-panel__add-poll').click();
-  await page.locator('.poll-common-choose-template__poll').click();
-  await expect(page.locator('.decision-tools-card__poll-types')).toBeVisible();
-  await screenshot.captureElement('polls/proposal_types/poll_templates_list', '.poll-common-templates-list', {
+  await expect(page.locator('.poll-common-templates-list__polls')).toBeVisible();
+  await screenshot.captureElement('polls/proposal_types/poll_templates_list', '.poll-common-templates-list__polls', {
     width: 1100,
     height: 1400
   });

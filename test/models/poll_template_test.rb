@@ -17,6 +17,10 @@ class PollTemplateTest < ActiveSupport::TestCase
     assert poll_template.valid?
   end
 
+  test "an anonymous proposal template can use weighted voting" do
+    assert poll_template(anonymous: true, hide_results: 'until_closed', stance_reason_required: 'disabled', notify_on_closing_soon: 'voters_uncast').valid?
+  end
+
   test "voter_audience defaults to group, validates allowed values, and syncs specified_voters_only" do
     default_template = poll_template
     assert_equal "group", default_template.voter_audience
@@ -43,9 +47,8 @@ class PollTemplateTest < ActiveSupport::TestCase
     refute invalid.valid?
     assert invalid.errors.added?(:voter_audience, :inclusion, value: "everyone")
   end
-
   test "templates reject weighted voting where polls do" do
-    [{anonymous: true}, {poll_type: 'meeting'}, {poll_type: 'stv'}].each do |attrs|
+    [{poll_type: 'meeting'}, {poll_type: 'stv'}, {poll_type: 'event'}].each do |attrs|
       template = poll_template(attrs)
       refute template.valid?, attrs.inspect
       assert template.errors.added?(:weighted_voting, :invalid), attrs.inspect

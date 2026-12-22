@@ -130,7 +130,7 @@ class VoteReplyVisibilityTest < ActiveSupport::TestCase
     topic.topicable.create_missing_created_topic_item! unless topic.topicable.created_topic_item
     poll = PollService.create(
       params: {topic_id: topic.id, title: 'Reason added later', poll_type: 'proposal',
-               poll_option_names: ['Agree', 'Disagree'], closing_at: 3.days.from_now},
+               poll_option_names: ['Agree', 'Disagree'], opening_at: Time.current, closing_at: 3.days.from_now},
       actor: topic.topicable.author
     )
     voter = users(:guest_normal)
@@ -152,7 +152,7 @@ class VoteReplyVisibilityTest < ActiveSupport::TestCase
     topic.topicable.create_missing_created_topic_item! unless topic.topicable.created_topic_item
     poll = PollService.create(
       params: {topic_id: topic.id, title: 'Reply visibility', poll_type: 'proposal',
-               poll_option_names: ['Agree', 'Disagree'], closing_at: 3.days.from_now, hide_results: hide_results},
+               poll_option_names: ['Agree', 'Disagree'], opening_at: Time.current, closing_at: 3.days.from_now, hide_results: hide_results},
       actor: topic.topicable.author
     )
     stance = poll.stances.latest.find_by!(participant_id: voter.id)

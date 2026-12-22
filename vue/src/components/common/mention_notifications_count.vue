@@ -25,7 +25,8 @@ const requestParams = computed(() => {
   const context = mentionNamedIdFor(model);
   if (!Object.keys(context).length) return null;
 
-  return {handles_cmr: [...new Set(handles)].sort().join(','), ...context};
+  const record = model.id && typeof model.namedId === 'function' ? model.namedId() : {};
+  return {handles_cmr: [...new Set(handles)].sort().join(','), ...context, ...record};
 });
 const promptVisible = computed(() => model.isA('comment') && empty && handles.length === 0);
 

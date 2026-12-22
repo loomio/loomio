@@ -1,22 +1,22 @@
 ---
 title: Requisitos de percentual de votos
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  detailed-example: 6d0ad050c296a5ae
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 20f476845c65dde0
   eligible-voters-and-votes-cast: b1f19f309c2e98e7
   different-vote-share-requirements: f232651ad65ae078
-  detailed-example: d26fa9094f475697
-  exclude-from-votes-cast: 65d5acceb0de4db3
+  detailed-example: 1be59662023b978a
+  exclude-from-votes-cast: b5571138d7e6b6ad
 title_source: a654891ca817844e
 title_generated: 4b196ba8657cc416
 ---
@@ -49,7 +49,7 @@ Com a [votação ponderada](/en/user_manual/polls/weighted_voting), ambas as bas
 
 ## Excluir uma opção dos votos lançados
 
-Marque **Excluir dos votos emitidos** em uma opção de resposta — mais comumente **Abstenção** — quando suas regras contarem as abstenções para a participação e o quórum, mas as deixarem fora do percentual de votos lançados.
+Marque **Contar apenas para o quórum** em uma opção **Abstenção** quando suas regras contarem as abstenções para a participação e o quórum sem diluir o percentual de votos lançados para outras opções.
 
 Por exemplo, em uma proposta com **Sim**, **Não** e **Abstenção**, excluir **Abstenção** dos votos lançados e definir **Sim** como **Mais de 50% de Votos lançados** significa que a proposta é aprovada sempre que mais pessoas votam **Sim** do que **Não**, independentemente de quantas escolhem **Abstenção**. Quem vota **Abstenção** continua contando para a participação e o quórum.
 
@@ -77,14 +77,14 @@ Você também pode adicionar requisitos a um [modelo de enquete](/en/user_manual
 
 O All Hands Sailing Club está votando uma proposta estatutária para definir a anuidade de 2026–27 em US$ 165 na tarifa padrão e US$ 75 para estudantes e casos de dificuldade financeira. Cinco membros do comitê podem votar.
 
-O estatuto do clube exige que pelo menos 75 por cento dos eleitores elegíveis concordem. Ryan edita a opção **Concordar** da proposta, ativa seu requisito de percentual de votos e o define como **Pelo menos 75% dos Eleitores elegíveis**.
+O estatuto do clube exige um **quórum de 60 por cento** (pelo menos três dos cinco membros votando) e **pelo menos 75 por cento dos votos lançados** em concordância. Ryan edita a opção **Concordar** da proposta, ativa seu requisito de percentual de votos e o define como **Pelo menos 75% dos Votos lançados**.
 
-![A opção Concordo exigindo pelo menos 75 por cento dos eleitores elegíveis, mostrando o seletor de Eleitores elegíveis e Votos lançados](./agree-vote-option.png)
+![A opção Concordo exigindo pelo menos 75 por cento dos votos lançados, mostrando o seletor de Votos lançados e Eleitores elegíveis](./agree-vote-option.png)
 
-Ryan também define um quórum de 60 por cento. Ryan e Jo votam em Concordo. Todos os votos enviados apoiam a proposta, mas representam apenas 40 por cento dos eleitores elegíveis, então nenhum dos requisitos é atendido.
+Ryan também define um quórum de 60 por cento. Ryan e Jo votam em Concordo. **Concordar** atinge 100 por cento dos votos lançados — superando o requisito de percentual de votos de 75 por cento —, mas a participação é de apenas 40 por cento, então o quórum de 60 por cento ainda não foi atingido.
 
-![Duas das cinco pessoas votaram em Concordo e nenhum dos requisitos é atendido](./first-vote-breakdown.png)
+![Duas das cinco pessoas votaram em Concordo, atendendo ao requisito de percentual de votos de 75 por cento, mas não ao quórum de 60 por cento](./first-vote-breakdown.png)
 
-Hannah e Tessa também votam em Concordo, enquanto Liam vota em Discordo. Todas as cinco pessoas votaram, atingindo o quórum, e quatro dos cinco eleitores elegíveis concordam. A concordância de 80 por cento supera o requisito de percentual de votos de 75 por cento, então os dois requisitos exibem marcas de verificação verdes.
+Hannah e Tessa também votam em Concordo, enquanto Liam vota em Discordo. Todas as cinco pessoas votaram (100 por cento de participação, atingindo o quórum de 60 por cento), e quatro dos cinco votos lançados concordam (80 por cento, superando o requisito de percentual de votos de 75 por cento), então os dois requisitos exibem marcas de verificação verdes.
 
 ![Todas as cinco pessoas votaram e os dois requisitos são atendidos](./final-vote-breakdown.png)

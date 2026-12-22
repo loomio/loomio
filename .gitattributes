@@ -1,0 +1,15 @@
+# Collapse translated locale files and translated user-manual files in GitHub
+# PR diffs while keeping English source files, glossaries, and docs tooling
+# expanded.
+
+config/locales/*.yml linguist-generated=true
+config/locales/*.en.yml linguist-generated=false
+config/locales/glossary.yml linguist-generated=false
+config/locales/native_language_names.yml linguist-generated=false
+
+docs/help/** linguist-generated=true
+docs/help/* linguist-generated=false
+docs/help/en/** linguist-generated=false
+docs/help/static/** linguist-generated=false
+docs/help/user_manual/** linguist-generated=false
+docs/help/screenshot_content/en.yml linguist-generated=false

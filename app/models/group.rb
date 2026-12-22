@@ -481,11 +481,12 @@ class Group < ApplicationRecord
       'consent' => 3,
       'consensus' => 4,
       'poll' => 5,
-      'score' => 6,
-      'dot_vote' => 7,
-      'ranked_choice' => 8,
-      'stv' => 9,
-      'meeting' => 10,
+      'meeting' => 6,
+      'event' => 7,
+      'dot_vote' => 8,
+      'score' => 9,
+      'ranked_choice' => 10,
+      'stv' => 11,
     }
     self[:info]['poll_template_positions']
   end

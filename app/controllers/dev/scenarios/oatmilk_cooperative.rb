@@ -132,6 +132,7 @@ module Dev::Scenarios::OatmilkCooperative
         details_format: 'html',
         poll_type: 'proposal',
         poll_option_names: %w[agree abstain disagree],
+        opening_at: Time.current,
         closing_at: 3.days.from_now
       },
       actor: coordinator
@@ -249,6 +250,7 @@ module Dev::Scenarios::OatmilkCooperative
       event_ends_at: ends_at,
       event_all_day: all_day,
       event_location: location,
+      opening_at: Time.current,
       closing_at: starts_at,
       poll_options_attributes: options
     }
@@ -1055,6 +1057,7 @@ module Dev::Scenarios::OatmilkCooperative
           details: poll_data.fetch(:details),
           poll_type: poll_data.fetch(:type),
           poll_option_names: poll_data.fetch(:options),
+          opening_at: Time.current,
           closing_at: 1.week.from_now
         },
         actor: coordinator
@@ -1143,6 +1146,7 @@ module Dev::Scenarios::OatmilkCooperative
         poll_type: 'proposal',
         poll_option_names: %w[agree abstain disagree],
         specified_voters_only: true,
+        opening_at: Time.current,
         closing_at: 1.week.from_now
       },
       actor: coordinator
@@ -1304,6 +1308,7 @@ module Dev::Scenarios::OatmilkCooperative
         stv_seats: 3,
         stv_method: 'scottish',
         stv_quota: 'droop',
+        opening_at: Time.current,
         closing_at: 1.week.from_now
       },
       actor: coordinator
@@ -1415,6 +1420,7 @@ module Dev::Scenarios::OatmilkCooperative
         poll_type: 'meeting',
         poll_option_names: times.map(&:iso8601),
         meeting_duration: 90,
+        opening_at: Time.current,
         closing_at: 4.days.from_now
       },
       actor: coordinator
@@ -1472,6 +1478,7 @@ module Dev::Scenarios::OatmilkCooperative
         poll_type: 'count',
         poll_option_names: %w[accept decline],
         agree_target: 3,
+        opening_at: Time.current,
         closing_at: 1.week.from_now
       },
       actor: coordinator
@@ -1523,6 +1530,7 @@ module Dev::Scenarios::OatmilkCooperative
         points_per_voter: config[:points_per_voter],
         score_min: config[:score_min],
         score_max: config[:score_max],
+        opening_at: Time.current,
         closing_at: 1.week.from_now
       }.compact,
       actor: coordinator
@@ -1620,6 +1628,7 @@ module Dev::Scenarios::OatmilkCooperative
         choice_count_max: template.choice_count_max,
         points_per_voter: template.points_per_voter,
         poll_options_attributes: manual_oatmilk_poll_options_attributes(template),
+        opening_at: Time.current,
         closing_at: 1.week.from_now
       },
       actor: coordinator
@@ -1655,7 +1664,7 @@ module Dev::Scenarios::OatmilkCooperative
       title: 'Require two approvals for payments over $2,000',
       details: '<p><strong>Proposed policy change</strong><br>Require two members to approve any payment over $2,000, starting next month.</p><p><strong>Reason for the change</strong><br>We currently rely on one person to check large payments. A second approval will help catch mistakes and keep spending within the budget agreed by the group.</p><p><strong>Consent check</strong><br>Jamie will document the approval steps and arrange a backup approver. We will review the policy after three months. Please raise any risks that need addressing before we adopt it.</p>',
       details_format: 'html', poll_type: 'proposal', poll_option_name_format: 'plain',
-      tags: ['Policy', 'Consent'], shuffle_options: false, stance_reason_required: 'required', closing_at: 7.days.from_now,
+      tags: ['Policy', 'Consent'], shuffle_options: false, stance_reason_required: 'required', opening_at: Time.current, closing_at: 7.days.from_now,
       poll_options_attributes: [
         {name: 'Consent', icon: 'agree', meaning: 'I support trying this policy change',
          prompt: 'How will this change help the group?'},
@@ -1692,6 +1701,7 @@ module Dev::Scenarios::OatmilkCooperative
       choice_count_max: template.choice_count_max,
       points_per_voter: template.points_per_voter,
       stance_reason_required: template.stance_reason_required,
+      opening_at: Time.current,
       closing_at: 1.week.from_now
     }
     if template.poll_options.any?
@@ -2367,6 +2377,7 @@ module Dev::Scenarios::OatmilkCooperative
             title: "Confirm the #{tag.downcase} plan for #{month_name}",
             poll_type: 'proposal',
             poll_option_names: %w[agree abstain disagree],
+            opening_at: Time.current,
             closing_at: 1.week.from_now
           },
           actor: author
@@ -2491,6 +2502,7 @@ module Dev::Scenarios::OatmilkCooperative
         details_format: 'html',
         poll_type: 'proposal',
         poll_option_names: %w[agree abstain disagree],
+        opening_at: Time.current,
         closing_at: 1.week.from_now
       },
       actor: coordinator

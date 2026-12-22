@@ -1,15 +1,15 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -19,15 +19,15 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: dedcb648762a225d
-  how-anonymous-voting-protects-voters: b1c6464269d08d72
+  how-anonymous-voting-protects-voters: 28a21679a477bf2c
   while-voting-is-open: '083f672b85924634'
   votes-cannot-be-changed: d4258ac9f8509976
   why-anonymous-votes-do-not-have-reasons: 3ceeac34fd84a951
-  results-and-exports: e6d895c527ed033b
-  participation-verification: 777768cdccb675c2
+  results-and-exports: 0de0298f8b28be5e
+  participation-verification: 23ee032939203b34
   reminders: 2d8b4b1402c147f3
   what-coordinators-and-administrators-can-see: 90cd8fe5b2c3dbb1
-  limits-of-anonymous-voting: e9be7a0f2387ea6b
+  limits-of-anonymous-voting: ab35eff2517706ed
   questions: 8b346a9ee98ff42b
   can-a-coordinator-see-how-i-voted: 8c1d8e967ea30b9a
   can-i-see-my-vote-after-submitting-it: fc7a704a5c3ea674
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: ac3dc0f2ad0a3a56
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-22'
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Cap identificador compartit connecta aquests registres. Els vots emesos tampoc n
 
 Aquesta separació es fa quan es desa el vot; no es basa simplement a amagar els noms a la interfície.
 
-![La configuració Votació anònima a Més configuracions en crear una enquesta](anonymous_setting.png)
+![La configuració Votació anònima en crear una enquesta](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,6 +116,8 @@ Un cop es tanca l'enquesta, Loomio calcula els resultats a partir dels vots desv
 
 Loomio no publica els identificadors dels vots, l'ordre d'emissió ni les hores d'emissió. Les exportacions de les enquestes només contenen resultats agregats, en lloc d'una fila per cada vot. L'única excepció són unes eleccions STV tancades, que es poden exportar en format BLT per fer un recompte. Una exportació BLT mostra les classificacions dels candidats (agrupades quan coincideixen diverses paperetes) sense la identitat dels votants ni metadades de les paperetes.
 
+Quan el [vot ponderat](/en/user_manual/polls/weighted_voting) també està activat en una enquesta anònima, pots afegir votants, ajustar els pesos individuals o eliminar votants a **Gestiona els votants** abans que s'obri la votació. Un cop s'obre la votació, els pesos es bloquegen permanentment i cada vot emès se suma directament als totals ponderats de cada opció en lloc d'emmagatzemar-se com una papereta individual. Un cop es tanca l'enquesta, els resultats només mostren els totals ponderats, sense el recompte de votants per opció.
+
 Una enquesta anònima no es pot reobrir un cop tancada.
 
 <!-- translation-section: participation-verification -->
@@ -128,11 +130,11 @@ Tria **Veure vots** per veure la llista. Sempre mostra qui tenia dret a votar i 
 
 ![La llista de participació de Veure vots en una enquesta anònima tancada que mostra els votants amb dret a vot sense revelar les seves opcions](anonymous_view_votes.png)
 
-Els membres del grup i els votants de l'enquesta també veuen quan es va unir cada persona al grup i qui la va convidar. Els admins del grup també veuen les adreces electròniques per distingir les persones que tenen el mateix nom.
+Els membres del grup i els votants de l'enquesta també veuen quan es va unir cada persona al grup i qui la va convidar. Els admins del grup també veuen les adreces electròniques per distingir les persones que tenen el mateix nom. En les enquestes anònimes ponderades, els admins veuen el pes de cada votant i cada votant veu el seu propi pes.
 
 Com que tothom que pot veure els resultats pot veure qui ha votat, un resultat en què tots els vots són per a la mateixa opció pot revelar com han votat les persones. Per exemple, si tots els vots són D'acord, totes les persones que han votat hi estaven d'acord.
 
-Els admins poden afegir votants amb dret a vot mentre la votació és oberta, fins i tot després que altres persones hagin votat. No es poden eliminar els votants existents d'una enquesta anònima.
+Els admins poden afegir votants amb dret a vot abans que s'obri la votació o mentre és oberta, fins i tot després que altres persones hagin votat. Només es poden eliminar votants d'una enquesta anònima abans que s'obri la votació.
 
 <!-- translation-section: reminders -->
 
@@ -167,7 +169,7 @@ No poden fer servir l'aplicació per veure:
 
 La votació anònima impedeix que els usuaris de Loomio vinculin un vot amb un votant. No ofereix protecció criptogràfica davant d'un operador del servidor que pugui inspeccionar la base de dades, les còpies de seguretat, els registres del servidor, la memòria dels processos, el trànsit de xarxa o el codi modificat.
 
-Els resultats mateixos també poden donar pistes. Un grup petit, una votació unànime, una combinació única d'opcions o comentaris compartits fora de l'enquesta poden facilitar que es dedueixi el vot d'una persona.
+Els resultats mateixos també poden donar pistes. Un grup petit, una votació unànime, una combinació única d'opcions, pesos del vot diferents o elevats, o comentaris compartits fora de l'enquesta poden facilitar que es dedueixi el vot d'una persona.
 
 Tingues en compte la mida del grup i com de delicada és la decisió abans de confiar en la votació anònima a nivell d'aplicació.
 

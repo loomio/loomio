@@ -7,6 +7,8 @@ class Views::NotificationMailer::Poll::Uncast < Views::ApplicationMailer::Compon
   end
 
   def view_template
+    return unless @poll.participation_visible?
+
     nom = @poll.vote_count_cast
     dnom = @poll.vote_count_eligible
     pct = @poll.participation_pct

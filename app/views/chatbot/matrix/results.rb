@@ -7,7 +7,7 @@ class Views::Chatbot::Matrix::Results < Views::Chatbot::Base
   end
 
   def view_template
-    return if @poll.scheduled?
+    return unless @poll.opened? || @poll.closed?
 
     if @poll.vote_count_cast > 0 || @poll.closed_at
       if @poll.results_visible?

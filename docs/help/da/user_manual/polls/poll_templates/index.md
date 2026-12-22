@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   create-a-poll-template: 0fafc6275b6c9153
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   edit-a-default-template: 1b5ee9581264bcc9
   configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  response-options: 23c2535aeeb6fe69
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
-  introduction: 9ac8f78de355830a
+  introduction: 7dfe8a02110dd5db
   create-a-poll-template: a607c5c28fd01152
   save-a-poll-as-a-template: ba76220874c16702
   start-a-new-template: 76fcc4438aaa087c
   edit-a-default-template: ecdead75564d90b3
   configure-the-template: 5a0434e2d47d7e4a
   template-title-subtitle-and-help: cbe2a92d08e6c3dc
-  voting-method: 2b86ae818b005926
+  voting-method: 8c991936fc868d6a
   example-title-details-and-tags: 13cf504714baf1a5
-  response-options: 508ba4957f2a5ffb
-  duration-and-settings: 4f36fe7de743726a
+  response-options: 31ea51ea97b20c81
+  duration-and-settings: 419d69611d22241d
   manage-the-template-list: a425a69c57966b01
   who-can-manage-templates: c13b795093d134d9
 title: Afstemningsskabeloner
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: f5378f565b00696f
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 needs_review:
   duration-and-settings: use "kvorum" instead of "quorum" for "quorum"
@@ -47,7 +47,7 @@ Afstemningsskabeloner er genanvendelige udgangspunkter, der vises, når nogen v�
 
 Brug denne side til at indstille, hvilke skabeloner der er tilgængelige for en gruppe, eller oprette en til din egen proces. Se [Forslag](../proposals/) eller [Afstemninger](../proposal_types/) for at vælge en skabelon til en bestemt afstemning. Se [Træf beslutninger](/guides/making-decisions/) for at gennemføre en hel beslutningsproces.
 
-Når du starter en afstemning, skal du vælge fanen **Forslag** eller **Afstemning** og vælge en skabelon, der er tilgængelig for gruppen.
+Når du starter en afstemning, skal du vælge en skabelon fra sektionen **Forslag** eller **Afstemninger**.
 
 Skabelonen udfylder en introduktion, eksempelindhold, muligheder og indstillinger. Gennemgå og rediger dem, så de passer til din beslutning, før du starter afstemningen. Redigering af en ny afstemning ændrer ikke skabelonen.
 
@@ -100,12 +100,13 @@ Brug titlen og undertitlen til at forklare, hvornår skabelonen skal vælges. Sk
 Vælg, hvad deltagerne skal udtrykke, og hvordan resultatet skal beregnes:
 
 - **Forslag**: svar på et udsagn med definerede standpunkter;
-- **Valg**: vælg en eller flere muligheder;
-- **Score**: vurder hver mulighed på en skala;
-- **Fordeling**: fordel et begrænset antal point;
-- **Rangering**: sæt mulighederne i rækkefølge efter præference;
-- **Tidsafstemning**: angiv, hvornår du kan deltage; og
-- **STV**: ranger kandidater i et forholdstalsvalg med flere vindere.
+- **Flere valgmuligheder**: vælg en eller flere muligheder;
+- **Tidsafstemning**: angiv, hvornår du kan deltage;
+- **Begivenhedstilmelding**: planlæg en begivenhed og bekræft, hvem der kommer;
+- **Prikafstemning**: fordel et begrænset antal point;
+- **Vurderingsafstemning**: vurder hver mulighed på en skala;
+- **Rangering**: sæt mulighederne i rækkefølge efter præference; og
+- **Valg**: ranger kandidater i et STV-valg (Single Transferable Vote).
 
 Når du ændrer afstemningsmetoden, ændres de felter og den resultatberegning, der er tilgængelige i skabelonen.
 
@@ -119,7 +120,7 @@ Brug vejledende tekst i eksempeltitlen og detaljerne, når hver afstemning kræv
 
 ### Svarmuligheder
 
-Metoder som Forslag og Valg lader dig indstille svarmuligheder. Vælg blyantsikonet ud for en mulighed for at redigere:
+Metoder som Forslag og Flere valgmuligheder lader dig indstille svarmuligheder. Vælg blyantsikonet ud for en mulighed for at redigere:
 
 - **Mulighedens navn**: den korte svartekst;
 - **Ikon**: dens visuelle markør;
@@ -134,7 +135,7 @@ Definer mulighederne, så deltagerne kan skelne dem fra hinanden uden at gætte.
 
 Angiv en standardvarighed, der passer til de fleste anvendelser af skabelonen. Forfatteren kan ændre sluttidspunktet for den enkelte afstemning.
 
-Brug **Hvem kan stemme?** til at vælge, hvilken målgruppe der er forhåndsvalgt i [Administrer vælgere](../manage_voters/), når nogen starter en afstemning fra denne skabelon: **Alle i gruppen**, **Delegerede** eller **Kun udvalgte personer**.
+Brug **Hvem kan stemme?** til at vælge, hvilken målgruppe der er forhåndsvalgt i trin 2 (**Vælgere**), når nogen starter en afstemning fra denne skabelon: **Alle i gruppen**, **Delegerede** eller **Kun udvalgte personer**. Se [Administrer vælgere](../manage_voters/).
 
 Andre standardindstillinger styrer resultaternes synlighed, anonym afstemning, [vægtet afstemning](../weighted_voting/), krav om stemmebegrundelser, påmindelser, [kvorum](../quorum/), [krav til stemmeandel](../vote_share_requirements/) og adfærd for den enkelte afstemningsmetode. Se [Indstillinger for forslag og afstemninger](../settings/) for flere oplysninger.
 

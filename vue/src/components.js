@@ -102,6 +102,7 @@ export default {
   PollCommonUserUncast: 'poll/common/user_uncast',
   PollCommonVoteForm: 'poll/common/vote_form',
   PollCommonVotesPanel: 'poll/common/votes_panel',
+  PollCommonWizardSteps: 'poll/common/wizard_steps',
   PollDotVoteVoteForm: 'poll/dot_vote/vote_form',
   PollMeetingChangeYourVote: 'poll/meeting/change_your_vote',
   PollMeetingStanceIcon: 'poll/meeting/stance_icon',

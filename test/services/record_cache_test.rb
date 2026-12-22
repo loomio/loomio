@@ -211,7 +211,7 @@ class RecordCacheTest < ActiveSupport::TestCase
     group = groups(:group)
     poll = PollService.create(params: {
       title: 'Many uncast', poll_type: 'proposal', group_id: group.id,
-      poll_option_names: %w[agree disagree], closing_at: 3.days.from_now, specified_voters_only: true
+      poll_option_names: %w[agree disagree], opening_at: Time.current, closing_at: 3.days.from_now, specified_voters_only: true
     }, actor: admin)
     voters = Array.new(Poll::RESULT_VOTER_IDS_MAX + 5) do |i|
       User.create!(name: "Not voted #{i}", email: "uncast-cache-#{i}@example.com", email_verified: true).tap { |user| group.add_member!(user) }
@@ -222,7 +222,7 @@ class RecordCacheTest < ActiveSupport::TestCase
     poll.stances.latest.find_by!(participant: none_voter).update_columns(cast_at: Time.current, none_of_the_above: true)
     anonymous_poll = PollService.create(params: {
       title: 'Anonymous', poll_type: 'proposal', anonymous: true, group_id: group.id,
-      poll_option_names: %w[agree disagree], closing_at: 3.days.from_now
+      poll_option_names: %w[agree disagree], opening_at: Time.current, closing_at: 3.days.from_now
     }, actor: admin)
     cache = RecordCache.new
 
@@ -558,7 +558,7 @@ class RecordCacheTest < ActiveSupport::TestCase
     plain = polls(:trial_cleanup_poll)
     anonymous = PollService.create(params: {
       title: 'Anonymous cache', poll_type: 'proposal', anonymous: true,
-      poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now, notify_on_open: false
+      poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 1.day.from_now, notify_on_open: false
     }, actor: users(:admin))
     cache = RecordCache.new
     assert_empty capture_sql { cache.add_polls([plain, anonymous]) }
@@ -588,7 +588,7 @@ class RecordCacheTest < ActiveSupport::TestCase
     anon_poll = PollService.create(
       params: {
         title: 'Secret vote', poll_type: 'proposal', anonymous: true, topic_id: topic.id,
-        poll_option_names: %w[agree disagree], closing_at: 2.days.from_now, notify_on_open: false
+        poll_option_names: %w[agree disagree], opening_at: Time.current, closing_at: 2.days.from_now, notify_on_open: false
       },
       actor: admin
     )
@@ -654,7 +654,7 @@ class RecordCacheTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       title: 'Weighted cache', poll_type: 'proposal', weighted_voting: true,
       specified_voters_only: true, show_none_of_the_above: true, quorum_pct: 60,
-      poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now, notify_on_open: false
+      poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 1.day.from_now, notify_on_open: false
     }, actor: users(:admin))
     option = poll.poll_options.first
     option.update!(test_operator: 'gte', test_against: 'voter_percent', test_percent: 10)

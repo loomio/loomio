@@ -1,73 +1,57 @@
 ---
 sections:
-  introduction: f09f705860b7a225
-  simple-poll: 6ade18c4042a9ce5
-  score-poll: 0ff1b5a4fb6f8d36
-  dot-vote: 25b1f6d9fba7b5de
-  ranked-choice: 84d21a711160209b
+  introduction: b1e47b79e1cf4c0c
+  simple-poll: d437badaa5e1ff1b
+  score-poll: d1c99e30207c139e
+  dot-vote: 03577c30860a5c31
+  ranked-choice: 7e607a1e888492bd
   time-poll: 2d3a0a815016193b
-  stv-election: e8407157d29424e4
+  stv-election: 9441a2e75914e095
+  event-rsvp: a5d00460f660076b
 generated:
-  introduction: ace7356f96377ddd
-  simple-poll: 315affeb2b8aa12c
-  score-poll: 56dc3792617e0d3f
-  dot-vote: 6d1a861c4d8b7843
-  ranked-choice: 5538872bf9ba44c6
+  introduction: 81892f70b48bc851
+  simple-poll: 1bc75e8f40ac81ab
+  score-poll: b204b34fc5eeeb28
+  dot-vote: 5046dc79e2e1411f
+  ranked-choice: 6be7dcb0b236bb8c
   time-poll: 190fa8c28111fec7
-  stv-election: '048b2df69c63f9f1'
+  stv-election: 439213c9e6f54564
+  event-rsvp: ddd8d3ab8937ec88
 title: Afstemninger
 title_source: 996729458535904a
 title_generated: d246fe9fb8b86dfb
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/proposal_types/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-needs_review:
-  simple-poll: use "Valg" instead of "Vælge" for "Choose"
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
 # Afstemninger
 
-Afstemninger indsamler valg, scorer, pointfordelinger, rangeringer, tilgængelighed eller stemmesedler til valg. Vælg en afstemningsmetode ud fra, hvad deltagerne har brug for at udtrykke, og hvordan du vil bruge resultatet. Brug et [forslag](/en/user_manual/polls/proposals/), når deltagerne skal tage stilling til et udsagn eller en fremgangsmåde.
+Afstemninger indsamler valg, tilgængelighed, tilmeldinger, pointfordelinger, vurderinger, rangeringer eller stemmesedler til valg. Vælg en afstemningsmetode ud fra, hvad deltagerne har brug for at udtrykke, og hvordan du planlægger at bruge resultatet. Brug et [forslag](/en/user_manual/polls/proposals/), når folk skal tage stilling til et udsagn eller en fremgangsmåde.
 
-![Fanen Afstemninger i skabelonvælgeren med Valg, Score, Fordeling, Rangering, Tidsafstemning, Begivenhed og STV-valg](poll_templates_list.png)
+![Afsnittet Afstemninger i skabelonvælgeren med Flervalg, Tidsafstemning, Begivenhedstilmelding, Prikafstemning, Vurderingsafstemning, Rangering og Valg](poll_templates_list.png)
 
 | Hvad du vil gøre | Metode | Sådan fungerer resultatet |
 | --- | --- | --- |
-| Find populære muligheder, eller lav en kort liste | [Valg](/en/user_manual/polls/choose) (flervalg) | Tæller, hvor mange der har valgt hver mulighed |
-| Sammenlign graden af opbakning til mulighederne | [Score](/en/user_manual/polls/score) | Samler vurderinger på en fælles skala |
-| Prioriter med et begrænset antal point | [Fordeling](/en/user_manual/polls/allocate) (prikafstemning) | Lægger pointene for hver mulighed sammen |
-| Sæt muligheder i rækkefølge efter præference | [Rangering](/en/user_manual/polls/rank) (rangering) | Samler rangeringer til en pointbaseret rækkefølge |
-| Find et mødetidspunkt | [Tidsafstemning](/en/user_manual/polls/meeting_polls) | Viser, hvem der kan deltage på hvert tidspunkt |
-| Bekræft deltagelse på et planlagt tidspunkt | [Begivenhed](/en/user_manual/polls/events) | Registrerer svarene Deltager, Måske og Deltager ikke |
-| Vælg flere repræsentanter forholdsmæssigt | [STV-valg](/en/user_manual/polls/stv) | Tæller rangordnede stemmesedler for at udpege flere vindere |
+| Find populære muligheder, eller lav en kort liste | [Flervalg](/en/user_manual/polls/choose) | Tæller valg for hver mulighed |
+| Find et mødetidspunkt | [Tidsafstemning](/en/user_manual/polls/meeting_polls) | Viser tilgængelighed for hvert tidspunkt |
+| Bekræft deltagelse på et planlagt tidspunkt | [Begivenhedstilmelding](/en/user_manual/polls/events) | Registrerer svarene Deltager, Måske og Deltager ikke |
+| Prioriter med et begrænset antal point | [Prikafstemning](/en/user_manual/polls/allocate) | Lægger de tildelte point for hver mulighed sammen |
+| Sammenlign styrken af opbakning til mulighederne | [Vurderingsafstemning](/en/user_manual/polls/score) | Samler scorer på en fælles skala |
+| Sæt muligheder i rækkefølge efter præference | [Rangering](/en/user_manual/polls/rank) | Samler rangeringer til en pointbaseret rækkefølge |
+| Vælg én eller flere vindere forholdsmæssigt | [Valg](/en/user_manual/polls/stv) | Tæller rangerede stemmesedler med Single Transferable Vote (STV) |
 
 <!-- translation-section: simple-poll -->
 
-## Valg
+<a id="simple-poll"></a>
 
-[Valg](/en/user_manual/polls/choose/) lader deltagerne vælge en eller flere muligheder. Brug metoden til at finde den mest populære mulighed eller lave en kort liste.
+## Flervalg
 
-<!-- translation-section: score-poll -->
-
-## Score
-
-[Score](/en/user_manual/polls/score/) lader deltagerne vurdere hver mulighed på den samme skala. Brug metoden til at sammenligne mulighedernes opbakning, parathed, egnethed eller vigtighed.
-
-<!-- translation-section: dot-vote -->
-
-## Fordeling
-
-[Fordeling](/en/user_manual/polls/allocate/) giver hver deltager et fast antal point at fordele. Brug metoden til at prioritere, når valget af én ting betyder mindre opmærksomhed eller færre ressourcer til en anden.
-
-<!-- translation-section: ranked-choice -->
-
-## Rangering
-
-[Rangering](/en/user_manual/polls/rank/) lader deltagerne sætte muligheder i rækkefølge efter præference. Brug metoden til at finde den rækkefølge, gruppen samlet set foretrækker, eller udpege én foretrukken mulighed.
+[Flervalg](/en/user_manual/polls/choose/) lader deltagerne vælge en eller flere muligheder. Brug den til at finde den mest populære mulighed eller lave en kort liste.
 
 <!-- translation-section: time-poll -->
 
@@ -75,8 +59,36 @@ Afstemninger indsamler valg, scorer, pointfordelinger, rangeringer, tilgængelig
 
 [Tidsafstemning](/en/user_manual/polls/meeting_polls/) lader deltagerne vise, hvornår de er til rådighed. Brug metoden til at planlægge et møde eller en begivenhed på tværs af tidszoner.
 
+<!-- translation-section: event-rsvp -->
+
+## Begivenhedstilmelding
+
+[Begivenhedstilmelding](/en/user_manual/polls/events/) planlægger en begivenhed med kalenderinvitationer (`.ics`) og beder folk om at bekræfte, om de svarer Deltager, Måske eller Deltager ikke.
+
+<!-- translation-section: dot-vote -->
+
+<a id="dot-vote"></a>
+
+## Prikafstemning
+
+[Prikafstemning](/en/user_manual/polls/allocate/) giver hver deltager et fast antal point til at fordele mellem mulighederne. Brug den til at prioritere, når valget af én ting betyder mindre opmærksomhed eller færre ressourcer til en anden.
+
+<!-- translation-section: score-poll -->
+
+<a id="score-poll"></a>
+
+## Vurderingsafstemning
+
+[Vurderingsafstemning](/en/user_manual/polls/score/) lader deltagerne vurdere hver mulighed på den samme numeriske skala. Brug den til at sammenligne styrken af opbakning, parathed, egnethed eller vigtighed på tværs af mulighederne.
+
+<!-- translation-section: ranked-choice -->
+
+## Rangering
+
+[Rangering](/en/user_manual/polls/rank/) lader deltagerne sætte muligheder i rækkefølge efter præference. Brug den til at finde den rækkefølge, gruppen samlet set foretrækker, eller udpege én førende mulighed.
+
 <!-- translation-section: stv-election -->
 
-## STV-valg
+## Valg
 
-[STV-valg](/en/user_manual/polls/stv/) lader deltagerne rangere kandidater i et forholdstalsvalg med flere vindere. Brug STV til at vælge et udvalg, en bestyrelse eller en gruppe delegerede.
+[Valg](/en/user_manual/polls/stv/) bruger Single Transferable Vote (STV), så deltagerne rangerer kandidater i rækkefølge efter præference. Brug den til at vælge et udvalg, en bestyrelse eller en gruppe delegerede forholdsmæssigt, eller til at vælge en enkelt vinder med præferencevalg (instant-runoff voting).

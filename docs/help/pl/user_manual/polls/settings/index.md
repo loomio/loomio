@@ -1,57 +1,63 @@
 ---
 sections:
-  introduction: 4dfc411e9ec40783
-  setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: a5eba2fc53c4cfff
-  add-content: 6811509f271e7050
-  voting-options: b47ac1f6083b1a21
-  edit-voting-options: 62c5302c9244cb78
-  opening-time: fb9825029ffac66d
-  who-can-vote: ed1f0dd8bef42c67
-  more-settings: '09680b2824446948'
-  reminder: 673e6181f026afe0
-  anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 7a344a90df78511e
-  hide-results: a59502626d4b75c6
-  editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: 44d457c956ea2ae5
-  edit-poll: d544d21f39ce060f
+  introduction: 9115902e6fca447b
+  add-content: e3c7c62bb0425b9d
+  voting-options: 21a5a182cf6ae979
+  edit-voting-options: a72bf7042ff1898c
+  reminder: be3d4e7f9c1e3e29
+  anonymous-voting: e95c834d072182a3
+  vote-reason: b5e9bad6c0539705
+  hide-results: 70edb487a1a04223
+  editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
+  managing-polls: ba0aa9f0f1421ef5
+  edit-poll: c3ad4afdb94744ec
   save-as-template: 2ddaebfb13ea40e4
   notification-history: d74b1b46e1d493c9
-  export-poll: d94d6cba846d9b25
+  export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
-  delete: 6c23f5be74bf5b7f
+  delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
+  step-1-details: a787b535329cc1a7
+  poll-settings: 232775bd14deff83
+  weighted-voting: e58747a73ac730f0
+  quorum: 4a03e782f0049b22
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
+  open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 198fdbc12b7f8d97
-  setting-up-a-proposal-or-poll: 92fce26ba075c520
-  proposal-and-poll-templates: 05455b202f8a4a06
-  add-content: d6ea941818171b86
+  introduction: aa1f770b28d9e9a1
+  add-content: fcdf159f6e83c43a
   voting-options: b5639b12cc3c6dbc
-  edit-voting-options: 45b4d387280f71bf
-  opening-time: 4b9b7c8f0b324b45
-  who-can-vote: 83a55003704bf485
-  more-settings: 10f9e534fc5cf130
-  reminder: 24befdc33bb4cba3
-  anonymous-voting: 55a9d3a97c7f8ead
-  vote-reason: 7f352c57647944f9
-  hide-results: eaec70f1c49b2a99
-  editing-settings-before-voting-opens: d2cff0b448cdcb6e
-  managing-polls: 21c8a4b1dcb40264
-  edit-poll: d7b4baec38e2b130
+  edit-voting-options: '013992eacab2d1ef'
+  reminder: 875f87a2575a979d
+  anonymous-voting: a69d640dbc40926f
+  vote-reason: 99385c1fb91fe1e0
+  hide-results: d8884c05afe99cf0
+  editing-settings-before-voting-opens: 1a18196e8abd5554
+  managing-polls: 96120462979138e2
+  edit-poll: f48bc3d44d6f1686
   save-as-template: f4b788240f452bc4
   notification-history: a231737fb0070c0b
-  export-poll: 8c50936df84c051b
+  export-poll: 86aa11741f9d34a9
   print: 12ddcd6c6be4cef0
-  delete: 1f0179edd9a91c18
+  delete: 2ea043a32e4024db
   save-bookmark: cd3309148767c7cf
+  step-1-details: 5129df7d30d7bcba
+  poll-settings: 3f915b71515bec51
+  weighted-voting: ccda06b44cce1ae6
+  quorum: 67eaf9473f59e602
+  shuffle-options: 9d568ac9eaebf20e
+  step-2-voters: 2d81f719850b19bc
+  step-3-open-and-close: 043d40249a1620e3
+  open-change-closing-time-close-and-reopen: c92ffad037da11d9
 title: Ustawienia
 title_source: 74a883a037bc227f
 title_generated: cbe8870c0411fa6c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -59,19 +65,23 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Ustawienia propozycji i ankiet
 
-Skonfiguruj sposób działania propozycji lub ankiety, kto może głosować i jak wyświetlane są wyniki. Większość ustawień jest dostępna podczas tworzenia lub edytowania ankiety.
+Tworzenie propozycji lub ankiety składa się z trzech kroków:
 
-<!-- translation-section: setting-up-a-proposal-or-poll -->
+1. **Szczegóły** — tytuł, szczegóły, opcje głosowania i ustawienia ankiety.
+2. **Głosujący** — kto może głosować.
+3. **Otwarcie i zamknięcie** — kiedy głosowanie się otwiera i zamyka oraz czy powiadomić głosujących.
 
-## Konfigurowanie propozycji lub ankiety
+Nic nie jest zapisywane ani wysyłane do momentu zakończenia kroku 3, więc możesz swobodnie wracać i przechodzić dalej podczas konfigurowania głosowania.
 
-<!-- translation-section: proposal-and-poll-templates -->
+Po zapisaniu ankiety administratorzy wątku mogą ponownie otworzyć jej szczegóły, zarządzać głosującymi lub zmienić harmonogram jej otwarcia i zamknięcia z poziomu karty ankiety.
 
-### Szablony propozycji i ankiet
+<!-- translation-section: step-1-details -->
 
-Wybierz szablon propozycji lub ankiety, którego chcesz użyć.
+## Krok 1: Szczegóły
 
-![Formularz propozycji: tytuł i szczegóły, opcje głosu, czas trwania oraz zwinięty panel Więcej ustawień](proposal_new.png)
+Zacznij od wybrania szablonu propozycji lub ankiety, a następnie przejrzyj tytuł, szczegóły, opcje głosu i ustawienia ankiety.
+
+![Formularz propozycji — od tytułu i szczegółów po opcje głosu i ustawienia](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -79,7 +89,7 @@ Wybierz szablon propozycji lub ankiety, którego chcesz użyć.
 
 ### Tytuł i szczegóły
 
-- **Grupa:** Sprawdź, czy dla propozycji lub ankiety wybrana jest właściwa grupa.
+- **Grupa:** Sprawdź, czy podczas tworzenia samodzielnej ankiety wybrana jest właściwa grupa.
 - **Tytuł:** Nadaj propozycji lub ankiecie krótki, jasny tytuł.
 - **Szczegóły:** Wyjaśnij, o czym mają zdecydować uczestnicy i co się stanie, jeśli propozycja zostanie przyjęta.
 
@@ -106,41 +116,44 @@ Wybierz ikonę ołówka obok opcji głosu, aby ją edytować:
 - **Ikona:** Ikona opcji, na przykład kciuk w górę, kciuk w dół, Wstrzymuję się lub Blokuję.
 - **Znaczenie:** Zdanie wyjaśniające, co oznacza wybór tej opcji.
 - **Pytanie o powód:** Pytanie zachęcające głosujących do wyjaśnienia swojego wyboru.
-- **Wymagania dotyczące udziału w głosowaniu** i **Wyklucz z oddanych głosów:** Dostępne w propozycjach, aby ustawić progi przyjęcia lub odrzucenia albo wykluczyć opcję taką jak **Wstrzymuję się** z oddanych głosów. Zobacz [Wymagania dotyczące udziału w głosowaniu](/en/user_manual/polls/vote_share_requirements/).
+- **Wymagania dotyczące udziału w głosowaniu** i **Wliczaj tylko do kworum:** Dostępne w propozycjach, aby ustawić progi przyjęcia lub odrzucenia albo sprawić, by opcja taka jak **Wstrzymuję się** wliczała się do kworum bez obniżania udziałów procentowych pozostałych opcji. Zobacz [Wymagania dotyczące udziału w głosowaniu](/en/user_manual/polls/vote_share_requirements/).
 
 ![Okno Edytuj opcję głosu pokazujące Nazwę opcji, Ikonę, Znaczenie i Pytanie o powód](proposal_edit_option.png)
 
-<!-- translation-section: opening-time -->
+<!-- translation-section: poll-settings -->
 
-### Czas trwania
+### Ustawienia ankiety
 
-Domyślnie głosowanie rozpoczyna się natychmiast po uruchomieniu ankiety. Aby zaplanować je na później, odznacz **Głosowanie rozpoczyna się natychmiast** i wybierz datę oraz godzinę rozpoczęcia.
+Skonfiguruj sposób rejestrowania, liczenia i wyświetlania głosów bezpośrednio pod opcjami głosu w kroku 1.
 
-Planowanie pozwala dać uczestnikom czas na dyskusję przed rozpoczęciem głosowania lub wcześniej przygotować ankiety i dodać głosujących. Uczestnicy mogą zobaczyć zaplanowaną ankietę przed jej rozpoczęciem, ale nie mogą oddać głosu przed wyznaczoną godziną. Możesz wybrać, czy głosujący otrzymają powiadomienie o rozpoczęciu głosowania, w oknie [Zarządzaj wyborcami](/en/user_manual/polls/manage_voters).
+![Ustawienia ankiety przedstawiające anonimowe głosowanie, głosowanie ważone, kworum, przypomnienia, widoczność wyników i powody głosów](settings_advanced.png)
 
-Aby wcześniej rozpocząć zaplanowaną ankietę, wybierz **Edytuj ankietę**, zaznacz **Głosowanie rozpoczyna się natychmiast** i zapisz.
+<!-- translation-section: anonymous-voting -->
 
-- **Data i godzina zamknięcia:** Wybierz, kiedy głosowanie się zakończy. Daj uczestnikom wystarczająco dużo czasu na oddanie głosu — na przykład zaplanuj zamknięcie przed spotkaniem lub unikaj weekendów, aby przypomnienia docierały w dogodnym czasie. Możesz wcześniej zamknąć ankietę lub przesunąć termin jej zamknięcia, gdy jest otwarta.
+#### Anonimowe głosowanie
 
-<!-- translation-section: who-can-vote -->
+Po włączeniu tej opcji Loomio przechowuje głosy oddzielnie od tożsamości głosujących. Wyniki pozostają ukryte do zakończenia głosowania, a głosujący nie mogą dodawać powodów głosów, sprawdzać oddanego głosu ani go zmieniać.
 
-### Kto może głosować?
+Zobacz [Anonimowe głosowanie](/en/user_manual/polls/anonymous_voting), aby dowiedzieć się, jak tożsamości są oddzielane od głosów, jakie informacje są zachowywane i jakie są granice tej ochrony.
 
-Po uruchomieniu lub zaplanowaniu ankiety automatycznie otwiera się okno **Zarządzaj wyborcami**, w którym możesz przyznać głosy i opcjonalnie powiadomić głosujących. Pole odbiorców jest wstępnie wypełnione domyślną grupą głosujących z szablonu — **Wszyscy w grupie** (lub **Wszyscy w wątku** w bezpośrednim wątku), **Delegaci** albo puste dla ustawienia **Tylko wybrane osoby**.
+> [!WARNING]
+> Po rozpoczęciu głosowania nie możesz włączyć ani wyłączyć anonimowego głosowania. Po zamknięciu anonimowej ankiety nie możesz wznowić w niej głosowania.
 
-Przed wysłaniem zaproszeń możesz dostosować, kto otrzyma głos, wybrać, czy nowi członkowie grupy lub wątku będą automatycznie otrzymywać głos przy zapraszaniu własnej grupy lub wątku, a także dodawać lub usuwać głosujących później. Zobacz [Zarządzaj wyborcami](/en/user_manual/polls/manage_voters).
+<!-- translation-section: weighted-voting -->
 
-<!-- translation-section: more-settings -->
+#### Głosowanie ważone
 
-## Więcej ustawień
+Włącz **Użyj głosowania ważonego**, aby nadać głosującym różne wagi głosu. Wyniki pokazują zarówno zwykłe, jak i ważone sumy (lub tylko ważone sumy w połączeniu z anonimowym głosowaniem). Zobacz [Głosowanie ważone](/en/user_manual/polls/weighted_voting/).
 
-Otwórz **Więcej ustawień**, aby skonfigurować przypomnienia, anonimowe głosowanie, powody głosów, widoczność wyników, [kworum](/en/user_manual/polls/quorum/), [głosowanie ważone](/en/user_manual/polls/weighted_voting/) i opcję **Pokaż opcje w kolejności losowej** (dostępną w ankietach typu Wybór, Ocena, Podział i Ranking, aby ograniczyć wpływ kolejności opcji na oddawane głosy).
+<!-- translation-section: quorum -->
 
-![Rozwinięty panel Więcej ustawień pokazujący przypomnienia, anonimowe głosowanie, powody głosów, widoczność wyników, kworum i głosowanie ważone](settings_advanced.png)
+#### Kworum
+
+Ustaw minimalny odsetek uprawnionych głosujących (lub uprawnionej wagi głosu), którzy muszą wziąć udział, aby wynik był ważny. Pozostaw to pole puste, jeśli nie potrzebujesz kworum. Zobacz [Kworum](/en/user_manual/polls/quorum/).
 
 <!-- translation-section: reminder -->
 
-### Przypomnienie
+#### Przypomnienie
 
 Wyślij powiadomienie „Wkrótce zamknięcie” 24 godziny przed zamknięciem ankiety, aby zachęcić do udziału lub dać uczestnikom możliwość sprawdzenia swojego głosu.
 
@@ -153,20 +166,25 @@ Opcje:
 
 W przypadku anonimowej ankiety trwającej co najmniej 24 godziny Loomio w ciągu ostatnich 24 godzin automatycznie wysyła przypomnienie osobom uprawnionym do głosowania, które jeszcze nie oddały głosu. Tego przypomnienia nie można zmienić w ustawieniach ankiety.
 
-<!-- translation-section: anonymous-voting -->
+<!-- translation-section: hide-results -->
 
-### Anonimowe głosowanie
+#### Ukryj wyniki
 
-Po włączeniu tej opcji Loomio przechowuje głosy oddzielnie od tożsamości głosujących. Wyniki pozostają ukryte do zakończenia głosowania, a głosujący nie mogą dodawać powodów głosów, sprawdzać oddanego głosu ani go zmieniać.
+Ukryj wyniki ankiety, aby można było głosować bez sprawdzania, jak głosują inni:
 
-Zobacz [Anonimowe głosowanie](/en/user_manual/polls/anonymous_voting), aby dowiedzieć się, jak tożsamości są oddzielane od głosów, jakie informacje są zachowywane i jakie są granice tej ochrony.
+- **Nie ukrywaj wyników:** Głosy i powody pojawiają się w miarę głosowania.
+- **Do oddania głosu:** Wybory i powody głosów innych osób stają się widoczne po oddaniu własnego głosu.
+- **Do zakończenia głosowania:** Wyniki, odpowiedzi na głosy i wzmianki w powodach głosów pozostają ukryte do zamknięcia ankiety. Możesz przedłużyć czas głosowania, dopóki ankieta jest otwarta, ale po jej zamknięciu nie możesz wznowić głosowania.
 
-> [!WARNING]
-> Po rozpoczęciu głosowania nie możesz włączyć ani wyłączyć anonimowego głosowania. Po zamknięciu anonimowej ankiety nie możesz wznowić w niej głosowania.
+<!-- translation-section: shuffle-options -->
+
+#### Losowa kolejność opcji
+
+Wybierz **Pokaż opcje w kolejności losowej** (dostępne w ankietach typu Wielokrotny wybór, Podział punktów, Ocena, Ranking i Wybory), aby ograniczyć wpływ kolejności na wybór.
 
 <!-- translation-section: vote-reason -->
 
-### Powód głosu
+#### Powód głosu
 
 Poproś głosujących o wyjaśnienie, dlaczego oddają taki głos. Dostępne ustawienia zależą od szablonu:
 
@@ -180,26 +198,57 @@ Ustawienia warunkowe zależą od ikony głosu, a nie od nazwy opcji, więc nadal
 
 **Ogranicz powód do maksymalnie 500 znaków:** Domyślnie zaznaczone, aby powody głosów były zwięzłe. Odznacz tę opcję, aby umożliwić podawanie dłuższych powodów.
 
-<!-- translation-section: hide-results -->
+Gdy szczegóły i ustawienia będą gotowe, wybierz **Dalej: Głosujący**.
 
-### Ukryj wyniki
+<!-- translation-section: step-2-voters -->
 
-Ukryj wyniki ankiety, aby można było głosować bez sprawdzania, jak głosują inni:
+<a id="who-can-vote"></a>
 
-- **Do oddania głosu:** Wybory i powody głosów innych osób stają się widoczne po oddaniu własnego głosu.
-- **Do zakończenia głosowania:** Wyniki, odpowiedzi na głosy i wzmianki w powodach głosów pozostają ukryte do zamknięcia ankiety. Możesz przedłużyć czas głosowania, dopóki ankieta jest otwarta, ale po jej zamknięciu nie możesz wznowić głosowania.
+## Krok 2: Głosujący
+
+Wybierz, kto otrzyma głos. Pole **Znajdź lub zaproś wyborców** jest wstępnie wypełnione domyślną grupą głosujących z szablonu — **Wszyscy w grupie** (lub **Wszyscy w wątku** w bezpośrednim wątku), **Delegaci** albo pozostaje puste dla opcji **Tylko wybrane osoby**.
+
+![Krok 2 tworzenia ankiety pokazujący krok Głosujący z wybraną grupą All Hands Sailing Club](proposal_voters.png)
+
+Możesz dostosować odbiorców, rozwinąć grupę, aby usunąć poszczególne osoby, lub dodać osoby według nazwy albo adresu e-mail. Gdy wybrana jest własna grupa lub wątek ankiety, opcja **Przyznaj głosy również osobom, które dołączą do tej grupy później** (lub **do tego wątku później**) jest domyślnie zaznaczona; odznacz ją, aby ustalić stałą listę głosujących.
+
+Zobacz [Zarządzanie głosującymi](/en/user_manual/polls/manage_voters), aby uzyskać pełne informacje na temat wyboru odbiorców, zapraszania gości i dostosowywania indywidualnych wag głosów.
+
+Wybierz **Dalej: Otwarcie i zamknięcie**, gdy wszystko będzie gotowe do ustawienia terminów i powiadomień.
+
+<!-- translation-section: step-3-open-and-close -->
+
+<a id="open-and-close"></a>
+<a id="duration"></a>
+
+## Krok 3: Otwarcie i zamknięcie
+
+Zdecyduj, kiedy głosowanie się otworzy, kiedy się zamknie i czy powiadomić głosujących.
+
+![Krok 3 tworzenia ankiety pokazujący ustawienia czasu otwarcia i zamknięcia oraz powiadomień](proposal_open_and_close.png)
+
+- **Kiedy otworzyć głosowanie?**
+  - **Otwórz głosowanie teraz:** Zapisuje ankietę i natychmiast otwiera głosowanie.
+  - **Zaplanuj czas otwarcia:** Zapisuje ankietę i automatycznie otwiera głosowanie o wybranej dacie i godzinie. Pozostaw zaznaczoną opcję **Powiadom wyborców o otwarciu głosowania**, aby powiadomić ich automatycznie w momencie otwarcia, lub odznacz ją, aby otworzyć głosowanie bez powiadomień.
+  - **Zapisz jako wersję roboczą (otwórz później):** Zapisuje ankietę jako nieotwartą bez ustawionego czasu otwarcia. Użyj tej opcji, gdy chcesz wspólnie dopracować szczegóły, stopniowo zapraszać głosujących lub dostosować indywidualne wagi głosów przed otwarciem głosowania.
+- **Kiedy zamknąć głosowanie?** Wstępnie wypełnione na podstawie domyślnego czasu trwania z szablonu i wyświetlane w Twojej lokalnej strefie czasowej. Zapewnij wystarczająco dużo czasu na głosowanie — na przykład ustaw zamknięcie przed spotkaniem lub unikaj weekendów, aby powiadomienia z przypomnieniem docierały w dogodnym czasie.
+- **Wysyłaj powiadomienia:** Gdy otwierasz głosowanie teraz, pozostaw zaznaczoną opcję **Wysyłaj powiadomienia**, aby powiadomić wybranych głosujących, i opcjonalnie dodaj krótką wiadomość wyjaśniającą, w jakiej sprawie podejmują decyzję. Odznacz tę opcję, aby otworzyć głosowanie bez wysyłania powiadomień.
+
+Przed otwarciem głosowania ankieta musi mieć co najmniej jednego głosującego oraz przyszłą datę zamknięcia.
 
 <!-- translation-section: editing-settings-before-voting-opens -->
 
-### Edytowanie ustawień przed rozpoczęciem głosowania
+### Przed otwarciem głosowania
 
-Przed rozpoczęciem głosowania każda osoba z uprawnieniami do edytowania ankiety może zmieniać jej szczegóły i ustawienia, w tym anonimowość głosowania i widoczność wyników. Po rozpoczęciu głosowania nie można zmienić ustawienia anonimowości ani wcześniej ujawnić wyników ukrytych do zakończenia głosowania.
+Osoby, które mogą czytać wątek, widzą wersję roboczą lub zaplanowaną ankietę, ale nie mogą głosować, dopóki głosowanie się nie otworzy. Przed otwarciem głosowania każda osoba z uprawnieniami do edytowania ankiety może nadal zmieniać jej szczegóły, opcje i ustawienia — w tym głosowanie anonimowe i widoczność wyników — a administratorzy wątku mogą dodawać lub usuwać głosujących oraz edytować indywidualne wagi głosów w sekcji [Zarządzanie głosującymi](/en/user_manual/polls/manage_voters).
+
+Po otwarciu głosowania głosowanie anonimowe zostaje zablokowane, wyników ukrytych do zamknięcia nie można ujawnić wcześniej, a w anonimowych ankietach usuwanie głosujących oraz wagi głosów zostają trwale zablokowane.
 
 <!-- translation-section: managing-polls -->
 
-## Zarządzanie ankietami
+## Zarządzanie ankietą
 
-Otwórz menu z trzema kropkami w prawym dolnym rogu ankiety.
+Użyj przycisków akcji na karcie ankiety lub otwórz jej menu z trzema kropkami (**⋯**) w prawym dolnym rogu.
 
 ![Karta ankiety z otwartym menu zarządzania pod trzema kropkami](proposal_edit.png)
 
@@ -207,7 +256,19 @@ Otwórz menu z trzema kropkami w prawym dolnym rogu ankiety.
 
 ### Edytuj ankietę
 
-Wybierz **Edytuj ankietę**, aby zmienić treść lub ustawienia ankiety.
+Wybierz **Edytuj** (na pasku akcji w przypadku wersji roboczych ankiet lub w menu z trzema kropkami), aby zmienić tytuł, szczegóły, opcje lub ustawienia ankiety.
+
+<!-- translation-section: open-change-closing-time-close-and-reopen -->
+
+<a id="close-early"></a>
+<a id="reopen"></a>
+
+### Otwieranie, zmiana terminu, zamykanie i wznawianie
+
+- **Otwórz głosowanie / Otwarcie i zamknięcie:** W przypadku wersji roboczej lub zaplanowanej ankiety otwórz głosowanie natychmiast, zaplanuj czas otwarcia albo dostosuj czas zamknięcia i powiadomienia o otwarciu.
+- **Zmień czas zamknięcia:** W otwartej ankiecie wydłuż lub przyspiesz datę i godzinę zamknięcia.
+- **Zamknij wcześniej:** Natychmiast zakończ głosowanie, gdy wszyscy oddali głos lub ankieta nie musi już pozostawać otwarta.
+- **Wznów:** W zamkniętej ankiecie ustaw nową datę i godzinę zamknięcia, aby ponownie umożliwić głosowanie. Ankiet, które ukrywają wyniki do zamknięcia głosowania, w tym ankiet anonimowych, nie można wznowić; możesz wydłużyć ich czas zamknięcia, dopóki są jeszcze otwarte.
 
 <!-- translation-section: save-as-template -->
 
@@ -227,9 +288,9 @@ Administratorzy grupy mogą zapisywać szablony. Członkowie również mogą je 
 
 <!-- translation-section: export-poll -->
 
-### Eksportuj ankietę
+### Eksportuj wyniki
 
-Wybierz **Eksport**, aby pobrać status i wyniki ankiety jako plik arkusza kalkulacyjnego (.csv) do analizy lub archiwizacji.
+Wybierz **Eksportuj wyniki (XLSX)** lub **Eksportuj wyniki (CSV)**, aby pobrać status i wyniki ankiety jako arkusz kalkulacyjny do analizy lub archiwizacji. Zamknięte wybory STV można również wyeksportować w formacie BLT w celu ponownego przeliczenia.
 
 <!-- translation-section: print -->
 
@@ -243,7 +304,7 @@ Otwórz menu z trzema kropkami w wątku i wybierz **Drukuj**, aby otworzyć wido
 
 ### Usuń
 
-Wybierz **Usuń** i potwierdź, aby trwale usunąć ankietę. Usuniętych ankiet nie można przywrócić. W wątku pozostaje oznaczenie **Pozycja usunięta**.
+Wybierz **Usuń ankietę** i potwierdź, aby trwale usunąć ankietę. Usuniętych ankiet nie można przywrócić. W wątku pozostaje oznaczenie **Pozycja usunięta**.
 
 <!-- translation-section: save-bookmark -->
 

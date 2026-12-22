@@ -3,22 +3,22 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  detailed-example: 6d0ad050c296a5ae
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 63423307d9ad1eab
   eligible-voters-and-votes-cast: bbc008c3e93c4594
   different-vote-share-requirements: 5b7b6f1e4c8e2aea
-  detailed-example: 7ddc37405b08731a
-  exclude-from-votes-cast: 90090b49a242aebd
+  detailed-example: a3ed7ee18dff52d2
+  exclude-from-votes-cast: 4e7f9a57fbf74ad1
 title: Balsu īpatsvara prasības
 title_source: a654891ca817844e
 title_generated: b3e7c9d94d593c1d
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Izmantojot [svērto balsošanu](/en/user_manual/polls/weighted_voting), abās b�
 
 ## Varianta izslēgšana no nodotajām balsīm
 
-Atzīmē **Izslēgt no nodotajām balsīm** pie atbildes varianta — visbiežāk **Atturos** —, ja tavi noteikumi ieskaita atturēšanos līdzdalībā un kvorumā, bet neiekļauj to nodoto balsu procentuālajā aprēķinā.
+Atzīmē **Ieskaitīt tikai kvorumā** pie varianta **Atturos**, ja tavi noteikumi ieskaita atturēšanos līdzdalībā un kvorumā, nesamazinot nodoto balsu procentuālo īpatsvaru citiem variantiem.
 
 Piemēram, priekšlikumā ar variantiem **Jā**, **Nē** un **Atturos**, izslēdzot **Atturos** no nodotajām balsīm un iestatot **Jā** uz **Vairāk nekā 50% no nodotajām balsīm**, priekšlikums tiek pieņemts vienmēr, kad vairāk cilvēku balso **Jā** nekā **Nē**, neatkarīgi no tā, cik daudzi izvēlas **Atturos**. Ikviens, kurš balso **Atturos**, joprojām tiek ieskaitīts līdzdalībā un kvorumā.
 
@@ -77,14 +77,14 @@ Prasības vari pievienot arī [aptaujas veidnei](/en/user_manual/polls/poll_temp
 
 All Hands Sailing Club balso par statūtu priekšlikumu noteikt 2026.–27. gada biedru naudu 165 $ apmērā standarta dalībniekiem un 75 $ apmērā studentiem un grūtībās nonākušajiem. Balsot var pieci komitejas dalībnieki.
 
-Kluba statūti prasa, lai piekristu vismaz 75 procenti balsstiesīgo balsotāju. Raiens rediģē priekšlikuma variantu **Piekrītu**, ieslēdz tā balsu īpatsvara prasību un iestata to uz **Vismaz 75% no Balsstiesīgajiem balsotājiem**.
+Kluba statūti prasa **60 procentu kvorumu** (balso vismaz trīs no pieciem dalībniekiem) un **vismaz 75 procentus no nodotajām balsīm** par piekrišanu. Raiens rediģē priekšlikuma variantu **Piekrītu**, ieslēdz tā balsu īpatsvara prasību un iestata to uz **Vismaz 75% no Nodotajām balsīm**.
 
-![Variants Piekrītu ar prasību vismaz 75 procenti no balsstiesīgajiem balsotājiem, kur redzams Balsstiesīgo balsotāju un Nodoto balsu atlasītājs](./agree-vote-option.png)
+![Variants Piekrītu ar prasību vismaz 75 procenti no nodotajām balsīm, kur redzams Nodoto balsu un Balsstiesīgo balsotāju atlasītājs](./agree-vote-option.png)
 
-Raiens iestata arī 60 procentu kvorumu. Raiens un Džo balso par piekrišanu. Visas iesniegtās balsis atbalsta priekšlikumu, taču tās veido tikai 40 procentus no balsstiesīgajiem balsotājiem, tāpēc neviena no prasībām nav sasniegta.
+Raiens iestata arī 60 procentu kvorumu. Raiens un Džo balso par piekrišanu. **Piekrītu** sasniedz 100 procentus no nodotajām balsīm — izpildot 75 procentu balsu īpatsvara prasību —, taču dalība ir tikai 40 procenti, tāpēc 60 procentu kvorums vēl nav sasniegts.
 
-![Divi no pieciem cilvēkiem ir balsojuši par piekrišanu, un neviena no prasībām nav sasniegta](./first-vote-breakdown.png)
+![Divi no pieciem cilvēkiem ir balsojuši par piekrišanu, izpildot 75 procentu balsu īpatsvara prasību, bet ne 60 procentu kvorumu](./first-vote-breakdown.png)
 
-Pēc tam piekrīt arī Hanna un Tesa, bet Liams nepiekrīt. Visi pieci cilvēki ir nobalsojuši, sasniedzot kvorumu, un četri no pieciem balsstiesīgajiem balsotājiem piekrīt. 80 procentu piekrišana pārsniedz 75 procentu balsu īpatsvara prasību, tāpēc abām prasībām redzamas zaļas atzīmes.
+Pēc tam piekrīt arī Hanna un Tesa, bet Liams nepiekrīt. Visi pieci cilvēki ir nobalsojuši (100 procentu dalība, izpildot 60 procentu kvorumu), un četras no piecām nodotajām balsīm ir par piekrišanu (80 procenti, pārsniedzot 75 procentu balsu īpatsvara prasību), tāpēc abām prasībām redzamas zaļas atzīmes.
 
 ![Visi pieci cilvēki ir nobalsojuši, un abas prasības ir sasniegtas](./final-vote-breakdown.png)

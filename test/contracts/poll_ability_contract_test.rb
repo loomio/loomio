@@ -60,7 +60,7 @@ class PollAbilityContractTest < ActiveSupport::TestCase
     poll = PollService.create(params: {
       poll_type: "proposal", title: "Contract poll", poll_option_names: %w[Agree Disagree],
       topic_id: topic.id, closing_at: 3.days.from_now,
-      opening_at: (1.hour.from_now if state == "scheduled"), **settings
+      opening_at: (state == "scheduled" ? 1.hour.from_now : Time.current), **settings
     }, actor: users(:member_normal))
 
     case state

@@ -1,22 +1,22 @@
 ---
 title: Exigences de répartition des votes
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  detailed-example: 6d0ad050c296a5ae
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: f75abda6751b0803
   eligible-voters-and-votes-cast: e79bdc7418280a96
   different-vote-share-requirements: 0f5f596e9eec9684
-  detailed-example: 1b3c5e704bf7e5d9
-  exclude-from-votes-cast: a25f55d57711cc44
+  detailed-example: f639cf385747e28e
+  exclude-from-votes-cast: 6c8be4e0fb078cb5
 title_source: a654891ca817844e
 title_generated: '4123971380273484'
 ---
@@ -49,7 +49,7 @@ Avec le [vote pondéré](/en/user_manual/polls/weighted_voting), les deux bases 
 
 ## Exclure une option des votes exprimés
 
-Cochez **Exclure des votes exprimés** pour une option de réponse — le plus souvent **Abstention** — lorsque vos règles comptent les abstentions dans la participation et le quorum, mais les écartent du calcul du pourcentage des votes exprimés.
+Cochez **Compter uniquement pour le quorum** sur une option **Abstention** lorsque vos règles comptent les abstentions dans la participation et le quorum sans diluer le pourcentage des votes exprimés pour les autres options.
 
 Par exemple, dans une proposition comportant **Oui**, **Non** et **Abstention**, le fait d’exclure **Abstention** des votes exprimés et de définir **Oui** sur **Plus de 50 % des Votes exprimés** signifie que la proposition est adoptée dès lors que plus de personnes votent **Oui** que **Non**, quel que soit le nombre de personnes qui choisissent **Abstention**. Toute personne qui vote **Abstention** compte toujours dans la participation et le quorum.
 
@@ -77,14 +77,14 @@ Vous pouvez également ajouter des exigences à un [modèle de sondage](/en/user
 
 All Hands Sailing Club vote sur une motion statutaire visant à fixer la cotisation annuelle 2026–27 à 165 $ au tarif standard et à 75 $ au tarif étudiant et solidaire. Cinq membres du comité sont éligibles au vote.
 
-Les statuts du club exigent qu’au moins 75 pour cent des électeurs éligibles expriment leur accord. Ryan modifie l’option **D’accord** de la proposition, active son exigence de répartition des votes et la définit sur **Au moins 75 % des Électeurs éligibles**.
+Les statuts du club exigent un **quorum de 60 pour cent** (au moins trois membres sur cinq votant) et **au moins 75 pour cent des votes exprimés** en accord. Ryan modifie l’option **D’accord** de la proposition, active son exigence de répartition des votes et la définit sur **Au moins 75 % des Votes exprimés**.
 
-![L’option Accord exigeant l’accord d’au moins 75 pour cent des électeurs éligibles, montrant le sélecteur Électeurs éligibles et Votes exprimés](./agree-vote-option.png)
+![L’option Accord exigeant au moins 75 pour cent des votes exprimés, montrant le sélecteur Votes exprimés et Électeurs éligibles](./agree-vote-option.png)
 
-Ryan définit également un quorum de 60 pour cent. Ryan et Jo votent Accord. Tous les votes soumis soutiennent la proposition, mais ils ne représentent que 40 pour cent des électeurs éligibles. Aucune des deux exigences n’est donc satisfaite.
+Ryan définit également un quorum de 60 pour cent. Ryan et Jo votent Accord. **D’accord** atteint 100 pour cent des votes exprimés — dépassant l’exigence de répartition des votes de 75 pour cent —, mais la participation n’est que de 40 pour cent, de sorte que le quorum de 60 pour cent n’est pas encore atteint.
 
-![Deux personnes sur cinq ont voté Accord et aucune des deux exigences n’est satisfaite](./first-vote-breakdown.png)
+![Deux personnes sur cinq ont voté Accord, remplissant l’exigence de répartition des votes de 75 pour cent mais pas le quorum de 60 pour cent](./first-vote-breakdown.png)
 
-Hannah et Tessa votent ensuite Accord, tandis que Liam vote Désaccord. Les cinq personnes ont voté, ce qui permet d’atteindre le quorum, et quatre électeurs éligibles sur cinq ont exprimé leur accord. Le taux d’accord de 80 pour cent dépasse l’exigence de répartition des votes de 75 pour cent. Les deux exigences affichent donc des coches vertes.
+Hannah et Tessa votent ensuite Accord, tandis que Liam vote Désaccord. Les cinq personnes ont voté (100 pour cent de participation, atteignant le quorum de 60 pour cent), et quatre votes exprimés sur cinq sont Accord (80 pour cent, dépassant l’exigence de répartition des votes de 75 pour cent) ; les deux exigences affichent donc des coches vertes.
 
 ![Les cinq personnes ont voté et les deux exigences sont satisfaites](./final-vote-breakdown.png)

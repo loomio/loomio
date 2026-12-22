@@ -1,10 +1,10 @@
 ---
 title: API do usuário
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: 79ebcec023b0e1ce
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: 8fd2fd702b058421
   example-11: '07183b0865142176'
   create-poll: c9fd3e57a7234b24
-  params-9: 517c2bea7288dbff
-  example-12: eeeae517d3002285
+  params-9: dc094eb549a52c9f
+  example-12: 47eff2c98c50b706
   show-poll: 2e81ffdbcc8c759a
   example-13: b16a87f2e8ccf075
-  list-polls: 63e1f93ea484a24c
+  list-polls: 51230c85cad057c0
   params-10: 76b14acda97d08eb
   example-14: f40b75bdaf5a3911
   edit-poll: f1104840e4e24080
-  params-11: 7cc2d4e553c8af38
+  params-11: 9073556cb71b8b49
   example-15: 6ca482a219a8e980
   soft-delete-poll: 6ec269225a32e18a
   example-16: 708b49beaa91ca59
@@ -154,8 +154,8 @@ generated:
   polls: bf9c4186e39a367e
   threads: d0894cff2870d3d9
   request-bodies: a2c36456480ee9ba
-  poll-many-options: c04197a94706789a
-  poll-detailed-options: a160f7ec9fccba15
+  poll-many-options: 66990910e5e45eae
+  poll-detailed-options: 24416612582344e6
   edit-poll-detailed-options: e18fbf5a7805fad2
 title_source: c23fb6526b722360
 title_generated: 7133c3ebccc01f8b
@@ -730,7 +730,8 @@ Crie uma enquete como o usuário da chave de API.
 | `poll_options_attributes` | Alternativa a `options`: um array de objetos de opção com nomes, significados, perguntas, ícones e ordenação. Consulte [Criar uma enquete com opções detalhadas](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | String, opcional. Pergunta compartilhada para o motivo do voto, usada por tipos de enquete sem perguntas por opção, como `poll`, `score` e `ranked_choice` |
 | `stance_reason_required` | String, padrão `optional`. Valores: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Os dois últimos se aplicam aos ícones `disagree` e `block`. Enquetes anônimas desativam os motivos dos votos |
-| `closing_at` | String no formato ISO 8601 ou null, padrão null. Exemplo: `2026-09-01T12:00:00Z`. Se for null, a votação será desativada e a enquete será considerada em elaboração |
+| `opening_at` | String no formato ISO 8601 ou null, padrão null. Exemplo: `2026-08-25T12:00:00Z`. Se for null, a votação permanece fechada como rascunho. Defina para o horário atual ou passado (com um `closing_at` futuro) para abrir imediatamente, ou um horário futuro para agendar a abertura |
+| `closing_at` | String no formato ISO 8601 ou null, padrão null. Exemplo: `2026-09-01T12:00:00Z`. Deve estar no futuro para que a votação seja aberta |
 | `specified_voters_only` | Booleano, opcional, padrão false. Se for true, somente as pessoas especificadas poderão votar. Se for false, todas as pessoas do grupo serão convidadas a votar |
 | `hide_results` | String, opcional, padrão `off`. Valores: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Booleano, padrão false. Exibe as opções aos eleitores em ordem aleatória |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Criar um rascunho de enquete com muitas opções
 
-Envie todos os nomes das opções no array `options`. Omitir `closing_at` cria uma enquete em elaboração com a votação desativada; isso não oculta a enquete das pessoas que podem ler sua conversa. Adicione um valor futuro para `closing_at` quando você estiver pronto para abrir a votação.
+Envie todos os nomes das opções no array `options`. Omitir `opening_at` (ou `closing_at`) cria um rascunho de enquete não aberto com a votação desativada; isso não oculta a enquete das pessoas que podem ler sua conversa. Defina `opening_at` e um valor futuro para `closing_at` quando você estiver pronto para abrir a votação.
 
 Adicione todos os nomes das suas opções ao array:
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-Estes exemplos omitem `closing_at`, portanto a votação permanece desativada até que uma data de encerramento futura seja definida.
+Estes exemplos omitem `opening_at` e `closing_at`, portanto a votação permanece desativada até que eles sejam definidos.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ Liste as enquetes de um grupo visíveis ao usuário da chave de API, incluindo e
 
 Para exibir o status da decisão junto às discussões, obtenha as discussões e enquetes do mesmo grupo (usando `status=all` para as enquetes) e faça a correspondência entre seus valores de `topic_id`. Obtenha todas as páginas usando `limit` e `offset`. Uma discussão pode ter várias enquetes, então escolha qual enquete determina o status exibido, como a enquete criada mais recentemente.
 
-Um valor de `closed_at` diferente de null identifica uma enquete encerrada, e um valor null em `closing_at` indica um rascunho. Quando uma enquete tem uma conclusão, seu `current_outcome_id` identifica um registro no array `outcomes` da resposta; faça a correspondência entre o `poll_id` desse registro e o `id` da enquete.
+Um valor de `closed_at` diferente de null identifica uma enquete encerrada, e um valor null em `opened_at` indica uma enquete não aberta (agendada se `opening_at` estiver definido; caso contrário, um rascunho). Quando uma enquete tem uma conclusão, seu `current_outcome_id` identifica um registro no array `outcomes` da resposta; faça a correspondência entre o `poll_id` desse registro e o `id` da enquete.
 
 Para uma única discussão, você também pode [ler os itens de sua conversa](#read-thread) usando `GET /api/user0/threads/:topic_id/items`. Isso retorna as enquetes e conclusões da conversa junto com seus outros itens. Obtenha todas as páginas para incluir a conversa completa.
 
@@ -939,6 +941,7 @@ Edite uma enquete como o usuário da chave de API. Aplicam-se as mesmas permiss�
 | `poll_options_attributes` | Alternativa a `options`. Atualize objetos de opções detalhadas por `id`, adicione objetos sem `id` ou remova uma opção com `id` e `_destroy: true`. As opções omitidas permanecem inalteradas |
 | `reason_prompt` | Pergunta compartilhada atualizada para o motivo, usada por tipos de enquete sem perguntas por opção |
 | `stance_reason_required` | Requisito atualizado para o motivo; os mesmos valores usados na criação de uma enquete se aplicam |
+| `opening_at` | String no formato ISO 8601 ou null. Defina para o horário atual ou passado (com pelo menos um eleitor e um `closing_at` futuro) para abrir a votação imediatamente, ou um horário futuro para agendar a abertura |
 | `closing_at` | String no formato ISO 8601 ou null |
 | `recipient_audience` | `group` ou null. Se for `group`, todo o grupo será notificado |
 | `recipient_user_ids` | Array de IDs de usuários a notificar ou convidar |

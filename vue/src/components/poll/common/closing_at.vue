@@ -24,6 +24,10 @@ export default {
       return this.poll.isScheduled();
     },
 
+    isDraft() {
+      return this.poll.isDraft();
+    },
+
     time() {
       if (this.isScheduled) { return this.poll.openingAt; }
       if (this.poll.isVotable()) { return this.poll.closingAt; }
@@ -42,7 +46,7 @@ export default {
     },
 
     color() {
-      if (this.isScheduled) {
+      if (this.isScheduled || this.isDraft) {
         return '';
       } else if (this.poll.isVotable()) {
         if (differenceInHours(this.poll.closingAt, new Date) < 48) {
@@ -69,7 +73,8 @@ export default {
 
 <template lang="pug">
 span(:style="styles")
-  abbr.closing-in.timeago--inline(v-if="poll.closingAt")
+  span(v-if="isDraft") {{ $t('poll_common_wip_field.draft_mode') }}
+  abbr.closing-in.timeago--inline(v-else-if="poll.closingAt")
     span(v-t="{ path: translationKey, args: { time: timeMethod(time) } }" :title="exact(time)")
-  span(v-else v-t="'poll_common_wip_field.past_tense'")
+  span(v-else v-t="'poll_common_wip_field.draft_mode'")
 </template>

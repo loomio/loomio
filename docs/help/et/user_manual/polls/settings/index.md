@@ -1,57 +1,63 @@
 ---
 sections:
-  introduction: 4dfc411e9ec40783
-  setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: a5eba2fc53c4cfff
-  add-content: 6811509f271e7050
-  voting-options: b47ac1f6083b1a21
-  edit-voting-options: 62c5302c9244cb78
-  opening-time: fb9825029ffac66d
-  who-can-vote: ed1f0dd8bef42c67
-  more-settings: '09680b2824446948'
-  reminder: 673e6181f026afe0
-  anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 7a344a90df78511e
-  hide-results: a59502626d4b75c6
-  editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: 44d457c956ea2ae5
-  edit-poll: d544d21f39ce060f
+  introduction: 9115902e6fca447b
+  add-content: e3c7c62bb0425b9d
+  voting-options: 21a5a182cf6ae979
+  edit-voting-options: a72bf7042ff1898c
+  reminder: be3d4e7f9c1e3e29
+  anonymous-voting: e95c834d072182a3
+  vote-reason: b5e9bad6c0539705
+  hide-results: 70edb487a1a04223
+  editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
+  managing-polls: ba0aa9f0f1421ef5
+  edit-poll: c3ad4afdb94744ec
   save-as-template: 2ddaebfb13ea40e4
   notification-history: d74b1b46e1d493c9
-  export-poll: d94d6cba846d9b25
+  export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
-  delete: 6c23f5be74bf5b7f
+  delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
+  step-1-details: a787b535329cc1a7
+  poll-settings: 232775bd14deff83
+  weighted-voting: e58747a73ac730f0
+  quorum: 4a03e782f0049b22
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
+  open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 0cdc9e453444ccfb
-  setting-up-a-proposal-or-poll: 6d1e1356bdde702f
-  proposal-and-poll-templates: f1e3728e4fed1aa8
-  add-content: d5c143f5f12aae31
+  introduction: adceb0d952840f64
+  add-content: 91b12ddaaa55a457
   voting-options: fe953a03bf4186a2
-  edit-voting-options: 0a05c756fab34119
-  opening-time: f20dbf69e3c71bff
-  who-can-vote: be2c5cc59c939f00
-  more-settings: 5a039f189ba87f89
-  reminder: dde7fe49d31b68ac
-  anonymous-voting: 1ce10c6f8620e520
-  vote-reason: 027c1bb6760c9fc3
-  hide-results: 10630087bb7f3fb4
-  editing-settings-before-voting-opens: 97a323cc2e8a8379
-  managing-polls: 3dda0cb1d0cf5ff2
-  edit-poll: d9a88de571214f07
+  edit-voting-options: 13bd7efc4e8a856c
+  reminder: 43b30a69393562db
+  anonymous-voting: e2665703cfbda31e
+  vote-reason: 241222a7ce058a22
+  hide-results: a82722c088acd80c
+  editing-settings-before-voting-opens: 2acee9cfca802dff
+  managing-polls: 2fb8b3713f2dd516
+  edit-poll: 8b26ef98e322ab4a
   save-as-template: 13ec96f1065aeba5
   notification-history: 1ed2574334acf08e
-  export-poll: 1de3fde8c9394aa7
+  export-poll: f8d01fc72c411955
   print: 78d5427c2e4eda00
-  delete: ec6f6bd96c21e840
+  delete: ff478ae4fc30f9e8
   save-bookmark: dd2ccfc9affffd34
+  step-1-details: 6bc8d7af0ad01fa8
+  poll-settings: dc9bbbad95dc5b01
+  weighted-voting: 347b2eaa50799edb
+  quorum: 86aedb74264ccbb7
+  shuffle-options: 6cf7d32b36213d5b
+  step-2-voters: 93565d47ad8b88c4
+  step-3-open-and-close: 70cc33914749f519
+  open-change-closing-time-close-and-reopen: 7ac7ad8f4bcd0c52
 title: Seaded
 title_source: 74a883a037bc227f
 title_generated: 2c87d10e4889a9bb
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -59,19 +65,23 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Ettepaneku ja hääletuse seaded
 
-Seadista, kuidas ettepanek või hääletus toimib, kes saab hääletada ja kuidas tulemused kuvatakse. Enamik seadeid on saadaval hääletuse loomisel või muutmisel.
+Ettepaneku või hääletuse loomine toimub kolmes sammus:
 
-<!-- translation-section: setting-up-a-proposal-or-poll -->
+1. **Üksikasjad** — pealkiri, üksikasjad, hääletusvalikud ja hääletuse seaded.
+2. **Hääletajad** — kes saavad hääletada.
+3. **Avamine ja sulgemine** — millal hääletamine avaneb ja sulgub ning kas hääletajaid teavitatakse.
 
-## Ettepaneku või hääletuse seadistamine
+Midagi ei salvestata ega saadeta enne, kui oled 3. sammu lõpetanud, seega saad hääletuse seadistamisel vabalt edasi ja tagasi liikuda.
 
-<!-- translation-section: proposal-and-poll-templates -->
+Pärast hääletuse salvestamist saavad lõime administraatorid hääletuse kaardilt uuesti avada selle üksikasjad, hallata hääletajaid või muuta selle avamis- ja sulgemisgraafikut.
 
-### Ettepaneku ja hääletuse mallid
+<!-- translation-section: step-1-details -->
 
-Vali ettepaneku või hääletuse mall, mida soovid kasutada.
+## 1. etapp: Üksikasjad
 
-![Ettepaneku vorm alates pealkirjast ja üksikasjadest kuni hääletusvalikute, kestuse ja kokkupandud paneelini Rohkem seadeid](proposal_new.png)
+Alusta ettepaneku või hääletuse malli valimisest, seejärel vaata üle selle pealkiri, üksikasjad, hääletusvalikud ja hääletuse seaded.
+
+![Ettepaneku vorm alates pealkirjast ja üksikasjadest kuni hääletusvalikute ja seadeteni](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -79,7 +89,7 @@ Vali ettepaneku või hääletuse mall, mida soovid kasutada.
 
 ### Pealkiri ja üksikasjad
 
-- **Grupp:** Kontrolli, et ettepaneku või hääletuse jaoks oleks valitud õige grupp.
+- **Grupp:** Kontrolli eraldiseisva hääletuse loomisel, et valitud oleks õige grupp.
 - **Pealkiri:** Anna oma ettepanekule või hääletusele lühike ja selge pealkiri.
 - **Üksikasjad:** Selgita, mille üle palud inimestel otsustada ja mis juhtub, kui ettepanek vastu võetakse.
 
@@ -106,41 +116,44 @@ Vali hääletusvaliku kõrval olev pliiatsiikoon, et seda muuta:
 - **Ikoon:** Valiku ikoon, näiteks pöial üles, pöial alla, erapooletu või blokeerin.
 - **Tähendus:** Lause, mis selgitab, mida selle valiku tegemine tähendab.
 - **Põhjenduse küsimus:** Küsimus, mis suunab hääletajaid oma valikut selgitama.
-- **Hääleosakaalu nõue** ja **Välista antud häältest:** Saadaval ettepanekutes, et määrata vastuvõtmise või tagasilükkamise lävendid või välistada antud häältest mõni valik, näiteks **Erapooletu**. Vaata [Hääleosakaalu nõuded](/en/user_manual/polls/vote_share_requirements/).
+- **Hääleosakaalu nõue** ja **Arvesta ainult kvoorumis:** Saadaval ettepanekutes, et määrata vastuvõtmise või tagasilükkamise lävendid või lasta valikul, näiteks **Erapooletu**, minna arvesse ainult kvoorumis, ilma teiste valikute protsente vähendamata. Vaata [Hääleosakaalu nõuded](/en/user_manual/polls/vote_share_requirements/).
 
 ![Hääletusvaliku muutmise dialoog, kus on näha väljad Valiku nimi, Ikoon, Tähendus ja Põhjenduse küsimus](proposal_edit_option.png)
 
-<!-- translation-section: opening-time -->
+<!-- translation-section: poll-settings -->
 
-### Kestus
+### Hääletuse seaded
 
-Vaikimisi avaneb hääletamine kohe, kui hääletuse alustad. Kui soovid selle hilisemaks ajastada, eemalda märge valikult **Hääletamine avaneb kohe** ja vali avamise kuupäev ja kellaaeg.
+Seadista 1. etapis otse hääletusvalikute all, kuidas hääli salvestatakse, loetakse ja kuvatakse.
 
-Ajastamine annab inimestele enne hääletamise avamist aega aruteluks või võimaldab sul hääletused ette valmistada ja hääletajad eelnevalt lisada. Inimesed näevad ajastatud hääletust enne selle avamist, kuid ei saa hääletada enne avamisaega. Saad valida, kas hääletajaid teavitatakse hääletamise avamisel, vaates [Halda hääletajaid](/en/user_manual/polls/manage_voters).
+![Hääletuse seaded, mis näitavad anonüümset hääletamist, kaalutud hääletamist, kvoorumit, meeldetuletusi, tulemuste nähtavust ja hääle põhjendusi](settings_advanced.png)
 
-Ajastatud hääletuse varasemaks avamiseks vali **Muuda hääletust**, märgi **Hääletamine avaneb kohe** ja salvesta.
+<!-- translation-section: anonymous-voting -->
 
-- **Lõppkuupäev ja -kellaaeg:** Vali, millal hääletamine sulgub. Jäta inimestele hääletamiseks piisavalt aega – näiteks sulge hääletus enne koosolekut või väldi nädalavahetusi, et meeldetuletused jõuaksid kohale sobival ajal. Saad hääletuse varem sulgeda või selle lõppaega pikendada, kuni see on avatud.
+#### Anonüümne hääletamine
 
-<!-- translation-section: who-can-vote -->
+Kui see on lubatud, salvestab Loomio hääled hääletajate identiteedist eraldi. Tulemused jäävad peidetuks kuni hääletamise sulgemiseni ning hääletajad ei saa lisada hääle põhjendusi, oma antud häält üle vaadata ega seda muuta.
 
-### Kes saab hääletada?
+Vaata [Anonüümne hääletamine](/en/user_manual/polls/anonymous_voting), kuidas identiteedid häältest eraldatakse, mida säilitatakse ja millised on selle kaitse piirid.
 
-Pärast hääletuse alustamist või ajastamist avaneb automaatselt **Halda hääletajaid**, kus saad väljastada hääli ja soovi korral hääletajaid teavitada. Saajate väli on eeltäidetud malli vaikimisi hääletajate sihtrühmaga – **Kõik grupis** (või otselõimes **Kõik lõimes**), **Delegaadid** või tühi valiku **Ainult valitud inimesed** korral.
+> [!WARNING]
+> Kui hääletamine on avanenud, ei saa anonüümset hääletamist enam sisse ega välja lülitada. Anonüümset hääletust ei saa pärast sulgemist uuesti avada.
 
-Enne kutsumist saad muuta, kes hääle saab, valida, kas uued grupi või lõime liikmed saavad oma grupi või lõime kutsumisel automaatselt hääle, ning hääletajaid ka hiljem lisada või eemaldada. Vaata [Halda hääletajaid](/en/user_manual/polls/manage_voters).
+<!-- translation-section: weighted-voting -->
 
-<!-- translation-section: more-settings -->
+#### Kaalutud hääletamine
 
-## Rohkem seadeid
+Luba **Kasuta kaalutud hääletamist**, et anda hääletajatele erinevad hääle kaalud. Tulemused näitavad nii tavalisi kui ka kaalutud kogusummasid (või ainult kaalutud kogusummasid, kui see on kombineeritud anonüümse hääletamisega). Vaata [Kaalutud hääletamine](/en/user_manual/polls/weighted_voting/).
 
-Ava **Rohkem seadeid**, et seadistada meeldetuletusi, anonüümset hääletamist, hääle põhjendusi, tulemuste nähtavust, [kvoorumit](/en/user_manual/polls/quorum/), [kaalutud hääletamist](/en/user_manual/polls/weighted_voting/) ja valikut **Näita valikuid juhuslikus järjekorras** (saadaval Valik-, Hindamine-, Jagamine- ja Järjestamine-hääletustel, et vähendada järjekorrast tulenevat kallutatust).
+<!-- translation-section: quorum -->
 
-![Laiendatud paneel Rohkem seadeid, kus on näha meeldetuletused, anonüümne hääletamine, hääle põhjendused, tulemuste nähtavus, kvoorum ja kaalutud hääletamine](settings_advanced.png)
+#### Kvoorum
+
+Määra hääletamisõigusega hääletajate (või hääletamisõigusega hääle kaalu) minimaalne protsent, kes peavad osalema, et tulemus kehtiks. Jäta väli tühjaks, kui sa ei vaja kvoorumit. Vaata [Kvoorum](/en/user_manual/polls/quorum/).
 
 <!-- translation-section: reminder -->
 
-### Meeldetuletus
+#### Meeldetuletus
 
 Saada 24 tundi enne hääletuse sulgemist teavitus „Sulgub peagi“, et julgustada osalemist või anda inimestele võimalus oma hääl üle vaadata.
 
@@ -153,20 +166,25 @@ Valikud:
 
 Vähemalt 24 tundi kestva anonüümse hääletuse puhul tuletab Loomio viimase 24 tunni jooksul automaatselt meelde hääletamisõigusega inimestele, kes ei ole hääletanud. Seda meeldetuletust ei saa hääletuse seadetes muuta.
 
-<!-- translation-section: anonymous-voting -->
+<!-- translation-section: hide-results -->
 
-### Anonüümne hääletamine
+#### Peida tulemused
 
-Kui see on lubatud, salvestab Loomio hääled hääletajate identiteedist eraldi. Tulemused jäävad peidetuks kuni hääletamise sulgemiseni ning hääletajad ei saa lisada hääle põhjendusi, oma antud häält üle vaadata ega seda muuta.
+Peida hääletuse tulemused, et inimesed saaksid hääletada nägemata, kuidas teised on hääletanud:
 
-Vaata [Anonüümne hääletamine](/en/user_manual/polls/anonymous_voting), kuidas identiteedid häältest eraldatakse, mida säilitatakse ja millised on selle kaitse piirid.
+- **Ära peida tulemusi:** Hääled ja põhjendused ilmuvad sedamööda, kuidas inimesed hääletavad.
+- **Kuni hääl on antud:** Inimesed näevad hääletusvalikuid ja häälte põhjendusi pärast oma hääle esitamist.
+- **Kuni hääletus sulgub:** Tulemused, vastused häältele ja mainimised häälte põhjendustes jäävad peidetuks kuni hääletuse sulgemiseni. Saad pikendada sulgemisaega, kuni hääletus on avatud, kuid pärast sulgemist ei saa seda uuesti avada.
 
-> [!WARNING]
-> Kui hääletamine on avanenud, ei saa anonüümset hääletamist enam sisse ega välja lülitada. Anonüümset hääletust ei saa pärast sulgemist uuesti avada.
+<!-- translation-section: shuffle-options -->
+
+#### Valikute segamine
+
+Vali **Näita valikuid juhuslikus järjekorras** (saadaval mitmikvaliku, punktide jagamise, hindamishääletuse, järjestamise ja valimishääletuse puhul), et vähendada järjekorrast tulenevat kallutatust.
 
 <!-- translation-section: vote-reason -->
 
-### Hääle põhjendus
+#### Hääle põhjendus
 
 Suuna hääletajaid selgitama, miks nad just nii hääletasid. Saadaolevad seaded sõltuvad mallist:
 
@@ -180,26 +198,57 @@ Tingimuslikud seaded järgivad hääletusikooni, mitte valiku nime, seega kehtiv
 
 **Piira põhjendus maksimaalselt 500 tähemärgiga:** Vaikimisi märgitud, et hoida hääle põhjendused lühikesed. Eemalda märge, et lubada pikemaid põhjendusi.
 
-<!-- translation-section: hide-results -->
+Kui üksikasjad ja seaded on valmis, vali **Edasi: Hääletajad**.
 
-### Peida tulemused
+<!-- translation-section: step-2-voters -->
 
-Peida hääletuse tulemused, et inimesed saaksid hääletada nägemata, kuidas teised on hääletanud:
+<a id="who-can-vote"></a>
 
-- **Kuni hääl on antud:** Inimesed näevad hääletusvalikuid ja häälte põhjendusi pärast oma hääle esitamist.
-- **Kuni hääletus sulgub:** Tulemused, vastused häältele ja mainimised häälte põhjendustes jäävad peidetuks kuni hääletuse sulgemiseni. Saad pikendada sulgemisaega, kuni hääletus on avatud, kuid pärast sulgemist ei saa seda uuesti avada.
+## 2. samm: Hääletajad
+
+Vali, kes saavad hääle. Väli **Otsi või kutsu hääletajaid** on eeltäidetud malli vaikimisi hääletajate sihtrühmaga – **Kõik grupis** (või **Kõik lõimes** otselõimes), **Delegaadid** või tühi valiku **Ainult valitud inimesed** korral.
+
+![Hääletuse loomise 2. samm, mis näitab sammu Hääletajad, kus on valitud All Hands Sailing Club](proposal_voters.png)
+
+Saad sihtrühmi kohandada, grupi üksikisikute eemaldamiseks laiendada või inimesi nime või e-posti aadressi järgi lisada. Kui valitud on hääletuse enda grupp või lõim, on valik **Anna hääl ka neile, kes liituvad selle grupiga hiljem** (või **selle lõimega hiljem**) vaikimisi märgitud; eemalda märge, kui soovid fikseeritud hääletajate nimekirja.
+
+Vaata jaotist [Hääletajate haldamine](/en/user_manual/polls/manage_voters), et saada üksikasjalikku teavet sihtrühmade valimise, külaliste kutsumise ja individuaalsete hääle kaalude kohandamise kohta.
+
+Kui oled valmis määrama ajastuse ja teavitused, vali **Edasi: Avamine ja sulgemine**.
+
+<!-- translation-section: step-3-open-and-close -->
+
+<a id="open-and-close"></a>
+<a id="duration"></a>
+
+## 3. samm: Avamine ja sulgemine
+
+Otsusta, millal hääletamine avaneb, millal see sulgub ja kas hääletajaid teavitatakse.
+
+![Hääletuse loomise 3. samm, mis näitab avamise ja sulgemise ajastuse ning teavituste seadeid](proposal_open_and_close.png)
+
+- **Millal hääletamine avaneb?**
+  - **Ava hääletamine kohe:** Salvestab hääletuse ja avab hääletamise kohe.
+  - **Ajasta avamisaeg:** Salvestab hääletuse ja avab hääletamise automaatselt sinu valitud kuupäeval ja kellaajal. Jäta valik **Teavita hääletajaid, kui hääletus algab** märgituks, et neid avamisel automaatselt teavitada, või eemalda märge, et avada hääletus vaikselt.
+  - **Salvesta mustandina (ava hiljem):** Salvestab hääletuse avamata kujul ilma avamisaega määramata. Kasuta seda siis, kui soovid enne hääletamise avamist üksikasjade kallal koostööd teha, hääletajaid järk-järgult kutsuda või kohandatud hääle kaale muuta.
+- **Millal hääletamine sulgub?** Eeltäidetud malli vaikimisi kestuse põhjal ja kuvatud sinu kohalikus ajavööndis. Jäta inimestele hääletamiseks piisavalt aega – näiteks määra sulgemine enne koosolekut või väldi nädalavahetusi, et meeldetuletused saabuksid sobival ajal.
+- **Saada teavitused:** Kui avad hääletamise kohe, jäta valik **Saada teavitused** märgituks, et teavitada valitud hääletajaid, ja lisa soovi korral lühike sõnum, mis selgitab, mille üle otsustatakse. Eemalda märge, et avada hääletamine ilma teavitusi saatmata.
+
+Hääletamise avamiseks peab hääletusel olema vähemalt üks hääletaja ja tulevikus olev sulgemisaeg.
 
 <!-- translation-section: editing-settings-before-voting-opens -->
 
-### Seadete muutmine enne hääletuse avamist
+### Enne hääletamise avamist
 
-Enne hääletuse avamist saab igaüks, kellel on õigus hääletust muuta, muuta selle üksikasju ja seadeid, sealhulgas anonüümset hääletamist ja tulemuste nähtavust. Kui hääletus on avatud, lukustatakse anonüümsus ja kuni sulgemiseni peidetud tulemusi ei saa varem avaldada.
+Inimesed, kes saavad lõime lugeda, näevad mustandina salvestatud või ajastatud hääletust, kuid ei saa hääletada enne hääletamise avamist. Enne hääletamise avamist saab igaüks, kellel on õigus hääletust muuta, endiselt muuta selle üksikasju, valikuid ja seadeid – sealhulgas anonüümset hääletamist ja tulemuste nähtavust – ning lõime administraatorid saavad lisada või eemaldada hääletajaid ja muuta individuaalseid hääle kaale jaotises [Hääletajate haldamine](/en/user_manual/polls/manage_voters).
+
+Kui hääletamine on avatud, lukustatakse anonüümne hääletamine, kuni sulgemiseni peidetud tulemusi ei saa varem avaldada ning anonüümsetel hääletustel lukustatakse hääletajate eemaldamine ja hääle kaalud jäädavalt.
 
 <!-- translation-section: managing-polls -->
 
-## Hääletuste haldamine
+## Hääletuse haldamine
 
-Ava kolme punktiga menüü hääletuse all paremas nurgas.
+Kasuta hääletuse kaardil olevaid toimingunuppe või ava all paremas nurgas asuv kolme punktiga menüü (**⋯**).
 
 ![Hääletuse kaart avatud kolme punktiga haldusmenüüga](proposal_edit.png)
 
@@ -207,7 +256,19 @@ Ava kolme punktiga menüü hääletuse all paremas nurgas.
 
 ### Muuda hääletust
 
-Vali **Muuda hääletust**, et muuta hääletuse sisu või seadeid.
+Vali **Muuda** (mustandina salvestatud hääletuste toiminguribalt või kolme punktiga menüüst), et muuta hääletuse pealkirja, üksikasju, valikuid või seadeid.
+
+<!-- translation-section: open-change-closing-time-close-and-reopen -->
+
+<a id="close-early"></a>
+<a id="reopen"></a>
+
+### Ava, muuda ajakava, sulge või ava uuesti
+
+- **Ava hääletamine / Avamine ja sulgemine:** Mustandina salvestatud või ajastatud hääletusel saad avada hääletamise kohe, ajastada avamisaja või muuta sulgemisaega ja avamise teavitusi.
+- **Muuda sulgemisaega:** Avatud hääletusel saad lõppkuupäeva ja -aega edasi lükata või varasemaks tuua.
+- **Sulge varem:** Lõpeta hääletamine kohe, kui kõik on hääletanud või hääletus ei pea enam avatuks jääma.
+- **Ava uuesti:** Suletud hääletusel saad määrata uue lõppkuupäeva ja -aja, et lubada uuesti hääletada. Hääletusi, mis peidavad tulemused kuni hääletamise sulgemiseni, sealhulgas anonüümseid hääletusi, ei saa uuesti avada; nende sulgemisaega saab pikendada seni, kuni need on veel avatud.
 
 <!-- translation-section: save-as-template -->
 
@@ -227,9 +288,9 @@ Grupi administraatorid saavad malle salvestada. Liikmed saavad neid samuti salve
 
 <!-- translation-section: export-poll -->
 
-### Ekspordi hääletus
+### Ekspordi tulemused
 
-Vali **Ekspordi**, et laadida hääletuse olek ja tulemused alla arvutustabeli (.csv) failina analüüsimiseks või arhiveerimiseks.
+Vali **Ekspordi tulemused (XLSX)** või **Ekspordi tulemused (CSV)**, et laadida hääletuse olek ja tulemused alla arvutustabelina analüüsimiseks või arhiveerimiseks. Suletud STV-valimisi saab ülelugemiseks eksportida ka BLT-vormingus.
 
 <!-- translation-section: print -->
 
@@ -243,7 +304,7 @@ Ava lõime kolme punktiga menüü ja vali **Prindi**, et avada arutelu ja selle 
 
 ### Kustuta
 
-Vali **Kustuta** ja kinnita, et hääletus jäädavalt eemaldada. Kustutatud hääletusi ei saa taastada. Lõime jääb märge **Üksus eemaldatud**.
+Vali **Kustuta hääletus** ja kinnita, et hääletus jäädavalt eemaldada. Kustutatud hääletusi ei saa taastada. Lõime jääb märge **Üksus eemaldatud**.
 
 <!-- translation-section: save-bookmark -->
 

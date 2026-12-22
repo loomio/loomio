@@ -106,7 +106,7 @@ module Views::Chatbot::Markdown::Concerns
       end
     end
 
-    if poll.wip?
+    if poll.draft?
       md "#{t(:"poll_common_action_panel.draft_mode", poll_type: t("poll_types.#{poll.poll_type}"))}\n"
     end
   end
@@ -117,18 +117,18 @@ module Views::Chatbot::Markdown::Concerns
     md "**#{t('poll_common_action_panel.for_this_poll_type_to_be_valid', poll_type: t("poll_types.#{poll.poll_type}"))}**\n"
 
     if poll.quorum_pct
-      met = poll.quorum_reached?
-      md "- #{met ? '✓' : '✗'} #{t(poll.quorum_requirement_key, pct: poll.quorum_pct)}\n"
+      text = t(poll.quorum_requirement_key, pct: poll.quorum_pct)
+      md "- #{poll.participation_visible? ? "#{poll.quorum_reached? ? '✓' : '✗'} " : ''}#{text}\n"
     end
 
     poll.results.select { |r| r['test_operator'] }.each do |option|
-      met = option['test_result']
-      md "- #{met ? '✓' : '✗'} #{poll.format_vote_share_requirement(option)}\n"
+      text = poll.format_vote_share_requirement(option)
+      md "- #{poll.results_available? ? "#{option['test_result'] ? '✓' : '✗'} " : ''}#{text}\n"
     end
   end
 
   def render_results(poll)
-    return if poll.scheduled?
+    return unless poll.opened? || poll.closed?
 
     if (poll.vote_count_cast > 0) || poll.closed_at
       if poll.results_visible?
@@ -315,6 +315,8 @@ module Views::Chatbot::Markdown::Concerns
   end
 
   def render_uncast(poll)
+    return unless poll.participation_visible?
+
     nom = poll.vote_count_cast
     dnom = poll.vote_count_eligible
     pct = poll.participation_pct

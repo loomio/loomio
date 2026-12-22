@@ -1,39 +1,39 @@
 ---
 title: Propostas e enquetes
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 0e19c4496e3b162d
   find-the-right-help: 7b9561a97afbe650
   proposals: d5aa93cc7c794ec1
-  polls: 532ae5aefbe19c11
+  polls: 1859dad09e21bd04
   start-a-proposal-or-poll: 6249174107e14824
   choose-whether-to-use-a-discussion: 82b1898585e5d6ad
   in-a-discussion: 6c71f1e7047c8d12
   without-a-discussion: ac49e159e3e97c3a
   what-happens-next: 5d6dcfbe18796f63
-  1-create-it: 02b90f37de129c8a
-  2-voting-opens: 15b9e03d148b40ea
-  3-people-vote: 9d490cad3173178d
-  4-it-closes: 8f1fce022831db6e
+  1-create-it: 85fec150271de7a9
+  2-voting-opens: 9f87c374d13ae79e
+  3-people-vote: 9432f74e9b13011f
+  4-it-closes: 4712a125d7bdeb60
   5-share-an-outcome: 96c5e84b1f82a8d8
 title_source: d45b4ba3cb7a27cb
 title_generated: 841343fc302f1038
@@ -77,14 +77,15 @@ Consulte [Propostas](../proposals/) para compará-las.
 
 ## Enquetes
 
-Use uma enquete quando os participantes precisarem selecionar, pontuar, distribuir, classificar, informar sua disponibilidade ou votar em uma eleição:
+Use uma enquete quando os participantes precisarem selecionar opções, informar disponibilidade, confirmar presença em um evento, distribuir pontos, avaliar opções, classificar preferências ou votar em uma eleição:
 
-- [Escolher](../choose/) identifica opções populares;
-- [Pontuar](../score/) avalia cada opção em uma escala;
-- [Distribuir](../allocate/) distribui uma quantidade limitada de pontos;
-- [Classificar](../rank/) identifica uma ordem geral de preferência;
-- [Enquete de horário](../meeting_polls/) identifica quando as pessoas estão disponíveis; e
-- [Eleição STV](../stv/) elege vários candidatos de forma proporcional.
+- [Múltipla escolha](../choose/) identifica opções populares;
+- [Enquete de horário](../meeting_polls/) identifica quando as pessoas estão disponíveis;
+- [Confirmação de presença em evento](../events/) agenda um evento e confirma quem vai comparecer;
+- [Enquete de distribuição](../allocate/) distribui uma quantidade limitada de pontos;
+- [Enquete de avaliação](../score/) avalia cada opção em uma escala;
+- [Enquete de classificação](../rank/) identifica uma ordem geral de preferência; e
+- [Eleição](../stv/) elege um ou mais vencedores usando o Voto Único Transferível (STV).
 
 Consulte [Enquetes](../proposal_types/) para compará-las.
 
@@ -126,31 +127,33 @@ Uma proposta ou enquete passa por estas etapas.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Crie a proposta ou enquete
+### 1. Configure a enquete
 
-Dê um título e forneça detalhes, verifique as opções e configurações e defina um horário de encerramento. Depois, escolha quando a votação começa:
+Criar uma enquete envolve três etapas:
 
-- **A votação começa imediatamente.** abre a votação assim que você a inicia.
-- Uma **Data de abertura** agenda o início da votação. As pessoas podem ver a proposta ou enquete antes dessa data, mas não podem votar até a votação começar.
-- Se você não escolher nenhuma dessas opções, a proposta ou enquete será salva como rascunho.
+1. **Detalhes:** Insira um título e os detalhes, revise as opções de votação e defina configurações como votação anônima, votação ponderada, quórum, lembretes, visibilidade dos resultados e motivos do voto.
+2. **Eleitores:** Revise ou ajuste quem poderá votar.
+3. **Abertura e encerramento:** Escolha **Abrir votação agora** (enviando notificações com uma mensagem, se desejar), **Agendar horário de abertura** ou **Salvar como rascunho (abrir depois)** e confirme o horário de encerramento.
+
+Nada é salvo nem enviado até você concluir a etapa 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. A votação começa
+### 2. Antes da abertura da votação (rascunho ou agendada)
 
-Quando a votação começa, o Loomio notifica as pessoas que você convidou. Consulte [Gerencie os eleitores](../manage_voters/).
+Se você salvar uma enquete como rascunho ou agendá-la para depois, as pessoas que podem ler a conversa conseguem vê-la, mas ainda não podem votar. Antes de a votação abrir, você pode colaborar nos detalhes, alterar configurações como a votação anônima e adicionar ou remover eleitores ou ajustar os pesos dos votos em [Gerenciar eleitores](../manage_voters/). Selecione **Abrir votação** ou **Abertura e encerramento** quando estiver pronto para começar.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. As pessoas votam
 
-Enquanto a votação estiver aberta, as pessoas podem votar, adicionar um motivo para seu voto e alterá-lo. Os resultados são atualizados conforme as pessoas votam, a menos que fiquem ocultos até o encerramento. Por padrão, as pessoas que ainda não votaram recebem um lembrete 24 horas antes do encerramento.
+Enquanto a votação estiver aberta, as pessoas podem votar, adicionar um motivo para o voto e alterar o voto (a menos que a enquete seja anônima). Os resultados são atualizados conforme as pessoas votam, a menos que fiquem ocultos até o encerramento. Por padrão, as pessoas que não votaram recebem um lembrete 24 horas antes do encerramento. Os admins da conversa ainda podem convidar mais eleitores ou ajustar o horário de encerramento enquanto a votação estiver aberta.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Encerramento
 
-A enquete é encerrada automaticamente no horário de encerramento. Um admin da conversa também pode encerrá-la antes desse horário. Após o encerramento, um admin da conversa pode reabri-la com um novo horário de encerramento. Enquetes que ocultam os resultados até o encerramento da votação, incluindo enquetes anônimas, não podem ser reabertas. Você pode prorrogar o horário de encerramento dessas enquetes enquanto elas ainda estiverem abertas.
+A enquete é encerrada automaticamente no horário de encerramento, ou um admin da conversa pode selecionar **Fechar cedo**. Após o encerramento, um admin da conversa pode selecionar **Reabrir** com um novo horário de encerramento. Enquetes que ocultam os resultados até o encerramento da votação, incluindo enquetes anônimas, não podem ser reabertas; você pode prorrogar o horário de encerramento enquanto elas ainda estiverem abertas.
 
 <!-- translation-section: 5-share-an-outcome -->
 

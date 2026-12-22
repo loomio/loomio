@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   create-a-poll-template: 0fafc6275b6c9153
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   edit-a-default-template: 1b5ee9581264bcc9
   configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  response-options: 23c2535aeeb6fe69
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
-  introduction: 7cc72273a2f8e88e
+  introduction: f68df3f2ece763f3
   create-a-poll-template: d7cab9f29c216896
   save-a-poll-as-a-template: 4e2ccfac9d808db4
   start-a-new-template: cdc2a8cbb6ec0359
   edit-a-default-template: 548fdae36192982b
   configure-the-template: 8302bf6f8f7f323e
   template-title-subtitle-and-help: 0b02bd05399d645a
-  voting-method: 7dd763ea1aabdd2b
+  voting-method: 3d73cfc08c01969f
   example-title-details-and-tags: cc87fc30c062ea0a
-  response-options: e64b1a97a0678f28
-  duration-and-settings: 0f5fe0b0176c0f90
+  response-options: 4172a824abf5fb6e
+  duration-and-settings: c203b22f513e91a2
   manage-the-template-list: 403004b23e0d26c1
   who-can-manage-templates: ca01eb99e9e8fdd7
 title: Avstemningsmaler
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: 9301c7ee5d6e0de8
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -45,7 +45,7 @@ Avstemningsmaler er gjenbrukbare utgangspunkter som vises når noen velger **Sta
 
 Bruk denne siden til å angi hvilke maler som er tilgjengelige for en gruppe, eller til å lage en mal for din egen prosess. Se [Forslag](../proposals/) eller [Avstemninger](../proposal_types/) for å velge en mal for en bestemt avstemning. Se [Ta beslutninger](/guides/making-decisions/) for å lede en fullstendig beslutningsprosess.
 
-Når du starter en avstemning, velger du fanen **Forslag** eller **Avstemning** og en mal som er tilgjengelig for gruppen.
+Når du starter en avstemning, velger du en mal fra delen **Forslag** eller **Avstemninger**.
 
 Malen fyller inn en innledning, eksempelinnhold, alternativer og innstillinger. Gå gjennom og rediger disse for beslutningen du skal ta, før du starter avstemningen. Malen endres ikke når du redigerer en ny avstemning.
 
@@ -98,12 +98,13 @@ Bruk tittelen og undertittelen til å forklare når malen skal velges. Legg veil
 Velg hva deltakerne skal uttrykke, og hvordan resultatet skal beregnes:
 
 - **Forslag**: ta stilling til en påstand med forhåndsdefinerte standpunkter;
-- **Valg**: velg ett eller flere alternativer;
-- **Poeng**: vurder hvert alternativ på en skala;
-- **Fordeling**: fordel et begrenset antall poeng;
-- **Rangering**: ranger alternativene etter preferanse;
-- **Tidsavstemning**: angi når du er tilgjengelig; og
-- **STV**: ranger kandidater i et forholdstallsvalg med flere vinnere.
+- **Flervalg**: velg ett eller flere alternativer;
+- **Tidsavstemning**: angi når du er tilgjengelig;
+- **Påmelding til arrangement**: planlegg et arrangement og bekreft hvem som kommer;
+- **Prikkavstemning**: fordel et begrenset antall poeng;
+- **Poengavstemning**: vurder hvert alternativ på en skala;
+- **Rangering**: ranger alternativene etter preferanse; og
+- **Valg**: ranger kandidater i et valg med én overførbar stemme (STV).
 
 Når du endrer avstemningsmetoden, endres feltene og resultatberegningen som er tilgjengelige i malen.
 
@@ -117,7 +118,7 @@ Bruk veiledende tekst i eksempeltittelen og detaljene når hver avstemning treng
 
 ### Svaralternativer
 
-Metoder som Forslag og Valg lar deg konfigurere svaralternativer. Velg blyantikonet ved siden av et alternativ for å redigere:
+Metoder som Forslag og Flervalg lar deg konfigurere svaralternativer. Velg blyantikonet ved siden av et alternativ for å redigere:
 
 - **Alternativets navn**: den korte svarbetegnelsen;
 - **Ikon**: alternativets visuelle markør;
@@ -132,7 +133,7 @@ Definer alternativene slik at deltakerne kan skille dem fra hverandre uten å gj
 
 Angi en standardvarighet som passer for de fleste bruksområdene til malen. Forfatteren kan endre avslutningstidspunktet for den enkelte avstemningen.
 
-Bruk **Hvem kan stemme?** for å velge hvem som er forhåndsvalgt i [Administrer velgere](../manage_voters/) når noen starter en avstemning fra denne malen: **Alle i gruppen**, **Delegater** eller **Bare utvalgte personer**.
+Bruk **Hvem kan stemme?** for å velge hvem som er forhåndsvalgt i steg 2 (**Velgere**) når noen starter en avstemning fra denne malen: **Alle i gruppen**, **Delegater** eller **Bare utvalgte personer**. Se [Administrer velgere](../manage_voters/).
 
 Andre standardinnstillinger styrer synligheten til resultatet, anonym avstemning, [vektet avstemning](../weighted_voting/), krav om begrunnelse for stemmen, påminnelser, [kvorum](../quorum/), [krav til stemmeandel](../vote_share_requirements/) og hvordan den enkelte metoden fungerer. Se [Innstillinger for forslag og avstemninger](../settings/) for detaljer.
 

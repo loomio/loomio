@@ -1,57 +1,63 @@
 ---
 sections:
-  introduction: 4dfc411e9ec40783
-  setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: a5eba2fc53c4cfff
-  add-content: 6811509f271e7050
-  voting-options: b47ac1f6083b1a21
-  edit-voting-options: 62c5302c9244cb78
-  opening-time: fb9825029ffac66d
-  who-can-vote: ed1f0dd8bef42c67
-  more-settings: '09680b2824446948'
-  reminder: 673e6181f026afe0
-  anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 7a344a90df78511e
-  hide-results: a59502626d4b75c6
-  editing-settings-before-voting-opens: a3e52c6542c3eb4c
-  managing-polls: 44d457c956ea2ae5
-  edit-poll: d544d21f39ce060f
+  introduction: 9115902e6fca447b
+  add-content: e3c7c62bb0425b9d
+  voting-options: 21a5a182cf6ae979
+  edit-voting-options: a72bf7042ff1898c
+  reminder: be3d4e7f9c1e3e29
+  anonymous-voting: e95c834d072182a3
+  vote-reason: b5e9bad6c0539705
+  hide-results: 70edb487a1a04223
+  editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
+  managing-polls: ba0aa9f0f1421ef5
+  edit-poll: c3ad4afdb94744ec
   save-as-template: 2ddaebfb13ea40e4
   notification-history: d74b1b46e1d493c9
-  export-poll: d94d6cba846d9b25
+  export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
-  delete: 6c23f5be74bf5b7f
+  delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
+  step-1-details: a787b535329cc1a7
+  poll-settings: 232775bd14deff83
+  weighted-voting: e58747a73ac730f0
+  quorum: 4a03e782f0049b22
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
+  open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 9f2decf1c2a717cb
-  setting-up-a-proposal-or-poll: 0dd791ed5557dab3
-  proposal-and-poll-templates: 58773937ee025e43
-  add-content: e53e97bb51a71e61
+  introduction: cf6740720c7b70e1
+  add-content: f8337485786e96b9
   voting-options: 7b5c09fa1ab23f2a
-  edit-voting-options: e9ff14303f56efa3
-  opening-time: e517791f7875fbbf
-  who-can-vote: ff77fd056d1fdbbb
-  more-settings: 7f681f2b4b02878d
-  reminder: 8ccd1dca93f4f64e
-  anonymous-voting: fda8c02620c0188e
-  vote-reason: 3e0a537d116a2e0c
-  hide-results: cbe1b89a2a5453ad
-  editing-settings-before-voting-opens: dca77667dad8f121
-  managing-polls: ae56173d2a9835c9
-  edit-poll: e1e15de2ceb37337
+  edit-voting-options: a8b39b0aae034b6d
+  reminder: f0c2f0bf22758723
+  anonymous-voting: 781d005b02ef4f6b
+  vote-reason: e056b00d5bd2a5fa
+  hide-results: c6dcbc7aefcb35cd
+  editing-settings-before-voting-opens: aa36e520a0b46236
+  managing-polls: 8a6e66f7aaba1c6d
+  edit-poll: b1d5cf38f56de579
   save-as-template: b896afe6266623f6
   notification-history: 2736827a1ea7c0e2
-  export-poll: 6b2a17f10a5efc8f
+  export-poll: 7b4b40d7ceec97ed
   print: d35bccfa0f4cb400
-  delete: f9b4a47e93fd0ab0
+  delete: d638085fccb2dd1c
   save-bookmark: aefbe1b8b5a1b8a3
+  step-1-details: c1ac66acb0ab904a
+  poll-settings: 4596655424a86c17
+  weighted-voting: b9a9a82b1bbcbdc7
+  quorum: 845c5c6629e422a9
+  shuffle-options: 8cbc71d91ddc29d1
+  step-2-voters: 262f0365d6a331e0
+  step-3-open-and-close: 271ad6f57353295e
+  open-change-closing-time-close-and-reopen: 6d4c0b738db51b13
 title: Nustatymai
 title_source: 74a883a037bc227f
 title_generated: e3cb9a92bc7a8184
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -59,19 +65,23 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 # Pasiūlymo ir apklausos nustatymai
 
-Sukonfigūruok, kaip veikia pasiūlymas ar apklausa, kas gali balsuoti ir kaip rodomi rezultatai. Dauguma nustatymų pasiekiami kuriant arba redaguojant apklausą.
+Pasiūlymo ar apklausos kūrimas susideda iš trijų žingsnių:
 
-<!-- translation-section: setting-up-a-proposal-or-poll -->
+1. **Išsami informacija** — pavadinimas, išsami informacija, balsavimo parinktys ir apklausos nustatymai.
+2. **Balsuotojai** — kas gali balsuoti.
+3. **Atidarymas ir uždarymas** — kada balsavimas prasideda ir užsidaro, ir ar pranešti balsuotojams.
 
-## Pasiūlymo arba apklausos nustatymas
+Niekas neišsaugoma ir neišsiunčiama, kol neužbaigi 3 žingsnio, todėl kol nustatai balsavimą, gali laisvai judėti pirmyn ir atgal.
 
-<!-- translation-section: proposal-and-poll-templates -->
+Išsaugojus apklausą, gijos administratoriai apklausos kortelėje gali vėl atidaryti jos išsamią informaciją, valdyti balsuotojus arba koreguoti atidarymo ir uždarymo grafiką.
 
-### Pasiūlymų ir apklausų šablonai
+<!-- translation-section: step-1-details -->
 
-Pasirink pasiūlymo arba apklausos šabloną, kurį nori naudoti.
+## 1 žingsnis: Išsami informacija
 
-![Pasiūlymo forma nuo pavadinimo ir išsamios informacijos iki balsavimo parinkčių, trukmės ir sutraukto skydelio „Daugiau nustatymų“](proposal_new.png)
+Pirmiausia pasirink pasiūlymo ar apklausos šabloną, tada peržiūrėk jo pavadinimą, išsamią informaciją, balsavimo parinktis ir apklausos nustatymus.
+
+![Pasiūlymo forma – nuo pavadinimo ir išsamios informacijos iki balsavimo parinkčių ir nustatymų](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -79,7 +89,7 @@ Pasirink pasiūlymo arba apklausos šabloną, kurį nori naudoti.
 
 ### Pavadinimas ir išsami informacija
 
-- **Grupė:** Patikrink, ar pasiūlymui arba apklausai pasirinkta tinkama grupė.
+- **Grupė:** Kuriant atskirą apklausą patikrink, ar pasirinkta tinkama grupė.
 - **Pavadinimas:** Suteik pasiūlymui arba apklausai trumpą, aiškų pavadinimą.
 - **Išsami informacija:** Paaiškink, ką prašai žmonių nuspręsti ir kas nutiks, jei pasiūlymas bus priimtas.
 
@@ -106,41 +116,44 @@ Pasirink pieštuko piktogramą šalia balsavimo parinkties, kad ją redaguotum:
 - **Piktograma:** Parinkties piktograma, pavyzdžiui, nykštys aukštyn, nykštys žemyn, susilaikymas arba blokavimas.
 - **Reikšmė:** Sakinys, paaiškinantis, ką reiškia pasirinkti šią parinktį.
 - **Priežasties raginimas:** Klausimas, raginantis balsuotojus paaiškinti savo pasirinkimą.
-- **Balsų dalies reikalavimas** ir **Neįtraukti į atiduotus balsus:** Prieinama pasiūlymuose, kad galėtum nustatyti priėmimo / atmetimo ribas arba neįtraukti tokios parinkties kaip **Susilaikau** į atiduotus balsus. Žr. [Balsų dalies reikalavimai](/en/user_manual/polls/vote_share_requirements/).
+- **Balsų dalies reikalavimas** ir **Skaičiuoti tik į kvorumą:** Prieinama pasiūlymuose, kad galėtum nustatyti priėmimo / atmetimo ribas arba kad tokia parinktis kaip **Susilaikau** būtų skaičiuojama į kvorumą nesumažinant kitų parinkčių procentų. Žr. [Balsų dalies reikalavimai](/en/user_manual/polls/vote_share_requirements/).
 
 ![Dialogo langas „Redaguoti balsavimo parinktį“, kuriame rodomi Parinkties pavadinimas, Piktograma, Reikšmė ir Priežasties raginimas](proposal_edit_option.png)
 
-<!-- translation-section: opening-time -->
+<!-- translation-section: poll-settings -->
 
-### Trukmė
+### Apklausos nustatymai
 
-Pagal numatytuosius nustatymus balsavimas prasideda iškart pradėjus apklausą. Kad suplanuotum jį vėlesniam laikui, nuimk žymėjimą nuo **Balsavimas prasideda iškart** ir pasirink pradžios datą bei laiką.
+1 žingsnyje, iškart po balsavimo parinktimis, sukonfigūruok, kaip balsai įrašomi, skaičiuojami ir rodomi.
 
-Planavimas leidžia suteikti žmonėms laiko padiskutuoti prieš prasidedant balsavimui arba iš anksto paruošti apklausas ir pridėti balsuotojus. Žmonės gali matyti suplanuotą apklausą dar prieš jai prasidedant, bet balsuoti gali tik atėjus pradžios laikui. Gali pasirinkti, ar balsuotojams pranešti prasidėjus balsavimui, skiltyje [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
+![Apklausos nustatymai, kuriuose rodomas anoniminis balsavimas, svertinis balsavimas, kvorumas, priminimai, rezultatų matomumas ir balso priežastys](settings_advanced.png)
 
-Kad suplanuotą apklausą atidarytum anksčiau, pasirink **Redaguoti apklausą**, pažymėk **Balsavimas prasideda iškart** ir išsaugok.
+<!-- translation-section: anonymous-voting -->
 
-- **Pabaigos data ir laikas:** Pasirink, kada balsavimas uždaromas. Palik pakankamai laiko žmonėms balsuoti – pavyzdžiui, uždaryk prieš susitikimą arba venk savaitgalių, kad priminimai atkeliautų tinkamu metu. Kol apklausa atidaryta, gali ją uždaryti anksčiau arba pratęsti jos pabaigos laiką.
+#### Anoniminis balsavimas
 
-<!-- translation-section: who-can-vote -->
+Kai įjungta, Loomio saugo balsus atskirai nuo balsuotojų tapatybių. Rezultatai lieka paslėpti, kol balsavimas uždaromas, o balsuotojai negali pridėti balso priežasčių, peržiūrėti savo pateikto balso ar jo pakeisti.
 
-### Kas gali balsuoti?
+Žr. [Anoniminis balsavimas](/en/user_manual/polls/anonymous_voting), kur paaiškinta, kaip tapatybės atskiriamos nuo balsų, kas išsaugoma ir kokios yra šios apsaugos ribos.
 
-Pradėjus arba suplanavus apklausą, automatiškai atsidaro **Tvarkyti balsuotojus**, kad galėtum išduoti balsus ir pasirinktinai pranešti balsuotojams. Gavėjų laukas iš anksto užpildomas numatytąja šablono balsuotojų auditorija – **Visi grupėje** (arba **Visi gijoje** tiesioginėje gijoje), **Delegatai** arba paliekamas tuščias parinkčiai **Tik pasirinkti žmonės**.
+> [!WARNING]
+> Prasidėjus balsavimui, anoniminio balsavimo įjungti ar išjungti nebegalima. Uždarytos anoniminės apklausos vėl atidaryti negalima.
 
-Prieš kviečiant gali pakoreguoti, kas gauna balsą, pasirinkti, ar nauji grupės ar gijos nariai automatiškai gauna balsą kviečiant savo grupę ar giją, ir vėliau pridėti arba pašalinti balsuotojų. Žr. [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
+<!-- translation-section: weighted-voting -->
 
-<!-- translation-section: more-settings -->
+#### Svertinis balsavimas
 
-## Daugiau nustatymų
+Įjunk **Naudoti svertinį balsavimą**, kad balsuotojams priskirtum skirtingus balso svorius. Rezultatuose rodomos tiek paprastos, tiek svertinės sumos (arba tik svertinės sumos, kai tai derinama su anoniminiu balsavimu). Žr. [Svertinis balsavimas](/en/user_manual/polls/weighted_voting/).
 
-Atidaryk **Daugiau nustatymų**, kad sukonfigūruotum priminimus, anoniminį balsavimą, balso priežastis, rezultatų matomumą, [kvorumą](/en/user_manual/polls/quorum/), [svertinį balsavimą](/en/user_manual/polls/weighted_voting/) ir **Rodyti parinktis atsitiktine tvarka** (pasiekiama Pasirinkimo, Įvertinimo, Paskirstymo ir Reitingavimo apklausose, siekiant sumažinti eiliškumo šališkumą).
+<!-- translation-section: quorum -->
 
-![Išskleistas skydelis „Daugiau nustatymų“, kuriame rodomi priminimai, anoniminis balsavimas, balso priežastys, rezultatų matomumas, kvorumas ir svertinis balsavimas](settings_advanced.png)
+#### Kvorumas
+
+Nustatyk mažiausią teisę balsuoti turinčių balsuotojų (arba galimo balso svorio) procentą, kuris turi dalyvauti, kad rezultatas galiotų. Palik lauką tuščią, jei kvorumo nereikia. Žr. [Kvorumas](/en/user_manual/polls/quorum/).
 
 <!-- translation-section: reminder -->
 
-### Priminimas
+#### Priminimas
 
 Išsiųsk pranešimą „Netrukus baigiasi“ likus 24 valandoms iki apklausos pabaigos, kad paskatintum dalyvauti arba suteiktum žmonėms progą peržiūrėti savo balsą.
 
@@ -153,20 +166,25 @@ Parinktys:
 
 Jei anoniminė apklausa trunka bent 24 valandas, Loomio per paskutines 24 valandas automatiškai primena teisę balsuoti turintiems žmonėms, kurie dar nebalsavo. Šio priminimo apklausos nustatymuose pakeisti negalima.
 
-<!-- translation-section: anonymous-voting -->
+<!-- translation-section: hide-results -->
 
-### Anoniminis balsavimas
+#### Slėpti rezultatus
 
-Kai įjungta, Loomio saugo balsus atskirai nuo balsuotojų tapatybių. Rezultatai lieka paslėpti, kol balsavimas uždaromas, o balsuotojai negali pridėti balso priežasčių, peržiūrėti savo pateikto balso ar jo pakeisti.
+Paslėpk apklausos rezultatus, kad žmonės galėtų balsuoti nematydami, kaip balsavo kiti:
 
-Žr. [Anoniminis balsavimas](/en/user_manual/polls/anonymous_voting), kur paaiškinta, kaip tapatybės atskiriamos nuo balsų, kas išsaugoma ir kokios yra šios apsaugos ribos.
+- **Neslėpti rezultatų:** Balsai ir priežastys rodomi žmonėms balsuojant.
+- **Kol atiduodamas balsas:** Žmonės gali matyti balsavimo pasirinkimus ir balsavimo priežastis pateikę savo balsą.
+- **Kol baigsis balsavimas:** Rezultatai, atsakymai į balsus ir paminėjimai balsavimo priežastyse lieka paslėpti, kol apklausa uždaroma. Kol apklausa atidaryta, gali pratęsti jos uždarymo laiką, tačiau uždarius jos nebegalėsi vėl atidaryti.
 
-> [!WARNING]
-> Prasidėjus balsavimui, anoniminio balsavimo įjungti ar išjungti nebegalima. Uždarytos anoniminės apklausos vėl atidaryti negalima.
+<!-- translation-section: shuffle-options -->
+
+#### Maišyti parinktis
+
+Pasirink **Rodyti parinktis atsitiktine tvarka** (pasiekiama Kelių pasirinkimų, Taškų skirstymo, Įvertinimo, Reitingavimo ir Rinkimų apklausose), kad sumažintum eiliškumo šališkumą.
 
 <!-- translation-section: vote-reason -->
 
-### Balso priežastis
+#### Balso priežastis
 
 Paragink balsuotojus paaiškinti, kodėl jie balsavo būtent taip. Galimi nustatymai priklauso nuo šablono:
 
@@ -180,26 +198,57 @@ Sąlyginiai nustatymai susieti su balsavimo piktograma, o ne su parinkties pavad
 
 **Apriboti priežastį iki daugiausia 500 simbolių:** Pažymėta pagal numatytuosius nustatymus, kad balso priežastys būtų glaustos. Nuimk šį žymėjimą, kad leistum ilgesnes priežastis.
 
-<!-- translation-section: hide-results -->
+Kai išsami informacija ir nustatymai bus paruošti, pasirink **Toliau: Balsuotojai**.
 
-### Slėpti rezultatus
+<!-- translation-section: step-2-voters -->
 
-Paslėpk apklausos rezultatus, kad žmonės galėtų balsuoti nematydami, kaip balsavo kiti:
+<a id="who-can-vote"></a>
 
-- **Kol atiduodamas balsas:** žmonės gali matyti balsavimo pasirinkimus ir balsavimo priežastis pateikę savo balsą.
-- **Kol baigsis balsavimas:** rezultatai, atsakymai į balsus ir paminėjimai balsavimo priežastyse lieka paslėpti, kol apklausa uždaroma. Kol apklausa atidaryta, gali pratęsti jos uždarymo laiką, tačiau uždarius jos nebegalėsi vėl atidaryti.
+## 2 žingsnis: Balsuotojai
+
+Pasirink, kas gaus balsą. Laukas **Rasti arba pakviesti balsuotojus** iš anksto užpildytas numatytąja šablono balsuotojų auditorija – **Visi grupėje** (arba **Visi gijoje** tiesioginėje gijoje), **Delegatai** arba paliktas tuščias parinkčiai **Tik pasirinkti žmonės**.
+
+![2 apklausos kūrimo žingsnis, rodantis Balsuotojų žingsnį su pasirinkta grupe „All Hands Sailing Club“](proposal_voters.png)
+
+Gali koreguoti auditorijas, išskleisti grupę, kad pašalintum atskirus žmones, arba pridėti žmonių pagal vardą ar el. pašto adresą. Kai pasirinkta pačios apklausos grupė arba gija, pagal numatytuosius nustatymus pažymėta **Suteikti balsus ir vėliau prie šios grupės prisijungusiems žmonėms** (arba **prie šios gijos**); nuimk žymėjimą, jei nori fiksuoto balsuotojų sąrašo.
+
+Daugiau informacijos apie auditorijų pasirinkimą, svečių kvietimą ir individualių balso svorių koregavimą rasi puslapyje [Balsuotojų valdymas](/en/user_manual/polls/manage_voters).
+
+Pasirink **Toliau: Atidarymas ir uždarymas**, kai norėsi nustatyti laiką ir pranešimus.
+
+<!-- translation-section: step-3-open-and-close -->
+
+<a id="open-and-close"></a>
+<a id="duration"></a>
+
+## 3 žingsnis: Atidarymas ir uždarymas
+
+Nuspręsk, kada prasidės balsavimas, kada jis užsidarys ir ar pranešti balsuotojams.
+
+![3 apklausos kūrimo žingsnis, rodantis Atidarymo ir uždarymo laiko bei pranešimų nustatymus](proposal_open_and_close.png)
+
+- **Kada prasideda balsavimas?**
+  - **Atidaryti balsavimą dabar:** išsaugo apklausą ir iškart pradeda balsavimą.
+  - **Suplanuoti atidarymo laiką:** išsaugo apklausą ir automatiškai pradeda balsavimą tavo pasirinktą datą ir laiką. Palik pažymėtą **Pranešti balsuotojams, kai prasidės balsavimas**, kad jiems būtų automatiškai pranešta prasidėjus balsavimui, arba nuimk žymėjimą, kad atidarytum be pranešimo.
+  - **Išsaugoti kaip juodraštį (atidaryti vėliau):** išsaugo apklausą neatidarytą, nenustačius atidarymo laiko. Naudok tai, kai nori kartu parengti informaciją, palaipsniui pakviesti balsuotojus arba pakoreguoti pasirinktinius balso svorius prieš prasidedant balsavimui.
+- **Kada uždaromas balsavimas?** Iš anksto užpildyta pagal numatytąją šablono trukmę ir rodoma tavo vietine laiko juosta. Skirk pakankamai laiko balsavimui – pavyzdžiui, uždaryk prieš susitikimą arba venk savaitgalių, kad priminimai atkeliautų patogiu metu.
+- **Siųsti pranešimus:** kai pradedi balsavimą dabar, palik pažymėtą **Siųsti pranešimus**, kad praneštum pasirinktiems balsuotojams, ir, jei nori, pridėk trumpą žinutę, paaiškinančią, dėl ko sprendžiama. Nuimk žymėjimą, kad pradėtum balsavimą nesiunčiant pranešimų.
+
+Kad balsavimas galėtų prasidėti, apklausoje turi būti bent vienas balsuotojas ir ateityje nustatytas uždarymo laikas.
 
 <!-- translation-section: editing-settings-before-voting-opens -->
 
-### Nustatymų redagavimas prieš prasidedant balsavimui
+### Prieš prasidedant balsavimui
 
-Prieš prasidedant balsavimui bet kas, turintis leidimą redaguoti apklausą, gali keisti jos informaciją ir nustatymus, įskaitant anoniminį balsavimą ir rezultatų matomumą. Prasidėjus balsavimui anonimiškumas užrakinamas, o iki uždarymo paslėptų rezultatų negalima atskleisti anksčiau.
+Žmonės, galintys skaityti giją, mato juodraštinę arba suplanuotą apklausą, tačiau negali balsuoti, kol balsavimas neprasidėjo. Prieš prasidedant balsavimui kiekvienas, turintis leidimą redaguoti apklausą, vis dar gali keisti jos informaciją, parinktis ir nustatymus – įskaitant anoniminį balsavimą ir rezultatų matomumą – o gijos administratoriai gali pridėti arba pašalinti balsuotojus ir redaguoti individualius balso svorius puslapyje [Balsuotojų valdymas](/en/user_manual/polls/manage_voters).
+
+Prasidėjus balsavimui anoniminis balsavimas užrakinamas, iki uždarymo paslėptų rezultatų negalima atskleisti anksčiau, o anoniminėse apklausose balsuotojų šalinimas ir balso svoriai užrakinami visam laikui.
 
 <!-- translation-section: managing-polls -->
 
-## Apklausų valdymas
+## Apklausos valdymas
 
-Atidaryk trijų taškų meniu apklausos apačioje dešinėje.
+Naudok veiksmų mygtukus apklausos kortelėje arba atidaryk trijų taškų meniu (**⋯**) apačioje dešinėje.
 
 ![Apklausos kortelė su atidarytu trijų taškų valdymo meniu](proposal_edit.png)
 
@@ -207,7 +256,19 @@ Atidaryk trijų taškų meniu apklausos apačioje dešinėje.
 
 ### Redaguoti apklausą
 
-Pasirink **Redaguoti apklausą**, kad pakeistum apklausos turinį arba nustatymus.
+Pasirink **Redaguoti** (veiksmų juostoje juodraštinėse apklausose arba trijų taškų meniu), kad pakeistum apklausos pavadinimą, informaciją, parinktis arba nustatymus.
+
+<!-- translation-section: open-change-closing-time-close-and-reopen -->
+
+<a id="close-early"></a>
+<a id="reopen"></a>
+
+### Atidaryti, perkelti laiką, uždaryti arba vėl atidaryti
+
+- **Atidaryti balsavimą / Atidarymas ir uždarymas:** juodraštinėje arba suplanuotoje apklausoje iškart pradėk balsavimą, suplanuok atidarymo laiką arba pakoreguok uždarymo laiką ir atidarymo pranešimus.
+- **Keisti uždarymo laiką:** atidarytoje apklausoje pratęsk arba paankstink pabaigos datą ir laiką.
+- **Uždaryti anksčiau:** iškart užbaik balsavimą, kai visi jau balsavo arba apklausai nebereikia likti atidarytai.
+- **Vėl atidaryti:** uždarytoje apklausoje nustatyk naują pabaigos datą ir laiką, kad vėl būtų galima balsuoti. Apklausų, kuriose rezultatai paslėpti iki balsavimo pabaigos, įskaitant anonimines apklausas, negalima vėl atidaryti; jų uždarymo laiką gali pratęsti, kol jos dar atidarytos.
 
 <!-- translation-section: save-as-template -->
 
@@ -227,9 +288,9 @@ Grupės administratoriai gali išsaugoti šablonus. Nariai taip pat gali juos i�
 
 <!-- translation-section: export-poll -->
 
-### Eksportuoti apklausą
+### Eksportuoti rezultatus
 
-Pasirink **Eksportuoti**, kad atsisiųstum apklausos būseną ir rezultatus kaip skaičiuoklės (.csv) failą analizei ar archyvavimui.
+Pasirink **Eksportuoti rezultatus (XLSX)** arba **Eksportuoti rezultatus (CSV)**, kad atsisiųstum apklausos būseną ir rezultatus kaip skaičiuoklę analizei ar archyvavimui. Uždarytus STV rinkimus taip pat galima eksportuoti BLT formatu perskaičiavimui.
 
 <!-- translation-section: print -->
 
@@ -243,7 +304,7 @@ Atidaryk gijos trijų taškų meniu ir pasirink **Spausdinti**, kad atidarytum s
 
 ### Ištrinti
 
-Pasirink **Ištrinti** ir patvirtink, kad visam laikui pašalintum apklausą. Ištrintų apklausų atkurti negalima. Gijoje lieka žyma **Elementas pašalintas**.
+Pasirink **Ištrinti apklausą** ir patvirtink, kad visam laikui pašalintum apklausą. Ištrintų apklausų atkurti negalima. Gijoje lieka žyma **Elementas pašalintas**.
 
 <!-- translation-section: save-bookmark -->
 

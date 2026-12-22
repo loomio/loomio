@@ -1,39 +1,39 @@
 ---
 title: Propuestas y sondeos
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 9cab586e878ed071
   find-the-right-help: c95e79227dbc5d01
   proposals: a4393d874d146d89
-  polls: 9739208cf5c628e4
+  polls: d2689c3deb8893d3
   start-a-proposal-or-poll: d771346fa476332a
   choose-whether-to-use-a-discussion: cabdb10bbc402b1f
   in-a-discussion: c583086a58f3571e
   without-a-discussion: 2f008c09261f69bd
   what-happens-next: 8ba87a8ee3026e1f
-  1-create-it: db3e1df57db0bf99
-  2-voting-opens: 9d4661e3def17dea
-  3-people-vote: aeb9ed32c256c0b0
-  4-it-closes: '0003594393c001e8'
+  1-create-it: fc78a1ecefda17d8
+  2-voting-opens: 848ac121727d1ea4
+  3-people-vote: bedcc4b8198fa20c
+  4-it-closes: 2b5edf6b6b40768c
   5-share-an-outcome: 8a47f826044044af
 title_source: d45b4ba3cb7a27cb
 title_generated: 4d74778611cbdcd4
@@ -77,14 +77,15 @@ Consulta [Propuestas](../proposals/) para compararlas.
 
 ## Encuestas
 
-Usa una encuesta cuando los participantes necesiten elegir, puntuar, repartir, ordenar, indicar su disponibilidad o votar en una elección:
+Usa una encuesta cuando los participantes necesiten seleccionar opciones, indicar su disponibilidad, confirmar asistencia a un evento, asignar puntos, puntuar opciones, ordenar preferencias o votar en una elección:
 
-- [Elegir](../choose/) identifica las opciones más populares;
-- [Puntuar](../score/) evalúa cada opción en una escala;
-- [Repartir](../allocate/) distribuye una cantidad limitada de puntos;
-- [Ordenar](../rank/) establece un orden general de preferencia;
-- [Encuesta de horario](../meeting_polls/) identifica cuándo están disponibles las personas; y
-- [Elección STV](../stv/) elige a varios ganadores de forma proporcional.
+- [Opción múltiple](../choose/) identifica las opciones más populares;
+- [Encuesta de horario](../meeting_polls/) identifica cuándo están disponibles las personas;
+- [Confirmación de asistencia](../events/) programa un evento y confirma quién asistirá;
+- [Votación por puntos](../allocate/) distribuye una cantidad limitada de puntos;
+- [Encuesta de puntuación](../score/) evalúa cada opción en una escala;
+- [Votación preferencial](../rank/) establece un orden general de preferencia; y
+- [Elección](../stv/) elige a uno o más ganadores mediante el voto único transferible (STV).
 
 Consulta [Encuestas](../proposal_types/) para compararlas.
 
@@ -126,31 +127,33 @@ Una propuesta o encuesta pasa por estas etapas.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Créala
+### 1. Configura la encuesta
 
-Añade un título y detalles, revisa sus opciones y ajustes, y establece una hora de cierre. Después, elige cuándo se abre la votación:
+Crear una encuesta lleva tres pasos:
 
-- **La votación se abre inmediatamente** la abre en cuanto la inicias.
-- Una **Fecha de apertura** permite programarla. Las personas pueden verla antes de esa fecha, pero no pueden votar hasta que se abra.
-- Si no eliges ninguna de estas opciones, se guarda como borrador.
+1. **Detalles:** Introduce un título y detalles, revisa las opciones de votación y configura ajustes como la votación anónima, la votación ponderada, el quórum, los recordatorios, la visibilidad de los resultados y los motivos del voto.
+2. **Votantes:** Revisa o ajusta quién recibirá un voto.
+3. **Apertura y cierre:** Elige **Abrir votación ahora** (enviando opcionalmente notificaciones con un mensaje), **Programar hora de apertura** o **Guardar como borrador (abrir después)**, y confirma la hora de cierre.
+
+No se guarda ni se envía nada hasta que termines el paso 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Se abre la votación
+### 2. Antes de que se abra la votación (borrador o programada)
 
-Cuando se abre la votación, Loomio notifica a las personas que has invitado. Consulta [Gestionar votantes](../manage_voters/).
+Si guardas una encuesta como borrador o la programas para más adelante, las personas que pueden leer el hilo pueden verla, pero todavía no pueden votar. Antes de que se abra la votación, puedes colaborar en los detalles, cambiar ajustes como la votación anónima y añadir o quitar votantes o ajustar los pesos de los votos en [Gestionar votantes](../manage_voters/). Selecciona **Abrir votación** o **Apertura y cierre** cuando quieras empezar.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Las personas votan
 
-Mientras la encuesta está abierta, las personas pueden votar, añadir un motivo a su voto y cambiarlo. Los resultados se actualizan a medida que las personas votan, salvo que estén ocultos hasta el cierre. Por defecto, las personas que no han votado reciben un recordatorio 24 horas antes del cierre.
+Mientras la votación está abierta, las personas pueden votar, añadir un motivo a su voto y cambiarlo (salvo que la encuesta sea anónima). Los resultados se actualizan a medida que las personas votan, salvo que estén ocultos hasta el cierre. Por defecto, las personas que no han votado reciben un recordatorio 24 horas antes del cierre. Los admins del hilo aún pueden invitar a más votantes o ajustar la hora de cierre mientras la votación está abierta.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Se cierra
 
-La encuesta se cierra automáticamente a la hora de cierre, o un admin del hilo puede cerrarla antes. Una vez cerrada, un admin del hilo puede reabrirla con una nueva hora de cierre. Las encuestas que ocultan los resultados hasta que se cierra la votación, incluidas las encuestas anónimas, no se pueden reabrir; puedes ampliar la hora de cierre mientras sigan abiertas.
+La encuesta se cierra automáticamente a la hora de cierre, o un admin del hilo puede seleccionar **Cierre temprano**. Una vez cerrada, un admin del hilo puede seleccionar **Reabierto** con una nueva hora de cierre. Las encuestas que ocultan los resultados hasta que se cierra la votación, incluidas las encuestas anónimas, no se pueden reabrir; puedes ampliar la hora de cierre mientras sigan abiertas.
 
 <!-- translation-section: 5-share-an-outcome -->
 

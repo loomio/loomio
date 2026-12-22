@@ -1,41 +1,41 @@
 ---
 title: スコア投票
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: 32d5d52e10103470
-  when-to-use-score: 55102bd4cc91ebdc
+  introduction: ce455638d71a7153
+  when-to-use-score: 5ca17aa652be3b11
   example-score-possible-trial-locations: ac834ed246a0800e
   set-up-the-poll: 6578cdd6d4ba8ff9
   vote: 2cc5e741f11599e3
-  read-the-results: e52e77d98432de20
+  read-the-results: 1a7ae1913c94760d
   share-an-outcome: 541bb99984301ec4
-title_source: 38e5a46cbc5ad328
+title_source: 450f616716c0c7a5
 title_generated: 7e0f91665b9c2fe0
 ---
 
 <!-- translation-section: introduction -->
 
-# スコア
+# スコア投票
 
-スコアは、共通の数値尺度を使って、参加者が各選択肢をどのように評価するかを測ります。選択とは異なり、すべての選択肢への回答を求めるため、何が好まれているかと、どの程度好まれているかの両方がわかります。
+スコア投票は、共通の数値尺度を使って、参加者が各選択肢をスコアでどのように評価するかを測ります。複数選択とは異なり、すべての選択肢への回答を求めるため、何が好まれているかと、どの程度好まれているかの両方がわかります。
 
 <!-- translation-section: when-to-use-score -->
 
-## スコアを使う場面
+## スコア投票を使う場面
 
-スコアは、同じ質問に対して各選択肢を個別に評価できる場合に使います。次のような用途に適しています。
+スコア投票は、同じ質問に対して各選択肢を個別に評価できる場合に使います。次のような用途に適しています。
 
 - プロジェクトの各部分の準備状況を評価する
 - 複数の原則の重要性を評価する
@@ -43,7 +43,7 @@ title_generated: 7e0f91665b9c2fe0
 - 共通の基準で助成金の申請を評価する
 - 複数の提案の適切さを比較する
 
-全員が数値を同じように解釈できるよう、尺度の下限と上限が何を意味するかを定義します。選択だけが必要な場合は[選択](/en/user_manual/polls/choose/)を、参加者が限られた予算の中で配分を調整する必要がある場合は[配分](/en/user_manual/polls/allocate/)を使います。
+全員が数値を同じように解釈できるよう、尺度の下限と上限が何を意味するかを定義します。選択だけが必要な場合は[複数選択](/en/user_manual/polls/choose/)を、参加者が限られた予算の中で配分を調整する必要がある場合は[ドット投票](/en/user_manual/polls/allocate/)を使います。
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
@@ -81,7 +81,7 @@ All Hands Sailing Clubは、春季クラブ対抗レガッタの開催地を選�
 
 - **ポイント**：すべてのスコアの合計
 - **平均**：スコアの平均値
-- **有権者**：その選択肢を採点した人数
+- **投票者**：その選択肢を採点した人数
 
 ![各会場の合計ポイント、平均スコア、投票者数が表示されたスコア投票の結果](results.png)
 

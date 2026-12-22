@@ -3,39 +3,39 @@ sections:
   introduction: 640ab07f1e7726c6
   find-the-right-help: bd9296ff081edb45
   proposals: c1bb3deef645e2ba
-  polls: e07a1ab918bfc5c6
+  polls: 915aa88e895d0ead
   start-a-proposal-or-poll: 5890626db6dcbb68
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
   what-happens-next: 7fe113c92c0a58bd
-  1-create-it: 865fde10233c86d2
-  2-voting-opens: b8c98af780ab966d
-  3-people-vote: 8f224464c2e287c7
-  4-it-closes: c4df2e641d735e60
+  1-create-it: 19db3c1d68033d95
+  2-voting-opens: 31e946df9b500622
+  3-people-vote: '069db19b5ab54df8'
+  4-it-closes: c25309b65cbd7a63
   5-share-an-outcome: c4395042da03a5b8
 generated:
   introduction: 6a8f89f9adca3846
   find-the-right-help: 2e1de0485600ff7d
   proposals: 2c7770d0f6383a46
-  polls: 00fc900a9e9a5a35
+  polls: c35984dc78572e36
   start-a-proposal-or-poll: e36e3dca647d5edd
   choose-whether-to-use-a-discussion: dd29aa11aaf6a38d
   in-a-discussion: '049a1257bd001645'
   without-a-discussion: 263811f3882d8e5d
   what-happens-next: 8d8007a4bc2dfb65
-  1-create-it: db7c7dd74e3d84a4
-  2-voting-opens: 46ab734ffe212469
-  3-people-vote: '087d00e8768c925a'
-  4-it-closes: 272c3f82317a2e06
+  1-create-it: 83e724e6debd1aad
+  2-voting-opens: ee382dace8927d11
+  3-people-vote: bdf53c70a77f3d3a
+  4-it-closes: e51378230dae7404
   5-share-an-outcome: a28a46d96c783862
 title: Návrhy a ankety
 title_source: d45b4ba3cb7a27cb
 title_generated: 7850635851e59fdb
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -77,14 +77,15 @@ Jejich porovnání najdeš v části [Návrhy](../proposals/).
 
 ## Ankety
 
-Použij anketu, když mají účastníci vybírat, hodnotit, rozdělovat body, řadit možnosti, uvést svou časovou dostupnost nebo hlasovat ve volbách:
+Použij anketu, když mají účastníci vybrat možnosti, uvést svou časovou dostupnost, potvrdit účast na události, rozdělit body, ohodnotit možnosti, seřadit preference nebo hlasovat ve volbách:
 
-- [Výběr](../choose/) zjišťuje oblíbené možnosti;
+- [Výběr z možností](../choose/) zjišťuje oblíbené možnosti;
+- [Výběr termínu](../meeting_polls/) zjišťuje, kdy mají lidé čas;
+- [Potvrzení účasti](../events/) naplánuje událost a potvrdí, kdo přijde;
+- [Rozdělení bodů](../allocate/) rozděluje omezený počet bodů;
 - [Hodnocení](../score/) hodnotí každou možnost na stupnici;
-- [Rozdělení](../allocate/) rozděluje omezený počet bodů;
-- [Seřazení](../rank/) zjišťuje celkové pořadí preferencí;
-- [Výběr termínu](../meeting_polls/) zjišťuje, kdy mají lidé čas; a
-- [Volby STV](../stv/) volí více vítězů podle poměrného zastoupení.
+- [Seřazení možností](../rank/) zjišťuje celkové pořadí preferencí; a
+- [Volby](../stv/) volí jednoho nebo více vítězů pomocí jednoho přenosného hlasu (STV).
 
 Jejich porovnání najdeš v části [Ankety](../proposal_types/).
 
@@ -126,31 +127,33 @@ Návrh nebo anketa prochází těmito fázemi.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Vytvoření
+### 1. Nastavení ankety
 
-Zadej název a podrobnosti, zkontroluj možnosti a nastavení a nastav čas uzavření. Potom zvol, kdy se hlasování otevře:
+Vytvoření ankety má tři kroky:
 
-- **Hlasování se otevře okamžitě** otevře hlasování hned po spuštění.
-- **Datum otevření** naplánuje otevření hlasování. Lidé si ho mohou prohlédnout předem, ale hlasovat mohou až po otevření.
-- Pokud nezvolíš ani jednu možnost, uloží se jako koncept.
+1. **Podrobnosti:** Zadej název a podrobnosti, zkontroluj možnosti hlasování a uprav nastavení, jako je anonymní hlasování, vážené hlasování, kvórum, připomenutí, viditelnost výsledků a důvody hlasu.
+2. **Hlasující:** Zkontroluj nebo uprav, kdo dostane hlas.
+3. **Otevření a uzavření:** Vyber **Otevřít hlasování hned** (volitelně s odesláním oznámení se zprávou), **Naplánovat čas otevření** nebo **Uložit jako koncept (otevřít později)** a potvrď čas uzavření.
+
+Nic se neuloží ani neodešle, dokud nedokončíš krok 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Otevření hlasování
+### 2. Před otevřením hlasování (koncept nebo naplánovaná)
 
-Když se hlasování otevře, Loomio upozorní pozvané lidi. Viz [Správa hlasujících](../manage_voters/).
+Pokud anketu uložíš jako koncept nebo ji naplánuješ na později, lidé, kteří mohou vlákno číst, ji uvidí, ale ještě nemohou hlasovat. Před otevřením hlasování můžeš spolupracovat na podrobnostech, měnit nastavení, jako je anonymní hlasování, a přidávat nebo odebírat hlasující či upravovat váhy hlasů v sekci [Správa hlasujících](../manage_voters/). Až bude vše připraveno ke spuštění, vyber **Otevřít hlasování** nebo **Otevření a uzavření**.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. Hlasování
 
-Dokud je hlasování otevřené, lidé mohou hlasovat, přidat důvod svého hlasu a svůj hlas změnit. Výsledky se průběžně aktualizují podle odevzdaných hlasů, pokud nejsou až do uzavření skryté. Ve výchozím nastavení dostanou lidé, kteří ještě nehlasovali, připomenutí 24 hodin před uzavřením.
+Dokud je hlasování otevřené, lidé mohou hlasovat, přidat důvod svého hlasu a svůj hlas změnit (pokud anketa není anonymní). Výsledky se průběžně aktualizují podle odevzdaných hlasů, pokud nejsou až do uzavření skryté. Ve výchozím nastavení dostanou lidé, kteří ještě nehlasovali, připomenutí 24 hodin před uzavřením. Správci vlákna mohou i během otevřeného hlasování pozvat další hlasující nebo upravit čas uzavření.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. Uzavření
 
-Anketa se automaticky uzavře v nastavený čas, nebo ji může správce vlákna uzavřít dříve. Po uzavření ji může správce vlákna znovu otevřít s novým časem uzavření. Ankety, které skrývají výsledky až do uzavření hlasování, včetně anonymních anket, nelze znovu otevřít; dokud jsou otevřené, můžeš prodloužit dobu do jejich uzavření.
+Anketa se automaticky uzavře v nastavený čas, nebo může správce vlákna vybrat **Uzavřít předčasně**. Po uzavření může správce vlákna vybrat **Znovu otevřít** s novým časem uzavření. Ankety, které skrývají výsledky až do uzavření hlasování, včetně anonymních anket, nelze znovu otevřít; dokud jsou otevřené, můžeš prodloužit dobu do jejich uzavření.
 
 <!-- translation-section: 5-share-an-outcome -->
 

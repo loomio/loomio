@@ -404,7 +404,7 @@ class TopicWriteConcurrencyTest < ActiveSupport::TestCase
 
   def create_poll(**params)
     PollService.create(params: {
-      title: 'Concurrent poll', poll_type: 'proposal', closing_at: 1.day.from_now,
+      title: 'Concurrent poll', poll_type: 'proposal', opening_at: Time.current, closing_at: 1.day.from_now,
       poll_option_names: %w[agree disagree]
     }.merge(params), actor: @actor).tap { |poll| @poll_ids << poll.id }
   end

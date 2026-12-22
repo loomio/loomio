@@ -1,43 +1,41 @@
 ---
-title: Jaa pisteet
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Pisteäänestys
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: d10125de19b0e07a
-  when-to-use-allocate: 31bd4a88c84bfaf2
+  introduction: b95e03383e52bcfb
+  when-to-use-allocate: c98330f133bef48c
   example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
-  set-up-the-poll: 2cb6f394ee5170b8
+  set-up-the-poll: f1cccd6ca9873b41
   vote: 4f38bd9f706584ba
-  read-the-results: 5dba3c34d374e462
+  read-the-results: dbbe36219ea86a38
   share-an-outcome: 3d4840a8b6bd9d2c
 generated:
-  introduction: 55effe5308cbfb29
-  when-to-use-allocate: b1c0949bc947f778
+  introduction: 6e43167f7680093b
+  when-to-use-allocate: 48fa3df58a8e3bbd
   example-set-priorities-for-an-annual-strategy-review: a9d402b12c627069
-  set-up-the-poll: a7872e750c86dcc0
+  set-up-the-poll: da244266266122f2
   vote: d0e435cc6484a926
-  read-the-results: ba518f5311451b23
+  read-the-results: 797a8c6c98f39099
   share-an-outcome: 64395cbff359d658
-title_source: c927a8a7c2ce230c
-title_generated: cb3ec35a9f381177
-needs_review:
-  when-to-use-allocate: use "Pisteytys" instead of "pisteet" for "Score"
+title_source: cfb6448820cbc815
+title_generated: eb8f2503c0cdf747
 ---
 
 <!-- translation-section: introduction -->
 
-# Pistejako
+# Pisteäänestys
 
-Pistejako, jota kutsutaan myös pisteäänestykseksi, tuo esiin tärkeysjärjestyksen tilanteissa, joissa on tehtävä valintoja vaihtoehtojen välillä. Jokainen osallistuja saa tietyn määrän pisteitä jaettavaksi vaihtoehtojen kesken. Kun yhdelle vaihtoehdolle antaa enemmän pisteitä, muille jää vähemmän.
+Pisteäänestys tuo esiin tärkeysjärjestyksen tilanteissa, joissa on tehtävä valintoja vaihtoehtojen välillä. Jokainen osallistuja saa tietyn määrän pisteitä jaettavaksi vaihtoehtojen kesken. Kun yhdelle vaihtoehdolle antaa enemmän pisteitä, muille jää vähemmän.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## Milloin käyttää Pistejakoa
+## Milloin käyttää pisteäänestystä
 
-Käytä Pistejakoa, kun aikaa, rahaa, huomiota tai muita resursseja on rajallisesti. Se sopii hyvin seuraaviin tilanteisiin:
+Käytä pisteäänestystä, kun aikaa, rahaa, huomiota tai muita resursseja on rajallisesti. Se sopii hyvin seuraaviin tilanteisiin:
 
 - töiden priorisointi seuraavaa suunnittelukautta varten;
 - osallistuvan budjetin jakaminen hankkeiden kesken;
@@ -45,7 +43,7 @@ Käytä Pistejakoa, kun aikaa, rahaa, huomiota tai muita resursseja on rajallise
 - rajallisten vapaaehtoistyötuntien jakaminen; tai
 - jäsenille tärkeimpien parannusten tunnistaminen.
 
-Pisteet osoittavat suhteellista tärkeyttä, eivät määrää, jonka Loomio jakaa automaattisesti. Käytä [Pisteytystä](/en/user_manual/polls/score/), kun jokainen vaihtoehto voi saada korkean arvosanan vähentämättä muiden vaihtoehtojen kannatusta.
+Pisteet osoittavat suhteellista tärkeyttä, eivät määrää, jonka Loomio jakaa automaattisesti. Käytä [pisteytyskyselyä](/en/user_manual/polls/score/), kun jokainen vaihtoehto voi saada korkean pistemäärän vähentämättä muiden vaihtoehtojen kannatusta.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -59,7 +57,7 @@ All Hands Sailing Clubilla on 12 000 dollaria ylijäämää sijoitettavaksi taka
 
 Kuvaile päätös ja se, mitä pisteet edustavat. Lisää laajuudeltaan samantasoisia vaihtoehtoja ja määritä sitten **Pisteet per henkilö**. Tässä esimerkissä jokainen äänestäjä saa kuusi pistettä jaettavaksi viiden seuran kalustopainopisteen kesken.
 
-![Pistejako-kyselyn lomake, jossa näkyy viisi seuran painopistettä ja kuusi pistettä per henkilö](form.png)
+![Pisteäänestyskyselyn lomake, jossa näkyy viisi seuran painopistettä ja kuusi pistettä per henkilö](form.png)
 
 Hyvin suuri pistemäärä voi antaa vaikutelman perusteettomasta tarkkuudesta. Valitse pistemäärä, joka on riittävän suuri erojen näyttämiseen mutta riittävän pieni valintojen edellyttämiseen. Kerro selvästi, saako kaikki pisteet antaa yhdelle vaihtoehdolle.
 
@@ -84,7 +82,7 @@ Tuloksissa vaihtoehdot järjestetään niiden saamien pisteiden kokonaismäärä
 - **Tarkoittaa**: keskiarvo niiden äänestäjien kesken, jotka antoivat vaihtoehdolle pisteitä; ja
 - **Äänestäjät**: kuinka moni antoi vaihtoehdolle vähintään yhden pisteen.
 
-![Pistejako-kyselyn tulokset, joissa näkyvät pisteiden prosenttiosuus, kokonaispistemäärä, keskiarvo ja äänestäjät kullekin hankkeelle](results.png)
+![Pisteäänestyskyselyn tulokset, joissa näkyvät pisteiden prosenttiosuus, kokonaispistemäärä, keskiarvo ja äänestäjät kullekin hankkeelle](results.png)
 
 Tässä esimerkissä **Pelastus-RIB-veneen perämoottorin huolto ja käsi-VHF-radiopuhelimet** saa eniten pisteitä (14 pistettä neljältä äänestäjältä), ja sitä seuraa tiukasti **Nuorten ja lukiolaisten purjehduskurssistipendit** (13 pistettä viideltä äänestäjältä). Kokonaispistemäärien vertaaminen äänestäjien määrään osoittaa sekä vahvaa tukea turvallisuushuollolle että laajaa kannatusta nuorten stipendeille.
 

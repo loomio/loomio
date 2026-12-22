@@ -1,39 +1,37 @@
 ---
 sections:
-  introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: b17a019d31f661d9
-  choose-an-audience: 1e834ad50b699686
-  check-your-recipients: a3c7d47cd2674aed
-  invite-guests-or-experts: 8cad53202bef398e
-  send-the-invitations: cba897c1771abe8c
-  engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 17ff9099cc6d4e17
-  remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: 8cd3732f96027e4d
-  view-notification-history: 72cd5a6688cb36d2
-  close-early: e09d92a63b72c516
-  reopen: f80ab5f17351d679
+  introduction: f7d810a69d1f052c
+  invite-people-to-vote-in-a-poll: c559307ed1c2b261
+  choose-an-audience: 85a3ee35d89be524
+  check-your-recipients: 56d5d0f926eaec03
+  invite-guests-or-experts: f494b173ae42aad1
+  remove-people-from-the-poll: d38ccacc0fb87c04
+  remind-people-to-vote: 29d631b9a1237703
+  view-notification-history: 60811e3a8660b052
+  new-members-setting: 26e335af35ddf358
+  manage-voters-after-saving: 13bc32feee4ee9a8
+  adding-voters-before-vs-after-opening: 3d0ee99cd271ccae
+  remind: 2bec876826565be6
 generated:
-  introduction: 5cfb3a8b933cf54e
-  invite-people-to-vote-in-a-poll: 95846601e81f783f
-  choose-an-audience: e4e016d63b24fc81
-  check-your-recipients: 60750e1c32195f7a
-  invite-guests-or-experts: a7a4306380ef35bd
-  send-the-invitations: 72c462ffee0ed831
-  engage-people-while-a-poll-is-running: ba129ad130f4a49e
-  add-voters-to-the-poll: 1eeee6dbb64a8232
-  remove-people-from-the-poll: caa94431ecb2a655
-  remind-people-to-vote: 9572f0daa90aea93
-  view-notification-history: de12a5b8850f782a
-  close-early: e6d88049f1b115dd
-  reopen: 69e87217947ee1d4
+  introduction: 53302e4869d7b317
+  invite-people-to-vote-in-a-poll: 0ab5a5b06028d197
+  choose-an-audience: eb14c1e63c7c37be
+  check-your-recipients: 1a5244e637f78db9
+  invite-guests-or-experts: 00d25b9e45157177
+  remove-people-from-the-poll: 1fc116c569cede1c
+  remind-people-to-vote: 5624d5f50cd224e4
+  view-notification-history: d0e5f5fe039bc45a
+  new-members-setting: f90bd774db7ace63
+  manage-voters-after-saving: a2be6ebda7eea329
+  adding-voters-before-vs-after-opening: b7ec2563f73b0b1a
+  remind: cd861a057d1cbd57
 title: Pārvaldīt balsotājus
 title_source: 10858faa0464257e
 title_generated: e935253d861cab4f
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -41,16 +39,17 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 
 # Pārvaldīt balsotājus
 
-Izmanto **Pārvaldīt balsotājus**, lai piešķirtu cilvēkiem balsi un ielūgtu viņus piedalīties priekšlikumā vai aptaujā.
+Izvēlies, kurš var balsot, 2. solī (**Balsotāji**), kad veido priekšlikumu vai aptauju, un jebkurā laikā pēc tam aptaujā atkārtoti atver **Pārvaldīt balsotājus**, lai pārskatītu balsotājus, pievienotu vai noņemtu cilvēkus vai pielāgotu balss svarus.
 
 <!-- translation-section: invite-people-to-vote-in-a-poll -->
 
+<a id="invite-people-to-vote"></a>
 <a id="invite-people-to-vote-in-a-poll"></a>
 <a id="add-voters-to-the-poll"></a>
 
-## Ielūdz cilvēkus balsot
+## Izvēlies balsotājus
 
-Kad sāc vai ieplāno aptauju, **Pārvaldīt balsotājus** atveras automātiski, un tajā jau ir aizpildīta veidnes noklusējuma balsotāju auditorija — tava grupa (vai pavediens), tās [delegāti](/en/user_manual/groups/delegated_voters) vai tukšs lauks, lai tu varētu izvēlēties konkrētus cilvēkus. Ja aizver logu bez balsotāju pievienošanas, aptaujā parādās uzvedne, lai atvērtu no jauna **Pārvaldīt balsotājus** un piešķirtu balsis. To vari atvērt arī jebkurā laikā, aptaujā izvēloties **Pārvaldīt balsotājus**.
+Kad veido aptauju, 2. solis (**Balsotāji**) sākotnēji jau ir aizpildīts ar veidnes noklusējuma balsotāju auditoriju — tavu grupu (vai pavedienu), tās [delegātiem](/en/user_manual/groups/delegated_voters) vai tukšu lauku, lai tu varētu izvēlēties konkrētus cilvēkus. Nekas netiek saglabāts vai nosūtīts līdz 3. solim (**Atvēršana un slēgšana**).
 
 <!-- translation-section: choose-an-audience -->
 
@@ -70,15 +69,15 @@ Izvēlies tukšo lauku **Atrast vai uzaicināt balsotājus**, lai redzētu ietei
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Izvēlies auditoriju, lai ielūgtu šos cilvēkus kopā. Piemēram, izvēloties **All Hands Sailing Club**, tiek iekļauti visi šīs grupas dalībnieki. Vari arī izvēlēties piesaistītu tērzēšanas istabu, lai publicētu ielūgumu tajā — publicēšana tērzēšanas istabā nepievieno tās dalībniekus kā balsotājus.
+Izvēlies auditoriju, lai iekļautu šos cilvēkus kopā. Piemēram, izvēloties **All Hands Sailing Club**, tiek iekļauti visi šīs grupas dalībnieki. Vari arī izvēlēties piesaistītu tērzēšanas istabu, lai publicētu ielūgumu tajā — publicēšana tērzēšanas istabā nepievieno tās dalībniekus kā balsotājus.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Pārbaudi, kas ir iekļauti
 
-Kad izvēlies auditoriju, laukā parādās tās nosaukums un iekļauto cilvēku skaits. Pirms ielūguma nosūtīšanas pārbaudi šo skaitu.
+Kad izvēlies auditoriju, laukā parādās tās nosaukums un tas, cik cilvēku tiks iekļauti. Pirms turpināšanas pārbaudi šo skaitu.
 
-Izvēlies auditorijas nosaukumu, lai to izvērstu atsevišķos cilvēkos. Pēc tam vari izvēlēties **×** pie cilvēka vārda, lai neiekļautu viņu šajā ielūgumā. Tas neizņem viņu no grupas.
+Izvēlies auditorijas nosaukumu, lai to izvērstu atsevišķos cilvēkos. Pēc tam vari izvēlēties **×** pie cilvēka vārda, lai neiekļautu viņu šajā aptaujā. Tas neizņem viņu no grupas.
 
 ![Grupas auditorija izvērsta atsevišķos cilvēkos, katram ar noņemšanas pogu](proposal_invite_expand.png)
 
@@ -88,49 +87,58 @@ Izvēlies auditorijas nosaukumu, lai to izvērstu atsevišķos cilvēkos. Pēc t
 
 ### Pievieno cilvēkus pēc vārda vai e-pasta
 
-Vari arī ierakstīt cilvēka vārdu un izvēlēties viņu no ieteikumiem vai ievadīt e-pasta adresi, lai ielūgtu kādu jaunu. Vienam ielūgumam vari pievienot vairākus cilvēkus.
+Vari arī ierakstīt cilvēka vārdu un izvēlēties viņu no ieteikumiem vai ievadīt e-pasta adresi, lai ielūgtu kādu jaunu. Vari pievienot vairākus cilvēkus vienlaikus.
 
 ![Ielūgums, kas adresēts grupas dalībniekam un viesim pa e-pastu, ar nosūtīšanai gatavu ziņu](proposal_invite_guest.png)
 
 Viesi saņem piekļuvi šai aptaujai. Ja aptauja atrodas pavedienā, viņi var lasīt arī šo pavedienu un tā komentārus. Ielūgums neļauj viņiem komentēt pavedienā, balsot citās tā aptaujās vai redzēt citus grupas pavedienus.
 
-<!-- translation-section: send-the-invitations -->
+<!-- translation-section: new-members-setting -->
 
-### Nosūti ielūgumus
+### Automātiskas balsis jaunajiem dalībniekiem
 
-Kad ir izvēlēta pašas aptaujas grupa (vai pavediens tiešajā pavedienā), pēc noklusējuma ir atzīmēta opcija **Piešķirt balsis arī cilvēkiem, kuri pievienosies šai grupai vēlāk** (vai **šim pavedienam vēlāk**), lai nākamie dalībnieki automātiski saņemtu balsi. Noņem atzīmi, ja vēlies fiksētu balsotāju sarakstu, piemēram, vēlēšanām ar noteiktu beigu datumu. Ielūdzot delegātus vai atsevišķus cilvēkus, jaunie grupas dalībnieki balsi automātiski nesaņem.
+Kad ir izvēlēta pašas aptaujas grupa (vai pavediens tiešajā pavedienā), pēc noklusējuma ir atzīmēta opcija **Piešķirt balsis arī cilvēkiem, kuri pievienosies šai grupai vēlāk** (vai **šim pavedienam vēlāk**), lai nākamie dalībnieki automātiski saņemtu balsi. Noņem atzīmi, ja vēlies fiksētu balsotāju sarakstu, piemēram, vēlēšanām ar noteiktu dalības termiņu. Ielūdzot delegātus vai atsevišķus cilvēkus, jaunie grupas dalībnieki balsi automātiski nesaņem.
 
-Pievieno ziņu, kurā paskaidrots, par ko lūdz cilvēkus lemt, un tad izvēlies **Ielūgt**. Atstāj atzīmētu **Sūtīt paziņojumus**, lai informētu ielūgtos cilvēkus, vai noņem atzīmi, lai pievienotu balsotājus bez paziņojuma nosūtīšanas — piemēram, ja vēlies pielāgot [balsu svarus](/en/user_manual/polls/weighted_voting) pirms paziņošanas balsotājiem.
+Kad veido aptauju, izvēlies **Tālāk: Atvēršana un slēgšana**, lai atvērtu balsošanu tagad, ieplānotu atvēršanas laiku vai izvēlētos **Saglabāt kā melnrakstu (atvērt vēlāk)** (piemēram, ja pirms balsošanas atvēršanas vēlies pielāgot individuālus [balss svarus](/en/user_manual/polls/weighted_voting)). Skati [3. solis: Atvēršana un slēgšana](../settings/#open-and-close).
 
-Plānotai aptaujai (tostarp plānotai anonīmai aptaujai) atstāj atzīmētu **Paziņot balsotājiem, kad sākas balsošana**, lai balsotāji tiktu informēti automātiski atvēršanas brīdī, vai noņem atzīmi, lai balsošanu atvērtu bez paziņojuma, un tad izvēlies **Pievienot balsotājus**.
-
-<!-- translation-section: engage-people-while-a-poll-is-running -->
+<!-- translation-section: manage-voters-after-saving -->
 
 <a id="engage-people-while-a-poll-is-running"></a>
 
-## Pēc cilvēku ielūgšanas
+## Pārvaldi balsotājus saglabātā aptaujā
 
-<!-- translation-section: add-voters-to-the-poll -->
+Jebkurā melnraksta, ieplānotā vai atvērtā aptaujā izvēlies **Pārvaldīt balsotājus**, lai skatītu pašreizējo balsotāju sarakstu, pievienotu vai noņemtu balsotājus vai pielāgotu balss svarus. Esošie balsotāji tiek rādīti ar nesenāk pievienotajiem cilvēkiem sākumā; ieraksti vārdu laukā **Atrast vai uzaicināt balsotājus**, lai filtrētu sarakstu, vai izmanto lapošanas vadīklas, lai pārlūkotu garākus sarakstus.
 
-### Pievieno vēl balsotājus
+<!-- translation-section: adding-voters-before-vs-after-opening -->
 
-Vari jebkurā laikā atkārtoti atvērt **Pārvaldīt balsotājus**, lai pievienotu cilvēkus, tostarp pirms plānotas aptaujas atvēršanas. Kad ir ieslēgta automātiska balss piešķiršana jauniem dalībniekiem, šeit to vari arī izslēgt, bet plānotām aptaujām vari mainīt, vai balsotājiem tiek paziņots, kad sākas balsošana. Logā ir redzami arī esošie balsotāji, sākot ar nesen pievienotajiem. Ieraksti vārdu, lai kādu atrastu, vai izmanto lapu pārslēgšanas pogas, lai pārlūkotu garāku sarakstu.
+### Balsotāju pievienošana pirms balsošanas atvēršanas un tās laikā
+
+- **Pirms balsošanas atvēršanas (melnraksts vai ieplānota):** Pievienojot cilvēkus sadaļā **Pārvaldīt balsotājus**, viņi tiek pievienoti klusi, nesūtot paziņojumus (**Pievienot balsotājus**). Kad esi gatavs paziņot balsotājiem un sākt balsošanu, aptaujā izmanto **Atvērt balsošanu** vai **Atvēršana un slēgšana**.
+- **Kamēr balsošana ir atvērta:** Izvēlies cilvēkus vai auditorijas, pievieno neobligātu ziņu, kurā paskaidrots, par ko viņi lemj, un izvēlies **Ielūgt**. Atstāj atzīmētu **Sūtīt paziņojumus**, lai paziņotu uzaicinātajiem cilvēkiem, vai noņem atzīmi, lai pievienotu viņus bez paziņojuma.
+
+Ja ir ieslēgta automātiska balsošana jaunajiem dalībniekiem, pavediena administratori to var arī izslēgt sadaļā **Pārvaldīt balsotājus**.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
-### Noņem cilvēkus no aptaujas
+### Noņem balsotājus un rediģē balss svarus
 
 Izvēlies atkritnes pogu pie cilvēka vārda un apstiprini **Noņemt balsotāju**, lai atņemtu viņa balsi šajā aptaujā. Piemēram, kāds, kas izveido valdes balsojumu, var noņemt sevi, ja viņam nav tiesību balsot.
 
 ![Logs Pārvaldīt balsotājus ar esošajiem balsotājiem un izceltu balsotāja atkritnes pogu](proposal_invite_remove.png)
 
-No anonīmas aptaujas cilvēkus nevar noņemt. Aptaujās ar [balss svariem](/en/user_manual/polls/weighted_voting) pavediena administratori šeit var arī pārskatīt un rediģēt svarus.
+No anonīmas aptaujas balsotājus nevar noņemt pēc balsošanas atvēršanas.
+
+Aptaujās ar [svērto balsošanu](/en/user_manual/polls/weighted_voting) pavediena administratori var izvēlēties svaru pie jebkura balsotāja vārda, lai to rediģētu, vai izvēlēties **Iestatīt visus balss svarus**, lai atiestatītu visu dalībnieku svarus. Anonīmās aptaujās ar svērto balsošanu balss svarus var rediģēt tikai pirms balsošanas atvēršanas.
 
 <!-- translation-section: remind-people-to-vote -->
 
+## Atgādini balsotājiem un pārbaudi vēsturi
+
+<!-- translation-section: remind -->
+
 ### Atgādini cilvēkiem balsot
 
-Aptaujā izvēlies **Atgādināt**, atlasi saņēmējus (piemēram, **Cilvēki, kas nav nobalsojuši**), pievieno ziņu un izvēlies **Atgādināt**, lai to nosūtītu.
+Atvērtā aptaujā izvēlies **Atgādināt**, atlasi saņēmējus (piemēram, **Cilvēki, kas nav nobalsojuši**), pievieno ziņu un izvēlies **Atgādināt**, lai to nosūtītu.
 
 Lai vienlaikus atgādinātu balsotājiem vairākās atvērtās aptaujās, atver cilni **Aptaujas**, atlasi to aptauju ikonas, kuras vēlies iekļaut, un izvēlies **Atgādināt**. Vari atgādināt cilvēkiem, kuri nav balsojuši, vai visiem, kuri uzaicināti balsot; ja kāda no atlasītajām aptaujām ir anonīma, atgādinājumus var nosūtīt tikai visiem, kuri uzaicināti balsot.
 
@@ -144,14 +152,7 @@ Atver aptaujas trīs punktu izvēlni (**⋯**) un izvēlies **Paziņojumu vēstu
 
 ![Paziņojumu vēsture, kurā redzami aptaujas ielūguma saņēmēji](../settings/proposal_notification_history.png)
 
-<!-- translation-section: close-early -->
+<a id="close-early"></a>
+<a id="reopen"></a>
 
-### Slēdz priekšlaicīgi
-
-Izvēlies **Slēgt priekšlaicīgi**, kad visi ir nobalsojuši vai aptaujai vairs nav jāpaliek atvērtai.
-
-<!-- translation-section: reopen -->
-
-### Atvērt no jauna
-
-Izvēlies **Atvērt no jauna** slēgtā aptaujā un iestati jaunu beigu datumu un laiku. Aptaujas, kas slēpj rezultātus līdz balsošanas beigām, tostarp anonīmās aptaujas, nevar atvērt no jauna; tu vari pagarināt to beigu laiku, kamēr tās vēl ir atvērtas.
+Lai atvērtu, pārplānotu, priekšlaicīgi slēgtu vai atvērtu no jauna aptauju, skati [Aptaujas pārvaldība](../settings/#open-reschedule-close-or-reopen).

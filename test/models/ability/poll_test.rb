@@ -368,6 +368,7 @@ class Ability::PollTest < ActiveSupport::TestCase
       poll_type: 'poll',
       title: "Poll #{SecureRandom.hex(4)}",
       poll_option_names: %w[Yes No],
+      opening_at: Time.current,
       closing_at: 1.day.from_now
     }.merge(overrides)
   end

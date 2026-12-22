@@ -64,7 +64,7 @@ class RepairVoteReplyNestingTest < ActiveSupport::TestCase
       CommentService.create(comment: Comment.new(parent: topic.topicable, body: "Unrelated #{i}"), actor: users(:guest_loud))
     end
     poll = PollService.create(params: {topic_id: topic.id, title: 'Ordinary vote', poll_type: 'proposal',
-      poll_option_names: %w[Agree Disagree], closing_at: 3.days.from_now}, actor: topic.topicable.author)
+      poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 3.days.from_now}, actor: topic.topicable.author)
     voter = users(:guest_normal)
     stance = poll.stances.latest.find_by!(participant: voter)
     stance.choice = 'Agree'
@@ -85,7 +85,7 @@ class RepairVoteReplyNestingTest < ActiveSupport::TestCase
     topic.update!(max_depth: max_depth)
     topic.topicable.create_missing_created_topic_item! unless topic.topicable.created_topic_item
     poll = PollService.create(params: {topic_id: topic.id, title: 'Late reason', poll_type: 'proposal',
-      poll_option_names: %w[Agree Disagree], closing_at: 3.days.from_now}, actor: topic.topicable.author)
+      poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 3.days.from_now}, actor: topic.topicable.author)
     voter = users(:guest_normal)
     stance = poll.stances.latest.find_by!(participant: voter)
     stance.choice = 'Agree'

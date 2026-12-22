@@ -1,14 +1,14 @@
 <!-- translation-section: introduction -->
 
-# Allocate
+# Dot vote
 
-Allocate, sometimes known as a dot vote, reveals priorities when there are trade-offs. Each participant receives a fixed budget of points to distribute across the options. Giving more to one option leaves fewer points for the others.
+Dot vote reveals priorities when there are trade-offs. Each participant receives a fixed budget of points to allocate across the options. Giving more to one option leaves fewer points for the others.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## When to use Allocate
+## When to use Dot vote
 
-Use Allocate when time, money, attention, or another resource is limited. It works well for:
+Use Dot vote when time, money, attention, or another resource is limited. It works well for:
 
 - prioritizing work for the next planning period;
 - dividing a participatory budget between projects;
@@ -16,7 +16,7 @@ Use Allocate when time, money, attention, or another resource is limited. It wor
 - distributing a fixed number of volunteer hours; or
 - identifying which improvements matter most to members.
 
-The points show relative priority, not an amount that Loomio will assign automatically. Use [Score](/en/user_manual/polls/score/) when every option can receive a high rating without reducing support for another.
+The points show relative priority, not an amount that Loomio will assign automatically. Use a [Rating poll](/en/user_manual/polls/score/) when every option can receive a high score without reducing support for another.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -30,7 +30,7 @@ All Hands Sailing Club has $12,000 in surplus funds to invest back into the club
 
 Describe the decision and what the points represent. Add options at a similar level of scope, then set **Points per person**. In this example, each voter receives six points to allocate across five club fleet priorities.
 
-![The Allocate poll form showing five club priorities and six points per person](form.png)
+![The Dot vote poll form showing five club priorities and six points per person](form.png)
 
 A very large budget can create false precision. Choose a budget large enough to show differences, but small enough to require trade-offs. Make clear whether putting all points on one option is acceptable.
 
@@ -55,7 +55,7 @@ The results order options by total points received. They also show:
 - **Mean**: the average among voters who gave the option points; and
 - **Voters**: how many people gave the option at least one point.
 
-![Allocate poll results showing percentage of points, total points, mean, and voters for each project](results.png)
+![Dot vote poll results showing percentage of points, total points, mean, and voters for each project](results.png)
 
 In this example, **Rescue RIB outboard motor service & handheld VHF radios** receives the most total points (14 points from four voters), closely followed by **Youth & high-school learn-to-sail scholarships** (13 points from five voters). Comparing the totals with voter counts shows both intense backing for safety maintenance and broad support for youth scholarships.
 

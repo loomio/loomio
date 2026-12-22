@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   create-a-poll-template: 0fafc6275b6c9153
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   edit-a-default-template: 1b5ee9581264bcc9
   configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  response-options: 23c2535aeeb6fe69
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
-  introduction: ceeaf286003c757f
+  introduction: c7c9a62c4d9f00ac
   create-a-poll-template: a5e76f7705f88034
   save-a-poll-as-a-template: 1404c99b65c2e9fa
   start-a-new-template: 0dd40bf28a821023
   edit-a-default-template: cd8a62840c1e00ed
   configure-the-template: 10540b2f7520b31f
   template-title-subtitle-and-help: 7bf7964476059aaa
-  voting-method: bddedee55d42f806
+  voting-method: 3ab2fa92b6454c84
   example-title-details-and-tags: 15cc3397a149c8db
-  response-options: c8f6d9fe501713cd
-  duration-and-settings: 8f711ac54996faa8
+  response-options: bad3e1ddaa5df68e
+  duration-and-settings: a869ba6466c897a6
   manage-the-template-list: 22f67518b1b5edf3
   who-can-manage-templates: 742bffff744a1f55
 title: Šablony anket
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: 53fa2422dfcd7b29
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -45,7 +45,7 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 Podle této stránky nastav, které šablony jsou skupině dostupné, nebo vytvoř šablonu pro vlastní postup. Pokud chceš vybrat šablonu pro konkrétní hlasování, podívej se na [Návrhy](../proposals/) nebo [Ankety](../proposal_types/). Pokyny k vedení celého rozhodovacího procesu najdeš na stránce [Rozhodování](/guides/making-decisions/).
 
-Při zahajování hlasování vyber kartu **Návrh** nebo **Anketa** a zvol šablonu dostupnou skupině.
+Při zahajování hlasování vyber šablonu ze sekce **Návrhy** nebo **Ankety**.
 
 Šablona vyplní úvod, ukázkový obsah, možnosti a nastavení. Před zahájením hlasování je zkontroluj a uprav podle svého rozhodnutí. Úprava nového hlasování šablonu nezmění.
 
@@ -98,12 +98,13 @@ V názvu a podtitulu vysvětli, kdy šablonu vybrat. Pokyny k postupu, pravidla 
 Vyber, co mají účastníci vyjádřit a jak se mají vypočítat výsledky:
 
 - **Návrh**: vyjádřit se k tvrzení pomocí předem určených postojů;
-- **Výběr**: vybrat jednu nebo více možností;
-- **Hodnocení**: ohodnotit každou možnost na stupnici;
-- **Rozdělení**: rozdělit omezený počet bodů;
-- **Seřazení**: seřadit možnosti podle preferencí;
-- **Výběr termínu**: uvést časovou dostupnost; a
-- **STV**: seřadit kandidáty v poměrných volbách s více vítězi.
+- **Výběr více možností**: vybrat jednu nebo více možností;
+- **Výběr termínu**: uvést časovou dostupnost;
+- **Účast na události**: naplánovat událost a potvrdit, kdo přijde;
+- **Rozdělení bodů**: rozdělit omezený počet bodů;
+- **Hodnoticí anketa**: ohodnotit každou možnost na stupnici;
+- **Seřazení možností**: seřadit možnosti podle preferencí; a
+- **Volby**: seřadit kandidáty ve volbách metodou jednoho přenosného hlasu (STV).
 
 Změna metody hlasování změní dostupná pole šablony a způsob výpočtu výsledků.
 
@@ -117,7 +118,7 @@ Pokud každé hlasování potřebuje jiný obsah, použij v ukázkovém názvu a
 
 ### Možnosti odpovědí
 
-Metody jako Návrh a Výběr umožňují nastavit možnosti odpovědí. Vyber ikonu tužky vedle možnosti a uprav:
+Metody jako Návrh a Výběr více možností umožňují nastavit možnosti odpovědí. Vyber ikonu tužky vedle možnosti a uprav:
 
 - **Název možnosti**: krátký popisek odpovědi;
 - **Ikona**: její vizuální označení;
@@ -132,7 +133,7 @@ Definuj možnosti tak, aby je účastníci dokázali rozlišit bez dohadování.
 
 Nastav výchozí dobu trvání, která vyhovuje většině použití šablony. Autor může u jednotlivého hlasování změnit čas uzavření.
 
-Pomocí možnosti **Kdo může hlasovat?** vyber, který okruh hlasujících bude předvybraný na stránce [Správa hlasujících](../manage_voters/), kdykoli někdo zahájí hlasování z této šablony: **Všichni ve skupině**, **Delegáti** nebo **Jen vybraní lidé**.
+Pomocí možnosti **Kdo může hlasovat?** vyber, který okruh hlasujících bude předvybraný ve 2. kroku (**Hlasující**), kdykoli někdo zahájí hlasování z této šablony: **Všichni ve skupině**, **Delegáti** nebo **Jen vybraní lidé**. Viz [Správa hlasujících](../manage_voters/).
 
 Další výchozí nastavení určují viditelnost výsledků, anonymní hlasování, [vážené hlasování](../weighted_voting/), požadavky na uvedení důvodu hlasu, připomenutí, [kvórum](../quorum/), [požadavky na podíl hlasů](../vote_share_requirements/) a chování specifické pro danou metodu. Podrobnosti najdeš na stránce [Nastavení návrhů a anket](../settings/).
 

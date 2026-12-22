@@ -128,8 +128,11 @@ class PollMarkdownResultsService
   end
 
   def voters_for_result(result)
+    if poll.anonymous?
+      no_votes = result[:vote_count].nil? ? (result[:score].to_d.zero? && result[:voter_percent].to_f.zero?) : result[:vote_count].to_i.zero?
+      return no_votes ? t("thread_markdown.no_voters") : t("thread_markdown.anonymous")
+    end
     return t("thread_markdown.no_voters") if result[:vote_count].to_i.zero?
-    return t("thread_markdown.anonymous") if poll.anonymous?
 
     voters = case result[:id].to_i
     when -1

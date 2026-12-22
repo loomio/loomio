@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: 9261d2fb9c5abb2b
-  when-to-use-score: b4b7c999acf7569c
+  introduction: 432963361c34ef96
+  when-to-use-score: 3b28c0ced93e3a2e
   example-score-possible-trial-locations: 9d4e02003686f1e8
-  set-up-the-poll: 814801cf006795f0
+  set-up-the-poll: 3b036e1854a18d1e
   vote: f13dff100980d6b8
-  read-the-results: 4e332955cc97e5be
+  read-the-results: 72c59affb1c15678
   share-an-outcome: 3be728c0850e5790
-title: Ocena
-title_source: 38e5a46cbc5ad328
-title_generated: 12247474c50c3bf5
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Ankieta oceny
+title_source: 450f616716c0c7a5
+title_generated: 45116bbbf5961218
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Ocena
+# Ankieta oceny
 
-Ocena pokazuje, jak uczestnicy oceniają każdą opcję na wspólnej skali liczbowej. W odróżnieniu od metody Wybór wymaga oceny każdej opcji, pokazując zarówno preferencje uczestników, jak i ich siłę.
+Ankieta oceny mierzy, jak uczestnicy oceniają każdą opcję punktowo na wspólnej skali liczbowej. W odróżnieniu od wyboru wielokrotnego wymaga odpowiedzi na każdą opcję, pokazując zarówno preferencje uczestników, jak i ich siłę.
 
 <!-- translation-section: when-to-use-score -->
 
-## Kiedy używać metody Ocena
+## Kiedy używać ankiety oceny
 
-Użyj metody Ocena, gdy każdą opcję można ocenić niezależnie w odniesieniu do tego samego pytania. Sprawdza się ona przy:
+Użyj ankiety oceny, gdy każdą opcję można ocenić niezależnie w odniesieniu do tego samego pytania. Sprawdza się ona przy:
 
 - ocenianiu stopnia gotowości poszczególnych części projektu;
 - ocenianiu znaczenia kilku zasad;
@@ -43,7 +43,7 @@ Użyj metody Ocena, gdy każdą opcję można ocenić niezależnie w odniesieniu
 - ocenianiu wniosków o dofinansowanie według wspólnego kryterium; lub
 - porównywaniu przydatności kilku propozycji.
 
-Określ, co oznaczają dolna i górna granica skali, aby wszyscy tak samo interpretowali liczby. Użyj metody [Wybór](/en/user_manual/polls/choose/), gdy potrzebujesz jedynie wskazania opcji, lub metody [Podział](/en/user_manual/polls/allocate/), gdy uczestnicy muszą dokonywać wyborów w ramach ograniczonego budżetu.
+Określ, co oznaczają dolna i górna granica skali, aby wszyscy tak samo interpretowali liczby. Użyj [wyboru wielokrotnego](/en/user_manual/polls/choose/), gdy potrzebujesz jedynie wskazania opcji, lub [podziału punktów](/en/user_manual/polls/allocate/), gdy uczestnicy muszą dokonywać wyborów w ramach ograniczonego budżetu.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Club wybiera miejsce rozegrania wiosennych regat międzyklubow
 
 Sformułuj jedno pytanie, które odnosi się w równym stopniu do każdej opcji. Dodaj elementy do oceny, ustaw wartości w polach **Minimalna ocena** i **Maksymalna ocena** oraz wyjaśnij znaczenie krańców skali w szczegółach. Możesz dodać objaśnienie opcji, aby doprecyzować zakres każdego elementu.
 
-![Formularz ankiety typu Ocena z czterema miejscami oraz zakresem minimalnej i maksymalnej oceny](form.png)
+![Formularz ankiety oceny z czterema miejscami oraz zakresem minimalnej i maksymalnej oceny](form.png)
 
 Wybierz skalę, którą uczestnicy mogą stosować w spójny sposób. Skala 0–5 pozwala szybko wystawić ocenę, a skala 0–10 umożliwia dokładniejsze rozróżnienia. Użyj najkrótszej skali pasującej do twojego pytania — szerszy zakres nie zawsze daje lepsze wyniki.
 
@@ -83,7 +83,7 @@ Wyniki każdej opcji obejmują:
 - **Mieć na myśli**: średnią ocenę; oraz
 - **Głosujący**: liczbę osób, które oceniły opcję.
 
-![Wyniki ankiety typu Ocena pokazujące sumę punktów, średnią ocenę i liczbę głosujących dla każdego miejsca](results.png)
+![Wyniki ankiety oceny pokazujące sumę punktów, średnią ocenę i liczbę głosujących dla każdego miejsca](results.png)
 
 W tym przykładzie **Sheltered Inner Bay** ma najwyższą średnią: 8,5, następnie **Outer Harbour Course** ma 7,5, a **East Point Marina** ma 7, natomiast **South Cove Beach** ma najniższą średnią: 5,25.
 

@@ -1,30 +1,30 @@
 ---
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   create-a-poll-template: 0fafc6275b6c9153
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   edit-a-default-template: 1b5ee9581264bcc9
   configure-the-template: 3c475f5b34fb061d
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  response-options: 23c2535aeeb6fe69
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   who-can-manage-templates: 2f0ab3bdaf9d093a
 generated:
-  introduction: 82ed6ab03d465a4f
+  introduction: 9323db9b3880919c
   create-a-poll-template: 324c50b406ece29b
   save-a-poll-as-a-template: fcf1d1eedfd1b945
   start-a-new-template: 000cdae6ed18d43d
   edit-a-default-template: bc11831cbd45f18f
   configure-the-template: 4b8800afc215fdee
   template-title-subtitle-and-help: be75a1a0fbeec46a
-  voting-method: 0d0db2afb4a53d3d
+  voting-method: 60e3db2c9bbaca06
   example-title-details-and-tags: 1141b94f40ac8413
-  response-options: 2b2c02dc5c72ba27
-  duration-and-settings: 93e948a00f78b34a
+  response-options: a92be35fed8bc8ec
+  duration-and-settings: fcf00ab7f9abde88
   manage-the-template-list: '0673809856fcddb2'
   who-can-manage-templates: 609e93f22ec97b06
 title: Aptauju veidnes
@@ -32,8 +32,8 @@ title_source: 114cca246e357304
 title_generated: 1d19fd2fc589bb4e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -45,7 +45,7 @@ Aptauju veidnes ir atkārtoti izmantojami sākumpunkti, kas parādās, kad kāds
 
 Izmanto šo lapu, lai konfigurētu, kuras veidnes ir pieejamas grupai, vai izveidotu veidni savam procesam. Lai izvēlētos veidni konkrētam balsojumam, skati [Priekšlikumi](../proposals/) vai [Aptaujas](../proposal_types/). Lai vadītu pilnu lēmumu pieņemšanas procesu, skati [Lēmumu pieņemšana](/guides/making-decisions/).
 
-Sākot balsošanu, izvēlies cilni **Priekšlikums** vai **Aptauja** un izvēlies grupai pieejamo veidni.
+Sākot balsošanu, izvēlies veidni sadaļā **Priekšlikumi** vai **Aptaujas**.
 
 Veidne aizpilda ievadu, piemēra saturu, variantus un iestatījumus. Pirms balsošanas sākšanas pārskati un rediģē tos savam lēmumam. Jauna balsojuma rediģēšana nemaina veidni.
 
@@ -98,12 +98,13 @@ Izmanto nosaukumu un apakšvirsrakstu, lai paskaidrotu, kad izvēlēties šo vei
 Izvēlies, kas dalībniekiem jāpauž un kā jāaprēķina rezultāts:
 
 - **Priekšlikums**: atbildēt uz apgalvojumu, izmantojot definētas nostājas;
-- **Izvēle**: izvēlēties vienu vai vairākus variantus;
-- **Vērtējums**: novērtēt katru variantu skalā;
-- **Sadale**: sadalīt ierobežotu punktu budžetu;
-- **Sarindošana**: sakārtot variantus priekšrokas secībā;
-- **Laika aptauja**: norādīt pieejamību; un
-- **STV**: sarindot kandidātus proporcionālās vairāku uzvarētāju vēlēšanās.
+- **Vairāku variantu izvēle**: izvēlēties vienu vai vairākus variantus;
+- **Laika aptauja**: norādīt pieejamību;
+- **Dalība pasākumā**: ieplānot pasākumu un apstiprināt, kurš ieradīsies;
+- **Punktu sadale**: sadalīt ierobežotu punktu budžetu;
+- **Vērtēšanas aptauja**: novērtēt katru variantu skalā;
+- **Sarindošana**: sakārtot variantus priekšrokas secībā; un
+- **Vēlēšanas**: sarindot kandidātus vienas nododamās balss (STV) vēlēšanās.
 
 Mainot balsošanas metodi, mainās veidnei pieejamie lauki un rezultātu aprēķins.
 
@@ -117,7 +118,7 @@ Izmanto uzvednes piemēra nosaukumam un informācijai, ja katram balsojumam nepi
 
 ### Atbilžu varianti
 
-Tādas metodes kā Priekšlikums un Izvēle ļauj konfigurēt atbilžu variantus. Izvēlies zīmuļa ikonu blakus variantam, lai rediģētu:
+Tādas metodes kā Priekšlikums un Vairāku variantu izvēle ļauj konfigurēt atbilžu variantus. Izvēlies zīmuļa ikonu blakus variantam, lai rediģētu:
 
 - **Varianta nosaukums**: īsa atbildes etiķete;
 - **Ikona**: tā vizuālais marķieris;
@@ -132,7 +133,7 @@ Definē variantus tā, lai dalībnieki tos varētu atšķirt bez minēšanas. No
 
 Iestati noklusējuma ilgumu, kas atbilst lielākajai daļai veidnes lietojumu. Autors var mainīt slēgšanas laiku atsevišķam balsojumam.
 
-Izmanto **Kas var balsot?**, lai izvēlētos, kura auditorija ir iepriekš atlasīta sadaļā [Balsotāju pārvaldība](../manage_voters/), kad kāds sāk balsošanu no šīs veidnes: **Visi grupā**, **Delegāti** vai **Tikai izvēlētie cilvēki**.
+Izmanto **Kas var balsot?**, lai izvēlētos, kura auditorija ir iepriekš atlasīta 2. solī (**Balsotāji**), kad kāds sāk balsošanu no šīs veidnes: **Visi grupā**, **Delegāti** vai **Tikai izvēlētie cilvēki**. Skati [Balsotāju pārvaldība](../manage_voters/).
 
 Citi noklusējuma iestatījumi kontrolē rezultātu redzamību, anonīmu balsošanu, [svērto balsošanu](../weighted_voting/), balss pamatojuma prasības, atgādinājumus, [kvorumu](../quorum/), [balsu īpatsvara prasības](../vote_share_requirements/) un metodei specifisku darbību. Plašāku informāciju skati [Priekšlikumu un aptauju iestatījumi](../settings/).
 

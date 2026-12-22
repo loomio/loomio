@@ -7,11 +7,12 @@ class Api::V1::PollsController < Api::V1::RestfulController
     @poll = load_and_authorize(:poll)
     @show_voter_details = voter_details_visible?
     @show_voter_email = @show_voter_details && @poll.group.admins.exists?(current_user.id)
+    @show_voter_weights = @poll.weighted_voting? && current_user.is_logged_in? && @poll.admins.exists?(current_user.id)
     return render_identified_votes unless @poll.anonymous?
 
     current_user.ability.authorize!(:view_anonymous_voters, @poll)
 
-    voters_eligible = @poll.anonymous_poll_voters
+    voters_eligible = @poll.anonymous_poll_voters.active
     if params[:name].present?
       voters_eligible = voters_eligible.joins(:voter).merge(voters_matching_name)
     end
@@ -46,6 +47,9 @@ class Api::V1::PollsController < Api::V1::RestfulController
           row[:voter_email] = voter.email if @show_voter_email
         end
         row[:vote_cast] = eligible_voter.ballot_submitted if participation_status_visible
+        if @poll.weighted_voting? && (@show_voter_weights || eligible_voter.voter_id == current_user&.id)
+          row[:weight] = VoteWeight.format(eligible_voter.weight)
+        end
         row
       end
     }, root: false
@@ -129,6 +133,25 @@ class Api::V1::PollsController < Api::V1::RestfulController
     respond_with_resource
   end
 
+  def open
+    self.resource = service.open(poll: load_resource, actor: current_user, params: open_params)
+    if resource.errors.empty?
+      respond_with_resource
+    else
+      respond_with_errors
+    end
+  end
+
+  def set_voter_weight
+    voter = service.set_anonymous_voter_weight(
+      poll: load_resource,
+      voter_id: params.require(:voter_id),
+      weight: params.require(:weight),
+      actor: current_user
+    )
+    render json: { voter_id: voter.voter_id, weight: VoteWeight.format(voter.weight) }
+  end
+
   def reopen
     service.reopen(poll: load_resource, params: resource_params, actor: current_user) { |topic_item| @topic_item = topic_item }
     respond_with_resource
@@ -168,7 +191,7 @@ class Api::V1::PollsController < Api::V1::RestfulController
   end
 
   def create
-    self.resource = service.create(params: resource_params, actor: current_user)
+    self.resource = service.create(params: resource_params, actor: current_user) { |topic_item| @topic_item = topic_item }
     respond_with_resource
   end
 
@@ -262,6 +285,24 @@ class Api::V1::PollsController < Api::V1::RestfulController
         row
       end
     }, root: false
+  end
+
+  def open_params
+    source = params[:poll].is_a?(ActionController::Parameters) ? params[:poll] : params
+    source.permit(
+      :opening_at,
+      :closing_at,
+      :notify_recipients,
+      :notify_on_open,
+      :notify_on_closing_soon,
+      :issue_votes_to_new_members,
+      :include_actor,
+      :recipient_audience,
+      :recipient_message,
+      recipient_user_ids: [],
+      recipient_emails: [],
+      recipient_chatbot_ids: []
+    )
   end
 
   def accessible_records

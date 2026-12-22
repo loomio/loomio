@@ -80,6 +80,35 @@ module Ability::Poll
       can_manage_poll.call(poll)
     end
 
+    can :open, ::Poll do |poll|
+      !poll.opened? &&
+      !poll.closed? &&
+      !poll.discarded? &&
+      !poll.topic.locked_at &&
+      can_manage_poll.call(poll)
+    end
+
+    can :manage_anonymous_voter_weights, ::Poll do |poll|
+      poll.anonymous? &&
+      poll.weighted_voting? &&
+      !poll.opened? &&
+      !poll.closed? &&
+      !poll.discarded? &&
+      !poll.topic.locked_at &&
+      !poll.anonymous_votes_cast? &&
+      poll.admins.exists?(user.id)
+    end
+
+    can :remove_anonymous_voter, ::Poll do |poll|
+      poll.anonymous? &&
+      !poll.opened? &&
+      !poll.closed? &&
+      !poll.discarded? &&
+      !poll.topic.locked_at &&
+      !poll.anonymous_votes_cast? &&
+      poll.admins.exists?(user.id)
+    end
+
     can :close, ::Poll do |poll|
       poll.active? &&
       can_manage_poll.call(poll)
@@ -104,7 +133,7 @@ module Ability::Poll
       poll = subject.poll
     end
 
-    return super unless poll && poll.kept? && poll.opened? && !poll.wip? && !poll.active?
+    return super unless poll && poll.kept? && poll.opened? && !poll.active?
     return super if group_disabled_or_discarded?(poll.group) || !eligible_voter?(poll)
 
     I18n.t('errors.voting_closed')
@@ -119,7 +148,7 @@ module Ability::Poll
     return false if poll.group_id && !poll.topic.members_include?(@user)
 
     if poll.anonymous?
-      poll.anonymous_poll_voters.where(ballot_submitted: false).exists?(voter_id: @user.id)
+      poll.anonymous_poll_voters.active.where(ballot_submitted: false).exists?(voter_id: @user.id)
     else
       # Members of open polls get a stance when they join, fixing their vote weight.
       poll.voters_unmasked.exists?(@user.id)

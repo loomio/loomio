@@ -45,7 +45,13 @@ class NotificationAudienceService
     end
 
     if exclude_members
-      member_ids = model.is_a?(Group) ? model.member_ids : (poll || NullPoll.new).voter_ids
+      member_ids = if model.is_a?(Group)
+        model.member_ids
+      elsif poll
+        poll.voters_unmasked.select(:id)
+      else
+        []
+      end
       users = users.where.not(id: member_ids)
     end
 
@@ -61,7 +67,7 @@ class NotificationAudienceService
       group.members
     when /\Adelegates-(\d+)\z/
       id = Regexp.last_match(1).to_i
-      group = group_audience_scope(model).find(id)
+      group = group_for(model).parent_or_self.self_and_subgroups.find(id)
       authorize_group_audience!(model: model, group: group, actor: actor, allow_group_members_autocomplete: false)
       group.delegates
     when "group"
@@ -123,7 +129,10 @@ class NotificationAudienceService
     candidates = []
     # Unsaved discussions and polls preview recipients through their group.
     # Membership invitations exclude this audience through exclude_members.
-    candidates << { id: "group", kind: "group", name: model.name } if model.is_a?(Group)
+    if model.is_a?(Group)
+      candidates << { id: "group", kind: "group", name: model.name }
+      candidates << { id: "delegates-#{model.id}", kind: "delegates", name: model.name }
+    end
     topic = topic_for(model)
     poll = poll_for(model)
 

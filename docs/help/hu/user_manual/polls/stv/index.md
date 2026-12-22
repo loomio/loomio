@@ -1,14 +1,14 @@
 ---
-title: STV-választások
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Választás
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -21,9 +21,9 @@ sections:
   exporting-ballots: 582555dd13633bf0
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
-  introduction: f506f60e0a9beacb
-  when-to-use-stv: de2a208d7e50fc4c
-  creating-an-stv-election: 98a59f39733ca69f
+  introduction: 9f1d43aac76d7b4b
+  when-to-use-stv: a7732d2758bf4237
+  creating-an-stv-election: 28ff88e549661136
   number-of-seats: 1806d30629f8ba7a
   counting-method: 90fe8e383deadd8d
   quota-type: 302f1e8e2655f571
@@ -35,38 +35,38 @@ generated:
   round-by-round-details: 52a2ce369d1e0d95
   exporting-ballots: aeed7970ab0bc490
   share-an-outcome: a0be500fa1eda6ac
-title_source: cd3e1a4cdc2456a6
-title_generated: 67607ab7fbcfa361
+title_source: 4e5c805d417e4c1e
+title_generated: 286ca3786012a2d5
 ---
 
 <!-- translation-section: introduction -->
 
-# STV-választások
+# Választás
 
-Az **egyetlen átruházható szavazat (STV)** olyan rangsoroláson alapuló szavazási mód, amellyel egy vagy több jelöltet lehet megválasztani a jelöltek közül. Több jelölt megválasztásakor arányos képviseletet biztosít, így a megválasztott jelöltek tükrözik a szavazók eltérő nézeteit. Egyetlen jelölt megválasztásakor azonnali kieséses szavazásként működik.
+A Loomio **Választás** szavazása az **egyetlen átruházható szavazat (STV)** módszerét használja, amely olyan rangsoroláson alapuló szavazási mód, amellyel egy vagy több jelöltet lehet megválasztani a jelöltek közül. Több jelölt megválasztásakor arányos képviseletet biztosít, így a megválasztott jelöltek tükrözik a szavazók eltérő nézeteit. Egyetlen jelölt megválasztásakor azonnali kieséses szavazásként működik.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Mikor használj STV-t?
+## Mikor használj Választást?
 
-Használj STV-választást, ha:
+Használj Választást, ha:
 
 - **Bizottságot, testületet vagy küldötteket** szeretnél választani a jelöltek közül
 - **Arányos képviseletet** szeretnél biztosítani, amelyben a kisebbségi irányzatok a támogatottságukkal arányos számú helyet szerezhetnek
 - **Egyetlen jelöltet** szeretnél megválasztani azonnali kieséses szavazással, amelyben a legkevesebb szavazatot kapó lehetőségre adott szavazatok a szavazók következőként rangsorolt lehetőségeire szállnak át, amíg az egyik lehetőség meg nem szerzi a többséget
 
 >[!NOTE]
->Az STV **nem** azonos a Loomio [Rangsorolás szavazásával](/en/user_manual/polls/rank). A Rangsorolás az összes lehetőség pontszámait összeadva állítja elő az összesített preferenciasorrendet. Az STV kiesési köröket és szavazatátruházást használ, és egy vagy több jelölt megválasztására is alkalmas.
+>Az STV **nem** azonos a Loomio [Rangsorolás szavazásával](/en/user_manual/polls/rank). A rangsorolás az összes lehetőség pontszámait összeadva állítja elő az összesített preferenciasorrendet. Az STV kiesési köröket és szavazatátruházást használ, és egy vagy több jelölt megválasztására is alkalmas.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## STV-választás létrehozása
+## Választás létrehozása
 
-Szavazás indításakor válaszd ki az **STV választás** típust, majd add hozzá a jelölteket a szavazás lehetőségeiként. A szavazást a **helyek számának**, a **számlálási módszernek** és a **kvóta típusának** beállításával szabhatod testre.
+Szavazás indításakor válaszd ki a **Választás** típust, majd add hozzá a jelölteket a szavazás lehetőségeiként. A választást a **helyek számának**, a **számlálási módszernek** és a **kvóta típusának** beállításával szabhatod testre.
 
 Ebben a példában az All Hands Sailing Club három bizottsági tagot választ kétéves megbízatásra. Az űrlap ismerteti a feladatkört, felsorol öt jelöltet, és skót STV-t használ Droop-kvótával.
 
-![Az STV választás űrlapja három hellyel, skót STV-vel, Droop-kvótával és öt jelölttel](form.png)
+![A Választás űrlapja három hellyel, skót STV-vel, Droop-kvótával és öt jelölttel](form.png)
 
 <!-- translation-section: number-of-seats -->
 

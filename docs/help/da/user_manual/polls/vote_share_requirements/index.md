@@ -3,22 +3,22 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  detailed-example: 6d0ad050c296a5ae
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: a38d482f9a54ea77
   eligible-voters-and-votes-cast: 2fdde171d67ed5ea
   different-vote-share-requirements: 74df4633f5bfb3ba
-  detailed-example: 021e6efbfc416ea3
-  exclude-from-votes-cast: cc248769e1d7131b
+  detailed-example: 53f0515231ab9f5c
+  exclude-from-votes-cast: a6b6c072fb249cb0
 title: Krav til stemmeandel
 title_source: a654891ca817844e
 title_generated: 778ab67ce1681a57
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
   eligible-voters-and-votes-cast: use "kvorum" instead of "quorum" for "quorum"
@@ -52,7 +52,7 @@ Ved [vægtet afstemning](/en/user_manual/polls/weighted_voting) bruges stemmevæ
 
 ## Udelad en mulighed fra afgivne stemmer
 
-Markér **Udelad fra afgivne stemmer** på en svarmulighed – oftest **Stemmer blankt** – når dine regler tæller blanke stemmer med i deltagelse og kvorum, men holder dem ude af procentdelen af afgivne stemmer.
+Markér **Tæl kun med i kvorum** på en **Stemmer blankt**-mulighed, når dine regler tæller blanke stemmer med i deltagelse og kvorum uden at udvande procentdelen af afgivne stemmer for andre muligheder.
 
 I et forslag med **Ja**, **Nej** og **Stemmer blankt** betyder det for eksempel, at hvis du udelader **Stemmer blankt** fra afgivne stemmer og indstiller **Ja** til **Mere end 50% af Afgivne stemmer**, vedtages forslaget, når flere stemmer **Ja** end **Nej**, uanset hvor mange der vælger **Stemmer blankt**. Alle, der vælger **Stemmer blankt**, tæller stadig med i deltagelse og kvorum.
 
@@ -80,14 +80,14 @@ Du kan også tilføje krav til en [afstemningsskabelon](/en/user_manual/polls/po
 
 All Hands Sailing Club stemmer om et vedtægtsforslag om at fastsætte det årlige kontingent for 2026–27 til $165 standard og $75 for studerende og ved økonomisk trængsel. Fem udvalgsmedlemmer er berettigede til at stemme.
 
-Klubbens vedtægter kræver, at mindst 75 procent af de berettigede vælgere er enige. Ryan redigerer forslagets mulighed **Enig**, aktiverer dens krav til stemmeandel og indstiller det til **Mindst 75% af Berettigede vælgere**.
+Klubbens vedtægter kræver et **kvorum på 60 procent** (mindst tre ud af fem medlemmer stemmer) og **mindst 75 procent af de afgivne stemmer** som Enig. Ryan redigerer forslagets mulighed **Enig**, aktiverer dens krav til stemmeandel og indstiller det til **Mindst 75% af Afgivne stemmer**.
 
-![Muligheden Enig med krav om mindst 75 procent af de berettigede vælgere, som viser vælgeren for Berettigede vælgere og Afgivne stemmer](./agree-vote-option.png)
+![Muligheden Enig med krav om mindst 75 procent af de afgivne stemmer, som viser vælgeren for Afgivne stemmer og Berettigede vælgere](./agree-vote-option.png)
 
-Ryan angiver også et kvorum på 60 procent. Ryan og Jo stemmer Enig. Alle afgivne stemmer støtter forslaget, men de repræsenterer kun 40 procent af de berettigede vælgere, så ingen af kravene er opfyldt.
+Ryan angiver også et kvorum på 60 procent. Ryan og Jo stemmer Enig. **Enig** når 100 procent af de afgivne stemmer – hvilket opfylder kravet til stemmeandel på 75 procent – men deltagelsen er kun 40 procent, så kvorummet på 60 procent er endnu ikke nået.
 
-![To ud af fem personer har stemt Enig, og ingen af kravene er opfyldt](./first-vote-breakdown.png)
+![To ud af fem personer har stemt Enig, hvilket opfylder kravet til stemmeandel på 75 procent, men ikke kvorummet på 60 procent](./first-vote-breakdown.png)
 
-Hannah og Tessa stemmer derefter Enig, mens Liam stemmer Uenig. Alle fem personer har stemt, så kvorummet er nået, og fire ud af fem berettigede vælgere er enige. Enigheden på 80 procent overstiger kravet til stemmeandel på 75 procent, så begge krav vises med grønne flueben.
+Hannah og Tessa stemmer derefter Enig, mens Liam stemmer Uenig. Alle fem personer har stemt (100 procent deltagelse, hvilket opfylder kvorummet på 60 procent), og fire ud af fem afgivne stemmer er Enig (80 procent, hvilket overstiger kravet til stemmeandel på 75 procent), så begge krav vises med grønne flueben.
 
 ![Alle fem personer har stemt, og begge krav er opfyldt](./final-vote-breakdown.png)

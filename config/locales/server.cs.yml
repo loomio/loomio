@@ -259,38 +259,38 @@ cs:
       process_subtitle: Najdi nejoblíbenější možnost
       process_subtitle_v2: Zjisti oblíbenost anketou s výběrem jedné či více možností
       process_introduction: <p>Najdi nejoblíbenější možnost či možnosti anketou s výběrem jedné či více možností.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#simple-poll">Více o jednoduché anketě</a>.</p>
-      process_introduction_v2: <p><strong>Výběr</strong> ti pomůže najít nejoblíbenější možnost. Účastníci vybírají ze seznamu — můžeš nastavit, zda vyberou jednu, nebo více možností.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Více o Výběru</a>.</p>
       title: Na co se má zaměřit naše strategie?
       details: <h3 id="what-is-this-poll-about"><strong>O čem je tato anketa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co od lidí žádáš?</strong></h3><p></p><p>Vyber možnosti, které preferuješ.</p>
+      process_introduction_v2: <p><strong>Výběr z možností</strong> ti pomůže najít nejoblíbenější možnost. Účastníci vybírají ze seznamu – můžeš nastavit, zda zvolí jednu, nebo více možností.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Více o výběru z možností</a>.</p>
     score_poll:
       process_subtitle: Zjisti míru podpory každé možnosti
       process_subtitle_v2: Zjisti míru podpory každé možnosti
       process_subtitle_v3: Požádej hlasující, ať ohodnotí, jak moc podporují každou možnost
       process_introduction: <p>Bodování použij, když chceš zjistit, jak moc si lidé jednotlivé možnosti přejí, preferují je nebo je zajímají.</p><p><span>Účastníci hodnotí každou možnost přidělením bodů pomocí posuvníku na stupnici.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Více o bodování</a>.</p>
-      process_introduction_v2: <p><strong>Hodnocení</strong> ti umožní zjistit míru podpory každé možnosti ve skupině. Účastníci hodnotí každou možnost přidělením bodů na posuvné stupnici, takže uvidíš, co lidé preferují i o kolik.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#score-poll">Více o bodování</a>.</p>
       title: Hodnocení toho, jak se v naší organizaci rozhoduje
       details: <h3 id="what-is-this-poll-about"><strong>O čem je tato anketa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co od lidí žádáš?</strong></h3><p></p><p>Vyber možnosti, které preferuješ.</p>
+      process_introduction_v2: <p><strong>Hodnoticí anketa</strong> ti umožní změřit míru podpory skupiny pro jednotlivé možnosti. Účastníci hodnotí každou možnost přidělením bodů na posuvné stupnici, takže vidíš nejen to, co lidé upřednostňují, ale i nakolik.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#score-poll">Přečti si více o hodnoticí anketě</a>.</p>
     dot_vote:
       process_subtitle: Rozděl přidělené body a zjisti priority
       process_subtitle_v2: Zjisti priority, když jsou nutné kompromisy
-      process_subtitle_v3: Zjisti priority, když jsou nutné kompromisy. Známé také jako rozdělení bodů.
       process_introduction: <p>Rozdělení bodů lze použít k rozdělení omezeného zdroje mezi více možností. Oproti jednoduché anketě pomáhá účastníkům zohlednit omezení při výběru možností.</p><p>Každý účastník dostane určitý počet bodů k rozdělení.</p><p>Účastníci mohou přidělit všechny body jedné možnosti nebo je rozdělit mezi více možností.</p><p>Účastníci nesmí překročit přidělený počet bodů, a proto musí jejich rozdělení pečlivě zvážit.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#dot-vote">Více o rozdělení bodů</a>.</p>
-      process_introduction_v2: <p><strong>Rozdělení</strong> ti pomůže pochopit priority skupiny, když jsou nutné kompromisy. Každý účastník dostane určitý počet bodů k rozdělení mezi možnosti — může dát všechny jedné možnosti nebo je rozdělit mezi několik. Protože je bodů omezený počet, každý přidělený bod skutečně ukazuje prioritu.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#dot-vote">Více o Rozdělení</a>.</p>
       title: Výběr témat pro naši konferenci
       details: <h3 id="what-is-this-poll-about"><strong>O čem je tato anketa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co od lidí žádáš?</strong></h3><p></p><p>V této anketě máš určitý počet bodů, které můžeš rozdělit mezi možnosti, které preferuješ. Můžeš dát všechny body jedné možnosti nebo je rozdělit.</p>
+      process_subtitle_v3: Rozděl rozpočet bodů a zjisti priority
+      process_introduction_v2: <p><strong>Rozdělení bodů</strong> ti pomůže pochopit priority skupiny, když je potřeba dělat kompromisy. Každý účastník dostane rozpočet bodů, který může rozdělit mezi možnosti — všechny body může dát jedné možnosti, nebo je rozložit mezi několik. Protože je počet bodů omezený, každý přidělený bod jasně ukazuje prioritu.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#dot-vote">Přečti si více o rozdělení bodů</a>.</p>
     ranked_choice:
       process_subtitle: Zjisti pořadí možností podle preferencí
       process_subtitle_v2: Zjisti pořadí preferencí skupiny
       process_subtitle_v3: Seřaď možnosti od nejvíce po nejméně preferovanou
       process_introduction: <p>Seřazení možností se hodí, když máš hodně možností nebo pořádáš volby.</p><p>Hlasující přetahováním seřadí možnosti podle svých preferencí.</p><p>Výsledky se zobrazí v pořadí podle preferencí.</p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Více o seřazení možností</a>.</p>
-      process_introduction_v2: <p><strong>Seřazení</strong> ukáže pořadí preferencí skupiny. Účastníci přetahováním seřadí možnosti od nejvíce po nejméně preferovanou a výsledky ukážou celkové pořadí.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Více o Seřazení</a>.</p>
       title: Zvolit členy správní rady
       details: <h3 id="what-is-this-poll-about"><strong>O čem je tato anketa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Proč je to důležité?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Co mají lidé udělat?</strong></h3><p></p><p>Hlasuj seřazením možností podle svých preferencí.  Vyhrává možnost, která ve výsledcích skončí první.</p>
+      process_introduction_v2: <p><strong>Seřazení možností</strong> ukáže pořadí preferencí skupiny. Účastníci přetahováním seřadí možnosti od nejvíce po nejméně preferovanou a výsledky zobrazí celkové pořadí.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#ranked-choice">Více o seřazení možností</a>.</p>
     stv:
-      process_subtitle: Zvolit více vítězů poměrným hlasováním
-      process_introduction: <p>STV (jeden přenosný hlas) je metoda poměrného zastoupení pro volby s více vítězi. Hlasující seřadí kandidáty podle svých preferencí. Kandidáti, kteří dosáhnou kvóty hlasů, jsou zvoleni. Přebytečné hlasy a hlasy vyřazených kandidátů se převádějí podle dalších preferencí.</p><p>Nastav počet míst, metodu sčítání (skotská nebo Meekova) a typ kvóty (Droopova nebo Hareova). Výsledky ukazují přehled převodů hlasů v jednotlivých kolech.</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">Více o volbách STV</a>.</p>
       title: Zvolit členy výboru
       details: <h3 id="what-is-this-election-about"><strong>O čem jsou tyto volby?</strong></h3><p></p><h3 id="how-many-seats"><strong>Kolik míst se obsazuje?</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>Kdo kandiduje?</strong></h3><p></p><p>Hlasuj přetažením kandidátů do pořadí podle svých preferencí. Na 1. místo patří tvůj nejvíce preferovaný kandidát. Můžeš seřadit libovolný počet kandidátů.</p>
+      process_subtitle: Zvol jednoho nebo více vítězů pomocí jednoho přenosného hlasu (STV)
+      process_introduction: <p>STV (jeden přenosný hlas) je metoda poměrného zastoupení pro volby s více vítězi. Hlasující seřadí kandidáty podle svých preferencí. Kandidáti, kteří dosáhnou volební kvóty, jsou zvoleni a přebytečné hlasy nebo hlasy vyřazených kandidátů se přenášejí na další preference.</p><p>Nastav počet míst, metodu sčítání (skotskou nebo Meekovu) a typ kvóty (Droopovu nebo Hareovu). Výsledky ukazují přehled po jednotlivých kolech, jak se hlasy přenášely.</p><p><a target="_blank" href="/docs/en/user_manual/polls/stv">Přečti si více o volbách</a>.</p>
     time_poll:
       process_subtitle: Najít nejlepší termín schůzky
       process_subtitle_v2: Zjistit, kdy mají lidé čas
@@ -513,6 +513,7 @@ cs:
       templates_cannot_close: Šablony nelze uzavřít
       opening_at_before_closing_at: Datum zahájení musí být před datem uzavření
       poll_options_dont_match: Kvůli chybě v Loomiu se tvůj hlas neuložil. Pracujeme na opravě. Načti stránku znovu a zkus to ještě jednou.
+      must_have_voters: Před otevřením musí být alespoň jeden hlasující
     export:
       title: Název
       author: Autor

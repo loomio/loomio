@@ -231,14 +231,14 @@ be:
     proposal: прапанова
     count: запіс ахвотных
     check: праверка меркаванняў
-    poll: апытанне
     dot_vote: размеркаванне балаў
     meeting: апытанне пра час
     ranked_choice: рэйтынгавы выбар
-    stv: выбары па STV
-    score: ацэначнае апытанне
     question: раўнд пытанняў
     event: падзея
+    poll: множны выбар
+    stv: выбары
+    score: ацэначнае апытанне
   mention_notifications_count:
     nobody_will_be_notified: Ніхто не будзе апавешчаны
     one_person_will_be_notified: 1 чалавек атрымае апавяшчэнне
@@ -1183,6 +1183,8 @@ be:
       added_none: Нікога не дададуць.
       group_title: "%{name} (%{count} чалавек)"
       click_group_to_see_individuals: Націсніце на групу, каб убачыць асобных людзей
+      added_without_notification: "%{count} чалавек будуць дададзены без апавяшчэння."
+      added_without_notification_singular: 1 чалавек будзе дададзены без апавяшчэння.
     members_list:
       title: Агулены з
       last_notified: Апавешчаны
@@ -2213,14 +2215,14 @@ be:
     check_title: Праверка меркаванняў
     poll_title: Апытанне
     meeting: Сустрэча
-    score_title: Ацэначнае апытанне
     dot_vote_title: Галасуйце
     meeting_title: Апытанне пра час
     ranked_choice_title: Рэйтынгавы выбар
-    stv_title: Выбары па STV
     majority_title: Большасць
     gradients_of_agreement_title: Градыенты згоды
     event_title: Падзея
+    score_title: Ацэначнае апытанне
+    stv_title: Выбары
   poll_option_form:
     thumb_up: Палец уверх
     thumb_down: Палец уніз
@@ -2233,9 +2235,7 @@ be:
     icon: Значок
     meaning: Значэнне
     please_select_an_icon: Калі ласка, выберыце значок
-    meaning_hint: Адно ці два сказы, якія тлумачаць, што азначае выбар гэтай опцыі. Неабавязкова.
     prompt: Запыт на прычыну
-    prompt_hint: Пытанне, якое заклікае выбаршчыкаў падзяліцца сваімі разважаннямі або перагледзець сваю пазіцыю. Неабавязкова.
     of: з
     at_least: Прынамсі
     no_more_than: Не больш за
@@ -2269,10 +2269,6 @@ be:
     less_than: Менш за
     must_be_less_than_100: Павінна быць менш за 100%
     must_be_greater_than_0: Павінна быць больш за 0%
-    exclude_from_votes_cast: Выключыць з аддадзеных галасоў
-    exclude_from_votes_cast_hint: Усё яшчэ ўлічваецца ў кворум, але выключаецца з «% аддадзеных галасоў»
-    exclude_from_vote_weight_cast_hint: Усё яшчэ ўлічваецца ў кворум, але выключаецца з «% аддадзенай вагі голасу»
-    excluded_from_votes_cast: Выключана з аддадзеных галасоў
     requirement_excluding: "%{requirement} (без уліку %{excluded})"
     name_gt_eligible_vote_weight: "%{name} патрабуе больш за %{percent}% даступнай вагі голасу"
     name_lt_eligible_vote_weight: "%{name} павінна атрымаць менш за %{percent}% даступнай вагі голасу"
@@ -2286,6 +2282,11 @@ be:
     name_gt_voter_percent: "%{name} патрабуе больш за %{percent}% выбаршчыкаў, якія маюць права голасу"
     name_lt_score_percent: "%{name} павінна атрымаць менш за %{percent}% аддадзеных галасоў"
     name_lt_voter_percent: "%{name} павінна атрымаць менш за %{percent}% выбаршчыкаў, якія маюць права голасу"
+    meaning_hint: 'Неабавязкова: сказ ці два пра тое, што азначае выбар гэтага варыянту'
+    prompt_hint: Неабавязковая падказка для выбаршчыкаў пры тлумачэнні свайго голасу
+    exclude_from_votes_cast: Улічваць толькі для кворуму
+    exclude_from_votes_cast_hint: Не змяншае працэнты іншых варыянтаў
+    excluded_from_votes_cast: Улічваецца толькі для кворуму
   poll_common:
     write_your_response: Напішыце ваш адказ
     rank_at_least_one_candidate: Ранжыруйце хаця б адну кандыдатуру
@@ -2533,6 +2534,7 @@ be:
     for_this_poll_type_to_be_valid: 'Каб гэты %{poll_type} быў дзейсным:'
     votes_have_different_weights: Галасы ў гэтым апытанні маюць розную вагу, таму некаторыя з іх маюць большую вагу, чым іншыя.
     no_voters_yet: У гэты %{poll_type} пакуль не дадалі выбаршчыкаў.
+    voting_not_open_yet: Галасаванне яшчэ не адкрыта
   poll_common_collapsed:
     by_who: ад %{name}
   poll_common_calendar_invite:
@@ -2620,11 +2622,8 @@ be:
     closing_hour: Час закрыцця
     invalid_date: Няправільная дата
   poll_common_opening_at_field:
-    voting_opens_immediately: Галасаванне адкрываецца адразу
     opening_date: Дата адкрыцця
     opening_hour: Час адкрыцця
-    scheduled_hint: Апытанне будзе бачным, але галасаваць за яго нельга будзе да адкрыцця.
-    draft_hint: Гэтае апытанне будзе захавана як чарнавік. Усталюйце дату адкрыцця або пастаўце галачку насупраць «Галасаванне адкрываецца неадкладна», калі будзеце гатовыя пачаць галасаванне.
   poll_card:
     poll_type_by_name: "%{poll_type} ад %{name}"
     started_by: Пачата %{name}
@@ -2694,8 +2693,6 @@ be:
     quorum_tip_vote_share_requirement: 'Парада: Вы таксама можаце ўказаць узровень згоды, неабходны для прыняцця прапановы. Змяніць опцыю, каб вызначыць патрабаванне да долі галасоў'
     deadline: Тэрмін
     how_much_time_to_vote: Колькі часу вы дасце людзям прагаласаваць?
-    voting_duration: Працягласць
-    voting_duration_hint: Калі пачынаецца галасаванне, а калі заканчваецца?
     notify_everyone_when_poll_starts: Паведаміць усім, калі пачнецца %{poll_type}
     option_has_votes_confirm_delete: Некаторыя людзі прагаласавалі за гэты варыянт, вы ўпэўненыя, што хочаце яго выдаліць?
     example_title: Прыклад загалоўка
@@ -2705,7 +2702,6 @@ be:
     advanced_settings: Пашыраныя налады
     show_advanced_settings: Паказаць пашыраныя налады
     hide_advanced_settings: Схаваць пашыраныя налады
-    more_settings: Больш налад
     choose_at_least: Выберыце хаця б
     choose_at_most: Выберыце максімум
     please_review_the_form: Калі ласка, праглядзіце форму
@@ -2731,21 +2727,22 @@ be:
       question_hint: Запрашаем вас задаваць пытанні і каментаваць вашу прапанову
       show_thumbs: Вялікі палец
       show_thumbs_hint: Выбаршчыкі выбіраюць вялікі палец уверх, уніз, убок або руку ўверх
-      choose: Выбар
       simple_poll: Простае апытанне
       choose_hint: Выбаршчыкі выбіраюць найлепшы варыянт (або варыянты)
-      score: Ацэнка
       score_hint: Выбаршчыкі прысвойваюць бал кожнаму варыянту
-      allocate: Размеркаванне
       allocate_hint: Выбаршчыкі размяркоўваюць пэўную колькасць балаў паміж варыянтамі
-      rank: Ранжыраванне
       ranked_choice: Рэйтынгавы выбар
       ranked_choice_hint: Выбаршчыкі расстаўляюць варыянты ў парадку ад найбольш пераважнага да найменш пераважнага
-      stv: Выбары па STV
-      stv_hint: Абярыце некалькіх пераможцаў прапарцыйна, выкарыстоўваючы адзіны перадаваемы голас
       time: Час
       time_poll: Апытанне пра час
       time_poll_hint: Выбаршчыкі паказваюць, калі яны гатовыя сустрэцца
+      choose: Множны выбар
+      rank: Рэйтынгавы выбар
+      score: Ацэначнае апытанне
+      allocate: Размеркаванне балаў
+      stv: Выбары
+      stv_hint: Абярыце аднаго або некалькіх пераможцаў метадам адзінага перадавальнага голасу (STV)
+      event_rsvp: Пацвярджэнне ўдзелу ў падзеі
     process: Працэс
     process_name: Назва шаблону
     process_name_hint: Як называецца гэты шаблон? Напрыклад, парады па ролі, праверка тэмпературы, зацвярджэнне пратаколу
@@ -2777,9 +2774,6 @@ be:
     stance_reason_disabled: Інвалід
     stance_reason_is_required: Калі ласка, патлумачце прычыну вашага голасу
     limit_reason_length: Абмежаваць прычыну максімум 500 сімваламі
-    save_poll: Захаваць апытанне
-    start_poll_type: Пачатак %{poll_type}
-    create_poll_type: Стварыць %{poll_type}
     share_poll_type: Падзяліцца %{poll_type}
     who_may_vote: Хто можа галасаваць у гэтым %{poll_type}?
     update: Абнаўленне
@@ -2790,7 +2784,6 @@ be:
     notify_voters_when_voting_opens: Паведаміць выбаршчыкам аб пачатку галасавання
     voters_notified_when_opens: Выбаршчыкі будуць апавешчаныя аб пачатку галасавання
     poll_type_created: "%{poll_type} створаны"
-    poll_type_started: "%{poll_type} пачаўся"
     poll_type_updated: "%{poll_type} абноўлены"
     reason_prompt: Запыт на прычыну
     each_option_has_own_reason_prompt: Кожны варыянт мае свой уласны падказчык прычыны. Адрэдагуйце варыянт, каб праглядзець або змяніць яго падказку.
@@ -2829,7 +2822,6 @@ be:
     set_all_vote_weights_the_same: Устанавіць аднолькавую вагу галасоў для ўсіх
     member_vote_weights_hint: Выбаршчыкі, якія не маюць бягучага членства ў групе, атрымліваюць вагу голасу, роўную 1
     weighted_voting: Узважанае галасаванне
-    weighted_voting_is_not_available_with_anonymous_voting: Узважанае галасаванне недаступнае пры ананімным галасаванні
     use_weighted_voting: Выкарыстоўвайце ўзважанае галасаванне
     weighted_voting_off_warning: Адключэнне ўзважанага галасавання ўстанаўлівае вагу кожнага голасу роўнай 1. Усе вагі галасоў, якія вы змянілі для гэтага апытання, будуць страчаны.
     weighted_voting_on_group: Уключэнне ўзважанага галасавання капіюе вагу галасоў кожнага ўдзельніка па змаўчанні. Іншыя выбаршчыкі атрымліваюць вагу галасоў, роўную 1.
@@ -2848,6 +2840,31 @@ be:
     new_group_members_receive_votes: Новыя ўдзельнікі групы аўтаматычна атрымліваюць голас
     new_thread_members_receive_votes: Новыя ўдзельнікі тэмы аўтаматычна атрымліваюць голас
     no_delegates_in_group_hint: У гэтым шаблоне па змаўчанні выбраны дэлегаты, але ў гэтай групе пакуль няма ўдзельнікаў, пазначаных як дэлегаты.
+    anonymous_weighted_voting_note: Пры ананімным галасаванні ў выніках паказваюцца толькі ўзважаныя сумы, а вагі галасоў блакіруюцца пасля адкрыцця галасавання. Адметныя або вялікія вагі ўсё яшчэ могуць паказаць, як прагаласавалі асобныя людзі.
+    wizard_steps_label: Крокі налады апытання
+    wizard_step_details: Падрабязнасці
+    wizard_step_voters: Выбаршчыкі
+    wizard_step_open_and_close: Адкрыццё і закрыццё
+    next_voters: 'Далей: Выбаршчыкі'
+    next_open_and_close: 'Далей: Адкрыццё і закрыццё'
+    open_and_close: Адкрыццё і закрыццё
+    change_closing_time: Змяніць час закрыцця
+    when_does_voting_open: Калі адкрываецца галасаванне?
+    when_does_voting_close: Калі закрываецца галасаванне?
+    voting_opened_at: Галасаванне адкрыта %{time}
+    open_voting: Адкрыць галасаванне
+    open_voting_now: Адкрыць галасаванне зараз
+    schedule_opening_time: Запланаваць час адкрыцця
+    schedule_voting: Запланаваць галасаванне
+    save_as_draft_open_later: Захаваць як чарнавік (адкрыць пазней)
+    save_draft: Захаваць чарнавік
+    poll_saved_as_draft: Захавана як чарнавік
+    save_as_draft_hint: Апытанне будзе захавана неадкрытым без апавяшчэння каго-небудзь. Вы зможаце змяніць падрабязнасці, наладзіць вагі галасоў і адкрыць галасаванне, калі будзеце гатовы.
+    custom_weights_draft_hint: Каб задаць уласныя вагі галасоў да адкрыцця галасавання, выберыце «Захаваць як чарнавік» на наступным кроку.
+    direct_poll_self_voter_hint: Вас аўтаматычна дададуць у спіс выбаршчыкаў. Дадайце па імені або электроннай пошце ўсіх астатніх, каго хочаце запрасіць.
+    add_voters_before_opening: Дадайце хаця б аднаго выбаршчыка перад адкрыццём галасавання
+    voting_opened: Галасаванне адкрыта
+    voting_scheduled: Галасаванне запланавана
   poll_proposal_form:
     start_header: Пачаць прапанову
     edit_header: Рэдагаваць прапанову
@@ -2915,7 +2932,6 @@ be:
   poll_meeting_time_field:
     add_time_slot: Дадаць часовы інтэрвал
     new_time_slot: Новы часовы інтэрвал
-    closing_hour: Гадзіна закрыцця
   poll_proposal_vote_form:
     default_reason_placeholder: Калі ласка, растлумачце свае разважанні
     abstain_reason_placeholder: Паведаміце людзям, чаму вы адмаўляецеся ад гэтага рашэння

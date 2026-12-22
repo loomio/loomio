@@ -1,27 +1,27 @@
 ---
 title: Rangsorolás
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
   introduction: 89f94bbf5b123b61
-  when-to-use-rank: 6b8fbabeb581d8b5
+  when-to-use-rank: 5d9bd4227aae6fbe
   example-rank-bottle-designs: dc711d1133097e7f
   set-up-the-poll: 20f43ae66e52f041
   vote: cdfa8e05b6bb69bc
   read-the-results: 68417734a66deaaf
   share-an-outcome: f8203e244e5a17c0
-title_source: a4130d7d2c3a137f
+title_source: 256dc1a57370350e
 title_generated: 98d255cecd22db1c
 ---
 
@@ -43,7 +43,7 @@ Használd a Rangsorolást, ha számít a preferenciák sorrendje, és egyetlen �
 - tartalék lehetőségek kiválasztása az elsődleges lehetőség mellett; vagy
 - egy hosszú lista szűkítése egy rövidebb, rendezett listára.
 
-A Rangsorolás pontok alapján állítja fel a sorrendet, nem arányos képviseletet biztosít. Ha több embert szeretnél megválasztani úgy, hogy a szavazók különböző csoportjai képviselethez jussanak, használj [STV-választást](/en/user_manual/polls/stv/).
+A Rangsorolás pontok alapján állítja fel a sorrendet, nem arányos képviseletet biztosít. Ha egy vagy több embert szeretnél megválasztani az egyetlen átruházható szavazat (STV) módszerével, használj [Választást](/en/user_manual/polls/stv/).
 
 <!-- translation-section: example-rank-bottle-designs -->
 

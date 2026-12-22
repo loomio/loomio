@@ -212,7 +212,7 @@ class InitialPageDataTest < ActionDispatch::IntegrationTest
     [nil, topics(:discussion_topic).id].each do |topic_id|
       poll = PollService.create(params: {
         title: 'Initial poll window', poll_type: 'proposal', topic_id: topic_id,
-        poll_option_names: %w[Agree Disagree], closing_at: 3.days.from_now
+        poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 3.days.from_now
       }, actor: user)
       [false, true].each do |closed|
         PollService.close(poll: poll, actor: user) if closed

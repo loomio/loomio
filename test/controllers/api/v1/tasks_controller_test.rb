@@ -63,7 +63,7 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
       params: {
         topic_id: topic.id, title: "Author poll", poll_type: "proposal",
         details: checklist_html(text: "Author poll item"), details_format: "html",
-        poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now
+        poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 1.day.from_now
       },
       actor: @author
     )
@@ -349,7 +349,7 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
     comment = CommentService.create(comment: Comment.new(parent: topic.topicable, body: html, body_format: 'html'), actor: actor)
     poll = PollService.create(params: {
       topic_id: topic.id, title: 'Checklist record routing', poll_type: 'proposal',
-      details: html, details_format: 'html', poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now
+      details: html, details_format: 'html', poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: actor)
     PollService.close(poll: poll, actor: actor)
     outcome = OutcomeService.create(outcome: Outcome.new(poll: poll, statement: html, statement_format: 'html'), actor: actor)
@@ -422,7 +422,7 @@ class Api::V1::TasksControllerTest < ActionController::TestCase
     topic.update!(polls_one_at_a_time: false)
     poll = PollService.create(params: {
       topic_id: topic.id, title: 'Batch visibility poll', poll_type: 'proposal',
-      details: 'Poll details', details_format: 'html', poll_option_names: %w[Agree Disagree], closing_at: 1.day.from_now
+      details: 'Poll details', details_format: 'html', poll_option_names: %w[Agree Disagree], opening_at: Time.current, closing_at: 1.day.from_now
     }, actor: @author)
     PollService.close(poll: poll, actor: @author)
     outcome = OutcomeService.create(outcome: Outcome.new(poll: poll, statement: 'Outcome statement', statement_format: 'html'), actor: @author)

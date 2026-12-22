@@ -1,56 +1,62 @@
 ---
 title: Impostazioni
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: 4dfc411e9ec40783
-  setting-up-a-proposal-or-poll: 9e0347d976f79179
-  proposal-and-poll-templates: a5eba2fc53c4cfff
-  add-content: 6811509f271e7050
-  voting-options: b47ac1f6083b1a21
-  edit-voting-options: 62c5302c9244cb78
-  opening-time: fb9825029ffac66d
-  more-settings: '09680b2824446948'
-  reminder: 673e6181f026afe0
-  anonymous-voting: 70e89af6ff170bc8
-  vote-reason: 7a344a90df78511e
-  hide-results: a59502626d4b75c6
-  managing-polls: 44d457c956ea2ae5
-  edit-poll: d544d21f39ce060f
+  introduction: 9115902e6fca447b
+  add-content: e3c7c62bb0425b9d
+  voting-options: 21a5a182cf6ae979
+  edit-voting-options: a72bf7042ff1898c
+  reminder: be3d4e7f9c1e3e29
+  anonymous-voting: e95c834d072182a3
+  vote-reason: b5e9bad6c0539705
+  hide-results: 70edb487a1a04223
+  managing-polls: ba0aa9f0f1421ef5
+  edit-poll: c3ad4afdb94744ec
   notification-history: d74b1b46e1d493c9
-  export-poll: d94d6cba846d9b25
+  export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
-  delete: 6c23f5be74bf5b7f
+  delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
   save-as-template: 2ddaebfb13ea40e4
-  who-can-vote: ed1f0dd8bef42c67
-  editing-settings-before-voting-opens: a3e52c6542c3eb4c
+  editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
+  step-1-details: a787b535329cc1a7
+  poll-settings: 232775bd14deff83
+  weighted-voting: e58747a73ac730f0
+  quorum: 4a03e782f0049b22
+  shuffle-options: 4384f5e093ba1536
+  step-2-voters: 8a64396289cdeed7
+  step-3-open-and-close: c89120bde7b824b4
+  open-change-closing-time-close-and-reopen: a12679ecceeceae5
 generated:
-  introduction: 25ad85862596bf65
-  setting-up-a-proposal-or-poll: 35ef8639f23a61f8
-  proposal-and-poll-templates: 76459d5559494b25
-  add-content: 6d8ebb0f308f9d50
-  voting-options: 89ad149d1fcf5c0a
-  edit-voting-options: 86ee9ac0859bd9f3
-  opening-time: a2d59ef6c248eede
-  more-settings: 132938766918bc0d
-  reminder: f66be1617ba10138
-  anonymous-voting: b8fd18500320107c
-  vote-reason: 9b11b40cbb35379c
-  hide-results: d275af6a61e593e7
-  managing-polls: 830fb5e3ac361741
-  edit-poll: 2eb385c0bd81a0be
+  introduction: 130efcd4bf1c449c
+  add-content: f010beb09c7c9061
+  voting-options: 25bd7b625df43ca7
+  edit-voting-options: 01a162cf59db7a50
+  reminder: 5491fbe8b15ef5ce
+  anonymous-voting: 104a404dda66e809
+  vote-reason: 2033b0877dc6c671
+  hide-results: 2dbaef9cf761381e
+  managing-polls: 064f72fe804d856a
+  edit-poll: d12b94c01f3a346a
   notification-history: f13feae5f7df6484
-  export-poll: dcfea2e9201c0497
+  export-poll: '01806052f8befe6c'
   print: 5bc9762086606d77
-  delete: e1fc3c566c7ccd21
+  delete: 2f0278797a9184e1
   save-bookmark: 3fac5e0b18d176a8
   save-as-template: 410a9052ee4b1f30
-  who-can-vote: 7bed7c40ee13a816
-  editing-settings-before-voting-opens: 41459f3a3517b68c
+  editing-settings-before-voting-opens: c82e350d12cc9780
+  step-1-details: 5b04d7786217d6f0
+  poll-settings: 304de30e410acbb1
+  weighted-voting: b8dbd215113bbed1
+  quorum: fac3a76ef5470099
+  shuffle-options: fbaa6cdcf384c2c4
+  step-2-voters: 87c6c8140012f1ba
+  step-3-open-and-close: 4ec41431ccc77dba
+  open-change-closing-time-close-and-reopen: 021021ef189d95dc
 title_source: 74a883a037bc227f
 title_generated: 7b855ce7525ebc18
 ---
@@ -59,19 +65,23 @@ title_generated: 7b855ce7525ebc18
 
 # Impostazioni di proposte e sondaggi
 
-Configura il funzionamento di una proposta o di un sondaggio, chi può votare e come vengono mostrati i risultati. La maggior parte delle impostazioni è disponibile quando crei o modifichi un sondaggio.
+La creazione di una proposta o di un sondaggio segue tre passaggi:
 
-<!-- translation-section: setting-up-a-proposal-or-poll -->
+1. **Dettagli** — titolo, dettagli, opzioni di voto e impostazioni del sondaggio.
+2. **Elettori** — chi può votare.
+3. **Apertura e chiusura** — quando la votazione si apre e si chiude, e se inviare notifiche agli elettori.
 
-## Configurare una proposta o un sondaggio
+Nulla viene salvato o inviato finché non completi il passaggio 3, quindi puoi spostarti liberamente avanti e indietro mentre configuri il voto.
 
-<!-- translation-section: proposal-and-poll-templates -->
+Dopo il salvataggio di un sondaggio, gli amministratori della conversazione possono riaprirne i dettagli, gestire gli elettori o modificare la programmazione di apertura e chiusura dalla scheda del sondaggio.
 
-### Modelli di proposte e sondaggi
+<!-- translation-section: step-1-details -->
 
-Scegli il modello di proposta o di sondaggio che vuoi usare.
+## Passaggio 1: Dettagli
 
-![Il modulo della proposta, dal titolo e dai dettagli alle opzioni di voto, alla durata e al pannello Altre impostazioni compresso](proposal_new.png)
+Inizia scegliendo un modello di proposta o sondaggio, poi rivedi il titolo, i dettagli, le opzioni di voto e le impostazioni del sondaggio.
+
+![Il modulo della proposta, dal titolo e dai dettagli fino alle opzioni di voto e alle impostazioni](proposal_new.png)
 
 <!-- translation-section: add-content -->
 
@@ -79,7 +89,7 @@ Scegli il modello di proposta o di sondaggio che vuoi usare.
 
 ### Titolo e dettagli
 
-- **Gruppo:** Controlla che per la tua proposta o il tuo sondaggio sia selezionato il gruppo corretto.
+- **Gruppo:** Controlla che sia selezionato il gruppo corretto quando crei un sondaggio autonomo.
 - **Titolo:** Dai alla tua proposta o al tuo sondaggio un titolo breve e chiaro.
 - **Dettagli:** Spiega cosa chiedi alle persone di decidere e cosa succede se la proposta viene approvata.
 
@@ -94,7 +104,7 @@ Ogni modello prevede opzioni di voto predefinite. A seconda del modello, puoi mo
 - Seleziona l'icona della matita per modificare un'opzione di voto.
 - Seleziona l'icona del cestino per rimuovere un'opzione di voto.
 - Trascina la maniglia per cambiare l'ordine delle opzioni di voto.
-- Seleziona **Aggiungi opzione** per aggiungere un'opzione di voto quando il modello consente opzioni personalizzate.
+- Seleziona **Aggiungi un'opzione** per aggiungere un'opzione di voto quando il modello consente opzioni personalizzate.
 
 <!-- translation-section: edit-voting-options -->
 
@@ -106,41 +116,44 @@ Seleziona l'icona della matita accanto a un'opzione di voto per modificarla:
 - **Icona:** Un'icona per l'opzione, come pollice in su, pollice in giù, Astensione o Blocco.
 - **Significato:** Una frase che spiega cosa significa scegliere questa opzione.
 - **Domanda sul motivo:** Una domanda che invita gli elettori a spiegare la propria scelta.
-- **Requisito di quota di voto** ed **Escludi dai voti espressi:** Disponibili nelle proposte per impostare soglie di approvazione o respingimento oppure per escludere un'opzione come **Astenuto** dai voti espressi. Vedi [Requisiti di quota di voto](/en/user_manual/polls/vote_share_requirements/).
+- **Requisito di quota di voto** e **Conta solo ai fini del quorum:** Disponibili nelle proposte per impostare soglie di approvazione o respingimento oppure per fare in modo che un'opzione come **Astenuto** conti ai fini del quorum senza diluire le percentuali delle altre opzioni. Vedi [Requisiti di quota di voto](/en/user_manual/polls/vote_share_requirements/).
 
 ![La finestra di dialogo Modifica opzione di voto che mostra Nome dell'opzione, Icona, Significato e Domanda sul motivo](proposal_edit_option.png)
 
-<!-- translation-section: opening-time -->
+<!-- translation-section: poll-settings -->
 
-### Durata
+### Impostazioni del sondaggio
 
-Per impostazione predefinita, le votazioni si aprono immediatamente quando avvii il sondaggio. Per programmarne l'apertura per un momento successivo, deseleziona **Le votazioni si aprono immediatamente** e scegli una data e un'ora di apertura.
+Configura come i voti vengono registrati, conteggiati e mostrati direttamente sotto le opzioni di voto nel passaggio 1.
 
-La programmazione ti permette di lasciare alle persone tempo per discutere prima dell'apertura delle votazioni, oppure di preparare i sondaggi e aggiungere gli elettori in anticipo. Le persone possono vedere un sondaggio programmato prima dell'apertura, ma non possono votare fino all'orario di apertura. Puoi scegliere se inviare una notifica agli elettori all'apertura delle votazioni in [Gestisci gli elettori](/en/user_manual/polls/manage_voters).
+![Impostazioni del sondaggio che mostrano voto anonimo, voto ponderato, quorum, promemoria, visibilità dei risultati e motivi del voto](settings_advanced.png)
 
-Per aprire un sondaggio programmato in anticipo, seleziona **Modifica sondaggio**, seleziona **Le votazioni si aprono immediatamente** e salva.
+<!-- translation-section: anonymous-voting -->
 
-- **Data e ora di chiusura:** Scegli quando chiudere le votazioni. Lascia alle persone tempo sufficiente per votare, ad esempio programmando la chiusura prima di una riunione o evitando i fine settimana, in modo che i promemoria arrivino al momento opportuno. Puoi chiudere un sondaggio in anticipo o posticiparne la chiusura mentre è aperto.
+#### Voto anonimo
 
-<!-- translation-section: who-can-vote -->
+Quando questa opzione è attiva, Loomio memorizza i voti separatamente dalle identità degli elettori. I risultati restano nascosti fino alla chiusura delle votazioni e gli elettori non possono aggiungere motivi del voto, rivedere il voto inviato o modificarlo.
 
-### Chi può votare?
+Consulta [Voto anonimo](/en/user_manual/polls/anonymous_voting) per sapere come le identità vengono separate dai voti, quali informazioni vengono conservate e quali sono i limiti di questa protezione.
 
-Dopo aver avviato o programmato un sondaggio, **Gestisci gli elettori** si apre automaticamente così puoi assegnare i voti e, facoltativamente, inviare una notifica agli elettori. Il campo dei destinatari è precompilato con il pubblico di elettori predefinito del modello: **Tutti nel gruppo** (o **Tutti nella conversazione** in una conversazione diretta), **Delegati**, oppure vuoto per **Solo persone selezionate**.
+> [!WARNING]
+> Una volta aperte le votazioni, non puoi attivare o disattivare il voto anonimo. Non puoi riaprire un sondaggio anonimo dopo la sua chiusura.
 
-Puoi modificare chi riceve un voto prima di invitare le persone, scegliere se i nuovi membri del gruppo o della conversazione ricevono automaticamente un voto quando inviti il tuo gruppo o la tua conversazione, e aggiungere o rimuovere elettori in seguito. Vedi [Gestisci gli elettori](/en/user_manual/polls/manage_voters).
+<!-- translation-section: weighted-voting -->
 
-<!-- translation-section: more-settings -->
+#### Voto ponderato
 
-## Altre impostazioni
+Attiva **Usa il voto ponderato** per assegnare agli elettori pesi di voto diversi. I risultati mostrano sia i totali semplici sia quelli ponderati (oppure solo i totali ponderati quando combinato con il voto anonimo). Consulta [Voto ponderato](/en/user_manual/polls/weighted_voting/).
 
-Apri **Altre impostazioni** per configurare i promemoria, il voto anonimo, i motivi del voto, la visibilità dei risultati, il [quorum](/en/user_manual/polls/quorum/), il [voto ponderato](/en/user_manual/polls/weighted_voting/) e **Mostra le opzioni in ordine casuale** (disponibile nei sondaggi Scelta, Punteggio, Ripartizione e Classifica per ridurre l'influenza dell'ordine delle opzioni).
+<!-- translation-section: quorum -->
 
-![Il pannello Altre impostazioni espanso che mostra i promemoria, il voto anonimo, i motivi del voto, la visibilità dei risultati, il quorum e il voto ponderato](settings_advanced.png)
+#### Quorum
+
+Imposta la percentuale minima di elettori aventi diritto (o di peso del voto avente diritto) che deve partecipare affinché il risultato sia valido. Lascia il campo vuoto se non hai bisogno di un quorum. Consulta [Quorum](/en/user_manual/polls/quorum/).
 
 <!-- translation-section: reminder -->
 
-### Promemoria
+#### Promemoria
 
 Invia una notifica "Chiusura imminente" 24 ore prima della chiusura del sondaggio per incoraggiare la partecipazione o dare alle persone la possibilità di rivedere il proprio voto.
 
@@ -153,20 +166,25 @@ Opzioni:
 
 Per un sondaggio anonimo che dura almeno 24 ore, Loomio invia automaticamente un promemoria alle persone con diritto di voto che non hanno ancora votato, durante le ultime 24 ore. Questo promemoria non può essere modificato nelle impostazioni del sondaggio.
 
-<!-- translation-section: anonymous-voting -->
+<!-- translation-section: hide-results -->
 
-### Voto anonimo
+#### Nascondi i risultati
 
-Quando questa opzione è attiva, Loomio memorizza i voti separatamente dalle identità degli elettori. I risultati restano nascosti fino alla chiusura delle votazioni e gli elettori non possono aggiungere motivi del voto, rivedere il voto inviato o modificarlo.
+Nascondi i risultati del sondaggio per permettere alle persone di votare senza vedere come hanno votato gli altri:
 
-Consulta [Voto anonimo](/en/user_manual/polls/anonymous_voting) per sapere come le identità vengono separate dai voti, quali informazioni vengono conservate e quali sono i limiti di questa protezione.
+- **Non nascondere i risultati:** I voti e i motivi appaiono man mano che le persone votano.
+- **Finché non viene espresso un voto:** Le persone possono vedere le scelte di voto e i motivi del voto dopo aver inviato il proprio voto.
+- **Fino alla chiusura delle votazioni:** I risultati, le risposte ai voti e le menzioni nei motivi del voto restano nascosti fino alla chiusura del sondaggio. Puoi posticipare la chiusura mentre il sondaggio è aperto, ma non puoi riaprirlo dopo la chiusura.
 
-> [!WARNING]
-> Una volta aperte le votazioni, non puoi attivare o disattivare il voto anonimo. Non puoi riaprire un sondaggio anonimo dopo la sua chiusura.
+<!-- translation-section: shuffle-options -->
+
+#### Mescola le opzioni
+
+Seleziona **Mostra le opzioni in ordine casuale** (disponibile per i sondaggi a scelta multipla, voto a punti, sondaggi a punteggio, classifica delle preferenze ed elezioni) per ridurre il bias dovuto all'ordine.
 
 <!-- translation-section: vote-reason -->
 
-### Motivo del voto
+#### Motivo del voto
 
 Invita gli elettori a spiegare perché hanno votato in un certo modo. Le impostazioni disponibili dipendono dal modello:
 
@@ -180,26 +198,57 @@ Le impostazioni condizionali si basano sull'icona di voto anziché sul nome dell
 
 **Limita il motivo a un massimo di 500 caratteri:** Selezionata per impostazione predefinita per mantenere concisi i motivi del voto. Deselezionala per consentire motivi più lunghi.
 
-<!-- translation-section: hide-results -->
+Quando i dettagli e le impostazioni sono pronti, seleziona **Avanti: Elettori**.
 
-### Nascondi i risultati
+<!-- translation-section: step-2-voters -->
 
-Nascondi i risultati del sondaggio per permettere alle persone di votare senza vedere come hanno votato gli altri:
+<a id="who-can-vote"></a>
 
-- **Finché non viene espresso un voto:** Le persone possono vedere le scelte di voto e i motivi del voto dopo aver inviato il proprio voto.
-- **Fino alla chiusura delle votazioni:** I risultati, le risposte ai voti e le menzioni nei motivi del voto restano nascosti fino alla chiusura del sondaggio. Puoi posticipare la chiusura mentre il sondaggio è aperto, ma non puoi riaprirlo dopo la chiusura.
+## Passaggio 2: Elettori
+
+Scegli chi riceverà un voto. Il campo **Trovare o invitare gli elettori** è precompilato con il pubblico di elettori predefinito del modello: **Tutti nel gruppo** (o **Tutti nella conversazione** in una conversazione diretta), **Delegati** oppure vuoto per **Solo persone selezionate**.
+
+![Passaggio 2 della creazione di un sondaggio che mostra la sezione Elettori con All Hands Sailing Club selezionato](proposal_voters.png)
+
+Puoi modificare i gruppi di destinatari, espandere un gruppo per rimuovere singole persone o aggiungere persone per nome o indirizzo email. Quando è selezionato il gruppo o la conversazione del sondaggio, l'opzione **Assegna voti anche a chi si unisce a questo gruppo in seguito** (o **a questa conversazione in seguito**) è selezionata per impostazione predefinita; deselezionala per avere un elenco fisso di elettori.
+
+Consulta [Gestire gli elettori](/en/user_manual/polls/manage_voters) per tutti i dettagli su come scegliere i destinatari, invitare ospiti e regolare i pesi del voto individuali.
+
+Seleziona **Avanti: Apertura e chiusura** quando sei pronto a impostare tempistiche e notifiche.
+
+<!-- translation-section: step-3-open-and-close -->
+
+<a id="open-and-close"></a>
+<a id="duration"></a>
+
+## Passaggio 3: Apertura e chiusura
+
+Decidi quando si apre la votazione, quando si chiude e se inviare notifiche agli elettori.
+
+![Passaggio 3 della creazione di un sondaggio che mostra le impostazioni di apertura, chiusura e notifica](proposal_open_and_close.png)
+
+- **Quando si apre la votazione?**
+  - **Apri subito la votazione:** salva il sondaggio e apre immediatamente le votazioni.
+  - **Programma l'orario di apertura:** salva il sondaggio e apre automaticamente le votazioni alla data e all'ora scelte. Lascia selezionata l'opzione **Avvisare gli elettori quando si aprono le votazioni** per avvisarli automaticamente all'apertura, oppure deselezionala per aprire senza inviare notifiche.
+  - **Salva come bozza (apri più tardi):** salva il sondaggio non aperto senza impostare un orario di apertura. Usa questa opzione quando vuoi collaborare sui dettagli, invitare gli elettori gradualmente o regolare i pesi del voto personalizzati prima dell'apertura delle votazioni.
+- **Quando si chiude la votazione?** Precompilato in base alla durata predefinita del modello e mostrato nel tuo fuso orario locale. Concedi abbastanza tempo per votare, ad esempio chiudendo prima di una riunione o evitando i fine settimana in modo che i promemoria arrivino in un momento utile.
+- **Invia notifiche:** quando apri subito la votazione, lascia selezionata l'opzione **Invia notifiche** per avvisare gli elettori selezionati e, se vuoi, aggiungi un breve messaggio per spiegare su cosa stanno decidendo. Deselezionala per aprire la votazione senza inviare notifiche.
+
+Un sondaggio ha bisogno di almeno un elettore e di una data di chiusura futura prima che la votazione possa aprirsi.
 
 <!-- translation-section: editing-settings-before-voting-opens -->
 
-### Modificare le impostazioni prima dell'apertura delle votazioni
+### Prima dell'apertura delle votazioni
 
-Prima dell'apertura delle votazioni, chiunque abbia il permesso di modificare il sondaggio può modificarne i dettagli e le impostazioni, compresi il voto anonimo e la visibilità dei risultati. Una volta aperte le votazioni, l'anonimato non può più essere modificato e i risultati nascosti fino alla chiusura non possono essere mostrati in anticipo.
+Le persone che possono leggere la conversazione possono vedere un sondaggio in bozza o programmato, ma non possono votare finché la votazione non si apre. Prima dell'apertura delle votazioni, chiunque abbia il permesso di modificare il sondaggio può ancora cambiarne i dettagli, le opzioni e le impostazioni, inclusi il voto anonimo e la visibilità dei risultati, e gli amministratori della conversazione possono aggiungere o rimuovere elettori e modificare i pesi del voto individuali in [Gestire gli elettori](/en/user_manual/polls/manage_voters).
+
+Una volta aperte le votazioni, il voto anonimo è bloccato, i risultati nascosti fino alla chiusura non possono essere mostrati in anticipo e nei sondaggi anonimi la rimozione degli elettori e i pesi del voto sono bloccati in modo permanente.
 
 <!-- translation-section: managing-polls -->
 
-## Gestire i sondaggi
+## Gestire un sondaggio
 
-Apri il menu con i tre puntini in basso a destra nel sondaggio.
+Usa i pulsanti di azione sulla scheda del sondaggio o apri il menu con i tre puntini (**⋯**) in basso a destra.
 
 ![Una scheda del sondaggio con il menu di gestione a tre puntini aperto](proposal_edit.png)
 
@@ -207,7 +256,19 @@ Apri il menu con i tre puntini in basso a destra nel sondaggio.
 
 ### Modifica sondaggio
 
-Seleziona **Modifica sondaggio** per modificare il contenuto o le impostazioni del sondaggio.
+Seleziona **Modifica** (sulla barra delle azioni per i sondaggi in bozza o all'interno del menu con i tre puntini) per modificare il titolo, i dettagli, le opzioni o le impostazioni del sondaggio.
+
+<!-- translation-section: open-change-closing-time-close-and-reopen -->
+
+<a id="close-early"></a>
+<a id="reopen"></a>
+
+### Apri, riprogramma, chiudi o riapri
+
+- **Apri votazione / Apertura e chiusura:** su un sondaggio in bozza o programmato, apri subito la votazione, programma un orario di apertura o modifica l'orario di chiusura e le notifiche di apertura.
+- **Modifica orario di chiusura:** su un sondaggio aperto, posticipa o anticipa la data e l'ora di chiusura.
+- **Chiudi in anticipo:** termina subito la votazione quando tutti hanno votato o il sondaggio non deve più rimanere aperto.
+- **Riapri:** su un sondaggio chiuso, imposta una nuova data e ora di chiusura per consentire di votare di nuovo. I sondaggi che mantengono i risultati nascosti fino alla chiusura, inclusi i sondaggi anonimi, non possono essere riaperti; puoi estendere il loro orario di chiusura finché sono ancora aperti.
 
 <!-- translation-section: save-as-template -->
 
@@ -227,9 +288,9 @@ La **Cronologia delle notifiche** mostra chi ha ricevuto una notifica e se ciasc
 
 <!-- translation-section: export-poll -->
 
-### Esporta il sondaggio
+### Esporta risultati
 
-Seleziona **Esporta** per scaricare lo stato e i risultati del sondaggio in un file di foglio di calcolo (.csv) per analizzarli o archiviarli.
+Seleziona **Esporta risultati (XLSX)** o **Esporta risultati (CSV)** per scaricare lo stato e i risultati del sondaggio come foglio di calcolo per analizzarli o archiviarli. Le elezioni STV chiuse possono essere esportate anche in formato BLT per il riconteggio.
 
 <!-- translation-section: print -->
 
@@ -241,9 +302,9 @@ Apri il menu con i tre puntini della conversazione e seleziona **Stampa** per ap
 
 <!-- translation-section: delete -->
 
-### Cancella
+### Elimina
 
-Seleziona **Cancella** e conferma per eliminare definitivamente il sondaggio. I sondaggi eliminati non possono essere ripristinati. Nella conversazione rimane un indicatore **Quesito rimosso**.
+Seleziona **Elimina votazione** e conferma per rimuovere definitivamente il sondaggio. I sondaggi eliminati non possono essere ripristinati. Nella conversazione rimane un indicatore **Quesito rimosso**.
 
 <!-- translation-section: save-bookmark -->
 

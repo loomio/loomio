@@ -1,48 +1,48 @@
 ---
-title: Elegir
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Opción múltiple
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/choose/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 3570d7d235e7bfad
-  when-to-use-choose: 68cfcf5f85ef14c6
+  introduction: 289415c221723e45
+  when-to-use-choose: '09f04e9f7f9ff38e'
   example-set-a-planning-meeting-agenda: bebdc8e2adb7bdd0
-  set-up-the-poll: 8d4447349b731701
-  vote: 396dbdb92bce1473
-  read-the-results: 7460ec3cc864d30d
+  set-up-the-poll: cfe78e99eb7e0614
+  vote: 075e7e10014f6754
+  read-the-results: 392108f0ed0e6916
   share-an-outcome: 24ba9ecf805d20c8
 generated:
-  introduction: 9cf771d19bd6fd57
-  when-to-use-choose: 3eb08fb0dc28be38
+  introduction: 5cc400ccd4d599ed
+  when-to-use-choose: 43b96870f31e785b
   example-set-a-planning-meeting-agenda: 37304be4a2142683
-  set-up-the-poll: 13310b0e7aee0988
-  vote: 9fd504278947eb34
-  read-the-results: 2dff5f7c7dce7651
+  set-up-the-poll: ce238b6f1454bb54
+  vote: 233d51e98f1077e5
+  read-the-results: f92b585dcdc1d479
   share-an-outcome: 83a2940a365a2db6
-title_source: c7f937836f5d82d5
-title_generated: f213c041507fb409
+title_source: 79fefc32357d38fa
+title_generated: 38279497f5ed8808
 ---
 
 <!-- translation-section: introduction -->
 
-# Elegir
+# Opción múltiple
 
-Elegir es una encuesta sencilla para encontrar la opción más popular o preparar una lista reducida. Los participantes seleccionan una o varias opciones, según los límites que establezcas. Este método de votación también se conoce como opción múltiple.
+Opción múltiple es una encuesta sencilla para encontrar la opción más popular o preparar una lista reducida. Los participantes seleccionan una o varias opciones, según los límites que establezcas.
 
 <!-- translation-section: when-to-use-choose -->
 
-## Cuándo usar Elegir
+## Cuándo usar Opción múltiple
 
-Usa Elegir cuando las opciones sean distintas y necesites contar cuántas personas seleccionan cada una. Funciona bien para:
+Usa Opción múltiple cuando las opciones sean distintas y necesites contar cuántas personas seleccionan cada una. Funciona bien para:
 
 - elegir un lugar de una lista reducida;
 - seleccionar hasta tres temas para un orden del día;
 - decidir qué diseño debe pasar a la siguiente ronda; o
 - comprobar qué servicios tienen previsto usar los miembros.
 
-Elegir registra las selecciones, no la intensidad ni el orden de las preferencias. Usa [Puntuar](/en/user_manual/polls/score/) para medir el grado de apoyo a cada opción, [Repartir](/en/user_manual/polls/allocate/) cuando haya un presupuesto limitado u [Ordenar](/en/user_manual/polls/rank/) cuando importe el orden de preferencia.
+Opción múltiple registra las selecciones, no la intensidad ni el orden de las preferencias. Usa una [encuesta de valoración](/en/user_manual/polls/score/) para medir el grado de apoyo a cada opción, [votación por puntos](/en/user_manual/polls/allocate/) cuando haya un presupuesto limitado o [votación preferencial](/en/user_manual/polls/rank/) cuando importe el orden de preferencia.
 
 <!-- translation-section: example-set-a-planning-meeting-agenda -->
 
@@ -56,13 +56,13 @@ All Hands Sailing Club necesita decidir qué temas requieren más tiempo en la r
 
 Usa una pregunta concreta como título de la encuesta. En **Detalles**, explica qué deben tener en cuenta los participantes y cómo se usarán los resultados. Añade cada opción y después establece las **Opciones mínimas** y las **Máximas opciones**.
 
-![El formulario de la encuesta Elegir que muestra el título, los detalles, las opciones y las opciones mínimas y máximas](form.png)
+![El formulario de la encuesta de Opción múltiple que muestra el título, los detalles, las opciones y las opciones mínimas y máximas](form.png)
 
 Establece ambos límites en 1 cuando los participantes deban elegir exactamente una opción. Establece un máximo mayor cuando quieras preparar una lista reducida. Evita permitir tantas selecciones que los participantes puedan elegir casi todas las opciones, porque eso hace que los resultados sean menos útiles.
 
 Selecciona el icono del lápiz junto a una opción para añadir una definición o una explicación más detallada. Esto resulta útil cuando el nombre breve de una opción puede interpretarse de distintas maneras.
 
-En **Más configuraciones**, activa **Mostrar opciones en orden aleatorio** para evitar dar ventaja a la primera opción.
+Activa **Mostrar opciones en orden aleatorio** en el formulario de la encuesta para evitar dar ventaja a la primera opción.
 
 <!-- translation-section: vote -->
 
@@ -70,7 +70,7 @@ En **Más configuraciones**, activa **Mostrar opciones en orden aleatorio** para
 
 Los participantes seleccionan las opciones que prefieren dentro de los límites mínimo y máximo. En este ejemplo, el votante selecciona **Calendario de regatas de invierno** y **Criterios de becas juveniles**, y después añade un motivo del voto que explica por qué ambos temas necesitan el acuerdo del comité.
 
-![Votación en una encuesta Elegir con dos temas del orden del día seleccionados y un motivo del voto introducido](voting.png)
+![Votación en una encuesta de Opción múltiple con dos temas del orden del día seleccionados y un motivo del voto introducido](voting.png)
 
 Un motivo del voto puede explicar por qué una opción es importante y qué tareas esperan los participantes que abarque. Si los motivos son importantes para la decisión, configura el requisito de indicar un motivo del voto antes de iniciar la encuesta.
 
@@ -80,7 +80,7 @@ Un motivo del voto puede explicar por qué una opción es importante y qué tare
 
 Los resultados muestran la proporción del total de selecciones que recibió cada opción, cuántos votantes la seleccionaron y quién sigue sin votar. Como cada persona podía elegir dos opciones, los porcentajes muestran una proporción de las selecciones en lugar de un porcentaje de personas.
 
-![Resultados de la encuesta Elegir que muestran la proporción de selecciones y el número de votantes de cada tema del orden del día](results.png)
+![Resultados de la encuesta de Opción múltiple que muestran la proporción de selecciones y el número de votantes de cada tema del orden del día](results.png)
 
 En este ejemplo, **Calendario de regatas de invierno** tiene cuatro selecciones, **Criterios de becas juveniles** tiene tres, **Reparaciones del cabrestante de la rampa** tiene dos y **Turnos de la barbacoa de los viernes al atardecer** tiene una. Los resultados respaldan dedicar más tiempo del orden del día al calendario de regatas de invierno y a los criterios de becas juveniles.
 

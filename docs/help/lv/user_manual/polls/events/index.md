@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: f5c5edaddb551bc8
+  introduction: 2a29c04a08bc59d4
   schedule: f68296862bdf18f1
   attendance: 8b1857d3c6ce78ad
   changes: 5af783aaaf8f0c33
-title: Pasākumi
-title_source: 8d14f6e72de8f18a
-title_generated: 8703a35ff37898a9
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: Dalība pasākumā
+title_source: f9d5e50989eec0cc
+title_generated: 924e5f3eef2541b7
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Pasākumi
 
-Izmanto **Pasākumu**, lai ieplānotu pasākumu un apstiprinātu, kas ieradīsies. Pasākumiem ir pilnvērtīga kalendāra integrācija: uzaicinātie saņem standarta kalendāra ielūgumus (`.ics`) un var tos pieņemt, atzīmēt kā provizoriskus vai noraidīt tieši savā kalendāra lietotnē — vai arī atbildēt Loomio ar **Piedalos**, **Varbūt** vai **Nepiedalās**.
+Izmanto **Dalība pasākumā**, lai ieplānotu pasākumu un apstiprinātu, kas ieradīsies. Pasākumiem ir pilnvērtīga kalendāra integrācija: uzaicinātie saņem standarta kalendāra ielūgumus (`.ics`) un var tos pieņemt, atzīmēt kā provizoriskus vai noraidīt tieši savā kalendāra lietotnē — vai arī atbildēt Loomio ar **Piedalos**, **Varbūt** vai **Nepiedalās**.
 
-Sākot aptauju, izvēlies **Pasākums**, izvēlies **Izveidot pasākumu** [grupas vai pārskata kalendārā](/en/user_manual/groups/calendar), vai arī [laika aptaujas secinājumā](/en/user_manual/polls/meeting_polls#share-an-outcome) izvēlies **Izveidot pasākumu**. Laika aptauja palīdz atrast piemērotāko laiku; pasākums lūdz dalībniekiem apstiprināt dalību izvēlētajā laikā.
+Sākot aptauju, izvēlies **Dalība pasākumā**, izvēlies **Izveidot pasākumu** [grupas vai pārskata kalendārā](/en/user_manual/groups/calendar), vai arī [laika aptaujas secinājumā](/en/user_manual/polls/meeting_polls#share-an-outcome) izvēlies **Izveidot pasākumu**. Laika aptauja palīdz atrast piemērotāko laiku; pasākums lūdz dalībniekiem apstiprināt dalību izvēlētajā laikā.
 
 <!-- translation-section: schedule -->
 

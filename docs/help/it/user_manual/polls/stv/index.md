@@ -1,14 +1,14 @@
 ---
-title: Elezioni STV
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Elezione
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -21,9 +21,9 @@ sections:
   exporting-ballots: 582555dd13633bf0
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
-  introduction: 9b1be701679d01ae
-  when-to-use-stv: 8bcb3123adcb1fc4
-  creating-an-stv-election: 548b8b2c4e70f3bb
+  introduction: a9e731b3500bf8fb
+  when-to-use-stv: 764552f019adbd0f
+  creating-an-stv-election: 9f2f89f5e4ea2409
   number-of-seats: 9dd4b102a88a3ff7
   counting-method: 1e567367c1d5be0b
   quota-type: 2202377fa7f8f030
@@ -35,38 +35,38 @@ generated:
   round-by-round-details: 344b846352fe7fb8
   exporting-ballots: 73ae31297d03a5eb
   share-an-outcome: 811bc1d8c56787f3
-title_source: cd3e1a4cdc2456a6
-title_generated: b856531da2becf44
+title_source: 4e5c805d417e4c1e
+title_generated: 3b672f25704600c2
 ---
 
 <!-- translation-section: introduction -->
 
-# Elezioni STV
+# Elezione
 
-Il **voto singolo trasferibile (STV)** è un metodo di voto basato sull'ordine di preferenza per eleggere una o più persone tra un insieme di candidati. Nelle elezioni con più eletti offre una rappresentanza proporzionale, garantendo che i candidati eletti riflettano la diversità di opinioni degli elettori. Quando si elegge una sola persona, funziona come un ballottaggio istantaneo.
+Il sondaggio **Elezione** di Loomio usa il **voto singolo trasferibile (STV)**, un metodo di voto basato sull'ordine di preferenza per eleggere una o più persone tra un insieme di candidati. Nelle elezioni con più eletti offre una rappresentanza proporzionale, garantendo che i candidati eletti riflettano la diversità di opinioni degli elettori. Quando si elegge una sola persona, funziona come un ballottaggio istantaneo.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Quando usare STV
+## Quando usare Elezione
 
-Usa un'elezione STV quando devi:
+Usa un'Elezione quando devi:
 
 - Eleggere un **comitato, un consiglio o una delegazione** tra le persone candidate
 - Garantire una **rappresentanza proporzionale**, in cui le minoranze possano ottenere seggi in proporzione al sostegno ricevuto
 - Eleggere una **sola persona** con un ballottaggio istantaneo, in cui i voti per l'opzione con meno voti vengono trasferiti alle scelte successive degli elettori finché un'opzione raggiunge la maggioranza
 
 >[!NOTE]
->STV **non** è lo stesso del [sondaggio Classifica](/en/user_manual/polls/rank) di Loomio. Classifica somma i punti di tutte le scelte per ottenere un ordine di preferenza complessivo. STV usa turni di eliminazione e trasferimenti di voti e funziona sia per le elezioni con un solo eletto sia per quelle con più eletti.
+>STV **non** è lo stesso del [sondaggio classifica delle preferenze](/en/user_manual/polls/rank) di Loomio. La classifica delle preferenze somma i punti di tutte le scelte per ottenere un ordine di preferenza complessivo. STV usa turni di eliminazione e trasferimenti di voti e funziona sia per le elezioni con un solo eletto sia per quelle con più eletti.
 
 <!-- translation-section: creating-an-stv-election -->
 
-## Creare un'elezione STV
+## Creare un'Elezione
 
-Quando avvii un sondaggio, seleziona **Elezioni STV** come tipo di sondaggio, poi aggiungi i candidati come opzioni del sondaggio. Puoi personalizzare il sondaggio impostando il **numero di seggi**, il **metodo di conteggio** e il **tipo di quota**.
+Quando avvii un sondaggio, seleziona **Elezione** come tipo di sondaggio, poi aggiungi i candidati come opzioni del sondaggio. Puoi personalizzare l'elezione impostando il **numero di seggi**, il **metodo di conteggio** e il **tipo di quota**.
 
 In questo esempio, All Hands Sailing Club sta eleggendo tre membri del comitato per un mandato di due anni. Il modulo spiega il ruolo, elenca cinque candidati e usa Scottish STV con la quota Droop.
 
-![Il modulo Elezioni STV che mostra tre seggi, Scottish STV, la quota Droop e cinque candidati](form.png)
+![Il modulo Elezione che mostra tre seggi, Scottish STV, la quota Droop e cinque candidati](form.png)
 
 <!-- translation-section: number-of-seats -->
 

@@ -1,39 +1,37 @@
 ---
 sections:
-  introduction: ea21036eb694c27f
-  invite-people-to-vote-in-a-poll: b17a019d31f661d9
-  choose-an-audience: 1e834ad50b699686
-  check-your-recipients: a3c7d47cd2674aed
-  invite-guests-or-experts: 8cad53202bef398e
-  send-the-invitations: cba897c1771abe8c
-  engage-people-while-a-poll-is-running: d0eb90b4b53003bc
-  add-voters-to-the-poll: 17ff9099cc6d4e17
-  remove-people-from-the-poll: 1a2a5015e5c1b152
-  remind-people-to-vote: 8cd3732f96027e4d
-  view-notification-history: 72cd5a6688cb36d2
-  close-early: e09d92a63b72c516
-  reopen: f80ab5f17351d679
+  introduction: f7d810a69d1f052c
+  invite-people-to-vote-in-a-poll: c559307ed1c2b261
+  choose-an-audience: 85a3ee35d89be524
+  check-your-recipients: 56d5d0f926eaec03
+  invite-guests-or-experts: f494b173ae42aad1
+  remove-people-from-the-poll: d38ccacc0fb87c04
+  remind-people-to-vote: 29d631b9a1237703
+  view-notification-history: 60811e3a8660b052
+  new-members-setting: 26e335af35ddf358
+  manage-voters-after-saving: 13bc32feee4ee9a8
+  adding-voters-before-vs-after-opening: 3d0ee99cd271ccae
+  remind: 2bec876826565be6
 generated:
-  introduction: 72f6c2a876eae7d2
-  invite-people-to-vote-in-a-poll: 407b139e678ce350
-  choose-an-audience: 404c9e54b7cc00eb
-  check-your-recipients: e8bd5cc57515e3fe
-  invite-guests-or-experts: 61e50f482be2c2ae
-  send-the-invitations: 2a73b2f45df1fd31
-  engage-people-while-a-poll-is-running: d2fcefd04d91fa54
-  add-voters-to-the-poll: 9d5e49b9ad85f4cc
-  remove-people-from-the-poll: 39426ed3d8061fe8
-  remind-people-to-vote: 9ff79b4a106a7929
-  view-notification-history: ad5abafcc8a4abb3
-  close-early: b8868fa95c895cde
-  reopen: 7f21b0023d2b675c
+  introduction: 8666506a91c8e284
+  invite-people-to-vote-in-a-poll: 4fcd948e8302086a
+  choose-an-audience: 7ef78bc9af9d5c7f
+  check-your-recipients: a0644c5f21a001ee
+  invite-guests-or-experts: a4b6d7944556c66a
+  remove-people-from-the-poll: 4e58abf52a69d32d
+  remind-people-to-vote: 73d74ca481aabfed
+  view-notification-history: e8701c9b407a3427
+  new-members-setting: '081a2117393960c3'
+  manage-voters-after-saving: 5a98847866fec671
+  adding-voters-before-vs-after-opening: 425138fbd426f94b
+  remind: 6d4c8ddce10194bd
 title: Hantera väljare
 title_source: 10858faa0464257e
 title_generated: ff465627000824fa
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-21'
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 ---
 
@@ -41,16 +39,17 @@ source_file: docs/help/en/user_manual/polls/manage_voters/index.md
 
 # Hantera väljare
 
-Använd **Hantera väljare** för att ge personer rösträtt och bjuda in dem att delta i ett förslag eller en omröstning.
+Välj vem som kan rösta i steg 2 (**Väljare**) när du skapar ett förslag eller en omröstning, och öppna **Hantera väljare** i omröstningen när som helst efteråt för att granska väljare, lägga till eller ta bort personer eller justera röstvikter.
 
 <!-- translation-section: invite-people-to-vote-in-a-poll -->
 
+<a id="invite-people-to-vote"></a>
 <a id="invite-people-to-vote-in-a-poll"></a>
 <a id="add-voters-to-the-poll"></a>
 
-## Bjud in personer att rösta
+## Välj väljare
 
-När du startar eller schemalägger en omröstning öppnas **Hantera väljare** automatiskt, förifyllt med mallens standardmålgrupp av väljare – din grupp (eller tråd), dess [delegater](/en/user_manual/groups/delegated_voters), eller tomt så att du kan välja specifika personer. Om du stänger fönstret utan att lägga till väljare visar omröstningen en uppmaning att öppna **Hantera väljare** igen och dela ut röster. Du kan också öppna det när som helst genom att välja **Hantera väljare** i omröstningen.
+När du skapar en omröstning är steg 2 (**Väljare**) förifyllt med mallens standardmålgrupp av väljare – din grupp (eller tråd), dess [delegater](/en/user_manual/groups/delegated_voters), eller tomt så att du kan välja specifika personer. Ingenting sparas eller skickas förrän i steg 3 (**Öppna och stäng**).
 
 <!-- translation-section: choose-an-audience -->
 
@@ -70,15 +69,15 @@ I en [direkt tråd](/en/user_manual/discussions/direct_discussions) visar listan
 
 <a id="invite-a-subgroup-to-vote"></a>
 
-Välj en mottagargrupp för att bjuda in personerna tillsammans. Om du till exempel väljer **All Hands Sailing Club** inkluderas alla i den gruppen. Du kan också välja ett anslutet chattrum för att publicera inbjudan där. Att publicera i ett chattrum lägger inte till dess medlemmar som väljare.
+Välj en mottagargrupp för att inkludera personerna tillsammans. Om du till exempel väljer **All Hands Sailing Club** inkluderas alla i den gruppen. Du kan också välja ett anslutet chattrum för att publicera inbjudan där – att publicera i ett chattrum lägger inte till dess medlemmar som väljare.
 
 <!-- translation-section: check-your-recipients -->
 
 ### Kontrollera vilka som ingår
 
-När du har valt en mottagargrupp visar fältet dess namn och hur många personer som ingår. Kontrollera antalet innan du skickar inbjudan.
+När du har valt en mottagargrupp visar fältet dess namn och hur många personer som kommer att ingå. Kontrollera antalet innan du fortsätter.
 
-Välj mottagargruppens namn för att visa de enskilda personerna. Du kan sedan välja **×** bredvid en person för att utesluta personen från den här inbjudan. Det tar inte bort personen från gruppen.
+Välj mottagargruppens namn för att visa de enskilda personerna. Du kan sedan välja **×** bredvid en person för att utesluta personen från den här omröstningen. Det tar inte bort personen från gruppen.
 
 ![Gruppens mottagare visas som namngivna personer, var och en med en knapp för att ta bort personen](proposal_invite_expand.png)
 
@@ -88,49 +87,58 @@ Välj mottagargruppens namn för att visa de enskilda personerna. Du kan sedan v
 
 ### Lägg till personer med namn eller e-postadress
 
-Du kan också skriva en persons namn och välja personen bland förslagen, eller ange en e-postadress för att bjuda in någon ny. Du kan lägga till flera personer i samma inbjudan.
+Du kan också skriva en persons namn och välja personen bland förslagen, eller ange en e-postadress för att bjuda in någon ny. Du kan lägga till flera personer samtidigt.
 
 ![En inbjudan till en gruppmedlem och en gäst via e-post, med ett meddelande redo att skickas](proposal_invite_guest.png)
 
 Gäster får tillgång till den här omröstningen. Om omröstningen finns i en tråd kan de också läsa tråden och dess kommentarer. Inbjudan ger dem inte rätt att kommentera i tråden, rösta i dess andra omröstningar eller se andra trådar i gruppen.
 
-<!-- translation-section: send-the-invitations -->
+<!-- translation-section: new-members-setting -->
 
-### Skicka inbjudningarna
+### Automatiska röster för nya medlemmar
 
-När omröstningens egen grupp (eller tråd, i en direkt tråd) är vald är **Ge även röster till personer som går med i denna grupp senare** (eller **denna tråd senare**) markerat som standard så att framtida medlemmar automatiskt får en röst. Avmarkera det när du vill ha en fast röstlängd, till exempel vid ett val med ett brytdatum. När du bjuder in delegater eller enskilda personer får nya gruppmedlemmar inte automatiskt någon röst.
+När omröstningens egen grupp (eller tråd, i en direkt tråd) är vald är **Ge även röster till personer som går med i denna grupp senare** (eller **denna tråd senare**) ikryssad som standard så att framtida medlemmar automatiskt får en röst. Avmarkera rutan när du vill ha en fast röstlängd, till exempel vid ett val med brytdatum. När du bjuder in delegater eller enskilda personer får nya gruppmedlemmar inte automatiskt en röst.
 
-Lägg till ett meddelande som förklarar vad du ber personerna att besluta om och välj sedan **Bjud in**. Låt **Skicka aviseringar** vara markerat för att skicka notiser till dem du bjuder in, eller avmarkera det för att lägga till väljare utan att skicka någon notis – till exempel när du vill justera [röstvikter](/en/user_manual/polls/weighted_voting) innan du meddelar väljarna.
+När du skapar en omröstning väljer du **Nästa: Öppna och stäng** för att öppna omröstningen nu, schemalägga en öppningstid eller välja **Spara som utkast (öppna senare)** (till exempel om du vill justera anpassade [röstvikter](/en/user_manual/polls/weighted_voting) innan röstningen öppnar). Se [Steg 3: Öppna och stäng](../settings/#open-and-close).
 
-För en schemalagd omröstning (inklusive en schemalagd anonym omröstning) låter du **Meddela väljarna när röstningen öppnar** vara markerat för att meddela väljarna automatiskt vid öppningstiden, eller avmarkerar det för att öppna röstningen utan notiser, och väljer sedan **Lägg till väljare**.
-
-<!-- translation-section: engage-people-while-a-poll-is-running -->
+<!-- translation-section: manage-voters-after-saving -->
 
 <a id="engage-people-while-a-poll-is-running"></a>
 
-## När du har bjudit in personer
+## Hantera väljare i en sparad omröstning
 
-<!-- translation-section: add-voters-to-the-poll -->
+Välj **Hantera väljare** i ett utkast, en schemalagd omröstning eller en öppen omröstning för att visa den aktuella röstlängden, lägga till eller ta bort väljare eller justera röstvikter. Befintliga väljare visas med de senast tillagda personerna först; skriv ett namn i **Hitta eller bjud in väljare** för att filtrera listan, eller använd sidkontrollerna för att bläddra i längre listor.
 
-### Lägg till fler väljare
+<!-- translation-section: adding-voters-before-vs-after-opening -->
 
-Du kan öppna **Hantera väljare** igen när som helst för att lägga till personer, även innan en schemalagd omröstning öppnar. När automatisk rösträtt för nya medlemmar är aktiverad kan du också stänga av den här, och för schemalagda omröstningar kan du ändra om väljarna ska meddelas när röstningen öppnar. Fönstret visar också befintliga väljare, med de senast tillagda personerna först. Skriv ett namn för att hitta någon, eller använd sidkontrollerna för att bläddra i en längre lista.
+### Lägga till väljare innan jämfört med medan omröstningen är öppen
+
+- **Innan röstningen öppnar (utkast eller schemalagd):** När du lägger till personer i **Hantera väljare** läggs de till tyst utan att notiser skickas (**Lägg till väljare**). När du är redo att skicka notiser till väljarna och starta röstningen använder du **Öppna omröstningen** eller **Öppna och stäng** i omröstningen.
+- **Medan röstningen är öppen:** Välj personer eller mottagargrupper, lägg till ett valfritt meddelande som förklarar vad de ska besluta om och välj **Bjud in**. Låt **Skicka aviseringar** vara ikryssad för att skicka notiser till personerna du bjuder in, eller avmarkera den för att lägga till dem utan notis.
+
+När automatiska röster för nya medlemmar är aktiverat kan trådadmins också stänga av det i **Hantera väljare**.
 
 <!-- translation-section: remove-people-from-the-poll -->
 
-### Ta bort personer från omröstningen
+### Ta bort väljare och redigera röstvikter
 
 Välj papperskorgsknappen bredvid en person och bekräfta med **Ta bort väljare** för att ta bort personens rösträtt i den här omröstningen. Den som skapar en styrelseomröstning kan till exempel ta bort sig själv om personen inte har rösträtt.
 
 ![Fönstret Hantera väljare med befintliga väljare och en väljares papperskorgsknapp markerad](proposal_invite_remove.png)
 
-Det går inte att ta bort personer från en anonym omröstning. I omröstningar med [röstvikter](/en/user_manual/polls/weighted_voting) kan trådens admin också granska och redigera röstvikterna här.
+Väljare kan inte tas bort från en anonym omröstning efter att röstningen har öppnat.
+
+I omröstningar med [viktad röstning](/en/user_manual/polls/weighted_voting) kan trådadmins välja vikten bredvid en väljares namn för att redigera den, eller välja **Ange alla röstvikter** för att återställa allas vikt. I anonyma viktade omröstningar kan röstvikter endast redigeras innan röstningen öppnar.
 
 <!-- translation-section: remind-people-to-vote -->
 
+## Påminn väljare och kontrollera historik
+
+<!-- translation-section: remind -->
+
 ### Påminn personer om att rösta
 
-Välj **Påminn** i omröstningen, välj mottagare (till exempel **De som inte har röstat**), lägg till ett meddelande och välj **Påminn** för att skicka det.
+Välj **Påminn** i en öppen omröstning, välj mottagare (till exempel **De som inte har röstat**), lägg till ett meddelande och välj **Påminn** för att skicka det.
 
 För att påminna väljare i flera öppna omröstningar samtidigt, öppna fliken **Omröstningar**, välj omröstningsikonerna för de omröstningar du vill inkludera och välj **Påminn**. Du kan påminna personer som inte har röstat eller alla som har bjudits in att rösta; om någon vald omröstning är anonym kan påminnelser endast skickas till alla som har bjudits in att rösta.
 
@@ -144,14 +152,7 @@ För att påminna väljare i flera öppna omröstningar samtidigt, öppna fliken
 
 ![Notishistorik som visar mottagarna av en inbjudan till en omröstning](../settings/proposal_notification_history.png)
 
-<!-- translation-section: close-early -->
+<a id="close-early"></a>
+<a id="reopen"></a>
 
-### Stäng tidigt
-
-Välj **Stäng tidigt** när alla har röstat eller omröstningen inte längre behöver vara öppen.
-
-<!-- translation-section: reopen -->
-
-### Öppna igen
-
-Välj **Öppna igen** i en stängd omröstning och ange ett nytt slutdatum och klockslag. Omröstningar som döljer resultat tills röstningen stängs, inklusive anonyma omröstningar, kan inte återöppnas; du kan förlänga röstningstiden medan de fortfarande är öppna.
+För att öppna, boka om, stänga tidigt eller återöppna en omröstning, se [Hantera en omröstning](../settings/#open-reschedule-close-or-reopen).

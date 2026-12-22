@@ -212,6 +212,34 @@ describe('weighted poll results table', () => {
     expect(wrapper.vm.selectedMetric).toBe('score_percent');
   });
 
+  it('renders anonymous weighted results without unweighted columns when vote_count is null', () => {
+    const poll = {
+      anonymous: true,
+      weightedVoting: true,
+      closedAt: true,
+      chartType: 'bar',
+      chartColumn: 'max_score_percent',
+      pieSlices: () => [],
+      resultColumns: ['chart', 'name', 'score', 'average'],
+      resultHeadingKeys: {name: 'common.option', score: 'poll_common.weighted_points', average: 'poll_common.weighted_mean'},
+      results: [
+        {id: 1, name: 'Alpha', name_format: 'plain', score: 10.75, unweighted_score: null, vote_count: null, average: 3.58, voter_ids: []}
+      ]
+    };
+    const wrapper = shallowMount(ChartTable, {
+      props: {poll},
+      global: {
+        mocks: {$t: key => key},
+        stubs: {VTable: {template: '<table><slot /></table>'}, PlainText: {template: '<span>Option</span>'}}
+      }
+    });
+
+    expect(wrapper.findAll('thead th').map(cell => cell.text())).toEqual([
+      'poll_common.results', 'common.option', 'poll_common.weighted_points', 'poll_common.weighted_mean'
+    ]);
+    expect(wrapper.findAll('tbody td').slice(-2).map(cell => cell.text())).toEqual(['10.75', '3.58']);
+  });
+
   function voterTable(sampleCount, voteCount, hideVoters = false) {
     const ids = Array.from({length: sampleCount}, (_, index) => index + 1);
     const poll = {

@@ -1,21 +1,21 @@
 ---
 title: Névtelen szavazás
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -25,15 +25,15 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: 525d47463a6f267b
-  how-anonymous-voting-protects-voters: 1fdc7fa85dd915fa
+  how-anonymous-voting-protects-voters: b8762cec639f9e06
   while-voting-is-open: 7604b313c0ec6cfb
   votes-cannot-be-changed: 57bb9827fe8f0e38
   why-anonymous-votes-do-not-have-reasons: 7ddc57348428c53e
-  results-and-exports: c7a8e8613826506f
-  participation-verification: ae0e05ea8ca49fae
+  results-and-exports: b847cc6d382b2e56
+  participation-verification: 244b5416bcc5b56c
   reminders: 234357493d6bf65d
   what-coordinators-and-administrators-can-see: 2cc05897d00305ab
-  limits-of-anonymous-voting: 4e48659f4729c86c
+  limits-of-anonymous-voting: 9f0af331b0b522a8
   questions: da64f98c28ad9eee
   can-a-coordinator-see-how-i-voted: 259abba0bba12b82
   can-i-see-my-vote-after-submitting-it: 42f92f0098159367
@@ -70,7 +70,7 @@ Nincs közös azonosító, amely összekapcsolná ezeket az adatokat. A leadott 
 
 Az elkülönítés a szavazat mentésekor történik, nem csupán a nevek felületen való elrejtésén múlik.
 
-![A Névtelen szavazás beállítás a További beállítások között szavazás létrehozásakor](anonymous_setting.png)
+![A Névtelen szavazás beállítás szavazás létrehozásakor](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,6 +116,8 @@ A szavazás lezárása után a Loomio az elkülönített szavazatokból számít
 
 A Loomio nem teszi közzé a szavazatok azonosítóit, leadási sorrendjét vagy leadási időpontját. A szavazások exportjai csak összesített eredményeket tartalmaznak, nem pedig minden szavazathoz külön sort. Az egyetlen kivétel a lezárt STV-választás, amely újraszámláláshoz BLT formátumban exportálható. A BLT-export a jelöltek rangsorait sorolja fel, az egyező szavazólapokat csoportosítva, a szavazók személyazonossága és a szavazólapok metaadatai nélkül.
 
+Ha egy névtelen szavazásnál a [súlyozott szavazás](/en/user_manual/polls/weighted_voting) is engedélyezve van, a szavazás megnyitása előtt a **Szavazók kezelése** felületen hozzáadhatsz szavazókat, módosíthatod az egyéni súlyokat, vagy eltávolíthatsz szavazókat. Amint a szavazás megnyílik, a súlyok véglegesen zárolódnak, és minden leadott szavazat egyéni szavazólapként való tárolás helyett közvetlenül hozzáadódik az egyes lehetőségek súlyozott összesítéséhez. A szavazás lezárása után az eredmények csak a súlyozott összesítéseket mutatják, az egyes lehetőségekre jutó szavazószámok nélkül.
+
 A névtelen szavazás a lezárása után nem nyitható újra.
 
 <!-- translation-section: participation-verification -->
@@ -128,11 +130,11 @@ A lista megtekintéséhez válaszd ki a **Szavazatok megtekintése** lehetőség
 
 ![A Szavazatok megtekintése részvételi lista egy lezárt névtelen szavazáson, amely megmutatja a jogosult szavazókat a választásaik felfedése nélkül](anonymous_view_votes.png)
 
-A csoport tagjai és a szavazás szavazói azt is látják, hogy az egyes személyek mikor csatlakoztak a csoporthoz, és ki hívta meg őket. A csoport adminjai az e-mail-címeket is látják, hogy meg tudják különböztetni az azonos nevű embereket.
+A csoport tagjai és a szavazás szavazói azt is látják, hogy az egyes személyek mikor csatlakoztak a csoporthoz, és ki hívta meg őket. A csoport adminjai az e-mail-címeket is látják, hogy meg tudják különböztetni az azonos nevű embereket. A súlyozott névtelen szavazásokon az adminok minden szavazó súlyát látják, minden szavazó pedig a saját súlyát látja.
 
 Mivel mindenki, aki látja az eredményeket, azt is láthatja, hogy ki szavazott, az egyoldalú eredmény felfedheti, hogy az emberek hogyan szavaztak. Ha például minden szavazat az Egyetértek lehetőségre érkezett, akkor minden szavazó egyetértett.
 
-Az adminok újabb szavazásra jogosult személyeket adhatnak hozzá, amíg a szavazás nyitva van, akkor is, ha mások már szavaztak. A meglévő szavazók nem távolíthatók el a névtelen szavazásból.
+Az adminok a szavazás megnyitása előtt vagy amíg a szavazás nyitva van, újabb szavazásra jogosult személyeket adhatnak hozzá, akkor is, ha mások már szavaztak. A szavazók csak a szavazás megnyitása előtt távolíthatók el a névtelen szavazásból.
 
 <!-- translation-section: reminders -->
 
@@ -167,7 +169,7 @@ Az alkalmazáson keresztül nem láthatják:
 
 A névtelen szavazás megakadályozza, hogy a Loomio felhasználói összekapcsolják a szavazatot a szavazóval. Nem nyújt kriptográfiai védelmet olyan szerverüzemeltetővel szemben, aki megvizsgálhatja az adatbázist, a biztonsági mentéseket, a szervernaplókat, a folyamatok memóriáját, a hálózati forgalmat vagy a módosított kódot.
 
-Maguk az eredmények is adhatnak támpontokat. Egy kis csoport, az egyhangú eredmény, a kiválasztott lehetőségek egyedi kombinációja vagy a szavazáson kívül megosztott hozzászólások megkönnyíthetik annak kikövetkeztetését, hogy valaki hogyan szavazott.
+Maguk az eredmények is adhatnak támpontokat. Egy kis csoport, az egyhangú eredmény, a kiválasztott lehetőségek egyedi kombinációja, az eltérő vagy nagy szavazati súlyok, vagy a szavazáson kívül megosztott hozzászólások megkönnyíthetik annak kikövetkeztetését, hogy valaki hogyan szavazott.
 
 Vedd figyelembe a csoport méretét és a döntés érzékenységét, mielőtt az alkalmazásszintű névtelen szavazásra támaszkodsz.
 

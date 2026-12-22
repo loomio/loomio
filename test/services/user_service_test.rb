@@ -59,7 +59,7 @@ class UserServiceTest < ActiveSupport::TestCase
     admin = users(:admin)
     member = User.create!(name: "Returning member", email: "returning-#{SecureRandom.hex(4)}@example.com", email_verified: true)
     @group.add_member!(member)
-    poll_params = -> { { title: "Poll #{SecureRandom.hex(4)}", poll_type: "proposal", poll_option_names: [ "Agree", "Disagree" ], closing_at: 3.days.from_now, group_id: @group.id } }
+    poll_params = -> { { title: "Poll #{SecureRandom.hex(4)}", poll_type: "proposal", poll_option_names: [ "Agree", "Disagree" ], opening_at: Time.current, closing_at: 3.days.from_now, group_id: @group.id } }
     voted_poll = PollService.create(params: poll_params.call, actor: admin)
     removed_poll = PollService.create(params: poll_params.call, actor: admin)
     removed_poll.stances.latest.find_by!(participant_id: member.id).update!(revoked_at: 1.day.ago, revoker_id: admin.id)

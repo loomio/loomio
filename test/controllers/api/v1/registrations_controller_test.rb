@@ -700,7 +700,7 @@ class Api::V1::RegistrationsControllerTest < ActionController::TestCase
       params: {
         title: "Invitation poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         poll_option_names: [ "Agree", "Disagree" ],
         topic_id: topics(:discussion_topic).id
       },

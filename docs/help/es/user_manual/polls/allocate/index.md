@@ -1,41 +1,41 @@
 ---
-title: Asignar
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Votación por puntos
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/allocate/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: d10125de19b0e07a
-  when-to-use-allocate: 31bd4a88c84bfaf2
+  introduction: b95e03383e52bcfb
+  when-to-use-allocate: c98330f133bef48c
   example-set-priorities-for-an-annual-strategy-review: c629c200a03d087b
-  set-up-the-poll: 2cb6f394ee5170b8
+  set-up-the-poll: f1cccd6ca9873b41
   vote: 4f38bd9f706584ba
-  read-the-results: 5dba3c34d374e462
+  read-the-results: dbbe36219ea86a38
   share-an-outcome: 3d4840a8b6bd9d2c
 generated:
-  introduction: be9d9dd3e9049fe3
-  when-to-use-allocate: 21f5fe073ef5812c
+  introduction: 0f240203ef4dd363
+  when-to-use-allocate: 40a195d20ef4c39d
   example-set-priorities-for-an-annual-strategy-review: ac11178a702c3ca2
-  set-up-the-poll: bafadffc136968ac
+  set-up-the-poll: 063f28b01f559a8e
   vote: 83c6106e74765039
-  read-the-results: 3e8ad78ade3519c0
+  read-the-results: 2c89d66f6105073c
   share-an-outcome: f68e60cb850d7362
-title_source: c927a8a7c2ce230c
-title_generated: f195acb749b4242b
+title_source: cfb6448820cbc815
+title_generated: 0471f9e5b3ac6bbf
 ---
 
 <!-- translation-section: introduction -->
 
-# Repartir
+# Votación por puntos
 
-Repartir, también conocido como votación por puntos, permite conocer las prioridades cuando hay que equilibrar distintas necesidades. Cada participante recibe una cantidad fija de puntos para repartir entre las opciones. Dar más puntos a una opción deja menos para las demás.
+La votación por puntos permite conocer las prioridades cuando hay que equilibrar distintas necesidades. Cada participante recibe una cantidad fija de puntos para repartir entre las opciones. Dar más puntos a una opción deja menos para las demás.
 
 <!-- translation-section: when-to-use-allocate -->
 
-## Cuándo usar Repartir
+## Cuándo usar la votación por puntos
 
-Usa Repartir cuando el tiempo, el dinero, la atención u otro recurso sean limitados. Funciona bien para:
+Usa la votación por puntos cuando el tiempo, el dinero, la atención u otro recurso sean limitados. Funciona bien para:
 
 - priorizar el trabajo para el próximo periodo de planificación;
 - dividir un presupuesto participativo entre proyectos;
@@ -43,7 +43,7 @@ Usa Repartir cuando el tiempo, el dinero, la atención u otro recurso sean limit
 - repartir un número fijo de horas de voluntariado; o
 - identificar qué mejoras son más importantes para los miembros.
 
-Los puntos muestran una prioridad relativa, no una cantidad que Loomio vaya a asignar automáticamente. Usa [Puntuar](/en/user_manual/polls/score/) cuando todas las opciones puedan recibir una puntuación alta sin reducir el apoyo a otras.
+Los puntos muestran una prioridad relativa, no una cantidad que Loomio vaya a asignar automáticamente. Usa una [encuesta de valoración](/en/user_manual/polls/score/) cuando todas las opciones puedan recibir una puntuación alta sin reducir el apoyo a otras.
 
 <!-- translation-section: example-set-priorities-for-an-annual-strategy-review -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Club tiene $12,000 de excedente para reinvertir en el club en 
 
 Describe la decisión y lo que representan los puntos. Añade opciones con un alcance similar y configura **Puntos por persona**. En este ejemplo, cada votante recibe seis puntos para repartir entre cinco prioridades de la flota del club.
 
-![El formulario de la encuesta Repartir con cinco prioridades del club y seis puntos por persona](form.png)
+![El formulario de la encuesta de votación por puntos con cinco prioridades del club y seis puntos por persona](form.png)
 
 Una cantidad muy grande de puntos puede crear una falsa precisión. Elige una cantidad suficiente para mostrar diferencias, pero lo bastante pequeña como para exigir que se elija a qué opciones dar más peso. Aclara si se permite concentrar todos los puntos en una sola opción.
 
@@ -82,7 +82,7 @@ Los resultados ordenan las opciones por el total de puntos recibidos. También m
 - **Principal**: la media entre los votantes que dieron puntos a la opción; y
 - **Votantes**: cuántas personas dieron al menos un punto a la opción.
 
-![Resultados de la encuesta Repartir que muestran el porcentaje de puntos, el total de puntos, la media y los votantes de cada proyecto](results.png)
+![Resultados de la encuesta de votación por puntos que muestran el porcentaje de puntos, el total de puntos, la media y los votantes de cada proyecto](results.png)
 
 En este ejemplo, **Mantenimiento del motor fueraborda de la lancha neumática de rescate y radios VHF portátiles** recibe el mayor total de puntos (14 puntos de cuatro votantes), seguido de cerca por **Becas de iniciación a la vela para jóvenes y estudiantes de secundaria** (13 puntos de cinco votantes). Comparar los totales con el número de votantes muestra tanto un fuerte respaldo al mantenimiento de seguridad como un amplio apoyo a las becas para jóvenes.
 

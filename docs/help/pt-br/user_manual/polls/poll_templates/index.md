@@ -1,33 +1,33 @@
 ---
 title: Modelos de enquetes
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 sections:
-  introduction: 6faf3959a24d633a
+  introduction: c2a55b2c0f589e31
   who-can-manage-templates: 2f0ab3bdaf9d093a
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: 3ad5838dfcb67da0
+  voting-method: ebecce52dbc94749
   example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: b2fb1caa6939e931
-  duration-and-settings: e8a112a7ad486589
+  response-options: 23c2535aeeb6fe69
+  duration-and-settings: 97c3efd93eddffa0
   manage-the-template-list: 6cf67eb9842fc1b3
   save-a-poll-as-a-template: f7ef585046189deb
   start-a-new-template: 2befd7a648b200f3
   configure-the-template: 3c475f5b34fb061d
   edit-a-default-template: 1b5ee9581264bcc9
 generated:
-  introduction: aa4e418a0e4f4fdf
+  introduction: 56994e849494cffe
   who-can-manage-templates: 156bfa0d0c5d84ed
   create-a-poll-template: fee35008f18fdd60
   template-title-subtitle-and-help: 89cb319a83033fa1
-  voting-method: e8a0b0484c8155a7
+  voting-method: 5f082b755032af73
   example-title-details-and-tags: 4af49d802094a864
-  response-options: 9135d4a377a5d190
-  duration-and-settings: a090ff5f4f0eec4f
+  response-options: 1730af364f50e6bd
+  duration-and-settings: 353c384877ef305c
   manage-the-template-list: f86688e5e5ce33bb
   save-a-poll-as-a-template: b36818285e5cfca1
   start-a-new-template: 2be4d6c7a7adfac3
@@ -45,7 +45,7 @@ Modelos de enquetes são pontos de partida reutilizáveis exibidos quando algué
 
 Use esta página para configurar quais modelos estão disponíveis para um grupo ou criar um modelo para seu próprio processo. Para escolher um modelo para uma votação específica, consulte [Propostas](../proposals/) ou [Enquetes](../proposal_types/). Para facilitar um processo completo de decisão, consulte [Como tomar decisões](/guides/making-decisions/).
 
-Ao iniciar uma votação, selecione a aba **Proposta** ou **Enquete** e escolha um modelo disponível para o grupo.
+Ao iniciar uma votação, escolha um modelo na seção **Propostas** ou **Enquetes**.
 
 O modelo preenche uma introdução, conteúdo de exemplo, opções e configurações. Revise e edite esses elementos para sua decisão antes de iniciar a votação. Editar uma nova votação não altera o modelo.
 
@@ -98,12 +98,13 @@ Use o título e o subtítulo para explicar quando escolher o modelo. Inclua orie
 Escolha o que os participantes precisam expressar e como o resultado deve ser calculado:
 
 - **Proposta**: responder a uma afirmação usando posicionamentos definidos;
-- **Escolher**: selecionar uma ou mais opções;
-- **Pontuação**: avaliar cada opção em uma escala;
-- **Distribuir**: distribuir uma quantidade limitada de pontos;
-- **Classificar**: ordenar as opções por preferência;
-- **Enquete de horário**: indicar disponibilidade; e
-- **STV**: classificar candidatos em uma eleição proporcional com vários eleitos.
+- **Múltipla escolha**: selecionar uma ou mais opções;
+- **Enquete de horário**: indicar disponibilidade;
+- **Confirmação de presença**: agendar um evento e confirmar quem vai participar;
+- **Enquete de distribuição**: distribuir uma quantidade limitada de pontos;
+- **Enquete de avaliação**: avaliar cada opção em uma escala;
+- **Enquete de classificação**: ordenar as opções por preferência; e
+- **Eleição**: classificar candidatos em uma eleição por Voto Único Transferível (STV).
 
 Alterar o método de votação muda os campos e o cálculo do resultado disponíveis no modelo.
 
@@ -117,7 +118,7 @@ Use orientações para o título e os detalhes de exemplo quando cada votação 
 
 ### Opções de resposta
 
-Métodos como Proposta e Escolher permitem configurar opções de resposta. Selecione o ícone de lápis ao lado de uma opção para editar:
+Métodos como Proposta e Múltipla escolha permitem configurar opções de resposta. Selecione o ícone de lápis ao lado de uma opção para editar:
 
 - **Nome da opção**: o rótulo curto da resposta;
 - **Ícone**: seu marcador visual;
@@ -132,7 +133,7 @@ Defina as opções para que os participantes possam distinguir umas das outras s
 
 Defina uma duração padrão adequada para a maioria dos usos do modelo. O autor pode alterar o horário de encerramento de uma votação específica.
 
-Use **Quem pode votar?** para escolher qual público fica pré-selecionado em [Gerenciar eleitores](../manage_voters/) sempre que alguém iniciar uma votação a partir deste modelo: **Todos no grupo**, **Delegados** ou **Somente pessoas selecionadas**.
+Use **Quem pode votar?** para escolher qual público fica pré-selecionado na etapa 2 (**Eleitores**) sempre que alguém iniciar uma votação a partir deste modelo: **Todos no grupo**, **Delegados** ou **Somente pessoas selecionadas**. Consulte [Gerenciar eleitores](../manage_voters/).
 
 Outras configurações padrão controlam a visibilidade dos resultados, a votação anônima, a [votação ponderada](../weighted_voting/), a exigência de motivos para os votos, os lembretes, o [quórum](../quorum/), os [requisitos de proporção de votos](../vote_share_requirements/) e o comportamento específico de cada método. Consulte [Configurações de propostas e enquetes](../settings/) para mais detalhes.
 

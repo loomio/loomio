@@ -1,31 +1,31 @@
 ---
 sections:
-  introduction: 5fa6e31316cc8770
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: f1bf2d1b25e6e54b
+  introduction: 49621de9735e7022
   schedule: aaf5ff58f9c54606
   attendance: d3c7eda9bd7ab157
   changes: 1c7df2b5038e593e
-title: אירועים
-title_source: 8d14f6e72de8f18a
-title_generated: a8676858f81e6279
-source_revision: '0877617ebb64acf8d0c2de766cd4cc22f0e57e00'
+title: אישור הגעה לאירוע
+title_source: f9d5e50989eec0cc
+title_generated: e002866e22f34c66
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-15'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # אירועים
 
-ניתן להשתמש ב**אירוע** כדי לתזמן אירוע ולאשר מי מגיעים. אירועים כוללים שילוב מלא עם יומנים: המוזמנים מקבלים הזמנות יומן תקניות (`.ics`) ויכולים לאשר, לסמן כתשובה זמנית או לדחות ישירות מאפליקציית היומן שלהם — או להגיב ב-Loomio באמצעות **הגעה**, **אולי** או **לא מגיעים**.
+ניתן להשתמש ב**אישור הגעה לאירוע** כדי לתזמן אירוע ולאשר מי מגיעים. אירועים כוללים שילוב מלא עם יומנים: המוזמנים מקבלים הזמנות יומן תקניות (`.ics`) ויכולים לאשר, לסמן כתשובה זמנית או לדחות ישירות מאפליקציית היומן שלהם — או להגיב ב-Loomio באמצעות **הגעה**, **אולי** או **לא מגיעים**.
 
-בחירה ב**אירוע** בעת פתיחת סקר, בחירה ב**יצירת אירוע** מתוך [יומן הקבוצה או לוח הבקרה](/en/user_manual/groups/calendar), או בחירה ב**יצירת אירוע** מתוך [מסקנה של סקר זמן](/en/user_manual/polls/meeting_polls#share-an-outcome), יוצרת אירוע חדש. סקר זמן מוצא את המועד הטוב ביותר; אירוע מבקש מאנשים לאשר הגעה במועד שנקבע.
+בחירה ב**אישור הגעה לאירוע** בעת פתיחת סקר, בחירה ב**יצירת אירוע** מתוך [יומן הקבוצה או לוח הבקרה](/en/user_manual/groups/calendar), או בחירה ב**יצירת אירוע** מתוך [מסקנה של סקר זמן](/en/user_manual/polls/meeting_polls#share-an-outcome), יוצרת אירוע חדש. סקר זמן מוצא את המועד הטוב ביותר; אירוע מבקש מאנשים לאשר הגעה במועד שנקבע.
 
 <!-- translation-section: schedule -->
 

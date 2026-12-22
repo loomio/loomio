@@ -238,7 +238,7 @@ class PollTemplate < ApplicationRecord
   # started from it would reject.
   def weighted_voting_available
     return unless weighted_voting?
-    return if Poll.weighted_voting_available?(poll_type: poll_type, anonymous: anonymous?)
+    return if Poll.weighted_voting_available?(poll_type: poll_type)
 
     errors.add(:weighted_voting, :invalid)
   end

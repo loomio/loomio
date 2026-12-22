@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 567d556259d6c7fa
   set-members-vote-weights: 12171f3499dd051e
-  use-weighted-voting-in-a-poll: '00284e091278d8bd'
-  results: 7b1ba2d4243055ab
+  use-weighted-voting-in-a-poll: 0fb47a2a5a9ee917
+  results: 54a6caaae583e728
 title: Vægtet afstemning
 title_source: 0b971991dfcacbab
 title_generated: 28f8805cdd8c7ea6
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 needs_review:
   results: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -45,17 +45,24 @@ Et medlems stemmevægt kopieres til hver afstemning, når medlemmet tilføjes. S
 
 ## Brug vægtet afstemning i en afstemning
 
-Åbn **Flere indstillinger** i afstemningsformularen, og vælg **Brug vægtet afstemning**. Du kan slå vægtet afstemning til eller fra, efter at afstemningen er åbnet. Hvis du slår funktionen fra, nulstilles alle stemmevægte i afstemningen til `1`, og eventuelle tilpassede vægte for den afstemning går tabt.
+Vælg **Brug vægtet afstemning** i afstemningsformularen. Ved navngivne afstemninger kan du slå vægtet afstemning til eller fra, efter at afstemningen er åbnet (ved anonyme afstemninger låses indstillingen, når afstemningen åbner). Hvis du slår funktionen fra, nulstilles alle stemmevægte i afstemningen til `1`, og eventuelle tilpassede vægte for den afstemning går tabt.
 
 Hvis din gruppe bruger vægtet afstemning i en tilbagevendende proces, skal du aktivere **Brug vægtet afstemning** i en [afstemningsskabelon](/en/user_manual/polls/poll_templates). Afstemninger oprettet ud fra den skabelon bruger som standard vægtet afstemning.
 
 ![Indstillingen Brug vægtet afstemning i en afstemning](poll-setting.png)
 
-Vægtet afstemning fungerer med disse afstemningstyper: [Forslag](/en/user_manual/polls/proposals), [Valg](/en/user_manual/polls/choose), [Score](/en/user_manual/polls/score), [Fordeling](/en/user_manual/polls/allocate) og [Rangering](/en/user_manual/polls/rank).
+Vægtet afstemning fungerer med disse afstemningstyper: [Forslag](/en/user_manual/polls/proposals), [Flervalg](/en/user_manual/polls/choose), [Prikafstemning](/en/user_manual/polls/allocate), [Bedømmelsesafstemning](/en/user_manual/polls/score) og [Rangering](/en/user_manual/polls/rank).
 
-Du kan ikke bruge vægtet afstemning og [anonym afstemning](/en/user_manual/polls/anonymous_voting) i samme afstemning.
+Du kan kombinere vægtet afstemning med [anonym afstemning](/en/user_manual/polls/anonymous_voting) i de samme afstemningstyper. Når begge indstillinger er aktiveret, opsætter du afstemningen sådan:
 
-Vælg **Administrer vælgere**, og vælg derefter vægten ud for vælgerens navn for at ændre en enkelt vælgers vægt. Vælg **Angiv alle stemmevægte** for at ændre alles vægt. Du kan kopiere hvert medlems vægt fra gruppen eller give alle samme værdi. Vælgere, der ikke er medlemmer af gruppen, får en vægt på `1`.
+1. I trin 1 (**Detaljer**) aktiverer du både **Stemmerne er anonyme** og **Brug vægtet afstemning**.
+2. I trin 2 (**Vælgere**) vælger du, hvem der skal stemme.
+3. I trin 3 (**Åbn og luk**) vælger du **Gem som kladde (åbn senere)**, hvis du har brug for at justere individuelle stemmevægte ud over gruppens standarder.
+4. Åbn **Administrer vælgere** på kladdeafstemningen for at justere individuelle vægte eller fjerne vælgere, og vælg derefter **Åbn afstemning**.
+
+Når afstemningen åbner, låses stemmevægtene permanent, og hver stemme lægges direkte til de vægtede totaler i stedet for at blive gemt som en individuel stemmeseddel. Resultaterne viser kun vægtede totaler uden antal vælgere pr. mulighed.
+
+Vælg **Administrer vælgere**, og vælg derefter vægten ud for en persons navn for at ændre en enkelt vælgers vægt, eller vælg **Angiv alle stemmevægte** for at ændre alles vægt. Du kan kopiere hvert medlems vægt fra gruppen eller give alle samme værdi. Vælgere, der ikke er medlemmer af gruppen, får en vægt på `1`. Ved anonyme vægtede afstemninger kan stemmevægte kun ændres, før afstemningen åbner.
 
 ![Vælgere i en afstemning med individuelle stemmevægte](poll-voter-weights.png)
 
@@ -63,14 +70,16 @@ Vælg **Administrer vælgere**, og vælg derefter vægten ud for vælgerens navn
 
 ## Resultater
 
-Resultater viser almindelige totaler og vægtede totaler side om side:
+For navngivne afstemninger viser resultaterne almindelige totaler og vægtede totaler side om side:
 
-- Afstemninger af typen Forslag og Valg viser **Stemmer** og **Vægtede stemmer**.
-- Afstemninger af typen Score, Fordeling og Rangering viser **Points** og **Vægtede point**.
+- Afstemninger af typen Forslag og Flervalg viser **Stemmer** og **Vægtede stemmer**.
+- Afstemninger af typen Prikafstemning, Bedømmelsesafstemning og Rangering viser **Points** og **Vægtede point**.
 
-Diagrammet viser det vægtede resultat. Vælg en kolonneoverskrift for at vise den kolonne i diagrammet i stedet. Alle, der kan se stemmerne, kan se hver vælgers stemmevægt.
+For anonyme vægtede afstemninger viser resultaterne kun de vægtede totaler og procenter, så antallet af vælgere pr. mulighed ikke kan kombineres med vægtede totaler for at identificere individuelle vælgere. Afstemninger af typen Prikafstemning og Rangering udelader også gennemsnit pr. mulighed; Bedømmelsesafstemninger bevarer vægtede gennemsnit.
 
-For afstemninger af typen Forslag og Valg viser **Ikke stemt** antallet af vælgere, der endnu ikke har stemt, under **Stemmer** og deres samlede stemmevægt under **Vægtede stemmer**. Disse kolonner og **% af stemmeberettiget stemmevægt** medtager personer, der ikke har stemt, i diagrammet. **% af afgivet stemmevægt** lader **Ikke stemt** stå tomt og udelader det fra diagrammet.
+Diagrammet viser det vægtede resultat. Vælg en kolonneoverskrift for at vise den kolonne i diagrammet i stedet. Ved navngivne afstemninger kan alle, der kan se stemmerne, se hver vælgers stemmevægt. Ved anonyme afstemninger kan administratorer se hver vælgers stemmevægt, og hver vælger kan se sin egen stemmevægt.
+
+For afstemninger af typen Forslag og Flervalg viser **Ikke stemt** antallet af vælgere, der endnu ikke har stemt, under **Stemmer** og deres samlede stemmevægt under **Vægtede stemmer**. Disse kolonner og **% af stemmeberettiget stemmevægt** medtager personer, der ikke har stemt, i diagrammet. **% af afgivet stemmevægt** lader **Ikke stemt** stå tomt og udelader det fra diagrammet.
 
 Stemmevægte gælder også for [kvorum](/en/user_manual/polls/quorum) og [krav til stemmeandel](/en/user_manual/polls/vote_share_requirements).
 

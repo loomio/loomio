@@ -35,7 +35,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
     @poll = PollService.create(
       params: {
         title: "Direct anonymous poll", topic_id: topics(:direct_topic).id,
-        poll_type: "proposal", closing_at: 3.days.from_now, anonymous: true,
+        poll_type: "proposal", opening_at: Time.current, closing_at: 3.days.from_now, anonymous: true,
         poll_option_names: ["Agree", "Disagree"]
       },
       actor: users(:guest_admin_normal)
@@ -79,7 +79,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Identified voter relations",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         poll_option_names: [ "Agree", "Disagree" ]
       },
@@ -109,7 +109,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Incremental anonymous electorate",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -150,7 +150,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Existing anonymous electorate",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -181,7 +181,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Atomic anonymous invitation",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -208,7 +208,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
     legacy_poll = Poll.new(
       title: "Legacy anonymous poll",
       poll_type: "proposal",
-      closing_at: 3.days.from_now,
+      opening_at: Time.current, closing_at: 3.days.from_now,
       topic: @poll.topic,
       author: @admin,
       anonymous: true,
@@ -224,7 +224,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Identified poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         poll_option_names: ["Agree", "Disagree"]
       },
@@ -332,7 +332,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Short detached anonymous poll",
         poll_type: "proposal",
-        closing_at: 23.hours.from_now,
+        opening_at: Time.current, closing_at: 23.hours.from_now,
         group_id: @group.id,
         anonymous: true,
         poll_option_names: ["Agree", "Disagree"]
@@ -530,7 +530,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Specified anonymous poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -581,7 +581,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Specified anonymous poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -622,7 +622,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Specified anonymous poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         specified_voters_only: true,
@@ -665,7 +665,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Direct anonymous poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         topic_id: topic.id,
         anonymous: true,
         specified_voters_only: true,
@@ -696,7 +696,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Other poll",
         poll_type: "proposal",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         poll_option_names: ["Agree", "Disagree"]
       },
@@ -751,7 +751,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
       params: {
         title: "Anonymous ranked poll",
         poll_type: "ranked_choice",
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         group_id: @group.id,
         anonymous: true,
         choice_count_min: 3,
@@ -794,6 +794,37 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
     assert_empty agree_result[:voter_ids]
   end
 
+  test "revoked anonymous voter is excluded from counts and voting until explicitly reinvited" do
+    draft = PollService.create(params: {
+      title: "Draft with revoked voter", poll_type: "proposal", closing_at: 3.days.from_now,
+      group_id: @group.id, anonymous: true, poll_option_names: ["Agree", "Disagree"]
+    }, actor: @admin)
+    total_before = draft.vote_count_eligible
+    revoked_row = draft.anonymous_poll_voters.active.find_by!(voter: @voter)
+    revoked_row.update!(revoked_at: Time.current, revoker_id: @admin.id)
+    draft.update_counts!
+    PollService.open(poll: draft, actor: @admin, params: { notify_recipients: false })
+
+    assert_equal total_before - 1, draft.reload.vote_count_eligible
+    assert_equal total_before - 1, draft.vote_count_uncast
+    assert_not draft.voters_unmasked.exists?(@voter.id)
+    assert_not @voter.can?(:vote_in, draft)
+
+    ballot = draft.anonymous_ballots.build(
+      anonymous_ballot_choices_attributes: [{ poll_option_id: draft.poll_options.first.id, score: 1 }]
+    )
+    assert_raises(CanCan::AccessDenied) do
+      AnonymousBallotService.create(anonymous_ballot: ballot, actor: @voter)
+    end
+
+    # Explicitly reinviting the previously revoked voter while voting is open restores eligibility.
+    PollService.invite(poll: draft, actor: @admin, params: { recipient_user_ids: [@voter.id], notify_recipients: false })
+    assert_equal total_before, draft.reload.vote_count_eligible
+    assert @voter.can?(:vote_in, draft)
+    AnonymousBallotService.create(anonymous_ballot: ballot, actor: @voter)
+    assert draft.anonymous_poll_voters.active.find_by!(voter: @voter).ballot_submitted?
+  end
+
   test "the electorate and ballot have no joinable application-visible value" do
     ballot = build_ballot(@poll.poll_options.first)
     AnonymousBallotService.create(anonymous_ballot: ballot, actor: @voter)
@@ -815,7 +846,7 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
 
   def create_anonymous_poll(**settings)
     PollService.create(params: {
-      title: "Detached anonymous poll", poll_type: "proposal", closing_at: 3.days.from_now,
+      title: "Detached anonymous poll", poll_type: "proposal", opening_at: Time.current, closing_at: 3.days.from_now,
       group_id: @group.id, anonymous: true, poll_option_names: ["Agree", "Disagree"], **settings
     }, actor: @admin)
   end

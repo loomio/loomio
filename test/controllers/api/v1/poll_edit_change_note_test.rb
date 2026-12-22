@@ -15,7 +15,7 @@ class Api::V1::PollEditChangeNoteTest < ActionController::TestCase
         poll_type: "proposal",
         group_id: @group.id,
         poll_option_names: %w[agree disagree],
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         notify_on_open: false
       },
       actor: @actor
@@ -198,7 +198,7 @@ class Api::V1::PollEditChangeNoteHistoryTest < ActionController::TestCase
         poll_type: "proposal",
         group_id: groups(:group).id,
         poll_option_names: %w[agree disagree],
-        closing_at: 3.days.from_now,
+        opening_at: Time.current, closing_at: 3.days.from_now,
         notify_on_open: false
       },
       actor: actor

@@ -1,10 +1,10 @@
 ---
 title: Пользовательский API
-source_revision: 771cea5e5786e0c4f1ec49a050644d4b1285adce
+source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
 source_file: docs/help/en/user_manual/integrations/api/user-api.md
 translated:
-  provider: codex/gpt-6.1-sol
-  'on': '2026-11-29'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-21'
 sections:
   introduction: f9641d78437bfb3c
   response-size-and-related-records: 3bdd69fb0fcdd958
@@ -53,15 +53,15 @@ sections:
   soft-delete-comment: be989b770bd2025a
   example-11: e9019f5c028e3632
   create-poll: f339b99e95def65f
-  params-9: 1c63b4ef4047f3c3
-  example-12: 58ea197b72a8bd0f
+  params-9: b8d87b545e2fc25b
+  example-12: 18d08ef379e1bac4
   show-poll: 40b4370bcac536e5
   example-13: 6e74d6164d61fd19
-  list-polls: 6c48a5f6d1b7d01b
+  list-polls: 478bf1b44b291905
   params-10: e68e8cf62b21488d
   example-14: cda8994926bc7002
   edit-poll: b2c8cd57e7dea231
-  params-11: 70b594511872194a
+  params-11: c5c56d1324c8f744
   example-15: fda29e1741869e22
   soft-delete-poll: 740d74b8f48adfd8
   example-16: aa8016ff2c0dcd5d
@@ -78,8 +78,8 @@ sections:
   polls: 821dcd89b5460804
   threads: 19bc02fc1c26317b
   request-bodies: 0ec99fc25454f511
-  poll-many-options: 8ea9ffe67ded8473
-  poll-detailed-options: 1df1348a129c3991
+  poll-many-options: 3d2bee351eab5322
+  poll-detailed-options: 3b925e1864349823
   edit-poll-detailed-options: 2be9b78ff51be3ec
 generated:
   introduction: c741ce9ab297e7c7
@@ -129,15 +129,15 @@ generated:
   soft-delete-comment: 441df6a48d375bb9
   example-11: 673197348f4d49fb
   create-poll: 96c234a68da4839a
-  params-9: 1ec912cb2003256d
-  example-12: 600231cb26308ee8
+  params-9: f99c21f159c08a6a
+  example-12: 1e0d17cbf40f710b
   show-poll: 9e41b9b18100a573
   example-13: 332dc0837cf5d588
-  list-polls: fc4388052087f68a
+  list-polls: 7f9c0ef1f235d404
   params-10: b3ad2d0cd1b1e47a
   example-14: 40bcf958a44171ae
   edit-poll: 10cf6e28a0124fe2
-  params-11: 3476051be303c0aa
+  params-11: 64d278fb1062e6ac
   example-15: 2f7163cdf4b26ff4
   soft-delete-poll: 91648db056663a69
   example-16: 7aee2a6d0b9c38ee
@@ -154,8 +154,8 @@ generated:
   polls: 420f8fe7a44ecca2
   threads: a9131a0c4da2086a
   request-bodies: c0ea715537784af3
-  poll-many-options: 7e92e49005514dec
-  poll-detailed-options: bf81b5f4a002a618
+  poll-many-options: e4c49909eca2d019
+  poll-detailed-options: 18dae35474c726a2
   edit-poll-detailed-options: 808e2e436566db15
 title_source: c23fb6526b722360
 title_generated: 8b52d9996be5c890
@@ -730,7 +730,8 @@ curl 'https://www.loomio.com/api/user0/reports?section=users&group_scope=custom&
 | `poll_options_attributes` | Альтернатива `options`: массив объектов вариантов с названиями, значениями, вопросами, значками и порядком отображения. См. [Создание опроса с подробными настройками вариантов](#create-a-poll-with-detailed-options) |
 | `reason_prompt` | Строка, необязательно. Общий вопрос о причине выбора для типов опросов без отдельных вопросов для каждого варианта, например `poll`, `score` и `ranked_choice` |
 | `stance_reason_required` | Строка, по умолчанию `optional`. Значения: `disabled`, `optional`, `required`, `required_for_disagree_or_block`, `required_for_block`. Последние два значения применяются к значкам `disagree` и `block`. В анонимных опросах указание причин выбора отключено |
-| `closing_at` | Строка в формате ISO 8601 или null, по умолчанию null. Пример: `2026-09-01T12:00:00Z`. Если значение null, голосование отключено, а опрос считается находящимся в процессе подготовки |
+| `opening_at` | Строка в формате ISO 8601 или null, по умолчанию null. Пример: `2026-08-25T12:00:00Z`. Если значение null, голосование остаётся закрытым как черновик. Укажите текущее или прошедшее время (при условии, что `closing_at` находится в будущем), чтобы открыть голосование сразу, или время в будущем, чтобы запланировать открытие |
+| `closing_at` | Строка в формате ISO 8601 или null, по умолчанию null. Пример: `2026-09-01T12:00:00Z`. Должно быть в будущем, чтобы голосование открылось |
 | `specified_voters_only` | Логическое значение, необязательно, по умолчанию false. Если true, голосовать могут только указанные люди. Если false, все участники группы получат приглашение голосовать |
 | `hide_results` | Строка, необязательно, по умолчанию `off`. Значения: `off`, `until_vote`, `until_closed` |
 | `shuffle_options` | Логическое значение, по умолчанию false. Показывать варианты голосующим в случайном порядке |
@@ -757,6 +758,7 @@ curl https://www.loomio.com/api/user0/polls \
       "agree",
       "disagree"
     ],
+    "opening_at": "2026-08-25T12:00:00Z",
     "closing_at": "2026-09-01T12:00:00Z",
     "recipient_emails": [
       "person@example.com"
@@ -768,7 +770,7 @@ curl https://www.loomio.com/api/user0/polls \
 
 #### Создание черновика опроса с большим количеством вариантов
 
-Передайте все названия вариантов в массиве `options`. Если не указать `closing_at`, будет создан опрос в процессе подготовки с отключённым голосованием; при этом опрос останется видимым для людей, которым доступна его ветка. Когда вы будете готовы открыть голосование, укажите в `closing_at` дату и время в будущем.
+Передайте все названия вариантов в массиве `options`. Если не указать `opening_at` (или `closing_at`), будет создан неоткрытый черновик опроса с отключённым голосованием; при этом опрос останется видимым для людей, которым доступна его ветка. Когда вы будете готовы открыть голосование, укажите `opening_at` и дату закрытия `closing_at` в будущем.
 
 Добавьте все названия ваших вариантов в массив:
 
@@ -863,7 +865,7 @@ curl https://www.loomio.com/api/user0/polls \
   }'
 ```
 
-В этих примерах `closing_at` не указан, поэтому голосование остаётся отключённым, пока не будет установлена дата закрытия в будущем.
+В этих примерах `opening_at` и `closing_at` не указаны, поэтому голосование остаётся отключённым, пока они не будут заданы.
 
 <!-- translation-section: show-poll -->
 
@@ -890,7 +892,7 @@ curl https://www.loomio.com/api/user0/polls/abc123 \
 
 Чтобы отображать статус решения рядом с обсуждениями, получите обсуждения и опросы одной группы (используя `status=all` для опросов) и сопоставьте их значения `topic_id`. Получите все страницы с помощью `limit` и `offset`. В обсуждении может быть несколько опросов, поэтому выберите, какой опрос определяет отображаемый статус, например последний созданный опрос.
 
-Значение `closed_at`, отличное от null, указывает на закрытый опрос, а значение null в `closing_at` указывает на черновик. Если у опроса есть вывод, его `current_outcome_id` указывает на запись в массиве `outcomes` в ответе; сопоставьте `poll_id` этой записи с `id` опроса.
+Значение `closed_at`, отличное от null, указывает на закрытый опрос, а значение null в `opened_at` указывает на неоткрытый опрос (запланированный, если задано `opening_at`, иначе — черновик). Если у опроса есть вывод, его `current_outcome_id` указывает на запись в массиве `outcomes` в ответе; сопоставьте `poll_id` этой записи с `id` опроса.
 
 Для отдельного обсуждения вы также можете [прочитать элементы его ветки](#read-thread) с помощью `GET /api/user0/threads/:topic_id/items`. Ответ содержит опросы и выводы ветки вместе с другими её элементами. Получите все страницы, чтобы включить ветку целиком.
 
@@ -939,6 +941,7 @@ curl 'https://www.loomio.com/api/user0/polls?group_id=123' \
 | `poll_options_attributes` | Альтернатива `options`. Обновите объекты с подробными настройками вариантов по `id`, добавьте объекты без `id` или удалите вариант, указав `id` и `_destroy: true`. Варианты, не включённые в запрос, остаются без изменений |
 | `reason_prompt` | Обновлённый общий вопрос о причине выбора для типов опросов без отдельных вопросов для каждого варианта |
 | `stance_reason_required` | Обновлённое требование к указанию причины выбора; допустимы те же значения, что и при создании опроса |
+| `opening_at` | Строка в формате ISO 8601 или null. Укажите текущее или прошедшее время (при наличии хотя бы одного голосующего и `closing_at` в будущем), чтобы открыть голосование сразу, или время в будущем, чтобы запланировать открытие |
 | `closing_at` | Строка в формате ISO 8601 или null |
 | `recipient_audience` | `group` или null. Если `group`, вся группа получит уведомление |
 | `recipient_user_ids` | Массив ID пользователей, которым нужно отправить уведомление или приглашение |

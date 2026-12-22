@@ -1,15 +1,15 @@
 ---
 sections:
   introduction: ffcecd2f4297c47d
-  how-anonymous-voting-protects-voters: d7336b77689df7ce
+  how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 5c10ab43a5f890b4
-  participation-verification: c35fa506937c50d6
+  results-and-exports: b47fbf2b79f2d72a
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
-  limits-of-anonymous-voting: 9ab54b74a4716e19
+  limits-of-anonymous-voting: 63bad9a15d9c04f2
   questions: 60cc6f1a0163ec5d
   can-a-coordinator-see-how-i-voted: bfa1baf48f41cdd1
   can-i-see-my-vote-after-submitting-it: 435010e0c2ecf488
@@ -19,15 +19,15 @@ sections:
   is-anonymous-voting-suitable-for-every-election: 9fae56c0661f0ec9
 generated:
   introduction: f14702d6f6db8c59
-  how-anonymous-voting-protects-voters: f33221ffea04074d
+  how-anonymous-voting-protects-voters: 8a0a766aa3fd1326
   while-voting-is-open: d65bad442e5d6e85
   votes-cannot-be-changed: fa8dd85251a104bd
   why-anonymous-votes-do-not-have-reasons: 3df27031552db367
-  results-and-exports: 8f73f34e71a840ca
-  participation-verification: 7a9e68f6ccce271f
+  results-and-exports: 65a5dbb1002171bf
+  participation-verification: 0f2129532f2b0254
   reminders: efc41cbf3628e3bf
   what-coordinators-and-administrators-can-see: 7d36ff21baab0c0a
-  limits-of-anonymous-voting: b8bb60e93c21ac6f
+  limits-of-anonymous-voting: 793c88a75914f180
   questions: 261aaed635a8d0f1
   can-a-coordinator-see-how-i-voted: '09e5f3e6d3adbc62'
   can-i-see-my-vote-after-submitting-it: 1324df3abf5e0cb9
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: d8c896284595acd4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-22'
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -70,7 +70,7 @@ Inget gemensamt ID kopplar ihop dessa uppgifter. Inlämnade röster saknar ocks�
 
 Uppgifterna skiljs åt när rösten sparas – skyddet bygger inte bara på att namn döljs i gränssnittet.
 
-![Inställningen Anonym röstning under Fler inställningar när du skapar en omröstning](anonymous_setting.png)
+![Inställningen Anonym röstning när du skapar en omröstning](anonymous_setting.png)
 
 <!-- translation-section: while-voting-is-open -->
 
@@ -116,6 +116,8 @@ När omröstningen har stängts beräknar Loomio resultatet från de fristående
 
 Loomio publicerar inte rösternas ID, inlämningsordning eller tidpunkter för inlämning. Exporter av omröstningar innehåller bara sammanställda resultat i stället för en rad per röst. Det enda undantaget är ett stängt STV-val, som kan exporteras i BLT-format för omräkning. En BLT-export visar kandidaternas rangordning (grupperad när flera valsedlar är likadana) utan väljarnas identiteter eller metadata om valsedlarna.
 
+När [viktad röstning](/en/user_manual/polls/weighted_voting) också är aktiverad för en anonym omröstning kan du lägga till väljare, justera enskilda röstvikter eller ta bort väljare under **Hantera väljare** innan röstningen öppnar. När röstningen väl har öppnat låses röstvikterna permanent och varje inlämnad röst läggs direkt till den viktade totalsumman för respektive alternativ i stället för att lagras som en enskild valsedel. När omröstningen har stängts visar resultatet bara viktade totalsummor, utan antal väljare per alternativ.
+
 En anonym omröstning kan inte återöppnas efter att den har stängts.
 
 <!-- translation-section: participation-verification -->
@@ -128,11 +130,11 @@ Välj **Visa röster** för att se listan. Den visar alltid vilka som var röstb
 
 ![Deltagarlistan Visa röster i en stängd anonym omröstning som visar röstberättigade väljare utan att avslöja deras val](anonymous_view_votes.png)
 
-Gruppens medlemmar och omröstningens väljare ser också när varje person gick med i gruppen och vem som bjöd in dem. Gruppadmin ser även e-postadresser för att kunna skilja personer med samma namn åt.
+Gruppens medlemmar och omröstningens väljare ser också när varje person gick med i gruppen och vem som bjöd in dem. Gruppadmin ser även e-postadresser för att kunna skilja personer med samma namn åt. I viktade anonyma omröstningar ser admin varje väljares vikt, och varje väljare ser sin egen vikt.
 
 Eftersom alla som kan se resultatet kan se vilka som röstade kan ett ensidigt resultat avslöja hur personer röstade. Om till exempel alla röster är Håller med, höll alla som röstade med.
 
-Admin kan lägga till röstberättigade väljare medan röstningen är öppen, även efter att andra har röstat. Befintliga väljare kan inte tas bort från en anonym omröstning.
+Admin kan lägga till röstberättigade väljare innan eller medan röstningen är öppen, även efter att andra har röstat. Väljare kan bara tas bort från en anonym omröstning innan röstningen öppnar.
 
 <!-- translation-section: reminders -->
 
@@ -167,7 +169,7 @@ De kan inte använda appen för att se:
 
 Anonym röstning hindrar Loomio-användare från att koppla en röst till en väljare. Det är inget kryptografiskt skydd mot en serveroperatör som kan granska databasen, säkerhetskopior, serverloggar, processminne, nätverkstrafik eller ändrad kod.
 
-Resultatet i sig kan också ge ledtrådar. En liten grupp, ett enhälligt resultat, en unik kombination av val eller kommentarer som delas utanför omröstningen kan göra det lättare att dra slutsatser om en persons röst.
+Resultatet i sig kan också ge ledtrådar. En liten grupp, ett enhälligt resultat, en unik kombination av val, utmärkande eller stora röstvikter eller kommentarer som delas utanför omröstningen kan göra det lättare att dra slutsatser om en persons röst.
 
 Tänk på gruppens storlek och hur känsligt beslutet är innan du förlitar dig på anonym röstning på applikationsnivå.
 

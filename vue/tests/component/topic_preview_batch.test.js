@@ -391,6 +391,7 @@ describe('TopicPreview and TopicPreviewList', () => {
       isOpened: () => true,
       isVotable: () => true,
       isScheduled: () => false,
+      isDraft: () => false,
       pieSlices: () => [],
       myStance: () => null,
       iCanVote: () => true,

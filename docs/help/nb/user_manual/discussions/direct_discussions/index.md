@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: d3b38c880c761208
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 3a2f11e96f5c70d7
+  introduction: 73fbbdebc879df74
   contacting-someone-via-a-direct-discussion: 4ed9a92948a0658a
 title: Direktetråder
 title_source: 565588ff02b16f9f
 title_generated: d789050154ec3375
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -31,7 +31,7 @@ Direktetråder støtter de samme kommentarene, avstemningene og formateringsverk
 
 ![Et skjema for en direktetråd med Ryan Tane i Inviter-feltet og uten gruppevelger](direct-discussion-example.png)
 
-For å starte en frittstående direkte avstemning, åpne **Avstemninger** under **Direkte** og velg **Ny direkte avstemning**. En direkte avstemning er bare synlig for personene du inviterer. Når du har opprettet den, bruk [Administrer velgere](/en/user_manual/polls/manage_voters) for å invitere personer eller e-postadresser.
+For å starte en frittstående direkte avstemning, åpne **Avstemninger** under **Direkte** og velg **Ny direkte avstemning**. En direkte avstemning er bare synlig for personene du inviterer. Legg til personer eller e-postadresser i steg 2 (**Velgere**) mens du oppretter avstemningen, eller åpne [Administrer velgere](/en/user_manual/polls/manage_voters) etterpå.
 
 ![Direkte i sidepanelet som viser direktetråder](direct-discussion-sidebar.png)
 

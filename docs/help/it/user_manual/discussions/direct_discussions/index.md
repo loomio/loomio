@@ -1,15 +1,15 @@
 ---
 title: Conversazioni dirette
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-21'
 sections:
-  introduction: d3b38c880c761208
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: ccfd2588d2b8c5c8
+  introduction: 9757a8461633d9ed
   contacting-someone-via-a-direct-discussion: dfb655038c874539
 title_source: 565588ff02b16f9f
 title_generated: 43f7820720ca3434
@@ -31,7 +31,7 @@ Le conversazioni dirette offrono gli stessi commenti, sondaggi e strumenti di fo
 
 ![Un modulo per una conversazione diretta con Ryan Tane nel campo Invita e senza selettore di gruppo](direct-discussion-example.png)
 
-Per avviare un sondaggio diretto autonomo, apri **Sondaggi** sotto **Dirette** e seleziona **Nuovo sondaggio diretto**. Un sondaggio diretto è visibile solo alle persone che inviti. Dopo averlo creato, usa [Gestisci gli elettori](/en/user_manual/polls/manage_voters) per invitare persone o indirizzi email.
+Per avviare un sondaggio diretto autonomo, apri **Sondaggi** sotto **Dirette** e seleziona **Nuovo sondaggio diretto**. Un sondaggio diretto è visibile solo alle persone che inviti. Aggiungi persone o indirizzi email nel passaggio 2 (**Elettori**) mentre crei il sondaggio, oppure apri [Gestisci gli elettori](/en/user_manual/polls/manage_voters) in seguito.
 
 ![Dirette nella barra laterale che mostra le conversazioni dirette](direct-discussion-sidebar.png)
 

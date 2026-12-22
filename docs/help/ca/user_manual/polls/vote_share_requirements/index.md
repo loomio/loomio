@@ -3,22 +3,22 @@ sections:
   introduction: bfe672c0f61b33dd
   eligible-voters-and-votes-cast: 7c8fcdebbd66f6db
   different-vote-share-requirements: 82feaa7a04c57c6c
-  detailed-example: 53178bd6f88ae9b1
-  exclude-from-votes-cast: c5ad27129c142f8e
+  detailed-example: 6d0ad050c296a5ae
+  exclude-from-votes-cast: acfd9289bb6199b7
 generated:
   introduction: 596fe61bf6f3e2d2
   eligible-voters-and-votes-cast: 340f45980ba31373
   different-vote-share-requirements: 5d97e83de2675aa1
-  detailed-example: a65546a116c9e486
-  exclude-from-votes-cast: 393428241884cabb
+  detailed-example: 1e8bf226149ddd21
+  exclude-from-votes-cast: ff2728d379dd858b
 title: Requisits de percentatge de vots
 title_source: a654891ca817844e
 title_generated: cd2bf1b83e090fe2
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/vote_share_requirements/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
@@ -49,7 +49,7 @@ Amb el [vot ponderat](/en/user_manual/polls/weighted_voting), totes dues bases d
 
 ## Exclou una opció dels vots emesos
 
-Marca **Exclou dels vots emesos** en una opció de resposta —habitualment **Abstenció**— quan les teves normes comptin les abstencions per a la participació i el quòrum, però les deixin fora del percentatge de vots emesos.
+Marca **Compta només per al quòrum** en una opció d'**Abstenció** quan les teves normes comptin les abstencions per a la participació i el quòrum sense diluir el percentatge de vots emesos per a altres opcions.
 
 Per exemple, en una proposta amb **Sí**, **No** i **Abstenció**, excloure **Abstenció** dels vots emesos i configurar **Sí** amb **Més del 50% dels Vots emesos** vol dir que la proposta s'aprova sempre que més persones votin **Sí** que **No**, independentment de quantes triïn **Abstenció**. Qualsevol persona que voti **Abstenció** continua comptant per a la participació i el quòrum.
 
@@ -77,14 +77,14 @@ També pots afegir requisits a una [plantilla d'enquesta](/en/user_manual/polls/
 
 All Hands Sailing Club està votant una moció estatutària per fixar les quotes anuals del 2026–27 en 165 $ la tarifa estàndard i 75 $ la tarifa per a estudiants i situacions de dificultat econòmica. Cinc membres del comitè tenen dret a vot.
 
-Els estatuts del club requereixen que almenys el 75 per cent dels votants amb dret a vot hi estiguin d'acord. Ryan edita l'opció **D'acord** de la proposta, n'activa el requisit de percentatge de vots i el configura com a **Almenys el 75% dels votants amb dret a vot**.
+Els estatuts del club requereixen un **quòrum del 60 per cent** (almenys tres dels cinc membres votant) i **almenys el 75 per cent dels vots emesos** d'acord. Ryan edita l'opció **D'acord** de la proposta, n'activa el requisit de percentatge de vots i el configura com a **Almenys el 75% dels vots emesos**.
 
-![L'opció D'acord amb el requisit d'almenys el 75 per cent dels votants amb dret a vot, mostrant el selector de Votants amb dret a vot i Vots emesos](./agree-vote-option.png)
+![L'opció D'acord amb el requisit d'almenys el 75 per cent dels vots emesos, mostrant el selector de Vots emesos i Votants amb dret a vot](./agree-vote-option.png)
 
-Ryan també estableix un quòrum del 60 per cent. Ryan i Jo voten d'acord. Tots els vots enviats donen suport a la proposta, però només representen el 40 per cent dels votants amb dret a vot, de manera que no es compleix cap dels dos requisits.
+Ryan també estableix un quòrum del 60 per cent. Ryan i Jo voten d'acord. **D'acord** arriba al 100 per cent dels vots emesos —superant el requisit de percentatge de vots del 75 per cent—, però la participació és només del 40 per cent, de manera que encara no s'assoleix el quòrum del 60 per cent.
 
-![Dues de les cinc persones han votat d'acord i no es compleix cap dels dos requisits](./first-vote-breakdown.png)
+![Dues de les cinc persones han votat d'acord, complint el requisit de percentatge de vots del 75 per cent però no el quòrum del 60 per cent](./first-vote-breakdown.png)
 
-Després, Hannah i Tessa voten d'acord, mentre que Liam vota en desacord. Les cinc persones han votat i s'assoleix el quòrum, i quatre dels cinc votants amb dret a vot hi estan d'acord. El 80 per cent d'acord supera el requisit de percentatge de vots del 75 per cent, de manera que tots dos requisits mostren marques de verificació verdes.
+Després, Hannah i Tessa voten d'acord, mentre que Liam vota en desacord. Les cinc persones han votat (100 per cent de participació, complint el quòrum del 60 per cent) i quatre dels cinc vots emesos estan d'acord (80 per cent, superant el requisit de percentatge de vots del 75 per cent), de manera que tots dos requisits mostren marques de verificació verdes.
 
 ![Les cinc persones han votat i es compleixen tots dos requisits](./final-vote-breakdown.png)

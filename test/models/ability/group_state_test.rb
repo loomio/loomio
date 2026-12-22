@@ -311,6 +311,6 @@ class Ability::GroupStateTest < ActiveSupport::TestCase
 
   def poll_params(**attributes)
     {title: "Archive permissions", poll_type: "proposal", poll_option_names: %w[Yes No],
-     closing_at: 1.day.from_now}.merge(attributes)
+     opening_at: Time.current, closing_at: 1.day.from_now}.merge(attributes)
   end
 end

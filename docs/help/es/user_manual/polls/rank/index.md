@@ -1,41 +1,41 @@
 ---
-title: Rango
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Votación preferencial
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/rank/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: c487eb4a8a26eb82
-  when-to-use-rank: 7869742bbeba98da
+  introduction: 87139467d47ffacb
+  when-to-use-rank: e38de19bad6b3e55
   example-rank-bottle-designs: d1982feef0f1fa98
-  set-up-the-poll: 4d91b61b6203c9e7
+  set-up-the-poll: 6c9f324805f7feaa
   vote: e4675cedc5434506
-  read-the-results: ee3a295d37d3452c
+  read-the-results: fd72ac1016b0b316
   share-an-outcome: 0d3ad2f5f5cbeb61
 generated:
-  introduction: 17c540f0c4195bd2
-  when-to-use-rank: 2e741d74d2868ab7
+  introduction: ac55a472448c4a87
+  when-to-use-rank: 3d03a58c4d358908
   example-rank-bottle-designs: 0fd060c2367cf29d
-  set-up-the-poll: 3bea2a635e9d6cb3
+  set-up-the-poll: d4efea21cb0a25ce
   vote: 7b2db06ee872086b
-  read-the-results: 3c3996131ffef4cc
+  read-the-results: 234e68a5c68a2de3
   share-an-outcome: a937044466402196
-title_source: a4130d7d2c3a137f
-title_generated: b3255287db980add
+title_source: 256dc1a57370350e
+title_generated: f093dec59ce7cfae
 ---
 
 <!-- translation-section: introduction -->
 
-# Ordenar
+# Votación preferencial
 
-Ordenar permite conocer el orden general de preferencia del grupo. Los participantes ordenan las opciones de mayor a menor preferencia y Loomio asigna más puntos a las opciones situadas en los primeros puestos.
+La votación preferencial permite conocer el orden general de preferencia del grupo. Los participantes ordenan las opciones de mayor a menor preferencia y Loomio asigna más puntos a las opciones situadas en los primeros puestos.
 
 <!-- translation-section: when-to-use-rank -->
 
-## Cuándo usar Ordenar
+## Cuándo usar la votación preferencial
 
-Usa Ordenar cuando el orden de preferencia sea importante y quieras obtener una única clasificación general. Funciona bien para:
+Usa la votación preferencial cuando el orden de preferencia sea importante y quieras obtener una única clasificación general. Funciona bien para:
 
 - seleccionar a una persona candidata para un puesto;
 - ordenar proyectos para un plan de trabajo;
@@ -43,7 +43,7 @@ Usa Ordenar cuando el orden de preferencia sea importante y quieras obtener una 
 - elegir opciones alternativas además de una primera opción; o
 - convertir una lista larga en una selección ordenada.
 
-Ordenar utiliza una clasificación basada en puntos, no una representación proporcional. Para elegir a varias personas y representar a distintos grupos de votantes, usa una [elección STV](/en/user_manual/polls/stv/).
+La votación preferencial utiliza una clasificación basada en puntos, no una representación proporcional. Para elegir a una o más personas mediante el voto único transferible (STV), usa una [elección](/en/user_manual/polls/stv/).
 
 <!-- translation-section: example-rank-bottle-designs -->
 
@@ -57,7 +57,7 @@ All Hands Sailing Club pide a entrenadores y navegantes que ordenen cuatro clase
 
 Explica qué decidirá la clasificación y añade las opciones. Configura **Número de opciones** para controlar cuántas opciones puede ordenar cada persona. Por ejemplo, si los votantes pueden ordenar hasta 3 opciones, la primera opción recibe 3 puntos, la segunda recibe 2 puntos, la tercera recibe 1 punto y las opciones que no se incluyen en la clasificación reciben 0 puntos.
 
-![El formulario de la encuesta Ordenar que muestra cuatro clases de embarcaciones de vela ligera de entrenamiento y el número de opciones](form.png)
+![El formulario de la encuesta de votación preferencial que muestra cuatro clases de embarcaciones de vela ligera de entrenamiento y el número de opciones](form.png)
 
 Exige que se ordenen todas las opciones cuando necesites una clasificación completa. Permite elegir menos opciones cuando los participantes no tengan suficiente información para ordenarlas todas. Mostrar las opciones en orden aleatorio ayuda a evitar que las opciones que aparecen primero tengan ventaja.
 
@@ -83,7 +83,7 @@ Los resultados combinan todos los votos en una clasificación general basada en 
 - **Principal**: el promedio de puntos por votante; y
 - **Votantes**: cuántas personas la incluyeron en la clasificación.
 
-![Resultados de la encuesta Ordenar que muestran el orden de clasificación, el porcentaje de puntos, el total de puntos, el promedio y el número de votantes](results.png)
+![Resultados de la encuesta de votación preferencial que muestran el orden de clasificación, el porcentaje de puntos, el total de puntos, el promedio y el número de votantes](results.png)
 
 En este ejemplo, **RS Feva** ocupa el primer lugar, seguido de **Optimist** e **ILCA / Laser**. El club puede optar primero por la clase mejor clasificada y mantener el resto en orden como opciones alternativas.
 

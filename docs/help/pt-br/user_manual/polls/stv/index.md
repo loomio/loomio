@@ -1,14 +1,14 @@
 ---
-title: Eleições STV
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Eleição
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 sections:
-  introduction: 17b273381bad13de
-  when-to-use-stv: d71b1619a6348f95
-  creating-an-stv-election: 235e7fd301c47d3e
+  introduction: 85c5630174750c70
+  when-to-use-stv: afa3242074d43135
+  creating-an-stv-election: 49e6b5f98e0be653
   number-of-seats: 2a5074b9749c32ea
   counting-method: b7ff2dce779d15c1
   quota-type: cc4e99132e1ac8ab
@@ -21,9 +21,9 @@ sections:
   exporting-ballots: 582555dd13633bf0
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
-  introduction: dd9ee26860a8add7
-  when-to-use-stv: 1670a0736b8cafbb
-  creating-an-stv-election: 161202be8c3dd394
+  introduction: 6a58f6e69c44bd94
+  when-to-use-stv: 4cf530bd54049316
+  creating-an-stv-election: 7ca06a39f32055e9
   number-of-seats: f5321009f1bcc720
   counting-method: ae3adbfc16a3807a
   quota-type: 4d4b372d655e3a5c
@@ -35,21 +35,21 @@ generated:
   round-by-round-details: '0001883611dc8837'
   exporting-ballots: 31ac75dca582af77
   share-an-outcome: f0ed01c573558187
-title_source: cd3e1a4cdc2456a6
-title_generated: 7f35326f1d4107d5
+title_source: 4e5c805d417e4c1e
+title_generated: 960968aea010d9d9
 ---
 
 <!-- translation-section: introduction -->
 
-# Eleições STV
+# Eleição
 
-O **Voto Único Transferível (STV)** é um método de votação por classificação para eleger um ou mais vencedores entre os candidatos. Em eleições com vários vencedores, ele proporciona representação proporcional, garantindo que os candidatos eleitos reflitam a diversidade de opiniões dos eleitores. Com um vencedor, funciona como uma votação com segundo turno instantâneo.
+A enquete **Eleição** do Loomio usa o **Voto Único Transferível (STV)**, um método de votação por classificação para eleger um ou mais vencedores entre os candidatos. Em eleições com vários vencedores, ele proporciona representação proporcional, garantindo que os candidatos eleitos reflitam a diversidade de opiniões dos eleitores. Com um vencedor, funciona como uma votação com segundo turno instantâneo.
 
 <!-- translation-section: when-to-use-stv -->
 
-## Quando usar STV
+## Quando usar Eleição
 
-Use uma eleição STV quando você precisar:
+Use uma Eleição quando você precisar:
 
 - Eleger um **comitê, conselho ou conjunto de delegados** entre as pessoas indicadas
 - Garantir **representação proporcional**, em que correntes minoritárias possam conquistar vagas proporcionais ao apoio que recebem
@@ -60,13 +60,13 @@ Use uma eleição STV quando você precisar:
 
 <!-- translation-section: creating-an-stv-election -->
 
-## Criar uma eleição STV
+## Criar uma Eleição
 
-Ao iniciar uma enquete, selecione **Eleição STV** como tipo de enquete e adicione os candidatos como opções da enquete. Você pode personalizar a enquete definindo o **número de vagas**, o **método de contagem** e o **tipo de cota**.
+Ao iniciar uma enquete, selecione **Eleição** como tipo de enquete e adicione os candidatos como opções da enquete. Você pode personalizar a eleição definindo o **número de vagas**, o **método de contagem** e o **tipo de cota**.
 
 Neste exemplo, o All Hands Sailing Club está elegendo três membros do comitê para mandatos de dois anos. O formulário explica a função, lista cinco candidatos e usa STV escocês com a cota Droop.
 
-![O formulário de Eleição STV mostrando três vagas, STV escocês, cota Droop e cinco candidatos](form.png)
+![O formulário de Eleição mostrando três vagas, STV escocês, cota Droop e cinco candidatos](form.png)
 
 <!-- translation-section: number-of-seats -->
 

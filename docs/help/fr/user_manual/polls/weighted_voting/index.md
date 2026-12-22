@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: ead4657773630c75
-  results: 17754f60b69c1c35
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 05c6976a2059a073
   set-members-vote-weights: 9b5065b02a503136
-  use-weighted-voting-in-a-poll: 949422dc554b9873
-  results: 24682fb8452e7452
+  use-weighted-voting-in-a-poll: 959ce95efac87dc4
+  results: b53e41cb58b98630
 title: Vote pondéré
 title_source: 0b971991dfcacbab
 title_generated: 2f371212e65b0c61
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,17 +43,24 @@ Le poids du vote d’un membre est copié dans chaque sondage auquel ce membre e
 
 ## Utiliser le vote pondéré dans un sondage
 
-Ouvrez **Plus de paramètres** dans le formulaire du sondage et sélectionnez **Utiliser le vote pondéré**. Vous pouvez activer ou désactiver le vote pondéré après l’ouverture du vote. Le désactiver réinitialise tous les poids des votes du sondage à `1`, et les poids des votes personnalisés pour ce sondage sont perdus.
+Dans le formulaire du sondage, sélectionnez **Utiliser le vote pondéré**. Pour les sondages nominatifs, vous pouvez activer ou désactiver le vote pondéré après l’ouverture du vote (pour les sondages anonymes, il est verrouillé à l’ouverture du vote). Le désactiver réinitialise tous les poids des votes du sondage à `1`, et les poids des votes personnalisés pour ce sondage sont perdus.
 
 Si votre groupe utilise le vote pondéré dans le cadre d’un processus régulier, activez **Utiliser le vote pondéré** dans un [modèle de sondage](/en/user_manual/polls/poll_templates). Les sondages créés à partir de ce modèle utiliseront le vote pondéré par défaut.
 
 ![Le paramètre Utiliser le vote pondéré dans un sondage](poll-setting.png)
 
-Le vote pondéré fonctionne avec les types de sondages suivants : [Proposition](/en/user_manual/polls/proposals), [Choisir](/en/user_manual/polls/choose), [Noter](/en/user_manual/polls/score), [Répartir](/en/user_manual/polls/allocate) et [Classer](/en/user_manual/polls/rank).
+Le vote pondéré fonctionne avec les types de sondages suivants : [Proposition](/en/user_manual/polls/proposals), [Choix multiple](/en/user_manual/polls/choose), [Vote à points](/en/user_manual/polls/allocate), [Sondage d’évaluation](/en/user_manual/polls/score) et [Classement par préférence](/en/user_manual/polls/rank).
 
-Vous ne pouvez pas utiliser le vote pondéré et le [vote anonyme](/en/user_manual/polls/anonymous_voting) dans le même sondage.
+Vous pouvez combiner le vote pondéré avec le [vote anonyme](/en/user_manual/polls/anonymous_voting) dans ces mêmes types de sondages. Lorsque ces deux paramètres sont activés, configurez le sondage comme suit :
 
-Pour modifier le poids du vote d’un électeur, sélectionnez **Gérer les électeurs**, puis sélectionnez le poids du vote à côté de son nom. Pour modifier celui de tous les électeurs, sélectionnez **Définir tous les poids de vote**. Vous pouvez copier le poids du vote de chaque membre depuis le groupe ou attribuer la même valeur à tout le monde. Les électeurs qui ne sont pas membres du groupe reçoivent un poids du vote de `1`.
+1. À l’étape 1 (**Détails**), activez à la fois **Les votes sont anonymes** et **Utiliser le vote pondéré**.
+2. À l’étape 2 (**Électeurs**), choisissez qui votera.
+3. À l’étape 3 (**Ouverture et clôture**), sélectionnez **Enregistrer comme brouillon (ouvrir plus tard)** si vous devez ajuster les poids des votes individuels au-delà des valeurs par défaut de votre groupe.
+4. Ouvrez **Gérer les électeurs** sur le brouillon du sondage pour ajuster les poids individuels ou retirer des électeurs, puis sélectionnez **Ouvrir le vote**.
+
+Une fois le vote ouvert, les poids des votes sont verrouillés définitivement et chaque vote est ajouté directement aux totaux pondérés au lieu d’être enregistré comme un bulletin individuel. Les résultats affichent uniquement les totaux pondérés, sans le nombre d’électeurs par option.
+
+Sélectionnez **Gérer les électeurs**, puis sélectionnez le poids du vote à côté du nom d’une personne pour modifier le poids du vote d’un électeur, ou sélectionnez **Définir tous les poids de vote** pour modifier celui de tous les électeurs. Vous pouvez copier le poids du vote de chaque membre depuis le groupe ou attribuer la même valeur à tout le monde. Les électeurs qui ne sont pas membres du groupe reçoivent un poids du vote de `1`. Pour les sondages pondérés anonymes, les poids des votes ne peuvent être modifiés qu’avant l’ouverture du vote.
 
 ![Électeurs d’un sondage avec des poids des votes individuels](poll-voter-weights.png)
 
@@ -61,14 +68,16 @@ Pour modifier le poids du vote d’un électeur, sélectionnez **Gérer les éle
 
 ## Résultats
 
-Les résultats affichent côte à côte les totaux non pondérés et les totaux pondérés :
+Pour les sondages nominatifs, les résultats affichent côte à côte les totaux non pondérés et les totaux pondérés :
 
-- Les sondages Proposition et Choisir affichent **Votes** et **Votes pondérés**.
-- Les sondages Noter, Répartir et Classer affichent **Points** et **Points pondérés**.
+- Les sondages Proposition et Choix multiple affichent **Votes** et **Votes pondérés**.
+- Les sondages Vote à points, Sondage d’évaluation et Classement par préférence affichent **Points** et **Points pondérés**.
 
-Le graphique affiche le résultat pondéré. Sélectionnez l’en-tête d’une colonne pour afficher les données de cette colonne dans le graphique. Toute personne qui peut voir les votes peut voir le poids du vote de chaque électeur.
+Pour les sondages pondérés anonymes, les résultats affichent uniquement les totaux pondérés et les pourcentages, afin que le nombre d’électeurs par option ne puisse pas être combiné avec les totaux pondérés pour identifier des électeurs individuels. Les sondages Vote à points et Classement par préférence omettent également les moyennes par option ; les sondages d’évaluation conservent les moyennes pondérées.
 
-Pour les sondages Proposition et Choisir, la ligne **N’a pas voté** affiche le nombre d’électeurs qui n’ont pas encore voté dans la colonne **Votes** et le poids total de leurs votes dans la colonne **Votes pondérés**. Ces colonnes et **% du poids des votes éligibles** incluent les personnes qui n’ont pas voté dans le graphique. **% du poids des votes exprimés** laisse la ligne **N’a pas voté** vide et l’exclut du graphique.
+Le graphique affiche le résultat pondéré. Sélectionnez l’en-tête d’une colonne pour afficher les données de cette colonne dans le graphique. Pour les sondages nominatifs, toute personne qui peut voir les votes peut voir le poids du vote de chaque électeur. Pour les sondages anonymes, les administrateurs peuvent voir le poids du vote de chaque électeur et chaque électeur peut voir son propre poids du vote.
+
+Pour les sondages Proposition et Choix multiple, la ligne **N’a pas voté** affiche le nombre d’électeurs qui n’ont pas encore voté dans la colonne **Votes** et le poids total de leurs votes dans la colonne **Votes pondérés**. Ces colonnes et **% du poids des votes éligibles** incluent les personnes qui n’ont pas voté dans le graphique. **% du poids des votes exprimés** laisse la ligne **N’a pas voté** vide et l’exclut du graphique.
 
 Les poids des votes s’appliquent également au [quorum](/en/user_manual/polls/quorum) et aux [exigences de part des votes](/en/user_manual/polls/vote_share_requirements).
 

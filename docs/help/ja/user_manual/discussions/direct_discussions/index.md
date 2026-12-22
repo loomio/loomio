@@ -1,15 +1,15 @@
 ---
 title: ダイレクトスレッド
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-21'
 sections:
-  introduction: d3b38c880c761208
+  introduction: '0942d7ebf96a4bcf'
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 1feffb03c81fba4d
+  introduction: 9b7d74c61b40cf60
   contacting-someone-via-a-direct-discussion: 732452ee2b3e2875
 title_source: 565588ff02b16f9f
 title_generated: ed0f4aec1c0b621d
@@ -31,7 +31,7 @@ title_generated: ed0f4aec1c0b621d
 
 ![招待する欄にRyan Taneが追加され、グループ選択欄がないダイレクトスレッドのフォーム](direct-discussion-example.png)
 
-単独のダイレクトアンケートを開始するには、**ダイレクト**の下にある**アンケート**を開き、**新しいダイレクトアンケート**を選択します。ダイレクトアンケートは、招待した人だけが閲覧できます。作成後、[投票者の管理](/en/user_manual/polls/manage_voters)から人やメールアドレスを指定して招待します。
+単独のダイレクトアンケートを開始するには、**ダイレクト**の下にある**アンケート**を開き、**新しいダイレクトアンケート**を選択します。ダイレクトアンケートは、招待した人だけが閲覧できます。アンケートの作成中にステップ2（**投票者**）で人やメールアドレスを追加するか、作成後に[投票者の管理](/en/user_manual/polls/manage_voters)を開きます。
 
 ![サイドバーでダイレクトを選択し、ダイレクトスレッドを表示している画面](direct-discussion-sidebar.png)
 

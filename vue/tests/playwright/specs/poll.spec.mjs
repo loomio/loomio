@@ -17,7 +17,6 @@ test('starts a direct poll from Direct threads and invites voters', async ({ pag
   await page.goto('/direct');
   await page.locator('.direct-cards__polls').click();
   await page.locator('.polls-panel__new-poll-button').click();
-  await page.locator('.poll-common-choose-template__poll').click();
   await page.locator('.decision-tools-card__template--poll').click();
   await expect(page.locator('.poll-common-form__group-select')).toHaveCount(0);
   await expect(page.locator('.poll-common-form__direct-hint')).toBeVisible();
@@ -121,7 +120,6 @@ test.describe('starting polls in a thread', () => {
     await page.goto('/dev/polls/test_discussion');
     await openPollForm(page, 'check');
     await fillPollForm(page);
-    await page.locator('.poll-common-form__more-settings').click();
     await choose(page, '.poll-common-settings__hide-results', 'Until voting is closed');
     await submitPollForm(page);
     await page.reload();
@@ -133,7 +131,6 @@ test.describe('starting polls in a thread', () => {
     await page.goto('/dev/polls/test_discussion');
     await openPollForm(page, 'check');
     await fillPollForm(page);
-    await page.locator('.poll-common-form__more-settings').click();
     await expect(page.locator('.poll-common-form__anonymous-voting-explanation')).toContainText('Anonymous votes are stored separately from voter identities. Results only appear after voting closes, and voters cannot add reasons, review their vote after submitting it, or change it.');
     for (const [above, below] of [['anonymous-voting', 'weighted-voting'], ['weighted-voting', 'quorum'], ['quorum', 'reminder']]) {
       expect((await box(page.locator(`.poll-common-form__${above}-title`))).bottom)
@@ -187,66 +184,72 @@ test.describe('starting polls in a thread', () => {
     await page.locator('.poll-common-form__submit').click();
 
     const voters = page.locator('.poll-members-form');
-    const notify = voters.locator('.v-checkbox').last();
-    const message = voters.locator('.v-textarea');
-    const submit = voters.locator('.poll-members-form__submit');
-    await expect(voters.locator('.help-link')).toContainText('Help');
+    const nextBtn = voters.locator('.poll-members-form__next-btn');
     // The default template prefills the group and offers the new-members toggle.
     await expect(voters.locator('.poll-members-form__issue-to-new-members')).toBeVisible();
     await voters.locator('.recipients-autocomplete .v-chip__close').click();
-    await expect(submit).toHaveCount(0);
-    await expect(voters.locator('.v-checkbox')).toHaveCount(0);
+    await expect(voters.locator('.poll-members-form__issue-to-new-members')).toHaveCount(0);
+
+    // Without voters, Step 3 defaults to Save as draft and disables opening.
+    await nextBtn.click();
+    const schedule = page.locator('.poll-schedule-modal');
+    await expect(schedule).toBeVisible();
+    await expect(schedule.locator('.poll-schedule-modal__open-mode input[value="now"]')).toBeDisabled();
+    await expect(schedule.locator('.poll-schedule-modal__open-mode input[value="draft"]')).toBeChecked();
+    await schedule.locator('.poll-schedule-modal__back').click();
 
     await addRecipient(page, 'test@example.com');
     await expect(voters.locator('.poll-members-form__issue-to-new-members')).toHaveCount(0);
-    await expect(voters.locator('.poll-members-form__list')).toHaveCount(0);
-    await expect(voters.locator('.poll-members-form__page-count')).toHaveCount(0);
     await page.keyboard.press('Escape');
+
+    await nextBtn.click();
+    await expect(schedule).toBeVisible();
+    await expect(schedule.locator('.poll-schedule-modal__open-mode input[value="now"]')).toBeChecked();
+    const notify = schedule.locator('.poll-schedule-modal__notify-invitees');
+    const message = schedule.locator('.poll-schedule-modal__message');
     await expect(notify).toContainText('Send notifications');
-    await expect(page.locator('.recipients-autocomplete .common-notifications-count')).toBeVisible();
+    await expect(message).toBeVisible();
 
-    // The notification toggle sits above the message, which sits above the submit button.
-    const [messageBox, notifyBox, submitBox] = [await box(message), await box(notify), await box(submit)];
-    expect(notifyBox.bottom).toBeLessThanOrEqual(messageBox.y);
-    expect(messageBox.bottom).toBeLessThanOrEqual(submitBox.y);
-
-    // Without notifications, a notice replaces the message without shifting the modal height.
     await notify.locator('input').uncheck();
-    await expect(message).toBeHidden();
-    const notice = voters.locator('.v-alert');
-    await expect(notice).toContainText('Voters will not be notified. Let them know about the poll another way.');
-    await expect(submit).toContainText('Add voters');
-    const [rowNotify, rowSubmit] = [await box(notify), await box(submit)];
-    expect(Math.abs(rowNotify.y - notifyBox.y)).toBeLessThanOrEqual(1);
-    expect(Math.abs(rowSubmit.y - submitBox.y)).toBeLessThanOrEqual(1);
-
+    await expect(message).toHaveCount(0);
+    await expect(schedule.locator('.poll-schedule-modal__notification-count')).toContainText('Nobody will be notified');
     await notify.locator('input').check();
     await expect(message).toBeVisible();
-    await submit.click();
-    await expect(voters.locator('.poll-members-form__list')).toContainText('test@example.com');
-    await voters.locator('.dismiss-modal-button').click();
+
+    await schedule.locator('.poll-schedule-modal__submit').click();
+    await expect(schedule).toHaveCount(0);
     await page.reload();
 
     await expectPoll(page);
     await expect(page.locator('.poll-common-unable-to-vote')).toContainText('You have not been invited to vote');
   });
 
-  test('dismissing Manage voters shows an empty-voter prompt that reopens prefilled', async ({ page }) => {
+  test('saving as draft shows a draft prompt that can be opened later', async ({ page }) => {
     await page.goto('/dev/polls/test_discussion');
     await openPollForm(page, 'check');
     await fillPollForm(page, { title: 'Unissued proposal' });
     await page.locator('.poll-common-form__submit').click();
 
     const voters = page.locator('.poll-members-form');
-    await expect(voters.locator('.poll-members-form__submit')).toBeVisible();
-    await voters.locator('.dismiss-modal-button').click();
-    await expect(voters).toHaveCount(0);
+    await expect(voters.locator('.poll-members-form__next-btn')).toBeVisible();
+    await voters.locator('.recipients-autocomplete .v-chip__close').click();
+    await voters.locator('.poll-members-form__next-btn').click();
 
-    const noVoters = page.locator('.poll-common-action-panel__no-voters');
-    await expect(noVoters).toContainText('No voters have been added');
-    await noVoters.locator('.poll-common-action-panel__manage-voters').click();
-    await issuePrefilledVoters(page);
-    await expect(noVoters).toHaveCount(0);
+    const schedule = page.locator('.poll-schedule-modal');
+    await expect(schedule.locator('.poll-schedule-modal__open-mode input[value="draft"]')).toBeChecked();
+    await schedule.locator('.poll-schedule-modal__submit').click();
+    await expect(schedule).toHaveCount(0);
+
+    const draft = page.locator('.poll-common-action-panel__draft');
+    await expect(draft).toContainText('Voting has not opened yet');
+    await draft.locator('.poll-common-action-panel__add-voters').click();
+    const modal = page.locator('.poll-members-form');
+    await modal.locator('.poll-members-form__submit').click();
+    await expect(modal.locator('.poll-members-form__list')).toBeVisible();
+    await modal.locator('.dismiss-modal-button').click();
+    await draft.locator('.poll-common-action-panel__open-voting').click();
+    await page.locator('.poll-schedule-modal__submit').click();
+    await expect(draft).toHaveCount(0);
     await expect(voteOption(page, 'agree')).toBeVisible();
   });
 
@@ -254,8 +257,16 @@ test.describe('starting polls in a thread', () => {
     await page.goto('/dev/polls/test_discussion');
     await openPollForm(page, 'check');
     await fillPollForm(page, { title: 'A scheduled proposal' });
-    await page.locator('.poll-common-form__opens-immediately input').uncheck();
-    await submitPollForm(page);
+    await page.locator('.poll-common-form__submit').click();
+
+    const voters = page.locator('.poll-members-form');
+    await expect(voters).toBeVisible();
+    await voters.locator('.poll-members-form__next-btn').click();
+    const schedule = page.locator('.poll-schedule-modal');
+    await expect(schedule).toBeVisible();
+    await schedule.locator('.poll-schedule-modal__open-mode input[value="schedule"]').check();
+    await schedule.locator('.poll-schedule-modal__submit').click();
+    await expect(schedule).toHaveCount(0);
     await page.reload();
     await expect(page.locator('.poll-common-action-panel__scheduled')).toContainText('opens for voting');
     await expect(page.locator('.poll-common-vote-form--preview')).toBeVisible();
@@ -485,7 +496,6 @@ test.describe('weighted voting settings', () => {
   test('weighted voting changes how quorum is measured', async ({ page }) => {
     await page.goto('/dev/polls/start_poll?weighted=1');
     await page.locator('.decision-tools-card__template--check').click();
-    await page.locator('.poll-common-form__more-settings').click();
     for (const [above, below] of [['anonymous-voting', 'weighted-voting'], ['weighted-voting', 'quorum']]) {
       expect((await box(page.locator(`.poll-common-form__${above}-title`))).bottom)
         .toBeLessThanOrEqual((await box(page.locator(`.poll-common-form__${below}-title`))).y);
@@ -493,7 +503,7 @@ test.describe('weighted voting settings', () => {
     await expect(quorumHelp(page)).toContainText('What percentage of voters must participate');
     await expect(quorum(page).locator('input')).toHaveAttribute('placeholder', 'Percentage of eligible voters (0–100)');
     await expect(page.locator('.poll-common-form')).toContainText('Give voters different vote weights. Results show both the plain and the weighted totals.');
-    for (const path of ['quorum', 'weighted_voting', 'anonymous_voting', 'settings#reminder', 'settings#vote-reason', 'settings#hide-results', 'settings#duration']) {
+    for (const path of ['quorum', 'weighted_voting', 'anonymous_voting', 'settings#reminder', 'settings#vote-reason', 'settings#hide-results']) {
       await expect(page.locator(`a[href$="/docs/en/user_manual/polls/${path}"]`)).toBeVisible();
     }
     await expect(page.locator('a[href$="/docs/en/user_manual/polls/weighted_voting"]')).toContainText('Read more');
@@ -512,7 +522,6 @@ test.describe('weighted voting settings', () => {
     await page.goto('/dev/polls/test_discussion');
     await openPollForm(page, 'check');
     await fillPollForm(page, 'Strict majority quorum');
-    await page.locator('.poll-common-form__more-settings').click();
     await choose(page, '.poll-common-form__quorum-operator', 'More than');
     await expect(quorum(page).locator('input')).toHaveAttribute('placeholder', 'Percentage of eligible voters (0–99)');
     await quorum(page).locator('input').fill('50');
@@ -522,7 +531,6 @@ test.describe('weighted voting settings', () => {
 
     await page.locator('.poll-created .action-menu--btn').click();
     await page.locator('.v-overlay--active .action-dock__button--edit_poll').click();
-    await page.locator('.poll-common-form__more-settings').click();
     await expect(page.locator('.poll-common-form__quorum-operator')).toContainText('More than');
     await expect(quorum(page).locator('input')).toHaveValue('50');
   });
@@ -535,7 +543,7 @@ test.describe('weighted voting settings', () => {
     const agreeOption = page.locator('.poll-common-form__option--agree');
     await agreeOption.locator('.poll-common-form__edit-option').click();
     await page.locator('.poll-option-form__vote-share-enabled input').check();
-    await choose(page, '.poll-option-form__test-operator', /^More than$/);
+    await choose(page, '.poll-option-form__test-operator', /^More than\b/);
     await page.locator('.poll-option-form__test-percent input').fill('50');
     await page.locator('.poll-option-form__done-btn').click();
 
@@ -543,22 +551,21 @@ test.describe('weighted voting settings', () => {
     await abstainOption.locator('.poll-common-form__edit-option').click();
     await page.locator('.poll-option-form__exclude-from-votes-cast input').check();
     await page.locator('.poll-option-form__done-btn').click();
-    await expect(abstainOption).toContainText('Excluded from votes cast');
+    await expect(abstainOption).toContainText('Counts toward quorum only');
 
     await submitPollForm(page);
     await page.reload();
     await expect(page.locator('.poll-common-chart-panel__requirements')).toContainText('needs more than 50% of votes cast (excluding Could be better)');
   });
 
-  test('anonymous voting turns off weighted voting', async ({ page }) => {
+  test('anonymous voting works with weighted voting', async ({ page }) => {
     await page.goto('/dev/polls/start_poll');
     await page.locator('.decision-tools-card__template--check').click();
-    await page.locator('.poll-common-form__more-settings').click();
     await weighted(page).check();
     await page.locator('.poll-settings-anonymous input').check();
-    await expect(weighted(page)).toBeDisabled();
-    await expect(weighted(page)).not.toBeChecked();
-    await expect(page.locator('.poll-common-form')).toContainText('Weighted voting is not available with anonymous voting');
+    await expect(weighted(page)).toBeEnabled();
+    await expect(weighted(page)).toBeChecked();
+    await expect(page.locator('.poll-common-form__anonymous-weighted-note')).toContainText('vote weights lock once voting opens');
   });
 
   for (const [state, params, warning] of [
@@ -567,7 +574,6 @@ test.describe('weighted voting settings', () => {
   ]) {
     test(`turning weighted voting ${state} on an open poll warns that issued weights change`, async ({ page }) => {
       await page.goto(`/dev/polls/edit_open_poll_vote_weights${params}`);
-      await page.locator('.poll-common-form__more-settings').click();
       await weighted(page).click();
       const form = page.locator('.poll-common-form');
       await expect(form).toContainText('Vote weights already issued will change.');

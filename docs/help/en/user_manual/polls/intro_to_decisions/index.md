@@ -36,14 +36,15 @@ See [Proposals](../proposals/) to compare them.
 
 ## Polls
 
-Use a poll when participants need to select, score, allocate, rank, state their availability, or cast an election ballot:
+Use a poll when participants need to select options, state availability, RSVP to an event, allocate points, rate options, rank preferences, or cast an election ballot:
 
-- [Choose](../choose/) finds popular options;
-- [Score](../score/) evaluates every option on a scale;
-- [Allocate](../allocate/) distributes a limited budget of points;
-- [Rank](../rank/) finds an overall order of preference;
-- [Time poll](../meeting_polls/) finds when people are available; and
-- [STV Election](../stv/) elects multiple winners proportionally.
+- [Multiple choice](../choose/) finds popular options;
+- [Time poll](../meeting_polls/) finds when people are available;
+- [Event RSVP](../events/) schedules an event and confirms who's coming;
+- [Dot vote](../allocate/) allocates a limited budget of points;
+- [Rating poll](../score/) evaluates every option on a scale;
+- [Ranked choice](../rank/) finds an overall order of preference; and
+- [Election](../stv/) elects one or more winners using Single Transferable Vote (STV).
 
 See [Polls](../proposal_types/) to compare them.
 
@@ -85,31 +86,33 @@ A proposal or poll goes through these stages.
 
 <!-- translation-section: 1-create-it -->
 
-### 1. Create it
+### 1. Set up the poll
 
-Give it a title and details, check its options and settings, and set a closing time. Then choose when voting opens:
+Creating a poll takes three steps:
 
-- **Voting opens immediately** opens it as soon as you start it.
-- An **Opening date** schedules it. People can see it before then, but they cannot vote until it opens.
-- If you do neither, it is saved as a draft.
+1. **Details:** Enter a title and details, review the voting options, and configure settings such as anonymous voting, weighted voting, quorum, reminders, result visibility, and vote reasons.
+2. **Voters:** Review or adjust who will receive a vote.
+3. **Open & close:** Choose **Open voting now** (optionally sending notifications with a message), **Schedule opening time**, or **Save as draft (open later)**, and confirm the closing time.
+
+Nothing is saved or sent until you finish step 3.
 
 <!-- translation-section: 2-voting-opens -->
 
-### 2. Voting opens
+### 2. Before voting opens (draft or scheduled)
 
-When voting opens, Loomio notifies the people you invited. See [Manage voters](../manage_voters/).
+If you save a poll as a draft or schedule it for later, people who can read the thread can see it, but they cannot vote yet. Before voting opens, you can collaborate on the details, change settings such as anonymous voting, and add or remove voters or adjust vote weights in [Manage voters](../manage_voters/). Select **Open voting** or **Open & close** when you are ready to start.
 
 <!-- translation-section: 3-people-vote -->
 
 ### 3. People vote
 
-While it is open, people can vote, add a vote reason, and change their vote. Results update as people vote unless results are hidden until closing. By default, people who have not voted receive a reminder 24 hours before it closes.
+While voting is open, people can vote, add a vote reason, and change their vote (unless the poll is anonymous). Results update as people vote unless results are hidden until closing. By default, people who have not voted receive a reminder 24 hours before it closes. Thread admins can still invite more voters or adjust the closing time while voting is open.
 
 <!-- translation-section: 4-it-closes -->
 
 ### 4. It closes
 
-The poll closes automatically at the closing time, or a thread admin can close it early. After it closes, a thread admin can reopen it with a new closing time. Polls that hide results until voting closes, including anonymous polls, cannot be reopened; you can extend their closing time while they are still open.
+The poll closes automatically at the closing time, or a thread admin can select **Close early**. After it closes, a thread admin can select **Reopen** with a new closing time. Polls that hide results until voting closes, including anonymous polls, cannot be reopened; you can extend their closing time while they are still open.
 
 <!-- translation-section: 5-share-an-outcome -->
 

@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: 2d2ee7470b7af3e9
-  when-to-use-score: c77f6021d2718aee
+  introduction: 604586021088fe4e
+  when-to-use-score: d6f913c03accda3e
   example-score-possible-trial-locations: 8f31d3fe88f9a7c9
-  set-up-the-poll: 8f118328fb4ff15c
+  set-up-the-poll: 3537bd6556d8b3bb
   vote: 49bfd579dac63a42
-  read-the-results: 887d7fa32c0d99d3
+  read-the-results: c8dfba144f6688e6
   share-an-outcome: 68aa5006bdc12a03
 generated:
-  introduction: 6acb55d0f4baea6e
-  when-to-use-score: 0ef9106360ad7904
+  introduction: 19f1ce891b9549b1
+  when-to-use-score: cbb32bdbd2ed8aa5
   example-score-possible-trial-locations: 025e93ad4a0d1bec
   set-up-the-poll: 341ad3917dceb610
   vote: dc54fa3e705805c2
   read-the-results: 1c418274e53a824c
   share-an-outcome: e63a0c0b7cf21e8e
-title: Puntua
-title_source: 38e5a46cbc5ad328
-title_generated: c4d23a4d1ee37cb4
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Enquesta de puntuació
+title_source: 450f616716c0c7a5
+title_generated: fe0d17781d947921
+source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
 source_file: docs/help/en/user_manual/polls/score/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-21'
 ---
 
 <!-- translation-section: introduction -->
 
-# Puntua
+# Enquesta de puntuació
 
-Puntua mesura com els participants valoren cada opció en una escala numèrica comuna. A diferència de Tria, demana que cadascú respongui a totes les opcions i mostra tant què prefereixen els participants com amb quina intensitat ho prefereixen.
+Una enquesta de puntuació mesura com els participants valoren cada opció amb una puntuació en una escala numèrica comuna. A diferència d’Opció múltiple, demana que cadascú respongui a totes les opcions i mostra tant què prefereixen els participants com amb quina intensitat ho prefereixen.
 
 <!-- translation-section: when-to-use-score -->
 
-## Quan fer servir Puntua
+## Quan fer servir una enquesta de puntuació
 
-Fes servir Puntua quan cada opció es pugui valorar de manera independent amb la mateixa pregunta. És útil per a:
+Fes servir una enquesta de puntuació quan cada opció es pugui valorar de manera independent amb la mateixa pregunta. És útil per a:
 
 - avaluar fins a quin punt està preparada cada part d’un projecte;
 - valorar la importància de diversos principis;
@@ -43,7 +43,7 @@ Fes servir Puntua quan cada opció es pugui valorar de manera independent amb la
 - avaluar sol·licituds de subvenció amb un criteri comú; o
 - comparar la idoneïtat de diverses propostes.
 
-Defineix què signifiquen el valor mínim i el màxim de l’escala perquè tothom interpreti els números de la mateixa manera. Fes servir [Tria](/en/user_manual/polls/choose/) quan només calgui seleccionar opcions, o [Reparteix](/en/user_manual/polls/allocate/) quan els participants hagin de prioritzar dins d’un pressupost limitat.
+Defineix què signifiquen el valor mínim i el màxim de l’escala perquè tothom interpreti els números de la mateixa manera. Fes servir [Opció múltiple](/en/user_manual/polls/choose/) quan només calgui seleccionar opcions, o [Vot per punts](/en/user_manual/polls/allocate/) quan els participants hagin de prioritzar dins d’un pressupost limitat.
 
 <!-- translation-section: example-score-possible-trial-locations -->
 
