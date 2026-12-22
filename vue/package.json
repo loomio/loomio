@@ -76,7 +76,7 @@
     "vue": "3.5.47",
     "vue-chartjs": "^4.1.2",
     "vue-i18n": "^11.4.17",
-    "vue-router": "^5.7.1",
+    "vue-router": "^5.7.6",
     "vue-slicksort": "^2.0.5",
     "vuetify": "4.4.0",
     "y-indexeddb": "^9.0.12",
