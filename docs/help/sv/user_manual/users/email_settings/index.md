@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: c4da3d0cb87df3bd
   group-notification-settings: 596cf80d5845200e
   thread-notification-settings: 197078c02002bef6
-  email-delivery: fdd5b00052c8b251
+  email-delivery: c3c412e7a6c8bad8
   enable-mobile-notifications-with-web-push: '4425304314608229'
   turn-off-external-notifications: a5484cb1c6bbb6ef
 title: Notiser
 title_source: 788011833a5a0f22
 title_generated: 38ec8b5707d66200
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -160,6 +160,8 @@ Notisinställningarna för trådar har samma alternativ: **Endast ikapp**, **Nä
 ## Utskick av e-post
 
 Som standard skickar Loomio ett mejl när någon ber om din uppmärksamhet. Välj **All aktivitet** för att också få mejl om varje ny kommentar, röst, tråd, omröstning och slutsats.
+
+För att sortera notiser efter grupp kan du skapa ett filter i din mejlapp för rubrikfältet `X-Loomio-Group`. Använd grupprefixet i ämnesraden inklusive hakparenteserna, till exempel `[bike-coop]`. Notiser utan grupprefix saknar det här fältet.
 
 Länken **Sluta prenumerera** i ett notismejl öppnar inställningarna för den aktuella tråden eller gruppen, även för mejl som skickas vid omnämnanden eller svar. Välj **Endast ikapp** för att sluta få mejl direkt men behålla aktiviteten i sammanfattningsmejlen.
 

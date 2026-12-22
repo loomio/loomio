@@ -1,10 +1,10 @@
 ---
 title: Notificaciones
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 056062a663ac57c3
   group-notification-settings: 93baa595417cdbef
   thread-notification-settings: a09531ebb3a171dd
-  email-delivery: c1eeea41bbd0d524
+  email-delivery: 7ada5c205f517370
   enable-mobile-notifications-with-web-push: fa3c36e380bf5e83
   turn-off-external-notifications: 0d6a32f8ca9f384e
 title_source: 788011833a5a0f22
@@ -162,6 +162,8 @@ Los ajustes de notificación del hilo usan las mismas opciones: **Solo para pone
 ## Envío de correos electrónicos
 
 De forma predeterminada, Loomio envía un correo cuando alguien solicita tu atención. Elige **Toda la actividad** para recibir también correos sobre cada nuevo comentario, voto, hilo, encuesta y conclusión.
+
+Para organizar las notificaciones por grupo, crea un filtro en tu aplicación de correo para la cabecera `X-Loomio-Group`. Usa el prefijo del grupo que aparece en el asunto, con los corchetes incluidos, por ejemplo `[bike-coop]`. Las notificaciones sin prefijo de grupo no incluyen esta cabecera.
 
 El enlace **Cancelar suscripción** de un correo de notificación abre los ajustes de ese hilo o grupo, también en los correos enviados por menciones o respuestas. Elige **Solo para ponerse al día** para dejar de recibir correos inmediatos y mantener la actividad en tu correo de resumen.
 

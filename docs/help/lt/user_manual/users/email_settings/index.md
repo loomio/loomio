@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 0c535ace021996b8
   group-notification-settings: 701c6fcfee851b67
   thread-notification-settings: 0dc480600d8da0f5
-  email-delivery: 8a5d1efa8aec0a99
+  email-delivery: c3ce8cd976a765fc
   enable-mobile-notifications-with-web-push: c50462de0db7e922
   turn-off-external-notifications: 7a11eba8dbcafd61
 title: Pranešimai
 title_source: 788011833a5a0f22
 title_generated: 5552871b7c79171b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -160,6 +160,8 @@ Gijos pranešimų nustatymuose naudojamos tos pačios parinktys **Tik apžvalga*
 ## Pristatymas el. paštu
 
 Pagal numatytuosius nustatymus „Loomio“ siunčia el. laišką, kai kas nors kreipiasi į tave. Pasirink **Visa veikla**, jei nori gauti el. laiškus ir apie kiekvieną naują komentarą, balsą, giją, apklausą ir išvadą.
+
+Jei nori rūšiuoti pranešimus pagal grupę, el. pašto programoje sukurk filtrą pagal antraštės lauką `X-Loomio-Group`. Įvesk laiško temos pradžioje esantį grupės priešdėlį su laužtiniais skliaustais, pavyzdžiui, `[bike-coop]`. Pranešimuose be grupės priešdėlio šio lauko nėra.
 
 Nuoroda **Atsisakyti prenumeratos** pranešimo el. laiške atidaro tos gijos arba grupės nustatymus, įskaitant el. laiškus už paminėjimus ar atsakymus. Pasirink **Tik apžvalga**, kad sustabdytum momentinius el. laiškus, bet veikla liktų tavo apžvalgoje.
 

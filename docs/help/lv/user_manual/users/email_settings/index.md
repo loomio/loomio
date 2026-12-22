@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 4736013368da9161
   group-notification-settings: 2020cbb9bd305aa9
   thread-notification-settings: 8c6debe7c6e2de30
-  email-delivery: 3b30b61521f37f35
+  email-delivery: 2a349fdebd01592e
   enable-mobile-notifications-with-web-push: a2d6db1fe55b27b6
   turn-off-external-notifications: 608776e6e7b60cfc
 title: Paziņojumi
 title_source: 788011833a5a0f22
 title_generated: f56f29c32589a8c8
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -160,6 +160,8 @@ Pavediena paziņojumu iestatījumos tiek izmantotas tās pašas izvēles: **Tika
 ## E-pasta piegāde
 
 Pēc noklusējuma Loomio nosūta e-pastu, kad kāds lūdz tavu uzmanību. Izvēlies **Visas aktivitātes**, lai saņemtu e-pastus arī par katru jaunu komentāru, balsi, pavedienu, aptauju un secinājumu.
+
+Lai kārtotu paziņojumus pēc grupas, e-pasta lietotnē izveido filtru pēc galvenes lauka `X-Loomio-Group`. Norādi temata sākumā esošo grupas prefiksu kopā ar kvadrātiekavām, piemēram, `[bike-coop]`. Paziņojumos bez grupas prefiksa šī lauka nav.
 
 Saite **Atteikties** paziņojuma e-pastā atver iestatījumus attiecīgajam pavedienam vai grupai, tostarp e-pastiem, kas nosūtīti par pieminēšanām vai atbildēm. Izvēlies **Tikai kopsavilkums**, lai apturētu tūlītējos e-pastus, vienlaikus saglabājot aktivitātes savā kopsavilkumā.
 

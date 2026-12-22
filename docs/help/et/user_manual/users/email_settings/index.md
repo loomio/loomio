@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: dd0bbed0932841d5
   group-notification-settings: 67b07354c5d7e4c7
   thread-notification-settings: 1651997715b0847e
-  email-delivery: cfc1bc77c1203338
+  email-delivery: aa366e68dd265348
   enable-mobile-notifications-with-web-push: e5ced4ffe2f04d28
   turn-off-external-notifications: e54c5f44b1ed7703
 title: Teavitused
 title_source: 788011833a5a0f22
 title_generated: 41a613c47094506c
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -160,6 +160,8 @@ Lõime teavitusseadetes on samad valikud **Ainult kokkuvõte**, **Teavituse korr
 ## E-kirjade edastamine
 
 Vaikimisi saadab Loomio e-kirja, kui keegi palub sinu tähelepanu. Vali **Kogu tegevus**, et saada e-kirju ka iga uue kommentaari, hääle, lõime, hääletuse ja järelduse kohta.
+
+Teavituste sortimiseks grupi järgi loo oma e-posti rakenduses päisevälja `X-Loomio-Group` jaoks filter. Kasuta teemarea alguses olevat grupi tunnust koos nurksulgudega, näiteks `[bike-coop]`. Kui teemarea alguses grupi tunnust pole, puudub teavitusest ka see päiseväli.
 
 Teavituse e-kirjas olev link **Loobu tellimusest** avab selle lõime või grupi seaded, sealhulgas mainimiste või vastuste kohta saadetud e-kirjade puhul. Vali **Ainult kokkuvõte**, et peatada kohesed e-kirjad, hoides samal ajal tegevuse oma kokkuvõttes.
 

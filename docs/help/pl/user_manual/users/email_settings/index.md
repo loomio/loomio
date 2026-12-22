@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 535e558d7afb0c4d
   group-notification-settings: 650fec19beaef743
   thread-notification-settings: 987d5d80b0d84bd4
-  email-delivery: 67955a632a7a8f05
+  email-delivery: 4300630b20054d33
   enable-mobile-notifications-with-web-push: edb4ed082cb09d5a
   turn-off-external-notifications: ef5df79c5dc650aa
 title: Powiadomienia
 title_source: 788011833a5a0f22
 title_generated: 43f19da742d75613
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -160,6 +160,8 @@ Ustawienia powiadomień wątków obejmują te same opcje: **Tylko do nadrobienia
 ## Dostarczanie e-maili
 
 Domyślnie Loomio wysyła e-mail, gdy ktoś prosi o twoją uwagę. Wybierz **Cała aktywność**, aby otrzymywać e-maile także o każdym nowym komentarzu, głosie, wątku, ankiecie i konkluzji.
+
+Aby sortować powiadomienia według grup, utwórz w aplikacji pocztowej filtr dla nagłówka `X-Loomio-Group`. Wpisz prefiks grupy z tematu wiadomości razem z nawiasami kwadratowymi, np. `[bike-coop]`. Powiadomienia bez prefiksu grupy nie zawierają tego nagłówka.
 
 Link **Zrezygnuj z subskrypcji** w e-mailu z powiadomieniem otwiera ustawienia dla danego wątku lub grupy, w tym ustawienia e-maili wysyłanych w związku ze wzmiankami lub odpowiedziami. Wybierz **Tylko do nadrobienia**, aby wyłączyć natychmiastowe e-maile i nadal uwzględniać aktywność w podsumowaniu.
 

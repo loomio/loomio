@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 44418bb38e625455
   group-notification-settings: 4fcef511e801e7f6
   thread-notification-settings: 753cacc8a6a9951c
-  email-delivery: 96a47e6a3d3114e7
+  email-delivery: 95ac9d884c79030f
   enable-mobile-notifications-with-web-push: 222decf0a3c76a00
   turn-off-external-notifications: e2934fb72470afa9
 title: Notifikationer
 title_source: 788011833a5a0f22
 title_generated: bb94745846bac3c3
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -160,6 +160,8 @@ Notifikationsindstillingerne for tråde har de samme valgmuligheder: **Kun catch
 ## Levering af e-mail
 
 Som standard sender Loomio en e-mail, når nogen beder om din opmærksomhed. Vælg **Al aktivitet** for også at modtage e-mails om hver ny kommentar, stemme, tråd, afstemning og konklusion.
+
+Hvis du vil sortere notifikationer efter gruppe, skal du oprette et filter i dit mailprogram for headerfeltet `X-Loomio-Group`. Brug gruppepræfikset fra emnelinjen med de kantede parenteser, for eksempel `[bike-coop]`. Notifikationer uden gruppepræfiks har ikke dette felt.
 
 Linket **Afmeld** i en notifikationsmail åbner indstillingerne for den pågældende tråd eller gruppe, herunder e-mails om omtaler eller svar. Vælg **Kun catch-up** for at stoppe e-mails med det samme og stadig få aktiviteten med i din opsummeringsmail.
 

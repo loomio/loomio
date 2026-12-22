@@ -1,10 +1,10 @@
 ---
 title: Notificações
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 7637f6d48cdfb039
   group-notification-settings: d3dc5ba79be44f7a
   thread-notification-settings: dda7dfba9c8686dd
-  email-delivery: b2af1eacbc3b8375
+  email-delivery: 51c3112c9b0ccb33
   enable-mobile-notifications-with-web-push: 775c83db996931eb
   turn-off-external-notifications: 851d08af37dddd25
 title_source: 788011833a5a0f22
@@ -160,6 +160,8 @@ As configurações de notificação da conversa usam as mesmas opções: **Apena
 ## Envio de e-mails
 
 Por padrão, o Loomio envia um e-mail quando alguém solicita sua atenção. Escolha **Todas as atividades** para também receber e-mails sobre cada novo comentário, voto, conversa, enquete e conclusão.
+
+Para organizar as notificações por grupo, crie um filtro no seu aplicativo de e-mail para o cabeçalho `X-Loomio-Group`. Use o prefixo do grupo que aparece no assunto, incluindo os colchetes, por exemplo `[bike-coop]`. As notificações sem prefixo de grupo não incluem esse cabeçalho.
 
 O link **Cancelar assinatura** em um e-mail de notificação abre as configurações dessa conversa ou grupo, inclusive nos e-mails enviados por menções ou respostas. Escolha **Apenas para assistir posteriormente** para interromper os e-mails imediatos e manter as atividades no seu e-mail de resumo.
 

@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: abffb8d8427eb18a
   group-notification-settings: 2471a99e44bbce37
   thread-notification-settings: f6306fa7b3f6fb09
-  email-delivery: 26303e32648b4a77
+  email-delivery: b5b1f8c1413015f2
   enable-mobile-notifications-with-web-push: 5d334e8c75f843aa
   turn-off-external-notifications: aa99842b0aa9336e
 title: 알림
 title_source: 788011833a5a0f22
 title_generated: 12ddd6ca69068faa
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -160,6 +160,8 @@ Loomio는 프로필에 설정된 시간대를 기준으로 아침에 활동 요�
 ## 이메일 발송
 
 기본적으로 Loomio는 누군가 확인이나 응답을 요청하면 이메일을 보냅니다. **모든 활동**을 선택하면 새 댓글, 표, 스레드, 투표, 결론이 생길 때마다 이메일도 받습니다.
+
+알림을 그룹별로 분류하려면 이메일 앱에서 `X-Loomio-Group` 헤더를 기준으로 필터를 만드세요. 이메일 제목 앞에 붙는 그룹 접두사를 `[bike-coop]`처럼 대괄호까지 포함해 입력하세요. 그룹 접두사가 없는 알림에는 이 헤더가 포함되지 않습니다.
 
 알림 이메일의 **구독 취소** 링크를 누르면 해당 스레드나 그룹의 설정이 열립니다. 멘션이나 답글로 발송된 이메일도 마찬가지입니다. 활동을 활동 요약에 계속 포함하면서 즉시 발송되는 이메일을 중단하려면 **활동 요약만**을 선택하세요.
 

@@ -1,10 +1,10 @@
 ---
 title: 通知
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 3f46b0a0e7c044f3
   group-notification-settings: 3a532850e8a7a531
   thread-notification-settings: 4082049ae1e7c97e
-  email-delivery: cb3f117c10aad947
+  email-delivery: bab2a592e898d71e
   enable-mobile-notifications-with-web-push: bc2d16643421f88d
   turn-off-external-notifications: 4588f896f74685f2
 title_source: 788011833a5a0f22
@@ -160,6 +160,8 @@ Loomioは、プロフィールに設定されたタイムゾーンに合わせ�
 ## メール配信
 
 初期設定では、Loomioは対応を求められたときにメールを送信します。**すべてのアクティビティ**を選ぶと、新しいコメント、投票、スレッド、アンケート、結論のすべてについてもメールを受け取れます。
+
+通知メールをグループごとに振り分けるには、メールアプリで `X-Loomio-Group` ヘッダーを条件にしたフィルターを作成してください。件名の先頭にあるグループの接頭辞を、`[bike-coop]` のように角括弧も含めて指定します。グループの接頭辞がない通知メールには、このヘッダーは付きません。
 
 通知メールの**購読を解除する**リンクを開くと、そのスレッドやグループの設定が表示されます。メンションや返信によって送信されたメールも対象です。**見逃し配信のみ**を選ぶと、アクティビティをまとめメールに含めたまま、即時のメール配信を停止できます。
 

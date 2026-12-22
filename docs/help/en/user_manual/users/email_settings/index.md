@@ -124,6 +124,8 @@ Thread notification settings use the same **Catch-up only**, **When notified**, 
 
 By default, Loomio sends an email when someone asks for your attention. Choose **All activity** to also receive emails for every new comment, vote, thread, poll, and outcome.
 
+To sort notifications by group, create a filter in your email app for the `X-Loomio-Group` header. Use the group prefix from the subject, including the brackets, for example `[bike-coop]`. Notifications without a group prefix omit this header.
+
 The **Unsubscribe** link in a notification email opens settings for that thread or group, including emails sent for mentions or replies. Choose **Catch-up only** to stop immediate emails while keeping activity in your catch-up.
 
 You can also change your catch-up schedule on the same page under **Catch-up emails (all groups)**, and save it separately from the thread or group settings. These email links only open their settings form and do not sign you in to Loomio.
