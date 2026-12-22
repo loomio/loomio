@@ -1,38 +1,38 @@
 ---
 title: Tietojen vienti
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 0cb640b6f7387cdd
-  export-data: eac98627b525f421
+  export-data: 639f359d9b2055a0
   export-group-data-as-csv: 0e9c34d348865cbb
-  export-group-data-as-html: b0237407429cc415
+  export-group-data-as-html: 7f7e477fae24dd7a
   export-group-data-as-json: 3b9e6724b8d85b09
   import-your-group-data-on-another-loomio-server: 10048b848153b1b8
   export-members-as-csv: c404808b2d5c5128
   export-polls-as-csv: 505435161052b77b
   export-group-data-as-xlsx: 497fb6709b01d142
   what-group-exports-exclude: 632c051d9cad7a2e
-  export-individual-poll: 461e9f8e46e41e73
+  export-individual-poll: 3dfff5d0ad149c71
 title_source: 29049648f87b87f5
 title_generated: b1e3420f6c63b367
 needs_review:
-  export-data: check the interface label "**asetukset**" for "**Settings**"
+  export-data: use "vaihtoehto" instead of "asetukset" for "option"
 ---
 
 <!-- translation-section: introduction -->
@@ -58,7 +58,7 @@ Voit käyttää tätä toimintoa siirtyäksesi Loomion ylläpitämästä palvelu
 
 ## Vie ryhmätiedot
 
-Vain ryhmän ylläpitäjä voi viedä ryhmätietoja. Siirry ryhmän sivulla **asetuksiin** ja valitse **Vie ryhmätiedot**.
+Vain ryhmän ylläpitäjä voi viedä ryhmätietoja. Avaa ryhmän sivulta **asetukset** ja valitse **Vie ryhmätiedot**.
 
 ![Vie ryhmätiedot -sivu, jossa näkyvät CSV-, XLSX-, HTML- ja JSON-latausvaihtoehdot](group_export_group_data.png)
 
@@ -70,7 +70,7 @@ Loomio valmistelee ryhmän viennit taustalla ja lähettää sinulle latauslinkin
 | **Kyselyt (CSV)** | Yksi `.csv`-tiedosto | Kyselyjen, osallistujamäärien, asetusten ja johtopäätösten päätösrekisterin tarkastelu |
 | **Kaikki ryhmätiedot (XLSX)** | Yksi `.xlsx`-työkirja (7 välilehteä) | Kaikkien ryhmän taulukoiden avaaminen LibreOfficessa, Google Sheetsissä, Numbersissa tai Excelissä ilman purkamista |
 | **Kaikki ryhmätiedot (CSV zip)** | `.zip`-arkisto, jossa on yksi `.csv`-tiedosto taulukkoa kohden | Koko ryhmän historian analysointi komentosarjoissa tai taulukkolaskentaohjelmissa ilman solun pituusrajoitusta |
-| **HTML** | Yksi `.html`-tiedosto | Luettavan selainarkiston tallentaminen ryhmäsi keskusteluista ja kyselyistä |
+| **HTML (zip)** | `.zip`-arkisto linkitetyistä `.html`-sivuista | Ryhmän, alaryhmien, ketjujen, kyselyjen ja jäsenten selaaminen offline-tilassa verkkoselaimessa tai sivujen tulostaminen |
 | **JSON** | Yksi `.json`-tiedosto | Ryhmäsi siirtäminen itse ylläpidetylle Loomio-palvelimelle tai täydellisen varmuuskopion ottaminen |
 
 <!-- translation-section: export-members-as-csv -->
@@ -136,7 +136,15 @@ Valitse **Vie kaikki ryhmätiedot CSV-muodossa (zip)** valmistellaksesi taustavi
 
 ### Vie ryhmätiedot HTML-muodossa
 
-Valitse **Vie ryhmätiedot HTML-muodossa** luodaksesi yhden luettavan HTML-arkiston taustalla. Kun tiedosto on valmis, Loomio lähettää sinulle sähköpostitse latauslinkin, joka on voimassa viikon ajan. Voit avata tiedoston offline-tilassa missä tahansa verkkoselaimessa.
+Valitse **Vie ryhmätiedot HTML-muodossa** luodaksesi taustalla selattavan offline-HTML-arkiston ryhmästäsi. Kun se on valmis, Loomio lähettää sinulle sähköpostitse latauslinkin, joka on voimassa viikon ajan.
+
+Pura ladattu tiedosto ja avaa `index.html` missä tahansa verkkoselaimessa. Arkisto vastaa ryhmäsi asettelua ja sisältää linkitetyt sivut seuraaville:
+
+- Pääryhmä ja jokainen mukana oleva alaryhmä, joissa on välilehdet ja reaaliaikainen suodatus kohteille **Ketjut**, **Kyselyt**, **Jäsenet** ja **Alaryhmät**
+- Jokainen säilytetty keskusteluketju (`threads/`), mukaan lukien sen koko sivuttamaton tapahtumavirta, kommentit, upotetut kyselytulokset ja linkit jokaiseen kyselyyn
+- Jokainen vietävissä oleva kysely (`polls/`), jossa näkyvät äänestyssäännöt, tulokset, johtopäätökset, yksittäiset äänet ja perustelut (ei-anonyymeissä kyselyissä) sekä itsenäisten kyselyjen kommentit
+
+Arkiston sivuilla käytetään samaa tulostettavaa asettelua, jonka saat valitsemalla **Tulosta** ketjussa tai kyselyssä Loomiossa. Jäsenten sähköpostiosoitteet jätetään pois jäsenluettelosta.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -170,7 +178,7 @@ Jäsenten yksityisyyden ja äänestyksen luotettavuuden suojaamiseksi ryhmävien
 
 ## Vie yksittäinen kysely
 
-Viedäksesi yksittäisen kyselyn yksityiskohtaiset tulokset ja jokaisen äänen avaa kyselyn toimintovalikko (`...`) ja valitse **Vie tulokset (XLSX)** tai **Vie tulokset (CSV)**. Kuka tahansa kyselyn näkevä voi viedä sen, kun tulokset ovat saatavilla; kyselyt, jotka on asetettu piilottamaan tulokset äänestyksen sulkemiseen saakka, voidaan viedä vasta sulkemisen jälkeen.
+Viedäksesi yksittäisen kyselyn yksityiskohtaiset tulokset ja jokaisen äänen avaa kyselyn toimintovalikko (`...`) ja valitse **Tulosta**, **Vie tulokset (XLSX)** tai **Vie tulokset (CSV)**. Kuka tahansa kyselyn näkevä voi tulostaa sen, ja kuka tahansa sen näkevä voi viedä XLSX- tai CSV-tiedoston, kun tulokset ovat saatavilla; kyselyt, jotka on asetettu piilottamaan tulokset äänestyksen sulkemiseen saakka, piilottavat tulokset ja äänet sulkemiseen asti.
 
 **Vie tulokset (XLSX)** lataa heti yhden `.xlsx`-työkirjan, jossa on kolme selkeää välilehteä:
 

@@ -1,36 +1,36 @@
 ---
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: afccd38a9e9902bd
-  export-data: 7ca724c3b3f78507
+  export-data: 2703fdf4235622bf
   export-group-data-as-csv: 98f39fd7665d1167
-  export-group-data-as-html: 7b1ae0be10625654
+  export-group-data-as-html: 44e480f224fe895b
   export-group-data-as-json: 594929000d7cb6ca
   import-your-group-data-on-another-loomio-server: 84ea6561381d1838
   export-members-as-csv: d4ea486ffabf399b
   export-polls-as-csv: b043d0d21d056d8b
   export-group-data-as-xlsx: 9a62cd17318edc62
   what-group-exports-exclude: ca411faf1f672cc8
-  export-individual-poll: 4aca6835b55247ef
+  export-individual-poll: 2df18171c70a9734
 title: Eksport danych
 title_source: 29049648f87b87f5
 title_generated: 324b87606f54606c
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,7 +68,7 @@ Loomio przygotowuje eksporty grupy w tle i wysyła ci e-mailem link do pobrania,
 | **Ankiety (CSV)** | Pojedynczy plik `.csv` | Przeglądanie rejestru decyzji zawierającego ankiety, frekwencję, ustawienia i konkluzje |
 | **Wszystkie dane grupy (XLSX)** | Pojedynczy skoroszyt `.xlsx` (7 arkuszy) | Otwieranie wszystkich tabel grupy w LibreOffice, Arkuszach Google, Numbers lub Excelu bez rozpakowywania |
 | **Wszystkie dane grupy (CSV zip)** | Archiwum `.zip` z jednym plikiem `.csv` na tabelę | Analizowanie pełnej historii grupy w skryptach lub arkuszach kalkulacyjnych bez limitu długości komórki |
-| **HTML** | Pojedynczy plik `.html` | Zapisywanie czytelnego archiwum dyskusji i ankiet grupy do przeglądania w przeglądarce |
+| **HTML (zip)** | Archiwum `.zip` z połączonymi stronami `.html` | Przeglądanie grupy, podgrup, wątków, ankiet i członków offline w przeglądarce internetowej lub drukowanie stron |
 | **JSON** | Pojedynczy plik `.json` | Przenoszenie grupy na samodzielnie hostowany serwer Loomio lub tworzenie pełnej kopii zapasowej |
 
 <!-- translation-section: export-members-as-csv -->
@@ -134,7 +134,15 @@ Wybierz **Eksportuj wszystkie dane grupy jako CSV (zip)**, aby przygotować eksp
 
 ### Eksportuj dane grupy jako HTML
 
-Wybierz **Eksportuj dane grupy jako HTML**, aby wygenerować w tle pojedyncze, czytelne archiwum HTML. Gdy plik będzie gotowy, Loomio wyśle ci e-mailem link do pobrania ważny przez tydzień. Plik możesz otworzyć offline w dowolnej przeglądarce internetowej.
+Wybierz **Eksportuj dane grupy jako HTML**, aby wygenerować w tle archiwum HTML swojej grupy do przeglądania offline. Gdy plik będzie gotowy, Loomio wyśle ci e-mailem link do pobrania ważny przez tydzień.
+
+Rozpakuj pobrany plik i otwórz `index.html` w dowolnej przeglądarce internetowej. Archiwum odzwierciedla układ twojej grupy i zawiera połączone strony dla:
+
+- Głównej grupy i każdej uwzględnionej podgrupy, z kartami i filtrowaniem na żywo dla sekcji **Wątki**, **Ankiety**, **Członkowie** oraz **Podgrupy**
+- Każdego zachowanego wątku dyskusji (`threads/`), w tym jego pełnej, niestronicowanej historii aktywności, komentarzy, osadzonych wyników ankiet oraz linków do każdej ankiety
+- Każdej ankiety dostępnej do eksportu (`polls/`), pokazującej zasady głosowania, wyniki, konkluzje, poszczególne głosy i powody (w przypadku ankiet nieanonimowych) oraz komentarze w samodzielnych ankietach
+
+Strony w archiwum korzystają z tego samego układu do druku, który otrzymujesz po wybraniu opcji **Drukuj** w wątku lub ankiecie w Loomio. Adresy e-mail członków są pomijane w katalogu członków.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ Aby chronić prywatność członków i rzetelność głosowań, eksporty danych 
 
 ## Eksport pojedynczej ankiety
 
-Aby wyeksportować szczegółowe wyniki i wszystkie głosy dla pojedynczej ankiety, otwórz menu akcji ankiety (`...`) i wybierz **Eksportuj wyniki (XLSX)** lub **Eksportuj wyniki (CSV)**. Każda osoba, która może wyświetlać ankietę, może ją wyeksportować, gdy jej wyniki są dostępne; ankiety z ustawieniem ukrywania wyników do czasu zamknięcia można wyeksportować dopiero po ich zamknięciu.
+Aby wyeksportować szczegółowe wyniki i wszystkie głosy dla pojedynczej ankiety, otwórz menu akcji ankiety (`...`) i wybierz **Drukuj**, **Eksportuj wyniki (XLSX)** lub **Eksportuj wyniki (CSV)**. Każda osoba, która może wyświetlać ankietę, może ją wydrukować, a także wyeksportować plik XLSX lub CSV, gdy jej wyniki są dostępne; ankiety z ustawieniem ukrywania wyników do czasu zamknięcia głosowania ukrywają wyniki i głosy do momentu zamknięcia.
 
 **Eksportuj wyniki (XLSX)** natychmiast pobiera pojedynczy skoroszyt `.xlsx` z trzema przejrzystymi kartami:
 

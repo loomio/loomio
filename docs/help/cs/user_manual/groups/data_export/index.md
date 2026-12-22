@@ -1,36 +1,36 @@
 ---
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 0a3932330a2e7392
-  export-data: dcf0b9e77600d5d4
+  export-data: b63141f6324c240b
   export-group-data-as-csv: 8a4b4bf0951b03d4
-  export-group-data-as-html: 1f0180fa1b476a56
+  export-group-data-as-html: 7607916aada1c628
   export-group-data-as-json: 7adaf9e0393518cf
   import-your-group-data-on-another-loomio-server: 984661359f65fcd6
   export-members-as-csv: 283bcb3f68c2de50
   export-polls-as-csv: 161ffb09a67b3e39
   export-group-data-as-xlsx: 69f2063945db245c
   what-group-exports-exclude: 3e6a28515c9f0057
-  export-individual-poll: d153cbc38eb292eb
+  export-individual-poll: 6d2e05f377327ca5
 title: Export dat
 title_source: 29049648f87b87f5
 title_generated: aedd32619b6969c5
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,7 +68,7 @@ Loomio připraví export dat skupiny na pozadí a po dokončení ti e-mailem po�
 | **Ankety (CSV)** | Jeden soubor `.csv` | Prohlížení registru rozhodnutí anket, počtů účastníků, nastavení a závěrů |
 | **Všechna data skupiny (XLSX)** | Jeden sešit `.xlsx` (7 listů) | Otevření všech tabulek skupiny v LibreOffice, Tabulkách Google, Numbers nebo Excelu bez rozbalování |
 | **Všechna data skupiny (CSV zip)** | Archiv `.zip` s jedním souborem `.csv` pro každou tabulku | Analýzu celé historie skupiny ve skriptech nebo tabulkových procesorech bez omezení délky buňky |
-| **HTML** | Jeden soubor `.html` | Uložení čitelného archivu diskusí a anket skupiny pro prohlížeč |
+| **HTML (zip)** | Archiv `.zip` propojených stránek `.html` | Offline prohlížení skupiny, podskupin, vláken, anket a členů ve webovém prohlížeči nebo tisk stránek |
 | **JSON** | Jeden soubor `.json` | Přesun skupiny na vlastní server Loomio nebo vytvoření úplné zálohy |
 
 <!-- translation-section: export-members-as-csv -->
@@ -134,7 +134,15 @@ Vyber **Exportovat všechna data skupiny jako CSV (zip)** a připrav export na p
 
 ### Exportovat data skupiny jako HTML
 
-Vyber **Exportovat data skupiny jako HTML** a na pozadí se vygeneruje jeden čitelný archiv HTML. Jakmile bude připraven, Loomio ti e-mailem pošle odkaz ke stažení platný jeden týden. Soubor můžeš otevřít offline v libovolném webovém prohlížeči.
+Vyber **Exportovat data skupiny jako HTML** a na pozadí se vygeneruje offline HTML archiv tvé skupiny, který si můžeš prohlížet. Jakmile bude připraven, Loomio ti e-mailem pošle odkaz ke stažení platný jeden týden.
+
+Stažený soubor rozbal a otevři `index.html` v libovolném webovém prohlížeči. Archiv kopíruje rozvržení tvé skupiny s propojenými stránkami pro:
+
+- Hlavní skupinu a každou zahrnutou podskupinu se záložkami a živým filtrováním pro **Vlákna**, **Ankety**, **Členové** a **Podskupiny**
+- Každé ponechané diskusní vlákno (`threads/`), včetně jeho kompletního nestránkovaného přehledu aktivit, komentářů, vložených výsledků anket a odkazů na každou anketu
+- Každou exportovatelnou anketu (`polls/`), která zobrazuje pravidla hlasování, výsledky, závěry, jednotlivé hlasy a důvody (u neanonymních anket) a komentáře u samostatných anket
+
+Stránky v archivu používají stejné rozvržení pro tisk, jaké získáš po zvolení možnosti **Tisknout** u vlákna nebo ankety v Loomiu. E-mailové adresy členů jsou v adresáři členů vynechány.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ Z důvodu ochrany soukromí členů a integrity hlasování exporty skupin (CSV,
 
 ## Exportovat jednotlivou anketu
 
-Chceš-li exportovat podrobné výsledky a každý hlas pro jednu anketu, otevři nabídku akcí ankety (`...`) a vyber **Exportovat výsledky (XLSX)** nebo **Exportovat výsledky (CSV)**. Kdokoli, kdo může anketu zobrazit, ji může exportovat, jakmile jsou její výsledky dostupné; ankety nastavené tak, aby skrývaly výsledky až do uzavření hlasování, lze exportovat až po uzavření.
+Chceš-li exportovat podrobné výsledky a každý hlas pro jednu anketu, otevři nabídku akcí ankety (`...`) a vyber **Tisknout**, **Exportovat výsledky (XLSX)** nebo **Exportovat výsledky (CSV)**. Kdokoli, kdo může anketu zobrazit, ji může vytisknout, a kdokoli, kdo ji může zobrazit, může exportovat XLSX nebo CSV, jakmile jsou její výsledky dostupné; ankety nastavené tak, aby skrývaly výsledky až do uzavření hlasování, skrývají výsledky i hlasy až do uzavření.
 
 **Exportovat výsledky (XLSX)** okamžitě stáhne jeden sešit `.xlsx` se třemi přehlednými listy:
 

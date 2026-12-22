@@ -1,36 +1,36 @@
 ---
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 58023efef4d2da54
-  export-data: cf69a4555c653efa
+  export-data: 8dbf622678069579
   export-group-data-as-csv: 8d4e8f667fb79208
-  export-group-data-as-html: d28ee3cd2886cdaf
+  export-group-data-as-html: dc53a7f9b061bd68
   export-group-data-as-json: ceaf472cf19dcd2b
   import-your-group-data-on-another-loomio-server: f52d7a8d297cc080
   export-members-as-csv: 9c161a8a4ad2c9ff
   export-polls-as-csv: fabafe42f795cf1e
   export-group-data-as-xlsx: d0b83eab9dccdd5f
   what-group-exports-exclude: 5ece6665f50f2980
-  export-individual-poll: 20e892d91cc7604a
+  export-individual-poll: 4bb9e8f8b93b6c5e
 title: Andmete eksport
 title_source: 29049648f87b87f5
 title_generated: c958c2cedcd9d699
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,7 +68,7 @@ Loomio valmistab grupi ekspordid taustal ette ja saadab sulle e-postiga allalaad
 | **Hääletused (CSV)** | Üks `.csv`-fail | Hääletuste, osalusarvude, seadete ja järelduste otsuste registri ülevaatamine |
 | **Kõik grupi andmed (XLSX)** | Üks `.xlsx`-töövihik (7 vahelehte) | Kõigi grupi tabelite avamine LibreOffice'is, Google Sheetsis, Numbersis või Excelis ilma lahtipakkimata |
 | **Kõik grupi andmed (CSV zip)** | `.zip`-arhiiv, milles on üks `.csv` tabeli kohta | Kogu grupi ajaloo analüüsimine skriptides või arvutustabelites ilma lahtri pikkuse piiranguta |
-| **HTML** | Üks `.html`-fail | Oma grupi arutelude ja hääletuste loetava brauseriarhiivi salvestamine |
+| **HTML (zip)** | Lingitud `.html`-lehtede `.zip`-arhiiv | Oma grupi, alamgruppide, lõimede, hääletuste ja liikmete sirvimine võrguühenduseta veebibrauseris või lehtede printimine |
 | **JSON** | Üks `.json`-fail | Oma grupi viimine oma majutatud Loomio serverisse või täieliku varukoopia tegemine |
 
 <!-- translation-section: export-members-as-csv -->
@@ -134,7 +134,15 @@ Vali **Ekspordi kõik grupi andmed CSV-na (zip)**, et valmistada taustal ette ek
 
 ### Ekspordi grupi andmed HTML-ina
 
-Vali **Ekspordi grupi andmed HTML-ina**, et luua taustal üks loetav HTML-arhiiv. Kui fail on valmis, saadab Loomio sulle e-postiga allalaadimislingi, mis kehtib ühe nädala. Saad faili avada võrguühenduseta mis tahes veebibrauseris.
+Vali **Ekspordi grupi andmed HTML-ina**, et luua taustal sirvitav võrguühenduseta HTML-arhiiv oma grupist. Kui see on valmis, saadab Loomio sulle e-postiga allalaadimislingi, mis kehtib ühe nädala.
+
+Paki allalaaditud fail lahti ja ava `index.html` mis tahes veebibrauseris. Arhiiv peegeldab sinu grupi paigutust koos lingitud lehtedega:
+
+- Põhigrupp ja iga kaasatud alamgrupp koos vahelehtede ja reaalajas filtreerimisega jaotistes **Lõimed**, **Hääletused**, **Liikmed** ja **Alamgrupid**
+- Iga säilinud arutelulõim (`threads/`), sealhulgas kogu selle lehekülgedeks jagamata tegevusvoog, kommentaarid, manustatud hääletustulemused ja lingid igale hääletusele
+- Iga eksporditav hääletus (`polls/`), kus on näha hääletusreeglid, tulemused, järeldused, üksikud hääled ja põhjendused (mitteanonüümsete hääletuste puhul) ning kommentaarid eraldiseisvatel hääletustel
+
+Arhiivi lehed kasutavad sama prinditavat paigutust, mille saad Loomios lõimel või hääletusel **Prindi** valides. Liikmete e-posti aadressid jäetakse liikmete kataloogist välja.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ Liikmete privaatsuse ja hääletamise usaldusväärsuse kaitsmiseks ei sisalda g
 
 ## Ekspordi üksik hääletus
 
-Ühe hääletuse üksikasjalike tulemuste ja iga hääle eksportimiseks ava hääletuse tegevuste menüü (`...`) ja vali **Ekspordi tulemused (XLSX)** või **Ekspordi tulemused (CSV)**. Igaüks, kes saab hääletust vaadata, saab selle eksportida niipea, kui selle tulemused on saadaval; hääletusi, mis on seadistatud peitma tulemusi kuni hääletamise sulgemiseni, saab eksportida alles pärast sulgemist.
+Ühe hääletuse üksikasjalike tulemuste ja iga hääle eksportimiseks ava hääletuse tegevuste menüü (`...`) ja vali **Prindi**, **Ekspordi tulemused (XLSX)** või **Ekspordi tulemused (CSV)**. Igaüks, kes saab hääletust vaadata, saab selle printida, ja igaüks, kes saab seda vaadata, saab eksportida XLSX- või CSV-faili niipea, kui selle tulemused on saadaval; hääletused, mis on seadistatud peitma tulemusi kuni hääletamise sulgemiseni, peidavad tulemused ja hääled kuni sulgemiseni.
 
 **Ekspordi tulemused (XLSX)** laadib kohe alla ühe `.xlsx`-töövihiku kolme puhta vahelehega:
 

@@ -1,38 +1,40 @@
 ---
 title: Exportación de datos
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: a0409ccf46c388d1
-  export-data: 7a5e19bf214490b6
+  export-data: 24d8e7fe81713332
   export-group-data-as-csv: e57945f1e329c1cd
-  export-group-data-as-html: 8eb16f9b81b88479
+  export-group-data-as-html: 9f8383206ca49edb
   export-group-data-as-json: 5d1e33a525a65f73
   import-your-group-data-on-another-loomio-server: 17b887f468586379
   export-members-as-csv: bf7d40f72b40af6c
   export-polls-as-csv: ffaf8adb95b8d0f2
   export-group-data-as-xlsx: e36e8b98894899d0
   what-group-exports-exclude: be744f66545ed111
-  export-individual-poll: d203923c23ffbed6
+  export-individual-poll: 818fe30c5b255bbb
 title_source: 29049648f87b87f5
 title_generated: e5c1f8189ac77167
 needs_review:
   export-data: check the interface label "**Configuración **" for "**Settings**"
+  export-group-data-as-html: check the interface label "**Imprimir **" for "**Print**"
+  export-individual-poll: check the interface label "**Imprimir **" for "**Print**"
 ---
 
 <!-- translation-section: introduction -->
@@ -70,7 +72,7 @@ Loomio prepara las exportaciones del grupo en segundo plano y te envía por corr
 | **Encuestas (CSV)** | Un solo archivo `.csv` | Revisar un registro de decisiones con encuestas, recuentos de participación, configuración y conclusiones |
 | **Todos los datos del grupo (XLSX)** | Un solo libro `.xlsx` (7 pestañas) | Abrir todas las tablas del grupo en LibreOffice, Google Sheets, Numbers o Excel sin descomprimir |
 | **Todos los datos del grupo (CSV zip)** | `.zip` con un `.csv` por tabla | Analizar todo el historial del grupo en scripts u hojas de cálculo sin límite de longitud de celda |
-| **HTML** | Un solo archivo `.html` | Guardar un archivo legible en el navegador con las discusiones y encuestas de tu grupo |
+| **HTML (zip)** | `.zip` con páginas `.html` enlazadas | Explorar tu grupo, subgrupos, hilos, encuestas y miembros sin conexión en un navegador web o imprimir páginas |
 | **JSON** | Un solo archivo `.json` | Trasladar tu grupo a un servidor propio de Loomio o hacer una copia de seguridad completa |
 
 <!-- translation-section: export-members-as-csv -->
@@ -134,9 +136,17 @@ Selecciona **Exportar todos los datos del grupo como CSV (zip)** para preparar u
 
 <!-- translation-section: export-group-data-as-html -->
 
-### Exportar datos del grupo como HTML
+### Exportar el archivo del grupo como HTML (zip)
 
-Selecciona **Exportar datos del grupo como HTML** para generar un único archivo HTML legible en segundo plano. Cuando esté listo, Loomio te enviará por correo electrónico un enlace de descarga válido durante una semana. Puedes abrir el archivo sin conexión en cualquier navegador web.
+Selecciona **Exportar datos del grupo como HTML** para generar en segundo plano un archivo HTML navegable sin conexión de tu grupo. Cuando esté listo, Loomio te enviará por correo electrónico un enlace de descarga válido durante una semana.
+
+Descomprime la descarga y abre `index.html` en cualquier navegador web. El archivo refleja el diseño de tu grupo con páginas enlazadas para:
+
+- El grupo principal y cada subgrupo incluido, con pestañas y filtrado en tiempo real para **Hilos**, **Sondeos**, **Integrantes** y **Subgrupos**
+- Cada hilo de discusión conservado (`threads/`), incluido su flujo de actividad completo sin paginar, comentarios, resultados de encuestas incrustados y enlaces a cada encuesta
+- Cada encuesta exportable (`polls/`), con las reglas de votación, resultados, conclusiones, votos individuales y motivos (en encuestas no anónimas), y comentarios en encuestas independientes
+
+Las páginas del archivo usan el mismo diseño imprimible que obtienes al elegir **Imprimir** en un hilo o encuesta en Loomio. Las direcciones de correo electrónico de los miembros se omiten del directorio de miembros.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -170,7 +180,7 @@ Para proteger la privacidad de los miembros y la integridad de las votaciones, l
 
 ## Exportar una encuesta individual
 
-Para exportar resultados detallados y cada voto de una sola encuesta, abre el menú de acciones de la encuesta (`...`) y selecciona **Exportar resultados (XLSX)** o **Exportar resultados (CSV)**. Cualquier persona que pueda ver la encuesta puede exportarla una vez que sus resultados estén disponibles; las encuestas configuradas para ocultar los resultados hasta que se cierre la votación solo se pueden exportar después del cierre.
+Para exportar resultados detallados y cada voto de una sola encuesta, abre el menú de acciones de la encuesta (`...`) y selecciona **Imprimir**, **Exportar resultados (XLSX)** o **Exportar resultados (CSV)**. Cualquier persona que pueda ver la encuesta puede imprimirla, y cualquier persona que pueda verla puede exportar en XLSX o CSV una vez que sus resultados estén disponibles; las encuestas configuradas para ocultar los resultados hasta que se cierre la votación ocultan los resultados y los votos hasta el cierre.
 
 **Exportar resultados (XLSX)** descarga de inmediato un único libro `.xlsx` con tres pestañas ordenadas:
 

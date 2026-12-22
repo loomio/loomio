@@ -1,34 +1,34 @@
 ---
 title: Datenexport
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 6915a8d662bd204b
-  export-data: f42848a1e8a3c549
+  export-data: 9ea314e1e5d1c0cb
   export-group-data-as-csv: ddb4134c48ad556d
-  export-group-data-as-html: d8ac8b6cad39674b
+  export-group-data-as-html: 5830a1c36ea4259b
   export-group-data-as-json: '0116496ada3795c5'
   import-your-group-data-on-another-loomio-server: 547a74152f154708
   export-members-as-csv: 9697ad5cc662b57c
   export-polls-as-csv: 108166cf44c1f29b
   export-group-data-as-xlsx: eaed2d8b11c990db
   what-group-exports-exclude: df0653c530a2a92d
-  export-individual-poll: ebf3a9635e1558e7
+  export-individual-poll: bf22e2c7d2f1990c
 title_source: 29049648f87b87f5
 title_generated: 9b85380b6981cdc8
 ---
@@ -68,7 +68,7 @@ Loomio bereitet Gruppenexporte im Hintergrund vor und sendet dir einen Download-
 | **Abstimmungen (CSV)** | Einzelne `.csv`-Datei | Prüfen eines Entscheidungsregisters mit Abstimmungen, Teilnahmewerten, Einstellungen und Fazits |
 | **Alle Gruppendaten (XLSX)** | Einzelne `.xlsx`-Arbeitsmappe (7 Tabellenblätter) | Öffnen aller Gruppentabellen in LibreOffice, Google Sheets, Numbers oder Excel ohne Entpacken |
 | **Alle Gruppendaten (CSV-ZIP)** | `.zip` mit einer `.csv`-Datei pro Tabelle | Analysieren des gesamten Gruppenverlaufs in Skripten oder Tabellenkalkulationen ohne Zeichenbegrenzung pro Zelle |
-| **HTML** | Einzelne `.html`-Datei | Speichern eines lesbaren Browser-Archivs der Diskussionen und Abstimmungen deiner Gruppe |
+| **HTML (ZIP)** | `.zip` mit verlinkten `.html`-Seiten | Offline-Durchsuchen deiner Gruppe, Untergruppen, Threads, Abstimmungen und Mitglieder im Webbrowser oder Drucken von Seiten |
 | **JSON** | Einzelne `.json`-Datei | Übertragen deiner Gruppe auf einen selbst gehosteten Loomio-Server oder Erstellen einer vollständigen Sicherung |
 
 <!-- translation-section: export-members-as-csv -->
@@ -134,7 +134,15 @@ Wähle **Alle Gruppendaten als CSV (ZIP) exportieren**, um einen Export im Hinte
 
 ### Gruppendaten exportieren als HTML
 
-Wähle **Gruppendaten exportieren als HTML**, um im Hintergrund ein einzelnes lesbares HTML-Archiv zu erstellen. Sobald es fertig ist, sendet dir Loomio einen eine Woche lang gültigen Download-Link per E-Mail. Du kannst die Datei offline in jedem Webbrowser öffnen.
+Wähle **Gruppendaten exportieren als HTML**, um im Hintergrund ein durchsuchbares Offline-HTML-Archiv deiner Gruppe zu erstellen. Sobald es fertig ist, sendet dir Loomio einen eine Woche lang gültigen Download-Link per E-Mail.
+
+Entpacke den Download und öffne `index.html` in einem beliebigen Webbrowser. Das Archiv spiegelt das Layout deiner Gruppe mit verlinkten Seiten wider für:
+
+- Die Hauptgruppe und jede enthaltene Untergruppe, mit Tabs und Live-Filterung für **Threads**, **Abstimmungen**, **Mitglieder** und **Untergruppen**
+- Jeden beibehaltenen Diskussions-Thread (`threads/`), einschließlich des vollständigen, nicht paginierten Aktivitätsverlaufs, der Kommentare, eingebetteter Ergebnisse der Abstimmungen und Links zu jeder Abstimmung
+- Jede exportierbare Abstimmung (`polls/`), mit Abstimmungsregeln, Ergebnissen, Fazits, einzelnen Stimmen und Begründungen (bei nicht anonymen Abstimmungen) sowie Kommentaren zu eigenständigen Abstimmungen
+
+Die Seiten im Archiv verwenden dasselbe druckfreundliche Layout, das du erhältst, wenn du bei einem Thread oder einer Abstimmung in Loomio **Drucken** wählst. Die E-Mail-Adressen der Mitglieder werden im Mitgliederverzeichnis weggelassen.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ Um die Privatsphäre der Mitglieder und die Integrität von Abstimmungen zu sch�
 
 ## Eine einzelne Abstimmung exportieren
 
-Um das detaillierte Ergebnis und jede Stimme einer einzelnen Abstimmung zu exportieren, öffne das Aktionsmenü der Abstimmung (`...`) und wähle **Ergebnis exportieren (XLSX)** oder **Ergebnis exportieren (CSV)**. Alle, die die Abstimmung sehen können, können sie exportieren, sobald ihr Ergebnis verfügbar ist; Abstimmungen, bei denen das Ergebnis bis zum Ende der Abstimmung verborgen ist, können erst nach ihrer Beendigung exportiert werden.
+Um das detaillierte Ergebnis und jede Stimme einer einzelnen Abstimmung zu exportieren, öffne das Aktionsmenü der Abstimmung (`...`) und wähle **Drucken**, **Ergebnis exportieren (XLSX)** oder **Ergebnis exportieren (CSV)**. Alle, die die Abstimmung sehen können, können sie drucken, und alle, die sie sehen können, können sie als XLSX oder CSV exportieren, sobald ihr Ergebnis verfügbar ist; bei Abstimmungen, bei denen das Ergebnis bis zum Ende der Abstimmung verborgen ist, bleiben Ergebnis und Stimmen bis zur Beendigung verborgen.
 
 **Ergebnis exportieren (XLSX)** lädt sofort eine einzelne `.xlsx`-Arbeitsmappe mit drei übersichtlichen Tabellenblättern herunter:
 

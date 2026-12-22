@@ -1,34 +1,34 @@
 ---
 title: Exportação de dados
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 9b44c4c77210709e
-  export-data: f6116147c2a5d4e3
+  export-data: 1a83464b8790dbbe
   export-group-data-as-csv: 0e50a6b753b87aea
-  export-group-data-as-html: 6aa4b1b7d2c5b5f3
+  export-group-data-as-html: 95af7bdde761de1c
   export-group-data-as-json: e991e3daceecfdfd
   import-your-group-data-on-another-loomio-server: b69f9d45e7d523d1
   export-members-as-csv: 423465ab06d55542
   export-polls-as-csv: 1f9f562147ee92f4
   export-group-data-as-xlsx: fa07d461d3011cd3
   what-group-exports-exclude: 8f0ba8bbfd8606cb
-  export-individual-poll: 713b26ff0b3fbbf9
+  export-individual-poll: e44737ea8fd62029
 title_source: 29049648f87b87f5
 title_generated: cceaafbceacf5faf
 ---
@@ -68,7 +68,7 @@ O Loomio prepara as exportações do grupo em segundo plano e envia a você um l
 | **Enquetes (CSV)** | Arquivo `.csv` único | Revisar um registro de decisões de enquetes, contagens de participação, configurações e conclusões |
 | **Todos os dados do grupo (XLSX)** | Pasta de trabalho `.xlsx` única (7 abas) | Abrir todas as tabelas do grupo no LibreOffice, Google Sheets, Numbers ou Excel sem descompactar |
 | **Todos os dados do grupo (CSV zip)** | `.zip` com um `.csv` por tabela | Analisar o histórico completo do grupo em scripts ou planilhas sem limite de tamanho de célula |
-| **HTML** | Arquivo `.html` único | Salvar um arquivo legível no navegador das discussões e enquetes do seu grupo |
+| **HTML (zip)** | `.zip` de páginas `.html` vinculadas | Navegar offline pelo seu grupo, subgrupos, conversas, enquetes e membros em um navegador web ou imprimir páginas |
 | **JSON** | Arquivo `.json` único | Transferir seu grupo para um servidor Loomio hospedado por você ou fazer um backup completo |
 
 <!-- translation-section: export-members-as-csv -->
@@ -132,9 +132,17 @@ Selecione **Exportar todos os dados do grupo como CSV (zip)** para preparar uma 
 
 <!-- translation-section: export-group-data-as-html -->
 
-### Exportar dados do grupo como HTML
+### Exportar arquivo do grupo como HTML (zip)
 
-Selecione **Exportar dados do grupo como HTML** para gerar um único arquivo HTML legível em segundo plano. Quando estiver pronto, o Loomio envia a você um link para download válido por uma semana. Você pode abrir o arquivo offline em qualquer navegador web.
+Selecione **Exportar dados do grupo como HTML** para gerar em segundo plano um arquivo HTML navegável offline do seu grupo. Quando estiver pronto, o Loomio envia a você um link para download válido por uma semana.
+
+Descompacte o arquivo baixado e abra `index.html` em qualquer navegador web. O arquivo espelha o layout do seu grupo com páginas vinculadas para:
+
+- O grupo principal e cada subgrupo incluído, com abas e filtragem em tempo real para **Conversas**, **Enquetes**, **Membros** e **Subgrupos**
+- Cada conversa de discussão mantida (`threads/`), incluindo todo o seu fluxo de atividades sem paginação, comentários, resultados de enquetes incorporados e links para cada enquete
+- Cada enquete exportável (`polls/`), mostrando regras de votação, resultados, conclusões, votos individuais e motivos (para enquetes não anônimas) e comentários em enquetes independentes
+
+As páginas do arquivo usam o mesmo layout imprimível que você obtém ao escolher **Imprimir** em uma conversa ou enquete no Loomio. Os endereços de e-mail dos membros são omitidos do diretório de membros.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ Para proteger a privacidade dos membros e a integridade das votações, as expor
 
 ## Exportar uma enquete individual
 
-Para exportar resultados detalhados e cada voto de uma única enquete, abra o menu de ações da enquete (`...`) e selecione **Exportar resultados (XLSX)** ou **Exportar resultados (CSV)**. Qualquer pessoa que possa ver a enquete pode exportá-la assim que os resultados estiverem disponíveis; enquetes configuradas para ocultar resultados até o encerramento da votação só podem ser exportadas após o encerramento.
+Para exportar resultados detalhados e cada voto de uma única enquete, abra o menu de ações da enquete (`...`) e selecione **Imprimir**, **Exportar resultados (XLSX)** ou **Exportar resultados (CSV)**. Qualquer pessoa que possa ver a enquete pode imprimi-la, e qualquer pessoa que possa vê-la pode exportar em XLSX ou CSV assim que os resultados estiverem disponíveis; enquetes configuradas para ocultar resultados até o encerramento da votação ocultam os resultados e os votos até o encerramento.
 
 **Exportar resultados (XLSX)** baixa imediatamente uma única pasta de trabalho `.xlsx` com três abas organizadas:
 
