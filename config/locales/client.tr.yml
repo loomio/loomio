@@ -564,7 +564,7 @@ tr:
     quiet_desc: Asla
     loud_explained: Her yeni yorum yapıldığında, birisi oy verdiğinde, anket veya konu başlatıldığında e-posta ile bilgilendirileceksiniz.
     when_would_you_like_to_be_emailed_poll_type: Bu %{poll_type} hakkında ne zaman e-posta almak istersiniz?
-    normal_excludes_mentioning_html: Birisi {'@'} sizden bahsettiğinde (örneğin bir yorumda size yanıt verdiğinde) ayrı bir ayar vardır. <a href="%{url}">@mentions ayarlarını düzenlemek için buraya tıklayın</a>
+    normal_excludes_mentioning_html: Birisi {'@'} sizden bahsettiğinde (örneğin bir yorumda size yanıt verdiğinde) ayrı bir ayar vardır. <a href="%{url}">{'@'}mentions ayarlarını düzenlemek için buraya tıklayın</a>
     changes_all_threads_and_polls_in_group: Bu, gruptaki tüm konu başlıkları ve anketler için ayarları değiştirir.
     when_do_you_want_to_be_emailed: E-postanın ne zaman gönderilmesini istersiniz?
     what_the_options_mean: Seçeneklerin anlamı nedir?
@@ -1599,7 +1599,7 @@ tr:
     role_option_members: Tüm üyeler
     role_option_moderators: Moderatörler ve grup yöneticileri
     role_option_admins: Yalnızca grup yöneticileri
-    members_can_announce_help: Üyelerin bir ileti dizisi hakkında veya gruptan @bahsederek gruptaki herkese bildirim göndermesine izin verin
+    members_can_announce_help: Üyelerin bir ileti dizisi hakkında veya gruptan {'@'}bahsederek gruptaki herkese bildirim göndermesine izin verin
   group_export_modal:
     title: Grup verilerini dışa aktar
     body: <p>Grubunuzun verilerinin bir kopyasını istediğiniz zaman indirebilirsiniz. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Daha fazlasını bul.</a></p><p> Grubunuzun büyüklüğüne bağlı olarak tamamlanması birkaç dakika sürer. Hazır olduğunda dosyayı indirme bağlantısını içeren bir e-posta alacaksınız.</p>
@@ -2053,7 +2053,7 @@ tr:
     header: Grupları keşfedin
     search_placeholder: Herkese açık grupları arayın
     single_search_result: "<strong>%{searchTerm} ile eşleşen 1 genel grup:</strong>"
-    multiple_search_results: "{ <strong>%{searchTerm} ile eşleşen %{resultCount} herkese açık grup:</strong>"
+    multiple_search_results: "<strong>%{searchTerm} ile eşleşen %{resultCount} herkese açık grup:</strong>"
     no_results_found: "<strong>Aradığınız grubu bulamıyor musunuz?</strong> Bir grubun gizliliği 'gizli' olarak ayarlanmışsa burada görünmez."
     newest_first: En yeni ilk
     biggest_first: İlk önce en büyüğü

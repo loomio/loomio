@@ -564,7 +564,7 @@ sv:
     quiet_desc: Aldrig
     loud_explained: Du kommer att bli mailad varje gång det kommer en ny kommentar, någon röstar eller startar en omröstning eller tråd.
     when_would_you_like_to_be_emailed_poll_type: När vill du få e-post om denna %{poll_type}?
-    normal_excludes_mentioning_html: Det finns en separat inställning för när någon {'@'}nämner dig (t.ex. när de svarar dig i en kommentar). <a href="%{url}">Klicka här för att redigera inställningarna för @omnämnanden.</a>
+    normal_excludes_mentioning_html: Det finns en separat inställning för när någon {'@'}nämner dig (t.ex. när de svarar dig i en kommentar). <a href="%{url}">Klicka här för att redigera inställningarna för {'@'}omnämnanden.</a>
     changes_all_threads_and_polls_in_group: Detta ändrar inställningarna för alla trådar och omröstningar i gruppen.
     when_do_you_want_to_be_emailed: När vill du bli mejlad?
     what_the_options_mean: Vad alternativen betyder
@@ -1607,7 +1607,7 @@ sv:
     role_option_members: Alla medlemmar
     role_option_moderators: Moderatorer och gruppadmins
     role_option_admins: Endast gruppadmins
-    members_can_announce_help: Tillåt medlemmar att meddela alla i gruppen om en tråd eller genom att @nämna gruppen
+    members_can_announce_help: Tillåt medlemmar att meddela alla i gruppen om en tråd eller genom att {'@'}nämna gruppen
   group_export_modal:
     title: Exportera gruppdata
     body: <p>Du kan ladda ner en kopia av din grupps data när som helst. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Få reda på mer.</a></p><p> Det tar några minuter att slutföra, beroende på storleken på din grupp. När den är klar får du ett e-postmeddelande med en länk för att ladda ner filen.</p>

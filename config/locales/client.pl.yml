@@ -566,7 +566,7 @@ pl:
     quiet_desc: Nigdy
     loud_explained: Otrzymasz e-mail za każdym razem, gdy pojawi się nowy komentarz, ktoś zagłosuje lub rozpocznie ankietę czy wątek.
     when_would_you_like_to_be_emailed_poll_type: Kiedy chcesz otrzymać wiadomość e-mail dotyczącą tego %{poll_type}?
-    normal_excludes_mentioning_html: Istnieje osobne ustawienie, gdy ktoś {'@'}wspomina o Tobie (np. gdy odpowiada Ci w komentarzu). <a href="%{url}">Kliknij tutaj, aby edytować ustawienia dla @wzmianek</a>
+    normal_excludes_mentioning_html: Istnieje osobne ustawienie, gdy ktoś {'@'}wspomina o Tobie (np. gdy odpowiada Ci w komentarzu). <a href="%{url}">Kliknij tutaj, aby edytować ustawienia dla {'@'}wzmianek</a>
     changes_all_threads_and_polls_in_group: Zmienia to ustawienia dla wszystkich wątków i ankiet w grupie.
     when_do_you_want_to_be_emailed: Kiedy chcesz otrzymywać e-maile?
     what_the_options_mean: Co oznaczają opcje
@@ -1605,7 +1605,7 @@ pl:
     role_option_members: Wszyscy członkowie
     role_option_moderators: Moderatorzy i administratorzy grupy
     role_option_admins: Tylko administratorzy grupy
-    members_can_announce_help: Pozwól członkom powiadamiać wszystkich w grupie o wątku lub przez @wzmiankę o grupie
+    members_can_announce_help: Pozwól członkom powiadamiać wszystkich w grupie o wątku lub przez {'@'}wzmiankę o grupie
   group_export_modal:
     title: Eksportuj dane grupy
     body: |

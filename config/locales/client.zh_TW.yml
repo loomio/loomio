@@ -566,14 +566,14 @@ zh_TW:
     normal_desc: 當有人通知我時
     quiet_desc: 絕不
     when_would_you_like_to_be_emailed_poll_type: 您希望何時收到有關此 %{poll_type} 的電子郵件？
-    normal_excludes_mentioning_html: 當有人{'@'}提及你（例如，在評論中回覆你時），有一個單獨的設定。<a href="%{url}">點擊此處編輯@提及的設置</a>
+    normal_excludes_mentioning_html: 當有人{'@'}提及你（例如，在評論中回覆你時），有一個單獨的設定。<a href="%{url}">點擊此處編輯{'@'}提及的設置</a>
     loud_explained: 每次有新評論、有人投票或開始投票或討論時，您都會收到電子郵件。
     changes_all_threads_and_polls_in_group: 這將更改群組中所有貼文和投票的設定。
     when_do_you_want_to_be_emailed: 您希望何時收到郵件？
     what_the_options_mean: 這些選項的含義
     when_would_you_like_to_be_emailed_discussion: 您希望何時收到關於此次討論的電子郵件？
     changes_all_discussions_and_polls_in_group: 這將更改群組中所有討論和投票的設定。
-    normal_explained: 當有人在討論或投票的「通知」欄位中輸入你的名字，或他們使用「@」提及該群組。
+    normal_explained: 當有人在討論或投票的「通知」欄位中輸入你的名字，或他們使用「{'@'}」提及該群組。
     aria_label: 更改電子郵件設定表單
     when_do_you_want_to_be_emailed_thread: 您希望何時收到關於此主題的郵件？
     loud_option: 任何人參與的任何活動（所有活動）
@@ -1608,7 +1608,7 @@ zh_TW:
     role_option_members: 所有成員
     role_option_moderators: 版主與群組管理員
     role_option_admins: 僅群組管理員
-    members_can_announce_help: 允許成員就對話串或透過 @提及群組，通知群組所有人
+    members_can_announce_help: 允許成員就對話串或透過 {'@'}提及群組，通知群組所有人
   group_export_modal:
     title: 匯出群組資料
     body: |

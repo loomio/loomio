@@ -566,7 +566,7 @@ ca:
     quiet_desc: Mai
     loud_explained: Se us enviarà un correu electrònic cada vegada que hi hagi un comentari nou, algú voti o iniciï una enquesta o fil.
     when_would_you_like_to_be_emailed_poll_type: Quan vols rebre un correu electrònic sobre aquest %{poll_type}?
-    normal_excludes_mentioning_html: Hi ha una configuració separada per quan algú et menciona {'@'} (per exemple, quan et respon en un comentari). <a href="%{url}">Fes clic aquí per editar la configuració de les @mencions.</a>
+    normal_excludes_mentioning_html: Hi ha una configuració separada per quan algú et menciona {'@'} (per exemple, quan et respon en un comentari). <a href="%{url}">Fes clic aquí per editar la configuració de les {'@'}mencions.</a>
     changes_all_threads_and_polls_in_group: Això canvia la configuració de tots els fils i enquestes del grup.
     when_do_you_want_to_be_emailed: Quan vols que t'enviem el correu electrònic?
     what_the_options_mean: Què signifiquen les opcions
@@ -1605,7 +1605,7 @@ ca:
     role_option_members: Tots els membres
     role_option_moderators: Moderadors i admins del grup
     role_option_admins: Només admins del grup
-    members_can_announce_help: Permet als membres notificar tothom del grup sobre un fil o @mencionant el grup
+    members_can_announce_help: Permet als membres notificar tothom del grup sobre un fil o {'@'}mencionant el grup
   group_export_modal:
     title: Exporta dades del grup
     body: |
