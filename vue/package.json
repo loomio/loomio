@@ -56,7 +56,7 @@
     "@tiptap/extension-text-style": "3.35.2",
     "@tiptap/extension-underline": "3.35.2",
     "@tiptap/extensions": "3.35.2",
-    "@tiptap/markdown": "3.35.2",
+    "@tiptap/markdown": "3.35.3",
     "@tiptap/pm": "3.35.2",
     "@tiptap/suggestion": "3.35.2",
     "@tiptap/vue-3": "3.35.2",
