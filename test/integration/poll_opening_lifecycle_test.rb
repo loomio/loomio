@@ -176,11 +176,18 @@ class PollOpeningLifecycleTest < ActionDispatch::IntegrationTest
     assert_equal "3.5", response.parsed_body["weight"]
     assert_equal BigDecimal("3.5"), poll.anonymous_poll_voters.find_by!(voter_id: @voter_a.id).weight
 
-    # Remove a voter before opening.
+    # Remove a voter before opening (records revocation instead of deleting).
     post "/api/v1/stances/revoke", params: { poll_id: poll.id, participant_id: @voter_b.id }, as: :json
     assert_response :success
-    assert_not poll.anonymous_poll_voters.exists?(voter_id: @voter_b.id)
+    assert_not poll.anonymous_poll_voters.active.exists?(voter_id: @voter_b.id)
+    revoked_voter = poll.anonymous_poll_voters.revoked.find_by!(voter_id: @voter_b.id)
+    assert_equal @admin.id, revoked_voter.revoker_id
+    assert_not_nil revoked_voter.revoked_at
     assert_equal 2, poll.reload.vote_count_eligible
+
+    # Revoking an already-removed voter returns 404.
+    post "/api/v1/stances/revoke", params: { poll_id: poll.id, participant_id: @voter_b.id }, as: :json
+    assert_response :not_found
 
     # Open the poll via API and verify notifications go to the remaining non-actor voter.
     assert_difference "Notification.where(kind: 'poll_announced').count", 1 do
@@ -229,16 +236,108 @@ class PollOpeningLifecycleTest < ActionDispatch::IntegrationTest
       },
       actor: @admin
     )
-    assert poll.anonymous_poll_voters.exists?(voter_id: @voter_b.id)
+    assert poll.anonymous_poll_voters.active.exists?(voter_id: @voter_b.id)
 
     sign_in_as(@admin)
     post "/api/v1/stances/revoke", params: { poll_id: poll.id, participant_id: @voter_b.id }, as: :json
     assert_response :success
-    assert poll.reload.specified_voters_only?
-    assert_not poll.anonymous_poll_voters.exists?(voter_id: @voter_b.id)
+    assert_not poll.reload.specified_voters_only?
+    assert_not poll.anonymous_poll_voters.active.exists?(voter_id: @voter_b.id)
+    revoked = poll.anonymous_poll_voters.revoked.find_by!(voter_id: @voter_b.id)
+    assert_equal @admin.id, revoked.revoker_id
 
+    # Neither group_members_added nor inviting the group audience with auto-issue re-enrols a revoked voter.
     PollService.group_members_added(@group.id)
-    assert_not poll.anonymous_poll_voters.exists?(voter_id: @voter_b.id)
+    assert_not poll.anonymous_poll_voters.active.exists?(voter_id: @voter_b.id)
+
+    PollService.invite(
+      poll: poll,
+      actor: @admin,
+      params: { recipient_audience: "group-#{@group.id}", issue_votes_to_new_members: true, notify_recipients: false }
+    )
+    assert_not poll.anonymous_poll_voters.active.exists?(voter_id: @voter_b.id)
+
+    # Explicitly re-inviting the individual before opening restores their eligibility.
+    PollService.invite(
+      poll: poll,
+      actor: @admin,
+      params: { recipient_user_ids: [ @voter_b.id ], notify_recipients: false }
+    )
+    assert poll.anonymous_poll_voters.active.exists?(voter_id: @voter_b.id)
+    assert_nil poll.anonymous_poll_voters.find_by!(voter_id: @voter_b.id).revoked_at
+
+    # Revoke again before opening, open voting without them, then explicitly re-invite while open.
+    post "/api/v1/stances/revoke", params: { poll_id: poll.id, participant_id: @voter_b.id }, as: :json
+    assert_response :success
+    eligible_without_b = poll.reload.vote_count_eligible
+    PollService.open(poll: poll, actor: @admin, params: { notify_recipients: false })
+    assert_not @voter_b.can?(:vote_in, poll)
+    assert_not poll.voters_unmasked.exists?(@voter_b.id)
+
+    assert_difference "Notification.where(kind: 'poll_announced').count", 1 do
+      PollService.invite(
+        poll: poll,
+        actor: @admin,
+        params: { recipient_user_ids: [ @voter_b.id ], notify_recipients: true }
+      )
+    end
+    assert_equal eligible_without_b + 1, poll.reload.vote_count_eligible
+    assert @voter_b.can?(:vote_in, poll)
+    agree = poll.poll_options.order(:priority).first
+    AnonymousBallotService.create(
+      anonymous_ballot: poll.anonymous_ballots.build(anonymous_ballot_choices_attributes: [ { poll_option_id: agree.id, score: 1 } ]),
+      actor: @voter_b
+    )
+    assert poll.anonymous_poll_voters.active.find_by!(voter_id: @voter_b.id).ballot_submitted?
+  end
+
+  test "POST /api/v1/polls with open_now opens immediately on the server clock and rejects unparseable opening_at on open" do
+    sign_in_as(@admin)
+    closing_at = 4.days.from_now.change(usec: 0)
+
+    assert_difference "Notification.where(kind: 'poll_announced').count", 1 do
+      post "/api/v1/polls", params: {
+        poll: {
+          title: "Open now poll",
+          poll_type: "proposal",
+          group_id: @group.id,
+          poll_options_attributes: [
+            { name: "agree", priority: 0 },
+            { name: "disagree", priority: 1 }
+          ],
+          specified_voters_only: false,
+          include_actor: true,
+          recipient_audience: "group-#{@group.id}",
+          open_now: true,
+          opening_at: nil,
+          closing_at: closing_at.iso8601,
+          notify_recipients: true,
+          recipient_message: "Server clock open"
+        }
+      }, as: :json
+      assert_response :success
+    end
+
+    poll = Poll.find(response.parsed_body.fetch("polls").first.fetch("id"))
+    assert poll.opened?
+    assert_not poll.scheduled?
+    notification = Notification.where(kind: "poll_announced", subject: poll.created_topic_item).last
+    assert_equal "Server clock open", notification.recipient_message
+
+    draft = PollService.create(
+      params: {
+        title: "Invalid schedule string",
+        poll_type: "poll",
+        group_id: @group.id,
+        poll_option_names: %w[Yes No],
+        specified_voters_only: false,
+        closing_at: 3.days.from_now
+      },
+      actor: @admin
+    )
+    PollService.open(poll: draft, actor: @admin, params: { opening_at: "not-a-timestamp" })
+    assert draft.errors[:opening_at].any?
+    assert_not draft.reload.opened?
   end
 
   test "user0 API treats omitted opening_at as draft and current opening_at as open" do

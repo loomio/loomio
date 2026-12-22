@@ -1,10 +1,10 @@
 ---
 title: Voto anonimo
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
@@ -12,7 +12,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -30,7 +30,7 @@ generated:
   votes-cannot-be-changed: f5b192b57a95c5b8
   why-anonymous-votes-do-not-have-reasons: 42552fae3e49278a
   results-and-exports: a35f9d4a1e602114
-  participation-verification: bbf56c6cf7d36fce
+  participation-verification: b19c008c86315859
   reminders: 436d497a4b8072dc
   what-coordinators-and-administrators-can-see: 4c230fdfefbef1bb
   limits-of-anonymous-voting: 472e39d8e8f1811c
@@ -130,7 +130,7 @@ Seleziona **Visualizza i voti** per vedere l'elenco. Mostra sempre chi aveva dir
 
 ![L'elenco dei partecipanti di Visualizza i voti in un sondaggio anonimo chiuso che mostra gli elettori aventi diritto senza rivelare le loro scelte](anonymous_view_votes.png)
 
-I membri del gruppo e gli elettori del sondaggio vedono anche quando ogni persona è entrata nel gruppo e chi l'ha invitata. Gli amministratori del gruppo vedono anche gli indirizzi email, per distinguere le persone con lo stesso nome.
+I membri del gruppo e gli elettori del sondaggio vedono anche quando ogni persona è entrata nel gruppo e chi l'ha invitata. Gli amministratori del gruppo vedono anche gli indirizzi email, per distinguere le persone con lo stesso nome. Nei sondaggi anonimi ponderati, gli amministratori vedono il peso di ogni elettore e ogni elettore vede il proprio peso.
 
 Poiché chiunque possa vedere i risultati può vedere chi ha votato, un risultato in cui tutti i voti sono per la stessa opzione può rivelare come hanno votato le persone. Per esempio, se ogni voto è Accordo, tutte le persone che hanno votato erano d'accordo.
 

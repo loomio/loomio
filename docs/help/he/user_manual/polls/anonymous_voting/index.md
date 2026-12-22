@@ -1,10 +1,10 @@
 ---
 title: הצבעה אנונימית
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
@@ -12,7 +12,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -30,7 +30,7 @@ generated:
   votes-cannot-be-changed: 293d0d20aea71bae
   why-anonymous-votes-do-not-have-reasons: f14e05804034666c
   results-and-exports: 5ee49d426ae6211a
-  participation-verification: ae5de5e6a8aa662d
+  participation-verification: 1ddb43b63c90ddb2
   reminders: 8106da86be6a90dc
   what-coordinators-and-administrators-can-see: 4af2870b2a62cb27
   limits-of-anonymous-voting: 6001080d6c683df2
@@ -130,7 +130,7 @@ Loomio אינו מפרסם מזהי הצבעות, סדר שליחה או זמנ�
 
 ![רשימת ההשתתפות תחת הצג הצבעות בסקר אנונימי סגור המציגה את בעלי זכות ההצבעה מבלי לחשוף את בחירותיהם](anonymous_view_votes.png)
 
-חברי הקבוצה והמצביעים בסקר יכולים לראות גם מתי כל אדם הצטרף לקבוצה ומי שלחו את ההזמנה להצטרף. מנהלי הקבוצה יכולים לראות גם כתובות דוא״ל, כדי להבחין בין אנשים בעלי אותו שם.
+חברי הקבוצה והמצביעים בסקר יכולים לראות גם מתי כל אדם הצטרף לקבוצה ומי שלחו את ההזמנה להצטרף. מנהלי הקבוצה יכולים לראות גם כתובות דוא״ל, כדי להבחין בין אנשים בעלי אותו שם. בסקרים אנונימיים משוקללים, מנהלים רואים את המשקל של כל מצביע, והמצביעים רואים את המשקל האישי שלהם.
 
 מכיוון שכל מי שיש להם גישה לתוצאות יכולים לראות מי הצביעו, תוצאה חד־צדדית עשויה לחשוף כיצד הצביעו. לדוגמה, אם כל ההצבעות הן מסכים/ה, כל מי שהצביעו הסכימו.
 

@@ -242,7 +242,7 @@ class PollSerializer < ApplicationSerializer
   def anonymous_voter
     return unless object.anonymous? && scope[:current_user_id]
 
-    @anonymous_voter ||= object.anonymous_poll_voters.find_by(voter_id: scope[:current_user_id])
+    @anonymous_voter ||= object.anonymous_poll_voters.active.find_by(voter_id: scope[:current_user_id])
   end
 
   def anonymous_voter_eligible

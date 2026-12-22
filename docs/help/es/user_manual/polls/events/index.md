@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 9b379c50d421d48d
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: df8f1e57d0e0c768
+  introduction: 37277496e775308c
   schedule: 4d01a28e86217eb6
   attendance: c4cc55f9ee5536cc
   changes: 8ca7fce7582bc5eb
 title: Asistencia al evento
 title_source: f9d5e50989eec0cc
 title_generated: f48a554198db7d0c
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Eventos
 
-Usa un **Evento** para programar un evento y confirmar quién asistirá. Los Eventos incluyen integración directa con calendarios: las personas invitadas reciben invitaciones de calendario estándar (`.ics`) y pueden aceptar, marcar como tentativo o rechazar directamente desde su aplicación de calendario, o responder en Loomio con **Voy**, **Quizás** o **No asiste**.
+Usa **Asistencia al evento** para programar un evento y confirmar quién asistirá. Los Eventos incluyen integración directa con calendarios: las personas invitadas reciben invitaciones de calendario estándar (`.ics`) y pueden aceptar, marcar como tentativo o rechazar directamente desde su aplicación de calendario, o responder en Loomio con **Voy**, **Quizás** o **No asiste**.
 
 Elige **Asistencia al evento** al iniciar una encuesta, elige **Crear evento** desde el [calendario del grupo o del panel](/en/user_manual/groups/calendar), o elige **Crear un evento** en la [conclusión de una encuesta de horario](/en/user_manual/polls/meeting_polls#share-an-outcome). Una encuesta de horario encuentra el mejor momento; un Evento pide a las personas que confirmen su asistencia a la hora elegida.
 

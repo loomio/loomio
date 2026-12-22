@@ -1,16 +1,16 @@
 ---
 title: Quorum
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: 86212aa37e6bfb60
-  example-scenario: 45387cb90277ed25
+  example-scenario: 13aa98231abb1d4d
 title_source: 18ed8b6c5ab90343
 title_generated: 18ed8b6c5ab90343
 ---
@@ -37,7 +37,7 @@ Als een peiling sluit zonder het quorum te bereiken, geeft Loomio aan dat het qu
 
 All Hands Sailing Club stemt over $2.800 uit de Club Regatta Reserve voor de Regional Coastal Championships.
 
-Mateo selecteert **Start een stemming**, kiest een voorstelsjabloon, vult de titel, details en opties in, voert **60** met **Ten minste** in bij **Quorum**, nodigt de vijf commissieleden die verantwoordelijk zijn voor de regattafinanciering uit in **Kiezers beheren** en stelt de stemtijden in via **Openen & sluiten**.
+Mateo selecteert **Start een stemming**, kiest een voorstelsjabloon, vult de titel, details en opties in, voert **60** met **Ten minste** in bij **Quorum**, kiest de vijf commissieleden die verantwoordelijk zijn voor de regattafinanciering in **Kiezers** en stelt de stemtijden in via **Openen & sluiten**.
 
 Mateo en Ryan zijn het eens. De grafiek wordt bijgewerkt, maar twee van de vijf stemgerechtigde kiezers betekent slechts 40 procent deelname, dus het quorum is nog niet bereikt.
 

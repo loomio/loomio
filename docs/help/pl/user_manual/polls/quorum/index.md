@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: a13d467fdeabae52
-  example-scenario: 3a5962ab53d76229
+  example-scenario: e80ded31039e99ab
 title: Kworum
 title_source: 18ed8b6c5ab90343
 title_generated: 957ba9f29e2e5aa4
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,7 +37,7 @@ Jeśli ankieta zostanie zamknięta bez osiągnięcia kworum, Loomio pokaże info
 
 All Hands Sailing Club głosuje nad przeznaczeniem 2800 USD z klubowej rezerwy regatowej na regionalne mistrzostwa przybrzeżne.
 
-Mateo wybiera **Rozpocznij głosowanie**, wybiera szablon propozycji, uzupełnia tytuł, szczegóły i opcje, wpisuje **60** z opcją **Co najmniej** w sekcji **Kworum**, zaprasza pięciu członków komisji odpowiedzialnych za finansowanie regat w **Zarządzaj wyborcami** i ustawia czas głosowania w sekcji **Otwarcie i zamknięcie**.
+Mateo wybiera **Rozpocznij głosowanie**, wybiera szablon propozycji, uzupełnia tytuł, szczegóły i opcje, wpisuje **60** z opcją **Co najmniej** w sekcji **Kworum**, wybiera pięciu członków komisji odpowiedzialnych za finansowanie regat w sekcji **Głosujący** i ustawia czas głosowania w sekcji **Otwarcie i zamknięcie**.
 
 Mateo i Ryan wybierają „Zgadzam się”. Wykres się aktualizuje, ale dwie z pięciu uprawnionych osób to tylko 40 procent udziału, więc kworum nie zostało jeszcze osiągnięte.
 

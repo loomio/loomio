@@ -122,7 +122,7 @@ class StanceService
           raise ActionController::BadRequest, 'group membership weights require a group poll' unless poll.group_id
           poll.reset_anonymous_voter_weights_from_memberships!
         when 'value'
-          poll.anonymous_poll_voters.update_all(weight: VoteWeight.parse!(weight))
+          poll.anonymous_poll_voters.active.update_all(weight: VoteWeight.parse!(weight))
         else
           raise ActionController::BadRequest, 'invalid weight mode'
         end

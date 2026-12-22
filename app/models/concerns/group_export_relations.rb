@@ -50,6 +50,7 @@ module GroupExportRelations
     has_many :exportable_stance_authors,  through: :exportable_stances,             source: :participant
     has_many :exportable_anonymous_voters, through: :exportable_anonymous_poll_voters, source: :voter
     has_many :exportable_anonymous_voter_inviters, through: :exportable_anonymous_poll_voters, source: :inviter
+    has_many :exportable_anonymous_voter_revokers, through: :exportable_anonymous_poll_voters, source: :revoker
     has_many :reader_users,               through: :topic_readers,                  source: :user
 
     # topic_items
@@ -70,6 +71,7 @@ module GroupExportRelations
       self.exportable_stance_authors,
       self.exportable_anonymous_voters,
       self.exportable_anonymous_voter_inviters,
+      self.exportable_anonymous_voter_revokers,
       self.reaction_users,
       self.reader_users
     ])

@@ -73,7 +73,7 @@ class Api::V1::AnnouncementsController < Api::V1::RestfulController
       model.members.invitable_search(params[:q]).limit(50)
     else
       excluded_user_ids = if model.is_a?(Poll) && params[:exclude_members].present?
-        model.anonymous? ? model.anonymous_poll_voters.select(:voter_id) : model.stances.latest.select(:participant_id)
+        model.anonymous? ? model.anonymous_poll_voters.active.select(:voter_id) : model.stances.latest.select(:participant_id)
       else
         []
       end

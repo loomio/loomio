@@ -39,6 +39,7 @@ class PermittedParams < Struct.new(:params)
       :topic_id,
       :closing_at,
       :opening_at,
+      :open_now,
       :anonymous,
       :hide_results,
       :key,

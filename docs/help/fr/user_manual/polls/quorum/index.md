@@ -1,16 +1,16 @@
 ---
 title: Quorum
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: cf9a9aa9e1c819d5
-  example-scenario: 5c7a8abc449b6047
+  example-scenario: d98d3807bdf4731e
 title_source: 18ed8b6c5ab90343
 title_generated: 18ed8b6c5ab90343
 ---
@@ -37,7 +37,7 @@ Si un sondage est clôturé sans atteindre le quorum, Loomio indique que le quor
 
 Le club de voile All Hands vote sur l’utilisation de 2 800 $ issus de la réserve des régates du club pour les championnats côtiers régionaux.
 
-Mateo sélectionne **Lancer un vote**, choisit un modèle de proposition, renseigne le titre, les détails et les options, saisit **60** avec **Au moins** sous **Quorum**, invite les cinq membres du comité responsables du financement des régates dans **Gérer les électeurs**, et définit les horaires de vote dans **Ouverture et clôture**.
+Mateo sélectionne **Lancer un vote**, choisit un modèle de proposition, renseigne le titre, les détails et les options, saisit **60** avec **Au moins** sous **Quorum**, choisit les cinq membres du comité responsables du financement des régates dans **Électeurs**, et définit les horaires de vote dans **Ouverture et clôture**.
 
 Mateo et Ryan votent Accord. Le graphique se met à jour, mais deux électeurs sur les cinq habilités à voter ne représentent que 40 % de participation ; le quorum n’est donc pas encore atteint.
 

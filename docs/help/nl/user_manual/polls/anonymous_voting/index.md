@@ -1,10 +1,10 @@
 ---
 title: Anoniem stemmen
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
@@ -12,7 +12,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -30,7 +30,7 @@ generated:
   votes-cannot-be-changed: 103c65b001448bca
   why-anonymous-votes-do-not-have-reasons: 06aaae08f7750ba3
   results-and-exports: 553372a73a850924
-  participation-verification: fc74bcea53ad0407
+  participation-verification: da549f38db7742c8
   reminders: 34717b18d320ebb6
   what-coordinators-and-administrators-can-see: fcf15decc17ad31f
   limits-of-anonymous-voting: 624a4ea495217dbb
@@ -130,7 +130,7 @@ Selecteer **Bekijk stemmen** om de lijst te zien. Deze toont altijd wie mocht st
 
 ![De deelnamelijst Bekijk stemmen bij een gesloten anonieme peiling met stemgerechtigde kiezers zonder hun keuzes te onthullen](anonymous_view_votes.png)
 
-Groepsleden en de kiezers van de peiling zien ook wanneer elke persoon lid werd van de groep en wie die persoon heeft uitgenodigd. Groepsadmins zien ook e-mailadressen om mensen met dezelfde naam te kunnen onderscheiden.
+Groepsleden en de kiezers van de peiling zien ook wanneer elke persoon lid werd van de groep en wie die persoon heeft uitgenodigd. Groepsadmins zien ook e-mailadressen om mensen met dezelfde naam te kunnen onderscheiden. Bij gewogen anonieme peilingen zien admins het gewicht van elke kiezer en ziet elke kiezer het eigen gewicht.
 
 Omdat iedereen die het resultaat kan zien ook kan zien wie heeft gestemd, kan een eenzijdig resultaat onthullen hoe mensen hebben gestemd. Als bijvoorbeeld elke stem Eens is, was iedereen die heeft gestemd het eens.
 

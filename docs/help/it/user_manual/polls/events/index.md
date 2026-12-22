@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 9b379c50d421d48d
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 1ffe16842f650617
+  introduction: 957c48c16f68fb78
   schedule: b8459b0eb2d60edf
   attendance: 563368e2e2663ba9
   changes: 1bf38cb76a048138
 title: RSVP evento
 title_source: f9d5e50989eec0cc
 title_generated: 9e44a2346d391056
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Eventi
 
-Usa un **Evento** per programmare un evento e confermare chi parteciperà. Gli Eventi includono un'integrazione completa con il calendario: gli invitati ricevono inviti di calendario standard (`.ics`) e possono accettare, indicare una risposta provvisoria o rifiutare direttamente dalla propria app di calendario, oppure rispondere in Loomio con **Partecipo**, **Forse** o **Non partecipa**.
+Usa **RSVP evento** per programmare un evento e confermare chi parteciperà. Gli Eventi includono un'integrazione completa con il calendario: gli invitati ricevono inviti di calendario standard (`.ics`) e possono accettare, indicare una risposta provvisoria o rifiutare direttamente dalla propria app di calendario, oppure rispondere in Loomio con **Partecipo**, **Forse** o **Non partecipa**.
 
 Scegli **RSVP evento** quando avvii un sondaggio, scegli **Crea evento** dal [calendario del gruppo o della dashboard](/en/user_manual/groups/calendar) oppure scegli **Crea un evento** nella [conclusione di un sondaggio appuntamento](/en/user_manual/polls/meeting_polls#share-an-outcome). Un sondaggio appuntamento trova l'orario migliore; un Evento chiede alle persone di confermare la partecipazione all'orario scelto.
 

@@ -128,24 +128,32 @@ class PollQueryTest < ActiveSupport::TestCase
     assert_empty PollQuery.filter(chain: chain, params: {status: 'vote'})
   end
 
-  test "need vote uses anonymous submission state and excludes viewers outside the electorate" do
+  test "need vote uses anonymous submission state and excludes viewers outside or revoked from the electorate" do
     viewer = users(:member_normal)
+    revoked_viewer = users(:member_quiet)
     poll = PollService.create(params: {
       title: 'Anonymous pending votes', poll_type: 'poll', anonymous: true,
       group_id: @group.id, specified_voters_only: true,
-      recipient_user_ids: [viewer.id, users(:member_loud).id],
-      poll_option_names: %w[Yes No], opening_at: Time.current, closing_at: 3.days.from_now
+      recipient_user_ids: [viewer.id, users(:member_loud).id, revoked_viewer.id],
+      poll_option_names: %w[Yes No], closing_at: 3.days.from_now
     }, actor: users(:admin))
+    poll.anonymous_poll_voters.active.find_by!(voter: revoked_viewer).update!(revoked_at: Time.current, revoker_id: users(:admin).id)
+    poll.update_counts!
+    PollService.open(poll: poll, actor: users(:admin), params: { notify_recipients: false })
     pending = ->(user) {
       PollQuery.filter(chain: PollQuery.relevant_to(user: user), params: {status: 'vote'}, user: user)
     }
 
     assert pending.call(viewer).exists?(poll.id)
-    assert_not pending.call(users(:member_quiet)).exists?(poll.id)
-    poll.anonymous_poll_voters.find_by!(voter: users(:member_loud)).update!(ballot_submitted: true)
+    assert_not pending.call(revoked_viewer).exists?(poll.id)
+    poll.anonymous_poll_voters.active.find_by!(voter: users(:member_loud)).update!(ballot_submitted: true)
     assert pending.call(viewer).exists?(poll.id)
-    poll.anonymous_poll_voters.find_by!(voter: viewer).update!(ballot_submitted: true)
+    poll.anonymous_poll_voters.active.find_by!(voter: viewer).update!(ballot_submitted: true)
     assert_not pending.call(viewer).exists?(poll.id)
+
+    # Explicitly reinviting the revoked voter makes the poll pending for them again.
+    PollService.invite(poll: poll, actor: users(:admin), params: { recipient_user_ids: [revoked_viewer.id], notify_recipients: false })
+    assert pending.call(revoked_viewer).exists?(poll.id)
   end
 
   test "leaving a group removes authored STV polls from visibility and relevance" do

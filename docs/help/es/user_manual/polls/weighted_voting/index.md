@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
-  results: 4a9b3c6cd193b136
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 690e7cad0a0a7613
   set-members-vote-weights: 9d1a5999e6499888
-  use-weighted-voting-in-a-poll: '0290d45ec0c9b3e9'
-  results: 9985d5076dcff992
+  use-weighted-voting-in-a-poll: ce6dc7b99965d7f4
+  results: 1da331961290d11c
 title: Votación ponderada
 title_source: 0b971991dfcacbab
 title_generated: 9c00eabb8b2b3ef6
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ El peso del voto de un miembro se copia en cada encuesta cuando se le añade. Ca
 
 ## Usar votación ponderada en una encuesta
 
-En el formulario de la encuesta, selecciona **Usar votación ponderada**. Puedes activar o desactivar la votación ponderada después de que se abra la votación. Al desactivarla, todos los pesos del voto de la encuesta pasan a ser `1` y se pierden los pesos del voto personalizados de esa encuesta.
+En el formulario de la encuesta, selecciona **Usar votación ponderada**. En las encuestas no anónimas, puedes activar o desactivar la votación ponderada después de que se abra la votación (en las encuestas anónimas, se bloquea cuando se abre la votación). Al desactivarla, todos los pesos del voto de la encuesta pasan a ser `1` y se pierden los pesos del voto personalizados de esa encuesta.
 
 Si tu grupo usa votación ponderada para un proceso habitual, activa **Usar votación ponderada** en una [plantilla de encuesta](/en/user_manual/polls/poll_templates). Las encuestas iniciadas a partir de esa plantilla usarán votación ponderada de forma predeterminada.
 
@@ -73,9 +73,9 @@ En las encuestas no anónimas, los resultados muestran los totales sin ponderar 
 - Las encuestas de tipo Propuesta y Opción múltiple muestran **Votos** y **Votos ponderados**.
 - Las encuestas de tipo Votación por puntos, Encuesta de valoración y Votación preferencial muestran **Puntos** y **Puntos ponderados**.
 
-En las encuestas ponderadas anónimas, los resultados muestran solo los totales ponderados y los porcentajes, de modo que el número de votantes por opción no pueda combinarse con los totales ponderados para identificar a votantes individuales.
+En las encuestas ponderadas anónimas, los resultados muestran solo los totales ponderados y los porcentajes, de modo que el número de votantes por opción no pueda combinarse con los totales ponderados para identificar a votantes individuales. Las encuestas de tipo Votación por puntos y Votación preferencial también omiten los promedios por opción; las encuestas de valoración conservan los promedios ponderados.
 
-El gráfico muestra el resultado ponderado. Selecciona el encabezado de una columna para mostrar esa columna en el gráfico. Cualquier persona que pueda ver los votos puede ver el peso del voto de cada votante.
+El gráfico muestra el resultado ponderado. Selecciona el encabezado de una columna para mostrar esa columna en el gráfico. En las encuestas no anónimas, cualquier persona que pueda ver los votos puede ver el peso del voto de cada votante. En las encuestas anónimas, los admins pueden ver el peso del voto de cada votante y cada votante puede ver su propio peso.
 
 En las encuestas de tipo Propuesta y Opción múltiple, **No votó** muestra el número de votantes que aún no han votado en **Votos** y el peso del voto restante en **Votos ponderados**. Estas columnas y **% del peso del voto elegible** incluyen en el gráfico a quienes no han votado. **% del peso del voto emitido** deja **No votó** en blanco y lo excluye del gráfico.
 

@@ -128,7 +128,7 @@ class Poll < ApplicationRecord
 
   # Polls and poll templates share this rule. poll_types.yml marks the voting
   # methods that do not support weighted totals (such as STV).
-  def self.weighted_voting_available?(poll_type:, anonymous: false)
+  def self.weighted_voting_available?(poll_type:)
     !AppConfig.poll_types.dig(poll_type, 'prevent_weighted_voting')
   end
 
@@ -141,7 +141,7 @@ class Poll < ApplicationRecord
   def anonymous_votes_cast?
     anonymous_ballots.exists? ||
       anonymous_option_tallies.exists? ||
-      anonymous_poll_voters.where(ballot_submitted: true).exists?
+      anonymous_poll_voters.active.where(ballot_submitted: true).exists?
   end
 
   def author
@@ -361,13 +361,19 @@ class Poll < ApplicationRecord
       # Keep revoked voter records so changing modes does not re-enrol excluded voters.
       stances.where(revoked_at: nil).destroy_all
     else
-      eligible_voters = anonymous_poll_voters.includes(:voter).to_a
+      eligible_voters = anonymous_poll_voters.active.includes(:voter).to_a
       weights = weighted_voting? ? member_vote_weights_by_user_id(eligible_voters.map(&:voter_id)) : {}
       eligible_voters.each do |voter|
         stance = stances.find_or_initialize_by(participant_id: voter.voter_id, latest: true)
         stance.update!(inviter_id: voter.inviter_id || author_id, revoked_at: nil, revoker_id: nil,
           created_at: voter.invited_at, reason_format: voter.voter.default_format,
           weight: weighted_voting? ? (saved_change_to_weighted_voting? ? weights.fetch(voter.voter_id, 1) : voter.weight) : 1)
+      end
+      anonymous_poll_voters.revoked.includes(:voter).find_each do |voter|
+        stance = stances.find_or_initialize_by(participant_id: voter.voter_id, latest: true)
+        stance.update!(inviter_id: voter.inviter_id || author_id, revoked_at: voter.revoked_at,
+          revoker_id: voter.revoker_id, created_at: voter.invited_at,
+          reason_format: voter.voter.default_format, weight: 1)
       end
       anonymous_poll_voters.delete_all
     end
@@ -381,7 +387,7 @@ class Poll < ApplicationRecord
     return unless saved_change_to_weighted_voting?
 
     if anonymous?
-      return anonymous_poll_voters.where.not(weight: 1).update_all(weight: 1) unless weighted_voting?
+      return anonymous_poll_voters.active.where.not(weight: 1).update_all(weight: 1) unless weighted_voting?
 
       reset_anonymous_voter_weights_from_memberships!
       return
@@ -397,13 +403,13 @@ class Poll < ApplicationRecord
   end
 
   def reset_anonymous_voter_weights_from_memberships!
-    return anonymous_poll_voters.update_all(weight: 1) unless group_id
+    return anonymous_poll_voters.active.update_all(weight: 1) unless group_id
 
     member_weight = Membership.active.where(group_id: group_id)
       .where('memberships.user_id = anonymous_poll_voters.voter_id')
       .select(:weight)
       .limit(1)
-    anonymous_poll_voters.update_all(weight: Arel.sql("COALESCE((#{member_weight.to_sql}), 1)"))
+    anonymous_poll_voters.active.update_all(weight: Arel.sql("COALESCE((#{member_weight.to_sql}), 1)"))
   end
 
   # Copy current group defaults into issued votes in one statement. Voters
@@ -602,7 +608,13 @@ class Poll < ApplicationRecord
     else
       unweighted_result_columns
     end
-    anonymous? ? columns - %w[votes vote_count unweighted_score voters] : columns
+    if anonymous?
+      hidden = %w[votes vote_count unweighted_score voters]
+      hidden << 'average' if %w[dot_vote ranked_choice].include?(poll_type)
+      columns - hidden
+    else
+      columns
+    end
   end
 
   def result_heading_key(column)
@@ -685,19 +697,19 @@ class Poll < ApplicationRecord
   end
 
   def voters_unmasked
-    return User.where(id: anonymous_poll_voters.select(:voter_id)) if anonymous?
+    return User.where(id: anonymous_poll_voters.active.select(:voter_id)) if anonymous?
 
     voters
   end
 
   def voters_uncast_unmasked
-    return User.where(id: anonymous_poll_voters.where(ballot_submitted: false).select(:voter_id)) if anonymous?
+    return User.where(id: anonymous_poll_voters.active.where(ballot_submitted: false).select(:voter_id)) if anonymous?
 
     voters_uncast
   end
 
   def voters_cast_unmasked
-    return User.where(id: anonymous_poll_voters.where(ballot_submitted: true).select(:voter_id)) if anonymous?
+    return User.where(id: anonymous_poll_voters.active.where(ballot_submitted: true).select(:voter_id)) if anonymous?
 
     voters_cast
   end
@@ -720,7 +732,7 @@ class Poll < ApplicationRecord
     return true unless anonymous?
 
     if anonymous_weighted?
-      anonymous_poll_voters.where(ballot_submitted: true).offset(participation_status_votes_required - 1).exists?
+      anonymous_poll_voters.active.where(ballot_submitted: true).offset(participation_status_votes_required - 1).exists?
     else
       anonymous_ballots.offset(participation_status_votes_required - 1).exists?
     end
@@ -776,15 +788,15 @@ class Poll < ApplicationRecord
   # Use the weights issued in this poll, including pending votes and overrides.
   # Latest excludes replaced and revoked votes; group defaults may have changed.
   def vote_weight_eligible
-    anonymous? ? anonymous_poll_voters.sum(:weight) : stances.latest.sum(:weight)
+    anonymous? ? anonymous_poll_voters.active.sum(:weight) : stances.latest.sum(:weight)
   end
 
   def vote_weight_cast
-    anonymous? ? anonymous_poll_voters.where(ballot_submitted: true).sum(:weight) : stances.latest.cast.sum(:weight)
+    anonymous? ? anonymous_poll_voters.active.where(ballot_submitted: true).sum(:weight) : stances.latest.cast.sum(:weight)
   end
 
   def vote_weight_uncast
-    anonymous? ? anonymous_poll_voters.where(ballot_submitted: false).sum(:weight) : stances.latest.uncast.sum(:weight)
+    anonymous? ? anonymous_poll_voters.active.where(ballot_submitted: false).sum(:weight) : stances.latest.uncast.sum(:weight)
   end
 
   def vote_weight_none_of_the_above
@@ -849,8 +861,8 @@ class Poll < ApplicationRecord
     if anonymous?
       attributes = {
         scores_by_option: poll_options.map { |option| option.total_score.to_f },
-        vote_count_eligible: anonymous_poll_voters.count,
-        vote_count_uncast: anonymous_poll_voters.where(ballot_submitted: false).count,
+        vote_count_eligible: anonymous_poll_voters.active.count,
+        vote_count_uncast: anonymous_poll_voters.active.where(ballot_submitted: false).count,
         versions_count: versions.count
       }
       attributes[:vote_count_none_of_the_above] = anonymous_ballots.where(none_of_the_above: true).count unless anonymous_weighted?
@@ -883,7 +895,7 @@ class Poll < ApplicationRecord
     return false unless user.can?(:vote_in, self)
 
     if anonymous?
-      anonymous_poll_voters.exists?(voter_id: user.id, ballot_submitted: false)
+      anonymous_poll_voters.active.exists?(voter_id: user.id, ballot_submitted: false)
     else
       !stances.latest.cast.exists?(participant_id: user.id)
     end
@@ -1045,7 +1057,7 @@ class Poll < ApplicationRecord
 
   def weighted_voting_available
     return unless weighted_voting?
-    return if Poll.weighted_voting_available?(poll_type: poll_type, anonymous: anonymous?)
+    return if Poll.weighted_voting_available?(poll_type: poll_type)
 
     errors.add(:weighted_voting, :invalid)
   end

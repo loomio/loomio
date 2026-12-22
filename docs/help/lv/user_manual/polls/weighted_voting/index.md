@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
-  results: 4a9b3c6cd193b136
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 19be70450f987ad7
   set-members-vote-weights: 07df86f2d8a3e6f0
-  use-weighted-voting-in-a-poll: 023f1f4a883664f0
-  results: a0742c3d33500c27
+  use-weighted-voting-in-a-poll: 0a58bc80dc1a4d10
+  results: fb6fc0b45b3b3e57
 title: Svērtā balsošana
 title_source: 0b971991dfcacbab
 title_generated: 02ddbf03ff0d4ed8
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Dalībnieka balss svars tiek nokopēts katrā aptaujā brīdī, kad viņš tiek 
 
 ## Izmanto svērto balsošanu aptaujā
 
-Aptaujas formā izvēlies **Izmantot svērto balsošanu**. Svērto balsošanu vari ieslēgt vai izslēgt arī pēc balsošanas sākuma. To izslēdzot, visu balsu svars aptaujā tiek atiestatīts uz `1`, un visi šai aptaujai pielāgotie svari tiek zaudēti.
+Aptaujas formā izvēlies **Izmantot svērto balsošanu**. Neanonīmās aptaujās svērto balsošanu vari ieslēgt vai izslēgt arī pēc balsošanas atvēršanas (anonīmās aptaujās tā tiek fiksēta, kad balsošana tiek atvērta). To izslēdzot, visu balsu svars aptaujā tiek atiestatīts uz `1`, un visi šai aptaujai pielāgotie svari tiek zaudēti.
 
 Ja tava grupa regulāri izmanto svērto balsošanu kādā procesā, ieslēdz **Izmantot svērto balsošanu** [aptaujas veidnē](/en/user_manual/polls/poll_templates). No šīs veidnes izveidotajās aptaujās svērtā balsošana būs ieslēgta pēc noklusējuma.
 
@@ -73,9 +73,9 @@ Neanonīmās aptaujās rezultātos līdzās tiek rādītas parastās kopsummas u
 - Priekšlikuma un Vairāku variantu izvēles aptaujās tiek rādītas **Balsis** un **Svērtās balsis**.
 - Punktu sadales, Vērtēšanas un Sarindošanas aptaujās tiek rādīti **Punkti** un **Svērtie punkti**.
 
-Anonīmās svērtajās aptaujās rezultātos tiek rādītas tikai svērtās kopsummas un procenti, lai balsotāju skaitu par katru variantu nevarētu apvienot ar svērtajām kopsummām un tādējādi identificēt atsevišķus balsotājus.
+Anonīmās svērtajās aptaujās rezultātos tiek rādītas tikai svērtās kopsummas un procenti, lai balsotāju skaitu par katru variantu nevarētu apvienot ar svērtajām kopsummām un tādējādi identificēt atsevišķus balsotājus. Punktu sadales un Sarindošanas aptaujās netiek rādīti arī vidējie rādītāji par katru variantu; Vērtēšanas aptaujās tiek saglabāti svērtie vidējie rādītāji.
 
-Diagrammā tiek attēloti svērtie rezultāti. Izvēlies citas kolonnas virsrakstu, lai diagrammā attēlotu to. Ikviens, kurš var redzēt balsis, var redzēt arī katra balsotāja svaru.
+Diagrammā tiek attēloti svērtie rezultāti. Izvēlies citas kolonnas virsrakstu, lai diagrammā attēlotu to. Neanonīmās aptaujās ikviens, kurš var redzēt balsis, var redzēt arī katra balsotāja svaru. Anonīmās aptaujās administratori var redzēt katra balsotāja svaru, bet katrs balsotājs var redzēt savu svaru.
 
 Priekšlikuma un Vairāku variantu izvēles aptaujās rinda **Nav balsojis** kolonnā **Balsis** rāda atlikušo balsotāju skaitu, bet kolonnā **Svērtās balsis** — atlikušo svaru. Šīs kolonnas un **% no balsstiesīgā balss svara** diagrammā iekļauj arī tos, kuri nav balsojuši. Kolonna **% no nodotā balss svara** atstāj rindu **Nav balsojis** tukšu un neiekļauj to diagrammā.
 

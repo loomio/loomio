@@ -6,7 +6,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -24,7 +24,7 @@ generated:
   votes-cannot-be-changed: 15e9cde930838df7
   why-anonymous-votes-do-not-have-reasons: 94777a15eda9760a
   results-and-exports: dc7ffd72e2992d23
-  participation-verification: 1491816af939b880
+  participation-verification: 37a3f8e62c907a4f
   reminders: 3e87d6a3ca2d871f
   what-coordinators-and-administrators-can-see: a6777712b51b69f4
   limits-of-anonymous-voting: ceef72cc67c32870
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 45d344b741697a5e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+  'on': '2026-12-22'
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -130,7 +130,7 @@ Vælg **Se stemmer** for at se listen. Den viser altid, hvem der havde stemmeret
 
 ![Deltagelseslisten Se stemmer i en lukket anonym afstemning, der viser stemmeberettigede vælgere uden at afsløre deres valg](anonymous_view_votes.png)
 
-Gruppens medlemmer og afstemningens vælgere kan også se, hvornår hver person blev medlem af gruppen, og hvem der inviterede dem. Gruppeadmins kan desuden se e-mailadresser for at kunne skelne mellem personer med samme navn.
+Gruppens medlemmer og afstemningens vælgere kan også se, hvornår hver person blev medlem af gruppen, og hvem der inviterede dem. Gruppeadmins kan desuden se e-mailadresser for at kunne skelne mellem personer med samme navn. I vægtede anonyme afstemninger ser admins hver vælgers vægt, og hver vælger ser sin egen vægt.
 
 Da alle, der kan se resultatet, kan se, hvem der stemte, kan et ensidigt resultat afsløre, hvordan folk stemte. Hvis alle stemmer for eksempel er Enig, var alle, der stemte, enige.
 

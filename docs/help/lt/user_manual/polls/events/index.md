@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 9b379c50d421d48d
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 8668a9d2eb93e5b2
+  introduction: eade71589b82bb2a
   schedule: 8e0b411ee79e6830
   attendance: 4c67a7fad979b4b9
   changes: 7564707bc779d48a
 title: Dalyvavimas renginyje
 title_source: f9d5e50989eec0cc
 title_generated: 15d3d61ee20b55ad
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Renginiai
 
-Naudok tipą **Renginys** renginiui suplanuoti ir patvirtinti, kas ateis. Renginiai turi visavertę kalendoriaus integraciją: pakviestieji gauna standartinius kalendoriaus kvietimus (`.ics`) ir gali juos priimti, pažymėti kaip preliminarius arba atmesti tiesiogiai savo kalendoriaus programoje – arba atsakyti „Loomio“ pasirinkdami **Dalyvausiu**, **Galbūt** arba **Nedalyvauja**.
+Naudok **Dalyvavimas renginyje** renginiui suplanuoti ir patvirtinti, kas ateis. Renginiai turi visavertę kalendoriaus integraciją: pakviestieji gauna standartinius kalendoriaus kvietimus (`.ics`) ir gali juos priimti, pažymėti kaip preliminarius arba atmesti tiesiogiai savo kalendoriaus programoje – arba atsakyti „Loomio“ pasirinkdami **Dalyvausiu**, **Galbūt** arba **Nedalyvauja**.
 
 Kai pradedi apklausą, pasirink **Dalyvavimas renginyje**, pasirink **Sukurti renginį** [grupės arba suvestinės kalendoriuje](/en/user_manual/groups/calendar) arba pasirink **Sukurti renginį** [laiko apklausos išvadoje](/en/user_manual/polls/meeting_polls#share-an-outcome). Laiko apklausa padeda rasti tinkamiausią laiką, o Renginys prašo žmonių patvirtinti dalyvavimą pasirinktu laiku.
 

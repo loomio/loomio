@@ -11,7 +11,7 @@ class AnonymousBallotService
         raise CanCan::AccessDenied.new(message, :vote_in, poll)
       end
 
-      voter = poll.anonymous_poll_voters.find_by!(voter_id: actor.id)
+      voter = poll.anonymous_poll_voters.active.find_by!(voter_id: actor.id)
       voter.lock!
       raise CanCan::AccessDenied if voter.ballot_submitted?
 

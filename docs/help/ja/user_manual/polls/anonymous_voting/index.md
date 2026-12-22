@@ -1,10 +1,10 @@
 ---
 title: 匿名投票
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
@@ -12,7 +12,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -30,7 +30,7 @@ generated:
   votes-cannot-be-changed: 231a780179405c4d
   why-anonymous-votes-do-not-have-reasons: d624c1128f7b83f9
   results-and-exports: 4e175ea177cbce83
-  participation-verification: f8dd73bfadc113dd
+  participation-verification: ef23ff6943b48921
   reminders: ea39ed16fd1324d2
   what-coordinators-and-administrators-can-see: 9d0279678c8ac9de
   limits-of-anonymous-voting: 6f0e8efd18369c72
@@ -130,7 +130,7 @@ Loomioは、投票のID、送信順序、送信時刻を公開しません。ア
 
 ![締め切り済みの匿名アンケートで、選択内容を明かさずに投票資格がある人を表示する「投票を見る」の参加一覧](anonymous_view_votes.png)
 
-グループのメンバーとアンケートの投票者は、各人がグループに参加した時期と、誰が招待したかも確認できます。グループ管理者は、同姓同名の人を区別できるように、メールアドレスも確認できます。
+グループのメンバーとアンケートの投票者は、各人がグループに参加した時期と、誰が招待したかも確認できます。グループ管理者は、同姓同名の人を区別できるように、メールアドレスも確認できます。重み付き匿名アンケートでは、管理者はすべての投票者の重みを確認でき、各投票者は自分の重みを確認できます。
 
 結果を閲覧できる人は誰でも、誰が投票したかを確認できるため、結果が一方に偏っていると、各人の投票内容が分かる場合があります。たとえば、すべての票が「賛成」であれば、投票した全員が賛成したことになります。
 

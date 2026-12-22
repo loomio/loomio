@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: b5c2910b1a1f64dc
-  example-scenario: 511564d2d762de01
+  example-scenario: 9db4a407401b76cd
 title: Kvórum
 title_source: 18ed8b6c5ab90343
 title_generated: 956f750153bd9930
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,7 +37,7 @@ Pokud se anketa uzavře bez dosažení kvóra, Loomio zobrazí, že kvórum neby
 
 Jachtařský klub All Hands hlasuje o 2 800 $ z klubové rezervy na regaty pro regionální pobřežní mistrovství.
 
-Mateo vybere **Zahájit hlasování**, zvolí šablonu návrhu, vyplní název, podrobnosti a možnosti, v sekci **Kvórum** zadá **60** s možností **Alespoň**, v sekci **Spravovat hlasující** pozve pět členů výboru odpovědných za financování regat a v sekci **Otevření a uzavření** nastaví dobu hlasování.
+Mateo vybere **Zahájit hlasování**, zvolí šablonu návrhu, vyplní název, podrobnosti a možnosti, v sekci **Kvórum** zadá **60** s možností **Alespoň**, v sekci **Hlasující** vybere pět členů výboru odpovědných za financování regat a v sekci **Otevření a uzavření** nastaví dobu hlasování.
 
 Mateo a Ryan souhlasí. Graf se aktualizuje, ale dva z pěti oprávněných hlasujících představují účast pouze 40 procent, takže kvóra zatím nebylo dosaženo.
 

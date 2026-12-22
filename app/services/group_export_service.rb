@@ -167,7 +167,7 @@ class GroupExportService
       notifications: %w[subject]
     },
     users: {
-      anonymous_poll_voters: %w[voter_id inviter_id],
+      anonymous_poll_voters: %w[voter_id inviter_id revoker_id],
       topic_items: %w[itemable user_id],
       discussions: %w[author_id discarded_by],
       discussion_templates: %w[author_id discarded_by hider_id],

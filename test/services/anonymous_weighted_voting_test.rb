@@ -13,11 +13,19 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
       username: "zeroweight#{SecureRandom.hex(4)}",
       email_verified: true
     )
+    @revoked_voter = User.create!(
+      name: "Revoked Heavy Voter",
+      email: "revoked-heavy-#{SecureRandom.hex(4)}@example.com",
+      username: "revokedheavy#{SecureRandom.hex(4)}",
+      email_verified: true
+    )
     @group.add_member!(@voter_c)
+    @group.add_member!(@revoked_voter)
     @group.membership_for(@admin).update!(weight: BigDecimal("10.000"))
     @group.membership_for(@voter_a).update!(weight: BigDecimal("2.375"))
     @group.membership_for(@voter_b).update!(weight: BigDecimal("0.625"))
     @group.membership_for(@voter_c).update!(weight: BigDecimal("0"))
+    @group.membership_for(@revoked_voter).update!(weight: BigDecimal("50.000"))
   end
 
   test "weighted anonymous proposals accumulate tallies without persisting individual ballots" do
@@ -64,6 +72,8 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
     assert_equal 0.625, disagree_row[:score]
     assert_nil disagree_row[:vote_count]
     assert_nil disagree_row[:unweighted_score]
+    assert_not poll.voters_unmasked.exists?(@revoked_voter.id)
+    assert_equal BigDecimal("10.000") + BigDecimal("2.375") + BigDecimal("0.625") + (@group.members.where.not(id: [@admin.id, @voter_a.id, @voter_b.id, @voter_c.id, @revoked_voter.id]).count * BigDecimal("1")), poll.vote_weight_eligible
   end
 
   test "score, dot_vote, ranked_choice, and poll types support anonymous weighted voting" do
@@ -87,10 +97,12 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
     beta_row = score_poll.results.find { |row| row[:id] == beta.id }
     assert_equal 10.75, alpha_row[:score]
     assert_equal 3.58, alpha_row[:average]
+    assert_nil alpha_row[:voter_percent]
     assert_equal 3.125, beta_row[:score]
     assert_equal 1.04, beta_row[:average]
+    assert_nil beta_row[:voter_percent]
 
-    # Dot vote poll
+    # Dot vote poll: omits average and voter_percent to avoid per-option weight pairing
     dot_poll = create_anonymous_weighted_poll(
       poll_type: "dot_vote",
       poll_option_names: %w[North South],
@@ -101,11 +113,19 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
     cast_ballot(dot_poll, @voter_b, [ { poll_option_id: north.id, score: 5 } ])
     PollService.close(poll: dot_poll, actor: @admin)
     assert_empty dot_poll.anonymous_ballots
-    assert_equal %w[chart name score score_percent average], dot_poll.result_columns
-    assert_equal 10.25, dot_poll.results.find { |row| row[:id] == north.id }[:score]
-    assert_equal 4.75, dot_poll.results.find { |row| row[:id] == south.id }[:score]
+    assert_equal %w[chart name score score_percent], dot_poll.result_columns
+    north_row = dot_poll.results.find { |row| row[:id] == north.id }
+    south_row = dot_poll.results.find { |row| row[:id] == south.id }
+    assert_equal 10.25, north_row[:score]
+    assert_equal BigDecimal("0"), north.reload.vote_weight
+    assert_nil north_row[:average]
+    assert_nil north_row[:voter_percent]
+    assert_equal 4.75, south_row[:score]
+    assert_equal BigDecimal("0"), south.reload.vote_weight
+    assert_nil south_row[:average]
+    assert_nil south_row[:voter_percent]
 
-    # Ranked choice poll
+    # Ranked choice poll: omits average and voter_percent to avoid per-option weight pairing
     ranked_poll = create_anonymous_weighted_poll(
       poll_type: "ranked_choice",
       poll_option_names: %w[Red Green Blue],
@@ -116,9 +136,17 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
     cast_ballot(ranked_poll, @voter_b, [ { poll_option_id: green.id, score: 2 }, { poll_option_id: red.id, score: 1 } ])
     PollService.close(poll: ranked_poll, actor: @admin)
     assert_empty ranked_poll.anonymous_ballots
-    assert_equal %w[chart name rank score score_percent average], ranked_poll.result_columns
-    assert_equal 5.375, ranked_poll.results.find { |row| row[:id] == red.id }[:score]
-    assert_equal 3.625, ranked_poll.results.find { |row| row[:id] == green.id }[:score]
+    assert_equal %w[chart name rank score score_percent], ranked_poll.result_columns
+    red_row = ranked_poll.results.find { |row| row[:id] == red.id }
+    green_row = ranked_poll.results.find { |row| row[:id] == green.id }
+    assert_equal 5.375, red_row[:score]
+    assert_equal BigDecimal("0"), red.reload.vote_weight
+    assert_nil red_row[:average]
+    assert_nil red_row[:voter_percent]
+    assert_equal 3.625, green_row[:score]
+    assert_equal BigDecimal("0"), green.reload.vote_weight
+    assert_nil green_row[:average]
+    assert_nil green_row[:voter_percent]
 
     # Choose poll with none_of_the_above
     choose_poll = create_anonymous_weighted_poll(
@@ -288,6 +316,9 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
     export_group.membership_for(@admin).update!(weight: BigDecimal("4.5"))
     export_group.membership_for(@voter_a).update!(weight: BigDecimal("1.5"))
 
+    export_group.add_member!(@revoked_voter)
+    export_group.membership_for(@revoked_voter).update!(weight: BigDecimal("50.000"))
+
     open_poll = create_anonymous_weighted_poll(group_id: export_group.id, title: "Open weighted", poll_type: "proposal", poll_option_names: %w[agree disagree])
     cast_ballot(open_poll, @voter_a, [ { poll_option_id: open_poll.poll_options.first.id, score: 1 } ])
 
@@ -311,19 +342,21 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
     assert_equal 0, AnonymousOptionTally.where(poll_id: [ open_poll.id, closed_poll.id ]).count
     export_group.destroy!
 
-    # Re-importing restores the closed anonymous weighted poll and exact results.
+    # Re-importing restores the closed anonymous weighted poll and exact results, keeping revoked voters excluded.
     GroupExportService.import(filename)
     imported = Poll.where.not(id: closed_poll.id).find_by!(title: "Closed weighted")
     assert imported.anonymous_weighted?
     assert_equal BigDecimal("4.5"), imported.poll_options.find_by!(name: "Yes").total_score
     assert_equal BigDecimal("1.5"), imported.vote_weight_none_of_the_above
     assert_equal BigDecimal("6.0"), imported.vote_weight_eligible
+    assert_equal 1, imported.anonymous_poll_voters.revoked.count
+    assert_equal @admin.id, imported.anonymous_poll_voters.revoked.first.revoker_id
   end
 
   private
 
   def create_anonymous_weighted_poll(group_id: @group.id, title: "Anonymous weighted poll", poll_type:, poll_option_names:, **extra)
-    PollService.create(
+    poll = PollService.create(
       params: {
         title: title,
         poll_type: poll_type,
@@ -331,13 +364,18 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
         anonymous: true,
         weighted_voting: true,
         poll_option_names: poll_option_names,
-        opening_at: Time.current,
         closing_at: 3.days.from_now,
         notify_on_open: false,
         **extra
       },
       actor: @admin
     )
+    if (revoked = poll.anonymous_poll_voters.active.find_by(voter_id: @revoked_voter.id))
+      revoked.update!(revoked_at: Time.current, revoker_id: @admin.id)
+      poll.update_counts!
+    end
+    PollService.open(poll: poll, actor: @admin, params: { notify_recipients: false })
+    poll.reload
   end
 
   def cast_ballot(poll, actor, choices, none_of_the_above: false)

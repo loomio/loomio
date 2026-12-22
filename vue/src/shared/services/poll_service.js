@@ -164,7 +164,7 @@ export default new class PollService {
 
       edit_poll: {
         name: 'action_dock.edit_poll_type',
-        ...(poll.isDraft?.() ? { dock: 2 } : { menu: true }),
+        ...(poll.isDraft() ? { dock: 2 } : { menu: true }),
         nameArgs() { return {pollType: poll.translatedPollType()}; },
         icon: 'mdi-pencil',
         canPerform() { return PollAbility.canUpdate(poll); },

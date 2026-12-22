@@ -1,16 +1,16 @@
 ---
 title: Quorum
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: 9762c8bef689ad74
-  example-scenario: 44be98dc8a17d535
+  example-scenario: a7f0c6276dea6725
 title_source: 18ed8b6c5ab90343
 title_generated: 18ed8b6c5ab90343
 ---
@@ -37,7 +37,7 @@ Se un sondaggio si chiude senza raggiungere il quorum, Loomio mostra che il quor
 
 All Hands Sailing Club sta votando su 2.800 $ provenienti dalla Club Regatta Reserve per i Regional Coastal Championships.
 
-Mateo seleziona **Inizia una votazione**, sceglie un modello di proposta, compila il titolo, i dettagli e le opzioni, inserisce **60** con **Almeno** sotto **Quorum**, invita i cinque membri del comitato responsabili dei finanziamenti per le regate in **Gestisci gli elettori** e imposta gli orari di votazione in **Apertura e chiusura**.
+Mateo seleziona **Inizia una votazione**, sceglie un modello di proposta, compila il titolo, i dettagli e le opzioni, inserisce **60** con **Almeno** sotto **Quorum**, sceglie i cinque membri del comitato responsabili dei finanziamenti per le regate in **Elettori** e imposta gli orari di votazione in **Apertura e chiusura**.
 
 Mateo e Ryan votano Accordo. Il grafico si aggiorna, ma due elettori aventi diritto su cinque rappresentano solo il 40 percento di partecipazione, quindi il quorum non è ancora raggiunto.
 

@@ -7,11 +7,12 @@ class Api::V1::PollsController < Api::V1::RestfulController
     @poll = load_and_authorize(:poll)
     @show_voter_details = voter_details_visible?
     @show_voter_email = @show_voter_details && @poll.group.admins.exists?(current_user.id)
+    @show_voter_weights = @poll.weighted_voting? && current_user.is_logged_in? && @poll.admins.exists?(current_user.id)
     return render_identified_votes unless @poll.anonymous?
 
     current_user.ability.authorize!(:view_anonymous_voters, @poll)
 
-    voters_eligible = @poll.anonymous_poll_voters
+    voters_eligible = @poll.anonymous_poll_voters.active
     if params[:name].present?
       voters_eligible = voters_eligible.joins(:voter).merge(voters_matching_name)
     end
@@ -46,7 +47,9 @@ class Api::V1::PollsController < Api::V1::RestfulController
           row[:voter_email] = voter.email if @show_voter_email
         end
         row[:vote_cast] = eligible_voter.ballot_submitted if participation_status_visible
-        row[:weight] = VoteWeight.format(eligible_voter.weight) if @poll.weighted_voting?
+        if @poll.weighted_voting? && (@show_voter_weights || eligible_voter.voter_id == current_user&.id)
+          row[:weight] = VoteWeight.format(eligible_voter.weight)
+        end
         row
       end
     }, root: false

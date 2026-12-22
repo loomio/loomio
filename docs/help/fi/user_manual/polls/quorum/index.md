@@ -1,16 +1,16 @@
 ---
 title: Päätösvaltaisuus
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: c3ceca52c136a773
-  example-scenario: 426236b91d52dca6
+  example-scenario: 7dfc867cf80e3a35
 title_source: 18ed8b6c5ab90343
 title_generated: 231a357976471e5a
 ---
@@ -37,7 +37,7 @@ Jos kysely sulkeutuu ilman, että päätösvaltaisuus saavutetaan, Loomio näytt
 
 All Hands Sailing Club äänestää 2 800 dollarin käyttämisestä seuran regattarahastosta alueellisiin rannikkomestaruuskilpailuihin.
 
-Mateo valitsee **Aloita äänestys**, valitsee ehdotusmallin, täyttää otsikon, tiedot ja vaihtoehdot, syöttää **Päätösvaltaisuus**-kohtaan arvon **60** vaihtoehdolla **Vähintään**, kutsuu **Hallitse äänestäjiä** -kohdassa viisi regattarahoituksesta vastaavaa toimikunnan jäsentä ja asettaa äänestysajat **Avaa ja sulje** -kohdassa.
+Mateo valitsee **Aloita äänestys**, valitsee ehdotusmallin, täyttää otsikon, tiedot ja vaihtoehdot, syöttää **Päätösvaltaisuus**-kohtaan arvon **60** vaihtoehdolla **Vähintään**, valitsee **Äänestäjät**-kohdassa viisi regattarahoituksesta vastaavaa toimikunnan jäsentä ja asettaa äänestysajat **Avaa ja sulje** -kohdassa.
 
 Mateo ja Ryan valitsevat Samaa mieltä. Kaavio päivittyy, mutta kaksi viidestä äänioikeutetusta äänestäjästä tarkoittaa vain 40 prosentin osallistumista, joten päätösvaltaisuutta ei ole vielä saavutettu.
 

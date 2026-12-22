@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
-  results: 4a9b3c6cd193b136
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 8b0f2989845abb6b
   set-members-vote-weights: 605c55bfa1ba9943
-  use-weighted-voting-in-a-poll: fed3edafc450c955
-  results: 3161d60accf567e6
+  use-weighted-voting-in-a-poll: 5d8df7c22a85d4ff
+  results: 9ba951fccde8caf9
 title: Vektet avstemning
 title_source: 0b971991dfcacbab
 title_generated: 9d39924dd4e7ea21
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Et medlems stemmevekt kopieres til hver avstemning når medlemmet legges til. Se
 
 ## Bruk vektet avstemning i en avstemning
 
-Velg **Bruk vektet avstemning** i avstemningsskjemaet. Du kan slå vektet avstemning på eller av etter at stemmegivningen har åpnet. Hvis du slår den av, tilbakestilles alle stemmevektene i avstemningen til `1`, og eventuelle egendefinerte vekter for avstemningen går tapt.
+Velg **Bruk vektet avstemning** i avstemningsskjemaet. I avstemninger med navn kan du slå vektet avstemning på eller av etter at stemmegivningen har åpnet (i anonyme avstemninger låses innstillingen når stemmegivningen åpner). Hvis du slår den av, tilbakestilles alle stemmevektene i avstemningen til `1`, og eventuelle egendefinerte vekter for avstemningen går tapt.
 
 Hvis gruppen din bruker vektet avstemning i en fast prosess, aktiver **Bruk vektet avstemning** i en [avstemningsmal](/en/user_manual/polls/poll_templates). Avstemninger som startes fra denne malen, vil bruke vektet avstemning som standard.
 
@@ -73,9 +73,9 @@ For avstemninger med navn viser resultatet uvektede og vektede totaler side om s
 - Avstemninger av typen Forslag og Flervalg viser **Stemmer** og **Vektede stemmer**.
 - Avstemninger av typen Prikkavstemning, Vurderingsavstemning og Rangering viser **Poeng** og **Vektede poeng**.
 
-For anonyme vektede avstemninger viser resultatet bare de vektede totalene og prosentandelene, slik at antall velgere per alternativ ikke kan kombineres med vektede totaler for å identifisere enkeltvelgere.
+For anonyme vektede avstemninger viser resultatet bare de vektede totalene og prosentandelene, slik at antall velgere per alternativ ikke kan kombineres med vektede totaler for å identifisere enkeltvelgere. Prikkavstemning og Rangering utelater også gjennomsnitt per alternativ; vurderingsavstemninger beholder vektede gjennomsnitt.
 
-Diagrammet viser det vektede resultatet. Velg en kolonneoverskrift for å vise den kolonnen i diagrammet i stedet. Alle som kan se stemmene, kan se vekten til hver velger.
+Diagrammet viser det vektede resultatet. Velg en kolonneoverskrift for å vise den kolonnen i diagrammet i stedet. I avstemninger med navn kan alle som kan se stemmene, se vekten til hver velger. I anonyme avstemninger kan administratorer se vekten til hver velger, og hver velger kan se sin egen vekt.
 
 For avstemninger av typen Forslag og Flervalg viser **Ikke stemt** antallet gjenværende velgere under **Stemmer** og den gjenværende vekten under **Vektede stemmer**. Disse kolonnene og **% av stemmeberettiget stemmevekt** inkluderer personer som ikke har stemt, i diagrammet. **% av avgitt stemmevekt** lar **Ikke stemt** stå tomt og utelater det fra diagrammet.
 

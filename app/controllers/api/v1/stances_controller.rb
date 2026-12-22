@@ -111,7 +111,7 @@ class Api::V1::StancesController < Api::V1::RestfulController
     self.collection_count = voters.count
     # Sort by the original voter record so later vote revisions do not move a voter to the top.
     added_order = if poll.anonymous?
-      "(SELECT anonymous_poll_voters.id FROM anonymous_poll_voters WHERE anonymous_poll_voters.poll_id = #{poll.id} AND anonymous_poll_voters.voter_id = users.id) DESC"
+      "(SELECT anonymous_poll_voters.id FROM anonymous_poll_voters WHERE anonymous_poll_voters.poll_id = #{poll.id} AND anonymous_poll_voters.voter_id = users.id AND anonymous_poll_voters.revoked_at IS NULL) DESC"
     else
       "(SELECT MIN(stances.id) FROM stances WHERE stances.poll_id = #{poll.id} AND stances.participant_id = users.id) DESC"
     end
@@ -132,14 +132,17 @@ class Api::V1::StancesController < Api::V1::RestfulController
   def revoke
     poll = Poll.find(params[:poll_id])
     if poll.anonymous?
+      voter = nil
       poll.with_topic_lock do
         poll.reload
         poll.lock!
         current_user.ability.authorize! :remove_anonymous_voter, poll
-        poll.anonymous_poll_voters.where(voter_id: params[:participant_id]).delete_all
-        poll.update!(specified_voters_only: true) unless poll.specified_voters_only?
+        voter = poll.anonymous_poll_voters.active.find_by!(voter_id: params[:participant_id])
+        voter.update!(revoked_at: Time.current, revoker_id: current_user.id)
         poll.update_counts!
       end
+      MessageChannelService.publish_models([ poll ], user_id: voter.voter_id)
+      PollService.publish_topic_if_active(poll)
       render json: { removed: true }
       return
     end
@@ -167,7 +170,8 @@ class Api::V1::StancesController < Api::V1::RestfulController
     self.add_meta :topic_admin_ids, @poll.topic.topic_readers.admins.pluck(:user_id) & user_ids
     if @poll.weighted_voting? && @poll.closed_at.nil?
       if @poll.anonymous?
-        voter_rows = @poll.anonymous_poll_voters.where(voter_id: user_ids).pluck(:voter_id, :weight)
+        visible_user_ids = @poll.admins.exists?(current_user.id) ? user_ids : (user_ids & [ current_user.id ])
+        voter_rows = @poll.anonymous_poll_voters.active.where(voter_id: visible_user_ids).pluck(:voter_id, :weight)
         self.add_meta :weights_by_user_id, voter_rows.to_h { |user_id, weight| [user_id, VoteWeight.format(weight)] }
       else
         stance_rows = @poll.stances.latest.where(participant_id: user_ids).pluck(:participant_id, :id, :weight)

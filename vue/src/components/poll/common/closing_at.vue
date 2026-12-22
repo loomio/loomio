@@ -25,9 +25,7 @@ export default {
     },
 
     isDraft() {
-      if (typeof this.poll.isDraft === 'function') { return this.poll.isDraft(); }
-      const opened = typeof this.poll.isOpened === 'function' ? this.poll.isOpened() : Boolean(this.poll.openedAt);
-      return !opened && !this.isScheduled && !this.poll.closedAt;
+      return this.poll.isDraft();
     },
 
     time() {

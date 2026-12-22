@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
-  results: 4a9b3c6cd193b136
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 12bc0992e435812e
   set-members-vote-weights: 8107a1ded72998ce
-  use-weighted-voting-in-a-poll: eff1aa4742e3a5ac
-  results: 788fc502f8d19fa1
+  use-weighted-voting-in-a-poll: 79ee92652412f425
+  results: 67be1b997c112925
 title: 가중 투표
 title_source: 0b971991dfcacbab
 title_generated: 2f10f1e6de83dcd5
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ translated:
 
 ## 투표에서 가중 투표 사용
 
-투표 양식에서 **가중 투표 사용**을 선택하세요. 투표가 시작된 후에도 가중 투표를 켜거나 끌 수 있습니다. 가중 투표를 끄면 해당 투표의 모든 투표 가중치가 `1`로 초기화되며, 해당 투표에 별도로 설정한 가중치는 사라집니다.
+투표 양식에서 **가중 투표 사용**을 선택하세요. 기명 투표에서는 투표가 시작된 후에도 가중 투표를 켜거나 끌 수 있습니다(익명 투표에서는 투표가 시작되면 고정됩니다). 가중 투표를 끄면 해당 투표의 모든 투표 가중치가 `1`로 초기화되며, 해당 투표에 별도로 설정한 가중치는 사라집니다.
 
 그룹에서 정기적으로 진행하는 절차에 가중 투표를 사용한다면 [투표 템플릿](/en/user_manual/polls/poll_templates)에서 **가중 투표 사용**을 켜세요. 해당 템플릿으로 시작한 투표에는 기본적으로 가중 투표가 적용됩니다.
 
@@ -73,9 +73,9 @@ translated:
 - 제안 및 객관식 투표에는 **표 수**와 **가중 표**가 표시됩니다.
 - 점 배분 투표, 평점 투표 및 선호 순위 투표에는 **점수**와 **가중 점수**가 표시됩니다.
 
-익명 가중 투표에서는 선택지별 투표자 수와 가중 합계를 조합해 개별 투표자를 식별할 수 없도록 결과에 가중 합계와 비율만 표시됩니다.
+익명 가중 투표에서는 선택지별 투표자 수와 가중 합계를 조합해 개별 투표자를 식별할 수 없도록 결과에 가중 합계와 비율만 표시됩니다. 점 배분 투표와 선호 순위 투표에서는 선택지별 평균도 생략되며, 평점 투표에서는 가중 평균이 유지됩니다.
 
-차트에는 가중치를 적용한 결과가 표시됩니다. 다른 열의 내용을 차트로 보려면 해당 열의 제목을 선택하세요. 표를 볼 수 있는 사람은 각 투표자의 가중치도 볼 수 있습니다.
+차트에는 가중치를 적용한 결과가 표시됩니다. 다른 열의 내용을 차트로 보려면 해당 열의 제목을 선택하세요. 기명 투표에서는 표를 볼 수 있는 사람은 각 투표자의 가중치도 볼 수 있습니다. 익명 투표에서는 관리자가 모든 투표자의 가중치를 볼 수 있으며, 각 투표자는 자신의 가중치를 볼 수 있습니다.
 
 제안 및 객관식 투표에서 **미투표** 항목은 **표 수** 열에 아직 투표하지 않은 투표자 수를, **가중 표** 열에 아직 행사되지 않은 투표 가중치를 표시합니다. 이 두 열과 **투표 가능한 총 투표 가중치 대비 비율(%)**을 선택하면 아직 투표하지 않은 사람도 차트에 포함됩니다. **행사된 투표 가중치 대비 비율(%)**을 선택하면 **미투표** 항목이 빈칸으로 표시되며 차트에서도 제외됩니다.
 

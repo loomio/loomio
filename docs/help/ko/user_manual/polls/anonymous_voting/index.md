@@ -6,7 +6,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -24,7 +24,7 @@ generated:
   votes-cannot-be-changed: 4e735f220657e877
   why-anonymous-votes-do-not-have-reasons: 4ab5dbde015fef23
   results-and-exports: ffc2a5ac69b67fe0
-  participation-verification: 9014b34c7ba6f8ea
+  participation-verification: f676f3320c19e141
   reminders: eb4b0576d62ead45
   what-coordinators-and-administrators-can-see: 3ea357f846329b0b
   limits-of-anonymous-voting: 7006765e8d56e155
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 3e2363e2c990f607
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+  'on': '2026-12-22'
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -130,7 +130,7 @@ Loomio는 표의 ID, 제출 순서, 제출 시각을 공개하지 않습니다. 
 
 ![선택 내용을 공개하지 않고 투표 자격이 있는 사람을 보여 주는 마감된 익명 투표의 표 보기 참여자 목록](anonymous_view_votes.png)
 
-그룹 멤버와 해당 투표의 투표자는 각 사람이 그룹에 가입한 시점과 초대한 사람도 확인할 수 있습니다. 그룹 관리자는 이름이 같은 사람을 구별할 수 있도록 이메일 주소도 확인할 수 있습니다.
+그룹 멤버와 해당 투표의 투표자는 각 사람이 그룹에 가입한 시점과 초대한 사람도 확인할 수 있습니다. 그룹 관리자는 이름이 같은 사람을 구별할 수 있도록 이메일 주소도 확인할 수 있습니다. 가중 익명 투표에서는 관리자가 모든 투표자의 가중치를 확인할 수 있으며, 각 투표자는 자신의 가중치를 확인할 수 있습니다.
 
 결과를 볼 수 있는 모든 사람이 누가 투표했는지도 확인할 수 있으므로, 결과가 한쪽으로만 나오면 각 사람이 어떻게 투표했는지 드러날 수 있습니다. 예를 들어 모든 표가 동의라면 투표한 모든 사람이 동의한 것입니다.
 

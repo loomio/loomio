@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: 40a58f6253b05af8
-  example-scenario: 2d5b030591c63734
+  example-scenario: 0cdd5c34c27c955a
 title: Quòrum
 title_source: 18ed8b6c5ab90343
 title_generated: 1f0cc25250f2fd10
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,7 +37,7 @@ Si una enquesta es tanca sense arribar al quòrum, Loomio mostra que no s'ha ass
 
 All Hands Sailing Club està votant si destina 2.800 $ de la reserva de regates del club als campionats costaners regionals.
 
-Mateo selecciona **Inicia una votació**, tria una plantilla de proposta, completa el títol, els detalls i les opcions, introdueix **60** amb **Almenys** a **Quòrum**, convida els cinc membres del comitè responsables del finançament de les regates a **Gestiona els votants** i defineix els horaris de votació a **Obertura i tancament**.
+Mateo selecciona **Inicia una votació**, tria una plantilla de proposta, completa el títol, els detalls i les opcions, introdueix **60** amb **Almenys** a **Quòrum**, tria els cinc membres del comitè responsables del finançament de les regates a **Votants** i defineix els horaris de votació a **Obertura i tancament**.
 
 Mateo i Ryan voten D'acord. El gràfic s'actualitza, però dos dels cinc votants amb dret a vot representen només un 40 per cent de participació, de manera que encara no s'ha assolit el quòrum.
 

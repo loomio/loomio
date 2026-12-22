@@ -6,7 +6,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -24,7 +24,7 @@ generated:
   votes-cannot-be-changed: 4f134b865b8d7d35
   why-anonymous-votes-do-not-have-reasons: bcc026dec5061a9c
   results-and-exports: '085e0dddc6327117'
-  participation-verification: a9ee0240db69d92b
+  participation-verification: 185967140f04f50a
   reminders: 2206ae88f1e92a44
   what-coordinators-and-administrators-can-see: e6c343aeaec6de49
   limits-of-anonymous-voting: 4165b6292d08507e
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 44bea24035977dda
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+  'on': '2026-12-22'
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -130,7 +130,7 @@ Izvēlies **Skatīt balsis**, lai redzētu sarakstu. Tajā vienmēr ir redzams, 
 
 ![Dalības saraksts Skatīt balsis slēgtā anonīmā aptaujā, kurā redzami balsstiesīgie balsotāji, neatklājot viņu izvēles](anonymous_view_votes.png)
 
-Grupas dalībnieki un aptaujas balsotāji redz arī, kad katrs cilvēks pievienojās grupai un kurš viņu uzaicināja. Grupas administratori redz arī e-pasta adreses, lai atšķirtu cilvēkus ar vienādu vārdu.
+Grupas dalībnieki un aptaujas balsotāji redz arī, kad katrs cilvēks pievienojās grupai un kurš viņu uzaicināja. Grupas administratori redz arī e-pasta adreses, lai atšķirtu cilvēkus ar vienādu vārdu. Svērtās anonīmās aptaujās administratori redz katra balsotāja svaru, un katrs balsotājs redz savu svaru.
 
 Tā kā ikviens, kurš var redzēt rezultātus, var redzēt, kurš balsoja, vienpusējs rezultāts var atklāt, kā cilvēki balsoja. Piemēram, ja katra balss ir Piekrītu, tad visi, kuri balsoja, piekrita.
 

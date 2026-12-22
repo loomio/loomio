@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
-  results: 4a9b3c6cd193b136
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 3e93dcac18860419
   set-members-vote-weights: 222fa7b354fd7f17
-  use-weighted-voting-in-a-poll: 7ed8c85d06427f3a
-  results: bc3d59f2ca1144f4
+  use-weighted-voting-in-a-poll: fe77ddca8628ff4e
+  results: 17b7eb83421be78e
 title: Voto ponderato
 title_source: 0b971991dfcacbab
 title_generated: bf17af91b8f4e433
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Il peso del voto di un membro viene copiato in ogni sondaggio quando il membro v
 
 ## Usa il voto ponderato in un sondaggio
 
-Nel modulo del sondaggio, seleziona **Usa il voto ponderato**. Puoi attivare o disattivare il voto ponderato dopo l'apertura della votazione. Disattivandolo, tutti i pesi di voto nel sondaggio vengono reimpostati a `1` e tutti i pesi personalizzati per quel sondaggio vengono persi.
+Nel modulo del sondaggio, seleziona **Usa il voto ponderato**. Nei sondaggi non anonimi, puoi attivare o disattivare il voto ponderato dopo l'apertura della votazione (nei sondaggi anonimi si blocca all'apertura della votazione). Disattivandolo, tutti i pesi di voto nel sondaggio vengono reimpostati a `1` e tutti i pesi personalizzati per quel sondaggio vengono persi.
 
 Se il tuo gruppo usa il voto ponderato per un processo regolare, attiva **Usa il voto ponderato** in un [modello di sondaggio](/en/user_manual/polls/poll_templates). I sondaggi avviati da quel modello useranno il voto ponderato per impostazione predefinita.
 
@@ -73,9 +73,9 @@ Nei sondaggi non anonimi, i risultati mostrano i totali non ponderati e i totali
 - I sondaggi Proposta e Scelta multipla mostrano **Voti** e **Voti ponderati**.
 - I sondaggi Voto a punti, Sondaggio di valutazione e Classifica delle preferenze mostrano **Punti** e **Punti ponderati**.
 
-Nei sondaggi anonimi con voto ponderato, i risultati mostrano solo i totali ponderati e le percentuali, così il numero di elettori per opzione non può essere combinato con i totali ponderati per identificare i singoli elettori.
+Nei sondaggi anonimi con voto ponderato, i risultati mostrano solo i totali ponderati e le percentuali, così il numero di elettori per opzione non può essere combinato con i totali ponderati per identificare i singoli elettori. I sondaggi Voto a punti e Classifica delle preferenze omettono anche le medie per opzione; i sondaggi di valutazione mantengono le medie ponderate.
 
-Il grafico mostra il risultato ponderato. Seleziona l'intestazione di una colonna per visualizzare nel grafico i dati di quella colonna. Chiunque possa vedere i voti può vedere il peso del voto di ogni elettore.
+Il grafico mostra il risultato ponderato. Seleziona l'intestazione di una colonna per visualizzare nel grafico i dati di quella colonna. Nei sondaggi non anonimi, chiunque possa vedere i voti può vedere il peso del voto di ogni elettore. Nei sondaggi anonimi, gli amministratori possono vedere il peso del voto di ogni elettore e ciascun elettore può vedere il proprio peso del voto.
 
 Nei sondaggi Proposta e Scelta multipla, **Non ha votato** mostra il numero di elettori che non hanno ancora votato nella colonna **Voti** e il loro peso del voto complessivo nella colonna **Voti ponderati**. Queste colonne e **% del peso dei voti aventi diritto** includono nel grafico chi non ha votato. **% del peso dei voti espressi** lascia vuota la voce **Non ha votato** e la esclude dal grafico.
 

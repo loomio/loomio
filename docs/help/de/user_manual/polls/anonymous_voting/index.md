@@ -1,10 +1,10 @@
 ---
 title: Anonyme Abstimmung
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
@@ -12,7 +12,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -30,7 +30,7 @@ generated:
   votes-cannot-be-changed: bdc6a2381af7a784
   why-anonymous-votes-do-not-have-reasons: 88915d03a526c74e
   results-and-exports: 2c22dec680ef838a
-  participation-verification: 770bfd16cf0f61de
+  participation-verification: b24191580c7eade2
   reminders: 229b2f29a527df20
   what-coordinators-and-administrators-can-see: f081886e3d48c939
   limits-of-anonymous-voting: dcffcaf8a2356b73
@@ -130,7 +130,7 @@ Wähle **Stimmen ansehen**, um die Liste zu sehen. Sie zeigt immer, wer stimmber
 
 ![Die Teilnahmeliste unter „Stimmen ansehen“ bei einer beendeten anonymen Abstimmung, die die Stimmberechtigten zeigt, ohne ihre Auswahl offenzulegen](anonymous_view_votes.png)
 
-Mitglieder der Gruppe und die Abstimmenden sehen außerdem, wann die einzelnen Personen der Gruppe beigetreten sind und wer sie eingeladen hat. Gruppenadmins sehen auch die E-Mail-Adressen, um Personen mit demselben Namen unterscheiden zu können.
+Mitglieder der Gruppe und die Abstimmenden sehen außerdem, wann die einzelnen Personen der Gruppe beigetreten sind und wer sie eingeladen hat. Gruppenadmins sehen auch die E-Mail-Adressen, um Personen mit demselben Namen unterscheiden zu können. Bei gewichteten anonymen Abstimmungen sehen Admins das Stimmgewicht aller Abstimmenden, und alle Abstimmenden sehen ihr eigenes Stimmgewicht.
 
 Da alle, die das Ergebnis sehen können, auch sehen können, wer abgestimmt hat, kann ein einseitiges Ergebnis erkennen lassen, wie Personen abgestimmt haben. Wenn beispielsweise jede Stimme auf Zustimmung lautet, haben alle Personen, die abgestimmt haben, zugestimmt.
 

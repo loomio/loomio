@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.2].define(version: 2026_12_19_170000) do
+ActiveRecord::Schema[8.2].define(version: 2026_12_22_120000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -105,10 +105,14 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_170000) do
     t.bigint "poll_id", null: false
     t.bigint "voter_id", null: false
     t.decimal "weight", precision: 12, scale: 3, default: "1.0", null: false
+    t.datetime "revoked_at"
+    t.bigint "revoker_id"
     t.index ["inviter_id"], name: "index_anonymous_poll_voters_on_inviter_id"
     t.index ["poll_id", "voter_id"], name: "index_anonymous_poll_voters_on_poll_id_and_voter_id", unique: true
     t.index ["poll_id"], name: "index_anonymous_poll_voters_on_poll_id"
+    t.index ["revoker_id"], name: "index_anonymous_poll_voters_on_revoker_id"
     t.index ["voter_id"], name: "index_anonymous_poll_voters_on_voter_id"
+    t.check_constraint "ballot_submitted = false OR revoked_at IS NULL", name: "anonymous_poll_voters_submitted_not_revoked"
     t.check_constraint "weight >= 0::numeric", name: "anonymous_poll_voters_weight_nonnegative"
   end
 
@@ -757,7 +761,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_170000) do
     t.boolean "exclude_from_votes_cast", default: false, null: false
     t.index ["poll_id"], name: "index_poll_options_on_poll_id"
     t.check_constraint "NOT (exclude_from_votes_cast AND test_operator IS NOT NULL AND test_against::text = 'score_percent'::text)", name: "poll_options_excluded_not_tested_against_votes_cast"
-    t.check_constraint "test_operator IS NULL OR (test_operator::text = ANY (ARRAY['gte'::character varying, 'gt'::character varying, 'lte'::character varying, 'lt'::character varying]::text[]))", name: "poll_options_test_operator"
+    t.check_constraint "test_operator IS NULL OR (test_operator::text = ANY (ARRAY['gte'::character varying::text, 'gt'::character varying::text, 'lte'::character varying::text, 'lt'::character varying::text]))", name: "poll_options_test_operator"
     t.check_constraint "test_operator::text IS DISTINCT FROM 'gt'::text OR test_percent IS NULL OR test_percent < 100", name: "poll_options_test_gt_below_100"
     t.check_constraint "test_operator::text IS DISTINCT FROM 'lt'::text OR test_percent IS NULL OR test_percent > 0", name: "poll_options_test_lt_above_0"
   end
@@ -1508,6 +1512,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_19_170000) do
   add_foreign_key "anonymous_option_tallies", "polls"
   add_foreign_key "anonymous_poll_voters", "polls"
   add_foreign_key "anonymous_poll_voters", "users", column: "inviter_id"
+  add_foreign_key "anonymous_poll_voters", "users", column: "revoker_id"
   add_foreign_key "anonymous_poll_voters", "users", column: "voter_id"
   add_foreign_key "calendar_invitations", "polls", on_delete: :cascade
   add_foreign_key "calendar_invitations", "users", on_delete: :cascade

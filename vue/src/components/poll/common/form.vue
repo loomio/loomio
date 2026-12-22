@@ -370,20 +370,23 @@ const submitWizard = ({ openMode, openingAt, closingAt, notifyRecipients, notify
   props.poll.specifiedVotersOnly = !(autoIssue || isDirect.value);
 
   if (openMode === 'now') {
-    props.poll.openingAt = new Date();
+    props.poll.openNow = true;
+    props.poll.openingAt = null;
     props.poll.closingAt = closingAt;
     props.poll.notifyRecipients = notifyRecipients;
     props.poll.notifyOnOpen = notifyRecipients;
     props.poll.recipientMessage = message;
   } else if (openMode === 'schedule') {
+    props.poll.openNow = false;
     props.poll.openingAt = openingAt;
     props.poll.closingAt = closingAt;
     props.poll.notifyRecipients = false;
     props.poll.notifyOnOpen = notifyOnOpen;
     props.poll.recipientMessage = null;
   } else {
+    props.poll.openNow = false;
     props.poll.openingAt = null;
-    props.poll.closingAt = null;
+    props.poll.closingAt = closingAt || null;
     props.poll.notifyRecipients = false;
     props.poll.notifyOnOpen = true;
     props.poll.recipientMessage = null;

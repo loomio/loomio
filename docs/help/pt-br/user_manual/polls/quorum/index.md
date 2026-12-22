@@ -1,16 +1,16 @@
 ---
 title: Quórum
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: 76896a36464ef354
-  example-scenario: 5a62424af53fba32
+  example-scenario: 037c5ea2a2c517ba
 title_source: 18ed8b6c5ab90343
 title_generated: 87368b7c44ece4c1
 ---
@@ -37,7 +37,7 @@ Se uma enquete for encerrada sem atingir o quórum, o Loomio mostra que o quóru
 
 O All Hands Sailing Club está votando a alocação de US$ 2.800 da Reserva de Regatas do Clube para o Campeonato Costeiro Regional.
 
-Mateo seleciona **Iniciar uma votação**, escolhe um modelo de proposta, preenche o título, os detalhes e as opções, informa **60** com **Pelo menos** em **Quorum**, convida os cinco membros do comitê responsáveis pelo financiamento das regatas em **Gerenciar eleitores** e define os horários de votação em **Abertura e encerramento**.
+Mateo seleciona **Iniciar uma votação**, escolhe um modelo de proposta, preenche o título, os detalhes e as opções, informa **60** com **Pelo menos** em **Quorum**, escolhe os cinco membros do comitê responsáveis pelo financiamento das regatas em **Eleitores** e define os horários de votação em **Abertura e encerramento**.
 
 Mateo e Ryan concordam. O gráfico é atualizado, mas a participação de dois dos cinco eleitores aptos a votar corresponde a apenas 40 por cento, então o quórum ainda não foi atingido.
 

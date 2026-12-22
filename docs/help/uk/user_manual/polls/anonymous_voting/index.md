@@ -1,10 +1,10 @@
 ---
 title: Анонімне голосування
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
@@ -12,7 +12,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -30,7 +30,7 @@ generated:
   votes-cannot-be-changed: be40495cdc59a0bb
   why-anonymous-votes-do-not-have-reasons: 1d78717705e80df4
   results-and-exports: '08a7662bb86c9fce'
-  participation-verification: 22badd66e4d26ae9
+  participation-verification: 14c499c7ff0093aa
   reminders: fb3251cf755db5fe
   what-coordinators-and-administrators-can-see: 55ae1d389d5e0399
   limits-of-anonymous-voting: 6ad61bc18df77686
@@ -130,7 +130,7 @@ Loomio не публікує ідентифікаторів голосів, по
 
 ![Список участі «Переглянути голоси» в закритому анонімному опитуванні, який показує виборців із правом голосу без розкриття їхнього вибору](anonymous_view_votes.png)
 
-Учасники групи та виборці опитування також бачать, коли кожна людина приєдналася до групи та хто її запросив. Адміністратори групи також бачать адреси електронної пошти, щоб розрізняти людей з однаковими іменами.
+Учасники групи та виборці опитування також бачать, коли кожна людина приєдналася до групи та хто її запросив. Адміністратори групи також бачать адреси електронної пошти, щоб розрізняти людей з однаковими іменами. У зважених анонімних опитуваннях адміністратори бачать вагу кожного виборця, а кожен виборець бачить власну вагу.
 
 Оскільки всі, хто може бачити результати, можуть бачити, хто проголосував, одностайний результат може розкрити, як голосували люди. Наприклад, якщо кожен голос — «Погоджуюся», усі, хто проголосував, погодилися.
 

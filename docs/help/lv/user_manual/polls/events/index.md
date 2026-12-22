@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 9b379c50d421d48d
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: e658ebe2c7687587
+  introduction: 2a29c04a08bc59d4
   schedule: f68296862bdf18f1
   attendance: 8b1857d3c6ce78ad
   changes: 5af783aaaf8f0c33
 title: Dalība pasākumā
 title_source: f9d5e50989eec0cc
 title_generated: 924e5f3eef2541b7
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Pasākumi
 
-Izmanto aptaujas veidu **Pasākums**, lai ieplānotu pasākumu un apstiprinātu, kas ieradīsies. Pasākumiem ir pilnvērtīga kalendāra integrācija: uzaicinātie saņem standarta kalendāra ielūgumus (`.ics`) un var tos pieņemt, atzīmēt kā provizoriskus vai noraidīt tieši savā kalendāra lietotnē — vai arī atbildēt Loomio ar **Piedalos**, **Varbūt** vai **Nepiedalās**.
+Izmanto **Dalība pasākumā**, lai ieplānotu pasākumu un apstiprinātu, kas ieradīsies. Pasākumiem ir pilnvērtīga kalendāra integrācija: uzaicinātie saņem standarta kalendāra ielūgumus (`.ics`) un var tos pieņemt, atzīmēt kā provizoriskus vai noraidīt tieši savā kalendāra lietotnē — vai arī atbildēt Loomio ar **Piedalos**, **Varbūt** vai **Nepiedalās**.
 
 Sākot aptauju, izvēlies **Dalība pasākumā**, izvēlies **Izveidot pasākumu** [grupas vai pārskata kalendārā](/en/user_manual/groups/calendar), vai arī [laika aptaujas secinājumā](/en/user_manual/polls/meeting_polls#share-an-outcome) izvēlies **Izveidot pasākumu**. Laika aptauja palīdz atrast piemērotāko laiku; pasākums lūdz dalībniekiem apstiprināt dalību izvēlētajā laikā.
 

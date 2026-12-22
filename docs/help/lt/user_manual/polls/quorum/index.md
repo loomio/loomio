@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: 06d9709f66101128
-  example-scenario: 0ed2828547d38f37
+  example-scenario: 71c93412da3152b8
 title: Kvorumas
 title_source: 18ed8b6c5ab90343
 title_generated: 5f90df87c117af3b
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,7 +37,7 @@ Jei apklausa uždaroma nepasiekus kvorumo, „Loomio“ parodo, kad kvorumas neb
 
 „All Hands Sailing Club“ balsuoja dėl 2 800 $ skyrimo iš klubo regatos rezervo regioniniam pakrantės čempionatui.
 
-Mateo pasirenka **Pradėti balsavimą**, pasirenka pasiūlymo šabloną, užpildo pavadinimą, išsamią informaciją ir parinktis, skiltyje **Kvorumas** įveda **60** su parinktimi **Bent**, skiltyje **Tvarkyti balsuotojus** pakviečia penkis komiteto narius, atsakingus už regatos finansavimą, ir skiltyje **Atidarymas ir uždarymas** nustato balsavimo laiką.
+Mateo pasirenka **Pradėti balsavimą**, pasirenka pasiūlymo šabloną, užpildo pavadinimą, išsamią informaciją ir parinktis, skiltyje **Kvorumas** įveda **60** su parinktimi **Bent**, skiltyje **Balsuotojai** pasirenka penkis komiteto narius, atsakingus už regatos finansavimą, ir skiltyje **Atidarymas ir uždarymas** nustato balsavimo laiką.
 
 Mateo ir Ryan pritaria. Diagrama atsinaujina, tačiau du iš penkių teisę balsuoti turinčių balsuotojų sudaro tik 40 procentų dalyvavimo, todėl kvorumas dar nepasiektas.
 

@@ -1,16 +1,16 @@
 ---
 title: Határozatképesség
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: dc22b165a38d7a63
-  example-scenario: c3d08765adc22128
+  example-scenario: 4a2b0482cedcc53d
 title_source: 18ed8b6c5ab90343
 title_generated: 6c41db0de288697e
 ---
@@ -37,7 +37,7 @@ Ha egy szavazás a határozatképességi küszöb elérése nélkül zárul le, 
 
 Az All Hands Sailing Club arról szavaz, hogy 2800 dollárt fordítson a klub regattatartalékából a regionális parti bajnokságra.
 
-Mateo kiválasztja a **Szavazás indítása** gombot, választ egy javaslatsablont, megadja a címet, a részleteket és a lehetőségeket, a **Határozatképesség** alatt a **Legalább** lehetőséggel **60**-at ír be, a **Szavazók kezelése** részben meghívja a regatta finanszírozásáért felelős öt bizottsági tagot, majd a **Nyitás és lezárás** részben beállítja a szavazás időpontjait.
+Mateo kiválasztja a **Szavazás indítása** gombot, választ egy javaslatsablont, megadja a címet, a részleteket és a lehetőségeket, a **Határozatképesség** alatt a **Legalább** lehetőséggel **60**-at ír be, a **Szavazók** részben kiválasztja a regatta finanszírozásáért felelős öt bizottsági tagot, majd a **Nyitás és lezárás** részben beállítja a szavazás időpontjait.
 
 Mateo és Ryan az Egyetértek lehetőségre szavaz. A diagram frissül, de az öt jogosult szavazóból kettő csak 40 százalékos részvételt jelent, így a szavazás még nem érte el a határozatképességi küszöböt.
 

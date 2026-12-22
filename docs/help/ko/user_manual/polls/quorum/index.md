@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: d80dfa320fd4b181
-  example-scenario: 5f9d06ed108d49aa
+  example-scenario: 91449fac2f9e2464
 title: 정족수
 title_source: 18ed8b6c5ab90343
 title_generated: 0c00db34647264a6
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,7 +37,7 @@ translated:
 
 All Hands 요트 클럽은 지역 연안 선수권 대회를 위해 클럽 레가타 적립금에서 2,800달러를 지출하는 안건에 대해 투표하고 있습니다.
 
-Mateo는 **투표 시작**을 선택하고 제안 템플릿을 고른 다음 제목, 세부 내용, 선택지를 입력하고, **정족수** 아래에서 **이상**과 함께 **60**을 입력한 뒤, **투표자 관리**에서 레가타 자금을 담당하는 위원회 멤버 다섯 명을 초대하고, **시작 및 마감**에서 투표 시간을 설정합니다.
+Mateo는 **투표 시작**을 선택하고 제안 템플릿을 고른 다음 제목, 세부 내용, 선택지를 입력하고, **정족수** 아래에서 **이상**과 함께 **60**을 입력한 뒤, **투표자**에서 레가타 자금을 담당하는 위원회 멤버 다섯 명을 선택하고, **시작 및 마감**에서 투표 시간을 설정합니다.
 
 Mateo와 Ryan이 동의에 투표합니다. 차트가 업데이트되지만 투표 자격이 있는 다섯 명 중 두 명만 참여하여 참여율이 40퍼센트에 불과하므로 정족수가 아직 충족되지 않았습니다.
 

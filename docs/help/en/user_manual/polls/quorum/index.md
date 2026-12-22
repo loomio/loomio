@@ -20,7 +20,7 @@ If a poll closes without reaching quorum, Loomio shows that the quorum was not m
 
 All Hands Sailing Club is voting on $2,800 from the Club Regatta Reserve for the Regional Coastal Championships.
 
-Mateo selects **Start a vote**, chooses a proposal template, completes the title, details, and options, enters **60** with **At least** under **Quorum**, invites the five committee members responsible for regatta funding in **Manage voters**, and sets the voting times in **Open & close**.
+Mateo selects **Start a vote**, chooses a proposal template, completes the title, details, and options, enters **60** with **At least** under **Quorum**, chooses the five committee members responsible for regatta funding in **Voters**, and sets the voting times in **Open & close**.
 
 Mateo and Ryan agree. The chart updates, but two of five eligible voters is only 40 percent participation, so the quorum is not yet reached.
 

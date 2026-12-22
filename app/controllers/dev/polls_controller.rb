@@ -355,7 +355,7 @@ class Dev::PollsController < Dev::ScenariosController
       voters.first(spec[:votes]).each_with_index do |voter, index|
         choices = vote_table_matrix_choices(poll, index)
         if spec[:anonymous]
-          next if poll.anonymous_poll_voters.find_by!(voter_id: voter.id).ballot_submitted?
+          next if poll.anonymous_poll_voters.active.find_by!(voter_id: voter.id).ballot_submitted?
           ballot = poll.anonymous_ballots.build(anonymous_ballot_choices_attributes: choices)
           AnonymousBallotService.create(anonymous_ballot: ballot, actor: voter)
         else

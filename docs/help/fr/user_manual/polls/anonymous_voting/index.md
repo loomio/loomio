@@ -1,10 +1,10 @@
 ---
 title: Vote anonyme
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
@@ -12,7 +12,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -30,7 +30,7 @@ generated:
   votes-cannot-be-changed: 3130b8e1beb15f8b
   why-anonymous-votes-do-not-have-reasons: 7dd262513b424d8f
   results-and-exports: 63fe5a47479b54b1
-  participation-verification: 1516f15fd35bdcf2
+  participation-verification: d238b03d1f1d5513
   reminders: e367192e17329ac7
   what-coordinators-and-administrators-can-see: 2e96b0617400c5ff
   limits-of-anonymous-voting: c19f5361a3fcd0ec
@@ -130,7 +130,7 @@ Sélectionnez **Voir les votes** pour consulter la liste. Elle indique toujours 
 
 ![La liste de participation Voir les votes sur un sondage anonyme clôturé affichant les électeurs autorisés sans révéler leurs choix](anonymous_view_votes.png)
 
-Les membres du groupe et les électeurs du sondage voient également quand chaque personne a rejoint le groupe et qui l’a invitée. Les administrateurs du groupe voient aussi les adresses e-mail pour distinguer les personnes qui portent le même nom.
+Les membres du groupe et les électeurs du sondage voient également quand chaque personne a rejoint le groupe et qui l’a invitée. Les administrateurs du groupe voient aussi les adresses e-mail pour distinguer les personnes qui portent le même nom. Dans les sondages anonymes pondérés, les administrateurs voient le poids de chaque électeur et chaque électeur voit son propre poids.
 
 Comme toute personne pouvant voir les résultats peut voir qui a voté, un résultat allant dans un seul sens peut révéler comment les personnes ont voté. Par exemple, si tous les votes sont Accord, toutes les personnes qui ont voté ont exprimé leur accord.
 

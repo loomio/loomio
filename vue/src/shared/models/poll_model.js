@@ -41,6 +41,7 @@ export default class PollModel extends BaseModel {
       titlePlaceholder: null,
       closingAt: null,
       openingAt: null,
+      openNow: false,
       openedAt: null,
       customize: false,
       details: '',

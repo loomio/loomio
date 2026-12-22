@@ -794,6 +794,37 @@ class AnonymousBallotServiceTest < ActiveSupport::TestCase
     assert_empty agree_result[:voter_ids]
   end
 
+  test "revoked anonymous voter is excluded from counts and voting until explicitly reinvited" do
+    draft = PollService.create(params: {
+      title: "Draft with revoked voter", poll_type: "proposal", closing_at: 3.days.from_now,
+      group_id: @group.id, anonymous: true, poll_option_names: ["Agree", "Disagree"]
+    }, actor: @admin)
+    total_before = draft.vote_count_eligible
+    revoked_row = draft.anonymous_poll_voters.active.find_by!(voter: @voter)
+    revoked_row.update!(revoked_at: Time.current, revoker_id: @admin.id)
+    draft.update_counts!
+    PollService.open(poll: draft, actor: @admin, params: { notify_recipients: false })
+
+    assert_equal total_before - 1, draft.reload.vote_count_eligible
+    assert_equal total_before - 1, draft.vote_count_uncast
+    assert_not draft.voters_unmasked.exists?(@voter.id)
+    assert_not @voter.can?(:vote_in, draft)
+
+    ballot = draft.anonymous_ballots.build(
+      anonymous_ballot_choices_attributes: [{ poll_option_id: draft.poll_options.first.id, score: 1 }]
+    )
+    assert_raises(CanCan::AccessDenied) do
+      AnonymousBallotService.create(anonymous_ballot: ballot, actor: @voter)
+    end
+
+    # Explicitly reinviting the previously revoked voter while voting is open restores eligibility.
+    PollService.invite(poll: draft, actor: @admin, params: { recipient_user_ids: [@voter.id], notify_recipients: false })
+    assert_equal total_before, draft.reload.vote_count_eligible
+    assert @voter.can?(:vote_in, draft)
+    AnonymousBallotService.create(anonymous_ballot: ballot, actor: @voter)
+    assert draft.anonymous_poll_voters.active.find_by!(voter: @voter).ballot_submitted?
+  end
+
   test "the electorate and ballot have no joinable application-visible value" do
     ballot = build_ballot(@poll.poll_options.first)
     AnonymousBallotService.create(anonymous_ballot: ballot, actor: @voter)

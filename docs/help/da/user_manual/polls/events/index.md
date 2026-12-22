@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 9b379c50d421d48d
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 3c2c5c3f26aeb310
+  introduction: 954da6850acb7150
   schedule: 9e7a5f601a7e119a
   attendance: 3d6a2d9fd5260b5a
   changes: 07effe53558f46eb
 title: Begivenhedstilmelding
 title_source: f9d5e50989eec0cc
 title_generated: 49cec3f833ba66c5
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Begivenheder
 
-Brug en **Begivenhed** til at planlægge en begivenhed og bekræfte, hvem der kommer. Begivenheder har fuld kalenderintegration: inviterede modtager standard kalenderinvitationer (`.ics`) og kan acceptere, markere som foreløbig eller afvise direkte fra deres kalenderapp – eller svare i Loomio med **Deltager**, **Måske** eller **Deltager ikke**.
+Brug **Begivenhedstilmelding** til at planlægge en begivenhed og bekræfte, hvem der kommer. Begivenheder har fuld kalenderintegration: inviterede modtager standard kalenderinvitationer (`.ics`) og kan acceptere, markere som foreløbig eller afvise direkte fra deres kalenderapp – eller svare i Loomio med **Deltager**, **Måske** eller **Deltager ikke**.
 
 Vælg **Begivenhedstilmelding**, når du starter en afstemning, vælg **Opret begivenhed** i [gruppe- eller oversigtskalenderen](/en/user_manual/groups/calendar), eller vælg **Opret en begivenhed** på en [konklusion for en tidsafstemning](/en/user_manual/polls/meeting_polls#share-an-outcome). En tidsafstemning finder det bedste tidspunkt; en begivenhed beder folk om at bekræfte deltagelse på det valgte tidspunkt.
 

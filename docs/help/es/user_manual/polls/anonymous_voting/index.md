@@ -1,10 +1,10 @@
 ---
 title: Votación anónima
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
@@ -12,7 +12,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -30,7 +30,7 @@ generated:
   votes-cannot-be-changed: 9371bf1239c66be0
   why-anonymous-votes-do-not-have-reasons: 93f12eb7e26d5e91
   results-and-exports: 01e29165c1c72867
-  participation-verification: 17b96a2a5c56b3ea
+  participation-verification: 952e26cb717b7176
   reminders: cc171b7029e13573
   what-coordinators-and-administrators-can-see: 71916806c2fe1116
   limits-of-anonymous-voting: 94d7bd0d4c9f4433
@@ -130,7 +130,7 @@ Selecciona **Ver votos** para ver la lista. Siempre muestra quién tenía derech
 
 ![La lista de participación de Ver votos en una encuesta anónima cerrada que muestra a los votantes con derecho a voto sin revelar sus selecciones](anonymous_view_votes.png)
 
-Los miembros del grupo y los votantes de la encuesta también ven cuándo se unió cada persona al grupo y quién la invitó. Los admins del grupo también ven las direcciones de correo electrónico para distinguir a las personas con el mismo nombre.
+Los miembros del grupo y los votantes de la encuesta también ven cuándo se unió cada persona al grupo y quién la invitó. Los admins del grupo también ven las direcciones de correo electrónico para distinguir a las personas con el mismo nombre. En las encuestas anónimas ponderadas, los admins ven el peso de cada votante y cada votante ve su propio peso.
 
 Como todas las personas que pueden ver los resultados pueden ver quién votó, un resultado en el que todos los votos coinciden puede revelar cómo votaron las personas. Por ejemplo, si todos los votos son De acuerdo, todas las personas que votaron estuvieron de acuerdo.
 

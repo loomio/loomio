@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 9b379c50d421d48d
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 2c27dc5b5eb71e4c
+  introduction: 25919c1019dcea96
   schedule: 50585d24a6d6795d
   attendance: b1685970b56eab0f
   changes: ae0f8a2e4a95d81d
 title: Potwierdzenie obecności
 title_source: f9d5e50989eec0cc
 title_generated: 3136b0cfc76a2867
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Wydarzenia
 
-Użyj opcji **Wydarzenie**, aby zaplanować wydarzenie i potwierdzić, kto przyjdzie. Wydarzenia obejmują pełną integrację z kalendarzem: zaproszone osoby otrzymują standardowe zaproszenia kalendarzowe (`.ics`) i mogą je zaakceptować, oznaczyć jako wstępne lub odrzucić bezpośrednio w swojej aplikacji kalendarza – albo odpowiedzieć w Loomio, wybierając **Będę**, **Może** lub **Nieobecni**.
+Użyj opcji **Potwierdzenie obecności**, aby zaplanować wydarzenie i potwierdzić, kto przyjdzie. Wydarzenia obejmują pełną integrację z kalendarzem: zaproszone osoby otrzymują standardowe zaproszenia kalendarzowe (`.ics`) i mogą je zaakceptować, oznaczyć jako wstępne lub odrzucić bezpośrednio w swojej aplikacji kalendarza – albo odpowiedzieć w Loomio, wybierając **Będę**, **Może** lub **Nieobecni**.
 
 Wybierz **Potwierdzenie obecności** podczas rozpoczynania ankiety, wybierz **Utwórz wydarzenie** w [kalendarzu grupy lub panelu](/en/user_manual/groups/calendar) albo wybierz **Utwórz wydarzenie** w [konkluzji wyboru terminu](/en/user_manual/polls/meeting_polls#share-an-outcome). Wybór terminu pozwala znaleźć najlepszą porę, a Wydarzenie służy do potwierdzenia obecności w wybranym terminie.
 

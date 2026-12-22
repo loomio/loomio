@@ -101,15 +101,11 @@ export default
     },
 
     isDraft() {
-      if (typeof this.poll.isDraft === 'function') { return this.poll.isDraft(); }
-      const opened = typeof this.poll.isOpened === 'function' ? this.poll.isOpened() : Boolean(this.poll.openedAt);
-      return !opened && !this.isScheduled && !this.poll.closedAt;
+      return this.poll.isDraft();
     },
 
     isUnopened() {
-      if (typeof this.poll.isUnopened === 'function') { return this.poll.isUnopened(); }
-      const opened = typeof this.poll.isOpened === 'function' ? this.poll.isOpened() : Boolean(this.poll.openedAt);
-      return !opened && !this.poll.closedAt;
+      return this.poll.isUnopened();
     },
 
     canManageVoters() {

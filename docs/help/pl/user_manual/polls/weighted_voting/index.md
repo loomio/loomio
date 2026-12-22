@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
-  results: 4a9b3c6cd193b136
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 9abf3f7f04756c33
   set-members-vote-weights: '001782d09878d8ca'
-  use-weighted-voting-in-a-poll: bef550d5463e82db
-  results: 33407a21f99e6d2a
+  use-weighted-voting-in-a-poll: 0eb5dacb31fa3901
+  results: 0fabd48b3f235aaa
 title: Głosowanie ważone
 title_source: 0b971991dfcacbab
 title_generated: 1437e8c9ffd70664
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Waga głosu członka jest kopiowana do każdej ankiety w momencie dodania go do 
 
 ## Użyj głosowania ważonego w ankiecie
 
-W formularzu ankiety wybierz **Użyj głosowania ważonego**. Możesz włączyć lub wyłączyć głosowanie ważone po rozpoczęciu głosowania. Wyłączenie go resetuje wszystkie wagi głosów w ankiecie do `1`, a wszelkie niestandardowe wagi w tej ankiecie zostają utracone.
+W formularzu ankiety wybierz **Użyj głosowania ważonego**. W ankietach jawnych możesz włączyć lub wyłączyć głosowanie ważone po rozpoczęciu głosowania (w ankietach anonimowych ustawienie to zostaje zablokowane po rozpoczęciu głosowania). Wyłączenie go resetuje wszystkie wagi głosów w ankiecie do `1`, a wszelkie niestandardowe wagi w tej ankiecie zostają utracone.
 
 Jeśli twoja grupa korzysta z głosowania ważonego w regularnym procesie, włącz **Użyj głosowania ważonego** w [szablonie ankiety](/en/user_manual/polls/poll_templates). Ankiety tworzone na podstawie tego szablonu będą domyślnie korzystać z głosowania ważonego.
 
@@ -73,9 +73,9 @@ W ankietach jawnych wyniki pokazują obok siebie zwykłe sumy i sumy ważone:
 - Ankiety typu Propozycja i Wielokrotny wybór pokazują **Głosy** i **Głosy ważone**.
 - Ankiety typu Podział punktów, Ocena i Ranking pokazują **Punkty** i **Punkty ważone**.
 
-W anonimowych ankietach ważonych wyniki pokazują wyłącznie sumy ważone i wartości procentowe, dzięki czemu liczby głosujących dla poszczególnych opcji nie można połączyć z sumami ważonymi w celu zidentyfikowania pojedynczych głosujących.
+W anonimowych ankietach ważonych wyniki pokazują wyłącznie sumy ważone i wartości procentowe, dzięki czemu liczby głosujących dla poszczególnych opcji nie można połączyć z sumami ważonymi w celu zidentyfikowania pojedynczych głosujących. Ankiety typu Podział punktów i Ranking pomijają również średnie dla poszczególnych opcji; ankiety typu Ocena zachowują średnie ważone.
 
-Wykres przedstawia wynik ważony. Wybierz nagłówek kolumny, aby zamiast niego przedstawić na wykresie dane z tej kolumny. Każdy, kto widzi głosy, może też zobaczyć wagę głosu każdej osoby.
+Wykres przedstawia wynik ważony. Wybierz nagłówek kolumny, aby zamiast niego przedstawić na wykresie dane z tej kolumny. W ankietach jawnych każdy, kto widzi głosy, może zobaczyć wagę głosu każdego głosującego. W ankietach anonimowych administratorzy widzą wagę głosu każdego głosującego, a każdy głosujący widzi własną wagę.
 
 W ankietach typu Propozycja i Wielokrotny wybór wiersz **Nie zagłosował(a)** pokazuje liczbę osób, które jeszcze nie głosowały, w kolumnie **Głosy**, a sumę wag ich głosów w kolumnie **Głosy ważone**. Te kolumny oraz **% wagi głosów uprawnionych głosujących** uwzględniają na wykresie osoby, które jeszcze nie głosowały. Kolumna **% wagi oddanych głosów** pozostawia wiersz **Nie zagłosował(a)** pusty i pomija go na wykresie.
 

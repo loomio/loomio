@@ -11,9 +11,11 @@ class PollService
   def self.build(params:, actor:)
     params = params.to_h.with_indifferent_access
     topic_params = params.extract!(*DiscussionService::TOPIC_ATTRS)
+    open_now = ActiveModel::Type::Boolean.new.cast(params.delete(:open_now))
 
     poll = Poll.new
     poll.assign_attributes_and_files(params)
+    poll.opening_at = Time.current if open_now
     if poll.anonymous?
       poll.hide_results = :until_closed
       poll.stance_reason_required = :disabled
@@ -42,10 +44,10 @@ class PollService
 
     if !poll.opened_at &&
         poll.closing_at &&
-        poll.closing_at > Time.now &&
+        poll.closing_at > Time.current &&
         poll.opening_at.present? &&
-        poll.opening_at <= Time.now
-      poll.opened_at = Time.now
+        poll.opening_at <= Time.current
+      poll.opened_at = poll.opening_at
     end
 
     poll
@@ -95,34 +97,11 @@ class PollService
       end
 
       if poll.anonymous?
-        create_anonymous_poll_voters(poll: poll, actor: actor, params: params)
-        if !poll.specified_voters_only? && has_explicit_recipients
-          extra_users = UserInviter.where_or_create!(
-            actor: actor,
-            model: poll,
-            user_ids: params[:recipient_user_ids],
-            emails: params[:recipient_emails],
-            include_actor: ActiveModel::Type::Boolean.new.cast(params[:include_actor])
-          )
-          existing_voter_ids = poll.anonymous_poll_voters.where(voter_id: extra_users.select(:id)).pluck(:voter_id)
-          extra_users = extra_users.where.not(id: existing_voter_ids).to_a
-          if extra_users.any?
-            group_member_ids = poll.group_id ? poll.group.members.where(id: extra_users.map(&:id)).pluck(:id).to_set : Set.new
-            weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(extra_users.map(&:id)) : {}
-            invited_at = Time.current
-            rows = extra_users.map do |user|
-              {
-                poll_id: poll.id,
-                voter_id: user.id,
-                inviter_id: actor.id,
-                invited_at: invited_at,
-                group_member: group_member_ids.include?(user.id),
-                ballot_submitted: false,
-                weight: weights_by_user_id.fetch(user.id, 1)
-              }
-            end
-            AnonymousPollVoter.insert_all(rows, unique_by: [:poll_id, :voter_id])
-          end
+        if poll.specified_voters_only?
+          create_anonymous_poll_voters(poll: poll, actor: actor, params: params, from_params: true)
+        else
+          create_anonymous_poll_voters(poll: poll, actor: actor, params: {}, from_params: false)
+          create_anonymous_poll_voters(poll: poll, actor: actor, params: params, from_params: true) if has_explicit_recipients
         end
       else
         create_anyone_can_vote_stances(poll) unless poll.specified_voters_only
@@ -288,7 +267,7 @@ class PollService
       )
 
       if poll.anonymous?
-        voters = create_anonymous_poll_voters(poll: poll, actor: actor, params: params)
+        voters = create_anonymous_poll_voters(poll: poll, actor: actor, params: params, from_params: true)
         poll.update_counts!
       else
         stances = create_stances(
@@ -345,8 +324,10 @@ class PollService
   end
   private_class_method :audience_includes_poll_home?
 
-  def self.create_anonymous_poll_voters(poll:, actor:, params:)
-    users = if poll.specified_voters_only?
+  def self.create_anonymous_poll_voters(poll:, actor:, params:, from_params: nil)
+    use_params = from_params.nil? ? poll.specified_voters_only? : from_params
+    explicit_individual_invite = use_params && params.values_at(:recipient_user_ids, :recipient_emails).any?(&:present?)
+    users = if use_params
       UserInviter.authorize!(
         user_ids: params[:recipient_user_ids],
         emails: params[:recipient_emails],
@@ -366,25 +347,67 @@ class PollService
       poll.members.humans.where.not(id: poll.stances.revoked.select(:participant_id))
     end
 
-    existing_voter_ids = poll.anonymous_poll_voters.where(voter_id: users.select(:id)).pluck(:voter_id)
-    users = users.where.not(id: existing_voter_ids).to_a
-    group_member_ids = poll.group_id ? poll.group.members.where(id: users.map(&:id)).pluck(:id).to_set : Set.new
-    weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(users.map(&:id)) : {}
-    invited_at = Time.current
-    rows = users.map do |user|
-      {
-        poll_id: poll.id,
-        voter_id: user.id,
-        inviter_id: actor.id,
-        invited_at: invited_at,
-        group_member: group_member_ids.include?(user.id),
-        ballot_submitted: false,
-        weight: weights_by_user_id.fetch(user.id, 1)
-      }
+    reinvite_ids = if explicit_individual_invite && !poll.closed?
+      UserInviter.where_or_create!(
+        actor: actor,
+        model: poll,
+        user_ids: params[:recipient_user_ids],
+        emails: params[:recipient_emails]
+      ).pluck(:id)
+    else
+      []
     end
-    AnonymousPollVoter.insert_all(rows, unique_by: [:poll_id, :voter_id]) if rows.any?
-    poll.anonymous_poll_voters.where(voter_id: users.map(&:id))
+
+    insert_anonymous_poll_voters(poll: poll, users: users, actor: actor, reinvite_user_ids: reinvite_ids)
   end
+
+  def self.insert_anonymous_poll_voters(poll:, users:, actor:, reinvite_user_ids: [])
+    target_ids = users.pluck(:id)
+    return poll.anonymous_poll_voters.none if target_ids.empty?
+
+    reinvited_ids = []
+    if reinvite_user_ids.any?
+      revoked_rows = poll.anonymous_poll_voters.revoked.where(voter_id: reinvite_user_ids & target_ids).to_a
+      if revoked_rows.any?
+        weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(revoked_rows.map(&:voter_id)) : {}
+        invited_at = Time.current
+        revoked_rows.each do |voter|
+          voter.update!(
+            revoked_at: nil,
+            revoker_id: nil,
+            inviter_id: actor.id,
+            invited_at: invited_at,
+            weight: weights_by_user_id.fetch(voter.voter_id, 1)
+          )
+          reinvited_ids << voter.voter_id
+        end
+      end
+    end
+
+    existing_voter_ids = poll.anonymous_poll_voters.where(voter_id: target_ids).pluck(:voter_id)
+    new_users = users.where.not(id: existing_voter_ids).to_a
+    if new_users.any?
+      group_member_ids = poll.group_id ? poll.group.members.where(id: new_users.map(&:id)).pluck(:id).to_set : Set.new
+      weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(new_users.map(&:id)) : {}
+      invited_at = Time.current
+      rows = new_users.map do |user|
+        {
+          poll_id: poll.id,
+          voter_id: user.id,
+          inviter_id: actor.id,
+          invited_at: invited_at,
+          group_member: group_member_ids.include?(user.id),
+          ballot_submitted: false,
+          weight: weights_by_user_id.fetch(user.id, 1)
+        }
+      end
+      AnonymousPollVoter.insert_all(rows, unique_by: [:poll_id, :voter_id])
+    end
+
+    added_ids = new_users.map(&:id) + reinvited_ids
+    poll.anonymous_poll_voters.active.where(voter_id: added_ids)
+  end
+  private_class_method :insert_anonymous_poll_voters
 
   def self.remind(poll:, actor:, params:)
     actor.ability.authorize! :remind, poll
@@ -566,7 +589,7 @@ class PollService
         .find_each do |poll|
       opening_at = poll.opening_at || poll.opened_at
       next unless opening_at && poll.closing_at - opening_at >= 24.hours
-      next unless poll.anonymous_poll_voters.where(ballot_submitted: false).exists?
+      next unless poll.anonymous_poll_voters.active.where(ballot_submitted: false).exists?
 
       NotificationService.create!(
         kind: "poll_closing_soon",
@@ -580,6 +603,7 @@ class PollService
     Poll.kept
         .where(opened_at: nil, closed_at: nil)
         .where("opening_at <= ?", Time.current)
+        .where("vote_count_eligible > 0")
         .select(:id).find_each do |poll|
           OpenScheduledPollWorker.perform_later(poll.id)
         end
@@ -760,6 +784,8 @@ class PollService
     maximum_score = poll_options.map(&:total_score).max
     weighted_results = poll.weighted_voting?
     anonymous_weighted = poll.anonymous_weighted?
+    hide_option_voter_percent = anonymous_weighted && !poll.one_point_choices?
+    hide_option_average = anonymous_weighted && %w[dot_vote ranked_choice].include?(poll.poll_type)
     electorate_total = weighted_results ? (vote_weight_eligible || poll.vote_weight_eligible) : poll.vote_count_eligible
 
     l = sorted_poll_options.each_with_index.map do |option, index|
@@ -794,8 +820,8 @@ class PollService
         target_percent: ((option.icon == 'agree') && (poll.agree_target.to_i > 0)) ? ((option.total_score.to_f / poll.agree_target.to_f) * 100) : 0,
         score_percent: score_percent&.to_f,
         max_score_percent: all_total_score > 0 ? ((option.total_score / maximum_score) * 100).to_f : 0,
-        voter_percent: voter_percent.to_f,
-        average: weighted_results ? option.weighted_average_score : option.average_score,
+        voter_percent: hide_option_voter_percent ? nil : voter_percent.to_f,
+        average: hide_option_average ? nil : (weighted_results ? option.weighted_average_score : option.average_score),
         scores_by_voter: option.scores_by_voter_for_results,
         voter_ids: option.result_voter_ids,
         vote_count: anonymous_weighted ? nil : option.vote_count,
@@ -812,7 +838,7 @@ class PollService
 
     if poll.show_none_of_the_above
       none_of_the_above_total = weighted_results ? (vote_weight_none_of_the_above || poll.vote_weight_none_of_the_above) : poll.vote_count_none_of_the_above
-      none_of_the_above_score = anonymous_weighted && poll.one_point_choices? ? result_number(none_of_the_above_total) : 0
+      none_of_the_above_score = weighted_results && poll.one_point_choices? ? result_number(none_of_the_above_total) : 0
       l.push(
         {
           id: 0,
@@ -930,6 +956,10 @@ class PollService
     notify_recipients = params.key?(:notify_recipients) ? ActiveModel::Type::Boolean.new.cast(params[:notify_recipients]) : true
     issue_votes_to_new_members = ActiveModel::Type::Boolean.new.cast(params[:issue_votes_to_new_members])
     requested_opening_at = params[:opening_at].present? ? Time.zone.parse(params[:opening_at].to_s) : nil
+    if params[:opening_at].present? && requested_opening_at.nil?
+      poll.errors.add(:opening_at, :invalid)
+      return poll
+    end
     scheduling = requested_opening_at.present? && requested_opening_at > Time.current
 
     opened_now = false
@@ -949,7 +979,7 @@ class PollService
             model: poll
           )
           if poll.anonymous?
-            create_anonymous_poll_voters(poll: poll, actor: actor, params: params)
+            create_anonymous_poll_voters(poll: poll, actor: actor, params: params, from_params: true)
           else
             create_stances(
               poll: poll, actor: actor,
@@ -1020,7 +1050,7 @@ class PollService
       poll.reload
       poll.lock!
       actor.ability.authorize!(:manage_anonymous_voter_weights, poll)
-      voter = poll.anonymous_poll_voters.find_by!(voter_id: voter_id)
+      voter = poll.anonymous_poll_voters.active.find_by!(voter_id: voter_id)
       voter.update!(weight: VoteWeight.parse!(weight))
       poll.update_counts!
     end
@@ -1049,7 +1079,7 @@ class PollService
 
   def self.announce_poll_opened(poll, actor: poll.author, recipient_chatbot_ids: [], recipient_message: nil)
     if poll.anonymous?
-      recipient_user_ids = poll.anonymous_poll_voters.where.not(voter_id: actor.id).pluck(:voter_id)
+      recipient_user_ids = poll.anonymous_poll_voters.active.where.not(voter_id: actor.id).pluck(:voter_id)
       return if recipient_user_ids.empty? && Array(recipient_chatbot_ids).compact.empty?
 
       create_poll_announced_notification!(

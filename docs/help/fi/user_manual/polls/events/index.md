@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 9b379c50d421d48d
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 7b3fa947f8a4bf49
+  introduction: 8bbc523cd7b7908e
   schedule: 0d6004805ae950fd
   attendance: e73bd68a9bfd5aba
   changes: ca7909970ac98c8d
 title: Tapahtumailmoittautuminen
 title_source: f9d5e50989eec0cc
 title_generated: 9743606612ae55e5
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Tapahtumat
 
-Käytä **Tapahtuma**-kyselyä tapahtuman aikatauluttamiseen ja osallistujien vahvistamiseen. Tapahtumiin sisältyy kattava kalenteri-integraatio: kutsutut saavat vakiomuotoisen kalenterikutsun (`.ics`) ja voivat hyväksyä, merkitä alustavaksi tai hylätä kutsun suoraan kalenterisovelluksessaan — tai vastata Loomiossa vaihtoehdolla **Osallistuu**, **Ehkä** tai **Ei osallistu**.
+Käytä **Tapahtumailmoittautumista** tapahtuman aikatauluttamiseen ja osallistujien vahvistamiseen. Tapahtumiin sisältyy kattava kalenteri-integraatio: kutsutut saavat vakiomuotoisen kalenterikutsun (`.ics`) ja voivat hyväksyä, merkitä alustavaksi tai hylätä kutsun suoraan kalenterisovelluksessaan — tai vastata Loomiossa vaihtoehdolla **Osallistuu**, **Ehkä** tai **Ei osallistu**.
 
 Valitse **Tapahtumailmoittautuminen**, kun aloitat kyselyn, valitse **Luo tapahtuma** [ryhmän tai yleiskatsauksen kalenterista](/en/user_manual/groups/calendar) tai valitse **Luo tapahtuma** [aikakyselyn johtopäätöksessä](/en/user_manual/polls/meeting_polls#share-an-outcome). Aikakysely etsii parhaan ajankohdan; tapahtuma pyytää ihmisiä vahvistamaan osallistumisensa valittuna ajankohtana.
 

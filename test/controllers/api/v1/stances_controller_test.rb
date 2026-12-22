@@ -1081,6 +1081,41 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
     assert_equal BigDecimal("2.75"), poll.anonymous_poll_voters.find_by!(voter: @user).weight
   end
 
+  test "users meta gates anonymous voter weights to poll admins and self" do
+    @group.update!(members_can_raise_motions: true)
+    @group.membership_for(@admin).update!(weight: BigDecimal("9.5"))
+    @group.membership_for(@user).update!(weight: BigDecimal("2.75"))
+    discussion = DiscussionService.create(params: { group_id: @group.id, title: "Admin thread" }, actor: @admin)
+    poll = PollService.create(
+      params: {
+        title: "Inline anonymous weighted poll",
+        poll_type: "proposal",
+        topic_id: discussion.topic_id,
+        anonymous: true,
+        weighted_voting: true,
+        poll_option_names: [ "Agree", "Disagree" ],
+        closing_at: 5.days.from_now
+      },
+      actor: @user
+    )
+
+    # Non-admin poll author can list voters, but sees only their own weight.
+    sign_in @user
+    get :users, params: { poll_id: poll.id }
+    assert_response :success
+    weights = JSON.parse(response.body).dig("meta", "weights_by_user_id")
+    assert_equal "2.75", weights[@user.id.to_s]
+    assert_nil weights[@admin.id.to_s]
+
+    # Group/thread admin sees all voters' weights.
+    sign_in @admin
+    get :users, params: { poll_id: poll.id }
+    assert_response :success
+    admin_weights = JSON.parse(response.body).dig("meta", "weights_by_user_id")
+    assert_equal "2.75", admin_weights[@user.id.to_s]
+    assert_equal "9.5", admin_weights[@admin.id.to_s]
+  end
+
   private
 
   def create_detached_anonymous_poll

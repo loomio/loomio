@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 9b379c50d421d48d
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 30ecc5f1c4e4337d
+  introduction: fde0fbfe3378a723
   schedule: 042b23313eb24f24
   attendance: af6dc61c807dde36
   changes: f91501453c62f17d
 title: イベント出欠
 title_source: f9d5e50989eec0cc
 title_generated: 3accae1f6930a335
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # イベント
 
-**イベント**を使用すると、イベントの予定を設定し、参加予定者を確認できます。イベントには高度なカレンダー連携機能が備わっており、招待された参加者は標準的なカレンダー招待（`.ics`）を受け取り、カレンダーアプリから直接承諾、仮承諾、または辞退できます。また、Loomio上で**参加**、**未定**、または**不参加**を選択して回答することもできます。
+**イベント出欠**を使用すると、イベントの予定を設定し、参加予定者を確認できます。イベントには高度なカレンダー連携機能が備わっており、招待された参加者は標準的なカレンダー招待（`.ics`）を受け取り、カレンダーアプリから直接承諾、仮承諾、または辞退できます。また、Loomio上で**参加**、**未定**、または**不参加**を選択して回答することもできます。
 
 アンケートを開始するときに**イベント出欠**を選択するか、[グループまたはダッシュボードのカレンダー](/en/user_manual/groups/calendar)から**イベントを作成**を選択するか、[日程調整の結論](/en/user_manual/polls/meeting_polls#share-an-outcome)で**イベントを作成**を選択します。日程調整は最適な日時を見つけるためのもので、イベントは決まった日時への出欠確認を依頼するためのものです。
 

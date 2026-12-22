@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: 4a40242094da24cb
-  example-scenario: 10b4a8e3e903072a
+  example-scenario: 808f22e8aa29d201
 title: Kvorums
 title_source: 18ed8b6c5ab90343
 title_generated: 424e60611df6ddd0
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,7 +37,7 @@ Ja aptauja tiek slēgta, nesasniedzot kvorumu, Loomio parāda, ka kvorums netika
 
 All Hands Sailing Club balso par 2800 $ no kluba regates rezerves reģionālajam piekrastes čempionātam.
 
-Mateo atlasa **Sākt balsošanu**, izvēlas priekšlikuma veidni, aizpilda nosaukumu, detaļas un variantus, sadaļā **Kvorums** ievada **60** ar **Vismaz**, sadaļā **Pārvaldīt balsotājus** uzaicina piecus komitejas dalībniekus, kuri ir atbildīgi par regates finansējumu, un sadaļā **Atvēršana un slēgšana** iestata balsošanas laikus.
+Mateo atlasa **Sākt balsošanu**, izvēlas priekšlikuma veidni, aizpilda nosaukumu, detaļas un variantus, sadaļā **Kvorums** ievada **60** ar **Vismaz**, sadaļā **Balsotāji** izvēlas piecus komitejas dalībniekus, kuri ir atbildīgi par regates finansējumu, un sadaļā **Atvēršana un slēgšana** iestata balsošanas laikus.
 
 Mateo un Raiens piekrīt. Diagramma tiek atjaunināta, taču divi no pieciem balsstiesīgajiem balsotājiem ir tikai 40 procentu dalība, tāpēc kvorums vēl nav sasniegts.
 

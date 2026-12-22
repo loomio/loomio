@@ -1010,18 +1010,25 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     assert poll.closed?
   end
 
-  test "closed anonymous weighted poll votes endpoint returns snapshotted voter weights without ballot choices" do
+  test "closed anonymous weighted poll votes endpoint gates voter weights and excludes revoked voters" do
+    @group.update!(is_visible_to_public: true, discussion_privacy_options: 'public_or_private')
     @group.membership_for(@admin).update!(weight: BigDecimal("3.5"))
     @group.membership_for(@user).update!(weight: BigDecimal("1.25"))
+    revoked_member = users(:member_normal)
+    @group.membership_for(revoked_member).update!(weight: BigDecimal("50"))
     poll = PollService.create(params: {
       title: "Weighted anonymous votes list",
       poll_type: "proposal",
       anonymous: true,
       weighted_voting: true,
       group_id: @group.id,
+      private: false,
       poll_option_names: %w[agree disagree],
-      opening_at: Time.current, closing_at: 5.days.from_now
+      closing_at: 5.days.from_now
     }, actor: @admin)
+    poll.anonymous_poll_voters.active.find_by!(voter: revoked_member).update!(revoked_at: Time.current, revoker_id: @admin.id)
+    poll.update_counts!
+    PollService.open(poll: poll, actor: @admin, params: { notify_recipients: false })
     create_anonymous_ballot(poll: poll, voter: @user)
 
     sign_in @admin
@@ -1029,13 +1036,48 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     assert_response :forbidden
 
     PollService.close(poll: poll, actor: @admin)
+
+    # Admin sees every active voter's weight; revoked voter is omitted.
     get :votes, params: { id: poll.key }
     assert_response :success
     voters = JSON.parse(response.body).fetch("voters")
     by_id = voters.index_by { |row| row.fetch("voter_id") }
     assert_equal "3.5", by_id.fetch(@admin.id).fetch("weight")
     assert_equal "1.25", by_id.fetch(@user.id).fetch("weight")
+    assert_not by_id.key?(revoked_member.id)
     assert voters.none? { |row| row.key?("option_scores") }
+
+    # Ordinary member sees only their own weight, not other voters' weights.
+    sign_in @user
+    get :votes, params: { id: poll.key }
+    assert_response :success
+    member_by_id = JSON.parse(response.body).fetch("voters").index_by { |row| row.fetch("voter_id") }
+    assert_equal "1.25", member_by_id.fetch(@user.id).fetch("weight")
+    assert_not member_by_id.fetch(@admin.id).key?("weight")
+    assert_not member_by_id.key?(revoked_member.id)
+  end
+
+  test "closed public anonymous weighted poll votes endpoint omits individual weights for signed-out visitors" do
+    @group.update!(is_visible_to_public: true, discussion_privacy_options: 'public_or_private')
+    @group.membership_for(@admin).update!(weight: BigDecimal("3.5"))
+    @group.membership_for(@user).update!(weight: BigDecimal("1.25"))
+    poll = PollService.create(params: {
+      title: "Public weighted anonymous votes list",
+      poll_type: "proposal",
+      anonymous: true,
+      weighted_voting: true,
+      group_id: @group.id,
+      private: false,
+      poll_option_names: %w[agree disagree],
+      opening_at: Time.current, closing_at: 5.days.from_now
+    }, actor: @admin)
+    PollService.close(poll: poll, actor: @admin)
+
+    get :votes, params: { id: poll.key }
+    assert_response :success
+    public_voters = JSON.parse(response.body).fetch("voters")
+    assert public_voters.any?
+    assert public_voters.none? { |row| row.key?("weight") }
   end
 
   private

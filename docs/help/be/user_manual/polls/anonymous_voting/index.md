@@ -1,10 +1,10 @@
 ---
 title: Ананімнае галасаванне
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
@@ -12,7 +12,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -30,7 +30,7 @@ generated:
   votes-cannot-be-changed: 615dcf82b9289ddb
   why-anonymous-votes-do-not-have-reasons: 6cdb36047e39e7f0
   results-and-exports: 174ba2050ae71f76
-  participation-verification: df731a2d55d2ae45
+  participation-verification: eb72c9b32280beaa
   reminders: 1d040eb38a90a9f8
   what-coordinators-and-administrators-can-see: e0bb939dbeed0b00
   limits-of-anonymous-voting: bc07cdd344819522
@@ -130,7 +130,7 @@ Loomio не публікуе ідэнтыфікатары галасоў, пар
 
 ![Спіс удзелу «Праглядзець галасы» ў закрытым ананімным апытанні, які паказвае выбаршчыкаў з правам галасаваць без раскрыцця іх выбару](anonymous_view_votes.png)
 
-Удзельнікі групы і выбаршчыкі апытання таксама бачаць, калі людзі далучыліся да групы і хто іх запрасіў. Адміністратары групы таксама бачаць адрасы электроннай пошты, каб адрозніваць людзей з аднолькавымі імёнамі.
+Удзельнікі групы і выбаршчыкі апытання таксама бачаць, калі людзі далучыліся да групы і хто іх запрасіў. Адміністратары групы таксама бачаць адрасы электроннай пошты, каб адрозніваць людзей з аднолькавымі імёнамі. У ананімных апытаннях з узважаным галасаваннем адміністратары бачаць вагу ўсіх выбаршчыкаў, а выбаршчыкі бачаць сваю ўласную вагу.
 
 Паколькі ўсе, каму даступныя вынікі, могуць бачыць, хто ўдзельнічаў у галасаванні, аднабаковы вынік можа раскрыць, як галасавалі людзі. Напрыклад, калі ўсе галасы — «Пагаджаюся», усе ўдзельнікі галасавання падтрымалі прапанову.
 

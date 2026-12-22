@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
-  results: 4a9b3c6cd193b136
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: dc8571803812d9b6
   set-members-vote-weights: e9f77a9fb4733baa
-  use-weighted-voting-in-a-poll: e96205987f1ed804
-  results: 5c7ecfb095fd7d78
+  use-weighted-voting-in-a-poll: a73d9c7bc75504b1
+  results: 2e92e9c8976fc6c7
 title: Gewichtete Abstimmung
 title_source: 0b971991dfcacbab
 title_generated: b8d6b85d250e6095
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 needs_review:
   introduction: use "Stimme" instead of "Abstimmung" for "vote"
 ---
@@ -45,7 +45,7 @@ Das Stimmgewicht eines Mitglieds wird in jede Abstimmung übernommen, zu der das
 
 ## Gewichtete Abstimmung in einer Abstimmung verwenden
 
-Wähle im Abstimmungsformular **Gewichtete Abstimmung verwenden**. Du kannst die gewichtete Abstimmung auch nach Beginn der Stimmabgabe ein- oder ausschalten. Wenn du sie ausschaltest, werden alle Stimmgewichte in der Abstimmung auf `1` zurückgesetzt. Alle individuellen Stimmgewichte für diese Abstimmung gehen dabei verloren.
+Wähle im Abstimmungsformular **Gewichtete Abstimmung verwenden**. Bei namentlichen Abstimmungen kannst du die gewichtete Abstimmung auch nach Beginn der Stimmabgabe ein- oder ausschalten (bei anonymen Abstimmungen wird die Einstellung bei Beginn der Stimmabgabe gesperrt). Wenn du sie ausschaltest, werden alle Stimmgewichte in der Abstimmung auf `1` zurückgesetzt. Alle individuellen Stimmgewichte für diese Abstimmung gehen dabei verloren.
 
 Wenn deine Gruppe für einen regelmäßigen Ablauf gewichtete Abstimmungen verwendet, aktiviere **Gewichtete Abstimmung verwenden** in einer [Abstimmungsvorlage](/en/user_manual/polls/poll_templates). Abstimmungen, die mit dieser Vorlage gestartet werden, verwenden standardmäßig gewichtete Abstimmung.
 
@@ -75,9 +75,9 @@ Bei namentlichen Abstimmungen zeigt das Ergebnis die ungewichteten und die gewic
 - Abstimmungen der Typen Vorschlag und Mehrfachauswahl zeigen **Abstimmungsbeiträge** und **Gewichtete Stimmen**.
 - Abstimmungen der Typen Punktabstimmung, Bewertungsabstimmung und Rangfolge zeigen **Punkte** und **Gewichtete Punkte**.
 
-Bei anonymen gewichteten Abstimmungen zeigt das Ergebnis nur die gewichteten Summen und Prozentwerte, sodass die Anzahl der Abstimmenden pro Option nicht mit den gewichteten Summen kombiniert werden kann, um einzelne Abstimmende zu identifizieren.
+Bei anonymen gewichteten Abstimmungen zeigt das Ergebnis nur die gewichteten Summen und Prozentwerte, sodass die Anzahl der Abstimmenden pro Option nicht mit den gewichteten Summen kombiniert werden kann, um einzelne Abstimmende zu identifizieren. Bei Abstimmungen der Typen Punktabstimmung und Rangfolge werden außerdem keine Durchschnittswerte pro Option angezeigt; Bewertungsabstimmungen behalten gewichtete Durchschnittswerte bei.
 
-Das Diagramm zeigt das gewichtete Ergebnis. Wähle eine Spaltenüberschrift, um stattdessen die Werte dieser Spalte im Diagramm anzuzeigen. Wer die Stimmen sehen kann, kann auch das Stimmgewicht jeder abstimmenden Person sehen.
+Das Diagramm zeigt das gewichtete Ergebnis. Wähle eine Spaltenüberschrift, um stattdessen die Werte dieser Spalte im Diagramm anzuzeigen. Bei namentlichen Abstimmungen sieht jede Person, die die Stimmen sehen kann, auch das Stimmgewicht jeder abstimmenden Person. Bei anonymen Abstimmungen können Admins das Stimmgewicht aller Abstimmenden sehen und alle Abstimmenden sehen ihr eigenes Stimmgewicht.
 
 Bei Abstimmungen der Typen Vorschlag und Mehrfachauswahl zeigt **Nicht abgestimmt** unter **Abstimmungsbeiträge** die Anzahl der Personen, die noch nicht abgestimmt haben, und unter **Gewichtete Stimmen** deren gesamtes Stimmgewicht. Diese Spalten und **% des Stimmgewichts der Stimmberechtigten** berücksichtigen im Diagramm auch diejenigen, die noch nicht abgestimmt haben. Bei **% des abgegebenen Stimmgewichts** bleibt **Nicht abgestimmt** leer und wird im Diagramm nicht berücksichtigt.
 

@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 9b379c50d421d48d
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: 890b4d36c3dd51f2
+  introduction: a49a1c464f3aaefc
   schedule: 378d6ba5a74769c9
   attendance: 6df79de1f92e2df9
   changes: b8cf18c76bfbca4f
 title: Sündmusele registreerumine
 title_source: f9d5e50989eec0cc
 title_generated: 8ba1b00cabea3c35
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Sündmused
 
-Kasuta valikut **Sündmus**, et sündmus ajastada ja kinnitada, kes on tulemas. Sündmused sisaldavad täielikku kalendriintegratsiooni: kutsutud saavad standardsed kalendrikutsed (`.ics`) ning saavad nendega nõustuda, märkida osalemise esialgseks või keelduda otse oma kalendrirakenduses — või vastata Loomios valikutega **Osalen**, **Võib-olla** või **Ei osale**.
+Kasuta valikut **Sündmusele registreerumine**, et sündmus ajastada ja kinnitada, kes on tulemas. Sündmused sisaldavad täielikku kalendriintegratsiooni: kutsutud saavad standardsed kalendrikutsed (`.ics`) ning saavad nendega nõustuda, märkida osalemise esialgseks või keelduda otse oma kalendrirakenduses — või vastata Loomios valikutega **Osalen**, **Võib-olla** või **Ei osale**.
 
 Vali hääletuse alustamisel **Sündmusele registreerumine**, vali **Loo sündmus** [grupi või töölaua kalendris](/en/user_manual/groups/calendar) või vali **Loo sündmus** [ajahääletuse järelduse](/en/user_manual/polls/meeting_polls#share-an-outcome) juures. Ajahääletus leiab parima aja; Sündmus palub inimestel valitud ajal osalemist kinnitada.
 

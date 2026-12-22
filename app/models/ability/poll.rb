@@ -148,7 +148,7 @@ module Ability::Poll
     return false if poll.group_id && !poll.topic.members_include?(@user)
 
     if poll.anonymous?
-      poll.anonymous_poll_voters.where(ballot_submitted: false).exists?(voter_id: @user.id)
+      poll.anonymous_poll_voters.active.where(ballot_submitted: false).exists?(voter_id: @user.id)
     else
       # Members of open polls get a stance when they join, fixing their vote weight.
       poll.voters_unmasked.exists?(@user.id)

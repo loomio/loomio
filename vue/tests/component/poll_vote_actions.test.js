@@ -27,6 +27,7 @@ function pollActions(overrides = {}) {
     config: () => ({has_options: true}),
     isOpened() { return !!this.openedAt; },
     isScheduled() { return !!this.openingAt && !this.openedAt; },
+    isDraft() { return !this.openedAt && !this.openingAt && !this.closedAt; },
     ...overrides
   };
   return PollService.actions(poll);

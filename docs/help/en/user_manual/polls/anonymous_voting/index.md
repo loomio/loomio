@@ -83,7 +83,7 @@ Select **View votes** to see the list. It always shows who was eligible to vote,
 
 ![The View votes participation list on a closed anonymous poll showing eligible voters without revealing their choices](anonymous_view_votes.png)
 
-Group members and the poll's voters also see when each person joined the group and who invited them. Group admins also see email addresses, to tell apart people with the same name.
+Group members and the poll's voters also see when each person joined the group and who invited them. Group admins also see email addresses, to tell apart people with the same name. On weighted anonymous polls, admins see every voter's weight and each voter sees their own weight.
 
 Because everyone who can see the results can see who voted, a one-sided result can reveal how people voted. For example, if every vote is Agree, everyone who voted agreed.
 

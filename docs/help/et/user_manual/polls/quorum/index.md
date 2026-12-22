@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: 054d1bf53be23065
-  example-scenario: c7a55dfe68b01479
+  example-scenario: 8a7ee7a35ed83c58
 title: Kvoorum
 title_source: 18ed8b6c5ab90343
 title_generated: a1af1f14c07eea54
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,7 +37,7 @@ Kui hääletus sulgub kvoorumit saavutamata, näitab Loomio, et kvoorumit ei tä
 
 All Hands Sailing Club hääletab 2800 dollari eraldamise üle klubi regatireservist piirkondlike rannikumeistrivõistluste jaoks.
 
-Mateo valib **Alusta hääletust**, valib ettepaneku malli, täidab pealkirja, üksikasjad ja valikud, sisestab jaotises **Kvoorum** väärtuse **60** koos valikuga **Vähemalt**, kutsub jaotises **Halda hääletajaid** osalema viis komitee liiget, kes vastutavad regati rahastamise eest, ning määrab hääletusajad jaotises **Avamine ja sulgemine**.
+Mateo valib **Alusta hääletust**, valib ettepaneku malli, täidab pealkirja, üksikasjad ja valikud, sisestab jaotises **Kvoorum** väärtuse **60** koos valikuga **Vähemalt**, valib jaotises **Hääletajad** viis komitee liiget, kes vastutavad regati rahastamise eest, ning määrab hääletusajad jaotises **Avamine ja sulgemine**.
 
 Mateo ja Ryan on nõus. Graafik uueneb, kuid kaks viiest hääleõiguslikust hääletajast tähendab vaid 40-protsendilist osalust, seega ei ole kvoorumit veel saavutatud.
 

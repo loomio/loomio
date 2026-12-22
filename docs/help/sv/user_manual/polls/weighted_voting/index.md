@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
-  results: 4a9b3c6cd193b136
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: b77ab2912141b84a
   set-members-vote-weights: e3bf3ea70ce0c177
-  use-weighted-voting-in-a-poll: 62c585bc27c5c5a8
-  results: 77ce881ddd1c1bc6
+  use-weighted-voting-in-a-poll: 11ff4bb76bd776c3
+  results: 97c26558501016de
 title: Viktad röstning
 title_source: 0b971991dfcacbab
 title_generated: 5403629e85828c8e
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 needs_review:
   results: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -45,7 +45,7 @@ En medlems röstvikt kopieras till varje omröstning när medlemmen läggs till.
 
 ## Använd viktad röstning i en omröstning
 
-Välj **Använd viktad röstning** i omröstningsformuläret. Du kan aktivera eller inaktivera viktad röstning efter att röstningen har öppnat. Om du inaktiverar den återställs alla röstvikter i omröstningen till `1`, och alla anpassade röstvikter för den omröstningen går förlorade.
+Välj **Använd viktad röstning** i omröstningsformuläret. I namngivna omröstningar kan du aktivera eller inaktivera viktad röstning efter att röstningen har öppnat (i anonyma omröstningar låses den när röstningen öppnar). Om du inaktiverar den återställs alla röstvikter i omröstningen till `1`, och alla anpassade röstvikter för den omröstningen går förlorade.
 
 Om din grupp använder viktad röstning i en återkommande process kan du aktivera **Använd viktad röstning** i en [omröstningsmall](/en/user_manual/polls/poll_templates). Omröstningar som startas från den mallen använder viktad röstning som standard.
 
@@ -75,9 +75,9 @@ För namngivna omröstningar visar resultaten oviktade och viktade totalsummor s
 - Omröstningar av typerna Förslag och Flerval visar **Röster** och **Viktade röster**.
 - Omröstningar av typerna Prickomröstning, Betygsomröstning och Rangordning visar **Poäng** och **Viktade poäng**.
 
-För anonyma viktade omröstningar visar resultaten endast de viktade totalsummorna och procentsatserna, så att antalet väljare per alternativ inte kan kombineras med de viktade totalsummorna för att identifiera enskilda väljare.
+För anonyma viktade omröstningar visar resultaten endast de viktade totalsummorna och procentsatserna, så att antalet väljare per alternativ inte kan kombineras med de viktade totalsummorna för att identifiera enskilda väljare. Prickomröstningar och rangordningar utelämnar också genomsnitt per alternativ; betygsomröstningar behåller viktade genomsnitt.
 
-Diagrammet visar det viktade resultatet. Välj en kolumnrubrik för att visa den kolumnen i diagrammet i stället. Alla som kan se rösterna kan se varje väljares röstvikt.
+Diagrammet visar det viktade resultatet. Välj en kolumnrubrik för att visa den kolumnen i diagrammet i stället. I namngivna omröstningar kan alla som kan se rösterna se varje väljares röstvikt. I anonyma omröstningar kan administratörer se varje väljares röstvikt och varje väljare kan se sin egen röstvikt.
 
 För omröstningar av typerna Förslag och Flerval visar **Röstade inte** antalet väljare som inte har röstat under **Röster** och deras sammanlagda röstvikt under **Viktade röster**. Dessa kolumner och **% av de röstberättigades röstvikt** inkluderar personer som inte har röstat i diagrammet. **% av den avgivna röstvikten** lämnar **Röstade inte** tomt och utesluter det från diagrammet.
 

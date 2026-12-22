@@ -22,7 +22,7 @@ A member's vote weight is copied into each poll when they are added. Changing it
 
 ## Use weighted voting in a poll
 
-In the poll form, select **Use weighted voting**. You can turn weighted voting on or off after voting opens. Turning it off resets every vote weight in the poll to `1`, and any custom weights for that poll are lost.
+In the poll form, select **Use weighted voting**. On named polls, you can turn weighted voting on or off after voting opens (on anonymous polls, it locks when voting opens). Turning it off resets every vote weight in the poll to `1`, and any custom weights for that poll are lost.
 
 If your group uses weighted voting for a regular process, enable **Use weighted voting** in a [poll template](/en/user_manual/polls/poll_templates). Polls started from that template will use weighted voting by default.
 
@@ -52,9 +52,9 @@ For named polls, results show plain totals and weighted totals side by side:
 - Proposal and Multiple choice polls show **Votes** and **Weighted votes**.
 - Dot vote, Rating poll, and Ranked choice polls show **Points** and **Weighted points**.
 
-For anonymous weighted polls, results show only the weighted totals and percentages, so per-option voter counts cannot be combined with weighted totals to identify individual voters.
+For anonymous weighted polls, results show only the weighted totals and percentages, so per-option voter counts cannot be combined with weighted totals to identify individual voters. Dot vote and Ranked choice polls also omit per-option averages; Rating polls retain weighted averages.
 
-The chart displays the weighted result. Select a column heading to chart that column instead. Anyone who can see the votes can see each voter's weight.
+The chart displays the weighted result. Select a column heading to chart that column instead. On named polls, anyone who can see the votes can see each voter's weight. On anonymous polls, admins can see every voter's weight and each voter can see their own weight.
 
 For Proposal and Multiple choice polls, **Not voted** shows the remaining voter count under **Votes** and the remaining weight under **Weighted votes**. Those columns and **% of eligible vote weight** include people who have not voted in the chart. **% of vote weight cast** leaves **Not voted** blank and excludes it from the chart.
 

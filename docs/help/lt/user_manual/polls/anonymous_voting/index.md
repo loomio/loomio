@@ -6,7 +6,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -24,7 +24,7 @@ generated:
   votes-cannot-be-changed: ef13382e9084667e
   why-anonymous-votes-do-not-have-reasons: '0964036291bf4edd'
   results-and-exports: '08c8e0500b2e1e9c'
-  participation-verification: bacbd931506c8805
+  participation-verification: 243e02dad4495170
   reminders: e5344614e9b52224
   what-coordinators-and-administrators-can-see: 53c9d4baf88e32f0
   limits-of-anonymous-voting: eacce02a548cdbf0
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 98df6e37cb94228b
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+  'on': '2026-12-22'
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -130,7 +130,7 @@ Pasirink **Peržiūrėti balsus**, kad pamatytum sąrašą. Jame visada rodoma, 
 
 ![Dalyvavimo sąrašas „Peržiūrėti balsus“ uždarytoje anoniminėje apklausoje, rodantis teisę turinčius balsuotojus neatskleidžiant jų pasirinkimų](anonymous_view_votes.png)
 
-Grupės nariai ir apklausos balsuotojai taip pat mato, kada kiekvienas asmuo prisijungė prie grupės ir kas jį pakvietė. Grupės administratoriai taip pat mato el. pašto adresus, kad galėtų atskirti žmones tuo pačiu vardu.
+Grupės nariai ir apklausos balsuotojai taip pat mato, kada kiekvienas asmuo prisijungė prie grupės ir kas jį pakvietė. Grupės administratoriai taip pat mato el. pašto adresus, kad galėtų atskirti žmones tuo pačiu vardu. Svertinėse anoniminėse apklausose administratoriai mato kiekvieno balsuotojo svorį, o kiekvienas balsuotojas mato savo svorį.
 
 Kadangi visi, matantys rezultatus, mato ir kas balsavo, vienpusis rezultatas gali atskleisti, kaip žmonės balsavo. Pavyzdžiui, jei kiekvienas balsas yra „Pritariu“, vadinasi, pritarė visi balsavusieji.
 

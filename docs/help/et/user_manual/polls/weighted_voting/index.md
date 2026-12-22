@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 72ce6e7a8128153e
-  results: 4a9b3c6cd193b136
+  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  results: dedcfb0984f2df8e
 generated:
   introduction: 2f86728a42519ef4
   set-members-vote-weights: 44110aacc0ba3c08
-  use-weighted-voting-in-a-poll: 3c1e67f4ffee02f7
-  results: 7b95536f642da73b
+  use-weighted-voting-in-a-poll: 8e54424fdede8d72
+  results: 4da5eb7dfe65d08f
 title: Kaalutud hääletamine
 title_source: 0b971991dfcacbab
 title_generated: 63e691652570e686
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -43,7 +43,7 @@ Liikme hääle kaal kopeeritakse igasse hääletusse siis, kui ta lisatakse. Sel
 
 ## Kaalutud hääletamise kasutamine hääletuses
 
-Vali hääletuse vormis **Kasuta kaalutud hääletamist**. Saad kaalutud hääletamise sisse või välja lülitada ka pärast hääletamise avamist. Selle väljalülitamine lähtestab iga hääle kaalu hääletuses väärtusele `1` ja kõik selle hääletuse kohandatud kaalud lähevad kaduma.
+Vali hääletuse vormis **Kasuta kaalutud hääletamist**. Nimelistes hääletustes saad kaalutud hääletamise sisse või välja lülitada ka pärast hääletamise avamist (anonüümsetes hääletustes lukustub see hääletamise avamisel). Selle väljalülitamine lähtestab iga hääle kaalu hääletuses väärtusele `1` ja kõik selle hääletuse kohandatud kaalud lähevad kaduma.
 
 Kui su grupp kasutab kaalutud hääletamist korduva protsessi jaoks, luba **Kasuta kaalutud hääletamist** [hääletuse mallis](/en/user_manual/polls/poll_templates). Sellest mallist alustatud hääletused kasutavad vaikimisi kaalutud hääletamist.
 
@@ -73,9 +73,9 @@ Nimeliste hääletuste puhul näitavad tulemused tavalisi ja kaalutud kogusummas
 - Ettepaneku ja valikvastustega hääletused näitavad veerge **Hääled** ja **Kaalutud hääled**.
 - Punktide jagamise, hindamishääletuse ja järjestamise hääletused näitavad veerge **Punktid** ja **Kaalutud punktid**.
 
-Anonüümsete kaalutud hääletuste puhul näitavad tulemused ainult kaalutud kogusummasid ja protsente, nii et valikupõhiseid hääletajate arve ei saa üksikute hääletajate tuvastamiseks kaalutud kogusummadega kombineerida.
+Anonüümsete kaalutud hääletuste puhul näitavad tulemused ainult kaalutud kogusummasid ja protsente, nii et valikupõhiseid hääletajate arve ei saa üksikute hääletajate tuvastamiseks kaalutud kogusummadega kombineerida. Punktide jagamise ja järjestamise hääletused jätavad välja ka valikupõhised keskmised; hindamishääletused säilitavad kaalutud keskmised.
 
-Diagramm kuvab kaalutud tulemust. Vali mõni veerupäis, et kuvada diagrammil hoopis see veerg. Kõik, kes näevad hääli, näevad ka iga hääletaja kaalu.
+Diagramm kuvab kaalutud tulemust. Vali mõni veerupäis, et kuvada diagrammil hoopis see veerg. Nimelistes hääletustes näevad kõik, kes näevad hääli, ka iga hääletaja kaalu. Anonüümsetes hääletustes näevad administraatorid iga hääletaja kaalu ja iga hääletaja näeb oma kaalu.
 
 Ettepaneku ja valikvastustega hääletustes näitab **Ei ole hääletanud** ülejäänud hääletajate arvu veerus **Hääled** ja ülejäänud kaalu veerus **Kaalutud hääled**. Need veerud ja **% hääleõiguslikust hääle kaalust** hõlmavad diagrammil ka inimesi, kes ei ole hääletanud. **% antud hääle kaalust** jätab rea **Ei ole hääletanud** tühjaks ja jätab selle diagrammilt välja.
 

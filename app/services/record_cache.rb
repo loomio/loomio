@@ -422,7 +422,7 @@ class RecordCache
     end
 
     if anonymous_polls.any?
-      AnonymousPollVoter.where(poll_id: anonymous_polls.map(&:id)).group(:poll_id).pluck(
+      AnonymousPollVoter.active.where(poll_id: anonymous_polls.map(&:id)).group(:poll_id).pluck(
         :poll_id,
         Arel.sql('SUM(weight)'),
         Arel.sql('COALESCE(SUM(weight) FILTER (WHERE ballot_submitted), 0)'),

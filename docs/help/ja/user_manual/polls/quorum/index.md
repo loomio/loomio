@@ -1,16 +1,16 @@
 ---
 title: 定足数
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: a1a995a7b3596535
-  example-scenario: b9a6617ec6daddd4
+  example-scenario: 4dbae84ac8ce9785
 title_source: 18ed8b6c5ab90343
 title_generated: cc555d51b9c1ff66
 ---
@@ -37,7 +37,7 @@ title_generated: cc555d51b9c1ff66
 
 All Hands Sailing Clubでは、Regional Coastal Championshipsに向けてClub Regatta Reserveから2,800ドルを支出することについて投票しています。
 
-Mateoは**投票を開始する**を選択し、提案テンプレートを選んで、タイトル、詳細、選択肢を入力します。**定足数**で**以上**を選んで**60**と入力し、**有権者の管理**でレガッタの資金を担当する5人の委員会メンバーを招待して、**開始と締め切り**で投票期間を設定します。
+Mateoは**投票を開始する**を選択し、提案テンプレートを選んで、タイトル、詳細、選択肢を入力します。**定足数**で**以上**を選んで**60**と入力し、**投票者**でレガッタの資金を担当する5人の委員会メンバーを選択して、**開始と締め切り**で投票期間を設定します。
 
 MateoとRyanが賛成に投票します。グラフは更新されますが、投票資格を持つ5人のうち2人の参加では参加率は40％なので、まだ定足数に達していません。
 

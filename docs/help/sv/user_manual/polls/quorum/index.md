@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: 906ef54c04de3442
-  example-scenario: 282e008802a17538
+  example-scenario: b83e4aa3245e449d
 title: Kvorum
 title_source: 18ed8b6c5ab90343
 title_generated: 80154cb87cfa5ea2
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -39,7 +39,7 @@ Om en omröstning stängs utan att kvorum uppnås visar Loomio att kvorum inte h
 
 All Hands Sailing Club röstar om 2 800 dollar från klubbens regattareserv till Regional Coastal Championships.
 
-Mateo väljer **Starta en omröstning**, väljer en förslagsmall, fyller i titel, detaljer och alternativ, anger **60** med **Minst** under **Kvorum**, bjuder in de fem kommittémedlemmar som ansvarar för regattafinansiering i **Hantera väljare** och ställer in omröstningstiderna i **Öppna och stäng**.
+Mateo väljer **Starta en omröstning**, väljer en förslagsmall, fyller i titel, detaljer och alternativ, anger **60** med **Minst** under **Kvorum**, väljer de fem kommittémedlemmar som ansvarar för regattafinansiering i **Väljare** och ställer in omröstningstiderna i **Öppna och stäng**.
 
 Mateo och Ryan håller med. Diagrammet uppdateras, men två av fem röstberättigade väljare innebär bara 40 procents deltagande, så kvorum har ännu inte uppnåtts.
 

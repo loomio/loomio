@@ -1,29 +1,29 @@
 ---
 sections:
-  introduction: 9b379c50d421d48d
+  introduction: 958c4c9b9649f597
   schedule: bd69f316d2f0152c
   attendance: 9eb0de5f3b42648c
   changes: 12720ea0a416ae43
 generated:
-  introduction: e24183f50de7df95
+  introduction: 883a9b905ea2e4dd
   schedule: ffd7aabff6581c3f
   attendance: eb6d4e190ac6af65
   changes: 39f8eb4542b586c6
 title: Účast na události
 title_source: f9d5e50989eec0cc
 title_generated: 853c35acfc8bf57c
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/events/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
 
 # Události
 
-Použij **Událost** k naplánování události a potvrzení, kdo přijde. Události zahrnují plnohodnotnou integraci s kalendářem: pozvaní obdrží standardní kalendářové pozvánky (`.ics`) a mohou je přijmout, označit jako nezávazné nebo odmítnout přímo ve své kalendářové aplikaci — nebo odpovědět v Loomiu možnostmi **Přijdu**, **Možná** nebo **Neúčastní se**.
+Použij **Účast na události** k naplánování události a potvrzení, kdo přijde. Události zahrnují plnohodnotnou integraci s kalendářem: pozvaní obdrží standardní kalendářové pozvánky (`.ics`) a mohou je přijmout, označit jako nezávazné nebo odmítnout přímo ve své kalendářové aplikaci — nebo odpovědět v Loomiu možnostmi **Přijdu**, **Možná** nebo **Neúčastní se**.
 
 Při zakládání ankety vyber **Účast na události**, zvol **Vytvořit událost** v [kalendáři skupiny nebo přehledu](/en/user_manual/groups/calendar), nebo vyber **Vytvořit událost** u [závěru výběru termínu](/en/user_manual/polls/meeting_polls#share-an-outcome). Výběr termínu najde nejlepší čas; Událost požádá lidi o potvrzení účasti ve zvoleném čase.
 

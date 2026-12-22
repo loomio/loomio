@@ -1,16 +1,16 @@
 ---
 title: Quorum
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: 006ebc02e86679f7
-  example-scenario: c5ba64a455a09e8c
+  example-scenario: cf159b2a1f490451
 title_source: 18ed8b6c5ab90343
 title_generated: 18ed8b6c5ab90343
 ---
@@ -37,7 +37,7 @@ Wenn eine Abstimmung endet, ohne das Quorum zu erreichen, zeigt Loomio an, dass 
 
 Der All Hands Sailing Club stimmt über 2.800 $ aus der Club-Regatta-Rücklage für die Regional Coastal Championships ab.
 
-Mateo wählt **Jetzt abstimmen**, wählt eine Vorschlagsvorlage aus, füllt Titel, Details und Optionen aus, trägt unter **Quorum** **60** mit **Mindestens** ein, lädt unter **Abstimmende verwalten** die fünf Ausschussmitglieder ein, die für die Regatta-Finanzierung zuständig sind, und legt unter **Öffnen & beenden** die Abstimmungszeiten fest.
+Mateo wählt **Jetzt abstimmen**, wählt eine Vorschlagsvorlage aus, füllt Titel, Details und Optionen aus, trägt unter **Quorum** **60** mit **Mindestens** ein, wählt unter **Abstimmende** die fünf Ausschussmitglieder aus, die für die Regatta-Finanzierung zuständig sind, und legt unter **Öffnen & beenden** die Abstimmungszeiten fest.
 
 Mateo und Ryan stimmen zu. Das Diagramm wird aktualisiert, aber zwei von fünf stimmberechtigten Abstimmenden entsprechen nur einer Beteiligung von 40 Prozent. Das Quorum ist daher noch nicht erreicht.
 

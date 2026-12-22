@@ -102,6 +102,7 @@ It records only:
 - `poll_id`;
 - `voter_id`;
 - `inviter_id` when applicable;
+- `revoked_at` and `revoker_id` when removed before voting opens (prevents automatic group enrolment from silently re-adding a removed voter; cannot be changed once voting opens or a ballot is submitted);
 - whether the voter was a group member when invited;
 - `weight` (non-negative decimal, editable before voting opens and immutable once voting opens or a vote is cast); and
 - whether a ballot has been submitted.
@@ -162,7 +163,7 @@ Weighted anonymous polls must not persist `AnonymousBallot` rows. Instead, each 
 
 - `poll_option_id` (unique per option);
 - running weighted `total_score`; and
-- running `vote_weight`.
+- running `vote_weight` (stored as `0` for Dot vote and Ranked choice so per-option summed voter weight is never persisted or exported for those poll types).
 
 It must not contain:
 
@@ -283,7 +284,7 @@ After the poll closes:
 
 - result calculations may consume detached anonymous ballots (or `AnonymousOptionTally` rows for weighted polls);
 - authorized users may receive results under ordinary poll access rules;
-- for weighted anonymous polls, results and exports must expose weighted totals and weighted percentages only, omitting per-option voter counts and unweighted scores so headcounts cannot be paired with weights;
+- for weighted anonymous polls, results and exports must expose weighted totals and weighted percentages only, omitting per-option voter counts and unweighted scores so headcounts cannot be paired with weights; Dot vote and Ranked choice also omit per-option `average` and `voter_percent`, while Rating poll retains weighted `average` as its primary metric (and omits `voter_percent`);
 - individual ballots may be returned only if the product policy chooses to expose them;
 - exposed ballots use their UUID primary keys directly; and
 - no field-level anonymization should be necessary because the stored ballot contains no identifying metadata.
@@ -298,7 +299,7 @@ It must never expose or internally derive which ballot belongs to a participant.
 
 The named electorate is visible to everyone who can view the poll's results. Detached anonymous polls hide results until they close, so the electorate is visible only after closing. Because participation status and aggregate results are visible to the same people, a unanimous or otherwise one-sided result can reveal individual choices to every result viewer.
 
-Group members and the poll's voters may view membership duration and invitation provenance. Other result viewers, including signed-out visitors to a public poll, see names only. The API must omit each person's participation status until enough people have voted, including after a poll closes below the threshold. The threshold is measured in distinct voters (the poll's quorum voter count if it has a quorum, otherwise half the electorate rounded up, and never fewer than three distinct voters) even on weighted polls, so a single high-weight voter crossing a weighted quorum cannot reveal who voted. Only group administrators may view participant email addresses; other admins receive no email value, and email domains are not used as a masked substitute. A missing historical inviter is displayed as unknown rather than preventing verification. Adding a specified voter must update the electorate and cached participation counts in the same poll transaction.
+Group members and the poll's voters may view membership duration and invitation provenance. Other result viewers, including signed-out visitors to a public poll, see names only. On weighted anonymous polls, individual voter weights in participation verification are returned only to poll or group admins and to each voter for their own row, matching `MembershipSerializer`. The API must omit each person's participation status until enough people have voted, including after a poll closes below the threshold. The threshold is measured in distinct voters (the poll's quorum voter count if it has a quorum, otherwise half the electorate rounded up, and never fewer than three distinct voters) even on weighted polls, so a single high-weight voter crossing a weighted quorum cannot reveal who voted. Only group administrators may view participant email addresses; other admins receive no email value, and email domains are not used as a masked substitute. A missing historical inviter is displayed as unknown rather than preventing verification. Adding a specified voter must update the electorate and cached participation counts in the same poll transaction.
 
 The UI must describe participation verification as named participation metadata, not ballot identity.
 

@@ -196,16 +196,18 @@ function openRemoveDialog(user) {
 function removeVoter() {
   const user = removeUser.value;
   removing.value = true;
-  StanceService.revoke.perform(poll, user).then(() => {
-    delete stanceIdsByUserId.value[user.id];
-    delete weightsByUserId.value[user.id];
-    fetchStances();
-    removeDialog.value = false;
-  }).catch(error => {
-    Flash.fromServer(error);
-  }).finally(() => {
-    removing.value = false;
-  });
+  StanceService.revoke.perform(poll, user)
+    .then(() => (poll.anonymous && Records.polls?.remote?.fetchById ? Records.polls.remote.fetchById(poll.id) : null))
+    .then(() => {
+      delete stanceIdsByUserId.value[user.id];
+      delete weightsByUserId.value[user.id];
+      fetchStances();
+      removeDialog.value = false;
+    }).catch(error => {
+      Flash.fromServer(error);
+    }).finally(() => {
+      removing.value = false;
+    });
 }
 
 function audienceLabel(audience) {

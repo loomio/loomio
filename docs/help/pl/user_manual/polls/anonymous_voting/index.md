@@ -6,7 +6,7 @@ sections:
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
   results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 459f0844539e4aa1
+  participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -24,7 +24,7 @@ generated:
   votes-cannot-be-changed: 7064ebfdad495cf7
   why-anonymous-votes-do-not-have-reasons: e26baf34422e9b4d
   results-and-exports: 6b014a3951097f64
-  participation-verification: d6deaa5c73d855da
+  participation-verification: d95bd6273ad4b3fb
   reminders: dffdf63f4ebbcf89
   what-coordinators-and-administrators-can-see: 38589278b49d7220
   limits-of-anonymous-voting: e251e6d72a8810a7
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 0da2ad9f7eabb7a4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+  'on': '2026-12-22'
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -130,7 +130,7 @@ Wybierz **Zobacz głosy**, aby wyświetlić listę. Zawsze pokazuje ona, kto by�
 
 ![Lista uczestników „Zobacz głosy” w zamkniętej anonimowej ankiecie pokazująca uprawnionych głosujących bez ujawniania ich wyborów](anonymous_view_votes.png)
 
-Członkowie grupy i głosujący w ankiecie widzą też, kiedy każda osoba dołączyła do grupy i kto ją zaprosił. Administratorzy grupy widzą również adresy e-mail, aby odróżnić osoby o tym samym imieniu i nazwisku.
+Członkowie grupy i głosujący w ankiecie widzą też, kiedy każda osoba dołączyła do grupy i kto ją zaprosił. Administratorzy grupy widzą również adresy e-mail, aby odróżnić osoby o tym samym imieniu i nazwisku. W ważonych anonimowych ankietach administratorzy widzą wagę każdego głosującego, a każdy głosujący widzi własną wagę.
 
 Ponieważ każdy, kto widzi wyniki, może sprawdzić, kto oddał głos, jednomyślny wynik może ujawnić wybory poszczególnych osób. Na przykład jeśli każdy głos to „Zgadzam się”, wszyscy głosujący wyrazili zgodę.
 

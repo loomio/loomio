@@ -1,18 +1,18 @@
 ---
 sections:
   introduction: 0dc1d52da1b95d96
-  example-scenario: a9523607967e6165
+  example-scenario: d39905e92c2fb1c4
 generated:
   introduction: f4363999b1d32b9c
-  example-scenario: 8d649b9a6b6d9a97
+  example-scenario: b91562bad4377031
 title: Kvorum
 title_source: 18ed8b6c5ab90343
 title_generated: 80154cb87cfa5ea2
-source_revision: 1a05b2922c155f10c3a3c2750afd7a24649fbb1a
+source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
 source_file: docs/help/en/user_manual/polls/quorum/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-22'
 needs_review:
   introduction: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -39,7 +39,7 @@ Hvis en afstemning lukkes uden at nå kvorum, viser Loomio, at kvorum ikke blev 
 
 All Hands Sailing Club stemmer om 2.800 $ fra klubbens regattareserve til de regionale kystmesterskaber.
 
-Mateo vælger **Start en afstemning**, vælger en forslagsskabelon, udfylder titel, detaljer og muligheder, indtaster **60** med **Mindst** under **Kvorum**, inviterer de fem udvalgsmedlemmer, der er ansvarlige for regattamidlerne, i **Administrer vælgere** og angiver afstemningstiderne i **Åbn og luk**.
+Mateo vælger **Start en afstemning**, vælger en forslagsskabelon, udfylder titel, detaljer og muligheder, indtaster **60** med **Mindst** under **Kvorum**, vælger de fem udvalgsmedlemmer, der er ansvarlige for regattamidlerne, i **Vælgere** og angiver afstemningstiderne i **Åbn og luk**.
 
 Mateo og Ryan stemmer Enig. Diagrammet opdateres, men to ud af fem stemmeberettigede vælgere giver kun 40 procents deltagelse, så kvorummet er endnu ikke nået.
 
