@@ -33,11 +33,11 @@ class Comment < ApplicationRecord
         topics.group_id as group_id,
         CASE WHEN topics.topicable_type = 'Discussion' THEN topics.topicable_id ELSE NULL END AS discussion_id,
         topic_items.topic_id AS topic_id,
-        #{TopicItem.tags_sql_for(Comment)} AS tags,
+        search_data.tags,
         comments.user_id AS author_id,
         comments.created_at AS authored_at,
-        #{content_str} AS content,
-        to_tsvector('simple',#{content_str}) as ts_content,
+        search_data.content,
+        search_data.ts_content,
         now() AS created_at,
         now() AS updated_at
       FROM comments
@@ -46,6 +46,7 @@ class Comment < ApplicationRecord
         LEFT JOIN discussions ON discussions.id = topics.topicable_id AND topics.topicable_type = 'Discussion'
         LEFT JOIN polls ON polls.id = topics.topicable_id AND topics.topicable_type = 'Poll'
         LEFT JOIN users ON users.id = comments.user_id
+        #{Searchable.index_fields_sql(content_str, TopicItem.tags_sql_for(Comment))}
       WHERE comments.discarded_at IS NULL
         AND comments.id NOT IN (#{under_polls(Poll.discarded).select(:id).to_sql})
         AND topics.discarded_at IS NULL

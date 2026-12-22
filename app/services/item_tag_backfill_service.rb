@@ -77,14 +77,20 @@ class ItemTagBackfillService
       .where(TopicItem.arel_table[:itemable_type].eq(documents[:searchable_type]))
       .where(TopicItem.arel_table[:itemable_id].eq(documents[:searchable_id]))
       .select(:tags).order(:id).limit(1).to_sql
+    tags = "COALESCE((#{assignment}), ARRAY[]::varchar[])"
     connection.update(<<~SQL, 'Backfill search document tags')
       WITH desired AS MATERIALIZED (
-        SELECT id, COALESCE((#{assignment}), ARRAY[]::varchar[]) AS tags
-        FROM pg_search_documents WHERE id IN (#{ids.join(',')})
+        SELECT id, search_data.tags,
+          CASE WHEN pg_search_documents.ts_content IS NOT NULL OR cardinality(search_data.tags) > 0
+            THEN search_data.ts_content END AS ts_content
+        FROM pg_search_documents
+          #{Searchable.index_fields_sql('pg_search_documents.content', tags)}
+        WHERE id IN (#{ids.join(',')})
+          AND (cardinality(search_data.tags) > 0 OR pg_search_documents.tags IS DISTINCT FROM search_data.tags)
       )
-      UPDATE pg_search_documents SET tags = desired.tags
+      UPDATE pg_search_documents SET tags = desired.tags, ts_content = desired.ts_content
       FROM desired WHERE pg_search_documents.id = desired.id
-        AND pg_search_documents.tags IS DISTINCT FROM desired.tags
+        AND ROW(pg_search_documents.tags, pg_search_documents.ts_content) IS DISTINCT FROM ROW(desired.tags, desired.ts_content)
     SQL
   end
 end

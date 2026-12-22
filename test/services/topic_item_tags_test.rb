@@ -42,6 +42,19 @@ class TopicItemTagsTest < ActiveSupport::TestCase
     end
   end
 
+  test 'a tag prefix matches only the poll and outcome that carry it' do
+    poll = make_poll
+    PollService.close(poll: poll, actor: @admin)
+    outcome = OutcomeService.create(outcome: Outcome.new(poll: poll, statement: 'Proceed'), actor: @admin)
+    tag(poll.created_topic_item, [ 'Harvest' ], @admin)
+    tag(outcome.created_topic_item, [ 'Harvest plans' ], @admin)
+
+    SearchService.reindex_by_discussion_id(@topic.topicable_id)
+
+    matches = PgSearch.multisearch('harv').reorder(nil).pluck(:searchable_type, :searchable_id)
+    assert_equal [ [ 'Outcome', outcome.id ], [ 'Poll', poll.id ] ], matches.sort
+  end
+
   test 'tagging uses the current access-control matrix and never grants access to revoked authors' do
     @topic.group.update!(members_can_edit_discussions: false)
     allowed = %i[admin guest_admin_normal member_normal]

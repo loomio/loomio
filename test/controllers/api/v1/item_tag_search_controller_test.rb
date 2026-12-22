@@ -14,6 +14,45 @@ class Api::V1::ItemTagSearchControllerTest < ActionController::TestCase
     sign_in @author
   end
 
+  test 'text search matches prefixes on explicit item tags and the tag filter stays exact' do
+    TopicItemService.update_tags(topic_item: @topic.topicable.created_topic_item, tags: [ 'Elections' ], actor: users(:admin))
+    TopicItemService.update_tags(topic_item: @item, tags: [ 'election.signatures' ], actor: @author)
+    perform_enqueued_jobs(only: [ ReindexSearchDocumentWorker, ReindexPollWorker ])
+
+    get :index, params: { query: 'elec' }
+    assert_response :success
+    results = response.parsed_body.fetch('search_results')
+    assert_equal [ [ 'Comment', @comment.id ], [ 'Discussion', @topic.topicable_id ] ], results.pluck('searchable_type', 'searchable_id').sort
+
+    get :index, params: { query: 'insurance elec' }
+    assert_equal [ @comment.id ], response.parsed_body.fetch('search_results').pluck('searchable_id')
+    get :index, params: { tag: 'elec' }
+    assert_empty response.parsed_body.fetch('search_results')
+  end
+
+  test 'a tag-only word follows edits and never matches the parent or an inaccessible item' do
+    TopicItemService.update_tags(topic_item: @item, tags: [ 'Seedlings' ], actor: @author)
+    perform_enqueued_jobs(only: [ ReindexSearchDocumentWorker, ReindexPollWorker ])
+    get :index, params: { query: 'seedl' }
+    results = response.parsed_body.fetch('search_results')
+    assert_equal [ [ 'Comment', @comment.id ] ], results.pluck('searchable_type', 'searchable_id')
+    result = results.sole
+    assert_equal [ 'Seedlings' ], result.fetch('tags')
+    refute_includes result.fetch('highlight'), 'Seedlings'
+
+    %i[alien_quiet former_guest_loud].each do |role|
+      sign_in users(role)
+      get :index, params: { query: 'seedl' }
+      assert_empty response.parsed_body.fetch('search_results'), role.to_s
+    end
+
+    sign_in @author
+    TopicItemService.update_tags(topic_item: @item, tags: [], actor: @author)
+    perform_enqueued_jobs(only: [ ReindexSearchDocumentWorker, ReindexPollWorker ])
+    get :index, params: { query: 'seedl' }
+    assert_empty response.parsed_body.fetch('search_results')
+  end
+
   test 'tag-only search returns explicitly tagged contributions without inheriting topic tags' do
     get :index, params: {tag: 'Budget'}
     assert_response :success
