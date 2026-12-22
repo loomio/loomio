@@ -1,0 +1,249 @@
+name: Common Thread Lending Trust
+description: |
+  Community lending trust and charity board using Loomio for annual budget motions, community grant selections, secret ballots, and trustee elections.
+group_privacy: closed
+membership_granted_upon: invitation
+cover_photo: config/demo_groups/assets/boards-cover.png
+logo: config/demo_groups/assets/boards-logo.jpg
+facilitator: jo
+
+tags:
+  - Start here
+  - Secret ballot
+  - Blind voting
+  - STV election
+  - AGM & Budget
+
+people:
+  - key: jo
+    name: Jo Callaghan
+    username: jo_voting
+    email: jo@voting.ethicallending.example
+    title: Board Chair
+    avatar: config/demo_groups/assets/all-hands-avatar-jo.png
+  - key: ryan
+    name: Ryan Tane
+    username: ryan_voting
+    email: ryan@voting.ethicallending.example
+    title: Treasurer
+    avatar: config/demo_groups/assets/all-hands-avatar-ryan.png
+  - key: priya
+    name: Priya Nair
+    username: priya_voting
+    email: priya@voting.ethicallending.example
+    title: Lending Panel Chair
+    avatar: config/demo_groups/assets/all-hands-avatar-priya.png
+  - key: sam
+    name: Sam Patel
+    username: sam_voting
+    email: sam@voting.ethicallending.example
+    title: Trustee · Governance
+    avatar: config/demo_groups/assets/all-hands-avatar-sam.png
+  - key: hannah
+    name: Hannah Brooks
+    username: hannah_voting
+    email: hannah@voting.ethicallending.example
+    title: Trustee · Community Services
+    avatar: config/demo_groups/assets/all-hands-avatar-hannah.png
+  - key: liam
+    name: Liam MacLeod
+    username: liam_voting
+    email: liam@voting.ethicallending.example
+    title: Trustee · Audit & Risk
+    avatar: config/demo_groups/assets/all-hands-avatar-liam.png
+  - key: mei
+    name: Mei-Ling Zhou
+    username: mei_voting
+    email: mei@voting.ethicallending.example
+    title: Trustee · Partnerships
+    avatar: config/demo_groups/assets/all-hands-avatar-mei.png
+  - key: mateo
+    name: Mateo Silva
+    username: mateo_voting
+    email: mateo@voting.ethicallending.example
+    title: Trustee · Operations
+    avatar: config/demo_groups/assets/all-hands-avatar-mateo.png
+  - key: tessa
+    name: Tessa Korhonen
+    username: tessa_voting
+    email: tessa@voting.ethicallending.example
+    title: Trust Secretary
+    avatar: config/demo_groups/assets/all-hands-avatar-tessa.png
+
+discussions:
+  - key: start_here
+    public_key: demo-voting-guide
+    actor: jo
+    title: "Start here: Explore secret ballots, blind voting, and STV elections"
+    pinned: true
+    tags: [Start here]
+    description: |
+      Welcome to the **Loomio Voting & Elections Showcase**, modelled on **Common Thread Lending Trust** (a 9-member charity board and member assembly).
+
+      ### Four voting modes you can inspect right now
+      1. **Open Anonymous Secret Ballot** (`/p/demo-voting-secret-ballot`): Detached anonymous voting where ballots carry no name, timestamp, or order, and results stay sealed until voting closes.
+      2. **Closed Anonymous STV Board Election** (`/p/demo-voting-stv-election`): Electing 2 trustees from 4 candidates with round-by-round Meek STV transfers, 50% quorum, anonymized BLT recount export, and the **View votes** participation ledger.
+      3. **Open Blind Grant Selection** (`/p/demo-voting-blind-priorities`): Multiple-choice vote with **Hide results until voting closes** and **Show options in random order** so early votes never sway later voters.
+      4. **Discuss Openly, Then Vote Blind (Closed Record)** (`/d/demo-voting-blind-budget`): Full FY2027 budget papers and member Q&A leading into a formal motion whose named votes and written reasons were revealed once voting closed.
+
+      *Tip:* Click into any open ballot to test casting a vote, or start a free trial to run a practice vote with your own committee in minutes.
+
+  - key: blind_budget_discussion
+    public_key: demo-voting-blind-budget
+    actor: ryan
+    title: "FY2027 Community Lending Budget ($102,000)"
+    tags: [AGM & Budget, Blind voting]
+    files:
+      - config/demo_groups/assets/Common-Thread-2026-AGM-Annual-Report.pdf
+    description: |
+      Before our Annual General Meeting, please review the attached FY2026 audited summary and proposed **FY2027 Lending Pool Budget**.
+
+      Please post any questions or suggested adjustments below before we open the formal motion.
+
+      ### Proposed FY2027 Allocation (USD)
+      | Category | FY2026 Actual | FY2027 Proposed |
+      | :--- | ---: | ---: |
+      | Interest-free family micro-loans | $68,400 | $78,000 |
+      | Revolving hardship reserve top-up | $6,000 | $8,000 |
+      | Budgeting-service referral outreach | $9,200 | $10,500 |
+      | Audit, insurance & operations | $5,100 | $5,500 |
+      | **Total** | **$88,700** | **$102,000** |
+    comments:
+      - key: budget_c1
+        actor: liam
+        body: "Checked the reserve ratio against our constitution. Adding $8,000 keeps us comfortably above the 12% liquidity buffer even if loan volume jumps 15%."
+        reactions:
+          - {person: jo, emoji: "👍"}
+          - {person: ryan, emoji: "🙌"}
+      - key: budget_c2
+        actor: hannah
+        body: "Thanks @ryan_voting for attaching the one-page summary. Having the reserve figures here ahead of the vote makes it much easier to review before the AGM."
+
+polls:
+  - key: secret_ballot
+    public_key: demo-voting-secret-ballot
+    actor: sam
+    tags: [Secret ballot]
+    poll_type: proposal
+    anonymous: true
+    quorum_pct: 50
+    quorum_operator: gt
+    title: "Adopt 2026 Executive Pay & Conflict-of-Interest Policy"
+    details: |
+      Under Clause 14 of our Trust Deed, governance and remuneration policies are decided by secret ballot.
+
+      Please review the updated policy circulated in last week's board pack and cast your vote before the ballot closes.
+    options:
+      - agree
+      - abstain
+      - disagree
+    closing_in_days: 5
+    votes:
+      - {person: jo, choice: agree}
+      - {person: ryan, choice: agree}
+      - {person: priya, choice: agree}
+      - {person: sam, choice: agree}
+      - {person: liam, choice: abstain}
+
+  - key: stv_election
+    public_key: demo-voting-stv-election
+    actor: jo
+    tags: [STV election, Secret ballot]
+    poll_type: stv
+    anonymous: true
+    stv_seats: 2
+    stv_method: meek
+    stv_quota: droop
+    quorum_pct: 50
+    title: "2026 Board Election: Elect 2 Trustees"
+    details: |
+      Rank the four nominated candidates in order of preference (**1 = first choice**). Two 3-year trustee seats are open for the 2026–2029 term.
+
+      - **Priya Nair (Incumbent):** Lending Panel Chair; led our budgeting-service referral partnership.
+      - **Liam MacLeod (Incumbent):** Audit & Risk Lead; chartered accountant overseeing annual compliance.
+      - **Elena Vasilescu (New Nominee):** Community housing & financial-inclusion advisor (12 years nonprofit experience).
+      - **David Kalu (New Nominee):** Local high-school principal and former credit-union board treasurer.
+    options:
+      - "Priya Nair (Incumbent)"
+      - "Liam MacLeod (Incumbent)"
+      - "Elena Vasilescu (New Nominee)"
+      - "David Kalu (New Nominee)"
+    closing_in_days: 4
+    closed: true
+    outcome: |
+      Thank you everyone for taking the time to vote in this year's trustee election. We have a clear result and are delighted to welcome Priya Nair and Elena Vasilescu to the 2026–2029 board. Thank you as well to Liam and David for putting their names forward.
+
+      Tessa will send the onboarding pack on Friday so we can get started at our January meeting.
+    votes:
+      - {person: jo, choice: {"Priya Nair (Incumbent)": 1, "Elena Vasilescu (New Nominee)": 2, "Liam MacLeod (Incumbent)": 3}}
+      - {person: ryan, choice: {"Liam MacLeod (Incumbent)": 1, "Priya Nair (Incumbent)": 2, "David Kalu (New Nominee)": 3}}
+      - {person: priya, choice: {"Priya Nair (Incumbent)": 1, "Elena Vasilescu (New Nominee)": 2, "David Kalu (New Nominee)": 3}}
+      - {person: sam, choice: {"Elena Vasilescu (New Nominee)": 1, "Priya Nair (Incumbent)": 2, "Liam MacLeod (Incumbent)": 3}}
+      - {person: hannah, choice: {"Elena Vasilescu (New Nominee)": 1, "David Kalu (New Nominee)": 2, "Priya Nair (Incumbent)": 3}}
+      - {person: liam, choice: {"Liam MacLeod (Incumbent)": 1, "David Kalu (New Nominee)": 2, "Elena Vasilescu (New Nominee)": 3}}
+      - {person: mei, choice: {"Priya Nair (Incumbent)": 1, "David Kalu (New Nominee)": 2, "Elena Vasilescu (New Nominee)": 3}}
+
+  - key: blind_priorities
+    public_key: demo-voting-blind-priorities
+    actor: mei
+    tags: [Blind voting]
+    poll_type: poll
+    hide_results: until_closed
+    keep_hide_results_public: true
+    shuffle_options: true
+    title: "Choose our 2027 Community Grant Recipient"
+    details: |
+      Our lending committee shortlisted four local initiatives for this year's $15,000 community grant. Please select the initiative you believe will make the biggest difference for families in our region.
+    options:
+      - "Emergency vehicle repair rapid-response fund"
+      - "Rent-bond & moving cost interest-free loans"
+      - "Free community financial-mentoring clinics"
+      - "Multilingual application forms & partner outreach"
+    closing_in_days: 6
+    votes:
+      - {person: jo, choice: "Emergency vehicle repair rapid-response fund", reason: "Car repairs keep shift workers employed with the fastest measurable impact."}
+      - {person: ryan, choice: "Rent-bond & moving cost interest-free loans", reason: "Rent-bond requests doubled in Q4 and families need immediate bridge support."}
+      - {person: hannah, choice: "Free community financial-mentoring clinics", reason: "Budgeting clinics help families avoid repeat debt traps over the long term."}
+      - {person: priya, choice: "Emergency vehicle repair rapid-response fund", reason: "Strong demand from hospital and care workers across our referral partners."}
+
+  - key: blind_budget_poll
+    public_key: demo-voting-blind-budget-poll
+    discussion: blind_budget_discussion
+    actor: ryan
+    poll_type: proposal
+    hide_results: until_closed
+    quorum_pct: 50
+    quorum_operator: gt
+    title: "Approve the FY2027 Community Lending Budget ($102,000)"
+    details: |
+      That the Trust adopt the proposed **$102,000 FY2027 Lending Pool Budget** as detailed in the discussion above.
+    options:
+      - agree
+      - abstain
+      - disagree
+    closing_in_days: 3
+    closed: true
+    outcome: |
+      Thank you everyone for reviewing the numbers and weighing in. We have a clear result and can move forward with the FY2027 Lending Pool Budget.
+
+      I'll set up the expanded micro-loan allocation next week and file this decision with everyone's notes in the AGM minutes.
+    votes:
+      - {person: jo, choice: agree, reason: "Healthy balance between expanding micro-loans and protecting the reserve."}
+      - {person: ryan, choice: agree, reason: "Numbers reconcile cleanly with the FY2026 audited statements."}
+      - {person: priya, choice: agree, reason: "The $78,000 lending pool lets us help around 50 local families this year."}
+      - {person: sam, choice: agree, reason: "Governance and audit costs remain under 6% of total spend."}
+      - {person: hannah, choice: agree, reason: "Glad to see referral partner outreach increased."}
+      - {person: liam, choice: agree, reason: "Reserve top-up satisfies our 12% liquidity policy."}
+      - {person: mei, choice: agree, reason: "Clear, transparent budget and ready for the AGM minutes."}
+      - {person: mateo, choice: abstain, reason: "Conflict-of-interest note: my cousin volunteers with one referral clinic, so abstaining for clean governance."}
+
+notifications:
+  - kind: poll_reminder
+    poll: secret_ballot
+    actor: sam
+  - kind: poll_reminder
+    poll: blind_priorities
+    actor: mei
+  - kind: new_discussion
+    discussion: blind_budget_discussion
+    actor: ryan

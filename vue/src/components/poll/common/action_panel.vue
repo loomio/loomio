@@ -53,6 +53,12 @@ export default
       if (this.poll.anonymous) {
         if (this.poll.anonymousVoterEligible && !this.poll.anonymousBallotSubmitted && !this.stance) {
           this.stance = Records.stances.build({pollId: this.poll.id});
+        } else if (this.isPublicDemoPreview && !this.stance) {
+          const preview = Records.stances.build({pollId: this.poll.id});
+          preview.demoPreview = true;
+          this.stance = preview;
+        } else if (this.stance?.demoPreview && !this.isPublicDemoPreview) {
+          this.stance = null;
         }
         if (this.poll.anonymousBallotSubmitted) {
           this.stance = null;
@@ -123,7 +129,8 @@ export default
         this.poll.group()?.demoGroupPublic &&
         this.poll.isVotable() &&
         !this.poll.myStance() &&
-        !this.poll.anonymous
+        !this.poll.anonymousVoterEligible &&
+        !this.poll.anonymousBallotSubmitted
       );
     },
 

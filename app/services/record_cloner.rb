@@ -22,6 +22,9 @@ class RecordCloner
     PollOption => %w[id poll_id],
     Stance => %w[id poll_id token attachments versions_count option_scores],
     StanceChoice => %w[id stance_id poll_option_id],
+    AnonymousPollVoter => %w[id poll_id],
+    AnonymousBallot => %w[id poll_id],
+    AnonymousBallotChoice => %w[anonymous_ballot_id poll_option_id],
     Outcome => %w[id poll_id poll_option_id attachments versions_count],
     TopicItem => %w[id topic_id itemable_id itemable_type parent_id child_count],
     Membership => %w[id group_id token],
@@ -51,12 +54,14 @@ class RecordCloner
 
     update_tag_colors(clone_group, group)
     clone_reactions!(group)
+    clone_anonymous_ballots!(group)
     store_source_record_ids(clone_group)
 
 
     clone_group.polls.each do |poll|
       poll.update_counts!
       poll.stances.each { |s| s.update_option_scores!}
+      TopicService.repair(poll.topic_id) if poll.topic.topicable_type == 'Poll'
     end
     clone_group.discussions.each {|d| TopicService.repair(d.topic_id) }
     MembershipService.add_member(group: clone_group, user: actor)
@@ -81,12 +86,18 @@ class RecordCloner
 
     update_tag_colors(clone_group, group)
     clone_reactions!(group)
+    clone_anonymous_ballots!(group)
 
     store_source_record_ids(clone_group)
 
     clone_group.polls.each do |poll|
       poll.update_counts!
       poll.stances.each {|s| s.update_option_scores!}
+      if poll.poll_type == 'stv' && poll.closed_at.present?
+        poll.stv_results = StvCountService.count(poll)
+        poll.save!
+      end
+      TopicService.repair(poll.topic_id) if poll.topic.topicable_type == 'Poll'
     end
     clone_group.discussions.each {|d| TopicService.repair(d.topic_id) }
     clone_group.reload
@@ -97,6 +108,23 @@ class RecordCloner
     group.comment_reactions.find_each do |reaction|
       reactable = existing_clone(reaction.reactable)
       Reaction.create!(reactable: reactable, user: reaction.user, reaction: reaction.reaction)
+    end
+  end
+
+  def clone_anonymous_ballots!(group)
+    group.polls.kept.where(anonymous: true).includes(:poll_options, anonymous_ballots: :anonymous_ballot_choices).find_each do |poll|
+      cloned_poll = existing_clone(poll)
+      next unless cloned_poll
+
+      poll.anonymous_ballots.each do |ballot|
+        choice_attrs = ballot.anonymous_ballot_choices.map do |choice|
+          { poll_option_id: existing_clone(choice.poll_option).id, score: choice.score }
+        end
+        cloned_poll.anonymous_ballots.create!(
+          none_of_the_above: ballot.none_of_the_above,
+          anonymous_ballot_choices_attributes: choice_attrs
+        )
+      end
     end
   end
 
@@ -182,23 +210,42 @@ class RecordCloner
 
     clone_poll = new_clone(poll, {}, attachments)
     # In-thread polls share the discussion's cloned topic;
-    # standalone polls get their own topic
-    clone_poll.topic = existing_clone(poll.topic) || new_clone_topic(poll.topic, clone_poll)
+    # standalone polls get their own topic and event timeline
+    existing_topic = existing_clone(poll.topic)
+    if existing_topic
+      clone_poll.topic = existing_topic
+    else
+      clone_topic = new_clone_topic(poll.topic, clone_poll)
+      clone_poll.topic = clone_topic
+      if poll.topic.topicable_type == 'Poll'
+        drop_kinds = %w[poll_closed_by_user poll_expired poll_reopened]
+        clone_topic.items = poll.topic.items.order(:sequence_id)
+          .reject { |i| drop_kinds.include?(i.kind) }
+          .map { |topic_item| new_clone_event_and_itemable(topic_item) }
+      end
+    end
     clone_poll.poll_options = poll.poll_options.map {|poll_option| new_clone_poll_option(poll_option) }
     clone_poll.stances = poll.stances.map {|stance| new_clone_stance(stance) }
+    clone_poll.anonymous_poll_voters = poll.anonymous_poll_voters.map {|voter| new_clone_anonymous_poll_voter(voter) }
     clone_poll.outcomes = poll.outcomes.map {|outcome| new_clone_outcome(outcome) }
     if !clone_poll.template
-      if poll.outcomes.empty?
+      if poll.outcomes.empty? && poll.closed_at.nil?
         clone_poll.closed_at = nil
         clone_poll.closing_at = 3.days.from_now unless clone_poll.closing_at && clone_poll.closing_at > Time.current
         clone_poll.opening_at = nil
         clone_poll.opened_at ||= clone_poll.created_at || Time.current
       else
-        clone_poll.closed_at = clone_poll.outcomes.first.created_at
+        clone_poll.closed_at = clone_poll.outcomes.first&.created_at || clone_poll.closed_at
       end
     end
 
     clone_poll
+  end
+
+  def new_clone_anonymous_poll_voter(voter)
+    clone_voter = new_clone(voter)
+    clone_voter.poll = existing_clone(voter.poll)
+    clone_voter
   end
 
   def new_clone_poll_option(poll_option)

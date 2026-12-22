@@ -10,7 +10,8 @@ class DemoService
     "member_orgs" => "demo-member-orgs",
     "unions" => "demo-unions",
     "parties" => "demo-parties",
-    "housing" => "demo-housing"
+    "housing" => "demo-housing",
+    "voting" => "demo-voting"
   }.freeze
   TEMPLATE_KEYS = PUBLIC_SHOWCASE_HANDLES.keys.freeze
   DEFAULT_TEMPLATE_KEY = "cooperatives"
@@ -23,7 +24,8 @@ class DemoService
     "demo-member-orgs" => "member_orgs",
     "demo-unions" => "unions",
     "demo-parties" => "parties",
-    "demo-housing" => "housing"
+    "demo-housing" => "housing",
+    "demo-voting" => "voting"
   }.freeze
 
   def self.normalize_template_key(template_key = nil)
@@ -163,21 +165,71 @@ class DemoService
 
       source = ensure_source!(template_key: key, pretranslate: false)
       fresh = DemoGroupTemplateService.prepare_public_showcase!(source: source)
+      stable_keys = DemoGroupTemplateService.public_stable_keys(key)
+      existing_ids = existing.map(&:id)
       ActiveRecord::Base.transaction do
         # Clear handles directly so GroupService does not create a
         # GroupHandleRedirect that would block immediate handle reuse.
         existing.each { |old| old.update_columns(handle: nil) if old.handle.present? }
         GroupHandleRedirect.where(handle: handle).delete_all
+        assign_stable_showcase_keys!(
+          fresh: fresh,
+          existing: existing,
+          existing_ids: existing_ids,
+          stable_keys: stable_keys
+        )
         fresh.update!(handle: handle)
       end
-      existing.each(&:destroy!)
+      existing.each { |old| destroy_demo_group!(old) }
       fresh
     end
   end
 
+  def self.assign_stable_showcase_keys!(fresh:, existing:, existing_ids:, stable_keys:)
+    references = fresh.info["demo_group_references"] || {}
+
+    # Release stable keys held by outgoing showcase records first so the unique
+    # index allows immediate reassignment to the fresh showcase in one transaction.
+    existing.each do |old|
+      old.discussions.find_each { |d| d.update_columns(key: "retiring-d-#{d.id}-#{SecureRandom.hex(4)}") }
+      old.polls.find_each { |p| p.update_columns(key: "retiring-p-#{p.id}-#{SecureRandom.hex(4)}") }
+    end
+
+    references.fetch("discussions", {}).each do |yaml_key, discussion_id|
+      target_key = stable_keys.dig(:discussions, yaml_key)
+      next if target_key.blank?
+
+      conflict = Discussion.unscoped.find_by(key: target_key)
+      if conflict && !existing_ids.include?(conflict.topic&.group_id)
+        Rails.logger.warn("Skipping stable demo discussion key #{target_key}: owned by discussion #{conflict.id}")
+        next
+      end
+      Discussion.where(id: discussion_id).update_all(key: target_key)
+    end
+
+    references.fetch("polls", {}).each do |yaml_key, poll_id|
+      target_key = stable_keys.dig(:polls, yaml_key)
+      next if target_key.blank?
+
+      conflict = Poll.unscoped.find_by(key: target_key)
+      if conflict && !existing_ids.include?(conflict.topic&.group_id)
+        Rails.logger.warn("Skipping stable demo poll key #{target_key}: owned by poll #{conflict.id}")
+        next
+      end
+      Poll.where(id: poll_id).update_all(key: target_key)
+    end
+  end
+  private_class_method :assign_stable_showcase_keys!
+
+  def self.destroy_demo_group!(group)
+    PurgeService.delete_anonymous_ballots_for_topics!(group.topics.ids)
+    group.destroy!
+  end
+  private_class_method :destroy_demo_group!
+
   def self.destroy_expired_demo_groups
     Group.expired_demo.find_each do |group|
-      group.destroy!
+      destroy_demo_group!(group)
     end
   end
 
@@ -238,7 +290,7 @@ class DemoService
 
         group.update!(info: group.info.except("source_record_ids"))
       end
-      old_source.destroy!
+      destroy_demo_group!(old_source)
     end
     discard_old_queued_groups!(template_key: template_key, digest: digest)
     pretranslate_source!(source) if pretranslate
@@ -248,7 +300,7 @@ class DemoService
 
   def self.discard_old_queued_groups!(template_key:, digest:)
     Group.where("info @> ?", { demo_group_queued: true, demo_group_template: template_key }.to_json).find_each do |group|
-      group.destroy! if group.info["demo_group_digest"] != digest
+      destroy_demo_group!(group) if group.info["demo_group_digest"] != digest
     end
   end
   private_class_method :discard_old_queued_groups!

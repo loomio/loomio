@@ -16,6 +16,7 @@ class DemoGroupTemplateService
     quorum_pct
     quorum_operator
     hide_results
+    shuffle_options
   ].freeze
 
   Result = Data.define(:group, :discussions, :polls, :notifications)
@@ -56,6 +57,10 @@ class DemoGroupTemplateService
   def self.prepare_public_showcase!(source: nil, template_key: nil)
     if source
       clone = RecordCloner.new(recorded_at: source.created_at).create_clone_group(source)
+      mapped = map_clone_references(source: source, clone: clone)
+      template_name = source.info.fetch("demo_group_template")
+      preserved_poll_keys = preserved_public_hide_results_keys(template_name)
+      preserved_poll_ids = preserved_poll_keys.filter_map { |k| mapped.dig("polls", k) }
       clone.update!(
         group_privacy: "open",
         is_visible_to_public: true,
@@ -68,12 +73,17 @@ class DemoGroupTemplateService
         info: clone.info.merge(
           "demo_group_public" => true,
           "demo_group_queued" => false,
-          "demo_group_template" => source.info.fetch("demo_group_template"),
-          "demo_group_digest" => source.info.fetch("demo_group_digest")
+          "demo_group_template" => template_name,
+          "demo_group_digest" => source.info.fetch("demo_group_digest"),
+          "demo_group_references" => mapped
         )
       )
       clone.topics.update_all(private: false)
-      clone.polls.where.not(hide_results: "off").update_all(hide_results: "off")
+      # Keep anonymous poll invariants (always until_closed) and explicitly
+      # opted-in blind-voting showcase polls intact; open other polls for browsing.
+      polls_to_reveal = clone.polls.where(anonymous: false).where.not(hide_results: "off")
+      polls_to_reveal = polls_to_reveal.where.not(id: preserved_poll_ids) if preserved_poll_ids.any?
+      polls_to_reveal.update_all(hide_results: "off")
       return clone
     end
 
@@ -87,14 +97,44 @@ class DemoGroupTemplateService
     group
   end
 
-  def self.prepare_clone!(source:)
-    clone = RecordCloner.new(recorded_at: source.created_at).create_clone_group(source)
+  def self.map_clone_references(source:, clone:)
     source_ids = clone.info.fetch("source_record_ids")
     clone_ids = source_ids.to_h { |key, id| [ "#{key.split('-').first}-#{id}", key.split('-').last.to_i ] }
     references = source.info.fetch("demo_group_references")
     mapped = references.deep_dup
     mapped["discussions"] = references.fetch("discussions").transform_values { |id| clone_ids.fetch("Discussion-#{id}") }
     mapped["polls"] = references.fetch("polls").transform_values { |id| clone_ids.fetch("Poll-#{id}") }
+    mapped
+  end
+
+  def self.preserved_public_hide_results_keys(template_key)
+    path = TEMPLATE_ROOT.join("#{template_key}.yml")
+    return [] unless path.file?
+
+    yaml = YAML.safe_load_file(path, aliases: false)
+    Array(yaml["polls"]).select { |p| p["keep_hide_results_public"] }.map { |p| p.fetch("key") }
+  end
+
+  def self.public_stable_keys(template_key)
+    path = TEMPLATE_ROOT.join("#{template_key}.yml")
+    return { discussions: {}, polls: {} } unless path.file?
+
+    yaml = YAML.safe_load_file(path, aliases: false)
+    prefix = "demo-#{template_key.to_s.tr('_', '-')}"
+    discussions = Array(yaml["discussions"]).to_h do |d|
+      k = d.fetch("key")
+      [ k, (d["public_key"].presence || "#{prefix}-#{k.tr('_', '-')}") ]
+    end
+    polls = Array(yaml["polls"]).to_h do |p|
+      k = p.fetch("key")
+      [ k, (p["public_key"].presence || "#{prefix}-#{k.tr('_', '-')}") ]
+    end
+    { discussions: discussions, polls: polls }
+  end
+
+  def self.prepare_clone!(source:)
+    clone = RecordCloner.new(recorded_at: source.created_at).create_clone_group(source)
+    mapped = map_clone_references(source: source, clone: clone)
     clone.update!(
       membership_granted_upon: source.membership_granted_upon,
       members_can_add_members: false,
@@ -296,9 +336,10 @@ class DemoGroupTemplateService
 
   def stagger_timestamps!(group:, discussions:, polls:)
     anchor = group.created_at
+    standalone_poll_topics = polls.select { |p| p.topic.topicable_type == "Poll" }.map(&:topic)
+    ordered_topics = discussions.map(&:topic) + standalone_poll_topics
 
-    discussions.each_with_index do |discussion, index|
-      topic = discussion.topic
+    ordered_topics.each_with_index do |topic, index|
       items = topic.items.order(:sequence_id, :id).to_a
       next if items.empty?
 
@@ -469,25 +510,30 @@ class DemoGroupTemplateService
 
   def create_polls!(definitions, group, people, discussions)
     definitions.to_h do |definition|
-      discussion = discussions.fetch(definition.fetch("discussion"))
+      discussion = definition["discussion"] ? discussions.fetch(definition.fetch("discussion")) : nil
       actor = people.fetch(definition.fetch("actor"))
       poll_config = definition.slice(*POLL_CONFIGURATION_KEYS).symbolize_keys
-      poll_config[:hide_results] = "off" if public_showcase && poll_config[:hide_results].present?
-      poll = PollService.create(
-        params: {
-          group_id: group.id,
-          topic_id: discussion.topic_id,
-          poll_type: definition.fetch("poll_type"),
-          title: definition.fetch("title"),
-          details: render_html(definition.fetch("details"), people: people),
-          details_format: "html",
-          poll_option_names: poll_option_names(definition),
-          opening_at: Time.current,
-          closing_at: definition.fetch("closing_in_days").days.from_now,
-          notify_on_open: false
-        }.merge(poll_config),
-        actor: actor
-      )
+      if public_showcase && poll_config[:hide_results].present? && !poll_config[:anonymous] && !definition["keep_hide_results_public"]
+        poll_config[:hide_results] = "off"
+      end
+      params = {
+        group_id: group.id,
+        poll_type: definition.fetch("poll_type"),
+        title: definition.fetch("title"),
+        details: render_html(definition.fetch("details"), people: people),
+        details_format: "html",
+        poll_option_names: poll_option_names(definition),
+        opening_at: Time.current,
+        closing_at: definition.fetch("closing_in_days").days.from_now,
+        notify_on_open: false
+      }.merge(poll_config)
+      if discussion
+        params[:topic_id] = discussion.topic_id
+      else
+        params[:private] = !public_showcase
+        params[:tags] = definition.fetch("tags", [])
+      end
+      poll = PollService.create(params: params, actor: actor)
       raise ActiveRecord::RecordInvalid, poll unless poll.persisted?
 
       cast_votes!(poll, people, definition)
@@ -507,11 +553,33 @@ class DemoGroupTemplateService
   def cast_votes!(poll, people, definition)
     definition.fetch("votes").each do |vote|
       person = people.fetch(vote.fetch("person"))
-      stance = poll.stances.uncast.find_by!(participant: person, latest: true)
-      stance.choice = vote_choice(poll, vote, definition)
-      stance.reason = vote["reason"].to_s
-      StanceService.create(stance: stance, actor: person)
+      if poll.anonymous?
+        cast_anonymous_vote!(poll, person, vote, definition)
+      else
+        stance = poll.stances.uncast.find_by!(participant: person, latest: true)
+        stance.choice = vote_choice(poll, vote, definition)
+        stance.reason = vote["reason"].to_s
+        StanceService.create(stance: stance, actor: person)
+      end
     end
+  end
+
+  def cast_anonymous_vote!(poll, person, vote, definition)
+    choice = vote_choice(poll, vote, definition)
+    options_by_name = poll.poll_options.index_by(&:name)
+    choice_attrs = case choice
+    when Hash
+      choice.map { |name, score| { poll_option_id: options_by_name.fetch(name).id, score: score.to_i } }
+    when Array
+      choice.map { |name| { poll_option_id: options_by_name.fetch(name).id, score: 1 } }
+    else
+      [ { poll_option_id: options_by_name.fetch(choice).id, score: 1 } ]
+    end
+    ballot = poll.anonymous_ballots.build(
+      none_of_the_above: false,
+      anonymous_ballot_choices_attributes: choice_attrs
+    )
+    AnonymousBallotService.create(anonymous_ballot: ballot, actor: person)
   end
 
   def create_poll_comments!(definitions, polls, people)
