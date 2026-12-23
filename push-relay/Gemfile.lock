@@ -6,7 +6,7 @@ GEM
     http-2 (1.3.2)
     httpx (1.9.5)
       http-2 (>= 1.3.1)
-    jwt (3.4.0)
+    jwt (3.5.0)
       base64
     mini_portile2 (2.8.9)
     minitest (6.1.0)
@@ -63,7 +63,7 @@ PLATFORMS
 
 DEPENDENCIES
   httpx (~> 1.6)
-  jwt (~> 3.4)
+  jwt (~> 3.5)
   minitest (~> 6.0)
   net-http (~> 0.9)
   puma (~> 8.1)
@@ -76,7 +76,7 @@ CHECKSUMS
   drb (2.2.3) sha256=0b00d6fdb50995fe4a45dea13663493c841112e4068656854646f418fda13373
   http-2 (1.3.2) sha256=6d02fcd67b92980d325b72d2d9c349c80fba49a0c363b0e0e35001b1c040578d
   httpx (1.9.5) sha256=c21b8c8f2f5dffcb22a4cd42de79263e1f17b70cb96cc57b083cde40bc1ddb0a
-  jwt (3.4.0) sha256=e1a3211c224b2b7927c5ef8c7324721b03c45681fdbeb9fd0ce37543b777ab66
+  jwt (3.5.0) sha256=ae3eee40256437d0109098107a46c97e7593a39c0f54a2a2dae7eec172eea6ef
   mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
   minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
   net-http (0.11.0) sha256=852c8f8f52c1d97923d49b773355d84fb2b8fb5122f0598181c1e5efec00ccbf
