@@ -1,17 +1,17 @@
 ---
 title: Anonyymi äänestys
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -29,7 +29,7 @@ generated:
   while-voting-is-open: 491eda22af269ec2
   votes-cannot-be-changed: 32a49fe0086b6011
   why-anonymous-votes-do-not-have-reasons: 5e2ed14b4b27af28
-  results-and-exports: b83ee62d5dfe837e
+  results-and-exports: 8dce9a5e2999abd1
   participation-verification: 7e8fd03a80c6b42b
   reminders: 7e521bf7769ab340
   what-coordinators-and-administrators-can-see: c25b19d34d40fd42
@@ -116,7 +116,7 @@ Kyselyn sulkeuduttua Loomio laskee tulokset osallistumistiedoista erillään ole
 
 Loomio ei julkaise äänten tunnisteita, lähetysjärjestystä eikä lähetysaikoja. Kyselyn vientitiedostot sisältävät vain yhteistulokset yksittäisten äänten rivien sijaan. Ainoa poikkeus ovat suljetut STV-vaalit, jotka voi viedä BLT-muodossa uudelleenlaskentaa varten. BLT-vienti sisältää ehdokkaiden paremmuusjärjestykset ilman äänestäjien henkilöllisyyksiä tai äänten metatietoja. Äänet ryhmitellään, kun useassa äänessä on sama järjestys.
 
-Kun anonyymissä kyselyssä on käytössä myös [painotettu äänestys](/en/user_manual/polls/weighted_voting), voit lisätä äänestäjiä, muuttaa yksittäisiä äänipainoja tai poistaa äänestäjiä kohdassa **Hallitse äänestäjiä** ennen äänestyksen alkamista. Kun äänestys alkaa, äänipainot lukittuvat pysyvästi, ja jokainen annettu ääni lisätään suoraan kunkin vaihtoehdon painotettuihin yhteistuloksiin yksittäisen äänen tallentamisen sijaan. Kyselyn sulkeuduttua tulokset näyttävät vain painotetut yhteistulokset ilman vaihtoehtokohtaisia äänestäjämääriä.
+Kun anonyymissä kyselyssä on käytössä myös [painotettu äänestys](/en/user_manual/polls/weighted_voting), voit muuttaa yksittäisiä äänipainoja tai poistaa äänestäjiä kohdassa **Hallitse äänestäjiä** ennen äänestyksen alkamista. Kun äänestys alkaa, äänipainot lukittuvat pysyvästi, ja jokainen annettu ääni lisätään suoraan kunkin vaihtoehdon painotettuihin yhteistuloksiin yksittäisen äänen tallentamisen sijaan; äänestyksen aikana lisätyt äänestäjät saavat nykyisen ryhmän äänipainonsa (tai `1`, jos he eivät ole ryhmän jäseniä). Kyselyn sulkeuduttua tulokset näyttävät vain painotetut yhteistulokset ilman vaihtoehtokohtaisia äänestäjämääriä.
 
 Anonyymiä kyselyä ei voi avata uudelleen sen sulkeuduttua.
 

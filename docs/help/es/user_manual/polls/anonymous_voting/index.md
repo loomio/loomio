@@ -1,17 +1,17 @@
 ---
 title: Votación anónima
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -29,7 +29,7 @@ generated:
   while-voting-is-open: 1ca6af9e33431210
   votes-cannot-be-changed: 9371bf1239c66be0
   why-anonymous-votes-do-not-have-reasons: 93f12eb7e26d5e91
-  results-and-exports: 01e29165c1c72867
+  results-and-exports: a9986101eabee45f
   participation-verification: 952e26cb717b7176
   reminders: cc171b7029e13573
   what-coordinators-and-administrators-can-see: 71916806c2fe1116
@@ -116,7 +116,7 @@ Una vez que se cierra la encuesta, Loomio calcula los resultados a partir de los
 
 Loomio no publica los identificadores de los votos, el orden de envío ni las horas de envío. Las exportaciones de encuestas solo contienen resultados agregados en lugar de una fila por cada voto. La única excepción es una elección STV cerrada, que se puede exportar en formato BLT para volver a contar los votos. Una exportación BLT enumera los órdenes de preferencia de los candidatos (agrupados cuando varias papeletas coinciden), sin identidades de votantes ni metadatos de las papeletas.
 
-Cuando la [votación ponderada](/en/user_manual/polls/weighted_voting) también está habilitada en una encuesta anónima, puedes añadir votantes, ajustar los pesos individuales o eliminar votantes en **Gestionar a los votantes** antes de que se abra la votación. Una vez que se abre la votación, los pesos se bloquean de forma permanente y cada envío se suma directamente a los totales ponderados de cada opción en lugar de almacenarse como una papeleta individual. Una vez que se cierra la encuesta, los resultados muestran solo los totales ponderados, sin recuentos de votantes por opción.
+Cuando la [votación ponderada](/en/user_manual/polls/weighted_voting) también está habilitada en una encuesta anónima, puedes ajustar los pesos individuales o eliminar votantes en **Gestionar a los votantes** antes de que se abra la votación. Una vez que se abre la votación, los pesos de los votos se bloquean de forma permanente y cada envío se suma directamente a los totales ponderados de cada opción en lugar de almacenarse como una papeleta individual; cualquier votante que se añada mientras la votación está abierta recibe su peso del voto actual en el grupo (o `1` si no es miembro del grupo). Una vez que se cierra la encuesta, los resultados muestran solo los totales ponderados, sin recuentos de votantes por opción.
 
 Una encuesta anónima no se puede reabrir después de cerrarse.
 

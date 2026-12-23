@@ -39,6 +39,8 @@ You can combine weighted voting with [anonymous voting](/en/user_manual/polls/an
 
 Once voting opens, vote weights lock permanently and each vote is added straight into the weighted totals rather than stored as an individual ballot. Results show weighted totals only, without per-option voter counts.
 
+You can still add voters in **Manage voters** while an anonymous weighted poll is open. Each voter added after opening receives their current group vote weight (or `1` if they are not a group member), and that weight cannot be changed on the poll afterwards. If someone joins the group after voting opens and needs a custom weight, set their weight on the group's **Members** page before adding them to the poll, and leave **Also issue votes to people who join this group later** unchecked so they are not automatically added with a weight of `1`.
+
 Select **Manage voters**, then select the weight beside someone's name to change one voter's weight, or select **Set all vote weights** to change everyone's. You can copy each member's weight from the group or give everyone the same value. Voters who are not group members receive a weight of `1`. On anonymous weighted polls, vote weights can only be changed before voting opens.
 
 ![Voters in a poll with individual vote weights](poll-voter-weights.png)

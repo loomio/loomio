@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: dc8571803812d9b6
   set-members-vote-weights: e9f77a9fb4733baa
-  use-weighted-voting-in-a-poll: a73d9c7bc75504b1
+  use-weighted-voting-in-a-poll: dce3155d3d6baf08
   results: 2e92e9c8976fc6c7
 title: Gewichtete Abstimmung
 title_source: 0b971991dfcacbab
 title_generated: b8d6b85d250e6095
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 needs_review:
   introduction: use "Stimme" instead of "Abstimmung" for "vote"
 ---
@@ -61,6 +61,8 @@ Du kannst gewichtete Abstimmung in denselben Abstimmungstypen mit [anonymer Stim
 4. Öffne im Entwurf der Abstimmung **Abstimmende verwalten**, um einzelne Stimmgewichte anzupassen oder Abstimmende zu entfernen, und wähle dann **Abstimmung öffnen**.
 
 Sobald die Stimmabgabe beginnt, werden die Stimmgewichte dauerhaft gesperrt und jede Stimme wird direkt zu den gewichteten Summen hinzugerechnet, statt als einzelner Stimmzettel gespeichert zu werden. Das Ergebnis zeigt nur die gewichteten Summen, ohne die Anzahl der Abstimmenden pro Option.
+
+Du kannst in **Abstimmende verwalten** weiterhin Abstimmende hinzufügen, während eine anonyme gewichtete Abstimmung geöffnet ist. Alle nach dem Öffnen hinzugefügten Abstimmenden erhalten ihr aktuelles Stimmgewicht aus der Gruppe (oder `1`, wenn sie kein Gruppenmitglied sind), und dieses Stimmgewicht kann danach in der Abstimmung nicht mehr geändert werden. Wenn jemand der Gruppe nach Beginn der Stimmabgabe beitritt und ein individuelles Stimmgewicht benötigt, lege das Stimmgewicht auf der Seite **Mitglieder** der Gruppe fest, bevor du die Person zur Abstimmung hinzufügst, und lasse **Stimmen auch an Personen vergeben, die dieser Gruppe später beitreten** deaktiviert, damit sie nicht automatisch mit einem Stimmgewicht von `1` hinzugefügt wird.
 
 Wähle **Abstimmende verwalten** und anschließend das Stimmgewicht neben dem Namen einer Person, um deren Stimmgewicht zu ändern, oder wähle **Alle Stimmgewichte festlegen**, um die Stimmgewichte aller Abstimmenden zu ändern. Du kannst das Stimmgewicht jedes Mitglieds aus der Gruppe übernehmen oder allen denselben Wert geben. Abstimmende, die keine Gruppenmitglieder sind, erhalten ein Stimmgewicht von `1`. Bei anonymen gewichteten Abstimmungen können die Stimmgewichte nur vor Beginn der Stimmabgabe geändert werden.
 

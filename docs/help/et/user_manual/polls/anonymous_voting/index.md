@@ -5,7 +5,7 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -23,7 +23,7 @@ generated:
   while-voting-is-open: 1db35bc0ba0d3002
   votes-cannot-be-changed: 4a0cd268957e24bb
   why-anonymous-votes-do-not-have-reasons: 373151905e1f4eed
-  results-and-exports: 2814809f89693855
+  results-and-exports: b9bd45def1cbfd1c
   participation-verification: d2e55577dbe1ace3
   reminders: 42a673fb0ec9711e
   what-coordinators-and-administrators-can-see: a0105b80b71d0d8f
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: eef0f924cd215439
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-23'
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,7 +116,7 @@ Pärast hääletuse sulgemist arvutab Loomio tulemused eraldatud häälte põhja
 
 Loomio ei avalda häälte ID-sid, esitamise järjekorda ega esitamise aegu. Hääletuste eksportfailid sisaldavad ainult koondtulemusi, mitte iga hääle kohta eraldi rida. Ainus erand on suletud STV-valimised, mida saab ülelugemiseks eksportida BLT-vormingus. BLT-eksport loetleb kandidaatide pingeread (grupeerituna, kui mitu sedelit kattuvad) ilma hääletajate isikuandmete või sedeli metaandmeteta.
 
-Kui anonüümsel hääletusel on lubatud ka [kaalutud hääletamine](/en/user_manual/polls/weighted_voting), saad enne hääletamise avamist vaates **Halda hääletajaid** hääletajaid lisada, nende individuaalseid kaale muuta või hääletajaid eemaldada. Kui hääletamine avatakse, lukustuvad kaalud jäädavalt ja iga esitatud hääl liidetakse otse iga valiku kaalutud kogusummale, mitte ei salvestata üksiku sedelina. Pärast hääletuse sulgemist näitavad tulemused ainult kaalutud kogusummasid, ilma hääletajate arvuta valikute kaupa.
+Kui anonüümsel hääletusel on lubatud ka [kaalutud hääletamine](/en/user_manual/polls/weighted_voting), saad enne hääletamise avamist vaates **Halda hääletajaid** individuaalseid kaale muuta või hääletajaid eemaldada. Kui hääletamine avatakse, lukustuvad hääle kaalud jäädavalt ja iga esitatud hääl liidetakse otse iga valiku kaalutud kogusummale, mitte ei salvestata üksiku sedelina; kõik hääletamise ajal lisatud hääletajad saavad oma praeguse grupi hääle kaalu (või `1`, kui nad ei ole grupi liikmed). Pärast hääletuse sulgemist näitavad tulemused ainult kaalutud kogusummasid, ilma hääletajate arvuta valikute kaupa.
 
 Anonüümset hääletust ei saa pärast sulgemist uuesti avada.
 

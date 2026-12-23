@@ -5,7 +5,7 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -23,7 +23,7 @@ generated:
   while-voting-is-open: 6d759063304d0138
   votes-cannot-be-changed: 7064ebfdad495cf7
   why-anonymous-votes-do-not-have-reasons: e26baf34422e9b4d
-  results-and-exports: 6b014a3951097f64
+  results-and-exports: 9229a18c71de431f
   participation-verification: d95bd6273ad4b3fb
   reminders: dffdf63f4ebbcf89
   what-coordinators-and-administrators-can-see: 38589278b49d7220
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 0da2ad9f7eabb7a4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-23'
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,7 +116,7 @@ Po zamknięciu ankiety Loomio oblicza wyniki na podstawie głosów oddzielonych 
 
 Loomio nie publikuje identyfikatorów głosów, kolejności ani czasu ich oddania. Eksporty ankiet zawierają tylko zbiorcze wyniki, bez osobnego wiersza dla każdego głosu. Jedynym wyjątkiem są zamknięte wybory STV, które można wyeksportować w formacie BLT w celu ponownego przeliczenia głosów. Eksport BLT zawiera rankingi kandydatów (zgrupowane, gdy kilka kart do głosowania jest identycznych), bez tożsamości głosujących ani metadanych kart do głosowania.
 
-Gdy w anonimowej ankiecie włączone jest również [głosowanie ważone](/en/user_manual/polls/weighted_voting), przed otwarciem głosowania możesz dodawać głosujących, dostosowywać indywidualne wagi lub usuwać głosujących w sekcji **Zarządzaj wyborcami**. Po otwarciu głosowania wagi są trwale blokowane, a każdy oddany głos jest bezpośrednio dodawany do sum ważonych dla poszczególnych opcji, zamiast być przechowywany jako pojedyncza karta do głosowania. Po zamknięciu ankiety wyniki pokazują wyłącznie sumy ważone, bez liczby głosujących dla poszczególnych opcji.
+Gdy w anonimowej ankiecie włączone jest również [głosowanie ważone](/en/user_manual/polls/weighted_voting), przed otwarciem głosowania możesz dostosowywać indywidualne wagi lub usuwać głosujących w sekcji **Zarządzaj wyborcami**. Po otwarciu głosowania wagi głosów są trwale blokowane, a każdy oddany głos jest bezpośrednio dodawany do sum ważonych dla poszczególnych opcji, zamiast być przechowywany jako pojedyncza karta do głosowania; głosujący dodani po otwarciu głosowania otrzymują swoją aktualną wagę głosu w grupie (lub `1`, jeśli nie są członkami grupy). Po zamknięciu ankiety wyniki pokazują wyłącznie sumy ważone, bez liczby głosujących dla poszczególnych opcji.
 
 Po zamknięciu anonimowej ankiety nie można wznowić w niej głosowania.
 

@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 5f8734be8ce698f3
   set-members-vote-weights: 7c548673db89ca9f
-  use-weighted-voting-in-a-poll: 3c64d4464a8e759f
+  use-weighted-voting-in-a-poll: 7cdaaae47f8c5983
   results: b6722b67825a4ce0
 title: 加重投票
 title_source: 0b971991dfcacbab
 title_generated: c3ab3c21bb14998e
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ translated:
 4. 下書きのアンケートで**有権者の管理**を開き、個別の票の重みを調整するか投票者を削除してから、**投票を開始**を選択します。
 
 投票が開始されると票の重みは完全にロックされ、個別の投票内容を保存する代わりに、各投票が重みを適用した合計に直接加算されます。結果には重みを適用した合計のみが表示され、選択肢ごとの投票者数は表示されません。
+
+匿名の加重投票アンケートの投票受付中でも、**有権者の管理**から投票者を追加できます。投票開始後に追加された各投票者には、その時点でのグループの票の重み（グループのメンバーではない場合は `1`）が適用され、その後アンケート上でその票の重みを変更することはできません。投票開始後にグループへ参加した人に個別の票の重みが必要な場合は、アンケートに追加する前にグループの**メンバー**ページで票の重みを設定し、票の重み `1` で自動的に追加されないよう**後からこのグループに参加した人にも投票権を付与します**のチェックを外したままにしておきます。
 
 **有権者の管理**を選択し、名前の横にある票の重みを選択して1人の投票者の票の重みを変更するか、**すべての投票の重みを設定する**を選択して全員の票の重みを変更します。グループから各メンバーの票の重みをコピーするか、全員に同じ値を設定できます。グループのメンバーではない投票者の票の重みは `1` になります。匿名の加重投票アンケートでは、投票開始前にのみ票の重みを変更できます。
 

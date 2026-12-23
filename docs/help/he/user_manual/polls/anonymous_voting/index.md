@@ -1,17 +1,17 @@
 ---
 title: הצבעה אנונימית
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -29,7 +29,7 @@ generated:
   while-voting-is-open: 5d1d98fcaca292f5
   votes-cannot-be-changed: 293d0d20aea71bae
   why-anonymous-votes-do-not-have-reasons: f14e05804034666c
-  results-and-exports: 5ee49d426ae6211a
+  results-and-exports: d34fe4675647fd66
   participation-verification: 1ddb43b63c90ddb2
   reminders: 8106da86be6a90dc
   what-coordinators-and-administrators-can-see: 4af2870b2a62cb27
@@ -116,7 +116,7 @@ title_generated: 1097c4f1c00530f0
 
 Loomio אינו מפרסם מזהי הצבעות, סדר שליחה או זמני שליחה. ייצוא סקרים מכיל רק תוצאות מצטברות במקום שורה לכל הצבעה. החריג היחיד הוא בחירות STV סגורות, שניתן לייצא בפורמט BLT לצורך ספירה חוזרת. ייצוא BLT מציג את דירוגי המועמדים, עם קיבוץ של פתקי הצבעה זהים, ללא זהויות מצביעים או נתוני מטא של פתקי ההצבעה.
 
-כאשר גם [הצבעה משוקללת](/en/user_manual/polls/weighted_voting) מופעלת בסקר אנונימי, ניתן להוסיף מצביעים, להתאים משקלי הצבעה אישיים או להסיר מצביעים תחת **ניהול מצביעים** לפני פתיחת ההצבעה. מרגע שההצבעה נפתחת, משקלי ההצבעה ננעלים לצמיתות, וכל שליחה נוספת ישירות לסיכומים המשוקללים של כל אפשרות במקום להישמר כפתק הצבעה נפרד. לאחר סגירת הסקר, התוצאות מציגות סיכומים משוקללים בלבד, ללא ספירת מצביעים לכל אפשרות.
+כאשר גם [הצבעה משוקללת](/en/user_manual/polls/weighted_voting) מופעלת בסקר אנונימי, ניתן להתאים משקלי הצבעה אישיים או להסיר מצביעים תחת **ניהול מצביעים** לפני פתיחת ההצבעה. מרגע שההצבעה נפתחת, משקלי ההצבעה ננעלים לצמיתות, וכל שליחה נוספת ישירות לסיכומים המשוקללים של כל אפשרות במקום להישמר כפתק הצבעה נפרד; מצביעים שנוספים בזמן שההצבעה פתוחה מקבלים את משקל ההצבעה הנוכחי שלהם בקבוצה (או `1` אם אינם חברים בקבוצה). לאחר סגירת הסקר, התוצאות מציגות סיכומים משוקללים בלבד, ללא ספירת מצביעים לכל אפשרות.
 
 לא ניתן לפתוח מחדש סקר אנונימי לאחר סגירתו.
 

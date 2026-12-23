@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 12bc0992e435812e
   set-members-vote-weights: 8107a1ded72998ce
-  use-weighted-voting-in-a-poll: 79ee92652412f425
+  use-weighted-voting-in-a-poll: 67f47856cea704a0
   results: 67be1b997c112925
 title: 가중 투표
 title_source: 0b971991dfcacbab
 title_generated: 2f10f1e6de83dcd5
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ translated:
 4. 임시 저장된 투표에서 **투표자 관리**를 열어 개별 가중치를 조정하거나 투표자를 삭제한 다음 **투표 시작**을 선택하세요.
 
 투표가 시작되면 투표 가중치가 영구적으로 고정되고, 개별 표로 저장되는 대신 각 표가 가중 합계에 바로 더해집니다. 결과에는 선택지별 투표자 수 없이 가중 합계만 표시됩니다.
+
+익명 가중 투표가 진행 중인 동안에도 **투표자 관리**에서 투표자를 추가할 수 있습니다. 투표 시작 후 추가된 각 투표자에게는 현재 그룹 투표 가중치(그룹 멤버가 아닌 경우 `1`)가 부여되며, 이후 해당 투표에서는 이 가중치를 변경할 수 없습니다. 투표가 시작된 후 그룹에 참여한 사람에게 별도의 가중치를 부여해야 한다면, 투표에 추가하기 전에 그룹의 **멤버** 페이지에서 가중치를 설정하고, 가중치 `1`로 자동 추가되지 않도록 **나중에 이 그룹에 참여하는 사람에게도 투표권 부여**의 선택을 해제해 두세요.
 
 **투표자 관리**를 선택한 다음 이름 옆의 가중치를 선택해 한 투표자의 가중치를 변경하거나, **전체 투표 가중치 설정**을 선택해 모든 투표자의 가중치를 변경할 수 있습니다. 그룹에서 각 멤버의 가중치를 복사하거나 모두에게 같은 값을 부여할 수 있습니다. 그룹 멤버가 아닌 투표자에게는 가중치 `1`이 부여됩니다. 익명 가중 투표에서는 투표가 시작되기 전에만 투표 가중치를 변경할 수 있습니다.
 

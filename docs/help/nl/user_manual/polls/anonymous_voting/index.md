@@ -1,17 +1,17 @@
 ---
 title: Anoniem stemmen
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -29,7 +29,7 @@ generated:
   while-voting-is-open: bd10e0784a4142cd
   votes-cannot-be-changed: 103c65b001448bca
   why-anonymous-votes-do-not-have-reasons: 06aaae08f7750ba3
-  results-and-exports: 553372a73a850924
+  results-and-exports: f211b03b4537dec8
   participation-verification: da549f38db7742c8
   reminders: 34717b18d320ebb6
   what-coordinators-and-administrators-can-see: fcf15decc17ad31f
@@ -116,7 +116,7 @@ Nadat de peiling is gesloten, berekent Loomio het resultaat uit de losgekoppelde
 
 Loomio publiceert geen identificatiecodes van stemmen, volgorde van indiening of tijdstippen van indiening. Peilingexports bevatten alleen samengevoegde resultaten in plaats van een rij voor elke stem. De enige uitzondering is een gesloten STV-verkiezing, die voor een hertelling in BLT-formaat kan worden geëxporteerd. Een BLT-export bevat de rangschikkingen van kandidaten (gegroepeerd wanneer meerdere stembiljetten overeenkomen), zonder de identiteit van kiezers of metadata van stembiljetten.
 
-Wanneer [gewogen stemmen](/en/user_manual/polls/weighted_voting) ook is ingeschakeld voor een anonieme peiling, kun je kiezers toevoegen, individuele stemgewichten aanpassen of kiezers verwijderen in **Kiezers beheren** voordat het stemmen begint. Zodra het stemmen begint, worden de stemgewichten permanent vergrendeld en wordt elke inzending direct opgeteld bij de gewogen totalen voor elke optie in plaats van opgeslagen als een individueel stembiljet. Nadat de peiling is gesloten, toont het resultaat alleen gewogen totalen, zonder het aantal kiezers per optie.
+Wanneer [gewogen stemmen](/en/user_manual/polls/weighted_voting) ook is ingeschakeld voor een anonieme peiling, kun je individuele stemgewichten aanpassen of kiezers verwijderen in **Kiezers beheren** voordat het stemmen begint. Zodra het stemmen begint, worden de stemgewichten permanent vergrendeld en wordt elke inzending direct opgeteld bij de gewogen totalen voor elke optie in plaats van opgeslagen als een individueel stembiljet; kiezers die worden toegevoegd terwijl het stemmen open is, krijgen hun huidige groepsstemgewicht (of `1` als ze geen lid van de groep zijn). Nadat de peiling is gesloten, toont het resultaat alleen gewogen totalen, zonder het aantal kiezers per optie.
 
 Een anonieme peiling kan na het sluiten niet worden heropend.
 

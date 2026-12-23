@@ -5,7 +5,7 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -23,7 +23,7 @@ generated:
   while-voting-is-open: acd5c89a62f35fe8
   votes-cannot-be-changed: ef13382e9084667e
   why-anonymous-votes-do-not-have-reasons: '0964036291bf4edd'
-  results-and-exports: '08c8e0500b2e1e9c'
+  results-and-exports: 503108716d7cfb20
   participation-verification: 243e02dad4495170
   reminders: e5344614e9b52224
   what-coordinators-and-administrators-can-see: 53c9d4baf88e32f0
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 98df6e37cb94228b
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-23'
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,7 +116,7 @@ Uždarius apklausą, „Loomio“ apskaičiuoja rezultatus iš atskirtų balsų 
 
 „Loomio“ neskelbia balsų ID, pateikimo tvarkos ar pateikimo laiko. Apklausų eksportuose yra tik apibendrinti rezultatai, o ne po eilutę kiekvienam balsui. Vienintelė išimtis – uždaryti STV rinkimai, kuriuos galima eksportuoti BLT formatu perskaičiavimui. BLT eksporte pateikiami kandidatų reitingai (sugrupuoti, kai keli biuleteniai sutampa) be balsuotojų tapatybių ar biuletenių metaduomenų.
 
-Kai anoniminėje apklausoje taip pat įjungtas [svertinis balsavimas](/en/user_manual/polls/weighted_voting), prieš prasidedant balsavimui skiltyje **Tvarkyti balsuotojus** gali pridėti balsuotojų, koreguoti individualius svorius arba pašalinti balsuotojus. Prasidėjus balsavimui, svoriai užrakinami visam laikui, o kiekvienas pateiktas balsas pridedamas tiesiogiai prie kiekvienos parinkties svertinių sumų, užuot saugojus jį kaip atskirą biuletenį. Uždarius apklausą, rezultatuose rodomos tik svertinės sumos, be balsuotojų skaičiaus prie kiekvienos parinkties.
+Kai anoniminėje apklausoje taip pat įjungtas [svertinis balsavimas](/en/user_manual/polls/weighted_voting), prieš prasidedant balsavimui skiltyje **Tvarkyti balsuotojus** gali koreguoti individualius svorius arba pašalinti balsuotojus. Prasidėjus balsavimui, balsų svoriai užrakinami visam laikui, o kiekvienas pateiktas balsas pridedamas tiesiogiai prie kiekvienos parinkties svertinių sumų, užuot saugojus jį kaip atskirą biuletenį; visi balsuotojai, pridėti vykstant balsavimui, gauna savo dabartinį grupės balso svorį (arba `1`, jei nėra grupės nariai). Uždarius apklausą, rezultatuose rodomos tik svertinės sumos, be balsuotojų skaičiaus prie kiekvienos parinkties.
 
 Uždarytos anoniminės apklausos negalima vėl atidaryti.
 

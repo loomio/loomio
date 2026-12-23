@@ -1,17 +1,17 @@
 ---
 title: Anonyme Abstimmung
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -29,7 +29,7 @@ generated:
   while-voting-is-open: 261e14c3349cc8ab
   votes-cannot-be-changed: bdc6a2381af7a784
   why-anonymous-votes-do-not-have-reasons: 88915d03a526c74e
-  results-and-exports: 2c22dec680ef838a
+  results-and-exports: a19c76bd30cfb2f0
   participation-verification: b24191580c7eade2
   reminders: 229b2f29a527df20
   what-coordinators-and-administrators-can-see: f081886e3d48c939
@@ -116,7 +116,7 @@ Nachdem die Abstimmung beendet wurde, berechnet Loomio das Ergebnis aus den getr
 
 Loomio veröffentlicht keine Stimmenkennungen, keine Reihenfolge der Stimmabgabe und keine Zeitpunkte der Stimmabgabe. Exporte von Abstimmungen enthalten nur zusammengefasste Ergebnisse statt einer Zeile für jede Stimme. Die einzige Ausnahme ist eine beendete STV-Wahl, die für eine erneute Auszählung im BLT-Format exportiert werden kann. Ein BLT-Export listet die Rangfolgen der Kandidierenden auf, wobei übereinstimmende Stimmzettel zusammengefasst werden. Identitäten der Abstimmenden und Metadaten der Stimmzettel sind nicht enthalten.
 
-Wenn bei einer anonymen Abstimmung auch die [gewichtete Abstimmung](/en/user_manual/polls/weighted_voting) aktiviert ist, kannst du unter **Abstimmende verwalten** Abstimmende hinzufügen, einzelne Stimmgewichte anpassen oder Abstimmende entfernen, bevor die Abstimmung beginnt. Sobald die Abstimmung beginnt, werden die Stimmgewichte dauerhaft gesperrt und jede Stimmabgabe wird direkt zu den gewichteten Summen der jeweiligen Optionen addiert, statt als einzelner Stimmzettel gespeichert zu werden. Nachdem die Abstimmung beendet wurde, zeigt das Ergebnis nur die gewichteten Summen an, ohne die Anzahl der Abstimmenden pro Option.
+Wenn bei einer anonymen Abstimmung auch die [gewichtete Abstimmung](/en/user_manual/polls/weighted_voting) aktiviert ist, kannst du unter **Abstimmende verwalten** einzelne Stimmgewichte anpassen oder Abstimmende entfernen, bevor die Abstimmung beginnt. Sobald die Abstimmung beginnt, werden die Stimmgewichte dauerhaft gesperrt und jede Stimmabgabe wird direkt zu den gewichteten Summen der jeweiligen Optionen addiert, statt als einzelner Stimmzettel gespeichert zu werden; Abstimmende, die während der laufenden Abstimmung hinzugefügt werden, erhalten ihr aktuelles Stimmgewicht in der Gruppe (oder `1`, wenn sie kein Mitglied der Gruppe sind). Nachdem die Abstimmung beendet wurde, zeigt das Ergebnis nur die gewichteten Summen an, ohne die Anzahl der Abstimmenden pro Option.
 
 Eine anonyme Abstimmung kann nach ihrem Ende nicht wieder geöffnet werden.
 

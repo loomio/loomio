@@ -5,7 +5,7 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -23,7 +23,7 @@ generated:
   while-voting-is-open: 63f7f461ce1f4d20
   votes-cannot-be-changed: 4f134b865b8d7d35
   why-anonymous-votes-do-not-have-reasons: bcc026dec5061a9c
-  results-and-exports: '085e0dddc6327117'
+  results-and-exports: dab17100cfaca23c
   participation-verification: 185967140f04f50a
   reminders: 2206ae88f1e92a44
   what-coordinators-and-administrators-can-see: e6c343aeaec6de49
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 44bea24035977dda
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-23'
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,7 +116,7 @@ Pēc aptaujas slēgšanas Loomio aprēķina rezultātus no nodalītajām balsīm
 
 Loomio nepublicē balsu ID, iesniegšanas secību vai iesniegšanas laiku. Aptauju eksporta failos ir tikai apkopotie rezultāti, nevis atsevišķa rinda katrai balsij. Vienīgais izņēmums ir slēgtas STV vēlēšanas, kuras var eksportēt BLT formātā pārskaitīšanai. BLT eksportā ir uzskaitīti kandidātu sarindojumi (grupēti, ja vairāki biļeteni sakrīt) bez balsotāju identitātēm vai biļetenu metadatiem.
 
-Ja anonīmā aptaujā ir iespējota arī [svērtā balsošana](/en/user_manual/polls/weighted_voting), pirms balsošanas sākuma sadaļā **Pārvaldīt balsotājus** vari pievienot balsotājus, pielāgot atsevišķus svarus vai noņemt balsotājus. Tiklīdz balsošana tiek atvērta, svari tiek neatgriezeniski bloķēti, un katrs iesniegums tiek tieši pieskaitīts katra varianta svērtajām kopsummām, nevis saglabāts kā atsevišķs biļetens. Pēc aptaujas slēgšanas rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita pa variantiem.
+Ja anonīmā aptaujā ir iespējota arī [svērtā balsošana](/en/user_manual/polls/weighted_voting), pirms balsošanas sākuma sadaļā **Pārvaldīt balsotājus** vari pielāgot atsevišķus svarus vai noņemt balsotājus. Tiklīdz balsošana tiek atvērta, balsu svari tiek neatgriezeniski bloķēti, un katrs iesniegums tiek tieši pieskaitīts katra varianta svērtajām kopsummām, nevis saglabāts kā atsevišķs biļetens; visi balsotāji, kuri tiek pievienoti balsošanas laikā, saņem savu pašreizējo grupas balss svaru (vai `1`, ja viņi nav grupas dalībnieki). Pēc aptaujas slēgšanas rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita pa variantiem.
 
 Anonīmu aptauju pēc slēgšanas nevar atvērt no jauna.
 

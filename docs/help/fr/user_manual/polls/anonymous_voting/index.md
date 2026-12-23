@@ -1,17 +1,17 @@
 ---
 title: Vote anonyme
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -29,7 +29,7 @@ generated:
   while-voting-is-open: 249989ef9533e008
   votes-cannot-be-changed: 3130b8e1beb15f8b
   why-anonymous-votes-do-not-have-reasons: 7dd262513b424d8f
-  results-and-exports: 63fe5a47479b54b1
+  results-and-exports: 6fe5832580b27243
   participation-verification: d238b03d1f1d5513
   reminders: e367192e17329ac7
   what-coordinators-and-administrators-can-see: 2e96b0617400c5ff
@@ -116,7 +116,7 @@ Après la clôture du sondage, Loomio calcule les résultats à partir des votes
 
 Loomio ne publie ni les identifiants des votes, ni leur ordre de soumission, ni leurs heures de soumission. Les exports de sondages contiennent uniquement des résultats agrégés plutôt qu’une ligne pour chaque vote. La seule exception est une élection STV clôturée, qui peut être exportée au format BLT pour un recomptage. Un export BLT présente les classements des candidats, regroupés lorsque plusieurs bulletins présentent le même classement, sans l’identité des électeurs ni les métadonnées des bulletins.
 
-Lorsque le [vote pondéré](/en/user_manual/polls/weighted_voting) est également activé sur un sondage anonyme, vous pouvez ajouter des électeurs, ajuster les poids individuels ou retirer des électeurs dans **Gérer les électeurs** avant l’ouverture du vote. Dès l’ouverture du vote, les poids sont verrouillés de manière permanente et chaque vote soumis est ajouté directement aux totaux pondérés de chaque option plutôt que d’être stocké sous forme de bulletin individuel. Après la clôture du sondage, les résultats affichent uniquement les totaux pondérés, sans le nombre de votants par option.
+Lorsque le [vote pondéré](/en/user_manual/polls/weighted_voting) est également activé sur un sondage anonyme, vous pouvez ajuster les poids individuels ou retirer des électeurs dans **Gérer les électeurs** avant l’ouverture du vote. Dès l’ouverture du vote, les poids des votes sont verrouillés de manière permanente et chaque vote soumis est ajouté directement aux totaux pondérés de chaque option plutôt que d’être stocké sous forme de bulletin individuel ; les électeurs ajoutés pendant que le vote est ouvert reçoivent leur poids du vote actuel dans le groupe (ou `1` s’ils ne sont pas membres du groupe). Après la clôture du sondage, les résultats affichent uniquement les totaux pondérés, sans le nombre de votants par option.
 
 Un sondage anonyme ne peut pas être rouvert après sa clôture.
 

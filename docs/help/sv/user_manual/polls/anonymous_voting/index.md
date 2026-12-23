@@ -5,7 +5,7 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -23,7 +23,7 @@ generated:
   while-voting-is-open: d65bad442e5d6e85
   votes-cannot-be-changed: fa8dd85251a104bd
   why-anonymous-votes-do-not-have-reasons: 3df27031552db367
-  results-and-exports: 65a5dbb1002171bf
+  results-and-exports: 9a1a901fbaf67620
   participation-verification: 0f2129532f2b0254
   reminders: efc41cbf3628e3bf
   what-coordinators-and-administrators-can-see: 7d36ff21baab0c0a
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: d8c896284595acd4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-23'
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,7 +116,7 @@ När omröstningen har stängts beräknar Loomio resultatet från de fristående
 
 Loomio publicerar inte rösternas ID, inlämningsordning eller tidpunkter för inlämning. Exporter av omröstningar innehåller bara sammanställda resultat i stället för en rad per röst. Det enda undantaget är ett stängt STV-val, som kan exporteras i BLT-format för omräkning. En BLT-export visar kandidaternas rangordning (grupperad när flera valsedlar är likadana) utan väljarnas identiteter eller metadata om valsedlarna.
 
-När [viktad röstning](/en/user_manual/polls/weighted_voting) också är aktiverad för en anonym omröstning kan du lägga till väljare, justera enskilda röstvikter eller ta bort väljare under **Hantera väljare** innan röstningen öppnar. När röstningen väl har öppnat låses röstvikterna permanent och varje inlämnad röst läggs direkt till den viktade totalsumman för respektive alternativ i stället för att lagras som en enskild valsedel. När omröstningen har stängts visar resultatet bara viktade totalsummor, utan antal väljare per alternativ.
+När [viktad röstning](/en/user_manual/polls/weighted_voting) också är aktiverad för en anonym omröstning kan du justera enskilda röstvikter eller ta bort väljare under **Hantera väljare** innan röstningen öppnar. När röstningen väl har öppnat låses röstvikterna permanent och varje inlämnad röst läggs direkt till den viktade totalsumman för respektive alternativ i stället för att lagras som en enskild valsedel; väljare som läggs till medan röstningen är öppen får sin aktuella röstvikt i gruppen (eller `1` om de inte är medlemmar i gruppen). När omröstningen har stängts visar resultatet bara viktade totalsummor, utan antal väljare per alternativ.
 
 En anonym omröstning kan inte återöppnas efter att den har stängts.
 

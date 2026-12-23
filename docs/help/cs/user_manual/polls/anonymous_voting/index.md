@@ -5,7 +5,7 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -23,7 +23,7 @@ generated:
   while-voting-is-open: d331b5e37ca5cbb6
   votes-cannot-be-changed: bdeea3c029c9ec69
   why-anonymous-votes-do-not-have-reasons: 3a82fe7ab4b01223
-  results-and-exports: d9171879b344c27a
+  results-and-exports: 15155a65c591041d
   participation-verification: f10550255c7e8b95
   reminders: 255c083053887ab8
   what-coordinators-and-administrators-can-see: 5bff22ff8b8a727f
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: e275d144949dd51a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-23'
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,7 +116,7 @@ Po uzavření ankety Loomio vypočítá výsledky z oddělených hlasů a zobraz
 
 Loomio nezveřejňuje identifikátory hlasů, pořadí odevzdání ani časy odevzdání. Exporty anket obsahují pouze souhrnné výsledky, nikoli samostatný řádek pro každý hlas. Jedinou výjimkou jsou uzavřené volby STV, které lze exportovat ve formátu BLT pro přepočítání hlasů. Export BLT uvádí pořadí kandidátů na hlasovacích lístcích (shodné lístky jsou seskupené), bez totožnosti hlasujících a bez metadat hlasovacích lístků.
 
-Když je u anonymní ankety zároveň zapnuté [vážené hlasování](/en/user_manual/polls/weighted_voting), můžeš před zahájením hlasování v sekci **Spravovat hlasující** přidávat hlasující, upravovat jednotlivé váhy nebo hlasující odebírat. Po zahájení hlasování se váhy trvale uzamknou a každý odevzdaný hlas se přičte přímo k váženým součtům pro jednotlivé možnosti, místo aby se ukládal jako samostatný hlasovací lístek. Po uzavření ankety zobrazují výsledky pouze vážené součty, bez počtu hlasujících u jednotlivých možností.
+Když je u anonymní ankety zároveň zapnuté [vážené hlasování](/en/user_manual/polls/weighted_voting), můžeš před zahájením hlasování v sekci **Spravovat hlasující** upravovat jednotlivé váhy nebo hlasující odebírat. Po zahájení hlasování se váhy hlasů trvale uzamknou a každý odevzdaný hlas se přičte přímo k váženým součtům pro jednotlivé možnosti, místo aby se ukládal jako samostatný hlasovací lístek; hlasující přidaní během probíhajícího hlasování dostanou svou aktuální váhu hlasu ve skupině (nebo `1`, pokud nejsou členy skupiny). Po uzavření ankety zobrazují výsledky pouze vážené součty, bez počtu hlasujících u jednotlivých možností.
 
 Anonymní anketu nelze po uzavření znovu otevřít.
 

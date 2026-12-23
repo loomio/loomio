@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 690e7cad0a0a7613
   set-members-vote-weights: 9d1a5999e6499888
-  use-weighted-voting-in-a-poll: ce6dc7b99965d7f4
+  use-weighted-voting-in-a-poll: 903e1ebb90786b62
   results: 1da331961290d11c
 title: Votación ponderada
 title_source: 0b971991dfcacbab
 title_generated: 9c00eabb8b2b3ef6
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ Puedes combinar la votación ponderada con la [votación anónima](/en/user_manu
 4. Abre **Gestionar a los votantes** en el borrador de la encuesta para ajustar pesos individuales o eliminar votantes y luego selecciona **Abrir votación**.
 
 Una vez que se abre la votación, los pesos del voto se bloquean de forma permanente y cada voto se suma directamente a los totales ponderados en lugar de guardarse como un voto individual. Los resultados muestran solo los totales ponderados, sin el número de votantes por opción.
+
+Puedes seguir añadiendo votantes en **Gestionar a los votantes** mientras una encuesta anónima ponderada está abierta. Cada votante añadido después de abrirla recibe su peso del voto actual en el grupo (o `1` si no es miembro del grupo), y ese peso no se puede cambiar en la encuesta después. Si alguien se une al grupo después de que se abra la votación y necesita un peso personalizado, establece su peso en la página **Integrantes** del grupo antes de añadirlo a la encuesta y deja sin marcar **Dar votos también a quienes se unan a este grupo después** para que no se le añada automáticamente con un peso de `1`.
 
 Selecciona **Gestionar a los votantes** y luego selecciona el peso del voto junto al nombre de alguien para cambiar el peso de un votante, o selecciona **Establecer todos los pesos de voto** para cambiar el de todos. Puedes copiar del grupo el peso del voto de cada miembro o dar a todos el mismo valor. Los votantes que no son miembros del grupo reciben un peso del voto de `1`. En las encuestas anónimas ponderadas, los pesos del voto solo se pueden cambiar antes de que se abra la votación.
 

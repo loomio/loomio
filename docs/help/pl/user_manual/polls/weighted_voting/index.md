@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 9abf3f7f04756c33
   set-members-vote-weights: '001782d09878d8ca'
-  use-weighted-voting-in-a-poll: 0eb5dacb31fa3901
+  use-weighted-voting-in-a-poll: d783fa57084b6320
   results: 0fabd48b3f235aaa
 title: Głosowanie ważone
 title_source: 0b971991dfcacbab
 title_generated: 1437e8c9ffd70664
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ Możesz łączyć głosowanie ważone z [głosowaniem anonimowym](/en/user_manua
 4. Otwórz **Zarządzaj wyborcami** w szkicu ankiety, aby dostosować indywidualne wagi lub usunąć głosujących, a następnie wybierz **Otwórz głosowanie**.
 
 Po rozpoczęciu głosowania wagi głosów zostają na stałe zablokowane, a każdy głos jest doliczany bezpośrednio do sum ważonych, zamiast być zapisywanym jako pojedynczy głos. Wyniki pokazują wyłącznie sumy ważone, bez liczby głosujących dla poszczególnych opcji.
+
+Nadal możesz dodawać głosujących w sekcji **Zarządzaj wyborcami**, gdy anonimowa ankieta z głosowaniem ważonym jest otwarta. Każdy głosujący dodany po otwarciu otrzymuje swoją aktualną wagę głosu w grupie (lub `1`, jeśli nie jest członkiem grupy), a wagi tej nie można później zmienić w ankiecie. Jeśli ktoś dołączy do grupy po rozpoczęciu głosowania i potrzebuje niestandardowej wagi, ustaw wagę tej osoby na stronie **Członkowie** grupy przed dodaniem jej do ankiety i pozostaw opcję **Przyznaj głosy również osobom, które dołączą do tej grupy później** niezaznaczoną, aby nie została automatycznie dodana z wagą `1`.
 
 Wybierz **Zarządzaj wyborcami**, a następnie wybierz wagę obok imienia i nazwiska danej osoby, aby zmienić wagę głosu jednego głosującego, lub wybierz **Ustaw wszystkie wagi głosów**, aby zmienić wagi wszystkich. Możesz skopiować wagę każdego członka z grupy lub nadać wszystkim tę samą wartość. Głosujący, którzy nie są członkami grupy, otrzymują wagę `1`. W anonimowych ankietach z głosowaniem ważonym wagi głosów można zmieniać wyłącznie przed rozpoczęciem głosowania.
 

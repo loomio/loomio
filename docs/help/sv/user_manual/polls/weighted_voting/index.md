@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: b77ab2912141b84a
   set-members-vote-weights: e3bf3ea70ce0c177
-  use-weighted-voting-in-a-poll: 11ff4bb76bd776c3
+  use-weighted-voting-in-a-poll: d668918051b24120
   results: 97c26558501016de
 title: Viktad röstning
 title_source: 0b971991dfcacbab
 title_generated: 5403629e85828c8e
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 needs_review:
   results: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -61,6 +61,8 @@ Du kan kombinera viktad röstning med [anonym röstning](/en/user_manual/polls/a
 4. Öppna **Hantera väljare** i utkastet till omröstningen för att justera individuella röstvikter eller ta bort väljare, och välj sedan **Öppna omröstningen**.
 
 Så snart röstningen öppnar låses röstvikterna permanent och varje röst läggs direkt till i de viktade totalsummorna i stället för att sparas som en enskild röstsedel. Resultaten visar bara viktade totalsummor, utan antal väljare per alternativ.
+
+Du kan fortfarande lägga till väljare i **Hantera väljare** medan en anonym viktad omröstning är öppen. Varje väljare som läggs till efter att omröstningen har öppnat får sin nuvarande röstvikt i gruppen (eller `1` om personen inte är medlem i gruppen), och den röstvikten kan inte ändras i omröstningen efteråt. Om någon går med i gruppen efter att röstningen har öppnat och behöver en anpassad röstvikt, ange deras röstvikt på gruppens sida **Medlemmar** innan du lägger till dem i omröstningen, och lämna **Ge även röster till personer som går med i denna grupp senare** omarkerad så att de inte automatiskt läggs till med en röstvikt på `1`.
 
 Välj **Hantera väljare** och sedan röstvikten bredvid någons namn för att ändra en väljares röstvikt, eller välj **Ange alla röstvikter** för att ändra allas. Du kan kopiera varje medlems röstvikt från gruppen eller ge alla samma värde. Väljare som inte är medlemmar i gruppen får en röstvikt på `1`. I anonyma viktade omröstningar kan röstvikter bara ändras innan röstningen öppnar.
 

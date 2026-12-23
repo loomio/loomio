@@ -5,7 +5,7 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -23,7 +23,7 @@ generated:
   while-voting-is-open: aad1bf7309c962b0
   votes-cannot-be-changed: 4e735f220657e877
   why-anonymous-votes-do-not-have-reasons: 4ab5dbde015fef23
-  results-and-exports: ffc2a5ac69b67fe0
+  results-and-exports: 44313a5c51cead2d
   participation-verification: f676f3320c19e141
   reminders: eb4b0576d62ead45
   what-coordinators-and-administrators-can-see: 3ea357f846329b0b
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 3e2363e2c990f607
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-23'
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,7 +116,7 @@ source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 
 Loomio는 표의 ID, 제출 순서, 제출 시각을 공개하지 않습니다. 투표 내보내기에는 표마다 개별 행을 제공하는 대신 집계 결과만 포함합니다. 유일한 예외는 마감된 단기이양식 선거로, 재집계를 위해 BLT 형식으로 내보낼 수 있습니다. BLT 내보내기에는 후보자 선호 순위가 나열되며, 여러 표의 순위가 같으면 하나로 묶습니다. 투표자의 신원이나 표의 메타데이터는 포함되지 않습니다.
 
-익명 투표에서 [가중 투표](/en/user_manual/polls/weighted_voting)도 함께 사용하면 투표가 시작되기 전에 **투표자 관리**에서 투표자를 추가하거나 개별 가중치를 조정하거나 투표자를 삭제할 수 있습니다. 투표가 시작되면 가중치는 영구적으로 고정되며, 각 제출 내용은 개별 표로 저장되지 않고 각 선택지의 가중 합계에 바로 더해집니다. 투표가 마감되면 결과에는 선택지별 투표자 수 없이 가중 합계만 표시됩니다.
+익명 투표에서 [가중 투표](/en/user_manual/polls/weighted_voting)도 함께 사용하면 투표가 시작되기 전에 **투표자 관리**에서 개별 가중치를 조정하거나 투표자를 삭제할 수 있습니다. 투표가 시작되면 투표 가중치는 영구적으로 고정되며, 각 제출 내용은 개별 표로 저장되지 않고 각 선택지의 가중 합계에 바로 더해집니다. 투표가 진행되는 동안 추가된 투표자는 현재 그룹 투표 가중치(그룹 멤버가 아닌 경우 `1`)를 받습니다. 투표가 마감되면 결과에는 선택지별 투표자 수 없이 가중 합계만 표시됩니다.
 
 익명 투표는 마감 후 다시 열 수 없습니다.
 

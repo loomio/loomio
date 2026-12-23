@@ -5,7 +5,7 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -23,7 +23,7 @@ generated:
   while-voting-is-open: a8a988ca32c45855
   votes-cannot-be-changed: 15e9cde930838df7
   why-anonymous-votes-do-not-have-reasons: 94777a15eda9760a
-  results-and-exports: dc7ffd72e2992d23
+  results-and-exports: a43e59134cb95c02
   participation-verification: 37a3f8e62c907a4f
   reminders: 3e87d6a3ca2d871f
   what-coordinators-and-administrators-can-see: a6777712b51b69f4
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 45d344b741697a5e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-23'
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -116,7 +116,7 @@ Når afstemningen er lukket, beregner Loomio resultatet ud fra de adskilte stemm
 
 Loomio offentliggør ikke stemme-ID'er, rækkefølgen af stemmeafgivelsen eller tidspunkter for stemmeafgivelsen. Eksporter af afstemninger indeholder kun samlede resultater frem for en række for hver stemme. Den eneste undtagelse er et lukket STV-valg, som kan eksporteres i BLT-format til genoptælling. En BLT-eksport viser rangordningerne af kandidaterne (grupperet, når flere stemmesedler er ens) uden vælgernes identitet eller metadata om stemmesedlerne.
 
-Når [vægtet afstemning](/en/user_manual/polls/weighted_voting) også er aktiveret for en anonym afstemning, kan du tilføje vælgere, justere individuelle stemmevægte eller fjerne vælgere under **Administrer vælgere**, før afstemningen åbner. Når afstemningen åbner, låses stemmevægtene permanent, og hver afgivet stemme lægges direkte til de vægtede totaler for hver mulighed i stedet for at blive gemt som en enkelt stemmeseddel. Når afstemningen er lukket, viser resultatet kun de vægtede totaler uden antal vælgere pr. mulighed.
+Når [vægtet afstemning](/en/user_manual/polls/weighted_voting) også er aktiveret for en anonym afstemning, kan du justere individuelle stemmevægte eller fjerne vælgere under **Administrer vælgere**, før afstemningen åbner. Når afstemningen åbner, låses stemmevægtene permanent, og hver afgivet stemme lægges direkte til de vægtede totaler for hver mulighed i stedet for at blive gemt som en enkelt stemmeseddel; vælgere, der tilføjes, mens afstemningen er åben, får deres aktuelle stemmevægt i gruppen (eller `1`, hvis de ikke er medlem af gruppen). Når afstemningen er lukket, viser resultatet kun de vægtede totaler uden antal vælgere pr. mulighed.
 
 En anonym afstemning kan ikke genåbnes, når den er lukket.
 

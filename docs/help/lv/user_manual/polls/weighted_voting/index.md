@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 19be70450f987ad7
   set-members-vote-weights: 07df86f2d8a3e6f0
-  use-weighted-voting-in-a-poll: 0a58bc80dc1a4d10
+  use-weighted-voting-in-a-poll: 2ddf9fbfcada036f
   results: fb6fc0b45b3b3e57
 title: Svērtā balsošana
 title_source: 0b971991dfcacbab
 title_generated: 02ddbf03ff0d4ed8
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ Svērto balsošanu vari apvienot ar [anonīmo balsošanu](/en/user_manual/polls/
 4. Melnraksta aptaujā atver **Pārvaldīt balsotājus**, lai pielāgotu individuālos svarus vai noņemtu balsotājus, un pēc tam izvēlies **Atvērt balsošanu**.
 
 Kad balsošana ir atvērta, balsu svari tiek neatgriezeniski fiksēti un katra balss tiek pieskaitīta tieši svērtajām kopsummām, nevis saglabāta kā individuāls biļetens. Rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita par katru variantu.
+
+Kamēr anonīma svērtā aptauja ir atvērta, sadaļā **Pārvaldīt balsotājus** joprojām vari pievienot balsotājus. Katrs pēc atvēršanas pievienotais balsotājs saņem savu pašreizējo grupas balss svaru (vai `1`, ja viņš nav grupas dalībnieks), un pēc tam šo svaru aptaujā vairs nevar mainīt. Ja kāds pievienojas grupai pēc balsošanas atvēršanas un viņam nepieciešams pielāgots svars, iestati viņa svaru grupas lapā **Dalībnieki**, pirms pievieno viņu aptaujai, un atstāj neatzīmētu opciju **Piešķirt balsis arī cilvēkiem, kuri pievienosies šai grupai vēlāk**, lai viņš netiktu automātiski pievienots ar svaru `1`.
 
 Izvēlies **Pārvaldīt balsotājus** un pēc tam izvēlies svaru blakus kāda vārdam, lai mainītu viena balsotāja svaru, vai izvēlies **Iestatīt visus balss svarus**, lai mainītu svaru visiem. Vari nokopēt katra dalībnieka svaru no grupas vai piešķirt visiem vienādu vērtību. Balsotāji, kuri nav grupas dalībnieki, saņem svaru `1`. Anonīmās svērtajās aptaujās balsu svarus var mainīt tikai pirms balsošanas atvēršanas.
 

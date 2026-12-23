@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 9c9f0746e90be4a7
   set-members-vote-weights: '0726764038fe5708'
-  use-weighted-voting-in-a-poll: 2e339b3ea5ad1e28
+  use-weighted-voting-in-a-poll: 7139de515e3cff6e
   results: d66ccb601a43d1a3
 title: Vot ponderat
 title_source: 0b971991dfcacbab
 title_generated: d4742e98ab7f8a0d
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ Pots combinar el vot ponderat amb la [votació anònima](/en/user_manual/polls/a
 4. Obre **Gestiona els votants** a l'esborrany de l'enquesta per ajustar els pesos individuals o eliminar votants i, tot seguit, selecciona **Obre la votació**.
 
 Un cop s'obre la votació, els pesos dels vots es bloquegen permanentment i cada vot se suma directament als totals ponderats en lloc d'emmagatzemar-se com una papereta individual. Els resultats només mostren els totals ponderats, sense el recompte de votants per opció.
+
+Encara pots afegir votants a **Gestiona els votants** mentre una enquesta anònima amb vot ponderat està oberta. Cada votant afegit després de l'obertura rep el seu pes del vot actual al grup (o `1` si no és membre del grup), i aquest pes no es pot canviar a l'enquesta més endavant. Si algú s'uneix al grup després que s'obri la votació i necessita un pes personalitzat, estableix el seu pes a la pàgina **Membres** del grup abans d'afegir-lo a l'enquesta, i deixa desmarcada l'opció **Assigna vots també a qui s'uneixi a aquest grup més endavant** perquè no s'afegeixi automàticament amb un pes de `1`.
 
 Selecciona **Gestiona els votants** i després selecciona el pes al costat del nom d'algú per canviar el pes d'un votant, o selecciona **Estableix tots els pesos dels vots** per canviar el de tothom. Pots copiar el pes de cada membre del grup o donar el mateix valor a tothom. Els votants que no són membres del grup reben un pes de `1`. En les enquestes anònimes amb vot ponderat, els pesos dels vots només es poden canviar abans que s'obri la votació.
 

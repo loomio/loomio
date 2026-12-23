@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 05c6976a2059a073
   set-members-vote-weights: 9b5065b02a503136
-  use-weighted-voting-in-a-poll: 959ce95efac87dc4
+  use-weighted-voting-in-a-poll: bbc01a287ae9f308
   results: b53e41cb58b98630
 title: Vote pondéré
 title_source: 0b971991dfcacbab
 title_generated: 2f371212e65b0c61
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ Vous pouvez combiner le vote pondéré avec le [vote anonyme](/en/user_manual/po
 4. Ouvrez **Gérer les électeurs** sur le brouillon du sondage pour ajuster les poids individuels ou retirer des électeurs, puis sélectionnez **Ouvrir le vote**.
 
 Une fois le vote ouvert, les poids des votes sont verrouillés définitivement et chaque vote est ajouté directement aux totaux pondérés au lieu d’être enregistré comme un bulletin individuel. Les résultats affichent uniquement les totaux pondérés, sans le nombre d’électeurs par option.
+
+Vous pouvez toujours ajouter des électeurs dans **Gérer les électeurs** lorsqu’un sondage pondéré anonyme est ouvert. Chaque électeur ajouté après l’ouverture reçoit son poids du vote actuel dans le groupe (ou `1` s’il n’est pas membre du groupe), et ce poids ne peut plus être modifié sur le sondage par la suite. Si une personne rejoint le groupe après l’ouverture du vote et a besoin d’un poids personnalisé, définissez son poids du vote sur la page **Membres** du groupe avant de l’ajouter au sondage, et laissez **Attribuer aussi un vote aux personnes qui rejoignent ce groupe plus tard** décoché afin qu’elle ne soit pas automatiquement ajoutée avec un poids de `1`.
 
 Sélectionnez **Gérer les électeurs**, puis sélectionnez le poids du vote à côté du nom d’une personne pour modifier le poids du vote d’un électeur, ou sélectionnez **Définir tous les poids de vote** pour modifier celui de tous les électeurs. Vous pouvez copier le poids du vote de chaque membre depuis le groupe ou attribuer la même valeur à tout le monde. Les électeurs qui ne sont pas membres du groupe reçoivent un poids du vote de `1`. Pour les sondages pondérés anonymes, les poids des votes ne peuvent être modifiés qu’avant l’ouverture du vote.
 

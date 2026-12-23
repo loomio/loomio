@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: fc4c20a76aeac3fb
   set-members-vote-weights: f8f5788c57d411b2
-  use-weighted-voting-in-a-poll: 93c977b643dc6df1
+  use-weighted-voting-in-a-poll: 5c6f88180e9c4e8f
   results: 45cebc4640ec5bab
 title: Painotettu äänestys
 title_source: 0b971991dfcacbab
 title_generated: 6c6d53a110e6e406
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ Voit yhdistää painotetun äänestyksen ja [anonyymin äänestyksen](/en/user_m
 4. Avaa luonnoskyselyssä **Hallitse äänestäjiä** muokataksesi yksittäisiä äänipainoja tai poistaaksesi äänestäjiä ja valitse sitten **Avaa äänestys**.
 
 Kun äänestys alkaa, äänipainot lukittuvat pysyvästi ja jokainen ääni lisätään suoraan painotettuihin kokonaismääriin sen sijaan, että yksittäiset äänestysliput tallennettaisiin. Tuloksissa näkyvät vain painotetut kokonaismäärät ilman vaihtoehtokohtaisia äänestäjämääriä.
+
+Voit silti lisätä äänestäjiä kohdassa **Hallitse äänestäjiä**, kun anonyymi painotettu kysely on auki. Jokainen avaamisen jälkeen lisätty äänestäjä saa nykyisen ryhmän äänipainonsa (tai arvon `1`, jos hän ei ole ryhmän jäsen), eikä tätä äänipainoa voi muuttaa kyselyssä jälkikäteen. Jos joku liittyy ryhmään äänestyksen avaamisen jälkeen ja tarvitsee mukautetun äänipainon, aseta hänen äänipainonsa ryhmän **Jäsenet**-sivulla ennen kuin lisäät hänet kyselyyn, ja jätä **Anna ääni myös tähän ryhmään myöhemmin liittyville** valitsematta, jotta häntä ei lisätä automaattisesti äänipainolla `1`.
 
 Valitse **Hallitse äänestäjiä** ja sitten äänipaino henkilön nimen vierestä muuttaaksesi yhden äänestäjän äänipainoa, tai valitse **Aseta kaikki äänipainotukset** muuttaaksesi kaikkien äänipainoja. Voit kopioida kunkin jäsenen äänipainon ryhmästä tai antaa kaikille saman arvon. Äänestäjät, jotka eivät ole ryhmän jäseniä, saavat äänipainon `1`. Anonyymeissä painotetuissa kyselyissä äänipainoja voi muuttaa vain ennen äänestyksen avaamista.
 

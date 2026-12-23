@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 3e93dcac18860419
   set-members-vote-weights: 222fa7b354fd7f17
-  use-weighted-voting-in-a-poll: fe77ddca8628ff4e
+  use-weighted-voting-in-a-poll: 8a3f932f30ed4c4a
   results: 17b7eb83421be78e
 title: Voto ponderato
 title_source: 0b971991dfcacbab
 title_generated: bf17af91b8f4e433
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ Puoi combinare il voto ponderato con il [voto anonimo](/en/user_manual/polls/ano
 4. Apri **Gestisci gli elettori** nella bozza del sondaggio per modificare i singoli pesi o rimuovere elettori, poi seleziona **Apri la votazione**.
 
 Una volta aperta la votazione, i pesi di voto si bloccano definitivamente e ogni voto viene sommato direttamente nei totali ponderati anziché essere salvato come scheda individuale. I risultati mostrano solo i totali ponderati, senza il numero di elettori per opzione.
+
+Puoi comunque aggiungere elettori in **Gestisci gli elettori** mentre un sondaggio anonimo ponderato è aperto. Ogni elettore aggiunto dopo l'apertura riceve il proprio peso del voto attuale nel gruppo (o `1` se non è un membro del gruppo), e quel peso non può essere modificato successivamente nel sondaggio. Se qualcuno si unisce al gruppo dopo l'apertura della votazione e ha bisogno di un peso personalizzato, imposta il suo peso nella pagina **Membri** del gruppo prima di aggiungerlo al sondaggio e lascia deselezionata l'opzione **Assegna voti anche a chi si unisce a questo gruppo in seguito** in modo che non venga aggiunto automaticamente con un peso di `1`.
 
 Seleziona **Gestisci gli elettori**, poi seleziona il peso del voto accanto al nome di un elettore per modificarlo, oppure seleziona **Imposta tutti i pesi di voto** per modificare quello di tutti. Puoi copiare dal gruppo il peso del voto di ciascun membro oppure dare a tutti lo stesso valore. Gli elettori che non sono membri del gruppo ricevono un peso del voto di `1`. Nei sondaggi anonimi ponderati, i pesi di voto possono essere modificati solo prima dell'apertura della votazione.
 

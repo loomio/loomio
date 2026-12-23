@@ -1,17 +1,17 @@
 ---
 title: Névtelen szavazás
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
+  results-and-exports: 7cb4073c2a819582
   participation-verification: 8ece446d5acb8a61
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
@@ -29,7 +29,7 @@ generated:
   while-voting-is-open: 7604b313c0ec6cfb
   votes-cannot-be-changed: 57bb9827fe8f0e38
   why-anonymous-votes-do-not-have-reasons: 7ddc57348428c53e
-  results-and-exports: b847cc6d382b2e56
+  results-and-exports: c2056b7cc64dd355
   participation-verification: 244b5416bcc5b56c
   reminders: 234357493d6bf65d
   what-coordinators-and-administrators-can-see: 2cc05897d00305ab
@@ -116,7 +116,7 @@ A szavazás lezárása után a Loomio az elkülönített szavazatokból számít
 
 A Loomio nem teszi közzé a szavazatok azonosítóit, leadási sorrendjét vagy leadási időpontját. A szavazások exportjai csak összesített eredményeket tartalmaznak, nem pedig minden szavazathoz külön sort. Az egyetlen kivétel a lezárt STV-választás, amely újraszámláláshoz BLT formátumban exportálható. A BLT-export a jelöltek rangsorait sorolja fel, az egyező szavazólapokat csoportosítva, a szavazók személyazonossága és a szavazólapok metaadatai nélkül.
 
-Ha egy névtelen szavazásnál a [súlyozott szavazás](/en/user_manual/polls/weighted_voting) is engedélyezve van, a szavazás megnyitása előtt a **Szavazók kezelése** felületen hozzáadhatsz szavazókat, módosíthatod az egyéni súlyokat, vagy eltávolíthatsz szavazókat. Amint a szavazás megnyílik, a súlyok véglegesen zárolódnak, és minden leadott szavazat egyéni szavazólapként való tárolás helyett közvetlenül hozzáadódik az egyes lehetőségek súlyozott összesítéséhez. A szavazás lezárása után az eredmények csak a súlyozott összesítéseket mutatják, az egyes lehetőségekre jutó szavazószámok nélkül.
+Ha egy névtelen szavazásnál a [súlyozott szavazás](/en/user_manual/polls/weighted_voting) is engedélyezve van, a szavazás megnyitása előtt a **Szavazók kezelése** felületen módosíthatod az egyéni súlyokat vagy eltávolíthatsz szavazókat. Amint a szavazás megnyílik, a szavazati súlyok véglegesen zárolódnak, és minden leadott szavazat egyéni szavazólapként való tárolás helyett közvetlenül hozzáadódik az egyes lehetőségek súlyozott összesítéséhez; a szavazás nyitva tartása alatt hozzáadott szavazók az aktuális csoportbeli szavazati súlyukat kapják meg (vagy `1`-et, ha nem tagjai a csoportnak). A szavazás lezárása után az eredmények csak a súlyozott összesítéseket mutatják, az egyes lehetőségekre jutó szavazószámok nélkül.
 
 A névtelen szavazás a lezárása után nem nyitható újra.
 

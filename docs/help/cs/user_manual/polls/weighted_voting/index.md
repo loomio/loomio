@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 7e901ae76d30ea6d
   set-members-vote-weights: 34b49428058d247b
-  use-weighted-voting-in-a-poll: 188d2020b7790e29
+  use-weighted-voting-in-a-poll: 433313332aeb0599
   results: 58dd5dd69cec3ab4
 title: Vážené hlasování
 title_source: 0b971991dfcacbab
 title_generated: e3c8d29b358800f5
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ Vážené hlasování můžeš u těchto stejných typů anket zkombinovat s [an
 4. U konceptu ankety otevři **Spravovat hlasující**, uprav jednotlivé váhy nebo odeber hlasující a pak vyber **Otevřít hlasování**.
 
 Po zahájení hlasování se váhy hlasů trvale uzamknou a každý hlas se přičte přímo k váženým součtům, místo aby se uložil jako jednotlivý hlas. Výsledky zobrazují pouze vážené součty, bez počtu hlasujících u jednotlivých možností.
+
+I když je anonymní vážená anketa otevřená, můžeš v **Spravovat hlasující** stále přidávat hlasující. Každý hlasující přidaný po otevření dostane svou aktuální váhu hlasu ve skupině (nebo `1`, pokud není členem skupiny) a tuto váhu už pak v anketě nelze změnit. Pokud se někdo připojí ke skupině až po zahájení hlasování a potřebuje vlastní váhu, nastav mu ji na stránce skupiny **Členové** ještě před přidáním do ankety a nech nezaškrtnutou možnost **Přidělit hlas také lidem, kteří se ke skupině připojí později**, aby nebyl automaticky přidán s váhou `1`.
 
 Vyber **Spravovat hlasující** a pak vyber váhu vedle něčího jména, pokud chceš změnit váhu jednoho hlasujícího, nebo vyber **Nastavit všechny váhy hlasu**, pokud chceš změnit váhy všech. Můžeš zkopírovat váhu hlasu každého člena ze skupiny nebo všem přiřadit stejnou hodnotu. Hlasující, kteří nejsou členy skupiny, dostanou váhu hlasu `1`. U anonymních vážených anket lze váhy hlasů měnit pouze před zahájením hlasování.
 

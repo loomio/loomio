@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 293d7f7aee47e6d3
   set-members-vote-weights: 9320a72bba146ed6
-  use-weighted-voting-in-a-poll: a11d885f1e65435b
+  use-weighted-voting-in-a-poll: 31c1c6cfcdf7c907
   results: 23c4064068b7274e
 title: Gewogen stemmen
 title_source: 0b971991dfcacbab
 title_generated: ae4290c895e6ff10
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ Je kunt gewogen stemmen combineren met [anoniem stemmen](/en/user_manual/polls/a
 4. Open **Kiezers beheren** in de conceptpeiling om individuele stemgewichten aan te passen of kiezers te verwijderen, en selecteer daarna **Stemmen openen**.
 
 Zodra het stemmen begint, worden de stemgewichten permanent vergrendeld en wordt elke stem direct opgeteld bij de gewogen totalen in plaats van als een individuele stem te worden opgeslagen. De resultaten tonen alleen de gewogen totalen, zonder het aantal kiezers per optie.
+
+Je kunt nog steeds kiezers toevoegen in **Kiezers beheren** terwijl een anonieme gewogen peiling open is. Elke kiezer die na het openen wordt toegevoegd, krijgt het huidige groepsstemgewicht (of `1` als diegene geen lid van de groep is), en dat stemgewicht kan daarna niet meer in de peiling worden gewijzigd. Als iemand na het openen van het stemmen lid wordt van de groep en een aangepast stemgewicht nodig heeft, stel dan het stemgewicht in op de pagina **Leden** van de groep voordat je diegene aan de peiling toevoegt, en laat **Geef ook stemmen aan mensen die later lid worden van deze groep** uitgevinkt, zodat diegene niet automatisch met een stemgewicht van `1` wordt toegevoegd.
 
 Selecteer **Kiezers beheren** en vervolgens het stemgewicht naast de naam van een kiezer om dat stemgewicht te wijzigen, of selecteer **Alle stemgewichten instellen** om de stemgewichten van iedereen te wijzigen. Je kunt het stemgewicht van elk lid uit de groep kopiëren of iedereen dezelfde waarde geven. Kiezers die geen lid van de groep zijn, krijgen een stemgewicht van `1`. Bij anonieme gewogen peilingen kunnen stemgewichten alleen worden gewijzigd voordat het stemmen begint.
 

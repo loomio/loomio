@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 567d556259d6c7fa
   set-members-vote-weights: 12171f3499dd051e
-  use-weighted-voting-in-a-poll: 0fb47a2a5a9ee917
+  use-weighted-voting-in-a-poll: 752d6c4efae19c97
   results: 54a6caaae583e728
 title: Vægtet afstemning
 title_source: 0b971991dfcacbab
 title_generated: 28f8805cdd8c7ea6
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 needs_review:
   results: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -61,6 +61,8 @@ Du kan kombinere vægtet afstemning med [anonym afstemning](/en/user_manual/poll
 4. Åbn **Administrer vælgere** på kladdeafstemningen for at justere individuelle vægte eller fjerne vælgere, og vælg derefter **Åbn afstemning**.
 
 Når afstemningen åbner, låses stemmevægtene permanent, og hver stemme lægges direkte til de vægtede totaler i stedet for at blive gemt som en individuel stemmeseddel. Resultaterne viser kun vægtede totaler uden antal vælgere pr. mulighed.
+
+Du kan stadig tilføje vælgere i **Administrer vælgere**, mens en anonym vægtet afstemning er åben. Hver vælger, der tilføjes efter åbningen, får sin nuværende stemmevægt fra gruppen (eller `1`, hvis de ikke er medlem af gruppen), og den vægt kan ikke ændres i afstemningen bagefter. Hvis nogen slutter sig til gruppen, efter at afstemningen er åbnet, og har brug for en tilpasset vægt, skal du angive deres vægt på gruppens side **Medlemmer**, før du tilføjer dem til afstemningen, og lade **Giv også stemmer til personer, der slutter sig til denne gruppe senere** være umarkeret, så de ikke automatisk tilføjes med en vægt på `1`.
 
 Vælg **Administrer vælgere**, og vælg derefter vægten ud for en persons navn for at ændre en enkelt vælgers vægt, eller vælg **Angiv alle stemmevægte** for at ændre alles vægt. Du kan kopiere hvert medlems vægt fra gruppen eller give alle samme værdi. Vælgere, der ikke er medlemmer af gruppen, får en vægt på `1`. Ved anonyme vægtede afstemninger kan stemmevægte kun ændres, før afstemningen åbner.
 

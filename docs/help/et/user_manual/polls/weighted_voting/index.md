@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
+  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
   results: dedcfb0984f2df8e
 generated:
   introduction: 2f86728a42519ef4
   set-members-vote-weights: 44110aacc0ba3c08
-  use-weighted-voting-in-a-poll: 8e54424fdede8d72
+  use-weighted-voting-in-a-poll: 3b6963ced94001a7
   results: 4da5eb7dfe65d08f
 title: Kaalutud hääletamine
 title_source: 0b971991dfcacbab
 title_generated: 63e691652570e686
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-23'
 ---
 
 <!-- translation-section: introduction -->
@@ -59,6 +59,8 @@ Saad kombineerida kaalutud hääletamist [anonüümse hääletamisega](/en/user_
 4. Ava mustandhääletuses **Halda hääletajaid**, et kohandada individuaalseid kaale või eemaldada hääletajaid, ning vali seejärel **Ava hääletamine**.
 
 Kui hääletamine avaneb, lukustuvad hääle kaalud jäädavalt ja iga hääl lisatakse otse kaalutud kogusummadesse, mitte ei salvestata üksiku hääletussedelina. Tulemused näitavad ainult kaalutud kogusummasid ilma valikupõhiste hääletajate arvudeta.
+
+Saad endiselt lisada hääletajaid vaates **Halda hääletajaid**, kui anonüümne kaalutud hääletus on avatud. Iga pärast avamist lisatud hääletaja saab oma praeguse grupi hääle kaalu (või `1`, kui ta ei ole grupi liige) ning seda kaalu ei saa hääletuses hiljem muuta. Kui keegi liitub grupiga pärast hääletamise avamist ja vajab kohandatud kaalu, määra tema kaal grupi lehel **Liikmed** enne tema hääletusse lisamist ning jäta valik **Anna hääl ka neile, kes liituvad selle grupiga hiljem** märkimata, et teda ei lisataks automaatselt kaaluga `1`.
 
 Vali **Halda hääletajaid** ja seejärel kellegi nime kõrval olev kaal, et muuta ühe hääletaja kaalu, või vali **Määra kõigi hääle kaalud**, et muuta kõigi kaalu. Saad kopeerida iga liikme kaalu grupist või anda kõigile sama väärtuse. Hääletajad, kes ei ole grupi liikmed, saavad kaaluks `1`. Anonüümsetes kaalutud hääletustes saab hääle kaale muuta ainult enne hääletamise avamist.
 
