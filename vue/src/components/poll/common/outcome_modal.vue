@@ -55,7 +55,20 @@ export default {
   },
 
   computed: {
-    poll() { return this.outcome.poll(); }
+    poll() { return this.outcome.poll(); },
+
+    timeOptions() {
+      if (!this.poll.showResults() || !this.poll.results?.length) return this.options;
+
+      const scores = new Map(this.poll.results.map(({id, score}) => [id, score]));
+      return this.options.map(option => {
+        const score = scores.get(option.id);
+        if (option.id == null || !Number.isFinite(score)) return option;
+
+        const votes = this.poll.canRespondMaybe ? score / 2 : score;
+        return {...option, value: `${option.value} (${votes})`};
+      });
+    }
   },
 
   methods: {
@@ -113,7 +126,7 @@ v-card.poll-common-outcome-modal(
         .poll-common-calendar-invite--pad-top
           v-select.lmo-flex__grow(
             v-model='outcome.pollOptionId'
-            :items="options"
+            :items="timeOptions"
             item-value="id"
             item-title="value"
             :label="$t('poll_common_calendar_invite.poll_option_id')")
