@@ -25,6 +25,7 @@ function pollActions(overrides = {}) {
     openedAt: '2026-09-24T00:00:00Z',
     openingAt: null,
     config: () => ({has_options: true}),
+    outcome: () => null,
     isOpened() { return !!this.openedAt; },
     isScheduled() { return !!this.openingAt && !this.openedAt; },
     isDraft() { return !this.openedAt && !this.openingAt && !this.closedAt; },
