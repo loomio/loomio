@@ -24,5 +24,6 @@ Rails.application.config.after_initialize do
   EventBus.listen("loomio_hourly_tick") do |hour|
     CrmEventSyncJob.perform_later if Crm::EventRelay.enabled?
     DiscardExpiredTrialsWorker.perform_later if hour == 0
+    RefreshDisposableEmailDomainsJob.perform_later if hour == 3 && AppConfig.disposable_email_guard_enabled?
   end
 end
