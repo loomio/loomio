@@ -5,7 +5,13 @@ import { editor } from './editor.mjs';
 // the thread's activity panel.
 export async function openPollForm(page, template) {
   await page.locator('.activity-panel__add-poll').click();
-  await page.locator(`.decision-tools-card__template--${template}`).click();
+  const direct = page.locator(`.decision-tools-card__template--${template}`);
+  if (await direct.count() > 0) {
+    await direct.click();
+  } else {
+    await page.locator('.poll-common-templates-list__more-templates').click();
+    await page.locator(`.poll-templates-browse-page__template--${template}`).click();
+  }
 }
 
 export async function fillPollForm(page, { title = 'A new proposal', details = 'Some details', options = [] } = {}) {

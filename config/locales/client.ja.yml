@@ -2277,6 +2277,17 @@ ja:
     reuse_voting_options_and_settings: テンプレートを使うと、グループの誰でも投票の選択肢や説明、設定を再利用できます。保存前にサンプルの内容を確認し、新しいアンケートを始めるときにテンプレートを選びます
     export_xlsx: 結果をエクスポート (XLSX)
     export_csv: 結果をエクスポート (CSV)
+    poll_template_gallery: アンケートテンプレートギャラリー
+    poll_template_gallery_hint: テンプレートを選んでアンケートを始めるか、グループにコピーを追加してカスタマイズできます
+    poll_template_gallery_use_hint: テンプレートを選んでアンケートを始めます
+    custom_templates: カスタムテンプレート
+    custom_templates_hint: グループで作成したテンプレートです。取り除いたテンプレートもここに残るため、再度追加したり削除したりできます。
+    custom_templates_use_hint: グループで作成したテンプレート
+    browse_more_templates: 他のテンプレートを見る
+    add_to_group: グループに追加
+    in_your_group: グループに追加済み
+    default_templates_info: グループのアンケートテンプレートです。クリックして投票を始めるか、グループのプロセスに合わせて編集できます。
+    default_templates_gallery_info: Loomioには他にもさまざまな投票方法があります。アンケートテンプレートギャラリーから試したり追加したりできます。
   poll_common_attachment_form:
     label: 添付ファイル
   poll_common_add_option:

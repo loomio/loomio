@@ -89,6 +89,9 @@ zh_CN:
       disagree_prompt: 如何改进这项提案才能让您支持它？
       abstain_meaning: 选择不参与投票，或无法参与投票。
       abstain_prompt: 你为什么弃权，或者为什么觉得自己无法就此决定投票？
+      process_subtitle_v2: 就某项行动投赞同、弃权或不赞同票
+      process_introduction_v2: <p><strong>提案</strong>用于确认群组是否支持某项行动方案，或找出获得支持前需要改进的地方。参与者可以投赞同、弃权或不赞同票，并分享各自立场的理由。</p><p>与只在最后计票不同，投票期间提出的顾虑可以帮助您随时完善提案，从而做出更稳妥的决定。<a target="_blank" href="/docs/en/user_manual/polls/proposals">了解更多关于提案的信息</a>。</p>
+      details_v2: "<h3><strong>需要做出什么决定？</strong></h3><p></p><h3><strong>为什么这很重要？</strong></h3><p></p><h3><strong>您希望大家做什么？</strong></h3><p></p><p>请分享您的立场和理由。如果您不赞同，请说明需要做哪些调整才能获得您的支持。</p>"
     advice:
       process_subtitle: 就你需要做的决定寻求建议。
       process_introduction: <p>在需要做出决定时，向受影响的人或有专业知识的人寻求建议，以便为你的组织做出更好的决定。</p><ul><li><p>建议可以帮助您为您的组织做出更好的决策。</p></li><li><p>促进人际关系、学习机会和多元化意见的形成。</p></li><li><p>激发主动性和创造力，让工作更有趣。</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>了解更多关于咨询流程的信息</u></a>。</p>
@@ -207,6 +210,8 @@ zh_CN:
       details: <h3 id="what-is-this-poll-about"><strong>这个投票是关于什么的？</strong></h3><p></p><h3 id="why-is-this-important"><strong>为什么这很重要？</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>你要求人们做什么？</strong></h3><p></p><p>选择您喜欢的选项。</p>
       process_subtitle_v2: 通过单选或多选投票来衡量受欢迎程度
       process_introduction_v2: <p><strong>多项选择</strong>帮助您找出最受欢迎的选项。参与者从列表中选择，您可以设置单选或多选。</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">阅读更多关于多项选择的信息</a>。</p>
+      title_v2: 我们应该给新空间起什么名字？
+      process_subtitle_v3: 从列表中选择一个或多个选项
     score_poll:
       process_subtitle: 衡量每个选项的支持程度
       process_introduction: <p>当您想了解人们对每个选项的意愿、偏好或兴趣时，请使用评分投票。</p><p><span>参与者需要评估每个选项，并通过沿刻度移动滑块来评分。</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">阅读更多关于评分投票的信息</a>。</p>
@@ -269,6 +274,7 @@ zh_CN:
       no_meaning: 我不支持这项提议。
       no_prompt: 你为什么不支持这项提议？
       outcome_statement: "<p>感谢您参与此次多数投票。</p>"
+      process_introduction_v2: "<p><strong>多数决</strong>适用于需要明确门槛的直接决定——参与者投是、弃权或否，当达到法定人数且“是/否”票中半数以上为“是”时，提案即获通过。弃权票计入法定人数，但不会稀释投票结果。</p><p>如果需要充分处理顾虑并寻求共同点，可以考虑使用提案、同意或共识。</p>"
     stv:
       title: 选举委员会成员
       details: <h3 id="what-is-this-election-about"><strong>这次选举是为了什么？</strong></h3><p></p><h3 id="how-many-seats"><strong>要选出多少个席位？</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>候选人有哪些？</strong></h3><p></p><p>拖动候选人，按偏好顺序排列以投票。排名第 1 的是您最偏好的候选人。可以自行选择为多少位候选人排名。</p>

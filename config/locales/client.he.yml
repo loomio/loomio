@@ -2297,6 +2297,17 @@ he:
     reuse_voting_options_and_settings: תבניות מאפשרות לכל מי שבקבוצה להשתמש שוב באפשרויות ההצבעה, בהסברים ובהגדרות. יש לבדוק את התוכן לדוגמה לפני השמירה, ואז לבחור בתבנית כשפותחים סקר חדש
     export_xlsx: ייצוא תוצאות (XLSX)
     export_csv: ייצוא תוצאות (CSV)
+    poll_template_gallery: גלריית תבניות סקר
+    custom_templates: תבניות מותאמות אישית
+    custom_templates_hint: תבניות שנוצרו על ידי הקבוצה. תבניות שהוסרו נשמרות כאן כדי שניתן יהיה להוסיף אותן מחדש או למחוק אותן.
+    custom_templates_use_hint: תבניות שנוצרו על ידי הקבוצה
+    browse_more_templates: עיון בתבניות נוספות
+    add_to_group: הוספה לקבוצה
+    in_your_group: בקבוצה
+    default_templates_info: אלה תבניות הסקר של הקבוצה. ניתן ללחוץ על תבנית כדי לפתוח הצבעה, או לערוך תבנית כך שתתאים לתהליך של הקבוצה.
+    default_templates_gallery_info: יש דרכים נוספות להצביע ב-Loomio — ניתן לעיין בגלריית תבניות הסקר כדי לנסות או להוסיף אותן.
+    poll_template_gallery_hint: בחירה בתבנית לפתיחת סקר, או הוספת עותק לקבוצה להתאמה אישית
+    poll_template_gallery_use_hint: בחירה בתבנית לפתיחת סקר
   poll_common_attachment_form:
     label: קבצים מצורפים
   poll_common_add_option:

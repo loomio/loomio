@@ -2312,6 +2312,17 @@ es:
     reuse_voting_options_and_settings: Las plantillas permiten a cualquiera de tu grupo reutilizar opciones de voto, explicaciones y ajustes. Revisa el contenido de ejemplo antes de guardar y elige la plantilla al crear una nueva encuesta
     export_xlsx: Exportar resultados (XLSX)
     export_csv: Exportar resultados (CSV)
+    poll_template_gallery: Galería de plantillas de encuesta
+    poll_template_gallery_hint: Elige una plantilla para iniciar una encuesta, o añade una copia a tu grupo para personalizarla
+    poll_template_gallery_use_hint: Elige una plantilla para iniciar una encuesta
+    custom_templates: Plantillas personalizadas
+    custom_templates_hint: Plantillas creadas por tu grupo. Las plantillas quitadas se quedan aquí para que puedas volver a añadirlas o eliminarlas.
+    custom_templates_use_hint: Plantillas creadas por tu grupo
+    browse_more_templates: Explorar más plantillas
+    add_to_group: Añadir al grupo
+    in_your_group: En tu grupo
+    default_templates_info: Estas son las plantillas de encuesta de tu grupo. Haz clic en una para iniciar una votación, o edita una plantilla para adaptarla al proceso de tu grupo.
+    default_templates_gallery_info: 'Hay más formas de votar en Loomio: explora la Galería de plantillas de encuesta para probarlas o añadirlas.'
   poll_common_attachment_form:
     label: Adjuntos
   poll_common_add_option:

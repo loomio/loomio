@@ -70,6 +70,62 @@ class Api::V1::PollTemplatesControllerTest < ActionController::TestCase
     assert PollTemplateService.example_templates.any? { |template| template.key == 'question' }
   end
 
+  test "browse returns poll options, group_id, stv, and gallery proposal templates" do
+    stored = create_poll_template(
+      process_name: "Board Motion",
+      poll_options: [{ name: "Approve", icon: "agree" }, { name: "Reject", icon: "disagree" }]
+    )
+
+    sign_in @admin
+    get :browse, params: { group_id: @group.id }
+    assert_response :success
+
+    rows = JSON.parse(response.body)
+    stored_row = rows.find { |row| row["id"] == stored.id }
+    assert_equal @group.id, stored_row["group_id"]
+    assert_equal ["Approve", "Reject"], stored_row["poll_options"].pluck("name")
+
+    keys = rows.filter_map { |row| row["key"] }
+    assert_equal %w[proposal check consent consensus majority poll meeting ranked_choice score dot_vote stv event], keys
+    %w[advice gradients_of_agreement practice_proposal try_loomio question count].each do |unlisted_key|
+      refute_includes keys, unlisted_key
+    end
+
+    proposal_row = rows.find { |row| row["key"] == "proposal" }
+    assert_equal ["Agree", "Abstain", "Disagree"], proposal_row["poll_options"].pluck("name")
+    assert_equal true, proposal_row["in_group"]
+
+    majority_row = rows.find { |row| row["key"] == "majority" }
+    assert_equal ["Yes", "Abstain", "No"], majority_row["poll_options"].pluck("name")
+    assert_equal false, majority_row["in_group"]
+
+    # Removing a default template makes it show as not in_group in the gallery
+    @group.update!(hidden_poll_templates: ["proposal"])
+    stored.hide!(actor: @admin)
+    get :browse, params: { group_id: @group.id }
+    assert_response :success
+    reloaded_rows = JSON.parse(response.body)
+    assert_equal false, reloaded_rows.find { |row| row["key"] == "proposal" }["in_group"]
+    reloaded_stored = reloaded_rows.find { |row| row["id"] == stored.id }
+    assert_equal false, reloaded_stored["in_group"]
+    assert_equal true, reloaded_stored["hidden"]
+  end
+
+  test "browse marks legacy defaults in_group and proposal available to add for grandfathered groups" do
+    @group.update!(legacy_default_poll_templates: true, hidden_poll_templates: ["check"])
+
+    sign_in @admin
+    get :browse, params: { group_id: @group.id }
+    assert_response :success
+
+    rows = JSON.parse(response.body)
+    assert_equal false, rows.find { |row| row["key"] == "proposal" }["in_group"]
+    assert_equal false, rows.find { |row| row["key"] == "check" }["in_group"]
+    assert_equal true, rows.find { |row| row["key"] == "consensus" }["in_group"]
+    assert_equal true, rows.find { |row| row["key"] == "consent" }["in_group"]
+    assert_equal true, rows.find { |row| row["key"] == "majority" }["in_group"]
+  end
+
   # === SHOW ===
 
   test "show returns a template in user group" do

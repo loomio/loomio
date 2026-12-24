@@ -2301,6 +2301,17 @@ nl_NL:
     reuse_voting_options_and_settings: Met sjablonen kan iedereen in jouw groep stemopties, uitleg en instellingen hergebruiken. Bekijk de voorbeeldinhoud voordat je die bewaart en kies het sjabloon als je een nieuwe peiling start
     export_xlsx: Resultaten exporteren (XLSX)
     export_csv: Resultaten exporteren (CSV)
+    poll_template_gallery: Galerij met peilingsjablonen
+    poll_template_gallery_hint: Kies een sjabloon om een peiling te starten, of voeg een kopie toe aan je groep om deze aan te passen
+    poll_template_gallery_use_hint: Kies een sjabloon om een peiling te starten
+    custom_templates: Aangepaste sjablonen
+    custom_templates_hint: Sjablonen gemaakt door je groep. Verwijderde sjablonen blijven hier staan zodat je ze weer kunt toevoegen of definitief verwijderen.
+    custom_templates_use_hint: Sjablonen gemaakt door je groep
+    browse_more_templates: Meer sjablonen bekijken
+    add_to_group: Toevoegen aan groep
+    in_your_group: In je groep
+    default_templates_info: Dit zijn de peilingsjablonen van je groep. Klik op een sjabloon om te stemmen, of bewerk een sjabloon zodat het aansluit bij het proces van je groep.
+    default_templates_gallery_info: Er zijn meer manieren om te stemmen op Loomio — bekijk de galerij met peilingsjablonen om ze uit te proberen of toe te voegen.
   poll_common_attachment_form:
     label: Bijlagen
   poll_common_add_option:

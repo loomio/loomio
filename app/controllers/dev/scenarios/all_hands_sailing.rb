@@ -1618,7 +1618,7 @@ module Dev::Scenarios::AllHandsSailing
     DiscussionTemplateService.ensure_templates_materialized(ctx[:group])
     tpl = manual_content.dig("templates", "discussion_template")
     poll_template_ids = %w[check consent].map do |key|
-      source = PollTemplateService.default_templates.find { |t| t.key == key }
+      source = PollTemplateService.built_in_templates.find { |t| t.key == key }
       PollTemplate.create!(
         group: ctx[:group], author: ctx[:jo], poll_type: source.poll_type,
         process_name: source.process_name, process_subtitle: source.process_subtitle,

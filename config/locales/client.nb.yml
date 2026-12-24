@@ -2671,6 +2671,17 @@ nb:
     no_voting: Kun for diskusjon, stemmegivning er deaktivert
     export_xlsx: Eksporter resultat (XLSX)
     export_csv: Eksporter resultat (CSV)
+    poll_template_gallery: Galleri for avstemningsmaler
+    poll_template_gallery_hint: Velg en mal for å starte en avstemning, eller legg til en kopi i gruppen din for å tilpasse den
+    poll_template_gallery_use_hint: Velg en mal for å starte en avstemning
+    custom_templates: Egendefinerte maler
+    custom_templates_hint: Maler opprettet av gruppen din. Fjernede maler blir liggende her slik at du kan legge dem til igjen eller slette dem.
+    custom_templates_use_hint: Maler opprettet av gruppen din
+    browse_more_templates: Utforsk flere maler
+    add_to_group: Legg til i gruppe
+    in_your_group: I gruppen din
+    default_templates_info: Dette er gruppens avstemningsmaler. Klikk på én for å starte en avstemning, eller rediger en mal for å tilpasse den til gruppens prosess.
+    default_templates_gallery_info: Det finnes flere måter å stemme på i Loomio – utforsk galleriet for avstemningsmaler for å prøve eller legge dem til.
   poll_common_attachment_form:
     label: Vedlegg
   poll_common_add_option:

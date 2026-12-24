@@ -2301,6 +2301,17 @@ pl:
     reuse_voting_options_and_settings: Szablony pozwalają każdej osobie w twojej grupie ponownie użyć opcji ankiety, objaśnień i ustawień. Sprawdź przykładową treść przed zapisaniem, a potem wybierz szablon przy tworzeniu nowej ankiety
     export_xlsx: Eksportuj wyniki (XLSX)
     export_csv: Eksportuj wyniki (CSV)
+    poll_template_gallery: Galeria szablonów ankiet
+    poll_template_gallery_hint: Wybierz szablon, aby rozpocząć ankietę, lub dodaj kopię do swojej grupy, aby go dostosować
+    poll_template_gallery_use_hint: Wybierz szablon, aby rozpocząć ankietę
+    custom_templates: Własne szablony
+    custom_templates_hint: Szablony utworzone przez Twoją grupę. Usunięte szablony zostają tutaj, więc możesz dodać je z powrotem lub usunąć.
+    custom_templates_use_hint: Szablony utworzone przez Twoją grupę
+    browse_more_templates: Przeglądaj więcej szablonów
+    add_to_group: Dodaj do grupy
+    in_your_group: W Twojej grupie
+    default_templates_info: To szablony ankiet Twojej grupy. Kliknij jeden, aby rozpocząć głosowanie, lub edytuj szablon, aby dopasować go do procesu swojej grupy.
+    default_templates_gallery_info: W Loomio jest więcej sposobów głosowania — przejrzyj Galerię szablonów ankiet, aby je wypróbować lub dodać.
   poll_common_attachment_form:
     label: Załączniki
   poll_common_add_option:

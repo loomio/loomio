@@ -15,37 +15,52 @@ class Api::V1::PollTemplatesController < Api::V1::RestfulController
   end
 
   def browse
-    templates = PollTemplateService.default_templates + PollTemplateService.public_example_templates
+    group = params[:group_id].present? ? current_user.groups.find_by(id: params[:group_id]) : nil
+    default_keys = group ? PollTemplateService.default_templates(group: group).map(&:key) : PollTemplateService.default_templates.map(&:key)
+    active_default_keys = group ? default_keys - group.hidden_poll_templates : []
 
-    results = templates.map { |dt|
+    results = PollTemplateService.gallery_templates.map { |dt|
       {
         key: dt.key,
         poll_type: dt.poll_type,
         process_name: dt.process_name,
         process_subtitle: dt.process_subtitle,
+        poll_options: dt.poll_options.map { |o| o.slice("name", "icon") },
+        example: !default_keys.include?(dt.key),
+        in_group: active_default_keys.include?(dt.key),
         tags: dt.tags
       }
     }
 
-    if params[:group_id].present?
-      group = current_user.groups.find_by(id: params[:group_id])
-      if group
-        group_ids = [group.id]
-        group_ids << group.parent_id if group.parent_id && current_user.group_ids.include?(group.parent_id)
-
-        db_results = PollTemplate.kept.visible.where(group_id: group_ids).order(:group_id, :position).map { |dt|
-          {
-            id: dt.id,
-            key: dt.key,
-            poll_type: dt.poll_type,
-            process_name: dt.process_name,
-            process_subtitle: dt.process_subtitle,
-            group_name: dt.group.name,
-            tags: dt.tags || []
-          }
-        }
-        results = db_results + results
+    if group
+      group_templates = group.poll_templates.kept.order(:position).to_a
+      unless group.admins_or_moderators_include?(current_user)
+        group_templates.select! { |dt| !dt.hidden? || dt.author_id == current_user.id }
       end
+
+      parent_templates = if group.parent_id && current_user.group_ids.include?(group.parent_id)
+        PollTemplate.kept.visible.where(group_id: group.parent_id).order(:position).to_a
+      else
+        []
+      end
+
+      db_results = (group_templates + parent_templates).map { |dt|
+        {
+          id: dt.id,
+          key: dt.key,
+          group_id: dt.group_id,
+          author_id: dt.author_id,
+          poll_type: dt.poll_type,
+          process_name: dt.process_name,
+          process_subtitle: dt.process_subtitle,
+          poll_options: (dt.poll_options || []).map { |o| o.slice("name", "icon") },
+          group_name: dt.group.name,
+          in_group: dt.group_id == group.id && !dt.hidden?,
+          hidden: dt.hidden?,
+          tags: dt.tags || []
+        }
+      }
+      results = db_results + results
     end
 
     render root: false, json: results

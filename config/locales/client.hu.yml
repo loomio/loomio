@@ -2289,6 +2289,17 @@ hu:
     reuse_voting_options_and_settings: A sablonokkal a csoportod bármely tagja újra felhasználhatja a szavazási lehetőségeket, magyarázatokat és beállításokat. Mentés előtt nézd át a példatartalmat, majd új szavazás indításakor válaszd ki a sablont
     export_xlsx: Eredmények exportálása (XLSX)
     export_csv: Eredmények exportálása (CSV)
+    poll_template_gallery: Szavazási sablongaléria
+    poll_template_gallery_hint: Válassz sablont egy szavazás indításához, vagy adj hozzá egy másolatot a csoportodhoz a testreszabáshoz
+    poll_template_gallery_use_hint: Válassz sablont egy szavazás indításához
+    custom_templates: Egyedi sablonok
+    custom_templates_hint: A csoportod által létrehozott sablonok. Az eltávolított sablonok itt maradnak, így visszateheted vagy törölheted őket.
+    custom_templates_use_hint: A csoportod által létrehozott sablonok
+    browse_more_templates: További sablonok böngészése
+    add_to_group: Hozzáadás a csoporthoz
+    in_your_group: A csoportodban
+    default_templates_info: Ezek a csoportod szavazási sablonjai. Kattints egyre szavazás indításához, vagy szerkessz egy sablont a csoportod folyamatához igazítva.
+    default_templates_gallery_info: A Loomión többféleképpen is szavazhatsz — böngészd a Szavazási sablongalériát, hogy kipróbáld vagy hozzáadd őket.
   poll_common_attachment_form:
     label: Mellékletek
   poll_common_add_option:

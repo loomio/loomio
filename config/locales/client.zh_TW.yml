@@ -2304,6 +2304,17 @@ zh_TW:
     reuse_voting_options_and_settings: 範本讓群組中的任何人都能重複使用投票選項、說明和設定。儲存前先檢查範例內容，之後發起新投票時即可選用此範本
     export_xlsx: 匯出結果 (XLSX)
     export_csv: 匯出結果 (CSV)
+    poll_template_gallery: 投票範本庫
+    poll_template_gallery_hint: 選擇範本以發起投票，或複製到群組中自訂
+    poll_template_gallery_use_hint: 選擇範本以發起投票
+    custom_templates: 自訂範本
+    custom_templates_hint: 群組建立的範本。已移除的範本會保留於此，方便您重新加入或刪除。
+    custom_templates_use_hint: 群組建立的範本
+    browse_more_templates: 瀏覽更多範本
+    add_to_group: 加入群組
+    in_your_group: 已在群組中
+    default_templates_info: 這是群組的投票範本。點選任一範本即可發起投票，或編輯範本以符合群組的流程。
+    default_templates_gallery_info: Loomio 提供更多投票方式——瀏覽投票範本庫以試用或加入。
   poll_common_attachment_form:
     label: 附件
   poll_common_add_option:

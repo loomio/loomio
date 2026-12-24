@@ -2671,6 +2671,17 @@ cs:
     no_voting: Jen pro diskusi, hlasování vypnuto
     export_xlsx: Exportovat výsledky (XLSX)
     export_csv: Exportovat výsledky (CSV)
+    poll_template_gallery: Galerie šablon anket
+    poll_template_gallery_hint: Vyber šablonu pro zahájení ankety, nebo přidej kopii do své skupiny a uprav si ji
+    poll_template_gallery_use_hint: Vyber šablonu pro zahájení ankety
+    custom_templates: Vlastní šablony
+    custom_templates_hint: Šablony vytvořené tvou skupinou. Odebrané šablony zůstávají tady, takže je můžeš přidat zpět nebo smazat.
+    custom_templates_use_hint: Šablony vytvořené tvou skupinou
+    browse_more_templates: Procházet další šablony
+    add_to_group: Přidat do skupiny
+    in_your_group: Ve tvé skupině
+    default_templates_info: Toto jsou šablony anket tvé skupiny. Kliknutím na některou zahájíš hlasování, nebo šablonu uprav podle procesu své skupiny.
+    default_templates_gallery_info: V Loomio existuje více způsobů hlasování — projdi Galerii šablon anket a vyzkoušej je nebo je přidej.
   poll_common_attachment_form:
     label: Přílohy
   poll_common_add_option:

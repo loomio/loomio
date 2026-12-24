@@ -519,6 +519,9 @@ he:
       disagree_prompt: כיצד ניתן לשפר את ההצעה הזו כדי שתוכלו לתמוך בה?
       abstain_meaning: בוחרים שלא, או לא מסוגלים להצביע על החלטה זו.
       abstain_prompt: מדוע אתה נמנע, או שאינך מרגיש מסוגל להצביע על החלטה זו?
+      process_subtitle_v2: להצביע מסכים/ה, נמנע/ת או לא מסכים/ה על פעולה
+      process_introduction_v2: <p><strong>הצעה</strong> משמשת לאישור תמיכה בדרך פעולה, או להצפת מה שדורש שיפור לפני שהקבוצה תוכל לתמוך בה. המשתתפים מצביעים מסכים/ה, נמנע/ת או לא מסכים/ה ויכולים לשתף את הנימוק לעמדתם.</p><p>במקום רק לספור קולות בסוף, חששות שעולים במהלך ההצבעה מאפשרים לדייק את ההצעה תוך כדי תנועה ולהגיע להחלטה חזקה יותר. <a target="_blank" href="/docs/en/user_manual/polls/proposals">לקריאה נוספת על הצעות</a>.</p>
+      details_v2: "<h3><strong>מהי ההחלטה שיש לקבל?</strong></h3><p></p><h3><strong>למה זה חשוב?</strong></h3><p></p><h3><strong>מה מבקשים מאנשים לעשות?</strong></h3><p></p><p>יש לשתף את העמדה והנימוק. במקרה של אי-הסכמה, יש להסביר מה צריך להשתנות כדי לתמוך בהצעה.</p>"
     advice:
       process_subtitle: בקשו ייעוץ לגבי החלטה שאתם צריכים לקבל
       process_introduction: <p style=";text-align:right;direction:rtl">פנו לייעוץ בנוגע להחלטה שעליכם לקבל, בעזרת אנשים המושפעים או בעלי מומחיות, כדי שתוכלו לקבל החלטה טובה יותר עבור הארגון שלכם.</p><ul style=";text-align:right;direction:rtl"><li style=";text-align:right;direction:rtl"><p style=";text-align:right;direction:rtl"> ייעוץ יעזור לך לקבל החלטות טובות יותר עבור הארגון שלך.</p></li><li style=";text-align:right;direction:rtl"><p style=";text-align:right;direction:rtl"> לטפח קשרים, הזדמנויות למידה ותשומות מגוונות.</p></li><li style=";text-align:right;direction:rtl"><p style=";text-align:right;direction:rtl"> לעודד יוזמה ויצירתיות, ועבודה מהנה יותר.</p></li></ul><p style=";text-align:right;direction:rtl"> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>קראו עוד על תהליך הייעוץ</u></a> .</p>
@@ -637,6 +640,8 @@ he:
       details: <h3 id="what-is-this-poll-about" style=";text-align:right;direction:rtl"><strong>על מה הסקר הזה?</strong></h3><p style=";text-align:right;direction:rtl"></p><h3 id="why-is-this-important" style=";text-align:right;direction:rtl"> <strong>למה זה חשוב?</strong></h3><p style=";text-align:right;direction:rtl"></p><h3 id="what-are-you-asking-people-to-do" style=";text-align:right;direction:rtl"> <strong>מה אתה מבקש מאנשים לעשות?</strong></h3><p style=";text-align:right;direction:rtl"></p><p style=";text-align:right;direction:rtl"> בחר את האפשרות/ות שאתה מעדיף/ה.</p>
       process_subtitle_v2: מדוד פופולריות באמצעות סקר בחירה יחידה או מרובה בחירות
       process_introduction_v2: <p><strong>בחירה מרובה</strong> מסייעת למצוא את האפשרות הפופולרית ביותר. המשתתפים בוחרים מתוך רשימה — ניתן להגדיר אם לבחור באפשרות אחת או במספר אפשרויות.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">למידע נוסף על בחירה מרובה</a>.</p>
+      title_v2: איך נקרא למרחב החדש?
+      process_subtitle_v3: בחירת אפשרות אחת או יותר מרשימה
     score_poll:
       process_subtitle: מדוד את מידת התמיכה בכל אפשרות
       process_introduction: <p style=";text-align:right;direction:rtl">השתמשו בסקר ניקוד כשתרצו לסקור אנשים לגבי רצונם, העדפתם או תחומי העניין שלהם בכל אפשרות.</p><p style=";text-align:right;direction:rtl"> <span>המשתתפים מתבקשים להעריך כל אפשרות ולהקצות ציון על ידי הזזת מחוון לאורך סולם.</span></p><p style=";text-align:right;direction:rtl"> <span>התוצאות מוצגות בצורה גרפית יחד עם טבלה עבור כל אפשרות המציגה את סך הנקודות, ממוצע הנקודות ומספר המצביעים.</span></p><p style=";text-align:right;direction:rtl"> הגדרות מתקדמות כוללות 'הצבעות אנונימיות' ו'הצג אפשרויות בסדר אקראי' - הגדרות המשמשות בדרך כלל עבור סקר ניקוד כדי להפחית הטיה בהצבעה.</p><p style=";text-align:right;direction:rtl"> <a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">קרא עוד על סקר ניקוד</a> .</p>
@@ -699,6 +704,7 @@ he:
       no_meaning: אני לא תומך בהצעה הזו
       no_prompt: למה אתם לא תומכים בהצעה הזו?
       outcome_statement: <p style=";text-align:right;direction:rtl">תודה על השתתפותך בהצבעת הרוב הזו.</p>
+      process_introduction_v2: <p><strong>רוב</strong> מתאים להחלטות פשוטות שדורשות רף ברור — המשתתפים מצביעים כן, נמנע/ת או לא, וההצעה עוברת כשמושג מניין חוקי ויותר ממחצית קולות ה"כן"/"לא" הם "כן". קולות ההימנעות נספרים במניין מבלי לדלל את התוצאה.</p><p>להחלטות שבהן חשוב לעבד חששות ולמצוא מכנה משותף, כדאי לשקול הצעה, הסכמה או קונצנזוס.</p>
     stv:
       title: בחירת חברי ועדה
       details: <h3 id="what-is-this-election-about" style=";text-align:right;direction:rtl"><strong>על מה הבחירות האלה?</strong></h3><p style=";text-align:right;direction:rtl"></p><h3 id="how-many-seats" style=";text-align:right;direction:rtl"> <strong>כמה מושבים מתמלאים?</strong></h3><p style=";text-align:right;direction:rtl"></p><h3 id="who-are-the-candidates" style=";text-align:right;direction:rtl"> <strong>מי הם המועמדים?</strong></h3><p style=";text-align:right;direction:rtl"></p><p style=";text-align:right;direction:rtl"> הצביעו על ידי גרירת מועמדים לסדר המועדף עליכם. דירוג 1 הוא המועמד המועדף עליכם ביותר. אתם יכולים לדרג כמה מועמדים שתרצו.</p>

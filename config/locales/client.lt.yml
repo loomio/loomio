@@ -2671,6 +2671,17 @@ lt:
     no_voting: Tik diskusijai, balsavimas išjungtas
     export_xlsx: Eksportuoti rezultatus (XLSX)
     export_csv: Eksportuoti rezultatus (CSV)
+    poll_template_gallery: Apklausų šablonų galerija
+    poll_template_gallery_hint: Pasirink šabloną apklausai pradėti arba pridėk kopiją į savo grupę, kad galėtum pritaikyti
+    poll_template_gallery_use_hint: Pasirink šabloną apklausai pradėti
+    custom_templates: Pasirinktiniai šablonai
+    custom_templates_hint: Tavo grupės sukurti šablonai. Pašalinti šablonai lieka čia, kad galėtum juos vėl pridėti arba ištrinti.
+    custom_templates_use_hint: Tavo grupės sukurti šablonai
+    browse_more_templates: Naršyti daugiau šablonų
+    add_to_group: Pridėti į grupę
+    in_your_group: Tavo grupėje
+    default_templates_info: Tai tavo grupės apklausų šablonai. Spustelėk vieną, kad pradėtum balsavimą, arba redaguok šabloną pagal savo grupės procesą.
+    default_templates_gallery_info: "„Loomio“ siūlo daugiau balsavimo būdų – naršyk Apklausų šablonų galerijoje, kad juos išbandytum ar pridėtum."
   poll_common_attachment_form:
     label: Priedai
   poll_common_add_option:

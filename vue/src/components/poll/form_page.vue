@@ -58,31 +58,39 @@ export default {
       });
     }
 
+    const templateKey = this.$route.query.template_key;
+    const pollTemplateId = parseInt(this.$route.query.poll_template_id, 10);
+    const templateRef = Number.isNaN(pollTemplateId) ? templateKey : pollTemplateId;
+
     if (discussionId = parseInt(this.$route.query.discussion_id)) {
       this.loading = true;
-      Records.discussions.findOrFetchById(discussionId).then(discussion => {
+      Records.discussions.findOrFetchById(discussionId).then(async discussion => {
         this.topic = discussion.topic();
         this.group = discussion.group();
-        this.loading = false;
-      });
-    }
-
-    const templateKey = this.$route.query.template_key;
-    if (groupId = parseInt(this.$route.query.group_id)) {
+        if (templateRef) {
+          const template = await Records.pollTemplates.findOrFetchByKeyOrId(templateRef);
+          if (template) {
+            this.poll = template.buildPoll();
+            this.poll.topicId = discussion.topicId;
+            this.poll.groupId = discussion.groupId;
+          }
+        }
+      }).catch(error => EventBus.$emit('pageError', error)).finally(() => { this.loading = false; });
+    } else if (groupId = parseInt(this.$route.query.group_id)) {
       this.loading = true;
       Records.groups.findOrFetchById(groupId).then(async group => {
         this.group = group;
-        if (templateKey) {
-          const template = await Records.pollTemplates.findOrFetchByKeyOrId(templateKey);
+        if (templateRef) {
+          const template = await Records.pollTemplates.findOrFetchByKeyOrId(templateRef);
           if (template) {
             this.poll = template.buildPoll();
             this.poll.groupId = groupId;
           }
         }
       }).catch(error => EventBus.$emit('pageError', error)).finally(() => { this.loading = false; });
-    } else if (templateKey) {
+    } else if (templateRef) {
       this.loading = true;
-      Records.pollTemplates.findOrFetchByKeyOrId(templateKey).then(template => {
+      Records.pollTemplates.findOrFetchByKeyOrId(templateRef).then(template => {
         if (template) {
           this.poll = template.buildPoll();
         }

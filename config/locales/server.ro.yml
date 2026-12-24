@@ -507,6 +507,9 @@ ro:
       disagree_prompt: Cum ar putea fi îmbunătățită această propunere astfel încât să o puteți susține?
       abstain_meaning: Alegând să nu votez sau incapacitatea de a vota asupra acestei decizii.
       abstain_prompt: De ce vă abțineți sau nu vă simțiți în măsură să votați asupra acestei decizii?
+      process_subtitle_v2: Votează De acord, Abținere sau Dezacord pentru o acțiune
+      process_introduction_v2: <p><strong>Propunerea</strong> se folosește pentru a confirma sprijinul pentru o acțiune sau pentru a scoate la iveală ce trebuie îmbunătățit înainte ca grupul să o susțină. Participanții votează De acord, Abținere sau Dezacord și pot explica motivul poziției lor.</p><p>În loc să numeri doar voturile la final, îngrijorările ridicate în timpul votării îți permit să îmbunătățești propunerea pe parcurs și să ajungi la o decizie mai solidă. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Citește mai multe despre Propuneri</a>.</p>
+      details_v2: "<h3><strong>Ce decizie trebuie să iei?</strong></h3><p></p><h3><strong>De ce este important?</strong></h3><p></p><h3><strong>Ce le ceri oamenilor să facă?</strong></h3><p></p><p>Spune care este poziția ta și de ce. Dacă ești în dezacord, explică ce ar trebui să se schimbe ca să poți susține asta.</p>"
     advice:
       process_subtitle: Cereți sfaturi cu privire la o decizie pe care trebuie să o luați
       process_introduction: <p>Cereți sfaturi cu privire la o decizie pe care trebuie să o luați, cu sfatul persoanelor afectate sau care au expertiză, astfel încât să puteți lua o decizie mai bună pentru organizația dumneavoastră.</p><ul><li><p> Sfaturile te ajută să iei o decizie mai bună pentru organizația ta.</p></li><li><p> Să cultivăm relații, oportunități de învățare și contribuții diverse.</p></li><li><p> Stimulează inițiativa și creativitatea și oferă o muncă mai plăcută.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Citiți mai multe despre procesul de consiliere</u></a> .</p>
@@ -625,6 +628,8 @@ ro:
       details: <h3 id="what-is-this-poll-about"><strong>Despre ce este vorba în acest sondaj?</strong></h3><p></p><h3 id="why-is-this-important"> <strong>De ce este important acest lucru?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"> <strong>Ce le ceri oamenilor să facă?</strong></h3><p></p><p> Alegeți opțiunea (opțiunile) pe care le preferați.</p>
       process_subtitle_v2: Măsoară popularitatea cu un sondaj cu una sau mai multe variante
       process_introduction_v2: <p><strong>Alegere multiplă</strong> te ajută să găsești cea mai populară opțiune. Participanții aleg dintr-o listă — poți configura dacă selectează una sau mai multe opțiuni.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Citește mai multe despre Alegere multiplă</a>.</p>
+      title_v2: Cum să numim noul spațiu?
+      process_subtitle_v3: Alege una sau mai multe opțiuni dintr-o listă
     score_poll:
       process_subtitle: Măsurați gradul de susținere pentru fiecare opțiune
       process_introduction: <p>Folosește Sondajul Scor atunci când vrei să-i chestionezi pe oameni despre dorințele, preferințele sau interesul lor pentru fiecare opțiune.</p><p> <span>Participanții sunt rugați să evalueze fiecare opțiune și să atribuie un scor mutând un cursor de-a lungul unei scale.</span></p><p> <span>Rezultatele sunt afișate grafic, împreună cu un tabel pentru fiecare opțiune, care arată totalul punctelor, media punctelor și numărul de alegători.</span></p><p> Setările avansate includ „Voturile sunt anonime” și „Afișează opțiunile în ordine aleatorie” - utilizate în mod obișnuit pentru sondajul Scor pentru a reduce orice părtinire a votului.</p><p> <a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Citește mai multe despre Sondajul de scor</a> .</p>
@@ -687,6 +692,7 @@ ro:
       no_meaning: Nu susțin această propunere
       no_prompt: De ce nu susțineți această propunere?
       outcome_statement: "<p>Mulțumesc pentru participarea la acest vot majoritar.</p>"
+      process_introduction_v2: "<p><strong>Majoritatea</strong> este pentru decizii simple care au nevoie de un prag clar — participanții votează Da, Abținere sau Nu, iar propunerea trece când se atinge cvorumul și mai mult de jumătate din voturile Da/Nu sunt Da. Abținerile se iau în calcul pentru cvorum fără a dilua rezultatul.</p><p>Pentru deciziile în care este important să discutați îngrijorările și să găsiți un teren comun, ia în considerare Propunere, Consimțământ sau Consens.</p>"
     stv:
       title: Alegeți membrii comitetului
       details: <h3 id="what-is-this-election-about"><strong>Despre ce este vorba în aceste alegeri?</strong></h3><p></p><h3 id="how-many-seats"> <strong>Câte locuri se ocupă?</strong></h3><p></p><h3 id="who-are-the-candidates"> <strong>Cine sunt candidații?</strong></h3><p></p><p> Votați trăgând candidații în ordinea preferată. Locul 1 este candidatul preferat. Puteți clasa oricât de mulți sau de puțini candidați doriți.</p>

@@ -86,7 +86,6 @@ export default {
               this.pollTemplate = Records.pollTemplates.find(key);
               if (this.pollTemplate) {
                 this.sourceProcessName = this.pollTemplate.processName;
-                this.pollTemplate.processName = null;
                 this.pollTemplate.groupId = this.group.id;
                 this.pollTemplate.example = false;
               } else {

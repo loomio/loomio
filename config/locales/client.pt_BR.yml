@@ -2322,6 +2322,17 @@ pt_BR:
     reuse_voting_options_and_settings: Os modelos permitem que qualquer pessoa do seu grupo reutilize opções de voto, explicações e configurações. Revise o conteúdo de exemplo antes de salvar e escolha o modelo ao iniciar uma nova enquete
     export_xlsx: Exportar resultados (XLSX)
     export_csv: Exportar resultados (CSV)
+    poll_template_gallery: Galeria de modelos de enquete
+    poll_template_gallery_hint: Escolha um modelo para iniciar uma enquete ou adicione uma cópia ao seu grupo para personalizá-lo
+    poll_template_gallery_use_hint: Escolha um modelo para iniciar uma enquete
+    custom_templates: Modelos personalizados
+    custom_templates_hint: Modelos criados pelo seu grupo. Modelos removidos ficam aqui para que você possa adicioná-los novamente ou excluí-los.
+    custom_templates_use_hint: Modelos criados pelo seu grupo
+    browse_more_templates: Explorar mais modelos
+    add_to_group: Adicionar ao grupo
+    in_your_group: No seu grupo
+    default_templates_info: Estes são os modelos de enquete do seu grupo. Clique em um para iniciar uma votação ou edite um modelo para adaptá-lo ao processo do seu grupo.
+    default_templates_gallery_info: Há mais formas de votar no Loomio — explore a Galeria de modelos de enquete para testá-las ou adicioná-las.
   poll_common_attachment_form:
     label: Anexos
   poll_common_add_option:

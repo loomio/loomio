@@ -2671,6 +2671,17 @@ lv:
     no_voting: Tikai diskusijai, balsošana atspējota
     export_xlsx: Eksportēt rezultātus (XLSX)
     export_csv: Eksportēt rezultātus (CSV)
+    poll_template_gallery: Aptauju veidņu galerija
+    poll_template_gallery_hint: Izvēlies veidni, lai sāktu aptauju, vai pievieno kopiju savai grupai, lai to pielāgotu
+    poll_template_gallery_use_hint: Izvēlies veidni, lai sāktu aptauju
+    custom_templates: Pielāgotās veidnes
+    custom_templates_hint: Tavas grupas izveidotās veidnes. Noņemtās veidnes paliek šeit, lai vari tās pievienot atpakaļ vai izdzēst.
+    custom_templates_use_hint: Tavas grupas izveidotās veidnes
+    browse_more_templates: Pārlūkot citas veidnes
+    add_to_group: Pievienot grupai
+    in_your_group: Tavā grupā
+    default_templates_info: Šīs ir tavas grupas aptauju veidnes. Noklikšķini uz kādas, lai sāktu balsošanu, vai rediģē veidni atbilstoši grupas procesam.
+    default_templates_gallery_info: Loomio piedāvā arī citus balsošanas veidus — pārlūko Aptauju veidņu galeriju, lai tos izmēģinātu vai pievienotu.
   poll_common_attachment_form:
     label: Pielikumi
   poll_common_add_option:

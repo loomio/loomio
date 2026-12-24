@@ -2620,6 +2620,17 @@ en:
     these_are_templates: These are the proposal and poll templates in your group.
     example_templates: Example templates
     example_poll_templates: Example poll templates
+    poll_template_gallery: Poll template gallery
+    poll_template_gallery_hint: Choose a template to start a poll, or add a copy to your group to customize it
+    poll_template_gallery_use_hint: Choose a template to start a poll
+    custom_templates: Custom templates
+    custom_templates_hint: Templates created by your group. Removed templates stay here so you can add them back or delete them.
+    custom_templates_use_hint: Templates created by your group
+    browse_more_templates: Browse more templates
+    add_to_group: Add to group
+    in_your_group: In your group
+    default_templates_info: These are your group's poll templates. Click one to start a vote, or edit a template to match your group's process.
+    default_templates_gallery_info: There are more ways to vote on Loomio — browse the Poll template gallery to try or add them.
     browse_example_templates: Browse example templates
     browse_example_templates_hint: 'Create a new poll template from blank, or use an example to get started.'
     browse_example_use_hint: "Click the template title to <b>start a poll</b>."

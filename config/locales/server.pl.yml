@@ -534,6 +534,9 @@ pl:
       disagree_prompt: W jaki sposób można udoskonalić tę propozycję, aby mógł Pan ją poprzeć?
       abstain_meaning: Nie podjęcie decyzji lub niemożność głosowania nad tą decyzją.
       abstain_prompt: Dlaczego wstrzymuje się Pan od głosu lub nie czuje się Pan na siłach, aby głosować nad tą decyzją?
+      process_subtitle_v2: 'Głosuj: Zgadzam się, Wstrzymuję się lub Nie zgadzam się w sprawie działania'
+      process_introduction_v2: <p><strong>Propozycja</strong> służy do potwierdzenia poparcia dla kierunku działania lub wyłonienia tego, co wymaga poprawy, zanim grupa będzie mogła ją poprzeć. Uczestnicy głosują Zgadzam się, Wstrzymuję się lub Nie zgadzam się i mogą podać powód swojego stanowiska.</p><p>Zamiast tylko liczyć głosy na koniec, uwagi zgłaszane w trakcie głosowania pozwalają na bieżąco ulepszać propozycję i podjąć lepszą decyzję. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Dowiedz się więcej o Propozycjach</a>.</p>
+      details_v2: "<h3><strong>Jaką decyzję musisz podjąć?</strong></h3><p></p><h3><strong>Dlaczego to ważne?</strong></h3><p></p><h3><strong>O co prosisz innych?</strong></h3><p></p><p>Podziel się swoim stanowiskiem i jego powodem. Jeśli się nie zgadzasz, wyjaśnij, co musiałoby się zmienić, aby uzyskać Twoje poparcie.</p>"
     advice:
       process_subtitle: Poproś o poradę w sprawie decyzji, którą musisz podjąć
       process_introduction: <p>Poproś o radę w sprawie decyzji, którą musisz podjąć, korzystając z porad osób, których ta decyzja dotyczy, lub osób posiadających wiedzę specjalistyczną, dzięki czemu będziesz mógł podjąć lepszą decyzję dla swojej organizacji.</p><ul><li><p> Porady pomagają podejmować lepsze decyzje dla Twojej organizacji.</p></li><li><p> Wspieraj relacje, możliwości uczenia się i różnorodność opinii.</p></li><li><p> Pobudzaj inicjatywę i kreatywność, a praca stanie się przyjemniejsza.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Przeczytaj więcej o procesie doradztwa</u></a> .</p>
@@ -652,6 +655,8 @@ pl:
       details: <h3 id="what-is-this-poll-about"><strong>Czego dotyczy ta ankieta?</strong></h3><p></p><h3 id="why-is-this-important"> <strong>Dlaczego to jest ważne?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"> <strong>O co prosisz ludzi?</strong></h3><p></p><p> Wybierz opcję(y), które Cię interesują.</p>
       process_subtitle_v2: Zmierz popularność za pomocą ankiety z odpowiedziami jednokrotnego lub wielokrotnego wyboru
       process_introduction_v2: <p><strong>Wielokrotny wybór</strong> pomaga znaleźć najpopularniejszą opcję. Uczestnicy wybierają z listy — możesz ustawić, czy wybierają jedną, czy wiele opcji.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Przeczytaj więcej o wielokrotnym wyborze</a>.</p>
+      title_v2: Jak nazwiemy nową przestrzeń?
+      process_subtitle_v3: Wybierz jedną lub więcej opcji z listy
     score_poll:
       process_subtitle: Zmierz stopień poparcia dla każdej opcji
       process_introduction: <p>Użyj ankiety Score, gdy chcesz zbadać ludzi pod kątem ich pragnień, preferencji lub zainteresowania każdą z opcji.</p><p> <span>Uczestnicy proszeni są o ocenę każdej opcji i przypisanie jej punktów poprzez przesuwanie suwaka na skali.</span></p><p> <span>Wyniki wyświetlane są graficznie wraz z tabelą dla każdej opcji, pokazującą całkowitą liczbę punktów, średnią liczbę punktów i liczbę głosujących.</span></p><p> Zaawansowane ustawienia obejmują opcje „Głosy są anonimowe” i „Pokaż opcje w kolejności losowej” - powszechnie używane w ankietach dotyczących wyników w celu zminimalizowania ryzyka stronniczości głosowania.</p><p> <a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Przeczytaj więcej o ankiecie Score</a> .</p>
@@ -714,6 +719,7 @@ pl:
       no_meaning: Nie popieram tej propozycji
       no_prompt: Dlaczego nie popierasz tej propozycji?
       outcome_statement: "<p>Dziękujemy za udział w głosowaniu większościowym.</p>"
+      process_introduction_v2: "<p><strong>Większość</strong> sprawdza się przy prostych decyzjach wymagających jasnego progu — uczestnicy głosują Tak, Wstrzymuję się lub Nie, a propozycja przechodzi po osiągnięciu kworum, gdy ponad połowa głosów Tak/Nie to głosy na Tak. Głosy wstrzymujące się wliczają się do kworum bez rozmywania wyniku.</p><p>Przy decyzjach, w których ważne jest omówienie wątpliwości i znalezienie wspólnego gruntu, rozważ Propozycję, Zgodę lub Konsensus.</p>"
     stv:
       title: Wybierz członków komisji
       details: <h3 id="what-is-this-election-about"><strong>Czego dotyczą te wybory?</strong></h3><p></p><h3 id="how-many-seats"> <strong>Ile miejsc jest obsadzonych?</strong></h3><p></p><h3 id="who-are-the-candidates"> <strong>Kim są kandydaci?</strong></h3><p></p><p> Głosuj, przeciągając kandydatów w preferowanej kolejności. Miejsce 1 to Twój najbardziej preferowany kandydat. Możesz ocenić dowolną liczbę kandydatów.</p>

@@ -513,7 +513,7 @@ class PollQuorumTest < ActiveSupport::TestCase
     exported_options = TemplateFileService.export(template: template).dig('loomio_template', 'template', 'poll_options')
     assert_equal true, exported_options.last['exclude_from_votes_cast']
 
-    majority = PollTemplateService.default_templates.find { |t| t.key == 'majority' }
+    majority = PollTemplateService.built_in_templates.find { |t| t.key == 'majority' }
     assert_equal 'gt', majority.poll_options.first['test_operator']
     assert_equal 50, majority.poll_options.first['test_percent']
   end

@@ -513,6 +513,9 @@ da:
       disagree_prompt: Hvordan kan dette forslag forbedres, så du kan støtte det?
       abstain_meaning: At vælge ikke at stemme om denne beslutning, eller at være ude af stand til det.
       abstain_prompt: Hvorfor undlader du at stemme, eller føler du dig ikke i stand til at stemme om denne beslutning?
+      process_subtitle_v2: Stem Enig, Undlader at stemme eller Uenig til en handling
+      process_introduction_v2: <p><strong>Forslag</strong> bruges til at bekræfte opbakning til en handling eller afdække, hvad der skal forbedres, før gruppen kan bakke op. Deltagerne stemmer Enig, Undlader at stemme eller Uenig og kan dele begrundelsen for deres holdning.</p><p>I stedet for blot at tælle stemmer til sidst gør bekymringer undervejs det muligt at tilpasse forslaget løbende og nå frem til en stærkere beslutning. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Læs mere om forslag</a>.</p>
+      details_v2: "<h3><strong>Hvilken beslutning skal I træffe?</strong></h3><p></p><h3><strong>Hvorfor er det vigtigt?</strong></h3><p></p><h3><strong>Hvad beder du folk om at gøre?</strong></h3><p></p><p>Del hvor du står, og hvorfor. Hvis du er uenig, så forklar, hvad der skal ændres, for at du kan bakke op.</p>"
     advice:
       process_subtitle: Søg rådgivning om en beslutning, du skal træffe
       process_introduction: <p>Søg rådgivning om en beslutning, du skal træffe, med råd fra berørte personer eller personer, der har ekspertise, så du kan træffe en bedre beslutning for din organisation.</p><ul><li><p> Rådgivning hjælper dig med at træffe en bedre beslutning for din organisation.</p></li><li><p> Fremme relationer, læringsmuligheder og forskelligartet input.</p></li><li><p> Stimuler initiativ og kreativitet, og få mere arbejdsglæde.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Læs mere om rådgivningsprocessen</u></a> .</p>
@@ -631,6 +634,8 @@ da:
       details: <h3 id="what-is-this-poll-about"><strong>Hvad handler denne afstemning om?</strong></h3><p></p><h3 id="why-is-this-important"> <strong>Hvorfor er dette vigtigt?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"> <strong>Hvad beder du folk om at gøre?</strong></h3><p></p><p> Vælg den/de mulighed(er), du foretrækker.</p>
       process_subtitle_v2: Mål popularitet med en enkelt- eller flervalgsundersøgelse
       process_introduction_v2: <p><strong>Flervalg</strong> hjælper dig med at finde den mest populære mulighed. Deltagerne vælger fra en liste – du kan indstille, om de vælger én eller flere muligheder.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Læs mere om Flervalg</a>.</p>
+      title_v2: Hvad skal vi kalde det nye rum?
+      process_subtitle_v3: Vælg en eller flere muligheder fra en liste
     score_poll:
       process_subtitle: Mål graden af støtte til hver mulighed
       process_introduction: <p>Brug Score-afstemning, når du vil spørge folk om deres ønske, præference eller interesse for hver mulighed.</p><p> <span>Deltagerne bliver bedt om at evaluere hver mulighed og tildele en score ved at flytte en skyder langs en skala.</span></p><p> <span>Resultaterne vises grafisk sammen med en tabel for hver mulighed, der viser samlede point, gennemsnitspoint og antal vælgere.</span></p><p> Avancerede indstillinger inkluderer 'Stemmer er anonyme' og 'Vis muligheder i tilfældig rækkefølge' - bruges ofte til scoreafstemninger for at reducere enhver bias i afstemningen.</p><p> <a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Læs mere om Score-afstemning</a> .</p>
@@ -693,6 +698,7 @@ da:
       no_meaning: Jeg støtter ikke dette forslag
       no_prompt: Hvorfor støtter du ikke dette forslag?
       outcome_statement: "<p>Tak for din deltagelse i denne flertalsafstemning.</p>"
+      process_introduction_v2: "<p><strong>Flertal</strong> er til enkle beslutninger, der kræver en klar grænse — deltagerne stemmer Ja, Undlader at stemme eller Nej, og forslaget vedtages, når kvorum er nået, og over halvdelen af Ja/Nej-stemmerne er Ja. Undladelser tæller med i kvorum uden at udvande resultatet.</p><p>Til beslutninger, hvor det er vigtigt at arbejde med bekymringer og finde fælles fodslag, kan du overveje Forslag, Samtykke eller Konsensus.</p>"
     stv:
       title: Vælg udvalgsmedlemmer
       details: <h3 id="what-is-this-election-about"><strong>Hvad handler dette valg om?</strong></h3><p></p><h3 id="how-many-seats"><strong>Hvor mange pladser skal besættes?</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>Hvem er kandidaterne?</strong></h3><p></p><p>Stem ved at trække kandidaterne ind i din foretrukne rækkefølge. Placering 1 er den kandidat, du foretrækker mest. Du kan rangere så mange eller så få kandidater, som du ønsker.</p>

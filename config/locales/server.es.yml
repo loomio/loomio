@@ -531,6 +531,9 @@ es:
       disagree_prompt: "¿Cómo se podría mejorar esta propuesta para que puedas apoyarla?"
       abstain_meaning: Optar por no votar o no poder votar sobre esta decisión.
       abstain_prompt: "¿Por qué te abstienes o no te sientes capaz de votar sobre esta decisión?"
+      process_subtitle_v2: Vota De acuerdo, Abstención o En desacuerdo sobre una acción
+      process_introduction_v2: <p><strong>Propuesta</strong> sirve para confirmar el apoyo a un plan de acción o sacar a la luz qué debe mejorar antes de que el grupo pueda respaldarlo. Los participantes votan De acuerdo, Abstención o En desacuerdo y pueden compartir el motivo de su postura.</p><p>En lugar de limitarse a contar votos al final, las inquietudes que surgen durante la votación permiten pulir la propuesta sobre la marcha y llegar a una decisión más sólida. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Más información sobre las propuestas</a>.</p>
+      details_v2: "<h3><strong>¿Qué decisión necesitas tomar?</strong></h3><p></p><h3><strong>¿Por qué es importante?</strong></h3><p></p><h3><strong>¿Qué le pides a la gente que haga?</strong></h3><p></p><p>Comparte tu postura y el motivo. Si estás en desacuerdo, explica qué tendría que cambiar para que puedas apoyarlo.</p>"
     advice:
       process_subtitle: Busca asesoramiento sobre una decisión que necesitas tomar
       process_introduction: <p>Busca asesoramiento sobre una decisión que necesitas tomar, con el asesoramiento de personas afectadas o que tengan experiencia, para que puedas tomar una mejor decisión para tu organización.</p><ul><li><p> El asesoramiento te ayudará a tomar una mejor decisión para tu organización.</p></li><li><p> Fomentar las relaciones, las oportunidades de aprendizaje y la diversidad de aportaciones.</p></li><li><p> Estimular la iniciativa y la creatividad y hacer más agradable el trabajo.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Lee más acerca del proceso de Asesoramiento</u></a> .</p>
@@ -649,6 +652,8 @@ es:
       details: <h3 id="what-is-this-poll-about"><strong>¿De qué trata esta encuesta?</strong></h3><p></p><h3 id="why-is-this-important"> <strong>¿Por qué es esto importante?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"> <strong>¿Qué le estás pidiendo a la gente que haga?</strong></h3><p></p><p> Elige la(s) opción(es) que prefieras.</p>
       process_subtitle_v2: Mida la popularidad con una encuesta de opción única o múltiple.
       process_introduction_v2: <p><strong>Opción múltiple</strong> te ayuda a encontrar la opción más popular. Los participantes eligen de una lista; puedes configurar si seleccionan una o varias opciones.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Lee más sobre Opción múltiple</a>.</p>
+      title_v2: "¿Cómo deberíamos llamar al nuevo espacio?"
+      process_subtitle_v3: Elige una o más opciones de una lista
     score_poll:
       process_subtitle: Medir el grado de apoyo a cada opción
       process_introduction: <p>Usa la encuesta de puntuación cuando desees encuestar a las personas sobre sus deseos, preferencias o intereses en cada opción.</p><p> <span>Se pide a los participantes que evalúen cada opción y asignen una puntuación moviendo un control deslizante a lo largo de una escala.</span></p><p> <span>Los resultados se muestran gráficamente junto con una tabla para cada opción que muestra los puntos totales, los puntos medios y el número de votantes.</span></p><p> Las configuraciones avanzadas incluyen 'Los votos son anónimos' y 'Mostrar opciones en orden aleatorio', que se usan comúnmente en las encuestas de Score para reducir cualquier sesgo en la votación.</p><p> <a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Lee más sobre la encuesta de puntuación</a> .</p>
@@ -711,6 +716,7 @@ es:
       no_meaning: No apoyo esta propuesta
       no_prompt: "¿Por qué no apoyas esta propuesta?"
       outcome_statement: "<p>Gracias por participar en esta votación mayoritaria.</p>"
+      process_introduction_v2: "<p><strong>Mayoría</strong> es para decisiones sencillas que requieren un umbral claro: los participantes votan Sí, Abstención o No, y la propuesta se aprueba cuando se alcanza el quórum y más de la mitad de los votos de Sí/No son Sí. Las abstenciones cuentan para el quórum sin diluir el resultado.</p><p>Para decisiones en las que importa abordar inquietudes y buscar puntos en común, considera usar Propuesta, Consentimiento o Consenso.</p>"
     stv:
       title: Elegir a los miembros del comité
       details: <h3 id="what-is-this-election-about"><strong>¿De qué se trata esta elección?</strong></h3><p></p><h3 id="how-many-seats"> <strong>¿Cuántos escaños se están cubriendo?</strong></h3><p></p><h3 id="who-are-the-candidates"> <strong>¿Quiénes son los candidatos?</strong></h3><p></p><p> Vota arrastrando a los candidatos para ordenarlos según tus preferencias. El puesto número 1 corresponde a tu candidato preferido. Puedes clasificar a tantos candidatos como quieras.</p>

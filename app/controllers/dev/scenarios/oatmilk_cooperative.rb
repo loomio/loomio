@@ -1829,7 +1829,7 @@ module Dev::Scenarios::OatmilkCooperative
     DiscussionTemplateService.ensure_templates_materialized(group)
     group.tags.find_or_create_by!(name: 'Bottle trial') { |tag| tag.color = '#1565c0' }
     poll_template_ids = %w[check consent].map do |key|
-      source = PollTemplateService.default_templates.find { |template| template.key == key }
+      source = PollTemplateService.built_in_templates.find { |template| template.key == key }
       create_manual_oatmilk_poll_template_copy(source: source, group: group, coordinator: coordinator).id
     end
 

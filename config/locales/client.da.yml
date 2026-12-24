@@ -2290,6 +2290,17 @@ da:
     reuse_voting_options_and_settings: Med skabeloner kan alle i din gruppe genbruge stemmemuligheder, forklaringer og indstillinger. Gennemgå eksempelindholdet, før du gemmer, og vælg så skabelonen, når du starter en ny afstemning
     export_xlsx: Eksporter resultater (XLSX)
     export_csv: Eksporter resultater (CSV)
+    poll_template_gallery: Galleri med afstemningsskabeloner
+    poll_template_gallery_hint: Vælg en skabelon for at starte en afstemning, eller tilføj en kopi til din gruppe for at tilpasse den
+    poll_template_gallery_use_hint: Vælg en skabelon for at starte en afstemning
+    custom_templates: Tilpassede skabeloner
+    custom_templates_hint: Skabeloner oprettet af din gruppe. Fjernede skabeloner bliver her, så du kan tilføje dem igen eller slette dem.
+    custom_templates_use_hint: Skabeloner oprettet af din gruppe
+    browse_more_templates: Se flere skabeloner
+    add_to_group: Tilføj til gruppe
+    in_your_group: I din gruppe
+    default_templates_info: Dette er din gruppes afstemningsskabeloner. Klik på en for at starte en afstemning, eller rediger en skabelon, så den passer til din gruppes proces.
+    default_templates_gallery_info: Der er flere måder at stemme på i Loomio — se galleriet med afstemningsskabeloner for at prøve eller tilføje dem.
   poll_common_attachment_form:
     label: Vedhæftede filer
   poll_common_add_option:

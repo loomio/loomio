@@ -2278,6 +2278,17 @@ fi:
     reuse_voting_options_and_settings: Mallien avulla kuka tahansa ryhmässäsi voi käyttää samoja äänestysvaihtoehtoja, selityksiä ja asetuksia. Tarkista esimerkkisisältö ennen tallentamista ja valitse sitten malli, kun aloitat uuden kyselyn
     export_xlsx: Vie tulokset (XLSX)
     export_csv: Vie tulokset (CSV)
+    poll_template_gallery: Kyselymalligalleria
+    poll_template_gallery_hint: Valitse malli kyselyn aloittamiseksi tai lisää kopio ryhmääsi mukauttaaksesi sitä
+    poll_template_gallery_use_hint: Valitse malli kyselyn aloittamiseksi
+    custom_templates: Mukautetut mallit
+    custom_templates_hint: Ryhmäsi luomat mallit. Käytöstä poistetut mallit pysyvät täällä, jotta voit lisätä ne takaisin tai poistaa ne.
+    custom_templates_use_hint: Ryhmäsi luomat mallit
+    browse_more_templates: Selaa lisää malleja
+    add_to_group: Lisää ryhmään
+    in_your_group: Ryhmässäsi
+    default_templates_info: Nämä ovat ryhmäsi kyselymallit. Aloita äänestys napsauttamalla yhtä tai muokkaa mallia ryhmäsi prosessiin sopivaksi.
+    default_templates_gallery_info: Loomiossa on muitakin tapoja äänestää — selaa Kyselymalligalleriaa kokeillaksesi tai lisätäksesi niitä.
   poll_common_attachment_form:
     label: Liitteet
   poll_common_add_option:

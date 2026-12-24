@@ -2671,6 +2671,17 @@ et:
     no_voting: Ainult aruteluks, hääletamine on keelatud
     export_xlsx: Ekspordi tulemused (XLSX)
     export_csv: Ekspordi tulemused (CSV)
+    poll_template_gallery: Hääletusmallide galerii
+    poll_template_gallery_hint: Vali mall hääletuse alustamiseks või lisa koopia oma gruppi selle kohandamiseks
+    poll_template_gallery_use_hint: Vali mall hääletuse alustamiseks
+    custom_templates: Kohandatud mallid
+    custom_templates_hint: Sinu grupi loodud mallid. Eemaldatud mallid jäävad siia, et saaksid need tagasi lisada või kustutada.
+    custom_templates_use_hint: Sinu grupi loodud mallid
+    browse_more_templates: Sirvi veel malle
+    add_to_group: Lisa gruppi
+    in_your_group: Sinu grupis
+    default_templates_info: Need on sinu grupi hääletusmallid. Klõpsa ühel hääletuse alustamiseks või muuda malli vastavalt oma grupi protsessile.
+    default_templates_gallery_info: Loomios on veel viise hääletamiseks — sirvi hääletusmallide galeriid, et neid proovida või lisada.
   poll_common_attachment_form:
     label: Manused
   poll_common_add_option:

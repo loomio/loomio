@@ -2278,6 +2278,17 @@ ro:
     reuse_voting_options_and_settings: Șabloanele permit oricui din grupul tău să refolosească opțiunile de vot, explicațiile și setările. Verifică conținutul de exemplu înainte de a salva, apoi alege șablonul când începi un sondaj nou
     export_xlsx: Exportă rezultatele (XLSX)
     export_csv: Exportă rezultatele (CSV)
+    poll_template_gallery: Galerie de șabloane de sondaj
+    poll_template_gallery_hint: Alege un șablon pentru a începe un sondaj sau adaugă o copie în grupul tău pentru a-l personaliza
+    poll_template_gallery_use_hint: Alege un șablon pentru a începe un sondaj
+    custom_templates: Șabloane personalizate
+    custom_templates_hint: Șabloane create de grupul tău. Șabloanele eliminate rămân aici, ca să le poți adăuga din nou sau șterge.
+    custom_templates_use_hint: Șabloane create de grupul tău
+    browse_more_templates: Răsfoiește mai multe șabloane
+    add_to_group: Adaugă în grup
+    in_your_group: În grupul tău
+    default_templates_info: Acestea sunt șabloanele de sondaj ale grupului tău. Apasă pe unul pentru a începe un vot sau editează un șablon pentru a se potrivi cu procesul grupului tău.
+    default_templates_gallery_info: Există mai multe moduri de a vota pe Loomio — răsfoiește Galeria de șabloane de sondaj pentru a le încerca sau adăuga.
   poll_common_attachment_form:
     label: Atașamente
   poll_common_add_option:

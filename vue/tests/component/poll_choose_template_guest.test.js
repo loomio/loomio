@@ -1,4 +1,5 @@
 import { flushPromises, mount, shallowMount } from '@vue/test-utils';
+import { createI18n } from 'vue-i18n';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
@@ -7,7 +8,16 @@ import PollCommonChooseTemplateWrapper from '@/components/poll/common/choose_tem
 import PollCommonChooseTemplate from '@/components/poll/common/choose_template.vue';
 import PollTemplateService from '@/shared/services/poll_template_service';
 
+const i18n = createI18n({
+  legacy: false,
+  locale: 'en',
+  missingWarn: false,
+  fallbackWarn: false,
+  messages: { en: {} }
+});
+
 const globalConfig = {
+  plugins: [i18n],
   mocks: { $t: key => key },
   directives: { t: () => {} },
   stubs: {
@@ -168,6 +178,8 @@ describe('guest poll template selection', () => {
     expect(wrapper.text()).toContain('Private Group Proposal');
 
     const customTemplate = Records.pollTemplates.find(7001);
-    expect(PollTemplateService.actions(customTemplate, group).export_json.canPerform()).toBe(true);
+    const actions = PollTemplateService.actions(customTemplate, group);
+    expect(actions.export_json.canPerform()).toBe(true);
+    expect(actions.destroy).toBeUndefined();
   });
 });

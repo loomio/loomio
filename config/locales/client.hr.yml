@@ -2282,6 +2282,17 @@ hr:
     reuse_voting_options_and_settings: Predlošci svima u vašoj grupi omogućuju ponovnu upotrebu opcija za glasanje, objašnjenja i postavki. Pregledajte ogledni sadržaj prije spremanja, a zatim odaberite predložak pri pokretanju nove ankete
     export_xlsx: Izvezite rezultate (XLSX)
     export_csv: Izvezite rezultate (CSV)
+    poll_template_gallery: Galerija predložaka anketa
+    custom_templates: Prilagođeni predlošci
+    custom_templates_hint: Predlošci koje je izradila vaša grupa. Uklonjeni predlošci ostaju ovdje kako biste ih mogli ponovno dodati ili izbrisati.
+    custom_templates_use_hint: Predlošci koje je izradila vaša grupa
+    browse_more_templates: Pregledajte više predložaka
+    add_to_group: Dodajte u grupu
+    in_your_group: U vašoj grupi
+    default_templates_info: Ovo su predlošci anketa vaše grupe. Kliknite jedan za pokretanje glasanja ili uredite predložak prema procesu vaše grupe.
+    default_templates_gallery_info: Na Loomiju postoji više načina glasanja — pregledajte Galeriju predložaka anketa kako biste ih isprobali ili dodali.
+    poll_template_gallery_hint: Izaberite predložak za pokretanje ankete ili dodajte kopiju u svoju grupu da biste ga prilagodili
+    poll_template_gallery_use_hint: Izaberite predložak za pokretanje ankete
   poll_common_attachment_form:
     label: Prilozi
   poll_common_add_option:

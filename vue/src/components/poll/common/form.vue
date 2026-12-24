@@ -580,7 +580,6 @@ defineOptions({
     v-text-field.poll-common-form-fields__title.mb-2(
       type='text'
       required='true'
-      :hint="$t('poll_common_form.title_hint')"
       :placeholder="titlePlaceholder"
       :label="$t('poll_common_form.title')"
       v-model='poll.title'

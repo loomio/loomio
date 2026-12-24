@@ -2301,6 +2301,17 @@ ca:
     reuse_voting_options_and_settings: Les plantilles permeten a tothom del teu grup reutilitzar opcions de vot, explicacions i configuració. Revisa el contingut d'exemple abans de desar i tria la plantilla quan iniciïs una enquesta nova
     export_xlsx: Exporta els resultats (XLSX)
     export_csv: Exporta els resultats (CSV)
+    poll_template_gallery: Galeria de plantilles d'enquesta
+    poll_template_gallery_hint: Tria una plantilla per iniciar una enquesta o afegeix-ne una còpia al teu grup per personalitzar-la
+    poll_template_gallery_use_hint: Tria una plantilla per iniciar una enquesta
+    custom_templates: Plantilles personalitzades
+    custom_templates_hint: Plantilles creades pel teu grup. Les plantilles retirades es queden aquí perquè les puguis tornar a afegir o suprimir.
+    custom_templates_use_hint: Plantilles creades pel teu grup
+    browse_more_templates: Explora més plantilles
+    add_to_group: Afegeix al grup
+    in_your_group: Al teu grup
+    default_templates_info: Aquestes són les plantilles d'enquesta del teu grup. Fes clic en una per iniciar una votació o edita una plantilla per adaptar-la al procés del teu grup.
+    default_templates_gallery_info: Hi ha més maneres de votar a Loomio — explora la Galeria de plantilles d'enquesta per provar-les o afegir-les.
   poll_common_attachment_form:
     label: Adjunts
   poll_common_add_option:

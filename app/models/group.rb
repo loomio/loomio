@@ -473,22 +473,40 @@ class Group < ApplicationRecord
   end
 
 
+  DEFAULT_POLL_TEMPLATE_POSITIONS = {
+    'proposal' => 0,
+    'poll' => 1,
+    'meeting' => 2,
+  }.freeze
+
+  LEGACY_DEFAULT_POLL_TEMPLATE_POSITIONS = {
+    'practice_proposal' => 0,
+    'check' => 1,
+    'advice' => 2,
+    'consent' => 3,
+    'consensus' => 4,
+    'majority' => 5,
+    'poll' => 6,
+    'meeting' => 7,
+    'event' => 8,
+    'dot_vote' => 9,
+    'score' => 10,
+    'ranked_choice' => 11,
+    'stv' => 12,
+  }.freeze
+
+  def legacy_default_poll_templates?
+    !!self[:info]['legacy_default_poll_templates']
+  end
+
+  def legacy_default_poll_templates=(val)
+    self[:info]['legacy_default_poll_templates'] = !!val
+  end
+
   def poll_template_positions
-    self[:info]['poll_template_positions'] ||= {
-      'practice_proposal' => 0,
-      'check' => 1,
-      'advice' => 2,
-      'consent' => 3,
-      'consensus' => 4,
-      'poll' => 5,
-      'meeting' => 6,
-      'event' => 7,
-      'dot_vote' => 8,
-      'score' => 9,
-      'ranked_choice' => 10,
-      'stv' => 11,
-    }
-    self[:info]['poll_template_positions']
+    self[:info]['poll_template_positions'] ||= (
+      legacy_default_poll_templates? ? LEGACY_DEFAULT_POLL_TEMPLATE_POSITIONS : DEFAULT_POLL_TEMPLATE_POSITIONS
+    ).dup
   end
 
   def categorize_poll_templates

@@ -149,7 +149,7 @@ class TemplateTagNamesTest < ActiveSupport::TestCase
   end
 
   test 'available built-in poll defaults are allowed without populating the organization on browse' do
-    template = PollTemplateService.default_templates.find { |candidate| candidate.tags.any? }
+    template = (PollTemplateService.default_templates + PollTemplateService.public_example_templates).find { |candidate| candidate.tags.any? }
     assert template
     assert_no_difference 'Tag.count' do
       assert_equal TagService.clean_tag_names(template.tags), permitted(template.tags)

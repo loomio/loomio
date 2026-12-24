@@ -1,12 +1,6 @@
 import Session        from '@/shared/services/session';
 import Records        from '@/shared/services/records';
-import Flash          from '@/shared/services/flash';
 import EventBus       from '@/shared/services/event_bus';
-import StanceService  from '@/shared/services/stance_service';
-import LmoUrlService  from '@/shared/services/lmo_url_service';
-import openModal      from '@/shared/helpers/open_modal';
-import { I18n }           from '@/i18n';
-import { hardReload } from '@/shared/helpers/window';
 import { exportTemplateFile } from '@/shared/helpers/template_file';
 
 export default new class PollTemplateService {
@@ -75,8 +69,8 @@ export default new class PollTemplateService {
       },
 
       hide_template: {
-        icon: 'mdi-eye-off',
-        name: 'common.action.hide',
+        icon: 'mdi-close-circle-outline',
+        name: 'common.action.remove',
         menu: true,
         canPerform() { return pollTemplate.id && !pollTemplate.hiddenAt && service.canEditTemplate(pollTemplate, group); },
         perform() {
@@ -84,61 +78,15 @@ export default new class PollTemplateService {
         }
       },
 
-      unhide_template: {
-        icon: 'mdi-eye',
-        name: 'common.action.unhide',
-        menu: true,
-        canPerform() { return pollTemplate.id && pollTemplate.hiddenAt && service.canEditTemplate(pollTemplate, group); },
-        perform() {
-          return Records.remote.post('poll_templates/unhide', {group_id: group.id, id: pollTemplate.id});
-        }
-      },
-
-      destroy: {
-        icon: 'mdi-delete',
-        name: 'common.action.delete',
-        menu: true,
-        canPerform() { return pollTemplate.id && service.canEditTemplate(pollTemplate, group); },
-        perform() {
-          return openModal({
-            component: 'ConfirmModal',
-            props: {
-              confirm: {
-                submit() {
-                  return pollTemplate.destroy().then(() => EventBus.$emit('closeModal'));
-                },
-                text: {
-                  title: 'common.are_you_sure',
-                  helptext: 'poll_common_form.confirm_delete',
-                  submit: 'common.action.delete'
-                }
-              }
-            }
-          });
-        }
-      },
-
       hide: {
-        icon: 'mdi-eye-off',
-        name: 'common.action.hide',
+        icon: 'mdi-close-circle-outline',
+        name: 'common.action.remove',
         menu: true,
         canPerform() {
           return !pollTemplate.id && pollTemplate.key && !pollTemplate.hiddenAt && group.adminsInclude(Session.user());
         },
         perform() {
           return Records.remote.post('poll_templates/hide', {group_id: group.id, key: pollTemplate.key});
-        }
-      },
-
-      unhide: {
-        icon: 'mdi-eye',
-        name: 'common.action.unhide',
-        menu: true,
-        canPerform() {
-          return !pollTemplate.id && pollTemplate.key && pollTemplate.hiddenAt && group.adminsInclude(Session.user());
-        },
-        perform() {
-          return Records.remote.post('poll_templates/unhide', {group_id: group.id, key: pollTemplate.key});
         }
       }
     };

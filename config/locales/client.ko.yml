@@ -2414,6 +2414,17 @@ ko:
     no_voting: 토론 전용, 투표 불가
     export_xlsx: 결과 내보내기 (XLSX)
     export_csv: 결과 내보내기 (CSV)
+    poll_template_gallery: 투표 템플릿 갤러리
+    poll_template_gallery_hint: 템플릿을 선택해 투표를 시작하거나, 그룹에 사본을 추가해 맞춤 설정하세요
+    poll_template_gallery_use_hint: 템플릿을 선택해 투표를 시작하세요
+    custom_templates: 맞춤 템플릿
+    custom_templates_hint: 그룹에서 만든 템플릿입니다. 제거한 템플릿도 여기에 남아 다시 추가하거나 삭제할 수 있습니다.
+    custom_templates_use_hint: 그룹에서 만든 템플릿
+    browse_more_templates: 템플릿 더 보기
+    add_to_group: 그룹에 추가
+    in_your_group: 그룹에 있음
+    default_templates_info: 그룹의 투표 템플릿입니다. 하나를 클릭해 투표를 시작하거나, 그룹의 절차에 맞게 템플릿을 수정하세요.
+    default_templates_gallery_info: Loomio에는 더 다양한 투표 방식이 있습니다. 투표 템플릿 갤러리에서 살펴보고 사용해 보거나 추가하세요.
   poll_option_form:
     name_gte_score_percent: "%{name}에 행사된 표의 %{percent}% 이상이 필요합니다"
     name_gte_voter_percent: "%{name}에 투표 자격이 있는 투표자의 %{percent}% 이상이 필요합니다"

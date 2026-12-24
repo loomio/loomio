@@ -2278,6 +2278,17 @@ tr:
     reuse_voting_options_and_settings: Şablonlar, grubunuzdaki herkesin oy seçeneklerini, açıklamaları ve ayarları yeniden kullanmasını sağlar. Kaydetmeden önce örnek içeriği gözden geçirin, ardından yeni bir anket başlatırken şablonu seçin
     export_xlsx: Sonuçları dışa aktar (XLSX)
     export_csv: Sonuçları dışa aktar (CSV)
+    poll_template_gallery: Anket şablonu galerisi
+    poll_template_gallery_hint: Anket başlatmak için bir şablon seçin veya özelleştirmek üzere grubunuza bir kopyasını ekleyin
+    poll_template_gallery_use_hint: Anket başlatmak için bir şablon seçin
+    custom_templates: Özel şablonlar
+    custom_templates_hint: Grubunuzun oluşturduğu şablonlar. Kaldırılan şablonlar burada kalır; böylece onları geri ekleyebilir veya silebilirsiniz.
+    custom_templates_use_hint: Grubunuzun oluşturduğu şablonlar
+    browse_more_templates: Daha fazla şablona göz at
+    add_to_group: Gruba ekle
+    in_your_group: Grubunuzda
+    default_templates_info: Bunlar grubunuzun anket şablonlarıdır. Oylama başlatmak için birine tıklayın veya grubunuzun sürecine uyması için bir şablonu düzenleyin.
+    default_templates_gallery_info: Loomio'da oy vermenin daha fazla yolu var — denemek veya eklemek için Anket şablonu galerisine göz atın.
   poll_common_attachment_form:
     label: Ekler
   poll_common_add_option:

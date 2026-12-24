@@ -1,93 +1,34 @@
-practice_proposal:
-  example: true
+proposal:
   poll_type: proposal
-  process_name_i18n: poll_templates.practice_proposal.process_name
-  process_subtitle_i18n: poll_templates.practice_proposal.process_subtitle_v2
-  process_introduction_i18n: poll_templates.practice_proposal.process_introduction_v2
-  outcome_statement_i18n: poll_templates.practice_proposal.outcome_statement_v2
-  title_i18n: poll_templates.practice_proposal.title_v2
-  details_i18n: poll_templates.practice_proposal.details_v2
-  default_duration_in_days: 3
+  process_name_i18n: decision_tools_card.proposal_title
+  process_subtitle_i18n: poll_templates.proposal.process_subtitle_v2
+  process_introduction_i18n: poll_templates.proposal.process_introduction_v2
+  title_placeholder_i18n: poll_templates.proposal.title
+  details_i18n: poll_templates.proposal.details_v2
+  default_duration_in_days: 7
   poll_options:
     - key: agree
       name_i18n: poll_proposal_options.agree
       icon: agree
-      meaning_i18n: poll_templates.practice_proposal.agree_meaning
-      prompt_i18n: poll_templates.practice_proposal.agree_prompt
+      meaning_i18n: poll_templates.proposal.agree_meaning
+      prompt_i18n: poll_templates.proposal.agree_prompt
       color: '#70C9F8'
     - key: abstain
       name_i18n: poll_proposal_options.abstain
       icon: abstain
-      meaning_i18n: poll_templates.practice_proposal.abstain_meaning
-      prompt_i18n: poll_templates.practice_proposal.abstain_prompt
+      meaning_i18n: poll_templates.proposal.abstain_meaning
+      prompt_i18n: poll_templates.proposal.abstain_prompt
       color: "#C8E56E"
+      exclude_from_votes_cast: true
     - key: disagree
       name_i18n: poll_proposal_options.disagree
       icon: disagree
-      meaning_i18n: poll_templates.practice_proposal.disagree_meaning
-      prompt_i18n: poll_templates.practice_proposal.disagree_prompt
+      meaning_i18n: poll_templates.proposal.disagree_meaning
+      prompt_i18n: poll_templates.proposal.disagree_prompt
       color: "#D38FE1"
-
-try_loomio:
-  example: true
-  poll_type: proposal
-  process_name_i18n: poll_templates.try_loomio.process_name
-  process_subtitle_i18n: poll_templates.try_loomio.process_subtitle
-  process_introduction_i18n: poll_templates.try_loomio.process_introduction
-  outcome_statement_i18n: poll_templates.try_loomio.outcome_statement
-  title_i18n: poll_templates.try_loomio.title
-  details_i18n: poll_templates.try_loomio.details
-  default_duration_in_days: 7
-  poll_options:
-    - name_i18n: poll_proposal_options.consent
-      icon: agree
-      meaning_i18n: poll_templates.try_loomio.consent_meaning
-      prompt_i18n: poll_templates.try_loomio.consent_prompt
-      color: '#70C9F8'
-    - name_i18n: poll_proposal_options.objection
-      icon: disagree
-      meaning_i18n: poll_templates.try_loomio.objection_meaning
-      prompt_i18n: poll_templates.try_loomio.objection_prompt
-      color: "#D38FE1"
-
-question:
-  example: true
-  poll_type: question
-  process_name_i18n: poll_common.question_round
-  process_subtitle_i18n: poll_templates.question_round.process_subtitle
-  process_introduction_i18n: poll_templates.question_round.process_introduction
-  reason_prompt_i18n: poll_templates.question_round.reason_prompt
-  title_placeholder_i18n: poll_templates.question_round.title
-  details_i18n: poll_templates.question_round.details
-  default_duration_in_days: 5
-  outcome_statement_i18n: poll_templates.question_round.outcome_statement
-  tags_i18n:
-    - poll_common.question_round
-
-count:
-  example: true
-  poll_type: count
-  process_name_i18n: decision_tools_card.count_title
-  process_subtitle_i18n: poll_templates.opt_in.process_subtitle
-  process_introduction_i18n: poll_templates.opt_in.process_introduction
-  title_placeholder_i18n: poll_templates.opt_in.title
-  details_i18n: poll_templates.opt_in.details
-  default_duration_in_days: 3
-  poll_options:
-    - key: accept
-      icon: agree
-      color: '#70C9F8'
-      name_i18n: poll_count_options.accept
-      meaning_i18n:  poll_templates.opt_in.accept_meaning
-      prompt_i18n:  poll_templates.opt_in.accept_prompt
-    - key: decline
-      icon: disagree
-      color: "#C8E56E"
-      name_i18n: poll_count_options.decline
-      meaning_i18n: poll_templates.opt_in.decline_meaning
-      prompt_i18n: poll_templates.opt_in.decline_prompt
 
 check:
+  example: true
   poll_type: proposal
   process_name_i18n: decision_tools_card.check_title
   process_subtitle_i18n: poll_templates.sense_check.process_subtitle_v2
@@ -118,139 +59,8 @@ check:
       prompt_i18n: poll_templates.sense_check.needs_a_rethink_prompt
       color: "#D38FE1"
 
-majority:
-  poll_type: proposal
-  process_name_i18n: decision_tools_card.majority_title
-  process_subtitle_i18n: poll_templates.majority.process_subtitle
-  process_introduction_i18n: poll_templates.majority.process_introduction
-  title_placeholder_i18n: poll_templates.majority.title
-  details_i18n: poll_templates.majority.details
-  default_duration_in_days: 7
-  quorum_pct: 50
-  outcome_statement_i18n: poll_templates.majority.outcome_statement
-  poll_options:
-    - key: 'yes'
-      name_i18n: poll_proposal_options.yes
-      icon: agree
-      meaning_i18n: poll_templates.majority.yes_meaning
-      prompt_i18n: poll_templates.majority.yes_prompt
-      color: '#70C9F8'
-      test_operator: gt
-      test_percent: 50
-      test_against: score_percent
-    - key: 'no'
-      name_i18n: poll_proposal_options.no
-      icon: disagree
-      meaning_i18n: poll_templates.majority.no_meaning
-      prompt_i18n: poll_templates.majority.no_prompt
-      color: "#D38FE1"
-
-event:
-  poll_type: event
-  process_name_i18n: poll_common_form.voting_methods.event_rsvp
-  process_subtitle_i18n: calendar.event_description
-  stance_reason_required: optional
-  default_duration_in_days: 7
-  poll_options:
-    - key: going
-      name_i18n: calendar.going
-      icon: agree
-    - key: maybe
-      name_i18n: calendar.maybe
-      icon: abstain
-    - key: not_going
-      name_i18n: calendar.not_attending
-      icon: disagree
-
-meeting:
-  poll_type: meeting
-  meeting_duration: 60
-  process_name_i18n: decision_tools_card.meeting_title
-  process_subtitle_i18n: poll_templates.time_poll.process_subtitle_v2
-  process_introduction_i18n: poll_templates.time_poll.process_introduction_v2
-  reason_prompt_i18n: poll_templates.time_poll.reason_prompt
-  title_placeholder_i18n: poll_templates.time_poll.title
-  details_i18n: poll_templates.time_poll.details
-  chart_type: grid
-  score_min: 0
-  score_max: 2
-  default_duration_in_days: 3
-  can_respond_maybe: true
-
-poll:
-  poll_type: poll
-  process_name_i18n: poll_common_form.voting_methods.choose
-  process_subtitle_i18n: poll_templates.simple_poll.process_subtitle_v2
-  process_introduction_i18n: poll_templates.simple_poll.process_introduction_v2
-  title_placeholder_i18n: poll_templates.simple_poll.title
-  details_i18n: poll_templates.simple_poll.details
-  default_duration_in_days: 3
-
-dot_vote:
-  poll_type: dot_vote
-  process_name_i18n: poll_common_form.voting_methods.allocate
-  process_subtitle_i18n: poll_templates.dot_vote.process_subtitle_v3
-  process_introduction_i18n: poll_templates.dot_vote.process_introduction_v2
-  title_placeholder_i18n: poll_templates.dot_vote.title
-  details_i18n: poll_templates.dot_vote.details
-  default_duration_in_days: 3
-
-score:
-  poll_type: score
-  process_name_i18n: poll_common_form.voting_methods.score
-  process_subtitle_i18n: poll_templates.score_poll.process_subtitle_v3
-  process_introduction_i18n: poll_templates.score_poll.process_introduction_v2
-  title_placeholder_i18n: poll_templates.score_poll.title
-  details_i18n: poll_templates.score_poll.details
-  default_duration_in_days: 3
-
-ranked_choice:
-  poll_type: ranked_choice
-  process_name_i18n: poll_common_form.voting_methods.rank
-  process_subtitle_i18n: poll_templates.ranked_choice.process_subtitle_v3
-  process_introduction_i18n: poll_templates.ranked_choice.process_introduction_v2
-  title_placeholder_i18n: poll_templates.ranked_choice.title
-  details_i18n: poll_templates.ranked_choice.details
-  shuffle_options: true
-
-stv:
-  poll_type: stv
-  process_name_i18n: decision_tools_card.stv_title
-  process_subtitle_i18n: poll_templates.stv.process_subtitle
-  process_introduction_i18n: poll_templates.stv.process_introduction
-  title_placeholder_i18n: poll_templates.stv.title
-  details_i18n: poll_templates.stv.details
-  shuffle_options: true
-  default_duration_in_days: 7
-  anonymous: true
-  hide_results: until_closed
-
-advice:
-  example: true
-  poll_type: proposal
-  process_name_i18n: decision_tools_card.advice_title
-  process_subtitle_i18n: poll_templates.advice.process_subtitle
-  process_introduction_i18n: poll_templates.advice.process_introduction
-  title_placeholder_i18n: poll_templates.advice.title
-  details_i18n: poll_templates.advice.details
-  outcome_statement_i18n: poll_templates.advice.outcome_statement
-  tags_i18n:
-    - poll_common.advice_process
-  poll_options:
-    - key: agree
-      icon: agree
-      color: '#70C9F8'
-      name_i18n: poll_proposal_options.agree
-      meaning_i18n: poll_templates.advice.agree_meaning
-      prompt_i18n: poll_templates.advice.agree_prompt
-    - key: abstain
-      icon: abstain
-      color: '#70C9F8'
-      name_i18n: poll_proposal_options.abstain
-      meaning_i18n: poll_templates.advice.abstain_meaning
-      prompt_i18n: poll_templates.advice.abstain_prompt
-
 consent:
+  example: true
   poll_type: proposal
   stance_reason_required: required_for_disagree_or_block
   process_name_i18n: decision_tools_card.consent_title
@@ -276,6 +86,7 @@ consent:
       test_against: score_percent
 
 consensus:
+  example: true
   poll_type: proposal
   stance_reason_required: required_for_block
   process_name_i18n: decision_tools_card.consensus_title
@@ -310,15 +121,77 @@ consensus:
     - key: block
       icon: block
       color: "#999FDE"
-      name_i18n: poll_proposal_options.block
+      name_i18n: poll_templates.consensus.block
       meaning_i18n: poll_templates.consensus.block_meaning
       prompt_i18n: poll_templates.consensus.block_prompt
       test_operator: lte
       test_percent: 0
       test_against: score_percent
 
+majority:
+  example: true
+  poll_type: proposal
+  process_name_i18n: decision_tools_card.majority_title
+  process_subtitle_i18n: poll_templates.majority.process_subtitle
+  process_introduction_i18n: poll_templates.majority.process_introduction_v2
+  title_placeholder_i18n: poll_templates.majority.title
+  details_i18n: poll_templates.majority.details
+  default_duration_in_days: 7
+  quorum_pct: 50
+  outcome_statement_i18n: poll_templates.majority.outcome_statement
+  poll_options:
+    - key: 'yes'
+      name_i18n: poll_proposal_options.yes
+      icon: agree
+      meaning_i18n: poll_templates.majority.yes_meaning
+      prompt_i18n: poll_templates.majority.yes_prompt
+      color: '#70C9F8'
+      test_operator: gt
+      test_percent: 50
+      test_against: score_percent
+    - key: abstain
+      name_i18n: poll_proposal_options.abstain
+      icon: abstain
+      meaning_i18n: poll_templates.proposal.abstain_meaning
+      prompt_i18n: poll_templates.proposal.abstain_prompt
+      color: "#C8E56E"
+      exclude_from_votes_cast: true
+    - key: 'no'
+      name_i18n: poll_proposal_options.no
+      icon: disagree
+      meaning_i18n: poll_templates.majority.no_meaning
+      prompt_i18n: poll_templates.majority.no_prompt
+      color: "#D38FE1"
+
+advice:
+  example: true
+  gallery: false
+  poll_type: proposal
+  process_name_i18n: decision_tools_card.advice_title
+  process_subtitle_i18n: poll_templates.advice.process_subtitle
+  process_introduction_i18n: poll_templates.advice.process_introduction
+  title_placeholder_i18n: poll_templates.advice.title
+  details_i18n: poll_templates.advice.details
+  outcome_statement_i18n: poll_templates.advice.outcome_statement
+  tags_i18n:
+    - poll_common.advice_process
+  poll_options:
+    - key: agree
+      icon: agree
+      color: '#70C9F8'
+      name_i18n: poll_proposal_options.agree
+      meaning_i18n: poll_templates.advice.agree_meaning
+      prompt_i18n: poll_templates.advice.agree_prompt
+    - key: abstain
+      icon: abstain
+      color: '#70C9F8'
+      name_i18n: poll_proposal_options.abstain
+      meaning_i18n: poll_templates.advice.abstain_meaning
+      prompt_i18n: poll_templates.advice.abstain_prompt
+
 gradients_of_agreement:
   example: true
+  gallery: false
   poll_type: proposal
   process_name_i18n: decision_tools_card.gradients_of_agreement_title
   process_subtitle_i18n: poll_templates.gradients_of_agreement.process_subtitle
@@ -377,3 +250,181 @@ gradients_of_agreement:
       meaning_i18n: poll_templates.gradients_of_agreement.veto_meaning
       prompt_i18n: poll_templates.gradients_of_agreement.veto_prompt
       color: "#999FDE"
+
+practice_proposal:
+  example: true
+  gallery: false
+  poll_type: proposal
+  process_name_i18n: poll_templates.practice_proposal.process_name
+  process_subtitle_i18n: poll_templates.practice_proposal.process_subtitle_v2
+  process_introduction_i18n: poll_templates.practice_proposal.process_introduction_v2
+  outcome_statement_i18n: poll_templates.practice_proposal.outcome_statement_v2
+  title_i18n: poll_templates.practice_proposal.title_v2
+  details_i18n: poll_templates.practice_proposal.details_v2
+  default_duration_in_days: 3
+  poll_options:
+    - key: agree
+      name_i18n: poll_proposal_options.agree
+      icon: agree
+      meaning_i18n: poll_templates.practice_proposal.agree_meaning
+      prompt_i18n: poll_templates.practice_proposal.agree_prompt
+      color: '#70C9F8'
+    - key: abstain
+      name_i18n: poll_proposal_options.abstain
+      icon: abstain
+      meaning_i18n: poll_templates.practice_proposal.abstain_meaning
+      prompt_i18n: poll_templates.practice_proposal.abstain_prompt
+      color: "#C8E56E"
+    - key: disagree
+      name_i18n: poll_proposal_options.disagree
+      icon: disagree
+      meaning_i18n: poll_templates.practice_proposal.disagree_meaning
+      prompt_i18n: poll_templates.practice_proposal.disagree_prompt
+      color: "#D38FE1"
+
+try_loomio:
+  example: true
+  gallery: false
+  poll_type: proposal
+  process_name_i18n: poll_templates.try_loomio.process_name
+  process_subtitle_i18n: poll_templates.try_loomio.process_subtitle
+  process_introduction_i18n: poll_templates.try_loomio.process_introduction
+  outcome_statement_i18n: poll_templates.try_loomio.outcome_statement
+  title_i18n: poll_templates.try_loomio.title
+  details_i18n: poll_templates.try_loomio.details
+  default_duration_in_days: 7
+  poll_options:
+    - name_i18n: poll_proposal_options.consent
+      icon: agree
+      meaning_i18n: poll_templates.try_loomio.consent_meaning
+      prompt_i18n: poll_templates.try_loomio.consent_prompt
+      color: '#70C9F8'
+    - name_i18n: poll_proposal_options.objection
+      icon: disagree
+      meaning_i18n: poll_templates.try_loomio.objection_meaning
+      prompt_i18n: poll_templates.try_loomio.objection_prompt
+      color: "#D38FE1"
+
+question:
+  example: true
+  gallery: false
+  poll_type: question
+  process_name_i18n: poll_common.question_round
+  process_subtitle_i18n: poll_templates.question_round.process_subtitle
+  process_introduction_i18n: poll_templates.question_round.process_introduction
+  reason_prompt_i18n: poll_templates.question_round.reason_prompt
+  title_placeholder_i18n: poll_templates.question_round.title
+  details_i18n: poll_templates.question_round.details
+  default_duration_in_days: 5
+  outcome_statement_i18n: poll_templates.question_round.outcome_statement
+  tags_i18n:
+    - poll_common.question_round
+
+poll:
+  poll_type: poll
+  process_name_i18n: poll_common_form.voting_methods.choose
+  process_subtitle_i18n: poll_templates.simple_poll.process_subtitle_v3
+  process_introduction_i18n: poll_templates.simple_poll.process_introduction_v2
+  title_placeholder_i18n: poll_templates.simple_poll.title_v2
+  details_i18n: poll_templates.simple_poll.details
+  default_duration_in_days: 3
+
+meeting:
+  poll_type: meeting
+  meeting_duration: 60
+  process_name_i18n: decision_tools_card.meeting_title
+  process_subtitle_i18n: poll_templates.time_poll.process_subtitle_v2
+  process_introduction_i18n: poll_templates.time_poll.process_introduction_v2
+  reason_prompt_i18n: poll_templates.time_poll.reason_prompt
+  title_placeholder_i18n: poll_templates.time_poll.title
+  details_i18n: poll_templates.time_poll.details
+  chart_type: grid
+  score_min: 0
+  score_max: 2
+  default_duration_in_days: 3
+  can_respond_maybe: true
+
+ranked_choice:
+  example: true
+  poll_type: ranked_choice
+  process_name_i18n: poll_common_form.voting_methods.rank
+  process_subtitle_i18n: poll_templates.ranked_choice.process_subtitle_v3
+  process_introduction_i18n: poll_templates.ranked_choice.process_introduction_v2
+  title_placeholder_i18n: poll_templates.ranked_choice.title
+  details_i18n: poll_templates.ranked_choice.details
+  shuffle_options: true
+
+score:
+  example: true
+  poll_type: score
+  process_name_i18n: poll_common_form.voting_methods.score
+  process_subtitle_i18n: poll_templates.score_poll.process_subtitle_v3
+  process_introduction_i18n: poll_templates.score_poll.process_introduction_v2
+  title_placeholder_i18n: poll_templates.score_poll.title
+  details_i18n: poll_templates.score_poll.details
+  default_duration_in_days: 3
+
+dot_vote:
+  example: true
+  poll_type: dot_vote
+  process_name_i18n: poll_common_form.voting_methods.allocate
+  process_subtitle_i18n: poll_templates.dot_vote.process_subtitle_v3
+  process_introduction_i18n: poll_templates.dot_vote.process_introduction_v2
+  title_placeholder_i18n: poll_templates.dot_vote.title
+  details_i18n: poll_templates.dot_vote.details
+  default_duration_in_days: 3
+
+stv:
+  example: true
+  poll_type: stv
+  process_name_i18n: decision_tools_card.stv_title
+  process_subtitle_i18n: poll_templates.stv.process_subtitle
+  process_introduction_i18n: poll_templates.stv.process_introduction
+  title_placeholder_i18n: poll_templates.stv.title
+  details_i18n: poll_templates.stv.details
+  shuffle_options: true
+  default_duration_in_days: 7
+  anonymous: true
+  hide_results: until_closed
+
+event:
+  example: true
+  poll_type: event
+  process_name_i18n: poll_common_form.voting_methods.event_rsvp
+  process_subtitle_i18n: calendar.event_description
+  stance_reason_required: optional
+  default_duration_in_days: 7
+  poll_options:
+    - key: going
+      name_i18n: calendar.going
+      icon: agree
+    - key: maybe
+      name_i18n: calendar.maybe
+      icon: abstain
+    - key: not_going
+      name_i18n: calendar.not_attending
+      icon: disagree
+
+count:
+  example: true
+  gallery: false
+  poll_type: count
+  process_name_i18n: decision_tools_card.count_title
+  process_subtitle_i18n: poll_templates.opt_in.process_subtitle
+  process_introduction_i18n: poll_templates.opt_in.process_introduction
+  title_placeholder_i18n: poll_templates.opt_in.title
+  details_i18n: poll_templates.opt_in.details
+  default_duration_in_days: 3
+  poll_options:
+    - key: accept
+      icon: agree
+      color: '#70C9F8'
+      name_i18n: poll_count_options.accept
+      meaning_i18n:  poll_templates.opt_in.accept_meaning
+      prompt_i18n:  poll_templates.opt_in.accept_prompt
+    - key: decline
+      icon: disagree
+      color: "#C8E56E"
+      name_i18n: poll_count_options.decline
+      meaning_i18n: poll_templates.opt_in.decline_meaning
+      prompt_i18n: poll_templates.opt_in.decline_prompt

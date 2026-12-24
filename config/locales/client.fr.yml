@@ -2320,6 +2320,17 @@ fr:
     reuse_voting_options_and_settings: Les modèles permettent à chaque membre de votre groupe de réutiliser les options de vote, les explications et les paramètres. Vérifiez le contenu d’exemple avant d’enregistrer, puis choisissez le modèle au lancement d’un nouveau sondage
     export_xlsx: Exporter les résultats (XLSX)
     export_csv: Exporter les résultats (CSV)
+    poll_template_gallery: Galerie de modèles de sondage
+    poll_template_gallery_hint: Choisissez un modèle pour lancer un sondage, ou ajoutez-en une copie à votre groupe pour le personnaliser
+    poll_template_gallery_use_hint: Choisissez un modèle pour lancer un sondage
+    custom_templates: Modèles personnalisés
+    custom_templates_hint: Modèles créés par votre groupe. Les modèles retirés restent ici afin que vous puissiez les ajouter de nouveau ou les supprimer.
+    custom_templates_use_hint: Modèles créés par votre groupe
+    browse_more_templates: Parcourir d'autres modèles
+    add_to_group: Ajouter au groupe
+    in_your_group: Dans votre groupe
+    default_templates_info: Voici les modèles de sondage de votre groupe. Cliquez sur un modèle pour lancer un vote, ou modifiez-le pour l'adapter au processus de votre groupe.
+    default_templates_gallery_info: Il existe d'autres façons de voter sur Loomio — parcourez la Galerie de modèles de sondage pour les essayer ou les ajouter.
   poll_common_attachment_form:
     label: Pièces jointes
   poll_common_add_option:

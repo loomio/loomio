@@ -134,6 +134,9 @@ lv:
       disagree: Nepiekrītu
       disagree_meaning: Kaut kam šajā priekšlikumā jāmainās, lai es to varētu atbalstīt.
       disagree_prompt: Kā šo priekšlikumu varētu uzlabot, lai tu to atbalstītu?
+      process_subtitle_v2: Balso Piekrītu, Atturos vai Nepiekrītu par rīcību
+      process_introduction_v2: <p><strong>Priekšlikums</strong> tiek izmantots, lai apstiprinātu atbalstu rīcības plānam vai noskaidrotu, kas jāuzlabo, pirms grupa to var atbalstīt. Dalībnieki balso Piekrītu, Atturos vai Nepiekrītu un var pievienot savas nostājas pamatojumu.</p><p>Tā vietā, lai beigās tikai saskaitītu balsis, balsošanas laikā paustās bažas ļauj uzlabot priekšlikumu darba gaitā un nonākt pie spēcīgāka lēmuma. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Uzzini vairāk par priekšlikumiem</a>.</p>
+      details_v2: "<h3><strong>Kāds lēmums ir jāpieņem?</strong></h3><p></p><h3><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Dalies ar savu nostāju un pamatojumu. Ja nepiekrīti, paskaidro, kam būtu jāmainās, lai tu to atbalstītu.</p>"
     advice:
       process_subtitle: Lūdz padomu par lēmumu, kas tev jāpieņem
       process_introduction: <p>Lūdz padomu par lēmumu, kas tev jāpieņem, uzklausot iesaistītos vai pieredzējušos cilvēkus, lai pieņemtu labāku lēmumu savai organizācijai.</p><ul><li><p>Padoms palīdz pieņemt labāku lēmumu tavai organizācijai.</p></li><li><p>Veicina attiecības, mācīšanās iespējas un daudzveidīgu ieguldījumu.&nbsp;&nbsp;</p></li><li><p>Rosina iniciatīvu, radošumu un patīkamāku darbu.</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Lasi vairāk par padomu procesu</u></a>.</p>
@@ -191,6 +194,7 @@ lv:
       no_meaning: Es neatbalstu šo priekšlikumu
       no_prompt: Kāpēc tu neatbalsti šo priekšlikumu?
       outcome_statement: "<p>Paldies par dalību šajā vairākuma balsojumā.</p>"
+      process_introduction_v2: "<p><strong>Vairākums</strong> ir paredzēts vienkāršiem lēmumiem, kuriem nepieciešams skaidrs slieksnis — dalībnieki balso Jā, Atturos vai Nē, un priekšlikums tiek pieņemts, kad ir sasniegts kvorums un vairāk nekā puse no Jā/Nē balsīm ir Jā. Atturēšanās balsis tiek ieskaitītas kvorumā, neietekmējot rezultāta attiecību.</p><p>Lēmumiem, kuros svarīgi izrunāt bažas un atrast kopsaucēju, apsver Priekšlikumu, Piekrišanu vai Konsensu.</p>"
     question_round:
       process_subtitle: Aicini uzdot precizējošus jautājumus, lai palīdzētu izprast priekšlikumu
       process_introduction: <p>Jautājumu kārta ir iespēja uzdot precizējošus jautājumus par priekšlikumu, lai ikviens to izprastu, pirms izsaka savu viedokli.</p><p>Loomio jautājumu kārta ir īpašs priekšlikums bez balsošanas variantiem. Tā ļauj dalībniekiem uzdot jautājumus tavā noteiktajā kārtas termiņā.</p><p>Jautājumu kārtu bieži izmanto kā soli piekrišanas procesā.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Lasīt vairāk par piekrišanas procesu</a>.</p>
@@ -262,6 +266,8 @@ lv:
       title: Uz ko jākoncentrē mūsu stratēģiskais virziens?
       details: <h3 id="what-is-this-poll-about"><strong>Par ko ir šī aptauja?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kāpēc tas ir svarīgi?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko tu lūdz cilvēkiem darīt?</strong></h3><p></p><p>Izvēlies sev tīkamāko(-os) variantu(-us).</p>
       process_introduction_v2: <p><strong>Vairāku izvēļu aptauja</strong> palīdz noskaidrot populārāko variantu. Dalībnieki izvēlas no saraksta — tu vari iestatīt, vai viņi izvēlas vienu vai vairākus variantus.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Uzzini vairāk par vairāku izvēļu aptauju</a>.</p>
+      title_v2: Kā nosauksim jauno telpu?
+      process_subtitle_v3: Izvēlies vienu vai vairākus variantus no saraksta
     score_poll:
       process_subtitle: Novērtē atbalsta pakāpi katram variantam
       process_subtitle_v2: Novērtē atbalsta līmeni katram variantam
