@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 class Admin::GroupsController < Admin::BaseController
-  before_action :load_group, only: %i[show edit update move handle discard undiscard warn_and_discard export_group]
+  before_action :load_group, only: %i[show edit update move handle discard undiscard warn_and_discard mark_as_spam export_group]
 
   def index
     groups, pagination = paginate(filtered_groups)
@@ -79,6 +79,11 @@ class Admin::GroupsController < Admin::BaseController
     redirect_to admin_groups_path, notice: group_discard_notice(@group, warned: true)
   end
 
+  def mark_as_spam
+    result = GroupService.mark_as_spam(group: @group, actor: current_user, instance_admin_access: true)
+    redirect_to admin_group_path(@group), notice: group_spam_notice(@group, creator_deactivated: result[:creator_deactivated])
+  end
+
   def export_group
     recipient_email = params.require(:email).strip
     export_format = params.require(:export_format)
@@ -120,6 +125,13 @@ class Admin::GroupsController < Admin::BaseController
     else
       "#{action} It can be restored at any time because automatic permanent deletion is disabled."
     end
+  end
+
+  def group_spam_notice(group, creator_deactivated:)
+    label = group.is_parent? ? "Group" : "Subgroup"
+    parts = [ "#{label} marked as spam and discarded." ]
+    parts << "Creator scheduled for deactivation." if creator_deactivated
+    parts.join(" ")
   end
 
   def load_group

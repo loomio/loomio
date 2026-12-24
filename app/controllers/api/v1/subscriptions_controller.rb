@@ -1,6 +1,8 @@
 # frozen_string_literal: true
 
 class Api::V1::SubscriptionsController < ApplicationController
+  include CrmTokenAuthenticatable
+
   skip_forgery_protection only: :approve_email_invitations
   before_action :verify_crm_token, only: :approve_email_invitations
 
@@ -12,15 +14,5 @@ class Api::V1::SubscriptionsController < ApplicationController
       MessageChannelService.publish_models([ target_group.reload ], group_id: target_group.id)
     end
     render json: { ok: true, group_id: target_group.id, allow_email_invitations: true }
-  end
-
-  private
-
-  def verify_crm_token
-    expected = Crm::Config.api_token.to_s
-    provided = request.authorization.to_s.delete_prefix("Bearer ")
-    if expected.blank? || provided.blank? || !ActiveSupport::SecurityUtils.secure_compare(expected, provided)
-      head :unauthorized
-    end
   end
 end

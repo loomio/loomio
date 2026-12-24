@@ -67,6 +67,7 @@ Rails.application.routes.draw do
         post :discard
         post :undiscard
         post :warn_and_discard
+        post :mark_as_spam
         post :export_group
       end
     end
@@ -92,6 +93,7 @@ Rails.application.routes.draw do
   namespace :api, defaults: {format: :json} do
     namespace :v1 do
       post "subscriptions/approve_email_invitations", to: "subscriptions#approve_email_invitations"
+      post "groups/mark_spam", to: "crm_groups#mark_spam"
     end
 
     namespace :s1 do

@@ -203,6 +203,73 @@ module GroupService
     end
   end
 
+  # Reversible spam containment: silently discard the group (and its subgroups),
+  # tag it as "spam" in admin_tags, and deactivate its creator when they have no
+  # other active kept groups. Safe to call repeatedly (idempotent).
+  def self.mark_as_spam(group:, actor: nil, instance_admin_access: false)
+    raise CanCan::AccessDenied unless instance_admin_access && (actor.nil? || actor.is_admin?)
+
+    discarded_now = false
+    creator_deactivated = false
+    creator = nil
+
+    Group.transaction(requires_new: true) do |transaction|
+      group.lock!
+      group_ids = [ group.id, *group.all_subgroups.order(:id).lock.ids ]
+
+      updated_tags = append_admin_tag(group.admin_tags, "spam")
+      group.update!(admin_tags: updated_tags) if updated_tags != group.admin_tags.to_s
+
+      if group.kept?
+        group.discard!(actor: actor, group_ids: group_ids)
+        discarded_now = true
+        cancel_native_billing = group.is_parent? && group.billing_owner == "native"
+        transaction.after_commit do
+          Sentry.metrics.count("group.discard", attributes: { reason: "spam" })
+          CancelSubscriptionTargetWorker.perform_later(group.key) if cancel_native_billing
+          EventBus.broadcast("group_destroy", group, actor)
+        end
+      end
+
+      creator = group.creator
+      if creator.present? && !creator.deactivated? && !creator.is_admin? &&
+          !creator_has_other_active_groups?(creator, excluded_group_ids: group_ids)
+        creator_deactivated = true
+        actor_id = actor&.id
+        creator_id = creator.id
+        transaction.after_commit do
+          DeactivateUserWorker.perform_later(creator_id, actor_id)
+        end
+      end
+    end
+
+    {
+      group: group,
+      discarded_now: discarded_now,
+      discarded_at: group.discarded_at,
+      creator_deactivated: creator_deactivated,
+      creator_id: creator&.id
+    }
+  end
+
+  def self.append_admin_tag(existing_tags, tag)
+    tokens = existing_tags.to_s.split
+    tokens << tag unless tokens.include?(tag)
+    tokens.join(" ")
+  end
+  private_class_method :append_admin_tag
+
+  def self.creator_has_other_active_groups?(creator, excluded_group_ids:)
+    Membership
+      .where(user_id: creator.id, revoked_at: nil)
+      .where.not(accepted_at: nil)
+      .where.not(group_id: excluded_group_ids)
+      .joins(:group)
+      .merge(Group.kept)
+      .exists?
+  end
+  private_class_method :creator_has_other_active_groups?
+
   def self.warn_and_discard_canceled_subscription(group_id:, subscription_id:, source:, evidence:)
     group = Group.kept.parents_only.find_by(id: group_id, subscription_id: subscription_id)
     return unless group

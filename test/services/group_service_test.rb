@@ -1,8 +1,12 @@
 require 'test_helper'
 
 class GroupServiceTest < ActiveSupport::TestCase
+  include ActionMailer::TestHelper
+
   setup do
     @user = users(:user)
+    @admin = users(:admin)
+    @group = groups(:group)
   end
 
   test "creates a new group" do
@@ -320,6 +324,75 @@ class GroupServiceTest < ActiveSupport::TestCase
     assert_raises CanCan::AccessDenied do
       GroupService.move(group: group, parent: parent, actor: @user)
     end
+  end
+
+  test "mark_as_spam discards silently, tags spam, and deactivates creator with no other active groups" do
+    spammer = User.create!(name: "Spam Creator", email: "spammer-#{SecureRandom.hex(4)}@example.com")
+    spam_group = Group.create!(name: "Spam Org", creator: spammer, admin_tags: "trial")
+    spam_group.add_admin!(spammer)
+    subgroup = Group.create!(name: "Spam Subgroup", parent: spam_group, creator: spammer)
+    subgroup.add_admin!(spammer)
+
+    assert_no_enqueued_emails do
+      assert_enqueued_with(job: DeactivateUserWorker, args: [ spammer.id, @admin.id ]) do
+        result = GroupService.mark_as_spam(group: spam_group, actor: @admin, instance_admin_access: true)
+        assert result[:discarded_now]
+        assert result[:creator_deactivated]
+        assert_equal spammer.id, result[:creator_id]
+      end
+    end
+
+    assert spam_group.reload.discarded?
+    assert subgroup.reload.discarded?
+    assert_equal @admin.id, spam_group.discarded_by
+    assert_equal "trial spam", spam_group.admin_tags
+
+    DeactivateUserWorker.perform_now(spammer.id, nil)
+    assert spammer.reload.deactivated?
+  end
+
+  test "mark_as_spam does not deactivate creator who belongs to another active kept group" do
+    legit_member = User.create!(name: "Legit Member", email: "legit-#{SecureRandom.hex(4)}@example.com")
+    legit_group = Group.create!(name: "Legit Org", creator: legit_member)
+    legit_group.add_admin!(legit_member)
+
+    spam_group = Group.create!(name: "Accidental Spam Org", creator: legit_member)
+    spam_group.add_admin!(legit_member)
+
+    assert_no_enqueued_jobs(only: DeactivateUserWorker) do
+      result = GroupService.mark_as_spam(group: spam_group, actor: nil, instance_admin_access: true)
+      assert result[:discarded_now]
+      refute result[:creator_deactivated]
+    end
+
+    assert spam_group.reload.discarded?
+    assert_equal "spam", spam_group.admin_tags
+    assert legit_group.reload.kept?
+  end
+
+  test "mark_as_spam never deactivates an instance admin creator and is idempotent" do
+    admin_group = Group.create!(name: "Admin Test Group", creator: @admin)
+    admin_group.add_admin!(@admin)
+
+    assert_no_enqueued_jobs(only: DeactivateUserWorker) do
+      first = GroupService.mark_as_spam(group: admin_group, actor: @admin, instance_admin_access: true)
+      assert first[:discarded_now]
+      refute first[:creator_deactivated]
+    end
+
+    second = GroupService.mark_as_spam(group: admin_group.reload, actor: @admin, instance_admin_access: true)
+    refute second[:discarded_now]
+    assert_equal "spam", admin_group.reload.admin_tags
+  end
+
+  test "mark_as_spam rejects non-admin callers" do
+    assert_raises(CanCan::AccessDenied) do
+      GroupService.mark_as_spam(group: @group, actor: @user, instance_admin_access: true)
+    end
+    assert_raises(CanCan::AccessDenied) do
+      GroupService.mark_as_spam(group: @group, actor: @admin, instance_admin_access: false)
+    end
+    assert @group.reload.kept?
   end
 
   private
