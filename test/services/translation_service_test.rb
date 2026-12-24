@@ -253,4 +253,50 @@ class TranslationServiceTest < ActiveSupport::TestCase
     assert_equal "no", TranslationService.locale_for_google("nn")
     assert TranslationService.supported_locale?("nb")
   end
+
+  test "sanitizes HTML fields returned by external translation providers while keeping plain text intact" do
+    old_gemini = ENV["LOOMIO_GEMINI_API_KEY"]
+    ENV["LOOMIO_GEMINI_API_KEY"] = "test-gemini-key"
+    discussion = discussions(:discussion)
+
+    GeminiTranslationClient.stub(:translate_fields, ->(_fields, **) {
+      {
+        "title" => "Research & Development",
+        "description" => '<p>Hallo <span data-mention-id="alice">@Alice</span></p>' \
+                         '<img src="x" onerror="alert(1)">' \
+                         '<script>alert(1)</script>' \
+                         '<a href="javascript:alert(1)">bad</a>' \
+                         '<a href="https://example.com">good</a>'
+      }
+    }) do
+      result = TranslationService.translated_fields_for(discussion, to: "de")
+      assert_equal "Research & Development", result["title"]
+      assert_includes result["description"], 'data-mention-id="alice"'
+      assert_includes result["description"], 'rel="nofollow ugc noreferrer noopener"'
+      assert_includes result["description"], 'target="_blank"'
+      assert_not_includes result["description"], "onerror"
+      assert_not_includes result["description"], "<script"
+      assert_not_includes result["description"], "javascript:"
+    end
+  ensure
+    old_gemini ? ENV["LOOMIO_GEMINI_API_KEY"] = old_gemini : ENV.delete("LOOMIO_GEMINI_API_KEY")
+  end
+
+  test "formatted_text sanitizes cached translations containing unsafe HTML" do
+    discussion = discussions(:discussion)
+    translation = Translation.new(
+      fields: {
+        "description" => '<p>Bonjour</p><img src="x" onerror="alert(1)"><script>alert(1)</script>'
+      }
+    )
+
+    TranslationService.stub(:show_translation, true) do
+      TranslationService.stub(:create, translation) do
+        rendered = TranslationService.formatted_text(discussion, :description, @user)
+        assert_includes rendered, "Bonjour"
+        assert_not_includes rendered, "onerror"
+        assert_not_includes rendered, "<script"
+      end
+    end
+  end
 end

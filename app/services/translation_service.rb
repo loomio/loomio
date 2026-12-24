@@ -45,7 +45,7 @@ class TranslationService
 
     content = if show_translation(model, recipient)
       translation = TranslationService.create(model: model, to: recipient.locale)
-      translation.fields[String(field)]
+      HasRichText.sanitize_html(translation.fields[String(field)])
     else
       content_format = 'md' if model.send("#{field}_format") == "md"
       model.send(field)
@@ -156,7 +156,13 @@ class TranslationService
     return fields if pending.empty?
 
     translation_limit!(pending.values.join, throttle_scope: throttle_scope)
-    fields.merge(translate_pending_fields(pending, to: to, from: from_locale, html_fields: html_fields))
+    # External translation providers (including LLMs) return HTML that is stored
+    # and rendered as rich text, so sanitize HTML fields before persisting them.
+    translated = translate_pending_fields(pending, to: to, from: from_locale, html_fields: html_fields)
+    html_fields.each do |key|
+      translated[key] = HasRichText.sanitize_html(translated[key]) if translated.key?(key)
+    end
+    fields.merge(translated)
   end
 
   def self.translate_pending_fields(pending, to:, from:, html_fields:)

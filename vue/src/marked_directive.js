@@ -1,10 +1,7 @@
-import {marked} from 'marked';
-import {customRenderer, options} from '@/shared/helpers/marked';
-marked.setOptions(Object.assign({renderer: customRenderer()}, options));
+import { renderMarkdown } from '@/shared/helpers/marked';
 
-const render = function(el, binding, vnode) {
-  if (!binding.value) { return; }
-  return el.innerHTML = marked(binding.value);
+const render = function(el, binding) {
+  el.innerHTML = renderMarkdown(binding.value);
 };
 
 export default {

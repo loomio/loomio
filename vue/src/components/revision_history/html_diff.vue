@@ -1,5 +1,6 @@
 <script lang="js">
 import htmlDiff from "@/shared/helpers/html_diff";
+import { sanitizeHtml } from "@/shared/helpers/sanitize_html";
 
 export default {
   props: {
@@ -8,7 +9,7 @@ export default {
     isText: Boolean
   },
   methods: {
-    diff() { return htmlDiff(this.before || '', this.after, {isText: this.isText}); }
+    diff() { return sanitizeHtml(htmlDiff(this.before || '', this.after || '', {isText: this.isText})); }
   }
 }
 

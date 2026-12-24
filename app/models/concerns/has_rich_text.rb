@@ -14,7 +14,29 @@ module HasRichText
     }
   }
 
+  ALLOWED_TAGS = %w[
+    strong em b i p s del code pre big div small hr br span mark
+    h1 h2 h3 h4 h5 h6 ul ol li abbr a img video audio blockquote
+    table thead tbody tfoot th tr td iframe u sup sub
+  ].freeze
+
+  ALLOWED_ATTRIBUTES = %w[
+    href src alt title data-type data-iframe-container data-done
+    data-mention-id poster controls data-author-id data-uid data-checked
+    data-dismissed data-due-on data-color data-remind width height
+    target colspan rowspan data-text-align
+  ].freeze
+
   extend ActiveSupport::Concern
+
+  def self.sanitize_html(text)
+    return nil if text.nil?
+
+    sanitized = Rails::Html::WhiteListSanitizer.new.sanitize(text.to_s, tags: ALLOWED_TAGS, attributes: ALLOWED_ATTRIBUTES)
+    sanitized = strip_empty_paragraphs(sanitized)
+    sanitized = add_required_link_attributes(sanitized)
+    add_heading_ids(sanitized)
+  end
 
   def self.inline_blob_signed_ids(text)
     String(text).scan(INLINE_BLOB_SIGNED_ID_PATTERN).flatten.uniq
@@ -40,14 +62,7 @@ module HasRichText
       define_singleton_method :rich_text_fields, -> { Array on }
       rich_text_fields.each do |field|
         define_method "sanitize_#{field}!" do
-          # return if self.send("#{field}_format") == 'md'
-          tags = %w[strong em b i p s code pre big div small hr br span mark h1 h2 h3 ul ol li abbr a img video audio blockquote table thead th tr td iframe u]
-          attributes = %w[href src alt title data-type data-iframe-container data-done data-mention-id poster controls data-author-id data-uid data-checked data-dismissed data-due-on data-color data-remind width height target colspan rowspan data-text-align]
-
-          self[field] = Rails::Html::WhiteListSanitizer.new.sanitize(self[field], tags: tags, attributes: attributes)
-          self[field] = HasRichText::strip_empty_paragraphs(self[field])
-          self[field] = add_required_link_attributes(self[field])
-          self[field] = HasRichText::add_heading_ids(self[field])
+          self[field] = HasRichText.sanitize_html(self[field].to_s)
           # preserve markdown quotes after html sanitizer
           self[field] = self[field].gsub(/^\s*\\*&gt\; /, '> ') if self.send("#{field}_format") == 'md'
         end
@@ -224,7 +239,7 @@ module HasRichText
     fragment.to_s
   end
 
-  def add_required_link_attributes(text)
+  def self.add_required_link_attributes(text)
     fragment = Nokogiri::HTML::DocumentFragment.parse(text)
     fragment.css('a').each do |node|
       if String(node['href']).starts_with?("https://#{ENV['CANONICAL_HOST']}")
@@ -236,5 +251,9 @@ module HasRichText
       end
     end
     fragment.to_s
+  end
+
+  def add_required_link_attributes(text)
+    HasRichText.add_required_link_attributes(text)
   end
 end

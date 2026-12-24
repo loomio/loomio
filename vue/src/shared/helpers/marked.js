@@ -1,6 +1,7 @@
 import { marked } from 'marked';
 import { clone } from 'lodash-es';
 import parameterize from '@/shared/helpers/parameterize';
+import { sanitizeHtml } from '@/shared/helpers/sanitize_html';
 import { safeUrl } from './safe_url.mjs';
 import { internalSpaRoute } from './internal_spa_route.mjs';
 import { markedMention } from './marked_mention.mjs';
@@ -48,3 +49,10 @@ export var customRenderer = function(opts) {
   return renderer;
 };
 export var options = {gfm: true, breaks: true, smartypants: false, tables: true};
+
+const renderOptions = Object.assign({ renderer: customRenderer() }, options);
+
+export function renderMarkdown(source) {
+  if (!source) { return ''; }
+  return sanitizeHtml(marked(String(source), renderOptions));
+}
