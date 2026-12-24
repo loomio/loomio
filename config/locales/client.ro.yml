@@ -2289,6 +2289,7 @@ ro:
     in_your_group: În grupul tău
     default_templates_info: Acestea sunt șabloanele de sondaj ale grupului tău. Apasă pe unul pentru a începe un vot sau editează un șablon pentru a se potrivi cu procesul grupului tău.
     default_templates_gallery_info: Există mai multe moduri de a vota pe Loomio — răsfoiește Galeria de șabloane de sondaj pentru a le încerca sau adăuga.
+    save_poll_as_template_hint: Setările și opțiunile au fost copiate din sondajul tău. Dă șablonului un nume reutilizabil și înlocuiește detaliile specifice acelei decizii.
   poll_common_attachment_form:
     label: Atașamente
   poll_common_add_option:

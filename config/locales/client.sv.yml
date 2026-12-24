@@ -2297,6 +2297,7 @@ sv:
     in_your_group: I din grupp
     default_templates_info: Det här är din grupps omröstningsmallar. Klicka på en för att starta en omröstning, eller redigera en mall så att den passar din grupps process.
     default_templates_gallery_info: Det finns fler sätt att rösta på Loomio – bläddra i Galleri med omröstningsmallar för att prova eller lägga till dem.
+    save_poll_as_template_hint: Inställningar och alternativ har kopierats från din omröstning. Ge mallen ett återanvändbart namn och byt ut detaljer som bara gäller det beslutet.
   poll_common_attachment_form:
     label: Bilagor
   poll_common_add_option:

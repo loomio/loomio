@@ -2312,6 +2312,7 @@ pl:
     in_your_group: W Twojej grupie
     default_templates_info: To szablony ankiet Twojej grupy. Kliknij jeden, aby rozpocząć głosowanie, lub edytuj szablon, aby dopasować go do procesu swojej grupy.
     default_templates_gallery_info: W Loomio jest więcej sposobów głosowania — przejrzyj Galerię szablonów ankiet, aby je wypróbować lub dodać.
+    save_poll_as_template_hint: Skopiowano ustawienia i opcje z Twojej ankiety. Nadaj szablonowi uniwersalną nazwę i zastąp szczegóły dotyczące tamtej decyzji.
   poll_common_attachment_form:
     label: Załączniki
   poll_common_add_option:

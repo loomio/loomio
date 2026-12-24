@@ -1,20 +1,20 @@
 ---
 title: Propositions
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-24'
 sections:
-  introduction: 297e20744e537220
-  choose-a-proposal-template: 0d1f310b460d4997
-  other-proposal-templates: 21ac5a295b8832ab
-  proposal-records: ef0d886d3db7a5d1
+  introduction: bd9d82822aa9cdd4
+  choose-a-proposal-template: b6c73a7072ff059a
+  other-proposal-templates: 31eb743559d81531
+  proposal-records: 1659491a27848394
 generated:
-  introduction: 7d357ef6964ef241
-  choose-a-proposal-template: 0dc90f6078966142
-  other-proposal-templates: f6856f6dcfed7485
-  proposal-records: 8d44d0067047039f
+  introduction: 54c148c95047be36
+  choose-a-proposal-template: f72844639198f91c
+  other-proposal-templates: 3adaef712377a6d0
+  proposal-records: 1da19abf69459020
 title_source: 834cfc1ee23734e1
 title_generated: 26014b6e06736f94
 ---
@@ -23,33 +23,36 @@ title_generated: 26014b6e06736f94
 
 # Propositions
 
-Une proposition invite les personnes à se prononcer sur un énoncé ou une action envisagée. Les participants choisissent une réponse parmi les options définies et peuvent expliquer leur vote. Utilisez une proposition pour recueillir des retours, demander des conseils, identifier des objections ou évaluer le degré d’accord.
+Une proposition sert à confirmer le soutien à une ligne de conduite ou à faire ressortir ce qui doit être amélioré avant que le groupe puisse l’approuver. Les participants choisissent une position définie et peuvent expliquer leur raisonnement.
 
-Cette section vous aide à choisir et à utiliser les modèles de proposition par défaut de Loomio. Pour suivre un processus complet comprenant une discussion, des propositions, des amendements et une conclusion, consultez les [guides de prise de décision](/guides/making-decisions/). Pour modifier les modèles disponibles dans votre groupe, consultez [Modèles de sondage](../poll_templates/).
+Au lieu de simplement compter les votes à la fin, les préoccupations soulevées pendant que le vote est ouvert vous permettent d’affiner la proposition au fur et à mesure et d’aboutir à une décision plus solide. Les nouveaux groupes commencent avec le modèle **Proposition** (Accord, Abstention, Désaccord) et peuvent ajouter d’autres modèles de gouvernance depuis la **Galerie de modèles de sondage**. Pour un déroulement complet comprenant discussion, propositions, amendements et conclusion, consultez [Prendre des décisions](/en/guides/making_decisions). Pour personnaliser ou ajouter des modèles pour votre groupe, consultez [Modèles de sondage](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## Choisissez un modèle de proposition
+## Modèles de proposition
 
-| Modèle | Question posée | À utiliser lorsque… |
+La **Galerie de modèles de sondage** de Loomio inclut une sélection de modèles de proposition pour les méthodes de prise de décision courantes :
+
+| Modèle | Options de réponse | À utiliser lorsque… |
 |---|---|---|
-| [Prise de température](sense_check/) | Est-ce que cela va dans la bonne direction ? | Une idée est encore en cours d’élaboration |
-| [Conseil](advice/) | Quels conseils la personne responsable de la décision devrait-elle prendre en compte ? | Une personne ou une équipe est responsable de la décision |
-| [Consentement](consent/) | Peut-on essayer sans risque, ou existe-t-il une objection fondée ? | Le groupe prend ses décisions par consentement |
-| [Consensus](consensus/) | Quelle est votre position sur cette proposition ? | Le groupe recherche un accord collectif |
+| **Proposition** *(par défaut)* | Accord, Abstention, Désaccord | Vous souhaitez confirmer le soutien à une ligne de conduite ou faire ressortir des préoccupations |
+| [Prise de température](/en/user_manual/polls/proposals/sense_check) | Cela semble bien, Pourrait être amélioré, À repenser | Une idée est encore en cours d’élaboration et vous souhaitez des retours rapides |
+| [Consentement](/en/user_manual/polls/proposals/consent) | Consentement, Objection | Le groupe avance sauf si quelqu’un soulève une objection fondée |
+| [Consensus](/en/user_manual/polls/proposals/consensus) | Accord, Abstention, Désaccord, Blocage | Le groupe recherche un accord collectif avec toutes les personnes concernées |
+| **Majorité** | Oui, Abstention, Non | Vous avez besoin d’un vote formel avec un quorum de 50 % et un seuil de majorité |
 
 ![Sélecteur de modèles de proposition affichant Prise de température, Conseil, Consentement et Consensus](proposal_templates_list.png)
 
-Choisissez le modèle dont les options de réponse correspondent à la question que vous souhaitez poser. La page de chaque modèle explique ses cas d’utilisation, sa configuration, son formulaire de vote et ses résultats.
+Choisissez le modèle dont les options de réponse correspondent à la question à laquelle vous devez répondre. Pour **Proposition** et **Majorité**, **Abstention** compte dans le quorum sans diluer la part des votes actifs.
 
 <!-- translation-section: other-proposal-templates -->
 
-## Autres modèles de proposition
+## Adapter les propositions à votre groupe
 
-Loomio propose également des modèles tels que Proposition, Degrés d’accord et Majorité. Certains sont masqués au départ. Les administrateurs du groupe peuvent les rendre disponibles ou créer un modèle adapté à la terminologie et aux règles du groupe depuis [Modèles de sondage](../poll_templates/).
+Sélectionnez **Parcourir d'autres modèles** depuis **Lancer un vote** pour essayer n’importe quel modèle de la **Galerie de modèles de sondage**, ou sélectionnez **Ajouter au groupe** pour en personnaliser une copie pour votre groupe. Vous pouvez également lancer une vraie proposition, ajuster ses options ou ses paramètres selon vos besoins, puis sélectionner **Enregistrer comme modèle** pour conserver ce qui a fonctionné. Consultez [Modèles de sondage](/en/user_manual/polls/poll_templates) ou [Conseil](/en/user_manual/polls/proposals/advice) pour plus d’options.
 
 <!-- translation-section: proposal-records -->
 
 ## Historique des propositions
 
-Les votes et les raisons sont mis à jour tant que la proposition est ouverte, et les participants peuvent modifier leur réponse. Après sa clôture, publiez une [conclusion](../outcomes/) qui précise la décision ou la prochaine étape. La discussion, la proposition, les votes, les raisons et la conclusion constituent un historique de la manière dont le groupe a pris sa décision.
+Les votes et les raisons sont mis à jour tant que la proposition est ouverte, et les participants peuvent modifier leur réponse (sauf si le sondage est anonyme). Après sa clôture, publiez une conclusion qui précise la décision ou la prochaine étape. La discussion, la proposition, les votes, les raisons et la conclusion constituent un historique de la manière dont le groupe a pris sa décision.

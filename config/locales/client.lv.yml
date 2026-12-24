@@ -2682,6 +2682,7 @@ lv:
     in_your_group: Tavā grupā
     default_templates_info: Šīs ir tavas grupas aptauju veidnes. Noklikšķini uz kādas, lai sāktu balsošanu, vai rediģē veidni atbilstoši grupas procesam.
     default_templates_gallery_info: Loomio piedāvā arī citus balsošanas veidus — pārlūko Aptauju veidņu galeriju, lai tos izmēģinātu vai pievienotu.
+    save_poll_as_template_hint: Iestatījumi un varianti ir nokopēti no tavas aptaujas. Piešķir veidnei atkārtoti lietojamu nosaukumu un aizstāj detaļas, kas attiecas tikai uz to lēmumu.
   poll_common_attachment_form:
     label: Pielikumi
   poll_common_add_option:

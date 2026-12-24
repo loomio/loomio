@@ -2312,6 +2312,7 @@ nl_NL:
     in_your_group: In je groep
     default_templates_info: Dit zijn de peilingsjablonen van je groep. Klik op een sjabloon om te stemmen, of bewerk een sjabloon zodat het aansluit bij het proces van je groep.
     default_templates_gallery_info: Er zijn meer manieren om te stemmen op Loomio — bekijk de galerij met peilingsjablonen om ze uit te proberen of toe te voegen.
+    save_poll_as_template_hint: Instellingen en opties zijn gekopieerd uit je peiling. Geef het sjabloon een herbruikbare naam en vervang details die specifiek zijn voor dat besluit.
   poll_common_attachment_form:
     label: Bijlagen
   poll_common_add_option:

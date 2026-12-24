@@ -1,39 +1,39 @@
 ---
 sections:
-  introduction: c2a55b2c0f589e31
+  introduction: 6369d1f51634d37d
   create-a-poll-template: 0fafc6275b6c9153
-  save-a-poll-as-a-template: f7ef585046189deb
-  start-a-new-template: 2befd7a648b200f3
-  edit-a-default-template: 1b5ee9581264bcc9
-  configure-the-template: 3c475f5b34fb061d
-  template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: ebecce52dbc94749
-  example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: 23c2535aeeb6fe69
-  duration-and-settings: 97c3efd93eddffa0
-  manage-the-template-list: 6cf67eb9842fc1b3
-  who-can-manage-templates: 2f0ab3bdaf9d093a
+  save-a-poll-as-a-template: 8c3c4cd3127a2d75
+  start-a-new-template: 59c0a1a61246a7a4
+  edit-a-default-template: '055408064ba78e41'
+  configure-the-template: de741e3a8b07e659
+  template-title-subtitle-and-help: 21d104c88e7e0730
+  voting-method: e595e2b3c2f6d56c
+  example-title-details-and-tags: 593ed99e29c34990
+  response-options: 6385d94edae805b2
+  duration-and-settings: ef808a63ad199637
+  manage-the-template-list: c24f258c750fcfed
+  who-can-manage-templates: 60213f424fe1304b
 generated:
-  introduction: ce50d870963e721b
+  introduction: 5c45f05cf1da638c
   create-a-poll-template: 0f45a7ad047a2629
-  save-a-poll-as-a-template: 21984df152c35d30
-  start-a-new-template: d244c94e7d5412ea
-  edit-a-default-template: 31ab2487b01f799b
-  configure-the-template: d2289e2fc2da2dd1
-  template-title-subtitle-and-help: 81d9f92e9c3d2111
-  voting-method: 276f2c050569d579
-  example-title-details-and-tags: 11df059e8583597d
-  response-options: b6f54fcd8ad390d0
-  duration-and-settings: 901e70d7324f824c
-  manage-the-template-list: e13999bd19011f62
-  who-can-manage-templates: 12ac8de6d7c31643
+  save-a-poll-as-a-template: 38c9291963bed67c
+  start-a-new-template: 350de357a7ac04d5
+  edit-a-default-template: 63f088a34fbc654b
+  configure-the-template: b32f7ec7155f206b
+  template-title-subtitle-and-help: 01aab5f33aad5549
+  voting-method: 3ad5ff6010050ce2
+  example-title-details-and-tags: a793ba8e11ad172a
+  response-options: 915a333ff4c79f61
+  duration-and-settings: f23e9b7164c8b8de
+  manage-the-template-list: 9f3107dec6062a63
+  who-can-manage-templates: adea920a7dfaea62
 title: Omröstningsmallar
 title_source: 114cca246e357304
 title_generated: 31e8655901d220f4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-24'
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 needs_review:
   duration-and-settings: use "kvorum" instead of "quorum" for "quorum"
@@ -43,13 +43,11 @@ needs_review:
 
 # Omröstningsmallar
 
-Omröstningsmallar är återanvändbara utgångspunkter som visas när någon väljer **Starta en omröstning** eller **Ny omröstning**. En mall kombinerar en röstningsmetod med förinställd vägledning, svarsalternativ och inställningar.
+Varje omröstning i Loomio följer samma arbetsflöde: bjuda in väljare, skicka påminnelser, samla in röster och anledningar, stänga omröstningen och dela en slutsats. En **omröstningsmall** samlar alla inställningar för ett återkommande beslut i en återanvändbar utgångspunkt: röstningsmetod, platshållare för titel, detaljfrågor, svarsalternativ, varaktighet, påminnelser, målgrupp av väljare, kvorum och krav för godkännande.
 
-Använd den här sidan för att ställa in vilka mallar som är tillgängliga för en grupp eller skapa en mall för din egen process. För att välja en mall för en viss omröstning, se [Förslag](../proposals/) eller [Omröstningar](../proposal_types/). För att leda en hel beslutsprocess, se [Fatta beslut](/guides/making-decisions/).
+När någon väljer **Starta en omröstning** eller **Ny omröstning** visas gruppens aktiva mallar. Nya grupper börjar med tre standardmallar – **Förslag**, **Flerval** och **Tidsomröstning** – så att det är enkelt att komma igång. När du väljer en mall fylls dess sparade vägledning, alternativ och inställningar i, som du kan anpassa för den specifika omröstningen utan att ändra själva mallen.
 
-När du startar en omröstning väljer du en mall från avsnittet **Förslag** eller **Omröstningar**.
-
-Mallen fyller i en introduktion, exempelinnehåll, alternativ och inställningar. Granska och redigera dessa utifrån ditt beslut innan du startar omröstningen. Att redigera en ny omröstning ändrar inte mallen.
+Använd den här sidan för att spara gruppens egna beslutsprocesser som mallar, lägga till fler metoder från **Galleri med omröstningsmallar** eller organisera gruppens mallista. Om du vill jämföra röstningsmetoder först, se [Förslag och omröstningar](/en/user_manual/polls/intro_to_decisions).
 
 <!-- translation-section: create-a-poll-template -->
 
@@ -57,17 +55,24 @@ Mallen fyller i en introduktion, exempelinnehåll, alternativ och inställningar
 
 <!-- translation-section: save-a-poll-as-a-template -->
 
-### Spara som mall
+### Spara en riktig omröstning som mall
 
-För att återanvända ett befintligt förslag eller en befintlig omröstning öppnar du dess åtgärdsmeny och väljer **Spara som mall**.
+Det enklaste sättet att bygga mallar för din grupp är utifrån ett verkligt beslut som fungerade bra. Börja med en standardmall som **Förslag**, anpassa detaljerna, svarsalternativen, varaktigheten, kvorum eller påminnelser för en faktisk omröstning och genomför den med din grupp.
 
-Omröstningsdatum, väljare, röster, resultat och omröstningens slutsats sparas inte i mallen.
+När omröstningen stänger och du delar en slutsats visas **Spara som mall** direkt i omröstningens åtgärdsfält (för omröstningar som inte redan har skapats från en anpassad mall). Du kan också välja **Spara som mall** från åtgärdsmenyn (`...`) i vilken omröstning som helst när som helst.
+
+När du sparar från en omröstning kopieras dess återanvändbara inställningar och alternativ, standardvaraktigheten beräknas utifrån hur länge omröstningen pågick och omröstningens titel flyttas till **Platshållare för titel** så att du inte råkar få med en engångstitel i framtida omröstningar. Omröstningsdatum, väljare, röster, resultat och slutsats sparas inte. Ge mallen ett återanvändbart namn, generalisera eventuella beslutsspecifika detaljer och välj **Spara mall**.
 
 <!-- translation-section: start-a-new-template -->
 
-### Skapa en ny mall
+### Bläddra i Galleri med omröstningsmallar eller börja från scratch
 
-Öppna mallistan och välj **Ny mall**. Börja med ett exempel eller en tom mall och välj sedan gruppen som ska använda den.
+Välj **Bläddra bland fler mallar** under gruppens mallar för att öppna **Galleri med omröstningsmallar**. Från galleriet kan du:
+
+- klicka på en utvald mall för **Förslag** (**Förslag**, **Sense check**, **Samtycke**, **Konsensus** eller **Majoritet**) eller en metod under **Omröstning** (**Flerval**, **Tidsomröstning**, **Rangordning**, **Betygsomröstning**, **Prickomröstning**, **Val** eller **O.s.a. för händelse**) för att starta en engångsomröstning direkt;
+- välja **Lägg till i grupp** bredvid valfri mall i galleriet för att granska, anpassa och spara en kopia i gruppens mallista;
+- välja **Ny mall** högst upp i galleriet för att bygga en anpassad mall från grunden; eller
+- välja **Importera JSON** längst ned i galleriet för att importera en mall som exporterats från en annan grupp.
 
 ![Listan över omröstningsmallar med knappen Ny mall markerad](proposal_template_setting.png)
 
@@ -75,89 +80,94 @@ Omröstningsdatum, väljare, röster, resultat och omröstningens slutsats spara
 
 ### Redigera en standardmall
 
-För att anpassa en standardmall som **Samtycke** öppnar du dess åtgärdsmeny och väljer **Redigera mall**. Det här alternativet är tillgängligt för gruppadmin. När du sparar skapas en anpassad mall för din grupp och standardversionen döljs i gruppens mallista.
+För att anpassa en av gruppens standardmallar (till exempel lägga till en kvorumregel eller ändra standardvaraktigheten för **Förslag**) öppnar du dess åtgärdsmeny (`...`) och väljer **Redigera mall**. När du sparar skapas en anpassad mall för din grupp som ersätter standardversionen i gruppens lista.
 
 <!-- translation-section: configure-the-template -->
 
 ## Mallinställningar
 
-Ge mallen ett namn och en underrubrik som beskriver när den ska användas. Anpassa övriga fält så att mallen är redo att återanvändas och välj sedan **Spara mall**. Mallen visas då när någon startar ett nytt förslag eller en ny omröstning.
+Ge mallen ett namn och en underrubrik som gör det tydligt när den ska väljas. Anpassa övriga fält så att mallen speglar hur din grupp fattar den typen av beslut och välj sedan **Spara mall**.
 
 ![Formuläret för omröstningsmallen Regatta funding motion med titel, underrubrik, hjälptext och röstningsmetod](poll_template_new.png)
 
-För fristående omröstningar innebär **Bara admin kan lägga till bilagor** att endast trådadmin och gruppadmin kan lägga till nya filer och infogade bilder, även i röstsvar och svar. Omröstningar i en befintlig tråd följer trådens inställning för bilagor. Ändringar i en mall påverkar bara framtida omröstningar.
+För fristående omröstningar innebär **Bara admin kan lägga till bilagor** att endast trådadmin och gruppadmin kan lägga till nya filer och infogade bilder (även i röstsvar och svar). Omröstningar i en befintlig tråd följer trådens inställning för bilagor. Ändringar i en mall påverkar bara framtida omröstningar.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
 ### Mallens titel, underrubrik och hjälp
 
-Använd titeln och underrubriken för att förklara när mallen ska väljas. Lägg vägledning om processen, beslutsregler och länkar till resurser i **Mallhjälp**.
+Använd mallens namn och underrubrik för att förklara när någon ska välja den här mallen från **Starta en omröstning**. Lägg vägledning om processen, beslutsregler och länkar till gruppens policyer i **Mallhjälp** – den visas högst upp i omröstningsformuläret när någon använder mallen.
 
 <!-- translation-section: voting-method -->
 
 ### Röstningsmetod
 
-Välj vad deltagarna behöver uttrycka och hur resultatet ska beräknas:
+Välj hur deltagarna svarar och hur Loomio beräknar resultatet:
 
-- **Förslag**: ta ställning till ett påstående med fördefinierade ståndpunkter;
-- **Flerval**: välj ett eller flera alternativ;
-- **Tidsomröstning**: ange när du är tillgänglig;
-- **O.s.a. för händelse**: schemalägg en händelse och bekräfta vilka som kommer;
-- **Prickomröstning**: fördela ett begränsat antal poäng;
-- **Betygsomröstning**: betygsätt varje alternativ på en skala;
-- **Rangordning**: ordna alternativen efter preferens; och
-- **Val**: rangordna kandidater i ett val med enkel överförbar röst (STV).
+- [Förslag](/en/user_manual/polls/proposals): ta ställning till ett påstående eller ett handlingsförslag med fördefinierade ståndpunkter;
+- [Flerval](/en/user_manual/polls/choose): välj ett eller flera alternativ från en lista;
+- [Tidsomröstning](/en/user_manual/polls/meeting_polls): ange tillgänglighet för olika tidpunkter;
+- [Rangordning](/en/user_manual/polls/rank): ordna alternativen efter preferens;
+- [Betygsomröstning](/en/user_manual/polls/score): betygsätt varje alternativ på en numerisk skala;
+- [Prickomröstning](/en/user_manual/polls/allocate): fördela en begränsad budget av poäng;
+- [Val](/en/user_manual/polls/stv): rangordna kandidater i ett val med enkel överförbar röst (STV); och
+- [O.s.a. för händelse](/en/user_manual/polls/events): schemalägg en händelse och bekräfta vilka som kommer.
 
-När du ändrar röstningsmetoden ändras de fält och den resultatberäkning som är tillgängliga i mallen.
+När du ändrar röstningsmetoden uppdateras de fält och resultatregler som är tillgängliga i mallen.
 
 <!-- translation-section: example-title-details-and-tags -->
 
-### Exempeltitel, detaljer och taggar
+### Standardtitel, platshållare för titel, detaljer och taggar
 
-Använd hjälptexter i exempeltiteln och detaljfältet när varje omröstning behöver olika innehåll. Lägg bara till förinställda kategoritaggar när de gäller varje gång mallen används.
+Lämna **Standardtitel** tomt och använd **Platshållare för titel** för ett exempel när varje omröstning behöver en egen titel. Använd **Detaljer** för återkommande frågor eller rubriker (som bakgrund, beslut och konsekvenser) som hjälper författare att skriva tydliga förslag. Lägg bara till förinställda kategoritaggar när de gäller varje gång mallen används.
 
 <!-- translation-section: response-options -->
 
 ### Svarsalternativ
 
-Metoder som Förslag och Flerval låter dig ställa in svarsalternativ. Välj pennikonen bredvid ett alternativ för att redigera:
+Metoder som Förslag och Flerval låter dig definiera förinställda svarsalternativ. Välj pennikonen bredvid ett alternativ för att redigera:
 
 - **Alternativets namn**: den korta svarsetiketten;
 - **Ikon**: dess visuella markör;
-- **Menande**: vad valet av alternativet uttrycker; och
-- **Orsaksfråga**: frågan som visas när någon förklarar sin röst.
+- **Menande**: vad valet av alternativet uttrycker;
+- **Orsaksfråga**: frågan som visas när någon förklarar sin röst; och
+- **Resultatregler**: valfria [krav på röstandel](/en/user_manual/polls/vote_share_requirements) eller **Undanta från avgivna röster** (används för **Avstå** så att nedlagda röster räknas mot kvorum utan att späda ut röstandelen).
 
-Definiera alternativen så att deltagarna kan skilja dem åt utan att gissa. Betydelserna ska stämma överens med de beslutsregler som din grupp faktiskt använder.
+Definiera alternativen så att deltagarna kan skilja dem åt utan att gissa, och anpassa formuleringen till de beslutsregler som din grupp faktiskt använder.
 
 <!-- translation-section: duration-and-settings -->
 
 ### Varaktighet och inställningar
 
-Ange en standardvaraktighet som passar de flesta användningar av mallen. Författaren kan ändra stängningstiden för en enskild omröstning.
+Ange en standardvaraktighet som passar de flesta användningar av mallen. Författare kan ändå justera stängningstiden för en enskild omröstning.
 
-Använd **Vem kan rösta?** för att välja vilken målgrupp som är förvald i steg 2 (**Väljare**) när någon startar en omröstning från den här mallen: **Alla i gruppen**, **Delegater** eller **Endast valda personer**. Se [Hantera väljare](../manage_voters/).
+Använd **Vem kan rösta?** för att välja vilken målgrupp som är förvald i steg 2 (**Väljare**) när någon startar en omröstning från den här mallen: **Alla i gruppen**, **Delegater** eller **Endast valda personer**. Se [Hantera väljare](/en/user_manual/polls/manage_voters).
 
-Andra standardinställningar styr resultatens synlighet, anonym röstning, [viktad röstning](../weighted_voting/), krav på anledning till rösten, påminnelser, [kvorum](../quorum/), [krav på röstandel](../vote_share_requirements/) och beteenden som är specifika för metoden. Se [Inställningar för förslag och omröstningar](../settings/) för mer information.
+Andra standardinställningar styr resultatens synlighet, [anonym röstning](/en/user_manual/polls/anonymous_voting), [viktad röstning](/en/user_manual/polls/weighted_voting), krav på anledning till rösten, påminnelser, [kvorum](/en/user_manual/polls/quorum), [krav på röstandel](/en/user_manual/polls/vote_share_requirements) och beteenden som är specifika för metoden. Se [Inställningar för förslag och omröstningar](/en/user_manual/polls/settings) för mer information.
 
 <!-- translation-section: manage-the-template-list -->
 
 ## Hantera mallar
 
-Använd åtgärdsmenyn bredvid en mall för att:
+Från **Starta en omröstning** eller **Ny omröstning** öppnar du åtgärdsmenyn (`...`) bredvid en mall för att:
 
-- **Redigera** dess återanvändbara innehåll och standardinställningar;
-- **Flytta** den till en annan plats i listan;
-- **Dölj** den för personer som startar omröstningar; eller
-- **Radera** en anpassad mall som inte längre behövs.
+- **Redigera mall** för att uppdatera dess återanvändbara innehåll och standardinställningar;
+- **Göra en kopia** för att skapa en variant av en anpassad mall för en liknande process;
+- **Exportera JSON** för att säkerhetskopiera eller dela mallen med en annan grupp;
+- **Ordna om** för att dra mallarna till den ordning som din grupp använder oftast; eller
+- **Ta bort** för att ta bort mallen från gruppens mallista.
 
 ![Gruppens mallista med åtgärdsmenyn öppen för Regatta funding motion](template_manage.png)
 
-Välj **Visa dolda mallar** för att granska eller återställa dolda mallar. Du kan dölja eller anpassa standardmallar för din grupp, men du kan inte radera dem.
+Att ta bort en mall håller gruppens lista under **Starta en omröstning** fokuserad utan att du förlorar ditt arbete:
 
-Att ändra en mall påverkar inte förslag eller omröstningar som redan har startats från den.
+- Borttagna inbyggda mallar finns kvar i **Galleri med omröstningsmallar** under **Förslag** eller **Omröstningar** om du vill lägga till dem senare.
+- Borttagna anpassade mallar finns kvar under **Anpassade mallar** i **Galleri med omröstningsmallar**, där du kan välja **Lägg till i grupp** för att återställa dem eller välja papperskorgsikonen för att radera dem permanent.
+
+Att redigera, ta bort eller radera en mall ändrar aldrig förslag eller omröstningar som redan har startats från den.
 
 <!-- translation-section: who-can-manage-templates -->
 
 ### Vem kan hantera mallar
 
-Gruppadmin kan skapa och hantera alla omröstningsmallar i sin grupp. De kan aktivera **Medlemmar kan skapa mallar** under **Gruppinställningar** → **Behörigheter**. När inställningen är aktiverad kan medlemmar skapa mallar och hantera mallar som de själva har skapat.
+Gruppadmin och moderatorer kan skapa och hantera omröstningsmallar i sin grupp, medan gruppadmin hanterar synlighet och ordning för standardmallar. Gruppadmin kan också aktivera **Medlemmar kan skapa mallar** under **Gruppinställningar** → **Behörigheter** så att medlemmar kan skapa mallar och hantera dem som de själva har skapat.

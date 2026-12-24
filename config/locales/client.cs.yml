@@ -2682,6 +2682,7 @@ cs:
     in_your_group: Ve tvé skupině
     default_templates_info: Toto jsou šablony anket tvé skupiny. Kliknutím na některou zahájíš hlasování, nebo šablonu uprav podle procesu své skupiny.
     default_templates_gallery_info: V Loomio existuje více způsobů hlasování — projdi Galerii šablon anket a vyzkoušej je nebo je přidej.
+    save_poll_as_template_hint: Nastavení a možnosti byly zkopírovány z tvé ankety. Dej šabloně obecný název a nahraď údaje specifické pro dané rozhodnutí.
   poll_common_attachment_form:
     label: Přílohy
   poll_common_add_option:

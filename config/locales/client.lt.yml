@@ -2682,6 +2682,7 @@ lt:
     in_your_group: Tavo grupėje
     default_templates_info: Tai tavo grupės apklausų šablonai. Spustelėk vieną, kad pradėtum balsavimą, arba redaguok šabloną pagal savo grupės procesą.
     default_templates_gallery_info: "„Loomio“ siūlo daugiau balsavimo būdų – naršyk Apklausų šablonų galerijoje, kad juos išbandytum ar pridėtum."
+    save_poll_as_template_hint: Nustatymai ir parinktys nukopijuoti iš tavo apklausos. Suteik šablonui bendrą pavadinimą ir pakeisk tam sprendimui būdingas detales.
   poll_common_attachment_form:
     label: Priedai
   poll_common_add_option:

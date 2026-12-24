@@ -1,38 +1,38 @@
 ---
 title: Modelli di sondaggio
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-24'
 sections:
-  introduction: c2a55b2c0f589e31
-  who-can-manage-templates: 2f0ab3bdaf9d093a
+  introduction: 6369d1f51634d37d
+  who-can-manage-templates: 60213f424fe1304b
   create-a-poll-template: 0fafc6275b6c9153
-  template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: ebecce52dbc94749
-  example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: 23c2535aeeb6fe69
-  duration-and-settings: 97c3efd93eddffa0
-  manage-the-template-list: 6cf67eb9842fc1b3
-  save-a-poll-as-a-template: f7ef585046189deb
-  start-a-new-template: 2befd7a648b200f3
-  configure-the-template: 3c475f5b34fb061d
-  edit-a-default-template: 1b5ee9581264bcc9
+  template-title-subtitle-and-help: 21d104c88e7e0730
+  voting-method: e595e2b3c2f6d56c
+  example-title-details-and-tags: 593ed99e29c34990
+  response-options: 6385d94edae805b2
+  duration-and-settings: ef808a63ad199637
+  manage-the-template-list: c24f258c750fcfed
+  save-a-poll-as-a-template: 8c3c4cd3127a2d75
+  start-a-new-template: 59c0a1a61246a7a4
+  configure-the-template: de741e3a8b07e659
+  edit-a-default-template: '055408064ba78e41'
 generated:
-  introduction: 1edb594b06ecd9e4
-  who-can-manage-templates: 0cdd889436df0e8b
+  introduction: 37dc02d511798064
+  who-can-manage-templates: 86d25fbe4b4a0234
   create-a-poll-template: 7ae714a8da3ec346
-  template-title-subtitle-and-help: 6aeb7ead94a4e606
-  voting-method: 57d1481835286b7f
-  example-title-details-and-tags: 6dd2e2c3fc8b3fb1
-  response-options: f595c6617a6ae3d9
-  duration-and-settings: 9cdc92c829e96511
-  manage-the-template-list: cf794fe63a5d6460
-  save-a-poll-as-a-template: 05e1dba1e3a6b7b5
-  start-a-new-template: f40e41bd54c98931
-  configure-the-template: 812f07268caea0c5
-  edit-a-default-template: 0dc16dfaedd2de36
+  template-title-subtitle-and-help: bfc208b5707e9724
+  voting-method: 7eef6265bfd81a55
+  example-title-details-and-tags: b23605e0a5220e60
+  response-options: cfdeb0d5df0df4c8
+  duration-and-settings: ffc91383b95a2fb5
+  manage-the-template-list: c0bc7286e72846c9
+  save-a-poll-as-a-template: db085105e9768b48
+  start-a-new-template: 0a365a328e408f76
+  configure-the-template: aae7842fab750514
+  edit-a-default-template: eda37e0867868d46
 title_source: 114cca246e357304
 title_generated: ea088d8e86a3eb3c
 ---
@@ -41,13 +41,11 @@ title_generated: ea088d8e86a3eb3c
 
 # Modelli di sondaggio
 
-I modelli di sondaggio sono punti di partenza riutilizzabili mostrati quando qualcuno seleziona **Inizia una votazione** o **Nuova votazione**. Un modello combina un metodo di voto con indicazioni, opzioni di risposta e impostazioni predefinite.
+Ogni sondaggio di Loomio segue lo stesso flusso di lavoro: invitare gli elettori, inviare promemoria, raccogliere voti e motivi, chiudere e condividere una conclusione. Un **modello di sondaggio** raccoglie tutte le impostazioni di una decisione ricorrente in un punto di partenza riutilizzabile: metodo di voto, segnaposto del titolo, dettagli di guida, opzioni di risposta, durata, promemoria, pubblico degli elettori, quorum e soglie di approvazione.
 
-Usa questa pagina per configurare quali modelli sono disponibili per un gruppo o per crearne uno per il tuo processo. Per scegliere un modello per una votazione specifica, consulta [Proposte](../proposals/) o [Sondaggi](../proposal_types/). Per facilitare un intero processo decisionale, consulta [Prendere decisioni](/guides/making-decisions/).
+Quando qualcuno seleziona **Inizia una votazione** o **Nuova votazione**, vede i modelli attivi del tuo gruppo. I nuovi gruppi partono con tre modelli predefiniti — **Proposta**, **Scelta multipla** e **Sondaggio appuntamento** — così iniziare resta semplice. Scegliere un modello compila le indicazioni, le opzioni e le impostazioni salvate, che puoi adattare a quella specifica votazione senza modificare il modello stesso.
 
-Quando avvii una votazione, scegli un modello dalla sezione **Proposte** o **Sondaggi**.
-
-Il modello inserisce un'introduzione, contenuti di esempio, opzioni e impostazioni. Controllali e modificali in base alla tua decisione prima di avviare la votazione. Modificare una nuova votazione non cambia il modello.
+Usa questa pagina per salvare i processi decisionali del tuo gruppo come modelli, aggiungere altri metodi dalla **Galleria dei modelli di sondaggio** o organizzare l'elenco dei modelli del tuo gruppo. Per confrontare prima i metodi di voto, consulta [Proposte e sondaggi](/en/user_manual/polls/intro_to_decisions).
 
 <!-- translation-section: create-a-poll-template -->
 
@@ -55,17 +53,24 @@ Il modello inserisce un'introduzione, contenuti di esempio, opzioni e impostazio
 
 <!-- translation-section: save-a-poll-as-a-template -->
 
-### Salva come modello
+### Salva un sondaggio reale come modello
 
-Per riutilizzare una proposta o un sondaggio esistente, apri il relativo menu delle azioni e seleziona **Salva come modello**.
+Il modo più semplice per creare modelli per il tuo gruppo è partire da una decisione reale che ha funzionato bene. Inizia da un modello predefinito come **Proposta**, adatta dettagli, opzioni di risposta, durata, quorum o promemoria a una votazione concreta e avviala con il tuo gruppo.
 
-Le date della votazione, gli elettori, i voti, i risultati e la conclusione del sondaggio non vengono salvati nel modello.
+Una volta chiuso il sondaggio e condivisa la conclusione, **Salva come modello** appare direttamente nella barra delle azioni del sondaggio (per i sondaggi che non sono già stati creati da un modello personalizzato). Puoi anche selezionare **Salva come modello** dal menu delle azioni (`...`) di qualsiasi sondaggio in qualsiasi momento.
+
+Salvare da un sondaggio copia le impostazioni e le opzioni riutilizzabili, calcola la durata predefinita in base a quanto è durato il sondaggio e sposta il titolo del sondaggio in **Segnaposto del titolo**, così da non riportare per errore un titolo specifico nelle votazioni future. Le date della votazione, gli elettori, i voti, i risultati e la conclusione non vengono salvati. Assegna al modello un nome riutilizzabile, rendi generali eventuali dettagli specifici della decisione e seleziona **Salva modello**.
 
 <!-- translation-section: start-a-new-template -->
 
-### Crea un nuovo modello
+### Esplora la Galleria dei modelli di sondaggio o parti da zero
 
-Apri l'elenco dei modelli e seleziona **Nuovo modello**. Parti da un esempio o da un modello vuoto, poi scegli il gruppo che lo userà.
+Seleziona **Esplora altri modelli** sotto i modelli del tuo gruppo per aprire la **Galleria dei modelli di sondaggio**. Dalla galleria puoi:
+
+- fare clic su qualsiasi modello curato di **Proposta** (**Proposta**, **Verifica delle opinioni**, **Consenso**, **Consenso** (consenso unanime) o **Maggioranza**) o metodo di **Sondaggio** (**Scelta multipla**, **Sondaggio appuntamento**, **Classifica delle preferenze**, **Sondaggio a punteggio**, **Voto a punti**, **Elezione** o **RSVP evento**) per avviare subito una votazione singola;
+- selezionare **Aggiungi al gruppo** accanto a qualsiasi modello della galleria per rivederlo, personalizzarlo e salvarne una copia nell'elenco dei modelli del tuo gruppo;
+- selezionare **Nuovo modello** in cima alla galleria per creare un modello personalizzato da zero; oppure
+- selezionare **Importa JSON** in fondo alla galleria per importare un modello esportato da un altro gruppo.
 
 ![L'elenco dei modelli di sondaggio con il pulsante Nuovo modello evidenziato](proposal_template_setting.png)
 
@@ -73,89 +78,94 @@ Apri l'elenco dei modelli e seleziona **Nuovo modello**. Parti da un esempio o d
 
 ### Modifica un modello predefinito
 
-Per adattare un modello predefinito come **Consenso**, apri il suo menu delle azioni e seleziona **Modifica modello**. Questa opzione è disponibile per gli amministratori del gruppo. Il salvataggio crea un modello personalizzato per il tuo gruppo e nasconde la versione predefinita dall'elenco dei modelli del gruppo.
+Per adattare uno dei modelli predefiniti del tuo gruppo (ad esempio aggiungendo una regola di quorum o cambiando la durata predefinita di **Proposta**), apri il suo menu delle azioni (`...`) e seleziona **Modifica modello**. Il salvataggio crea un modello personalizzato per il tuo gruppo e sostituisce la versione predefinita nell'elenco del gruppo.
 
 <!-- translation-section: configure-the-template -->
 
 ## Impostazioni del modello
 
-Assegna al modello un nome e un sottotitolo che descrivano quando usarlo. Modifica gli altri campi per rendere il modello pronto al riutilizzo, poi seleziona **Salva modello**. Il modello apparirà quando le persone avviano una nuova proposta o un nuovo sondaggio.
+Assegna al modello un nome e un sottotitolo che rendano chiaro quando sceglierlo. Modifica gli altri campi in modo che il modello rispecchi il modo in cui il tuo gruppo prende quel tipo di decisione, poi seleziona **Salva modello**.
 
 ![Il modulo del modello di sondaggio Regatta funding motion che mostra titolo, sottotitolo, testo di aiuto e metodo di voto](poll_template_new.png)
 
-Per i sondaggi autonomi, **Solo gli amministratori possono aggiungere allegati** consente solo agli amministratori della conversazione e agli amministratori del gruppo di aggiungere nuovi file e immagini incorporate, anche nelle risposte al sondaggio e nelle repliche. I sondaggi all'interno di una conversazione esistente seguono l'impostazione degli allegati di quella conversazione. La modifica di un modello influisce solo sui sondaggi futuri.
+Per i sondaggi autonomi, **Solo gli amministratori possono aggiungere allegati** limita l'aggiunta di nuovi file e immagini incorporate (anche nelle risposte e nelle repliche) agli amministratori della conversazione e agli amministratori del gruppo. I sondaggi all'interno di una conversazione esistente seguono l'impostazione degli allegati di quella conversazione. La modifica di un modello influisce solo sui sondaggi futuri.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
 ### Titolo, sottotitolo e aiuto del modello
 
-Usa il titolo e il sottotitolo per spiegare quando scegliere il modello. Inserisci indicazioni sul processo, regole decisionali e link a risorse in **Aiuto modello**.
+Usa il nome e il sottotitolo del modello per spiegare quando scegliere questo modello da **Inizia una votazione**. Inserisci indicazioni sul processo, regole decisionali e link alle politiche del gruppo in **Aiuto modello**: appare nella parte superiore del modulo del sondaggio quando qualcuno usa il modello.
 
 <!-- translation-section: voting-method -->
 
 ### Metodo di voto
 
-Scegli cosa devono esprimere i partecipanti e come deve essere calcolato il risultato:
+Scegli come rispondono i partecipanti e come Loomio calcola il risultato:
 
-- **Proposta**: rispondere a un'affermazione usando posizioni definite;
-- **Scelta multipla**: selezionare una o più opzioni;
-- **Sondaggio appuntamento**: indicare la disponibilità;
-- **RSVP evento**: programmare un evento e confermare chi parteciperà;
-- **Voto a punti**: distribuire un numero limitato di punti;
-- **Sondaggio a punteggio**: valutare ogni opzione su una scala;
-- **Classifica delle preferenze**: ordinare le opzioni per preferenza; e
-- **Elezione**: ordinare i candidati per preferenza in un'elezione a voto singolo trasferibile (STV).
+- [Proposta](/en/user_manual/polls/proposals): rispondere a un'affermazione o a una linea d'azione usando posizioni definite;
+- [Scelta multipla](/en/user_manual/polls/choose): scegliere una o più opzioni da un elenco;
+- [Sondaggio appuntamento](/en/user_manual/polls/meeting_polls): indicare la disponibilità in diverse fasce orarie;
+- [Classifica delle preferenze](/en/user_manual/polls/rank): ordinare le opzioni per preferenza;
+- [Sondaggio a punteggio](/en/user_manual/polls/score): valutare ogni opzione su una scala numerica;
+- [Voto a punti](/en/user_manual/polls/allocate): distribuire un numero limitato di punti;
+- [Elezione](/en/user_manual/polls/stv): ordinare i candidati in un'elezione a voto singolo trasferibile (STV); e
+- [RSVP evento](/en/user_manual/polls/events): programmare un evento e confermare chi parteciperà.
 
-Cambiare il metodo di voto modifica i campi e il calcolo del risultato disponibili per il modello.
+Cambiare il metodo di voto aggiorna i campi e le regole di risultato disponibili nel modello.
 
 <!-- translation-section: example-title-details-and-tags -->
 
-### Titolo, dettagli e tag di esempio
+### Titolo predefinito, segnaposto del titolo, dettagli e tag
 
-Usa suggerimenti per la compilazione del titolo e dei dettagli di esempio quando ogni votazione richiede contenuti diversi. Aggiungi tag di categoria predefiniti solo quando si applicano a ogni utilizzo del modello.
+Lascia vuoto **Titolo predefinito** e usa **Segnaposto del titolo** per un esempio quando ogni votazione richiede un titolo diverso. Usa **Dettagli** per spunti ricorrenti o intestazioni (come contesto, decisione e impatto) che aiutano chi scrive a formulare proposte chiare. Aggiungi tag di categoria predefiniti solo quando si applicano ogni volta che il modello viene usato.
 
 <!-- translation-section: response-options -->
 
 ### Opzioni di risposta
 
-Metodi come Proposta e Scelta multipla ti permettono di configurare le opzioni di risposta. Seleziona l'icona della matita accanto a un'opzione per modificare:
+Metodi come Proposta e Scelta multipla ti permettono di definire opzioni di risposta preimpostate. Seleziona l'icona della matita accanto a un'opzione per modificare:
 
-- **Nome dell'opzione**: il testo breve della risposta;
+- **Nome dell'opzione**: l'etichetta breve della risposta;
 - **Icona**: il suo simbolo visivo;
-- **Senso**: cosa comunica la scelta dell'opzione; e
-- **Richiesta di motivazione**: la domanda mostrata quando qualcuno spiega il proprio voto.
+- **Senso**: cosa comunica la scelta dell'opzione;
+- **Richiesta di motivazione**: la domanda mostrata quando qualcuno spiega il proprio voto; e
+- **Regole di risultato**: [requisiti di quota di voto](/en/user_manual/polls/vote_share_requirements) facoltativi o **Escludi dai voti espressi** (usato su **Astenuto** affinché le astensioni contino per il quorum senza diluire la quota di voto).
 
-Definisci le opzioni in modo che i partecipanti possano distinguerle senza dover fare supposizioni. I significati devono corrispondere alle regole decisionali effettivamente usate dal tuo gruppo.
+Definisci le opzioni in modo che i partecipanti possano distinguerle senza dover fare supposizioni e adatta la formulazione alle regole decisionali effettivamente usate dal tuo gruppo.
 
 <!-- translation-section: duration-and-settings -->
 
 ### Durata e impostazioni
 
-Imposta una durata predefinita adatta alla maggior parte degli utilizzi del modello. Chi crea la votazione può modificarne l'orario di chiusura.
+Imposta una durata predefinita adatta alla maggior parte degli utilizzi del modello. Chi crea la votazione può comunque modificarne l'orario di chiusura per una singola votazione.
 
-Usa **Chi può votare?** per scegliere quale pubblico è preselezionato nel passaggio 2 (**Elettori**) ogni volta che qualcuno avvia una votazione da questo modello: **Tutti nel gruppo**, **Delegati** o **Solo persone selezionate**. Consulta [Gestisci gli elettori](../manage_voters/).
+Usa **Chi può votare?** per scegliere quale pubblico è preselezionato nel passaggio 2 (**Elettori**) ogni volta che qualcuno avvia una votazione da questo modello: **Tutti nel gruppo**, **Delegati** o **Solo persone selezionate**. Consulta [Gestisci gli elettori](/en/user_manual/polls/manage_voters).
 
-Altre impostazioni predefinite controllano la visibilità dei risultati, il voto anonimo, il [voto ponderato](../weighted_voting/), l'obbligo di fornire un motivo per il voto, i promemoria, il [quorum](../quorum/), i [requisiti di quota di voto](../vote_share_requirements/) e il comportamento specifico del metodo. Consulta [Impostazioni di proposte e sondaggi](../settings/) per i dettagli.
+Altre impostazioni predefinite controllano la visibilità dei risultati, il [voto anonimo](/en/user_manual/polls/anonymous_voting), il [voto ponderato](/en/user_manual/polls/weighted_voting), l'obbligo di fornire un motivo per il voto, i promemoria, il [quorum](/en/user_manual/polls/quorum), i [requisiti di quota di voto](/en/user_manual/polls/vote_share_requirements) e il comportamento specifico del metodo. Consulta [Impostazioni di proposte e sondaggi](/en/user_manual/polls/settings) per i dettagli.
 
 <!-- translation-section: manage-the-template-list -->
 
 ## Gestione dei modelli
 
-Usa il menu delle azioni accanto a un modello per:
+Da **Inizia una votazione** o **Nuova votazione**, apri il menu delle azioni (`...`) accanto a un modello per:
 
-- **Modifica**: modificare i contenuti riutilizzabili e le impostazioni predefinite;
-- **Sposta**: spostarlo in un'altra posizione nell'elenco;
-- **Nascondere**: nasconderlo alle persone che avviano votazioni; oppure
-- **Cancella**: eliminare un modello personalizzato che non serve più.
+- **Modifica modello** per aggiornarne i contenuti riutilizzabili e le impostazioni predefinite;
+- **Fai una copia** per derivare un modello personalizzato per un processo simile;
+- **Esporta JSON** per fare una copia di backup o condividere il modello con un altro gruppo;
+- **Riorganizzare** per trascinare i modelli nell'ordine più usato dal tuo gruppo; oppure
+- **Rimuovi** per togliere il modello dall'elenco dei modelli del tuo gruppo.
 
 ![L'elenco dei modelli del gruppo con il menu delle azioni di Regatta funding motion aperto](template_manage.png)
 
-Seleziona **Mostra modelli nascosti** per controllare o ripristinare i modelli nascosti. Puoi nascondere o adattare i modelli predefiniti per il tuo gruppo, ma non puoi eliminarli.
+Rimuovere un modello mantiene essenziale l'elenco **Inizia una votazione** del tuo gruppo senza perdere il tuo lavoro:
 
-Modificare un modello non cambia le proposte o i sondaggi già avviati a partire da quel modello.
+- I modelli integrati rimossi restano disponibili nella **Galleria dei modelli di sondaggio** sotto **Proposte** o **Sondaggi**, se vuoi aggiungerli in seguito.
+- I modelli personalizzati rimossi restano sotto **Modelli personalizzati** nella **Galleria dei modelli di sondaggio**, dove puoi selezionare **Aggiungi al gruppo** per ripristinarli o l'icona del cestino per eliminarli definitivamente.
+
+Modificare, rimuovere o eliminare un modello non altera mai le proposte o i sondaggi già avviati a partire da esso.
 
 <!-- translation-section: who-can-manage-templates -->
 
 ### Chi può gestire i modelli
 
-Gli amministratori del gruppo possono creare e gestire tutti i modelli di sondaggio del proprio gruppo. Possono attivare **I membri possono creare modelli** in **Impostazioni del gruppo** → **Permessi**. Quando questa impostazione è attiva, i membri possono creare modelli e gestire quelli che hanno creato.
+Gli amministratori del gruppo e i moderatori possono creare e gestire i modelli di sondaggio nel proprio gruppo, mentre gli amministratori del gruppo gestiscono la visibilità e l'ordine dei modelli predefiniti. Gli amministratori del gruppo possono anche attivare **I membri possono creare modelli** in **Impostazioni del gruppo** → **Permessi**, così che i membri possano creare modelli e gestire quelli che hanno creato.

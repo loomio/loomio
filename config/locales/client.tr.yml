@@ -2289,6 +2289,7 @@ tr:
     in_your_group: Grubunuzda
     default_templates_info: Bunlar grubunuzun anket şablonlarıdır. Oylama başlatmak için birine tıklayın veya grubunuzun sürecine uyması için bir şablonu düzenleyin.
     default_templates_gallery_info: Loomio'da oy vermenin daha fazla yolu var — denemek veya eklemek için Anket şablonu galerisine göz atın.
+    save_poll_as_template_hint: Ayarlar ve seçenekler anketinizden kopyalandı. Şablona yeniden kullanılabilir bir ad verin ve o karara özgü ayrıntıları değiştirin.
   poll_common_attachment_form:
     label: Ekler
   poll_common_add_option:

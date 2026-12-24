@@ -2312,6 +2312,7 @@ ca:
     in_your_group: Al teu grup
     default_templates_info: Aquestes són les plantilles d'enquesta del teu grup. Fes clic en una per iniciar una votació o edita una plantilla per adaptar-la al procés del teu grup.
     default_templates_gallery_info: Hi ha més maneres de votar a Loomio — explora la Galeria de plantilles d'enquesta per provar-les o afegir-les.
+    save_poll_as_template_hint: S'han copiat la configuració i les opcions de la teva enquesta. Posa un nom reutilitzable a la plantilla i substitueix els detalls específics d'aquella decisió.
   poll_common_attachment_form:
     label: Adjunts
   poll_common_add_option:

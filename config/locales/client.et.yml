@@ -2682,6 +2682,7 @@ et:
     in_your_group: Sinu grupis
     default_templates_info: Need on sinu grupi hääletusmallid. Klõpsa ühel hääletuse alustamiseks või muuda malli vastavalt oma grupi protsessile.
     default_templates_gallery_info: Loomios on veel viise hääletamiseks — sirvi hääletusmallide galeriid, et neid proovida või lisada.
+    save_poll_as_template_hint: Seaded ja valikud on sinu hääletusest kopeeritud. Anna mallile korduvkasutatav nimi ja asenda sellele otsusele omased üksikasjad.
   poll_common_attachment_form:
     label: Manused
   poll_common_add_option:

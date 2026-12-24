@@ -2682,6 +2682,7 @@ nb:
     in_your_group: I gruppen din
     default_templates_info: Dette er gruppens avstemningsmaler. Klikk på én for å starte en avstemning, eller rediger en mal for å tilpasse den til gruppens prosess.
     default_templates_gallery_info: Det finnes flere måter å stemme på i Loomio – utforsk galleriet for avstemningsmaler for å prøve eller legge dem til.
+    save_poll_as_template_hint: Innstillinger og alternativer er kopiert fra avstemningen din. Gi malen et gjenbrukbart navn og erstatt detaljer som bare gjelder den beslutningen.
   poll_common_attachment_form:
     label: Vedlegg
   poll_common_add_option:

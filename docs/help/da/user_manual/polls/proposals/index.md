@@ -1,55 +1,58 @@
 ---
 sections:
-  introduction: 297e20744e537220
-  choose-a-proposal-template: 0d1f310b460d4997
-  other-proposal-templates: 21ac5a295b8832ab
-  proposal-records: ef0d886d3db7a5d1
+  introduction: bd9d82822aa9cdd4
+  choose-a-proposal-template: b6c73a7072ff059a
+  other-proposal-templates: 31eb743559d81531
+  proposal-records: 1659491a27848394
 generated:
-  introduction: c14e7baa3e300418
-  choose-a-proposal-template: 693a47747e67858f
-  other-proposal-templates: '0139a71680db2165'
-  proposal-records: adbaf417f3dbebf9
+  introduction: 535d6b97b79ba6da
+  choose-a-proposal-template: 3985d1ab27bc2ffd
+  other-proposal-templates: 9dc94d6d234b786f
+  proposal-records: 1447a8c4dbcd1457
 title: Forslag
 title_source: 834cfc1ee23734e1
 title_generated: 4835d9a0247e818a
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-24'
 ---
 
 <!-- translation-section: introduction -->
 
 # Forslag
 
-Et forslag beder deltagerne om at svare på et udsagn eller en plan for handling. Deltagerne vælger et af de fastlagte svar og kan begrunde deres stemme. Brug et forslag til at indsamle feedback, søge råd, identificere indvendinger eller undersøge, om der er enighed.
+Et forslag bruges til at bekræfte opbakning til en handleplan eller afdække, hvad der skal forbedres, før gruppen kan bakke op om den. Deltagerne vælger en fastlagt holdning og kan begrunde deres valg.
 
-Dette afsnit hjælper dig med at vælge og bruge Loomios standardskabeloner til forslag. Brug [guiderne til beslutningsprocesser](/guides/making-decisions/) til et samlet forløb med diskussion, forslag, ændringsforslag og konklusion. Se [Afstemningsskabeloner](../poll_templates/), hvis du vil ændre, hvilke skabeloner din gruppe har adgang til.
+I stedet for kun at tælle stemmer til sidst gør bekymringer, der rejses, mens afstemningen er åben, det muligt at tilpasse forslaget undervejs og nå frem til en stærkere beslutning. Nye grupper starter med skabelonen **Forslag** (Enig, Undlader at stemme, Uenig) og kan tilføje andre styringsskabeloner fra **Galleri med afstemningsskabeloner**. For et samlet forløb med diskussion, forslag, ændringsforslag og konklusion, se [At træffe beslutninger](/en/guides/making_decisions). Se [Afstemningsskabeloner](/en/user_manual/polls/poll_templates) for at tilpasse eller tilføje skabeloner til din gruppe.
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## Vælg en skabelon til forslag
+## Skabeloner til forslag
 
-| Skabelon | Hvad den spørger om | Brug den, når… |
+Loomios **Galleri med afstemningsskabeloner** indeholder udvalgte forslagsskabeloner til almindelige beslutningsmetoder:
+
+| Skabelon | Svarmuligheder | Brug den, når… |
 |---|---|---|
-| [Stemningstjek](sense_check/) | Er dette på rette vej? | En idé stadig er under udvikling |
-| [Rådgivning](advice/) | Hvilke råd bør den beslutningsansvarlige overveje? | En person eller et team har ansvaret for beslutningen |
-| [Samtykke](consent/) | Er det forsvarligt at prøve dette, eller er der en væsentlig indvending? | Gruppen træffer beslutninger ved samtykke |
-| [Konsensus](consensus/) | Hvad mener du om dette forslag? | Gruppen søger fælles enighed |
+| **Forslag** *(standard)* | Enig, Undlader at stemme, Uenig | Du vil bekræfte opbakning til en handleplan eller afdække bekymringer |
+| [Stemningstjek](/en/user_manual/polls/proposals/sense_check) | Ser godt ud, Kunne være bedre, Skal gentænkes | En idé stadig er under udvikling, og du ønsker tidlig feedback |
+| [Samtykke](/en/user_manual/polls/proposals/consent) | Samtykke, Indvending | Gruppen går videre, medmindre nogen rejser en væsentlig indvending |
+| [Konsensus](/en/user_manual/polls/proposals/consensus) | Enig, Undlader at stemme, Uenig, Blokerer | Gruppen søger fælles enighed med alle involverede |
+| **Flertal** | Ja, Undlader at stemme, Nej | Du har brug for en formel afstemning med 50 % kvorum og flertalskrav |
 
 ![Vælger for forslagsskabeloner, der viser Stemningstjek, Rådgivning, Samtykke og Konsensus](proposal_templates_list.png)
 
-Vælg den skabelon, hvis svarmuligheder passer til det spørgsmål, du har brug for at få besvaret. Hver skabelonside forklarer, hvornår skabelonen kan bruges, hvordan du sætter den op, hvordan stemmeformularen fungerer, og hvordan resultaterne vises.
+Vælg den skabelon, hvis svarmuligheder passer til det spørgsmål, du har brug for at få besvaret. I **Forslag** og **Flertal** tæller **Stemmer blankt** med i kvorummet uden at udvande andelen af aktive stemmer.
 
 <!-- translation-section: other-proposal-templates -->
 
-## Andre skabeloner til forslag
+## Tilpas forslag til din gruppe
 
-Loomio tilbyder også skabeloner som Forslag, Grader af enighed og Flertal. Nogle er skjult til at begynde med. Gruppeadministratorer kan gøre dem tilgængelige eller oprette en skabelon med gruppens egne begreber og regler under [Afstemningsskabeloner](../poll_templates/).
+Vælg **Se flere skabeloner** under **Start en afstemning** for at prøve en hvilken som helst skabelon i **Galleri med afstemningsskabeloner**, eller vælg **Tilføj til gruppe** for at tilpasse en kopi til din gruppe. Du kan også køre et rigtigt forslag, justere dets muligheder eller indstillinger efter behov og vælge **Gem som skabelon** for at beholde det, der fungerede. Se [Afstemningsskabeloner](/en/user_manual/polls/poll_templates) eller [Rådgivning](/en/user_manual/polls/proposals/advice) for flere muligheder.
 
 <!-- translation-section: proposal-records -->
 
 ## Dokumentation af forslag
 
-Stemmer og begrundelser opdateres, mens forslaget er åbent, og deltagerne kan ændre deres svar. Når det er lukket, skal du offentliggøre en [konklusion](../outcomes/), der angiver beslutningen eller det næste skridt. Diskussionen, forslaget, stemmerne, begrundelserne og konklusionen dokumenterer tilsammen, hvordan gruppen nåede frem til sin beslutning.
+Stemmer og begrundelser opdateres, mens forslaget er åbent, og deltagerne kan ændre deres svar (medmindre afstemningen er anonym). Når det er lukket, skal du offentliggøre en konklusion, der angiver beslutningen eller det næste skridt. Diskussionen, forslaget, stemmerne, begrundelserne og konklusionen dokumenterer tilsammen, hvordan gruppen nåede frem til sin beslutning.

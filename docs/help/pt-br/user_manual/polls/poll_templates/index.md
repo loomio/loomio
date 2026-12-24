@@ -1,38 +1,38 @@
 ---
 title: Modelos de enquetes
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-24'
 sections:
-  introduction: c2a55b2c0f589e31
-  who-can-manage-templates: 2f0ab3bdaf9d093a
+  introduction: 6369d1f51634d37d
+  who-can-manage-templates: 60213f424fe1304b
   create-a-poll-template: 0fafc6275b6c9153
-  template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: ebecce52dbc94749
-  example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: 23c2535aeeb6fe69
-  duration-and-settings: 97c3efd93eddffa0
-  manage-the-template-list: 6cf67eb9842fc1b3
-  save-a-poll-as-a-template: f7ef585046189deb
-  start-a-new-template: 2befd7a648b200f3
-  configure-the-template: 3c475f5b34fb061d
-  edit-a-default-template: 1b5ee9581264bcc9
+  template-title-subtitle-and-help: 21d104c88e7e0730
+  voting-method: e595e2b3c2f6d56c
+  example-title-details-and-tags: 593ed99e29c34990
+  response-options: 6385d94edae805b2
+  duration-and-settings: ef808a63ad199637
+  manage-the-template-list: c24f258c750fcfed
+  save-a-poll-as-a-template: 8c3c4cd3127a2d75
+  start-a-new-template: 59c0a1a61246a7a4
+  configure-the-template: de741e3a8b07e659
+  edit-a-default-template: '055408064ba78e41'
 generated:
-  introduction: 56994e849494cffe
-  who-can-manage-templates: 156bfa0d0c5d84ed
+  introduction: 9b1b1619d8a889a9
+  who-can-manage-templates: dfff9cf6cf1a5f85
   create-a-poll-template: fee35008f18fdd60
-  template-title-subtitle-and-help: 89cb319a83033fa1
-  voting-method: 5f082b755032af73
-  example-title-details-and-tags: 4af49d802094a864
-  response-options: 1730af364f50e6bd
-  duration-and-settings: 353c384877ef305c
-  manage-the-template-list: f86688e5e5ce33bb
-  save-a-poll-as-a-template: b36818285e5cfca1
-  start-a-new-template: 2be4d6c7a7adfac3
-  configure-the-template: 7d05a8391644e340
-  edit-a-default-template: 8b4afdcda0fc4d8f
+  template-title-subtitle-and-help: 0f2a69ceb4870e31
+  voting-method: 4a5214e131e0c8b9
+  example-title-details-and-tags: 9a36c525a7214423
+  response-options: d664e5dad8d790b0
+  duration-and-settings: e931c519ba38247d
+  manage-the-template-list: fb177107cfeb4b20
+  save-a-poll-as-a-template: e2c9addd82a06ad8
+  start-a-new-template: 84b78e7c57ff86e5
+  configure-the-template: 5839ad128c6f4821
+  edit-a-default-template: 2b04d8fe218b9e2c
 title_source: 114cca246e357304
 title_generated: 38127cb43d236492
 ---
@@ -41,13 +41,11 @@ title_generated: 38127cb43d236492
 
 # Modelos de enquetes
 
-Modelos de enquetes são pontos de partida reutilizáveis exibidos quando alguém seleciona **Iniciar uma votação** ou **Nova enquete**. Um modelo combina um método de votação com orientações, opções de resposta e configurações predefinidas.
+Todas as enquetes do Loomio seguem o mesmo fluxo de trabalho — convidar eleitores, enviar lembretes, coletar votos e motivos, encerrar e compartilhar uma conclusão. Um **modelo de enquete** reúne todas as configurações de uma decisão recorrente em um ponto de partida reutilizável: método de votação, espaço reservado do título, detalhes de orientação, opções de resposta, duração, lembretes, público de eleitores, quórum e limites de aprovação.
 
-Use esta página para configurar quais modelos estão disponíveis para um grupo ou criar um modelo para seu próprio processo. Para escolher um modelo para uma votação específica, consulte [Propostas](../proposals/) ou [Enquetes](../proposal_types/). Para facilitar um processo completo de decisão, consulte [Como tomar decisões](/guides/making-decisions/).
+Quando alguém seleciona **Iniciar uma votação** ou **Nova enquete**, vê os modelos ativos do seu grupo. Novos grupos começam com três padrões — **Proposta**, **Múltipla escolha** e **Enquete de horário** — para manter o início simples. Escolher um modelo preenche as orientações, opções e configurações salvas, que você pode ajustar para aquela votação específica sem alterar o modelo em si.
 
-Ao iniciar uma votação, escolha um modelo na seção **Propostas** ou **Enquetes**.
-
-O modelo preenche uma introdução, conteúdo de exemplo, opções e configurações. Revise e edite esses elementos para sua decisão antes de iniciar a votação. Editar uma nova votação não altera o modelo.
+Use esta página para salvar os próprios processos de decisão do seu grupo como modelos, adicionar mais métodos da **Galeria de modelos de enquete** ou organizar a lista de modelos do seu grupo. Para comparar os métodos de votação primeiro, consulte [Propostas e enquetes](/en/user_manual/polls/intro_to_decisions).
 
 <!-- translation-section: create-a-poll-template -->
 
@@ -55,17 +53,24 @@ O modelo preenche uma introdução, conteúdo de exemplo, opções e configuraç
 
 <!-- translation-section: save-a-poll-as-a-template -->
 
-### Salve como modelo
+### Salvar uma enquete real como modelo
 
-Para reutilizar uma proposta ou enquete existente, abra seu menu de ações e selecione **Salvar como modelo**.
+A maneira mais fácil de criar modelos para seu grupo é a partir de uma decisão real que funcionou bem. Comece com um modelo padrão como **Proposta**, ajuste os detalhes, as opções de resposta, a duração, o quórum ou os lembretes para uma votação real e realize-a com seu grupo.
 
-As datas de votação, os eleitores, os votos, os resultados e a conclusão da enquete não são salvos no modelo.
+Depois que a enquete for encerrada e você compartilhar uma conclusão, **Salvar como modelo** aparecerá diretamente na barra de ações da enquete (para enquetes que ainda não foram criadas a partir de um modelo personalizado). Você também pode selecionar **Salvar como modelo** no menu de ações (`...`) de qualquer enquete a qualquer momento.
+
+Salvar a partir de uma enquete copia suas configurações e opções reutilizáveis, calcula a duração padrão com base no tempo em que a enquete ficou aberta e move o título da enquete para **Espaço reservado do título**, para que você não leve acidentalmente um título pontual para votações futuras. As datas de votação, os eleitores, os votos, os resultados e a conclusão não são salvos. Dê ao modelo um nome reutilizável, generalize quaisquer detalhes específicos da decisão e selecione **Salvar modelo**.
 
 <!-- translation-section: start-a-new-template -->
 
-### Inicie um novo modelo
+### Explorar a Galeria de modelos de enquete ou começar do zero
 
-Abra a lista de modelos e selecione **Novo modelo**. Comece com um exemplo ou um modelo em branco e escolha o grupo que vai usá-lo.
+Selecione **Explorar mais modelos** abaixo dos modelos do seu grupo para abrir a **Galeria de modelos de enquete**. Na galeria, você pode:
+
+- clicar em qualquer modelo selecionado de **Proposta** (**Proposta**, **Verificação de opinião**, **Consentimento**, **Consenso** ou **Maioria**) ou método de **Enquete** (**Múltipla escolha**, **Enquete de horário**, **Enquete de classificação**, **Enquete de avaliação**, **Enquete de distribuição**, **Eleição** ou **Confirmação de presença**) para iniciar uma votação pontual imediatamente;
+- selecionar **Adicionar ao grupo** ao lado de qualquer modelo da galeria para revisar, personalizar e salvar uma cópia na lista de modelos do seu grupo;
+- selecionar **Novo modelo** no topo da galeria para criar um modelo personalizado do zero; ou
+- selecionar **Importar JSON** na parte inferior da galeria para importar um modelo exportado de outro grupo.
 
 ![A lista de modelos de enquete com o botão Novo modelo em destaque](proposal_template_setting.png)
 
@@ -73,13 +78,13 @@ Abra a lista de modelos e selecione **Novo modelo**. Comece com um exemplo ou um
 
 ### Editar um modelo padrão
 
-Para adaptar um modelo padrão como **Consentimento**, abra o menu de ações dele e selecione **Editar modelo**. Essa opção está disponível para admins do grupo. Ao salvar, você cria um modelo personalizado para seu grupo e oculta a versão padrão da lista de modelos dele.
+Para adaptar um dos modelos padrão do seu grupo (como adicionar uma regra de quórum ou alterar a duração padrão em **Proposta**), abra o menu de ações (`...`) dele e selecione **Editar modelo**. Ao salvar, você cria um modelo personalizado para seu grupo e substitui a versão padrão na lista do grupo.
 
 <!-- translation-section: configure-the-template -->
 
 ## Configurações do modelo
 
-Dê ao modelo um nome e um subtítulo que descrevam quando usá-lo. Ajuste os outros campos para que o modelo esteja pronto para reutilização e selecione **Salvar modelo**. O modelo aparecerá quando as pessoas iniciarem uma nova proposta ou enquete.
+Dê ao modelo um nome e um subtítulo que deixem óbvio quando escolhê-lo. Ajuste quaisquer outros campos para que o modelo reflita como seu grupo toma esse tipo de decisão e selecione **Salvar modelo**.
 
 ![O formulário do modelo de enquete da moção de financiamento da Regata mostrando título, subtítulo, texto de ajuda e método de votação](poll_template_new.png)
 
@@ -89,73 +94,78 @@ Para enquetes independentes, **Só admins podem adicionar anexos** restringe a a
 
 ### Título, subtítulo e ajuda do modelo
 
-Use o título e o subtítulo para explicar quando escolher o modelo. Inclua orientações sobre o processo, regras de decisão e links para recursos em **Ajuda de modelo**.
+Use o nome e o subtítulo do modelo para explicar quando alguém deve escolher este modelo em **Iniciar uma votação**. Inclua orientações sobre o processo, regras de decisão e links para políticas do grupo em **Ajuda de modelo** — esse texto aparece no topo do formulário da enquete quando alguém usa o modelo.
 
 <!-- translation-section: voting-method -->
 
 ### Método de votação
 
-Escolha o que os participantes precisam expressar e como o resultado deve ser calculado:
+Escolha como os participantes respondem e como o Loomio calcula o resultado:
 
-- **Proposta**: responder a uma afirmação usando posicionamentos definidos;
-- **Múltipla escolha**: selecionar uma ou mais opções;
-- **Enquete de horário**: indicar disponibilidade;
-- **Confirmação de presença**: agendar um evento e confirmar quem vai participar;
-- **Enquete de distribuição**: distribuir uma quantidade limitada de pontos;
-- **Enquete de avaliação**: avaliar cada opção em uma escala;
-- **Enquete de classificação**: ordenar as opções por preferência; e
-- **Eleição**: classificar candidatos em uma eleição por Voto Único Transferível (STV).
+- [Proposta](/en/user_manual/polls/proposals): responder a uma afirmação ou curso de ação usando posicionamentos definidos;
+- [Múltipla escolha](/en/user_manual/polls/choose): escolher uma ou mais opções de uma lista;
+- [Enquete de horário](/en/user_manual/polls/meeting_polls): indicar disponibilidade entre horários;
+- [Enquete de classificação](/en/user_manual/polls/rank): ordenar opções por preferência;
+- [Enquete de avaliação](/en/user_manual/polls/score): avaliar cada opção em uma escala numérica;
+- [Enquete de distribuição](/en/user_manual/polls/allocate): distribuir uma quantidade limitada de pontos;
+- [Eleição](/en/user_manual/polls/stv): classificar candidatos em uma eleição por Voto Único Transferível (STV); e
+- [Confirmação de presença](/en/user_manual/polls/events): agendar um evento e confirmar quem vai participar.
 
-Alterar o método de votação muda os campos e o cálculo do resultado disponíveis no modelo.
+Alterar o método de votação atualiza os campos e as regras de resultado disponíveis no modelo.
 
 <!-- translation-section: example-title-details-and-tags -->
 
-### Título, detalhes e tags de exemplo
+### Título padrão, espaço reservado do título, detalhes e tags
 
-Use orientações para o título e os detalhes de exemplo quando cada votação precisar de conteúdo diferente. Adicione tags de categoria padrão apenas quando elas se aplicarem a todos os usos do modelo.
+Deixe **Título padrão** em branco e use **Espaço reservado do título** para um exemplo quando cada votação precisar de um título diferente. Use **Detalhes** para orientações ou títulos recorrentes (como contexto, decisão e impacto) que ajudam os autores a escrever propostas claras. Adicione tags de categoria padrão apenas quando elas se aplicarem sempre que o modelo for usado.
 
 <!-- translation-section: response-options -->
 
 ### Opções de resposta
 
-Métodos como Proposta e Múltipla escolha permitem configurar opções de resposta. Selecione o ícone de lápis ao lado de uma opção para editar:
+Métodos como Proposta e Múltipla escolha permitem definir opções de resposta predefinidas. Selecione o ícone de lápis ao lado de uma opção para editar:
 
 - **Nome da opção**: o rótulo curto da resposta;
 - **Ícone**: seu marcador visual;
-- **Significado**: o que a seleção da opção comunica; e
-- **Motivo do prompt**: a pergunta exibida quando alguém explica seu voto.
+- **Significado**: o que a seleção da opção comunica;
+- **Motivo do prompt**: a pergunta exibida quando alguém explica seu voto; e
+- **Regras de resultado**: [requisitos de proporção de votos](/en/user_manual/polls/vote_share_requirements) opcionais ou **Excluir dos votos registrados** (usado em **Abstenção** para que as abstenções contem para o quórum sem diluir a proporção de votos).
 
-Defina as opções para que os participantes possam distinguir umas das outras sem precisar adivinhar. Os significados devem corresponder às regras de decisão que seu grupo usa.
+Defina as opções para que os participantes possam distingui-las sem precisar adivinhar e alinhe a redação às regras de decisão que seu grupo realmente usa.
 
 <!-- translation-section: duration-and-settings -->
 
 ### Duração e configurações
 
-Defina uma duração padrão adequada para a maioria dos usos do modelo. O autor pode alterar o horário de encerramento de uma votação específica.
+Defina uma duração padrão adequada para a maioria dos usos do modelo. Os autores ainda podem ajustar o horário de encerramento de uma votação específica.
 
-Use **Quem pode votar?** para escolher qual público fica pré-selecionado na etapa 2 (**Eleitores**) sempre que alguém iniciar uma votação a partir deste modelo: **Todos no grupo**, **Delegados** ou **Somente pessoas selecionadas**. Consulte [Gerenciar eleitores](../manage_voters/).
+Use **Quem pode votar?** para escolher qual público fica pré-selecionado na etapa 2 (**Eleitores**) sempre que alguém iniciar uma votação a partir deste modelo: **Todos no grupo**, **Delegados** ou **Somente pessoas selecionadas**. Consulte [Gerenciar eleitores](/en/user_manual/polls/manage_voters).
 
-Outras configurações padrão controlam a visibilidade dos resultados, a votação anônima, a [votação ponderada](../weighted_voting/), a exigência de motivos para os votos, os lembretes, o [quórum](../quorum/), os [requisitos de proporção de votos](../vote_share_requirements/) e o comportamento específico de cada método. Consulte [Configurações de propostas e enquetes](../settings/) para mais detalhes.
+Outras configurações padrão controlam a visibilidade dos resultados, a [votação anônima](/en/user_manual/polls/anonymous_voting), a [votação ponderada](/en/user_manual/polls/weighted_voting), a exigência de motivos para os votos, os lembretes, o [quórum](/en/user_manual/polls/quorum), os [requisitos de proporção de votos](/en/user_manual/polls/vote_share_requirements) e o comportamento específico de cada método. Consulte [Configurações de propostas e enquetes](/en/user_manual/polls/settings) para mais detalhes.
 
 <!-- translation-section: manage-the-template-list -->
 
-## Gerencie os modelos
+## Gerenciar modelos
 
-Use o menu de ações ao lado de um modelo para:
+Em **Iniciar uma votação** ou **Nova enquete**, abra o menu de ações (`...`) ao lado de um modelo para:
 
-- **Editar** seu conteúdo reutilizável e suas configurações padrão;
-- **Mover** o modelo para outra posição na lista;
-- **Esconder** o modelo das pessoas que iniciam votações; ou
-- **Deletar** um modelo personalizado que não é mais necessário.
+- **Editar modelo** para atualizar seu conteúdo reutilizável e suas configurações padrão;
+- **Faça uma cópia** para criar uma variante de um modelo personalizado para um processo semelhante;
+- **Exportar JSON** para fazer backup ou compartilhar o modelo com outro grupo;
+- **Reorganizar** para arrastar os modelos na ordem que seu grupo mais usa; ou
+- **Remover** para retirar o modelo da lista de modelos do seu grupo.
 
 ![A lista de modelos do grupo com o menu de ações da moção de financiamento da Regata aberto](template_manage.png)
 
-Selecione **Mostrar modelos ocultos** para revisar ou restaurar modelos ocultos. Você pode ocultar ou adaptar modelos padrão para seu grupo, mas não pode deletá-los.
+Remover um modelo mantém a lista de **Iniciar uma votação** do seu grupo focada sem perder seu trabalho:
 
-Alterar um modelo não modifica as propostas ou enquetes que já foram iniciadas a partir dele.
+- Modelos integrados removidos continuam disponíveis na **Galeria de modelos de enquete**, em **Propostas** ou **Enquetes**, caso você queira adicioná-los depois.
+- Modelos personalizados removidos permanecem em **Modelos personalizados** na **Galeria de modelos de enquete**, onde você pode selecionar **Adicionar ao grupo** para restaurá-los ou selecionar o ícone de excluir para excluí-los permanentemente.
+
+Editar, remover ou excluir um modelo nunca altera propostas ou enquetes que já foram iniciadas a partir dele.
 
 <!-- translation-section: who-can-manage-templates -->
 
 ### Quem pode gerenciar modelos
 
-Os admins do grupo podem criar e gerenciar todos os modelos de enquetes do seu grupo. Eles podem ativar **Os membros podem criar modelos.** em **Configurações do grupo** → **Permissões**. Quando essa opção está ativada, os membros podem criar modelos e gerenciar os modelos que criaram.
+Admins do grupo e moderadores podem criar e gerenciar modelos de enquetes no seu grupo, enquanto admins do grupo gerenciam a visibilidade e a ordem dos modelos padrão. Admins do grupo também podem ativar **Os membros podem criar modelos.** em **Configurações do grupo** → **Permissões** para que os membros possam criar modelos e gerenciar os que criaram.

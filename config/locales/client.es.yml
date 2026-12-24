@@ -2323,6 +2323,7 @@ es:
     in_your_group: En tu grupo
     default_templates_info: Estas son las plantillas de encuesta de tu grupo. Haz clic en una para iniciar una votación, o edita una plantilla para adaptarla al proceso de tu grupo.
     default_templates_gallery_info: 'Hay más formas de votar en Loomio: explora la Galería de plantillas de encuesta para probarlas o añadirlas.'
+    save_poll_as_template_hint: Se copiaron los ajustes y opciones de tu encuesta. Dale un nombre reutilizable a la plantilla y reemplaza los detalles específicos de esa decisión.
   poll_common_attachment_form:
     label: Adjuntos
   poll_common_add_option:

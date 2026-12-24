@@ -1,55 +1,58 @@
 ---
 sections:
-  introduction: 297e20744e537220
-  choose-a-proposal-template: 0d1f310b460d4997
-  other-proposal-templates: 21ac5a295b8832ab
-  proposal-records: ef0d886d3db7a5d1
+  introduction: bd9d82822aa9cdd4
+  choose-a-proposal-template: b6c73a7072ff059a
+  other-proposal-templates: 31eb743559d81531
+  proposal-records: 1659491a27848394
 generated:
-  introduction: 58641d9799083233
-  choose-a-proposal-template: ef7676a5416028ea
-  other-proposal-templates: 95fd69aa042f5df7
-  proposal-records: 221e1f1e75c7d262
+  introduction: c168c59210eb480e
+  choose-a-proposal-template: 12d4f43d94e7a935
+  other-proposal-templates: bd7132b1c8e28e71
+  proposal-records: 0d29c8efbadf8ef8
 title: 제안
 title_source: 834cfc1ee23734e1
 title_generated: 46ec31ac83038c42
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-24'
 ---
 
 <!-- translation-section: introduction -->
 
 # 제안
 
-제안은 사람들이 어떤 진술이나 행동 방안에 응답하도록 요청합니다. 참여자는 정해진 응답 중 하나를 선택하고 투표한 이유를 설명할 수 있습니다. 피드백을 모으거나, 조언을 구하거나, 이의를 파악하거나, 동의 여부를 확인할 때 제안을 사용하세요.
+제안은 어떤 행동 방안에 대한 지지를 확인하거나, 그룹이 이를 지지하기 전에 개선해야 할 점을 드러내기 위해 사용합니다. 참여자는 정해진 입장을 선택하고 그 이유를 설명할 수 있습니다.
 
-이 섹션은 Loomio의 기본 제안 템플릿을 선택하고 사용하는 데 도움이 됩니다. 토론, 제안, 수정안, 결론으로 이어지는 전체 절차는 [의사결정 가이드](/guides/making-decisions/)를 참고하세요. 그룹에서 사용할 수 있는 템플릿을 변경하려면 [투표 템플릿](../poll_templates/)을 참고하세요.
+마지막에 표만 집계하는 대신, 투표가 진행되는 동안 제기된 우려를 바탕으로 제안을 다듬어 더 나은 결정에 도달할 수 있습니다. 새 그룹은 **제안** 템플릿(동의, 기권, 반대)으로 시작하며, **투표 템플릿 갤러리**에서 다른 거버넌스 템플릿을 추가할 수 있습니다. 토론, 제안, 수정안, 결론으로 이어지는 전체 절차는 [의사결정하기](/en/guides/making_decisions)를 참고하세요. 그룹에 맞게 템플릿을 맞춤 설정하거나 추가하려면 [투표 템플릿](/en/user_manual/polls/poll_templates)을 참고하세요.
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## 제안 템플릿 선택
+## 제안 템플릿
 
-| 템플릿 | 질문 | 사용 시점 |
+Loomio의 **투표 템플릿 갤러리**에는 일반적인 의사결정 방식을 위한 엄선된 제안 템플릿이 포함되어 있습니다.
+
+| 템플릿 | 응답 선택지 | 사용 시점 |
 |---|---|---|
-| [의견 확인](sense_check/) | 올바른 방향으로 가고 있나요? | 아이디어를 아직 구체화하는 중일 때 |
-| [조언](advice/) | 결정을 내리는 사람이 어떤 조언을 고려해야 하나요? | 개인이나 팀에 결정 권한이 있을 때 |
-| [이의 없음](consent/) | 안전하게 시도할 수 있나요, 아니면 타당한 이의가 있나요? | 그룹이 이의 없는 의사결정을 사용할 때 |
-| [합의](consensus/) | 이 제안에 대한 입장은 무엇인가요? | 그룹이 공동의 합의를 구할 때 |
+| **제안** *(기본값)* | 동의, 기권, 반대 | 행동 방안에 대한 지지를 확인하거나 우려 사항을 드러내고 싶을 때 |
+| [의견 확인](/en/user_manual/polls/proposals/sense_check) | 좋음, 개선 필요, 재검토 필요 | 아이디어가 아직 구체화되는 중이고 초기 피드백이 필요할 때 |
+| [이의 없음](/en/user_manual/polls/proposals/consent) | 이의 없음, 이의 | 누군가 의미 있는 이의를 제기하지 않는 한 그룹이 진행할 때 |
+| [합의](/en/user_manual/polls/proposals/consensus) | 동의, 기권, 반대, 거부 | 그룹이 모든 관련자와 함께 공동의 합의를 구할 때 |
+| **다수결** | 찬성, 기권, 반대 | 50% 정족수와 과반수 기준이 있는 공식 투표가 필요할 때 |
 
 ![의견 확인, 조언, 이의 없음, 합의가 표시된 제안 템플릿 선택 화면](proposal_templates_list.png)
 
-답을 얻으려는 질문에 맞는 응답 선택지가 있는 템플릿을 선택하세요. 각 템플릿 페이지에서는 사용 사례, 설정, 투표 양식, 결과를 설명합니다.
+답을 얻으려는 질문에 맞는 응답 선택지가 있는 템플릿을 선택하세요. **제안**과 **다수결**에서는 **기권**이 유효 표의 비율을 희석하지 않으면서 정족수에 포함됩니다.
 
 <!-- translation-section: other-proposal-templates -->
 
-## 기타 제안 템플릿
+## 그룹에 맞게 제안 조정하기
 
-Loomio는 제안, 동의 수준, 다수결 등의 템플릿도 제공합니다. 일부는 처음에는 숨겨져 있습니다. 그룹 관리자는 [투표 템플릿](../poll_templates/)에서 이러한 템플릿을 사용할 수 있도록 설정하거나 그룹의 용어와 규칙에 맞는 템플릿을 만들 수 있습니다.
+**투표 시작**에서 **템플릿 더 보기**를 선택해 **투표 템플릿 갤러리**의 템플릿을 사용해 보거나, **그룹에 추가**를 선택해 그룹에 맞게 사본을 맞춤 설정할 수 있습니다. 실제 제안을 진행하면서 필요에 따라 선택지나 설정을 조정한 뒤, **템플릿으로 저장**을 선택해 잘 작동한 구성을 저장할 수도 있습니다. 더 많은 선택지는 [투표 템플릿](/en/user_manual/polls/poll_templates) 또는 [조언](/en/user_manual/polls/proposals/advice)을 참고하세요.
 
 <!-- translation-section: proposal-records -->
 
 ## 제안 기록
 
-제안이 진행 중인 동안 표와 이유가 갱신되며, 참여자는 응답을 변경할 수 있습니다. 제안이 마감되면 결정이나 다음 단계를 명시하는 [결론](../outcomes/)을 게시하세요. 토론, 제안, 표, 이유, 결론은 그룹이 어떻게 결정에 도달했는지 보여 주는 기록이 됩니다.
+제안이 진행 중인 동안 표와 이유가 갱신되며, 참여자는 응답을 변경할 수 있습니다(익명 투표가 아닌 경우). 제안이 마감되면 결정이나 다음 단계를 명시하는 결론을 게시하세요. 토론, 제안, 표, 이유, 결론은 그룹이 어떻게 결정에 도달했는지 보여 주는 기록이 됩니다.

@@ -2301,6 +2301,7 @@ da:
     in_your_group: I din gruppe
     default_templates_info: Dette er din gruppes afstemningsskabeloner. Klik på en for at starte en afstemning, eller rediger en skabelon, så den passer til din gruppes proces.
     default_templates_gallery_info: Der er flere måder at stemme på i Loomio — se galleriet med afstemningsskabeloner for at prøve eller tilføje dem.
+    save_poll_as_template_hint: Indstillinger og muligheder er kopieret fra din afstemning. Giv skabelonen et genanvendeligt navn, og udskift detaljer, der kun gælder den beslutning.
   poll_common_attachment_form:
     label: Vedhæftede filer
   poll_common_add_option:

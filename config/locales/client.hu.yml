@@ -2300,6 +2300,7 @@ hu:
     in_your_group: A csoportodban
     default_templates_info: Ezek a csoportod szavazási sablonjai. Kattints egyre szavazás indításához, vagy szerkessz egy sablont a csoportod folyamatához igazítva.
     default_templates_gallery_info: A Loomión többféleképpen is szavazhatsz — böngészd a Szavazási sablongalériát, hogy kipróbáld vagy hozzáadd őket.
+    save_poll_as_template_hint: A beállításokat és lehetőségeket átmásoltuk a szavazásodból. Adj a sablonnak újrafelhasználható nevet, és cseréld le az adott döntésre jellemző részleteket.
   poll_common_attachment_form:
     label: Mellékletek
   poll_common_add_option:

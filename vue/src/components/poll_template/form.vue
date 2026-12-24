@@ -22,6 +22,10 @@ export default {
     sourceProcessName: {
       type: String,
       default: null
+    },
+    fromPoll: {
+      type: Boolean,
+      default: false
     }
   },
 
@@ -273,7 +277,7 @@ export default {
 
     v-card-text
       v-alert.poll-template-form__help.mb-6(v-if="pollTemplate.isNew()" type="info" variant="tonal")
-        span {{ t('poll_common.reuse_voting_options_and_settings') }}
+        span {{ t(fromPoll ? 'poll_common.save_poll_as_template_hint' : 'poll_common.reuse_voting_options_and_settings') }}
         help-link.ml-1(path="user_manual/polls/poll_templates")
       v-form#poll-template-form(ref="form" @submit.prevent="submit")
         v-select.poll-template-form__voting-method(

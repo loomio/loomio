@@ -2333,6 +2333,7 @@ pt_BR:
     in_your_group: No seu grupo
     default_templates_info: Estes são os modelos de enquete do seu grupo. Clique em um para iniciar uma votação ou edite um modelo para adaptá-lo ao processo do seu grupo.
     default_templates_gallery_info: Há mais formas de votar no Loomio — explore a Galeria de modelos de enquete para testá-las ou adicioná-las.
+    save_poll_as_template_hint: Configurações e opções foram copiadas da sua enquete. Dê um nome reutilizável ao modelo e substitua os detalhes específicos dessa decisão.
   poll_common_attachment_form:
     label: Anexos
   poll_common_add_option:

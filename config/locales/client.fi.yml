@@ -2289,6 +2289,7 @@ fi:
     in_your_group: Ryhmässäsi
     default_templates_info: Nämä ovat ryhmäsi kyselymallit. Aloita äänestys napsauttamalla yhtä tai muokkaa mallia ryhmäsi prosessiin sopivaksi.
     default_templates_gallery_info: Loomiossa on muitakin tapoja äänestää — selaa Kyselymalligalleriaa kokeillaksesi tai lisätäksesi niitä.
+    save_poll_as_template_hint: Määritykset ja vaihtoehdot on kopioitu kyselystäsi. Anna mallille uudelleenkäytettävä nimi ja korvaa kyseiseen päätökseen liittyvät yksityiskohdat.
   poll_common_attachment_form:
     label: Liitteet
   poll_common_add_option:

@@ -2623,6 +2623,7 @@ en:
     poll_template_gallery: Poll template gallery
     poll_template_gallery_hint: Choose a template to start a poll, or add a copy to your group to customize it
     poll_template_gallery_use_hint: Choose a template to start a poll
+    save_poll_as_template_hint: Settings and options have been copied from your poll. Give the template a reusable name and replace any details specific to that decision.
     custom_templates: Custom templates
     custom_templates_hint: Templates created by your group. Removed templates stay here so you can add them back or delete them.
     custom_templates_use_hint: Templates created by your group

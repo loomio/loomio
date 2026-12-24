@@ -2293,6 +2293,7 @@ hr:
     default_templates_gallery_info: Na Loomiju postoji više načina glasanja — pregledajte Galeriju predložaka anketa kako biste ih isprobali ili dodali.
     poll_template_gallery_hint: Izaberite predložak za pokretanje ankete ili dodajte kopiju u svoju grupu da biste ga prilagodili
     poll_template_gallery_use_hint: Izaberite predložak za pokretanje ankete
+    save_poll_as_template_hint: Postavke i opcije kopirane su iz vaše ankete. Dajte predlošku naziv za ponovnu upotrebu i zamijenite detalje specifične za tu odluku.
   poll_common_attachment_form:
     label: Prilozi
   poll_common_add_option:

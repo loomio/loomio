@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: 640ab07f1e7726c6
-  find-the-right-help: bd9296ff081edb45
-  proposals: c1bb3deef645e2ba
-  polls: 915aa88e895d0ead
-  start-a-proposal-or-poll: 5890626db6dcbb68
+  introduction: 164db121636f8db1
+  find-the-right-help: 17f35d4c70d59bbd
+  proposals: f09914c54888eb34
+  polls: b3b8ea3247a88d2d
+  start-a-proposal-or-poll: 3538d7a13b3ee6eb
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
-  what-happens-next: 7fe113c92c0a58bd
+  what-happens-next: 7fa075e931949bfc
   1-create-it: 19db3c1d68033d95
-  2-voting-opens: 31e946df9b500622
+  2-voting-opens: 7cc75c609d3e5dfb
   3-people-vote: '069db19b5ab54df8'
   4-it-closes: c25309b65cbd7a63
-  5-share-an-outcome: c4395042da03a5b8
+  5-share-an-outcome: 789d41ef214005da
 generated:
-  introduction: 01c5c32e252fa44a
-  find-the-right-help: dd12a19436835965
-  proposals: 59a0fe5b25b3aca6
-  polls: 714ca076c7bcfd5e
-  start-a-proposal-or-poll: 3178b12c4f84aa9a
+  introduction: 9dda1aa917c77c5e
+  find-the-right-help: bc266620fe076c19
+  proposals: cbe89002cd6f78d6
+  polls: dd8ef3cdb0dee25e
+  start-a-proposal-or-poll: f1b80788c756e9df
   choose-whether-to-use-a-discussion: c4adaefb95005ede
   in-a-discussion: 385fd2862654f2ab
   without-a-discussion: 16026675b6e9280b
-  what-happens-next: 91698ec415b833ef
+  what-happens-next: 9cbaacc383d86d1d
   1-create-it: c81eea61b291386d
-  2-voting-opens: 727f40ab2e35d81e
+  2-voting-opens: ebcb38f4d68541de
   3-people-vote: f2396f2a9163f3c6
   4-it-closes: f955de7513f1b5f4
-  5-share-an-outcome: 317e601a9ba7010f
+  5-share-an-outcome: 85c18fa4c24f9a8f
 title: Propostes i enquestes
 title_source: d45b4ba3cb7a27cb
 title_generated: f5fa9cc97f101323
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-24'
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -43,55 +43,61 @@ source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 
 # Propostes i enquestes
 
-Les propostes i les enquestes recullen respostes estructurades d'un grup. Fes-les servir per posar a prova una idea, prendre una decisió, establir prioritats, programar una reunió o elegir representants.
+Totes les propostes i enquestes a Loomio segueixen el mateix flux de treball bàsic: planteges una pregunta amb una data límit, Loomio avisa els votants i envia recordatoris abans que es tanqui la votació, les persones voten i expliquen els seus motius, i quan es tanca la votació comparteixes una conclusió.
+
+El que canvia d'una decisió a una altra són dues coses:
+
+- Els **mètodes de votació** defineixen com responen les persones i com es calculen els resultats: tant si confirmen el suport a una línia d'acció, trien d'una llista, troben un horari de reunió, puntuen, ordenen preferències, reparteixen punts o fan unes eleccions.
+- Les **Plantilles d'enquesta** agrupen un mètode de votació amb paràmetres reutilitzables —com el text de mostra del títol, els detalls de la pregunta, les opcions de resposta, la durada, els recordatoris i el quòrum— perquè el teu grup pugui desar els seus propis processos de decisió i reutilitzar-los de manera coherent.
 
 <!-- translation-section: find-the-right-help -->
 
 ## Troba l'ajuda adequada
 
-Aquestes parts del manual responen a preguntes diferents:
-
 | Si vols… | Llegeix… |
 |---|---|
-| Triar què han d'expressar els participants | [Propostes](../proposals/) o [Enquestes](../proposal_types/) |
-| Fer servir una plantilla de proposta concreta | [Tempteig](../proposals/sense_check/), [Assessorament](../proposals/advice/), [Consentiment](../proposals/consent/) o [Consens](../proposals/consensus/) |
-| Configurar les plantilles disponibles per a un grup | [Plantilles d'enquesta](../poll_templates/) |
-| Facilitar una decisió des de la discussió fins a la conclusió | [Prendre decisions](/guides/making-decisions/) |
-
-Un **mètode de votació** defineix com responen les persones i com es calculen els resultats. Una **plantilla d'enquesta** és una configuració reutilitzable basada en un mètode de votació, amb instruccions, opcions i paràmetres predefinits. Un **procés de decisió** pot fer servir una discussió i diverses plantilles abans que el grup arribi a una conclusió.
+| Confirmar el suport a una línia d'acció | [Propostes](/en/user_manual/polls/proposals) |
+| Triar un altre mètode de votació | [Enquestes](/en/user_manual/polls/proposal_types) |
+| Fer servir una plantilla de governança concreta | [Tempteig](/en/user_manual/polls/proposals/sense_check), [Assessorament](/en/user_manual/polls/proposals/advice), [Consentiment](/en/user_manual/polls/proposals/consent) o [Consens](/en/user_manual/polls/proposals/consensus) |
+| Desar, editar o organitzar plantilles per al teu grup | [Plantilles d'enquesta](/en/user_manual/polls/poll_templates) |
+| Facilitar una decisió des de la discussió fins a la conclusió | [Prendre decisions](/en/guides/making_decisions) |
 
 <!-- translation-section: proposals -->
 
 ## Propostes
 
-Una proposta demana a les persones que responguin a una afirmació o a una línia d'acció. Loomio inclou plantilles per a finalitats habituals:
+Una [Proposta](/en/user_manual/polls/proposals) demana a les persones que responguin a una línia d'acció fent servir posicions definides i motius opcionals. Com que les persones poden plantejar preocupacions i actualitzar el seu vot mentre la votació està oberta, pots perfeccionar una proposta sobre la marxa en lloc de limitar-te a comptar vots al final.
 
-- [Tempteig](../proposals/sense_check/) recull les primeres reaccions;
-- [Assessorament](../proposals/advice/) recull aportacions per a qui ha de prendre una decisió;
-- [Consentiment](../proposals/consent/) comprova si hi ha objeccions fonamentades; i
-- [Consens](../proposals/consensus/) busca un acord col·lectiu.
+Els grups nous comencen amb **Proposta** (D'acord, Abstenció, En desacord). La **Galeria de plantilles d'enquesta** també inclou plantilles de proposta llestes per fer servir per a mètodes de governança habituals:
 
-Consulta [Propostes](../proposals/) per comparar-les.
+- [Tempteig](/en/user_manual/polls/proposals/sense_check) recull comentaris inicials abans de comprometre's amb una decisió;
+- [Consentiment](/en/user_manual/polls/proposals/consent) comprova si una proposta és segura de provar sense objeccions fonamentades;
+- [Consens](/en/user_manual/polls/proposals/consensus) busca un acord col·lectiu en tot el grup; i
+- **Majoria** fa servir Sí, Abstenció i No amb un quòrum del 50 % i un llindar de majoria integrats.
+
+Consulta [Propostes](/en/user_manual/polls/proposals) per comparar-les.
 
 <!-- translation-section: polls -->
 
 ## Enquestes
 
-Fes servir una enquesta quan els participants hagin de triar opcions, indicar la seva disponibilitat, confirmar assistència a un esdeveniment, repartir punts, puntuar opcions, ordenar preferències o emetre un vot en unes eleccions:
+Més enllà de les propostes, Loomio inclou mètodes de votació per triar opcions, programar horaris, establir prioritats i celebrar eleccions. Cada mètode de votació es presenta a la seva pròpia pàgina:
 
-- [Opció múltiple](../choose/) identifica les opcions més populars;
-- [Enquesta d'horari](../meeting_polls/) identifica quan estan disponibles les persones;
-- [Confirmació d'assistència a un esdeveniment](../events/) programa un esdeveniment i confirma qui hi assistirà;
-- [Vot per punts](../allocate/) distribueix una quantitat limitada de punts;
-- [Enquesta de puntuació](../score/) avalua cada opció en una escala;
-- [Vot preferencial](../rank/) estableix un ordre general de preferència; i
-- [Eleccions](../stv/) elegeix una o més persones guanyadores mitjançant el vot únic transferible (STV).
+- [Opció múltiple](/en/user_manual/polls/choose) permet a les persones triar una o més opcions d'una llista;
+- [Enquesta d'horari](/en/user_manual/polls/meeting_polls) troba quan estan disponibles les persones en diferents fusos horaris;
+- [Vot preferencial](/en/user_manual/polls/rank) ordena les opcions segons la preferència del grup;
+- [Enquesta de puntuació](/en/user_manual/polls/score) avalua cada opció en una escala numèrica;
+- [Vot per punts](/en/user_manual/polls/allocate) reparteix un pressupost limitat de punts per revelar prioritats;
+- [Eleccions](/en/user_manual/polls/stv) elegeix una o més persones guanyadores mitjançant el vot únic transferible (STV); i
+- [Confirmació d'assistència a un esdeveniment](/en/user_manual/polls/events) programa un esdeveniment i confirma qui hi assistirà.
 
-Consulta [Enquestes](../proposal_types/) per comparar-les.
+Consulta [Enquestes](/en/user_manual/polls/proposal_types) per comparar-les.
 
 <!-- translation-section: start-a-proposal-or-poll -->
 
 ## Inicia una proposta o una enquesta
+
+Els grups nous comencen amb tres plantilles predeterminades: **Proposta**, **Opció múltiple** i **Enquesta d'horari**. Selecciona **Explora més plantilles** per obrir la **Galeria de plantilles d'enquesta** i provar o afegir altres mètodes de votació i plantilles de governança.
 
 <!-- translation-section: choose-whether-to-use-a-discussion -->
 
@@ -123,7 +129,7 @@ Si crees una discussió i una enquesta alhora només per fer una votació, evita
 
 ## De l'inici a la conclusió
 
-Una proposta o una enquesta passa per aquestes etapes.
+Totes les propostes i enquestes passen per les mateixes cinc etapes.
 
 <!-- translation-section: 1-create-it -->
 
@@ -141,7 +147,7 @@ No es desa ni s'envia res fins que acabes el pas 3.
 
 ### 2. Abans que s'obri la votació (esborrany o programada)
 
-Si deses una enquesta com a esborrany o la programes per més endavant, les persones que poden llegir el fil la poden veure, però encara no poden votar. Abans que s'obri la votació, pots col·laborar en els detalls, canviar paràmetres com la votació anònima i afegir o eliminar votants o ajustar els pesos dels vots a [Gestiona els votants](../manage_voters/). Selecciona **Obre la votació** o **Obertura i tancament** quan ho tinguis tot a punt per començar.
+Si deses una enquesta com a esborrany o la programes per més endavant, les persones que poden llegir el fil la poden veure, però encara no poden votar. Abans que s'obri la votació, pots col·laborar en els detalls, canviar paràmetres com la votació anònima i afegir o eliminar votants o ajustar els pesos dels vots a [Gestiona els votants](/en/user_manual/polls/manage_voters). Selecciona **Obre la votació** o **Obertura i tancament** quan ho tinguis tot a punt per començar.
 
 <!-- translation-section: 3-people-vote -->
 
@@ -162,5 +168,7 @@ L'enquesta es tanca automàticament a l'hora de tancament, o un admin del fil po
 Quan es tanca l'enquesta, Loomio demana als admins del fil que comparteixin una conclusió. La conclusió explica què s'ha decidit i què es farà a continuació. Apareix damunt dels resultats perquè sigui el primer que llegeixi la gent. Quan la publiques, pots enviar una notificació als participants: reben un correu electrònic amb els resultats i la conclusió.
 
 També pots establir una **Data de revisió** perquè Loomio et recordi que revisis la decisió aquell dia.
+
+Si el format i els paràmetres de l'enquesta han funcionat bé per al teu grup, selecciona **Desa com a plantilla** per reutilitzar aquesta configuració en futures decisions. Consulta [Plantilles d'enquesta](/en/user_manual/polls/poll_templates).
 
 ![Una conclusió publicada per al protocol de seguretat i regates d'hivern amb una data de revisió](outcome_published.png)

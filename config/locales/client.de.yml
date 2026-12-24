@@ -2320,6 +2320,7 @@ de:
     in_your_group: In deiner Gruppe
     default_templates_info: Das sind die Abstimmungsvorlagen deiner Gruppe. Klicke auf eine, um eine Abstimmung zu starten, oder bearbeite eine Vorlage passend zum Prozess deiner Gruppe.
     default_templates_gallery_info: Es gibt noch weitere Möglichkeiten, auf Loomio abzustimmen — durchsuche die Abstimmungsvorlagen-Galerie, um sie auszuprobieren oder hinzuzufügen.
+    save_poll_as_template_hint: Einstellungen und Optionen wurden aus deiner Abstimmung kopiert. Gib der Vorlage einen wiederverwendbaren Namen und ersetze Details, die nur für diese Entscheidung gelten.
   poll_common_attachment_form:
     label: Arbeitsmaterialien
   poll_common_add_option:

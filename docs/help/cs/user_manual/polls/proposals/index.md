@@ -1,55 +1,58 @@
 ---
 sections:
-  introduction: 297e20744e537220
-  choose-a-proposal-template: 0d1f310b460d4997
-  other-proposal-templates: 21ac5a295b8832ab
-  proposal-records: ef0d886d3db7a5d1
+  introduction: bd9d82822aa9cdd4
+  choose-a-proposal-template: b6c73a7072ff059a
+  other-proposal-templates: 31eb743559d81531
+  proposal-records: 1659491a27848394
 generated:
-  introduction: adb6e1ee6b7eba00
-  choose-a-proposal-template: c79311184b1d917f
-  other-proposal-templates: 115333e4515070e9
-  proposal-records: d6359e8901817689
+  introduction: d8092666b1c0cd56
+  choose-a-proposal-template: 1ee30ef62a301220
+  other-proposal-templates: 887bfe99739e1236
+  proposal-records: 3e7f3ada6a828559
 title: Návrhy
 title_source: 834cfc1ee23734e1
 title_generated: 251ba612bf52a94d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-24'
 ---
 
 <!-- translation-section: introduction -->
 
 # Návrhy
 
-Návrh žádá účastníky, aby se vyjádřili k určitému tvrzení nebo navrhovanému postupu. Účastníci si vyberou jednu z předem daných odpovědí a mohou svůj hlas vysvětlit. Pomocí návrhu shromáždi zpětnou vazbu, získej rady, zjisti námitky nebo ověř míru shody.
+Návrh slouží k potvrzení podpory pro určitý postup nebo k odhalení toho, co je potřeba zlepšit, než ho skupina může podpořit. Účastníci si vyberou předem daný postoj a mohou vysvětlit své důvody.
 
-Tato část ti pomůže vybrat a používat výchozí šablony návrhů v Loomiu. Celým postupem od diskuse přes návrhy a pozměňovací návrhy až po závěr tě provedou [průvodci rozhodováním](/guides/making-decisions/). Dostupné šablony pro svou skupinu můžeš změnit podle pokynů v části [Šablony anket](../poll_templates/).
+Místo pouhého sčítání hlasů na konci ti obavy vznesené během otevřeného hlasování umožní návrh průběžně upravovat a dospět k lepšímu rozhodnutí. Nové skupiny začínají se šablonou **Návrh** (Souhlasím, Zdržuji se, Nesouhlasím) a mohou přidat další šablony pro rozhodování z **Galerie šablon anket**. Kompletní postup od diskuse přes návrhy a pozměňovací návrhy až po závěr najdeš v části [Rozhodování](/en/guides/making_decisions). Jak upravit nebo přidat šablony pro svou skupinu, najdeš v části [Šablony anket](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## Vyber šablonu návrhu
+## Šablony návrhů
 
-| Šablona | Na co se ptá | Kdy ji použít… |
+**Galerie šablon anket** v Loomiu obsahuje vybrané šablony návrhů pro běžné metody rozhodování:
+
+| Šablona | Možnosti odpovědí | Kdy ji použít… |
 |---|---|---|
-| [Průzkum postojů](sense_check/) | Ubírá se to správným směrem? | Nápad se stále rozvíjí |
-| [Rada](advice/) | Jaké rady má zvážit osoba odpovědná za rozhodnutí? | Za rozhodnutí odpovídá konkrétní osoba nebo tým |
-| [Souhlas](consent/) | Je bezpečné to vyzkoušet, nebo existuje opodstatněná námitka? | Skupina se rozhoduje na základě souhlasu |
-| [Konsenzus](consensus/) | Jaký je tvůj postoj k tomuto návrhu? | Skupina hledá společnou shodu |
+| **Návrh** *(výchozí)* | Souhlasím, Zdržuji se, Nesouhlasím | Chceš potvrdit podporu pro určitý postup nebo odhalit obavy |
+| [Průzkum postojů](/en/user_manual/polls/proposals/sense_check) | Vypadá to dobře, Mohlo by to být lepší, Chce to přehodnotit | Nápad se teprve formuje a chceš získat včasnou zpětnou vazbu |
+| [Souhlas](/en/user_manual/polls/proposals/consent) | Souhlas, Námitka | Skupina pokračuje, pokud nikdo nevznese opodstatněnou námitku |
+| [Konsenzus](/en/user_manual/polls/proposals/consensus) | Souhlasím, Zdržuji se, Nesouhlasím, Blokuji | Skupina hledá společnou shodu se všemi zúčastněnými |
+| **Většina** | Ano, Zdržuji se, Ne | Potřebuješ formální hlasování s 50% kvórem a většinovým prahem |
 
 ![Výběr šablon návrhů zobrazující Průzkum postojů, Rada, Souhlas a Konsenzus](proposal_templates_list.png)
 
-Vyber šablonu, jejíž možnosti odpovědí odpovídají otázce, na kterou potřebuješ odpověď. Stránka každé šablony vysvětluje, kdy ji použít, jak ji nastavit, jak vypadá hlasovací formulář a jak se zobrazují výsledky.
+Vyber šablonu, jejíž možnosti odpovědí odpovídají otázce, na kterou potřebuješ odpověď. U šablon **Návrh** a **Většina** se možnost **Zdržuji se** započítává do kvóra, aniž by snižovala podíl aktivních hlasů.
 
 <!-- translation-section: other-proposal-templates -->
 
-## Další šablony návrhů
+## Přizpůsobení návrhů pro tvou skupinu
 
-Loomio nabízí také šablony Návrh, Stupně souhlasu a Většina. Některé jsou zpočátku skryté. Správci skupiny je mohou zpřístupnit nebo vytvořit šablonu s vlastní terminologií a pravidly skupiny v části [Šablony anket](../poll_templates/).
+V nabídce **Zahájit hlasování** vyber **Procházet další šablony** a vyzkoušej libovolnou šablonu z **Galerie šablon anket**, nebo vyber **Přidat do skupiny** a uprav si její kopii pro svou skupinu. Můžeš také spustit skutečný návrh, upravit jeho možnosti nebo nastavení podle potřeby a výběrem **Uložit jako šablonu** zachovat to, co se osvědčilo. Další možnosti najdeš v části [Šablony anket](/en/user_manual/polls/poll_templates) nebo [Rada](/en/user_manual/polls/proposals/advice).
 
 <!-- translation-section: proposal-records -->
 
 ## Záznamy o návrzích
 
-Dokud je návrh otevřený, hlasy a důvody se průběžně aktualizují a účastníci mohou svou odpověď změnit. Po jeho uzavření zveřejni [závěr](../outcomes/), který uvede rozhodnutí nebo další krok. Diskuse, návrh, hlasy, důvody a závěr tvoří záznam o tom, jak skupina dospěla k rozhodnutí.
+Dokud je návrh otevřený, hlasy a důvody se průběžně aktualizují a účastníci mohou svou odpověď změnit (pokud anketa není anonymní). Po jeho uzavření zveřejni závěr, který uvede rozhodnutí nebo další krok. Diskuse, návrh, hlasy, důvody a závěr tvoří záznam o tom, jak skupina dospěla k rozhodnutí.

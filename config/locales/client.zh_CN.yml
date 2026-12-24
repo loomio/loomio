@@ -2405,6 +2405,7 @@ zh_CN:
     in_your_group: 已在群组中
     default_templates_info: 以下是您群组的投票模板。点击任意模板即可发起投票，也可以编辑模板以贴合群组流程。
     default_templates_gallery_info: Loomio 还有更多投票方式——浏览投票模板库即可试用或添加。
+    save_poll_as_template_hint: 已从您的投票复制设置和选项。为模板起一个可复用的名称，并替换该决定特有的细节。
   poll_common_attachment_form:
     label: 附件
   poll_common_add_option:

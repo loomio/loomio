@@ -2331,6 +2331,7 @@ fr:
     in_your_group: Dans votre groupe
     default_templates_info: Voici les modèles de sondage de votre groupe. Cliquez sur un modèle pour lancer un vote, ou modifiez-le pour l'adapter au processus de votre groupe.
     default_templates_gallery_info: Il existe d'autres façons de voter sur Loomio — parcourez la Galerie de modèles de sondage pour les essayer ou les ajouter.
+    save_poll_as_template_hint: Les paramètres et les options ont été copiés depuis votre sondage. Donnez un nom réutilisable au modèle et remplacez les détails propres à cette décision.
   poll_common_attachment_form:
     label: Pièces jointes
   poll_common_add_option:

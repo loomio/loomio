@@ -1,39 +1,39 @@
 ---
 sections:
-  introduction: c2a55b2c0f589e31
+  introduction: 6369d1f51634d37d
   create-a-poll-template: 0fafc6275b6c9153
-  save-a-poll-as-a-template: f7ef585046189deb
-  start-a-new-template: 2befd7a648b200f3
-  edit-a-default-template: 1b5ee9581264bcc9
-  configure-the-template: 3c475f5b34fb061d
-  template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: ebecce52dbc94749
-  example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: 23c2535aeeb6fe69
-  duration-and-settings: 97c3efd93eddffa0
-  manage-the-template-list: 6cf67eb9842fc1b3
-  who-can-manage-templates: 2f0ab3bdaf9d093a
+  save-a-poll-as-a-template: 8c3c4cd3127a2d75
+  start-a-new-template: 59c0a1a61246a7a4
+  edit-a-default-template: '055408064ba78e41'
+  configure-the-template: de741e3a8b07e659
+  template-title-subtitle-and-help: 21d104c88e7e0730
+  voting-method: e595e2b3c2f6d56c
+  example-title-details-and-tags: 593ed99e29c34990
+  response-options: 6385d94edae805b2
+  duration-and-settings: ef808a63ad199637
+  manage-the-template-list: c24f258c750fcfed
+  who-can-manage-templates: 60213f424fe1304b
 generated:
-  introduction: 9323db9b3880919c
+  introduction: a169ca8bfc878e87
   create-a-poll-template: 324c50b406ece29b
-  save-a-poll-as-a-template: fcf1d1eedfd1b945
-  start-a-new-template: 000cdae6ed18d43d
-  edit-a-default-template: bc11831cbd45f18f
-  configure-the-template: 4b8800afc215fdee
-  template-title-subtitle-and-help: be75a1a0fbeec46a
-  voting-method: 60e3db2c9bbaca06
-  example-title-details-and-tags: 1141b94f40ac8413
-  response-options: a92be35fed8bc8ec
-  duration-and-settings: fcf00ab7f9abde88
-  manage-the-template-list: '0673809856fcddb2'
-  who-can-manage-templates: 609e93f22ec97b06
+  save-a-poll-as-a-template: 46e7178f76bdd102
+  start-a-new-template: acaec69a04c240c8
+  edit-a-default-template: 543098f21047e2db
+  configure-the-template: ba3f2a8fadd4fcb0
+  template-title-subtitle-and-help: 7f73fb5b652a9ad0
+  voting-method: 881c76c545cbefab
+  example-title-details-and-tags: 818deb3a2a4972ad
+  response-options: e0a2059f88d8f2d2
+  duration-and-settings: ce6bcd23031af853
+  manage-the-template-list: bbbceab76eba176f
+  who-can-manage-templates: 567b1dc90cea91d5
 title: Aptauju veidnes
 title_source: 114cca246e357304
 title_generated: 1d19fd2fc589bb4e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-24'
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -41,13 +41,11 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 # Aptauju veidnes
 
-Aptauju veidnes ir atkārtoti izmantojami sākumpunkti, kas parādās, kad kāds izvēlas **Sākt balsošanu** vai **Jauna aptauja**. Veidne apvieno balsošanas metodi ar iepriekš iestatītām norādēm, atbilžu variantiem un iestatījumiem.
+Katrai Loomio aptaujai ir vienāda darba gaita — balsotāju uzaicināšana, atgādinājumu sūtīšana, balsu un pamatojumu apkopošana, aptaujas slēgšana un secinājuma kopīgošana. **Aptaujas veidne** apvieno visus atkārtota lēmuma iestatījumus vienā atkārtoti izmantojamā sākumpunktā: balsošanas metodi, nosaukuma vietturi, apraksta uzvedni, atbilžu variantus, ilgumu, atgādinājumus, balsotāju auditoriju, kvorumu un apstiprināšanas sliekšņus.
 
-Izmanto šo lapu, lai konfigurētu, kuras veidnes ir pieejamas grupai, vai izveidotu veidni savam procesam. Lai izvēlētos veidni konkrētam balsojumam, skati [Priekšlikumi](../proposals/) vai [Aptaujas](../proposal_types/). Lai vadītu pilnu lēmumu pieņemšanas procesu, skati [Lēmumu pieņemšana](/guides/making-decisions/).
+Kad kāds izvēlas **Sākt balsošanu** vai **Jauna aptauja**, tiek parādītas tavas grupas aktīvās veidnes. Jaunas grupas sāk ar trim noklusējuma veidnēm — **Priekšlikums**, **Vairāku variantu izvēle** un **Laika aptauja** —, lai darba sākšana būtu vienkārša. Izvēloties veidni, tiek aizpildītas tajā saglabātās norādes, varianti un iestatījumi, kurus vari pielāgot konkrētajam balsojumam, nemainot pašu veidni.
 
-Sākot balsošanu, izvēlies veidni sadaļā **Priekšlikumi** vai **Aptaujas**.
-
-Veidne aizpilda ievadu, piemēra saturu, variantus un iestatījumus. Pirms balsošanas sākšanas pārskati un rediģē tos savam lēmumam. Jauna balsojuma rediģēšana nemaina veidni.
+Izmanto šo lapu, lai saglabātu savas grupas lēmumu pieņemšanas procesus kā veidnes, pievienotu vairāk metožu no sadaļas **Aptauju veidņu galerija** vai sakārtotu savas grupas veidņu sarakstu. Lai vispirms salīdzinātu balsošanas metodes, skati [Priekšlikumi un aptaujas](/en/user_manual/polls/intro_to_decisions).
 
 <!-- translation-section: create-a-poll-template -->
 
@@ -55,17 +53,24 @@ Veidne aizpilda ievadu, piemēra saturu, variantus un iestatījumus. Pirms balso
 
 <!-- translation-section: save-a-poll-as-a-template -->
 
-### Saglabāt kā veidni
+### Saglabā reālu aptauju kā veidni
 
-Lai atkārtoti izmantotu esošu priekšlikumu vai aptauju, atver tā darbību izvēlni un izvēlies **Saglabāt kā veidni**.
+Vienkāršākais veids, kā izveidot veidnes savai grupai, ir izmantot reālu lēmumu, kas labi nostrādāja. Sāc ar noklusējuma veidni, piemēram, **Priekšlikums**, pielāgo detaļas, atbilžu variantus, ilgumu, kvorumu vai atgādinājumus reālam balsojumam un īsteno to ar savu grupu.
 
-Balsošanas datumi, balsotāji, balsis, rezultāti un aptaujas secinājums veidnē netiek saglabāti.
+Kad aptauja ir slēgta un tu kopīgo secinājumu, **Saglabāt kā veidni** parādās tieši aptaujas darbību joslā (aptaujām, kas jau nav izveidotas no pielāgotas veidnes). Vari arī jebkurā laikā izvēlēties **Saglabāt kā veidni** jebkuras aptaujas darbību izvēlnē (`...`).
+
+Saglabājot no aptaujas, tiek nokopēti tās atkārtoti izmantojamie iestatījumi un varianti, aprēķināts noklusējuma ilgums pēc tā, cik ilgi aptauja bija atvērta, un aptaujas nosaukums tiek pārvietots uz **Nosaukuma vietturi**, lai nejauši nepārnestu vienreizēju nosaukumu uz turpmākajiem balsojumiem. Balsošanas datumi, balsotāji, balsis, rezultāti un secinājums netiek saglabāti. Piešķir veidnei atkārtoti izmantojamu nosaukumu, vispārini visas konkrētajam lēmumam specifiskās detaļas un izvēlies **Saglabāt veidni**.
 
 <!-- translation-section: start-a-new-template -->
 
-### Sākt jaunu veidni
+### Pārlūko Aptauju veidņu galeriju vai sāc no nulles
 
-Atver veidņu sarakstu un izvēlies **Jauna veidne**. Sāc ar piemēru vai tukšu veidni, pēc tam izvēlies grupu, kas to izmantos.
+Izvēlies **Pārlūkot citas veidnes** zem savas grupas veidnēm, lai atvērtu sadaļu **Aptauju veidņu galerija**. Galerijā vari:
+
+- noklikšķināt uz jebkuras sagatavotas **Priekšlikums** veidnes (**Priekšlikums**, **Noskaņojuma pārbaude**, **Piekrišana**, **Konsenss** vai **Vairākums**) vai **Aptauja** metodes (**Vairāku variantu izvēle**, **Laika aptauja**, **Sarindošana**, **Vērtēšanas aptauja**, **Punktu sadale**, **Vēlēšanas** vai **Dalība pasākumā**), lai nekavējoties sāktu vienreizēju balsošanu;
+- izvēlēties **Pievienot grupai** blakus jebkurai galerijas veidnei, lai to pārskatītu, pielāgotu un saglabātu kopiju savas grupas veidņu sarakstā;
+- izvēlēties **Jauna veidne** galerijas augšdaļā, lai izveidotu pielāgotu veidni no nulles; vai
+- izvēlēties **Importēt JSON** galerijas apakšdaļā, lai importētu no citas grupas eksportētu veidni.
 
 ![Aptauju veidņu saraksts ar izceltu pogu Jauna veidne](proposal_template_setting.png)
 
@@ -73,13 +78,13 @@ Atver veidņu sarakstu un izvēlies **Jauna veidne**. Sāc ar piemēru vai tukš
 
 ### Rediģēt noklusējuma veidni
 
-Lai pielāgotu noklusējuma veidni, piemēram, **Piekrišana**, atver tās darbību izvēlni un izvēlies **Rediģēt veidni**. Šī opcija ir pieejama grupas administratoriem. Saglabājot tiek izveidota pielāgota veidne tavai grupai, un noklusējuma versija tiek paslēpta no grupas veidņu saraksta.
+Lai pielāgotu kādu no savas grupas noklusējuma veidnēm (piemēram, pievienotu kvoruma noteikumu vai mainītu noklusējuma ilgumu veidnei **Priekšlikums**), atver tās darbību izvēlni (`...`) un izvēlies **Rediģēt veidni**. Saglabājot tiek izveidota pielāgota veidne tavai grupai, un tā aizstāj noklusējuma versiju grupas sarakstā.
 
 <!-- translation-section: configure-the-template -->
 
 ## Veidnes iestatījumi
 
-Piešķir veidnei nosaukumu un apakšvirsrakstu, kas apraksta, kad to izmantot. Pielāgo visus pārējos laukus, lai veidne būtu gatava atkārtotai izmantošanai, pēc tam izvēlies **Saglabāt veidni**. Veidne tad parādīsies, kad cilvēki sāks jaunu priekšlikumu vai aptauju.
+Piešķir veidnei nosaukumu un apakšvirsrakstu, kas skaidri parāda, kad to izvēlēties. Pielāgo visus pārējos laukus, lai veidne atspoguļotu, kā tava grupa pieņem šāda veida lēmumus, pēc tam izvēlies **Saglabāt veidni**.
 
 ![Regates finansēšanas priekšlikuma aptaujas veidnes forma ar nosaukumu, apakšvirsrakstu, palīdzības tekstu un balsošanas metodi](poll_template_new.png)
 
@@ -89,73 +94,78 @@ Atsevišķām aptaujām iestatījums **Tikai administratori var pievienot pielik
 
 ### Veidnes nosaukums, apakšvirsraksts un palīdzība
 
-Izmanto nosaukumu un apakšvirsrakstu, lai paskaidrotu, kad izvēlēties šo veidni. Ievieto procesa norādes, lēmumu pieņemšanas noteikumus un saites uz resursiem laukā **Veidnes palīdzība**.
+Izmanto veidnes nosaukumu un apakšvirsrakstu, lai paskaidrotu, kad kādam vajadzētu izvēlēties šo veidni no **Sākt balsošanu**. Ievieto procesa norādes, lēmumu pieņemšanas noteikumus un saites uz grupas politikām laukā **Veidnes palīdzība** — tas parādās aptaujas formas augšdaļā, kad kāds izmanto veidni.
 
 <!-- translation-section: voting-method -->
 
 ### Balsošanas metode
 
-Izvēlies, kas dalībniekiem jāpauž un kā jāaprēķina rezultāts:
+Izvēlies, kā dalībnieki atbild un kā Loomio aprēķina rezultātu:
 
-- **Priekšlikums**: atbildēt uz apgalvojumu, izmantojot definētas nostājas;
-- **Vairāku variantu izvēle**: izvēlēties vienu vai vairākus variantus;
-- **Laika aptauja**: norādīt pieejamību;
-- **Dalība pasākumā**: ieplānot pasākumu un apstiprināt, kurš ieradīsies;
-- **Punktu sadale**: sadalīt ierobežotu punktu budžetu;
-- **Vērtēšanas aptauja**: novērtēt katru variantu skalā;
-- **Sarindošana**: sakārtot variantus priekšrokas secībā; un
-- **Vēlēšanas**: sarindot kandidātus vienas nododamās balss (STV) vēlēšanās.
+- [Priekšlikums](/en/user_manual/polls/proposals): atbildēt uz apgalvojumu vai rīcības virzienu, izmantojot definētas nostājas;
+- [Vairāku variantu izvēle](/en/user_manual/polls/choose): izvēlēties vienu vai vairākus variantus no saraksta;
+- [Laika aptauja](/en/user_manual/polls/meeting_polls): norādīt pieejamību dažādos laika posmos;
+- [Sarindošana](/en/user_manual/polls/rank): sakārtot variantus priekšrokas secībā;
+- [Vērtēšanas aptauja](/en/user_manual/polls/score): novērtēt katru variantu skaitliskā skalā;
+- [Punktu sadale](/en/user_manual/polls/allocate): sadalīt ierobežotu punktu budžetu;
+- [Vēlēšanas](/en/user_manual/polls/stv): sarindot kandidātus vienas nododamās balss (STV) vēlēšanās; un
+- [Dalība pasākumā](/en/user_manual/polls/events): ieplānot pasākumu un apstiprināt, kurš ieradīsies.
 
-Mainot balsošanas metodi, mainās veidnei pieejamie lauki un rezultātu aprēķins.
+Mainot balsošanas metodi, tiek atjaunināti veidnē pieejamie lauki un rezultātu noteikumi.
 
 <!-- translation-section: example-title-details-and-tags -->
 
-### Piemēra nosaukums, informācija un birkas
+### Noklusējuma nosaukums, nosaukuma vietturis, detaļas un birkas
 
-Izmanto uzvednes piemēra nosaukumam un informācijai, ja katram balsojumam nepieciešams atšķirīgs saturs. Pievieno noklusējuma kategoriju birkas tikai tad, ja tās attiecas uz katru reizi, kad veidne tiek izmantota.
+Atstāj **Noklusējuma nosaukums** tukšu un izmanto **Nosaukuma vietturi** piemēram, ja katram balsojumam nepieciešams atšķirīgs nosaukums. Izmanto **Detaļas** atkārtotām uzvednēm vai virsrakstiem (piemēram, pamatojumam, lēmumam un ietekmei), kas palīdz autoriem uzrakstīt skaidrus priekšlikumus. Pievieno noklusējuma kategoriju birkas tikai tad, ja tās attiecas uz katru reizi, kad veidne tiek izmantota.
 
 <!-- translation-section: response-options -->
 
 ### Atbilžu varianti
 
-Tādas metodes kā Priekšlikums un Vairāku variantu izvēle ļauj konfigurēt atbilžu variantus. Izvēlies zīmuļa ikonu blakus variantam, lai rediģētu:
+Tādas metodes kā Priekšlikums un Vairāku variantu izvēle ļauj definēt iepriekš iestatītus atbilžu variantus. Izvēlies zīmuļa ikonu blakus variantam, lai rediģētu:
 
 - **Varianta nosaukums**: īsa atbildes etiķete;
 - **Ikona**: tā vizuālais marķieris;
-- **Nozīme**: ko pauž šī varianta izvēle; un
-- **Pamatojuma jautājums**: jautājums, kas tiek parādīts, kad kāds paskaidro savu balsi.
+- **Nozīme**: ko pauž šī varianta izvēle;
+- **Pamatojuma jautājums**: jautājums, kas tiek parādīts, kad kāds paskaidro savu balsi; un
+- **Rezultātu noteikumi**: neobligātas [balsu īpatsvara prasības](/en/user_manual/polls/vote_share_requirements) vai **Izslēgt no nodotajām balsīm** (izmanto variantam **Atturos**, lai atturēšanās tiktu ieskaitīta kvorumā, nesamazinot balsu īpatsvaru).
 
-Definē variantus tā, lai dalībnieki tos varētu atšķirt bez minēšanas. Nozīmēm jāatbilst lēmumu pieņemšanas noteikumiem, ko tava grupa patiesībā izmanto.
+Definē variantus tā, lai dalībnieki tos varētu atšķirt bez minēšanas, un pielāgo formulējumu lēmumu pieņemšanas noteikumiem, ko tava grupa patiesībā izmanto.
 
 <!-- translation-section: duration-and-settings -->
 
 ### Ilgums un iestatījumi
 
-Iestati noklusējuma ilgumu, kas atbilst lielākajai daļai veidnes lietojumu. Autors var mainīt slēgšanas laiku atsevišķam balsojumam.
+Iestati noklusējuma ilgumu, kas atbilst lielākajai daļai veidnes lietojumu. Autori joprojām var pielāgot slēgšanas laiku atsevišķam balsojumam.
 
-Izmanto **Kas var balsot?**, lai izvēlētos, kura auditorija ir iepriekš atlasīta 2. solī (**Balsotāji**), kad kāds sāk balsošanu no šīs veidnes: **Visi grupā**, **Delegāti** vai **Tikai izvēlētie cilvēki**. Skati [Balsotāju pārvaldība](../manage_voters/).
+Izmanto **Kas var balsot?**, lai izvēlētos, kura auditorija ir iepriekš atlasīta 2. solī (**Balsotāji**), kad kāds sāk balsošanu no šīs veidnes: **Visi grupā**, **Delegāti** vai **Tikai izvēlētie cilvēki**. Skati [Balsotāju pārvaldība](/en/user_manual/polls/manage_voters).
 
-Citi noklusējuma iestatījumi kontrolē rezultātu redzamību, anonīmu balsošanu, [svērto balsošanu](../weighted_voting/), balss pamatojuma prasības, atgādinājumus, [kvorumu](../quorum/), [balsu īpatsvara prasības](../vote_share_requirements/) un metodei specifisku darbību. Plašāku informāciju skati [Priekšlikumu un aptauju iestatījumi](../settings/).
+Citi noklusējuma iestatījumi kontrolē rezultātu redzamību, [anonīmo balsošanu](/en/user_manual/polls/anonymous_voting), [svērto balsošanu](/en/user_manual/polls/weighted_voting), balss pamatojuma prasības, atgādinājumus, [kvorumu](/en/user_manual/polls/quorum), [balsu īpatsvara prasības](/en/user_manual/polls/vote_share_requirements) un metodei specifisku darbību. Plašāku informāciju skati [Priekšlikumu un aptauju iestatījumi](/en/user_manual/polls/settings).
 
 <!-- translation-section: manage-the-template-list -->
 
 ## Veidņu pārvaldība
 
-Izmanto darbību izvēlni blakus veidnei, lai:
+Sadaļā **Sākt balsošanu** vai **Jauna aptauja** atver darbību izvēlni (`...`) blakus veidnei, lai:
 
-- **Rediģēt** tās atkārtoti izmantojamo saturu un noklusējuma iestatījumus;
-- **Pārvietot** to uz citu vietu sarakstā;
-- **Paslēpt** to no cilvēkiem, kuri sāk balsošanu; vai
-- **Dzēst** pielāgotu veidni, kas vairs nav nepieciešama.
+- **Rediģēt veidni** — atjauninātu tās atkārtoti izmantojamo saturu un noklusējuma iestatījumus;
+- **Izveidot kopiju** — izveidotu pielāgotas veidnes atzarojumu līdzīgam procesam;
+- **Eksportēt JSON** — izveidotu rezerves kopiju vai kopīgotu veidni ar citu grupu;
+- **Pārkārtot** — pārvilktu veidnes secībā, kādu tava grupa izmanto visbiežāk; vai
+- **Noņemt** — izņemtu veidni no savas grupas veidņu saraksta.
 
 ![Grupas veidņu saraksts ar atvērtu Regates finansēšanas priekšlikuma darbību izvēlni](template_manage.png)
 
-Izvēlies **Rādīt slēptās veidnes**, lai pārskatītu vai atjaunotu paslēptās veidnes. Tu vari paslēpt vai pielāgot noklusējuma veidnes savai grupai, bet tās nevar dzēst.
+Veidnes noņemšana uztur grupas sarakstu **Sākt balsošanu** pārskatāmu, nezaudējot tavu darbu:
 
-Veidnes maiņa nemaina priekšlikumus vai aptaujas, kas jau ir sāktas no tās.
+- Noņemtās iebūvētās veidnes paliek pieejamas sadaļā **Aptauju veidņu galerija** zem **Priekšlikumi** vai **Aptaujas**, ja vēlēsies tās pievienot vēlāk.
+- Noņemtās pielāgotās veidnes paliek sadaļā **Aptauju veidņu galerija** zem **Pielāgotās veidnes**, kur vari izvēlēties **Pievienot grupai**, lai tās atjaunotu, vai izvēlēties dzēšanas ikonu, lai tās neatgriezeniski izdzēstu.
+
+Veidnes rediģēšana, noņemšana vai dzēšana nekad nemaina priekšlikumus vai aptaujas, kas jau ir sāktas no tās.
 
 <!-- translation-section: who-can-manage-templates -->
 
 ### Kas var pārvaldīt veidnes
 
-Grupas administratori var izveidot un pārvaldīt visas savas grupas aptauju veidnes. Viņi var iespējot iestatījumu **Dalībnieki var izveidot veidnes** sadaļā **Grupas iestatījumi** → **Atļaujas**. Kad tas ir iespējots, dalībnieki var izveidot veidnes un pārvaldīt pašu izveidotās veidnes.
+Grupas administratori un moderatori var izveidot un pārvaldīt aptauju veidnes savā grupā, savukārt grupas administratori pārvalda noklusējuma veidņu redzamību un secību. Grupas administratori var arī iespējot iestatījumu **Dalībnieki var izveidot veidnes** sadaļā **Grupas iestatījumi** → **Atļaujas**, lai dalībnieki varētu izveidot veidnes un pārvaldīt pašu izveidotās veidnes.

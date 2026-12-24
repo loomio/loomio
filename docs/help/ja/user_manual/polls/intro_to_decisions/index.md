@@ -1,40 +1,40 @@
 ---
 title: 提案と投票
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-24'
 sections:
-  introduction: 640ab07f1e7726c6
-  find-the-right-help: bd9296ff081edb45
-  proposals: c1bb3deef645e2ba
-  polls: 915aa88e895d0ead
-  start-a-proposal-or-poll: 5890626db6dcbb68
+  introduction: 164db121636f8db1
+  find-the-right-help: 17f35d4c70d59bbd
+  proposals: f09914c54888eb34
+  polls: b3b8ea3247a88d2d
+  start-a-proposal-or-poll: 3538d7a13b3ee6eb
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
-  what-happens-next: 7fe113c92c0a58bd
+  what-happens-next: 7fa075e931949bfc
   1-create-it: 19db3c1d68033d95
-  2-voting-opens: 31e946df9b500622
+  2-voting-opens: 7cc75c609d3e5dfb
   3-people-vote: '069db19b5ab54df8'
   4-it-closes: c25309b65cbd7a63
-  5-share-an-outcome: c4395042da03a5b8
+  5-share-an-outcome: 789d41ef214005da
 generated:
-  introduction: 9e423a22b4cace2e
-  find-the-right-help: 8a752c002e450a8f
-  proposals: 16eeeaa75652f77e
-  polls: a342900c8fc60358
-  start-a-proposal-or-poll: 2aaa4ed0e64eff8d
+  introduction: edb34250384b7d39
+  find-the-right-help: ab0863305975a111
+  proposals: 33ddbc91993a69e7
+  polls: 651d72fa0fee0d77
+  start-a-proposal-or-poll: 6e482b734608a5ea
   choose-whether-to-use-a-discussion: f8b4fc92b70f69a9
   in-a-discussion: f84077a7ed372e89
   without-a-discussion: 3e7e2d0a6388f5f9
-  what-happens-next: 67c7568e768f713d
+  what-happens-next: 96b806f6b56d6228
   1-create-it: 5792a94413967b86
-  2-voting-opens: 0e2a96eda212c399
+  2-voting-opens: 9f4e7ffed3352c0a
   3-people-vote: f7824ebc3263dad5
   4-it-closes: a3fa44e67831ba03
-  5-share-an-outcome: 44c52718470dc145
+  5-share-an-outcome: 4bd0d4098056b7c6
 title_source: d45b4ba3cb7a27cb
 title_generated: be4107aa6d3ae949
 ---
@@ -43,55 +43,61 @@ title_generated: be4107aa6d3ae949
 
 # 提案とアンケート
 
-提案とアンケートでは、グループから決まった形式で回答を集めます。アイデアの確認、決定、優先順位の設定、会議の日程調整、代表者の選出に使います。
+Loomioの提案とアンケートは、どれも同じ基本的な流れで進みます。期限を設けて質問を投げかけると、Loomioが投票者に通知し、締め切り前にリマインダーを送ります。参加者が投票して理由を説明し、投票が締め切られたら結論を共有します。
+
+決定ごとに変わるのは、次の2点です。
+
+- **投票方法**は、回答の方法と結果の計算方法を定めます。たとえば、行動方針への支持を確認する、リストから選ぶ、会議の日程調整を行う、評価する、ランクを付ける、ポイントを配分する、選挙を行う、といった方法があります。
+- **アンケートテンプレート**は、投票方法に再利用可能な設定（タイトルのプレースホルダー、質問の詳細、選択肢、期間、リマインダー、定足数など）を組み合わせたものです。グループ独自の意思決定プロセスを保存し、一貫して再利用できます。
 
 <!-- translation-section: find-the-right-help -->
 
 ## 目的に合った説明を探す
 
-マニュアルの以下のページでは、それぞれ異なる疑問について説明しています。
-
 | 目的 | 参照ページ |
 |---|---|
-| 参加者に何を表明してもらうかを選ぶ | [提案](../proposals/)または[アンケート](../proposal_types/) |
-| 特定の提案テンプレートを使う | [意向確認](../proposals/sense_check/)、[助言](../proposals/advice/)、[同意](../proposals/consent/)、または[コンセンサス](../proposals/consensus/) |
-| グループで利用できるテンプレートを設定する | [アンケートのテンプレート](../poll_templates/) |
-| ディスカッションから結論まで意思決定を進める | [意思決定](/guides/making-decisions/) |
-
-**投票方法**は、回答の方法と結果の計算方法を定めます。**アンケートのテンプレート**は、投票方法を基に、説明、選択肢、設定をあらかじめ用意した、再利用可能な構成です。**意思決定のプロセス**では、グループが結論に至るまでに、ディスカッションや複数のテンプレートを使うことがあります。
+| 行動方針への支持を確認する | [提案](/en/user_manual/polls/proposals) |
+| 別の投票方法を選ぶ | [アンケート](/en/user_manual/polls/proposal_types) |
+| 特定のガバナンステンプレートを使う | [意向確認](/en/user_manual/polls/proposals/sense_check)、[助言](/en/user_manual/polls/proposals/advice)、[同意](/en/user_manual/polls/proposals/consent)、または[コンセンサス](/en/user_manual/polls/proposals/consensus) |
+| グループ用のテンプレートを保存、編集、整理する | [アンケートテンプレート](/en/user_manual/polls/poll_templates) |
+| ディスカッションから結論まで意思決定を進める | [意思決定](/en/guides/making_decisions) |
 
 <!-- translation-section: proposals -->
 
 ## 提案
 
-提案では、ある見解や行動方針に対する回答を求めます。Loomioには、よくある目的に合わせたテンプレートがあります。
+[提案](/en/user_manual/polls/proposals)では、定められた立場と任意の理由を用いて、ある行動方針に対する回答を求めます。投票期間中に参加者が懸念を挙げたり投票を変更したりできるため、最後に票を集計するだけでなく、進めながら提案を練り上げることができます。
 
-- [意向確認](../proposals/sense_check/)では、初期のリアクションを集めます。
-- [助言](../proposals/advice/)では、決定を行う人のために意見を集めます。
-- [同意](../proposals/consent/)では、対処が必要な異議があるかを確認します。
-- [コンセンサス](../proposals/consensus/)では、全員が支持できる合意を目指します。
+新しいグループには、最初から**提案**（賛成、棄権、反対）が用意されています。**アンケートテンプレートギャラリー**には、一般的なガバナンス手法のための提案テンプレートも用意されています。
 
-それぞれの違いは[提案](../proposals/)を参照してください。
+- [意向確認](/en/user_manual/polls/proposals/sense_check)では、決定を確定する前に初期のフィードバックを集めます。
+- [同意](/en/user_manual/polls/proposals/consent)では、重大な異議がなく提案を試行しても問題ないかを確認します。
+- [コンセンサス](/en/user_manual/polls/proposals/consensus)では、グループ全体で合意を目指します。
+- **過半数**では、「はい」「棄権」「いいえ」の選択肢を使い、50%の定足数と過半数の基準があらかじめ設定されています。
+
+それぞれの違いは[提案](/en/user_manual/polls/proposals)を参照してください。
 
 <!-- translation-section: polls -->
 
 ## アンケート
 
-参加者が選択肢を選ぶ、参加可能な日時を回答する、イベントの出欠を回答する、ポイントを配分する、選択肢を評価する、優先順位を付ける、または選挙で投票する場合は、アンケートを使います。
+Loomioには提案以外にも、選択肢の選択、日程調整、優先順位付け、選挙のための投票方法があります。各投票方法は、それぞれのページで紹介しています。
 
-- [複数選択](../choose/)では、支持の多い選択肢を見つけます。
-- [日程調整](../meeting_polls/)では、参加可能な日時を確認します。
-- [イベント出欠確認](../events/)では、イベントの日程を設定し、参加者を確認します。
-- [ドット投票](../allocate/)では、限られたポイントを配分します。
-- [評価アンケート](../score/)では、すべての選択肢を尺度に沿って評価します。
-- [ランク投票](../rank/)では、全体としての優先順位を把握します。
-- [選挙](../stv/)では、単記移譲式投票（STV）を用いて1人以上の当選者を選出します。
+- [複数選択](/en/user_manual/polls/choose)では、リストから1つ以上の選択肢を選びます。
+- [日程調整](/en/user_manual/polls/meeting_polls)では、タイムゾーンをまたいで参加可能な日時を見つけます。
+- [ランク投票](/en/user_manual/polls/rank)では、グループの選好順に選択肢を並べます。
+- [評価アンケート](/en/user_manual/polls/score)では、すべての選択肢を数値の尺度で評価します。
+- [ドット投票](/en/user_manual/polls/allocate)では、限られたポイントを配分して優先順位を明らかにします。
+- [選挙](/en/user_manual/polls/stv)では、単記移譲式投票（STV）を用いて1人以上の当選者を選出します。
+- [イベント出欠確認](/en/user_manual/polls/events)では、イベントの日程を設定し、参加者を確認します。
 
-それぞれの違いは[アンケート](../proposal_types/)を参照してください。
+それぞれの違いは[アンケート](/en/user_manual/polls/proposal_types)を参照してください。
 
 <!-- translation-section: start-a-proposal-or-poll -->
 
 ## 提案やアンケートを開始する
+
+新しいグループには、最初から3つのデフォルトテンプレート（**提案**、**複数選択**、**日程調整**）が用意されています。**他のテンプレートを見る**を選択して**アンケートテンプレートギャラリー**を開くと、他の投票方法やガバナンステンプレートを試したり追加したりできます。
 
 <!-- translation-section: choose-whether-to-use-a-discussion -->
 
@@ -123,7 +129,7 @@ title_generated: be4107aa6d3ae949
 
 ## 開始から結論まで
 
-提案やアンケートは、次の段階を経て進みます。
+提案とアンケートは、どれも同じ5つの段階を経て進みます。
 
 <!-- translation-section: 1-create-it -->
 
@@ -141,7 +147,7 @@ title_generated: be4107aa6d3ae949
 
 ### 2. 投票開始前（下書きまたは予約済み）
 
-アンケートを下書きとして保存したり、後で開始するよう予約したりした場合、スレッドを閲覧できる人はそのアンケートを見ることができますが、まだ投票はできません。投票が始まる前であれば、詳細を共同で編集したり、匿名投票などの設定を変更したり、[投票者の管理](../manage_voters/)で投票者の追加・削除や票の重みの調整を行ったりできます。開始する準備ができたら、**投票を開始**または**開始と締め切り**を選択します。
+アンケートを下書きとして保存したり、後で開始するよう予約したりした場合、スレッドを閲覧できる人はそのアンケートを見ることができますが、まだ投票はできません。投票が始まる前であれば、詳細を共同で編集したり、匿名投票などの設定を変更したり、[投票者の管理](/en/user_manual/polls/manage_voters)で投票者の追加・削除や票の重みの調整を行ったりできます。開始する準備ができたら、**投票を開始**または**開始と締め切り**を選択します。
 
 <!-- translation-section: 3-people-vote -->
 
@@ -162,5 +168,7 @@ title_generated: be4107aa6d3ae949
 アンケートが締め切られると、Loomioはスレッド管理者に結論の共有を促します。結論には、何が決定されたかと、次に何をするかを記載します。結果の上に表示されるため、最初に読まれる内容になります。結論を公開する際に、参加者に通知できます。参加者には、結果と結論を記載したメールが届きます。
 
 **レビュー日**も設定できます。その日に、Loomioが決定を見直すよう通知します。
+
+アンケートの形式や設定がグループに合っていた場合は、**テンプレートとして保存**を選択すると、今後の決定でその設定を再利用できます。詳しくは[アンケートテンプレート](/en/user_manual/polls/poll_templates)を参照してください。
 
 ![レビュー日が設定されたWinter Safety and Racing Protocolの公開済みの結論](outcome_published.png)

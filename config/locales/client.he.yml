@@ -2308,6 +2308,7 @@ he:
     default_templates_gallery_info: יש דרכים נוספות להצביע ב-Loomio — ניתן לעיין בגלריית תבניות הסקר כדי לנסות או להוסיף אותן.
     poll_template_gallery_hint: בחירה בתבנית לפתיחת סקר, או הוספת עותק לקבוצה להתאמה אישית
     poll_template_gallery_use_hint: בחירה בתבנית לפתיחת סקר
+    save_poll_as_template_hint: ההגדרות והאפשרויות הועתקו מהסקר. יש לתת לתבנית שם לשימוש חוזר ולהחליף פרטים הייחודיים לאותה החלטה.
   poll_common_attachment_form:
     label: קבצים מצורפים
   poll_common_add_option:

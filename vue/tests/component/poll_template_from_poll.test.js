@@ -36,7 +36,7 @@ vi.mock('@/shared/services/flash', () => ({default: {}}));
 vi.mock('@/shared/services/bookmark_service', () => ({default: {actions: () => ({})}}));
 vi.mock('@/shared/services/event_bus', () => ({default: {$emit: mocks.emit}}));
 vi.mock('@/components/poll_template/form', () => ({default: {
-  name: 'PollTemplateForm', props: ['pollTemplate'], template: '<div />'
+  name: 'PollTemplateForm', props: ['pollTemplate', 'fromPoll'], template: '<div />'
 }}));
 
 import PollModel from '@/shared/models/poll_model';
@@ -78,6 +78,7 @@ beforeEach(() => {
   source.group = () => group;
   source.topic = () => topic;
   source.pollOptions = () => options;
+  source.outcome = () => null;
   mocks.buildTemplate.mockImplementation(attrs => new PollTemplateModel(attrs));
   mocks.buildPoll.mockImplementation(() => new PollModel());
   mocks.fetchPoll.mockResolvedValue(source);
@@ -90,7 +91,8 @@ describe('saving a poll as a template', () => {
     source.hideResults = hideResults;
     const template = source.buildTemplate();
 
-    expect(template).toMatchObject({groupId: 7, processName: source.title, title: source.title,
+    expect(template).toMatchObject({groupId: 7, processName: source.title, title: null,
+      titlePlaceholder: source.title,
       details: source.details, detailsFormat: 'html', quorumPct: 60, quorumOperator: 'gt',
       stanceReasonRequired: source.stanceReasonRequired, defaultDurationInDays: 3,
       hideResults, allowComments: false, allowReactions: false, commentLengthMax: 300, attachmentsAdminOnly: true,
@@ -165,6 +167,27 @@ describe('saving a poll as a template', () => {
     source.discardedAt = new Date();
     expect(PollService.actions(source).save_as_template.canPerform()).toBe(false);
   });
+
+  it('promotes save_as_template to the dock only when closed with an outcome and not from a custom template', () => {
+    // Open poll stays in the overflow menu
+    expect(PollService.actions(source).save_as_template).toMatchObject({ menu: true });
+    expect(PollService.actions(source).save_as_template.dock).toBeUndefined();
+
+    // Closed without an outcome stays in the overflow menu
+    source.closedAt = new Date();
+    expect(PollService.actions(source).save_as_template).toMatchObject({ menu: true });
+    expect(PollService.actions(source).save_as_template.dock).toBeUndefined();
+
+    // Closed with an outcome and no custom template promotes to the dock
+    source.outcome = () => ({ id: 99 });
+    expect(PollService.actions(source).save_as_template).toMatchObject({ dock: 2 });
+    expect(PollService.actions(source).save_as_template.menu).toBeUndefined();
+
+    // Closed with an outcome but already created from a custom template stays in the overflow menu
+    source.pollTemplateId = 42;
+    expect(PollService.actions(source).save_as_template).toMatchObject({ menu: true });
+    expect(PollService.actions(source).save_as_template.dock).toBeUndefined();
+  });
 });
 
 describe('template form loaded from a poll', () => {
@@ -178,9 +201,13 @@ describe('template form loaded from a poll', () => {
 
   it('loads the source poll into a new template', async () => {
     await mountPage();
-    const template = wrapper.findComponent({name: 'PollTemplateForm'}).props('pollTemplate');
+    const form = wrapper.findComponent({name: 'PollTemplateForm'});
+    const template = form.props('pollTemplate');
+    expect(form.props('fromPoll')).toBe(true);
     expect(template.isNew()).toBe(true);
     expect(template.processName).toBe(source.title);
+    expect(template.title).toBeNull();
+    expect(template.titlePlaceholder).toBe(source.title);
     expect(template.tags).toEqual(['Bargaining']);
     expect(mocks.fetchPoll).toHaveBeenCalledWith(10);
     expect(mocks.fetchTopicItems).not.toHaveBeenCalled();

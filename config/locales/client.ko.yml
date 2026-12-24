@@ -2425,6 +2425,7 @@ ko:
     in_your_group: 그룹에 있음
     default_templates_info: 그룹의 투표 템플릿입니다. 하나를 클릭해 투표를 시작하거나, 그룹의 절차에 맞게 템플릿을 수정하세요.
     default_templates_gallery_info: Loomio에는 더 다양한 투표 방식이 있습니다. 투표 템플릿 갤러리에서 살펴보고 사용해 보거나 추가하세요.
+    save_poll_as_template_hint: 투표의 설정과 선택지를 복사했습니다. 재사용할 수 있는 템플릿 이름을 정하고 그 결정에만 해당하는 세부 내용을 수정하세요.
   poll_option_form:
     name_gte_score_percent: "%{name}에 행사된 표의 %{percent}% 이상이 필요합니다"
     name_gte_voter_percent: "%{name}에 투표 자격이 있는 투표자의 %{percent}% 이상이 필요합니다"

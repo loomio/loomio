@@ -1,20 +1,20 @@
 ---
 title: Vorschläge
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-24'
 sections:
-  introduction: 297e20744e537220
-  choose-a-proposal-template: 0d1f310b460d4997
-  other-proposal-templates: 21ac5a295b8832ab
-  proposal-records: ef0d886d3db7a5d1
+  introduction: bd9d82822aa9cdd4
+  choose-a-proposal-template: b6c73a7072ff059a
+  other-proposal-templates: 31eb743559d81531
+  proposal-records: 1659491a27848394
 generated:
-  introduction: a880d649a5a743cb
-  choose-a-proposal-template: a7991f1eeb330b6b
-  other-proposal-templates: 3a51538765b0dab4
-  proposal-records: dad69725bfbf4615
+  introduction: 92621dc17b670611
+  choose-a-proposal-template: f6e9b19c726a9a1a
+  other-proposal-templates: 6c967fcfaf767251
+  proposal-records: 85c69d58413315a5
 title_source: 834cfc1ee23734e1
 title_generated: 4238ec18355e579f
 ---
@@ -23,33 +23,36 @@ title_generated: 4238ec18355e579f
 
 # Vorschläge
 
-Ein Vorschlag bittet Menschen, auf eine Aussage oder eine geplante Vorgehensweise zu reagieren. Teilnehmende wählen eine der vorgegebenen Antworten und können ihre Stimme begründen. Nutze einen Vorschlag, um Rückmeldungen zu sammeln, Rat einzuholen, Einwände zu erkennen oder Zustimmung zu prüfen.
+Mit einem Vorschlag bestätigst du die Unterstützung für eine Vorgehensweise oder machst sichtbar, was verbessert werden muss, bevor die Gruppe sie mittragen kann. Teilnehmende wählen eine festgelegte Position und können ihre Begründung erläutern.
 
-Dieser Abschnitt hilft dir, Loomios Standardvorlagen für Vorschläge auszuwählen und zu nutzen. Für einen vollständigen Ablauf mit Diskussion, Vorschlägen, Änderungen und Fazit nutze die [Leitfäden zur Entscheidungsfindung](/guides/making-decisions/). Wie du die für deine Gruppe verfügbaren Vorlagen änderst, erfährst du unter [Abstimmungsvorlagen](../poll_templates/).
+Anstatt am Ende nur Stimmen zu zählen, helfen Bedenken während der laufenden Abstimmung dabei, den Vorschlag weiterzuentwickeln und zu einer stärkeren Entscheidung zu gelangen. Neue Gruppen starten mit der Vorlage **Vorschlag** (Zustimmung, Enthaltung, Widerspruch) und können weitere Governance-Vorlagen aus der **Abstimmungsvorlagen-Galerie** hinzufügen. Einen vollständigen Ablauf aus Diskussion, Vorschlägen, Änderungen und Fazit findest du unter [Entscheidungen treffen](/en/guides/making_decisions). Wie du Vorlagen für deine Gruppe anpasst oder hinzufügst, erfährst du unter [Abstimmungsvorlagen](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## Wähle eine Vorschlagsvorlage
+## Vorschlagsvorlagen
 
-| Vorlage | Welche Frage sie stellt | Verwende sie, wenn… |
+Loomios **Abstimmungsvorlagen-Galerie** enthält kuratierte Vorschlagsvorlagen für gängige Entscheidungsmethoden:
+
+| Vorlage | Antwortoptionen | Verwende sie, wenn… |
 |---|---|---|
-| [Stimmungsbild](sense_check/) | Geht das in die richtige Richtung? | Eine Idee noch entwickelt wird |
-| [Rat](advice/) | Welchen Rat sollte die entscheidende Person berücksichtigen? | Eine Person oder ein Team für die Entscheidung verantwortlich ist |
-| [Konsent](consent/) | Kann das ohne Bedenken ausprobiert werden, oder gibt es einen begründeten Einwand? | Die Gruppe Entscheidungen im Konsentverfahren trifft |
-| [Konsens](consensus/) | Wie stehst du zu diesem Vorschlag? | Die Gruppe eine gemeinsame Einigung anstrebt |
+| **Vorschlag** *(Standard)* | Zustimmung, Enthaltung, Widerspruch | Du Unterstützung für eine Vorgehensweise bestätigen oder Bedenken sichtbar machen möchtest |
+| [Stimmungsbild](/en/user_manual/polls/proposals/sense_check) | Sieht gut aus, Könnte besser sein, Sollte überdacht werden | Eine Idee noch entsteht und du frühes Feedback möchtest |
+| [Konsent](/en/user_manual/polls/proposals/consent) | Konsent, Einwand | Die Gruppe fortfährt, sofern niemand einen begründeten Einwand erhebt |
+| [Konsens](/en/user_manual/polls/proposals/consensus) | Zustimmung, Enthaltung, Widerspruch, Veto | Die Gruppe eine gemeinsame Einigung mit allen Beteiligten anstrebt |
+| **Mehrheitlich** | Ja, Enthaltung, Nein | Du eine formelle Abstimmung mit einem Quorum von 50 % und einer Mehrheitsschwelle brauchst |
 
 ![Auswahl der Vorschlagsvorlagen mit Stimmungsbild, Rat, Konsent und Konsens](proposal_templates_list.png)
 
-Wähle die Vorlage, deren Antwortoptionen zu der Frage passen, die du klären möchtest. Jede Vorlagenseite erklärt die Einsatzmöglichkeiten, die Einrichtung, das Abstimmungsformular und das Ergebnis.
+Wähle die Vorlage, deren Antwortoptionen zu der Frage passen, die du klären möchtest. Bei **Vorschlag** und **Mehrheitlich** zählt **Enthaltung** zum Quorum, ohne den Anteil der aktiven Stimmen zu verwässern.
 
 <!-- translation-section: other-proposal-templates -->
 
-## Weitere Vorlagen für Vorschläge
+## Vorschläge für deine Gruppe anpassen
 
-Loomio bietet auch Vorlagen wie Vorschlag, Zustimmungsgrade und Mehrheit an. Einige sind zunächst ausgeblendet. Gruppenadministrierende können sie unter [Abstimmungsvorlagen](../poll_templates/) verfügbar machen oder eine Vorlage mit den eigenen Begriffen und Regeln der Gruppe erstellen.
+Wähle unter **Jetzt abstimmen** die Option **Weitere Vorlagen ansehen**, um beliebige Vorlagen in der **Abstimmungsvorlagen-Galerie** auszuprobieren, oder wähle **Zur Gruppe hinzufügen**, um eine Kopie für deine Gruppe anzupassen. Du kannst auch einen echten Vorschlag durchführen, bei Bedarf seine Optionen oder Einstellungen anpassen und **Als Vorlage speichern** wählen, um zu behalten, was sich bewährt hat. Weitere Optionen findest du unter [Abstimmungsvorlagen](/en/user_manual/polls/poll_templates) oder [Rat](/en/user_manual/polls/proposals/advice).
 
 <!-- translation-section: proposal-records -->
 
 ## Dokumentation von Vorschlägen
 
-Stimmen und Begründungen werden aktualisiert, solange der Vorschlag offen ist. Teilnehmende können ihre Antwort ändern. Veröffentliche nach dem Ende ein [Fazit](../outcomes/), das die Entscheidung oder den nächsten Schritt festhält. Die Diskussion, der Vorschlag, die Stimmen, die Begründungen und das Fazit dokumentieren, wie die Gruppe zu ihrer Entscheidung gekommen ist.
+Stimmen und Begründungen werden aktualisiert, solange der Vorschlag offen ist, und Teilnehmende können ihre Antwort ändern (sofern die Abstimmung nicht anonym ist). Veröffentliche nach dem Beenden ein Fazit, das die Entscheidung oder den nächsten Schritt festhält. Die Diskussion, der Vorschlag, die Stimmen, die Begründungen und das Fazit dokumentieren, wie die Gruppe zu ihrer Entscheidung gekommen ist.

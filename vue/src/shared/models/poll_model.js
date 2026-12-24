@@ -205,6 +205,8 @@ export default class PollModel extends BaseModel {
     attrs.tags = this.createdTopicItem().tags.slice();
     attrs.groupId = this.groupId;
     attrs.processName = this.title;
+    attrs.title = null;
+    attrs.titlePlaceholder = this.title;
     // Polls may leave election settings implicit; templates store their defaults.
     ['stvSeats', 'stvMethod', 'stvQuota'].forEach(name => attrs[name] = this[name] ?? template[name]);
     const openingAt = this.openedAt || this.openingAt;

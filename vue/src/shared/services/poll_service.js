@@ -194,7 +194,7 @@ export default new class PollService {
       save_as_template: {
         icon: 'mdi-content-save-outline',
         name: 'common.action.save_as_template',
-        menu: true,
+        ...((poll.closedAt && poll.outcome() && !poll.pollTemplateId) ? { dock: 2 } : { menu: true }),
         canPerform() { return !poll.discardedAt && PollTemplateService.canCreateTemplate(poll.group()); },
         to() { return {path: '/poll_templates/new', query: {poll_id: poll.id, return_to: Session.returnTo()}}; }
       },
