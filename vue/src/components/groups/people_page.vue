@@ -64,7 +64,7 @@ async function fetchPeople({ reset = true } = {}) {
   try {
     const offset = reset ? 0 : people.value.length;
     const response = await Records.remote.get('memberships/people', {
-      q: query.value.trim() || undefined,
+      q: (query.value || '').trim() || undefined,
       direct: isDirect.value ? 1 : undefined,
       offset,
       limit
@@ -72,7 +72,7 @@ async function fetchPeople({ reset = true } = {}) {
     const nextUsers = (response.users || []).map(attrs => new UserModel(attrs));
     people.value = reset ? nextUsers : people.value.concat(nextUsers);
     total.value = response.total || 0;
-    if (reset && !query.value.trim()) {
+    if (reset && !(query.value || '').trim()) {
       setCachedPeople(nextUsers, total.value);
     }
     setRecentlyOnlineCount(response.recently_online_count);
