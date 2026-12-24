@@ -17,18 +17,21 @@ export var eventHeadline = function(topic_item) {
 };
 
 export var eventTitle = function(topic_item) {
+  const model = topic_item.model();
+  if (!model) { return ''; }
   switch (topic_item.itemableType) {
-    case 'Comment':             return topic_item.model().parentAuthorName;
-    case 'Poll': case 'Outcome':     return topic_item.model().poll().title;
-    case 'Group': case 'Membership': return topic_item.model().group().name;
-    case 'Stance':              return topic_item.model().poll().title;
-    case 'Discussion':          return topic_item.model().title;
+    case 'Comment':             return model.parentAuthorName;
+    case 'Poll': case 'Outcome':     return model.poll()?.title || '';
+    case 'Group': case 'Membership': return model.group()?.name || '';
+    case 'Stance':              return model.poll()?.title || '';
+    case 'Discussion':          return model.title;
   }
 };
 
 export var eventPollType = function(topic_item) {
   if (!includes(['Poll', 'Stance', 'Outcome'], topic_item.itemableType)) { return ""; }
-  return `poll_types.${topic_item.model().poll().pollType}`;
+  const pollType = topic_item.model()?.poll()?.pollType;
+  return pollType ? `poll_types.${pollType}` : "";
 };
 
 export var emojiTitle = shortname => `reactions.${shortname.replace(/:/g, '')}`;
