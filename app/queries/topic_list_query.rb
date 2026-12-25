@@ -38,8 +38,9 @@ class TopicListQuery
     end
 
     if params[:q].present? && params[:topicable_type] == 'Discussion'
+      escaped = ActiveRecord::Base.sanitize_sql_like(params[:q].to_s)
       records = records.joins("INNER JOIN discussions ON discussions.id = topics.topicable_id")
-                       .where("discussions.title ILIKE ?", "%#{params[:q]}%")
+                       .where("discussions.title ILIKE ?", "%#{escaped}%")
     end
 
     if params[:participant_id].present?

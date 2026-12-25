@@ -145,7 +145,8 @@ class AttachmentQuery
   def self.base_scope(query)
     scope = ActiveStorage::Attachment.where(name: :files)
     if query.present?
-      scope = scope.joins(:blob).where("active_storage_blobs.filename ILIKE ?", "%#{query}%")
+      escaped = ActiveRecord::Base.sanitize_sql_like(query.to_s)
+      scope = scope.joins(:blob).where("active_storage_blobs.filename ILIKE ?", "%#{escaped}%")
     end
     scope
   end

@@ -231,7 +231,7 @@ class Poll < ApplicationRecord
   scope :template, -> { kept.where('polls.template': true) }
   scope :closed, -> { kept.where("polls.closed_at IS NOT NULL") }
   scope :recent, -> { kept.where("polls.opened_at IS NOT NULL").where("polls.closed_at IS NULL or polls.closed_at > ?", 7.days.ago) }
-  scope :search_for, ->(fragment) { kept.where("polls.title ilike :fragment", fragment: "%#{fragment}%") }
+  scope :search_for, ->(fragment) { kept.where("polls.title ilike :fragment", fragment: "%#{sanitize_sql_like(fragment.to_s)}%") }
   scope :lapsed_but_not_closed, -> { kept.where(closed_at: nil).where("polls.opened_at IS NOT NULL OR polls.opening_at IS NOT NULL").where("polls.closing_at <= ?", Time.current) }
   scope :active_or_closed_after, ->(since) { kept.where("polls.closed_at IS NULL OR polls.closed_at > ?", since) }
   scope :closing_soon_not_published, ->(timeframe) do

@@ -98,12 +98,14 @@ class TopicItemsQuery
 
     %w(parent_id depth sequence_id position position_key).each do |name|
       records = records.where(name => params[name]) if params[name]
-      records = records.where("#{name} = ?", params["#{name}"]) if params["#{name}"]
       records = records.where("#{name} < ?", params["#{name}_lt"]) if params["#{name}_lt"]
       records = records.where("#{name} > ?", params["#{name}_gt"]) if params["#{name}_gt"]
       records = records.where("#{name} <= ?", params["#{name}_lte"]) if params["#{name}_lte"]
       records = records.where("#{name} >= ?", params["#{name}_gte"]) if params["#{name}_gte"]
-      records = records.where("#{name} like ?", params["#{name}_sw"]+"%") if params["#{name}_sw"]
+      if params["#{name}_sw"]
+        escaped = ActiveRecord::Base.sanitize_sql_like(params["#{name}_sw"].to_s)
+        records = records.where("#{name} like ?", "#{escaped}%")
+      end
     end
     records
   end

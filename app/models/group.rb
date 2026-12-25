@@ -89,17 +89,18 @@ class Group < ApplicationRecord
   scope :visible_to_public, -> { kept.where(is_visible_to_public: true) }
   scope :hidden_from_public, -> { kept.where(is_visible_to_public: false) }
   scope :mention_search, lambda { |q|
+    escaped = sanitize_sql_like(q.to_s)
     where("groups.name ilike :first OR groups.name ilike :other OR groups.handle ilike :first",
-          first: "#{q}%", other: "% #{q}%")
+          first: "#{escaped}%", other: "% #{escaped}%")
   }
-  scope :explore_search, ->(query) { where("name ilike :q or description ilike :q", q: "%#{query}%") }
+  scope :explore_search, ->(query) { where("name ilike :q or description ilike :q", q: "%#{sanitize_sql_like(query.to_s)}%") }
 
   scope :by_slack_team, ->(team_id) {
      joins(:identities)
     .where("(omniauth_identities.custom_fields->'slack_team_id')::jsonb ? :team_id", team_id: team_id)
   }
 
-  scope :search_for, ->(query) { where("name ilike :q", q: "%#{query}%") }
+  scope :search_for, ->(query) { where("name ilike :q", q: "%#{sanitize_sql_like(query.to_s)}%") }
 
   validates_presence_of :name
   validates :name, length: { maximum: 250 }
