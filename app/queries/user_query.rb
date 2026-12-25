@@ -58,9 +58,9 @@ class UserQuery
     end.flatten.uniq.compact
   end
 
-  def self.invitable_search(model:, actor:, q: nil, limit: 50, exclude_user_ids: [])
+  def self.invitable_search(model:, actor:, q: nil, limit: 50, exclude_user_ids: [], email: :exact)
     ids = relations(model: model, actor: actor).map do |rel|
-      rel.active.invitable_search(q).where.not(id: exclude_user_ids).limit(limit).pluck(:id)
+      rel.active.search(q, email: email).where.not(id: exclude_user_ids).limit(limit).pluck(:id)
     end.flatten.uniq.compact
     User.where(id: ids).order(:memberships_count).limit(50)
   end

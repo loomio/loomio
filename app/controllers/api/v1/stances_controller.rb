@@ -70,14 +70,11 @@ class Api::V1::StancesController < Api::V1::RestfulController
   def index
     instantiate_collection do |collection|
       if name = params[:name].presence
+        email_mode = current_user_is_admin? ? :prefix : :none
         collection = collection.
-          joins('LEFT OUTER JOIN users on stances.participant_id = users.id').
+          joins(:participant).
           where(latest: true, revoked_at: nil).
-          where("users.name ilike :first OR
-                 users.name ilike :last OR
-                 users.email ilike :first OR
-                 users.username ilike :first",
-                 first: "#{name}%", last: "% #{name}%")
+          merge(User.search(name, email: email_mode))
       end
 
       case params[:stance_filter]
@@ -105,7 +102,7 @@ class Api::V1::StancesController < Api::V1::RestfulController
     current_user.ability.authorize!(:add_voters, poll)
     voters = poll.voters_unmasked
     if query = params[:query].presence
-      voters = voters.invitable_search(query)
+      voters = voters.search(query, email: current_user_is_admin? ? :prefix : :exact)
     end
 
     self.collection_count = voters.count
@@ -202,6 +199,8 @@ class Api::V1::StancesController < Api::V1::RestfulController
   end
 
   def current_user_is_admin?
+    return false unless current_user.is_logged_in?
+
     poll = @poll || @stance&.poll || (resource.poll if resource.respond_to?(:poll))
     return false unless poll
 

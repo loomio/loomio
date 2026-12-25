@@ -14,7 +14,7 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
         params[key.gsub("_xids", "_ids")] = params[key].split('x').map(&:to_i)
         params.delete(key)
       end
-      filtered = MembershipQuery.search(chain: collection, params: params)
+      filtered = MembershipQuery.search(chain: collection, params: params, actor: current_user)
       case params[:sort]
       when 'oldest'
         filtered.order(Arel.sql('COALESCE(memberships.accepted_at, memberships.created_at) ASC, memberships.id ASC'))
@@ -77,11 +77,7 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
 
     query = params[:q].to_s.strip
     if query.present?
-      scope = scope.where(
-        "users.name ILIKE :first OR users.name ILIKE :last OR users.username ILIKE :first",
-        first: "#{query}%",
-        last: "% #{query}%"
-      )
+      scope = scope.search(query)
     end
 
     total = scope.count
@@ -242,7 +238,7 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
     group = Group.find(params.require(:group_id))
     current_user.ability.authorize! :set_weight, Membership.new(group: group)
     memberships = group.memberships.active.joins(:user)
-    memberships = memberships.merge(User.invitable_search(params[:q])) if params[:q].present?
+    memberships = memberships.merge(User.search(params[:q], email: :prefix)) if params[:q].present?
     total = memberships.count
     rows = page_collection_bounded(memberships.includes(user: {uploaded_avatar_attachment: :blob})
       .order('users.name, memberships.id')).map do |membership|

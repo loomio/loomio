@@ -158,18 +158,33 @@ class User < ApplicationRecord
   scope :coordinators, -> { joins(:memberships).where('memberships.admin = ?', true).group('users.id') }
   scope :verified, -> { where(email_verified: true) }
   scope :unverified, -> { where(email_verified: false) }
-  scope :mention_search, lambda { |q|
-    where("users.name ilike :first OR
-           users.name ilike :other OR
-           users.username ilike :first",
-          first: "#{q}%", other: "% #{q}%")
-  }
-  scope :invitable_search, lambda { |q|
-    where("users.name ilike :first OR
-           users.name ilike :other OR
-           users.username ilike :first OR
-           users.email ilike :first",
-          first: "#{q}%", other: "% #{q}%")
+  # Search users by name and username. Email matching is off by default so
+  # non-admin callers cannot turn a search endpoint into an email oracle;
+  # pass email: :exact for non-admin inviters or email: :prefix for admins.
+  scope :search, lambda { |q, email: :none|
+    next all if q.blank?
+
+    escaped = sanitize_sql_like(q.to_s)
+    bindings = { first: "#{escaped}%", other: "% #{escaped}%" }
+    clauses = [
+      "users.name ilike :first",
+      "users.name ilike :other",
+      "users.username ilike :first"
+    ]
+
+    case email
+    when :none
+      # Name and username only.
+    when :exact
+      clauses << "LOWER(users.email) = LOWER(:exact)"
+      bindings[:exact] = q.to_s.strip
+    when :prefix
+      clauses << "users.email ilike :first"
+    else
+      raise ArgumentError, "Unknown email search mode: #{email.inspect}"
+    end
+
+    where(clauses.join(" OR "), bindings)
   }
   scope :visible_by, ->(user) { distinct.active.verified.joins(:memberships).where("memberships.group_id": user.group_ids).where.not(id: user.id) }
   scope :humans, -> { where(bot: false) }

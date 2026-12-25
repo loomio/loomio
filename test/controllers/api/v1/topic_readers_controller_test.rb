@@ -189,4 +189,59 @@ class Api::V1::TopicReadersControllerTest < ActionController::TestCase
     assert_response :success
     assert_not_nil guest_reader.reload.revoked_at
   end
+
+  test "index blocks email and LIKE wildcard probes for guests, logged-out visitors, and non-admins" do
+    victim = User.create!(
+      name: "Vera Victim",
+      username: "veravictim",
+      email: "secret.handle@confidential.example.org",
+      email_verified: true
+    )
+    @group.add_member!(victim, inviter: @admin)
+    TopicReader.for(user: victim, topic: @discussion.topic).save!
+    @discussion.topic.add_guest!(@alien, @admin)
+
+    # Guest on a private thread cannot match by email prefix, exact email, or LIKE wildcards.
+    sign_in @alien
+    [ "%@confidential.example.org", "secret.handle", victim.email, "_ecret%" ].each do |probe|
+      get :index, params: { topic_id: @discussion.topic_id, query: probe }
+      assert_response :success
+      assert_empty response.parsed_body.fetch("topic_readers"), "expected no match for guest probe #{probe.inspect}"
+    end
+
+    get :index, params: { topic_id: @discussion.topic_id, query: "Vera" }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("topic_readers").pluck("user_id"), victim.id
+
+    # Topic admin can still search by email prefix, while LIKE wildcards are escaped.
+    sign_in @admin
+    get :index, params: { topic_id: @discussion.topic_id, query: "secret.handle" }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("topic_readers").pluck("user_id"), victim.id
+
+    get :index, params: { topic_id: @discussion.topic_id, query: "%@confidential.example.org" }
+    assert_response :success
+    assert_empty response.parsed_body.fetch("topic_readers")
+
+    # Logged-out visitor on a public thread cannot match by email or LIKE wildcards.
+    public_group = groups(:public_group)
+    public_group.add_admin!(@admin)
+    public_group.add_member!(victim, inviter: @admin)
+    public_discussion = DiscussionService.create(
+      params: { title: "Public thread", description: "Public body", group_id: public_group.id, private: false },
+      actor: @admin
+    )
+    TopicReader.for(user: victim, topic: public_discussion.topic).save!
+
+    sign_out @admin
+    [ "%@confidential.example.org", "secret.handle", victim.email ].each do |probe|
+      get :index, params: { topic_id: public_discussion.topic_id, query: probe }
+      assert_response :success
+      assert_empty response.parsed_body.fetch("topic_readers"), "expected no match for signed-out probe #{probe.inspect}"
+    end
+
+    get :index, params: { topic_id: public_discussion.topic_id, query: "Vera" }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("topic_readers").pluck("user_id"), victim.id
+  end
 end

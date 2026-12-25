@@ -12,7 +12,7 @@ class MembershipQuery
     )
   end
 
-  def self.search(chain: start, params:)
+  def self.search(chain: start, params:, actor: nil)
     if group = Group.find_by(id: params[:group_id])
       group_ids = case params[:subgroups]
         when 'mine', 'all'
@@ -42,15 +42,59 @@ class MembershipQuery
 
     query = params[:q].to_s
     if query.length > 0
-      chain = chain.where("users.name ilike :first OR users.name ilike :last OR
-                           users.email ilike :first OR
-                           users.username ilike :first OR
-                           memberships.title ilike :contains",
-                           first: "#{query}%",
-                           last: "% #{query}%",
-                           contains: "%#{query}%")
+      escaped = ActiveRecord::Base.sanitize_sql_like(query)
+      conditions = [
+        "users.name ilike :first",
+        "users.name ilike :last",
+        "users.username ilike :first",
+        "memberships.title ilike :contains"
+      ]
+      bindings = {
+        first: "#{escaped}%",
+        last: "% #{escaped}%",
+        contains: "%#{escaped}%"
+      }
+
+      email_conditions, email_bindings = email_search_conditions(query: query, group_ids: group_ids, actor: actor)
+      conditions.concat(email_conditions)
+      bindings.merge!(email_bindings)
+
+      chain = chain.where(conditions.join(" OR "), bindings)
     end
 
     chain
   end
+
+  # Prefix email search is limited to group admins and rows the actor
+  # invited (matching MembershipSerializer email visibility). Non-admin
+  # inviters can still look up an existing member by exact email address
+  # without gaining a character-by-character prefix oracle.
+  def self.email_search_conditions(query:, group_ids:, actor:)
+    return [ [], {} ] unless actor&.is_logged_in?
+
+    conditions = [ "(memberships.inviter_id = :actor_id AND users.email ilike :first)" ]
+    bindings = { actor_id: actor.id }
+
+    admin_group_ids = actor.adminable_group_ids
+    if admin_group_ids.any?
+      conditions << "(memberships.group_id IN (:admin_group_ids) AND users.email ilike :first)"
+      bindings[:admin_group_ids] = admin_group_ids
+    end
+
+    exact_email = query.strip
+    if exact_email.include?("@")
+      candidate_group_ids = (group_ids || actor.group_ids) - admin_group_ids
+      invitable_group_ids = Group.where(id: candidate_group_ids)
+                                 .select { |candidate| actor.can?(:invite_people, candidate) }
+                                 .map(&:id)
+      if invitable_group_ids.any?
+        conditions << "(memberships.group_id IN (:invitable_group_ids) AND LOWER(users.email) = LOWER(:exact_email))"
+        bindings[:invitable_group_ids] = invitable_group_ids
+        bindings[:exact_email] = exact_email
+      end
+    end
+
+    [ conditions, bindings ]
+  end
+  private_class_method :email_search_conditions
 end

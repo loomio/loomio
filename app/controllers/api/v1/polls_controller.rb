@@ -229,7 +229,7 @@ class Api::V1::PollsController < Api::V1::RestfulController
   # Callers join from the poll's voters to users, so name searches start from
   # the poll's electorate rather than scanning every user.
   def voters_matching_name
-    @show_voter_email ? User.invitable_search(params[:name]) : User.mention_search(params[:name])
+    User.search(params[:name], email: @show_voter_email ? :prefix : :none)
   end
 
   # Membership and invitation details are for the group's members and the

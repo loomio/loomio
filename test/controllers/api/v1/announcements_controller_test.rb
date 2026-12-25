@@ -1597,4 +1597,49 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
     end
     assert_response :forbidden
   end
+
+  test "search restricts email prefix matching to admins and uses exact email matching for non-admin inviters" do
+    victim = User.create!(
+      name: "Vera Announce",
+      username: "veraannounce",
+      email: "announce.secret@confidential.example.org",
+      email_verified: true
+    )
+    @group.add_member!(victim, inviter: @admin)
+
+    # Non-admin member who cannot invite cannot match by email prefix, wildcard, or exact email.
+    @group.update!(members_can_add_members: false, members_can_add_guests: false, members_can_announce: true)
+    sign_in users(:user)
+    [ "%@confidential.example.org", "announce.secret", victim.email ].each do |probe|
+      get :search, params: { group_id: @group.id, q: probe, existing_only: 1 }
+      assert_response :success
+      assert_empty response.parsed_body.fetch("users"), "expected no match for non-inviter probe #{probe.inspect}"
+    end
+
+    get :search, params: { group_id: @group.id, q: "Vera", existing_only: 1 }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("users").pluck("id"), victim.id
+
+    # Non-admin member who can invite gets exact email lookup, but no prefix or wildcard oracle.
+    @group.update!(members_can_add_members: true)
+    [ "%@confidential.example.org", "announce.secret" ].each do |probe|
+      get :search, params: { group_id: @group.id, q: probe, existing_only: 1 }
+      assert_response :success
+      assert_empty response.parsed_body.fetch("users"), "expected no prefix match for inviter probe #{probe.inspect}"
+    end
+
+    get :search, params: { group_id: @group.id, q: victim.email, existing_only: 1 }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("users").pluck("id"), victim.id
+
+    # Group admin gets prefix email search, with LIKE wildcards escaped.
+    sign_in @admin
+    get :search, params: { group_id: @group.id, q: "announce.secret", existing_only: 1 }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("users").pluck("id"), victim.id
+
+    get :search, params: { group_id: @group.id, q: "%@confidential.example.org", existing_only: 1 }
+    assert_response :success
+    assert_empty response.parsed_body.fetch("users")
+  end
 end

@@ -1116,6 +1116,59 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
     assert_equal "9.5", admin_weights[@admin.id.to_s]
   end
 
+  test "index blocks email and LIKE wildcard probes for logged-out visitors, guests, and non-admins" do
+    victim = User.create!(
+      name: "Vera Voter",
+      username: "veravoter",
+      email: "voter.secret@confidential.example.org",
+      email_verified: true
+    )
+    public_group = groups(:public_group)
+    public_group.add_admin!(@admin)
+    public_group.add_member!(@user, inviter: @admin)
+    public_group.add_member!(victim, inviter: @admin)
+    public_poll = PollService.create(
+      params: {
+        title: "Public stance search poll",
+        poll_type: "proposal",
+        group_id: public_group.id,
+        private: false,
+        poll_option_names: ["Agree", "Disagree"],
+        opening_at: Time.current,
+        closing_at: 2.days.from_now
+      },
+      actor: @admin
+    )
+
+    # Logged-out visitor on a public poll cannot probe by email or wildcards.
+    sign_out @admin
+    [ "%@confidential.example.org", "voter.secret", victim.email, "_oter%" ].each do |probe|
+      get :index, params: { poll_id: public_poll.id, name: probe }
+      assert_response :success
+      assert_empty response.parsed_body.fetch("stances"), "expected no match for signed-out probe #{probe.inspect}"
+    end
+
+    get :index, params: { poll_id: public_poll.id, name: "Vera" }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("stances").pluck("participant_id"), victim.id
+
+    # Non-admin member cannot probe by email either.
+    sign_in @user
+    get :index, params: { poll_id: public_poll.id, name: "voter.secret" }
+    assert_response :success
+    assert_empty response.parsed_body.fetch("stances")
+
+    # Poll admin can still search by email prefix, with LIKE wildcards escaped.
+    sign_in @admin
+    get :index, params: { poll_id: public_poll.id, name: "voter.secret" }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("stances").pluck("participant_id"), victim.id
+
+    get :index, params: { poll_id: public_poll.id, name: "%@confidential.example.org" }
+    assert_response :success
+    assert_empty response.parsed_body.fetch("stances")
+  end
+
   private
 
   def create_detached_anonymous_poll
