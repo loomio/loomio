@@ -1,0 +1,5 @@
+---
+ignore:
+  # Patched in css_parser 3.7.0/3.8.0 (premailer/css_parser#201, #204);
+  # remove once ruby-advisory-db records patched_versions >= 3.7.0.
+  - CVE-2026-152881

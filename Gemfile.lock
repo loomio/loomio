@@ -147,7 +147,7 @@ GEM
     bigdecimal (4.1.3)
     bindata (2.5.1)
     bindex (0.8.1)
-    bootsnap (1.27.0)
+    bootsnap (1.27.1)
       msgpack (~> 1.5)
     brakeman (8.1.1)
       racc
@@ -171,7 +171,7 @@ GEM
       bigdecimal
       rexml
     crass (1.0.10)
-    css_parser (3.3.0)
+    css_parser (3.8.0)
       addressable
       base64
       ssrf_filter (~> 1.5)
@@ -412,7 +412,6 @@ GEM
     mini_magick (5.4.0)
       logger
     mini_mime (1.1.5)
-    mini_portile2 (2.8.9)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
@@ -443,9 +442,6 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     nio4r (2.7.5)
-    nokogiri (1.19.7)
-      mini_portile2 (~> 2.8.2)
-      racc (~> 1.4)
     nokogiri (1.19.7-aarch64-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.19.7-aarch64-linux-musl)
@@ -515,7 +511,7 @@ GEM
       activesupport (>= 7.0.0)
       rack
     pstore (0.3.0)
-    psych (5.5.0)
+    psych (5.5.5)
       date
       stringio
     public_suffix (7.1.0)
@@ -556,7 +552,7 @@ GEM
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
