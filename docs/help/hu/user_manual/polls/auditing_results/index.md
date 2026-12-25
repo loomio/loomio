@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 5360ae765c4f6800
-  before-voting-opens: e26b1ed041813325
-  what-every-audit-checks: d8da3719712af624
-  who-can-audit: a611d247046a8d3d
+  introduction: 2e24c2a2604710c4
+  before-voting-opens: 5cd597fb48d412cc
+  who-can-audit: 9e4a74e8bf5beb74
   named-polls: 5a5a4d8630674b9a
   anonymous-unweighted-polls: 7c79f0d9ff990684
   anonymous-weighted-polls: 1bc01ffd36234cf8
   stv-elections: 87143fff2d6d7775
   scope-of-audit: 52c7ed43d355cf9b
+  auditing-tools: ff3a21a07493fc17
 title: Szavazási eredmények auditálása
 title_source: e2e498696f185576
 title_generated: c633bdb96348ea55
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Hogyan ellenőrizd a jogosult szavazókat, a rögzített szavazati súlyokat, a részvételi összesítéseket és az eredményeket névvel ellátott, névtelen, súlyozott és STV-szavazások esetén a Loomióban. -->
 
-Egy szavazás lezárása után a **Szavazatok** oldal és a Loomio táblázatexportjai segítségével ellenőrizheted, ki volt jogosult szavazni, meggyőződhetsz arról, hogy a kiadott, leadott és le nem adott összesítések egyeznek, és hitelesítheted a közzétett eredményeket.
+A Loomio beépített eszközöket biztosít a tagok és az adminisztrátorok számára annak ellenőrzésére, hogy ki volt jogosult szavazni, a kiadott, leadott és le nem adott összesítések egyezésének megerősítésére, valamint a közzétett eredmények hitelesítésére.
 
-Az auditálás módja attól függ, hogy a szavazás névvel ellátott vagy [névtelen](/en/user_manual/polls/anonymous_voting), engedélyezve van-e a [súlyozott szavazás](/en/user_manual/polls/weighted_voting), illetve hogy a szavazás [STV-választás](/en/user_manual/polls/stv)-e.
+Az auditálás mélysége attól függ, hogy a szavazás névvel ellátott vagy [névtelen](/en/user_manual/polls/anonymous_voting), engedélyezve van-e a [súlyozott szavazás](/en/user_manual/polls/weighted_voting), illetve hogy a szavazás [STV-választás](/en/user_manual/polls/stv)-e.
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## A szavazás megnyitása előtt
+## Auditálási eszközök
 
-Hivatalos szavazások, bizottságok vagy éves közgyűlések esetén készítsd elő a szavazói névsort a szavazás megkezdése előtt:
+A legtöbb audit a Loomio két felületét – a **Szavazatok** oldalt és a szavazás táblázatexportjait – használja, két opcionális exporttal kiegészítve a szavazás előtti ellenőrzéshez és az STV-választásokhoz:
 
-1. Hozd létre a szavazást, és válaszd a **Mentés piszkozatként (megnyitás később)** lehetőséget, vagy ütemezz egy jövőbeli nyitási időpontot a 3. lépésben (**Nyitás és lezárás**).
-2. Nyisd meg a **Szavazók kezelése** részt a jogosult szavazók ellenőrzéséhez és az egyéni szavazati súlyok beállításához.
-3. Válaszd a **Szavazói névsor exportálása (XLSX)** vagy a **Szavazói névsor exportálása (CSV)** lehetőséget, hogy elments egy másolatot a jogosult szavazókról és a beállított súlyaikról a szavazás megkezdése előtt.
-4. Kérj meg egy szavazatszámlálót vagy egy másik adminisztrátort, hogy ellenőrizze az exportált névsort és erősítse meg a kiadott szavazati súlyok összegét.
-5. Nyisd meg a szavazást, amint a névsort jóváhagytátok.
-
-Névtelen szavazásoknál a névtelenség, a súlyozott szavazás, a szavazók eltávolítása és a meglévő szavazati súlyok a szavazás megnyitásakor véglegesen zárolásra kerülnek. Az adminok a szavazás nyitva tartása alatt továbbra is hozzáadhatnak szavazókat, és a lezárás előtt bármikor exportálhatják az aktuális szavazói névsort; a lezárás előtti szavazói névsor soha nem tartalmazza, hogy bárki szavazott-e, sem bármilyen eredményt.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Mit ellenőriz minden audit
-
-Nyisd meg a lezárt szavazást, és válaszd a **Szavazatok megtekintése** lehetőséget, vagy töltsd le a szavazás **XLSX** vagy **CSV** exportját a **Szavazatok megtekintése** oldalról vagy a szavazás menüjéből. Minden audit három dolgot ellenőriz:
-
-- **Jogosultság és eredet:** Nézd át a **Szavazók** listát, hogy meggyőződj róla, minden felsorolt személy jogosult volt szavazni. A csoporttagok és a szavazás szavazói látják, mikor csatlakozott az egyes személy a csoporthoz, ki hívta meg, és mikor; a szavazás megnyitása után hozzáadott szavazók **Megnyitás után hozzáadva** jelölést kapnak (az exportokban `added_after_open`). A csoport adminok az e-mail-címeket is látják az azonos nevű személyek megkülönböztetéséhez.
-- **Kiadott, leadott és le nem adott összesítések:** Ellenőrizd, hogy a szavazók létszámánál `cast + not voted = issued`, valamint (ha a súlyozott szavazás engedélyezve van) `cast weight + uncast weight = eligible weight`.
-- **Határozatképesség és szavazati arány szabályai:** Ellenőrizd a szavazás nyitási és zárási időpontját, a határozatképességi küszöböt, valamint azt, hogy teljesült-e a határozatképesség az export **Szavazás** munkalapján.
+- **A Szavazatok oldal (`View votes`):** Megjeleníti a kiadott, leadott és nem szavazott összesítéseket (súlyozott szavazásoknál a szavazati súlyok összesítésével együtt), felsorol minden jogosult szavazót azzal együtt, hogy ki hívta meg őket és mikor csatlakoztak, megjelöli a szavazás megnyitása után hozzáadott személyeket (**Megnyitás után hozzáadva**), valamint lehetővé teszi a keresést és a szűrést a **Szavazott** és a **Nem szavazott** állapot alapján.
+- **Táblázatexportok (`XLSX` és `CSV`):** A **Szavazatok megtekintése** oldalról vagy a szavazás menüjéből érhetők el a szavazás lezárása után (vagy névvel ellátott szavazásoknál akkor is, amikor az eredmények láthatók). Minden fájl három szakaszt vagy munkalapot tartalmaz: **Szavazás** (beállítások, nyitási és lezárási időpontok, határozatképesség, valamint kiadott, leadott és le nem adott összesítések), **Lehetőségek** (a kiszámított eredmények), valamint **Szavazatok** (névvel ellátott szavazásoknál) vagy **Szavazók** (lezárt névtelen szavazásoknál), így közvetlenül ellenőrizheted az összegeket Excelben vagy Google Táblázatokban.
+- **Szavazás előtti szavazói névsor exportja (`XLSX` és `CSV`):** A szavazás adminok számára érhető el a **Szavazók kezelése** részben a szavazás lezárása előtt, hogy egy szavazatszámláló vagy egy másik adminisztrátor ellenőrizhesse a jogosult szavazókat és a beállított szavazati súlyokat a szavazás megkezdése előtt. Soha nem tartalmazza, hogy bárki szavazott-e, sem bármilyen eredményt.
+- **BLT szavazólap-export (csak STV-választás esetén):** A **Szavazatok megtekintése** oldalról vagy a szavazás menüjéből érhető el egy STV-választás lezárása után. A szavazók személyazonossága nélkül, csoportosítva listázza a jelöltek rangsorolását, így bárki újraszámolhatja a választást egy független STV-számláló eszközzel.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Bárki, aki megtekintheti egy lezárt szavazás eredményeit, megnyithatja a **S
 
 - **Részvételi állapot (ki szavazott):** Névtelen szavazásoknál az, hogy az egyes személyek szavaztak-e (`vote_cast`), csak akkor jelenik meg, ha elegendő különböző személy vett részt: legalább a szavazás határozatképességi küszöbe (szavazók számában mérve), egyébként a jogosult szavazók legalább fele, de soha nem kevesebb mint három szavazó.
 - **Egyéni szavazati súlyok:** Névvel ellátott súlyozott szavazásoknál mindenki, aki láthatja a szavazatokat, látja az egyes szavazók súlyát is. Lezárt névtelen súlyozott szavazásoknál az adminok és a tagok azonos hozzáféréssel rendelkeznek az eredményekhez és az auditadatokhoz: amint a részvételi küszöb teljesül, minden csoporttag, szavazó és szavazás admin látja minden szavazó rögzített súlyát, így bárki eljárhat szavazatszámlálóként és ellenőrizheti a súlyozott összegeket. E küszöb alatt minden szavazó csak a saját súlyát látja. Azok a látogatók, akik egy nyilvános szavazáson sem nem csoporttagok, sem nem szavazók, csak a neveket látják.
-- **E-mail-címek:** Csak a csoport adminok számára jelennek meg.
+- **E-mail-címek:** Csak a csoport adminok számára jelennek meg, az azonos nevű személyek megkülönböztetéséhez.
+
+<!-- translation-section: before-voting-opens -->
+
+## A szavazás megnyitása előtt
+
+Hivatalos szavazások, bizottságok vagy éves közgyűlések esetén készítsd elő és mentsd el a szavazói névsort a szavazás megkezdése előtt:
+
+1. Hozd létre a szavazást, és válaszd a **Mentés piszkozatként (megnyitás később)** lehetőséget, vagy ütemezz egy jövőbeli nyitási időpontot a 3. lépésben (**Nyitás és lezárás**).
+2. Nyisd meg a **Szavazók kezelése** részt a jogosult szavazók ellenőrzéséhez és az egyéni szavazati súlyok beállításához.
+3. Válaszd a **Szavazói névsor exportálása (XLSX)** vagy a **Szavazói névsor exportálása (CSV)** lehetőséget, hogy elments egy másolatot a jogosult szavazókról és a beállított súlyaikról a szavazás megkezdése előtt.
+4. Kérj meg egy szavazatszámlálót vagy egy másik adminisztrátort, hogy ellenőrizze az exportált névsort és erősítse meg a kiadott szavazati súlyok összegét.
+5. Nyisd meg a szavazást, amint a névsort jóváhagytátok.
+
+Névtelen szavazásoknál a névtelenség, a súlyozott szavazás, a szavazók eltávolítása és a meglévő szavazati súlyok a szavazás megnyitásakor véglegesen zárolásra kerülnek. Az adminok a szavazás nyitva tartása alatt továbbra is hozzáadhatnak szavazókat, és a lezárás előtt bármikor exportálhatják az aktuális szavazói névsort; a lezárás előtti szavazói névsor soha nem tartalmazza, hogy bárki szavazott-e, sem bármilyen eredményt.
 
 <!-- translation-section: named-polls -->
 

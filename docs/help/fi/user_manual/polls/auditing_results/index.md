@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: '05399b30fc517541'
-  before-voting-opens: c685a2d2924b933f
-  what-every-audit-checks: b36043cf4335d9e0
-  who-can-audit: e01984ddbff628ff
+  introduction: ed51538967e3163f
+  before-voting-opens: 89adcbdc13543b00
+  who-can-audit: dbee121f02e6cf9b
   named-polls: 3323d32d33f29e8c
   anonymous-unweighted-polls: 9c90db4380b3da8e
   anonymous-weighted-polls: 47ab6b702ac5ef06
   stv-elections: 40c4535c1740bb39
   scope-of-audit: f8681371824c666e
+  auditing-tools: 40c53963b736cdaf
 title: Kyselyn tulosten tarkastaminen
 title_source: e2e498696f185576
 title_generated: d6b50b9fbc92ce84
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Näin tarkistat äänioikeutetut äänestäjät, lukitut äänipainot, osallistumismäärät ja tulokset nimellisissä, anonyymeissa, painotetuissa ja STV-kyselyissä Loomiossa. -->
 
-Kun kysely on sulkeutunut, voit tarkistaa ketkä olivat äänioikeutettuja, varmistaa että myönnettyjen, annettujen ja käyttämättömien äänten summat täsmäävät sekä tarkistaa julkaistut tulokset **Äänet**-sivun ja Loomion taulukkovientien avulla.
+Loomio tarjoaa jäsenille ja ylläpitäjille sisäänrakennetut työkalut, joilla voi tarkistaa, ketkä olivat äänioikeutettuja, varmistaa, että myönnettyjen, annettujen ja käyttämättömien äänten summat täsmäävät, sekä tarkistaa julkaistut tulokset.
 
-Tarkastuksen kulku riippuu siitä, onko kysely nimellinen vai [anonyymi](/en/user_manual/polls/anonymous_voting), onko [painotettu äänestys](/en/user_manual/polls/weighted_voting) käytössä ja onko kysely [STV-vaalit](/en/user_manual/polls/stv).
+Tarkastuksen laajuus riippuu siitä, onko kysely nimellinen vai [anonyymi](/en/user_manual/polls/anonymous_voting), onko [painotettu äänestys](/en/user_manual/polls/weighted_voting) käytössä ja onko kysely [STV-vaalit](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Ennen äänestyksen avaamista
+## Tarkastustyökalut
 
-Virallisissa äänestyksissä, valiokunnissa ja vuosikokouksissa äänestäjäluettelo kannattaa valmistella ennen äänestyksen alkamista:
+Useimmissa tarkastuksissa käytetään kahta paikkaa Loomiossa – **Äänet**-sivua ja kyselyn taulukkovientejä – sekä kahta valinnaista vientiä äänestystä edeltävää tarkistusta ja STV-vaaleja varten:
 
-1. Luo kysely ja valitse **Tallenna luonnoksena (avaa myöhemmin)** tai ajasta tuleva avautumisaika vaiheessa 3 (**Avaa ja sulje**).
-2. Avaa **Hallitse äänestäjiä** tarkistaaksesi äänioikeutetut äänestäjät ja muokataksesi yksittäisiä äänipainoja.
-3. Valitse **Vie äänestäjäluettelo (XLSX)** tai **Vie äänestäjäluettelo (CSV)** tallentaaksesi kopion äänioikeutetuista äänestäjistä ja heidän määritetyistä äänipainoistaan ennen äänestyksen alkamista.
-4. Pyydä ääntenlaskijaa tai toista ylläpitäjää tarkistamaan viety luettelo ja vahvistamaan myönnettyjen äänipainojen kokonaismäärä.
-5. Avaa äänestys, kun luettelosta on sovittu.
-
-Anonyymeissa kyselyissä anonyymiys, painotettu äänestys, äänestäjien poistaminen ja olemassa olevat äänipainot lukittuvat pysyvästi heti kun äänestys avataan. Ylläpitäjät voivat silti lisätä äänestäjiä äänestyksen ollessa auki ja viedä nykyisen äänestäjäluettelon milloin tahansa ennen sulkemista; ennen sulkemista viety äänestäjäluettelo ei koskaan sisällä tietoa siitä, onko kukaan äänestänyt, eikä tuloksia.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Mitä jokaisessa tarkastuksessa tarkistetaan
-
-Avaa suljettu kysely ja valitse **Näytä äänet**, tai lataa kyselyn **XLSX**- tai **CSV**-vienti **Näytä äänet** -sivulta tai kyselyvalikosta. Jokaisessa tarkastuksessa tarkistetaan kolme asiaa:
-
-- **Äänioikeus ja alkuperä:** Käy läpi **Äänestäjät**-luettelo varmistaaksesi, että jokaisella listatulla henkilöllä oli oikeus äänestää. Ryhmän jäsenet ja kyselyn äänestäjät näkevät, milloin kukin liittyi ryhmään, kuka hänet kutsui ja milloin kutsu lähetettiin; äänestyksen avaamisen jälkeen lisätyt äänestäjät on merkitty merkinnällä **Lisätty avaamisen jälkeen** (viennissä `added_after_open`). Ryhmän ylläpitäjät näkevät myös sähköpostiosoitteet samannimisten henkilöiden erottamiseksi.
-- **Myönnettyjen, annettujen ja käyttämättömien äänten summat:** Varmista, että äänestäjämäärälle pätee `cast + not voted = issued` ja (kun painotettu äänestys on käytössä) että `cast weight + uncast weight = eligible weight`.
-- **Päätösvaltaisuus- ja ääniosuussäännöt:** Tarkista viennin **Kysely**-välilehdeltä kyselyn avautumis- ja sulkeutumisajat, päätösvaltaisuusraja ja se, täyttyikö päätösvaltaisuus.
+- **Äänet-sivu (`View votes`):** Näyttää myönnettyjen, annettujen ja äänestämättä jätettyjen äänten summat (mukaan lukien äänipainojen summat painotetuissa kyselyissä), listaa jokaisen äänioikeutetun äänestäjän sekä tiedon siitä, kuka hänet kutsui ja milloin hän liittyi, merkitsee kaikki äänestyksen avaamisen jälkeen lisätyt (**Lisätty avaamisen jälkeen**) ja antaa sinun hakea tai suodattaa tilan **Äänesti** ja **Ei äänestänyt** mukaan.
+- **Taulukkoviennit (`XLSX` ja `CSV`):** Saatavilla **Näytä äänet** -näkymästä tai kyselyvalikosta äänestyksen sulkeuduttua (tai tulosten ollessa näkyvissä nimellisissä kyselyissä). Jokainen tiedosto sisältää kolme osiota tai välilehteä: **Kysely** (määritykset, avautumis- ja sulkeutumisajat, päätösvaltaisuus sekä myönnettyjen, annettujen ja käyttämättömien äänten summat), **Vaihtoehdot** (lasketut tulokset) ja **Äänet** (nimelliset kyselyt) tai **Äänestäjät** (suljetut anonyymit kyselyt), jotta voit tarkistaa summat suoraan Excelissä tai Google Sheetsissä.
+- **Äänestystä edeltävä äänestäjäluettelon vienti (`XLSX` ja `CSV`):** Kyselyn ylläpitäjien saatavilla kohdassa **Hallitse äänestäjiä** ennen kyselyn sulkeutumista, jotta tarkastaja tai toinen ylläpitäjä voi tarkistaa äänioikeutetut äänestäjät ja määritetyt äänipainot ennen äänestyksen alkamista. Se ei koskaan sisällä tietoa siitä, onko kukaan äänestänyt, eikä tuloksia.
+- **BLT-äänestyslippuvienti (vain STV-vaalit):** Saatavilla **Näytä äänet** -näkymästä tai kyselyvalikosta STV-vaalien sulkeuduttua. Listaa ryhmitellyt ehdokasjärjestykset ilman äänestäjien henkilöllisyyksiä, jotta kuka tahansa voi laskea vaalit uudelleen itsenäisessä STV-laskentatyökalussa.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Jokainen, joka voi nähdä suljetun kyselyn tulokset, voi avata **Näytä ääne
 
 - **Osallistumistila (kuka äänesti):** Anonyymeissa kyselyissä tieto siitä, äänestikö kukin henkilö (`vote_cast`), näytetään vasta kun riittävän moni eri henkilö on osallistunut: vähintään kyselyn päätösvaltaisuuden verran (äänestäjissä mitattuna), muutoin vähintään puolet äänioikeutetuista äänestäjistä, eikä koskaan alle kolmea äänestäjää.
 - **Yksittäiset äänipainot:** Nimellisissä painotetuissa kyselyissä jokainen äänet näkevä näkee kunkin äänestäjän äänipainon. Suljetuissa anonyymeissa painotetuissa kyselyissä ylläpitäjillä ja jäsenillä on sama pääsy tuloksiin ja tarkastustietoihin: kun osallistumisraja täyttyy, jokainen ryhmän jäsen, kyselyn äänestäjä ja kyselyn ylläpitäjä näkee jokaisen äänestäjän lukitun äänipainon, jotta kuka tahansa voi toimia tarkastajana ja vahvistaa painotetut summat. Ennen tämän rajan täyttymistä kukin äänestäjä näkee vain oman äänipainonsa. Vierailijat, jotka eivät ole ryhmän jäseniä eivätkä äänestäjiä julkisessa kyselyssä, näkevät vain nimet.
-- **Sähköpostiosoitteet:** Näytetään vain ryhmän ylläpitäjille.
+- **Sähköpostiosoitteet:** Näytetään vain ryhmän ylläpitäjille, jotta samannimiset henkilöt voidaan erottaa toisistaan.
+
+<!-- translation-section: before-voting-opens -->
+
+## Ennen äänestyksen avaamista
+
+Virallisissa äänestyksissä, valiokunnissa ja vuosikokouksissa äänestäjäluettelo kannattaa valmistella ja tallentaa ennen äänestyksen alkamista:
+
+1. Luo kysely ja valitse **Tallenna luonnoksena (avaa myöhemmin)** tai ajasta tuleva avautumisaika vaiheessa 3 (**Avaa ja sulje**).
+2. Avaa **Hallitse äänestäjiä** tarkistaaksesi äänioikeutetut äänestäjät ja muokataksesi yksittäisiä äänipainoja.
+3. Valitse **Vie äänestäjäluettelo (XLSX)** tai **Vie äänestäjäluettelo (CSV)** tallentaaksesi kopion äänioikeutetuista äänestäjistä ja heidän määritetyistä äänipainoistaan ennen äänestyksen alkamista.
+4. Pyydä ääntenlaskijaa tai toista ylläpitäjää tarkistamaan viety luettelo ja vahvistamaan myönnettyjen äänipainojen kokonaismäärä.
+5. Avaa äänestys, kun luettelosta on sovittu.
+
+Anonyymeissa kyselyissä anonyymiys, painotettu äänestys, äänestäjien poistaminen ja olemassa olevat äänipainot lukittuvat pysyvästi heti kun äänestys avataan. Ylläpitäjät voivat silti lisätä äänestäjiä äänestyksen ollessa auki ja viedä nykyisen äänestäjäluettelon milloin tahansa ennen sulkemista; ennen sulkemista viety äänestäjäluettelo ei koskaan sisällä tietoa siitä, onko kukaan äänestänyt, eikä tuloksia.
 
 <!-- translation-section: named-polls -->
 

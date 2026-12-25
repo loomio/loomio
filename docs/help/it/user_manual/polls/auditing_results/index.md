@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 635c0c713cc36c7d
-  before-voting-opens: 18e53e092eaf73fd
-  what-every-audit-checks: 492d103e1597f573
-  who-can-audit: a88b119b437ec932
+  introduction: 153737163e333b5c
+  before-voting-opens: b2ece3531465c5d3
+  who-can-audit: 2c59827122256904
   named-polls: 17d700db212bcf72
   anonymous-unweighted-polls: 9da1dd3843dae12d
   anonymous-weighted-polls: ff67745b97c3f479
   stv-elections: 07a7bf6e39bcd9a3
   scope-of-audit: 12c1a9b73425ba0a
+  auditing-tools: 6d45e587970782f8
 title: Verifica dei risultati dei sondaggi
 title_source: e2e498696f185576
 title_generated: ba25b3fd5a3b3ade
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Come verificare gli elettori aventi diritto, i pesi di voto bloccati, i totali di partecipazione e i risultati per i sondaggi palesi, anonimi, ponderati ed STV in Loomio. -->
 
-Dopo la chiusura di un sondaggio, puoi controllare chi aveva diritto di voto, confermare che i totali dei voti emessi, espressi e non espressi coincidano e verificare i risultati pubblicati utilizzando la pagina **Voti** e le esportazioni in formato foglio di calcolo di Loomio.
+Loomio offre a membri e amministratori strumenti integrati per controllare chi aveva diritto di voto, confermare che i totali dei voti emessi, espressi e non espressi coincidano e verificare i risultati pubblicati.
 
-Il modo in cui funziona una verifica dipende dal fatto che il sondaggio sia palese o [anonimo](/en/user_manual/polls/anonymous_voting), che il [voto ponderato](/en/user_manual/polls/weighted_voting) sia abilitato e che il sondaggio sia un'[Elezione (STV)](/en/user_manual/polls/stv).
+Fin dove può arrivare una verifica dipende dal fatto che il sondaggio sia palese o [anonimo](/en/user_manual/polls/anonymous_voting), che il [voto ponderato](/en/user_manual/polls/weighted_voting) sia abilitato e che il sondaggio sia un'[Elezione (STV)](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Prima dell'apertura delle votazioni
+## Strumenti di verifica
 
-Per votazioni formali, comitati o assemblee generali annuali, prepara l'elenco degli elettori prima che inizi il voto:
+La maggior parte delle verifiche utilizza due sezioni di Loomio — la pagina **Voti** e le esportazioni in formato foglio di calcolo del sondaggio — insieme a due esportazioni facoltative per il controllo precedente al voto e per le elezioni STV:
 
-1. Crea il sondaggio e scegli **Salva come bozza (apri più tardi)** oppure programma un orario di apertura futuro al passaggio 3 (**Apertura e chiusura**).
-2. Apri **Gestisci gli elettori** per controllare gli elettori aventi diritto e modificare eventuali pesi di voto individuali.
-3. Seleziona **Esporta elenco elettori (XLSX)** o **Esporta elenco elettori (CSV)** per salvare una copia degli elettori aventi diritto e dei relativi pesi configurati prima dell'inizio del voto.
-4. Fai esaminare l'elenco esportato a uno scrutatore o a un secondo amministratore e fai confermare il peso del voto totale emesso.
-5. Apri il voto quando l'elenco è stato approvato.
-
-Nei sondaggi anonimi, l'anonimato, il voto ponderato, le rimozioni di elettori e i pesi di voto esistenti vengono bloccati in modo permanente una volta aperto il voto. Gli amministratori possono comunque aggiungere elettori mentre il voto è aperto e possono esportare l'elenco elettori corrente in qualsiasi momento prima della chiusura; l'elenco elettori precedente alla chiusura non include mai se qualcuno ha votato né alcun risultato.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Cosa controlla ogni verifica
-
-Apri il sondaggio chiuso e seleziona **Visualizza i voti**, oppure scarica l'esportazione **XLSX** o **CSV** del sondaggio da **Visualizza i voti** o dal menu del sondaggio. Ogni verifica controlla tre aspetti:
-
-- **Idoneità e provenienza:** Esamina l'elenco **Elettori** per confermare che tutte le persone elencate avessero diritto di voto. I membri del gruppo e gli elettori del sondaggio vedono quando ogni persona si è unita al gruppo, chi l'ha invitata e quando è stata invitata; gli elettori aggiunti dopo l'apertura del voto sono contrassegnati con **Aggiunto dopo l'apertura** (`added_after_open` nelle esportazioni). Gli amministratori del gruppo vedono anche gli indirizzi email per distinguere le persone con lo stesso nome.
-- **Totali emessi, espressi e non espressi:** Conferma che `cast + not voted = issued` per il conteggio degli elettori e (quando il voto ponderato è abilitato) che `cast weight + uncast weight = eligible weight`.
-- **Quorum e regole sulla quota di voto:** Controlla gli orari di apertura e chiusura del sondaggio, la soglia del quorum e se il quorum è stato raggiunto nel foglio **Sondaggio** dell'esportazione.
+- **La pagina Voti (`View votes`):** Mostra i totali dei voti emessi, espressi e in attesa (inclusi i totali del peso del voto nei sondaggi ponderati), elenca ogni elettore avente diritto con chi lo ha invitato e quando si è unito, contrassegna chiunque sia stato aggiunto dopo l'apertura del voto (**Aggiunto dopo l'apertura**) e ti consente di cercare o filtrare per **Ha votato** e **Non ha votato**.
+- **Esportazioni in formato foglio di calcolo (`XLSX` e `CSV`):** Disponibili da **Visualizza i voti** o dal menu del sondaggio dopo la chiusura del voto (oppure mentre i risultati sono visibili nei sondaggi palesi). Ogni file contiene tre sezioni o fogli: **Sondaggio** (impostazioni, orari di apertura e chiusura, quorum e totali emessi, espressi e non espressi), **Opzioni** (i risultati calcolati) e **Voti** (sondaggi palesi) o **Elettori** (sondaggi anonimi chiusi), così puoi controllare le somme direttamente in Excel o Google Fogli.
+- **Esportazione dell'elenco elettori precedente al voto (`XLSX` e `CSV`):** Disponibile per gli amministratori del sondaggio in **Gestisci gli elettori** prima della chiusura di un sondaggio, così che uno scrutatore o un secondo amministratore possa esaminare gli elettori aventi diritto e i pesi di voto configurati prima che inizi il voto. Non include mai se qualcuno ha votato né alcun risultato.
+- **Esportazione delle schede BLT (solo Elezione / STV):** Disponibile da **Visualizza i voti** o dal menu del sondaggio dopo la chiusura di un'elezione STV. Elenca le classifiche dei candidati raggruppate senza le identità degli elettori, così chiunque può riconteggiare l'elezione in uno strumento di conteggio STV indipendente.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Chiunque possa visualizzare i risultati di un sondaggio chiuso può aprire **Vis
 
 - **Stato di partecipazione (chi ha votato):** Nei sondaggi anonimi, l'indicazione se ciascuna persona ha votato (`vote_cast`) viene mostrata solo quando ha partecipato un numero sufficiente di persone distinte: almeno il quorum del sondaggio (misurato in elettori), altrimenti almeno la metà degli elettori aventi diritto, e mai meno di tre elettori.
 - **Pesi di voto individuali:** Nei sondaggi ponderati palesi, chiunque possa visualizzare i voti vede il peso di ciascun elettore. Nei sondaggi ponderati anonimi chiusi, amministratori e membri hanno lo stesso accesso ai risultati e ai dati di verifica: una volta raggiunta la soglia di partecipazione, ogni membro del gruppo, elettore del sondaggio e amministratore del sondaggio vede il peso bloccato di ogni elettore, così che chiunque possa agire come scrutatore e verificare le somme ponderate. Al di sotto di tale soglia, ogni elettore vede solo il proprio peso. I visitatori che non sono né membri del gruppo né elettori in un sondaggio pubblico vedono solo i nomi.
-- **Indirizzi email:** Mostrati solo agli amministratori del gruppo.
+- **Indirizzi email:** Mostrati solo agli amministratori del gruppo, per distinguere le persone con lo stesso nome.
+
+<!-- translation-section: before-voting-opens -->
+
+## Prima dell'apertura delle votazioni
+
+Per votazioni formali, comitati o assemblee generali annuali, prepara e salva l'elenco degli elettori prima che inizi il voto:
+
+1. Crea il sondaggio e scegli **Salva come bozza (apri più tardi)** oppure programma un orario di apertura futuro al passaggio 3 (**Apertura e chiusura**).
+2. Apri **Gestisci gli elettori** per controllare gli elettori aventi diritto e modificare eventuali pesi di voto individuali.
+3. Seleziona **Esporta elenco elettori (XLSX)** o **Esporta elenco elettori (CSV)** per salvare una copia degli elettori aventi diritto e dei relativi pesi configurati prima dell'inizio del voto.
+4. Fai esaminare l'elenco esportato a uno scrutatore o a un secondo amministratore e fai confermare il peso del voto totale emesso.
+5. Apri il voto quando l'elenco è stato approvato.
+
+Nei sondaggi anonimi, l'anonimato, il voto ponderato, le rimozioni di elettori e i pesi di voto esistenti vengono bloccati in modo permanente una volta aperto il voto. Gli amministratori possono comunque aggiungere elettori mentre il voto è aperto e possono esportare l'elenco elettori corrente in qualsiasi momento prima della chiusura; l'elenco elettori precedente alla chiusura non include mai se qualcuno ha votato né alcun risultato.
 
 <!-- translation-section: named-polls -->
 

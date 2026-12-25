@@ -4,33 +4,20 @@
 
 <!-- seo-description: How to verify eligible voters, locked vote weights, participation totals, and results for named, anonymous, weighted, and STV polls in Loomio. -->
 
-After a poll closes, you can check who was eligible to vote, confirm that issued, cast, and uncast totals reconcile, and verify the published results using the **Votes** page and Loomio's spreadsheet exports.
+Loomio gives members and administrators built-in tools to check who was eligible to vote, confirm that issued, cast, and uncast totals add up, and verify published results.
 
-How an audit works depends on whether the poll is named or [anonymous](/en/user_manual/polls/anonymous_voting), whether [weighted voting](/en/user_manual/polls/weighted_voting) is enabled, and whether the poll is an [Election (STV)](/en/user_manual/polls/stv).
+How far an audit can go depends on whether the poll is named or [anonymous](/en/user_manual/polls/anonymous_voting), whether [weighted voting](/en/user_manual/polls/weighted_voting) is enabled, and whether the poll is an [Election (STV)](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Before voting opens
+## Auditing tools
 
-For formal votes, committees, or annual general meetings, prepare the voter roll before voting begins:
+Most audits use two places in Loomio—the **Votes** page and the poll's spreadsheet exports—along with two optional exports for pre-vote review and STV elections:
 
-1. Create the poll and choose **Save as draft (open later)** or schedule a future opening time in step 3 (**Open & close**).
-2. Open **Manage voters** to check the eligible voters and adjust any individual vote weights.
-3. Select **Export voter roll (XLSX)** or **Export voter roll (CSV)** to save a copy of the eligible voters and their configured weights before voting starts.
-4. Have a scrutineer or second administrator review the exported roll and confirm the total issued vote weight.
-5. Open voting when the roll is agreed.
-
-On anonymous polls, anonymity, weighted voting, voter removals, and existing vote weights lock permanently once voting opens. Admins can still add voters while voting is open, and can export the current voter roll at any time before closing; the pre-close voter roll never includes whether anyone has voted or any results.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## What every audit checks
-
-Open the closed poll and select **View votes**, or download the poll's **XLSX** or **CSV** export from **View votes** or the poll menu. Every audit checks three things:
-
-- **Eligibility and provenance:** Review the **Voters** list to confirm everyone listed was entitled to vote. Group members and poll voters see when each person joined the group, who invited them, and when they were invited; voters added after voting opened are marked **Added after opening** (`added_after_open` in exports). Group admins also see email addresses to distinguish people with the same name.
-- **Issued, cast, and uncast totals:** Confirm that `cast + not voted = issued` for voter headcount, and (when weighted voting is enabled) that `cast weight + uncast weight = eligible weight`.
-- **Quorum and vote share rules:** Check the poll's opening and closing times, quorum threshold, and whether quorum was reached in the **Poll** sheet of the export.
+- **The Votes page (`View votes`):** Shows the issued, cast, and not-voted totals (including vote weight totals on weighted polls), lists every eligible voter with who invited them and when they joined, marks anyone added after voting opened (**Added after opening**), and lets you search or filter by **Voted** and **Not voted**.
+- **Spreadsheet exports (`XLSX` and `CSV`):** Available from **View votes** or the poll menu after voting closes (or while results are visible on named polls). Each file contains three sections or sheets: **Poll** (settings, opening and closing times, quorum, and issued, cast, and uncast totals), **Options** (the calculated results), and **Votes** (named polls) or **Voters** (closed anonymous polls) so you can check the sums directly in Excel or Google Sheets.
+- **Pre-vote voter roll export (`XLSX` and `CSV`):** Available to poll admins in **Manage voters** before a poll closes, so a scrutineer or second administrator can review the eligible voters and configured vote weights before voting begins. It never includes whether anyone has voted or any results.
+- **BLT ballot export (Election / STV only):** Available from **View votes** or the poll menu after an STV election closes. Lists grouped candidate rankings without voter identities so anyone can recount the election in an independent STV counting tool.
 
 <!-- translation-section: who-can-audit -->
 
@@ -40,7 +27,21 @@ Anyone who can view a closed poll's results can open **View votes** and download
 
 - **Participation status (who voted):** On anonymous polls, whether each person voted (`vote_cast`) is shown only once enough distinct people have participated: at least the poll's quorum (measured in voters), otherwise at least half of eligible voters, and never fewer than three voters.
 - **Individual vote weights:** On named weighted polls, everyone who can view the votes sees each voter's weight. On closed anonymous weighted polls, admins and members have the same access to results and audit data: once the participation threshold is reached, every group member, poll voter, and poll admin sees every voter's locked weight so anyone can act as a scrutineer and verify the weighted sums. Below that threshold, each voter sees only their own weight. Visitors who are neither group members nor voters on a public poll see names only.
-- **Email addresses:** Shown only to group admins.
+- **Email addresses:** Shown only to group admins, to distinguish people with the same name.
+
+<!-- translation-section: before-voting-opens -->
+
+## Before voting opens
+
+For formal votes, committees, or annual general meetings, prepare and save the voter roll before voting begins:
+
+1. Create the poll and choose **Save as draft (open later)** or schedule a future opening time in step 3 (**Open & close**).
+2. Open **Manage voters** to check the eligible voters and adjust any individual vote weights.
+3. Select **Export voter roll (XLSX)** or **Export voter roll (CSV)** to save a copy of the eligible voters and their configured weights before voting starts.
+4. Have a scrutineer or second administrator review the exported roll and confirm the total issued vote weight.
+5. Open voting when the roll is agreed.
+
+On anonymous polls, anonymity, weighted voting, voter removals, and existing vote weights lock permanently once voting opens. Admins can still add voters while voting is open, and can export the current voter roll at any time before closing; the pre-close voter roll never includes whether anyone has voted or any results.
 
 <!-- translation-section: named-polls -->
 

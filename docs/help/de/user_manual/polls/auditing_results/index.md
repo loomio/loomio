@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 2f2888164045b7c5
+  introduction: 39691302cda5ea31
   before-voting-opens: 0d585b8b959cad4d
-  what-every-audit-checks: d0ac0549af3235e6
-  who-can-audit: 7a8a186f7a429af0
+  who-can-audit: e35053ba9da9cd83
   named-polls: eee7d9d91fde7485
   anonymous-unweighted-polls: 3bd6f327ed13c367
   anonymous-weighted-polls: 742845347e06489d
   stv-elections: 5fd2301cc49f0a64
   scope-of-audit: 90231c9eb9789bbc
+  auditing-tools: a27e8b4c342c6bd3
 title: Abstimmungsergebnisse prüfen
 title_source: e2e498696f185576
 title_generated: 8727199b8b0ddac4
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,9 +35,30 @@ translated:
 
 <!-- seo-description: So prüfst du Stimmberechtigte, gesperrte Stimmgewichte, Teilnahmesummen und Ergebnisse für namentliche, anonyme, gewichtete und STV-Abstimmungen in Loomio. -->
 
-Nachdem eine Abstimmung beendet wurde, kannst du über die Seite **Abstimmungsbeiträge** und die Tabellenexporte von Loomio prüfen, wer stimmberechtigt war, bestätigen, dass die Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen übereinstimmen, und die veröffentlichten Ergebnisse überprüfen.
+Loomio bietet Mitgliedern und Admins integrierte Werkzeuge, um zu prüfen, wer stimmberechtigt war, zu bestätigen, dass die Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen übereinstimmen, und veröffentlichte Ergebnisse zu überprüfen.
 
-Wie eine Prüfung abläuft, hängt davon ab, ob die Abstimmung namentlich oder [anonym](/en/user_manual/polls/anonymous_voting) ist, ob die [gewichtete Abstimmung](/en/user_manual/polls/weighted_voting) aktiviert ist und ob es sich um eine [STV-Wahl](/en/user_manual/polls/stv) handelt.
+Wie weit eine Prüfung gehen kann, hängt davon ab, ob die Abstimmung namentlich oder [anonym](/en/user_manual/polls/anonymous_voting) ist, ob die [gewichtete Abstimmung](/en/user_manual/polls/weighted_voting) aktiviert ist und ob es sich um eine [STV-Wahl](/en/user_manual/polls/stv) handelt.
+
+<!-- translation-section: auditing-tools -->
+
+## Prüfwerkzeuge
+
+Die meisten Prüfungen nutzen zwei Bereiche in Loomio – die Seite **Abstimmungsbeiträge** und die Tabellenexporte der Abstimmung – sowie zwei optionale Exporte für die Prüfung vor Abstimmungsbeginn und für STV-Wahlen:
+
+- **Die Seite „Abstimmungsbeiträge“ (`View votes`):** Zeigt die Summen der ausgegebenen, abgegebenen und noch nicht abgegebenen Stimmen (einschließlich der Stimmgewichtssummen bei gewichteten Abstimmungen), listet alle Stimmberechtigten mit Angaben dazu auf, wer sie eingeladen hat und wann sie beigetreten sind, markiert alle nach Beginn der Abstimmung hinzugefügten Personen (**Nach Beginn hinzugefügt**) und ermöglicht das Suchen oder Filtern nach **Abgestimmt** und **Nicht abgestimmt**.
+- **Tabellenexporte (`XLSX` und `CSV`):** Verfügbar über **Stimmen ansehen** oder das Abstimmungsmenü, nachdem die Abstimmung beendet wurde (oder solange die Ergebnisse bei namentlichen Abstimmungen sichtbar sind). Jede Datei enthält drei Abschnitte oder Tabellenblätter: **Abstimmung** (Einstellungen, Start- und Endzeitpunkt, Quorum sowie die Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen), **Optionen** (die berechneten Ergebnisse) und **Abstimmungsbeiträge** (bei namentlichen Abstimmungen) oder **Abstimmende** (bei beendeten anonymen Abstimmungen), sodass du die Summen direkt in Excel oder Google Sheets prüfen kannst.
+- **Export der Liste der Abstimmenden vor Abstimmungsbeginn (`XLSX` und `CSV`):** Für Abstimmungs-Admins in **Abstimmende verwalten** verfügbar, bevor eine Abstimmung beendet wird, damit eine Prüfperson oder ein zweiter Admin die Stimmberechtigten und die festgelegten Stimmgewichte vor Beginn der Abstimmung überprüfen kann. Der Export enthält niemals Angaben dazu, ob jemand abgestimmt hat, und keine Ergebnisse.
+- **BLT-Stimmzettelexport (nur STV-Wahl):** Verfügbar über **Stimmen ansehen** oder das Abstimmungsmenü, nachdem eine STV-Wahl beendet wurde. Listet gruppierte Kandidatenrangfolgen ohne Identitäten der Abstimmenden auf, sodass jede Person die Wahl in einem unabhängigen STV-Auszählungswerkzeug nachzählen kann.
+
+<!-- translation-section: who-can-audit -->
+
+## Wer prüfen kann
+
+Alle, die das Ergebnis einer beendeten Abstimmung sehen können, können **Stimmen ansehen** öffnen und den **XLSX**- oder **CSV**-Export (sowie den **BLT**-Export bei STV-Wahlen) herunterladen.
+
+- **Teilnahmestatus (wer abgestimmt hat):** Bei anonymen Abstimmungen wird erst dann angezeigt, ob eine Person abgestimmt hat (`vote_cast`), wenn genügend verschiedene Personen teilgenommen haben: mindestens das Quorum der Abstimmung (gemessen in Abstimmenden), andernfalls mindestens die Hälfte der Stimmberechtigten, und niemals weniger als drei Abstimmende.
+- **Einzelne Stimmgewichte:** Bei namentlichen gewichteten Abstimmungen sehen alle, die die Stimmen einsehen können, das Stimmgewicht jeder abstimmenden Person. Bei beendeten anonymen gewichteten Abstimmungen haben Admins und Mitglieder denselben Zugriff auf Ergebnisse und Prüfdaten: Sobald die Teilnahmeschwelle erreicht ist, sehen alle Gruppenmitglieder, Abstimmenden und Abstimmungs-Admins das gesperrte Stimmgewicht aller Abstimmenden, sodass jede Person als Prüfperson fungieren und die gewichteten Summen nachrechnen kann. Unterhalb dieser Schwelle sieht jede abstimmende Person nur ihr eigenes Stimmgewicht. Besuchende, die bei einer öffentlichen Abstimmung weder Gruppenmitglieder noch Abstimmende sind, sehen nur Namen.
+- **E-Mail-Adressen:** Werden nur Gruppen-Admins angezeigt, um Personen mit demselben Namen zu unterscheiden.
 
 <!-- translation-section: before-voting-opens -->
 
@@ -50,26 +73,6 @@ Bereite bei formellen Abstimmungen, Ausschüssen oder Mitgliederversammlungen di
 5. Öffne die Abstimmung, sobald die Liste abgestimmt ist.
 
 Bei anonymen Abstimmungen werden Anonymität, gewichtete Abstimmung, das Entfernen von Abstimmenden sowie bestehende Stimmgewichte dauerhaft gesperrt, sobald die Abstimmung beginnt. Admins können während einer laufenden Abstimmung weiterhin Abstimmende hinzufügen und die aktuelle Liste der Abstimmenden jederzeit vor dem Beenden exportieren; die Liste vor dem Beenden enthält niemals Angaben dazu, ob jemand abgestimmt hat, und keine Ergebnisse.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Was jede Prüfung kontrolliert
-
-Öffne die beendete Abstimmung und wähle **Stimmen ansehen**, oder lade den **XLSX**- oder **CSV**-Export der Abstimmung unter **Stimmen ansehen** oder im Abstimmungsmenü herunter. Jede Prüfung kontrolliert drei Dinge:
-
-- **Stimmberechtigung und Herkunft:** Prüfe die Liste **Abstimmende**, um sicherzustellen, dass alle aufgeführten Personen stimmberechtigt waren. Gruppenmitglieder und Abstimmende sehen, wann jede Person der Gruppe beigetreten ist, wer sie eingeladen hat und wann sie eingeladen wurde; Abstimmende, die nach Beginn der Abstimmung hinzugefügt wurden, sind mit **Nach Beginn hinzugefügt** gekennzeichnet (`added_after_open` in Exporten). Gruppen-Admins sehen außerdem E-Mail-Adressen, um Personen mit demselben Namen zu unterscheiden.
-- **Ausgegebene, abgegebene und nicht abgegebene Summen:** Bestätige, dass bei der Anzahl der Abstimmenden `cast + not voted = issued` gilt und (bei aktivierter gewichteter Abstimmung) `cast weight + uncast weight = eligible weight`.
-- **Quorum und Stimmanteilsregeln:** Prüfe im Tabellenblatt **Abstimmung** des Exports die Start- und Endzeiten der Abstimmung, die Quorumsschwelle und ob das Quorum erreicht wurde.
-
-<!-- translation-section: who-can-audit -->
-
-## Wer prüfen kann
-
-Alle, die das Ergebnis einer beendeten Abstimmung sehen können, können **Stimmen ansehen** öffnen und den **XLSX**- oder **CSV**-Export (sowie den **BLT**-Export bei STV-Wahlen) herunterladen.
-
-- **Teilnahmestatus (wer abgestimmt hat):** Bei anonymen Abstimmungen wird erst dann angezeigt, ob eine Person abgestimmt hat (`vote_cast`), wenn genügend verschiedene Personen teilgenommen haben: mindestens das Quorum der Abstimmung (gemessen in Abstimmenden), andernfalls mindestens die Hälfte der Stimmberechtigten, und niemals weniger als drei Abstimmende.
-- **Einzelne Stimmgewichte:** Bei namentlichen gewichteten Abstimmungen sehen alle, die die Stimmen einsehen können, das Stimmgewicht jeder abstimmenden Person. Bei beendeten anonymen gewichteten Abstimmungen haben Admins und Mitglieder denselben Zugriff auf Ergebnisse und Prüfdaten: Sobald die Teilnahmeschwelle erreicht ist, sehen alle Gruppenmitglieder, Abstimmenden und Abstimmungs-Admins das gesperrte Stimmgewicht aller Abstimmenden, sodass jede Person als Prüfperson fungieren und die gewichteten Summen nachrechnen kann. Unterhalb dieser Schwelle sieht jede abstimmende Person nur ihr eigenes Stimmgewicht. Besuchende, die bei einer öffentlichen Abstimmung weder Gruppenmitglieder noch Abstimmende sind, sehen nur Namen.
-- **E-Mail-Adressen:** Werden nur Gruppen-Admins angezeigt.
 
 <!-- translation-section: named-polls -->
 

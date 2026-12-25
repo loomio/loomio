@@ -1,65 +1,54 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 5232766ed4544d03
-  before-voting-opens: be90bca6c982c76d
-  what-every-audit-checks: d0035559dafa9471
-  who-can-audit: ec640a9ff6a745fa
+  introduction: cee13f0fb07a564d
+  before-voting-opens: 5d21e6f4cdd6e189
+  who-can-audit: c6aa4b236dacfa46
   named-polls: 681b4a61b757bf61
   anonymous-unweighted-polls: e87a3da62d7416a7
   anonymous-weighted-polls: bef03d53aae17962
   stv-elections: 1f588bb9ff542bef
   scope-of-audit: 102b4298e1f535cc
+  auditing-tools: db4c1a871f02549a
 title: Auditoria dels resultats d'una enquesta
 title_source: e2e498696f185576
 title_generated: 135f9884000fb0c5
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
 
 # Auditoria dels resultats d'una enquesta
 
-<!-- seo-description: Com verificar els votants amb dret a vot, els pesos de vot bloquejats, els totals de participació i els resultats d'enquestes nominals, anònimes, ponderades i STV a Loomio. -->
+<!-- seo-description: Com verificar els votants amb dret a vot, els pesos del vot bloquejats, els totals de participació i els resultats d'enquestes nominals, anònimes, ponderades i STV a Loomio. -->
 
-Quan una enquesta es tanca, pots comprovar qui tenia dret a vot, confirmar que els totals de vots emesos, no emesos i assignats quadren, i verificar els resultats publicats mitjançant la pàgina **Vots** i les exportacions de fulls de càlcul de Loomio.
+Loomio ofereix als membres i administradors eines integrades per comprovar qui tenia dret a vot, confirmar que els totals de vots assignats, emesos i no emesos quadren, i verificar els resultats publicats.
 
-Com funciona una auditoria depèn de si l'enquesta és nominal o [anònima](/en/user_manual/polls/anonymous_voting), de si el [vot ponderat](/en/user_manual/polls/weighted_voting) està activat i de si l'enquesta són unes [Eleccions (STV)](/en/user_manual/polls/stv).
+Fins on pot arribar una auditoria depèn de si l'enquesta és nominal o [anònima](/en/user_manual/polls/anonymous_voting), de si el [vot ponderat](/en/user_manual/polls/weighted_voting) està activat i de si l'enquesta són unes [Eleccions (STV)](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Abans d'obrir la votació
+## Eines d'auditoria
 
-Per a votacions formals, comitès o assemblees generals anuals, prepara el cens de votants abans que comenci la votació:
+La majoria d'auditories fan servir dos espais de Loomio —la pàgina **Vots** i les exportacions de fulls de càlcul de l'enquesta—, juntament amb dues exportacions opcionals per a la revisió prèvia a la votació i les eleccions STV:
 
-1. Crea l'enquesta i tria **Desa com a esborrany (obre més tard)** o programa una hora d'obertura futura al pas 3 (**Obertura i tancament**).
-2. Obre **Gestiona els votants** per comprovar els votants amb dret a vot i ajustar qualsevol pes del vot individual.
-3. Selecciona **Exporta el cens de votants (XLSX)** o **Exporta el cens de votants (CSV)** per desar una còpia dels votants amb dret a vot i els seus pesos configurats abans que comenci la votació.
-4. Demana a una persona escrutadora o a una segona administradora que revisi el cens exportat i confirmi el pes del vot total assignat.
-5. Obre la votació quan el cens estigui acordat.
-
-A les enquestes anònimes, l'anonimat, el vot ponderat, les eliminacions de votants i els pesos del vot existents queden bloquejats permanentment un cop s'obre la votació. Els admins encara poden afegir votants mentre la votació està oberta i poden exportar el cens de votants actual en qualsevol moment abans del tancament; el cens de votants previ al tancament mai inclou si algú ha votat ni cap resultat.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Què comprova cada auditoria
-
-Obre l'enquesta tancada i selecciona **Veure vots**, o baixa l'exportació **XLSX** o **CSV** de l'enquesta des de **Veure vots** o des del menú de l'enquesta. Cada auditoria comprova tres coses:
-
-- **Elegibilitat i procedència:** Revisa la llista de **Votants** per confirmar que totes les persones llistades tenien dret a vot. Els membres del grup i els votants de l'enquesta veuen quan es va unir cada persona al grup, qui la va convidar i quan va ser convidada; els votants afegits després d'obrir la votació apareixen marcats com a **Afegit després d'obrir** (`added_after_open` a les exportacions). Els admins del grup també veuen les adreces de correu electrònic per distingir persones amb el mateix nom.
-- **Totals assignats, emesos i no emesos:** Confirma que `cast + not voted = issued` per al recompte de votants i (quan el vot ponderat està activat) que `cast weight + uncast weight = eligible weight`.
-- **Quòrum i regles de repartiment de vots:** Comprova les hores d'obertura i tancament de l'enquesta, el llindar de quòrum i si s'ha assolit el quòrum al full **Enquesta** de l'exportació.
+- **La pàgina Vots (`View votes`):** Mostra els totals de vots assignats, emesos i sense votar (inclosos els totals del pes del vot a les enquestes ponderades), llista cada votant amb dret a vot indicant qui l'ha convidat i quan s'hi ha unit, marca qualsevol persona afegida després d'obrir la votació (**Afegit després d'obrir**) i et permet cercar o filtrar per **Votat** i **No votat**.
+- **Exportacions de fulls de càlcul (`XLSX` i `CSV`):** Disponibles des de **Veure vots** o el menú de l'enquesta un cop es tanca la votació (o mentre els resultats són visibles a les enquestes nominals). Cada fitxer conté tres seccions o fulls: **Enquesta** (configuració, hores d'obertura i tancament, quòrum, i totals assignats, emesos i no emesos), **Opcions** (els resultats calculats) i **Vots** (enquestes nominals) o **Votants** (enquestes anònimes tancades) perquè puguis comprovar les sumes directament a Excel o Google Sheets.
+- **Exportació del cens de votants prèvia a la votació (`XLSX` i `CSV`):** Disponible per als admins de l'enquesta a **Gestiona els votants** abans que es tanqui l'enquesta, perquè una persona escrutadora o un segon administrador pugui revisar els votants amb dret a vot i els pesos del vot configurats abans que comenci la votació. Mai inclou si algú ha votat ni cap resultat.
+- **Exportació de paperetes BLT (només Eleccions / STV):** Disponible des de **Veure vots** o el menú de l'enquesta un cop es tanquen unes eleccions STV. Llista les classificacions de candidats agrupades sense la identitat dels votants perquè qualsevol persona pugui fer el recompte de les eleccions en una eina de recompte STV independent.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Qualsevol persona que pugui veure els resultats d'una enquesta tancada pot obrir
 
 - **Estat de participació (qui ha votat):** A les enquestes anònimes, només es mostra si cada persona ha votat (`vote_cast`) un cop hi han participat prou persones diferents: com a mínim el quòrum de l'enquesta (mesurat en votants), o si no com a mínim la meitat dels votants amb dret a vot, i mai menys de tres votants.
 - **Pesos del vot individuals:** A les enquestes ponderades nominals, tothom qui pot veure els vots veu el pes de cada votant. A les enquestes ponderades anònimes tancades, els admins i els membres tenen el mateix accés als resultats i a les dades d'auditoria: un cop assolit el llindar de participació, cada membre del grup, votant de l'enquesta i admin de l'enquesta veu el pes bloquejat de cada votant perquè qualsevol pugui actuar com a escrutador i verificar les sumes ponderades. Per sota d'aquest llindar, cada votant només veu el seu propi pes. Els visitants que no són ni membres del grup ni votants en una enquesta pública només veuen els noms.
-- **Adreces de correu electrònic:** Només es mostren als admins del grup.
+- **Adreces de correu electrònic:** Només es mostren als admins del grup, per distingir persones amb el mateix nom.
+
+<!-- translation-section: before-voting-opens -->
+
+## Abans d'obrir la votació
+
+Per a votacions formals, comitès o assemblees generals anuals, prepara i desa el cens de votants abans que comenci la votació:
+
+1. Crea l'enquesta i tria **Desa com a esborrany (obre més tard)** o programa una hora d'obertura futura al pas 3 (**Obertura i tancament**).
+2. Obre **Gestiona els votants** per comprovar els votants amb dret a vot i ajustar qualsevol pes del vot individual.
+3. Selecciona **Exporta el cens de votants (XLSX)** o **Exporta el cens de votants (CSV)** per desar una còpia dels votants amb dret a vot i els seus pesos configurats abans que comenci la votació.
+4. Demana a una persona escrutadora o a una segona administradora que revisi el cens exportat i confirmi el pes del vot total assignat.
+5. Obre la votació quan el cens estigui acordat.
+
+A les enquestes anònimes, l'anonimat, el vot ponderat, les eliminacions de votants i els pesos del vot existents queden bloquejats permanentment un cop s'obre la votació. Els admins encara poden afegir votants mentre la votació està oberta i poden exportar el cens de votants actual en qualsevol moment abans del tancament; el cens de votants previ al tancament mai inclou si algú ha votat ni cap resultat.
 
 <!-- translation-section: named-polls -->
 

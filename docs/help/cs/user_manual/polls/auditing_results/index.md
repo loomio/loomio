@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 44c2ce32dbeacaae
-  before-voting-opens: 3b460b3304b3b6e9
-  what-every-audit-checks: c58767ea7c5e95a1
-  who-can-audit: 2314b8f97c59d1e3
+  introduction: 11376e3369f99d57
+  before-voting-opens: fde4008b43b53e0d
+  who-can-audit: d951f5b4106164f0
   named-polls: e1f5bf6652afb142
   anonymous-unweighted-polls: 78e227b160a9638e
   anonymous-weighted-polls: 664d520cf1ef5716
   stv-elections: 691ccd5ab2cded52
   scope-of-audit: 4618c99dd33ba795
+  auditing-tools: 96f1cf9637280e7c
 title: Audit výsledků ankety
 title_source: e2e498696f185576
 title_generated: 7a4e54f08b88d7e4
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Jak ověřit oprávněné hlasující, uzamčené váhy hlasů, součty účasti a výsledky u jmenovitých, anonymních, vážených anket a voleb STV v Loomiu. -->
 
-Po uzavření ankety můžeš zkontrolovat, kdo měl právo hlasovat, potvrdit, že součty přidělených, odevzdaných a neodevzdaných hlasů sedí, a ověřit zveřejněné výsledky pomocí stránky **Hlasy** a tabulkových exportů z Loomia.
+Loomio poskytuje členům a správcům vestavěné nástroje, díky kterým lze zkontrolovat, kdo měl právo hlasovat, potvrdit, že součty přidělených, odevzdaných a neodevzdaných hlasů sedí, a ověřit zveřejněné výsledky.
 
-Jak audit probíhá, závisí na tom, zda je anketa jmenovitá nebo [anonymní](/en/user_manual/polls/anonymous_voting), zda je zapnuté [vážené hlasování](/en/user_manual/polls/weighted_voting) a zda jde o [Volby (STV)](/en/user_manual/polls/stv).
+Jak daleko lze při auditu zajít, závisí na tom, zda je anketa jmenovitá nebo [anonymní](/en/user_manual/polls/anonymous_voting), zda je zapnuté [vážené hlasování](/en/user_manual/polls/weighted_voting) a zda jde o [Volby (STV)](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Před zahájením hlasování
+## Nástroje pro audit
 
-U formálních hlasování, výborů nebo výročních valných hromad připrav seznam hlasujících ještě před začátkem hlasování:
+Většina auditů využívá dvě místa v Loomiu – stránku **Hlasy** a tabulkové exporty ankety – spolu se dvěma volitelnými exporty pro kontrolu před hlasováním a volby STV:
 
-1. Vytvoř anketu a vyber **Uložit jako koncept (otevřít později)** nebo naplánuj budoucí čas zahájení ve 3. kroku (**Otevření a uzavření**).
-2. Otevři **Spravovat hlasující**, zkontroluj oprávněné hlasující a uprav případné individuální váhy hlasů.
-3. Vyber **Exportovat seznam hlasujících (XLSX)** nebo **Exportovat seznam hlasujících (CSV)** a ulož si kopii oprávněných hlasujících a jejich nastavených vah ještě před zahájením hlasování.
-4. Nech skrutátora nebo druhého správce zkontrolovat exportovaný seznam a potvrdit celkovou přidělenou váhu hlasů.
-5. Jakmile je seznam odsouhlasený, zahaj hlasování.
-
-U anonymních anket se po zahájení hlasování trvale uzamkne anonymita, vážené hlasování, odebírání hlasujících i stávající váhy hlasů. Správci mohou během hlasování stále přidávat nové hlasující a kdykoli před uzavřením exportovat aktuální seznam hlasujících; seznam hlasujících exportovaný před uzavřením nikdy neobsahuje informaci o tom, zda někdo hlasoval, ani žádné výsledky.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Co kontroluje každý audit
-
-Otevři uzavřenou anketu a vyber **Zobrazit hlasy**, nebo si stáhni export ankety ve formátu **XLSX** či **CSV** z nabídky **Zobrazit hlasy** nebo z nabídky ankety. Každý audit kontroluje tři věci:
-
-- **Oprávnění a původ:** Projdi seznam **Hlasující** a ověř, že každý uvedený člověk měl právo hlasovat. Členové skupiny a hlasující v anketě vidí, kdy se jednotliví lidé připojili ke skupině, kdo je pozval a kdy byli pozváni; hlasující přidaní po zahájení hlasování jsou označeni jako **Přidáno po zahájení** (v exportech `added_after_open`). Správci skupiny vidí také e-mailové adresy, aby mohli rozlišit lidi se stejným jménem.
-- **Součty přidělených, odevzdaných a neodevzdaných hlasů:** Ověř, že pro počet hlasujících platí `cast + not voted = issued` a (pokud je zapnuté vážené hlasování), že platí `cast weight + uncast weight = eligible weight`.
-- **Pravidla pro kvórum a podíl hlasů:** Na listu **Anketa** v exportu zkontroluj časy otevření a uzavření ankety, práh kvóra a zda bylo kvóra dosaženo.
+- **Stránka Hlasy (`View votes`):** Zobrazuje součty přidělených, odevzdaných a neodevzdaných hlasů (včetně součtů vah hlasů u vážených anket), uvádí každého oprávněného hlasujícího včetně toho, kdo jej pozval a kdy se připojil, označuje všechny přidané po zahájení hlasování (**Přidáno po zahájení**) a umožňuje vyhledávat nebo filtrovat podle **Hlasovali** a **Nehlasovali**.
+- **Tabulkové exporty (`XLSX` a `CSV`):** Jsou dostupné ze stránky **Zobrazit hlasy** nebo z nabídky ankety po uzavření hlasování (nebo kdykoli jsou u jmenovitých anket viditelné výsledky). Každý soubor obsahuje tři části nebo listy: **Anketa** (nastavení, časy otevření a uzavření, kvórum a součty přidělených, odevzdaných a neodevzdaných hlasů), **Možnosti** (vypočítané výsledky) a **Hlasy** (jmenovité ankety) nebo **Hlasující** (uzavřené anonymní ankety), takže součty můžeš zkontrolovat přímo v Excelu nebo Tabulkách Google.
+- **Export seznamu hlasujících před hlasováním (`XLSX` a `CSV`):** Je dostupný správcům ankety v části **Spravovat hlasující** před uzavřením ankety, aby mohl skrutátor nebo druhý správce před zahájením hlasování zkontrolovat oprávněné hlasující a nastavené váhy hlasů. Nikdy neobsahuje informaci o tom, zda někdo hlasoval, ani žádné výsledky.
+- **Export hlasovacích lístků BLT (pouze Volby / STV):** Je dostupný ze stránky **Zobrazit hlasy** nebo z nabídky ankety po uzavření voleb STV. Obsahuje seskupená pořadí kandidátů bez identit hlasujících, takže kdokoli může volby přepočítat v nezávislém nástroji pro sčítání STV.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Každý, kdo může zobrazit výsledky uzavřené ankety, může otevřít **Zob
 
 - **Stav účasti (kdo hlasoval):** U anonymních anket se údaj o tom, zda jednotliví lidé hlasovali (`vote_cast`), zobrazí až ve chvíli, kdy se zúčastní dostatek různých lidí: alespoň kvórum ankety (měřeno v počtu hlasujících), jinak alespoň polovina oprávněných hlasujících, a nikdy méně než tři hlasující.
 - **Individuální váhy hlasů:** U jmenovitých vážených anket vidí váhu každého hlasujícího každý, kdo může zobrazit hlasy. U uzavřených anonymních vážených anket mají správci i členové stejný přístup k výsledkům a datům pro audit: jakmile je dosažen práh účasti, každý člen skupiny, hlasující v anketě i správce ankety vidí uzamčenou váhu každého hlasujícího, takže kdokoli může fungovat jako skrutátor a ověřit vážené součty. Pod tímto prahem vidí každý hlasující pouze svou vlastní váhu. Návštěvníci, kteří nejsou ani členy skupiny, ani hlasujícími ve veřejné anketě, vidí pouze jména.
-- **E-mailové adresy:** Zobrazují se pouze správcům skupiny.
+- **E-mailové adresy:** Zobrazují se pouze správcům skupiny pro rozlišení osob se stejným jménem.
+
+<!-- translation-section: before-voting-opens -->
+
+## Před zahájením hlasování
+
+U formálních hlasování, výborů nebo výročních valných hromad připrav a ulož seznam hlasujících ještě před začátkem hlasování:
+
+1. Vytvoř anketu a vyber **Uložit jako koncept (otevřít později)** nebo naplánuj budoucí čas zahájení ve 3. kroku (**Otevření a uzavření**).
+2. Otevři **Spravovat hlasující**, zkontroluj oprávněné hlasující a uprav případné individuální váhy hlasů.
+3. Vyber **Exportovat seznam hlasujících (XLSX)** nebo **Exportovat seznam hlasujících (CSV)** a ulož si kopii oprávněných hlasujících a jejich nastavených vah ještě před zahájením hlasování.
+4. Nech skrutátora nebo druhého správce zkontrolovat exportovaný seznam a potvrdit celkovou přidělenou váhu hlasů.
+5. Jakmile je seznam odsouhlasený, zahaj hlasování.
+
+U anonymních anket se po zahájení hlasování trvale uzamkne anonymita, vážené hlasování, odebírání hlasujících i stávající váhy hlasů. Správci mohou během hlasování stále přidávat nové hlasující a kdykoli před uzavřením exportovat aktuální seznam hlasujících; seznam hlasujících exportovaný před uzavřením nikdy neobsahuje informaci o tom, zda někdo hlasoval, ani žádné výsledky.
 
 <!-- translation-section: named-polls -->
 

@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: b9b2a019d060cc74
-  before-voting-opens: 25e3897c791d0e41
-  what-every-audit-checks: 22bf653878f3851d
-  who-can-audit: 91652243fb1a439b
+  introduction: 71c723e04b3ed989
+  before-voting-opens: 11ce3372ad679468
+  who-can-audit: 9abeb5aefae977fb
   named-polls: c32957d25d34f0b2
   anonymous-unweighted-polls: 9fe28b4dc74637d4
   anonymous-weighted-polls: 7c501876232195e7
   stv-elections: 0fefbda6024444ce
   scope-of-audit: 4b4ba538d5dfe902
+  auditing-tools: 6dd35240b3008c84
 title: Granska omröstningsresultat
 title_source: e2e498696f185576
 title_generated: 144741dc80d24e57
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Hur du verifierar röstberättigade väljare, låsta röstvikter, totalt deltagande och resultat för öppna, anonyma, viktade omröstningar och STV-val i Loomio. -->
 
-När en omröstning har stängt kan du kontrollera vilka som var röstberättigade, bekräfta att summorna för utfärdade, avgivna och ej avgivna röster stämmer överens och verifiera de publicerade resultaten med hjälp av sidan **Röster** och Loomios kalkylbladsexporter.
+Loomio ger medlemmar och administratörer inbyggda verktyg för att kontrollera vilka som var röstberättigade, bekräfta att summorna för utfärdade, avgivna och ej avgivna röster stämmer överens och verifiera publicerade resultat.
 
-Hur en granskning går till beror på om omröstningen är öppen eller [anonym](/en/user_manual/polls/anonymous_voting), om [viktad röstning](/en/user_manual/polls/weighted_voting) är aktiverad och om omröstningen är ett [STV-val](/en/user_manual/polls/stv).
+Hur långt en granskning kan gå beror på om omröstningen är öppen eller [anonym](/en/user_manual/polls/anonymous_voting), om [viktad röstning](/en/user_manual/polls/weighted_voting) är aktiverad och om omröstningen är ett [STV-val](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Innan omröstningen öppnar
+## Granskningsverktyg
 
-För formella omröstningar, kommittéer eller årsmöten bör du förbereda röstlängden innan röstningen börjar:
+De flesta granskningar använder två platser i Loomio – sidan **Röster** och omröstningens kalkylbladsexporter – tillsammans med två valfria exporter för kontroll före röstning och STV-val:
 
-1. Skapa omröstningen och välj **Spara som utkast (öppna senare)** eller schemalägg en framtida öppningstid i steg 3 (**Öppna och stäng**).
-2. Öppna **Hantera väljare** för att kontrollera de röstberättigade väljarna och justera eventuella individuella röstvikter.
-3. Välj **Exportera röstlängd (XLSX)** eller **Exportera röstlängd (CSV)** för att spara en kopia av de röstberättigade väljarna och deras konfigurerade vikter innan röstningen startar.
-4. Låt en rösträknare eller en andra administratör granska den exporterade röstlängden och bekräfta den totala utfärdade röstvikten.
-5. Öppna röstningen när röstlängden är godkänd.
-
-I anonyma omröstningar låses anonymitet, viktad röstning, borttagning av väljare och befintliga röstvikter permanent så snart röstningen öppnar. Admins kan fortfarande lägga till väljare medan röstningen är öppen och kan exportera den aktuella röstlängden när som helst före stängning; röstlängden före stängning visar aldrig om någon har röstat eller några resultat.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Vad varje granskning kontrollerar
-
-Öppna den stängda omröstningen och välj **Visa röster**, eller ladda ner omröstningens **XLSX**- eller **CSV**-export från **Visa röster** eller omröstningsmenyn. Varje granskning kontrollerar tre saker:
-
-- **Röstberättigande och ursprung:** Granska listan **Väljare** för att bekräfta att alla på listan hade rätt att rösta. Gruppmedlemmar och väljare i omröstningen ser när varje person gick med i gruppen, vem som bjöd in dem och när de bjöds in; väljare som lagts till efter att röstningen öppnade markeras med **Tillagd efter öppning** (`added_after_open` i exporter). Gruppadmins ser även e-postadresser för att kunna skilja på personer med samma namn.
-- **Summor för utfärdade, avgivna och ej avgivna röster:** Bekräfta att `cast + not voted = issued` för antalet väljare, och (när viktad röstning är aktiverad) att `cast weight + uncast weight = eligible weight`.
-- **Regler för kvorum och röstandel:** Kontrollera omröstningens öppnings- och stängningstider, kvorumgräns och om kvorum uppnåddes i bladet **Omröstning** i exporten.
+- **Sidan Röster (`View votes`):** Visar summorna för utfärdade, avgivna och ej avgivna röster (inklusive totala röstvikter i viktade omröstningar), listar varje röstberättigad väljare med vem som bjöd in dem och när de gick med, markerar alla som lagts till efter att röstningen öppnade (**Tillagd efter öppning**) och låter dig söka eller filtrera på **Röstade** och **Röstade inte**.
+- **Kalkylbladsexporter (`XLSX` och `CSV`):** Tillgängliga från **Visa röster** eller omröstningsmenyn efter att röstningen har stängt (eller medan resultaten är synliga i öppna omröstningar). Varje fil innehåller tre avsnitt eller blad: **Omröstning** (inställningar, öppnings- och stängningstider, kvorum samt summor för utfärdade, avgivna och ej avgivna röster), **Alternativ** (de beräknade resultaten) och **Röster** (öppna omröstningar) eller **Väljare** (stängda anonyma omröstningar) så att du kan kontrollera summorna direkt i Excel eller Google Kalkylark.
+- **Export av röstlängd före röstning (`XLSX` och `CSV`):** Tillgänglig för omröstningsadmins i **Hantera väljare** innan en omröstning stänger, så att en rösträknare eller en andra administratör kan granska de röstberättigade väljarna och de konfigurerade röstvikterna innan röstningen börjar. Den visar aldrig om någon har röstat eller några resultat.
+- **BLT-export av röstsedlar (endast STV-val):** Tillgänglig från **Visa röster** eller omröstningsmenyn efter att ett STV-val har stängt. Listar grupperade kandidatrankningar utan väljaridentiteter så att vem som helst kan räkna om valet i ett oberoende STV-räkningsverktyg.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Alla som kan se resultaten av en stängd omröstning kan öppna **Visa röster**
 
 - **Deltagandestatus (vem som röstade):** I anonyma omröstningar visas om varje person har röstat (`vote_cast`) först när tillräckligt många unika personer har deltagit: minst omröstningens kvorum (mätt i antal väljare), annars minst hälften av de röstberättigade väljarna, och aldrig färre än tre väljare.
 - **Individuella röstvikter:** I öppna viktade omröstningar ser alla som kan visa rösterna varje väljares vikt. I stängda anonyma viktade omröstningar har admins och medlemmar samma tillgång till resultat och granskningsdata: när deltagandegränsen har uppnåtts ser varje gruppmedlem, väljare i omröstningen och omröstningsadmin varje väljares låsta vikt så att vem som helst kan agera rösträknare och verifiera de viktade summorna. Under den gränsen ser varje väljare bara sin egen vikt. Besökare som varken är gruppmedlemmar eller väljare i en offentlig omröstning ser bara namn.
-- **E-postadresser:** Visas endast för gruppadmins.
+- **E-postadresser:** Visas endast för gruppadmins, för att kunna skilja på personer med samma namn.
+
+<!-- translation-section: before-voting-opens -->
+
+## Innan omröstningen öppnar
+
+För formella omröstningar, kommittéer eller årsmöten, förbered och spara röstlängden innan röstningen börjar:
+
+1. Skapa omröstningen och välj **Spara som utkast (öppna senare)** eller schemalägg en framtida öppningstid i steg 3 (**Öppna och stäng**).
+2. Öppna **Hantera väljare** för att kontrollera de röstberättigade väljarna och justera eventuella individuella röstvikter.
+3. Välj **Exportera röstlängd (XLSX)** eller **Exportera röstlängd (CSV)** för att spara en kopia av de röstberättigade väljarna och deras konfigurerade vikter innan röstningen startar.
+4. Låt en rösträknare eller en andra administratör granska den exporterade röstlängden och bekräfta den totala utfärdade röstvikten.
+5. Öppna röstningen när röstlängden är godkänd.
+
+I anonyma omröstningar låses anonymitet, viktad röstning, borttagning av väljare och befintliga röstvikter permanent så snart röstningen öppnar. Admins kan fortfarande lägga till väljare medan röstningen är öppen och kan exportera den aktuella röstlängden när som helst före stängning; röstlängden före stängning visar aldrig om någon har röstat eller några resultat.
 
 <!-- translation-section: named-polls -->
 
