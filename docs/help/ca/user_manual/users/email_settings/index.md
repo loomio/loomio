@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 2e07a40796eab882
   group-notification-settings: f1ec1be64ba0ef04
   thread-notification-settings: a7c2bf1c90234ad8
-  email-delivery: 5f0c3476ab343bd3
+  email-delivery: 8d569c5fafe54a07
   enable-mobile-notifications-with-web-push: 052d33eedcacec8c
   turn-off-external-notifications: 373ad3ebb9009a44
 title: Notificacions
 title_source: 788011833a5a0f22
 title_generated: 01dbc54042182dd9
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -160,6 +160,8 @@ La configuració de notificacions de fils fa servir les mateixes opcions: **Nom�
 ## Enviament de correus electrònics
 
 Per defecte, Loomio envia un correu electrònic quan algú et demana atenció. Tria **Tota l'activitat** per rebre també correus electrònics per cada comentari, vot, fil, enquesta i conclusió nous.
+
+Per ordenar les notificacions per grup, crea un filtre a l'aplicació de correu per a la capçalera `X-Loomio-Group`. Fes servir el prefix del grup que apareix a l'assumpte, amb els claudàtors inclosos, per exemple `[bike-coop]`. Les notificacions sense prefix de grup no inclouen aquesta capçalera.
 
 L'enllaç **Cancel·la la subscripció** d'un correu de notificació obre la configuració d'aquell fil o grup, inclosa la dels correus enviats per mencions o respostes. Tria **Només per posar-se al dia** per deixar de rebre correus immediats i mantenir l'activitat al correu de resum.
 

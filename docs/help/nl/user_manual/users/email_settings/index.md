@@ -1,10 +1,10 @@
 ---
 title: Meldingen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 7b23a3ee90b26398
   group-notification-settings: c1bdd21772be5ac1
   thread-notification-settings: c413557e4b7f2cfd
-  email-delivery: 824ecddcb703d344
+  email-delivery: ec7167e9443970e8
   enable-mobile-notifications-with-web-push: 0cf73e757e13b3ff
   turn-off-external-notifications: 9980c1683fca9102
 title_source: 788011833a5a0f22
@@ -160,6 +160,8 @@ De meldingsinstellingen voor threads bieden dezelfde keuzes: **Alleen inhalen**,
 ## E-mails ontvangen
 
 Loomio verstuurt standaard een e-mail wanneer iemand je aandacht vraagt. Kies **Alle activiteiten** om ook e-mails te ontvangen over elke nieuwe reactie, stem, thread, peiling en conclusie.
+
+Maak in je e-mailapp een filter voor de kopregel `X-Loomio-Group` om meldingen per groep te sorteren. Gebruik het groepsvoorvoegsel uit de onderwerpregel, inclusief de vierkante haken, bijvoorbeeld `[bike-coop]`. Meldingen zonder groepsvoorvoegsel hebben deze kopregel niet.
 
 De link **Uitschrijven** in een meldingsmail opent de instellingen voor die thread of groep. Dit geldt ook voor e-mails die zijn verstuurd vanwege vermeldingen of antwoorden. Kies **Alleen inhalen** om directe e-mails te stoppen en de activiteit in je samenvattingsmail te behouden.
 

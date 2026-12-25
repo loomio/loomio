@@ -1,10 +1,10 @@
 ---
 title: התראות
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: a06fd9566a5b746e
   group-notification-settings: b5fa6bc703bbc4c5
   thread-notification-settings: 1b40eba5529f34f7
-  email-delivery: 392260454a105bf6
+  email-delivery: 5b2a605afde3c297
   enable-mobile-notifications-with-web-push: 15a8e37befc18dec
   turn-off-external-notifications: e6ff8509097b2845
 title_source: 788011833a5a0f22
@@ -160,6 +160,8 @@ Loomio שולחת את מייל העדכונים בבוקר לפי אזור הז
 ## שליחת דואר אלקטרוני
 
 כברירת מחדל, Loomio שולחת דואר אלקטרוני כאשר מישהו מבקש תשומת לב. בחירה ב-**כל הפעילות** מאפשרת לקבל גם מיילים על כל תגובה, הצבעה, שרשור, סקר ומסקנה חדשים.
+
+כדי למיין התראות לפי קבוצה, יש ליצור באפליקציית הדואר מסנן לפי שדה הכותרת `X-Loomio-Group`. יש להזין את קידומת הקבוצה שמופיעה בנושא המייל, כולל הסוגריים המרובעים, למשל `[bike-coop]`. בהתראות ללא קידומת קבוצה השדה הזה אינו מופיע.
 
 הקישור **ביטול מינוי** במייל התראה פותח הגדרות לאותו שרשור או לאותה קבוצה, גם במיילים שנשלחו בעקבות אזכורים או תשובות. בחירה ב-**רק השלמה** מפסיקה את המיילים המיידיים ומשאירה את הפעילות במייל העדכונים.
 

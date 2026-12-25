@@ -1,10 +1,10 @@
 ---
 title: Апавяшчэнні
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 9f4307a9ea8d693a
   group-notification-settings: beac4ed9da2b3891
   thread-notification-settings: 8ed8da0ee45533a9
-  email-delivery: c16047e749b8be07
+  email-delivery: 7501150e94c51cb1
   enable-mobile-notifications-with-web-push: ce3aaa3bd58dc93c
   turn-off-external-notifications: f5e377a7c0af3851
 title_source: 788011833a5a0f22
@@ -162,6 +162,8 @@ Loomio дасылае зводку раніцай паводле часавог�
 ## Дастаўка электроннай пошты
 
 Па змаўчанні Loomio дасылае ліст, калі патрэбна ваша ўвага. Абярыце **Уся актыўнасць**, каб таксама атрымліваць лісты пра кожны новы каментарый, голас, тэму, апытанне і выснову.
+
+Каб сартаваць апавяшчэнні па групах, стварыце ў паштовай праграме фільтр па загалоўку `X-Loomio-Group`. Укажыце прэфікс групы з тэмы ліста разам з квадратнымі дужкамі, напрыклад `[bike-coop]`. У апавяшчэннях без прэфікса групы гэтага загалоўка няма.
 
 Спасылка **Адпісацца** ў лісце з апавяшчэннем адкрывае налады для адпаведнай тэмы ці групы, у тым ліку для лістоў пра згадкі або адказы. Абярыце **Толькі даганянне**, каб спыніць неадкладныя лісты, але захаваць звесткі пра актыўнасць у зводцы.
 

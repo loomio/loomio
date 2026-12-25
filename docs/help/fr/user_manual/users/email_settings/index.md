@@ -1,10 +1,10 @@
 ---
 title: Notifications
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 109f773f4e3be3bc
   group-notification-settings: 8dffb70161e444ec
   thread-notification-settings: b4512d0cfac45c69
-  email-delivery: bed10a800ca9256d
+  email-delivery: 9f35b3d16c63007d
   enable-mobile-notifications-with-web-push: 3e0f8317baa54a0c
   turn-off-external-notifications: 7cafc698de463ff7
 title_source: 788011833a5a0f22
@@ -162,6 +162,8 @@ Les paramètres de notification d’un fil proposent les mêmes choix : **Ratt
 ## Envoi des e-mails
 
 Par défaut, Loomio envoie un e-mail lorsque quelqu’un sollicite votre attention. Choisissez **Toute activité** pour recevoir également des e-mails à chaque nouveau commentaire, vote, fil, sondage et conclusion.
+
+Pour trier les notifications par groupe, créez un filtre dans votre messagerie sur l’en-tête `X-Loomio-Group`. Reprenez le préfixe du groupe qui figure dans l’objet, crochets compris, par exemple `[bike-coop]`. Les notifications sans préfixe de groupe ne comportent pas cet en-tête.
 
 Le lien **Se désinscrire** dans un e-mail de notification ouvre les paramètres du fil ou du groupe concerné, y compris pour les e-mails envoyés à la suite de mentions ou de réponses. Choisissez **Rattrapage uniquement** pour arrêter les e-mails immédiats tout en conservant l’activité dans votre e-mail récapitulatif.
 

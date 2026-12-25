@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: c05b6651ad77af8f
   group-notification-settings: 6c5b20c91645185c
   thread-notification-settings: d49ae7eeb3a362f5
-  email-delivery: 5fa9b8964416b6d6
+  email-delivery: 9d714e87237f54e4
   enable-mobile-notifications-with-web-push: 033e7f0cc67abf54
   turn-off-external-notifications: 720d90f0c5e08634
 title: Varsler
 title_source: 788011833a5a0f22
 title_generated: 927165dc79f4a730
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -160,6 +160,8 @@ Varselinnstillinger for tråden bruker de samme valgene: **Bare oppsummering**, 
 ## E-postutsending
 
 Som standard sender Loomio en e-post når noen ber om oppmerksomheten din. Velg **All aktivitet** for også å få e-post om hver nye kommentar, stemme, tråd, avstemning og konklusjon.
+
+For å sortere varsler etter gruppe kan du opprette et filter i e-postappen for meldingshodefeltet `X-Loomio-Group`. Bruk gruppeprefikset fra emnefeltet med hakeparentesene, for eksempel `[bike-coop]`. Varsler uten gruppeprefiks mangler dette feltet.
 
 Lenken **Avslutt abonnement** i en varslings-e-post åpner innstillingene for den aktuelle tråden eller gruppen, også for e-poster som sendes ved omtaler eller svar. Velg **Bare oppsummering** for å stoppe umiddelbare e-poster og fortsatt få aktiviteten i oppsummerings-e-posten.
 

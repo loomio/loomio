@@ -1,10 +1,10 @@
 ---
 title: Уведомления
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 5e95d414ee455160
   group-notification-settings: 357b6c042ad5c2cb
   thread-notification-settings: de104412d604e910
-  email-delivery: 62b4cd76860c9628
+  email-delivery: 0f1c969894eadfba
   enable-mobile-notifications-with-web-push: 6ff8ed923a521009
   turn-off-external-notifications: 1fb378d0633aaa57
 title_source: 788011833a5a0f22
@@ -160,6 +160,8 @@ Loomio отправляет письмо со сводкой утром по ч�
 ## Доставка по электронной почте
 
 По умолчанию Loomio отправляет письмо, когда кто-то обращается к вам. Выберите **Вся активность**, чтобы также получать письма о каждом новом комментарии, голосе, ветке, опросе и выводе.
+
+Чтобы сортировать уведомления по группам, создайте в почтовом приложении фильтр по заголовку `X-Loomio-Group`. Укажите префикс группы из темы письма вместе с квадратными скобками, например `[bike-coop]`. В уведомлениях без префикса группы этого заголовка нет.
 
 Ссылка **Отписаться** в письме с уведомлением открывает настройки соответствующей ветки или группы, в том числе настройки писем об упоминаниях и ответах. Выберите **Только для просмотра пропущенных материалов.**, чтобы отключить немедленную отправку писем, сохранив сведения об активности в письмах со сводкой.
 

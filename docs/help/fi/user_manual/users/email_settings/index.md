@@ -1,10 +1,10 @@
 ---
 title: Ilmoitukset
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 168836c6d5eb1fba
   group-notification-settings: 4f21672572917b84
   thread-notification-settings: fbcc392fa2a95c5e
-  email-delivery: fa9a74126c813251
+  email-delivery: 37d5755592e50657
   enable-mobile-notifications-with-web-push: a0fd2ca8d4dea73e
   turn-off-external-notifications: 3debf588facb72a4
 title_source: 788011833a5a0f22
@@ -162,6 +162,8 @@ Ketjun ilmoitusasetuksissa on samat valinnat: **Vain kertaus**, **Kun ilmoitetaa
 ## Sähköposti-ilmoitukset
 
 Oletusarvoisesti Loomio lähettää sähköpostin, kun joku pyytää huomiotasi. Valitse **Kaikki toiminta**, jos haluat saada sähköpostin myös jokaisesta uudesta kommentista, äänestä, ketjusta, kyselystä ja johtopäätöksestä.
+
+Jos haluat lajitella ilmoitukset ryhmittäin, luo sähköpostisovelluksessa suodatin `X-Loomio-Group`-otsakekentän perusteella. Käytä viestin aiheen alussa olevaa ryhmätunnusta hakasulkeineen, esimerkiksi `[bike-coop]`. Jos aiheen alussa ei ole ryhmätunnusta, ilmoituksessa ei ole tätä otsakekenttää.
 
 Sähköposti-ilmoituksen **Lopeta tilaus** -linkki avaa kyseisen ketjun tai ryhmän asetukset. Tämä koskee myös maininnoista tai vastauksista lähetettyjä sähköposteja. Valitse **Vain kertaus**, jos haluat lopettaa välittömät sähköpostit mutta saada tiedot toiminnasta edelleen sähköpostikoosteessa.
 

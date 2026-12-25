@@ -1,10 +1,10 @@
 ---
 title: Benachrichtigungen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: bce147758258fc3c
   group-notification-settings: '0808bdab353d88c1'
   thread-notification-settings: 8c71ad5d9429742c
-  email-delivery: 3414a6c9d57e721d
+  email-delivery: 6dcbff99b281af19
   enable-mobile-notifications-with-web-push: c5e9a22fcd4c8072
   turn-off-external-notifications: '07948cd4e8ff8743'
 title_source: 788011833a5a0f22
@@ -162,6 +162,8 @@ In den Thread-Benachrichtigungseinstellungen stehen ebenfalls **Nur zum Aufholen
 ## E-Mail-Zustellung
 
 Standardmäßig sendet Loomio dir eine E-Mail, wenn jemand deine Aufmerksamkeit benötigt. Wähle **Alle Aktivitäten**, um auch E-Mails zu jedem neuen Kommentar, jeder neuen Stimme, jedem neuen Thread, jeder neuen Abstimmung und jedem neuen Fazit zu erhalten.
+
+Um Benachrichtigungen nach Gruppe zu sortieren, erstelle in deiner E-Mail-App einen Filter für die Kopfzeile `X-Loomio-Group`. Verwende das Gruppenpräfix aus dem Betreff einschließlich der eckigen Klammern, zum Beispiel `[bike-coop]`. Benachrichtigungen ohne Gruppenpräfix enthalten diese Kopfzeile nicht.
 
 Der Link **Benachrichtigungen deaktivieren** in einer Benachrichtigungs-E-Mail öffnet die Einstellungen für den betreffenden Thread oder die betreffende Gruppe. Das gilt auch für E-Mails zu Erwähnungen oder Antworten. Wähle **Nur zum Aufholen**, um sofortige E-Mails zu deaktivieren und die Aktivitäten weiterhin in deiner Zusammenfassung zu erhalten.
 

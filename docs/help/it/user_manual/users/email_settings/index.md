@@ -1,10 +1,10 @@
 ---
 title: Notifiche
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 003e9281f1506f0a
   group-notification-settings: 60b309c9810749ac
   thread-notification-settings: e2f024df0cbb338b
-  email-delivery: 6e3957e9974014f8
+  email-delivery: b6c4595b3b314b2b
   enable-mobile-notifications-with-web-push: 9103a41eebe8cbb5
   turn-off-external-notifications: 804eddaa9f786aa2
 title_source: 788011833a5a0f22
@@ -162,6 +162,8 @@ Le impostazioni delle notifiche della conversazione offrono le stesse opzioni: *
 ## Invio delle email
 
 Per impostazione predefinita, Loomio invia un'email quando qualcuno richiede la tua attenzione. Scegli **Tutte le attività** per ricevere anche email su ogni nuovo commento, voto, conversazione, sondaggio e conclusione.
+
+Per organizzare le notifiche per gruppo, crea un filtro nell'app di posta per l'intestazione `X-Loomio-Group`. Usa il prefisso del gruppo che compare nell'oggetto, comprese le parentesi quadre, ad esempio `[bike-coop]`. Le notifiche senza prefisso di gruppo non includono questa intestazione.
 
 Il link **Discriviti** in un'email di notifica apre le impostazioni della conversazione o del gruppo corrispondente, anche per le email inviate per menzioni o risposte. Scegli **Solo recupero** per interrompere le email immediate mantenendo le attività nella tua email di riepilogo.
 

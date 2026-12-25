@@ -1,10 +1,10 @@
 ---
 title: Сповіщення
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 89589545d9135b93765032bcb60a957ddda69d35
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  provider: OpenAI GPT-6
+  'on': '2026-12-22'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: ab499e086a92c19a
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 55060b44bf3f9022
   group-notification-settings: bbc21886fe7e3641
   thread-notification-settings: cb19cf87ff85908a
-  email-delivery: 96645112735fc52d
+  email-delivery: 51849a19d5477322
   enable-mobile-notifications-with-web-push: 0f440d66aed4626d
   turn-off-external-notifications: e27a7dd594087b4d
 title_source: 788011833a5a0f22
@@ -160,6 +160,8 @@ Loomio надсилає дайджест уранці за часовим поя
 ## Надсилання електронною поштою
 
 За замовчуванням Loomio надсилає електронний лист, коли хтось потребує вашої уваги. Оберіть **Вся активність**, щоб також отримувати листи про кожен новий коментар, голос, тему, опитування та висновок.
+
+Щоб сортувати сповіщення за групами, створіть у поштовому застосунку фільтр за заголовком `X-Loomio-Group`. Укажіть префікс групи з теми листа разом із квадратними дужками, наприклад `[bike-coop]`. У сповіщеннях без префікса групи цього заголовка немає.
 
 Посилання **Відписатися** в листі зі сповіщенням відкриває налаштування для відповідної теми або групи, зокрема для листів, надісланих через згадку про вас або відповідь вам. Оберіть **Тільки надолуження згаяне**, щоб припинити негайне надсилання листів, але зберегти активність у дайджесті.
 
