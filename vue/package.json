@@ -94,7 +94,7 @@
     "pug": "latest",
     "sass-embedded": "^1.109.0",
     "unplugin-vue-components": "latest",
-    "vite": "8.4.2",
+    "vite": "8.4.5",
     "vite-plugin-env-compatible": "latest",
     "vite-plugin-vuetify": "latest",
     "vitest": "^5.1.2",
