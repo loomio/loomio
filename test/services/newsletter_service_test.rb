@@ -37,7 +37,7 @@ class NewsletterServiceTest < ActiveSupport::TestCase
     WebMock.stub_request(:get, 'https://listmonk.test/api/subscribers').
       with(
         basic_auth: %w[username password],
-        query: { query: "subscribers.email LIKE 'pat@example.test'" }
+        query: { query: "subscribers.email = 'pat@example.test'" }
       ).
       to_return(status: 200, body: { data: { results: [ { id: 123 } ] } }.to_json)
     WebMock.stub_request(:delete, 'https://listmonk.test/api/subscribers/123').
@@ -55,7 +55,7 @@ class NewsletterServiceTest < ActiveSupport::TestCase
 
   test "does not use a malformed subscriber ID in the delete path" do
     WebMock.stub_request(:get, 'https://listmonk.test/api/subscribers').
-      with(query: { query: "subscribers.email LIKE 'pat@example.test'" }).
+      with(query: { query: "subscribers.email = 'pat@example.test'" }).
       to_return(status: 200, body: { data: { results: [ { id: '../admin' } ] } }.to_json)
 
     NewsletterService.stub(:enabled?, true) do

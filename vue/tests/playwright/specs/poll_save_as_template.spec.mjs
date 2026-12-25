@@ -49,7 +49,7 @@ for (const [state, params] of [
     const pollForm = page.locator('.poll-common-form');
     await expect(pollForm).toContainText('I support these changes');
     await expect(pollForm).toContainText('These changes need revision');
-    await pollForm.locator('.poll-common-form__title input').fill('Next article proposal');
+    await pollForm.locator('.poll-common-form-fields__title input').fill('Next article proposal');
     await pollForm.locator('.poll-common-form__submit').click();
     await issuePrefilledVoters(page);
     await expect(page.locator('.topic-header .tags-display')).toContainText('Consent');
