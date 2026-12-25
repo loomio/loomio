@@ -80,6 +80,7 @@ class PollAbilityContractTest < ActiveSupport::TestCase
       close: ability.can?(:close, poll),
       reopen: ability.can?(:reopen, poll),
       export: ability.can?(:export, poll),
+      export_voters: ability.can?(:export_voters, poll),
       create_outcome: ability.can?(:create, Outcome.new(poll: poll))
     }
   end

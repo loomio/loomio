@@ -74,19 +74,8 @@ class PollExporter
       quorum_pct: @poll.quorum_pct,
       quorum_operator: (@poll.quorum_pct ? @poll.quorum_operator : nil),
       quorum_threshold: (@poll.quorum_pct ? PollService.result_number(@poll.quorum_threshold) : nil),
-      quorum_reached: (@poll.quorum_pct ? @poll.quorum_reached? : nil),
-      vote_count_cast: @poll.vote_count_cast,
-      vote_count_uncast: @poll.vote_count_uncast,
-      vote_count_eligible: @poll.vote_count_eligible
-    }
-    if @poll.weighted_voting?
-      data[:vote_weight_eligible] = PollService.result_number(@poll.vote_weight_eligible)
-      data[:vote_weight_cast] = PollService.result_number(@poll.vote_weight_cast)
-      data[:vote_weight_uncast] = PollService.result_number(@poll.vote_weight_uncast)
-      if @poll.show_none_of_the_above?
-        data[:vote_weight_none_of_the_above] = PollService.result_number(@poll.vote_weight_none_of_the_above)
-      end
-    end
+      quorum_reached: (@poll.quorum_pct ? @poll.quorum_reached? : nil)
+    }.merge(PollVotesService.reconciliation_totals(poll: @poll))
     data.merge(
       details: @poll.details,
       group_name: @poll.group.full_name,
@@ -102,17 +91,19 @@ class PollExporter
   def to_csv(opts={})
     raise CanCan::AccessDenied unless @poll.results_available?
 
+    meta = meta_table
     CSV.generate do |csv|
       csv << ['poll']
-      csv << meta_table.keys
-      csv << meta_table.values
+      csv << meta.keys
+      csv << meta.values
       csv << ['poll_options']
       csv << OPTION_KEYS
       option_rows.each { |row| csv << row }
       if @poll.anonymous?
+        headers, rows = roll_table(PollVotesService.anonymous_roll(poll: @poll, actor: @actor))
         csv << ['voters']
-        csv << anonymous_voter_headers
-        anonymous_voter_rows.each { |row| csv << row }
+        csv << headers
+        rows.each { |row| csv << row }
       else
         csv << ['votes']
         csv << vote_headers
@@ -127,7 +118,8 @@ class PollExporter
     raise CanCan::AccessDenied unless @poll.results_available?
 
     third_sheet_name, third_headers, third_rows = if @poll.anonymous?
-      ["Voters", anonymous_voter_headers, anonymous_voter_rows]
+      headers, rows = roll_table(PollVotesService.anonymous_roll(poll: @poll, actor: @actor))
+      ["Voters", headers, rows]
     else
       ["Votes", vote_headers, vote_rows]
     end
@@ -151,20 +143,21 @@ class PollExporter
   # Pre-vote / admin electorate roll export: includes eligible voters and
   # configured vote weights only, never voting status, cast counts, or ballots.
   def to_voters_csv
-    raise CanCan::AccessDenied unless @actor.can?(:export_voters, @poll)
+    headers, rows = roll_table(PollVotesService.preopen_roll(poll: @poll, actor: @actor))
+    meta = voters_meta_table
 
     CSV.generate do |csv|
       csv << ['poll']
-      csv << voters_meta_table.keys
-      csv << voters_meta_table.values
+      csv << meta.keys
+      csv << meta.values
       csv << ['voters']
-      csv << preopen_voter_headers
-      preopen_voter_rows.each { |row| csv << row }
+      csv << headers
+      rows.each { |row| csv << row }
     end
   end
 
   def to_voters_xlsx
-    raise CanCan::AccessDenied unless @actor.can?(:export_voters, @poll)
+    headers, rows = roll_table(PollVotesService.preopen_roll(poll: @poll, actor: @actor))
 
     XlsxExport.build(
       "Poll" => {
@@ -172,8 +165,8 @@ class PollExporter
         rows: voters_meta_table.map { |key, value| [key.to_s, value] }
       },
       "Voters" => {
-        headers: preopen_voter_headers,
-        rows: preopen_voter_rows
+        headers: headers,
+        rows: rows
       }
     )
   end
@@ -208,122 +201,20 @@ class PollExporter
     ).compact
   end
 
-  def anonymous_voter_columns
-    @anonymous_voter_columns ||= begin
-      show_details = @poll.voter_details_visible_to?(@actor)
-      show_email = @poll.voter_email_visible_to?(@actor)
-      show_weights = @poll.voter_weights_visible_to?(@actor)
-      show_own_weight = @poll.weighted_voting? && @actor.is_logged_in? && @poll.anonymous_poll_voters.active.exists?(voter_id: @actor.id)
-      show_status = @poll.participation_status_visible?
-
-      cols = %w[voter_id voter_name]
-      cols << 'voter_email' if show_email
-      cols << 'vote_cast' if show_status
-      cols << 'vote_weight' if @poll.weighted_voting? && (show_weights || show_own_weight)
-      if show_details
-        cols.concat(%w[member_since inviter_name invited_on])
-        cols << 'added_after_open' if @poll.opened_at.present?
-      end
-      {
-        headers: cols,
-        show_details:,
-        show_email:,
-        show_weights:,
-        show_status:
-      }
+  def roll_table(roll)
+    meta = roll.fetch(:meta)
+    columns = [[:voter_id, 'voter_id'], [:voter_name, 'voter_name']]
+    columns << [:voter_email, 'voter_email'] if meta[:show_voter_email]
+    columns << [:vote_cast, 'vote_cast'] if meta[:participation_status_visible]
+    columns << [:weight, 'vote_weight'] if @poll.weighted_voting? && (meta[:show_voter_weights] || meta[:show_own_weight])
+    if meta[:show_voter_details]
+      columns.concat([[:member_since, 'member_since'], [:inviter_name, 'inviter_name'], [:invited_on, 'invited_on']])
+      columns << [:added_after_open, 'added_after_open'] if @poll.opened_at.present?
     end
-  end
 
-  def anonymous_voter_headers
-    anonymous_voter_columns[:headers]
-  end
-
-  # Deterministic ID order ensures the exported roll never reflects submission
-  # order, and rows carry only authorized participation metadata.
-  def anonymous_voter_rows
-    cfg = anonymous_voter_columns
-    records = @poll.anonymous_poll_voters.active.includes(:voter, :inviter).order(:id).to_a
-    memberships = cfg[:show_details] ? @poll.group.memberships.where(user_id: records.map(&:voter_id)).index_by(&:user_id) : {}
-
-    records.map do |record|
-      row = [record.voter_id, record.voter.name]
-      row << record.voter.email if cfg[:show_email]
-      row << record.ballot_submitted if cfg[:show_status]
-      if cfg[:headers].include?('vote_weight')
-        row << ((cfg[:show_weights] || record.voter_id == @actor.id) ? VoteWeight.format(record.weight) : nil)
-      end
-      if cfg[:show_details]
-        row << memberships[record.voter_id]&.accepted_at&.to_date&.iso8601
-        row << record.inviter&.name
-        row << record.invited_at&.to_date&.iso8601
-        row << @poll.added_after_open?(record.invited_at) if @poll.opened_at.present?
-      end
-      row
-    end
-  end
-
-  def preopen_voter_columns
-    @preopen_voter_columns ||= begin
-      show_details = @poll.voter_details_visible_to?(@actor)
-      show_email = @poll.voter_email_visible_to?(@actor)
-
-      cols = %w[voter_id voter_name]
-      cols << 'voter_email' if show_email
-      cols << 'vote_weight' if @poll.weighted_voting?
-      if show_details
-        cols.concat(%w[member_since inviter_name invited_on])
-        cols << 'added_after_open' if @poll.opened_at.present?
-      end
-      {headers: cols, show_details:, show_email:}
-    end
-  end
-
-  def preopen_voter_headers
-    preopen_voter_columns[:headers]
-  end
-
-  def preopen_voter_rows
-    cfg = preopen_voter_columns
-    if @poll.anonymous?
-      records = @poll.anonymous_poll_voters.active.includes(:voter, :inviter).order(:id).to_a
-      memberships = cfg[:show_details] ? @poll.group.memberships.where(user_id: records.map(&:voter_id)).index_by(&:user_id) : {}
-      records.map do |record|
-        build_preopen_voter_row(
-          user: record.voter,
-          weight: record.weight,
-          inviter: record.inviter,
-          invited_at: record.invited_at,
-          membership: memberships[record.voter_id],
-          cfg: cfg
-        )
-      end
-    else
-      records = @poll.stances.latest.includes(:participant, :inviter).order(:id).to_a
-      memberships = cfg[:show_details] ? @poll.group.memberships.where(user_id: records.map(&:participant_id)).index_by(&:user_id) : {}
-      records.map do |record|
-        build_preopen_voter_row(
-          user: record.participant,
-          weight: record.weight,
-          inviter: record.inviter,
-          invited_at: record.created_at,
-          membership: memberships[record.participant_id],
-          cfg: cfg
-        )
-      end
-    end
-  end
-
-  def build_preopen_voter_row(user:, weight:, inviter:, invited_at:, membership:, cfg:)
-    row = [user.id, user.name]
-    row << user.email if cfg[:show_email]
-    row << VoteWeight.format(weight) if @poll.weighted_voting?
-    if cfg[:show_details]
-      row << membership&.accepted_at&.to_date&.iso8601
-      row << inviter&.name
-      row << invited_at&.to_date&.iso8601
-      row << @poll.added_after_open?(invited_at) if @poll.opened_at.present?
-    end
-    row
+    headers = columns.map(&:last)
+    rows = roll.fetch(:voters).map { |voter| columns.map { |key, _| voter[key] } }
+    [headers, rows]
   end
 
   def vote_headers

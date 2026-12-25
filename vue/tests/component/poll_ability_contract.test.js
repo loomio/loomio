@@ -27,6 +27,7 @@ const CLIENT_ABILITIES = {
   close: poll => PollAbility.canClose(poll),
   reopen: poll => PollAbility.canReopen(poll),
   export: poll => PollAbility.canExport(poll),
+  export_voters: poll => PollAbility.canExportVoters(poll),
   create_outcome: poll => OutcomeAbility.canCreate(poll)
 };
 

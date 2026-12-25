@@ -8,6 +8,7 @@ import Flash from '@/shared/services/flash';
 import EventBus from '@/shared/services/event_bus';
 import RecipientsAutocomplete from '@/components/common/recipients_autocomplete';
 import StanceService from '@/shared/services/stance_service';
+import PollAbility from '@/shared/abilities/poll_ability';
 import LmoUrlService from '@/shared/services/lmo_url_service';
 import { voteWeightValid } from '@/shared/helpers/vote_weight';
 
@@ -72,7 +73,7 @@ const selectedPollHomeAudience = computed(() => {
 });
 const canManageWeights = computed(() => (!poll.anonymous || !poll.openedAt) && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
 const showReadOnlyWeights = computed(() => poll.anonymous && !!poll.openedAt && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
-const canExportVoters = computed(() => !poll.discardedAt && !poll.closedAt && poll.adminsInclude(Session.user()) && voterTotal.value > 0);
+const canExportVoters = computed(() => PollAbility.canExportVoters(poll) && voterTotal.value > 0);
 const canRemoveVoters = computed(() => (!poll.anonymous || !poll.openedAt) && !poll.closedAt && poll.adminsInclude(Session.user()));
 const canEditPollSettings = computed(() => !poll.closedAt && (poll.adminsInclude(Session.user()) || poll.authorId === Session.user().id));
 const canUseMemberWeights = computed(() => Boolean(poll.groupId));
