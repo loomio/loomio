@@ -1,6 +1,6 @@
 # Keep the existing proxy generator while patching the HTTP server underneath it.
 FROM nginxproxy/nginx-proxy:1.11.6-alpine@sha256:99376e95c8754547213d411222a2c4dca046d974e753ae2a1c9aef09b2c03364 AS proxy
-FROM nginx:1.31.9-alpine@sha256:90b6bd2aec278b16b98221d64deb1d6d35d164567f507ab0716e6053878315aa
+FROM nginx:1.31.11-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
 
 RUN apk add --no-cache bash openssl
 COPY --from=proxy /usr/local/bin/docker-gen /usr/local/bin/forego /usr/local/bin/
