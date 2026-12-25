@@ -29,7 +29,10 @@ vi.mock('@/shared/services/flash', () => ({default: {success: mocks.success, fro
 vi.mock('@/shared/services/session', () => ({default: {user: () => ({id: 1})}}));
 vi.mock('@/shared/services/stance_service', () => ({default: {}}));
 vi.mock('@/shared/services/event_bus', () => ({default: {$emit: mocks.emit, $on: vi.fn(), $off: vi.fn()}}));
-vi.mock('@/shared/abilities/poll_ability', () => ({default: {canAddVoters: mocks.canAddVoters}}));
+vi.mock('@/shared/abilities/poll_ability', () => ({default: {
+  canAddVoters: mocks.canAddVoters,
+  canExportVoters: () => true
+}}));
 vi.mock('@/components/common/recipients_autocomplete', () => ({default: {name: 'RecipientsAutocomplete', template: '<div />'}}));
 vi.mock('vue-i18n', async importOriginal => ({
   ...await importOriginal(),
