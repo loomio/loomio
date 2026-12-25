@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 4c5dd5e50b02cfd3
-  before-voting-opens: a4e46442847d57c1
-  what-every-audit-checks: 0e190e9fcd8da2cb
-  who-can-audit: d94e51392bcb4c1c
+  introduction: 612d73a8dd46a9b5
+  before-voting-opens: 7f73302d6185f985
+  who-can-audit: ba21758a59435e7e
   named-polls: e66975c6ccd1c792
   anonymous-unweighted-polls: 806785a2c453de6f
   anonymous-weighted-polls: e372cd87cfc6a8a1
   stv-elections: 0f0371cabaa67c99
   scope-of-audit: d00036fa2ccb397c
+  auditing-tools: 2e52dd2dc0a5be0a
 title: Audyt wyników ankiety
 title_source: e2e498696f185576
 title_generated: 88ca11d143e8a9d2
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Jak zweryfikować uprawnionych głosujących, zablokowane wagi głosów, sumy uczestnictwa i wyniki ankiet jawnych, anonimowych, ważonych i STV w Loomio. -->
 
-Po zamknięciu ankiety możesz sprawdzić, kto był uprawniony do głosowania, potwierdzić, że sumy głosów wydanych, oddanych i nieoddanych się zgadzają, oraz zweryfikować opublikowane wyniki na stronie **Głosy** i w eksportach arkuszy kalkulacyjnych Loomio.
+Loomio udostępnia członkom i administratorom wbudowane narzędzia pozwalające sprawdzić, kto był uprawniony do głosowania, potwierdzić, że sumy głosów wydanych, oddanych i nieoddanych się zgadzają, oraz zweryfikować opublikowane wyniki.
 
 Przebieg audytu zależy od tego, czy ankieta jest jawna czy [anonimowa](/en/user_manual/polls/anonymous_voting), czy włączono [głosowanie ważone](/en/user_manual/polls/weighted_voting) oraz czy ankieta jest [wyborami STV](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Przed otwarciem głosowania
+## Narzędzia do audytu
 
-W przypadku formalnych głosowań, komisji lub walnych zgromadzeń przygotuj listę głosujących przed rozpoczęciem głosowania:
+Większość audytów korzysta z dwóch miejsc w Loomio — strony **Głosy** oraz eksportów arkuszy kalkulacyjnych ankiety — a także dwóch opcjonalnych eksportów do przeglądu przed głosowaniem i dla wyborów STV:
 
-1. Utwórz ankietę i wybierz **Zapisz jako szkic (otwórz później)** lub zaplanuj przyszły czas otwarcia w kroku 3 (**Otwarcie i zamknięcie**).
-2. Otwórz **Zarządzaj wyborcami**, aby sprawdzić uprawnionych głosujących i dostosować indywidualne wagi głosów.
-3. Wybierz **Eksportuj listę głosujących (XLSX)** lub **Eksportuj listę głosujących (CSV)**, aby zapisać kopię listy uprawnionych głosujących i ich skonfigurowanych wag przed rozpoczęciem głosowania.
-4. Poproś członka komisji skrutacyjnej lub drugiego administratora o sprawdzenie wyeksportowanej listy i potwierdzenie łącznej wagi wydanych głosów.
-5. Otwórz głosowanie po uzgodnieniu listy.
-
-W ankietach anonimowych anonimowość, głosowanie ważone, usuwanie głosujących oraz istniejące wagi głosów zostają trwale zablokowane w momencie otwarcia głosowania. Administratorzy mogą nadal dodawać głosujących, gdy głosowanie jest otwarte, oraz eksportować aktualną listę głosujących w dowolnym momencie przed zamknięciem; lista głosujących sprzed zamknięcia nigdy nie zawiera informacji o tym, czy ktoś głosował, ani żadnych wyników.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Co sprawdza każdy audyt
-
-Otwórz zamkniętą ankietę i wybierz **Zobacz głosy** albo pobierz eksport **XLSX** lub **CSV** ankiety z widoku **Zobacz głosy** lub z menu ankiety. Każdy audyt sprawdza trzy elementy:
-
-- **Uprawnienia i pochodzenie:** Przejrzyj listę **Głosujący**, aby potwierdzić, że wszystkie wymienione osoby były uprawnione do głosowania. Członkowie grupy i głosujący w ankiecie widzą, kiedy dana osoba dołączyła do grupy, kto ją zaprosił i kiedy została zaproszona; głosujący dodani po otwarciu głosowania są oznaczeni jako **Dodano po otwarciu** (`added_after_open` w eksportach). Administratorzy grupy widzą również adresy e-mail, aby rozróżnić osoby o tym samym imieniu i nazwisku.
-- **Sumy wydanych, oddanych i nieoddanych głosów:** Potwierdź, że `cast + not voted = issued` dla liczby głosujących oraz (gdy włączone jest głosowanie ważone), że `cast weight + uncast weight = eligible weight`.
-- **Kworum i zasady udziału głosów:** Sprawdź czas otwarcia i zamknięcia ankiety, próg kworum oraz informację, czy kworum zostało osiągnięte, w arkuszu **Ankieta** eksportu.
+- **Strona Głosy (`View votes`):** Pokazuje sumy głosów wydanych, oddanych i nieoddanych (w tym sumy wag głosów w ankietach ważonych), wymienia każdego uprawnionego głosującego wraz z informacją, kto go zaprosił i kiedy dołączył, oznacza osoby dodane po otwarciu głosowania (**Dodano po otwarciu**) oraz pozwala wyszukiwać lub filtrować według **Zagłosował(a)** i **Nie zagłosował(a)**.
+- **Eksporty arkuszy kalkulacyjnych (`XLSX` i `CSV`):** Dostępne z poziomu **Zobacz głosy** lub menu ankiety po zamknięciu głosowania (albo gdy wyniki są widoczne w ankietach jawnych). Każdy plik zawiera trzy sekcje lub arkusze: **Ankieta** (ustawienia, czas otwarcia i zamknięcia, kworum oraz sumy głosów wydanych, oddanych i nieoddanych), **Opcje** (obliczone wyniki) oraz **Głosy** (ankiety jawne) lub **Głosujący** (zamknięte ankiety anonimowe), dzięki czemu możesz sprawdzić sumy bezpośrednio w programie Excel lub Arkuszach Google.
+- **Eksport listy głosujących przed głosowaniem (`XLSX` i `CSV`):** Dostępny dla administratorów ankiety w **Zarządzaj wyborcami** przed zamknięciem ankiety, aby członek komisji skrutacyjnej lub drugi administrator mógł sprawdzić uprawnionych głosujących i skonfigurowane wagi głosów przed rozpoczęciem głosowania. Nigdy nie zawiera informacji o tym, czy ktoś głosował, ani żadnych wyników.
+- **Eksport kart do głosowania BLT (tylko wybory STV):** Dostępny z poziomu **Zobacz głosy** lub menu ankiety po zamknięciu wyborów STV. Zawiera zgrupowane rankingi kandydatów bez tożsamości głosujących, dzięki czemu każdy może ponownie przeliczyć wybory w niezależnym narzędziu do liczenia głosów STV.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Każda osoba, która może wyświetlać wyniki zamkniętej ankiety, może otworz
 
 - **Status uczestnictwa (kto głosował):** W ankietach anonimowych informacja o tym, czy dana osoba głosowała (`vote_cast`), jest widoczna dopiero wtedy, gdy w głosowaniu weźmie udział wystarczająca liczba różnych osób: co najmniej tyle, ile wynosi kworum ankiety (mierzone liczbą głosujących), a w przeciwnym razie co najmniej połowa uprawnionych głosujących, i nigdy mniej niż trzy osoby głosujące.
 - **Indywidualne wagi głosów:** W jawnych ankietach ważonych każda osoba mająca dostęp do głosów widzi wagę każdego głosującego. W zamkniętych anonimowych ankietach ważonych administratorzy i członkowie mają taki sam dostęp do wyników i danych audytu: po osiągnięciu progu uczestnictwa każdy członek grupy, głosujący w ankiecie i administrator ankiety widzi zablokowaną wagę każdego głosującego, dzięki czemu każdy może pełnić rolę członka komisji skrutacyjnej i zweryfikować sumy ważone. Poniżej tego progu każdy głosujący widzi tylko własną wagę. Odwiedzający, którzy nie są ani członkami grupy, ani głosującymi w publicznej ankiecie, widzą tylko imiona i nazwiska.
-- **Adresy e-mail:** Widoczne wyłącznie dla administratorów grupy.
+- **Adresy e-mail:** Widoczne wyłącznie dla administratorów grupy, aby odróżnić osoby o tym samym imieniu i nazwisku.
+
+<!-- translation-section: before-voting-opens -->
+
+## Przed otwarciem głosowania
+
+W przypadku formalnych głosowań, komisji lub walnych zgromadzeń przygotuj i zapisz listę głosujących przed rozpoczęciem głosowania:
+
+1. Utwórz ankietę i wybierz **Zapisz jako szkic (otwórz później)** lub zaplanuj przyszły czas otwarcia w kroku 3 (**Otwarcie i zamknięcie**).
+2. Otwórz **Zarządzaj wyborcami**, aby sprawdzić uprawnionych głosujących i dostosować indywidualne wagi głosów.
+3. Wybierz **Eksportuj listę głosujących (XLSX)** lub **Eksportuj listę głosujących (CSV)**, aby zapisać kopię listy uprawnionych głosujących i ich skonfigurowanych wag przed rozpoczęciem głosowania.
+4. Poproś członka komisji skrutacyjnej lub drugiego administratora o sprawdzenie wyeksportowanej listy i potwierdzenie łącznej wagi wydanych głosów.
+5. Otwórz głosowanie po uzgodnieniu listy.
+
+W ankietach anonimowych anonimowość, głosowanie ważone, usuwanie głosujących oraz istniejące wagi głosów zostają trwale zablokowane w momencie otwarcia głosowania. Administratorzy mogą nadal dodawać głosujących, gdy głosowanie jest otwarte, oraz eksportować aktualną listę głosujących w dowolnym momencie przed zamknięciem; lista głosujących sprzed zamknięcia nigdy nie zawiera informacji o tym, czy ktoś głosował, ani żadnych wyników.
 
 <!-- translation-section: named-polls -->
 

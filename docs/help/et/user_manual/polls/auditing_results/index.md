@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: e69ac9e6eb2058e6
-  before-voting-opens: 5d4b28731993875c
-  what-every-audit-checks: f117a19b9feb0cf1
-  who-can-audit: aaf1685d6c9d7d2b
+  introduction: b0169d8809624abe
+  before-voting-opens: c43a24afe9c9ef4f
+  who-can-audit: 14d3793f7594bf3f
   named-polls: 04135b8e25da2b89
   anonymous-unweighted-polls: 27fcaee2b53ce591
   anonymous-weighted-polls: e5bca7ed1446e3af
   stv-elections: 52bd1e495583652c
   scope-of-audit: 8815d7893d78b432
+  auditing-tools: 0cbff1b7fa5a0d42
 title: Hääletuse tulemuste auditeerimine
 title_source: e2e498696f185576
 title_generated: a694905eea8a249e
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Kuidas kontrollida hääleõiguslikke hääletajaid, lukustatud häälte kaale, osaluse kogusummasid ja tulemusi nimelistel, anonüümsetel, kaalutud ja STV-hääletustel Loomios. -->
 
-Pärast hääletuse sulgemist saad lehe **Hääled** ja Loomio tabelieksportide abil kontrollida, kellel oli hääleõigus, kinnitada, et väljastatud, antud ja andmata häälte kogusummad klapivad, ning veenduda avaldatud tulemuste õigsuses.
+Loomio pakub liikmetele ja administraatoritele sisseehitatud tööriistu, millega kontrollida, kellel oli hääleõigus, kinnitada, et väljastatud, antud ja andmata häälte kogusummad klapivad, ning veenduda avaldatud tulemuste õigsuses.
 
-Auditi käik sõltub sellest, kas hääletus on nimeline või [anonüümne](/en/user_manual/polls/anonymous_voting), kas [kaalutud hääletamine](/en/user_manual/polls/weighted_voting) on lubatud ja kas tegemist on [STV-valimistega](/en/user_manual/polls/stv).
+Auditi ulatus sõltub sellest, kas hääletus on nimeline või [anonüümne](/en/user_manual/polls/anonymous_voting), kas [kaalutud hääletamine](/en/user_manual/polls/weighted_voting) on lubatud ja kas tegemist on [STV-valimistega](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Enne hääletamise avamist
+## Auditeerimistööriistad
 
-Ametlike hääletuste, komisjonide või üldkoosolekute puhul valmista hääletajate nimekiri enne hääletamise algust ette:
+Enamikus auditites kasutatakse Loomios kahte kohta – lehte **Hääled** ja hääletuse tabelieksporte – ning kahte valikulist eksporti hääletuseelseks ülevaatuseks ja STV-valimiste jaoks:
 
-1. Loo hääletus ja vali **Salvesta mustandina (ava hiljem)** või määra tulevane avamisaeg 3. sammus (**Avamine ja sulgemine**).
-2. Ava **Halda hääletajaid**, et kontrollida hääleõiguslikke hääletajaid ja muuta vajadusel individuaalseid häälte kaale.
-3. Vali **Ekspordi hääletajate nimekiri (XLSX)** või **Ekspordi hääletajate nimekiri (CSV)**, et salvestada enne hääletamise algust koopia hääleõiguslikest hääletajatest ja nende määratud kaaludest.
-4. Lase häältelugejal või teisel administraatoril eksporditud nimekiri üle vaadata ja kinnitada väljastatud häälte kaalu kogusumma.
-5. Ava hääletamine, kui nimekiri on kinnitatud.
-
-Anonüümsetel hääletustel lukustuvad anonüümsus, kaalutud hääletamine, hääletajate eemaldamine ja olemasolevad häälte kaalud jäädavalt kohe, kui hääletamine avaneb. Administraatorid saavad hääletamise ajal siiski hääletajaid lisada ning eksportida kehtiva hääletajate nimekirja igal ajal enne sulgemist; sulgemiseelne hääletajate nimekiri ei sisalda kunagi teavet selle kohta, kas keegi on hääletanud, ega tulemusi.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Mida iga audit kontrollib
-
-Ava suletud hääletus ja vali **Vaata hääli** või laadi hääletuse **XLSX**- või **CSV**-eksport alla vaatest **Vaata hääli** või hääletuse menüüst. Iga audit kontrollib kolme asja:
-
-- **Hääleõigus ja päritolu:** Vaata üle nimekiri **Hääletajad**, et kinnitada kõigi nimekirjas olijate hääleõigus. Grupi liikmed ja hääletusel osalejad näevad, millal iga inimene grupiga liitus, kes ta kutsus ja millal ta kutsuti; pärast hääletamise avamist lisatud hääletajad on tähistatud märgisega **Lisatud pärast avamist** (ekspordis `added_after_open`). Grupi administraatorid näevad ka e-posti aadresse, et eristada samanimelisi inimesi.
-- **Väljastatud, antud ja andmata häälte kogusummad:** Kinnita, et hääletajate arvu puhul kehtib `cast + not voted = issued` ning (kui kaalutud hääletamine on lubatud) `cast weight + uncast weight = eligible weight`.
-- **Kvoorumi ja häälte osakaalu reeglid:** Kontrolli ekspordi lehel **Hääletus** hääletuse avamis- ja sulgemisaega, kvoorumi lävendit ning seda, kas kvoorum täitus.
+- **Leht Hääled (`View votes`):** Kuvab väljastatud, antud ja hääletamata kogusummad (sh häälte kaalu kogusummad kaalutud hääletustel), loetleb kõik hääleõiguslikud hääletajad koos sellega, kes nad kutsus ja millal nad liitusid, märgib ära kõik pärast hääletamise avamist lisatud inimesed (**Lisatud pärast avamist**) ning võimaldab otsida või filtreerida oleku **Hääletanud** ja **Ei ole hääletanud** järgi.
+- **Tabeliekspordid (`XLSX` ja `CSV`):** Saadaval vaates **Vaata hääli** või hääletuse menüüs pärast hääletuse sulgemist (või nimelistel hääletustel seni, kuni tulemused on nähtavad). Iga fail sisaldab kolme jaotist või lehte: **Hääletus** (seaded, avamis- ja sulgemisaeg, kvoorum ning väljastatud, antud ja andmata kogusummad), **Valikud** (arvutatud tulemused) ja **Hääled** (nimelised hääletused) või **Hääletajad** (suletud anonüümsed hääletused), et saaksid summasid otse Excelis või Google Sheetsis kontrollida.
+- **Hääletuseelne hääletajate nimekirja eksport (`XLSX` ja `CSV`):** Saadaval hääletuse administraatoritele jaotises **Halda hääletajaid** enne hääletuse sulgemist, et häältelugeja või teine administraator saaks enne hääletamise algust üle vaadata hääleõiguslikud hääletajad ja määratud häälte kaalud. See ei sisalda kunagi teavet selle kohta, kas keegi on hääletanud, ega tulemusi.
+- **BLT-sedelite eksport (ainult STV-valimised):** Saadaval vaates **Vaata hääli** või hääletuse menüüs pärast STV-valimiste sulgemist. Loetleb grupeeritud kandidaatide paremusjärjestused ilma hääletajate isikuteta, et igaüks saaks valimised sõltumatus STV-loendustööriistas üle lugeda.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Igaüks, kes saab vaadata suletud hääletuse tulemusi, saab avada vaate **Vaata
 
 - **Osaluse olek (kes hääletas):** Anonüümsetel hääletustel kuvatakse iga inimese hääletamise olekut (`vote_cast`) alles siis, kui osalenud on piisavalt erinevaid inimesi: vähemalt hääletuse kvoorumi jagu (hääletajate arvuna), muidu vähemalt pooled hääleõiguslikest hääletajatest ja mitte kunagi vähem kui kolm hääletajat.
 - **Individuaalsed häälte kaalud:** Nimelistel kaalutud hääletustel näeb igaüks, kes saab hääli vaadata, iga hääletaja kaalu. Suletud anonüümsetel kaalutud hääletustel on administraatoritel ja liikmetel tulemustele ja auditiandmetele sama ligipääs: kui osaluse lävend on täidetud, näeb iga grupi liige, hääletaja ja hääletuse administraator iga hääletaja lukustatud kaalu, et igaüks saaks tegutseda häältelugejana ja kontrollida kaalutud summasid. Alla selle lävendi näeb iga hääletaja ainult omaenda kaalu. Külastajad, kes ei ole avalikul hääletusel grupi liikmed ega hääletajad, näevad ainult nimesid.
-- **E-posti aadressid:** Kuvatakse ainult grupi administraatoritele.
+- **E-posti aadressid:** Kuvatakse ainult grupi administraatoritele, et eristada sama nimega inimesi.
+
+<!-- translation-section: before-voting-opens -->
+
+## Enne hääletamise avamist
+
+Ametlike hääletuste, komisjonide või üldkoosolekute puhul valmista hääletajate nimekiri enne hääletamise algust ette ja salvesta see:
+
+1. Loo hääletus ja vali **Salvesta mustandina (ava hiljem)** või määra tulevane avamisaeg 3. sammus (**Avamine ja sulgemine**).
+2. Ava **Halda hääletajaid**, et kontrollida hääleõiguslikke hääletajaid ja muuta vajadusel individuaalseid häälte kaale.
+3. Vali **Ekspordi hääletajate nimekiri (XLSX)** või **Ekspordi hääletajate nimekiri (CSV)**, et salvestada enne hääletamise algust koopia hääleõiguslikest hääletajatest ja nende määratud kaaludest.
+4. Lase häältelugejal või teisel administraatoril eksporditud nimekiri üle vaadata ja kinnitada väljastatud häälte kaalu kogusumma.
+5. Ava hääletamine, kui nimekiri on kinnitatud.
+
+Anonüümsetel hääletustel lukustuvad anonüümsus, kaalutud hääletamine, hääletajate eemaldamine ja olemasolevad häälte kaalud jäädavalt kohe, kui hääletamine avaneb. Administraatorid saavad hääletamise ajal siiski hääletajaid lisada ning eksportida kehtiva hääletajate nimekirja igal ajal enne sulgemist; sulgemiseelne hääletajate nimekiri ei sisalda kunagi teavet selle kohta, kas keegi on hääletanud, ega tulemusi.
 
 <!-- translation-section: named-polls -->
 

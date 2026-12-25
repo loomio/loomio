@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 337f50004c12d65e
-  before-voting-opens: 479fe081c908c6b7
-  what-every-audit-checks: 1328aaa3b653e0fd
-  who-can-audit: 8bca4fe875e577ca
+  introduction: 6ca5435f946b64ca
+  before-voting-opens: af1bfda039b36fd0
+  who-can-audit: 3a94450b68b02b99
   named-polls: 5642a58d0c19dee9
   anonymous-unweighted-polls: f95c040fbd32da9e
   anonymous-weighted-polls: 56c9620a95e8cdd6
   stv-elections: 6a2635aee175cc69
   scope-of-audit: d9d860a06e6965d2
+  auditing-tools: be1a2cd88fe9c04b
 title: Kontrollere avstemningsresultater
 title_source: e2e498696f185576
 title_generated: afe35f00feb779db
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Slik kontrollerer du stemmeberettigede velgere, låste stemmevekter, deltakelsestall og resultater for navngitte, anonyme, vektede avstemninger og STV-valg i Loomio. -->
 
-Etter at en avstemning lukkes, kan du sjekke hvem som var stemmeberettiget, bekrefte at totaltallene for utstedte, avgitte og ikke avgitte stemmer stemmer overens, og verifisere det publiserte resultatet ved hjelp av **Stemmer**-siden og Loomios regnearkeksporter.
+Loomio gir medlemmer og administratorer innebygde verktøy for å sjekke hvem som var stemmeberettiget, bekrefte at totaltallene for utstedte, avgitte og ikke avgitte stemmer stemmer overens, og verifisere publiserte resultater.
 
-Hvordan en kontroll fungerer, avhenger av om avstemningen er navngitt eller [anonym](/en/user_manual/polls/anonymous_voting), om [vektet avstemning](/en/user_manual/polls/weighted_voting) er aktivert, og om avstemningen er et [STV-valg](/en/user_manual/polls/stv).
+Hvor langt en kontroll kan gå, avhenger av om avstemningen er navngitt eller [anonym](/en/user_manual/polls/anonymous_voting), om [vektet avstemning](/en/user_manual/polls/weighted_voting) er aktivert, og om avstemningen er et [STV-valg](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Før avstemningen åpner
+## Kontrollverktøy
 
-For formelle avstemninger, komiteer eller årsmøter bør du forberede manntallet før avstemningen starter:
+De fleste kontroller bruker to steder i Loomio – **Stemmer**-siden og avstemningens regnearkeksporter – i tillegg til to valgfrie eksporter for gjennomgang før avstemning og STV-valg:
 
-1. Opprett avstemningen og velg **Lagre som utkast (åpne senere)** eller planlegg et fremtidig åpningstidspunkt i steg 3 (**Åpne og lukke**).
-2. Åpne **Administrer velgere** for å kontrollere de stemmeberettigede velgerne og justere eventuelle individuelle stemmevekter.
-3. Velg **Eksporter manntall (XLSX)** eller **Eksporter manntall (CSV)** for å lagre en kopi av de stemmeberettigede velgerne og de konfigurerte stemmevektene før avstemningen starter.
-4. La en kontrollør eller en annen administrator gå gjennom det eksporterte manntallet og bekrefte den totale utstedte stemmevekten.
-5. Åpne avstemningen når manntallet er godkjent.
-
-På anonyme avstemninger låses anonymitet, vektet avstemning, fjerning av velgere og eksisterende stemmevekter permanent så snart avstemningen åpner. Administratorer kan fortsatt legge til velgere mens avstemningen er åpen, og kan eksportere det gjeldende manntallet når som helst før lukking; manntallet før lukking inneholder aldri informasjon om hvorvidt noen har stemt eller noe resultat.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Hva enhver kontroll sjekker
-
-Åpne den lukkede avstemningen og velg **Se stemmer**, eller last ned avstemningens **XLSX**- eller **CSV**-eksport fra **Se stemmer** eller avstemningsmenyen. Enhver kontroll sjekker tre ting:
-
-- **Stemmeberettigelse og opprinnelse:** Gå gjennom **Velgere**-listen for å bekrefte at alle på listen hadde rett til å stemme. Gruppemedlemmer og velgere i avstemningen ser når hver person ble med i gruppen, hvem som inviterte dem, og når de ble invitert; velgere som ble lagt til etter at avstemningen åpnet, er merket **Lagt til etter åpning** (`added_after_open` i eksporter). Gruppeadministratorer ser også e-postadresser for å skille mellom personer med samme navn.
-- **Utstedte, avgitte og ikke avgitte totaler:** Bekreft at `cast + not voted = issued` for antall velgere, og (når vektet avstemning er aktivert) at `cast weight + uncast weight = eligible weight`.
-- **Kvorum og regler for stemmeandel:** Sjekk avstemningens åpnings- og lukketidspunkt, kvorumgrense og om kvorum ble nådd i **Avstemning**-arket i eksporten.
+- **Stemmer-siden (`View votes`):** Viser totaltallene for utstedte, avgitte og ikke stemte (inkludert totale stemmevekter på vektede avstemninger), lister opp hver stemmeberettiget velger med hvem som inviterte dem og når de ble med, markerer alle som er lagt til etter at avstemningen åpnet (**Lagt til etter åpning**), og lar deg søke eller filtrere etter **Stemt** og **Ikke stemt**.
+- **Regnearkeksporter (`XLSX` og `CSV`):** Tilgjengelig fra **Se stemmer** eller avstemningsmenyen etter at avstemningen lukkes (eller mens resultater er synlige på navngitte avstemninger). Hver fil inneholder tre seksjoner eller ark: **Avstemning** (innstillinger, åpnings- og lukketidspunkt, kvorum og totaltall for utstedte, avgitte og ikke avgitte stemmer), **Alternativer** (det beregnede resultatet) og **Stemmer** (navngitte avstemninger) eller **Velgere** (lukkede anonyme avstemninger), slik at du kan kontrollere summene direkte i Excel eller Google Regneark.
+- **Manntallseksport før avstemning (`XLSX` og `CSV`):** Tilgjengelig for avstemningsadministratorer i **Administrer velgere** før en avstemning lukkes, slik at en kontrollør eller en annen administrator kan gå gjennom de stemmeberettigede velgerne og konfigurerte stemmevekter før avstemningen starter. Den inneholder aldri informasjon om hvorvidt noen har stemt eller noe resultat.
+- **BLT-stemmeseddeleksport (kun STV-valg):** Tilgjengelig fra **Se stemmer** eller avstemningsmenyen etter at et STV-valg lukkes. Lister opp grupperte kandidatrangeringer uten velgeridentiteter, slik at hvem som helst kan telle opp valget på nytt i et uavhengig opptellingsverktøy for STV.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Alle som kan se resultatet av en lukket avstemning, kan åpne **Se stemmer** og 
 
 - **Deltakelsesstatus (hvem som har stemt):** På anonyme avstemninger vises det om hver person har stemt (`vote_cast`) først når nok ulike personer har deltatt: minst avstemningens kvorum (målt i antall velgere), ellers minst halvparten av de stemmeberettigede velgerne, og aldri færre enn tre velgere.
 - **Individuelle stemmevekter:** På navngitte vektede avstemninger ser alle som kan se stemmene, hver velgers stemmevekt. På lukkede anonyme vektede avstemninger har administratorer og medlemmer samme tilgang til resultater og kontrolldata: så snart deltakelsesterskelen er nådd, ser hvert gruppemedlem, hver velger i avstemningen og hver avstemningsadmin hver velgers låste stemmevekt, slik at hvem som helst kan fungere som kontrollør og verifisere de vektede summene. Under denne terskelen ser hver velger bare sin egen stemmevekt. Besøkende som verken er gruppemedlemmer eller velgere på en offentlig avstemning, ser bare navn.
-- **E-postadresser:** Vises kun til gruppeadministratorer.
+- **E-postadresser:** Vises kun til gruppeadministratorer, for å skille personer med samme navn.
+
+<!-- translation-section: before-voting-opens -->
+
+## Før avstemningen åpner
+
+For formelle avstemninger, komiteer eller årsmøter bør du forberede og lagre manntallet før avstemningen starter:
+
+1. Opprett avstemningen og velg **Lagre som utkast (åpne senere)** eller planlegg et fremtidig åpningstidspunkt i steg 3 (**Åpne og lukke**).
+2. Åpne **Administrer velgere** for å kontrollere de stemmeberettigede velgerne og justere eventuelle individuelle stemmevekter.
+3. Velg **Eksporter manntall (XLSX)** eller **Eksporter manntall (CSV)** for å lagre en kopi av de stemmeberettigede velgerne og de konfigurerte stemmevektene før avstemningen starter.
+4. La en kontrollør eller en annen administrator gå gjennom det eksporterte manntallet og bekrefte den totale utstedte stemmevekten.
+5. Åpne avstemningen når manntallet er godkjent.
+
+På anonyme avstemninger låses anonymitet, vektet avstemning, fjerning av velgere og eksisterende stemmevekter permanent så snart avstemningen åpner. Administratorer kan fortsatt legge til velgere mens avstemningen er åpen, og kan eksportere det gjeldende manntallet når som helst før lukking; manntallet før lukking inneholder aldri informasjon om hvorvidt noen har stemt eller noe resultat.
 
 <!-- translation-section: named-polls -->
 

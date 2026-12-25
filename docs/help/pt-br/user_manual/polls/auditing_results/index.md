@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 0bf2a5dcc5c340cf
-  before-voting-opens: 9be05fad3a493ddc
-  what-every-audit-checks: 213623d11f1de119
-  who-can-audit: 67229e893bf6a24b
+  introduction: 8703333a65e826af
+  before-voting-opens: 9f3916ea16295ab8
+  who-can-audit: feee317b9322ba36
   named-polls: ea34a89cb6c40ac5
   anonymous-unweighted-polls: 83a55de07bc32436
   anonymous-weighted-polls: 2a9aeaf398d015e5
   stv-elections: df01cd5008a33205
   scope-of-audit: 8fd1b20ada7a5026
+  auditing-tools: eca028a3bef15d3e
 title: Auditoria de resultados de enquetes
 title_source: e2e498696f185576
 title_generated: 7cf111bae73b22de
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Como verificar eleitores elegíveis, pesos de voto bloqueados, totais de participação e resultados em enquetes nominais, anônimas, ponderadas e eleições STV no Loomio. -->
 
-Depois que uma enquete é encerrada, você pode verificar quem estava elegível para votar, confirmar se os totais emitidos, votados e não votados conferem e validar os resultados publicados usando a página **Votos** e as exportações em planilha do Loomio.
+O Loomio oferece a membros e administradores ferramentas integradas para verificar quem estava elegível para votar, confirmar se os totais emitidos, votados e não votados conferem e verificar os resultados publicados.
 
-A forma como a auditoria funciona depende de a enquete ser nominal ou [anônima](/en/user_manual/polls/anonymous_voting), de a [votação ponderada](/en/user_manual/polls/weighted_voting) estar ativada e de a enquete ser uma [Eleição (STV)](/en/user_manual/polls/stv).
+O alcance de uma auditoria depende de a enquete ser nominal ou [anônima](/en/user_manual/polls/anonymous_voting), de a [votação ponderada](/en/user_manual/polls/weighted_voting) estar ativada e de a enquete ser uma [Eleição (STV)](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Antes da abertura da votação
+## Ferramentas de auditoria
 
-Para votações formais, comitês ou assembleias gerais anuais, prepare a lista de eleitores antes do início da votação:
+A maioria das auditorias usa dois lugares no Loomio — a página **Votos** e as exportações em planilha da enquete — junto com duas exportações opcionais para revisão pré-votação e eleições STV:
 
-1. Crie a enquete e escolha **Salvar como rascunho (abrir depois)** ou agende um horário futuro de abertura na etapa 3 (**Abertura e encerramento**).
-2. Abra **Gerenciar eleitores** para verificar os eleitores elegíveis e ajustar qualquer peso do voto individual.
-3. Selecione **Exportar lista de eleitores (XLSX)** ou **Exportar lista de eleitores (CSV)** para salvar uma cópia dos eleitores elegíveis e de seus pesos configurados antes do início da votação.
-4. Peça a um escrutinador ou a um segundo administrador para revisar a lista exportada e confirmar o peso total de voto emitido.
-5. Abra a votação quando a lista estiver acordada.
-
-Em enquetes anônimas, o anonimato, a votação ponderada, a remoção de eleitores e os pesos de voto existentes são bloqueados permanentemente assim que a votação é aberta. Admins ainda podem adicionar eleitores enquanto a votação estiver aberta e podem exportar a lista de eleitores atual a qualquer momento antes do encerramento; a lista de eleitores antes do encerramento nunca inclui se alguém votou nem quaisquer resultados.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## O que toda auditoria verifica
-
-Abra a enquete encerrada e selecione **Ver votos**, ou baixe a exportação **XLSX** ou **CSV** da enquete em **Ver votos** ou no menu da enquete. Toda auditoria verifica três pontos:
-
-- **Elegibilidade e procedência:** Revise a lista **Eleitores** para confirmar que todas as pessoas listadas tinham direito a votar. Membros do grupo e eleitores da enquete veem quando cada pessoa entrou no grupo, quem a convidou e quando ela foi convidada; eleitores adicionados após a abertura da votação são marcados como **Adicionado após a abertura** (`added_after_open` nas exportações). Admins do grupo também veem os endereços de e-mail para diferenciar pessoas com o mesmo nome.
-- **Totais emitidos, votados e não votados:** Confirme que `cast + not voted = issued` para a contagem de eleitores e (quando a votação ponderada estiver ativada) que `cast weight + uncast weight = eligible weight`.
-- **Regras de quórum e proporção de votos:** Verifique os horários de abertura e encerramento da enquete, o limite de quórum e se o quórum foi atingido na aba **Enquete** da exportação.
+- **A página Votos (`View votes`):** Mostra os totais emitidos, votados e que não votaram (incluindo os totais de peso do voto em enquetes ponderadas), lista cada eleitor elegível com quem o convidou e quando ingressou, marca qualquer pessoa adicionada após a abertura da votação (**Adicionado após a abertura**) e permite pesquisar ou filtrar por **Votou** e **Não votou**.
+- **Exportações em planilha (`XLSX` e `CSV`):** Disponíveis em **Ver votos** ou no menu da enquete após o encerramento da votação (ou enquanto os resultados estiverem visíveis em enquetes nominais). Cada arquivo contém três seções ou abas: **Enquete** (configurações, horários de abertura e encerramento, quórum e totais emitidos, votados e não votados), **Opções** (os resultados calculados) e **Votos** (enquetes nominais) ou **Eleitores** (enquetes anônimas encerradas) para que você possa conferir as somas diretamente no Excel ou no Planilhas Google.
+- **Exportação da lista de eleitores pré-votação (`XLSX` e `CSV`):** Disponível para admins da enquete em **Gerenciar eleitores** antes do encerramento da enquete, para que um escrutinador ou segundo administrador possa revisar os eleitores elegíveis e os pesos de voto configurados antes do início da votação. Ela nunca inclui se alguém votou nem quaisquer resultados.
+- **Exportação de cédulas BLT (somente Eleição / STV):** Disponível em **Ver votos** ou no menu da enquete após o encerramento de uma eleição STV. Lista as classificações de candidatos agrupadas sem identidades de eleitores para que qualquer pessoa possa recontar a eleição em uma ferramenta independente de contagem STV.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Qualquer pessoa que possa visualizar os resultados de uma enquete encerrada pode
 
 - **Status de participação (quem votou):** Em enquetes anônimas, a informação sobre se cada pessoa votou (`vote_cast`) só é exibida depois que um número suficiente de pessoas distintas participou: pelo menos o quórum da enquete (medido em eleitores), caso contrário pelo menos metade dos eleitores elegíveis, e nunca menos de três eleitores.
 - **Pesos de voto individuais:** Em enquetes ponderadas nominais, todas as pessoas que podem ver os votos veem o peso de cada eleitor. Em enquetes ponderadas anônimas encerradas, admins e membros têm o mesmo acesso aos resultados e dados de auditoria: assim que o limite de participação é atingido, todo membro do grupo, eleitor da enquete e admin da enquete vê o peso bloqueado de cada eleitor para que qualquer pessoa possa atuar como escrutinador e verificar as somas ponderadas. Abaixo desse limite, cada eleitor vê apenas o próprio peso. Visitantes que não são membros do grupo nem eleitores em uma enquete pública veem apenas os nomes.
-- **Endereços de e-mail:** Exibidos apenas para admins do grupo.
+- **Endereços de e-mail:** Exibidos apenas para admins do grupo, para distinguir pessoas com o mesmo nome.
+
+<!-- translation-section: before-voting-opens -->
+
+## Antes da abertura da votação
+
+Para votações formais, comitês ou assembleias gerais anuais, prepare e salve a lista de eleitores antes do início da votação:
+
+1. Crie a enquete e escolha **Salvar como rascunho (abrir depois)** ou agende um horário futuro de abertura na etapa 3 (**Abertura e encerramento**).
+2. Abra **Gerenciar eleitores** para verificar os eleitores elegíveis e ajustar qualquer peso do voto individual.
+3. Selecione **Exportar lista de eleitores (XLSX)** ou **Exportar lista de eleitores (CSV)** para salvar uma cópia dos eleitores elegíveis e de seus pesos configurados antes do início da votação.
+4. Peça a um escrutinador ou a um segundo administrador para revisar a lista exportada e confirmar o peso total de voto emitido.
+5. Abra a votação quando a lista estiver acordada.
+
+Em enquetes anônimas, o anonimato, a votação ponderada, a remoção de eleitores e os pesos de voto existentes são bloqueados permanentemente assim que a votação é aberta. Admins ainda podem adicionar eleitores enquanto a votação estiver aberta e podem exportar a lista de eleitores atual a qualquer momento antes do encerramento; a lista de eleitores antes do encerramento nunca inclui se alguém votou nem quaisquer resultados.
 
 <!-- translation-section: named-polls -->
 

@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 1507a7c703bed693
-  before-voting-opens: da5ef10f731a5b14
-  what-every-audit-checks: e5bdc9cd72661edc
-  who-can-audit: facbc558033be916
+  introduction: 49a048fce11feb15
+  before-voting-opens: 600bbb9b5de9fe21
+  who-can-audit: c5895c241cc3f9ae
   named-polls: f4872af4f2a4945b
   anonymous-unweighted-polls: b5dac8b1c1201b69
   anonymous-weighted-polls: 5cdd1069ac1563bc
   stv-elections: e275a06eb40f1381
   scope-of-audit: 1c6c10e913437217
+  auditing-tools: 4d9f0cf9448ab0b1
 title: Aptaujas rezultātu audits
 title_source: e2e498696f185576
 title_generated: 360cf911840cea3b
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Kā pārbaudīt balsstiesīgos balsotājus, fiksētos balss svarus, dalības kopsummas un rezultātus atklātās, anonīmās, svērtajās un STV aptaujās Loomio. -->
 
-Kad aptauja ir slēgta, vari pārbaudīt, kam bija tiesības balsot, pārliecināties, ka izsniegto, nodoto un nenodoto balsu kopsummas sakrīt, un pārbaudīt publicētos rezultātus, izmantojot lapu **Balsis** un Loomio izklājlapu eksportus.
+Loomio nodrošina dalībniekiem un administratoriem iebūvētus rīkus, lai pārbaudītu, kam bija tiesības balsot, pārliecinātos, ka izsniegto, nodoto un nenodoto balsu kopsummas sakrīt, un pārbaudītu publicētos rezultātus.
 
-Tas, kā notiek audits, ir atkarīgs no tā, vai aptauja ir atklāta vai [anonīma](/en/user_manual/polls/anonymous_voting), vai ir ieslēgta [svērtā balsošana](/en/user_manual/polls/weighted_voting) un vai aptauja ir [STV vēlēšanas](/en/user_manual/polls/stv).
+Tas, cik dziļi var veikt auditu, ir atkarīgs no tā, vai aptauja ir atklāta vai [anonīma](/en/user_manual/polls/anonymous_voting), vai ir ieslēgta [svērtā balsošana](/en/user_manual/polls/weighted_voting) un vai aptauja ir [STV vēlēšanas](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Pirms balsošanas sākuma
+## Audita rīki
 
-Oficiālām balsošanām, komitejām vai ikgadējām kopsapulcēm sagatavo balsotāju sarakstu pirms balsošanas sākuma:
+Lielākā daļa auditu izmanto divas vietas Loomio — lapu **Balsis** un aptaujas izklājlapu eksportus — kopā ar diviem papildu eksportiem pārbaudei pirms balsošanas un STV vēlēšanām:
 
-1. Izveido aptauju un izvēlies **Saglabāt kā melnrakstu (atvērt vēlāk)** vai 3. solī (**Atvēršana un slēgšana**) ieplāno atvēršanas laiku nākotnē.
-2. Atver **Pārvaldīt balsotājus**, lai pārbaudītu balsstiesīgos balsotājus un pielāgotu individuālos balss svarus.
-3. Izvēlies **Eksportēt balsotāju sarakstu (XLSX)** vai **Eksportēt balsotāju sarakstu (CSV)**, lai saglabātu balsstiesīgo balsotāju un viņu iestatīto svaru kopiju pirms balsošanas sākuma.
-4. Lūdz balsu skaitītājam vai otram administratoram pārskatīt eksportēto sarakstu un apstiprināt kopējo izsniegto balss svaru.
-5. Atver balsošanu, kad saraksts ir saskaņots.
-
-Anonīmās aptaujās anonimitāte, svērtā balsošana, balsotāju noņemšana un esošie balss svari tiek neatgriezeniski fiksēti brīdī, kad balsošana tiek atvērta. Administratori joprojām var pievienot balsotājus balsošanas laikā un jebkurā brīdī pirms slēgšanas eksportēt pašreizējo balsotāju sarakstu; pirms slēgšanas eksportētajā balsotāju sarakstā nekad nav iekļauta informācija par to, vai kāds ir balsojis, nedz arī kādi rezultāti.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Ko pārbauda katrā auditā
-
-Atver slēgto aptauju un izvēlies **Skatīt balsis**, vai arī lejupielādē aptaujas **XLSX** vai **CSV** eksportu no **Skatīt balsis** vai aptaujas izvēlnes. Katrā auditā pārbauda trīs lietas:
-
-- **Balsstiesības un izcelsme:** Pārskati sarakstu **Balsotāji**, lai pārliecinātos, ka visiem tajā iekļautajiem bija tiesības balsot. Grupas dalībnieki un aptaujas balsotāji redz, kad katrs cilvēks pievienojās grupai, kas viņu uzaicināja un kad viņš tika uzaicināts; balsotāji, kuri pievienoti pēc balsošanas sākuma, ir atzīmēti ar **Pievienots pēc sākuma** (`added_after_open` eksportos). Grupas administratori redz arī e-pasta adreses, lai atšķirtu cilvēkus ar vienādu vārdu.
-- **Izsniegto, nodoto un nenodoto balsu kopsummas:** Pārliecinies, ka balsotāju skaitam `cast + not voted = issued` un (ja ieslēgta svērtā balsošana), ka `cast weight + uncast weight = eligible weight`.
-- **Kvorums un balsu daļas noteikumi:** Eksporta lapā **Aptauja** pārbaudi aptaujas atvēršanas un slēgšanas laikus, kvoruma slieksni un to, vai kvorums tika sasniegts.
+- **Lapa "Balsis" (`View votes`):** Parāda izsniegto, nodoto un nenodoto balsu kopsummas (tostarp balss svaru kopsummas svērtajās aptaujās), uzskaita katru balsstiesīgo balsotāju kopā ar to, kurš viņu uzaicināja un kad viņš pievienojās, atzīmē ikvienu, kurš pievienots pēc balsošanas sākuma (**Pievienots pēc sākuma**), un ļauj meklēt vai filtrēt pēc **Balsojis** un **Nav balsojis**.
+- **Izklājlapu eksporti (`XLSX` un `CSV`):** Pieejami sadaļā **Skatīt balsis** vai aptaujas izvēlnē pēc balsošanas slēgšanas (vai kamēr atklātās aptaujās rezultāti ir redzami). Katrā failā ir trīs sadaļas vai lapas: **Aptauja** (iestatījumi, atvēršanas un slēgšanas laiki, kvorums un izsniegto, nodoto un nenodoto balsu kopsummas), **Varianti** (aprēķinātie rezultāti) un **Balsis** (atklātās aptaujās) vai **Balsotāji** (slēgtās anonīmās aptaujās), lai vari pārbaudīt summas tieši programmā Excel vai Google Sheets.
+- **Balsotāju saraksta eksports pirms balsošanas (`XLSX` un `CSV`):** Pieejams aptaujas administratoriem sadaļā **Pārvaldīt balsotājus** pirms aptaujas slēgšanas, lai balsu skaitītājs vai otrs administrators varētu pārskatīt balsstiesīgos balsotājus un iestatītos balss svarus pirms balsošanas sākuma. Tajā nekad nav iekļauta informācija par to, vai kāds ir balsojis, nedz arī kādi rezultāti.
+- **BLT biļetenu eksports (tikai STV vēlēšanām):** Pieejams sadaļā **Skatīt balsis** vai aptaujas izvēlnē pēc STV vēlēšanu slēgšanas. Uzskaita sagrupētus kandidātu vērtējumus bez balsotāju identitātes, lai ikviens varētu pārrēķināt vēlēšanas neatkarīgā STV skaitīšanas rīkā.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Ikviens, kurš var skatīt slēgtas aptaujas rezultātus, var atvērt **Skatīt 
 
 - **Dalības statuss (kas balsoja):** Anonīmās aptaujās tas, vai katrs cilvēks ir balsojis (`vote_cast`), tiek rādīts tikai tad, kad ir piedalījušies pietiekami daudzi dažādi cilvēki: vismaz aptaujas kvorums (mērīts balsotājos), pretējā gadījumā vismaz puse no balsstiesīgajiem balsotājiem, un nekad mazāk par trim balsotājiem.
 - **Individuālie balss svari:** Atklātās svērtajās aptaujās ikviens, kurš var skatīt balsis, redz katra balsotāja svaru. Slēgtās anonīmās svērtajās aptaujās administratoriem un dalībniekiem ir vienāda piekļuve rezultātiem un audita datiem: tiklīdz ir sasniegts dalības slieksnis, katrs grupas dalībnieks, aptaujas balsotājs un aptaujas administrators redz katra balsotāja fiksēto svaru, lai ikviens varētu rīkoties kā balsu skaitītājs un pārbaudīt svērtās summas. Zem šī sliekšņa katrs balsotājs redz tikai savu svaru. Apmeklētāji, kuri publiskā aptaujā nav ne grupas dalībnieki, ne balsotāji, redz tikai vārdus.
-- **E-pasta adreses:** Tiek rādītas tikai grupas administratoriem.
+- **E-pasta adreses:** Tiek rādītas tikai grupas administratoriem, lai atšķirtu cilvēkus ar vienādu vārdu.
+
+<!-- translation-section: before-voting-opens -->
+
+## Pirms balsošanas sākuma
+
+Oficiālām balsošanām, komitejām vai ikgadējām kopsapulcēm sagatavo un saglabā balsotāju sarakstu pirms balsošanas sākuma:
+
+1. Izveido aptauju un izvēlies **Saglabāt kā melnrakstu (atvērt vēlāk)** vai 3. solī (**Atvēršana un slēgšana**) ieplāno atvēršanas laiku nākotnē.
+2. Atver **Pārvaldīt balsotājus**, lai pārbaudītu balsstiesīgos balsotājus un pielāgotu individuālos balss svarus.
+3. Izvēlies **Eksportēt balsotāju sarakstu (XLSX)** vai **Eksportēt balsotāju sarakstu (CSV)**, lai saglabātu balsstiesīgo balsotāju un viņu iestatīto svaru kopiju pirms balsošanas sākuma.
+4. Lūdz balsu skaitītājam vai otram administratoram pārskatīt eksportēto sarakstu un apstiprināt kopējo izsniegto balss svaru.
+5. Atver balsošanu, kad saraksts ir saskaņots.
+
+Anonīmās aptaujās anonimitāte, svērtā balsošana, balsotāju noņemšana un esošie balss svari tiek neatgriezeniski fiksēti brīdī, kad balsošana tiek atvērta. Administratori joprojām var pievienot balsotājus balsošanas laikā un jebkurā brīdī pirms slēgšanas eksportēt pašreizējo balsotāju sarakstu; pirms slēgšanas eksportētajā balsotāju sarakstā nekad nav iekļauta informācija par to, vai kāds ir balsojis, nedz arī kādi rezultāti.
 
 <!-- translation-section: named-polls -->
 

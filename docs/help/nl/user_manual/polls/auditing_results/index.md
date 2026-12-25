@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 515f0ded87ed8ddf
-  before-voting-opens: 01ecf0f8f2d235a3
-  what-every-audit-checks: c6822f52d6e00dd6
-  who-can-audit: d87524e1c7f73745
+  introduction: 6f45c056f9f2fd41
+  before-voting-opens: 61f514e79d8577b6
+  who-can-audit: ddb29869a215717b
   named-polls: 88bcc864f0d6c0fd
   anonymous-unweighted-polls: 2b94b5a4da68fcce
   anonymous-weighted-polls: cc118fa0e3e763f0
   stv-elections: 304ed6c1aa7d4c60
   scope-of-audit: ab3394a5643484e4
+  auditing-tools: 5b65a8bfa0e01e31
 title: Peilingsresultaten controleren
 title_source: e2e498696f185576
 title_generated: aeef690fc8610b9b
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Hoe je stemgerechtigde kiezers, vergrendelde stemgewichten, deelnametotalen en resultaten controleert voor peilingen op naam, anonieme peilingen, gewogen peilingen en STV-peilingen in Loomio. -->
 
-Nadat een peiling is gesloten, kun je controleren wie stemgerechtigd was, bevestigen dat het aantal uitgegeven, uitgebrachte en niet-uitgebrachte stemmen klopt, en de gepubliceerde resultaten verifiëren via de pagina **Stemmen** en de spreadsheetexports van Loomio.
+Loomio biedt leden en admins ingebouwde hulpmiddelen om te controleren wie stemgerechtigd was, te bevestigen dat de totalen van uitgegeven, uitgebrachte en niet-uitgebrachte stemmen kloppen, en gepubliceerde resultaten te verifiëren.
 
-Hoe een controle werkt, hangt af van of de peiling op naam of [anoniem](/en/user_manual/polls/anonymous_voting) is, of [gewogen stemmen](/en/user_manual/polls/weighted_voting) is ingeschakeld en of de peiling een [Verkiezing (STV)](/en/user_manual/polls/stv) is.
+Hoe ver een controle kan gaan, hangt af van of de peiling op naam of [anoniem](/en/user_manual/polls/anonymous_voting) is, of [gewogen stemmen](/en/user_manual/polls/weighted_voting) is ingeschakeld en of de peiling een [Verkiezing (STV)](/en/user_manual/polls/stv) is.
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Voordat het stemmen begint
+## Controlehulpmiddelen
 
-Bereid bij formele stemrondes, commissies of jaarlijkse algemene vergaderingen de kiezerslijst voor voordat het stemmen begint:
+De meeste controles gebruiken twee plekken in Loomio — de pagina **Stemmen** en de spreadsheetexports van de peiling — samen met twee optionele exports voor controle vóór het stemmen en voor STV-verkiezingen:
 
-1. Maak de peiling aan en kies **Opslaan als concept (later openen)** of plan een toekomstig openingstijdstip in stap 3 (**Openen & sluiten**).
-2. Open **Kiezers beheren** om de stemgerechtigde kiezers te controleren en eventuele individuele stemgewichten aan te passen.
-3. Selecteer **Exporteer kiezerslijst (XLSX)** of **Exporteer kiezerslijst (CSV)** om een kopie van de stemgerechtigde kiezers en hun ingestelde stemgewichten op te slaan voordat het stemmen begint.
-4. Laat een stemopnemer of een tweede admin de geëxporteerde lijst controleren en het totale uitgegeven stemgewicht bevestigen.
-5. Open het stemmen zodra de lijst is goedgekeurd.
-
-Bij anonieme peilingen worden anonimiteit, gewogen stemmen, het verwijderen van kiezers en bestaande stemgewichten permanent vergrendeld zodra het stemmen opent. Admins kunnen nog steeds kiezers toevoegen terwijl het stemmen open is, en kunnen op elk moment vóór sluiting de huidige kiezerslijst exporteren; de kiezerslijst vóór sluiting bevat nooit of iemand heeft gestemd of enig resultaat.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Wat elke controle nagaat
-
-Open de gesloten peiling en selecteer **Bekijk stemmen**, of download de **XLSX**- of **CSV**-export van de peiling via **Bekijk stemmen** of het peilingsmenu. Elke controle gaat drie dingen na:
-
-- **Stemgerechtigdheid en herkomst:** Bekijk de lijst **Kiezers** om te bevestigen dat iedereen op de lijst gerechtigd was om te stemmen. Groepsleden en kiezers van de peiling zien wanneer elke persoon lid is geworden van de groep, wie diegene heeft uitgenodigd en wanneer; kiezers die zijn toegevoegd nadat het stemmen opende, krijgen het label **Toegevoegd na opening** (`added_after_open` in exports). Groepsadmins zien ook e-mailadressen om mensen met dezelfde naam van elkaar te onderscheiden.
-- **Uitgegeven, uitgebrachte en niet-uitgebrachte totalen:** Bevestig dat `cast + not voted = issued` klopt voor het aantal kiezers, en (wanneer gewogen stemmen is ingeschakeld) dat `cast weight + uncast weight = eligible weight`.
-- **Quorum- en stemverdelingsregels:** Controleer de openings- en sluitingstijden van de peiling, de quorumdrempel en of het quorum is bereikt op het tabblad **Peiling** van de export.
+- **De pagina Stemmen (`View votes`):** Toont het totaal aantal uitgegeven, uitgebrachte en niet-uitgebrachte stemmen (inclusief totalen van het stemgewicht bij gewogen peilingen), vermeldt elke stemgerechtigde kiezer met wie hen heeft uitgenodigd en wanneer ze lid werden, markeert iedereen die na de opening van het stemmen is toegevoegd (**Toegevoegd na opening**), en laat je zoeken of filteren op **Gestemd** en **Niet gestemd**.
+- **Spreadsheetexports (`XLSX` en `CSV`):** Beschikbaar via **Bekijk stemmen** of het peilingsmenu nadat het stemmen is gesloten (of terwijl resultaten zichtbaar zijn bij peilingen op naam). Elk bestand bevat drie secties of tabbladen: **Peiling** (instellingen, openings- en sluitingstijden, quorum en totalen voor uitgegeven, uitgebrachte en niet-uitgebrachte stemmen), **Opties** (de berekende resultaten) en **Stemmen** (peilingen op naam) of **Kiezers** (gesloten anonieme peilingen), zodat je de totalen rechtstreeks in Excel of Google Sheets kunt controleren.
+- **Export van de kiezerslijst vóór het stemmen (`XLSX` en `CSV`):** Beschikbaar voor peilingsadmins in **Kiezers beheren** voordat een peiling sluit, zodat een stemopnemer of tweede admin de stemgerechtigde kiezers en ingestelde stemgewichten kan controleren voordat het stemmen begint. Deze bevat nooit of iemand heeft gestemd of enig resultaat.
+- **BLT-stembiljetexport (alleen Verkiezing / STV):** Beschikbaar via **Bekijk stemmen** of het peilingsmenu nadat een STV-verkiezing is gesloten. Vermeldt gegroepeerde rangschikkingen van kandidaten zonder kiezersidentiteiten, zodat iedereen de verkiezing opnieuw kan tellen in een onafhankelijk STV-telprogramma.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Iedereen die het resultaat van een gesloten peiling mag bekijken, kan **Bekijk s
 
 - **Deelnamestatus (wie heeft gestemd):** Bij anonieme peilingen wordt pas getoond of elke persoon heeft gestemd (`vote_cast`) zodra voldoende verschillende mensen hebben deelgenomen: minstens het quorum van de peiling (gemeten in kiezers), anders minstens de helft van de stemgerechtigde kiezers, en nooit minder dan drie kiezers.
 - **Individuele stemgewichten:** Bij gewogen peilingen op naam ziet iedereen die de stemmen mag bekijken het stemgewicht van elke kiezer. Bij gesloten anonieme gewogen peilingen hebben admins en leden dezelfde toegang tot resultaten en controlegegevens: zodra de deelnamedrempel is bereikt, ziet elk groepslid, elke kiezer van de peiling en elke admin van de peiling het vergrendelde stemgewicht van elke kiezer, zodat iedereen als stemopnemer kan optreden en de gewogen totalen kan controleren. Onder die drempel ziet elke kiezer alleen het eigen stemgewicht. Bezoekers die geen groepslid en geen kiezer zijn bij een openbare peiling zien alleen namen.
-- **E-mailadressen:** Alleen zichtbaar voor groepsadmins.
+- **E-mailadressen:** Alleen zichtbaar voor groepsadmins, om mensen met dezelfde naam van elkaar te onderscheiden.
+
+<!-- translation-section: before-voting-opens -->
+
+## Voordat het stemmen begint
+
+Bereid bij formele stemrondes, commissies of jaarlijkse algemene vergaderingen de kiezerslijst voor en sla deze op voordat het stemmen begint:
+
+1. Maak de peiling aan en kies **Opslaan als concept (later openen)** of plan een toekomstig openingstijdstip in stap 3 (**Openen & sluiten**).
+2. Open **Kiezers beheren** om de stemgerechtigde kiezers te controleren en eventuele individuele stemgewichten aan te passen.
+3. Selecteer **Exporteer kiezerslijst (XLSX)** of **Exporteer kiezerslijst (CSV)** om een kopie van de stemgerechtigde kiezers en hun ingestelde stemgewichten op te slaan voordat het stemmen begint.
+4. Laat een stemopnemer of een tweede admin de geëxporteerde lijst controleren en het totale uitgegeven stemgewicht bevestigen.
+5. Open het stemmen zodra de lijst is goedgekeurd.
+
+Bij anonieme peilingen worden anonimiteit, gewogen stemmen, het verwijderen van kiezers en bestaande stemgewichten permanent vergrendeld zodra het stemmen opent. Admins kunnen nog steeds kiezers toevoegen terwijl het stemmen open is, en kunnen op elk moment vóór sluiting de huidige kiezerslijst exporteren; de kiezerslijst vóór sluiting bevat nooit of iemand heeft gestemd of enig resultaat.
 
 <!-- translation-section: named-polls -->
 

@@ -1,30 +1,32 @@
 ---
 sections:
-  introduction: f7b465eb1aff068d
-  before-voting-opens: f9fb3c55d864a096
-  what-every-audit-checks: 97ddc69b683aa6e9
-  who-can-audit: 91452556c2dd9923
+  introduction: 05ae0f035d460a8e
+  before-voting-opens: f56fb30c73868f11
+  who-can-audit: c52a5739e25323a3
   named-polls: 1c031f4364750ee4
   anonymous-unweighted-polls: d645049b156b2894
   anonymous-weighted-polls: b1c780398a60ccaf
   stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
+  auditing-tools: a19d0b541fb1e397
 generated:
-  introduction: 3fb2bc0012d28cc1
-  before-voting-opens: 4ceb7dfdcf25be79
-  what-every-audit-checks: 94bcb8f7dceb9a1b
-  who-can-audit: 6614348661e31917
+  introduction: 231d47a3051a6870
+  before-voting-opens: d11482352a5beacd
+  who-can-audit: 6e28a07ae0b90de7
   named-polls: f03e0d047892742f
   anonymous-unweighted-polls: 314ef6e3e2d81f29
   anonymous-weighted-polls: 902599a9e60484e2
   stv-elections: 63a34eed1bd64103
   scope-of-audit: 027f70d028ff006f
+  auditing-tools: '08bda63a7461c0fd'
 title: Auditar los resultados de una encuesta
 title_source: e2e498696f185576
 title_generated: 1158146eb956b3aa
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
+source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -33,33 +35,20 @@ translated:
 
 <!-- seo-description: Cómo verificar los votantes con derecho a voto, los pesos del voto bloqueados, los totales de participación y los resultados de encuestas nominales, anónimas, ponderadas y STV en Loomio. -->
 
-Cuando se cierra una encuesta, puedes comprobar quién tenía derecho a votar, confirmar que los totales emitidos, votados y sin votar cuadran y verificar los resultados publicados usando la página **Votos** y las exportaciones de hojas de cálculo de Loomio.
+Loomio ofrece a miembros y administradores herramientas integradas para comprobar quién tenía derecho a votar, confirmar que los totales emitidos, votados y sin votar cuadran y verificar los resultados publicados.
 
-La forma de realizar una auditoría depende de si la encuesta es nominal o [anónima](/en/user_manual/polls/anonymous_voting), de si está activada la [votación ponderada](/en/user_manual/polls/weighted_voting) y de si se trata de una [Elección (STV)](/en/user_manual/polls/stv).
+Hasta dónde puede llegar una auditoría depende de si la encuesta es nominal o [anónima](/en/user_manual/polls/anonymous_voting), de si está activada la [votación ponderada](/en/user_manual/polls/weighted_voting) y de si se trata de una [Elección (STV)](/en/user_manual/polls/stv).
 
-<!-- translation-section: before-voting-opens -->
+<!-- translation-section: auditing-tools -->
 
-## Antes de que se abra la votación
+## Herramientas de auditoría
 
-Para votaciones formales, comités o asambleas generales anuales, prepara la lista de votantes antes de que empiece la votación:
+La mayoría de las auditorías utilizan dos lugares en Loomio —la página **Votos** y las exportaciones de hojas de cálculo de la encuesta—, junto con dos exportaciones opcionales para la revisión previa a la votación y las elecciones STV:
 
-1. Crea la encuesta y elige **Guardar como borrador (abrir después)** o programa una hora de apertura futura en el paso 3 (**Apertura y cierre**).
-2. Abre **Gestionar a los votantes** para comprobar los votantes con derecho a voto y ajustar cualquier peso del voto individual.
-3. Selecciona **Exportar lista de votantes (XLSX)** o **Exportar lista de votantes (CSV)** para guardar una copia de los votantes con derecho a voto y sus pesos configurados antes de que comience la votación.
-4. Pide a una persona escrutadora o a un segundo administrador que revise la lista exportada y confirme el peso total del voto emitido.
-5. Abre la votación cuando haya acuerdo sobre la lista.
-
-En las encuestas anónimas, el anonimato, la votación ponderada, la eliminación de votantes y los pesos del voto existentes se bloquean de forma permanente en cuanto se abre la votación. Los admins pueden seguir añadiendo votantes mientras la votación está abierta y pueden exportar la lista de votantes actual en cualquier momento antes del cierre; la lista de votantes previa al cierre nunca incluye si alguien ha votado ni ningún resultado.
-
-<!-- translation-section: what-every-audit-checks -->
-
-## Qué comprueba toda auditoría
-
-Abre la encuesta cerrada y selecciona **Ver votos**, o descarga la exportación **XLSX** o **CSV** de la encuesta desde **Ver votos** o el menú de la encuesta. Toda auditoría comprueba tres aspectos:
-
-- **Derecho a voto y procedencia:** Revisa la lista de **Votantes** para confirmar que todas las personas incluidas tenían derecho a votar. Los miembros del grupo y los votantes de la encuesta ven cuándo se unió cada persona al grupo, quién la invitó y cuándo fue invitada; los votantes añadidos tras abrir la votación aparecen marcados como **Añadido tras abrir** (`added_after_open` en las exportaciones). Los admins del grupo también ven las direcciones de correo electrónico para distinguir a personas con el mismo nombre.
-- **Totales emitidos, votados y sin votar:** Confirma que `cast + not voted = issued` para el recuento de votantes y (cuando la votación ponderada está activada) que `cast weight + uncast weight = eligible weight`.
-- **Quórum y reglas de reparto de votos:** Comprueba las horas de apertura y cierre de la encuesta, el umbral de quórum y si se alcanzó el quórum en la hoja **Encuesta** de la exportación.
+- **La página Votos (`View votes`):** Muestra los totales emitidos, votados y sin votar (incluidos los totales de peso del voto en las encuestas ponderadas), enumera a cada votante con derecho a voto junto con quién lo invitó y cuándo se unió, marca a cualquier persona añadida tras abrir la votación (**Añadido tras abrir**) y te permite buscar o filtrar por **Votó** y **No votó**.
+- **Exportaciones de hojas de cálculo (`XLSX` y `CSV`):** Disponibles desde **Ver votos** o el menú de la encuesta después de que se cierre la votación (o mientras los resultados sean visibles en las encuestas nominales). Cada archivo contiene tres secciones u hojas: **Encuesta** (configuración, horas de apertura y cierre, quórum y totales emitidos, votados y sin votar), **Opciones** (los resultados calculados) y **Votos** (encuestas nominales) o **Votantes** (encuestas anónimas cerradas) para que puedas comprobar las sumas directamente en Excel o Google Sheets.
+- **Exportación de la lista de votantes previa a la votación (`XLSX` y `CSV`):** Disponible para los admins de la encuesta en **Gestionar a los votantes** antes de que se cierre la encuesta, para que una persona escrutadora o un segundo administrador pueda revisar los votantes con derecho a voto y los pesos del voto configurados antes de que comience la votación. Nunca incluye si alguien ha votado ni ningún resultado.
+- **Exportación de papeletas BLT (solo Elección / STV):** Disponible desde **Ver votos** o el menú de la encuesta después de que se cierre una elección STV. Muestra las clasificaciones de candidatos agrupadas sin identidades de votantes para que cualquiera pueda hacer un recuento de la elección en una herramienta independiente de conteo STV.
 
 <!-- translation-section: who-can-audit -->
 
@@ -69,7 +58,21 @@ Cualquier persona que pueda ver los resultados de una encuesta cerrada puede abr
 
 - **Estado de participación (quién votó):** En las encuestas anónimas, si cada persona votó (`vote_cast`) solo se muestra cuando han participado suficientes personas distintas: al menos el quórum de la encuesta (medido en votantes), o en su defecto al menos la mitad de los votantes con derecho a voto, y nunca menos de tres votantes.
 - **Pesos del voto individuales:** En las encuestas ponderadas nominales, toda persona que pueda ver los votos ve el peso de cada votante. En las encuestas ponderadas anónimas cerradas, los admins y los miembros tienen el mismo acceso a los resultados y a los datos de auditoría: una vez alcanzado el umbral de participación, cada miembro del grupo, votante de la encuesta y admin de la encuesta ve el peso bloqueado de cada votante para que cualquiera pueda actuar como escrutador y verificar las sumas ponderadas. Por debajo de ese umbral, cada votante ve solo su propio peso. Quienes visitan una encuesta pública sin ser miembros del grupo ni votantes ven solo los nombres.
-- **Direcciones de correo electrónico:** Se muestran solo a los admins del grupo.
+- **Direcciones de correo electrónico:** Se muestran solo a los admins del grupo, para distinguir a personas con el mismo nombre.
+
+<!-- translation-section: before-voting-opens -->
+
+## Antes de que se abra la votación
+
+Para votaciones formales, comités o asambleas generales anuales, prepara y guarda la lista de votantes antes de que empiece la votación:
+
+1. Crea la encuesta y elige **Guardar como borrador (abrir después)** o programa una hora de apertura futura en el paso 3 (**Apertura y cierre**).
+2. Abre **Gestionar a los votantes** para comprobar los votantes con derecho a voto y ajustar cualquier peso del voto individual.
+3. Selecciona **Exportar lista de votantes (XLSX)** o **Exportar lista de votantes (CSV)** para guardar una copia de los votantes con derecho a voto y sus pesos configurados antes de que comience la votación.
+4. Pide a una persona escrutadora o a un segundo administrador que revise la lista exportada y confirme el peso total del voto emitido.
+5. Abre la votación cuando haya acuerdo sobre la lista.
+
+En las encuestas anónimas, el anonimato, la votación ponderada, la eliminación de votantes y los pesos del voto existentes se bloquean de forma permanente en cuanto se abre la votación. Los admins pueden seguir añadiendo votantes mientras la votación está abierta y pueden exportar la lista de votantes actual en cualquier momento antes del cierre; la lista de votantes previa al cierre nunca incluye si alguien ha votado ni ningún resultado.
 
 <!-- translation-section: named-polls -->
 
