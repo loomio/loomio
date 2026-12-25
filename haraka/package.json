@@ -26,11 +26,7 @@
   },
   "overrides": {
     "haraka-plugin-mailauth": {
-      "mailauth": "8.2.3"
-    },
-    "joi": "18.3.2",
-    "nodemailer": "11.2.0",
-    "fast-xml-parser": "5.12.2",
-    "tar": "8.2.1"
+      "mailauth": "^8.2.3"
+    }
   }
 }

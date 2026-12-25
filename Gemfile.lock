@@ -793,7 +793,7 @@ DEPENDENCIES
   terminal-table
   thruster
   tzinfo-data
-  uri (= 1.1.4)
+  uri
   uuidtools
   victor
   web-console
