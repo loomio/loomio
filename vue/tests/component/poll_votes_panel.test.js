@@ -5,13 +5,20 @@ import { nextTick } from 'vue';
 const mocks = vi.hoisted(() => ({
   fetch: vi.fn(),
   canViewAnonymousVoters: vi.fn(),
+  canExport: vi.fn(),
   replace: vi.fn(),
   event: vi.fn(),
   routeQuery: {}
 }));
 
 vi.mock('@/shared/services/records', () => ({default: {fetch: mocks.fetch}}));
-vi.mock('@/shared/abilities/poll_ability', () => ({default: {canViewAnonymousVoters: mocks.canViewAnonymousVoters}}));
+vi.mock('@/shared/abilities/poll_ability', () => ({default: {
+  canViewAnonymousVoters: mocks.canViewAnonymousVoters,
+  canExport: mocks.canExport
+}}));
+vi.mock('@/shared/services/lmo_url_service', () => ({default: {
+  poll: (_poll, _params, opts) => `/p/abc/export.${opts.ext}`
+}}));
 vi.mock('@/shared/services/event_bus', () => ({default: {$emit: mocks.event}}));
 vi.mock('vue-router', () => ({
   useRoute: () => ({query: mocks.routeQuery}),
@@ -19,8 +26,12 @@ vi.mock('vue-router', () => ({
 }));
 vi.mock('vue-i18n', async importOriginal => ({
   ...await importOriginal(),
-  useI18n: () => ({t: (key, params) => key === 'poll_common_form.voter_page_count'
-    ? `${params.first}–${params.last} of ${params.total}` : key})
+  useI18n: () => ({t: (key, params) => {
+    if (key === 'poll_common_form.voter_page_count') return `${params.first}–${params.last} of ${params.total}`;
+    if (key === 'poll_common_votes_panel.issued_cast_uncast') return `${params.issued} issued · ${params.cast} cast · ${params.uncast} not voted`;
+    if (key === 'poll_common_votes_panel.added_after_open_count') return `${params.count} added after voting opened`;
+    return key;
+  }})
 }));
 
 import VotesPanel from '@/components/poll/common/votes_panel.vue';
@@ -28,8 +39,12 @@ import CommonIcon from '@/components/common/icon.vue';
 
 const stubs = {
   VTable: {template: '<table><slot /></table>'},
+  VSheet: {template: '<div><slot /></div>'},
+  VBtn: {template: '<a :href="$attrs.href"><slot /></a>'},
+  VChip: {template: '<span><slot /></span>'},
+  HelpLink: {template: '<a><slot /></a>'},
   VAvatar: {template: '<div><slot /></div>'},
-  VSelect: {template: '<div />'},
+  VSelect: {template: '<select />'},
   VTextField: {template: '<div />'},
   VPagination: {template: '<div />'},
   VIcon: {template: '<span />'},
@@ -167,5 +182,68 @@ describe('Poll votes panel', () => {
 
     expect(wrapper.text()).toContain('1–25 of 50');
     expect(wrapper.find('.poll-common-votes-panel__pagination').exists()).toBe(true);
+  });
+
+  it('shows audit summary totals, cast filter, late voter badge, and export links on closed anonymous weighted polls', async () => {
+    mocks.canViewAnonymousVoters.mockReturnValue(true);
+    mocks.canExport.mockReturnValue(true);
+    mocks.fetch.mockResolvedValue({
+      voters: [
+        {voter_id: 1, voter_name: 'Alex', vote_cast: true, weight: '3.5', invited_on: '2026-12-20', added_after_open: false},
+        {voter_id: 2, voter_name: 'Sam', vote_cast: false, weight: '4', invited_on: '2026-12-21', added_after_open: true}
+      ],
+      meta: {
+        total: 2, show_voter_email: false, show_voter_details: true,
+        show_voter_weights: true, participation_status_visible: true,
+        vote_count_eligible: 4, vote_count_cast: 3, vote_count_uncast: 1,
+        vote_weight_eligible: 11, vote_weight_cast: 7, vote_weight_uncast: 4,
+        late_voters_count: 1
+      }
+    });
+
+    const wrapper = mountPanel({anonymous: true, weightedVoting: true});
+    await flushPromises();
+    await nextTick();
+
+    expect(wrapper.text()).toContain('4 issued · 3 cast · 1 not voted');
+    expect(wrapper.text()).toContain('11 issued · 7 cast · 4 not voted');
+    expect(wrapper.text()).toContain('1 added after voting opened');
+    expect(wrapper.find('.poll-common-votes-panel__late-badge').exists()).toBe(true);
+    expect(wrapper.find('.poll-common-votes-panel__filter').exists()).toBe(true);
+    expect(wrapper.find('.poll-common-votes-panel__export-xlsx').attributes('href')).toBe('/p/abc/export.xlsx');
+    expect(wrapper.find('.poll-common-votes-panel__export-csv').attributes('href')).toBe('/p/abc/export.csv');
+    expect(wrapper.find('.poll-common-votes-panel__audit-help').exists()).toBe(true);
+
+    vi.useFakeTimers();
+    try {
+      wrapper.vm.$.setupState.voteFilter = 'uncast';
+      await nextTick();
+      vi.advanceTimersByTime(100);
+      await flushPromises();
+      expect(mocks.fetch).toHaveBeenLastCalledWith({path: 'polls/42/votes', params: {limit: 25, offset: 0, stance_filter: 'uncast'}});
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it('hides the weight column and cast filter for anonymous public visitors without weight access', async () => {
+    mocks.canViewAnonymousVoters.mockReturnValue(true);
+    mocks.canExport.mockReturnValue(true);
+    mocks.fetch.mockResolvedValue({
+      voters: [{voter_id: 1, voter_name: 'Alex'}],
+      meta: {
+        total: 1, show_voter_email: false, show_voter_details: false,
+        show_voter_weights: false, participation_status_visible: false,
+        participation_status_votes_required: 3
+      }
+    });
+
+    const wrapper = mountPanel({anonymous: true, weightedVoting: true});
+    await flushPromises();
+    await nextTick();
+
+    expect(wrapper.find('.poll-common-votes-panel__filter').exists()).toBe(false);
+    expect(wrapper.text()).not.toContain('poll_common_votes_panel.vote_weight_column');
+    expect(wrapper.text()).toContain('poll_receipts_page.participation_status_and_weights_require_min_votes');
   });
 });

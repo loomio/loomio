@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
-  results: dedcfb0984f2df8e
+  use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
+  results: f42cf4ba1a8fe022
 generated:
   introduction: 2f86728a42519ef4
   set-members-vote-weights: 44110aacc0ba3c08
-  use-weighted-voting-in-a-poll: 3b6963ced94001a7
-  results: 4da5eb7dfe65d08f
+  use-weighted-voting-in-a-poll: 7d4258bc06370033
+  results: 6c4754e132480853
 title: Kaalutud hääletamine
 title_source: 0b971991dfcacbab
 title_generated: 63e691652570e686
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
+  'on': '2026-12-26'
 ---
 
 <!-- translation-section: introduction -->
@@ -56,7 +56,7 @@ Saad kombineerida kaalutud hääletamist [anonüümse hääletamisega](/en/user_
 1. Esimeses sammus (**Üksikasjad**) luba nii **Hääled on anonüümsed** kui ka **Kasuta kaalutud hääletamist**.
 2. Teises sammus (**Hääletajad**) vali, kes hääletavad.
 3. Kolmandas sammus (**Avamine ja sulgemine**) vali **Salvesta mustandina (ava hiljem)**, kui sul on vaja kohandada individuaalseid hääle kaale lisaks grupi vaikeseadetele.
-4. Ava mustandhääletuses **Halda hääletajaid**, et kohandada individuaalseid kaale või eemaldada hääletajaid, ning vali seejärel **Ava hääletamine**.
+4. Ava mustandhääletuses **Halda hääletajaid**, et kohandada individuaalseid kaale, eemaldada hääletajaid või eksportida hääletajate nimekiri enne hääletamise algust ülevaatamiseks, ning vali seejärel **Ava hääletamine**.
 
 Kui hääletamine avaneb, lukustuvad hääle kaalud jäädavalt ja iga hääl lisatakse otse kaalutud kogusummadesse, mitte ei salvestata üksiku hääletussedelina. Tulemused näitavad ainult kaalutud kogusummasid ilma valikupõhiste hääletajate arvudeta.
 
@@ -77,7 +77,7 @@ Nimeliste hääletuste puhul näitavad tulemused tavalisi ja kaalutud kogusummas
 
 Anonüümsete kaalutud hääletuste puhul näitavad tulemused ainult kaalutud kogusummasid ja protsente, nii et valikupõhiseid hääletajate arve ei saa üksikute hääletajate tuvastamiseks kaalutud kogusummadega kombineerida. Punktide jagamise ja järjestamise hääletused jätavad välja ka valikupõhised keskmised; hindamishääletused säilitavad kaalutud keskmised.
 
-Diagramm kuvab kaalutud tulemust. Vali mõni veerupäis, et kuvada diagrammil hoopis see veerg. Nimelistes hääletustes näevad kõik, kes näevad hääli, ka iga hääletaja kaalu. Anonüümsetes hääletustes näevad administraatorid iga hääletaja kaalu ja iga hääletaja näeb oma kaalu.
+Diagramm kuvab kaalutud tulemust. Vali mõni veerupäis, et kuvada diagrammil hoopis see veerg. Nimelistes hääletustes näevad kõik, kes näevad hääli, ka iga hääletaja kaalu. Suletud anonüümsetes kaalutud hääletustes näevad iga hääletaja lukustatud kaalu kõik grupi liikmed, hääletuse hääletajad ja hääletuse administraatorid, kui osalenud on piisavalt erinevaid hääletajaid, et igaüks saaks kogusummasid kontrollida; allpool seda lävendit näeb iga hääletaja ainult oma kaalu. Vaata jaotist [Hääletuse tulemuste auditeerimine](/en/user_manual/polls/auditing_results), et näha, kuidas kontrollida välja antud, antud ja kasutamata hääle kaale.
 
 Ettepaneku ja valikvastustega hääletustes näitab **Ei ole hääletanud** ülejäänud hääletajate arvu veerus **Hääled** ja ülejäänud kaalu veerus **Kaalutud hääled**. Need veerud ja **% hääleõiguslikust hääle kaalust** hõlmavad diagrammil ka inimesi, kes ei ole hääletanud. **% antud hääle kaalust** jätab rea **Ei ole hääletanud** tühjaks ja jätab selle diagrammilt välja.
 

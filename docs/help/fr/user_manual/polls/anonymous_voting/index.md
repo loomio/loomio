@@ -1,18 +1,18 @@
 ---
 title: Vote anonyme
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
+  'on': '2026-12-26'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 7cb4073c2a819582
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -29,8 +29,8 @@ generated:
   while-voting-is-open: 249989ef9533e008
   votes-cannot-be-changed: 3130b8e1beb15f8b
   why-anonymous-votes-do-not-have-reasons: 7dd262513b424d8f
-  results-and-exports: 6fe5832580b27243
-  participation-verification: d238b03d1f1d5513
+  results-and-exports: 70bf26ba875af056
+  participation-verification: c18a512698709c45
   reminders: e367192e17329ac7
   what-coordinators-and-administrators-can-see: 2e96b0617400c5ff
   limits-of-anonymous-voting: c19f5361a3fcd0ec
@@ -114,7 +114,7 @@ Les participants peuvent toujours discuter du sondage dans son fil. Ces commenta
 
 Après la clôture du sondage, Loomio calcule les résultats à partir des votes séparés des données de participation et affiche les totaux correspondant au type de sondage.
 
-Loomio ne publie ni les identifiants des votes, ni leur ordre de soumission, ni leurs heures de soumission. Les exports de sondages contiennent uniquement des résultats agrégés plutôt qu’une ligne pour chaque vote. La seule exception est une élection STV clôturée, qui peut être exportée au format BLT pour un recomptage. Un export BLT présente les classements des candidats, regroupés lorsque plusieurs bulletins présentent le même classement, sans l’identité des électeurs ni les métadonnées des bulletins.
+Loomio ne publie ni les identifiants des votes, ni leur ordre de soumission, ni leurs heures de soumission. Les exports CSV et XLSX des sondages contiennent les résultats agrégés et la liste de participation des électeurs autorisés plutôt qu’une ligne pour chaque vote. La seule exception est une élection STV clôturée, qui peut également être exportée au format BLT pour un recomptage. Un export BLT présente les classements des candidats (regroupés lorsque plusieurs bulletins présentent le même classement) sans l’identité des électeurs ni les métadonnées des bulletins. Consultez [Vérifier les résultats d’un sondage](/en/user_manual/polls/auditing_results) pour obtenir des instructions de vérification étape par étape.
 
 Lorsque le [vote pondéré](/en/user_manual/polls/weighted_voting) est également activé sur un sondage anonyme, vous pouvez ajuster les poids individuels ou retirer des électeurs dans **Gérer les électeurs** avant l’ouverture du vote. Dès l’ouverture du vote, les poids des votes sont verrouillés de manière permanente et chaque vote soumis est ajouté directement aux totaux pondérés de chaque option plutôt que d’être stocké sous forme de bulletin individuel ; les électeurs ajoutés pendant que le vote est ouvert reçoivent leur poids du vote actuel dans le groupe (ou `1` s’ils ne sont pas membres du groupe). Après la clôture du sondage, les résultats affichent uniquement les totaux pondérés, sans le nombre de votants par option.
 
@@ -130,7 +130,7 @@ Sélectionnez **Voir les votes** pour consulter la liste. Elle indique toujours 
 
 ![La liste de participation Voir les votes sur un sondage anonyme clôturé affichant les électeurs autorisés sans révéler leurs choix](anonymous_view_votes.png)
 
-Les membres du groupe et les électeurs du sondage voient également quand chaque personne a rejoint le groupe et qui l’a invitée. Les administrateurs du groupe voient aussi les adresses e-mail pour distinguer les personnes qui portent le même nom. Dans les sondages anonymes pondérés, les administrateurs voient le poids de chaque électeur et chaque électeur voit son propre poids.
+Les membres du groupe et les électeurs du sondage voient également quand chaque personne a rejoint le groupe et qui l’a invitée. Les administrateurs du groupe voient aussi les adresses e-mail pour distinguer les personnes qui portent le même nom. Dans les sondages anonymes pondérés clôturés, une fois le seuil de participation atteint, les membres du groupe, les électeurs du sondage et les administrateurs du sondage voient tous le poids verrouillé de chaque électeur afin que toute personne du groupe puisse vérifier les sommes pondérées ; en dessous de ce seuil, chaque électeur ne voit que son propre poids.
 
 Comme toute personne pouvant voir les résultats peut voir qui a voté, un résultat allant dans un seul sens peut révéler comment les personnes ont voté. Par exemple, si tous les votes sont Accord, toutes les personnes qui ont voté ont exprimé leur accord.
 

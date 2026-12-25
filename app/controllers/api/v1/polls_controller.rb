@@ -5,16 +5,21 @@ class Api::V1::PollsController < Api::V1::RestfulController
   # come only from the electorate; ballot choices are never joined to voters.
   def votes
     @poll = load_and_authorize(:poll)
-    @show_voter_details = voter_details_visible?
-    @show_voter_email = @show_voter_details && @poll.group.admins.exists?(current_user.id)
-    @show_voter_weights = @poll.weighted_voting? && current_user.is_logged_in? && @poll.admins.exists?(current_user.id)
+    @show_voter_details = @poll.voter_details_visible_to?(current_user)
+    @show_voter_email = @poll.voter_email_visible_to?(current_user)
+    @show_voter_weights = @poll.voter_weights_visible_to?(current_user)
     return render_identified_votes unless @poll.anonymous?
 
     current_user.ability.authorize!(:view_anonymous_voters, @poll)
 
+    participation_status_visible = @poll.participation_status_visible?
     voters_eligible = @poll.anonymous_poll_voters.active
     if params[:name].present?
       voters_eligible = voters_eligible.joins(:voter).merge(voters_matching_name)
+    end
+    if participation_status_visible
+      voters_eligible = voters_eligible.where(ballot_submitted: true) if params[:stance_filter] == 'cast'
+      voters_eligible = voters_eligible.where(ballot_submitted: false) if params[:stance_filter] == 'uncast'
     end
     total = voters_eligible.count
     voters_eligible = page_collection_bounded(voters_eligible.order(id: :desc)).to_a
@@ -23,15 +28,33 @@ class Api::V1::PollsController < Api::V1::RestfulController
     voters = User.with_attached_uploaded_avatar.where(id: voter_ids).index_by(&:id)
     memberships = @show_voter_details ? @poll.group.memberships.where(user_id: voter_ids).index_by(&:user_id) : {}
     inviters = @show_voter_details ? User.where(id: voters_eligible.map(&:inviter_id).compact).index_by(&:id) : {}
-    participation_status_visible = @poll.participation_status_visible?
+    meta_payload = {
+      total:,
+      show_voter_details: @show_voter_details,
+      show_voter_email: @show_voter_email,
+      show_voter_weights: @show_voter_weights,
+      participation_status_visible:,
+      participation_status_votes_required: @poll.participation_status_votes_required,
+      vote_count_eligible: @poll.vote_count_eligible,
+      vote_count_cast: @poll.vote_count_cast,
+      vote_count_uncast: @poll.vote_count_uncast,
+      opened_at: @poll.opened_at&.iso8601,
+      closed_at: @poll.closed_at&.iso8601
+    }
+    if @show_voter_details && @poll.late_voter_cutoff
+      meta_payload[:late_voters_count] = @poll.anonymous_poll_voters.active.where('invited_at > ?', @poll.late_voter_cutoff).count
+    end
+    if @poll.weighted_voting?
+      meta_payload[:vote_weight_eligible] = PollService.result_number(@poll.vote_weight_eligible)
+      meta_payload[:vote_weight_cast] = PollService.result_number(@poll.vote_weight_cast)
+      meta_payload[:vote_weight_uncast] = PollService.result_number(@poll.vote_weight_uncast)
+      if @poll.show_none_of_the_above?
+        meta_payload[:vote_weight_none_of_the_above] = PollService.result_number(@poll.vote_weight_none_of_the_above)
+      end
+    end
+
     render json: {
-      meta: {
-        total:,
-        show_voter_details: @show_voter_details,
-        show_voter_email: @show_voter_email,
-        participation_status_visible:,
-        participation_status_votes_required: @poll.participation_status_votes_required
-      },
+      meta: meta_payload,
       voters: voters_eligible.map do |eligible_voter|
         voter = voters[eligible_voter.voter_id]
         row = {
@@ -44,6 +67,7 @@ class Api::V1::PollsController < Api::V1::RestfulController
           row[:member_since] = memberships[eligible_voter.voter_id]&.accepted_at&.to_date&.iso8601
           row[:inviter_name] = inviters[eligible_voter.inviter_id]&.name
           row[:invited_on] = eligible_voter.invited_at&.to_date&.iso8601
+          row[:added_after_open] = @poll.added_after_open?(eligible_voter.invited_at) if @poll.opened_at.present?
           row[:voter_email] = voter.email if @show_voter_email
         end
         row[:vote_cast] = eligible_voter.ballot_submitted if participation_status_visible
@@ -232,13 +256,6 @@ class Api::V1::PollsController < Api::V1::RestfulController
     User.search(params[:name], email: @show_voter_email ? :prefix : :none)
   end
 
-  # Membership and invitation details are for the group's members and the
-  # poll's own voters. Visitors to a public poll see names only.
-  def voter_details_visible?
-    @poll.group_id.present? &&
-      (@poll.members.exists?(current_user.id) || @poll.voters_unmasked.exists?(current_user.id))
-  end
-
   # Filter and page stances before loading voter details. Choice-based filters
   # and choice scores become available only when this viewer can see results.
   def render_identified_votes
@@ -261,8 +278,30 @@ class Api::V1::PollsController < Api::V1::RestfulController
     voters = User.with_attached_uploaded_avatar.where(id: voter_ids).index_by(&:id)
     memberships = @show_voter_details ? @poll.group.memberships.where(user_id: voter_ids).index_by(&:user_id) : {}
     inviters = @show_voter_details ? User.where(id: stances.map(&:inviter_id).compact).index_by(&:id) : {}
+    meta_payload = {
+      total:,
+      show_voter_details: @show_voter_details,
+      show_voter_email: @show_voter_email,
+      show_voter_weights: @show_voter_weights
+    }
+    if @poll.results_available?
+      meta_payload[:vote_count_eligible] = @poll.vote_count_eligible
+      meta_payload[:vote_count_cast] = @poll.vote_count_cast
+      meta_payload[:vote_count_uncast] = @poll.vote_count_uncast
+      meta_payload[:opened_at] = @poll.opened_at&.iso8601
+      meta_payload[:closed_at] = @poll.closed_at&.iso8601
+      if @poll.weighted_voting?
+        meta_payload[:vote_weight_eligible] = PollService.result_number(@poll.vote_weight_eligible)
+        meta_payload[:vote_weight_cast] = PollService.result_number(@poll.vote_weight_cast)
+        meta_payload[:vote_weight_uncast] = PollService.result_number(@poll.vote_weight_uncast)
+        if @poll.show_none_of_the_above? && show_results
+          meta_payload[:vote_weight_none_of_the_above] = PollService.result_number(@poll.vote_weight_none_of_the_above)
+        end
+      end
+    end
+
     render json: {
-      meta: {total:, show_voter_details: @show_voter_details, show_voter_email: @show_voter_email},
+      meta: meta_payload,
       voters: stances.map do |stance|
         voter = voters.fetch(stance.participant_id)
         row = {

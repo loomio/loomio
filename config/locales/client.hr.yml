@@ -2487,6 +2487,13 @@ hr:
     stance: Glasanje
     participation_records_restricted: Nakon završetka glasanja možete vidjeti tko je sudjelovao
     vote_weight: Težina glasova %{weight}
+    voters_summary_label: Birači
+    vote_weight_summary_label: Težina glasa
+    issued_cast_uncast: "%{issued} izdano · %{cast} predano · %{uncast} još nisu glasali"
+    none_of_the_above_weight: "(%{weight} ništa od navedenog)"
+    added_after_open_count: "%{count} dodano nakon početka glasanja"
+    added_after_open: Dodano nakon otvaranja
+    how_to_audit_results: Provjera rezultata
   poll_common_set_outcome_panel:
     enter_outcome: Unesite ishod
     poll_type: Ovaj %{poll_type} je zatvoren. Odvojite vrijeme za razmatranje rezultata, a zatim podijelite ishod kako bi ljudi znali što će se sljedeće dogoditi.
@@ -2625,6 +2632,7 @@ hr:
     pct_of_assigned_vote_weight_must_participate: Mora sudjelovati %{pct}% ukupne dodijeljene težine glasova
     more_than_pct_of_eligible_vote_weight_must_participate: Mora sudjelovati više od %{pct}% težine glasova birača s pravom glasa
     more_than_pct_of_eligible_voters_must_participate: Više od %{pct}% birača s pravom glasa mora sudjelovati
+    pct_vote_weight_participation_totals: "%{num} od %{total} predanih glasova · %{weight_cast} od %{weight_eligible} težine glasa (%{pct}%)"
   poll_meeting_chart_panel:
     total: Ukupno
   poll_remove_vote:
@@ -3197,6 +3205,9 @@ hr:
     add_voters_before_opening: Dodajte barem jednog birača prije otvaranja glasanja
     voting_opened: Glasanje je otvoreno
     voting_scheduled: Glasanje je zakazano
+    total_issued_vote_weight: 'Ukupna težina glasa: %{weight}'
+    export_voters_xlsx: Izvezite popis birača (XLSX)
+    export_voters_csv: Izvezite popis birača (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Ovo pokazuje tko je imao pravo glasa. Je li svaka osoba glasala prikazuje se tek kada su glasale najmanje %{count} osobe.
     see_votes_if_quorum_reached: Ako je glasanje zatvoreno i postignut je kvorum, vidjet ćete tko je glasao.
@@ -3211,6 +3222,7 @@ hr:
     voted: Glasao/la
     not_voted: Nije glasao/la
     email_addresses_only_for_group_admins: E-mail adrese prikazuju se samo administratorima grupe
+    participation_status_and_weights_require_min_votes: Ovdje je prikazano tko je imao pravo glasa. Je li pojedina osoba glasala i pojedinačne težine glasova prikazuju se tek kada glasa najmanje %{count} osoba.
   comment_reply_form:
     aria_label: Dodaj odgovor
   discussion_template:

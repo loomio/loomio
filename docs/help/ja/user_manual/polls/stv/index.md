@@ -1,10 +1,10 @@
 ---
 title: 選挙
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-26'
 sections:
   introduction: 85c5630174750c70
   when-to-use-stv: afa3242074d43135
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: 582555dd13633bf0
+  exporting-ballots: e8609ddd8913e9c6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: 6ca0c0e00236d900
@@ -33,7 +33,7 @@ generated:
   method-and-quota: 4d882625064c24d1
   elected-candidates: b5605ebb9cbf1459
   round-by-round-details: 8ae2b0ee6cd7277b
-  exporting-ballots: 0f541a4e61a9f369
+  exporting-ballots: 62e45e21d002f526
   share-an-outcome: 506cde5d62054738
 title_source: 4e5c805d417e4c1e
 title_generated: 79eff287df65c680
@@ -194,4 +194,4 @@ STVアンケートには、棄権の選択肢が標準では用意されてい�
 
 ## 投票用紙のエクスポート
 
-選挙を締め切った後、結果を閲覧できる人は、独立した再集計や監査のために投票用紙をBLT形式でエクスポートできます。エクスポートには候補者の順位が含まれ、同じ順位の投票用紙は、その枚数とともに1行にまとめられます。匿名の選挙では、投票者を特定する情報、投票用紙の識別子、送信時刻、送信順序は含まれません。
+選挙を締め切った後、結果を閲覧できる人は、独立した再集計や監査のために投票用紙をBLT形式でエクスポートできます。エクスポートには候補者の順位が含まれ、同じ順位の投票用紙は、その枚数とともに1行にまとめられます。匿名の選挙では、投票者を特定する情報、投票用紙の識別子、送信時刻、送信順序は含まれません。監査で投票者名簿とBLTエクスポートを組み合わせる方法については、[アンケート結果の監査](/en/user_manual/polls/auditing_results#auditing-election-stv-polls)を参照してください。

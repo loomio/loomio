@@ -47,6 +47,10 @@ export default class PollModel extends BaseModel {
       details: '',
       detailsFormat: 'html',
       voteCountCast: 0,
+      voteWeightEligible: null,
+      voteWeightCast: null,
+      voteWeightUncast: null,
+      voteWeightNoneOfTheAbove: null,
       defaultDurationInDays: null,
       specifiedVotersOnly: false,
       pollOptionNames: [],
@@ -171,6 +175,10 @@ export default class PollModel extends BaseModel {
     }
     clone.voteCountCast = null;
     clone.voteCountUncast = null;
+    clone.voteWeightEligible = null;
+    clone.voteWeightCast = null;
+    clone.voteWeightUncast = null;
+    clone.voteWeightNoneOfTheAbove = null;
     return clone;
   }
 

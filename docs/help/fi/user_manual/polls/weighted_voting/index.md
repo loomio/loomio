@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
-  results: dedcfb0984f2df8e
+  use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
+  results: f42cf4ba1a8fe022
 generated:
   introduction: fc4c20a76aeac3fb
   set-members-vote-weights: f8f5788c57d411b2
-  use-weighted-voting-in-a-poll: 5c6f88180e9c4e8f
-  results: 45cebc4640ec5bab
+  use-weighted-voting-in-a-poll: 6319d4e041a8eb99
+  results: 7323ab70435a8d38
 title: Painotettu äänestys
 title_source: 0b971991dfcacbab
 title_generated: 6c6d53a110e6e406
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
+  'on': '2026-12-26'
 ---
 
 <!-- translation-section: introduction -->
@@ -56,7 +56,7 @@ Voit yhdistää painotetun äänestyksen ja [anonyymin äänestyksen](/en/user_m
 1. Ota vaiheessa 1 (**Tiedot**) käyttöön sekä **Äänet ovat anonyymejä** että **Käytä painotettua äänestystä**.
 2. Valitse vaiheessa 2 (**Äänestäjät**), ketkä äänestävät.
 3. Valitse vaiheessa 3 (**Avaa ja sulje**) **Tallenna luonnoksena (avaa myöhemmin)**, jos sinun täytyy muokata yksittäisiä äänipainoja ryhmäsi oletusarvoista poikkeaviksi.
-4. Avaa luonnoskyselyssä **Hallitse äänestäjiä** muokataksesi yksittäisiä äänipainoja tai poistaaksesi äänestäjiä ja valitse sitten **Avaa äänestys**.
+4. Avaa luonnoskyselyssä **Hallitse äänestäjiä** muokataksesi yksittäisiä äänipainoja, poistaaksesi äänestäjiä tai viedäksesi äänestäjäluettelon tarkistettavaksi ennen äänestyksen alkamista, ja valitse sitten **Avaa äänestys**.
 
 Kun äänestys alkaa, äänipainot lukittuvat pysyvästi ja jokainen ääni lisätään suoraan painotettuihin kokonaismääriin sen sijaan, että yksittäiset äänestysliput tallennettaisiin. Tuloksissa näkyvät vain painotetut kokonaismäärät ilman vaihtoehtokohtaisia äänestäjämääriä.
 
@@ -77,7 +77,7 @@ Nimetyissä kyselyissä tuloksissa näkyvät painottamattomat ja painotetut koko
 
 Anonyymeissä painotetuissa kyselyissä tuloksissa näkyvät vain painotetut kokonaismäärät ja prosenttiosuudet, jotta vaihtoehtokohtaisia äänestäjämääriä ei voida yhdistää painotettuihin kokonaismääriin yksittäisten äänestäjien tunnistamiseksi. Pisteäänestys- ja Etusijajärjestys-kyselyissä jätetään pois myös vaihtoehtokohtaiset keskiarvot; Arviointikyselyissä säilytetään painotetut keskiarvot.
 
-Kaavio näyttää painotetun tuloksen. Valitse sarakkeen otsikko, jos haluat näyttää kyseisen sarakkeen kaaviossa. Nimetyissä kyselyissä jokainen, joka näkee äänet, näkee myös kunkin äänestäjän äänipainon. Anonyymeissä kyselyissä ylläpitäjät näkevät jokaisen äänestäjän äänipainon ja jokainen äänestäjä näkee oman äänipainonsa.
+Kaavio näyttää painotetun tuloksen. Valitse sarakkeen otsikko, jos haluat näyttää kyseisen sarakkeen kaaviossa. Nimetyissä kyselyissä jokainen, joka näkee äänet, näkee myös kunkin äänestäjän äänipainon. Suljetuissa anonyymeissä painotetuissa kyselyissä, kun riittävän moni eri äänestäjä on osallistunut, jokainen ryhmän jäsen, kyselyn äänestäjä ja kyselyn ylläpitäjä näkee jokaisen äänestäjän lukitun äänipainon, jotta kuka tahansa voi tarkistaa kokonaismäärät; tämän rajan alapuolella kukin äänestäjä näkee vain oman äänipainonsa. Katso [Kyselyn tulosten tarkistaminen](/en/user_manual/polls/auditing_results) saadaksesi ohjeet myönnettyjen, annettujen ja käyttämättömien äänipainojen tarkistamiseen.
 
 Ehdotus- ja Monivalinta-kyselyissä **Ei äänestänyt** näyttää vielä äänestämättömien määrän sarakkeessa **Äänet** ja heidän yhteenlasketun äänipainonsa sarakkeessa **Painotetut äänet**. Nämä sarakkeet ja **% äänioikeutettujen äänipainosta** sisällyttävät kaavioon myös ne, jotka eivät ole äänestäneet. **% annettujen äänten äänipainosta** jättää **Ei äänestänyt** -kohdan tyhjäksi ja pois kaaviosta.
 

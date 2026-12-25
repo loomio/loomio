@@ -2459,6 +2459,7 @@ cs:
     member_since: Členství od
     invited_by: Pozvání od
     invited_on: Datum pozvání
+    participation_status_and_weights_require_min_votes: Zde vidíš, kdo měl právo hlasovat. Zda jednotliví lidé hlasovali a jednotlivé váhy hlasu se zobrazí až po odevzdání alespoň %{count} hlasů.
   decision_tools_card:
     choose_type: Vybrat typ ankety
     title: Usnadnit rozhodování
@@ -2923,6 +2924,13 @@ cs:
     change_results_order: Změnit pořadí výsledků
     name_or_username: Jméno nebo uživatelské jméno
     vote_weight: Váha hlasu %{weight}
+    voters_summary_label: Hlasující
+    vote_weight_summary_label: Váha hlasu
+    issued_cast_uncast: "%{issued} vydáno · %{cast} odevzdáno · %{uncast} nehlasovali"
+    none_of_the_above_weight: "(%{weight} žádná z možností)"
+    added_after_open_count: "%{count} přidáno po zahájení hlasování"
+    added_after_open: Přidáno po zahájení
+    how_to_audit_results: Ověření výsledků
   poll_common_details_meta:
     opened: Zahájeno
     opens: Začíná
@@ -3140,6 +3148,9 @@ cs:
     add_voters_before_opening: Před otevřením hlasování přidej alespoň jednoho hlasujícího
     voting_opened: Hlasování otevřeno
     voting_scheduled: Hlasování naplánováno
+    total_issued_vote_weight: 'Celková váha hlasů: %{weight}'
+    export_voters_xlsx: Exportovat seznam hlasujících (XLSX)
+    export_voters_csv: Exportovat seznam hlasujících (CSV)
   poll_proposal_form:
     start_header: Zahájit návrh
     edit_header: Upravit návrh
@@ -3250,6 +3261,7 @@ cs:
     quorum_reached: Kvóra %{pct}% bylo dosaženo
     more_than_pct_of_eligible_vote_weight_must_participate: Musí se zúčastnit více než %{pct} % oprávněné váhy hlasu
     more_than_pct_of_eligible_voters_must_participate: Musí se zúčastnit více než %{pct} % oprávněných hlasujících
+    pct_vote_weight_participation_totals: "%{num} z %{total} odevzdaných hlasů · %{weight_cast} z %{weight_eligible} váhy hlasu (%{pct}%)"
   poll_meeting_chart_panel:
     total: Celkem
   poll_remove_vote:

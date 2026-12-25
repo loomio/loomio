@@ -2202,6 +2202,7 @@ be:
     invited_by: Запрошаны
     invited_on: Запрошаны
     email_addresses_only_for_group_admins: Адрасы электроннай пошты паказваюцца толькі адміністратарам групы
+    participation_status_and_weights_require_min_votes: Тут паказана, хто меў права голасу. Звесткі пра тое, хто прагаласаваў, і індывідуальныя вагі галасоў паказваюцца толькі тады, калі прагаласавала не менш за %{count} чалавек.
   decision_tools_card:
     choose_type: Выберыце тып апытання
     title: Садзейнічаць
@@ -2662,6 +2663,13 @@ be:
     stance: Галасаваць
     participation_records_restricted: Пасля заканчэння галасавання вы зможаце ўбачыць, хто прыняў удзел
     vote_weight: Вага голасу %{weight}
+    voters_summary_label: Выбаршчыкі
+    vote_weight_summary_label: Вага голасу
+    issued_cast_uncast: "%{issued} выдадзена · %{cast} аддадзена · %{uncast} не прагаласавалі"
+    none_of_the_above_weight: "(%{weight} ніводны з варыянтаў)"
+    added_after_open_count: "%{count} дададзена пасля пачатку галасавання"
+    added_after_open: Дададзена пасля адкрыцця
+    how_to_audit_results: Праверка вынікаў
   poll_common_details_meta:
     opened: Адкрыта
     opens: Адкрываецца
@@ -2877,6 +2885,9 @@ be:
     add_voters_before_opening: Дадайце хаця б аднаго выбаршчыка перад адкрыццём галасавання
     voting_opened: Галасаванне адкрыта
     voting_scheduled: Галасаванне запланавана
+    total_issued_vote_weight: 'Агульная вага голасу: %{weight}'
+    export_voters_xlsx: Экспартаваць спіс выбаршчыкаў (XLSX)
+    export_voters_csv: Экспартаваць спіс выбаршчыкаў (CSV)
   poll_proposal_form:
     start_header: Пачаць прапанову
     edit_header: Рэдагаваць прапанову
@@ -2987,6 +2998,7 @@ be:
     pct_of_assigned_vote_weight_must_participate: Трэба скарыстаць %{pct}% агульнай прызначанай вагі голасу
     more_than_pct_of_eligible_vote_weight_must_participate: Больш за %{pct}% дапушчальнай вагі голасу павінна ўдзельнічаць
     more_than_pct_of_eligible_voters_must_participate: Больш за %{pct}% выбаршчыкаў з правам голасу павінны ўдзельнічаць
+    pct_vote_weight_participation_totals: Аддадзена %{num} з %{total} галасоў · %{weight_cast} з %{weight_eligible} вагі голасу (%{pct}%)
   poll_meeting_chart_panel:
     total: Усяго
   poll_remove_vote:

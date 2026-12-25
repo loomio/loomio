@@ -2266,6 +2266,7 @@ ko:
     member_since: 가입일
     invited_by: 초대한 사람
     invited_on: 초대일
+    participation_status_and_weights_require_min_votes: 투표 자격이 있었던 사람을 보여줍니다. 각자의 투표 여부와 개별 투표 가중치는 최소 %{count}명이 투표해야 표시됩니다.
   decision_tools_card:
     choose_type: 투표 유형 선택
     title: 진행
@@ -2856,6 +2857,9 @@ ko:
     add_voters_before_opening: 투표를 시작하기 전에 투표자를 1명 이상 추가하세요
     voting_opened: 투표가 시작되었습니다
     voting_scheduled: 투표가 예약되었습니다
+    total_issued_vote_weight: '총 투표 가중치: %{weight}'
+    export_voters_xlsx: 투표자 명부 내보내기 (XLSX)
+    export_voters_csv: 투표자 명부 내보내기 (CSV)
   poll_common_action_panel:
     votes_have_different_weights: 이 투표는 표마다 가중치가 달라 일부 표가 더 크게 반영됩니다.
     from_the_group: 그룹 제공
@@ -2997,6 +3001,13 @@ ko:
     change_results_order: 결과 순서 변경
     name_or_username: 이름 또는 사용자명
     vote_weight: 투표 가중치 %{weight}
+    voters_summary_label: 투표자
+    vote_weight_summary_label: 투표 가중치
+    issued_cast_uncast: "%{issued} 부여 · %{cast} 투표 · %{uncast} 미투표"
+    none_of_the_above_weight: "(해당 없음 %{weight})"
+    added_after_open_count: 투표 시작 후 %{count}명 추가됨
+    added_after_open: 투표 시작 후 추가됨
+    how_to_audit_results: 결과 감사
   poll_poll_form:
     tip: 여러 선택지 중에서 고르게 하세요
     title_placeholder: '예: 휴가는 어디로 가고 싶으세요?'
@@ -3156,6 +3167,7 @@ ko:
     quorum_reached: 정족수 %{pct}%에 도달했습니다
     more_than_pct_of_eligible_vote_weight_must_participate: 자격 있는 투표 가중치 중 %{pct}% 초과가 참여해야 합니다
     more_than_pct_of_eligible_voters_must_participate: 자격 있는 투표자 중 %{pct}% 초과가 참여해야 합니다
+    pct_vote_weight_participation_totals: "%{total}표 중 %{num}표 투표 · 투표 가중치 %{weight_eligible} 중 %{weight_cast} (%{pct}%)"
   poll_meeting_chart_panel:
     total: 합계
   poll_proposal_form:

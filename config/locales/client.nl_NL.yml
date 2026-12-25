@@ -2508,6 +2508,13 @@ nl_NL:
     stance: Stemmen
     participation_records_restricted: Je kunt zien wie er heeft deelgenomen nadat de stemming is gesloten
     vote_weight: Stemgewicht %{weight}
+    voters_summary_label: Kiezers
+    vote_weight_summary_label: Stemgewicht
+    issued_cast_uncast: "%{issued} uitgegeven · %{cast} uitgebracht · %{uncast} nog niet gestemd"
+    none_of_the_above_weight: "(%{weight} geen van bovenstaande)"
+    added_after_open_count: "%{count} toegevoegd nadat het stemmen begon"
+    added_after_open: Toegevoegd na opening
+    how_to_audit_results: Resultaten controleren
   poll_common_set_outcome_panel:
     enter_outcome: Voer conclusie in
     poll_type: Deze %{poll_type} is gesloten. Neem de tijd om de resultaten te overwegen en deel vervolgens een uitkomst zodat mensen weten wat er vervolgens gaat gebeuren.
@@ -2646,6 +2653,7 @@ nl_NL:
     pct_of_assigned_vote_weight_must_participate: "%{pct}% van het totale toegewezen stemgewicht moet deelnemen"
     more_than_pct_of_eligible_vote_weight_must_participate: Meer dan %{pct}% van het stemgerechtigde stemgewicht moet deelnemen
     more_than_pct_of_eligible_voters_must_participate: Meer dan %{pct}% van de stemgerechtigde kiezers moet deelnemen
+    pct_vote_weight_participation_totals: "%{num} van %{total} stemmen uitgebracht · %{weight_cast} van %{weight_eligible} stemgewicht (%{pct}%)"
   poll_meeting_chart_panel:
     total: Totaal
   poll_remove_vote:
@@ -3223,6 +3231,9 @@ nl_NL:
     add_voters_before_opening: Voeg minstens één kiezer toe voordat je het stemmen opent
     voting_opened: Stemmen geopend
     voting_scheduled: Stemmen ingepland
+    total_issued_vote_weight: 'Totaal stemgewicht: %{weight}'
+    export_voters_xlsx: Exporteer kiezerslijst (XLSX)
+    export_voters_csv: Exporteer kiezerslijst (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Dit laat zien wie stemgerechtigd was. Of elke persoon heeft gestemd, wordt alleen getoond wanneer minstens %{count} mensen hebben gestemd.
     see_votes_if_quorum_reached: Als de stemming is gesloten en het quorum is bereikt, ziet u wie er gestemd heeft.
@@ -3237,6 +3248,7 @@ nl_NL:
     voted: Gestemd
     not_voted: Niet gestemd
     email_addresses_only_for_group_admins: E-mailadressen worden alleen getoond aan groepsbeheerders.
+    participation_status_and_weights_require_min_votes: Dit toont wie stemgerechtigd was. Of iemand heeft gestemd en de individuele stemgewichten worden pas getoond als minstens %{count} personen hebben gestemd.
   comment_reply_form:
     aria_label: Voeg een antwoord toe
   discussion_template:

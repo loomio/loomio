@@ -8,6 +8,7 @@ import Flash from '@/shared/services/flash';
 import EventBus from '@/shared/services/event_bus';
 import RecipientsAutocomplete from '@/components/common/recipients_autocomplete';
 import StanceService from '@/shared/services/stance_service';
+import LmoUrlService from '@/shared/services/lmo_url_service';
 import { voteWeightValid } from '@/shared/helpers/vote_weight';
 
 const { poll, initialVoterAudience = null } = defineProps({
@@ -71,12 +72,17 @@ const selectedPollHomeAudience = computed(() => {
 });
 const canManageWeights = computed(() => (!poll.anonymous || !poll.openedAt) && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
 const showReadOnlyWeights = computed(() => poll.anonymous && !!poll.openedAt && poll.weightedVoting && !poll.closedAt && poll.adminsInclude(Session.user()));
+const canExportVoters = computed(() => !poll.discardedAt && !poll.closedAt && poll.adminsInclude(Session.user()) && voterTotal.value > 0);
 const canRemoveVoters = computed(() => (!poll.anonymous || !poll.openedAt) && !poll.closedAt && poll.adminsInclude(Session.user()));
 const canEditPollSettings = computed(() => !poll.closedAt && (poll.adminsInclude(Session.user()) || poll.authorId === Session.user().id));
 const canUseMemberWeights = computed(() => Boolean(poll.groupId));
 const totalPages = computed(() => Math.max(1, Math.ceil(voterTotal.value / limit)));
 const pageFirst = computed(() => voterTotal.value ? (page.value - 1) * limit + 1 : 0);
 const pageLast = computed(() => Math.min(page.value * limit, voterTotal.value));
+
+function exportVotersUrl(ext) {
+  return LmoUrlService.poll(poll, {}, { action: 'export_voters', ext, absolute: true });
+}
 
 function isDelegate(user) {
   const group = poll.group();
@@ -425,9 +431,13 @@ v-card.poll-members-form(
       hide-details
       @update:model-value="setAutoIssueToNewMembers"
     )
-  .d-flex.flex-wrap.align-center.ga-3.px-4.pt-4(v-if="!someRecipients && canManageWeights")
+  .d-flex.flex-wrap.align-center.ga-2.px-4.pt-4(v-if="!someRecipients && (canManageWeights || canExportVoters || (poll.weightedVoting && poll.voteWeightEligible != null))")
+    span.poll-members-form__total-weight.text-body-small.text-medium-emphasis(v-if="poll.weightedVoting && poll.voteWeightEligible != null")
+      | {{ t('poll_common_form.total_issued_vote_weight', { weight: poll.voteWeightEligible }) }}
     v-spacer
-    v-btn.poll-members-form__set-all(v-if="canManageWeights" variant="tonal" :disabled="weightsSaving" @click="openSetAllDialog") {{ t('poll_common_form.set_all_vote_weights') }}
+    v-btn.poll-members-form__export-voters-xlsx(v-if="canExportVoters" variant="tonal" size="small" :href="exportVotersUrl('xlsx')") {{ t('poll_common_form.export_voters_xlsx') }}
+    v-btn.poll-members-form__export-voters-csv(v-if="canExportVoters" variant="tonal" size="small" :href="exportVotersUrl('csv')") {{ t('poll_common_form.export_voters_csv') }}
+    v-btn.poll-members-form__set-all(v-if="canManageWeights" variant="tonal" size="small" :disabled="weightsSaving" @click="openSetAllDialog") {{ t('poll_common_form.set_all_vote_weights') }}
   v-list.poll-members-form__list(v-if="!someRecipients" style="flex: 1; min-height: 0; overflow-y: auto")
     v-list-item(v-for="user in users" :key="user.id")
       template(v-slot:prepend)

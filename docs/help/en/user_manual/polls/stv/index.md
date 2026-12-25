@@ -153,4 +153,4 @@ When the election closes, share an outcome. Name the people elected and say when
 
 ## Exporting ballots
 
-After the election closes, people who can view the results can export the ballots in BLT format for an independent recount or audit. The export contains candidate rankings and combines identical rankings into a single row with a ballot count. For anonymous elections it does not contain voter identities, ballot identifiers, submission times, or submission order.
+After the election closes, people who can view the results can export the ballots in BLT format for an independent recount or audit. The export contains candidate rankings and combines identical rankings into a single row with a ballot count. For anonymous elections it does not contain voter identities, ballot identifiers, submission times, or submission order. See [Auditing poll results](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) for how to combine the voter roll and BLT export in an audit.

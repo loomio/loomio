@@ -1,10 +1,10 @@
 ---
 title: Vaali
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-26'
 sections:
   introduction: 85c5630174750c70
   when-to-use-stv: afa3242074d43135
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: 582555dd13633bf0
+  exporting-ballots: e8609ddd8913e9c6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: be5307846518a7a6
@@ -33,7 +33,7 @@ generated:
   method-and-quota: 67344bd4b5a1542e
   elected-candidates: b1c501489ee425e1
   round-by-round-details: ddf31a0c232d1f9d
-  exporting-ballots: d226f324af38bbd6
+  exporting-ballots: 45ffa955ab860f81
   share-an-outcome: fd8a4bd35d814934
 title_source: 4e5c805d417e4c1e
 title_generated: 592ffaff6ceb6dd3
@@ -194,4 +194,4 @@ Kun vaalit suljetaan, jaa johtopäätös. Nimeä valitut henkilöt ja kerro, mil
 
 ## Äänestyslippujen vienti
 
-Kun vaalit on suljettu, tulokset näkevät henkilöt voivat viedä äänestysliput BLT-muodossa riippumatonta uudelleenlaskentaa tai tarkastusta varten. Vienti sisältää ehdokkaiden suosituimmuusjärjestykset ja yhdistää samat järjestykset yhdeksi riviksi, jolla ilmoitetaan äänestyslippujen määrä. Anonyymeissä vaaleissa vienti ei sisällä äänestäjien henkilöllisyyksiä, äänestyslippujen tunnisteita, lähetysaikoja tai lähetysjärjestystä.
+Kun vaalit on suljettu, tulokset näkevät henkilöt voivat viedä äänestysliput BLT-muodossa riippumatonta uudelleenlaskentaa tai tarkastusta varten. Vienti sisältää ehdokkaiden suosituimmuusjärjestykset ja yhdistää samat järjestykset yhdeksi riviksi, jolla ilmoitetaan äänestyslippujen määrä. Anonyymeissä vaaleissa vienti ei sisällä äänestäjien henkilöllisyyksiä, äänestyslippujen tunnisteita, lähetysaikoja tai lähetysjärjestystä. Katso sivulta [Kyselyn tulosten tarkastaminen](/en/user_manual/polls/auditing_results#auditing-election-stv-polls), miten äänestäjäluettelo ja BLT-vienti yhdistetään tarkastuksessa.

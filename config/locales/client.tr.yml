@@ -2483,6 +2483,13 @@ tr:
     stance: Oy
     participation_records_restricted: Oy verme işlemi sona erdikten sonra kimlerin katıldığını görebilirsiniz
     vote_weight: Oy ağırlığı %{weight}
+    voters_summary_label: Seçmenler
+    vote_weight_summary_label: Oy ağırlığı
+    issued_cast_uncast: "%{issued} dağıtıldı · %{cast} kullanıldı · %{uncast} henüz oy vermedi"
+    none_of_the_above_weight: "(%{weight} yukarıdakilerin hiçbiri)"
+    added_after_open_count: Oylama açıldıktan sonra %{count} eklendi
+    added_after_open: Açıldıktan sonra eklendi
+    how_to_audit_results: Sonuçları denetleme
   poll_common_set_outcome_panel:
     enter_outcome: Kararı girin
     poll_type: Bu %{poll_type} kapandı. Sonuçları düşünmeye zaman ayırın ve ardından sonucu paylaşın, böylece insanlar bundan sonra ne olacağını bilsin.
@@ -2621,6 +2628,7 @@ tr:
     pct_of_assigned_vote_weight_must_participate: Atanan toplam oy ağırlığının %{pct}%'i katılmalı
     more_than_pct_of_eligible_vote_weight_must_participate: Uygun oy ağırlığının %{pct}%'inden fazlası katılmalıdır
     more_than_pct_of_eligible_voters_must_participate: Uygun seçmenlerin %{pct}%'sinden fazlası katılmalıdır
+    pct_vote_weight_participation_totals: "%{num} / %{total} oy kullanıldı · %{weight_cast} / %{weight_eligible} oy ağırlığı (%{pct}%)"
   poll_meeting_chart_panel:
     total: Toplam
   poll_remove_vote:
@@ -3193,6 +3201,9 @@ tr:
     add_voters_before_opening: Oylamayı açmadan önce en az bir seçmen ekleyin
     voting_opened: Oylama açıldı
     voting_scheduled: Oylama planlandı
+    total_issued_vote_weight: 'Toplam oy ağırlığı: %{weight}'
+    export_voters_xlsx: Seçmen listesini dışa aktar (XLSX)
+    export_voters_csv: Seçmen listesini dışa aktar (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Bu, kimlerin oy kullanma hakkına sahip olduğunu gösterir. Her kişinin oy kullanıp kullanmadığı yalnızca en az %{count} kişi oy verdiğinde gösterilir.
     see_votes_if_quorum_reached: Oylama sona ermiş ve yeter sayı sağlanmışsa, kimin oy kullandığını göreceksiniz.
@@ -3207,6 +3218,7 @@ tr:
     voted: Oy kullandı
     not_voted: Oy kullanmadı
     email_addresses_only_for_group_admins: E-posta adresleri yalnızca grup yöneticilerine gösterilir.
+    participation_status_and_weights_require_min_votes: Bu, kimlerin oy kullanabileceğini gösterir. Kişilerin oy verip vermediği ve bireysel oy ağırlıkları yalnızca en az %{count} kişi oy verdiğinde gösterilir.
   comment_reply_form:
     aria_label: Bir cevap ekle
   discussion_template:

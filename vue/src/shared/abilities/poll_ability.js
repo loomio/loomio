@@ -42,6 +42,11 @@ export default {
     return !poll.discardedAt && poll.resultsAvailable();
   },
 
+  canExportVoters(poll) {
+    const user = Session.user();
+    return Boolean(user?.id) && !poll.discardedAt && !poll.closedAt && poll.adminsInclude(user);
+  },
+
   // Starting a new poll in the topic.
   canCreate(topic) {
     if (topic.topicableType === 'Poll' || topic.lockedAt) { return false; }

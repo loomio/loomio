@@ -2483,6 +2483,13 @@ sl:
     stance: Glasujte
     participation_records_restricted: Po koncu glasovanja si lahko ogledate, kdo je sodeloval
     vote_weight: Teža glasov %{weight}
+    voters_summary_label: Volivci
+    vote_weight_summary_label: Teža glasu
+    issued_cast_uncast: "%{issued} izdanih · %{cast} oddanih · %{uncast} še niso glasovali"
+    none_of_the_above_weight: "(%{weight} nič od naštetega)"
+    added_after_open_count: "%{count} dodanih po začetku glasovanja"
+    added_after_open: Dodano po začetku
+    how_to_audit_results: Preverjanje rezultatov
   poll_common_set_outcome_panel:
     enter_outcome: Vnesite rezultat
     poll_type: Ta %{poll_type} je zaključena. Vzemite si čas za premislek o rezultatih in nato delite sklep, da bodo ljudje vedeli, kaj sledi.
@@ -2621,6 +2628,7 @@ sl:
     pct_of_assigned_vote_weight_must_participate: Oddanih mora biti %{pct}% skupne dodeljene teže glasov
     more_than_pct_of_eligible_vote_weight_must_participate: Oddanih mora biti več kot %{pct}% teže upravičenih glasov
     more_than_pct_of_eligible_voters_must_participate: Več kot %{pct}% upravičenih volivcev mora sodelovati
+    pct_vote_weight_participation_totals: Oddanih %{num} od %{total} glasov · %{weight_cast} od %{weight_eligible} teže glasov (%{pct}%)
   poll_meeting_chart_panel:
     total: Skupaj
   poll_remove_vote:
@@ -3196,6 +3204,9 @@ sl:
     add_voters_before_opening: Pred odprtjem glasovanja dodajte vsaj enega volivca
     voting_opened: Glasovanje je odprto
     voting_scheduled: Glasovanje je načrtovano
+    total_issued_vote_weight: 'Skupna teža glasov: %{weight}'
+    export_voters_xlsx: Izvozite seznam volivcev (XLSX)
+    export_voters_csv: Izvozite seznam volivcev (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: To prikazuje, kdo je bil upravičen do glasovanja. Ali je posamezna oseba glasovala, se prikaže šele, ko glasujejo vsaj %{count} osebe.
     see_votes_if_quorum_reached: Če je glasovanje končano in je dosežen kvorum, boste videli, kdo je glasoval.
@@ -3210,6 +3221,7 @@ sl:
     voted: Glasoval/a
     not_voted: Ni glasoval/a
     email_addresses_only_for_group_admins: E-poštni naslovi so prikazani samo skrbnikom skupine
+    participation_status_and_weights_require_min_votes: Tu je prikazano, kdo je bil upravičen do glasovanja. Ali je posameznik glasoval in posamezne teže glasov se prikažejo šele, ko glasuje vsaj %{count} oseb.
   comment_reply_form:
     aria_label: Dodaj odgovor
   discussion_template:

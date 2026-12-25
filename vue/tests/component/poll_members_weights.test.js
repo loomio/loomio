@@ -21,6 +21,9 @@ vi.mock('@/shared/services/records', () => ({
 vi.mock('@/shared/services/flash', () => ({default: {success: mocks.success, fromServer: mocks.fromServer}}));
 vi.mock('@/shared/services/session', () => ({default: {user: () => ({id: 1})}}));
 vi.mock('@/shared/services/stance_service', () => ({default: {}}));
+vi.mock('@/shared/services/lmo_url_service', () => ({default: {
+  poll: (_poll, _params, opts) => `/p/abc/export_voters.${opts.ext}`
+}}));
 vi.mock('@/components/common/recipients_autocomplete', () => ({default: {template: '<div />'}}));
 vi.mock('vue-i18n', async importOriginal => ({
   ...await importOriginal(),
@@ -152,5 +155,13 @@ describe('poll voter weights', () => {
     expect(mocks.patch).toHaveBeenCalledWith('polls/42/set_voter_weight', {voter_id: 7, weight: '3.25'});
     expect(state.weightsByUserId[7]).toBe('3.25');
     expect(state.weightDialog).toBe(false);
+  });
+
+  it('shows total issued weight and pre-close voter roll export links for poll admins', async () => {
+    const wrapper = await mountMembers(buildPoll({anonymous: true, openedAt: null, voteWeightEligible: 12.5}));
+
+    expect(wrapper.find('.poll-members-form__total-weight').exists()).toBe(true);
+    expect(wrapper.find('.poll-members-form__export-voters-xlsx').attributes('href')).toBe('/p/abc/export_voters.xlsx');
+    expect(wrapper.find('.poll-members-form__export-voters-csv').attributes('href')).toBe('/p/abc/export_voters.csv');
   });
 });

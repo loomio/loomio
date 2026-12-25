@@ -121,4 +121,52 @@ class PollsControllerTest < ActionController::TestCase
     get :export, params: { key: @poll.key }
     assert_response 302
   end
+
+  test "export_voters allows only poll admins on unclosed polls and never leaks participation status" do
+    @group.add_admin!(@user)
+    member = User.create!(name: "member#{SecureRandom.hex(4)}", email: "member#{SecureRandom.hex(4)}@example.com", username: "member#{SecureRandom.hex(4)}", email_verified: true)
+    @group.add_member!(member)
+    @group.membership_for(@user).update!(weight: BigDecimal("3"))
+    @group.membership_for(member).update!(weight: BigDecimal("2"))
+
+    poll = PollService.create(params: {
+      title: "Weighted Draft",
+      poll_type: "proposal",
+      topic_id: @discussion.topic.id,
+      anonymous: true,
+      weighted_voting: true,
+      closing_at: 3.days.from_now,
+      poll_option_names: %w[agree disagree]
+    }, actor: @user)
+
+    sign_in @user
+    get :export_voters, params: { key: poll.key }, format: :csv
+    assert_response :success
+    assert_includes response.body, "vote_weight_eligible"
+    assert_not_includes response.body, "vote_cast"
+
+    get :export_voters, params: { key: poll.key }, format: :xlsx
+    assert_response :success
+    assert_equal XlsxExport::MIME_TYPE, response.media_type
+
+    sign_in member
+    get :export_voters, params: { key: poll.key }, format: :csv
+    assert_response :redirect
+  end
+
+  test "export_voters denies signed-out visitors on public polls" do
+    @group.add_admin!(@user)
+    poll = PollService.create(params: {
+      title: "Public Weighted Draft",
+      poll_type: "proposal",
+      topic_id: @discussion.topic.id,
+      anonymous: true,
+      weighted_voting: true,
+      closing_at: 3.days.from_now,
+      poll_option_names: %w[agree disagree]
+    }, actor: @user)
+
+    get :export_voters, params: { key: poll.key }, format: :csv
+    assert_response :redirect
+  end
 end

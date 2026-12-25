@@ -1,18 +1,18 @@
 ---
 title: 匿名投票
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
+  'on': '2026-12-26'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 7cb4073c2a819582
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -29,8 +29,8 @@ generated:
   while-voting-is-open: a79819a39fe60d70
   votes-cannot-be-changed: 231a780179405c4d
   why-anonymous-votes-do-not-have-reasons: d624c1128f7b83f9
-  results-and-exports: f5c11f4543401237
-  participation-verification: ef23ff6943b48921
+  results-and-exports: c94148608806f847
+  participation-verification: '0851e5ce9cfe6873'
   reminders: ea39ed16fd1324d2
   what-coordinators-and-administrators-can-see: 9d0279678c8ac9de
   limits-of-anonymous-voting: 6f0e8efd18369c72
@@ -114,7 +114,7 @@ title_generated: 55edffe99178b192
 
 アンケートが締め切られると、Loomioは参加記録から分離された投票を基に結果を計算し、そのアンケートの種類に応じた集計結果を表示します。
 
-Loomioは、投票のID、送信順序、送信時刻を公開しません。アンケートのエクスポートには、投票ごとの行ではなく、集計結果のみが含まれます。唯一の例外は、締め切り済みのSTV選挙で、再集計のためにBLT形式でエクスポートできます。BLT形式のエクスポートには候補者の順位が記載され、同じ順位の票が複数ある場合はまとめられます。投票者の識別情報や票のメタデータは含まれません。
+Loomioは、投票のID、送信順序、送信時刻を公開しません。アンケートのCSVおよびXLSXエクスポートには、投票ごとの行ではなく、集計結果と投票資格がある人の参加一覧が含まれます。唯一の例外は、締め切り済みのSTV選挙で、再集計のためにBLT形式でエクスポートできます。BLT形式のエクスポートには候補者の順位が記載され、同じ順位の票が複数ある場合はまとめられます。投票者の識別情報や票のメタデータは含まれません。段階的な検証手順については、[アンケート結果の監査](/en/user_manual/polls/auditing_results)を参照してください。
 
 匿名アンケートで[加重投票](/en/user_manual/polls/weighted_voting)も有効になっている場合、投票開始前であれば**有権者の管理**で個別の重みの調整や投票者の削除ができます。投票が始まると票の重みは恒久的に固定され、各投票の送信内容は個別の票として保存されるのではなく、各選択肢の加重合計に直接加算されます。投票受付中に追加された投票者には、その時点のグループでの票の重み（グループメンバーでない場合は`1`）が割り当てられます。アンケートが締め切られると、選択肢ごとの投票者数は表示されず、結果には加重合計のみが表示されます。
 
@@ -130,7 +130,7 @@ Loomioは、投票のID、送信順序、送信時刻を公開しません。ア
 
 ![締め切り済みの匿名アンケートで、選択内容を明かさずに投票資格がある人を表示する「投票を見る」の参加一覧](anonymous_view_votes.png)
 
-グループのメンバーとアンケートの投票者は、各人がグループに参加した時期と、誰が招待したかも確認できます。グループ管理者は、同姓同名の人を区別できるように、メールアドレスも確認できます。重み付き匿名アンケートでは、管理者はすべての投票者の重みを確認でき、各投票者は自分の重みを確認できます。
+グループのメンバーとアンケートの投票者は、各人がグループに参加した時期と、誰が招待したかも確認できます。グループ管理者は、同姓同名の人を区別できるように、メールアドレスも確認できます。締め切り済みの加重匿名アンケートでは、参加数の基準を満たすと、グループ内の誰でも加重合計を検証できるよう、グループのメンバー、アンケートの投票者、アンケートの管理者の全員がすべての投票者の固定された票の重みを確認できます。その基準に満たない場合は、各投票者には自分の票の重みのみが表示されます。
 
 結果を閲覧できる人は誰でも、誰が投票したかを確認できるため、結果が一方に偏っていると、各人の投票内容が分かる場合があります。たとえば、すべての票が「賛成」であれば、投票した全員が賛成したことになります。
 

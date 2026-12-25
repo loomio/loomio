@@ -2502,6 +2502,13 @@ he:
     stance: הַצבָּעָה
     participation_records_restricted: ניתן לראות מי השתתף לאחר סגירת ההצבעה
     vote_weight: משקל הצבעה %{weight}
+    voters_summary_label: מצביעים
+    vote_weight_summary_label: משקל הצבעה
+    issued_cast_uncast: "%{issued} הונפקו · %{cast} הוגשו · %{uncast} טרם הצביעו"
+    none_of_the_above_weight: (%{weight} אף אחד מהנ"ל)
+    added_after_open_count: "%{count} נוספו לאחר פתיחת ההצבעה"
+    added_after_open: נוסף לאחר הפתיחה
+    how_to_audit_results: ביקורת תוצאות
   poll_common_set_outcome_panel:
     enter_outcome: הזן מסקנה
     poll_type: "%{poll_type} זה נסגר. כדאי לשקול את התוצאות ואז לשתף מסקנה כדי שאנשים ידעו מה יקרה אחר כך."
@@ -2640,6 +2647,7 @@ he:
     pct_of_assigned_vote_weight_must_participate: נדרשת השתתפות של %{pct}% מסך משקל ההצבעה שהוקצה
     more_than_pct_of_eligible_vote_weight_must_participate: נדרשת השתתפות של יותר מ-%{pct}% ממשקל ההצבעה של בעלי זכות ההצבעה
     more_than_pct_of_eligible_voters_must_participate: יותר מ-%{pct}% מהמצביעים בעלי זכות ההצבעה חייבים להשתתף
+    pct_vote_weight_participation_totals: "%{num} מתוך %{total} קולות הוגשו · %{weight_cast} מתוך %{weight_eligible} משקל הצבעה (%{pct}%)"
   poll_meeting_chart_panel:
     total: סך הכל
   poll_remove_vote:
@@ -3215,6 +3223,9 @@ he:
     add_voters_before_opening: יש להוסיף לפחות מצביע אחד לפני פתיחת ההצבעה
     voting_opened: ההצבעה נפתחה
     voting_scheduled: ההצבעה תוזמנה
+    total_issued_vote_weight: 'סה"כ משקל הצבעה: %{weight}'
+    export_voters_xlsx: ייצוא רשימת מצביעים (XLSX)
+    export_voters_csv: ייצוא רשימת מצביעים (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: זה מראה מי היה זכאי להצביע. האם כל אדם הצביע מוצג רק לאחר שלפחות %{count} אנשים הצביעו.
     see_votes_if_quorum_reached: אם ההצבעה נסגרה והושג המניין החוקי, תראו מי הצביע.
@@ -3229,6 +3240,7 @@ he:
     voted: הצביעו
     not_voted: לא הצביעו
     email_addresses_only_for_group_admins: כתובות דוא"ל מוצגות רק למנהלי הקבוצה
+    participation_status_and_weights_require_min_votes: כאן מוצגים בעלי זכות ההצבעה. האם כל אדם הצביע ומשקלי ההצבעה האישיים מוצגים רק לאחר שלפחות %{count} אנשים הצביעו.
   comment_reply_form:
     aria_label: הוסף תגובה
   discussion_template:

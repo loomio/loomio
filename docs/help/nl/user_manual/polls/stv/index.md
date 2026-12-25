@@ -1,10 +1,10 @@
 ---
 title: Verkiezing
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-26'
 sections:
   introduction: 85c5630174750c70
   when-to-use-stv: afa3242074d43135
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: 582555dd13633bf0
+  exporting-ballots: e8609ddd8913e9c6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: bc1ec6cc7462dae3
@@ -33,7 +33,7 @@ generated:
   method-and-quota: ed493e2b8b34dea7
   elected-candidates: '096ecc43996eb93b'
   round-by-round-details: eb49005d33dd2438
-  exporting-ballots: 110c9ead88cd2893
+  exporting-ballots: 6e86f5e17dbd815c
   share-an-outcome: 0cb524069a622281
 title_source: 4e5c805d417e4c1e
 title_generated: 8cc7131f72dae7a6
@@ -196,4 +196,4 @@ Deel een conclusie wanneer de verkiezing sluit. Noem de gekozen personen en geef
 
 ## Stembiljetten exporteren
 
-Nadat de verkiezing is gesloten, kunnen mensen die het resultaat kunnen bekijken de stembiljetten in BLT-formaat exporteren voor een onafhankelijke hertelling of controle. De export bevat de voorkeursvolgorde van kandidaten en voegt identieke voorkeursvolgordes samen tot één rij met het aantal stembiljetten. Bij anonieme verkiezingen bevat de export geen identiteiten van kiezers, identificatiecodes van stembiljetten, tijdstippen van indienen of volgorde van indienen.
+Nadat de verkiezing is gesloten, kunnen mensen die het resultaat kunnen bekijken de stembiljetten in BLT-formaat exporteren voor een onafhankelijke hertelling of controle. De export bevat de voorkeursvolgorde van kandidaten en voegt identieke voorkeursvolgordes samen tot één rij met het aantal stembiljetten. Bij anonieme verkiezingen bevat de export geen identiteiten van kiezers, identificatiecodes van stembiljetten, tijdstippen van indienen of volgorde van indienen. Zie [Resultaat van een peiling controleren](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) om te zien hoe je de kiezerslijst en de BLT-export combineert bij een controle.

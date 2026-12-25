@@ -97,11 +97,12 @@ class PollService
       end
 
       if poll.anonymous?
+        initial_invited_at = poll.opened_at || Time.current
         if poll.specified_voters_only?
-          create_anonymous_poll_voters(poll: poll, actor: actor, params: params, from_params: true)
+          create_anonymous_poll_voters(poll: poll, actor: actor, params: params, from_params: true, invited_at: initial_invited_at)
         else
-          create_anonymous_poll_voters(poll: poll, actor: actor, params: {}, from_params: false)
-          create_anonymous_poll_voters(poll: poll, actor: actor, params: params, from_params: true) if has_explicit_recipients
+          create_anonymous_poll_voters(poll: poll, actor: actor, params: {}, from_params: false, invited_at: initial_invited_at)
+          create_anonymous_poll_voters(poll: poll, actor: actor, params: params, from_params: true, invited_at: initial_invited_at) if has_explicit_recipients
         end
       else
         create_anyone_can_vote_stances(poll) unless poll.specified_voters_only
@@ -324,7 +325,7 @@ class PollService
   end
   private_class_method :audience_includes_poll_home?
 
-  def self.create_anonymous_poll_voters(poll:, actor:, params:, from_params: nil)
+  def self.create_anonymous_poll_voters(poll:, actor:, params:, from_params: nil, invited_at: Time.current)
     use_params = from_params.nil? ? poll.specified_voters_only? : from_params
     explicit_individual_invite = use_params && params.values_at(:recipient_user_ids, :recipient_emails).any?(&:present?)
     users = if use_params
@@ -358,10 +359,10 @@ class PollService
       []
     end
 
-    insert_anonymous_poll_voters(poll: poll, users: users, actor: actor, reinvite_user_ids: reinvite_ids)
+    insert_anonymous_poll_voters(poll: poll, users: users, actor: actor, reinvite_user_ids: reinvite_ids, invited_at: invited_at)
   end
 
-  def self.insert_anonymous_poll_voters(poll:, users:, actor:, reinvite_user_ids: [])
+  def self.insert_anonymous_poll_voters(poll:, users:, actor:, reinvite_user_ids: [], invited_at: Time.current)
     target_ids = users.pluck(:id)
     return poll.anonymous_poll_voters.none if target_ids.empty?
 
@@ -370,7 +371,6 @@ class PollService
       revoked_rows = poll.anonymous_poll_voters.revoked.where(voter_id: reinvite_user_ids & target_ids).to_a
       if revoked_rows.any?
         weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(revoked_rows.map(&:voter_id)) : {}
-        invited_at = Time.current
         revoked_rows.each do |voter|
           voter.update!(
             revoked_at: nil,
@@ -389,7 +389,6 @@ class PollService
     if new_users.any?
       group_member_ids = poll.group_id ? poll.group.members.where(id: new_users.map(&:id)).pluck(:id).to_set : Set.new
       weights_by_user_id = poll.weighted_voting? ? poll.member_vote_weights_by_user_id(new_users.map(&:id)) : {}
-      invited_at = Time.current
       rows = new_users.map do |user|
         {
           poll_id: poll.id,

@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
-  results: dedcfb0984f2df8e
+  use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
+  results: f42cf4ba1a8fe022
 generated:
   introduction: 05c6976a2059a073
   set-members-vote-weights: 9b5065b02a503136
-  use-weighted-voting-in-a-poll: bbc01a287ae9f308
-  results: b53e41cb58b98630
+  use-weighted-voting-in-a-poll: e4bcc01fa7b34a52
+  results: 33d0794ecc0dc190
 title: Vote pondéré
 title_source: 0b971991dfcacbab
 title_generated: 2f371212e65b0c61
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
+  'on': '2026-12-26'
 ---
 
 <!-- translation-section: introduction -->
@@ -56,7 +56,7 @@ Vous pouvez combiner le vote pondéré avec le [vote anonyme](/en/user_manual/po
 1. À l’étape 1 (**Détails**), activez à la fois **Les votes sont anonymes** et **Utiliser le vote pondéré**.
 2. À l’étape 2 (**Électeurs**), choisissez qui votera.
 3. À l’étape 3 (**Ouverture et clôture**), sélectionnez **Enregistrer comme brouillon (ouvrir plus tard)** si vous devez ajuster les poids des votes individuels au-delà des valeurs par défaut de votre groupe.
-4. Ouvrez **Gérer les électeurs** sur le brouillon du sondage pour ajuster les poids individuels ou retirer des électeurs, puis sélectionnez **Ouvrir le vote**.
+4. Ouvrez **Gérer les électeurs** sur le brouillon du sondage pour ajuster les poids individuels, retirer des électeurs ou exporter la liste électorale pour vérification avant le début du vote, puis sélectionnez **Ouvrir le vote**.
 
 Une fois le vote ouvert, les poids des votes sont verrouillés définitivement et chaque vote est ajouté directement aux totaux pondérés au lieu d’être enregistré comme un bulletin individuel. Les résultats affichent uniquement les totaux pondérés, sans le nombre d’électeurs par option.
 
@@ -77,7 +77,7 @@ Pour les sondages nominatifs, les résultats affichent côte à côte les totaux
 
 Pour les sondages pondérés anonymes, les résultats affichent uniquement les totaux pondérés et les pourcentages, afin que le nombre d’électeurs par option ne puisse pas être combiné avec les totaux pondérés pour identifier des électeurs individuels. Les sondages Vote à points et Classement par préférence omettent également les moyennes par option ; les sondages d’évaluation conservent les moyennes pondérées.
 
-Le graphique affiche le résultat pondéré. Sélectionnez l’en-tête d’une colonne pour afficher les données de cette colonne dans le graphique. Pour les sondages nominatifs, toute personne qui peut voir les votes peut voir le poids du vote de chaque électeur. Pour les sondages anonymes, les administrateurs peuvent voir le poids du vote de chaque électeur et chaque électeur peut voir son propre poids du vote.
+Le graphique affiche le résultat pondéré. Sélectionnez l’en-tête d’une colonne pour afficher les données de cette colonne dans le graphique. Pour les sondages nominatifs, toute personne qui peut voir les votes peut voir le poids du vote de chaque électeur. Pour les sondages pondérés anonymes clôturés, une fois qu’un nombre suffisant d’électeurs distincts ont participé, chaque membre du groupe, électeur du sondage et administrateur du sondage voit le poids du vote verrouillé de chaque électeur afin que chacun puisse vérifier les totaux ; en dessous de ce seuil, chaque électeur ne voit que son propre poids du vote. Consultez [Vérifier les résultats d’un sondage](/en/user_manual/polls/auditing_results) pour savoir comment vérifier les poids des votes attribués, exprimés et non exprimés.
 
 Pour les sondages Proposition et Choix multiple, la ligne **N’a pas voté** affiche le nombre d’électeurs qui n’ont pas encore voté dans la colonne **Votes** et le poids total de leurs votes dans la colonne **Votes pondérés**. Ces colonnes et **% du poids des votes éligibles** incluent les personnes qui n’ont pas voté dans le graphique. **% du poids des votes exprimés** laisse la ligne **N’a pas voté** vide et l’exclut du graphique.
 

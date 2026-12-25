@@ -13,7 +13,7 @@ sections:
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
   share-an-outcome: fb4f8a3fd4f4322a
-  exporting-ballots: 582555dd13633bf0
+  exporting-ballots: e8609ddd8913e9c6
 generated:
   introduction: 5e4933b1b6b83fc9
   when-to-use-stv: 70287599ca00d1f1
@@ -28,14 +28,14 @@ generated:
   elected-candidates: 03d78b9a7a0850e5
   round-by-round-details: 2258a1f7d14ee513
   share-an-outcome: 632b7a2a33ce3fac
-  exporting-ballots: d6026ed8fe250fcf
+  exporting-ballots: eefc500d84a537d5
 title: Valimised
 title_source: 4e5c805d417e4c1e
 title_generated: 643a58b6793045cc
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -194,4 +194,4 @@ Kui valimised sulguvad, jaga järeldust. Nimeta valitud inimesed ja ütle, milla
 
 ## Hääletussedelite eksportimine
 
-Pärast valimiste sulgemist saavad inimesed, kellel on õigus tulemusi vaadata, eksportida hääletussedelid BLT-vormingus sõltumatuks ülelugemiseks või auditiks. Eksport sisaldab kandidaatide paremusjärjestusi ning koondab identsed paremusjärjestused ühele reale koos hääletussedelite arvuga. Anonüümsete valimiste puhul ei sisalda see hääletajate isikuandmeid, hääletussedelite identifikaatoreid, esitamisaegu ega esitamisjärjekorda.
+Pärast valimiste sulgemist saavad inimesed, kellel on õigus tulemusi vaadata, eksportida hääletussedelid BLT-vormingus sõltumatuks ülelugemiseks või auditiks. Eksport sisaldab kandidaatide paremusjärjestusi ning koondab identsed paremusjärjestused ühele reale koos hääletussedelite arvuga. Anonüümsete valimiste puhul ei sisalda see hääletajate isikuandmeid, hääletussedelite identifikaatoreid, esitamisaegu ega esitamisjärjekorda. Vaata juhendist [Hääletuse tulemuste auditeerimine](/en/user_manual/polls/auditing_results#auditing-election-stv-polls), kuidas hääletajate nimekirja ja BLT-eksporti auditis kombineerida.

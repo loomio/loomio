@@ -2459,6 +2459,7 @@ nb:
     member_since: Medlem siden
     invited_by: Invitert av
     invited_on: Invitert den
+    participation_status_and_weights_require_min_votes: Dette viser hvem som hadde stemmerett. Om hver person stemte og individuell stemmevekt vises først når minst %{count} personer har stemt.
   decision_tools_card:
     choose_type: Velg avstemningstype
     title: Tilrettelegg
@@ -2923,6 +2924,13 @@ nb:
     change_results_order: Endre rekkefølgen på resultatene
     name_or_username: Navn eller brukernavn
     vote_weight: Stemmevekt %{weight}
+    voters_summary_label: Velgere
+    vote_weight_summary_label: Stemmevekt
+    issued_cast_uncast: "%{issued} tildelt · %{cast} avgitt · %{uncast} ikke stemt"
+    none_of_the_above_weight: "(%{weight} ingen av alternativene)"
+    added_after_open_count: "%{count} lagt til etter at stemmegivningen åpnet"
+    added_after_open: Lagt til etter åpning
+    how_to_audit_results: Kontrollere resultatet
   poll_common_details_meta:
     opened: Åpnet
     opens: Åpner
@@ -3140,6 +3148,9 @@ nb:
     add_voters_before_opening: Legg til minst én velger før du åpner avstemningen
     voting_opened: Avstemningen åpnet
     voting_scheduled: Avstemningen planlagt
+    total_issued_vote_weight: 'Total stemmevekt: %{weight}'
+    export_voters_xlsx: Eksporter manntall (XLSX)
+    export_voters_csv: Eksporter manntall (CSV)
   poll_proposal_form:
     start_header: Start forslag
     edit_header: Rediger forslag
@@ -3250,6 +3261,7 @@ nb:
     quorum_reached: Kvorum på %{pct}% er nådd
     more_than_pct_of_eligible_vote_weight_must_participate: Mer enn %{pct}% av stemmeberettiget stemmevekt må delta
     more_than_pct_of_eligible_voters_must_participate: Mer enn %{pct}% av stemmeberettigede velgere må delta
+    pct_vote_weight_participation_totals: "%{num} av %{total} stemmer avgitt · %{weight_cast} av %{weight_eligible} stemmevekt (%{pct}%)"
   poll_meeting_chart_panel:
     total: Totalt
   poll_remove_vote:

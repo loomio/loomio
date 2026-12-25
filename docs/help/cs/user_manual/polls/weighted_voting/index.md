@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: 4d6a62abe20bea27
-  results: dedcfb0984f2df8e
+  use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
+  results: f42cf4ba1a8fe022
 generated:
   introduction: 7e901ae76d30ea6d
   set-members-vote-weights: 34b49428058d247b
-  use-weighted-voting-in-a-poll: 433313332aeb0599
-  results: 58dd5dd69cec3ab4
+  use-weighted-voting-in-a-poll: 2590366ded492693
+  results: ebbb6dda72918368
 title: Vážené hlasování
 title_source: 0b971991dfcacbab
 title_generated: e3c8d29b358800f5
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
+  'on': '2026-12-26'
 ---
 
 <!-- translation-section: introduction -->
@@ -56,7 +56,7 @@ Vážené hlasování můžeš u těchto stejných typů anket zkombinovat s [an
 1. V kroku 1 (**Podrobnosti**) zapni **Hlasy jsou anonymní** i **Použít vážené hlasování**.
 2. V kroku 2 (**Hlasující**) vyber, kdo bude hlasovat.
 3. V kroku 3 (**Otevření a uzavření**) vyber **Uložit jako koncept (otevřít později)**, pokud potřebuješ upravit jednotlivé váhy hlasů nad rámec výchozího nastavení skupiny.
-4. U konceptu ankety otevři **Spravovat hlasující**, uprav jednotlivé váhy nebo odeber hlasující a pak vyber **Otevřít hlasování**.
+4. U konceptu ankety otevři **Spravovat hlasující**, uprav jednotlivé váhy, odeber hlasující nebo exportuj seznam hlasujících ke kontrole před zahájením hlasování a pak vyber **Otevřít hlasování**.
 
 Po zahájení hlasování se váhy hlasů trvale uzamknou a každý hlas se přičte přímo k váženým součtům, místo aby se uložil jako jednotlivý hlas. Výsledky zobrazují pouze vážené součty, bez počtu hlasujících u jednotlivých možností.
 
@@ -77,7 +77,7 @@ U jmenných anket zobrazují výsledky vedle sebe běžné a vážené součty:
 
 U anonymních vážených anket zobrazují výsledky pouze vážené součty a procenta, aby nebylo možné kombinovat počty hlasujících u jednotlivých možností s váženými součty a identifikovat tak jednotlivé hlasující. Ankety typu Rozdělení bodů a Seřazení možností také vynechávají průměry u jednotlivých možností; Hodnotící ankety si ponechávají vážené průměry.
 
-Graf zobrazuje vážený výsledek. Pokud chceš v grafu zobrazit jiný sloupec, vyber jeho záhlaví. U jmenných anket vidí váhu hlasu každého hlasujícího každý, kdo vidí hlasy. U anonymních anket vidí váhu hlasu každého hlasujícího správci a každý hlasující vidí svou vlastní váhu.
+Graf zobrazuje vážený výsledek. Pokud chceš v grafu zobrazit jiný sloupec, vyber jeho záhlaví. U jmenných anket vidí váhu hlasu každého hlasujícího každý, kdo vidí hlasy. U uzavřených anonymních vážených anket, jakmile se zúčastní dostatek různých hlasujících, vidí každý člen skupiny, hlasující v anketě i správce ankety uzamčenou váhu hlasu každého hlasujícího, takže si kdokoli může zkontrolovat součty; pod touto hranicí vidí každý hlasující pouze svou vlastní váhu. Jak ověřit přidělené, odevzdané a neodevzdané váhy hlasů najdeš v části [Audit výsledků ankety](/en/user_manual/polls/auditing_results).
 
 U anket typu Návrh a Výběr z možností zobrazuje řádek **Nehlasovali** ve sloupci **Hlasy** počet zbývajících hlasujících a ve sloupci **Vážené hlasy** zbývající váhu hlasů. Tyto sloupce a sloupec **% váhy oprávněných hlasů** zahrnují do grafu i lidi, kteří ještě nehlasovali. Sloupec **% váhy odevzdaných hlasů** ponechává řádek **Nehlasovali** prázdný a do grafu ho nezahrnuje.
 

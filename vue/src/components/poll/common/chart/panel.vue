@@ -36,6 +36,22 @@ export default {
       if (!this.poll.weightedVoting || this.participationWeighted) return this.poll.participationPct;
       return this.poll.voteCountEligible > 0 ? Math.floor(this.poll.voteCountCast / this.poll.voteCountEligible * 100) : 0;
     },
+    participationKey() {
+      if (!this.participationWeighted) return 'poll_common_percent_voted.pct_participation';
+      if (this.poll.voteWeightCast != null && this.poll.voteWeightEligible != null) {
+        return 'poll_common_percent_voted.pct_vote_weight_participation_totals';
+      }
+      return 'poll_common_percent_voted.pct_vote_weight_participation';
+    },
+    participationArgs() {
+      return {
+        num: this.poll.voteCountCast,
+        total: this.poll.voteCountEligible,
+        pct: this.participationPct,
+        weight_cast: this.poll.voteWeightCast,
+        weight_eligible: this.poll.voteWeightEligible
+      };
+    },
     quorumRequirementKey() {
       const prefix = this.poll.quorumOperator === 'gt' ? 'more_than_pct' : 'pct';
       return this.poll.weightedVoting
@@ -113,5 +129,5 @@ export default {
       poll-common-chart-meeting(v-else :poll="poll")
 
   p.text-medium-emphasis.my-2(v-if="poll.closingAt && !['count', 'event'].includes(poll.pollType) && participationPct != null")
-    span {{ t(participationWeighted ? 'poll_common_percent_voted.pct_vote_weight_participation' : 'poll_common_percent_voted.pct_participation', {num: poll.voteCountCast, total: poll.voteCountEligible, pct: participationPct}) }}
+    span {{ t(participationKey, participationArgs) }}
 </template>

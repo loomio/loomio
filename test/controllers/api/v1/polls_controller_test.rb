@@ -1037,45 +1037,136 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
 
     PollService.close(poll: poll, actor: @admin)
 
-    # Admin sees every active voter's weight; revoked voter is omitted.
+    # Below participation threshold, admins and members follow the same rule:
+    # neither sees other voters' weights, revoked voters are omitted, and only
+    # each viewer's own weight is returned.
     get :votes, params: { id: poll.key }
     assert_response :success
-    voters = JSON.parse(response.body).fetch("voters")
+    admin_json = JSON.parse(response.body)
+    assert_equal false, admin_json.fetch("meta").fetch("participation_status_visible")
+    assert_equal false, admin_json.fetch("meta").fetch("show_voter_weights")
+    voters = admin_json.fetch("voters")
     by_id = voters.index_by { |row| row.fetch("voter_id") }
     assert_equal "3.5", by_id.fetch(@admin.id).fetch("weight")
-    assert_equal "1.25", by_id.fetch(@user.id).fetch("weight")
+    assert_not by_id.fetch(@user.id).key?("weight")
     assert_not by_id.key?(revoked_member.id)
     assert voters.none? { |row| row.key?("option_scores") }
 
-    # Ordinary member sees only their own weight, not other voters' weights.
+    # Ordinary member below participation threshold sees only their own weight,
+    # and stance_filter=cast is ignored so participation status cannot be probed.
     sign_in @user
-    get :votes, params: { id: poll.key }
+    get :votes, params: { id: poll.key, stance_filter: "cast" }
     assert_response :success
-    member_by_id = JSON.parse(response.body).fetch("voters").index_by { |row| row.fetch("voter_id") }
+    member_json = JSON.parse(response.body)
+    assert_equal false, member_json.fetch("meta").fetch("participation_status_visible")
+    assert_equal false, member_json.fetch("meta").fetch("show_voter_weights")
+    assert_equal poll.vote_count_eligible, member_json.fetch("meta").fetch("total")
+    member_by_id = member_json.fetch("voters").index_by { |row| row.fetch("voter_id") }
     assert_equal "1.25", member_by_id.fetch(@user.id).fetch("weight")
     assert_not member_by_id.fetch(@admin.id).key?("weight")
     assert_not member_by_id.key?(revoked_member.id)
+  end
+
+  test "closed anonymous weighted poll lets members audit weights, totals, cast filter, and late additions once threshold is met" do
+    @group.update!(is_visible_to_public: true, discussion_privacy_options: 'public_or_private')
+    @group.membership_for(@admin).update!(weight: BigDecimal("3.5"))
+    @group.membership_for(@user).update!(weight: BigDecimal("1.25"))
+    @group.membership_for(@member).update!(weight: BigDecimal("2.25"))
+    late_voter = users(:member_loud)
+    @group.membership_for(late_voter).update!(weight: BigDecimal("4.0"))
+
+    poll = nil
+    travel_to Time.zone.parse("2026-12-20 10:00:00") do
+      poll = PollService.create(params: {
+        title: "Auditable weighted poll",
+        poll_type: "proposal",
+        anonymous: true,
+        weighted_voting: true,
+        specified_voters_only: true,
+        recipient_user_ids: [@admin.id, @user.id, @member.id],
+        group_id: @group.id,
+        private: false,
+        poll_option_names: %w[agree disagree],
+        opening_at: Time.current,
+        closing_at: 5.days.from_now
+      }, actor: @admin)
+    end
+
+    travel_to Time.zone.parse("2026-12-20 11:00:00") do
+      PollService.invite(poll: poll, actor: @admin, params: { recipient_user_ids: [late_voter.id] })
+      [@admin, @user, @member].each { |v| create_anonymous_ballot(poll: poll, voter: v) }
+      PollService.close(poll: poll, actor: @admin)
+    end
+
+    # Ordinary group member sees every voter's weight, reconciliation totals, late additions, and cast/uncast filter.
+    sign_in @user
+    get :votes, params: { id: poll.key }
+    assert_response :success
+    json = JSON.parse(response.body)
+    meta = json.fetch("meta")
+    assert_equal true, meta.fetch("participation_status_visible")
+    assert_equal true, meta.fetch("show_voter_weights")
+    assert_equal false, meta.fetch("show_voter_email")
+    assert_equal 4, meta.fetch("vote_count_eligible")
+    assert_equal 3, meta.fetch("vote_count_cast")
+    assert_equal 1, meta.fetch("vote_count_uncast")
+    assert_equal 11, meta.fetch("vote_weight_eligible")
+    assert_equal 7, meta.fetch("vote_weight_cast")
+    assert_equal 4, meta.fetch("vote_weight_uncast")
+    assert_equal 1, meta.fetch("late_voters_count")
+
+    by_id = json.fetch("voters").index_by { |row| row.fetch("voter_id") }
+    assert_equal "3.5", by_id.fetch(@admin.id).fetch("weight")
+    assert_equal "1.25", by_id.fetch(@user.id).fetch("weight")
+    assert_equal "2.25", by_id.fetch(@member.id).fetch("weight")
+    assert_equal "4", by_id.fetch(late_voter.id).fetch("weight")
+    assert_equal false, by_id.fetch(@admin.id).fetch("added_after_open")
+    assert_equal true, by_id.fetch(late_voter.id).fetch("added_after_open")
+    assert json.fetch("voters").none? { |row| row.key?("voter_email") }
+
+    get :votes, params: { id: poll.key, stance_filter: "uncast" }
+    assert_response :success
+    assert_equal [late_voter.id], JSON.parse(response.body).fetch("voters").pluck("voter_id")
+
+    get :votes, params: { id: poll.key, stance_filter: "cast" }
+    assert_response :success
+    assert_equal [@admin.id, @user.id, @member.id].sort, JSON.parse(response.body).fetch("voters").pluck("voter_id").sort
+
+    # Non-member signed-in visitor on a public poll never sees individual weights.
+    sign_in @alien
+    get :votes, params: { id: poll.key }
+    assert_response :success
+    alien_json = JSON.parse(response.body)
+    assert_equal false, alien_json.fetch("meta").fetch("show_voter_weights")
+    assert alien_json.fetch("voters").none? { |row| row.key?("weight") }
   end
 
   test "closed public anonymous weighted poll votes endpoint omits individual weights for signed-out visitors" do
     @group.update!(is_visible_to_public: true, discussion_privacy_options: 'public_or_private')
     @group.membership_for(@admin).update!(weight: BigDecimal("3.5"))
     @group.membership_for(@user).update!(weight: BigDecimal("1.25"))
+    @group.membership_for(@member).update!(weight: BigDecimal("2.25"))
     poll = PollService.create(params: {
       title: "Public weighted anonymous votes list",
       poll_type: "proposal",
       anonymous: true,
       weighted_voting: true,
+      specified_voters_only: true,
+      recipient_user_ids: [@admin.id, @user.id, @member.id],
       group_id: @group.id,
       private: false,
       poll_option_names: %w[agree disagree],
       opening_at: Time.current, closing_at: 5.days.from_now
     }, actor: @admin)
+    [@admin, @user, @member].each { |v| create_anonymous_ballot(poll: poll, voter: v) }
     PollService.close(poll: poll, actor: @admin)
+    assert poll.reload.participation_status_visible?
 
     get :votes, params: { id: poll.key }
     assert_response :success
-    public_voters = JSON.parse(response.body).fetch("voters")
+    json = JSON.parse(response.body)
+    assert_equal false, json.fetch("meta").fetch("show_voter_weights")
+    public_voters = json.fetch("voters")
     assert public_voters.any?
     assert public_voters.none? { |row| row.key?("weight") }
   end

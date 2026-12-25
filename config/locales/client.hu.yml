@@ -2494,6 +2494,13 @@ hu:
     stance: Szavazás
     participation_records_restricted: A szavazás lezárása után láthatja, kik vettek részt
     vote_weight: Szavazati súly %{weight}
+    voters_summary_label: Szavazók
+    vote_weight_summary_label: Szavazati súly
+    issued_cast_uncast: "%{issued} kiadva · %{cast} leadva · %{uncast} nem szavazott"
+    none_of_the_above_weight: "(%{weight} a fentiek egyike sem)"
+    added_after_open_count: "%{count} hozzáadva a szavazás megnyitása után"
+    added_after_open: Megnyitás után hozzáadva
+    how_to_audit_results: Eredmények ellenőrzése
   poll_common_set_outcome_panel:
     enter_outcome: Írd be a végeredményt
     poll_type: Ez a %{poll_type} bezárt. Szánjon időt az eredmények mérlegelésére, majd ossza meg az eredményt, hogy az emberek tudják, mi fog ezután történni.
@@ -2632,6 +2639,7 @@ hu:
     pct_of_assigned_vote_weight_must_participate: Az összes kiosztott szavazati súly %{pct}%-a szükséges a részvételhez
     more_than_pct_of_eligible_vote_weight_must_participate: A jogosult szavazati súly több mint %{pct}%-ának kell részt vennie
     more_than_pct_of_eligible_voters_must_participate: A jogosult szavazók több mint %{pct}%-ának kell részt vennie
+    pct_vote_weight_participation_totals: "%{num}/%{total} szavazat leadva · %{weight_cast}/%{weight_eligible} szavazati súly (%{pct}%)"
   poll_meeting_chart_panel:
     total: Összesen
   poll_remove_vote:
@@ -3207,6 +3215,9 @@ hu:
     add_voters_before_opening: Adj hozzá legalább egy szavazót a szavazás megnyitása előtt
     voting_opened: Szavazás megnyitva
     voting_scheduled: Szavazás ütemezve
+    total_issued_vote_weight: 'Összes szavazati súly: %{weight}'
+    export_voters_xlsx: Szavazói névsor exportálása (XLSX)
+    export_voters_csv: Szavazói névsor exportálása (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Ez megmutatja, hogy ki volt jogosult szavazni. Az, hogy egyes személyek szavaztak-e, csak akkor jelenik meg, ha legalább %{count} ember szavazott.
     see_votes_if_quorum_reached: Ha a szavazás lezárult és létrejött a határozatképző létszám, akkor láthatja, hogy kik szavaztak.
@@ -3221,6 +3232,7 @@ hu:
     voted: Szavazott
     not_voted: Nem szavazott
     email_addresses_only_for_group_admins: Az e-mail címek csak a csoport adminisztrátorai számára láthatók.
+    participation_status_and_weights_require_min_votes: Itt látható, ki volt jogosult. Az, hogy ki szavazott és mekkora az egyéni szavazati súlya, csak akkor látható, ha legalább %{count} ember szavazott.
   comment_reply_form:
     aria_label: Válasz hozzáadása
   discussion_template:
