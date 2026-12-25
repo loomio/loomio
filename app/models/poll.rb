@@ -155,7 +155,7 @@ class Poll < ApplicationRecord
 
   def poll_template
     return PollTemplate.find_by(id: poll_template_id) if poll_template_id
-    return PollTemplateService.default_templates.find {|pt| pt.key == poll_template_key } if poll_template_key
+    return PollTemplateService.built_in_templates.find {|pt| pt.key == poll_template_key } if poll_template_key
     return nil
   end
 
@@ -232,7 +232,7 @@ class Poll < ApplicationRecord
   scope :template, -> { kept.where('polls.template': true) }
   scope :closed, -> { kept.where("polls.closed_at IS NOT NULL") }
   scope :recent, -> { kept.where("polls.opened_at IS NOT NULL").where("polls.closed_at IS NULL or polls.closed_at > ?", 7.days.ago) }
-  scope :search_for, ->(fragment) { kept.where("polls.title ilike :fragment", fragment: "%#{fragment}%") }
+  scope :search_for, ->(fragment) { kept.where("polls.title ilike :fragment", fragment: "%#{sanitize_sql_like(fragment.to_s)}%") }
   scope :lapsed_but_not_closed, -> { kept.where(closed_at: nil).where("polls.opened_at IS NOT NULL OR polls.opening_at IS NOT NULL").where("polls.closing_at <= ?", Time.current) }
   scope :active_or_closed_after, ->(since) { kept.where("polls.closed_at IS NULL OR polls.closed_at > ?", since) }
   scope :closing_soon_not_published, ->(timeframe) do
@@ -741,6 +741,44 @@ class Poll < ApplicationRecord
 
   def participation_visible?
     !anonymous? || closed?
+  end
+
+  # Membership and invitation details belong to group members and the poll's
+  # voters. Visitors to a public poll see names only.
+  def voter_details_visible_to?(user)
+    return false unless group_id.present? && user&.is_logged_in?
+
+    members.exists?(user.id) || voters_unmasked.exists?(user.id)
+  end
+
+  def voter_email_visible_to?(user)
+    voter_details_visible_to?(user) && group.admins.exists?(user.id)
+  end
+
+  # Named weighted polls expose voter weights to everyone viewing votes. Closed
+  # anonymous weighted polls treat admins and members alike: once enough
+  # distinct voters have participated, group members, poll voters, and poll
+  # admins all see every active voter's locked weight so anyone can audit the
+  # weighted sums without giving admins special insight into results.
+  def voter_weights_visible_to?(user)
+    return false unless weighted_voting?
+    return true unless anonymous?
+    return false unless closed? && user&.is_logged_in?
+
+    participation_status_visible? && (members.exists?(user.id) || voters_unmasked.exists?(user.id) || admins.exists?(user.id))
+  end
+
+  # Grace window absorbs sub-second creation latency on immediately-opened polls
+  # so only voters added genuinely after opening are flagged as late additions.
+  def late_voter_cutoff
+    return unless opened_at.present?
+
+    opened_at + 5.seconds
+  end
+
+  def added_after_open?(invited_at)
+    cutoff = late_voter_cutoff
+    cutoff.present? && invited_at.present? && invited_at > cutoff
   end
 
   def body

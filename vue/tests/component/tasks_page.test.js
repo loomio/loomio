@@ -203,4 +203,26 @@ describe('TasksPage personal scope filter and helper copy', () => {
       wrapper.unmount();
     }
   });
+
+  it('handles clearing the search input to null without throwing', async () => {
+    const task = makeTask({ id: 1, name: 'Review proposal', recordId: 101, assigneeIds: [7] });
+    sharedTaskIds.value = [task.id];
+
+    const wrapper = mount(TasksPage, mountOptions);
+    try {
+      await flushPromises();
+      expect(wrapper.text()).toContain('Review proposal');
+
+      const searchField = wrapper.findComponent('.tasks-page__search');
+      await searchField.vm.$emit('update:modelValue', 'unmatched');
+      await flushPromises();
+      expect(wrapper.text()).not.toContain('Review proposal');
+
+      await searchField.vm.$emit('update:modelValue', null);
+      await flushPromises();
+      expect(wrapper.text()).toContain('Review proposal');
+    } finally {
+      wrapper.unmount();
+    }
+  });
 });

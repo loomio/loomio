@@ -2278,6 +2278,18 @@ ro:
     reuse_voting_options_and_settings: Șabloanele permit oricui din grupul tău să refolosească opțiunile de vot, explicațiile și setările. Verifică conținutul de exemplu înainte de a salva, apoi alege șablonul când începi un sondaj nou
     export_xlsx: Exportă rezultatele (XLSX)
     export_csv: Exportă rezultatele (CSV)
+    poll_template_gallery: Galerie de șabloane de sondaj
+    poll_template_gallery_hint: Alege un șablon pentru a începe un sondaj sau adaugă o copie în grupul tău pentru a-l personaliza
+    poll_template_gallery_use_hint: Alege un șablon pentru a începe un sondaj
+    custom_templates: Șabloane personalizate
+    custom_templates_hint: Șabloane create de grupul tău. Șabloanele eliminate rămân aici, ca să le poți adăuga din nou sau șterge.
+    custom_templates_use_hint: Șabloane create de grupul tău
+    browse_more_templates: Răsfoiește mai multe șabloane
+    add_to_group: Adaugă în grup
+    in_your_group: În grupul tău
+    default_templates_info: Acestea sunt șabloanele de sondaj ale grupului tău. Apasă pe unul pentru a începe un vot sau editează un șablon pentru a se potrivi cu procesul grupului tău.
+    default_templates_gallery_info: Există mai multe moduri de a vota pe Loomio — răsfoiește Galeria de șabloane de sondaj pentru a le încerca sau adăuga.
+    save_poll_as_template_hint: Setările și opțiunile au fost copiate din sondajul tău. Dă șablonului un nume reutilizabil și înlocuiește detaliile specifice acelei decizii.
   poll_common_attachment_form:
     label: Atașamente
   poll_common_add_option:
@@ -2471,6 +2483,13 @@ ro:
     stance: Vot
     participation_records_restricted: Puteți vedea cine a participat după închiderea votului
     vote_weight: Ponderea voturilor %{weight}
+    voters_summary_label: Alegători
+    vote_weight_summary_label: Ponderea voturilor
+    issued_cast_uncast: "%{issued} emise · %{cast} exprimate · %{uncast} nu au votat"
+    none_of_the_above_weight: "(%{weight} niciuna dintre cele de mai sus)"
+    added_after_open_count: "%{count} adăugați după deschiderea votului"
+    added_after_open: Adăugat după deschidere
+    how_to_audit_results: Auditarea rezultatelor
   poll_common_set_outcome_panel:
     enter_outcome: Introduceți rezultatul
     poll_type: Acest %{poll_type} s-a închis. Fă-ți timp să analizezi rezultatele, apoi distribuie o concluzie ca oamenii să știe ce urmează.
@@ -2609,6 +2628,7 @@ ro:
     pct_of_assigned_vote_weight_must_participate: Trebuie exprimat %{pct}% din ponderea totală alocată a voturilor
     more_than_pct_of_eligible_vote_weight_must_participate: Trebuie exprimat mai mult de %{pct}% din ponderea voturilor eligibile
     more_than_pct_of_eligible_voters_must_participate: Mai mult de %{pct}% dintre alegătorii eligibili trebuie să participe
+    pct_vote_weight_participation_totals: "%{num} din %{total} voturi exprimate · %{weight_cast} din %{weight_eligible} ponderea voturilor (%{pct}%)"
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3184,6 +3204,9 @@ ro:
     add_voters_before_opening: Adaugă cel puțin un alegător înainte de a deschide votarea
     voting_opened: Votarea s-a deschis
     voting_scheduled: Votarea a fost programată
+    total_issued_vote_weight: 'Ponderea totală a voturilor: %{weight}'
+    export_voters_xlsx: Exportă lista alegătorilor (XLSX)
+    export_voters_csv: Exportă lista alegătorilor (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Aceasta arată cine a avut drept de vot. Informația despre participarea fiecărei persoane este afișată numai după ce au votat cel puțin %{count} persoane.
     see_votes_if_quorum_reached: Dacă votarea s-a închis și s-a atins cvorumul, veți vedea cine a votat.
@@ -3198,6 +3221,7 @@ ro:
     voted: A votat
     not_voted: Nu a votat
     email_addresses_only_for_group_admins: Adresele de e-mail sunt afișate doar administratorilor grupului
+    participation_status_and_weights_require_min_votes: Aici vezi cine a fost eligibil. Dacă fiecare persoană a votat și ponderile individuale ale voturilor sunt afișate doar când au votat cel puțin %{count} persoane.
   comment_reply_form:
     aria_label: Adăugați un răspuns
   discussion_template:

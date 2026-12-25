@@ -12,7 +12,7 @@ import EventBus from '@/shared/services/event_bus';
 import PollAbility from '@/shared/abilities/poll_ability';
 import LmoUrlService from '@/shared/services/lmo_url_service';
 import { addMinutes, intervalToDuration, format, formatDuration, addHours, isAfter } from 'date-fns';
-import { utcToZonedTime, zonedTimeToUtc } from 'date-fns-tz';
+import { toZonedTime, fromZonedTime } from 'date-fns-tz';
 import PollTemplateInfoPanel  from '@/components/poll_template/info_panel';
 import PollEventFields from '@/components/poll/event/fields.vue';
 import RecipientsAutocomplete from '@/components/common/recipients_autocomplete';
@@ -190,8 +190,8 @@ const hideResultsItems = ref([
   { title: I18n.global.t('poll_common_card.until_voting_is_closed'), value: 'until_closed' }
 ]);
 const currentTimeZone = computed(() => Session.user().timeZone);
-const currentDate = format(utcToZonedTime(new Date(), currentTimeZone.value), 'yyyy-MM-dd');
-const newDateOption = ref(zonedTimeToUtc(`${currentDate} 12:00`, currentTimeZone.value));
+const currentDate = format(toZonedTime(new Date(), currentTimeZone.value), 'yyyy-MM-dd');
+const newDateOption = ref(fromZonedTime(`${currentDate} 12:00`, currentTimeZone.value));
 const minDate = ref(new Date());
 
 const stvMethodItems = [
@@ -580,7 +580,6 @@ defineOptions({
     v-text-field.poll-common-form-fields__title.mb-2(
       type='text'
       required='true'
-      :hint="$t('poll_common_form.title_hint')"
       :placeholder="titlePlaceholder"
       :label="$t('poll_common_form.title')"
       v-model='poll.title'

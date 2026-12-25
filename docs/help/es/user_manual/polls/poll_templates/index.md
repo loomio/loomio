@@ -1,38 +1,38 @@
 ---
 title: Plantillas de sondeo
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-24'
 sections:
-  introduction: c2a55b2c0f589e31
-  who-can-manage-templates: 2f0ab3bdaf9d093a
+  introduction: 6369d1f51634d37d
+  who-can-manage-templates: 60213f424fe1304b
   create-a-poll-template: 0fafc6275b6c9153
-  template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: ebecce52dbc94749
-  example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: 23c2535aeeb6fe69
-  duration-and-settings: 97c3efd93eddffa0
-  manage-the-template-list: 6cf67eb9842fc1b3
-  save-a-poll-as-a-template: f7ef585046189deb
-  start-a-new-template: 2befd7a648b200f3
-  configure-the-template: 3c475f5b34fb061d
-  edit-a-default-template: 1b5ee9581264bcc9
+  template-title-subtitle-and-help: 21d104c88e7e0730
+  voting-method: e595e2b3c2f6d56c
+  example-title-details-and-tags: 593ed99e29c34990
+  response-options: 6385d94edae805b2
+  duration-and-settings: ef808a63ad199637
+  manage-the-template-list: c24f258c750fcfed
+  save-a-poll-as-a-template: 8c3c4cd3127a2d75
+  start-a-new-template: 59c0a1a61246a7a4
+  configure-the-template: de741e3a8b07e659
+  edit-a-default-template: '055408064ba78e41'
 generated:
-  introduction: 419cbefe34024663
-  who-can-manage-templates: 03b8ad97797ecd2b
+  introduction: ba9963b79f88ba74
+  who-can-manage-templates: 7cc908d10ecdb16c
   create-a-poll-template: dbea0ec62c363542
-  template-title-subtitle-and-help: fcbd55cf1d5f0295
-  voting-method: 1b9fd2c7dd741f88
-  example-title-details-and-tags: 0652eba8176a1f5c
-  response-options: 30f13bf59d5de108
-  duration-and-settings: 21616b2c90ea38c2
-  manage-the-template-list: 680017e1166a6026
-  save-a-poll-as-a-template: 4f23641b2b6f0a9d
-  start-a-new-template: 8d4bfe0ac68a95a3
-  configure-the-template: b476327afffa1755
-  edit-a-default-template: b119b9af8f415a63
+  template-title-subtitle-and-help: ccb1f5d21e27d5fb
+  voting-method: 8d8240212bda066c
+  example-title-details-and-tags: edc7a2553268cb17
+  response-options: 5461109ccb522496
+  duration-and-settings: d8779f19ab24b24f
+  manage-the-template-list: bd4a247393568679
+  save-a-poll-as-a-template: bfd94e28157955cc
+  start-a-new-template: b00e6bec1607df20
+  configure-the-template: 0202103dcce666e4
+  edit-a-default-template: 1447b11521f47acb
 title_source: 114cca246e357304
 title_generated: ab9dd5c48dbfb316
 ---
@@ -41,13 +41,11 @@ title_generated: ab9dd5c48dbfb316
 
 # Plantillas de encuesta
 
-Las plantillas de encuesta son puntos de partida reutilizables que aparecen cuando alguien selecciona **Iniciar una votación** o **Nuevo sondeo**. Una plantilla combina un método de votación con instrucciones, opciones de respuesta y ajustes predefinidos.
+Todas las encuestas de Loomio siguen el mismo flujo de trabajo: invitar a los votantes, enviar recordatorios, recoger votos y motivos, cerrar la encuesta y compartir una conclusión. Una **plantilla de encuesta** agrupa todos los ajustes de una decisión recurrente en un punto de partida reutilizable: su método de votación, marcador de posición del título, detalles de orientación, opciones de respuesta, duración, recordatorios, audiencia de votantes, quórum y umbrales de aprobación.
 
-Usa esta página para configurar qué plantillas están disponibles para un grupo o crear una para tu propio proceso. Para elegir una plantilla para una votación concreta, consulta [Propuestas](../proposals/) o [Encuestas](../proposal_types/). Para facilitar un proceso de decisión completo, consulta [Tomar decisiones](/guides/making-decisions/).
+Cuando alguien selecciona **Iniciar una votación** o **Nuevo sondeo**, ve las plantillas activas de tu grupo. Los grupos nuevos empiezan con tres plantillas predeterminadas (**Propuesta**, **Opción múltiple** y **Encuesta de horario**) para que empezar resulte sencillo. Al elegir una plantilla se rellenan sus instrucciones, opciones y ajustes guardados, que puedes adaptar para esa votación concreta sin modificar la plantilla.
 
-Al iniciar una votación, elige una plantilla de la sección **Propuestas** o **Sondeos**.
-
-La plantilla proporciona una introducción, contenido de ejemplo, opciones y ajustes. Revísalos y edítalos para tu decisión antes de iniciar la votación. Editar una nueva votación no modifica la plantilla.
+Usa esta página para guardar los procesos de decisión de tu grupo como plantillas, añadir más métodos desde la **Galería de plantillas de encuesta** u organizar la lista de plantillas de tu grupo. Para comparar primero los métodos de votación, consulta [Propuestas y encuestas](/en/user_manual/polls/intro_to_decisions).
 
 <!-- translation-section: create-a-poll-template -->
 
@@ -55,17 +53,24 @@ La plantilla proporciona una introducción, contenido de ejemplo, opciones y aju
 
 <!-- translation-section: save-a-poll-as-a-template -->
 
-### Guardar como plantilla
+### Guardar una encuesta real como plantilla
 
-Para reutilizar una propuesta o encuesta existente, abre su menú de acciones y selecciona **Guardar como plantilla**.
+La forma más sencilla de crear plantillas para tu grupo es a partir de una decisión real que funcionó bien. Empieza con una plantilla predeterminada como **Propuesta**, ajusta los detalles, las opciones de respuesta, la duración, el quórum o los recordatorios para una votación real y llévala a cabo con tu grupo.
 
-Las fechas de votación, los votantes, los votos, los resultados y la conclusión de la encuesta no se guardan en la plantilla.
+Una vez que la encuesta se cierra y compartes una conclusión, aparece **Guardar como plantilla** directamente en la barra de acciones de la encuesta (en el caso de encuestas que no se hayan creado ya desde una plantilla personalizada). También puedes seleccionar **Guardar como plantilla** en el menú de acciones (`...`) de cualquier encuesta en cualquier momento.
+
+Al guardar desde una encuesta se copian sus ajustes y opciones reutilizables, se calcula la duración predeterminada según el tiempo que estuvo abierta la encuesta y se mueve el título de la encuesta a **Marcador de posición del título** para que no arrastres por error un título puntual a votaciones futuras. Las fechas de votación, los votantes, los votos, los resultados y la conclusión no se guardan. Pon un nombre reutilizable a la plantilla, generaliza cualquier detalle específico de esa decisión y selecciona **Guardar plantilla**.
 
 <!-- translation-section: start-a-new-template -->
 
-### Inicia una nueva plantilla
+### Explorar la Galería de plantillas de encuesta o empezar desde cero
 
-Abre la lista de plantillas y selecciona **Nueva plantilla**. Empieza con un ejemplo o una plantilla en blanco y luego elige el grupo que la usará.
+Selecciona **Explorar más plantillas** debajo de las plantillas de tu grupo para abrir la **Galería de plantillas de encuesta**. Desde la galería puedes:
+
+- hacer clic en cualquier plantilla seleccionada de **Propuesta** (**Propuesta**, **Toma de pulso**, **Consentimiento**, **Consenso** o **Mayoría**) o método de **Encuesta** (**Opción múltiple**, **Encuesta de horario**, **Votación preferencial**, **Encuesta de puntuación**, **Votación por puntos**, **Elección** o **Asistencia al evento**) para iniciar una votación puntual de inmediato;
+- seleccionar **Añadir al grupo** junto a cualquier plantilla de la galería para revisarla, personalizarla y guardar una copia en la lista de plantillas de tu grupo;
+- seleccionar **Nueva plantilla** en la parte superior de la galería para crear una plantilla personalizada desde cero; o
+- seleccionar **Importar JSON** en la parte inferior de la galería para importar una plantilla exportada desde otro grupo.
 
 ![La lista de plantillas de encuesta con el botón Nueva plantilla resaltado](proposal_template_setting.png)
 
@@ -73,89 +78,94 @@ Abre la lista de plantillas y selecciona **Nueva plantilla**. Empieza con un eje
 
 ### Editar una plantilla predeterminada
 
-Para adaptar una plantilla predeterminada como **Consentimiento**, abre el menú de acciones y selecciona **Editar plantilla**. Esta opción está disponible para los admins del grupo. Al guardar, se crea una plantilla personalizada para tu grupo y se oculta la versión predeterminada de la lista de plantillas del grupo.
+Para adaptar una de las plantillas predeterminadas de tu grupo (como añadir una regla de quórum o cambiar la duración predeterminada en **Propuesta**), abre su menú de acciones (`...`) y selecciona **Editar plantilla**. Al guardar, se crea una plantilla personalizada para tu grupo y se sustituye la versión predeterminada en la lista de tu grupo.
 
 <!-- translation-section: configure-the-template -->
 
 ## Configuración de la plantilla
 
-Dale a la plantilla un nombre y un subtítulo que describan cuándo usarla. Ajusta los demás campos para que la plantilla esté lista para reutilizarse y luego selecciona **Guardar plantilla**. La plantilla aparecerá cuando alguien inicie una nueva propuesta o encuesta.
+Dale a la plantilla un nombre y un subtítulo que dejen claro cuándo elegirla. Ajusta los demás campos para que la plantilla refleje cómo toma ese tipo de decisión tu grupo y luego selecciona **Guardar plantilla**.
 
 ![El formulario de la plantilla de encuesta Moción de financiación de la regata con el título, el subtítulo, el texto de ayuda y el método de votación](poll_template_new.png)
 
-En las encuestas independientes, **Solo los admins pueden añadir archivos adjuntos** permite que únicamente los admins del hilo y los admins del grupo añadan archivos nuevos e imágenes insertadas en el texto, incluso en las respuestas y sus réplicas. Las encuestas dentro de un hilo existente siguen la configuración de archivos adjuntos de ese hilo. Los cambios en una plantilla solo afectan a las encuestas futuras.
+En las encuestas independientes, **Solo los admins pueden añadir archivos adjuntos** restringe los archivos nuevos y las imágenes insertadas (incluidos los de las respuestas y réplicas) a los admins del hilo y los admins del grupo. Las encuestas dentro de un hilo existente siguen la configuración de archivos adjuntos de ese hilo. Los cambios en una plantilla solo afectan a las encuestas futuras.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
 ### Título, subtítulo y ayuda de la plantilla
 
-Usa el título y el subtítulo para explicar cuándo elegir la plantilla. Incluye las instrucciones del proceso, las reglas de decisión y los enlaces a recursos en **Ayuda con la plantilla**.
+Usa el nombre y el subtítulo de la plantilla para explicar cuándo conviene elegirla desde **Iniciar una votación**. Incluye las instrucciones del proceso, las reglas de decisión y los enlaces a las políticas del grupo en **Ayuda con la plantilla**; aparecerá en la parte superior del formulario de la encuesta cuando alguien use la plantilla.
 
 <!-- translation-section: voting-method -->
 
 ### Método de votación
 
-Elige qué necesitan expresar los participantes y cómo debe calcularse el resultado:
+Elige cómo responden los participantes y cómo calcula Loomio el resultado:
 
-- **Propuesta**: responde a un enunciado usando posiciones definidas;
-- **Opción múltiple**: selecciona una o varias opciones;
-- **Encuesta de horario**: indica tu disponibilidad;
-- **Asistencia al evento**: programa un evento y confirma quién asistirá;
-- **Votación por puntos**: asigna una cantidad limitada de puntos;
-- **Encuesta de puntuación**: puntúa cada opción en una escala;
-- **Votación preferencial**: ordena las opciones según tus preferencias; y
-- **Elección**: ordena los candidatos en una elección por voto único transferible (STV).
+- [Propuesta](/en/user_manual/polls/proposals): responde a un enunciado o curso de acción usando posiciones definidas;
+- [Opción múltiple](/en/user_manual/polls/choose): elige una o varias opciones de una lista;
+- [Encuesta de horario](/en/user_manual/polls/meeting_polls): indica tu disponibilidad en distintas franjas horarias;
+- [Votación preferencial](/en/user_manual/polls/rank): ordena las opciones por preferencia;
+- [Encuesta de puntuación](/en/user_manual/polls/score): puntúa cada opción en una escala numérica;
+- [Votación por puntos](/en/user_manual/polls/allocate): asigna un presupuesto limitado de puntos;
+- [Elección](/en/user_manual/polls/stv): ordena los candidatos en una elección por voto único transferible (STV); y
+- [Asistencia al evento](/en/user_manual/polls/events): programa un evento y confirma quién asistirá.
 
-Cambiar el método de votación modifica los campos disponibles en la plantilla y la forma de calcular el resultado.
+Cambiar el método de votación actualiza los campos y las reglas de resultado disponibles en la plantilla.
 
 <!-- translation-section: example-title-details-and-tags -->
 
-### Título, detalles y etiquetas de ejemplo
+### Título predeterminado, marcador de posición del título, detalles y etiquetas
 
-Usa indicaciones para el título y los detalles de ejemplo cuando cada votación necesite contenido diferente. Añade etiquetas de categoría predeterminadas solo cuando sean pertinentes cada vez que se use la plantilla.
+Deja **Título predeterminado** en blanco y usa **Marcador de posición del título** para poner un ejemplo cuando cada votación necesite un título distinto. Usa **Detalles** para indicaciones o encabezados recurrentes (como contexto, decisión e impacto) que ayuden a los autores a redactar propuestas claras. Añade etiquetas de categoría predeterminadas solo cuando se apliquen cada vez que se use la plantilla.
 
 <!-- translation-section: response-options -->
 
 ### Opciones de respuesta
 
-Métodos como Propuesta y Opción múltiple te permiten configurar las opciones de respuesta. Selecciona el icono del lápiz junto a una opción para editar:
+Métodos como Propuesta y Opción múltiple te permiten definir opciones de respuesta preestablecidas. Selecciona el icono del lápiz junto a una opción para editar:
 
 - **Nombre de la opción**: la etiqueta breve de la respuesta;
 - **Icono**: su marcador visual;
-- **Significado**: lo que comunica seleccionar la opción; y
-- **Mensaje de motivo**: la pregunta que aparece cuando alguien explica su voto.
+- **Significado**: lo que comunica seleccionar la opción;
+- **Mensaje de motivo**: la pregunta que aparece cuando alguien explica su voto; y
+- **Reglas de resultado**: [requisitos de proporción de votos](/en/user_manual/polls/vote_share_requirements) opcionales o **Excluir de los votos emitidos** (se usa en **Abstenerse** para que las abstenciones cuenten para el quórum sin diluir la proporción de votos).
 
-Define las opciones para que los participantes puedan distinguirlas sin tener que adivinar. Los significados deben corresponder a las reglas de decisión que tu grupo usa realmente.
+Define las opciones para que los participantes puedan distinguirlas sin tener que adivinar y ajusta la redacción a las reglas de decisión que tu grupo usa realmente.
 
 <!-- translation-section: duration-and-settings -->
 
 ### Duración y ajustes
 
-Establece una duración predeterminada adecuada para la mayoría de los usos de la plantilla. Quien crea la votación puede cambiar la hora de cierre de una votación concreta.
+Establece una duración predeterminada adecuada para la mayoría de los usos de la plantilla. Los autores podrán seguir ajustando la hora de cierre en una votación concreta.
 
-Usa **¿Quién puede votar?** para elegir qué audiencia queda preseleccionada en el paso 2 (**Votantes**) cada vez que alguien inicia una votación a partir de esta plantilla: **Todos en el grupo**, **Delegados** o **Solo personas seleccionadas**. Consulta [Gestionar votantes](../manage_voters/).
+Usa **¿Quién puede votar?** para elegir qué audiencia queda preseleccionada en el paso 2 (**Votantes**) cada vez que alguien inicia una votación a partir de esta plantilla: **Todos en el grupo**, **Delegados** o **Solo personas seleccionadas**. Consulta [Gestionar votantes](/en/user_manual/polls/manage_voters).
 
-Otros ajustes predeterminados controlan la visibilidad de los resultados, la votación anónima, la [votación ponderada](../weighted_voting/), los requisitos para explicar el motivo del voto, los recordatorios, el [quórum](../quorum/), los [requisitos de proporción de votos](../vote_share_requirements/) y el comportamiento específico del método. Consulta [Ajustes de propuestas y encuestas](../settings/) para obtener más detalles.
+Otros ajustes predeterminados controlan la visibilidad de los resultados, la [votación anónima](/en/user_manual/polls/anonymous_voting), la [votación ponderada](/en/user_manual/polls/weighted_voting), los requisitos para explicar el motivo del voto, los recordatorios, el [quórum](/en/user_manual/polls/quorum), los [requisitos de proporción de votos](/en/user_manual/polls/vote_share_requirements) y el comportamiento específico del método. Consulta [Ajustes de propuestas y encuestas](/en/user_manual/polls/settings) para obtener más detalles.
 
 <!-- translation-section: manage-the-template-list -->
 
 ## Gestión de plantillas
 
-Usa el menú de acciones junto a una plantilla para:
+Desde **Iniciar una votación** o **Nuevo sondeo**, abre el menú de acciones (`...`) junto a una plantilla para:
 
-- **Editar** su contenido reutilizable y sus valores predeterminados;
-- **Mover** la plantilla a otra posición de la lista;
-- **Esconder** la plantilla para que no aparezca cuando alguien inicia una votación; o
-- **Eliminar** una plantilla personalizada que ya no se necesite.
+- **Editar plantilla** para actualizar su contenido reutilizable y sus valores predeterminados;
+- **Haz una copia** para crear una variante de una plantilla personalizada para un proceso similar;
+- **Exportar JSON** para hacer una copia de seguridad o compartir la plantilla con otro grupo;
+- **Arreglar de nuevo** para arrastrar las plantillas al orden que más usa tu grupo; o
+- **Quitar** para sacar la plantilla de la lista de plantillas de tu grupo.
 
 ![La lista de plantillas del grupo con el menú de acciones de Moción de financiación de la regata abierto](template_manage.png)
 
-Selecciona **Mostrar plantillas ocultas** para revisar o restaurar las plantillas ocultas. Puedes ocultar o adaptar las plantillas predeterminadas para tu grupo, pero no puedes eliminarlas.
+Quitar una plantilla mantiene centrada la lista de **Iniciar una votación** de tu grupo sin perder tu trabajo:
 
-Modificar una plantilla no altera las propuestas ni las encuestas que ya se hayan iniciado a partir de ella.
+- Las plantillas integradas que quites siguen disponibles en la **Galería de plantillas de encuesta**, en **Propuestas** o **Sondeos**, por si quieres volver a añadirlas más adelante.
+- Las plantillas personalizadas que quites permanecen en **Plantillas personalizadas** dentro de la **Galería de plantillas de encuesta**, donde puedes seleccionar **Añadir al grupo** para restaurarlas o seleccionar el icono de eliminar para borrarlas de forma permanente.
+
+Editar, quitar o eliminar una plantilla nunca altera las propuestas ni las encuestas que ya se hayan iniciado a partir de ella.
 
 <!-- translation-section: who-can-manage-templates -->
 
 ### Quién puede gestionar las plantillas
 
-Los admins del grupo pueden crear y gestionar todas las plantillas de encuesta de su grupo. Pueden activar **Los miembros pueden crear plantillas** en **Configuración del grupo** → **Permisos**. Cuando esta opción está activada, los miembros pueden crear plantillas y gestionar las que han creado.
+Los admins del grupo y los moderadores pueden crear y gestionar plantillas de encuesta en su grupo, mientras que los admins del grupo gestionan la visibilidad y el orden de las plantillas predeterminadas. Los admins del grupo también pueden activar **Los miembros pueden crear plantillas** en **Configuración del grupo** → **Permisos** para que los miembros puedan crear plantillas y gestionar las que hayan creado.

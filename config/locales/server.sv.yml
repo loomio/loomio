@@ -507,6 +507,9 @@ sv:
       disagree_prompt: Hur skulle det här förslaget kunna förbättras så att ni kan stödja det?
       abstain_meaning: Att välja att inte rösta, eller inte kunna, om detta beslut.
       abstain_prompt: Varför avstår du från att rösta, eller känner dig inte i stånd att rösta om detta beslut?
+      process_subtitle_v2: Rösta Håller med, Avstår eller Håller inte med om en åtgärd
+      process_introduction_v2: <p><strong>Förslag</strong> används för att bekräfta stöd för en åtgärd, eller lyfta fram vad som behöver förbättras innan gruppen kan ställa sig bakom den. Deltagare röstar Håller med, Avstår eller Håller inte med och kan dela motiveringen bakom sin ståndpunkt.</p><p>I stället för att bara räkna röster i slutet kan invändningar som lyfts under omröstningen hjälpa dig att förbättra förslaget längs vägen och nå ett starkare beslut. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Läs mer om förslag</a>.</p>
+      details_v2: "<h3><strong>Vilket beslut behöver du fatta?</strong></h3><p></p><h3><strong>Varför är det här viktigt?</strong></h3><p></p><h3><strong>Vad ber du andra att göra?</strong></h3><p></p><p>Dela var du står och varför. Om du inte håller med, förklara vad som skulle behöva ändras för att du ska kunna stödja detta.</p>"
     advice:
       process_subtitle: Sök råd om ett beslut du behöver fatta
       process_introduction: <p>Sök råd om ett beslut du behöver fatta, med råd från berörda personer eller som har expertis, så att du kan fatta ett bättre beslut för din organisation.</p><ul><li><p> Råd hjälper dig att fatta bättre beslut för din organisation.</p></li><li><p> Främja relationer, lärandemöjligheter och mångsidig input.</p></li><li><p> Stimulera initiativförmåga och kreativitet, och ett roligare arbete.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Läs mer om rådgivningsprocessen</u></a> .</p>
@@ -625,6 +628,8 @@ sv:
       details: <h3 id="what-is-this-poll-about"><strong>Vad handlar den här omröstningen om?</strong></h3><p></p><h3 id="why-is-this-important"> <strong>Varför är detta viktigt?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"> <strong>Vad ber du folk att göra?</strong></h3><p></p><p> Välj det/de alternativ du föredrar.</p>
       process_subtitle_v2: Mät popularitet med en en- eller flervalsundersökning
       process_introduction_v2: <p><strong>Flerval</strong> hjälper dig att hitta det mest populära alternativet. Deltagarna väljer från en lista — du kan ställa in om de ska välja ett eller flera alternativ.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Läs mer om Flerval</a>.</p>
+      title_v2: Vad ska vi kalla den nya lokalen?
+      process_subtitle_v3: Välj ett eller flera alternativ från en lista
     score_poll:
       process_subtitle: Mät graden av stöd för varje alternativ
       process_introduction: <p>Använd poängomröstning när du vill ta reda på folks önskemål, preferenser eller intresse för varje alternativ.</p><p><span>Deltagarna ombeds att utvärdera varje alternativ och ge det poäng genom att flytta ett reglage längs en skala.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Läs mer om poängomröstning</a>.</p>
@@ -687,6 +692,7 @@ sv:
       no_meaning: Jag stöder inte detta förslag
       no_prompt: Varför stöder ni inte detta förslag?
       outcome_statement: "<p>Tack för att du deltog i denna majoritetsomröstning.</p>"
+      process_introduction_v2: "<p><strong>Majoritet</strong> är för enkla beslut som behöver en tydlig gräns – deltagare röstar Ja, Avstår eller Nej, och förslaget går igenom när kvorum uppnås och mer än hälften av Ja/Nej-rösterna är Ja. Avstår-röster räknas in i kvorum utan att påverka resultatet.</p><p>För beslut där det är viktigt att gå igenom invändningar och hitta gemensam grund, överväg Förslag, Samtycke eller Konsensus.</p>"
     stv:
       title: Välja kommittémedlemmar
       details: <h3 id="what-is-this-election-about"><strong>Vad handlar det här valet om?</strong></h3><p></p><h3 id="how-many-seats"> <strong>Hur många platser fylls?</strong></h3><p></p><h3 id="who-are-the-candidates"> <strong>Vilka är kandidaterna?</strong></h3><p></p><p> Rösta genom att dra kandidaterna till din önskade ordning. Rankning 1 är din mest föredragna kandidat. Du kan rangordna så många eller så få kandidater som du vill.</p>

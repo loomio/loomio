@@ -268,6 +268,7 @@ enum MobileAuthenticationError: LocalizedError, Equatable {
     case invalidCallback
     case stateMismatch
     case authenticationCancelled
+    case noPresentationWindow
     case server(String)
 
     var errorDescription: String? {
@@ -279,6 +280,7 @@ enum MobileAuthenticationError: LocalizedError, Equatable {
         case .invalidCallback: "The authentication callback was invalid."
         case .stateMismatch: "The authentication response did not match this sign-in attempt."
         case .authenticationCancelled: "Sign-in was cancelled."
+        case .noPresentationWindow: "Sign-in requires an active Loomio window. Return to the app and try again."
         case .server(let message): message
         }
     }

@@ -1,10 +1,10 @@
 ---
 title: Választás
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-26'
 sections:
   introduction: 85c5630174750c70
   when-to-use-stv: afa3242074d43135
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: 582555dd13633bf0
+  exporting-ballots: e8609ddd8913e9c6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: 9f1d43aac76d7b4b
@@ -33,7 +33,7 @@ generated:
   method-and-quota: 8d225149d164a03e
   elected-candidates: 567d0cf0f90e79ad
   round-by-round-details: 52a2ce369d1e0d95
-  exporting-ballots: aeed7970ab0bc490
+  exporting-ballots: 0f8d898e7bc05351
   share-an-outcome: a0be500fa1eda6ac
 title_source: 4e5c805d417e4c1e
 title_generated: 286ca3786012a2d5
@@ -194,4 +194,4 @@ Amikor a választás lezárul, ossz meg egy következtetést. Nevezd meg a megv�
 
 ## Szavazólapok exportálása
 
-A választás lezárása után azok, akik megtekinthetik az eredményeket, BLT formátumban exportálhatják a szavazólapokat független újraszámlálás vagy ellenőrzés céljából. Az export tartalmazza a jelöltek rangsorolását, és az azonos rangsorolásokat egyetlen sorba vonja össze, feltüntetve a szavazólapok számát. Névtelen választások esetén nem tartalmazza a szavazók személyazonosságát, a szavazólapok azonosítóit, a beküldés időpontját vagy sorrendjét.
+A választás lezárása után azok, akik megtekinthetik az eredményeket, BLT formátumban exportálhatják a szavazólapokat független újraszámlálás vagy ellenőrzés céljából. Az export tartalmazza a jelöltek rangsorolását, és az azonos rangsorolásokat egyetlen sorba vonja össze, feltüntetve a szavazólapok számát. Névtelen választások esetén nem tartalmazza a szavazók személyazonosságát, a szavazólapok azonosítóit, a beküldés időpontját vagy sorrendjét. Lásd a [Szavazási eredmények ellenőrzése](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) oldalt arról, hogyan kombinálhatod a szavazói névjegyzéket és a BLT-exportot egy ellenőrzés során.

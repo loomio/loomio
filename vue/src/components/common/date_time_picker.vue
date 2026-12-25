@@ -2,7 +2,7 @@
 import AppConfig from '@/shared/services/app_config';
 import { hoursOfDay, timeFormat } from '@/shared/helpers/format_time';
 import { format, parse, isValid } from 'date-fns';
-import { utcToZonedTime, zonedTimeToUtc } from 'date-fns-tz';
+import { toZonedTime, fromZonedTime } from 'date-fns-tz';
 import { mdiClockOutline } from '@mdi/js';
 import { I18n } from '@/i18n';
 
@@ -23,10 +23,10 @@ export default {
   data() {
     return {
       mdiClockOutline,
-      dateVal: utcToZonedTime(this.modelValue || new Date(), this.timeZone),
-      timeStr: (this.modelValue && format(utcToZonedTime(this.modelValue, this.timeZone), 'HH:mm')) || '12:00',
+      dateVal: toZonedTime(this.modelValue || new Date(), this.timeZone),
+      timeStr: (this.modelValue && format(toZonedTime(this.modelValue, this.timeZone), 'HH:mm')) || '12:00',
       times: hoursOfDay(),
-      dateToday: utcToZonedTime(new Date(), this.timeZone),
+      dateToday: toZonedTime(new Date(), this.timeZone),
       validDate: val => {
         return isValid(parse(val, "yyyy-MM-dd", new Date()));
       }
@@ -48,7 +48,7 @@ export default {
     updateNewValue() {
       const val = parse(`${format(this.dateVal, "yyyy-MM-dd")} ${this.timeStr}`, "yyyy-MM-dd HH:mm", new Date);
       if (!isValid(val)) { return; }
-      this.newValue = zonedTimeToUtc(val, this.timeZone);
+      this.newValue = fromZonedTime(val, this.timeZone);
       this.$emit('update:modelValue', this.newValue);
     }
   },

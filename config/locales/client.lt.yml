@@ -2459,6 +2459,7 @@ lt:
     member_since: Narys nuo
     invited_by: Pakvietė
     invited_on: Pakvietimo data
+    participation_status_and_weights_require_min_votes: Čia rodoma, kas turėjo teisę balsuoti. Ar konkretus žmogus balsavo ir atskirų balsų svoriai rodomi tik tada, kai balsuoja bent %{count} žmonės.
   decision_tools_card:
     choose_type: Pasirink apklausos tipą
     title: Moderavimas
@@ -2671,6 +2672,18 @@ lt:
     no_voting: Tik diskusijai, balsavimas išjungtas
     export_xlsx: Eksportuoti rezultatus (XLSX)
     export_csv: Eksportuoti rezultatus (CSV)
+    poll_template_gallery: Apklausų šablonų galerija
+    poll_template_gallery_hint: Pasirink šabloną apklausai pradėti arba pridėk kopiją į savo grupę, kad galėtum pritaikyti
+    poll_template_gallery_use_hint: Pasirink šabloną apklausai pradėti
+    custom_templates: Pasirinktiniai šablonai
+    custom_templates_hint: Tavo grupės sukurti šablonai. Pašalinti šablonai lieka čia, kad galėtum juos vėl pridėti arba ištrinti.
+    custom_templates_use_hint: Tavo grupės sukurti šablonai
+    browse_more_templates: Naršyti daugiau šablonų
+    add_to_group: Pridėti į grupę
+    in_your_group: Tavo grupėje
+    default_templates_info: Tai tavo grupės apklausų šablonai. Spustelėk vieną, kad pradėtum balsavimą, arba redaguok šabloną pagal savo grupės procesą.
+    default_templates_gallery_info: "„Loomio“ siūlo daugiau balsavimo būdų – naršyk Apklausų šablonų galerijoje, kad juos išbandytum ar pridėtum."
+    save_poll_as_template_hint: Nustatymai ir parinktys nukopijuoti iš tavo apklausos. Suteik šablonui bendrą pavadinimą ir pakeisk tam sprendimui būdingas detales.
   poll_common_attachment_form:
     label: Priedai
   poll_common_add_option:
@@ -2911,6 +2924,13 @@ lt:
     change_results_order: Keisti rezultatų tvarką
     name_or_username: Vardas arba naudotojo vardas
     vote_weight: Balso svoris %{weight}
+    voters_summary_label: Balsuotojai
+    vote_weight_summary_label: Balso svoris
+    issued_cast_uncast: "%{issued} suteikta · %{cast} pateikta · %{uncast} nebalsavo"
+    none_of_the_above_weight: "(%{weight} nė vienas iš pateiktų)"
+    added_after_open_count: "%{count} pridėta pradėjus balsavimą"
+    added_after_open: Pridėta po atidarymo
+    how_to_audit_results: Rezultatų tikrinimas
   poll_common_details_meta:
     opened: Atidaryta
     opens: Atidaroma
@@ -3128,6 +3148,9 @@ lt:
     add_voters_before_opening: Prieš atidarant balsavimą pridėk bent vieną balsuotoją
     voting_opened: Balsavimas atidarytas
     voting_scheduled: Balsavimas suplanuotas
+    total_issued_vote_weight: 'Bendras balso svoris: %{weight}'
+    export_voters_xlsx: Eksportuoti balsuotojų sąrašą (XLSX)
+    export_voters_csv: Eksportuoti balsuotojų sąrašą (CSV)
   poll_proposal_form:
     start_header: Pradėti pasiūlymą
     edit_header: Redaguoti pasiūlymą
@@ -3238,6 +3261,7 @@ lt:
     quorum_reached: "%{pct}% kvorumas pasiektas"
     more_than_pct_of_eligible_vote_weight_must_participate: Turi dalyvauti daugiau nei %{pct}% teisę balsuoti turinčių balsų svorio
     more_than_pct_of_eligible_voters_must_participate: Turi dalyvauti daugiau nei %{pct}% teisę balsuoti turinčių balsuotojų
+    pct_vote_weight_participation_totals: Pateikta %{num} iš %{total} balsų · %{weight_cast} iš %{weight_eligible} balso svorio (%{pct}%)
   poll_meeting_chart_panel:
     total: Iš viso
   poll_remove_vote:

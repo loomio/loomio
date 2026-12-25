@@ -189,7 +189,7 @@ class Topic < ApplicationRecord
     # arms (à la TopicQuery.visible_scope) and UNION them, rather than LEFT
     # JOINing both tables and filtering with an OR. The OR form forces the
     # planner to drive from the whole users table, so when a caller appends a
-    # filter (e.g. mention_search) it scans all users — ~1.5s on large groups.
+    # filter (e.g. User.search) it scans all users — ~1.5s on large groups.
     # The two-arm form drives from the small membership / guest sets instead.
     member_arm = User.active
         .joins("JOIN memberships m ON m.user_id = users.id")

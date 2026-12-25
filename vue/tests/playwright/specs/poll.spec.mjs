@@ -277,7 +277,7 @@ test.describe('starting polls in a thread', () => {
 test.describe('standalone polls', () => {
   test('starting a proposal outside a thread', async ({ page }) => {
     await page.goto('/dev/polls/start_poll');
-    await page.locator('.decision-tools-card__template--check').click();
+    await page.locator('.decision-tools-card__template--proposal').click();
     await fillPollForm(page, { title: 'A standalone proposal' });
     await submitPollForm(page);
     await expect(page.locator('.context-panel__heading')).toContainText('A standalone proposal');
@@ -495,7 +495,7 @@ test.describe('weighted voting settings', () => {
 
   test('weighted voting changes how quorum is measured', async ({ page }) => {
     await page.goto('/dev/polls/start_poll?weighted=1');
-    await page.locator('.decision-tools-card__template--check').click();
+    await page.locator('.decision-tools-card__template--proposal').click();
     for (const [above, below] of [['anonymous-voting', 'weighted-voting'], ['weighted-voting', 'quorum']]) {
       expect((await box(page.locator(`.poll-common-form__${above}-title`))).bottom)
         .toBeLessThanOrEqual((await box(page.locator(`.poll-common-form__${below}-title`))).y);
@@ -560,7 +560,7 @@ test.describe('weighted voting settings', () => {
 
   test('anonymous voting works with weighted voting', async ({ page }) => {
     await page.goto('/dev/polls/start_poll');
-    await page.locator('.decision-tools-card__template--check').click();
+    await page.locator('.decision-tools-card__template--proposal').click();
     await weighted(page).check();
     await page.locator('.poll-settings-anonymous input').check();
     await expect(weighted(page)).toBeEnabled();

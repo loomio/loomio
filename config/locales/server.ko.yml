@@ -155,6 +155,8 @@ ko:
       title: 우리의 전략 방향은 어디에 초점을 맞춰야 할까요?
       details: <h3 id="what-is-this-poll-about"><strong>이 투표는 무엇에 관한 것인가요?</strong></h3><p></p><h3 id="why-is-this-important"><strong>왜 중요한가요?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>참여자에게 무엇을 요청하나요?</strong></h3><p></p><p>선호하는 선택지를 고르세요.</p>
       process_introduction_v2: <p><strong>선택형</strong>은 가장 인기 있는 선택지를 찾는 데 도움이 됩니다. 참여자는 목록에서 선택하며, 하나만 고를지 여러 개를 고를지 설정할 수 있습니다.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">선택형 자세히 알아보기</a>.</p>
+      title_v2: 새 공간의 이름을 무엇으로 할까요?
+      process_subtitle_v3: 목록에서 하나 이상의 선택지를 고릅니다
     practice_proposal:
       title: 이제 조금씩 익숙해지고 있습니다
       process_name: 연습용 제안
@@ -198,6 +200,9 @@ ko:
       disagree: 반대
       disagree_meaning: 이 제안을 지지하려면 일부 내용이 바뀌어야 합니다.
       disagree_prompt: 이 제안을 지지할 수 있도록 어떻게 개선하면 좋을까요?
+      process_subtitle_v2: 실행 방안에 동의, 기권 또는 반대로 투표합니다
+      process_introduction_v2: <p><strong>제안</strong>은 특정 실행 방안에 대한 지지를 확인하거나, 그룹이 이를 지지하기 전에 개선할 점을 파악할 때 사용합니다. 참여자는 동의, 기권 또는 반대로 투표하고, 그 입장에 대한 이유를 공유할 수 있습니다.</p><p>마지막에 표를 집계하는 데 그치지 않고, 투표 중 제기된 우려를 바탕으로 제안을 다듬어 더 나은 결정에 이를 수 있습니다. <a target="_blank" href="/docs/en/user_manual/polls/proposals">제안에 대해 더 알아보기</a>.</p>
+      details_v2: "<h3><strong>어떤 결정을 내려야 하나요?</strong></h3><p></p><h3><strong>이 결정이 왜 중요한가요?</strong></h3><p></p><h3><strong>참여자들에게 무엇을 요청하고 있나요?</strong></h3><p></p><p>입장과 이유를 공유하세요. 반대하는 경우, 지지하려면 어떤 점이 바뀌어야 하는지 설명해 주세요.</p>"
     consensus:
       abstain_meaning: 이 결정은 제게 영향을 주지 않으며 그룹이 어떤 결정을 내려도 괜찮습니다
       abstain_prompt: 기권하거나 이 결정에 투표하기 어렵다고 느끼는 이유는 무엇인가요?
@@ -228,6 +233,7 @@ ko:
       no_meaning: 이 제안을 지지하지 않습니다
       no_prompt: 이 제안을 지지하지 않는 이유는 무엇인가요?
       outcome_statement: "<p>이번 다수결 투표에 참여해 주셔서 감사합니다.</p>"
+      process_introduction_v2: "<p><strong>다수결</strong>은 명확한 기준이 필요한 간단한 결정에 적합합니다. 참여자는 찬성, 기권 또는 반대로 투표하며, 정족수를 충족하고 찬성·반대 표 중 과반수가 찬성하면 제안이 통과됩니다. 기권은 결과에 영향을 주지 않으면서 정족수에 포함됩니다.</p><p>우려 사항을 함께 논의하고 공통분모를 찾는 것이 중요한 결정에는 제안, 이의 없는 의사결정 또는 합의를 고려해 보세요.</p>"
     question_round:
       process_subtitle: 제안을 이해하는 데 도움이 되는 질문 받기
       process_introduction: <p>질문 라운드는 제안에 대한 의견을 말하기 전에 모두가 제안을 이해할 수 있도록 궁금한 점을 묻는 기회입니다.</p><p>Loomio 질문 라운드는 투표 선택지가 없는 특별한 제안입니다. 참여자는 라운드에 설정된 기간 동안 질문할 수 있습니다.</p><p>질문 라운드는 보통 이의 없는 의사결정 과정의 한 단계로 사용됩니다.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">이의 없는 의사결정 과정 자세히 알아보기</a>.</p>

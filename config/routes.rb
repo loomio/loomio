@@ -67,6 +67,7 @@ Rails.application.routes.draw do
         post :discard
         post :undiscard
         post :warn_and_discard
+        post :mark_as_spam
         post :export_group
       end
     end
@@ -92,6 +93,7 @@ Rails.application.routes.draw do
   namespace :api, defaults: {format: :json} do
     namespace :v1 do
       post "subscriptions/approve_email_invitations", to: "subscriptions#approve_email_invitations"
+      post "groups/mark_spam", to: "crm_groups#mark_spam"
     end
 
     namespace :s1 do
@@ -629,6 +631,7 @@ Rails.application.routes.draw do
   get 'thread_templates/:id/edit'          => 'application#index'
   get 'g/:key/export'                      => 'groups#export',               as: :group_export
   get 'p/:key/export'                      => 'polls#export',                as: :poll_export
+  get 'p/:key/export_voters'               => 'polls#export_voters',         as: :poll_export_voters
   get 'd/:key/export'                      => 'discussions#export',          as: :discussion_export
   get 'g/:key(/:slug)'                     => 'groups#show',                 as: :group
   get 'd/:key(/:slug)(/:sequence_id)'      => 'discussions#show',            as: :discussion

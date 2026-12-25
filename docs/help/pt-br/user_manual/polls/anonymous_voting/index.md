@@ -1,18 +1,18 @@
 ---
 title: Votação anônima
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-26'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -29,8 +29,8 @@ generated:
   while-voting-is-open: e0dc41feb627cbec
   votes-cannot-be-changed: 97fa04673984f568
   why-anonymous-votes-do-not-have-reasons: fc238d0dac7e4ec3
-  results-and-exports: 74e39d902a72fa33
-  participation-verification: 7783a09591be8443
+  results-and-exports: 7e3c4358acf51bc5
+  participation-verification: cd07609e0667fa11
   reminders: 7b48bf435c4c43db
   what-coordinators-and-administrators-can-see: 0bee61e9947d9c44
   limits-of-anonymous-voting: c9cdf57ba0cae664
@@ -114,9 +114,9 @@ Os participantes ainda podem discutir a enquete em sua conversa. Esses comentár
 
 Depois que a enquete é encerrada, o Loomio calcula os resultados a partir dos votos sem vínculo com os eleitores e exibe os totais para aquele tipo de enquete.
 
-O Loomio não publica identificadores dos votos, a ordem de envio ou os horários de envio. As exportações de enquetes contêm apenas resultados agregados em vez de uma linha para cada voto. A única exceção é uma eleição STV encerrada, que pode ser exportada no formato BLT para recontagem. Uma exportação BLT lista as classificações dos candidatos (agrupadas quando várias cédulas têm a mesma classificação), sem a identidade dos eleitores ou metadados das cédulas.
+O Loomio não publica identificadores dos votos, a ordem de envio ou os horários de envio. As exportações de enquetes em CSV e XLSX contêm resultados agregados e a lista de participação dos eleitores aptos a votar, em vez de uma linha para cada voto. A única exceção é uma eleição STV encerrada, que também pode ser exportada no formato BLT para recontagem. Uma exportação BLT lista as classificações dos candidatos (agrupadas quando várias cédulas têm a mesma classificação), sem a identidade dos eleitores ou metadados das cédulas. Consulte [Auditoria de resultados de enquetes](/en/user_manual/polls/auditing_results) para ver instruções passo a passo de verificação.
 
-Quando a [votação ponderada](/en/user_manual/polls/weighted_voting) também está ativada em uma enquete anônima, você pode adicionar eleitores, ajustar pesos individuais ou remover eleitores em **Gerenciar eleitores** antes de a votação abrir. Assim que a votação é aberta, os pesos são bloqueados permanentemente e cada envio é somado diretamente aos totais ponderados de cada opção, em vez de ser armazenado como uma cédula individual. Depois que a enquete é encerrada, os resultados mostram apenas os totais ponderados, sem a contagem de eleitores por opção.
+Quando a [votação ponderada](/en/user_manual/polls/weighted_voting) também está ativada em uma enquete anônima, você pode ajustar pesos individuais ou remover eleitores em **Gerenciar eleitores** antes de a votação abrir. Assim que a votação é aberta, os pesos dos votos são bloqueados permanentemente e cada envio é somado diretamente aos totais ponderados de cada opção, em vez de ser armazenado como uma cédula individual; quaisquer eleitores adicionados enquanto a votação estiver aberta recebem seu peso do voto atual no grupo (ou `1` se não forem membros do grupo). Depois que a enquete é encerrada, os resultados mostram apenas os totais ponderados, sem a contagem de eleitores por opção.
 
 Uma enquete anônima não pode ser reaberta depois de encerrada.
 
@@ -130,7 +130,7 @@ Selecione **Ver votos** para ver a lista. Ela sempre mostra quem estava apto a v
 
 ![A lista de participação de Ver votos em uma enquete anônima encerrada mostrando os eleitores aptos a votar sem revelar suas escolhas](anonymous_view_votes.png)
 
-Os membros do grupo e os eleitores da enquete também veem quando cada pessoa entrou no grupo e quem a convidou. Os admins do grupo também veem os endereços de e-mail para distinguir pessoas com o mesmo nome. Em enquetes anônimas com voto ponderado, os admins veem o peso de cada eleitor e cada eleitor vê o próprio peso.
+Os membros do grupo e os eleitores da enquete também veem quando cada pessoa entrou no grupo e quem a convidou. Os admins do grupo também veem os endereços de e-mail para distinguir pessoas com o mesmo nome. Em enquetes anônimas ponderadas encerradas, assim que o limite de participação é atingido, os membros do grupo, os eleitores da enquete e os admins da enquete veem o peso bloqueado de cada eleitor para que qualquer pessoa no grupo possa verificar as somas ponderadas; abaixo desse limite, cada eleitor vê apenas o próprio peso.
 
 Como todos que podem ver os resultados podem ver quem votou, um resultado em que todos os votos são para a mesma opção pode revelar como as pessoas votaram. Por exemplo, se todos os votos forem Concordo, todas as pessoas que votaram concordaram.
 

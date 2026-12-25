@@ -5,8 +5,8 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -23,8 +23,8 @@ generated:
   while-voting-is-open: d331b5e37ca5cbb6
   votes-cannot-be-changed: bdeea3c029c9ec69
   why-anonymous-votes-do-not-have-reasons: 3a82fe7ab4b01223
-  results-and-exports: d9171879b344c27a
-  participation-verification: f10550255c7e8b95
+  results-and-exports: 311006cd684c068f
+  participation-verification: 2c4aa9649ea94a84
   reminders: 255c083053887ab8
   what-coordinators-and-administrators-can-see: 5bff22ff8b8a727f
   limits-of-anonymous-voting: f1b2a7c223d83c7e
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: e275d144949dd51a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -114,9 +114,9 @@ Anonymní hlasy nemohou obsahovat důvod hlasování ani přílohu. Důvody moho
 
 Po uzavření ankety Loomio vypočítá výsledky z oddělených hlasů a zobrazí souhrnné hodnoty pro daný typ ankety.
 
-Loomio nezveřejňuje identifikátory hlasů, pořadí odevzdání ani časy odevzdání. Exporty anket obsahují pouze souhrnné výsledky, nikoli samostatný řádek pro každý hlas. Jedinou výjimkou jsou uzavřené volby STV, které lze exportovat ve formátu BLT pro přepočítání hlasů. Export BLT uvádí pořadí kandidátů na hlasovacích lístcích (shodné lístky jsou seskupené), bez totožnosti hlasujících a bez metadat hlasovacích lístků.
+Loomio nezveřejňuje identifikátory hlasů, pořadí odevzdání ani časy odevzdání. Exporty anket ve formátech CSV a XLSX obsahují souhrnné výsledky a seznam účasti oprávněných hlasujících, nikoli samostatný řádek pro každý hlas. Jedinou výjimkou jsou uzavřené volby STV, které lze také exportovat ve formátu BLT pro přepočítání hlasů. Export BLT uvádí pořadí kandidátů na hlasovacích lístcích (shodné lístky jsou seskupené), bez totožnosti hlasujících a bez metadat hlasovacích lístků. Podrobný postup ověření najdeš na stránce [Ověřování výsledků anket](/en/user_manual/polls/auditing_results).
 
-Když je u anonymní ankety zároveň zapnuté [vážené hlasování](/en/user_manual/polls/weighted_voting), můžeš před zahájením hlasování v sekci **Spravovat hlasující** přidávat hlasující, upravovat jednotlivé váhy nebo hlasující odebírat. Po zahájení hlasování se váhy trvale uzamknou a každý odevzdaný hlas se přičte přímo k váženým součtům pro jednotlivé možnosti, místo aby se ukládal jako samostatný hlasovací lístek. Po uzavření ankety zobrazují výsledky pouze vážené součty, bez počtu hlasujících u jednotlivých možností.
+Když je u anonymní ankety zároveň zapnuté [vážené hlasování](/en/user_manual/polls/weighted_voting), můžeš před zahájením hlasování v sekci **Spravovat hlasující** upravovat jednotlivé váhy nebo hlasující odebírat. Po zahájení hlasování se váhy hlasů trvale uzamknou a každý odevzdaný hlas se přičte přímo k váženým součtům pro jednotlivé možnosti, místo aby se ukládal jako samostatný hlasovací lístek; hlasující přidaní během probíhajícího hlasování dostanou svou aktuální váhu hlasu ve skupině (nebo `1`, pokud nejsou členy skupiny). Po uzavření ankety zobrazují výsledky pouze vážené součty, bez počtu hlasujících u jednotlivých možností.
 
 Anonymní anketu nelze po uzavření znovu otevřít.
 
@@ -130,7 +130,7 @@ Seznam zobrazíš výběrem možnosti **Zobrazit hlasy**. Vždy ukazuje, kdo mě
 
 ![Seznam účasti Zobrazit hlasy v uzavřené anonymní anketě zobrazující oprávněné hlasující bez odhalení jejich voleb](anonymous_view_votes.png)
 
-Členové skupiny a hlasující v anketě také vidí, kdy se jednotlivé osoby připojily ke skupině a kdo je pozval. Správci skupiny navíc vidí e-mailové adresy, aby mohli rozlišit lidi se stejným jménem. U vážených anonymních anket vidí správci váhu každého hlasujícího a každý hlasující vidí svou vlastní váhu.
+Členové skupiny a hlasující v anketě také vidí, kdy se jednotlivé osoby připojily ke skupině a kdo je pozval. Správci skupiny navíc vidí e-mailové adresy, aby mohli rozlišit lidi se stejným jménem. U uzavřených vážených anonymních anket po dosažení prahu účasti vidí členové skupiny, hlasující v anketě i správci ankety uzamčenou váhu každého hlasujícího, takže kdokoli ve skupině může ověřit vážené součty; pod tímto prahem vidí každý hlasující jen svou vlastní váhu.
 
 Protože každý s přístupem k výsledkům vidí, kdo hlasoval, může jednostranný výsledek odhalit, jak lidé hlasovali. Pokud například všechny hlasy znějí Souhlasím, všichni, kdo hlasovali, souhlasili.
 

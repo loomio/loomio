@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
-  results: dedcfb0984f2df8e
+  use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
+  results: f42cf4ba1a8fe022
 generated:
   introduction: dc8571803812d9b6
   set-members-vote-weights: e9f77a9fb4733baa
-  use-weighted-voting-in-a-poll: a73d9c7bc75504b1
-  results: 2e92e9c8976fc6c7
+  use-weighted-voting-in-a-poll: 0672dc87d585dd3b
+  results: 37375f6beb6a99bf
 title: Gewichtete Abstimmung
 title_source: 0b971991dfcacbab
 title_generated: b8d6b85d250e6095
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-26'
 needs_review:
   introduction: use "Stimme" instead of "Abstimmung" for "vote"
 ---
@@ -58,9 +58,11 @@ Du kannst gewichtete Abstimmung in denselben Abstimmungstypen mit [anonymer Stim
 1. Aktiviere in Schritt 1 (**Details**) sowohl **Stimmabgaben sind anonym** als auch **Gewichtete Abstimmung verwenden**.
 2. Wähle in Schritt 2 (**Abstimmende**) aus, wer abstimmen darf.
 3. Wähle in Schritt 3 (**Öffnen & beenden**) **Als Entwurf speichern (später öffnen)**, wenn du einzelne Stimmgewichte abweichend von den Standardwerten deiner Gruppe anpassen musst.
-4. Öffne im Entwurf der Abstimmung **Abstimmende verwalten**, um einzelne Stimmgewichte anzupassen oder Abstimmende zu entfernen, und wähle dann **Abstimmung öffnen**.
+4. Öffne im Entwurf der Abstimmung **Abstimmende verwalten**, um einzelne Stimmgewichte anzupassen, Abstimmende zu entfernen oder die Liste der Abstimmenden vor Beginn der Stimmabgabe zur Überprüfung zu exportieren, und wähle dann **Abstimmung öffnen**.
 
 Sobald die Stimmabgabe beginnt, werden die Stimmgewichte dauerhaft gesperrt und jede Stimme wird direkt zu den gewichteten Summen hinzugerechnet, statt als einzelner Stimmzettel gespeichert zu werden. Das Ergebnis zeigt nur die gewichteten Summen, ohne die Anzahl der Abstimmenden pro Option.
+
+Du kannst in **Abstimmende verwalten** weiterhin Abstimmende hinzufügen, während eine anonyme gewichtete Abstimmung geöffnet ist. Alle nach dem Öffnen hinzugefügten Abstimmenden erhalten ihr aktuelles Stimmgewicht aus der Gruppe (oder `1`, wenn sie kein Gruppenmitglied sind), und dieses Stimmgewicht kann danach in der Abstimmung nicht mehr geändert werden. Wenn jemand der Gruppe nach Beginn der Stimmabgabe beitritt und ein individuelles Stimmgewicht benötigt, lege das Stimmgewicht auf der Seite **Mitglieder** der Gruppe fest, bevor du die Person zur Abstimmung hinzufügst, und lasse **Stimmen auch an Personen vergeben, die dieser Gruppe später beitreten** deaktiviert, damit sie nicht automatisch mit einem Stimmgewicht von `1` hinzugefügt wird.
 
 Wähle **Abstimmende verwalten** und anschließend das Stimmgewicht neben dem Namen einer Person, um deren Stimmgewicht zu ändern, oder wähle **Alle Stimmgewichte festlegen**, um die Stimmgewichte aller Abstimmenden zu ändern. Du kannst das Stimmgewicht jedes Mitglieds aus der Gruppe übernehmen oder allen denselben Wert geben. Abstimmende, die keine Gruppenmitglieder sind, erhalten ein Stimmgewicht von `1`. Bei anonymen gewichteten Abstimmungen können die Stimmgewichte nur vor Beginn der Stimmabgabe geändert werden.
 
@@ -77,7 +79,7 @@ Bei namentlichen Abstimmungen zeigt das Ergebnis die ungewichteten und die gewic
 
 Bei anonymen gewichteten Abstimmungen zeigt das Ergebnis nur die gewichteten Summen und Prozentwerte, sodass die Anzahl der Abstimmenden pro Option nicht mit den gewichteten Summen kombiniert werden kann, um einzelne Abstimmende zu identifizieren. Bei Abstimmungen der Typen Punktabstimmung und Rangfolge werden außerdem keine Durchschnittswerte pro Option angezeigt; Bewertungsabstimmungen behalten gewichtete Durchschnittswerte bei.
 
-Das Diagramm zeigt das gewichtete Ergebnis. Wähle eine Spaltenüberschrift, um stattdessen die Werte dieser Spalte im Diagramm anzuzeigen. Bei namentlichen Abstimmungen sieht jede Person, die die Stimmen sehen kann, auch das Stimmgewicht jeder abstimmenden Person. Bei anonymen Abstimmungen können Admins das Stimmgewicht aller Abstimmenden sehen und alle Abstimmenden sehen ihr eigenes Stimmgewicht.
+Das Diagramm zeigt das gewichtete Ergebnis. Wähle eine Spaltenüberschrift, um stattdessen die Werte dieser Spalte im Diagramm anzuzeigen. Bei namentlichen Abstimmungen sieht jede Person, die die Stimmen sehen kann, auch das Stimmgewicht jeder abstimmenden Person. Bei beendeten anonymen gewichteten Abstimmungen sehen alle Gruppenmitglieder, Abstimmenden und Admins der Abstimmung das gesperrte Stimmgewicht aller Abstimmenden, sobald genügend verschiedene Abstimmende teilgenommen haben, sodass alle die Summen prüfen können; unterhalb dieser Schwelle sehen alle Abstimmenden nur ihr eigenes Stimmgewicht. Unter [Abstimmungsergebnisse prüfen](/en/user_manual/polls/auditing_results) erfährst du, wie du vergebene, abgegebene und nicht abgegebene Stimmgewichte überprüfen kannst.
 
 Bei Abstimmungen der Typen Vorschlag und Mehrfachauswahl zeigt **Nicht abgestimmt** unter **Abstimmungsbeiträge** die Anzahl der Personen, die noch nicht abgestimmt haben, und unter **Gewichtete Stimmen** deren gesamtes Stimmgewicht. Diese Spalten und **% des Stimmgewichts der Stimmberechtigten** berücksichtigen im Diagramm auch diejenigen, die noch nicht abgestimmt haben. Bei **% des abgegebenen Stimmgewichts** bleibt **Nicht abgestimmt** leer und wird im Diagramm nicht berücksichtigt.
 

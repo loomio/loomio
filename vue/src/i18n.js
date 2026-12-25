@@ -7,8 +7,11 @@ const clientLocales = import.meta.glob([
   '!/../config/locales/client.en.yml'
 ])
 const dateLocales = import.meta.glob([
-  '/node_modules/date-fns/locale/*/index.js',
-  '!/node_modules/date-fns/locale/en-US/index.js'
+  '/node_modules/date-fns/locale/*.js',
+  '!/node_modules/date-fns/locale/en-US.js',
+  '!/node_modules/date-fns/locale/cdn*.js',
+  '!/node_modules/date-fns/locale/index.js',
+  '!/node_modules/date-fns/locale/types.js',
 ])
 import defaultLocale from 'date-fns/locale/en-US';
 
@@ -57,7 +60,7 @@ export async function loadLocaleMessages(i18n, locale) {
   }
 
   if (locale != 'en') {
-    const dateLocaleKey = `/node_modules/date-fns/locale/${dateFnsLocale(locale)}/index.js`
+    const dateLocaleKey = `/node_modules/date-fns/locale/${dateFnsLocale(locale)}.js`
     const clientLocaleKey = `../config/locales/client.${loomioLocale(locale)}.yml`
 
     if (!dateLocales[dateLocaleKey]){

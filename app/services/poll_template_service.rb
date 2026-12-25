@@ -1,14 +1,33 @@
 class PollTemplateService
+  LEGACY_DEFAULT_KEYS = %w[
+    check
+    consent
+    consensus
+    majority
+    poll
+    meeting
+    event
+    dot_vote
+    score
+    ranked_choice
+    stv
+  ].freeze
+
   def self.group_templates(group:)
+    defaults = default_templates(group: group)
+    default_keys = defaults.map(&:key)
+    extras = built_in_templates.reject { |template| template.key == 'question' || default_keys.include?(template.key) }
+
     group.poll_templates.kept.to_a.concat(
-      default_templates.map do |template|
-        template.position = group.poll_template_positions.fetch(template.key, 999)
+      defaults.each_with_index.map do |template, index|
+        template.position = group.poll_template_positions.fetch(template.key, index)
         template.group_id = group.id
         template.hidden_at = Time.current if group.hidden_poll_templates.include?(template.key)
+        template.example = false
         template
       end
     ).concat(
-      public_example_templates.map do |template|
+      extras.map do |template|
         template.group_id = group.id
         template.example = true
         template
@@ -16,12 +35,26 @@ class PollTemplateService
     )
   end
 
-  def self.default_templates
-    build_templates_from(AppConfig.poll_templates.reject { |_key, attrs| attrs['example'] })
+  def self.default_templates(group: nil)
+    config = if group&.legacy_default_poll_templates?
+      AppConfig.poll_templates.select { |key, _| LEGACY_DEFAULT_KEYS.include?(key) }
+    else
+      AppConfig.poll_templates.reject { |_key, attrs| attrs['example'] }
+    end
+
+    build_templates_from(config).each { |template| template.example = false }
   end
 
   def self.example_templates
     build_templates_from(AppConfig.poll_templates.select { |_key, attrs| attrs['example'] })
+  end
+
+  def self.built_in_templates
+    build_templates_from(AppConfig.poll_templates)
+  end
+
+  def self.gallery_templates
+    build_templates_from(AppConfig.poll_templates.reject { |_key, attrs| attrs['gallery'] == false })
   end
 
   def self.public_example_templates
@@ -44,6 +77,7 @@ class PollTemplateService
       end
 
       raw_attrs.each_pair do |key, value|
+        next if key == 'gallery'
         if key.match /_i18n$/
           attrs[key.gsub(/_i18n$/, '')] = value.is_a?(Array) ? value.map {|v| I18n.t(v)} : I18n.t(value)
         else

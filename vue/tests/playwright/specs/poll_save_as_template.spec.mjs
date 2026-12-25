@@ -22,10 +22,11 @@ for (const [state, params] of [
 
     const form = page.locator('.poll-template-form');
     const help = form.locator('.poll-template-form__help');
-    await expect(help).toContainText('Templates let anyone in your group reuse');
+    await expect(help).toContainText('Settings and options have been copied from your poll');
     await expect(help.locator('a')).toHaveAttribute('href', /\/en\/user_manual\/polls\/poll_templates/);
     await expect(form.locator('.poll-template-form-fields__process-name input')).toHaveValue('Article proposal');
-    await expect(form.locator('.poll-template-form-fields__title input')).toHaveValue('Article proposal');
+    await expect(form.locator('.poll-template-form-fields__title input')).toHaveValue('');
+    await expect(form.locator('.poll-template-form-fields__title-placeholder input')).toHaveValue('Article proposal');
     await expect(form.locator('.tags-field__input')).toContainText('Consent');
     await expect(form.locator('.tags-field__input')).toContainText('Significant decisions');
     await expect(form.locator('.poll-template-form-fields__details')).toContainText('Proposed article changes');
@@ -48,6 +49,7 @@ for (const [state, params] of [
     const pollForm = page.locator('.poll-common-form');
     await expect(pollForm).toContainText('I support these changes');
     await expect(pollForm).toContainText('These changes need revision');
+    await pollForm.locator('.poll-common-form-fields__title input').fill('Next article proposal');
     await pollForm.locator('.poll-common-form__submit').click();
     await issuePrefilledVoters(page);
     await expect(page.locator('.topic-header .tags-display')).toContainText('Consent');

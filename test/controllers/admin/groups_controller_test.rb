@@ -53,6 +53,9 @@ class Admin::GroupsControllerTest < ActionController::TestCase
       assert_match(/value="Warn and discard"|>Warn and discard<\/button>/, forms.first.to_html)
       assert_includes forms.first["data-confirm"], "Group admins will be emailed."
     end
+    assert_select "form[action=?]", mark_as_spam_admin_group_path(@group) do |forms|
+      assert_match(/value="Mark as spam"|>Mark as spam<\/button>/, forms.first.to_html)
+    end
     assert_includes response.body, "It can be restored at any time because automatic permanent deletion is disabled."
     assert_select 'form[action=?] input[name="_method"][value="delete"]', admin_group_path(@group), count: 0
 
@@ -228,6 +231,34 @@ class Admin::GroupsControllerTest < ActionController::TestCase
 
     assert @group.reload.discarded?
     assert_includes flash[:notice], "eligible for permanent deletion after 90 days."
+  end
+
+  test "admin can mark a group as spam" do
+    sign_in @admin
+    spammer = User.create!(name: "Spammer", email: "spam-admin-#{SecureRandom.hex(4)}@example.com")
+    spam_group = Group.create!(name: "Spammy Group", creator: spammer)
+    spam_group.add_admin!(spammer)
+
+    assert_enqueued_with(job: DeactivateUserWorker, args: [ spammer.id, @admin.id ]) do
+      post :mark_as_spam, params: { id: spam_group.id }
+    end
+
+    assert_redirected_to admin_group_path(spam_group)
+    assert spam_group.reload.discarded?
+    assert_equal "spam", spam_group.admin_tags
+    assert_includes flash[:notice], "Group marked as spam and discarded."
+    assert_includes flash[:notice], "Creator scheduled for deactivation."
+  end
+
+  test "non-admin cannot mark a group as spam" do
+    sign_in users(:user)
+
+    assert_no_enqueued_jobs(only: DeactivateUserWorker) do
+      post :mark_as_spam, params: { id: @group.id }
+    end
+
+    assert_redirected_to dashboard_path
+    assert @group.reload.kept?
   end
 
   test "admin can render the user export report" do

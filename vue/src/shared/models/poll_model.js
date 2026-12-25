@@ -47,6 +47,10 @@ export default class PollModel extends BaseModel {
       details: '',
       detailsFormat: 'html',
       voteCountCast: 0,
+      voteWeightEligible: null,
+      voteWeightCast: null,
+      voteWeightUncast: null,
+      voteWeightNoneOfTheAbove: null,
       defaultDurationInDays: null,
       specifiedVotersOnly: false,
       pollOptionNames: [],
@@ -171,6 +175,10 @@ export default class PollModel extends BaseModel {
     }
     clone.voteCountCast = null;
     clone.voteCountUncast = null;
+    clone.voteWeightEligible = null;
+    clone.voteWeightCast = null;
+    clone.voteWeightUncast = null;
+    clone.voteWeightNoneOfTheAbove = null;
     return clone;
   }
 
@@ -205,6 +213,8 @@ export default class PollModel extends BaseModel {
     attrs.tags = this.createdTopicItem().tags.slice();
     attrs.groupId = this.groupId;
     attrs.processName = this.title;
+    attrs.title = null;
+    attrs.titlePlaceholder = this.title;
     // Polls may leave election settings implicit; templates store their defaults.
     ['stvSeats', 'stvMethod', 'stvQuota'].forEach(name => attrs[name] = this[name] ?? template[name]);
     const openingAt = this.openedAt || this.openingAt;

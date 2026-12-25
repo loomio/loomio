@@ -5,8 +5,8 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -23,8 +23,8 @@ generated:
   while-voting-is-open: 51b81ca0eb9261f0
   votes-cannot-be-changed: b9f263f8ab80980b
   why-anonymous-votes-do-not-have-reasons: debca661221b57d3
-  results-and-exports: b392f967ea464201
-  participation-verification: b9c6b6ef7f251154
+  results-and-exports: 4567ab193d7cdde6
+  participation-verification: a6f109caa69985be
   reminders: e17e0f0c3511d637
   what-coordinators-and-administrators-can-see: 3c1a25ce8cc4aee2
   limits-of-anonymous-voting: 63c883af93685405
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 73b217a487dfed7d
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -114,9 +114,9 @@ Deltakere kan fortsatt diskutere avstemningen i tråden den tilhører. Disse kom
 
 Etter at avstemningen er lukket, beregner Loomio resultatet fra stemmene som er atskilt fra velgerne, og viser de samlede tallene for den aktuelle avstemningstypen.
 
-Loomio publiserer ikke stemme-ID-er, innsendingsrekkefølge eller innsendingsdato og -klokkeslett. Eksport av avstemninger inneholder bare samlede resultat, uten en rad for hver stemme. Det eneste unntaket er et lukket STV-valg, som kan eksporteres i BLT-format for ny opptelling. En BLT-eksport viser rangeringene av kandidatene (gruppert når flere stemmesedler er like) uten velgernes identitet eller metadata om stemmesedlene.
+Loomio publiserer ikke stemme-ID-er, innsendingsrekkefølge eller innsendingsdato og -klokkeslett. CSV- og XLSX-eksporter av avstemninger inneholder samlede resultat og deltakerlisten over velgere med stemmerett i stedet for en rad for hver stemme. Det eneste unntaket er et lukket STV-valg, som også kan eksporteres i BLT-format for ny opptelling. En BLT-eksport viser rangeringene av kandidatene (gruppert når flere stemmesedler er like) uten velgernes identitet eller metadata om stemmesedlene. Se [Kontrollere avstemningsresultat](/en/user_manual/polls/auditing_results) for trinnvise instruksjoner for verifisering.
 
-Når [vektet avstemning](/en/user_manual/polls/weighted_voting) også er aktivert for en anonym avstemning, kan du legge til velgere, justere individuelle vekter eller fjerne velgere i **Administrer velgere** før avstemningen åpner. Så snart avstemningen åpner, låses vektene permanent, og hver innsending legges direkte til de vektede totalene for hvert alternativ i stedet for å lagres som en individuell stemmeseddel. Etter at avstemningen er lukket, viser resultatet bare vektede totaler, uten antall velgere per alternativ.
+Når [vektet avstemning](/en/user_manual/polls/weighted_voting) også er aktivert for en anonym avstemning, kan du justere individuelle vekter eller fjerne velgere i **Administrer velgere** før avstemningen åpner. Så snart avstemningen åpner, låses stemmevektene permanent, og hver innsending legges direkte til de vektede totalene for hvert alternativ i stedet for å lagres som en individuell stemmeseddel; eventuelle velgere som legges til mens avstemningen er åpen, får sin gjeldende stemmevekt i gruppen (eller `1` hvis de ikke er medlem av gruppen). Etter at avstemningen er lukket, viser resultatet bare vektede totaler, uten antall velgere per alternativ.
 
 En anonym avstemning kan ikke gjenåpnes etter at den er lukket.
 
@@ -130,7 +130,7 @@ Velg **Se stemmer** for å se listen. Den viser alltid hvem som hadde stemmerett
 
 ![Deltakerlisten Se stemmer i en lukket anonym avstemning som viser velgere med stemmerett uten å avsløre valgene deres](anonymous_view_votes.png)
 
-Gruppemedlemmer og avstemningens velgere ser også når hver person ble med i gruppen, og hvem som inviterte dem. Gruppeadministratorer ser også e-postadresser, slik at de kan skille mellom personer med samme navn. I vektede anonyme avstemninger ser administratorer vekten til hver velger, og hver velger ser sin egen vekt.
+Gruppemedlemmer og avstemningens velgere ser også når hver person ble med i gruppen, og hvem som inviterte dem. Gruppeadministratorer ser også e-postadresser, slik at de kan skille mellom personer med samme navn. I lukkede vektede anonyme avstemninger, når deltakelsesgrensen er nådd, ser gruppemedlemmer, avstemningens velgere og avstemningens administratorer den låste vekten til hver velger, slik at alle i gruppen kan verifisere de vektede summene; under denne grensen ser hver velger bare sin egen vekt.
 
 Fordi alle som kan se resultatet, kan se hvem som stemte, kan et ensidig resultat avsløre hvordan folk stemte. Hvis for eksempel alle stemmene er Enig, var alle som stemte, enige.
 

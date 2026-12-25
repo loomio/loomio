@@ -2312,6 +2312,18 @@ es:
     reuse_voting_options_and_settings: Las plantillas permiten a cualquiera de tu grupo reutilizar opciones de voto, explicaciones y ajustes. Revisa el contenido de ejemplo antes de guardar y elige la plantilla al crear una nueva encuesta
     export_xlsx: Exportar resultados (XLSX)
     export_csv: Exportar resultados (CSV)
+    poll_template_gallery: Galería de plantillas de encuesta
+    poll_template_gallery_hint: Elige una plantilla para iniciar una encuesta, o añade una copia a tu grupo para personalizarla
+    poll_template_gallery_use_hint: Elige una plantilla para iniciar una encuesta
+    custom_templates: Plantillas personalizadas
+    custom_templates_hint: Plantillas creadas por tu grupo. Las plantillas quitadas se quedan aquí para que puedas volver a añadirlas o eliminarlas.
+    custom_templates_use_hint: Plantillas creadas por tu grupo
+    browse_more_templates: Explorar más plantillas
+    add_to_group: Añadir al grupo
+    in_your_group: En tu grupo
+    default_templates_info: Estas son las plantillas de encuesta de tu grupo. Haz clic en una para iniciar una votación, o edita una plantilla para adaptarla al proceso de tu grupo.
+    default_templates_gallery_info: 'Hay más formas de votar en Loomio: explora la Galería de plantillas de encuesta para probarlas o añadirlas.'
+    save_poll_as_template_hint: Se copiaron los ajustes y opciones de tu encuesta. Dale un nombre reutilizable a la plantilla y reemplaza los detalles específicos de esa decisión.
   poll_common_attachment_form:
     label: Adjuntos
   poll_common_add_option:
@@ -2505,6 +2517,13 @@ es:
     stance: Votar
     participation_records_restricted: Podrás ver quiénes participaron una vez finalizada la votación
     vote_weight: Peso del voto %{weight}
+    voters_summary_label: Votantes
+    vote_weight_summary_label: Peso del voto
+    issued_cast_uncast: "%{issued} asignados · %{cast} emitidos · %{uncast} sin votar"
+    none_of_the_above_weight: "(%{weight} ninguno de los anteriores)"
+    added_after_open_count: "%{count} añadidos tras abrir la votación"
+    added_after_open: Añadido tras abrir
+    how_to_audit_results: Auditar resultados
   poll_common_set_outcome_panel:
     enter_outcome: Poner el resultado
     poll_type: Este %{poll_type} se ha cerrado. Tómate el tiempo para considerar los resultados y luego comparte una conclusión para que las personas sepan lo que sucederá a continuación.
@@ -2643,6 +2662,7 @@ es:
     pct_of_assigned_vote_weight_must_participate: Debe participar el %{pct}% del peso total del voto asignado
     more_than_pct_of_eligible_vote_weight_must_participate: Debe participar más del %{pct}% del peso del voto elegible
     more_than_pct_of_eligible_voters_must_participate: Más del %{pct}% de los votantes elegibles debe participar
+    pct_vote_weight_participation_totals: "%{num} de %{total} votos emitidos · %{weight_cast} de %{weight_eligible} de peso del voto (%{pct}%)"
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3220,6 +3240,9 @@ es:
     add_voters_before_opening: Añade al menos un votante antes de abrir la votación
     voting_opened: Votación abierta
     voting_scheduled: Votación programada
+    total_issued_vote_weight: 'Peso del voto total: %{weight}'
+    export_voters_xlsx: Exportar lista de votantes (XLSX)
+    export_voters_csv: Exportar lista de votantes (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Esto muestra quién tenía derecho a votar. Solo se muestra si cada persona votó cuando han votado al menos %{count} personas.
     see_votes_if_quorum_reached: Si la votación se ha cerrado y se ha alcanzado el quórum, podrás ver quién emitió tu voto.
@@ -3234,6 +3257,7 @@ es:
     voted: Votó
     not_voted: No votó
     email_addresses_only_for_group_admins: Las direcciones de correo electrónico solo se muestran a los administradores del grupo.
+    participation_status_and_weights_require_min_votes: Aquí se muestra quién podía votar. Si cada persona votó y el peso del voto individual solo se muestran cuando al menos %{count} personas hayan votado.
   comment_reply_form:
     aria_label: Añadir una respuesta
   discussion_template:

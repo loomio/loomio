@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
-  results: dedcfb0984f2df8e
+  use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
+  results: f42cf4ba1a8fe022
 generated:
   introduction: 293d7f7aee47e6d3
   set-members-vote-weights: 9320a72bba146ed6
-  use-weighted-voting-in-a-poll: a11d885f1e65435b
-  results: 23c4064068b7274e
+  use-weighted-voting-in-a-poll: 41e867a87d84ed99
+  results: ed6eefd611f42d97
 title: Gewogen stemmen
 title_source: 0b971991dfcacbab
 title_generated: ae4290c895e6ff10
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-26'
 ---
 
 <!-- translation-section: introduction -->
@@ -56,9 +56,11 @@ Je kunt gewogen stemmen combineren met [anoniem stemmen](/en/user_manual/polls/a
 1. Schakel in stap 1 (**Details**) zowel **Stemmen zijn anoniem** als **Gewogen stemmen gebruiken** in.
 2. Kies in stap 2 (**Kiezers**) wie er gaat stemmen.
 3. Selecteer in stap 3 (**Openen & sluiten**) **Opslaan als concept (later openen)** als je individuele stemgewichten wilt aanpassen ten opzichte van de standaardwaarden van jouw groep.
-4. Open **Kiezers beheren** in de conceptpeiling om individuele stemgewichten aan te passen of kiezers te verwijderen, en selecteer daarna **Stemmen openen**.
+4. Open **Kiezers beheren** in de conceptpeiling om individuele stemgewichten aan te passen, kiezers te verwijderen of de kiezerslijst te exporteren ter controle voordat het stemmen begint, en selecteer daarna **Stemmen openen**.
 
 Zodra het stemmen begint, worden de stemgewichten permanent vergrendeld en wordt elke stem direct opgeteld bij de gewogen totalen in plaats van als een individuele stem te worden opgeslagen. De resultaten tonen alleen de gewogen totalen, zonder het aantal kiezers per optie.
+
+Je kunt nog steeds kiezers toevoegen in **Kiezers beheren** terwijl een anonieme gewogen peiling open is. Elke kiezer die na het openen wordt toegevoegd, krijgt het huidige groepsstemgewicht (of `1` als diegene geen lid van de groep is), en dat stemgewicht kan daarna niet meer in de peiling worden gewijzigd. Als iemand na het openen van het stemmen lid wordt van de groep en een aangepast stemgewicht nodig heeft, stel dan het stemgewicht in op de pagina **Leden** van de groep voordat je diegene aan de peiling toevoegt, en laat **Geef ook stemmen aan mensen die later lid worden van deze groep** uitgevinkt, zodat diegene niet automatisch met een stemgewicht van `1` wordt toegevoegd.
 
 Selecteer **Kiezers beheren** en vervolgens het stemgewicht naast de naam van een kiezer om dat stemgewicht te wijzigen, of selecteer **Alle stemgewichten instellen** om de stemgewichten van iedereen te wijzigen. Je kunt het stemgewicht van elk lid uit de groep kopiëren of iedereen dezelfde waarde geven. Kiezers die geen lid van de groep zijn, krijgen een stemgewicht van `1`. Bij anonieme gewogen peilingen kunnen stemgewichten alleen worden gewijzigd voordat het stemmen begint.
 
@@ -75,7 +77,7 @@ Bij peilingen op naam tonen de resultaten de ongewogen en gewogen totalen naast 
 
 Bij anonieme gewogen peilingen tonen de resultaten alleen de gewogen totalen en percentages, zodat het aantal kiezers per optie niet kan worden gecombineerd met de gewogen totalen om individuele kiezers te identificeren. Bij peilingen van de typen Puntenverdeling en Ranking worden ook geen gemiddelden per optie getoond; Beoordelingspeilingen behouden gewogen gemiddelden.
 
-De grafiek toont het gewogen resultaat. Selecteer een kolomkop om die kolom in de grafiek weer te geven. Bij peilingen op naam kan iedereen die de stemmen kan zien het stemgewicht van elke kiezer zien. Bij anonieme peilingen kunnen admins het stemgewicht van elke kiezer zien en kan elke kiezer het eigen stemgewicht zien.
+De grafiek toont het gewogen resultaat. Selecteer een kolomkop om die kolom in de grafiek weer te geven. Bij peilingen op naam kan iedereen die de stemmen kan zien het stemgewicht van elke kiezer zien. Bij gesloten anonieme gewogen peilingen ziet, zodra voldoende verschillende kiezers hebben deelgenomen, elk groepslid, elke kiezer in de peiling en elke peilingadmin het vergrendelde stemgewicht van elke kiezer zodat iedereen de totalen kan controleren; onder die drempel ziet elke kiezer alleen het eigen stemgewicht. Zie [Peilingresultaten controleren](/en/user_manual/polls/auditing_results) voor hoe je toegekende, uitgebrachte en niet-uitgebrachte stemgewichten kunt controleren.
 
 Bij peilingen van de typen Voorstel en Meerkeuze toont **Niet gestemd** het aantal kiezers dat nog niet heeft gestemd onder **Stemmen** en hun totale stemgewicht onder **Gewogen stemmen**. Deze kolommen en **% van het stemgerechtigde stemgewicht** nemen mensen die nog niet hebben gestemd mee in de grafiek. Bij **% van het uitgebrachte stemgewicht** blijft **Niet gestemd** leeg en wordt het niet meegenomen in de grafiek.
 

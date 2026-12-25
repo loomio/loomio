@@ -1,40 +1,40 @@
 ---
 title: Propostas e enquetes
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-24'
 sections:
-  introduction: 640ab07f1e7726c6
-  find-the-right-help: bd9296ff081edb45
-  proposals: c1bb3deef645e2ba
-  polls: 915aa88e895d0ead
-  start-a-proposal-or-poll: 5890626db6dcbb68
+  introduction: 164db121636f8db1
+  find-the-right-help: 17f35d4c70d59bbd
+  proposals: f09914c54888eb34
+  polls: b3b8ea3247a88d2d
+  start-a-proposal-or-poll: 3538d7a13b3ee6eb
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
-  what-happens-next: 7fe113c92c0a58bd
+  what-happens-next: 7fa075e931949bfc
   1-create-it: 19db3c1d68033d95
-  2-voting-opens: 31e946df9b500622
+  2-voting-opens: 7cc75c609d3e5dfb
   3-people-vote: '069db19b5ab54df8'
   4-it-closes: c25309b65cbd7a63
-  5-share-an-outcome: c4395042da03a5b8
+  5-share-an-outcome: 789d41ef214005da
 generated:
-  introduction: 0e19c4496e3b162d
-  find-the-right-help: 7b9561a97afbe650
-  proposals: d5aa93cc7c794ec1
-  polls: 1859dad09e21bd04
-  start-a-proposal-or-poll: 6249174107e14824
+  introduction: ea4418928e16c8a1
+  find-the-right-help: 1a31ee62a6780557
+  proposals: 74587ae31b9a62e2
+  polls: b10814d71df25499
+  start-a-proposal-or-poll: ee45f4b32a05ab3b
   choose-whether-to-use-a-discussion: 82b1898585e5d6ad
   in-a-discussion: 6c71f1e7047c8d12
   without-a-discussion: ac49e159e3e97c3a
-  what-happens-next: 5d6dcfbe18796f63
+  what-happens-next: ce6b23d3a7dabb7f
   1-create-it: 85fec150271de7a9
-  2-voting-opens: 9f87c374d13ae79e
+  2-voting-opens: 2b7f4748d2887cf0
   3-people-vote: 9432f74e9b13011f
   4-it-closes: 4712a125d7bdeb60
-  5-share-an-outcome: 96c5e84b1f82a8d8
+  5-share-an-outcome: f909c6ded17cd2dd
 title_source: d45b4ba3cb7a27cb
 title_generated: 841343fc302f1038
 ---
@@ -43,55 +43,61 @@ title_generated: 841343fc302f1038
 
 # Propostas e enquetes
 
-Propostas e enquetes coletam respostas estruturadas de um grupo. Use-as para testar uma ideia, tomar uma decisão, definir prioridades, agendar uma reunião ou eleger representantes.
+Cada proposta e enquete no Loomio segue o mesmo fluxo de trabalho básico: você apresenta uma questão com um prazo, o Loomio notifica os eleitores e envia lembretes antes de a votação encerrar, as pessoas votam e explicam seus motivos e, quando a votação é encerrada, você compartilha uma conclusão.
+
+O que muda de uma decisão para outra são duas coisas:
+
+- **Métodos de votação** definem como as pessoas respondem e como os resultados são calculados — seja confirmando apoio a um curso de ação, escolhendo em uma lista, encontrando um horário de reunião, avaliando, classificando, distribuindo pontos ou realizando uma eleição.
+- **Modelos de enquete** combinam um método de votação com configurações reutilizáveis — como o texto de exemplo do título, os detalhes da orientação, as opções de resposta, a duração, os lembretes e o quórum — para que seu grupo possa salvar seus próprios processos de decisão e reutilizá-los de forma consistente.
 
 <!-- translation-section: find-the-right-help -->
 
 ## Encontre a ajuda adequada
 
-Estas partes do manual respondem a diferentes perguntas:
-
 | Se você quer… | Leia… |
 |---|---|
-| Escolher o que os participantes devem expressar | [Propostas](../proposals/) ou [Enquetes](../proposal_types/) |
-| Usar um modelo específico de proposta | [Verificação de opinião](../proposals/sense_check/), [Aconselhamento](../proposals/advice/), [Consentimento](../proposals/consent/) ou [Consenso](../proposals/consensus/) |
-| Configurar os modelos disponíveis para um grupo | [Modelos de enquete](../poll_templates/) |
-| Facilitar uma decisão desde a discussão até a conclusão | [Tomar decisões](/guides/making-decisions/) |
-
-Um **método de votação** define como as pessoas respondem e como os resultados são calculados. Um **modelo de enquete** é uma configuração reutilizável baseada em um método de votação, com instruções, opções e configurações predefinidas. Um **processo de decisão** pode usar uma discussão e vários modelos antes de o grupo chegar a uma conclusão.
+| Confirmar apoio a um curso de ação | [Propostas](/en/user_manual/polls/proposals) |
+| Escolher outro método de votação | [Enquetes](/en/user_manual/polls/proposal_types) |
+| Usar um modelo de governança específico | [Verificação de opinião](/en/user_manual/polls/proposals/sense_check), [Aconselhamento](/en/user_manual/polls/proposals/advice), [Consentimento](/en/user_manual/polls/proposals/consent) ou [Consenso](/en/user_manual/polls/proposals/consensus) |
+| Salvar, editar ou organizar modelos para o seu grupo | [Modelos de enquete](/en/user_manual/polls/poll_templates) |
+| Facilitar uma decisão da discussão à conclusão | [Tomar decisões](/en/guides/making_decisions) |
 
 <!-- translation-section: proposals -->
 
 ## Propostas
 
-Uma proposta pede que as pessoas respondam a uma declaração ou a um curso de ação. O Loomio inclui modelos para finalidades comuns:
+Uma [Proposta](/en/user_manual/polls/proposals) pede que as pessoas respondam a um curso de ação usando posições definidas e motivos opcionais. Como as pessoas podem levantar preocupações e atualizar seu voto enquanto a votação está aberta, você pode aprimorar uma proposta durante o processo em vez de apenas contar votos no final.
 
-- [Verificação de opinião](../proposals/sense_check/) reúne reações iniciais;
-- [Aconselhamento](../proposals/advice/) reúne contribuições para quem vai tomar uma decisão;
-- [Consentimento](../proposals/consent/) verifica se há objeções fundamentadas; e
-- [Consenso](../proposals/consensus/) busca um acordo coletivo.
+Novos grupos começam com **Proposta** (Concordo, Me abstenho, Discordo). A **Galeria de modelos de enquete** também inclui modelos de proposta prontos para métodos comuns de governança:
 
-Consulte [Propostas](../proposals/) para compará-las.
+- [Verificação de opinião](/en/user_manual/polls/proposals/sense_check) reúne feedback inicial antes de se comprometer com uma decisão;
+- [Consentimento](/en/user_manual/polls/proposals/consent) testa se uma proposta é segura para ser experimentada sem objeções relevantes;
+- [Consenso](/en/user_manual/polls/proposals/consensus) busca um acordo coletivo em todo o grupo; e
+- **Maioria** usa Sim, Me abstenho e Não com um quórum integrado de 50% e limite de maioria.
+
+Consulte [Propostas](/en/user_manual/polls/proposals) para compará-las.
 
 <!-- translation-section: polls -->
 
 ## Enquetes
 
-Use uma enquete quando os participantes precisarem selecionar opções, informar disponibilidade, confirmar presença em um evento, distribuir pontos, avaliar opções, classificar preferências ou votar em uma eleição:
+Além de propostas, o Loomio inclui métodos de votação para escolher opções, agendar, priorizar e realizar eleições. Cada método de votação é apresentado em sua própria página:
 
-- [Múltipla escolha](../choose/) identifica opções populares;
-- [Enquete de horário](../meeting_polls/) identifica quando as pessoas estão disponíveis;
-- [Confirmação de presença em evento](../events/) agenda um evento e confirma quem vai comparecer;
-- [Enquete de distribuição](../allocate/) distribui uma quantidade limitada de pontos;
-- [Enquete de avaliação](../score/) avalia cada opção em uma escala;
-- [Enquete de classificação](../rank/) identifica uma ordem geral de preferência; e
-- [Eleição](../stv/) elege um ou mais vencedores usando o Voto Único Transferível (STV).
+- [Múltipla escolha](/en/user_manual/polls/choose) permite que as pessoas escolham uma ou mais opções de uma lista;
+- [Enquete de horário](/en/user_manual/polls/meeting_polls) identifica quando as pessoas estão disponíveis em diferentes fusos horários;
+- [Enquete de classificação](/en/user_manual/polls/rank) ordena as opções por preferência do grupo;
+- [Enquete de avaliação](/en/user_manual/polls/score) avalia cada opção em uma escala numérica;
+- [Enquete de distribuição](/en/user_manual/polls/allocate) distribui um orçamento limitado de pontos para revelar prioridades;
+- [Eleição](/en/user_manual/polls/stv) elege um ou mais vencedores usando o Voto Único Transferível (STV); e
+- [Confirmação de presença em evento](/en/user_manual/polls/events) agenda um evento e confirma quem vai comparecer.
 
-Consulte [Enquetes](../proposal_types/) para compará-las.
+Consulte [Enquetes](/en/user_manual/polls/proposal_types) para compará-las.
 
 <!-- translation-section: start-a-proposal-or-poll -->
 
 ## Inicie uma proposta ou enquete
+
+Novos grupos começam com três modelos padrão — **Proposta**, **Múltipla escolha** e **Enquete de horário**. Selecione **Explorar mais modelos** para abrir a **Galeria de modelos de enquete** e testar ou adicionar outros métodos de votação e modelos de governança.
 
 <!-- translation-section: choose-whether-to-use-a-discussion -->
 
@@ -123,7 +129,7 @@ Se você criar uma discussão e uma enquete ao mesmo tempo apenas para realizar 
 
 ## Do início à conclusão
 
-Uma proposta ou enquete passa por estas etapas.
+Cada proposta e enquete passa pelas mesmas cinco etapas.
 
 <!-- translation-section: 1-create-it -->
 
@@ -141,7 +147,7 @@ Nada é salvo nem enviado até você concluir a etapa 3.
 
 ### 2. Antes da abertura da votação (rascunho ou agendada)
 
-Se você salvar uma enquete como rascunho ou agendá-la para depois, as pessoas que podem ler a conversa conseguem vê-la, mas ainda não podem votar. Antes de a votação abrir, você pode colaborar nos detalhes, alterar configurações como a votação anônima e adicionar ou remover eleitores ou ajustar os pesos dos votos em [Gerenciar eleitores](../manage_voters/). Selecione **Abrir votação** ou **Abertura e encerramento** quando estiver pronto para começar.
+Se você salvar uma enquete como rascunho ou agendá-la para depois, as pessoas que podem ler a conversa conseguem vê-la, mas ainda não podem votar. Antes de a votação abrir, você pode colaborar nos detalhes, alterar configurações como a votação anônima e adicionar ou remover eleitores ou ajustar os pesos dos votos em [Gerenciar eleitores](/en/user_manual/polls/manage_voters). Selecione **Abrir votação** ou **Abertura e encerramento** quando estiver pronto para começar.
 
 <!-- translation-section: 3-people-vote -->
 
@@ -162,5 +168,7 @@ A enquete é encerrada automaticamente no horário de encerramento, ou um admin 
 Quando a enquete é encerrada, o Loomio pede aos admins da conversa que compartilhem uma conclusão. A conclusão informa o que foi decidido e o que acontecerá a seguir. Ela aparece acima dos resultados, sendo a primeira coisa que as pessoas leem. Ao publicá-la, você pode notificar as pessoas. Elas recebem um e-mail com os resultados e a conclusão.
 
 Você também pode definir uma **Data de revisão**. Nessa data, o Loomio lembra você de revisar a decisão.
+
+Se o formato e as configurações da enquete funcionaram bem para o seu grupo, selecione **Salvar como modelo** para reutilizar essa configuração em decisões futuras. Consulte [Modelos de enquete](/en/user_manual/polls/poll_templates).
 
 ![Uma conclusão publicada para o Winter Safety and Racing Protocol com uma data de revisão](outcome_published.png)

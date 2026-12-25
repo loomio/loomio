@@ -2309,6 +2309,18 @@ de:
     reuse_voting_options_and_settings: Mit Vorlagen können alle in deiner Gruppe Optionen, Erklärungen und Einstellungen wiederverwenden. Prüfe die Beispielinhalte vor dem Speichern und wähle dann die Vorlage, wenn du eine neue Abstimmung startest
     export_xlsx: Ergebnis exportieren (XLSX)
     export_csv: Ergebnis exportieren (CSV)
+    poll_template_gallery: Abstimmungsvorlagen-Galerie
+    poll_template_gallery_hint: Wähle eine Vorlage, um eine Abstimmung zu starten, oder füge deiner Gruppe eine Kopie hinzu, um sie anzupassen
+    poll_template_gallery_use_hint: Wähle eine Vorlage, um eine Abstimmung zu starten
+    custom_templates: Eigene Vorlagen
+    custom_templates_hint: Vorlagen, die deine Gruppe erstellt hat. Entfernte Vorlagen bleiben hier, damit du sie wieder hinzufügen oder löschen kannst.
+    custom_templates_use_hint: Vorlagen, die deine Gruppe erstellt hat
+    browse_more_templates: Weitere Vorlagen ansehen
+    add_to_group: Zur Gruppe hinzufügen
+    in_your_group: In deiner Gruppe
+    default_templates_info: Das sind die Abstimmungsvorlagen deiner Gruppe. Klicke auf eine, um eine Abstimmung zu starten, oder bearbeite eine Vorlage passend zum Prozess deiner Gruppe.
+    default_templates_gallery_info: Es gibt noch weitere Möglichkeiten, auf Loomio abzustimmen — durchsuche die Abstimmungsvorlagen-Galerie, um sie auszuprobieren oder hinzuzufügen.
+    save_poll_as_template_hint: Einstellungen und Optionen wurden aus deiner Abstimmung kopiert. Gib der Vorlage einen wiederverwendbaren Namen und ersetze Details, die nur für diese Entscheidung gelten.
   poll_common_attachment_form:
     label: Arbeitsmaterialien
   poll_common_add_option:
@@ -2504,6 +2516,13 @@ de:
     stance: Stimme
     participation_records_restricted: Du kannst nach Schließung der Abstimmung sehen, wer teilgenommen hat
     vote_weight: Stimmgewicht %{weight}
+    voters_summary_label: Abstimmende
+    vote_weight_summary_label: Stimmgewicht
+    issued_cast_uncast: "%{issued} vergeben · %{cast} abgegeben · %{uncast} noch nicht abgestimmt"
+    none_of_the_above_weight: "(%{weight} Keine der genannten)"
+    added_after_open_count: "%{count} nach Beginn der Abstimmung hinzugefügt"
+    added_after_open: Nach Beginn hinzugefügt
+    how_to_audit_results: Ergebnis prüfen
   poll_common_set_outcome_panel:
     enter_outcome: Abstimmungsergebnis eingeben
     poll_type: Dieser %{poll_type} wurde geschlossen. Nimm dir Zeit, über die Ergebnisse nachzudenken und teile dann ein Ergebnis mit, damit die Leute wissen, was als nächstes passieren wird.
@@ -2642,6 +2661,7 @@ de:
     pct_of_assigned_vote_weight_must_participate: "%{pct}% des gesamten zugewiesenen Stimmgewichts müssen abgegeben werden"
     more_than_pct_of_eligible_vote_weight_must_participate: Mehr als %{pct}% des Stimmgewichts der Stimmberechtigten müssen abgegeben werden
     more_than_pct_of_eligible_voters_must_participate: Mehr als %{pct}% der Stimmberechtigten müssen teilnehmen
+    pct_vote_weight_participation_totals: "%{num} von %{total} Stimmen abgegeben · %{weight_cast} von %{weight_eligible} Stimmgewicht (%{pct}%)"
   poll_meeting_chart_panel:
     total: Gesamt
   poll_remove_vote:
@@ -3219,6 +3239,9 @@ de:
     voting_scheduled: Abstimmung geplant
     anonymous_weighted_voting_note: Bei anonymen Stimmen zeigt das Ergebnis nur gewichtete Summen und die Stimmgewichte werden ab Beginn der Stimmabgabe gesperrt. Eindeutige oder hohe Stimmgewichte können dennoch zeigen, wie einzelne Personen gestimmt haben.
     custom_weights_draft_hint: Um eigene Stimmgewichte vor Beginn der Stimmabgabe festzulegen, wähle im nächsten Schritt „Als Entwurf speichern“.
+    total_issued_vote_weight: 'Gesamtstimmgewicht: %{weight}'
+    export_voters_xlsx: Liste der Abstimmenden exportieren (XLSX)
+    export_voters_csv: Liste der Abstimmenden exportieren (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Hier wird angezeigt, wer teilnahmeberechtigt war. Ob die einzelnen Personen abgestimmt haben, wird nur angezeigt, wenn mindestens %{count} Personen abgestimmt haben.
     see_votes_if_quorum_reached: Wenn die Abstimmung beendet ist und das Quorum erreicht ist, siehst du, wer seine Stimme abgegeben hat.
@@ -3233,6 +3256,7 @@ de:
     voted: Abgestimmt
     not_voted: Nicht abgestimmt
     email_addresses_only_for_group_admins: E-Mail-Adressen werden nur Gruppenadministratoren angezeigt.
+    participation_status_and_weights_require_min_votes: Dies zeigt, wer stimmberechtigt war. Ob jemand abgestimmt hat und einzelne Stimmgewichte werden erst angezeigt, wenn mindestens %{count} Personen abgestimmt haben.
   comment_reply_form:
     aria_label: Eine Antwort hinzufügen
   discussion_template:

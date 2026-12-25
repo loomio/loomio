@@ -511,6 +511,9 @@ fi:
       disagree_prompt: Miten tätä ehdotusta voitaisiin parantaa, jotta voisitte tukea sitä?
       abstain_meaning: Päätös olla äänestämättä tai äänestämättä jättäminen.
       abstain_prompt: Miksi pidättäydytte äänestämästä tai ette tunne voivanne äänestää tästä päätöksestä?
+      process_subtitle_v2: Äänestä toimesta Samaa mieltä, Pidättäydyn tai Eri mieltä
+      process_introduction_v2: <p><strong>Ehdotusta</strong> käytetään vahvistamaan tuki toimintatavalle tai tuomaan esiin, mitä on parannettava ennen kuin ryhmä voi tukea sitä. Osallistujat äänestävät Samaa mieltä, Pidättäydyn tai Eri mieltä ja voivat jakaa kantansa perustelut.</p><p>Pelkän lopullisen ääntenlaskun sijaan äänestyksen aikana esiin nostetut huolet auttavat hiomaan ehdotusta matkan varrella ja tekemään vahvemman päätöksen. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Lue lisää ehdotuksista</a>.</p>
+      details_v2: "<h3><strong>Mikä päätös teidän täytyy tehdä?</strong></h3><p></p><h3><strong>Miksi tämä on tärkeää?</strong></h3><p></p><h3><strong>Mitä pyydät ihmisiä tekemään?</strong></h3><p></p><p>Kerro kantasi ja perustelusi. Jos olet eri mieltä, selitä mikä pitäisi muuttua, jotta voisit tukea tätä.</p>"
     advice:
       process_subtitle: Pyydä neuvoa päätöksestä, jonka sinun on tehtävä
       process_introduction: <p>Pyydä neuvoa päätöksessäsi asianosaisten tai muiden asiantuntijoiden kanssa, jotta voit tehdä organisaatiollesi paremman päätöksen.</p><ul><li><p> Neuvonta auttaa sinua tekemään parempia päätöksiä organisaatiollesi.</p></li><li><p> Edistä ihmissuhteita, oppimismahdollisuuksia ja monipuolista panosta.</p></li><li><p> Kannusta aloitteellisuutta ja luovuutta ja tee työstä nautinnollisempaa.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Lue lisää neuvontaprosessista</u></a> .</p>
@@ -629,6 +632,8 @@ fi:
       details: <h3 id="what-is-this-poll-about"><strong>Mistä tässä kyselyssä on kyse?</strong></h3><p></p><h3 id="why-is-this-important"> <strong>Miksi tämä on tärkeää?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"> <strong>Mitä pyydät ihmisiä tekemään?</strong></h3><p></p><p> Valitse mieleisesi vaihtoehto tai vaihtoehdot.</p>
       process_subtitle_v2: Mittaa suosiota yksi- tai monivalintakyselyllä
       process_introduction_v2: <p><strong>Monivalinta</strong> auttaa sinua löytämään suosituimman vaihtoehdon. Osallistujat valitsevat listasta — voit määrittää, valitsevatko he yhden vai useita vaihtoehtoja.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Lue lisää monivalinnasta</a>.</p>
+      title_v2: Minkä nimen annamme uudelle tilalle?
+      process_subtitle_v3: Valitse yksi tai useampi vaihtoehto luettelosta
     score_poll:
       process_subtitle: Mittaa kunkin vaihtoehdon kannatusaste
       process_introduction: <p>Käytä Score-kyselyä, kun haluat kyselyllä selvittää ihmisten toiveita, mieltymyksiä tai kiinnostusta kutakin vaihtoehtoa kohtaan.</p><p> <span>Osallistujia pyydetään arvioimaan kutakin vaihtoehtoa ja antamaan sille pistemäärä siirtämällä liukusäädintä asteikolla.</span></p><p> <span>Tulokset näytetään graafisesti yhdessä taulukon kanssa, joka näyttää kunkin vaihtoehdon kokonaispisteet, keskipisteet ja äänestäjien lukumäärän.</span></p><p> Lisäasetuksiin kuuluvat "Äänet ovat anonyymejä" ja "Näytä vaihtoehdot satunnaisessa järjestyksessä" – näitä käytetään yleisesti pisteytyskyselyssä äänestysvinouman vähentämiseksi.</p><p> <a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Lue lisää Score-kyselystä</a> .</p>
@@ -691,6 +696,7 @@ fi:
       no_meaning: En tue tätä ehdotusta
       no_prompt: Miksi ette tue tätä ehdotusta?
       outcome_statement: "<p>Kiitos osallistumisestasi tähän enemmistöäänestykseen.</p>"
+      process_introduction_v2: "<p><strong>Enemmistö</strong> sopii suoraviivaisiin päätöksiin, joissa tarvitaan selkeä raja — osallistujat äänestävät Kyllä, Pidättäydyn tai Ei, ja ehdotus menee läpi, kun päätösvaltaisuus täyttyy ja yli puolet Kyllä/Ei-äänistä on Kyllä. Pidättäytymiset lasketaan mukaan päätösvaltaisuuteen laimentamatta tulosta.</p><p>Päätöksissä, joissa on tärkeää käsitellä huolia ja löytää yhteinen pohja, harkitse Ehdotusta, Suostumusta tai Konsensusta.</p>"
     stv:
       title: Valitse komitean jäsenet
       details: <h3 id="what-is-this-election-about"><strong>Mistä näissä vaaleissa on kyse?</strong></h3><p></p><h3 id="how-many-seats"> <strong>Kuinka monta paikkaa täytetään?</strong></h3><p></p><h3 id="who-are-the-candidates"> <strong>Keitä ehdokkaat ovat?</strong></h3><p></p><p> Äänestä vetämällä ehdokkaita haluamaasi järjestykseen. Sija 1 on suosikkiehdokkaasi. Voit asettaa ehdokkaita järjestykseen niin monta tai niin vähän kuin haluat.</p>

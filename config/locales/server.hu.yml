@@ -519,6 +519,9 @@ hu:
       disagree_prompt: Hogyan lehetne ezt a javaslatot úgy javítani, hogy támogatni tudja?
       abstain_meaning: Ha nem szavaznak, vagy nem tudnak szavazni erről a döntésről.
       abstain_prompt: Miért tartózkodik, vagy miért nem érzi magát képesnek szavazni erről a döntésről?
+      process_subtitle_v2: 'Szavazz egy lépésről: Egyetértek, Tartózkodom vagy Nem értek egyet'
+      process_introduction_v2: <p>A <strong>Javaslat</strong> egy cselekvési terv támogatottságának megerősítésére szolgál, vagy arra, hogy felszínre hozza, min kell javítani, mielőtt a csoport támogatni tudná. A résztvevők az Egyetértek, Tartózkodom vagy Nem értek egyet lehetőségekkel szavaznak, és megoszthatják álláspontjuk indoklását.</p><p>Ahelyett, hogy a végén csak a szavazatokat számolnátok össze, a szavazás során felmerülő aggályok alapján menet közben finomíthatod a javaslatot, így erősebb döntés születhet. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Tudj meg többet a Javaslatokról</a>.</p>
+      details_v2: "<h3><strong>Milyen döntést kell meghoznotok?</strong></h3><p></p><h3><strong>Miért fontos ez?</strong></h3><p></p><h3><strong>Mit kérsz a résztvevőktől?</strong></h3><p></p><p>Oszd meg az álláspontod és az indoklásod. Ha nem értesz egyet, írd le, minek kellene változnia ahhoz, hogy támogatni tudd.</p>"
     advice:
       process_subtitle: Kérjen tanácsot egy döntéssel kapcsolatban, amit meg kell hoznia
       process_introduction: <p>Kérjen tanácsot a meghozandó döntéssel kapcsolatban, kérje ki az érintettek vagy a szakértelemmel rendelkező személyek tanácsait, hogy jobb döntést hozhasson szervezete számára.</p><ul><li><p> A tanácsadás segít jobb döntéseket hozni a szervezete számára.</p></li><li><p> Támogasd a kapcsolatokat, a tanulási lehetőségeket és a sokszínű véleménynyilvánítást.</p></li><li><p> Ösztönözze a kezdeményezőkészséget és a kreativitást, és tegye a munkát élvezetesebbé.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Tudjon meg többet a tanácsadási folyamatról</u></a> .</p>
@@ -637,6 +640,8 @@ hu:
       details: <h3 id="what-is-this-poll-about"><strong>Miről szól ez a szavazás?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miért fontos ez?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mit kérsz az emberektől?</strong></h3><p></p><p>Válaszd ki a neked tetsző lehetősége(ke)t.</p>
       process_subtitle_v2: Népszerűség mérése egy- vagy feleletválasztós szavazással
       process_introduction_v2: <p>A <strong>Feleletválasztós</strong> segít megtalálni a legnépszerűbb lehetőséget. A résztvevők egy listából választanak — beállíthatod, hogy egy vagy több lehetőséget választhassanak.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Olvass többet a Feleletválasztós szavazásról</a>.</p>
+      title_v2: Mi legyen az új tér neve?
+      process_subtitle_v3: Válassz ki egy vagy több lehetőséget egy listából
     score_poll:
       process_subtitle: Mérje fel az egyes lehetőségek támogatottságának mértékét
       process_introduction: <p>Használd a pontozást, ha szeretnéd felmérni, mennyire szeretnék, kedvelik vagy tartják érdekesnek az emberek az egyes lehetőségeket.</p><p><span>A résztvevők minden lehetőséget értékelnek, és egy csúszkát mozgatva pontszámot adnak nekik.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Olvass többet a pontozásról</a>.</p>
@@ -699,6 +704,7 @@ hu:
       no_meaning: Nem támogatom ezt a javaslatot
       no_prompt: Miért nem támogatja ezt a javaslatot?
       outcome_statement: "<p>Köszönöm, hogy részt vettél ebben a többségi szavazásban.</p>"
+      process_introduction_v2: "<p>A <strong>Többség</strong> olyan egyszerű döntésekhez való, amelyekhez egyértelmű küszöb kell — a résztvevők Igen, Tartózkodom vagy Nem szavazatot adnak le, a javaslat pedig akkor megy át, ha megvan a határozatképesség, és az Igen/Nem szavazatok több mint fele Igen. A tartózkodások beleszámítanak a határozatképességbe anélkül, hogy felhígítanák az eredményt.</p><p>Olyan döntésekhez, ahol fontos az aggályok átbeszélése és a közös nevező megtalálása, használd a Javaslat, a Beleegyezés vagy a Konszenzus folyamatot.</p>"
     stv:
       title: Bizottsági tagok megválasztása
       details: <h3 id="what-is-this-election-about"><strong>Miről is szól ez a választás?</strong></h3><p></p><h3 id="how-many-seats"> <strong>Hány helyet töltenek be?</strong></h3><p></p><h3 id="who-are-the-candidates"> <strong>Kik a jelöltek?</strong></h3><p></p><p> Szavazz úgy, hogy a jelölteket a kívánt sorrendbe húzod. Az 1. helyezett a legkedveltebb jelölt. Annyi jelöltet rangsorolhatsz, amennyit csak szeretnél.</p>

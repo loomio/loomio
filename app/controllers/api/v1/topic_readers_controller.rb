@@ -1,18 +1,13 @@
 class Api::V1::TopicReadersController < Api::V1::RestfulController
   def index
     @topic = load_and_authorize(:topic)
-    query = params[:query]
+    query = params[:query].presence
     instantiate_collection do |collection|
       collection = collection.where(topic_id: @topic.id)
       collection = collection.where(revoked_at: nil) if params[:active_only].present?
       if query
-        collection = collection.
-          joins('LEFT OUTER JOIN users on topic_readers.user_id = users.id').
-          where("users.name ilike :first OR
-                 users.name ilike :last OR
-                 users.email ilike :first OR
-                 users.username ilike :first",
-                 first: "#{query}%", last: "% #{query}%")
+        email_mode = current_user_is_topic_admin? ? :prefix : :none
+        collection = collection.joins(:user).merge(User.search(query, email: email_mode))
       end
       collection.order('topic_readers.id DESC')
     end
@@ -48,10 +43,15 @@ class Api::V1::TopicReadersController < Api::V1::RestfulController
     @topic_reader = TopicReader.find(params[:id])
   end
 
-  def default_scope(records = records_to_serialize)
+  def current_user_is_topic_admin?
     topic = @topic || @topic_reader&.topic
-    is_admin = topic ? topic.admins.exists?(current_user.id) : false
-    super(records).merge(include_email: is_admin)
+    return false unless topic && current_user.is_logged_in?
+
+    topic.admins.exists?(current_user.id)
+  end
+
+  def default_scope(records = records_to_serialize)
+    super(records).merge(include_email: current_user_is_topic_admin?)
   end
 
   def accessible_records

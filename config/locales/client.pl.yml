@@ -2301,6 +2301,18 @@ pl:
     reuse_voting_options_and_settings: Szablony pozwalają każdej osobie w twojej grupie ponownie użyć opcji ankiety, objaśnień i ustawień. Sprawdź przykładową treść przed zapisaniem, a potem wybierz szablon przy tworzeniu nowej ankiety
     export_xlsx: Eksportuj wyniki (XLSX)
     export_csv: Eksportuj wyniki (CSV)
+    poll_template_gallery: Galeria szablonów ankiet
+    poll_template_gallery_hint: Wybierz szablon, aby rozpocząć ankietę, lub dodaj kopię do swojej grupy, aby go dostosować
+    poll_template_gallery_use_hint: Wybierz szablon, aby rozpocząć ankietę
+    custom_templates: Własne szablony
+    custom_templates_hint: Szablony utworzone przez Twoją grupę. Usunięte szablony zostają tutaj, więc możesz dodać je z powrotem lub usunąć.
+    custom_templates_use_hint: Szablony utworzone przez Twoją grupę
+    browse_more_templates: Przeglądaj więcej szablonów
+    add_to_group: Dodaj do grupy
+    in_your_group: W Twojej grupie
+    default_templates_info: To szablony ankiet Twojej grupy. Kliknij jeden, aby rozpocząć głosowanie, lub edytuj szablon, aby dopasować go do procesu swojej grupy.
+    default_templates_gallery_info: W Loomio jest więcej sposobów głosowania — przejrzyj Galerię szablonów ankiet, aby je wypróbować lub dodać.
+    save_poll_as_template_hint: Skopiowano ustawienia i opcje z Twojej ankiety. Nadaj szablonowi uniwersalną nazwę i zastąp szczegóły dotyczące tamtej decyzji.
   poll_common_attachment_form:
     label: Załączniki
   poll_common_add_option:
@@ -2496,6 +2508,13 @@ pl:
     stance: Głosować
     participation_records_restricted: Po zakończeniu głosowania możesz zobaczyć, kto wziął udział
     vote_weight: Waga głosu %{weight}
+    voters_summary_label: Głosujący
+    vote_weight_summary_label: Waga głosu
+    issued_cast_uncast: "%{issued} wydanych · %{cast} oddanych · %{uncast} nie głosowali"
+    none_of_the_above_weight: "(%{weight} żaden z powyższych)"
+    added_after_open_count: "%{count} dodano po otwarciu głosowania"
+    added_after_open: Dodano po otwarciu
+    how_to_audit_results: Audyt wyników
   poll_common_set_outcome_panel:
     enter_outcome: Wprowadź wynik
     poll_type: Ta ankieta %{poll_type} została zamknięta. Poświęć trochę czasu na rozważenie wyników, a następnie podziel się wynikami, aby ludzie wiedzieli, co będzie dalej.
@@ -2634,6 +2653,7 @@ pl:
     pct_of_assigned_vote_weight_must_participate: Oddane głosy muszą stanowić %{pct}% łącznej przydzielonej wagi głosów
     more_than_pct_of_eligible_vote_weight_must_participate: Oddane głosy muszą stanowić ponad %{pct}% wagi głosów uprawnionych głosujących
     more_than_pct_of_eligible_voters_must_participate: Ponad %{pct}% uprawnionych głosujących musi wziąć udział
+    pct_vote_weight_participation_totals: "%{num} z %{total} oddanych głosów · %{weight_cast} z %{weight_eligible} wagi głosu (%{pct}%)"
   poll_meeting_chart_panel:
     total: W sumie
   poll_remove_vote:
@@ -3211,6 +3231,9 @@ pl:
     add_voters_before_opening: Dodaj co najmniej jedną osobę głosującą przed otwarciem głosowania
     voting_opened: Głosowanie otwarte
     voting_scheduled: Głosowanie zaplanowane
+    total_issued_vote_weight: 'Łączna waga głosów: %{weight}'
+    export_voters_xlsx: Eksportuj listę głosujących (XLSX)
+    export_voters_csv: Eksportuj listę głosujących (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Pokazuje, kto był uprawniony do głosowania. Informacja o tym, czy poszczególne osoby zagłosowały, jest wyświetlana tylko wtedy, gdy zagłosowały co najmniej %{count} osoby.
     see_votes_if_quorum_reached: Jeśli głosowanie zostało zamknięte i osiągnięto kworum, zobaczysz, kto oddał głos.
@@ -3225,6 +3248,7 @@ pl:
     voted: Zagłosował(a)
     not_voted: Nie zagłosował(a)
     email_addresses_only_for_group_admins: Adresy e-mail są widoczne tylko dla administratorów grup
+    participation_status_and_weights_require_min_votes: Tu widać osoby uprawnione do głosowania. Informacja, kto oddał głos, oraz indywidualne wagi głosów są widoczne dopiero, gdy zagłosuje co najmniej %{count} osób.
   comment_reply_form:
     aria_label: Dodaj odpowiedź
   discussion_template:

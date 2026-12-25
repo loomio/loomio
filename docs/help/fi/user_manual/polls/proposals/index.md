@@ -1,20 +1,20 @@
 ---
 title: Ehdotukset
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-24'
 sections:
-  introduction: 297e20744e537220
-  choose-a-proposal-template: 0d1f310b460d4997
-  other-proposal-templates: 21ac5a295b8832ab
-  proposal-records: ef0d886d3db7a5d1
+  introduction: bd9d82822aa9cdd4
+  choose-a-proposal-template: b6c73a7072ff059a
+  other-proposal-templates: 31eb743559d81531
+  proposal-records: 1659491a27848394
 generated:
-  introduction: 7550c2ee45344399
-  choose-a-proposal-template: 5898b4220b3fa2c9
-  other-proposal-templates: 0a6fa061a2455b7b
-  proposal-records: 434138d15486a949
+  introduction: cad9b65af42bc175
+  choose-a-proposal-template: 02c8ad05d5576f41
+  other-proposal-templates: 9de8b7a881e1c924
+  proposal-records: 66cb4bb9a888bead
 title_source: 834cfc1ee23734e1
 title_generated: b4570fda2785d575
 ---
@@ -23,33 +23,36 @@ title_generated: b4570fda2785d575
 
 # Ehdotukset
 
-Ehdotus pyytää ihmisiä ottamaan kantaa väitteeseen tai toimintatapaan. Osallistujat valitsevat ennalta määritellyn vastausvaihtoehdon ja voivat perustella äänensä. Käytä ehdotusta palautteen keräämiseen, neuvojen pyytämiseen, vastaväitteiden tunnistamiseen tai kannatuksen selvittämiseen.
+Ehdotusta käytetään toimintatavan kannatuksen varmistamiseen tai sen selvittämiseen, mitä on parannettava ennen kuin ryhmä voi tukea sitä. Osallistujat valitsevat määritellyn kannan ja voivat selittää perustelunsa.
 
-Tämä osio auttaa sinua valitsemaan ja käyttämään Loomion oletusarvoisia ehdotusmalleja. Kun haluat käydä läpi koko prosessin keskustelusta ehdotuksiin, muutosehdotuksiin ja johtopäätökseen, käytä [päätöksenteko-oppaita](/guides/making-decisions/). Jos haluat muuttaa ryhmäsi käytettävissä olevia malleja, katso [Kyselymallit](../poll_templates/).
+Sen sijaan, että äänet vain laskettaisiin lopussa, äänestyksen aikana esiin nostetut huolenaiheet antavat sinun hioa ehdotusta matkan varrella ja päätyä vahvempaan päätökseen. Uudet ryhmät aloittavat **Ehdotus**-mallilla (Samaa mieltä, Pidättäydyn, Eri mieltä) ja voivat lisätä muita hallintomalleja **Kyselymalligalleria**-näkymästä. Jos haluat käydä läpi koko prosessin keskustelusta ehdotuksiin, muutosehdotuksiin ja johtopäätökseen, katso [Päätösten tekeminen](/en/guides/making_decisions). Jos haluat mukauttaa tai lisätä malleja ryhmällesi, katso [Kyselymallit](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## Valitse ehdotusmalli
+## Ehdotusmallit
 
-| Malli | Mitä se kysyy | Käytä sitä, kun… |
+Loomion **Kyselymalligalleria** sisältää valmiita ehdotusmalleja yleisiin päätöksentekomenetelmiin:
+
+| Malli | Vastausvaihtoehdot | Käytä sitä, kun… |
 |---|---|---|
-| [Tunnustelu](sense_check/) | Onko suunta oikea? | Ideaa kehitetään vielä |
-| [Neuvot](advice/) | Mitä neuvoja päätöksentekijän tulisi ottaa huomioon? | Henkilö tai tiimi vastaa päätöksestä |
-| [Suostumus](consent/) | Onko tätä turvallista kokeilla, vai onko siihen perusteltu vastaväite? | Ryhmä käyttää suostumukseen perustuvaa päätöksentekoa |
-| [Konsensus](consensus/) | Mikä on kantasi tähän ehdotukseen? | Ryhmä etsii yhteisesti hyväksyttävää ratkaisua |
+| **Ehdotus** *(oletus)* | Samaa mieltä, Pidättäydyn, Eri mieltä | Haluat varmistaa toimintatavan kannatuksen tai tuoda huolenaiheet esiin |
+| [Tunnustelu](/en/user_manual/polls/proposals/sense_check) | Näyttää hyvältä, Voisi olla parempi, Kaipaa uudelleenajattelua | Idea on vasta muotoutumassa ja haluat varhaista palautetta |
+| [Suostumus](/en/user_manual/polls/proposals/consent) | Suostumus, Vastaväite | Ryhmä etenee, ellei joku esitä perusteltua vastaväitettä |
+| [Konsensus](/en/user_manual/polls/proposals/consensus) | Samaa mieltä, Pidättäydyn, Eri mieltä, Veto | Ryhmä etsii kaikkien osallistujien yhteistä konsensusta |
+| **Enemmistö** | Kyllä, Pidättäydyn, Ei | Tarvitset muodollisen äänestyksen, jossa on 50 %:n päätösvaltaisuus ja enemmistöraja |
 
 ![Ehdotusmallien valitsin, jossa näkyvät Tunnustelu, Neuvot, Suostumus ja Konsensus](proposal_templates_list.png)
 
-Valitse malli, jonka vastausvaihtoehdot sopivat kysymykseen, johon tarvitset vastauksen. Kunkin mallin sivulla kerrotaan sen käyttötarkoituksista, asetuksista, äänestyslomakkeesta ja tuloksista.
+Valitse malli, jonka vastausvaihtoehdot sopivat kysymykseen, johon tarvitset vastauksen. **Ehdotus**- ja **Enemmistö**-malleissa **Pidättäydy äänestämästä** lasketaan mukaan päätösvaltaisuuteen laimentamatta aktiivisten äänten osuutta.
 
 <!-- translation-section: other-proposal-templates -->
 
-## Muut ehdotusmallit
+## Ehdotusten mukauttaminen ryhmällesi
 
-Loomio tarjoaa myös muita malleja, kuten Ehdotus, Kannatuksen asteet ja Enemmistö. Osa on aluksi piilotettu. Ryhmän ylläpitäjät voivat ottaa ne käyttöön tai luoda ryhmän omiin termeihin ja sääntöihin sopivan mallin [Kyselymallit](../poll_templates/)-sivulla.
+Valitse **Aloita äänestys** -valikosta **Selaa lisää malleja** kokeillaksesi mitä tahansa mallia **Kyselymalligalleria**-näkymässä, tai valitse **Lisää ryhmään** mukauttaaksesi kopion ryhmällesi. Voit myös järjestää oikean ehdotuksen, muokata sen vaihtoehtoja tai asetuksia tarpeen mukaan ja valita **Tallenna mallina** säilyttääksesi toimivan kokonaisuuden. Katso lisävaihtoehtoja sivuilta [Kyselymallit](/en/user_manual/polls/poll_templates) tai [Neuvot](/en/user_manual/polls/proposals/advice).
 
 <!-- translation-section: proposal-records -->
 
 ## Ehdotuksen dokumentointi
 
-Äänet ja perustelut päivittyvät ehdotuksen ollessa avoinna, ja osallistujat voivat muuttaa vastaustaan. Kun ehdotus on suljettu, julkaise [johtopäätös](../outcomes/), jossa kerrot päätöksen tai seuraavan vaiheen. Keskustelu, ehdotus, äänet, perustelut ja johtopäätös dokumentoivat, miten ryhmä päätyi päätökseensä.
+Äänet ja perustelut päivittyvät ehdotuksen ollessa avoinna, ja osallistujat voivat muuttaa vastaustaan (ellei kysely ole anonyymi). Kun ehdotus on suljettu, julkaise johtopäätös, jossa kerrot päätöksen tai seuraavan vaiheen. Keskustelu, ehdotus, äänet, perustelut ja johtopäätös dokumentoivat, miten ryhmä päätyi päätökseensä.

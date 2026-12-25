@@ -13,7 +13,8 @@ export default {
     return {
       pollTemplate: null,
       group: null,
-      sourceProcessName: null
+      sourceProcessName: null,
+      fromPoll: false
     };
   },
 
@@ -44,6 +45,7 @@ export default {
           await Records.topicItems.fetch({params});
         }
         this.group = poll.group();
+        this.fromPoll = true;
         this.pollTemplate = poll.buildTemplate();
       }).catch(error => {
         EventBus.$emit('pageError', error);
@@ -86,7 +88,6 @@ export default {
               this.pollTemplate = Records.pollTemplates.find(key);
               if (this.pollTemplate) {
                 this.sourceProcessName = this.pollTemplate.processName;
-                this.pollTemplate.processName = null;
                 this.pollTemplate.groupId = this.group.id;
                 this.pollTemplate.example = false;
               } else {
@@ -113,5 +114,6 @@ export default {
         v-if="pollTemplate"
         :poll-template="pollTemplate"
         :source-process-name="sourceProcessName"
+        :from-poll="fromPoll"
       )
 </template>

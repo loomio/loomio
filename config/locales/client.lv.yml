@@ -2459,6 +2459,7 @@ lv:
     member_since: Dalībnieks kopš
     invited_by: Uzaicināja
     invited_on: Uzaicināts
+    participation_status_and_weights_require_min_votes: Šeit redzams, kuram bija tiesības balsot. Tas, vai katrs cilvēks balsoja, un individuālie balss svari tiek rādīti tikai tad, kad nobalsojuši vismaz %{count} cilvēki.
   decision_tools_card:
     choose_type: Izvēlies aptaujas veidu
     title: Vadīt
@@ -2671,6 +2672,18 @@ lv:
     no_voting: Tikai diskusijai, balsošana atspējota
     export_xlsx: Eksportēt rezultātus (XLSX)
     export_csv: Eksportēt rezultātus (CSV)
+    poll_template_gallery: Aptauju veidņu galerija
+    poll_template_gallery_hint: Izvēlies veidni, lai sāktu aptauju, vai pievieno kopiju savai grupai, lai to pielāgotu
+    poll_template_gallery_use_hint: Izvēlies veidni, lai sāktu aptauju
+    custom_templates: Pielāgotās veidnes
+    custom_templates_hint: Tavas grupas izveidotās veidnes. Noņemtās veidnes paliek šeit, lai vari tās pievienot atpakaļ vai izdzēst.
+    custom_templates_use_hint: Tavas grupas izveidotās veidnes
+    browse_more_templates: Pārlūkot citas veidnes
+    add_to_group: Pievienot grupai
+    in_your_group: Tavā grupā
+    default_templates_info: Šīs ir tavas grupas aptauju veidnes. Noklikšķini uz kādas, lai sāktu balsošanu, vai rediģē veidni atbilstoši grupas procesam.
+    default_templates_gallery_info: Loomio piedāvā arī citus balsošanas veidus — pārlūko Aptauju veidņu galeriju, lai tos izmēģinātu vai pievienotu.
+    save_poll_as_template_hint: Iestatījumi un varianti ir nokopēti no tavas aptaujas. Piešķir veidnei atkārtoti lietojamu nosaukumu un aizstāj detaļas, kas attiecas tikai uz to lēmumu.
   poll_common_attachment_form:
     label: Pielikumi
   poll_common_add_option:
@@ -2911,6 +2924,13 @@ lv:
     change_results_order: Mainīt rezultātu secību
     name_or_username: Vārds vai lietotājvārds
     vote_weight: Balss svars %{weight}
+    voters_summary_label: Balsotāji
+    vote_weight_summary_label: Balss svars
+    issued_cast_uncast: "%{issued} piešķirti · %{cast} nodoti · %{uncast} nav balsojuši"
+    none_of_the_above_weight: "(%{weight} neviens no variantiem)"
+    added_after_open_count: "%{count} pievienoti pēc balsošanas sākuma"
+    added_after_open: Pievienots pēc sākuma
+    how_to_audit_results: Rezultātu pārbaude
   poll_common_details_meta:
     opened: Atvērts
     opens: Atveras
@@ -3128,6 +3148,9 @@ lv:
     add_voters_before_opening: Pirms balsošanas atvēršanas pievieno vismaz vienu balsotāju
     voting_opened: Balsošana atvērta
     voting_scheduled: Balsošana ieplānota
+    total_issued_vote_weight: 'Kopējais balss svars: %{weight}'
+    export_voters_xlsx: Eksportēt balsotāju sarakstu (XLSX)
+    export_voters_csv: Eksportēt balsotāju sarakstu (CSV)
   poll_proposal_form:
     start_header: Sākt priekšlikumu
     edit_header: Rediģēt priekšlikumu
@@ -3238,6 +3261,7 @@ lv:
     quorum_reached: "%{pct}% kvorums ir sasniegts"
     more_than_pct_of_eligible_vote_weight_must_participate: Jāpiedalās vairāk nekā %{pct}% no balsstiesīgā balss svara
     more_than_pct_of_eligible_voters_must_participate: Jāpiedalās vairāk nekā %{pct}% no balsstiesīgajiem balsotājiem
+    pct_vote_weight_participation_totals: Nodotas %{num} no %{total} balsīm · %{weight_cast} no %{weight_eligible} balss svara (%{pct}%)
   poll_meeting_chart_panel:
     total: Kopā
   poll_remove_vote:

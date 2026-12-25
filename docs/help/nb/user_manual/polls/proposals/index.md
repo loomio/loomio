@@ -1,55 +1,58 @@
 ---
 sections:
-  introduction: 297e20744e537220
-  choose-a-proposal-template: 0d1f310b460d4997
-  other-proposal-templates: 21ac5a295b8832ab
-  proposal-records: ef0d886d3db7a5d1
+  introduction: bd9d82822aa9cdd4
+  choose-a-proposal-template: b6c73a7072ff059a
+  other-proposal-templates: 31eb743559d81531
+  proposal-records: 1659491a27848394
 generated:
-  introduction: 7bf11248e66e7f4b
-  choose-a-proposal-template: 7dc04d043490141b
-  other-proposal-templates: d9fe409e871d42e9
-  proposal-records: '083232acc5181fb3'
+  introduction: a1add43b7dbde1d6
+  choose-a-proposal-template: '0543918ef5470238'
+  other-proposal-templates: be0e926b8091deab
+  proposal-records: ceb35ac4eaad95a5
 title: Forslag
 title_source: 834cfc1ee23734e1
 title_generated: 4835d9a0247e818a
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-24'
 ---
 
 <!-- translation-section: introduction -->
 
 # Forslag
 
-Et forslag ber folk ta stilling til en påstand eller en planlagt handling. Deltakerne velger blant definerte svaralternativer og kan begrunne stemmen sin. Bruk et forslag til å samle tilbakemeldinger, be om råd, avdekke innvendinger eller undersøke om det er enighet.
+Et forslag brukes for å bekrefte støtte til en handlingsplan, eller for å avdekke hva som må forbedres før gruppen kan stille seg bak den. Deltakerne velger et definert standpunkt og kan forklare begrunnelsen sin.
 
-Denne delen hjelper deg med å velge og bruke Loomios standardmaler for forslag. Bruk [veiledningene for beslutningstaking](/guides/making-decisions/) for en fullstendig prosess med diskusjon, forslag, endringsforslag og konklusjon. Se [Avstemningsmaler](../poll_templates/) for å endre hvilke maler som er tilgjengelige for gruppen din.
+I stedet for bare å telle stemmer til slutt, lar bekymringer som tas opp mens avstemningen er åpen deg forbedre forslaget underveis og komme frem til en sterkere beslutning. Nye grupper starter med malen **Forslag** (Enig, Avstår, Uenig), og kan legge til andre styringsmaler fra **Galleri for avstemningsmaler**. For en fullstendig prosess med diskusjon, forslag, endringsforslag og konklusjon, se [Ta beslutninger](/en/guides/making_decisions). For å tilpasse eller legge til maler for gruppen din, se [Avstemningsmaler](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## Velg en forslagsmal
+## Forslagsmaler
 
-| Mal | Hva den spør om | Bruk den når… |
+Loomios **Galleri for avstemningsmaler** inneholder utvalgte forslagsmaler for vanlige beslutningsmetoder:
+
+| Mal | Svaralternativer | Bruk den når… |
 |---|---|---|
-| [Stemningssjekk](sense_check/) | Er dette på rett spor? | En idé fortsatt er under utvikling |
-| [Råd](advice/) | Hvilke råd bør beslutningstakeren vurdere? | En person eller et team har ansvaret for beslutningen |
-| [Samtykke](consent/) | Er dette trygt å prøve, eller finnes det en begrunnet innvending? | Gruppen tar beslutninger gjennom samtykke |
-| [Konsensus](consensus/) | Hva er ditt standpunkt til dette forslaget? | Gruppen søker felles enighet |
+| **Forslag** *(standard)* | Enig, Avstår, Uenig | Du vil bekrefte støtte til en handlingsplan eller avdekke bekymringer |
+| [Stemningssjekk](/en/user_manual/polls/proposals/sense_check) | Ser bra ut, Kan bli bedre, Bør tenkes gjennom på nytt | En idé fortsatt er under utvikling og du ønsker tidlige tilbakemeldinger |
+| [Samtykke](/en/user_manual/polls/proposals/consent) | Samtykke, Innvending | Gruppen går videre med mindre noen reiser en vesentlig innvending |
+| [Konsensus](/en/user_manual/polls/proposals/consensus) | Enig, Avstår, Uenig, Blokkerer | Gruppen søker felles enighet med alle involverte |
+| **Flertall** | Ja, Avstår, Nei | Du trenger en formell avstemning med 50 % kvorum og flertallskrav |
 
 ![Velger for forslagsmaler som viser Stemningssjekk, Råd, Samtykke og Konsensus](proposal_templates_list.png)
 
-Velg malen med svaralternativer som passer til spørsmålet du trenger svar på. Hver malside forklarer bruksområder, oppsett, stemmeskjema og resultat.
+Velg malen med svaralternativer som passer til spørsmålet du trenger svar på. I **Forslag** og **Flertall** teller **Avstår** med mot kvorum uten å vanne ut andelen aktive stemmer.
 
 <!-- translation-section: other-proposal-templates -->
 
-## Andre forslagsmaler
+## Tilpasse forslag for gruppen din
 
-Loomio tilbyr også maler som Forslag, Grader av enighet og Flertall. Noen er skjult i utgangspunktet. Gruppeadministratorer kan gjøre dem tilgjengelige eller lage en mal med gruppens egne begreper og regler via [Avstemningsmaler](../poll_templates/).
+Velg **Utforsk flere maler** fra **Start en avstemning** for å prøve hvilken som helst mal i **Galleri for avstemningsmaler**, eller velg **Legg til i gruppe** for å tilpasse en kopi for gruppen din. Du kan også kjøre et ekte forslag, justere alternativene eller innstillingene etter behov, og velge **Lagre som mal** for å ta vare på det som fungerte. Se [Avstemningsmaler](/en/user_manual/polls/poll_templates) eller [Råd](/en/user_manual/polls/proposals/advice) for flere alternativer.
 
 <!-- translation-section: proposal-records -->
 
 ## Dokumentasjon av forslag
 
-Stemmer og begrunnelser oppdateres mens forslaget er åpent, og deltakerne kan endre svaret sitt. Når det er lukket, publiser en [konklusjon](../outcomes/) som angir beslutningen eller neste steg. Diskusjonen, forslaget, stemmene, begrunnelsene og konklusjonen dokumenterer hvordan gruppen kom frem til beslutningen sin.
+Stemmer og begrunnelser oppdateres mens forslaget er åpent, og deltakerne kan endre svaret sitt (med mindre avstemningen er anonym). Når det er lukket, publiser en konklusjon som angir beslutningen eller neste steg. Diskusjonen, forslaget, stemmene, begrunnelsene og konklusjonen dokumenterer hvordan gruppen kom frem til beslutningen sin.

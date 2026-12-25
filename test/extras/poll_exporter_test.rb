@@ -191,4 +191,153 @@ class PollExporterTest < ActiveSupport::TestCase
     assert name.start_with?("poll-#{@poll.id}-#{@poll.key}-")
     assert name.end_with?(".blt")
   end
+
+  test "closed anonymous weighted export includes reconciled totals and role-scoped Voters sheet" do
+    @group.update!(is_visible_to_public: true, discussion_privacy_options: 'public_or_private')
+    voter_a = users(:user)
+    voter_b = users(:member_normal)
+    late_voter = users(:member_loud)
+    @group.membership_for(@admin).update!(weight: BigDecimal("3.5"))
+    @group.membership_for(voter_a).update!(weight: BigDecimal("1.5"))
+    @group.membership_for(voter_b).update!(weight: BigDecimal("2.0"))
+    @group.membership_for(late_voter).update!(weight: BigDecimal("4.0"))
+
+    poll = nil
+    travel_to Time.zone.parse("2026-12-20 10:00:00") do
+      poll = PollService.create(params: {
+        title: "AGM Resolution", poll_type: "proposal", group_id: @group.id, private: false,
+        anonymous: true, weighted_voting: true, specified_voters_only: true,
+        recipient_user_ids: [@admin.id, voter_a.id, voter_b.id],
+        poll_option_names: %w[agree disagree], closing_at: 5.days.from_now, notify_on_open: false
+      }, actor: @admin)
+      PollService.open(poll: poll, actor: @admin, params: { notify_recipients: false })
+    end
+
+    # Open anonymous poll cannot be exported via results export.
+    assert_raises(CanCan::AccessDenied) { PollExporter.new(poll, actor: @admin).to_csv }
+    assert_raises(CanCan::AccessDenied) { PollExporter.new(poll, actor: @admin).to_xlsx }
+
+    agree, disagree = poll.poll_options.order(:priority).to_a
+    travel_to Time.zone.parse("2026-12-20 11:00:00") do
+      PollService.invite(poll: poll, actor: @admin, params: { recipient_user_ids: [late_voter.id] })
+      [
+        [@admin, agree],
+        [voter_a, disagree],
+        [voter_b, agree]
+      ].each do |voter, opt|
+        AnonymousBallotService.create(
+          anonymous_ballot: poll.anonymous_ballots.build(anonymous_ballot_choices_attributes: [{ poll_option_id: opt.id, score: 1 }]),
+          actor: voter
+        )
+      end
+      PollService.close(poll: poll, actor: @admin)
+    end
+    poll.reload
+
+    # Group admin gets full reconciliation, emails, weights, vote_cast, and added_after_open.
+    admin_csv = CSV.parse(PollExporter.new(poll, actor: @admin).to_csv)
+    poll_headers = admin_csv[admin_csv.index(["poll"]) + 1]
+    poll_row = admin_csv[admin_csv.index(["poll"]) + 2]
+    assert_equal "11", poll_row[poll_headers.index("vote_weight_eligible")]
+    assert_equal "7", poll_row[poll_headers.index("vote_weight_cast")]
+    assert_equal "4", poll_row[poll_headers.index("vote_weight_uncast")]
+
+    voter_headers = admin_csv[admin_csv.index(["voters"]) + 1]
+    voter_rows = admin_csv[(admin_csv.index(["voters"]) + 2)..]
+    assert_includes voter_headers, "voter_email"
+    assert_includes voter_headers, "vote_cast"
+    assert_includes voter_headers, "vote_weight"
+    assert_includes voter_headers, "added_after_open"
+    cast_weight_sum = voter_rows.select { |r| r[voter_headers.index("vote_cast")] == "true" }
+                                .sum { |r| BigDecimal(r[voter_headers.index("vote_weight")]) }
+    uncast_weight_sum = voter_rows.select { |r| r[voter_headers.index("vote_cast")] == "false" }
+                                  .sum { |r| BigDecimal(r[voter_headers.index("vote_weight")]) }
+    assert_equal BigDecimal("7"), cast_weight_sum
+    assert_equal BigDecimal("4"), uncast_weight_sum
+    late_row = voter_rows.find { |r| r[voter_headers.index("voter_id")] == late_voter.id.to_s }
+    assert_equal "true", late_row[voter_headers.index("added_after_open")]
+
+    # Ordinary member gets weights & vote_cast (threshold met) without emails.
+    member_csv = CSV.parse(PollExporter.new(poll, actor: voter_a).to_csv)
+    member_headers = member_csv[member_csv.index(["voters"]) + 1]
+    assert_not_includes member_headers, "voter_email"
+    assert_includes member_headers, "vote_weight"
+    assert_includes member_headers, "vote_cast"
+
+    # Signed-out visitor on a public poll gets names & vote_cast only (no weights, emails, or details).
+    public_csv = CSV.parse(PollExporter.new(poll).to_csv)
+    public_headers = public_csv[public_csv.index(["voters"]) + 1]
+    assert_equal %w[voter_id voter_name vote_cast], public_headers
+
+    # XLSX uses "Voters" worksheet for anonymous polls.
+    xlsx_bytes = PollExporter.new(poll, actor: voter_a).to_xlsx
+    workbook_xml = nil
+    Zip::InputStream.open(StringIO.new(xlsx_bytes)) do |io|
+      while (entry = io.get_next_entry)
+        workbook_xml = io.read.force_encoding("UTF-8") if entry.name == "xl/workbook.xml"
+      end
+    end
+    %w[Poll Options Voters].each do |sheet_name|
+      assert_includes workbook_xml, "name=\"#{sheet_name}\""
+    end
+  end
+
+  test "pre-close voter roll export exposes electorate and weights to poll admins without participation status" do
+    voter_a = users(:user)
+    @group.membership_for(@admin).update!(weight: BigDecimal("5.25"))
+    @group.membership_for(voter_a).update!(weight: BigDecimal("2.75"))
+
+    poll = PollService.create(params: {
+      title: "Draft AGM Poll", poll_type: "proposal", group_id: @group.id,
+      anonymous: true, weighted_voting: true, specified_voters_only: true,
+      recipient_user_ids: [@admin.id, voter_a.id],
+      poll_option_names: %w[agree disagree], closing_at: 5.days.from_now, notify_on_open: false
+    }, actor: @admin)
+
+    # Non-admin and signed-out users cannot export the pre-close voter roll.
+    assert_raises(CanCan::AccessDenied) { PollExporter.new(poll, actor: voter_a).to_voters_csv }
+    assert_raises(CanCan::AccessDenied) { PollExporter.new(poll).to_voters_xlsx }
+
+    # Admin can export pre-open voter roll with weights.
+    csv = CSV.parse(PollExporter.new(poll, actor: @admin).to_voters_csv)
+    poll_headers = csv[csv.index(["poll"]) + 1]
+    poll_row = csv[csv.index(["poll"]) + 2]
+    assert_equal "2", poll_row[poll_headers.index("vote_count_eligible")]
+    assert_equal "8", poll_row[poll_headers.index("vote_weight_eligible")]
+    assert_not_includes poll_headers, "vote_count_cast"
+    assert_not_includes poll_headers, "vote_weight_cast"
+
+    voter_headers = csv[csv.index(["voters"]) + 1]
+    voter_rows = csv[(csv.index(["voters"]) + 2)..]
+    assert_includes voter_headers, "voter_email"
+    assert_includes voter_headers, "vote_weight"
+    assert_not_includes voter_headers, "vote_cast"
+    assert_equal BigDecimal("8"), voter_rows.sum { |r| BigDecimal(r[voter_headers.index("vote_weight")]) }
+
+    # After opening and casting a vote, voter roll still exposes zero participation status or counts cast.
+    PollService.open(poll: poll, actor: @admin, params: { notify_recipients: false })
+    AnonymousBallotService.create(
+      anonymous_ballot: poll.anonymous_ballots.build(anonymous_ballot_choices_attributes: [{ poll_option_id: poll.poll_options.first.id, score: 1 }]),
+      actor: voter_a
+    )
+    open_csv = PollExporter.new(poll.reload, actor: @admin).to_voters_csv
+    assert_not_includes open_csv, "vote_cast"
+    assert_not_includes open_csv, "vote_count_cast"
+    assert_not_includes open_csv, "vote_weight_cast"
+
+    # Once closed, pre-close voter roll export is disabled in favor of the full export.
+    # Because only 1 vote was cast (below participation threshold), even an admin's
+    # closed export omits other voters' weights and vote_cast status.
+    PollService.close(poll: poll, actor: @admin)
+    assert_raises(CanCan::AccessDenied) { PollExporter.new(poll.reload, actor: @admin).to_voters_csv }
+
+    closed_below_threshold = CSV.parse(PollExporter.new(poll.reload, actor: @admin).to_csv)
+    below_headers = closed_below_threshold[closed_below_threshold.index(["voters"]) + 1]
+    below_rows = closed_below_threshold[(closed_below_threshold.index(["voters"]) + 2)..]
+    assert_not_includes below_headers, "vote_cast"
+    admin_row = below_rows.find { |r| r[below_headers.index("voter_id")] == @admin.id.to_s }
+    other_row = below_rows.find { |r| r[below_headers.index("voter_id")] == voter_a.id.to_s }
+    assert_equal "5.25", admin_row[below_headers.index("vote_weight")]
+    assert_nil other_row[below_headers.index("vote_weight")]
+  end
 end

@@ -509,6 +509,9 @@ ca:
       disagree_prompt: Com es podria millorar aquesta proposta perquè pugueu donar-hi suport?
       abstain_meaning: Escollir no votar o no poder votar sobre aquesta decisió.
       abstain_prompt: Per què us absteniu o no us sentiu en condicions de votar sobre aquesta decisió?
+      process_subtitle_v2: Vota d'acord, abstenció o en desacord sobre una acció
+      process_introduction_v2: <p><strong>Proposta</strong> serveix per confirmar el suport a una acció o fer aflorar què cal millorar abans que el grup hi doni suport. Els participants voten D'acord, Abstenció o En desacord i poden compartir els motius de la seva posició.</p><p>En lloc de només comptar vots al final, els dubtes que sorgeixen durant la votació et permeten polir la proposta sobre la marxa i prendre una decisió més sòlida. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Més informació sobre les propostes</a>.</p>
+      details_v2: "<h3><strong>Quina decisió has de prendre?</strong></h3><p></p><h3><strong>Per què és important?</strong></h3><p></p><h3><strong>Què demanes a la gent que faci?</strong></h3><p></p><p>Comparteix la teva posició i el motiu. Si hi estàs en desacord, explica què hauria de canviar perquè hi donessis suport.</p>"
     advice:
       process_subtitle: Demana consell sobre una decisió que has de prendre
       process_introduction: <p>Demana assessorament sobre una decisió que hagis de prendre, amb el consell de persones afectades o que tinguin experiència, per tal de poder prendre una millor decisió per a la teva organització.</p><ul><li><p> L'assessorament t'ajuda a prendre una millor decisió per a la teva organització.</p></li><li><p> Fomentar les relacions, les oportunitats d'aprenentatge i les aportacions diverses.</p></li><li><p> Estimular la iniciativa i la creativitat, i fer una feina més agradable.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Més informació sobre el procés d'assessorament</u></a> .</p>
@@ -627,6 +630,8 @@ ca:
       details: <h3 id="what-is-this-poll-about"><strong>De què tracta aquesta enquesta?</strong></h3><p></p><h3 id="why-is-this-important"> <strong>Per què és important això?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"> <strong>Què li demanes a la gent que faci?</strong></h3><p></p><p> Trieu l'opció o opcions que preferiu.</p>
       process_subtitle_v2: Mesura la popularitat amb una enquesta d'opció única o múltiple
       process_introduction_v2: <p>L'<strong>opció múltiple</strong> t'ajuda a trobar l'opció més popular. Els participants trien d'una llista; pots configurar si seleccionen una o diverses opcions.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Llegeix més sobre l'opció múltiple</a>.</p>
+      title_v2: Com hauríem d'anomenar el nou espai?
+      process_subtitle_v3: Tria una o més opcions d'una llista
     score_poll:
       process_subtitle: Mesurar el grau de suport per a cada opció
       process_introduction: <p>Feu servir l'enquesta de puntuació quan vulgueu fer una enquesta a la gent sobre el seu desitg, preferència o interès en cada opció.</p><p> <span>Es demana als participants que avaluïn cada opció i assignin una puntuació movent un control lliscant al llarg d'una escala.</span></p><p> <span>Els resultats es mostren gràficament juntament amb una taula per a cada opció que mostra la puntuació total, la mitjana de punts i el nombre de votants.</span></p><p> La configuració avançada inclou "Els vots són anònims" i "Mostra les opcions en ordre aleatori", que s'utilitzen habitualment per a les enquestes de puntuació per reduir qualsevol biaix de votació.</p><p> <a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Més informació sobre l'enquesta de puntuació</a> .</p>
@@ -689,6 +694,7 @@ ca:
       no_meaning: No dono suport a aquesta proposta
       no_prompt: Per què no doneu suport a aquesta proposta?
       outcome_statement: "<p>Gràcies per participar en aquesta votació majoritària.</p>"
+      process_introduction_v2: "<p><strong>Majoria</strong> és per a decisions directes que necessiten un llindar clar: els participants voten Sí, Abstenció o No, i la proposta s'aprova quan s'assoleix el quòrum i més de la meitat dels vots de Sí/No són Sí. Les abstencions compten per al quòrum sense diluir el resultat.</p><p>Per a decisions on és important treballar els dubtes i trobar punts en comú, considera Proposta, Consentiment o Consens.</p>"
     stv:
       title: Elegir els membres del comitè
       details: <h3 id="what-is-this-election-about"><strong>De què tracta aquesta elecció?</strong></h3><p></p><h3 id="how-many-seats"><strong>Quantes places s'han de cobrir?</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>Qui són els candidats?</strong></h3><p></p><p>Vota arrossegant els candidats en el teu ordre de preferència. La posició 1 és el teu candidat preferit. Pots ordenar tants o tan pocs candidats com vulguis.</p>

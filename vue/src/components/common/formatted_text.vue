@@ -9,6 +9,7 @@ import TaskAbility from '@/shared/abilities/task_ability';
 import ScrollService from '@/shared/services/scroll_service';
 import { headingSelectorFromHash, internalSpaRoute } from '@/shared/helpers/internal_spa_route.mjs';
 import { stampHeadingAnchorIds } from '@/shared/helpers/extract_headings.mjs';
+import { sanitizeHtml } from '@/shared/helpers/sanitize_html';
 import { findIsoDateMatches } from '@/components/lmo_textarea/extension_iso_date';
 
 const props = defineProps({
@@ -49,6 +50,10 @@ const content = computed(() => {
 });
 
 const format = computed(() => props.model[props.field + 'Format'] || 'none');
+
+const sanitizedHtml = computed(() => (
+  format.value === 'html' ? sanitizeHtml(content.value) : ''
+));
 
 function formatDimension(value) {
   return value === Math.trunc(value) ? Math.trunc(value) : value.toFixed(2);
@@ -277,7 +282,7 @@ function onCopy(event) {
 <template lang="pug">
 div.lmo-markdown-wrapper(@click="onClick" @copy="onCopy")
   div(v-if="format == 'md'" ref="mdContent" v-marked='content')
-  div(v-if="format == 'html'" ref="htmlContent" v-html='content')
+  div(v-if="format == 'html'" ref="htmlContent" v-html='sanitizedHtml')
   span(v-if="format == 'none'") Format none. Use plain-text instead.
 </template>
 

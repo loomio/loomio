@@ -2286,6 +2286,18 @@ sv:
     reuse_voting_options_and_settings: Mallar låter alla i din grupp återanvända röstningsalternativ, förklaringar och inställningar. Granska exempelinnehållet innan du sparar och välj sedan mallen när du startar en ny omröstning
     export_xlsx: Exportera resultat (XLSX)
     export_csv: Exportera resultat (CSV)
+    poll_template_gallery: Galleri med omröstningsmallar
+    poll_template_gallery_hint: Välj en mall för att starta en omröstning, eller lägg till en kopia i din grupp för att anpassa den
+    poll_template_gallery_use_hint: Välj en mall för att starta en omröstning
+    custom_templates: Anpassade mallar
+    custom_templates_hint: Mallar skapade av din grupp. Borttagna mallar stannar här så att du kan lägga till dem igen eller ta bort dem.
+    custom_templates_use_hint: Mallar skapade av din grupp
+    browse_more_templates: Bläddra bland fler mallar
+    add_to_group: Lägg till i grupp
+    in_your_group: I din grupp
+    default_templates_info: Det här är din grupps omröstningsmallar. Klicka på en för att starta en omröstning, eller redigera en mall så att den passar din grupps process.
+    default_templates_gallery_info: Det finns fler sätt att rösta på Loomio – bläddra i Galleri med omröstningsmallar för att prova eller lägga till dem.
+    save_poll_as_template_hint: Inställningar och alternativ har kopierats från din omröstning. Ge mallen ett återanvändbart namn och byt ut detaljer som bara gäller det beslutet.
   poll_common_attachment_form:
     label: Bilagor
   poll_common_add_option:
@@ -2479,6 +2491,13 @@ sv:
     stance: Rösta
     participation_records_restricted: Du kan se vilka som deltog efter att omröstningen avslutats
     vote_weight: Röstvikt %{weight}
+    voters_summary_label: Väljare
+    vote_weight_summary_label: Röstvikt
+    issued_cast_uncast: "%{issued} utfärdade · %{cast} avgivna · %{uncast} har inte röstat"
+    none_of_the_above_weight: "(%{weight} inget av ovanstående)"
+    added_after_open_count: "%{count} tillagda efter att röstningen öppnade"
+    added_after_open: Tillagd efter öppning
+    how_to_audit_results: Granska resultat
   poll_common_set_outcome_panel:
     enter_outcome: Ange slutsats
     poll_type: Denna %{poll_type} har stängts. Ta dig tid att överväga resultaten och dela sedan ett resultat så att folk vet vad som kommer att hända härnäst.
@@ -2617,6 +2636,7 @@ sv:
     pct_of_assigned_vote_weight_must_participate: "%{pct}% av den totala tilldelade röstvikten måste delta"
     more_than_pct_of_eligible_vote_weight_must_participate: Mer än %{pct}% av de röstberättigades röstvikt måste delta
     more_than_pct_of_eligible_voters_must_participate: Mer än %{pct}% av de röstberättigade måste delta
+    pct_vote_weight_participation_totals: "%{num} av %{total} avgivna röster · %{weight_cast} av %{weight_eligible} röstvikt (%{pct}%)"
   poll_meeting_chart_panel:
     total: Totalt
   poll_remove_vote:
@@ -3192,6 +3212,9 @@ sv:
     add_voters_before_opening: Lägg till minst en väljare innan du öppnar omröstningen
     voting_opened: Omröstningen har öppnat
     voting_scheduled: Omröstningen är schemalagd
+    total_issued_vote_weight: 'Total röstvikt: %{weight}'
+    export_voters_xlsx: Exportera röstlängd (XLSX)
+    export_voters_csv: Exportera röstlängd (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Detta visar vilka som var röstberättigade. Om varje person har röstat visas endast när minst %{count} personer har röstat.
     see_votes_if_quorum_reached: Om omröstningen har avslutats och beslutsmässighet uppnåtts ser du vem som avgav en röst.
@@ -3206,6 +3229,7 @@ sv:
     voted: Röstade
     not_voted: Röstade inte
     email_addresses_only_for_group_admins: E-postadresser visas endast för gruppadministratörer
+    participation_status_and_weights_require_min_votes: Detta visar vem som var röstberättigad. Om varje person har röstat och individuella röstvikter visas först när minst %{count} personer har röstat.
   comment_reply_form:
     aria_label: Lägg till ett svar
   discussion_template:

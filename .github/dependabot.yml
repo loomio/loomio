@@ -5,15 +5,20 @@ updates:
   schedule:
     interval: daily
   open-pull-requests-limit: 50
-  ignore:
-  - dependency-name: active_model_serializers
-    versions:
-    - "> 0.8.4"
+- package-ecosystem: github-actions
+  directory: "/"
+  schedule:
+    interval: daily
+  open-pull-requests-limit: 50
 - package-ecosystem: npm
   directory: "/vue"
   schedule:
     interval: daily
   open-pull-requests-limit: 50
+  groups:
+    tiptap:
+      patterns:
+      - "@tiptap/*"
 - package-ecosystem: npm
   directory: "/haraka"
   schedule:
@@ -21,6 +26,11 @@ updates:
   open-pull-requests-limit: 50
 - package-ecosystem: docker
   directory: "/haraka"
+  schedule:
+    interval: daily
+  open-pull-requests-limit: 50
+- package-ecosystem: docker
+  directory: "/deploy/nginx-proxy"
   schedule:
     interval: daily
   open-pull-requests-limit: 50
@@ -36,6 +46,11 @@ updates:
   open-pull-requests-limit: 50
 - package-ecosystem: docker
   directory: "/push-relay"
+  schedule:
+    interval: daily
+  open-pull-requests-limit: 50
+- package-ecosystem: gradle
+  directory: "/android"
   schedule:
     interval: daily
   open-pull-requests-limit: 50

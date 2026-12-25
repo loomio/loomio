@@ -2,14 +2,14 @@
 import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { addDays, format } from 'date-fns';
-import { utcToZonedTime } from 'date-fns-tz';
+import { toZonedTime } from 'date-fns-tz';
 import { exact } from '@/shared/helpers/format_time';
 
 const { poll } = defineProps({ poll: { type: Object, required: true } });
 const { t } = useI18n();
 const dates = computed(() => {
-  const start = format(utcToZonedTime(poll.eventStartsAt, poll.timeZone), 'yyyy-MM-dd');
-  const end = format(addDays(utcToZonedTime(poll.eventEndsAt, poll.timeZone), -1), 'yyyy-MM-dd');
+  const start = format(toZonedTime(poll.eventStartsAt, poll.timeZone), 'yyyy-MM-dd');
+  const end = format(addDays(toZonedTime(poll.eventEndsAt, poll.timeZone), -1), 'yyyy-MM-dd');
   return start === end ? start : `${start} – ${end}`;
 });
 </script>

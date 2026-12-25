@@ -94,7 +94,7 @@ class Discussion < ApplicationRecord
   include DiscussionExportRelations
 
   scope :search_for, lambda { |q|
-    kept.where('discussions.title ilike ?', "%#{q}%")
+    kept.where('discussions.title ilike ?', "%#{sanitize_sql_like(q.to_s)}%")
   }
 
   delegate :name, to: :group, prefix: :group

@@ -2278,6 +2278,18 @@ tr:
     reuse_voting_options_and_settings: Şablonlar, grubunuzdaki herkesin oy seçeneklerini, açıklamaları ve ayarları yeniden kullanmasını sağlar. Kaydetmeden önce örnek içeriği gözden geçirin, ardından yeni bir anket başlatırken şablonu seçin
     export_xlsx: Sonuçları dışa aktar (XLSX)
     export_csv: Sonuçları dışa aktar (CSV)
+    poll_template_gallery: Anket şablonu galerisi
+    poll_template_gallery_hint: Anket başlatmak için bir şablon seçin veya özelleştirmek üzere grubunuza bir kopyasını ekleyin
+    poll_template_gallery_use_hint: Anket başlatmak için bir şablon seçin
+    custom_templates: Özel şablonlar
+    custom_templates_hint: Grubunuzun oluşturduğu şablonlar. Kaldırılan şablonlar burada kalır; böylece onları geri ekleyebilir veya silebilirsiniz.
+    custom_templates_use_hint: Grubunuzun oluşturduğu şablonlar
+    browse_more_templates: Daha fazla şablona göz at
+    add_to_group: Gruba ekle
+    in_your_group: Grubunuzda
+    default_templates_info: Bunlar grubunuzun anket şablonlarıdır. Oylama başlatmak için birine tıklayın veya grubunuzun sürecine uyması için bir şablonu düzenleyin.
+    default_templates_gallery_info: Loomio'da oy vermenin daha fazla yolu var — denemek veya eklemek için Anket şablonu galerisine göz atın.
+    save_poll_as_template_hint: Ayarlar ve seçenekler anketinizden kopyalandı. Şablona yeniden kullanılabilir bir ad verin ve o karara özgü ayrıntıları değiştirin.
   poll_common_attachment_form:
     label: Ekler
   poll_common_add_option:
@@ -2471,6 +2483,13 @@ tr:
     stance: Oy
     participation_records_restricted: Oy verme işlemi sona erdikten sonra kimlerin katıldığını görebilirsiniz
     vote_weight: Oy ağırlığı %{weight}
+    voters_summary_label: Seçmenler
+    vote_weight_summary_label: Oy ağırlığı
+    issued_cast_uncast: "%{issued} dağıtıldı · %{cast} kullanıldı · %{uncast} henüz oy vermedi"
+    none_of_the_above_weight: "(%{weight} yukarıdakilerin hiçbiri)"
+    added_after_open_count: Oylama açıldıktan sonra %{count} eklendi
+    added_after_open: Açıldıktan sonra eklendi
+    how_to_audit_results: Sonuçları denetleme
   poll_common_set_outcome_panel:
     enter_outcome: Kararı girin
     poll_type: Bu %{poll_type} kapandı. Sonuçları düşünmeye zaman ayırın ve ardından sonucu paylaşın, böylece insanlar bundan sonra ne olacağını bilsin.
@@ -2609,6 +2628,7 @@ tr:
     pct_of_assigned_vote_weight_must_participate: Atanan toplam oy ağırlığının %{pct}%'i katılmalı
     more_than_pct_of_eligible_vote_weight_must_participate: Uygun oy ağırlığının %{pct}%'inden fazlası katılmalıdır
     more_than_pct_of_eligible_voters_must_participate: Uygun seçmenlerin %{pct}%'sinden fazlası katılmalıdır
+    pct_vote_weight_participation_totals: "%{num} / %{total} oy kullanıldı · %{weight_cast} / %{weight_eligible} oy ağırlığı (%{pct}%)"
   poll_meeting_chart_panel:
     total: Toplam
   poll_remove_vote:
@@ -3181,6 +3201,9 @@ tr:
     add_voters_before_opening: Oylamayı açmadan önce en az bir seçmen ekleyin
     voting_opened: Oylama açıldı
     voting_scheduled: Oylama planlandı
+    total_issued_vote_weight: 'Toplam oy ağırlığı: %{weight}'
+    export_voters_xlsx: Seçmen listesini dışa aktar (XLSX)
+    export_voters_csv: Seçmen listesini dışa aktar (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Bu, kimlerin oy kullanma hakkına sahip olduğunu gösterir. Her kişinin oy kullanıp kullanmadığı yalnızca en az %{count} kişi oy verdiğinde gösterilir.
     see_votes_if_quorum_reached: Oylama sona ermiş ve yeter sayı sağlanmışsa, kimin oy kullandığını göreceksiniz.
@@ -3195,6 +3218,7 @@ tr:
     voted: Oy kullandı
     not_voted: Oy kullanmadı
     email_addresses_only_for_group_admins: E-posta adresleri yalnızca grup yöneticilerine gösterilir.
+    participation_status_and_weights_require_min_votes: Bu, kimlerin oy kullanabileceğini gösterir. Kişilerin oy verip vermediği ve bireysel oy ağırlıkları yalnızca en az %{count} kişi oy verdiğinde gösterilir.
   comment_reply_form:
     aria_label: Bir cevap ekle
   discussion_template:

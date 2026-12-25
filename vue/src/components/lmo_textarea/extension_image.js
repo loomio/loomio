@@ -76,13 +76,18 @@ export function insertImage(file, view, coordinates, attachImageFile) {
   attachImageFile({
     file: file,
     onProgress: (e) => {
-      document.getElementById(id).setAttribute("value", parseInt(e.loaded / e.total * 100))
+      const progress = document.getElementById(id)
+      if (!progress || !e?.total) return
+      progress.setAttribute("value", parseInt(e.loaded / e.total * 100))
     },
     onComplete: (blob) => {
+      if (view.isDestroyed) return
+
       if ((/image/i).test(file.type)) {
         var img = document.createElement('img');
         img.src = blob.preview_url
         img.onload = function() {
+          if (view.isDestroyed) return
           let pos = finduploadPlaceholder(view.state, id)
           // If the content around the placeholder has been deleted, drop
           // the image
@@ -113,7 +118,8 @@ export function insertImage(file, view, coordinates, attachImageFile) {
     },
     onFailure: () => {
       // On failure, just clean up the placeholder
-      view.dispatch(tr.setMeta('uploadPlaceholder', {remove: {id}}))
+      if (view.isDestroyed) return
+      view.dispatch(view.state.tr.setMeta('uploadPlaceholder', {remove: {id}}))
     }
   })
 }

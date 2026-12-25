@@ -27,7 +27,8 @@ class NewsletterService
     return unless enabled?
 
     response = connection.get('/api/subscribers') do |request|
-      request.params['query'] = "subscribers.email LIKE '#{parse_email(email)}'"
+      escaped_email = parse_email(email).gsub("'", "''")
+      request.params['query'] = "subscribers.email = '#{escaped_email}'"
     end
 
     subscriber_id = JSON.parse(response.body).dig('data', 'results', 0, 'id').to_i

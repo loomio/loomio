@@ -2481,6 +2481,7 @@ en:
     no_receipts: This anonymous poll closed before the verification feature existed, so verification is not possible.
     participation_records_explanation: This shows who was eligible and whether they voted. It does not show how anyone voted.
     participation_status_requires_min_votes: This shows who was eligible. Whether each person voted is shown only when at least %{count} people have voted.
+    participation_status_and_weights_require_min_votes: This shows who was eligible. Whether each person voted and individual vote weights are shown only when at least %{count} people have voted.
     see_votes_if_quorum_reached: If the poll has closed and quorum was reached, you will see who voted
     voter_name: Name
     voter_email: Email
@@ -2620,6 +2621,18 @@ en:
     these_are_templates: These are the proposal and poll templates in your group.
     example_templates: Example templates
     example_poll_templates: Example poll templates
+    poll_template_gallery: Poll template gallery
+    poll_template_gallery_hint: Choose a template to start a poll, or add a copy to your group to customize it
+    poll_template_gallery_use_hint: Choose a template to start a poll
+    save_poll_as_template_hint: Settings and options have been copied from your poll. Give the template a reusable name and replace any details specific to that decision.
+    custom_templates: Custom templates
+    custom_templates_hint: Templates created by your group. Removed templates stay here so you can add them back or delete them.
+    custom_templates_use_hint: Templates created by your group
+    browse_more_templates: Browse more templates
+    add_to_group: Add to group
+    in_your_group: In your group
+    default_templates_info: These are your group's poll templates. Click one to start a vote, or edit a template to match your group's process.
+    default_templates_gallery_info: There are more ways to vote on Loomio — browse the Poll template gallery to try or add them.
     browse_example_templates: Browse example templates
     browse_example_templates_hint: 'Create a new poll template from blank, or use an example to get started.'
     browse_example_use_hint: "Click the template title to <b>start a poll</b>."
@@ -2926,6 +2939,13 @@ en:
     all_voters: All voters
     vote_weight_column: Vote weight
     stance: Vote
+    voters_summary_label: Voters
+    vote_weight_summary_label: Vote weight
+    issued_cast_uncast: "%{issued} issued · %{cast} cast · %{uncast} not voted"
+    none_of_the_above_weight: "(%{weight} none of the above)"
+    added_after_open_count: "%{count} added after voting opened"
+    added_after_open: Added after opening
+    how_to_audit_results: Auditing results
     participation_records_restricted: You can see who took part after voting closes
     vote_removed: Vote removed
     reason_redacted: Reason redacted
@@ -3114,6 +3134,9 @@ en:
     no_notifications_warning: Voters will not be notified. This is useful if you're running a lot of polls and plan to notify everyone later on.
     voters_will_not_be_notified: Voters will not be notified. Let them know about the poll another way.
     count_voters_added: "%{count} voters added"
+    total_issued_vote_weight: "Total vote weight: %{weight}"
+    export_voters_xlsx: Export voter roll (XLSX)
+    export_voters_csv: Export voter roll (CSV)
     notify_voters_when_voting_opens: Notify voters when voting opens
     voters_notified_when_opens: Voters will be notified when voting opens
     wizard_steps_label: "Poll setup steps"
@@ -3262,6 +3285,7 @@ en:
     'no': 'No'
   poll_common_percent_voted:
     pct_vote_weight_participation: "%{num} of %{total} votes cast (%{pct}% of vote weight)"
+    pct_vote_weight_participation_totals: "%{num} of %{total} votes cast · %{weight_cast} of %{weight_eligible} vote weight (%{pct}%)"
     pct_of_eligible_vote_weight_must_participate: "At least %{pct}% of eligible vote weight must participate"
     more_than_pct_of_eligible_vote_weight_must_participate: "More than %{pct}% of eligible vote weight must participate"
     pct_weighted_participation: "%{num} of %{total} votes cast (%{pct}% of assigned vote weight participated)"

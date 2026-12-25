@@ -123,4 +123,35 @@ describe('GroupsPeoplePage batch actions and scopes', () => {
       limit: 30
     }));
   });
+
+  it('handles clearing the search input to null without throwing', async () => {
+    vi.useFakeTimers();
+    try {
+      wrapper = mount(GroupsPeoplePage, {
+        props: { embedded: true },
+        global: { plugins: [vuetify, i18n], stubs }
+      });
+      await flushPromises();
+      mocks.remoteGet.mockClear();
+
+      const searchField = wrapper.findComponent({ name: 'VTextField' });
+      await searchField.vm.$emit('update:modelValue', 'alice');
+      vi.advanceTimersByTime(300);
+      await flushPromises();
+
+      expect(mocks.remoteGet).toHaveBeenLastCalledWith('memberships/people', expect.objectContaining({
+        q: 'alice'
+      }));
+
+      await searchField.vm.$emit('update:modelValue', null);
+      vi.advanceTimersByTime(300);
+      await flushPromises();
+
+      expect(mocks.remoteGet).toHaveBeenLastCalledWith('memberships/people', expect.objectContaining({
+        q: undefined
+      }));
+    } finally {
+      vi.useRealTimers();
+    }
+  });
 });

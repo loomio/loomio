@@ -938,4 +938,50 @@ class Api::V1::MembershipsControllerTest < ActionController::TestCase
     assert_response :success
     assert regular_membership.reload.revoked_at.present?
   end
+
+  test "index restricts email prefix search to admins and allows exact email lookup for non-admin inviters" do
+    victim = User.create!(
+      name: "Vera Member",
+      username: "veramember",
+      email: "member.secret@confidential.example.org",
+      email_verified: true
+    )
+    Membership.create!(group: @test_group, user: victim, inviter: @admin, accepted_at: Time.current)
+
+    # Regular member without invite permission cannot match by email prefix, exact email, or wildcards.
+    @test_group.update!(members_can_add_members: false, moderators_can_add_members: false)
+    sign_in @user
+    [ "%@confidential.example.org", "member.secret", victim.email ].each do |probe|
+      get :index, params: { group_id: @test_group.id, q: probe }
+      assert_response :success
+      assert_empty response.parsed_body.fetch("memberships"), "expected no match for non-inviter probe #{probe.inspect}"
+    end
+
+    get :index, params: { group_id: @test_group.id, q: "Vera" }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("memberships").pluck("user_id"), victim.id
+
+    # Non-admin with invite permission gets exact email lookup, but no prefix or wildcard oracle.
+    @test_group.update!(moderators_can_add_members: true)
+    sign_in users(:moderator)
+    [ "%@confidential.example.org", "member.secret", "member.secret@" ].each do |probe|
+      get :index, params: { group_id: @test_group.id, q: probe }
+      assert_response :success
+      assert_empty response.parsed_body.fetch("memberships"), "expected no prefix match for moderator probe #{probe.inspect}"
+    end
+
+    get :index, params: { group_id: @test_group.id, q: "MEMBER.SECRET@confidential.example.org" }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("memberships").pluck("user_id"), victim.id
+
+    # Group admin still gets prefix email search, while LIKE wildcards are escaped.
+    sign_in @admin
+    get :index, params: { group_id: @test_group.id, q: "member.secret" }
+    assert_response :success
+    assert_includes response.parsed_body.fetch("memberships").pluck("user_id"), victim.id
+
+    get :index, params: { group_id: @test_group.id, q: "%@confidential.example.org" }
+    assert_response :success
+    assert_empty response.parsed_body.fetch("memberships")
+  end
 end

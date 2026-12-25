@@ -2278,6 +2278,18 @@ fi:
     reuse_voting_options_and_settings: Mallien avulla kuka tahansa ryhmässäsi voi käyttää samoja äänestysvaihtoehtoja, selityksiä ja asetuksia. Tarkista esimerkkisisältö ennen tallentamista ja valitse sitten malli, kun aloitat uuden kyselyn
     export_xlsx: Vie tulokset (XLSX)
     export_csv: Vie tulokset (CSV)
+    poll_template_gallery: Kyselymalligalleria
+    poll_template_gallery_hint: Valitse malli kyselyn aloittamiseksi tai lisää kopio ryhmääsi mukauttaaksesi sitä
+    poll_template_gallery_use_hint: Valitse malli kyselyn aloittamiseksi
+    custom_templates: Mukautetut mallit
+    custom_templates_hint: Ryhmäsi luomat mallit. Käytöstä poistetut mallit pysyvät täällä, jotta voit lisätä ne takaisin tai poistaa ne.
+    custom_templates_use_hint: Ryhmäsi luomat mallit
+    browse_more_templates: Selaa lisää malleja
+    add_to_group: Lisää ryhmään
+    in_your_group: Ryhmässäsi
+    default_templates_info: Nämä ovat ryhmäsi kyselymallit. Aloita äänestys napsauttamalla yhtä tai muokkaa mallia ryhmäsi prosessiin sopivaksi.
+    default_templates_gallery_info: Loomiossa on muitakin tapoja äänestää — selaa Kyselymalligalleriaa kokeillaksesi tai lisätäksesi niitä.
+    save_poll_as_template_hint: Määritykset ja vaihtoehdot on kopioitu kyselystäsi. Anna mallille uudelleenkäytettävä nimi ja korvaa kyseiseen päätökseen liittyvät yksityiskohdat.
   poll_common_attachment_form:
     label: Liitteet
   poll_common_add_option:
@@ -2471,6 +2483,13 @@ fi:
     stance: Äänestää
     participation_records_restricted: Äänestyksen päätyttyä näet ketkä osallistuivat
     vote_weight: Äänestyspaino %{weight}
+    voters_summary_label: Äänestäjät
+    vote_weight_summary_label: Äänipaino
+    issued_cast_uncast: "%{issued} jaettu · %{cast} annettu · %{uncast} äänestämättä"
+    none_of_the_above_weight: "(%{weight} ei mikään ylläolevista)"
+    added_after_open_count: "%{count} lisätty äänestyksen alettua"
+    added_after_open: Lisätty avaamisen jälkeen
+    how_to_audit_results: Tulosten tarkastus
   poll_common_set_outcome_panel:
     enter_outcome: Syötä tulos
     poll_type: Tämä %{poll_type} on suljettu. Käytä aikaa tulosten pohtimiseen ja jaa sitten johtopäätös, jotta ihmiset tietävät, mitä tapahtuu seuraavaksi.
@@ -2609,6 +2628,7 @@ fi:
     pct_of_assigned_vote_weight_must_participate: "%{pct}% jaetusta kokonaisäänipainosta on käytettävä"
     more_than_pct_of_eligible_vote_weight_must_participate: Yli %{pct}% äänioikeutettujen äänipainosta on käytettävä
     more_than_pct_of_eligible_voters_must_participate: Yli %{pct}% äänioikeutetuista on osallistuttava
+    pct_vote_weight_participation_totals: "%{num}/%{total} ääntä annettu · %{weight_cast}/%{weight_eligible} äänipainosta (%{pct}%)"
   poll_meeting_chart_panel:
     total: Kaikki yhteensä
   poll_remove_vote:
@@ -3184,6 +3204,9 @@ fi:
     add_voters_before_opening: Lisää vähintään yksi äänestäjä ennen äänestyksen avaamista
     voting_opened: Äänestys avattu
     voting_scheduled: Äänestys ajastettu
+    total_issued_vote_weight: 'Äänipaino yhteensä: %{weight}'
+    export_voters_xlsx: Vie äänestäjäluettelo (XLSX)
+    export_voters_csv: Vie äänestäjäluettelo (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Tämä näyttää, ketkä olivat äänioikeutettuja. Se, äänestikö kukin henkilö, näytetään vasta, kun vähintään %{count} henkilöä on äänestänyt.
     see_votes_if_quorum_reached: Jos äänestys on päättynyt ja päätösvaltainen määrä on saavutettu, näet ketkä äänestivät.
@@ -3198,6 +3221,7 @@ fi:
     voted: Äänesti
     not_voted: Ei äänestänyt
     email_addresses_only_for_group_admins: Sähköpostiosoitteet näkyvät vain ryhmän ylläpitäjille
+    participation_status_and_weights_require_min_votes: Tässä näkyy, ketkä olivat äänioikeutettuja. Kunkin äänestäminen ja yksittäiset äänipainot näytetään vasta, kun vähintään %{count} henkilöä on äänestänyt.
   comment_reply_form:
     aria_label: Lisää vastaus
   discussion_template:

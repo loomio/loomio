@@ -18,7 +18,7 @@ class Dev::PollsController < Dev::ScenariosController
       OutcomeService.create(actor: admin, outcome: Outcome.new(poll: poll,
         poll_option: poll.poll_options.first, statement: 'The gathering time is agreed', event_summary: 'Community gathering', event_location: 'Town hall'))
     else
-      template = PollTemplateService.default_templates.find { |item| item.key == 'event' }
+      template = PollTemplateService.built_in_templates.find { |item| item.key == 'event' }
       poll = PollService.create(actor: admin, params: {
         title: 'Community gathering', details: '<p>Bring your ideas</p>', poll_type: 'event', group_id: group.id,
         poll_template_key: 'event', poll_options_attributes: template.poll_options.each_with_index.map { |option, index| option.except('key').merge('priority' => index) },
@@ -295,7 +295,7 @@ class Dev::PollsController < Dev::ScenariosController
       group.add_member!(voter)
       voters << voter
     end
-    templates = PollTemplateService.default_templates.index_by(&:key)
+    templates = PollTemplateService.built_in_templates.index_by(&:key)
     specs = [
       {template: 'check', label: 'sense check proposal', anonymous: false, votes: 20},
       {template: 'majority', anonymous: false, votes: 25},

@@ -541,6 +541,9 @@ zh_TW:
       disagree_prompt: 如何改進這個提議才能讓您支持它？
       abstain_meaning: 選擇不參與投票，或無法參與投票。
       abstain_prompt: 你為什麼要棄權，或為什麼覺得自己無法就此決定投票？
+      process_subtitle_v2: 針對行動方案投票選擇贊同、棄權或不贊同
+      process_introduction_v2: <p><strong>提案</strong>用於確認對行動方案的支持度，或找出群組支持前需要改進的地方。參與者可以投下「贊同」、「棄權」或「不贊同」，並分享立場背後的理由。</p><p>相較於只在結束時計算票數，投票期間提出的疑慮能讓您隨時調整提案，進而做出更周全的決定。<a target="_blank" href="/docs/en/user_manual/polls/proposals">進一步了解提案</a>。</p>
+      details_v2: "<h3><strong>需要做出什麼決定？</strong></h3><p></p><h3><strong>為什麼這件事很重要？</strong></h3><p></p><h3><strong>您希望參與者做什麼？</strong></h3><p></p><p>請分享您的立場與理由。如果您不贊同，請說明需要做哪些調整您才會支持。</p>"
     advice:
       process_subtitle: 就你需要做的決定尋求建議
       process_introduction: <p>在您需要做出決定時尋求建議，聽取受影響的人或具有專業知識的人的建議，這樣您就可以為您的組織做出更好的決定。</p><ul><li><p>建議可以幫助您為您的組織做出更好的決策。</p></li><li><p>培養關係、學習機會和多元投入。</p></li><li><p>激發主動性和創造性，工作更愉快。</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>閱讀有關建議流程的更多資訊</u></a>。</p>
@@ -659,6 +662,8 @@ zh_TW:
       details: <h3 id="what-is-this-poll-about"><strong>這次投票的內容是什麼？</strong></h3><p></p><h3 id="why-is-this-important"><strong>為什麼這很重要？</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>您要求人們做什麼？</strong></h3><p></p><p>選擇您喜歡的選項。</p>
       process_subtitle_v2: 透過單選或多選投票來衡量受歡迎程度
       process_introduction_v2: <p><strong>多重選擇</strong>可協助您找出最受歡迎的選項。參與者從清單中挑選，您可以設定要單選或多選。</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">閱讀更多關於多重選擇的資訊</a>。</p>
+      title_v2: 我們該怎麼命名新空間？
+      process_subtitle_v3: 從清單中選擇一個或多個選項
     score_poll:
       process_subtitle: 衡量每個選項的支持程度
       process_introduction: <p>使用分數投票，了解大家對各選項的意願、偏好或興趣。</p><p><span>參與者評估各選項，並沿著刻度移動滑桿給分。</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">閱讀更多關於分數投票的資訊</a>。</p>
@@ -721,6 +726,7 @@ zh_TW:
       no_meaning: 我不支持這項提議。
       no_prompt: 為什麼不支持這項提議？
       outcome_statement: "<p>感謝您參與此多數投票。</p>"
+      process_introduction_v2: "<p><strong>多數決</strong>適用於需要明確門檻的直接決定——參與者投下「是」、「棄權」或「否」，當達到法定人數且「是／否」票中「是」超過半數時，提案即通過。棄權票計入法定人數，但不稀釋投票結果。</p><p>若決定需要充分處理疑慮並尋求共識，請考慮使用提案、同意或共識。</p>"
     stv:
       title: 選舉委員會成員
       details: <h3 id="what-is-this-election-about"><strong>這次選舉的內容是什麼？</strong></h3><p></p><h3 id="how-many-seats"><strong>要選出多少席次？</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>候選人有哪些？</strong></h3><p></p><p>拖曳候選人，依照偏好排序來投票。排名第一的是您最喜歡的候選人。您可以自行決定要排列多少位候選人。</p>

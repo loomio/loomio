@@ -2182,6 +2182,7 @@ zh_CN:
     voted: 投票
     not_voted: 未投票
     email_addresses_only_for_group_admins: 电子邮件地址仅对群组管理员可见。
+    participation_status_and_weights_require_min_votes: 这里显示哪些人有资格投票。只有在至少 %{count} 人投票后，才会显示每个人是否投票及各自的投票权重。
   decision_tools_card:
     choose_type: 选择投票类型
     title: 促进
@@ -2394,6 +2395,18 @@ zh_CN:
     reuse_voting_options_and_settings: 模板让群组中的任何人都能复用投票选项、说明和设置。保存前请检查示例内容，然后在发起新投票时选择该模板
     export_xlsx: 导出结果（XLSX）
     export_csv: 导出结果（CSV）
+    poll_template_gallery: 投票模板库
+    poll_template_gallery_hint: 选择一个模板发起投票，或添加副本到群组进行自定义
+    poll_template_gallery_use_hint: 选择一个模板发起投票
+    custom_templates: 自定义模板
+    custom_templates_hint: 您群组创建的模板。已移除的模板会保留在此，方便重新添加或删除。
+    custom_templates_use_hint: 您群组创建的模板
+    browse_more_templates: 浏览更多模板
+    add_to_group: 添加到群组
+    in_your_group: 已在群组中
+    default_templates_info: 以下是您群组的投票模板。点击任意模板即可发起投票，也可以编辑模板以贴合群组流程。
+    default_templates_gallery_info: Loomio 还有更多投票方式——浏览投票模板库即可试用或添加。
+    save_poll_as_template_hint: 已从您的投票复制设置和选项。为模板起一个可复用的名称，并替换该决定特有的细节。
   poll_common_attachment_form:
     label: 附件
   poll_common_add_option:
@@ -2629,6 +2642,13 @@ zh_CN:
     stance: 投票
     participation_records_restricted: 投票结束后，您可以查看所有参与者名单
     vote_weight: 投票权重 %{weight}
+    voters_summary_label: 投票者
+    vote_weight_summary_label: 投票权重
+    issued_cast_uncast: "%{issued} 已发放 · %{cast} 已投 · %{uncast} 未投票"
+    none_of_the_above_weight: "（%{weight} 以上皆非）"
+    added_after_open_count: 投票开始后新增 %{count} 人
+    added_after_open: 投票开始后新增
+    how_to_audit_results: 核查结果
   poll_common_set_outcome_panel:
     enter_an_outcome: 输入结论
     poll_type: 此 %{poll_type} 已结束。请花些时间考虑结果，然后分享总结，以便大家了解下一步安排。
@@ -2835,6 +2855,9 @@ zh_CN:
     add_voters_before_opening: 开始投票前请至少添加一名投票者
     voting_opened: 投票已开始
     voting_scheduled: 已定时开始投票
+    total_issued_vote_weight: 总投票权重：%{weight}
+    export_voters_xlsx: 导出投票者名单（XLSX）
+    export_voters_csv: 导出投票者名单（CSV）
   poll_proposal_form:
     start_header: 开始提案
     edit_header: 编辑提案
@@ -2945,6 +2968,7 @@ zh_CN:
     pct_of_assigned_vote_weight_must_participate: 已分配投票权重总和的 %{pct}% 必须参与投票
     more_than_pct_of_eligible_vote_weight_must_participate: 符合条件的投票权重须有超过 %{pct}% 参与
     more_than_pct_of_eligible_voters_must_participate: 符合条件的投票者须有超过 %{pct}% 参与
+    pct_vote_weight_participation_totals: 已投 %{num}/%{total} 票 · 投票权重 %{weight_cast}/%{weight_eligible}（%{pct}%）
   poll_meeting_chart_panel:
     total: 全部的
   poll_remove_vote:

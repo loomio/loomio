@@ -2459,6 +2459,7 @@ et:
     member_since: Liige alates
     invited_by: Kutsuja
     invited_on: Kutsutud
+    participation_status_and_weights_require_min_votes: Siin on näha, kellel oli hääleõigus. Kas iga inimene hääletas ja milline on tema hääle kaal, kuvatakse alles siis, kui hääletanud on vähemalt %{count} inimest.
   decision_tools_card:
     choose_type: Vali hääletuse tüüp
     title: Hõlbusta
@@ -2671,6 +2672,18 @@ et:
     no_voting: Ainult aruteluks, hääletamine on keelatud
     export_xlsx: Ekspordi tulemused (XLSX)
     export_csv: Ekspordi tulemused (CSV)
+    poll_template_gallery: Hääletusmallide galerii
+    poll_template_gallery_hint: Vali mall hääletuse alustamiseks või lisa koopia oma gruppi selle kohandamiseks
+    poll_template_gallery_use_hint: Vali mall hääletuse alustamiseks
+    custom_templates: Kohandatud mallid
+    custom_templates_hint: Sinu grupi loodud mallid. Eemaldatud mallid jäävad siia, et saaksid need tagasi lisada või kustutada.
+    custom_templates_use_hint: Sinu grupi loodud mallid
+    browse_more_templates: Sirvi veel malle
+    add_to_group: Lisa gruppi
+    in_your_group: Sinu grupis
+    default_templates_info: Need on sinu grupi hääletusmallid. Klõpsa ühel hääletuse alustamiseks või muuda malli vastavalt oma grupi protsessile.
+    default_templates_gallery_info: Loomios on veel viise hääletamiseks — sirvi hääletusmallide galeriid, et neid proovida või lisada.
+    save_poll_as_template_hint: Seaded ja valikud on sinu hääletusest kopeeritud. Anna mallile korduvkasutatav nimi ja asenda sellele otsusele omased üksikasjad.
   poll_common_attachment_form:
     label: Manused
   poll_common_add_option:
@@ -2911,6 +2924,13 @@ et:
     change_results_order: Muuda tulemuste järjekorda
     name_or_username: Nimi või kasutajanimi
     vote_weight: Hääle kaal %{weight}
+    voters_summary_label: Hääletajad
+    vote_weight_summary_label: Hääle kaal
+    issued_cast_uncast: "%{issued} väljastatud · %{cast} antud · %{uncast} ei ole hääletanud"
+    none_of_the_above_weight: "(%{weight} mitte ükski neist)"
+    added_after_open_count: "%{count} lisatud pärast hääletuse avamist"
+    added_after_open: Lisatud pärast avamist
+    how_to_audit_results: Tulemuste kontrollimine
   poll_common_details_meta:
     opened: Avatud
     opens: Avaneb
@@ -3128,6 +3148,9 @@ et:
     add_voters_before_opening: Lisa enne hääletamise avamist vähemalt üks hääletaja
     voting_opened: Hääletamine on avatud
     voting_scheduled: Hääletamine on ajastatud
+    total_issued_vote_weight: 'Hääle kaal kokku: %{weight}'
+    export_voters_xlsx: Ekspordi hääletajate nimekiri (XLSX)
+    export_voters_csv: Ekspordi hääletajate nimekiri (CSV)
   poll_proposal_form:
     start_header: Alusta ettepanekut
     edit_header: Muuda ettepanekut
@@ -3238,6 +3261,7 @@ et:
     quorum_reached: "%{pct}% kvoorum on saavutatud"
     more_than_pct_of_eligible_vote_weight_must_participate: Osalema peab üle %{pct}% hääleõiguslikust hääle kaalust
     more_than_pct_of_eligible_voters_must_participate: Osalema peab üle %{pct}% hääleõiguslikest hääletajatest
+    pct_vote_weight_participation_totals: "%{num} / %{total} häälest antud · %{weight_cast} / %{weight_eligible} hääle kaalust (%{pct}%)"
   poll_meeting_chart_panel:
     total: Kokku
   poll_remove_vote:

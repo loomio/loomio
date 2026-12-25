@@ -507,6 +507,9 @@ sl:
       disagree_prompt: Kako bi lahko ta predlog izboljšali, da bi ga lahko podprli?
       abstain_meaning: Odločitev, da ne bom glasoval/a ali da ne bom mogel/a glasovati o tej odločitvi.
       abstain_prompt: Zakaj se vzdržite glasovanja ali se ne čutite sposobni glasovati o tej odločitvi?
+      process_subtitle_v2: Glasujte Strinjam se, Vzdržim se ali Ne strinjam se o ukrepu
+      process_introduction_v2: <p><strong>Predlog</strong> se uporablja za potrditev podpore določenemu ukrepu ali za odkrivanje, kaj je treba izboljšati, preden ga skupina lahko podpre. Udeleženci glasujejo Strinjam se, Vzdržim se ali Ne strinjam se in lahko delijo razlog za svoje stališče.</p><p>Namesto zgolj štetja glasov na koncu vam pomisleki, izraženi med glasovanjem, omogočajo, da predlog sproti izboljšujete in sprejmete boljšo odločitev. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Preberite več o predlogih</a>.</p>
+      details_v2: "<h3><strong>Katero odločitev morate sprejeti?</strong></h3><p></p><h3><strong>Zakaj je to pomembno?</strong></h3><p></p><h3><strong>Kaj prosite ljudi, da storijo?</strong></h3><p></p><p>Delite svoje stališče in razlog zanj. Če se ne strinjate, pojasnite, kaj bi se moralo spremeniti, da bi to podprli.</p>"
     advice:
       process_subtitle: Poiščite nasvet glede odločitve, ki jo morate sprejeti
       process_introduction: <p>Poiščite nasvet glede odločitve, ki jo morate sprejeti, pri čemer se posvetujte z ljudmi, na katere to vpliva, ali tistimi, ki imajo strokovno znanje, da boste lahko sprejeli boljšo odločitev za svojo organizacijo.</p><ul><li><p> Nasveti vam pomagajo pri sprejemanju boljših odločitev za vašo organizacijo.</p></li><li><p> Spodbujati odnose, priložnosti za učenje in raznolike prispevke.</p></li><li><p> Spodbujajte iniciativnost in ustvarjalnost ter delo, ki vam bo v veselje.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Preberite več o postopku svetovanja</u></a> .</p>
@@ -625,6 +628,8 @@ sl:
       details: <h3 id="what-is-this-poll-about"><strong>O čem je ta anketa?</strong></h3><p></p><h3 id="why-is-this-important"> <strong>Zakaj je to pomembno?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"> <strong>Kaj zahtevate od ljudi?</strong></h3><p></p><p> Izberite možnost(-i), ki so vam naklonjene.</p>
       process_subtitle_v2: Izmerite priljubljenost z anketo z enim ali več možnimi odgovori
       process_introduction_v2: <p><strong>Večkratna izbira</strong> vam pomaga najti najbolj priljubljeno možnost. Udeleženci izbirajo s seznama — nastavite lahko, ali izberejo eno ali več možnosti.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Preberite več o večkratni izbiri</a>.</p>
+      title_v2: Kako naj poimenujemo novi prostor?
+      process_subtitle_v3: Izberite eno ali več možnosti s seznama
     score_poll:
       process_subtitle: Izmerite stopnjo podpore za vsako možnost
       process_introduction: <p>Uporabite anketo Score, kadar želite ljudi anketirati o njihovih željah, preferencah ali zanimanju za posamezno možnost.</p><p> <span>Udeleženci morajo oceniti vsako možnost in ji dodeliti oceno s premikanjem drsnika po lestvici.</span></p><p> <span>Rezultati so prikazani grafično skupaj s tabelo za vsako možnost, ki prikazuje skupno število točk, povprečno število točk in število volivcev.</span></p><p> Napredne nastavitve vključujejo »Glasovi so anonimni« in »Prikaži možnosti v naključnem vrstnem redu« – pogosto se uporabljajo za anketo Score za zmanjšanje morebitne pristranskosti pri glasovanju.</p><p> <a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Preberite več o anketi Score</a> .</p>
@@ -687,6 +692,7 @@ sl:
       no_meaning: Tega predloga ne podpiram
       no_prompt: Zakaj ne podpirate tega predloga?
       outcome_statement: "<p>Hvala za sodelovanje pri tem večinskem glasovanju.</p>"
+      process_introduction_v2: "<p><strong>Večina</strong> je namenjena preprostim odločitvam, ki potrebujejo jasen prag — udeleženci glasujejo Da, Vzdržim se ali Ne, predlog pa je sprejet, ko je dosežen kvorum in je več kot polovica glasov Da/Ne za Da. Vzdržani glasovi štejejo v kvorum, ne da bi vplivali na izid.</p><p>Za odločitve, pri katerih je pomembno obravnavati pomisleke in najti skupno rešitev, razmislite o predlogu, privolitvi ali soglasju.</p>"
     stv:
       title: Izvolite člane odbora
       details: <h3 id="what-is-this-election-about"><strong>O čem govorijo te volitve?</strong></h3><p></p><h3 id="how-many-seats"> <strong>Koliko sedežev je zasedenih?</strong></h3><p></p><h3 id="who-are-the-candidates"> <strong>Kdo so kandidati?</strong></h3><p></p><p> Glasujte tako, da kandidate povlečete v želeni vrstni red. 1. mesto je vaš najbolj priljubljen kandidat. Razvrstite lahko poljubno število kandidatov.</p>

@@ -1,40 +1,40 @@
 ---
 title: Vorschläge und Umfragen
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-24'
 sections:
-  introduction: 640ab07f1e7726c6
-  find-the-right-help: bd9296ff081edb45
-  proposals: c1bb3deef645e2ba
-  polls: 915aa88e895d0ead
-  start-a-proposal-or-poll: 5890626db6dcbb68
+  introduction: 164db121636f8db1
+  find-the-right-help: 17f35d4c70d59bbd
+  proposals: f09914c54888eb34
+  polls: b3b8ea3247a88d2d
+  start-a-proposal-or-poll: 3538d7a13b3ee6eb
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
-  what-happens-next: 7fe113c92c0a58bd
+  what-happens-next: 7fa075e931949bfc
   1-create-it: 19db3c1d68033d95
-  2-voting-opens: 31e946df9b500622
+  2-voting-opens: 7cc75c609d3e5dfb
   3-people-vote: '069db19b5ab54df8'
   4-it-closes: c25309b65cbd7a63
-  5-share-an-outcome: c4395042da03a5b8
+  5-share-an-outcome: 789d41ef214005da
 generated:
-  introduction: 0c37c35bf6ee9ca8
-  find-the-right-help: 513e91eade2811b1
-  proposals: '6083800300439521'
-  polls: f3b2700954a97afb
-  start-a-proposal-or-poll: 37ba841d9df62ed8
+  introduction: 0f28e8a341a0e2de
+  find-the-right-help: 251bbd4a6d1126a8
+  proposals: edcbcf3529fb29bc
+  polls: ebc3c9b0713338e1
+  start-a-proposal-or-poll: f9f42d951ba02a5e
   choose-whether-to-use-a-discussion: 2ce230d967414070
   in-a-discussion: fcf38b4025abd6e0
   without-a-discussion: 9527eb02f4717a81
-  what-happens-next: f5f4c3be874ef3d1
+  what-happens-next: 56b1f5329429883c
   1-create-it: '089d1d0b54ea9e63'
-  2-voting-opens: dc8d57aaf4b413c9
+  2-voting-opens: 36491eb61d14cbc6
   3-people-vote: 7221b9841fe7ce38
   4-it-closes: 89883280ebb4ffdb
-  5-share-an-outcome: 517b97775f6337f3
+  5-share-an-outcome: 2aca21eb7531a315
 title_source: d45b4ba3cb7a27cb
 title_generated: 06a783699efefdc4
 ---
@@ -43,55 +43,61 @@ title_generated: 06a783699efefdc4
 
 # Vorschläge und Abstimmungen
 
-Vorschläge und Abstimmungen sammeln strukturierte Antworten aus einer Gruppe. Nutze sie, um eine Idee zu prüfen, eine Entscheidung zu treffen, Prioritäten zu setzen, ein Treffen zu planen oder Vertretungen zu wählen.
+Jeder Vorschlag und jede Abstimmung auf Loomio folgt demselben grundlegenden Ablauf: Du stellst eine Frage mit einer Frist, Loomio benachrichtigt die Abstimmenden und sendet Erinnerungen vor dem Ende der Abstimmung, die Teilnehmenden stimmen ab und begründen ihre Stimme, und wenn die Abstimmung beendet ist, teilst du ein Fazit.
+
+Was sich von Entscheidung zu Entscheidung ändert, sind zwei Dinge:
+
+- **Abstimmungsarten** legen fest, wie Menschen antworten und wie das Ergebnis berechnet wird – ob sie Unterstützung für ein Vorgehen bestätigen, aus einer Liste auswählen, einen Besprechungstermin finden, bewerten, ordnen, Punkte verteilen oder eine Wahl durchführen.
+- **Umfragevorlagen** verbinden eine Abstimmungsart mit wiederverwendbaren Einstellungen – wie Titel-Platzhalter, Beschreibungstext, Antwortoptionen, Dauer, Erinnerungen und Quorum –, sodass deine Gruppe eigene Entscheidungsprozesse speichern und einheitlich wiederverwenden kann.
 
 <!-- translation-section: find-the-right-help -->
 
 ## Finde die passende Hilfe
 
-Diese Teile des Handbuchs beantworten unterschiedliche Fragen:
-
 | Wenn du … möchtest | Lies … |
 |---|---|
-| auswählen, was Teilnehmende ausdrücken sollen | [Vorschläge](../proposals/) oder [Abstimmungen](../proposal_types/) |
-| eine bestimmte Vorschlagsvorlage verwenden | [Stimmungsbild](../proposals/sense_check/), [Beratung](../proposals/advice/), [Konsent](../proposals/consent/) oder [Konsens](../proposals/consensus/) |
-| die für eine Gruppe verfügbaren Vorlagen konfigurieren | [Abstimmungsvorlagen](../poll_templates/) |
-| eine Entscheidung von der Diskussion bis zum Fazit begleiten | [Entscheidungen treffen](/guides/making-decisions/) |
-
-Eine **Abstimmungsart** legt fest, wie Menschen antworten und wie das Ergebnis berechnet wird. Eine **Abstimmungsvorlage** ist eine wiederverwendbare Konfiguration auf Grundlage einer Abstimmungsart mit voreingestellten Anweisungen, Optionen und Einstellungen. Ein **Entscheidungsprozess** kann eine Diskussion und mehrere Vorlagen umfassen, bevor die Gruppe zu einem Fazit kommt.
+| Unterstützung für ein Vorgehen bestätigen | [Vorschläge](/en/user_manual/polls/proposals) |
+| eine andere Abstimmungsart wählen | [Abstimmungen](/en/user_manual/polls/proposal_types) |
+| eine bestimmte Governance-Vorlage verwenden | [Stimmungsbild](/en/user_manual/polls/proposals/sense_check), [Beratung](/en/user_manual/polls/proposals/advice), [Konsent](/en/user_manual/polls/proposals/consent) oder [Konsens](/en/user_manual/polls/proposals/consensus) |
+| Vorlagen für deine Gruppe speichern, bearbeiten oder organisieren | [Abstimmungsvorlagen](/en/user_manual/polls/poll_templates) |
+| eine Entscheidung von der Diskussion bis zum Fazit begleiten | [Entscheidungen treffen](/en/guides/making_decisions) |
 
 <!-- translation-section: proposals -->
 
 ## Vorschläge
 
-Ein Vorschlag fordert Menschen auf, zu einer Aussage oder einem geplanten Vorgehen Stellung zu nehmen. Loomio bietet Vorlagen für häufige Zwecke:
+Ein [Vorschlag](/en/user_manual/polls/proposals) fordert Menschen auf, mit festgelegten Positionen und optionaler Begründung auf ein geplantes Vorgehen zu antworten. Da Teilnehmende Bedenken äußern und ihre Stimme ändern können, solange die Abstimmung geöffnet ist, kannst du einen Vorschlag laufend verfeinern, statt am Ende nur Stimmen zu zählen.
 
-- [Stimmungsbild](../proposals/sense_check/) sammelt erste Reaktionen;
-- [Beratung](../proposals/advice/) sammelt Beiträge für eine Person, die eine Entscheidung trifft;
-- [Konsent](../proposals/consent/) prüft, ob begründete Einwände bestehen; und
-- [Konsens](../proposals/consensus/) strebt eine gemeinsame Einigung an.
+Neue Gruppen starten mit **Vorschlag** (Zustimmung, Enthaltung, Widerspruch). Die **Abstimmungsvorlagen-Galerie** enthält außerdem fertige Vorschlagsvorlagen für gängige Governance-Methoden:
 
-Unter [Vorschläge](../proposals/) kannst du sie vergleichen.
+- [Stimmungsbild](/en/user_manual/polls/proposals/sense_check) sammelt frühzeitiges Feedback, bevor eine Entscheidung getroffen wird;
+- [Konsent](/en/user_manual/polls/proposals/consent) prüft, ob ein Vorschlag ohne schwerwiegende Einwände ausprobiert werden kann;
+- [Konsens](/en/user_manual/polls/proposals/consensus) strebt eine gemeinsame Einigung in der gesamten Gruppe an; und
+- **Mehrheitlich** verwendet Ja, Enthaltung und Nein mit einem integrierten Quorum von 50 % und einer Mehrheitsschwelle.
+
+Unter [Vorschläge](/en/user_manual/polls/proposals) kannst du sie vergleichen.
 
 <!-- translation-section: polls -->
 
 ## Abstimmungen
 
-Nutze eine Abstimmung, wenn Teilnehmende Optionen auswählen, ihre Verfügbarkeit angeben, zu einer Veranstaltung zu- oder absagen, Punkte verteilen, Optionen bewerten, Präferenzen ordnen oder eine Stimme bei einer Wahl abgeben sollen:
+Über Vorschläge hinaus bietet Loomio Abstimmungsarten zum Auswählen von Optionen, Planen von Terminen, Priorisieren und Wählen. Jede Abstimmungsart wird auf einer eigenen Seite vorgestellt:
 
-- [Mehrfachauswahl](../choose/) ermittelt beliebte Optionen;
-- [Terminfindung](../meeting_polls/) ermittelt, wann Menschen Zeit haben;
-- [Veranstaltungseinladung](../events/) plant eine Veranstaltung und bestätigt, wer kommt;
-- [Punktabstimmung](../allocate/) verteilt ein begrenztes Budget an Punkten;
-- [Bewertungsabstimmung](../score/) bewertet jede Option auf einer Skala;
-- [Rangfolge](../rank/) ermittelt eine gemeinsame Rangfolge der Präferenzen; und
-- [Wahl](../stv/) wählt eine oder mehrere Personen mittels übertragbarer Einzelstimmgebung (STV).
+- [Mehrfachauswahl](/en/user_manual/polls/choose) lässt Teilnehmende eine oder mehrere Optionen aus einer Liste auswählen;
+- [Terminfindung](/en/user_manual/polls/meeting_polls) ermittelt, wann Menschen über Zeitzonen hinweg verfügbar sind;
+- [Rangfolge](/en/user_manual/polls/rank) ordnet Optionen nach der Präferenz der Gruppe;
+- [Bewertungsabstimmung](/en/user_manual/polls/score) bewertet jede Option auf einer Zahlenskala;
+- [Punktabstimmung](/en/user_manual/polls/allocate) verteilt ein begrenztes Budget an Punkten, um Prioritäten sichtbar zu machen;
+- [Wahl](/en/user_manual/polls/stv) wählt eine oder mehrere Personen mittels übertragbarer Einzelstimmgebung (STV); und
+- [Veranstaltungseinladung](/en/user_manual/polls/events) plant eine Veranstaltung und bestätigt, wer teilnimmt.
 
-Unter [Abstimmungen](../proposal_types/) kannst du sie vergleichen.
+Unter [Abstimmungen](/en/user_manual/polls/proposal_types) kannst du sie vergleichen.
 
 <!-- translation-section: start-a-proposal-or-poll -->
 
 ## Starte einen Vorschlag oder eine Abstimmung
+
+Neue Gruppen starten mit drei Standardvorlagen – **Vorschlag**, **Mehrfachauswahl** und **Terminfindung**. Wähle **Weitere Vorlagen ansehen**, um die **Abstimmungsvorlagen-Galerie** zu öffnen und weitere Abstimmungsarten und Governance-Vorlagen auszuprobieren oder hinzuzufügen.
 
 <!-- translation-section: choose-whether-to-use-a-discussion -->
 
@@ -123,7 +129,7 @@ Wenn du gleichzeitig eine Diskussion und eine Abstimmung erstellst, nur damit Me
 
 ## Vom Start bis zum Fazit
 
-Ein Vorschlag oder eine Abstimmung durchläuft diese Phasen.
+Jeder Vorschlag und jede Abstimmung durchläuft dieselben fünf Phasen.
 
 <!-- translation-section: 1-create-it -->
 
@@ -141,7 +147,7 @@ Erst wenn du Schritt 3 abschließt, wird etwas gespeichert oder gesendet.
 
 ### 2. Bevor die Stimmabgabe beginnt (Entwurf oder geplant)
 
-Wenn du eine Abstimmung als Entwurf speicherst oder für später planst, können Personen, die den Thread lesen dürfen, sie sehen, aber noch nicht abstimmen. Bevor die Stimmabgabe beginnt, kannst du gemeinsam an den Details arbeiten, Einstellungen wie anonyme Abstimmung ändern sowie unter [Abstimmende verwalten](../manage_voters/) Abstimmende hinzufügen oder entfernen oder Stimmgewichte anpassen. Wähle **Abstimmung öffnen** oder **Öffnen & beenden**, wenn du bereit bist zu starten.
+Wenn du eine Abstimmung als Entwurf speicherst oder für später planst, können Personen, die den Thread lesen dürfen, sie sehen, aber noch nicht abstimmen. Bevor die Stimmabgabe beginnt, kannst du gemeinsam an den Details arbeiten, Einstellungen wie anonyme Abstimmung ändern sowie unter [Abstimmende verwalten](/en/user_manual/polls/manage_voters) Abstimmende hinzufügen oder entfernen oder Stimmgewichte anpassen. Wähle **Abstimmung öffnen** oder **Öffnen & beenden**, wenn du bereit bist zu starten.
 
 <!-- translation-section: 3-people-vote -->
 
@@ -159,8 +165,10 @@ Die Abstimmung wird automatisch zum Endzeitpunkt beendet, oder ein Thread-Admin 
 
 ### 5. Teile ein Fazit
 
-Wenn die Abstimmung beendet ist, bittet Loomio die Thread-Admins, ein Fazit zu teilen. Das Fazit beschreibt, was entschieden wurde und was als Nächstes geschieht. Es erscheint über dem Ergebnis und ist damit das Erste, was die Teilnehmenden lesen. Wenn du es veröffentlichst, kannst du die Teilnehmenden benachrichtigen. Sie erhalten eine E-Mail mit dem Ergebnis und dem Fazit.
+Wenn die Abstimmung beendet ist, bittet Loomio die Thread-Admins, ein Fazit zu teilen. Das Fazit beschreibt, was entschieden wurde und was als Nächstes geschieht. Es erscheint über dem Ergebnis und ist damit das Erste, was die Teilnehmenden lesen. Wenn du es veröffentlichst, kannst du die Teilnehmenden benachrichtigen – sie erhalten eine E-Mail mit dem Ergebnis und dem Fazit.
 
-Du kannst auch ein **Prüfungsdatum** festlegen. An diesem Tag erinnert dich Loomio daran, die Entscheidung zu überprüfen.
+Du kannst auch ein **Prüfungsdatum** festlegen, damit dich Loomio an diesem Tag daran erinnert, die Entscheidung zu überprüfen.
+
+Wenn sich das Format und die Einstellungen der Abstimmung für deine Gruppe bewährt haben, wähle **Als Vorlage speichern**, um diese Konfiguration für zukünftige Entscheidungen wiederzuverwenden. Siehe [Abstimmungsvorlagen](/en/user_manual/polls/poll_templates).
 
 ![Ein veröffentlichtes Fazit für das Winter Safety and Racing Protocol mit einem Prüfungsdatum](outcome_published.png)

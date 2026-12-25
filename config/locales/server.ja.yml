@@ -507,6 +507,9 @@ ja:
       disagree_prompt: この提案をどのように改善すれば、支持していただけるでしょうか?
       abstain_meaning: この決定について投票しないことを選択する、または投票することができない。
       abstain_prompt: なぜ棄権するのか、あるいはこの決定について投票できないと感じるのか、その理由は何ですか？
+      process_subtitle_v2: 行動に賛成・棄権・反対で投票します
+      process_introduction_v2: <p><strong>提案</strong>は、ある行動方針への支持を確認したり、グループとして支持するために改善が必要な点を明らかにしたりするために使います。参加者は賛成・棄権・反対で投票し、その理由を共有できます。</p><p>最後に票を集計するだけでなく、投票中に出た懸念を踏まえて提案を磨き上げ、より納得感のある決定につなげられます。<a target="_blank" href="/docs/en/user_manual/polls/proposals">提案について詳しく見る</a>。</p>
+      details_v2: "<h3><strong>何についての決定が必要ですか？</strong></h3><p></p><h3><strong>なぜこれが重要ですか？</strong></h3><p></p><h3><strong>参加者に何を求めていますか？</strong></h3><p></p><p>自分の立場と理由を共有してください。反対の場合は、どう変われば支持できるかを説明してください。</p>"
     advice:
       process_subtitle: 必要な決定についてアドバイスを求めます
       process_introduction: <p>組織にとってより良い決定を下せるよう、影響を受ける人や専門知識を持つ人からアドバイスを得て、必要な決定についてアドバイスを求めてください。</p><ul><li><p>アドバイスは、組織にとってより良い意思決定を行うのに役立ちます。</p></li><li><p>人間関係、学習機会、多様な意見を育みます。</p></li><li><p>自発性と創造性を刺激し、仕事をより楽しくします。</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>アドバイスプロセスの詳細については、こちらをご覧ください</u></a>。</p>
@@ -625,6 +628,8 @@ ja:
       details: <h3 id="what-is-this-poll-about"><strong>このアンケートは何についてですか？</strong></h3><p></p><h3 id="why-is-this-important"><strong>なぜこれが重要なのでしょうか?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>人々に何をするよう求めているのですか?</strong></h3><p></p><p>ご希望の選択肢を選択してください。</p>
       process_subtitle_v2: 人気度を測るには、単一選択式または複数選択式のアンケートをご利用ください。
       process_introduction_v2: <p><strong>選択式</strong>は、最も人気のある選択肢を見つけるのに役立ちます。参加者は一覧から選びます。1つだけ選ぶか、複数選べるかを設定できます。</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">選択式の詳細を見る</a>。</p>
+      title_v2: 新しいスペースの名前は何にしますか？
+      process_subtitle_v3: リストから1つ以上の選択肢を選びます
     score_poll:
       process_subtitle: 各選択肢の支持度を測定する
       process_introduction: <p>各選択肢に対する人々の希望、好み、関心を調べるには、スコア投票を使用します。</p><p><span>参加者は各選択肢を評価し、目盛りに沿ってスライダーを動かして点数を付けます。</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">スコア投票の詳細をご覧ください</a>。</p>
@@ -687,6 +692,7 @@ ja:
       no_meaning: 私はこの提案を支持しない
       no_prompt: なぜこの提案を支持しないのですか?
       outcome_statement: "<p>この多数決投票にご参加いただきありがとうございます。</p>"
+      process_introduction_v2: "<p><strong>多数決</strong>は、明確な基準が必要なシンプルな決定に適しています。参加者ははい・棄権・いいえで投票し、定足数に達した上で、はい・いいえの過半数が「はい」であれば提案が可決されます。棄権は結果に影響せず、定足数に含まれます。</p><p>懸念を話し合い、共通点を見つけることが重要な決定には、提案・同意・コンセンサスを検討してください。</p>"
     stv:
       title: 委員会のメンバーを選出する
       details: <h3 id="what-is-this-election-about"><strong>今回の選挙の争点は何ですか？</strong></h3><p></p><h3 id="how-many-seats"><strong>何席が埋まる予定ですか？</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>候補者は誰ですか？</strong></h3><p></p><p>候補者をドラッグして、お好みの順位に並べ替えて投票してください。1位が最も好ましい候補者です。順位付けできる候補者の数は自由です。</p>

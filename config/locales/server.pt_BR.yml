@@ -537,6 +537,9 @@ pt_BR:
       disagree_prompt: Como esta proposta poderia ser melhorada para que você possa apoiá-la?
       abstain_meaning: Optei por não votar ou por não ter condições de votar nesta decisão.
       abstain_prompt: Por que você está se abstendo ou não se sente apto(a) a votar nesta decisão?
+      process_subtitle_v2: Vote Concordo, Me abstenho ou Discordo sobre uma ação
+      process_introduction_v2: <p><strong>Proposta</strong> é usada para confirmar apoio a um plano de ação ou identificar o que precisa melhorar antes que o grupo possa apoiá-lo. Os participantes votam Concordo, Me abstenho ou Discordo e podem compartilhar o motivo da sua posição.</p><p>Em vez de apenas contar votos no final, as preocupações levantadas durante a votação permitem aprimorar a proposta ao longo do processo e chegar a uma decisão mais forte. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Leia mais sobre Propostas</a>.</p>
+      details_v2: "<h3><strong>Qual é a decisão que você precisa tomar?</strong></h3><p></p><h3><strong>Por que isso é importante?</strong></h3><p></p><h3><strong>O que você está pedindo que as pessoas façam?</strong></h3><p></p><p>Compartilhe sua posição e o motivo. Se discordar, explique o que precisaria mudar para você apoiar isso.</p>"
     advice:
       process_subtitle: Procure aconselhamento sobre uma decisão que você precisa tomar
       process_introduction: <p>Procure orientação sobre uma decisão que você precisa tomar, com a ajuda de pessoas impactadas ou que tenham experiência, para que você possa tomar uma decisão melhor para sua organização.</p><ul><li><p> Conselhos ajudam você a tomar uma decisão melhor para sua organização.</p></li><li><p> Promova relacionamentos, oportunidades de aprendizado e contribuições diversas.</p></li><li><p> Estimule a iniciativa e a criatividade, e um trabalho mais prazeroso.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Saiba mais sobre o processo de aconselhamento</u></a> .</p>
@@ -655,6 +658,8 @@ pt_BR:
       details: <h3 id="what-is-this-poll-about"><strong>Sobre o que é essa enquete?</strong></h3><p></p><h3 id="why-is-this-important"> <strong>Por que isso é importante?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"> <strong>O que você está pedindo para as pessoas fazerem?</strong></h3><p></p><p> Escolha a(s) opção(ões) que você prefere.</p>
       process_subtitle_v2: Meça a popularidade com uma enquete de escolha única ou múltipla
       process_introduction_v2: <p><strong>Múltipla escolha</strong> ajuda você a encontrar a opção mais popular. Os participantes escolhem em uma lista — você pode configurar se selecionam uma ou várias opções.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Leia mais sobre Múltipla escolha</a>.</p>
+      title_v2: Como devemos chamar o novo espaço?
+      process_subtitle_v3: Escolha uma ou mais opções de uma lista
     score_poll:
       process_subtitle: Medir o grau de suporte para cada opção
       process_introduction: <p>Use a enquete de pontuação quando quiser consultar as pessoas sobre seus desejos, preferências ou interesses em cada opção.</p><p><span>Os participantes são solicitados a avaliar cada opção e atribuir uma pontuação movendo um controle deslizante ao longo de uma escala.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Leia mais sobre a enquete de pontuação</a>.</p>
@@ -717,6 +722,7 @@ pt_BR:
       no_meaning: Não apoio esta proposta.
       no_prompt: Por que você não apoia esta proposta?
       outcome_statement: "<p>Obrigado por participar desta votação majoritária.</p>"
+      process_introduction_v2: "<p><strong>Maioria</strong> é para decisões diretas que precisam de um limite claro — os participantes votam Sim, Me abstenho ou Não, e a proposta é aprovada quando o quórum é atingido e mais da metade dos votos Sim/Não são Sim. Abstenções contam para o quórum sem diluir o resultado.</p><p>Para decisões em que é importante trabalhar preocupações e encontrar um ponto em comum, considere Proposta, Consentimento ou Consenso.</p>"
     stv:
       title: Eleger membros do comitê
       details: <h3 id="what-is-this-election-about"><strong>Sobre o que trata esta eleição?</strong></h3><p></p><h3 id="how-many-seats"> <strong>Quantas vagas estão sendo preenchidas?</strong></h3><p></p><h3 id="who-are-the-candidates"> <strong>Quem são os candidatos?</strong></h3><p></p><p> Vote arrastando os candidatos na ordem de sua preferência. A primeira posição indica o seu candidato preferido. Você pode classificar quantos candidatos quiser.</p>

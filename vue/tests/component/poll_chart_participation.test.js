@@ -8,7 +8,13 @@ vi.mock('@/shared/services/records', () => ({default: {
 vi.mock('@/shared/services/session', () => ({default: {isSignedIn: () => false}}));
 vi.mock('@/i18n', () => ({I18n: {global: {t: key => key}}}));
 vi.mock('vue-i18n', () => ({useI18n: () => ({
-  t: (key, args) => args?.pct === undefined ? key : `${key}: ${args.num}/${args.total}, ${args.pct}%`
+  t: (key, args) => {
+    if (args?.pct === undefined) return key;
+    if (key === 'poll_common_percent_voted.pct_vote_weight_participation_totals') {
+      return `${key}: ${args.num}/${args.total}, ${args.weight_cast}/${args.weight_eligible}, ${args.pct}%`;
+    }
+    return `${key}: ${args.num}/${args.total}, ${args.pct}%`;
+  }
 })}));
 
 import ChartPanel from '@/components/poll/common/chart/panel.vue';
@@ -93,6 +99,12 @@ describe('chart participation follows the selected results column', () => {
     const {participation, select} = mountPanel({weightedVoting: false, participationPct: 33});
     await select('score');
     expect(participation()).toBe('poll_common_percent_voted.pct_participation: 1/3, 33%');
+  });
+
+  it('shows issued and cast vote weight totals when serialized on weighted polls', async () => {
+    const {participation} = mountPanel({voteWeightCast: 8, voteWeightEligible: 10});
+    await nextTick();
+    expect(participation()).toBe('poll_common_percent_voted.pct_vote_weight_participation_totals: 1/3, 8/10, 80%');
   });
 
   it('does not mount the results table or expose anonymous participation before closing', () => {

@@ -107,6 +107,7 @@ describe('weighted poll rules', () => {
       props: {poll: {
         id: 1, pollType: 'proposal', weightedVoting: true, quorumPct: 60,
         quorumShortfall: 0, quorumReached: false, closingAt: '2026-10-30',
+        participationPct: 50, voteCountCast: 1, voteCountEligible: 2,
         results: [{name: 'Agree', test_operator: 'gte', test_percent: 60, test_result: false,
           test_requirement_key: 'poll_option_form.name_gte_eligible_vote_weight'}],
         config: () => ({has_options: false}), showResults: () => true, isClosed: () => false

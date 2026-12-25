@@ -361,3 +361,38 @@ private final class FakeAuthenticationService: MobileAuthenticationProviding {
             device: MobileTokenResponse.Device(id: deviceID, name: "Test phone"), scope: "activity:read notifications:manage")
     }
 }
+
+@MainActor
+final class PresentationAnchorResolverTests: XCTestCase {
+    func testSkipsForegroundSceneWithoutWindowsAndSelectsWindowedScene() {
+        let secondaryWindow = UIWindow()
+        let candidates = [
+            PresentationAnchorResolver.SceneCandidate(isForegroundActive: true, keyWindow: nil, fallbackWindow: nil),
+            PresentationAnchorResolver.SceneCandidate(isForegroundActive: false, keyWindow: nil, fallbackWindow: secondaryWindow)
+        ]
+
+        XCTAssertTrue(PresentationAnchorResolver.preferredWindow(from: candidates) === secondaryWindow)
+    }
+
+    func testPrefersKeyWindowInForegroundActiveScene() {
+        let backgroundKey = UIWindow()
+        let activeFallback = UIWindow()
+        let activeKey = UIWindow()
+        let candidates = [
+            PresentationAnchorResolver.SceneCandidate(isForegroundActive: false, keyWindow: backgroundKey, fallbackWindow: backgroundKey),
+            PresentationAnchorResolver.SceneCandidate(isForegroundActive: true, keyWindow: activeKey, fallbackWindow: activeFallback)
+        ]
+
+        XCTAssertTrue(PresentationAnchorResolver.preferredWindow(from: candidates) === activeKey)
+    }
+
+    func testReturnsNilWhenNoSceneHasAWindow() {
+        let candidates = [
+            PresentationAnchorResolver.SceneCandidate(isForegroundActive: true, keyWindow: nil, fallbackWindow: nil),
+            PresentationAnchorResolver.SceneCandidate(isForegroundActive: false, keyWindow: nil, fallbackWindow: nil)
+        ]
+
+        XCTAssertNil(PresentationAnchorResolver.preferredWindow(from: candidates))
+        XCTAssertNil(PresentationAnchorResolver.preferredWindow(from: []))
+    }
+}

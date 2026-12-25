@@ -218,22 +218,28 @@ module Null::Group
     []
   end
 
+  def legacy_default_poll_templates?
+    false
+  end
+
   def poll_template_positions
     {
-      'question' => 0,
-      'check' => 1,
-      'advice' => 2,
-      'consent' => 3,
-      'consensus' => 4,
-      'gradients_of_agreement' => 5,
-      'poll' => 6,
-      'meeting' => 7,
-      'event' => 8,
+      'proposal' => 0,
+      'poll' => 1,
+      'meeting' => 2,
+      'check' => 3,
+      'consent' => 4,
+      'consensus' => 5,
+      'majority' => 6,
+      'advice' => 7,
+      'gradients_of_agreement' => 8,
       'dot_vote' => 9,
       'score' => 10,
       'ranked_choice' => 11,
       'stv' => 12,
-      'count' => 13,
+      'event' => 13,
+      'count' => 14,
+      'question' => 15,
     }
   end
 

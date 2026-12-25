@@ -1,40 +1,40 @@
 ---
 title: Javaslatok és szavazások
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-24'
 sections:
-  introduction: 640ab07f1e7726c6
-  find-the-right-help: bd9296ff081edb45
-  proposals: c1bb3deef645e2ba
-  polls: 915aa88e895d0ead
-  start-a-proposal-or-poll: 5890626db6dcbb68
+  introduction: 164db121636f8db1
+  find-the-right-help: 17f35d4c70d59bbd
+  proposals: f09914c54888eb34
+  polls: b3b8ea3247a88d2d
+  start-a-proposal-or-poll: 3538d7a13b3ee6eb
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
-  what-happens-next: 7fe113c92c0a58bd
+  what-happens-next: 7fa075e931949bfc
   1-create-it: 19db3c1d68033d95
-  2-voting-opens: 31e946df9b500622
+  2-voting-opens: 7cc75c609d3e5dfb
   3-people-vote: '069db19b5ab54df8'
   4-it-closes: c25309b65cbd7a63
-  5-share-an-outcome: c4395042da03a5b8
+  5-share-an-outcome: 789d41ef214005da
 generated:
-  introduction: 7e98ee48f235ca26
-  find-the-right-help: 90c2f6fb19e96ada
-  proposals: c8a187c463c5f544
-  polls: 8dd2a1e8b0f2845a
-  start-a-proposal-or-poll: '0968465bb756317c'
+  introduction: 74e7b500cbf2eac1
+  find-the-right-help: 5b7c50d657fc3276
+  proposals: b623b8ec0804f721
+  polls: 3488ac8094aefdbf
+  start-a-proposal-or-poll: f06a2c02b4057bc4
   choose-whether-to-use-a-discussion: d4b1899a91734f9c
   in-a-discussion: ff9dac4f38fa5a85
   without-a-discussion: 66bb5be23f66bc65
-  what-happens-next: 6f9853d1ebd6c0cb
+  what-happens-next: 9678e7ac3e1b146d
   1-create-it: b09957e57df5cd6f
-  2-voting-opens: 431574792444a59a
+  2-voting-opens: cf8e4b883936b78d
   3-people-vote: 5568a793453b4a30
   4-it-closes: fc0222231c3d68e4
-  5-share-an-outcome: 201759b80ac22d7d
+  5-share-an-outcome: 5f9dbce60edab3ac
 title_source: d45b4ba3cb7a27cb
 title_generated: b90b8b4620a81657
 ---
@@ -43,55 +43,61 @@ title_generated: b90b8b4620a81657
 
 # Javaslatok és szavazások
 
-A javaslatok és szavazások strukturált válaszokat gyűjtenek a csoport tagjaitól. Használd őket egy ötlet kipróbálására, döntéshozatalra, prioritások meghatározására, egy találkozó időpontjának egyeztetésére vagy képviselők megválasztására.
+A Loomióban minden javaslat és szavazás ugyanazt az alapvető folyamatot követi: felteszel egy kérdést határidővel, a Loomio értesíti a szavazókat és emlékeztetőket küld a szavazás lezárása előtt, az emberek szavaznak és megosztják az indoklásukat, a szavazás lezárásakor pedig megosztasz egy következtetést.
+
+Két dolog változik az egyes döntések között:
+
+- A **szavazási módok** határozzák meg, hogyan válaszolnak az emberek, és hogyan számítja ki a rendszer az eredményeket – legyen szó egy tervezett lépés támogatásának megerősítéséről, listából való választásról, találkozó időpontjának egyeztetéséről, értékelésről, rangsorolásról, pontok elosztásáról vagy választás lebonyolításáról.
+- A **Szavazási sablonok** egy szavazási módot fognak össze újra felhasználható beállításokkal – például a cím helyőrzőjével, a leírás részleteivel, a válaszlehetőségekkel, az időtartammal, az emlékeztetőkkel és a határozatképességgel –, így a csoportod elmentheti a saját döntési folyamatait, és következetesen újra felhasználhatja őket.
 
 <!-- translation-section: find-the-right-help -->
 
 ## Találd meg a megfelelő segítséget
 
-A kézikönyv következő részei különböző kérdésekre adnak választ:
-
-| Ha szeretnéd… | Olvasd el… |
+| Ha szeretnél… | Olvasd el… |
 |---|---|
-| Kiválasztani, mit fejezzenek ki a résztvevők | [Javaslatok](../proposals/) vagy [Szavazások](../proposal_types/) |
-| Egy adott javaslatsablont használni | [Hangulatfelmérés](../proposals/sense_check/), [Tanács](../proposals/advice/), [Beleegyezés](../proposals/consent/) vagy [Konszenzus](../proposals/consensus/) |
-| Beállítani a csoport számára elérhető sablonokat | [Szavazási sablonok](../poll_templates/) |
-| Segíteni a döntéshozatalt a beszélgetéstől a következtetésig | [Döntéshozatal](/guides/making-decisions/) |
-
-A **szavazási mód** meghatározza, hogyan válaszolnak az emberek, és hogyan számítja ki a rendszer az eredményeket. A **szavazási sablon** egy szavazási módra épülő, újra felhasználható beállításkészlet, előre megadott utasításokkal, lehetőségekkel és beállításokkal. A **döntési folyamat** során a csoport beszélgetést és több sablont is használhat, mielőtt következtetésre jut.
+| Megerősíteni egy tervezett lépés támogatottságát | [Javaslatok](/en/user_manual/polls/proposals) |
+| Másik szavazási módot választani | [Szavazások](/en/user_manual/polls/proposal_types) |
+| Egy adott döntéshozatali sablont használni | [Hangulatfelmérés](/en/user_manual/polls/proposals/sense_check), [Tanács](/en/user_manual/polls/proposals/advice), [Beleegyezés](/en/user_manual/polls/proposals/consent) vagy [Konszenzus](/en/user_manual/polls/proposals/consensus) |
+| Sablonokat menteni, szerkeszteni vagy rendszerezni a csoportod számára | [Szavazási sablonok](/en/user_manual/polls/poll_templates) |
+| Segíteni egy döntéshozatalt a beszélgetéstől a következtetésig | [Döntéshozatal](/en/guides/making_decisions) |
 
 <!-- translation-section: proposals -->
 
 ## Javaslatok
 
-A javaslat arra kéri az embereket, hogy reagáljanak egy állításra vagy tervezett lépésre. A Loomio sablonokat kínál a gyakori célokhoz:
+A [Javaslat](/en/user_manual/polls/proposals) arra kéri az embereket, hogy meghatározott álláspontokkal és opcionális indoklással reagáljanak egy tervezett lépésre. Mivel a szavazás nyitva tartása alatt az emberek felvethetik az aggályaikat és módosíthatják a szavazatukat, menet közben is finomíthatsz a javaslaton, ahelyett hogy csak a végén számolnád meg a szavazatokat.
 
-- A [Hangulatfelmérés](../proposals/sense_check/) kezdeti reakciókat gyűjt;
-- a [Tanács](../proposals/advice/) észrevételeket gyűjt a döntéshozó számára;
-- a [Beleegyezés](../proposals/consent/) feltárja a megalapozott kifogásokat; és
-- a [Konszenzus](../proposals/consensus/) közös egyetértésre törekszik.
+Az új csoportok a **Javaslat** (Egyetértek, Tartózkodom, Nem értek egyet) sablonnal indulnak. A **Szavazási sablongaléria** emellett kész javaslatsablonokat is tartalmaz a gyakori döntéshozatali módszerekhez:
 
-Az összehasonlításukhoz olvasd el a [Javaslatok](../proposals/) oldalt.
+- A [Hangulatfelmérés](/en/user_manual/polls/proposals/sense_check) korai visszajelzéseket gyűjt, mielőtt elköteleződnétek egy döntés mellett;
+- a [Beleegyezés](/en/user_manual/polls/proposals/consent) azt vizsgálja, hogy egy javaslat biztonságosan kipróbálható-e megalapozott kifogások nélkül;
+- a [Konszenzus](/en/user_manual/polls/proposals/consensus) közös egyetértésre törekszik az egész csoportban; és
+- a **Többség** az Igen, Tartózkodom és Nem lehetőségeket használja beépített 50%-os határozatképességgel és többségi küszöbbel.
+
+Az összehasonlításukhoz olvasd el a [Javaslatok](/en/user_manual/polls/proposals) oldalt.
 
 <!-- translation-section: polls -->
 
 ## Szavazások
 
-Használj szavazást, ha a résztvevőknek lehetőségeket kell kiválasztaniuk, jelezniük kell, mikor érnek rá, vissza kell igazolniuk egy eseményen való részvételt, pontokat kell elosztaniuk, lehetőségeket kell értékelniük, preferenciákat kell rangsorolniuk, vagy választáson kell szavazniuk:
+A javaslatokon túl a Loomio további szavazási módokat is kínál lehetőségek kiválasztásához, időpont-egyeztetéshez, priorizáláshoz és választásokhoz. Minden szavazási módot külön oldal mutat be:
 
-- A [Feleletválasztós szavazás](../choose/) megmutatja a népszerű lehetőségeket;
-- az [Időpontszavazás](../meeting_polls/) megmutatja, mikor érnek rá az emberek;
-- az [Esemény visszajelzés](../events/) egy eseményt ütemez és visszaigazolja, ki vesz részt rajta;
-- a [Pontszavazás](../allocate/) korlátozott számú pontot oszt el;
-- az [Értékelő szavazás](../score/) minden lehetőséget egy skálán értékel;
-- a [Rangsorolás](../rank/) meghatározza a preferenciák összesített sorrendjét; és
-- a [Választás](../stv/) egy vagy több nyertest választ meg az egyetlen átruházható szavazat (STV) módszerével.
+- A [Feleletválasztós](/en/user_manual/polls/choose) szavazás lehetővé teszi, hogy az emberek egy vagy több lehetőséget válasszanak egy listából;
+- az [Időpontszavazás](/en/user_manual/polls/meeting_polls) megmutatja, mikor érnek rá az emberek különböző időzónákban;
+- a [Rangsorolás](/en/user_manual/polls/rank) a csoport preferenciái szerint rendezi sorba a lehetőségeket;
+- az [Értékelő szavazás](/en/user_manual/polls/score) minden lehetőséget számskálán értékel;
+- a [Pontszavazás](/en/user_manual/polls/allocate) korlátozott számú pont elosztásával tárja fel a prioritásokat;
+- a [Választás](/en/user_manual/polls/stv) egy vagy több nyertest választ meg az egyetlen átruházható szavazat (STV) módszerével; és
+- az [Esemény visszajelzés](/en/user_manual/polls/events) egy eseményt ütemez, és visszaigazolja, ki vesz részt rajta.
 
-Az összehasonlításukhoz olvasd el a [Szavazások](../proposal_types/) oldalt.
+Az összehasonlításukhoz olvasd el a [Szavazások](/en/user_manual/polls/proposal_types) oldalt.
 
 <!-- translation-section: start-a-proposal-or-poll -->
 
 ## Indíts javaslatot vagy szavazást
+
+Az új csoportok három alapértelmezett sablonnal indulnak: **Javaslat**, **Feleletválasztós** és **Időpontszavazás**. Válaszd a **További sablonok böngészése** lehetőséget a **Szavazási sablongaléria** megnyitásához, ahol más szavazási módokat és döntéshozatali sablonokat is kipróbálhatsz vagy hozzáadhatsz.
 
 <!-- translation-section: choose-whether-to-use-a-discussion -->
 
@@ -123,7 +129,7 @@ Ha egyszerre hozol létre beszélgetést és szavazást pusztán a szavazatok gy
 
 ## Az indítástól a következtetésig
 
-A javaslat vagy szavazás a következő szakaszokon halad végig.
+Minden javaslat és szavazás ugyanazon az öt szakaszon halad végig.
 
 <!-- translation-section: 1-create-it -->
 
@@ -141,7 +147,7 @@ A 3. lépés befejezéséig a rendszer semmit sem ment el és nem küld ki.
 
 ### 2. A szavazás megnyitása előtt (piszkozat vagy ütemezett)
 
-Ha piszkozatként mented a szavazást, vagy későbbre ütemezed, azok, akik olvashatják a szálat, láthatják, de még nem szavazhatnak. A szavazás megnyitása előtt együtt dolgozhattok a részleteken, módosíthatod a beállításokat, például a névtelen szavazást, valamint hozzáadhatsz vagy eltávolíthatsz szavazókat, illetve módosíthatod a szavazati súlyokat a [Szavazók kezelése](../manage_voters/) oldalon. Válaszd a **Szavazás megnyitása** vagy a **Nyitás és lezárás** lehetőséget, amikor készen állsz az indításra.
+Ha piszkozatként mented a szavazást, vagy későbbre ütemezed, azok, akik olvashatják a szálat, láthatják, de még nem szavazhatnak. A szavazás megnyitása előtt együtt dolgozhattok a részleteken, módosíthatod a beállításokat, például a névtelen szavazást, valamint hozzáadhatsz vagy eltávolíthatsz szavazókat, illetve módosíthatod a szavazati súlyokat a [Szavazók kezelése](/en/user_manual/polls/manage_voters) oldalon. Válaszd a **Szavazás megnyitása** vagy a **Nyitás és lezárás** lehetőséget, amikor készen állsz az indításra.
 
 <!-- translation-section: 3-people-vote -->
 
@@ -159,8 +165,10 @@ A szavazás automatikusan lezárul a lezárási időpontban, vagy a szál adminj
 
 ### 5. Oszd meg a következtetést
 
-Amikor a szavazás lezárul, a Loomio megkéri a szál adminjait, hogy osszák meg a következtetést. A következtetés leírja, milyen döntés született, és mi történik ezután. Az eredmények felett jelenik meg, így az emberek ezt olvassák el először. Amikor közzéteszed, értesítheted az embereket. E-mailt kapnak az eredményekkel és a következtetéssel.
+Amikor a szavazás lezárul, a Loomio megkéri a szál adminjait, hogy osszák meg a következtetést. A következtetés leírja, milyen döntés született, és mi történik ezután. Az eredmények felett jelenik meg, így az emberek ezt olvassák el először. Amikor közzéteszed, értesítheted az embereket – e-mailt kapnak az eredményekkel és a következtetéssel.
 
-Az **Ellenőrzési dátum** beállításával megadhatod, mikor szeretnéd felülvizsgálni a döntést. Ezen a napon a Loomio emlékeztet a döntés felülvizsgálatára.
+Az **Ellenőrzési dátum** beállításával megadhatod, mikor szeretnéd felülvizsgálni a döntést, így a Loomio ezen a napon emlékeztet rá.
+
+Ha a szavazás formátuma és beállításai jól beváltak a csoportod számára, válaszd a **Mentés sablonként** lehetőséget, hogy jövőbeli döntéseknél is újra felhasználhasd ezt a beállítást. Lásd a [Szavazási sablonok](/en/user_manual/polls/poll_templates) oldalt.
 
 ![Közzétett következtetés a Winter Safety and Racing Protocol számára ellenőrzési dátummal](outcome_published.png)

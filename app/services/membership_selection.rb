@@ -83,7 +83,7 @@ class MembershipSelection
       end
 
       chain = MembershipQuery.visible_to(user: actor)
-      scope = MembershipQuery.search(chain: chain, params: @filter_params)
+      scope = MembershipQuery.search(chain: chain, params: @filter_params, actor: actor)
       scope = scope.where.not(id: @excluded_ids) if @excluded_ids.any?
       scope.unscope(:order, :includes).distinct.order(:id).pluck(:id)
     when :ids

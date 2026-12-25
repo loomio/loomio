@@ -1,43 +1,41 @@
 ---
 sections:
-  introduction: 640ab07f1e7726c6
-  find-the-right-help: bd9296ff081edb45
-  proposals: c1bb3deef645e2ba
-  polls: 915aa88e895d0ead
-  start-a-proposal-or-poll: 5890626db6dcbb68
+  introduction: 164db121636f8db1
+  find-the-right-help: 17f35d4c70d59bbd
+  proposals: f09914c54888eb34
+  polls: b3b8ea3247a88d2d
+  start-a-proposal-or-poll: 3538d7a13b3ee6eb
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
-  what-happens-next: 7fe113c92c0a58bd
+  what-happens-next: 7fa075e931949bfc
   1-create-it: 19db3c1d68033d95
-  2-voting-opens: 31e946df9b500622
+  2-voting-opens: 7cc75c609d3e5dfb
   3-people-vote: '069db19b5ab54df8'
   4-it-closes: c25309b65cbd7a63
-  5-share-an-outcome: c4395042da03a5b8
+  5-share-an-outcome: 789d41ef214005da
 generated:
-  introduction: 484933b1d318659a
-  find-the-right-help: 377d4f0109a25b80
-  proposals: 8adc31725615dd93
-  polls: b26915e0a09fca4b
-  start-a-proposal-or-poll: 1e13e1554fc5473f
+  introduction: 88d3f2eb4b6c24bd
+  find-the-right-help: e97f471243262c17
+  proposals: 53572405b5f7977b
+  polls: 1d7247bdf7cb62fb
+  start-a-proposal-or-poll: fb4f09fde4232d57
   choose-whether-to-use-a-discussion: ac8f13e1f404269d
   in-a-discussion: a17c859cfe867d91
   without-a-discussion: 7f685bb0ed117aa4
-  what-happens-next: bf41bd9000bf9be1
+  what-happens-next: 0dfbb4655e4eb96f
   1-create-it: 44dc43af37fa7617
-  2-voting-opens: c806af640161ef58
+  2-voting-opens: 9c6075655dcf0f24
   3-people-vote: 5e35aca060f24b19
   4-it-closes: 67dec5ae7f7b1af5
-  5-share-an-outcome: da10c12061ca3cae
+  5-share-an-outcome: 627cb06aab74bdb0
 title: Förslag och omröstningar
 title_source: d45b4ba3cb7a27cb
 title_generated: 18de3da2eb8edd2a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-needs_review:
-  find-the-right-help: use "Val" instead of "Välja" for "Choose"
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-24'
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -45,55 +43,61 @@ source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 
 # Förslag och omröstningar
 
-Förslag och omröstningar samlar in strukturerade svar från en grupp. Använd dem för att testa en idé, fatta ett beslut, prioritera, boka ett möte eller välja representanter.
+Varje förslag och omröstning på Loomio följer samma grundläggande arbetsflöde: du ställer en fråga med en tidsgräns, Loomio meddelar väljarna och skickar påminnelser innan röstningen stänger, deltagarna röstar och förklarar sina resonemang, och när röstningen stänger delar du en slutsats.
+
+Två saker varierar från ett beslut till nästa:
+
+- **Röstningsmetoder** definierar hur deltagarna svarar och hur resultaten beräknas – oavsett om de bekräftar stöd för ett tillvägagångssätt, väljer från en lista, hittar en mötestid, betygsätter, rangordnar, fördelar poäng eller håller ett val.
+- **Omröstningsmallar** samlar en röstningsmetod tillsammans med återanvändbara inställningar – som platshållare för rubrik, beskrivning, svarsalternativ, varaktighet, påminnelser och kvorum – så att din grupp kan spara sina egna beslutsprocesser och återanvända dem konsekvent.
 
 <!-- translation-section: find-the-right-help -->
 
 ## Hitta rätt hjälp
 
-De här delarna av manualen besvarar olika frågor:
-
 | Om du vill… | Läs… |
 |---|---|
-| Välja vad deltagarna ska uttrycka | [Förslag](../proposals/) eller [Omröstningar](../proposal_types/) |
-| Använda en viss förslagsmall | [Stämningskoll](../proposals/sense_check/), [Råd](../proposals/advice/), [Samtycke](../proposals/consent/) eller [Konsensus](../proposals/consensus/) |
-| Ställa in vilka mallar som är tillgängliga för en grupp | [Omröstningsmallar](../poll_templates/) |
-| Leda en beslutsprocess från diskussion till slutsats | [Fatta beslut](/guides/making-decisions/) |
-
-En **röstningsmetod** definierar hur deltagarna svarar och hur resultatet beräknas. En **omröstningsmall** är en återanvändbar konfiguration som bygger på en röstningsmetod, med förinställda instruktioner, alternativ och inställningar. En **beslutsprocess** kan använda en diskussion och flera mallar innan gruppen når en slutsats.
+| Bekräfta stöd för ett sätt att agera | [Förslag](/en/user_manual/polls/proposals) |
+| Använda en annan röstningsmetod | [Omröstningar](/en/user_manual/polls/proposal_types) |
+| Köra en viss styrningsmall | [Stämningskoll](/en/user_manual/polls/proposals/sense_check), [Råd](/en/user_manual/polls/proposals/advice), [Samtycke](/en/user_manual/polls/proposals/consent) eller [Konsensus](/en/user_manual/polls/proposals/consensus) |
+| Spara, redigera eller organisera mallar för din grupp | [Omröstningsmallar](/en/user_manual/polls/poll_templates) |
+| Leda ett beslut från diskussion till slutsats | [Fatta beslut](/en/guides/making_decisions) |
 
 <!-- translation-section: proposals -->
 
 ## Förslag
 
-Ett förslag ber deltagarna att ta ställning till ett påstående eller ett sätt att agera. Loomio har mallar för vanliga ändamål:
+Ett [Förslag](/en/user_manual/polls/proposals) ber deltagarna att ta ställning till ett tillvägagångssätt med hjälp av fördefinierade ståndpunkter och valfri motivering. Eftersom deltagarna kan lyfta synpunkter och ändra sin röst medan röstningen är öppen kan du förbättra ett förslag längs vägen i stället för att bara räkna röster i slutet.
 
-- [Stämningskoll](../proposals/sense_check/) samlar in tidiga reaktioner;
-- [Råd](../proposals/advice/) samlar in synpunkter till en beslutsfattare;
-- [Samtycke](../proposals/consent/) prövar om det finns välgrundade invändningar; och
-- [Konsensus](../proposals/consensus/) söker gemensam enighet.
+Nya grupper börjar med **Förslag** (Håller med, Avstår, Håller inte med). **Galleri med omröstningsmallar** innehåller också färdiga förslagsmallar för vanliga styrningsmetoder:
 
-Se [Förslag](../proposals/) för att jämföra dem.
+- [Stämningskoll](/en/user_manual/polls/proposals/sense_check) samlar in tidig återkoppling innan ni binder er till ett beslut;
+- [Samtycke](/en/user_manual/polls/proposals/consent) testar om ett förslag är säkert att pröva utan välgrundade invändningar;
+- [Konsensus](/en/user_manual/polls/proposals/consensus) söker gemensam enighet i hela gruppen; och
+- **Majoritet** använder Ja, Avstår och Nej med ett inbyggt kvorum på 50 % och majoritetsgräns.
+
+Se [Förslag](/en/user_manual/polls/proposals) för att jämföra dem.
 
 <!-- translation-section: polls -->
 
 ## Omröstningar
 
-Använd en omröstning när deltagarna behöver välja alternativ, ange när de är tillgängliga, svara på en evenemangsinbjudan, fördela poäng, betygsätta alternativ, rangordna preferenser eller rösta i ett val:
+Utöver förslag innehåller Loomio röstningsmetoder för att välja alternativ, boka tider, prioritera och hålla val. Varje röstningsmetod presenteras på sin egen sida:
 
-- [Flerval](../choose/) hittar populära alternativ;
-- [Tidsomröstning](../meeting_polls/) hittar tider då deltagarna är tillgängliga;
-- [Evenemangsanmälan](../events/) schemalägger ett evenemang och bekräftar vilka som kommer;
-- [Prickomröstning](../allocate/) fördelar en begränsad mängd poäng;
-- [Betygsomröstning](../score/) bedömer varje alternativ på en skala;
-- [Rangordning](../rank/) tar fram en samlad preferensordning; och
-- [Val](../stv/) utser en eller flera vinnare med hjälp av Single Transferable Vote (STV).
+- [Flerval](/en/user_manual/polls/choose) låter deltagarna välja ett eller flera alternativ från en lista;
+- [Tidsomröstning](/en/user_manual/polls/meeting_polls) hittar när deltagarna är tillgängliga över olika tidszoner;
+- [Rangordning](/en/user_manual/polls/rank) ordnar alternativ efter gruppens preferenser;
+- [Betygsomröstning](/en/user_manual/polls/score) bedömer varje alternativ på en numerisk skala;
+- [Prickomröstning](/en/user_manual/polls/allocate) fördelar en begränsad budget av poäng för att synliggöra prioriteringar;
+- [Val](/en/user_manual/polls/stv) utser en eller flera vinnare med hjälp av Single Transferable Vote (STV); och
+- [Evenemangsanmälan](/en/user_manual/polls/events) schemalägger ett evenemang och bekräftar vilka som kommer.
 
-Se [Omröstningar](../proposal_types/) för att jämföra dem.
+Se [Omröstningar](/en/user_manual/polls/proposal_types) för att jämföra dem.
 
 <!-- translation-section: start-a-proposal-or-poll -->
 
 ## Starta ett förslag eller en omröstning
+
+Nya grupper börjar med tre standardmallar – **Förslag**, **Flerval** och **Tidsomröstning**. Välj **Bläddra bland fler mallar** för att öppna **Galleri med omröstningsmallar** och prova eller lägga till andra röstningsmetoder och styrningsmallar.
 
 <!-- translation-section: choose-whether-to-use-a-discussion -->
 
@@ -125,7 +129,7 @@ Om du skapar en diskussion och en omröstning samtidigt bara för att genomföra
 
 ## Från start till slutsats
 
-Ett förslag eller en omröstning går igenom följande steg.
+Varje förslag och omröstning går igenom samma fem steg.
 
 <!-- translation-section: 1-create-it -->
 
@@ -143,7 +147,7 @@ Ingenting sparas eller skickas förrän du slutför steg 3.
 
 ### 2. Innan röstningen öppnar (utkast eller schemalagd)
 
-Om du sparar en omröstning som ett utkast eller schemalägger den för senare kan personer som kan läsa tråden se den, men de kan inte rösta ännu. Innan röstningen öppnar kan du samarbeta kring detaljerna, ändra inställningar som anonym röstning och lägga till eller ta bort väljare eller justera röstvikter i [Hantera väljare](../manage_voters/). Välj **Öppna omröstningen** eller **Öppna och stäng** när du är redo att börja.
+Om du sparar en omröstning som ett utkast eller schemalägger den för senare kan personer som kan läsa tråden se den, men de kan inte rösta ännu. Innan röstningen öppnar kan du samarbeta kring detaljerna, ändra inställningar som anonym röstning och lägga till eller ta bort väljare eller justera röstvikter i [Hantera väljare](/en/user_manual/polls/manage_voters). Välj **Öppna omröstningen** eller **Öppna och stäng** när du är redo att börja.
 
 <!-- translation-section: 3-people-vote -->
 
@@ -164,5 +168,7 @@ Omröstningen stängs automatiskt vid stängningstiden, eller så kan en trådad
 När omröstningen stängs ber Loomio trådens administratörer att dela en slutsats. Slutsatsen anger vad som beslutades och vad som händer härnäst. Den visas ovanför resultaten så att den är det första deltagarna läser. När du publicerar den kan du meddela deltagarna – de får ett mejl med resultaten och slutsatsen.
 
 Du kan också ange ett **Gransknings datum** så att Loomio påminner dig om att granska beslutet det datumet.
+
+Om omröstningens format och inställningar fungerade bra för din grupp väljer du **Spara som mall** för att återanvända upplägget vid framtida beslut. Se [Omröstningsmallar](/en/user_manual/polls/poll_templates).
 
 ![En publicerad slutsats för Winter Safety and Racing Protocol med ett granskningsdatum](outcome_published.png)

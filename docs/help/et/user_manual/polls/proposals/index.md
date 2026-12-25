@@ -1,55 +1,58 @@
 ---
 sections:
-  introduction: 297e20744e537220
-  choose-a-proposal-template: 0d1f310b460d4997
-  other-proposal-templates: 21ac5a295b8832ab
-  proposal-records: ef0d886d3db7a5d1
+  introduction: bd9d82822aa9cdd4
+  choose-a-proposal-template: b6c73a7072ff059a
+  other-proposal-templates: 31eb743559d81531
+  proposal-records: 1659491a27848394
 generated:
-  introduction: c27e7b5638d8ddd3
-  choose-a-proposal-template: ce8db536458b35ca
-  other-proposal-templates: 7afb58ba5f5394e4
-  proposal-records: cdf88f28f9c84716
+  introduction: 926b3d943c26f4cd
+  choose-a-proposal-template: d0e2ab956aed9123
+  other-proposal-templates: 2c7f630901512ce6
+  proposal-records: 973b080a46ca7f2a
 title: Ettepanekud
 title_source: 834cfc1ee23734e1
 title_generated: 984618b909a5747f
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-24'
 ---
 
 <!-- translation-section: introduction -->
 
 # Ettepanekud
 
-Ettepanek palub inimestel reageerida avaldusele või tegevuskavale. Osalejad valivad etteantud vastuse ja saavad oma häält põhjendada. Kasuta ettepanekut tagasiside kogumiseks, nõu küsimiseks, vastuväidete väljaselgitamiseks või kokkuleppe testimiseks.
+Ettepanekut kasutatakse selleks, et kinnitada toetust tegevuskavale või tuua esile, mida tuleb enne grupi toetuse saamist parandada. Osalejad valivad kindla seisukoha ja saavad oma põhjendust selgitada.
 
-See jaotis aitab sul valida ja kasutada Loomio vaikimisi ettepanekumalle. Täieliku arutelu, ettepanekute, muudatusettepanekute ja järelduse protsessi jaoks kasuta [otsustamise juhendeid](/guides/making-decisions/). Grupi jaoks saadaolevate mallide muutmiseks vaata lehte [Hääletuse mallid](../poll_templates/).
+Selle asemel et lugeda hääli alles lõpus, võimaldavad hääletuse avatud oleku ajal tõstatatud mured sul ettepanekut jooksvalt täiendada ja jõuda tugevama otsuseni. Uued grupid alustavad malliga **Ettepanek** (Nõus, Erapooletu, Vastu) ja saavad lisada muid juhtimismalle jaotisest **Hääletusmallide galerii**. Täieliku arutelu, ettepanekute, muudatusettepanekute ja järelduse protsessi kohta vaata lehte [Otsustamine](/en/guides/making_decisions). Oma grupi mallide kohandamiseks või lisamiseks vaata lehte [Hääletuse mallid](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## Vali ettepaneku mall
+## Ettepaneku mallid
 
-| Mall | Mida see küsib | Kasuta seda, kui… |
+Loomio **Hääletusmallide galerii** sisaldab valitud ettepanekumalle levinumate otsustamismeetodite jaoks:
+
+| Mall | Vastusevalikud | Kasuta seda, kui… |
 |---|---|---|
-| [Meelsuskontroll](sense_check/) | Kas see on õigel teel? | Idee on alles kujunemisjärgus |
-| [Nõuanne](advice/) | Millist nõu peaks otsustaja arvestama? | Otsuse eest vastutab üks inimene või meeskond |
-| [Nõusolek](consent/) | Kas seda on turvaline proovida või on sellele sisuline vastuväide? | Grupp kasutab nõusolekupõhist otsustamist |
-| [Konsensus](consensus/) | Milline on sinu seisukoht selle ettepaneku suhtes? | Grupp püüab saavutada ühist kokkulepet |
+| **Ettepanek** *(vaikimisi)* | Nõus, Erapooletu, Vastu | Soovid kinnitada toetust tegevuskavale või tuua esile mured |
+| [Meelsuskontroll](/en/user_manual/polls/proposals/sense_check) | Näeb hea välja, Võiks olla parem, Vajab uuesti läbimõtlemist | Idee on alles kujunemisjärgus ja soovid varajast tagasisidet |
+| [Nõusolek](/en/user_manual/polls/proposals/consent) | Nõusolek, Vastuväide | Grupp liigub edasi, välja arvatud juhul, kui keegi esitab sisulise vastuväite |
+| [Konsensus](/en/user_manual/polls/proposals/consensus) | Nõus, Erapooletu, Vastu, Blokeerin | Grupp püüab saavutada ühist kokkulepet kõigi osalejatega |
+| **Enamus** | Jah, Erapooletu, Ei | Vajad ametlikku hääletust 50% kvoorumi ja enamuse lävendiga |
 
 ![Ettepaneku mallide valija, mis näitab malle Meelsuskontroll, Nõuanne, Nõusolek ja Konsensus](proposal_templates_list.png)
 
-Vali mall, mille vastusevalikud vastavad küsimusele, millele vajad vastust. Iga malli leht selgitab selle kasutusjuhte, seadistamist, hääletusvormi ja tulemusi.
+Vali mall, mille vastusevalikud vastavad küsimusele, millele vajad vastust. Mallides **Ettepanek** ja **Enamus** läheb **Erapooletu** arvesse kvoorumi täitumisel, lahjendamata aktiivsete häälte osakaalu.
 
 <!-- translation-section: other-proposal-templates -->
 
-## Muud ettepanekumallid
+## Ettepanekute kohandamine oma grupile
 
-Loomio pakub ka muid malle, näiteks Ettepanek, Nõustumise astmed ja Enamus. Mõned neist on esialgu peidetud. Grupi administraatorid saavad need kättesaadavaks teha või luua grupi enda terminoloogia ja reeglitega malli lehel [Hääletuse mallid](../poll_templates/).
+Vali jaotisest **Alusta hääletust** suvand **Sirvi veel malle**, et proovida mis tahes malli jaotisest **Hääletusmallide galerii**, või vali **Lisa gruppi**, et kohandada koopia oma grupi jaoks. Võid ka läbi viia päris ettepaneku, kohandada vastavalt vajadusele selle valikuid või seadeid ja valida **Salvesta mallina**, et toimiv lahendus alles hoida. Lisavõimaluste jaoks vaata lehti [Hääletuse mallid](/en/user_manual/polls/poll_templates) või [Nõuanne](/en/user_manual/polls/proposals/advice).
 
 <!-- translation-section: proposal-records -->
 
 ## Ettepaneku kirjed
 
-Hääled ja põhjendused uuenevad seni, kuni ettepanek on avatud, ning osalejad saavad oma vastust muuta. Pärast sulgemist avalda [järeldus](../outcomes/), mis sõnastab otsuse või järgmise sammu. Arutelu, ettepanek, hääled, põhjendused ja järeldus moodustavad kirje sellest, kuidas grupp oma otsuseni jõudis.
+Hääled ja põhjendused uuenevad seni, kuni ettepanek on avatud, ning osalejad saavad oma vastust muuta (välja arvatud juhul, kui hääletus on anonüümne). Pärast sulgemist avalda järeldus, mis sõnastab otsuse või järgmise sammu. Arutelu, ettepanek, hääled, põhjendused ja järeldus moodustavad kirje sellest, kuidas grupp oma otsuseni jõudis.

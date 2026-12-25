@@ -1,41 +1,41 @@
 ---
 sections:
-  introduction: 640ab07f1e7726c6
-  find-the-right-help: bd9296ff081edb45
-  proposals: c1bb3deef645e2ba
-  polls: 915aa88e895d0ead
-  start-a-proposal-or-poll: 5890626db6dcbb68
+  introduction: 164db121636f8db1
+  find-the-right-help: 17f35d4c70d59bbd
+  proposals: f09914c54888eb34
+  polls: b3b8ea3247a88d2d
+  start-a-proposal-or-poll: 3538d7a13b3ee6eb
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
-  what-happens-next: 7fe113c92c0a58bd
+  what-happens-next: 7fa075e931949bfc
   1-create-it: 19db3c1d68033d95
-  2-voting-opens: 31e946df9b500622
+  2-voting-opens: 7cc75c609d3e5dfb
   3-people-vote: '069db19b5ab54df8'
   4-it-closes: c25309b65cbd7a63
-  5-share-an-outcome: c4395042da03a5b8
+  5-share-an-outcome: 789d41ef214005da
 generated:
-  introduction: 49a65f10e9a37bc9
-  find-the-right-help: 7539ffce07080b31
-  proposals: 0e71579f034704ad
-  polls: a4f559dd6b15e373
-  start-a-proposal-or-poll: ef7e50dca3543b12
+  introduction: 7e1e99a04ecb7741
+  find-the-right-help: 7c78e20a78acde5a
+  proposals: b136dbfd4f2729c4
+  polls: 17849e006fd28b3a
+  start-a-proposal-or-poll: 97065415354eb19f
   choose-whether-to-use-a-discussion: 0535bd6057c18ce4
   in-a-discussion: 31952e19293df447
   without-a-discussion: e537e2e2ba9d8e29
-  what-happens-next: 1ad4c343ffb70592
+  what-happens-next: 1c82a9c49a39eb20
   1-create-it: 9b924a050adad670
-  2-voting-opens: 30d2c5bd8145c80f
+  2-voting-opens: 9c61a6e87d11b41d
   3-people-vote: 5413e32393594970
   4-it-closes: 03f34b2a5d2d5e0c
-  5-share-an-outcome: f5e2031fc3ef43a0
+  5-share-an-outcome: 414d7054b7fc2b97
 title: Propozycje i ankiety
 title_source: d45b4ba3cb7a27cb
 title_generated: 69eb55719c8ff618
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-24'
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 ---
 
@@ -43,55 +43,61 @@ source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 
 # Propozycje i ankiety
 
-Propozycje i ankiety zbierają od grupy odpowiedzi w określonej formie. Użyj ich, aby sprawdzić pomysł, podjąć decyzję, ustalić priorytety, zaplanować spotkanie lub wybrać przedstawicieli.
+Każda propozycja i ankieta w Loomio przebiega według tego samego podstawowego schematu: zadajesz pytanie z terminem, Loomio powiadamia głosujących i wysyła przypomnienia przed zamknięciem głosowania, uczestnicy głosują i wyjaśniają swoje powody, a po zamknięciu głosowania udostępniasz konkluzję.
+
+Między kolejnymi decyzjami zmieniają się dwie rzeczy:
+
+- **Metody głosowania** określają, jak ludzie odpowiadają i jak obliczane są wyniki — niezależnie od tego, czy potwierdzają poparcie dla planowanego działania, wybierają z listy, szukają terminu spotkania, oceniają, układają ranking, rozdzielają punkty czy przeprowadzają wybory.
+- **Szablony ankiet** łączą metodę głosowania z ustawieniami wielokrotnego użytku — takimi jak tekst zastępczy tytułu, szczegóły opisu, opcje odpowiedzi, czas trwania, przypomnienia i kworum — dzięki czemu grupa może zapisywać własne procesy podejmowania decyzji i konsekwentnie z nich korzystać.
 
 <!-- translation-section: find-the-right-help -->
 
 ## Znajdź odpowiednią pomoc
 
-Te części podręcznika odpowiadają na różne pytania:
-
 | Jeśli chcesz… | Przeczytaj… |
 |---|---|
-| Wybrać, co uczestnicy mają wyrazić | [Propozycje](../proposals/) lub [Ankiety](../proposal_types/) |
-| Skorzystać z konkretnego szablonu propozycji | [Sondowanie nastrojów](../proposals/sense_check/), [Porada](../proposals/advice/), [Zgoda](../proposals/consent/) lub [Konsensus](../proposals/consensus/) |
-| Skonfigurować szablony dostępne dla grupy | [Szablony ankiet](../poll_templates/) |
-| Poprowadzić proces podejmowania decyzji od dyskusji do konkluzji | [Podejmowanie decyzji](/guides/making-decisions/) |
-
-**Metoda głosowania** określa, jak ludzie odpowiadają i jak obliczane są wyniki. **Szablon ankiety** to konfiguracja wielokrotnego użytku oparta na metodzie głosowania, z gotowymi instrukcjami, opcjami i ustawieniami. **Proces podejmowania decyzji** może obejmować dyskusję i kilka szablonów, zanim grupa wypracuje konkluzję.
+| Potwierdzić poparcie dla planowanego działania | [Propozycje](/en/user_manual/polls/proposals) |
+| Wybrać inną metodę głosowania | [Ankiety](/en/user_manual/polls/proposal_types) |
+| Uruchomić konkretny szablon zarządzania | [Sondowanie nastrojów](/en/user_manual/polls/proposals/sense_check), [Porada](/en/user_manual/polls/proposals/advice), [Zgoda](/en/user_manual/polls/proposals/consent) lub [Konsensus](/en/user_manual/polls/proposals/consensus) |
+| Zapisać, edytować lub uporządkować szablony dla grupy | [Szablony ankiet](/en/user_manual/polls/poll_templates) |
+| Poprowadzić decyzję od dyskusji do konkluzji | [Podejmowanie decyzji](/en/guides/making_decisions) |
 
 <!-- translation-section: proposals -->
 
 ## Propozycje
 
-Propozycja pozwala ludziom odnieść się do stwierdzenia lub planowanego działania. Loomio zawiera szablony do typowych zastosowań:
+[Propozycja](/en/user_manual/polls/proposals) prosi uczestników o odniesienie się do planowanego działania za pomocą określonych stanowisk i opcjonalnego uzasadnienia. Ponieważ w trakcie otwartego głosowania uczestnicy mogą zgłaszać uwagi i zmieniać swój głos, możesz dopracowywać propozycję na bieżąco, zamiast tylko liczyć głosy na końcu.
 
-- [Sondowanie nastrojów](../proposals/sense_check/) zbiera wstępne reakcje;
-- [Porada](../proposals/advice/) zbiera opinie dla osoby podejmującej decyzję;
-- [Zgoda](../proposals/consent/) sprawdza, czy istnieją uzasadnione sprzeciwy;
-- [Konsensus](../proposals/consensus/) służy wypracowaniu wspólnego porozumienia.
+Nowe grupy zaczynają od szablonu **Propozycja** (Zgadzam się, Wstrzymuję się, Nie zgadzam się). **Galeria szablonów ankiet** zawiera też gotowe szablony propozycji dla popularnych metod zarządzania:
 
-Zobacz [Propozycje](../proposals/), aby je porównać.
+- [Sondowanie nastrojów](/en/user_manual/polls/proposals/sense_check) zbiera wstępne opinie przed podjęciem decyzji;
+- [Zgoda](/en/user_manual/polls/proposals/consent) sprawdza, czy propozycję można bezpiecznie wypróbować bez uzasadnionych sprzeciwów;
+- [Konsensus](/en/user_manual/polls/proposals/consensus) służy wypracowaniu wspólnego porozumienia w całej grupie; oraz
+- **Większość** używa opcji Tak, Wstrzymuję się i Nie z wbudowanym 50% kworum i progiem większości.
+
+Zobacz [Propozycje](/en/user_manual/polls/proposals), aby je porównać.
 
 <!-- translation-section: polls -->
 
 ## Ankiety
 
-Użyj ankiety, gdy uczestnicy mają wybrać opcje, podać dostępność, potwierdzić obecność na wydarzeniu, rozdzielić punkty, ocenić opcje, ustalić ranking preferencji lub oddać głos w wyborach:
+Poza propozycjami Loomio oferuje metody głosowania do wybierania opcji, planowania terminów, ustalania priorytetów i przeprowadzania wyborów. Każda metoda głosowania ma własną stronę wprowadzającą:
 
-- [Wybór wielokrotny](../choose/) wskazuje popularne opcje;
-- [Wybór terminu](../meeting_polls/) wskazuje, kiedy ludzie są dostępni;
-- [Potwierdzenie obecności na wydarzeniu](../events/) pozwala zaplanować wydarzenie i potwierdzić, kto przyjdzie;
-- [Podział punktów](../allocate/) pozwala rozdzielić ograniczoną pulę punktów;
-- [Ankieta z oceną](../score/) pozwala ocenić każdą opcję na skali;
-- [Ranking](../rank/) ustala ogólną kolejność preferencji; oraz
-- [Wybory](../stv/) pozwalają wybrać jedną lub więcej osób metodą pojedynczego głosu przechodniego (STV).
+- [Wielokrotny wybór](/en/user_manual/polls/choose) pozwala wybrać jedną lub więcej opcji z listy;
+- [Wybór terminu](/en/user_manual/polls/meeting_polls) pomaga znaleźć dostępność uczestników w różnych strefach czasowych;
+- [Ranking](/en/user_manual/polls/rank) układa opcje według preferencji grupy;
+- [Ankieta z oceną](/en/user_manual/polls/score) ocenia każdą opcję na skali liczbowej;
+- [Podział punktów](/en/user_manual/polls/allocate) rozdziela ograniczoną pulę punktów, aby wskazać priorytety;
+- [Wybory](/en/user_manual/polls/stv) pozwalają wybrać jedną lub więcej osób metodą pojedynczego głosu przechodniego (STV); oraz
+- [Potwierdzenie obecności na wydarzeniu](/en/user_manual/polls/events) pozwala zaplanować wydarzenie i potwierdzić, kto weźmie w nim udział.
 
-Zobacz [Ankiety](../proposal_types/), aby je porównać.
+Zobacz [Ankiety](/en/user_manual/polls/proposal_types), aby je porównać.
 
 <!-- translation-section: start-a-proposal-or-poll -->
 
 ## Rozpocznij propozycję lub ankietę
+
+Nowe grupy zaczynają z trzema domyślnymi szablonami — **Propozycja**, **Wielokrotny wybór** i **Wybór terminu**. Wybierz **Przeglądaj więcej szablonów**, aby otworzyć widok **Galeria szablonów ankiet** i wypróbować lub dodać inne metody głosowania oraz szablony zarządzania.
 
 <!-- translation-section: choose-whether-to-use-a-discussion -->
 
@@ -123,7 +129,7 @@ Jeśli tworzysz jednocześnie dyskusję i ankietę tylko po to, by przeprowadzi�
 
 ## Od rozpoczęcia do konkluzji
 
-Propozycja lub ankieta przechodzi przez następujące etapy.
+Każda propozycja i ankieta przechodzi przez te same pięć etapów.
 
 <!-- translation-section: 1-create-it -->
 
@@ -141,7 +147,7 @@ Nic nie zostanie zapisane ani wysłane, dopóki nie ukończysz kroku 3.
 
 ### 2. Przed rozpoczęciem głosowania (szkic lub zaplanowane)
 
-Jeśli zapiszesz ankietę jako szkic lub zaplanujesz ją na później, osoby, które mogą czytać wątek, mogą ją zobaczyć, ale nie mogą jeszcze głosować. Przed rozpoczęciem głosowania możesz wspólnie dopracowywać szczegóły, zmieniać ustawienia, takie jak głosowanie anonimowe, a także dodawać lub usuwać głosujących albo dostosowywać wagi głosów w [Zarządzanie głosującymi](../manage_voters/). Wybierz **Otwórz głosowanie** lub **Otwarcie i zamknięcie**, gdy wszystko będzie gotowe do rozpoczęcia.
+Jeśli zapiszesz ankietę jako szkic lub zaplanujesz ją na później, osoby, które mogą czytać wątek, mogą ją zobaczyć, ale nie mogą jeszcze głosować. Przed rozpoczęciem głosowania możesz wspólnie dopracowywać szczegóły, zmieniać ustawienia, takie jak głosowanie anonimowe, a także dodawać lub usuwać głosujących albo dostosowywać wagi głosów w [Zarządzanie głosującymi](/en/user_manual/polls/manage_voters). Wybierz **Otwórz głosowanie** lub **Otwarcie i zamknięcie**, gdy wszystko będzie gotowe do rozpoczęcia.
 
 <!-- translation-section: 3-people-vote -->
 
@@ -162,5 +168,7 @@ Ankieta zamyka się automatycznie o wyznaczonej porze, a administrator wątku mo
 Po zamknięciu ankiety Loomio prosi administratorów wątku o udostępnienie konkluzji. Konkluzja określa, jaką decyzję podjęto i co nastąpi dalej. Pojawia się nad wynikami, więc uczestnicy czytają ją jako pierwszą. Gdy ją opublikujesz, możesz powiadomić uczestników — otrzymają wiadomość e-mail z wynikami i konkluzją.
 
 Możesz też ustawić pole **Data recenzji**, aby Loomio przypomniało ci o przeglądzie decyzji w tym dniu.
+
+Jeśli format i ustawienia ankiety sprawdziły się w grupie, wybierz **Zapisz jako szablon**, aby ponownie użyć tej konfiguracji w przyszłych decyzjach. Zobacz [Szablony ankiet](/en/user_manual/polls/poll_templates).
 
 ![Opublikowana konkluzja dla Winter Safety and Racing Protocol z datą recenzji](outcome_published.png)

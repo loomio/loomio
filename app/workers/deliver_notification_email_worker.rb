@@ -8,6 +8,9 @@ class DeliverNotificationEmailWorker < ApplicationJob
     return if delivery.delivered_at?
     return unless NotificationService.group_enabled?(delivery.notification.subject)
 
-    NotificationMailer.notification(delivery.id).deliver_now
+    mail_delivery = NotificationMailer.notification(delivery.id)
+    mail_delivery.deliver_now
+    # Rails skips deliver callbacks when a mailer action returns without calling mail().
+    NotificationEmailDelivery.record_skipped(delivery) if mail_delivery.message.is_a?(ActionMailer::Base::NullMail)
   end
 end

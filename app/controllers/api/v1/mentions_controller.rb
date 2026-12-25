@@ -132,7 +132,7 @@ class Api::V1::MentionsController < Api::V1::RestfulController
   end
 
   def mentionable_users_ordered
-    users = mentionable_users.mention_search(params_query).with_attached_uploaded_avatar
+    users = mentionable_users.search(params_query).with_attached_uploaded_avatar
     users = users.where.not(id: current_user.id) if params_query.blank?
     return users.limit(50).to_a unless @topic
 

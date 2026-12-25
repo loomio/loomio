@@ -1,38 +1,38 @@
 ---
 title: Peilingsjablonen
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-24'
 sections:
-  introduction: c2a55b2c0f589e31
-  who-can-manage-templates: 2f0ab3bdaf9d093a
+  introduction: 6369d1f51634d37d
+  who-can-manage-templates: 60213f424fe1304b
   create-a-poll-template: 0fafc6275b6c9153
-  template-title-subtitle-and-help: 5a3f6c78e32fb066
-  voting-method: ebecce52dbc94749
-  example-title-details-and-tags: 0f0d84a8b9b6ecb2
-  response-options: 23c2535aeeb6fe69
-  duration-and-settings: 97c3efd93eddffa0
-  manage-the-template-list: 6cf67eb9842fc1b3
-  save-a-poll-as-a-template: f7ef585046189deb
-  start-a-new-template: 2befd7a648b200f3
-  configure-the-template: 3c475f5b34fb061d
-  edit-a-default-template: 1b5ee9581264bcc9
+  template-title-subtitle-and-help: 21d104c88e7e0730
+  voting-method: e595e2b3c2f6d56c
+  example-title-details-and-tags: 593ed99e29c34990
+  response-options: 6385d94edae805b2
+  duration-and-settings: ef808a63ad199637
+  manage-the-template-list: c24f258c750fcfed
+  save-a-poll-as-a-template: 8c3c4cd3127a2d75
+  start-a-new-template: 59c0a1a61246a7a4
+  configure-the-template: de741e3a8b07e659
+  edit-a-default-template: '055408064ba78e41'
 generated:
-  introduction: cf11005df002812c
-  who-can-manage-templates: '09e75aff055081ac'
+  introduction: 84c37afb2c20bc58
+  who-can-manage-templates: fc87139065e56d56
   create-a-poll-template: 3dffa179fb78dc1a
-  template-title-subtitle-and-help: c0a0f874a019a625
-  voting-method: e61f22d98d4a6566
-  example-title-details-and-tags: d69b0bf54ef53d5f
-  response-options: 94075f5eb4ce1f8c
-  duration-and-settings: 94030e46ce7dfbef
-  manage-the-template-list: 6ad5fa4583998407
-  save-a-poll-as-a-template: 40bae5444faef4e2
-  start-a-new-template: 89e7b3e9037fc717
-  configure-the-template: 02117c91b4283a9f
-  edit-a-default-template: b726e3a38c827927
+  template-title-subtitle-and-help: f60dee2de7e819f3
+  voting-method: b27465d0d3d8380c
+  example-title-details-and-tags: dabee30648eed2ea
+  response-options: 1231377b15d66a50
+  duration-and-settings: 15ecab5f54430ef2
+  manage-the-template-list: 6a26e663a0892b49
+  save-a-poll-as-a-template: 2ba883d2375c7679
+  start-a-new-template: 680310ed0a672269
+  configure-the-template: d118faf35e2449e7
+  edit-a-default-template: cef7bb172081105a
 title_source: 114cca246e357304
 title_generated: '0990c400c548d976'
 ---
@@ -41,13 +41,11 @@ title_generated: '0990c400c548d976'
 
 # Peilingsjablonen
 
-Peilingsjablonen zijn herbruikbare uitgangspunten die verschijnen wanneer iemand **Start een stemming** of **Nieuwe peiling** selecteert. Een sjabloon combineert een stemmethode met vooraf ingestelde instructies, antwoordopties en instellingen.
+Elke Loomio-peiling volgt dezelfde werkwijze: kiezers uitnodigen, herinneringen sturen, stemmen en redenen verzamelen, sluiten en een conclusie delen. Een **peilingsjabloon** bundelt alle instellingen voor een terugkerend besluit in een herbruikbaar uitgangspunt: de stemmethode, de plaatsaanduiding voor de titel, voorbeeldinhoud, antwoordopties, duur, herinneringen, doelgroep van kiezers, quorum en drempelwaarden.
 
-Gebruik deze pagina om in te stellen welke sjablonen beschikbaar zijn voor een groep of om een sjabloon voor jouw eigen proces te maken. Om een sjabloon voor een specifieke stemming te kiezen, zie [Voorstellen](../proposals/) of [Peilingen](../proposal_types/). Om een volledig besluitvormingsproces te begeleiden, zie [Besluiten nemen](/guides/making-decisions/).
+Wanneer iemand **Start een stemming** of **Nieuwe peiling** selecteert, ziet diegene de actieve sjablonen van jouw groep. Nieuwe groepen beginnen met drie standaardsjablonen — **Voorstel**, **Meerkeuze** en **Tijdpeiling** — zodat beginnen eenvoudig blijft. Als je een sjabloon kiest, worden de opgeslagen instructies, opties en instellingen ingevuld. Je kunt deze voor die specifieke stemming aanpassen zonder het sjabloon zelf te wijzigen.
 
-Kies bij het starten van een stemming een sjabloon uit de sectie **Voorstellen** of **Peilingen**.
-
-Het sjabloon vult een inleiding, voorbeeldinhoud, opties en instellingen in. Controleer deze en pas ze aan voor jouw besluit voordat je de stemming start. Het bewerken van een nieuwe stemming verandert het sjabloon niet.
+Gebruik deze pagina om de eigen besluitvormingsprocessen van jouw groep op te slaan als sjablonen, meer methoden toe te voegen vanuit de **Galerij met peilingsjablonen**, of de sjablonenlijst van jouw groep te ordenen. Wil je eerst de stemmethoden vergelijken, zie dan [Voorstellen en peilingen](/en/user_manual/polls/intro_to_decisions).
 
 <!-- translation-section: create-a-poll-template -->
 
@@ -55,17 +53,24 @@ Het sjabloon vult een inleiding, voorbeeldinhoud, opties en instellingen in. Con
 
 <!-- translation-section: save-a-poll-as-a-template -->
 
-### Bewaren als sjabloon
+### Een echte peiling bewaren als sjabloon
 
-Om een bestaand voorstel of een bestaande peiling opnieuw te gebruiken, open je het actiemenu en selecteer je **Bewaren als sjabloon**.
+De eenvoudigste manier om sjablonen voor jouw groep te maken, is op basis van een echt besluit dat goed werkte. Begin met een standaardsjabloon zoals **Voorstel**, pas de details, antwoordopties, duur, het quorum of de herinneringen aan voor een echte stemming en voer die uit met jouw groep.
 
-Stemdatums, kiezers, stemmen, resultaten en de conclusie van de peiling worden niet in het sjabloon opgeslagen.
+Zodra de peiling sluit en je een conclusie deelt, verschijnt **Bewaren als sjabloon** direct in de actiebalk van de peiling (voor peilingen die nog niet zijn gemaakt vanuit een aangepast sjabloon). Je kunt **Bewaren als sjabloon** ook op elk moment selecteren via het actiemenu (`...`) van een peiling.
+
+Wanneer je een peiling opslaat als sjabloon, worden de herbruikbare instellingen en opties gekopieerd, wordt de standaardduur berekend op basis van hoe lang de peiling liep en wordt de titel van de peiling verplaatst naar **Plaatsaanduiding voor titel**, zodat je niet per ongeluk een eenmalige titel meeneemt naar toekomstige stemmingen. Stemdatums, kiezers, stemmen, resultaten en de conclusie worden niet opgeslagen. Geef het sjabloon een herbruikbare naam, maak besluitspecifieke details algemeen en selecteer **Sjabloon opslaan**.
 
 <!-- translation-section: start-a-new-template -->
 
-### Een nieuw sjabloon starten
+### Blader door de Galerij met peilingsjablonen of begin helemaal opnieuw
 
-Open de sjablonenlijst en selecteer **Nieuwe sjabloon**. Begin met een voorbeeld of een leeg sjabloon en kies vervolgens de groep die het gaat gebruiken.
+Selecteer **Meer sjablonen bekijken** onder de sjablonen van jouw groep om de **Galerij met peilingsjablonen** te openen. Vanuit de galerij kun je:
+
+- klikken op een geselecteerd **Voorstel**-sjabloon (**Voorstel**, **Gevoelscontrole**, **Consent**, **Overeenstemming** of **Meerderheid**) of een **Peiling**-methode (**Meerkeuze**, **Tijdpeiling**, **Ranking**, **Scorepeiling**, **Puntenverdeling**, **Verkiezing** of **Evenement-RSVP**) om direct een eenmalige stemming te starten;
+- **Toevoegen aan groep** selecteren naast een sjabloon in de galerij om een kopie te bekijken, aan te passen en op te slaan in de sjablonenlijst van jouw groep;
+- **Nieuwe sjabloon** selecteren bovenaan de galerij om helemaal opnieuw een aangepast sjabloon te maken; of
+- **JSON importeren** selecteren onderaan de galerij om een sjabloon te importeren dat uit een andere groep is geëxporteerd.
 
 ![De lijst met peilingsjablonen met de knop Nieuwe sjabloon gemarkeerd](proposal_template_setting.png)
 
@@ -73,13 +78,13 @@ Open de sjablonenlijst en selecteer **Nieuwe sjabloon**. Begin met een voorbeeld
 
 ### Een standaardsjabloon bewerken
 
-Om een standaardsjabloon zoals **Consent** aan te passen, open je het actiemenu en selecteer je **Sjabloon bewerken**. Deze optie is beschikbaar voor groepsadmins. Als je opslaat, wordt een aangepast sjabloon voor jouw groep gemaakt en wordt de standaardversie verborgen in de sjablonenlijst van de groep.
+Om een van de standaardsjablonen van jouw groep aan te passen (zoals het toevoegen van een quorumregel of het wijzigen van de standaardduur van **Voorstel**), open je het actiemenu (`...`) en selecteer je **Sjabloon bewerken**. Als je opslaat, wordt een aangepast sjabloon voor jouw groep gemaakt dat de standaardversie in de lijst van jouw groep vervangt.
 
 <!-- translation-section: configure-the-template -->
 
 ## Sjablooninstellingen
 
-Geef het sjabloon een naam en ondertitel die beschrijven wanneer je het gebruikt. Pas andere velden aan zodat het sjabloon klaar is voor hergebruik en selecteer vervolgens **Sjabloon opslaan**. Het sjabloon verschijnt dan wanneer mensen een nieuw voorstel of een nieuwe peiling starten.
+Geef het sjabloon een naam en ondertitel waarmee meteen duidelijk is wanneer je het kiest. Pas alle andere velden aan zodat het sjabloon aansluit bij hoe jouw groep dit soort besluiten neemt en selecteer vervolgens **Sjabloon opslaan**.
 
 ![Het peilingsjabloonformulier voor het financieringsvoorstel van de regatta met titel, ondertitel, hulptekst en stemmethode](poll_template_new.png)
 
@@ -89,73 +94,78 @@ Voor op zichzelf staande peilingen zorgt **Alleen admins kunnen bijlagen toevoeg
 
 ### Sjabloontitel, ondertitel en hulp
 
-Gebruik de titel en ondertitel om uit te leggen wanneer je het sjabloon kiest. Zet procesinstructies, besluitvormingsregels en links naar informatiebronnen in **Sjabloonhulp**.
+Gebruik de sjabloonnaam en ondertitel om uit te leggen wanneer iemand dit sjabloon moet kiezen vanuit **Start een stemming**. Zet procesinstructies, besluitvormingsregels en links naar groepsbeleid in **Sjabloonhulp** — dit verschijnt bovenaan het peilingsformulier wanneer iemand het sjabloon gebruikt.
 
 <!-- translation-section: voting-method -->
 
 ### Stemmethode
 
-Kies wat deelnemers moeten aangeven en hoe het resultaat moet worden berekend:
+Kies hoe deelnemers reageren en hoe Loomio het resultaat berekent:
 
-- **Voorstel**: reageer op een stelling met vooraf bepaalde standpunten;
-- **Meerkeuze**: selecteer een of meer opties;
-- **Tijdpeiling**: geef je beschikbaarheid aan;
-- **Evenement-RSVP**: plan een evenement en bevestig wie er komt;
-- **Puntenverdeling**: verdeel een beperkt aantal punten;
-- **Scorepeiling**: beoordeel elke optie op een schaal;
-- **Ranking**: zet opties op volgorde van voorkeur; en
-- **Verkiezing**: rangschik kandidaten in een Single Transferable Vote-verkiezing (STV).
+- [Voorstel](/en/user_manual/polls/proposals): reageer op een stelling of handelwijze met vooraf bepaalde standpunten;
+- [Meerkeuze](/en/user_manual/polls/choose): kies een of meer opties uit een lijst;
+- [Tijdpeiling](/en/user_manual/polls/meeting_polls): geef je beschikbaarheid aan voor verschillende tijdsloten;
+- [Ranking](/en/user_manual/polls/rank): zet opties op volgorde van voorkeur;
+- [Scorepeiling](/en/user_manual/polls/score): beoordeel elke optie op een numerieke schaal;
+- [Puntenverdeling](/en/user_manual/polls/allocate): verdeel een beperkt budget aan punten;
+- [Verkiezing](/en/user_manual/polls/stv): rangschik kandidaten in een Single Transferable Vote-verkiezing (STV); en
+- [Evenement-RSVP](/en/user_manual/polls/events): plan een evenement en bevestig wie er aanwezig is.
 
-Als je de stemmethode verandert, veranderen ook de beschikbare velden en de resultaatberekening van het sjabloon.
+Als je de stemmethode verandert, worden ook de beschikbare velden en resultaatregels in het sjabloon bijgewerkt.
 
 <!-- translation-section: example-title-details-and-tags -->
 
-### Voorbeeldtitel, details en labels
+### Standaardtitel, plaatsaanduiding voor titel, details en labels
 
-Gebruik aanwijzingen voor de voorbeeldtitel en details als elke stemming andere inhoud nodig heeft. Voeg alleen standaard categorielabels toe als ze bij elk gebruik van het sjabloon van toepassing zijn.
+Laat **Standaardtitel** leeg en gebruik **Plaatsaanduiding voor titel** voor een voorbeeld wanneer elke stemming een andere titel nodig heeft. Gebruik **Details** voor terugkerende aanwijzingen of kopjes (zoals achtergrond, besluit en impact) die auteurs helpen duidelijke voorstellen te schrijven. Voeg alleen standaard categorielabels toe als ze bij elk gebruik van het sjabloon van toepassing zijn.
 
 <!-- translation-section: response-options -->
 
 ### Antwoordopties
 
-Met methoden zoals Voorstel en Meerkeuze kun je antwoordopties instellen. Selecteer het potloodicoon naast een optie om het volgende te bewerken:
+Met methoden zoals Voorstel en Meerkeuze kun je vooraf ingestelde antwoordopties definiëren. Selecteer het potloodicoon naast een optie om het volgende te bewerken:
 
 - **Optie naam**: het korte label voor het antwoord;
 - **Icoon**: de visuele aanduiding;
-- **Betekenis**: wat je aangeeft door de optie te selecteren; en
-- **Reden prompt**: de vraag die verschijnt wanneer iemand de eigen stem toelicht.
+- **Betekenis**: wat je aangeeft door de optie te selecteren;
+- **Reden prompt**: de vraag die verschijnt wanneer iemand de eigen stem toelicht; en
+- **Resultaatregels**: optionele [eisen voor het stemmenaandeel](/en/user_manual/polls/vote_share_requirements) of **Uitsluiten van uitgebrachte stemmen** (gebruikt bij **Onthouden** zodat onthoudingen wel meetellen voor het quorum zonder het stemmenaandeel te verwateren).
 
-Formuleer opties zodat deelnemers het verschil ertussen kunnen zien zonder te hoeven raden. De betekenissen moeten aansluiten bij de besluitvormingsregels die jouw groep daadwerkelijk gebruikt.
+Formuleer opties zodat deelnemers het verschil ertussen kunnen zien zonder te hoeven raden, en laat de formulering aansluiten bij de besluitvormingsregels die jouw groep daadwerkelijk gebruikt.
 
 <!-- translation-section: duration-and-settings -->
 
 ### Duur en instellingen
 
-Stel een standaardduur in die geschikt is voor de meeste toepassingen van het sjabloon. De maker kan het sluitingstijdstip voor een afzonderlijke stemming aanpassen.
+Stel een standaardduur in die geschikt is voor de meeste toepassingen van het sjabloon. Auteurs kunnen het sluitingstijdstip voor een afzonderlijke stemming nog steeds aanpassen.
 
-Gebruik **Wie mag stemmen?** om te kiezen welke groep kiezers vooraf is geselecteerd in stap 2 (**Kiezers**) wanneer iemand een stemming start vanuit dit sjabloon: **Iedereen in de groep**, **Afgevaardigden** of **Alleen geselecteerde mensen**. Zie [Kiezers beheren](../manage_voters/).
+Gebruik **Wie mag stemmen?** om te kiezen welke groep kiezers vooraf is geselecteerd in stap 2 (**Kiezers**) wanneer iemand een stemming start vanuit dit sjabloon: **Iedereen in de groep**, **Afgevaardigden** of **Alleen geselecteerde mensen**. Zie [Kiezers beheren](/en/user_manual/polls/manage_voters).
 
-Andere standaardinstellingen bepalen of resultaten zichtbaar zijn, of mensen anoniem stemmen, of [gewogen stemmen](../weighted_voting/) wordt gebruikt, of een reden bij een stem verplicht is, welke herinneringen worden verstuurd, welk [quorum](../quorum/) geldt, welke [eisen voor het stemmenaandeel](../vote_share_requirements/) gelden en hoe de gekozen methode werkt. Zie [Instellingen voor voorstellen en peilingen](../settings/) voor meer informatie.
+Andere standaardinstellingen bepalen de zichtbaarheid van resultaten, [anoniem stemmen](/en/user_manual/polls/anonymous_voting), [gewogen stemmen](/en/user_manual/polls/weighted_voting), of een reden bij een stem verplicht is, herinneringen, [quorum](/en/user_manual/polls/quorum), [eisen voor het stemmenaandeel](/en/user_manual/polls/vote_share_requirements) en methodespecifiek gedrag. Zie [Instellingen voor voorstellen en peilingen](/en/user_manual/polls/settings) voor meer informatie.
 
 <!-- translation-section: manage-the-template-list -->
 
 ## Sjablonen beheren
 
-Gebruik het actiemenu naast een sjabloon voor de volgende acties:
+Open vanuit **Start een stemming** of **Nieuwe peiling** het actiemenu (`...`) naast een sjabloon om:
 
-- **Bewerken**: pas de herbruikbare inhoud en standaardwaarden aan;
-- **Verplaatsen**: zet het sjabloon op een andere plek in de lijst;
-- **Verbergen**: verberg het sjabloon voor mensen die een stemming starten; of
-- **Delete**: verwijder een zelfgemaakt sjabloon dat niet meer nodig is.
+- **Sjabloon bewerken** te kiezen om de herbruikbare inhoud en standaardwaarden bij te werken;
+- **Een kopie maken** te kiezen om een aangepast sjabloon af te splitsen voor een vergelijkbaar proces;
+- **JSON exporteren** te kiezen om een back-up te maken of het sjabloon met een andere groep te delen;
+- **Herschikken** te kiezen om sjablonen te slepen naar de volgorde die jouw groep het meest gebruikt; of
+- **Verwijderen** te kiezen om het sjabloon uit de sjablonenlijst van jouw groep te halen.
 
 ![De sjablonenlijst van de groep met het actiemenu voor het financieringsvoorstel van de regatta geopend](template_manage.png)
 
-Selecteer **Verborgen sjablonen weergeven** om verborgen sjablonen te bekijken of weer beschikbaar te maken. Je kunt standaardsjablonen voor jouw groep verbergen of aanpassen, maar je kunt ze niet verwijderen.
+Door een sjabloon te verwijderen blijft de lijst onder **Start een stemming** van jouw groep overzichtelijk zonder dat je werk verloren gaat:
 
-Het wijzigen van een sjabloon verandert geen voorstellen of peilingen die al vanuit dat sjabloon zijn gestart.
+- Verwijderde ingebouwde sjablonen blijven beschikbaar in de **Galerij met peilingsjablonen** onder **Voorstellen** of **Peilingen** als je ze later weer wilt toevoegen.
+- Verwijderde aangepaste sjablonen blijven staan onder **Aangepaste sjablonen** in de **Galerij met peilingsjablonen**, waar je **Toevoegen aan groep** kunt selecteren om ze te herstellen of het verwijdericoon kunt selecteren om ze definitief te verwijderen.
+
+Het bewerken, verwijderen of definitief verwijderen van een sjabloon verandert nooit voorstellen of peilingen die al vanuit dat sjabloon zijn gestart.
 
 <!-- translation-section: who-can-manage-templates -->
 
 ### Wie kan sjablonen beheren
 
-Group admins kunnen alle peilingsjablonen in hun groep maken en beheren. Ze kunnen **Leden kunnen sjablonen maken.** inschakelen onder **Groepsinstellingen** → **Toestemmingen**. Als dit is ingeschakeld, kunnen leden sjablonen maken en hun eigen sjablonen beheren.
+Groepsadmins en moderators kunnen peilingsjablonen in hun groep maken en beheren, terwijl groepsadmins de zichtbaarheid en volgorde van standaardsjablonen beheren. Groepsadmins kunnen ook **Leden kunnen sjablonen maken.** inschakelen onder **Groepsinstellingen** → **Toestemmingen**, zodat leden sjablonen kunnen maken en de sjablonen kunnen beheren die ze zelf hebben gemaakt.

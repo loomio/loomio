@@ -16,7 +16,7 @@ import {
   mdiRefresh
 } from '@mdi/js';
 import { addDays, addMonths, addYears, differenceInCalendarDays, endOfMonth, endOfWeek, format, getDay, getDaysInMonth, parseISO, startOfMonth, startOfWeek, startOfYear } from 'date-fns';
-import { utcToZonedTime } from 'date-fns-tz';
+import { toZonedTime } from 'date-fns-tz';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
 import EventBus from '@/shared/services/event_bus';
@@ -118,8 +118,8 @@ function formatShortTime(zonedDate) {
 }
 
 const calendarEntries = computed(() => entries.value.map(entry => {
-  const startDate = entry.timed ? utcToZonedTime(parseISO(entry.start), timeZone.value) : parseISO(entry.start);
-  const endDate = entry.timed ? utcToZonedTime(parseISO(entry.end), timeZone.value) : addDays(parseISO(entry.end), -1);
+  const startDate = entry.timed ? toZonedTime(parseISO(entry.start), timeZone.value) : parseISO(entry.start);
+  const endDate = entry.timed ? toZonedTime(parseISO(entry.end), timeZone.value) : addDays(parseISO(entry.end), -1);
   const startDay = format(startDate, 'yyyy-MM-dd');
   const rawEndDay = format(endDate, 'yyyy-MM-dd');
   const endDay = rawEndDay < startDay ? startDay : rawEndDay;

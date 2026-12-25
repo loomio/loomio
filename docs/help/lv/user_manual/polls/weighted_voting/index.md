@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
-  results: dedcfb0984f2df8e
+  use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
+  results: f42cf4ba1a8fe022
 generated:
   introduction: 19be70450f987ad7
   set-members-vote-weights: 07df86f2d8a3e6f0
-  use-weighted-voting-in-a-poll: 0a58bc80dc1a4d10
-  results: fb6fc0b45b3b3e57
+  use-weighted-voting-in-a-poll: 4d85d1b1c258f665
+  results: 00d4b23f2c4c891f
 title: Svērtā balsošana
 title_source: 0b971991dfcacbab
 title_generated: 02ddbf03ff0d4ed8
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-26'
 ---
 
 <!-- translation-section: introduction -->
@@ -56,9 +56,11 @@ Svērto balsošanu vari apvienot ar [anonīmo balsošanu](/en/user_manual/polls/
 1. 1. solī (**Detaļas**) ieslēdz gan **Balsis ir anonīmas**, gan **Izmantot svērto balsošanu**.
 2. 2. solī (**Balsotāji**) izvēlies, kuri balsos.
 3. 3. solī (**Atvēršana un slēgšana**) izvēlies **Saglabāt kā melnrakstu (atvērt vēlāk)**, ja tev nepieciešams pielāgot individuālos balsu svarus ārpus grupas noklusējuma vērtībām.
-4. Melnraksta aptaujā atver **Pārvaldīt balsotājus**, lai pielāgotu individuālos svarus vai noņemtu balsotājus, un pēc tam izvēlies **Atvērt balsošanu**.
+4. Melnraksta aptaujā atver **Pārvaldīt balsotājus**, lai pielāgotu individuālos svarus, noņemtu balsotājus vai eksportētu balsotāju sarakstu pārskatīšanai pirms balsošanas sākuma, un pēc tam izvēlies **Atvērt balsošanu**.
 
 Kad balsošana ir atvērta, balsu svari tiek neatgriezeniski fiksēti un katra balss tiek pieskaitīta tieši svērtajām kopsummām, nevis saglabāta kā individuāls biļetens. Rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita par katru variantu.
+
+Kamēr anonīma svērtā aptauja ir atvērta, sadaļā **Pārvaldīt balsotājus** joprojām vari pievienot balsotājus. Katrs pēc atvēršanas pievienotais balsotājs saņem savu pašreizējo grupas balss svaru (vai `1`, ja viņš nav grupas dalībnieks), un pēc tam šo svaru aptaujā vairs nevar mainīt. Ja kāds pievienojas grupai pēc balsošanas atvēršanas un viņam nepieciešams pielāgots svars, iestati viņa svaru grupas lapā **Dalībnieki**, pirms pievieno viņu aptaujai, un atstāj neatzīmētu opciju **Piešķirt balsis arī cilvēkiem, kuri pievienosies šai grupai vēlāk**, lai viņš netiktu automātiski pievienots ar svaru `1`.
 
 Izvēlies **Pārvaldīt balsotājus** un pēc tam izvēlies svaru blakus kāda vārdam, lai mainītu viena balsotāja svaru, vai izvēlies **Iestatīt visus balss svarus**, lai mainītu svaru visiem. Vari nokopēt katra dalībnieka svaru no grupas vai piešķirt visiem vienādu vērtību. Balsotāji, kuri nav grupas dalībnieki, saņem svaru `1`. Anonīmās svērtajās aptaujās balsu svarus var mainīt tikai pirms balsošanas atvēršanas.
 
@@ -75,7 +77,7 @@ Neanonīmās aptaujās rezultātos līdzās tiek rādītas parastās kopsummas u
 
 Anonīmās svērtajās aptaujās rezultātos tiek rādītas tikai svērtās kopsummas un procenti, lai balsotāju skaitu par katru variantu nevarētu apvienot ar svērtajām kopsummām un tādējādi identificēt atsevišķus balsotājus. Punktu sadales un Sarindošanas aptaujās netiek rādīti arī vidējie rādītāji par katru variantu; Vērtēšanas aptaujās tiek saglabāti svērtie vidējie rādītāji.
 
-Diagrammā tiek attēloti svērtie rezultāti. Izvēlies citas kolonnas virsrakstu, lai diagrammā attēlotu to. Neanonīmās aptaujās ikviens, kurš var redzēt balsis, var redzēt arī katra balsotāja svaru. Anonīmās aptaujās administratori var redzēt katra balsotāja svaru, bet katrs balsotājs var redzēt savu svaru.
+Diagrammā tiek attēloti svērtie rezultāti. Izvēlies citas kolonnas virsrakstu, lai diagrammā attēlotu to. Neanonīmās aptaujās ikviens, kurš var redzēt balsis, var redzēt arī katra balsotāja svaru. Slēgtās anonīmās svērtajās aptaujās, kad ir piedalījies pietiekams skaits atsevišķu balsotāju, katrs grupas dalībnieks, aptaujas balsotājs un aptaujas administrators redz katra balsotāja fiksēto svaru, lai ikviens varētu pārbaudīt kopsummas; zem šī sliekšņa katrs balsotājs redz tikai savu svaru. Skati [Aptaujas rezultātu pārbaude](/en/user_manual/polls/auditing_results), lai uzzinātu, kā pārbaudīt piešķirtos, nodotos un nenodotos balsu svarus.
 
 Priekšlikuma un Vairāku variantu izvēles aptaujās rinda **Nav balsojis** kolonnā **Balsis** rāda atlikušo balsotāju skaitu, bet kolonnā **Svērtās balsis** — atlikušo svaru. Šīs kolonnas un **% no balsstiesīgā balss svara** diagrammā iekļauj arī tos, kuri nav balsojuši. Kolonna **% no nodotā balss svara** atstāj rindu **Nav balsojis** tukšu un neiekļauj to diagrammā.
 

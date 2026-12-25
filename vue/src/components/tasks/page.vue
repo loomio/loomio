@@ -209,7 +209,7 @@ const fetchGroupMembers = debounce((q = '') => {
 
 watch(memberMenuOpen, isOpen => {
   if (isOpen && group.value) {
-    fetchGroupMembers(memberSearch.value);
+    fetchGroupMembers(memberSearch.value || '');
   } else if (!isOpen) {
     memberSearch.value = '';
   }
@@ -278,7 +278,7 @@ const allTasks = computed(() => {
 });
 
 const filteredTasks = computed(() => {
-  const q = searchQuery.value.trim().toLowerCase();
+  const q = (searchQuery.value || '').trim().toLowerCase();
 
   return allTasks.value.filter(task => {
     const keepVisible = recentlyToggledIds.value.has(task.id);
@@ -368,7 +368,7 @@ const hasActiveFilters = computed(() => (
   personalScope.value !== 'assigned' ||
   Boolean(assigneeId.value) ||
   Boolean(selectedTag.value) ||
-  Boolean(searchQuery.value.trim())
+  Boolean((searchQuery.value || '').trim())
 ));
 
 function canUpdateTask(task) {

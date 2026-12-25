@@ -134,6 +134,9 @@ nb:
       disagree: Uenig
       disagree_meaning: Noe i dette forslaget må endres før jeg kan støtte det.
       disagree_prompt: Hvordan kan dette forslaget forbedres slik at du kan støtte det?
+      process_subtitle_v2: Stem Enig, Avstår eller Uenig om et tiltak
+      process_introduction_v2: <p><strong>Forslag</strong> brukes for å bekrefte støtte til en handlingsmåte, eller avdekke hva som må forbedres før gruppen kan stille seg bak den. Deltakerne stemmer Enig, Avstår eller Uenig og kan dele begrunnelsen for standpunktet sitt.</p><p>I stedet for å bare telle stemmer til slutt, lar innvendinger som kommer frem underveis deg forbedre forslaget og komme frem til en sterkere beslutning. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Les mer om forslag</a>.</p>
+      details_v2: "<h3><strong>Hvilken beslutning må dere ta?</strong></h3><p></p><h3><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>Del hvor du står og hvorfor. Hvis du er uenig, forklar hva som må endres for at du skal kunne støtte dette.</p>"
     advice:
       process_subtitle: Be om råd om en beslutning du må ta
       process_introduction: <p>Be om råd om en beslutning du må ta, fra folk som blir berørt eller har fagkunnskap, slik at du kan ta en bedre beslutning for organisasjonen din.</p><ul><li><p>Råd hjelper deg med å ta en bedre beslutning for organisasjonen din.</p></li><li><p>Bygg relasjoner, skap rom for læring og få ulike innspill.&nbsp;&nbsp;</p></li><li><p>Oppmuntre til initiativ, kreativitet og mer arbeidsglede.</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Les mer om rådgivningsprosessen</u></a>.</p>
@@ -191,6 +194,7 @@ nb:
       no_meaning: Jeg støtter ikke dette forslaget
       no_prompt: Hvorfor støtter du ikke dette forslaget?
       outcome_statement: "<p>Takk for at du deltok i denne flertallsavstemningen.</p>"
+      process_introduction_v2: "<p><strong>Flertall</strong> passer for enkle beslutninger som trenger en tydelig terskel – deltakerne stemmer Ja, Avstår eller Nei, og forslaget vedtas når kvorum er nådd og mer enn halvparten av Ja/Nei-stemmene er Ja. Avstående stemmer teller med i kvorum uten å vanne ut resultatet.</p><p>For beslutninger der det er viktig å arbeide gjennom innvendinger og finne felles grunn, bør du vurdere Forslag, Samtykke eller Konsensus.</p>"
     question_round:
       process_subtitle: Inviter til oppklarende spørsmål så folk forstår et forslag
       process_introduction: <p>En spørsmålsrunde gir folk mulighet til å stille oppklarende spørsmål om forslaget, slik at alle forstår det før de sier hva de mener om det.</p><p>Spørsmålsrunden i Loomio er et eget forslag uten stemmealternativer. Deltakerne kan stille spørsmål innenfor tidsrommet du setter for runden.</p><p>En spørsmålsrunde brukes ofte som et trinn i samtykkeprosessen.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Les mer om samtykkeprosessen</a>.</p>
@@ -262,6 +266,8 @@ nb:
       title: Hva bør vi legge vekt på i strategien vår?
       details: <h3 id="what-is-this-poll-about"><strong>Hva handler denne avstemningen om?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Hvorfor er dette viktig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Hva ber du folk om å gjøre?</strong></h3><p></p><p>Velg alternativet eller alternativene du foretrekker.</p>
       process_introduction_v2: <p><strong>Flervalg</strong> hjelper deg med å finne det mest populære alternativet. Deltakerne velger fra en liste – du kan stille inn om de kan velge ett eller flere alternativer.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Les mer om flervalg</a>.</p>
+      title_v2: Hva skal vi kalle det nye lokalet?
+      process_subtitle_v3: Velg ett eller flere alternativer fra en liste
     score_poll:
       process_subtitle: Mål graden av støtte til hvert alternativ
       process_subtitle_v2: Mål graden av støtte til hvert alternativ

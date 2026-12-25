@@ -2278,6 +2278,18 @@ el:
     reuse_voting_options_and_settings: Τα πρότυπα επιτρέπουν σε όλα τα μέλη της ομάδας σας να ξαναχρησιμοποιούν επιλογές ψήφου, επεξηγήσεις και ρυθμίσεις. Ελέγξτε το ενδεικτικό περιεχόμενο πριν το αποθηκεύσετε και επιλέξτε το πρότυπο όταν ξεκινάτε μια νέα δημοσκόπηση
     export_xlsx: Εξαγωγή αποτελεσμάτων (XLSX)
     export_csv: Εξαγωγή αποτελεσμάτων (CSV)
+    poll_template_gallery: Συλλογή προτύπων δημοσκοπήσεων
+    poll_template_gallery_hint: Επιλέξτε ένα πρότυπο για να ξεκινήσετε μια δημοσκόπηση ή προσθέστε ένα αντίγραφο στην ομάδα σας για να το προσαρμόσετε
+    poll_template_gallery_use_hint: Επιλέξτε ένα πρότυπο για να ξεκινήσετε μια δημοσκόπηση
+    custom_templates: Προσαρμοσμένα πρότυπα
+    custom_templates_hint: Πρότυπα που δημιούργησε η ομάδα σας. Τα πρότυπα που αφαιρέθηκαν παραμένουν εδώ, ώστε να μπορείτε να τα προσθέσετε ξανά ή να τα διαγράψετε.
+    custom_templates_use_hint: Πρότυπα που δημιούργησε η ομάδα σας
+    browse_more_templates: Περιήγηση σε περισσότερα πρότυπα
+    add_to_group: Προσθήκη στην ομάδα
+    in_your_group: Στην ομάδα σας
+    default_templates_info: Αυτά είναι τα πρότυπα δημοσκοπήσεων της ομάδας σας. Κάντε κλικ σε ένα για να ξεκινήσετε μια ψηφοφορία ή επεξεργαστείτε ένα πρότυπο ώστε να ταιριάζει στη διαδικασία της ομάδας σας.
+    default_templates_gallery_info: Υπάρχουν περισσότεροι τρόποι να ψηφίσετε στο Loomio — περιηγηθείτε στη Συλλογή προτύπων δημοσκοπήσεων για να τους δοκιμάσετε ή να τους προσθέσετε.
+    save_poll_as_template_hint: Οι ρυθμίσεις και οι επιλογές αντιγράφηκαν από τη δημοσκόπησή σας. Δώστε στο πρότυπο ένα επαναχρησιμοποιήσιμο όνομα και αντικαταστήστε τυχόν λεπτομέρειες που αφορούν τη συγκεκριμένη απόφαση.
   poll_common_attachment_form:
     label: Συνημμένα
   poll_common_add_option:
@@ -2471,6 +2483,13 @@ el:
     stance: Ψήφος
     participation_records_restricted: Μπορείτε να δείτε ποιοι συμμετείχαν μετά το τέλος της ψηφοφορίας
     vote_weight: Βάρος ψήφου %{weight}
+    voters_summary_label: Ψηφοφόροι
+    vote_weight_summary_label: Βάρος ψήφου
+    issued_cast_uncast: "%{issued} εκδόθηκαν · %{cast} κατατέθηκαν · %{uncast} δεν έχουν ψηφίσει"
+    none_of_the_above_weight: "(%{weight} κανένα από τα παραπάνω)"
+    added_after_open_count: "%{count} προστέθηκαν μετά την έναρξη της ψηφοφορίας"
+    added_after_open: Προστέθηκε μετά την έναρξη
+    how_to_audit_results: Έλεγχος αποτελεσμάτων
   poll_common_set_outcome_panel:
     enter_outcome: Εισαγάγετε το αποτέλεσμα
     poll_type: Αυτό το %{poll_type} έκλεισε. Αφιερώστε χρόνο για να εξετάσετε τα αποτελέσματα και, στη συνέχεια, μοιραστείτε ένα συμπέρασμα, ώστε οι άνθρωποι να γνωρίζουν τι θα συμβεί στη συνέχεια.
@@ -2609,6 +2628,7 @@ el:
     pct_of_assigned_vote_weight_must_participate: Πρέπει να συμμετέχει το %{pct}% του συνολικού βάρους ψήφου που ανατέθηκε
     more_than_pct_of_eligible_vote_weight_must_participate: Πρέπει να συμμετέχει πάνω από το %{pct}% του βάρους ψήφου των επιλέξιμων ψηφοφόρων
     more_than_pct_of_eligible_voters_must_participate: Πάνω από το %{pct}% των επιλέξιμων ψηφοφόρων πρέπει να συμμετάσχουν
+    pct_vote_weight_participation_totals: "%{num} από %{total} ψήφοι κατατέθηκαν · %{weight_cast} από %{weight_eligible} βάρος ψήφου (%{pct}%)"
   poll_meeting_chart_panel:
     total: Σύνολο
   poll_remove_vote:
@@ -3184,6 +3204,9 @@ el:
     add_voters_before_opening: Προσθέστε τουλάχιστον έναν ψηφοφόρο πριν ανοίξετε την ψηφοφορία
     voting_opened: Η ψηφοφορία άνοιξε
     voting_scheduled: Η ψηφοφορία προγραμματίστηκε
+    total_issued_vote_weight: 'Συνολικό βάρος ψήφου: %{weight}'
+    export_voters_xlsx: Εξαγωγή λίστας ψηφοφόρων (XLSX)
+    export_voters_csv: Εξαγωγή λίστας ψηφοφόρων (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Αυτό δείχνει ποιος είχε δικαίωμα ψήφου. Το αν ψήφισε κάθε άτομο εμφανίζεται μόνο όταν έχουν ψηφίσει τουλάχιστον %{count} άτομα.
     see_votes_if_quorum_reached: Εάν η ψηφοφορία έχει ολοκληρωθεί και έχει επιτευχθεί απαρτία, θα δείτε ποιος ψήφισε.
@@ -3198,6 +3221,7 @@ el:
     voted: Ψήφισε
     not_voted: Δεν ψήφισε
     email_addresses_only_for_group_admins: Οι διευθύνσεις ηλεκτρονικού ταχυδρομείου εμφανίζονται μόνο στους διαχειριστές της ομάδας
+    participation_status_and_weights_require_min_votes: Εδώ φαίνεται ποιοι είχαν δικαίωμα ψήφου. Το αν ψήφισε κάθε άτομο και το ατομικό βάρος ψήφου εμφανίζονται μόνο όταν έχουν ψηφίσει τουλάχιστον %{count} άτομα.
   comment_reply_form:
     aria_label: Προσθήκη απάντησης
   discussion_template:

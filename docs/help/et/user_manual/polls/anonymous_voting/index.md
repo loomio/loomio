@@ -5,8 +5,8 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: b47fbf2b79f2d72a
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -23,8 +23,8 @@ generated:
   while-voting-is-open: 1db35bc0ba0d3002
   votes-cannot-be-changed: 4a0cd268957e24bb
   why-anonymous-votes-do-not-have-reasons: 373151905e1f4eed
-  results-and-exports: 2814809f89693855
-  participation-verification: d2e55577dbe1ace3
+  results-and-exports: cf4db2bd041e12a8
+  participation-verification: 373458d0ea35db3f
   reminders: 42a673fb0ec9711e
   what-coordinators-and-administrators-can-see: a0105b80b71d0d8f
   limits-of-anonymous-voting: 4d8ffbb149f3f109
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: eef0f924cd215439
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -114,9 +114,9 @@ Osalejad saavad hääletust siiski selle lõimes arutada. Need kommentaarid on t
 
 Pärast hääletuse sulgemist arvutab Loomio tulemused eraldatud häälte põhjal ja kuvab selle hääletustüübi koondtulemused.
 
-Loomio ei avalda häälte ID-sid, esitamise järjekorda ega esitamise aegu. Hääletuste eksportfailid sisaldavad ainult koondtulemusi, mitte iga hääle kohta eraldi rida. Ainus erand on suletud STV-valimised, mida saab ülelugemiseks eksportida BLT-vormingus. BLT-eksport loetleb kandidaatide pingeread (grupeerituna, kui mitu sedelit kattuvad) ilma hääletajate isikuandmete või sedeli metaandmeteta.
+Loomio ei avalda häälte ID-sid, esitamise järjekorda ega esitamise aegu. Hääletuse CSV- ja XLSX-eksportfailid sisaldavad koondtulemusi ja hääleõiguslike hääletajate osalejate nimekirja, mitte iga hääle kohta eraldi rida. Ainus erand on suletud STV-valimised, mida saab ülelugemiseks eksportida ka BLT-vormingus. BLT-eksport loetleb kandidaatide pingeread (grupeerituna, kui mitu sedelit kattuvad) ilma hääletajate isikuandmete või sedeli metaandmeteta. Samm-sammulised kontrollimisjuhised leiad lehelt [Hääletuse tulemuste auditeerimine](/en/user_manual/polls/auditing_results).
 
-Kui anonüümsel hääletusel on lubatud ka [kaalutud hääletamine](/en/user_manual/polls/weighted_voting), saad enne hääletamise avamist vaates **Halda hääletajaid** hääletajaid lisada, nende individuaalseid kaale muuta või hääletajaid eemaldada. Kui hääletamine avatakse, lukustuvad kaalud jäädavalt ja iga esitatud hääl liidetakse otse iga valiku kaalutud kogusummale, mitte ei salvestata üksiku sedelina. Pärast hääletuse sulgemist näitavad tulemused ainult kaalutud kogusummasid, ilma hääletajate arvuta valikute kaupa.
+Kui anonüümsel hääletusel on lubatud ka [kaalutud hääletamine](/en/user_manual/polls/weighted_voting), saad enne hääletamise avamist vaates **Halda hääletajaid** individuaalseid kaale muuta või hääletajaid eemaldada. Kui hääletamine avatakse, lukustuvad hääle kaalud jäädavalt ja iga esitatud hääl liidetakse otse iga valiku kaalutud kogusummale, mitte ei salvestata üksiku sedelina; kõik hääletamise ajal lisatud hääletajad saavad oma praeguse grupi hääle kaalu (või `1`, kui nad ei ole grupi liikmed). Pärast hääletuse sulgemist näitavad tulemused ainult kaalutud kogusummasid, ilma hääletajate arvuta valikute kaupa.
 
 Anonüümset hääletust ei saa pärast sulgemist uuesti avada.
 
@@ -130,7 +130,7 @@ Loendi vaatamiseks vali **Vaata hääli**. See näitab alati, kellel oli õigus 
 
 ![Suletud anonüümse hääletuse osalejate loend Vaata hääli, mis näitab hääleõiguslikke hääletajaid ilma nende valikuid avaldamata](anonymous_view_votes.png)
 
-Grupi liikmed ja hääletuse hääletajad näevad ka seda, millal iga inimene grupiga liitus ja kes ta kutsus. Grupi administraatorid näevad ka e-posti aadresse, et eristada samanimelisi inimesi. Kaalutud anonüümsetel hääletustel näevad administraatorid iga hääletaja kaalu ja iga hääletaja näeb oma kaalu.
+Grupi liikmed ja hääletuse hääletajad näevad ka seda, millal iga inimene grupiga liitus ja kes ta kutsus. Grupi administraatorid näevad ka e-posti aadresse, et eristada samanimelisi inimesi. Suletud kaalutud anonüümsetel hääletustel näevad pärast osaluslävendi saavutamist grupi liikmed, hääletuse hääletajad ja hääletuse administraatorid iga hääletaja lukustatud kaalu, et igaüks grupis saaks kaalutud summasid kontrollida; sellest lävendist allpool näeb iga hääletaja ainult oma kaalu.
 
 Kuna kõik, kes näevad tulemusi, näevad ka seda, kes hääletas, võib ühepoolne tulemus paljastada, kuidas inimesed hääletasid. Näiteks kui kõik hääled on Nõus, siis nõustusid kõik, kes hääletasid.
 

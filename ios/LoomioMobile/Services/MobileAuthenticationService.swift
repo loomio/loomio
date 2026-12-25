@@ -3,6 +3,36 @@ import CryptoKit
 import Foundation
 import UIKit
 
+enum PresentationAnchorResolver {
+    struct SceneCandidate {
+        let isForegroundActive: Bool
+        let keyWindow: UIWindow?
+        let fallbackWindow: UIWindow?
+
+        var preferredWindow: UIWindow? { keyWindow ?? fallbackWindow }
+    }
+
+    static func preferredWindow(from candidates: [SceneCandidate]) -> UIWindow? {
+        candidates.first(where: { $0.isForegroundActive && $0.preferredWindow != nil })?.preferredWindow
+            ?? candidates.first(where: { $0.keyWindow != nil })?.keyWindow
+            ?? candidates.first(where: { $0.fallbackWindow != nil })?.fallbackWindow
+    }
+
+    @MainActor
+    static func currentWindow(in application: UIApplication = .shared) -> UIWindow? {
+        let candidates = application.connectedScenes
+            .compactMap { $0 as? UIWindowScene }
+            .map { scene in
+                SceneCandidate(
+                    isForegroundActive: scene.activationState == .foregroundActive,
+                    keyWindow: scene.windows.first(where: \.isKeyWindow),
+                    fallbackWindow: scene.windows.first
+                )
+            }
+        return preferredWindow(from: candidates)
+    }
+}
+
 @MainActor
 final class MobileAuthenticationService: NSObject, MobileAuthenticationProviding, ASWebAuthenticationPresentationContextProviding {
     static let shared = MobileAuthenticationService()
@@ -186,18 +216,7 @@ final class MobileAuthenticationService: NSObject, MobileAuthenticationProviding
     }
 
     func presentationAnchor(for session: ASWebAuthenticationSession) -> ASPresentationAnchor {
-        guard let windowScene = UIApplication.shared.connectedScenes
-            .compactMap({ $0 as? UIWindowScene })
-            .first(where: { $0.activationState == .foregroundActive })
-                ?? UIApplication.shared.connectedScenes.compactMap({ $0 as? UIWindowScene }).first
-        else {
-            preconditionFailure("Authentication requires an active window scene")
-        }
-        guard let window = windowScene.windows.first(where: \.isKeyWindow)
-            ?? windowScene.windows.first else {
-            preconditionFailure("Authentication requires a presentation window")
-        }
-        return window
+        PresentationAnchorResolver.currentWindow() ?? ASPresentationAnchor()
     }
 
     private func fetchConfiguration(for proposal: ConnectionProposal) async throws -> MobileHostConfiguration {
@@ -237,6 +256,9 @@ final class MobileAuthenticationService: NSObject, MobileAuthenticationProviding
         ]
         guard let authorizationURL = components.url else {
             throw MobileAuthenticationError.invalidResponse
+        }
+        guard PresentationAnchorResolver.currentWindow() != nil else {
+            throw MobileAuthenticationError.noPresentationWindow
         }
 
         return try await withCheckedThrowingContinuation { continuation in

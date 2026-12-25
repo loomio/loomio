@@ -518,6 +518,9 @@ it:
       disagree_prompt: Come si potrebbe migliorare questa proposta affinché tu possa sostenerla?
       abstain_meaning: Scelta di non votare o impossibilità di votare su questa decisione.
       abstain_prompt: Perché si astiene o non si sente in grado di votare su questa decisione?
+      process_subtitle_v2: Vota Accordo, Astensione o Disaccordo su un'azione
+      process_introduction_v2: <p><strong>Proposta</strong> serve a confermare il sostegno a un'azione o a far emergere cosa migliorare prima che il gruppo possa approvarla. I partecipanti votano Accordo, Astensione o Disaccordo e possono condividere il motivo della propria posizione.</p><p>Invece di contare i voti solo alla fine, le osservazioni emerse durante il voto permettono di affinare la proposta lungo il percorso e arrivare a una decisione più solida. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Scopri di più sulle proposte</a>.</p>
+      details_v2: "<h3><strong>Qual è la decisione da prendere?</strong></h3><p></p><h3><strong>Perché è importante?</strong></h3><p></p><h3><strong>Cosa chiedi alle persone di fare?</strong></h3><p></p><p>Condividi la tua posizione e il motivo. Se sei in disaccordo, spiega cosa dovrebbe cambiare per poterla sostenere.</p>"
     advice:
       process_subtitle: Chiedi consiglio su una decisione che devi prendere
       process_introduction: <p>Chiedi consiglio su una decisione che devi prendere, con il parere di persone direttamente interessate o esperte, in modo da poter prendere una decisione migliore per la tua organizzazione.</p><ul><li><p> I consigli ti aiutano a prendere una decisione migliore per la tua organizzazione.</p></li><li><p> Promuovere relazioni, opportunità di apprendimento e contributi diversificati.</p></li><li><p> Stimola l'iniziativa e la creatività, rendendo il lavoro più piacevole.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Per saperne di più sul processo di consulenza</u></a> .</p>
@@ -636,6 +639,8 @@ it:
       details: <h3 id="what-is-this-poll-about"><strong>Di cosa tratta questo sondaggio?</strong></h3><p></p><h3 id="why-is-this-important"> <strong>Perché è importante?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"> <strong>Cosa chiedi alle persone di fare?</strong></h3><p></p><p> Scegli l'opzione/le opzioni che preferisci.</p>
       process_subtitle_v2: Misura la popolarità con un sondaggio a scelta singola o multipla
       process_introduction_v2: '<p><strong>Scelta multipla</strong> ti aiuta a trovare l''opzione più popolare. I partecipanti scelgono da un elenco: puoi impostare se possono selezionare una o più opzioni.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Scopri di più sulla scelta multipla</a>.</p>'
+      title_v2: Come dovremmo chiamare il nuovo spazio?
+      process_subtitle_v3: Scegli una o più opzioni da un elenco
     score_poll:
       process_subtitle: Misurare il grado di supporto per ciascuna opzione
       process_introduction: <p>Utilizza il sondaggio Score quando vuoi sondare le persone sui loro desideri, preferenze o interessi per ciascuna opzione.</p><p> <span>Ai partecipanti viene chiesto di valutare ciascuna opzione e di assegnare un punteggio spostando un cursore lungo una scala.</span></p><p> <span>I risultati vengono visualizzati graficamente insieme a una tabella per ciascuna opzione che mostra i punti totali, i punti medi e il numero di votanti.</span></p><p> Le impostazioni avanzate includono "I voti sono anonimi" e "Mostra le opzioni in ordine casuale", comunemente utilizzate per il sondaggio sui punteggi per ridurre eventuali distorsioni nel voto.</p><p> <a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Per saperne di più sul sondaggio Score</a> .</p>
@@ -698,6 +703,7 @@ it:
       no_meaning: Non sostengo questa proposta
       no_prompt: Perché non sostieni questa proposta?
       outcome_statement: "<p>Grazie per aver partecipato a questa votazione a maggioranza.</p>"
+      process_introduction_v2: "<p><strong>Maggioranza</strong> è adatto a decisioni semplici che richiedono una soglia chiara: i partecipanti votano Sì, Astensione o No, e la proposta passa quando si raggiunge il quorum e più della metà dei voti Sì/No sono Sì. Le astensioni contano per il quorum senza diluire il risultato.</p><p>Per le decisioni in cui è importante affrontare le obiezioni e trovare un terreno comune, valuta Proposta, Consenso o Consenso unanime.</p>"
     stv:
       title: Eleggere i membri del comitato
       details: <h3 id="what-is-this-election-about"><strong>Di cosa trattano queste elezioni?</strong></h3><p></p><h3 id="how-many-seats"> <strong>Quanti seggi sono da assegnare?</strong></h3><p></p><h3 id="who-are-the-candidates"> <strong>Chi sono i candidati?</strong></h3><p></p><p> Vota trascinando i candidati nell'ordine che preferisci. Il candidato numero 1 è quello che preferisci in assoluto. Puoi classificare quanti candidati desideri.</p>

@@ -56,6 +56,7 @@
   - [Manage voters](user_manual/polls/manage_voters/index.md)
   - [Poll templates](user_manual/polls/poll_templates/index.md)
   - [Anonymous voting](user_manual/polls/anonymous_voting/index.md)
+  - [Auditing poll results](user_manual/polls/auditing_results/index.md)
 
 - [Your profile](user_manual/users/user_profile/index.md)
   - [Signing in](user_manual/users/signing_in/index.md)

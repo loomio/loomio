@@ -1,20 +1,20 @@
 ---
 title: Javaslatok
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-24'
 sections:
-  introduction: 297e20744e537220
-  choose-a-proposal-template: 0d1f310b460d4997
-  other-proposal-templates: 21ac5a295b8832ab
-  proposal-records: ef0d886d3db7a5d1
+  introduction: bd9d82822aa9cdd4
+  choose-a-proposal-template: b6c73a7072ff059a
+  other-proposal-templates: 31eb743559d81531
+  proposal-records: 1659491a27848394
 generated:
-  introduction: 473040427f30e681
-  choose-a-proposal-template: ce56493f1e104d7a
-  other-proposal-templates: fd3913f76e61bc18
-  proposal-records: 11649a2b552ef9c4
+  introduction: df4a5cd48d3adb8a
+  choose-a-proposal-template: 9291d7b68bf0fabc
+  other-proposal-templates: 3e95b309299957d4
+  proposal-records: 42c42851641227d6
 title_source: 834cfc1ee23734e1
 title_generated: 3d36a893fa8c5f0b
 ---
@@ -23,33 +23,36 @@ title_generated: 3d36a893fa8c5f0b
 
 # Javaslatok
 
-A javaslat arra kéri az embereket, hogy reagáljanak egy állításra vagy tervezett lépésre. A résztvevők előre meghatározott válaszok közül választanak, és megindokolhatják a szavazatukat. Használj javaslatot visszajelzések gyűjtésére, tanácskérésre, kifogások feltárására vagy az egyetértés felmérésére.
+A javaslat arra szolgál, hogy megerősítse egy tervezett lépés támogatottságát, vagy felszínre hozza, min kell javítani ahhoz, hogy a csoport támogatni tudja. A résztvevők előre meghatározott álláspontok közül választanak, és indokolhatják a válaszukat.
 
-Ez a rész segít kiválasztani és használni a Loomio alapértelmezett javaslatsablonjait. A beszélgetéstől a javaslatokon és módosításokon át a következtetésig tartó teljes folyamathoz használd a [döntéshozatali útmutatókat](/guides/making-decisions/). A csoportod számára elérhető sablonok módosításához nézd meg a [Szavazási sablonok](../poll_templates/) oldalt.
+Ahelyett, hogy csak a végén számolnátok meg a szavazatokat, a szavazás nyitva tartása alatt felvetett aggályok segítségével menet közben finomíthatod a javaslatot, így erősebb döntésre juthattok. Az új csoportok a **Javaslat** sablonnal indulnak (Egyetértek, Tartózkodom, Nem értek egyet), és további döntéshozatali sablonokat adhatnak hozzá a **Szavazási sablongaléria** kínálatából. A beszélgetéstől a javaslatokon és módosításokon át a következtetésig tartó teljes folyamathoz nézd meg a [Döntéshozatal](/en/guides/making_decisions) útmutatót. A csoportod sablonjainak testreszabásához vagy új sablonok hozzáadásához nézd meg a [Szavazási sablonok](/en/user_manual/polls/poll_templates) oldalt.
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## Válassz javaslatsablont
+## Javaslatsablonok
 
-| Sablon | Mit kérdez? | Akkor használd, ha… |
+A Loomio **Szavazási sablongaléria** felülete válogatott javaslatsablonokat kínál a gyakori döntéshozatali módszerekhez:
+
+| Sablon | Válaszlehetőségek | Akkor használd, ha… |
 |---|---|---|
-| [Hangulatfelmérés](sense_check/) | Jó irányba haladunk? | Egy ötlet még alakul |
-| [Tanács](advice/) | Milyen tanácsokat vegyen figyelembe a döntéshozó? | Egy személy vagy csapat felelős a döntésért |
-| [Beleegyezés](consent/) | Biztonságosan kipróbálható, vagy van érdemi kifogás? | A csoport beleegyezésen alapuló döntéshozatalt használ |
-| [Konszenzus](consensus/) | Mi az álláspontod erről a javaslatról? | A csoport közös egyetértésre törekszik |
+| **Javaslat** *(alapértelmezett)* | Egyetértek, Tartózkodom, Nem értek egyet | Egy tervezett lépés támogatottságát szeretnéd megerősíteni, vagy aggályokat akarsz felszínre hozni |
+| [Hangulatfelmérés](/en/user_manual/polls/proposals/sense_check) | Jónak tűnik, Lehetne jobb, Újragondolásra szorul | Egy ötlet még alakul, és korai visszajelzést szeretnél |
+| [Beleegyezés](/en/user_manual/polls/proposals/consent) | Beleegyezés, Kifogás | A csoport továbblép, hacsak valaki nem emel érdemi kifogást |
+| [Konszenzus](/en/user_manual/polls/proposals/consensus) | Egyetértek, Tartózkodom, Nem értek egyet, Vétózom | A csoport minden érintettel közös egyetértésre törekszik |
+| **Többség** | Igen, Tartózkodom, Nem | Hivatalos szavazásra van szükséged 50%-os határozatképességgel és többségi küszöbbel |
 
 ![Javaslatsablon-választó a Hangulatfelmérés, a Tanács, a Beleegyezés és a Konszenzus sablonnal](proposal_templates_list.png)
 
-Válaszd ki azt a sablont, amelynek válaszlehetőségei illenek a megválaszolandó kérdéshez. Minden sablon oldala bemutatja, mikor érdemes használni, hogyan állíthatod be, milyen a szavazati űrlapja, és hogyan jelennek meg az eredmények.
+Válaszd ki azt a sablont, amelynek válaszlehetőségei illenek a megválaszolandó kérdéshez. A **Javaslat** és a **Többség** sablonnál a **Tartózkodom** beleszámít a határozatképességbe anélkül, hogy felhígítaná az aktív szavazatok arányát.
 
 <!-- translation-section: other-proposal-templates -->
 
-## További javaslatsablonok
+## Javaslatok testreszabása a csoportod számára
 
-A Loomio további sablonokat is kínál, például a Javaslat, az Egyetértés fokozatai és a Többség sablont. Néhány kezdetben rejtett. A csoport adminisztrátorai elérhetővé tehetik őket, vagy létrehozhatnak egy sablont a csoport saját szóhasználatával és szabályaival a [Szavazási sablonok](../poll_templates/) oldalon.
+Válaszd a **További sablonok böngészése** lehetőséget a **Szavazás indítása** menüben, ha ki szeretnél próbálni bármelyik sablont a **Szavazási sablongaléria** kínálatából, vagy válaszd a **Hozzáadás a csoporthoz** gombot, hogy egy másolatot a csoportodhoz igazíts. Indíthatsz egy éles javaslatot is, szükség szerint módosíthatod a lehetőségeit vagy beállításait, majd a **Mentés sablonként** választásával megőrizheted, ami bevált. További lehetőségekért nézd meg a [Szavazási sablonok](/en/user_manual/polls/poll_templates) vagy a [Tanács](/en/user_manual/polls/proposals/advice) oldalt.
 
 <!-- translation-section: proposal-records -->
 
 ## A javaslatok dokumentálása
 
-Amíg a javaslat nyitott, a szavazatok és az indoklások frissülnek, és a résztvevők módosíthatják a válaszukat. A lezárás után tegyél közzé egy [következtetést](../outcomes/), amely megfogalmazza a döntést vagy a következő lépést. A beszélgetés, a javaslat, a szavazatok, az indoklások és a következtetés együtt dokumentálják, hogyan jutott el a csoport a döntéséhez.
+Amíg a javaslat nyitott, a szavazatok és az indoklások frissülnek, és a résztvevők módosíthatják a válaszukat (kivéve, ha a szavazás névtelen). A lezárás után tegyél közzé egy következtetést, amely megfogalmazza a döntést vagy a következő lépést. A beszélgetés, a javaslat, a szavazatok, az indoklások és a következtetés együtt dokumentálják, hogyan jutott el a csoport a döntéséhez.

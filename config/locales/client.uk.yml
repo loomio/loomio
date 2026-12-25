@@ -2304,6 +2304,18 @@ uk:
     reuse_voting_options_and_settings: Шаблони дають усім у вашій групі змогу повторно використовувати варіанти голосування, пояснення й налаштування. Перегляньте приклад вмісту перед збереженням, а потім виберіть шаблон, коли створюватимете нове опитування
     export_xlsx: Експортувати результати (XLSX)
     export_csv: Експортувати результати (CSV)
+    poll_template_gallery: Галерея шаблонів опитувань
+    custom_templates: Власні шаблони
+    custom_templates_hint: Шаблони, створені вашою групою. Прибрані шаблони залишаються тут, щоб ви могли повернути або видалити їх.
+    custom_templates_use_hint: Шаблони, створені вашою групою
+    browse_more_templates: Переглянути інші шаблони
+    add_to_group: Додати до групи
+    in_your_group: У вашій групі
+    default_templates_info: Це шаблони опитувань вашої групи. Натисніть на шаблон, щоб почати голосування, або відредагуйте його під процес вашої групи.
+    default_templates_gallery_info: У Loomio є більше способів голосування — перегляньте Галерею шаблонів опитувань, щоб спробувати або додати їх.
+    poll_template_gallery_hint: Оберіть шаблон, щоб почати опитування, або додайте копію до вашої групи, щоб налаштувати його
+    poll_template_gallery_use_hint: Оберіть шаблон, щоб почати опитування
+    save_poll_as_template_hint: Налаштування та варіанти скопійовано з вашого опитування. Дайте шаблону загальну назву та замініть деталі, що стосуються того рішення.
   poll_common_attachment_form:
     label: Вкладення
   poll_common_add_option:
@@ -2499,6 +2511,13 @@ uk:
     stance: Голосувати
     participation_records_restricted: Ви можете побачити, хто взяв участь, після завершення голосування
     vote_weight: Вага голосу %{weight}
+    voters_summary_label: Виборці
+    vote_weight_summary_label: Вага голосу
+    issued_cast_uncast: "%{issued} видано · %{cast} подано · %{uncast} не проголосували"
+    none_of_the_above_weight: "(%{weight} жоден з вищевказаних)"
+    added_after_open_count: "%{count} додано після початку голосування"
+    added_after_open: Додано після відкриття
+    how_to_audit_results: Аудит результатів
   poll_common_set_outcome_panel:
     enter_outcome: Введіть висновок
     poll_type: Цей %{poll_type} закрито. Знайдіть час, щоб розглянути результати, а потім поділіться результатом, щоб люди знали, що буде далі.
@@ -2637,6 +2656,7 @@ uk:
     pct_of_assigned_vote_weight_must_participate: Має бути віддано %{pct}% загальної призначеної ваги голосу
     more_than_pct_of_eligible_vote_weight_must_participate: Має бути віддано більше ніж %{pct}% ваги голосу виборців із правом голосу
     more_than_pct_of_eligible_voters_must_participate: Більше ніж %{pct}% виборців, які мають право голосу, повинні взяти участь
+    pct_vote_weight_participation_totals: Подано %{num} з %{total} голосів · %{weight_cast} з %{weight_eligible} ваги голосу (%{pct}%)
   poll_meeting_chart_panel:
     total: Разом
   poll_remove_vote:
@@ -3214,6 +3234,9 @@ uk:
     add_voters_before_opening: Додайте принаймні одного виборця перед відкриттям голосування
     voting_opened: Голосування відкрито
     voting_scheduled: Голосування заплановано
+    total_issued_vote_weight: 'Загальна вага голосу: %{weight}'
+    export_voters_xlsx: Експортувати список виборців (XLSX)
+    export_voters_csv: Експортувати список виборців (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Тут показано, хто мав право голосувати. Інформація про те, чи проголосувала кожна людина, відображається лише після того, як проголосують щонайменше %{count} людини.
     see_votes_if_quorum_reached: Якщо голосування завершено і досягнуто кворуму, ви побачите, хто проголосував.
@@ -3228,6 +3251,7 @@ uk:
     voted: Проголосував(-ла)
     not_voted: Не проголосував(-ла)
     email_addresses_only_for_group_admins: Адреси електронної пошти відображаються лише адміністраторам групи
+    participation_status_and_weights_require_min_votes: Тут показано, хто мав право голосу. Інформація про те, чи проголосувала кожна людина, та індивідуальні ваги голосів відображаються лише тоді, коли проголосувало щонайменше %{count} людей.
   comment_reply_form:
     aria_label: Додати відповідь
   discussion_template:

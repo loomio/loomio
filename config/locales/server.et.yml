@@ -134,6 +134,9 @@ et:
       disagree: Vastu
       disagree_meaning: Midagi selles ettepanekus peab muutuma, enne kui saan seda toetada.
       disagree_prompt: Kuidas saaks seda ettepanekut parandada, et saaksid seda toetada?
+      process_subtitle_v2: Hääleta tegevuse kohta Nõus, Erapooletu või Vastu
+      process_introduction_v2: <p><strong>Ettepanek</strong> aitab kinnitada toetust tegevussuunale või tuua esile, mida tuleb parandada, enne kui grupp seda toetada saab. Osalejad hääletavad Nõus, Erapooletu või Vastu ning saavad oma seisukohta põhjendada.</p><p>Selle asemel, et lõpus lihtsalt hääli lugeda, aitavad hääletuse ajal tõstatatud mured ettepanekut jooksvalt täiendada ja parema otsuseni jõuda. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Loe ettepanekute kohta lähemalt</a>.</p>
+      details_v2: "<h3><strong>Millise otsuse pead tegema?</strong></h3><p></p><h3><strong>Miks see on oluline?</strong></h3><p></p><h3><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Jaga oma seisukohta ja põhjendust. Kui oled vastu, selgita, mis peaks muutuma, et saaksid seda toetada.</p>"
     advice:
       process_subtitle: Küsi nõu otsuse kohta, mille pead tegema
       process_introduction: <p>Küsi otsuse tegemisel nõu inimestelt, keda see mõjutab või kellel on asjatundlikkust, et saaksid teha oma organisatsioonile parema otsuse.</p><ul><li><p>Nõu aitab sul teha oma organisatsioonile parema otsuse.</p></li><li><p>Tugevda suhteid, õppimisvõimalusi ja mitmekesist sisendit.&nbsp;&nbsp;</p></li><li><p>Innusta algatusvõimet, loovust ja meeldivamat tööd.</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Loe lähemalt nõustamisprotsessist</u></a>.</p>
@@ -191,6 +194,7 @@ et:
       no_meaning: Ma ei toeta seda ettepanekut
       no_prompt: Miks sa seda ettepanekut ei toeta?
       outcome_statement: "<p>Aitäh sellel enamushääletusel osalemast.</p>"
+      process_introduction_v2: "<p><strong>Enamus</strong> sobib lihtsateks otsusteks, mis vajavad selget lävendit — osalejad hääletavad Jah, Erapooletu või Ei ning ettepanek läheb läbi, kui kvoorum on täis ja üle poole Jah/Ei häältest on Jah. Erapooletud hääled lähevad kvoorumi arvestusse tulemust lahjendamata.</p><p>Otsuste puhul, kus on oluline mured läbi arutada ja ühine keel leida, kaalu Ettepanekut, Nõusolekut või Konsensust.</p>"
     question_round:
       process_subtitle: Kutsu esitama täpsustavaid küsimusi, et aidata inimestel ettepanekut mõista
       process_introduction: <p>Küsimuste voor annab inimestele võimaluse esitada ettepaneku kohta täpsustavaid küsimusi, et kõik mõistaksid ettepanekut enne oma arvamuse avaldamist.</p><p>Loomio küsimuste voor on eriline ettepanek ilma hääletusvalikuteta. See võimaldab osalejatel esitada küsimusi voorule määratud aja jooksul.</p><p>Küsimuste vooru kasutatakse sageli nõusolekuprotsessi ühe etapina.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Loe nõusolekuprotsessi kohta lähemalt</a>.</p>
@@ -262,6 +266,8 @@ et:
       title: Millele peaks meie strateegiline suund keskenduma?
       details: <h3 id="what-is-this-poll-about"><strong>Millest see hääletus räägib?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Miks see on oluline?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Mida sa inimestelt palud?</strong></h3><p></p><p>Vali sobiv(ad) valik(ud).</p>
       process_introduction_v2: <p><strong>Mitmikvalik</strong> aitab leida populaarseima valiku. Osalejad valivad loendist – saad määrata, kas nad valivad ühe või mitu valikut.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Loe mitmikvaliku kohta lähemalt</a>.</p>
+      title_v2: Mis nime me uuele ruumile paneme?
+      process_subtitle_v3: Vali loendist üks või mitu valikut
     score_poll:
       process_subtitle: Mõõda toetuse määra igale valikule
       process_subtitle_v2: Mõõda toetuse taset igale valikule

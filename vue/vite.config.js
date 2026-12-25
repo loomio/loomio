@@ -110,9 +110,6 @@ export default defineConfig({
       // the full build with the template compiler. Templates are precompiled,
       // so every import uses the runtime-only build.
       { find: /^vue$/, replacement: 'vue/dist/vue.runtime.esm-bundler.js' },
-      // date-fns 2 has no exports map. date-fns-tz imports CommonJS file paths
-      // such as date-fns/format/index.js, which would bundle a second copy.
-      { find: /^date-fns\/(?!esm\/)(.*)$/, replacement: 'date-fns/esm/$1' },
     ],
     extensions: ['.mjs', '.js', '.ts', '.jsx', '.tsx', '.json', '.vue']
   },

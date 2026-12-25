@@ -2266,6 +2266,7 @@ ko:
     member_since: 가입일
     invited_by: 초대한 사람
     invited_on: 초대일
+    participation_status_and_weights_require_min_votes: 투표 자격이 있었던 사람을 보여줍니다. 각자의 투표 여부와 개별 투표 가중치는 최소 %{count}명이 투표해야 표시됩니다.
   decision_tools_card:
     choose_type: 투표 유형 선택
     title: 진행
@@ -2414,6 +2415,18 @@ ko:
     no_voting: 토론 전용, 투표 불가
     export_xlsx: 결과 내보내기 (XLSX)
     export_csv: 결과 내보내기 (CSV)
+    poll_template_gallery: 투표 템플릿 갤러리
+    poll_template_gallery_hint: 템플릿을 선택해 투표를 시작하거나, 그룹에 사본을 추가해 맞춤 설정하세요
+    poll_template_gallery_use_hint: 템플릿을 선택해 투표를 시작하세요
+    custom_templates: 맞춤 템플릿
+    custom_templates_hint: 그룹에서 만든 템플릿입니다. 제거한 템플릿도 여기에 남아 다시 추가하거나 삭제할 수 있습니다.
+    custom_templates_use_hint: 그룹에서 만든 템플릿
+    browse_more_templates: 템플릿 더 보기
+    add_to_group: 그룹에 추가
+    in_your_group: 그룹에 있음
+    default_templates_info: 그룹의 투표 템플릿입니다. 하나를 클릭해 투표를 시작하거나, 그룹의 절차에 맞게 템플릿을 수정하세요.
+    default_templates_gallery_info: Loomio에는 더 다양한 투표 방식이 있습니다. 투표 템플릿 갤러리에서 살펴보고 사용해 보거나 추가하세요.
+    save_poll_as_template_hint: 투표의 설정과 선택지를 복사했습니다. 재사용할 수 있는 템플릿 이름을 정하고 그 결정에만 해당하는 세부 내용을 수정하세요.
   poll_option_form:
     name_gte_score_percent: "%{name}에 행사된 표의 %{percent}% 이상이 필요합니다"
     name_gte_voter_percent: "%{name}에 투표 자격이 있는 투표자의 %{percent}% 이상이 필요합니다"
@@ -2844,6 +2857,9 @@ ko:
     add_voters_before_opening: 투표를 시작하기 전에 투표자를 1명 이상 추가하세요
     voting_opened: 투표가 시작되었습니다
     voting_scheduled: 투표가 예약되었습니다
+    total_issued_vote_weight: '총 투표 가중치: %{weight}'
+    export_voters_xlsx: 투표자 명부 내보내기 (XLSX)
+    export_voters_csv: 투표자 명부 내보내기 (CSV)
   poll_common_action_panel:
     votes_have_different_weights: 이 투표는 표마다 가중치가 달라 일부 표가 더 크게 반영됩니다.
     from_the_group: 그룹 제공
@@ -2985,6 +3001,13 @@ ko:
     change_results_order: 결과 순서 변경
     name_or_username: 이름 또는 사용자명
     vote_weight: 투표 가중치 %{weight}
+    voters_summary_label: 투표자
+    vote_weight_summary_label: 투표 가중치
+    issued_cast_uncast: "%{issued} 부여 · %{cast} 투표 · %{uncast} 미투표"
+    none_of_the_above_weight: "(해당 없음 %{weight})"
+    added_after_open_count: 투표 시작 후 %{count}명 추가됨
+    added_after_open: 투표 시작 후 추가됨
+    how_to_audit_results: 결과 감사
   poll_poll_form:
     tip: 여러 선택지 중에서 고르게 하세요
     title_placeholder: '예: 휴가는 어디로 가고 싶으세요?'
@@ -3144,6 +3167,7 @@ ko:
     quorum_reached: 정족수 %{pct}%에 도달했습니다
     more_than_pct_of_eligible_vote_weight_must_participate: 자격 있는 투표 가중치 중 %{pct}% 초과가 참여해야 합니다
     more_than_pct_of_eligible_voters_must_participate: 자격 있는 투표자 중 %{pct}% 초과가 참여해야 합니다
+    pct_vote_weight_participation_totals: "%{total}표 중 %{num}표 투표 · 투표 가중치 %{weight_eligible} 중 %{weight_cast} (%{pct}%)"
   poll_meeting_chart_panel:
     total: 합계
   poll_proposal_form:

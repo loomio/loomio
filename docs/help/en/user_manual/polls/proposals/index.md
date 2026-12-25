@@ -2,33 +2,36 @@
 
 # Proposals
 
-A proposal asks people to respond to a statement or course of action. Participants choose a defined response and can explain their vote. Use a proposal to gather feedback, seek advice, identify objections, or test for agreement.
+A proposal is used to confirm support for a course of action, or surface what needs to improve before the group can back it. Participants choose a defined position and can explain their reasoning.
 
-This section helps you choose and run Loomio's default proposal templates. For a complete sequence of discussion, proposals, amendments, and outcome, use the [decision-making guides](/guides/making-decisions/). To change the templates available to your group, see [Poll templates](../poll_templates/).
+Instead of only counting votes at the end, concerns raised while voting is open let you refine the proposal as you go and reach a stronger decision. New groups start with the **Proposal** template (Agree, Abstain, Disagree), and can add other governance templates from the **Poll template gallery**. For a complete sequence of discussion, proposals, amendments, and outcome, see [Making decisions](/en/guides/making_decisions). To customize or add templates for your group, see [Poll templates](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## Choose a proposal template
+## Proposal templates
 
-| Template | What it asks | Use it when… |
+Loomio's **Poll template gallery** includes curated proposal templates for common decision-making methods:
+
+| Template | Response options | Use it when… |
 |---|---|---|
-| [Sense check](sense_check/) | Is this on the right track? | An idea is still being developed |
-| [Advice](advice/) | What advice should the decision maker consider? | A person or team owns the decision |
-| [Consent](consent/) | Is this safe to try, or is there a meaningful objection? | The group uses consent decision-making |
-| [Consensus](consensus/) | What is your position on this proposal? | The group is seeking collective agreement |
+| **Proposal** *(default)* | Agree, Abstain, Disagree | You want to confirm support for a course of action or surface concerns |
+| [Sense check](/en/user_manual/polls/proposals/sense_check) | Looks good, Could be better, Needs a rethink | An idea is still forming and you want early feedback |
+| [Consent](/en/user_manual/polls/proposals/consent) | Consent, Objection | The group proceeds unless someone raises a meaningful objection |
+| [Consensus](/en/user_manual/polls/proposals/consensus) | Agree, Abstain, Disagree, Block | The group is seeking collective agreement with everyone involved |
+| **Majority** | Yes, Abstain, No | You need a formal vote with a 50% quorum and majority threshold |
 
 ![Proposal templates picker showing Sense check, Advice, Consent, and Consensus](proposal_templates_list.png)
 
-Choose the template whose response options match the question you need answered. Each template page explains its use cases, setup, voting form, and results.
+Choose the template whose response options match the question you need answered. On **Proposal** and **Majority**, **Abstain** counts toward quorum without diluting the share of active votes.
 
 <!-- translation-section: other-proposal-templates -->
 
-## Other proposal templates
+## Adapting proposals for your group
 
-Loomio also provides templates such as Proposal, Gradients of agreement, and Majority. Some are hidden initially. Group administrators can make them available or create a template for the group's own terminology and rules from [Poll templates](../poll_templates/).
+Select **Browse more templates** from **Start a vote** to try any template in the **Poll template gallery** or select **Add to group** to customize a copy for your group. You can also run a real proposal, adjust its options or settings as needed, and select **Save as template** to keep what worked. See [Poll templates](/en/user_manual/polls/poll_templates) or [Advice](/en/user_manual/polls/proposals/advice) for more options.
 
 <!-- translation-section: proposal-records -->
 
 ## Proposal records
 
-Votes and reasons update while the proposal is open, and participants can change their response. After it closes, publish an [outcome](../outcomes/) that states the decision or next step. The discussion, proposal, votes, reasons, and outcome form a record of how the group reached its decision.
+Votes and reasons update while the proposal is open, and participants can change their response (unless the poll is anonymous). After it closes, publish an outcome that states the decision or next step. The discussion, proposal, votes, reasons, and outcome form a record of how the group reached its decision.

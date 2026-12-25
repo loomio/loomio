@@ -2304,6 +2304,18 @@ zh_TW:
     reuse_voting_options_and_settings: 範本讓群組中的任何人都能重複使用投票選項、說明和設定。儲存前先檢查範例內容，之後發起新投票時即可選用此範本
     export_xlsx: 匯出結果 (XLSX)
     export_csv: 匯出結果 (CSV)
+    poll_template_gallery: 投票範本庫
+    poll_template_gallery_hint: 選擇範本以發起投票，或複製到群組中自訂
+    poll_template_gallery_use_hint: 選擇範本以發起投票
+    custom_templates: 自訂範本
+    custom_templates_hint: 群組建立的範本。已移除的範本會保留於此，方便您重新加入或刪除。
+    custom_templates_use_hint: 群組建立的範本
+    browse_more_templates: 瀏覽更多範本
+    add_to_group: 加入群組
+    in_your_group: 已在群組中
+    default_templates_info: 這是群組的投票範本。點選任一範本即可發起投票，或編輯範本以符合群組的流程。
+    default_templates_gallery_info: Loomio 提供更多投票方式——瀏覽投票範本庫以試用或加入。
+    save_poll_as_template_hint: 已從投票複製設定與選項。為範本取一個可重複使用的名稱，並替換該決定專屬的細節。
   poll_common_attachment_form:
     label: 附件
   poll_common_add_option:
@@ -2497,6 +2509,13 @@ zh_TW:
     stance: 投票
     participation_records_restricted: 投票結束後，您可以查看所有參與者名單
     vote_weight: 投票權重 %{weight}
+    voters_summary_label: 投票者
+    vote_weight_summary_label: 投票權重
+    issued_cast_uncast: "%{issued} 已發出 · %{cast} 已投票 · %{uncast} 未投票"
+    none_of_the_above_weight: "（%{weight} 以上皆非）"
+    added_after_open_count: 投票開始後新增 %{count} 人
+    added_after_open: 開始後新增
+    how_to_audit_results: 稽核結果
   poll_common_set_outcome_panel:
     enter_outcome: 輸入結論
     poll_type: 此 %{poll_type} 已關閉。花時間考慮結果，然後分享結果，讓人們知道接下來會發生什麼。
@@ -2635,6 +2654,7 @@ zh_TW:
     pct_of_assigned_vote_weight_must_participate: 須有 %{pct}% 的已分配投票權重總和參與
     more_than_pct_of_eligible_vote_weight_must_participate: 須有超過 %{pct}% 的合格投票權重參與
     more_than_pct_of_eligible_voters_must_participate: 須有超過 %{pct}% 的合格投票者參與
+    pct_vote_weight_participation_totals: 已投 %{num} / %{total} 票 · 投票權重 %{weight_cast} / %{weight_eligible}（%{pct}%）
   poll_meeting_chart_panel:
     total: 全部
   poll_remove_vote:
@@ -3212,6 +3232,9 @@ zh_TW:
     add_voters_before_opening: 開始投票前請至少新增一位投票者
     voting_opened: 投票已開始
     voting_scheduled: 已排定投票
+    total_issued_vote_weight: 總投票權重：%{weight}
+    export_voters_xlsx: 匯出投票者名單（XLSX）
+    export_voters_csv: 匯出投票者名單（CSV）
   poll_receipts_page:
     participation_status_requires_min_votes: 這裡顯示哪些人有資格投票。只有在至少%{count}人投票後，才會顯示每個人是否投票。
     see_votes_if_quorum_reached: 如果投票已結束且達到法定人數，您將看到誰投了票。
@@ -3226,6 +3249,7 @@ zh_TW:
     voted: 投票
     not_voted: 未投票
     email_addresses_only_for_group_admins: 電子郵件地址僅對群組管理員可見。
+    participation_status_and_weights_require_min_votes: 這裡顯示具資格的投票者。至少需有 %{count} 人投票後，才會顯示每人是否已投票及個人投票權重。
   comment_reply_form:
     aria_label: 新增回覆
   discussion_template:

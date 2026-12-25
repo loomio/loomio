@@ -1,20 +1,20 @@
 ---
 title: Propostas
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-24'
 sections:
-  introduction: 297e20744e537220
-  choose-a-proposal-template: 0d1f310b460d4997
-  other-proposal-templates: 21ac5a295b8832ab
-  proposal-records: ef0d886d3db7a5d1
+  introduction: bd9d82822aa9cdd4
+  choose-a-proposal-template: b6c73a7072ff059a
+  other-proposal-templates: 31eb743559d81531
+  proposal-records: 1659491a27848394
 generated:
-  introduction: 1cd17d07cea9fdf2
-  choose-a-proposal-template: a89762910e53753f
-  other-proposal-templates: 9c58374960551adb
-  proposal-records: 94b8b03bcfd3a48b
+  introduction: f95030103d7c60f9
+  choose-a-proposal-template: d66fc60914f2161e
+  other-proposal-templates: 2cbd0fd45b3d8e7a
+  proposal-records: f68475ce734c754a
 title_source: 834cfc1ee23734e1
 title_generated: b3f75868e6acaf81
 ---
@@ -23,33 +23,36 @@ title_generated: b3f75868e6acaf81
 
 # Propostas
 
-Uma proposta pede que as pessoas respondam a uma afirmação ou a um curso de ação. Os participantes escolhem uma resposta predefinida e podem explicar seu voto. Use uma proposta para coletar comentários, buscar conselhos, identificar objeções ou verificar se há concordância.
+Uma proposta é usada para confirmar o apoio a um curso de ação ou identificar o que precisa melhorar antes que o grupo possa apoiá-lo. Os participantes escolhem uma posição definida e podem explicar seu raciocínio.
 
-Esta seção ajuda você a escolher e usar os modelos padrão de proposta do Loomio. Para uma sequência completa de discussão, propostas, emendas e conclusão, use os [guias de tomada de decisão](/guides/making-decisions/). Para alterar os modelos disponíveis para seu grupo, consulte [Modelos de enquete](../poll_templates/).
+Em vez de apenas contar os votos no final, as preocupações levantadas enquanto a votação está aberta permitem que você aprimore a proposta ao longo do processo e chegue a uma decisão mais sólida. Novos grupos começam com o modelo **Proposta** (Concordo, Me abstenho, Discordo) e podem adicionar outros modelos de governança na **Galeria de modelos de enquete**. Para uma sequência completa de discussão, propostas, emendas e conclusão, consulte [Tomando decisões](/en/guides/making_decisions). Para personalizar ou adicionar modelos para seu grupo, consulte [Modelos de enquete](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: choose-a-proposal-template -->
 
-## Escolha um modelo de proposta
+## Modelos de proposta
 
-| Modelo | O que pergunta | Use quando… |
+A **Galeria de modelos de enquete** do Loomio inclui modelos de proposta selecionados para métodos comuns de tomada de decisão:
+
+| Modelo | Opções de resposta | Use quando… |
 |---|---|---|
-| [Verificação de opinião](sense_check/) | Estamos no caminho certo? | Uma ideia ainda está sendo desenvolvida |
-| [Conselho](advice/) | Que conselhos a pessoa responsável pela decisão deve considerar? | Uma pessoa ou equipe é responsável pela decisão |
-| [Consentimento](consent/) | É seguro experimentar ou há alguma objeção relevante? | O grupo toma decisões por consentimento |
-| [Consenso](consensus/) | Qual é sua posição sobre esta proposta? | O grupo busca um acordo coletivo |
+| **Proposta** *(padrão)* | Concordo, Me abstenho, Discordo | Você quer confirmar o apoio a um curso de ação ou identificar preocupações |
+| [Verificação de opinião](/en/user_manual/polls/proposals/sense_check) | Parece bom, Pode melhorar, Precisa ser repensado | Uma ideia ainda está sendo formada e você quer feedback inicial |
+| [Consentimento](/en/user_manual/polls/proposals/consent) | Consentimento, Objeção | O grupo segue em frente, a menos que alguém levante uma objeção relevante |
+| [Consenso](/en/user_manual/polls/proposals/consensus) | Concordo, Me abstenho, Discordo, Bloqueio | O grupo busca um acordo coletivo com todas as pessoas envolvidas |
+| **Maioria** | Sim, Abstenção, Não | Você precisa de uma votação formal com quórum de 50% e limite de maioria |
 
 ![Seletor de modelos de proposta mostrando Verificação de opinião, Conselho, Consentimento e Consenso](proposal_templates_list.png)
 
-Escolha o modelo cujas opções de resposta correspondam à pergunta que você precisa responder. A página de cada modelo explica seus casos de uso, a configuração, o formulário de votação e os resultados.
+Escolha o modelo cujas opções de resposta correspondam à pergunta que você precisa responder. Em **Proposta** e **Maioria**, **Abstenção** conta para o quórum sem diluir a proporção de votos ativos.
 
 <!-- translation-section: other-proposal-templates -->
 
-## Outros modelos de proposta
+## Adaptando propostas para seu grupo
 
-O Loomio também oferece modelos como Proposta, Graus de concordância e Maioria. Alguns ficam ocultos inicialmente. Os administradores do grupo podem disponibilizá-los ou criar um modelo com a terminologia e as regras do próprio grupo em [Modelos de enquete](../poll_templates/).
+Selecione **Explorar mais modelos** em **Iniciar uma votação** para testar qualquer modelo na **Galeria de modelos de enquete** ou selecione **Adicionar ao grupo** para personalizar uma cópia para seu grupo. Você também pode realizar uma proposta real, ajustar suas opções ou configurações conforme necessário e selecionar **Salvar como modelo** para manter o que funcionou. Consulte [Modelos de enquete](/en/user_manual/polls/poll_templates) ou [Conselho](/en/user_manual/polls/proposals/advice) para mais opções.
 
 <!-- translation-section: proposal-records -->
 
 ## Registros de propostas
 
-Os votos e motivos são atualizados enquanto a proposta está aberta, e os participantes podem alterar sua resposta. Depois que ela for encerrada, publique uma [conclusão](../outcomes/) que indique a decisão ou o próximo passo. A discussão, a proposta, os votos, os motivos e a conclusão formam um registro de como o grupo chegou à sua decisão.
+Os votos e motivos são atualizados enquanto a proposta está aberta, e os participantes podem alterar sua resposta (a menos que a enquete seja anônima). Depois que ela for encerrada, publique uma conclusão que indique a decisão ou o próximo passo. A discussão, a proposta, os votos, os motivos e a conclusão formam um registro de como o grupo chegou à sua decisão.

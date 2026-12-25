@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
-  results: dedcfb0984f2df8e
+  use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
+  results: f42cf4ba1a8fe022
 generated:
   introduction: 9c9f0746e90be4a7
   set-members-vote-weights: '0726764038fe5708'
-  use-weighted-voting-in-a-poll: 2e339b3ea5ad1e28
-  results: d66ccb601a43d1a3
+  use-weighted-voting-in-a-poll: d9eeac9c55012258
+  results: 1703fe99fb12e1f4
 title: Vot ponderat
 title_source: 0b971991dfcacbab
 title_generated: d4742e98ab7f8a0d
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-26'
 ---
 
 <!-- translation-section: introduction -->
@@ -56,9 +56,11 @@ Pots combinar el vot ponderat amb la [votació anònima](/en/user_manual/polls/a
 1. Al pas 1 (**Detalls**), activa **Els vots són anònims** i **Utilitza el vot ponderat**.
 2. Al pas 2 (**Votants**), tria qui votarà.
 3. Al pas 3 (**Obertura i tancament**), selecciona **Desa com a esborrany (obre més tard)** si necessites ajustar els pesos dels vots individuals més enllà dels valors per defecte del teu grup.
-4. Obre **Gestiona els votants** a l'esborrany de l'enquesta per ajustar els pesos individuals o eliminar votants i, tot seguit, selecciona **Obre la votació**.
+4. Obre **Gestiona els votants** a l'esborrany de l'enquesta per ajustar els pesos individuals, eliminar votants o exportar la llista de votants per revisar-la abans que comenci la votació i, tot seguit, selecciona **Obre la votació**.
 
 Un cop s'obre la votació, els pesos dels vots es bloquegen permanentment i cada vot se suma directament als totals ponderats en lloc d'emmagatzemar-se com una papereta individual. Els resultats només mostren els totals ponderats, sense el recompte de votants per opció.
+
+Encara pots afegir votants a **Gestiona els votants** mentre una enquesta anònima amb vot ponderat està oberta. Cada votant afegit després de l'obertura rep el seu pes del vot actual al grup (o `1` si no és membre del grup), i aquest pes no es pot canviar a l'enquesta més endavant. Si algú s'uneix al grup després que s'obri la votació i necessita un pes personalitzat, estableix el seu pes a la pàgina **Membres** del grup abans d'afegir-lo a l'enquesta, i deixa desmarcada l'opció **Assigna vots també a qui s'uneixi a aquest grup més endavant** perquè no s'afegeixi automàticament amb un pes de `1`.
 
 Selecciona **Gestiona els votants** i després selecciona el pes al costat del nom d'algú per canviar el pes d'un votant, o selecciona **Estableix tots els pesos dels vots** per canviar el de tothom. Pots copiar el pes de cada membre del grup o donar el mateix valor a tothom. Els votants que no són membres del grup reben un pes de `1`. En les enquestes anònimes amb vot ponderat, els pesos dels vots només es poden canviar abans que s'obri la votació.
 
@@ -75,7 +77,7 @@ En les enquestes nominals, els resultats mostren els totals sense ponderar i els
 
 En les enquestes anònimes amb vot ponderat, els resultats només mostren els totals ponderats i els percentatges, de manera que el recompte de votants per opció no es pot combinar amb els totals ponderats per identificar votants individuals. Les enquestes de Vot per punts i Vot preferencial també ometen les mitjanes per opció; les enquestes de valoració mantenen les mitjanes ponderades.
 
-El gràfic mostra el resultat ponderat. Selecciona la capçalera d'una columna per representar aquella columna al gràfic. En les enquestes nominals, qualsevol persona que pugui veure els vots pot veure el pes de cada votant. En les enquestes anònimes, els admins poden veure el pes de cada votant i cada votant pot veure el seu propi pes.
+El gràfic mostra el resultat ponderat. Selecciona la capçalera d'una columna per representar aquella columna al gràfic. En les enquestes nominals, qualsevol persona que pugui veure els vots pot veure el pes de cada votant. En les enquestes anònimes amb vot ponderat tancades, un cop hi han participat prou votants diferents, cada membre del grup, votant de l'enquesta i admin de l'enquesta veu el pes bloquejat de cada votant perquè qualsevol pugui auditar els totals; per sota d'aquest llindar, cada votant només veu el seu propi pes. Consulta [Auditar els resultats de les enquestes](/en/user_manual/polls/auditing_results) per saber com verificar els pesos dels vots assignats, emesos i no emesos.
 
 A les enquestes de Proposta i Opció múltiple, **No votat** mostra el nombre de votants que queden sense votar a **Vots** i el pes que queda sense votar a **Vots ponderats**. Aquestes columnes i **% del pes del vot amb dret a vot** inclouen al gràfic les persones que encara no han votat. **% del pes del vot emès** deixa **No votat** en blanc i l'exclou del gràfic.
 

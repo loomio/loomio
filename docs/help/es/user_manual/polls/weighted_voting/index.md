@@ -2,21 +2,21 @@
 sections:
   introduction: 566ce8dda668a638
   set-members-vote-weights: 2a3d29ebb9840017
-  use-weighted-voting-in-a-poll: d5af99bbc032eedc
-  results: dedcfb0984f2df8e
+  use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
+  results: f42cf4ba1a8fe022
 generated:
   introduction: 690e7cad0a0a7613
   set-members-vote-weights: 9d1a5999e6499888
-  use-weighted-voting-in-a-poll: ce6dc7b99965d7f4
-  results: 1da331961290d11c
+  use-weighted-voting-in-a-poll: 06c7ce9e921cec39
+  results: 943c010cba409bdc
 title: Votación ponderada
 title_source: 0b971991dfcacbab
 title_generated: 9c00eabb8b2b3ef6
-source_revision: dbb3f4168778610efb3452d3a1bfa4e2796ca9de
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-22'
+  'on': '2026-12-26'
 ---
 
 <!-- translation-section: introduction -->
@@ -56,9 +56,11 @@ Puedes combinar la votación ponderada con la [votación anónima](/en/user_manu
 1. En el paso 1 (**Detalles**), activa tanto **Los votos son anónimos** como **Usar votación ponderada**.
 2. En el paso 2 (**Votantes**), elige quién votará.
 3. En el paso 3 (**Apertura y cierre**), selecciona **Guardar como borrador (abrir después)** si necesitas ajustar pesos del voto individuales más allá de los valores predeterminados de tu grupo.
-4. Abre **Gestionar a los votantes** en el borrador de la encuesta para ajustar pesos individuales o eliminar votantes y luego selecciona **Abrir votación**.
+4. Abre **Gestionar a los votantes** en el borrador de la encuesta para ajustar pesos individuales, eliminar votantes o exportar la lista de votantes para revisarla antes de que comience la votación, y luego selecciona **Abrir votación**.
 
 Una vez que se abre la votación, los pesos del voto se bloquean de forma permanente y cada voto se suma directamente a los totales ponderados en lugar de guardarse como un voto individual. Los resultados muestran solo los totales ponderados, sin el número de votantes por opción.
+
+Puedes seguir añadiendo votantes en **Gestionar a los votantes** mientras una encuesta anónima ponderada está abierta. Cada votante añadido después de abrirla recibe su peso del voto actual en el grupo (o `1` si no es miembro del grupo), y ese peso no se puede cambiar en la encuesta después. Si alguien se une al grupo después de que se abra la votación y necesita un peso personalizado, establece su peso en la página **Integrantes** del grupo antes de añadirlo a la encuesta y deja sin marcar **Dar votos también a quienes se unan a este grupo después** para que no se le añada automáticamente con un peso de `1`.
 
 Selecciona **Gestionar a los votantes** y luego selecciona el peso del voto junto al nombre de alguien para cambiar el peso de un votante, o selecciona **Establecer todos los pesos de voto** para cambiar el de todos. Puedes copiar del grupo el peso del voto de cada miembro o dar a todos el mismo valor. Los votantes que no son miembros del grupo reciben un peso del voto de `1`. En las encuestas anónimas ponderadas, los pesos del voto solo se pueden cambiar antes de que se abra la votación.
 
@@ -75,7 +77,7 @@ En las encuestas no anónimas, los resultados muestran los totales sin ponderar 
 
 En las encuestas ponderadas anónimas, los resultados muestran solo los totales ponderados y los porcentajes, de modo que el número de votantes por opción no pueda combinarse con los totales ponderados para identificar a votantes individuales. Las encuestas de tipo Votación por puntos y Votación preferencial también omiten los promedios por opción; las encuestas de valoración conservan los promedios ponderados.
 
-El gráfico muestra el resultado ponderado. Selecciona el encabezado de una columna para mostrar esa columna en el gráfico. En las encuestas no anónimas, cualquier persona que pueda ver los votos puede ver el peso del voto de cada votante. En las encuestas anónimas, los admins pueden ver el peso del voto de cada votante y cada votante puede ver su propio peso.
+El gráfico muestra el resultado ponderado. Selecciona el encabezado de una columna para mostrar esa columna en el gráfico. En las encuestas no anónimas, cualquier persona que pueda ver los votos puede ver el peso del voto de cada votante. En las encuestas ponderadas anónimas cerradas, una vez que hayan participado suficientes votantes distintos, cada miembro del grupo, votante de la encuesta y admin de la encuesta puede ver el peso del voto bloqueado de cada votante para que cualquiera pueda auditar los totales; por debajo de ese umbral, cada votante solo ve su propio peso. Consulta [Auditar los resultados de una encuesta](/en/user_manual/polls/auditing_results) para ver cómo verificar los pesos del voto asignados, emitidos y no emitidos.
 
 En las encuestas de tipo Propuesta y Opción múltiple, **No votó** muestra el número de votantes que aún no han votado en **Votos** y el peso del voto restante en **Votos ponderados**. Estas columnas y **% del peso del voto elegible** incluyen en el gráfico a quienes no han votado. **% del peso del voto emitido** deja **No votó** en blanco y lo excluye del gráfico.
 

@@ -2,7 +2,7 @@
 import { computed, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { addDays, addHours, format, parseISO, startOfHour } from 'date-fns';
-import { utcToZonedTime, zonedTimeToUtc } from 'date-fns-tz';
+import { toZonedTime, fromZonedTime } from 'date-fns-tz';
 import Session from '@/shared/services/session';
 import Records from '@/shared/services/records';
 
@@ -12,12 +12,12 @@ const zones = ref([]);
 poll.timeZone ||= Session.user().timeZone;
 if (!poll.eventStartsAt) {
   poll.eventStartsAt = poll.eventAllDay
-    ? zonedTimeToUtc(format(addDays(utcToZonedTime(new Date(), poll.timeZone), 1), 'yyyy-MM-dd'), poll.timeZone)
+    ? fromZonedTime(format(addDays(toZonedTime(new Date(), poll.timeZone), 1), 'yyyy-MM-dd'), poll.timeZone)
     : startOfHour(addDays(new Date(), 1));
 }
 if (!poll.eventEndsAt) {
   poll.eventEndsAt = poll.eventAllDay
-    ? zonedTimeToUtc(format(addDays(utcToZonedTime(poll.eventStartsAt, poll.timeZone), 1), 'yyyy-MM-dd'), poll.timeZone)
+    ? fromZonedTime(format(addDays(toZonedTime(poll.eventStartsAt, poll.timeZone), 1), 'yyyy-MM-dd'), poll.timeZone)
     : addHours(poll.eventStartsAt, 1);
 }
 if (poll.isNew()) poll.closingAt = poll.eventStartsAt;
@@ -25,41 +25,41 @@ if (poll.isNew()) poll.closingAt = poll.eventStartsAt;
 Records.fetch({ path: 'profile/all_time_zones', params: { selected_locale: locale.value } })
   .then(items => { zones.value = items; });
 
-const local = date => format(utcToZonedTime(date, poll.timeZone), poll.eventAllDay ? 'yyyy-MM-dd' : "yyyy-MM-dd'T'HH:mm");
+const local = date => format(toZonedTime(date, poll.timeZone), poll.eventAllDay ? 'yyyy-MM-dd' : "yyyy-MM-dd'T'HH:mm");
 const start = computed({
   get: () => local(poll.eventStartsAt),
   set: value => {
     if (!value) return;
     const oldStart = poll.eventStartsAt;
     const duration = poll.eventEndsAt - oldStart;
-    poll.eventStartsAt = zonedTimeToUtc(value, poll.timeZone);
+    poll.eventStartsAt = fromZonedTime(value, poll.timeZone);
     if (poll.closingAt?.getTime() === oldStart.getTime()) poll.closingAt = poll.eventStartsAt;
     if (poll.eventEndsAt <= poll.eventStartsAt) poll.eventEndsAt = new Date(poll.eventStartsAt.getTime() + duration);
   }
 });
 const end = computed({
-  get: () => poll.eventAllDay ? format(addDays(utcToZonedTime(poll.eventEndsAt, poll.timeZone), -1), 'yyyy-MM-dd') : local(poll.eventEndsAt),
+  get: () => poll.eventAllDay ? format(addDays(toZonedTime(poll.eventEndsAt, poll.timeZone), -1), 'yyyy-MM-dd') : local(poll.eventEndsAt),
   set: value => {
     if (!value) return;
     const date = poll.eventAllDay ? format(addDays(parseISO(value), 1), 'yyyy-MM-dd') : value;
-    poll.eventEndsAt = zonedTimeToUtc(date, poll.timeZone);
+    poll.eventEndsAt = fromZonedTime(date, poll.timeZone);
   }
 });
 
 watch(() => poll.eventAllDay, allDay => {
   if (!allDay) return;
-  const date = format(utcToZonedTime(poll.eventStartsAt, poll.timeZone), 'yyyy-MM-dd');
+  const date = format(toZonedTime(poll.eventStartsAt, poll.timeZone), 'yyyy-MM-dd');
   const wasDeadline = poll.closingAt?.getTime() === poll.eventStartsAt.getTime();
-  poll.eventStartsAt = zonedTimeToUtc(date, poll.timeZone);
-  poll.eventEndsAt = zonedTimeToUtc(format(addDays(parseISO(date), 1), 'yyyy-MM-dd'), poll.timeZone);
+  poll.eventStartsAt = fromZonedTime(date, poll.timeZone);
+  poll.eventEndsAt = fromZonedTime(format(addDays(parseISO(date), 1), 'yyyy-MM-dd'), poll.timeZone);
   if (wasDeadline) poll.closingAt = poll.eventStartsAt;
 });
 watch(() => poll.timeZone, (zone, previous) => {
   if (!poll.eventAllDay) return;
   const wasDeadline = poll.closingAt?.getTime() === poll.eventStartsAt.getTime();
-  const dates = [poll.eventStartsAt, poll.eventEndsAt].map(date => format(utcToZonedTime(date, previous), 'yyyy-MM-dd'));
-  poll.eventStartsAt = zonedTimeToUtc(dates[0], zone);
-  poll.eventEndsAt = zonedTimeToUtc(dates[1], zone);
+  const dates = [poll.eventStartsAt, poll.eventEndsAt].map(date => format(toZonedTime(date, previous), 'yyyy-MM-dd'));
+  poll.eventStartsAt = fromZonedTime(dates[0], zone);
+  poll.eventEndsAt = fromZonedTime(dates[1], zone);
   if (wasDeadline) poll.closingAt = poll.eventStartsAt;
 });
 </script>

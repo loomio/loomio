@@ -21,7 +21,7 @@ class PollsController < ApplicationController
 
   def export
     @poll = load_and_authorize(:poll, :export)
-    @exporter = PollExporter.new(@poll)
+    @exporter = PollExporter.new(@poll, actor: current_user)
     @recipient = current_user
     @action_name = :export
 
@@ -34,6 +34,16 @@ class PollsController < ApplicationController
       format.csv { send_data @exporter.to_csv, filename: @exporter.file_name }
       format.xlsx { send_data @exporter.to_xlsx, filename: @exporter.xlsx_file_name, type: XlsxExport::MIME_TYPE }
       format.blt { send_data @exporter.to_blt, filename: @exporter.blt_file_name }
+    end
+  end
+
+  def export_voters
+    @poll = load_and_authorize(:poll, :export_voters)
+    @exporter = PollExporter.new(@poll, actor: current_user)
+
+    respond_to do |format|
+      format.csv { send_data @exporter.to_voters_csv, filename: @exporter.voters_file_name }
+      format.xlsx { send_data @exporter.to_voters_xlsx, filename: @exporter.voters_xlsx_file_name, type: XlsxExport::MIME_TYPE }
     end
   end
 

@@ -2282,6 +2282,18 @@ hr:
     reuse_voting_options_and_settings: Predlošci svima u vašoj grupi omogućuju ponovnu upotrebu opcija za glasanje, objašnjenja i postavki. Pregledajte ogledni sadržaj prije spremanja, a zatim odaberite predložak pri pokretanju nove ankete
     export_xlsx: Izvezite rezultate (XLSX)
     export_csv: Izvezite rezultate (CSV)
+    poll_template_gallery: Galerija predložaka anketa
+    custom_templates: Prilagođeni predlošci
+    custom_templates_hint: Predlošci koje je izradila vaša grupa. Uklonjeni predlošci ostaju ovdje kako biste ih mogli ponovno dodati ili izbrisati.
+    custom_templates_use_hint: Predlošci koje je izradila vaša grupa
+    browse_more_templates: Pregledajte više predložaka
+    add_to_group: Dodajte u grupu
+    in_your_group: U vašoj grupi
+    default_templates_info: Ovo su predlošci anketa vaše grupe. Kliknite jedan za pokretanje glasanja ili uredite predložak prema procesu vaše grupe.
+    default_templates_gallery_info: Na Loomiju postoji više načina glasanja — pregledajte Galeriju predložaka anketa kako biste ih isprobali ili dodali.
+    poll_template_gallery_hint: Izaberite predložak za pokretanje ankete ili dodajte kopiju u svoju grupu da biste ga prilagodili
+    poll_template_gallery_use_hint: Izaberite predložak za pokretanje ankete
+    save_poll_as_template_hint: Postavke i opcije kopirane su iz vaše ankete. Dajte predlošku naziv za ponovnu upotrebu i zamijenite detalje specifične za tu odluku.
   poll_common_attachment_form:
     label: Prilozi
   poll_common_add_option:
@@ -2475,6 +2487,13 @@ hr:
     stance: Glasanje
     participation_records_restricted: Nakon završetka glasanja možete vidjeti tko je sudjelovao
     vote_weight: Težina glasova %{weight}
+    voters_summary_label: Birači
+    vote_weight_summary_label: Težina glasa
+    issued_cast_uncast: "%{issued} izdano · %{cast} predano · %{uncast} još nisu glasali"
+    none_of_the_above_weight: "(%{weight} ništa od navedenog)"
+    added_after_open_count: "%{count} dodano nakon početka glasanja"
+    added_after_open: Dodano nakon otvaranja
+    how_to_audit_results: Provjera rezultata
   poll_common_set_outcome_panel:
     enter_outcome: Unesite ishod
     poll_type: Ovaj %{poll_type} je zatvoren. Odvojite vrijeme za razmatranje rezultata, a zatim podijelite ishod kako bi ljudi znali što će se sljedeće dogoditi.
@@ -2613,6 +2632,7 @@ hr:
     pct_of_assigned_vote_weight_must_participate: Mora sudjelovati %{pct}% ukupne dodijeljene težine glasova
     more_than_pct_of_eligible_vote_weight_must_participate: Mora sudjelovati više od %{pct}% težine glasova birača s pravom glasa
     more_than_pct_of_eligible_voters_must_participate: Više od %{pct}% birača s pravom glasa mora sudjelovati
+    pct_vote_weight_participation_totals: "%{num} od %{total} predanih glasova · %{weight_cast} od %{weight_eligible} težine glasa (%{pct}%)"
   poll_meeting_chart_panel:
     total: Ukupno
   poll_remove_vote:
@@ -3185,6 +3205,9 @@ hr:
     add_voters_before_opening: Dodajte barem jednog birača prije otvaranja glasanja
     voting_opened: Glasanje je otvoreno
     voting_scheduled: Glasanje je zakazano
+    total_issued_vote_weight: 'Ukupna težina glasa: %{weight}'
+    export_voters_xlsx: Izvezite popis birača (XLSX)
+    export_voters_csv: Izvezite popis birača (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Ovo pokazuje tko je imao pravo glasa. Je li svaka osoba glasala prikazuje se tek kada su glasale najmanje %{count} osobe.
     see_votes_if_quorum_reached: Ako je glasanje zatvoreno i postignut je kvorum, vidjet ćete tko je glasao.
@@ -3199,6 +3222,7 @@ hr:
     voted: Glasao/la
     not_voted: Nije glasao/la
     email_addresses_only_for_group_admins: E-mail adrese prikazuju se samo administratorima grupe
+    participation_status_and_weights_require_min_votes: Ovdje je prikazano tko je imao pravo glasa. Je li pojedina osoba glasala i pojedinačne težine glasova prikazuju se tek kada glasa najmanje %{count} osoba.
   comment_reply_form:
     aria_label: Dodaj odgovor
   discussion_template:

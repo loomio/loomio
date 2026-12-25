@@ -151,7 +151,7 @@ for (const [name, votes] of [['first-vote-breakdown', 2], ['final-vote-breakdown
 
 test('settings_proposal_new', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=new');
-  await page.locator('.decision-tools-card__template--consensus').click();
+  await page.locator('.decision-tools-card__template--proposal').click();
   await expect(page.locator('.poll-common-form__settings')).toBeVisible();
   const poll = content.base.polls.winter_safety_motion;
   await page.locator('.poll-common-form-fields__title input').fill(poll.title);
@@ -177,7 +177,7 @@ test('settings_edit_option', async ({ page, manual: screenshot }) => {
 test('settings_voters', async ({ page, manual: screenshot }) => {
   await page.setViewportSize({ width: 1100, height: 900 });
   await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=new');
-  await page.locator('.decision-tools-card__template--consensus').click();
+  await page.locator('.decision-tools-card__template--proposal').click();
   await expect(page.locator('.poll-common-form__settings')).toBeVisible();
   const poll = content.base.polls.winter_safety_motion;
   await page.locator('.poll-common-form-fields__title input').fill(poll.title);
@@ -195,7 +195,7 @@ test('settings_voters', async ({ page, manual: screenshot }) => {
 test('settings_open_and_close', async ({ page, manual: screenshot }) => {
   await page.setViewportSize({ width: 1100, height: 1000 });
   await page.goto('/dev/setup_manual_all_hands_poll?poll=winter_safety_motion&view=new');
-  await page.locator('.decision-tools-card__template--consensus').click();
+  await page.locator('.decision-tools-card__template--proposal').click();
   await expect(page.locator('.poll-common-form__settings')).toBeVisible();
   const poll = content.base.polls.winter_safety_motion;
   await page.locator('.poll-common-form-fields__title input').fill(poll.title);

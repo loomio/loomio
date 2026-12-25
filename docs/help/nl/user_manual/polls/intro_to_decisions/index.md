@@ -1,40 +1,40 @@
 ---
 title: Voorstellen en peilingen
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 66d0fd071da243388e671c6777bb401671b24e38
 source_file: docs/help/en/user_manual/polls/intro_to_decisions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-24'
 sections:
-  introduction: 640ab07f1e7726c6
-  find-the-right-help: bd9296ff081edb45
-  proposals: c1bb3deef645e2ba
-  polls: 915aa88e895d0ead
-  start-a-proposal-or-poll: 5890626db6dcbb68
+  introduction: 164db121636f8db1
+  find-the-right-help: 17f35d4c70d59bbd
+  proposals: f09914c54888eb34
+  polls: b3b8ea3247a88d2d
+  start-a-proposal-or-poll: 3538d7a13b3ee6eb
   choose-whether-to-use-a-discussion: 1b4ae37402c8ae34
   in-a-discussion: 2514958695a2dbb7
   without-a-discussion: ba698b963236a4ab
-  what-happens-next: 7fe113c92c0a58bd
+  what-happens-next: 7fa075e931949bfc
   1-create-it: 19db3c1d68033d95
-  2-voting-opens: 31e946df9b500622
+  2-voting-opens: 7cc75c609d3e5dfb
   3-people-vote: '069db19b5ab54df8'
   4-it-closes: c25309b65cbd7a63
-  5-share-an-outcome: c4395042da03a5b8
+  5-share-an-outcome: 789d41ef214005da
 generated:
-  introduction: 9bb60268cce6ac50
-  find-the-right-help: 7a05568733abc13d
-  proposals: 2e0b0ea75772625a
-  polls: 19e4ab81e6693991
-  start-a-proposal-or-poll: f4f95d92b1d2fd2f
+  introduction: 290d9781ad8f715f
+  find-the-right-help: 0212456b9d214348
+  proposals: 513d5ae1302b57ad
+  polls: 9615108da1becfbf
+  start-a-proposal-or-poll: 6944c981a9747fc0
   choose-whether-to-use-a-discussion: 57d69d563484b146
   in-a-discussion: 220c7ec5c30719bf
   without-a-discussion: 4746e265d7a491e7
-  what-happens-next: 73b669d773048305
+  what-happens-next: b0e6e4807b2d74e8
   1-create-it: c2aa43ef86fb9e7a
-  2-voting-opens: 74d4b46d1cd2c6a0
+  2-voting-opens: 7fd7c88e3f0fdcaa
   3-people-vote: 55ebd2ff9843ddd2
   4-it-closes: cf8c0dc0465adf8c
-  5-share-an-outcome: '09dde4a261724d39'
+  5-share-an-outcome: f1e15a555943745a
 title_source: d45b4ba3cb7a27cb
 title_generated: 95457704989e4140
 ---
@@ -43,55 +43,61 @@ title_generated: 95457704989e4140
 
 # Voorstellen en peilingen
 
-Voorstellen en peilingen verzamelen gestructureerde antwoorden van een groep. Gebruik ze om een idee te toetsen, een besluit te nemen, prioriteiten te bepalen, een bijeenkomst te plannen of vertegenwoordigers te kiezen.
+Elk voorstel en elke peiling op Loomio volgt dezelfde basiswerkwijze: je stelt een vraag met een deadline, Loomio brengt kiezers op de hoogte en stuurt herinneringen voordat het stemmen sluit, mensen stemmen en lichten hun reden toe, en wanneer het stemmen sluit deel je een conclusie.
+
+Twee dingen veranderen van besluit tot besluit:
+
+- **Stemmethoden** bepalen hoe mensen reageren en hoe het resultaat wordt berekend—of ze nu steun voor een aanpak bevestigen, uit een lijst kiezen, een tijdstip voor een bijeenkomst vinden, beoordelen, rangschikken, punten verdelen of een verkiezing houden.
+- **Peilingsjablonen** combineren een stemmethode met herbruikbare instellingen—zoals de tijdelijke aanduiding voor de titel, de toelichting, antwoordopties, duur, herinneringen en het quorum—zodat je groep haar eigen besluitvormingsprocessen kan opslaan en consequent kan hergebruiken.
 
 <!-- translation-section: find-the-right-help -->
 
 ## Vind de juiste hulp
 
-Deze onderdelen van de handleiding beantwoorden verschillende vragen:
-
 | Als je wilt… | Lees… |
 |---|---|
-| Kiezen wat deelnemers moeten aangeven | [Voorstellen](../proposals/) of [Peilingen](../proposal_types/) |
-| Een specifiek voorstelsjabloon gebruiken | [Gevoelscheck](../proposals/sense_check/), [Advies](../proposals/advice/), [Consent](../proposals/consent/) of [Consensus](../proposals/consensus/) |
-| Instellen welke sjablonen beschikbaar zijn voor een groep | [Peilingssjablonen](../poll_templates/) |
-| Een besluit begeleiden van discussie tot conclusie | [Besluiten nemen](/guides/making-decisions/) |
-
-Een **stemmethode** bepaalt hoe mensen reageren en hoe het resultaat wordt berekend. Een **peilingssjabloon** is een herbruikbare configuratie op basis van een stemmethode, met vooraf ingestelde instructies, opties en instellingen. Een **besluitvormingsproces** kan een discussie en meerdere sjablonen gebruiken voordat de groep tot een conclusie komt.
+| Steun voor een aanpak bevestigen | [Voorstellen](/en/user_manual/polls/proposals) |
+| Een andere stemmethode kiezen | [Peilingen](/en/user_manual/polls/proposal_types) |
+| Een specifiek bestuurssjabloon gebruiken | [Gevoelscheck](/en/user_manual/polls/proposals/sense_check), [Advies](/en/user_manual/polls/proposals/advice), [Consent](/en/user_manual/polls/proposals/consent) of [Consensus](/en/user_manual/polls/proposals/consensus) |
+| Sjablonen voor je groep opslaan, bewerken of ordenen | [Peilingsjablonen](/en/user_manual/polls/poll_templates) |
+| Een besluit begeleiden van discussie tot conclusie | [Besluiten nemen](/en/guides/making_decisions) |
 
 <!-- translation-section: proposals -->
 
 ## Voorstellen
 
-Een voorstel vraagt mensen te reageren op een stelling of een voorgestelde aanpak. Loomio bevat sjablonen voor veelvoorkomende doelen:
+Een [Voorstel](/en/user_manual/polls/proposals) vraagt mensen om met vaste standpunten en een optionele reden te reageren op een voorgestelde aanpak. Omdat mensen zorgen kunnen uiten en hun stem kunnen aanpassen zolang het stemmen open is, kun je een voorstel tussentijds aanscherpen in plaats van alleen aan het einde stemmen te tellen.
 
-- [Gevoelscheck](../proposals/sense_check/) verzamelt eerste reacties;
-- [Advies](../proposals/advice/) verzamelt inbreng voor iemand die een besluit neemt;
-- [Consent](../proposals/consent/) toetst of er inhoudelijke bezwaren zijn; en
-- [Consensus](../proposals/consensus/) zoekt overeenstemming binnen de groep.
+Nieuwe groepen starten met **Voorstel** (Eens, Onthouding, Oneens). De **Galerij met peilingsjablonen** bevat ook kant-en-klare voorstelsjablonen voor veelgebruikte bestuursmethoden:
 
-Bekijk [Voorstellen](../proposals/) om ze te vergelijken.
+- [Gevoelscheck](/en/user_manual/polls/proposals/sense_check) verzamelt vroege feedback voordat je je vastlegt op een besluit;
+- [Consent](/en/user_manual/polls/proposals/consent) toetst of een voorstel veilig genoeg is om te proberen zonder inhoudelijke bezwaren;
+- [Consensus](/en/user_manual/polls/proposals/consensus) zoekt gezamenlijke instemming binnen de groep; en
+- **Meerderheid** gebruikt Ja, Onthouding en Nee met een ingebouwd quorum van 50% en een meerderheidsdrempel.
+
+Bekijk [Voorstellen](/en/user_manual/polls/proposals) om ze te vergelijken.
 
 <!-- translation-section: polls -->
 
 ## Peilingen
 
-Gebruik een peiling wanneer deelnemers opties moeten kiezen, hun beschikbaarheid moeten aangeven, zich moeten aanmelden voor een evenement, punten moeten verdelen, opties moeten beoordelen, voorkeuren moeten rangschikken of een stem moeten uitbrengen bij een verkiezing:
+Naast voorstellen biedt Loomio stemmethoden voor het kiezen van opties, plannen, prioriteren en verkiezingen. Elke stemmethode wordt op een eigen pagina toegelicht:
 
-- [Meerkeuze](../choose/) vindt populaire opties;
-- [Tijdpeiling](../meeting_polls/) vindt wanneer mensen beschikbaar zijn;
-- [Evenement-RSVP](../events/) plant een evenement in en bevestigt wie er komt;
-- [Puntenverdeling](../allocate/) verdeelt een beperkt aantal punten;
-- [Beoordelingspeiling](../score/) beoordeelt elke optie op een schaal;
-- [Ranking](../rank/) bepaalt een algemene voorkeursvolgorde; en
-- [Verkiezing](../stv/) kiest een of meer winnaars met behulp van Single Transferable Vote (STV).
+- [Meerkeuze](/en/user_manual/polls/choose) laat mensen een of meer opties uit een lijst kiezen;
+- [Tijdpeiling](/en/user_manual/polls/meeting_polls) vindt wanneer mensen beschikbaar zijn in verschillende tijdzones;
+- [Ranking](/en/user_manual/polls/rank) rangschikt opties op basis van de voorkeur van de groep;
+- [Beoordelingspeiling](/en/user_manual/polls/score) beoordeelt elke optie op een numerieke schaal;
+- [Puntenverdeling](/en/user_manual/polls/allocate) verdeelt een beperkt aantal punten om prioriteiten zichtbaar te maken;
+- [Verkiezing](/en/user_manual/polls/stv) kiest een of meer winnaars met behulp van Single Transferable Vote (STV); en
+- [Evenement-RSVP](/en/user_manual/polls/events) plant een evenement in en bevestigt wie er komt.
 
-Bekijk [Peilingen](../proposal_types/) om ze te vergelijken.
+Bekijk [Peilingen](/en/user_manual/polls/proposal_types) om ze te vergelijken.
 
 <!-- translation-section: start-a-proposal-or-poll -->
 
 ## Start een voorstel of peiling
+
+Nieuwe groepen starten met drie standaardsjablonen—**Voorstel**, **Meerkeuze** en **Tijdpeiling**. Selecteer **Meer sjablonen bekijken** om de **Galerij met peilingsjablonen** te openen en andere stemmethoden en bestuurssjablonen uit te proberen of toe te voegen.
 
 <!-- translation-section: choose-whether-to-use-a-discussion -->
 
@@ -123,7 +129,7 @@ Als je tegelijk een discussie en een peiling aanmaakt alleen om mensen te laten 
 
 ## Van start tot conclusie
 
-Een voorstel of peiling doorloopt deze stappen.
+Elk voorstel en elke peiling doorloopt dezelfde vijf fasen.
 
 <!-- translation-section: 1-create-it -->
 
@@ -141,7 +147,7 @@ Er wordt niets opgeslagen of verzonden totdat je stap 3 afrondt.
 
 ### 2. Voordat het stemmen opent (concept of ingepland)
 
-Als je een peiling als concept opslaat of voor later inplant, kunnen mensen die de thread kunnen lezen de peiling zien, maar nog niet stemmen. Voordat het stemmen opent, kun je samenwerken aan de details, instellingen zoals anoniem stemmen wijzigen en kiezers toevoegen of verwijderen of stemgewichten aanpassen in [Kiezers beheren](../manage_voters/). Selecteer **Stemmen openen** of **Openen & sluiten** wanneer je klaar bent om te beginnen.
+Als je een peiling als concept opslaat of voor later inplant, kunnen mensen die de thread kunnen lezen de peiling zien, maar nog niet stemmen. Voordat het stemmen opent, kun je samenwerken aan de details, instellingen zoals anoniem stemmen wijzigen en kiezers toevoegen of verwijderen of stemgewichten aanpassen in [Kiezers beheren](/en/user_manual/polls/manage_voters). Selecteer **Stemmen openen** of **Openen & sluiten** wanneer je klaar bent om te beginnen.
 
 <!-- translation-section: 3-people-vote -->
 
@@ -162,5 +168,7 @@ De peiling sluit automatisch op het sluitingstijdstip, of een thread admin kan *
 Wanneer de peiling sluit, vraagt Loomio de thread admins om een conclusie te delen. De conclusie beschrijft welk besluit is genomen en wat er daarna gebeurt. Ze verschijnt boven het resultaat, zodat mensen haar als eerste lezen. Wanneer je de conclusie publiceert, kun je mensen op de hoogte stellen. Ze ontvangen een e-mail met het resultaat en de conclusie.
 
 Je kunt ook een **Beoordelingsdatum** instellen. Op die datum herinnert Loomio je eraan om het besluit te beoordelen.
+
+Als de opzet en instellingen van de peiling goed werkten voor je groep, selecteer dan **Bewaren als sjabloon** om die opzet te hergebruiken bij toekomstige besluiten. Bekijk [Peilingsjablonen](/en/user_manual/polls/poll_templates).
 
 ![Een gepubliceerde conclusie voor het Winter Safety and Racing Protocol met een beoordelingsdatum](outcome_published.png)

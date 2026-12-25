@@ -17,20 +17,20 @@ jobs:
     env:
       LOOMIO_DOCKER_USERNAME: ${{ secrets.DOCKER_USERNAME }}
     steps:
-      - uses: actions/checkout@v5
-      - uses: docker/setup-qemu-action@v3
-      - uses: docker/setup-buildx-action@v3
+      - uses: actions/checkout@v7
+      - uses: docker/setup-qemu-action@v4
+      - uses: docker/setup-buildx-action@v4
       - name: Check patched server version
         run: |
           docker build --pull -t loomio-nginx-check deploy/nginx-proxy
           docker run --rm --network none --entrypoint nginx loomio-nginx-check -v 2>&1 | grep -Fx 'nginx version: nginx/1.31.9'
           docker run --rm --network none --entrypoint nginx loomio-nginx-check -t
-      - uses: docker/login-action@v3
+      - uses: docker/login-action@v4
         if: github.event_name != 'pull_request' && env.LOOMIO_DOCKER_USERNAME != ''
         with:
           username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_PASSWORD }}
-      - uses: docker/build-push-action@v6
+      - uses: docker/build-push-action@v7
         with:
           context: deploy/nginx-proxy
           platforms: linux/amd64,linux/arm64

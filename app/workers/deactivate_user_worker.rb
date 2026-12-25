@@ -1,5 +1,5 @@
 class DeactivateUserWorker < ApplicationJob
-  def perform(user_id, actor_id)
+  def perform(user_id, actor_id = nil)
     user = User.find(user_id)
     deactivated_at = DateTime.now
     group_ids = Membership.active.where(user_id: user_id).pluck(:group_id)

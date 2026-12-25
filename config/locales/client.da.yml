@@ -2290,6 +2290,18 @@ da:
     reuse_voting_options_and_settings: Med skabeloner kan alle i din gruppe genbruge stemmemuligheder, forklaringer og indstillinger. Gennemgå eksempelindholdet, før du gemmer, og vælg så skabelonen, når du starter en ny afstemning
     export_xlsx: Eksporter resultater (XLSX)
     export_csv: Eksporter resultater (CSV)
+    poll_template_gallery: Galleri med afstemningsskabeloner
+    poll_template_gallery_hint: Vælg en skabelon for at starte en afstemning, eller tilføj en kopi til din gruppe for at tilpasse den
+    poll_template_gallery_use_hint: Vælg en skabelon for at starte en afstemning
+    custom_templates: Tilpassede skabeloner
+    custom_templates_hint: Skabeloner oprettet af din gruppe. Fjernede skabeloner bliver her, så du kan tilføje dem igen eller slette dem.
+    custom_templates_use_hint: Skabeloner oprettet af din gruppe
+    browse_more_templates: Se flere skabeloner
+    add_to_group: Tilføj til gruppe
+    in_your_group: I din gruppe
+    default_templates_info: Dette er din gruppes afstemningsskabeloner. Klik på en for at starte en afstemning, eller rediger en skabelon, så den passer til din gruppes proces.
+    default_templates_gallery_info: Der er flere måder at stemme på i Loomio — se galleriet med afstemningsskabeloner for at prøve eller tilføje dem.
+    save_poll_as_template_hint: Indstillinger og muligheder er kopieret fra din afstemning. Giv skabelonen et genanvendeligt navn, og udskift detaljer, der kun gælder den beslutning.
   poll_common_attachment_form:
     label: Vedhæftede filer
   poll_common_add_option:
@@ -2483,6 +2495,13 @@ da:
     stance: Stemme
     participation_records_restricted: Du kan se, hvem der deltog, efter afstemningen er afsluttet
     vote_weight: Stemmevægt %{weight}
+    voters_summary_label: Vælgere
+    vote_weight_summary_label: Stemmevægt
+    issued_cast_uncast: "%{issued} udstedt · %{cast} afgivet · %{uncast} ikke stemt"
+    none_of_the_above_weight: "(%{weight} ingen af de tidligere)"
+    added_after_open_count: "%{count} tilføjet efter afstemningen åbnede"
+    added_after_open: Tilføjet efter åbning
+    how_to_audit_results: Kontrol af resultat
   poll_common_set_outcome_panel:
     enter_outcome: Indtast konklusion
     poll_type: Denne %{poll_type} er lukket. Tag dig tid til at overveje resultaterne, og del derefter en konklusion, så folk ved, hvad der vil ske næste gang.
@@ -2621,6 +2640,7 @@ da:
     pct_of_assigned_vote_weight_must_participate: "%{pct}% af den samlede tildelte stemmevægt skal deltage"
     more_than_pct_of_eligible_vote_weight_must_participate: Mere end %{pct}% af den stemmeberettigede stemmevægt skal deltage
     more_than_pct_of_eligible_voters_must_participate: Mere end %{pct}% af de stemmeberettigede skal deltage
+    pct_vote_weight_participation_totals: "%{num} af %{total} stemmer afgivet · %{weight_cast} af %{weight_eligible} stemmevægt (%{pct}%)"
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3196,6 +3216,9 @@ da:
     add_voters_before_opening: Tilføj mindst én vælger, før du åbner afstemningen
     voting_opened: Afstemning åbnet
     voting_scheduled: Afstemning planlagt
+    total_issued_vote_weight: 'Samlet stemmevægt: %{weight}'
+    export_voters_xlsx: Eksportér vælgerliste (XLSX)
+    export_voters_csv: Eksportér vælgerliste (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Dette viser, hvem der var stemmeberettigede. Om hver person stemte, vises kun, når mindst %{count} personer har stemt.
     see_votes_if_quorum_reached: Hvis afstemningen er afsluttet, og kvorum er nået, kan du se, hvem der stemte
@@ -3210,6 +3233,7 @@ da:
     voted: Stemte
     not_voted: Ikke stemt
     email_addresses_only_for_group_admins: E-mailadresser vises kun til gruppeadministratorer
+    participation_status_and_weights_require_min_votes: Dette viser, hvem der var stemmeberettiget. Om den enkelte har stemt samt individuelle stemmevægte vises først, når mindst %{count} personer har stemt.
   comment_reply_form:
     aria_label: Tilføj et svar
   discussion_template:

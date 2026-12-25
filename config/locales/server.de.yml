@@ -539,6 +539,9 @@ de:
       disagree_prompt: Wie könnte dieser Vorschlag verbessert werden, damit du ihn unterstützen kannst?
       abstain_meaning: Du möchtest oder kannst zu dieser Entscheidung keine Stimme abgeben.
       abstain_prompt: Warum enthältst du dich der Stimme oder warum fühlst du dich nicht in der Lage, über diese Entscheidung abzustimmen?
+      process_subtitle_v2: Mit Zustimmung, Enthaltung oder Widerspruch über eine Maßnahme abstimmen
+      process_introduction_v2: <p><strong>Vorschlag</strong> dient dazu, Unterstützung für ein Vorgehen zu bestätigen oder herauszufinden, was verbessert werden muss, bevor die Gruppe es mittragen kann. Teilnehmende stimmen mit Zustimmung, Enthaltung oder Widerspruch ab und können ihre Position begründen.</p><p>Statt am Ende nur Stimmen zu zählen, helfen geäußerte Bedenken während der Abstimmung dabei, den Vorschlag laufend zu verbessern und eine bessere Entscheidung zu treffen. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Mehr über Vorschläge erfahren</a>.</p>
+      details_v2: "<h3><strong>Welche Entscheidung musst du treffen?</strong></h3><p></p><h3><strong>Warum ist das wichtig?</strong></h3><p></p><h3><strong>Worum bittest du die Teilnehmenden?</strong></h3><p></p><p>Teile mit, wie du dazu stehst und warum. Wenn du widersprichst, erkläre, was sich ändern müsste, damit du den Vorschlag unterstützen kannst.</p>"
     advice:
       process_subtitle: Lass dich bei einer Entscheidung beraten, die du treffen musst
       process_introduction: <p>Hol dir bei einer Entscheidung, die du treffen musst, Rat von Betroffenen oder Fachleuten ein, damit du eine bessere Entscheidung für dein Unternehmen treffen kannst.</p><ul><li><p> Beratung hilft dir, eine bessere Entscheidung für deine Organisation zu treffen.</p></li><li><p> Fördere Beziehungen, Lernmöglichkeiten und vielfältige Anregungen.</p></li><li><p> Fördere Eigeninitiative und Kreativität und sorge für mehr Freude an der Arbeit.</p></li></ul><p> <a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Lies mehr über den Beratungsprozess</u></a> .</p>
@@ -657,6 +660,8 @@ de:
       details: <h3 id="what-is-this-poll-about"><strong>Worum geht es in dieser Abstimmung?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Warum ist das wichtig?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Was verlangst du von den Leuten?</strong></h3><p></p><p>Wähle die Option(en), die du bevorzugst.</p>
       process_subtitle_v2: Miss die Beliebtheit mit einer Abstimmung mit Einzel- oder Mehrfachauswahl
       process_introduction_v2: <p><strong>Mehrfachauswahl</strong> hilft dir, die beliebteste Option zu finden. Teilnehmende wählen aus einer Liste – du kannst festlegen, ob sie eine oder mehrere Optionen auswählen.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Lies mehr über Mehrfachauswahl</a>.</p>
+      title_v2: Wie sollen wir den neuen Raum nennen?
+      process_subtitle_v3: Eine oder mehrere Optionen aus einer Liste auswählen
     score_poll:
       process_subtitle: Miss den Grad der Unterstützung für jede Option
       process_introduction: <p>Verwende eine Bewertung, wenn du Menschen nach ihren Wünschen, Vorlieben oder ihrem Interesse an jeder Option fragen möchtest.</p><p><span>Die Teilnehmenden bewerten jede Option und vergeben eine Punktzahl, indem sie einen Schieberegler auf einer Skala bewegen.</span></p><p><a target="_blank"  href="/docs/en/user_manual/polls/proposal_types#score-poll">Lies mehr über Bewertungen</a>.</p>
@@ -719,6 +724,7 @@ de:
       no_meaning: Ich unterstütze diesen Vorschlag nicht.
       no_prompt: Warum unterstützt du diesen Vorschlag nicht?
       outcome_statement: "<p>Vielen Dank für deine Teilnahme an dieser Mehrheitsabstimmung.</p>"
+      process_introduction_v2: "<p><strong>Mehrheit</strong> eignet sich für einfache Entscheidungen, die eine klare Schwelle erfordern — Teilnehmende stimmen mit Ja, Enthaltung oder Nein ab, und der Vorschlag wird angenommen, wenn das Quorum erreicht ist und mehr als die Hälfte der Ja-/Nein-Stimmen auf Ja entfallen. Enthaltungen zählen zum Quorum, ohne das Ergebnis zu verwässern.</p><p>Für Entscheidungen, bei denen es wichtig ist, Bedenken zu klären und eine gemeinsame Basis zu finden, bieten sich Vorschlag, Konsent oder Konsens an.</p>"
     stv:
       title: Ausschussmitglieder wählen
       details: <h3 id="what-is-this-election-about"><strong>Worum geht es bei dieser Wahl?</strong></h3><p></p><h3 id="how-many-seats"><strong>Wie viele Sitze werden besetzt?</strong></h3><p></p><h3 id="who-are-the-candidates"><strong>Wer sind die Kandidierenden?</strong></h3><p></p><p>Stimme ab, indem du die Kandidierenden in deine bevorzugte Reihenfolge ziehst. Auf Rang 1 steht die Person, die du am meisten bevorzugst. Du kannst beliebig viele oder wenige Kandidierende in eine Rangfolge bringen.</p>

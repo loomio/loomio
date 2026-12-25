@@ -4,9 +4,7 @@ import { exact } from '@/shared/helpers/format_time';
 import { parseISO } from 'date-fns';
 import { reject, map, parseInt } from 'lodash-es';
 
-import {marked} from 'marked';
-import {customRenderer, options} from '@/shared/helpers/marked';
-marked.setOptions(Object.assign({renderer: customRenderer()}, options));
+import { renderMarkdown } from '@/shared/helpers/marked';
 
 export default {
   props: {
@@ -34,7 +32,7 @@ export default {
     bodyChanges() {
       if (!this.version || !this.version.objectChanges || !this.version.objectChanges[this.bodyField]) { return ''; }
       if (this.model[this.bodyField+"Format"] === "md") {
-        return this.version.objectChanges[this.bodyField].map(val => marked(val || ''));
+        return this.version.objectChanges[this.bodyField].map(val => renderMarkdown(val));
       } else {
         return this.version.objectChanges[this.bodyField];
       }

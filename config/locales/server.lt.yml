@@ -134,6 +134,9 @@ lt:
       disagree: Nepritariu
       disagree_meaning: Kažką šiame pasiūlyme reikia pakeisti, kad galėčiau jį palaikyti.
       disagree_prompt: Kaip būtų galima patobulinti šį pasiūlymą, kad galėtum jį palaikyti?
+      process_subtitle_v2: Balsuok „Pritariu“, „Susilaikau“ arba „Nepritariu“ dėl veiksmo
+      process_introduction_v2: <p><strong>Pasiūlymas</strong> skirtas patvirtinti palaikymą veiksmų planui arba išsiaiškinti, ką reikia patobulinti, kad grupė galėtų jį paremti. Dalyviai balsuoja „Pritariu“, „Susilaikau“ arba „Nepritariu“ ir gali pasidalinti savo pozicijos priežastimi.</p><p>Užuot tiesiog suskaičiavus balsus pabaigoje, balsavimo metu išsakytos abejonės leidžia tobulinti pasiūlymą eigoje ir priimti tvirtesnį sprendimą. <a target="_blank" href="/docs/en/user_manual/polls/proposals">Skaityk daugiau apie pasiūlymus</a>.</p>
+      details_v2: "<h3><strong>Kokį sprendimą reikia priimti?</strong></h3><p></p><h3><strong>Kodėl tai svarbu?</strong></h3><p></p><h3><strong>Ko prašai žmonių?</strong></h3><p></p><p>Pasidalink savo pozicija ir priežastimi. Jei nepritari, paaiškink, kas turėtų pasikeisti, kad galėtum pritarti.</p>"
     advice:
       process_subtitle: Paprašyk patarimo dėl sprendimo, kurį turi priimti
       process_introduction: <p>Paprašyk patarimo dėl sprendimo, kurį turi priimti, iš žmonių, kuriuos tai liečia arba kurie turi patirties, kad priimtum geresnį sprendimą savo organizacijai.</p><ul><li><p>Patarimai padeda priimti geresnį sprendimą organizacijai.</p></li><li><p>Skatina ryšius, mokymąsi ir įvairias įžvalgas.&nbsp;&nbsp;</p></li><li><p>Žadina iniciatyvą, kūrybiškumą ir daro darbą malonesnį.</p></li></ul><p><a target="_blank" href="/docs/en/guides/making_decisions/advice_process"><u>Skaityk daugiau apie patarimų procesą</u></a>.</p>
@@ -191,6 +194,7 @@ lt:
       no_meaning: Nepalaikau šio pasiūlymo
       no_prompt: Kodėl nepalaikai šio pasiūlymo?
       outcome_statement: "<p>Ačiū, kad dalyvavai šiame balsavime dauguma.</p>"
+      process_introduction_v2: "<p><strong>Dauguma</strong> skirta paprastiems sprendimams, kuriems reikia aiškios ribos – dalyviai balsuoja „Taip“, „Susilaikau“ arba „Ne“, o pasiūlymas priimamas, kai pasiekiamas kvorumas ir daugiau nei pusė „Taip“/„Ne“ balsų yra „Taip“. Susilaikymai įskaičiuojami į kvorumą neiškreipiant rezultato.</p><p>Sprendimams, kuriuose svarbu aptarti abejones ir rasti bendrą sutarimą, rinkis Pasiūlymą, Sutikimą arba Konsensusą.</p>"
     question_round:
       process_subtitle: Pakviesk užduoti patikslinančius klausimus, kad žmonės suprastų pasiūlymą
       process_introduction: <p>Klausimų ratas – tai galimybė žmonėms užduoti patikslinančius klausimus apie pasiūlymą, kad visi jį suprastų prieš išsakydami savo nuomonę.</p><p>„Loomio“ klausimų ratas yra specialus pasiūlymas be balsavimo parinkčių. Jis leidžia dalyviams užduoti klausimus per tavo nustatytą turo trukmę.</p><p>Klausimų ratas dažnai naudojamas kaip vienas iš sutikimo proceso žingsnių.</p><p><a target="_blank" href="/docs/en/guides/making_decisions/consent_process">Skaityk daugiau apie sutikimo procesą</a>.</p>
@@ -262,6 +266,8 @@ lt:
       title: Kokia turėtų būti mūsų strateginės krypties esmė?
       details: <h3 id="what-is-this-poll-about"><strong>Apie ką ši apklausa?</strong></h3><p></p><h3 id="why-is-this-important"><strong>Kodėl tai svarbu?</strong></h3><p></p><h3 id="what-are-you-asking-people-to-do"><strong>Ko prašai žmonių?</strong></h3><p></p><p>Pasirink parinktį (-is), kuriai (-ioms) pritari.</p>
       process_introduction_v2: <p><strong>Pasirinkimas iš kelių</strong> padeda rasti populiariausią parinktį. Dalyviai renkasi iš sąrašo – gali nustatyti, ar jie pasirenka vieną, ar kelias parinktis.</p><p><a target="_blank" href="/docs/en/user_manual/polls/proposal_types#simple-poll">Skaityk daugiau apie pasirinkimą iš kelių</a>.</p>
+      title_v2: Kaip turėtume pavadinti naują erdvę?
+      process_subtitle_v3: Pasirink vieną ar kelias parinktis iš sąrašo
     score_poll:
       process_subtitle: Išmatuok palaikymo laipsnį kiekvienai parinkčiai
       process_subtitle_v2: Išmatuok palaikymo lygį kiekvienai parinkčiai

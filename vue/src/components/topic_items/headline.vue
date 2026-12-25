@@ -32,12 +32,13 @@ export default {
     datetime() { return this.dateTime || this.itemable?.castAt || this.itemable?.createdAt || this.topic_item.createdAt; },
     headline() {
       const actor = this.topic_item.actor();
+      const pollTypeKey = this.topic_item.isPollTopicItem() ? eventPollType(this.topic_item) : '';
       return this.$t(eventHeadline(this.topic_item, true ), { // useNesting
         author:   actor.nameWithTitle(this.group),
         username: actor.username,
         key:      this.itemable?.key,
         title:    eventTitle(this.topic_item),
-        polltype: this.topic_item.isPollTopicItem() ? this.$t(eventPollType(this.topic_item)).toLowerCase() : null
+        polltype: pollTypeKey ? this.$t(pollTypeKey).toLowerCase() : null
       });
     },
 
