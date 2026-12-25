@@ -3,6 +3,13 @@
 # locks prevent completion from restoring identifiers erased by account redaction;
 # the network call stays outside those transactions.
 class NotificationEmailDelivery
+  def self.record_skipped(delivery)
+    delivery.events.find_or_create_by!(source_key: 'application:skipped') do |event|
+      event.kind = 'skipped'
+      event.occurred_at = Time.current
+    end
+  end
+
   def initialize(delivery, message)
     @delivery = delivery
     @message = message
@@ -28,10 +35,7 @@ class NotificationEmailDelivery
   private
 
   def record_skipped
-    @delivery.events.find_or_create_by!(source_key: 'application:skipped') do |event|
-      event.kind = 'skipped'
-      event.occurred_at = Time.current
-    end
+    self.class.record_skipped(@delivery)
   end
 
   def prepare
