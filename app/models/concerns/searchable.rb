@@ -1,6 +1,18 @@
 module Searchable
   extend ActiveSupport::Concern
 
+  # Search explicit item tags alongside the text, but keep them out of snippets.
+  # OFFSET 0 keeps PostgreSQL from repeating the visible-tag lookup for each field.
+  def self.index_fields_sql(content, tags)
+    <<~SQL.squish
+      CROSS JOIN LATERAL (
+        SELECT content, tags,
+          to_tsvector('simple', concat_ws(' ', content, array_to_string(tags, ' '))) AS ts_content
+        FROM (SELECT #{content} AS content, #{tags} AS tags OFFSET 0) AS source
+      ) AS search_data
+    SQL
+  end
+
   included do
     has_many :pg_search_documents, as: :searchable, class_name: "PgSearch::Document", dependent: :delete_all
     after_save_commit :enqueue_search_index_update, if: -> { PgSearch.multisearch_enabled? }
