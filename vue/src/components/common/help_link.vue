@@ -15,6 +15,7 @@ a.help-link.text-decoration-underline(
   target="_blank"
   rel="noopener noreferrer"
 )
-  span {{ t('common.read_more') }}
+  span
+    slot {{ t('common.read_more') }}
   common-icon.ml-1(size="small" name="mdi-open-in-new")
 </template>

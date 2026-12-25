@@ -5,8 +5,8 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 7cb4073c2a819582
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -23,8 +23,8 @@ generated:
   while-voting-is-open: 6d759063304d0138
   votes-cannot-be-changed: 7064ebfdad495cf7
   why-anonymous-votes-do-not-have-reasons: e26baf34422e9b4d
-  results-and-exports: 9229a18c71de431f
-  participation-verification: d95bd6273ad4b3fb
+  results-and-exports: 745f201164e9c0ab
+  participation-verification: d3464009be780a79
   reminders: dffdf63f4ebbcf89
   what-coordinators-and-administrators-can-see: 38589278b49d7220
   limits-of-anonymous-voting: e251e6d72a8810a7
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 0da2ad9f7eabb7a4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -114,7 +114,7 @@ Uczestnicy nadal mogą rozmawiać o ankiecie w jej wątku. Te komentarze są zwy
 
 Po zamknięciu ankiety Loomio oblicza wyniki na podstawie głosów oddzielonych od danych o uczestnictwie i wyświetla podsumowanie odpowiednie dla danego typu ankiety.
 
-Loomio nie publikuje identyfikatorów głosów, kolejności ani czasu ich oddania. Eksporty ankiet zawierają tylko zbiorcze wyniki, bez osobnego wiersza dla każdego głosu. Jedynym wyjątkiem są zamknięte wybory STV, które można wyeksportować w formacie BLT w celu ponownego przeliczenia głosów. Eksport BLT zawiera rankingi kandydatów (zgrupowane, gdy kilka kart do głosowania jest identycznych), bez tożsamości głosujących ani metadanych kart do głosowania.
+Loomio nie publikuje identyfikatorów głosów, kolejności ani czasu ich oddania. Eksporty ankiet w formatach CSV i XLSX zawierają zbiorcze wyniki oraz listę uczestnictwa uprawnionych głosujących zamiast osobnego wiersza dla każdego głosu. Jedynym wyjątkiem są zamknięte wybory STV, które można również wyeksportować w formacie BLT w celu ponownego przeliczenia głosów. Eksport BLT zawiera rankingi kandydatów (zgrupowane, gdy kilka kart do głosowania jest identycznych), bez tożsamości głosujących ani metadanych kart do głosowania. Zobacz [Audytowanie wyników ankiety](/en/user_manual/polls/auditing_results), aby zapoznać się z instrukcją weryfikacji krok po kroku.
 
 Gdy w anonimowej ankiecie włączone jest również [głosowanie ważone](/en/user_manual/polls/weighted_voting), przed otwarciem głosowania możesz dostosowywać indywidualne wagi lub usuwać głosujących w sekcji **Zarządzaj wyborcami**. Po otwarciu głosowania wagi głosów są trwale blokowane, a każdy oddany głos jest bezpośrednio dodawany do sum ważonych dla poszczególnych opcji, zamiast być przechowywany jako pojedyncza karta do głosowania; głosujący dodani po otwarciu głosowania otrzymują swoją aktualną wagę głosu w grupie (lub `1`, jeśli nie są członkami grupy). Po zamknięciu ankiety wyniki pokazują wyłącznie sumy ważone, bez liczby głosujących dla poszczególnych opcji.
 
@@ -130,7 +130,7 @@ Wybierz **Zobacz głosy**, aby wyświetlić listę. Zawsze pokazuje ona, kto by�
 
 ![Lista uczestników „Zobacz głosy” w zamkniętej anonimowej ankiecie pokazująca uprawnionych głosujących bez ujawniania ich wyborów](anonymous_view_votes.png)
 
-Członkowie grupy i głosujący w ankiecie widzą też, kiedy każda osoba dołączyła do grupy i kto ją zaprosił. Administratorzy grupy widzą również adresy e-mail, aby odróżnić osoby o tym samym imieniu i nazwisku. W ważonych anonimowych ankietach administratorzy widzą wagę każdego głosującego, a każdy głosujący widzi własną wagę.
+Członkowie grupy i głosujący w ankiecie widzą też, kiedy każda osoba dołączyła do grupy i kto ją zaprosił. Administratorzy grupy widzą również adresy e-mail, aby odróżnić osoby o tym samym imieniu i nazwisku. W zamkniętych ważonych anonimowych ankietach, po osiągnięciu progu uczestnictwa, członkowie grupy, głosujący w ankiecie oraz administratorzy ankiety widzą zablokowaną wagę każdego głosującego, dzięki czemu każdy w grupie może zweryfikować sumy ważone; poniżej tego progu każdy głosujący widzi tylko własną wagę.
 
 Ponieważ każdy, kto widzi wyniki, może sprawdzić, kto oddał głos, jednomyślny wynik może ujawnić wybory poszczególnych osób. Na przykład jeśli każdy głos to „Zgadzam się”, wszyscy głosujący wyrazili zgodę.
 

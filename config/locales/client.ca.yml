@@ -2508,6 +2508,13 @@ ca:
     stance: Vota
     participation_records_restricted: Podeu veure qui hi ha participat després del tancament de la votació
     vote_weight: Pes del vot %{weight}
+    voters_summary_label: Votants
+    vote_weight_summary_label: Pes del vot
+    issued_cast_uncast: "%{issued} assignats · %{cast} emesos · %{uncast} sense votar"
+    none_of_the_above_weight: "(%{weight} cap dels anteriors)"
+    added_after_open_count: "%{count} afegits després d'obrir la votació"
+    added_after_open: Afegit després d'obrir
+    how_to_audit_results: Auditoria dels resultats
   poll_common_set_outcome_panel:
     enter_outcome: Introduir resultat
     poll_type: Aquest %{poll_type} s'ha tancat. Preneu-vos el temps per considerar els resultats i compartir-ne un perquè la gent sàpiga què passarà després.
@@ -2646,6 +2653,7 @@ ca:
     pct_of_assigned_vote_weight_must_participate: Ha de participar el %{pct}% del pes total del vot assignat
     more_than_pct_of_eligible_vote_weight_must_participate: Ha de participar més del %{pct}% del pes del vot amb dret a vot
     more_than_pct_of_eligible_voters_must_participate: Més del %{pct}% dels votants amb dret a vot han de participar
+    pct_vote_weight_participation_totals: "%{num} de %{total} vots emesos · %{weight_cast} de %{weight_eligible} de pes del vot (%{pct}%)"
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3223,6 +3231,9 @@ ca:
     add_voters_before_opening: Afegeix almenys un votant abans d'obrir la votació
     voting_opened: Votació oberta
     voting_scheduled: Votació programada
+    total_issued_vote_weight: 'Pes del vot total: %{weight}'
+    export_voters_xlsx: Exporta el cens de votants (XLSX)
+    export_voters_csv: Exporta el cens de votants (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Això mostra qui tenia dret a votar. Només es mostra si cada persona ha votat quan almenys %{count} persones han votat.
     see_votes_if_quorum_reached: Si la votació s'ha tancat i s'ha arribat al quòrum, veureu qui ha votat.
@@ -3237,6 +3248,7 @@ ca:
     voted: Votat
     not_voted: No votat
     email_addresses_only_for_group_admins: Les adreces de correu electrònic només es mostren als administradors del grup
+    participation_status_and_weights_require_min_votes: Això mostra qui tenia dret a vot. Si cada persona ha votat i el pes del vot individual només es mostren quan almenys %{count} persones han votat.
   comment_reply_form:
     aria_label: Afegeix una resposta
   discussion_template:

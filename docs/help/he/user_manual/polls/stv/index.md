@@ -1,10 +1,10 @@
 ---
 title: בחירות
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-26'
 sections:
   introduction: 85c5630174750c70
   when-to-use-stv: afa3242074d43135
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: 582555dd13633bf0
+  exporting-ballots: e8609ddd8913e9c6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: a682559ca6c16011
@@ -33,7 +33,7 @@ generated:
   method-and-quota: cb7a35cd3221a0e4
   elected-candidates: 3b11169c2b7e4530
   round-by-round-details: 58af502ff7c6ed32
-  exporting-ballots: f662fc67fe578fe5
+  exporting-ballots: bff7d67d1ae7421c
   share-an-outcome: e3198809771e2c86
 title_source: 4e5c805d417e4c1e
 title_generated: c9eb9edec35f0772
@@ -194,4 +194,4 @@ Meek STV מחשבת את המכסה ללא עיגול, לפי votes ÷ (seats + 
 
 ## ייצוא פתקי הצבעה
 
-לאחר סגירת הבחירות, מי שיש להם הרשאה לצפות בתוצאות יכולים לייצא את פתקי ההצבעה בפורמט BLT לצורך ספירה חוזרת או ביקורת עצמאית. הייצוא כולל את דירוגי המועמדים ומאחד דירוגים זהים לשורה אחת המציינת את מספר פתקי ההצבעה. בבחירות אנונימיות, הייצוא אינו כולל את זהות המצביעים, מזהי פתקי ההצבעה, זמני הגשתם או סדר הגשתם.
+לאחר סגירת הבחירות, מי שיש להם הרשאה לצפות בתוצאות יכולים לייצא את פתקי ההצבעה בפורמט BLT לצורך ספירה חוזרת או ביקורת עצמאית. הייצוא כולל את דירוגי המועמדים ומאחד דירוגים זהים לשורה אחת המציינת את מספר פתקי ההצבעה. בבחירות אנונימיות, הייצוא אינו כולל את זהות המצביעים, מזהי פתקי ההצבעה, זמני הגשתם או סדר הגשתם. ניתן לעיין ב-[ביקורת תוצאות סקר](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) למידע על שילוב רשימת המצביעים וייצוא ה-BLT בביקורת.

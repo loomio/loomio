@@ -211,7 +211,7 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
     assert_not poll.participation_status_visible?
 
     serialized = PollSerializer.new(poll, scope: { current_user: @voter_a, current_user_id: @voter_a.id }).as_json.fetch(:poll)
-    %i[results scores_by_option total_score participation_pct vote_count_cast vote_count_uncast quorum_reached quorum_shortfall].each do |key|
+    %i[results scores_by_option total_score participation_pct vote_count_cast vote_count_uncast vote_weight_cast vote_weight_uncast vote_weight_none_of_the_above quorum_reached quorum_shortfall].each do |key|
       assert_not serialized.key?(key), "open anonymous weighted poll leaked #{key}"
     end
 
@@ -262,16 +262,29 @@ class AnonymousWeightedVotingTest < ActiveSupport::TestCase
     cache = RecordCache.for_collection([ poll ], @admin.id)
     cached_json = PollSerializer.new(poll, scope: { cache: cache, current_user: @admin, current_user_id: @admin.id }).as_json.fetch(:poll)
     uncached_json = PollSerializer.new(poll, scope: { current_user: @admin, current_user_id: @admin.id }).as_json.fetch(:poll)
-    assert_equal uncached_json.slice(:participation_pct, :quorum_reached, :quorum_threshold, :quorum_shortfall, :results),
-                 cached_json.slice(:participation_pct, :quorum_reached, :quorum_threshold, :quorum_shortfall, :results)
+    assert_equal uncached_json.slice(:participation_pct, :vote_weight_eligible, :vote_weight_cast, :vote_weight_uncast, :quorum_reached, :quorum_threshold, :quorum_shortfall, :results),
+                 cached_json.slice(:participation_pct, :vote_weight_eligible, :vote_weight_cast, :vote_weight_uncast, :quorum_reached, :quorum_threshold, :quorum_shortfall, :results)
+    assert_equal 13, cached_json[:vote_weight_eligible]
+    assert_equal 13, cached_json[:vote_weight_cast]
+    assert_equal 0, cached_json[:vote_weight_uncast]
 
-    # CSV export omits per-option vote_count and unweighted_score.
-    csv = CSV.parse(PollExporter.new(poll).to_csv)
+    # CSV export omits per-option vote_count and unweighted_score, includes weighted totals and Voters roll.
+    csv = CSV.parse(PollExporter.new(poll, actor: @admin).to_csv)
+    poll_headers = csv[csv.index([ "poll" ]) + 1]
+    poll_values = csv[csv.index([ "poll" ]) + 2]
+    assert_equal "13", poll_values[poll_headers.index("vote_weight_eligible")]
+    assert_equal "13", poll_values[poll_headers.index("vote_weight_cast")]
+    assert_equal "0", poll_values[poll_headers.index("vote_weight_uncast")]
     option_headers = csv[csv.index([ "poll_options" ]) + 1]
-    alpha_csv = csv[(csv.index([ "poll_options" ]) + 2)...csv.index([ "votes" ])].find { |row| row[2] == "Alpha" }
+    alpha_csv = csv[(csv.index([ "poll_options" ]) + 2)...csv.index([ "voters" ])].find { |row| row[2] == "Alpha" }
     assert_nil alpha_csv[option_headers.index("vote_count")]
     assert_nil alpha_csv[option_headers.index("unweighted_score")]
     assert_equal "40.75", alpha_csv[option_headers.index("score")]
+    voter_headers = csv[csv.index([ "voters" ]) + 1]
+    voter_rows = csv[(csv.index([ "voters" ]) + 2)..]
+    assert_equal 4, voter_rows.size
+    assert_includes voter_headers, "vote_cast"
+    assert_includes voter_headers, "vote_weight"
 
     # Markdown results mark voted options as Anonymous, not No voters, and omit unweighted columns.
     markdown = PollMarkdownResultsService.render(poll: poll, user: @admin)

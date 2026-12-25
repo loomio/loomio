@@ -1,18 +1,18 @@
 ---
 title: Anonyme Abstimmung
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
+  'on': '2026-12-26'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 7cb4073c2a819582
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -29,8 +29,8 @@ generated:
   while-voting-is-open: 261e14c3349cc8ab
   votes-cannot-be-changed: bdc6a2381af7a784
   why-anonymous-votes-do-not-have-reasons: 88915d03a526c74e
-  results-and-exports: a19c76bd30cfb2f0
-  participation-verification: b24191580c7eade2
+  results-and-exports: 1ad5fc83d3b788d8
+  participation-verification: 7a542f3e4533ed1d
   reminders: 229b2f29a527df20
   what-coordinators-and-administrators-can-see: f081886e3d48c939
   limits-of-anonymous-voting: dcffcaf8a2356b73
@@ -114,7 +114,7 @@ Teilnehmende können weiterhin im Thread über die Abstimmung diskutieren. Diese
 
 Nachdem die Abstimmung beendet wurde, berechnet Loomio das Ergebnis aus den getrennt gespeicherten Stimmen und zeigt die Summen für den jeweiligen Abstimmungstyp an.
 
-Loomio veröffentlicht keine Stimmenkennungen, keine Reihenfolge der Stimmabgabe und keine Zeitpunkte der Stimmabgabe. Exporte von Abstimmungen enthalten nur zusammengefasste Ergebnisse statt einer Zeile für jede Stimme. Die einzige Ausnahme ist eine beendete STV-Wahl, die für eine erneute Auszählung im BLT-Format exportiert werden kann. Ein BLT-Export listet die Rangfolgen der Kandidierenden auf, wobei übereinstimmende Stimmzettel zusammengefasst werden. Identitäten der Abstimmenden und Metadaten der Stimmzettel sind nicht enthalten.
+Loomio veröffentlicht keine Stimmenkennungen, keine Reihenfolge der Stimmabgabe und keine Zeitpunkte der Stimmabgabe. CSV- und XLSX-Exporte von Abstimmungen enthalten zusammengefasste Ergebnisse und die Teilnahmeliste der Stimmberechtigten statt einer Zeile für jede Stimme. Die einzige Ausnahme ist eine beendete STV-Wahl, die für eine erneute Auszählung im BLT-Format exportiert werden kann. Ein BLT-Export listet die Rangfolgen der Kandidierenden auf, wobei übereinstimmende Stimmzettel zusammengefasst werden. Identitäten der Abstimmenden und Metadaten der Stimmzettel sind nicht enthalten. Siehe [Abstimmungsergebnisse prüfen](/en/user_manual/polls/auditing_results) für eine Schritt-für-Schritt-Anleitung zur Überprüfung.
 
 Wenn bei einer anonymen Abstimmung auch die [gewichtete Abstimmung](/en/user_manual/polls/weighted_voting) aktiviert ist, kannst du unter **Abstimmende verwalten** einzelne Stimmgewichte anpassen oder Abstimmende entfernen, bevor die Abstimmung beginnt. Sobald die Abstimmung beginnt, werden die Stimmgewichte dauerhaft gesperrt und jede Stimmabgabe wird direkt zu den gewichteten Summen der jeweiligen Optionen addiert, statt als einzelner Stimmzettel gespeichert zu werden; Abstimmende, die während der laufenden Abstimmung hinzugefügt werden, erhalten ihr aktuelles Stimmgewicht in der Gruppe (oder `1`, wenn sie kein Mitglied der Gruppe sind). Nachdem die Abstimmung beendet wurde, zeigt das Ergebnis nur die gewichteten Summen an, ohne die Anzahl der Abstimmenden pro Option.
 
@@ -130,7 +130,7 @@ Wähle **Stimmen ansehen**, um die Liste zu sehen. Sie zeigt immer, wer stimmber
 
 ![Die Teilnahmeliste unter „Stimmen ansehen“ bei einer beendeten anonymen Abstimmung, die die Stimmberechtigten zeigt, ohne ihre Auswahl offenzulegen](anonymous_view_votes.png)
 
-Mitglieder der Gruppe und die Abstimmenden sehen außerdem, wann die einzelnen Personen der Gruppe beigetreten sind und wer sie eingeladen hat. Gruppenadmins sehen auch die E-Mail-Adressen, um Personen mit demselben Namen unterscheiden zu können. Bei gewichteten anonymen Abstimmungen sehen Admins das Stimmgewicht aller Abstimmenden, und alle Abstimmenden sehen ihr eigenes Stimmgewicht.
+Mitglieder der Gruppe und die Abstimmenden sehen außerdem, wann die einzelnen Personen der Gruppe beigetreten sind und wer sie eingeladen hat. Gruppenadmins sehen auch die E-Mail-Adressen, um Personen mit demselben Namen unterscheiden zu können. Bei beendeten gewichteten anonymen Abstimmungen sehen Mitglieder der Gruppe, Abstimmende und Admins der Abstimmung das gesperrte Stimmgewicht aller Abstimmenden, sobald die Teilnahmeschwelle erreicht ist, damit alle in der Gruppe die gewichteten Summen überprüfen können; unterhalb dieser Schwelle sehen Abstimmende nur ihr eigenes Stimmgewicht.
 
 Da alle, die das Ergebnis sehen können, auch sehen können, wer abgestimmt hat, kann ein einseitiges Ergebnis erkennen lassen, wie Personen abgestimmt haben. Wenn beispielsweise jede Stimme auf Zustimmung lautet, haben alle Personen, die abgestimmt haben, zugestimmt.
 

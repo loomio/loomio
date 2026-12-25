@@ -1,18 +1,18 @@
 ---
 title: Névtelen szavazás
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
+  'on': '2026-12-26'
 sections:
   introduction: ffcecd2f4297c47d
   how-anonymous-voting-protects-voters: 9573be85521a9f50
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 7cb4073c2a819582
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -29,8 +29,8 @@ generated:
   while-voting-is-open: 7604b313c0ec6cfb
   votes-cannot-be-changed: 57bb9827fe8f0e38
   why-anonymous-votes-do-not-have-reasons: 7ddc57348428c53e
-  results-and-exports: c2056b7cc64dd355
-  participation-verification: 244b5416bcc5b56c
+  results-and-exports: 0f924ce0c85d1f60
+  participation-verification: 9336b502d38b0cde
   reminders: 234357493d6bf65d
   what-coordinators-and-administrators-can-see: 2cc05897d00305ab
   limits-of-anonymous-voting: 9f0af331b0b522a8
@@ -114,7 +114,7 @@ A résztvevők továbbra is beszélgethetnek a szavazásról annak szálában. E
 
 A szavazás lezárása után a Loomio az elkülönített szavazatokból számítja ki az eredményeket, és megjeleníti az adott szavazástípusnak megfelelő összesítést.
 
-A Loomio nem teszi közzé a szavazatok azonosítóit, leadási sorrendjét vagy leadási időpontját. A szavazások exportjai csak összesített eredményeket tartalmaznak, nem pedig minden szavazathoz külön sort. Az egyetlen kivétel a lezárt STV-választás, amely újraszámláláshoz BLT formátumban exportálható. A BLT-export a jelöltek rangsorait sorolja fel, az egyező szavazólapokat csoportosítva, a szavazók személyazonossága és a szavazólapok metaadatai nélkül.
+A Loomio nem teszi közzé a szavazatok azonosítóit, leadási sorrendjét vagy leadási időpontját. A szavazások CSV- és XLSX-exportjai összesített eredményeket és a jogosult szavazók részvételi listáját tartalmazzák, nem pedig minden szavazathoz külön sort. Az egyetlen kivétel a lezárt STV-választás, amely újraszámláláshoz BLT formátumban is exportálható. A BLT-export a jelöltek rangsorait sorolja fel (az egyező szavazólapokat csoportosítva), a szavazók személyazonossága és a szavazólapok metaadatai nélkül. A lépésről lépésre szóló ellenőrzési útmutatót lásd a [Szavazási eredmények ellenőrzése](/en/user_manual/polls/auditing_results) oldalon.
 
 Ha egy névtelen szavazásnál a [súlyozott szavazás](/en/user_manual/polls/weighted_voting) is engedélyezve van, a szavazás megnyitása előtt a **Szavazók kezelése** felületen módosíthatod az egyéni súlyokat vagy eltávolíthatsz szavazókat. Amint a szavazás megnyílik, a szavazati súlyok véglegesen zárolódnak, és minden leadott szavazat egyéni szavazólapként való tárolás helyett közvetlenül hozzáadódik az egyes lehetőségek súlyozott összesítéséhez; a szavazás nyitva tartása alatt hozzáadott szavazók az aktuális csoportbeli szavazati súlyukat kapják meg (vagy `1`-et, ha nem tagjai a csoportnak). A szavazás lezárása után az eredmények csak a súlyozott összesítéseket mutatják, az egyes lehetőségekre jutó szavazószámok nélkül.
 
@@ -130,7 +130,7 @@ A lista megtekintéséhez válaszd ki a **Szavazatok megtekintése** lehetőség
 
 ![A Szavazatok megtekintése részvételi lista egy lezárt névtelen szavazáson, amely megmutatja a jogosult szavazókat a választásaik felfedése nélkül](anonymous_view_votes.png)
 
-A csoport tagjai és a szavazás szavazói azt is látják, hogy az egyes személyek mikor csatlakoztak a csoporthoz, és ki hívta meg őket. A csoport adminjai az e-mail-címeket is látják, hogy meg tudják különböztetni az azonos nevű embereket. A súlyozott névtelen szavazásokon az adminok minden szavazó súlyát látják, minden szavazó pedig a saját súlyát látja.
+A csoport tagjai és a szavazás szavazói azt is látják, hogy az egyes személyek mikor csatlakoztak a csoporthoz, és ki hívta meg őket. A csoport adminjai az e-mail-címeket is látják, hogy meg tudják különböztetni az azonos nevű embereket. A lezárt súlyozott névtelen szavazásokon a részvételi küszöb elérése után a csoport tagjai, a szavazás szavazói és a szavazás adminjai egyaránt látják minden szavazó zárolt súlyát, hogy a csoportban bárki ellenőrizhesse a súlyozott összegeket; e küszöb alatt minden szavazó csak a saját súlyát látja.
 
 Mivel mindenki, aki látja az eredményeket, azt is láthatja, hogy ki szavazott, az egyoldalú eredmény felfedheti, hogy az emberek hogyan szavaztak. Ha például minden szavazat az Egyetértek lehetőségre érkezett, akkor minden szavazó egyetértett.
 

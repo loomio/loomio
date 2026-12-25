@@ -2511,6 +2511,13 @@ it:
     stance: Votare
     participation_records_restricted: Potrai vedere chi ha partecipato dopo la chiusura delle votazioni
     vote_weight: Peso del voto %{weight}
+    voters_summary_label: Elettori
+    vote_weight_summary_label: Peso del voto
+    issued_cast_uncast: "%{issued} emessi · %{cast} espressi · %{uncast} in attesa"
+    none_of_the_above_weight: "(%{weight} nessuno dei precedenti)"
+    added_after_open_count: "%{count} aggiunti dopo l'apertura del voto"
+    added_after_open: Aggiunto dopo l'apertura
+    how_to_audit_results: Verifica dei risultati
   poll_common_set_outcome_panel:
     enter_outcome: Pubblica il risultato
     poll_type: Questo %{poll_type} è concluso. Prendi del tempo per considerare i risultati quindi condividi l'esito per far sapere alle persone cosa accadrà dopo.
@@ -2649,6 +2656,7 @@ it:
     pct_of_assigned_vote_weight_must_participate: Deve partecipare il %{pct}% del peso totale dei voti assegnati
     more_than_pct_of_eligible_vote_weight_must_participate: Deve partecipare più del %{pct}% del peso dei voti aventi diritto
     more_than_pct_of_eligible_voters_must_participate: Più del %{pct}% degli elettori aventi diritto deve partecipare
+    pct_vote_weight_participation_totals: "%{num} di %{total} voti espressi · %{weight_cast} di %{weight_eligible} peso del voto (%{pct}%)"
   poll_meeting_chart_panel:
     total: Totale
   poll_remove_vote:
@@ -3224,6 +3232,9 @@ it:
     add_voters_before_opening: Aggiungi almeno un elettore prima di aprire la votazione
     voting_opened: Votazione aperta
     voting_scheduled: Votazione programmata
+    total_issued_vote_weight: 'Peso del voto totale: %{weight}'
+    export_voters_xlsx: Esporta elenco elettori (XLSX)
+    export_voters_csv: Esporta elenco elettori (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Mostra chi aveva diritto di voto. Lo stato di partecipazione di ogni persona viene mostrato solo quando hanno votato almeno %{count} persone.
     see_votes_if_quorum_reached: Se la votazione è chiusa e il quorum è stato raggiunto, vedrai chi ha espresso il voto.
@@ -3238,6 +3249,7 @@ it:
     voted: Ha votato
     not_voted: Non ha votato
     email_addresses_only_for_group_admins: Gli indirizzi email sono visibili solo agli amministratori del gruppo.
+    participation_status_and_weights_require_min_votes: Mostra chi aveva diritto di voto. Se ogni persona ha votato e i singoli pesi di voto vengono mostrati solo quando almeno %{count} persone hanno votato.
   comment_reply_form:
     aria_label: Aggiungi una risposta
   discussion_template:

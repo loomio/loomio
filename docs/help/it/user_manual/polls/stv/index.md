@@ -1,10 +1,10 @@
 ---
 title: Elezione
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-26'
 sections:
   introduction: 85c5630174750c70
   when-to-use-stv: afa3242074d43135
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: 582555dd13633bf0
+  exporting-ballots: e8609ddd8913e9c6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: a9e731b3500bf8fb
@@ -33,7 +33,7 @@ generated:
   method-and-quota: 51433d3e7cc0a9c4
   elected-candidates: e9c91eea9fdae683
   round-by-round-details: 344b846352fe7fb8
-  exporting-ballots: 73ae31297d03a5eb
+  exporting-ballots: 1b51faec3dd0da18
   share-an-outcome: 811bc1d8c56787f3
 title_source: 4e5c805d417e4c1e
 title_generated: 3b672f25704600c2
@@ -194,4 +194,4 @@ Quando le elezioni si chiudono, condividi una conclusione. Indica i nomi delle p
 
 ## Esportare le schede
 
-Dopo la chiusura delle elezioni, le persone che possono visualizzare i risultati possono esportare le schede in formato BLT per un riconteggio o una verifica indipendente. L'esportazione contiene le preferenze ordinate per i candidati e raggruppa gli ordinamenti identici in un'unica riga con il numero di schede corrispondenti. Per le elezioni anonime, non contiene le identità degli elettori, gli identificativi delle schede, gli orari di invio o l'ordine di invio.
+Dopo la chiusura delle elezioni, le persone che possono visualizzare i risultati possono esportare le schede in formato BLT per un riconteggio o una verifica indipendente. L'esportazione contiene le preferenze ordinate per i candidati e raggruppa gli ordinamenti identici in un'unica riga con il numero di schede corrispondenti. Per le elezioni anonime, non contiene le identità degli elettori, gli identificativi delle schede, gli orari di invio o l'ordine di invio. Consulta [Verifica dei risultati del sondaggio](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) per sapere come combinare l'elenco degli elettori e l'esportazione BLT in una verifica.

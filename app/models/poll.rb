@@ -742,6 +742,44 @@ class Poll < ApplicationRecord
     !anonymous? || closed?
   end
 
+  # Membership and invitation details belong to group members and the poll's
+  # voters. Visitors to a public poll see names only.
+  def voter_details_visible_to?(user)
+    return false unless group_id.present? && user&.is_logged_in?
+
+    members.exists?(user.id) || voters_unmasked.exists?(user.id)
+  end
+
+  def voter_email_visible_to?(user)
+    voter_details_visible_to?(user) && group.admins.exists?(user.id)
+  end
+
+  # Named weighted polls expose voter weights to everyone viewing votes. Closed
+  # anonymous weighted polls treat admins and members alike: once enough
+  # distinct voters have participated, group members, poll voters, and poll
+  # admins all see every active voter's locked weight so anyone can audit the
+  # weighted sums without giving admins special insight into results.
+  def voter_weights_visible_to?(user)
+    return false unless weighted_voting?
+    return true unless anonymous?
+    return false unless closed? && user&.is_logged_in?
+
+    participation_status_visible? && (members.exists?(user.id) || voters_unmasked.exists?(user.id) || admins.exists?(user.id))
+  end
+
+  # Grace window absorbs sub-second creation latency on immediately-opened polls
+  # so only voters added genuinely after opening are flagged as late additions.
+  def late_voter_cutoff
+    return unless opened_at.present?
+
+    opened_at + 5.seconds
+  end
+
+  def added_after_open?(invited_at)
+    cutoff = late_voter_cutoff
+    cutoff.present? && invited_at.present? && invited_at > cutoff
+  end
+
   def body
     details
   end

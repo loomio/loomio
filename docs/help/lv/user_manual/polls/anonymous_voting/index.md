@@ -5,8 +5,8 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 7cb4073c2a819582
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -23,8 +23,8 @@ generated:
   while-voting-is-open: 63f7f461ce1f4d20
   votes-cannot-be-changed: 4f134b865b8d7d35
   why-anonymous-votes-do-not-have-reasons: bcc026dec5061a9c
-  results-and-exports: dab17100cfaca23c
-  participation-verification: 185967140f04f50a
+  results-and-exports: 9f3c3420fbde102b
+  participation-verification: c0f9b462454a1dc8
   reminders: 2206ae88f1e92a44
   what-coordinators-and-administrators-can-see: e6c343aeaec6de49
   limits-of-anonymous-voting: 4165b6292d08507e
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 44bea24035977dda
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -114,7 +114,7 @@ Dalībnieki joprojām var apspriest aptauju tās pavedienā. Šie komentāri ir 
 
 Pēc aptaujas slēgšanas Loomio aprēķina rezultātus no nodalītajām balsīm un parāda attiecīgā aptaujas veida kopsummas.
 
-Loomio nepublicē balsu ID, iesniegšanas secību vai iesniegšanas laiku. Aptauju eksporta failos ir tikai apkopotie rezultāti, nevis atsevišķa rinda katrai balsij. Vienīgais izņēmums ir slēgtas STV vēlēšanas, kuras var eksportēt BLT formātā pārskaitīšanai. BLT eksportā ir uzskaitīti kandidātu sarindojumi (grupēti, ja vairāki biļeteni sakrīt) bez balsotāju identitātēm vai biļetenu metadatiem.
+Loomio nepublicē balsu ID, iesniegšanas secību vai iesniegšanas laiku. Aptauju CSV un XLSX eksporta failos ir apkopotie rezultāti un balsstiesīgo balsotāju dalības saraksts, nevis atsevišķa rinda katrai balsij. Vienīgais izņēmums ir slēgtas STV vēlēšanas, kuras var eksportēt arī BLT formātā pārskaitīšanai. BLT eksportā ir uzskaitīti kandidātu sarindojumi (grupēti, ja vairāki biļeteni sakrīt) bez balsotāju identitātēm vai biļetenu metadatiem. Soli pa solim pārbaudes norādījumus skati sadaļā [Aptaujas rezultātu audits](/en/user_manual/polls/auditing_results).
 
 Ja anonīmā aptaujā ir iespējota arī [svērtā balsošana](/en/user_manual/polls/weighted_voting), pirms balsošanas sākuma sadaļā **Pārvaldīt balsotājus** vari pielāgot atsevišķus svarus vai noņemt balsotājus. Tiklīdz balsošana tiek atvērta, balsu svari tiek neatgriezeniski bloķēti, un katrs iesniegums tiek tieši pieskaitīts katra varianta svērtajām kopsummām, nevis saglabāts kā atsevišķs biļetens; visi balsotāji, kuri tiek pievienoti balsošanas laikā, saņem savu pašreizējo grupas balss svaru (vai `1`, ja viņi nav grupas dalībnieki). Pēc aptaujas slēgšanas rezultātos tiek rādītas tikai svērtās kopsummas bez balsotāju skaita pa variantiem.
 
@@ -130,7 +130,7 @@ Izvēlies **Skatīt balsis**, lai redzētu sarakstu. Tajā vienmēr ir redzams, 
 
 ![Dalības saraksts Skatīt balsis slēgtā anonīmā aptaujā, kurā redzami balsstiesīgie balsotāji, neatklājot viņu izvēles](anonymous_view_votes.png)
 
-Grupas dalībnieki un aptaujas balsotāji redz arī, kad katrs cilvēks pievienojās grupai un kurš viņu uzaicināja. Grupas administratori redz arī e-pasta adreses, lai atšķirtu cilvēkus ar vienādu vārdu. Svērtās anonīmās aptaujās administratori redz katra balsotāja svaru, un katrs balsotājs redz savu svaru.
+Grupas dalībnieki un aptaujas balsotāji redz arī, kad katrs cilvēks pievienojās grupai un kurš viņu uzaicināja. Grupas administratori redz arī e-pasta adreses, lai atšķirtu cilvēkus ar vienādu vārdu. Slēgtās svērtās anonīmās aptaujās, tiklīdz ir sasniegts dalības slieksnis, grupas dalībnieki, aptaujas balsotāji un aptaujas administratori redz katra balsotāja bloķēto svaru, lai ikviens grupā varētu pārbaudīt svērtās summas; zem šī sliekšņa katrs balsotājs redz tikai savu svaru.
 
 Tā kā ikviens, kurš var redzēt rezultātus, var redzēt, kurš balsoja, vienpusējs rezultāts var atklāt, kā cilvēki balsoja. Piemēram, ja katra balss ir Piekrītu, tad visi, kuri balsoja, piekrita.
 

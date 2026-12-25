@@ -5,8 +5,8 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 7cb4073c2a819582
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -23,8 +23,8 @@ generated:
   while-voting-is-open: d65bad442e5d6e85
   votes-cannot-be-changed: fa8dd85251a104bd
   why-anonymous-votes-do-not-have-reasons: 3df27031552db367
-  results-and-exports: 9a1a901fbaf67620
-  participation-verification: 0f2129532f2b0254
+  results-and-exports: 20a03a290ec9a4a3
+  participation-verification: eebbc57419b4075c
   reminders: efc41cbf3628e3bf
   what-coordinators-and-administrators-can-see: 7d36ff21baab0c0a
   limits-of-anonymous-voting: 793c88a75914f180
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: d8c896284595acd4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -114,7 +114,7 @@ Deltagare kan fortfarande diskutera omröstningen i dess tråd. Dessa kommentare
 
 När omröstningen har stängts beräknar Loomio resultatet från de fristående rösterna och visar totalsiffrorna för den typen av omröstning.
 
-Loomio publicerar inte rösternas ID, inlämningsordning eller tidpunkter för inlämning. Exporter av omröstningar innehåller bara sammanställda resultat i stället för en rad per röst. Det enda undantaget är ett stängt STV-val, som kan exporteras i BLT-format för omräkning. En BLT-export visar kandidaternas rangordning (grupperad när flera valsedlar är likadana) utan väljarnas identiteter eller metadata om valsedlarna.
+Loomio publicerar inte rösternas ID, inlämningsordning eller tidpunkter för inlämning. CSV- och XLSX-exporter av omröstningar innehåller sammanställda resultat och deltagarlistan över röstberättigade väljare i stället för en rad per röst. Det enda undantaget är ett stängt STV-val, som också kan exporteras i BLT-format för omräkning. En BLT-export visar kandidaternas rangordning (grupperad när flera valsedlar är likadana) utan väljarnas identiteter eller metadata om valsedlarna. Se [Granska resultat av omröstningar](/en/user_manual/polls/auditing_results) för steg-för-steg-instruktioner om hur du verifierar resultatet.
 
 När [viktad röstning](/en/user_manual/polls/weighted_voting) också är aktiverad för en anonym omröstning kan du justera enskilda röstvikter eller ta bort väljare under **Hantera väljare** innan röstningen öppnar. När röstningen väl har öppnat låses röstvikterna permanent och varje inlämnad röst läggs direkt till den viktade totalsumman för respektive alternativ i stället för att lagras som en enskild valsedel; väljare som läggs till medan röstningen är öppen får sin aktuella röstvikt i gruppen (eller `1` om de inte är medlemmar i gruppen). När omröstningen har stängts visar resultatet bara viktade totalsummor, utan antal väljare per alternativ.
 
@@ -130,7 +130,7 @@ Välj **Visa röster** för att se listan. Den visar alltid vilka som var röstb
 
 ![Deltagarlistan Visa röster i en stängd anonym omröstning som visar röstberättigade väljare utan att avslöja deras val](anonymous_view_votes.png)
 
-Gruppens medlemmar och omröstningens väljare ser också när varje person gick med i gruppen och vem som bjöd in dem. Gruppadmin ser även e-postadresser för att kunna skilja personer med samma namn åt. I viktade anonyma omröstningar ser admin varje väljares vikt, och varje väljare ser sin egen vikt.
+Gruppens medlemmar och omröstningens väljare ser också när varje person gick med i gruppen och vem som bjöd in dem. Gruppadmin ser även e-postadresser för att kunna skilja personer med samma namn åt. I stängda viktade anonyma omröstningar, när tröskeln för deltagande har uppnåtts, ser gruppens medlemmar, omröstningens väljare och omröstningens admin varje väljares låsta röstvikt så att alla i gruppen kan verifiera de viktade summorna; under den tröskeln ser varje väljare bara sin egen röstvikt.
 
 Eftersom alla som kan se resultatet kan se vilka som röstade kan ett ensidigt resultat avslöja hur personer röstade. Om till exempel alla röster är Håller med, höll alla som röstade med.
 

@@ -67,7 +67,7 @@ Participants can still discuss the poll in its thread. Those comments are ordina
 
 After the poll closes, Loomio calculates the results from the detached votes and displays the totals for that poll type.
 
-Loomio does not publish vote IDs, submission order, or submission times. Poll exports contain only aggregate results rather than a row for each vote. The one exception is a closed STV election, which can be exported in BLT format for recounting. A BLT export lists the candidate rankings (grouped when multiple ballots match) without voter identities or ballot metadata.
+Loomio does not publish vote IDs, submission order, or submission times. Poll CSV and XLSX exports contain aggregate results and the eligible voter participation roll rather than a row for each vote. The one exception is a closed STV election, which can also be exported in BLT format for recounting. A BLT export lists the candidate rankings (grouped when multiple ballots match) without voter identities or ballot metadata. See [Auditing poll results](/en/user_manual/polls/auditing_results) for step-by-step verification instructions.
 
 When [weighted voting](/en/user_manual/polls/weighted_voting) is also enabled on an anonymous poll, you can adjust individual weights or remove voters in **Manage voters** before voting opens. Once voting opens, vote weights lock permanently and each submission is added directly to the weighted totals for each option rather than stored as an individual ballot; any voters added while voting is open receive their current group vote weight (or `1` if they are not a group member). After the poll closes, results show weighted totals only, without per-option voter counts.
 
@@ -83,7 +83,7 @@ Select **View votes** to see the list. It always shows who was eligible to vote,
 
 ![The View votes participation list on a closed anonymous poll showing eligible voters without revealing their choices](anonymous_view_votes.png)
 
-Group members and the poll's voters also see when each person joined the group and who invited them. Group admins also see email addresses, to tell apart people with the same name. On weighted anonymous polls, admins see every voter's weight and each voter sees their own weight.
+Group members and the poll's voters also see when each person joined the group and who invited them. Group admins also see email addresses, to tell apart people with the same name. On closed weighted anonymous polls, once the participation threshold is met, group members, poll voters, and poll admins all see every voter's locked weight so anyone in the group can verify the weighted sums; below that threshold, each voter sees only their own weight.
 
 Because everyone who can see the results can see who voted, a one-sided result can reveal how people voted. For example, if every vote is Agree, everyone who voted agreed.
 

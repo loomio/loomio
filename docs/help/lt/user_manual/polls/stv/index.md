@@ -13,7 +13,7 @@ sections:
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
   share-an-outcome: fb4f8a3fd4f4322a
-  exporting-ballots: 582555dd13633bf0
+  exporting-ballots: e8609ddd8913e9c6
 generated:
   introduction: e34dcdf274f001cc
   when-to-use-stv: e203f1e9015c8792
@@ -28,14 +28,14 @@ generated:
   elected-candidates: f9adabcdc035d1f5
   round-by-round-details: 6e3be16ae30af27d
   share-an-outcome: 24f9e6b1d73be84f
-  exporting-ballots: 9473ec840b7c57d4
+  exporting-ballots: d5cd2fd5d84a3858
 title: Rinkimai
 title_source: 4e5c805d417e4c1e
 title_generated: feeeded0a4354185
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -194,4 +194,4 @@ Kai rinkimai bus uždaryti, pasidalyk išvada. Įvardyk išrinktus žmones ir nu
 
 ## Biuletenių eksportavimas
 
-Uždarius rinkimus, rezultatus galintys matyti žmonės gali eksportuoti biuletenius BLT formatu nepriklausomam perskaičiavimui arba auditui. Eksportuotame faile yra kandidatų reitingavimai, o vienodi reitingavimai sujungiami į vieną eilutę su biuletenių skaičiumi. Anoniminiuose rinkimuose jame nėra balsuotojų tapatybių, biuletenių identifikatorių, pateikimo laiko ar pateikimo tvarkos.
+Uždarius rinkimus, rezultatus galintys matyti žmonės gali eksportuoti biuletenius BLT formatu nepriklausomam perskaičiavimui arba auditui. Eksportuotame faile yra kandidatų reitingavimai, o vienodi reitingavimai sujungiami į vieną eilutę su biuletenių skaičiumi. Anoniminiuose rinkimuose jame nėra balsuotojų tapatybių, biuletenių identifikatorių, pateikimo laiko ar pateikimo tvarkos. Žr. [Apklausos rezultatų auditas](/en/user_manual/polls/auditing_results#auditing-election-stv-polls), kad sužinotum, kaip audito metu sujungti balsuotojų sąrašą ir BLT eksportą.

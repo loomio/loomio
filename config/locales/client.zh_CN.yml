@@ -2182,6 +2182,7 @@ zh_CN:
     voted: 投票
     not_voted: 未投票
     email_addresses_only_for_group_admins: 电子邮件地址仅对群组管理员可见。
+    participation_status_and_weights_require_min_votes: 这里显示哪些人有资格投票。只有在至少 %{count} 人投票后，才会显示每个人是否投票及各自的投票权重。
   decision_tools_card:
     choose_type: 选择投票类型
     title: 促进
@@ -2641,6 +2642,13 @@ zh_CN:
     stance: 投票
     participation_records_restricted: 投票结束后，您可以查看所有参与者名单
     vote_weight: 投票权重 %{weight}
+    voters_summary_label: 投票者
+    vote_weight_summary_label: 投票权重
+    issued_cast_uncast: "%{issued} 已发放 · %{cast} 已投 · %{uncast} 未投票"
+    none_of_the_above_weight: "（%{weight} 以上皆非）"
+    added_after_open_count: 投票开始后新增 %{count} 人
+    added_after_open: 投票开始后新增
+    how_to_audit_results: 核查结果
   poll_common_set_outcome_panel:
     enter_an_outcome: 输入结论
     poll_type: 此 %{poll_type} 已结束。请花些时间考虑结果，然后分享总结，以便大家了解下一步安排。
@@ -2847,6 +2855,9 @@ zh_CN:
     add_voters_before_opening: 开始投票前请至少添加一名投票者
     voting_opened: 投票已开始
     voting_scheduled: 已定时开始投票
+    total_issued_vote_weight: 总投票权重：%{weight}
+    export_voters_xlsx: 导出投票者名单（XLSX）
+    export_voters_csv: 导出投票者名单（CSV）
   poll_proposal_form:
     start_header: 开始提案
     edit_header: 编辑提案
@@ -2957,6 +2968,7 @@ zh_CN:
     pct_of_assigned_vote_weight_must_participate: 已分配投票权重总和的 %{pct}% 必须参与投票
     more_than_pct_of_eligible_vote_weight_must_participate: 符合条件的投票权重须有超过 %{pct}% 参与
     more_than_pct_of_eligible_voters_must_participate: 符合条件的投票者须有超过 %{pct}% 参与
+    pct_vote_weight_participation_totals: 已投 %{num}/%{total} 票 · 投票权重 %{weight_cast}/%{weight_eligible}（%{pct}%）
   poll_meeting_chart_panel:
     total: 全部的
   poll_remove_vote:

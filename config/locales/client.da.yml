@@ -2495,6 +2495,13 @@ da:
     stance: Stemme
     participation_records_restricted: Du kan se, hvem der deltog, efter afstemningen er afsluttet
     vote_weight: Stemmevægt %{weight}
+    voters_summary_label: Vælgere
+    vote_weight_summary_label: Stemmevægt
+    issued_cast_uncast: "%{issued} udstedt · %{cast} afgivet · %{uncast} ikke stemt"
+    none_of_the_above_weight: "(%{weight} ingen af de tidligere)"
+    added_after_open_count: "%{count} tilføjet efter afstemningen åbnede"
+    added_after_open: Tilføjet efter åbning
+    how_to_audit_results: Kontrol af resultat
   poll_common_set_outcome_panel:
     enter_outcome: Indtast konklusion
     poll_type: Denne %{poll_type} er lukket. Tag dig tid til at overveje resultaterne, og del derefter en konklusion, så folk ved, hvad der vil ske næste gang.
@@ -2633,6 +2640,7 @@ da:
     pct_of_assigned_vote_weight_must_participate: "%{pct}% af den samlede tildelte stemmevægt skal deltage"
     more_than_pct_of_eligible_vote_weight_must_participate: Mere end %{pct}% af den stemmeberettigede stemmevægt skal deltage
     more_than_pct_of_eligible_voters_must_participate: Mere end %{pct}% af de stemmeberettigede skal deltage
+    pct_vote_weight_participation_totals: "%{num} af %{total} stemmer afgivet · %{weight_cast} af %{weight_eligible} stemmevægt (%{pct}%)"
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3208,6 +3216,9 @@ da:
     add_voters_before_opening: Tilføj mindst én vælger, før du åbner afstemningen
     voting_opened: Afstemning åbnet
     voting_scheduled: Afstemning planlagt
+    total_issued_vote_weight: 'Samlet stemmevægt: %{weight}'
+    export_voters_xlsx: Eksportér vælgerliste (XLSX)
+    export_voters_csv: Eksportér vælgerliste (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Dette viser, hvem der var stemmeberettigede. Om hver person stemte, vises kun, når mindst %{count} personer har stemt.
     see_votes_if_quorum_reached: Hvis afstemningen er afsluttet, og kvorum er nået, kan du se, hvem der stemte
@@ -3222,6 +3233,7 @@ da:
     voted: Stemte
     not_voted: Ikke stemt
     email_addresses_only_for_group_admins: E-mailadresser vises kun til gruppeadministratorer
+    participation_status_and_weights_require_min_votes: Dette viser, hvem der var stemmeberettiget. Om den enkelte har stemt samt individuelle stemmevægte vises først, når mindst %{count} personer har stemt.
   comment_reply_form:
     aria_label: Tilføj et svar
   discussion_template:

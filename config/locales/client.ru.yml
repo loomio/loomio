@@ -2483,6 +2483,13 @@ ru:
     stance: Голосование
     participation_records_restricted: Список участников можно посмотреть после завершения голосования
     vote_weight: Вес голоса %{weight}
+    voters_summary_label: Голосующие
+    vote_weight_summary_label: Вес голоса
+    issued_cast_uncast: "%{issued} выдано · %{cast} подано · %{uncast} не проголосовали"
+    none_of_the_above_weight: "(%{weight} — ни один из вариантов)"
+    added_after_open_count: "%{count} добавлено после начала голосования"
+    added_after_open: Добавлено после открытия
+    how_to_audit_results: Проверка результатов
   poll_common_set_outcome_panel:
     enter_outcome: Введите результат
     poll_type: Этот %{poll_type} закрыт. Уделите время обдумыванию результатов, а затем поделитесь ими, чтобы люди знали, что будет дальше.
@@ -2621,6 +2628,7 @@ ru:
     pct_of_assigned_vote_weight_must_participate: Нужно подать голоса с %{pct}% общего назначенного веса голосов
     more_than_pct_of_eligible_vote_weight_must_participate: Должно участвовать более %{pct}% доступного веса голосов
     more_than_pct_of_eligible_voters_must_participate: Должно участвовать более %{pct}% голосующих с правом голоса
+    pct_vote_weight_participation_totals: "%{num} из %{total} голосов подано · %{weight_cast} из %{weight_eligible} веса голоса (%{pct}%)"
   poll_meeting_chart_panel:
     total: Всего
   poll_remove_vote:
@@ -3196,6 +3204,9 @@ ru:
     add_voters_before_opening: Добавьте хотя бы одного голосующего перед открытием голосования
     voting_opened: Голосование открыто
     voting_scheduled: Голосование запланировано
+    total_issued_vote_weight: 'Общий вес голоса: %{weight}'
+    export_voters_xlsx: Экспорт списка голосующих (XLSX)
+    export_voters_csv: Экспорт списка голосующих (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Здесь показано, кто имел право голоса. Сведения о том, проголосовал ли каждый участник, отображаются только после того, как проголосуют не менее %{count} человек.
     see_votes_if_quorum_reached: Если голосование закрыто и кворум достигнут, вы увидите, кто отдал свой голос.
@@ -3210,6 +3221,7 @@ ru:
     voted: Проголосовал(а)
     not_voted: Не проголосовал(а)
     email_addresses_only_for_group_admins: Адреса электронной почты отображаются только администраторам групп.
+    participation_status_and_weights_require_min_votes: Здесь показано, кто имел право голоса. Статус участия и вес голоса каждого показываются только когда проголосуют не менее %{count} человек.
   comment_reply_form:
     aria_label: Добавить ответ
   discussion_template:

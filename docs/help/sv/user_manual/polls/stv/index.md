@@ -13,7 +13,7 @@ sections:
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
   share-an-outcome: fb4f8a3fd4f4322a
-  exporting-ballots: 582555dd13633bf0
+  exporting-ballots: e8609ddd8913e9c6
 generated:
   introduction: a30635298ef79297
   when-to-use-stv: d01b21732cfe66c4
@@ -28,14 +28,14 @@ generated:
   elected-candidates: 76e70f927d35c6f1
   round-by-round-details: fff210e6f1c179cc
   share-an-outcome: ebdd0ab624120c4d
-  exporting-ballots: bec691960a098ba1
+  exporting-ballots: 981b8f0edc364426
 title: Val
 title_source: 4e5c805d417e4c1e
 title_generated: 9845196bfdd634f5
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -194,4 +194,4 @@ Dela en slutsats när valet stängs. Ange vilka som har valts och när deras upp
 
 ## Exportera valsedlar
 
-När valet har stängts kan personer som har tillgång till resultaten exportera valsedlarna i BLT-format för en oberoende omräkning eller granskning. Exporten innehåller kandidatrangordningar och slår ihop identiska rangordningar till en enda rad med antalet valsedlar. För anonyma val innehåller den inga väljaridentiteter, valsedelsidentifierare, inlämningstidpunkter eller uppgifter om i vilken ordning valsedlarna lämnades in.
+När valet har stängts kan personer som har tillgång till resultaten exportera valsedlarna i BLT-format för en oberoende omräkning eller granskning. Exporten innehåller kandidatrangordningar och slår ihop identiska rangordningar till en enda rad med antalet valsedlar. För anonyma val innehåller den inga väljaridentiteter, valsedelsidentifierare, inlämningstidpunkter eller uppgifter om i vilken ordning valsedlarna lämnades in. Se [Granska omröstningsresultat](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) för hur du kombinerar röstlängden och BLT-exporten vid en granskning.

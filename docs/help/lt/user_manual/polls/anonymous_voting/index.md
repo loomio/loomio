@@ -5,8 +5,8 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 7cb4073c2a819582
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -23,8 +23,8 @@ generated:
   while-voting-is-open: acd5c89a62f35fe8
   votes-cannot-be-changed: ef13382e9084667e
   why-anonymous-votes-do-not-have-reasons: '0964036291bf4edd'
-  results-and-exports: 503108716d7cfb20
-  participation-verification: 243e02dad4495170
+  results-and-exports: d79c148edc22392f
+  participation-verification: 5af578ab39ee0c1f
   reminders: e5344614e9b52224
   what-coordinators-and-administrators-can-see: 53c9d4baf88e32f0
   limits-of-anonymous-voting: eacce02a548cdbf0
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 98df6e37cb94228b
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -114,7 +114,7 @@ Dalyviai vis tiek gali aptarti apklausą jos gijoje. Tie komentarai yra įprasti
 
 Uždarius apklausą, „Loomio“ apskaičiuoja rezultatus iš atskirtų balsų ir parodo tam apklausos tipui skirtas sumas.
 
-„Loomio“ neskelbia balsų ID, pateikimo tvarkos ar pateikimo laiko. Apklausų eksportuose yra tik apibendrinti rezultatai, o ne po eilutę kiekvienam balsui. Vienintelė išimtis – uždaryti STV rinkimai, kuriuos galima eksportuoti BLT formatu perskaičiavimui. BLT eksporte pateikiami kandidatų reitingai (sugrupuoti, kai keli biuleteniai sutampa) be balsuotojų tapatybių ar biuletenių metaduomenų.
+„Loomio“ neskelbia balsų ID, pateikimo tvarkos ar pateikimo laiko. Apklausų CSV ir XLSX eksportuose yra apibendrinti rezultatai ir teisę balsuoti turinčių balsuotojų dalyvavimo sąrašas, o ne po eilutę kiekvienam balsui. Vienintelė išimtis – uždaryti STV rinkimai, kuriuos taip pat galima eksportuoti BLT formatu perskaičiavimui. BLT eksporte pateikiami kandidatų reitingai (sugrupuoti, kai keli biuleteniai sutampa) be balsuotojų tapatybių ar biuletenių metaduomenų. Žr. [Apklausos rezultatų auditas](/en/user_manual/polls/auditing_results), kur pateiktos nuoseklios patikrinimo instrukcijos.
 
 Kai anoniminėje apklausoje taip pat įjungtas [svertinis balsavimas](/en/user_manual/polls/weighted_voting), prieš prasidedant balsavimui skiltyje **Tvarkyti balsuotojus** gali koreguoti individualius svorius arba pašalinti balsuotojus. Prasidėjus balsavimui, balsų svoriai užrakinami visam laikui, o kiekvienas pateiktas balsas pridedamas tiesiogiai prie kiekvienos parinkties svertinių sumų, užuot saugojus jį kaip atskirą biuletenį; visi balsuotojai, pridėti vykstant balsavimui, gauna savo dabartinį grupės balso svorį (arba `1`, jei nėra grupės nariai). Uždarius apklausą, rezultatuose rodomos tik svertinės sumos, be balsuotojų skaičiaus prie kiekvienos parinkties.
 
@@ -130,7 +130,7 @@ Pasirink **Peržiūrėti balsus**, kad pamatytum sąrašą. Jame visada rodoma, 
 
 ![Dalyvavimo sąrašas „Peržiūrėti balsus“ uždarytoje anoniminėje apklausoje, rodantis teisę turinčius balsuotojus neatskleidžiant jų pasirinkimų](anonymous_view_votes.png)
 
-Grupės nariai ir apklausos balsuotojai taip pat mato, kada kiekvienas asmuo prisijungė prie grupės ir kas jį pakvietė. Grupės administratoriai taip pat mato el. pašto adresus, kad galėtų atskirti žmones tuo pačiu vardu. Svertinėse anoniminėse apklausose administratoriai mato kiekvieno balsuotojo svorį, o kiekvienas balsuotojas mato savo svorį.
+Grupės nariai ir apklausos balsuotojai taip pat mato, kada kiekvienas asmuo prisijungė prie grupės ir kas jį pakvietė. Grupės administratoriai taip pat mato el. pašto adresus, kad galėtų atskirti žmones tuo pačiu vardu. Uždarytose svertinėse anoniminėse apklausose, pasiekus dalyvavimo slenkstį, grupės nariai, apklausos balsuotojai ir apklausos administratoriai mato kiekvieno balsuotojo užrakintą svorį, kad bet kuris grupės narys galėtų patikrinti svertines sumas; nepasiekus šio slenksčio, kiekvienas balsuotojas mato tik savo svorį.
 
 Kadangi visi, matantys rezultatus, mato ir kas balsavo, vienpusis rezultatas gali atskleisti, kaip žmonės balsavo. Pavyzdžiui, jei kiekvienas balsas yra „Pritariu“, vadinasi, pritarė visi balsavusieji.
 

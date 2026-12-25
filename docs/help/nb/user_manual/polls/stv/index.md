@@ -13,7 +13,7 @@ sections:
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
   share-an-outcome: fb4f8a3fd4f4322a
-  exporting-ballots: 582555dd13633bf0
+  exporting-ballots: e8609ddd8913e9c6
 generated:
   introduction: 8a1d1320a2886123
   when-to-use-stv: 2db70ed5a5707b4b
@@ -28,14 +28,14 @@ generated:
   elected-candidates: 6048ef8cdbb7ca4b
   round-by-round-details: 71d1cafa5ae5889c
   share-an-outcome: '0158a377653ca643'
-  exporting-ballots: 5791e698885f477b
+  exporting-ballots: 3ef2208b286164d0
 title: Valg
 title_source: 4e5c805d417e4c1e
 title_generated: d0e504e5e106b98e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -194,4 +194,4 @@ Del en konklusjon når valget lukkes. Oppgi navnene på dem som er valgt, og nå
 
 ## Eksporter stemmesedler
 
-Etter at valget er lukket, kan personer som har tilgang til resultatene, eksportere stemmesedlene i BLT-format for en uavhengig omtelling eller kontroll. Eksporten inneholder rangeringer av kandidater og samler identiske rangeringer i én rad med antall stemmesedler. Ved anonyme valg inneholder den verken velgernes identitet, identifikatorer for stemmesedlene, innsendingstidspunkter eller innsendingsrekkefølge.
+Etter at valget er lukket, kan personer som har tilgang til resultatene, eksportere stemmesedlene i BLT-format for en uavhengig omtelling eller kontroll. Eksporten inneholder rangeringer av kandidater og samler identiske rangeringer i én rad med antall stemmesedler. Ved anonyme valg inneholder den verken velgernes identitet, identifikatorer for stemmesedlene, innsendingstidspunkter eller innsendingsrekkefølge. Se [Kontrollere avstemningsresultater](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) for hvordan du kombinerer velgerlisten og BLT-eksporten i en kontroll.

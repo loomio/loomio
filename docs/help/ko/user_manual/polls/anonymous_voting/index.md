@@ -5,8 +5,8 @@ sections:
   while-voting-is-open: 773cce0aefa7c05f
   votes-cannot-be-changed: 3a99e6c3f48e10ee
   why-anonymous-votes-do-not-have-reasons: 4027d6c1fbf4d29c
-  results-and-exports: 7cb4073c2a819582
-  participation-verification: 8ece446d5acb8a61
+  results-and-exports: 54ec14dcdb1ca9a3
+  participation-verification: e7bfa5263dde4a0b
   reminders: f711a180ae7c948f
   what-coordinators-and-administrators-can-see: d873cd48677fc324
   limits-of-anonymous-voting: 63bad9a15d9c04f2
@@ -23,8 +23,8 @@ generated:
   while-voting-is-open: aad1bf7309c962b0
   votes-cannot-be-changed: 4e735f220657e877
   why-anonymous-votes-do-not-have-reasons: 4ab5dbde015fef23
-  results-and-exports: 44313a5c51cead2d
-  participation-verification: f676f3320c19e141
+  results-and-exports: 073d08dbdf687345
+  participation-verification: f495b3800bc5916c
   reminders: eb4b0576d62ead45
   what-coordinators-and-administrators-can-see: 3ea357f846329b0b
   limits-of-anonymous-voting: 7006765e8d56e155
@@ -40,8 +40,8 @@ title_source: 1bc4567506ad4d51
 title_generated: 3e2363e2c990f607
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-23'
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+  'on': '2026-12-26'
+source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
 source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 ---
 
@@ -114,7 +114,7 @@ source_file: docs/help/en/user_manual/polls/anonymous_voting/index.md
 
 투표가 마감되면 Loomio는 참여 기록과 분리된 표를 바탕으로 결과를 계산하고 해당 투표 유형의 합계를 표시합니다.
 
-Loomio는 표의 ID, 제출 순서, 제출 시각을 공개하지 않습니다. 투표 내보내기에는 표마다 개별 행을 제공하는 대신 집계 결과만 포함합니다. 유일한 예외는 마감된 단기이양식 선거로, 재집계를 위해 BLT 형식으로 내보낼 수 있습니다. BLT 내보내기에는 후보자 선호 순위가 나열되며, 여러 표의 순위가 같으면 하나로 묶습니다. 투표자의 신원이나 표의 메타데이터는 포함되지 않습니다.
+Loomio는 표의 ID, 제출 순서, 제출 시각을 공개하지 않습니다. 투표 CSV 및 XLSX 내보내기에는 표마다 개별 행을 제공하는 대신 집계 결과와 투표 자격이 있는 사람의 참여 명부가 포함됩니다. 유일한 예외는 마감된 단기이양식 선거로, 재집계를 위해 BLT 형식으로 내보낼 수 있습니다. BLT 내보내기에는 후보자 선호 순위가 나열되며, 여러 표의 순위가 같으면 하나로 묶습니다. 투표자의 신원이나 표의 메타데이터는 포함되지 않습니다. 단계별 검증 방법은 [투표 결과 감사](/en/user_manual/polls/auditing_results)를 참고하세요.
 
 익명 투표에서 [가중 투표](/en/user_manual/polls/weighted_voting)도 함께 사용하면 투표가 시작되기 전에 **투표자 관리**에서 개별 가중치를 조정하거나 투표자를 삭제할 수 있습니다. 투표가 시작되면 투표 가중치는 영구적으로 고정되며, 각 제출 내용은 개별 표로 저장되지 않고 각 선택지의 가중 합계에 바로 더해집니다. 투표가 진행되는 동안 추가된 투표자는 현재 그룹 투표 가중치(그룹 멤버가 아닌 경우 `1`)를 받습니다. 투표가 마감되면 결과에는 선택지별 투표자 수 없이 가중 합계만 표시됩니다.
 
@@ -130,7 +130,7 @@ Loomio는 표의 ID, 제출 순서, 제출 시각을 공개하지 않습니다. 
 
 ![선택 내용을 공개하지 않고 투표 자격이 있는 사람을 보여 주는 마감된 익명 투표의 표 보기 참여자 목록](anonymous_view_votes.png)
 
-그룹 멤버와 해당 투표의 투표자는 각 사람이 그룹에 가입한 시점과 초대한 사람도 확인할 수 있습니다. 그룹 관리자는 이름이 같은 사람을 구별할 수 있도록 이메일 주소도 확인할 수 있습니다. 가중 익명 투표에서는 관리자가 모든 투표자의 가중치를 확인할 수 있으며, 각 투표자는 자신의 가중치를 확인할 수 있습니다.
+그룹 멤버와 해당 투표의 투표자는 각 사람이 그룹에 가입한 시점과 초대한 사람도 확인할 수 있습니다. 그룹 관리자는 이름이 같은 사람을 구별할 수 있도록 이메일 주소도 확인할 수 있습니다. 마감된 가중 익명 투표에서는 참여 기준이 충족되면 그룹 멤버, 해당 투표의 투표자, 투표 관리자 모두가 모든 투표자의 고정된 가중치를 볼 수 있으므로 그룹 내 누구나 가중 합계를 검증할 수 있습니다. 해당 기준에 미달하면 각 투표자는 자신의 가중치만 볼 수 있습니다.
 
 결과를 볼 수 있는 모든 사람이 누가 투표했는지도 확인할 수 있으므로, 결과가 한쪽으로만 나오면 각 사람이 어떻게 투표했는지 드러날 수 있습니다. 예를 들어 모든 표가 동의라면 투표한 모든 사람이 동의한 것입니다.
 

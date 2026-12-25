@@ -2491,6 +2491,13 @@ sv:
     stance: Rösta
     participation_records_restricted: Du kan se vilka som deltog efter att omröstningen avslutats
     vote_weight: Röstvikt %{weight}
+    voters_summary_label: Väljare
+    vote_weight_summary_label: Röstvikt
+    issued_cast_uncast: "%{issued} utfärdade · %{cast} avgivna · %{uncast} har inte röstat"
+    none_of_the_above_weight: "(%{weight} inget av ovanstående)"
+    added_after_open_count: "%{count} tillagda efter att röstningen öppnade"
+    added_after_open: Tillagd efter öppning
+    how_to_audit_results: Granska resultat
   poll_common_set_outcome_panel:
     enter_outcome: Ange slutsats
     poll_type: Denna %{poll_type} har stängts. Ta dig tid att överväga resultaten och dela sedan ett resultat så att folk vet vad som kommer att hända härnäst.
@@ -2629,6 +2636,7 @@ sv:
     pct_of_assigned_vote_weight_must_participate: "%{pct}% av den totala tilldelade röstvikten måste delta"
     more_than_pct_of_eligible_vote_weight_must_participate: Mer än %{pct}% av de röstberättigades röstvikt måste delta
     more_than_pct_of_eligible_voters_must_participate: Mer än %{pct}% av de röstberättigade måste delta
+    pct_vote_weight_participation_totals: "%{num} av %{total} avgivna röster · %{weight_cast} av %{weight_eligible} röstvikt (%{pct}%)"
   poll_meeting_chart_panel:
     total: Totalt
   poll_remove_vote:
@@ -3204,6 +3212,9 @@ sv:
     add_voters_before_opening: Lägg till minst en väljare innan du öppnar omröstningen
     voting_opened: Omröstningen har öppnat
     voting_scheduled: Omröstningen är schemalagd
+    total_issued_vote_weight: 'Total röstvikt: %{weight}'
+    export_voters_xlsx: Exportera röstlängd (XLSX)
+    export_voters_csv: Exportera röstlängd (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Detta visar vilka som var röstberättigade. Om varje person har röstat visas endast när minst %{count} personer har röstat.
     see_votes_if_quorum_reached: Om omröstningen har avslutats och beslutsmässighet uppnåtts ser du vem som avgav en röst.
@@ -3218,6 +3229,7 @@ sv:
     voted: Röstade
     not_voted: Röstade inte
     email_addresses_only_for_group_admins: E-postadresser visas endast för gruppadministratörer
+    participation_status_and_weights_require_min_votes: Detta visar vem som var röstberättigad. Om varje person har röstat och individuella röstvikter visas först när minst %{count} personer har röstat.
   comment_reply_form:
     aria_label: Lägg till ett svar
   discussion_template:

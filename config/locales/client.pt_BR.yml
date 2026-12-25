@@ -2529,6 +2529,13 @@ pt_BR:
     stance: Voto
     participation_records_restricted: Você poderá ver quem participou após o encerramento da votação
     vote_weight: Peso do voto %{weight}
+    voters_summary_label: Eleitores
+    vote_weight_summary_label: Peso do voto
+    issued_cast_uncast: "%{issued} emitidos · %{cast} registrados · %{uncast} não votaram"
+    none_of_the_above_weight: "(%{weight} nenhuma das opções acima)"
+    added_after_open_count: "%{count} adicionados após a abertura da votação"
+    added_after_open: Adicionado após a abertura
+    how_to_audit_results: Auditar resultados
   poll_common_set_outcome_panel:
     enter_outcome: Digite a conclusão
     poll_type: Esta %{poll_type} foi encerrada. Reserve um tempo para considerar os resultados e, em seguida, compartilhe uma conclusão para que as pessoas saibam o que acontecerá a seguir.
@@ -2667,6 +2674,7 @@ pt_BR:
     pct_of_assigned_vote_weight_must_participate: "%{pct}% do peso total atribuído aos votos deve participar"
     more_than_pct_of_eligible_vote_weight_must_participate: Mais de %{pct}% do peso dos votos elegíveis deve participar
     more_than_pct_of_eligible_voters_must_participate: Mais de %{pct}% dos eleitores elegíveis devem participar
+    pct_vote_weight_participation_totals: "%{num} de %{total} votos registrados · %{weight_cast} de %{weight_eligible} de peso do voto (%{pct}%)"
   poll_meeting_chart_panel:
     total: Total
   poll_remove_vote:
@@ -3241,6 +3249,9 @@ pt_BR:
     add_voters_before_opening: Adicione pelo menos um eleitor antes de abrir a votação
     voting_opened: Votação aberta
     voting_scheduled: Votação agendada
+    total_issued_vote_weight: 'Peso total dos votos: %{weight}'
+    export_voters_xlsx: Exportar lista de eleitores (XLSX)
+    export_voters_csv: Exportar lista de eleitores (CSV)
   poll_receipts_page:
     participation_status_requires_min_votes: Isso mostra quem tinha direito a voto. A informação sobre se cada pessoa votou só é exibida quando pelo menos %{count} pessoas tiverem votado.
     see_votes_if_quorum_reached: Se a votação for encerrada e o quórum for atingido, você verá quem votou.
@@ -3255,6 +3266,7 @@ pt_BR:
     voted: Votou
     not_voted: Não votou
     email_addresses_only_for_group_admins: Os endereços de e-mail são exibidos apenas para os administradores do grupo.
+    participation_status_and_weights_require_min_votes: Isso mostra quem estava elegível. Se cada pessoa votou e o peso do voto individual só aparecem quando pelo menos %{count} pessoas votarem.
   comment_reply_form:
     aria_label: Adicionar uma resposta
   discussion_template:

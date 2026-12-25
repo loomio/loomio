@@ -45,6 +45,10 @@ class PollSerializer < ApplicationSerializer
              :title,
              :vote_count_uncast,
              :vote_count_eligible,
+             :vote_weight_eligible,
+             :vote_weight_cast,
+             :vote_weight_uncast,
+             :vote_weight_none_of_the_above,
              :stance_reason_required,
              :versions_count,
              :points_per_voter,
@@ -114,6 +118,10 @@ class PollSerializer < ApplicationSerializer
     :title,
     :vote_count_uncast,
     :vote_count_eligible,
+    :vote_weight_eligible,
+    :vote_weight_cast,
+    :vote_weight_uncast,
+    :vote_weight_none_of_the_above,
     :stance_reason_required,
     :versions_count,
     :meeting_duration,
@@ -159,46 +167,86 @@ class PollSerializer < ApplicationSerializer
   end
 
   # Optional response-scoped weights; calculations query live sums without a cache.
-  def vote_weight_eligible
+  def cached_vote_weight_eligible
     return unless object.weighted_voting?
 
-    cache_fetch(:vote_weight_eligible_by_poll_id, object.id) { nil }
+    cache_fetch(:vote_weight_eligible_by_poll_id, object.id) { object.vote_weight_eligible }
+  end
+
+  def cached_vote_weight_cast
+    return unless object.weighted_voting?
+
+    cache_fetch(:vote_weight_cast_by_poll_id, object.id) { object.vote_weight_cast }
+  end
+
+  def cached_vote_weight_uncast
+    return unless object.weighted_voting?
+
+    cache_fetch(:vote_weight_uncast_by_poll_id, object.id) { object.vote_weight_uncast }
+  end
+
+  def cached_vote_weight_none_of_the_above
+    return unless object.weighted_voting?
+
+    cache_fetch(:vote_weight_none_of_the_above_by_poll_id, object.id) { object.vote_weight_none_of_the_above }
+  end
+
+  def vote_weight_eligible
+    return if object.discarded_at
+
+    PollService.result_number(cached_vote_weight_eligible)
+  end
+
+  def include_vote_weight_eligible?
+    object.weighted_voting?
   end
 
   def vote_weight_cast
-    return unless object.weighted_voting?
+    return if object.discarded_at
 
-    cache_fetch(:vote_weight_cast_by_poll_id, object.id) { nil }
+    PollService.result_number(cached_vote_weight_cast)
+  end
+
+  def include_vote_weight_cast?
+    object.weighted_voting? && participation_visible?
   end
 
   def vote_weight_uncast
-    return unless object.weighted_voting?
+    return if object.discarded_at
 
-    cache_fetch(:vote_weight_uncast_by_poll_id, object.id) { nil }
+    PollService.result_number(cached_vote_weight_uncast)
+  end
+
+  def include_vote_weight_uncast?
+    object.weighted_voting? && participation_visible?
   end
 
   def vote_weight_none_of_the_above
-    return unless object.weighted_voting?
+    return if object.discarded_at
 
-    cache_fetch(:vote_weight_none_of_the_above_by_poll_id, object.id) { nil }
+    PollService.result_number(cached_vote_weight_none_of_the_above)
+  end
+
+  def include_vote_weight_none_of_the_above?
+    object.weighted_voting? && object.show_none_of_the_above? && participation_visible? && results_visible?
   end
 
   def participation_pct
     return if object.discarded_at
 
-    object.participation_pct(vote_weight_eligible: vote_weight_eligible, vote_weight_cast: vote_weight_cast)
+    object.participation_pct(vote_weight_eligible: cached_vote_weight_eligible, vote_weight_cast: cached_vote_weight_cast)
   end
 
   def quorum_threshold
-    object.quorum_threshold(vote_weight_eligible: vote_weight_eligible)
+    object.quorum_threshold(vote_weight_eligible: cached_vote_weight_eligible)
   end
 
   def quorum_shortfall
-    object.quorum_shortfall(vote_weight_eligible: vote_weight_eligible, vote_weight_cast: vote_weight_cast)
+    object.quorum_shortfall(vote_weight_eligible: cached_vote_weight_eligible, vote_weight_cast: cached_vote_weight_cast)
   end
 
   def quorum_reached
-    object.quorum_reached?(vote_weight_eligible: vote_weight_eligible, vote_weight_cast: vote_weight_cast)
+    object.quorum_reached?(vote_weight_eligible: cached_vote_weight_eligible, vote_weight_cast: cached_vote_weight_cast)
   end
 
   def include_quorum_reached?
@@ -213,9 +261,9 @@ class PollSerializer < ApplicationSerializer
       object, poll_options,
       voter_ids_uncast: voter_ids_uncast,
       voter_ids_none_of_the_above: voter_ids_none_of_the_above,
-      vote_weight_eligible: vote_weight_eligible,
-      vote_weight_uncast: vote_weight_uncast,
-      vote_weight_none_of_the_above: vote_weight_none_of_the_above
+      vote_weight_eligible: cached_vote_weight_eligible,
+      vote_weight_uncast: cached_vote_weight_uncast,
+      vote_weight_none_of_the_above: cached_vote_weight_none_of_the_above
     )
   end
 
