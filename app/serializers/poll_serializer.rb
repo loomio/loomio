@@ -167,33 +167,28 @@ class PollSerializer < ApplicationSerializer
   end
 
   # Optional response-scoped weights; calculations query live sums without a cache.
-  # Memoize per serializer instance so uncached serialization does not repeat SUM queries.
   def cached_vote_weight_eligible
     return unless object.weighted_voting?
-    return @cached_vote_weight_eligible if defined?(@cached_vote_weight_eligible)
 
-    @cached_vote_weight_eligible = cache_fetch(:vote_weight_eligible_by_poll_id, object.id) { object.vote_weight_eligible }
+    cache_fetch(:vote_weight_eligible_by_poll_id, object.id) { object.vote_weight_eligible }
   end
 
   def cached_vote_weight_cast
     return unless object.weighted_voting?
-    return @cached_vote_weight_cast if defined?(@cached_vote_weight_cast)
 
-    @cached_vote_weight_cast = cache_fetch(:vote_weight_cast_by_poll_id, object.id) { object.vote_weight_cast }
+    cache_fetch(:vote_weight_cast_by_poll_id, object.id) { object.vote_weight_cast }
   end
 
   def cached_vote_weight_uncast
     return unless object.weighted_voting?
-    return @cached_vote_weight_uncast if defined?(@cached_vote_weight_uncast)
 
-    @cached_vote_weight_uncast = cache_fetch(:vote_weight_uncast_by_poll_id, object.id) { object.vote_weight_uncast }
+    cache_fetch(:vote_weight_uncast_by_poll_id, object.id) { object.vote_weight_uncast }
   end
 
   def cached_vote_weight_none_of_the_above
     return unless object.weighted_voting?
-    return @cached_vote_weight_none_of_the_above if defined?(@cached_vote_weight_none_of_the_above)
 
-    @cached_vote_weight_none_of_the_above = cache_fetch(:vote_weight_none_of_the_above_by_poll_id, object.id) { object.vote_weight_none_of_the_above }
+    cache_fetch(:vote_weight_none_of_the_above_by_poll_id, object.id) { object.vote_weight_none_of_the_above }
   end
 
   def vote_weight_eligible
