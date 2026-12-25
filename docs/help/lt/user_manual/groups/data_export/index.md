@@ -1,36 +1,36 @@
 ---
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: b7d693dce513fe95
-  export-data: 3937c15fd6985ffc
+  export-data: 8406a0e455111db9
   export-group-data-as-csv: d399694322f69014
-  export-group-data-as-html: 291fd7123891e694
+  export-group-data-as-html: 5c05bf0aed897957
   export-group-data-as-json: 79679286272cbcd3
   import-your-group-data-on-another-loomio-server: 2fba48b84ed4348a
   export-members-as-csv: 44c1c3a41be765db
   export-polls-as-csv: 9b2f73c714ca0979
   export-group-data-as-xlsx: 04f7903e86d4a3e9
   what-group-exports-exclude: 2d8762a815038422
-  export-individual-poll: 41a3966da29fae2a
+  export-individual-poll: 3d1f466a5733a456
 title: Duomenų eksportavimas
 title_source: 29049648f87b87f5
 title_generated: c03ec434135ec44c
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,7 +68,7 @@ Grupės duomenis gali eksportuoti tik grupės administratorius. Grupės puslapyj
 | **Apklausos (CSV)** | Vienas `.csv` failas | Peržiūrėti apklausų, dalyvavimo skaičių, nustatymų ir išvadų sprendimų registrą |
 | **Visi grupės duomenys (XLSX)** | Viena `.xlsx` darbaknygė (7 skirtukai) | Atidaryti visas grupės lenteles programose „LibreOffice“, „Google Sheets“, „Numbers“ arba „Excel“ neišskleidžiant archyvo |
 | **Visi grupės duomenys (CSV zip)** | `.zip` archyvas su vienu `.csv` failu kiekvienai lentelei | Analizuoti visą grupės istoriją scenarijuose arba skaičiuoklėse be langelio ilgio apribojimo |
-| **HTML** | Vienas `.html` failas | Išsaugoti skaitomą naršyklės archyvą su savo grupės diskusijomis ir apklausomis |
+| **HTML (zip)** | Susietų `.html` puslapių `.zip` archyvas | Naršyti savo grupę, pogrupius, gijas, apklausas ir narius neprisijungus prie interneto žiniatinklio naršyklėje arba spausdinti puslapius |
 | **JSON** | Vienas `.json` failas | Perkelti savo grupę į savarankiškai prižiūrimą „Loomio“ serverį arba pasidaryti pilną atsarginę kopiją |
 
 <!-- translation-section: export-members-as-csv -->
@@ -132,9 +132,17 @@ Pasirink **Eksportuoti visus grupės duomenis CSV formatu (zip)**, kad paruoštu
 
 <!-- translation-section: export-group-data-as-html -->
 
-### Eksportuoti grupės duomenis HTML formatu
+### Eksportuoti grupės archyvą HTML formatu (zip)
 
-Pasirink **Eksportuoti grupės duomenis HTML formatu**, kad fone sukurtum vieną skaitomą HTML archyvą. Kai failas bus paruoštas, „Loomio“ el. paštu atsiųs tau vieną savaitę galiojančią atsisiuntimo nuorodą. Failą gali atidaryti neprisijungęs prie interneto bet kurioje žiniatinklio naršyklėje.
+Pasirink **Eksportuoti grupės duomenis HTML formatu**, kad fone sukurtum neprisijungus naršomą savo grupės HTML archyvą. Kai jis bus paruoštas, „Loomio“ el. paštu atsiųs tau vieną savaitę galiojančią atsisiuntimo nuorodą.
+
+Išskleisk atsisiųstą failą ir atidaryk `index.html` bet kurioje žiniatinklio naršyklėje. Archyvas atspindi tavo grupės išdėstymą su susietais puslapiais:
+
+- Pagrindinei grupei ir kiekvienam įtrauktam pogrupiui su skirtukais ir momentiniu filtravimu **Gijos**, **Apklausos**, **Nariai** ir **Pogrupiai**
+- Kiekvienai išsaugotai diskusijų gijai (`threads/`), įskaitant visą jos nesuskirstytą į puslapius veiklos srautą, komentarus, įterptus apklausų rezultatus ir nuorodas į kiekvieną apklausą
+- Kiekvienai eksportuojamai apklausai (`polls/`), kurioje rodomos balsavimo taisyklės, rezultatai, išvados, atskiri balsai ir priežastys (neanoniminėms apklausoms) bei komentarai atskirose apklausose
+
+Archyvo puslapiuose naudojamas tas pats spausdinimui pritaikytas išdėstymas, kurį gauni pasirinkus **Spausdinti** gijoje arba apklausoje programoje „Loomio“. Narių el. pašto adresai į narių sąrašą neįtraukiami.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ Siekiant apsaugoti narių privatumą ir balsavimo sąžiningumą, į grupės eks
 
 ## Eksportuoti atskirą apklausą
 
-Norėdamas eksportuoti išsamius vienos apklausos rezultatus ir kiekvieną balsą, atidaryk apklausos veiksmų meniu (`...`) ir pasirink **Eksportuoti rezultatus (XLSX)** arba **Eksportuoti rezultatus (CSV)**. Kiekvienas, kuris gali matyti apklausą, gali ją eksportuoti, kai tik jos rezultatai tampa prieinami; apklausas, kuriose nustatyta slėpti rezultatus iki balsavimo pabaigos, galima eksportuoti tik jas uždarius.
+Jei nori eksportuoti išsamius vienos apklausos rezultatus ir kiekvieną balsą, atidaryk apklausos veiksmų meniu (`...`) ir pasirink **Spausdinti**, **Eksportuoti rezultatus (XLSX)** arba **Eksportuoti rezultatus (CSV)**. Kiekvienas, kas gali matyti apklausą, gali ją atsispausdinti, ir kiekvienas, kas gali ją matyti, gali eksportuoti XLSX arba CSV failą, kai tik jos rezultatai tampa prieinami; apklausose, kuriose nustatyta slėpti rezultatus iki balsavimo pabaigos, rezultatai ir balsai slepiami, kol apklausa uždaroma.
 
 **Eksportuoti rezultatus (XLSX)** iškart atsisiunčia vieną `.xlsx` darbaknygę su trimis aiškiais skirtukais:
 

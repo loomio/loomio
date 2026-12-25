@@ -20,7 +20,7 @@ class Views::Chatbot::Matrix::Results < Views::Chatbot::Base
           render Views::Chatbot::Matrix::Simple.new(poll: @poll, recipient: @recipient)
         end
       else
-        h5 { t('poll_common_action_panel.results_hidden_until_closed') }
+        h5 { t(@poll.results_hidden_key) }
       end
     end
 

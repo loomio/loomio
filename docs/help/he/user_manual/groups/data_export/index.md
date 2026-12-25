@@ -1,34 +1,34 @@
 ---
 title: ייצוא נתונים
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 8e647495e44bcafd
-  export-data: a58278d3cd9f4371
+  export-data: d7389d69211f4ab9
   export-group-data-as-csv: 2f913b82e3681c77
-  export-group-data-as-html: 6fbe6d765581fed5
+  export-group-data-as-html: 678ebd2667d71a77
   export-group-data-as-json: d18c62cca58ca872
   import-your-group-data-on-another-loomio-server: fd21c288c0671154
   export-members-as-csv: 36dd698d6a983e26
   export-polls-as-csv: e50e04cca400506c
   export-group-data-as-xlsx: 9d45853081e1f955
   what-group-exports-exclude: f678d7f89928a5b5
-  export-individual-poll: fb15142800279b7c
+  export-individual-poll: 7cb319881bd078db
 title_source: 29049648f87b87f5
 title_generated: 5a4d0da747307b8b
 ---
@@ -68,7 +68,7 @@ Loomio מכינה את ייצוא הנתונים ברקע ושולחת בדוא�
 | **סקרים (CSV)** | קובץ `.csv` יחיד | סקירת יומן החלטות של סקרים, מספרי משתתפים, הגדרות ומסקנות |
 | **כל נתוני הקבוצה (XLSX)** | חוברת עבודה יחידה של `.xlsx` (7 לשוניות) | פתיחת כל טבלאות הקבוצה ב־LibreOffice, Google Sheets, Numbers או Excel ללא חילוץ קבצים |
 | **כל נתוני הקבוצה (CSV zip)** | קובץ `.zip` הכולל קובץ `.csv` אחד לכל טבלה | ניתוח ההיסטוריה המלאה של הקבוצה בסקריפטים או בגיליונות אלקטרוניים ללא מגבלת אורך תא |
-| **HTML** | קובץ `.html` יחיד | שמירת ארכיון קריא בדפדפן של הדיונים והסקרים של הקבוצה |
+| **HTML (zip)** | קובץ `.zip` של דפי `.html` מקושרים | עיון בקבוצה, בתת־הקבוצות, בשרשורים, בסקרים ובחברים במצב לא מקוון בדפדפן אינטרנט או הדפסת דפים |
 | **JSON** | קובץ `.json` יחיד | העברת הקבוצה לשרת Loomio באירוח עצמי או יצירת גיבוי מלא |
 
 <!-- translation-section: export-members-as-csv -->
@@ -132,9 +132,17 @@ Loomio מכינה את ייצוא הנתונים ברקע ושולחת בדוא�
 
 <!-- translation-section: export-group-data-as-html -->
 
-### ייצוא נתוני קבוצה כ-HTML
+### ייצוא ארכיון הקבוצה כ־HTML (zip)
 
-יש לבחור **ייצוא נתוני קבוצה כ-HTML** כדי ליצור ברקע ארכיון HTML קריא יחיד. כשהקובץ מוכן, Loomio שולחת בדוא״ל קישור להורדה התקף למשך שבוע אחד. ניתן לפתוח את הקובץ במצב לא מקוון בכל דפדפן אינטרנט.
+יש לבחור **ייצוא נתוני קבוצה כ-HTML** כדי ליצור ברקע ארכיון HTML לא מקוון של הקבוצה הניתן לעיון. כשהקובץ מוכן, Loomio שולחת בדוא״ל קישור להורדה התקף למשך שבוע אחד.
+
+יש לחלץ את הקובץ שהורד ולפתוח את `index.html` בכל דפדפן אינטרנט. הארכיון משקף את פריסת הקבוצה עם דפים מקושרים עבור:
+
+- הקבוצה הראשית וכל תת־קבוצה הכלולה בייצוא, עם לשוניות וסינון חי עבור **שרשורים**, **סקרים**, **חברים** ו**תת-קבוצות**
+- כל שרשור דיון שנשמר (`threads/`), כולל רצף הפעילות המלא שלו ללא חלוקה לעמודים, תגובות, תוצאות סקרים מוטמעות וקישורים לכל סקר
+- כל סקר הניתן לייצוא (`polls/`), המציג כללי הצבעה, תוצאות, מסקנות, הצבעות בודדות ונימוקים (בסקרים שאינם אנונימיים), ותגובות בסקרים עצמאיים
+
+הדפים בארכיון משתמשים באותה פריסה מוכנה להדפסה המתקבלת בבחירת **הדפס** בשרשור או בסקר ב־Loomio. כתובות הדוא״ל של החברים מושמטות ממדריך החברים.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ Loomio מכינה את ייצוא הנתונים ברקע ושולחת בדוא�
 
 ## ייצוא סקר בודד
 
-כדי לייצא תוצאות מפורטות ואת כל ההצבעות של סקר יחיד, יש לפתוח את תפריט הפעולות של הסקר (`...`) ולבחור **ייצוא תוצאות (XLSX)** או **ייצוא תוצאות (CSV)**. כל מי שיכול לצפות בסקר יכול לייצא אותו ברגע שהתוצאות שלו זמינות; סקרים המוגדרים להסתיר תוצאות עד לסגירת ההצבעה ניתנים לייצוא רק לאחר הסגירה.
+כדי לייצא תוצאות מפורטות ואת כל ההצבעות של סקר יחיד, יש לפתוח את תפריט הפעולות של הסקר (`...`) ולבחור **הדפס**, **ייצוא תוצאות (XLSX)** או **ייצוא תוצאות (CSV)**. כל מי שיכולים לצפות בסקר יכולים להדפיס אותו, וכל מי שיכולים לצפות בו יכולים לייצא ל־XLSX או ל־CSV ברגע שהתוצאות שלו זמינות; סקרים המוגדרים להסתיר תוצאות עד לסגירת ההצבעה מסתירים תוצאות והצבעות עד לסגירה.
 
 **ייצוא תוצאות (XLSX)** מוריד מיד חוברת עבודה יחידה של `.xlsx` הכוללת שלוש לשוניות מסודרות:
 

@@ -1,36 +1,36 @@
 ---
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 64fe3247bef66674
-  export-data: '09d8de6762d5044a'
+  export-data: b59857dd157c467c
   export-group-data-as-csv: 4d7e122760cbfd8f
-  export-group-data-as-html: ca8c2b169b5de105
+  export-group-data-as-html: 12af31334f4bd740
   export-group-data-as-json: 64e6654348abb192
   import-your-group-data-on-another-loomio-server: 348f14a1d49a4307
   export-members-as-csv: 32a30ffecff56abc
   export-polls-as-csv: 9ad1b504bf898b65
   export-group-data-as-xlsx: 770c5a0f4d5d19a4
   what-group-exports-exclude: 7e47d9695463cdfe
-  export-individual-poll: 1d50f2d249517862
+  export-individual-poll: a4d650da7415de3f
 title: Datu eksports
 title_source: 29049648f87b87f5
 title_generated: 0ba86ce9b84c529d
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,7 +68,7 @@ Loomio sagatavo grupas eksportus fonā un, kad fails ir gatavs, nosūta tev e-pa
 | **Aptaujas (CSV)** | Viens `.csv` fails | Aptauju, dalības skaitu, iestatījumu un secinājumu lēmumu reģistra pārskatīšanai |
 | **Visi grupas dati (XLSX)** | Viena `.xlsx` darbgrāmata (7 cilnes) | Visu grupas tabulu atvēršanai LibreOffice, Google Sheets, Numbers vai Excel bez atarhivēšanas |
 | **Visi grupas dati (CSV zip)** | `.zip` arhīvs ar vienu `.csv` katrai tabulai | Pilnas grupas vēstures analīzei skriptos vai izklājlapās bez šūnu garuma ierobežojuma |
-| **HTML** | Viens `.html` fails | Lasāma pārlūkprogrammas arhīva saglabāšanai tavas grupas diskusijām un aptaujām |
+| **HTML (zip)** | `.zip` arhīvs ar saistītām `.html` lapām | Tavas grupas, apakšgrupu, pavedienu, aptauju un dalībnieku pārlūkošanai bezsaistē tīmekļa pārlūkprogrammā vai lapu drukāšanai |
 | **JSON** | Viens `.json` fails | Grupas pārcelšanai uz pašmitinātu Loomio serveri vai pilnas dublējumkopijas izveidei |
 
 <!-- translation-section: export-members-as-csv -->
@@ -134,7 +134,15 @@ Izvēlies **Eksportēt visus grupas datus CSV (zip) formātā**, lai sagatavotu 
 
 ### Eksportēt grupas datus HTML formātā
 
-Izvēlies **Eksportēt grupas datus HTML formātā**, lai fonā izveidotu vienu lasāmu HTML arhīvu. Kad fails ir gatavs, Loomio nosūta tev e-pastā lejupielādes saiti, kas derīga vienu nedēļu. Vari atvērt failu bezsaistē jebkurā tīmekļa pārlūkprogrammā.
+Izvēlies **Eksportēt grupas datus HTML formātā**, lai fonā izveidotu pārlūkojamu bezsaistes HTML arhīvu tavai grupai. Kad fails ir gatavs, Loomio nosūta tev e-pastā lejupielādes saiti, kas derīga vienu nedēļu.
+
+Atarhivē lejupielādēto failu un atver `index.html` jebkurā tīmekļa pārlūkprogrammā. Arhīvs atspoguļo tavas grupas izkārtojumu ar saistītām lapām:
+
+- Galvenajai grupai un katrai iekļautajai apakšgrupai ar cilnēm un tiešo filtrēšanu sadaļām **Pavedieni**, **Aptaujas**, **Dalībnieki** un **Apakšgrupas**
+- Katram saglabātajam diskusijas pavedienam (`threads/`), ieskaitot tā pilno aktivitāšu plūsmu bez lappušu dalījuma, komentārus, iegultos aptauju rezultātus un saites uz katru aptauju
+- Katrai eksportējamajai aptaujai (`polls/`), parādot balsošanas noteikumus, rezultātus, secinājumus, atsevišķās balsis un pamatojumus (neanonīmām aptaujām), kā arī komentārus patstāvīgajās aptaujās
+
+Arhīva lapās tiek izmantots tas pats drukājamais izkārtojums, ko iegūsti, izvēloties **Drukāt** pavedienā vai aptaujā Loomio. Dalībnieku e-pasta adreses dalībnieku sarakstā nav iekļautas.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ Lai aizsargātu dalībnieku privātumu un balsošanas integritāti, grupas ekspo
 
 ## Atsevišķas aptaujas eksportēšana
 
-Lai eksportētu detalizētus rezultātus un katru balsi vienai aptaujai, atver aptaujas darbību izvēlni (`...`) un izvēlies **Eksportēt rezultātus (XLSX)** vai **Eksportēt rezultātus (CSV)**. Ikviens, kurš var skatīt aptauju, var to eksportēt, tiklīdz ir pieejami tās rezultāti; aptaujas, kurām iestatīts slēpt rezultātus līdz balsošanas beigām, var eksportēt tikai pēc slēgšanas.
+Lai eksportētu detalizētus rezultātus un katru balsi vienai aptaujai, atver aptaujas darbību izvēlni (`...`) un izvēlies **Drukāt**, **Eksportēt rezultātus (XLSX)** vai **Eksportēt rezultātus (CSV)**. Ikviens, kurš var skatīt aptauju, var to izdrukāt, un ikviens, kurš to var skatīt, var eksportēt XLSX vai CSV, tiklīdz ir pieejami tās rezultāti; aptaujās, kurām iestatīts slēpt rezultātus līdz balsošanas slēgšanai, rezultāti un balsis tiek slēpti līdz slēgšanai.
 
 **Eksportēt rezultātus (XLSX)** uzreiz lejupielādē vienu `.xlsx` darbgrāmatu ar trim pārskatāmām cilnēm:
 

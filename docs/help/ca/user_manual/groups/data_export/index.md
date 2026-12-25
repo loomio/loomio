@@ -1,36 +1,36 @@
 ---
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 916eb86e90331225
-  export-data: 87326f0f2642f47b
+  export-data: 5f6856acd9c0f8f9
   export-group-data-as-csv: 27ed6aece526e3b4
-  export-group-data-as-html: 5e8ee19f6d20512d
+  export-group-data-as-html: 447110b1109e5802
   export-group-data-as-json: e82ea2060066faa6
   import-your-group-data-on-another-loomio-server: fa72278964992125
   export-members-as-csv: 3e7db36669d46cff
   export-polls-as-csv: 328344e263c07f96
   export-group-data-as-xlsx: '05966722e9c264ac'
   what-group-exports-exclude: 8da9cfa05380b960
-  export-individual-poll: b765f4f7f8d3a175
+  export-individual-poll: c509c794ca1e4d9c
 title: Exportació de dades
 title_source: 29049648f87b87f5
 title_generated: 90049bb80eb29983
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,7 +68,7 @@ Loomio prepara les exportacions del grup en segon pla i t'envia un enllaç de de
 | **Enquestes (CSV)** | Un sol fitxer `.csv` | Revisar un registre de decisions d'enquestes, recomptes de participació, configuracions i conclusions |
 | **Totes les dades del grup (XLSX)** | Un sol llibre `.xlsx` (7 pestanyes) | Obrir totes les taules del grup a LibreOffice, Google Sheets, Numbers o Excel sense descomprimir |
 | **Totes les dades del grup (CSV zip)** | `.zip` amb un `.csv` per taula | Analitzar tot l'historial del grup en scripts o fulls de càlcul sense límit de longitud per cel·la |
-| **HTML** | Un sol fitxer `.html` | Desar un arxiu llegible al navegador de les discussions i les enquestes del teu grup |
+| **HTML (zip)** | `.zip` de pàgines `.html` enllaçades | Navegar pel teu grup, subgrups, fils, enquestes i membres fora de línia en un navegador web o imprimir pàgines |
 | **JSON** | Un sol fitxer `.json` | Traslladar el teu grup a un servidor propi de Loomio o fer una còpia de seguretat completa |
 
 <!-- translation-section: export-members-as-csv -->
@@ -132,9 +132,17 @@ Tria **Exporta totes les dades del grup com a CSV (zip)** per preparar una expor
 
 <!-- translation-section: export-group-data-as-html -->
 
-### Exporta dades del grup com a HTML
+### Exporta l'arxiu del grup com a HTML (zip)
 
-Tria **Exporta dades del grup com a HTML** per generar un sol arxiu HTML llegible en segon pla. Quan estigui a punt, Loomio t'enviarà un enllaç de descàrrega vàlid durant una setmana. Pots obrir el fitxer fora de línia en qualsevol navegador web.
+Tria **Exporta dades del grup com a HTML** per generar en segon pla un arxiu HTML navegable fora de línia del teu grup. Quan estigui a punt, Loomio t'enviarà un enllaç de descàrrega vàlid durant una setmana.
+
+Descomprimeix la descàrrega i obre `index.html` en qualsevol navegador web. L'arxiu reprodueix el disseny del teu grup amb pàgines enllaçades per a:
+
+- El grup principal i cada subgrup inclòs, amb pestanyes i filtratge en temps real per a **Fils**, **Enquestes**, **Membres** i **Subgrups**
+- Cada fil de la discussió conservat (`threads/`), incloent-hi el seu flux d'activitat complet sense paginar, els comentaris, els resultats de les enquestes incrustades i els enllaços a cada enquesta
+- Cada enquesta exportable (`polls/`), mostrant les regles de votació, els resultats, les conclusions, els vots individuals i els motius (per a les enquestes no anònimes) i els comentaris de les enquestes independents
+
+Les pàgines de l'arxiu utilitzen el mateix disseny imprimible que obtens quan tries **Imprimeix** en un fil o una enquesta a Loomio. Les adreces de correu electrònic dels membres s'ometen del directori de membres.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ Per protegir la privadesa dels membres i la integritat de la votació, les expor
 
 ## Exporta una enquesta individual
 
-Per exportar els resultats detallats i cada vot d'una sola enquesta, obre el menú d'accions de l'enquesta (`...`) i tria **Exporta els resultats (XLSX)** o **Exporta els resultats (CSV)**. Qualsevol persona que pugui veure l'enquesta la pot exportar un cop els resultats estiguin disponibles; les enquestes configurades per amagar els resultats fins que es tanqui la votació només es poden exportar després de tancar-se.
+Per exportar els resultats detallats i cada vot d'una sola enquesta, obre el menú d'accions de l'enquesta (`...`) i tria **Imprimeix**, **Exporta els resultats (XLSX)** o **Exporta els resultats (CSV)**. Qualsevol persona que pugui veure l'enquesta la pot imprimir, i qualsevol persona que la pugui veure pot exportar XLSX o CSV un cop els resultats estiguin disponibles; les enquestes configurades per amagar els resultats fins que es tanqui la votació amaguen els resultats i els vots fins que es tanquin.
 
 **Exporta els resultats (XLSX)** descarrega immediatament un sol llibre `.xlsx` amb tres pestanyes netes:
 

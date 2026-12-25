@@ -1,34 +1,34 @@
 ---
 title: Data exporteren
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 324e1d32e6d7de23
-  export-data: 68ddcef577613838
+  export-data: 83ce8f5ed35f4ff2
   export-group-data-as-csv: b18bcd2207aa9069
-  export-group-data-as-html: 4fd1d9e459958d71
+  export-group-data-as-html: '04886663db822a72'
   export-group-data-as-json: ab35a6a9920839de
   import-your-group-data-on-another-loomio-server: 9ef403b930d1e1a3
   export-members-as-csv: 60cff59f3116d97c
   export-polls-as-csv: b967eb97d6d15ec4
   export-group-data-as-xlsx: 13b8dee4e890cf10
   what-group-exports-exclude: 4a0e599361d2fab2
-  export-individual-poll: 9f567c4fb437beac
+  export-individual-poll: 2c44b3ed83bc3574
 title_source: 29049648f87b87f5
 title_generated: 1acdc4eed6fbed0f
 ---
@@ -68,7 +68,7 @@ Loomio bereidt groepsexports op de achtergrond voor en stuurt je een downloadlin
 | **Peilingen (CSV)** | Eén `.csv`-bestand | Een besluitenregister van peilingen, deelname-aantallen, instellingen en conclusies bekijken |
 | **Alle groepsdata (XLSX)** | Eén `.xlsx`-werkmap (7 tabbladen) | Alle groepstabellen openen in LibreOffice, Google Sheets, Numbers of Excel zonder uit te pakken |
 | **Alle groepsdata (CSV zip)** | `.zip` met één `.csv` per tabel | De volledige groepsgeschiedenis analyseren in scripts of spreadsheets zonder limiet op cellengte |
-| **HTML** | Eén `.html`-bestand | Een leesbaar browserarchief opslaan van de discussies en peilingen van je groep |
+| **HTML (zip)** | `.zip` met gekoppelde `.html`-pagina's | Je groep, subgroepen, threads, peilingen en leden offline bekijken in een webbrowser of pagina's afdrukken |
 | **JSON** | Eén `.json`-bestand | Je groep verplaatsen naar een zelfgehoste Loomio-server of een volledige back-up maken |
 
 <!-- translation-section: export-members-as-csv -->
@@ -132,9 +132,17 @@ Selecteer **Alle groepsdata exporteren als CSV (zip)** om een export op de achte
 
 <!-- translation-section: export-group-data-as-html -->
 
-### Groepsdata exporteren als HTML
+### Groepsarchief exporteren als HTML (zip)
 
-Selecteer **Groepsdata exporteren als HTML** om op de achtergrond één leesbaar HTML-archief te genereren. Zodra het bestand klaar is, stuurt Loomio je een downloadlink per e-mail die één week geldig is. Je kunt het bestand offline openen in elke webbrowser.
+Selecteer **Groepsdata exporteren als HTML** om op de achtergrond een doorbladerbaar offline HTML-archief van je groep te genereren. Zodra het klaar is, stuurt Loomio je een downloadlink per e-mail die één week geldig is.
+
+Pak het gedownloade bestand uit en open `index.html` in een willekeurige webbrowser. Het archief weerspiegelt de indeling van je groep met gekoppelde pagina's voor:
+
+- De hoofdgroep en elke opgenomen subgroep, met tabbladen en live-filtering voor **Threads**, **Peilingen**, **Leden** en **Subgroepen**
+- Elke bewaarde discussiethread (`threads/`), inclusief de volledige ongepagineerde activiteitenstroom, reacties, ingesloten peilingresultaten en links naar elke peiling
+- Elke exporteerbare peiling (`polls/`), met stemregels, resultaten, conclusies, afzonderlijke stemmen en redenen (voor niet-anonieme peilingen) en reacties op opzichzelfstaande peilingen
+
+Pagina's in het archief gebruiken dezelfde afdrukbare indeling die je krijgt wanneer je **Afdrukken** kiest bij een thread of peiling in Loomio. E-mailadressen van leden worden weggelaten uit de ledenlijst.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ Om de privacy van leden en de integriteit van het stemmen te beschermen, bevatte
 
 ## Een afzonderlijke peiling exporteren
 
-Om gedetailleerde resultaten en elke stem van één peiling te exporteren, open je het actiemenu van de peiling (`...`) en selecteer je **Resultaten exporteren (XLSX)** of **Resultaten exporteren (CSV)**. Iedereen die de peiling kan bekijken, kan deze exporteren zodra het resultaat beschikbaar is; peilingen die zijn ingesteld om het resultaat te verbergen totdat het stemmen is gesloten, kunnen pas na sluiting worden geëxporteerd.
+Om gedetailleerde resultaten en elke stem van één peiling te exporteren, open je het actiemenu van de peiling (`...`) en selecteer je **Afdrukken**, **Resultaten exporteren (XLSX)** of **Resultaten exporteren (CSV)**. Iedereen die de peiling kan bekijken, kan deze afdrukken, en iedereen die de peiling kan bekijken, kan XLSX of CSV exporteren zodra het resultaat beschikbaar is; peilingen die zijn ingesteld om het resultaat te verbergen totdat het stemmen is gesloten, verbergen resultaten en stemmen tot de sluiting.
 
 **Resultaten exporteren (XLSX)** downloadt direct één `.xlsx`-werkmap met drie overzichtelijke tabbladen:
 

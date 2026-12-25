@@ -245,6 +245,21 @@ class DiscussionsControllerTest < ActionController::TestCase
     assert_equal({ limit: 1, offset: 0 }, assigns(:pagination))
   end
 
+  test "print view renders canonical unpaginated Vuetify thread view" do
+    sign_in @user
+    comment = CommentService.create(comment: Comment.new(parent: @discussion, body: "Printable comment body"), actor: @user)
+
+    get :show, params: { key: @discussion.key, print: 1 }
+
+    assert_response :success
+    assert_equal "noindex", response.headers["X-Robots-Tag"]
+    assert_match(/\A<!doctype html>/i, response.body)
+    assert_includes response.body, @discussion.title
+    assert_includes response.body, comment.body
+    assert_select ".topic-card", count: 1
+    assert_select "#initial-data", count: 0
+  end
+
   test "show 404 for non-existent discussion" do
     get :show, params: { key: 'doesnotexist' }
     assert_response 404

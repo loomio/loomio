@@ -9,9 +9,9 @@ class Views::NotificationMailer::Poll::Summary < Views::ApplicationMailer::Compo
 
   def view_template
     div do
-      if @poll.current_outcome
+      if (outcome = @poll.visible_outcome_for(@recipient))
         p { strong { plain t(:"poll_common.outcome") } }
-        div(class: "email-user-content") { raw TranslationService.formatted_text(@poll.current_outcome, :statement, @recipient) }
+        div(class: "email-user-content") { raw TranslationService.formatted_text(outcome, :statement, @recipient) }
         p { strong { plain t(:"decision_tools_card.#{@poll.poll_type}_title") } }
       end
 

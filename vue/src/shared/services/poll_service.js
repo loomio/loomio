@@ -349,6 +349,18 @@ export default new class PollService {
       },
 
 
+      print_poll: {
+        name: 'common.action.print',
+        icon: 'mdi-printer-outline',
+        menu: true,
+        canPerform() {
+          return !poll.discardedAt;
+        },
+        perform() {
+          return hardReload(LmoUrlService.poll(poll, {print: 1}, {absolute: true}));
+        }
+      },
+
       export_poll_xlsx: {
         name: 'poll_common.export_xlsx',
         icon: 'mdi-file-excel-outline',

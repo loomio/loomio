@@ -13,7 +13,7 @@ class Views::Chatbot::Matrix::Meeting < Views::Chatbot::Base
           td { @poll.time_zone }
           td { t(:'poll_common.votes') }
           @poll.voters_cast.each do |user|
-            td { render Views::NotificationMailer::Common::Avatar.new(user: user, size: 24) }
+            td { render Views::Shared::Avatar.new(user: user, size: 24) }
           end
         end
       end

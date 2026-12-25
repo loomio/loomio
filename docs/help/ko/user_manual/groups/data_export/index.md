@@ -1,36 +1,36 @@
 ---
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: befa6f5ee3256c46
-  export-data: 89935ebd1dcac3ce
+  export-data: 8f00330384773eac
   export-group-data-as-csv: 87cc4e55abb526b6
-  export-group-data-as-html: 51349c8d4330aa41
+  export-group-data-as-html: 2c3819b9e26c0860
   export-group-data-as-json: 7debd9c9a595bc85
   import-your-group-data-on-another-loomio-server: f4d2586a8dabd07b
   export-members-as-csv: c191e4feb1c545be
   export-polls-as-csv: aa1f0272f50c9bcc
   export-group-data-as-xlsx: 9f999252cc2ec6af
   what-group-exports-exclude: 53bcaffd330e5aeb
-  export-individual-poll: 311b44feb3c23720
+  export-individual-poll: 5ad64a8d4549cfa7
 title: 데이터 내보내기
 title_source: 29049648f87b87f5
 title_generated: 91ea82c131b0a78b
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,7 +68,7 @@ Loomio는 백그라운드에서 그룹 내보내기를 준비하고, 파일이 �
 | **투표 (CSV)** | 단일 `.csv` 파일 | 투표, 참여 수, 설정 및 결론이 담긴 결정 기록부 검토 |
 | **전체 그룹 데이터 (XLSX)** | 단일 `.xlsx` 통합 문서(7개 탭) | 압축을 풀지 않고 LibreOffice, Google Sheets, Numbers 또는 Excel에서 모든 그룹 테이블 열기 |
 | **전체 그룹 데이터 (CSV zip)** | 테이블당 `.csv` 1개가 담긴 `.zip` | 셀 길이 제한 없이 스크립트나 스프레드시트에서 전체 그룹 기록 분석 |
-| **HTML** | 단일 `.html` 파일 | 그룹의 토론과 투표를 브라우저에서 읽을 수 있는 아카이브로 저장 |
+| **HTML (zip)** | 연결된 `.html` 페이지가 담긴 `.zip` | 웹 브라우저에서 그룹, 하위 그룹, 스레드, 투표 및 멤버를 오프라인으로 탐색하거나 페이지 인쇄 |
 | **JSON** | 단일 `.json` 파일 | 직접 호스팅하는 Loomio 서버로 그룹 이전 또는 전체 백업 생성 |
 
 <!-- translation-section: export-members-as-csv -->
@@ -134,7 +134,15 @@ Loomio는 백그라운드에서 그룹 내보내기를 준비하고, 파일이 �
 
 ### 그룹 데이터 HTML로 내보내기
 
-**그룹 데이터 HTML로 내보내기**를 선택하면 백그라운드에서 읽기 쉬운 단일 HTML 아카이브가 생성됩니다. 파일이 준비되면 Loomio에서 일주일 동안 유효한 다운로드 링크를 이메일로 보냅니다. 이 파일은 모든 웹 브라우저에서 오프라인으로 열 수 있습니다.
+**그룹 데이터 HTML로 내보내기**를 선택하면 백그라운드에서 오프라인으로 탐색할 수 있는 그룹의 HTML 아카이브가 생성됩니다. 파일이 준비되면 Loomio에서 일주일 동안 유효한 다운로드 링크를 이메일로 보냅니다.
+
+다운로드한 파일의 압축을 풀고 아무 웹 브라우저에서 `index.html`을 여세요. 아카이브는 그룹의 레이아웃을 그대로 반영하며 다음 항목에 대한 연결된 페이지를 제공합니다.
+
+- 메인 그룹 및 포함된 각 하위 그룹(**스레드**, **투표**, **멤버**, **하위 그룹** 탭과 실시간 필터링 포함)
+- 유지된 모든 토론 스레드(`threads/`), 페이지 나누기 없는 전체 활동 스트림, 댓글, 포함된 투표 결과 및 각 투표로 연결되는 링크 포함
+- 내보내기 가능한 모든 투표(`polls/`), 투표 규칙, 결과, 결론, 개별 표 및 이유(비익명 투표의 경우), 단독 투표의 댓글 표시
+
+아카이브의 페이지는 Loomio의 스레드나 투표에서 **인쇄**를 선택할 때와 동일한 인쇄용 레이아웃을 사용합니다. 멤버 디렉터리에서는 멤버의 이메일 주소가 제외됩니다.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ JSON 내보내기에는 다음 항목이 포함됩니다.
 
 ## 개별 투표 내보내기
 
-단일 투표의 상세 결과와 모든 표를 내보내려면 투표의 작업 메뉴(`...`)를 열고 **결과 내보내기 (XLSX)** 또는 **결과 내보내기 (CSV)**를 선택하세요. 투표를 볼 수 있는 사람은 결과가 공개된 후 누구나 내보낼 수 있습니다. 투표가 마감될 때까지 결과를 숨기도록 설정된 투표는 마감된 후에만 내보낼 수 있습니다.
+단일 투표의 상세 결과와 모든 표를 내보내려면 투표의 작업 메뉴(`...`)를 열고 **인쇄**, **결과 내보내기 (XLSX)** 또는 **결과 내보내기 (CSV)**를 선택하세요. 투표를 볼 수 있는 사람은 누구나 인쇄할 수 있으며, 결과가 공개된 후에는 누구나 XLSX 또는 CSV로 내보낼 수 있습니다. 투표가 마감될 때까지 결과를 숨기도록 설정된 투표는 마감될 때까지 결과와 표가 숨겨집니다.
 
 **결과 내보내기 (XLSX)**를 선택하면 깔끔하게 정리된 3개의 탭이 포함된 단일 `.xlsx` 통합 문서가 즉시 다운로드됩니다.
 

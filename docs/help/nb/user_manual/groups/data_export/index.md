@@ -1,36 +1,36 @@
 ---
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 99f5ac50bf507379
-  export-data: '036913597c4e0f5b'
+  export-data: 9624798c7059f58f
   export-group-data-as-csv: af4e12ea7209ede3
-  export-group-data-as-html: 90a68c8f9957cd2e
+  export-group-data-as-html: ab481da37330b51a
   export-group-data-as-json: 43438d81fb973792
   import-your-group-data-on-another-loomio-server: 98aa7ccbb7db0690
   export-members-as-csv: f76670ac0dd42740
   export-polls-as-csv: f02ef6cd78136ecf
   export-group-data-as-xlsx: 7febcf73afc19c09
   what-group-exports-exclude: 66aacdb2dc59ffa2
-  export-individual-poll: cfe50101e11c54f3
+  export-individual-poll: 6dddefa7fac01273
 title: Dataeksport
 title_source: 29049648f87b87f5
 title_generated: 9db6eab3357d8078
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 ---
 
 <!-- translation-section: introduction -->
@@ -68,7 +68,7 @@ Loomio klargjør gruppeeksporter i bakgrunnen og sender deg en nedlastingslenke 
 | **Avstemninger (CSV)** | Enkel `.csv`-fil | Gjennomgå en beslutningsoversikt over avstemninger, deltakertall, innstillinger og konklusjoner |
 | **Alle gruppedata (XLSX)** | Enkel `.xlsx`-arbeidsbok (7 faner) | Åpne alle gruppetabeller i LibreOffice, Google Sheets, Numbers eller Excel uten å pakke ut |
 | **Alle gruppedata (CSV zip)** | `.zip` med én `.csv` per tabell | Analysere hele gruppehistorikken i skript eller regneark uten begrensning på cellelengde |
-| **HTML** | Enkel `.html`-fil | Lagre et lesbart nettleserarkiv over gruppens diskusjoner og avstemninger |
+| **HTML (zip)** | `.zip` med lenkede `.html`-sider | Bla gjennom gruppen, undergruppene, trådene, avstemningene og medlemmene dine uten nettforbindelse i en nettleser, eller skrive ut sider |
 | **JSON** | Enkel `.json`-fil | Flytte gruppen din til en Loomio-server du drifter selv, eller ta en fullstendig sikkerhetskopi |
 
 <!-- translation-section: export-members-as-csv -->
@@ -132,9 +132,17 @@ Velg **Eksporter alle gruppedata som CSV (zip)** for å klargjøre en eksport i 
 
 <!-- translation-section: export-group-data-as-html -->
 
-### Eksporter gruppedata som HTML
+### Eksporter gruppearkiv som HTML (zip)
 
-Velg **Eksporter gruppedata som HTML** for å generere et enkelt, lesbart HTML-arkiv i bakgrunnen. Når filen er klar, sender Loomio deg en nedlastingslenke på e-post som er gyldig i én uke. Du kan åpne filen uten nettforbindelse i hvilken som helst nettleser.
+Velg **Eksporter gruppedata som HTML** for å generere et lesbart HTML-arkiv av gruppen din uten nettforbindelse i bakgrunnen. Når det er klart, sender Loomio deg en nedlastingslenke på e-post som er gyldig i én uke.
+
+Pakk ut nedlastingen og åpne `index.html` i hvilken som helst nettleser. Arkivet gjenspeiler oppsettet til gruppen din med lenkede sider for:
+
+- Hovedgruppen og hver inkluderte undergruppe, med faner og direkte filtrering for **Tråder**, **Avstemninger**, **Medlemmer** og **Undergrupper**
+- Hver bevarte diskusjonstråd (`threads/`), inkludert hele den upaginerte aktivitetsstrømmen, kommentarer, innebygde avstemningsresultat og lenker til hver avstemning
+- Hver eksporterbare avstemning (`polls/`), som viser stemmeregler, resultat, konklusjoner, individuelle stemmer og begrunnelser (for ikke-anonyme avstemninger) samt kommentarer på frittstående avstemninger
+
+Sider i arkivet bruker det samme utskriftsvennlige oppsettet du får når du velger **Skriv ut** på en tråd eller avstemning i Loomio. E-postadressene til medlemmene er utelatt fra medlemsoversikten.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ For å beskytte medlemmenes personvern og avstemningenes integritet inkluderer i
 
 ## Eksporter en enkelt avstemning
 
-For å eksportere detaljerte resultat og hver enkelt stemme for én avstemning åpner du handlingsmenyen for avstemningen (`...`) og velger **Eksporter resultat (XLSX)** eller **Eksporter resultat (CSV)**. Alle som kan se avstemningen, kan eksportere den så snart resultatet er tilgjengelig; avstemninger som er satt opp til å skjule resultatet til avstemningen er lukket, kan bare eksporteres etter at de er lukket.
+For å eksportere detaljerte resultat og hver enkelt stemme for én avstemning åpner du handlingsmenyen for avstemningen (`...`) og velger **Skriv ut**, **Eksporter resultat (XLSX)** eller **Eksporter resultat (CSV)**. Alle som kan se avstemningen, kan skrive den ut, og alle som kan se den, kan eksportere XLSX eller CSV så snart resultatet er tilgjengelig; avstemninger som er satt opp til å skjule resultatet til avstemningen er lukket, skjuler resultat og stemmer til lukking.
 
 **Eksporter resultat (XLSX)** laster umiddelbart ned en enkel `.xlsx`-arbeidsbok med tre ryddige faner:
 

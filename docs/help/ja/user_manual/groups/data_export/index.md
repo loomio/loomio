@@ -1,34 +1,34 @@
 ---
 title: データのエクスポート
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 63287dc9082ca149
-  export-data: ecf1f0d193bf77b4
+  export-data: 872577bec78d121b
   export-group-data-as-csv: 292124533878edc4
-  export-group-data-as-html: d6e1091d92abcfcb
+  export-group-data-as-html: 679e604868350007
   export-group-data-as-json: 885537baf00e94cc
   import-your-group-data-on-another-loomio-server: dc2a0eba5f0b4831
   export-members-as-csv: 12d6b05eee0a2f60
   export-polls-as-csv: e78ff998c1124534
   export-group-data-as-xlsx: 1019978f25655900
   what-group-exports-exclude: 8c12f2d1df374ec3
-  export-individual-poll: 633806b0267bd77a
+  export-individual-poll: 8227478c24dcd68a
 title_source: 29049648f87b87f5
 title_generated: e8a1a8a6aba2c93d
 ---
@@ -68,7 +68,7 @@ Loomioはバックグラウンドでグループのエクスポートを準備�
 | **アンケート (CSV)** | 単一の `.csv` ファイル | アンケート、参加者数、設定、結論をまとめた決定台帳を確認する |
 | **すべてのグループデータ (XLSX)** | 単一の `.xlsx` ワークブック（7タブ） | 解凍せずにLibreOffice、Google Sheets、Numbers、またはExcelですべてのグループテーブルを開く |
 | **すべてのグループデータ (CSV zip)** | テーブルごとに1つの `.csv` をまとめた `.zip` | セルの文字数制限なしで、スクリプトや表計算ソフトでグループの全履歴を分析する |
-| **HTML** | 単一の `.html` ファイル | グループのディスカッションやアンケートをブラウザで閲覧できるアーカイブとして保存する |
+| **HTML (zip)** | リンクされた `.html` ページをまとめた `.zip` | グループ、サブグループ、スレッド、アンケート、メンバーをWebブラウザでオフライン閲覧する、またはページを印刷する |
 | **JSON** | 単一の `.json` ファイル | グループをセルフホストのLoomioサーバーへ移行する、または完全なバックアップを取得する |
 
 <!-- translation-section: export-members-as-csv -->
@@ -134,7 +134,15 @@ Loomioはバックグラウンドでグループのエクスポートを準備�
 
 ### グループデータをHTMLとしてエクスポート
 
-**グループデータをHTMLとしてエクスポート**を選択すると、バックグラウンドで読みやすい単一のHTMLアーカイブが生成されます。準備ができると、1週間有効なダウンロードリンクがメールで送信されます。ファイルは任意のWebブラウザでオフラインで開けます。
+**グループデータをHTMLとしてエクスポート**を選択すると、バックグラウンドでオフライン閲覧可能なグループのHTMLアーカイブが生成されます。準備ができると、1週間有効なダウンロードリンクがLoomioからメールで送信されます。
+
+ダウンロードしたファイルを解凍し、任意のWebブラウザで `index.html` を開きます。アーカイブはグループのレイアウトを再現しており、以下のリンクされたページが含まれています。
+
+- メイングループと含まれる各サブグループ（**スレッド**、**アンケート**、**メンバー**、**サブグループ**のタブとリアルタイムフィルター付き）
+- 保持されているすべてのディスカッションのスレッド（`threads/`）：ページ分割されていない完全なアクティビティストリーム、コメント、埋め込まれたアンケートの結果、各アンケートへのリンクを含む
+- エクスポート可能なすべてのアンケート（`polls/`）：投票ルール、結果、結論、個別の投票と理由（非匿名アンケートの場合）、単独アンケートのコメントを表示
+
+アーカイブ内のページは、Loomioのスレッドやアンケートで**印刷する**を選択したときと同じ印刷用レイアウトを使用しています。メンバー一覧では、メンバーのメールアドレスは省略されます。
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -168,7 +176,7 @@ JSONエクスポートには次のものが含まれます。
 
 ## 個別のアンケートをエクスポート
 
-1つのアンケートの詳細な結果とすべての投票をエクスポートするには、アンケートのアクションメニュー（`...`）を開き、**結果をエクスポート (XLSX)** または **結果をエクスポート (CSV)** を選択します。結果が閲覧可能になると、そのアンケートを閲覧できる人なら誰でもエクスポートできます。投票が締め切られるまで結果を非表示にする設定のアンケートは、締め切り後にのみエクスポートできます。
+1つのアンケートの詳細な結果とすべての投票をエクスポートするには、アンケートのアクションメニュー（`...`）を開き、**印刷する**、**結果をエクスポート (XLSX)**、または **結果をエクスポート (CSV)** を選択します。アンケートを閲覧できる人なら誰でも印刷でき、結果が閲覧可能になると誰でもXLSXまたはCSVをエクスポートできます。投票が締め切られるまで結果を非表示にする設定のアンケートでは、締め切りまで結果と投票が非表示になります。
 
 **結果をエクスポート (XLSX)** は、3つの整理されたタブを含む単一の `.xlsx` ワークブックを即座にダウンロードします。
 

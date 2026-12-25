@@ -840,6 +840,23 @@ class Poll < ApplicationRecord
     results_available? && (hide_results != 'until_vote' || closed_at.present? || voted)
   end
 
+  def results_visible_for?(user, for_export: false)
+    return results_visible?(voted: true) if for_export
+
+    voted = user&.persisted? && Stance.latest.where(poll_id: id, participant_id: user.id).where.not(cast_at: nil).exists?
+    results_visible?(voted: voted)
+  end
+
+  def visible_outcome_for(user, for_export: false)
+    return nil unless current_outcome && results_visible_for?(user, for_export: for_export)
+
+    current_outcome
+  end
+
+  def results_hidden_key
+    hide_results == 'until_vote' ? :'thread_markdown.hidden_until_voted' : :'poll_common_action_panel.results_hidden_until_closed'
+  end
+
   # this should not be run on anonymous polls
   def reset_latest_stances!
     self.transaction do

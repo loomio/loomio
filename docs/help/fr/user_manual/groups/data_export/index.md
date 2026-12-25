@@ -1,38 +1,38 @@
 ---
 title: Exportation des données
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 5e8f23aec8033885137faf1f5e07a260b1dacce4
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-22'
 sections:
   introduction: 994b7a3a487231a6
-  export-data: 7e81f4bf0050bfbf
+  export-data: 1e1795ba0dc9676c
   export-group-data-as-csv: 4a803b2e44f0007b
-  export-group-data-as-html: 03bbf2a09c22367a
+  export-group-data-as-html: e3a2df469f63c1ca
   export-group-data-as-json: a08f1e1a5edff744
   import-your-group-data-on-another-loomio-server: 33d49c6c25be163b
   export-members-as-csv: b1e513c5000db570
   export-polls-as-csv: 2932610806bf37f7
   export-group-data-as-xlsx: '092b5c47c4f66482'
   what-group-exports-exclude: d63c9e2cd2a4d129
-  export-individual-poll: c56bc28372511dab
+  export-individual-poll: 5d4a0c8236b802b9
 generated:
   introduction: 613be7f37382c4ba
-  export-data: 2297880f73ad1f73
+  export-data: 715a9ab0962d83fd
   export-group-data-as-csv: d5afecd24a713a22
-  export-group-data-as-html: 90440558bbdcacdb
+  export-group-data-as-html: f13c1e4bde128eb0
   export-group-data-as-json: 40656a819a2fdc5f
   import-your-group-data-on-another-loomio-server: 4e51f699094f70f8
   export-members-as-csv: 930d8489e70e9f9e
   export-polls-as-csv: 278e7b2cb972105a
   export-group-data-as-xlsx: bf95b631b35c07c5
   what-group-exports-exclude: d0174ad08c692410
-  export-individual-poll: 8a2103d4547cb421
+  export-individual-poll: 7f7b7775ed8b614b
 title_source: 29049648f87b87f5
 title_generated: 0221a14f9fad8a33
 needs_review:
-  export-group-data-as-html: check the interface label "** Exporter les données du groupe au format HTML**" for "**Export group data as HTML**"
+  export-group-data-as-html: check the interface label "** Exporter les données du groupe au format HTML**" for "**Export group archive as HTML (zip)**"
 ---
 
 <!-- translation-section: introduction -->
@@ -70,7 +70,7 @@ Loomio prépare les exportations de groupe en arrière-plan et vous envoie un li
 | **Sondages (CSV)** | Fichier `.csv` unique | Consulter un registre des décisions comprenant les sondages, les chiffres de participation, les paramètres et les conclusions |
 | **Toutes les données du groupe (XLSX)** | Classeur `.xlsx` unique (7 onglets) | Ouvrir tous les tableaux du groupe dans LibreOffice, Google Sheets, Numbers ou Excel sans décompresser d’archive |
 | **Toutes les données du groupe (CSV zip)** | Archive `.zip` contenant un fichier `.csv` par tableau | Analyser l’historique complet du groupe dans des scripts ou des tableurs sans limite de longueur de cellule |
-| **HTML** | Fichier `.html` unique | Conserver une archive lisible dans un navigateur des discussions et des sondages de votre groupe |
+| **HTML (zip)** | Archive `.zip` de pages `.html` liées | Parcourir votre groupe, vos sous-groupes, vos fils, vos sondages et vos membres hors ligne dans un navigateur web ou imprimer des pages |
 | **JSON** | Fichier `.json` unique | Transférer votre groupe vers un serveur Loomio auto-hébergé ou effectuer une sauvegarde complète |
 
 <!-- translation-section: export-members-as-csv -->
@@ -134,9 +134,17 @@ Sélectionnez **Exporter toutes les données du groupe au format CSV (zip)** pou
 
 <!-- translation-section: export-group-data-as-html -->
 
-### Exporter les données du groupe au format HTML
+### Exporter l’archive du groupe au format HTML (zip)
 
-Sélectionnez **Exporter les données du groupe au format HTML** pour générer une archive HTML unique et lisible en arrière-plan. Lorsqu’elle est prête, Loomio vous envoie par e-mail un lien de téléchargement valable une semaine. Vous pouvez ouvrir le fichier hors ligne dans n’importe quel navigateur web.
+Sélectionnez **Exporter les données du groupe au format HTML** pour générer en arrière-plan une archive HTML consultable hors ligne de votre groupe. Lorsqu’elle est prête, Loomio vous envoie par e-mail un lien de téléchargement valable une semaine.
+
+Décompressez le fichier téléchargé et ouvrez `index.html` dans n’importe quel navigateur web. L’archive reproduit la mise en page de votre groupe avec des pages liées pour :
+
+- Le groupe principal et chaque sous-groupe inclus, avec des onglets et un filtrage en direct pour **Fils**, **Sondages**, **Membres** et **Sous-groupes**
+- Chaque fil de discussion conservé (`threads/`), y compris son flux d’activité complet sans pagination, ses commentaires, les résultats des sondages intégrés et les liens vers chaque sondage
+- Chaque sondage exportable (`polls/`), affichant les règles de vote, les résultats, les conclusions, les votes individuels et les raisons (pour les sondages non anonymes), ainsi que les commentaires sur les sondages autonomes
+
+Les pages de l’archive utilisent la même mise en page imprimable que celle obtenue lorsque vous choisissez **Imprimer** sur un fil ou un sondage dans Loomio. Les adresses e-mail des membres sont omises de l’annuaire des membres.
 
 <!-- translation-section: export-group-data-as-json -->
 
@@ -170,7 +178,7 @@ Pour protéger la confidentialité des membres et l’intégrité des votes, les
 
 ## Exporter un sondage individuel
 
-Pour exporter les résultats détaillés et chaque vote d’un sondage donné, ouvrez le menu d’actions du sondage (`...`) et sélectionnez **Exporter les résultats (XLSX)** ou **Exporter les résultats (CSV)**. Toute personne autorisée à consulter le sondage peut l’exporter dès que ses résultats sont disponibles ; les sondages configurés pour masquer les résultats jusqu’à la clôture du vote ne peuvent être exportés qu’après leur clôture.
+Pour exporter les résultats détaillés et chaque vote d’un sondage donné, ouvrez le menu d’actions du sondage (`...`) et sélectionnez **Imprimer**, **Exporter les résultats (XLSX)** ou **Exporter les résultats (CSV)**. Toute personne autorisée à consulter le sondage peut l’imprimer, et toute personne autorisée à le consulter peut exporter les fichiers XLSX ou CSV dès que ses résultats sont disponibles ; les sondages configurés pour masquer les résultats jusqu’à la clôture du vote masquent les résultats et les votes jusqu’à la clôture.
 
 **Exporter les résultats (XLSX)** télécharge immédiatement un classeur `.xlsx` unique composé de trois onglets structurés :
 

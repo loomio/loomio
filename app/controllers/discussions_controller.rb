@@ -7,7 +7,18 @@ class DiscussionsController < ApplicationController
       @topic = @discussion.topic
       respond_to do |format|
         format.html do
-          if params[:export] || browser.bot?
+          if params[:print].present?
+            set_noindex_header
+            render Views::Topics::Show.new(
+              topic: @topic,
+              recipient: @recipient,
+              pagination: nil,
+              metadata: application_metadata,
+              export: true,
+              canonical_url: canonical_url_for(@discussion),
+              robots: "noindex,nofollow"
+            ), layout: false
+          elsif params[:export] || browser.bot?
             render_topic(@topic, canonical: @discussion)
           else
             boot_app(resource: @discussion)
