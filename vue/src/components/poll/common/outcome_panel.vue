@@ -1,6 +1,6 @@
 <script lang="js">
 import OutcomeService from '@/shared/services/outcome_service';
-import parseISO from 'date-fns/parseISO';
+import { parseISO } from 'date-fns';
 import { pickBy } from 'lodash-es';
 import Session    from '@/shared/services/session';
 import FormatDate from '@/mixins/format_date';

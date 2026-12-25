@@ -1,12 +1,12 @@
 import { differenceInHours, formatDistanceStrict, isSameYear, isValid, parse } from 'date-fns';
-import { format, utcToZonedTime } from 'date-fns-tz';
+import { format, toZonedTime } from 'date-fns-tz';
 import AppConfig from '@/shared/services/app_config';
 import Session from '@/shared/services/session';
 import { I18n, dateLocale } from '@/i18n';
 
 export var day = function(date, zone) {
   if (!isValid(date)) { throw {"invalid date": "invalid date", date}; }
-  return format(utcToZonedTime(date, zone), 'EEE', {timeZone: zone, locale: dateLocale});
+  return format(toZonedTime(date, zone), 'EEE', {timeZone: zone, locale: dateLocale});
 };
 
 export var approximate = function(date, zone, dateTimePref) {
@@ -14,7 +14,7 @@ export var approximate = function(date, zone, dateTimePref) {
   if (dateTimePref == null) { ({ dateTimePref } = Session.user()); }
   if (!isValid(date)) { throw {"invalid date": "invalid date", date}; }
 
-  const localFormat = pattern => format(utcToZonedTime(date, zone), pattern, {timeZone: zone, locale: dateLocale});
+  const localFormat = pattern => format(toZonedTime(date, zone), pattern, {timeZone: zone, locale: dateLocale});
 
   const now = new Date;
   if (differenceInHours(now, date) < 24) {
@@ -50,16 +50,16 @@ export var exact = function(date, zone, dateTimePref) {
   if (!isValid(date)) { throw {"invalid date": "invalid date", date}; }
 
   const spacePadHour = function() {
-    const pad = parseInt(format(utcToZonedTime(date, zone), "h", {timeZone: zone, locale: dateLocale})) < 10;
+    const pad = parseInt(format(toZonedTime(date, zone), "h", {timeZone: zone, locale: dateLocale})) < 10;
     if (pad) { return ' '; } else { return ''; }
   };
 
   const spacePadDay = function() {
-    const pad = parseInt(format(utcToZonedTime(date, zone), "d", {timeZone: zone, locale: dateLocale})) < 10;
+    const pad = parseInt(format(toZonedTime(date, zone), "d", {timeZone: zone, locale: dateLocale})) < 10;
     if (pad) { return ' '; } else { return ''; }
   };
 
-  const localFormat = pattern => format(utcToZonedTime(date, zone), pattern, {timeZone: zone, locale: dateLocale});
+  const localFormat = pattern => format(toZonedTime(date, zone), pattern, {timeZone: zone, locale: dateLocale});
 
   switch (dateTimePref) {
     case 'day_iso':
@@ -109,7 +109,7 @@ export var exactDate = function(date, zone) {
   if (zone == null) { zone = AppConfig.timeZone; }
   if (!isValid(date)) { return null; }
   const pattern = Session.user().dateTimePref.includes('iso') ? 'yyyy-MM-dd' : 'd LLL yyyy';
-  return format(utcToZonedTime(date, zone), pattern, {timeZone: zone, locale: dateLocale});
+  return format(toZonedTime(date, zone), pattern, {timeZone: zone, locale: dateLocale});
 };
 
 export var timeFormat = function() {

@@ -1,6 +1,6 @@
 import BaseModel from '@/shared/record_store/base_model';
 import Session from '@/shared/services/session';
-import compareAsc from 'date-fns/compareAsc';
+import { compareAsc } from 'date-fns';
 import {each, invokeMap} from 'lodash-es';
 import Records from '@/shared/services/records';
 

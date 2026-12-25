@@ -35,14 +35,14 @@ jobs:
         sudo apt-get update
         sudo apt-get install -y imagemagick libvips
     - name: git checkout
-      uses: actions/checkout@v5
+      uses: actions/checkout@v7
     - name: install ruby
       uses: ruby/setup-ruby@v1
       with:
         ruby-version: '.ruby-version'
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
     - name: install node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version-file: .node-version
     - name: install npm

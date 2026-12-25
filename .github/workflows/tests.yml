@@ -37,20 +37,20 @@ jobs:
           --health-retries 5
 
     steps:
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@v7
     - name: install libvips
       run: |
         sudo apt-get update
         sudo apt-get install -y libvips
     - name: git checkout
-      uses: actions/checkout@v5
+      uses: actions/checkout@v7
     - name: install ruby
       uses: ruby/setup-ruby@v1
       with:
         ruby-version: '.ruby-version'
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
     - name: install node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version-file: .node-version
     - name: install npm
@@ -96,7 +96,7 @@ jobs:
         eval "set -- $PW_ARGS"
         npx playwright test "$@"
     - name: upload playwright report
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       if: ${{ failure() }}
       with:
         name: playwright-report
@@ -104,7 +104,7 @@ jobs:
           vue/tests/playwright/report
           vue/tests/playwright/results
     - name: upload rails test log
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       if: ${{ failure() }}
       with:
         name: e2e-rails-test-log
