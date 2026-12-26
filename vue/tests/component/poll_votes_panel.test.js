@@ -6,6 +6,7 @@ const mocks = vi.hoisted(() => ({
   fetch: vi.fn(),
   canViewAnonymousVoters: vi.fn(),
   canExport: vi.fn(),
+  openModal: vi.fn(),
   replace: vi.fn(),
   event: vi.fn(),
   routeQuery: {}
@@ -16,9 +17,7 @@ vi.mock('@/shared/abilities/poll_ability', () => ({default: {
   canViewAnonymousVoters: mocks.canViewAnonymousVoters,
   canExport: mocks.canExport
 }}));
-vi.mock('@/shared/services/lmo_url_service', () => ({default: {
-  poll: (_poll, _params, opts) => `/p/abc/export.${opts.ext}`
-}}));
+vi.mock('@/shared/helpers/open_modal', () => ({default: mocks.openModal}));
 vi.mock('@/shared/services/event_bus', () => ({default: {$emit: mocks.event}}));
 vi.mock('vue-router', () => ({
   useRoute: () => ({query: mocks.routeQuery}),
@@ -40,7 +39,7 @@ import CommonIcon from '@/components/common/icon.vue';
 const stubs = {
   VTable: {template: '<table><slot /></table>'},
   VSheet: {template: '<div><slot /></div>'},
-  VBtn: {template: '<a :href="$attrs.href"><slot /></a>'},
+  VBtn: {template: '<button type="button" @click="$emit(\'click\')"><slot /></button>'},
   VChip: {template: '<span><slot /></span>'},
   HelpLink: {template: '<a><slot /></a>'},
   VAvatar: {template: '<div><slot /></div>'},
@@ -210,8 +209,12 @@ describe('Poll votes panel', () => {
     expect(wrapper.text()).toContain('1 added after voting opened');
     expect(wrapper.find('.poll-common-votes-panel__late-badge').exists()).toBe(true);
     expect(wrapper.find('.poll-common-votes-panel__filter').exists()).toBe(true);
-    expect(wrapper.find('.poll-common-votes-panel__export-xlsx').attributes('href')).toBe('/p/abc/export.xlsx');
-    expect(wrapper.find('.poll-common-votes-panel__export-csv').attributes('href')).toBe('/p/abc/export.csv');
+    expect(wrapper.find('.poll-common-votes-panel__export').exists()).toBe(true);
+    await wrapper.find('.poll-common-votes-panel__export').trigger('click');
+    expect(mocks.openModal).toHaveBeenCalledWith({
+      component: 'PollExportModal',
+      props: { poll: expect.objectContaining({ id: 42 }), mode: 'results' }
+    });
     expect(wrapper.find('.poll-common-votes-panel__audit-help').exists()).toBe(true);
 
     vi.useFakeTimers();

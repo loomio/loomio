@@ -20,11 +20,11 @@ How far an audit can go depends on whether the poll is named or [anonymous](/en/
 Most audits use two places in Loomio—the **Votes** page and the poll's spreadsheet exports—along with two optional exports for pre-vote review and STV elections:
 
 - **The Votes page (`View votes`):** Shows the issued, cast, and not-voted totals (including vote weight totals on weighted polls), lists every eligible voter with who invited them and when they joined, marks anyone added after voting opened (**Added after opening**), and lets you search or filter by **Voted** and **Not voted**.
-- **Spreadsheet exports (`XLSX` and `CSV`):** Available from **View votes** or the poll menu after voting closes (or while results are visible on named polls). Each file contains three sections or sheets: **Poll** (settings, opening and closing times, quorum, and issued, cast, and uncast totals), **Options** (the calculated results), and **Votes** (named polls) or **Voters** (closed anonymous polls) so you can check the sums directly in Excel or Google Sheets.
-- **Pre-vote voter roll export (`XLSX` and `CSV`):** Available to poll admins in **Manage voters** before a poll closes, so a scrutineer or second administrator can review the eligible voters and configured vote weights before voting begins. It never includes whether anyone has voted or any results.
-- **BLT ballot export (Election / STV only):** Available from **View votes** or the poll menu after an STV election closes. Lists grouped candidate rankings without voter identities so anyone can recount the election in an independent STV counting tool.
+- **Spreadsheet exports (`XLSX` and `CSV`):** Available via **Export results** on **View votes** or in the poll's **...** menu after voting closes (or while results are visible on named polls). Each file contains three sections or sheets: **Poll** (settings, opening and closing times, quorum, and issued, cast, and uncast totals), **Options** (the calculated results), and **Votes** (named polls) or **Voters** (closed anonymous polls) so you can check the sums directly in Excel or Google Sheets.
+- **Pre-vote voter roll export (`XLSX` and `CSV`):** Available to poll admins via **Export voter roll** in the poll's **...** menu on anonymous or weighted polls before results are open, so a scrutineer or second administrator can review the eligible voters and configured vote weights before voting begins. It never includes whether anyone has voted or any results.
+- **BLT ballot export (Election / STV only):** Available via **Export results** on **View votes** or in the poll's **...** menu after an STV election closes. Lists grouped candidate rankings without voter identities so anyone can recount the election in an independent STV counting tool.
 
-![A closed weighted poll card with View votes and the export menu highlighted](poll-audit-entry.png)
+![A closed weighted poll card with View votes and Export results in the poll menu highlighted](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -43,12 +43,12 @@ Anyone who can view a closed poll's results can open **View votes** and download
 For formal votes, committees, or annual general meetings, prepare and save the voter roll before voting begins:
 
 1. Create the poll and choose **Save as draft (open later)** or schedule a future opening time in step 3 (**Open & close**).
-2. Open **Manage voters** to check the eligible voters and adjust any individual vote weights.
-3. Select **Export voter roll (XLSX)** or **Export voter roll (CSV)** to save a copy of the eligible voters and their configured weights before voting starts.
+2. Open **Manage voters** to check the eligible voters, adjust any individual vote weights, and confirm the total issued vote weight.
+3. Open the poll's **...** menu, select **Export voter roll**, and download the **XLSX** or **CSV** file to save a copy of the eligible voters and their configured weights before voting starts.
 4. Have a scrutineer or second administrator review the exported roll and confirm the total issued vote weight.
 5. Open voting when the roll is agreed.
 
-![The Manage voters dialog before voting opens showing total vote weight and Export voter roll buttons](pre-vote-voter-roll.png)
+![The Export voter roll dialog showing XLSX and CSV download options for pre-vote review](pre-vote-voter-roll.png)
 
 On anonymous polls, anonymity, weighted voting, voter removals, and existing vote weights lock permanently once voting opens. Admins can still add voters while voting is open, and can export the current voter roll at any time before closing; the pre-close voter roll never includes whether anyone has voted or any results.
 
@@ -64,7 +64,7 @@ Open **View votes** or download the closed poll's **XLSX** (or **CSV**) export a
 - Review anyone marked **Added after opening** (`added_after_open = TRUE` in the export) to confirm late additions were expected.
 - On weighted polls, confirm each voter's `vote_weight`. If you exported a pre-vote voter roll before voting opened, compare it against the closed export to confirm existing voters' weights did not change.
 
-![The Votes page on a closed anonymous weighted poll showing issued, cast, and uncast totals, export buttons, locked vote weights, and an Added after opening badge](votes-page-audit.png)
+![The Votes page on a closed anonymous weighted poll showing issued, cast, and uncast totals, Export results, locked vote weights, and an Added after opening badge](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -105,7 +105,7 @@ Continuing the weighted example above, if `vote_weight_cast` is `4` on a Proposa
 
 [Election (STV)](/en/user_manual/polls/stv) polls are always unweighted and can be independently recounted from exported ballots:
 
-1. Download the **BLT** export from **View votes** or the poll menu. The BLT file lists candidate rankings grouped by identical pattern with ballot counts, without voter identities, ballot IDs, or submission order.
+1. Select **Export results** on **View votes** or in the poll's **...** menu and download the **BLT** export. The BLT file lists candidate rankings grouped by identical pattern with ballot counts, without voter identities, ballot IDs, or submission order.
 2. Confirm that the sum of ballot counts in the BLT file equals `vote_count_cast` on the **Poll** sheet.
 3. Load the BLT file into an independent STV counting tool configured with the same seats, counting method (Scottish STV or Meek STV), and quota (Droop or Hare) to verify the elected candidates and round-by-round transfers.
 

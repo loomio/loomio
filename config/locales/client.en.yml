@@ -1804,6 +1804,19 @@ en:
     as_json: Host this group on my own server
     as_json_description: Emails a JSON backup for moving your group to another Loomio server
     manual_link_suffix: about exporting your data in the user manual
+  poll_export_modal:
+    results_title: Export results
+    voter_roll_title: Export voter roll
+    voter_roll_intro: Download eligible voters and their configured vote weights. This export never includes voting status or ballot choices.
+    as_xlsx: Spreadsheet (XLSX)
+    as_csv: Spreadsheet (CSV)
+    as_blt: Ballots (BLT)
+    results_xlsx_description: Workbook with separate Poll, Options, and Votes or Voters sheets ready for Excel or Google Sheets
+    results_csv_description: Plain-text CSV containing the poll summary, option results, and votes or voters roll
+    results_blt_description: Grouped candidate rankings without voter identities for independent STV recounting
+    voter_roll_xlsx_description: Workbook with Poll settings and eligible Voters sheets for pre-vote review in Excel or Google Sheets
+    voter_roll_csv_description: Plain-text CSV listing poll settings, eligible voters, and configured vote weights
+    manual_link_suffix: in the user manual for verification steps
   description_card:
     title: Group description
     placeholder: Group admins can use this area to describe the group’s purpose, so everyone knows why they are here.
@@ -2606,6 +2619,8 @@ en:
     custom_process: Custom process
     custom_poll: Custom poll
     delete_poll: Delete poll
+    export_results: Export results
+    export_voters: Export voter roll
     export_xlsx: Export results (XLSX)
     export_csv: Export results (CSV)
     export_blt: Export ballots (BLT)

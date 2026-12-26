@@ -2324,6 +2324,8 @@ es:
     default_templates_info: Estas son las plantillas de encuesta de tu grupo. Haz clic en una para iniciar una votación, o edita una plantilla para adaptarla al proceso de tu grupo.
     default_templates_gallery_info: 'Hay más formas de votar en Loomio: explora la Galería de plantillas de encuesta para probarlas o añadirlas.'
     save_poll_as_template_hint: Se copiaron los ajustes y opciones de tu encuesta. Dale un nombre reutilizable a la plantilla y reemplaza los detalles específicos de esa decisión.
+    export_results: Exportar resultados
+    export_voters: Exportar lista de votantes
   poll_common_attachment_form:
     label: Adjuntos
   poll_common_add_option:
@@ -3898,3 +3900,16 @@ es:
     aliases_deleted: 1 alias de correo eliminado | %{count} alias de correo eliminados
   batch_people:
     select_person: Selecciona a la persona
+  poll_export_modal:
+    results_title: Exportar resultados
+    voter_roll_title: Exportar lista de votantes
+    voter_roll_intro: Descarga los votantes habilitados y el peso del voto configurado. Esta exportación nunca incluye el estado de votación ni las opciones votadas.
+    as_xlsx: Hoja de cálculo (XLSX)
+    as_csv: Hoja de cálculo (CSV)
+    as_blt: Papeletas (BLT)
+    results_xlsx_description: Libro con hojas separadas de Encuesta, Opciones y Votos o Votantes, listo para Excel o Google Sheets
+    results_csv_description: CSV de texto plano con el resumen de la encuesta, los resultados por opción y los votos o la lista de votantes
+    results_blt_description: Clasificaciones de candidatos agrupadas sin identidades de votantes para recuento STV independiente
+    voter_roll_xlsx_description: Libro con hojas de configuración de la encuesta y Votantes habilitados para revisar antes de votar en Excel o Google Sheets
+    voter_roll_csv_description: CSV de texto plano con la configuración de la encuesta, los votantes habilitados y el peso del voto configurado
+    manual_link_suffix: en el manual de usuario para ver los pasos de verificación

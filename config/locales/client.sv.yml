@@ -2298,6 +2298,8 @@ sv:
     default_templates_info: Det här är din grupps omröstningsmallar. Klicka på en för att starta en omröstning, eller redigera en mall så att den passar din grupps process.
     default_templates_gallery_info: Det finns fler sätt att rösta på Loomio – bläddra i Galleri med omröstningsmallar för att prova eller lägga till dem.
     save_poll_as_template_hint: Inställningar och alternativ har kopierats från din omröstning. Ge mallen ett återanvändbart namn och byt ut detaljer som bara gäller det beslutet.
+    export_results: Exportera resultat
+    export_voters: Exportera röstlängd
   poll_common_attachment_form:
     label: Bilagor
   poll_common_add_option:
@@ -3870,3 +3872,16 @@ sv:
     aliases_deleted: Tog bort 1 e-postalias | Tog bort %{count} e-postalias
   batch_people:
     select_person: Välj person
+  poll_export_modal:
+    results_title: Exportera resultat
+    voter_roll_title: Exportera röstlängd
+    voter_roll_intro: Ladda ner röstberättigade väljare och deras inställda röstvikter. Exporten innehåller aldrig röststatus eller avgivna val.
+    as_xlsx: Kalkylblad (XLSX)
+    as_csv: Kalkylblad (CSV)
+    as_blt: Röstsedlar (BLT)
+    results_xlsx_description: Arbetsbok med separata blad för Omröstning, Alternativ och Röster eller Väljare, redo för Excel eller Google Kalkylark
+    results_csv_description: CSV i klartext med sammanfattning av omröstningen, resultat per alternativ och röster eller röstlängd
+    results_blt_description: Grupperade kandidatrankningar utan väljaridentiteter för oberoende STV-omräkning
+    voter_roll_xlsx_description: Arbetsbok med blad för omröstningsinställningar och röstberättigade väljare för granskning före omröstning i Excel eller Google Kalkylark
+    voter_roll_csv_description: CSV i klartext med omröstningsinställningar, röstberättigade väljare och inställda röstvikter
+    manual_link_suffix: i användarhandboken för verifieringssteg

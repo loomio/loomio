@@ -157,11 +157,11 @@ describe('poll voter weights', () => {
     expect(state.weightDialog).toBe(false);
   });
 
-  it('shows total issued weight and pre-close voter roll export links for poll admins', async () => {
+  it('shows total issued weight for poll admins without cluttering Manage voters with export buttons', async () => {
     const wrapper = await mountMembers(buildPoll({anonymous: true, openedAt: null, voteWeightEligible: 12.5}));
 
     expect(wrapper.find('.poll-members-form__total-weight').exists()).toBe(true);
-    expect(wrapper.find('.poll-members-form__export-voters-xlsx').attributes('href')).toBe('/p/abc/export_voters.xlsx');
-    expect(wrapper.find('.poll-members-form__export-voters-csv').attributes('href')).toBe('/p/abc/export_voters.csv');
+    expect(wrapper.find('.poll-members-form__export-voters-xlsx').exists()).toBe(false);
+    expect(wrapper.find('.poll-members-form__export-voters-csv').exists()).toBe(false);
   });
 });

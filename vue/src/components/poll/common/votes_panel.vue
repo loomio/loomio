@@ -2,7 +2,7 @@
 import Records from '@/shared/services/records';
 import EventBus from '@/shared/services/event_bus';
 import PollAbility from '@/shared/abilities/poll_ability';
-import LmoUrlService from '@/shared/services/lmo_url_service';
+import openModal from '@/shared/helpers/open_modal';
 import CommonIcon from '@/components/common/icon.vue';
 import { debounce } from 'lodash-es';
 import { computed, onMounted, ref, watch } from 'vue';
@@ -46,8 +46,11 @@ const pollOptionItems = computed(() => {
     : items;
 });
 
-function exportUrl(ext) {
-  return LmoUrlService.poll(poll, { export: 1 }, { action: 'export', ext, absolute: true });
+function openExportModal() {
+  openModal({
+    component: 'PollExportModal',
+    props: { poll, mode: 'results' }
+  });
 }
 
 function shownChoices(voter) {
@@ -151,9 +154,7 @@ watch([name, voteFilter], () => {
           .poll-common-votes-panel__late-voters.text-body-small.text-medium-emphasis(v-if="meta.late_voters_count > 0")
             | {{ t('poll_common_votes_panel.added_after_open_count', { count: meta.late_voters_count }) }}
         .poll-common-votes-panel__exports.d-flex.flex-wrap.align-center.ga-2(v-if="canExport")
-          v-btn.poll-common-votes-panel__export-xlsx(variant="tonal" size="small" :href="exportUrl('xlsx')") {{ t('poll_common.export_xlsx') }}
-          v-btn.poll-common-votes-panel__export-csv(variant="tonal" size="small" :href="exportUrl('csv')") {{ t('poll_common.export_csv') }}
-          v-btn.poll-common-votes-panel__export-blt(v-if="poll.pollType === 'stv'" variant="tonal" size="small" :href="exportUrl('blt')") {{ t('poll_common.export_blt') }}
+          v-btn.poll-common-votes-panel__export(variant="tonal" size="small" @click="openExportModal") {{ t('poll_common.export_results') }}
           help-link.poll-common-votes-panel__audit-help(path="user_manual/polls/auditing_results") {{ t('poll_common_votes_panel.how_to_audit_results') }}
     .d-flex.flex-wrap.ga-2.my-3
       v-select.poll-common-votes-panel__filter(v-if="canFilterVotes" :items="pollOptionItems" :label="t(poll.anonymous ? 'poll_receipts_page.vote_cast' : 'common.option')" v-model="voteFilter" density="compact" hide-details)

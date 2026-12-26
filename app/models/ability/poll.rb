@@ -14,12 +14,13 @@ module Ability::Poll
       poll.results_available?
     end
 
-    # Poll admins can export the electorate and configured vote weights before
-    # closing (without voting status or ballot data) for pre-vote review.
+    # Poll admins can export the electorate and configured vote weights on
+    # anonymous or weighted polls before closing (without voting status or
+    # ballot data) for pre-vote review.
     can :export_voters, ::Poll do |poll|
       next false unless user.is_logged_in? && user.can?(:show, poll)
 
-      !poll.discarded? && !poll.closed? && poll.admins.exists?(user.id)
+      (poll.anonymous? || poll.weighted_voting?) && !poll.discarded? && !poll.closed? && poll.admins.exists?(user.id)
     end
 
     # The anonymous electorate is visible to everyone who can see the results.

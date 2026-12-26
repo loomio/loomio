@@ -2427,6 +2427,8 @@ ko:
     default_templates_info: 그룹의 투표 템플릿입니다. 하나를 클릭해 투표를 시작하거나, 그룹의 절차에 맞게 템플릿을 수정하세요.
     default_templates_gallery_info: Loomio에는 더 다양한 투표 방식이 있습니다. 투표 템플릿 갤러리에서 살펴보고 사용해 보거나 추가하세요.
     save_poll_as_template_hint: 투표의 설정과 선택지를 복사했습니다. 재사용할 수 있는 템플릿 이름을 정하고 그 결정에만 해당하는 세부 내용을 수정하세요.
+    export_results: 결과 내보내기
+    export_voters: 투표자 명부 내보내기
   poll_option_form:
     name_gte_score_percent: "%{name}에 행사된 표의 %{percent}% 이상이 필요합니다"
     name_gte_voter_percent: "%{name}에 투표 자격이 있는 투표자의 %{percent}% 이상이 필요합니다"
@@ -3816,3 +3818,16 @@ ko:
     blocked: 이메일 발신자를 거부했습니다 | 이메일 발신자 %{count}명을 거부했습니다
   batch_people:
     select_person: 사람 선택
+  poll_export_modal:
+    results_title: 결과 내보내기
+    voter_roll_title: 투표자 명부 내보내기
+    voter_roll_intro: 투표 자격이 있는 투표자와 설정된 투표 가중치를 다운로드합니다. 이 내보내기에는 투표 여부나 선택 내용이 포함되지 않습니다.
+    as_xlsx: 스프레드시트 (XLSX)
+    as_csv: 스프레드시트 (CSV)
+    as_blt: 투표용지 (BLT)
+    results_xlsx_description: Excel이나 Google Sheets에서 바로 열 수 있도록 투표, 선택지, 표 또는 투표자 시트로 나뉜 통합 문서
+    results_csv_description: 투표 요약, 선택지 결과, 표 또는 투표자 명부가 담긴 일반 텍스트 CSV
+    results_blt_description: 독립적인 STV 재검표를 위해 투표자 신원 없이 묶은 후보 순위
+    voter_roll_xlsx_description: Excel이나 Google Sheets에서 투표 전 검토할 수 있도록 투표 설정과 투표 자격이 있는 투표자 시트로 구성된 통합 문서
+    voter_roll_csv_description: 투표 설정, 투표 자격이 있는 투표자, 설정된 투표 가중치가 담긴 일반 텍스트 CSV
+    manual_link_suffix: 사용자 매뉴얼에서 확인 절차 보기

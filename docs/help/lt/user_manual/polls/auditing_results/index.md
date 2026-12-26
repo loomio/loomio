@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: f1901bddfbd1c992
-  before-voting-opens: bba01bc0e912bb88
+  before-voting-opens: fcc789d1f63f41f1
   who-can-audit: 76b8781b07b41a88
   scope-of-audit: 68ba798a673ea428
-  auditing-tools: a60bc21d3590e584
-  checking-eligibility-and-weights: bab5afe397d3d67a
+  auditing-tools: 0352dd4f99fcc634
+  checking-eligibility-and-weights: efa51b367be2ec9d
   reconciling-totals: 5e4421f2c4958aee
-  checking-the-vote-count: 7a228073328935bd
+  checking-the-vote-count: 2046b08a0807fc4b
 title: Apklausos rezultatų auditas
 title_source: e2e498696f185576
 title_generated: fe3ca0c4427cddb8
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Kiek išsamus gali būti auditas, priklauso nuo to, ar apklausa yra vardinė, ar
 Daugumai auditų naudojamos dvi vietos sistemoje „Loomio“ – puslapis **Balsai** ir apklausos skaičiuoklės eksportai – kartu su dviem papildomais eksportais peržiūrai prieš balsavimą ir STV rinkimams:
 
 - **Puslapis „Balsai“ (`View votes`):** Rodo išduotų, atiduotų ir neatiduotų balsų sumas (įskaitant balsų svorių sumas svertinėse apklausose), pateikia visus balsavimo teisę turinčius balsuotojus nurodant, kas juos pakvietė ir kada jie prisijungė, pažymi visus pridėtus jau atidarius balsavimą (**Pridėta po atidarymo**) ir leidžia ieškoti arba filtruoti pagal **Balsavo** ir **Nebalsavo**.
-- **Skaičiuoklės eksportai (`XLSX` ir `CSV`):** Pasiekiami per **Peržiūrėti balsus** arba apklausos meniu uždarius balsavimą (arba kol rezultatai matomi vardinėse apklausose). Kiekviename faile yra trys skiltys arba lapai: **Apklausa** (nustatymai, atidarymo ir uždarymo laikai, kvorumas bei išduotų, atiduotų ir neatiduotų balsų sumos), **Parinktys** (apskaičiuoti rezultatai) ir **Balsai** (vardinėms apklausoms) arba **Balsuotojai** (uždarytoms anoniminėms apklausoms), kad galėtum patikrinti sumas tiesiogiai programoje „Excel“ arba „Google Sheets“.
-- **Balsuotojų sąrašo eksportas prieš balsavimą (`XLSX` ir `CSV`):** Pasiekiamas apklausos administratoriams skiltyje **Tvarkyti balsuotojus** prieš uždarant apklausą, kad stebėtojas arba antrasis administratorius galėtų peržiūrėti balsavimo teisę turinčius balsuotojus ir nustatytus balsų svorius prieš prasidedant balsavimui. Jame niekada nerodoma, ar kas nors balsavo, ir nerodomi jokie rezultatai.
-- **BLT biuletenių eksportas (tik STV rinkimams):** Pasiekiamas per **Peržiūrėti balsus** arba apklausos meniu uždarius STV rinkimus. Pateikia sugrupuotus kandidatų reitingus be balsuotojų tapatybių, kad bet kas galėtų perskaičiuoti rinkimus nepriklausomame STV skaičiavimo įrankyje.
+- **Skaičiuoklės eksportai (`XLSX` ir `CSV`):** Pasiekiami per **Eksportuoti rezultatus** puslapyje **Peržiūrėti balsus** arba apklausos meniu **...** uždarius balsavimą (arba kol rezultatai matomi vardinėse apklausose). Kiekviename faile yra trys skiltys arba lapai: **Apklausa** (nustatymai, atidarymo ir uždarymo laikai, kvorumas bei išduotų, atiduotų ir neatiduotų balsų sumos), **Parinktys** (apskaičiuoti rezultatai) ir **Balsai** (vardinėms apklausoms) arba **Balsuotojai** (uždarytoms anoniminėms apklausoms), kad galėtum patikrinti sumas tiesiogiai programoje „Excel“ arba „Google Sheets“.
+- **Balsuotojų sąrašo eksportas prieš balsavimą (`XLSX` ir `CSV`):** Pasiekiamas apklausos administratoriams per **Eksportuoti balsuotojų sąrašą** apklausos meniu **...** anoniminėse arba svertinėse apklausose prieš atidarant rezultatus, kad stebėtojas arba antrasis administratorius galėtų peržiūrėti balsavimo teisę turinčius balsuotojus ir nustatytus balsų svorius prieš prasidedant balsavimui. Jame niekada nerodoma, ar kas nors balsavo, ir nerodomi jokie rezultatai.
+- **BLT biuletenių eksportas (tik STV rinkimams):** Pasiekiamas per **Eksportuoti rezultatus** puslapyje **Peržiūrėti balsus** arba apklausos meniu **...** uždarius STV rinkimus. Pateikia sugrupuotus kandidatų reitingus be balsuotojų tapatybių, kad bet kas galėtų perskaičiuoti rinkimus nepriklausomame STV skaičiavimo įrankyje.
 
-![Uždarytos svertinės apklausos kortelė su paryškintu mygtuku Peržiūrėti balsus ir eksporto meniu](poll-audit-entry.png)
+![Uždarytos svertinės apklausos kortelė, kurioje apklausos meniu paryškinti punktai Peržiūrėti balsus ir Eksportuoti rezultatus](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Kiekvienas, kas gali peržiūrėti uždarytos apklausos rezultatus, gali atidary
 Formaliems balsavimams, komitetams ar visuotiniams metiniams susirinkimams paruošk ir išsaugok balsuotojų sąrašą prieš prasidedant balsavimui:
 
 1. Sukurk apklausą ir pasirink **Išsaugoti kaip juodraštį (atidaryti vėliau)** arba nustatyk būsimą atidarymo laiką 3 žingsnyje (**Atidarymas ir uždarymas**).
-2. Atidaryk **Tvarkyti balsuotojus**, kad patikrintum balsavimo teisę turinčius balsuotojus ir pakoreguotum individualius balsų svorius.
-3. Pasirink **Eksportuoti balsuotojų sąrašą (XLSX)** arba **Eksportuoti balsuotojų sąrašą (CSV)**, kad išsaugotum balsavimo teisę turinčių balsuotojų ir jų nustatytų svorių kopiją prieš prasidedant balsavimui.
+2. Atidaryk **Tvarkyti balsuotojus**, kad patikrintum balsavimo teisę turinčius balsuotojus, pakoreguotum individualius balsų svorius ir patvirtintum bendrą išduotą balsų svorį.
+3. Atidaryk apklausos meniu **...**, pasirink **Eksportuoti balsuotojų sąrašą** ir atsisiųsk **XLSX** arba **CSV** failą, kad išsaugotum balsavimo teisę turinčių balsuotojų ir jų nustatytų svorių kopiją prieš prasidedant balsavimui.
 4. Paprašyk stebėtojo arba antrojo administratoriaus peržiūrėti eksportuotą sąrašą ir patvirtinti bendrą išduotą balsų svorį.
 5. Atidaryk balsavimą, kai sąrašas suderintas.
 
-![Dialogo langas Tvarkyti balsuotojus prieš atidarant balsavimą, kuriame rodomas bendras balso svoris ir mygtukai Eksportuoti balsuotojų sąrašą](pre-vote-voter-roll.png)
+![Dialogo langas Eksportuoti balsuotojų sąrašą su XLSX ir CSV atsisiuntimo parinktimis peržiūrai prieš balsavimą](pre-vote-voter-roll.png)
 
 Anoniminėse apklausose anonimiškumas, svertinis balsavimas, balsuotojų šalinimas ir esami balsų svoriai užrakinami visam laikui, kai tik atidaromas balsavimas. Administratoriai vis dar gali pridėti balsuotojų, kol balsavimas atidarytas, ir bet kada iki uždarymo eksportuoti dabartinį balsuotojų sąrašą; prieš uždarymą eksportuotame balsuotojų sąraše niekada nerodoma, ar kas nors jau balsavo, ir nerodomi jokie rezultatai.
 
@@ -93,7 +93,7 @@ Atidaryk **Peržiūrėti balsus** arba atsisiųsk uždarytos apklausos **XLSX** 
 - Peržiūrėk visus, pažymėtus žyma **Pridėta po atidarymo** (`added_after_open = TRUE` eksporte), kad įsitikintum, jog vėlesni pridėjimai buvo numatyti.
 - Svertinėse apklausose patikrink kiekvieno balsuotojo `vote_weight`. Jei prieš atidarant balsavimą eksportavai balsuotojų sąrašą, palygink jį su uždarytos apklausos eksportu ir įsitikink, kad esamų balsuotojų svoriai nepasikeitė.
 
-![Uždarytos anoniminės svertinės apklausos puslapis Balsai, kuriame rodomos išduotų, atiduotų ir neatiduotų balsų sumos, eksporto mygtukai, užrakinti balsų svoriai ir žyma Pridėta po atidarymo](votes-page-audit.png)
+![Uždarytos anoniminės svertinės apklausos puslapis Balsai, kuriame rodomos išduotų, atiduotų ir neatiduotų balsų sumos, mygtukas Eksportuoti rezultatus, užrakinti balsų svoriai ir žyma Pridėta po atidarymo](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Tęsiant ankstesnį svertinės apklausos pavyzdį, jei `vote_weight_cast` pasiū
 
 [STV rinkimų](/en/user_manual/polls/stv) apklausos visada yra nesvertinės ir gali būti nepriklausomai perskaičiuotos iš eksportuotų biuletenių:
 
-1. Atsisiųsk **BLT** eksportą iš **Peržiūrėti balsus** arba apklausos meniu. BLT faile pateikiami pagal vienodą tvarką sugrupuoti kandidatų reitingai su biuletenių skaičiais, be balsuotojų tapatybių, biuletenių ID ar pateikimo tvarkos.
+1. Pasirink **Eksportuoti rezultatus** puslapyje **Peržiūrėti balsus** arba apklausos meniu **...** ir atsisiųsk **BLT** eksportą. BLT faile pateikiami pagal vienodą tvarką sugrupuoti kandidatų reitingai su biuletenių skaičiais, be balsuotojų tapatybių, biuletenių ID ar pateikimo tvarkos.
 2. Įsitikink, kad biuletenių skaičių suma BLT faile lygi `vote_count_cast` lape **Apklausa**.
 3. Įkelk BLT failą į nepriklausomą STV skaičiavimo įrankį, sukonfigūruotą su tuo pačiu vietų skaičiumi, skaičiavimo metodu (Scottish STV arba Meek STV) ir kvota (Droop arba Hare), kad patikrintum išrinktus kandidatus ir balsų perkėlimus kiekviename ture.
 

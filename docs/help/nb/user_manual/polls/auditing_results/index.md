@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: 7b90f0022c4bd57d
-  before-voting-opens: 9e23d944f029721e
+  before-voting-opens: 71104c2552892c89
   who-can-audit: 3a94450b68b02b99
   scope-of-audit: d9d860a06e6965d2
-  auditing-tools: 284f6b8d2f99f1e0
-  checking-eligibility-and-weights: 83f8c5da7d9045d1
+  auditing-tools: 1267c5035d05c0a3
+  checking-eligibility-and-weights: 550219b5722b143f
   reconciling-totals: f86a687a4c8b62c5
-  checking-the-vote-count: 401e8b21696eb9dc
+  checking-the-vote-count: 426b760ad3c7a9fa
 title: Kontrollere avstemningsresultater
 title_source: e2e498696f185576
 title_generated: afe35f00feb779db
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Hvor langt en kontroll kan gå, avhenger av om avstemningen er navngitt eller [a
 De fleste kontroller bruker to steder i Loomio – **Stemmer**-siden og avstemningens regnearkeksporter – i tillegg til to valgfrie eksporter for gjennomgang før avstemning og STV-valg:
 
 - **Stemmer-siden (`View votes`):** Viser totaltallene for utstedte, avgitte og ikke stemte (inkludert totale stemmevekter på vektede avstemninger), lister opp hver stemmeberettiget velger med hvem som inviterte dem og når de ble med, markerer alle som er lagt til etter at avstemningen åpnet (**Lagt til etter åpning**), og lar deg søke eller filtrere etter **Stemt** og **Ikke stemt**.
-- **Regnearkeksporter (`XLSX` og `CSV`):** Tilgjengelig fra **Se stemmer** eller avstemningsmenyen etter at avstemningen lukkes (eller mens resultater er synlige på navngitte avstemninger). Hver fil inneholder tre seksjoner eller ark: **Avstemning** (innstillinger, åpnings- og lukketidspunkt, kvorum og totaltall for utstedte, avgitte og ikke avgitte stemmer), **Alternativer** (det beregnede resultatet) og **Stemmer** (navngitte avstemninger) eller **Velgere** (lukkede anonyme avstemninger), slik at du kan kontrollere summene direkte i Excel eller Google Regneark.
-- **Manntallseksport før avstemning (`XLSX` og `CSV`):** Tilgjengelig for avstemningsadministratorer i **Administrer velgere** før en avstemning lukkes, slik at en kontrollør eller en annen administrator kan gå gjennom de stemmeberettigede velgerne og konfigurerte stemmevekter før avstemningen starter. Den inneholder aldri informasjon om hvorvidt noen har stemt eller noe resultat.
-- **BLT-stemmeseddeleksport (kun STV-valg):** Tilgjengelig fra **Se stemmer** eller avstemningsmenyen etter at et STV-valg lukkes. Lister opp grupperte kandidatrangeringer uten velgeridentiteter, slik at hvem som helst kan telle opp valget på nytt i et uavhengig opptellingsverktøy for STV.
+- **Regnearkeksporter (`XLSX` og `CSV`):** Tilgjengelig via **Eksporter resultater** på **Se stemmer** eller i avstemningens **...**-meny etter at avstemningen lukkes (eller mens resultater er synlige på navngitte avstemninger). Hver fil inneholder tre seksjoner eller ark: **Avstemning** (innstillinger, åpnings- og lukketidspunkt, kvorum og totaltall for utstedte, avgitte og ikke avgitte stemmer), **Alternativer** (det beregnede resultatet) og **Stemmer** (navngitte avstemninger) eller **Velgere** (lukkede anonyme avstemninger), slik at du kan kontrollere summene direkte i Excel eller Google Regneark.
+- **Manntallseksport før avstemning (`XLSX` og `CSV`):** Tilgjengelig for avstemningsadministratorer via **Eksporter manntall** i avstemningens **...**-meny på anonyme eller vektede avstemninger før resultatene er åpne, slik at en kontrollør eller en annen administrator kan gå gjennom de stemmeberettigede velgerne og konfigurerte stemmevekter før avstemningen starter. Den inneholder aldri informasjon om hvorvidt noen har stemt eller noe resultat.
+- **BLT-stemmeseddeleksport (kun STV-valg):** Tilgjengelig via **Eksporter resultater** på **Se stemmer** eller i avstemningens **...**-meny etter at et STV-valg lukkes. Lister opp grupperte kandidatrangeringer uten velgeridentiteter, slik at hvem som helst kan telle opp valget på nytt i et uavhengig opptellingsverktøy for STV.
 
-![Et lukket vektet avstemningskort med Se stemmer og eksportmenyen uthevet](poll-audit-entry.png)
+![Et lukket vektet avstemningskort med Se stemmer og Eksporter resultater i avstemningsmenyen uthevet](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Alle som kan se resultatet av en lukket avstemning, kan åpne **Se stemmer** og 
 For formelle avstemninger, komiteer eller årsmøter bør du forberede og lagre manntallet før avstemningen starter:
 
 1. Opprett avstemningen og velg **Lagre som utkast (åpne senere)** eller planlegg et fremtidig åpningstidspunkt i steg 3 (**Åpne og lukke**).
-2. Åpne **Administrer velgere** for å kontrollere de stemmeberettigede velgerne og justere eventuelle individuelle stemmevekter.
-3. Velg **Eksporter manntall (XLSX)** eller **Eksporter manntall (CSV)** for å lagre en kopi av de stemmeberettigede velgerne og de konfigurerte stemmevektene før avstemningen starter.
+2. Åpne **Administrer velgere** for å kontrollere de stemmeberettigede velgerne, justere eventuelle individuelle stemmevekter og bekrefte den totale utstedte stemmevekten.
+3. Åpne avstemningens **...**-meny, velg **Eksporter manntall**, og last ned **XLSX**- eller **CSV**-filen for å lagre en kopi av de stemmeberettigede velgerne og de konfigurerte stemmevektene før avstemningen starter.
 4. La en kontrollør eller en annen administrator gå gjennom det eksporterte manntallet og bekrefte den totale utstedte stemmevekten.
 5. Åpne avstemningen når manntallet er godkjent.
 
-![Dialogboksen Administrer velgere før avstemningen åpner, som viser total stemmevekt og knapper for å eksportere manntall](pre-vote-voter-roll.png)
+![Dialogboksen Eksporter manntall som viser nedlastingsalternativer for XLSX og CSV til gjennomgang før avstemningen](pre-vote-voter-roll.png)
 
 På anonyme avstemninger låses anonymitet, vektet avstemning, fjerning av velgere og eksisterende stemmevekter permanent så snart avstemningen åpner. Administratorer kan fortsatt legge til velgere mens avstemningen er åpen, og kan eksportere det gjeldende manntallet når som helst før lukking; manntallet før lukking inneholder aldri informasjon om hvorvidt noen har stemt eller noe resultat.
 
@@ -93,7 +93,7 @@ På anonyme avstemninger låses anonymitet, vektet avstemning, fjerning av velge
 - Gå gjennom alle som er merket **Lagt til etter åpning** (`added_after_open = TRUE` i eksporten) for å bekrefte at sene tillegg var forventet.
 - På vektede avstemninger bekrefter du hver velgers `vote_weight`. Hvis du eksporterte et manntall før avstemningen åpnet, kan du sammenligne det med eksporten etter lukking for å bekrefte at eksisterende velgeres vekter ikke ble endret.
 
-![Stemmer-siden på en lukket anonym vektet avstemning som viser totaltall for utstedte, avgitte og ikke avgitte stemmer, eksportknapper, låste stemmevekter og merket Lagt til etter åpning](votes-page-audit.png)
+![Stemmer-siden på en lukket anonym vektet avstemning som viser totaltall for utstedte, avgitte og ikke avgitte stemmer, Eksporter resultater, låste stemmevekter og merket Lagt til etter åpning](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ For å fortsette det vektede eksempelet over: Hvis `vote_weight_cast` er `4` på
 
 [STV-valg](/en/user_manual/polls/stv) er alltid uvektede og kan telles opp uavhengig fra eksporterte stemmesedler:
 
-1. Last ned **BLT**-eksporten fra **Se stemmer** eller avstemningsmenyen. BLT-filen lister opp kandidatrangeringer gruppert etter identisk mønster med antall stemmesedler, uten velgeridentiteter, stemmeseddel-ID-er eller innsendingsrekkefølge.
+1. Velg **Eksporter resultater** på **Se stemmer** eller i avstemningens **...**-meny og last ned **BLT**-eksporten. BLT-filen lister opp kandidatrangeringer gruppert etter identisk mønster med antall stemmesedler, uten velgeridentiteter, stemmeseddel-ID-er eller innsendingsrekkefølge.
 2. Bekreft at summen av antall stemmesedler i BLT-filen er lik `vote_count_cast` på **Avstemning**-arket.
 3. Last inn BLT-filen i et uavhengig opptellingsverktøy for STV konfigurert med samme antall plasser, opptellingsmetode (Scottish STV eller Meek STV) og kvote (Droop eller Hare) for å kontrollere de valgte kandidatene og overføringene runde for runde.
 

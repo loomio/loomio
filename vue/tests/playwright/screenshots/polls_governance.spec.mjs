@@ -115,7 +115,7 @@ test('auditing_poll_entry', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_auditing?mode=closed');
   await expect(page.locator('.poll-created .poll-common-chart-table tbody tr').first()).toBeVisible();
   await page.locator('.poll-created .action-menu--btn').click();
-  await expect(page.locator('.v-overlay--active .action-dock__button--export_poll_xlsx')).toBeVisible();
+  await expect(page.locator('.v-overlay--active .action-dock__button--export_poll')).toBeVisible();
   await screenshot.captureRegion(
     'polls/auditing_results/poll-audit-entry',
     ['.poll-created', '.v-overlay--active .v-list'],
@@ -130,19 +130,15 @@ test('auditing_poll_entry', async ({ page, manual: screenshot }) => {
 });
 
 test('auditing_pre_vote_voter_roll', async ({ page, manual: screenshot }) => {
-  await page.setViewportSize({ width: 1200, height: 900 });
+  await page.setViewportSize({ width: 1000, height: 900 });
   await page.goto('/dev/setup_manual_all_hands_auditing?mode=pre_vote');
-  await page.locator('.action-dock__button--announce_poll').click();
-  await expect(page.locator('.poll-members-form__export-voters-xlsx')).toBeVisible();
-  await expect(page.locator('.poll-members-form__list')).toContainText(content.base.people.mateo.name);
-  await screenshot.captureElement('polls/auditing_results/pre-vote-voter-roll', '.poll-members-form', {
-    width: 1200,
+  await page.locator('.poll-created .action-menu--btn').click();
+  await page.locator('.v-overlay--active .action-dock__button--export_poll_voters').click();
+  await expect(page.locator('.poll-export-modal__voters-xlsx')).toBeVisible();
+  await screenshot.captureElement('polls/auditing_results/pre-vote-voter-roll', '.poll-export-modal', {
+    width: 1000,
     height: 900,
-    spotlight: spotlight([
-      '.poll-members-form__total-weight',
-      '.poll-members-form__export-voters-xlsx',
-      '.poll-members-form__export-voters-csv'
-    ], 12, 14)
+    padding: 16
   });
 });
 

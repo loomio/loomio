@@ -2290,6 +2290,8 @@ ro:
     default_templates_info: Acestea sunt șabloanele de sondaj ale grupului tău. Apasă pe unul pentru a începe un vot sau editează un șablon pentru a se potrivi cu procesul grupului tău.
     default_templates_gallery_info: Există mai multe moduri de a vota pe Loomio — răsfoiește Galeria de șabloane de sondaj pentru a le încerca sau adăuga.
     save_poll_as_template_hint: Setările și opțiunile au fost copiate din sondajul tău. Dă șablonului un nume reutilizabil și înlocuiește detaliile specifice acelei decizii.
+    export_results: Exportă rezultatele
+    export_voters: Exportă lista alegătorilor
   poll_common_attachment_form:
     label: Atașamente
   poll_common_add_option:
@@ -3862,3 +3864,16 @@ ro:
     aliases_deleted: 1 alias de e-mail șters | %{count} aliasuri de e-mail șterse
   batch_people:
     select_person: Selectează persoana
+  poll_export_modal:
+    results_title: Exportă rezultatele
+    voter_roll_title: Exportă lista alegătorilor
+    voter_roll_intro: Descarcă alegătorii eligibili și ponderile voturilor configurate. Acest export nu include niciodată starea votului sau opțiunile alese.
+    as_xlsx: Foaie de calcul (XLSX)
+    as_csv: Foaie de calcul (CSV)
+    as_blt: Buletine de vot (BLT)
+    results_xlsx_description: Registru cu foi separate pentru Sondaj, Opțiuni și Voturi sau Alegători, gata pentru Excel sau Google Sheets
+    results_csv_description: CSV text simplu cu rezumatul sondajului, rezultatele opțiunilor și voturile sau lista alegătorilor
+    results_blt_description: Clasamente grupate ale candidaților fără identitatea alegătorilor, pentru renumărare STV independentă
+    voter_roll_xlsx_description: Registru cu foi pentru setările Sondajului și Alegătorii eligibili, pentru verificare înainte de vot în Excel sau Google Sheets
+    voter_roll_csv_description: CSV text simplu cu setările sondajului, alegătorii eligibili și ponderile voturilor configurate
+    manual_link_suffix: în manualul de utilizare pentru pașii de verificare

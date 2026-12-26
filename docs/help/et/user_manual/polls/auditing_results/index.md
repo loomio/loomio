@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: fbfc7cba90cdd8b3
-  before-voting-opens: 6deb87a8d3c5a606
+  before-voting-opens: 53a910407aab3860
   who-can-audit: 14d3793f7594bf3f
   scope-of-audit: 8815d7893d78b432
-  auditing-tools: 1be546b0221fe70e
-  checking-eligibility-and-weights: 69e067054586a8ac
+  auditing-tools: ffe645292f7820cd
+  checking-eligibility-and-weights: bab310c23fe0f2b7
   reconciling-totals: fff91f46d43e1688
-  checking-the-vote-count: d7f4070042d25b33
+  checking-the-vote-count: aa0f3fe5b7f9bdab
 title: Hääletuse tulemuste auditeerimine
 title_source: e2e498696f185576
 title_generated: a694905eea8a249e
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Auditi ulatus sõltub sellest, kas hääletus on nimeline või [anonüümne](/en
 Enamikus auditites kasutatakse Loomios kahte kohta – lehte **Hääled** ja hääletuse tabelieksporte – ning kahte valikulist eksporti hääletuseelseks ülevaatuseks ja STV-valimiste jaoks:
 
 - **Leht Hääled (`View votes`):** Kuvab väljastatud, antud ja hääletamata kogusummad (sh häälte kaalu kogusummad kaalutud hääletustel), loetleb kõik hääleõiguslikud hääletajad koos sellega, kes nad kutsus ja millal nad liitusid, märgib ära kõik pärast hääletamise avamist lisatud inimesed (**Lisatud pärast avamist**) ning võimaldab otsida või filtreerida oleku **Hääletanud** ja **Ei ole hääletanud** järgi.
-- **Tabeliekspordid (`XLSX` ja `CSV`):** Saadaval vaates **Vaata hääli** või hääletuse menüüs pärast hääletuse sulgemist (või nimelistel hääletustel seni, kuni tulemused on nähtavad). Iga fail sisaldab kolme jaotist või lehte: **Hääletus** (seaded, avamis- ja sulgemisaeg, kvoorum ning väljastatud, antud ja andmata kogusummad), **Valikud** (arvutatud tulemused) ja **Hääled** (nimelised hääletused) või **Hääletajad** (suletud anonüümsed hääletused), et saaksid summasid otse Excelis või Google Sheetsis kontrollida.
-- **Hääletuseelne hääletajate nimekirja eksport (`XLSX` ja `CSV`):** Saadaval hääletuse administraatoritele jaotises **Halda hääletajaid** enne hääletuse sulgemist, et häältelugeja või teine administraator saaks enne hääletamise algust üle vaadata hääleõiguslikud hääletajad ja määratud häälte kaalud. See ei sisalda kunagi teavet selle kohta, kas keegi on hääletanud, ega tulemusi.
-- **BLT-sedelite eksport (ainult STV-valimised):** Saadaval vaates **Vaata hääli** või hääletuse menüüs pärast STV-valimiste sulgemist. Loetleb grupeeritud kandidaatide paremusjärjestused ilma hääletajate isikuteta, et igaüks saaks valimised sõltumatus STV-loendustööriistas üle lugeda.
+- **Tabeliekspordid (`XLSX` ja `CSV`):** Saadaval valiku **Ekspordi tulemused** kaudu vaates **Vaata hääli** või hääletuse menüüs **...** pärast hääletuse sulgemist (või nimelistel hääletustel seni, kuni tulemused on nähtavad). Iga fail sisaldab kolme jaotist või lehte: **Hääletus** (seaded, avamis- ja sulgemisaeg, kvoorum ning väljastatud, antud ja andmata kogusummad), **Valikud** (arvutatud tulemused) ja **Hääled** (nimelised hääletused) või **Hääletajad** (suletud anonüümsed hääletused), et saaksid summasid otse Excelis või Google Sheetsis kontrollida.
+- **Hääletuseelne hääletajate nimekirja eksport (`XLSX` ja `CSV`):** Saadaval hääletuse administraatoritele valiku **Ekspordi hääletajate nimekiri** kaudu hääletuse menüüs **...** anonüümsetel või kaalutud hääletustel enne tulemuste avamist, et häältelugeja või teine administraator saaks enne hääletamise algust üle vaadata hääleõiguslikud hääletajad ja määratud häälte kaalud. See ei sisalda kunagi teavet selle kohta, kas keegi on hääletanud, ega tulemusi.
+- **BLT-sedelite eksport (ainult STV-valimised):** Saadaval valiku **Ekspordi tulemused** kaudu vaates **Vaata hääli** või hääletuse menüüs **...** pärast STV-valimiste sulgemist. Loetleb grupeeritud kandidaatide paremusjärjestused ilma hääletajate isikuteta, et igaüks saaks valimised sõltumatus STV-loendustööriistas üle lugeda.
 
-![Suletud kaalutud hääletuse kaart, millel on esile tõstetud Vaata hääli ja ekspordimenüü](poll-audit-entry.png)
+![Suletud kaalutud hääletuse kaart, millel on esile tõstetud Vaata hääli ja Ekspordi tulemused hääletuse menüüs](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Igaüks, kes saab vaadata suletud hääletuse tulemusi, saab avada vaate **Vaata
 Ametlike hääletuste, komisjonide või üldkoosolekute puhul valmista hääletajate nimekiri enne hääletamise algust ette ja salvesta see:
 
 1. Loo hääletus ja vali **Salvesta mustandina (ava hiljem)** või määra tulevane avamisaeg 3. sammus (**Avamine ja sulgemine**).
-2. Ava **Halda hääletajaid**, et kontrollida hääleõiguslikke hääletajaid ja muuta vajadusel individuaalseid häälte kaale.
-3. Vali **Ekspordi hääletajate nimekiri (XLSX)** või **Ekspordi hääletajate nimekiri (CSV)**, et salvestada enne hääletamise algust koopia hääleõiguslikest hääletajatest ja nende määratud kaaludest.
+2. Ava **Halda hääletajaid**, et kontrollida hääleõiguslikke hääletajaid, muuta vajadusel individuaalseid häälte kaale ja kinnitada väljastatud häälte kaalu kogusumma.
+3. Ava hääletuse menüü **...**, vali **Ekspordi hääletajate nimekiri** ja laadi alla **XLSX**- või **CSV**-fail, et salvestada enne hääletamise algust koopia hääleõiguslikest hääletajatest ja nende määratud kaaludest.
 4. Lase häältelugejal või teisel administraatoril eksporditud nimekiri üle vaadata ja kinnitada väljastatud häälte kaalu kogusumma.
 5. Ava hääletamine, kui nimekiri on kinnitatud.
 
-![Dialoog Halda hääletajaid enne hääletamise avamist, kus on näha häälte kaalu kogusumma ja nupud hääletajate nimekirja eksportimiseks](pre-vote-voter-roll.png)
+![Dialoog Ekspordi hääletajate nimekiri, kus on näha XLSX- ja CSV-faili allalaadimisvalikud hääletuseelseks ülevaatuseks](pre-vote-voter-roll.png)
 
 Anonüümsetel hääletustel lukustuvad anonüümsus, kaalutud hääletamine, hääletajate eemaldamine ja olemasolevad häälte kaalud jäädavalt kohe, kui hääletamine avaneb. Administraatorid saavad hääletamise ajal siiski hääletajaid lisada ning eksportida kehtiva hääletajate nimekirja igal ajal enne sulgemist; sulgemiseelne hääletajate nimekiri ei sisalda kunagi teavet selle kohta, kas keegi on hääletanud, ega tulemusi.
 
@@ -93,7 +93,7 @@ Ava **Vaata hääli** või laadi alla suletud hääletuse **XLSX**- (või **CSV*
 - Vaata üle kõik, kellel on märge **Lisatud pärast avamist** (ekspordis `added_after_open = TRUE`), et veenduda hilisemate lisamiste ootuspärasuses.
 - Kaalutud hääletustel kontrolli iga hääletaja väärtust `vote_weight`. Kui eksportisid enne hääletamise avamist hääletuseelse hääletajate nimekirja, võrdle seda suletud hääletuse ekspordiga, et kinnitada olemasolevate hääletajate kaalude muutumatust.
 
-![Suletud anonüümse kaalutud hääletuse leht Hääled, kus on näha väljastatud, antud ja andmata kogusummad, ekspordinupud, lukustatud häälte kaalud ja märge Lisatud pärast avamist](votes-page-audit.png)
+![Suletud anonüümse kaalutud hääletuse leht Hääled, kus on näha väljastatud, antud ja andmata kogusummad, Ekspordi tulemused, lukustatud häälte kaalud ja märge Lisatud pärast avamist](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Jätkates ülaltoodud kaalutud näidet: kui ettepaneku puhul on `vote_weight_cas
 
 [STV-valimised](/en/user_manual/polls/stv) on alati kaalumata ja neid saab eksporditud sedelite põhjal sõltumatult üle lugeda:
 
-1. Laadi vaatest **Vaata hääli** või hääletuse menüüst alla **BLT**-eksport. BLT-fail loetleb ühesuguse mustri järgi grupeeritud kandidaatide paremusjärjestused koos sedelite arvuga, ilma hääletajate isikute, sedeli ID-de või esitamise järjekorrata.
+1. Vali vaates **Vaata hääli** või hääletuse menüüs **...** valik **Ekspordi tulemused** ja laadi alla **BLT**-eksport. BLT-fail loetleb ühesuguse mustri järgi grupeeritud kandidaatide paremusjärjestused koos sedelite arvuga, ilma hääletajate isikute, sedeli ID-de või esitamise järjekorrata.
 2. Kontrolli, et BLT-failis olevate sedelite arvude summa võrduks lehel **Hääletus** oleva väärtusega `vote_count_cast`.
 3. Laadi BLT-fail sõltumatusse STV-loendustööriista, mis on seadistatud samade kohtade arvu, loendusmeetodi (Šoti STV või Meeki STV) ja kvoodiga (Droop või Hare), et kontrollida valitud kandidaate ja voorude kaupa toimuvaid ülekandeid.
 

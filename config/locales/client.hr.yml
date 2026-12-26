@@ -2294,6 +2294,8 @@ hr:
     poll_template_gallery_hint: Izaberite predložak za pokretanje ankete ili dodajte kopiju u svoju grupu da biste ga prilagodili
     poll_template_gallery_use_hint: Izaberite predložak za pokretanje ankete
     save_poll_as_template_hint: Postavke i opcije kopirane su iz vaše ankete. Dajte predlošku naziv za ponovnu upotrebu i zamijenite detalje specifične za tu odluku.
+    export_results: Izvezite rezultate
+    export_voters: Izvezite popis birača
   poll_common_attachment_form:
     label: Prilozi
   poll_common_add_option:
@@ -3863,3 +3865,16 @@ hr:
     aliases_deleted: Izbrisan 1 alias e-pošte | Izbrisano %{count} aliasa e-pošte
   batch_people:
     select_person: Odaberite osobu
+  poll_export_modal:
+    results_title: Izvezite rezultate
+    voter_roll_title: Izvezite popis birača
+    voter_roll_intro: Preuzmite popis birača s pravom glasa i njihove postavljene težine glasova. Ovaj izvoz nikada ne sadrži status glasanja ni odabire s glasačkog listića.
+    as_xlsx: Proračunska tablica (XLSX)
+    as_csv: Proračunska tablica (CSV)
+    as_blt: Glasački listići (BLT)
+    results_xlsx_description: Radna knjiga s odvojenim listovima Anketa, Opcije i Glasovi ili Birači, spremna za Excel ili Google tablice
+    results_csv_description: Obični tekstualni CSV koji sadrži sažetak ankete, rezultate opcija i glasove ili popis birača
+    results_blt_description: Grupirani poretci kandidata bez identiteta birača za neovisno STV prebrojavanje
+    voter_roll_xlsx_description: Radna knjiga s listovima postavki Ankete i Birača s pravom glasa za pregled prije glasanja u Excelu ili Google tablicama
+    voter_roll_csv_description: Obični tekstualni CSV s popisom postavki ankete, birača s pravom glasa i postavljenih težina glasova
+    manual_link_suffix: u korisničkom priručniku za korake provjere

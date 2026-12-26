@@ -2289,6 +2289,8 @@ ja:
     default_templates_info: グループのアンケートテンプレートです。クリックして投票を始めるか、グループのプロセスに合わせて編集できます。
     default_templates_gallery_info: Loomioには他にもさまざまな投票方法があります。アンケートテンプレートギャラリーから試したり追加したりできます。
     save_poll_as_template_hint: アンケートから設定と選択肢をコピーしました。テンプレートに再利用しやすい名前を付け、その決定固有の詳細を書き換えてください。
+    export_results: 結果をエクスポート
+    export_voters: 投票者名簿をエクスポート
   poll_common_attachment_form:
     label: 添付ファイル
   poll_common_add_option:
@@ -3861,3 +3863,16 @@ ja:
     aliases_deleted: 1件のメールエイリアスを削除しました | %{count}件のメールエイリアスを削除しました
   batch_people:
     select_person: 人を選択
+  poll_export_modal:
+    results_title: 結果をエクスポート
+    voter_roll_title: 投票者名簿をエクスポート
+    voter_roll_intro: 投票資格のある投票者と設定された票の重みをダウンロードします。このエクスポートに投票状況や投票内容は一切含まれません。
+    as_xlsx: スプレッドシート (XLSX)
+    as_csv: スプレッドシート (CSV)
+    as_blt: 投票データ (BLT)
+    results_xlsx_description: アンケート、選択肢、投票または投票者の各シートに分かれた、ExcelやGoogleスプレッドシート向けのブック
+    results_csv_description: アンケートの概要、選択肢ごとの結果、投票または投票者名簿を含むプレーンテキストCSV
+    results_blt_description: STVの独立再集計用に、投票者を特定する情報を除いてまとめた候補者ランキング
+    voter_roll_xlsx_description: 投票前の確認用に、アンケート設定と投票資格のある投票者のシートに分かれたExcel・Googleスプレッドシート向けブック
+    voter_roll_csv_description: アンケート設定、投票資格のある投票者、設定された票の重みを一覧にしたプレーンテキストCSV
+    manual_link_suffix: でユーザーマニュアルの確認手順を見る

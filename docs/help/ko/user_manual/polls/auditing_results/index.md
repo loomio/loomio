@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: cf0b82a80527e089
-  before-voting-opens: b10e6310b37733b9
+  before-voting-opens: 4ec3623a6de60cec
   who-can-audit: 947360ca61bc1c51
   scope-of-audit: 98a4cba7485a1dc0
-  auditing-tools: 5ecaa433087cc398
-  checking-eligibility-and-weights: e74f825056a70bcf
+  auditing-tools: 4bfd6b36be2a79d7
+  checking-eligibility-and-weights: 2466ccba21a053e1
   reconciling-totals: 17c5392d39a47b20
-  checking-the-vote-count: 28932ff2957e19bd
+  checking-the-vote-count: aadca0977e027315
 title: 투표 결과 감사
 title_source: e2e498696f185576
 title_generated: 1d21586e00b563f3
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 대부분의 감사는 Loomio의 두 가지 기능(**표** 페이지와 투표의 스프레드시트 내보내기)을 사용하며, 여기에 투표 전 검토와 단기이양식 선거를 위한 두 가지 선택적 내보내기가 추가됩니다.
 
 - **표 페이지(`View votes`):** 배정된 표, 행사된 표, 미투표 합계(가중 투표의 경우 투표 가중치 합계 포함)를 표시하고, 모든 투표 자격자와 초대자 및 참여 시점을 나열하며, 투표 시작 후 추가된 사람(**투표 시작 후 추가됨**)을 표시하고 **투표 완료** 및 **미투표** 기준으로 검색하거나 필터링할 수 있습니다.
-- **스프레드시트 내보내기(`XLSX` 및 `CSV`):** 투표가 마감된 후(또는 기명 투표에서 결과가 표시되는 동안) **표 보기**나 투표 메뉴에서 다운로드할 수 있습니다. 각 파일은 **투표**(설정, 시작 및 마감 시간, 정족수, 배정·행사·미투표 합계), **선택지**(계산된 결과), **표**(기명 투표) 또는 **투표자**(마감된 익명 투표)의 세 섹션 또는 시트로 구성되어 있어 Excel이나 Google Sheets에서 합계를 직접 확인할 수 있습니다.
-- **투표 전 투표자 명부 내보내기(`XLSX` 및 `CSV`):** 투표 마감 전에 투표 관리자가 **투표자 관리**에서 사용할 수 있으며, 개표 참관인이나 다른 관리자가 투표 시작 전에 투표 자격자와 설정된 투표 가중치를 검토할 수 있습니다. 투표 여부나 결과는 절대 포함되지 않습니다.
-- **BLT 투표용지 내보내기(단기이양식 선거 전용):** 단기이양식 선거가 마감된 후 **표 보기**나 투표 메뉴에서 다운로드할 수 있습니다. 투표자 신원 없이 그룹화된 후보자 순위를 나열하므로 누구나 독립적인 단기이양식 개표 도구로 선거를 재검표할 수 있습니다.
+- **스프레드시트 내보내기(`XLSX` 및 `CSV`):** 투표가 마감된 후(또는 기명 투표에서 결과가 표시되는 동안) **표 보기**의 **결과 내보내기** 또는 투표의 **...** 메뉴에서 사용할 수 있습니다. 각 파일은 **투표**(설정, 시작 및 마감 시간, 정족수, 배정·행사·미투표 합계), **선택지**(계산된 결과), **표**(기명 투표) 또는 **투표자**(마감된 익명 투표)의 세 섹션 또는 시트로 구성되어 있어 Excel이나 Google Sheets에서 합계를 직접 확인할 수 있습니다.
+- **투표 전 투표자 명부 내보내기(`XLSX` 및 `CSV`):** 결과가 공개되기 전에 익명 투표 또는 가중 투표에서 투표 관리자가 투표의 **...** 메뉴에 있는 **투표자 명부 내보내기**를 통해 사용할 수 있으며, 개표 참관인이나 다른 관리자가 투표 시작 전에 투표 자격자와 설정된 투표 가중치를 검토할 수 있습니다. 투표 여부나 결과는 절대 포함되지 않습니다.
+- **BLT 투표용지 내보내기(단기이양식 선거 전용):** 단기이양식 선거가 마감된 후 **표 보기**의 **결과 내보내기** 또는 투표의 **...** 메뉴에서 사용할 수 있습니다. 투표자 신원 없이 그룹화된 후보자 순위를 나열하므로 누구나 독립적인 단기이양식 개표 도구로 선거를 재검표할 수 있습니다.
 
-![표 보기와 내보내기 메뉴가 강조 표시된 마감된 가중 투표 카드](poll-audit-entry.png)
+![투표 메뉴에서 표 보기와 결과 내보내기가 강조 표시된 마감된 가중 투표 카드](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 공식 투표, 위원회 또는 정기 총회의 경우 투표가 시작되기 전에 투표자 명부를 준비하고 저장하세요.
 
 1. 투표를 생성하고 **임시 저장 (나중에 시작)**을 선택하거나 3단계(**시작 및 마감**)에서 향후 시작 시간을 예약하세요.
-2. **투표자 관리**를 열어 투표 자격자를 확인하고 개별 투표 가중치를 조정하세요.
-3. **투표자 명부 내보내기 (XLSX)** 또는 **투표자 명부 내보내기 (CSV)**를 선택하여 투표 시작 전에 투표 자격자와 설정된 가중치 사본을 저장하세요.
+2. **투표자 관리**를 열어 투표 자격자를 확인하고, 개별 투표 가중치를 조정하며, 총 배정 투표 가중치를 확인하세요.
+3. 투표의 **...** 메뉴를 열고 **투표자 명부 내보내기**를 선택한 뒤 **XLSX** 또는 **CSV** 파일을 다운로드하여 투표 시작 전에 투표 자격자와 설정된 가중치 사본을 저장하세요.
 4. 개표 참관인이나 다른 관리자가 내보낸 명부를 검토하고 총 배정 투표 가중치를 확인하도록 하세요.
 5. 명부에 합의가 이루어지면 투표를 시작하세요.
 
-![총 투표 가중치와 투표자 명부 내보내기 버튼이 표시된 투표 시작 전 투표자 관리 대화 상자](pre-vote-voter-roll.png)
+![투표 전 검토를 위한 XLSX 및 CSV 다운로드 옵션이 표시된 투표자 명부 내보내기 대화 상자](pre-vote-voter-roll.png)
 
 익명 투표에서는 투표가 시작되면 익명성, 가중 투표, 투표자 삭제 및 기존 투표 가중치가 영구적으로 고정됩니다. 관리자는 투표가 진행되는 동안에도 투표자를 추가할 수 있으며, 마감 전 언제든지 현재 투표자 명부를 내보낼 수 있습니다. 마감 전 투표자 명부에는 투표 여부나 결과가 절대 포함되지 않습니다.
 
@@ -93,7 +93,7 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 - **투표 시작 후 추가됨**으로 표시된 사람(내보내기 파일에서 `added_after_open = TRUE`)을 검토하여 뒤늦은 추가가 의도된 것인지 확인하세요.
 - 가중 투표에서는 각 투표자의 `vote_weight`를 확인하세요. 투표 시작 전에 투표 전 투표자 명부를 내보냈다면 마감 후 내보내기 파일과 비교하여 기존 투표자의 가중치가 변경되지 않았는지 확인하세요.
 
-![배정된 표, 행사된 표, 미투표 합계, 내보내기 버튼, 고정된 투표 가중치 및 투표 시작 후 추가됨 배지가 표시된 마감된 익명 가중 투표의 표 페이지](votes-page-audit.png)
+![배정된 표, 행사된 표, 미투표 합계, 결과 내보내기, 고정된 투표 가중치 및 투표 시작 후 추가됨 배지가 표시된 마감된 익명 가중 투표의 표 페이지](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 
 [단기이양식(STV) 선거](/en/user_manual/polls/stv) 투표는 항상 비가중이며 내보낸 투표용지로 독립적인 재검표가 가능합니다.
 
-1. **표 보기**나 투표 메뉴에서 **BLT** 내보내기를 다운로드하세요. BLT 파일에는 투표자 신원, 투표용지 ID, 제출 순서 없이 동일한 패턴별로 그룹화된 후보자 순위와 투표용지 수가 나열됩니다.
+1. **표 보기**나 투표의 **...** 메뉴에서 **결과 내보내기**를 선택하고 **BLT** 내보내기를 다운로드하세요. BLT 파일에는 투표자 신원, 투표용지 ID, 제출 순서 없이 동일한 패턴별로 그룹화된 후보자 순위와 투표용지 수가 나열됩니다.
 2. BLT 파일의 투표용지 수 합계가 **투표** 시트의 `vote_count_cast`와 일치하는지 확인하세요.
 3. 동일한 의석 수, 개표 방식(Scottish STV 또는 Meek STV), 당선 기준표(Droop 또는 Hare)로 설정된 독립적인 STV 개표 도구에 BLT 파일을 불러와 당선 후보자와 라운드별 표 이양을 검증하세요.
 

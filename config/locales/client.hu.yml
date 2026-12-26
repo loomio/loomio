@@ -2301,6 +2301,8 @@ hu:
     default_templates_info: Ezek a csoportod szavazási sablonjai. Kattints egyre szavazás indításához, vagy szerkessz egy sablont a csoportod folyamatához igazítva.
     default_templates_gallery_info: A Loomión többféleképpen is szavazhatsz — böngészd a Szavazási sablongalériát, hogy kipróbáld vagy hozzáadd őket.
     save_poll_as_template_hint: A beállításokat és lehetőségeket átmásoltuk a szavazásodból. Adj a sablonnak újrafelhasználható nevet, és cseréld le az adott döntésre jellemző részleteket.
+    export_results: Eredmények exportálása
+    export_voters: Szavazói névjegyzék exportálása
   poll_common_attachment_form:
     label: Mellékletek
   poll_common_add_option:
@@ -3873,3 +3875,16 @@ hu:
     aliases_deleted: 1 e-mail-álnév törölve | %{count} e-mail-álnév törölve
   batch_people:
     select_person: Személy kiválasztása
+  poll_export_modal:
+    results_title: Eredmények exportálása
+    voter_roll_title: Szavazói névjegyzék exportálása
+    voter_roll_intro: Töltsd le a jogosult szavazók listáját és a beállított szavazati súlyaikat. Ez az exportálás soha nem tartalmazza a szavazási állapotot vagy a leadott szavazatokat.
+    as_xlsx: Táblázat (XLSX)
+    as_csv: Táblázat (CSV)
+    as_blt: Szavazólapok (BLT)
+    results_xlsx_description: Munkafüzet külön Szavazás, Lehetőségek és Szavazatok vagy Szavazók munkalapokkal, Excelhez vagy Google Táblázatokhoz készen
+    results_csv_description: Egyszerű szöveges CSV a szavazás összefoglalójával, a lehetőségek eredményeivel és a szavazatokkal vagy a szavazói névjegyzékkel
+    results_blt_description: Csoportosított jelöltrangsorok a szavazók személyazonossága nélkül, független STV-újraszámláláshoz
+    voter_roll_xlsx_description: Munkafüzet a Szavazás beállításai és a jogosult Szavazók munkalapokkal, szavazás előtti ellenőrzéshez Excelben vagy Google Táblázatokban
+    voter_roll_csv_description: Egyszerű szöveges CSV a szavazás beállításaival, a jogosult szavazókkal és a beállított szavazati súlyokkal
+    manual_link_suffix: a felhasználói kézikönyvben az ellenőrzés lépéseiért

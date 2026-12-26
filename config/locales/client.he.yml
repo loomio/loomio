@@ -2309,6 +2309,8 @@ he:
     poll_template_gallery_hint: בחירה בתבנית לפתיחת סקר, או הוספת עותק לקבוצה להתאמה אישית
     poll_template_gallery_use_hint: בחירה בתבנית לפתיחת סקר
     save_poll_as_template_hint: ההגדרות והאפשרויות הועתקו מהסקר. יש לתת לתבנית שם לשימוש חוזר ולהחליף פרטים הייחודיים לאותה החלטה.
+    export_results: ייצוא תוצאות
+    export_voters: ייצוא רשימת מצביעים
   poll_common_attachment_form:
     label: קבצים מצורפים
   poll_common_add_option:
@@ -3881,3 +3883,16 @@ he:
     aliases_deleted: נמחק כינוי אימייל אחד | נמחקו %{count} כינויי אימייל
   batch_people:
     select_person: בחירת אדם
+  poll_export_modal:
+    results_title: ייצוא תוצאות
+    voter_roll_title: ייצוא רשימת מצביעים
+    voter_roll_intro: הורדת רשימת המצביעים הזכאים ומשקלי ההצבעה שהוגדרו. ייצוא זה לעולם אינו כולל סטטוס הצבעה או בחירות הצבעה.
+    as_xlsx: גיליון אלקטרוני (XLSX)
+    as_csv: גיליון אלקטרוני (CSV)
+    as_blt: פתקי הצבעה (BLT)
+    results_xlsx_description: חוברת עבודה עם גיליונות נפרדים לסקר, לאפשרויות ולהצבעות או למצביעים, מוכנה ל-Excel או ל-Google Sheets
+    results_csv_description: קובץ CSV בטקסט פשוט המכיל את סיכום הסקר, תוצאות האפשרויות והצבעות או רשימת מצביעים
+    results_blt_description: דירוגי מועמדים מקובצים ללא פרטי זיהוי של מצביעים, לספירה חוזרת עצמאית בשיטת STV
+    voter_roll_xlsx_description: חוברת עבודה עם גיליונות הגדרות הסקר והמצביעים הזכאים לבדיקה לפני ההצבעה ב-Excel או ב-Google Sheets
+    voter_roll_csv_description: קובץ CSV בטקסט פשוט המפרט את הגדרות הסקר, המצביעים הזכאים ומשקלי ההצבעה שהוגדרו
+    manual_link_suffix: במדריך למשתמש לשלבי האימות

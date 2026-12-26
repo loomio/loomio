@@ -44,7 +44,7 @@ export default {
 
   canExportVoters(poll) {
     const user = Session.user();
-    return Boolean(user?.id) && !poll.discardedAt && !poll.closedAt && poll.adminsInclude(user);
+    return Boolean(user?.id) && (poll.anonymous || poll.weightedVoting) && !poll.discardedAt && !poll.closedAt && poll.adminsInclude(user);
   },
 
   // Starting a new poll in the topic.

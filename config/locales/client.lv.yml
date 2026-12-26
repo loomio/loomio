@@ -2684,6 +2684,8 @@ lv:
     default_templates_info: Šīs ir tavas grupas aptauju veidnes. Noklikšķini uz kādas, lai sāktu balsošanu, vai rediģē veidni atbilstoši grupas procesam.
     default_templates_gallery_info: Loomio piedāvā arī citus balsošanas veidus — pārlūko Aptauju veidņu galeriju, lai tos izmēģinātu vai pievienotu.
     save_poll_as_template_hint: Iestatījumi un varianti ir nokopēti no tavas aptaujas. Piešķir veidnei atkārtoti lietojamu nosaukumu un aizstāj detaļas, kas attiecas tikai uz to lēmumu.
+    export_results: Eksportēt rezultātus
+    export_voters: Eksportēt balsotāju sarakstu
   poll_common_attachment_form:
     label: Pielikumi
   poll_common_add_option:
@@ -3811,3 +3813,16 @@ lv:
     aliases_deleted: Dzēsts 1 e-pasta aizstājvārds | Dzēsti %{count} e-pasta aizstājvārdi
   batch_people:
     select_person: Izvēlēties personu
+  poll_export_modal:
+    results_title: Eksportēt rezultātus
+    voter_roll_title: Eksportēt balsotāju sarakstu
+    voter_roll_intro: Lejupielādē balsstiesīgos balsotājus un viņu iestatītos balss svarus. Šajā eksportā nekad netiek iekļauts balsošanas statuss vai biļetenu izvēles.
+    as_xlsx: Izklājlapa (XLSX)
+    as_csv: Izklājlapa (CSV)
+    as_blt: Biļeteni (BLT)
+    results_xlsx_description: Darbgrāmata ar atsevišķām Aptaujas, Variantu un Balsu vai Balsotāju lapām lietošanai Excel vai Google Sheets
+    results_csv_description: Vienkārša teksta CSV ar aptaujas kopsavilkumu, variantu rezultātiem un balsu vai balsotāju sarakstu
+    results_blt_description: Grupēti kandidātu sarindojumi bez balsotāju identitātēm neatkarīgai STV pārskaitīšanai
+    voter_roll_xlsx_description: Darbgrāmata ar Aptaujas iestatījumu un balsstiesīgo Balsotāju lapām pārbaudei pirms balsošanas programmā Excel vai Google Sheets
+    voter_roll_csv_description: Vienkārša teksta CSV ar aptaujas iestatījumiem, balsstiesīgajiem balsotājiem un iestatītajiem balss svariem
+    manual_link_suffix: lietotāja rokasgrāmatā, lai skatītu pārbaudes soļus

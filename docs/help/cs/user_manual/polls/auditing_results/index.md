@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: 850b7a9ac321d153
-  before-voting-opens: d8078b367553c225
+  before-voting-opens: 1789c8bacd44518b
   who-can-audit: d951f5b4106164f0
   scope-of-audit: 4618c99dd33ba795
-  auditing-tools: db967f56a7319508
-  checking-eligibility-and-weights: 557c92ae9999f091
+  auditing-tools: 3d8e0938138dca90
+  checking-eligibility-and-weights: 6a9eae9b4c08169c
   reconciling-totals: e85e26a4cb20783a
-  checking-the-vote-count: 13fca66dd03978d7
+  checking-the-vote-count: e03adc71e67df704
 title: Audit výsledků ankety
 title_source: e2e498696f185576
 title_generated: 7a4e54f08b88d7e4
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Jak daleko lze při auditu zajít, závisí na tom, zda je anketa jmenovitá neb
 Většina auditů využívá dvě místa v Loomiu – stránku **Hlasy** a tabulkové exporty ankety – spolu se dvěma volitelnými exporty pro kontrolu před hlasováním a volby STV:
 
 - **Stránka Hlasy (`View votes`):** Zobrazuje součty přidělených, odevzdaných a neodevzdaných hlasů (včetně součtů vah hlasů u vážených anket), uvádí každého oprávněného hlasujícího včetně toho, kdo jej pozval a kdy se připojil, označuje všechny přidané po zahájení hlasování (**Přidáno po zahájení**) a umožňuje vyhledávat nebo filtrovat podle **Hlasovali** a **Nehlasovali**.
-- **Tabulkové exporty (`XLSX` a `CSV`):** Jsou dostupné ze stránky **Zobrazit hlasy** nebo z nabídky ankety po uzavření hlasování (nebo kdykoli jsou u jmenovitých anket viditelné výsledky). Každý soubor obsahuje tři části nebo listy: **Anketa** (nastavení, časy otevření a uzavření, kvórum a součty přidělených, odevzdaných a neodevzdaných hlasů), **Možnosti** (vypočítané výsledky) a **Hlasy** (jmenovité ankety) nebo **Hlasující** (uzavřené anonymní ankety), takže součty můžeš zkontrolovat přímo v Excelu nebo Tabulkách Google.
-- **Export seznamu hlasujících před hlasováním (`XLSX` a `CSV`):** Je dostupný správcům ankety v části **Spravovat hlasující** před uzavřením ankety, aby mohl skrutátor nebo druhý správce před zahájením hlasování zkontrolovat oprávněné hlasující a nastavené váhy hlasů. Nikdy neobsahuje informaci o tom, zda někdo hlasoval, ani žádné výsledky.
-- **Export hlasovacích lístků BLT (pouze Volby / STV):** Je dostupný ze stránky **Zobrazit hlasy** nebo z nabídky ankety po uzavření voleb STV. Obsahuje seskupená pořadí kandidátů bez identit hlasujících, takže kdokoli může volby přepočítat v nezávislém nástroji pro sčítání STV.
+- **Tabulkové exporty (`XLSX` a `CSV`):** Jsou dostupné přes **Exportovat výsledky** na stránce **Zobrazit hlasy** nebo v nabídce **...** ankety po uzavření hlasování (nebo kdykoli jsou u jmenovitých anket viditelné výsledky). Každý soubor obsahuje tři části nebo listy: **Anketa** (nastavení, časy otevření a uzavření, kvórum a součty přidělených, odevzdaných a neodevzdaných hlasů), **Možnosti** (vypočítané výsledky) a **Hlasy** (jmenovité ankety) nebo **Hlasující** (uzavřené anonymní ankety), takže součty můžeš zkontrolovat přímo v Excelu nebo Tabulkách Google.
+- **Export seznamu hlasujících před hlasováním (`XLSX` a `CSV`):** Je dostupný správcům ankety přes **Exportovat seznam hlasujících** v nabídce **...** ankety u anonymních nebo vážených anket ještě před zpřístupněním výsledků, aby mohl skrutátor nebo druhý správce před zahájením hlasování zkontrolovat oprávněné hlasující a nastavené váhy hlasů. Nikdy neobsahuje informaci o tom, zda někdo hlasoval, ani žádné výsledky.
+- **Export hlasovacích lístků BLT (pouze Volby / STV):** Je dostupný přes **Exportovat výsledky** na stránce **Zobrazit hlasy** nebo v nabídce **...** ankety po uzavření voleb STV. Obsahuje seskupená pořadí kandidátů bez identit hlasujících, takže kdokoli může volby přepočítat v nezávislém nástroji pro sčítání STV.
 
-![Karta uzavřené vážené ankety se zvýrazněným tlačítkem Zobrazit hlasy a nabídkou exportu](poll-audit-entry.png)
+![Karta uzavřené vážené ankety se zvýrazněnými položkami Zobrazit hlasy a Exportovat výsledky v nabídce ankety](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Každý, kdo může zobrazit výsledky uzavřené ankety, může otevřít **Zob
 U formálních hlasování, výborů nebo výročních valných hromad připrav a ulož seznam hlasujících ještě před začátkem hlasování:
 
 1. Vytvoř anketu a vyber **Uložit jako koncept (otevřít později)** nebo naplánuj budoucí čas zahájení ve 3. kroku (**Otevření a uzavření**).
-2. Otevři **Spravovat hlasující**, zkontroluj oprávněné hlasující a uprav případné individuální váhy hlasů.
-3. Vyber **Exportovat seznam hlasujících (XLSX)** nebo **Exportovat seznam hlasujících (CSV)** a ulož si kopii oprávněných hlasujících a jejich nastavených vah ještě před zahájením hlasování.
+2. Otevři **Spravovat hlasující**, zkontroluj oprávněné hlasující, uprav případné individuální váhy hlasů a potvrď celkovou přidělenou váhu hlasů.
+3. Otevři nabídku **...** ankety, vyber **Exportovat seznam hlasujících** a stažením souboru **XLSX** nebo **CSV** si ulož kopii oprávněných hlasujících a jejich nastavených vah ještě před zahájením hlasování.
 4. Nech skrutátora nebo druhého správce zkontrolovat exportovaný seznam a potvrdit celkovou přidělenou váhu hlasů.
 5. Jakmile je seznam odsouhlasený, zahaj hlasování.
 
-![Dialog Spravovat hlasující před zahájením hlasování s celkovou vahou hlasů a tlačítky pro export seznamu hlasujících](pre-vote-voter-roll.png)
+![Dialog Exportovat seznam hlasujících zobrazující možnosti stažení ve formátech XLSX a CSV pro kontrolu před hlasováním](pre-vote-voter-roll.png)
 
 U anonymních anket se po zahájení hlasování trvale uzamkne anonymita, vážené hlasování, odebírání hlasujících i stávající váhy hlasů. Správci mohou během hlasování stále přidávat nové hlasující a kdykoli před uzavřením exportovat aktuální seznam hlasujících; seznam hlasujících exportovaný před uzavřením nikdy neobsahuje informaci o tom, zda někdo hlasoval, ani žádné výsledky.
 
@@ -93,7 +93,7 @@ Otevři **Zobrazit hlasy** nebo stáhni export **XLSX** (případně **CSV**) uz
 - Zkontroluj všechny označené štítkem **Přidáno po zahájení** (`added_after_open = TRUE` v exportu) a ověř, že dodatečná přidání byla očekávaná.
 - U vážených anket zkontroluj hodnotu `vote_weight` každého hlasujícího. Pokud máš export seznamu hlasujících z doby před zahájením hlasování, porovnej jej s exportem uzavřené ankety a ověř, že se váhy stávajících hlasujících nezměnily.
 
-![Stránka Hlasy u uzavřené anonymní vážené ankety zobrazující součty přidělených, odevzdaných a neodevzdaných hlasů, tlačítka exportu, uzamčené váhy hlasů a štítek Přidáno po zahájení](votes-page-audit.png)
+![Stránka Hlasy u uzavřené anonymní vážené ankety zobrazující součty přidělených, odevzdaných a neodevzdaných hlasů, tlačítko Exportovat výsledky, uzamčené váhy hlasů a štítek Přidáno po zahájení](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -118,7 +118,7 @@ Jmenovité ankety zaznamenávají na listu **Hlasy** identitu každého hlasují
 
 ### Anonymní ankety (nevážené a vážené)
 
-Anonymní ankety neobsahují v exportech jednotlivé hlasovací lístky. U anonymních nevážených anket jsou hlasovací lístky uloženy bez identit hlasujících, časových razítek a pořadí odevzdání. U anonymních vážených anket Loomio jednotlivé vážené hlasovací lístky ani počty hlasujících pro jednotlivé možnosti vůbec neukládá – uložení hlasovacího lístku spolu s charakteristickou vahou (například `12.375`) nebo spárování počtů hlasujících s váženými součty by mohlo prozradit, jak konkrétní hlasující hlasovali. Místo toho se každý hlas při odevzdání přičte přímo k váženým součtům zvolených možností.
+Anonymní ankety neobsahují v exportech jednotlivé hlasovací lístky. U anonymních nevážených anket jsou hlasovací lístky uloženy bez identit hlasujících, časových razíttek a pořadí odevzdání. U anonymních vážených anket Loomio jednotlivé vážené hlasovací lístky ani počty hlasujících pro jednotlivé možnosti vůbec neukládá – uložení hlasovacího lístku spolu s charakteristickou vahou (například `12.375`) nebo spárování počtů hlasujících s váženými součty by mohlo prozradit, jak konkrétní hlasující hlasovali. Místo toho se každý hlas při odevzdání přičte přímo k váženým součtům zvolených možností.
 
 Místo přepočítávání jednotlivých hlasovacích lístků porovnej list **Možnosti** s **celkovým počtem odevzdaných hlasů** v anketě – tedy `vote_count_cast` u nevážených anket nebo `vote_weight_cast` u vážených anket (při porovnání s váženým sloupcem `score`):
 
@@ -134,7 +134,7 @@ V návaznosti na předchozí vážený příklad: pokud je u návrhu `vote_weigh
 
 Ankety typu [Volby (STV)](/en/user_manual/polls/stv) jsou vždy nevážené a lze je nezávisle přepočítat z exportovaných hlasovacích lístků:
 
-1. Stáhni export **BLT** ze stránky **Zobrazit hlasy** nebo z nabídky ankety. Soubor BLT obsahuje pořadí kandidátů seskupená podle shodného vzoru s počty hlasovacích lístků, bez identit hlasujících, ID lístků nebo pořadí odevzdání.
+1. Vyber **Exportovat výsledky** na stránce **Zobrazit hlasy** nebo v nabídce **...** ankety a stáhni export **BLT**. Soubor BLT obsahuje pořadí kandidátů seskupená podle shodného vzoru s počty hlasovacích lístků, bez identit hlasujících, ID lístků nebo pořadí odevzdání.
 2. Ověř, že součet počtů hlasovacích lístků v souboru BLT se rovná `vote_count_cast` na listu **Anketa**.
 3. Nahraj soubor BLT do nezávislého nástroje pro sčítání STV nastaveného se stejným počtem míst, metodou sčítání (Scottish STV nebo Meek STV) a kvótou (Droop nebo Hare) a ověř zvolené kandidáty i převody hlasů v jednotlivých kolech.
 

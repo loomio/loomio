@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: 1e6e7bfb9dad11f0
-  before-voting-opens: bd42f82aa280ff65
+  before-voting-opens: 7efb0b75ea8c737d
   who-can-audit: c6aa4b236dacfa46
   scope-of-audit: 102b4298e1f535cc
-  auditing-tools: b222b55f8d3794bc
-  checking-eligibility-and-weights: c2bcbe04cfd974ba
+  auditing-tools: 84ced47fc360ecb4
+  checking-eligibility-and-weights: f627d3f40b903c72
   reconciling-totals: 8e3f4e480e4ab838
-  checking-the-vote-count: 497098ee7a014b01
+  checking-the-vote-count: 2f9f944c7689793f
 title: Auditoria dels resultats d'una enquesta
 title_source: e2e498696f185576
 title_generated: 135f9884000fb0c5
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Fins on pot arribar una auditoria depèn de si l'enquesta és nominal o [anònim
 La majoria d'auditories fan servir dos espais de Loomio —la pàgina **Vots** i les exportacions de fulls de càlcul de l'enquesta—, juntament amb dues exportacions opcionals per a la revisió prèvia a la votació i les eleccions STV:
 
 - **La pàgina Vots (`View votes`):** Mostra els totals de vots assignats, emesos i sense votar (inclosos els totals del pes del vot a les enquestes ponderades), llista cada votant amb dret a vot indicant qui l'ha convidat i quan s'hi ha unit, marca qualsevol persona afegida després d'obrir la votació (**Afegit després d'obrir**) i et permet cercar o filtrar per **Votat** i **No votat**.
-- **Exportacions de fulls de càlcul (`XLSX` i `CSV`):** Disponibles des de **Veure vots** o el menú de l'enquesta un cop es tanca la votació (o mentre els resultats són visibles a les enquestes nominals). Cada fitxer conté tres seccions o fulls: **Enquesta** (configuració, hores d'obertura i tancament, quòrum, i totals assignats, emesos i no emesos), **Opcions** (els resultats calculats) i **Vots** (enquestes nominals) o **Votants** (enquestes anònimes tancades) perquè puguis comprovar les sumes directament a Excel o Google Sheets.
-- **Exportació del cens de votants prèvia a la votació (`XLSX` i `CSV`):** Disponible per als admins de l'enquesta a **Gestiona els votants** abans que es tanqui l'enquesta, perquè una persona escrutadora o un segon administrador pugui revisar els votants amb dret a vot i els pesos del vot configurats abans que comenci la votació. Mai inclou si algú ha votat ni cap resultat.
-- **Exportació de paperetes BLT (només Eleccions / STV):** Disponible des de **Veure vots** o el menú de l'enquesta un cop es tanquen unes eleccions STV. Llista les classificacions de candidats agrupades sense la identitat dels votants perquè qualsevol persona pugui fer el recompte de les eleccions en una eina de recompte STV independent.
+- **Exportacions de fulls de càlcul (`XLSX` i `CSV`):** Disponibles mitjançant **Exporta els resultats** a **Veure vots** o al menú **...** de l'enquesta un cop es tanca la votació (o mentre els resultats són visibles a les enquestes nominals). Cada fitxer conté tres seccions o fulls: **Enquesta** (configuració, hores d'obertura i tancament, quòrum, i totals assignats, emesos i no emesos), **Opcions** (els resultats calculats) i **Vots** (enquestes nominals) o **Votants** (enquestes anònimes tancades) perquè puguis comprovar les sumes directament a Excel o Google Sheets.
+- **Exportació del cens de votants prèvia a la votació (`XLSX` i `CSV`):** Disponible per als admins de l'enquesta mitjançant **Exporta el cens de votants** al menú **...** de l'enquesta a les enquestes anònimes o ponderades abans que els resultats estiguin oberts, perquè una persona escrutadora o un segon administrador pugui revisar els votants amb dret a vot i els pesos del vot configurats abans que comenci la votació. Mai inclou si algú ha votat ni cap resultat.
+- **Exportació de paperetes BLT (només Eleccions / STV):** Disponible mitjançant **Exporta els resultats** a **Veure vots** o al menú **...** de l'enquesta un cop es tanquen unes eleccions STV. Llista les classificacions de candidats agrupades sense la identitat dels votants perquè qualsevol persona pugui fer el recompte de les eleccions en una eina de recompte STV independent.
 
-![Targeta d'una enquesta ponderada tancada amb Veure vots i el menú d'exportació destacats](poll-audit-entry.png)
+![Targeta d'una enquesta ponderada tancada amb Veure vots i Exporta els resultats destacats al menú de l'enquesta](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Qualsevol persona que pugui veure els resultats d'una enquesta tancada pot obrir
 Per a votacions formals, comitès o assemblees generals anuals, prepara i desa el cens de votants abans que comenci la votació:
 
 1. Crea l'enquesta i tria **Desa com a esborrany (obre més tard)** o programa una hora d'obertura futura al pas 3 (**Obertura i tancament**).
-2. Obre **Gestiona els votants** per comprovar els votants amb dret a vot i ajustar qualsevol pes del vot individual.
-3. Selecciona **Exporta el cens de votants (XLSX)** o **Exporta el cens de votants (CSV)** per desar una còpia dels votants amb dret a vot i els seus pesos configurats abans que comenci la votació.
+2. Obre **Gestiona els votants** per comprovar els votants amb dret a vot, ajustar qualsevol pes del vot individual i confirmar el pes del vot total assignat.
+3. Obre el menú **...** de l'enquesta, selecciona **Exporta el cens de votants** i baixa el fitxer **XLSX** o **CSV** per desar una còpia dels votants amb dret a vot i els seus pesos configurats abans que comenci la votació.
 4. Demana a una persona escrutadora o a una segona administradora que revisi el cens exportat i confirmi el pes del vot total assignat.
 5. Obre la votació quan el cens estigui acordat.
 
-![El quadre de diàleg Gestiona els votants abans d'obrir la votació, que mostra el pes del vot total i els botons Exporta el cens de votants](pre-vote-voter-roll.png)
+![El quadre de diàleg Exporta el cens de votants que mostra les opcions de baixada XLSX i CSV per a la revisió prèvia a la votació](pre-vote-voter-roll.png)
 
 A les enquestes anònimes, l'anonimat, el vot ponderat, les eliminacions de votants i els pesos del vot existents queden bloquejats permanentment un cop s'obre la votació. Els admins encara poden afegir votants mentre la votació està oberta i poden exportar el cens de votants actual en qualsevol moment abans del tancament; el cens de votants previ al tancament mai inclou si algú ha votat ni cap resultat.
 
@@ -93,7 +93,7 @@ Obre **Veure vots** o baixa l'exportació **XLSX** (o **CSV**) de l'enquesta tan
 - Revisa qualsevol persona marcada com a **Afegit després d'obrir** (`added_after_open = TRUE` a l'exportació) per confirmar que les incorporacions tardanes eren previstes.
 - A les enquestes ponderades, confirma el `vote_weight` de cada votant. Si vas exportar un cens de votants previ a la votació abans d'obrir-la, compara'l amb l'exportació final per confirmar que els pesos dels votants existents no han canviat.
 
-![La pàgina Vots d'una enquesta anònima ponderada tancada, que mostra els totals assignats, emesos i no emesos, els botons d'exportació, els pesos del vot bloquejats i una etiqueta Afegit després d'obrir](votes-page-audit.png)
+![La pàgina Vots d'una enquesta anònima ponderada tancada, que mostra els totals assignats, emesos i no emesos, Exporta els resultats, els pesos del vot bloquejats i una etiqueta Afegit després d'obrir](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Seguint l'exemple ponderat anterior, si `vote_weight_cast` és `4` en una Propos
 
 Les enquestes d'[Eleccions (STV)](/en/user_manual/polls/stv) són sempre no ponderades i es poden recomptar de manera independent a partir de les paperetes exportades:
 
-1. Baixa l'exportació **BLT** des de **Veure vots** o des del menú de l'enquesta. El fitxer BLT llista les ordenacions de candidats agrupades per patró idèntic amb el nombre de paperetes, sense identitats de votants, identificadors de papereta ni ordre d'enviament.
+1. Selecciona **Exporta els resultats** a **Veure vots** o al menú **...** de l'enquesta i baixa l'exportació **BLT**. El fitxer BLT llista les ordenacions de candidats agrupades per patró idèntic amb el nombre de paperetes, sense identitats de votants, identificadors de papereta ni ordre d'enviament.
 2. Confirma que la suma del nombre de paperetes del fitxer BLT és igual a `vote_count_cast` al full **Enquesta**.
 3. Carrega el fitxer BLT en una eina de recompte STV independent configurada amb les mateixes places, el mateix mètode de recompte (Scottish STV o Meek STV) i la mateixa quota (Droop o Hare) per verificar els candidats elegits i les transferències ronda a ronda.
 

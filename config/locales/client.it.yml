@@ -2318,6 +2318,8 @@ it:
     default_templates_info: Questi sono i modelli di sondaggio del tuo gruppo. Fai clic su uno per avviare una votazione o modifica un modello per adattarlo al processo del tuo gruppo.
     default_templates_gallery_info: 'Ci sono altri modi di votare su Loomio: esplora la Galleria dei modelli di sondaggio per provarli o aggiungerli.'
     save_poll_as_template_hint: Impostazioni e opzioni sono state copiate dal tuo sondaggio. Dai al modello un nome riutilizzabile e sostituisci i dettagli specifici di quella decisione.
+    export_results: Esporta risultati
+    export_voters: Esporta elenco elettori
   poll_common_attachment_form:
     label: Allegati
   poll_common_add_option:
@@ -3890,3 +3892,16 @@ it:
     aliases_deleted: Eliminato 1 alias email | Eliminati %{count} alias email
   batch_people:
     select_person: Seleziona persona
+  poll_export_modal:
+    results_title: Esporta risultati
+    voter_roll_title: Esporta elenco elettori
+    voter_roll_intro: Scarica gli elettori aventi diritto e i rispettivi pesi di voto configurati. Questa esportazione non include mai lo stato del voto o le scelte espresse.
+    as_xlsx: Foglio di calcolo (XLSX)
+    as_csv: Foglio di calcolo (CSV)
+    as_blt: Schede (BLT)
+    results_xlsx_description: Cartella di lavoro con fogli separati per Sondaggio, Opzioni e Voti o Elettori, pronta per Excel o Fogli Google
+    results_csv_description: CSV in testo semplice con il riepilogo del sondaggio, i risultati delle opzioni e i voti o l'elenco elettori
+    results_blt_description: Classifiche raggruppate dei candidati senza identità degli elettori per il riconteggio STV indipendente
+    voter_roll_xlsx_description: Cartella di lavoro con i fogli Impostazioni del sondaggio ed Elettori aventi diritto per la verifica prima del voto in Excel o Fogli Google
+    voter_roll_csv_description: CSV in testo semplice con le impostazioni del sondaggio, gli elettori aventi diritto e i pesi di voto configurati
+    manual_link_suffix: nel manuale utente per i passaggi di verifica

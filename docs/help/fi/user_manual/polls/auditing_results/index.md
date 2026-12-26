@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: 92abc9ddff5ab332
-  before-voting-opens: a00782da3dc414a5
+  before-voting-opens: e1ea10435a3026b9
   who-can-audit: dbee121f02e6cf9b
   scope-of-audit: f8681371824c666e
-  auditing-tools: 76c5b1e48725bf00
-  checking-eligibility-and-weights: fc33dcc50c01e705
+  auditing-tools: 49e7a52335e2cb56
+  checking-eligibility-and-weights: 26939ecac8c8ee18
   reconciling-totals: ffed0d28511d7886
-  checking-the-vote-count: 5e82e176dcfdfd20
+  checking-the-vote-count: dc8b58d85e8ad0c7
 title: Kyselyn tulosten tarkastaminen
 title_source: e2e498696f185576
 title_generated: d6b50b9fbc92ce84
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Tarkastuksen laajuus riippuu siitä, onko kysely nimellinen vai [anonyymi](/en/u
 Useimmissa tarkastuksissa käytetään kahta paikkaa Loomiossa – **Äänet**-sivua ja kyselyn taulukkovientejä – sekä kahta valinnaista vientiä äänestystä edeltävää tarkistusta ja STV-vaaleja varten:
 
 - **Äänet-sivu (`View votes`):** Näyttää myönnettyjen, annettujen ja äänestämättä jätettyjen äänten summat (mukaan lukien äänipainojen summat painotetuissa kyselyissä), listaa jokaisen äänioikeutetun äänestäjän sekä tiedon siitä, kuka hänet kutsui ja milloin hän liittyi, merkitsee kaikki äänestyksen avaamisen jälkeen lisätyt (**Lisätty avaamisen jälkeen**) ja antaa sinun hakea tai suodattaa tilan **Äänesti** ja **Ei äänestänyt** mukaan.
-- **Taulukkoviennit (`XLSX` ja `CSV`):** Saatavilla **Näytä äänet** -näkymästä tai kyselyvalikosta äänestyksen sulkeuduttua (tai tulosten ollessa näkyvissä nimellisissä kyselyissä). Jokainen tiedosto sisältää kolme osiota tai välilehteä: **Kysely** (määritykset, avautumis- ja sulkeutumisajat, päätösvaltaisuus sekä myönnettyjen, annettujen ja käyttämättömien äänten summat), **Vaihtoehdot** (lasketut tulokset) ja **Äänet** (nimelliset kyselyt) tai **Äänestäjät** (suljetut anonyymit kyselyt), jotta voit tarkistaa summat suoraan Excelissä tai Google Sheetsissä.
-- **Äänestystä edeltävä äänestäjäluettelon vienti (`XLSX` ja `CSV`):** Kyselyn ylläpitäjien saatavilla kohdassa **Hallitse äänestäjiä** ennen kyselyn sulkeutumista, jotta ääntenlaskija tai toinen ylläpitäjä voi tarkistaa äänioikeutetut äänestäjät ja määritetyt äänipainot ennen äänestyksen alkamista. Se ei koskaan sisällä tietoa siitä, onko kukaan äänestänyt, eikä tuloksia.
-- **BLT-äänestyslippuvienti (vain STV-vaalit):** Saatavilla **Näytä äänet** -näkymästä tai kyselyvalikosta STV-vaalien sulkeuduttua. Listaa ryhmitellyt ehdokasjärjestykset ilman äänestäjien henkilöllisyyksiä, jotta kuka tahansa voi laskea vaalit uudelleen itsenäisessä STV-laskentatyökalussa.
+- **Taulukkoviennit (`XLSX` ja `CSV`):** Saatavilla kohdasta **Vie tulokset** **Näytä äänet** -näkymässä tai kyselyn **...**-valikossa äänestyksen sulkeuduttua (tai tulosten ollessa näkyvissä nimellisissä kyselyissä). Jokainen tiedosto sisältää kolme osiota tai välilehteä: **Kysely** (määritykset, avautumis- ja sulkeutumisajat, päätösvaltaisuus sekä myönnettyjen, annettujen ja käyttämättömien äänten summat), **Vaihtoehdot** (lasketut tulokset) ja **Äänet** (nimelliset kyselyt) tai **Äänestäjät** (suljetut anonyymit kyselyt), jotta voit tarkistaa summat suoraan Excelissä tai Google Sheetsissä.
+- **Äänestystä edeltävä äänestäjäluettelon vienti (`XLSX` ja `CSV`):** Kyselyn ylläpitäjien saatavilla kohdasta **Vie äänestäjäluettelo** kyselyn **...**-valikossa anonyymeissa tai painotetuissa kyselyissä ennen tulosten avautumista, jotta ääntenlaskija tai toinen ylläpitäjä voi tarkistaa äänioikeutetut äänestäjät ja määritetyt äänipainot ennen äänestyksen alkamista. Se ei koskaan sisällä tietoa siitä, onko kukaan äänestänyt, eikä tuloksia.
+- **BLT-äänestyslippuvienti (vain STV-vaalit):** Saatavilla kohdasta **Vie tulokset** **Näytä äänet** -näkymässä tai kyselyn **...**-valikossa STV-vaalien sulkeuduttua. Listaa ryhmitellyt ehdokasjärjestykset ilman äänestäjien henkilöllisyyksiä, jotta kuka tahansa voi laskea vaalit uudelleen itsenäisessä STV-laskentatyökalussa.
 
-![Suljetun painotetun kyselyn kortti, jossa Näytä äänet ja vientivalikko on korostettu](poll-audit-entry.png)
+![Suljetun painotetun kyselyn kortti, jossa Näytä äänet ja kyselyvalikon Vie tulokset on korostettu](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Jokainen, joka voi nähdä suljetun kyselyn tulokset, voi avata **Näytä ääne
 Virallisissa äänestyksissä, valiokunnissa ja vuosikokouksissa äänestäjäluettelo kannattaa valmistella ja tallentaa ennen äänestyksen alkamista:
 
 1. Luo kysely ja valitse **Tallenna luonnoksena (avaa myöhemmin)** tai ajasta tuleva avautumisaika vaiheessa 3 (**Avaa ja sulje**).
-2. Avaa **Hallitse äänestäjiä** tarkistaaksesi äänioikeutetut äänestäjät ja muokataksesi yksittäisiä äänipainoja.
-3. Valitse **Vie äänestäjäluettelo (XLSX)** tai **Vie äänestäjäluettelo (CSV)** tallentaaksesi kopion äänioikeutetuista äänestäjistä ja heidän määritetyistä äänipainoistaan ennen äänestyksen alkamista.
+2. Avaa **Hallitse äänestäjiä** tarkistaaksesi äänioikeutetut äänestäjät, muokataksesi yksittäisiä äänipainoja ja vahvistaaksesi myönnettyjen äänipainojen kokonaismäärän.
+3. Avaa kyselyn **...**-valikko, valitse **Vie äänestäjäluettelo** ja lataa **XLSX**- tai **CSV**-tiedosto tallentaaksesi kopion äänioikeutetuista äänestäjistä ja heidän määritetyistä äänipainoistaan ennen äänestyksen alkamista.
 4. Pyydä ääntenlaskijaa tai toista ylläpitäjää tarkistamaan viety luettelo ja vahvistamaan myönnettyjen äänipainojen kokonaismäärä.
 5. Avaa äänestys, kun luettelosta on sovittu.
 
-![Hallitse äänestäjiä -valintaikkuna ennen äänestyksen avaamista näyttämässä kokonaisäänipainon ja Vie äänestäjäluettelo -painikkeet](pre-vote-voter-roll.png)
+![Vie äänestäjäluettelo -valintaikkuna näyttämässä XLSX- ja CSV-latausvaihtoehdot äänestystä edeltävää tarkistusta varten](pre-vote-voter-roll.png)
 
 Anonyymeissa kyselyissä anonyymiys, painotettu äänestys, äänestäjien poistaminen ja olemassa olevat äänipainot lukittuvat pysyvästi heti kun äänestys avataan. Ylläpitäjät voivat silti lisätä äänestäjiä äänestyksen ollessa auki ja viedä nykyisen äänestäjäluettelon milloin tahansa ennen sulkemista; ennen sulkemista viety äänestäjäluettelo ei koskaan sisällä tietoa siitä, onko kukaan äänestänyt, eikä tuloksia.
 
@@ -93,7 +93,7 @@ Avaa **Näytä äänet** tai lataa suljetun kyselyn **XLSX**- (tai **CSV**-) vie
 - Tarkista kaikki **Lisätty avaamisen jälkeen** -merkinnällä merkityt (`added_after_open = TRUE` viennissä) varmistaaksesi, että myöhäiset lisäykset olivat odotettuja.
 - Varmista painotetuissa kyselyissä jokaisen äänestäjän `vote_weight`. Jos veit äänestystä edeltävän äänestäjäluettelon ennen äänestyksen avaamista, vertaa sitä suljettuun vientiin varmistaaksesi, etteivät olemassa olevien äänestäjien äänipainot muuttuneet.
 
-![Suljetun anonyymin painotetun kyselyn Äänet-sivu näyttämässä myönnetyt, annetut ja käyttämättömät summat, vientipainikkeet, lukitut äänipainot ja Lisätty avaamisen jälkeen -tunnisteen](votes-page-audit.png)
+![Suljetun anonyymin painotetun kyselyn Äänet-sivu näyttämässä myönnetyt, annetut ja käyttämättömät summat, Vie tulokset -painikkeen, lukitut äänipainot ja Lisätty avaamisen jälkeen -tunnisteen](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Jatkamalla yllä olevaa painotettua esimerkkiä: jos `vote_weight_cast` on ehdot
 
 [STV-vaalit](/en/user_manual/polls/stv) ovat aina painottamattomia ja ne voidaan laskea itsenäisesti uudelleen viedyistä äänestyslipuista:
 
-1. Lataa **BLT**-vienti **Näytä äänet** -näkymästä tai kyselyvalikosta. BLT-tiedosto listaa samanlaisen järjestyksen mukaan ryhmitellyt ehdokasjärjestykset ja äänestyslippujen määrät ilman äänestäjien henkilöllisyyksiä, äänestyslippujen tunnisteita tai lähetysjärjestystä.
+1. Valitse **Vie tulokset** **Näytä äänet** -näkymässä tai kyselyn **...**-valikossa ja lataa **BLT**-vienti. BLT-tiedosto listaa samanlaisen järjestyksen mukaan ryhmitellyt ehdokasjärjestykset ja äänestyslippujen määrät ilman äänestäjien henkilöllisyyksiä, äänestyslippujen tunnisteita tai lähetysjärjestystä.
 2. Varmista, että BLT-tiedoston äänestyslippujen määrien summa on yhtä suuri kuin **Kysely**-välilehden `vote_count_cast`.
 3. Lataa BLT-tiedosto itsenäiseen STV-laskentatyökaluun, johon on määritetty samat paikat, laskentamenetelmä (Scottish STV tai Meek STV) ja kiintiö (Droopin kiintiö tai Haren kiintiö), jotta voit tarkistaa valitut ehdokkaat ja kierroskohtaiset siirrot.
 

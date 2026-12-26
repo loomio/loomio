@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: 8ee11c0b25bb17e6
-  before-voting-opens: a93db156de0bc6dc
+  before-voting-opens: 70c90c374beb7415
   who-can-audit: feee317b9322ba36
   scope-of-audit: 8fd1b20ada7a5026
-  auditing-tools: bcfdbeeefd41cae0
-  checking-eligibility-and-weights: 4d3bcface871d1f4
+  auditing-tools: 913123e9195b7663
+  checking-eligibility-and-weights: bb8767378c99366f
   reconciling-totals: 81e9e0f943c6d547
-  checking-the-vote-count: e2879f2f85a66186
+  checking-the-vote-count: 22f3dc37a362b9eb
 title: Auditoria de resultados de enquetes
 title_source: e2e498696f185576
 title_generated: 7cf111bae73b22de
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ O alcance de uma auditoria depende de a enquete ser nominal ou [anônima](/en/us
 A maioria das auditorias usa dois lugares no Loomio — a página **Votos** e as exportações em planilha da enquete — junto com duas exportações opcionais para revisão pré-votação e eleições STV:
 
 - **A página Votos (`View votes`):** Mostra os totais emitidos, votados e que não votaram (incluindo os totais de peso do voto em enquetes ponderadas), lista cada eleitor elegível com quem o convidou e quando ingressou, marca qualquer pessoa adicionada após a abertura da votação (**Adicionado após a abertura**) e permite pesquisar ou filtrar por **Votou** e **Não votou**.
-- **Exportações em planilha (`XLSX` e `CSV`):** Disponíveis em **Ver votos** ou no menu da enquete após o encerramento da votação (ou enquanto os resultados estiverem visíveis em enquetes nominais). Cada arquivo contém três seções ou abas: **Enquete** (configurações, horários de abertura e encerramento, quórum e totais emitidos, votados e não votados), **Opções** (os resultados calculados) e **Votos** (enquetes nominais) ou **Eleitores** (enquetes anônimas encerradas) para que você possa conferir as somas diretamente no Excel ou no Planilhas Google.
-- **Exportação da lista de eleitores pré-votação (`XLSX` e `CSV`):** Disponível para admins da enquete em **Gerenciar eleitores** antes do encerramento da enquete, para que um escrutinador ou segundo administrador possa revisar os eleitores elegíveis e os pesos de voto configurados antes do início da votação. Ela nunca inclui se alguém votou nem quaisquer resultados.
-- **Exportação de cédulas BLT (somente Eleição / STV):** Disponível em **Ver votos** ou no menu da enquete após o encerramento de uma eleição STV. Lista as classificações de candidatos agrupadas sem identidades de eleitores para que qualquer pessoa possa recontar a eleição em uma ferramenta independente de contagem STV.
+- **Exportações em planilha (`XLSX` e `CSV`):** Disponíveis em **Exportar resultados** em **Ver votos** ou no menu **...** da enquete após o encerramento da votação (ou enquanto os resultados estiverem visíveis em enquetes nominais). Cada arquivo contém três seções ou abas: **Enquete** (configurações, horários de abertura e encerramento, quórum e totais emitidos, votados e não votados), **Opções** (os resultados calculados) e **Votos** (enquetes nominais) ou **Eleitores** (enquetes anônimas encerradas) para que você possa conferir as somas diretamente no Excel ou no Planilhas Google.
+- **Exportação da lista de eleitores pré-votação (`XLSX` e `CSV`):** Disponível para admins da enquete em **Exportar lista de eleitores** no menu **...** da enquete em enquetes anônimas ou ponderadas antes de os resultados serem abertos, para que um escrutinador ou segundo administrador possa revisar os eleitores elegíveis e os pesos de voto configurados antes do início da votação. Ela nunca inclui se alguém votou nem quaisquer resultados.
+- **Exportação de cédulas BLT (somente Eleição / STV):** Disponível em **Exportar resultados** em **Ver votos** ou no menu **...** da enquete após o encerramento de uma eleição STV. Lista as classificações de candidatos agrupadas sem identidades de eleitores para que qualquer pessoa possa recontar a eleição em uma ferramenta independente de contagem STV.
 
-![Cartão de uma enquete ponderada encerrada com Ver votos e o menu de exportação destacados](poll-audit-entry.png)
+![Cartão de uma enquete ponderada encerrada com Ver votos e Exportar resultados destacados no menu da enquete](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Qualquer pessoa que possa visualizar os resultados de uma enquete encerrada pode
 Para votações formais, comitês ou assembleias gerais anuais, prepare e salve a lista de eleitores antes do início da votação:
 
 1. Crie a enquete e escolha **Salvar como rascunho (abrir depois)** ou agende um horário futuro de abertura na etapa 3 (**Abertura e encerramento**).
-2. Abra **Gerenciar eleitores** para verificar os eleitores elegíveis e ajustar qualquer peso do voto individual.
-3. Selecione **Exportar lista de eleitores (XLSX)** ou **Exportar lista de eleitores (CSV)** para salvar uma cópia dos eleitores elegíveis e de seus pesos configurados antes do início da votação.
+2. Abra **Gerenciar eleitores** para verificar os eleitores elegíveis, ajustar qualquer peso do voto individual e confirmar o peso total de voto emitido.
+3. Abra o menu **...** da enquete, selecione **Exportar lista de eleitores** e baixe o arquivo **XLSX** ou **CSV** para salvar uma cópia dos eleitores elegíveis e de seus pesos configurados antes do início da votação.
 4. Peça a um escrutinador ou a um segundo administrador para revisar a lista exportada e confirmar o peso total de voto emitido.
 5. Abra a votação quando a lista estiver acordada.
 
-![Janela Gerenciar eleitores antes da abertura da votação mostrando o peso total de voto e os botões Exportar lista de eleitores](pre-vote-voter-roll.png)
+![Janela Exportar lista de eleitores mostrando as opções de download em XLSX e CSV para revisão pré-votação](pre-vote-voter-roll.png)
 
 Em enquetes anônimas, o anonimato, a votação ponderada, a remoção de eleitores e os pesos de voto existentes são bloqueados permanentemente assim que a votação é aberta. Admins ainda podem adicionar eleitores enquanto a votação estiver aberta e podem exportar a lista de eleitores atual a qualquer momento antes do encerramento; a lista de eleitores antes do encerramento nunca inclui se alguém votou nem quaisquer resultados.
 
@@ -93,7 +93,7 @@ Abra **Ver votos** ou baixe a exportação **XLSX** (ou **CSV**) da enquete ence
 - Revise qualquer pessoa marcada como **Adicionado após a abertura** (`added_after_open = TRUE` na exportação) para confirmar que as inclusões tardias eram esperadas.
 - Em enquetes ponderadas, confirme o `vote_weight` de cada eleitor. Se você exportou uma lista de eleitores pré-votação antes de a votação abrir, compare-a com a exportação encerrada para confirmar que os pesos dos eleitores existentes não mudaram.
 
-![Página Votos de uma enquete ponderada anônima encerrada mostrando totais emitidos, votados e não votados, botões de exportação, pesos de voto bloqueados e um selo Adicionado após a abertura](votes-page-audit.png)
+![Página Votos de uma enquete ponderada anônima encerrada mostrando totais emitidos, votados e não votados, Exportar resultados, pesos de voto bloqueados e um selo Adicionado após a abertura](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Continuando o exemplo ponderado acima, se `vote_weight_cast` for `4` em uma Prop
 
 Enquetes de [Eleição (STV)](/en/user_manual/polls/stv) são sempre não ponderadas e podem ser recontadas de forma independente a partir das cédulas exportadas:
 
-1. Baixe a exportação **BLT** em **Ver votos** ou no menu da enquete. O arquivo BLT lista classificações de candidatos agrupadas por padrão idêntico com contagens de cédulas, sem identidades de eleitores, IDs de cédulas ou ordem de envio.
+1. Selecione **Exportar resultados** em **Ver votos** ou no menu **...** da enquete e baixe a exportação **BLT**. O arquivo BLT lista classificações de candidatos agrupadas por padrão idêntico com contagens de cédulas, sem identidades de eleitores, IDs de cédulas ou ordem de envio.
 2. Confirme que a soma das contagens de cédulas no arquivo BLT é igual a `vote_count_cast` na aba **Enquete**.
 3. Carregue o arquivo BLT em uma ferramenta independente de contagem STV configurada com as mesmas vagas, o mesmo método de contagem (STV Escocês ou STV Meek) e a mesma cota (Droop ou Hare) para verificar os candidatos eleitos e as transferências rodada a rodada.
 

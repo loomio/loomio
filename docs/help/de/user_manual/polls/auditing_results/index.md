@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: 44fc597d4dec42b3
-  before-voting-opens: 2712318a1a4b2865
+  before-voting-opens: d7584c106cb0a7bb
   who-can-audit: e35053ba9da9cd83
   scope-of-audit: 90231c9eb9789bbc
-  auditing-tools: 5720e4ea8a692ad5
-  checking-eligibility-and-weights: be4173b9f8223513
+  auditing-tools: 16eeccfe2d84542c
+  checking-eligibility-and-weights: 3d2cd570c651b560
   reconciling-totals: 5739ef2866f88127
-  checking-the-vote-count: b64970fc34219e1b
+  checking-the-vote-count: 9603629ea99ca704
 title: Abstimmungsergebnisse prüfen
 title_source: e2e498696f185576
 title_generated: 8727199b8b0ddac4
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Wie weit eine Prüfung gehen kann, hängt davon ab, ob die Abstimmung namentlich
 Die meisten Prüfungen nutzen zwei Bereiche in Loomio – die Seite **Abstimmungsbeiträge** und die Tabellenexporte der Abstimmung – sowie zwei optionale Exporte für die Prüfung vor Abstimmungsbeginn und für STV-Wahlen:
 
 - **Die Seite „Abstimmungsbeiträge“ (`View votes`):** Zeigt die Summen der ausgegebenen, abgegebenen und noch nicht abgegebenen Stimmen (einschließlich der Stimmgewichtssummen bei gewichteten Abstimmungen), listet alle Stimmberechtigten mit Angaben dazu auf, wer sie eingeladen hat und wann sie beigetreten sind, markiert alle nach Beginn der Abstimmung hinzugefügten Personen (**Nach Beginn hinzugefügt**) und ermöglicht das Suchen oder Filtern nach **Abgestimmt** und **Nicht abgestimmt**.
-- **Tabellenexporte (`XLSX` und `CSV`):** Verfügbar über **Stimmen ansehen** oder das Abstimmungsmenü, nachdem die Abstimmung beendet wurde (oder solange die Ergebnisse bei namentlichen Abstimmungen sichtbar sind). Jede Datei enthält drei Abschnitte oder Tabellenblätter: **Abstimmung** (Einstellungen, Start- und Endzeitpunkt, Quorum sowie die Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen), **Optionen** (die berechneten Ergebnisse) und **Abstimmungsbeiträge** (bei namentlichen Abstimmungen) oder **Abstimmende** (bei beendeten anonymen Abstimmungen), sodass du die Summen direkt in Excel oder Google Sheets prüfen kannst.
-- **Export der Liste der Abstimmenden vor Abstimmungsbeginn (`XLSX` und `CSV`):** Für Abstimmungs-Admins in **Abstimmende verwalten** verfügbar, bevor eine Abstimmung beendet wird, damit eine Prüfperson oder ein zweiter Admin die Stimmberechtigten und die festgelegten Stimmgewichte vor Beginn der Abstimmung überprüfen kann. Der Export enthält niemals Angaben dazu, ob jemand abgestimmt hat, und keine Ergebnisse.
-- **BLT-Stimmzettelexport (nur STV-Wahl):** Verfügbar über **Stimmen ansehen** oder das Abstimmungsmenü, nachdem eine STV-Wahl beendet wurde. Listet gruppierte Kandidatenrangfolgen ohne Identitäten der Abstimmenden auf, sodass jede Person die Wahl in einem unabhängigen STV-Auszählungswerkzeug nachzählen kann.
+- **Tabellenexporte (`XLSX` und `CSV`):** Verfügbar über **Ergebnisse exportieren** unter **Stimmen ansehen** oder im **...**-Menü der Abstimmung, nachdem die Abstimmung beendet wurde (oder solange die Ergebnisse bei namentlichen Abstimmungen sichtbar sind). Jede Datei enthält drei Abschnitte oder Tabellenblätter: **Abstimmung** (Einstellungen, Start- und Endzeitpunkt, Quorum sowie die Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen), **Optionen** (die berechneten Ergebnisse) und **Abstimmungsbeiträge** (bei namentlichen Abstimmungen) oder **Abstimmende** (bei beendeten anonymen Abstimmungen), sodass du die Summen direkt in Excel oder Google Sheets prüfen kannst.
+- **Export der Liste der Abstimmenden vor Abstimmungsbeginn (`XLSX` und `CSV`):** Für Abstimmungs-Admins über **Liste der Abstimmenden exportieren** im **...**-Menü der Abstimmung bei anonymen oder gewichteten Abstimmungen verfügbar, bevor die Ergebnisse sichtbar sind, damit eine Prüfperson oder ein zweiter Admin die Stimmberechtigten und die festgelegten Stimmgewichte vor Beginn der Abstimmung überprüfen kann. Der Export enthält niemals Angaben dazu, ob jemand abgestimmt hat, und keine Ergebnisse.
+- **BLT-Stimmzettelexport (nur STV-Wahl):** Verfügbar über **Ergebnisse exportieren** unter **Stimmen ansehen** oder im **...**-Menü der Abstimmung, nachdem eine STV-Wahl beendet wurde. Listet gruppierte Kandidatenrangfolgen ohne Identitäten der Abstimmenden auf, sodass jede Person die Wahl in einem unabhängigen STV-Auszählungswerkzeug nachzählen kann.
 
-![Eine beendete gewichtete Abstimmungskarte mit hervorgehobenem „Stimmen ansehen“ und Exportmenü](poll-audit-entry.png)
+![Eine beendete gewichtete Abstimmungskarte mit hervorgehobenem „Stimmen ansehen“ und „Ergebnisse exportieren“ im Abstimmungsmenü](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Alle, die das Ergebnis einer beendeten Abstimmung sehen können, können **Stimm
 Bereite bei formellen Abstimmungen, Ausschüssen oder Mitgliederversammlungen die Liste der Abstimmenden vor, bevor die Abstimmung beginnt:
 
 1. Erstelle die Abstimmung und wähle **Als Entwurf speichern (später öffnen)** oder plane in Schritt 3 (**Öffnen & beenden**) einen zukünftigen Startzeitpunkt.
-2. Öffne **Abstimmende verwalten**, um die Stimmberechtigten zu prüfen und einzelne Stimmgewichte anzupassen.
-3. Wähle **Liste der Abstimmenden exportieren (XLSX)** oder **Liste der Abstimmenden exportieren (CSV)**, um vor Beginn der Abstimmung eine Kopie der Stimmberechtigten und ihrer festgelegten Stimmgewichte zu speichern.
+2. Öffne **Abstimmende verwalten**, um die Stimmberechtigten zu prüfen, einzelne Stimmgewichte anzupassen und das gesamte ausgegebene Stimmgewicht zu bestätigen.
+3. Öffne das **...**-Menü der Abstimmung, wähle **Liste der Abstimmenden exportieren** und lade die **XLSX**- oder **CSV**-Datei herunter, um vor Beginn der Abstimmung eine Kopie der Stimmberechtigten und ihrer festgelegten Stimmgewichte zu speichern.
 4. Lass eine Prüfperson oder einen zweiten Admin die exportierte Liste prüfen und das gesamte ausgegebene Stimmgewicht bestätigen.
 5. Öffne die Abstimmung, sobald die Liste abgestimmt ist.
 
-![Der Dialog „Abstimmende verwalten“ vor Beginn der Abstimmung mit dem gesamten Stimmgewicht und den Schaltflächen zum Exportieren der Liste der Abstimmenden](pre-vote-voter-roll.png)
+![Der Dialog „Liste der Abstimmenden exportieren“ mit den Download-Optionen XLSX und CSV für die Prüfung vor Abstimmungsbeginn](pre-vote-voter-roll.png)
 
 Bei anonymen Abstimmungen werden Anonymität, gewichtete Abstimmung, das Entfernen von Abstimmenden sowie bestehende Stimmgewichte dauerhaft gesperrt, sobald die Abstimmung beginnt. Admins können während einer laufenden Abstimmung weiterhin Abstimmende hinzufügen und die aktuelle Liste der Abstimmenden jederzeit vor dem Beenden exportieren; die Liste vor dem Beenden enthält niemals Angaben dazu, ob jemand abgestimmt hat, und keine Ergebnisse.
 
@@ -93,7 +93,7 @@ Die Prüfung der Liste der Abstimmenden funktioniert bei jeder Abstimmung gleich
 - Prüfe alle Personen mit der Kennzeichnung **Nach Beginn hinzugefügt** (`added_after_open = TRUE` im Export), um sicherzustellen, dass nachträgliche Ergänzungen erwartet waren.
 - Bestätige bei gewichteten Abstimmungen das `vote_weight` jeder abstimmenden Person. Wenn du vor Beginn der Abstimmung eine Liste der Abstimmenden exportiert hast, vergleiche sie mit dem Export nach dem Beenden, um zu bestätigen, dass sich die Stimmgewichte bestehender Abstimmender nicht geändert haben.
 
-![Die Seite „Abstimmungsbeiträge“ einer beendeten anonymen gewichteten Abstimmung mit Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen, Exportschaltflächen, gesperrten Stimmgewichten und der Kennzeichnung „Nach Beginn hinzugefügt“](votes-page-audit.png)
+![Die Seite „Abstimmungsbeiträge“ einer beendeten anonymen gewichteten Abstimmung mit Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen, „Ergebnisse exportieren“, gesperrten Stimmgewichten und der Kennzeichnung „Nach Beginn hinzugefügt“](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Um das gewichtete Beispiel von oben fortzuführen: Wenn `vote_weight_cast` bei e
 
 [STV-Wahlen](/en/user_manual/polls/stv) sind immer ungewichtet und können anhand exportierter Stimmzettel unabhängig nachgezählt werden:
 
-1. Lade den **BLT**-Export über **Stimmen ansehen** oder das Abstimmungsmenü herunter. Die BLT-Datei listet Kandidatenrangfolgen gruppiert nach identischem Muster mit Stimmzettelanzahlen auf – ohne Identitäten der Abstimmenden, Stimmzettel-IDs oder Abgabereihenfolge.
+1. Wähle **Ergebnisse exportieren** unter **Stimmen ansehen** oder im **...**-Menü der Abstimmung und lade den **BLT**-Export herunter. Die BLT-Datei listet Kandidatenrangfolgen gruppiert nach identischem Muster mit Stimmzettelanzahlen auf – ohne Identitäten der Abstimmenden, Stimmzettel-IDs oder Abgabereihenfolge.
 2. Bestätige, dass die Summe der Stimmzettelanzahlen in der BLT-Datei gleich `vote_count_cast` auf dem Tabellenblatt **Abstimmung** ist.
 3. Lade die BLT-Datei in ein unabhängiges STV-Auszählungswerkzeug mit denselben Sitzen, derselben Auszählungsmethode (Scottish STV oder Meek STV) und derselben Quote (Droop oder Hare), um die gewählten Kandidierenden und die Übertragungen pro Runde zu überprüfen.
 

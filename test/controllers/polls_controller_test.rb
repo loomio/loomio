@@ -169,4 +169,19 @@ class PollsControllerTest < ActionController::TestCase
     get :export_voters, params: { key: poll.key }, format: :csv
     assert_response :redirect
   end
+
+  test "export_voters denies named unweighted polls" do
+    @group.add_admin!(@user)
+    poll = PollService.create(params: {
+      title: "Named Unweighted",
+      poll_type: "proposal",
+      topic_id: @discussion.topic.id,
+      closing_at: 3.days.from_now,
+      poll_option_names: %w[agree disagree]
+    }, actor: @user)
+
+    sign_in @user
+    get :export_voters, params: { key: poll.key }, format: :csv
+    assert_response :redirect
+  end
 end

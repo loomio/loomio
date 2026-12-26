@@ -2316,6 +2316,8 @@ zh_TW:
     default_templates_info: 這是群組的投票範本。點選任一範本即可發起投票，或編輯範本以符合群組的流程。
     default_templates_gallery_info: Loomio 提供更多投票方式——瀏覽投票範本庫以試用或加入。
     save_poll_as_template_hint: 已從投票複製設定與選項。為範本取一個可重複使用的名稱，並替換該決定專屬的細節。
+    export_results: 匯出結果
+    export_voters: 匯出投票者名單
   poll_common_attachment_form:
     label: 附件
   poll_common_add_option:
@@ -3890,3 +3892,16 @@ zh_TW:
     blocked: 已否決電子郵件寄件者 | 已否決 %{count} 位電子郵件寄件者
   batch_people:
     select_person: 選取人員
+  poll_export_modal:
+    results_title: 匯出結果
+    voter_roll_title: 匯出投票者名單
+    voter_roll_intro: 下載符合資格的投票者及其設定的投票權重。此匯出檔案絕不包含投票狀態或選票內容。
+    as_xlsx: 試算表 (XLSX)
+    as_csv: 試算表 (CSV)
+    as_blt: 選票 (BLT)
+    results_xlsx_description: 包含「投票」、「選項」及「投票記錄」或「投票者」獨立工作表的工作簿，適用於 Excel 或 Google 試算表
+    results_csv_description: 純文字 CSV，包含投票摘要、選項結果及投票記錄或投票者名單
+    results_blt_description: 不含投票者身分的彙整候選人排序，供獨立進行 STV 重新計票
+    voter_roll_xlsx_description: 包含「投票」設定與符合資格的「投票者」工作表的工作簿，便於在 Excel 或 Google 試算表中進行投票前審查
+    voter_roll_csv_description: 純文字 CSV，列出投票設定、符合資格的投票者及設定的投票權重
+    manual_link_suffix: "，參閱使用手冊中的驗證步驟"
