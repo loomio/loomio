@@ -108,6 +108,61 @@ test('weighted_proposal_result', async ({ page, manual: screenshot }) => {
   });
 });
 
+// --- 4.16b Auditing poll results ---
+
+test('auditing_poll_entry', async ({ page, manual: screenshot }) => {
+  await page.setViewportSize({ width: 800, height: 1800 });
+  await page.goto('/dev/setup_manual_all_hands_auditing?mode=closed');
+  await expect(page.locator('.poll-created .poll-common-chart-table tbody tr').first()).toBeVisible();
+  await page.locator('.poll-created .action-menu--btn').click();
+  await expect(page.locator('.v-overlay--active .action-dock__button--export_poll_xlsx')).toBeVisible();
+  await screenshot.captureRegion(
+    'polls/auditing_results/poll-audit-entry',
+    ['.poll-created', '.v-overlay--active .v-list'],
+    {
+      padding: 16,
+      width: 800,
+      height: 1800,
+      clearSelection: true,
+      spotlight: spotlight(['.poll-created .action-dock__button--view_votes', '.poll-created .action-menu--btn', '.v-overlay--active .v-list'], 12, 16)
+    }
+  );
+});
+
+test('auditing_pre_vote_voter_roll', async ({ page, manual: screenshot }) => {
+  await page.setViewportSize({ width: 1200, height: 900 });
+  await page.goto('/dev/setup_manual_all_hands_auditing?mode=pre_vote');
+  await page.locator('.action-dock__button--announce_poll').click();
+  await expect(page.locator('.poll-members-form__export-voters-xlsx')).toBeVisible();
+  await expect(page.locator('.poll-members-form__list')).toContainText(content.base.people.mateo.name);
+  await screenshot.captureElement('polls/auditing_results/pre-vote-voter-roll', '.poll-members-form', {
+    width: 1200,
+    height: 900,
+    spotlight: spotlight([
+      '.poll-members-form__total-weight',
+      '.poll-members-form__export-voters-xlsx',
+      '.poll-members-form__export-voters-csv'
+    ], 12, 14)
+  });
+});
+
+test('auditing_votes_page', async ({ page, manual: screenshot }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto('/dev/setup_manual_all_hands_auditing?mode=closed&view=votes');
+  await expect(page.locator('.poll-common-votes-panel__summary')).toBeVisible();
+  await expect(page.locator('.poll-common-votes-panel__late-badge')).toBeVisible();
+  await page.evaluate(async () => {
+    await Promise.all(Array.from(document.querySelectorAll('.poll-common-votes-panel img')).map(img =>
+      img.complete ? Promise.resolve() : new Promise(resolve => { img.onload = resolve; img.onerror = resolve; })
+    ));
+  });
+  await screenshot.captureElement('polls/auditing_results/votes-page-audit', '.poll-common-votes-panel', {
+    width: 1440,
+    height: 1000,
+    padding: 16
+  });
+});
+
 // --- 4.17 Vote share requirements (P2) ---
 
 test('vote_share_agree_option', async ({ page, manual: screenshot }) => {

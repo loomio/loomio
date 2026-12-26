@@ -1,6 +1,6 @@
 ---
 title: Wahl
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: d7dae201e7c0d021
@@ -33,7 +33,7 @@ generated:
   method-and-quota: 5fd11096fe63313e
   elected-candidates: 1f60b374dbc6d9bd
   round-by-round-details: 06e99ac5e0657ee4
-  exporting-ballots: 83303351415d1187
+  exporting-ballots: 4438fc22bd64b978
   share-an-outcome: b4028ac7f52dae31
 title_source: 4e5c805d417e4c1e
 title_generated: a9985530aa4e7e54
@@ -194,4 +194,4 @@ Teile ein Fazit, wenn die Wahl beendet ist. Nenne die gewählten Personen und gi
 
 ## Stimmzettel exportieren
 
-Nachdem die Wahl beendet ist, können Personen, die das Ergebnis sehen dürfen, die Stimmzettel im BLT-Format für eine unabhängige Nachzählung oder Prüfung exportieren. Der Export enthält die Rangfolgen der Kandidierenden und fasst identische Rangfolgen in einer einzigen Zeile mit der Anzahl der Stimmzettel zusammen. Bei anonymen Wahlen enthält er keine Identitäten der Abstimmenden, Stimmzettelkennungen, Abgabezeitpunkte oder Angaben zur Reihenfolge der Abgabe. Unter [Abstimmungsergebnisse prüfen](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) erfährst du, wie du die Liste der Abstimmenden und den BLT-Export bei einer Prüfung kombinierst.
+Nachdem die Wahl beendet ist, können Personen, die das Ergebnis sehen dürfen, die Stimmzettel im BLT-Format für eine unabhängige Nachzählung oder Prüfung exportieren. Der Export enthält die Rangfolgen der Kandidierenden und fasst identische Rangfolgen in einer einzigen Zeile mit der Anzahl der Stimmzettel zusammen. Bei anonymen Wahlen enthält er keine Identitäten der Abstimmenden, Stimmzettelkennungen, Abgabezeitpunkte oder Angaben zur Reihenfolge der Abgabe. Unter [Abstimmungsergebnisse prüfen](/en/user_manual/polls/auditing_results#election-stv-polls) erfährst du, wie du die Liste der Abstimmenden und den BLT-Export bei einer Prüfung kombinierst.

@@ -1,31 +1,29 @@
 ---
 sections:
-  introduction: 05ae0f035d460a8e
-  before-voting-opens: f56fb30c73868f11
+  introduction: 6d86b14bb22d38f7
+  before-voting-opens: ffdfe2ac095a6e45
   who-can-audit: c52a5739e25323a3
-  named-polls: 1c031f4364750ee4
-  anonymous-unweighted-polls: d645049b156b2894
-  anonymous-weighted-polls: b1c780398a60ccaf
-  stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: a19d0b541fb1e397
+  auditing-tools: f4c2176808e3c084
+  checking-eligibility-and-weights: 20a861e997653f66
+  reconciling-totals: 4e22e8592cffd52f
+  checking-the-vote-count: 2a39ef42f694d38a
 generated:
-  introduction: 8703333a65e826af
-  before-voting-opens: 9f3916ea16295ab8
+  introduction: 8ee11c0b25bb17e6
+  before-voting-opens: a93db156de0bc6dc
   who-can-audit: feee317b9322ba36
-  named-polls: ea34a89cb6c40ac5
-  anonymous-unweighted-polls: 83a55de07bc32436
-  anonymous-weighted-polls: 2a9aeaf398d015e5
-  stv-elections: df01cd5008a33205
   scope-of-audit: 8fd1b20ada7a5026
-  auditing-tools: eca028a3bef15d3e
+  auditing-tools: bcfdbeeefd41cae0
+  checking-eligibility-and-weights: 4d3bcface871d1f4
+  reconciling-totals: 81e9e0f943c6d547
+  checking-the-vote-count: e2879f2f85a66186
 title: Auditoria de resultados de enquetes
 title_source: e2e498696f185576
 title_generated: 7cf111bae73b22de
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -35,7 +33,12 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 
 <!-- seo-description: Como verificar eleitores elegíveis, pesos de voto bloqueados, totais de participação e resultados em enquetes nominais, anônimas, ponderadas e eleições STV no Loomio. -->
 
-O Loomio oferece a membros e administradores ferramentas integradas para verificar quem estava elegível para votar, confirmar se os totais emitidos, votados e não votados conferem e verificar os resultados publicados.
+Uma auditoria ajuda um grupo, conselho ou escrutinador a verificar se uma votação foi conduzida de forma justa e se o resultado publicado fecha corretamente. No Loomio, uma auditoria responde a quatro perguntas práticas:
+
+- **Elegibilidade:** As pessoas certas estavam na lista de eleitores e alguém foi adicionado após a abertura da votação?
+- **Pesos:** Cada eleitor tinha o peso do voto correto e os pesos foram bloqueados assim que a votação começou?
+- **Conciliação:** Os totais emitidos, votados e não votados (tanto de eleitores quanto de peso do voto) fecham corretamente?
+- **Conferência da contagem:** O que você pode verificar por conta própria em uma planilha ou contador STV e o que o Loomio oculta para proteger o anonimato dos eleitores?
 
 O alcance de uma auditoria depende de a enquete ser nominal ou [anônima](/en/user_manual/polls/anonymous_voting), de a [votação ponderada](/en/user_manual/polls/weighted_voting) estar ativada e de a enquete ser uma [Eleição (STV)](/en/user_manual/polls/stv).
 
@@ -49,6 +52,8 @@ A maioria das auditorias usa dois lugares no Loomio — a página **Votos** e as
 - **Exportações em planilha (`XLSX` e `CSV`):** Disponíveis em **Ver votos** ou no menu da enquete após o encerramento da votação (ou enquanto os resultados estiverem visíveis em enquetes nominais). Cada arquivo contém três seções ou abas: **Enquete** (configurações, horários de abertura e encerramento, quórum e totais emitidos, votados e não votados), **Opções** (os resultados calculados) e **Votos** (enquetes nominais) ou **Eleitores** (enquetes anônimas encerradas) para que você possa conferir as somas diretamente no Excel ou no Planilhas Google.
 - **Exportação da lista de eleitores pré-votação (`XLSX` e `CSV`):** Disponível para admins da enquete em **Gerenciar eleitores** antes do encerramento da enquete, para que um escrutinador ou segundo administrador possa revisar os eleitores elegíveis e os pesos de voto configurados antes do início da votação. Ela nunca inclui se alguém votou nem quaisquer resultados.
 - **Exportação de cédulas BLT (somente Eleição / STV):** Disponível em **Ver votos** ou no menu da enquete após o encerramento de uma eleição STV. Lista as classificações de candidatos agrupadas sem identidades de eleitores para que qualquer pessoa possa recontar a eleição em uma ferramenta independente de contagem STV.
+
+![Cartão de uma enquete ponderada encerrada com Ver votos e o menu de exportação destacados](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,66 +77,66 @@ Para votações formais, comitês ou assembleias gerais anuais, prepare e salve 
 4. Peça a um escrutinador ou a um segundo administrador para revisar a lista exportada e confirmar o peso total de voto emitido.
 5. Abra a votação quando a lista estiver acordada.
 
+![Janela Gerenciar eleitores antes da abertura da votação mostrando o peso total de voto e os botões Exportar lista de eleitores](pre-vote-voter-roll.png)
+
 Em enquetes anônimas, o anonimato, a votação ponderada, a remoção de eleitores e os pesos de voto existentes são bloqueados permanentemente assim que a votação é aberta. Admins ainda podem adicionar eleitores enquanto a votação estiver aberta e podem exportar a lista de eleitores atual a qualquer momento antes do encerramento; a lista de eleitores antes do encerramento nunca inclui se alguém votou nem quaisquer resultados.
 
-<!-- translation-section: named-polls -->
+<!-- translation-section: checking-eligibility-and-weights -->
 
-## Auditoria de enquetes nominais
+## Verificando elegibilidade e pesos de voto
 
-Enquetes nominais registram a identidade de cada eleitor junto com suas escolhas, carimbos de data e hora e peso do voto.
+A verificação da lista de eleitores funciona da mesma maneira em todas as enquetes — nominais ou anônimas, ponderadas ou não ponderadas.
 
-1. Baixe a exportação **XLSX** (ou **CSV**) após o encerramento da enquete.
-2. Na aba **Votos**, confirme que cada linha corresponde a um eleitor elegível e verifique seu `vote_weight` (para enquetes ponderadas).
-3. Conte as linhas com um carimbo de data e hora `cast_at` e confirme que o total corresponde a `vote_count_cast` na aba **Enquete**. Para enquetes ponderadas, some `vote_weight` das linhas votadas e não votadas e confirme que correspondem a `vote_weight_cast` e `vote_weight_uncast`.
-4. Recalcule o total de cada opção diretamente a partir das colunas por opção na aba **Votos** (multiplicando cada escolha por `vote_weight` em enquetes ponderadas) e compare com a aba **Opções**.
+Abra **Ver votos** ou baixe a exportação **XLSX** (ou **CSV**) da enquete encerrada e revise a aba **Votos** (enquetes nominais) ou a aba **Eleitores** (enquetes anônimas):
 
-<!-- translation-section: anonymous-unweighted-polls -->
+- Confirme que cada linha corresponde a um eleitor elegível e verifique quem o convidou e quando ele foi adicionado.
+- Revise qualquer pessoa marcada como **Adicionado após a abertura** (`added_after_open = TRUE` na exportação) para confirmar que as inclusões tardias eram esperadas.
+- Em enquetes ponderadas, confirme o `vote_weight` de cada eleitor. Se você exportou uma lista de eleitores pré-votação antes de a votação abrir, compare-a com a exportação encerrada para confirmar que os pesos dos eleitores existentes não mudaram.
 
-## Auditoria de enquetes anônimas não ponderadas
+![Página Votos de uma enquete ponderada anônima encerrada mostrando totais emitidos, votados e não votados, botões de exportação, pesos de voto bloqueados e um selo Adicionado após a abertura](votes-page-audit.png)
 
-Enquetes anônimas não ponderadas armazenam cédulas desvinculadas, sem identidades de eleitores, carimbos de data e hora ou ordem de envio. As exportações incluem a lista de participação e os totais agregados por opção, sem cédulas individuais.
+<!-- translation-section: reconciling-totals -->
 
-1. Baixe a exportação **XLSX** (ou **CSV**) após o encerramento da enquete.
-2. Na aba **Eleitores**, confirme o eleitorado elegível e verifique se há eleitores marcados com `added_after_open`.
-3. Quando o limite de participação for atingido, conte as linhas com `vote_cast = TRUE` e `vote_cast = FALSE` e verifique se elas correspondem a `vote_count_cast`, `vote_count_uncast` e `vote_count_eligible` na aba **Enquete**.
-4. Na aba **Opções**, reconcilie os totais das opções com `vote_count_cast`:
-   - **Proposta** e **Múltipla escolha de seleção única:** A soma das contagens de votos das opções mais **Nenhuma das acima** (se ativada) é igual a `vote_count_cast`.
-   - **Múltipla escolha de seleção múltipla:** A contagem de cada opção é no máximo `vote_count_cast`, e o total de seleções fica dentro dos limites mínimo e máximo de escolhas da enquete multiplicados por `vote_count_cast`.
-   - **Enquete de distribuição:** O total de pontos em todas as opções é no máximo `points_per_voter × vote_count_cast`.
-   - **Enquete de avaliação:** A pontuação total de cada opção fica entre `score_min × vote_count_cast` e `score_max × vote_count_cast`.
-   - **Enquete de classificação:** Quando todos os eleitores classificam o mesmo número de opções `n`, o total de pontos em todas as opções é igual a `vote_count_cast × n × (n + 1) ÷ 2`.
+## Conciliando totais emitidos, votados e não votados
 
-<!-- translation-section: anonymous-weighted-polls -->
+A conciliação da participação funciona da mesma maneira em todos os tipos de enquete. Na exportação **XLSX** ou **CSV**, compare a aba **Votos** (ou **Eleitores**) com as linhas de resumo na aba **Enquete**:
 
-## Auditoria de enquetes anônimas ponderadas
+- **Contagem de eleitores (todas as enquetes):** Conte as linhas que votaram — linhas com um carimbo de data/hora `cast_at` em enquetes nominais ou `vote_cast = TRUE` em enquetes anônimas encerradas após o limite de participação ser atingido — e as linhas que não votaram. Confirme que elas correspondem a `vote_count_cast` e `vote_count_uncast`, e que `vote_count_cast + vote_count_uncast = vote_count_eligible`.
+- **Pesos de voto (enquetes ponderadas):** Some `vote_weight` para as linhas votadas e não votadas, confirme que correspondem a `vote_weight_cast` e `vote_weight_uncast`, e confirme que `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
 
-Em enquetes anônimas ponderadas, o Loomio nunca armazena cédulas ponderadas individuais nem contagens de eleitores por opção. Armazenar uma cédula junto com um peso distinto (como `12.375`) ou combinar contagens de eleitores por opção com totais ponderados poderia revelar como eleitores específicos votaram. Em vez disso, cada voto é somado diretamente aos totais ponderados das opções escolhidas no momento do envio.
+Por exemplo, se três eleitores com pesos `2`, `1` e `1` votarem e um eleitor com peso `2` não votar, a aba de eleitores soma `4` de peso votado e `2` de peso não votado (`6` elegíveis), correspondendo a `vote_weight_cast = 4`, `vote_weight_uncast = 2` e `vote_weight_eligible = 6` na aba **Enquete**.
 
-1. Compare a lista de eleitores anterior à abertura (se exportada antes do início da votação) com a aba **Eleitores** na exportação **XLSX** ou **CSV** encerrada para confirmar que os pesos existentes não mudaram e identificar quaisquer eleitores adicionados posteriormente (`added_after_open = TRUE`).
-2. Na aba **Eleitores**, verifique tanto a contagem de pessoas quanto as somas de pesos:
-   - Conte as linhas com `vote_cast = TRUE` e `vote_cast = FALSE` e compare com `vote_count_cast` e `vote_count_uncast` na aba **Enquete**.
-   - Some `vote_weight` onde `vote_cast = TRUE` e confirme que é igual a `vote_weight_cast`.
-   - Some `vote_weight` onde `vote_cast = FALSE` e confirme que é igual a `vote_weight_uncast`.
-   - Confirme que `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
-3. Na aba **Opções**, reconcilie a coluna ponderada `score` com `vote_weight_cast`:
-   - **Proposta** e **Múltipla escolha de seleção única:** A soma das pontuações ponderadas das opções mais `vote_weight_none_of_the_above` (se ativada) é igual a `vote_weight_cast`.
-   - **Múltipla escolha de seleção múltipla:** A pontuação ponderada de cada opção é no máximo `vote_weight_cast`, e a soma das pontuações ponderadas das opções fica dentro de `[choice_count_min, choice_count_max] × vote_weight_cast`.
-   - **Enquete de distribuição:** A soma das pontuações ponderadas das opções é no máximo `points_per_voter × vote_weight_cast`.
-   - **Enquete de avaliação:** A média ponderada `average` de cada opção fica entre `score_min` e `score_max`, e sua pontuação ponderada `score` fica entre `score_min × vote_weight_cast` e `score_max × vote_weight_cast`.
-   - **Enquete de classificação:** Quando todos os eleitores classificam o mesmo número de opções `n`, a soma das pontuações ponderadas das opções é igual a `vote_weight_cast × n × (n + 1) ÷ 2`.
+<!-- translation-section: checking-the-vote-count -->
 
-Por exemplo, se três eleitores com pesos `2`, `1` e `1` votarem em uma Proposta (e um eleitor com peso `2` não votar), a aba **Eleitores** soma `4` de peso votado e `2` de peso não votado (`6` elegíveis), e os votos ponderados da aba **Opções** entre Concordo, Discordo e Me abstenho somam `4`.
+## Conferindo a contagem de votos
 
-<!-- translation-section: stv-elections -->
+A forma de verificar os totais das opções na aba **Opções** depende de a enquete ser nominal, anônima ou uma Eleição (STV).
 
-## Auditoria de enquetes de Eleição (STV)
+### Enquetes nominais (não ponderadas e ponderadas)
 
-Enquetes de [Eleição (STV)](/en/user_manual/polls/stv) são sempre não ponderadas e podem ser auditadas em duas etapas: verifique a lista do eleitorado e, em seguida, reconte as cédulas de forma independente.
+Enquetes nominais registram a identidade de cada eleitor junto com suas escolhas, horários e peso do voto na aba **Votos**. Você pode recontar a enquete inteira diretamente em uma planilha: recalcule o total de cada opção a partir das colunas por opção na aba **Votos** (multiplicando cada escolha por `vote_weight` em enquetes ponderadas) e compare seus totais com a aba **Opções**.
 
-1. Baixe a exportação **XLSX** (ou **CSV**) e verifique a aba **Eleitores** (ou a aba **Votos** para eleições nominais) para confirmar a elegibilidade e verificar `vote_count_cast + vote_count_uncast = vote_count_eligible`.
-2. Baixe a exportação **BLT** em **Ver votos** ou no menu da enquete. O arquivo BLT lista as classificações de candidatos agrupadas por padrão idêntico com as contagens de cédulas, sem identidades de eleitores, IDs de cédulas ou ordem de envio.
-3. Confirme que a soma das contagens de cédulas no arquivo BLT é igual a `vote_count_cast` na aba **Enquete**.
-4. Carregue o arquivo BLT em uma ferramenta independente de apuração STV configurada com as mesmas vagas, o mesmo método de contagem (Scottish STV ou Meek STV) e a mesma cota (Droop ou Hare) para verificar os candidatos eleitos e as transferências rodada a rodada.
+### Enquetes anônimas (não ponderadas e ponderadas)
+
+Enquetes anônimas não incluem cédulas individuais nas exportações. Em enquetes anônimas não ponderadas, as cédulas são armazenadas sem identidades de eleitores, horários ou ordem de envio. Em enquetes anônimas ponderadas, o Loomio nunca armazena cédulas ponderadas individuais nem contagens de eleitores por opção — armazenar uma cédula junto a um peso distinto (como `12.375`) ou combinar contagens de eleitores por opção com totais ponderados poderia revelar como eleitores específicos votaram. Em vez disso, cada voto é somado diretamente aos totais ponderados das opções escolhidas no momento do envio.
+
+Em vez de recontar cédulas individuais, concilie a aba **Opções** com o **total votado** da enquete — `vote_count_cast` em enquetes não ponderadas ou `vote_weight_cast` em enquetes ponderadas (comparando com a coluna ponderada `score`):
+
+- **Proposta e Múltipla escolha de escolha única:** A soma dos totais das opções mais **Nenhuma das acima** (`vote_weight_none_of_the_above` em enquetes ponderadas, se ativado) é igual ao total votado.
+- **Múltipla escolha com várias opções:** O total de cada opção é no máximo o total votado, e a soma de todas as opções fica entre `choice_count_min × cast total` e `choice_count_max × cast total`.
+- **Enquete de distribuição:** A soma de todas as opções é no máximo `points_per_voter × cast total`.
+- **Enquete de avaliação:** A pontuação total de cada opção fica entre `score_min × cast total` e `score_max × cast total` (e em enquetes ponderadas, sua média ponderada `average` fica entre `score_min` e `score_max`).
+- **Enquete de classificação:** Quando todos os eleitores classificam o mesmo número de opções `n`, a soma de todas as opções é igual a `cast total × n × (n + 1) ÷ 2`.
+
+Continuando o exemplo ponderado acima, se `vote_weight_cast` for `4` em uma Proposta, os votos ponderados entre Concordo, Discordo e Me abstenho na aba **Opções** somarão `4`.
+
+### Enquetes de Eleição (STV)
+
+Enquetes de [Eleição (STV)](/en/user_manual/polls/stv) são sempre não ponderadas e podem ser recontadas de forma independente a partir das cédulas exportadas:
+
+1. Baixe a exportação **BLT** em **Ver votos** ou no menu da enquete. O arquivo BLT lista classificações de candidatos agrupadas por padrão idêntico com contagens de cédulas, sem identidades de eleitores, IDs de cédulas ou ordem de envio.
+2. Confirme que a soma das contagens de cédulas no arquivo BLT é igual a `vote_count_cast` na aba **Enquete**.
+3. Carregue o arquivo BLT em uma ferramenta independente de contagem STV configurada com as mesmas vagas, o mesmo método de contagem (STV Escocês ou STV Meek) e a mesma cota (Droop ou Hare) para verificar os candidatos eleitos e as transferências rodada a rodada.
 
 <!-- translation-section: scope-of-audit -->
 

@@ -1,6 +1,6 @@
 ---
 title: Eleição
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: 6a58f6e69c44bd94
@@ -33,7 +33,7 @@ generated:
   method-and-quota: 48b258a8f00b7061
   elected-candidates: 2ffd0fb112dbf922
   round-by-round-details: '0001883611dc8837'
-  exporting-ballots: 1704f4a241d4aa35
+  exporting-ballots: 20925a8c4ebc7ccc
   share-an-outcome: f0ed01c573558187
 title_source: 4e5c805d417e4c1e
 title_generated: 960968aea010d9d9
@@ -194,4 +194,4 @@ Quando a eleição for encerrada, compartilhe uma conclusão. Informe os nomes d
 
 ## Exportação de cédulas
 
-Após o encerramento da eleição, as pessoas que podem visualizar os resultados podem exportar as cédulas no formato BLT para uma recontagem ou auditoria independente. A exportação contém as classificações dos candidatos por preferência e reúne classificações idênticas em uma única linha com a contagem de cédulas. Em eleições anônimas, ela não contém identidades dos eleitores, identificadores das cédulas, horários de envio nem ordem de envio. Veja [Auditoria dos resultados da enquete](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) para saber como combinar a lista de eleitores e a exportação BLT em uma auditoria.
+Após o encerramento da eleição, as pessoas que podem visualizar os resultados podem exportar as cédulas no formato BLT para uma recontagem ou auditoria independente. A exportação contém as classificações dos candidatos por preferência e reúne classificações idênticas em uma única linha com a contagem de cédulas. Em eleições anônimas, ela não contém identidades dos eleitores, identificadores das cédulas, horários de envio nem ordem de envio. Veja [Auditoria dos resultados da enquete](/en/user_manual/polls/auditing_results#election-stv-polls) para saber como combinar a lista de eleitores e a exportação BLT em uma auditoria.

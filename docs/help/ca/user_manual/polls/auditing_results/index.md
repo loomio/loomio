@@ -1,31 +1,29 @@
 ---
 sections:
-  introduction: 05ae0f035d460a8e
-  before-voting-opens: f56fb30c73868f11
+  introduction: 6d86b14bb22d38f7
+  before-voting-opens: ffdfe2ac095a6e45
   who-can-audit: c52a5739e25323a3
-  named-polls: 1c031f4364750ee4
-  anonymous-unweighted-polls: d645049b156b2894
-  anonymous-weighted-polls: b1c780398a60ccaf
-  stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: a19d0b541fb1e397
+  auditing-tools: f4c2176808e3c084
+  checking-eligibility-and-weights: 20a861e997653f66
+  reconciling-totals: 4e22e8592cffd52f
+  checking-the-vote-count: 2a39ef42f694d38a
 generated:
-  introduction: cee13f0fb07a564d
-  before-voting-opens: 5d21e6f4cdd6e189
+  introduction: 1e6e7bfb9dad11f0
+  before-voting-opens: bd42f82aa280ff65
   who-can-audit: c6aa4b236dacfa46
-  named-polls: 681b4a61b757bf61
-  anonymous-unweighted-polls: e87a3da62d7416a7
-  anonymous-weighted-polls: bef03d53aae17962
-  stv-elections: 1f588bb9ff542bef
   scope-of-audit: 102b4298e1f535cc
-  auditing-tools: db4c1a871f02549a
+  auditing-tools: b222b55f8d3794bc
+  checking-eligibility-and-weights: c2bcbe04cfd974ba
+  reconciling-totals: 8e3f4e480e4ab838
+  checking-the-vote-count: 497098ee7a014b01
 title: Auditoria dels resultats d'una enquesta
 title_source: e2e498696f185576
 title_generated: 135f9884000fb0c5
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -35,7 +33,12 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 
 <!-- seo-description: Com verificar els votants amb dret a vot, els pesos del vot bloquejats, els totals de participació i els resultats d'enquestes nominals, anònimes, ponderades i STV a Loomio. -->
 
-Loomio ofereix als membres i administradors eines integrades per comprovar qui tenia dret a vot, confirmar que els totals de vots assignats, emesos i no emesos quadren, i verificar els resultats publicats.
+Una auditoria ajuda un grup, una junta o una persona escrutadora a verificar que una votació s'ha dut a terme de manera justa i que el resultat publicat quadra. A Loomio, una auditoria respon quatre preguntes pràctiques:
+
+- **Dret a vot:** Hi havia les persones adequades al cens de votants, i s'hi va afegir algú després d'obrir la votació?
+- **Pesos:** Cada votant tenia el pes del vot correcte, i els pesos van quedar bloquejats un cop va començar la votació?
+- **Conciliació:** Els totals assignats, emesos i no emesos (tant de votants com del pes del vot) quadren?
+- **Comprovació del recompte:** Què pots verificar tu mateix en un full de càlcul o en un comptador STV, i què oculta Loomio per protegir l'anonimat dels votants?
 
 Fins on pot arribar una auditoria depèn de si l'enquesta és nominal o [anònima](/en/user_manual/polls/anonymous_voting), de si el [vot ponderat](/en/user_manual/polls/weighted_voting) està activat i de si l'enquesta són unes [Eleccions (STV)](/en/user_manual/polls/stv).
 
@@ -49,6 +52,8 @@ La majoria d'auditories fan servir dos espais de Loomio —la pàgina **Vots** i
 - **Exportacions de fulls de càlcul (`XLSX` i `CSV`):** Disponibles des de **Veure vots** o el menú de l'enquesta un cop es tanca la votació (o mentre els resultats són visibles a les enquestes nominals). Cada fitxer conté tres seccions o fulls: **Enquesta** (configuració, hores d'obertura i tancament, quòrum, i totals assignats, emesos i no emesos), **Opcions** (els resultats calculats) i **Vots** (enquestes nominals) o **Votants** (enquestes anònimes tancades) perquè puguis comprovar les sumes directament a Excel o Google Sheets.
 - **Exportació del cens de votants prèvia a la votació (`XLSX` i `CSV`):** Disponible per als admins de l'enquesta a **Gestiona els votants** abans que es tanqui l'enquesta, perquè una persona escrutadora o un segon administrador pugui revisar els votants amb dret a vot i els pesos del vot configurats abans que comenci la votació. Mai inclou si algú ha votat ni cap resultat.
 - **Exportació de paperetes BLT (només Eleccions / STV):** Disponible des de **Veure vots** o el menú de l'enquesta un cop es tanquen unes eleccions STV. Llista les classificacions de candidats agrupades sense la identitat dels votants perquè qualsevol persona pugui fer el recompte de les eleccions en una eina de recompte STV independent.
+
+![Targeta d'una enquesta ponderada tancada amb Veure vots i el menú d'exportació destacats](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,66 +77,66 @@ Per a votacions formals, comitès o assemblees generals anuals, prepara i desa e
 4. Demana a una persona escrutadora o a una segona administradora que revisi el cens exportat i confirmi el pes del vot total assignat.
 5. Obre la votació quan el cens estigui acordat.
 
+![El quadre de diàleg Gestiona els votants abans d'obrir la votació, que mostra el pes del vot total i els botons Exporta el cens de votants](pre-vote-voter-roll.png)
+
 A les enquestes anònimes, l'anonimat, el vot ponderat, les eliminacions de votants i els pesos del vot existents queden bloquejats permanentment un cop s'obre la votació. Els admins encara poden afegir votants mentre la votació està oberta i poden exportar el cens de votants actual en qualsevol moment abans del tancament; el cens de votants previ al tancament mai inclou si algú ha votat ni cap resultat.
 
-<!-- translation-section: named-polls -->
+<!-- translation-section: checking-eligibility-and-weights -->
 
-## Auditoria d'enquestes nominals
+## Comprovació del dret a vot i dels pesos del vot
 
-Les enquestes nominals registren la identitat de cada votant juntament amb les seves opcions, les marques de temps i el pes del vot.
+Comprovar el cens de votants funciona de la mateixa manera en totes les enquestes, siguin nominals o anònimes, ponderades o no ponderades.
 
-1. Baixa l'exportació **XLSX** (o **CSV**) després que l'enquesta es tanqui.
-2. Al full **Vots**, confirma que cada fila correspon a un votant amb dret a vot i comprova el seu `vote_weight` (per a enquestes ponderades).
-3. Compta les files amb una marca de temps `cast_at` i confirma que el total coincideix amb `vote_count_cast` al full **Enquesta**. Per a enquestes ponderades, suma `vote_weight` per a les files amb vot emès i sense votar i confirma que coincideixen amb `vote_weight_cast` i `vote_weight_uncast`.
-4. Recalcula el total de cada opció directament a partir de les columnes per opció del full **Vots** (multiplicant cada elecció per `vote_weight` en enquestes ponderades) i compara'l amb el full **Opcions**.
+Obre **Veure vots** o baixa l'exportació **XLSX** (o **CSV**) de l'enquesta tancada i revisa el full **Vots** (enquestes nominals) o el full **Votants** (enquestes anònimes):
 
-<!-- translation-section: anonymous-unweighted-polls -->
+- Confirma que cada fila correspon a un votant amb dret a vot i comprova qui el va convidar i quan s'hi va afegir.
+- Revisa qualsevol persona marcada com a **Afegit després d'obrir** (`added_after_open = TRUE` a l'exportació) per confirmar que les incorporacions tardanes eren previstes.
+- A les enquestes ponderades, confirma el `vote_weight` de cada votant. Si vas exportar un cens de votants previ a la votació abans d'obrir-la, compara'l amb l'exportació final per confirmar que els pesos dels votants existents no han canviat.
 
-## Auditoria d'enquestes anònimes no ponderades
+![La pàgina Vots d'una enquesta anònima ponderada tancada, que mostra els totals assignats, emesos i no emesos, els botons d'exportació, els pesos del vot bloquejats i una etiqueta Afegit després d'obrir](votes-page-audit.png)
 
-Les enquestes anònimes no ponderades emmagatzemen paperetes desvinculades sense identitats de votants, marques de temps ni ordre d'enviament. Les exportacions inclouen el cens de participació i els totals agregats per opció, sense paperetes individuals.
+<!-- translation-section: reconciling-totals -->
 
-1. Baixa l'exportació **XLSX** (o **CSV**) després que l'enquesta es tanqui.
-2. Al full **Votants**, confirma el cens amb dret a vot i revisa qualsevol votant marcat amb `added_after_open`.
-3. Quan s'assoleix el llindar de participació, compta les files `vote_cast = TRUE` i `vote_cast = FALSE` i verifica que coincideixen amb `vote_count_cast`, `vote_count_uncast` i `vote_count_eligible` al full **Enquesta**.
-4. Al full **Opcions**, quadra els totals d'opcions amb `vote_count_cast`:
-   - **Proposta** i **Opció múltiple d'una sola tria:** La suma dels recomptes de vots de les opcions més **Cap de les anteriors** (si està activada) és igual a `vote_count_cast`.
-   - **Opció múltiple de diverses tries:** El recompte de cada opció és com a màxim `vote_count_cast`, i el total de seleccions es troba dins dels límits mínim i màxim d'opcions de l'enquesta multiplicats per `vote_count_cast`.
-   - **Vot per punts:** El total de punts entre totes les opcions és com a màxim `points_per_voter × vote_count_cast`.
-   - **Enquesta de puntuació:** La puntuació total de cada opció es troba entre `score_min × vote_count_cast` i `score_max × vote_count_cast`.
-   - **Vot preferencial:** Quan cada votant ordena el mateix nombre d'opcions `n`, el total de punts entre totes les opcions és igual a `vote_count_cast × n × (n + 1) ÷ 2`.
+## Conciliació dels totals assignats, emesos i no emesos
 
-<!-- translation-section: anonymous-weighted-polls -->
+Conciliar la participació funciona de la mateixa manera en tots els tipus d'enquesta. A l'exportació **XLSX** o **CSV**, compara el full **Vots** (o **Votants**) amb les files de resum del full **Enquesta**:
 
-## Auditoria d'enquestes anònimes ponderades
+- **Recompte de votants (totes les enquestes):** Compta les files que han votat —files amb una marca de temps `cast_at` a les enquestes nominals, o `vote_cast = TRUE` a les enquestes anònimes tancades un cop s'assoleix el llindar de participació— i les files que no han votat. Confirma que coincideixen amb `vote_count_cast` i `vote_count_uncast`, i que `vote_count_cast + vote_count_uncast = vote_count_eligible`.
+- **Pesos del vot (enquestes ponderades):** Suma `vote_weight` per a les files amb vot emès i les files sense votar, confirma que coincideixen amb `vote_weight_cast` i `vote_weight_uncast`, i confirma que `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
 
-A les enquestes anònimes ponderades, Loomio no emmagatzema mai paperetes ponderades individuals ni recomptes de votants per opció. Emmagatzemar una papereta juntament amb un pes distintiu (com ara `12.375`) o combinar recomptes de votants per opció amb totals ponderats podria revelar com han votat votants concrets. En lloc d'això, cada vot se suma directament als totals ponderats de les opcions triades en el moment d'enviar-lo.
+Per exemple, si tres votants amb pesos `2`, `1` i `1` emeten el seu vot i un votant amb pes `2` no vota, el full de votants suma `4` de pes emès i `2` de pes no emès (`6` assignats), cosa que coincideix amb `vote_weight_cast = 4`, `vote_weight_uncast = 2` i `vote_weight_eligible = 6` al full **Enquesta**.
 
-1. Compara el cens de votants previ a l'obertura (si s'ha exportat abans d'obrir la votació) amb el full **Votants** de l'exportació **XLSX** o **CSV** tancada per confirmar que els pesos existents no han canviat i identificar qualsevol votant afegit tard (`added_after_open = TRUE`).
-2. Al full **Votants**, verifica tant el recompte de persones com les sumes de pesos:
-   - Compta les files `vote_cast = TRUE` i `vote_cast = FALSE` respecte a `vote_count_cast` i `vote_count_uncast` al full **Enquesta**.
-   - Suma `vote_weight` on `vote_cast = TRUE` i confirma que és igual a `vote_weight_cast`.
-   - Suma `vote_weight` on `vote_cast = FALSE` i confirma que és igual a `vote_weight_uncast`.
-   - Confirma que `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
-3. Al full **Opcions**, quadra la columna ponderada `score` amb `vote_weight_cast`:
-   - **Proposta** i **Opció múltiple d'una sola tria:** La suma de les puntuacions ponderades de les opcions més `vote_weight_none_of_the_above` (si està activada) és igual a `vote_weight_cast`.
-   - **Opció múltiple de diverses tries:** La puntuació ponderada de cada opció és com a màxim `vote_weight_cast`, i la suma de les puntuacions ponderades de les opcions es troba dins de `[choice_count_min, choice_count_max] × vote_weight_cast`.
-   - **Vot per punts:** La suma de les puntuacions ponderades de les opcions és com a màxim `points_per_voter × vote_weight_cast`.
-   - **Enquesta de puntuació:** La mitjana ponderada `average` de cada opció es troba entre `score_min` i `score_max`, i la seva puntuació ponderada `score` es troba entre `score_min × vote_weight_cast` i `score_max × vote_weight_cast`.
-   - **Vot preferencial:** Quan cada votant ordena el mateix nombre d'opcions `n`, la suma de les puntuacions ponderades de les opcions és igual a `vote_weight_cast × n × (n + 1) ÷ 2`.
+<!-- translation-section: checking-the-vote-count -->
 
-Per exemple, si tres votants amb pesos `2`, `1` i `1` voten en una Proposta (i un votant amb pes `2` no vota), el full **Votants** suma `4` de pes emès i `2` de pes no emès (`6` amb dret a vot), i els vots ponderats del full **Opcions** entre D'acord, En desacord i Abstenció sumen `4`.
+## Comprovació del recompte de vots
 
-<!-- translation-section: stv-elections -->
+La manera de verificar els totals de les opcions al full **Opcions** depèn de si l'enquesta és nominal, anònima o unes Eleccions (STV).
 
-## Auditoria d'enquestes d'Eleccions (STV)
+### Enquestes nominals (no ponderades i ponderades)
 
-Les enquestes d'[Eleccions (STV)](/en/user_manual/polls/stv) sempre són no ponderades i es poden auditar en dos passos: verifica el cens electoral i després fes un recompte independent de les paperetes.
+Les enquestes nominals registren la identitat de cada votant juntament amb les seves eleccions, les marques de temps i el pes del vot al full **Vots**. Pots tornar a fer el recompte de tota l'enquesta directament en un full de càlcul: recalcula el total de cada opció a partir de les columnes per opció del full **Vots** (multiplicant cada elecció per `vote_weight` a les enquestes ponderades) i compara els teus totals amb el full **Opcions**.
 
-1. Baixa l'exportació **XLSX** (o **CSV**) i comprova el full **Votants** (o el full **Vots** per a eleccions nominals) per confirmar l'elegibilitat i verificar `vote_count_cast + vote_count_uncast = vote_count_eligible`.
-2. Baixa l'exportació **BLT** des de **Veure vots** o des del menú de l'enquesta. El fitxer BLT llista les ordenacions de candidats agrupades per patró idèntic amb recomptes de paperetes, sense identitats de votants, identificadors de papereta ni ordre d'enviament.
-3. Confirma que la suma dels recomptes de paperetes del fitxer BLT és igual a `vote_count_cast` al full **Enquesta**.
-4. Carrega el fitxer BLT en una eina independent de recompte STV configurada amb les mateixes places, el mateix mètode de recompte (Scottish STV o Meek STV) i la mateixa quota (Droop o Hare) per verificar els candidats elegits i les transferències ronda per ronda.
+### Enquestes anònimes (no ponderades i ponderades)
+
+Les enquestes anònimes no inclouen paperetes individuals a les exportacions. A les enquestes anònimes no ponderades, les paperetes s'emmagatzemen sense la identitat dels votants, les marques de temps ni l'ordre d'enviament. A les enquestes anònimes ponderades, Loomio no emmagatzema mai paperetes ponderades individuals ni recomptes de votants per opció: emmagatzemar una papereta juntament amb un pes distintiu (com ara `12.375`) o combinar recomptes de votants per opció amb totals ponderats podria revelar com han votat determinats votants. En lloc d'això, cada vot se suma directament als totals ponderats de les opcions triades en el moment d'enviar-lo.
+
+En lloc de recomptar paperetes individuals, concilia el full **Opcions** amb el **total emès** de l'enquesta: `vote_count_cast` a les enquestes no ponderades, o `vote_weight_cast` a les enquestes ponderades (comparant-lo amb la columna ponderada `score`):
+
+- **Proposta i opció múltiple d'una sola tria:** La suma dels totals de les opcions més **Cap de les anteriors** (`vote_weight_none_of_the_above` a les enquestes ponderades, si està activat) és igual al total emès.
+- **Opció múltiple de diverses tries:** El total de cada opció és com a màxim el total emès, i la suma de totes les opcions es troba entre `choice_count_min × cast total` i `choice_count_max × cast total`.
+- **Vot per punts:** La suma de totes les opcions és com a màxim `points_per_voter × cast total`.
+- **Enquesta de valoració:** La puntuació total de cada opció es troba entre `score_min × cast total` i `score_max × cast total` (i a les enquestes ponderades, la seva mitjana ponderada `average` es troba entre `score_min` i `score_max`).
+- **Vot preferencial:** Quan tots els votants ordenen el mateix nombre d'opcions `n`, la suma de totes les opcions és igual a `cast total × n × (n + 1) ÷ 2`.
+
+Seguint l'exemple ponderat anterior, si `vote_weight_cast` és `4` en una Proposta, els vots ponderats entre D'acord, En desacord i Abstenció al full **Opcions** sumaran `4`.
+
+### Enquestes d'Eleccions (STV)
+
+Les enquestes d'[Eleccions (STV)](/en/user_manual/polls/stv) són sempre no ponderades i es poden recomptar de manera independent a partir de les paperetes exportades:
+
+1. Baixa l'exportació **BLT** des de **Veure vots** o des del menú de l'enquesta. El fitxer BLT llista les ordenacions de candidats agrupades per patró idèntic amb el nombre de paperetes, sense identitats de votants, identificadors de papereta ni ordre d'enviament.
+2. Confirma que la suma del nombre de paperetes del fitxer BLT és igual a `vote_count_cast` al full **Enquesta**.
+3. Carrega el fitxer BLT en una eina de recompte STV independent configurada amb les mateixes places, el mateix mètode de recompte (Scottish STV o Meek STV) i la mateixa quota (Droop o Hare) per verificar els candidats elegits i les transferències ronda a ronda.
 
 <!-- translation-section: scope-of-audit -->
 

@@ -13,7 +13,7 @@ sections:
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
   share-an-outcome: fb4f8a3fd4f4322a
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
 generated:
   introduction: 427f31fed7552b24
   when-to-use-stv: 3c77df376dd17d9d
@@ -28,14 +28,14 @@ generated:
   elected-candidates: e4b09fb6065131c8
   round-by-round-details: e8a38026a66718b5
   share-an-outcome: b0fe32dc7ddb52b4
-  exporting-ballots: 9397004c4b4bfbfd
+  exporting-ballots: 56d96e93bcaf483d
 title: Valg
 title_source: 4e5c805d417e4c1e
 title_generated: d0e504e5e106b98e
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -194,4 +194,4 @@ Del en konklusion, når valget lukker. Angiv navnene på de valgte personer, og 
 
 ## Eksport af stemmesedler
 
-Når valget er lukket, kan personer, der kan se resultaterne, eksportere stemmesedlerne i BLT-format til en uafhængig genoptælling eller kontrol. Eksporten indeholder rangeringer af kandidater og samler identiske rangeringer i én række med antallet af stemmesedler. Ved anonyme valg indeholder den hverken vælgernes identitet, identifikatorer for stemmesedler, indsendelsestidspunkter eller indsendelsesrækkefølge. Se [Kontrol af afstemningsresultater](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) for at se, hvordan du kombinerer vælgerlisten og BLT-eksporten i en kontrol.
+Når valget er lukket, kan personer, der kan se resultaterne, eksportere stemmesedlerne i BLT-format til en uafhængig genoptælling eller kontrol. Eksporten indeholder rangeringer af kandidater og samler identiske rangeringer i én række med antallet af stemmesedler. Ved anonyme valg indeholder den hverken vælgernes identitet, identifikatorer for stemmesedler, indsendelsestidspunkter eller indsendelsesrækkefølge. Se [Kontrol af afstemningsresultater](/en/user_manual/polls/auditing_results#election-stv-polls) for at se, hvordan du kombinerer vælgerlisten og BLT-eksporten i en kontrol.

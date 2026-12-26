@@ -1,6 +1,6 @@
 ---
 title: Выборы
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: e503ad92e2053370
@@ -33,7 +33,7 @@ generated:
   method-and-quota: 23be2568a08ea835
   elected-candidates: cb3a3730fc2b3b67
   round-by-round-details: e5d5fbf62a075957
-  exporting-ballots: fe285c398f4bf678
+  exporting-ballots: 2ebdb6d36379b0ee
   share-an-outcome: d21fa9a15dae54a7
 title_source: 4e5c805d417e4c1e
 title_generated: 84b7acd66ef07a37
@@ -194,4 +194,4 @@ Meek STV рассчитывает квоту без округления: для
 
 ## Экспорт бюллетеней
 
-После закрытия выборов люди, которым доступны результаты, могут экспортировать бюллетени в формате BLT для независимого пересчёта или проверки. Экспорт содержит порядок предпочтения кандидатов и объединяет бюллетени с одинаковым порядком предпочтений в одну строку с указанием их количества. Для анонимных выборов экспорт не содержит сведений о личности голосующих, идентификаторов бюллетеней, времени или порядка их подачи. Подробнее о том, как объединить список голосующих и экспорт в формате BLT при проверке, см. в разделе [Проверка результатов опроса](/en/user_manual/polls/auditing_results#auditing-election-stv-polls).
+После закрытия выборов люди, которым доступны результаты, могут экспортировать бюллетени в формате BLT для независимого пересчёта или проверки. Экспорт содержит порядок предпочтения кандидатов и объединяет бюллетени с одинаковым порядком предпочтений в одну строку с указанием их количества. Для анонимных выборов экспорт не содержит сведений о личности голосующих, идентификаторов бюллетеней, времени или порядка их подачи. Подробнее о том, как объединить список голосующих и экспорт в формате BLT при проверке, см. в разделе [Проверка результатов опроса](/en/user_manual/polls/auditing_results#election-stv-polls).

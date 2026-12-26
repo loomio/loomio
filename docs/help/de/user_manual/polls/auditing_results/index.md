@@ -1,31 +1,29 @@
 ---
 sections:
-  introduction: 05ae0f035d460a8e
-  before-voting-opens: f56fb30c73868f11
+  introduction: 6d86b14bb22d38f7
+  before-voting-opens: ffdfe2ac095a6e45
   who-can-audit: c52a5739e25323a3
-  named-polls: 1c031f4364750ee4
-  anonymous-unweighted-polls: d645049b156b2894
-  anonymous-weighted-polls: b1c780398a60ccaf
-  stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: a19d0b541fb1e397
+  auditing-tools: f4c2176808e3c084
+  checking-eligibility-and-weights: 20a861e997653f66
+  reconciling-totals: 4e22e8592cffd52f
+  checking-the-vote-count: 2a39ef42f694d38a
 generated:
-  introduction: 39691302cda5ea31
-  before-voting-opens: 0d585b8b959cad4d
+  introduction: 44fc597d4dec42b3
+  before-voting-opens: 2712318a1a4b2865
   who-can-audit: e35053ba9da9cd83
-  named-polls: eee7d9d91fde7485
-  anonymous-unweighted-polls: 3bd6f327ed13c367
-  anonymous-weighted-polls: 742845347e06489d
-  stv-elections: 5fd2301cc49f0a64
   scope-of-audit: 90231c9eb9789bbc
-  auditing-tools: a27e8b4c342c6bd3
+  auditing-tools: 5720e4ea8a692ad5
+  checking-eligibility-and-weights: be4173b9f8223513
+  reconciling-totals: 5739ef2866f88127
+  checking-the-vote-count: b64970fc34219e1b
 title: Abstimmungsergebnisse prüfen
 title_source: e2e498696f185576
 title_generated: 8727199b8b0ddac4
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -35,7 +33,12 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 
 <!-- seo-description: So prüfst du Stimmberechtigte, gesperrte Stimmgewichte, Teilnahmesummen und Ergebnisse für namentliche, anonyme, gewichtete und STV-Abstimmungen in Loomio. -->
 
-Loomio bietet Mitgliedern und Admins integrierte Werkzeuge, um zu prüfen, wer stimmberechtigt war, zu bestätigen, dass die Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen übereinstimmen, und veröffentlichte Ergebnisse zu überprüfen.
+Eine Prüfung hilft einer Gruppe, einem Vorstand oder einer Prüfperson zu überprüfen, ob eine Abstimmung fair durchgeführt wurde und das veröffentlichte Ergebnis aufgeht. In Loomio beantwortet eine Prüfung vier praktische Fragen:
+
+- **Stimmberechtigung:** Standen die richtigen Personen auf der Liste der Abstimmenden und wurde nach Beginn der Abstimmung noch jemand hinzugefügt?
+- **Stimmgewichte:** Hatte jede abstimmende Person das richtige Stimmgewicht und wurden die Stimmgewichte gesperrt, sobald die Abstimmung begann?
+- **Abgleich:** Gehen die Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen (sowohl für Abstimmende als auch für das Stimmgewicht) auf?
+- **Auszählungsprüfung:** Was kannst du selbst in einer Tabellenkalkulation oder einem STV-Auszählungswerkzeug nachprüfen und was hält Loomio zurück, um die Anonymität der Abstimmenden zu schützen?
 
 Wie weit eine Prüfung gehen kann, hängt davon ab, ob die Abstimmung namentlich oder [anonym](/en/user_manual/polls/anonymous_voting) ist, ob die [gewichtete Abstimmung](/en/user_manual/polls/weighted_voting) aktiviert ist und ob es sich um eine [STV-Wahl](/en/user_manual/polls/stv) handelt.
 
@@ -49,6 +52,8 @@ Die meisten Prüfungen nutzen zwei Bereiche in Loomio – die Seite **Abstimmung
 - **Tabellenexporte (`XLSX` und `CSV`):** Verfügbar über **Stimmen ansehen** oder das Abstimmungsmenü, nachdem die Abstimmung beendet wurde (oder solange die Ergebnisse bei namentlichen Abstimmungen sichtbar sind). Jede Datei enthält drei Abschnitte oder Tabellenblätter: **Abstimmung** (Einstellungen, Start- und Endzeitpunkt, Quorum sowie die Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen), **Optionen** (die berechneten Ergebnisse) und **Abstimmungsbeiträge** (bei namentlichen Abstimmungen) oder **Abstimmende** (bei beendeten anonymen Abstimmungen), sodass du die Summen direkt in Excel oder Google Sheets prüfen kannst.
 - **Export der Liste der Abstimmenden vor Abstimmungsbeginn (`XLSX` und `CSV`):** Für Abstimmungs-Admins in **Abstimmende verwalten** verfügbar, bevor eine Abstimmung beendet wird, damit eine Prüfperson oder ein zweiter Admin die Stimmberechtigten und die festgelegten Stimmgewichte vor Beginn der Abstimmung überprüfen kann. Der Export enthält niemals Angaben dazu, ob jemand abgestimmt hat, und keine Ergebnisse.
 - **BLT-Stimmzettelexport (nur STV-Wahl):** Verfügbar über **Stimmen ansehen** oder das Abstimmungsmenü, nachdem eine STV-Wahl beendet wurde. Listet gruppierte Kandidatenrangfolgen ohne Identitäten der Abstimmenden auf, sodass jede Person die Wahl in einem unabhängigen STV-Auszählungswerkzeug nachzählen kann.
+
+![Eine beendete gewichtete Abstimmungskarte mit hervorgehobenem „Stimmen ansehen“ und Exportmenü](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,66 +77,66 @@ Bereite bei formellen Abstimmungen, Ausschüssen oder Mitgliederversammlungen di
 4. Lass eine Prüfperson oder einen zweiten Admin die exportierte Liste prüfen und das gesamte ausgegebene Stimmgewicht bestätigen.
 5. Öffne die Abstimmung, sobald die Liste abgestimmt ist.
 
+![Der Dialog „Abstimmende verwalten“ vor Beginn der Abstimmung mit dem gesamten Stimmgewicht und den Schaltflächen zum Exportieren der Liste der Abstimmenden](pre-vote-voter-roll.png)
+
 Bei anonymen Abstimmungen werden Anonymität, gewichtete Abstimmung, das Entfernen von Abstimmenden sowie bestehende Stimmgewichte dauerhaft gesperrt, sobald die Abstimmung beginnt. Admins können während einer laufenden Abstimmung weiterhin Abstimmende hinzufügen und die aktuelle Liste der Abstimmenden jederzeit vor dem Beenden exportieren; die Liste vor dem Beenden enthält niemals Angaben dazu, ob jemand abgestimmt hat, und keine Ergebnisse.
 
-<!-- translation-section: named-polls -->
+<!-- translation-section: checking-eligibility-and-weights -->
 
-## Namentliche Abstimmungen prüfen
+## Stimmberechtigung und Stimmgewichte prüfen
 
-Namentliche Abstimmungen speichern die Identität jeder abstimmenden Person zusammen mit ihren gewählten Optionen, Zeitstempeln und dem Stimmgewicht.
+Die Prüfung der Liste der Abstimmenden funktioniert bei jeder Abstimmung gleich – ob namentlich oder anonym, gewichtet oder ungewichtet.
 
-1. Lade den **XLSX**- (oder **CSV**-)Export herunter, nachdem die Abstimmung beendet wurde.
-2. Prüfe im Tabellenblatt **Abstimmungsbeiträge**, ob jede Zeile einer stimmberechtigten Person entspricht, und kontrolliere ihr `vote_weight` (bei gewichteten Abstimmungen).
-3. Zähle die Zeilen mit einem `cast_at`-Zeitstempel und bestätige, dass die Summe mit `vote_count_cast` im Tabellenblatt **Abstimmung** übereinstimmt. Summiere bei gewichteten Abstimmungen `vote_weight` für abgegebene und nicht abgegebene Zeilen und bestätige, dass die Werte mit `vote_weight_cast` und `vote_weight_uncast` übereinstimmen.
-4. Berechne die Gesamtsumme jeder Option direkt aus den spaltenweisen Angaben im Tabellenblatt **Abstimmungsbeiträge** neu (multipliziere bei gewichteten Abstimmungen jede Wahl mit `vote_weight`) und vergleiche sie mit dem Tabellenblatt **Optionen**.
+Öffne **Stimmen ansehen** oder lade den **XLSX**- (oder **CSV**-)Export der beendeten Abstimmung herunter und prüfe das Tabellenblatt **Abstimmungsbeiträge** (namentliche Abstimmungen) oder **Abstimmende** (anonyme Abstimmungen):
 
-<!-- translation-section: anonymous-unweighted-polls -->
+- Bestätige, dass jede Zeile einer stimmberechtigten Person entspricht, und prüfe, wer sie eingeladen hat und wann sie hinzugefügt wurde.
+- Prüfe alle Personen mit der Kennzeichnung **Nach Beginn hinzugefügt** (`added_after_open = TRUE` im Export), um sicherzustellen, dass nachträgliche Ergänzungen erwartet waren.
+- Bestätige bei gewichteten Abstimmungen das `vote_weight` jeder abstimmenden Person. Wenn du vor Beginn der Abstimmung eine Liste der Abstimmenden exportiert hast, vergleiche sie mit dem Export nach dem Beenden, um zu bestätigen, dass sich die Stimmgewichte bestehender Abstimmender nicht geändert haben.
 
-## Anonyme ungewichtete Abstimmungen prüfen
+![Die Seite „Abstimmungsbeiträge“ einer beendeten anonymen gewichteten Abstimmung mit Summen der ausgegebenen, abgegebenen und nicht abgegebenen Stimmen, Exportschaltflächen, gesperrten Stimmgewichten und der Kennzeichnung „Nach Beginn hinzugefügt“](votes-page-audit.png)
 
-Anonyme ungewichtete Abstimmungen speichern entkoppelte Stimmzettel ohne Identität der Abstimmenden, Zeitstempel oder Eingangsreihenfolge. Exporte enthalten die Teilnahmeliste und aggregierte Gesamtsummen pro Option, jedoch keine einzelnen Stimmzettel.
+<!-- translation-section: reconciling-totals -->
 
-1. Lade den **XLSX**- (oder **CSV**-)Export herunter, nachdem die Abstimmung beendet wurde.
-2. Prüfe im Tabellenblatt **Abstimmende** den Kreis der Stimmberechtigten und kontrolliere alle mit `added_after_open` markierten Abstimmenden.
-3. Sobald die Teilnahmeschwelle erreicht ist, zähle die Zeilen mit `vote_cast = TRUE` und `vote_cast = FALSE` und prüfe, ob sie mit `vote_count_cast`, `vote_count_uncast` und `vote_count_eligible` im Tabellenblatt **Abstimmung** übereinstimmen.
-4. Gleiche im Tabellenblatt **Optionen** die Summen der Optionen mit `vote_count_cast` ab:
-   - **Vorschlag** und **Multiple Choice mit Einzelauswahl:** Die Summe der Stimmen aller Optionen plus **Nichts des oben Genannten** (falls aktiviert) ergibt `vote_count_cast`.
-   - **Multiple Choice mit Mehrfachauswahl:** Die Stimmenzahl jeder Option beträgt höchstens `vote_count_cast`, und die Gesamtzahl der Auswahlen liegt innerhalb der minimalen und maximalen Auswahlbegrenzung der Abstimmung multipliziert mit `vote_count_cast`.
-   - **Punktabstimmung:** Die Gesamtpunktzahl über alle Optionen beträgt höchstens `points_per_voter × vote_count_cast`.
-   - **Bewertungsabstimmung:** Die Gesamtpunktzahl jeder Option liegt zwischen `score_min × vote_count_cast` und `score_max × vote_count_cast`.
-   - **Rangfolge:** Wenn alle Abstimmenden dieselbe Anzahl an Optionen `n` ordnen, entspricht die Gesamtpunktzahl über alle Optionen `vote_count_cast × n × (n + 1) ÷ 2`.
+## Ausgegebene, abgegebene und nicht abgegebene Summen abgleichen
 
-<!-- translation-section: anonymous-weighted-polls -->
+Der Abgleich der Teilnahme funktioniert bei allen Abstimmungsarten gleich. Vergleiche im **XLSX**- oder **CSV**-Export das Tabellenblatt **Abstimmungsbeiträge** (oder **Abstimmende**) mit den Zusammenfassungszeilen auf dem Tabellenblatt **Abstimmung**:
 
-## Anonyme gewichtete Abstimmungen prüfen
+- **Anzahl der Abstimmenden (alle Abstimmungen):** Zähle die Zeilen, in denen abgestimmt wurde – Zeilen mit einem Zeitstempel `cast_at` bei namentlichen Abstimmungen oder `vote_cast = TRUE` bei beendeten anonymen Abstimmungen, sobald der Teilnahmeschwellenwert erreicht ist – sowie die Zeilen, in denen nicht abgestimmt wurde. Bestätige, dass sie mit `vote_count_cast` und `vote_count_uncast` übereinstimmen und dass `vote_count_cast + vote_count_uncast = vote_count_eligible` gilt.
+- **Stimmgewichte (gewichtete Abstimmungen):** Summiere `vote_weight` für abgegebene und nicht abgegebene Zeilen, bestätige, dass sie mit `vote_weight_cast` und `vote_weight_uncast` übereinstimmen, und bestätige, dass `vote_weight_cast + vote_weight_uncast = vote_weight_eligible` gilt.
 
-Bei anonymen gewichteten Abstimmungen speichert Loomio niemals einzelne gewichtete Stimmzettel oder die Anzahl der Abstimmenden pro Option. Würde ein Stimmzettel zusammen mit einem auffälligen Stimmgewicht (wie `12.375`) gespeichert oder würden Personenanzahlen pro Option mit gewichteten Summen kombiniert, ließe sich daraus ableiten, wie bestimmte Personen abgestimmt haben. Stattdessen wird jede Stimme bei der Abgabe direkt zu den gewichteten Summen der gewählten Optionen addiert.
+Wenn zum Beispiel drei Abstimmende mit den Stimmgewichten `2`, `1` und `1` abstimmen und eine abstimmende Person mit dem Stimmgewicht `2` nicht abstimmt, ergibt die Summe auf dem Tabellenblatt der Abstimmenden `4` abgegebenes Stimmgewicht und `2` nicht abgegebenes Stimmgewicht (`6` stimmberechtigt), was mit `vote_weight_cast = 4`, `vote_weight_uncast = 2` und `vote_weight_eligible = 6` auf dem Tabellenblatt **Abstimmung** übereinstimmt.
 
-1. Vergleiche die Liste der Abstimmenden vor Beginn (falls vor dem Start der Abstimmung exportiert) mit dem Tabellenblatt **Abstimmende** im beendeten **XLSX**- oder **CSV**-Export, um sicherzustellen, dass sich bestehende Stimmgewichte nicht geändert haben, und um nachträglich hinzugefügte Abstimmende (`added_after_open = TRUE`) zu identifizieren.
-2. Prüfe im Tabellenblatt **Abstimmende** sowohl die Personenanzahlen als auch die Summen der Stimmgewichte:
-   - Zähle die Zeilen mit `vote_cast = TRUE` und `vote_cast = FALSE` und vergleiche sie mit `vote_count_cast` und `vote_count_uncast` im Tabellenblatt **Abstimmung**.
-   - Summiere `vote_weight` für alle Zeilen mit `vote_cast = TRUE` und bestätige, dass die Summe `vote_weight_cast` entspricht.
-   - Summiere `vote_weight` für alle Zeilen mit `vote_cast = FALSE` und bestätige, dass die Summe `vote_weight_uncast` entspricht.
-   - Bestätige, dass `vote_weight_cast + vote_weight_uncast = vote_weight_eligible` gilt.
-3. Gleiche im Tabellenblatt **Optionen** die gewichtete Spalte `score` mit `vote_weight_cast` ab:
-   - **Vorschlag** und **Multiple Choice mit Einzelauswahl:** Die Summe der gewichteten Optionswerte plus `vote_weight_none_of_the_above` (falls aktiviert) ergibt `vote_weight_cast`.
-   - **Multiple Choice mit Mehrfachauswahl:** Der gewichtete Wert jeder Option beträgt höchstens `vote_weight_cast`, und die Summe der gewichteten Optionswerte liegt innerhalb von `[choice_count_min, choice_count_max] × vote_weight_cast`.
-   - **Punktabstimmung:** Die Summe der gewichteten Optionswerte beträgt höchstens `points_per_voter × vote_weight_cast`.
-   - **Bewertungsabstimmung:** Der gewichtete `average` jeder Option liegt zwischen `score_min` und `score_max`, und ihr gewichteter `score` liegt zwischen `score_min × vote_weight_cast` und `score_max × vote_weight_cast`.
-   - **Rangfolge:** Wenn alle Abstimmenden dieselbe Anzahl an Optionen `n` ordnen, entspricht die Summe der gewichteten Optionswerte `vote_weight_cast × n × (n + 1) ÷ 2`.
+<!-- translation-section: checking-the-vote-count -->
 
-Wenn zum Beispiel drei Abstimmende mit den Stimmgewichten `2`, `1` und `1` über einen Vorschlag abstimmen (und eine abstimmende Person mit dem Stimmgewicht `2` nicht abstimmt), summiert sich das Tabellenblatt **Abstimmende** auf `4` abgegebenes Stimmgewicht und `2` nicht abgegebenes Stimmgewicht (`6` stimmberechtigt), und die gewichteten Stimmen im Tabellenblatt **Optionen** über Zustimmung, Widerspruch und Enthaltung summieren sich auf `4`.
+## Die Stimmenauszählung prüfen
 
-<!-- translation-section: stv-elections -->
+Wie du die Summen der Optionen auf dem Tabellenblatt **Optionen** überprüfst, hängt davon ab, ob die Abstimmung namentlich, anonym oder eine STV-Wahl ist.
 
-## STV-Wahlen prüfen
+### Namentliche Abstimmungen (ungewichtet und gewichtet)
 
-[STV-Wahlen](/en/user_manual/polls/stv) sind immer ungewichtet und können in zwei Schritten geprüft werden: Prüfe zuerst die Liste der Stimmberechtigten und zähle anschließend die Stimmzettel unabhängig nach.
+Namentliche Abstimmungen speichern die Identität jeder abstimmenden Person zusammen mit ihrer Auswahl, Zeitstempeln und dem Stimmgewicht auf dem Tabellenblatt **Abstimmungsbeiträge**. Du kannst die gesamte Abstimmung direkt in einer Tabellenkalkulation nachzählen: Berechne die Summe jeder Option aus den Spalten pro Option auf dem Tabellenblatt **Abstimmungsbeiträge** neu (bei gewichteten Abstimmungen multiplizierst du jede Auswahl mit `vote_weight`) und vergleiche deine Summen mit dem Tabellenblatt **Optionen**.
 
-1. Lade den **XLSX**- (oder **CSV**-)Export herunter und prüfe das Tabellenblatt **Abstimmende** (oder **Abstimmungsbeiträge** bei namentlichen Wahlen), um die Stimmberechtigung zu bestätigen und `vote_count_cast + vote_count_uncast = vote_count_eligible` zu überprüfen.
-2. Lade den **BLT**-Export unter **Stimmen ansehen** oder im Abstimmungsmenü herunter. Die BLT-Datei führt die Rangfolgen der Kandidierenden nach identischem Muster gruppiert mit der jeweiligen Anzahl der Stimmzettel auf, ohne Identitäten der Abstimmenden, Stimmzettel-IDs oder Eingangsreihenfolge.
-3. Bestätige, dass die Summe der Stimmzettelanzahlen in der BLT-Datei mit `vote_count_cast` im Tabellenblatt **Abstimmung** übereinstimmt.
-4. Lade die BLT-Datei in ein unabhängiges STV-Auszählungstool, das mit denselben Sitzen, derselben Auszählungsmethode (Scottish STV oder Meek STV) und derselben Quote (Droop oder Hare) konfiguriert ist, um die gewählten Kandidierenden und die Übertragungen Runde für Runde zu überprüfen.
+### Anonyme Abstimmungen (ungewichtet und gewichtet)
+
+Anonyme Abstimmungen enthalten keine einzelnen Stimmzettel in Exporten. Bei anonymen ungewichteten Abstimmungen werden Stimmzettel ohne Identitäten der Abstimmenden, Zeitstempel oder Abgabereihenfolge gespeichert. Bei anonymen gewichteten Abstimmungen speichert Loomio überhaupt keine einzelnen gewichteten Stimmzettel oder Personenzahlen pro Option – das Speichern eines Stimmzettels zusammen mit einem eindeutigen Stimmgewicht (wie `12.375`) oder die Kombination von Personenzahlen pro Option mit gewichteten Summen könnte verraten, wie bestimmte Abstimmende gestimmt haben. Stattdessen wird jede Stimme bei der Abgabe direkt zu den gewichteten Summen der gewählten Optionen addiert.
+
+Anstatt einzelne Stimmzettel nachzuzählen, gleiche das Tabellenblatt **Optionen** mit der **abgegebenen Gesamtsumme** der Abstimmung ab – `vote_count_cast` bei ungewichteten Abstimmungen oder `vote_weight_cast` bei gewichteten Abstimmungen (im Vergleich mit der gewichteten Spalte `score`):
+
+- **Vorschlag und Einfachauswahl (Multiple Choice):** Die Summe der Optionssummen plus **Nichts des oben Genannten** (`vote_weight_none_of_the_above` bei gewichteten Abstimmungen, falls aktiviert) entspricht der abgegebenen Gesamtsumme.
+- **Mehrfachauswahl (Multiple Choice):** Die Summe jeder Option beträgt höchstens die abgegebene Gesamtsumme, und die Summe über alle Optionen liegt zwischen `choice_count_min × cast total` und `choice_count_max × cast total`.
+- **Punktabstimmung:** Die Summe über alle Optionen beträgt höchstens `points_per_voter × cast total`.
+- **Bewertungsabstimmung:** Die Gesamtpunktzahl jeder Option liegt zwischen `score_min × cast total` und `score_max × cast total` (und bei gewichteten Abstimmungen liegt ihr gewichteter Wert `average` zwischen `score_min` und `score_max`).
+- **Rangfolge:** Wenn alle Abstimmenden die gleiche Anzahl von Optionen `n` ordnen, entspricht die Summe über alle Optionen `cast total × n × (n + 1) ÷ 2`.
+
+Um das gewichtete Beispiel von oben fortzuführen: Wenn `vote_weight_cast` bei einem Vorschlag `4` beträgt, summieren sich die gewichteten Stimmen für Zustimmung, Widerspruch und Enthaltung auf dem Tabellenblatt **Optionen** auf `4`.
+
+### STV-Wahlen
+
+[STV-Wahlen](/en/user_manual/polls/stv) sind immer ungewichtet und können anhand exportierter Stimmzettel unabhängig nachgezählt werden:
+
+1. Lade den **BLT**-Export über **Stimmen ansehen** oder das Abstimmungsmenü herunter. Die BLT-Datei listet Kandidatenrangfolgen gruppiert nach identischem Muster mit Stimmzettelanzahlen auf – ohne Identitäten der Abstimmenden, Stimmzettel-IDs oder Abgabereihenfolge.
+2. Bestätige, dass die Summe der Stimmzettelanzahlen in der BLT-Datei gleich `vote_count_cast` auf dem Tabellenblatt **Abstimmung** ist.
+3. Lade die BLT-Datei in ein unabhängiges STV-Auszählungswerkzeug mit denselben Sitzen, derselben Auszählungsmethode (Scottish STV oder Meek STV) und derselben Quote (Droop oder Hare), um die gewählten Kandidierenden und die Übertragungen pro Runde zu überprüfen.
 
 <!-- translation-section: scope-of-audit -->
 

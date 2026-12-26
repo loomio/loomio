@@ -1,32 +1,32 @@
 ---
 sections:
-  introduction: 05ae0f035d460a8e
-  before-voting-opens: f56fb30c73868f11
+  introduction: 6d86b14bb22d38f7
+  before-voting-opens: ffdfe2ac095a6e45
   who-can-audit: c52a5739e25323a3
-  named-polls: 1c031f4364750ee4
-  anonymous-unweighted-polls: d645049b156b2894
-  anonymous-weighted-polls: b1c780398a60ccaf
-  stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: a19d0b541fb1e397
+  auditing-tools: f4c2176808e3c084
+  checking-eligibility-and-weights: 20a861e997653f66
+  reconciling-totals: 4e22e8592cffd52f
+  checking-the-vote-count: 2a39ef42f694d38a
 generated:
-  introduction: 6f45c056f9f2fd41
-  before-voting-opens: 61f514e79d8577b6
+  introduction: 8c3e8425d2382107
+  before-voting-opens: 8db294627f68a6fd
   who-can-audit: ddb29869a215717b
-  named-polls: 88bcc864f0d6c0fd
-  anonymous-unweighted-polls: 2b94b5a4da68fcce
-  anonymous-weighted-polls: cc118fa0e3e763f0
-  stv-elections: 304ed6c1aa7d4c60
   scope-of-audit: ab3394a5643484e4
-  auditing-tools: 5b65a8bfa0e01e31
+  auditing-tools: 061d44cc4d375b56
+  checking-eligibility-and-weights: 39cb5ef07d91f3c4
+  reconciling-totals: bb7f118d1e903670
+  checking-the-vote-count: 93b515c647bc9bcf
 title: Peilingsresultaten controleren
 title_source: e2e498696f185576
 title_generated: aeef690fc8610b9b
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
+needs_review:
+  checking-the-vote-count: use "zetel" instead of "plaats" for "seat"
 ---
 
 <!-- translation-section: introduction -->
@@ -35,7 +35,12 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 
 <!-- seo-description: Hoe je stemgerechtigde kiezers, vergrendelde stemgewichten, deelnametotalen en resultaten controleert voor peilingen op naam, anonieme peilingen, gewogen peilingen en STV-peilingen in Loomio. -->
 
-Loomio biedt leden en admins ingebouwde hulpmiddelen om te controleren wie stemgerechtigd was, te bevestigen dat de totalen van uitgegeven, uitgebrachte en niet-uitgebrachte stemmen kloppen, en gepubliceerde resultaten te verifiëren.
+Een controle helpt een groep, bestuur of stemopnemer om te verifiëren dat het stemmen eerlijk is verlopen en dat het gepubliceerde resultaat klopt. In Loomio beantwoordt een controle vier praktische vragen:
+
+- **Stemgerechtigdheid:** Stonden de juiste mensen op de kiezerslijst en is er iemand toegevoegd nadat het stemmen was geopend?
+- **Gewichten:** Had elke kiezer het juiste stemgewicht en waren de gewichten vergrendeld zodra het stemmen begon?
+- **Aansluiting:** Kloppen de totalen van uitgegeven, uitgebrachte en niet-uitgebrachte stemmen (voor zowel kiezers als stemgewicht)?
+- **Controle van de telling:** Wat kun je zelf verifiëren in een spreadsheet of STV-telprogramma, en wat houdt Loomio achter om de anonimiteit van kiezers te beschermen?
 
 Hoe ver een controle kan gaan, hangt af van of de peiling op naam of [anoniem](/en/user_manual/polls/anonymous_voting) is, of [gewogen stemmen](/en/user_manual/polls/weighted_voting) is ingeschakeld en of de peiling een [Verkiezing (STV)](/en/user_manual/polls/stv) is.
 
@@ -49,6 +54,8 @@ De meeste controles gebruiken twee plekken in Loomio — de pagina **Stemmen** e
 - **Spreadsheetexports (`XLSX` en `CSV`):** Beschikbaar via **Bekijk stemmen** of het peilingsmenu nadat het stemmen is gesloten (of terwijl resultaten zichtbaar zijn bij peilingen op naam). Elk bestand bevat drie secties of tabbladen: **Peiling** (instellingen, openings- en sluitingstijden, quorum en totalen voor uitgegeven, uitgebrachte en niet-uitgebrachte stemmen), **Opties** (de berekende resultaten) en **Stemmen** (peilingen op naam) of **Kiezers** (gesloten anonieme peilingen), zodat je de totalen rechtstreeks in Excel of Google Sheets kunt controleren.
 - **Export van de kiezerslijst vóór het stemmen (`XLSX` en `CSV`):** Beschikbaar voor peilingsadmins in **Kiezers beheren** voordat een peiling sluit, zodat een stemopnemer of tweede admin de stemgerechtigde kiezers en ingestelde stemgewichten kan controleren voordat het stemmen begint. Deze bevat nooit of iemand heeft gestemd of enig resultaat.
 - **BLT-stembiljetexport (alleen Verkiezing / STV):** Beschikbaar via **Bekijk stemmen** of het peilingsmenu nadat een STV-verkiezing is gesloten. Vermeldt gegroepeerde rangschikkingen van kandidaten zonder kiezersidentiteiten, zodat iedereen de verkiezing opnieuw kan tellen in een onafhankelijk STV-telprogramma.
+
+![Een gesloten gewogen peilingskaart met Bekijk stemmen en het exportmenu gemarkeerd](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,66 +79,66 @@ Bereid bij formele stemrondes, commissies of jaarlijkse algemene vergaderingen d
 4. Laat een stemopnemer of een tweede admin de geëxporteerde lijst controleren en het totale uitgegeven stemgewicht bevestigen.
 5. Open het stemmen zodra de lijst is goedgekeurd.
 
+![Het dialoogvenster Kiezers beheren voordat het stemmen begint, met het totale stemgewicht en de knoppen voor het exporteren van de kiezerslijst](pre-vote-voter-roll.png)
+
 Bij anonieme peilingen worden anonimiteit, gewogen stemmen, het verwijderen van kiezers en bestaande stemgewichten permanent vergrendeld zodra het stemmen opent. Admins kunnen nog steeds kiezers toevoegen terwijl het stemmen open is, en kunnen op elk moment vóór sluiting de huidige kiezerslijst exporteren; de kiezerslijst vóór sluiting bevat nooit of iemand heeft gestemd of enig resultaat.
 
-<!-- translation-section: named-polls -->
+<!-- translation-section: checking-eligibility-and-weights -->
 
-## Peilingen op naam controleren
+## Stemgerechtigdheid en stemgewichten controleren
 
-Peilingen op naam leggen de identiteit van elke kiezer vast samen met diens keuzes, tijdstempels en stemgewicht.
+Het controleren van de kiezerslijst werkt op dezelfde manier bij elke peiling — op naam of anoniem, gewogen of ongewogen.
 
-1. Download de **XLSX**- (of **CSV**-)export nadat de peiling is gesloten.
-2. Controleer op het tabblad **Stemmen** dat elke rij overeenkomt met een stemgerechtigde kiezer en controleer diens `vote_weight` (bij gewogen peilingen).
-3. Tel de rijen met een `cast_at`-tijdstempel en bevestig dat het totaal overeenkomt met `vote_count_cast` op het tabblad **Peiling**. Tel bij gewogen peilingen `vote_weight` op voor uitgebrachte en niet-uitgebrachte rijen en bevestig dat ze overeenkomen met `vote_weight_cast` en `vote_weight_uncast`.
-4. Herbereken het totaal van elke optie rechtstreeks vanuit de kolommen per optie op het tabblad **Stemmen** (vermenigvuldig elke keuze met `vote_weight` bij gewogen peilingen) en vergelijk dit met het tabblad **Opties**.
+Open **Bekijk stemmen** of download de **XLSX**- (of **CSV**-)export van de gesloten peiling en bekijk het tabblad **Stemmen** (peilingen op naam) of **Kiezers** (anonieme peilingen):
 
-<!-- translation-section: anonymous-unweighted-polls -->
+- Bevestig dat elke rij overeenkomt met een stemgerechtigde kiezer en controleer wie hen heeft uitgenodigd en wanneer ze zijn toegevoegd.
+- Controleer iedereen die is gemarkeerd met **Toegevoegd na opening** (`added_after_open = TRUE` in de export) om te bevestigen dat late toevoegingen verwacht waren.
+- Bevestig bij gewogen peilingen de `vote_weight` van elke kiezer. Als je vóór het openen van het stemmen een kiezerslijst hebt geëxporteerd, vergelijk deze dan met de gesloten export om te bevestigen dat de gewichten van bestaande kiezers niet zijn gewijzigd.
 
-## Anonieme ongewogen peilingen controleren
+![De pagina Stemmen van een gesloten anonieme gewogen peiling met uitgegeven, uitgebrachte en niet-uitgebrachte totalen, exportknoppen, vergrendelde stemgewichten en een badge Toegevoegd na opening](votes-page-audit.png)
 
-Anonieme ongewogen peilingen slaan losgekoppelde stembiljetten op zonder kiezersidentiteiten, tijdstempels of volgorde van indienen. Exports bevatten de deelnemerslijst en samengevoegde optietotalen, zonder individuele stembiljetten.
+<!-- translation-section: reconciling-totals -->
 
-1. Download de **XLSX**- (of **CSV**-)export nadat de peiling is gesloten.
-2. Controleer op het tabblad **Kiezers** de stemgerechtigde kiezers en bekijk eventuele kiezers met `added_after_open`.
-3. Tel, wanneer de deelnamedrempel is bereikt, de rijen met `vote_cast = TRUE` en `vote_cast = FALSE` en controleer of ze overeenkomen met `vote_count_cast`, `vote_count_uncast` en `vote_count_eligible` op het tabblad **Peiling**.
-4. Stem op het tabblad **Opties** de optietotalen af op `vote_count_cast`:
-   - **Voorstel** en **meerkeuze met één keuze:** De som van de stemmentotalen per optie plus **Geen van bovenstaande** (indien ingeschakeld) is gelijk aan `vote_count_cast`.
-   - **Meerkeuze met meerdere keuzes:** Het aantal stemmen voor elke optie is ten hoogste `vote_count_cast`, en het totale aantal keuzes ligt tussen de minimale en maximale keuzelimiet van de peiling vermenigvuldigd met `vote_count_cast`.
-   - **Puntenverdeling:** Het totale aantal punten over alle opties is ten hoogste `points_per_voter × vote_count_cast`.
-   - **Beoordelingspeiling:** De totaalscore van elke optie ligt tussen `score_min × vote_count_cast` en `score_max × vote_count_cast`.
-   - **Ranking:** Wanneer elke kiezer hetzelfde aantal opties `n` rangschikt, is het totale aantal punten over alle opties gelijk aan `vote_count_cast × n × (n + 1) ÷ 2`.
+## Uitgegeven, uitgebrachte en niet-uitgebrachte totalen controleren
 
-<!-- translation-section: anonymous-weighted-polls -->
+Het controleren van de deelname werkt bij alle soorten peilingen op dezelfde manier. Vergelijk in de **XLSX**- of **CSV**-export het tabblad **Stemmen** (of **Kiezers**) met de samenvattingsrijen op het tabblad **Peiling**:
 
-## Anonieme gewogen peilingen controleren
+- **Aantal kiezers (alle peilingen):** Tel de rijen die hebben gestemd — rijen met een `cast_at`-tijdstempel bij peilingen op naam, of `vote_cast = TRUE` bij gesloten anonieme peilingen zodra de deelnamedrempel is bereikt — en de rijen die niet hebben gestemd. Bevestig dat ze overeenkomen met `vote_count_cast` en `vote_count_uncast`, en dat `vote_count_cast + vote_count_uncast = vote_count_eligible`.
+- **Stemgewichten (gewogen peilingen):** Tel `vote_weight` op voor uitgebrachte en niet-uitgebrachte rijen, bevestig dat ze overeenkomen met `vote_weight_cast` en `vote_weight_uncast`, en bevestig dat `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
 
-Bij anonieme gewogen peilingen slaat Loomio nooit individuele gewogen stembiljetten of kiezersaantallen per optie op. Het opslaan van een stembiljet naast een onderscheidend stemgewicht (zoals `12.375`) of het combineren van kiezersaantallen per optie met gewogen totalen zou kunnen onthullen hoe specifieke kiezers hebben gestemd. In plaats daarvan wordt elke stem bij het indienen direct opgeteld bij de gewogen totalen van de gekozen opties.
+Als bijvoorbeeld drie kiezers met gewichten `2`, `1` en `1` stemmen en één kiezer met gewicht `2` niet stemt, telt het kiezerstabblad op tot `4` uitgebracht gewicht en `2` niet-uitgebracht gewicht (`6` stemgerechtigd), wat overeenkomt met `vote_weight_cast = 4`, `vote_weight_uncast = 2` en `vote_weight_eligible = 6` op het tabblad **Peiling**.
 
-1. Vergelijk de kiezerslijst van vóór opening (indien geëxporteerd voordat het stemmen begon) met het tabblad **Kiezers** in de gesloten **XLSX**- of **CSV**-export om te bevestigen dat bestaande stemgewichten niet zijn gewijzigd en om later toegevoegde kiezers te identificeren (`added_after_open = TRUE`).
-2. Controleer op het tabblad **Kiezers** zowel de kiezersaantallen als de sommen van de stemgewichten:
-   - Tel de rijen met `vote_cast = TRUE` en `vote_cast = FALSE` en vergelijk ze met `vote_count_cast` en `vote_count_uncast` op het tabblad **Peiling**.
-   - Tel `vote_weight` op waar `vote_cast = TRUE` en bevestig dat dit gelijk is aan `vote_weight_cast`.
-   - Tel `vote_weight` op waar `vote_cast = FALSE` en bevestig dat dit gelijk is aan `vote_weight_uncast`.
-   - Bevestig dat `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
-3. Stem op het tabblad **Opties** de gewogen kolom `score` af op `vote_weight_cast`:
-   - **Voorstel** en **meerkeuze met één keuze:** De som van de gewogen optiescores plus `vote_weight_none_of_the_above` (indien ingeschakeld) is gelijk aan `vote_weight_cast`.
-   - **Meerkeuze met meerdere keuzes:** De gewogen score van elke optie is ten hoogste `vote_weight_cast`, en de som van de gewogen optiescores valt binnen `[choice_count_min, choice_count_max] × vote_weight_cast`.
-   - **Puntenverdeling:** De som van de gewogen optiescores is ten hoogste `points_per_voter × vote_weight_cast`.
-   - **Beoordelingspeiling:** Het gewogen `average` van elke optie ligt tussen `score_min` en `score_max`, en de gewogen `score` ligt tussen `score_min × vote_weight_cast` en `score_max × vote_weight_cast`.
-   - **Ranking:** Wanneer elke kiezer hetzelfde aantal opties `n` rangschikt, is de som van de gewogen optiescores gelijk aan `vote_weight_cast × n × (n + 1) ÷ 2`.
+<!-- translation-section: checking-the-vote-count -->
 
-Bijvoorbeeld: als drie kiezers met stemgewichten `2`, `1` en `1` stemmen op een Voorstel (en één kiezer met stemgewicht `2` niet stemt), telt het tabblad **Kiezers** op tot `4` uitgebracht stemgewicht en `2` niet-uitgebracht stemgewicht (`6` stemgerechtigd), en tellen de gewogen stemmen op het tabblad **Opties** voor Eens, Oneens en Onthouding op tot `4`.
+## De stemmentelling controleren
 
-<!-- translation-section: stv-elections -->
+Hoe je de optietotalen op het tabblad **Opties** controleert, hangt af van of de peiling op naam is, anoniem is of een Verkiezing (STV) is.
 
-## Verkiezing (STV)-peilingen controleren
+### Peilingen op naam (ongewogen en gewogen)
 
-[Verkiezing (STV)](/en/user_manual/polls/stv)-peilingen zijn altijd ongewogen en kunnen in twee stappen worden gecontroleerd: verifieer de kiezerslijst en hertel daarna onafhankelijk de stembiljetten.
+Bij peilingen op naam wordt de identiteit van elke kiezer samen met diens keuzes, tijdstempels en stemgewicht vastgelegd op het tabblad **Stemmen**. Je kunt de hele peiling rechtstreeks in een spreadsheet opnieuw tellen: herbereken het totaal van elke optie op basis van de kolommen per optie op het tabblad **Stemmen** (vermenigvuldig elke keuze met `vote_weight` bij gewogen peilingen) en vergelijk je totalen met het tabblad **Opties**.
 
-1. Download de **XLSX**- (of **CSV**-)export en controleer het tabblad **Kiezers** (of het tabblad **Stemmen** bij verkiezingen op naam) om de stemgerechtigdheid te bevestigen en te controleren of `vote_count_cast + vote_count_uncast = vote_count_eligible`.
-2. Download de **BLT**-export via **Bekijk stemmen** of het peilingsmenu. Het BLT-bestand vermeldt kandidaatrangschikkingen gegroepeerd op identiek patroon met aantallen stembiljetten, zonder kiezersidentiteiten, stembiljet-ID's of volgorde van indienen.
-3. Bevestig dat de som van de aantallen stembiljetten in het BLT-bestand gelijk is aan `vote_count_cast` op het tabblad **Peiling**.
-4. Laad het BLT-bestand in een onafhankelijke STV-teltool met dezelfde zetels, telmethode (Scottish STV of Meek STV) en hetzelfde quotum (Droop of Hare) om de gekozen kandidaten en de overdrachten per ronde te verifiëren.
+### Anonieme peilingen (ongewogen en gewogen)
+
+Anonieme peilingen bevatten geen individuele stembiljetten in exports. Bij anonieme ongewogen peilingen worden stembiljetten opgeslagen zonder kiezersidentiteiten, tijdstempels of volgorde van indienen. Bij anonieme gewogen peilingen slaat Loomio helemaal geen individuele gewogen stembiljetten of aantallen kiezers per optie op — het opslaan van een stembiljet naast een onderscheidend stemgewicht (zoals `12.375`) of het combineren van kiezersaantallen per optie met gewogen totalen zou kunnen onthullen hoe specifieke kiezers hebben gestemd. In plaats daarvan wordt elke stem bij het indienen rechtstreeks opgeteld bij de gewogen totalen van de gekozen opties.
+
+In plaats van individuele stembiljetten opnieuw te tellen, vergelijk je het tabblad **Opties** met het **totaal aantal uitgebrachte stemmen** van de peiling — `vote_count_cast` bij ongewogen peilingen, of `vote_weight_cast` bij gewogen peilingen (vergeleken met de gewogen kolom `score`):
+
+- **Voorstel en meerkeuze met enkele keuze:** De som van de optietotalen plus **Geen van bovenstaande** (`vote_weight_none_of_the_above` bij gewogen peilingen, indien ingeschakeld) is gelijk aan het totaal aantal uitgebrachte stemmen.
+- **Meerkeuze met meerdere keuzes:** Het totaal van elke optie is hoogstens gelijk aan het totaal aantal uitgebrachte stemmen, en de som van alle opties ligt tussen `choice_count_min × cast total` en `choice_count_max × cast total`.
+- **Puntenverdeling:** De som van alle opties is hoogstens `points_per_voter × cast total`.
+- **Beoordelingspeiling:** De totaalscore van elke optie ligt tussen `score_min × cast total` en `score_max × cast total` (en bij gewogen peilingen ligt de gewogen `average` tussen `score_min` en `score_max`).
+- **Ranking:** Wanneer elke kiezer hetzelfde aantal opties `n` rangschikt, is de som van alle opties gelijk aan `cast total × n × (n + 1) ÷ 2`.
+
+Om het gewogen voorbeeld hierboven voort te zetten: als `vote_weight_cast` gelijk is aan `4` bij een Voorstel, tellen de gewogen stemmen voor Eens, Oneens en Onthouding op het tabblad **Opties** op tot `4`.
+
+### Verkiezing (STV)-peilingen
+
+[Verkiezing (STV)](/en/user_manual/polls/stv)-peilingen zijn altijd ongewogen en kunnen onafhankelijk opnieuw worden geteld op basis van geëxporteerde stembiljetten:
+
+1. Download de **BLT**-export via **Bekijk stemmen** of het peilingsmenu. Het BLT-bestand bevat rangschikkingen van kandidaten gegroepeerd op identiek patroon met aantallen stembiljetten, zonder kiezersidentiteiten, stembiljet-ID's of volgorde van indienen.
+2. Controleer of de som van de aantallen stembiljetten in het BLT-bestand gelijk is aan `vote_count_cast` op het tabblad **Peiling**.
+3. Laad het BLT-bestand in een onafhankelijk STV-telprogramma dat is geconfigureerd met dezelfde zetels, telmethode (Scottish STV of Meek STV) en quotum (Droop of Hare) om de gekozen kandidaten en overdrachten per ronde te verifiëren.
 
 <!-- translation-section: scope-of-audit -->
 

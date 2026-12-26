@@ -1,6 +1,6 @@
 ---
 title: Elección
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: a0f262c4804c3668
@@ -33,7 +33,7 @@ generated:
   method-and-quota: f4958531186ad98f
   elected-candidates: a60183a7463555c1
   round-by-round-details: 025fd8ba405b49fc
-  exporting-ballots: 7eaaeb3562deb069
+  exporting-ballots: f7e1e4adc4c634fd
   share-an-outcome: a85c0bdde89857af
 title_source: 4e5c805d417e4c1e
 title_generated: 285512032f135220
@@ -194,4 +194,4 @@ Cuando se cierre la elección, comparte una conclusión. Nombra a las personas e
 
 ## Exportar papeletas
 
-Cuando se cierre la elección, las personas que pueden ver los resultados podrán exportar las papeletas en formato BLT para realizar un recuento independiente o una auditoría. La exportación contiene las clasificaciones de los candidatos por orden de preferencia y agrupa las clasificaciones idénticas en una sola fila con el número de papeletas. En las elecciones anónimas, no contiene identidades de votantes, identificadores de papeletas, horas de envío ni orden de envío. Consulta [Auditar los resultados de una encuesta](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) para ver cómo combinar el registro de votantes y la exportación BLT en una auditoría.
+Cuando se cierre la elección, las personas que pueden ver los resultados podrán exportar las papeletas en formato BLT para realizar un recuento independiente o una auditoría. La exportación contiene las clasificaciones de los candidatos por orden de preferencia y agrupa las clasificaciones idénticas en una sola fila con el número de papeletas. En las elecciones anónimas, no contiene identidades de votantes, identificadores de papeletas, horas de envío ni orden de envío. Consulta [Auditar los resultados de una encuesta](/en/user_manual/polls/auditing_results#election-stv-polls) para ver cómo combinar el registro de votantes y la exportación BLT en una auditoría.

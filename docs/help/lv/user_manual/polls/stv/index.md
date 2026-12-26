@@ -13,7 +13,7 @@ sections:
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
   share-an-outcome: fb4f8a3fd4f4322a
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
 generated:
   introduction: d51f2cb77e96499a
   when-to-use-stv: ac1c41af3bd8ba74
@@ -28,14 +28,14 @@ generated:
   elected-candidates: 9f90e96701160fff
   round-by-round-details: 6289255ef0afa5ba
   share-an-outcome: 87e4cafd87495c3d
-  exporting-ballots: d8c1d077a9dbbbe3
+  exporting-ballots: 7b1e97cfa3ee6f96
 title: Vēlēšanas
 title_source: 4e5c805d417e4c1e
 title_generated: 5a20a92f9c3351ea
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -194,4 +194,4 @@ Kad vēlēšanas tiek slēgtas, kopīgo secinājumu. Nosauc ievēlētos cilvēku
 
 ## Vēlēšanu biļetenu eksportēšana
 
-Pēc tam, kad vēlēšanas tiek slēgtas, cilvēki, kuri var skatīt rezultātus, var eksportēt vēlēšanu biļetenus BLT formātā neatkarīgai pārskaitīšanai vai auditam. Eksportētais fails satur kandidātu sarindojumus un apvieno identiskus sarindojumus vienā rindā ar biļetenu skaitu. Anonīmās vēlēšanās tajā nav iekļauta balsotāju identitāte, biļetenu identifikatori, iesniegšanas laiks vai iesniegšanas secība. Skati [Aptaujas rezultātu auditēšana](/en/user_manual/polls/auditing_results#auditing-election-stv-polls), lai uzzinātu, kā auditā apvienot balsotāju sarakstu un BLT eksportu.
+Pēc tam, kad vēlēšanas tiek slēgtas, cilvēki, kuri var skatīt rezultātus, var eksportēt vēlēšanu biļetenus BLT formātā neatkarīgai pārskaitīšanai vai auditam. Eksportētais fails satur kandidātu sarindojumus un apvieno identiskus sarindojumus vienā rindā ar biļetenu skaitu. Anonīmās vēlēšanās tajā nav iekļauta balsotāju identitāte, biļetenu identifikatori, iesniegšanas laiks vai iesniegšanas secība. Skati [Aptaujas rezultātu auditēšana](/en/user_manual/polls/auditing_results#election-stv-polls), lai uzzinātu, kā auditā apvienot balsotāju sarakstu un BLT eksportu.

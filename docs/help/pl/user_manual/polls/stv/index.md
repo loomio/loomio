@@ -13,7 +13,7 @@ sections:
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
   share-an-outcome: fb4f8a3fd4f4322a
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
 generated:
   introduction: 57d4ffbd58106b66
   when-to-use-stv: 20b7350ab299dc71
@@ -28,14 +28,14 @@ generated:
   elected-candidates: d6ecf26ec87f94e8
   round-by-round-details: b355f6ce778fd283
   share-an-outcome: d5b63c92bb18c897
-  exporting-ballots: a92dde08d522a519
+  exporting-ballots: 7ff11ad9019445e1
 title: Wybory
 title_source: 4e5c805d417e4c1e
 title_generated: 9cbaa269b68b190f
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -194,4 +194,4 @@ Po zamknięciu wyborów udostępnij konkluzję. Wymień wybrane osoby i podaj, k
 
 ## Eksportowanie kart do głosowania
 
-Po zamknięciu wyborów osoby, które mają dostęp do wyników, mogą wyeksportować karty do głosowania w formacie BLT w celu niezależnego ponownego przeliczenia głosów lub audytu. Eksport zawiera kolejność preferencji kandydatów i łączy identyczne kolejności w jeden wiersz z liczbą kart do głosowania. W przypadku wyborów anonimowych nie zawiera danych identyfikujących głosujących, identyfikatorów kart do głosowania, czasu oddania głosów ani kolejności ich oddawania. Zobacz [Audyt wyników ankiety](/en/user_manual/polls/auditing_results#auditing-election-stv-polls), aby dowiedzieć się, jak połączyć listę głosujących i eksport BLT podczas audytu.
+Po zamknięciu wyborów osoby, które mają dostęp do wyników, mogą wyeksportować karty do głosowania w formacie BLT w celu niezależnego ponownego przeliczenia głosów lub audytu. Eksport zawiera kolejność preferencji kandydatów i łączy identyczne kolejności w jeden wiersz z liczbą kart do głosowania. W przypadku wyborów anonimowych nie zawiera danych identyfikujących głosujących, identyfikatorów kart do głosowania, czasu oddania głosów ani kolejności ich oddawania. Zobacz [Audyt wyników ankiety](/en/user_manual/polls/auditing_results#election-stv-polls), aby dowiedzieć się, jak połączyć listę głosujących i eksport BLT podczas audytu.

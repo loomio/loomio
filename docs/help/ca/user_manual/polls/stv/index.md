@@ -13,7 +13,7 @@ sections:
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
   share-an-outcome: fb4f8a3fd4f4322a
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
 generated:
   introduction: 78e157a9cab21ed1
   when-to-use-stv: a4a4a5e23cb6f8fd
@@ -28,14 +28,14 @@ generated:
   elected-candidates: bb319a6669e2abe3
   round-by-round-details: 1a465361d5a60119
   share-an-outcome: ae5f79b2d6e436f3
-  exporting-ballots: c2835e33fbca8ca6
+  exporting-ballots: ef05129c69254136
 title: Elecció
 title_source: 4e5c805d417e4c1e
 title_generated: 1d747a690f6a2d8d
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -194,4 +194,4 @@ Quan es tanquin les eleccions, comparteix una conclusió. Indica els noms de les
 
 ## Exportació de paperetes
 
-Un cop tancades les eleccions, les persones que poden veure els resultats poden exportar les paperetes en format BLT per fer un recompte o una auditoria independent. L’exportació conté les ordenacions de candidats per preferència i agrupa les ordenacions idèntiques en una sola fila amb el nombre de paperetes. En les eleccions anònimes, no conté les identitats dels votants, els identificadors de les paperetes, les hores d’enviament ni l’ordre d’enviament. Consulta [Auditoria dels resultats d’una enquesta](/en/user_manual/polls/auditing_results#auditing-election-stv-polls) per saber com combinar la llista de votants i l’exportació BLT en una auditoria.
+Un cop tancades les eleccions, les persones que poden veure els resultats poden exportar les paperetes en format BLT per fer un recompte o una auditoria independent. L’exportació conté les ordenacions de candidats per preferència i agrupa les ordenacions idèntiques en una sola fila amb el nombre de paperetes. En les eleccions anònimes, no conté les identitats dels votants, els identificadors de les paperetes, les hores d’enviament ni l’ordre d’enviament. Consulta [Auditoria dels resultats d’una enquesta](/en/user_manual/polls/auditing_results#election-stv-polls) per saber com combinar la llista de votants i l’exportació BLT en una auditoria.

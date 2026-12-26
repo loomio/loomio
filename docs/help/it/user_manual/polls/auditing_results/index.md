@@ -1,31 +1,29 @@
 ---
 sections:
-  introduction: 05ae0f035d460a8e
-  before-voting-opens: f56fb30c73868f11
+  introduction: 6d86b14bb22d38f7
+  before-voting-opens: ffdfe2ac095a6e45
   who-can-audit: c52a5739e25323a3
-  named-polls: 1c031f4364750ee4
-  anonymous-unweighted-polls: d645049b156b2894
-  anonymous-weighted-polls: b1c780398a60ccaf
-  stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: a19d0b541fb1e397
+  auditing-tools: f4c2176808e3c084
+  checking-eligibility-and-weights: 20a861e997653f66
+  reconciling-totals: 4e22e8592cffd52f
+  checking-the-vote-count: 2a39ef42f694d38a
 generated:
-  introduction: 153737163e333b5c
-  before-voting-opens: b2ece3531465c5d3
+  introduction: 91c21a98e0e13a36
+  before-voting-opens: 57654186404fdb5b
   who-can-audit: 2c59827122256904
-  named-polls: 17d700db212bcf72
-  anonymous-unweighted-polls: 9da1dd3843dae12d
-  anonymous-weighted-polls: ff67745b97c3f479
-  stv-elections: 07a7bf6e39bcd9a3
   scope-of-audit: 12c1a9b73425ba0a
-  auditing-tools: 6d45e587970782f8
+  auditing-tools: 55b196a9f30ba896
+  checking-eligibility-and-weights: b8dc687ab06bb1c8
+  reconciling-totals: 6b83990c03505bab
+  checking-the-vote-count: 073fabdaf4fba62b
 title: Verifica dei risultati dei sondaggi
 title_source: e2e498696f185576
 title_generated: ba25b3fd5a3b3ade
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -35,7 +33,12 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 
 <!-- seo-description: Come verificare gli elettori aventi diritto, i pesi di voto bloccati, i totali di partecipazione e i risultati per i sondaggi palesi, anonimi, ponderati ed STV in Loomio. -->
 
-Loomio offre a membri e amministratori strumenti integrati per controllare chi aveva diritto di voto, confermare che i totali dei voti emessi, espressi e non espressi coincidano e verificare i risultati pubblicati.
+Una verifica aiuta un gruppo, un consiglio o uno scrutatore a controllare che una votazione si sia svolta correttamente e che il risultato pubblicato torni. In Loomio, una verifica risponde a quattro domande pratiche:
+
+- **Diritto di voto:** C'erano le persone giuste nell'elenco elettori e qualcuno è stato aggiunto dopo l'apertura del voto?
+- **Pesi:** Ogni elettore aveva il giusto peso del voto e i pesi sono stati bloccati una volta iniziato il voto?
+- **Quadratura:** I totali emessi, espressi e non espressi (sia per gli elettori sia per il peso del voto) tornano?
+- **Controllo del conteggio:** Cosa puoi verificare tu stesso in un foglio di calcolo o in un calcolatore STV e cosa omette Loomio per proteggere l'anonimato degli elettori?
 
 Fin dove può arrivare una verifica dipende dal fatto che il sondaggio sia palese o [anonimo](/en/user_manual/polls/anonymous_voting), che il [voto ponderato](/en/user_manual/polls/weighted_voting) sia abilitato e che il sondaggio sia un'[Elezione (STV)](/en/user_manual/polls/stv).
 
@@ -49,6 +52,8 @@ La maggior parte delle verifiche utilizza due sezioni di Loomio — la pagina **
 - **Esportazioni in formato foglio di calcolo (`XLSX` e `CSV`):** Disponibili da **Visualizza i voti** o dal menu del sondaggio dopo la chiusura del voto (oppure mentre i risultati sono visibili nei sondaggi palesi). Ogni file contiene tre sezioni o fogli: **Sondaggio** (impostazioni, orari di apertura e chiusura, quorum e totali emessi, espressi e non espressi), **Opzioni** (i risultati calcolati) e **Voti** (sondaggi palesi) o **Elettori** (sondaggi anonimi chiusi), così puoi controllare le somme direttamente in Excel o Google Fogli.
 - **Esportazione dell'elenco elettori precedente al voto (`XLSX` e `CSV`):** Disponibile per gli amministratori del sondaggio in **Gestisci gli elettori** prima della chiusura di un sondaggio, così che uno scrutatore o un secondo amministratore possa esaminare gli elettori aventi diritto e i pesi di voto configurati prima che inizi il voto. Non include mai se qualcuno ha votato né alcun risultato.
 - **Esportazione delle schede BLT (solo Elezione / STV):** Disponibile da **Visualizza i voti** o dal menu del sondaggio dopo la chiusura di un'elezione STV. Elenca le classifiche dei candidati raggruppate senza le identità degli elettori, così chiunque può riconteggiare l'elezione in uno strumento di conteggio STV indipendente.
+
+![Una scheda di un sondaggio ponderato chiuso con Visualizza i voti e il menu di esportazione evidenziati](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,66 +77,66 @@ Per votazioni formali, comitati o assemblee generali annuali, prepara e salva l'
 4. Fai esaminare l'elenco esportato a uno scrutatore o a un secondo amministratore e fai confermare il peso del voto totale emesso.
 5. Apri il voto quando l'elenco è stato approvato.
 
+![La finestra Gestisci gli elettori prima dell'apertura del voto che mostra il peso del voto totale e i pulsanti Esporta elenco elettori](pre-vote-voter-roll.png)
+
 Nei sondaggi anonimi, l'anonimato, il voto ponderato, le rimozioni di elettori e i pesi di voto esistenti vengono bloccati in modo permanente una volta aperto il voto. Gli amministratori possono comunque aggiungere elettori mentre il voto è aperto e possono esportare l'elenco elettori corrente in qualsiasi momento prima della chiusura; l'elenco elettori precedente alla chiusura non include mai se qualcuno ha votato né alcun risultato.
 
-<!-- translation-section: named-polls -->
+<!-- translation-section: checking-eligibility-and-weights -->
 
-## Verifica dei sondaggi palesi
+## Controllare il diritto di voto e i pesi di voto
 
-I sondaggi palesi registrano l'identità di ciascun elettore insieme alle sue scelte, ai timestamp e al peso del voto.
+Il controllo dell'elenco elettori funziona allo stesso modo in ogni sondaggio — palese o anonimo, ponderato o non ponderato.
 
-1. Scarica l'esportazione **XLSX** (o **CSV**) dopo la chiusura del sondaggio.
-2. Nel foglio **Voti**, conferma che ogni riga corrisponda a un elettore avente diritto e controlla il relativo `vote_weight` (per i sondaggi ponderati).
-3. Conta le righe con un timestamp `cast_at` e conferma che il totale corrisponda a `vote_count_cast` nel foglio **Sondaggio**. Per i sondaggi ponderati, somma `vote_weight` per le righe con voto espresso e non espresso e conferma che corrispondano a `vote_weight_cast` e `vote_weight_uncast`.
-4. Ricalcola il totale di ciascuna opzione direttamente dalle colonne per opzione nel foglio **Voti** (moltiplicando ogni scelta per `vote_weight` nei sondaggi ponderati) e confrontalo con il foglio **Opzioni**.
+Apri **Visualizza i voti** o scarica l'esportazione **XLSX** (o **CSV**) del sondaggio chiuso ed esamina il foglio **Voti** (sondaggi palesi) o il foglio **Elettori** (sondaggi anonimi):
 
-<!-- translation-section: anonymous-unweighted-polls -->
+- Conferma che ogni riga corrisponda a un elettore avente diritto e controlla chi lo ha invitato e quando è stato aggiunto.
+- Esamina chiunque sia contrassegnato come **Aggiunto dopo l'apertura** (`added_after_open = TRUE` nell'esportazione) per confermare che le aggiunte tardive fossero previste.
+- Nei sondaggi ponderati, conferma il `vote_weight` di ciascun elettore. Se hai esportato un elenco elettori precedente al voto prima dell'apertura, confrontalo con l'esportazione del sondaggio chiuso per confermare che i pesi degli elettori esistenti non siano cambiati.
 
-## Verifica dei sondaggi anonimi non ponderati
+![La pagina Voti di un sondaggio anonimo ponderato chiuso che mostra i totali emessi, espressi e non espressi, i pulsanti di esportazione, i pesi di voto bloccati e un badge Aggiunto dopo l'apertura](votes-page-audit.png)
 
-I sondaggi anonimi non ponderati archiviano schede scollegate senza identità degli elettori, timestamp né ordine di invio. Le esportazioni includono l'elenco di partecipazione e i totali aggregati per opzione, senza le singole schede.
+<!-- translation-section: reconciling-totals -->
 
-1. Scarica l'esportazione **XLSX** (o **CSV**) dopo la chiusura del sondaggio.
-2. Nel foglio **Elettori**, conferma l'elettorato avente diritto e controlla eventuali elettori contrassegnati con `added_after_open`.
-3. Quando la soglia di partecipazione è soddisfatta, conta le righe con `vote_cast = TRUE` e `vote_cast = FALSE` e verifica che corrispondano a `vote_count_cast`, `vote_count_uncast` e `vote_count_eligible` nel foglio **Sondaggio**.
-4. Nel foglio **Opzioni**, fai quadrare i totali delle opzioni con `vote_count_cast`:
-   - **Proposta** e **Scelta multipla a scelta singola:** La somma dei conteggi dei voti delle opzioni più **Nessuna delle precedenti** (se abilitata) è uguale a `vote_count_cast`.
-   - **Scelta multipla a più scelte:** Il conteggio di ciascuna opzione è al massimo pari a `vote_count_cast`, e le selezioni totali rientrano nei limiti minimo e massimo di scelta del sondaggio moltiplicati per `vote_count_cast`.
-   - **Voto a punti:** I punti totali su tutte le opzioni sono al massimo `points_per_voter × vote_count_cast`.
-   - **Sondaggio di valutazione:** Il punteggio totale di ciascuna opzione è compreso tra `score_min × vote_count_cast` e `score_max × vote_count_cast`.
-   - **Classifica delle preferenze:** Quando ogni elettore classifica lo stesso numero di opzioni `n`, i punti totali su tutte le opzioni sono uguali a `vote_count_cast × n × (n + 1) ÷ 2`.
+## Verificare la quadratura dei totali emessi, espressi e non espressi
 
-<!-- translation-section: anonymous-weighted-polls -->
+La verifica della partecipazione funziona allo stesso modo per tutti i tipi di sondaggio. Nell'esportazione **XLSX** o **CSV**, confronta il foglio **Voti** (o **Elettori**) con le righe di riepilogo nel foglio **Sondaggio**:
 
-## Verifica dei sondaggi anonimi ponderati
+- **Conteggio degli elettori (tutti i sondaggi):** Conta le righe di chi ha votato — le righe con una marca temporale `cast_at` nei sondaggi palesi, oppure `vote_cast = TRUE` nei sondaggi anonimi chiusi una volta raggiunta la soglia di partecipazione — e le righe di chi non ha votato. Conferma che corrispondano a `vote_count_cast` e `vote_count_uncast`, e che `vote_count_cast + vote_count_uncast = vote_count_eligible`.
+- **Pesi di voto (sondaggi ponderati):** Somma `vote_weight` per le righe espresse e per quelle non espresse, conferma che corrispondano a `vote_weight_cast` e `vote_weight_uncast`, e conferma che `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
 
-Nei sondaggi anonimi ponderati, Loomio non memorizza mai singole schede ponderate né conteggi di elettori per opzione. Memorizzare una scheda insieme a un peso distintivo (come `12.375`) o abbinare i conteggi di elettori per opzione ai totali ponderati potrebbe rivelare come hanno votato specifici elettori. Invece, ogni voto viene aggiunto direttamente ai totali ponderati delle opzioni scelte al momento dell'invio.
+Ad esempio, se tre elettori con pesi `2`, `1` e `1` esprimono il voto e un elettore con peso `2` non vota, il foglio degli elettori somma a `4` di peso espresso e `2` di peso non espresso (`6` aventi diritto), corrispondendo a `vote_weight_cast = 4`, `vote_weight_uncast = 2` e `vote_weight_eligible = 6` nel foglio **Sondaggio**.
 
-1. Confronta l'elenco elettori precedente all'apertura (se esportato prima dell'apertura del voto) con il foglio **Elettori** nell'esportazione **XLSX** o **CSV** del sondaggio chiuso per confermare che i pesi esistenti non siano cambiati e identificare eventuali elettori aggiunti dopo l'apertura (`added_after_open = TRUE`).
-2. Nel foglio **Elettori**, verifica sia il conteggio degli elettori sia le somme dei pesi:
-   - Conta le righe con `vote_cast = TRUE` e `vote_cast = FALSE` confrontandole con `vote_count_cast` e `vote_count_uncast` nel foglio **Sondaggio**.
-   - Somma `vote_weight` dove `vote_cast = TRUE` e conferma che sia uguale a `vote_weight_cast`.
-   - Somma `vote_weight` dove `vote_cast = FALSE` e conferma che sia uguale a `vote_weight_uncast`.
-   - Conferma che `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
-3. Nel foglio **Opzioni**, fai quadrare la colonna ponderata `score` con `vote_weight_cast`:
-   - **Proposta** e **Scelta multipla a scelta singola:** La somma dei punteggi ponderati delle opzioni più `vote_weight_none_of_the_above` (se abilitata) è uguale a `vote_weight_cast`.
-   - **Scelta multipla a più scelte:** Il punteggio ponderato di ciascuna opzione è al massimo pari a `vote_weight_cast`, e la somma dei punteggi ponderati delle opzioni rientra in `[choice_count_min, choice_count_max] × vote_weight_cast`.
-   - **Voto a punti:** La somma dei punteggi ponderati delle opzioni è al massimo `points_per_voter × vote_weight_cast`.
-   - **Sondaggio di valutazione:** La media ponderata `average` di ciascuna opzione è compresa tra `score_min` e `score_max`, e il suo punteggio ponderato `score` è compreso tra `score_min × vote_weight_cast` e `score_max × vote_weight_cast`.
-   - **Classifica delle preferenze:** Quando ogni elettore classifica lo stesso numero di opzioni `n`, la somma dei punteggi ponderati delle opzioni è uguale a `vote_weight_cast × n × (n + 1) ÷ 2`.
+<!-- translation-section: checking-the-vote-count -->
 
-Ad esempio, se tre elettori con pesi `2`, `1` e `1` votano in una Proposta (e un elettore con peso `2` non vota), il foglio **Elettori** totalizza `4` di peso espresso e `2` di peso non espresso (`6` aventi diritto), e i voti ponderati del foglio **Opzioni** tra Accordo, Disaccordo e Astensione sommano a `4`.
+## Controllare il conteggio dei voti
 
-<!-- translation-section: stv-elections -->
+Il modo in cui verifichi i totali delle opzioni nel foglio **Opzioni** dipende dal fatto che il sondaggio sia palese, anonimo o un'Elezione (STV).
 
-## Verifica dei sondaggi Elezione (STV)
+### Sondaggi palesi (non ponderati e ponderati)
 
-I sondaggi [Elezione (STV)](/en/user_manual/polls/stv) sono sempre non ponderati e possono essere verificati in due passaggi: verifica dell'elenco degli elettori e successivo riconteggio indipendente delle schede.
+I sondaggi palesi registrano l'identità di ciascun elettore insieme alle sue scelte, alle marche temporali e al peso del voto nel foglio **Voti**. Puoi riconteggiare l'intero sondaggio direttamente in un foglio di calcolo: ricalcola il totale di ciascuna opzione dalle colonne per opzione del foglio **Voti** (moltiplicando ogni scelta per `vote_weight` nei sondaggi ponderati) e confronta i tuoi totali con il foglio **Opzioni**.
 
-1. Scarica l'esportazione **XLSX** (o **CSV**) e controlla il foglio **Elettori** (o il foglio **Voti** per le elezioni palesi) per confermare l'idoneità e verificare che `vote_count_cast + vote_count_uncast = vote_count_eligible`.
-2. Scarica l'esportazione **BLT** da **Visualizza i voti** o dal menu del sondaggio. Il file BLT elenca le classifiche dei candidati raggruppate per schema identico con il relativo numero di schede, senza identità degli elettori, ID delle schede né ordine di invio.
-3. Conferma che la somma dei conteggi delle schede nel file BLT sia uguale a `vote_count_cast` nel foglio **Sondaggio**.
-4. Carica il file BLT in uno strumento indipendente di conteggio STV configurato con gli stessi seggi, lo stesso metodo di conteggio (Scottish STV o Meek STV) e la stessa quota (Droop o Hare) per verificare i candidati eletti e i trasferimenti turno per turno.
+### Sondaggi anonimi (non ponderati e ponderati)
+
+I sondaggi anonimi non includono le singole schede nelle esportazioni. Nei sondaggi anonimi non ponderati, le schede vengono salvate senza identità degli elettori, marche temporali né ordine di invio. Nei sondaggi anonimi ponderati, Loomio non salva affatto le singole schede ponderate né i conteggi degli elettori per opzione — salvare una scheda insieme a un peso distintivo (come `12.375`) o abbinare i conteggi degli elettori per opzione ai totali ponderati potrebbe rivelare come hanno votato specifici elettori. Invece, ogni voto viene aggiunto direttamente ai totali ponderati delle opzioni scelte al momento dell'invio.
+
+Invece di riconteggiare le singole schede, verifica la quadratura del foglio **Opzioni** rispetto al **totale espresso** del sondaggio — `vote_count_cast` nei sondaggi non ponderati o `vote_weight_cast` nei sondaggi ponderati (confrontandolo con la colonna ponderata `score`):
+
+- **Proposta e Scelta multipla a risposta singola:** La somma dei totali delle opzioni più **Nessuna delle precedenti** (`vote_weight_none_of_the_above` nei sondaggi ponderati, se abilitata) è uguale al totale espresso.
+- **Scelta multipla a risposta multipla:** Il totale di ciascuna opzione è al massimo pari al totale espresso e la somma di tutte le opzioni è compresa tra `choice_count_min × cast total` e `choice_count_max × cast total`.
+- **Voto a punti:** La somma di tutte le opzioni è al massimo pari a `points_per_voter × cast total`.
+- **Sondaggio di valutazione:** Il punteggio totale di ciascuna opzione è compreso tra `score_min × cast total` e `score_max × cast total` (e nei sondaggi ponderati, la sua media ponderata `average` è compresa tra `score_min` e `score_max`).
+- **Classifica delle preferenze:** Quando ogni elettore ordina lo stesso numero di opzioni `n`, la somma di tutte le opzioni è uguale a `cast total × n × (n + 1) ÷ 2`.
+
+Continuando l'esempio ponderato precedente, se `vote_weight_cast` è `4` in una Proposta, i voti ponderati tra Accordo, Disaccordo e Astensione nel foglio **Opzioni** sommeranno a `4`.
+
+### Sondaggi Elezione (STV)
+
+I sondaggi [Elezione (STV)](/en/user_manual/polls/stv) sono sempre non ponderati e possono essere riconteggiati in modo indipendente dalle schede esportate:
+
+1. Scarica l'esportazione **BLT** da **Visualizza i voti** o dal menu del sondaggio. Il file BLT elenca le classifiche dei candidati raggruppate per schema identico con il numero di schede, senza identità degli elettori, ID delle schede né ordine di invio.
+2. Conferma che la somma dei conteggi delle schede nel file BLT sia uguale a `vote_count_cast` nel foglio **Sondaggio**.
+3. Carica il file BLT in uno strumento di conteggio STV indipendente configurato con gli stessi seggi, metodo di conteggio (Scottish STV o Meek STV) e quota (Droop o Hare) per verificare i candidati eletti e i trasferimenti turno per turno.
 
 <!-- translation-section: scope-of-audit -->
 
