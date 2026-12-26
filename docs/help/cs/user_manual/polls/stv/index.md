@@ -13,7 +13,7 @@ sections:
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
   share-an-outcome: fb4f8a3fd4f4322a
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
 generated:
   introduction: 41f994c4157fb1ea
   when-to-use-stv: 4e8ec1c91b236723
@@ -28,14 +28,14 @@ generated:
   elected-candidates: a11ed93bdd1828df
   round-by-round-details: b779afe6df64284d
   share-an-outcome: '019b8953f28fece9'
-  exporting-ballots: b00f4e971b1bdbae
+  exporting-ballots: eefa0d613a15acac
 title: Volby
 title_source: 4e5c805d417e4c1e
 title_generated: 4d48abc01660cd8c
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -194,4 +194,4 @@ Po uzavření voleb sdílej závěr. Uveď jména zvolených osob a kdy začín�
 
 ## Export hlasovacích lístků
 
-Po uzavření voleb mohou lidé s přístupem k výsledkům exportovat hlasovací lístky ve formátu BLT pro nezávislé přepočítání nebo audit. Export obsahuje pořadí kandidátů a slučuje shodná pořadí do jednoho řádku s počtem hlasovacích lístků. U anonymních voleb neobsahuje totožnost hlasujících, identifikátory hlasovacích lístků, časy odevzdání ani pořadí odevzdání. Postup, jak při auditu zkombinovat seznam hlasujících a export ve formátu BLT, najdeš v části [Audit výsledků ankety](/en/user_manual/polls/auditing_results#auditing-election-stv-polls).
+Po uzavření voleb mohou lidé s přístupem k výsledkům exportovat hlasovací lístky ve formátu BLT pro nezávislé přepočítání nebo audit. Export obsahuje pořadí kandidátů a slučuje shodná pořadí do jednoho řádku s počtem hlasovacích lístků. U anonymních voleb neobsahuje totožnost hlasujících, identifikátory hlasovacích lístků, časy odevzdání ani pořadí odevzdání. Postup, jak při auditu zkombinovat seznam hlasujících a export ve formátu BLT, najdeš v části [Audit výsledků ankety](/en/user_manual/polls/auditing_results#election-stv-polls).

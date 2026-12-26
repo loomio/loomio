@@ -1,6 +1,6 @@
 ---
 title: Вибори
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: '08d978df3116c953'
@@ -33,7 +33,7 @@ generated:
   method-and-quota: 76a7c2f4740c963c
   elected-candidates: 22c961fc6614c139
   round-by-round-details: 410663cec58abdbf
-  exporting-ballots: ff34df8a8dd277b5
+  exporting-ballots: 8d22792185351fff
   share-an-outcome: 34546257393e9a1b
 title_source: 4e5c805d417e4c1e
 title_generated: f138228d192f49e1
@@ -194,4 +194,4 @@ Meek STV обчислює квоту без округлення: для Droop �
 
 ## Експорт бюлетенів
 
-Після закриття виборів люди, які можуть переглядати результати, можуть експортувати бюлетені у форматі BLT для незалежного повторного підрахунку або аудиту. Експорт містить порядок уподобань кандидатів і об’єднує однакові порядки в один рядок із кількістю бюлетенів. Для анонімних виборів він не містить даних про особи виборців, ідентифікаторів бюлетенів, часу чи порядку їх подання. Дивіться [Аудит результатів опитування](/en/user_manual/polls/auditing_results#auditing-election-stv-polls), щоб дізнатися, як поєднати список виборців і експорт BLT під час аудиту.
+Після закриття виборів люди, які можуть переглядати результати, можуть експортувати бюлетені у форматі BLT для незалежного повторного підрахунку або аудиту. Експорт містить порядок уподобань кандидатів і об’єднує однакові порядки в один рядок із кількістю бюлетенів. Для анонімних виборів він не містить даних про особи виборців, ідентифікаторів бюлетенів, часу чи порядку їх подання. Дивіться [Аудит результатів опитування](/en/user_manual/polls/auditing_results#election-stv-polls), щоб дізнатися, як поєднати список виборців і експорт BLT під час аудиту.

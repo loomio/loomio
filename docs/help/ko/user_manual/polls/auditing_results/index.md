@@ -1,31 +1,29 @@
 ---
 sections:
-  introduction: 05ae0f035d460a8e
-  before-voting-opens: f56fb30c73868f11
+  introduction: 6d86b14bb22d38f7
+  before-voting-opens: ffdfe2ac095a6e45
   who-can-audit: c52a5739e25323a3
-  named-polls: 1c031f4364750ee4
-  anonymous-unweighted-polls: d645049b156b2894
-  anonymous-weighted-polls: b1c780398a60ccaf
-  stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: a19d0b541fb1e397
+  auditing-tools: f4c2176808e3c084
+  checking-eligibility-and-weights: 20a861e997653f66
+  reconciling-totals: 4e22e8592cffd52f
+  checking-the-vote-count: 2a39ef42f694d38a
 generated:
-  introduction: 666de842bfd59e11
-  before-voting-opens: 9b056d05727ada6a
+  introduction: cf0b82a80527e089
+  before-voting-opens: b10e6310b37733b9
   who-can-audit: 947360ca61bc1c51
-  named-polls: 431bae0bbaa7478a
-  anonymous-unweighted-polls: 53b915684daa6c88
-  anonymous-weighted-polls: ded7c9b8ce6f09ba
-  stv-elections: 8417cde8e3c746be
   scope-of-audit: 98a4cba7485a1dc0
-  auditing-tools: 77bb36ca78d8329f
+  auditing-tools: 5ecaa433087cc398
+  checking-eligibility-and-weights: e74f825056a70bcf
+  reconciling-totals: 17c5392d39a47b20
+  checking-the-vote-count: 28932ff2957e19bd
 title: 투표 결과 감사
 title_source: e2e498696f185576
 title_generated: 1d21586e00b563f3
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -35,7 +33,12 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 
 <!-- seo-description: Loomio의 기명, 익명, 가중 및 단기이양식(STV) 투표에서 투표 자격자, 고정된 투표 가중치, 참여 합계 및 결과를 확인하는 방법입니다. -->
 
-Loomio는 멤버와 관리자가 투표 자격자를 확인하고, 배정된 표, 행사된 표, 미투표 합계가 일치하는지 검토하며, 게시된 결과를 검증할 수 있는 기본 도구를 제공합니다.
+감사는 그룹, 이사회 또는 개표 참관인이 투표가 공정하게 진행되었고 게시된 결과의 합계가 맞는지 확인하는 데 도움이 됩니다. Loomio에서 감사는 네 가지 실질적인 질문에 답합니다.
+
+- **자격:** 올바른 사람들이 투표자 명부에 포함되어 있었으며, 투표가 시작된 후 추가된 사람이 있습니까?
+- **가중치:** 각 투표자에게 올바른 투표 가중치가 부여되었으며, 투표가 시작된 후 가중치가 고정되었습니까?
+- **대조:** 배정된 표, 행사된 표, 미투표 합계(투표자 수와 투표 가중치 모두)가 일치합니까?
+- **검표:** 스프레드시트나 단기이양식(STV) 개표기에서 직접 확인할 수 있는 항목은 무엇이며, 투표자 익명성을 보호하기 위해 Loomio가 공개하지 않는 정보는 무엇입니까?
 
 감사를 어디까지 진행할 수 있는지는 투표가 기명인지 [익명](/en/user_manual/polls/anonymous_voting)인지, [가중 투표](/en/user_manual/polls/weighted_voting)가 활성화되어 있는지, 그리고 [단기이양식 선거](/en/user_manual/polls/stv)인지에 따라 달라집니다.
 
@@ -49,6 +52,8 @@ Loomio는 멤버와 관리자가 투표 자격자를 확인하고, 배정된 표
 - **스프레드시트 내보내기(`XLSX` 및 `CSV`):** 투표가 마감된 후(또는 기명 투표에서 결과가 표시되는 동안) **표 보기**나 투표 메뉴에서 다운로드할 수 있습니다. 각 파일은 **투표**(설정, 시작 및 마감 시간, 정족수, 배정·행사·미투표 합계), **선택지**(계산된 결과), **표**(기명 투표) 또는 **투표자**(마감된 익명 투표)의 세 섹션 또는 시트로 구성되어 있어 Excel이나 Google Sheets에서 합계를 직접 확인할 수 있습니다.
 - **투표 전 투표자 명부 내보내기(`XLSX` 및 `CSV`):** 투표 마감 전에 투표 관리자가 **투표자 관리**에서 사용할 수 있으며, 개표 참관인이나 다른 관리자가 투표 시작 전에 투표 자격자와 설정된 투표 가중치를 검토할 수 있습니다. 투표 여부나 결과는 절대 포함되지 않습니다.
 - **BLT 투표용지 내보내기(단기이양식 선거 전용):** 단기이양식 선거가 마감된 후 **표 보기**나 투표 메뉴에서 다운로드할 수 있습니다. 투표자 신원 없이 그룹화된 후보자 순위를 나열하므로 누구나 독립적인 단기이양식 개표 도구로 선거를 재검표할 수 있습니다.
+
+![표 보기와 내보내기 메뉴가 강조 표시된 마감된 가중 투표 카드](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,66 +77,66 @@ Loomio는 멤버와 관리자가 투표 자격자를 확인하고, 배정된 표
 4. 개표 참관인이나 다른 관리자가 내보낸 명부를 검토하고 총 배정 투표 가중치를 확인하도록 하세요.
 5. 명부에 합의가 이루어지면 투표를 시작하세요.
 
+![총 투표 가중치와 투표자 명부 내보내기 버튼이 표시된 투표 시작 전 투표자 관리 대화 상자](pre-vote-voter-roll.png)
+
 익명 투표에서는 투표가 시작되면 익명성, 가중 투표, 투표자 삭제 및 기존 투표 가중치가 영구적으로 고정됩니다. 관리자는 투표가 진행되는 동안에도 투표자를 추가할 수 있으며, 마감 전 언제든지 현재 투표자 명부를 내보낼 수 있습니다. 마감 전 투표자 명부에는 투표 여부나 결과가 절대 포함되지 않습니다.
 
-<!-- translation-section: named-polls -->
+<!-- translation-section: checking-eligibility-and-weights -->
 
-## 기명 투표 감사
+## 투표 자격 및 투표 가중치 확인
 
-기명 투표는 각 투표자의 신원과 함께 선택한 항목, 타임스탬프 및 투표 가중치를 기록합니다.
+투표자 명부를 확인하는 방법은 기명·익명 여부나 가중·비가중 여부와 관계없이 모든 투표에서 동일합니다.
 
-1. 투표가 마감된 후 **XLSX**(또는 **CSV**) 내보내기 파일을 다운로드하세요.
-2. **표** 시트에서 모든 행이 투표 자격자에 해당하는지 확인하고(가중 투표의 경우) `vote_weight`를 확인하세요.
-3. `cast_at` 타임스탬프가 있는 행의 수를 세어 **투표** 시트의 `vote_count_cast`와 일치하는지 확인하세요. 가중 투표의 경우 투표한 행과 미투표 행의 `vote_weight`를 각각 합산하여 `vote_weight_cast` 및 `vote_weight_uncast`와 일치하는지 확인하세요.
-4. **표** 시트의 선택지별 열에서 각 선택지의 합계를 직접 다시 계산하고(가중 투표의 경우 각 선택에 `vote_weight`를 곱함) **선택지** 시트와 비교하세요.
+**표 보기**를 열거나 마감된 투표의 **XLSX**(또는 **CSV**) 내보내기 파일을 다운로드하여 **표** 시트(기명 투표) 또는 **투표자** 시트(익명 투표)를 검토하세요.
 
-<!-- translation-section: anonymous-unweighted-polls -->
+- 모든 행이 투표 자격자에 해당하는지 확인하고, 누가 초대했으며 언제 추가되었는지 점검하세요.
+- **투표 시작 후 추가됨**으로 표시된 사람(내보내기 파일에서 `added_after_open = TRUE`)을 검토하여 뒤늦은 추가가 의도된 것인지 확인하세요.
+- 가중 투표에서는 각 투표자의 `vote_weight`를 확인하세요. 투표 시작 전에 투표 전 투표자 명부를 내보냈다면 마감 후 내보내기 파일과 비교하여 기존 투표자의 가중치가 변경되지 않았는지 확인하세요.
 
-## 익명 비가중 투표 감사
+![배정된 표, 행사된 표, 미투표 합계, 내보내기 버튼, 고정된 투표 가중치 및 투표 시작 후 추가됨 배지가 표시된 마감된 익명 가중 투표의 표 페이지](votes-page-audit.png)
 
-익명 비가중 투표는 투표자 신원, 타임스탬프 또는 제출 순서 없이 분리된 투표용지를 저장합니다. 내보내기 파일에는 개별 투표용지 없이 참여 명부와 선택지별 집계 합계가 포함됩니다.
+<!-- translation-section: reconciling-totals -->
 
-1. 투표가 마감된 후 **XLSX**(또는 **CSV**) 내보내기 파일을 다운로드하세요.
-2. **투표자** 시트에서 투표 자격자 명단을 확인하고 `added_after_open`으로 표시된 투표자가 있는지 확인하세요.
-3. 참여 기준이 충족된 경우 `vote_cast = TRUE` 및 `vote_cast = FALSE` 행의 수를 세어 **투표** 시트의 `vote_count_cast`, `vote_count_uncast`, `vote_count_eligible`과 일치하는지 검증하세요.
-4. **선택지** 시트에서 선택지 합계가 `vote_count_cast`와 일치하는지 대조하세요.
-   - **제안** 및 **단일 선택 객관식 투표:** 선택지별 표 수의 합계에 **해당 없음**(활성화된 경우)을 더한 값이 `vote_count_cast`와 같습니다.
-   - **복수 선택 객관식 투표:** 각 선택지의 표 수는 최대 `vote_count_cast` 이하이며, 총 선택 수는 투표의 최소 및 최대 선택 제한에 `vote_count_cast`를 곱한 범위 내에 있습니다.
-   - **점 배분 투표:** 모든 선택지의 총 점수는 최대 `points_per_voter × vote_count_cast` 이하입니다.
-   - **평점 투표:** 각 선택지의 총점은 `score_min × vote_count_cast`와 `score_max × vote_count_cast` 사이에 있습니다.
-   - **선호 순위 투표:** 모든 투표자가 동일한 수의 선택지 `n`개에 순위를 매긴 경우, 모든 선택지의 총 점수는 `vote_count_cast × n × (n + 1) ÷ 2`와 같습니다.
+## 배정, 행사 및 미투표 합계 대조
 
-<!-- translation-section: anonymous-weighted-polls -->
+참여 현황을 대조하는 방법은 모든 투표 유형에서 동일합니다. **XLSX** 또는 **CSV** 내보내기 파일에서 **표**(또는 **투표자**) 시트를 **투표** 시트의 요약 행과 비교하세요.
 
-## 익명 가중 투표 감사
+- **투표자 인원수(모든 투표):** 투표한 행(기명 투표에서는 `cast_at` 타임스탬프가 있는 행, 마감된 익명 투표에서는 참여 기준이 충족된 후 `vote_cast = TRUE`인 행)과 투표하지 않은 행의 수를 세세요. 이 값이 `vote_count_cast` 및 `vote_count_uncast`와 일치하고 `vote_count_cast + vote_count_uncast = vote_count_eligible`인지 확인하세요.
+- **투표 가중치(가중 투표):** 투표한 행과 투표하지 않은 행의 `vote_weight`를 각각 합산하여 `vote_weight_cast` 및 `vote_weight_uncast`와 일치하는지, 그리고 `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`인지 확인하세요.
 
-익명 가중 투표에서 Loomio는 개별 가중 투표용지나 선택지별 투표자 인원수를 절대 저장하지 않습니다. 특징적인 가중치(예: `12.375`)와 함께 투표용지를 저장하거나 선택지별 인원수를 가중 합계와 함께 제공하면 특정 투표자가 어떻게 투표했는지 드러날 수 있기 때문입니다. 대신 각 표는 제출될 때 선택한 선택지의 가중 합계에 직접 합산됩니다.
+예를 들어 가중치가 `2`, `1`, `1`인 세 명의 투표자가 투표하고 가중치가 `2`인 한 명의 투표자가 투표하지 않은 경우, 투표자 시트의 합계는 행사된 가중치 `4`와 미투표 가중치 `2`(자격 합계 `6`)가 되며, 이는 **투표** 시트의 `vote_weight_cast = 4`, `vote_weight_uncast = 2`, `vote_weight_eligible = 6`과 일치합니다.
 
-1. 투표 시작 전 명부(투표 시작 전에 내보낸 경우)를 마감된 **XLSX** 또는 **CSV** 내보내기 파일의 **투표자** 시트와 비교하여 기존 가중치가 변경되지 않았는지 확인하고, 나중에 추가된 투표자(`added_after_open = TRUE`)를 식별하세요.
-2. **투표자** 시트에서 인원수와 가중치 합계를 모두 검증하세요.
-   - `vote_cast = TRUE` 및 `vote_cast = FALSE` 행의 수를 **투표** 시트의 `vote_count_cast` 및 `vote_count_uncast`와 대조하세요.
-   - `vote_cast = TRUE`인 행의 `vote_weight`를 합산하여 `vote_weight_cast`와 같은지 확인하세요.
-   - `vote_cast = FALSE`인 행의 `vote_weight`를 합산하여 `vote_weight_uncast`와 같은지 확인하세요.
-   - `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`이 성립하는지 확인하세요.
-3. **선택지** 시트에서 가중 `score` 열을 `vote_weight_cast`와 대조하세요.
-   - **제안** 및 **단일 선택 객관식 투표:** 선택지별 가중 점수의 합계에 `vote_weight_none_of_the_above`(활성화된 경우)를 더한 값이 `vote_weight_cast`와 같습니다.
-   - **복수 선택 객관식 투표:** 각 선택지의 가중 점수는 최대 `vote_weight_cast` 이하이며, 선택지별 가중 점수의 합계는 `[choice_count_min, choice_count_max] × vote_weight_cast` 범위 내에 있습니다.
-   - **점 배분 투표:** 선택지별 가중 점수의 합계는 최대 `points_per_voter × vote_weight_cast` 이하입니다.
-   - **평점 투표:** 각 선택지의 가중 `average`는 `score_min`과 `score_max` 사이에 있으며, 가중 `score`는 `score_min × vote_weight_cast`와 `score_max × vote_weight_cast` 사이에 있습니다.
-   - **선호 순위 투표:** 모든 투표자가 동일한 수의 선택지 `n`개에 순위를 매긴 경우, 선택지별 가중 점수의 합계는 `vote_weight_cast × n × (n + 1) ÷ 2`와 같습니다.
+<!-- translation-section: checking-the-vote-count -->
 
-예를 들어, 가중치가 각각 `2`, `1`, `1`인 3명의 투표자가 제안에 투표하고(가중치가 `2`인 투표자 1명은 미투표), **투표자** 시트의 합계는 행사 가중치 `4`, 미투표 가중치 `2`(자격 가중치 `6`)가 되며, **선택지** 시트에서 동의, 반대, 기권에 걸친 가중 표의 합계는 `4`가 됩니다.
+## 득표수 확인
 
-<!-- translation-section: stv-elections -->
+**선택지** 시트에서 선택지별 합계를 검증하는 방법은 투표가 기명인지, 익명인지, 단기이양식(STV) 선거인지에 따라 달라집니다.
 
-## 단기이양식 선거(STV) 투표 감사
+### 기명 투표(비가중 및 가중)
 
-[단기이양식 선거(STV)](/en/user_manual/polls/stv) 투표는 항상 비가중 방식이며, 두 단계로 감사할 수 있습니다. 먼저 투표자 명부를 확인한 다음 투표용지를 독립적으로 재집계합니다.
+기명 투표는 **표** 시트에 각 투표자의 신원과 함께 선택한 항목, 타임스탬프, 투표 가중치를 기록합니다. 스프레드시트에서 전체 투표를 직접 재검표할 수 있습니다. **표** 시트의 선택지별 열에서 각 선택지의 합계를 다시 계산한 뒤(가중 투표의 경우 각 선택에 `vote_weight`를 곱함) **선택지** 시트의 합계와 비교하세요.
 
-1. **XLSX**(또는 **CSV**) 내보내기 파일을 다운로드하고 **투표자** 시트(기명 선거의 경우 **표** 시트)를 확인하여 자격을 검토하고 `vote_count_cast + vote_count_uncast = vote_count_eligible`이 성립하는지 검증하세요.
-2. **표 보기** 또는 투표 메뉴에서 **BLT** 내보내기 파일을 다운로드하세요. BLT 파일에는 투표자 신원, 투표용지 ID 또는 제출 순서 없이 동일한 순위 패턴별로 묶인 후보자 순위와 표 수가 나열됩니다.
-3. BLT 파일에 있는 표 수의 합계가 **투표** 시트의 `vote_count_cast`와 같은지 확인하세요.
-4. 동일한 의석 수, 집계 방식(Scottish STV 또는 Meek STV) 및 당선 기준표(Droop 또는 Hare)로 설정된 독립적인 STV 집계 도구에 BLT 파일을 불러와 당선된 후보자와 라운드별 이양 내역을 검증하세요.
+### 익명 투표(비가중 및 가중)
+
+익명 투표는 내보내기 파일에 개별 투표용지를 포함하지 않습니다. 비가중 익명 투표에서는 투표자 신원, 타임스탬프, 제출 순서 없이 투표용지가 저장됩니다. 가중 익명 투표에서는 Loomio가 개별 가중 투표용지나 선택지별 투표자 인원수를 아예 저장하지 않습니다. 고유한 가중치(예: `12.375`)와 함께 투표용지를 저장하거나 선택지별 인원수를 가중 합계와 함께 표시하면 특정 투표자가 어떻게 투표했는지 드러날 수 있기 때문입니다. 대신 각 표는 제출 시 선택한 선택지의 가중 합계에 바로 더해집니다.
+
+개별 투표용지를 재검표하는 대신 **선택지** 시트를 투표의 **행사 합계**(비가중 투표의 경우 `vote_count_cast`, 가중 투표의 경우 `vote_weight_cast`, 가중 `score` 열과 비교)와 대조하세요.
+
+- **제안 및 단일 선택 복수 선택 투표:** 선택지 합계와 **해당 없음**(가중 투표에서 활성화된 경우 `vote_weight_none_of_the_above`)의 합이 행사 합계와 같습니다.
+- **다중 선택 복수 선택 투표:** 각 선택지의 합계는 최대 행사 합계 이하이며, 모든 선택지의 합은 `choice_count_min × cast total`과 `choice_count_max × cast total` 사이에 있습니다.
+- **점 배분 투표:** 모든 선택지의 합은 최대 `points_per_voter × cast total` 이하입니다.
+- **평점 투표:** 각 선택지의 총점은 `score_min × cast total`과 `score_max × cast total` 사이에 있습니다(가중 투표의 경우 가중 `average`가 `score_min`과 `score_max` 사이에 있음).
+- **선호 순위 투표:** 모든 투표자가 동일한 개수 `n`개의 선택지에 순위를 매긴 경우, 모든 선택지의 합은 `cast total × n × (n + 1) ÷ 2`와 같습니다.
+
+위의 가중 투표 예시를 이어가면, 제안에서 `vote_weight_cast`가 `4`인 경우 **선택지** 시트의 동의, 반대, 기권에 걸친 가중 표의 합은 `4`가 됩니다.
+
+### 단기이양식(STV) 선거 투표
+
+[단기이양식(STV) 선거](/en/user_manual/polls/stv) 투표는 항상 비가중이며 내보낸 투표용지로 독립적인 재검표가 가능합니다.
+
+1. **표 보기**나 투표 메뉴에서 **BLT** 내보내기를 다운로드하세요. BLT 파일에는 투표자 신원, 투표용지 ID, 제출 순서 없이 동일한 패턴별로 그룹화된 후보자 순위와 투표용지 수가 나열됩니다.
+2. BLT 파일의 투표용지 수 합계가 **투표** 시트의 `vote_count_cast`와 일치하는지 확인하세요.
+3. 동일한 의석 수, 개표 방식(Scottish STV 또는 Meek STV), 당선 기준표(Droop 또는 Hare)로 설정된 독립적인 STV 개표 도구에 BLT 파일을 불러와 당선 후보자와 라운드별 표 이양을 검증하세요.
 
 <!-- translation-section: scope-of-audit -->
 

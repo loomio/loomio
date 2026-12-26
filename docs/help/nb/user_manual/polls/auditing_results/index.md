@@ -1,31 +1,29 @@
 ---
 sections:
-  introduction: 05ae0f035d460a8e
-  before-voting-opens: f56fb30c73868f11
+  introduction: 6d86b14bb22d38f7
+  before-voting-opens: ffdfe2ac095a6e45
   who-can-audit: c52a5739e25323a3
-  named-polls: 1c031f4364750ee4
-  anonymous-unweighted-polls: d645049b156b2894
-  anonymous-weighted-polls: b1c780398a60ccaf
-  stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: a19d0b541fb1e397
+  auditing-tools: f4c2176808e3c084
+  checking-eligibility-and-weights: 20a861e997653f66
+  reconciling-totals: 4e22e8592cffd52f
+  checking-the-vote-count: 2a39ef42f694d38a
 generated:
-  introduction: 6ca5435f946b64ca
-  before-voting-opens: af1bfda039b36fd0
+  introduction: 7b90f0022c4bd57d
+  before-voting-opens: 9e23d944f029721e
   who-can-audit: 3a94450b68b02b99
-  named-polls: 5642a58d0c19dee9
-  anonymous-unweighted-polls: f95c040fbd32da9e
-  anonymous-weighted-polls: 56c9620a95e8cdd6
-  stv-elections: 6a2635aee175cc69
   scope-of-audit: d9d860a06e6965d2
-  auditing-tools: be1a2cd88fe9c04b
+  auditing-tools: 284f6b8d2f99f1e0
+  checking-eligibility-and-weights: 83f8c5da7d9045d1
+  reconciling-totals: f86a687a4c8b62c5
+  checking-the-vote-count: 401e8b21696eb9dc
 title: Kontrollere avstemningsresultater
 title_source: e2e498696f185576
 title_generated: afe35f00feb779db
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -35,7 +33,12 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 
 <!-- seo-description: Slik kontrollerer du stemmeberettigede velgere, låste stemmevekter, deltakelsestall og resultater for navngitte, anonyme, vektede avstemninger og STV-valg i Loomio. -->
 
-Loomio gir medlemmer og administratorer innebygde verktøy for å sjekke hvem som var stemmeberettiget, bekrefte at totaltallene for utstedte, avgitte og ikke avgitte stemmer stemmer overens, og verifisere publiserte resultater.
+En kontroll hjelper en gruppe, et styre eller en kontrollør med å bekrefte at en avstemning ble gjennomført rettferdig og at det publiserte resultatet stemmer. I Loomio gir en kontroll svar på fire praktiske spørsmål:
+
+- **Stemmeberettigelse:** Sto de riktige personene i manntallet, og ble noen lagt til etter at avstemningen åpnet?
+- **Vekter:** Hadde hver velger riktig stemmevekt, og ble vektene låst da avstemningen startet?
+- **Avstemming:** Stemmer totaltallene for utstedte, avgitte og ikke avgitte stemmer (for både velgere og stemmevekt)?
+- **Opptellingskontroll:** Hva kan du kontrollere selv i et regneark eller et STV-opptellingsverktøy, og hva holder Loomio tilbake for å beskytte velgernes anonymitet?
 
 Hvor langt en kontroll kan gå, avhenger av om avstemningen er navngitt eller [anonym](/en/user_manual/polls/anonymous_voting), om [vektet avstemning](/en/user_manual/polls/weighted_voting) er aktivert, og om avstemningen er et [STV-valg](/en/user_manual/polls/stv).
 
@@ -49,6 +52,8 @@ De fleste kontroller bruker to steder i Loomio – **Stemmer**-siden og avstemni
 - **Regnearkeksporter (`XLSX` og `CSV`):** Tilgjengelig fra **Se stemmer** eller avstemningsmenyen etter at avstemningen lukkes (eller mens resultater er synlige på navngitte avstemninger). Hver fil inneholder tre seksjoner eller ark: **Avstemning** (innstillinger, åpnings- og lukketidspunkt, kvorum og totaltall for utstedte, avgitte og ikke avgitte stemmer), **Alternativer** (det beregnede resultatet) og **Stemmer** (navngitte avstemninger) eller **Velgere** (lukkede anonyme avstemninger), slik at du kan kontrollere summene direkte i Excel eller Google Regneark.
 - **Manntallseksport før avstemning (`XLSX` og `CSV`):** Tilgjengelig for avstemningsadministratorer i **Administrer velgere** før en avstemning lukkes, slik at en kontrollør eller en annen administrator kan gå gjennom de stemmeberettigede velgerne og konfigurerte stemmevekter før avstemningen starter. Den inneholder aldri informasjon om hvorvidt noen har stemt eller noe resultat.
 - **BLT-stemmeseddeleksport (kun STV-valg):** Tilgjengelig fra **Se stemmer** eller avstemningsmenyen etter at et STV-valg lukkes. Lister opp grupperte kandidatrangeringer uten velgeridentiteter, slik at hvem som helst kan telle opp valget på nytt i et uavhengig opptellingsverktøy for STV.
+
+![Et lukket vektet avstemningskort med Se stemmer og eksportmenyen uthevet](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,66 +77,66 @@ For formelle avstemninger, komiteer eller årsmøter bør du forberede og lagre 
 4. La en kontrollør eller en annen administrator gå gjennom det eksporterte manntallet og bekrefte den totale utstedte stemmevekten.
 5. Åpne avstemningen når manntallet er godkjent.
 
+![Dialogboksen Administrer velgere før avstemningen åpner, som viser total stemmevekt og knapper for å eksportere manntall](pre-vote-voter-roll.png)
+
 På anonyme avstemninger låses anonymitet, vektet avstemning, fjerning av velgere og eksisterende stemmevekter permanent så snart avstemningen åpner. Administratorer kan fortsatt legge til velgere mens avstemningen er åpen, og kan eksportere det gjeldende manntallet når som helst før lukking; manntallet før lukking inneholder aldri informasjon om hvorvidt noen har stemt eller noe resultat.
 
-<!-- translation-section: named-polls -->
+<!-- translation-section: checking-eligibility-and-weights -->
 
-## Kontrollere navngitte avstemninger
+## Kontrollere stemmeberettigelse og stemmevekter
 
-Navngitte avstemninger registrerer hver velgers identitet sammen med deres valg, tidsstempler og stemmevekt.
+Å kontrollere manntallet fungerer på samme måte på alle avstemninger – navngitte eller anonyme, vektede eller uvektede.
 
-1. Last ned **XLSX**- (eller **CSV**-) eksporten etter at avstemningen lukkes.
-2. På **Stemmer**-arket bekrefter du at hver rad tilsvarer en stemmeberettiget velger, og kontrollerer deres `vote_weight` (for vektede avstemninger).
-3. Tell rader med et `cast_at`-tidsstempel og bekreft at totalen samsvarer med `vote_count_cast` på **Avstemning**-arket. For vektede avstemninger summerer du `vote_weight` for rader som har stemt og ikke stemt, og bekrefter at de samsvarer med `vote_weight_cast` og `vote_weight_uncast`.
-4. Beregn totalen for hvert alternativ på nytt direkte fra kolonnene per alternativ på **Stemmer**-arket (ved å multiplisere hvert valg med `vote_weight` for vektede avstemninger) og sammenlign med **Alternativer**-arket.
+Åpne **Se stemmer** eller last ned den lukkede avstemningens **XLSX**- (eller **CSV**-) eksport, og gå gjennom **Stemmer**-arket (navngitte avstemninger) eller **Velgere**-arket (anonyme avstemninger):
 
-<!-- translation-section: anonymous-unweighted-polls -->
+- Bekreft at hver rad tilsvarer en stemmeberettiget velger, og sjekk hvem som inviterte dem og når de ble lagt til.
+- Gå gjennom alle som er merket **Lagt til etter åpning** (`added_after_open = TRUE` i eksporten) for å bekrefte at sene tillegg var forventet.
+- På vektede avstemninger bekrefter du hver velgers `vote_weight`. Hvis du eksporterte et manntall før avstemningen åpnet, kan du sammenligne det med eksporten etter lukking for å bekrefte at eksisterende velgeres vekter ikke ble endret.
 
-## Kontrollere anonyme uvektede avstemninger
+![Stemmer-siden på en lukket anonym vektet avstemning som viser totaltall for utstedte, avgitte og ikke avgitte stemmer, eksportknapper, låste stemmevekter og merket Lagt til etter åpning](votes-page-audit.png)
 
-Anonyme uvektede avstemninger lagrer frakoblede stemmesedler uten velgeridentiteter, tidsstempler eller innsendingsrekkefølge. Eksporter inkluderer deltakelseslisten og samlede totaler per alternativ, uten individuelle stemmesedler.
+<!-- translation-section: reconciling-totals -->
 
-1. Last ned **XLSX**- (eller **CSV**-) eksporten etter at avstemningen lukkes.
-2. På **Velgere**-arket bekrefter du det stemmeberettigede manntallet og sjekker eventuelle velgere merket `added_after_open`.
-3. Når deltakelsesterskelen er nådd, teller du rader med `vote_cast = TRUE` og `vote_cast = FALSE` og verifiserer at de samsvarer med `vote_count_cast`, `vote_count_uncast` og `vote_count_eligible` på **Avstemning**-arket.
-4. På **Alternativer**-arket avstemmer du totalene per alternativ mot `vote_count_cast`:
-   - **Forslag** og **flervalg med enkeltvalg:** Summen av antall stemmer per alternativ pluss **Ingen av alternativene** (hvis aktivert) er lik `vote_count_cast`.
-   - **Flervalg med flere valg:** Antallet for hvert alternativ er høyst `vote_count_cast`, og det totale antallet valg ligger innenfor avstemningens minimums- og maksimumsgrenser for valg multiplisert med `vote_count_cast`.
-   - **Prikkavstemning:** Totalt antall poeng på tvers av alle alternativer er høyst `points_per_voter × vote_count_cast`.
-   - **Vurderingsavstemning:** Totalpoengsummen for hvert alternativ ligger mellom `score_min × vote_count_cast` og `score_max × vote_count_cast`.
-   - **Rangering:** Når hver velger rangerer samme antall alternativer `n`, er totalt antall poeng på tvers av alle alternativer lik `vote_count_cast × n × (n + 1) ÷ 2`.
+## Avstemme utstedte, avgitte og ikke avgitte totaltall
 
-<!-- translation-section: anonymous-weighted-polls -->
+Avstemming av deltakelse fungerer på samme måte på tvers av alle avstemningstyper. I **XLSX**- eller **CSV**-eksporten sammenligner du **Stemmer**-arket (eller **Velgere**-arket) med oppsummeringsradene på **Avstemning**-arket:
 
-## Kontrollere anonyme vektede avstemninger
+- **Antall velgere (alle avstemninger):** Tell radene som har stemt – rader med et `cast_at`-tidsstempel på navngitte avstemninger, eller `vote_cast = TRUE` på lukkede anonyme avstemninger når deltakelsesterskelen er nådd – og radene som ikke har stemt. Bekreft at de samsvarer med `vote_count_cast` og `vote_count_uncast`, og at `vote_count_cast + vote_count_uncast = vote_count_eligible`.
+- **Stemmevekter (vektede avstemninger):** Summer `vote_weight` for avgitte rader og ikke avgitte rader, bekreft at de samsvarer med `vote_weight_cast` og `vote_weight_uncast`, og bekreft at `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
 
-På anonyme vektede avstemninger lagrer Loomio aldri individuelle vektede stemmesedler eller antall velgere per alternativ. Å lagre en stemmeseddel sammen med en særpreget stemmevekt (som `12.375`) eller å kombinere antall velgere per alternativ med vektede totaler kan avsløre hvordan bestemte velgere stemte. I stedet legges hver stemme direkte til de vektede totalene for de valgte alternativene når den sendes inn.
+Hvis for eksempel tre velgere med vektene `2`, `1` og `1` avgir stemme, og én velger med vekten `2` ikke stemmer, summerer velgerarket seg til `4` i avgitt vekt og `2` i ikke avgitt vekt (`6` stemmeberettigede), noe som samsvarer med `vote_weight_cast = 4`, `vote_weight_uncast = 2` og `vote_weight_eligible = 6` på **Avstemning**-arket.
 
-1. Sammenlign manntallet fra før åpning (hvis det ble eksportert før avstemningen åpnet) mot **Velgere**-arket i den lukkede **XLSX**- eller **CSV**-eksporten for å bekrefte at eksisterende stemmevekter ikke ble endret, og identifisere eventuelle velgere lagt til etter åpning (`added_after_open = TRUE`).
-2. På **Velgere**-arket verifiserer du både antall velgere og vektsummer:
-   - Tell rader med `vote_cast = TRUE` og `vote_cast = FALSE` mot `vote_count_cast` og `vote_count_uncast` på **Avstemning**-arket.
-   - Summer `vote_weight` der `vote_cast = TRUE` og bekreft at det er lik `vote_weight_cast`.
-   - Summer `vote_weight` der `vote_cast = FALSE` og bekreft at det er lik `vote_weight_uncast`.
-   - Bekreft at `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
-3. På **Alternativer**-arket avstemmer du den vektede `score`-kolonnen mot `vote_weight_cast`:
-   - **Forslag** og **flervalg med enkeltvalg:** Summen av vektede poengsummer per alternativ pluss `vote_weight_none_of_the_above` (hvis aktivert) er lik `vote_weight_cast`.
-   - **Flervalg med flere valg:** Den vektede poengsummen for hvert alternativ er høyst `vote_weight_cast`, og summen av vektede poengsummer per alternativ ligger innenfor `[choice_count_min, choice_count_max] × vote_weight_cast`.
-   - **Prikkavstemning:** Summen av vektede poengsummer per alternativ er høyst `points_per_voter × vote_weight_cast`.
-   - **Vurderingsavstemning:** Det vektede `average` for hvert alternativ ligger mellom `score_min` og `score_max`, og dets vektede `score` ligger mellom `score_min × vote_weight_cast` og `score_max × vote_weight_cast`.
-   - **Rangering:** Når hver velger rangerer samme antall alternativer `n`, er summen av vektede poengsummer per alternativ lik `vote_weight_cast × n × (n + 1) ÷ 2`.
+<!-- translation-section: checking-the-vote-count -->
 
-Hvis for eksempel tre velgere med stemmevektene `2`, `1` og `1` stemmer på et forslag (og én velger med stemmevekt `2` ikke stemmer), summerer **Velgere**-arket seg til `4` i avgitt stemmevekt og `2` i ikke avgitt stemmevekt (`6` stemmeberettiget), og de vektede stemmene på **Alternativer**-arket fordelt på Enig, Uenig og Avstår summerer seg til `4`.
+## Kontrollere stemmeopptellingen
 
-<!-- translation-section: stv-elections -->
+Hvordan du kontrollerer totaltallene for alternativene på **Alternativer**-arket, avhenger av om avstemningen er navngitt, anonym eller et STV-valg.
 
-## Kontrollere STV-valg
+### Navngitte avstemninger (uvektede og vektede)
 
-[STV-valg](/en/user_manual/polls/stv) er alltid uvektede og kan kontrolleres i to steg: verifiser manntallet, og tell deretter opp stemmesedlene på nytt uavhengig.
+Navngitte avstemninger registrerer hver velgers identitet sammen med deres valg, tidsstempler og stemmevekt på **Stemmer**-arket. Du kan telle opp hele avstemningen på nytt direkte i et regneark: beregn hvert alternativs total på nytt fra kolonnene per alternativ på **Stemmer**-arket (ved å multiplisere hvert valg med `vote_weight` på vektede avstemninger) og sammenlign totalene dine med **Alternativer**-arket.
 
-1. Last ned **XLSX**- (eller **CSV**-) eksporten og sjekk **Velgere**-arket (eller **Stemmer**-arket for navngitte valg) for å bekrefte stemmeberettigelse og verifisere at `vote_count_cast + vote_count_uncast = vote_count_eligible`.
-2. Last ned **BLT**-eksporten fra **Se stemmer** eller avstemningsmenyen. BLT-filen lister opp kandidatrangeringer gruppert etter identisk mønster med antall stemmesedler, uten velgeridentiteter, stemmeseddel-ID-er eller innsendingsrekkefølge.
-3. Bekreft at summen av antall stemmesedler i BLT-filen er lik `vote_count_cast` på **Avstemning**-arket.
-4. Last inn BLT-filen i et uavhengig STV-opptellingsverktøy konfigurert med samme antall plasser, opptellingsmetode (Scottish STV eller Meek STV) og kvote (Droop eller Hare) for å verifisere de valgte kandidatene og overføringene runde for runde.
+### Anonyme avstemninger (uvektede og vektede)
+
+Anonyme avstemninger inkluderer ikke individuelle stemmesedler i eksporter. På anonyme uvektede avstemninger lagres stemmesedler uten velgeridentiteter, tidsstempler eller innsendingsrekkefølge. På anonyme vektede avstemninger lagrer Loomio aldri individuelle vektede stemmesedler eller antall velgere per alternativ i det hele tatt – å lagre en stemmeseddel sammen med en særegen vekt (som `12.375`) eller å koble antall velgere per alternativ med vektede totaler kan avsløre hvordan bestemte velgere stemte. I stedet legges hver stemme direkte til de vektede totalene for de valgte alternativene når den sendes inn.
+
+I stedet for å telle opp individuelle stemmesedler avstemmer du **Alternativer**-arket mot avstemningens **avgitte total** – `vote_count_cast` på uvektede avstemninger, eller `vote_weight_cast` på vektede avstemninger (sammenlignet med den vektede `score`-kolonnen):
+
+- **Forslag og flervalg med enkeltvalg:** Summen av alternativtotalene pluss **Ingen av alternativene** (`vote_weight_none_of_the_above` på vektede avstemninger, hvis aktivert) er lik den avgitte totalen.
+- **Flervalg med flere valg:** Hvert alternativs total er maksimalt lik den avgitte totalen, og summen på tvers av alle alternativer ligger mellom `choice_count_min × cast total` og `choice_count_max × cast total`.
+- **Prikkavstemning:** Summen på tvers av alle alternativer er maksimalt `points_per_voter × cast total`.
+- **Vurderingsavstemning:** Hvert alternativs totale poengsum ligger mellom `score_min × cast total` og `score_max × cast total` (og på vektede avstemninger ligger det vektede gjennomsnittet `average` mellom `score_min` og `score_max`).
+- **Rangering:** Når hver velger rangerer samme antall alternativer `n`, er summen på tvers av alle alternativer lik `cast total × n × (n + 1) ÷ 2`.
+
+For å fortsette det vektede eksempelet over: Hvis `vote_weight_cast` er `4` på et forslag, vil de vektede stemmene fordelt på Enig, Uenig og Avstår på **Alternativer**-arket summere seg til `4`.
+
+### STV-valg
+
+[STV-valg](/en/user_manual/polls/stv) er alltid uvektede og kan telles opp uavhengig fra eksporterte stemmesedler:
+
+1. Last ned **BLT**-eksporten fra **Se stemmer** eller avstemningsmenyen. BLT-filen lister opp kandidatrangeringer gruppert etter identisk mønster med antall stemmesedler, uten velgeridentiteter, stemmeseddel-ID-er eller innsendingsrekkefølge.
+2. Bekreft at summen av antall stemmesedler i BLT-filen er lik `vote_count_cast` på **Avstemning**-arket.
+3. Last inn BLT-filen i et uavhengig opptellingsverktøy for STV konfigurert med samme antall plasser, opptellingsmetode (Scottish STV eller Meek STV) og kvote (Droop eller Hare) for å kontrollere de valgte kandidatene og overføringene runde for runde.
 
 <!-- translation-section: scope-of-audit -->
 

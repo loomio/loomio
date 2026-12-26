@@ -13,7 +13,7 @@ sections:
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
   share-an-outcome: fb4f8a3fd4f4322a
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
 generated:
   introduction: 3bd58d8ae25ae4e1
   when-to-use-stv: 83bdc6991c6e9b92
@@ -28,14 +28,14 @@ generated:
   elected-candidates: 368d9e45ac062c37
   round-by-round-details: 6b9af3de9f68e650
   share-an-outcome: fb158d1462b0da40
-  exporting-ballots: 69a62c820d51d6b1
+  exporting-ballots: ff3a385918cc1703
 title: 선거
 title_source: 4e5c805d417e4c1e
 title_generated: c091c2a2a2efa68e
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 ---
 
@@ -194,4 +194,4 @@ Meek STV는 반올림하지 않고 당선 기준표를 계산하며, Droop의 �
 
 ## 투표용지 내보내기
 
-선거가 마감되면 결과를 볼 수 있는 사람은 독립적인 재검표나 감사를 위해 투표용지를 BLT 형식으로 내보낼 수 있습니다. 내보낸 파일에는 후보의 선호 순위가 포함되며, 순위가 동일한 투표용지는 하나의 행으로 합쳐져 투표용지 수와 함께 표시됩니다. 익명 선거의 경우 투표자의 신원, 투표용지 식별자, 제출 시각 또는 제출 순서는 포함되지 않습니다. 감사 시 투표자 명부와 BLT 내보내기 파일을 함께 활용하는 방법은 [투표 결과 감사](/en/user_manual/polls/auditing_results#auditing-election-stv-polls)를 참조하세요.
+선거가 마감되면 결과를 볼 수 있는 사람은 독립적인 재검표나 감사를 위해 투표용지를 BLT 형식으로 내보낼 수 있습니다. 내보낸 파일에는 후보의 선호 순위가 포함되며, 순위가 동일한 투표용지는 하나의 행으로 합쳐져 투표용지 수와 함께 표시됩니다. 익명 선거의 경우 투표자의 신원, 투표용지 식별자, 제출 시각 또는 제출 순서는 포함되지 않습니다. 감사 시 투표자 명부와 BLT 내보내기 파일을 함께 활용하는 방법은 [투표 결과 감사](/en/user_manual/polls/auditing_results#election-stv-polls)를 참조하세요.

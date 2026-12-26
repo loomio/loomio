@@ -1,31 +1,29 @@
 ---
 sections:
-  introduction: 05ae0f035d460a8e
-  before-voting-opens: f56fb30c73868f11
+  introduction: 6d86b14bb22d38f7
+  before-voting-opens: ffdfe2ac095a6e45
   who-can-audit: c52a5739e25323a3
-  named-polls: 1c031f4364750ee4
-  anonymous-unweighted-polls: d645049b156b2894
-  anonymous-weighted-polls: b1c780398a60ccaf
-  stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: a19d0b541fb1e397
+  auditing-tools: f4c2176808e3c084
+  checking-eligibility-and-weights: 20a861e997653f66
+  reconciling-totals: 4e22e8592cffd52f
+  checking-the-vote-count: 2a39ef42f694d38a
 generated:
-  introduction: 231d47a3051a6870
-  before-voting-opens: d11482352a5beacd
+  introduction: acc9fc354ae9a454
+  before-voting-opens: 45fb7b818204cd23
   who-can-audit: 6e28a07ae0b90de7
-  named-polls: f03e0d047892742f
-  anonymous-unweighted-polls: 314ef6e3e2d81f29
-  anonymous-weighted-polls: 902599a9e60484e2
-  stv-elections: 63a34eed1bd64103
   scope-of-audit: 027f70d028ff006f
-  auditing-tools: '08bda63a7461c0fd'
+  auditing-tools: 8a598956c81b8faa
+  checking-eligibility-and-weights: 31a5af30e7734dc6
+  reconciling-totals: a9d750c0bba33ac2
+  checking-the-vote-count: dd164ccb6ccebc3a
 title: Auditar los resultados de una encuesta
 title_source: e2e498696f185576
 title_generated: 1158146eb956b3aa
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -35,7 +33,12 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 
 <!-- seo-description: Cómo verificar los votantes con derecho a voto, los pesos del voto bloqueados, los totales de participación y los resultados de encuestas nominales, anónimas, ponderadas y STV en Loomio. -->
 
-Loomio ofrece a miembros y administradores herramientas integradas para comprobar quién tenía derecho a votar, confirmar que los totales emitidos, votados y sin votar cuadran y verificar los resultados publicados.
+Una auditoría ayuda a un grupo, junta o persona escrutadora a verificar que una votación se realizó de forma justa y que el resultado publicado cuadra. En Loomio, una auditoría responde a cuatro preguntas prácticas:
+
+- **Elegibilidad:** ¿Estaban las personas correctas en la lista de votantes y se añadió a alguien después de que se abriera la votación?
+- **Pesos:** ¿Tenía cada votante el peso del voto correcto y se bloquearon los pesos una vez iniciada la votación?
+- **Conciliación:** ¿Cuadran los totales emitidos, votados y sin votar (tanto de votantes como de peso del voto)?
+- **Comprobación del recuento:** ¿Qué puedes verificar por tu cuenta en una hoja de cálculo o un contador STV y qué omite Loomio para proteger el anonimato de los votantes?
 
 Hasta dónde puede llegar una auditoría depende de si la encuesta es nominal o [anónima](/en/user_manual/polls/anonymous_voting), de si está activada la [votación ponderada](/en/user_manual/polls/weighted_voting) y de si se trata de una [Elección (STV)](/en/user_manual/polls/stv).
 
@@ -49,6 +52,8 @@ La mayoría de las auditorías utilizan dos lugares en Loomio —la página **Vo
 - **Exportaciones de hojas de cálculo (`XLSX` y `CSV`):** Disponibles desde **Ver votos** o el menú de la encuesta después de que se cierre la votación (o mientras los resultados sean visibles en las encuestas nominales). Cada archivo contiene tres secciones u hojas: **Encuesta** (configuración, horas de apertura y cierre, quórum y totales emitidos, votados y sin votar), **Opciones** (los resultados calculados) y **Votos** (encuestas nominales) o **Votantes** (encuestas anónimas cerradas) para que puedas comprobar las sumas directamente en Excel o Google Sheets.
 - **Exportación de la lista de votantes previa a la votación (`XLSX` y `CSV`):** Disponible para los admins de la encuesta en **Gestionar a los votantes** antes de que se cierre la encuesta, para que una persona escrutadora o un segundo administrador pueda revisar los votantes con derecho a voto y los pesos del voto configurados antes de que comience la votación. Nunca incluye si alguien ha votado ni ningún resultado.
 - **Exportación de papeletas BLT (solo Elección / STV):** Disponible desde **Ver votos** o el menú de la encuesta después de que se cierre una elección STV. Muestra las clasificaciones de candidatos agrupadas sin identidades de votantes para que cualquiera pueda hacer un recuento de la elección en una herramienta independiente de conteo STV.
+
+![Tarjeta de una encuesta ponderada cerrada con Ver votos y el menú de exportación resaltados](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,66 +77,66 @@ Para votaciones formales, comités o asambleas generales anuales, prepara y guar
 4. Pide a una persona escrutadora o a un segundo administrador que revise la lista exportada y confirme el peso total del voto emitido.
 5. Abre la votación cuando haya acuerdo sobre la lista.
 
+![El cuadro de diálogo Gestionar a los votantes antes de que se abra la votación, donde se muestran el peso total del voto y los botones para exportar la lista de votantes](pre-vote-voter-roll.png)
+
 En las encuestas anónimas, el anonimato, la votación ponderada, la eliminación de votantes y los pesos del voto existentes se bloquean de forma permanente en cuanto se abre la votación. Los admins pueden seguir añadiendo votantes mientras la votación está abierta y pueden exportar la lista de votantes actual en cualquier momento antes del cierre; la lista de votantes previa al cierre nunca incluye si alguien ha votado ni ningún resultado.
 
-<!-- translation-section: named-polls -->
+<!-- translation-section: checking-eligibility-and-weights -->
 
-## Auditar encuestas nominales
+## Comprobar la elegibilidad y los pesos del voto
 
-Las encuestas nominales registran la identidad de cada votante junto con sus elecciones, marcas de tiempo y peso del voto.
+Comprobar la lista de votantes funciona de la misma manera en todas las encuestas, ya sean nominales o anónimas, ponderadas o no ponderadas.
 
-1. Descarga la exportación **XLSX** (o **CSV**) después de que se cierre la encuesta.
-2. En la hoja **Votos**, confirma que cada fila corresponde a un votante con derecho a voto y comprueba su `vote_weight` (en encuestas ponderadas).
-3. Cuenta las filas con marca de tiempo `cast_at` y confirma que el total coincide con `vote_count_cast` en la hoja **Encuesta**. En encuestas ponderadas, suma `vote_weight` para las filas con voto emitido y sin votar y confirma que coinciden con `vote_weight_cast` y `vote_weight_uncast`.
-4. Recalcula el total de cada opción directamente desde las columnas por opción de la hoja **Votos** (multiplicando cada elección por `vote_weight` en encuestas ponderadas) y compáralo con la hoja **Opciones**.
+Abre **Ver votos** o descarga la exportación en **XLSX** (o **CSV**) de la encuesta cerrada y revisa la hoja **Votos** (encuestas nominales) o la hoja **Votantes** (encuestas anónimas):
 
-<!-- translation-section: anonymous-unweighted-polls -->
+- Confirma que cada fila corresponde a un votante con derecho a voto y comprueba quién lo invitó y cuándo se añadió.
+- Revisa a cualquier persona marcada como **Añadido tras abrir** (`added_after_open = TRUE` en la exportación) para confirmar que las incorporaciones tardías eran esperadas.
+- En las encuestas ponderadas, confirma el `vote_weight` de cada votante. Si exportaste una lista de votantes previa a la votación antes de que se abriera, compárala con la exportación de cierre para confirmar que los pesos de los votantes existentes no cambiaron.
 
-## Auditar encuestas anónimas no ponderadas
+![La página Votos de una encuesta anónima ponderada cerrada que muestra los totales emitidos, votados y sin votar, los botones de exportación, los pesos del voto bloqueados y una insignia de Añadido tras abrir](votes-page-audit.png)
 
-Las encuestas anónimas no ponderadas almacenan papeletas desvinculadas sin identidades de votantes, marcas de tiempo ni orden de envío. Las exportaciones incluyen la lista de participación y los totales agregados por opción, sin papeletas individuales.
+<!-- translation-section: reconciling-totals -->
 
-1. Descarga la exportación **XLSX** (o **CSV**) después de que se cierre la encuesta.
-2. En la hoja **Votantes**, confirma el censo con derecho a voto y revisa cualquier votante marcado con `added_after_open`.
-3. Cuando se alcanza el umbral de participación, cuenta las filas con `vote_cast = TRUE` y `vote_cast = FALSE` y verifica que coinciden con `vote_count_cast`, `vote_count_uncast` y `vote_count_eligible` en la hoja **Encuesta**.
-4. En la hoja **Opciones**, cuadra los totales de las opciones con `vote_count_cast`:
-   - **Propuesta** y **Opción múltiple de respuesta única:** La suma de los recuentos de votos de las opciones más **Ninguna de las anteriores** (si está activada) es igual a `vote_count_cast`.
-   - **Opción múltiple de varias respuestas:** El recuento de cada opción es como máximo `vote_count_cast`, y el total de selecciones se sitúa entre los límites mínimo y máximo de elecciones de la encuesta multiplicados por `vote_count_cast`.
-   - **Votación por puntos:** El total de puntos entre todas las opciones es como máximo `points_per_voter × vote_count_cast`.
-   - **Encuesta de valoración:** La puntuación total de cada opción se sitúa entre `score_min × vote_count_cast` y `score_max × vote_count_cast`.
-   - **Votación preferencial:** Cuando cada votante ordena el mismo número de opciones `n`, el total de puntos entre todas las opciones es igual a `vote_count_cast × n × (n + 1) ÷ 2`.
+## Conciliar los totales emitidos, votados y sin votar
 
-<!-- translation-section: anonymous-weighted-polls -->
+Conciliar la participación funciona de la misma manera en todos los tipos de encuesta. En la exportación en **XLSX** o **CSV**, compara la hoja **Votos** (o **Votantes**) con las filas de resumen de la hoja **Encuesta**:
 
-## Auditar encuestas anónimas ponderadas
+- **Recuento de votantes (todas las encuestas):** Cuenta las filas que votaron —las filas con una marca de tiempo `cast_at` en las encuestas nominales, o `vote_cast = TRUE` en las encuestas anónimas cerradas una vez alcanzado el umbral de participación— y las filas que no votaron. Confirma que coinciden con `vote_count_cast` y `vote_count_uncast`, y que `vote_count_cast + vote_count_uncast = vote_count_eligible`.
+- **Pesos del voto (encuestas ponderadas):** Suma `vote_weight` de las filas que votaron y de las que no votaron, confirma que coinciden con `vote_weight_cast` y `vote_weight_uncast`, y confirma que `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
 
-En las encuestas anónimas ponderadas, Loomio nunca almacena papeletas ponderadas individuales ni recuentos de votantes por opción. Almacenar una papeleta junto con un peso distintivo (como `12.375`) o emparejar recuentos de votantes por opción con totales ponderados podría revelar cómo votaron personas concretas. En su lugar, cada voto se suma directamente a los totales ponderados de las opciones elegidas en el momento del envío.
+Por ejemplo, si tres votantes con pesos `2`, `1` y `1` emiten su voto y un votante con peso `2` no vota, la hoja de votantes suma `4` de peso votado y `2` de peso sin votar (`6` con derecho a voto), lo que coincide con `vote_weight_cast = 4`, `vote_weight_uncast = 2` y `vote_weight_eligible = 6` en la hoja **Encuesta**.
 
-1. Compara la lista de votantes previa a la apertura (si se exportó antes de abrir la votación) con la hoja **Votantes** de la exportación **XLSX** o **CSV** cerrada para confirmar que los pesos existentes no cambiaron e identificar a cualquier votante añadido tarde (`added_after_open = TRUE`).
-2. En la hoja **Votantes**, verifica tanto el recuento de personas como las sumas de pesos:
-   - Cuenta las filas con `vote_cast = TRUE` y `vote_cast = FALSE` frente a `vote_count_cast` y `vote_count_uncast` en la hoja **Encuesta**.
-   - Suma `vote_weight` donde `vote_cast = TRUE` y confirma que es igual a `vote_weight_cast`.
-   - Suma `vote_weight` donde `vote_cast = FALSE` y confirma que es igual a `vote_weight_uncast`.
-   - Confirma que `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
-3. En la hoja **Opciones**, cuadra la columna ponderada `score` con `vote_weight_cast`:
-   - **Propuesta** y **Opción múltiple de respuesta única:** La suma de las puntuaciones ponderadas de las opciones más `vote_weight_none_of_the_above` (si está activada) es igual a `vote_weight_cast`.
-   - **Opción múltiple de varias respuestas:** La puntuación ponderada de cada opción es como máximo `vote_weight_cast`, y la suma de las puntuaciones ponderadas de las opciones se sitúa dentro de `[choice_count_min, choice_count_max] × vote_weight_cast`.
-   - **Votación por puntos:** La suma de las puntuaciones ponderadas de las opciones es como máximo `points_per_voter × vote_weight_cast`.
-   - **Encuesta de valoración:** El promedio ponderado `average` de cada opción se sitúa entre `score_min` y `score_max`, y su puntuación ponderada `score` se sitúa entre `score_min × vote_weight_cast` y `score_max × vote_weight_cast`.
-   - **Votación preferencial:** Cuando cada votante ordena el mismo número de opciones `n`, la suma de las puntuaciones ponderadas de las opciones es igual a `vote_weight_cast × n × (n + 1) ÷ 2`.
+<!-- translation-section: checking-the-vote-count -->
 
-Por ejemplo, si tres votantes con pesos `2`, `1` y `1` votan en una Propuesta (y un votante con peso `2` no vota), la hoja **Votantes** suma `4` de peso votado y `2` de peso sin votar (`6` con derecho a voto), y los votos ponderados de la hoja **Opciones** entre De acuerdo, En desacuerdo y Abstención suman `4`.
+## Comprobar el recuento de votos
 
-<!-- translation-section: stv-elections -->
+La forma de verificar los totales de cada opción en la hoja **Opciones** depende de si la encuesta es nominal, anónima o una Elección (STV).
 
-## Auditar encuestas de Elección (STV)
+### Encuestas nominales (no ponderadas y ponderadas)
 
-Las encuestas de [Elección (STV)](/en/user_manual/polls/stv) son siempre no ponderadas y se pueden auditar en dos pasos: verificar la lista del censo y después volver a contar las papeletas de forma independiente.
+Las encuestas nominales registran la identidad de cada votante junto con sus elecciones, marcas de tiempo y peso del voto en la hoja **Votos**. Puedes volver a contar toda la encuesta directamente en una hoja de cálculo: recalcula el total de cada opción a partir de las columnas por opción de la hoja **Votos** (multiplicando cada elección por `vote_weight` en las encuestas ponderadas) y compara tus totales con la hoja **Opciones**.
 
-1. Descarga la exportación **XLSX** (o **CSV**) y comprueba la hoja **Votantes** (o la hoja **Votos** en elecciones nominales) para confirmar el derecho a voto y verificar que `vote_count_cast + vote_count_uncast = vote_count_eligible`.
-2. Descarga la exportación **BLT** desde **Ver votos** o el menú de la encuesta. El archivo BLT enumera las ordenaciones de candidaturas agrupadas por patrón idéntico con el recuento de papeletas, sin identidades de votantes, identificadores de papeleta ni orden de envío.
-3. Confirma que la suma de los recuentos de papeletas en el archivo BLT es igual a `vote_count_cast` en la hoja **Encuesta**.
-4. Carga el archivo BLT en una herramienta independiente de recuento STV configurada con los mismos puestos, método de recuento (STV escocés o STV Meek) y cuota (Droop o Hare) para verificar las candidaturas elegidas y las transferencias ronda por ronda.
+### Encuestas anónimas (no ponderadas y ponderadas)
+
+Las encuestas anónimas no incluyen papeletas individuales en las exportaciones. En las encuestas anónimas no ponderadas, las papeletas se almacenan sin identidades de votantes, marcas de tiempo ni orden de envío. En las encuestas anónimas ponderadas, Loomio nunca almacena papeletas ponderadas individuales ni recuentos de votantes por opción, ya que almacenar una papeleta junto con un peso distintivo (como `12.375`) o emparejar los recuentos por opción con los totales ponderados podría revelar cómo votaron determinados votantes. En su lugar, cada voto se suma directamente a los totales ponderados de las opciones elegidas en el momento del envío.
+
+En lugar de volver a contar papeletas individuales, concilia la hoja **Opciones** con el **total emitido** de la encuesta: `vote_count_cast` en las encuestas no ponderadas, o `vote_weight_cast` en las encuestas ponderadas (comparando con la columna ponderada `score`):
+
+- **Propuesta y Opción múltiple de respuesta única:** La suma de los totales de las opciones más **Ninguna de las anteriores** (`vote_weight_none_of_the_above` en las encuestas ponderadas, si está activada) es igual al total emitido.
+- **Opción múltiple de varias respuestas:** El total de cada opción es como máximo el total emitido, y la suma de todas las opciones se sitúa entre `choice_count_min × cast total` y `choice_count_max × cast total`.
+- **Votación por puntos:** La suma de todas las opciones es como máximo `points_per_voter × cast total`.
+- **Encuesta de valoración:** La puntuación total de cada opción se sitúa entre `score_min × cast total` y `score_max × cast total` (y en las encuestas ponderadas, su `average` ponderado se sitúa entre `score_min` y `score_max`).
+- **Votación preferencial:** Cuando cada votante ordena el mismo número de opciones `n`, la suma de todas las opciones es igual a `cast total × n × (n + 1) ÷ 2`.
+
+Siguiendo con el ejemplo ponderado anterior, si `vote_weight_cast` es `4` en una propuesta, los votos ponderados entre De acuerdo, En desacuerdo y Abstención en la hoja **Opciones** sumarán `4`.
+
+### Encuestas de Elección (STV)
+
+Las encuestas de [Elección (STV)](/en/user_manual/polls/stv) son siempre no ponderadas y se pueden volver a contar de forma independiente a partir de las papeletas exportadas:
+
+1. Descarga la exportación **BLT** desde **Ver votos** o desde el menú de la encuesta. El archivo BLT enumera las clasificaciones de candidatos agrupadas por patrón idéntico con recuentos de papeletas, sin identidades de votantes, identificadores de papeletas ni orden de envío.
+2. Confirma que la suma de los recuentos de papeletas en el archivo BLT es igual a `vote_count_cast` en la hoja **Encuesta**.
+3. Carga el archivo BLT en una herramienta independiente de conteo STV configurada con los mismos puestos, método de recuento (Scottish STV o Meek STV) y cuota (Droop o Hare) para verificar los candidatos elegidos y las transferencias ronda por ronda.
 
 <!-- translation-section: scope-of-audit -->
 

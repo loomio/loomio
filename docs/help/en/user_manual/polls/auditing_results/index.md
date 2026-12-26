@@ -4,7 +4,12 @@
 
 <!-- seo-description: How to verify eligible voters, locked vote weights, participation totals, and results for named, anonymous, weighted, and STV polls in Loomio. -->
 
-Loomio gives members and administrators built-in tools to check who was eligible to vote, confirm that issued, cast, and uncast totals add up, and verify published results.
+An audit helps a group, board, or scrutineer verify that a vote was run fairly and that the published result adds up. In Loomio, an audit answers four practical questions:
+
+- **Eligibility:** Were the right people on the voter roll, and was anyone added after voting opened?
+- **Weights:** Did each voter have the right vote weight, and were weights locked once voting started?
+- **Reconciliation:** Do issued, cast, and uncast totals (for both voters and vote weight) add up?
+- **Count check:** What can you verify yourself in a spreadsheet or STV counter, and what does Loomio withhold to protect voter anonymity?
 
 How far an audit can go depends on whether the poll is named or [anonymous](/en/user_manual/polls/anonymous_voting), whether [weighted voting](/en/user_manual/polls/weighted_voting) is enabled, and whether the poll is an [Election (STV)](/en/user_manual/polls/stv).
 
@@ -18,6 +23,8 @@ Most audits use two places in Loomio—the **Votes** page and the poll's spreads
 - **Spreadsheet exports (`XLSX` and `CSV`):** Available from **View votes** or the poll menu after voting closes (or while results are visible on named polls). Each file contains three sections or sheets: **Poll** (settings, opening and closing times, quorum, and issued, cast, and uncast totals), **Options** (the calculated results), and **Votes** (named polls) or **Voters** (closed anonymous polls) so you can check the sums directly in Excel or Google Sheets.
 - **Pre-vote voter roll export (`XLSX` and `CSV`):** Available to poll admins in **Manage voters** before a poll closes, so a scrutineer or second administrator can review the eligible voters and configured vote weights before voting begins. It never includes whether anyone has voted or any results.
 - **BLT ballot export (Election / STV only):** Available from **View votes** or the poll menu after an STV election closes. Lists grouped candidate rankings without voter identities so anyone can recount the election in an independent STV counting tool.
+
+![A closed weighted poll card with View votes and the export menu highlighted](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -41,66 +48,66 @@ For formal votes, committees, or annual general meetings, prepare and save the v
 4. Have a scrutineer or second administrator review the exported roll and confirm the total issued vote weight.
 5. Open voting when the roll is agreed.
 
+![The Manage voters dialog before voting opens showing total vote weight and Export voter roll buttons](pre-vote-voter-roll.png)
+
 On anonymous polls, anonymity, weighted voting, voter removals, and existing vote weights lock permanently once voting opens. Admins can still add voters while voting is open, and can export the current voter roll at any time before closing; the pre-close voter roll never includes whether anyone has voted or any results.
 
-<!-- translation-section: named-polls -->
+<!-- translation-section: checking-eligibility-and-weights -->
 
-## Auditing named polls
+## Checking eligibility and vote weights
 
-Named polls record each voter's identity alongside their choices, timestamps, and vote weight.
+Checking the voter roll works the same way on every poll—named or anonymous, weighted or unweighted.
 
-1. Download the **XLSX** (or **CSV**) export after the poll closes.
-2. On the **Votes** sheet, confirm that every row corresponds to an eligible voter and check their `vote_weight` (for weighted polls).
-3. Count rows with a `cast_at` timestamp and confirm the total matches `vote_count_cast` on the **Poll** sheet. For weighted polls, sum `vote_weight` for cast and uncast rows and confirm they match `vote_weight_cast` and `vote_weight_uncast`.
-4. Recalculate each option's total directly from the per-option columns on the **Votes** sheet (multiplying each choice by `vote_weight` for weighted polls) and compare against the **Options** sheet.
+Open **View votes** or download the closed poll's **XLSX** (or **CSV**) export and review the **Votes** sheet (named polls) or **Voters** sheet (anonymous polls):
 
-<!-- translation-section: anonymous-unweighted-polls -->
+- Confirm that every row corresponds to an eligible voter, and check who invited them and when they were added.
+- Review anyone marked **Added after opening** (`added_after_open = TRUE` in the export) to confirm late additions were expected.
+- On weighted polls, confirm each voter's `vote_weight`. If you exported a pre-vote voter roll before voting opened, compare it against the closed export to confirm existing voters' weights did not change.
 
-## Auditing anonymous unweighted polls
+![The Votes page on a closed anonymous weighted poll showing issued, cast, and uncast totals, export buttons, locked vote weights, and an Added after opening badge](votes-page-audit.png)
 
-Anonymous unweighted polls store detached ballots without voter identities, timestamps, or submission order. Exports include the participation roll and aggregate option totals, without individual ballots.
+<!-- translation-section: reconciling-totals -->
 
-1. Download the **XLSX** (or **CSV**) export after the poll closes.
-2. On the **Voters** sheet, confirm the eligible electorate and check any voters marked `added_after_open`.
-3. When the participation threshold is met, count `vote_cast = TRUE` and `vote_cast = FALSE` rows and verify they match `vote_count_cast`, `vote_count_uncast`, and `vote_count_eligible` on the **Poll** sheet.
-4. On the **Options** sheet, reconcile option totals against `vote_count_cast`:
-   - **Proposal** and **single-choice Multiple choice:** The sum of option vote counts plus **None of the above** (if enabled) equals `vote_count_cast`.
-   - **Multi-choice Multiple choice:** Each option's count is at most `vote_count_cast`, and total selections fall within the poll's minimum and maximum choice limits multiplied by `vote_count_cast`.
-   - **Dot vote:** Total points across all options are at most `points_per_voter × vote_count_cast`.
-   - **Rating poll:** Each option's total score lies between `score_min × vote_count_cast` and `score_max × vote_count_cast`.
-   - **Ranked choice:** When every voter ranks the same number of options `n`, total points across all options equal `vote_count_cast × n × (n + 1) ÷ 2`.
+## Reconciling issued, cast, and uncast totals
 
-<!-- translation-section: anonymous-weighted-polls -->
+Reconciling participation works the same way across all poll types. In the **XLSX** or **CSV** export, compare the **Votes** (or **Voters**) sheet against the summary rows on the **Poll** sheet:
 
-## Auditing anonymous weighted polls
+- **Voter headcounts (all polls):** Count the rows that voted—rows with a `cast_at` timestamp on named polls, or `vote_cast = TRUE` on closed anonymous polls once the participation threshold is met—and the rows that did not vote. Confirm they match `vote_count_cast` and `vote_count_uncast`, and that `vote_count_cast + vote_count_uncast = vote_count_eligible`.
+- **Vote weights (weighted polls):** Sum `vote_weight` for cast rows and uncast rows, confirm they match `vote_weight_cast` and `vote_weight_uncast`, and confirm `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
 
-On anonymous weighted polls, Loomio never stores individual weighted ballots or per-option voter headcounts. Storing a ballot alongside a distinctive weight (such as `12.375`) or pairing per-option headcounts with weighted totals could reveal how specific voters voted. Instead, each vote is added directly to the weighted totals for the chosen options when submitted.
+For example, if three voters with weights `2`, `1`, and `1` cast votes and one voter with weight `2` does not vote, the voter sheet sums to `4` cast weight and `2` uncast weight (`6` eligible), matching `vote_weight_cast = 4`, `vote_weight_uncast = 2`, and `vote_weight_eligible = 6` on the **Poll** sheet.
 
-1. Compare the pre-open voter roll (if exported before voting opened) against the **Voters** sheet in the closed **XLSX** or **CSV** export to confirm existing weights did not change and identify any late-added voters (`added_after_open = TRUE`).
-2. On the **Voters** sheet, verify both headcount and weight sums:
-   - Count `vote_cast = TRUE` and `vote_cast = FALSE` rows against `vote_count_cast` and `vote_count_uncast` on the **Poll** sheet.
-   - Sum `vote_weight` where `vote_cast = TRUE` and confirm it equals `vote_weight_cast`.
-   - Sum `vote_weight` where `vote_cast = FALSE` and confirm it equals `vote_weight_uncast`.
-   - Confirm `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
-3. On the **Options** sheet, reconcile the weighted `score` column against `vote_weight_cast`:
-   - **Proposal** and **single-choice Multiple choice:** The sum of weighted option scores plus `vote_weight_none_of_the_above` (if enabled) equals `vote_weight_cast`.
-   - **Multi-choice Multiple choice:** Each option's weighted score is at most `vote_weight_cast`, and the sum of weighted option scores falls within `[choice_count_min, choice_count_max] × vote_weight_cast`.
-   - **Dot vote:** The sum of weighted option scores is at most `points_per_voter × vote_weight_cast`.
-   - **Rating poll:** Each option's weighted `average` lies between `score_min` and `score_max`, and its weighted `score` lies between `score_min × vote_weight_cast` and `score_max × vote_weight_cast`.
-   - **Ranked choice:** When every voter ranks the same number of options `n`, the sum of weighted option scores equals `vote_weight_cast × n × (n + 1) ÷ 2`.
+<!-- translation-section: checking-the-vote-count -->
 
-For example, if three voters with weights `2`, `1`, and `1` vote on a Proposal (and one voter with weight `2` does not vote), the **Voters** sheet sums to `4` cast weight and `2` uncast weight (`6` eligible), and the **Options** sheet's weighted votes across Agree, Disagree, and Abstain sum to `4`.
+## Checking the vote count
 
-<!-- translation-section: stv-elections -->
+How you verify the option totals on the **Options** sheet depends on whether the poll is named, anonymous, or an Election (STV).
 
-## Auditing Election (STV) polls
+### Named polls (unweighted and weighted)
 
-[Election (STV)](/en/user_manual/polls/stv) polls are always unweighted and can be audited in two steps: verify the electorate roll, then independently recount the ballots.
+Named polls record each voter's identity alongside their choices, timestamps, and vote weight on the **Votes** sheet. You can recount the entire poll directly in a spreadsheet: recalculate each option's total from the per-option columns on the **Votes** sheet (multiplying each choice by `vote_weight` on weighted polls) and compare your totals against the **Options** sheet.
 
-1. Download the **XLSX** (or **CSV**) export and check the **Voters** sheet (or **Votes** sheet for named elections) to confirm eligibility and verify `vote_count_cast + vote_count_uncast = vote_count_eligible`.
-2. Download the **BLT** export from **View votes** or the poll menu. The BLT file lists candidate rankings grouped by identical pattern with ballot counts, without voter identities, ballot IDs, or submission order.
-3. Confirm that the sum of ballot counts in the BLT file equals `vote_count_cast` on the **Poll** sheet.
-4. Load the BLT file into an independent STV counting tool configured with the same seats, counting method (Scottish STV or Meek STV), and quota (Droop or Hare) to verify the elected candidates and round-by-round transfers.
+### Anonymous polls (unweighted and weighted)
+
+Anonymous polls do not include individual ballots in exports. On anonymous unweighted polls, ballots are stored without voter identities, timestamps, or submission order. On anonymous weighted polls, Loomio never stores individual weighted ballots or per-option voter headcounts at all—storing a ballot alongside a distinctive weight (such as `12.375`) or pairing per-option headcounts with weighted totals could reveal how specific voters voted. Instead, each vote is added directly to the weighted totals for the chosen options when submitted.
+
+Rather than recounting individual ballots, reconcile the **Options** sheet against the poll's **cast total**—`vote_count_cast` on unweighted polls, or `vote_weight_cast` on weighted polls (comparing against the weighted `score` column):
+
+- **Proposal and single-choice Multiple choice:** The sum of option totals plus **None of the above** (`vote_weight_none_of_the_above` on weighted polls, if enabled) equals the cast total.
+- **Multi-choice Multiple choice:** Each option's total is at most the cast total, and the sum across all options falls between `choice_count_min × cast total` and `choice_count_max × cast total`.
+- **Dot vote:** The sum across all options is at most `points_per_voter × cast total`.
+- **Rating poll:** Each option's total score lies between `score_min × cast total` and `score_max × cast total` (and on weighted polls, its weighted `average` lies between `score_min` and `score_max`).
+- **Ranked choice:** When every voter ranks the same number of options `n`, the sum across all options equals `cast total × n × (n + 1) ÷ 2`.
+
+Continuing the weighted example above, if `vote_weight_cast` is `4` on a Proposal, the weighted votes across Agree, Disagree, and Abstain on the **Options** sheet will sum to `4`.
+
+### Election (STV) polls
+
+[Election (STV)](/en/user_manual/polls/stv) polls are always unweighted and can be independently recounted from exported ballots:
+
+1. Download the **BLT** export from **View votes** or the poll menu. The BLT file lists candidate rankings grouped by identical pattern with ballot counts, without voter identities, ballot IDs, or submission order.
+2. Confirm that the sum of ballot counts in the BLT file equals `vote_count_cast` on the **Poll** sheet.
+3. Load the BLT file into an independent STV counting tool configured with the same seats, counting method (Scottish STV or Meek STV), and quota (Droop or Hare) to verify the elected candidates and round-by-round transfers.
 
 <!-- translation-section: scope-of-audit -->
 

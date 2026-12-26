@@ -1070,6 +1070,96 @@ module Dev::Scenarios::AllHandsSailing
     end
   end
 
+  def setup_manual_all_hands_auditing
+    ctx = create_all_hands_club
+    group = ctx[:group]
+    wv_cfg = manual_content.dig("manual_polls", "weighted_voting")
+
+    weighted_voters = []
+    wv_cfg.fetch("weights").each do |person_key, info|
+      member = ctx[:people].fetch(person_key)
+      weighted_voters << member
+      membership = group.memberships.active.find_by!(user: member)
+      membership.update!(title: info.fetch("title"), weight: info.fetch("weight"))
+      MembershipService.update_user_titles(membership.id)
+    end
+
+    if params[:mode] == "pre_vote"
+      poll = PollService.create(
+        params: {
+          group_id: group.id,
+          title: wv_cfg.fetch("title"),
+          details: wv_cfg.fetch("details"),
+          details_format: "html",
+          poll_type: "proposal",
+          poll_option_names: %w[agree abstain disagree],
+          specified_voters_only: true,
+          anonymous: true,
+          hide_results: "until_closed",
+          weighted_voting: true,
+          quorum_pct: 60,
+          opening_at: 2.days.from_now,
+          closing_at: 9.days.from_now,
+          notify_on_open: false
+        },
+        actor: ctx[:jo]
+      )
+      PollService.invite(poll: poll, params: { recipient_user_ids: weighted_voters.map(&:id), notify_recipients: false }, actor: ctx[:jo])
+      sign_in ctx[:jo]
+      return redirect_to poll_path(poll)
+    end
+
+    poll = PollService.create(
+      params: {
+        group_id: group.id,
+        title: wv_cfg.fetch("title"),
+        details: wv_cfg.fetch("details"),
+        details_format: "html",
+        poll_type: "proposal",
+        poll_option_names: %w[agree abstain disagree],
+        specified_voters_only: true,
+        anonymous: true,
+        hide_results: "until_closed",
+        weighted_voting: true,
+        quorum_pct: 60,
+        opening_at: Time.current,
+        closing_at: 7.days.from_now,
+        notify_on_open: false
+      },
+      actor: ctx[:jo]
+    )
+
+    initial_voters = weighted_voters.reject { |u| u == ctx[:people].fetch("hannah") }
+    late_voter = ctx[:people].fetch("hannah")
+
+    PollService.invite(poll: poll, params: { recipient_user_ids: initial_voters.map(&:id), notify_recipients: false }, actor: ctx[:jo])
+    opened_time = 3.days.ago
+    group.memberships.update_all(created_at: 45.days.ago, accepted_at: 45.days.ago)
+    poll.update_columns(opened_at: opened_time, opening_at: opened_time)
+    poll.anonymous_poll_voters.update_all(invited_at: opened_time)
+
+    PollService.invite(poll: poll, params: { recipient_user_ids: [ late_voter.id ], notify_recipients: false }, actor: ctx[:jo])
+    poll.anonymous_poll_voters.where(voter_id: late_voter.id).update_all(invited_at: 1.day.ago)
+
+    # 4 of 6 voters cast anonymous weighted ballots:
+    # mateo (2, Agree), ryan (1, Agree), mei (1, Disagree), priya (0, Agree) -> 4 cast weight, 2 uncast weight (jo 2, hannah 0)
+    [
+      [ "mateo", "agree" ],
+      [ "ryan", "agree" ],
+      [ "mei", "disagree" ],
+      [ "priya", "agree" ]
+    ].each do |person_key, icon|
+      voter = ctx[:people].fetch(person_key)
+      opt = poll.poll_options.find_by!(icon: icon)
+      ballot = poll.anonymous_ballots.new(anonymous_ballot_choices_attributes: [ { poll_option_id: opt.id, score: 1 } ])
+      AnonymousBallotService.create(anonymous_ballot: ballot, actor: voter)
+    end
+
+    PollService.close(poll: poll, actor: ctx[:jo])
+    sign_in ctx[:jo]
+    redirect_to params[:view] == "votes" ? "/p/#{poll.key}/votes" : poll_path(poll)
+  end
+
   def setup_manual_all_hands_poll_manage_voters
     ctx = create_all_hands_club
     create_all_hands_subgroups(ctx)

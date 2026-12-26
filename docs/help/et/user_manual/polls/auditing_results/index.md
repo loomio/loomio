@@ -1,31 +1,29 @@
 ---
 sections:
-  introduction: 05ae0f035d460a8e
-  before-voting-opens: f56fb30c73868f11
+  introduction: 6d86b14bb22d38f7
+  before-voting-opens: ffdfe2ac095a6e45
   who-can-audit: c52a5739e25323a3
-  named-polls: 1c031f4364750ee4
-  anonymous-unweighted-polls: d645049b156b2894
-  anonymous-weighted-polls: b1c780398a60ccaf
-  stv-elections: 346cdb2c4af823b4
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: a19d0b541fb1e397
+  auditing-tools: f4c2176808e3c084
+  checking-eligibility-and-weights: 20a861e997653f66
+  reconciling-totals: 4e22e8592cffd52f
+  checking-the-vote-count: 2a39ef42f694d38a
 generated:
-  introduction: b0169d8809624abe
-  before-voting-opens: c43a24afe9c9ef4f
+  introduction: fbfc7cba90cdd8b3
+  before-voting-opens: 6deb87a8d3c5a606
   who-can-audit: 14d3793f7594bf3f
-  named-polls: 04135b8e25da2b89
-  anonymous-unweighted-polls: 27fcaee2b53ce591
-  anonymous-weighted-polls: e5bca7ed1446e3af
-  stv-elections: 52bd1e495583652c
   scope-of-audit: 8815d7893d78b432
-  auditing-tools: 0cbff1b7fa5a0d42
+  auditing-tools: 1be546b0221fe70e
+  checking-eligibility-and-weights: 69e067054586a8ac
+  reconciling-totals: fff91f46d43e1688
+  checking-the-vote-count: d7f4070042d25b33
 title: Hääletuse tulemuste auditeerimine
 title_source: e2e498696f185576
 title_generated: a694905eea8a249e
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: d3547696230b4d7f4ecefb4154ac0b1b979c96d6
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -35,7 +33,12 @@ source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 
 <!-- seo-description: Kuidas kontrollida hääleõiguslikke hääletajaid, lukustatud häälte kaale, osaluse kogusummasid ja tulemusi nimelistel, anonüümsetel, kaalutud ja STV-hääletustel Loomios. -->
 
-Loomio pakub liikmetele ja administraatoritele sisseehitatud tööriistu, millega kontrollida, kellel oli hääleõigus, kinnitada, et väljastatud, antud ja andmata häälte kogusummad klapivad, ning veenduda avaldatud tulemuste õigsuses.
+Audit aitab grupil, juhatusel või häältelugejal kontrollida, et hääletus viidi läbi ausalt ja avaldatud tulemus klapib. Loomios vastab audit neljale praktilisele küsimusele:
+
+- **Hääleõigus:** Kas hääletajate nimekirjas olid õiged inimesed ja kas kedagi lisati pärast hääletamise avamist?
+- **Kaalud:** Kas igal hääletajal oli õige hääle kaal ja kas kaalud lukustati pärast hääletamise algust?
+- **Kogusummade võrdlus:** Kas väljastatud, antud ja andmata kogusummad (nii hääletajate kui ka hääle kaalu osas) klapivad?
+- **Loenduse kontroll:** Mida saad ise tabelarvutuses või STV-loenduris kontrollida ja mida jätab Loomio hääletajate anonüümsuse kaitseks avaldamata?
 
 Auditi ulatus sõltub sellest, kas hääletus on nimeline või [anonüümne](/en/user_manual/polls/anonymous_voting), kas [kaalutud hääletamine](/en/user_manual/polls/weighted_voting) on lubatud ja kas tegemist on [STV-valimistega](/en/user_manual/polls/stv).
 
@@ -49,6 +52,8 @@ Enamikus auditites kasutatakse Loomios kahte kohta – lehte **Hääled** ja hä
 - **Tabeliekspordid (`XLSX` ja `CSV`):** Saadaval vaates **Vaata hääli** või hääletuse menüüs pärast hääletuse sulgemist (või nimelistel hääletustel seni, kuni tulemused on nähtavad). Iga fail sisaldab kolme jaotist või lehte: **Hääletus** (seaded, avamis- ja sulgemisaeg, kvoorum ning väljastatud, antud ja andmata kogusummad), **Valikud** (arvutatud tulemused) ja **Hääled** (nimelised hääletused) või **Hääletajad** (suletud anonüümsed hääletused), et saaksid summasid otse Excelis või Google Sheetsis kontrollida.
 - **Hääletuseelne hääletajate nimekirja eksport (`XLSX` ja `CSV`):** Saadaval hääletuse administraatoritele jaotises **Halda hääletajaid** enne hääletuse sulgemist, et häältelugeja või teine administraator saaks enne hääletamise algust üle vaadata hääleõiguslikud hääletajad ja määratud häälte kaalud. See ei sisalda kunagi teavet selle kohta, kas keegi on hääletanud, ega tulemusi.
 - **BLT-sedelite eksport (ainult STV-valimised):** Saadaval vaates **Vaata hääli** või hääletuse menüüs pärast STV-valimiste sulgemist. Loetleb grupeeritud kandidaatide paremusjärjestused ilma hääletajate isikuteta, et igaüks saaks valimised sõltumatus STV-loendustööriistas üle lugeda.
+
+![Suletud kaalutud hääletuse kaart, millel on esile tõstetud Vaata hääli ja ekspordimenüü](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,66 +77,66 @@ Ametlike hääletuste, komisjonide või üldkoosolekute puhul valmista hääleta
 4. Lase häältelugejal või teisel administraatoril eksporditud nimekiri üle vaadata ja kinnitada väljastatud häälte kaalu kogusumma.
 5. Ava hääletamine, kui nimekiri on kinnitatud.
 
+![Dialoog Halda hääletajaid enne hääletamise avamist, kus on näha häälte kaalu kogusumma ja nupud hääletajate nimekirja eksportimiseks](pre-vote-voter-roll.png)
+
 Anonüümsetel hääletustel lukustuvad anonüümsus, kaalutud hääletamine, hääletajate eemaldamine ja olemasolevad häälte kaalud jäädavalt kohe, kui hääletamine avaneb. Administraatorid saavad hääletamise ajal siiski hääletajaid lisada ning eksportida kehtiva hääletajate nimekirja igal ajal enne sulgemist; sulgemiseelne hääletajate nimekiri ei sisalda kunagi teavet selle kohta, kas keegi on hääletanud, ega tulemusi.
 
-<!-- translation-section: named-polls -->
+<!-- translation-section: checking-eligibility-and-weights -->
 
-## Nimeliste hääletuste auditeerimine
+## Hääleõiguse ja häälte kaalude kontrollimine
 
-Nimelised hääletused salvestavad iga hääletaja isiku koos tema valikute, ajatemplite ja hääle kaaluga.
+Hääletajate nimekirja kontrollimine käib igal hääletusel samamoodi – olenemata sellest, kas hääletus on nimeline või anonüümne, kaalutud või kaalumata.
 
-1. Laadi pärast hääletuse sulgemist alla **XLSX**- (või **CSV**-) eksport.
-2. Kinnita lehel **Hääled**, et iga rida vastab hääleõiguslikule hääletajale, ja kontrolli tema väärtust `vote_weight` (kaalutud hääletuste puhul).
-3. Loe kokku ajatempliga `cast_at` read ja kinnita, et koguarv vastab väärtusele `vote_count_cast` lehel **Hääletus**. Kaalutud hääletuste puhul liida kokku `vote_weight` antud ja andmata häälte ridadel ning kinnita, et need vastavad väärtustele `vote_weight_cast` ja `vote_weight_uncast`.
-4. Arvuta iga valiku kogusumma uuesti otse lehe **Hääled** valikupõhistest veergudest (korrutades kaalutud hääletuste puhul iga valiku väärtusega `vote_weight`) ja võrdle seda lehega **Valikud**.
+Ava **Vaata hääli** või laadi alla suletud hääletuse **XLSX**- (või **CSV**-) eksport ja vaata üle leht **Hääled** (nimelised hääletused) või **Hääletajad** (anonüümsed hääletused):
 
-<!-- translation-section: anonymous-unweighted-polls -->
+- Kontrolli, et iga rida vastaks hääleõiguslikule hääletajale, ning vaata, kes nad kutsus ja millal nad lisati.
+- Vaata üle kõik, kellel on märge **Lisatud pärast avamist** (ekspordis `added_after_open = TRUE`), et veenduda hilisemate lisamiste ootuspärasuses.
+- Kaalutud hääletustel kontrolli iga hääletaja väärtust `vote_weight`. Kui eksportisid enne hääletamise avamist hääletuseelse hääletajate nimekirja, võrdle seda suletud hääletuse ekspordiga, et kinnitada olemasolevate hääletajate kaalude muutumatust.
 
-## Anonüümsete kaalumata hääletuste auditeerimine
+![Suletud anonüümse kaalutud hääletuse leht Hääled, kus on näha väljastatud, antud ja andmata kogusummad, ekspordinupud, lukustatud häälte kaalud ja märge Lisatud pärast avamist](votes-page-audit.png)
 
-Anonüümsed kaalumata hääletused salvestavad eraldatud hääletussedelid ilma hääletajate isikute, ajatemplite või esitamisjärjekorrata. Ekspordid sisaldavad osalejate nimekirja ja valikute koondsummasid ilma üksikute sedeliteta.
+<!-- translation-section: reconciling-totals -->
 
-1. Laadi pärast hääletuse sulgemist alla **XLSX**- (või **CSV**-) eksport.
-2. Kinnita lehel **Hääletajad** hääleõiguslik valijaskond ja kontrolli kõiki hääletajaid märgisega `added_after_open`.
-3. Kui osaluse lävend on täidetud, loe kokku read `vote_cast = TRUE` ja `vote_cast = FALSE` ning veendu, et need vastavad väärtustele `vote_count_cast`, `vote_count_uncast` ja `vote_count_eligible` lehel **Hääletus**.
-4. Võrdle lehel **Valikud** valikute kogusummasid väärtusega `vote_count_cast`:
-   - **Ettepanek** ja **ühe valikuga valikvastustega hääletus:** Valikute häälte arvude summa pluss **Ükski neist** (kui see on lubatud) võrdub väärtusega `vote_count_cast`.
-   - **Mitme valikuga valikvastustega hääletus:** Iga valiku häälte arv on kõige rohkem `vote_count_cast` ja valikute koguarv jääb hääletuse minimaalse ja maksimaalse valikute arvu piiride vahele korrutatuna väärtusega `vote_count_cast`.
-   - **Punktide jagamine:** Kõigi valikute punktide kogusumma on kõige rohkem `points_per_voter × vote_count_cast`.
-   - **Hindamishääletus:** Iga valiku koguskoor jääb vahemikku `score_min × vote_count_cast` kuni `score_max × vote_count_cast`.
-   - **Järjestamine:** Kui iga hääletaja järjestab sama arvu valikuid `n`, võrdub kõigi valikute punktide kogusumma väärtusega `vote_count_cast × n × (n + 1) ÷ 2`.
+## Väljastatud, antud ja andmata kogusummade võrdlemine
 
-<!-- translation-section: anonymous-weighted-polls -->
+Osaluse kontrollimine käib kõigi hääletustüüpide puhul samamoodi. Võrdle **XLSX**- või **CSV**-ekspordis lehte **Hääled** (või **Hääletajad**) lehe **Hääletus** kokkuvõtteridadega:
 
-## Anonüümsete kaalutud hääletuste auditeerimine
+- **Hääletajate arvud (kõik hääletused):** Loenda read, kes hääletasid – nimelistel hääletustel ajatempliga `cast_at` read või suletud anonüümsetel hääletustel pärast osaluslävendi täitumist read väärtusega `vote_cast = TRUE` – ja read, kes ei hääletanud. Kontrolli, et need vastaksid väärtustele `vote_count_cast` ja `vote_count_uncast` ning et `vote_count_cast + vote_count_uncast = vote_count_eligible`.
+- **Häälte kaalud (kaalutud hääletused):** Liida kokku `vote_weight` antud ja andmata ridade kaupa, kontrolli, et need vastaksid väärtustele `vote_weight_cast` ja `vote_weight_uncast`, ning kinnita, et `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
 
-Anonüümsetel kaalutud hääletustel ei salvesta Loomio kunagi üksikuid kaalutud sedeleid ega valikupõhiseid hääletajate arve. Sedeli salvestamine koos eristuva kaaluga (näiteks `12.375`) või valikupõhiste hääletajate arvude sidumine kaalutud kogusummadega võiks paljastada, kuidas konkreetsed hääletajad hääletasid. Selle asemel liidetakse iga hääl esitamisel otse valitud valikute kaalutud kogusummadele.
+Näiteks kui kolm hääletajat kaaludega `2`, `1` ja `1` annavad hääle ning üks hääletaja kaaluga `2` ei hääleta, on hääletajate lehel antud kaalu summa `4` ja andmata kaalu summa `2` (`6` hääleõiguslikku), mis vastab lehel **Hääletus** väärtustele `vote_weight_cast = 4`, `vote_weight_uncast = 2` ja `vote_weight_eligible = 6`.
 
-1. Võrdle avamiseelset hääletajate nimekirja (kui see enne hääletamise avamist eksporditi) suletud **XLSX**- või **CSV**-ekspordi lehega **Hääletajad**, et kinnitada olemasolevate kaalude muutumatust ja tuvastada hiljem lisatud hääletajad (`added_after_open = TRUE`).
-2. Kontrolli lehel **Hääletajad** nii hääletajate arvu kui ka kaalude summasid:
-   - Võrdle ridade `vote_cast = TRUE` ja `vote_cast = FALSE` arvu väärtustega `vote_count_cast` ja `vote_count_uncast` lehel **Hääletus**.
-   - Liida kokku `vote_weight` ridadel, kus `vote_cast = TRUE`, ja kinnita, et see võrdub väärtusega `vote_weight_cast`.
-   - Liida kokku `vote_weight` ridadel, kus `vote_cast = FALSE`, ja kinnita, et see võrdub väärtusega `vote_weight_uncast`.
-   - Kinnita, et `vote_weight_cast + vote_weight_uncast = vote_weight_eligible`.
-3. Võrdle lehel **Valikud** kaalutud veergu `score` väärtusega `vote_weight_cast`:
-   - **Ettepanek** ja **ühe valikuga valikvastustega hääletus:** Valikute kaalutud skooride summa pluss `vote_weight_none_of_the_above` (kui see on lubatud) võrdub väärtusega `vote_weight_cast`.
-   - **Mitme valikuga valikvastustega hääletus:** Iga valiku kaalutud skoor on kõige rohkem `vote_weight_cast` ja valikute kaalutud skooride summa jääb vahemikku `[choice_count_min, choice_count_max] × vote_weight_cast`.
-   - **Punktide jagamine:** Valikute kaalutud skooride summa on kõige rohkem `points_per_voter × vote_weight_cast`.
-   - **Hindamishääletus:** Iga valiku kaalutud keskmine `average` jääb vahemikku `score_min` kuni `score_max` ja selle kaalutud `score` jääb vahemikku `score_min × vote_weight_cast` kuni `score_max × vote_weight_cast`.
-   - **Järjestamine:** Kui iga hääletaja järjestab sama arvu valikuid `n`, võrdub valikute kaalutud skooride summa väärtusega `vote_weight_cast × n × (n + 1) ÷ 2`.
+<!-- translation-section: checking-the-vote-count -->
 
-Näiteks kui kolm hääletajat kaaludega `2`, `1` ja `1` hääletavad ettepanekul (ja üks hääletaja kaaluga `2` ei hääleta), annab leht **Hääletajad** kokku `4` antud kaalu ja `2` andmata kaalu (`6` hääleõiguslikku) ning lehe **Valikud** kaalutud häälte summa valikute Nõus, Vastu ja Erapooletu lõikes on `4`.
+## Häälte loenduse kontrollimine
 
-<!-- translation-section: stv-elections -->
+See, kuidas saad lehel **Valikud** olevaid valikute kogusummasid kontrollida, sõltub sellest, kas hääletus on nimeline, anonüümne või STV-valimised.
 
-## STV-valimiste auditeerimine
+### Nimelised hääletused (kaalumata ja kaalutud)
 
-[STV-valimised](/en/user_manual/polls/stv) on alati kaalumata ja neid saab auditeerida kahes etapis: kontrolli valijate nimekirja ning loe seejärel hääled sõltumatult uuesti üle.
+Nimelistel hääletustel salvestatakse lehele **Hääled** iga hääletaja isik koos tema valikute, ajatemplite ja hääle kaaluga. Saad kogu hääletuse otse tabelarvutuses üle lugeda: arvuta iga valiku kogusumma lehe **Hääled** valikupõhistest veergudest uuesti (korrutades kaalutud hääletustel iga valiku väärtusega `vote_weight`) ja võrdle saadud summasid lehega **Valikud**.
 
-1. Laadi alla **XLSX**- (või **CSV**-) eksport ja kontrolli lehte **Hääletajad** (või nimeliste valimiste puhul lehte **Hääled**), et kinnitada hääleõigus ja veenduda, et `vote_count_cast + vote_count_uncast = vote_count_eligible`.
-2. Laadi alla **BLT**-eksport vaatest **Vaata hääli** või hääletuse menüüst. BLT-failis on kandidaatide järjestused rühmitatud samasuguse mustri järgi koos sedelite arvuga, ilma hääletajate isikute, sedelite ID-de või esitamisjärjekorrata.
-3. Kinnita, et BLT-faili sedelite arvude summa võrdub väärtusega `vote_count_cast` lehel **Hääletus**.
-4. Laadi BLT-fail sõltumatusse STV-häälte lugemise tööriista, mis on seadistatud sama kohtade arvu, lugemismeetodi (Šoti STV või Meeki STV) ja kvoodiga (Droop või Hare), et kontrollida valitud kandidaate ja voorude kaupa häälte ülekandmist.
+### Anonüümsed hääletused (kaalumata ja kaalutud)
+
+Anonüümsete hääletuste ekspordid ei sisalda üksikuid hääletussedeleid. Anonüümsetel kaalumata hääletustel salvestatakse sedelid ilma hääletajate isikute, ajatemplite ja esitamise järjekorrata. Anonüümsetel kaalutud hääletustel ei salvesta Loomio üldse üksikuid kaalutud sedeleid ega valikupõhiseid hääletajate arve – sedeli salvestamine koos eristuva kaaluga (näiteks `12.375`) või valikupõhiste hääletajate arvude sidumine kaalutud kogusummadega võiks paljastada, kuidas konkreetsed hääletajad hääletasid. Selle asemel liidetakse iga hääl esitamisel otse valitud valikute kaalutud kogusummadele.
+
+Üksikute sedelite ülelugemise asemel võrdle lehte **Valikud** hääletuse **antud kogusummaga** – kaalumata hääletustel `vote_count_cast` või kaalutud hääletustel `vote_weight_cast` (võrreldes kaalutud veeruga `score`):
+
+- **Ettepanek ja ühe valikuga valikvastustega hääletus:** Valikute kogusummade ja valiku **Ükski neist** (kaalutud hääletustel `vote_weight_none_of_the_above`, kui see on lubatud) summa võrdub antud kogusummaga.
+- **Mitme valikuga valikvastustega hääletus:** Iga valiku kogusumma on kõige rohkem võrdne antud kogusummaga ning kõigi valikute summa jääb vahemikku `choice_count_min × cast total` kuni `choice_count_max × cast total`.
+- **Punktide jagamine:** Kõigi valikute summa on kõige rohkem `points_per_voter × cast total`.
+- **Hindamishääletus:** Iga valiku koguskoor jääb vahemikku `score_min × cast total` kuni `score_max × cast total` (ja kaalutud hääletustel jääb selle kaalutud `average` vahemikku `score_min` kuni `score_max`).
+- **Järjestamine:** Kui iga hääletaja järjestab sama arvu valikuid `n`, võrdub kõigi valikute summa avaldisega `cast total × n × (n + 1) ÷ 2`.
+
+Jätkates ülaltoodud kaalutud näidet: kui ettepaneku puhul on `vote_weight_cast` väärtus `4`, on lehel **Valikud** valikute Nõus, Vastu ja Erapooletu kaalutud häälte summa `4`.
+
+### STV-valimised
+
+[STV-valimised](/en/user_manual/polls/stv) on alati kaalumata ja neid saab eksporditud sedelite põhjal sõltumatult üle lugeda:
+
+1. Laadi vaatest **Vaata hääli** või hääletuse menüüst alla **BLT**-eksport. BLT-fail loetleb ühesuguse mustri järgi grupeeritud kandidaatide paremusjärjestused koos sedelite arvuga, ilma hääletajate isikute, sedeli ID-de või esitamise järjekorrata.
+2. Kontrolli, et BLT-failis olevate sedelite arvude summa võrduks lehel **Hääletus** oleva väärtusega `vote_count_cast`.
+3. Laadi BLT-fail sõltumatusse STV-loendustööriista, mis on seadistatud samade kohtade arvu, loendusmeetodi (Šoti STV või Meeki STV) ja kvoodiga (Droop või Hare), et kontrollida valitud kandidaate ja voorude kaupa toimuvaid ülekandeid.
 
 <!-- translation-section: scope-of-audit -->
 

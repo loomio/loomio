@@ -1,6 +1,6 @@
 ---
 title: Выбары
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
 source_file: docs/help/en/user_manual/polls/stv/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -18,7 +18,7 @@ sections:
   method-and-quota: 90113296c3d59816
   elected-candidates: 7ac0bae756fa5608
   round-by-round-details: e56f85e9e615c724
-  exporting-ballots: e8609ddd8913e9c6
+  exporting-ballots: e2236c749015b9f6
   share-an-outcome: fb4f8a3fd4f4322a
 generated:
   introduction: 9a59c7da7bb19de1
@@ -33,7 +33,7 @@ generated:
   method-and-quota: bbac343ea704031b
   elected-candidates: 4c62cdf130afa02d
   round-by-round-details: 635447bf79b38227
-  exporting-ballots: 8eeff684b4ee1259
+  exporting-ballots: 9611f48bf85830d4
   share-an-outcome: 3a04bd8dd50ab681
 title_source: 4e5c805d417e4c1e
 title_generated: 28ed3aa55331b2d9
@@ -194,4 +194,4 @@ Meek STV вылічвае квоту без акруглення: для Droop �
 
 ## Экспарт бюлетэняў
 
-Пасля закрыцця выбараў людзі, якія могуць праглядаць вынікі, могуць экспартаваць бюлетэні ў фармаце BLT для незалежнага паўторнага падліку або аўдыту. Экспарт змяшчае парадак пераваг кандыдатаў і аб'ядноўвае аднолькавыя парадкі ў адзін радок з колькасцю бюлетэняў. Для ананімных выбараў ён не змяшчае звестак пра асобы выбаршчыкаў, ідэнтыфікатараў бюлетэняў, часу іх падачы або парадку падачы. Глядзіце [Аўдыт вынікаў апытання](/en/user_manual/polls/auditing_results#auditing-election-stv-polls), каб даведацца, як аб'яднаць спіс выбаршчыкаў і экспарт у фармаце BLT падчас аўдыту.
+Пасля закрыцця выбараў людзі, якія могуць праглядаць вынікі, могуць экспартаваць бюлетэні ў фармаце BLT для незалежнага паўторнага падліку або аўдыту. Экспарт змяшчае парадак пераваг кандыдатаў і аб'ядноўвае аднолькавыя парадкі ў адзін радок з колькасцю бюлетэняў. Для ананімных выбараў ён не змяшчае звестак пра асобы выбаршчыкаў, ідэнтыфікатараў бюлетэняў, часу іх падачы або парадку падачы. Глядзіце [Аўдыт вынікаў апытання](/en/user_manual/polls/auditing_results#election-stv-polls), каб даведацца, як аб'яднаць спіс выбаршчыкаў і экспарт у фармаце BLT падчас аўдыту.
