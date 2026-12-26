@@ -1084,6 +1084,14 @@ module Dev::Scenarios::AllHandsSailing
       MembershipService.update_user_titles(membership.id)
     end
 
+    # Include a third weight-2 keelboat voter so voter counts (7 issued / 4 cast / 3 not voted)
+    # and vote weights (8 issued / 6 cast / 2 not voted) are clearly distinct at a glance.
+    liam = ctx[:people].fetch("liam")
+    weighted_voters << liam
+    liam_membership = group.memberships.active.find_by!(user: liam)
+    liam_membership.update!(title: wv_cfg.dig("weights", "mateo", "title"), weight: 2)
+    MembershipService.update_user_titles(liam_membership.id)
+
     if params[:mode] == "pre_vote"
       poll = PollService.create(
         params: {
@@ -1141,10 +1149,12 @@ module Dev::Scenarios::AllHandsSailing
     PollService.invite(poll: poll, params: { recipient_user_ids: [ late_voter.id ], notify_recipients: false }, actor: ctx[:jo])
     poll.anonymous_poll_voters.where(voter_id: late_voter.id).update_all(invited_at: 1.day.ago)
 
-    # 4 of 6 voters cast anonymous weighted ballots:
-    # mateo (2, Agree), ryan (1, Agree), mei (1, Disagree), priya (0, Agree) -> 4 cast weight, 2 uncast weight (jo 2, hannah 0)
+    # 5 of 7 voters cast anonymous weighted ballots (meets 60% voter threshold = 5):
+    # mateo (2, Agree), liam (2, Agree), ryan (1, Agree), mei (1, Disagree), priya (0, Agree)
+    # -> 6 cast weight, 2 uncast weight (jo 2, hannah 0)
     [
       [ "mateo", "agree" ],
+      [ "liam", "agree" ],
       [ "ryan", "agree" ],
       [ "mei", "disagree" ],
       [ "priya", "agree" ]
