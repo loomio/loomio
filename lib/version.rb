@@ -1,5 +1,5 @@
 module Version
   def self.current
-    "3.22.1"
+    "3.22.2"
   end
 end
