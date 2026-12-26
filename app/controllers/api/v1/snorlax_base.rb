@@ -153,6 +153,19 @@ class Api::V1::SnorlaxBase < ActionController::Base
     }
   end
 
+  def with_visible_emails(scope, records = records_to_serialize)
+    loaded_users = scope[:cache].scope.fetch(:users_by_id, {}).values +
+                   Array(records).select { |record| record.is_a?(User) }
+    user_ids = scope[:cache].user_ids + loaded_users.map(&:id)
+    scope.merge(
+      email_visible_user_ids: UserEmailVisibility.lazy_visible_user_ids(
+        actor: current_user,
+        user_ids: user_ids,
+        users: loaded_users
+      )
+    )
+  end
+
   def exclude_types
     params[:exclude_types].to_s.split(' ')
   end

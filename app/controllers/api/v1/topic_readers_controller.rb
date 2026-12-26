@@ -6,8 +6,7 @@ class Api::V1::TopicReadersController < Api::V1::RestfulController
       collection = collection.where(topic_id: @topic.id)
       collection = collection.where(revoked_at: nil) if params[:active_only].present?
       if query
-        email_mode = current_user_is_topic_admin? ? :prefix : :none
-        collection = collection.joins(:user).merge(User.search(query, email: email_mode))
+        collection = collection.joins(:user).merge(UserEmailVisibility.search_users(query, actor: current_user))
       end
       collection.order('topic_readers.id DESC')
     end
@@ -43,15 +42,8 @@ class Api::V1::TopicReadersController < Api::V1::RestfulController
     @topic_reader = TopicReader.find(params[:id])
   end
 
-  def current_user_is_topic_admin?
-    topic = @topic || @topic_reader&.topic
-    return false unless topic && current_user.is_logged_in?
-
-    topic.admins.exists?(current_user.id)
-  end
-
   def default_scope(records = records_to_serialize)
-    super(records).merge(include_email: current_user_is_topic_admin?)
+    with_visible_emails(super(records), records)
   end
 
   def accessible_records

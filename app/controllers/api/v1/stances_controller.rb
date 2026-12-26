@@ -70,11 +70,10 @@ class Api::V1::StancesController < Api::V1::RestfulController
   def index
     instantiate_collection do |collection|
       if name = params[:name].presence
-        email_mode = current_user_is_admin? ? :prefix : :none
         collection = collection.
           joins(:participant).
           where(latest: true, revoked_at: nil).
-          merge(User.search(name, email: email_mode))
+          merge(UserEmailVisibility.search_users(name, actor: current_user))
       end
 
       case params[:stance_filter]
@@ -102,7 +101,12 @@ class Api::V1::StancesController < Api::V1::RestfulController
     current_user.ability.authorize!(:add_voters, poll)
     voters = poll.voters_unmasked
     if query = params[:query].presence
-      voters = voters.search(query, email: current_user_is_admin? ? :prefix : :exact)
+      voters = UserEmailVisibility.search_users(
+        query,
+        actor: current_user,
+        exact_email_allowed: true,
+        scope: voters
+      )
     end
 
     self.collection_count = voters.count
@@ -198,21 +202,12 @@ class Api::V1::StancesController < Api::V1::RestfulController
     respond_with_collection
   end
 
-  def current_user_is_admin?
-    return false unless current_user.is_logged_in?
-
-    poll = @poll || @stance&.poll || (resource.poll if resource.respond_to?(:poll))
-    return false unless poll
-
-    poll.admins.exists?(current_user.id)
-  end
-
   def exclude_types
     %w[group discussion]
   end
 
   def default_scope(records = records_to_serialize)
-    super(records).merge(include_email: current_user_is_admin?)
+    with_visible_emails(super(records), records)
   end
 
   def accessible_records

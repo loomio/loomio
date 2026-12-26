@@ -183,7 +183,8 @@ class PollVotesService
         membership: context[:memberships][stance.participant_id],
         invited_at: stance.created_at,
         include_avatars: true,
-        include_added_after_open: false
+        include_added_after_open: false,
+        email_visible: context[:email_visible_user_ids].include?(stance.participant_id)
       )
       row[:vote_cast] = stance.cast_at.present?
       row[:option_scores] = stance.option_scores if show_results && stance.cast_at.present?
@@ -208,7 +209,8 @@ class PollVotesService
         membership: context[:memberships][record.voter_id],
         invited_at: record.invited_at,
         include_avatars:,
-        include_added_after_open: @poll.opened_at.present?
+        include_added_after_open: @poll.opened_at.present?,
+        email_visible: context[:email_visible_user_ids].include?(record.voter_id)
       )
       row[:vote_cast] = record.ballot_submitted if include_status
       if @poll.weighted_voting? && (include_weights || (include_own_weight && record.voter_id == @actor.id))
@@ -232,7 +234,8 @@ class PollVotesService
         membership: context[:memberships][record.participant_id],
         invited_at: record.created_at,
         include_avatars: false,
-        include_added_after_open: @poll.opened_at.present?
+        include_added_after_open: @poll.opened_at.present?,
+        email_visible: context[:email_visible_user_ids].include?(record.participant_id)
       )
       row[:weight] = VoteWeight.format(record.weight) if @poll.weighted_voting?
       row
@@ -241,14 +244,16 @@ class PollVotesService
 
   def load_context(voter_ids:, inviter_ids:, include_avatars:)
     users_scope = include_avatars ? User.with_attached_uploaded_avatar : User
+    users = users_scope.where(id: voter_ids).index_by(&:id)
     {
-      users: users_scope.where(id: voter_ids).index_by(&:id),
+      users: users,
       memberships: @show_voter_details ? @poll.group.memberships.where(user_id: voter_ids).index_by(&:user_id) : {},
-      inviters: @show_voter_details ? User.where(id: inviter_ids.compact).index_by(&:id) : {}
+      inviters: @show_voter_details ? User.where(id: inviter_ids.compact).index_by(&:id) : {},
+      email_visible_user_ids: @show_voter_email ? UserEmailVisibility.visible_user_ids(actor: @actor, user_ids: voter_ids, users: users.values) : Set.new
     }
   end
 
-  def build_voter_row(voter:, inviter:, membership:, invited_at:, include_avatars:, include_added_after_open:)
+  def build_voter_row(voter:, inviter:, membership:, invited_at:, include_avatars:, include_added_after_open:, email_visible:)
     row = {
       voter_id: voter.id,
       voter_name: voter.name
@@ -262,12 +267,16 @@ class PollVotesService
       row[:inviter_name] = inviter&.name
       row[:invited_on] = invited_at&.to_date&.iso8601
       row[:added_after_open] = @poll.added_after_open?(invited_at) if include_added_after_open
-      row[:voter_email] = voter.email if @show_voter_email
+      row[:voter_email] = voter.email if @show_voter_email && email_visible
     end
     row
   end
 
   def voters_matching_name(query)
-    User.search(query, email: @show_voter_email ? :prefix : :none)
+    if @show_voter_email
+      UserEmailVisibility.search_users(query, actor: @actor)
+    else
+      User.search(query)
+    end
   end
 end

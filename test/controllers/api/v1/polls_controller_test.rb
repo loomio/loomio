@@ -662,6 +662,31 @@ class Api::V1::PollsControllerTest < ActionController::TestCase
     assert_equal [@user.id], JSON.parse(response.body).fetch('voters').pluck('voter_id')
   end
 
+  test "closed anonymous votes omit verified external guest emails for group admins" do
+    hex = SecureRandom.hex(4)
+    external_guest = User.create!(
+      name: "VoteGuest #{hex}",
+      username: "voteguest#{hex}",
+      email: "voteguest.secret.#{hex}@confidential.example.org",
+      email_verified: true
+    )
+    poll = create_detached_anonymous_poll(title: "guest email boundary")
+    PollService.invite(poll: poll, actor: @admin, params: {recipient_emails: [external_guest.email]})
+    PollService.close(poll: poll, actor: @admin)
+
+    sign_in @admin
+    get :votes, params: {id: poll.key}
+    assert_response :success
+    voters_by_id = JSON.parse(response.body).fetch('voters').index_by { |v| v['voter_id'] }
+    assert_equal @user.email, voters_by_id.fetch(@user.id).fetch('voter_email')
+    refute voters_by_id.fetch(external_guest.id).key?('voter_email')
+    refute_includes response.body, external_guest.email
+
+    get :votes, params: {id: poll.key, name: "voteguest.secret.#{hex}"}
+    assert_response :success
+    assert_empty JSON.parse(response.body).fetch('voters')
+  end
+
   test "closed anonymous votes stay hidden from people who cannot see the poll" do
     poll = create_detached_anonymous_poll(title: "private anonymous poll")
     PollService.close(poll: poll, actor: @admin)

@@ -64,7 +64,7 @@ class NotificationAudienceService
       id = Regexp.last_match(1).to_i
       group = group_audience_scope(model).find(id)
       authorize_group_audience!(model: model, group: group, actor: actor)
-      group.members
+      group.id == group_for(model)&.id ? group.members : group.accepted_members
     when /\Adelegates-(\d+)\z/
       id = Regexp.last_match(1).to_i
       group = group_for(model).parent_or_self.self_and_subgroups.find(id)

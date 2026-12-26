@@ -238,16 +238,22 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
     group = Group.find(params.require(:group_id))
     current_user.ability.authorize! :set_weight, Membership.new(group: group)
     memberships = group.memberships.active.joins(:user)
-    memberships = memberships.merge(User.search(params[:q], email: :prefix)) if params[:q].present?
+    memberships = memberships.merge(UserEmailVisibility.search_users(params[:q], actor: current_user)) if params[:q].present?
     total = memberships.count
     rows = page_collection_bounded(memberships.includes(user: {uploaded_avatar_attachment: :blob})
       .order('users.name, memberships.id')).map do |membership|
         user = membership.user
+        email = UserEmailVisibility.visible_for_membership?(
+          membership: membership,
+          user: user,
+          actor_id: current_user.id,
+          admin_group_ids: [ group.id ]
+        ) ? user.email : nil
         {
           id: membership.id,
           user_id: user.id,
-          name: user.name.presence || user.email,
-          email: user.email,
+          name: user.name.presence || email || user.username,
+          email: email,
           avatar_url: user.thumb_url,
           avatar_initials: user.avatar_initials,
           title: membership.title,
