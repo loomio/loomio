@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: b60ee0059eefec26
-  before-voting-opens: '0912b26a236ac56f'
+  before-voting-opens: 50576f179c038f2a
   who-can-audit: c5895c241cc3f9ae
   scope-of-audit: 1c6c10e913437217
-  auditing-tools: 70e34a25c7654869
-  checking-eligibility-and-weights: 68144a962fdac9d4
+  auditing-tools: 87deb46c77abdaf8
+  checking-eligibility-and-weights: 56c2276b47df3ab2
   reconciling-totals: 5fd8e5540de637e4
-  checking-the-vote-count: 928a4298ab3f0eb8
+  checking-the-vote-count: 0372b3e28a39488b
 title: Aptaujas rezultātu audits
 title_source: e2e498696f185576
 title_generated: 360cf911840cea3b
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Tas, cik dziļi var veikt auditu, ir atkarīgs no tā, vai aptauja ir atklāta v
 Lielākā daļa auditu izmanto divas vietas Loomio — lapu **Balsis** un aptaujas izklājlapu eksportus — kopā ar diviem papildu eksportiem pārbaudei pirms balsošanas un STV vēlēšanām:
 
 - **Lapa "Balsis" (`View votes`):** Parāda izsniegto, nodoto un nenodoto balsu kopsummas (tostarp balss svaru kopsummas svērtajās aptaujās), uzskaita katru balsstiesīgo balsotāju kopā ar to, kurš viņu uzaicināja un kad viņš pievienojās, atzīmē ikvienu, kurš pievienots pēc balsošanas sākuma (**Pievienots pēc sākuma**), un ļauj meklēt vai filtrēt pēc **Balsojis** un **Nav balsojis**.
-- **Izklājlapu eksporti (`XLSX` un `CSV`):** Pieejami sadaļā **Skatīt balsis** vai aptaujas izvēlnē pēc balsošanas slēgšanas (vai kamēr atklātās aptaujās rezultāti ir redzami). Katrā failā ir trīs sadaļas vai lapas: **Aptauja** (iestatījumi, atvēršanas un slēgšanas laiki, kvorums un izsniegto, nodoto un nenodoto balsu kopsummas), **Varianti** (aprēķinātie rezultāti) un **Balsis** (atklātās aptaujās) vai **Balsotāji** (slēgtās anonīmās aptaujās), lai vari pārbaudīt summas tieši programmā Excel vai Google Sheets.
-- **Balsotāju saraksta eksports pirms balsošanas (`XLSX` un `CSV`):** Pieejams aptaujas administratoriem sadaļā **Pārvaldīt balsotājus** pirms aptaujas slēgšanas, lai balsu skaitītājs vai otrs administrators varētu pārskatīt balsstiesīgos balsotājus un iestatītos balss svarus pirms balsošanas sākuma. Tajā nekad nav iekļauta informācija par to, vai kāds ir balsojis, nedz arī kādi rezultāti.
-- **BLT biļetenu eksports (tikai STV vēlēšanām):** Pieejams sadaļā **Skatīt balsis** vai aptaujas izvēlnē pēc STV vēlēšanu slēgšanas. Uzskaita sagrupētus kandidātu vērtējumus bez balsotāju identitātes, lai ikviens varētu pārrēķināt vēlēšanas neatkarīgā STV skaitīšanas rīkā.
+- **Izklājlapu eksporti (`XLSX` un `CSV`):** Pieejami, izmantojot **Eksportēt rezultātus** sadaļā **Skatīt balsis** vai aptaujas izvēlnē **...** pēc balsošanas slēgšanas (vai kamēr atklātās aptaujās rezultāti ir redzami). Katrā failā ir trīs sadaļas vai lapas: **Aptauja** (iestatījumi, atvēršanas un slēgšanas laiki, kvorums un izsniegto, nodoto un nenodoto balsu kopsummas), **Varianti** (aprēķinātie rezultāti) un **Balsis** (atklātās aptaujās) vai **Balsotāji** (slēgtās anonīmās aptaujās), lai vari pārbaudīt summas tieši programmā Excel vai Google Sheets.
+- **Balsotāju saraksta eksports pirms balsošanas (`XLSX` un `CSV`):** Pieejams aptaujas administratoriem, izmantojot **Eksportēt balsotāju sarakstu** aptaujas izvēlnē **...** anonīmās vai svērtajās aptaujās pirms rezultātu atvēršanas, lai balsu skaitītājs vai otrs administrators varētu pārskatīt balsstiesīgos balsotājus un iestatītos balss svarus pirms balsošanas sākuma. Tajā nekad nav iekļauta informācija par to, vai kāds ir balsojis, nedz arī kādi rezultāti.
+- **BLT biļetenu eksports (tikai STV vēlēšanām):** Pieejams, izmantojot **Eksportēt rezultātus** sadaļā **Skatīt balsis** vai aptaujas izvēlnē **...** pēc STV vēlēšanu slēgšanas. Uzskaita sagrupētus kandidātu vērtējumus bez balsotāju identitātes, lai ikviens varētu pārrēķināt vēlēšanas neatkarīgā STV skaitīšanas rīkā.
 
-![Slēgtas svērtās aptaujas kartīte ar izceltu pogu Skatīt balsis un eksporta izvēlni](poll-audit-entry.png)
+![Slēgtas svērtās aptaujas kartīte ar izceltu pogu Skatīt balsis un Eksportēt rezultātus aptaujas izvēlnē](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Ikviens, kurš var skatīt slēgtas aptaujas rezultātus, var atvērt **Skatīt 
 Oficiālām balsošanām, komitejām vai ikgadējām kopsapulcēm sagatavo un saglabā balsotāju sarakstu pirms balsošanas sākuma:
 
 1. Izveido aptauju un izvēlies **Saglabāt kā melnrakstu (atvērt vēlāk)** vai 3. solī (**Atvēršana un slēgšana**) ieplāno atvēršanas laiku nākotnē.
-2. Atver **Pārvaldīt balsotājus**, lai pārbaudītu balsstiesīgos balsotājus un pielāgotu individuālos balss svarus.
-3. Izvēlies **Eksportēt balsotāju sarakstu (XLSX)** vai **Eksportēt balsotāju sarakstu (CSV)**, lai saglabātu balsstiesīgo balsotāju un viņu iestatīto svaru kopiju pirms balsošanas sākuma.
+2. Atver **Pārvaldīt balsotājus**, lai pārbaudītu balsstiesīgos balsotājus, pielāgotu individuālos balss svarus un apstiprinātu kopējo izsniegto balss svaru.
+3. Atver aptaujas izvēlni **...**, izvēlies **Eksportēt balsotāju sarakstu** un lejupielādē **XLSX** vai **CSV** failu, lai saglabātu balsstiesīgo balsotāju un viņu iestatīto svaru kopiju pirms balsošanas sākuma.
 4. Lūdz balsu skaitītājam vai otram administratoram pārskatīt eksportēto sarakstu un apstiprināt kopējo izsniegto balss svaru.
 5. Atver balsošanu, kad saraksts ir saskaņots.
 
-![Dialoglodziņš Pārvaldīt balsotājus pirms balsošanas sākuma ar kopējo balss svaru un balsotāju saraksta eksportēšanas pogām](pre-vote-voter-roll.png)
+![Dialoglodziņš Eksportēt balsotāju sarakstu ar XLSX un CSV lejupielādes iespējām pārbaudei pirms balsošanas](pre-vote-voter-roll.png)
 
 Anonīmās aptaujās anonimitāte, svērtā balsošana, balsotāju noņemšana un esošie balss svari tiek neatgriezeniski fiksēti brīdī, kad balsošana tiek atvērta. Administratori joprojām var pievienot balsotājus balsošanas laikā un jebkurā brīdī pirms slēgšanas eksportēt pašreizējo balsotāju sarakstu; pirms slēgšanas eksportētajā balsotāju sarakstā nekad nav iekļauta informācija par to, vai kāds ir balsojis, nedz arī kādi rezultāti.
 
@@ -93,7 +93,7 @@ Atver **Skatīt balsis** vai lejupielādē slēgtās aptaujas **XLSX** (vai **CS
 - Pārskati ikvienu, kurš atzīmēts ar **Pievienots pēc sākuma** (eksportā `added_after_open = TRUE`), lai pārliecinātos, ka vēlāki papildinājumi bija paredzēti.
 - Svērtajās aptaujās apstiprini katra balsotāja `vote_weight`. Ja pirms balsošanas sākuma eksportēji balsotāju sarakstu, salīdzini to ar slēgto eksportu, lai pārliecinātos, ka esošo balsotāju svari nav mainījušies.
 
-![Lapa Balsis slēgtā anonīmā svērtajā aptaujā, kurā redzamas izsniegto, nodoto un nenodoto balsu kopsummas, eksporta pogas, fiksētie balss svari un nozīmīte Pievienots pēc sākuma](votes-page-audit.png)
+![Lapa Balsis slēgtā anonīmā svērtajā aptaujā, kurā redzamas izsniegto, nodoto un nenodoto balsu kopsummas, Eksportēt rezultātus, fiksētie balss svari un nozīmīte Pievienots pēc sākuma](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Turpinot iepriekš minēto svērto piemēru, ja priekšlikumā `vote_weight_cast
 
 [STV vēlēšanu](/en/user_manual/polls/stv) aptaujas vienmēr ir nesvērtas, un tās var neatkarīgi pārrēķināt no eksportētajiem biļeteniem:
 
-1. Lejupielādē **BLT** eksportu no **Skatīt balsis** vai aptaujas izvēlnes. BLT failā kandidātu sarindojumi ir sagrupēti pēc vienāda modeļa ar biļetenu skaitu, bez balsotāju identitātes, biļetenu ID vai iesniegšanas secības.
+1. Izvēlies **Eksportēt rezultātus** sadaļā **Skatīt balsis** vai aptaujas izvēlnē **...** un lejupielādē **BLT** eksportu. BLT failā kandidātu sarindojumi ir sagrupēti pēc vienāda modeļa ar biļetenu skaitu, bez balsotāju identitātes, biļetenu ID vai iesniegšanas secības.
 2. Pārliecinies, ka biļetenu skaita summa BLT failā ir vienāda ar `vote_count_cast` lapā **Aptauja**.
 3. Ielādē BLT failu neatkarīgā STV skaitīšanas rīkā, kas konfigurēts ar tām pašām vietām, skaitīšanas metodi (Skotijas STV vai Mīka STV) un kvotu (Drūpa vai Hēra), lai pārbaudītu ievēlētos kandidātus un balsu pārnesi pa kārtām.
 

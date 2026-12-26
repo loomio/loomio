@@ -2302,6 +2302,8 @@ da:
     default_templates_info: Dette er din gruppes afstemningsskabeloner. Klik på en for at starte en afstemning, eller rediger en skabelon, så den passer til din gruppes proces.
     default_templates_gallery_info: Der er flere måder at stemme på i Loomio — se galleriet med afstemningsskabeloner for at prøve eller tilføje dem.
     save_poll_as_template_hint: Indstillinger og muligheder er kopieret fra din afstemning. Giv skabelonen et genanvendeligt navn, og udskift detaljer, der kun gælder den beslutning.
+    export_results: Eksporter resultat
+    export_voters: Eksporter vælgerliste
   poll_common_attachment_form:
     label: Vedhæftede filer
   poll_common_add_option:
@@ -3874,3 +3876,16 @@ da:
     aliases_deleted: Slettede 1 e-mailalias | Slettede %{count} e-mailaliasser
   batch_people:
     select_person: Vælg person
+  poll_export_modal:
+    results_title: Eksporter resultat
+    voter_roll_title: Eksporter vælgerliste
+    voter_roll_intro: Download stemmeberettigede vælgere og deres indstillede stemmevægte. Denne eksport indeholder aldrig stemmestatus eller afgivne stemmer.
+    as_xlsx: Regneark (XLSX)
+    as_csv: Regneark (CSV)
+    as_blt: Stemmesedler (BLT)
+    results_xlsx_description: Projektmappe med separate ark til Afstemning, Muligheder og Stemmer eller Vælgere, klar til Excel eller Google Sheets
+    results_csv_description: Ren tekst-CSV med afstemningsoversigt, resultat pr. mulighed og stemmer eller vælgerliste
+    results_blt_description: Grupperede kandidatrangeringer uden vælgeridentiteter til uafhængig STV-optælling
+    voter_roll_xlsx_description: Projektmappe med ark til Afstemningsindstillinger og stemmeberettigede Vælgere til gennemsyn før afstemningen i Excel eller Google Sheets
+    voter_roll_csv_description: Ren tekst-CSV med afstemningsindstillinger, stemmeberettigede vælgere og indstillede stemmevægte
+    manual_link_suffix: i brugermanualen for kontroltrin

@@ -2321,6 +2321,8 @@ de:
     default_templates_info: Das sind die Abstimmungsvorlagen deiner Gruppe. Klicke auf eine, um eine Abstimmung zu starten, oder bearbeite eine Vorlage passend zum Prozess deiner Gruppe.
     default_templates_gallery_info: Es gibt noch weitere Möglichkeiten, auf Loomio abzustimmen — durchsuche die Abstimmungsvorlagen-Galerie, um sie auszuprobieren oder hinzuzufügen.
     save_poll_as_template_hint: Einstellungen und Optionen wurden aus deiner Abstimmung kopiert. Gib der Vorlage einen wiederverwendbaren Namen und ersetze Details, die nur für diese Entscheidung gelten.
+    export_results: Ergebnis exportieren
+    export_voters: Liste der Abstimmenden exportieren
   poll_common_attachment_form:
     label: Arbeitsmaterialien
   poll_common_add_option:
@@ -3897,3 +3899,16 @@ de:
     aliases_deleted: 1 E-Mail-Alias gelöscht | %{count} E-Mail-Aliasse gelöscht
   batch_people:
     select_person: Person auswählen
+  poll_export_modal:
+    results_title: Ergebnis exportieren
+    voter_roll_title: Liste der Abstimmenden exportieren
+    voter_roll_intro: Lade alle Stimmberechtigten und ihre festgelegten Stimmgewichte herunter. Dieser Export enthält nie den Abstimmungsstatus oder abgegebene Stimmen.
+    as_xlsx: Tabelle (XLSX)
+    as_csv: Tabelle (CSV)
+    as_blt: Stimmzettel (BLT)
+    results_xlsx_description: Arbeitsmappe mit separaten Blättern für Abstimmung, Optionen sowie Stimmen oder Abstimmende für Excel oder Google Tabellen
+    results_csv_description: Reine CSV-Datei mit Zusammenfassung der Abstimmung, Optionsergebnissen und Stimmen oder Liste der Abstimmenden
+    results_blt_description: Gruppierte Rangfolgen ohne Identität der Abstimmenden für eine unabhängige STV-Nachzählung
+    voter_roll_xlsx_description: Arbeitsmappe mit Blättern für Abstimmungseinstellungen und Stimmberechtigte zur Prüfung vorab in Excel oder Google Tabellen
+    voter_roll_csv_description: Reine CSV-Datei mit Abstimmungseinstellungen, Stimmberechtigten und festgelegten Stimmgewichten
+    manual_link_suffix: im Benutzerhandbuch für Schritte zur Überprüfung

@@ -9,7 +9,6 @@ import Flash          from '@/shared/services/flash';
 import EventBus       from '@/shared/services/event_bus';
 import openModal      from '@/shared/helpers/open_modal';
 import { I18n }          from '@/i18n';
-import { hardReload } from '@/shared/helpers/window';
 import BookmarkService from '@/shared/services/bookmark_service';
 import PollTemplateService from '@/shared/services/poll_template_service';
 import { startOfHour, addDays, format } from 'date-fns';
@@ -349,39 +348,33 @@ export default new class PollService {
       },
 
 
-      export_poll_xlsx: {
-        name: 'poll_common.export_xlsx',
-        icon: 'mdi-file-excel-outline',
-        menu: true,
-        canPerform() {
-          return PollAbility.canExport(poll);
-        },
-        perform() {
-          return hardReload(LmoUrlService.poll(poll, {export: 1}, {action: 'export', ext: 'xlsx', absolute: true}));
-        }
-      },
-
       export_poll: {
-        name: 'poll_common.export_csv',
+        name: 'poll_common.export_results',
         icon: 'mdi-database-arrow-right-outline',
         menu: true,
         canPerform() {
-          return PollAbility.canExport(poll);
+          return PollAbility.canExport(poll) && (!PollAbility.canExportVoters(poll) || Boolean(poll.openedAt));
         },
         perform() {
-          return hardReload(LmoUrlService.poll(poll, {export: 1}, {action: 'export', ext: 'csv', absolute: true}));
+          openModal({
+            component: 'PollExportModal',
+            props: { poll, mode: 'results' }
+          });
         }
       },
 
-      export_poll_blt: {
-        name: 'poll_common.export_blt',
-        icon: 'mdi-database-export',
+      export_poll_voters: {
+        name: 'poll_common.export_voters',
+        icon: 'mdi-database-arrow-right-outline',
         menu: true,
         canPerform() {
-          return PollAbility.canExport(poll) && poll.pollType === 'stv';
+          return PollAbility.canExportVoters(poll) && (!PollAbility.canExport(poll) || !poll.openedAt);
         },
         perform() {
-          return hardReload(LmoUrlService.poll(poll, {export: 1}, {action: 'export', ext: 'blt', absolute: true}));
+          openModal({
+            component: 'PollExportModal',
+            props: { poll, mode: 'voters' }
+          });
         }
       },
 

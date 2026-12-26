@@ -2684,6 +2684,8 @@ et:
     default_templates_info: Need on sinu grupi hääletusmallid. Klõpsa ühel hääletuse alustamiseks või muuda malli vastavalt oma grupi protsessile.
     default_templates_gallery_info: Loomios on veel viise hääletamiseks — sirvi hääletusmallide galeriid, et neid proovida või lisada.
     save_poll_as_template_hint: Seaded ja valikud on sinu hääletusest kopeeritud. Anna mallile korduvkasutatav nimi ja asenda sellele otsusele omased üksikasjad.
+    export_results: Ekspordi tulemused
+    export_voters: Ekspordi hääletajate nimekiri
   poll_common_attachment_form:
     label: Manused
   poll_common_add_option:
@@ -3811,3 +3813,16 @@ et:
     aliases_deleted: Kustutati 1 e-posti alias | Kustutati %{count} e-posti aliast
   batch_people:
     select_person: Vali inimene
+  poll_export_modal:
+    results_title: Ekspordi tulemused
+    voter_roll_title: Ekspordi hääletajate nimekiri
+    voter_roll_intro: Laadi alla hääleõiguslikud hääletajad ja nende määratud hääle kaalud. See eksport ei sisalda kunagi hääletamise olekut ega antud valikuid.
+    as_xlsx: Arvutustabel (XLSX)
+    as_csv: Arvutustabel (CSV)
+    as_blt: Hääletussedelid (BLT)
+    results_xlsx_description: Töövihik eraldi hääletuse, valikute ja häälte või hääletajate lehtedega Exceli või Google Sheetsi jaoks
+    results_csv_description: Lihtteksti CSV hääletuse kokkuvõtte, valikute tulemuste ja häälte või hääletajate nimekirjaga
+    results_blt_description: Rühmitatud kandidaatide pingeread ilma hääletajate isikuandmeteta sõltumatuks STV ülelugemiseks
+    voter_roll_xlsx_description: Töövihik hääletuse seadete ja hääleõiguslike hääletajate lehtedega hääletuseelseks ülevaatuseks Excelis või Google Sheetsis
+    voter_roll_csv_description: Lihtteksti CSV hääletuse seadete, hääleõiguslike hääletajate ja määratud hääle kaaludega
+    manual_link_suffix: kasutusjuhendis kontrollimise juhiste nägemiseks

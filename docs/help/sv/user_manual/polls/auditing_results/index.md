@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: 04276c0b15b2f357
-  before-voting-opens: 7aad718d72112afd
+  before-voting-opens: 011b3199f9690c46
   who-can-audit: 9abeb5aefae977fb
   scope-of-audit: 4b4ba538d5dfe902
-  auditing-tools: c3ad4c72e710ccbb
-  checking-eligibility-and-weights: 7c8ee79a15730604
+  auditing-tools: a7bbe16a55f836b4
+  checking-eligibility-and-weights: ea0e13c89c6543d4
   reconciling-totals: 8d9b3ba9cb196e00
-  checking-the-vote-count: af7b02d80fd259bd
+  checking-the-vote-count: 3e9413fd7f00ae1f
 title: Granska omröstningsresultat
 title_source: e2e498696f185576
 title_generated: 144741dc80d24e57
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Hur långt en granskning kan gå beror på om omröstningen är öppen eller [an
 De flesta granskningar använder två platser i Loomio – sidan **Röster** och omröstningens kalkylbladsexporter – tillsammans med två valfria exporter för kontroll före röstning och STV-val:
 
 - **Sidan Röster (`View votes`):** Visar summorna för utfärdade, avgivna och ej avgivna röster (inklusive totala röstvikter i viktade omröstningar), listar varje röstberättigad väljare med vem som bjöd in dem och när de gick med, markerar alla som lagts till efter att röstningen öppnade (**Tillagd efter öppning**) och låter dig söka eller filtrera på **Röstade** och **Röstade inte**.
-- **Kalkylbladsexporter (`XLSX` och `CSV`):** Tillgängliga från **Visa röster** eller omröstningsmenyn efter att röstningen har stängt (eller medan resultaten är synliga i öppna omröstningar). Varje fil innehåller tre avsnitt eller blad: **Omröstning** (inställningar, öppnings- och stängningstider, kvorum samt summor för utfärdade, avgivna och ej avgivna röster), **Alternativ** (de beräknade resultaten) och **Röster** (öppna omröstningar) eller **Väljare** (stängda anonyma omröstningar) så att du kan kontrollera summorna direkt i Excel eller Google Kalkylark.
-- **Export av röstlängd före röstning (`XLSX` och `CSV`):** Tillgänglig för omröstningsadmins i **Hantera väljare** innan en omröstning stänger, så att en rösträknare eller en andra administratör kan granska de röstberättigade väljarna och de konfigurerade röstvikterna innan röstningen börjar. Den visar aldrig om någon har röstat eller några resultat.
-- **BLT-export av röstsedlar (endast STV-val):** Tillgänglig från **Visa röster** eller omröstningsmenyn efter att ett STV-val har stängt. Listar grupperade kandidatrankningar utan väljaridentiteter så att vem som helst kan räkna om valet i ett oberoende STV-räkningsverktyg.
+- **Kalkylbladsexporter (`XLSX` och `CSV`):** Tillgängliga via **Exportera resultat** på **Visa röster** eller i omröstningens **...**-meny efter att röstningen har stängt (eller medan resultaten är synliga i öppna omröstningar). Varje fil innehåller tre avsnitt eller blad: **Omröstning** (inställningar, öppnings- och stängningstider, kvorum samt summor för utfärdade, avgivna och ej avgivna röster), **Alternativ** (de beräknade resultaten) och **Röster** (öppna omröstningar) eller **Väljare** (stängda anonyma omröstningar) så att du kan kontrollera summorna direkt i Excel eller Google Kalkylark.
+- **Export av röstlängd före röstning (`XLSX` och `CSV`):** Tillgänglig för omröstningsadmins via **Exportera röstlängd** i omröstningens **...**-meny i anonyma eller viktade omröstningar innan resultaten är öppna, så att en rösträknare eller en andra administratör kan granska de röstberättigade väljarna och de konfigurerade röstvikterna innan röstningen börjar. Den visar aldrig om någon har röstat eller några resultat.
+- **BLT-export av röstsedlar (endast STV-val):** Tillgänglig via **Exportera resultat** på **Visa röster** eller i omröstningens **...**-meny efter att ett STV-val har stängt. Listar grupperade kandidatrankningar utan väljaridentiteter så att vem som helst kan räkna om valet i ett oberoende STV-räkningsverktyg.
 
-![Ett stängt viktat omröstningskort med Visa röster och exportmenyn markerade](poll-audit-entry.png)
+![Ett stängt viktat omröstningskort med Visa röster och Exportera resultat i omröstningsmenyn markerade](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Alla som kan se resultaten av en stängd omröstning kan öppna **Visa röster**
 För formella omröstningar, kommittéer eller årsmöten, förbered och spara röstlängden innan röstningen börjar:
 
 1. Skapa omröstningen och välj **Spara som utkast (öppna senare)** eller schemalägg en framtida öppningstid i steg 3 (**Öppna och stäng**).
-2. Öppna **Hantera väljare** för att kontrollera de röstberättigade väljarna och justera eventuella individuella röstvikter.
-3. Välj **Exportera röstlängd (XLSX)** eller **Exportera röstlängd (CSV)** för att spara en kopia av de röstberättigade väljarna och deras konfigurerade vikter innan röstningen startar.
+2. Öppna **Hantera väljare** för att kontrollera de röstberättigade väljarna, justera eventuella individuella röstvikter och bekräfta den totala utfärdade röstvikten.
+3. Öppna omröstningens **...**-meny, välj **Exportera röstlängd** och ladda ner filen i **XLSX**- eller **CSV**-format för att spara en kopia av de röstberättigade väljarna och deras konfigurerade vikter innan röstningen startar.
 4. Låt en rösträknare eller en andra administratör granska den exporterade röstlängden och bekräfta den totala utfärdade röstvikten.
 5. Öppna röstningen när röstlängden är godkänd.
 
-![Dialogrutan Hantera väljare innan röstningen öppnar som visar total röstvikt och knapparna för att exportera röstlängden](pre-vote-voter-roll.png)
+![Dialogrutan Exportera röstlängd som visar nedladdningsalternativ för XLSX och CSV för kontroll före röstning](pre-vote-voter-roll.png)
 
 I anonyma omröstningar låses anonymitet, viktad röstning, borttagning av väljare och befintliga röstvikter permanent så snart röstningen öppnar. Admins kan fortfarande lägga till väljare medan röstningen är öppen och kan exportera den aktuella röstlängden när som helst före stängning; röstlängden före stängning visar aldrig om någon har röstat eller några resultat.
 
@@ -93,7 +93,7 @@ Att kontrollera röstlängden fungerar på samma sätt i alla omröstningar – 
 - Granska alla som är markerade med **Tillagd efter öppning** (`added_after_open = TRUE` i exporten) för att bekräfta att sena tillägg var förväntade.
 - I viktade omröstningar, bekräfta varje väljares `vote_weight`. Om du exporterade en röstlängd före röstningen öppnade, jämför den med exporten efter stängning för att bekräfta att befintliga väljares vikter inte ändrades.
 
-![Sidan Röster för en stängd anonym viktad omröstning som visar summor för utfärdade, avgivna och ej avgivna röster, exportknappar, låsta röstvikter och en etikett för Tillagd efter öppning](votes-page-audit.png)
+![Sidan Röster för en stängd anonym viktad omröstning som visar summor för utfärdade, avgivna och ej avgivna röster, Exportera resultat, låsta röstvikter och en etikett för Tillagd efter öppning](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Om vi fortsätter med det viktade exemplet ovan och `vote_weight_cast` är `4` i
 
 [STV-val](/en/user_manual/polls/stv) är alltid oviktade och kan räknas om oberoende från exporterade röstsedlar:
 
-1. Ladda ner **BLT**-exporten från **Visa röster** eller omröstningsmenyn. BLT-filen listar kandidatrankningar grupperade efter identiskt mönster med antal röstsedlar, utan väljaridentiteter, röstsedel-ID eller inlämningsordning.
+1. Välj **Exportera resultat** på **Visa röster** eller i omröstningens **...**-meny och ladda ner **BLT**-exporten. BLT-filen listar kandidatrankningar grupperade efter identiskt mönster med antal röstsedlar, utan väljaridentiteter, röstsedel-ID eller inlämningsordning.
 2. Bekräfta att summan av antalet röstsedlar i BLT-filen är lika med `vote_count_cast` på bladet **Omröstning**.
 3. Ladda in BLT-filen i ett oberoende STV-räkningsverktyg konfigurerat med samma platser, räkningsmetod (Scottish STV eller Meek STV) och kvot (Droop eller Hare) för att verifiera de valda kandidaterna och överföringarna runda för runda.
 

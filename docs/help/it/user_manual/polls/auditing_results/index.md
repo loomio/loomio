@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: 91c21a98e0e13a36
-  before-voting-opens: 57654186404fdb5b
+  before-voting-opens: df16b5d6dc23d4f4
   who-can-audit: 2c59827122256904
   scope-of-audit: 12c1a9b73425ba0a
-  auditing-tools: 55b196a9f30ba896
-  checking-eligibility-and-weights: b8dc687ab06bb1c8
+  auditing-tools: 4c7bbbd4a54caf3e
+  checking-eligibility-and-weights: 4c6741ff3788ec0a
   reconciling-totals: 6b83990c03505bab
-  checking-the-vote-count: 073fabdaf4fba62b
+  checking-the-vote-count: 7e6c2dc32337c615
 title: Verifica dei risultati dei sondaggi
 title_source: e2e498696f185576
 title_generated: ba25b3fd5a3b3ade
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Fin dove può arrivare una verifica dipende dal fatto che il sondaggio sia pales
 La maggior parte delle verifiche utilizza due sezioni di Loomio — la pagina **Voti** e le esportazioni in formato foglio di calcolo del sondaggio — insieme a due esportazioni facoltative per il controllo precedente al voto e per le elezioni STV:
 
 - **La pagina Voti (`View votes`):** Mostra i totali dei voti emessi, espressi e in attesa (inclusi i totali del peso del voto nei sondaggi ponderati), elenca ogni elettore avente diritto con chi lo ha invitato e quando si è unito, contrassegna chiunque sia stato aggiunto dopo l'apertura del voto (**Aggiunto dopo l'apertura**) e ti consente di cercare o filtrare per **Ha votato** e **Non ha votato**.
-- **Esportazioni in formato foglio di calcolo (`XLSX` e `CSV`):** Disponibili da **Visualizza i voti** o dal menu del sondaggio dopo la chiusura del voto (oppure mentre i risultati sono visibili nei sondaggi palesi). Ogni file contiene tre sezioni o fogli: **Sondaggio** (impostazioni, orari di apertura e chiusura, quorum e totali emessi, espressi e non espressi), **Opzioni** (i risultati calcolati) e **Voti** (sondaggi palesi) o **Elettori** (sondaggi anonimi chiusi), così puoi controllare le somme direttamente in Excel o Google Fogli.
-- **Esportazione dell'elenco elettori precedente al voto (`XLSX` e `CSV`):** Disponibile per gli amministratori del sondaggio in **Gestisci gli elettori** prima della chiusura di un sondaggio, così che uno scrutatore o un secondo amministratore possa esaminare gli elettori aventi diritto e i pesi di voto configurati prima che inizi il voto. Non include mai se qualcuno ha votato né alcun risultato.
-- **Esportazione delle schede BLT (solo Elezione / STV):** Disponibile da **Visualizza i voti** o dal menu del sondaggio dopo la chiusura di un'elezione STV. Elenca le classifiche dei candidati raggruppate senza le identità degli elettori, così chiunque può riconteggiare l'elezione in uno strumento di conteggio STV indipendente.
+- **Esportazioni in formato foglio di calcolo (`XLSX` e `CSV`):** Disponibili tramite **Esporta risultati** su **Visualizza i voti** o nel menu **...** del sondaggio dopo la chiusura del voto (oppure mentre i risultati sono visibili nei sondaggi palesi). Ogni file contiene tre sezioni o fogli: **Sondaggio** (impostazioni, orari di apertura e chiusura, quorum e totali emessi, espressi e non espressi), **Opzioni** (i risultati calcolati) e **Voti** (sondaggi palesi) o **Elettori** (sondaggi anonimi chiusi), così puoi controllare le somme direttamente in Excel o Google Fogli.
+- **Esportazione dell'elenco elettori precedente al voto (`XLSX` e `CSV`):** Disponibile per gli amministratori del sondaggio tramite **Esporta elenco elettori** nel menu **...** del sondaggio nei sondaggi anonimi o ponderati prima che i risultati siano aperti, così che uno scrutatore o un secondo amministratore possa esaminare gli elettori aventi diritto e i pesi di voto configurati prima che inizi il voto. Non include mai se qualcuno ha votato né alcun risultato.
+- **Esportazione delle schede BLT (solo Elezione / STV):** Disponibile tramite **Esporta risultati** su **Visualizza i voti** o nel menu **...** del sondaggio dopo la chiusura di un'elezione STV. Elenca le classifiche dei candidati raggruppate senza le identità degli elettori, così chiunque può riconteggiare l'elezione in uno strumento di conteggio STV indipendente.
 
-![Una scheda di un sondaggio ponderato chiuso con Visualizza i voti e il menu di esportazione evidenziati](poll-audit-entry.png)
+![Una scheda di un sondaggio ponderato chiuso con Visualizza i voti ed Esporta risultati evidenziati nel menu del sondaggio](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Chiunque possa visualizzare i risultati di un sondaggio chiuso può aprire **Vis
 Per votazioni formali, comitati o assemblee generali annuali, prepara e salva l'elenco degli elettori prima che inizi il voto:
 
 1. Crea il sondaggio e scegli **Salva come bozza (apri più tardi)** oppure programma un orario di apertura futuro al passaggio 3 (**Apertura e chiusura**).
-2. Apri **Gestisci gli elettori** per controllare gli elettori aventi diritto e modificare eventuali pesi di voto individuali.
-3. Seleziona **Esporta elenco elettori (XLSX)** o **Esporta elenco elettori (CSV)** per salvare una copia degli elettori aventi diritto e dei relativi pesi configurati prima dell'inizio del voto.
+2. Apri **Gestisci gli elettori** per controllare gli elettori aventi diritto, modificare eventuali pesi di voto individuali e confermare il peso del voto totale emesso.
+3. Apri il menu **...** del sondaggio, seleziona **Esporta elenco elettori** e scarica il file **XLSX** o **CSV** per salvare una copia degli elettori aventi diritto e dei relativi pesi configurati prima dell'inizio del voto.
 4. Fai esaminare l'elenco esportato a uno scrutatore o a un secondo amministratore e fai confermare il peso del voto totale emesso.
 5. Apri il voto quando l'elenco è stato approvato.
 
-![La finestra Gestisci gli elettori prima dell'apertura del voto che mostra il peso del voto totale e i pulsanti Esporta elenco elettori](pre-vote-voter-roll.png)
+![La finestra di dialogo Esporta elenco elettori che mostra le opzioni di download XLSX e CSV per il controllo precedente al voto](pre-vote-voter-roll.png)
 
 Nei sondaggi anonimi, l'anonimato, il voto ponderato, le rimozioni di elettori e i pesi di voto esistenti vengono bloccati in modo permanente una volta aperto il voto. Gli amministratori possono comunque aggiungere elettori mentre il voto è aperto e possono esportare l'elenco elettori corrente in qualsiasi momento prima della chiusura; l'elenco elettori precedente alla chiusura non include mai se qualcuno ha votato né alcun risultato.
 
@@ -93,7 +93,7 @@ Apri **Visualizza i voti** o scarica l'esportazione **XLSX** (o **CSV**) del son
 - Esamina chiunque sia contrassegnato come **Aggiunto dopo l'apertura** (`added_after_open = TRUE` nell'esportazione) per confermare che le aggiunte tardive fossero previste.
 - Nei sondaggi ponderati, conferma il `vote_weight` di ciascun elettore. Se hai esportato un elenco elettori precedente al voto prima dell'apertura, confrontalo con l'esportazione del sondaggio chiuso per confermare che i pesi degli elettori esistenti non siano cambiati.
 
-![La pagina Voti di un sondaggio anonimo ponderato chiuso che mostra i totali emessi, espressi e non espressi, i pulsanti di esportazione, i pesi di voto bloccati e un badge Aggiunto dopo l'apertura](votes-page-audit.png)
+![La pagina Voti di un sondaggio anonimo ponderato chiuso che mostra i totali emessi, espressi e non espressi, Esporta risultati, i pesi di voto bloccati e un badge Aggiunto dopo l'apertura](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Continuando l'esempio ponderato precedente, se `vote_weight_cast` è `4` in una 
 
 I sondaggi [Elezione (STV)](/en/user_manual/polls/stv) sono sempre non ponderati e possono essere riconteggiati in modo indipendente dalle schede esportate:
 
-1. Scarica l'esportazione **BLT** da **Visualizza i voti** o dal menu del sondaggio. Il file BLT elenca le classifiche dei candidati raggruppate per schema identico con il numero di schede, senza identità degli elettori, ID delle schede né ordine di invio.
+1. Seleziona **Esporta risultati** su **Visualizza i voti** o nel menu **...** del sondaggio e scarica l'esportazione **BLT**. Il file BLT elenca le classifiche dei candidati raggruppate per schema identico con il numero di schede, senza identità degli elettori, ID delle schede né ordine di invio.
 2. Conferma che la somma dei conteggi delle schede nel file BLT sia uguale a `vote_count_cast` nel foglio **Sondaggio**.
 3. Carica il file BLT in uno strumento di conteggio STV indipendente configurato con gli stessi seggi, metodo di conteggio (Scottish STV o Meek STV) e quota (Droop o Hare) per verificare i candidati eletti e i trasferimenti turno per turno.
 

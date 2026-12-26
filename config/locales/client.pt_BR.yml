@@ -2334,6 +2334,8 @@ pt_BR:
     default_templates_info: Estes são os modelos de enquete do seu grupo. Clique em um para iniciar uma votação ou edite um modelo para adaptá-lo ao processo do seu grupo.
     default_templates_gallery_info: Há mais formas de votar no Loomio — explore a Galeria de modelos de enquete para testá-las ou adicioná-las.
     save_poll_as_template_hint: Configurações e opções foram copiadas da sua enquete. Dê um nome reutilizável ao modelo e substitua os detalhes específicos dessa decisão.
+    export_results: Exportar resultados
+    export_voters: Exportar lista de eleitores
   poll_common_attachment_form:
     label: Anexos
   poll_common_add_option:
@@ -3907,3 +3909,16 @@ pt_BR:
     aliases_deleted: 1 alias de e-mail excluído | %{count} aliases de e-mail excluídos
   batch_people:
     select_person: Selecionar pessoa
+  poll_export_modal:
+    results_title: Exportar resultados
+    voter_roll_title: Exportar lista de eleitores
+    voter_roll_intro: Baixe os eleitores aptos e seus pesos de voto configurados. Esta exportação nunca inclui o status de votação nem as escolhas de voto.
+    as_xlsx: Planilha (XLSX)
+    as_csv: Planilha (CSV)
+    as_blt: Cédulas (BLT)
+    results_xlsx_description: Pasta de trabalho com abas separadas para Enquete, Opções e Votos ou Eleitores, pronta para Excel ou Planilhas Google
+    results_csv_description: CSV em texto simples com o resumo da enquete, resultados das opções e lista de votos ou eleitores
+    results_blt_description: Classificações agrupadas de candidatos sem identidade dos eleitores para recontagem STV independente
+    voter_roll_xlsx_description: Pasta de trabalho com abas de configurações da Enquete e Eleitores aptos para revisão antes da votação no Excel ou Planilhas Google
+    voter_roll_csv_description: CSV em texto simples com as configurações da enquete, eleitores aptos e pesos de voto configurados
+    manual_link_suffix: no manual do usuário para ver as etapas de verificação

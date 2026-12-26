@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: 2a1def5e69f34191
-  before-voting-opens: 5ef7bbbfcec29c4e
+  before-voting-opens: 769d1333ac8ad751
   who-can-audit: ba21758a59435e7e
   scope-of-audit: d00036fa2ccb397c
-  auditing-tools: 6e6394dcbafd8035
-  checking-eligibility-and-weights: 9d75f4c217b6f02e
+  auditing-tools: e416100effd7a339
+  checking-eligibility-and-weights: fedc3314ba17dda0
   reconciling-totals: 92430a003f543139
-  checking-the-vote-count: 93d9b166fa4b77ea
+  checking-the-vote-count: e2794551c901fae1
 title: Audyt wyników ankiety
 title_source: e2e498696f185576
 title_generated: 88ca11d143e8a9d2
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Zakres audytu zależy od tego, czy ankieta jest jawna czy [anonimowa](/en/user_m
 Większość audytów korzysta z dwóch miejsc w Loomio — strony **Głosy** oraz eksportów arkuszy kalkulacyjnych ankiety — a także dwóch opcjonalnych eksportów do przeglądu przed głosowaniem i dla wyborów STV:
 
 - **Strona Głosy (`View votes`):** Pokazuje sumy głosów wydanych, oddanych i nieoddanych (w tym sumy wag głosów w ankietach ważonych), wymienia każdego uprawnionego głosującego wraz z informacją, kto go zaprosił i kiedy dołączył, oznacza osoby dodane po otwarciu głosowania (**Dodano po otwarciu**) oraz pozwala wyszukiwać lub filtrować według **Zagłosował(a)** i **Nie zagłosował(a)**.
-- **Eksporty arkuszy kalkulacyjnych (`XLSX` i `CSV`):** Dostępne z poziomu **Zobacz głosy** lub menu ankiety po zamknięciu głosowania (albo gdy wyniki są widoczne w ankietach jawnych). Każdy plik zawiera trzy sekcje lub arkusze: **Ankieta** (ustawienia, czas otwarcia i zamknięcia, kworum oraz sumy głosów wydanych, oddanych i nieoddanych), **Opcje** (obliczone wyniki) oraz **Głosy** (ankiety jawne) lub **Głosujący** (zamknięte ankiety anonimowe), dzięki czemu możesz sprawdzić sumy bezpośrednio w programie Excel lub Arkuszach Google.
-- **Eksport listy głosujących przed głosowaniem (`XLSX` i `CSV`):** Dostępny dla administratorów ankiety w **Zarządzaj wyborcami** przed zamknięciem ankiety, aby członek komisji skrutacyjnej lub drugi administrator mógł sprawdzić uprawnionych głosujących i skonfigurowane wagi głosów przed rozpoczęciem głosowania. Nigdy nie zawiera informacji o tym, czy ktoś głosował, ani żadnych wyników.
-- **Eksport kart do głosowania BLT (tylko wybory STV):** Dostępny z poziomu **Zobacz głosy** lub menu ankiety po zamknięciu wyborów STV. Zawiera zgrupowane rankingi kandydatów bez tożsamości głosujących, dzięki czemu każdy może ponownie przeliczyć wybory w niezależnym narzędziu do liczenia głosów STV.
+- **Eksporty arkuszy kalkulacyjnych (`XLSX` i `CSV`):** Dostępne przez **Eksportuj wyniki** na stronie **Zobacz głosy** lub w menu **...** ankiety po zamknięciu głosowania (albo gdy wyniki są widoczne w ankietach jawnych). Każdy plik zawiera trzy sekcje lub arkusze: **Ankieta** (ustawienia, czas otwarcia i zamknięcia, kworum oraz sumy głosów wydanych, oddanych i nieoddanych), **Opcje** (obliczone wyniki) oraz **Głosy** (ankiety jawne) lub **Głosujący** (zamknięte ankiety anonimowe), dzięki czemu możesz sprawdzić sumy bezpośrednio w programie Excel lub Arkuszach Google.
+- **Eksport listy głosujących przed głosowaniem (`XLSX` i `CSV`):** Dostępny dla administratorów ankiety przez **Eksportuj listę głosujących** w menu **...** ankiety w ankietach anonimowych lub ważonych przed otwarciem wyników, aby członek komisji skrutacyjnej lub drugi administrator mógł sprawdzić uprawnionych głosujących i skonfigurowane wagi głosów przed rozpoczęciem głosowania. Nigdy nie zawiera informacji o tym, czy ktoś głosował, ani żadnych wyników.
+- **Eksport kart do głosowania BLT (tylko wybory STV):** Dostępny przez **Eksportuj wyniki** na stronie **Zobacz głosy** lub w menu **...** ankiety po zamknięciu wyborów STV. Zawiera zgrupowane rankingi kandydatów bez tożsamości głosujących, dzięki czemu każdy może ponownie przeliczyć wybory w niezależnym narzędziu do liczenia głosów STV.
 
-![Karta zamkniętej ankiety ważonej z wyróżnionym przyciskiem Zobacz głosy i menu eksportu](poll-audit-entry.png)
+![Karta zamkniętej ankiety ważonej z wyróżnionymi opcjami Zobacz głosy i Eksportuj wyniki w menu ankiety](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Każda osoba, która może wyświetlać wyniki zamkniętej ankiety, może otworz
 W przypadku formalnych głosowań, komisji lub walnych zgromadzeń przygotuj i zapisz listę głosujących przed rozpoczęciem głosowania:
 
 1. Utwórz ankietę i wybierz **Zapisz jako szkic (otwórz później)** lub zaplanuj przyszły czas otwarcia w kroku 3 (**Otwarcie i zamknięcie**).
-2. Otwórz **Zarządzaj wyborcami**, aby sprawdzić uprawnionych głosujących i dostosować indywidualne wagi głosów.
-3. Wybierz **Eksportuj listę głosujących (XLSX)** lub **Eksportuj listę głosujących (CSV)**, aby zapisać kopię listy uprawnionych głosujących i ich skonfigurowanych wag przed rozpoczęciem głosowania.
+2. Otwórz **Zarządzaj wyborcami**, aby sprawdzić uprawnionych głosujących, dostosować indywidualne wagi głosów i potwierdzić łączną wagę wydanych głosów.
+3. Otwórz menu **...** ankiety, wybierz **Eksportuj listę głosujących** i pobierz plik **XLSX** lub **CSV**, aby zapisać kopię listy uprawnionych głosujących i ich skonfigurowanych wag przed rozpoczęciem głosowania.
 4. Poproś członka komisji skrutacyjnej lub drugiego administratora o sprawdzenie wyeksportowanej listy i potwierdzenie łącznej wagi wydanych głosów.
 5. Otwórz głosowanie po uzgodnieniu listy.
 
-![Okno dialogowe Zarządzaj wyborcami przed otwarciem głosowania pokazujące łączną wagę głosów oraz przyciski Eksportuj listę głosujących](pre-vote-voter-roll.png)
+![Okno dialogowe Eksportuj listę głosujących pokazujące opcje pobierania XLSX i CSV do przeglądu przed głosowaniem](pre-vote-voter-roll.png)
 
 W ankietach anonimowych anonimowość, głosowanie ważone, usuwanie głosujących oraz istniejące wagi głosów zostają trwale zablokowane w momencie otwarcia głosowania. Administratorzy mogą nadal dodawać głosujących, gdy głosowanie jest otwarte, oraz eksportować aktualną listę głosujących w dowolnym momencie przed zamknięciem; lista głosujących sprzed zamknięcia nigdy nie zawiera informacji o tym, czy ktoś głosował, ani żadnych wyników.
 
@@ -93,7 +93,7 @@ Otwórz **Zobacz głosy** lub pobierz eksport **XLSX** (albo **CSV**) zamknięte
 - Sprawdź osoby oznaczone jako **Dodano po otwarciu** (`added_after_open = TRUE` w eksporcie), aby potwierdzić, że późniejsze dodania były spodziewane.
 - W ankietach ważonych potwierdź wartość `vote_weight` każdego głosującego. Jeśli lista głosujących została wyeksportowana przed otwarciem głosowania, porównaj ją z eksportem po zamknięciu, aby potwierdzić, że wagi istniejących głosujących nie uległy zmianie.
 
-![Strona Głosy zamkniętej anonimowej ankiety ważonej pokazująca sumy wydane, oddane i nieoddane, przyciski eksportu, zablokowane wagi głosów oraz oznaczenie Dodano po otwarciu](votes-page-audit.png)
+![Strona Głosy zamkniętej anonimowej ankiety ważonej pokazująca sumy wydane, oddane i nieoddane, przycisk Eksportuj wyniki, zablokowane wagi głosów oraz oznaczenie Dodano po otwarciu](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Kontynuując powyższy przykład ważony, jeśli `vote_weight_cast` wynosi `4` w
 
 [Wybory STV](/en/user_manual/polls/stv) są zawsze nieważone i można je niezależnie przeliczyć na podstawie wyeksportowanych kart:
 
-1. Pobierz eksport **BLT** z poziomu **Zobacz głosy** lub menu ankiety. Plik BLT zawiera rankingi kandydatów zgrupowane według identycznego wzorca wraz z liczbą kart, bez tożsamości głosujących, identyfikatorów kart ani kolejności oddania.
+1. Wybierz **Eksportuj wyniki** na stronie **Zobacz głosy** lub w menu **...** ankiety i pobierz eksport **BLT**. Plik BLT zawiera rankingi kandydatów zgrupowane według identycznego wzorca wraz z liczbą kart, bez tożsamości głosujących, identyfikatorów kart ani kolejności oddania.
 2. Potwierdź, że suma liczby kart w pliku BLT jest równa `vote_count_cast` w arkuszu **Ankieta**.
 3. Wczytaj plik BLT do niezależnego narzędzia do liczenia głosów STV skonfigurowanego z tą samą liczbą miejsc, metodą liczenia (szkockie STV lub Meek STV) oraz kwotą (Droop lub Hare), aby zweryfikować wybranych kandydatów i przeniesienia głosów w poszczególnych rundach.
 

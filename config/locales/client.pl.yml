@@ -2313,6 +2313,8 @@ pl:
     default_templates_info: To szablony ankiet Twojej grupy. Kliknij jeden, aby rozpocząć głosowanie, lub edytuj szablon, aby dopasować go do procesu swojej grupy.
     default_templates_gallery_info: W Loomio jest więcej sposobów głosowania — przejrzyj Galerię szablonów ankiet, aby je wypróbować lub dodać.
     save_poll_as_template_hint: Skopiowano ustawienia i opcje z Twojej ankiety. Nadaj szablonowi uniwersalną nazwę i zastąp szczegóły dotyczące tamtej decyzji.
+    export_results: Eksportuj wyniki
+    export_voters: Eksportuj listę głosujących
   poll_common_attachment_form:
     label: Załączniki
   poll_common_add_option:
@@ -3889,3 +3891,16 @@ pl:
     aliases_deleted: Usunięto 1 alias e-mail | Usunięto %{count} aliasów e-mail
   batch_people:
     select_person: Wybierz osobę
+  poll_export_modal:
+    results_title: Eksportuj wyniki
+    voter_roll_title: Eksportuj listę głosujących
+    voter_roll_intro: Pobierz listę uprawnionych głosujących i ich ustawione wagi głosów. Ten eksport nigdy nie zawiera statusu głosowania ani wybranych opcji.
+    as_xlsx: Arkusz kalkulacyjny (XLSX)
+    as_csv: Arkusz kalkulacyjny (CSV)
+    as_blt: Karty do głosowania (BLT)
+    results_xlsx_description: Skoroszyt z osobnymi arkuszami Ankieta, Opcje i Głosy lub Głosujący dla Excela lub Arkuszy Google
+    results_csv_description: Plik tekstowy CSV z podsumowaniem ankiety, wynikami opcji oraz głosami lub listą głosujących
+    results_blt_description: Zgrupowane rankingi kandydatów bez danych głosujących do niezależnego przeliczenia STV
+    voter_roll_xlsx_description: Skoroszyt z arkuszami ustawień Ankiety i uprawnionych Głosujących do wglądu przed głosowaniem w Excelu lub Arkuszach Google
+    voter_roll_csv_description: Plik tekstowy CSV z ustawieniami ankiety, uprawnionymi głosującymi i ustawionymi wagami głosów
+    manual_link_suffix: w podręczniku użytkownika, aby poznać kroki weryfikacji

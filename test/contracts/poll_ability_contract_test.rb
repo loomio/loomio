@@ -9,12 +9,13 @@ require "test_helper"
 class PollAbilityContractTest < ActiveSupport::TestCase
   CONTRACT_PATH = Rails.root.join("tmp/contracts/poll_abilities.json")
   CONTRACT_TIME = Time.utc(2026, 1, 1, 12)
-  POLL_FIELDS = %w[topic_id author_id closed_at closing_at opened_at opening_at discarded_at hide_results anonymous].freeze
+  POLL_FIELDS = %w[topic_id author_id closed_at closing_at opened_at opening_at discarded_at hide_results anonymous weighted_voting].freeze
   STATES = %w[scheduled open lapsed closed discarded].freeze
   RESULTS = {
     "off" => {hide_results: "off"},
     "until_vote" => {hide_results: "until_vote"},
     "until_closed" => {hide_results: "until_closed"},
+    "weighted" => {hide_results: "off", weighted_voting: true},
     "anonymous" => {hide_results: "until_closed", anonymous: true}
   }.freeze
   # Visitors see the polls in public threads without being members.

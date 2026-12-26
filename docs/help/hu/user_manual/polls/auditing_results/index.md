@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: 6609323b9f254e18
-  before-voting-opens: 279686d425f2314f
+  before-voting-opens: 5548a424510a2a1c
   who-can-audit: 9e4a74e8bf5beb74
   scope-of-audit: 52c7ed43d355cf9b
-  auditing-tools: 2ec411103096855e
-  checking-eligibility-and-weights: dad30c73909858a6
+  auditing-tools: bc1122b30a0c21a7
+  checking-eligibility-and-weights: 59ae4b0d952a66b6
   reconciling-totals: 18049dde516900f3
-  checking-the-vote-count: a8f54e4e16ed1f6a
+  checking-the-vote-count: f2f4250d05e2627f
 title: Szavazási eredmények auditálása
 title_source: e2e498696f185576
 title_generated: c633bdb96348ea55
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Az auditálás mélysége attól függ, hogy a szavazás névvel ellátott vagy 
 A legtöbb audit a Loomio két felületét – a **Szavazatok** oldalt és a szavazás táblázatexportjait – használja, két opcionális exporttal kiegészítve a szavazás előtti ellenőrzéshez és az STV-választásokhoz:
 
 - **A Szavazatok oldal (`View votes`):** Megjeleníti a kiadott, leadott és nem szavazott összesítéseket (súlyozott szavazásoknál a szavazati súlyok összesítésével együtt), felsorol minden jogosult szavazót azzal együtt, hogy ki hívta meg őket és mikor csatlakoztak, megjelöli a szavazás megnyitása után hozzáadott személyeket (**Megnyitás után hozzáadva**), valamint lehetővé teszi a keresést és a szűrést a **Szavazott** és a **Nem szavazott** állapot alapján.
-- **Táblázatexportok (`XLSX` és `CSV`):** A **Szavazatok megtekintése** oldalról vagy a szavazás menüjéből érhetők el a szavazás lezárása után (vagy névvel ellátott szavazásoknál akkor is, amikor az eredmények láthatók). Minden fájl három szakaszt vagy munkalapot tartalmaz: **Szavazás** (beállítások, nyitási és lezárási időpontok, határozatképesség, valamint kiadott, leadott és le nem adott összesítések), **Lehetőségek** (a kiszámított eredmények), valamint **Szavazatok** (névvel ellátott szavazásoknál) vagy **Szavazók** (lezárt névtelen szavazásoknál), így közvetlenül ellenőrizheted az összegeket Excelben vagy Google Táblázatokban.
-- **Szavazás előtti szavazói névsor exportja (`XLSX` és `CSV`):** A szavazás adminok számára érhető el a **Szavazók kezelése** részben a szavazás lezárása előtt, hogy egy szavazatszámláló vagy egy másik adminisztrátor ellenőrizhesse a jogosult szavazókat és a beállított szavazati súlyokat a szavazás megkezdése előtt. Soha nem tartalmazza, hogy bárki szavazott-e, sem bármilyen eredményt.
-- **BLT szavazólap-export (csak STV-választás esetén):** A **Szavazatok megtekintése** oldalról vagy a szavazás menüjéből érhető el egy STV-választás lezárása után. A szavazók személyazonossága nélkül, csoportosítva listázza a jelöltek rangsorolását, így bárki újraszámolhatja a választást egy független STV-számláló eszközzel.
+- **Táblázatexportok (`XLSX` és `CSV`):** A **Szavazatok megtekintése** oldalon található **Eredmények exportálása** lehetőséggel vagy a szavazás **...** menüjében érhetők el a szavazás lezárása után (vagy névvel ellátott szavazásoknál akkor is, amikor az eredmények láthatók). Minden fájl három szakaszt vagy munkalapot tartalmaz: **Szavazás** (beállítások, nyitási és lezárási időpontok, határozatképesség, valamint kiadott, leadott és le nem adott összesítések), **Lehetőségek** (a kiszámított eredmények), valamint **Szavazatok** (névvel ellátott szavazásoknál) vagy **Szavazók** (lezárt névtelen szavazásoknál), így közvetlenül ellenőrizheted az összegeket Excelben vagy Google Táblázatokban.
+- **Szavazás előtti szavazói névsor exportja (`XLSX` és `CSV`):** A szavazás adminjai számára érhető el a szavazás **...** menüjében található **Szavazói névsor exportálása** lehetőséggel névtelen vagy súlyozott szavazásoknál az eredmények megnyitása előtt, hogy egy szavazatszámláló vagy egy másik adminisztrátor ellenőrizhesse a jogosult szavazókat és a beállított szavazati súlyokat a szavazás megkezdése előtt. Soha nem tartalmazza, hogy bárki szavazott-e, sem bármilyen eredményt.
+- **BLT szavazólap-export (csak STV-választás esetén):** A **Szavazatok megtekintése** oldalon található **Eredmények exportálása** lehetőséggel vagy a szavazás **...** menüjében érhető el egy STV-választás lezárása után. A szavazók személyazonossága nélkül, csoportosítva listázza a jelöltek rangsorolását, így bárki újraszámolhatja a választást egy független STV-számláló eszközzel.
 
-![Egy lezárt súlyozott szavazás kártyája, kiemelve a Szavazatok megtekintése gombot és az exportálási menüt](poll-audit-entry.png)
+![Egy lezárt súlyozott szavazás kártyája, kiemelve a Szavazatok megtekintése gombot és az Eredmények exportálása lehetőséget a szavazás menüjében](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Bárki, aki megtekintheti egy lezárt szavazás eredményeit, megnyithatja a **S
 Hivatalos szavazások, bizottságok vagy éves közgyűlések esetén készítsd elő és mentsd el a szavazói névsort a szavazás megkezdése előtt:
 
 1. Hozd létre a szavazást, és válaszd a **Mentés piszkozatként (megnyitás később)** lehetőséget, vagy ütemezz egy jövőbeli nyitási időpontot a 3. lépésben (**Nyitás és lezárás**).
-2. Nyisd meg a **Szavazók kezelése** részt a jogosult szavazók ellenőrzéséhez és az egyéni szavazati súlyok beállításához.
-3. Válaszd a **Szavazói névsor exportálása (XLSX)** vagy a **Szavazói névsor exportálása (CSV)** lehetőséget, hogy elments egy másolatot a jogosult szavazókról és a beállított súlyaikról a szavazás megkezdése előtt.
+2. Nyisd meg a **Szavazók kezelése** részt a jogosult szavazók ellenőrzéséhez, az egyéni szavazati súlyok beállításához és a kiadott szavazati súlyok összegének megerősítéséhez.
+3. Nyisd meg a szavazás **...** menüjét, válaszd a **Szavazói névsor exportálása** lehetőséget, és töltsd le az **XLSX** vagy **CSV** fájlt, hogy elments egy másolatot a jogosult szavazókról és a beállított súlyaikról a szavazás megkezdése előtt.
 4. Kérj meg egy szavazatszámlálót vagy egy másik adminisztrátort, hogy ellenőrizze az exportált névsort és erősítse meg a kiadott szavazati súlyok összegét.
 5. Nyisd meg a szavazást, amint a névsort jóváhagytátok.
 
-![A Szavazók kezelése ablak a szavazás megnyitása előtt, a teljes szavazati súllyal és a Szavazói névsor exportálása gombokkal](pre-vote-voter-roll.png)
+![A Szavazói névsor exportálása párbeszédablak az XLSX és CSV letöltési lehetőségekkel a szavazás előtti ellenőrzéshez](pre-vote-voter-roll.png)
 
 Névtelen szavazásoknál a névtelenség, a súlyozott szavazás, a szavazók eltávolítása és a meglévő szavazati súlyok a szavazás megnyitásakor véglegesen zárolásra kerülnek. Az adminok a szavazás nyitva tartása alatt továbbra is hozzáadhatnak szavazókat, és a lezárás előtt bármikor exportálhatják az aktuális szavazói névsort; a lezárás előtti szavazói névsor soha nem tartalmazza, hogy bárki szavazott-e, sem bármilyen eredményt.
 
@@ -93,7 +93,7 @@ Nyisd meg a **Szavazatok megtekintése** oldalt, vagy töltsd le a lezárt szava
 - Ellenőrizz minden **Megnyitás után hozzáadva** jelölésű személyt (az exportban `added_after_open = TRUE`), hogy megerősítsd, a későbbi hozzáadások szándékosak voltak.
 - Súlyozott szavazásoknál ellenőrizd minden szavazó `vote_weight` értékét. Ha a szavazás megnyitása előtt exportáltál egy szavazás előtti szavazói névsort, hasonlítsd össze a lezárt exporttal, hogy megbizonyosodj arról, a meglévő szavazók súlyai nem változtak.
 
-![A Szavazatok oldal egy lezárt névtelen súlyozott szavazásnál, a kiadott, leadott és le nem adott összesítésekkel, exportálási gombokkal, zárolt szavazati súlyokkal és a Megnyitás után hozzáadva jelvénnyel](votes-page-audit.png)
+![A Szavazatok oldal egy lezárt névtelen súlyozott szavazásnál, a kiadott, leadott és le nem adott összesítésekkel, az Eredmények exportálása lehetőséggel, a zárolt szavazati súlyokkal és a Megnyitás után hozzáadva jelvénnyel](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ A fenti súlyozott példát folytatva, ha a `vote_weight_cast` értéke `4` egy 
 
 Az [STV-választások](/en/user_manual/polls/stv) mindig súlyozatlanok, és az exportált szavazólapokból függetlenül újraszámolhatók:
 
-1. Töltsd le a **BLT** exportot a **Szavazatok megtekintése** oldalról vagy a szavazás menüjéből. A BLT fájl azonos mintázat szerint csoportosítva, szavazólap-darabszámokkal listázza a jelöltek rangsorolását, a szavazók személyazonossága, szavazólap-azonosítók és beküldési sorrend nélkül.
+1. Válaszd az **Eredmények exportálása** lehetőséget a **Szavazatok megtekintése** oldalon vagy a szavazás **...** menüjében, és töltsd le a **BLT** exportot. A BLT fájl azonos mintázat szerint csoportosítva, szavazólap-darabszámokkal listázza a jelöltek rangsorolását, a szavazók személyazonossága, szavazólap-azonosítók és beküldési sorrend nélkül.
 2. Ellenőrizd, hogy a BLT fájlban szereplő szavazólap-darabszámok összege megegyezik-e a **Szavazás** munkalapon lévő `vote_count_cast` értékkel.
 3. Töltsd be a BLT fájlt egy független STV-számláló eszközbe ugyanazokkal a helyekkel, számlálási módszerrel (skót STV vagy Meek STV) és kvótával (Droop-kvóta vagy Hare-kvóta), hogy ellenőrizd a megválasztott jelölteket és a körönkénti szavazatátviteleket.
 

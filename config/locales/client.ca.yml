@@ -2313,6 +2313,8 @@ ca:
     default_templates_info: Aquestes són les plantilles d'enquesta del teu grup. Fes clic en una per iniciar una votació o edita una plantilla per adaptar-la al procés del teu grup.
     default_templates_gallery_info: Hi ha més maneres de votar a Loomio — explora la Galeria de plantilles d'enquesta per provar-les o afegir-les.
     save_poll_as_template_hint: S'han copiat la configuració i les opcions de la teva enquesta. Posa un nom reutilitzable a la plantilla i substitueix els detalls específics d'aquella decisió.
+    export_results: Exporta els resultats
+    export_voters: Exporta la llista de votants
   poll_common_attachment_form:
     label: Adjunts
   poll_common_add_option:
@@ -3889,3 +3891,16 @@ ca:
     aliases_deleted: S'ha suprimit 1 àlies de correu | S'han suprimit %{count} àlies de correu
   batch_people:
     select_person: Selecciona la persona
+  poll_export_modal:
+    results_title: Exporta els resultats
+    voter_roll_title: Exporta la llista de votants
+    voter_roll_intro: Descarrega els votants amb dret a vot i el pes del vot configurat. Aquesta exportació no inclou mai l'estat del vot ni les opcions votades.
+    as_xlsx: Full de càlcul (XLSX)
+    as_csv: Full de càlcul (CSV)
+    as_blt: Paperetes (BLT)
+    results_xlsx_description: Llibre amb fulls separats d'Enquesta, Opcions i Vots o Votants, llest per a Excel o Google Sheets
+    results_csv_description: CSV de text pla amb el resum de l'enquesta, els resultats per opció i els vots o la llista de votants
+    results_blt_description: Classificacions agrupades de candidats sense la identitat dels votants per a un recompte STV independent
+    voter_roll_xlsx_description: Llibre amb els fulls de configuració de l'Enquesta i Votants amb dret a vot per revisar abans de votar a Excel o Google Sheets
+    voter_roll_csv_description: CSV de text pla amb la configuració de l'enquesta, els votants amb dret a vot i el pes del vot configurat
+    manual_link_suffix: al manual d'usuari per veure els passos de verificació

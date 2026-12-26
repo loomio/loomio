@@ -2313,6 +2313,8 @@ nl_NL:
     default_templates_info: Dit zijn de peilingsjablonen van je groep. Klik op een sjabloon om te stemmen, of bewerk een sjabloon zodat het aansluit bij het proces van je groep.
     default_templates_gallery_info: Er zijn meer manieren om te stemmen op Loomio — bekijk de galerij met peilingsjablonen om ze uit te proberen of toe te voegen.
     save_poll_as_template_hint: Instellingen en opties zijn gekopieerd uit je peiling. Geef het sjabloon een herbruikbare naam en vervang details die specifiek zijn voor dat besluit.
+    export_results: Resultaten exporteren
+    export_voters: Kiezerslijst exporteren
   poll_common_attachment_form:
     label: Bijlagen
   poll_common_add_option:
@@ -3889,3 +3891,16 @@ nl_NL:
     aliases_deleted: 1 e-mailalias verwijderd | %{count} e-mailaliassen verwijderd
   batch_people:
     select_person: Selecteer persoon
+  poll_export_modal:
+    results_title: Resultaten exporteren
+    voter_roll_title: Kiezerslijst exporteren
+    voter_roll_intro: Download stemgerechtigde kiezers en hun ingestelde stemgewichten. Deze export bevat nooit stemstatus of stemkeuzes.
+    as_xlsx: Spreadsheet (XLSX)
+    as_csv: Spreadsheet (CSV)
+    as_blt: Stembiljetten (BLT)
+    results_xlsx_description: Werkmap met aparte tabbladen voor Peiling, Opties en Stemmen of Kiezers, klaar voor Excel of Google Spreadsheets
+    results_csv_description: CSV in platte tekst met het peilingoverzicht, optieresultaten en stemmen of kiezerslijst
+    results_blt_description: Gegroepeerde kandidaatrangschikkingen zonder identiteit van kiezers voor onafhankelijke STV-hertelling
+    voter_roll_xlsx_description: Werkmap met tabbladen voor Peilinginstellingen en stemgerechtigde Kiezers ter controle vooraf in Excel of Google Spreadsheets
+    voter_roll_csv_description: CSV in platte tekst met peilinginstellingen, stemgerechtigde kiezers en ingestelde stemgewichten
+    manual_link_suffix: in de gebruikershandleiding voor verificatiestappen

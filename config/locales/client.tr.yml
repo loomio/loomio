@@ -2290,6 +2290,8 @@ tr:
     default_templates_info: Bunlar grubunuzun anket şablonlarıdır. Oylama başlatmak için birine tıklayın veya grubunuzun sürecine uyması için bir şablonu düzenleyin.
     default_templates_gallery_info: Loomio'da oy vermenin daha fazla yolu var — denemek veya eklemek için Anket şablonu galerisine göz atın.
     save_poll_as_template_hint: Ayarlar ve seçenekler anketinizden kopyalandı. Şablona yeniden kullanılabilir bir ad verin ve o karara özgü ayrıntıları değiştirin.
+    export_results: Sonuçları dışa aktar
+    export_voters: Seçmen listesini dışa aktar
   poll_common_attachment_form:
     label: Ekler
   poll_common_add_option:
@@ -3859,3 +3861,16 @@ tr:
     aliases_deleted: 1 e-posta takma adı silindi | %{count} e-posta takma adı silindi
   batch_people:
     select_person: Kişi seç
+  poll_export_modal:
+    results_title: Sonuçları dışa aktar
+    voter_roll_title: Seçmen listesini dışa aktar
+    voter_roll_intro: Oy kullanabilecek seçmenleri ve ayarlanmış oy ağırlıklarını indirin. Bu dışa aktarma hiçbir zaman oy kullanma durumunu veya oy tercihlerini içermez.
+    as_xlsx: E-tablo (XLSX)
+    as_csv: E-tablo (CSV)
+    as_blt: Oy pusulaları (BLT)
+    results_xlsx_description: Excel veya Google E-Tablolar için hazır, ayrı Anket, Seçenekler ve Oylar veya Seçmenler sayfalarını içeren çalışma kitabı
+    results_csv_description: Anket özetini, seçenek sonuçlarını ve oyları veya seçmen listesini içeren düz metin CSV
+    results_blt_description: Bağımsız STV yeniden sayımı için seçmen kimlikleri olmadan gruplanmış aday sıralamaları
+    voter_roll_xlsx_description: Excel veya Google E-Tablolar'da oylama öncesi inceleme için Anket ayarları ve oy kullanabilecek Seçmenler sayfalarını içeren çalışma kitabı
+    voter_roll_csv_description: Anket ayarlarını, oy kullanabilecek seçmenleri ve ayarlanmış oy ağırlıklarını listeleyen düz metin CSV
+    manual_link_suffix: doğrulama adımları için kullanıcı kılavuzunda

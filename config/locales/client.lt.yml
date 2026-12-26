@@ -2684,6 +2684,8 @@ lt:
     default_templates_info: Tai tavo grupės apklausų šablonai. Spustelėk vieną, kad pradėtum balsavimą, arba redaguok šabloną pagal savo grupės procesą.
     default_templates_gallery_info: "„Loomio“ siūlo daugiau balsavimo būdų – naršyk Apklausų šablonų galerijoje, kad juos išbandytum ar pridėtum."
     save_poll_as_template_hint: Nustatymai ir parinktys nukopijuoti iš tavo apklausos. Suteik šablonui bendrą pavadinimą ir pakeisk tam sprendimui būdingas detales.
+    export_results: Eksportuoti rezultatus
+    export_voters: Eksportuoti balsuotojų sąrašą
   poll_common_attachment_form:
     label: Priedai
   poll_common_add_option:
@@ -3811,3 +3813,16 @@ lt:
     aliases_deleted: 'Ištrintas 1 el. pašto slapyvardis | Ištrinta el. pašto slapyvardžių: %{count}'
   batch_people:
     select_person: Pasirinkti asmenį
+  poll_export_modal:
+    results_title: Eksportuoti rezultatus
+    voter_roll_title: Eksportuoti balsuotojų sąrašą
+    voter_roll_intro: Atsisiųsk teisę balsuoti turinčių balsuotojų sąrašą ir jų nustatytus balso svorius. Šiame eksporte niekada nėra balsavimo būsenos ar biuletenio pasirinkimų.
+    as_xlsx: Skaičiuoklė (XLSX)
+    as_csv: Skaičiuoklė (CSV)
+    as_blt: Biuleteniai (BLT)
+    results_xlsx_description: Darbaknygė su atskirais „Apklausa“, „Parinktys“ ir „Balsai“ arba „Balsuotojai“ lapais, paruošta „Excel“ arba „Google Sheets“
+    results_csv_description: Paprastojo teksto CSV failas su apklausos suvestine, parinkčių rezultatais ir balsų arba balsuotojų sąrašu
+    results_blt_description: Sugrupuoti kandidatų reitingai be balsuotojų tapatybių, skirti nepriklausomam STV perskaičiavimui
+    voter_roll_xlsx_description: Darbaknygė su apklausos nustatymų ir teisę balsuoti turinčių balsuotojų lapais peržiūrai prieš balsavimą „Excel“ arba „Google Sheets“
+    voter_roll_csv_description: Paprastojo teksto CSV failas su apklausos nustatymais, teisę balsuoti turinčiais balsuotojais ir nustatytais balso svoriais
+    manual_link_suffix: naudotojo vadove, kur rasi patikrinimo veiksmus

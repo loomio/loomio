@@ -2684,6 +2684,8 @@ cs:
     default_templates_info: Toto jsou šablony anket tvé skupiny. Kliknutím na některou zahájíš hlasování, nebo šablonu uprav podle procesu své skupiny.
     default_templates_gallery_info: V Loomio existuje více způsobů hlasování — projdi Galerii šablon anket a vyzkoušej je nebo je přidej.
     save_poll_as_template_hint: Nastavení a možnosti byly zkopírovány z tvé ankety. Dej šabloně obecný název a nahraď údaje specifické pro dané rozhodnutí.
+    export_results: Exportovat výsledky
+    export_voters: Exportovat seznam hlasujících
   poll_common_attachment_form:
     label: Přílohy
   poll_common_add_option:
@@ -3811,3 +3813,16 @@ cs:
     aliases_deleted: 'Smazán 1 e-mailový alias | Smazané e-mailové aliasy: %{count}'
   batch_people:
     select_person: Vybrat osobu
+  poll_export_modal:
+    results_title: Exportovat výsledky
+    voter_roll_title: Exportovat seznam hlasujících
+    voter_roll_intro: Stáhni si seznam oprávněných hlasujících a jejich nastavené váhy hlasů. Tento export nikdy neobsahuje stav hlasování ani zvolené možnosti.
+    as_xlsx: Tabulka (XLSX)
+    as_csv: Tabulka (CSV)
+    as_blt: Hlasovací lístky (BLT)
+    results_xlsx_description: Sešit se samostatnými listy Anketa, Možnosti a Hlasy nebo Hlasující pro Excel nebo Tabulky Google
+    results_csv_description: Prostý text CSV s přehledem ankety, výsledky možností a hlasy nebo seznamem hlasujících
+    results_blt_description: Seskupená pořadí kandidátů bez identit hlasujících pro nezávislé přepočítání STV
+    voter_roll_xlsx_description: Sešit s listy nastavení Ankety a oprávněných Hlasujících pro kontrolu před hlasováním v Excelu nebo Tabulkách Google
+    voter_roll_csv_description: Prostý text CSV s nastavením ankety, oprávněnými hlasujícími a nastavenými vahami hlasů
+    manual_link_suffix: v uživatelské příručce pro postup ověření

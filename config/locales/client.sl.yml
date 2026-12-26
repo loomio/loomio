@@ -2290,6 +2290,8 @@ sl:
     poll_template_gallery_hint: Izbira predloge za začetek ankete ali dodajanje kopije v vašo skupino za prilagoditev
     poll_template_gallery_use_hint: Izbira predloge za začetek ankete
     save_poll_as_template_hint: Nastavitve in možnosti so kopirane iz vaše ankete. Predlogi dajte ime za večkratno uporabo in zamenjajte podrobnosti, značilne za to odločitev.
+    export_results: Izvozite rezultate
+    export_voters: Izvozite seznam volivcev
   poll_common_attachment_form:
     label: Priloge
   poll_common_add_option:
@@ -3862,3 +3864,16 @@ sl:
     aliases_deleted: Izbrisan 1 e-poštni vzdevek | Izbrisanih %{count} e-poštnih vzdevkov
   batch_people:
     select_person: Izberite osebo
+  poll_export_modal:
+    results_title: Izvozite rezultate
+    voter_roll_title: Izvozite seznam volivcev
+    voter_roll_intro: Prenesite upravičene volivce in njihove nastavljene teže glasov. Ta izvoz nikoli ne vključuje stanja glasovanja ali izbir na glasovnici.
+    as_xlsx: Preglednica (XLSX)
+    as_csv: Preglednica (CSV)
+    as_blt: Glasovnice (BLT)
+    results_xlsx_description: Delovni zvezek z ločenimi listi Anketa, Možnosti in Glasovi ali Volivci, pripravljen za Excel ali Google Preglednice
+    results_csv_description: Navadno besedilo CSV s povzetkom ankete, rezultati možnosti in glasovi ali seznamom volivcev
+    results_blt_description: Združene razvrstitve kandidatov brez identitet volivcev za neodvisno ponovno štetje STV
+    voter_roll_xlsx_description: Delovni zvezek z listoma za nastavitve ankete in upravičene volivce za pregled pred glasovanjem v Excelu ali Google Preglednicah
+    voter_roll_csv_description: Navadno besedilo CSV z nastavitvami ankete, upravičenimi volivci in nastavljenimi težami glasov
+    manual_link_suffix: v uporabniškem priročniku za korake preverjanja

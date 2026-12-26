@@ -1,29 +1,29 @@
 ---
 sections:
   introduction: 6d86b14bb22d38f7
-  before-voting-opens: ffdfe2ac095a6e45
+  before-voting-opens: 6e862fda91c88605
   who-can-audit: c52a5739e25323a3
   scope-of-audit: 0fbf2477c62a6e0e
-  auditing-tools: f4c2176808e3c084
-  checking-eligibility-and-weights: 20a861e997653f66
+  auditing-tools: 73716a88edc8134b
+  checking-eligibility-and-weights: 0f97ce697e4741e4
   reconciling-totals: 4e22e8592cffd52f
-  checking-the-vote-count: 2a39ef42f694d38a
+  checking-the-vote-count: bca3333a05230f5c
 generated:
   introduction: acc9fc354ae9a454
-  before-voting-opens: 45fb7b818204cd23
+  before-voting-opens: dda9e6d03b92b228
   who-can-audit: 6e28a07ae0b90de7
   scope-of-audit: 027f70d028ff006f
-  auditing-tools: 8a598956c81b8faa
-  checking-eligibility-and-weights: 31a5af30e7734dc6
+  auditing-tools: '022499cca3a91bc5'
+  checking-eligibility-and-weights: 2f0c1602c3d80b26
   reconciling-totals: a9d750c0bba33ac2
-  checking-the-vote-count: dd164ccb6ccebc3a
+  checking-the-vote-count: 22bcfcfc804e16c8
 title: Auditar los resultados de una encuesta
 title_source: e2e498696f185576
 title_generated: 1158146eb956b3aa
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-26'
-source_revision: 5c39f72fd7faee2917533a217b82ef817371e78f
+source_revision: 91894722aa3afead977454fbe8ace22bc9db91c8
 source_file: docs/help/en/user_manual/polls/auditing_results/index.md
 ---
 
@@ -49,11 +49,11 @@ Hasta dónde puede llegar una auditoría depende de si la encuesta es nominal o 
 La mayoría de las auditorías utilizan dos lugares en Loomio —la página **Votos** y las exportaciones de hojas de cálculo de la encuesta—, junto con dos exportaciones opcionales para la revisión previa a la votación y las elecciones STV:
 
 - **La página Votos (`View votes`):** Muestra los totales emitidos, votados y sin votar (incluidos los totales de peso del voto en las encuestas ponderadas), enumera a cada votante con derecho a voto junto con quién lo invitó y cuándo se unió, marca a cualquier persona añadida tras abrir la votación (**Añadido tras abrir**) y te permite buscar o filtrar por **Votó** y **No votó**.
-- **Exportaciones de hojas de cálculo (`XLSX` y `CSV`):** Disponibles desde **Ver votos** o el menú de la encuesta después de que se cierre la votación (o mientras los resultados sean visibles en las encuestas nominales). Cada archivo contiene tres secciones u hojas: **Encuesta** (configuración, horas de apertura y cierre, quórum y totales emitidos, votados y sin votar), **Opciones** (los resultados calculados) y **Votos** (encuestas nominales) o **Votantes** (encuestas anónimas cerradas) para que puedas comprobar las sumas directamente en Excel o Google Sheets.
-- **Exportación de la lista de votantes previa a la votación (`XLSX` y `CSV`):** Disponible para los admins de la encuesta en **Gestionar a los votantes** antes de que se cierre la encuesta, para que una persona escrutadora o un segundo administrador pueda revisar los votantes con derecho a voto y los pesos del voto configurados antes de que comience la votación. Nunca incluye si alguien ha votado ni ningún resultado.
-- **Exportación de papeletas BLT (solo Elección / STV):** Disponible desde **Ver votos** o el menú de la encuesta después de que se cierre una elección STV. Muestra las clasificaciones de candidatos agrupadas sin identidades de votantes para que cualquiera pueda hacer un recuento de la elección en una herramienta independiente de conteo STV.
+- **Exportaciones de hojas de cálculo (`XLSX` y `CSV`):** Disponibles mediante **Exportar resultados** en **Ver votos** o en el menú **...** de la encuesta después de que se cierre la votación (o mientras los resultados sean visibles en las encuestas nominales). Cada archivo contiene tres secciones u hojas: **Encuesta** (configuración, horas de apertura y cierre, quórum y totales emitidos, votados y sin votar), **Opciones** (los resultados calculados) y **Votos** (encuestas nominales) o **Votantes** (encuestas anónimas cerradas) para que puedas comprobar las sumas directamente en Excel o Google Sheets.
+- **Exportación de la lista de votantes previa a la votación (`XLSX` y `CSV`):** Disponible para los admins de la encuesta mediante **Exportar lista de votantes** en el menú **...** de la encuesta en encuestas anónimas o ponderadas antes de que se abran los resultados, para que una persona escrutadora o un segundo administrador pueda revisar los votantes con derecho a voto y los pesos del voto configurados antes de que comience la votación. Nunca incluye si alguien ha votado ni ningún resultado.
+- **Exportación de papeletas BLT (solo Elección / STV):** Disponible mediante **Exportar resultados** en **Ver votos** o en el menú **...** de la encuesta después de que se cierre una elección STV. Muestra las clasificaciones de candidatos agrupadas sin identidades de votantes para que cualquiera pueda hacer un recuento de la elección en una herramienta independiente de conteo STV.
 
-![Tarjeta de una encuesta ponderada cerrada con Ver votos y el menú de exportación resaltados](poll-audit-entry.png)
+![Tarjeta de una encuesta ponderada cerrada con Ver votos y Exportar resultados resaltados en el menú de la encuesta](poll-audit-entry.png)
 
 <!-- translation-section: who-can-audit -->
 
@@ -72,12 +72,12 @@ Cualquier persona que pueda ver los resultados de una encuesta cerrada puede abr
 Para votaciones formales, comités o asambleas generales anuales, prepara y guarda la lista de votantes antes de que empiece la votación:
 
 1. Crea la encuesta y elige **Guardar como borrador (abrir después)** o programa una hora de apertura futura en el paso 3 (**Apertura y cierre**).
-2. Abre **Gestionar a los votantes** para comprobar los votantes con derecho a voto y ajustar cualquier peso del voto individual.
-3. Selecciona **Exportar lista de votantes (XLSX)** o **Exportar lista de votantes (CSV)** para guardar una copia de los votantes con derecho a voto y sus pesos configurados antes de que comience la votación.
+2. Abre **Gestionar a los votantes** para comprobar los votantes con derecho a voto, ajustar cualquier peso del voto individual y confirmar el peso total del voto emitido.
+3. Abre el menú **...** de la encuesta, selecciona **Exportar lista de votantes** y descarga el archivo **XLSX** o **CSV** para guardar una copia de los votantes con derecho a voto y sus pesos configurados antes de que comience la votación.
 4. Pide a una persona escrutadora o a un segundo administrador que revise la lista exportada y confirme el peso total del voto emitido.
 5. Abre la votación cuando haya acuerdo sobre la lista.
 
-![El cuadro de diálogo Gestionar a los votantes antes de que se abra la votación, donde se muestran el peso total del voto y los botones para exportar la lista de votantes](pre-vote-voter-roll.png)
+![El cuadro de diálogo Exportar lista de votantes que muestra las opciones de descarga en XLSX y CSV para la revisión previa a la votación](pre-vote-voter-roll.png)
 
 En las encuestas anónimas, el anonimato, la votación ponderada, la eliminación de votantes y los pesos del voto existentes se bloquean de forma permanente en cuanto se abre la votación. Los admins pueden seguir añadiendo votantes mientras la votación está abierta y pueden exportar la lista de votantes actual en cualquier momento antes del cierre; la lista de votantes previa al cierre nunca incluye si alguien ha votado ni ningún resultado.
 
@@ -93,7 +93,7 @@ Abre **Ver votos** o descarga la exportación en **XLSX** (o **CSV**) de la encu
 - Revisa a cualquier persona marcada como **Añadido tras abrir** (`added_after_open = TRUE` en la exportación) para confirmar que las incorporaciones tardías eran esperadas.
 - En las encuestas ponderadas, confirma el `vote_weight` de cada votante. Si exportaste una lista de votantes previa a la votación antes de que se abriera, compárala con la exportación de cierre para confirmar que los pesos de los votantes existentes no cambiaron.
 
-![La página Votos de una encuesta anónima ponderada cerrada que muestra los totales emitidos, votados y sin votar, los botones de exportación, los pesos del voto bloqueados y una insignia de Añadido tras abrir](votes-page-audit.png)
+![La página Votos de una encuesta anónima ponderada cerrada que muestra los totales emitidos, votados y sin votar, Exportar resultados, los pesos del voto bloqueados y una insignia de Añadido tras abrir](votes-page-audit.png)
 
 <!-- translation-section: reconciling-totals -->
 
@@ -134,7 +134,7 @@ Siguiendo con el ejemplo ponderado anterior, si `vote_weight_cast` es `4` en una
 
 Las encuestas de [Elección (STV)](/en/user_manual/polls/stv) son siempre no ponderadas y se pueden volver a contar de forma independiente a partir de las papeletas exportadas:
 
-1. Descarga la exportación **BLT** desde **Ver votos** o desde el menú de la encuesta. El archivo BLT enumera las clasificaciones de candidatos agrupadas por patrón idéntico con recuentos de papeletas, sin identidades de votantes, identificadores de papeletas ni orden de envío.
+1. Selecciona **Exportar resultados** en **Ver votos** o en el menú **...** de la encuesta y descarga la exportación **BLT**. El archivo BLT enumera las clasificaciones de candidatos agrupadas por patrón idéntico con recuentos de papeletas, sin identidades de votantes, identificadores de papeletas ni orden de envío.
 2. Confirma que la suma de los recuentos de papeletas en el archivo BLT es igual a `vote_count_cast` en la hoja **Encuesta**.
 3. Carga el archivo BLT en una herramienta independiente de conteo STV configurada con los mismos puestos, método de recuento (Scottish STV o Meek STV) y cuota (Droop o Hare) para verificar los candidatos elegidos y las transferencias ronda por ronda.
 

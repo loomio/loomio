@@ -2332,6 +2332,8 @@ fr:
     default_templates_info: Voici les modèles de sondage de votre groupe. Cliquez sur un modèle pour lancer un vote, ou modifiez-le pour l'adapter au processus de votre groupe.
     default_templates_gallery_info: Il existe d'autres façons de voter sur Loomio — parcourez la Galerie de modèles de sondage pour les essayer ou les ajouter.
     save_poll_as_template_hint: Les paramètres et les options ont été copiés depuis votre sondage. Donnez un nom réutilisable au modèle et remplacez les détails propres à cette décision.
+    export_results: Exporter les résultats
+    export_voters: Exporter la liste des électeurs
   poll_common_attachment_form:
     label: Pièces jointes
   poll_common_add_option:
@@ -3907,3 +3909,16 @@ fr:
     aliases_deleted: 1 alias e-mail supprimé | %{count} alias e-mail supprimés
   batch_people:
     select_person: Sélectionner la personne
+  poll_export_modal:
+    results_title: Exporter les résultats
+    voter_roll_title: Exporter la liste des électeurs
+    voter_roll_intro: Téléchargez les électeurs éligibles et le poids configuré de leur vote. Cet export n'inclut jamais le statut de vote ni les choix de vote.
+    as_xlsx: Tableur (XLSX)
+    as_csv: Tableur (CSV)
+    as_blt: Bulletins (BLT)
+    results_xlsx_description: Classeur avec des feuilles distinctes Sondage, Options et Votes ou Électeurs, prêt pour Excel ou Google Sheets
+    results_csv_description: Fichier CSV en texte brut contenant le résumé du sondage, les résultats par option et les votes ou la liste des électeurs
+    results_blt_description: Classements de candidats regroupés sans identité des électeurs pour un recomptage STV indépendant
+    voter_roll_xlsx_description: Classeur avec les feuilles Paramètres du sondage et Électeurs éligibles pour vérification avant le vote dans Excel ou Google Sheets
+    voter_roll_csv_description: Fichier CSV en texte brut listant les paramètres du sondage, les électeurs éligibles et le poids configuré des votes
+    manual_link_suffix: dans le manuel d'utilisation pour les étapes de vérification
