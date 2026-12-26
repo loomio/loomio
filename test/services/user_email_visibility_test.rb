@@ -109,22 +109,29 @@ class UserEmailVisibilityTest < ActiveSupport::TestCase
     assert_empty UserEmailVisibility.search_users("ver.inv.#{hex}", actor: @moderator)
   end
 
-  test "lazy_visible_user_ids defers queries until another user is checked" do
+  test "lazy_visible_user_ids defers queries until another user is checked and skips queries for non-admins with verified loaded users" do
     queries = []
     subscriber = ActiveSupport::Notifications.subscribe("sql.active_record") do |_name, _started, _finished, _id, payload|
       queries << payload[:sql] unless payload[:name].in?([ "SCHEMA", "TRANSACTION" ]) || payload[:cached]
     end
 
-    lazy = UserEmailVisibility.lazy_visible_user_ids(
+    lazy_admin = UserEmailVisibility.lazy_visible_user_ids(
       actor: @admin,
       user_ids: [ @admin.id, @member.id ],
       users: [ @admin, @member ]
     )
     assert_empty queries
-
-    assert lazy.include?(@member.id)
+    assert lazy_admin.include?(@member.id)
     assert_not_empty queries
-    refute queries.any? { |sql| sql.include?('FROM "users"') }, "expected no users table query when loaded users are provided"
+
+    queries.clear
+    visible = UserEmailVisibility.visible_user_ids(
+      actor: @member,
+      user_ids: [ @member.id, @admin.id ],
+      users: [ @member, @admin ]
+    )
+    assert_equal Set[ @member.id ], visible
+    refute queries.any? { |sql| sql.include?('FROM "users"') }, "expected no users query for non-admin with verified loaded users"
   ensure
     ActiveSupport::Notifications.unsubscribe(subscriber) if subscriber
   end

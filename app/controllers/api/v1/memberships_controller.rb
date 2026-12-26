@@ -243,7 +243,12 @@ class Api::V1::MembershipsController < Api::V1::RestfulController
     rows = page_collection_bounded(memberships.includes(user: {uploaded_avatar_attachment: :blob})
       .order('users.name, memberships.id')).map do |membership|
         user = membership.user
-        email = UserEmailVisibility.membership_email_disclosable_to_group_admin?(membership: membership, user: user) ? user.email : nil
+        email = UserEmailVisibility.visible_for_membership?(
+          membership: membership,
+          user: user,
+          actor_id: current_user.id,
+          admin_group_ids: [ group.id ]
+        ) ? user.email : nil
         {
           id: membership.id,
           user_id: user.id,
