@@ -80,22 +80,32 @@ class UserEmailVisibilityTest < ActiveSupport::TestCase
     assert_includes UserEmailVisibility.search_users(peer_other_group.email.upcase, actor: @admin, exact_email_allowed: true).pluck(:id), peer_other_group.id
   end
 
-  test "moderators and non-admin inviters cannot reveal peer or placeholder emails via inviter_id" do
+  test "non-admin inviters see only unnamed unverified topic guests they invited, not membership invitees or named users" do
     hex = SecureRandom.hex(4)
     verified_invitee = create_user!("Verified Invitee #{hex}", "ver.inv.#{hex}@example.test", verified: true)
-    unverified_invitee = create_user!("Unverified Invitee #{hex}", "unv.inv.#{hex}@example.test", verified: false)
-    unverified_guest = create_user!("Unverified Guest #{hex}", "unv.guest.#{hex}@example.test", verified: false)
+    unverified_member_invitee = create_user!(nil, "unv.mem.#{hex}@example.test", verified: false)
+    named_unverified_guest = create_user!("Named Unverified #{hex}", "named.guest.#{hex}@example.test", verified: false)
+    unnamed_unverified_guest = create_user!(nil, "unnamed.guest.#{hex}@example.test", verified: false)
 
     Membership.create!(group: @group, user: verified_invitee, inviter: @moderator, accepted_at: nil)
-    Membership.create!(group: @group, user: unverified_invitee, inviter: @moderator, accepted_at: nil)
-    topics(:direct_topic).add_guest!(unverified_guest, @moderator)
+    Membership.create!(group: @group, user: unverified_member_invitee, inviter: @moderator, accepted_at: nil)
+    topics(:direct_topic).add_guest!(named_unverified_guest, @moderator)
+    topics(:direct_topic).add_guest!(unnamed_unverified_guest, @moderator)
 
-    candidate_ids = [ @moderator.id, @admin.id, verified_invitee.id, unverified_invitee.id, unverified_guest.id ]
+    candidate_ids = [
+      @moderator.id,
+      @admin.id,
+      verified_invitee.id,
+      unverified_member_invitee.id,
+      named_unverified_guest.id,
+      unnamed_unverified_guest.id
+    ]
     visible = UserEmailVisibility.visible_user_ids(actor: @moderator, user_ids: candidate_ids)
 
-    assert_equal Set[ @moderator.id ], visible
-    assert_empty UserEmailVisibility.search_users("unv.inv.#{hex}", actor: @moderator)
-    assert_empty UserEmailVisibility.search_users("unv.guest.#{hex}", actor: @moderator)
+    assert_equal Set[ @moderator.id, unnamed_unverified_guest.id ], visible
+    assert_includes UserEmailVisibility.search_users("unnamed.guest.#{hex}", actor: @moderator).pluck(:id), unnamed_unverified_guest.id
+    assert_empty UserEmailVisibility.search_users("unv.mem.#{hex}", actor: @moderator)
+    assert_empty UserEmailVisibility.search_users("named.guest.#{hex}", actor: @moderator)
     assert_empty UserEmailVisibility.search_users("ver.inv.#{hex}", actor: @moderator)
   end
 

@@ -70,8 +70,8 @@ class Api::V1::TopicReadersControllerTest < ActionController::TestCase
     refute serialized.fetch(users(:former_member_guest).id).key?('email')
     refute_includes response.body, "\"#{users(:guest_loud).email}\""
 
-    # Direct thread creator cannot expose a verified co-member's or an unverified pending invitee's email
-    # by adding them to a direct thread.
+    # Direct thread creator cannot expose a verified co-member's email by adding them via user_id,
+    # while still seeing an unnamed unverified guest they invited by email.
     hex = SecureRandom.hex(4)
     verified_peer = User.create!(
       name: "Peer Reader #{hex}",
@@ -80,12 +80,12 @@ class Api::V1::TopicReadersControllerTest < ActionController::TestCase
       email_verified: true
     )
     unverified_guest = User.create!(
+      name: nil,
       email: "unverified.guest.#{hex}@example.org",
       username: "unvguest#{hex}",
       email_verified: false
     )
     @group.add_member!(verified_peer, inviter: @admin)
-    Membership.create!(group: @group, user: unverified_guest, inviter: @admin, accepted_at: nil)
     direct = DiscussionService.create(params: { title: "Direct reader test #{hex}" }, actor: @user)
     direct.topic.add_guest!(verified_peer, @user)
     direct.topic.add_guest!(unverified_guest, @user)
@@ -95,14 +95,11 @@ class Api::V1::TopicReadersControllerTest < ActionController::TestCase
     assert_response :success
     direct_users = response.parsed_body.fetch('users').index_by { |user| user.fetch('id') }
     refute direct_users.fetch(verified_peer.id).key?('email')
-    refute direct_users.fetch(unverified_guest.id).key?('email')
-    refute_includes response.body, unverified_guest.email
+    assert_equal unverified_guest.email, direct_users.fetch(unverified_guest.id).fetch('email')
 
-    [ "peer.reader.#{hex}", "unverified.guest.#{hex}" ].each do |probe|
-      get :index, params: {topic_id: direct.topic_id, query: probe}
-      assert_response :success
-      assert_empty response.parsed_body.fetch('topic_readers')
-    end
+    get :index, params: {topic_id: direct.topic_id, query: "peer.reader.#{hex}"}
+    assert_response :success
+    assert_empty response.parsed_body.fetch('topic_readers')
   end
 
   test "index does not reveal private thread members to an unrelated user" do

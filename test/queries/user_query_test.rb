@@ -170,4 +170,17 @@ class UserQueryTest < ActiveSupport::TestCase
     assert_empty UserQuery.invitable_search(model: nil, actor: actor, q: guest.username, exclude_user_ids: [guest.id])
     assert_empty UserQuery.invitable_search(model: nil, actor: actor, q: users(:inactive_member_loud).username)
   end
+
+  test "invitation discovery excludes pending unaccepted group members" do
+    pending_member = User.create!(
+      name: nil,
+      email: "pending-#{SecureRandom.hex(4)}@example.com",
+      username: "pending#{SecureRandom.hex(4)}",
+      email_verified: false
+    )
+    Membership.create!(group: @other_group, user: pending_member, accepted_at: nil)
+
+    assert_empty UserQuery.invitable_user_ids(model: nil, actor: @actor, user_ids: [ pending_member.id ])
+    assert_empty UserQuery.invitable_search(model: nil, actor: @actor, q: pending_member.username)
+  end
 end

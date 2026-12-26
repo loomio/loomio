@@ -2,11 +2,16 @@
 # prefix-search. Email visibility is scoped per target user rather than granted
 # as a blanket controller flag for an entire response.
 #
-# An actor may see a target user's email when either of these holds:
+# An actor may see a target user's email when any of these holds:
 # 1. Target is the actor themselves.
 # 2. Target has an active membership in a group the actor administers
 #    (memberships.admin = true, excluding moderators and discarded groups)
 #    that is accepted, or belongs to an unverified invitee (email_verified = false).
+# 3. Target is an unnamed, unverified placeholder invited by the actor as an
+#    active thread/poll guest (TopicReader with guest = true and inviter_id = actor.id).
+#    Because UserQuery.relations and cross-group NotificationAudienceService
+#    exclude pending memberships, an actor can only become inviter_id on an
+#    unnamed unverified guest by supplying their email address.
 class UserEmailVisibility
   # Defers the visibility query until a serializer actually checks a user other
   # than the current user, avoiding database queries on hot paths like voting.
@@ -44,25 +49,36 @@ class UserEmailVisibility
     return visible if other_ids.empty?
 
     admin_group_ids = actor.adminable_group_ids
-    return visible if admin_group_ids.empty?
-
-    visible.merge(
-      Membership.active.accepted
-                .where(group_id: admin_group_ids, user_id: other_ids)
-                .distinct.pluck(:user_id)
-    )
+    if admin_group_ids.any?
+      visible.merge(
+        Membership.active.accepted
+                  .where(group_id: admin_group_ids, user_id: other_ids)
+                  .distinct.pluck(:user_id)
+      )
+    end
 
     remaining_ids = other_ids - visible.to_a
     return visible if remaining_ids.empty?
 
-    unverified_ids = unverified_user_ids(remaining_ids, users: users)
+    unverified_ids, nameless_unverified_ids = classify_unverified_user_ids(remaining_ids, users: users)
     return visible if unverified_ids.empty?
 
-    visible.merge(
-      Membership.active
-                .where(group_id: admin_group_ids, user_id: unverified_ids)
-                .distinct.pluck(:user_id)
-    )
+    if admin_group_ids.any?
+      visible.merge(
+        Membership.active
+                  .where(group_id: admin_group_ids, user_id: unverified_ids)
+                  .distinct.pluck(:user_id)
+      )
+    end
+
+    guest_candidate_ids = nameless_unverified_ids - visible.to_a
+    if guest_candidate_ids.any?
+      visible.merge(
+        TopicReader.active.guests
+                   .where(inviter_id: actor.id, user_id: guest_candidate_ids)
+                   .distinct.pluck(:user_id)
+      )
+    end
 
     visible
   end
@@ -95,9 +111,32 @@ class UserEmailVisibility
     ]
 
     if actor&.is_logged_in?
-      visibility_sql, visibility_bindings = prefix_visibility_sql(actor: actor, admin_group_ids: admin_group_ids)
-      clauses << "(users.email ilike :first AND (#{visibility_sql}))"
-      bindings.merge!(visibility_bindings)
+      admin_group_ids = actor.adminable_group_ids if admin_group_ids.nil?
+      bindings[:ev_actor_id] = actor.id
+      clauses << "(users.email ilike :first AND users.id = :ev_actor_id)"
+
+      if admin_group_ids.any?
+        bindings[:ev_admin_group_ids] = admin_group_ids
+        clauses << <<~SQL.squish
+          (users.email ilike :first AND EXISTS (
+            SELECT 1 FROM memberships ev_m
+            WHERE ev_m.user_id = users.id
+              AND ev_m.revoked_at IS NULL
+              AND ev_m.group_id IN (:ev_admin_group_ids)
+              AND (ev_m.accepted_at IS NOT NULL OR users.email_verified = FALSE)
+          ))
+        SQL
+      end
+
+      clauses << <<~SQL.squish
+        (users.email ilike :first AND users.email_verified = FALSE AND (users.name IS NULL OR users.name = '') AND EXISTS (
+          SELECT 1 FROM topic_readers ev_tr
+          WHERE ev_tr.user_id = users.id
+            AND ev_tr.revoked_at IS NULL
+            AND ev_tr.guest = TRUE
+            AND ev_tr.inviter_id = :ev_actor_id
+        ))
+      SQL
 
       exact_email = query.to_s.strip
       if exact_email_allowed && exact_email.include?("@")
@@ -109,43 +148,35 @@ class UserEmailVisibility
     scope.where(clauses.join(" OR "), bindings)
   end
 
-  def self.prefix_visibility_sql(actor:, admin_group_ids: nil)
-    branches = [ "users.id = :ev_actor_id" ]
-    bindings = { ev_actor_id: actor.id }
-
-    admin_group_ids = actor.adminable_group_ids if admin_group_ids.nil?
-    if admin_group_ids.any?
-      branches << <<~SQL.squish
-        EXISTS (
-          SELECT 1 FROM memberships ev_m
-          WHERE ev_m.user_id = users.id
-            AND ev_m.revoked_at IS NULL
-            AND ev_m.group_id IN (:ev_admin_group_ids)
-            AND (ev_m.accepted_at IS NOT NULL OR users.email_verified = FALSE)
-        )
-      SQL
-      bindings[:ev_admin_group_ids] = admin_group_ids
+  def self.classify_unverified_user_ids(candidate_ids, users:)
+    if users.nil?
+      rows = User.unverified.where(id: candidate_ids).pluck(:id, :name)
+      unverified_ids = rows.map(&:first)
+      nameless_ids = rows.filter_map { |id, name| id if name.blank? }
+      return [ unverified_ids, nameless_ids ]
     end
 
-    [ branches.join(" OR "), bindings ]
-  end
-  private_class_method :prefix_visibility_sql
-
-  def self.unverified_user_ids(candidate_ids, users:)
-    return User.unverified.where(id: candidate_ids).pluck(:id) if users.nil?
-
     users_by_id = Array(users).index_by(&:id)
-    unverified = []
+    unverified_ids = []
+    nameless_ids = []
     missing_ids = []
     candidate_ids.each do |id|
       if (user = users_by_id[id])
-        unverified << id unless user.email_verified?
+        next if user.email_verified?
+
+        unverified_ids << id
+        nameless_ids << id if user[:name].blank?
       else
         missing_ids << id
       end
     end
-    unverified.concat(User.unverified.where(id: missing_ids).pluck(:id)) if missing_ids.any?
-    unverified
+    if missing_ids.any?
+      User.unverified.where(id: missing_ids).pluck(:id, :name).each do |id, name|
+        unverified_ids << id
+        nameless_ids << id if name.blank?
+      end
+    end
+    [ unverified_ids, nameless_ids ]
   end
-  private_class_method :unverified_user_ids
+  private_class_method :classify_unverified_user_ids
 end

@@ -1723,10 +1723,18 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
     assert_response :success
     refute_includes response.body, victim.email
     refute_includes response.body, unverified_pending.email
+    refute direct_discussion.topic.topic_readers.exists?(user_id: unverified_pending.id)
 
     post :create, params: { poll_id: direct_poll.id, recipient_user_ids: [ unverified_pending.id ], notify_recipients: false }
     assert_response :success
     refute_includes response.body, unverified_pending.email
+    refute direct_poll.topic.topic_readers.exists?(user_id: unverified_pending.id)
+
+    # Inviting a brand-new guest by email still returns their email to the inviter.
+    new_guest_email = "new.direct.guest.#{hex}@example.org"
+    post :create, params: { poll_id: direct_poll.id, recipient_emails: [ new_guest_email ] }
+    assert_response :success
+    assert_includes response.body, new_guest_email
   end
 
   test "subgroup admin search and audience do not expose parent group member emails" do
