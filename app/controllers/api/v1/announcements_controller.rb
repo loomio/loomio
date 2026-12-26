@@ -68,11 +68,9 @@ class Api::V1::AnnouncementsController < Api::V1::RestfulController
       current_user.ability.authorize!(params[:existing_only].present? ? :remind : :add_voters, model)
     end
 
-    email = search_email_match_mode(model)
-
     # if target model has no groups, no discussions, then draw from users groups and guest threads
     self.collection = if params[:existing_only]
-      model.members.search(params[:q], email: email).limit(50)
+      model.members.search(params[:q]).limit(50)
     else
       excluded_user_ids = if model.is_a?(Poll) && params[:exclude_members].present?
         model.anonymous? ? model.anonymous_poll_voters.active.select(:voter_id) : model.stances.latest.select(:participant_id)
@@ -83,8 +81,7 @@ class Api::V1::AnnouncementsController < Api::V1::RestfulController
         model: model,
         actor: current_user,
         q: params[:q],
-        exclude_user_ids: excluded_user_ids,
-        email: email
+        exclude_user_ids: excluded_user_ids
       )
     end
     respond_with_collection serializer: AuthorSerializer, root: :users
@@ -93,7 +90,11 @@ class Api::V1::AnnouncementsController < Api::V1::RestfulController
   def create
     if target_model.is_a?(Group)
       self.collection = GroupService.invite(group: target_model, actor: current_user, params: params)
-      respond_with_collection serializer: MembershipSerializer, root: :memberships
+      respond_with_collection(
+        serializer: MembershipSerializer,
+        root: :memberships,
+        scope: default_scope(collection).merge(membership_email_group_ids: current_user.adminable_group_ids)
+      )
     elsif target_model.is_a?(Topic)
       notification = TopicService.invite(topic: target_model, actor: current_user, params: params)
       self.collection = TopicReader.where(topic_id: target_model.id, user_id: notification.recipient_user_ids)
@@ -270,33 +271,8 @@ class Api::V1::AnnouncementsController < Api::V1::RestfulController
     raise CanCan::AccessDenied unless allowed
   end
 
-  def current_user_is_admin?(model = target_model)
-    return false unless model && current_user.is_logged_in?
-
-    if model.respond_to?(:group_id) && model.group_id
-      model.group.admins.exists?(current_user.id)
-    elsif model.respond_to?(:admins)
-      model.admins.exists?(current_user.id)
-    else
-      false
-    end
-  end
-
-  def search_email_match_mode(model)
-    return :prefix if current_user_is_admin?(model)
-    return :exact if model.nil?
-
-    can_invite = current_user.can?(:invite_people, model) ||
-                 current_user.can?(:add_members, model) ||
-                 current_user.can?(:add_guests, model) ||
-                 (model.is_a?(Poll) && current_user.can?(:add_voters, model))
-    can_invite ? :exact : :none
-  end
-
   def default_scope(records = records_to_serialize)
-    super(records).merge(
-      include_email: current_user_is_admin?
-    )
+    with_visible_emails(super(records), records)
   end
 
   def authorize_model

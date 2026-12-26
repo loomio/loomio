@@ -25,9 +25,14 @@ class MembershipSerializer < ApplicationSerializer
   end
 
   def include_user_email?
-    scope && (
-      object.inviter_id == scope[:current_user_id] ||
-      Array(scope[:membership_email_group_ids]).include?(object.group_id)
+    return false unless scope
+
+    user = cache_fetch(:users_by_id, object.user_id) { object.user }
+    UserEmailVisibility.visible_for_membership?(
+      membership: object,
+      user: user,
+      actor_id: scope[:current_user_id],
+      admin_group_ids: scope[:membership_email_group_ids]
     )
   end
 

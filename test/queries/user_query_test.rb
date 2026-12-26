@@ -165,8 +165,9 @@ class UserQueryTest < ActiveSupport::TestCase
     actor = users(:member_normal)
     guest = users(:guest_quiet)
 
-    assert_equal [guest.id], UserQuery.invitable_search(model: nil, actor: actor, q: guest.email).pluck(:id)
-    assert_empty UserQuery.invitable_search(model: nil, actor: actor, q: guest.email, exclude_user_ids: [guest.id])
-    assert_empty UserQuery.invitable_search(model: nil, actor: actor, q: users(:inactive_member_loud).email)
+    assert_equal [guest.id], UserQuery.invitable_search(model: nil, actor: actor, q: guest.username).pluck(:id)
+    assert_empty UserQuery.invitable_search(model: nil, actor: actor, q: guest.email)
+    assert_empty UserQuery.invitable_search(model: nil, actor: actor, q: guest.username, exclude_user_ids: [guest.id])
+    assert_empty UserQuery.invitable_search(model: nil, actor: actor, q: users(:inactive_member_loud).username)
   end
 end

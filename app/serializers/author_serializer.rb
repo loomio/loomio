@@ -21,7 +21,8 @@ class AuthorSerializer < ApplicationSerializer
   end
 
   def include_email?
-    scope[:current_user_id] == object.id || scope[:include_email] || scope[:current_user_is_admin]
+    scope[:current_user_id] == object.id ||
+      (scope[:email_visible_user_ids]&.include?(object.id) == true)
   end
 
   def titles

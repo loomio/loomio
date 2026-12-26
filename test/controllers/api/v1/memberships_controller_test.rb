@@ -984,4 +984,66 @@ class Api::V1::MembershipsControllerTest < ActionController::TestCase
     assert_response :success
     assert_empty response.parsed_body.fetch("memberships")
   end
+
+  test "pending verified memberships hide email in directory, search, and weights until accepted" do
+    hex = SecureRandom.hex(4)
+    verified_invitee = User.create!(
+      name: "Pending Verified #{hex}",
+      username: "pendingver#{hex}",
+      email: "pending.ver.#{hex}@confidential.example.org",
+      email_verified: true
+    )
+    unverified_invitee = User.create!(
+      name: nil,
+      username: "pendingunv#{hex}",
+      email: "pending.unv.#{hex}@confidential.example.org",
+      email_verified: false
+    )
+    Membership.create!(group: @test_group, user: verified_invitee, inviter: @admin, accepted_at: nil)
+    Membership.create!(group: @test_group, user: unverified_invitee, inviter: @admin, accepted_at: nil)
+
+    sign_in @admin
+    get :index, params: { group_id: @test_group.id, user_xids: "#{verified_invitee.id}x#{unverified_invitee.id}" }
+    assert_response :success
+    by_user_id = response.parsed_body.fetch("memberships").index_by { |m| m["user_id"] }
+    refute by_user_id.fetch(verified_invitee.id).key?("user_email")
+    assert_equal unverified_invitee.email, by_user_id.fetch(unverified_invitee.id).fetch("user_email")
+
+    get :index, params: { group_id: @test_group.id, q: "pending.ver.#{hex}" }
+    assert_response :success
+    assert_empty response.parsed_body.fetch("memberships")
+
+    get :index, params: { group_id: @test_group.id, q: "pending.unv.#{hex}" }
+    assert_response :success
+    assert_equal [ unverified_invitee.id ], response.parsed_body.fetch("memberships").pluck("user_id")
+
+    get :weights, params: { group_id: @test_group.id, q: "Pending Verified #{hex}" }
+    assert_response :success
+    weight_row = response.parsed_body.fetch("memberships").find { |m| m["user_id"] == verified_invitee.id }
+    assert_not_nil weight_row
+    assert_nil weight_row.fetch("email")
+
+    get :weights, params: { group_id: @test_group.id, q: "pending.ver.#{hex}" }
+    assert_response :success
+    assert_empty response.parsed_body.fetch("memberships")
+
+    # Non-admin inviter does not see emails of pending unverified invitees or accepted invitees they invited.
+    accepted_invitee = User.create!(
+      name: "Accepted Invitee #{hex}",
+      username: "accinv#{hex}",
+      email: "acc.inv.#{hex}@confidential.example.org",
+      email_verified: true
+    )
+    Membership.create!(group: @test_group, user: accepted_invitee, inviter: @user, accepted_at: Time.current)
+    @test_group.membership_for(unverified_invitee).update!(inviter: @user)
+
+    sign_in @user
+    get :index, params: { group_id: @test_group.id, user_xids: "#{unverified_invitee.id}x#{accepted_invitee.id}" }
+    assert_response :success
+    by_user_id_non_admin = response.parsed_body.fetch("memberships").index_by { |m| m["user_id"] }
+    refute by_user_id_non_admin.fetch(unverified_invitee.id).key?("user_email")
+    refute by_user_id_non_admin.fetch(accepted_invitee.id).key?("user_email")
+    refute_includes response.body, unverified_invitee.email
+    refute_includes response.body, accepted_invitee.email
+  end
 end

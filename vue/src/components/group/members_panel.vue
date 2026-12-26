@@ -897,11 +897,16 @@ watch(() => route.params.key, initGroup);
             v-list-item-title
               template(v-if="membership.acceptedAt")
                 span.text-high-emphasis {{ membership.user().name }}
-                span.text-medium-emphasis(v-if="membership.acceptedAt && membership.userEmail")
+                span.text-medium-emphasis(v-if="membership.userEmail")
                   space
                   span &lt;{{ membership.userEmail }}&gt;
-              template(v-if="!membership.acceptedAt && membership.userEmail")
-                | {{ membership.userEmail }}
+              template(v-else-if="membership.user().name")
+                span.text-high-emphasis {{ membership.user().name }}
+                span.text-medium-emphasis(v-if="membership.userEmail")
+                  space
+                  span &lt;{{ membership.userEmail }}&gt;
+              template(v-else)
+                | {{ membership.userEmail || membership.user().nameOrEmail() }}
 
               template(v-if="membership.user().title(group)")
                 space

@@ -1598,7 +1598,7 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
     assert_response :forbidden
   end
 
-  test "search restricts email prefix matching to admins and uses exact email matching for non-admin inviters" do
+  test "search matches name and username only and never matches email prefixes, wildcards, or exact emails" do
     victim = User.create!(
       name: "Vera Announce",
       username: "veraannounce",
@@ -1607,39 +1607,185 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
     )
     @group.add_member!(victim, inviter: @admin)
 
-    # Non-admin member who cannot invite cannot match by email prefix, wildcard, or exact email.
-    @group.update!(members_can_add_members: false, members_can_add_guests: false, members_can_announce: true)
-    sign_in users(:user)
-    [ "%@confidential.example.org", "announce.secret", victim.email ].each do |probe|
-      get :search, params: { group_id: @group.id, q: probe, existing_only: 1 }
+    # Non-admin member without invite permission, non-admin inviter, and group admin all match name only.
+    [
+      [ users(:user), false ],
+      [ users(:user), true ],
+      [ @admin, true ]
+    ].each do |actor, allow_add_members|
+      @group.update!(members_can_add_members: allow_add_members, members_can_add_guests: false, members_can_announce: true)
+      sign_in actor
+      [ "%@confidential.example.org", "announce.secret", victim.email ].each do |probe|
+        get :search, params: { group_id: @group.id, q: probe, existing_only: 1 }
+        assert_response :success
+        assert_empty response.parsed_body.fetch("users"), "expected no email match for probe #{probe.inspect}"
+      end
+
+      get :search, params: { group_id: @group.id, q: "Vera", existing_only: 1 }
       assert_response :success
-      assert_empty response.parsed_body.fetch("users"), "expected no match for non-inviter probe #{probe.inspect}"
+      assert_includes response.parsed_body.fetch("users").pluck("id"), victim.id
     end
+  end
 
-    get :search, params: { group_id: @group.id, q: "Vera", existing_only: 1 }
-    assert_response :success
-    assert_includes response.parsed_body.fetch("users").pluck("id"), victim.id
+  test "search without existing_only does not leak or match emails of members from other groups" do
+    hex = SecureRandom.hex(4)
+    other_group = groups(:alien_group)
+    other_group.add_member!(@admin)
+    victim = User.create!(
+      name: "CrossGroup Victim #{hex}",
+      username: "crossgroupvictim#{hex}",
+      email: "crossgroup.secret.#{hex}@confidential.example.org",
+      email_verified: true
+    )
+    other_group.add_member!(victim)
 
-    # Non-admin member who can invite gets exact email lookup, but no prefix or wildcard oracle.
-    @group.update!(members_can_add_members: true)
-    [ "%@confidential.example.org", "announce.secret" ].each do |probe|
-      get :search, params: { group_id: @group.id, q: probe, existing_only: 1 }
-      assert_response :success
-      assert_empty response.parsed_body.fetch("users"), "expected no prefix match for inviter probe #{probe.inspect}"
-    end
+    own_member = User.create!(
+      name: "OwnGroup Member #{hex}",
+      username: "owngroupmember#{hex}",
+      email: "owngroup.visible.#{hex}@confidential.example.org",
+      email_verified: true
+    )
+    @group.add_member!(own_member, inviter: @admin)
 
-    get :search, params: { group_id: @group.id, q: victim.email, existing_only: 1 }
-    assert_response :success
-    assert_includes response.parsed_body.fetch("users").pluck("id"), victim.id
-
-    # Group admin gets prefix email search, with LIKE wildcards escaped.
     sign_in @admin
-    get :search, params: { group_id: @group.id, q: "announce.secret", existing_only: 1 }
+    # Victim is still discoverable by name for inviting, but without their email.
+    get :search, params: { group_id: @group.id, q: "CrossGroup Victim #{hex}" }
     assert_response :success
-    assert_includes response.parsed_body.fetch("users").pluck("id"), victim.id
+    serialized_victim = response.parsed_body.fetch("users").find { |u| u["id"] == victim.id }
+    assert_not_nil serialized_victim
+    refute serialized_victim.key?("email")
+    refute_includes response.body, victim.email
 
-    get :search, params: { group_id: @group.id, q: "%@confidential.example.org", existing_only: 1 }
+    # Email probe cannot discover victim from the non-administered group.
+    get :search, params: { group_id: @group.id, q: "crossgroup.secret.#{hex}" }
     assert_response :success
     assert_empty response.parsed_body.fetch("users")
+
+    # Bulk search (empty q) never leaks Group B member emails while preserving Group A admin visibility.
+    get :search, params: { group_id: @group.id }
+    assert_response :success
+    refute_includes response.body, victim.email
+
+    # Accepted member of the administered group includes email when found by name.
+    get :search, params: { group_id: @group.id, q: "OwnGroup Member #{hex}" }
+    assert_response :success
+    serialized_own = response.parsed_body.fetch("users").find { |u| u["id"] == own_member.id }
+    assert_equal own_member.email, serialized_own.fetch("email")
+  end
+
+  test "direct topic and poll invite by user_id do not expose verified peers or unverified pending invitees' emails" do
+    hex = SecureRandom.hex(4)
+    actor = users(:user)
+    victim = User.create!(
+      name: "DirectVictim #{hex}",
+      username: "directvictim#{hex}",
+      email: "direct.secret.#{hex}@confidential.example.org",
+      email_verified: true
+    )
+    unverified_pending = User.create!(
+      name: nil,
+      username: "pendingplaceholder#{hex}",
+      email: "pending.placeholder.#{hex}@confidential.example.org",
+      email_verified: false
+    )
+    @group.add_member!(victim, inviter: @admin)
+    Membership.create!(group: @group, user: unverified_pending, inviter: @admin, accepted_at: nil)
+
+    direct_discussion = DiscussionService.create(
+      params: { title: "Actor direct thread #{hex}" },
+      actor: actor
+    )
+    direct_poll = PollService.create(
+      params: {
+        title: "Actor direct poll #{hex}",
+        poll_type: "proposal",
+        specified_voters_only: true,
+        poll_option_names: [ "Agree", "Disagree" ],
+        opening_at: Time.current,
+        closing_at: 2.days.from_now
+      },
+      actor: actor
+    )
+
+    sign_in actor
+    get :search, params: { topic_id: direct_discussion.topic_id, q: "DirectVictim #{hex}" }
+    assert_response :success
+    serialized_victim = response.parsed_body.fetch("users").find { |u| u["id"] == victim.id }
+    assert_not_nil serialized_victim
+    refute serialized_victim.key?("email")
+    refute_includes response.body, victim.email
+
+    get :search, params: { topic_id: direct_discussion.topic_id, q: "direct.secret.#{hex}" }
+    assert_response :success
+    assert_empty response.parsed_body.fetch("users")
+
+    post :create, params: { topic_id: direct_discussion.topic_id, recipient_user_ids: [ victim.id, unverified_pending.id ] }
+    assert_response :success
+    refute_includes response.body, victim.email
+    refute_includes response.body, unverified_pending.email
+
+    post :create, params: { poll_id: direct_poll.id, recipient_user_ids: [ unverified_pending.id ], notify_recipients: false }
+    assert_response :success
+    refute_includes response.body, unverified_pending.email
+  end
+
+  test "subgroup admin search and audience do not expose parent group member emails" do
+    hex = SecureRandom.hex(4)
+    subgroup = groups(:subgroup)
+    subgroup_admin = users(:user)
+    subgroup.membership_for(subgroup_admin).update!(admin: true)
+
+    parent_only_member = User.create!(
+      name: "ParentOnly #{hex}",
+      username: "parentonly#{hex}",
+      email: "parentonly.secret.#{hex}@confidential.example.org",
+      email_verified: true
+    )
+    @group.add_member!(parent_only_member, inviter: @admin)
+
+    sign_in subgroup_admin
+    get :search, params: { group_id: subgroup.id, q: "ParentOnly #{hex}" }
+    assert_response :success
+    serialized = response.parsed_body.fetch("users").find { |u| u["id"] == parent_only_member.id }
+    assert_not_nil serialized
+    refute serialized.key?("email")
+
+    get :search, params: { group_id: subgroup.id, q: "parentonly.secret.#{hex}" }
+    assert_response :success
+    assert_empty response.parsed_body.fetch("users")
+
+    get :audience, params: { group_id: subgroup.id, recipient_audience: "group-#{@group.id}", exclude_members: 1 }
+    assert_response :success
+    serialized_audience_user = response.parsed_body.fetch("users").find { |u| u["id"] == parent_only_member.id }
+    assert_not_nil serialized_audience_user
+    refute serialized_audience_user.key?("email")
+    refute_includes response.body, parent_only_member.email
+  end
+
+  test "group create omits email for pending verified cross-org invitees but shows email for new unverified invitees" do
+    hex = SecureRandom.hex(4)
+    other_group = groups(:alien_group)
+    other_group.add_member!(@admin)
+    victim = User.create!(
+      name: "PendingCrossOrg #{hex}",
+      username: "pendingcrossorg#{hex}",
+      email: "pending.crossorg.#{hex}@confidential.example.org",
+      email_verified: true
+    )
+    other_group.add_member!(victim)
+
+    sign_in @admin
+    post :create, params: { group_id: @group.id, recipient_user_ids: [ victim.id ] }
+    assert_response :success
+    membership = response.parsed_body.fetch("memberships").find { |m| m["user_id"] == victim.id }
+    assert_not_nil membership
+    refute membership.key?("user_email")
+    refute_includes response.body, victim.email
+
+    new_email = "brand.new.#{hex}@example.org"
+    post :create, params: { group_id: @group.id, recipient_emails: [ new_email ] }
+    assert_response :success
+    new_membership = response.parsed_body.fetch("memberships").first
+    assert_equal new_email, new_membership.fetch("user_email")
   end
 end

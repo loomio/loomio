@@ -7,6 +7,7 @@ const { membership } = defineProps({membership: {type: Object, required: true}})
 const { t } = useI18n();
 const recipientSubtitle = computed(() => {
   const name = membership.user().nameOrUsername();
+  if (!membership.userEmail) return name;
   return name ? `${name} <${membership.userEmail}>` : membership.userEmail;
 });
 const history = ref([]);

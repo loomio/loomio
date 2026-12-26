@@ -158,33 +158,18 @@ class User < ApplicationRecord
   scope :coordinators, -> { joins(:memberships).where('memberships.admin = ?', true).group('users.id') }
   scope :verified, -> { where(email_verified: true) }
   scope :unverified, -> { where(email_verified: false) }
-  # Search users by name and username. Email matching is off by default so
-  # non-admin callers cannot turn a search endpoint into an email oracle;
-  # pass email: :exact for non-admin inviters or email: :prefix for admins.
-  scope :search, lambda { |q, email: :none|
+  # Search users by name and username only. Callers that need email matching
+  # must go through UserEmailVisibility.search_users so prefix matching stays
+  # scoped to users whose email the actor is allowed to see.
+  scope :search, lambda { |q|
     next all if q.blank?
 
     escaped = sanitize_sql_like(q.to_s)
-    bindings = { first: "#{escaped}%", other: "% #{escaped}%" }
-    clauses = [
-      "users.name ilike :first",
-      "users.name ilike :other",
-      "users.username ilike :first"
-    ]
-
-    case email
-    when :none
-      # Name and username only.
-    when :exact
-      clauses << "LOWER(users.email) = LOWER(:exact)"
-      bindings[:exact] = q.to_s.strip
-    when :prefix
-      clauses << "users.email ilike :first"
-    else
-      raise ArgumentError, "Unknown email search mode: #{email.inspect}"
-    end
-
-    where(clauses.join(" OR "), bindings)
+    where(
+      "users.name ilike :first OR users.name ilike :other OR users.username ilike :first",
+      first: "#{escaped}%",
+      other: "% #{escaped}%"
+    )
   }
   scope :visible_by, ->(user) { distinct.active.verified.joins(:memberships).where("memberships.group_id": user.group_ids).where.not(id: user.id) }
   scope :humans, -> { where(bot: false) }

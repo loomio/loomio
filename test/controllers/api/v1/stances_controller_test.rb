@@ -1169,6 +1169,73 @@ class Api::V1::StancesControllerTest < ActionController::TestCase
     assert_empty response.parsed_body.fetch("stances")
   end
 
+  test "poll creators, moderators, and group admins only see emails of accepted members in groups they administer" do
+    hex = SecureRandom.hex(4)
+    victim = User.create!(
+      name: "Group Peer #{hex}",
+      username: "grouppeer#{hex}",
+      email: "grouppeer.secret.#{hex}@confidential.example.org",
+      email_verified: true
+    )
+    external_guest = User.create!(
+      name: "External Guest #{hex}",
+      username: "extguest#{hex}",
+      email: "extguest.secret.#{hex}@confidential.example.org",
+      email_verified: true
+    )
+    @group.add_member!(victim, inviter: @admin)
+    @group.update!(members_can_raise_motions: true)
+
+    member_poll = PollService.create(
+      params: {
+        title: "Member authored poll #{hex}",
+        poll_type: "proposal",
+        group_id: @group.id,
+        specified_voters_only: false,
+        poll_option_names: [ "Agree", "Disagree" ],
+        opening_at: Time.current,
+        closing_at: 2.days.from_now
+      },
+      actor: @user
+    )
+    PollService.invite(poll: member_poll, actor: @admin, params: { recipient_emails: [ external_guest.email ] })
+
+    # Ordinary member who authored the poll (thread/poll admin) and group moderator cannot see or prefix-search peer emails.
+    [ @user, users(:moderator) ].each do |non_admin|
+      sign_in non_admin
+      get :index, params: { poll_id: member_poll.id }
+      assert_response :success
+      refute_includes response.body, victim.email
+      refute_includes response.body, external_guest.email
+
+      get :index, params: { poll_id: member_poll.id, name: "grouppeer.secret.#{hex}" }
+      assert_response :success
+      assert_empty response.parsed_body.fetch("stances")
+
+      get :users, params: { poll_id: member_poll.id }
+      assert_response :success
+      refute_includes response.body, victim.email
+      refute_includes response.body, external_guest.email
+
+      get :users, params: { poll_id: member_poll.id, query: "grouppeer.secret.#{hex}" }
+      assert_response :success
+      assert_empty response.parsed_body.fetch("users")
+    end
+
+    # Group admin sees accepted group member emails, but not verified external guest voter emails.
+    sign_in @admin
+    get :users, params: { poll_id: member_poll.id }
+    assert_response :success
+    users_by_id = response.parsed_body.fetch("users").index_by { |u| u["id"] }
+    assert_equal victim.email, users_by_id.fetch(victim.id).fetch("email")
+    refute users_by_id.fetch(external_guest.id).key?("email")
+    refute_includes response.body, external_guest.email
+
+    get :users, params: { poll_id: member_poll.id, query: "extguest.secret.#{hex}" }
+    assert_response :success
+    assert_empty response.parsed_body.fetch("users")
+  end
+
   private
 
   def create_detached_anonymous_poll

@@ -65,19 +65,20 @@ class MembershipQuery
     chain
   end
 
-  # Prefix email search is limited to group admins and rows the actor
-  # invited (matching MembershipSerializer email visibility). Non-admin
-  # inviters can still look up an existing member by exact email address
-  # without gaining a character-by-character prefix oracle.
+  # Prefix email search matches MembershipSerializer / UserEmailVisibility:
+  # own row, accepted members of groups the actor administers, or unverified
+  # invitees in those groups. Non-admin inviters can still look up an existing
+  # member by exact email address without gaining a character-by-character
+  # prefix oracle.
   def self.email_search_conditions(query:, group_ids:, actor:)
     return [ [], {} ] unless actor&.is_logged_in?
 
-    conditions = [ "(memberships.inviter_id = :actor_id AND users.email ilike :first)" ]
+    conditions = [ "(memberships.user_id = :actor_id AND users.email ilike :first)" ]
     bindings = { actor_id: actor.id }
 
     admin_group_ids = actor.adminable_group_ids
     if admin_group_ids.any?
-      conditions << "(memberships.group_id IN (:admin_group_ids) AND users.email ilike :first)"
+      conditions << "(memberships.group_id IN (:admin_group_ids) AND (memberships.accepted_at IS NOT NULL OR users.email_verified = FALSE) AND users.email ilike :first)"
       bindings[:admin_group_ids] = admin_group_ids
     end
 

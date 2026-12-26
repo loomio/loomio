@@ -45,6 +45,7 @@ class GroupExporter
 
   def initialize(group, actor: nil, group_ids: nil)
     @group = group
+    @actor = actor
     @field_names = {}
     @group_ids = if group_ids
       Array(group_ids)
@@ -53,6 +54,7 @@ class GroupExporter
     else
       @group.all_groups.pluck(:id)
     end
+    @admin_group_ids = actor ? actor.adminable_group_ids : @group_ids
   end
 
   def header_for(field)
@@ -64,6 +66,17 @@ class GroupExporter
     value = case [model, field.to_s]
             in [Membership, 'group_name']
               model.group_full_name
+            in [Membership, 'user_email']
+              if @actor
+                UserEmailVisibility.visible_for_membership?(
+                  membership: model,
+                  user: model.user,
+                  actor_id: @actor.id,
+                  admin_group_ids: @admin_group_ids
+                ) ? model.user_email : nil
+              else
+                UserEmailVisibility.membership_email_disclosable_to_group_admin?(membership: model, user: model.user) ? model.user_email : nil
+              end
             in [Membership, 'vote_weight']
               VoteWeight.format(model.weight)
             in [Discussion, 'group_name']

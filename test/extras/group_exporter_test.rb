@@ -238,4 +238,49 @@ class GroupExporterTest < ActiveSupport::TestCase
     assert_not_includes sheet_xmls, "<f>"
     assert_equal "AA", XlsxExport.column_name(26)
   end
+
+  test "members_to_csv omits email for pending verified invitees while keeping unverified invitee emails" do
+    hex = SecureRandom.hex(4)
+    verified_pending = User.create!(
+      name: "Pending Verified #{hex}",
+      username: "expver#{hex}",
+      email: "exp.verified.#{hex}@example.org",
+      email_verified: true
+    )
+    unverified_pending = User.create!(
+      name: nil,
+      username: "expunv#{hex}",
+      email: "exp.unverified.#{hex}@example.org",
+      email_verified: false
+    )
+    Membership.create!(group: @group, user: verified_pending, inviter: @admin, accepted_at: nil)
+    Membership.create!(group: @group, user: unverified_pending, inviter: @admin, accepted_at: nil)
+
+    rows = CSV.parse(GroupExporter.new(@group, actor: @admin).members_to_csv, headers: true)
+    verified_row = rows.find { |row| row["User ID"] == verified_pending.id.to_s }
+    unverified_row = rows.find { |row| row["User ID"] == unverified_pending.id.to_s }
+
+    assert_not_nil verified_row
+    assert_nil verified_row["User email"]
+    assert_equal unverified_pending.email, unverified_row["User email"]
+  end
+
+  test "members_to_csv omits emails for members of subgroups the exporting parent admin does not administer" do
+    hex = SecureRandom.hex(4)
+    subgroup = Group.create!(name: "Parent-visible Export Sub #{hex}", parent: @group, group_privacy: "parent_members")
+    subgroup_only_member = User.create!(
+      name: "SubOnly #{hex}",
+      username: "subonly#{hex}",
+      email: "subonly.secret.#{hex}@example.org",
+      email_verified: true
+    )
+    subgroup.add_member!(subgroup_only_member)
+    refute @admin.adminable_group_ids.include?(subgroup.id)
+
+    rows = CSV.parse(GroupExporter.new(@group, actor: @admin).members_to_csv, headers: true)
+    sub_row = rows.find { |row| row["User ID"] == subgroup_only_member.id.to_s }
+
+    assert_not_nil sub_row
+    assert_nil sub_row["User email"]
+  end
 end
