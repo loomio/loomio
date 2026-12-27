@@ -5,9 +5,10 @@ class Mobile::AuthenticationService
   PROTOCOL_VERSION = 1
 
   AUTHORIZATION_CODE_TTL = 2.minutes
-  ACCESS_TOKEN_TTL = 15.minutes
-  REFRESH_IDLE_TTL = 90.days
-  REFRESH_ABSOLUTE_TTL = 1.year
+  ACCESS_TOKEN_TTL = 1.hour
+  REFRESH_IDLE_TTL = 180.days
+  REFRESH_ABSOLUTE_TTL = 5.years
+  REFRESH_REUSE_GRACE_PERIOD = 30.seconds
   WEB_SESSION_TICKET_TTL = 60.seconds
 
   class Error < StandardError
@@ -65,21 +66,42 @@ class Mobile::AuthenticationService
 
       reused = false
       pair = MobileRefreshToken.transaction do
-        token = MobileRefreshToken.lock.find_by(token_digest: digest(refresh_token, :refresh_token))
+        token = MobileRefreshToken.find_by(token_digest: digest(refresh_token, :refresh_token))
         invalid_grant! unless token
-        invalid_grant! unless token.mobile_device.platform == client.platform
+
+        # Lock the device first so refresh! and MobileDevice#revoke! always acquire
+        # locks in the same order (mobile_devices -> mobile_refresh_tokens).
+        device = MobileDevice.lock.find(token.mobile_device_id)
+        token.reload
+        invalid_grant! unless device.platform == client.platform
 
         if token.consumed_at.present?
-          token.mobile_device.revoke!
+          if recoverable_refresh_retry?(token: token, device: device) &&
+             !SpamRules.blocked?(device.user.email, target: :email, action: "sign_in")
+            now = Time.current
+            token.children.where(revoked_at: nil).update_all(revoked_at: now)
+            device.mobile_access_tokens.where(revoked_at: nil).update_all(revoked_at: now)
+            next issue_token_pair!(device: device, parent: token, absolute_expires_at: token.expires_at)
+          end
+
+          device.revoke!
+          reused = true
+          next
+        end
+
+        if token.revoked_at.present? && device.active?
+          # Presenting a child token superseded by an earlier grace recovery means two
+          # copies of the device credential exist; revoke the entire device family.
+          device.revoke!
           reused = true
           next
         end
 
         invalid_grant! unless token.usable?
-        SpamRules.authorize_email!(token.mobile_device.user.email, action: 'sign_in')
+        SpamRules.authorize_email!(device.user.email, action: 'sign_in')
 
         token.update!(consumed_at: Time.current)
-        issue_token_pair!(device: token.mobile_device, parent: token, absolute_expires_at: token.expires_at)
+        issue_token_pair!(device: device, parent: token, absolute_expires_at: token.expires_at)
       end
 
       if reused
@@ -216,6 +238,22 @@ class Mobile::AuthenticationService
 
     def secure_match?(left, right)
       left.bytesize == right.bytesize && ActiveSupport::SecurityUtils.secure_compare(left, right)
+    end
+
+    # Allow a single recovery retry when a mobile client drops the connection or is
+    # killed by the OS between server commit and local Keychain save. Only permits
+    # recovery within the short grace window while the newly issued child is unused.
+    def recoverable_refresh_retry?(token:, device:)
+      return false unless device.active?
+      return false if token.revoked_at.present?
+      return false unless token.expires_at.future? && token.idle_expires_at.future?
+      return false if token.consumed_at < REFRESH_REUSE_GRACE_PERIOD.ago
+
+      children = token.children.to_a
+      return false unless children.length == 1
+
+      child = children.first
+      child.consumed_at.nil? && child.revoked_at.nil?
     end
 
     def invalid_grant!

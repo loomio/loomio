@@ -6,6 +6,7 @@ protocol MobileAuthenticationProviding {
     func connect(using proposal: ConnectionProposal) async throws -> AuthenticatedConnection
     func configuration(for host: ConnectedHost) async throws -> MobileHostConfiguration
     func refresh(host: ConnectedHost, credential: StoredDeviceCredential) async throws -> MobileTokenResponse
+    func pushRegistrationStatus(accessToken: String, configuration: MobileHostConfiguration) async throws -> Bool
     func registerPush(apnsToken: String, environment: String, accessToken: String, configuration: MobileHostConfiguration) async throws -> UUID
     func sendTestPush(accessToken: String, configuration: MobileHostConfiguration) async throws
     func activity(accessToken: String, configuration: MobileHostConfiguration, beforeID: Int?) async throws -> ActivityPage
@@ -55,9 +56,14 @@ struct DeviceCredentialAccess {
 /// Owns credentials, token rotation and UI state for exactly one server.
 @MainActor
 final class HostConnection: ObservableObject, Identifiable {
+    private static let configurationCacheTTL: TimeInterval = 15 * 60
+    private static let healthCheckInterval: TimeInterval = 15 * 60
+
     let host: ConnectedHost
     nonisolated var id: UUID { host.id }
     @Published private(set) var isDisconnecting = false
+    @Published private(set) var isReconnecting = false
+    @Published private(set) var needsReauthentication = false
     @Published private(set) var webSessionBootstrap: WebSessionBootstrap?
     @Published private(set) var pushRegistrationError: String?
     @Published private(set) var pushRegistered = false
@@ -69,27 +75,41 @@ final class HostConnection: ObservableObject, Identifiable {
     @Published private(set) var webDestination: URL?
     private let authentication: any MobileAuthenticationProviding
     private let credentials: DeviceCredentialAccess
+    private let defaults: UserDefaults
     private let clearHostData: (ConnectedHost, UUID?) async -> Void
     private var isRegisteringPush = false
     private var isRemoved = false
     private var nextActivityBeforeID: Int?
-    private var accessRefreshTask: Task<(MobileHostConfiguration, MobileTokenResponse), Error>?
+    private var cachedConfiguration: MobileHostConfiguration?
+    private var cachedConfigurationFetchedAt: Date?
+    private var lastHealthCheckAt: Date?
+    private var accessRefreshTask: Task<(MobileHostConfiguration, String), Error>?
 
     init(host: ConnectedHost, authentication: any MobileAuthenticationProviding, credentials: DeviceCredentialAccess,
+         defaults: UserDefaults = SharedAppGroup.sharedDefaults(),
          clearHostData: @escaping (ConnectedHost, UUID?) async -> Void, bootstrap: WebSessionBootstrap? = nil) {
         self.host = host
         self.authentication = authentication
         self.credentials = credentials
+        self.defaults = defaults
         self.clearHostData = clearHostData
         webSessionBootstrap = bootstrap
         if let credential = try? credentials.load(host.id) {
             registrationID = credential.registrationID
             pushRegistered = credential.apnsToken != nil
         }
+        needsReauthentication = SharedAppGroup.hostsRequiringReauthentication(in: defaults).contains(host.id)
     }
 
     func consumeWebSessionBootstrap() {
         webSessionBootstrap = nil
+    }
+
+    func syncReauthenticationFlag() {
+        guard !isRemoved, !isDisconnecting else { return }
+        if SharedAppGroup.hostsRequiringReauthentication(in: defaults).contains(host.id) {
+            needsReauthentication = true
+        }
     }
 
     func registerPushIfPossible(apnsToken: String, environment: String) async {
@@ -99,52 +119,106 @@ final class HostConnection: ObservableObject, Identifiable {
         defer { isRegisteringPush = false }
 
         do {
-            let (configuration, token) = try await refreshedAccess(for: host)
+            let registrationID = try await withAuthorizedAccess { accessToken, configuration in
+                try await self.authentication.registerPush(
+                    apnsToken: apnsToken,
+                    environment: environment,
+                    accessToken: accessToken,
+                    configuration: configuration
+                )
+            }
             guard !isRemoved, !isDisconnecting else { return }
-            let accessToken = token.accessToken
-            let registrationID = try await authentication.registerPush(
-                apnsToken: apnsToken,
-                environment: environment,
-                accessToken: accessToken,
-                configuration: configuration
-            )
+            // Hold the cross-process refresh lock while updating push metadata so a
+            // concurrent extension token rotation cannot be overwritten with a stale token.
+            try await CredentialRefreshLock.withLock(for: host.id) {
+                guard !isRemoved, !isDisconnecting else { return }
+                if let currentCredential = try await credentials.loadAsync(host.id) {
+                    try await credentials.save(
+                        currentCredential.updatingPushRegistration(
+                            apnsToken: apnsToken,
+                            apnsEnvironment: environment,
+                            registrationID: registrationID
+                        ),
+                        host.id
+                    )
+                }
+            }
             guard !isRemoved, !isDisconnecting else { return }
             pushRegistered = true
             self.registrationID = registrationID
-            let currentCredential = try await credentials.loadAsync(host.id)
-            guard !isRemoved, !isDisconnecting else { return }
-            if let currentCredential {
-                try await credentials.save(
-                    StoredDeviceCredential(
-                        deviceID: currentCredential.deviceID,
-                        refreshToken: currentCredential.refreshToken,
-                        apnsToken: apnsToken,
-                        apnsEnvironment: environment,
-                        registrationID: registrationID
-                    ),
-                    host.id
-                )
-            }
         } catch {
             pushRegistrationError = error.localizedDescription
         }
     }
 
-    func sendTestPush() async {
+    func sendTestPush(apnsToken: String? = nil, environment: String? = nil) async {
         guard !isDisconnecting, !isRemoved, pushRegistered, !isUpdatingPush else { return }
         isUpdatingPush = true
         pushRegistrationError = nil
         defer { isUpdatingPush = false }
 
         do {
-            let (configuration, token) = try await refreshedAccess(for: host)
-            guard !isRemoved, !isDisconnecting else { return }
-            try await authentication.sendTestPush(
-                accessToken: token.accessToken,
-                configuration: configuration
-            )
+            try await withAuthorizedAccess { accessToken, configuration in
+                try await self.authentication.sendTestPush(
+                    accessToken: accessToken,
+                    configuration: configuration
+                )
+            }
+        } catch MobileAuthenticationError.missingPushRegistration {
+            let saved = try? await credentials.loadAsync(host.id)
+            let tokenToRegister = apnsToken ?? saved?.apnsToken
+            let envToRegister = environment ?? saved?.apnsEnvironment
+            guard let tokenToRegister, let envToRegister else {
+                pushRegistered = false
+                pushRegistrationError = MobileAuthenticationError.missingPushRegistration.localizedDescription
+                return
+            }
+            await registerPushIfPossible(apnsToken: tokenToRegister, environment: envToRegister)
+            guard pushRegistered, pushRegistrationError == nil, !isRemoved, !isDisconnecting else { return }
+            do {
+                try await withAuthorizedAccess { accessToken, configuration in
+                    try await self.authentication.sendTestPush(
+                        accessToken: accessToken,
+                        configuration: configuration
+                    )
+                }
+            } catch {
+                pushRegistrationError = error.localizedDescription
+            }
         } catch {
             pushRegistrationError = error.localizedDescription
+        }
+    }
+
+    func verifyHealthIfNeeded(apnsToken: String?, environment: String, force: Bool = false) async {
+        syncReauthenticationFlag()
+        guard !isDisconnecting, !isRemoved, !isReconnecting, !needsReauthentication else { return }
+        if !force, let last = lastHealthCheckAt, Date().timeIntervalSince(last) < Self.healthCheckInterval {
+            return
+        }
+
+        do {
+            let registered = try await withAuthorizedAccess { accessToken, configuration in
+                try await self.authentication.pushRegistrationStatus(
+                    accessToken: accessToken,
+                    configuration: configuration
+                )
+            }
+            guard !isRemoved, !isDisconnecting else { return }
+            lastHealthCheckAt = Date()
+            if registered {
+                pushRegistered = true
+            } else {
+                pushRegistered = false
+                let savedToken = (try? await credentials.loadAsync(host.id))?.apnsToken
+                if let token = apnsToken ?? savedToken {
+                    await registerPushIfPossible(apnsToken: token, environment: environment)
+                }
+            }
+        } catch let error as MobileAuthenticationError where error.isReauthenticationRequired {
+            pushRegistrationError = error.localizedDescription
+        } catch {
+            // Ignore transient offline/server errors during background health checks.
         }
     }
 
@@ -156,13 +230,14 @@ final class HostConnection: ObservableObject, Identifiable {
         defer { isLoadingActivity = false }
 
         do {
-            let (configuration, token) = try await refreshedAccess(for: host)
-            guard !isRemoved, !isDisconnecting else { return }
-            let page = try await authentication.activity(
-                accessToken: token.accessToken,
-                configuration: configuration,
-                beforeID: reset ? nil : nextActivityBeforeID
-            )
+            let beforeID = reset ? nil : nextActivityBeforeID
+            let page = try await withAuthorizedAccess { accessToken, configuration in
+                try await self.authentication.activity(
+                    accessToken: accessToken,
+                    configuration: configuration,
+                    beforeID: beforeID
+                )
+            }
             guard !isRemoved else { return }
             if reset {
                 activity = page.activity
@@ -214,13 +289,13 @@ final class HostConnection: ObservableObject, Identifiable {
 
     private func markActivityViewed(_ id: Int, host: ConnectedHost) async {
         do {
-            let (configuration, token) = try await refreshedAccess(for: host)
-            guard !isRemoved, !isDisconnecting else { return }
-            try await authentication.markActivityViewed(
-                id: id,
-                accessToken: token.accessToken,
-                configuration: configuration
-            )
+            try await withAuthorizedAccess { accessToken, configuration in
+                try await self.authentication.markActivityViewed(
+                    id: id,
+                    accessToken: accessToken,
+                    configuration: configuration
+                )
+            }
         } catch {
             if let index = activity.firstIndex(where: { $0.id == id }) {
                 activity[index].viewed = false
@@ -229,37 +304,140 @@ final class HostConnection: ObservableObject, Identifiable {
         }
     }
 
-    private func refreshedAccess(for host: ConnectedHost) async throws -> (MobileHostConfiguration, MobileTokenResponse) {
+    private func withAuthorizedAccess<T>(
+        _ operation: @escaping (String, MobileHostConfiguration) async throws -> T
+    ) async throws -> T {
+        do {
+            let (configuration, accessToken) = try await validAccess(forceRefresh: false)
+            guard !isRemoved, !isDisconnecting else { throw CancellationError() }
+            return try await operation(accessToken, configuration)
+        } catch MobileAuthenticationError.tokenExpired {
+            let (configuration, accessToken) = try await validAccess(forceRefresh: true)
+            guard !isRemoved, !isDisconnecting else { throw CancellationError() }
+            do {
+                return try await operation(accessToken, configuration)
+            } catch let error as MobileAuthenticationError where error.isReauthenticationRequired {
+                markNeedsReauthentication(message: error.localizedDescription)
+                throw error
+            }
+        } catch let error as MobileAuthenticationError where error.isReauthenticationRequired {
+            markNeedsReauthentication(message: error.localizedDescription)
+            throw error
+        }
+    }
+
+    private func validAccess(forceRefresh: Bool) async throws -> (MobileHostConfiguration, String) {
         guard !isRemoved, !isDisconnecting else { throw CancellationError() }
-        if let accessRefreshTask { return try await accessRefreshTask.value }
+        if !forceRefresh, let accessRefreshTask {
+            return try await accessRefreshTask.value
+        }
+        if forceRefresh, let existingTask = accessRefreshTask {
+            _ = try? await existingTask.value
+        }
         let task = Task { @MainActor in
             try await CredentialRefreshLock.withLock(for: host.id) {
                 guard !isRemoved, !isDisconnecting else { throw CancellationError() }
                 guard let credential = try await credentials.loadAsync(host.id) else {
-                    throw MobileAuthenticationError.invalidResponse
+                    let error = MobileAuthenticationError.reauthenticationRequired(
+                        "Sign in again to reconnect \(host.displayName)."
+                    )
+                    markNeedsReauthentication(message: error.localizedDescription)
+                    throw error
                 }
-                let configuration = try await authentication.configuration(for: host)
-                let token = try await authentication.refresh(host: host, credential: credential)
+                let configuration = try await resolvedConfiguration()
+                if !forceRefresh, let cachedAccessToken = credential.validAccessToken() {
+                    clearNeedsReauthentication()
+                    return (configuration, cachedAccessToken)
+                }
+                let token: MobileTokenResponse
+                do {
+                    token = try await authentication.refresh(host: host, credential: credential)
+                } catch let error as MobileAuthenticationError where error.isReauthenticationRequired {
+                    markNeedsReauthentication(message: error.localizedDescription)
+                    throw error
+                }
                 guard !isRemoved else { throw CancellationError() }
-                // Registration may have completed while the refresh request was in flight.
                 guard let currentCredential = try await credentials.loadAsync(host.id) else { throw CancellationError() }
                 guard !isRemoved else { throw CancellationError() }
                 try await credentials.save(
-                    StoredDeviceCredential(
+                    currentCredential.updatingTokens(
                         deviceID: token.device.id,
-                        refreshToken: token.refreshToken,
-                        apnsToken: currentCredential.apnsToken,
-                        apnsEnvironment: currentCredential.apnsEnvironment,
-                        registrationID: currentCredential.registrationID
+                        accessToken: token.accessToken,
+                        expiresIn: token.expiresIn,
+                        refreshToken: token.refreshToken
                     ),
                     host.id
                 )
-                return (configuration, token)
+                clearNeedsReauthentication()
+                return (configuration, token.accessToken)
             }
         }
         accessRefreshTask = task
         defer { accessRefreshTask = nil }
         return try await task.value
+    }
+
+    private func resolvedConfiguration() async throws -> MobileHostConfiguration {
+        if let cachedConfiguration,
+           let fetchedAt = cachedConfigurationFetchedAt,
+           Date().timeIntervalSince(fetchedAt) < Self.configurationCacheTTL {
+            return cachedConfiguration
+        }
+        let fresh = try await authentication.configuration(for: host)
+        cachedConfiguration = fresh
+        cachedConfigurationFetchedAt = Date()
+        return fresh
+    }
+
+    private func markNeedsReauthentication(message: String) {
+        needsReauthentication = true
+        pushRegistrationError = message
+        SharedAppGroup.markHostNeedsReauthentication(host.id, in: defaults)
+    }
+
+    private func clearNeedsReauthentication() {
+        needsReauthentication = false
+        SharedAppGroup.clearHostNeedsReauthentication(host.id, in: defaults)
+    }
+
+    func reconnect(apnsToken: String?, environment: String) async {
+        guard !isDisconnecting, !isRemoved, !isReconnecting else { return }
+        isReconnecting = true
+        pushRegistrationError = nil
+        defer { isReconnecting = false }
+
+        do {
+            let proposal = ConnectionProposal(configURL: host.origin.appending(path: "api/v1/mobile/config"))
+            let result = try await authentication.connect(using: proposal)
+            guard !isRemoved, !isDisconnecting else { return }
+            try await CredentialRefreshLock.withLock(for: host.id) {
+                guard !isRemoved, !isDisconnecting else { return }
+                try await credentials.save(
+                    StoredDeviceCredential(
+                        deviceID: result.token.device.id,
+                        refreshToken: result.token.refreshToken,
+                        accessToken: result.token.accessToken,
+                        accessTokenExpiresAt: Date().addingTimeInterval(TimeInterval(max(result.token.expiresIn, 0)))
+                    ),
+                    host.id
+                )
+            }
+            cachedConfiguration = result.configuration
+            cachedConfigurationFetchedAt = Date()
+            lastHealthCheckAt = nil
+            pushRegistered = false
+            registrationID = nil
+            activityError = nil
+            clearNeedsReauthentication()
+            webSessionBootstrap = result.bootstrap
+            if let apnsToken {
+                await registerPushIfPossible(apnsToken: apnsToken, environment: environment)
+            }
+        } catch MobileAuthenticationError.authenticationCancelled {
+            // Keep needsReauthentication active without overwriting with a cancellation error.
+        } catch {
+            pushRegistrationError = error.localizedDescription
+        }
     }
 
     func disconnect() async {
@@ -272,12 +450,14 @@ final class HostConnection: ObservableObject, Identifiable {
             try? await authentication.disconnect(host: host, credential: credential)
         }
         await credentials.delete(host.id)
+        SharedAppGroup.clearHostNeedsReauthentication(host.id, in: defaults)
         await clearHostData(host, registrationID)
         webSessionBootstrap = nil
         webDestination = nil
         activity = []
         pushRegistered = false
         registrationID = nil
+        needsReauthentication = false
         isDisconnecting = false
     }
 }
@@ -421,7 +601,16 @@ final class ConnectionStore: ObservableObject {
         defer { isConnecting = false }
         do {
             let result = try await authentication.connect(using: proposal)
-            try await credentials.save(StoredDeviceCredential(deviceID: result.token.device.id, refreshToken: result.token.refreshToken), result.host.id)
+            try await credentials.save(
+                StoredDeviceCredential(
+                    deviceID: result.token.device.id,
+                    refreshToken: result.token.refreshToken,
+                    accessToken: result.token.accessToken,
+                    accessTokenExpiresAt: Date().addingTimeInterval(TimeInterval(max(result.token.expiresIn, 0)))
+                ),
+                result.host.id
+            )
+            SharedAppGroup.clearHostNeedsReauthentication(result.host.id, in: defaults)
             appendConnection(host: result.host, bootstrap: result.bootstrap)
             selectedHostID = result.host.id
             CrashReporting.setActiveHost(result.host)
@@ -429,6 +618,25 @@ final class ConnectionStore: ObservableObject {
             connectionProposal = nil
             addHostPresented = false
         } catch { connectionError = error.localizedDescription }
+    }
+
+    func reconnect(_ connection: HostConnection, apnsToken: String?, environment: String) async {
+        guard connections.contains(where: { $0 === connection }) else { return }
+        await connection.reconnect(apnsToken: apnsToken, environment: environment)
+    }
+
+    func verifyHealthOnForeground(apnsToken: String?, environment: String, force: Bool = false) async {
+        await withTaskGroup(of: Void.self) { group in
+            for connection in connections {
+                group.addTask {
+                    await connection.verifyHealthIfNeeded(
+                        apnsToken: apnsToken,
+                        environment: environment,
+                        force: force
+                    )
+                }
+            }
+        }
     }
 
     func registerPushIfPossible(apnsToken: String, environment: String) async {
@@ -480,7 +688,7 @@ final class ConnectionStore: ObservableObject {
 
     private func appendConnection(host: ConnectedHost, bootstrap: WebSessionBootstrap? = nil) {
         let connection = HostConnection(host: host, authentication: authentication, credentials: credentials,
-                                        clearHostData: clearHostData, bootstrap: bootstrap)
+                                        defaults: defaults, clearHostData: clearHostData, bootstrap: bootstrap)
         subscriptions[host.id] = connection.objectWillChange.sink { [weak self] _ in self?.objectWillChange.send() }
         connections.append(connection)
     }

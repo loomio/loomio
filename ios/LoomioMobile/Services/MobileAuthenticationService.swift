@@ -111,7 +111,27 @@ final class MobileAuthenticationService: NSObject, MobileAuthenticationProviding
         request.setValue("application/x-www-form-urlencoded", forHTTPHeaderField: "Content-Type")
         request.setValue("application/json", forHTTPHeaderField: "Accept")
         request.timeoutInterval = 20
-        return try await decode(MobileTokenResponse.self, request: request)
+        let token = try await decode(MobileTokenResponse.self, request: request, isTokenRefresh: true)
+        guard token.tokenType.caseInsensitiveCompare("Bearer") == .orderedSame,
+              !token.accessToken.isEmpty,
+              token.accessToken.utf8.count <= 4_096,
+              !token.accessToken.contains(where: { $0.isWhitespace }),
+              !token.refreshToken.isEmpty,
+              token.refreshToken.utf8.count <= 4_096,
+              token.expiresIn > 0,
+              token.refreshTokenExpiresIn > 0 else {
+            throw MobileAuthenticationError.invalidResponse
+        }
+        return token
+    }
+
+    func pushRegistrationStatus(accessToken: String, configuration: MobileHostConfiguration) async throws -> Bool {
+        var request = URLRequest(url: configuration.pushRegistrationEndpoint)
+        request.httpMethod = "GET"
+        request.setValue("Bearer \(accessToken)", forHTTPHeaderField: "Authorization")
+        request.setValue("application/json", forHTTPHeaderField: "Accept")
+        request.timeoutInterval = 15
+        return try await decode(PushRegistrationStatusResponse.self, request: request).registered
     }
 
     func registerPush(
@@ -155,10 +175,15 @@ final class MobileAuthenticationService: NSObject, MobileAuthenticationProviding
         request.timeoutInterval = 20
         let (data, response) = try await noRedirectSession().data(for: request)
         guard data.count <= Self.maximumResponseBytes,
-              let http = response as? HTTPURLResponse,
-              http.statusCode == 202 else {
+              let http = response as? HTTPURLResponse else {
             throw MobileAuthenticationError.invalidResponse
         }
+        if http.statusCode == 202 { return }
+        let error = try? JSONDecoder().decode(ServerError.self, from: data)
+        if http.statusCode == 400, error?.error == "invalid_request" {
+            throw MobileAuthenticationError.missingPushRegistration
+        }
+        throw classifyServerError(error, statusCode: http.statusCode, isTokenRefresh: false)
     }
 
     func activity(
@@ -193,25 +218,42 @@ final class MobileAuthenticationService: NSObject, MobileAuthenticationProviding
         request.timeoutInterval = 20
         let (data, response) = try await noRedirectSession().data(for: request)
         guard data.count <= Self.maximumResponseBytes,
-              let http = response as? HTTPURLResponse,
-              (200..<300).contains(http.statusCode) else {
+              let http = response as? HTTPURLResponse else {
             throw MobileAuthenticationError.invalidResponse
+        }
+        guard (200..<300).contains(http.statusCode) else {
+            let error = try? JSONDecoder().decode(ServerError.self, from: data)
+            throw classifyServerError(error, statusCode: http.statusCode, isTokenRefresh: false)
         }
     }
 
     func disconnect(host: ConnectedHost, credential: StoredDeviceCredential) async throws {
+        if let cachedAccess = credential.validAccessToken() {
+            do {
+                try await deleteDevice(host: host, accessToken: cachedAccess)
+                return
+            } catch MobileAuthenticationError.tokenExpired {
+                // Fall back to refreshing if the cached access token was rejected.
+            }
+        }
         let token = try await refresh(host: host, credential: credential)
+        try await deleteDevice(host: host, accessToken: token.accessToken)
+    }
 
+    private func deleteDevice(host: ConnectedHost, accessToken: String) async throws {
         var deleteRequest = URLRequest(url: host.origin.appending(path: "/api/v1/mobile/device"))
         deleteRequest.httpMethod = "DELETE"
-        deleteRequest.setValue("Bearer \(token.accessToken)", forHTTPHeaderField: "Authorization")
+        deleteRequest.setValue("Bearer \(accessToken)", forHTTPHeaderField: "Authorization")
         deleteRequest.setValue("application/json", forHTTPHeaderField: "Accept")
         deleteRequest.timeoutInterval = 20
         let (data, response) = try await noRedirectSession().data(for: deleteRequest)
         guard data.count <= Self.maximumResponseBytes,
-              let http = response as? HTTPURLResponse,
-              (200..<300).contains(http.statusCode) else {
+              let http = response as? HTTPURLResponse else {
             throw MobileAuthenticationError.invalidResponse
+        }
+        guard (200..<300).contains(http.statusCode) else {
+            let error = try? JSONDecoder().decode(ServerError.self, from: data)
+            throw classifyServerError(error, statusCode: http.statusCode, isTokenRefresh: false)
         }
     }
 
@@ -364,7 +406,8 @@ final class MobileAuthenticationService: NSObject, MobileAuthenticationProviding
     private func decode<T: Decodable>(
         _ type: T.Type,
         request: URLRequest,
-        decodeISO8601Dates: Bool = false
+        decodeISO8601Dates: Bool = false,
+        isTokenRefresh: Bool = false
     ) async throws -> T {
         let (data, response) = try await noRedirectSession().data(for: request)
         guard data.count <= Self.maximumResponseBytes,
@@ -373,13 +416,29 @@ final class MobileAuthenticationService: NSObject, MobileAuthenticationProviding
         }
         guard (200..<300).contains(http.statusCode) else {
             let error = try? JSONDecoder().decode(ServerError.self, from: data)
-            throw MobileAuthenticationError.server(
-                error?.errorDescription ?? "The Loomio host rejected the authentication request."
-            )
+            throw classifyServerError(error, statusCode: http.statusCode, isTokenRefresh: isTokenRefresh)
         }
         let decoder = JSONDecoder()
         if decodeISO8601Dates { decoder.dateDecodingStrategy = .iso8601 }
         return try decoder.decode(type, from: data)
+    }
+
+    private func classifyServerError(
+        _ error: ServerError?,
+        statusCode: Int,
+        isTokenRefresh: Bool
+    ) -> MobileAuthenticationError {
+        let message = error?.errorDescription ?? "The Loomio host rejected the authentication request."
+        let code = error?.error
+        if statusCode == 401 {
+            if isTokenRefresh || code == "invalid_grant" || code == "device_revoked" || code == "invalid_client" {
+                return .reauthenticationRequired(message)
+            }
+            if code == "invalid_token" {
+                return .tokenExpired
+            }
+        }
+        return .server(message)
     }
 
     private func noRedirectSession() -> URLSession {

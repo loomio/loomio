@@ -25,36 +25,75 @@ struct AppShellView: View {
             }
         }
         .safeAreaInset(edge: .top, spacing: 0) {
-            if showsTopBar {
-                HStack {
-                    Menu {
-                        ForEach(connectionStore.connections) { connection in
-                            Button {
-                                connectionStore.select(connection)
-                            } label: {
-                                Label(connection.host.displayName, systemImage: connectionStore.selectedHostID == connection.id ? "checkmark" : "globe")
+            VStack(spacing: 0) {
+                if showsTopBar {
+                    HStack {
+                        Menu {
+                            ForEach(connectionStore.connections) { connection in
+                                Button {
+                                    connectionStore.select(connection)
+                                } label: {
+                                    Label(connection.host.displayName, systemImage: connectionStore.selectedHostID == connection.id ? "checkmark" : "globe")
+                                }
+                                .accessibilityIdentifier("selectServer-\(connection.id.uuidString)")
                             }
-                            .accessibilityIdentifier("selectServer-\(connection.id.uuidString)")
+                            Divider()
+                            Button("Add a Loomio server", systemImage: "plus") { connectionStore.addHostPresented = true }
+                        } label: {
+                            Label(connectionStore.connectedHost?.displayName ?? "Loomio servers", systemImage: "server.rack")
+                                .font(.subheadline.weight(.medium))
+                                .lineLimit(1)
                         }
-                        Divider()
-                        Button("Add a Loomio server", systemImage: "plus") { connectionStore.addHostPresented = true }
-                    } label: {
-                        Label(connectionStore.connectedHost?.displayName ?? "Loomio servers", systemImage: "server.rack")
-                            .font(.subheadline.weight(.medium))
-                            .lineLimit(1)
+                        .accessibilityIdentifier("serverSwitcher")
+                        Spacer()
+                        Button("Activity", systemImage: "bell") { connectionStore.activityPresented = true }
+                            .labelStyle(.iconOnly)
+                            .accessibilityIdentifier("combinedActivityButton")
+                        Button("Settings", systemImage: "gearshape") { settingsPresented = true }
+                            .labelStyle(.iconOnly)
+                            .accessibilityIdentifier("mobileSettingsButton")
                     }
-                    .accessibilityIdentifier("serverSwitcher")
-                    Spacer()
-                    Button("Activity", systemImage: "bell") { connectionStore.activityPresented = true }
-                        .labelStyle(.iconOnly)
-                        .accessibilityIdentifier("combinedActivityButton")
-                    Button("Settings", systemImage: "gearshape") { settingsPresented = true }
-                        .labelStyle(.iconOnly)
-                        .accessibilityIdentifier("mobileSettingsButton")
+                    .padding(.horizontal)
+                    .padding(.vertical, 10)
+                    .background(.bar)
                 }
-                .padding(.horizontal)
-                .padding(.vertical, 10)
-                .background(.bar)
+
+                if let connection = connectionStore.selectedConnection, connection.needsReauthentication {
+                    HStack(spacing: 12) {
+                        Image(systemName: "exclamationmark.triangle.fill")
+                            .foregroundStyle(.orange)
+                        Text("Notifications paused. Sign in again to reconnect \(connection.host.displayName).")
+                            .font(.footnote)
+                            .foregroundStyle(.primary)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Spacer(minLength: 4)
+                        Button {
+                            Task {
+                                await connectionStore.reconnect(
+                                    connection,
+                                    apnsToken: pushNotifications.deviceToken,
+                                    environment: pushNotifications.apnsEnvironment
+                                )
+                            }
+                        } label: {
+                            if connection.isReconnecting {
+                                ProgressView()
+                                    .controlSize(.small)
+                            } else {
+                                Text("Reconnect")
+                                    .font(.footnote.weight(.semibold))
+                            }
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .controlSize(.small)
+                        .disabled(connection.isReconnecting)
+                        .accessibilityIdentifier("reconnectBannerButton")
+                    }
+                    .padding(.horizontal)
+                    .padding(.vertical, 10)
+                    .background(.regularMaterial)
+                    .overlay(alignment: .bottom) { Divider() }
+                }
             }
         }
         .onChange(of: pushNotifications.activationCount) { _, _ in
@@ -95,7 +134,10 @@ struct AppShellView: View {
                     await connectionStore.registerPushIfPossible(apnsToken: token, environment: pushNotifications.apnsEnvironment)
                 }
             case .sendTestPush:
-                await connection.sendTestPush()
+                await connection.sendTestPush(
+                    apnsToken: pushNotifications.deviceToken,
+                    environment: pushNotifications.apnsEnvironment
+                )
             }
         }
         return NativeBridgeResponse(

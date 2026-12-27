@@ -16,6 +16,8 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.core.content.ContextCompat
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
 import org.loomio.mobile.service.CrashReporting
 import org.loomio.mobile.service.LoomioFirebaseMessagingService
 import org.loomio.mobile.service.MobileAuthenticationService
@@ -66,6 +68,7 @@ class MainActivity : ComponentActivity() {
                         AppShellScreen(
                             uiState = uiState,
                             store = app.connectionStore,
+                            fcmToken = fcmToken,
                             notificationAuthorization = notificationAuthorizationStatus(),
                             onRequestPushAuthorization = {
                                 requestNotificationPermissionIfNeeded()
@@ -78,6 +81,19 @@ class MainActivity : ComponentActivity() {
                         )
                     }
                 }
+            }
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        val app = application as LoomioApp
+        if (app.connectionStore.uiState.value.connections.isNotEmpty()) {
+            lifecycleScope.launch {
+                app.connectionStore.verifyHealthIfNeeded(
+                    fcmToken = app.fcmToken.value,
+                    environment = BuildConfig.PUSH_ENVIRONMENT
+                )
             }
         }
     }

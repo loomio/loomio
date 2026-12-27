@@ -30,6 +30,8 @@ interface HostListStorage {
 data class HostConnectionState(
     val host: ConnectedHost,
     val isDisconnecting: Boolean = false,
+    val isReconnecting: Boolean = false,
+    val needsReauthentication: Boolean = false,
     val webSessionBootstrap: WebSessionBootstrap? = null,
     val webDestination: String? = null,
     val pushRegistered: Boolean = false,
@@ -96,6 +98,13 @@ class ConnectionStore(
     private val json = Json { ignoreUnknownKeys = true }
     private val refreshLocks = mutableMapOf<String, Mutex>()
     private val lockMapMutex = Mutex()
+    private val configCache = mutableMapOf<String, Pair<MobileHostConfiguration, Long>>()
+    private val lastHealthCheckMs = mutableMapOf<String, Long>()
+
+    companion object {
+        private const val CONFIG_CACHE_TTL_MS = 15 * 60 * 1_000L
+        private const val HEALTH_CHECK_INTERVAL_MS = 15 * 60 * 1_000L
+    }
 
     private val _uiState = MutableStateFlow(loadInitialState())
     val uiState: StateFlow<ConnectionStoreUiState> = _uiState.asStateFlow()
@@ -227,10 +236,13 @@ class ConnectionStore(
             credentials.save(
                 StoredDeviceCredential(
                     deviceId = result.token.device.id,
-                    refreshToken = result.token.refreshToken
+                    refreshToken = result.token.refreshToken,
+                    accessToken = result.token.accessToken,
+                    accessTokenExpiresAtEpochMs = System.currentTimeMillis() + result.token.expiresIn.coerceAtLeast(0) * 1_000L
                 ),
                 result.host.id
             )
+            configCache[result.host.id] = result.configuration to System.currentTimeMillis()
             val newConn = HostConnectionState(
                 host = result.host,
                 webSessionBootstrap = result.bootstrap
@@ -276,44 +288,182 @@ class ConnectionStore(
         if (current.isDisconnecting) return
         updateConnection(host.id) { it.copy(pushRegistrationError = null) }
         try {
-            val (config, token) = refreshedAccess(host)
-            val registrationId = authentication.registerPush(
-                fcmToken = fcmToken,
-                environment = environment,
-                accessToken = token.accessToken,
-                configuration = config
-            )
-            if (connectionFor(host.id) == null) return
-            val existing = credentials.load(host.id)
-            if (existing != null) {
-                credentials.save(
-                    existing.copy(
-                        pushToken = fcmToken,
-                        pushEnvironment = environment,
-                        registrationId = registrationId
-                    ),
-                    host.id
+            val registrationId = withAuthorizedAccess(host) { accessToken, config ->
+                authentication.registerPush(
+                    fcmToken = fcmToken,
+                    environment = environment,
+                    accessToken = accessToken,
+                    configuration = config
                 )
             }
-            updateConnection(host.id) {
-                it.copy(pushRegistered = true, registrationId = registrationId, pushRegistrationError = null)
+            if (connectionFor(host.id) == null) return
+            // Hold the per-host lock while persisting push metadata so a concurrent
+            // FCM background refresh cannot be clobbered with a stale refresh token.
+            lockFor(host.id).withLock {
+                if (connectionFor(host.id) == null) return@withLock
+                val existing = credentials.load(host.id)
+                if (existing != null) {
+                    credentials.save(
+                        existing.copy(
+                            pushToken = fcmToken,
+                            pushEnvironment = environment,
+                            registrationId = registrationId
+                        ),
+                        host.id
+                    )
+                }
             }
+            updateConnection(host.id) {
+                it.copy(
+                    pushRegistered = true,
+                    registrationId = registrationId,
+                    pushRegistrationError = null,
+                    needsReauthentication = false
+                )
+            }
+        } catch (e: MobileAuthenticationException.ReauthenticationRequired) {
+            markNeedsReauthentication(host.id, e.message ?: "The authorization could not be completed.")
         } catch (e: Exception) {
             updateConnection(host.id) { it.copy(pushRegistrationError = e.message ?: "Push registration failed.") }
         }
     }
 
-    suspend fun sendTestPush(hostId: String) {
+    suspend fun sendTestPush(hostId: String, fcmToken: String? = null, environment: String? = null) {
         val conn = connectionFor(hostId) ?: return
         if (conn.isDisconnecting || !conn.pushRegistered || conn.isUpdatingPush) return
         updateConnection(hostId) { it.copy(isUpdatingPush = true, pushRegistrationError = null) }
         try {
-            val (config, token) = refreshedAccess(conn.host)
-            authentication.sendTestPush(token.accessToken, config)
+            withAuthorizedAccess(conn.host) { accessToken, config ->
+                authentication.sendTestPush(accessToken, config)
+            }
+        } catch (_: MobileAuthenticationException.MissingPushRegistration) {
+            val saved = credentials.load(hostId)
+            val tokenToRegister = fcmToken ?: saved?.pushToken
+            val envToRegister = environment ?: saved?.pushEnvironment
+            if (tokenToRegister != null && envToRegister != null) {
+                registerPushForHost(conn.host, tokenToRegister, envToRegister)
+                val updated = connectionFor(hostId)
+                if (updated != null && updated.pushRegistered && updated.pushRegistrationError == null) {
+                    try {
+                        withAuthorizedAccess(conn.host) { accessToken, config ->
+                            authentication.sendTestPush(accessToken, config)
+                        }
+                    } catch (e: Exception) {
+                        updateConnection(hostId) {
+                            it.copy(pushRegistrationError = e.message ?: "Unable to send test notification.")
+                        }
+                    }
+                }
+            } else {
+                updateConnection(hostId) {
+                    it.copy(
+                        pushRegistered = false,
+                        pushRegistrationError = "Push notifications are not registered for this device yet."
+                    )
+                }
+            }
+        } catch (e: MobileAuthenticationException.ReauthenticationRequired) {
+            markNeedsReauthentication(hostId, e.message ?: "The authorization could not be completed.")
         } catch (e: Exception) {
             updateConnection(hostId) { it.copy(pushRegistrationError = e.message ?: "Unable to send test notification.") }
         } finally {
             updateConnection(hostId) { it.copy(isUpdatingPush = false) }
+        }
+    }
+
+    suspend fun verifyHealthIfNeeded(
+        fcmToken: String?,
+        environment: String,
+        force: Boolean = false
+    ) = coroutineScope {
+        val hosts = _uiState.value.connections.map { it.host }
+        for (host in hosts) {
+            launch { verifyHealthForHost(host, fcmToken, environment, force) }
+        }
+    }
+
+    private suspend fun verifyHealthForHost(
+        host: ConnectedHost,
+        fcmToken: String?,
+        environment: String,
+        force: Boolean
+    ) {
+        val conn = connectionFor(host.id) ?: return
+        if (conn.isDisconnecting || conn.isReconnecting || conn.needsReauthentication) return
+        val now = System.currentTimeMillis()
+        val last = lastHealthCheckMs[host.id]
+        if (!force && last != null && now - last < HEALTH_CHECK_INTERVAL_MS) return
+
+        try {
+            val registered = withAuthorizedAccess(host) { accessToken, config ->
+                authentication.pushRegistrationStatus(accessToken, config)
+            }
+            lastHealthCheckMs[host.id] = System.currentTimeMillis()
+            if (registered) {
+                updateConnection(host.id) { it.copy(pushRegistered = true) }
+            } else {
+                updateConnection(host.id) { it.copy(pushRegistered = false) }
+                val tokenToRegister = fcmToken ?: credentials.load(host.id)?.pushToken
+                if (!tokenToRegister.isNullOrBlank()) {
+                    registerPushForHost(host, tokenToRegister, environment)
+                }
+            }
+        } catch (e: MobileAuthenticationException.ReauthenticationRequired) {
+            markNeedsReauthentication(host.id, e.message ?: "The authorization could not be completed.")
+        } catch (_: Exception) {
+            // Ignore transient offline/server errors during background health checks.
+        }
+    }
+
+    suspend fun reconnect(
+        hostId: String,
+        launchBrowser: (String) -> Unit,
+        fcmToken: String?,
+        environment: String
+    ) {
+        val conn = connectionFor(hostId) ?: return
+        if (conn.isDisconnecting || conn.isReconnecting) return
+        updateConnection(hostId) { it.copy(isReconnecting = true, pushRegistrationError = null) }
+        try {
+            val proposal = ConnectionProposal("${conn.host.origin}/api/v1/mobile/config")
+            val result = authentication.connect(proposal, launchBrowser)
+            if (connectionFor(hostId) == null) return
+            lockFor(hostId).withLock {
+                credentials.save(
+                    StoredDeviceCredential(
+                        deviceId = result.token.device.id,
+                        refreshToken = result.token.refreshToken,
+                        accessToken = result.token.accessToken,
+                        accessTokenExpiresAtEpochMs = System.currentTimeMillis() + result.token.expiresIn.coerceAtLeast(0) * 1_000L
+                    ),
+                    hostId
+                )
+            }
+            configCache[hostId] = result.configuration to System.currentTimeMillis()
+            lastHealthCheckMs.remove(hostId)
+            updateConnection(hostId) {
+                it.copy(
+                    isReconnecting = false,
+                    needsReauthentication = false,
+                    pushRegistrationError = null,
+                    activityError = null,
+                    pushRegistered = false,
+                    registrationId = null,
+                    webSessionBootstrap = result.bootstrap
+                )
+            }
+            if (!fcmToken.isNullOrBlank()) {
+                registerPushForHost(conn.host, fcmToken, environment)
+            }
+        } catch (_: MobileAuthenticationException.Cancelled) {
+            updateConnection(hostId) { it.copy(isReconnecting = false) }
+        } catch (e: Exception) {
+            updateConnection(hostId) {
+                it.copy(
+                    isReconnecting = false,
+                    pushRegistrationError = e.message ?: "Unable to reconnect to Loomio."
+                )
+            }
         }
     }
 
@@ -330,12 +480,14 @@ class ConnectionStore(
         if (!reset && conn.nextActivityBeforeId == null) return
         updateConnection(host.id) { it.copy(isLoadingActivity = true, activityError = null) }
         try {
-            val (config, token) = refreshedAccess(host)
-            val page = authentication.activity(
-                accessToken = token.accessToken,
-                configuration = config,
-                beforeId = if (reset) null else conn.nextActivityBeforeId
-            )
+            val beforeId = if (reset) null else conn.nextActivityBeforeId
+            val page = withAuthorizedAccess(host) { accessToken, config ->
+                authentication.activity(
+                    accessToken = accessToken,
+                    configuration = config,
+                    beforeId = beforeId
+                )
+            }
             updateConnection(host.id) { state ->
                 val merged = if (reset) {
                     page.activity
@@ -348,6 +500,11 @@ class ConnectionStore(
                     nextActivityBeforeId = page.nextBeforeId,
                     isLoadingActivity = false
                 )
+            }
+        } catch (e: MobileAuthenticationException.ReauthenticationRequired) {
+            markNeedsReauthentication(host.id, e.message ?: "The authorization could not be completed.")
+            updateConnection(host.id) {
+                it.copy(isLoadingActivity = false, activityError = e.message)
             }
         } catch (e: Exception) {
             updateConnection(host.id) {
@@ -375,8 +532,19 @@ class ConnectionStore(
         _uiState.update { it.copy(activityPresented = false) }
         if (!item.activity.viewed) {
             try {
-                val (config, token) = refreshedAccess(conn.host)
-                authentication.markActivityViewed(item.activity.id, token.accessToken, config)
+                withAuthorizedAccess(conn.host) { accessToken, config ->
+                    authentication.markActivityViewed(item.activity.id, accessToken, config)
+                }
+            } catch (e: MobileAuthenticationException.ReauthenticationRequired) {
+                markNeedsReauthentication(item.host.id, e.message ?: "The authorization could not be completed.")
+                updateConnection(item.host.id) { state ->
+                    state.copy(
+                        activityError = e.message,
+                        activity = state.activity.map {
+                            if (it.id == item.activity.id) it.copy(viewed = false) else it
+                        }
+                    )
+                }
             } catch (e: Exception) {
                 updateConnection(item.host.id) { state ->
                     state.copy(
@@ -440,29 +608,78 @@ class ConnectionStore(
                 runCatching { authentication.disconnect(host, credential) }
             }
             credentials.delete(hostId)
+            configCache.remove(hostId)
+            lastHealthCheckMs.remove(hostId)
             clearHostData(host)
         }
     }
 
-    suspend fun refreshedAccess(host: ConnectedHost): Pair<MobileHostConfiguration, MobileTokenResponse> {
+    suspend fun <T> withAuthorizedAccess(
+        host: ConnectedHost,
+        operation: suspend (accessToken: String, configuration: MobileHostConfiguration) -> T
+    ): T {
+        return try {
+            val (config, accessToken) = validAccess(host, forceRefresh = false)
+            operation(accessToken, config)
+        } catch (_: MobileAuthenticationException.TokenExpired) {
+            val (config, accessToken) = validAccess(host, forceRefresh = true)
+            try {
+                operation(accessToken, config)
+            } catch (e: MobileAuthenticationException.ReauthenticationRequired) {
+                markNeedsReauthentication(host.id, e.message ?: "The authorization could not be completed.")
+                throw e
+            }
+        } catch (e: MobileAuthenticationException.ReauthenticationRequired) {
+            markNeedsReauthentication(host.id, e.message ?: "The authorization could not be completed.")
+            throw e
+        }
+    }
+
+    private suspend fun validAccess(
+        host: ConnectedHost,
+        forceRefresh: Boolean
+    ): Pair<MobileHostConfiguration, String> {
         val lock = lockFor(host.id)
         return lock.withLock {
             val credential = credentials.load(host.id)
-                ?: throw MobileAuthenticationException.InvalidResponse()
-            val config = authentication.configuration(host)
+                ?: throw MobileAuthenticationException.ReauthenticationRequired(
+                    "Sign in again to reconnect ${host.displayName}."
+                )
+            val config = resolvedConfiguration(host)
+            val cached = if (!forceRefresh) credential.validAccessToken() else null
+            if (cached != null) {
+                return@withLock config to cached
+            }
             val token = authentication.refresh(host, credential)
             val latest = credentials.load(host.id) ?: credential
             credentials.save(
-                StoredDeviceCredential(
+                latest.updatingTokens(
                     deviceId = token.device.id,
-                    refreshToken = token.refreshToken,
-                    pushToken = latest.pushToken,
-                    pushEnvironment = latest.pushEnvironment,
-                    registrationId = latest.registrationId
+                    accessToken = token.accessToken,
+                    expiresInSeconds = token.expiresIn,
+                    refreshToken = token.refreshToken
                 ),
                 host.id
             )
-            config to token
+            updateConnection(host.id) { it.copy(needsReauthentication = false) }
+            config to token.accessToken
+        }
+    }
+
+    private suspend fun resolvedConfiguration(host: ConnectedHost): MobileHostConfiguration {
+        val now = System.currentTimeMillis()
+        val cached = configCache[host.id]
+        if (cached != null && now - cached.second < CONFIG_CACHE_TTL_MS) {
+            return cached.first
+        }
+        val fresh = authentication.configuration(host)
+        configCache[host.id] = fresh to now
+        return fresh
+    }
+
+    private fun markNeedsReauthentication(hostId: String, message: String) {
+        updateConnection(hostId) {
+            it.copy(needsReauthentication = true, pushRegistrationError = message)
         }
     }
 

@@ -27,9 +27,10 @@ The app treats a selected host as untrusted input. All discovered endpoints must
 | PKCE method | `S256` only |
 | Authorization-code lifetime | 2 minutes |
 | Web-session-ticket lifetime | 60 seconds |
-| Access-token lifetime | 15 minutes |
-| Refresh-token idle lifetime | 90 days |
-| Refresh-token absolute lifetime | 1 year |
+| Access-token lifetime | 1 hour |
+| Refresh-token idle lifetime | 180 days |
+| Refresh-token absolute lifetime | 5 years |
+| Refresh-token retry grace period | 30 seconds (single recovery while child token is unused) |
 
 The client ID and callback become release constants when the production bundle identifier is selected. A callback received for any other path is rejected.
 
@@ -246,7 +247,7 @@ client_id=org.loomio.mobile.ios&
 refresh_token=lm_rt_<opaque-random-value>
 ```
 
-Each successful refresh rotates the refresh token and returns a new access/refresh pair. The old refresh token is marked consumed atomically. Reuse of a consumed refresh token revokes the entire token family and device grant, requiring browser authentication again.
+Each successful refresh rotates the refresh token and returns a new access/refresh pair. The old refresh token is marked consumed atomically. To prevent network drops or OS process termination between server commit and local Keychain persistence from needlessly breaking push notifications, a single retry of a just-consumed refresh token is allowed within 30 seconds while its newly issued child token has not been used (revoking the orphaned child and its access tokens before issuing a replacement pair). Any replay outside that grace window, any second retry, any replay after the child was used, or presentation of a superseded child token revokes the entire token family and device grant, requiring browser authentication again. Clients should cache the access token (with its expiry) and reuse it across requests instead of rotating the refresh token on every API call.
 
 Native API requests use `Authorization: Bearer`. Cookie authentication is not accepted on `/api/v1/mobile/*`, and bearer authentication is not accepted by the ordinary web application.
 

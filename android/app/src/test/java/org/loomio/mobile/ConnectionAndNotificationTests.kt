@@ -11,6 +11,7 @@ import org.loomio.mobile.model.ActivityPage
 import org.loomio.mobile.model.AuthenticatedConnection
 import org.loomio.mobile.model.ConnectedHost
 import org.loomio.mobile.model.ConnectionProposal
+import org.loomio.mobile.model.MobileAuthenticationException
 import org.loomio.mobile.model.MobileHostConfiguration
 import org.loomio.mobile.model.MobileTokenResponse
 import org.loomio.mobile.model.StoredDeviceCredential
@@ -77,6 +78,64 @@ class ConnectionAndNotificationTests {
         assertFalse(store.uiState.value.showsTopBar)
         assertNull(creds.load(nzConn.host.id))
     }
+
+    @Test
+    fun cachedAccessTokenReusedAndReconnectRestoresAuthAfterInvalidGrant() = runTest {
+        val storage = InMemoryHostStorage()
+        val creds = InMemoryCredentialStore()
+        val auth = FakeMobileAuthService()
+        val store = ConnectionStore(storage, auth, creds)
+
+        store.proposeConnection("https://www.loomio.com")
+        store.confirmConnection {}
+        val host = store.uiState.value.connections.single().host
+        store.consumeWebSessionBootstrap(host.id)
+
+        // Cached access token avoids rotating the refresh token on subsequent calls.
+        store.registerPushIfPossible("fcm-token-abc", "production")
+        store.loadActivity()
+        store.sendTestPush(host.id, fcmToken = "fcm-token-abc", environment = "production")
+        assertEquals(0, auth.refreshCount)
+
+        // An expired access token triggers a single refresh and retry.
+        auth.expireNextActivity = true
+        store.loadActivity()
+        assertEquals(1, auth.refreshCount)
+        assertFalse(store.uiState.value.connections.single().needsReauthentication)
+
+        // A 401 invalid_grant on refresh marks the host as needing reauthentication.
+        creds.save(creds.load(host.id)!!.clearingAccessToken(), host.id)
+        auth.reauthRequired = true
+        store.sendTestPush(host.id, fcmToken = "fcm-token-abc", environment = "production")
+        assertTrue(store.uiState.value.connections.single().needsReauthentication)
+
+        // In-place reconnect clears reauth state, restores bootstrap, and re-registers push.
+        auth.reauthRequired = false
+        store.reconnect(host.id, launchBrowser = {}, fcmToken = "fcm-token-abc", environment = "production")
+        val reconnected = store.uiState.value.connections.single()
+        assertFalse(reconnected.needsReauthentication)
+        assertTrue(reconnected.pushRegistered)
+        assertEquals(host.id, reconnected.host.id)
+        assertTrue(reconnected.webSessionBootstrap != null)
+    }
+
+    @Test
+    fun foregroundHealthCheckSelfHealsMissingPushRegistration() = runTest {
+        val storage = InMemoryHostStorage()
+        val creds = InMemoryCredentialStore()
+        val auth = FakeMobileAuthService()
+        val store = ConnectionStore(storage, auth, creds)
+
+        store.proposeConnection("https://www.loomio.com")
+        store.confirmConnection {}
+        store.registerPushIfPossible("fcm-token-abc", "production")
+        assertEquals(1, auth.registerPushCount)
+
+        auth.serverPushRegistered = false
+        store.verifyHealthIfNeeded(fcmToken = "fcm-token-abc", environment = "production", force = true)
+        assertEquals(2, auth.registerPushCount)
+        assertTrue(store.uiState.value.connections.single().pushRegistered)
+    }
 }
 
 private class InMemoryHostStorage : HostListStorage {
@@ -100,6 +159,11 @@ private class InMemoryCredentialStore : CredentialStore {
 
 private class FakeMobileAuthService : MobileAuthenticationProviding {
     val activityByOrigin = mutableMapOf<String, List<ActivityItem>>()
+    var refreshCount = 0
+    var registerPushCount = 0
+    var serverPushRegistered = true
+    var expireNextActivity = false
+    var reauthRequired = false
 
     override suspend fun connect(
         proposal: ConnectionProposal,
@@ -140,6 +204,10 @@ private class FakeMobileAuthService : MobileAuthenticationProviding {
     }
 
     override suspend fun refresh(host: ConnectedHost, credential: StoredDeviceCredential): MobileTokenResponse {
+        if (reauthRequired) {
+            throw MobileAuthenticationException.ReauthenticationRequired("The authorization could not be completed.")
+        }
+        refreshCount += 1
         return MobileTokenResponse(
             tokenType = "Bearer",
             accessToken = "access-${host.displayName}",
@@ -151,12 +219,21 @@ private class FakeMobileAuthService : MobileAuthenticationProviding {
         )
     }
 
+    override suspend fun pushRegistrationStatus(
+        accessToken: String,
+        configuration: MobileHostConfiguration
+    ): Boolean = serverPushRegistered
+
     override suspend fun registerPush(
         fcmToken: String,
         environment: String,
         accessToken: String,
         configuration: MobileHostConfiguration
-    ): String = UUID.randomUUID().toString()
+    ): String {
+        registerPushCount += 1
+        serverPushRegistered = true
+        return UUID.randomUUID().toString()
+    }
 
     override suspend fun sendTestPush(accessToken: String, configuration: MobileHostConfiguration) = Unit
 
@@ -165,7 +242,13 @@ private class FakeMobileAuthService : MobileAuthenticationProviding {
         configuration: MobileHostConfiguration,
         beforeId: Int?,
         limit: Int?
-    ): ActivityPage = ActivityPage(activity = activityByOrigin[configuration.issuer].orEmpty())
+    ): ActivityPage {
+        if (expireNextActivity) {
+            expireNextActivity = false
+            throw MobileAuthenticationException.TokenExpired()
+        }
+        return ActivityPage(activity = activityByOrigin[configuration.issuer].orEmpty())
+    }
 
     override suspend fun markActivityViewed(id: Int, accessToken: String, configuration: MobileHostConfiguration) = Unit
     override suspend fun disconnect(host: ConnectedHost, credential: StoredDeviceCredential) = Unit

@@ -28,7 +28,7 @@ class Api::V1::Mobile::TokensControllerTest < ActionDispatch::IntegrationTest
     assert_equal "no-cache", response.headers["Pragma"]
     token = JSON.parse(response.body)
     assert_equal "Bearer", token["token_type"]
-    assert_equal 900, token["expires_in"]
+    assert_equal Mobile::AuthenticationService::ACCESS_TOKEN_TTL.to_i, token["expires_in"]
     assert_equal "HTTP iPhone", token.dig("device", "name")
 
     post "/api/v1/mobile/token", params: {

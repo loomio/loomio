@@ -116,6 +116,7 @@ fun LoomioWebView(
             is WebRequest.PostBootstrap -> wv.postUrl(req.endpoint, req.formBody)
             null -> Unit
         }
+        if (plan.consumeBootstrap) onConsumeBootstrap()
         if (plan.consumeDestination) onConsumeDestination()
     }
 

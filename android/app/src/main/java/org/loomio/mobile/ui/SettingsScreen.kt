@@ -36,6 +36,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
+import org.loomio.mobile.BuildConfig
 import org.loomio.mobile.service.ConnectionStore
 import org.loomio.mobile.service.ConnectionStoreUiState
 
@@ -44,6 +45,8 @@ import org.loomio.mobile.service.ConnectionStoreUiState
 fun SettingsScreen(
     uiState: ConnectionStoreUiState,
     store: ConnectionStore,
+    fcmToken: String?,
+    onLaunchBrowser: (String) -> Unit,
     onAddServer: () -> Unit,
     onDismiss: () -> Unit
 ) {
@@ -81,7 +84,11 @@ fun SettingsScreen(
                 val isActive = server.host.id == uiState.selectedHostId
                 ListItem(
                     headlineContent = { Text(server.host.displayName) },
-                    supportingContent = if (isActive) ({ Text("Active") }) else null,
+                    supportingContent = when {
+                        server.needsReauthentication -> ({ Text("Reconnect required", color = MaterialTheme.colorScheme.error) })
+                        isActive -> ({ Text("Active") })
+                        else -> null
+                    },
                     leadingContent = {
                         Icon(
                             imageVector = if (isActive) Icons.Default.CheckCircle else Icons.Default.Language,
@@ -127,17 +134,49 @@ fun SettingsScreen(
                             Text("HTTPS", color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
 
-                        active.pushRegistrationError?.let { err ->
+                        if (active.needsReauthentication) {
                             Spacer(Modifier.height(4.dp))
-                            Text(err, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
-                        }
-
-                        if (active.pushRegistered) {
+                            Text(
+                                "This device's authorization expired or was revoked. Sign in again to resume push notifications.",
+                                color = MaterialTheme.colorScheme.error,
+                                style = MaterialTheme.typography.bodySmall
+                            )
                             Button(
-                                enabled = !active.isUpdatingPush,
-                                onClick = { scope.launch { store.sendTestPush(active.host.id) } }
+                                enabled = !active.isReconnecting,
+                                onClick = {
+                                    scope.launch {
+                                        store.reconnect(
+                                            hostId = active.host.id,
+                                            launchBrowser = onLaunchBrowser,
+                                            fcmToken = fcmToken,
+                                            environment = BuildConfig.PUSH_ENVIRONMENT
+                                        )
+                                    }
+                                }
                             ) {
-                                Text("Send test notification")
+                                Text(if (active.isReconnecting) "Reconnecting..." else "Sign in again to reconnect")
+                            }
+                        } else {
+                            active.pushRegistrationError?.let { err ->
+                                Spacer(Modifier.height(4.dp))
+                                Text(err, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
+                            }
+
+                            if (active.pushRegistered) {
+                                Button(
+                                    enabled = !active.isUpdatingPush,
+                                    onClick = {
+                                        scope.launch {
+                                            store.sendTestPush(
+                                                hostId = active.host.id,
+                                                fcmToken = fcmToken,
+                                                environment = BuildConfig.PUSH_ENVIRONMENT
+                                            )
+                                        }
+                                    }
+                                ) {
+                                    Text("Send test notification")
+                                }
                             }
                         }
 

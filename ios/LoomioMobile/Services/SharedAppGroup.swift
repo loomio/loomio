@@ -6,6 +6,7 @@ enum SharedAppGroup {
     static let keychainAccessGroupSuffix = "org.loomio.mobile.shared"
     static let connectedServersKey = "connectedServers"
     static let legacyConnectedHostKey = "connectedHost"
+    static let reauthRequiredHostIDsKey = "hostsRequiringReauthentication"
 
     struct SavedConnections: Codable, Equatable, Sendable {
         let hosts: [ConnectedHost]
@@ -34,6 +35,23 @@ enum SharedAppGroup {
             return []
         }
         return saved.hosts
+    }
+
+    static func hostsRequiringReauthentication(in defaults: UserDefaults = sharedDefaults()) -> Set<UUID> {
+        let raw = defaults.stringArray(forKey: reauthRequiredHostIDsKey) ?? []
+        return Set(raw.compactMap(UUID.init(uuidString:)))
+    }
+
+    static func markHostNeedsReauthentication(_ hostID: UUID, in defaults: UserDefaults = sharedDefaults()) {
+        var ids = hostsRequiringReauthentication(in: defaults)
+        guard ids.insert(hostID).inserted else { return }
+        defaults.set(ids.map(\.uuidString).sorted(), forKey: reauthRequiredHostIDsKey)
+    }
+
+    static func clearHostNeedsReauthentication(_ hostID: UUID, in defaults: UserDefaults = sharedDefaults()) {
+        var ids = hostsRequiringReauthentication(in: defaults)
+        guard ids.remove(hostID) != nil else { return }
+        defaults.set(ids.map(\.uuidString).sorted(), forKey: reauthRequiredHostIDsKey)
     }
 
     static func keychainAccessGroup(bundle: Bundle = .main) -> String? {

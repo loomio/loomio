@@ -4,6 +4,8 @@ import Security
 struct StoredDeviceCredential: Codable, Equatable, Sendable {
     let deviceID: UUID
     let refreshToken: String
+    let accessToken: String?
+    let accessTokenExpiresAt: Date?
     let apnsToken: String?
     let apnsEnvironment: String?
     let registrationID: UUID?
@@ -11,15 +13,75 @@ struct StoredDeviceCredential: Codable, Equatable, Sendable {
     init(
         deviceID: UUID,
         refreshToken: String,
+        accessToken: String? = nil,
+        accessTokenExpiresAt: Date? = nil,
         apnsToken: String? = nil,
         apnsEnvironment: String? = nil,
         registrationID: UUID? = nil
     ) {
         self.deviceID = deviceID
         self.refreshToken = refreshToken
+        self.accessToken = accessToken
+        self.accessTokenExpiresAt = accessTokenExpiresAt
         self.apnsToken = apnsToken
         self.apnsEnvironment = apnsEnvironment
         self.registrationID = registrationID
+    }
+
+    func validAccessToken(now: Date = Date(), leeway: TimeInterval = 60) -> String? {
+        guard let accessToken,
+              !accessToken.isEmpty,
+              let accessTokenExpiresAt,
+              accessTokenExpiresAt.timeIntervalSince(now) > leeway else {
+            return nil
+        }
+        return accessToken
+    }
+
+    func updatingTokens(
+        deviceID: UUID,
+        accessToken: String,
+        expiresIn: Int,
+        refreshToken: String,
+        now: Date = Date()
+    ) -> StoredDeviceCredential {
+        StoredDeviceCredential(
+            deviceID: deviceID,
+            refreshToken: refreshToken,
+            accessToken: accessToken,
+            accessTokenExpiresAt: now.addingTimeInterval(TimeInterval(max(expiresIn, 0))),
+            apnsToken: apnsToken,
+            apnsEnvironment: apnsEnvironment,
+            registrationID: registrationID
+        )
+    }
+
+    func clearingAccessToken() -> StoredDeviceCredential {
+        StoredDeviceCredential(
+            deviceID: deviceID,
+            refreshToken: refreshToken,
+            accessToken: nil,
+            accessTokenExpiresAt: nil,
+            apnsToken: apnsToken,
+            apnsEnvironment: apnsEnvironment,
+            registrationID: registrationID
+        )
+    }
+
+    func updatingPushRegistration(
+        apnsToken: String,
+        apnsEnvironment: String,
+        registrationID: UUID
+    ) -> StoredDeviceCredential {
+        StoredDeviceCredential(
+            deviceID: deviceID,
+            refreshToken: refreshToken,
+            accessToken: accessToken,
+            accessTokenExpiresAt: accessTokenExpiresAt,
+            apnsToken: apnsToken,
+            apnsEnvironment: apnsEnvironment,
+            registrationID: registrationID
+        )
     }
 }
 

@@ -110,6 +110,7 @@ enum WebContentTerminationAction: Equatable {
 
 struct WebNavigationState {
     private(set) var isBootstrapping = false
+    private(set) var activeBootstrap: WebSessionBootstrap?
     private(set) var pendingDestination: URL?
     private(set) var activeInitialDestination: URL?
     private var lastForegroundTerminationAt: Date?
@@ -122,6 +123,7 @@ struct WebNavigationState {
     ) -> WebNavigationPlan {
         if let bootstrap {
             isBootstrapping = true
+            activeBootstrap = bootstrap
             pendingDestination = destination
             activeInitialDestination = nil
             return WebNavigationPlan(
@@ -151,11 +153,23 @@ struct WebNavigationState {
         destination: URL?,
         currentURL: URL?
     ) -> WebNavigationPlan {
+        if let bootstrap {
+            if activeBootstrap == bootstrap {
+                return WebNavigationPlan(request: nil, consumeBootstrap: true, consumeDestination: false)
+            }
+            isBootstrapping = true
+            activeBootstrap = bootstrap
+            if let destination { pendingDestination = destination }
+            activeInitialDestination = nil
+            return WebNavigationPlan(
+                request: Self.bootstrapRequest(for: bootstrap),
+                consumeBootstrap: true,
+                consumeDestination: destination != nil
+            )
+        }
+        activeBootstrap = nil
         guard let destination else {
             activeInitialDestination = nil
-            return WebNavigationPlan(request: nil, consumeBootstrap: false, consumeDestination: false)
-        }
-        guard bootstrap == nil else {
             return WebNavigationPlan(request: nil, consumeBootstrap: false, consumeDestination: false)
         }
         if isBootstrapping {
@@ -296,6 +310,9 @@ private struct WebContainer: UIViewRepresentable {
         )
         if let request = plan.request {
             webView.load(request)
+        }
+        if plan.consumeBootstrap {
+            Task { @MainActor in didStartBootstrap() }
         }
         if plan.consumeDestination {
             Task { @MainActor in didStartDestination() }

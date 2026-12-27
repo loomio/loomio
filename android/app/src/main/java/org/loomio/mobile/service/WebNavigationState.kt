@@ -30,6 +30,7 @@ enum class RenderProcessTerminationAction {
 class WebNavigationState {
     var isBootstrapping: Boolean = false
         private set
+    private var activeBootstrap: WebSessionBootstrap? = null
     var pendingDestination: String? = null
         private set
     var activeInitialDestination: String? = null
@@ -44,6 +45,7 @@ class WebNavigationState {
     ): WebNavigationPlan {
         if (bootstrap != null) {
             isBootstrapping = true
+            activeBootstrap = bootstrap
             pendingDestination = destination
             activeInitialDestination = null
             return WebNavigationPlan(
@@ -76,11 +78,26 @@ class WebNavigationState {
         destination: String?,
         currentUrl: String?
     ): WebNavigationPlan {
+        if (bootstrap != null) {
+            if (activeBootstrap == bootstrap) {
+                return WebNavigationPlan(request = null, consumeBootstrap = true, consumeDestination = false)
+            }
+            isBootstrapping = true
+            activeBootstrap = bootstrap
+            if (destination != null) pendingDestination = destination
+            activeInitialDestination = null
+            return WebNavigationPlan(
+                request = WebRequest.PostBootstrap(
+                    endpoint = bootstrap.endpoint,
+                    formBody = "ticket=${java.net.URLEncoder.encode(bootstrap.ticket, "UTF-8")}".toByteArray()
+                ),
+                consumeBootstrap = true,
+                consumeDestination = destination != null
+            )
+        }
+        activeBootstrap = null
         if (destination == null) {
             activeInitialDestination = null
-            return WebNavigationPlan(request = null, consumeBootstrap = false, consumeDestination = false)
-        }
-        if (bootstrap != null) {
             return WebNavigationPlan(request = null, consumeBootstrap = false, consumeDestination = false)
         }
         if (isBootstrapping) {

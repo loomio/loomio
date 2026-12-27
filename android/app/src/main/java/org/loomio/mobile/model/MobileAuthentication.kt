@@ -209,13 +209,47 @@ data class RelayRegistrationResponse(
 )
 
 @Serializable
+data class PushRegistrationStatusResponse(
+    val registered: Boolean
+)
+
+@Serializable
 data class StoredDeviceCredential(
     val deviceId: String,
     val refreshToken: String,
+    val accessToken: String? = null,
+    val accessTokenExpiresAtEpochMs: Long? = null,
     val pushToken: String? = null,
     val pushEnvironment: String? = null,
     val registrationId: String? = null
-)
+) {
+    fun validAccessToken(
+        nowMs: Long = System.currentTimeMillis(),
+        leewayMs: Long = 60_000L
+    ): String? {
+        val token = accessToken?.takeIf { it.isNotEmpty() } ?: return null
+        val expiresAt = accessTokenExpiresAtEpochMs ?: return null
+        return if (expiresAt - nowMs > leewayMs) token else null
+    }
+
+    fun updatingTokens(
+        deviceId: String,
+        accessToken: String,
+        expiresInSeconds: Int,
+        refreshToken: String,
+        nowMs: Long = System.currentTimeMillis()
+    ): StoredDeviceCredential = copy(
+        deviceId = deviceId,
+        refreshToken = refreshToken,
+        accessToken = accessToken,
+        accessTokenExpiresAtEpochMs = nowMs + expiresInSeconds.coerceAtLeast(0) * 1_000L
+    )
+
+    fun clearingAccessToken(): StoredDeviceCredential = copy(
+        accessToken = null,
+        accessTokenExpiresAtEpochMs = null
+    )
+}
 
 sealed class MobileAuthenticationException(message: String) : Exception(message) {
     class UnsupportedHost : MobileAuthenticationException("This Loomio host does not support the mobile app.")
@@ -225,5 +259,8 @@ sealed class MobileAuthenticationException(message: String) : Exception(message)
     class InvalidCallback : MobileAuthenticationException("The authentication callback was invalid.")
     class StateMismatch : MobileAuthenticationException("The authentication response did not match this sign-in attempt.")
     class Cancelled : MobileAuthenticationException("Sign-in was cancelled.")
+    class TokenExpired : MobileAuthenticationException("Your session token expired. Please try again.")
+    class MissingPushRegistration : MobileAuthenticationException("Push notifications are not registered for this device yet.")
+    class ReauthenticationRequired(message: String) : MobileAuthenticationException(message)
     class Server(message: String) : MobileAuthenticationException(message)
 }

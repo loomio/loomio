@@ -55,8 +55,99 @@ final class NotificationContentResolverTests: XCTestCase {
         )
         let rotated = credentialBox.load(host.id)
         XCTAssertEqual(rotated?.refreshToken, "rotated-refresh")
+        XCTAssertEqual(rotated?.accessToken, "fresh-access")
+        XCTAssertNotNil(rotated?.accessTokenExpiresAt)
         XCTAssertEqual(rotated?.apnsToken, "apns-token-1")
         XCTAssertEqual(rotated?.registrationID, registrationID)
+    }
+
+    func testReusesCachedAccessTokenWithoutRotatingRefreshToken() async throws {
+        let host = try ConnectedHost(input: "https://www.loomio.com")
+        let registrationID = UUID()
+        let deviceID = UUID()
+        let now = Date(timeIntervalSince1970: 1_700_000_000)
+        let credentialBox = CredentialBox([
+            host.id: StoredDeviceCredential(
+                deviceID: deviceID,
+                refreshToken: "initial-refresh",
+                accessToken: "cached-access",
+                accessTokenExpiresAt: now.addingTimeInterval(600),
+                apnsToken: "apns-token-1",
+                apnsEnvironment: "production",
+                registrationID: registrationID
+            )
+        ])
+        let transport = CountingNotificationTransport(
+            deviceID: deviceID,
+            items: [
+                ActivityItem(
+                    id: 99,
+                    kind: "new_comment",
+                    title: "Cached Test",
+                    body: "Rob commented",
+                    name: nil,
+                    actorName: "Rob",
+                    url: "/d/cached/99",
+                    createdAt: now,
+                    viewed: false
+                )
+            ]
+        )
+        let lockDir = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: lockDir) }
+
+        let resolver = NotificationContentResolver(
+            loadHosts: { [host] },
+            loadCredential: { credentialBox.load($0) },
+            saveCredential: { credentialBox.save($0, for: $1) },
+            markNeedsReauthentication: { _ in XCTFail("Should not mark reauth on success") },
+            clearNeedsReauthentication: { _ in },
+            transport: transport,
+            lockDirectory: lockDir,
+            now: { now }
+        )
+
+        let resolved = await resolver.resolve(registrationIDString: registrationID.uuidString)
+        XCTAssertEqual(resolved?.title, "Cached Test")
+        XCTAssertEqual(transport.refreshCount, 0)
+        XCTAssertEqual(credentialBox.load(host.id)?.refreshToken, "initial-refresh")
+    }
+
+    func testMarksHostForReauthenticationWhenExtensionRefreshReturnsInvalidGrant() async throws {
+        let host = try ConnectedHost(input: "https://www.loomio.com")
+        let registrationID = UUID()
+        let deviceID = UUID()
+        let credentialBox = CredentialBox([
+            host.id: StoredDeviceCredential(
+                deviceID: deviceID,
+                refreshToken: "stale-refresh",
+                apnsToken: "apns-token-1",
+                apnsEnvironment: "production",
+                registrationID: registrationID
+            )
+        ])
+        let transport = CountingNotificationTransport(
+            deviceID: deviceID,
+            items: [],
+            refreshError: MobileAuthenticationError.reauthenticationRequired("The authorization could not be completed.")
+        )
+        let lockDir = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: lockDir) }
+        let markedBox = MarkedHostBox()
+
+        let resolver = NotificationContentResolver(
+            loadHosts: { [host] },
+            loadCredential: { credentialBox.load($0) },
+            saveCredential: { credentialBox.save($0, for: $1) },
+            markNeedsReauthentication: { markedBox.mark($0) },
+            clearNeedsReauthentication: { _ in },
+            transport: transport,
+            lockDirectory: lockDir
+        )
+
+        let resolved = await resolver.resolve(registrationIDString: registrationID.uuidString)
+        XCTAssertNil(resolved)
+        XCTAssertEqual(markedBox.markedIDs, [host.id])
     }
 
     func testIncludesHostSubtitleWhenMultipleServersConnectedAndFallsBackWithoutBody() async throws {
@@ -224,6 +315,63 @@ private struct StubNotificationTransport: NotificationActivityTransport {
             device: MobileTokenResponse.Device(id: deviceID, name: "Test phone"),
             scope: "activity:read"
         )
+    }
+
+    func latestActivity(accessToken: String, configuration: MobileHostConfiguration) async throws -> [ActivityItem] {
+        items
+    }
+}
+
+private final class MarkedHostBox: @unchecked Sendable {
+    private let lock = NSLock()
+    private var ids: [UUID] = []
+
+    func mark(_ id: UUID) {
+        lock.lock()
+        ids.append(id)
+        lock.unlock()
+    }
+
+    var markedIDs: [UUID] {
+        lock.lock()
+        defer { lock.unlock() }
+        return ids
+    }
+}
+
+private final class CountingNotificationTransport: NotificationActivityTransport, @unchecked Sendable {
+    private let lock = NSLock()
+    private let deviceID: UUID
+    private let items: [ActivityItem]
+    private let refreshError: Error?
+    private var _refreshCount = 0
+
+    init(deviceID: UUID, items: [ActivityItem], refreshError: Error? = nil) {
+        self.deviceID = deviceID
+        self.items = items
+        self.refreshError = refreshError
+    }
+
+    var refreshCount: Int {
+        lock.lock()
+        defer { lock.unlock() }
+        return _refreshCount
+    }
+
+    func configuration(for host: ConnectedHost) async throws -> MobileHostConfiguration {
+        try await StubNotificationTransport(deviceID: deviceID, items: items).configuration(for: host)
+    }
+
+    func refresh(host: ConnectedHost, credential: StoredDeviceCredential) async throws -> MobileTokenResponse {
+        incrementRefreshCount()
+        if let refreshError { throw refreshError }
+        return try await StubNotificationTransport(deviceID: deviceID, items: items).refresh(host: host, credential: credential)
+    }
+
+    private func incrementRefreshCount() {
+        lock.lock()
+        _refreshCount += 1
+        lock.unlock()
     }
 
     func latestActivity(accessToken: String, configuration: MobileHostConfiguration) async throws -> [ActivityItem] {

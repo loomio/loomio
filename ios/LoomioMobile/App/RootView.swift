@@ -3,6 +3,7 @@ import SwiftUI
 struct RootView: View {
     @EnvironmentObject private var connectionStore: ConnectionStore
     @EnvironmentObject private var pushNotifications: PushNotificationManager
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         Group {
@@ -19,6 +20,15 @@ struct RootView: View {
             if let token = pushNotifications.deviceToken {
                 await connectionStore.registerPushIfPossible(
                     apnsToken: token,
+                    environment: pushNotifications.apnsEnvironment
+                )
+            }
+        }
+        .onChange(of: scenePhase) { _, phase in
+            guard phase == .active, connectionStore.connectedHost != nil else { return }
+            Task {
+                await connectionStore.verifyHealthOnForeground(
+                    apnsToken: pushNotifications.deviceToken,
                     environment: pushNotifications.apnsEnvironment
                 )
             }

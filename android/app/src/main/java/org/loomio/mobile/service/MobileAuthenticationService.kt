@@ -19,6 +19,7 @@ import org.loomio.mobile.model.ConnectionProposal
 import org.loomio.mobile.model.MobileAuthenticationException
 import org.loomio.mobile.model.MobileHostConfiguration
 import org.loomio.mobile.model.MobileTokenResponse
+import org.loomio.mobile.model.PushRegistrationStatusResponse
 import org.loomio.mobile.model.RelayAuthorizationResponse
 import org.loomio.mobile.model.RelayRegistrationResponse
 import org.loomio.mobile.model.StoredDeviceCredential
@@ -41,6 +42,7 @@ interface MobileAuthenticationProviding {
 
     suspend fun configuration(host: ConnectedHost): MobileHostConfiguration
     suspend fun refresh(host: ConnectedHost, credential: StoredDeviceCredential): MobileTokenResponse
+    suspend fun pushRegistrationStatus(accessToken: String, configuration: MobileHostConfiguration): Boolean
     suspend fun registerPush(
         fcmToken: String,
         environment: String,
@@ -155,7 +157,22 @@ class MobileAuthenticationService(
             .post(body)
             .header("Accept", "application/json")
             .build()
-        executeJson(request)
+        val token: MobileTokenResponse = executeJson(request, isTokenRefresh = true)
+        validateTokenResponse(token)
+        token
+    }
+
+    override suspend fun pushRegistrationStatus(
+        accessToken: String,
+        configuration: MobileHostConfiguration
+    ): Boolean = withContext(Dispatchers.IO) {
+        val request = Request.Builder()
+            .url(configuration.pushRegistrationEndpoint)
+            .get()
+            .header("Authorization", "Bearer $accessToken")
+            .header("Accept", "application/json")
+            .build()
+        executeJson<PushRegistrationStatusResponse>(request).registered
     }
 
     override suspend fun registerPush(
@@ -195,9 +212,16 @@ class MobileAuthenticationService(
             .build()
         client.newCall(request).execute().use { response ->
             val bytes = response.body?.bytes() ?: ByteArray(0)
-            if (bytes.size > MAX_RESPONSE_BYTES || response.code != 202) {
+            if (bytes.size > MAX_RESPONSE_BYTES) {
                 throw MobileAuthenticationException.InvalidResponse()
             }
+            if (response.code == 202) return@use
+            val text = bytes.toString(StandardCharsets.UTF_8)
+            val serverError = runCatching { json.decodeFromString<ServerError>(text) }.getOrNull()
+            if (response.code == 400 && serverError?.error == "invalid_request") {
+                throw MobileAuthenticationException.MissingPushRegistration()
+            }
+            throw classifyServerError(serverError, response.code, isTokenRefresh = false)
         }
     }
 
@@ -238,28 +262,51 @@ class MobileAuthenticationService(
             .build()
         client.newCall(request).execute().use { response ->
             val bytes = response.body?.bytes() ?: ByteArray(0)
-            if (bytes.size > MAX_RESPONSE_BYTES || response.code !in 200..299) {
+            if (bytes.size > MAX_RESPONSE_BYTES) {
                 throw MobileAuthenticationException.InvalidResponse()
+            }
+            if (response.code !in 200..299) {
+                val text = bytes.toString(StandardCharsets.UTF_8)
+                val serverError = runCatching { json.decodeFromString<ServerError>(text) }.getOrNull()
+                throw classifyServerError(serverError, response.code, isTokenRefresh = false)
             }
         }
     }
 
     override suspend fun disconnect(host: ConnectedHost, credential: StoredDeviceCredential) =
         withContext(Dispatchers.IO) {
-            val token = refresh(host, credential)
-            val request = Request.Builder()
-                .url("${host.origin}/api/v1/mobile/device")
-                .delete()
-                .header("Authorization", "Bearer ${token.accessToken}")
-                .header("Accept", "application/json")
-                .build()
-            client.newCall(request).execute().use { response ->
-                val bytes = response.body?.bytes() ?: ByteArray(0)
-                if (bytes.size > MAX_RESPONSE_BYTES || response.code !in 200..299) {
-                    throw MobileAuthenticationException.InvalidResponse()
+            val cached = credential.validAccessToken()
+            if (cached != null) {
+                try {
+                    deleteDevice(host, cached)
+                    return@withContext
+                } catch (_: MobileAuthenticationException.TokenExpired) {
+                    // Fall back to refreshing if the cached access token was rejected.
                 }
             }
+            val token = refresh(host, credential)
+            deleteDevice(host, token.accessToken)
         }
+
+    private fun deleteDevice(host: ConnectedHost, accessToken: String) {
+        val request = Request.Builder()
+            .url("${host.origin}/api/v1/mobile/device")
+            .delete()
+            .header("Authorization", "Bearer $accessToken")
+            .header("Accept", "application/json")
+            .build()
+        client.newCall(request).execute().use { response ->
+            val bytes = response.body?.bytes() ?: ByteArray(0)
+            if (bytes.size > MAX_RESPONSE_BYTES) {
+                throw MobileAuthenticationException.InvalidResponse()
+            }
+            if (response.code !in 200..299) {
+                val text = bytes.toString(StandardCharsets.UTF_8)
+                val serverError = runCatching { json.decodeFromString<ServerError>(text) }.getOrNull()
+                throw classifyServerError(serverError, response.code, isTokenRefresh = false)
+            }
+        }
+    }
 
     private suspend fun fetchConfiguration(proposal: ConnectionProposal): MobileHostConfiguration =
         withContext(Dispatchers.IO) {
@@ -316,7 +363,7 @@ class MobileAuthenticationService(
         executeJson(request)
     }
 
-    private inline fun <reified T> executeJson(request: Request): T {
+    private inline fun <reified T> executeJson(request: Request, isTokenRefresh: Boolean = false): T {
         client.newCall(request).execute().use { response ->
             val bytes = response.body?.bytes() ?: ByteArray(0)
             if (bytes.size > MAX_RESPONSE_BYTES) {
@@ -325,12 +372,28 @@ class MobileAuthenticationService(
             val text = bytes.toString(StandardCharsets.UTF_8)
             if (response.code !in 200..299) {
                 val serverError = runCatching { json.decodeFromString<ServerError>(text) }.getOrNull()
-                throw MobileAuthenticationException.Server(
-                    serverError?.errorDescription ?: "The Loomio host rejected the authentication request."
-                )
+                throw classifyServerError(serverError, response.code, isTokenRefresh = isTokenRefresh)
             }
             return json.decodeFromString(text)
         }
+    }
+
+    private fun classifyServerError(
+        serverError: ServerError?,
+        statusCode: Int,
+        isTokenRefresh: Boolean
+    ): MobileAuthenticationException {
+        val message = serverError?.errorDescription ?: "The Loomio host rejected the authentication request."
+        val code = serverError?.error
+        if (statusCode == 401) {
+            if (isTokenRefresh || code == "invalid_grant" || code == "device_revoked" || code == "invalid_client") {
+                return MobileAuthenticationException.ReauthenticationRequired(message)
+            }
+            if (code == "invalid_token") {
+                return MobileAuthenticationException.TokenExpired()
+            }
+        }
+        return MobileAuthenticationException.Server(message)
     }
 
     private fun validateTokenResponse(token: MobileTokenResponse) {

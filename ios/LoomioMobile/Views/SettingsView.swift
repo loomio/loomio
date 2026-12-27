@@ -2,6 +2,7 @@ import SwiftUI
 
 struct SettingsView: View {
     @EnvironmentObject private var connectionStore: ConnectionStore
+    @EnvironmentObject private var pushNotifications: PushNotificationManager
     @Environment(\.dismiss) private var dismiss
     @State private var confirmDisconnect = false
     let onAddServer: () -> Void
@@ -28,7 +29,11 @@ struct SettingsView: View {
                                     systemImage: connectionStore.selectedHostID == server.id ? "checkmark.circle.fill" : "globe"
                                 )
                                 Spacer()
-                                if connectionStore.selectedHostID == server.id {
+                                if server.needsReauthentication {
+                                    Text("Reconnect")
+                                        .font(.caption)
+                                        .foregroundStyle(.orange)
+                                } else if connectionStore.selectedHostID == server.id {
                                     Text("Active")
                                         .font(.caption)
                                         .foregroundStyle(.secondary)
@@ -53,16 +58,48 @@ struct SettingsView: View {
                         LabeledContent("Secure connection", value: host.origin.scheme?.uppercased() ?? "HTTPS")
                     }
 
-                    if let error = connection.pushRegistrationError {
+                    if connection.needsReauthentication {
+                        Section("Notifications") {
+                            Label(
+                                "This device's authorization expired or was revoked. Sign in again to resume push notifications.",
+                                systemImage: "exclamationmark.triangle.fill"
+                            )
+                            .font(.footnote)
+                            .foregroundStyle(.orange)
+
+                            Button {
+                                Task {
+                                    await connectionStore.reconnect(
+                                        connection,
+                                        apnsToken: pushNotifications.deviceToken,
+                                        environment: pushNotifications.apnsEnvironment
+                                    )
+                                }
+                            } label: {
+                                if connection.isReconnecting {
+                                    ProgressView()
+                                } else {
+                                    Text("Sign in again to reconnect")
+                                }
+                            }
+                            .disabled(connection.isReconnecting)
+                            .accessibilityIdentifier("settingsReconnectButton")
+                        }
+                    } else if let error = connection.pushRegistrationError {
                         Section("Notifications") {
                             Text(error).foregroundStyle(.secondary)
                         }
                     }
 
-                    if connection.pushRegistered {
+                    if connection.pushRegistered && !connection.needsReauthentication {
                         Section("Notifications") {
                             Button("Send test notification") {
-                                Task { await connection.sendTestPush() }
+                                Task {
+                                    await connection.sendTestPush(
+                                        apnsToken: pushNotifications.deviceToken,
+                                        environment: pushNotifications.apnsEnvironment
+                                    )
+                                }
                             }
                             .disabled(connection.isUpdatingPush)
                         }

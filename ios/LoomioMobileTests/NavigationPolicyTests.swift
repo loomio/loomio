@@ -162,6 +162,30 @@ final class WebNavigationStateTests: XCTestCase {
         XCTAssertEqual(update.request?.url, destination)
     }
 
+    func testReconnectBootstrapLoadsInUpdatePlanWithoutDoublePosting() throws {
+        let host = try ConnectedHost(input: "https://www.loomio.com")
+        var state = WebNavigationState()
+        _ = state.initialPlan(host: host, bootstrap: nil, destination: nil)
+
+        let reconnectBootstrap = WebSessionBootstrap(
+            endpoint: URL(string: "https://www.loomio.com/mobile/web-session")!,
+            ticket: "lm_ws_reconnect_ticket"
+        )
+        let firstUpdate = state.updatePlan(bootstrap: reconnectBootstrap, destination: nil, currentURL: host.dashboardURL)
+        XCTAssertEqual(firstUpdate.request?.url, reconnectBootstrap.endpoint)
+        XCTAssertEqual(firstUpdate.request?.httpMethod, "POST")
+        XCTAssertTrue(firstUpdate.consumeBootstrap)
+        XCTAssertTrue(state.isBootstrapping)
+
+        // SwiftUI re-rendering before didStartBootstrap runs must not POST the one-time ticket twice.
+        let duplicateUpdate = state.updatePlan(bootstrap: reconnectBootstrap, destination: nil, currentURL: host.dashboardURL)
+        XCTAssertNil(duplicateUpdate.request)
+        XCTAssertTrue(duplicateUpdate.consumeBootstrap)
+
+        let clearedUpdate = state.updatePlan(bootstrap: nil, destination: nil, currentURL: reconnectBootstrap.endpoint)
+        XCTAssertNil(clearedUpdate.request)
+    }
+
     func testWebContentTerminationReloadsSilentlyInBackgroundAndReportsCrashLoopInForeground() {
         var state = WebNavigationState()
         let start = Date(timeIntervalSince1970: 1_700_000_000)

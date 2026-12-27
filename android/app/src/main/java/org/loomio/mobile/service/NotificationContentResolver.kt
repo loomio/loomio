@@ -30,12 +30,13 @@ class NotificationContentResolver(
         } ?: return null
 
         return try {
-            val (config, token) = connectionStore.refreshedAccess(matching.host)
-            val page = authentication.activity(
-                accessToken = token.accessToken,
-                configuration = config,
-                limit = 5
-            )
+            val page = connectionStore.withAuthorizedAccess(matching.host) { accessToken, config ->
+                authentication.activity(
+                    accessToken = accessToken,
+                    configuration = config,
+                    limit = 5
+                )
+            }
             val item = page.activity.firstOrNull { !it.viewed } ?: page.activity.firstOrNull()
                 ?: return null
             val destinationPath = item.destinationUrl(matching.host)?.let { item.url }

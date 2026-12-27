@@ -260,6 +260,10 @@ struct RelayRegistrationResponse: Decodable, Sendable {
     }
 }
 
+struct PushRegistrationStatusResponse: Decodable, Sendable {
+    let registered: Bool
+}
+
 enum MobileAuthenticationError: LocalizedError, Equatable {
     case unsupportedHost
     case invalidResponse
@@ -269,7 +273,15 @@ enum MobileAuthenticationError: LocalizedError, Equatable {
     case stateMismatch
     case authenticationCancelled
     case noPresentationWindow
+    case tokenExpired
+    case missingPushRegistration
+    case reauthenticationRequired(String)
     case server(String)
+
+    var isReauthenticationRequired: Bool {
+        if case .reauthenticationRequired = self { return true }
+        return false
+    }
 
     var errorDescription: String? {
         switch self {
@@ -281,6 +293,9 @@ enum MobileAuthenticationError: LocalizedError, Equatable {
         case .stateMismatch: "The authentication response did not match this sign-in attempt."
         case .authenticationCancelled: "Sign-in was cancelled."
         case .noPresentationWindow: "Sign-in requires an active Loomio window. Return to the app and try again."
+        case .tokenExpired: "Your session token expired. Please try again."
+        case .missingPushRegistration: "Push notifications are not registered for this device yet."
+        case .reauthenticationRequired(let message): message
         case .server(let message): message
         }
     }

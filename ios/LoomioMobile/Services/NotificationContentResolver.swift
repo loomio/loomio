@@ -72,13 +72,39 @@ struct URLSessionNotificationTransport: NotificationActivityTransport {
 
         let (data, response) = try await session.data(for: request)
         guard data.count <= Self.maximumResponseBytes,
-              let http = response as? HTTPURLResponse,
-              (200..<300).contains(http.statusCode) else {
+              let http = response as? HTTPURLResponse else {
             throw MobileAuthenticationError.invalidResponse
+        }
+        guard (200..<300).contains(http.statusCode) else {
+            let error = try? JSONDecoder().decode(ExtensionServerError.self, from: data)
+            let message = error?.errorDescription ?? "The Loomio host rejected the authentication request."
+            let code = error?.error
+            if http.statusCode == 401 {
+                if request.url?.path == "/api/v1/mobile/token"
+                    || code == "invalid_grant"
+                    || code == "device_revoked"
+                    || code == "invalid_client" {
+                    throw MobileAuthenticationError.reauthenticationRequired(message)
+                }
+                if code == "invalid_token" {
+                    throw MobileAuthenticationError.tokenExpired
+                }
+            }
+            throw MobileAuthenticationError.server(message)
         }
         let decoder = JSONDecoder()
         if decodeISO8601Dates { decoder.dateDecodingStrategy = .iso8601 }
         return try decoder.decode(type, from: data)
+    }
+}
+
+private struct ExtensionServerError: Decodable {
+    let error: String
+    let errorDescription: String?
+
+    enum CodingKeys: String, CodingKey {
+        case error
+        case errorDescription = "error_description"
     }
 }
 
@@ -100,21 +126,30 @@ struct NotificationContentResolver: Sendable {
     let loadHosts: @Sendable () -> [ConnectedHost]
     let loadCredential: @Sendable (UUID) throws -> StoredDeviceCredential?
     let saveCredential: @Sendable (StoredDeviceCredential, UUID) throws -> Void
+    let markNeedsReauthentication: @Sendable (UUID) -> Void
+    let clearNeedsReauthentication: @Sendable (UUID) -> Void
     let transport: any NotificationActivityTransport
     let lockDirectory: URL?
+    let now: @Sendable () -> Date
 
     init(
         loadHosts: @escaping @Sendable () -> [ConnectedHost] = { SharedAppGroup.loadSavedHosts() },
         loadCredential: @escaping @Sendable (UUID) throws -> StoredDeviceCredential? = { try KeychainCredentialStore.load(for: $0) },
         saveCredential: @escaping @Sendable (StoredDeviceCredential, UUID) throws -> Void = { try KeychainCredentialStore.save($0, for: $1) },
+        markNeedsReauthentication: @escaping @Sendable (UUID) -> Void = { SharedAppGroup.markHostNeedsReauthentication($0) },
+        clearNeedsReauthentication: @escaping @Sendable (UUID) -> Void = { SharedAppGroup.clearHostNeedsReauthentication($0) },
         transport: any NotificationActivityTransport = URLSessionNotificationTransport(),
-        lockDirectory: URL? = nil
+        lockDirectory: URL? = nil,
+        now: @escaping @Sendable () -> Date = { Date() }
     ) {
         self.loadHosts = loadHosts
         self.loadCredential = loadCredential
         self.saveCredential = saveCredential
+        self.markNeedsReauthentication = markNeedsReauthentication
+        self.clearNeedsReauthentication = clearNeedsReauthentication
         self.transport = transport
         self.lockDirectory = lockDirectory
+        self.now = now
     }
 
     func resolve(registrationIDString: String?) async -> ResolvedNotificationContent? {
@@ -129,31 +164,12 @@ struct NotificationContentResolver: Sendable {
         }
 
         do {
-            let (configuration, accessToken) = try await CredentialRefreshLock.withLock(
-                for: host.id,
-                directory: lockDirectory
-            ) {
-                guard let credential = try loadCredential(host.id),
-                      credential.registrationID == registrationID else {
-                    throw MobileAuthenticationError.invalidResponse
-                }
-                let configuration = try await transport.configuration(for: host)
-                let token = try await transport.refresh(host: host, credential: credential)
-                let latestCredential = (try? loadCredential(host.id)) ?? credential
-                try saveCredential(
-                    StoredDeviceCredential(
-                        deviceID: token.device.id,
-                        refreshToken: token.refreshToken,
-                        apnsToken: latestCredential.apnsToken,
-                        apnsEnvironment: latestCredential.apnsEnvironment,
-                        registrationID: latestCredential.registrationID
-                    ),
-                    host.id
-                )
-                return (configuration, token.accessToken)
-            }
-
-            let items = try await transport.latestActivity(accessToken: accessToken, configuration: configuration)
+            let configuration = try await transport.configuration(for: host)
+            let items = try await fetchLatestActivity(
+                for: host,
+                registrationID: registrationID,
+                configuration: configuration
+            )
             guard let item = items.first(where: { !$0.viewed }) ?? items.first else {
                 return nil
             }
@@ -165,8 +181,87 @@ struct NotificationContentResolver: Sendable {
                 body: item.notificationBody,
                 destinationPath: destinationPath
             )
+        } catch let error as MobileAuthenticationError where error.isReauthenticationRequired {
+            markNeedsReauthentication(host.id)
+            return nil
         } catch {
             return nil
         }
+    }
+
+    private func fetchLatestActivity(
+        for host: ConnectedHost,
+        registrationID: UUID,
+        configuration: MobileHostConfiguration
+    ) async throws -> [ActivityItem] {
+        if let credential = try loadCredential(host.id),
+           credential.registrationID == registrationID,
+           let cachedAccessToken = credential.validAccessToken(now: now()) {
+            do {
+                return try await transport.latestActivity(
+                    accessToken: cachedAccessToken,
+                    configuration: configuration
+                )
+            } catch MobileAuthenticationError.tokenExpired {
+                let refreshedToken = try await refreshAccessToken(
+                    for: host,
+                    registrationID: registrationID,
+                    ignoringCachedToken: cachedAccessToken
+                )
+                return try await transport.latestActivity(
+                    accessToken: refreshedToken,
+                    configuration: configuration
+                )
+            }
+        }
+
+        let accessToken = try await refreshAccessToken(
+            for: host,
+            registrationID: registrationID,
+            ignoringCachedToken: nil
+        )
+        return try await transport.latestActivity(accessToken: accessToken, configuration: configuration)
+    }
+
+    private func refreshAccessToken(
+        for host: ConnectedHost,
+        registrationID: UUID,
+        ignoringCachedToken: String?
+    ) async throws -> String {
+        // Keep the refresh + Keychain save atomic against extension expiration cancellation
+        // so a rotated refresh token is not dropped before it reaches Keychain.
+        let loadCredential = self.loadCredential
+        let saveCredential = self.saveCredential
+        let clearNeedsReauthentication = self.clearNeedsReauthentication
+        let transport = self.transport
+        let lockDirectory = self.lockDirectory
+        let now = self.now
+
+        return try await Task.detached(priority: .userInitiated) {
+            try await CredentialRefreshLock.withLock(for: host.id, directory: lockDirectory) {
+                guard let credential = try loadCredential(host.id),
+                      credential.registrationID == registrationID else {
+                    throw MobileAuthenticationError.invalidResponse
+                }
+                if let cached = credential.validAccessToken(now: now()),
+                   cached != ignoringCachedToken {
+                    return cached
+                }
+                let token = try await transport.refresh(host: host, credential: credential)
+                let latestCredential = (try? loadCredential(host.id)) ?? credential
+                try saveCredential(
+                    latestCredential.updatingTokens(
+                        deviceID: token.device.id,
+                        accessToken: token.accessToken,
+                        expiresIn: token.expiresIn,
+                        refreshToken: token.refreshToken,
+                        now: now()
+                    ),
+                    host.id
+                )
+                clearNeedsReauthentication(host.id)
+                return token.accessToken
+            }
+        }.value
     }
 }

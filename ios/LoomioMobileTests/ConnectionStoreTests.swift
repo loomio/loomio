@@ -116,6 +116,10 @@ final class ConnectionStoreTests: XCTestCase {
         let first = try await f.connect("https://one.example.org")
         let second = try await f.connect("https://two.example.org")
         await f.store.registerPushIfPossible(apnsToken: "test-token", environment: "sandbox")
+        // Clear cached access tokens so both servers must refresh.
+        for id in [first.id, second.id] {
+            f.vault.values[id] = f.vault.values[id]?.clearingAccessToken()
+        }
         f.service.refreshOrigins = []
         f.service.heldOrigin = first.host.origin
         let activity = Task { await first.loadActivity() }
@@ -136,6 +140,7 @@ final class ConnectionStoreTests: XCTestCase {
         let first = try await f.connect("https://one.example.org")
         let second = try await f.connect("https://two.example.org")
         let secondCredential = f.vault.values[second.id]
+        f.vault.values[first.id] = f.vault.values[first.id]?.clearingAccessToken()
         f.service.heldOrigin = first.host.origin
         let activity = Task { await first.loadActivity() }
         await waitUntil { f.service.refreshContinuation != nil }
@@ -189,16 +194,81 @@ final class ConnectionStoreTests: XCTestCase {
         f.service.heldPushOrigin = connection.host.origin
         let registration = Task { await connection.registerPushIfPossible(apnsToken: "new-token", environment: "production") }
         await waitUntil { f.service.pushContinuation != nil }
+        f.vault.values[connection.id] = f.vault.values[connection.id]?.clearingAccessToken()
         f.service.heldOrigin = connection.host.origin
         let activity = Task { await connection.loadActivity() }
         await waitUntil { f.service.refreshContinuation != nil }
         f.service.releasePush()
-        await registration.value
         f.service.releaseRefresh()
         await activity.value
+        await registration.value
         XCTAssertEqual(f.vault.values[connection.id]?.apnsToken, "new-token")
         XCTAssertEqual(f.vault.values[connection.id]?.registrationID, connection.registrationID)
         XCTAssertEqual(f.vault.values[connection.id]?.apnsEnvironment, "production")
+        XCTAssertEqual(f.vault.values[connection.id]?.refreshToken, "rotated-one.example.org")
+    }
+
+    func testCachedAccessTokenAvoidsUnnecessaryRefreshRotationsAndRetriesOnceOnExpiry() async throws {
+        let f = fixture()
+        let connection = try await f.connect("https://one.example.org")
+        await f.store.registerPushIfPossible(apnsToken: "apns-1", environment: "production")
+        await connection.loadActivity()
+        await connection.sendTestPush()
+        XCTAssertEqual(f.service.refreshOrigins.count, 0)
+
+        // When the server rejects the cached access token with invalid_token, the app refreshes once and retries.
+        f.service.expireNextActivityOrigin = connection.host.origin
+        await connection.loadActivity()
+        XCTAssertEqual(f.service.refreshOrigins, [connection.host.origin])
+        XCTAssertNil(connection.activityError)
+        XCTAssertFalse(connection.needsReauthentication)
+    }
+
+    func testReauthenticationFailureFlagsConnectionAndInPlaceReconnectRestoresPush() async throws {
+        let f = fixture()
+        let connection = try await f.connect("https://one.example.org")
+        await f.store.registerPushIfPossible(apnsToken: "apns-1", environment: "production")
+        connection.consumeWebSessionBootstrap()
+        f.vault.values[connection.id] = f.vault.values[connection.id]?.clearingAccessToken()
+        f.service.reauthRequiredOrigin = connection.host.origin
+
+        await connection.sendTestPush(apnsToken: "apns-1", environment: "production")
+        XCTAssertTrue(connection.needsReauthentication)
+        XCTAssertTrue(SharedAppGroup.hostsRequiringReauthentication(in: f.defaults).contains(connection.id))
+
+        // Reconnect in-place preserves host ID, clears reauth flag, refreshes bootstrap, and re-registers push.
+        f.service.reauthRequiredOrigin = nil
+        await f.store.reconnect(connection, apnsToken: "apns-1", environment: "production")
+        XCTAssertFalse(connection.needsReauthentication)
+        XCTAssertFalse(SharedAppGroup.hostsRequiringReauthentication(in: f.defaults).contains(connection.id))
+        XCTAssertTrue(connection.pushRegistered)
+        XCTAssertNotNil(connection.webSessionBootstrap)
+        XCTAssertEqual(f.store.connections.map(\.id), [connection.id])
+    }
+
+    func testForegroundHealthCheckSelfHealsMissingServerPushRegistration() async throws {
+        let f = fixture()
+        let connection = try await f.connect("https://one.example.org")
+        await f.store.registerPushIfPossible(apnsToken: "apns-1", environment: "production")
+        f.service.pushOrigins = []
+        f.service.pushRegisteredByOrigin[connection.host.origin] = false
+
+        await f.store.verifyHealthOnForeground(apnsToken: "apns-1", environment: "production", force: true)
+        XCTAssertEqual(f.service.pushOrigins, [connection.host.origin])
+        XCTAssertTrue(connection.pushRegistered)
+    }
+
+    func testSendTestPushSelfHealsMissingServerPushRegistration() async throws {
+        let f = fixture()
+        let connection = try await f.connect("https://one.example.org")
+        await f.store.registerPushIfPossible(apnsToken: "apns-1", environment: "production")
+        f.service.pushOrigins = []
+        f.service.missingRegistrationOnceOrigin = connection.host.origin
+
+        await connection.sendTestPush(apnsToken: "apns-1", environment: "production")
+        XCTAssertEqual(f.service.pushOrigins, [connection.host.origin])
+        XCTAssertEqual(f.service.testPushOrigins, [connection.host.origin])
+        XCTAssertNil(connection.pushRegistrationError)
     }
 
     func testNewServerWebsiteStoresDoNotShareParentDomainCookies() async throws {
@@ -278,8 +348,12 @@ private final class FakeAuthenticationService: MobileAuthenticationProviding {
     var testPushOrigins: [URL] = []
     var disconnectedCredentials: [StoredDeviceCredential] = []
     var pages: [URL: ActivityPage] = [:]
+    var pushRegisteredByOrigin: [URL: Bool] = [:]
     var failingPushOrigin: URL?
     var failingActivityOrigin: URL?
+    var expireNextActivityOrigin: URL?
+    var reauthRequiredOrigin: URL?
+    var missingRegistrationOnceOrigin: URL?
     var heldPushOrigin: URL?
     var pushContinuation: CheckedContinuation<Void, Never>?
     var heldOrigin: URL?
@@ -306,9 +380,17 @@ private final class FakeAuthenticationService: MobileAuthenticationProviding {
 
     func refresh(host: ConnectedHost, credential: StoredDeviceCredential) async throws -> MobileTokenResponse {
         XCTAssertEqual(credential.deviceID, deviceIDs[host.origin], "A server must never receive another server's credential")
+        if reauthRequiredOrigin == host.origin {
+            throw MobileAuthenticationError.reauthenticationRequired("The authorization could not be completed.")
+        }
         refreshOrigins.append(host.origin)
         if heldOrigin == host.origin { await withCheckedContinuation { refreshContinuation = $0 } }
         return token(for: host.origin, rotated: true)
+    }
+
+    func pushRegistrationStatus(accessToken: String, configuration: MobileHostConfiguration) async throws -> Bool {
+        XCTAssertEqual(accessToken, "access-\(configuration.issuer.host()!)")
+        return pushRegisteredByOrigin[configuration.issuer] ?? (registrations[configuration.issuer] != nil)
     }
 
     func releaseRefresh() {
@@ -330,16 +412,25 @@ private final class FakeAuthenticationService: MobileAuthenticationProviding {
         if configuration.issuer == failingPushOrigin { throw MobileAuthenticationError.server("Relay unavailable") }
         let registration = registrations[configuration.issuer] ?? UUID()
         registrations[configuration.issuer] = registration
+        pushRegisteredByOrigin[configuration.issuer] = true
         return registration
     }
 
     func sendTestPush(accessToken: String, configuration: MobileHostConfiguration) async throws {
         XCTAssertEqual(accessToken, "access-\(configuration.issuer.host()!)")
+        if missingRegistrationOnceOrigin == configuration.issuer {
+            missingRegistrationOnceOrigin = nil
+            throw MobileAuthenticationError.missingPushRegistration
+        }
         testPushOrigins.append(configuration.issuer)
     }
 
     func activity(accessToken: String, configuration: MobileHostConfiguration, beforeID: Int?) async throws -> ActivityPage {
         XCTAssertEqual(accessToken, "access-\(configuration.issuer.host()!)")
+        if expireNextActivityOrigin == configuration.issuer {
+            expireNextActivityOrigin = nil
+            throw MobileAuthenticationError.tokenExpired
+        }
         if configuration.issuer == failingActivityOrigin { throw MobileAuthenticationError.server("Host unavailable") }
         return pages[configuration.issuer] ?? ActivityPage(activity: [], nextBeforeID: nil)
     }

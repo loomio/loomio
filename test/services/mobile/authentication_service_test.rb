@@ -162,13 +162,16 @@ class Mobile::AuthenticationServiceTest < ActiveSupport::TestCase
     assert_equal 0, MobileAuthorizationCode.count
   end
 
-  test "rotates refresh tokens and revokes the device when one is reused" do
+  test "rotates refresh tokens and revokes the device when one is reused after the grace window" do
+    freeze_time
     pair = authorize_device
     rotated = Mobile::AuthenticationService.refresh!(
       refresh_token: pair[:refresh_token],
       client_id: Mobile::Client::IOS.id
     )
     assert_not_equal pair[:refresh_token], rotated[:refresh_token]
+
+    travel(Mobile::AuthenticationService::REFRESH_REUSE_GRACE_PERIOD + 1.second)
 
     error = assert_raises(Mobile::AuthenticationService::Error) do
       Mobile::AuthenticationService.refresh!(
@@ -181,6 +184,96 @@ class Mobile::AuthenticationServiceTest < ActiveSupport::TestCase
     assert pair[:device].reload.revoked_at
     assert_raises(Mobile::AuthenticationService::Error) do
       Mobile::AuthenticationService.authenticate_access_token(rotated[:access_token])
+    end
+  end
+
+  test "recovers once from a dropped refresh response within the grace window and revokes on conflict" do
+    freeze_time
+    pair = authorize_device
+    dropped = Mobile::AuthenticationService.refresh!(
+      refresh_token: pair[:refresh_token],
+      client_id: Mobile::Client::IOS.id
+    )
+
+    travel 5.seconds
+    recovered = Mobile::AuthenticationService.refresh!(
+      refresh_token: pair[:refresh_token],
+      client_id: Mobile::Client::IOS.id
+    )
+
+    assert_nil pair[:device].reload.revoked_at
+    assert_not_equal dropped[:refresh_token], recovered[:refresh_token]
+    assert Mobile::AuthenticationService.authenticate_access_token(recovered[:access_token])
+    assert_raises(Mobile::AuthenticationService::Error) do
+      Mobile::AuthenticationService.authenticate_access_token(dropped[:access_token])
+    end
+
+    # A second retry of the same consumed token exceeds the single-recovery allowance.
+    error = assert_raises(Mobile::AuthenticationService::Error) do
+      Mobile::AuthenticationService.refresh!(
+        refresh_token: pair[:refresh_token],
+        client_id: Mobile::Client::IOS.id
+      )
+    end
+    assert_equal "invalid_grant", error.code
+    assert pair[:device].reload.revoked_at
+    assert_raises(Mobile::AuthenticationService::Error) do
+      Mobile::AuthenticationService.authenticate_access_token(recovered[:access_token])
+    end
+  end
+
+  test "revokes the device when a superseded child token is presented after grace recovery" do
+    freeze_time
+    pair = authorize_device
+    first_child = Mobile::AuthenticationService.refresh!(
+      refresh_token: pair[:refresh_token],
+      client_id: Mobile::Client::IOS.id
+    )
+
+    travel 5.seconds
+    second_child = Mobile::AuthenticationService.refresh!(
+      refresh_token: pair[:refresh_token],
+      client_id: Mobile::Client::IOS.id
+    )
+    assert_nil pair[:device].reload.revoked_at
+
+    # Presenting the superseded first_child proves two holders possess credentials.
+    error = assert_raises(Mobile::AuthenticationService::Error) do
+      Mobile::AuthenticationService.refresh!(
+        refresh_token: first_child[:refresh_token],
+        client_id: Mobile::Client::IOS.id
+      )
+    end
+    assert_equal "invalid_grant", error.code
+    assert pair[:device].reload.revoked_at
+    assert_raises(Mobile::AuthenticationService::Error) do
+      Mobile::AuthenticationService.authenticate_access_token(second_child[:access_token])
+    end
+  end
+
+  test "revokes the device when a consumed token is replayed within the grace window after its child was already used" do
+    freeze_time
+    pair = authorize_device
+    first_child = Mobile::AuthenticationService.refresh!(
+      refresh_token: pair[:refresh_token],
+      client_id: Mobile::Client::IOS.id
+    )
+    second_child = Mobile::AuthenticationService.refresh!(
+      refresh_token: first_child[:refresh_token],
+      client_id: Mobile::Client::IOS.id
+    )
+
+    travel 5.seconds
+    error = assert_raises(Mobile::AuthenticationService::Error) do
+      Mobile::AuthenticationService.refresh!(
+        refresh_token: pair[:refresh_token],
+        client_id: Mobile::Client::IOS.id
+      )
+    end
+    assert_equal "invalid_grant", error.code
+    assert pair[:device].reload.revoked_at
+    assert_raises(Mobile::AuthenticationService::Error) do
+      Mobile::AuthenticationService.authenticate_access_token(second_child[:access_token])
     end
   end
 
