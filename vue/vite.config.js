@@ -2,10 +2,8 @@ import { defineConfig } from 'vite';
 import path from 'path';
 import vue from '@vitejs/plugin-vue';
 import vuetify from 'vite-plugin-vuetify';
-import envCompatible from 'vite-plugin-env-compatible';
 import YAML from 'yaml';
 import Components from 'unplugin-vue-components/vite';
-import { viteCommonjs } from '@originjs/vite-plugin-commonjs';
 
 import LoomioComponents from './src/components.js';
 
@@ -121,8 +119,6 @@ export default defineConfig({
       directoryAsNamespace: true,
       resolvers: [LoomioVueResolver()],
     }),
-    viteCommonjs(),
-    envCompatible(),
     loomioYaml(),
   ],
 

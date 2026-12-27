@@ -1,5 +1,5 @@
 <script lang="js">
-import prettyBytes from 'pretty-bytes';
+import { formatBytes } from '@/shared/helpers/format_bytes.mjs';
 export default {
   props: {
     attachment: Object
@@ -16,7 +16,7 @@ export default {
     // @setBackgroundSize()
 
   methods: {
-    prettifyBytes(s) { return prettyBytes(s); },
+    prettifyBytes(s) { return formatBytes(s); },
     setBackgroundSize() {
       if (!this.attachment.preview_url) { return; }
       const url = this.attachment.preview_url;
