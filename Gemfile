@@ -8,11 +8,7 @@ gem 'rake'
 gem 'pg'
 gem 'phlex-rails'
 gem 'bcrypt'
-gem 'pwned'
-gem 'actionpack-action_caching'
-gem 'actionpack-page_caching'
 gem 'cancancan'
-gem 'gravtastic'
 gem 'nokogiri'
 gem 'redcarpet', '~> 3.6.1'
 gem 'paper_trail', '~> 17.0.1'
@@ -26,21 +22,17 @@ gem 'rubyzip', '~> 3.4', require: false
 gem 'browser', '~> 6.2.0'
 gem "aws-sdk-s3", require: false
 gem "aws-sdk-sesv2", require: false
-gem "ruby-openai"
-gem "google-cloud-storage", "~> 1.63", require: false
+gem "googleauth"
 gem 'activestorage-hotcell-client'
 gem 'image_processing', '~> 2.2', require: false
 gem 'mini_magick', '~> 5.4', require: false
 gem "ruby-vips", require: false
 gem "stackprof"
 gem "sentry-rails"
-gem 'http_accept_language'
 gem 'propshaft', '~> 1.3'
-gem 'uuidtools'
 gem 'maxminddb'
 gem "cld"
 gem 'premailer-rails'
-gem 'discriminator', '~> 0.1.1'
 gem 'icalendar'
 gem 'rack-attack'
 gem 'bootsnap', require: false
@@ -54,9 +46,7 @@ gem 'discard', '~> 2.0'
 gem 'terminal-table'
 gem 'tzinfo-data'
 gem 'pg_search'
-gem 'i18n-timezones'
 gem 'actionpack-cloudflare'
-gem 'victor', require: false
 gem 'web-push'
 gem 'webauthn'
 gem 'websocket-driver' # lib/collab_server

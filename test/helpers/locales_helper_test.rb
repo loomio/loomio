@@ -89,6 +89,12 @@ class LocalesHelperTest < ActiveSupport::TestCase
     assert_equal I18n.default_locale, preferred_locale.to_sym
   end
 
+  test "orders browser locales by quality factor and ignores zero-weighted entries" do
+    @request_env = { 'HTTP_ACCEPT_LANGUAGE' => 'de;q=0.5, es;q=0, fr-FR;q=0.9, it;q=0.9' }
+    assert_equal %w[fr_FR it de], browser_detected_locales
+    assert_equal :fr, preferred_locale.to_sym
+  end
+
   test "uses default_locale by default" do
     assert_equal I18n.default_locale, preferred_locale.to_sym
   end

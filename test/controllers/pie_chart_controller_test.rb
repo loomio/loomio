@@ -14,6 +14,16 @@ class PieChartControllerTest < ActionController::TestCase
     assert_equal [ 226, 85, 85, 255 ], pixels[256][256]
   end
 
+  test "renders multi-slice and zero-score pie charts as PNG" do
+    get :show, params: { scores: '1,1', colors: 'e25555,2288ee' }
+    assert_response :success
+    assert_equal 'image/png', response.media_type
+
+    get :show, params: { scores: '0', colors: 'e25555' }
+    assert_response :success
+    assert_equal 'image/png', response.media_type
+  end
+
   test "rejects invalid color parameters" do
     get :show, params: { scores: '1', colors: 'e25555"><script>alert(1)</script>' }
 
