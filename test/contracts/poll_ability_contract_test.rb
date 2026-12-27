@@ -38,43 +38,56 @@ class PollAbilityContractTest < ActiveSupport::TestCase
     group = groups(:group)
     group.update_columns(is_visible_to_public: true, discussion_privacy_options: "public_or_private", members_can_raise_motions: true)
     discussion = DiscussionService.create(params: {group_id: group.id, title: "Contract discussion", private: false}, actor: users(:admin))
+    topic = discussion.topic
+    polls_by_anonymous = [false, true].to_h do |anonymous|
+      poll = PollService.create(params: {
+        poll_type: "proposal", title: "Contract poll", poll_option_names: %w[Agree Disagree],
+        topic_id: topic.id, closing_at: 3.days.from_now, opening_at: Time.current,
+        anonymous: anonymous, hide_results: (anonymous ? "until_closed" : "off")
+      }, actor: users(:member_normal))
+      [anonymous, poll]
+    end
+    roles = ROLES.transform_values { |fixture| users(fixture) }
+    abilities = roles.transform_values { |user| Ability::Base.new(user) }
+
     cases = STATES.product(RESULTS.keys, [false, true]).flat_map do |state, results, locked|
-      poll = build_poll(discussion.topic, state, RESULTS.fetch(results), locked)
-      ROLES.map do |role, fixture|
-        user = users(fixture)
+      settings = RESULTS.fetch(results)
+      poll = configure_poll(polls_by_anonymous.fetch(!!settings[:anonymous]), topic, state, settings, locked)
+      serialized = PollSerializer.new(poll, scope: {current_user_id: roles.fetch("admin").id}).as_json.fetch(:poll).stringify_keys.slice(*POLL_FIELDS)
+      roles.map do |role, user|
         {
           name: "#{role} #{state} #{results}#{' locked' if locked}",
           role: role,
           user_id: user.id,
-          poll: PollSerializer.new(poll, scope: {current_user_id: user.id}).as_json.fetch(:poll).stringify_keys.slice(*POLL_FIELDS),
-          topic: {locked_at: poll.topic.locked_at},
+          poll: serialized,
+          topic: {locked_at: topic.locked_at},
           group: {members_can_edit_discussions: group.members_can_edit_discussions},
-          expected: expected_abilities(user, poll)
+          expected: expected_abilities(abilities.fetch(role), poll)
         }
       end
     end
     {contract_time: CONTRACT_TIME, cases: cases}
   end
 
-  def build_poll(topic, state, settings, locked)
-    topic.update_columns(locked_at: nil)
-    poll = PollService.create(params: {
-      poll_type: "proposal", title: "Contract poll", poll_option_names: %w[Agree Disagree],
-      topic_id: topic.id, closing_at: 3.days.from_now,
-      opening_at: (state == "scheduled" ? 1.hour.from_now : Time.current), **settings
-    }, actor: users(:member_normal))
-
-    case state
-    when "lapsed" then poll.update_columns(closing_at: 1.hour.ago)
-    when "closed" then PollService.close(poll: poll, actor: users(:admin))
-    when "discarded" then PollService.discard(poll: poll, actor: users(:admin))
-    end
-    topic.update_columns(locked_at: 1.day.ago) if locked
+  def configure_poll(poll, topic, state, settings, locked)
+    now = Time.current
+    attrs = {
+      opening_at: (state == "scheduled" ? 1.hour.from_now : now),
+      opened_at: (state == "scheduled" ? nil : now),
+      closing_at: (state == "lapsed" ? 1.hour.ago : 3.days.from_now),
+      closed_at: (state == "closed" ? now : nil),
+      discarded_at: (state == "discarded" ? now : nil),
+      discarded_by: (state == "discarded" ? users(:admin).id : nil),
+      hide_results: settings.fetch(:hide_results),
+      weighted_voting: !!settings[:weighted_voting]
+    }
+    poll.update_columns(attrs)
+    topic.update_columns(locked_at: (locked ? 1.day.ago : nil))
+    topic.reload
     poll.reload
   end
 
-  def expected_abilities(user, poll)
-    ability = Ability::Base.new(user)
+  def expected_abilities(ability, poll)
     {
       update: ability.can?(:update, poll),
       destroy: ability.can?(:destroy, poll),

@@ -11,12 +11,17 @@ class Dev::PollMailerTest < ActiveSupport::TestCase
 
   setup do
     Rails.application.routes.default_url_options[:host] = "https://loomio.test"
-    @group = groups(:group)
     @actor = users(:admin)
     @observer = users(:user)
     @voter = users(:member)
     @mentioned = users(:admin)
-    @discussion = discussions(:discussion)
+    # Use a minimal 3-member group so inline_jobs renders emails only for the
+    # participants under test rather than every member of the shared fixture group.
+    @group = Group.create!(name: "Poll Mailer Group", group_privacy: "closed", creator: @actor)
+    @group.add_admin!(@actor)
+    @group.add_member!(@observer)
+    @group.add_member!(@voter)
+    @discussion = DiscussionService.create(params: { group_id: @group.id, title: "Poll Mailer Discussion" }, actor: @actor)
     ActionMailer::Base.deliveries.clear
   end
 

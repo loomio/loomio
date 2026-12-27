@@ -81,7 +81,7 @@ class DiscussionAbilityContractTest < ActiveSupport::TestCase
       expected = answers(user, discussion, %i[update announce])
       if topic.group_id
         new_thread = DiscussionService.build(params: {group_id: topic.group_id, title: "New"}, actor: user)
-        expected[:create] = Ability::Base.new(user).can?(:create, new_thread)
+        expected[:create] = ability_for(user).can?(:create, new_thread)
       end
       {
         name: "#{role} #{topic_name} #{setting} #{privacy}#{' locked' if locked}#{' discarded' if discarded} #{authorship} thread",

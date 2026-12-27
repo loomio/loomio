@@ -29,8 +29,12 @@ class DemoGroupTemplateService
     new(template_key: template_key, user: nil, public_showcase: public_showcase).prepare!
   end
 
+  def self.template_root
+    TEMPLATE_ROOT
+  end
+
   def self.template_digest(template_key)
-    path = TEMPLATE_ROOT.join("#{template_key}.yml")
+    path = template_root.join("#{template_key}.yml")
     digest = Digest::SHA256.file(path)
     digest.update(RENDER_VERSION)
     yaml = YAML.safe_load_file(path)
@@ -108,7 +112,7 @@ class DemoGroupTemplateService
   end
 
   def self.preserved_public_hide_results_keys(template_key)
-    path = TEMPLATE_ROOT.join("#{template_key}.yml")
+    path = template_root.join("#{template_key}.yml")
     return [] unless path.file?
 
     yaml = YAML.safe_load_file(path, aliases: false)
@@ -116,7 +120,7 @@ class DemoGroupTemplateService
   end
 
   def self.public_stable_keys(template_key)
-    path = TEMPLATE_ROOT.join("#{template_key}.yml")
+    path = template_root.join("#{template_key}.yml")
     return { discussions: {}, polls: {} } unless path.file?
 
     yaml = YAML.safe_load_file(path, aliases: false)
@@ -260,7 +264,7 @@ class DemoGroupTemplateService
       raise ArgumentError, "invalid demo group template key"
     end
 
-    path = TEMPLATE_ROOT.join("#{template_key}.yml")
+    path = self.class.template_root.join("#{template_key}.yml")
     raise ArgumentError, "unknown demo group template: #{template_key}" unless path.file?
 
     YAML.safe_load_file(path, aliases: false)

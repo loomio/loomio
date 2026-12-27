@@ -47,6 +47,7 @@ function LoomioVueResolver() {
 export default defineConfig({
   test: {
     environment: 'jsdom',
+    pool: 'vmThreads',
     include: ['tests/component/**/*.test.js'],
     server: {
       deps: {inline: ['vuetify']},

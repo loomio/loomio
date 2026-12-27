@@ -10,6 +10,10 @@ on:
 jobs:
   minitest:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
     env:
       PGDATABASE: loomio_test
       PGHOST: localhost
@@ -45,10 +49,17 @@ jobs:
       uses: actions/setup-node@v7
       with:
         node-version-file: .node-version
+        cache: 'npm'
+        cache-dependency-path: vue/package-lock.json
     - name: install npm
       run: npm install --global "npm@$(cat .npm-version)" --no-audit --no-fund
     - name: init db
       run: |
+        psql -d postgres \
+          -c "ALTER SYSTEM SET fsync = off" \
+          -c "ALTER SYSTEM SET full_page_writes = off" \
+          -c "ALTER SYSTEM SET synchronous_commit = off" \
+          -c "SELECT pg_reload_conf()"
         createdb
         cp config/database.yml.postgresql config/database.yml
         bundle exec rake db:setup
@@ -57,6 +68,22 @@ jobs:
         cd vue
         npm ci
         npm run build
-    - name: run minitest
+    - name: run minitest (shard ${{ matrix.shard }}/4)
+      env:
+        RUBYOPT: "--zjit"
+        SHARD_INDEX: ${{ matrix.shard }}
+        SHARD_TOTAL: 4
       run: |
-        bundle exec rails test --verbose
+        mapfile -t test_files < <(ruby -e '
+          shard = Integer(ENV.fetch("SHARD_INDEX")) - 1
+          total = Integer(ENV.fetch("SHARD_TOTAL"))
+          files = Dir.glob("test/**/*_test.rb").reject { |f| f.start_with?("test/system/") }.sort_by { |f| [-File.size(f), f] }
+          buckets = Array.new(total) { [0, []] }
+          files.each do |file|
+            bucket = buckets.min_by(&:first)
+            bucket[0] += File.size(file)
+            bucket[1] << file
+          end
+          puts buckets.fetch(shard)[1]
+        ')
+        bundle exec rails test --verbose "${test_files[@]}"

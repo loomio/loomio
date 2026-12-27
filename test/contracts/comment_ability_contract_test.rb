@@ -33,38 +33,52 @@ class CommentAbilityContractTest < ActiveSupport::TestCase
     topic = Topic.find(topics(topic_name).id)
     topic.group.update_columns(group_settings) if topic.group_id
     topic.update_columns(locked_at: (locked ? 1.day.ago : nil), allow_comments: allow_comments)
-    coordinator = topic.admins.order(:id).first!
+    topic.reload
+    comments = comments_for(topic)
+    topic_payload = raw(topic, TOPIC_FIELDS)
+    group_payload = topic.group_id ? raw(topic.group, group_settings.keys) : {}
 
     ROLES.flat_map do |role|
       user = users(role)
+      ability = ability_for(user)
+      can_create = ability.can?(:create, Comment.new(parent: topic.topicable, user: user))
+      comments.fetch("own").update_columns(user_id: user.id)
+      comments.fetch("own_discarded").update_columns(user_id: user.id, discarded_by: user.id)
+      comments.fetch("own_with_reply").update_columns(user_id: user.id)
+
       COMMENTS.map do |kind|
-        comment = build_comment(topic, kind, user, coordinator)
-        topic.reload
+        comment = comments.fetch(kind).reload
         {
           name: "#{role} #{topic_name} #{setting}#{' locked' if locked}#{' no-comments' unless allow_comments} #{kind} comment",
           roles: role_facts(user, topic).merge(author: comment.user_id == user.id),
-          topic: raw(topic, TOPIC_FIELDS),
-          group: topic.group_id ? raw(topic.group, group_settings.keys) : {},
+          topic: topic_payload,
+          group: group_payload,
           comment: raw(comment, COMMENT_FIELDS).merge("id" => comment.id),
-          reply_count: Comment.where(parent: comment).count,
+          reply_count: (kind == "own_with_reply" ? 1 : 0),
           expected: {
-            create: Ability::Base.new(user).can?(:create, Comment.new(parent: topic.topicable, user: user)),
-            reply: Ability::Base.new(user).can?(:create, Comment.new(parent: comment, user: user))
+            create: can_create,
+            reply: ability.can?(:create, Comment.new(parent: comment, user: user))
           }.merge(answers(user, comment, %i[update discard undiscard destroy]))
         }
       end
     end
   end
 
-  def build_comment(topic, kind, user, coordinator)
-    author = kind.start_with?("own") ? user : coordinator
-    comment = Comment.new(parent: topic.topicable, user: author, body: "A comment")
-    comment.save!(validate: false)
-    case kind
-    when "own_discarded" then comment.update_columns(discarded_at: 1.hour.ago, discarded_by: author.id)
-    when "other_discarded_by_admin" then comment.update_columns(discarded_at: 1.hour.ago, discarded_by: coordinator.id)
-    when "own_with_reply" then Comment.new(parent: comment, user: coordinator, body: "A reply").save!(validate: false)
+  def comments_for(topic)
+    @comments_cache ||= {}
+    @comments_cache[topic.id] ||= begin
+      coordinator = topic.admins.order(:id).first!
+      COMMENTS.to_h do |kind|
+        comment = Comment.new(parent: topic.topicable, user: coordinator, body: "A comment")
+        comment.save!(validate: false)
+        case kind
+        when "own_discarded", "other_discarded_by_admin"
+          comment.update_columns(discarded_at: 1.hour.ago, discarded_by: coordinator.id)
+        when "own_with_reply"
+          Comment.new(parent: comment, user: coordinator, body: "A reply").save!(validate: false)
+        end
+        [kind, comment]
+      end
     end
-    comment
   end
 end

@@ -13,8 +13,74 @@ on:
         type: string
 
 jobs:
+  client-tests:
+    runs-on: ubuntu-latest
+    env:
+      PGDATABASE: loomio_test
+      PGHOST: localhost
+      PGPORT: 5432
+      PGUSER: postgres
+      RAILS_ENV: test
+      CI: 1
+    services:
+      postgres:
+        image: postgres:latest
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+    - name: git checkout
+      uses: actions/checkout@v7
+    - name: install ruby
+      uses: ruby/setup-ruby@v1
+      with:
+        ruby-version: '.ruby-version'
+        bundler-cache: true # runs 'bundle install' and caches installed gems automatically
+    - name: install node.js
+      uses: actions/setup-node@v7
+      with:
+        node-version-file: .node-version
+        cache: 'npm'
+        cache-dependency-path: vue/package-lock.json
+    - name: install npm
+      run: npm install --global "npm@$(cat .npm-version)" --no-audit --no-fund
+    - name: check Node.js toolchain configuration
+      run: test/scripts/node_toolchain_test
+    - name: generate client contracts
+      env:
+        TEST_DATABASE_URL: postgresql://postgres@localhost/loomio_contracts
+        RUBYOPT: "--zjit"
+      run: |
+        psql -d postgres \
+          -c "ALTER SYSTEM SET fsync = off" \
+          -c "ALTER SYSTEM SET full_page_writes = off" \
+          -c "ALTER SYSTEM SET synchronous_commit = off" \
+          -c "SELECT pg_reload_conf()"
+        cp config/database.yml.postgresql config/database.yml
+        bundle exec rake db:create db:schema:load
+        bundle exec rails test test/contracts
+    - name: run vue unit and component tests
+      run: |
+        cd vue
+        npm ci
+        npm run test:unit
+        npm run test:component
+    - name: collaboration server provider compatibility
+      run: node --test test/lib/collab_server/provider_compat.test.mjs
+
   e2e:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON((inputs.e2e_args || '') == '' && '[1, 2, 3, 4]' || '[1]') }}
     env:
       PGDATABASE: loomio_test
       PGHOST: localhost
@@ -37,13 +103,12 @@ jobs:
           --health-retries 5
 
     steps:
-    - uses: actions/checkout@v7
+    - name: git checkout
+      uses: actions/checkout@v7
     - name: install libvips
       run: |
         sudo apt-get update
         sudo apt-get install -y libvips
-    - name: git checkout
-      uses: actions/checkout@v7
     - name: install ruby
       uses: ruby/setup-ruby@v1
       with:
@@ -53,53 +118,61 @@ jobs:
       uses: actions/setup-node@v7
       with:
         node-version-file: .node-version
+        cache: 'npm'
+        cache-dependency-path: vue/package-lock.json
     - name: install npm
       run: npm install --global "npm@$(cat .npm-version)" --no-audit --no-fund
-    - name: check Node.js toolchain configuration
-      run: test/scripts/node_toolchain_test
     - name: create db
       run: |
+        psql -d postgres \
+          -c "ALTER SYSTEM SET fsync = off" \
+          -c "ALTER SYSTEM SET full_page_writes = off" \
+          -c "ALTER SYSTEM SET synchronous_commit = off" \
+          -c "SELECT pg_reload_conf()"
         createdb
         cp config/database.yml.postgresql config/database.yml
         bundle exec rake db:setup
-    - name: generate client contracts
-      # A separate database keeps test fixtures out of the E2E database.
-      env:
-        TEST_DATABASE_URL: postgresql://postgres@localhost/loomio_contracts
-      run: |
-        bundle exec rake db:create db:schema:load
-        bundle exec rails test test/contracts
     - name: start rails server
       env:
         PUMA_WORKERS: 1
         MIN_THREADS: 3
         MAX_THREADS: 3
+        RUBYOPT: "--zjit"
       run: |
         CANONICAL_PORT="$E2E_PORT" bundle exec rails server -b 0.0.0.0 -p "$E2E_PORT" &
     - name: build client
       run: |
         cd vue
         npm ci
-        npm run test:unit
-        npm run test:component
         npm run build
-    - name: collaboration server provider compatibility
-      run: node --test test/lib/collab_server/provider_compat.test.mjs
     - name: install playwright browser
       working-directory: vue
       run: npx playwright install --with-deps chromium
-    - name: run e2es
+    - name: wait for rails server
+      run: |
+        for i in $(seq 1 30); do
+          if curl -sf "http://localhost:$E2E_PORT/" > /dev/null 2>&1; then exit 0; fi
+          sleep 1
+        done
+        echo "Rails server did not become ready in time" >&2
+        exit 1
+    - name: run e2es (shard ${{ matrix.shard }}/4)
       working-directory: vue
       env:
         PW_ARGS: ${{ inputs.e2e_args }}
+        SHARD_INDEX: ${{ matrix.shard }}
       run: |
-        eval "set -- $PW_ARGS"
-        npx playwright test "$@"
+        if [ -n "$PW_ARGS" ]; then
+          eval "set -- $PW_ARGS"
+          npx playwright test "$@"
+        else
+          npx playwright test --shard="$SHARD_INDEX/4"
+        fi
     - name: upload playwright report
       uses: actions/upload-artifact@v7
       if: ${{ failure() }}
       with:
-        name: playwright-report
+        name: playwright-report-shard-${{ matrix.shard }}
         path: |
           vue/tests/playwright/report
           vue/tests/playwright/results
@@ -107,5 +180,5 @@ jobs:
       uses: actions/upload-artifact@v7
       if: ${{ failure() }}
       with:
-        name: e2e-rails-test-log
+        name: e2e-rails-test-log-shard-${{ matrix.shard }}
         path: log/test.log
