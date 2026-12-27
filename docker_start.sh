@@ -45,6 +45,15 @@ fi
 # while differently named assets from recent releases remain available.
 script/sync_client_assets
 
+# Enable jemalloc for reduced memory usage and latency (hotcell exits above so
+# jemalloc's virtual memory reservations do not trip its memory limit).
+if [ -z "${LD_PRELOAD+x}" ]; then
+  LD_PRELOAD=$(find /usr/lib -name libjemalloc.so.2 -print -quit)
+  if [ -n "$LD_PRELOAD" ]; then
+    export LD_PRELOAD
+  fi
+fi
+
 if [ "$TASK" = "worker" ]; then
   exec bin/jobs start
 else

@@ -32,8 +32,7 @@ RUN cp node_modules/pagefind/LICENSE/LICENSE /tmp/pagefind-LICENSE
 
 FROM ruby:${RUBY_VERSION}-slim
 
-ENV MALLOC_ARENA_MAX=2 \
-    RAILS_LOG_TO_STDOUT=1 \
+ENV RAILS_LOG_TO_STDOUT=1 \
     RAILS_SERVE_STATIC_FILES=1 \
     RAILS_ENV=production \
     BUNDLE_WITHOUT=development \
@@ -50,6 +49,7 @@ RUN apt-get update -qq && \
       unzip \
       build-essential \
       git \
+      libjemalloc2 \
       libvips \
       ffmpeg \
       poppler-utils \

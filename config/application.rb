@@ -32,6 +32,8 @@ module Loomio
     end
 
     config.load_defaults 6.0
+    config.yjit = false
+    config.zjit = !Rails.env.local?
     config.middleware.insert_before 0, ImmutableAssetCacheMiddleware
     config.middleware.use Rack::Deflater
     config.middleware.use Rack::Attack

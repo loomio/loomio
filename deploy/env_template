@@ -195,7 +195,7 @@ LOOMIO_DELETE_ORPHAN_USERS_AFTER_X_DAYS=90
 # GOOGLE_APP_SECRET=REPLACE
 
 # Google translate (enable "translate" button on user content)
-# this uses google-cloud-translate gem. See that gem for configuration guide.
+# Service-account JSON string or keyfile path for the Google Cloud Translation v2 API.
 # TRANSLATE_CREDENTIALS="{ \"type\": \"service_account\", \"project_id\": ..."
 
 # OpenAI transcription (enable transcription of audio recordings)

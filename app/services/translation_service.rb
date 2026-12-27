@@ -1,5 +1,3 @@
-require "google/cloud/translate"
-
 class TranslationService
   extend LocalesHelper
 
@@ -176,11 +174,7 @@ class TranslationService
       end
     end
 
-    service = Google::Cloud::Translate.translation_v2_service
-    pending.each_with_object({}) do |(key, content), translated|
-      format = html_fields.include?(key) ? :html : :text
-      translated[key] = service.translate(content, to: to, format: format)
-    end
+    GoogleTranslationClient.translate_fields(pending, to: to, html_fields: html_fields)
   end
   private_class_method :translate_pending_fields
 
@@ -263,7 +257,7 @@ class TranslationService
   end
 
   def self.google_available?
-    ENV['TRANSLATE_CREDENTIALS'].present?
+    GoogleTranslationClient.available?
   end
 
   def self.available?
