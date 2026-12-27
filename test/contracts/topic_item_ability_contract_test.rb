@@ -25,35 +25,46 @@ class TopicItemAbilityContractTest < ActiveSupport::TestCase
     topic = Topic.find(topics(topic_name).id)
     topic.update_columns(locked_at: nil)
     topic.group.update_columns(members_can_edit_discussions: members_can_edit) if topic.group_id
-    coordinator = topic.admins.order(:id).first!
+    items = items_for(topic)
+    topic.update_columns(locked_at: (locked ? 1.day.ago : nil))
+    topic.reload
+    topic_payload = raw(topic, %i[locked_at discarded_at])
+    group_payload = topic.group_id ? {members_can_edit_discussions: members_can_edit} : {}
 
     ROLES.flat_map do |role|
       user = users(role)
-      items = ITEMS.to_h { |kind| [kind, build_item(topic, kind, user, coordinator)] }
-      topic.update_columns(locked_at: (locked ? 1.day.ago : nil))
-      topic.reload
+      items.fetch("own_comment").itemable.update_columns(user_id: user.id)
       items.map do |kind, item|
         item.reload
         model = item.itemable
         {
           name: "#{role} #{topic_name}#{" members-edit-#{members_can_edit}" unless members_can_edit.nil?}#{' locked' if locked} #{kind}",
           roles: role_facts(user, topic),
-          topic: raw(topic, %i[locked_at discarded_at]),
-          group: topic.group_id ? {members_can_edit_discussions: members_can_edit} : {},
+          topic: topic_payload,
+          group: group_payload,
           item: raw(item, %i[kind depth pinned]),
           model: {discarded_at: model.discarded_at, author_id: model.author_id},
           expected: answers(user, item, ACTIONS)
         }
-      end.tap { topic.update_columns(locked_at: nil) }
+      end
+    end
+  ensure
+    topic&.update_columns(locked_at: nil)
+  end
+
+  def items_for(topic)
+    @topic_items_cache ||= {}
+    @topic_items_cache[topic.id] ||= begin
+      coordinator = topic.admins.order(:id).first!
+      ITEMS.to_h { |kind| [kind, build_item(topic, kind, coordinator)] }
     end
   end
 
-  def build_item(topic, kind, user, coordinator)
+  def build_item(topic, kind, coordinator)
     return topic.topicable.created_topic_item if kind == "thread"
 
     comment = Comment.new(parent: topic.topicable, body: "A comment")
     CommentService.create(comment: comment, actor: coordinator)
-    comment.update_columns(user_id: user.id) if kind == "own_comment"
     comment.update_columns(discarded_at: 1.hour.ago, discarded_by: coordinator.id) if kind == "discarded_comment"
     item = comment.created_topic_item
     item.update_columns(pinned: true) if kind == "pinned_comment"

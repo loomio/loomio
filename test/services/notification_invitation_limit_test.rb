@@ -1,8 +1,6 @@
 require 'test_helper'
 
 class NotificationInvitationLimitTest < ActiveSupport::TestCase
-  self.use_transactional_tests = false
-
   setup do
     @billing_env = ENV.slice('CHARGIFY_API_KEY', 'LOOMIO_SUBSCRIPTIONS')
     ENV.delete('CHARGIFY_API_KEY')
@@ -277,6 +275,36 @@ class NotificationInvitationLimitTest < ActiveSupport::TestCase
     assert_raises(ThrottleService::LimitReached) { notify(@recipient_ids) }
     subscription.update!(plan: 'trial', expires_at: nil, max_members: 10)
     assert_raises(ThrottleService::LimitReached) { notify(@recipient_ids) }
+  end
+
+  private
+
+  def notify(ids)
+    NotificationService.create!(kind: 'discussion_announced', subject: @subject,
+      actor: @actor, recipient_user_ids: ids)
+  end
+end
+
+class NotificationInvitationLimitCommitTest < ActiveSupport::TestCase
+  self.use_transactional_tests = false
+
+  setup do
+    @billing_env = ENV.slice('CHARGIFY_API_KEY', 'LOOMIO_SUBSCRIPTIONS')
+    ENV.delete('CHARGIFY_API_KEY')
+    ENV['LOOMIO_SUBSCRIPTIONS'] = 'enabled'
+    @actor = users(:user)
+    @group = topics(:discussion_topic).group
+    @subject = topic_items(:discussion_created_topic_item)
+    @recipient_ids = (1..12).map do |index|
+      User.create!(email: "quota-commit-recipient-#{index}@example.com").id
+    end
+    assert_not @actor.is_paying?
+  end
+
+  teardown do
+    %w[CHARGIFY_API_KEY LOOMIO_SUBSCRIPTIONS].each do |key|
+      @billing_env.key?(key) ? ENV[key] = @billing_env[key] : ENV.delete(key)
+    end
   end
 
   test 'a rolled back invitation does not consume allowance' do

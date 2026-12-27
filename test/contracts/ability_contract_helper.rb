@@ -25,27 +25,36 @@ module AbilityContractHelper
 
   # The role facts the client works out from its membership and reader records.
   def role_facts(user, topic)
-    group = topic.group
-    {
-      user_id: user.id,
-      signed_in: user.is_logged_in?,
-      email_verified: user.email_verified?,
-      server_admin: user.is_admin?,
-      group_admin: group.present? && group.admins.exists?(user.id),
-      group_moderator: group.present? && group.moderators.exists?(user.id),
-      group_member: group.present? && group.members.exists?(user.id),
-      parent_admin: group.present? && group.parent_or_self.admins.exists?(user.id),
-      topic_admin: topic.admins_include?(user),
-      topic_member: topic.members_include?(user)
-    }
+    @role_facts_cache ||= {}
+    key = [user.id, user.email_verified?, user.is_admin?, topic.id]
+    @role_facts_cache[key] ||= begin
+      group = topic.group
+      {
+        user_id: user.id,
+        signed_in: user.is_logged_in?,
+        email_verified: user.email_verified?,
+        server_admin: user.is_admin?,
+        group_admin: group.present? && group.admins.exists?(user.id),
+        group_moderator: group.present? && group.moderators.exists?(user.id),
+        group_member: group.present? && group.members.exists?(user.id),
+        parent_admin: group.present? && group.parent_or_self.admins.exists?(user.id),
+        topic_admin: topic.admins_include?(user),
+        topic_member: topic.members_include?(user)
+      }
+    end
   end
 
   def raw(record, fields)
     record.attributes.slice(*fields.map(&:to_s))
   end
 
+  def ability_for(user)
+    @ability_cache ||= {}
+    @ability_cache[[user.object_id, user.email_verified?, user.is_admin?]] ||= Ability::Base.new(user)
+  end
+
   def answers(user, subject, actions)
-    ability = Ability::Base.new(user)
+    ability = ability_for(user)
     actions.to_h { |action| [action, ability.can?(action, subject)] }
   end
 end

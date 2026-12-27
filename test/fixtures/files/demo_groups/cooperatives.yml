@@ -1,0 +1,62 @@
+name: Warp & Weft Co-op
+description: |
+  Compact test fixture for DemoService queue, claim, cleanup, and translation tests.
+group_privacy: closed
+membership_granted_upon: invitation
+cover_photo: config/demo_groups/assets/cooperatives-cover.png
+logo: config/demo_groups/assets/cooperatives-logo.jpg
+facilitator: jo
+
+tags:
+  - Start here
+
+people:
+  - key: jo
+    name: Jo Callaghan
+    username: jo_kestrel
+    email: jo@kestrel.example
+    title: Assembly Facilitator
+    avatar: config/demo_groups/assets/all-hands-avatar-jo.png
+  - key: devon
+    name: Devon Okafor
+    username: devon_kestrel
+    email: devon@kestrel.example
+    title: Systems Engineering
+    avatar: config/demo_groups/assets/all-hands-avatar-devon.png
+
+discussions:
+  - key: welcome_operating_system
+    actor: jo
+    title: "Welcome & Operating System: How we decide without managers"
+    pinned: true
+    tags: [Start here]
+    description: |
+      Welcome to **Warp & Weft Co-op**.
+    comments:
+      - key: welcome_c1
+        actor: devon
+        body: "Ping `@jo_kestrel` if you have any questions."
+
+polls:
+  - key: compact_open_poll
+    discussion: welcome_operating_system
+    actor: jo
+    poll_type: proposal
+    title: "Adopt compact demo test fixture"
+    details: "Quick proposal for DemoService mechanics tests."
+    options: [agree, abstain, disagree]
+    closing_in_days: 7
+    votes:
+      - {person: jo, choice: agree}
+      - {person: devon, choice: agree}
+
+notifications:
+  - discussion: welcome_operating_system
+    actor: jo
+    kind: new_discussion
+  - poll: compact_open_poll
+    actor: jo
+    kind: poll_reminder
+  - poll: compact_open_poll
+    actor: devon
+    kind: poll_reminder

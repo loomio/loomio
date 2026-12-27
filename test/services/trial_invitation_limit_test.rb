@@ -1,8 +1,6 @@
 require 'test_helper'
 
 class TrialInvitationLimitTest < ActiveSupport::TestCase
-  self.use_transactional_tests = false
-
   setup do
     @billing_env = ENV.slice('CHARGIFY_API_KEY', 'LOOMIO_SUBSCRIPTIONS')
     ENV.delete('CHARGIFY_API_KEY')
@@ -12,7 +10,7 @@ class TrialInvitationLimitTest < ActiveSupport::TestCase
     @actor, @group = trial('first')
     @other, @other_group = trial('second')
     @subject = topic_items(:discussion_created_topic_item)
-    @ids = Array.new(51) { |i| User.create!(email: "ip-recipient-#{i}@example.com").id }
+    @ids = Array.new(20) { |i| User.create!(email: "ip-recipient-#{i}@example.com").id }
     clear_enqueued_jobs
   end
 
@@ -84,12 +82,13 @@ class TrialInvitationLimitTest < ActiveSupport::TestCase
   end
 
   test 'trial extension immediately raises both user and IP allowances to fifty' do
-    notify(@actor, @ids.first(10))
-    assert_raises(ThrottleService::LimitReached) { notify(@actor, [ @ids[10] ]) }
+    ids = ensure_recipient_ids(51)
+    notify(@actor, ids.first(10))
+    assert_raises(ThrottleService::LimitReached) { notify(@actor, [ ids[10] ]) }
     @group.subscription.update!(max_members: 50)
-    notify(@actor, @ids.first(50))
+    notify(@actor, ids.first(50))
     assert_equal 50, TrialInvitationRecipient.distinct.count(:recipient_id)
-    assert_raises(ThrottleService::LimitReached) { notify(@other, [ @ids.last ]) }
+    assert_raises(ThrottleService::LimitReached) { notify(@other, [ ids.last ]) }
   end
 
   test 'the highest current trial allowance at the IP applies without adding trials together' do
@@ -108,9 +107,10 @@ class TrialInvitationLimitTest < ActiveSupport::TestCase
   end
 
   test 'an unlimited eligible trial leaves the shared IP allowance unlimited' do
+    ids = ensure_recipient_ids(51)
     @group.subscription.update!(max_members: nil)
-    notify(@actor, @ids.first(50))
-    notify(@other, [ @ids.last ])
+    notify(@actor, ids.first(50))
+    notify(@other, [ ids.last ])
     assert_equal 51, TrialInvitationRecipient.distinct.count(:recipient_id)
   end
 
@@ -187,17 +187,6 @@ class TrialInvitationLimitTest < ActiveSupport::TestCase
     end
   end
 
-  test 'rolling back an invitation releases its IP slots and produces no deliveries' do
-    assert_no_difference [ 'TrialInvitationRecipient.count', 'Notification.count', 'NotificationDelivery.count' ] do
-      Notification.transaction do
-        notify(@actor, @ids.first(10))
-        raise ActiveRecord::Rollback
-      end
-      perform_enqueued_jobs(only: RouteNotificationDeliveriesWorker)
-    end
-    notify(@other, @ids.slice(10, 10))
-  end
-
   test 'purging expires old entries while retaining recent and refreshed invitations' do
     freeze_time do
       notify(@actor, @ids.first(3))
@@ -217,6 +206,62 @@ class TrialInvitationLimitTest < ActiveSupport::TestCase
     assert_equal [ @ids.second ], TrialInvitationRecipient.pluck(:recipient_id)
     @actor.destroy!
     assert_empty TrialInvitationRecipient.all
+  end
+
+  private
+
+  def ensure_recipient_ids(count)
+    (@ids.length...count).each do |i|
+      @ids << User.create!(email: "ip-recipient-#{i}@example.com").id
+    end
+    @ids
+  end
+
+  def trial(name)
+    user = User.create!(name: name, email: "ip-#{name}@example.com", email_verified: true)
+    group = Group.create!(name: name, creator: user, group_privacy: 'secret',
+      subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 10, allow_email_invitations: true))
+    group.add_admin!(user)
+    [ user, group ]
+  end
+
+  def notify(actor, ids)
+    NotificationService.create!(kind: 'discussion_announced', subject: @subject, actor: actor, recipient_user_ids: ids)
+  end
+end
+
+class TrialInvitationLimitCommitTest < ActiveSupport::TestCase
+  self.use_transactional_tests = false
+
+  setup do
+    @billing_env = ENV.slice('CHARGIFY_API_KEY', 'LOOMIO_SUBSCRIPTIONS')
+    ENV.delete('CHARGIFY_API_KEY')
+    ENV['LOOMIO_SUBSCRIPTIONS'] = 'enabled'
+    Current.reset
+    Current.request_ip = '198.51.100.25'
+    @actor, @group = trial('first')
+    @other, @other_group = trial('second')
+    @subject = topic_items(:discussion_created_topic_item)
+    @ids = Array.new(20) { |i| User.create!(email: "ip-commit-recipient-#{i}@example.com").id }
+    clear_enqueued_jobs
+  end
+
+  teardown do
+    Current.reset
+    %w[CHARGIFY_API_KEY LOOMIO_SUBSCRIPTIONS].each do |key|
+      @billing_env.key?(key) ? ENV[key] = @billing_env[key] : ENV.delete(key)
+    end
+  end
+
+  test 'rolling back an invitation releases its IP slots and produces no deliveries' do
+    assert_no_difference [ 'TrialInvitationRecipient.count', 'Notification.count', 'NotificationDelivery.count' ] do
+      Notification.transaction do
+        notify(@actor, @ids.first(10))
+        raise ActiveRecord::Rollback
+      end
+      perform_enqueued_jobs(only: RouteNotificationDeliveriesWorker)
+    end
+    notify(@other, @ids.slice(10, 10))
   end
 
   test 'concurrent accounts cannot both reserve the final IP slot' do
@@ -253,7 +298,7 @@ class TrialInvitationLimitTest < ActiveSupport::TestCase
   private
 
   def trial(name)
-    user = User.create!(name: name, email: "ip-#{name}@example.com", email_verified: true)
+    user = User.create!(name: name, email: "ip-commit-#{name}@example.com", email_verified: true)
     group = Group.create!(name: name, creator: user, group_privacy: 'secret',
       subscription: Subscription.create!(plan: 'trial', state: 'active', max_members: 10, allow_email_invitations: true))
     group.add_admin!(user)

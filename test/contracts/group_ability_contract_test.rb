@@ -36,22 +36,35 @@ class GroupAbilityContractTest < ActiveSupport::TestCase
     group.group_privacy = privacy
     group.save!(validate: false)
     group.reload
-    parent = group.parent_or_self
+    group_payload = raw(group, GROUP_FIELDS).merge("group_privacy" => group.group_privacy,
+                                                   "subscription" => {"state" => state, "expires_at" => nil})
+    role_map = group_roles_for(name, group)
 
     GROUP_ROLES.map do |role|
       user = users(role)
+      ability = ability_for(user)
       request = MembershipRequest.new(group: group, requestor: user)
       {
         name: "#{role} #{name} #{privacy} #{setting}#{' on_hold' if state == 'on_hold'}",
-        roles: {
+        roles: role_map.fetch(role),
+        group: group_payload,
+        expected: answers(user, group, ACTIONS).merge(request_membership: ability.can?(:create, request))
+      }
+    end
+  end
+
+  def group_roles_for(name, group)
+    @group_roles_cache ||= {}
+    @group_roles_cache[name] ||= begin
+      parent = group.parent_or_self
+      GROUP_ROLES.to_h do |role|
+        user = users(role)
+        [role, {
           user_id: user.id, signed_in: user.is_logged_in?, email_verified: user.email_verified?, server_admin: user.is_admin?,
           group_admin: group.admins.exists?(user.id), group_moderator: group.moderators.exists?(user.id), group_member: group.members.exists?(user.id),
           parent_admin: parent.admins.exists?(user.id), parent_moderator: parent.moderators.exists?(user.id), parent_member: parent.members.exists?(user.id)
-        },
-        group: raw(group, GROUP_FIELDS).merge("group_privacy" => group.group_privacy,
-                                                  "subscription" => {"state" => state, "expires_at" => nil}),
-        expected: answers(user, group, ACTIONS).merge(request_membership: Ability::Base.new(user).can?(:create, request))
-      }
+        }]
+      end
     end
   end
 end

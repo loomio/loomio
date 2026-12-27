@@ -52,10 +52,30 @@ class Api::User0::GroupsControllerTest < ActionController::TestCase
   end
 
   test "bounds default and requested group pages without losing the total" do
-    501.times do |index|
-      group = Group.create!(name: "API page group #{index}", creator: @user)
-      group.add_member!(@user)
+    now = Time.current
+    group_rows = Array.new(501) do |index|
+      {
+        name: "API page group #{index}",
+        full_name: "API page group #{index}",
+        key: "apipg#{index.to_s.rjust(4, '0')}",
+        token: "apipgtok#{index.to_s.rjust(12, '0')}",
+        creator_id: @user.id,
+        created_at: now,
+        updated_at: now
+      }
     end
+    inserted_ids = Group.insert_all!(group_rows, returning: :id).rows.flatten
+    membership_rows = inserted_ids.each_with_index.map do |group_id, index|
+      {
+        group_id: group_id,
+        user_id: @user.id,
+        token: "apipgmemb#{index.to_s.rjust(12, '0')}",
+        accepted_at: now,
+        created_at: now,
+        updated_at: now
+      }
+    end
+    Membership.insert_all!(membership_rows)
     expected_ids = @user.groups.order(:id).pluck(:id)
 
     [[{}, 50], [{ limit: 100 }, 100], [{ limit: 1000 }, 500], [{ limit: 1000, offset: 500 }, 500]].each do |params, page_size|
