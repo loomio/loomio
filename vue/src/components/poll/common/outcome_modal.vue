@@ -65,8 +65,7 @@ export default {
         const score = scores.get(option.id);
         if (option.id == null || !Number.isFinite(score)) return option;
 
-        const votes = this.poll.canRespondMaybe ? score / 2 : score;
-        return {...option, value: `${option.value} (${votes})`};
+        return {...option, value: `${option.value} (${score / 2})`};
       });
     }
   },

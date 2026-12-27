@@ -61,8 +61,7 @@ export default {
           span(v-if="option.name_format == 'i18n'" v-t="option.name")
           span(v-if="option.name_format == 'none'") {{option.name}} 
         td.total.text-right.pr-2.text-body-medium
-          span(v-if="poll.canRespondMaybe") {{option.score/2}}
-          span(v-else="poll.canRespondMaybe") {{option.score}}
+          span {{option.score / 2}}
         td(v-for="user in votersCast" :key="user.id")
           .poll-meeting-chart__cell(:class="classForScore(option.scores_by_voter[user.id])")
             | &nbsp;

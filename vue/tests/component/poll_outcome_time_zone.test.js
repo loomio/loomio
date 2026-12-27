@@ -22,6 +22,7 @@ vi.mock('@/i18n', () => ({
 
 import PollModel from '@/shared/models/poll_model';
 import OutcomeModal from '@/components/poll/common/outcome_modal.vue';
+import MeetingChart from '@/components/poll/common/chart/meeting.vue';
 import MeetingTime from '@/components/poll/meeting/time.vue';
 
 describe('time poll outcome options', () => {
@@ -51,6 +52,7 @@ describe('meeting time scores in the outcome form', () => {
 
   afterEach(() => {
     wrapper?.unmount();
+    user.timeZone = 'America/Vancouver';
     vi.unstubAllGlobals();
   });
 
@@ -92,9 +94,17 @@ describe('meeting time scores in the outcome form', () => {
     expect(outcome.pollOptionId).toBe(2);
   });
 
-  it('shows tied scores in time order without halving them when maybe is disabled', async () => {
-    await openPicker({canRespondMaybe: false, results: [{id: 1, score: 3}, {id: 2, score: 3}]});
+  it('shows tied scores in time order and still halves them when maybe is disabled', async () => {
+    const {poll} = await openPicker({canRespondMaybe: false, results: [{id: 1, score: 6}, {id: 2, score: 6}]});
     expect(labels()).toEqual(['common.none', '2026-11-02 12:00 (3)', '2026-11-02 13:00 (3)']);
+
+    poll.votersCast = () => [];
+    const chart = shallowMount(MeetingChart, {
+      props: {poll},
+      global: {directives: {t: () => {}}}
+    });
+    expect(chart.findAll('tbody td.total').map(cell => cell.text())).toEqual(['3', '3']);
+    chart.unmount();
   });
 
   it.each(['until_vote', 'until_closed'])('respects %s even with cached results', async hideResults => {
