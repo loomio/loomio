@@ -68,9 +68,9 @@ describe('FormattedText internal SPA link navigation', () => {
       props: {
         model: {
           body: `<p>
-            <a class="internal" href="${origin}/d/abc123/annual-budget">Internal</a>
-            <a class="external" href="https://example.com/d/abc123/annual-budget">External</a>
-            <a class="export" href="${origin}/d/abc123/export">Export</a>
+            <a href="${origin}/d/abc123/annual-budget">Internal</a>
+            <a href="https://example.com/d/abc123/annual-budget">External</a>
+            <a href="${origin}/d/abc123/export">Export</a>
           </p>`,
           bodyFormat: 'html'
         },
@@ -80,16 +80,18 @@ describe('FormattedText internal SPA link navigation', () => {
     });
 
     try {
+      const [internalLink, externalLink, exportLink] = wrapper.findAll('a');
+
       const cmdClick = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0, metaKey: true });
-      wrapper.find('a.internal').element.dispatchEvent(cmdClick);
+      internalLink.element.dispatchEvent(cmdClick);
       expect(cmdClick.defaultPrevented).toBe(false);
 
       const extClick = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 });
-      wrapper.find('a.external').element.dispatchEvent(extClick);
+      externalLink.element.dispatchEvent(extClick);
       expect(extClick.defaultPrevented).toBe(false);
 
       const exportClick = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 });
-      wrapper.find('a.export').element.dispatchEvent(exportClick);
+      exportLink.element.dispatchEvent(exportClick);
       expect(exportClick.defaultPrevented).toBe(false);
 
       expect(routerPush).not.toHaveBeenCalled();

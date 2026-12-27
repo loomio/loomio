@@ -45,6 +45,12 @@ const i18n = createI18n({
 // contains a blank line followed by Markdown image syntax.
 const MARKDOWN_ALT_BREAKOUT_POC = '<p><img src="x" alt="a\n\n![x](onerror=eval(atob(\'YWxlcnQoMSk=\'))//)"></p>';
 
+// Exact payload from GHSA-vqqh-hc2x-5m85: valid raw HTML link whose title value
+// spans a blank line so marked emits an <img> quote that promotes /style=... onto <a>
+// and pushes the server-added rel/target out into text.
+const MARKDOWN_STYLE_OVERLAY_POC =
+  '<p><a href="https://attacker.example/landing" title="\n\n![](/style=position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:2147483647;background:rgba(255,0,0,0.25);)" rel="nofollow ugc noreferrer noopener" target="_blank">x</a></p>';
+
 function mountFormattedText(model, field = 'body') {
   return mount(FormattedText, {
     props: { model, field },
@@ -71,6 +77,58 @@ describe('Rich text and Markdown XSS sanitization', () => {
     } finally {
       wrapper.unmount();
     }
+  });
+
+  it('strips injected style attributes and restores external link protections in Markdown breakouts', () => {
+    const wrapper = mountFormattedText({
+      body: MARKDOWN_STYLE_OVERLAY_POC,
+      bodyFormat: 'md'
+    });
+
+    try {
+      expect(wrapper.find('[style]').exists()).toBe(false);
+      const link = wrapper.find('a');
+      expect(link.exists()).toBe(true);
+      expect(link.attributes('href')).toBe('https://attacker.example/landing');
+      expect(link.attributes('style')).toBeUndefined();
+      expect(link.attributes('target')).toBe('_blank');
+      expect(link.attributes('rel')).toBe('nofollow ugc noreferrer noopener');
+    } finally {
+      wrapper.unmount();
+    }
+  });
+
+  it('strips non-allowlisted attributes while keeping heading ids and internal link behavior', () => {
+    const origin = window.location.origin;
+    const html = sanitizeHtml([
+      '<h2 id="overview" style="color:red" class="hero">Overview</h2>',
+      '<a id="clobber" class="v-overlay" style="position:fixed;inset:0" data-evil="1" href="https://attacker.example/phish" target="_self">External</a>',
+      '<a href="//attacker.example/proto-rel">ProtoRel</a>',
+      `<a href="${origin}/d/abc123/topic">SameOrigin</a>`,
+      '<a href="#overview">Anchor</a>',
+      '<a href="mailto:hello@example.com">Mail</a>'
+    ].join(''));
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+
+    const heading = doc.querySelector('h2');
+    expect(heading?.getAttribute('id')).toBe('overview');
+    expect(heading?.hasAttribute('style')).toBe(false);
+    expect(heading?.hasAttribute('class')).toBe(false);
+
+    const [external, protoRel, sameOrigin, anchor, mail] = doc.querySelectorAll('a');
+    expect(external.hasAttribute('id')).toBe(false);
+    expect(external.hasAttribute('class')).toBe(false);
+    expect(external.hasAttribute('style')).toBe(false);
+    expect(external.hasAttribute('data-evil')).toBe(false);
+    expect(external.getAttribute('target')).toBe('_blank');
+    expect(external.getAttribute('rel')).toBe('nofollow ugc noreferrer noopener');
+
+    expect(protoRel.getAttribute('target')).toBe('_blank');
+    expect(protoRel.getAttribute('rel')).toBe('nofollow ugc noreferrer noopener');
+
+    expect(sameOrigin.hasAttribute('target')).toBe(false);
+    expect(anchor.hasAttribute('target')).toBe(false);
+    expect(mail.hasAttribute('target')).toBe(false);
   });
 
   it('neutralizes Markdown XSS payloads rendered in revision history diffs', () => {
