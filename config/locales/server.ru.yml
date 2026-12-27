@@ -191,7 +191,7 @@ ru:
         time: Опрос времени
   user:
     deleted_user: Удаленный пользователь
-    placeholder_name: Приглашенный пользователь (%{hostname})
+    placeholder_name: Приглашенный пользователь
     error:
       sign_in_required_html: |
         Вы должны войти в систему, чтобы продолжить.

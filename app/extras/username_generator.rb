@@ -20,19 +20,14 @@ class UsernameGenerator
   private
 
   def base_username
-    if user.name.present?
-      user.name
-    elsif user.email.present?
-      user.email.split('@').first
-    else
-      'unknownuser'
-    end
+    user.name.presence || 'user'
   end
 
   def safe_username
-    ActiveSupport::Inflector.transliterate(base_username)
-                            .downcase
-                            .gsub(/[^a-z0-9]+/, '')[0,18]
+    base = ActiveSupport::Inflector.transliterate(base_username)
+                                   .downcase
+                                   .gsub(/[^a-z0-9]+/, '')[0, 18]
+    base.presence || 'user'
   end
 
   def conflict_exists?(username)

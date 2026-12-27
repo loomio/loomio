@@ -194,7 +194,7 @@ zh_TW:
       members: 成員
   user:
     deleted_user: 已刪除的使用者
-    placeholder_name: 已邀請的使用者 (%{hostname})
+    placeholder_name: 已邀請的使用者
     error:
       sign_in_required_html: |
         您必須登入以繼續。

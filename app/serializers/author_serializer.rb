@@ -42,7 +42,7 @@ class AuthorSerializer < ApplicationSerializer
   end
 
   def placeholder_name
-    I18n.t("user.placeholder_name", hostname: object.email.to_s.split('@').last, locale: object.locale)
+    I18n.t("user.placeholder_name", locale: object.locale)
   end
 
   def include_placeholder_name?

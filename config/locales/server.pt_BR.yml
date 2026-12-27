@@ -194,7 +194,7 @@ pt_BR:
         time: Enquete de horário
   user:
     deleted_user: Usuário excluído
-    placeholder_name: Usuário convidado (%{hostname})
+    placeholder_name: Usuário convidado
     error:
       sign_in_required_html: |
         Você deve entrar para seguir.

@@ -191,7 +191,7 @@ hu:
         time: Időpont választás
   user:
     deleted_user: Törölt felhasználó
-    placeholder_name: Meghívott felhasználó (%{hostname})
+    placeholder_name: Meghívott felhasználó
     error:
       sign_in_required_html: |
         A folytatáshoz be kell jelentkeznie.

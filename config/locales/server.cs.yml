@@ -502,7 +502,7 @@ cs:
         time: Výběr termínu
   user:
     deleted_user: Smazaný uživatel
-    placeholder_name: Pozvaný uživatel (%{hostname})
+    placeholder_name: Pozvaný uživatel
     error:
       sign_in_required_html: |
         Pro pokračování se musíš přihlásit.

@@ -503,7 +503,7 @@ en:
         time: Time poll
   user:
     deleted_user: Deleted User
-    placeholder_name: Invited user (%{hostname})
+    placeholder_name: Invited user
     error:
       sign_in_required_html: |
         You must be signed in to proceed.

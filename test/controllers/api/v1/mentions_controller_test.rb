@@ -949,4 +949,20 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     assert_response :success
     assert_equal ["Onboarding Checklist"], JSON.parse(response.body).map { |h| h["name"] }
   end
+
+  test "excludes unnamed invited users with nil username from user mentions" do
+    group = groups(:group)
+    member = users(:member_normal)
+    invited = User.create!(email: "nameless-mention@example.com")
+    assert_nil invited.username
+    Membership.create!(user: invited, group: group, accepted_at: Time.current)
+
+    sign_in member
+    get :index, params: { group_id: group.id }
+    assert_response :success
+
+    user_mentions = JSON.parse(response.body).select { |row| row["type"] == "user" }
+    refute_includes user_mentions.map { |row| row["id"] }, invited.id
+    assert user_mentions.all? { |row| row["handle"].present? }
+  end
 end

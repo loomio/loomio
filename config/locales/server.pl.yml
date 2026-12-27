@@ -195,7 +195,7 @@ pl:
         time: Wybór terminu
   user:
     deleted_user: Usunięty użytkownik
-    placeholder_name: Zaproszony użytkownik (%{hostname})
+    placeholder_name: Zaproszony użytkownik
     error:
       sign_in_required_html: |
         Musisz być zalogowany, aby kontynuować.

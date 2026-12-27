@@ -191,7 +191,7 @@ ro:
         time: Sondaj de timp
   user:
     deleted_user: Utilizator șters
-    placeholder_name: Utilizator invitat (%{hostname})
+    placeholder_name: Utilizator invitat
     error:
       sign_in_required_html: Trebuie să fiți conectat pentru a continua. <a href="/dashboard" target="_blank">Conectați-vă</a> , apoi reîncărcați această pagină pentru a continua.
       recaptcha: Nu am putut verifica dacă nu ești un robot. Vă rugăm să încercați din nou!

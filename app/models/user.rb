@@ -44,12 +44,12 @@ class User < ApplicationRecord
   has_one_attached :uploaded_avatar
 
   validates_uniqueness_of :email
-  validates_uniqueness_of :username, if: :email
-  before_validation :generate_username, if: :email
+  validates_uniqueness_of :username, allow_nil: true
+  before_validation :generate_username, if: -> { self[:name].present? }
   validates_length_of :name, maximum: 100
-  validates_length_of :username, maximum: 30
+  validates_length_of :username, maximum: 30, allow_nil: true
   validates_length_of :short_bio, maximum: 5000
-  validates_format_of :username, with: MentionParser::USERNAME_PATTERN, message: I18n.t(:'user.error.username_must_use_valid_characters')
+  validates_format_of :username, with: MentionParser::USERNAME_PATTERN, allow_nil: true, message: I18n.t(:'user.error.username_must_use_valid_characters')
   validates_confirmation_of :password, if: :password_required?
 
   validates_length_of :password, minimum: 8, allow_nil: true

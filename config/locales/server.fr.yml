@@ -194,7 +194,7 @@ fr:
         time: Sondage horaire de réunion
   user:
     deleted_user: Utilisateur supprimé
-    placeholder_name: Utilisateur invité (%{hostname})
+    placeholder_name: Utilisateur invité
     error:
       sign_in_required_html: |
         Vous devez être connecté pour commencer.

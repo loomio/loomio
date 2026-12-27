@@ -191,7 +191,7 @@ ca:
         time: Enquesta d'horari
   user:
     deleted_user: Usuari suprimit
-    placeholder_name: Usuari convidat (%{hostname})
+    placeholder_name: Usuari convidat
     error:
       sign_in_required_html: Heu d'iniciar la sessió per continuar. <a href="/dashboard" target="_blank">Inicieu la sessió</a> i torneu a carregar aquesta pàgina per continuar.
       recaptcha: No hem pogut verificar que no sou un robot. Siusplau torna-ho a provar!

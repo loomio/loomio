@@ -502,7 +502,7 @@ nb:
         time: Tidsavstemning
   user:
     deleted_user: Slettet bruker
-    placeholder_name: Invitert bruker (%{hostname})
+    placeholder_name: Invitert bruker
     error:
       sign_in_required_html: |
         Du må være logget inn for å fortsette.

@@ -191,7 +191,7 @@ da:
         time: Find et tidspunkt
   user:
     deleted_user: Slettet bruger
-    placeholder_name: Inviteret bruger (%{hostname})
+    placeholder_name: Inviteret bruger
     error:
       sign_in_required_html: Du skal være logget ind for at fortsætte. <a href="/dashboard" target="_blank">Log ind</a> og genindlæs siden for at fortsætte.
       recaptcha: Vi var ikke i stand til at bekræfte, at du ikke er en robot. Prøv igen!

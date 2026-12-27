@@ -110,8 +110,7 @@ class UserInviterTest < ActiveSupport::TestCase
       actor: @actor
     ).find_by!(email: email)
 
-    username_base = email.split('@').first.delete('-')[0, 18]
-    assert_match(/\A#{Regexp.escape(username_base)}[a-z0-9]{12}\z/, user.username)
+    assert_nil user.username
     assert_match(/\A[A-Za-z0-9]{8}\z/, user.key)
     assert_equal email.first(2).upcase, user.avatar_initials
     assert_equal @actor.time_zone, user.time_zone

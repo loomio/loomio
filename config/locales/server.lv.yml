@@ -502,7 +502,7 @@ lv:
         time: Laika aptauja
   user:
     deleted_user: Dzēsts lietotājs
-    placeholder_name: Uzaicināts lietotājs (%{hostname})
+    placeholder_name: Uzaicināts lietotājs
     error:
       sign_in_required_html: |
         Lai turpinātu, tev jāpierakstās.

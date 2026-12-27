@@ -33,7 +33,7 @@ export default class UserModel extends BaseModel {
   }
 
   nameOrUsername() {
-    return this.name || this.username;
+    return this.name || this.username || this.placeholderName;
   }
 
   simpleBio() {

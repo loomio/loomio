@@ -191,7 +191,7 @@ sv:
         time: Tidsröstning
   user:
     deleted_user: Ta bort användare
-    placeholder_name: Inbjuden användare (%{hostname})
+    placeholder_name: Inbjuden användare
     error:
       sign_in_required_html: Du måste vara inloggad för att fortsätta. <a href="/dashboard" target="_blank">Logga in</a> och ladda sedan om sidan för att fortsätta.
       recaptcha: Vi kunde inte verifiera att du inte är en robot. Var god försök igen!

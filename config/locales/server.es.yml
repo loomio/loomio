@@ -190,7 +190,7 @@ es:
         time: Coordinar horario
   user:
     deleted_user: Usuario Eliminado
-    placeholder_name: Usuario invitado (%{hostname})
+    placeholder_name: Usuario invitado
     error:
       sign_in_required_html: |
         Debes estar registrado para proceder.

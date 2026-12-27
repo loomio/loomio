@@ -191,7 +191,7 @@ sl:
         time: Časovna anketa
   user:
     deleted_user: Izbrisan uporabnik
-    placeholder_name: Povabljen uporabnik (%{hostname})
+    placeholder_name: Povabljen uporabnik
     error:
       sign_in_required_html: Za nadaljevanje morate biti prijavljeni. Za nadaljevanje <a href="/dashboard" target="_blank">se prijavite</a> in znova naložite to stran.
       recaptcha: Nismo mogli preveriti, da niste robot. Prosim poskusite ponovno!

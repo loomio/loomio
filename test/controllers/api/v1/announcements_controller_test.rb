@@ -1795,5 +1795,13 @@ class Api::V1::AnnouncementsControllerTest < ActionController::TestCase
     assert_response :success
     new_membership = response.parsed_body.fetch("memberships").first
     assert_equal new_email, new_membership.fetch("user_email")
+
+    invited_user = User.find_by!(email: new_email)
+    assert_nil invited_user.username
+    serialized_for_member = AuthorSerializer.new(invited_user, scope: { current_user_id: users(:user).id }).as_json(root: false)
+    assert_nil serialized_for_member[:username]
+    assert_equal "Invited user", serialized_for_member[:placeholder_name]
+    refute_includes serialized_for_member.to_json, "example.org"
+    refute_includes serialized_for_member.to_json, "brand.new"
   end
 end
