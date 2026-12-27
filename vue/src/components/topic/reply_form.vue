@@ -24,7 +24,7 @@ export default {
         } else {
           let body = ""; 
           const op = itemable.author();
-          if (op.id !== Session.userId) {
+          if (op.id !== Session.userId && op.username) {
             if (Session.defaultFormat() === 'html') {
               body = `<p><span class=\"mention\" data-mention-id=\"${op.username}\" label=\"${op.name}\">@${op.nameOrUsername()}</span>&thinsp;</p>`;
             } else {

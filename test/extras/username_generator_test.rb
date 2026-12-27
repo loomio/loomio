@@ -22,4 +22,11 @@ class UsernameGeneratorTest < ActiveSupport::TestCase
     result = UsernameGenerator.new(user).generate
     assert_match(/\Ahowdyho\d+\z/, result)
   end
+
+  test "never derives a username from email when name is blank" do
+    user = User.new(email: "secret.person@confidential.example.org")
+    result = UsernameGenerator.new(user).generate
+    assert_match(/\Auser\d*\z/, result)
+    refute_includes result, "secret"
+  end
 end

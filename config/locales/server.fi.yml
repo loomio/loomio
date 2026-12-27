@@ -191,7 +191,7 @@ fi:
         time: Aikakysely
   user:
     deleted_user: Poistettu käyttäjä
-    placeholder_name: Kutsuttu käyttäjä (%{hostname})
+    placeholder_name: Kutsuttu käyttäjä
     error:
       sign_in_required_html: Sinun on kirjauduttava sisään jatkaaksesi. Ole hyvä <a href="/dashboard" target="_blank">ja kirjaudu sisään</a> ja lataa tämä sivu uudelleen jatkaaksesi.
       recaptcha: Emme voineet vahvistaa, että et ole robotti. Yritä uudelleen!

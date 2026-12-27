@@ -191,7 +191,7 @@ uk:
         time: Опитування щодо часу
   user:
     deleted_user: Видалені користувачі
-    placeholder_name: Запрошено користувача (%{hostname})
+    placeholder_name: Запрошено користувача
     error:
       sign_in_required_html: |
         Ви повинні увійти, щоб продовжити.

@@ -468,7 +468,7 @@ zh_CN:
         time: 时间投票
   user:
     deleted_user: 已删除用户
-    placeholder_name: 受邀用户 (%{hostname})
+    placeholder_name: 受邀用户
     error:
       sign_in_required_html: 您必须登录才能继续。请<a href="/dashboard" target="_blank">登录</a>后重新加载此页面以继续。
       bad_login: 抱歉，您提供的密码与我们存档的密码不符。

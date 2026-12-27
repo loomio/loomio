@@ -502,7 +502,7 @@ et:
         time: Ajahääletus
   user:
     deleted_user: Kustutatud kasutaja
-    placeholder_name: Kutsutud kasutaja (%{hostname})
+    placeholder_name: Kutsutud kasutaja
     error:
       sign_in_required_html: |
         Jätkamiseks pead olema sisse logitud.

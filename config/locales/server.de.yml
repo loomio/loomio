@@ -194,7 +194,7 @@ de:
         time: Terminfindung
   user:
     deleted_user: gelöschter Nutzer
-    placeholder_name: eingeladener Nutzer (%{hostname})
+    placeholder_name: eingeladener Nutzer
     error:
       sign_in_required_html: |
         Du musst angemeldet sein, um fortfahren zu können.

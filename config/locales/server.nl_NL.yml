@@ -195,7 +195,7 @@ nl_NL:
         time: Tijdpeiling
   user:
     deleted_user: Verwijderde gebruiker
-    placeholder_name: Uitgenodigde gebruiker (%{hostname})
+    placeholder_name: Uitgenodigde gebruiker
     error:
       sign_in_required_html: |
         Je moet ingelogd zijn om door te gaan.

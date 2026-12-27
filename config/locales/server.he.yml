@@ -191,7 +191,7 @@ he:
         time: סקר זמן
   user:
     deleted_user: משתמש מחוק
-    placeholder_name: משתמש מוזמן (%{hostname})
+    placeholder_name: משתמש מוזמן
     error:
       sign_in_required_html: עליך להיות מחובר כדי להמשיך. אנא <a href="/dashboard" target="_blank">היכנס</a> ואז טען מחדש את הדף הזה כדי להמשיך.
       recaptcha: לא הצלחנו לאשר שאינך רובוט. אנא נסה שוב!

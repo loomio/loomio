@@ -191,7 +191,7 @@ hr:
         time: Anketa o terminu
   user:
     deleted_user: Izbrisani korisnik
-    placeholder_name: Pozvani korisnik (%{hostname})
+    placeholder_name: Pozvani korisnik
     error:
       sign_in_required_html: Morate biti prijavljeni da biste nastavili. <a href="/dashboard" target="_blank">Prijavite se</a> i ponovno učitajte ovu stranicu za nastavak.
       recaptcha: Nismo uspjeli potvrditi da niste robot. Molim te pokušaj ponovno!

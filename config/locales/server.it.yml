@@ -195,7 +195,7 @@ it:
         time: Sondaggio per incontro
   user:
     deleted_user: Utente eliminato
-    placeholder_name: Utente invitato %{hostname}
+    placeholder_name: Utente invitato
     error:
       sign_in_required_html: |
         È necessario avere effettuato l'accesso per procedere.

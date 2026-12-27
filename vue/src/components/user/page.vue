@@ -250,7 +250,7 @@ v-main.user-page__profile
           user-avatar(:user="user" :size="72" :no-link="true")
           .min-width-0
             h1.text-headline-large {{ user.name }}
-            .text-body-medium.text-medium-emphasis @{{ user.username }}
+            .text-body-medium.text-medium-emphasis(v-if="user.username") @{{ user.username }}
             formatted-text.mt-2(v-if="user.shortBio" :model="user" field="shortBio")
             .d-flex.flex-wrap.ga-3.mt-2.text-body-small.text-medium-emphasis
               span(v-if="user.location") {{ t('user_page.location_field', { value: user.location }) }}

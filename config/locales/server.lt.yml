@@ -502,7 +502,7 @@ lt:
         time: Laiko apklausa
   user:
     deleted_user: Ištrintas naudotojas
-    placeholder_name: Pakviestas naudotojas (%{hostname})
+    placeholder_name: Pakviestas naudotojas
     error:
       sign_in_required_html: |
         Norint tęsti, reikia prisijungti.

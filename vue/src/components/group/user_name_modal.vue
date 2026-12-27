@@ -33,8 +33,8 @@ v-card.user-name-modal(:title="$t('membership_dropdown.set_name_and_username')")
     v-text-field(:label="$t('profile_page.email_label')" v-model="user.email" disabled)
     v-text-field(:label="$t('profile_page.name_label')" v-model="user.name")
     validation-errors(:subject='user' field='name')
-    v-text-field(:label="$t('profile_page.username_label')" v-model="user.username")
-    validation-errors(:subject='user', field='username')
+    v-text-field(v-if="user.username != null" :label="$t('profile_page.username_label')" v-model="user.username")
+    validation-errors(v-if="user.username != null" :subject='user', field='username')
   v-card-actions
     v-spacer
     v-btn(color="primary" variant="elevated" @click="submit" v-t="'common.action.save'")

@@ -186,7 +186,7 @@ ja:
         time: 日程調整
   user:
     deleted_user: 削除されたユーザー
-    placeholder_name: 招待されたユーザー (%{hostname})
+    placeholder_name: 招待されたユーザー
     error:
       sign_in_required_html: 続行するにはサインインする必要があります。続行するには<a href="/dashboard" target="_blank">、サインインし</a>てこのページをリロードしてください。
       recaptcha: あなたがロボットではないことを確認できませんでした。もう一度試してください。

@@ -323,13 +323,11 @@ class UserInviter
         date_time_pref: actor.date_time_pref,
         detected_locale: actor.locale
       )
-      user.username = username_for_insert(email)
       user.key = key_for_insert
       user.set_avatar_initials
 
       user.attributes.slice(
         'email',
-        'username',
         'key',
         'avatar_initials',
         'unsubscribe_token',
@@ -344,13 +342,6 @@ class UserInviter
     end
 
     User.insert_all(rows)
-  end
-
-  def self.username_for_insert(email)
-    base = ActiveSupport::Inflector.transliterate(email.split('@').first)
-                                           .downcase
-                                           .gsub(/[^a-z0-9]+/, '')[0, 18]
-    "#{base}#{SecureRandom.alphanumeric(12).downcase}"
   end
 
   def self.key_for_insert

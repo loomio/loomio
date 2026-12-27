@@ -191,7 +191,7 @@ tr:
         time: Zaman anketi
   user:
     deleted_user: Silinmiş kullanıcı
-    placeholder_name: Davet edilen kullanıcı (%{hostname})
+    placeholder_name: Davet edilen kullanıcı
     error:
       sign_in_required_html: Devam etmek için oturum açmalısınız. Lütfen <a href="/dashboard" target="_blank">oturum açın</a> ve devam etmek için bu sayfayı yeniden yükleyin.
       recaptcha: Robot olmadığınızı doğrulayamadık. Lütfen tekrar deneyin!

@@ -361,23 +361,28 @@ class ThreadMarkdownServiceTest < ActiveSupport::TestCase
     assert_equal 3, TopicItem.find_by!(itemable: nested).depth
   end
 
-  test "lists voters who have not set a name by their username" do
-    nameless = User.create!(email: "nameless-voter@example.com", email_verified: true)
-    @group.add_member!(nameless)
+  test "lists voters who have not set a name by their username or anonymous fallback" do
+    nameless_with_username = User.create!(email: "nameless-voter@example.com", username: "namelessvoter", email_verified: true)
+    nameless_invited = User.create!(email: "secret-invitee@example.com", email_verified: false)
+    assert_nil nameless_invited.username
+    @group.add_member!(nameless_with_username)
+    @group.add_member!(nameless_invited)
     discussion = create_discussion
     poll = create_poll(discussion)
 
     markdown_uncast = render(discussion.topic)
-    assert_match(/\| Not voted\s+\|[^\n]*#{nameless.username}/, markdown_uncast)
+    assert_match(/\| Not voted\s+\|[^\n]*#{nameless_with_username.username}/, markdown_uncast)
+    assert_match(/\| Not voted\s+\|[^\n]*Anonymous/, markdown_uncast)
+    refute_includes markdown_uncast, "secret-invitee"
 
-    stance = poll.stances.latest.find_by!(participant_id: nameless.id)
+    stance = poll.stances.latest.find_by!(participant_id: nameless_with_username.id)
     stance.choice = "Agree"
     stance.reason = "Works for me."
-    StanceService.create(stance: stance, actor: nameless)
+    StanceService.create(stance: stance, actor: nameless_with_username)
 
     voted_markdown = render(discussion.topic)
-    assert_match(/\| Agree\s+\|[^\n]*#{nameless.username}/, voted_markdown)
-    assert_match(/^> \*\*#{nameless.username}\*\* voted \*\*Agree\*\* · /, voted_markdown)
+    assert_match(/\| Agree\s+\|[^\n]*#{nameless_with_username.username}/, voted_markdown)
+    assert_match(/^> \*\*#{nameless_with_username.username}\*\* voted \*\*Agree\*\* · /, voted_markdown)
   end
 
   test "keeps replies to a removed comment nested under a placeholder" do

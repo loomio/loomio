@@ -392,7 +392,7 @@ ko:
         time: 일정 투표
   user:
     deleted_user: 삭제된 사용자
-    placeholder_name: 초대된 사용자(%{hostname})
+    placeholder_name: 초대된 사용자
     error:
       sign_in_required_html: |
         계속하려면 로그인해야 합니다.

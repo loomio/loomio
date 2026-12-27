@@ -389,6 +389,21 @@ class UserTest < ActiveSupport::TestCase
     assert_equal 18, user.username.length
   end
 
+  test "nameless accounts keep username nil until a name is set" do
+    hex = SecureRandom.hex(4)
+    first = User.create!(email: "secret.local.#{hex}@confidential.example.org", email_verified: false)
+    second = User.create!(email: "another.local.#{hex}@confidential.example.org", email_verified: false)
+
+    assert_nil first.username
+    assert_nil second.username
+
+    first.update!(name: "Alice Example")
+    assert_match(/\Aaliceexample\d*\z/, first.username)
+
+    second.update!(deactivated_at: Time.current)
+    assert_nil second.reload.username
+  end
+
   private
 
   def restore_env(key, value)
