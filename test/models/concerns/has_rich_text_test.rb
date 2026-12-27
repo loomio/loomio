@@ -136,6 +136,25 @@ class HasRichTextTest < ActiveSupport::TestCase
     assert_includes @comment.reload.body, "https://example.com/image.png"
   end
 
+  test "sanitizes link attributes without adding target on the server" do
+    canonical_host = ENV["CANONICAL_HOST"]
+    ENV["CANONICAL_HOST"] = "www.loomio.example"
+
+    sanitized = HasRichText.sanitize_html(
+      '<p><a href="https://external.example/page" target="_blank">External</a> ' \
+      '<a href="https://www.loomio.example/d/abc" target="_blank">Internal</a></p>'
+    )
+    fragment = Nokogiri::HTML5::DocumentFragment.parse(sanitized)
+    external, internal = fragment.css("a")
+
+    assert_equal "nofollow ugc noreferrer noopener", external["rel"]
+    assert_nil external["target"]
+    assert_nil internal["rel"]
+    assert_nil internal["target"]
+  ensure
+    canonical_host ? ENV["CANONICAL_HOST"] = canonical_host : ENV.delete("CANONICAL_HOST")
+  end
+
   private
 
   def create_blob(contents)

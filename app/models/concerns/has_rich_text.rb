@@ -24,7 +24,7 @@ module HasRichText
     href src alt title data-type data-iframe-container data-done
     data-mention-id poster controls data-author-id data-uid data-checked
     data-dismissed data-due-on data-color data-remind width height
-    target colspan rowspan data-text-align
+    colspan rowspan data-text-align
   ].freeze
 
   extend ActiveSupport::Concern
@@ -242,12 +242,11 @@ module HasRichText
   def self.add_required_link_attributes(text)
     fragment = Nokogiri::HTML::DocumentFragment.parse(text)
     fragment.css('a').each do |node|
+      node.remove_attribute('target')
       if String(node['href']).starts_with?("https://#{ENV['CANONICAL_HOST']}")
-        node['rel'] = nil
-        node['target'] = nil
+        node.remove_attribute('rel')
       else
         node['rel'] = 'nofollow ugc noreferrer noopener'
-        node['target'] = '_blank'
       end
     end
     fragment.to_s

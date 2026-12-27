@@ -63,6 +63,8 @@ class MarkdownServiceTest < ActiveSupport::TestCase
       'https://example.test/autolink'
     ], fragment.css('a').map { |link| link['href'] }
     assert_equal ['images/example.png'], fragment.css('img').map { |image| image['src'] }
+    assert_equal ['nofollow ugc noreferrer noopener'] * 9, fragment.css('a').map { |link| link['rel'] }
+    assert_equal [nil] * 9, fragment.css('a').map { |link| link['target'] }
   end
 
   test "rich text media attributes cannot become markup" do

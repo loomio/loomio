@@ -44,7 +44,7 @@ module MarkdownService
 
   def self.render_html(text)
     return '' if text.nil?
-    renderer = LoomioMarkdown.new(filter_html: true, hard_wrap: true, link_attributes: {rel: "nofollow ugc noreferrer noopener", target: :_blank})
+    renderer = LoomioMarkdown.new(filter_html: true, hard_wrap: true, link_attributes: {rel: "nofollow ugc noreferrer noopener"})
     html = Redcarpet::Markdown.new(renderer, *MARKDOWN_OPTIONS).render(text)
     convert_markdown_task_items(html)
   end

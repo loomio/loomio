@@ -258,7 +258,7 @@ class TranslationServiceTest < ActiveSupport::TestCase
       assert_equal "Research & Development", result["title"]
       assert_includes result["description"], 'data-mention-id="alice"'
       assert_includes result["description"], 'rel="nofollow ugc noreferrer noopener"'
-      assert_includes result["description"], 'target="_blank"'
+      assert_not_includes result["description"], 'target="_blank"'
       assert_not_includes result["description"], "onerror"
       assert_not_includes result["description"], "<script"
       assert_not_includes result["description"], "javascript:"
