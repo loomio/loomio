@@ -37,13 +37,10 @@ class TranslationServiceTest < ActiveSupport::TestCase
 
     # Create a stub that will raise if Google Translate is called
     translate_called = false
-    google_service = Object.new
-    google_service.define_singleton_method(:translate) do |*args, **kwargs|
+    GoogleTranslationClient.stub(:translate_fields, ->(*, **) {
       translate_called = true
       raise "Google Translate should not be called for I18n-known labels"
-    end
-
-    Google::Cloud::Translate.stub :translation_v2_service, google_service do
+    }) do
       translation = TranslationService.create(model: poll_option, to: 'fr')
 
       assert translation.persisted?
@@ -66,18 +63,12 @@ class TranslationServiceTest < ActiveSupport::TestCase
     poll_option = PollOption.create!(poll: poll, name: 'Plan X')
 
     # Create a stub that returns translated text and validates arguments
-    test_context = self
-    translate_text = nil
-    translate_options = nil
+    captured = nil
 
-    google_service = Object.new
-    google_service.define_singleton_method(:translate) do |text, **options|
-      translate_text = text
-      translate_options = options
-      'Plan X FR'
-    end
-
-    Google::Cloud::Translate.stub :translation_v2_service, google_service do
+    GoogleTranslationClient.stub(:translate_fields, ->(fields, to:, html_fields:) {
+      captured = { fields: fields, to: to, html_fields: html_fields }
+      { 'name' => 'Plan X FR' }
+    }) do
       translation = TranslationService.create(model: poll_option, to: 'fr')
 
       assert translation.persisted?
@@ -88,9 +79,9 @@ class TranslationServiceTest < ActiveSupport::TestCase
     end
 
     # Verify Google Translate was called with correct arguments
-    assert_equal 'Plan X', translate_text
-    assert_equal 'fr', translate_options[:to]
-    assert_equal :text, translate_options[:format]
+    assert_equal({ 'name' => 'Plan X' }, captured[:fields])
+    assert_equal 'fr', captured[:to]
+    assert_equal [], captured[:html_fields]
   end
 
   test "charges source characters to minute and daily application limits" do
@@ -128,12 +119,9 @@ class TranslationServiceTest < ActiveSupport::TestCase
   end
 
   test "stops before calling Google when the application limit is reached" do
-    google_service = Object.new
-    google_service.define_singleton_method(:translate) do |*, **|
+    GoogleTranslationClient.stub(:translate_fields, ->(*, **) {
       raise "Google Translate should not be called after reaching the limit"
-    end
-
-    Google::Cloud::Translate.stub(:translation_v2_service, google_service) do
+    }) do
       ThrottleService.stub(:can?, false) do
         error = assert_raises(TranslationService::LimitReached) do
           TranslationService.translated_fields_for(discussions(:discussion), to: 'fr')
@@ -186,7 +174,7 @@ class TranslationServiceTest < ActiveSupport::TestCase
       captured = { fields: fields, to: to, from: from, html_fields: html_fields }
       fields.transform_values { |v| "DE: #{v}" }
     }) do
-      Google::Cloud::Translate.stub(:translation_v2_service, -> { flunk("Google Translate should not be called when Gemini succeeds") }) do
+      GoogleTranslationClient.stub(:translate_fields, ->(*, **) { flunk("Google Translate should not be called when Gemini succeeds") }) do
         result = TranslationService.translated_fields_for(discussion, to: "de")
         assert_equal "DE: #{discussion.title}", result["title"]
         assert_includes captured[:html_fields], "description"
@@ -204,11 +192,8 @@ class TranslationServiceTest < ActiveSupport::TestCase
     ENV["TRANSLATE_CREDENTIALS"] = '{"type":"service_account"}'
     discussion = discussions(:discussion)
 
-    google_service = Object.new
-    google_service.define_singleton_method(:translate) { |text, **| "FALLBACK: #{text}" }
-
     GeminiTranslationClient.stub(:translate_fields, ->(*, **) { raise GeminiTranslationClient::Error, "timeout" }) do
-      Google::Cloud::Translate.stub(:translation_v2_service, google_service) do
+      GoogleTranslationClient.stub(:translate_fields, ->(fields, **) { fields.transform_values { |text| "FALLBACK: #{text}" } }) do
         result = TranslationService.translated_fields_for(discussion, to: "fr")
         assert_equal "FALLBACK: #{discussion.title}", result["title"]
       end
@@ -280,6 +265,70 @@ class TranslationServiceTest < ActiveSupport::TestCase
     end
   ensure
     old_gemini ? ENV["LOOMIO_GEMINI_API_KEY"] = old_gemini : ENV.delete("LOOMIO_GEMINI_API_KEY")
+  end
+
+  test "GoogleTranslationClient translates text and html fields via v2 REST API" do
+    requests = []
+    stubs = Faraday::Adapter::Test::Stubs.new do |stub|
+      stub.post("/language/translate/v2") do |env|
+        body = JSON.parse(env.body)
+        requests << { headers: env.request_headers, body: body }
+        translated = "#{body["format"]}:#{body["target"]}:#{body["q"].first}"
+        [ 200, { "Content-Type" => "application/json" }, JSON.generate(data: { translations: [ { translatedText: translated } ] }) ]
+      end
+    end
+    connection = Faraday.new { |builder| builder.adapter(:test, stubs) }
+    authorizer = Object.new
+    token_fetches = 0
+    authorizer.define_singleton_method(:fetch_access_token!) do
+      token_fetches += 1
+      { "access_token" => "test-token" }
+    end
+
+    client = GoogleTranslationClient.new(credentials: '{"type":"service_account"}', connection: connection)
+    client.stub(:authorizer, authorizer) do
+      result = client.translate_fields(
+        { "title" => "Hello", "description" => "<p>World</p>" },
+        to: "fr",
+        html_fields: [ "description" ]
+      )
+
+      assert_equal({ "title" => "text:fr:Hello", "description" => "html:fr:<p>World</p>" }, result)
+    end
+
+    assert_equal 1, token_fetches
+    assert_equal "Bearer test-token", requests.first[:headers]["Authorization"]
+    assert_equal({ "q" => [ "Hello" ], "target" => "fr", "format" => "text" }, requests.first[:body])
+    assert_equal({ "q" => [ "<p>World</p>" ], "target" => "fr", "format" => "html" }, requests.last[:body])
+  end
+
+  test "GoogleTranslationClient raises Error on non-success HTTP status" do
+    stubs = Faraday::Adapter::Test::Stubs.new do |stub|
+      stub.post("/language/translate/v2") { [ 503, {}, "unavailable" ] }
+    end
+    connection = Faraday.new { |builder| builder.adapter(:test, stubs) }
+    authorizer = Object.new
+    authorizer.define_singleton_method(:fetch_access_token!) { { "access_token" => "test-token" } }
+
+    client = GoogleTranslationClient.new(credentials: '{"type":"service_account"}', connection: connection)
+    client.stub(:authorizer, authorizer) do
+      error = assert_raises(GoogleTranslationClient::Error) do
+        client.translate("Hello", to: "fr")
+      end
+      assert_equal "Google Translate HTTP 503", error.message
+    end
+  end
+
+  test "GoogleTranslationClient fails explicitly when credentials are missing or invalid" do
+    missing = assert_raises(GoogleTranslationClient::Error) do
+      GoogleTranslationClient.new(credentials: nil).translate("Hello", to: "fr")
+    end
+    assert_equal "TRANSLATE_CREDENTIALS must be set", missing.message
+
+    invalid = assert_raises(GoogleTranslationClient::Error) do
+      GoogleTranslationClient.new(credentials: "{not-json").translate("Hello", to: "fr")
+    end
+    assert_includes invalid.message, "Invalid TRANSLATE_CREDENTIALS"
   end
 
   test "formatted_text sanitizes cached translations containing unsafe HTML" do
