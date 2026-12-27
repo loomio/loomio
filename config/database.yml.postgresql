@@ -3,3 +3,5 @@ test:
   database: loomio_test
   username: postgres
   password: postgres
+  variables:
+    synchronous_commit: off
