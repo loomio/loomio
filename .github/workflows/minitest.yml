@@ -55,7 +55,11 @@ jobs:
       run: npm install --global "npm@$(cat .npm-version)" --no-audit --no-fund
     - name: init db
       run: |
-        psql -d postgres -c "ALTER SYSTEM SET fsync = off; ALTER SYSTEM SET full_page_writes = off; ALTER SYSTEM SET synchronous_commit = off; SELECT pg_reload_conf();"
+        psql -d postgres \
+          -c "ALTER SYSTEM SET fsync = off" \
+          -c "ALTER SYSTEM SET full_page_writes = off" \
+          -c "ALTER SYSTEM SET synchronous_commit = off" \
+          -c "SELECT pg_reload_conf()"
         createdb
         cp config/database.yml.postgresql config/database.yml
         bundle exec rake db:setup
