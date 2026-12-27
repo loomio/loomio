@@ -198,9 +198,6 @@ LOOMIO_DELETE_ORPHAN_USERS_AFTER_X_DAYS=90
 # Service-account JSON string or keyfile path for the Google Cloud Translation v2 API.
 # TRANSLATE_CREDENTIALS="{ \"type\": \"service_account\", \"project_id\": ..."
 
-# OpenAI transcription (enable transcription of audio recordings)
-# OPENAI_API_KEY=sk-1234-abcd
-
 ### SAML SSO (optional)
 # SAML_APP_KEY=1 # just a flag, keep value as 1 to enable saml sso
 # SAML_IDP_METADATA_URL is used to specify the metadata endpoint, for example `https://sso.yourdomain.com/realms/YourRealm/protocol/saml/descriptor`. This setting is ignored if `SAML_IDP_METADATA` is set.

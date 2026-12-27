@@ -89,7 +89,29 @@ module LocalesHelper
   end
 
   def browser_detected_locales
-    parser = HttpAcceptLanguage::Parser.new(request.env["HTTP_ACCEPT_LANGUAGE"])
-    parser.user_preferred_languages.map {|locale| normalize locale }
+    parse_accept_language(request.env["HTTP_ACCEPT_LANGUAGE"]).map { |locale| normalize(locale) }
+  end
+
+  def parse_accept_language(header)
+    return [] if header.blank?
+
+    entries = header.to_s.split(",").each_with_index.filter_map do |part, index|
+      tag, *params = part.strip.split(";").map(&:strip)
+      next unless tag&.match?(/\A[a-zA-Z]{1,8}(?:-[a-zA-Z0-9]{1,8})*\z/)
+
+      quality = 1.0
+      q_param = params.find { |param| param.start_with?("q=", "Q=") }
+      if q_param
+        raw_q = q_param.split("=", 2).last
+        next unless raw_q&.match?(/\A(?:0(?:\.\d{0,3})?|1(?:\.0{0,3})?)\z/)
+
+        quality = raw_q.to_f
+      end
+      next if quality <= 0.0
+
+      [ tag, quality, index ]
+    end
+
+    entries.sort_by { |_, quality, index| [ -quality, index ] }.map(&:first)
   end
 end

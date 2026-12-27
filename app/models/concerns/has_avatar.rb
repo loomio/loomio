@@ -1,11 +1,11 @@
+require "digest/md5"
+
 module HasAvatar
   include AvatarInitials
   include Routing
   extend ActiveSupport::Concern
 
   included do
-    include Gravtastic
-    gravtastic rating: :pg, default: :none
     before_create :set_default_avatar_kind
   end
 
@@ -34,7 +34,7 @@ module HasAvatar
 
     case avatar_kind
     when 'gravatar'
-      gravatar_url(size: size, secure: true, default: 'retro')
+      gravatar_url(size: size, default: 'retro')
     when 'uploaded'
       uploaded_avatar_url(size)
     else
@@ -57,6 +57,11 @@ module HasAvatar
       size: size
     }
     "https://ui-avatars.com/api/?#{params.to_a.map{|p| p.join('=')}.join('&')}"
+  end
+
+  def gravatar_url(size: 512, default: "retro", rating: "pg")
+    hash = Digest::MD5.hexdigest(email.to_s.strip.downcase)
+    "https://secure.gravatar.com/avatar/#{hash}.png?d=#{default}&r=#{rating}&s=#{size.to_i}"
   end
 
   def uploaded_avatar_url(size = 512)

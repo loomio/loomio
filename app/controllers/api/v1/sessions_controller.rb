@@ -38,7 +38,7 @@ class Api::V1::SessionsController < ApplicationController
   end
 
   def destroy
-    current_user.update_columns(secret_token: UUIDTools::UUID.random_create.to_s) if current_user.is_logged_in?
+    current_user.update_columns(secret_token: SecureRandom.uuid) if current_user.is_logged_in?
 
     sign_out
 
