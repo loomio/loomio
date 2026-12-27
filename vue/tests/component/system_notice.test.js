@@ -2,7 +2,7 @@ import { mount } from '@vue/test-utils';
 import { createI18n } from 'vue-i18n';
 import { nextTick } from 'vue';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import md5 from 'md5';
+import { noticeHash } from '@/shared/helpers/notice_hash.mjs';
 
 const mocks = vi.hoisted(() => ({
   appConfig: {
@@ -142,7 +142,7 @@ describe('SystemNotice', () => {
 
   it('shows the app update prompt instead of a dismissed system notice when a deploy triggers reload', async () => {
     mocks.appConfig.systemNotice = migrationNotice;
-    mocks.experiences[md5(migrationNotice)] = true;
+    mocks.experiences[noticeHash(migrationNotice)] = true;
 
     const wrapper = mountNotice();
     try {
@@ -193,7 +193,7 @@ describe('SystemNotice', () => {
 
       await wrapper.find('.system-notice__hide').trigger('click');
       expect(mocks.saveExperience).not.toHaveBeenCalled();
-      expect(mocks.experiences[md5(migrationNotice)]).toBeUndefined();
+      expect(mocks.experiences[noticeHash(migrationNotice)]).toBeUndefined();
     } finally {
       wrapper.unmount();
     }
@@ -208,7 +208,7 @@ describe('SystemNotice', () => {
       await nextTick();
 
       expect(wrapper.find('.system-notice').exists()).toBe(false);
-      expect(mocks.saveExperience).toHaveBeenCalledWith(md5(migrationNotice));
+      expect(mocks.saveExperience).toHaveBeenCalledWith(noticeHash(migrationNotice));
     } finally {
       wrapper.unmount();
     }

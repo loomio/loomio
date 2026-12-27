@@ -5,7 +5,7 @@ import AppConfig from '@/shared/services/app_config';
 import EventBus from '@/shared/services/event_bus';
 import Session from '@/shared/services/session';
 import Records from '@/shared/services/records';
-import md5 from 'md5';
+import { noticeHash } from '@/shared/helpers/notice_hash.mjs';
 
 const MIN_BAR_HEIGHT = 40;
 const POLL_INTERVAL_MS = 1000 * 60 * 5;
@@ -24,7 +24,7 @@ let resizeObserver = null;
 
 function isNoticeDismissed(text) {
   if (!text) return false;
-  const hash = md5(text);
+  const hash = noticeHash(text);
   return dismissedNoticeHashes.has(hash) || Boolean(Session.user().hasExperienced(hash));
 }
 
@@ -64,7 +64,7 @@ function accept() {
     return;
   }
   if (notice.value) {
-    const hash = md5(notice.value);
+    const hash = noticeHash(notice.value);
     dismissedNoticeHashes.add(hash);
     if (Session.isSignedIn()) {
       Records.users.saveExperience(hash);
