@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 0c535ace021996b8
   group-notification-settings: 701c6fcfee851b67
   thread-notification-settings: 0dc480600d8da0f5
-  email-delivery: c3ce8cd976a765fc
+  email-delivery: 283bbc14f5e04571
   enable-mobile-notifications-with-web-push: c50462de0db7e922
   turn-off-external-notifications: 7a11eba8dbcafd61
 title: Pranešimai
 title_source: 788011833a5a0f22
 title_generated: 5552871b7c79171b
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -161,8 +161,6 @@ Gijos pranešimų nustatymuose naudojamos tos pačios parinktys **Tik apžvalga*
 
 Pagal numatytuosius nustatymus „Loomio“ siunčia el. laišką, kai kas nors kreipiasi į tave. Pasirink **Visa veikla**, jei nori gauti el. laiškus ir apie kiekvieną naują komentarą, balsą, giją, apklausą ir išvadą.
 
-Jei nori rūšiuoti pranešimus pagal grupę, el. pašto programoje sukurk filtrą pagal antraštės lauką `X-Loomio-Group`. Įvesk laiško temos pradžioje esantį grupės priešdėlį su laužtiniais skliaustais, pavyzdžiui, `[bike-coop]`. Pranešimuose be grupės priešdėlio šio lauko nėra.
-
 Nuoroda **Atsisakyti prenumeratos** pranešimo el. laiške atidaro tos gijos arba grupės nustatymus, įskaitant el. laiškus už paminėjimus ar atsakymus. Pasirink **Tik apžvalga**, kad sustabdytum momentinius el. laiškus, bet veikla liktų tavo apžvalgoje.
 
 Tame pačiame puslapyje skiltyje **Apžvalgos el. laiškai (visos grupės)** taip pat gali pakeisti savo apžvalgos grafiką ir išsaugoti jį atskirai nuo gijos ar grupės nustatymų. Šios el. laiškų nuorodos atidaro tik nustatymų formą ir neprijungia tavęs prie „Loomio“.
@@ -170,6 +168,8 @@ Tame pačiame puslapyje skiltyje **Apžvalgos el. laiškai (visos grupės)** tai
 Kai diskusijos el. laiške nurodyta, kad atsakymai priimami, gali atsakyti tiesiai iš savo el. pašto, ir „Loomio“ paskelbs tavo žinutę diskusijoje.
 
 Apklausos kvietimo el. laiškuose rodoma apklausa ir jos parinktys. Pasirinkus parinktį, naršyklėje atidaroma „Loomio“, kur gali užbaigti balsavimą — ten gali reikėti prisijungti arba patvirtinti savo paskyrą. Į apžvalgos el. laišką atsakyti negalima; pirmiausia atidaryk susietą diskusiją arba apklausą.
+
+Grupės pranešimų el. laiškuose yra antraštė `X-Loomio-Group` su grupės identifikatoriumi, todėl pranešimus gali filtruoti savo el. pašto programoje.
 
 ![Pasiūlymo kvietimo el. laiškas su atsakymo parinktimis ir susijusia gija](proposal_invitation_email.png)
 

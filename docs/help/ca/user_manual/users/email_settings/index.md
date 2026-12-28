@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 2e07a40796eab882
   group-notification-settings: f1ec1be64ba0ef04
   thread-notification-settings: a7c2bf1c90234ad8
-  email-delivery: 8d569c5fafe54a07
+  email-delivery: d5667a8872e79a1c
   enable-mobile-notifications-with-web-push: 052d33eedcacec8c
   turn-off-external-notifications: 373ad3ebb9009a44
 title: Notificacions
 title_source: 788011833a5a0f22
 title_generated: 01dbc54042182dd9
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -161,8 +161,6 @@ La configuració de notificacions de fils fa servir les mateixes opcions: **Nom�
 
 Per defecte, Loomio envia un correu electrònic quan algú et demana atenció. Tria **Tota l'activitat** per rebre també correus electrònics per cada comentari, vot, fil, enquesta i conclusió nous.
 
-Per ordenar les notificacions per grup, crea un filtre a l'aplicació de correu per a la capçalera `X-Loomio-Group`. Fes servir el prefix del grup que apareix a l'assumpte, amb els claudàtors inclosos, per exemple `[bike-coop]`. Les notificacions sense prefix de grup no inclouen aquesta capçalera.
-
 L'enllaç **Cancel·la la subscripció** d'un correu de notificació obre la configuració d'aquell fil o grup, inclosa la dels correus enviats per mencions o respostes. Tria **Només per posar-se al dia** per deixar de rebre correus immediats i mantenir l'activitat al correu de resum.
 
 També pots canviar la freqüència del correu de resum a la mateixa pàgina, a **Correus electrònics de posada al dia (tots els grups)**, i desar-la per separat de la configuració del fil o grup. Aquests enllaços dels correus electrònics només obren el formulari de configuració corresponent i no inicien la teva sessió a Loomio.
@@ -170,6 +168,8 @@ També pots canviar la freqüència del correu de resum a la mateixa pàgina, a 
 Quan un correu electrònic d'una discussió indica que s'accepten respostes, pots respondre directament des del teu correu i Loomio publicarà el teu missatge a la discussió.
 
 Els correus d'invitació a una enquesta mostren l'enquesta i les seves opcions. Quan selecciones una opció, s'obre Loomio al navegador per acabar de votar, on pot ser que hagis d'iniciar sessió o confirmar el teu compte. No pots respondre a un correu de resum; obre primer la discussió o l'enquesta enllaçada.
+
+Els correus de notificació de grup inclouen una capçalera `X-Loomio-Group` amb l'identificador del grup, perquè puguis filtrar les notificacions a la teva aplicació de correu.
 
 ![Un correu d'invitació a una proposta amb opcions de resposta i el fil relacionat](proposal_invitation_email.png)
 

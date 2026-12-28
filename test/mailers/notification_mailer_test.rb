@@ -9,7 +9,7 @@ class NotificationMailerTest < ActionMailer::TestCase
     mail = Mail.read_from_string(NotificationMailer.notification(delivery.id).message.encoded)
 
     assert_equal "[testgroup] Test Discussion", mail.subject
-    assert_equal "[testgroup]", mail["X-Loomio-Group"]&.decoded
+    assert_equal "testgroup", mail["X-Loomio-Group"]&.decoded
   end
 
   test "the group header uses the full name when a subgroup has no handle" do
@@ -19,7 +19,7 @@ class NotificationMailerTest < ActionMailer::TestCase
     mail = Mail.read_from_string(NotificationMailer.topic_item(users(:user).id, item.id).message.encoded)
 
     assert_equal "[Test Group - Café] Subgroup Discussion", mail.subject
-    assert_equal "[Test Group - Café]", mail["X-Loomio-Group"]&.decoded
+    assert_equal "Test Group - Café", mail["X-Loomio-Group"]&.decoded
   end
 
   test "direct discussions have no group header" do

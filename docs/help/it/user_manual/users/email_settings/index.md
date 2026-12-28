@@ -1,10 +1,10 @@
 ---
 title: Notifiche
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,13 +28,13 @@ generated:
   group-and-thread-notification-settings: 003e9281f1506f0a
   group-notification-settings: 60b309c9810749ac
   thread-notification-settings: e2f024df0cbb338b
-  email-delivery: b6c4595b3b314b2b
+  email-delivery: 673ba30116ea9716
   enable-mobile-notifications-with-web-push: 9103a41eebe8cbb5
   turn-off-external-notifications: 804eddaa9f786aa2
 title_source: 788011833a5a0f22
 title_generated: b49faefbb7aa6700
 needs_review:
-  email-delivery: use "email di riepilogo" instead of "recupero" for "catch-up email"
+  email-delivery: check the interface label "**Solo recupero**" for "**Catch-up only**"
 ---
 
 <!-- translation-section: introduction -->
@@ -163,15 +163,15 @@ Le impostazioni delle notifiche della conversazione offrono le stesse opzioni: *
 
 Per impostazione predefinita, Loomio invia un'email quando qualcuno richiede la tua attenzione. Scegli **Tutte le attività** per ricevere anche email su ogni nuovo commento, voto, conversazione, sondaggio e conclusione.
 
-Per organizzare le notifiche per gruppo, crea un filtro nell'app di posta per l'intestazione `X-Loomio-Group`. Usa il prefisso del gruppo che compare nell'oggetto, comprese le parentesi quadre, ad esempio `[bike-coop]`. Le notifiche senza prefisso di gruppo non includono questa intestazione.
-
-Il link **Discriviti** in un'email di notifica apre le impostazioni della conversazione o del gruppo corrispondente, anche per le email inviate per menzioni o risposte. Scegli **Solo recupero** per interrompere le email immediate mantenendo le attività nella tua email di riepilogo.
+Il link **Discriviti** in un'email di notifica apre le impostazioni della conversazione o del gruppo corrispondente, anche per le email inviate per menzioni o risposte. Scegli **Solo email di riepilogo** per interrompere le email immediate mantenendo le attività nella tua email di riepilogo.
 
 Puoi anche modificare la frequenza delle email di riepilogo nella stessa pagina, sotto **Email di riepilogo (tutti i gruppi)**, e salvarla separatamente dalle impostazioni della conversazione o del gruppo. Questi link nelle email aprono solo i rispettivi moduli delle impostazioni e non ti fanno accedere a Loomio.
 
 Quando un'email relativa a una discussione indica che sono accettate risposte, puoi rispondere direttamente via email e Loomio pubblicherà il tuo messaggio nella discussione.
 
 Le email di invito a un sondaggio mostrano il sondaggio e le sue opzioni. Selezionando un'opzione si apre Loomio nel tuo browser per completare il voto, dove potresti dover accedere o confermare il tuo account. Non puoi rispondere a un'email di riepilogo; apri prima la discussione o il sondaggio tramite il link.
+
+Le email di notifica di un gruppo includono un'intestazione `X-Loomio-Group` con l'identificativo del gruppo, così puoi filtrare le notifiche nella tua app di posta.
 
 ![Un'email di invito a una proposta con le opzioni di risposta e la conversazione corrispondente](proposal_invitation_email.png)
 

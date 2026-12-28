@@ -1,10 +1,10 @@
 ---
 title: Értesítések
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 45417220cbd33ca3
   group-notification-settings: 14dff54091b976e4
   thread-notification-settings: d05dd6aa5948ea96
-  email-delivery: 4bfcb23aa27bab01
+  email-delivery: 8d622ab3f911aaee
   enable-mobile-notifications-with-web-push: 01dcdae733c0bfb6
   turn-off-external-notifications: 74fbc38d6b747d0c
 title_source: 788011833a5a0f22
@@ -161,8 +161,6 @@ A szál értesítési beállításainál ugyanúgy a **Csak felzárkózás**, az
 
 Alapértelmezés szerint a Loomio e-mailt küld, amikor valaki a figyelmedet kéri. Válaszd a **Minden tevékenység** beállítást, ha minden új hozzászólásról, szavazatról, szálról, szavazásról és következtetésről is szeretnél e-mailt kapni.
 
-Ha csoportonként szeretnéd rendezni az értesítéseket, hozz létre szűrőt a levelezőprogramodban az `X-Loomio-Group` fejlécmezőre. A tárgy elején lévő csoportazonosítót a szögletes zárójelekkel együtt add meg, például `[bike-coop]`. Ha a tárgy elején nincs csoportazonosító, az értesítés nem tartalmazza ezt a fejlécmezőt.
-
 Az értesítő e-mail **Leiratkozás** hivatkozása megnyitja az adott szál vagy csoport beállításait, beleértve az említésekről vagy válaszokról küldött e-mailek beállításait is. Válaszd a **Csak felzárkózás** beállítást az azonnali e-mailek leállításához, miközben a tevékenységek továbbra is megjelennek az összefoglaló e-mailben.
 
 Ugyanezen az oldalon, az **Összefoglaló e-mailek (minden csoport)** alatt az összefoglaló e-mailek gyakoriságát is módosíthatod, és a szál vagy csoport beállításaitól külön mentheted el. Ezek az e-mailben lévő hivatkozások csak a saját beállítási űrlapjukat nyitják meg, és nem jelentkeztetnek be a Loomióba.
@@ -170,6 +168,8 @@ Ugyanezen az oldalon, az **Összefoglaló e-mailek (minden csoport)** alatt az �
 Ha egy beszélgetésről szóló e-mail jelzi, hogy fogad válaszokat, közvetlenül az e-mailre válaszolhatsz, és a Loomio közzéteszi az üzenetedet a beszélgetésben.
 
 A szavazásra szóló meghívó e-mailek megmutatják a szavazást és a lehetőségeit. Egy lehetőség kiválasztása megnyitja a Loomiót a böngésződben, hogy befejezhesd a szavazatod leadását. Előfordulhat, hogy be kell jelentkezned vagy meg kell erősítened a fiókodat. Az összefoglaló e-mailre nem válaszolhatsz; előbb nyisd meg a hivatkozott beszélgetést vagy szavazást.
+
+A csoportértesítő e-mailek tartalmazzák a csoport azonosítóját megadó `X-Loomio-Group` fejlécet, így a levelezőprogramodban szűrheted az értesítéseket.
 
 ![Javaslatra szóló meghívó e-mail a lehetséges válaszokkal és a kapcsolódó szállal](proposal_invitation_email.png)
 

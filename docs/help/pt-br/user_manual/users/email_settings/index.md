@@ -1,10 +1,10 @@
 ---
 title: Notificações
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 7637f6d48cdfb039
   group-notification-settings: d3dc5ba79be44f7a
   thread-notification-settings: dda7dfba9c8686dd
-  email-delivery: 51c3112c9b0ccb33
+  email-delivery: 2ab83067cec1de5c
   enable-mobile-notifications-with-web-push: 775c83db996931eb
   turn-off-external-notifications: 851d08af37dddd25
 title_source: 788011833a5a0f22
@@ -161,8 +161,6 @@ As configurações de notificação da conversa usam as mesmas opções: **Apena
 
 Por padrão, o Loomio envia um e-mail quando alguém solicita sua atenção. Escolha **Todas as atividades** para também receber e-mails sobre cada novo comentário, voto, conversa, enquete e conclusão.
 
-Para organizar as notificações por grupo, crie um filtro no seu aplicativo de e-mail para o cabeçalho `X-Loomio-Group`. Use o prefixo do grupo que aparece no assunto, incluindo os colchetes, por exemplo `[bike-coop]`. As notificações sem prefixo de grupo não incluem esse cabeçalho.
-
 O link **Cancelar assinatura** em um e-mail de notificação abre as configurações dessa conversa ou grupo, inclusive nos e-mails enviados por menções ou respostas. Escolha **Apenas para assistir posteriormente** para interromper os e-mails imediatos e manter as atividades no seu e-mail de resumo.
 
 Você também pode alterar a frequência do seu e-mail de resumo na mesma página, em **E-mails de atualização (todos os grupos)**, e salvá-la separadamente das configurações da conversa ou do grupo. Esses links de e-mail abrem apenas seus respectivos formulários de configuração e não conectam você ao Loomio.
@@ -170,6 +168,8 @@ Você também pode alterar a frequência do seu e-mail de resumo na mesma págin
 Quando um e-mail de discussão informa que aceita respostas, você pode responder diretamente pelo e-mail, e o Loomio publicará sua mensagem na discussão.
 
 Os e-mails de convite para enquetes mostram a enquete e suas opções. Selecionar uma opção abre o Loomio no seu navegador para concluir o voto, e você pode precisar entrar na sua conta ou confirmá-la. Você não pode responder a um e-mail de resumo; abra primeiro a discussão ou enquete pelo link.
+
+Os e-mails de notificação do grupo incluem um cabeçalho `X-Loomio-Group` com o identificador do grupo, para que você possa filtrar as notificações no seu aplicativo de e-mail.
 
 ![Um e-mail de convite para uma proposta com opções de resposta e a conversa relacionada](proposal_invitation_email.png)
 

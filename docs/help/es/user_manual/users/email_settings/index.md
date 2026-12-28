@@ -1,10 +1,10 @@
 ---
 title: Notificaciones
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 056062a663ac57c3
   group-notification-settings: 93baa595417cdbef
   thread-notification-settings: a09531ebb3a171dd
-  email-delivery: 7ada5c205f517370
+  email-delivery: eecee2ed8d068ca5
   enable-mobile-notifications-with-web-push: fa3c36e380bf5e83
   turn-off-external-notifications: 0d6a32f8ca9f384e
 title_source: 788011833a5a0f22
@@ -163,8 +163,6 @@ Los ajustes de notificación del hilo usan las mismas opciones: **Solo para pone
 
 De forma predeterminada, Loomio envía un correo cuando alguien solicita tu atención. Elige **Toda la actividad** para recibir también correos sobre cada nuevo comentario, voto, hilo, encuesta y conclusión.
 
-Para organizar las notificaciones por grupo, crea un filtro en tu aplicación de correo para la cabecera `X-Loomio-Group`. Usa el prefijo del grupo que aparece en el asunto, con los corchetes incluidos, por ejemplo `[bike-coop]`. Las notificaciones sin prefijo de grupo no incluyen esta cabecera.
-
 El enlace **Cancelar suscripción** de un correo de notificación abre los ajustes de ese hilo o grupo, también en los correos enviados por menciones o respuestas. Elige **Solo para ponerse al día** para dejar de recibir correos inmediatos y mantener la actividad en tu correo de resumen.
 
 También puedes cambiar la frecuencia del correo de resumen en la misma página, en **Correos de resumen (todos los grupos)**, y guardarla por separado de los ajustes del hilo o grupo. Estos enlaces de correo solo abren el formulario de ajustes correspondiente y no inician tu sesión en Loomio.
@@ -172,6 +170,8 @@ También puedes cambiar la frecuencia del correo de resumen en la misma página,
 Cuando un correo de una discusión indica que se aceptan respuestas, puedes responder directamente desde tu correo y Loomio publicará tu mensaje en la discusión.
 
 Los correos de invitación a una encuesta muestran la encuesta y sus opciones. Al seleccionar una opción se abre Loomio en tu navegador para terminar de votar, donde puede que tengas que iniciar sesión o confirmar tu cuenta. No puedes responder a un correo de resumen; abre primero la discusión o encuesta enlazada.
+
+Los correos de notificación de grupo incluyen una cabecera `X-Loomio-Group` con el identificador del grupo, para que puedas filtrar las notificaciones en tu aplicación de correo.
 
 ![Un correo de invitación a una propuesta con opciones de respuesta y el hilo relacionado](proposal_invitation_email.png)
 

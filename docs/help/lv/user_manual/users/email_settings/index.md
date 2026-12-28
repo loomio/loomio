@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 4736013368da9161
   group-notification-settings: 2020cbb9bd305aa9
   thread-notification-settings: 8c6debe7c6e2de30
-  email-delivery: 2a349fdebd01592e
+  email-delivery: '07829742a6151545'
   enable-mobile-notifications-with-web-push: a2d6db1fe55b27b6
   turn-off-external-notifications: 608776e6e7b60cfc
 title: Paziņojumi
 title_source: 788011833a5a0f22
 title_generated: f56f29c32589a8c8
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -161,8 +161,6 @@ Pavediena paziņojumu iestatījumos tiek izmantotas tās pašas izvēles: **Tika
 
 Pēc noklusējuma Loomio nosūta e-pastu, kad kāds lūdz tavu uzmanību. Izvēlies **Visas aktivitātes**, lai saņemtu e-pastus arī par katru jaunu komentāru, balsi, pavedienu, aptauju un secinājumu.
 
-Lai kārtotu paziņojumus pēc grupas, e-pasta lietotnē izveido filtru pēc galvenes lauka `X-Loomio-Group`. Norādi temata sākumā esošo grupas prefiksu kopā ar kvadrātiekavām, piemēram, `[bike-coop]`. Paziņojumos bez grupas prefiksa šī lauka nav.
-
 Saite **Atteikties** paziņojuma e-pastā atver iestatījumus attiecīgajam pavedienam vai grupai, tostarp e-pastiem, kas nosūtīti par pieminēšanām vai atbildēm. Izvēlies **Tikai kopsavilkums**, lai apturētu tūlītējos e-pastus, vienlaikus saglabājot aktivitātes savā kopsavilkumā.
 
 Tajā pašā lapā sadaļā **Kopsavilkuma e-pasti (visas grupas)** vari arī mainīt savu kopsavilkuma grafiku un saglabāt to atsevišķi no pavediena vai grupas iestatījumiem. Šīs e-pasta saites atver tikai attiecīgo iestatījumu formu un nepieraksta tevi Loomio.
@@ -170,6 +168,8 @@ Tajā pašā lapā sadaļā **Kopsavilkuma e-pasti (visas grupas)** vari arī ma
 Kad diskusijas e-pastā ir norādīts, ka atbildes tiek pieņemtas, tu vari atbildēt tieši no sava e-pasta, un Loomio publicēs tavu ziņu diskusijā.
 
 Aptaujas ielūguma e-pastos ir redzama aptauja un tās varianti. Izvēloties variantu, pārlūkprogrammā atveras Loomio, lai pabeigtu balsošanu, kur tev var nākties pierakstīties vai apstiprināt savu kontu. Uz kopsavilkuma e-pastu atbildēt nevar; vispirms atver saistīto diskusiju vai aptauju.
+
+Grupas paziņojumu e-pastos ir iekļauta galvene `X-Loomio-Group` ar grupas identifikatoru, lai tu varētu filtrēt paziņojumus savā e-pasta lietotnē.
 
 ![Priekšlikuma ielūguma e-pasts ar atbilžu variantiem un saistīto pavedienu](proposal_invitation_email.png)
 

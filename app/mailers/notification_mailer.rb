@@ -154,15 +154,15 @@ class NotificationMailer < ApplicationMailer
     end
 
     I18n.with_locale(first_supported_locale(recipient.locale)) do
-      prefix = group_name_prefix(topic_item)
-      headers("X-Loomio-Group" => prefix) if prefix
+      group_label = group_header_value(topic_item)
+      headers("X-Loomio-Group" => group_label) if group_label
       subject = subject_for(topic_item: topic_item, recipient: recipient, event_key: event_key, poll: poll)
 
       mail(
         to: recipient.email,
         from: from_user_via_loomio(topic_item.user),
         reply_to: reply_to_address_with_group_name(model: topic_item.itemable, user: recipient),
-        subject: [ prefix, subject ].compact.join(" ")
+        subject: group_label ? "[#{group_label}] #{subject}" : subject
       ) do |format|
         format.html { render component }
         format.ics { render plain: calendar, content_type: 'text/calendar; method=REQUEST; charset=UTF-8' } if calendar
@@ -205,11 +205,11 @@ class NotificationMailer < ApplicationMailer
     ].include?(topic_item.kind)
   end
 
-  def group_name_prefix(topic_item)
+  def group_header_value(topic_item)
     return if %w[membership_requested membership_created].include?(topic_item.kind)
 
     group = topic_item.itemable.group
-    "[#{group.handle || group.full_name}]" if group.present?
+    group.handle.presence || group.full_name if group.present?
   end
 
   def reply_to_address_with_group_name(model:, user:)

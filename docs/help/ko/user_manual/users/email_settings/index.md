@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: abffb8d8427eb18a
   group-notification-settings: 2471a99e44bbce37
   thread-notification-settings: f6306fa7b3f6fb09
-  email-delivery: b5b1f8c1413015f2
+  email-delivery: ef84016f2108f576
   enable-mobile-notifications-with-web-push: 5d334e8c75f843aa
   turn-off-external-notifications: aa99842b0aa9336e
 title: 알림
 title_source: 788011833a5a0f22
 title_generated: 12ddd6ca69068faa
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -161,8 +161,6 @@ Loomio는 프로필에 설정된 시간대를 기준으로 아침에 활동 요�
 
 기본적으로 Loomio는 누군가 확인이나 응답을 요청하면 이메일을 보냅니다. **모든 활동**을 선택하면 새 댓글, 표, 스레드, 투표, 결론이 생길 때마다 이메일도 받습니다.
 
-알림을 그룹별로 분류하려면 이메일 앱에서 `X-Loomio-Group` 헤더를 기준으로 필터를 만드세요. 이메일 제목 앞에 붙는 그룹 접두사를 `[bike-coop]`처럼 대괄호까지 포함해 입력하세요. 그룹 접두사가 없는 알림에는 이 헤더가 포함되지 않습니다.
-
 알림 이메일의 **구독 취소** 링크를 누르면 해당 스레드나 그룹의 설정이 열립니다. 멘션이나 답글로 발송된 이메일도 마찬가지입니다. 활동을 활동 요약에 계속 포함하면서 즉시 발송되는 이메일을 중단하려면 **활동 요약만**을 선택하세요.
 
 같은 페이지의 **활동 요약 이메일(모든 그룹)**에서 활동 요약 주기도 변경할 수 있으며, 스레드나 그룹 설정과 별도로 저장할 수 있습니다. 이 이메일 링크는 해당 설정 양식만 열며 Loomio에 로그인하지는 않습니다.
@@ -170,6 +168,8 @@ Loomio는 프로필에 설정된 시간대를 기준으로 아침에 활동 요�
 토론 이메일에 답장을 받는다는 안내가 있으면 이메일에서 바로 답장할 수 있으며, Loomio가 보낸 내용을 토론에 게시합니다.
 
 투표 초대 이메일에는 투표와 선택지가 표시됩니다. 선택지를 누르면 브라우저에서 Loomio가 열리며 그곳에서 투표를 완료할 수 있습니다. 로그인하거나 계정을 확인해야 할 수도 있습니다. 활동 요약 이메일에는 답장할 수 없으므로 먼저 연결된 토론이나 투표를 여세요.
+
+그룹 알림 이메일에는 그룹 핸들이 담긴 `X-Loomio-Group` 헤더가 포함되어 있어 이메일 앱에서 알림을 필터링할 수 있습니다.
 
 ![응답 선택지와 관련 스레드가 표시된 제안 초대 이메일](proposal_invitation_email.png)
 

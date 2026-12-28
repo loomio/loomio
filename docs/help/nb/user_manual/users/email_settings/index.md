@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: c05b6651ad77af8f
   group-notification-settings: 6c5b20c91645185c
   thread-notification-settings: d49ae7eeb3a362f5
-  email-delivery: 9d714e87237f54e4
+  email-delivery: 113f5e1289da95c7
   enable-mobile-notifications-with-web-push: 033e7f0cc67abf54
   turn-off-external-notifications: 720d90f0c5e08634
 title: Varsler
 title_source: 788011833a5a0f22
 title_generated: 927165dc79f4a730
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -161,8 +161,6 @@ Varselinnstillinger for tråden bruker de samme valgene: **Bare oppsummering**, 
 
 Som standard sender Loomio en e-post når noen ber om oppmerksomheten din. Velg **All aktivitet** for også å få e-post om hver nye kommentar, stemme, tråd, avstemning og konklusjon.
 
-For å sortere varsler etter gruppe kan du opprette et filter i e-postappen for meldingshodefeltet `X-Loomio-Group`. Bruk gruppeprefikset fra emnefeltet med hakeparentesene, for eksempel `[bike-coop]`. Varsler uten gruppeprefiks mangler dette feltet.
-
 Lenken **Avslutt abonnement** i en varslings-e-post åpner innstillingene for den aktuelle tråden eller gruppen, også for e-poster som sendes ved omtaler eller svar. Velg **Bare oppsummering** for å stoppe umiddelbare e-poster og fortsatt få aktiviteten i oppsummerings-e-posten.
 
 Du kan også endre hvor ofte du får oppsummerings-e-poster på samme side under **Oppsummerings-e-poster (alle grupper)**, og lagre dette separat fra innstillingene for tråden eller gruppen. Disse e-postlenkene åpner bare innstillingsskjemaet og logger deg ikke inn i Loomio.
@@ -170,6 +168,8 @@ Du kan også endre hvor ofte du får oppsummerings-e-poster på samme side under
 Når en e-post fra en diskusjon sier at svar godtas, kan du svare direkte fra e-posten, og Loomio publiserer meldingen din i diskusjonen.
 
 E-poster med invitasjoner til avstemninger viser avstemningen og alternativene. Når du velger et alternativ, åpnes Loomio i nettleseren, slik at du kan fullføre stemmegivningen. Der må du kanskje logge inn eller bekrefte kontoen din. Du kan ikke svare på en oppsummerings-e-post; åpne først diskusjonen eller avstemningen det lenkes til.
+
+E-postvarsler for grupper inkluderer et `X-Loomio-Group`-hodefelt med gruppens identifikator, slik at du kan filtrere varsler i e-postappen din.
 
 ![En e-post med invitasjon til et forslag, svaralternativer og den tilhørende tråden](proposal_invitation_email.png)
 

@@ -1,10 +1,10 @@
 ---
 title: Апавяшчэнні
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,13 +28,13 @@ generated:
   group-and-thread-notification-settings: 9f4307a9ea8d693a
   group-notification-settings: beac4ed9da2b3891
   thread-notification-settings: 8ed8da0ee45533a9
-  email-delivery: 7501150e94c51cb1
+  email-delivery: 6bbe29d8fdf7cd5f
   enable-mobile-notifications-with-web-push: ce3aaa3bd58dc93c
   turn-off-external-notifications: f5e377a7c0af3851
 title_source: 788011833a5a0f22
 title_generated: d0c984de0944ef7c
 needs_review:
-  email-delivery: use "зводка" instead of "даганянне" for "catch-up email"
+  email-delivery: check the interface label "**Толькі даганянне**" for "**Catch-up only**"
 ---
 
 <!-- translation-section: introduction -->
@@ -163,15 +163,15 @@ Loomio дасылае зводку раніцай паводле часавог�
 
 Па змаўчанні Loomio дасылае ліст, калі патрэбна ваша ўвага. Абярыце **Уся актыўнасць**, каб таксама атрымліваць лісты пра кожны новы каментарый, голас, тэму, апытанне і выснову.
 
-Каб сартаваць апавяшчэнні па групах, стварыце ў паштовай праграме фільтр па загалоўку `X-Loomio-Group`. Укажыце прэфікс групы з тэмы ліста разам з квадратнымі дужкамі, напрыклад `[bike-coop]`. У апавяшчэннях без прэфікса групы гэтага загалоўка няма.
-
-Спасылка **Адпісацца** ў лісце з апавяшчэннем адкрывае налады для адпаведнай тэмы ці групы, у тым ліку для лістоў пра згадкі або адказы. Абярыце **Толькі даганянне**, каб спыніць неадкладныя лісты, але захаваць звесткі пра актыўнасць у зводцы.
+Спасылка **Адпісацца** ў лісце з апавяшчэннем адкрывае налады для адпаведнай тэмы ці групы, у тым ліку для лістоў пра згадкі або адказы. Абярыце **Толькі зводка**, каб спыніць неадкладныя лісты, але захаваць звесткі пра актыўнасць у зводцы.
 
 На гэтай жа старонцы ў раздзеле **Электронныя лісты для нагоды прапушчаных падзей (усе групы)** вы таксама можаце змяніць расклад зводкі і захаваць яго асобна ад налад тэмы ці групы. Гэтыя спасылкі ў лістах адкрываюць толькі адпаведную форму налад і не выконваюць уваход у Loomio.
 
 Калі ў лісце пра абмеркаванне пазначана, што адказы прымаюцца, вы можаце адказаць непасрэдна праз электронную пошту, і Loomio апублікуе ваша паведамленне ў абмеркаванні.
 
 Лісты з запрашэннем да апытання паказваюць апытанне і яго варыянты. Пры выбары варыянта адкрываецца Loomio ў вашым браўзеры, каб завяршыць галасаванне. Магчыма, вам спатрэбіцца ўвайсці ў сістэму або пацвердзіць свой уліковы запіс. Адказаць на ліст са зводкай нельга; спачатку адкрыйце абмеркаванне ці апытанне па спасылцы.
+
+Лісты з апавяшчэннямі групы ўключаюць загаловак `X-Loomio-Group` з ідэнтыфікатарам групы, таму вы можаце фільтраваць апавяшчэнні ў сваёй паштовай праграме.
 
 ![Ліст з запрашэннем да прапановы, варыянтамі адказу і звязанай тэмай](proposal_invitation_email.png)
 

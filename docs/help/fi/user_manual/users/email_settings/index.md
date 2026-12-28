@@ -1,10 +1,10 @@
 ---
 title: Ilmoitukset
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,13 +28,13 @@ generated:
   group-and-thread-notification-settings: 168836c6d5eb1fba
   group-notification-settings: 4f21672572917b84
   thread-notification-settings: fbcc392fa2a95c5e
-  email-delivery: 37d5755592e50657
+  email-delivery: f4c81d2c7fe84ea9
   enable-mobile-notifications-with-web-push: a0fd2ca8d4dea73e
   turn-off-external-notifications: 3debf588facb72a4
 title_source: 788011833a5a0f22
 title_generated: 0fedd323441839c8
 needs_review:
-  email-delivery: use "vaihtoehto" instead of "asetukset" for "option"; use "sähköpostikooste" instead of "kertaus" for "catch-up email"
+  email-delivery: check the interface label "**Vain kertaus**" for "**Catch-up only**"
 ---
 
 <!-- translation-section: introduction -->
@@ -163,15 +163,15 @@ Ketjun ilmoitusasetuksissa on samat valinnat: **Vain kertaus**, **Kun ilmoitetaa
 
 Oletusarvoisesti Loomio lähettää sähköpostin, kun joku pyytää huomiotasi. Valitse **Kaikki toiminta**, jos haluat saada sähköpostin myös jokaisesta uudesta kommentista, äänestä, ketjusta, kyselystä ja johtopäätöksestä.
 
-Jos haluat lajitella ilmoitukset ryhmittäin, luo sähköpostisovelluksessa suodatin `X-Loomio-Group`-otsakekentän perusteella. Käytä viestin aiheen alussa olevaa ryhmätunnusta hakasulkeineen, esimerkiksi `[bike-coop]`. Jos aiheen alussa ei ole ryhmätunnusta, ilmoituksessa ei ole tätä otsakekenttää.
+Sähköposti-ilmoituksen **Lopeta tilaus** -linkki avaa kyseisen ketjun tai ryhmän ilmoitusmääritykset. Tämä koskee myös maininnoista tai vastauksista lähetettyjä sähköposteja. Valitse **Vain sähköpostikooste**, jos haluat lopettaa välittömät sähköpostit mutta saada tiedot toiminnasta edelleen sähköpostikoosteessa.
 
-Sähköposti-ilmoituksen **Lopeta tilaus** -linkki avaa kyseisen ketjun tai ryhmän asetukset. Tämä koskee myös maininnoista tai vastauksista lähetettyjä sähköposteja. Valitse **Vain kertaus**, jos haluat lopettaa välittömät sähköpostit mutta saada tiedot toiminnasta edelleen sähköpostikoosteessa.
-
-Voit myös muuttaa sähköpostikoosteen lähetysaikataulua samalla sivulla kohdassa **Päivityssähköpostit (kaikki ryhmät)** ja tallentaa sen erikseen ketjun tai ryhmän asetuksista. Nämä sähköpostilinkit avaavat vain omat asetuslomakkeensa eivätkä kirjaa sinua sisään Loomioon.
+Voit myös muuttaa sähköpostikoosteen lähetysaikataulua samalla sivulla kohdassa **Päivityssähköpostit (kaikki ryhmät)** ja tallentaa sen erikseen ketjun tai ryhmän määrityksistä. Nämä sähköpostilinkit avaavat vain oman määrityslomakkeensa eivätkä kirjaa sinua sisään Loomioon.
 
 Kun keskustelusta lähetetyssä sähköpostissa kerrotaan, että vastaukset hyväksytään, voit vastata suoraan sähköpostitse, ja Loomio julkaisee viestisi keskustelussa.
 
 Kyselyn kutsusähköpostissa näkyvät kysely ja sen vaihtoehdot. Vaihtoehdon valitseminen avaa Loomion selaimeesi, jossa voit viimeistellä äänesi. Sinun voi olla tarpeen kirjautua sisään tai vahvistaa tilisi. Et voi vastata sähköpostikoosteeseen. Avaa ensin siinä linkitetty keskustelu tai kysely.
+
+Ryhmän sähköposti-ilmoituksissa on `X-Loomio-Group`-otsakekenttä, joka sisältää ryhmän tunnuksen, joten voit suodattaa ilmoituksia sähköpostisovelluksessasi.
 
 ![Ehdotuksen kutsusähköposti, jossa näkyvät vastausvaihtoehdot ja siihen liittyvä ketju](proposal_invitation_email.png)
 

@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: ab499e086a92c19a
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 44418bb38e625455
   group-notification-settings: 4fcef511e801e7f6
   thread-notification-settings: 753cacc8a6a9951c
-  email-delivery: 95ac9d884c79030f
+  email-delivery: bf8d414168e71ddc
   enable-mobile-notifications-with-web-push: 222decf0a3c76a00
   turn-off-external-notifications: e2934fb72470afa9
 title: Notifikationer
 title_source: 788011833a5a0f22
 title_generated: bb94745846bac3c3
-source_revision: 89589545d9135b93765032bcb60a957ddda69d35
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
-  provider: OpenAI GPT-6
-  'on': '2026-12-22'
+  provider: codex/gemini-4-neon-low
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -161,8 +161,6 @@ Notifikationsindstillingerne for tråde har de samme valgmuligheder: **Kun catch
 
 Som standard sender Loomio en e-mail, når nogen beder om din opmærksomhed. Vælg **Al aktivitet** for også at modtage e-mails om hver ny kommentar, stemme, tråd, afstemning og konklusion.
 
-Hvis du vil sortere notifikationer efter gruppe, skal du oprette et filter i dit mailprogram for headerfeltet `X-Loomio-Group`. Brug gruppepræfikset fra emnelinjen med de kantede parenteser, for eksempel `[bike-coop]`. Notifikationer uden gruppepræfiks har ikke dette felt.
-
 Linket **Afmeld** i en notifikationsmail åbner indstillingerne for den pågældende tråd eller gruppe, herunder e-mails om omtaler eller svar. Vælg **Kun catch-up** for at stoppe e-mails med det samme og stadig få aktiviteten med i din opsummeringsmail.
 
 Du kan også ændre, hvor ofte du modtager opsummeringsmailen, på samme side under **Opfølgningsmails (alle grupper)** og gemme det separat fra trådens eller gruppens indstillinger. Disse e-maillinks åbner kun den tilhørende indstillingsformular og logger dig ikke ind på Loomio.
@@ -170,6 +168,8 @@ Du kan også ændre, hvor ofte du modtager opsummeringsmailen, på samme side un
 Når en e-mail om en diskussion angiver, at du kan svare, kan du svare direkte fra din e-mail, og Loomio lægger din besked ind i diskussionen.
 
 Invitationer til afstemninger via e-mail viser afstemningen og dens muligheder. Når du vælger en mulighed, åbnes Loomio i din browser, så du kan færdiggøre din stemme. Du skal muligvis logge ind eller bekræfte din konto. Du kan ikke svare på en opsummeringsmail; åbn først den diskussion eller afstemning, der er linket til.
+
+Notifikationsmails fra grupper indeholder et `X-Loomio-Group`-headerfelt med gruppens handle, så du kan filtrere notifikationer i dit mailprogram.
 
 ![En invitation til et forslag via e-mail med svarmuligheder og den tilhørende tråd](proposal_invitation_email.png)
 
