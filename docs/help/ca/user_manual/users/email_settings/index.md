@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 2e07a40796eab882
   group-notification-settings: f1ec1be64ba0ef04
   thread-notification-settings: a7c2bf1c90234ad8
-  email-delivery: 5f0c3476ab343bd3
+  email-delivery: d5667a8872e79a1c
   enable-mobile-notifications-with-web-push: 052d33eedcacec8c
   turn-off-external-notifications: 373ad3ebb9009a44
 title: Notificacions
 title_source: 788011833a5a0f22
 title_generated: 01dbc54042182dd9
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -168,6 +168,8 @@ També pots canviar la freqüència del correu de resum a la mateixa pàgina, a 
 Quan un correu electrònic d'una discussió indica que s'accepten respostes, pots respondre directament des del teu correu i Loomio publicarà el teu missatge a la discussió.
 
 Els correus d'invitació a una enquesta mostren l'enquesta i les seves opcions. Quan selecciones una opció, s'obre Loomio al navegador per acabar de votar, on pot ser que hagis d'iniciar sessió o confirmar el teu compte. No pots respondre a un correu de resum; obre primer la discussió o l'enquesta enllaçada.
+
+Els correus de notificació de grup inclouen una capçalera `X-Loomio-Group` amb l'identificador del grup, perquè puguis filtrar les notificacions a la teva aplicació de correu.
 
 ![Un correu d'invitació a una proposta amb opcions de resposta i el fil relacionat](proposal_invitation_email.png)
 

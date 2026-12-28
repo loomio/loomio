@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 474fb0adf00351eb
   group-notification-settings: 00bc1b9df62946a6
   thread-notification-settings: d5e98c9c0ca88e3b
-  email-delivery: 885f10910ee75915
+  email-delivery: ccb5e5035c88f1dc
   enable-mobile-notifications-with-web-push: 757d741635c9546e
   turn-off-external-notifications: ef6fea893164a71d
 title: Oznámení
 title_source: 788011833a5a0f22
 title_generated: 2d9cf3a7ff953dba
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -168,6 +168,8 @@ Na stejné stránce můžeš v části **Souhrnné e-maily (všechny skupiny)** 
 Pokud e-mail z diskuse uvádí, že přijímá odpovědi, můžeš odpovědět přímo e-mailem a Loomio tvou zprávu zveřejní v diskusi.
 
 E-maily s pozvánkou k anketě zobrazují anketu a její možnosti. Výběrem možnosti otevřeš Loomio v prohlížeči, kde dokončíš hlasování. Může být potřeba se přihlásit nebo potvrdit účet. Na souhrnný e-mail nelze odpovědět; nejprve otevři odkazovanou diskusi nebo anketu.
+
+E-mailová oznámení skupiny obsahují hlavičku `X-Loomio-Group` s identifikátorem skupiny, takže oznámení můžeš filtrovat v poštovní aplikaci.
 
 ![E-mail s pozvánkou k návrhu, možnostmi odpovědi a souvisejícím vláknem](proposal_invitation_email.png)
 

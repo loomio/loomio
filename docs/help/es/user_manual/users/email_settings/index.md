@@ -1,10 +1,10 @@
 ---
 title: Notificaciones
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 056062a663ac57c3
   group-notification-settings: 93baa595417cdbef
   thread-notification-settings: a09531ebb3a171dd
-  email-delivery: c1eeea41bbd0d524
+  email-delivery: eecee2ed8d068ca5
   enable-mobile-notifications-with-web-push: fa3c36e380bf5e83
   turn-off-external-notifications: 0d6a32f8ca9f384e
 title_source: 788011833a5a0f22
@@ -170,6 +170,8 @@ También puedes cambiar la frecuencia del correo de resumen en la misma página,
 Cuando un correo de una discusión indica que se aceptan respuestas, puedes responder directamente desde tu correo y Loomio publicará tu mensaje en la discusión.
 
 Los correos de invitación a una encuesta muestran la encuesta y sus opciones. Al seleccionar una opción se abre Loomio en tu navegador para terminar de votar, donde puede que tengas que iniciar sesión o confirmar tu cuenta. No puedes responder a un correo de resumen; abre primero la discusión o encuesta enlazada.
+
+Los correos de notificación de grupo incluyen una cabecera `X-Loomio-Group` con el identificador del grupo, para que puedas filtrar las notificaciones en tu aplicación de correo.
 
 ![Un correo de invitación a una propuesta con opciones de respuesta y el hilo relacionado](proposal_invitation_email.png)
 

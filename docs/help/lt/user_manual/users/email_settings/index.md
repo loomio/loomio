@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 0c535ace021996b8
   group-notification-settings: 701c6fcfee851b67
   thread-notification-settings: 0dc480600d8da0f5
-  email-delivery: 8a5d1efa8aec0a99
+  email-delivery: 283bbc14f5e04571
   enable-mobile-notifications-with-web-push: c50462de0db7e922
   turn-off-external-notifications: 7a11eba8dbcafd61
 title: Pranešimai
 title_source: 788011833a5a0f22
 title_generated: 5552871b7c79171b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -168,6 +168,8 @@ Tame pačiame puslapyje skiltyje **Apžvalgos el. laiškai (visos grupės)** tai
 Kai diskusijos el. laiške nurodyta, kad atsakymai priimami, gali atsakyti tiesiai iš savo el. pašto, ir „Loomio“ paskelbs tavo žinutę diskusijoje.
 
 Apklausos kvietimo el. laiškuose rodoma apklausa ir jos parinktys. Pasirinkus parinktį, naršyklėje atidaroma „Loomio“, kur gali užbaigti balsavimą — ten gali reikėti prisijungti arba patvirtinti savo paskyrą. Į apžvalgos el. laišką atsakyti negalima; pirmiausia atidaryk susietą diskusiją arba apklausą.
+
+Grupės pranešimų el. laiškuose yra antraštė `X-Loomio-Group` su grupės identifikatoriumi, todėl pranešimus gali filtruoti savo el. pašto programoje.
 
 ![Pasiūlymo kvietimo el. laiškas su atsakymo parinktimis ir susijusia gija](proposal_invitation_email.png)
 

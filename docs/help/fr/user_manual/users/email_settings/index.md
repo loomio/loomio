@@ -1,10 +1,10 @@
 ---
 title: Notifications
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,13 +28,13 @@ generated:
   group-and-thread-notification-settings: 109f773f4e3be3bc
   group-notification-settings: 8dffb70161e444ec
   thread-notification-settings: b4512d0cfac45c69
-  email-delivery: bed10a800ca9256d
+  email-delivery: 5e1880dcd0ffbded
   enable-mobile-notifications-with-web-push: 3e0f8317baa54a0c
   turn-off-external-notifications: 7cafc698de463ff7
 title_source: 788011833a5a0f22
 title_generated: 788011833a5a0f22
 needs_review:
-  email-delivery: use "e-mail récapitulatif" instead of "rattrapage" for "catch-up email"
+  email-delivery: check the interface label "**Rattrapage uniquement**" for "**Catch-up only**"
 ---
 
 <!-- translation-section: introduction -->
@@ -163,13 +163,15 @@ Les paramètres de notification d’un fil proposent les mêmes choix : **Ratt
 
 Par défaut, Loomio envoie un e-mail lorsque quelqu’un sollicite votre attention. Choisissez **Toute activité** pour recevoir également des e-mails à chaque nouveau commentaire, vote, fil, sondage et conclusion.
 
-Le lien **Se désinscrire** dans un e-mail de notification ouvre les paramètres du fil ou du groupe concerné, y compris pour les e-mails envoyés à la suite de mentions ou de réponses. Choisissez **Rattrapage uniquement** pour arrêter les e-mails immédiats tout en conservant l’activité dans votre e-mail récapitulatif.
+Le lien **Se désinscrire** dans un e-mail de notification ouvre les paramètres du fil ou du groupe concerné, y compris pour les e-mails envoyés à la suite de mentions ou de réponses. Choisissez **E-mail récapitulatif uniquement** pour arrêter les e-mails immédiats tout en conservant l’activité dans votre e-mail récapitulatif.
 
 Vous pouvez également modifier la fréquence de votre e-mail récapitulatif sur la même page, sous **E-mails récapitulatifs (tous les groupes)**, et l’enregistrer séparément des paramètres du fil ou du groupe. Ces liens dans les e-mails ouvrent uniquement les formulaires de paramètres correspondants et ne vous connectent pas à Loomio.
 
 Lorsqu’un e-mail de discussion indique que les réponses sont acceptées, vous pouvez répondre directement à cet e-mail et Loomio publiera votre message dans la discussion.
 
-Les e-mails d’invitation à un sondage affichent le sondage et ses options. Sélectionner une option ouvre Loomio dans votre navigateur pour terminer le vote. Vous devrez peut-être vous connecter ou confirmer votre compte. Vous ne pouvez pas répondre à un e-mail récapitulatif ; ouvrez d’abord la discussion ou le sondage lié.
+Les e-mails d’invitation à un sondage affichent le sondage et ses options. Sélectionner une option ouvre Loomio dans votre navigateur pour terminer le vote, où vous devrez peut-être vous connecter ou confirmer votre compte. Vous ne pouvez pas répondre à un e-mail récapitulatif ; ouvrez d’abord la discussion ou le sondage lié.
+
+Les e-mails de notification de groupe incluent un en-tête `X-Loomio-Group` contenant l’identifiant du groupe, afin que vous puissiez filtrer les notifications dans votre messagerie.
 
 ![Un e-mail d’invitation à une proposition avec les options de réponse et le fil correspondant](proposal_invitation_email.png)
 

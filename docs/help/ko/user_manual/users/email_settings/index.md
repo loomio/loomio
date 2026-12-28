@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: abffb8d8427eb18a
   group-notification-settings: 2471a99e44bbce37
   thread-notification-settings: f6306fa7b3f6fb09
-  email-delivery: 26303e32648b4a77
+  email-delivery: ef84016f2108f576
   enable-mobile-notifications-with-web-push: 5d334e8c75f843aa
   turn-off-external-notifications: aa99842b0aa9336e
 title: 알림
 title_source: 788011833a5a0f22
 title_generated: 12ddd6ca69068faa
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -168,6 +168,8 @@ Loomio는 프로필에 설정된 시간대를 기준으로 아침에 활동 요�
 토론 이메일에 답장을 받는다는 안내가 있으면 이메일에서 바로 답장할 수 있으며, Loomio가 보낸 내용을 토론에 게시합니다.
 
 투표 초대 이메일에는 투표와 선택지가 표시됩니다. 선택지를 누르면 브라우저에서 Loomio가 열리며 그곳에서 투표를 완료할 수 있습니다. 로그인하거나 계정을 확인해야 할 수도 있습니다. 활동 요약 이메일에는 답장할 수 없으므로 먼저 연결된 토론이나 투표를 여세요.
+
+그룹 알림 이메일에는 그룹 핸들이 담긴 `X-Loomio-Group` 헤더가 포함되어 있어 이메일 앱에서 알림을 필터링할 수 있습니다.
 
 ![응답 선택지와 관련 스레드가 표시된 제안 초대 이메일](proposal_invitation_email.png)
 

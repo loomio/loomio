@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: dd0bbed0932841d5
   group-notification-settings: 67b07354c5d7e4c7
   thread-notification-settings: 1651997715b0847e
-  email-delivery: cfc1bc77c1203338
+  email-delivery: 660a777ca4455583
   enable-mobile-notifications-with-web-push: e5ced4ffe2f04d28
   turn-off-external-notifications: e54c5f44b1ed7703
 title: Teavitused
 title_source: 788011833a5a0f22
 title_generated: 41a613c47094506c
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -168,6 +168,8 @@ Samal lehel saad muuta ka oma kokkuvõtte ajakava jaotises **Kokkuvõtte e-kirja
 Kui arutelu e-kirjas on märgitud, et vastused on lubatud, saad vastata otse oma e-kirjast ja Loomio postitab sinu sõnumi arutellu.
 
 Hääletuse kutse e-kirjad näitavad hääletust ja selle valikuid. Valiku tegemine avab hääletamise lõpetamiseks Loomio sinu brauseris, kus pead võib-olla sisse logima või oma konto kinnitama. Kokkuvõtte e-kirjale ei saa vastata; ava esmalt lingitud arutelu või hääletus.
+
+Grupi teavituse e-kirjad sisaldavad päist `X-Loomio-Group` grupi tunnusega, et saaksid oma e-posti rakenduses teavitusi filtreerida.
 
 ![Ettepaneku kutse e-kiri vastusevalikute ja seotud lõimega](proposal_invitation_email.png)
 

@@ -1,10 +1,10 @@
 ---
 title: Benachrichtigungen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,13 +28,13 @@ generated:
   group-and-thread-notification-settings: bce147758258fc3c
   group-notification-settings: '0808bdab353d88c1'
   thread-notification-settings: 8c71ad5d9429742c
-  email-delivery: 3414a6c9d57e721d
+  email-delivery: e65c920c6d5e5b40
   enable-mobile-notifications-with-web-push: c5e9a22fcd4c8072
   turn-off-external-notifications: '07948cd4e8ff8743'
 title_source: 788011833a5a0f22
 title_generated: f7205df4f1e2d6bc
 needs_review:
-  email-delivery: use "Zusammenfassung" instead of "Aufholen" for "catch-up email"
+  email-delivery: check the interface label "**Nur zum Aufholen**" for "**Catch-up only**"
 ---
 
 <!-- translation-section: introduction -->
@@ -163,13 +163,15 @@ In den Thread-Benachrichtigungseinstellungen stehen ebenfalls **Nur zum Aufholen
 
 Standardmäßig sendet Loomio dir eine E-Mail, wenn jemand deine Aufmerksamkeit benötigt. Wähle **Alle Aktivitäten**, um auch E-Mails zu jedem neuen Kommentar, jeder neuen Stimme, jedem neuen Thread, jeder neuen Abstimmung und jedem neuen Fazit zu erhalten.
 
-Der Link **Benachrichtigungen deaktivieren** in einer Benachrichtigungs-E-Mail öffnet die Einstellungen für den betreffenden Thread oder die betreffende Gruppe. Das gilt auch für E-Mails zu Erwähnungen oder Antworten. Wähle **Nur zum Aufholen**, um sofortige E-Mails zu deaktivieren und die Aktivitäten weiterhin in deiner Zusammenfassung zu erhalten.
+Der Link **Benachrichtigungen deaktivieren** in einer Benachrichtigungs-E-Mail öffnet die Einstellungen für den betreffenden Thread oder die betreffende Gruppe. Das gilt auch für E-Mails zu Erwähnungen oder Antworten. Wähle **Nur Zusammenfassung**, um sofortige E-Mails zu deaktivieren und die Aktivitäten weiterhin in deiner Zusammenfassung zu erhalten.
 
 Auf derselben Seite kannst du unter **Zusammenfassungs-E-Mails (alle Gruppen)** auch den Zeitplan für deine Zusammenfassung ändern und ihn separat von den Thread- oder Gruppeneinstellungen speichern. Diese E-Mail-Links öffnen nur das zugehörige Einstellungsformular und melden dich nicht bei Loomio an.
 
 Wenn eine E-Mail zu einer Diskussion angibt, dass Antworten möglich sind, kannst du direkt per E-Mail antworten. Loomio veröffentlicht deine Nachricht dann in der Diskussion.
 
 Einladungs-E-Mails zu Abstimmungen zeigen die Abstimmung und ihre Optionen. Wenn du eine Option auswählst, öffnet sich Loomio in deinem Browser, damit du deine Stimmabgabe abschließen kannst. Möglicherweise musst du dich dort anmelden oder dein Konto bestätigen. Auf eine Zusammenfassungs-E-Mail kannst du nicht antworten; öffne zuerst die verlinkte Diskussion oder Abstimmung.
+
+Gruppen-Benachrichtigungs-E-Mails enthalten eine Kopfzeile `X-Loomio-Group` mit dem Handle der Gruppe, sodass du Benachrichtigungen in deiner E-Mail-App filtern kannst.
 
 ![Eine Einladungs-E-Mail zu einem Vorschlag mit Antwortoptionen und dem zugehörigen Thread](proposal_invitation_email.png)
 

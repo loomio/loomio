@@ -1,10 +1,10 @@
 ---
 title: התראות
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: a06fd9566a5b746e
   group-notification-settings: b5fa6bc703bbc4c5
   thread-notification-settings: 1b40eba5529f34f7
-  email-delivery: 392260454a105bf6
+  email-delivery: 90e06365a8c40e16
   enable-mobile-notifications-with-web-push: 15a8e37befc18dec
   turn-off-external-notifications: e6ff8509097b2845
 title_source: 788011833a5a0f22
@@ -168,6 +168,8 @@ Loomio שולחת את מייל העדכונים בבוקר לפי אזור הז
 כאשר במייל של דיון מצוין שניתן להשיב, אפשר להשיב ישירות בדואר אלקטרוני וההודעה תתפרסם בדיון ב-Loomio.
 
 מיילים עם הזמנה לסקר מציגים את הסקר ואת האפשרויות שלו. בחירה באפשרות פותחת את Loomio בדפדפן להשלמת ההצבעה, וייתכן שתידרש כניסה לחשבון או אישור החשבון. לא ניתן להשיב למייל עדכונים; יש לפתוח תחילה את הדיון או הסקר המקושרים.
+
+מיילים של התראות קבוצה כוללים כותרת `X-Loomio-Group` עם מזהה הקבוצה, כך שניתן לסנן התראות באפליקציית הדואר.
 
 ![מייל הזמנה להצעה עם אפשרויות הצבעה והשרשור הקשור](proposal_invitation_email.png)
 

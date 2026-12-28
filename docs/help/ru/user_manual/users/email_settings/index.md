@@ -1,10 +1,10 @@
 ---
 title: Уведомления
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 5e95d414ee455160
   group-notification-settings: 357b6c042ad5c2cb
   thread-notification-settings: de104412d604e910
-  email-delivery: 62b4cd76860c9628
+  email-delivery: 34738970593366dd
   enable-mobile-notifications-with-web-push: 6ff8ed923a521009
   turn-off-external-notifications: 1fb378d0633aaa57
 title_source: 788011833a5a0f22
@@ -168,6 +168,8 @@ Loomio отправляет письмо со сводкой утром по ч�
 Если в письме об обсуждении указано, что ответы принимаются, вы можете ответить прямо на письмо, и Loomio опубликует ваше сообщение в обсуждении.
 
 Письма с приглашением к опросу показывают опрос и его варианты. При выборе варианта Loomio открывается в браузере, чтобы вы могли завершить подачу голоса. Возможно, вам потребуется войти в систему или подтвердить свою учётную запись. Вы не можете ответить на письмо со сводкой; сначала откройте обсуждение или опрос по ссылке.
+
+Письма с уведомлениями группы содержат заголовок `X-Loomio-Group` с идентификатором группы, чтобы вы могли фильтровать уведомления в своём почтовом приложении.
 
 ![Письмо с приглашением ответить на предложение, вариантами ответа и соответствующей веткой](proposal_invitation_email.png)
 

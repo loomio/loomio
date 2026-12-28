@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 535e558d7afb0c4d
   group-notification-settings: 650fec19beaef743
   thread-notification-settings: 987d5d80b0d84bd4
-  email-delivery: 67955a632a7a8f05
+  email-delivery: 003d278f09b7bfb7
   enable-mobile-notifications-with-web-push: edb4ed082cb09d5a
   turn-off-external-notifications: ef5df79c5dc650aa
 title: Powiadomienia
 title_source: 788011833a5a0f22
 title_generated: 43f19da742d75613
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -168,6 +168,8 @@ Na tej samej stronie możesz też zmienić harmonogram podsumowania w części *
 Gdy e-mail dotyczący dyskusji informuje, że można na niego odpowiadać, możesz odpowiedzieć bezpośrednio e-mailem, a Loomio opublikuje twoją wiadomość w dyskusji.
 
 E-maile z zaproszeniem do ankiety pokazują ankietę i jej opcje. Wybranie opcji otwiera Loomio w przeglądarce, gdzie możesz dokończyć oddawanie głosu. Może to wymagać zalogowania się lub potwierdzenia konta. Nie możesz odpowiedzieć na e-mail z podsumowaniem; najpierw otwórz dyskusję lub ankietę za pomocą zawartego w nim linku.
+
+E-maile z powiadomieniami z grupy zawierają nagłówek `X-Loomio-Group` z identyfikatorem grupy, dzięki czemu możesz filtrować powiadomienia w aplikacji pocztowej.
 
 ![E-mail z zaproszeniem do propozycji, opcjami odpowiedzi i powiązanym wątkiem](proposal_invitation_email.png)
 

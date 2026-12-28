@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 4736013368da9161
   group-notification-settings: 2020cbb9bd305aa9
   thread-notification-settings: 8c6debe7c6e2de30
-  email-delivery: 3b30b61521f37f35
+  email-delivery: '07829742a6151545'
   enable-mobile-notifications-with-web-push: a2d6db1fe55b27b6
   turn-off-external-notifications: 608776e6e7b60cfc
 title: Paziņojumi
 title_source: 788011833a5a0f22
 title_generated: f56f29c32589a8c8
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -168,6 +168,8 @@ Tajā pašā lapā sadaļā **Kopsavilkuma e-pasti (visas grupas)** vari arī ma
 Kad diskusijas e-pastā ir norādīts, ka atbildes tiek pieņemtas, tu vari atbildēt tieši no sava e-pasta, un Loomio publicēs tavu ziņu diskusijā.
 
 Aptaujas ielūguma e-pastos ir redzama aptauja un tās varianti. Izvēloties variantu, pārlūkprogrammā atveras Loomio, lai pabeigtu balsošanu, kur tev var nākties pierakstīties vai apstiprināt savu kontu. Uz kopsavilkuma e-pastu atbildēt nevar; vispirms atver saistīto diskusiju vai aptauju.
+
+Grupas paziņojumu e-pastos ir iekļauta galvene `X-Loomio-Group` ar grupas identifikatoru, lai tu varētu filtrēt paziņojumus savā e-pasta lietotnē.
 
 ![Priekšlikuma ielūguma e-pasts ar atbilžu variantiem un saistīto pavedienu](proposal_invitation_email.png)
 

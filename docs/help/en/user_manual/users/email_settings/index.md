@@ -132,6 +132,8 @@ When a discussion email says replies are accepted, you can reply directly from y
 
 Poll invitation emails show the poll and its options. Selecting an option opens Loomio in your browser to finish voting, where you may need to sign in or confirm your account. You cannot reply to a catch-up email; open the linked discussion or poll first.
 
+Group notification emails include an `X-Loomio-Group` header with the group's handle, so you can filter notifications in your email app.
+
 ![A proposal invitation email with response options and the related thread](proposal_invitation_email.png)
 
 <!-- translation-section: enable-mobile-notifications-with-web-push -->

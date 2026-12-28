@@ -1,10 +1,10 @@
 ---
 title: Notificações
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 7637f6d48cdfb039
   group-notification-settings: d3dc5ba79be44f7a
   thread-notification-settings: dda7dfba9c8686dd
-  email-delivery: b2af1eacbc3b8375
+  email-delivery: 2ab83067cec1de5c
   enable-mobile-notifications-with-web-push: 775c83db996931eb
   turn-off-external-notifications: 851d08af37dddd25
 title_source: 788011833a5a0f22
@@ -168,6 +168,8 @@ Você também pode alterar a frequência do seu e-mail de resumo na mesma págin
 Quando um e-mail de discussão informa que aceita respostas, você pode responder diretamente pelo e-mail, e o Loomio publicará sua mensagem na discussão.
 
 Os e-mails de convite para enquetes mostram a enquete e suas opções. Selecionar uma opção abre o Loomio no seu navegador para concluir o voto, e você pode precisar entrar na sua conta ou confirmá-la. Você não pode responder a um e-mail de resumo; abra primeiro a discussão ou enquete pelo link.
+
+Os e-mails de notificação do grupo incluem um cabeçalho `X-Loomio-Group` com o identificador do grupo, para que você possa filtrar as notificações no seu aplicativo de e-mail.
 
 ![Um e-mail de convite para uma proposta com opções de resposta e a conversa relacionada](proposal_invitation_email.png)
 

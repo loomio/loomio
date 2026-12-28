@@ -1,10 +1,10 @@
 ---
 title: 通知
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 3f46b0a0e7c044f3
   group-notification-settings: 3a532850e8a7a531
   thread-notification-settings: 4082049ae1e7c97e
-  email-delivery: cb3f117c10aad947
+  email-delivery: 14249436e34a7632
   enable-mobile-notifications-with-web-push: bc2d16643421f88d
   turn-off-external-notifications: 4588f896f74685f2
 title_source: 788011833a5a0f22
@@ -168,6 +168,8 @@ Loomioは、プロフィールに設定されたタイムゾーンに合わせ�
 ディスカッションのメールに返信を受け付ける旨が記載されている場合は、メールから直接返信できます。返信したメッセージは、Loomioのディスカッションに投稿されます。
 
 アンケートへの招待メールには、アンケートと選択肢が表示されます。選択肢を選ぶとブラウザでLoomioが開き、そこで投票を完了します。サインインやアカウントの確認が必要になる場合があります。まとめメールには返信できないため、まずリンク先のディスカッションやアンケートを開いてください。
+
+グループの通知メールにはグループのハンドルを含む `X-Loomio-Group` ヘッダーが付いているため、メールアプリで通知を振り分けることができます。
 
 ![回答の選択肢と関連するスレッドを含む提案への招待メール](proposal_invitation_email.png)
 

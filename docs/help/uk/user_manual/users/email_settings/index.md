@@ -1,10 +1,10 @@
 ---
 title: Сповіщення
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 sections:
   introduction: 25fc6fe9cb35c981
   two-ways-to-begin: 3b42b0d12bbd2ba0
@@ -15,7 +15,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -28,7 +28,7 @@ generated:
   group-and-thread-notification-settings: 55060b44bf3f9022
   group-notification-settings: bbc21886fe7e3641
   thread-notification-settings: cb19cf87ff85908a
-  email-delivery: 96645112735fc52d
+  email-delivery: 9d81fb36c609fbd9
   enable-mobile-notifications-with-web-push: 0f440d66aed4626d
   turn-off-external-notifications: e27a7dd594087b4d
 title_source: 788011833a5a0f22
@@ -168,6 +168,8 @@ Loomio надсилає дайджест уранці за часовим поя
 Якщо в листі про обговорення зазначено, що відповіді приймаються, ви можете відповісти безпосередньо електронною поштою, і Loomio опублікує ваше повідомлення в обговоренні.
 
 Листи із запрошенням до опитування показують опитування та його варіанти. Натискання на варіант відкриває Loomio у браузері, щоб ви могли завершити голосування. Можливо, вам потрібно буде увійти або підтвердити свій обліковий запис. Ви не можете відповісти на лист із дайджестом; спочатку відкрийте обговорення або опитування за посиланням.
+
+Листи зі сповіщеннями групи містять заголовок `X-Loomio-Group` з ідентифікатором групи, завдяки чому ви можете фільтрувати сповіщення у своєму поштовому застосунку.
 
 ![Лист із запрошенням до пропозиції, варіантами відповіді та пов’язаною темою](proposal_invitation_email.png)
 

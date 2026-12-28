@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: c4da3d0cb87df3bd
   group-notification-settings: 596cf80d5845200e
   thread-notification-settings: 197078c02002bef6
-  email-delivery: fdd5b00052c8b251
+  email-delivery: f77a3a1beb712571
   enable-mobile-notifications-with-web-push: '4425304314608229'
   turn-off-external-notifications: a5484cb1c6bbb6ef
 title: Notiser
 title_source: 788011833a5a0f22
 title_generated: 38ec8b5707d66200
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -168,6 +168,8 @@ Du kan också ändra hur ofta du får sammanfattningsmejl på samma sida under *
 När ett diskussionsmejl anger att du kan svara kan du svara direkt via e-post, så publicerar Loomio ditt meddelande i diskussionen.
 
 Mejl med inbjudningar till omröstningar visar omröstningen och dess alternativ. När du väljer ett alternativ öppnas Loomio i din webbläsare så att du kan slutföra röstningen. Där kan du behöva logga in eller bekräfta ditt konto. Du kan inte svara på ett sammanfattningsmejl; öppna först den länkade diskussionen eller omröstningen.
+
+Notismejl för grupper innehåller rubrikfältet `X-Loomio-Group` med gruppens identifierare, så att du kan filtrera notiser i din mejlapp.
 
 ![Ett mejl med en inbjudan till ett förslag, svarsalternativ och den tillhörande tråden](proposal_invitation_email.png)
 

@@ -9,7 +9,7 @@ sections:
   group-and-thread-notification-settings: df59acbd6873381f
   group-notification-settings: 9dec67b3fa8ccf32
   thread-notification-settings: e08345a23441abf5
-  email-delivery: 2f74c99b44ef0bd6
+  email-delivery: d67dc92e4829aaaf
   enable-mobile-notifications-with-web-push: 04e0f8b72bc9ddb2
   turn-off-external-notifications: 4c84de078cabe509
 generated:
@@ -22,17 +22,17 @@ generated:
   group-and-thread-notification-settings: 44418bb38e625455
   group-notification-settings: 4fcef511e801e7f6
   thread-notification-settings: 753cacc8a6a9951c
-  email-delivery: 96a47e6a3d3114e7
+  email-delivery: bf8d414168e71ddc
   enable-mobile-notifications-with-web-push: 222decf0a3c76a00
   turn-off-external-notifications: e2934fb72470afa9
 title: Notifikationer
 title_source: 788011833a5a0f22
 title_generated: bb94745846bac3c3
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 3df6342e716141a66ce6fd24cde6afc8047db838
 source_file: docs/help/en/user_manual/users/email_settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-28'
 ---
 
 <!-- translation-section: introduction -->
@@ -168,6 +168,8 @@ Du kan også ændre, hvor ofte du modtager opsummeringsmailen, på samme side un
 Når en e-mail om en diskussion angiver, at du kan svare, kan du svare direkte fra din e-mail, og Loomio lægger din besked ind i diskussionen.
 
 Invitationer til afstemninger via e-mail viser afstemningen og dens muligheder. Når du vælger en mulighed, åbnes Loomio i din browser, så du kan færdiggøre din stemme. Du skal muligvis logge ind eller bekræfte din konto. Du kan ikke svare på en opsummeringsmail; åbn først den diskussion eller afstemning, der er linket til.
+
+Notifikationsmails fra grupper indeholder et `X-Loomio-Group`-headerfelt med gruppens handle, så du kan filtrere notifikationer i dit mailprogram.
 
 ![En invitation til et forslag via e-mail med svarmuligheder og den tilhørende tråd](proposal_invitation_email.png)
 
