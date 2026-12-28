@@ -183,7 +183,17 @@ class PollExporterTest < ActiveSupport::TestCase
     assert_includes sheet_xmls, "Board Election"
     assert_includes sheet_xmls, "none_of_the_above"
     assert_includes sheet_xmls, "cast_at"
+    assert_not_includes sheet_xmls, "max_score_percent"
     assert_not_includes sheet_xmls, "<f>"
+  end
+
+  test "to_csv omits internal chart scaling column max_score_percent from poll_options" do
+    rows = CSV.parse(@exporter.to_csv)
+    option_headers = rows[rows.index(['poll_options']) + 1]
+
+    assert_includes option_headers, 'score'
+    assert_includes option_headers, 'score_percent'
+    assert_not_includes option_headers, 'max_score_percent'
   end
 
   test "blt_file_name includes poll details" do

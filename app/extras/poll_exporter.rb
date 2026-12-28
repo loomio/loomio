@@ -3,7 +3,7 @@ require 'csv'
 class PollExporter
   include Routing
 
-  OPTION_KEYS = %w[id poll_id name name_format rank unweighted_score score score_percent max_score_percent voter_percent average vote_count color].freeze
+  OPTION_KEYS = %w[id poll_id name name_format rank unweighted_score score score_percent voter_percent average vote_count color].freeze
 
   def initialize(poll, actor: LoggedOutUser.new)
     @poll = poll
