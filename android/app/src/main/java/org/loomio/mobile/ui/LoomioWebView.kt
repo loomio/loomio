@@ -1,6 +1,7 @@
 package org.loomio.mobile.ui
 
 import android.annotation.SuppressLint
+import android.view.View
 import android.view.ViewGroup
 import android.webkit.RenderProcessGoneDetail
 import android.webkit.WebResourceError
@@ -31,7 +32,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
-import androidx.swiperefreshlayout.widget.SwipeRefreshLayout
 import androidx.webkit.WebViewCompat
 import androidx.webkit.WebViewFeature
 import io.sentry.SentryLevel
@@ -133,18 +133,19 @@ fun LoomioWebView(
     Box(modifier = modifier.fillMaxSize()) {
         AndroidView(
             modifier = Modifier.fillMaxSize(),
+            update = { view ->
+                view.visibility = if (isSelected) View.VISIBLE else View.GONE
+            },
             factory = { context ->
-                val swipeRefresh = SwipeRefreshLayout(context).apply {
-                    layoutParams = ViewGroup.LayoutParams(
-                        ViewGroup.LayoutParams.MATCH_PARENT,
-                        ViewGroup.LayoutParams.MATCH_PARENT
-                    )
-                }
                 val webView = WebView(context).apply {
                     layoutParams = ViewGroup.LayoutParams(
                         ViewGroup.LayoutParams.MATCH_PARENT,
                         ViewGroup.LayoutParams.MATCH_PARENT
                     )
+                    visibility = if (isSelected) View.VISIBLE else View.GONE
+                    isFocusable = true
+                    isFocusableInTouchMode = true
+                    overScrollMode = View.OVER_SCROLL_IF_CONTENT_SCROLLS
                     settings.javaScriptEnabled = true
                     settings.domStorageEnabled = true
                     settings.mediaPlaybackRequiresUserGesture = false
@@ -174,7 +175,6 @@ fun LoomioWebView(
                         }
 
                         override fun onPageFinished(view: WebView, url: String?) {
-                            swipeRefresh.isRefreshing = false
                             errorMessage = null
                             val next = navState.didFinishNavigation()
                             if (next is WebRequest.Get) {
@@ -188,7 +188,6 @@ fun LoomioWebView(
                             error: WebResourceError
                         ) {
                             if (!request.isForMainFrame) return
-                            swipeRefresh.isRefreshing = false
                             navState.didFailNavigation(cancelled = false)
                             CrashReporting.recordBreadcrumb(
                                 category = "webview",
@@ -255,11 +254,6 @@ fun LoomioWebView(
                     }
                 }
 
-                swipeRefresh.setOnRefreshListener {
-                    errorMessage = null
-                    webView.reload()
-                }
-                swipeRefresh.addView(webView)
                 webViewRef = webView
 
                 val plan = navState.initialPlan(
@@ -275,7 +269,7 @@ fun LoomioWebView(
                 if (plan.consumeBootstrap) onConsumeBootstrap()
                 if (plan.consumeDestination) onConsumeDestination()
 
-                swipeRefresh
+                webView
             }
         )
 

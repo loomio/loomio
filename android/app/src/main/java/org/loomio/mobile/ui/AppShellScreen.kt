@@ -39,7 +39,6 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
 import kotlinx.coroutines.launch
@@ -234,7 +233,6 @@ fun AppShellScreen(
                         modifier = Modifier
                             .fillMaxSize()
                             .zIndex(if (isSelected) 1f else 0f)
-                            .alpha(if (isSelected) 1f else 0f)
                     )
                 }
             }
