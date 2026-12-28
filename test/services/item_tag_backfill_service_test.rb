@@ -42,6 +42,21 @@ class ItemTagBackfillServiceTest < ActiveSupport::TestCase
     assert_equal 0, ItemTagBackfillService.new(phase: 'search', batch_size: 1000).run_batch[:updated]
   end
 
+  test 'search backfill indexes previously stored tags even when assignments are up to date' do
+    discussion = topics(:discussion_topic).topicable
+    discussion.created_topic_item.update!(tags: [ 'Elections' ])
+    discussion.update_pg_search_document
+    document = PgSearch::Document.find_by!(searchable: discussion)
+    assert_equal [ 'Elections' ], document.tags
+    PgSearch::Document.where(id: document.id).update_all("ts_content = to_tsvector('simple', content)")
+    refute PgSearch.multisearch('elec').exists?(id: document.id)
+
+    options = { phase: 'search', after_id: document.id - 1, through_id: document.id }
+    assert_equal 1, ItemTagBackfillService.new(**options).run_batch[:updated]
+    assert PgSearch.multisearch('elec').exists?(id: document.id)
+    assert_equal 0, ItemTagBackfillService.new(**options).run_batch[:updated]
+  end
+
   test 'small batches resume at their cursor and do not touch records beyond the captured maximum' do
     ids = Topic.order(:id).limit(4).ids
     Topic.where(id: ids).update_all(tags: ['Stale'])

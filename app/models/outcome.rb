@@ -33,17 +33,18 @@ class Outcome < ApplicationRecord
         t.group_id as group_id,
         CASE WHEN t.topicable_type = 'Discussion' THEN t.topicable_id ELSE NULL END AS discussion_id,
         polls.topic_id AS topic_id,
-        #{TopicItem.tags_sql_for(Outcome)} AS tags,
+        search_data.tags,
         outcomes.author_id AS author_id,
         outcomes.created_at as authored_at,
-        #{content_str} AS content,
-        to_tsvector('simple', #{content_str}) as ts_content,
+        search_data.content,
+        search_data.ts_content,
         now() AS created_at,
         now() AS updated_at
       FROM outcomes
         LEFT JOIN users ON users.id = outcomes.author_id
         LEFT JOIN polls ON polls.id = outcomes.poll_id
         LEFT JOIN topics t ON t.id = polls.topic_id
+        #{Searchable.index_fields_sql(content_str, TopicItem.tags_sql_for(Outcome))}
       WHERE polls.discarded_at IS NULL
         #{id ? " AND outcomes.id = #{id.to_s.to_i} LIMIT 1" : ""}
         #{author_id ? " AND outcomes.author_id = #{author_id.to_s.to_i}" : ""}

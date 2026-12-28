@@ -44,16 +44,17 @@ class Poll < ApplicationRecord
         t.group_id as group_id,
         CASE WHEN t.topicable_type = 'Discussion' THEN t.topicable_id ELSE NULL END AS discussion_id,
         polls.topic_id AS topic_id,
-        #{TopicItem.tags_sql_for(Poll)} AS tags,
+        search_data.tags,
         polls.author_id AS author_id,
         polls.created_at AS authored_at,
-        #{content_str} AS content,
-        to_tsvector('simple', #{content_str}) as ts_content,
+        search_data.content,
+        search_data.ts_content,
         now() AS created_at,
         now() AS updated_at
       FROM polls
         LEFT JOIN topics t ON t.id = polls.topic_id
         LEFT JOIN users ON users.id = polls.author_id
+        #{Searchable.index_fields_sql(content_str, TopicItem.tags_sql_for(Poll))}
       WHERE polls.discarded_at IS NULL
         #{id ? " AND polls.id = #{id.to_i} LIMIT 1" : ""}
         #{author_id ? " AND polls.author_id = #{author_id.to_i}" : ""}
