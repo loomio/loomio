@@ -28,6 +28,7 @@ export default {
       message: Records.contactMessages.build(),
       selectedFiles: [],
       attachmentError: '',
+      readingAttachments: false,
       submitting: false,
       contactEmail: AppConfig.contactEmail,
       needMessage: false
@@ -53,6 +54,7 @@ export default {
   methods: {
     async onFilesChanged(files) {
       this.attachmentError = '';
+      this.message.attachments = [];
       const list = Array.isArray(files) ? files : (files ? [files] : []);
       if (list.length > MAX_ATTACHMENTS) {
         this.attachmentError = `Maximum ${MAX_ATTACHMENTS} images.`;
@@ -61,30 +63,40 @@ export default {
         this.selectedFiles = list;
       }
 
-      const encoded = [];
-      for (const file of this.selectedFiles) {
-        if (!ALLOWED_IMAGE_TYPES.includes(file.type)) {
-          this.attachmentError = 'Please attach PNG, JPEG, WebP, or GIF images.';
-          this.message.attachments = [];
-          return;
+      if (this.selectedFiles.length === 0) return;
+
+      this.readingAttachments = true;
+      try {
+        const encoded = [];
+        for (const file of this.selectedFiles) {
+          if (!ALLOWED_IMAGE_TYPES.includes(file.type)) {
+            this.attachmentError = 'Please attach PNG, JPEG, WebP, or GIF images.';
+            this.message.attachments = [];
+            return;
+          }
+          if (file.size > MAX_ATTACHMENT_BYTES) {
+            this.attachmentError = 'Each image must be smaller than 5 MB.';
+            this.message.attachments = [];
+            return;
+          }
+          const data = await readFileAsBase64(file);
+          encoded.push({
+            filename: file.name || 'screenshot.png',
+            content_type: file.type,
+            data
+          });
         }
-        if (file.size > MAX_ATTACHMENT_BYTES) {
-          this.attachmentError = 'Each image must be smaller than 5 MB.';
-          this.message.attachments = [];
-          return;
-        }
-        const data = await readFileAsBase64(file);
-        encoded.push({
-          filename: file.name || 'screenshot.png',
-          content_type: file.type,
-          data
-        });
+        this.message.attachments = encoded;
+      } catch (_err) {
+        this.attachmentError = 'Could not read the selected image. Please try again.';
+        this.message.attachments = [];
+      } finally {
+        this.readingAttachments = false;
       }
-      this.message.attachments = encoded;
     },
 
     submit() {
-      if (this.attachmentError) return;
+      if (this.attachmentError || this.readingAttachments) return;
       if (this.message.message) {
         this.submitting = true;
         return this.message.save()
@@ -162,6 +174,6 @@ v-main
         p.text-medium-emphasis.mt-4(v-html="$t('contact_message_form.contact_us_email', { email: contactEmail })")
       v-card-actions
         v-spacer
-        v-btn(color="primary" @click='submit' variant="elevated" :loading="submitting" :disabled="submitting || Boolean(attachmentError)")
+        v-btn(color="primary" @click='submit' variant="elevated" :loading="submitting || readingAttachments" :disabled="submitting || readingAttachments || Boolean(attachmentError)")
           span(v-t="'contact_message_form.send_message'")
 </template>

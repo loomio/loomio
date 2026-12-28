@@ -2,10 +2,13 @@ package org.loomio.mobile.ui
 
 import android.annotation.SuppressLint
 import android.app.Activity
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.provider.OpenableColumns
 import android.view.View
 import android.view.ViewGroup
+import android.webkit.MimeTypeMap
 import android.webkit.RenderProcessGoneDetail
 import android.webkit.ValueCallback
 import android.webkit.WebChromeClient
@@ -37,12 +40,18 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
+import androidx.core.content.FileProvider
 import androidx.webkit.WebViewCompat
 import androidx.webkit.WebViewFeature
 import io.sentry.SentryLevel
+import java.io.File
+import java.util.UUID
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
@@ -101,6 +110,7 @@ fun LoomioWebView(
         NavigationPolicy(hostOrigin = host.origin, allowLocalDebug = BuildConfig.DEBUG)
     }
     val scope = rememberCoroutineScope()
+    val appContext = LocalContext.current.applicationContext
     val json = remember { Json { ignoreUnknownKeys = true; encodeDefaults = true } }
 
     var webViewRef by remember(host.id) { mutableStateOf<WebView?>(null) }
@@ -114,7 +124,7 @@ fun LoomioWebView(
         val callback = pendingFileCallback
         pendingFileCallback = null
         if (callback == null) return@rememberLauncherForActivityResult
-        val uris: Array<Uri>? = if (result.resultCode == Activity.RESULT_OK) {
+        val rawUris: Array<Uri>? = if (result.resultCode == Activity.RESULT_OK) {
             val data = result.data
             val clipData = data?.clipData
             if (clipData != null && clipData.itemCount > 0) {
@@ -125,7 +135,18 @@ fun LoomioWebView(
         } else {
             null
         }
-        callback.onReceiveValue(uris)
+        if (rawUris.isNullOrEmpty()) {
+            callback.onReceiveValue(null)
+            return@rememberLauncherForActivityResult
+        }
+        // Copy transient picker content:// URIs into our own FileProvider cache so
+        // Chrome WebView's FileReader never hits NotReadableError on Android 13-15.
+        scope.launch {
+            val readableUris = withContext(Dispatchers.IO) {
+                stagePickedUrisForWebView(appContext, rawUris)
+            }
+            callback.onReceiveValue(readableUris)
+        }
     }
 
     BackHandler(enabled = isSelected && (webViewRef?.canGoBack() == true)) {
@@ -352,4 +373,54 @@ fun LoomioWebView(
             }
         }
     }
+}
+
+private fun stagePickedUrisForWebView(context: Context, uris: Array<Uri>): Array<Uri> {
+    val uploadsRoot = File(context.cacheDir, "uploads").apply { mkdirs() }
+    val cutoffMs = System.currentTimeMillis() - 60 * 60 * 1000L
+    uploadsRoot.listFiles()?.forEach { child ->
+        if (child.lastModified() < cutoffMs) {
+            child.deleteRecursively()
+        }
+    }
+
+    val authority = "${context.packageName}.fileprovider"
+    return uris.mapNotNull { sourceUri ->
+        runCatching {
+            val resolver = context.contentResolver
+            val mimeType = resolver.getType(sourceUri)
+            val rawName = resolver.query(
+                sourceUri,
+                arrayOf(OpenableColumns.DISPLAY_NAME),
+                null,
+                null,
+                null
+            )?.use { cursor ->
+                if (cursor.moveToFirst()) {
+                    val idx = cursor.getColumnIndex(OpenableColumns.DISPLAY_NAME)
+                    if (idx >= 0) cursor.getString(idx) else null
+                } else {
+                    null
+                }
+            }
+            val safeBase = (rawName ?: "upload")
+                .substringAfterLast('/')
+                .replace(Regex("[^A-Za-z0-9._-]"), "_")
+                .ifBlank { "upload" }
+            val ext = MimeTypeMap.getSingleton().getExtensionFromMimeType(mimeType)
+            val fileName = if (!ext.isNullOrBlank() && !safeBase.contains('.')) {
+                "$safeBase.$ext"
+            } else {
+                safeBase
+            }
+            val slotDir = File(uploadsRoot, UUID.randomUUID().toString()).apply { mkdirs() }
+            val destFile = File(slotDir, fileName)
+            resolver.openInputStream(sourceUri)?.use { input ->
+                destFile.outputStream().use { output ->
+                    input.copyTo(output)
+                }
+            } ?: return@runCatching sourceUri
+            FileProvider.getUriForFile(context, authority, destFile)
+        }.getOrElse { sourceUri }
+    }.toTypedArray()
 }
