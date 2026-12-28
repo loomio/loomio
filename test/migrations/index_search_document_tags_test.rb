@@ -11,4 +11,14 @@ class IndexSearchDocumentTagsTest < ActiveSupport::TestCase
       end
     end
   end
+
+  test 'upgrading while a backfill is active skips scheduling a duplicate pass' do
+    job = BackfillItemTagsWorker.new(phase: 'summaries')
+    queued = SolidQueue::Job.enqueue(job)
+
+    assert_no_enqueued_jobs(only: BackfillItemTagsWorker) do
+      IndexSearchDocumentTags.new.migrate(:up)
+    end
+    assert SolidQueue::ReadyExecution.exists?(job_id: queued.id)
+  end
 end
