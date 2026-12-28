@@ -56,6 +56,8 @@ class FCMClientTest < Minitest::Test
     parsed = JSON.parse(body).fetch("message")
     assert_equal @registration[:apns_token], parsed.fetch("token")
     assert_equal "high", parsed.fetch("android").fetch("priority")
+    assert_equal "86400s", parsed.fetch("android").fetch("ttl")
+    assert_equal @registration[:id], parsed.fetch("android").fetch("collapse_key")
     refute parsed.key?("notification")
     assert_equal(
       {

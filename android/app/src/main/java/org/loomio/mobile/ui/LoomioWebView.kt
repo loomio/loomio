@@ -1,14 +1,21 @@
 package org.loomio.mobile.ui
 
 import android.annotation.SuppressLint
+import android.app.Activity
+import android.content.Intent
+import android.net.Uri
 import android.view.View
 import android.view.ViewGroup
 import android.webkit.RenderProcessGoneDetail
+import android.webkit.ValueCallback
+import android.webkit.WebChromeClient
 import android.webkit.WebResourceError
 import android.webkit.WebResourceRequest
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -99,6 +106,27 @@ fun LoomioWebView(
     var webViewRef by remember(host.id) { mutableStateOf<WebView?>(null) }
     var errorMessage by remember(host.id) { mutableStateOf<String?>(null) }
     var lastDeliveredSignal by remember(host.id) { mutableIntStateOf(0) }
+    var pendingFileCallback by remember(host.id) { mutableStateOf<ValueCallback<Array<Uri>>?>(null) }
+
+    val fileChooserLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.StartActivityForResult()
+    ) { result ->
+        val callback = pendingFileCallback
+        pendingFileCallback = null
+        if (callback == null) return@rememberLauncherForActivityResult
+        val uris: Array<Uri>? = if (result.resultCode == Activity.RESULT_OK) {
+            val data = result.data
+            val clipData = data?.clipData
+            if (clipData != null && clipData.itemCount > 0) {
+                Array(clipData.itemCount) { idx -> clipData.getItemAt(idx).uri }
+            } else {
+                WebChromeClient.FileChooserParams.parseResult(result.resultCode, data)
+            }
+        } else {
+            null
+        }
+        callback.onReceiveValue(uris)
+    }
 
     BackHandler(enabled = isSelected && (webViewRef?.canGoBack() == true)) {
         webViewRef?.goBack()
@@ -154,6 +182,34 @@ fun LoomioWebView(
                     settings.setSupportZoom(false)
                     settings.builtInZoomControls = false
                     settings.displayZoomControls = false
+
+                    webChromeClient = object : WebChromeClient() {
+                        override fun onShowFileChooser(
+                            webView: WebView?,
+                            filePathCallback: ValueCallback<Array<Uri>>?,
+                            fileChooserParams: FileChooserParams?
+                        ): Boolean {
+                            pendingFileCallback?.onReceiveValue(null)
+                            pendingFileCallback = filePathCallback
+                            val intent = runCatching {
+                                fileChooserParams?.createIntent()
+                            }.getOrNull() ?: Intent(Intent.ACTION_GET_CONTENT).apply {
+                                addCategory(Intent.CATEGORY_OPENABLE)
+                                type = "*/*"
+                            }
+                            if (fileChooserParams?.mode == FileChooserParams.MODE_OPEN_MULTIPLE) {
+                                intent.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true)
+                            }
+                            return try {
+                                fileChooserLauncher.launch(intent)
+                                true
+                            } catch (_: Exception) {
+                                pendingFileCallback?.onReceiveValue(null)
+                                pendingFileCallback = null
+                                false
+                            }
+                        }
+                    }
 
                     webViewClient = object : WebViewClient() {
                         override fun shouldOverrideUrlLoading(

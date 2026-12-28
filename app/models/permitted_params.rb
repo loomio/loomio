@@ -237,7 +237,7 @@ class PermittedParams < Struct.new(:params)
   end
 
   def contact_message_attributes
-    [:email, :subject, :message, :name]
+    [:email, :subject, :message, :name, { attachments: [:filename, :content_type, :data] }]
   end
 
   def contact_request_attributes

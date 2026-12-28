@@ -13,7 +13,8 @@ class ContactMessageService
         site: ENV['CANONICAL_HOST'],
         form_type: 'Support',
         user_id: actor.id
-      }.compact
+      }.compact,
+      contact_message.sanitized_attachments
     ).deliver_later
     contact_message
   end

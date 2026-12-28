@@ -2,6 +2,7 @@
 import { ref, computed, nextTick, onMounted, watch } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
 import { useI18n } from 'vue-i18n';
+import { useDisplay } from 'vuetify';
 import AppConfig from '@/shared/services/app_config';
 import Session from '@/shared/services/session';
 import { mapKeys, without, some, pick, snakeCase, pickBy, identity } from 'lodash-es';
@@ -32,6 +33,7 @@ const emit = defineEmits(['setPoll', 'saveSuccess']);
 const router = useRouter();
 const route = useRoute();
 const { t } = useI18n();
+const { smAndDown } = useDisplay();
 
 // url_for mixin functionality
 const urlFor = (model, action, params) => LmoUrlService.route({model, action, params});
@@ -615,12 +617,19 @@ defineOptions({
           :index="priority"
           :key="option.name"
         )
-          v-list-item.mb-2.poll-common-form__option(:class="option.icon && 'poll-common-form__option--' + option.icon" lines="two" rounded variant="tonal" style="user-select: none")
+          v-list-item.mb-2.poll-common-form__option(
+            :class="option.icon && 'poll-common-form__option--' + option.icon"
+            lines="two"
+            rounded
+            variant="tonal"
+            style="user-select: none"
+            @click="smAndDown && poll.pollType != 'meeting' ? editOption(option) : null"
+          )
             template(v-slot:prepend v-if="hasOptionIcon" v-handle)
-              v-avatar(size="48")
-                img(:src="'/img/' + option.icon + '.svg?v=20260721'" width="48" height="48" aria-hidden="true")
+              v-avatar(:size="smAndDown ? 36 : 48")
+                img(:src="'/img/' + option.icon + '.svg?v=20260721'" :width="smAndDown ? 36 : 48" :height="smAndDown ? 36 : 48" aria-hidden="true")
 
-            v-list-item-title(v-handle)
+            v-list-item-title(v-handle style="white-space: normal")
               span(v-if="optionFormat == 'i18n'" v-t="'poll_proposal_options.'+option.name")
               span(v-if="optionFormat == 'plain'") {{option.name}}
               span(v-if="optionFormat == 'iso8601'")
@@ -631,13 +640,14 @@ defineOptions({
               p {{option.meaning}}
 
             template(v-slot:append)
-              div.ml-0(v-if="poll.pollType != 'meeting'")
-                v-btn.poll-common-form__edit-option(icon variant="text" @click="editOption(option)" :title="$t('common.action.edit')")
+              div.ml-0(v-if="poll.pollType != 'meeting' && !smAndDown")
+                v-btn.poll-common-form__edit-option(icon variant="text" @click.stop="editOption(option)" :title="$t('common.action.edit')")
                   common-icon(name="mdi-pencil")
               v-btn(
                 icon
+                :density="smAndDown ? 'compact' : 'default'"
                 variant="text"
-                @click="removeOption(option)"
+                @click.stop="removeOption(option)"
                 :title="$t('common.action.delete')"
               )
                 common-icon(name="mdi-delete")

@@ -41,6 +41,8 @@ class APNSClientTest < Minitest::Test
     assert_equal "org.loomio.mobile", headers.fetch("apns-topic")
     assert_equal @event.fetch("event_id"), headers.fetch("apns-id")
     assert_equal "alert", headers.fetch("apns-push-type")
+    assert_equal (@time + 86_400).to_s, headers.fetch("apns-expiration")
+    assert_equal @registration[:id], headers.fetch("apns-collapse-id")
     value = JSON.parse(body)
     assert_equal %w[aps event_id registration_id], value.keys.sort
     assert_equal "New Loomio activity", value.fetch("aps").fetch("alert").fetch("title")
@@ -48,6 +50,7 @@ class APNSClientTest < Minitest::Test
     @registration[:environment] = "production"
     @client.send_notification!(@registration, @event.merge("kind" => "test", "badge" => 3))
     assert @requests.last.first.start_with?("https://api.push.apple.com/")
+    refute @requests.last[1].key?("apns-collapse-id")
     test_aps = JSON.parse(@requests.last.last).fetch("aps")
     assert_equal 3, test_aps.fetch("badge")
     refute test_aps.key?("mutable-content")

@@ -72,10 +72,12 @@ module PushRelay
         kind: kind
       }
       data[:badge] = badge.to_s if badge.is_a?(Integer) && badge >= 0
+      android = { priority: "high", ttl: "86400s" }
+      android[:collapse_key] = registration_id.to_s.slice(0, 64) unless kind == "test"
       JSON.generate(
         message: {
           token: fcm_token,
-          android: { priority: "high" },
+          android: android,
           data: data
         }
       )

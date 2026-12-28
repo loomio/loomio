@@ -1,15 +1,34 @@
 <script lang="js">
-import Session        from '@/shared/services/session';
-import Records        from '@/shared/services/records';
-import AppConfig      from '@/shared/services/app_config';
-import EventBus from '@/shared/services/event_bus';
-import Flash from '@/shared/services/flash';
+import Session   from '@/shared/services/session';
+import Records   from '@/shared/services/records';
+import AppConfig from '@/shared/services/app_config';
+import EventBus  from '@/shared/services/event_bus';
+import Flash     from '@/shared/services/flash';
+
+const MAX_ATTACHMENTS = 3;
+const MAX_ATTACHMENT_BYTES = 5 * 1024 * 1024;
+const ALLOWED_IMAGE_TYPES = ['image/png', 'image/jpeg', 'image/webp', 'image/gif'];
+
+function readFileAsBase64(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const result = String(reader.result || '');
+      const base64 = result.includes(',') ? result.split(',')[1] : result;
+      resolve(base64);
+    };
+    reader.onerror = () => reject(reader.error || new Error('Failed to read file'));
+    reader.readAsDataURL(file);
+  });
+}
 
 export default {
   data() {
     return {
       message: Records.contactMessages.build(),
-      isDisabled: false,
+      selectedFiles: [],
+      attachmentError: '',
+      submitting: false,
       contactEmail: AppConfig.contactEmail,
       needMessage: false
     };
@@ -27,17 +46,53 @@ export default {
       this.message.name = Session.user().name;
       this.message.email = Session.user().email;
       this.message.userId = Session.userId;
-      this.message.subject = this.$route.query.subject
+      this.message.subject = this.$route.query.subject;
     }
   },
 
   methods: {
+    async onFilesChanged(files) {
+      this.attachmentError = '';
+      const list = Array.isArray(files) ? files : (files ? [files] : []);
+      if (list.length > MAX_ATTACHMENTS) {
+        this.attachmentError = `Maximum ${MAX_ATTACHMENTS} images.`;
+        this.selectedFiles = list.slice(0, MAX_ATTACHMENTS);
+      } else {
+        this.selectedFiles = list;
+      }
+
+      const encoded = [];
+      for (const file of this.selectedFiles) {
+        if (!ALLOWED_IMAGE_TYPES.includes(file.type)) {
+          this.attachmentError = 'Please attach PNG, JPEG, WebP, or GIF images.';
+          this.message.attachments = [];
+          return;
+        }
+        if (file.size > MAX_ATTACHMENT_BYTES) {
+          this.attachmentError = 'Each image must be smaller than 5 MB.';
+          this.message.attachments = [];
+          return;
+        }
+        const data = await readFileAsBase64(file);
+        encoded.push({
+          filename: file.name || 'screenshot.png',
+          content_type: file.type,
+          data
+        });
+      }
+      this.message.attachments = encoded;
+    },
+
     submit() {
+      if (this.attachmentError) return;
       if (this.message.message) {
+        this.submitting = true;
         return this.message.save()
         .then(() => {
           const name = this.message.name;
           this.message = Records.contactMessages.build();
+          this.selectedFiles = [];
+          this.attachmentError = '';
           Flash.success('contact_message_form.success_via_email', { name });
           if (this.isLoggedIn) {
             this.message.name = Session.user().name;
@@ -45,6 +100,9 @@ export default {
             this.message.userId = Session.userId;
           }
           this.needMessage = false;
+        })
+        .finally(() => {
+          this.submitting = false;
         });
       } else {
         this.needMessage = true;
@@ -84,9 +142,26 @@ v-main
           span(v-t="'contact_message_form.need_message'")
         validation-errors(:subject='message', field='message')
 
-        p.text-medium-emphasis(v-html="$t('contact_message_form.contact_us_email', { email: contactEmail })")
+        v-file-input.mt-2(
+          :model-value="selectedFiles"
+          @update:model-value="onFilesChanged"
+          :label="$t('common.attachments')"
+          accept="image/png,image/jpeg,image/webp,image/gif"
+          multiple
+          chips
+          show-size
+          clearable
+          prepend-icon=""
+          prepend-inner-icon="$paperclip"
+          :error-messages="attachmentError ? [attachmentError] : []"
+          hint="PNG, JPEG, WebP, or GIF (max 3 images, 5 MB each)"
+          persistent-hint
+        )
+        validation-errors(:subject='message', field='attachments')
+
+        p.text-medium-emphasis.mt-4(v-html="$t('contact_message_form.contact_us_email', { email: contactEmail })")
       v-card-actions
         v-spacer
-        v-btn(color="primary" @click='submit' variant="elevated")
+        v-btn(color="primary" @click='submit' variant="elevated" :loading="submitting" :disabled="submitting || Boolean(attachmentError)")
           span(v-t="'contact_message_form.send_message'")
 </template>

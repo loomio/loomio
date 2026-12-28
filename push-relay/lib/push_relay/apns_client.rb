@@ -51,7 +51,9 @@ module PushRelay
       payload = self.class.payload(registration_id: registration.fetch(:id), event_id: event.fetch("event_id"),
         kind: event.fetch("kind"), badge: event["badge"])
       headers = { "authorization" => "bearer #{provider_token(environment)}", "apns-topic" => @config.fetch(:topic),
-        "apns-push-type" => "alert", "apns-priority" => "10", "apns-id" => event.fetch("event_id"), "content-type" => "application/json" }
+        "apns-push-type" => "alert", "apns-priority" => "10", "apns-id" => event.fetch("event_id"),
+        "apns-expiration" => (@clock.call + 86_400).to_s, "content-type" => "application/json" }
+      headers["apns-collapse-id"] = registration.fetch(:id).to_s.slice(0, 64) unless event.fetch("kind") == "test"
       status, body = @transport.call("#{authority}/3/device/#{registration.fetch(:apns_token)}", headers, payload)
       return :delivered if status == 200
       reason = begin

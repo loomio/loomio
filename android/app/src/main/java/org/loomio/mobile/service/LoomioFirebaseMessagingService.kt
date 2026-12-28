@@ -8,6 +8,7 @@ import android.content.Intent
 import androidx.core.app.NotificationCompat
 import com.google.firebase.messaging.FirebaseMessagingService
 import com.google.firebase.messaging.RemoteMessage
+import java.util.concurrent.atomic.AtomicLong
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -51,6 +52,7 @@ class LoomioFirebaseMessagingService : FirebaseMessagingService() {
                 body = body,
                 registrationId = registrationId,
                 destinationPath = resolved?.destinationPath,
+                kind = kind,
                 notificationId = (eventId ?: registrationId ?: "loomio").hashCode()
             )
         }
@@ -62,10 +64,20 @@ class LoomioFirebaseMessagingService : FirebaseMessagingService() {
         body: String,
         registrationId: String?,
         destinationPath: String?,
+        kind: String?,
         notificationId: Int
     ) {
         val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         ensureChannel(this, manager)
+
+        val now = System.currentTimeMillis()
+        val previous = lastAlertAtMs.get()
+        val silent = kind != "test" && (now - previous) < ALERT_COOLDOWN_MS
+        if (!silent) {
+            lastAlertAtMs.set(now)
+        }
+
+        val groupKey = "loomio_group_${registrationId ?: "default"}"
 
         val intent = Intent(this, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_SINGLE_TOP or Intent.FLAG_ACTIVITY_CLEAR_TOP
@@ -86,6 +98,9 @@ class LoomioFirebaseMessagingService : FirebaseMessagingService() {
             .setStyle(NotificationCompat.BigTextStyle().bigText(body))
             .setPriority(NotificationCompat.PRIORITY_HIGH)
             .setAutoCancel(true)
+            .setGroup(groupKey)
+            .setGroupAlertBehavior(NotificationCompat.GROUP_ALERT_CHILDREN)
+            .setSilent(silent)
             .setContentIntent(pendingIntent)
 
         if (!subtitle.isNullOrBlank()) {
@@ -93,12 +108,37 @@ class LoomioFirebaseMessagingService : FirebaseMessagingService() {
         }
 
         manager.notify(notificationId, builder.build())
+
+        val summaryIntent = Intent(this, MainActivity::class.java).apply {
+            flags = Intent.FLAG_ACTIVITY_SINGLE_TOP or Intent.FLAG_ACTIVITY_CLEAR_TOP
+            putExtra(EXTRA_REGISTRATION_ID, registrationId)
+        }
+        val summaryPendingIntent = PendingIntent.getActivity(
+            this,
+            groupKey.hashCode(),
+            summaryIntent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        val summary = NotificationCompat.Builder(this, CHANNEL_ID)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(getString(R.string.app_name))
+            .setContentText(title)
+            .setGroup(groupKey)
+            .setGroupSummary(true)
+            .setGroupAlertBehavior(NotificationCompat.GROUP_ALERT_CHILDREN)
+            .setSilent(true)
+            .setAutoCancel(true)
+            .setContentIntent(summaryPendingIntent)
+            .build()
+        manager.notify(groupKey.hashCode(), summary)
     }
 
     companion object {
         const val CHANNEL_ID = "loomio_activity"
         const val EXTRA_REGISTRATION_ID = "org.loomio.mobile.EXTRA_REGISTRATION_ID"
         const val EXTRA_DESTINATION_PATH = "org.loomio.mobile.EXTRA_DESTINATION_PATH"
+        private const val ALERT_COOLDOWN_MS = 15_000L
+        private val lastAlertAtMs = AtomicLong(0L)
 
         fun ensureChannel(context: Context, manager: NotificationManager) {
             val channel = NotificationChannel(
