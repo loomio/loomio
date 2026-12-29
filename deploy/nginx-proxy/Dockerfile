@@ -1,5 +1,5 @@
 # Keep the existing proxy generator while patching the HTTP server underneath it.
-FROM nginxproxy/nginx-proxy:1.11.6-alpine@sha256:99376e95c8754547213d411222a2c4dca046d974e753ae2a1c9aef09b2c03364 AS proxy
+FROM nginxproxy/nginx-proxy:1.11.9-alpine@sha256:02b7d3cf3d97b456ed44ffb36fb7e55d5f0a6636acb0ad8dc7e7d6b5c486bb6c AS proxy
 FROM nginx:1.31.9-alpine@sha256:90b6bd2aec278b16b98221d64deb1d6d35d164567f507ab0716e6053878315aa
 
 RUN apk add --no-cache bash openssl
