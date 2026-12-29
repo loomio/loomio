@@ -3,7 +3,7 @@ import { computed, nextTick, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import Session from '@/shared/services/session';
 import { isLinkableMention } from '@/shared/helpers/mention_suggestions.mjs';
-import MentionThreadTargets from './mention_thread_targets.vue';
+import MentionTopicTargets from './mention_topic_targets.vue';
 
 const { command, editor, items, loading, query, canSearchAllGroups, onSearchAllGroups } = defineProps({
   command: {
@@ -27,7 +27,7 @@ const { command, editor, items, loading, query, canSearchAllGroups, onSearchAllG
 const { t } = useI18n();
 const currentUser = Session.user();
 const selectedIndex = ref(0);
-const selectedThread = ref(null);
+const selectedTopic = ref(null);
 const listRef = ref(null);
 const targetsRef = ref(null);
 
@@ -50,7 +50,7 @@ const linkMetaFor = row => {
 
 watch(() => query, () => {
   selectedIndex.value = 0;
-  selectedThread.value = null;
+  selectedTopic.value = null;
 });
 
 watch(() => items.length, length => {
@@ -76,7 +76,7 @@ const avatarUserFor = row => ({
 
 const selectRow = row => {
   if (isLinkableMention(row)) {
-    selectedThread.value = row;
+    selectedTopic.value = row;
   } else {
     command({
       type: row.type || 'user',
@@ -87,8 +87,8 @@ const selectRow = row => {
 };
 
 const onSelectTarget = ({ label, url }) => {
-  const target = selectedThread.value;
-  selectedThread.value = null;
+  const target = selectedTopic.value;
+  selectedTopic.value = null;
   command({
     type: target.type,
     id: target.id,
@@ -99,7 +99,7 @@ const onSelectTarget = ({ label, url }) => {
 };
 
 const onBack = () => {
-  selectedThread.value = null;
+  selectedTopic.value = null;
   editor?.commands?.focus();
 };
 
@@ -108,7 +108,7 @@ const onKeyDown = ({ event }) => {
     return false;
   }
 
-  if (selectedThread.value) {
+  if (selectedTopic.value) {
     return targetsRef.value?.onKeyDown(event) || false;
   }
 
@@ -147,10 +147,10 @@ defineExpose({ onKeyDown });
 
 <template lang="pug">
 v-card.suggestion-list(elevation="8" color="surface" style="z-index: 2500")
-  mention-thread-targets(
-    v-if="selectedThread"
+  mention-topic-targets(
+    v-if="selectedTopic"
     ref="targetsRef"
-    :thread="selectedThread"
+    :topic="selectedTopic"
     @select="onSelectTarget"
     @back="onBack"
   )
@@ -185,7 +185,7 @@ v-card.suggestion-list(elevation="8" color="surface" style="z-index: 2500")
           v-for="{ row, index } in linkItems"
           :key="`${row.type}:${row.id}`"
           :data-mention-group-key="row.type === 'group_link' ? row.key : undefined"
-          :data-mention-thread-key="row.type === 'thread' ? row.key : undefined"
+          :data-mention-topic-key="row.type === 'topic' ? row.key : undefined"
           :class="{ 'v-list-item--active': selectedIndex === index }"
           :aria-selected="selectedIndex === index"
           role="option"

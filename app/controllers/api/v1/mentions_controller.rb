@@ -86,7 +86,7 @@ class Api::V1::MentionsController < Api::V1::RestfulController
     render json: { count: }
   end
 
-  def thread_targets
+  def topic_targets
     target_topic = Topic.find(params.require(:target_topic_id))
     current_user.ability.authorize!(:show, target_topic)
     topicable = target_topic.topicable
@@ -177,7 +177,7 @@ class Api::V1::MentionsController < Api::V1::RestfulController
 
   # Only verified members' own enabled groups (and subgroups visible to parent
   # members) are searched when expanding beyond the current org or from a
-  # direct thread, so unrelated public groups on the server are never included.
+  # direct topic, so unrelated public groups on the server are never included.
   def user_accessible_topic_group_ids
     return [] unless current_user.email_verified?
 
@@ -251,10 +251,10 @@ class Api::V1::MentionsController < Api::V1::RestfulController
     scope.limit(15).to_a
   end
 
-  # Restrict thread mentions to enabled groups in the target scope and filter
+  # Restrict topic mentions to enabled groups in the target scope and filter
   # through TopicQuery.visible_to so guests and subgroup members never see
-  # private threads they cannot access. Direct threads include themselves
-  # alongside threads from all enabled groups the user belongs to.
+  # private topics they cannot access. Direct topics include themselves
+  # alongside topics from all enabled groups the user belongs to.
   def mentionable_topics(group, group_ids, org_group_ids: [])
     if group.nil?
       return direct_context_mentionable_topics(group_ids)
@@ -576,7 +576,7 @@ class Api::V1::MentionsController < Api::V1::RestfulController
   def topic_mention(topic, current_group_id)
     topicable = topic.topicable
     {
-      type: 'thread',
+      type: 'topic',
       id: topic.id,
       key: topicable.key,
       topicable_type: topic.topicable_type,

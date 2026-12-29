@@ -3,7 +3,7 @@ import { computed, nextTick, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import Session from '@/shared/services/session';
 import { isLinkableMention } from '@/shared/helpers/mention_suggestions.mjs';
-import MentionThreadTargets from './mention_thread_targets.vue';
+import MentionTopicTargets from './mention_topic_targets.vue';
 
 const { query, loading, mentions, positionStyles, navigatedUserIndex, showUsername, canSearchAllGroups } = defineProps({
   query: String,
@@ -27,7 +27,7 @@ const { query, loading, mentions, positionStyles, navigatedUserIndex, showUserna
 const emit = defineEmits(['select-row', 'back', 'search-all-groups']);
 const { t } = useI18n();
 const currentUser = Session.user();
-const selectedThread = ref(null);
+const selectedTopic = ref(null);
 const listRef = ref(null);
 
 const notifyItems = computed(() =>
@@ -49,7 +49,7 @@ const linkMetaFor = row => {
 
 watch(() => query, value => {
   if (value === null) {
-    selectedThread.value = null;
+    selectedTopic.value = null;
   }
 });
 
@@ -68,23 +68,23 @@ const avatarUserFor = row => ({
   avatarInitials: row.avatar_initials || (row.name || '').slice(0, 2).toUpperCase()
 });
 
-const openThread = thread => {
-  selectedThread.value = thread;
+const openTopic = topic => {
+  selectedTopic.value = topic;
 };
 
 const onSelectRow = row => {
   if (isLinkableMention(row)) {
-    openThread(row);
+    openTopic(row);
   } else {
     emit('select-row', row);
   }
 };
 
 const onSelectTarget = ({ label, url }) => {
-  const target = selectedThread.value;
-  selectedThread.value = null;
+  const target = selectedTopic.value;
+  selectedTopic.value = null;
   emit('select-row', {
-    type: target?.type || 'thread',
+    type: target?.type || 'topic',
     name: label,
     url,
     resolved: true
@@ -92,11 +92,11 @@ const onSelectTarget = ({ label, url }) => {
 };
 
 const onBack = () => {
-  selectedThread.value = null;
+  selectedTopic.value = null;
   emit('back');
 };
 
-defineExpose({ openThread });
+defineExpose({ openTopic });
 </script>
 
 <template lang="pug">
@@ -106,9 +106,9 @@ v-card.suggestion-list(
   v-show="query !== null"
   :style="positionStyles"
 )
-  mention-thread-targets(
-    v-if="selectedThread"
-    :thread="selectedThread"
+  mention-topic-targets(
+    v-if="selectedTopic"
+    :topic="selectedTopic"
     @select="onSelectTarget"
     @back="onBack"
   )
@@ -144,7 +144,7 @@ v-card.suggestion-list(
           v-for="{ row, index } in linkItems"
           :key="`${row.type}:${row.id}`"
           :data-mention-group-key="row.type === 'group_link' ? row.key : undefined"
-          :data-mention-thread-key="row.type === 'thread' ? row.key : undefined"
+          :data-mention-topic-key="row.type === 'topic' ? row.key : undefined"
           :class="{ 'v-list-item--active': navigatedUserIndex === index }"
           :aria-selected="navigatedUserIndex === index"
           role="option"

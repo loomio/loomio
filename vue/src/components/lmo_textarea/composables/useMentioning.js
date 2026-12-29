@@ -7,7 +7,7 @@ import GroupAbility from '@/shared/abilities/group_ability';
 import getCaretCoordinates from 'textarea-caret';
 import {
   extractMdMentionQuery,
-  formatMarkdownThreadLink,
+  formatMarkdownTopicLink,
   isLinkableMention,
   mentionItemKey,
   mentionItemsMatching,
@@ -114,8 +114,8 @@ export function fetchMentionItems(model, query, { scope } = {}) {
   return Records.remote.get('mentions', params);
 }
 
-export function fetchMentionThreadTargets(topicId, query = '') {
-  return Records.remote.get('mentions/thread_targets', {
+export function fetchMentionTopicTargets(topicId, query = '') {
+  return Records.remote.get('mentions/topic_targets', {
     target_topic_id: topicId,
     q: query
   });
@@ -203,7 +203,7 @@ export function useCommonMentioning(model, allowMentions = true) {
   };
 }
 
-export function useMdMentioning(model, field, textarea, query, mentions, navigatedUserIndex, suggestionListStyles, fetchMentionable, updateMentions, onOpenThread = null, onSearchAllGroups = null, canSearchAllGroups = null) {
+export function useMdMentioning(model, field, textarea, query, mentions, navigatedUserIndex, suggestionListStyles, fetchMentionable, updateMentions, onOpenTopic = null, onSearchAllGroups = null, canSearchAllGroups = null) {
   let lastSelectionStart = null;
 
   const onKeyUp = (event) => {
@@ -257,8 +257,8 @@ export function useMdMentioning(model, field, textarea, query, mentions, navigat
       let item;
       if (item = mentions.value[navigatedUserIndex.value]) {
         event.preventDefault();
-        if (isLinkableMention(item) && onOpenThread) {
-          onOpenThread(item);
+        if (isLinkableMention(item) && onOpenTopic) {
+          onOpenTopic(item);
         } else {
           selectRow(item);
           query.value = null;
@@ -271,8 +271,8 @@ export function useMdMentioning(model, field, textarea, query, mentions, navigat
   };
 
   const selectRow = (item) => {
-    if (isLinkableMention(item) && !item.resolved && onOpenThread) {
-      onOpenThread(item);
+    if (isLinkableMention(item) && !item.resolved && onOpenTopic) {
+      onOpenTopic(item);
       return;
     }
 
@@ -284,9 +284,9 @@ export function useMdMentioning(model, field, textarea, query, mentions, navigat
     let inserted;
 
     if (isLinkableMention(item)) {
-      // Replace the leading "@" as well so the thread or group is inserted as a plain Markdown link.
+      // Replace the leading "@" as well so the topic or group is inserted as a plain Markdown link.
       beforeText = currentValue.slice(0, selectionStart - activeQuery.length - 1);
-      inserted = formatMarkdownThreadLink(item.name, item.url);
+      inserted = formatMarkdownTopicLink(item.name, item.url);
     } else {
       beforeText = currentValue.slice(0, selectionStart - activeQuery.length);
       inserted = item.handle;

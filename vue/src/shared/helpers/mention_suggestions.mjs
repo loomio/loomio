@@ -3,11 +3,11 @@ export const MENTION_INITIAL_SECTION_LIMIT = 5;
 export const MENTION_INITIAL_GROUP_LIMIT = 3;
 
 export function isLinkableMention(item) {
-  return item?.type === 'thread' || item?.type === 'group_link';
+  return item?.type === 'topic' || item?.type === 'group_link';
 }
 
 export function mentionItemKey(item) {
-  if (item.type === 'thread') { return `thread:${item.id}`; }
+  if (item.type === 'topic') { return `topic:${item.id}`; }
   if (item.type === 'group_link') { return `group_link:${item.id}`; }
   return `handle:${item.handle}`;
 }
@@ -27,7 +27,7 @@ export function extractMdMentionQuery(textBeforeCaret) {
   return isValidMentionQuery(query) ? query : null;
 }
 
-export function formatMarkdownThreadLink(name, url) {
+export function formatMarkdownTopicLink(name, url) {
   const escapedName = String(name || '')
     .replace(/\r\n?|\n/g, ' ')
     .replace(/[\\[\]]/g, '\\$&');
@@ -40,10 +40,10 @@ export function formatMarkdownThreadLink(name, url) {
 export function mentionItemsMatching(items, query) {
   const people = [];
   const groups = [];
-  const threads = [];
+  const topics = [];
   for (const item of items) {
-    if (item.type === 'thread') {
-      threads.push(item);
+    if (item.type === 'topic') {
+      topics.push(item);
     } else if (item.type === 'group_link') {
       groups.push(item);
     } else {
@@ -53,10 +53,10 @@ export function mentionItemsMatching(items, query) {
 
   const queryNormalized = (query || '').toLowerCase();
   if (!queryNormalized) {
-    if (!threads.length && !groups.length) { return people; }
+    if (!topics.length && !groups.length) { return people; }
     return [
       ...people.slice(0, MENTION_INITIAL_SECTION_LIMIT),
-      ...threads.slice(0, MENTION_INITIAL_SECTION_LIMIT),
+      ...topics.slice(0, MENTION_INITIAL_SECTION_LIMIT),
       ...groups.slice(0, MENTION_INITIAL_GROUP_LIMIT)
     ];
   }
@@ -94,7 +94,7 @@ export function mentionItemsMatching(items, query) {
       return rankOf(a) - rankOf(b);
     });
 
-  const matchedThreads = threads
+  const matchedTopics = topics
     .filter(item => (item.name || '').toLowerCase().includes(queryNormalized))
     .sort((a, b) => {
       const rankOf = item => {
@@ -106,10 +106,10 @@ export function mentionItemsMatching(items, query) {
       return rankOf(a) - rankOf(b);
     });
 
-  return [...matchedPeople, ...matchedThreads, ...matchedGroups];
+  return [...matchedPeople, ...matchedTopics, ...matchedGroups];
 }
 
-export function threadTargetKey(target) {
+export function topicTargetKey(target) {
   if (target.type === 'top') { return 'top'; }
   if (target.type === 'heading' && target.sequence_id) {
     return `heading:${target.sequence_id}:${target.id}`;
@@ -130,7 +130,7 @@ export function userHasOtherOrgs(currentGroup, userGroups = []) {
   });
 }
 
-export function filterThreadTargets(targets, query) {
+export function filterTopicTargets(targets, query) {
   const queryNormalized = (query || '').trim().toLowerCase();
   if (!queryNormalized) { return targets; }
 
@@ -141,18 +141,18 @@ export function filterThreadTargets(targets, query) {
   });
 }
 
-export function formatThreadTargetLinkLabel(thread, target) {
+export function formatTopicTargetLinkLabel(topic, target) {
   if (!target || target.type === 'top') {
-    return thread.name;
+    return topic.name;
   }
 
   const place = target.type === 'comment' && target.author_name
     ? `${target.author_name}: ${target.name}`
     : target.name;
 
-  if (thread.is_current) {
+  if (topic.is_current) {
     return place;
   }
 
-  return `${thread.name} › ${place}`;
+  return `${topic.name} › ${place}`;
 }

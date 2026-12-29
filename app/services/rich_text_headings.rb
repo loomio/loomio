@@ -1,5 +1,5 @@
 # Shared heading extractor for rich-text bodies (HTML and Markdown).
-# Used by both the Jump-to sidebar (max_level: 3) and @-mention thread/group
+# Used by both the Jump-to sidebar (max_level: 3) and @-mention topic/group
 # target pickers (max_level: 6) so anchor IDs and bold-line fallback headings
 # stay identical across Rails and Vue (extract_headings.mjs).
 module RichTextHeadings

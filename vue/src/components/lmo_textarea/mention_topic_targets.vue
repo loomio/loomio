@@ -2,15 +2,15 @@
 import { computed, nextTick, onMounted, ref, watch } from 'vue';
 import { debounce } from 'lodash-es';
 import { useI18n } from 'vue-i18n';
-import { fetchMentionGroupTargets, fetchMentionThreadTargets } from './composables/useMentioning';
+import { fetchMentionGroupTargets, fetchMentionTopicTargets } from './composables/useMentioning';
 import {
-  filterThreadTargets,
-  formatThreadTargetLinkLabel,
-  threadTargetKey
+  filterTopicTargets,
+  formatTopicTargetLinkLabel,
+  topicTargetKey
 } from '@/shared/helpers/mention_suggestions.mjs';
 
-const { thread } = defineProps({
-  thread: {
+const { topic } = defineProps({
+  topic: {
     type: Object,
     required: true
   }
@@ -28,20 +28,20 @@ const filterInputRef = ref(null);
 const listRef = ref(null);
 let requestId = 0;
 
-const isGroup = computed(() => thread.type === 'group_link');
+const isGroup = computed(() => topic.type === 'group_link');
 
 const topOption = computed(() => ({
   type: 'top',
   id: 'top',
   name: isGroup.value ? t('mention_suggestions.top_of_group') : t('mention_suggestions.top_of_thread'),
-  url: thread.url
+  url: topic.url
 }));
 
 const activeTargets = computed(() => {
   const trimmed = filterQuery.value.trim();
   if (!trimmed) { return initialTargets.value; }
   if (remoteTargets.value !== null) { return remoteTargets.value; }
-  return filterThreadTargets(initialTargets.value, trimmed);
+  return filterTopicTargets(initialTargets.value, trimmed);
 });
 
 const showTopOption = computed(() => {
@@ -70,8 +70,8 @@ const loadTargets = async query => {
   loading.value = true;
   try {
     const rows = isGroup.value
-      ? await fetchMentionGroupTargets(thread.id, query)
-      : await fetchMentionThreadTargets(thread.id, query);
+      ? await fetchMentionGroupTargets(topic.id, query)
+      : await fetchMentionTopicTargets(topic.id, query);
     if (currentRequest !== requestId) { return; }
     if (!query) {
       initialTargets.value = rows;
@@ -90,7 +90,7 @@ const debouncedSearch = debounce(query => {
   loadTargets(query);
 }, 250);
 
-watch(() => [thread.type, thread.id], () => {
+watch(() => [topic.type, topic.id], () => {
   filterQuery.value = '';
   initialTargets.value = [];
   remoteTargets.value = null;
@@ -131,7 +131,7 @@ onMounted(() => {
 
 const selectOption = option => {
   emit('select', {
-    label: formatThreadTargetLinkLabel(thread, option),
+    label: formatTopicTargetLinkLabel(topic, option),
     url: option.url,
     targetType: option.type
   });
@@ -187,8 +187,8 @@ defineExpose({ onKeyDown });
 </script>
 
 <template lang="pug">
-.mention-thread-targets
-  .mention-thread-targets__header.d-flex.align-center.px-2.py-1
+.mention-topic-targets
+  .mention-topic-targets__header.d-flex.align-center.px-2.py-1
     v-btn.mr-1(
       data-mention-back
       icon
@@ -199,7 +199,7 @@ defineExpose({ onKeyDown });
       @mousedown.prevent
     )
       common-icon(name="mdi-arrow-left" size="small")
-    span.text-subtitle-2.text-truncate {{ thread.name }}
+    span.text-subtitle-2.text-truncate {{ topic.name }}
   .px-2.pb-1
     input.suggestion-list__filter(
       ref="filterInputRef"
@@ -212,7 +212,7 @@ defineExpose({ onKeyDown });
   v-list.suggestion-list__items(v-if="visibleOptions.length" ref="listRef" bg-color="surface" density="compact" role="listbox")
     v-list-item(
       v-for="{ row, index } in topEntries"
-      :key="threadTargetKey(row)"
+      :key="topicTargetKey(row)"
       data-mention-target-type="top"
       :class="{ 'v-list-item--active': selectedIndex === index }"
       :aria-selected="selectedIndex === index"
@@ -229,7 +229,7 @@ defineExpose({ onKeyDown });
       v-list-subheader.suggestion-list__subheader {{ t('mention_suggestions.headings') }}
       v-list-item(
         v-for="{ row, index } in headingEntries"
-        :key="threadTargetKey(row)"
+        :key="topicTargetKey(row)"
         data-mention-target-type="heading"
         :data-mention-target-id="row.id"
         :data-mention-target-sequence-id="row.sequence_id ?? 0"
@@ -249,7 +249,7 @@ defineExpose({ onKeyDown });
       v-list-subheader.suggestion-list__subheader {{ t('mention_suggestions.polls_and_pinned') }}
       v-list-item(
         v-for="{ row, index } in itemEntries"
-        :key="threadTargetKey(row)"
+        :key="topicTargetKey(row)"
         :data-mention-target-type="row.type"
         :data-mention-target-id="row.sequence_id"
         :class="{ 'v-list-item--active': selectedIndex === index }"
@@ -270,7 +270,7 @@ defineExpose({ onKeyDown });
       v-list-subheader.suggestion-list__subheader {{ t('mention_suggestions.comments') }}
       v-list-item(
         v-for="{ row, index } in commentEntries"
-        :key="threadTargetKey(row)"
+        :key="topicTargetKey(row)"
         data-mention-target-type="comment"
         :data-mention-target-id="row.sequence_id"
         :class="{ 'v-list-item--active': selectedIndex === index }"

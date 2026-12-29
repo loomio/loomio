@@ -81,7 +81,7 @@ const {
   suggestionListStyles,
   fetchMentionable,
   updateMentions,
-  thread => suggestionListRef.value?.openThread(thread),
+  topic => suggestionListRef.value?.openTopic(topic),
   searchAllGroups,
   canSearchAllGroups
 );
