@@ -177,7 +177,12 @@ function onClick(e) {
       if (spaRoute && router) {
         e.preventDefault();
         if (router.currentRoute?.value?.fullPath === spaRoute && spaRoute.includes('#')) {
-          const selector = headingSelectorFromHash(spaRoute.slice(spaRoute.indexOf('#')));
+          const currentRoute = router.currentRoute.value;
+          const parsedSeq = parseInt(currentRoute.params?.sequence_id ?? currentRoute.query?.sequence_id);
+          const selector = headingSelectorFromHash(
+            spaRoute.slice(spaRoute.indexOf('#')),
+            Number.isInteger(parsedSeq) ? parsedSeq : 0
+          );
           if (selector) { ScrollService.scrollTo(selector); }
         } else {
           router.push(spaRoute);

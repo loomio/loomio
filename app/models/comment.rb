@@ -101,11 +101,6 @@ class Comment < ApplicationRecord
     super || AnonymousUser.new
   end
 
-  def should_pin
-    return false if body_format != "html"
-    Nokogiri::HTML(self.body).css("h1,h2,h3").length > 0
-  end
-
   def parent_topic_item
     if parent.is_a? Stance
       TopicItem.where(itemable_type: parent_type, itemable_id: parent_id).where('topic_id is not null').first

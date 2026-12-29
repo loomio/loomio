@@ -5,7 +5,7 @@ import Session from '@/shared/services/session';
 import { isLinkableMention } from '@/shared/helpers/mention_suggestions.mjs';
 import MentionThreadTargets from './mention_thread_targets.vue';
 
-const { query, loading, mentions, positionStyles, navigatedUserIndex, showUsername } = defineProps({
+const { query, loading, mentions, positionStyles, navigatedUserIndex, showUsername, canSearchAllGroups } = defineProps({
   query: String,
   loading: Boolean,
   mentions: {
@@ -17,10 +17,14 @@ const { query, loading, mentions, positionStyles, navigatedUserIndex, showUserna
   showUsername: {
     type: Boolean,
     default: false
+  },
+  canSearchAllGroups: {
+    type: Boolean,
+    default: false
   }
 });
 
-const emit = defineEmits(['select-row', 'back']);
+const emit = defineEmits(['select-row', 'back', 'search-all-groups']);
 const { t } = useI18n();
 const currentUser = Session.user();
 const selectedThread = ref(null);
@@ -161,15 +165,28 @@ v-card.suggestion-list(
             span.suggestion-list__meta.ml-2.flex-shrink-0.text-truncate(v-if="linkMetaFor(row)") {{ linkMetaFor(row) }}
             common-icon.ml-1.flex-shrink-0.text-medium-emphasis(name="mdi-chevron-right" size="small")
     v-list(v-else bg-color="surface" density="compact")
-      v-list-item
+      v-list-item(v-if="loading")
         v-progress-circular(
-          v-if="loading"
           indeterminate
           color="primary"
           size="24"
           width="2"
         )
-        span(v-else) {{ t('common.no_results_found') }}
+      template(v-else)
+        v-list-item
+          span.text-medium-emphasis {{ t('common.no_results_found') }}
+        v-list-item(
+          v-if="canSearchAllGroups"
+          data-mention-search-all-groups
+          class="v-list-item--active"
+          role="option"
+          aria-selected="true"
+          @click="emit('search-all-groups')"
+          @mousedown.prevent
+        )
+          v-list-item-title.d-flex.align-center
+            common-icon.mr-2.flex-shrink-0(name="mdi-magnify" size="small")
+            span.text-truncate {{ t('mention_suggestions.show_all_groups_threads') }}
 
     .d-flex.justify-center
       v-progress-linear(v-if="loading" indeterminate color="primary" size="24" width="2")

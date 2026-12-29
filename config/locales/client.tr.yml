@@ -3709,6 +3709,7 @@ tr:
     back: Geri
     notify: Bildir
     link_to: Bağlantı ver
+    show_all_groups_threads: Tüm gruplarınızdaki ileti dizilerini göster
   batch_topics:
     select_thread: İleti dizisini seç
     selected_count: "%{count} seçili"

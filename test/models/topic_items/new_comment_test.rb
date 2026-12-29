@@ -14,8 +14,7 @@ class TopicItems::NewCommentTest < ActiveSupport::TestCase
     comment = Comment.new(parent: @discussion, body: "Another", author: @user)
     assert_difference -> { TopicItem.where(kind: 'new_comment').count }, 1 do
       TopicItems::NewComment.create!(
-        itemable: comment,
-        pinned: comment.should_pin
+        itemable: comment
       )
     end
   end
@@ -37,8 +36,7 @@ class TopicItems::NewCommentTest < ActiveSupport::TestCase
   test "returns an topic_item" do
     comment = Comment.new(parent: @discussion, body: "Yet another", author: @user)
     result = TopicItems::NewComment.create!(
-      itemable: comment,
-      pinned: comment.should_pin
+      itemable: comment
     )
     assert_kind_of TopicItems::NewComment, result
     assert_equal "new_comment", result.kind

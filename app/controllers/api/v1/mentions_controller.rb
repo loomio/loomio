@@ -28,12 +28,25 @@ class Api::V1::MentionsController < Api::V1::RestfulController
     end
 
     org_group_ids = group ? Group.enabled.where(id: group.parent_or_self.id_and_subgroup_ids).pluck(:id) : []
+    expand_all_groups = group.nil? || params[:scope] == 'all_groups'
 
-    mentionable_topics(group, org_group_ids).each do |topic|
+    topic_group_ids = if expand_all_groups
+      (org_group_ids + user_accessible_topic_group_ids).uniq
+    else
+      org_group_ids
+    end
+
+    link_group_ids = if expand_all_groups
+      (org_group_ids + user_accessible_link_group_ids).uniq
+    else
+      org_group_ids
+    end
+
+    mentionable_topics(group, topic_group_ids, org_group_ids: org_group_ids).each do |topic|
       mentionables << topic_mention(topic, group_id)
     end
 
-    mentionable_group_links(group, org_group_ids).each do |linked_group|
+    mentionable_group_links(group, link_group_ids, org_group_ids: org_group_ids).each do |linked_group|
       mentionables << group_link_mention(linked_group, group_id)
     end
 
@@ -79,10 +92,13 @@ class Api::V1::MentionsController < Api::V1::RestfulController
     topicable = target_topic.topicable
     return render json: [], root: false if topicable.nil? || topicable.discarded?
 
-    headings = extract_topic_headings(topicable)
+    headings, heading_sequence_ids = extract_all_topic_headings(target_topic, topicable)
     polls_and_pinned = extract_topic_polls_and_pinned(target_topic)
     covered_sequence_ids = polls_and_pinned.filter_map { |row| row[:sequence_id] }
-    comments = extract_topic_comments(target_topic, excluded_sequence_ids: covered_sequence_ids)
+    comments = extract_topic_comments(
+      target_topic,
+      excluded_sequence_ids: (covered_sequence_ids + heading_sequence_ids).uniq
+    )
 
     render json: headings + polls_and_pinned + comments, root: false
   end
@@ -159,15 +175,42 @@ class Api::V1::MentionsController < Api::V1::RestfulController
     nil
   end
 
-  # Restrict linkable groups to enabled groups in the same organization that
+  # Only verified members' own enabled groups (and subgroups visible to parent
+  # members) are searched when expanding beyond the current org or from a
+  # direct thread, so unrelated public groups on the server are never included.
+  def user_accessible_topic_group_ids
+    return [] unless current_user.email_verified?
+
+    member_group_ids = current_user.groups.enabled.pluck(:id)
+    return [] if member_group_ids.empty?
+
+    parent_visible_ids = Group.enabled
+      .where(parent_id: member_group_ids, parent_members_can_see_discussions: true)
+      .pluck(:id)
+    (member_group_ids + parent_visible_ids).uniq
+  end
+
+  def user_accessible_link_group_ids
+    return [] unless current_user.email_verified?
+
+    member_group_ids = current_user.groups.enabled.pluck(:id)
+    return [] if member_group_ids.empty?
+
+    parent_visible_ids = Group.enabled
+      .where(parent_id: member_group_ids, is_visible_to_parent_members: true)
+      .pluck(:id)
+    (member_group_ids + parent_visible_ids).uniq
+  end
+
+  # Restrict linkable groups to enabled groups in the target scope that
   # current_user can view so private subgroups are never leaked. Filtered in
   # SQL (matching Ability::Group :show) to avoid per-group membership queries.
-  def mentionable_group_links(group, org_group_ids)
-    return [] if group.nil? || org_group_ids.empty?
+  def mentionable_group_links(group, group_ids, org_group_ids: [])
+    return [] if group_ids.empty?
 
-    member_group_ids = current_user.group_ids
+    member_group_ids = current_user.groups.enabled.pluck(:id)
     scope = Group.enabled
-      .where(id: org_group_ids)
+      .where(id: group_ids)
       .includes(:parent)
       .with_attached_logo
     scope = if member_group_ids.any?
@@ -178,7 +221,8 @@ class Api::V1::MentionsController < Api::V1::RestfulController
     else
       scope.where(is_visible_to_public: true)
     end
-    current_group_order = Group.sanitize_sql_array(["CASE WHEN groups.id = ? THEN 0 ELSE 1 END", group.id])
+    current_group_order = group ? Group.sanitize_sql_array(["CASE WHEN groups.id = ? THEN 0 ELSE 1 END", group.id]) : "1"
+    current_org_order = org_group_ids.any? ? Group.sanitize_sql_array(["CASE WHEN groups.id IN (?) THEN 0 ELSE 1 END", org_group_ids]) : "1"
 
     if params_query.present?
       escaped_query = ActiveRecord::Base.sanitize_sql_like(params_query)
@@ -191,12 +235,14 @@ class Api::V1::MentionsController < Api::V1::RestfulController
             "% #{escaped_query}%"
           ])),
           Arel.sql(current_group_order),
+          Arel.sql(current_org_order),
           Arel.sql("groups.parent_id NULLS FIRST"),
           :name
         )
     else
       scope = scope.order(
         Arel.sql(current_group_order),
+        Arel.sql(current_org_order),
         Arel.sql("groups.parent_id NULLS FIRST"),
         :name
       )
@@ -205,18 +251,48 @@ class Api::V1::MentionsController < Api::V1::RestfulController
     scope.limit(15).to_a
   end
 
-  # Restrict thread mentions to enabled groups in the same organization and
-  # filter through TopicQuery.visible_to so guests and subgroup members never
-  # see private threads they cannot access. Direct threads only include
-  # themselves so users can link to headings and items within the thread.
-  def mentionable_topics(group, org_group_ids)
-    unless group
-      return current_topic_only_mention
+  # Restrict thread mentions to enabled groups in the target scope and filter
+  # through TopicQuery.visible_to so guests and subgroup members never see
+  # private threads they cannot access. Direct threads include themselves
+  # alongside threads from all enabled groups the user belongs to.
+  def mentionable_topics(group, group_ids, org_group_ids: [])
+    if group.nil?
+      return direct_context_mentionable_topics(group_ids)
     end
 
-    return [] if org_group_ids.empty?
+    return [] if group_ids.empty?
 
-    topics = TopicQuery.visible_to(user: current_user, group_ids: org_group_ids)
+    query_group_mentionable_topics(group_ids, current_group: group, org_group_ids: org_group_ids)
+  end
+
+  def direct_context_mentionable_topics(group_ids)
+    current = current_topic_only_mention
+    group_topics = group_ids.any? ? query_group_mentionable_topics(group_ids) : []
+    return current if group_topics.empty?
+    return (current + group_topics).first(20) if params_query.blank?
+
+    combined = current + group_topics
+    q_down = params_query.downcase
+    combined.sort_by do |topic|
+      title = topic.topicable&.title.to_s.downcase
+      rank = if title.start_with?(q_down)
+        0
+      elsif title.include?(" #{q_down}")
+        1
+      else
+        2
+      end
+      [
+        rank,
+        @topic && topic.id == @topic.id ? 0 : 1,
+        -(topic.last_activity_at&.to_f || 0.0),
+        -topic.id
+      ]
+    end.first(20)
+  end
+
+  def query_group_mentionable_topics(group_ids, current_group: nil, org_group_ids: [])
+    topics = TopicQuery.visible_to(user: current_user, group_ids: group_ids)
       .joins("LEFT OUTER JOIN discussions ON discussions.id = topics.topicable_id AND topics.topicable_type = 'Discussion' AND discussions.discarded_at IS NULL")
       .joins("LEFT OUTER JOIN polls ON polls.id = topics.topicable_id AND topics.topicable_type = 'Poll' AND polls.discarded_at IS NULL")
       .where("discussions.id IS NOT NULL OR polls.id IS NOT NULL")
@@ -224,7 +300,8 @@ class Api::V1::MentionsController < Api::V1::RestfulController
 
     title_sql = "COALESCE(discussions.title, polls.title)"
     current_topic_order = @topic ? Topic.sanitize_sql_array(["CASE WHEN topics.id = ? THEN 0 ELSE 1 END", @topic.id]) : "1"
-    current_group_order = Topic.sanitize_sql_array(["CASE WHEN topics.group_id = ? THEN 0 ELSE 1 END", group.id])
+    current_group_order = current_group ? Topic.sanitize_sql_array(["CASE WHEN topics.group_id = ? THEN 0 ELSE 1 END", current_group.id]) : "1"
+    current_org_order = org_group_ids.any? ? Topic.sanitize_sql_array(["CASE WHEN topics.group_id IN (?) THEN 0 ELSE 1 END", org_group_ids]) : "1"
 
     if params_query.present?
       escaped_query = ActiveRecord::Base.sanitize_sql_like(params_query)
@@ -238,6 +315,7 @@ class Api::V1::MentionsController < Api::V1::RestfulController
           ])),
           Arel.sql(current_topic_order),
           Arel.sql(current_group_order),
+          Arel.sql(current_org_order),
           Arel.sql("topics.last_activity_at DESC NULLS LAST"),
           id: :desc
         )
@@ -245,6 +323,7 @@ class Api::V1::MentionsController < Api::V1::RestfulController
       topics = topics.order(
         Arel.sql(current_topic_order),
         Arel.sql(current_group_order),
+        Arel.sql(current_org_order),
         Arel.sql("topics.last_activity_at DESC NULLS LAST"),
         id: :desc
       )
@@ -263,76 +342,74 @@ class Api::V1::MentionsController < Api::V1::RestfulController
     topicable.title.to_s.downcase.include?(params_query.downcase) ? [@topic] : []
   end
 
-  BOLD_HEADING_MAX_LENGTH = 80
-  BOLD_HEADING_DISALLOWED_SELECTOR = 'a, img, br, input, table'.freeze
+  def extract_all_topic_headings(target_topic, topicable)
+    q_down = params_query.downcase
+    headings = extract_topic_headings(topicable)
+    excluded_comment_sequence_ids = []
 
-  def standalone_bold_paragraph?(node, root)
-    return false unless node&.name == 'p' && node.parent == root
-    return false if node.at_css(BOLD_HEADING_DISALLOWED_SELECTOR)
+    RichTextHeadings.for_topic_items(target_topic, max_level: 6).each do |entry|
+      item = entry[:topic_item]
+      itemable = entry[:itemable]
+      base_url = topic_item_target_url(target_topic, item.sequence_id)
+      author_name = heading_author_name(item, itemable)
+      item_matched = false
 
-    meaningful = node.children.reject { |child| child.text? && child.text.strip.empty? }
-    return false if meaningful.empty?
-    return false unless meaningful.all? { |child| child.element? && %w[strong b].include?(child.name) }
+      entry[:headings].each do |heading|
+        if q_down.present?
+          matches = heading[:text].downcase.include?(q_down) ||
+            author_name.to_s.downcase.include?(q_down)
+          next unless matches
+        end
 
-    text = node.text.squish
-    return false if text.blank? || text.length > BOLD_HEADING_MAX_LENGTH
-    return false unless text.match?(/[\p{L}\p{N}]/)
-    return false if text.match?(/[.!]\z/)
+        item_matched = true
+        headings << {
+          type: 'heading',
+          id: heading[:id],
+          sequence_id: item.sequence_id,
+          level: heading[:level],
+          name: heading[:text].truncate(120),
+          author_name: author_name,
+          url: "#{base_url}##{heading[:id]}"
+        }
+      end
 
-    true
+      # Exclude heading-bearing comments from the bottom Comments list when
+      # browsing (no query) or when one of their headings already matched.
+      if itemable.is_a?(Comment) && (q_down.blank? || item_matched)
+        excluded_comment_sequence_ids << item.sequence_id
+      end
+    end
+
+    [headings, excluded_comment_sequence_ids]
   end
 
-  def bold_line_heading?(node, root)
-    return false unless standalone_bold_paragraph?(node, root)
+  def heading_author_name(item, itemable)
+    return nil if itemable.is_a?(Poll)
 
-    prev_node = node.previous_element
-    return false if prev_node && standalone_bold_paragraph?(prev_node, root)
-
-    next_node = node.next_element
-    return false if next_node.nil?
-    return false if standalone_bold_paragraph?(next_node, root)
-
-    true
+    name = (itemable.respond_to?(:author_name) ? itemable.author_name : nil) || item.user&.name
+    name.to_s.strip.presence
   end
 
   def extract_topic_headings(topicable)
-    raw_body = topicable.is_a?(Discussion) ? topicable.description : topicable.details
-    format = topicable.is_a?(Discussion) ? topicable.description_format : topicable.details_format
-    extract_rich_text_headings(raw_body, format, topic_mention_url(topicable))
+    raw_body, format = RichTextHeadings.rich_text_for(topicable)
+    extract_rich_text_headings(raw_body, format, topic_mention_url(topicable), sequence_id: 0)
   end
 
-  def extract_rich_text_headings(raw_body, format, base_url)
-    return [] if raw_body.blank?
-
-    html = format == 'md' ? MarkdownService.render_html(raw_body) : raw_body.to_s
-    seen_ids = {}
+  def extract_rich_text_headings(raw_body, format, base_url, sequence_id: nil)
     q_down = params_query.downcase
-    fragment = Nokogiri::HTML::DocumentFragment.parse(html)
-    real_nodes = fragment.css('h1, h2, h3, h4, h5, h6').select { |node| node.text.squish.present? }
-    candidates = if real_nodes.any?
-      real_nodes
-    else
-      fragment.children.select { |node| bold_line_heading?(node, fragment) }
-    end
 
-    candidates.filter_map do |node|
-      level = node.name == 'p' ? 3 : node.name[1].to_i
-      text = node.text.squish
-      next if text.blank?
+    RichTextHeadings.extract(raw_body, format, max_level: 6).filter_map do |heading|
+      next if q_down.present? && !heading[:text].downcase.include?(q_down)
 
-      anchor_id = node['id'].presence || text[0, 60].strip.parameterize
-      next if anchor_id.blank? || seen_ids[anchor_id]
-
-      seen_ids[anchor_id] = true
-      next if q_down.present? && !text.downcase.include?(q_down)
-
-      {
+      row = {
         type: 'heading',
-        id: anchor_id,
-        level: level,
-        name: text.truncate(120),
-        url: "#{base_url}##{anchor_id}"
+        id: heading[:id],
+        level: heading[:level],
+        name: heading[:text].truncate(120),
+        url: "#{base_url}##{heading[:id]}"
       }
+      row[:sequence_id] = sequence_id unless sequence_id.nil?
+      row
     end
   end
 
@@ -393,24 +470,7 @@ class Api::V1::MentionsController < Api::V1::RestfulController
   end
 
   def rich_text_heading_or_excerpt(raw, format = 'html', length: 70)
-    return "" if raw.blank?
-
-    html = format == 'md' ? MarkdownService.render_html(raw) : raw.to_s
-    fragment = Nokogiri::HTML5.fragment(html)
-    fragment.css('script, style').remove
-
-    if (heading = fragment.css('h1, h2, h3').find { |node| node.text.squish.present? })
-      return heading.text.squish.truncate(length, separator: ' ')
-    end
-    if (bold_heading = fragment.children.find { |node| bold_line_heading?(node, fragment) })
-      return bold_heading.text.squish.truncate(length, separator: ' ')
-    end
-
-    fragment.css('h4, h5, h6, p, div, li, br, blockquote, pre, tr, hr').each do |node|
-      node.add_previous_sibling(' ')
-      node.add_next_sibling(' ')
-    end
-    fragment.text.squish.truncate(length, separator: ' ')
+    RichTextHeadings.heading_or_excerpt(raw, format, length: length)
   end
 
   def pinned_item_fallback_title(itemable)

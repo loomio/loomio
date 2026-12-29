@@ -3724,6 +3724,7 @@ da:
     back: Tilbage
     notify: Underret
     link_to: Link til
+    show_all_groups_threads: Vis tråde fra alle dine grupper
   batch_topics:
     select_thread: Vælg tråd
     selected_count: "%{count} valgt"

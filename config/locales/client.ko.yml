@@ -3666,6 +3666,7 @@ ko:
     back: 뒤로
     notify: 알림
     link_to: 링크
+    show_all_groups_threads: 모든 그룹의 스레드 보기
   batch_topics:
     select_thread: 스레드 선택
     selected_count: "%{count}개 선택됨"

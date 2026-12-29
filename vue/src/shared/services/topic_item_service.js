@@ -39,8 +39,10 @@ export default new class TopicItemService {
         menu: true,
         kinds: ['new_comment', 'poll_created'],
         canPerform() {
-          return topic_item.depth === 1 && !topic_item.pinned && !topic_item.model().discardedAt &&
-            TopicItemAbility.canPin(topic_item);
+          const model = topic_item.model();
+          if (!model || model.discardedAt || topic_item.pinned) { return false; }
+          if (!TopicItemAbility.canPin(topic_item)) { return false; }
+          return topic_item.depth === 1 || topic_item.hasHeadings() || Boolean(topic_item.unpinnedAt);
         },
         perform() {
           return openModal({
@@ -54,7 +56,7 @@ export default new class TopicItemService {
         icon: 'mdi-timeline-remove-outline',
         menu: true,
         kinds: ['new_comment', 'poll_created'],
-        canPerform() { return topic_item.pinned && !topic_item.model().discardedAt && TopicItemAbility.canUnpin(topic_item); },
+        canPerform() { return topic_item.inTimeline() && TopicItemAbility.canUnpin(topic_item); },
         perform() { return topic_item.unpin().then(() => Flash.success('activity_card.event_unpinned')); }
       },
 

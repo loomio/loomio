@@ -271,7 +271,7 @@ module Dev::NintiesMoviesHelper
     )
 
     # new_comment
-    TopicItems::NewComment.create!(itemable: create_comment, pinned: create_comment.should_pin)
+    TopicItems::NewComment.create!(itemable: create_comment)
 
     # poll_created
     TopicItems::PollCreated.create!(

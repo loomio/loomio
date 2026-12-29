@@ -3739,6 +3739,7 @@ nl_NL:
     back: Terug
     notify: Melding sturen
     link_to: Link naar
+    show_all_groups_threads: Toon threads uit al je groepen
   batch_topics:
     select_thread: Selecteer thread
     selected_count: "%{count} geselecteerd"

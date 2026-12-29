@@ -110,7 +110,24 @@ export function mentionItemsMatching(items, query) {
 }
 
 export function threadTargetKey(target) {
-  return target.type === 'top' ? 'top' : `${target.type}:${target.id}`;
+  if (target.type === 'top') { return 'top'; }
+  if (target.type === 'heading' && target.sequence_id) {
+    return `heading:${target.sequence_id}:${target.id}`;
+  }
+  return `${target.type}:${target.id}`;
+}
+
+export function userHasOtherOrgs(currentGroup, userGroups = []) {
+  if (!currentGroup || !Array.isArray(userGroups) || !userGroups.length) { return false; }
+
+  const currentOrgId = currentGroup.parentId || currentGroup.id;
+  if (!currentOrgId) { return false; }
+
+  return userGroups.some(group => {
+    if (!group || group.archivedAt) { return false; }
+    const orgId = group.parentId || group.id;
+    return Boolean(orgId && orgId !== currentOrgId);
+  });
 }
 
 export function filterThreadTargets(targets, query) {

@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.2].define(version: 2026_12_23_000000) do
+ActiveRecord::Schema[8.2].define(version: 2026_12_28_100000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -1322,6 +1322,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_23_000000) do
     t.datetime "updated_at"
     t.integer "user_id"
     t.string "tags", default: [], null: false, array: true
+    t.datetime "unpinned_at"
     t.index ["created_at"], name: "index_topic_items_on_created_at"
     t.index ["id", "topic_id"], name: "index_topic_items_on_id_and_topic_id", unique: true
     t.index ["itemable_id", "kind"], name: "index_topic_items_on_itemable_id_and_kind"
@@ -1341,6 +1342,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_23_000000) do
     t.check_constraint "btrim(itemable_type::text) <> ''::text", name: "topic_items_itemable_type_present"
     t.check_constraint "btrim(kind::text) <> ''::text", name: "topic_items_kind_present"
     t.check_constraint "cardinality(tags) = 0 OR kind::text = 'new_discussion'::text AND itemable_type::text = 'Discussion'::text OR kind::text = 'poll_created'::text AND itemable_type::text = 'Poll'::text OR kind::text = 'outcome_created'::text AND itemable_type::text = 'Outcome'::text OR kind::text = 'new_comment'::text AND itemable_type::text = 'Comment'::text", name: "topic_items_tags_supported"
+    t.check_constraint "pinned = false OR unpinned_at IS NULL", name: "topic_items_pinned_not_unpinned"
   end
 
   create_table "topic_readers", id: :serial, force: :cascade do |t|

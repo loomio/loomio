@@ -3742,6 +3742,7 @@ uk:
     back: Назад
     notify: Сповістити
     link_to: Посилання на
+    show_all_groups_threads: Показати теми з усіх ваших груп
   batch_topics:
     select_thread: Вибрати тему
     selected_count: 'Вибрано: %{count}'

@@ -3740,6 +3740,7 @@ it:
     back: Indietro
     notify: Notifica
     link_to: Collega a
+    show_all_groups_threads: Mostra conversazioni da tutti i tuoi gruppi
   batch_topics:
     select_thread: Seleziona conversazione
     selected_count: "%{count} selezionate"

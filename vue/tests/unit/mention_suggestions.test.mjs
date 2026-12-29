@@ -9,7 +9,9 @@ import {
   formatThreadTargetLinkLabel,
   isValidMentionQuery,
   mentionItemKey,
-  mentionItemsMatching
+  mentionItemsMatching,
+  threadTargetKey,
+  userHasOtherOrgs
 } from '../../src/shared/helpers/mention_suggestions.mjs';
 
 test('mentionItemKey uniquely identifies people and threads', () => {
@@ -133,4 +135,24 @@ test('mentionItemsMatching orders people, then threads, then linkable groups', (
     ['thread', 'Operations roadmap'],
     ['group_link', 'Operations']
   ]);
+});
+
+test('threadTargetKey distinguishes headings with the same anchor across different topic items', () => {
+  assert.equal(threadTargetKey({ type: 'top' }), 'top');
+  assert.equal(threadTargetKey({ type: 'heading', id: 'next-steps', sequence_id: 0 }), 'heading:next-steps');
+  assert.equal(threadTargetKey({ type: 'heading', id: 'next-steps', sequence_id: 5 }), 'heading:5:next-steps');
+  assert.equal(threadTargetKey({ type: 'heading', id: 'next-steps', sequence_id: 9 }), 'heading:9:next-steps');
+});
+
+test('userHasOtherOrgs detects whether a user belongs to another enabled organization', () => {
+  const orgA = { id: 1, parentId: null };
+  const subA = { id: 2, parentId: 1 };
+  const orgB = { id: 3, parentId: null };
+  const archivedOrgC = { id: 4, parentId: null, archivedAt: '2026-01-01T00:00:00Z' };
+
+  assert.equal(userHasOtherOrgs(null, [orgA, orgB]), false);
+  assert.equal(userHasOtherOrgs(orgA, [orgA, subA]), false);
+  assert.equal(userHasOtherOrgs(subA, [orgA, subA, archivedOrgC]), false);
+  assert.equal(userHasOtherOrgs(orgA, [orgA, orgB]), true);
+  assert.equal(userHasOtherOrgs(subA, [subA, orgB]), true);
 });

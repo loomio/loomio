@@ -3712,6 +3712,7 @@ fi:
     back: Takaisin
     notify: Ilmoita
     link_to: Linkitä
+    show_all_groups_threads: Näytä ketjut kaikista ryhmistäsi
   batch_topics:
     select_thread: Valitse ketju
     selected_count: "%{count} valittu"

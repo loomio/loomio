@@ -18,8 +18,7 @@ class CommentService
       comment.save!
       Sentry.metrics.count("comment.create", attributes: { parent_type: comment.parent_type })
       topic_item = TopicItems::NewComment.create!(
-        itemable: comment,
-        pinned: comment.should_pin
+        itemable: comment
       )
       MentionNotificationService.create!(
         subject: topic_item,
@@ -58,14 +57,15 @@ class CommentService
   def self.destroy(comment:, actor:)
     actor.ability.authorize!(:destroy, comment)
     Sentry.metrics.count("comment.destroy")
-    topic_id = comment.topic.id
-    comment.topic.with_write_lock do
+    topic = comment.topic
+    topic.with_write_lock do
       actor.ability.authorize! :destroy, comment
       Comment.where(parent_type: 'Comment', parent_id: comment.id)
              .update_all(parent_type: comment.parent_type, parent_id: comment.parent_id)
       comment.destroy!
     end
-    RepairTopicWorker.perform_later(topic_id)
+    RepairTopicWorker.perform_later(topic.id)
+    MessageChannelService.publish_models([ topic.reload ], group_id: topic.group_id)
   end
 
   def self.update(comment:, params:, actor:)

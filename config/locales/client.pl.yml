@@ -3739,6 +3739,7 @@ pl:
     back: Wstecz
     notify: Powiadom
     link_to: Link do
+    show_all_groups_threads: Pokaż wątki ze wszystkich twoich grup
   batch_topics:
     select_thread: Zaznacz wątek
     selected_count: 'Zaznaczono: %{count}'

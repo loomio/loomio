@@ -3757,6 +3757,7 @@ pt_BR:
     back: Voltar
     notify: Notificar
     link_to: Link para
+    show_all_groups_threads: Mostrar conversas de todos os seus grupos
   batch_topics:
     select_thread: Selecionar conversa
     selected_count: "%{count} selecionadas"

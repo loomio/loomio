@@ -3661,6 +3661,7 @@ cs:
     back: Zpět
     notify: Upozornit
     link_to: Odkázat na
+    show_all_groups_threads: Zobrazit vlákna ze všech tvých skupin
   batch_topics:
     select_thread: Vybrat vlákno
     selected_count: 'Vybráno: %{count}'

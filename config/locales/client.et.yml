@@ -3661,6 +3661,7 @@ et:
     back: Tagasi
     notify: Teavita
     link_to: Lingi
+    show_all_groups_threads: Näita lõimi kõigist sinu gruppidest
   batch_topics:
     select_thread: Vali lõim
     selected_count: "%{count} valitud"

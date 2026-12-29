@@ -3757,6 +3757,7 @@ fr:
     back: Retour
     notify: Notifier
     link_to: Lier à
+    show_all_groups_threads: Afficher les fils de tous vos groupes
   batch_topics:
     select_thread: Sélectionner le fil
     selected_count: "%{count} sélectionné(s)"

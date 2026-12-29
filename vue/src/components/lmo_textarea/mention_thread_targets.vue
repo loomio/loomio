@@ -232,6 +232,7 @@ defineExpose({ onKeyDown });
         :key="threadTargetKey(row)"
         data-mention-target-type="heading"
         :data-mention-target-id="row.id"
+        :data-mention-target-sequence-id="row.sequence_id ?? 0"
         :class="{ 'v-list-item--active': selectedIndex === index }"
         :aria-selected="selectedIndex === index"
         role="option"
@@ -241,6 +242,7 @@ defineExpose({ onKeyDown });
         v-list-item-title.d-flex.align-center
           span.suggestion-list__heading-badge.mr-2.flex-shrink-0 {{ `H${row.level}` }}
           span.text-truncate {{ row.name }}
+        v-list-item-subtitle(v-if="row.author_name") {{ row.author_name }}
 
     template(v-if="itemEntries.length")
       v-divider(v-if="topEntries.length || headingEntries.length")

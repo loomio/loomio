@@ -49,6 +49,8 @@ const {
   navigatedUserIndex,
   suggestionListStyles,
   fetchingMentions,
+  canSearchAllGroups,
+  searchAllGroups,
   fetchMentionable,
   updateMentions
 } = useCommonMentioning(modelRef, allowMentionsRef);
@@ -79,7 +81,9 @@ const {
   suggestionListStyles,
   fetchMentionable,
   updateMentions,
-  thread => suggestionListRef.value?.openThread(thread)
+  thread => suggestionListRef.value?.openThread(thread),
+  searchAllGroups,
+  canSearchAllGroups
 );
 
 const {
@@ -229,7 +233,7 @@ div(style="position: relative")
     v-spacer
     v-btn.mr-4(variant="text" size="small" @click="preview = !preview" v-t="previewAction")
     slot(name="actions")
-  suggestion-list(v-if="allowMentions" ref="suggestionListRef" :query="query" :loading="fetchingMentions" :mentions="mentions" :positionStyles="suggestionListStyles" :navigatedUserIndex="navigatedUserIndex" showUsername @select-row="selectRow" @back="focusTextarea")
+  suggestion-list(v-if="allowMentions" ref="suggestionListRef" :query="query" :loading="fetchingMentions" :mentions="mentions" :can-search-all-groups="canSearchAllGroups" :positionStyles="suggestionListStyles" :navigatedUserIndex="navigatedUserIndex" showUsername @select-row="selectRow" @back="focusTextarea" @search-all-groups="searchAllGroups")
 
   files-list(:files="files" v-on:removeFile="removeFile")
 

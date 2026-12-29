@@ -3712,6 +3712,7 @@ sl:
     back: Nazaj
     notify: Obvestite
     link_to: Povezava do
+    show_all_groups_threads: Prikaži niti iz vseh vaših skupin
   batch_topics:
     select_thread: Izberite nit
     selected_count: "%{count} izbranih"

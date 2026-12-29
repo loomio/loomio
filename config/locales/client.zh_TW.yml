@@ -3740,6 +3740,7 @@ zh_TW:
     back: 返回
     notify: 通知
     link_to: 連結至
+    show_all_groups_threads: 顯示所有群組的對話串
   batch_topics:
     select_thread: 選取對話串
     selected_count: 已選取 %{count} 個
