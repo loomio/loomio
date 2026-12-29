@@ -398,6 +398,7 @@ it:
     discussion: Discussione
     user_guide: Guida per l'utente
     people: Persone
+    actions: Azioni
   merge_accounts:
     modal:
       title: Unisci account

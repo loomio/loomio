@@ -389,6 +389,7 @@ ja:
     discussion: 議論
     user_guide: ユーザーガイド
     people: ユーザー
+    actions: 操作
   merge_accounts:
     modal:
       title: アカウントを統合する

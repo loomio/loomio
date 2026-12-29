@@ -390,6 +390,7 @@ pl:
     discussion: Dyskusja
     user_guide: Instrukcja obsługi
     people: Osoby
+    actions: Akcje
   merge_accounts:
     modal:
       title: Połącz konta

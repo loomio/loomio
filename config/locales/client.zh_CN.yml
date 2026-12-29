@@ -415,6 +415,7 @@ zh_CN:
     discussion: 讨论
     user_guide: 用户指南
     people: 人员
+    actions: 操作
   merge_accounts:
     modal:
       title: 合并账户

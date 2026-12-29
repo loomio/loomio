@@ -390,6 +390,7 @@ tr:
     discussion: Tartışma
     user_guide: Kullanıcı kılavuzu
     people: Kişiler
+    actions: İşlemler
   merge_accounts:
     modal:
       title: Hesapları birleştir

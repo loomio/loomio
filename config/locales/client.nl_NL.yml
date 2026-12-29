@@ -390,6 +390,7 @@ nl_NL:
     discussion: Discussie
     user_guide: Gebruikershandleiding
     people: Mensen
+    actions: Acties
   merge_accounts:
     modal:
       title: Accounts samenvoegen

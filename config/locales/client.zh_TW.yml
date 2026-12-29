@@ -391,6 +391,7 @@ zh_TW:
     discussion: 討論
     user_guide: 使用者指南
     people: 人員
+    actions: 操作
   merge_accounts:
     modal:
       title: 合併帳號

@@ -390,6 +390,7 @@ ru:
     discussion: Обсуждение
     user_guide: Руководство пользователя
     people: Люди
+    actions: Действия
   merge_accounts:
     modal:
       title: Объединить аккаунты

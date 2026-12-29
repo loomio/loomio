@@ -390,6 +390,7 @@ ca:
     discussion: Discussió
     user_guide: Guia de l'usuari
     people: Persones
+    actions: Accions
   merge_accounts:
     modal:
       title: Combina comptes

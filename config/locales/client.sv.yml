@@ -390,6 +390,7 @@ sv:
     discussion: Diskussion
     user_guide: Användarhandbok
     people: Personer
+    actions: Åtgärder
   merge_accounts:
     modal:
       title: Slå samman konton

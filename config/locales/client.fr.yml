@@ -398,6 +398,7 @@ fr:
     discussion: Discussion
     user_guide: Guide de l'utilisateur
     people: Personnes
+    actions: Actions
   merge_accounts:
     modal:
       title: Fusionner les comptes

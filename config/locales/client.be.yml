@@ -415,6 +415,7 @@ be:
       label: Фарматаванне
       title: Даведайцеся, як выкарыстоўваць Markdown для фарматавання тэксту
     people: Людзі
+    actions: Дзеянні
   merge_accounts:
     modal:
       title: Аб'яднаць рахункі

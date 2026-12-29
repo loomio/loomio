@@ -390,6 +390,7 @@ fi:
     discussion: Keskustelu
     user_guide: Käyttöopas
     people: Ihmiset
+    actions: Toiminnot
   merge_accounts:
     modal:
       title: Yhdistä tilit

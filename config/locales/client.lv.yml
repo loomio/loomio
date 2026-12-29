@@ -426,6 +426,7 @@ lv:
       label: Formatēšana
       title: Uzzini, kā formatēt tekstu ar Markdown
     people: Cilvēki
+    actions: Darbības
   merge_accounts:
     email_may_belong_to_another_account: Ja šī adrese pieder citam kontam, vari kontus apvienot
     modal:

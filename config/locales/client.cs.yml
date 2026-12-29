@@ -426,6 +426,7 @@ cs:
       label: Formátování
       title: Nauč se formátovat text pomocí Markdownu
     people: Lidé
+    actions: Akce
   merge_accounts:
     email_may_belong_to_another_account: Pokud tato adresa patří jinému účtu, můžeš účty sloučit
     modal:

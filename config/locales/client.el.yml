@@ -390,6 +390,7 @@ el:
     discussion: Συζήτηση
     user_guide: Οδηγός χρήστη
     people: Άτομα
+    actions: Ενέργειες
   merge_accounts:
     modal:
       title: Συγχώνευση λογαριασμών

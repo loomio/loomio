@@ -426,6 +426,7 @@ ko:
       label: 서식
       title: Markdown으로 글 서식을 지정하는 방법을 알아보세요
     people: 사람
+    actions: 작업
   merge_accounts:
     email_may_belong_to_another_account: 이 주소가 다른 계정에 속해 있다면 계정을 통합할 수 있습니다
     modal:

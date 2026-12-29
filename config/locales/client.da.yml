@@ -390,6 +390,7 @@ da:
     discussion: Diskussion
     user_guide: Brugervejledning
     people: Personer
+    actions: Handlinger
   merge_accounts:
     modal:
       title: Flet konti

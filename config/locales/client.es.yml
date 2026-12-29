@@ -390,6 +390,7 @@ es:
     discussion: Discusión
     user_guide: Guía del usuario
     people: Personas
+    actions: Acciones
   merge_accounts:
     modal:
       title: Fusionar cuentas

@@ -426,6 +426,7 @@ nb:
       label: Formatering
       title: Lær å bruke Markdown til å formatere teksten din
     people: Personer
+    actions: Handlinger
   merge_accounts:
     email_may_belong_to_another_account: Hvis denne adressen tilhører en annen konto, kan du slå sammen kontoene
     modal:

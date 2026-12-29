@@ -390,6 +390,7 @@ hr:
     discussion: Rasprava
     user_guide: Vodič za korisnike
     people: Ljudi
+    actions: Radnje
   merge_accounts:
     modal:
       title: Spajanje računa

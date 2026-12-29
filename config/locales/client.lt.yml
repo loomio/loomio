@@ -426,6 +426,7 @@ lt:
       label: Formatavimas
       title: Sužinok, kaip formatuoti tekstą naudojant „Markdown“
     people: Žmonės
+    actions: Veiksmai
   merge_accounts:
     email_may_belong_to_another_account: Jei šis adresas priklauso kitai paskyrai, gali sujungti paskyras
     modal:

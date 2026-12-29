@@ -390,6 +390,7 @@ sl:
     discussion: Razprava
     user_guide: Uporabniški priročnik
     people: Ljudje
+    actions: Dejanja
   merge_accounts:
     modal:
       title: Združite račune
