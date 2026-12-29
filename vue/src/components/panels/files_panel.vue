@@ -267,7 +267,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
 <template lang="pug">
 .files-panel
   .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pt-4.pb-3(
-    :class="{ 'list-toolbar--selecting': canAdminister && selectionMode, 'list-toolbar--aligned': !(canAdminister && selectionMode) && canAdminister && items.length }"
+    :class="{ 'list-toolbar--selecting': canAdminister && selectionMode }"
   )
     batch-bar(
       v-if="canAdminister && selectionMode"
@@ -279,23 +279,22 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
       @clear="clear"
     )
       v-btn.file-batch-bar__delete(
-        v-if="hasSelection"
         size="small"
         variant="text"
         color="error"
-        :disabled="batchBusy"
+        :disabled="batchBusy || !hasSelection"
         @click="openBatchDelete"
       )
         common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
         span {{ t('common.action.delete') }}
 
     template(v-else)
-      batch-select-button(
-        v-if="canAdminister && items.length"
-        :aria-pressed="selectionMode"
-        @click="toggleSelecting"
-      )
       .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
+        batch-select-button(
+          v-if="canAdminister && items.length"
+          :aria-pressed="selectionMode"
+          @click="toggleSelecting"
+        )
         subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
         v-text-field.flex-grow-1(
           :model-value="searchQuery"
@@ -454,11 +453,15 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
 }
 
 @media (hover: hover) {
-  .files-panel__prepend:hover .files-panel__icon-wrap {
+  .files-panel__file:hover .files-panel__icon-wrap,
+  .files-panel__prepend:hover .files-panel__icon-wrap,
+  .files-panel__prepend:focus-visible .files-panel__icon-wrap {
     display: none;
   }
 
-  .files-panel__prepend:hover .files-panel__hover-check {
+  .files-panel__file:hover .files-panel__hover-check,
+  .files-panel__prepend:hover .files-panel__hover-check,
+  .files-panel__prepend:focus-visible .files-panel__hover-check {
     display: flex;
   }
 }

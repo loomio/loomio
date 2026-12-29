@@ -247,12 +247,16 @@ describe('PollCommonPreview and PollPreviewList', () => {
 
     expect(wrapper.find('.poll-batch-bar').exists()).toBe(true);
     expect(wrapper.find('.poll-batch-bar__count').text()).toContain('0 selected');
+    expect(wrapper.find('.poll-batch-bar__remind').attributes('disabled')).toBeDefined();
+    expect(wrapper.find('.poll-batch-bar__close').attributes('disabled')).toBeDefined();
+    expect(wrapper.find('.poll-batch-bar__discard').attributes('disabled')).toBeDefined();
     expect(wrapper.findAll('.poll-common-preview__checkbox').length).toBe(2);
 
     const rows = wrapper.findAll('.poll-common-preview');
     expect(rows[0].attributes('href')).toBeUndefined();
     await rows[0].trigger('click');
     expect(wrapper.find('.poll-batch-bar__count').text()).toContain('1 selected');
+    expect(wrapper.find('.poll-batch-bar__remind').attributes('disabled')).toBeUndefined();
 
     await wrapper.find('.poll-batch-bar__clear').trigger('click');
     expect(wrapper.emitted('update:selecting')?.at(-1)).toEqual([false]);

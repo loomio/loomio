@@ -177,7 +177,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
   template(v-else)
     .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pb-3(
       v-if="unapprovedRequestsByOldestFirst.length > 0"
-      :class="{ 'list-toolbar--selecting': selectionMode, 'list-toolbar--aligned': !selectionMode }"
+      :class="{ 'list-toolbar--selecting': selectionMode }"
     )
       batch-bar(
         v-if="selectionMode"
@@ -189,31 +189,28 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
         @clear="clear"
       )
         v-btn.request-batch-bar__approve(
-          v-if="hasSelection"
           size="small"
           variant="text"
           color="primary"
-          :disabled="batchBusy"
+          :disabled="batchBusy || !hasSelection"
           @click="runApprove"
         )
           common-icon.mr-1(name="mdi-check" size="small" color="currentColor")
           span {{ t('membership_requests_page.approve') }}
 
         v-btn.request-batch-bar__decline(
-          v-if="hasSelection"
           size="small"
           variant="text"
-          :disabled="batchBusy"
+          :disabled="batchBusy || !hasSelection"
           @click="openDecline"
         )
           common-icon.mr-1(name="mdi-close" size="small" color="currentColor")
           span {{ t('membership_requests_page.decline') }}
 
         v-btn.request-batch-bar__ignore(
-          v-if="hasSelection"
           size="small"
           variant="text"
-          :disabled="batchBusy"
+          :disabled="batchBusy || !hasSelection"
           @click="runIgnore"
         )
           common-icon.mr-1(name="mdi-eye-off" size="small" color="currentColor")

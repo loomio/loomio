@@ -139,7 +139,7 @@ component(:is="embedded ? 'div' : 'v-main'")
 
     .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pt-4.pb-3(
       v-if="bookmarks.length > 0 || group"
-      :class="{ 'list-toolbar--selecting': selectionMode, 'list-toolbar--aligned': !selectionMode && bookmarks.length > 0 }"
+      :class="{ 'list-toolbar--selecting': selectionMode }"
     )
       batch-bar(
         v-if="selectionMode"
@@ -151,24 +151,23 @@ component(:is="embedded ? 'div' : 'v-main'")
         @clear="clear"
       )
         v-btn.bookmark-batch-bar__remove(
-          v-if="hasSelection"
           size="small"
           variant="text"
           color="error"
-          :disabled="batchBusy"
+          :disabled="batchBusy || !hasSelection"
           @click="runBatchRemove"
         )
           common-icon.mr-1(name="mdi-bookmark-remove-outline" size="small" color="currentColor")
           span {{ t('batch_bookmarks.remove') }}
 
       template(v-else)
-        batch-select-button(
-          v-if="bookmarks.length > 0"
-          :aria-pressed="selectionMode"
-          @click="toggleSelecting"
-        )
-        .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2(v-if="group")
-          subgroups-filter-menu(:group="group" :selected="subgroupsFilter" @select="subgroupsFilter = $event")
+        .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2
+          batch-select-button(
+            v-if="bookmarks.length > 0"
+            :aria-pressed="selectionMode"
+            @click="toggleSelecting"
+          )
+          subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="subgroupsFilter = $event")
 
     v-card.mb-2(v-if='isLoading && bookmarks.length == 0' variant="flat")
       loading
@@ -256,11 +255,15 @@ component(:is="embedded ? 'div' : 'v-main'")
 }
 
 @media (hover: hover) {
-  .bookmarks-page__prepend:hover .bookmarks-page__icon-wrap {
+  .bookmarks-page__bookmark:hover .bookmarks-page__icon-wrap,
+  .bookmarks-page__prepend:hover .bookmarks-page__icon-wrap,
+  .bookmarks-page__prepend:focus-visible .bookmarks-page__icon-wrap {
     display: none;
   }
 
-  .bookmarks-page__prepend:hover .bookmarks-page__hover-check {
+  .bookmarks-page__bookmark:hover .bookmarks-page__hover-check,
+  .bookmarks-page__prepend:hover .bookmarks-page__hover-check,
+  .bookmarks-page__prepend:focus-visible .bookmarks-page__hover-check {
     display: flex;
   }
 }

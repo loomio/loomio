@@ -160,11 +160,15 @@ v-list-item.poll-common-preview(
 }
 
 @media (hover: hover) {
-  .poll-common-preview__prepend:hover .poll-common-preview__icon-wrap {
+  .poll-common-preview:hover .poll-common-preview__icon-wrap,
+  .poll-common-preview__prepend:hover .poll-common-preview__icon-wrap,
+  .poll-common-preview__prepend:focus-visible .poll-common-preview__icon-wrap {
     display: none;
   }
 
-  .poll-common-preview__prepend:hover .poll-common-preview__hover-check {
+  .poll-common-preview:hover .poll-common-preview__hover-check,
+  .poll-common-preview__prepend:hover .poll-common-preview__hover-check,
+  .poll-common-preview__prepend:focus-visible .poll-common-preview__hover-check {
     display: flex;
   }
 }

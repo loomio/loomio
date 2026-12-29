@@ -59,6 +59,7 @@ for (const [name, votes] of [['pie-chart-40', 2], ['pie-chart-60', 3]]) {
 test('weighted_member_weights', async ({ page, manual: screenshot }) => {
   await page.goto('/dev/setup_manual_all_hands_weighted_voting?view=group');
   await page.locator('.group-page-members-tab').click();
+  await page.locator('.members-panel__select-toggle').click();
   await page.locator('.members-panel__edit-weights').click();
   await expect(page.locator('.member-weights-page')).toContainText(content.base.people.mateo.name);
   await screenshot.captureRegion(

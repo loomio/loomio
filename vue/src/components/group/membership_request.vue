@@ -140,12 +140,14 @@ v-list-item.membership-request(
 
 @media (hover: hover) {
   .membership-request--selectable:hover .membership-request__avatar-wrap,
-  .membership-request__prepend:hover .membership-request__avatar-wrap {
+  .membership-request__prepend:hover .membership-request__avatar-wrap,
+  .membership-request__prepend:focus-visible .membership-request__avatar-wrap {
     display: none;
   }
 
   .membership-request--selectable:hover .membership-request__hover-check,
-  .membership-request__prepend:hover .membership-request__hover-check {
+  .membership-request__prepend:hover .membership-request__hover-check,
+  .membership-request__prepend:focus-visible .membership-request__hover-check {
     display: flex;
   }
 }

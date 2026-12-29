@@ -370,6 +370,89 @@ describe('GroupMembersPanel batch actions', () => {
     expect(wrapper.find('.member-batch-bar__count').text()).toContain('1 selected');
     expect(items[0].props('to')).toBeUndefined();
   });
+
+  it('shows a labeled Actions button and previews disabled actions before any member is selected', async () => {
+    const group = makeGroup();
+    const accepted = makeMembership(group, { id: 101, acceptedAt: new Date('2026-10-01T00:00:00Z') });
+    const pending = makeMembership(group, { id: 102, acceptedAt: null });
+    mocks.group = group;
+    mocks.membershipsById = { 101: accepted, 102: pending };
+    mocks.pageIds = [101, 102];
+    mocks.total = 2;
+
+    wrapper = mount(GroupMembersPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    const actionsBtn = wrapper.find('.members-panel__select-toggle');
+    expect(actionsBtn.exists()).toBe(true);
+    expect(actionsBtn.text()).toContain('Actions');
+    expect(wrapper.find('.members-panel__edit-weights').exists()).toBe(false);
+
+    // Stays visible when search is opened
+    await wrapper.find('.members-panel__search-button').trigger('click');
+    expect(wrapper.find('.members-panel__select-toggle').exists()).toBe(true);
+
+    // Clicking Actions opens the batch bar at 0 selected with disabled action buttons
+    await wrapper.find('.members-panel__select-toggle').trigger('click');
+    expect(wrapper.find('.member-batch-bar').exists()).toBe(true);
+    expect(wrapper.find('.member-batch-bar__count').text()).toContain('0 selected');
+    expect(wrapper.findAll('.members-panel__checkbox').length).toBe(2);
+    expect(wrapper.find('.members-panel__edit-weights').exists()).toBe(true);
+    expect(wrapper.find('.members-panel__edit-weights').attributes('disabled')).toBeUndefined();
+
+    for (const selector of [
+      '.member-batch-bar__resend',
+      '.member-batch-bar__role',
+      '.member-batch-bar__set-title',
+      '.member-batch-bar__delegate',
+      '.member-batch-bar__subgroup',
+      '.member-batch-bar__notification-history',
+      '.member-batch-bar__remove'
+    ]) {
+      const btn = wrapper.find(selector);
+      expect(btn.exists(), `${selector} should be visible at 0 selected`).toBe(true);
+      expect(btn.attributes('disabled'), `${selector} should be disabled at 0 selected`).toBeDefined();
+    }
+
+    // Clicking a disabled action does nothing
+    await wrapper.find('.member-batch-bar__remove').trigger('click');
+    expect(mocks.openModal).not.toHaveBeenCalled();
+
+    // Selecting an accepted member switches to count and enables applicable actions
+    await wrapper.findAll('.members-panel__prepend')[0].trigger('click');
+    expect(wrapper.find('.member-batch-bar__count').text()).toContain('1 selected');
+    expect(wrapper.find('.member-batch-bar__remove').attributes('disabled')).toBeUndefined();
+    expect(wrapper.find('.member-batch-bar__role').attributes('disabled')).toBeUndefined();
+    expect(wrapper.find('.member-batch-bar__resend').exists()).toBe(false);
+    expect(wrapper.find('.members-panel__edit-weights').exists()).toBe(false);
+  });
+
+  it('only previews actions a regular member can perform when Actions is clicked', async () => {
+    const group = makeGroup({ adminsInclude: () => false, moderatorsInclude: () => false, subgroups: () => [] });
+    const selfMembership = makeMembership(group, { id: 101, userId: 1 });
+    const otherMembership = makeMembership(group, { id: 102, userId: 2, inviterId: 99 });
+    mocks.group = group;
+    mocks.membershipsById = { 101: selfMembership, 102: otherMembership };
+    mocks.pageIds = [101, 102];
+    mocks.total = 2;
+
+    wrapper = mount(GroupMembersPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    await wrapper.find('.members-panel__select-toggle').trigger('click');
+    expect(wrapper.find('.member-batch-bar__count').text()).toContain('0 selected');
+    expect(wrapper.find('.member-batch-bar__set-title').attributes('disabled')).toBeDefined();
+    expect(wrapper.find('.member-batch-bar__remove').attributes('disabled')).toBeDefined();
+    expect(wrapper.find('.member-batch-bar__role').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__delegate').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__subgroup').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__notification-history').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__resend').exists()).toBe(false);
+  });
 });
 
 describe('BatchMemberSubgroupForm', () => {

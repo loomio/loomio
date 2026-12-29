@@ -238,15 +238,15 @@ watch(() => [user.id, route.query.q, route.query.type, route.query.group_id, rou
 <template lang="pug">
 .user-threads-panel
   .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pt-4.pb-2(
-    :class="{ 'list-toolbar--selecting': selecting, 'list-toolbar--aligned': !selecting && isLoggedIn && !isSearching && !searchOpen && topics.length }"
+    :class="{ 'list-toolbar--selecting': selecting }"
   )
     .list-toolbar__batch(v-show="selecting" ref="batchBarTarget")
     template(v-if="!selecting")
-      batch-select-button.discussions-panel__select-toggle(
-        v-if="isLoggedIn && !isSearching && !searchOpen && topics.length"
-        @click="selecting = true"
-      )
       .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
+        batch-select-button.discussions-panel__select-toggle(
+          v-if="isLoggedIn && !isSearching && !searchOpen && topics.length"
+          @click="selecting = true"
+        )
         user-groups-filter-menu(
           :groups="groups"
           :selected="isDirectFilter ? 'direct' : selectedGroupId"

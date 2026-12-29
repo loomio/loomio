@@ -138,7 +138,7 @@ component(:is="embedded ? 'div' : 'v-main'")
       groups-cards
 
     .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pb-3(
-      :class="{ 'list-toolbar--selecting': selectionMode, 'list-toolbar--aligned': !selectionMode && people.length > 0 }"
+      :class="{ 'list-toolbar--selecting': selectionMode }"
     )
       batch-bar(
         v-if="selectionMode"
@@ -160,11 +160,11 @@ component(:is="embedded ? 'div' : 'v-main'")
           span {{ t('dashboard_cards.direct_thread') }}
 
       template(v-else)
-        batch-select-button.dashboard-people-page__select-toggle(
-          v-if="people.length > 0"
-          @click="toggleSelecting"
-        )
         .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
+          batch-select-button.dashboard-people-page__select-toggle(
+            v-if="people.length > 0"
+            @click="toggleSelecting"
+          )
           v-text-field.dashboard-people-page__search.flex-grow-1(
             v-model="query"
             :prepend-inner-icon="mdiMagnify"
@@ -277,11 +277,15 @@ component(:is="embedded ? 'div' : 'v-main'")
 }
 
 @media (hover: hover) {
-  .dashboard-people-page__prepend:hover .dashboard-people-page__avatar-wrap {
+  .dashboard-people-page__person:hover .dashboard-people-page__avatar-wrap,
+  .dashboard-people-page__prepend:hover .dashboard-people-page__avatar-wrap,
+  .dashboard-people-page__prepend:focus-visible .dashboard-people-page__avatar-wrap {
     display: none;
   }
 
-  .dashboard-people-page__prepend:hover .dashboard-people-page__hover-check {
+  .dashboard-people-page__person:hover .dashboard-people-page__hover-check,
+  .dashboard-people-page__prepend:hover .dashboard-people-page__hover-check,
+  .dashboard-people-page__prepend:focus-visible .dashboard-people-page__hover-check {
     display: flex;
   }
 }

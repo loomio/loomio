@@ -42,6 +42,35 @@ test('shows the invitation history of an accepted member', async ({ page }) => {
 });
 
 test.describe('as a group admin', () => {
+  test('opens Actions mode with disabled actions and enables them on selection', async ({ page }) => {
+    await page.goto('/dev/setup_group');
+    await openMembers(page);
+
+    const actionsButton = page.locator('.members-panel__select-toggle');
+    await expect(actionsButton).toContainText('Actions');
+
+    // Hovering a member row reveals its checkbox before entering Actions mode.
+    const emilio = member(page, 'Emilio Estevez');
+    await emilio.hover();
+    await expect(emilio.locator('.members-panel__hover-check')).toBeVisible();
+
+    await actionsButton.click();
+    const bar = page.locator('.member-batch-bar');
+    await expect(bar).toBeVisible();
+    await expect(bar.locator('.member-batch-bar__count')).toContainText('0 selected');
+    await expect(bar.locator('.member-batch-bar__role')).toBeDisabled();
+    await expect(bar.locator('.member-batch-bar__set-title')).toBeDisabled();
+    await expect(bar.locator('.member-batch-bar__remove')).toBeDisabled();
+    await expect(bar.locator('.members-panel__edit-weights')).toBeEnabled();
+
+    await emilio.click();
+    await expect(bar.locator('.member-batch-bar__count')).toContainText('1 selected');
+    await expect(bar.locator('.member-batch-bar__role')).toBeEnabled();
+    await expect(bar.locator('.member-batch-bar__set-title')).toBeEnabled();
+    await expect(bar.locator('.member-batch-bar__remove')).toBeEnabled();
+    await expect(bar.locator('.members-panel__edit-weights')).toHaveCount(0);
+  });
+
   test('removes a member', async ({ page, flash }) => {
     await page.goto('/dev/setup_group');
     await openMembers(page);
@@ -85,6 +114,8 @@ test.describe('as a group admin', () => {
   test('edits vote weights', async ({ page, flash }) => {
     await page.goto('/dev/setup_group_with_vote_weights');
     await openMembers(page);
+    await expect(page.locator('.members-panel__edit-weights')).toHaveCount(0);
+    await page.locator('.members-panel__select-toggle').click();
     await page.locator('.members-panel__edit-weights').click();
     const rows = page.locator('.member-weights-page__member');
     const emilio = rows.filter({ hasText: 'emilio@example.com' });

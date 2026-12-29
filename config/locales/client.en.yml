@@ -374,6 +374,7 @@ en:
     copied: Copied to clipboard
     points_abbrev: Each vote worth %{score} points
     total: Total
+    actions: Actions
     action:
       print: Print
       preview: Preview

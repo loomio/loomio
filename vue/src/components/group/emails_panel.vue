@@ -168,7 +168,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
   template(v-else)
     .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pb-3(
       v-if="emails.length > 0"
-      :class="{ 'list-toolbar--selecting': emailSelection.selectionMode.value, 'list-toolbar--aligned': !emailSelection.selectionMode.value }"
+      :class="{ 'list-toolbar--selecting': emailSelection.selectionMode.value }"
     )
       batch-bar(
         v-if="emailSelection.selectionMode.value"
@@ -180,22 +180,21 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
         @clear="emailSelection.clear"
       )
         v-btn.email-batch-bar__approve(
-          v-if="singleEmailSelected"
+          v-if="emailSelection.effectiveCount.value === 0 || singleEmailSelected"
           size="small"
           variant="text"
           color="primary"
-          :disabled="batchBusy"
+          :disabled="batchBusy || !singleEmailSelected"
           @click="openApprove"
         )
           common-icon.mr-1(name="mdi-check" size="small" color="currentColor")
           span {{ t('membership_requests_page.approve') }}
 
         v-btn.email-batch-bar__block(
-          v-if="emailSelection.effectiveCount.value > 0"
           size="small"
           variant="text"
           color="error"
-          :disabled="batchBusy"
+          :disabled="batchBusy || emailSelection.effectiveCount.value === 0"
           @click="openBatchBlock"
         )
           common-icon.mr-1(name="mdi-cancel" size="small" color="currentColor")
@@ -248,7 +247,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
     template(v-if="aliases.length > 0")
       h2.mt-6.mb-3.text-headline-small {{ t('email_to_group.email_aliases') }}
       .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pb-3(
-        :class="{ 'list-toolbar--selecting': aliasSelection.selectionMode.value, 'list-toolbar--aligned': !aliasSelection.selectionMode.value }"
+        :class="{ 'list-toolbar--selecting': aliasSelection.selectionMode.value }"
       )
         batch-bar(
           v-if="aliasSelection.selectionMode.value"
@@ -260,11 +259,10 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
           @clear="aliasSelection.clear"
         )
           v-btn.alias-batch-bar__delete(
-            v-if="aliasSelection.effectiveCount.value > 0"
             size="small"
             variant="text"
             color="error"
-            :disabled="batchBusy"
+            :disabled="batchBusy || aliasSelection.effectiveCount.value === 0"
             @click="runBatchDeleteAliases"
           )
             common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
@@ -360,13 +358,15 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
 @media (hover: hover) {
   .group-emails-panel__email:hover .group-emails-panel__icon-wrap,
   .group-emails-panel__alias:hover .group-emails-panel__icon-wrap,
-  .group-emails-panel__prepend:hover .group-emails-panel__icon-wrap {
+  .group-emails-panel__prepend:hover .group-emails-panel__icon-wrap,
+  .group-emails-panel__prepend:focus-visible .group-emails-panel__icon-wrap {
     display: none;
   }
 
   .group-emails-panel__email:hover .group-emails-panel__hover-check,
   .group-emails-panel__alias:hover .group-emails-panel__hover-check,
-  .group-emails-panel__prepend:hover .group-emails-panel__hover-check {
+  .group-emails-panel__prepend:hover .group-emails-panel__hover-check,
+  .group-emails-panel__prepend:focus-visible .group-emails-panel__hover-check {
     display: flex;
   }
 }

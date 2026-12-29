@@ -299,11 +299,15 @@ v-list-item.topic-preview.topic-preview__link(
 }
 
 @media (hover: hover) {
-  .topic-preview__prepend:hover .topic-preview__avatar-wrap {
+  .topic-preview:hover .topic-preview__avatar-wrap,
+  .topic-preview__prepend:hover .topic-preview__avatar-wrap,
+  .topic-preview__prepend:focus-visible .topic-preview__avatar-wrap {
     display: none;
   }
 
-  .topic-preview__prepend:hover .topic-preview__hover-check {
+  .topic-preview:hover .topic-preview__hover-check,
+  .topic-preview__prepend:hover .topic-preview__hover-check,
+  .topic-preview__prepend:focus-visible .topic-preview__hover-check {
     display: flex;
   }
 }

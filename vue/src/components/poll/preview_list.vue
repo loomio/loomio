@@ -67,22 +67,29 @@ watch(selectionMode, (val) => {
 
 const effectiveScopeLabel = computed(() => props.scopeLabel || t('batch_polls.matching_polls'));
 const hasSelection = computed(() => effectiveCount.value > 0);
+const actionDisabled = computed(() => busy.value || !hasSelection.value);
 
-const canRemind = computed(() =>
-  hasSelection.value &&
-  selectedPageItems.value.length > 0 &&
-  selectedPageItems.value.every(poll => PollAbility.canRemind(poll) && poll.isVotable())
-);
-const canClose = computed(() =>
-  hasSelection.value &&
-  selectedPageItems.value.length > 0 &&
-  selectedPageItems.value.every(poll => PollAbility.canClose(poll))
-);
-const canDiscard = computed(() =>
-  hasSelection.value &&
-  selectedPageItems.value.length > 0 &&
-  selectedPageItems.value.every(poll => PollAbility.canDestroy(poll))
-);
+const canRemind = computed(() => {
+  if (!hasSelection.value) {
+    return props.polls.some(poll => PollAbility.canRemind(poll) && poll.isVotable());
+  }
+  return selectedPageItems.value.length > 0 &&
+    selectedPageItems.value.every(poll => PollAbility.canRemind(poll) && poll.isVotable());
+});
+const canClose = computed(() => {
+  if (!hasSelection.value) {
+    return props.polls.some(poll => PollAbility.canClose(poll));
+  }
+  return selectedPageItems.value.length > 0 &&
+    selectedPageItems.value.every(poll => PollAbility.canClose(poll));
+});
+const canDiscard = computed(() => {
+  if (!hasSelection.value) {
+    return props.polls.some(poll => PollAbility.canDestroy(poll));
+  }
+  return selectedPageItems.value.length > 0 &&
+    selectedPageItems.value.every(poll => PollAbility.canDestroy(poll));
+});
 
 function selectionContext() {
   return {
@@ -95,6 +102,7 @@ function selectionContext() {
 }
 
 function openBatchRemind() {
+  if (!hasSelection.value) { return; }
   openModal({
     component: 'BatchPollRemindForm',
     props: {
@@ -107,6 +115,7 @@ function openBatchRemind() {
 }
 
 function openBatchClose() {
+  if (!hasSelection.value) { return; }
   const payload = buildPayload();
   const count = effectiveCount.value;
   openModal({
@@ -134,6 +143,7 @@ function openBatchClose() {
 }
 
 function openBatchDiscard() {
+  if (!hasSelection.value) { return; }
   const payload = buildPayload();
   const count = effectiveCount.value;
   openModal({
@@ -198,7 +208,7 @@ onBeforeUnmount(() => {
         v-if="canRemind"
         size="small"
         variant="text"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="openBatchRemind"
       )
         common-icon.mr-1(name="mdi-bell-ring-outline" size="small" color="currentColor")
@@ -208,7 +218,7 @@ onBeforeUnmount(() => {
         v-if="canClose"
         size="small"
         variant="text"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="openBatchClose"
       )
         common-icon.mr-1(name="mdi-check-circle" size="small" color="currentColor")
@@ -219,7 +229,7 @@ onBeforeUnmount(() => {
         size="small"
         variant="text"
         color="error"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="openBatchDiscard"
       )
         common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
