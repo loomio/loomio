@@ -3747,6 +3747,7 @@ de:
     back: Zurück
     notify: Benachrichtigen
     link_to: Verlinken
+    show_all_groups_threads: Threads aus allen deinen Gruppen anzeigen
   batch_topics:
     select_thread: Thread auswählen
     selected_count: "%{count} ausgewählt"

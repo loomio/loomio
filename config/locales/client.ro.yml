@@ -3712,6 +3712,7 @@ ro:
     back: Înapoi
     notify: Notifică
     link_to: Link către
+    show_all_groups_threads: Afișează fire din toate grupurile tale
   batch_topics:
     select_thread: Selectează firul
     selected_count: "%{count} selectate"

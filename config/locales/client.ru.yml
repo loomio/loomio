@@ -3712,6 +3712,7 @@ ru:
     back: Назад
     notify: Уведомить
     link_to: Ссылка на
+    show_all_groups_threads: Показать ветки из всех ваших групп
   batch_topics:
     select_thread: Выбрать ветку
     selected_count: 'Выбрано: %{count}'

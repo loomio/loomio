@@ -3711,6 +3711,7 @@ ja:
     back: 戻る
     notify: 通知
     link_to: リンク先
+    show_all_groups_threads: すべてのグループのスレッドを表示
   batch_topics:
     select_thread: スレッドを選択
     selected_count: "%{count} 件を選択中"

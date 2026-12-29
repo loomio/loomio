@@ -3713,6 +3713,7 @@ hr:
     back: Natrag
     notify: Obavijestite
     link_to: Povežite s
+    show_all_groups_threads: Prikaži niti iz svih vaših grupa
   batch_topics:
     select_thread: Odaberite nit
     selected_count: 'Odabrano: %{count}'

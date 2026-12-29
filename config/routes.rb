@@ -286,7 +286,7 @@ Rails.application.routes.draw do
 
       resources :mentions, only: :index do
         get :count, on: :collection
-        get :thread_targets, on: :collection
+        get :topic_targets, on: :collection
         get :group_targets, on: :collection
       end
 
@@ -332,6 +332,7 @@ Rails.application.routes.draw do
         get :comment, on: :collection
         get :position_keys, on: :collection
         get :timeline, on: :collection
+        get :headings, on: :collection
       end
 
       resources :discussions, only: [:show, :create, :update]

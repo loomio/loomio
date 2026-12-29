@@ -283,6 +283,7 @@ en:
     polls_and_pinned: Polls and pinned
     comments: Comments
     back: Back
+    show_all_groups_threads: Show threads from all your groups
   common:
     commercial: Commercial
     nonprofit: Nonprofit

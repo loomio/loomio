@@ -1,4 +1,4 @@
-import { ref, onMounted, unref, nextTick } from 'vue';
+import { ref, computed, watch, onMounted, unref, nextTick } from 'vue';
 import { uniqBy, debounce } from 'lodash-es';
 import Records from '@/shared/services/records';
 import Session from '@/shared/services/session';
@@ -7,10 +7,11 @@ import GroupAbility from '@/shared/abilities/group_ability';
 import getCaretCoordinates from 'textarea-caret';
 import {
   extractMdMentionQuery,
-  formatMarkdownThreadLink,
+  formatMarkdownTopicLink,
   isLinkableMention,
   mentionItemKey,
-  mentionItemsMatching
+  mentionItemsMatching,
+  userHasOtherOrgs
 } from '@/shared/helpers/mention_suggestions.mjs';
 
 export { mentionItemKey, mentionItemsMatching };
@@ -65,15 +66,56 @@ export function mentionNamedIdFor(model) {
   return {};
 }
 
-export function fetchMentionItems(model, query) {
-  return Records.remote.get('mentions', {
-    ...mentionNamedIdFor(model),
-    q: query
-  });
+export function mentionContextGroupFor(model) {
+  if (!model) { return null; }
+
+  if (model.isA?.('comment')) {
+    const topic = model.topic();
+    return topic.groupId ? topic.group() : null;
+  }
+
+  if (model.isA?.('stance', 'outcome')) {
+    const topic = model.poll().topic();
+    return topic.groupId ? topic.group() : null;
+  }
+
+  if (model.topicId) {
+    const topic = model.topic();
+    return topic.groupId ? topic.group() : null;
+  }
+
+  if (model.groupId) {
+    return model.group();
+  }
+
+  if (model.isA?.('group') && model.id) {
+    return model;
+  }
+
+  return null;
 }
 
-export function fetchMentionThreadTargets(topicId, query = '') {
-  return Records.remote.get('mentions/thread_targets', {
+export function canSearchAllGroupsFor(model) {
+  if (!Session.isSignedIn()) { return false; }
+  const currentGroup = mentionContextGroupFor(model);
+  if (!currentGroup) { return false; }
+
+  const user = Session.user();
+  const userGroups = typeof user?.groups === 'function' ? user.groups() : [];
+  return userHasOtherOrgs(currentGroup, userGroups);
+}
+
+export function fetchMentionItems(model, query, { scope } = {}) {
+  const params = {
+    ...mentionNamedIdFor(model),
+    q: query
+  };
+  if (scope) { params.scope = scope; }
+  return Records.remote.get('mentions', params);
+}
+
+export function fetchMentionTopicTargets(topicId, query = '') {
+  return Records.remote.get('mentions/topic_targets', {
     target_topic_id: topicId,
     q: query
   });
@@ -88,6 +130,8 @@ export function fetchMentionGroupTargets(groupId, query = '') {
 
 export function useCommonMentioning(model, allowMentions = true) {
   const mentionsCache = ref([]);
+  const allGroupsCache = ref([]);
+  const allGroupsActive = ref(false);
   const mentions = ref([]);
   const query = ref(null);
   const navigatedUserIndex = ref(0);
@@ -95,13 +139,21 @@ export function useCommonMentioning(model, allowMentions = true) {
   const fetchingMentions = ref(false);
 
   const canMention = () => Boolean(unref(allowMentions) && canMentionFor(model.value));
+  const canSearchAllGroups = computed(() =>
+    Boolean(!allGroupsActive.value && !fetchingMentions.value && query.value && canSearchAllGroupsFor(model.value))
+  );
 
   const fetchMentionableNow = () => {
     if (!canMention()) { return; }
-    if (!query.value && mentionsCache.value.length > 0) { return; }
+    if (!allGroupsActive.value && !query.value && mentionsCache.value.length > 0) { return; }
     fetchingMentions.value = true;
-    fetchMentionItems(model.value, (query.value || '').toLowerCase()).then(rows => {
-      mentionsCache.value = uniqBy(mentionsCache.value.concat(rows), mentionItemKey);
+    const scope = allGroupsActive.value ? 'all_groups' : undefined;
+    fetchMentionItems(model.value, (query.value || '').toLowerCase(), { scope }).then(rows => {
+      if (allGroupsActive.value) {
+        allGroupsCache.value = uniqBy(allGroupsCache.value.concat(rows), mentionItemKey);
+      } else {
+        mentionsCache.value = uniqBy(mentionsCache.value.concat(rows), mentionItemKey);
+      }
       updateMentions();
     }).finally(() => {
       fetchingMentions.value = false;
@@ -110,12 +162,28 @@ export function useCommonMentioning(model, allowMentions = true) {
 
   const fetchMentionable = debounce(fetchMentionableNow, 500);
 
+  const searchAllGroups = () => {
+    if (!canMention()) { return; }
+    allGroupsActive.value = true;
+    allGroupsCache.value = mentionsCache.value.slice();
+    fetchMentionable.cancel();
+    fetchMentionableNow();
+  };
+
   onMounted(() => {
     if (canMention()) { fetchMentionableNow(); }
   });
 
+  watch(query, value => {
+    if (value === null && allGroupsActive.value) {
+      allGroupsActive.value = false;
+      allGroupsCache.value = [];
+    }
+  });
+
   const updateMentions = () => {
-    mentions.value = mentionItemsMatching(mentionsCache.value, query.value);
+    const source = allGroupsActive.value ? allGroupsCache.value : mentionsCache.value;
+    mentions.value = mentionItemsMatching(source, query.value);
     if (navigatedUserIndex.value >= mentions.value.length) {
       navigatedUserIndex.value = Math.max(0, mentions.value.length - 1);
     }
@@ -128,12 +196,14 @@ export function useCommonMentioning(model, allowMentions = true) {
     navigatedUserIndex,
     suggestionListStyles,
     fetchingMentions,
+    canSearchAllGroups,
+    searchAllGroups,
     fetchMentionable,
     updateMentions
   };
 }
 
-export function useMdMentioning(model, field, textarea, query, mentions, navigatedUserIndex, suggestionListStyles, fetchMentionable, updateMentions, onOpenThread = null) {
+export function useMdMentioning(model, field, textarea, query, mentions, navigatedUserIndex, suggestionListStyles, fetchMentionable, updateMentions, onOpenTopic = null, onSearchAllGroups = null, canSearchAllGroups = null) {
   let lastSelectionStart = null;
 
   const onKeyUp = (event) => {
@@ -187,19 +257,22 @@ export function useMdMentioning(model, field, textarea, query, mentions, navigat
       let item;
       if (item = mentions.value[navigatedUserIndex.value]) {
         event.preventDefault();
-        if (isLinkableMention(item) && onOpenThread) {
-          onOpenThread(item);
+        if (isLinkableMention(item) && onOpenTopic) {
+          onOpenTopic(item);
         } else {
           selectRow(item);
           query.value = null;
         }
+      } else if (onSearchAllGroups && unref(canSearchAllGroups)) {
+        event.preventDefault();
+        onSearchAllGroups();
       }
     }
   };
 
   const selectRow = (item) => {
-    if (isLinkableMention(item) && !item.resolved && onOpenThread) {
-      onOpenThread(item);
+    if (isLinkableMention(item) && !item.resolved && onOpenTopic) {
+      onOpenTopic(item);
       return;
     }
 
@@ -211,9 +284,9 @@ export function useMdMentioning(model, field, textarea, query, mentions, navigat
     let inserted;
 
     if (isLinkableMention(item)) {
-      // Replace the leading "@" as well so the thread or group is inserted as a plain Markdown link.
+      // Replace the leading "@" as well so the topic or group is inserted as a plain Markdown link.
       beforeText = currentValue.slice(0, selectionStart - activeQuery.length - 1);
-      inserted = formatMarkdownThreadLink(item.name, item.url);
+      inserted = formatMarkdownTopicLink(item.name, item.url);
     } else {
       beforeText = currentValue.slice(0, selectionStart - activeQuery.length);
       inserted = item.handle;

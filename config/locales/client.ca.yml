@@ -3739,6 +3739,7 @@ ca:
     back: Enrere
     notify: Notifica
     link_to: Enllaça a
+    show_all_groups_threads: Mostra fils de tots els teus grups
   batch_topics:
     select_thread: Selecciona el fil
     selected_count: "%{count} seleccionats"

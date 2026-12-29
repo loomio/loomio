@@ -3731,6 +3731,7 @@ he:
     back: חזרה
     notify: שליחת התראה
     link_to: קישור אל
+    show_all_groups_threads: הצגת שרשורים מכל הקבוצות
   batch_topics:
     select_thread: בחירת שרשור
     selected_count: נבחרו %{count}

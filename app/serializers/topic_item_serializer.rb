@@ -1,7 +1,7 @@
 class TopicItemSerializer < ApplicationSerializer
   attributes :id, :sequence_id, :position, :depth, :child_count, :kind,
     :topic_id, :created_at, :itemable_id, :itemable_type,
-    :pinned, :pinned_title, :parent_id, :actor_id, :position_key, :change_note, :tags
+    :pinned, :pinned_title, :unpinned_at, :parent_id, :actor_id, :position_key, :change_note, :tags
 
   has_one :actor, serializer: AuthorSerializer, root: :users
   has_one :topic, serializer: TopicSerializer, root: :topics

@@ -1,6 +1,7 @@
 <script setup lang="js">
 import ThreadTags from '@/components/tags/thread_tags.vue';
 import EventBus      from '@/shared/services/event_bus';
+import RangeSet      from '@/shared/services/range_set';
 import Records       from '@/shared/services/records';
 import TopicService  from '@/shared/services/topic_service';
 import LmoUrlService from '@/shared/services/lmo_url_service';
@@ -11,7 +12,7 @@ import { colorIsTransparent } from '@/shared/helpers/color.mjs';
 import { extractHeadings, resolvePinnedTitle } from '@/shared/helpers/extract_headings.mjs';
 import { headingSelectorFromHash } from '@/shared/helpers/internal_spa_route.mjs';
 import { notificationCatchUpTitleKey } from '@/shared/helpers/notification_volume_options';
-import { ref, computed, onMounted, onUnmounted } from 'vue';
+import { ref, computed, watch, onMounted, onUnmounted } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useRoute } from 'vue-router';
 import { useDisplay, useTheme } from 'vuetify';
@@ -41,6 +42,42 @@ const theme = useTheme();
 
 const open        = ref(null);
 const deviceNotificationsAvailable = ref(false);
+const remoteItemHeadings = ref([]);
+let headingsRequestId = 0;
+
+function fetchRemoteItemHeadings() {
+  if (!props.topic?.id) { return; }
+  const requestId = ++headingsRequestId;
+  Records.remote.get('topic_items/headings', { topic_id: props.topic.id })
+    .then(rows => {
+      if (requestId !== headingsRequestId) { return; }
+      remoteItemHeadings.value = Array.isArray(rows) ? rows : [];
+    })
+    .catch(() => {});
+}
+
+// Refresh server-fetched headings when items are moved or permanently
+// destroyed (shrinking or shifting topic ranges), without re-fetching on
+// ordinary single new comments that already arrive in Records.topicItems.
+watch(
+  () => ({
+    itemsCount: props.topic?.itemsCount ?? 0,
+    rangesKey: RangeSet.serialize(props.topic?.ranges || []),
+    lastSeq: props.topic?.lastSequenceId?.() ?? 0
+  }),
+  (next, prev) => {
+    if (!prev) { return; }
+    if (next.itemsCount === prev.itemsCount && next.rangesKey === prev.rangesKey) { return; }
+
+    const isSimpleAppend = next.itemsCount === prev.itemsCount + 1 && next.lastSeq > prev.lastSeq;
+    const remoteRemoved = (props.topic?.ranges?.length > 0) &&
+      remoteItemHeadings.value.some(entry => !RangeSet.includesValue(props.topic.ranges, entry.sequence_id));
+
+    if (!isSimpleAppend || remoteRemoved) {
+      fetchRemoteItemHeadings();
+    }
+  }
+);
 const topicActions = computed(() => TopicService.actions(props.topic));
 const topicable = computed(() => props.topic?.topicable?.() || null);
 const baseUrl = computed(() => (topicable.value ? LmoUrlService.route({ model: topicable.value }) : ''));
@@ -56,28 +93,103 @@ function extractModelHeadings(model, field) {
   return extractHeadings(body, format, { maxLevel: 3 });
 }
 
+function topicItemHeadings(topic_item, model) {
+  if (!model) { return []; }
+  if (topic_item.kind === 'new_comment') { return extractModelHeadings(model, 'body'); }
+  if (topic_item.kind === 'poll_created') { return extractModelHeadings(model, 'details'); }
+  if (topic_item.kind === 'outcome_created') { return extractModelHeadings(model, 'statement'); }
+  return [];
+}
+
 const contextHeadings = computed(() =>
   extractModelHeadings(topicable.value, props.topic?.topicableType === 'Poll' ? 'details' : 'description')
 );
-const pinnedItems = computed(() =>
-  Records.topicItems.collection.chain()
-    .find({ topicId: props.topic.id, pinned: true })
+
+function avatarUserFor(actor) {
+  if (!actor) { return null; }
+  return {
+    id: actor.id,
+    name: actor.name,
+    thumbUrl: actor.thumb_url,
+    avatarKind: actor.avatar_kind || 'initials',
+    avatarInitials: actor.avatar_initials || (actor.name || '').slice(0, 2).toUpperCase()
+  };
+}
+
+// Combine locally loaded items (reactive to live edits, new comments,
+// pin/unpin changes, and translations) with server-fetched headings for
+// unloaded items. For comments/outcomes with headings, the first heading acts
+// as the item's title unless overridden by a custom pinned_title; remaining
+// headings nest underneath. Items with unpinned_at stay hidden from Jump-to.
+const timelineEntries = computed(() => {
+  const localItems = Records.topicItems.collection.chain()
+    .find({ topicId: props.topic.id })
     .simplesort('positionKey')
     .data()
-    .filter(e => !e.model()?.discardedAt)
-    .map(topic_item => {
-      const model = topic_item.model();
-      const isPoll = topic_item.kind === 'poll_created';
-      const poll = isPoll ? model.poll() : null;
-      return {
+    .filter(item => item.sequenceId > 0);
+
+  const loadedIds = new Set();
+  const entries = [];
+
+  for (const topic_item of localItems) {
+    const model = topic_item.model();
+    if (!model) { continue; }
+    loadedIds.add(topic_item.id);
+    if (model.discardedAt || topic_item.unpinnedAt) { continue; }
+
+    const extracted = topicItemHeadings(topic_item, model);
+    const isPinned = Boolean(topic_item.pinned);
+    if (!isPinned && !extracted.length) { continue; }
+
+    const isPoll = topic_item.kind === 'poll_created';
+    const poll = isPoll ? model.poll() : null;
+    const user = !isPoll && topic_item.actor() || null;
+
+    if (isPinned) {
+      const title = resolvePinnedTitle(topic_item.pinnedTitle, model, topic_item.actor()?.name || '');
+      const usesFirstHeading = !isPoll && extracted.length > 0 && extracted[0].text === title;
+      entries.push({
         key: topic_item.positionKey,
         sequenceId: topic_item.sequenceId,
-        title: resolvePinnedTitle(topic_item.pinnedTitle, model, topic_item.actor()?.name || ''),
+        headingId: usesFirstHeading ? extracted[0].id : null,
+        title,
         poll,
-        user: !isPoll && topic_item.actor() || null
-      };
-    })
-);
+        user,
+        headings: usesFirstHeading ? extracted.slice(1) : extracted
+      });
+    } else {
+      entries.push({
+        key: topic_item.positionKey,
+        sequenceId: topic_item.sequenceId,
+        headingId: extracted[0].id,
+        title: extracted[0].text,
+        poll,
+        user,
+        headings: extracted.slice(1)
+      });
+    }
+  }
+
+  const topicRanges = props.topic?.ranges;
+  const hasTopicRanges = Array.isArray(topicRanges) && topicRanges.length > 0;
+
+  for (const remote of remoteItemHeadings.value) {
+    if (loadedIds.has(remote.id)) { continue; }
+    if (!remote.headings?.length) { continue; }
+    if (hasTopicRanges && !RangeSet.includesValue(topicRanges, remote.sequence_id)) { continue; }
+    entries.push({
+      key: remote.position_key,
+      sequenceId: remote.sequence_id,
+      headingId: remote.headings[0].id,
+      title: remote.headings[0].text,
+      poll: null,
+      user: avatarUserFor(remote.actor),
+      headings: remote.headings.slice(1)
+    });
+  }
+
+  return entries.sort((a, b) => String(a.key).localeCompare(String(b.key)));
+});
 
 const selectedSequenceId = computed(() => {
   const p = parseInt(route.params.sequence_id);
@@ -200,6 +312,8 @@ onMounted(() => {
       per: 200
     }
   });
+
+  fetchRemoteItemHeadings();
 });
 </script>
 
@@ -223,8 +337,8 @@ v-navigation-drawer.lmo-no-print.disable-select.topic-sidebar(v-if="topic" v-mod
     .topic-nav__headings(v-if="contextHeadings.length")
       v-list-item.topic-nav__heading(
         v-for="heading in contextHeadings"
-        :key="heading.id"
-        :value="'toc-heading-' + heading.id"
+        :key="`0-${heading.id}`"
+        :value="`toc-heading-0-${heading.id}`"
         :to="`${baseUrl}#${heading.id}`"
         :active="isHeadingActive(heading.id, 0)"
         color="info"
@@ -233,22 +347,34 @@ v-navigation-drawer.lmo-no-print.disable-select.topic-sidebar(v-if="topic" v-mod
         template(v-slot:prepend)
           span.topic-nav__heading-prepend(aria-hidden="true")
         v-list-item-title.topic-nav__heading-title {{ heading.text }}
-    v-list-item.topic-nav__pinned(
-      v-for="item in pinnedItems"
-      :key="item.key"
-      :class="{ 'topic-nav__pinned--comment': !item.poll }"
-      color="info"
-      :value="'toc-pinned-' + item.key"
-      :title="item.title"
-      :to="`${baseUrl}/${item.sequenceId}`"
-      :active="isPinnedActive(item.sequenceId)"
-      @click="onPinnedClick(item.sequenceId)"
-    )
-      template(v-slot:prepend)
-        poll-common-icon-panel(v-if="item.poll && item.poll.showResults()" :poll="item.poll" show-my-stance :size="24" :stanceSize="12")
-        v-icon(v-else-if="item.user")
-          user-avatar(:user="item.user" :size="24" no-link)
-        v-icon(v-else) mdi-pin-outline
+    template(v-for="item in timelineEntries" :key="item.key")
+      v-list-item.topic-nav__pinned(
+        :class="{ 'topic-nav__pinned--comment': !item.poll }"
+        color="info"
+        :value="'toc-pinned-' + item.key"
+        :title="item.title"
+        :to="item.headingId ? `${baseUrl}/${item.sequenceId}#${item.headingId}` : `${baseUrl}/${item.sequenceId}`"
+        :active="item.headingId ? isHeadingActive(item.headingId, item.sequenceId) : isPinnedActive(item.sequenceId)"
+        @click="item.headingId ? onHeadingClick(item.headingId, item.sequenceId) : onPinnedClick(item.sequenceId)"
+      )
+        template(v-slot:prepend)
+          poll-common-icon-panel(v-if="item.poll && item.poll.showResults()" :poll="item.poll" show-my-stance :size="24" :stanceSize="12")
+          v-icon(v-else-if="item.user")
+            user-avatar(:user="item.user" :size="24" no-link)
+          v-icon(v-else) mdi-pin-outline
+      .topic-nav__headings(v-if="item.headings.length")
+        v-list-item.topic-nav__heading(
+          v-for="heading in item.headings"
+          :key="`${item.sequenceId}-${heading.id}`"
+          :value="`toc-heading-${item.sequenceId}-${heading.id}`"
+          :to="`${baseUrl}/${item.sequenceId}#${heading.id}`"
+          :active="isHeadingActive(heading.id, item.sequenceId)"
+          color="info"
+          @click="onHeadingClick(heading.id, item.sequenceId)"
+        )
+          template(v-slot:prepend)
+            span.topic-nav__heading-prepend(aria-hidden="true")
+          v-list-item-title.topic-nav__heading-title {{ heading.text }}
     v-list-item(
       v-if="loader.firstUnreadSequenceId()"
       color="info"

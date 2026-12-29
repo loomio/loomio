@@ -3661,6 +3661,7 @@ lt:
     back: Atgal
     notify: Pranešti
     link_to: Nuoroda į
+    show_all_groups_threads: Rodyti gijas iš visų tavo grupių
   batch_topics:
     select_thread: Pasirinkti giją
     selected_count: 'Pasirinkta: %{count}'

@@ -482,4 +482,92 @@ class Api::V1::TopicItemsControllerTest < ActionController::TestCase
     get :index, params: { discussion_id: @discussion.id, topic_reader_token: reader.token }, format: :json
     assert_response :success
   end
+
+  # -- Topic item headings for Jump-to TOC --
+
+  test "headings requires topic show authorization and allows logged out access on public topics" do
+    get :headings, params: { topic_id: @discussion.topic_id }, format: :json
+    assert_response :forbidden
+
+    sign_in users(:alien)
+    get :headings, params: { topic_id: @discussion.topic_id }, format: :json
+    assert_response :forbidden
+
+    sign_out users(:alien)
+    get :headings, params: { topic_id: @public_discussion.topic_id }, format: :json
+    assert_response :success
+    assert_kind_of Array, JSON.parse(response.body)
+  end
+
+  test "headings returns h1-h3 and bold-line headings from non-root topic_items in timeline order" do
+    sign_in @user
+    @discussion.topic.update!(polls_one_at_a_time: false)
+
+    comment_with_headings = CommentService.create(
+      comment: Comment.new(
+        parent: @discussion,
+        body: "<h2>Meeting Notes</h2><p>Summary.</p><h3>Action Items</h3><h4>Ignored H4</h4>",
+        body_format: "html"
+      ),
+      actor: @user
+    )
+    comment_item = @discussion.topic.items.find_by!(itemable: comment_with_headings)
+
+    CommentService.create(
+      comment: Comment.new(parent: @discussion, body: "<p>Plain comment without headings.</p>", body_format: "html"),
+      actor: @user
+    )
+
+    discarded_comment = CommentService.create(
+      comment: Comment.new(parent: @discussion, body: "<h2>Deleted Section</h2><p>Gone.</p>", body_format: "html"),
+      actor: @user
+    )
+    discarded_comment.discard!
+
+    poll = PollService.create(
+      params: {
+        title: "Decision poll",
+        details: "<p><strong>Voting Rules</strong></p><p>Majority wins.</p>",
+        details_format: "html",
+        poll_type: "proposal",
+        opening_at: Time.current,
+        closing_at: 2.days.from_now,
+        topic_id: @discussion.topic_id
+      },
+      actor: @admin
+    )
+
+    get :headings, params: { topic_id: @discussion.topic_id }, format: :json
+    assert_response :success
+
+    entries = JSON.parse(response.body)
+    assert_equal [comment_item.sequence_id, poll.created_topic_item.sequence_id], entries.map { |e| e["sequence_id"] }
+    assert_equal ["Meeting Notes", "Action Items"], entries[0]["headings"].map { |h| h["text"] }
+    assert_equal ["meeting-notes", "action-items"], entries[0]["headings"].map { |h| h["id"] }
+    assert_equal @user.name, entries[0].dig("actor", "name")
+    assert_equal ["Voting Rules"], entries[1]["headings"].map { |h| h["text"] }
+    assert_equal ["voting-rules"], entries[1]["headings"].map { |h| h["id"] }
+    assert_nil entries[1]["actor"]
+
+    # Unpinning sets unpinned_at and hides the item from Jump-to headings; re-pinning clears unpinned_at
+    sign_in @admin
+    patch :unpin, params: { id: comment_item.id }, format: :json
+    assert_response :success
+    assert_not_nil comment_item.reload.unpinned_at
+    assert_equal false, comment_item.pinned
+
+    get :headings, params: { topic_id: @discussion.topic_id }, format: :json
+    assert_response :success
+    assert_equal [poll.created_topic_item.sequence_id], JSON.parse(response.body).map { |e| e["sequence_id"] }
+
+    patch :pin, params: { id: comment_item.id, pinned_title: "Custom Notes Title" }, format: :json
+    assert_response :success
+    assert_nil comment_item.reload.unpinned_at
+    assert_equal true, comment_item.pinned
+    assert_equal "Custom Notes Title", comment_item.pinned_title
+
+    get :headings, params: { topic_id: @discussion.topic_id }, format: :json
+    assert_response :success
+    assert_equal [comment_item.sequence_id, poll.created_topic_item.sequence_id], JSON.parse(response.body).map { |e| e["sequence_id"] }
+  end
 end

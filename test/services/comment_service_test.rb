@@ -451,9 +451,23 @@ class CommentServiceTest < ActiveSupport::TestCase
     )
     CommentService.create(comment: comment, actor: @user)
 
-    assert_difference "Comment.count", -1 do
-      CommentService.destroy(comment: comment, actor: @user)
+    published = []
+    original_publish = MessageChannelService.method(:publish_models)
+    MessageChannelService.define_singleton_method(:publish_models) do |models, **kwargs|
+      published << [models, kwargs]
+      original_publish.call(models, **kwargs)
     end
+
+    begin
+      assert_difference "Comment.count", -1 do
+        CommentService.destroy(comment: comment, actor: @user)
+      end
+    ensure
+      MessageChannelService.define_singleton_method(:publish_models, original_publish)
+    end
+
+    assert_equal [@discussion.topic], published.last.first
+    assert_equal @discussion.group_id, published.last.last[:group_id]
   end
 
   test "destroying an topic_item reparents its timeline children" do

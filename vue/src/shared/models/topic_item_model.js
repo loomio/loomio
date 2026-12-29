@@ -1,7 +1,7 @@
 import BaseModel from '@/shared/record_store/base_model';
 import { I18n } from '@/i18n';
 import Records from '@/shared/services/records';
-import { suggestPinnedTitle } from '@/shared/helpers/extract_headings.mjs';
+import { extractHeadings, suggestPinnedTitle } from '@/shared/helpers/extract_headings.mjs';
 
 export default class TopicItemModel extends BaseModel {
   static singular = 'topicItem';
@@ -23,6 +23,7 @@ export default class TopicItemModel extends BaseModel {
   defaultValues() {
     return {
       pinned: false,
+      unpinnedAt: null,
       tags: [],
       itemableId: null,
       itemableType: null,
@@ -94,6 +95,28 @@ export default class TopicItemModel extends BaseModel {
   }
 
   unpin() { return Records.topicItems.remote.patchMember(this.id, 'unpin'); }
+
+  headings(maxLevel = 3) {
+    const model = this.model();
+    if (!model || model.discardedAt) { return []; }
+    const field = this.kind === 'new_comment'
+      ? 'body'
+      : (this.kind === 'poll_created' ? 'details' : (this.kind === 'outcome_created' ? 'statement' : null));
+    if (!field) { return []; }
+    const format = model[`${field}Format`] || 'html';
+    const body = model.translationId ? model.translation()?.fields?.[field] : model[field];
+    return extractHeadings(body, format, { maxLevel });
+  }
+
+  hasHeadings() {
+    return this.headings(3).length > 0;
+  }
+
+  inTimeline() {
+    const model = this.model();
+    if (!model || model.discardedAt || this.unpinnedAt) { return false; }
+    return Boolean(this.pinned || this.hasHeadings());
+  }
 
   isSelectedForMove() {
     const topic = this.topic();

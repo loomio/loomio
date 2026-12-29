@@ -275,7 +275,7 @@ test.describe('mentions', () => {
     await page.goto('/dev/setup_forkable_discussion');
     await editor(commentForm(page)).pressSequentially('See @waking up');
     await expect(page.locator('.suggestion-list .suggestion-list__subheader')).toContainText(['Link to']);
-    await page.locator('.suggestion-list [data-mention-thread-key]', { hasText: 'Waking Up in Reno' }).click();
+    await page.locator('.suggestion-list [data-mention-topic-key]', { hasText: 'Waking Up in Reno' }).click();
     await page.locator('.suggestion-list [data-mention-target-type="top"]').click();
     await expect(mentionCount(page)).toHaveCount(0);
     await commentForm(page).locator('.comment-form__submit-button').click();
@@ -290,7 +290,7 @@ test.describe('mentions', () => {
   test('mentioning a comment within the current thread inserts a deep link', async ({ page }) => {
     await page.goto('/dev/setup_forkable_discussion');
     await editor(commentForm(page)).pressSequentially('Refer to @what star');
-    await page.locator('.suggestion-list [data-mention-thread-key]', { hasText: 'What star sign are you?' }).click();
+    await page.locator('.suggestion-list [data-mention-topic-key]', { hasText: 'What star sign are you?' }).click();
     await page.locator('.suggestion-list .suggestion-list__filter').fill('off-topic');
     await page.locator('.suggestion-list [data-mention-target-type="comment"]', { hasText: 'off-topic' }).first().click();
     await expect(mentionCount(page)).toHaveCount(0);
@@ -307,7 +307,7 @@ test.describe('mentions', () => {
     await page.locator('.html-editor__expand').click();
     await page.locator('.e2e-markdown-btn').click();
     await input.pressSequentially('See @waking up');
-    await page.locator('.suggestion-list [data-mention-thread-key]', { hasText: 'Waking Up in Reno' }).click();
+    await page.locator('.suggestion-list [data-mention-topic-key]', { hasText: 'Waking Up in Reno' }).click();
     await page.locator('.suggestion-list [data-mention-target-type="top"]').click();
     await expect(mentionCount(page)).toHaveCount(0);
     await commentForm(page).locator('.comment-form__submit-button').click();

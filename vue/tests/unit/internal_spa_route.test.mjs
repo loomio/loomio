@@ -42,7 +42,7 @@ test('headingSelectorFromHash builds a context-first selector and handles empty 
   assert.equal(headingSelectorFromHash(''), null);
   assert.equal(headingSelectorFromHash('#'), null);
   assert.equal(headingSelectorFromHash('#timeline'), '.sequenceId-0 #timeline, #timeline');
-  assert.equal(headingSelectorFromHash('#timeline', 5), '.sequenceId-5 #timeline, #timeline');
+  assert.equal(headingSelectorFromHash('#timeline', 5), '.sequenceId-5 #timeline');
   assert.equal(headingSelectorFromHash('#handbook', '.group-page__description'), '.group-page__description #handbook, #handbook');
   assert.equal(headingSelectorFromHash('#next%20steps'), '.sequenceId-0 #next\\ steps, #next\\ steps');
 });

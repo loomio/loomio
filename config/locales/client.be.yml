@@ -3614,6 +3614,7 @@ be:
     back: Назад
     notify: Апавясціць
     link_to: Спасылка на
+    show_all_groups_threads: Паказаць тэмы з усіх вашых груп
   batch_topics:
     select_thread: Выбраць тэму
     selected_count: 'Выбрана: %{count}'

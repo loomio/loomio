@@ -3748,6 +3748,7 @@ es:
     back: Atrás
     notify: Notificar
     link_to: Enlazar a
+    show_all_groups_threads: Mostrar hilos de todos tus grupos
   batch_topics:
     select_thread: Seleccionar hilo
     selected_count: "%{count} seleccionados"

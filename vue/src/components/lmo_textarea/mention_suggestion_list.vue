@@ -3,9 +3,9 @@ import { computed, nextTick, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import Session from '@/shared/services/session';
 import { isLinkableMention } from '@/shared/helpers/mention_suggestions.mjs';
-import MentionThreadTargets from './mention_thread_targets.vue';
+import MentionTopicTargets from './mention_topic_targets.vue';
 
-const { command, editor, items, loading, query } = defineProps({
+const { command, editor, items, loading, query, canSearchAllGroups, onSearchAllGroups } = defineProps({
   command: {
     type: Function,
     required: true
@@ -16,13 +16,18 @@ const { command, editor, items, loading, query } = defineProps({
     required: true
   },
   loading: Boolean,
-  query: String
+  query: String,
+  canSearchAllGroups: {
+    type: Boolean,
+    default: false
+  },
+  onSearchAllGroups: Function
 });
 
 const { t } = useI18n();
 const currentUser = Session.user();
 const selectedIndex = ref(0);
-const selectedThread = ref(null);
+const selectedTopic = ref(null);
 const listRef = ref(null);
 const targetsRef = ref(null);
 
@@ -45,7 +50,7 @@ const linkMetaFor = row => {
 
 watch(() => query, () => {
   selectedIndex.value = 0;
-  selectedThread.value = null;
+  selectedTopic.value = null;
 });
 
 watch(() => items.length, length => {
@@ -71,7 +76,7 @@ const avatarUserFor = row => ({
 
 const selectRow = row => {
   if (isLinkableMention(row)) {
-    selectedThread.value = row;
+    selectedTopic.value = row;
   } else {
     command({
       type: row.type || 'user',
@@ -82,8 +87,8 @@ const selectRow = row => {
 };
 
 const onSelectTarget = ({ label, url }) => {
-  const target = selectedThread.value;
-  selectedThread.value = null;
+  const target = selectedTopic.value;
+  selectedTopic.value = null;
   command({
     type: target.type,
     id: target.id,
@@ -94,7 +99,7 @@ const onSelectTarget = ({ label, url }) => {
 };
 
 const onBack = () => {
-  selectedThread.value = null;
+  selectedTopic.value = null;
   editor?.commands?.focus();
 };
 
@@ -103,7 +108,7 @@ const onKeyDown = ({ event }) => {
     return false;
   }
 
-  if (selectedThread.value) {
+  if (selectedTopic.value) {
     return targetsRef.value?.onKeyDown(event) || false;
   }
 
@@ -127,6 +132,10 @@ const onKeyDown = ({ event }) => {
       selectRow(row);
       return true;
     }
+    if (!loading && canSearchAllGroups && onSearchAllGroups) {
+      onSearchAllGroups();
+      return true;
+    }
     return false;
   }
 
@@ -138,10 +147,10 @@ defineExpose({ onKeyDown });
 
 <template lang="pug">
 v-card.suggestion-list(elevation="8" color="surface" style="z-index: 2500")
-  mention-thread-targets(
-    v-if="selectedThread"
+  mention-topic-targets(
+    v-if="selectedTopic"
     ref="targetsRef"
-    :thread="selectedThread"
+    :topic="selectedTopic"
     @select="onSelectTarget"
     @back="onBack"
   )
@@ -176,7 +185,7 @@ v-card.suggestion-list(elevation="8" color="surface" style="z-index: 2500")
           v-for="{ row, index } in linkItems"
           :key="`${row.type}:${row.id}`"
           :data-mention-group-key="row.type === 'group_link' ? row.key : undefined"
-          :data-mention-thread-key="row.type === 'thread' ? row.key : undefined"
+          :data-mention-topic-key="row.type === 'topic' ? row.key : undefined"
           :class="{ 'v-list-item--active': selectedIndex === index }"
           :aria-selected="selectedIndex === index"
           role="option"
@@ -197,15 +206,28 @@ v-card.suggestion-list(elevation="8" color="surface" style="z-index: 2500")
             span.suggestion-list__meta.ml-2.flex-shrink-0.text-truncate(v-if="linkMetaFor(row)") {{ linkMetaFor(row) }}
             common-icon.ml-1.flex-shrink-0.text-medium-emphasis(name="mdi-chevron-right" size="small")
     v-list(v-else bg-color="surface" density="compact")
-      v-list-item
+      v-list-item(v-if="loading")
         v-progress-circular(
-          v-if="loading"
           indeterminate
           color="primary"
           size="24"
           width="2"
         )
-        span(v-else) {{ t('common.no_results_found') }}
+      template(v-else)
+        v-list-item
+          span.text-medium-emphasis {{ t('common.no_results_found') }}
+        v-list-item(
+          v-if="canSearchAllGroups && onSearchAllGroups"
+          data-mention-search-all-groups
+          class="v-list-item--active"
+          role="option"
+          aria-selected="true"
+          @click="onSearchAllGroups()"
+          @mousedown.prevent
+        )
+          v-list-item-title.d-flex.align-center
+            common-icon.mr-2.flex-shrink-0(name="mdi-magnify" size="small")
+            span.text-truncate {{ t('mention_suggestions.show_all_groups_threads') }}
 
     .d-flex.justify-center
       v-progress-linear(v-if="loading" indeterminate color="primary" size="24" width="2")

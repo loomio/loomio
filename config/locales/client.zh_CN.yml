@@ -3636,6 +3636,7 @@ zh_CN:
     back: 返回
     notify: 通知
     link_to: 链接到
+    show_all_groups_threads: 显示所有群组的帖子
   batch_topics:
     select_thread: 选择帖子
     selected_count: 已选 %{count} 项

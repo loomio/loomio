@@ -3661,6 +3661,7 @@ lv:
     back: Atpakaļ
     notify: Paziņot
     link_to: Saite uz
+    show_all_groups_threads: Rādīt pavedienus no visām tavām grupām
   batch_topics:
     select_thread: Atlasīt pavedienu
     selected_count: "%{count} atlasīti"

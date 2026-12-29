@@ -65,7 +65,8 @@ const i18n = createI18n({
         headings: 'Headings',
         polls_and_pinned: 'Polls and pinned',
         comments: 'Comments',
-        back: 'Back'
+        back: 'Back',
+        show_all_groups_threads: 'Show threads from all your groups'
       }
     }
   }
@@ -82,7 +83,7 @@ const sampleItems = [
     avatar_initials: 'BB'
   },
   {
-    type: 'thread',
+    type: 'topic',
     id: 10,
     key: 'disc10',
     topicable_type: 'Discussion',
@@ -93,7 +94,7 @@ const sampleItems = [
     is_current: false
   },
   {
-    type: 'thread',
+    type: 'topic',
     id: 11,
     key: 'poll11',
     topicable_type: 'Poll',
@@ -137,8 +138,8 @@ beforeEach(() => {
 });
 afterEach(() => editors.splice(0).forEach(editor => editor.destroy()));
 
-describe('MentionSuggestionList (two-step thread target picker)', () => {
-  it('opens step 2 on selecting a thread and inserts top of thread on second Enter', async () => {
+describe('MentionSuggestionList (two-step topic target picker)', () => {
+  it('opens step 2 on selecting a topic and inserts top of topic on second Enter', async () => {
     const command = vi.fn();
     const editorFocus = vi.fn();
     const wrapper = mount(MentionSuggestionList, {
@@ -166,7 +167,7 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
       await flushPromises();
 
       expect(command).not.toHaveBeenCalled();
-      expect(remoteGetMock).toHaveBeenCalledWith('mentions/thread_targets', {
+      expect(remoteGetMock).toHaveBeenCalledWith('mentions/topic_targets', {
         target_topic_id: 10,
         q: ''
       });
@@ -176,7 +177,7 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
       // Pressing Enter again inserts Top of thread
       expect(wrapper.vm.onKeyDown({ event: { key: 'Enter' } })).toBe(true);
       expect(command).toHaveBeenCalledWith({
-        type: 'thread',
+        type: 'topic',
         id: 10,
         key: 'disc10',
         label: 'Annual Budget 2026',
@@ -202,16 +203,16 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
     });
 
     try {
-      await wrapper.find('[data-mention-thread-key="disc10"]').trigger('click');
+      await wrapper.find('[data-mention-topic-key="disc10"]').trigger('click');
       await flushPromises();
 
       // Back returns to step 1 and refocuses editor
       await wrapper.find('[data-mention-back]').trigger('click');
       expect(editorFocus).toHaveBeenCalled();
-      expect(wrapper.find('[data-mention-thread-key="disc10"]').exists()).toBe(true);
+      expect(wrapper.find('[data-mention-topic-key="disc10"]').exists()).toBe(true);
 
       // Re-enter step 2, filter for "timeline", and press Enter on the matching heading
-      await wrapper.find('[data-mention-thread-key="disc10"]').trigger('click');
+      await wrapper.find('[data-mention-topic-key="disc10"]').trigger('click');
       await flushPromises();
 
       const filterInput = wrapper.find('.suggestion-list__filter');
@@ -221,7 +222,7 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
 
       await filterInput.trigger('keydown', { key: 'Enter' });
       expect(command).toHaveBeenCalledWith({
-        type: 'thread',
+        type: 'topic',
         id: 10,
         key: 'disc10',
         label: 'Annual Budget 2026 › Timeline',
@@ -232,22 +233,22 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
     }
   });
 
-  it('uses short place labels when linking within the current thread', async () => {
+  it('uses short place labels when linking within the current topic', async () => {
     const command = vi.fn();
-    const currentThreadItem = { ...sampleItems[1], is_current: true };
+    const currentTopicItem = { ...sampleItems[1], is_current: true };
     const wrapper = mount(MentionSuggestionList, {
-      props: { command, items: [currentThreadItem], loading: false, query: '' },
+      props: { command, items: [currentTopicItem], loading: false, query: '' },
       global: { plugins: [vuetify, i18n] }
     });
 
     try {
       expect(wrapper.text()).toContain('This thread');
-      await wrapper.find('[data-mention-thread-key="disc10"]').trigger('click');
+      await wrapper.find('[data-mention-topic-key="disc10"]').trigger('click');
       await flushPromises();
 
       await wrapper.find('[data-mention-target-type="heading"]').trigger('click');
       expect(command).toHaveBeenCalledWith({
-        type: 'thread',
+        type: 'topic',
         id: 10,
         key: 'disc10',
         label: 'Timeline',
@@ -268,6 +269,91 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
     try {
       expect(wrapper.vm.onKeyDown({ event: { key: 'Enter' } })).toBe(false);
       expect(command).not.toHaveBeenCalled();
+      expect(wrapper.find('[data-mention-search-all-groups]').exists()).toBe(false);
+    } finally {
+      wrapper.unmount();
+    }
+  });
+
+  it('offers to show topics from all groups when no org results match and triggers on click or Enter', async () => {
+    const command = vi.fn();
+    const onSearchAllGroups = vi.fn();
+    const wrapper = mount(MentionSuggestionList, {
+      props: {
+        command,
+        items: [],
+        loading: false,
+        query: 'crossorg',
+        canSearchAllGroups: true,
+        onSearchAllGroups
+      },
+      global: { plugins: [vuetify, i18n] }
+    });
+
+    try {
+      const expandItem = wrapper.find('[data-mention-search-all-groups]');
+      expect(expandItem.exists()).toBe(true);
+      expect(expandItem.text()).toContain('Show threads from all your groups');
+
+      await expandItem.trigger('click');
+      expect(onSearchAllGroups).toHaveBeenCalledTimes(1);
+
+      expect(wrapper.vm.onKeyDown({ event: { key: 'Enter' } })).toBe(true);
+      expect(onSearchAllGroups).toHaveBeenCalledTimes(2);
+    } finally {
+      wrapper.unmount();
+    }
+  });
+
+  it('shows comment author subtitles on headings extracted from comments', async () => {
+    remoteGetMock.mockResolvedValueOnce([
+      {
+        type: 'heading',
+        id: 'overview',
+        sequence_id: 0,
+        level: 2,
+        name: 'Overview',
+        url: 'https://loomio.test/d/disc10/annual-budget-2026#overview'
+      },
+      {
+        type: 'heading',
+        id: 'next-steps',
+        sequence_id: 4,
+        level: 2,
+        name: 'Next steps',
+        author_name: 'Sarah',
+        url: 'https://loomio.test/d/disc10/annual-budget-2026/4#next-steps'
+      }
+    ]);
+    const command = vi.fn();
+    const wrapper = mount(MentionSuggestionList, {
+      props: {
+        command,
+        editor: { commands: { focus: vi.fn() } },
+        items: sampleItems,
+        loading: false,
+        query: ''
+      },
+      global: { plugins: [vuetify, i18n] }
+    });
+
+    try {
+      await wrapper.find('[data-mention-topic-key="disc10"]').trigger('click');
+      await flushPromises();
+
+      const commentHeading = wrapper.find('[data-mention-target-type="heading"][data-mention-target-sequence-id="4"]');
+      expect(commentHeading.exists()).toBe(true);
+      expect(commentHeading.text()).toContain('Next steps');
+      expect(commentHeading.text()).toContain('Sarah');
+
+      await commentHeading.trigger('click');
+      expect(command).toHaveBeenCalledWith({
+        type: 'topic',
+        id: 10,
+        key: 'disc10',
+        label: 'Annual Budget 2026 › Next steps',
+        url: 'https://loomio.test/d/disc10/annual-budget-2026/4#next-steps'
+      });
     } finally {
       wrapper.unmount();
     }
@@ -332,7 +418,7 @@ describe('MentionSuggestionList (two-step thread target picker)', () => {
 });
 
 describe('SuggestionList (Markdown two-step picker)', () => {
-  it('opens step 2 for a thread and emits a resolved select-row payload', async () => {
+  it('opens step 2 for a topic and emits a resolved select-row payload', async () => {
     const wrapper = mount(SuggestionList, {
       props: {
         query: '',
@@ -346,12 +432,12 @@ describe('SuggestionList (Markdown two-step picker)', () => {
     });
 
     try {
-      await wrapper.find('[data-mention-thread-key="disc10"]').trigger('click');
+      await wrapper.find('[data-mention-topic-key="disc10"]').trigger('click');
       await flushPromises();
 
       await wrapper.find('[data-mention-target-type="comment"]').trigger('click');
       expect(wrapper.emitted('select-row')).toEqual([[{
-        type: 'thread',
+        type: 'topic',
         name: 'Annual Budget 2026 › Sarah: Check venue costs',
         url: 'https://loomio.test/d/disc10/annual-budget-2026/5',
         resolved: true
@@ -360,10 +446,34 @@ describe('SuggestionList (Markdown two-step picker)', () => {
       wrapper.unmount();
     }
   });
+
+  it('emits search-all-groups when no org results match and canSearchAllGroups is enabled', async () => {
+    const wrapper = mount(SuggestionList, {
+      props: {
+        query: 'crossorg',
+        loading: false,
+        mentions: [],
+        canSearchAllGroups: true,
+        positionStyles: {},
+        navigatedUserIndex: 0,
+        showUsername: true
+      },
+      global: { plugins: [vuetify, i18n] }
+    });
+
+    try {
+      const expandItem = wrapper.find('[data-mention-search-all-groups]');
+      expect(expandItem.exists()).toBe(true);
+      await expandItem.trigger('click');
+      expect(wrapper.emitted('search-all-groups')).toHaveLength(1);
+    } finally {
+      wrapper.unmount();
+    }
+  });
 });
 
 describe('insertMentionSelection (Tiptap)', () => {
-  it('inserts a thread as a plain escaped link and converts cleanly to Markdown', () => {
+  it('inserts a topic as a plain escaped link and converts cleanly to Markdown', () => {
     const editor = new Editor({
       extensions: contentExtensions(),
       content: '<p>See @budget</p>'
@@ -374,7 +484,7 @@ describe('insertMentionSelection (Tiptap)', () => {
       editor,
       range: { from: 5, to: 12 },
       props: {
-        type: 'thread',
+        type: 'topic',
         id: 10,
         key: 'disc10',
         label: 'Budget <2026> & Plan',
@@ -411,7 +521,7 @@ describe('insertMentionSelection (Tiptap)', () => {
 });
 
 describe('useMdMentioning', () => {
-  it('replaces @query with a Markdown link when selecting a resolved thread target and dismisses on Escape', async () => {
+  it('replaces @query with a Markdown link when selecting a resolved topic target and dismisses on Escape', async () => {
     const model = ref({ body: 'See @annual budget now' });
     const field = ref('body');
     const setSelectionRange = vi.fn();

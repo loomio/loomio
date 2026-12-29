@@ -3712,6 +3712,7 @@ el:
     back: Πίσω
     notify: Ειδοποίηση
     link_to: Σύνδεσμος προς
+    show_all_groups_threads: Εμφάνιση νημάτων από όλες τις ομάδες σας
   batch_topics:
     select_thread: Επιλογή νήματος
     selected_count: "%{count} επιλεγμένα"

@@ -3723,6 +3723,7 @@ hu:
     back: Vissza
     notify: Értesítés
     link_to: Hivatkozás
+    show_all_groups_threads: Szálak megjelenítése az összes csoportodból
   batch_topics:
     select_thread: Szál kijelölése
     selected_count: "%{count} kijelölve"

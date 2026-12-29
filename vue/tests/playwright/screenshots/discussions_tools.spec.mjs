@@ -152,7 +152,7 @@ test('formatting_at_link_list', async ({ page, manual: screenshot }) => {
   const input = editor(commentForm(page));
   await expect(input).toBeVisible();
   await input.pressSequentially(content.playwright_inputs.at_link_prefix);
-  await expect(page.locator('.suggestion-list [data-mention-thread-key]').first()).toBeVisible();
+  await expect(page.locator('.suggestion-list [data-mention-topic-key]').first()).toBeVisible();
   await screenshot.captureRegion('discussions/formatting/format_at_link_list', [
     '.actions-panel',
     '.suggestion-list'
@@ -165,7 +165,7 @@ test('formatting_at_link_targets', async ({ page, manual: screenshot }) => {
   const input = editor(commentForm(page));
   await expect(input).toBeVisible();
   await input.pressSequentially(`${content.playwright_inputs.at_link_prefix}${content.playwright_inputs.at_link_query}`);
-  await page.locator('.suggestion-list [data-mention-thread-key]', {
+  await page.locator('.suggestion-list [data-mention-topic-key]', {
     hasText: content.base.discussions.nationals_regatta_funding.title
   }).click();
   await expect(page.locator('.suggestion-list [data-mention-target-type="poll"]')).toBeVisible();

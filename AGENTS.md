@@ -11,6 +11,7 @@ Loomio is a Rails backend (`app/`, `db/`, `test/`) with a Vue 3 + Vuetify fronte
 ## Always apply
 
 - Use **group admin** and **thread admin** for Loomio's permission roles. **Administrator** is also acceptable; never call these roles **coordinator**. Follow `config/locales/glossary.yml` for translations, including when legacy identifiers contain `coordinator`.
+- Use **topic** (not **thread**) in code, routes, API payloads, component/helper names, comments, and tests; reserve **thread** for user-facing copy and translation keys/values.
 - Always get explicit user approval before every single `git commit`. Permission for one commit does not authorize later commits.
 - Do not self-reference or market the agent in branch names, commit messages, PR titles, PR descriptions, or other project-facing metadata.
 - Prefix every new environment variable with `LOOMIO_` and preserve existing names unless a rename is explicitly requested. For boolean env vars, **a non-empty value is truthy**: set a value to enable, omit or leave empty to disable, and check with `ENV["VAR"].present?` rather than comparing against `"true"` or `"1"`.

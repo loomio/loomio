@@ -440,23 +440,23 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     get :index, params: { topic_id: current_topic.id }
     assert_response :success
 
-    threads = JSON.parse(response.body).select { |row| row["type"] == "thread" }
-    thread_ids = threads.map { |row| row["id"] }
+    topics = JSON.parse(response.body).select { |row| row["type"] == "topic" }
+    topic_ids = topics.map { |row| row["id"] }
 
-    assert_equal current_topic.id, thread_ids.first
-    current_row = threads.first
+    assert_equal current_topic.id, topic_ids.first
+    current_row = topics.first
     assert_equal true, current_row["is_current"]
 
-    assert_includes thread_ids, sibling_discussion.topic_id
-    assert_includes thread_ids, standalone_poll.topic_id
-    assert_includes thread_ids, topics(:subgroup_discussion_topic).id
-    refute_includes thread_ids, discarded_discussion.topic_id
-    refute threads.any? { |row| row["name"] == embedded_poll.title }
+    assert_includes topic_ids, sibling_discussion.topic_id
+    assert_includes topic_ids, standalone_poll.topic_id
+    assert_includes topic_ids, topics(:subgroup_discussion_topic).id
+    refute_includes topic_ids, discarded_discussion.topic_id
+    refute topics.any? { |row| row["name"] == embedded_poll.title }
 
-    # Current group threads appear before subgroup threads
-    assert_operator thread_ids.index(sibling_discussion.topic_id), :<, thread_ids.index(topics(:subgroup_discussion_topic).id)
+    # Current group topics appear before subgroup topics
+    assert_operator topic_ids.index(sibling_discussion.topic_id), :<, topic_ids.index(topics(:subgroup_discussion_topic).id)
 
-    sibling_row = threads.find { |row| row["id"] == sibling_discussion.topic_id }
+    sibling_row = topics.find { |row| row["id"] == sibling_discussion.topic_id }
     assert_equal false, sibling_row["is_current"]
     assert_equal sibling_discussion.key, sibling_row["key"]
     assert_equal "Discussion", sibling_row["topicable_type"]
@@ -465,7 +465,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     assert_equal group.id, sibling_row["group_id"]
     assert_equal group.name, sibling_row["group_name"]
 
-    poll_row = threads.find { |row| row["id"] == standalone_poll.topic_id }
+    poll_row = topics.find { |row| row["id"] == standalone_poll.topic_id }
     assert_equal standalone_poll.key, poll_row["key"]
     assert_equal "Poll", poll_row["topicable_type"]
     assert_equal standalone_poll.title, poll_row["name"]
@@ -473,24 +473,24 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     assert_equal group.id, poll_row["group_id"]
     assert_equal group.name, poll_row["group_name"]
 
-    subgroup_row = threads.find { |row| row["id"] == topics(:subgroup_discussion_topic).id }
+    subgroup_row = topics.find { |row| row["id"] == topics(:subgroup_discussion_topic).id }
     assert_equal subgroup.id, subgroup_row["group_id"]
     assert_equal subgroup.name, subgroup_row["group_name"]
   end
 
-  test "returns org threads when given group_id context" do
+  test "returns org topics when given group_id context" do
     sign_in users(:admin)
     get :index, params: { group_id: groups(:group).id }
     assert_response :success
 
-    threads = JSON.parse(response.body).select { |row| row["type"] == "thread" }
-    thread_ids = threads.map { |row| row["id"] }
+    topics = JSON.parse(response.body).select { |row| row["type"] == "topic" }
+    topic_ids = topics.map { |row| row["id"] }
 
-    assert_includes thread_ids, topics(:discussion_topic).id
-    assert_includes thread_ids, topics(:subgroup_discussion_topic).id
+    assert_includes topic_ids, topics(:discussion_topic).id
+    assert_includes topic_ids, topics(:subgroup_discussion_topic).id
   end
 
-  test "filters and ranks threads by title query and escapes LIKE wildcards" do
+  test "filters and ranks topics by title query and escapes LIKE wildcards" do
     group = groups(:group)
     admin = users(:admin)
     hex = SecureRandom.hex(4)
@@ -512,24 +512,24 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     get :index, params: { topic_id: topics(:discussion_topic).id, q: "budget" }
     assert_response :success
 
-    threads = JSON.parse(response.body).select { |row| row["type"] == "thread" }
-    matching_ids = threads.map { |row| row["id"] } & [prefix_discussion.topic_id, word_discussion.topic_id, substring_discussion.topic_id]
+    topics = JSON.parse(response.body).select { |row| row["type"] == "topic" }
+    matching_ids = topics.map { |row| row["id"] } & [prefix_discussion.topic_id, word_discussion.topic_id, substring_discussion.topic_id]
     assert_equal [prefix_discussion.topic_id, word_discussion.topic_id, substring_discussion.topic_id], matching_ids
 
     # Multi-word search
     get :index, params: { topic_id: topics(:discussion_topic).id, q: "annual budget" }
     assert_response :success
-    multi_ids = JSON.parse(response.body).select { |row| row["type"] == "thread" }.map { |row| row["id"] }
+    multi_ids = JSON.parse(response.body).select { |row| row["type"] == "topic" }.map { |row| row["id"] }
     assert_equal [word_discussion.topic_id], multi_ids
 
     # LIKE wildcard characters are matched literally
     get :index, params: { topic_id: topics(:discussion_topic).id, q: "%" }
     assert_response :success
-    wildcard_threads = JSON.parse(response.body).select { |row| row["type"] == "thread" }
-    assert_empty wildcard_threads
+    wildcard_topics = JSON.parse(response.body).select { |row| row["type"] == "topic" }
+    assert_empty wildcard_topics
   end
 
-  test "enforces thread visibility boundaries across orgs, subgroups, guests, and direct threads" do
+  test "enforces topic visibility boundaries across orgs, subgroups, guests, and direct topics" do
     group = groups(:group)
     subgroup = groups(:subgroup)
     subgroup_other = groups(:subgroup_other)
@@ -538,58 +538,58 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     member = users(:member_normal)
     guest = users(:guest_normal)
 
-    # Even if a user belongs to another org, alien_group threads are excluded
+    # Even if a user belongs to another org, alien_group topics are excluded
     alien_group.add_member!(member)
 
-    # Private thread in a subgroup the member does NOT belong to
+    # Private topic in a subgroup the member does NOT belong to
     subgroup_other.add_admin!(admin)
     secret_subgroup_discussion = DiscussionService.create(
-      params: { title: "Secret subgroup thread #{SecureRandom.hex(4)}", group_id: subgroup_other.id },
+      params: { title: "Secret subgroup topic #{SecureRandom.hex(4)}", group_id: subgroup_other.id },
       actor: admin
     )
 
-    # Thread in a subgroup visible to parent members
+    # Topic in a subgroup visible to parent members
     parent_visible_subgroup = groups(:parent_join_subgroup)
     parent_visible_subgroup.update!(parent_members_can_see_discussions: true)
     parent_visible_subgroup.add_admin!(admin)
     parent_visible_discussion = DiscussionService.create(
-      params: { title: "Parent visible subgroup thread #{SecureRandom.hex(4)}", group_id: parent_visible_subgroup.id },
+      params: { title: "Parent visible subgroup topic #{SecureRandom.hex(4)}", group_id: parent_visible_subgroup.id },
       actor: admin
     )
 
-    # Another private thread in group that guest is NOT invited to
+    # Another private topic in group that guest is NOT invited to
     private_group_discussion = DiscussionService.create(
-      params: { title: "Private group thread #{SecureRandom.hex(4)}", group_id: group.id },
+      params: { title: "Private group topic #{SecureRandom.hex(4)}", group_id: group.id },
       actor: admin
     )
 
-    # Another thread in group where guest HAS active guest access
+    # Another topic in group where guest HAS active guest access
     guest_accessible_discussion = DiscussionService.create(
-      params: { title: "Guest accessible thread #{SecureRandom.hex(4)}", group_id: group.id },
+      params: { title: "Guest accessible topic #{SecureRandom.hex(4)}", group_id: group.id },
       actor: admin
     )
     guest_accessible_discussion.topic.add_guest!(guest, admin)
 
-    # Another thread in group where guest access was revoked
+    # Another topic in group where guest access was revoked
     revoked_guest_discussion = DiscussionService.create(
-      params: { title: "Revoked guest thread #{SecureRandom.hex(4)}", group_id: group.id },
+      params: { title: "Revoked guest topic #{SecureRandom.hex(4)}", group_id: group.id },
       actor: admin
     )
     revoked_guest_discussion.topic.add_guest!(guest, admin)
     revoked_guest_discussion.topic.topic_readers.find_by!(user: guest).update!(revoked_at: 1.hour.ago, revoker_id: admin.id)
 
-    # Regular member of group: sees group threads + parent-visible subgroup, NOT secret subgroup or alien_group
+    # Regular member of group: sees group topics + parent-visible subgroup, NOT secret subgroup or alien_group
     sign_in member
     get :index, params: { topic_id: topics(:discussion_topic).id }
     assert_response :success
-    member_thread_ids = JSON.parse(response.body).select { |row| row["type"] == "thread" }.map { |row| row["id"] }
+    member_topic_ids = JSON.parse(response.body).select { |row| row["type"] == "topic" }.map { |row| row["id"] }
 
-    assert_includes member_thread_ids, private_group_discussion.topic_id
-    assert_includes member_thread_ids, parent_visible_discussion.topic_id
-    refute_includes member_thread_ids, secret_subgroup_discussion.topic_id
-    refute_includes member_thread_ids, topics(:alien_discussion_topic).id
+    assert_includes member_topic_ids, private_group_discussion.topic_id
+    assert_includes member_topic_ids, parent_visible_discussion.topic_id
+    refute_includes member_topic_ids, secret_subgroup_discussion.topic_id
+    refute_includes member_topic_ids, topics(:alien_discussion_topic).id
 
-    # Subgroup-only member cannot see private parent group threads
+    # Subgroup-only member cannot see private parent group topics
     subgroup_only_user = User.create!(
       name: "Subgroup Only",
       email: "subgroup-only-#{SecureRandom.hex(4)}@example.com",
@@ -601,45 +601,106 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     sign_in subgroup_only_user
     get :index, params: { topic_id: topics(:subgroup_discussion_topic).id }
     assert_response :success
-    subgroup_member_thread_ids = JSON.parse(response.body).select { |row| row["type"] == "thread" }.map { |row| row["id"] }
-    refute_includes subgroup_member_thread_ids, topics(:discussion_topic).id
-    refute_includes subgroup_member_thread_ids, private_group_discussion.topic_id
+    subgroup_member_topic_ids = JSON.parse(response.body).select { |row| row["type"] == "topic" }.map { |row| row["id"] }
+    refute_includes subgroup_member_topic_ids, topics(:discussion_topic).id
+    refute_includes subgroup_member_topic_ids, private_group_discussion.topic_id
 
-    # Topic guest on discussion_topic: sees ONLY threads they have active guest access to, never private group/subgroup threads
+    # Topic guest on discussion_topic: sees ONLY topics they have active guest access to, never private group/subgroup topics
     sign_in guest
     get :index, params: { topic_id: topics(:discussion_topic).id }
     assert_response :success
-    guest_thread_ids = JSON.parse(response.body).select { |row| row["type"] == "thread" }.map { |row| row["id"] }
+    guest_topic_ids = JSON.parse(response.body).select { |row| row["type"] == "topic" }.map { |row| row["id"] }
 
-    assert_includes guest_thread_ids, guest_accessible_discussion.topic_id
-    refute_includes guest_thread_ids, private_group_discussion.topic_id
-    refute_includes guest_thread_ids, revoked_guest_discussion.topic_id
-    refute_includes guest_thread_ids, secret_subgroup_discussion.topic_id
-    refute_includes guest_thread_ids, parent_visible_discussion.topic_id
+    assert_includes guest_topic_ids, guest_accessible_discussion.topic_id
+    refute_includes guest_topic_ids, private_group_discussion.topic_id
+    refute_includes guest_topic_ids, revoked_guest_discussion.topic_id
+    refute_includes guest_topic_ids, secret_subgroup_discussion.topic_id
+    refute_includes guest_topic_ids, parent_visible_discussion.topic_id
 
-    # Direct topic returns only itself even when the user belongs to groups
+    # Direct topic returns itself first alongside topics and group links from
+    # all enabled groups the verified user belongs to, excluding unrelated groups
     group.add_member!(guest)
     get :index, params: { topic_id: topics(:direct_topic).id }
     assert_response :success
-    direct_threads = JSON.parse(response.body).select { |row| row["type"] == "thread" }
-    assert_equal [topics(:direct_topic).id], direct_threads.map { |row| row["id"] }
-    assert_equal true, direct_threads.first["is_current"]
+    direct_rows = JSON.parse(response.body)
+    direct_topics = direct_rows.select { |row| row["type"] == "topic" }
+    direct_topic_ids = direct_topics.map { |row| row["id"] }
+    assert_equal topics(:direct_topic).id, direct_topic_ids.first
+    assert_equal true, direct_topics.first["is_current"]
+    assert_includes direct_topic_ids, private_group_discussion.topic_id
+    assert_includes direct_topic_ids, parent_visible_discussion.topic_id
+    refute_includes direct_topic_ids, secret_subgroup_discussion.topic_id
+    refute_includes direct_topic_ids, topics(:alien_discussion_topic).id
+
+    direct_group_link_ids = direct_rows.select { |row| row["type"] == "group_link" }.map { |row| row["id"] }
+    assert_includes direct_group_link_ids, group.id
+    refute_includes direct_group_link_ids, alien_group.id
+
+    # Unverified direct-topic participant only sees the current direct topic
+    guest.update_column(:email_verified, false)
+    get :index, params: { topic_id: topics(:direct_topic).id }
+    assert_response :success
+    unverified_direct_rows = JSON.parse(response.body)
+    assert_equal [topics(:direct_topic).id], unverified_direct_rows.select { |row| row["type"] == "topic" }.map { |row| row["id"] }
+    assert_empty unverified_direct_rows.select { |row| row["type"] == "group_link" }
   end
 
-  test "thread_targets requires sign-in and topic show permission" do
-    get :thread_targets, params: { target_topic_id: topics(:discussion_topic).id }
+  test "scope all_groups expands group context across the user's other orgs without exposing non-member groups" do
+    group = groups(:group)
+    alien_group = groups(:alien_group)
+    public_other_group = Group.create!(
+      name: "Unrelated Public Org #{SecureRandom.hex(4)}",
+      is_visible_to_public: true
+    )
+    public_other_group.add_admin!(users(:alien))
+    unrelated_public_discussion = DiscussionService.create(
+      params: { title: "CrossOrg Unrelated Public #{SecureRandom.hex(4)}", group_id: public_other_group.id, private: false },
+      actor: users(:alien)
+    )
+    member = users(:member_normal)
+    alien_group.add_member!(member)
+    other_org_discussion = DiscussionService.create(
+      params: { title: "CrossOrg Shared Plan #{SecureRandom.hex(4)}", group_id: alien_group.id },
+      actor: member
+    )
+
+    sign_in member
+
+    # Default org-only scope returns no matches for a topic in another org
+    get :index, params: { topic_id: topics(:discussion_topic).id, q: "CrossOrg" }
+    assert_response :success
+    assert_empty JSON.parse(response.body).select { |row| row["type"] == "topic" }
+
+    # Expanding to all_groups finds topics and group links in the user's other orgs
+    # while never exposing public groups the user does not belong to
+    get :index, params: { topic_id: topics(:discussion_topic).id, q: "CrossOrg", scope: "all_groups" }
+    assert_response :success
+    expanded_rows = JSON.parse(response.body)
+    expanded_topic_ids = expanded_rows.select { |row| row["type"] == "topic" }.map { |row| row["id"] }
+    assert_includes expanded_topic_ids, other_org_discussion.topic_id
+    refute_includes expanded_topic_ids, unrelated_public_discussion.topic_id
+
+    get :index, params: { topic_id: topics(:discussion_topic).id, q: alien_group.name, scope: "all_groups" }
+    assert_response :success
+    expanded_group_ids = JSON.parse(response.body).select { |row| row["type"] == "group_link" }.map { |row| row["id"] }
+    assert_includes expanded_group_ids, alien_group.id
+    refute_includes expanded_group_ids, public_other_group.id
+  end
+
+  test "topic_targets requires sign-in and topic show permission" do
+    get :topic_targets, params: { target_topic_id: topics(:discussion_topic).id }
     assert_response :unauthorized
 
     sign_in users(:alien)
-    get :thread_targets, params: { target_topic_id: topics(:discussion_topic).id }
+    get :topic_targets, params: { target_topic_id: topics(:discussion_topic).id }
     assert_response :forbidden
 
     sign_in users(:former_guest_loud)
-    get :thread_targets, params: { target_topic_id: topics(:discussion_topic).id }
+    get :topic_targets, params: { target_topic_id: topics(:discussion_topic).id }
     assert_response :forbidden
   end
 
-  test "thread_targets returns headings, polls, pinned items, and comments with filtering" do
+  test "topic_targets returns headings, polls, pinned items, and comments with filtering" do
     group = groups(:group)
     admin = users(:admin)
     member = users(:member_normal)
@@ -680,7 +741,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     discarded_comment.discard!
 
     sign_in member
-    get :thread_targets, params: { target_topic_id: discussion.topic_id }
+    get :topic_targets, params: { target_topic_id: discussion.topic_id }
     assert_response :success
 
     rows = JSON.parse(response.body)
@@ -707,19 +768,19 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     refute rows.any? { |r| r["name"].include?("Removed secret note") }
 
     # Searching filters across headings, polls, pinned items, and visible comment text
-    get :thread_targets, params: { target_topic_id: discussion.topic_id, q: "venue" }
+    get :topic_targets, params: { target_topic_id: discussion.topic_id, q: "venue" }
     assert_response :success
     searched = JSON.parse(response.body)
     assert_equal ["comment"], searched.map { |r| r["type"] }
     assert_equal discussion.topic.items.find_by!(itemable: regular_comment).sequence_id, searched.first["sequence_id"]
 
     # Searching HTML attribute names does not match raw markup
-    get :thread_targets, params: { target_topic_id: discussion.topic_id, q: "href" }
+    get :topic_targets, params: { target_topic_id: discussion.topic_id, q: "href" }
     assert_response :success
     assert_empty JSON.parse(response.body)
   end
 
-  test "thread_targets extracts Markdown headings and excludes hidden-results pinned stances" do
+  test "topic_targets extracts Markdown headings and excludes hidden-results pinned stances" do
     group = groups(:group)
     admin = users(:admin)
     member = users(:member_normal)
@@ -754,7 +815,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     )
 
     sign_in member
-    get :thread_targets, params: { target_topic_id: discussion.topic_id }
+    get :topic_targets, params: { target_topic_id: discussion.topic_id }
     assert_response :success
 
     rows = JSON.parse(response.body)
@@ -771,7 +832,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     refute rows.any? { |r| r["id"] == stance_item.id || r["name"].include?("hidden") }
   end
 
-  test "thread_targets prefers comment headings, ignores author-name-only pinned_title, and searches pinned bodies" do
+  test "topic_targets prefers comment headings, ignores author-name-only pinned_title, and searches pinned bodies" do
     group = groups(:group)
     admin = users(:admin)
 
@@ -807,27 +868,109 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
       ),
       actor: admin
     )
-    discussion.topic.items.find_by!(itemable: unpinned_with_heading).update!(pinned: false)
+    unpinned_with_heading_item = discussion.topic.items.find_by!(itemable: unpinned_with_heading)
+    unpinned_with_heading_item.update!(pinned: false)
+
+    plain_comment = CommentService.create(
+      comment: Comment.new(
+        parent: discussion,
+        body: "<p>Quick note without any heading.</p>",
+        body_format: "html"
+      ),
+      actor: admin
+    )
+    plain_comment_item = discussion.topic.items.find_by!(itemable: plain_comment)
 
     sign_in admin
-    get :thread_targets, params: { target_topic_id: discussion.topic_id }
+    get :topic_targets, params: { target_topic_id: discussion.topic_id }
     assert_response :success
 
     rows = JSON.parse(response.body)
+    heading_rows = rows.select { |r| r["type"] == "heading" }
     pinned_rows = rows.select { |r| r["type"] == "pinned" }
+    comment_rows = rows.select { |r| r["type"] == "comment" }
+
     assert_equal ["Share surrender docs", "Board Resolution Draft"], pinned_rows.map { |r| r["name"] }
 
-    comment_row = rows.find { |r| r["type"] == "comment" && r["sequence_id"] == discussion.topic.items.find_by!(itemable: unpinned_with_heading).sequence_id }
-    assert_equal "Follow-up checklist", comment_row["name"]
+    # Headings from comments (pinned and unpinned) appear under Headings above plain comments
+    assert_equal ["Share surrender docs", "Board Resolution Draft", "Follow-up checklist"], heading_rows.map { |r| r["name"] }
+    checklist_heading = heading_rows.find { |r| r["name"] == "Follow-up checklist" }
+    assert_equal unpinned_with_heading_item.sequence_id, checklist_heading["sequence_id"]
+    assert_equal admin.name, checklist_heading["author_name"]
+    assert_includes checklist_heading["url"], "/#{unpinned_with_heading_item.sequence_id}#follow-up-checklist"
+
+    # Comments without headings appear below all heading results; heading-bearing comments aren't duplicated in Comments
+    assert_equal [plain_comment_item.sequence_id], comment_rows.map { |r| r["sequence_id"] }
+    assert_operator rows.index(checklist_heading), :<, rows.index(comment_rows.first)
+
+    # Searching a heading-bearing comment by body text still returns it under Comments
+    get :topic_targets, params: { target_topic_id: discussion.topic_id, q: "Remaining items" }
+    assert_response :success
+    body_search_rows = JSON.parse(response.body)
+    assert_equal ["comment"], body_search_rows.map { |r| r["type"] }
+    assert_equal unpinned_with_heading_item.sequence_id, body_search_rows.first["sequence_id"]
 
     # Searching a pinned comment by body text still returns it with its heading title
-    get :thread_targets, params: { target_topic_id: discussion.topic_id, q: "16 September" }
+    get :topic_targets, params: { target_topic_id: discussion.topic_id, q: "16 September" }
     assert_response :success
     searched = JSON.parse(response.body)
     assert_equal ["Share surrender docs"], searched.map { |r| r["name"] }
   end
 
-  test "thread_targets falls back to bold-line headings only when there are no real headings" do
+  test "topic_targets extracts headings from embedded polls and outcomes and skips discarded items" do
+    group = groups(:group)
+    admin = users(:admin)
+
+    discussion = DiscussionService.create(
+      params: {
+        title: "Quarterly Review",
+        description: "<h2>Opening Agenda</h2><p>Welcome.</p>",
+        description_format: "html",
+        group_id: group.id
+      },
+      actor: admin
+    )
+    poll = PollService.create(
+      params: {
+        title: "Budget vote",
+        details: "<h2>Budget Criteria</h2><p>How we decide.</p>",
+        details_format: "html",
+        poll_type: "proposal",
+        opening_at: Time.current,
+        closing_at: 2.days.from_now,
+        topic_id: discussion.topic_id
+      },
+      actor: admin
+    )
+    poll.update!(closed_at: 1.hour.ago)
+    outcome = Outcome.new(
+      poll: poll,
+      author: admin,
+      statement: "<h2>Approved Allocation</h2><p>Final numbers.</p>",
+      statement_format: "html"
+    )
+    OutcomeService.create(outcome: outcome, actor: admin)
+
+    discarded_comment = CommentService.create(
+      comment: Comment.new(parent: discussion, body: "<h2>Removed Heading</h2><p>Gone.</p>", body_format: "html"),
+      actor: admin
+    )
+    discarded_comment.discard!
+
+    sign_in admin
+    get :topic_targets, params: { target_topic_id: discussion.topic_id }
+    assert_response :success
+
+    headings = JSON.parse(response.body).select { |r| r["type"] == "heading" }
+    assert_equal ["Opening Agenda", "Budget Criteria", "Approved Allocation"], headings.map { |h| h["name"] }
+    assert_equal 0, headings[0]["sequence_id"]
+    assert_equal poll.created_topic_item.sequence_id, headings[1]["sequence_id"]
+    assert_includes headings[1]["url"], "/#{poll.created_topic_item.sequence_id}#budget-criteria"
+    assert_equal outcome.created_topic_item.sequence_id, headings[2]["sequence_id"]
+    assert_includes headings[2]["url"], "/#{outcome.created_topic_item.sequence_id}#approved-allocation"
+  end
+
+  test "topic_targets falls back to bold-line headings only when there are no real headings" do
     group = groups(:group)
     admin = users(:admin)
 
@@ -865,7 +1008,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     )
 
     sign_in admin
-    get :thread_targets, params: { target_topic_id: discussion.topic_id }
+    get :topic_targets, params: { target_topic_id: discussion.topic_id }
     assert_response :success
 
     headings = JSON.parse(response.body).select { |r| r["type"] == "heading" }
@@ -873,7 +1016,7 @@ class Api::V1::MentionsControllerTest < ActionController::TestCase
     assert_includes headings.first["url"], "#meeting-link"
     assert_includes headings.last["url"], "#roles"
 
-    get :thread_targets, params: { target_topic_id: structured.topic_id }
+    get :topic_targets, params: { target_topic_id: structured.topic_id }
     assert_response :success
     structured_headings = JSON.parse(response.body).select { |r| r["type"] == "heading" }
     assert_equal ["Official Notes"], structured_headings.map { |h| h["name"] }

@@ -3720,6 +3720,7 @@ sv:
     back: Tillbaka
     notify: Meddela
     link_to: Länka till
+    show_all_groups_threads: Visa trådar från alla dina grupper
   batch_topics:
     select_thread: Välj tråd
     selected_count: "%{count} valda"

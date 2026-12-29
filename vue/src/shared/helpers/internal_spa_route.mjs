@@ -34,8 +34,11 @@ export function headingSelectorFromHash(hash, scope = 0) {
   const escaped = typeof CSS !== 'undefined' && CSS.escape
     ? CSS.escape(decoded)
     : decoded.replace(/[^\w-]/g, '\\$&');
+  if (Number.isInteger(scope) && scope > 0) {
+    return `.sequenceId-${scope} #${escaped}`;
+  }
   const container = typeof scope === 'string' && scope
     ? scope
-    : `.sequenceId-${Number.isInteger(scope) ? scope : 0}`;
+    : '.sequenceId-0';
   return `${container} #${escaped}, #${escaped}`;
 }

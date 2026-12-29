@@ -103,8 +103,7 @@ class GroupMentionedNotificationTest < ActiveSupport::TestCase
 
   def publish_new_comment_with_mentions(comment)
     topic_item = TopicItems::NewComment.create!(
-      itemable: comment,
-      pinned: comment.should_pin
+      itemable: comment
     )
     publish_mentions(comment)
     topic_item

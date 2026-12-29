@@ -2,7 +2,7 @@ import { onMounted, reactive, unref } from 'vue';
 import { uniqBy } from 'lodash-es';
 import { VueRenderer } from '@tiptap/vue-3';
 import MentionSuggestionList from './mention_suggestion_list.vue';
-import { canMentionFor, fetchMentionItems } from './composables/useMentioning';
+import { canMentionFor, canSearchAllGroupsFor, fetchMentionItems } from './composables/useMentioning';
 import {
   isLinkableMention,
   isValidMentionQuery,
@@ -54,20 +54,28 @@ export function useMentionSuggestion(model, allowMentions = true) {
   // Keep the array identity stable: Tiptap holds it as initialItems so the
   // curated list can be prefetched before the first "@" is typed.
   const itemsCached = reactive([]);
+  const allGroupsCached = reactive([]);
+  let allGroupsActive = false;
+  let allGroupsLoading = false;
+  let activeComponent = null;
+  let latestProps = null;
   let itemsInitialPromise = null;
 
-  const mergeItems = rows => {
-    const merged = uniqBy(itemsCached.concat(rows), mentionItemKey);
-    itemsCached.splice(0, itemsCached.length, ...merged);
+  const mergeInto = (target, rows) => {
+    const merged = uniqBy(target.concat(rows), mentionItemKey);
+    target.splice(0, target.length, ...merged);
   };
 
   const canMention = () => Boolean(unref(allowMentions) && canMentionFor(model.value));
 
+  const activeCache = () => (allGroupsActive ? allGroupsCached : itemsCached);
+
   const loadItems = async query => {
     if (!canMention()) { return []; }
-    const rows = await fetchMentionItems(model.value, query);
-    mergeItems(rows);
-    return mentionItemsMatching(itemsCached, query);
+    const scope = allGroupsActive ? 'all_groups' : undefined;
+    const rows = await fetchMentionItems(model.value, query, { scope });
+    mergeInto(activeCache(), rows);
+    return mentionItemsMatching(activeCache(), query);
   };
 
   const loadInitialItems = () => {
@@ -81,16 +89,41 @@ export function useMentionSuggestion(model, allowMentions = true) {
     return itemsInitialPromise;
   };
 
-  onMounted(() => {
-    if (canMention()) { loadInitialItems(); }
-  });
-
   const listProps = props => ({
     command: props.command,
     editor: props.editor,
-    items: mentionItemsMatching(itemsCached, props.query),
-    loading: props.loading,
-    query: props.query
+    items: mentionItemsMatching(activeCache(), props.query),
+    loading: Boolean(props.loading || allGroupsLoading),
+    query: props.query,
+    canSearchAllGroups: Boolean(!allGroupsActive && props.query && canSearchAllGroupsFor(model.value)),
+    onSearchAllGroups: searchAllGroups
+  });
+
+  const searchAllGroups = async () => {
+    if (!canMention() || allGroupsActive || !latestProps) { return; }
+
+    allGroupsActive = true;
+    allGroupsLoading = true;
+    allGroupsCached.splice(0, allGroupsCached.length, ...itemsCached);
+    activeComponent?.updateProps(listProps(latestProps));
+    latestProps.editor?.commands?.focus();
+
+    try {
+      const query = (latestProps.query || '').toLowerCase();
+      const rows = await fetchMentionItems(model.value, query, { scope: 'all_groups' });
+      if (allGroupsActive) {
+        mergeInto(allGroupsCached, rows);
+      }
+    } finally {
+      allGroupsLoading = false;
+      if (activeComponent && latestProps) {
+        activeComponent.updateProps(listProps(latestProps));
+      }
+    }
+  };
+
+  onMounted(() => {
+    if (canMention()) { loadInitialItems(); }
   });
 
   return {
@@ -103,27 +136,31 @@ export function useMentionSuggestion(model, allowMentions = true) {
       command: insertMentionSelection,
       debounce: 500,
       initialItems: itemsCached,
-      items: ({ query }) => query ? loadItems(query.toLowerCase()) : loadInitialItems(),
+      items: ({ query }) => query ? loadItems(query.toLowerCase()) : (allGroupsActive ? loadItems('') : loadInitialItems()),
       render: () => {
         let component = null;
         let unmount = null;
 
         return {
           onStart: props => {
+            latestProps = props;
             component = new VueRenderer(MentionSuggestionList, {
               editor: props.editor,
               props: listProps(props)
             });
+            activeComponent = component;
             if (component.element) {
               unmount = props.mount(component.element);
             }
           },
 
           onBeforeUpdate: props => {
+            latestProps = props;
             component?.updateProps(listProps(props));
           },
 
           onUpdate: props => {
+            latestProps = props;
             component?.updateProps(listProps(props));
           },
 
@@ -132,6 +169,11 @@ export function useMentionSuggestion(model, allowMentions = true) {
           onExit: () => {
             unmount?.();
             component?.destroy();
+            if (activeComponent === component) { activeComponent = null; }
+            latestProps = null;
+            allGroupsActive = false;
+            allGroupsLoading = false;
+            allGroupsCached.splice(0);
             unmount = null;
             component = null;
           }

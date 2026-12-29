@@ -39,6 +39,33 @@ class Api::V1::TopicItemsController < Api::V1::RestfulController
     render json: data.to_json
   end
 
+  def headings
+    load_and_authorize_topic
+    entries = RichTextHeadings.for_topic_items(@topic, max_level: 3, exclude_unpinned: true).map do |entry|
+      item = entry[:topic_item]
+      actor = item.user
+      actor_payload = if item.kind != 'poll_created' && actor&.is_logged_in?
+        {
+          id: actor.id,
+          name: actor.name,
+          thumb_url: actor.thumb_url,
+          avatar_kind: actor.avatar_kind,
+          avatar_initials: actor.avatar_initials
+        }
+      end
+      {
+        id: item.id,
+        position_key: item.position_key,
+        sequence_id: item.sequence_id,
+        itemable_type: item.itemable_type,
+        pinned: item.pinned,
+        actor: actor_payload,
+        headings: entry[:headings]
+      }
+    end
+    render json: entries, root: false
+  end
+
   def comment
     load_and_authorize_topic
     self.resource = TopicItem.where(topic_id: @topic.id).find_by!(kind: "new_comment", itemable_type: "Comment", itemable_id: params[:comment_id])
@@ -48,14 +75,14 @@ class Api::V1::TopicItemsController < Api::V1::RestfulController
   def pin
     @topic_item = TopicItem.find(params[:id])
     current_user.ability.authorize!(:pin, @topic_item)
-    @topic_item.update(pinned: true, pinned_title: params[:pinned_title])
+    @topic_item.update!(pinned: true, unpinned_at: nil, pinned_title: params[:pinned_title])
     render json: MessageChannelService.serialize_models(@topic_item, scope: default_scope)
   end
 
   def unpin
     @topic_item = TopicItem.find(params[:id])
     current_user.ability.authorize!(:unpin, @topic_item)
-    @topic_item.update(pinned: false)
+    @topic_item.update!(pinned: false, unpinned_at: Time.current)
     render json: MessageChannelService.serialize_models(@topic_item, scope: default_scope)
   end
 
