@@ -370,11 +370,14 @@ test.describe('managing voters', () => {
 
     const voters = await openManageVoters(page);
     const submit = voters.locator('.poll-members-form__submit');
+    await expect(voters.locator('.recipients-autocomplete .chip--select-multi')).toBeVisible();
+    await voters.locator('.recipients-autocomplete .v-chip__close').click();
     await expect(submit).toHaveCount(0);
-    await expect(voters.locator('.v-checkbox')).toHaveCount(0);
+    await expect(voters.locator('.poll-members-form__notify-invitees')).toHaveCount(0);
     await addRecipient(page, 'test@example.com');
     await page.keyboard.press('Escape');
     await expect(submit).toContainText('Add voters');
+    await expect(voters.locator('.poll-members-form__notify-invitees')).toHaveCount(0);
   });
 
   test('an audience is counted before it is expanded into people', async ({ page }) => {
