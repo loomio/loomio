@@ -1,12 +1,12 @@
 ---
 title: Exportación de datos
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: a0409ccf46c388d1
+  introduction: 6625d540545aa43c
   export-data: 7a5e19bf214490b6
   export-group-data-as-csv: e57945f1e329c1cd
   export-group-data-as-html: 8eb16f9b81b88479
@@ -50,9 +50,9 @@ Con la exportación de datos del grupo puedes:
 - [Imprimir o guardar un hilo en PDF o Markdown](/en/user_manual/discussions/using_discussions#print) para tus archivos.
 - Trasladar tu grupo, incluidos sus usuarios, hilos, encuestas y archivos, a otro servidor de Loomio.
 
-Puedes usar esta función para pasar del servicio alojado de Loomio a un [servidor propio](https://github.com/loomio/loomio). Si gestionas tu propio servidor y quieres trasladarte al alojamiento gestionado de Loomio en Estados Unidos, la Unión Europea o Australia, [contacta con nosotros](/contact).
+Puedes usar esta función para trasladarte entre **loomio.com** (el servicio alojado principal de Loomio, alojado en Alemania en la UE), una instancia dedicada de [Private Loomio](/private-host/) en la región que elijas o tu propio [servidor autoalojado](https://github.com/loomio/loomio).
 
-[Contacta con nosotros](/contact) si quieres trasladar un grupo de loomio.com a un servicio regional (loomio.eu para Europa o loomio.nz para Australia y Nueva Zelanda).
+Si gestionas un servidor autoalojado y quieres trasladarte al alojamiento gestionado de Loomio, o si tu organización necesita una instancia dedicada de Private Loomio o alojamiento del Gobierno de Nueva Zelanda en `loomio.nz`, [contacta con nosotros](/contact).
 
 <!-- translation-section: export-data -->
 

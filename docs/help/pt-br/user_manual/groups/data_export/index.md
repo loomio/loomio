@@ -1,12 +1,12 @@
 ---
 title: Exportação de dados
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 9b44c4c77210709e
+  introduction: 76fbe08863daa5ac
   export-data: f6116147c2a5d4e3
   export-group-data-as-csv: 0e50a6b753b87aea
   export-group-data-as-html: 6aa4b1b7d2c5b5f3
@@ -48,9 +48,9 @@ Com a exportação dos dados do grupo, você pode:
 - [Imprimir ou salvar uma conversa como PDF ou Markdown](/en/user_manual/discussions/using_discussions#print) para seus registros.
 - Transferir seu grupo, incluindo seus usuários, conversas, enquetes e arquivos, para outro servidor Loomio.
 
-Você pode usar esse recurso para migrar do serviço de hospedagem do Loomio para um [servidor hospedado por você](https://github.com/loomio/loomio). Se você administra seu próprio servidor e quer migrar para a hospedagem gerenciada do Loomio nos EUA, na União Europeia ou na Austrália, [entre em contato conosco](/contact).
+Você pode usar esse recurso para migrar entre **loomio.com** (o principal serviço hospedado do Loomio, hospedado na Alemanha, na UE), uma instância dedicada do [Private Loomio](/private-host/) na região de sua escolha ou o seu próprio [servidor hospedado por você](https://github.com/loomio/loomio).
 
-[Entre em contato conosco](/contact) se quiser transferir um grupo de loomio.com para um serviço regional (loomio.eu para a Europa ou loomio.nz para a Austrália e a Nova Zelândia).
+Se você administra um servidor próprio e quer migrar para a hospedagem gerenciada do Loomio, ou se sua organização precisa de uma instância dedicada do Private Loomio ou de hospedagem para o Governo da Nova Zelândia em `loomio.nz`, [entre em contato conosco](/contact).
 
 <!-- translation-section: export-data -->
 

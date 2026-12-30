@@ -1,12 +1,12 @@
 ---
 title: Експорт даних
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 345a63c3b0f5e3ef
+  introduction: 8f597bd1267e450a
   export-data: 89effd17fb30b5a7
   export-group-data-as-csv: a17aa8ea8b475bed
   export-group-data-as-html: 8ba08cea41b4a6d5
@@ -48,9 +48,9 @@ title_generated: 3731ce5a495609c0
 - [Друкувати або зберігати тему у форматі PDF або Markdown](/en/user_manual/discussions/using_discussions#print) для власного архіву.
 - Перенести вашу групу разом із користувачами, темами, опитуваннями та файлами на інший сервер Loomio.
 
-Ви можете скористатися цією функцією, щоб перейти із сервісу, який розміщує Loomio, на [власний сервер](https://github.com/loomio/loomio). Якщо ви використовуєте власний сервер і хочете перейти на керований хостинг Loomio у США, ЄС або Австралії, [зв’яжіться з нами](/contact).
+Ви можете скористатися цією функцією, щоб переносити дані між **loomio.com** (основним керованим сервісом Loomio, розміщеним у Німеччині в ЄС), виділеним екземпляром [Private Loomio](/private-host/) у вибраному вами регіоні або вашим [власним сервером](https://github.com/loomio/loomio).
 
-[Зв’яжіться з нами](/contact), якщо ви хочете перенести групу з loomio.com до регіонального сервісу (loomio.eu для Європи або loomio.nz для Австралії та Нової Зеландії).
+Якщо ви використовуєте власний сервер і хочете перейти на керований хостинг Loomio, або якщо вашій організації потрібен виділений екземпляр Private Loomio чи хостинг для уряду Нової Зеландії на `loomio.nz`, [зв’яжіться з нами](/contact).
 
 <!-- translation-section: export-data -->
 

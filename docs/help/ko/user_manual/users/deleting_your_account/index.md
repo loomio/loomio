@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 021c175470e9fbe3
-  what-does-delete-account-mean: f3d78a00381d7430
+  what-does-delete-account-mean: 537eb6a7fcfa9582
   to-delete-your-account-entirely: e281a1f1fbab98ee
 title: 계정 삭제
 title_source: 26a117d6f45e95e8
 title_generated: '07051913f67d3a7e'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +34,7 @@ translated:
 
 활동 내역의 사본이 이미 그룹 멤버에게 이메일로 전송되었을 수 있습니다. Loomio는 이미 전송된 이메일을 삭제할 수 없습니다.
 
-계정을 삭제해도 유료 구독은 취소되지 않습니다. 결제를 중단하려면 [구독](/policy/subscriptions/management/#cancel-your-plan)을 참고하세요.
+계정을 삭제해도 유료 구독은 취소되지 않습니다. 결제를 중단하려면 [구독 관리](/policy/subscriptions/#cancel-your-plan)를 참고하세요.
 
 Loomio의 데이터 처리 방식에 관한 자세한 내용은 [개인정보 처리방침](/policy/privacy/)을 참고하거나 [문의하세요](/contact). 계정을 삭제하기 전에 그룹 기록의 사본이 필요하다면 그룹 관리자가 [그룹 데이터를 내보낼 수 있습니다](/en/user_manual/groups/data_export).
 

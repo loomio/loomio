@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -12,7 +12,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: b7d693dce513fe95
+  introduction: 0a6154b57c212254
   export-data: 3937c15fd6985ffc
   export-group-data-as-csv: d399694322f69014
   export-group-data-as-html: 291fd7123891e694
@@ -26,11 +26,11 @@ generated:
 title: Duomenų eksportavimas
 title_source: 29049648f87b87f5
 title_generated: c03ec434135ec44c
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ Su grupės duomenų eksportavimu gali:
 - [Atsispausdinti arba išsaugoti giją kaip PDF ar Markdown](/en/user_manual/discussions/using_discussions#print) savo įrašams.
 - Perkelti savo grupę, įskaitant jos naudotojus, gijas, apklausas ir failus, į kitą „Loomio“ serverį.
 
-Šią funkciją gali naudoti, kad pereitum iš „Loomio“ prieglobos paslaugos į [savarankiškai prižiūrimą serverį](https://github.com/loomio/loomio). Jei turi savo serverį ir nori pereiti prie „Loomio“ valdomos prieglobos JAV, ES arba Australijoje, [susisiek su mumis](/contact).
+Šią funkciją gali naudoti, kad perkeltum grupę tarp **loomio.com** (pagrindinės „Loomio“ prieglobos paslaugos, teikiamos Vokietijoje, ES), skirtosios [Private Loomio](/private-host/) sistemos tavo pasirinktame regione arba savo [savarankiškai prižiūrimo serverio](https://github.com/loomio/loomio).
 
-[Susisiek su mumis](/contact), jei nori perkelti grupę iš loomio.com į regioninę paslaugą (loomio.eu Europai arba loomio.nz Australijai ir Naujajai Zelandijai).
+Jei naudoji savarankiškai prižiūrimą serverį ir nori pereiti prie „Loomio“ valdomos prieglobos arba jei tavo organizacijai reikalinga skirtoji „Private Loomio“ sistema ar Naujosios Zelandijos vyriausybės priegloba adresu `loomio.nz`, [susisiek su mumis](/contact).
 
 <!-- translation-section: export-data -->
 

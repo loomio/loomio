@@ -101,6 +101,63 @@ class HelpAssistantServiceTest < ActiveSupport::TestCase
     assert_includes mail_body, "/docs/fr/user_manual/groups/member_management"
   end
 
+  test "resolves site page citations and includes their real urls in support reports" do
+    Dir.mktmpdir do |public_dir|
+      privacy_dir = Pathname(public_dir).join("policy/privacy")
+      privacy_dir.mkpath
+      privacy_dir.join("index.html").write(<<~HTML)
+        <!doctype html>
+        <html>
+          <body>
+            <main>
+              <article class="prose">
+                <h1>Privacy policy</h1>
+                <h2 id="location-of-data">Location of data</h2>
+                <p>Hosted in Germany (EU).</p>
+              </article>
+            </main>
+          </body>
+        </html>
+      HTML
+
+      manual_index = HelpManualIndex.new(public_root: public_dir)
+      fake_client = FakeClient.new(
+        {
+          answer: "loomio.com is hosted in Germany (EU).",
+          citations: [ { path: "policy/privacy", anchor: "location-of-data" } ],
+          answered_from_docs: true,
+          question_summary: "Where Loomio stores data"
+        }
+      )
+
+      result = HelpAssistantService.ask(
+        question: "Where does Loomio keep data?",
+        locale: "en",
+        source: "help",
+        actor: @user,
+        client: fake_client,
+        manual_index: manual_index
+      )
+
+      assert_equal 1, result.citations.size
+      assert_equal "policy/privacy", result.citations.first.path
+      assert_equal "Privacy policy", result.citations.first.title
+      assert_equal "Location of data", result.citations.first.section_title
+      assert_equal "/policy/privacy/#location-of-data", result.citations.first.url
+
+      assert_emails 1 do
+        perform_enqueued_jobs do
+          HelpAssistantService.report_unsatisfactory(token: result.report_token, actor: @user)
+        end
+      end
+
+      mail = ActionMailer::Base.deliveries.last
+      mail_body = mail.html_part ? mail.html_part.body.decoded : mail.body.decoded
+      assert_includes mail_body, "/policy/privacy/#location-of-data"
+      refute_includes mail_body, "/docs/en/policy/privacy"
+    end
+  end
+
   test "rejects tampered or another user's report token" do
     token = HelpAssistantService.sign_report_payload(
       user_id: @user.id,

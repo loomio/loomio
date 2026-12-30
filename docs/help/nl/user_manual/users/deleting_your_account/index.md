@@ -1,17 +1,17 @@
 ---
 title: Je account verwijderen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: fc03780a37bfa0db
-  what-does-delete-account-mean: 933daf5554ffecb0
+  what-does-delete-account-mean: 43f19c3c5383e9a9
   to-delete-your-account-entirely: 6fb91a904bf6c9c8
 title_source: 26a117d6f45e95e8
 title_generated: 745ab933a786e5d5
@@ -34,7 +34,7 @@ Je account verwijderen is definitief en kan niet ongedaan worden gemaakt. Wannee
 
 Kopieën van je activiteit zijn mogelijk al per e-mail naar groepsleden verstuurd. Loomio kan e-mails die al zijn verstuurd niet verwijderen.
 
-Als je je account verwijdert, wordt een betaald abonnement niet opgezegd. Bekijk [Abonnementen](/policy/subscriptions/management/#cancel-your-plan) om je betalingen te stoppen.
+Als je je account verwijdert, wordt een betaald abonnement niet opgezegd. Bekijk [Abonnementsbeheer](/policy/subscriptions/#cancel-your-plan) om je betalingen te stoppen.
 
 Meer informatie over hoe Loomio met je gegevens omgaat, vind je in ons [privacybeleid](/policy/privacy/). Je kunt ook [contact met ons opnemen](/contact). Als je eerst een kopie van de gegevens van een groep nodig hebt, kan een groepsadmin [de gegevens van de groep exporteren](/en/user_manual/groups/data_export).
 

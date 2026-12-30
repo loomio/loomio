@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -12,7 +12,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 916eb86e90331225
+  introduction: 41a33c06ee192a7c
   export-data: 87326f0f2642f47b
   export-group-data-as-csv: 27ed6aece526e3b4
   export-group-data-as-html: 5e8ee19f6d20512d
@@ -26,11 +26,11 @@ generated:
 title: Exportació de dades
 title_source: 29049648f87b87f5
 title_generated: 90049bb80eb29983
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ Amb l'exportació de dades del grup, pots:
 - [Imprimir o desar un fil en PDF o Markdown](/en/user_manual/discussions/using_discussions#print) per conservar-ne una còpia.
 - Traslladar el teu grup, inclosos els usuaris, els fils, les enquestes i els fitxers, a un altre servidor de Loomio.
 
-Pots fer servir aquesta funció per passar del servei allotjat de Loomio a un [servidor propi](https://github.com/loomio/loomio). Si gestiones el teu propi servidor i vols passar a l'allotjament gestionat de Loomio als EUA, a la UE o a Austràlia, [contacta amb nosaltres](/contact).
+Pots fer servir aquesta funció per traslladar-te entre **loomio.com** (el servei allotjat principal de Loomio, allotjat a Alemanya, a la UE), una instància dedicada de [Private Loomio](/private-host/) a la regió que triïs o el teu [servidor autoallotjat](https://github.com/loomio/loomio).
 
-[Contacta amb nosaltres](/contact) si vols traslladar un grup de loomio.com a un servei regional (loomio.eu per a Europa, o loomio.nz per a Austràlia i Nova Zelanda).
+Si gestiones un servidor autoallotjat i vols passar a l'allotjament gestionat de Loomio, o si la teva organització necessita una instància dedicada de Private Loomio o l'allotjament del govern de Nova Zelanda a `loomio.nz`, [contacta amb nosaltres](/contact).
 
 <!-- translation-section: export-data -->
 

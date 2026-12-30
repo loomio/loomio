@@ -1,12 +1,12 @@
 ---
 title: Data exporteren
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 324e1d32e6d7de23
+  introduction: 8a5767051c5a68a1
   export-data: 68ddcef577613838
   export-group-data-as-csv: b18bcd2207aa9069
   export-group-data-as-html: 4fd1d9e459958d71
@@ -48,9 +48,9 @@ Met het exporteren van groepsdata kun je:
 - [Een thread afdrukken of opslaan als PDF of Markdown](/en/user_manual/discussions/using_discussions#print) voor je archief.
 - Je groep, inclusief de gebruikers, threads, peilingen en bestanden, verplaatsen naar een andere Loomio-server.
 
-Je kunt deze functie gebruiken om van de hostingdienst van Loomio over te stappen naar een [server die je zelf host](https://github.com/loomio/loomio). Als je een eigen server draait en wilt overstappen naar de beheerde hosting van Loomio in de VS, de EU of Australië, [neem dan contact met ons op](/contact).
+Je kunt deze functie gebruiken om over te stappen tussen **loomio.com** (de primaire gehoste dienst van Loomio, gehost in Duitsland in de EU), een eigen [Private Loomio](/private-host/)-instantie in een regio naar keuze, of je eigen [zelfgehoste server](https://github.com/loomio/loomio).
 
-[Neem contact met ons op](/contact) als je een groep wilt verplaatsen van loomio.com naar een regionale dienst (loomio.eu voor Europa of loomio.nz voor Australië en Nieuw-Zeeland).
+Als je een eigen server draait en wilt overstappen naar de beheerde hosting van Loomio, of als je organisatie een eigen Private Loomio-instantie of hosting voor de Nieuw-Zeelandse overheid op `loomio.nz` nodig heeft, [neem dan contact met ons op](/contact).
 
 <!-- translation-section: export-data -->
 

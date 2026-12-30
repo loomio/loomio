@@ -1,12 +1,12 @@
 ---
 title: Adatok exportálása
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 53bfe8380017a92f
+  introduction: 2a9f6b4d4aff45ad
   export-data: a26123a32ba47f48
   export-group-data-as-csv: a92b9e4cf674d697
   export-group-data-as-html: 125ef7928485ec33
@@ -48,9 +48,9 @@ A csoportadatok exportálásával a következőket teheted:
 - [Kinyomtathatsz vagy PDF vagy Markdown formátumban menthetsz egy szálat](/en/user_manual/discussions/using_discussions#print) a nyilvántartásodhoz.
 - Átköltöztetheted a csoportodat a felhasználóival, szálaival, szavazásaival és fájljaival együtt egy másik Loomio-szerverre.
 
-Ezzel a funkcióval a Loomio tárhelyszolgáltatásáról [saját üzemeltetésű szerverre](https://github.com/loomio/loomio) költözhetsz. Ha saját szervert üzemeltetsz, és a Loomio felügyelt tárhelyszolgáltatására szeretnél költözni az USA-ban, az EU-ban vagy Ausztráliában, [lépj kapcsolatba velünk](/contact).
+Ezzel a funkcióval átköltözhetsz a **loomio.com** (a Loomio elsődleges, az EU-ban, Németországban üzemeltetett tárhelyszolgáltatása), egy általad választott régióban lévő dedikált [Private Loomio](/private-host/) példány vagy egy [saját üzemeltetésű szerver](https://github.com/loomio/loomio) között.
 
-[Lépj kapcsolatba velünk](/contact), ha egy csoportot a loomio.com-ról valamelyik regionális szolgáltatásra szeretnél áthelyezni (Európában a loomio.eu-ra, Ausztráliában és Új-Zélandon pedig a loomio.nz-re).
+Ha saját szervert üzemeltetsz, és a Loomio felügyelt tárhelyszolgáltatására szeretnél költözni, vagy ha a szervezetednek dedikált Private Loomio példányra vagy új-zélandi kormányzati tárhelyszolgáltatásra van szüksége a `loomio.nz` oldalon, [lépj kapcsolatba velünk](/contact).
 
 <!-- translation-section: export-data -->
 

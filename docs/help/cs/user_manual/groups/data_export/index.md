@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -12,7 +12,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 0a3932330a2e7392
+  introduction: 7556b9756e0af194
   export-data: dcf0b9e77600d5d4
   export-group-data-as-csv: 8a4b4bf0951b03d4
   export-group-data-as-html: 1f0180fa1b476a56
@@ -26,11 +26,11 @@ generated:
 title: Export dat
 title_source: 29049648f87b87f5
 title_generated: aedd32619b6969c5
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ Export dat skupiny ti umožní:
 - [Vytisknout vlákno nebo ho uložit jako PDF či Markdown](/en/user_manual/discussions/using_discussions#print) pro vlastní záznamy.
 - Přesunout svou skupinu včetně uživatelů, vláken, anket a souborů na jiný server Loomio.
 
-Pomocí této funkce můžeš přejít z hostované služby Loomio na [vlastní server](https://github.com/loomio/loomio). Pokud provozuješ vlastní server a chceš přejít na spravovaný hosting Loomio v USA, EU nebo Austrálii, [kontaktuj nás](/contact).
+Pomocí této funkce můžeš přecházet mezi **loomio.com** (hlavní hostovanou službou Loomio, provozovanou v Německu v EU), vyhrazenou instancí [Private Loomio](/private-host/) ve zvoleném regionu nebo vlastním [samostatně hostovaným serverem](https://github.com/loomio/loomio).
 
-[Kontaktuj nás](/contact), pokud chceš převést skupinu z loomio.com na regionální službu (loomio.eu pro Evropu nebo loomio.nz pro Austrálii a Nový Zéland).
+Pokud provozuješ vlastní server a chceš přejít na spravovaný hosting Loomio, nebo pokud tvá organizace potřebuje vyhrazenou instanci Private Loomio či hosting pro novozélandskou vládu na `loomio.nz`, [kontaktuj nás](/contact).
 
 <!-- translation-section: export-data -->
 

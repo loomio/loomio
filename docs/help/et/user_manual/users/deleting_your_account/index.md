@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: de41e6d70af9485d
-  what-does-delete-account-mean: b8c9910922dd4ce5
+  what-does-delete-account-mean: 922ee47be2b896a8
   to-delete-your-account-entirely: 11ae6368422ac7e3
 title: Konto kustutamine
 title_source: 26a117d6f45e95e8
 title_generated: 497f813f3f025d8b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +34,7 @@ Konto kustutamine on lõplik ja seda ei saa tagasi võtta. Kui kustutad oma kont
 
 Koopiad sinu tegevusest võivad olla juba grupi liikmetele e-postiga saadetud. Loomio ei saa juba saadetud e-kirju kustutada.
 
-Konto kustutamine ei tühista tasulist tellimust. Maksete peatamiseks vaata [Tellimused](/policy/subscriptions/management/#cancel-your-plan).
+Konto kustutamine ei tühista tasulist tellimust. Maksete peatamiseks vaata [Tellimuse haldamine](/policy/subscriptions/#cancel-your-plan).
 
 Üksikasju selle kohta, kuidas Loomio sinu andmeid töötleb, vaata meie [privaatsuspoliitikast](/policy/privacy/) või [võta meiega ühendust](/contact). Kui vajad esmalt koopiat grupi andmetest, saab grupi administraator [eksportida grupi andmed](/en/user_manual/groups/data_export).
 

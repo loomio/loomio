@@ -1,17 +1,17 @@
 ---
 title: מחיקת החשבון
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: b1681f7ae7e57c62
-  what-does-delete-account-mean: 735d9e217815626b
+  what-does-delete-account-mean: 38ad7364fe51e90f
   to-delete-your-account-entirely: 14b16ae355195804
 title_source: 26a117d6f45e95e8
 title_generated: d55614d774b47429
@@ -34,7 +34,7 @@ title_generated: d55614d774b47429
 
 ייתכן שעותקים של הפעילות כבר נשלחו בדוא״ל לחברי הקבוצות. Loomio אינה יכולה למחוק הודעות דוא״ל שכבר נשלחו.
 
-מחיקת החשבון אינה מבטלת מינוי בתשלום. להפסקת התשלומים, יש לעיין ב[מינויים](/policy/subscriptions/management/#cancel-your-plan).
+מחיקת החשבון אינה מבטלת מינוי בתשלום. להפסקת התשלומים, יש לעיין ב[ניהול מינויים](/policy/subscriptions/#cancel-your-plan).
 
 לפרטים על אופן הטיפול של Loomio בנתונים, ניתן לעיין ב[מדיניות הפרטיות](/policy/privacy/) שלנו או [ליצור איתנו קשר](/contact). אם נדרש תחילה עותק של רשומות קבוצה, מנהל קבוצה יכול [לייצא את נתוני הקבוצה](/en/user_manual/groups/data_export).
 

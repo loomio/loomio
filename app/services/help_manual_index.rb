@@ -7,15 +7,45 @@ require "redcarpet"
 require "yaml"
 
 # Loads and indexes the published English Loomio user manual from docs/help/
-# so the AI help assistant can ground answers strictly in real pages, validate
-# citation paths and heading anchors, and resolve legacy redirect paths.
+# alongside built loomio-website policy and pricing pages copied into public/
+# by deploy.rb. Keeps the corpus grounded in real pages, validates citation
+# paths and heading anchors, and resolves legacy redirect paths.
 class HelpManualIndex
   DOCS_ROOT = Rails.root.join("docs/help").freeze
-  ENGLISH_ROOT = DOCS_ROOT.join("en").freeze
+  PUBLIC_ROOT = Rails.root.join("public").freeze
   CHANGELOG_PREFIX = "user_manual/changelog"
 
+  # Built loomio-website pages copied into public/ by deploy.rb. Missing files
+  # (such as in development, tests, or self-hosted installs without the
+  # marketing site) are skipped automatically.
+  SITE_PAGES = [
+    # Policies & legal
+    { path: "policy" },
+    { path: "policy/privacy" },
+    { path: "policy/terms" },
+    { path: "policy/dpa" },
+    { path: "policy/security" },
+    { path: "policy/subprocessors" },
+    { path: "policy/subscriptions" },
+
+    # Pricing, plans, and Private Loomio
+    { path: "pricing", title: "Pricing" },
+    { path: "private-host", title: "Loomio Private Host" }
+  ].freeze
+
+  SITE_NOISE_SELECTOR = "script, style, svg, noscript, nav, footer, [aria-hidden='true']"
+  SITE_ANCHOR_MAX = 25
+
   Heading = Data.define(:id, :title)
-  Page = Data.define(:path, :source_path, :title, :headings, :content)
+  Page = Data.define(:path, :source_path, :title, :headings, :content, :kind) do
+    def manual?
+      kind == :manual
+    end
+
+    def site?
+      kind == :site
+    end
+  end
 
   def self.instance
     @instance ||= new
@@ -25,10 +55,12 @@ class HelpManualIndex
     @instance = nil
   end
 
-  def initialize(docs_root: DOCS_ROOT)
+  def initialize(docs_root: DOCS_ROOT, public_root: PUBLIC_ROOT)
     @docs_root = Pathname(docs_root)
     @english_root = @docs_root.join("en")
-    @pages = load_pages
+    @public_root = Pathname(public_root)
+    @site_specs_by_path = SITE_PAGES.index_by { |spec| normalize_path(spec.fetch(:path)) }
+    @pages = load_pages + load_site_pages
     @pages_by_path = @pages.index_by(&:path)
     @redirects = load_redirects
     @published_locales = load_published_locales
@@ -38,14 +70,16 @@ class HelpManualIndex
 
   attr_reader :pages, :corpus_prompt
 
-  # Resolves a manual path from <help-btn>, /docs URLs, or model citations into
-  # a published Page, stripping locale prefixes, anchors, and .html suffixes
-  # and following redirects.yml for legacy URLs.
+  # Resolves a manual or site path from <help-btn>, /docs URLs, site URLs, or
+  # model citations into a published Page, stripping locale prefixes, anchors,
+  # and .html suffixes and following redirects.yml for legacy URLs.
   def find_page(raw_path)
     normalized = normalize_path(raw_path)
     return nil if normalized.blank?
 
-    @pages_by_path[normalized] || @pages_by_path[@redirects[normalized]]
+    @pages_by_path[normalized] ||
+      @pages_by_path[@redirects[normalized]] ||
+      find_localized_site_page(normalized)
   end
 
   def find_heading(page, anchor)
@@ -62,20 +96,34 @@ class HelpManualIndex
   def localized_title(page, locale: "en")
     return nil unless page
 
-    resolved = resolve_locale(locale)
-    return page.title if resolved == "en"
+    if page.site?
+      site_locale = resolve_site_locale(page, locale)
+      return page.title unless site_locale
 
-    localized_metadata_for(page, resolved)[:title] || page.title
+      localized_site_metadata_for(page, site_locale)[:title] || page.title
+    else
+      resolved = resolve_locale(locale)
+      return page.title if resolved == "en"
+
+      localized_metadata_for(page, resolved)[:title] || page.title
+    end
   end
 
   def localized_heading_title(page, anchor, locale: "en")
     heading = find_heading(page, anchor)
     return nil unless heading
 
-    resolved = resolve_locale(locale)
-    return heading.title if resolved == "en"
+    if page.site?
+      site_locale = resolve_site_locale(page, locale)
+      return heading.title unless site_locale
 
-    localized_metadata_for(page, resolved)[:headings][heading.id] || heading.title
+      localized_site_metadata_for(page, site_locale)[:headings][heading.id] || heading.title
+    else
+      resolved = resolve_locale(locale)
+      return heading.title if resolved == "en"
+
+      localized_metadata_for(page, resolved)[:headings][heading.id] || heading.title
+    end
   end
 
   def resolve_locale(app_locale)
@@ -92,13 +140,22 @@ class HelpManualIndex
     page = path.is_a?(Page) ? path : find_page(path)
     return nil unless page
 
-    resolved_locale = resolve_locale(locale)
-    base = "/docs/#{resolved_locale}/#{page.path}"
     cleaned_anchor = anchor.to_s.delete_prefix("#").strip
-    if cleaned_anchor.present? && valid_anchor?(page, cleaned_anchor)
-      "#{base}##{cleaned_anchor}"
+
+    if page.site?
+      site_locale = resolve_site_locale(page, locale)
+      base = site_locale ? "/#{site_locale}/#{page.path}/" : "/#{page.path}/"
+      anchor_valid = cleaned_anchor.present? && valid_anchor?(page, cleaned_anchor) &&
+        (site_locale.nil? || localized_site_metadata_for(page, site_locale)[:headings].key?(cleaned_anchor))
+      anchor_valid ? "#{base}##{cleaned_anchor}" : base
     else
-      base
+      resolved_locale = resolve_locale(locale)
+      base = "/docs/#{resolved_locale}/#{page.path}"
+      if cleaned_anchor.present? && valid_anchor?(page, cleaned_anchor)
+        "#{base}##{cleaned_anchor}"
+      else
+        base
+      end
     end
   end
 
@@ -120,6 +177,14 @@ class HelpManualIndex
   end
 
   private
+
+  def find_localized_site_page(normalized)
+    match = normalized.match(%r{\A[a-z]{2}(?:-[a-z]{2})?/(.+)\z})
+    return nil unless match
+
+    candidate = @pages_by_path[match[1]]
+    candidate&.site? ? candidate : nil
+  end
 
   def load_pages
     summary_path = @docs_root.join("SUMMARY.md")
@@ -147,9 +212,201 @@ class HelpManualIndex
         source_path: source_path,
         title: title,
         headings: headings,
-        content: cleaned_content
+        content: cleaned_content,
+        kind: :manual
       )
     end
+  end
+
+  def load_site_pages
+    SITE_PAGES.filter_map do |spec|
+      canonical_path = normalize_path(spec.fetch(:path))
+      file_path = @public_root.join(canonical_path, "index.html")
+      next unless file_path.exist?
+
+      doc = Nokogiri::HTML5.parse(file_path.read)
+      container = extract_site_container(doc)
+      next unless container
+
+      title = spec[:title].presence || extract_site_title(doc, container) || canonical_path
+      headings = extract_site_headings(container, title)
+      content = extract_site_content(container)
+      next if content.blank?
+
+      Page.new(
+        path: canonical_path,
+        source_path: "#{canonical_path}/index.html",
+        title: title,
+        headings: headings,
+        content: content,
+        kind: :site
+      )
+    end
+  end
+
+  def extract_site_container(doc)
+    if (prose = doc.at_css("article.prose"))
+      return prose
+    end
+
+    main = doc.at_css("main")
+    if main
+      articles = main.css("article")
+      return articles.first if articles.length == 1
+
+      return main
+    end
+
+    doc.at_css("article") || doc.at_css("body")
+  end
+
+  def extract_site_title(doc, container)
+    heading_text = clean_inline_text(container.at_css("h1")&.text) ||
+      clean_inline_text(doc.at_css("h1")&.text)
+    return heading_text if heading_text.present?
+
+    raw_title = clean_inline_text(doc.at_css("title")&.text)
+    raw_title&.sub(/\s*[-–—|]\s*Loomio\z/i, "")&.strip.presence
+  end
+
+  def extract_localized_site_title(doc, container, page)
+    if @site_specs_by_path.dig(page.path, :title).present?
+      raw_title = clean_inline_text(doc.at_css("title")&.text)
+      return raw_title&.sub(/\s*[-–—|]\s*Loomio\z/i, "")&.strip.presence || extract_site_title(doc, container)
+    end
+
+    extract_site_title(doc, container)
+  end
+
+  def extract_site_headings(container, page_title)
+    headings = [ Heading.new(id: nil, title: page_title) ]
+    seen_ids = {}
+
+    container.css("h2, h3, h4").each do |node|
+      id = node["id"].to_s.strip
+      next if id.blank? || seen_ids[id]
+
+      title = clean_inline_text(node.text)
+      next if title.blank?
+
+      seen_ids[id] = true
+      headings << Heading.new(id: id, title: title)
+    end
+
+    headings
+  end
+
+  def extract_site_content(container)
+    fragment = container.dup
+    fragment.css(SITE_NOISE_SELECTOR).remove
+    blocks = []
+    collect_site_blocks(fragment, blocks)
+    blocks.join("\n\n").gsub(/\n{3,}/, "\n\n").strip
+  end
+
+  def collect_site_blocks(node, blocks)
+    node.children.each do |child|
+      next unless child.element?
+
+      case child.name
+      when "h1", "h2", "h3", "h4", "h5", "h6"
+        text = clean_inline_text(child.text)
+        level = child.name[1].to_i
+        blocks << "#{'#' * level} #{text}" if text.present?
+      when "p", "blockquote"
+        text = clean_inline_text(child.text)
+        blocks << text if text.present?
+      when "ul", "ol"
+        items = child.xpath("./li").filter_map do |li|
+          text = clean_inline_text(li.text)
+          "- #{text}" if text.present?
+        end
+        blocks << items.join("\n") if items.any?
+      when "table"
+        rows = child.css("tr").filter_map do |tr|
+          cells = tr.xpath("./th | ./td").map { |cell| clean_inline_text(cell.text).to_s }
+          "| #{cells.join(' | ')} |" if cells.any?(&:present?)
+        end
+        blocks << rows.join("\n") if rows.any?
+      when "details"
+        summary = clean_inline_text(child.at_css("summary")&.text)
+        blocks << "### #{summary}" if summary.present?
+        child.children.each do |detail_child|
+          next if detail_child.element? && detail_child.name == "summary"
+
+          if detail_child.element?
+            collect_site_blocks_for_element(detail_child, blocks)
+          else
+            text = clean_inline_text(detail_child.text)
+            blocks << text if text.present?
+          end
+        end
+      when "pre"
+        text = child.text.to_s.strip
+        blocks << "```\n#{text}\n```" if text.present?
+      when "button"
+        next
+      else
+        collect_site_blocks(child, blocks)
+      end
+    end
+  end
+
+  def collect_site_blocks_for_element(element, blocks)
+    case element.name
+    when "p", "blockquote", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "table", "details", "pre"
+      wrapper = Nokogiri::XML::Node.new("div", element.document)
+      wrapper.add_child(element.dup)
+      collect_site_blocks(wrapper, blocks)
+    else
+      collect_site_blocks(element, blocks)
+    end
+  end
+
+  def clean_inline_text(raw)
+    return nil if raw.nil?
+
+    raw.gsub(/\s+/, " ").strip.presence
+  end
+
+  def resolve_site_locale(page, app_locale)
+    raw = app_locale.to_s.strip.downcase
+    return nil if raw.blank? || raw == "en" || raw.start_with?("en-", "en_")
+
+    hyphenated = raw.tr("_", "-")
+    candidates = [ hyphenated, hyphenated.split("-").first ].compact.uniq
+    candidates.find do |code|
+      next false if code == "en"
+
+      @public_root.join(code, page.path, "index.html").exist?
+    end
+  end
+
+  def localized_site_metadata_for(page, site_locale)
+    cache_key = [ :site, site_locale, page.path ]
+    return @localized_metadata[cache_key] if @localized_metadata.key?(cache_key)
+
+    file_path = @public_root.join(site_locale, page.path, "index.html")
+    unless file_path.exist?
+      return @localized_metadata[cache_key] = { title: nil, headings: {} }
+    end
+
+    doc = Nokogiri::HTML5.parse(file_path.read)
+    container = extract_site_container(doc)
+    title = extract_localized_site_title(doc, container, page) if container
+    headings = {}
+
+    if container
+      container.css("h2, h3, h4").each do |node|
+        id = node["id"].to_s.strip
+        next if id.blank? || headings.key?(id)
+
+        text = clean_inline_text(node.text)
+        headings[id] = text if text.present?
+      end
+    end
+
+    @localized_metadata[cache_key] = { title: title, headings: headings }
   end
 
   def load_redirects
@@ -306,7 +563,8 @@ class HelpManualIndex
 
   def build_corpus_prompt
     @pages.map do |page|
-      anchor_list = page.headings.drop(1).map(&:id).first(20)
+      anchor_limit = page.site? ? SITE_ANCHOR_MAX : 20
+      anchor_list = page.headings.drop(1).filter_map(&:id).first(anchor_limit)
       header = "=== PAGE: #{page.path} | TITLE: #{page.title} ==="
       header += "\nANCHORS: #{anchor_list.join(', ')}" if anchor_list.any?
       "#{header}\n#{page.content}"

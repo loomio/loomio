@@ -1,12 +1,12 @@
 ---
 title: Экспорт данных
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 5ba834b880ed8619
+  introduction: ef7ae727802795fd
   export-data: 9c989cac6eef4150
   export-group-data-as-csv: 6133373d9623cd50
   export-group-data-as-html: 2bc2e5ebeb1904dc
@@ -48,9 +48,9 @@ title_generated: 9b1c36752e0fd859
 - [Распечатать ветку или сохранить её в PDF или Markdown](/en/user_manual/discussions/using_discussions#print) для архива.
 - Перенести группу, включая её пользователей, ветки, опросы и файлы, на другой сервер Loomio.
 
-Вы можете воспользоваться этой функцией для перехода с хостинга Loomio на [собственный сервер](https://github.com/loomio/loomio). Если вы используете собственный сервер и хотите перейти на управляемый хостинг Loomio в США, ЕС или Австралии, [свяжитесь с нами](/contact).
+Вы можете использовать эту функцию для перехода между **loomio.com** (основным облачным сервисом Loomio, размещённым в Германии в ЕС), выделенным экземпляром [Private Loomio](/private-host/) в выбранном вами регионе или вашим [собственным сервером](https://github.com/loomio/loomio).
 
-[Свяжитесь с нами](/contact), если вы хотите перенести группу с loomio.com на региональный сервис (loomio.eu для Европы или loomio.nz для Австралии и Новой Зеландии).
+Если вы используете собственный сервер и хотите перейти на управляемый хостинг Loomio или если вашей организации нужен выделенный экземпляр Private Loomio либо хостинг для государственных учреждений Новой Зеландии на `loomio.nz`, [свяжитесь с нами](/contact).
 
 <!-- translation-section: export-data -->
 

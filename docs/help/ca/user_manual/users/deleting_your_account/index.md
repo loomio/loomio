@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 0b279dc1ccd0a5ca
-  what-does-delete-account-mean: 40bdcc78a944a44a
+  what-does-delete-account-mean: 03ca5ca5575f5b35
   to-delete-your-account-entirely: dc700009d879c929
 title: Eliminar el teu compte
 title_source: 26a117d6f45e95e8
 title_generated: 6b96e6c5d95775da
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +34,7 @@ Eliminar el teu compte és permanent i no es pot desfer. Quan elimines el teu co
 
 És possible que ja s'hagin enviat còpies de la teva activitat per correu electrònic als membres dels grups. Loomio no pot eliminar els correus electrònics que ja s'han enviat.
 
-Eliminar el teu compte no cancel·la una subscripció de pagament. Per deixar de pagar, consulta [Subscripcions](/policy/subscriptions/management/#cancel-your-plan).
+Eliminar el teu compte no cancel·la una subscripció de pagament. Per deixar de pagar, consulta [Gestió de subscripcions](/policy/subscriptions/#cancel-your-plan).
 
 Per saber com Loomio tracta les teves dades, consulta la nostra [política de privadesa](/policy/privacy/) o [contacta amb nosaltres](/contact). Si abans necessites una còpia dels registres d'un grup, un admin del grup pot [exportar les dades del grup](/en/user_manual/groups/data_export).
 

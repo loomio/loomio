@@ -1,12 +1,12 @@
 ---
 title: Esportazione dei dati
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: e20f97ea0a645738
+  introduction: 0e201f25650e563b
   export-data: 5245691b36784aea
   export-group-data-as-csv: 40d3bfdb6fb3c109
   export-group-data-as-html: 407c1725d6d48d50
@@ -48,9 +48,9 @@ Con l'esportazione dei dati del gruppo puoi:
 - [Stampare o salvare una conversazione in PDF o Markdown](/en/user_manual/discussions/using_discussions#print) per conservarne una copia.
 - Trasferire il tuo gruppo, compresi i suoi utenti, le conversazioni, i sondaggi e i file, su un altro server Loomio.
 
-Puoi usare questa funzione per passare dal servizio di hosting di Loomio a un [server gestito da te](https://github.com/loomio/loomio). Se gestisci un tuo server e vuoi passare all'hosting gestito da Loomio negli Stati Uniti, nell'Unione europea o in Australia, [contattaci](/contact).
+Puoi usare questa funzione per spostarti tra **loomio.com** (il servizio principale gestito da Loomio, ospitato in Germania nell'UE), un'istanza dedicata [Private Loomio](/private-host/) nella regione che preferisci o il tuo [server gestito da te](https://github.com/loomio/loomio).
 
-[Contattaci](/contact) se vuoi trasferire un gruppo da loomio.com a un servizio regionale (loomio.eu per l'Europa o loomio.nz per l'Australia e la Nuova Zelanda).
+Se gestisci un tuo server e vuoi passare all'hosting gestito da Loomio, oppure se la tua organizzazione ha bisogno di un'istanza dedicata Private Loomio o dell'hosting per il governo della Nuova Zelanda su `loomio.nz`, [contattaci](/contact).
 
 <!-- translation-section: export-data -->
 

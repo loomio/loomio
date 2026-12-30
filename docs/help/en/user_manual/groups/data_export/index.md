@@ -13,9 +13,9 @@ With group data export, you can:
 - [Print or save a thread as PDF or Markdown](/en/user_manual/discussions/using_discussions#print) for your records.
 - Move your group, including its users, threads, polls, and files, to another Loomio server.
 
-You can use this feature to move from Loomio's hosted service to a [self-hosted server](https://github.com/loomio/loomio). If you run your own server and want to move to Loomio's managed hosting in the USA, EU, or Australia, [contact us](/contact).
+You can use this feature to move between **loomio.com** (Loomio's primary hosted service, hosted in Germany in the EU), a dedicated [Private Loomio](/private-host/) instance in your chosen region, or your own [self-hosted server](https://github.com/loomio/loomio).
 
-[Contact us](/contact) if you want to transfer a group from loomio.com to a regional service (loomio.eu for Europe, or loomio.nz for Australia and New Zealand).
+If you run a self-hosted server and want to move to Loomio's managed hosting, or if your organization needs a dedicated Private Loomio instance or New Zealand Government hosting on `loomio.nz`, [contact us](/contact).
 
 <!-- translation-section: export-data -->
 

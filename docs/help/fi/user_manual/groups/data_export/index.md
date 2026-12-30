@@ -1,12 +1,12 @@
 ---
 title: Tietojen vienti
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 0cb640b6f7387cdd
+  introduction: d8f48b2a8f591e79
   export-data: eac98627b525f421
   export-group-data-as-csv: 0e9c34d348865cbb
   export-group-data-as-html: b0237407429cc415
@@ -50,9 +50,9 @@ Ryhmän tietojen vientitoiminnolla voit:
 - [Tulostaa ketjun tai tallentaa sen PDF- tai Markdown-muodossa](/en/user_manual/discussions/using_discussions#print) arkistoosi.
 - Siirtää ryhmäsi käyttäjineen, ketjuineen, kyselyineen ja tiedostoineen toiselle Loomio-palvelimelle.
 
-Voit käyttää tätä toimintoa siirtyäksesi Loomion ylläpitämästä palvelusta [itse ylläpitämällesi palvelimelle](https://github.com/loomio/loomio). Jos ylläpidät omaa palvelinta ja haluat siirtyä Loomion ylläpitämään palveluun Yhdysvalloissa, EU:ssa tai Australiassa, [ota meihin yhteyttä](/contact).
+Voit käyttää tätä toimintoa siirtyäksesi **loomio.com**-palvelun (Loomion ensisijainen ylläpidetty palvelu, joka sijaitsee Saksassa EU:ssa), valitsemallasi alueella sijaitsevan oman [Private Loomio](/private-host/) -instanssin tai oman [itse ylläpitämäsi palvelimen](https://github.com/loomio/loomio) välillä.
 
-[Ota meihin yhteyttä](/contact), jos haluat siirtää ryhmän loomio.com-palvelusta alueelliseen palveluun (loomio.eu Euroopassa tai loomio.nz Australiassa ja Uudessa-Seelannissa).
+Jos ylläpidät omaa palvelinta ja haluat siirtyä Loomion hallinnoimaan ylläpitoon, tai jos organisaatiosi tarvitsee oman Private Loomio -instanssin tai Uuden-Seelannin hallituksen ylläpidon `loomio.nz`-palvelussa, [ota meihin yhteyttä](/contact).
 
 <!-- translation-section: export-data -->
 

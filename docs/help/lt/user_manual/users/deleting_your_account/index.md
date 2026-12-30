@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: ad48f3d3cb521025
-  what-does-delete-account-mean: 1e0153b13cfc80fd
+  what-does-delete-account-mean: fd5e5a87cc4d40c3
   to-delete-your-account-entirely: 5e6f5f9c483ff4ed
 title: Paskyros ištrynimas
 title_source: 26a117d6f45e95e8
 title_generated: fdd6d90e0ead578a
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +34,7 @@ Paskyros ištrynimas yra negrįžtamas ir jo negalima atšaukti. Kai ištrini sa
 
 Tavo veiklos kopijos jau gali būti išsiųstos el. paštu grupės nariams. „Loomio“ negali ištrinti jau išsiųstų el. laiškų.
 
-Paskyros ištrynimas neatšaukia mokamos prenumeratos. Norint sustabdyti mokėjimus, žr. [Prenumeratos](/policy/subscriptions/management/#cancel-your-plan).
+Paskyros ištrynimas neatšaukia mokamos prenumeratos. Norint sustabdyti mokėjimus, žr. [Prenumeratos valdymas](/policy/subscriptions/#cancel-your-plan).
 
 Daugiau informacijos apie tai, kaip „Loomio“ tvarko tavo duomenis, rasi mūsų [privatumo politikoje](/policy/privacy/) arba gali [susisiekti su mumis](/contact). Jei pirmiausia tau reikia grupės įrašų kopijos, grupės administratorius gali [eksportuoti grupės duomenis](/en/user_manual/groups/data_export).
 

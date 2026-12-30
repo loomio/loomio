@@ -1,17 +1,17 @@
 ---
 title: Удаление аккаунта
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: c4251bbe37c8e5c3
-  what-does-delete-account-mean: 402f378168cfa4e0
+  what-does-delete-account-mean: f13f3be81a3cdd99
   to-delete-your-account-entirely: 3a041ebddc3f464f
 title_source: 26a117d6f45e95e8
 title_generated: 10d87746ac09410f
@@ -34,7 +34,7 @@ title_generated: 10d87746ac09410f
 
 Копии ваших действий в Loomio уже могли быть отправлены участникам группы по электронной почте. Loomio не может удалить уже отправленные письма.
 
-Удаление аккаунта не отменяет платную подписку. Чтобы прекратить платежи, см. раздел [Подписки](/policy/subscriptions/management/#cancel-your-plan).
+Удаление аккаунта не отменяет платную подписку. Чтобы прекратить платежи, см. раздел [Управление подпиской](/policy/subscriptions/#cancel-your-plan).
 
 Подробнее о том, как Loomio обрабатывает ваши данные, читайте в нашей [политике конфиденциальности](/policy/privacy/) или [свяжитесь с нами](/contact). Если перед удалением вам нужна копия записей группы, администратор группы может [экспортировать данные группы](/en/user_manual/groups/data_export).
 

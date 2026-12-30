@@ -9,7 +9,6 @@ import {
   mdiFaceAgent,
   mdiFlagOutline,
   mdiOpenInNew,
-  mdiRobotOutline,
   mdiSend
 } from '@mdi/js';
 
@@ -64,6 +63,9 @@ const canSubmit = computed(() => (
 ));
 
 function citationHref(citation) {
+  if (citation.url && !citation.url.startsWith('/docs/')) {
+    return citation.url;
+  }
   const path = citation.anchor ? `${citation.path}#${citation.anchor}` : citation.path;
   return manualUrl(path, locale.value);
 }
@@ -181,8 +183,10 @@ onMounted(() => {
 
 <template lang="pug">
 v-main
-  v-container.help-assistant-page.max-width-800
-    v-card.help-assistant-page__card(v-if="!isAvailable")
+  v-container.help-assistant-page.max-width-900.px-3.px-sm-5(
+    :class="{ 'help-assistant-page--chat': isAvailable }"
+  )
+    v-card.help-assistant-page__card.my-4(v-if="!isAvailable")
       v-card-title {{ t('help_assistant.title') }}
       v-card-text.text-body-large
         p.mb-4 {{ t('help_assistant.unavailable_description') }}
@@ -203,14 +207,12 @@ v-main
             :prepend-icon="mdiFaceAgent"
           ) {{ t('user_dropdown.contact_support') }}
 
-    v-card.help-assistant-page__card(v-else)
-      .help-assistant-page__header.d-flex.align-center.ga-2.px-5.pt-5.pb-3
-        v-icon(:icon="mdiRobotOutline" color="primary")
-        h1.text-title-large.mb-0 {{ t('help_assistant.title') }}
+    template(v-else)
+      h1.sr-only {{ t('help_assistant.title') }}
 
-      v-card-text.px-5.pt-1.pb-5.text-body-large
-        .help-assistant-page__starters.mb-4(v-if="messages.length === 0")
-          p.text-body-medium.text-medium-emphasis.mb-1 {{ t('help_assistant.try_asking') }}
+      .help-assistant-page__body(ref="messagesContainer")
+        .help-assistant-page__starters(v-if="messages.length === 0")
+          p.text-body-medium.text-medium-emphasis.mb-2 {{ t('help_assistant.try_asking') }}
           v-list.pa-0(density="compact" bg-color="transparent")
             v-list-item.help-assistant-page__starter.rounded-lg.px-3(
               v-for="starter in starterQuestions"
@@ -224,7 +226,6 @@ v-main
 
         .help-assistant-page__messages(
           v-if="messages.length > 0 || loading"
-          ref="messagesContainer"
           role="log"
           aria-live="polite"
         )
@@ -257,7 +258,7 @@ v-main
                       span {{ citationLabel(citation) }}
                       v-icon.ml-1(:icon="mdiOpenInNew" size="x-small")
 
-              .help-assistant-page__report.mt-3(v-if="showContact && message.reportToken")
+              .help-assistant-page__report.mt-2(v-if="showContact && message.reportToken")
                 span.help-assistant-page__reported.text-body-medium.text-medium-emphasis.d-inline-flex.align-center.ga-1(v-if="message.reported")
                   v-icon(:icon="mdiCheck" size="small" color="success")
                   span {{ t('help_assistant.report_sent') }}
@@ -274,6 +275,7 @@ v-main
             v-progress-circular(indeterminate size="18" width="2" color="primary")
             span.text-body-large.text-medium-emphasis {{ t('help_assistant.searching_manual') }}
 
+      .help-assistant-page__footer
         v-alert.help-assistant-page__error.mb-3(
           v-if="errorMessage"
           type="error"
@@ -287,7 +289,8 @@ v-main
           v-textarea.help-assistant-page__input(
             v-model="draft"
             variant="outlined"
-            rows="2"
+            density="comfortable"
+            rows="1"
             max-rows="5"
             auto-grow
             hide-details="auto"
@@ -364,14 +367,35 @@ v-main
 </template>
 
 <style scoped>
-.help-assistant-page__messages {
-  max-height: 60vh;
+.help-assistant-page--chat {
+  height: calc(100dvh - var(--v-layout-top, 64px) - var(--v-layout-bottom, 0px));
+  display: flex;
+  flex-direction: column;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.help-assistant-page__body {
+  flex: 1 1 auto;
+  min-height: 0;
   overflow-y: auto;
+  padding: 16px 0;
+}
+
+.help-assistant-page__starters {
+  padding-top: 8px;
+}
+
+.help-assistant-page__messages {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  margin-bottom: 16px;
-  padding: 4px 2px;
+}
+
+.help-assistant-page__footer {
+  flex: 0 0 auto;
+  padding: 12px 0 16px;
+  border-top: 1px solid rgba(var(--v-theme-on-surface), 0.1);
 }
 
 .help-assistant-page__message {
@@ -387,7 +411,6 @@ v-main
 }
 
 .help-assistant-page__bubble {
-  max-width: 92%;
   padding: 14px 18px;
   border-radius: 12px;
   font-size: 1rem;
@@ -395,7 +418,8 @@ v-main
 }
 
 .help-assistant-page__bubble--user {
-  background: rgba(var(--v-theme-primary), 0.12);
+  max-width: 80%;
+  background: rgba(var(--v-theme-primary), 0.14);
   white-space: pre-wrap;
 }
 

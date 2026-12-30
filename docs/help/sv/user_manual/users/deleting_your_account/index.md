@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 89ecb2b0ee3271a4
-  what-does-delete-account-mean: ce53e8243eccfb0c
+  what-does-delete-account-mean: b0b3fecdc106e191
   to-delete-your-account-entirely: ee6c50caed31325e
 title: Radera ditt konto
 title_source: 26a117d6f45e95e8
 title_generated: 819b861dc4fd9a17
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +34,7 @@ Att radera ditt konto är permanent och kan inte ångras. När du raderar ditt k
 
 Kopior av din aktivitet kan redan ha skickats till gruppmedlemmar via e-post. Loomio kan inte radera e-postmeddelanden som redan har skickats.
 
-Att radera ditt konto avslutar inte en betald prenumeration. För att stoppa betalningarna, se [Prenumerationer](/policy/subscriptions/management/#cancel-your-plan).
+Att radera ditt konto avslutar inte en betald prenumeration. För att stoppa betalningarna, se [Prenumerationshantering](/policy/subscriptions/#cancel-your-plan).
 
 Läs vår [integritetspolicy](/policy/privacy/) eller [kontakta oss](/contact) för mer information om hur Loomio hanterar dina uppgifter. Om du först behöver en kopia av en grupps dokumentation kan en gruppadmin [exportera gruppens data](/en/user_manual/groups/data_export).
 

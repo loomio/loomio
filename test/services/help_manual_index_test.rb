@@ -62,4 +62,91 @@ class HelpManualIndexTest < ActiveSupport::TestCase
     refute_match(/!\[[^\]]*\]\([^)]+\)/, @index.corpus_prompt)
     assert_includes @index.corpus_prompt, "=== PAGE: user_manual/polls/anonymous_voting"
   end
+
+  test "indexes built site pages from public_root, skips missing ones, and resolves localized urls" do
+    Dir.mktmpdir do |public_dir|
+      privacy_dir = Pathname(public_dir).join("policy/privacy")
+      privacy_dir.mkpath
+      privacy_dir.join("index.html").write(<<~HTML)
+        <!doctype html>
+        <html>
+          <head><title>Privacy policy - Loomio</title></head>
+          <body>
+            <nav>Ignored nav</nav>
+            <main>
+              <article class="prose">
+                <h1>Privacy policy</h1>
+                <h2 id="location-of-data">Location of data</h2>
+                <p>Hosted in Germany (EU) on Hetzner.</p>
+                <table><tr><th>Service</th><th>Region</th></tr><tr><td>loomio.com</td><td>Germany</td></tr></table>
+              </article>
+            </main>
+          </body>
+        </html>
+      HTML
+
+      pricing_dir = Pathname(public_dir).join("pricing")
+      pricing_dir.mkpath
+      pricing_dir.join("index.html").write(<<~HTML)
+        <!doctype html>
+        <html>
+          <head><title>Loomio pricing</title></head>
+          <body>
+            <main>
+              <h1>One price. Everyone included.</h1>
+              <h3 id="team">Team</h3>
+              <p>$199 / year</p>
+              <details>
+                <summary>Is there a free version?</summary>
+                <p>Every group starts with a free trial.</p>
+              </details>
+            </main>
+          </body>
+        </html>
+      HTML
+
+      fr_pricing_dir = Pathname(public_dir).join("fr/pricing")
+      fr_pricing_dir.mkpath
+      fr_pricing_dir.join("index.html").write(<<~HTML)
+        <!doctype html>
+        <html>
+          <head><title>Tarifs Loomio</title></head>
+          <body>
+            <main>
+              <h1>Un seul prix.</h1>
+              <h3 id="team">Équipe</h3>
+            </main>
+          </body>
+        </html>
+      HTML
+
+      index = HelpManualIndex.new(public_root: public_dir)
+
+      privacy = index.find_page("policy/privacy")
+      assert_not_nil privacy
+      assert privacy.site?
+      assert_equal "Privacy policy", privacy.title
+      assert_includes privacy.content, "Hosted in Germany (EU) on Hetzner."
+      assert_includes privacy.content, "| loomio.com | Germany |"
+      refute_includes privacy.content, "Ignored nav"
+      assert_equal privacy, index.find_page("/legal/privacy")
+      assert_equal "/policy/privacy/#location-of-data",
+        index.url_for(privacy, locale: "fr", anchor: "location-of-data")
+
+      pricing = index.find_page("/pricing/")
+      assert_not_nil pricing
+      assert_equal "Pricing", pricing.title
+      assert_includes pricing.content, "### Is there a free version?"
+      assert_includes pricing.content, "Every group starts with a free trial."
+      assert_equal pricing, index.find_page("/fr/pricing/")
+      assert_equal "/pricing/#team", index.url_for(pricing, locale: "en", anchor: "team")
+      assert_equal "/fr/pricing/#team", index.url_for(pricing, locale: "fr", anchor: "team")
+      assert_equal "Tarifs Loomio", index.localized_title(pricing, locale: "fr")
+      assert_equal "Équipe", index.localized_heading_title(pricing, "team", locale: "fr")
+
+      assert_nil index.find_page("policy/terms")
+      assert_includes index.corpus_prompt, "=== PAGE: policy/privacy | TITLE: Privacy policy ==="
+      assert_includes index.corpus_prompt, "ANCHORS: location-of-data"
+    end
+  end
 end

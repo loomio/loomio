@@ -1,17 +1,17 @@
 ---
 title: Fiókod törlése
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 671808733c57b184
-  what-does-delete-account-mean: b2d488b520b7da55
+  what-does-delete-account-mean: ce8e17826ee5c6db
   to-delete-your-account-entirely: 055a958e344cdeb3
 title_source: 26a117d6f45e95e8
 title_generated: 640d77789fe19f71
@@ -34,7 +34,7 @@ Fiókod törlése végleges, és nem vonható vissza. Amikor törlöd a fiókoda
 
 Előfordulhat, hogy a tevékenységed másolatait már elküldtük e-mailben a csoport tagjainak. A Loomio nem tudja törölni a már elküldött e-maileket.
 
-Fiókod törlése nem mondja le a fizetős előfizetésedet. A fizetések leállításához olvasd el az [Előfizetések](/policy/subscriptions/management/#cancel-your-plan) oldalt.
+Fiókod törlése nem mondja le a fizetős előfizetésedet. A fizetések leállításához olvasd el az [Előfizetés kezelése](/policy/subscriptions/#cancel-your-plan) oldalt.
 
 Ha többet szeretnél tudni arról, hogyan kezeli a Loomio az adataidat, olvasd el az [adatvédelmi szabályzatunkat](/policy/privacy/), vagy [lépj kapcsolatba velünk](/contact). Ha előbb szükséged van egy csoport adatainak másolatára, egy csoportadmin [exportálhatja a csoport adatait](/en/user_manual/groups/data_export).
 

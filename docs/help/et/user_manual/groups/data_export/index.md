@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -12,7 +12,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 58023efef4d2da54
+  introduction: a4c06ebf1f643f7e
   export-data: cf69a4555c653efa
   export-group-data-as-csv: 8d4e8f667fb79208
   export-group-data-as-html: d28ee3cd2886cdaf
@@ -26,11 +26,11 @@ generated:
 title: Andmete eksport
 title_source: 29049648f87b87f5
 title_generated: c958c2cedcd9d699
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ Grupi andmete ekspordiga saad:
 - [Printida või salvestada lõime PDF-ina või Markdownina](/en/user_manual/discussions/using_discussions#print) oma arhiivi jaoks.
 - Viia oma grupi koos kasutajate, lõimede, hääletuste ja failidega üle teise Loomio serverisse.
 
-Seda funktsiooni saad kasutada Loomio majutatud teenusest [oma majutatud serverisse](https://github.com/loomio/loomio) kolimiseks. Kui haldad oma serverit ja soovid kolida Loomio hallatud majutusse USA-s, EL-is või Austraalias, [võta meiega ühendust](/contact).
+Seda funktsiooni saad kasutada liikumiseks **loomio.com**-i (Loomio peamine majutatud teenus, mida majutatakse Saksamaal EL-is), sinu valitud piirkonnas asuva eraldiseisva [Private Loomio](/private-host/) eksemplari või sinu enda [ise majutatud serveri](https://github.com/loomio/loomio) vahel.
 
-[Võta meiega ühendust](/contact), kui soovid grupi üle viia aadressilt loomio.com piirkondlikku teenusesse (loomio.eu Euroopa jaoks või loomio.nz Austraalia ja Uus-Meremaa jaoks).
+Kui haldad ise majutatud serverit ja soovid kolida Loomio hallatud majutusse või kui sinu organisatsioon vajab eraldiseisvat Private Loomio eksemplari või Uus-Meremaa valitsuse majutust domeenil `loomio.nz`, [võta meiega ühendust](/contact).
 
 <!-- translation-section: export-data -->
 

@@ -1,17 +1,17 @@
 ---
 title: Видалення облікового запису
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 18ecf22783997360
-  what-does-delete-account-mean: 8ddf57b8b88de2b1
+  what-does-delete-account-mean: 0532231ee326ddb1
   to-delete-your-account-entirely: e235ba062df2b43f
 title_source: 26a117d6f45e95e8
 title_generated: eea2e977715f25ad
@@ -34,7 +34,7 @@ title_generated: eea2e977715f25ad
 
 Копії ваших дій у Loomio вже могли бути надіслані електронною поштою учасникам групи. Loomio не може видалити вже надіслані листи.
 
-Видалення облікового запису не скасовує платну підписку. Щоб припинити платежі, перегляньте розділ [Підписки](/policy/subscriptions/management/#cancel-your-plan).
+Видалення облікового запису не скасовує платну підписку. Щоб припинити платежі, перегляньте розділ [Керування підпискою](/policy/subscriptions/#cancel-your-plan).
 
 Докладніше про те, як Loomio обробляє ваші дані, читайте в нашій [політиці конфіденційності](/policy/privacy/) або [зв’яжіться з нами](/contact). Якщо перед видаленням вам потрібна копія записів групи, адміністратор групи може [експортувати дані групи](/en/user_manual/groups/data_export).
 

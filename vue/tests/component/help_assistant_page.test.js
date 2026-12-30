@@ -207,6 +207,34 @@ describe('help/page.vue', () => {
     expect(wrapper.find('.help-assistant-page__reported').text()).toContain('Sent to Loomio support');
   });
 
+  it('links non-manual site citations directly using citation.url', async () => {
+    state.askMock.mockResolvedValue({
+      answer: 'loomio.com is hosted in Germany (EU).',
+      answer_html: '<p>loomio.com is hosted in Germany (EU).</p>',
+      citations: [
+        {
+          path: 'policy/privacy',
+          anchor: 'location-of-data',
+          title: 'Privacy policy',
+          section_title: 'Location of data',
+          url: '/policy/privacy/#location-of-data'
+        }
+      ],
+      answered_from_docs: true,
+      report_token: 'tok-policy'
+    });
+
+    wrapper = mountHelpPage('en');
+    await flushPromises();
+
+    await wrapper.findAll('.help-assistant-page__starter')[0].trigger('click');
+    await flushPromises();
+
+    const citation = wrapper.find('.help-assistant-page__citation');
+    expect(citation.text()).toContain('Privacy policy — Location of data');
+    expect(citation.attributes('href')).toBe('/policy/privacy/#location-of-data');
+  });
+
   it('hides report button when contact support is disabled', async () => {
     state.showContact = false;
     state.askMock.mockResolvedValue({

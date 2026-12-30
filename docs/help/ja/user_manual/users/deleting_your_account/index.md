@@ -1,17 +1,17 @@
 ---
 title: アカウントの削除
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: e2e57ac3e4e81c5c
-  what-does-delete-account-mean: fc67aa26b9460668
+  what-does-delete-account-mean: 46c55ff3bbde7db1
   to-delete-your-account-entirely: b67dfbc746c98661
 title_source: 26a117d6f45e95e8
 title_generated: 2200a9480b562480
@@ -34,7 +34,7 @@ title_generated: 2200a9480b562480
 
 活動内容のコピーが、すでにグループのメンバーにメールで送信されている場合があります。Loomioでは、送信済みのメールを削除できません。
 
-アカウントを削除しても、有料サブスクリプションは解約されません。支払いを停止する方法は、[サブスクリプション](/policy/subscriptions/management/#cancel-your-plan)をご覧ください。
+アカウントを削除しても、有料サブスクリプションは解約されません。支払いを停止する方法は、[サブスクリプション管理](/policy/subscriptions/#cancel-your-plan)をご覧ください。
 
 Loomioでのデータの取り扱いについて詳しくは、[プライバシーポリシー](/policy/privacy/)をご覧いただくか、[お問い合わせください](/contact)。削除する前にグループの記録のコピーが必要な場合は、グループ管理者が[グループのデータをエクスポート](/en/user_manual/groups/data_export)できます。
 

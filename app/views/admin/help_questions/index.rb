@@ -28,11 +28,12 @@ class Views::Admin::HelpQuestions::Index < Views::Admin::Layout
     end
 
     if @top_cited.any?
-      panel("Most cited manual pages") do
+      panel("Most cited pages") do
         dl(class: "admin-definition-list") do
           @top_cited.each do |path, count|
+            url = HelpManualIndex.instance.url_for(path, locale: "en") || "/docs/en/#{path}"
             div do
-              dt { link_to path, "/docs/en/#{path}", target: "_blank", rel: "noopener noreferrer" }
+              dt { link_to path, url, target: "_blank", rel: "noopener noreferrer" }
               dd { count.to_s }
             end
           end

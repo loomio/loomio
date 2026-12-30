@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -12,7 +12,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 64fe3247bef66674
+  introduction: c26a4e3819970095
   export-data: '09d8de6762d5044a'
   export-group-data-as-csv: 4d7e122760cbfd8f
   export-group-data-as-html: ca8c2b169b5de105
@@ -26,11 +26,11 @@ generated:
 title: Datu eksports
 title_source: 29049648f87b87f5
 title_generated: 0ba86ce9b84c529d
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ Ar grupas datu eksportēšanu tu vari:
 - [Drukāt vai saglabāt pavedienu PDF vai Markdown formātā](/en/user_manual/discussions/using_discussions#print) savam arhīvam.
 - Pārcelt savu grupu, tostarp tās lietotājus, pavedienus, aptaujas un failus, uz citu Loomio serveri.
 
-Šo funkciju vari izmantot, lai pārietu no Loomio mitinātā pakalpojuma uz [pašmitinātu serveri](https://github.com/loomio/loomio). Ja uzturi savu serveri un vēlies pāriet uz Loomio pārvaldīto mitināšanu ASV, ES vai Austrālijā, [sazinies ar mums](/contact).
+Šo funkciju vari izmantot, lai pārceltos starp **loomio.com** (Loomio galveno mitināto pakalpojumu, kas mitināts Vācijā, ES), atsevišķu [Private Loomio](/private-host/) instanci tavā izvēlētajā reģionā vai savu [pašmitinātu serveri](https://github.com/loomio/loomio).
 
-[Sazinies ar mums](/contact), ja vēlies pārcelt grupu no loomio.com uz reģionālu pakalpojumu (loomio.eu Eiropai vai loomio.nz Austrālijai un Jaunzēlandei).
+Ja uzturi pašmitinātu serveri un vēlies pāriet uz Loomio pārvaldīto mitināšanu, vai ja tavai organizācijai ir nepieciešama atsevišķa Private Loomio instance vai Jaunzēlandes valdības mitināšana vietnē `loomio.nz`, [sazinies ar mums](/contact).
 
 <!-- translation-section: export-data -->
 

@@ -1,12 +1,12 @@
 ---
 title: Datenexport
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 6915a8d662bd204b
+  introduction: 11302e7e8ed9fd41
   export-data: f42848a1e8a3c549
   export-group-data-as-csv: ddb4134c48ad556d
   export-group-data-as-html: d8ac8b6cad39674b
@@ -48,9 +48,9 @@ Mit dem Export von Gruppendaten kannst du:
 - [Einen Thread drucken oder als PDF oder Markdown speichern](/en/user_manual/discussions/using_discussions#print) für deine Unterlagen.
 - Deine Gruppe einschließlich ihrer Nutzenden, Threads, Abstimmungen und Dateien auf einen anderen Loomio-Server übertragen.
 
-Du kannst diese Funktion nutzen, um von Loomios Hosting auf einen [selbst gehosteten Server](https://github.com/loomio/loomio) zu wechseln. Wenn du deinen eigenen Server betreibst und zu Loomios Hosting in den USA, der EU oder Australien wechseln möchtest, [kontaktiere uns](/contact).
+Du kannst diese Funktion nutzen, um zwischen **loomio.com** (Loomios primärem gehosteten Dienst mit Hosting in Deutschland in der EU), einer dedizierten [Private Loomio](/private-host/)-Instanz in der von dir gewählten Region oder deinem eigenen [selbst gehosteten Server](https://github.com/loomio/loomio) zu wechseln.
 
-[Kontaktiere uns](/contact), wenn du eine Gruppe von loomio.com auf einen regionalen Dienst übertragen möchtest (loomio.eu für Europa oder loomio.nz für Australien und Neuseeland).
+Wenn du einen selbst gehosteten Server betreibst und zu Loomios verwaltetem Hosting wechseln möchtest oder wenn deine Organisation eine dedizierte Private-Loomio-Instanz oder Hosting für neuseeländische Behörden auf `loomio.nz` benötigt, [kontaktiere uns](/contact).
 
 <!-- translation-section: export-data -->
 

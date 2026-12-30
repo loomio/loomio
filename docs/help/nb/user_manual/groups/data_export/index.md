@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -12,7 +12,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 99f5ac50bf507379
+  introduction: e5be06fbc7087fbf
   export-data: '036913597c4e0f5b'
   export-group-data-as-csv: af4e12ea7209ede3
   export-group-data-as-html: 90a68c8f9957cd2e
@@ -26,11 +26,11 @@ generated:
 title: Dataeksport
 title_source: 29049648f87b87f5
 title_generated: 9db6eab3357d8078
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ Med eksport av gruppedata kan du:
 - [Skrive ut eller lagre en tråd som PDF eller Markdown](/en/user_manual/discussions/using_discussions#print) til arkivet ditt.
 - Flytte gruppen din, inkludert brukere, tråder, avstemninger og filer, til en annen Loomio-server.
 
-Du kan bruke denne funksjonen til å flytte fra Loomios driftede tjeneste til en [egen server](https://github.com/loomio/loomio). Hvis du driver din egen server og vil flytte til Loomios driftede tjeneste i USA, EU eller Australia, kan du [kontakte oss](/contact).
+Du kan bruke denne funksjonen til å flytte mellom **loomio.com** (Loomios primære driftede tjeneste, driftet i Tyskland i EU), en dedikert [Private Loomio](/private-host/)-instans i regionen du velger, eller din egen [egendriftede server](https://github.com/loomio/loomio).
 
-[Kontakt oss](/contact) hvis du vil overføre en gruppe fra loomio.com til en regional tjeneste (loomio.eu for Europa eller loomio.nz for Australia og New Zealand).
+Hvis du driver en egendriftet server og vil flytte til Loomios driftede tjeneste, eller hvis organisasjonen din trenger en dedikert Private Loomio-instans eller drift for offentlig sektor i New Zealand på `loomio.nz`, kan du [kontakte oss](/contact).
 
 <!-- translation-section: export-data -->
 

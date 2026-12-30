@@ -1,17 +1,17 @@
 ---
 title: Supprimer votre compte
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 3356cfb4fe386dd6
-  what-does-delete-account-mean: c117f3e57ec21b53
+  what-does-delete-account-mean: 8ce127bdc294a2d3
   to-delete-your-account-entirely: 8699d314c6f41a0e
 title_source: 26a117d6f45e95e8
 title_generated: 218e0f4e0c02dca3
@@ -34,7 +34,7 @@ La suppression de votre compte est définitive et irréversible. Lorsque vous su
 
 Des copies de votre activité peuvent déjà avoir été envoyées par e-mail aux membres des groupes. Loomio ne peut pas supprimer les e-mails déjà envoyés.
 
-La suppression de votre compte n’annule pas un abonnement payant. Pour arrêter les paiements, consultez la page [Abonnements](/policy/subscriptions/management/#cancel-your-plan).
+La suppression de votre compte n’annule pas un abonnement payant. Pour arrêter les paiements, consultez la page [Gestion des abonnements](/policy/subscriptions/#cancel-your-plan).
 
 Pour en savoir plus sur la manière dont Loomio traite vos données, consultez notre [politique de confidentialité](/policy/privacy/) ou [contactez-nous](/contact). Si vous avez d’abord besoin d’une copie des données d’un groupe, un administrateur du groupe peut [exporter les données du groupe](/en/user_manual/groups/data_export).
 

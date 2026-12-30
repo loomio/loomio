@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -12,7 +12,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 5291a9ff60e1cb14
+  introduction: 8cbb678ea25456f5
   export-data: ed7f4d3a2c7ee0d8
   export-group-data-as-csv: b5b8a0b951f2a742
   export-group-data-as-html: 979998239890c9e7
@@ -26,11 +26,11 @@ generated:
 title: Dataeksport
 title_source: 29049648f87b87f5
 title_generated: 9db6eab3357d8078
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ Med eksport af gruppedata kan du:
 - [Printe eller gemme en tråd som PDF eller Markdown](/en/user_manual/discussions/using_discussions#print) til dit arkiv.
 - Flytte din gruppe, herunder dens brugere, tråde, afstemninger og filer, til en anden Loomio-server.
 
-Du kan bruge denne funktion til at flytte fra Loomios hostede tjeneste til en [server, du selv hoster](https://github.com/loomio/loomio). Hvis du driver din egen server og vil flytte til Loomios administrerede hosting i USA, EU eller Australien, kan du [kontakte os](/contact).
+Du kan bruge denne funktion til at flytte mellem **loomio.com** (Loomios primære hostede tjeneste, der er hostet i Tyskland i EU), en dedikeret [Private Loomio](/private-host/)-instans i din valgte region eller din egen [selvhostede server](https://github.com/loomio/loomio).
 
-[Kontakt os](/contact), hvis du vil flytte en gruppe fra loomio.com til en regional tjeneste (loomio.eu for Europa eller loomio.nz for Australien og New Zealand).
+Hvis du driver en selvhostet server og vil flytte til Loomios administrerede hosting, eller hvis din organisation har brug for en dedikeret Private Loomio-instans eller hosting til den newzealandske regering på `loomio.nz`, kan du [kontakte os](/contact).
 
 <!-- translation-section: export-data -->
 

@@ -1,20 +1,20 @@
 ---
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: d0707d7b7e6934a6
-  what-does-delete-account-mean: 48312cecac4279d5
+  what-does-delete-account-mean: f16dff613698fb5f
   to-delete-your-account-entirely: bb29763dac71240c
 title: Konta dzēšana
 title_source: 26a117d6f45e95e8
 title_generated: ac9ecb3da6eb5e3b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -34,7 +34,7 @@ Konta dzēšana ir neatgriezeniska, un to nevar atsaukt. Kad dzēs savu kontu:
 
 Tavu darbību kopijas, iespējams, jau ir nosūtītas grupas dalībniekiem pa e-pastu. Loomio nevar izdzēst jau nosūtītus e-pastus.
 
-Konta dzēšana neatceļ maksas abonementu. Lai pārtrauktu maksājumus, skati [Abonementi](/policy/subscriptions/management/#cancel-your-plan).
+Konta dzēšana neatceļ maksas abonementu. Lai pārtrauktu maksājumus, skati [Abonementu pārvaldība](/policy/subscriptions/#cancel-your-plan).
 
 Lai uzzinātu vairāk par to, kā Loomio apstrādā tavus datus, skati mūsu [privātuma politiku](/policy/privacy/) vai [sazinies ar mums](/contact). Ja tev vispirms nepieciešama grupas ierakstu kopija, grupas administrators var [eksportēt grupas datus](/en/user_manual/groups/data_export).
 

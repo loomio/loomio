@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -12,7 +12,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: afccd38a9e9902bd
+  introduction: 2e08d60e166b95e4
   export-data: 7ca724c3b3f78507
   export-group-data-as-csv: 98f39fd7665d1167
   export-group-data-as-html: 7b1ae0be10625654
@@ -26,11 +26,11 @@ generated:
 title: Eksport danych
 title_source: 29049648f87b87f5
 title_generated: 324b87606f54606c
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ Eksport danych grupy pozwala ci:
 - [Drukować wątek lub zapisywać go jako PDF albo Markdown](/en/user_manual/discussions/using_discussions#print) do swojej dokumentacji.
 - Przenieść grupę wraz z jej użytkownikami, wątkami, ankietami i plikami na inny serwer Loomio.
 
-Możesz użyć tej funkcji, aby przenieść grupę z hostowanej usługi Loomio na [samodzielnie hostowany serwer](https://github.com/loomio/loomio). Jeśli prowadzisz własny serwer i chcesz przejść na hosting zarządzany przez Loomio w USA, UE lub Australii, [skontaktuj się z nami](/contact).
+Możesz użyć tej funkcji, aby przenosić grupę między **loomio.com** (główną usługą hostowaną Loomio, utrzymywaną w Niemczech w UE), dedykowaną instancją [Private Loomio](/private-host/) w wybranym regionie lub własnym [samodzielnie hostowanym serwerem](https://github.com/loomio/loomio).
 
-[Skontaktuj się z nami](/contact), jeśli chcesz przenieść grupę z loomio.com do usługi regionalnej (loomio.eu dla Europy lub loomio.nz dla Australii i Nowej Zelandii).
+Jeśli prowadzisz własny serwer i chcesz przejść na hosting zarządzany przez Loomio albo jeśli twoja organizacja potrzebuje dedykowanej instancji Private Loomio lub hostingu dla rządu Nowej Zelandii w serwisie `loomio.nz`, [skontaktuj się z nami](/contact).
 
 <!-- translation-section: export-data -->
 

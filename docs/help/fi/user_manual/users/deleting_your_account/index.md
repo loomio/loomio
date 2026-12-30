@@ -1,17 +1,17 @@
 ---
 title: Tilin poistaminen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 1c0abdd06e055de7
-  what-does-delete-account-mean: 5321419f5e6e57ec
+  what-does-delete-account-mean: b33f877d41cd8702
   to-delete-your-account-entirely: ce2549a757d2162e
 title_source: 26a117d6f45e95e8
 title_generated: 936702072992216a
@@ -34,7 +34,7 @@ Tilin poistaminen on pysyvää, eikä sitä voi perua. Kun poistat tilisi:
 
 Kopioita toiminnastasi on saatettu jo lähettää sähköpostitse ryhmän jäsenille. Loomio ei voi poistaa jo lähetettyjä sähköposteja.
 
-Tilisi poistaminen ei peruuta maksullista tilausta. Ohjeet maksujen lopettamiseen löydät kohdasta [Tilaukset](/policy/subscriptions/management/#cancel-your-plan).
+Tilisi poistaminen ei peruuta maksullista tilausta. Ohjeet maksujen lopettamiseen löydät kohdasta [Tilausten hallinta](/policy/subscriptions/#cancel-your-plan).
 
 Lisätietoja siitä, miten Loomio käsittelee tietojasi, löydät [tietosuojakäytännöstämme](/policy/privacy/), tai voit [ottaa meihin yhteyttä](/contact). Jos tarvitset ensin kopion ryhmän tiedoista, ryhmän ylläpitäjä voi [viedä ryhmän tiedot](/en/user_manual/groups/data_export).
 

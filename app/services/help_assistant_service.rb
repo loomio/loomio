@@ -76,6 +76,7 @@ class HelpAssistantService
       locale: resolved_locale,
       source: resolved_source,
       cited_paths: citations.map(&:path),
+      cited_urls: citations.map(&:url),
       answered_from_docs: response[:answered_from_docs]
     )
 
@@ -129,7 +130,7 @@ class HelpAssistantService
     Rails.application.message_verifier(REPORT_TOKEN_PURPOSE)
   end
 
-  def self.sign_report_payload(user_id:, question:, answer:, locale:, source:, cited_paths:, answered_from_docs:, question_log_id: nil)
+  def self.sign_report_payload(user_id:, question:, answer:, locale:, source:, cited_paths:, answered_from_docs:, question_log_id: nil, cited_urls: nil)
     payload = {
       "user_id" => user_id,
       "question_log_id" => question_log_id,
@@ -138,8 +139,9 @@ class HelpAssistantService
       "locale" => locale.to_s.first(16),
       "source" => SOURCES.include?(source.to_s) ? source.to_s : "help",
       "cited_paths" => Array(cited_paths).map(&:to_s),
+      "cited_urls" => Array(cited_urls).map(&:to_s).presence,
       "answered_from_docs" => answered_from_docs == true
-    }
+    }.compact
 
     report_verifier.generate(payload, expires_in: REPORT_TOKEN_TTL, purpose: REPORT_TOKEN_PURPOSE)
   end
@@ -159,9 +161,13 @@ class HelpAssistantService
     sections << "### Additional note from user\n\n#{note}" if note.present?
     sections << "### Question\n\n#{payload['question']}"
     sections << "### Help Bot answer\n\n#{payload['answer']}"
-    if payload["cited_paths"].present?
-      links = payload["cited_paths"].map { |path| "- `/docs/#{payload['locale']}/#{path}`" }.join("\n")
-      sections << "### Cited manual pages\n\n#{links}"
+    cited_urls = Array(payload["cited_urls"]).presence ||
+      Array(payload["cited_paths"]).map do |path|
+        HelpManualIndex.instance.url_for(path, locale: payload["locale"]) || "/docs/#{payload['locale']}/#{path}"
+      end
+    if cited_urls.present?
+      links = cited_urls.uniq.map { |url| "- `#{url}`" }.join("\n")
+      sections << "### Cited pages\n\n#{links}"
     end
     sections.join("\n\n")
   end

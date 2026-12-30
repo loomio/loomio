@@ -1,17 +1,17 @@
 ---
 title: Eliminar tu cuenta
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: a8049b6ee32bbb82
-  what-does-delete-account-mean: 2a923718a8077685
+  what-does-delete-account-mean: ec5ee72956b40691
   to-delete-your-account-entirely: d543594da5627044
 title_source: 26a117d6f45e95e8
 title_generated: 2a6b5d491f9f9f05
@@ -36,7 +36,7 @@ Eliminar tu cuenta es permanente y no se puede deshacer. Cuando eliminas tu cuen
 
 Es posible que ya se hayan enviado copias de tu actividad por correo electrónico a los miembros del grupo. Loomio no puede eliminar los correos electrónicos que ya se han enviado.
 
-Eliminar tu cuenta no cancela una suscripción de pago. Para dejar de pagar, consulta [Suscripciones](/policy/subscriptions/management/#cancel-your-plan).
+Eliminar tu cuenta no cancela una suscripción de pago. Para dejar de pagar, consulta [Gestión de suscripciones](/policy/subscriptions/#cancel-your-plan).
 
 Para obtener detalles sobre cómo Loomio trata tus datos, consulta nuestra [política de privacidad](/policy/privacy/) o [contacta con nosotros](/contact). Si primero necesitas una copia de los registros de un grupo, un admin del grupo puede [exportar los datos del grupo](/en/user_manual/groups/data_export).
 

@@ -1,12 +1,12 @@
 ---
 title: データのエクスポート
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 63287dc9082ca149
+  introduction: 95cf2ac529a07199
   export-data: ecf1f0d193bf77b4
   export-group-data-as-csv: 292124533878edc4
   export-group-data-as-html: d6e1091d92abcfcb
@@ -48,9 +48,9 @@ title_generated: e8a1a8a6aba2c93d
 - 記録用に[スレッドを印刷したり、PDFやMarkdownとして保存したり](/en/user_manual/discussions/using_discussions#print)できます。
 - ユーザー、スレッド、アンケート、ファイルを含むグループを、別のLoomioサーバーに移行できます。
 
-Loomioのホスティングサービスから[セルフホストのサーバー](https://github.com/loomio/loomio)へ移行する場合に、この機能を利用できます。独自のサーバーを運用していて、米国、EU、オーストラリアにあるLoomioのマネージドホスティングへ移行したい場合は、[お問い合わせください](/contact)。
+この機能を利用して、**loomio.com**（EUのドイツでホストされているLoomioの主要なホスティングサービス）、ご希望の地域に構築する専用の[Private Loomio](/private-host/)インスタンス、または独自の[セルフホストのサーバー](https://github.com/loomio/loomio)の間でグループを移行できます。
 
-loomio.comから地域別サービス（ヨーロッパ向けのloomio.eu、またはオーストラリアとニュージーランド向けのloomio.nz）へグループを移行したい場合は、[お問い合わせください](/contact)。
+セルフホストのサーバーを運用していてLoomioのマネージドホスティングへ移行したい場合や、組織で専用のPrivate Loomioインスタンスまたは`loomio.nz`上のニュージーランド政府向けホスティングが必要な場合は、[お問い合わせください](/contact)。
 
 <!-- translation-section: export-data -->
 

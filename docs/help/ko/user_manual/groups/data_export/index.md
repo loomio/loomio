@@ -1,6 +1,6 @@
 ---
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -12,7 +12,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: befa6f5ee3256c46
+  introduction: 4f872457a6501851
   export-data: 89935ebd1dcac3ce
   export-group-data-as-csv: 87cc4e55abb526b6
   export-group-data-as-html: 51349c8d4330aa41
@@ -26,11 +26,11 @@ generated:
 title: 데이터 내보내기
 title_source: 29049648f87b87f5
 title_generated: 91ea82c131b0a78b
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -48,9 +48,9 @@ translated:
 - 기록으로 보관할 수 있도록 [스레드를 PDF 또는 Markdown으로 인쇄하거나 저장](/en/user_manual/discussions/using_discussions#print)합니다.
 - 사용자, 스레드, 투표, 파일을 포함한 그룹을 다른 Loomio 서버로 이전합니다.
 
-이 기능을 사용하여 Loomio의 호스팅 서비스에서 [직접 운영하는 서버](https://github.com/loomio/loomio)로 이전할 수 있습니다. 직접 서버를 운영하고 있으며 미국, EU 또는 호주에 있는 Loomio의 관리형 호스팅으로 이전하려면 [문의하세요](/contact).
+이 기능을 사용하여 **loomio.com**(EU 내 독일에서 호스팅되는 Loomio의 기본 호스팅 서비스), 원하는 지역에 구축된 전용 [Private Loomio](/private-host/) 인스턴스 또는 [직접 운영하는 서버](https://github.com/loomio/loomio) 간에 이전할 수 있습니다.
 
-loomio.com에서 지역별 서비스인 유럽용 loomio.eu 또는 호주 및 뉴질랜드용 loomio.nz로 그룹을 이전하려면 [문의하세요](/contact).
+직접 서버를 운영하고 있으며 Loomio의 관리형 호스팅으로 이전하려는 경우, 또는 조직에 전용 Private Loomio 인스턴스나 `loomio.nz`의 뉴질랜드 정부 호스팅이 필요한 경우 [문의하세요](/contact).
 
 <!-- translation-section: export-data -->
 

@@ -1,17 +1,17 @@
 ---
 title: Eliminare il tuo account
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/users/deleting_your_account/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: b69fb514fd196dd7
-  what-does-delete-account-mean: d1dbd909dcf29442
+  what-does-delete-account-mean: 66337a033970cbb7
   to-delete-your-account-entirely: b2976c1dea7739b5
 generated:
   introduction: 5afec518e53a924b
-  what-does-delete-account-mean: 165027f8443299e4
+  what-does-delete-account-mean: 55753faa48ec4db3
   to-delete-your-account-entirely: d048de080f31604a
 title_source: 26a117d6f45e95e8
 title_generated: e561657876a45252
@@ -34,7 +34,7 @@ L'eliminazione del tuo account è permanente e non può essere annullata. Quando
 
 Copie della tua attività potrebbero essere già state inviate via email ai membri del gruppo. Loomio non può eliminare le email già inviate.
 
-Eliminare il tuo account non annulla un abbonamento a pagamento. Per interrompere i pagamenti, consulta [Abbonamenti](/policy/subscriptions/management/#cancel-your-plan).
+Eliminare il tuo account non annulla un abbonamento a pagamento. Per interrompere i pagamenti, consulta [Gestione degli abbonamenti](/policy/subscriptions/#cancel-your-plan).
 
 Per informazioni su come Loomio gestisce i tuoi dati, consulta la nostra [informativa sulla privacy](/policy/privacy/) o [contattaci](/contact). Se prima ti serve una copia dei dati di un gruppo, un amministratore del gruppo può [esportare i dati del gruppo](/en/user_manual/groups/data_export).
 

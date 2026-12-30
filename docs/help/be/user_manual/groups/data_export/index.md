@@ -1,12 +1,12 @@
 ---
 title: Экспарт дадзеных
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 90a01df586635e9b
+  introduction: 8420c8c4cfce0abc
   export-data: 2d78ba2a72b5a1cb
   export-group-data-as-csv: 005b34e221a164ef
   export-group-data-as-html: 77910dcd4e66a5ff
@@ -48,9 +48,9 @@ title_generated: 9fc25a543c5b2272
 - [Раздрукаваць тэму або захаваць яе ў фармаце PDF ці Markdown](/en/user_manual/discussions/using_discussions#print) для ўласнага архіва.
 - Перанесці вашу групу разам з карыстальнікамі, тэмамі, апытаннямі і файламі на іншы сервер Loomio.
 
-Вы можаце скарыстацца гэтай функцыяй, каб перайсці з хостынгу Loomio на [ўласны сервер](https://github.com/loomio/loomio). Калі вы падтрымліваеце ўласны сервер і хочаце перайсці на хостынг з абслугоўваннем ад Loomio ў ЗША, ЕС або Аўстраліі, [звяжыцеся з намі](/contact).
+Вы можаце скарыстацца гэтай функцыяй, каб пераходзіць паміж **loomio.com** (асноўным сэрвісам Loomio, размешчаным у Германіі ў ЕС), выдзеленым асобнікам [Private Loomio](/private-host/) у выбраным вамі рэгіёне або вашым [уласным серверам](https://github.com/loomio/loomio).
 
-[Звяжыцеся з намі](/contact), калі вы хочаце перанесці групу з loomio.com на рэгіянальны сэрвіс (loomio.eu для Еўропы або loomio.nz для Аўстраліі і Новай Зеландыі).
+Калі вы падтрымліваеце ўласны сервер і хочаце перайсці на хостынг з абслугоўваннем ад Loomio, або калі вашай арганізацыі патрэбны выдзелены асобнік Private Loomio ці хостынг для ўрада Новай Зеландыі на `loomio.nz`, [звяжыцеся з намі](/contact).
 
 <!-- translation-section: export-data -->
 

@@ -1,12 +1,12 @@
 ---
 title: ייצוא נתונים
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 91c24b9851f6fb6c8fa8c97c0aadb950becc05ca
 source_file: docs/help/en/user_manual/groups/data_export/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: 994b7a3a487231a6
+  introduction: 812c7e397f7970b1
   export-data: 7e81f4bf0050bfbf
   export-group-data-as-csv: 4a803b2e44f0007b
   export-group-data-as-html: 03bbf2a09c22367a
@@ -18,7 +18,7 @@ sections:
   what-group-exports-exclude: d63c9e2cd2a4d129
   export-individual-poll: c56bc28372511dab
 generated:
-  introduction: 8e647495e44bcafd
+  introduction: 0b296098c3d25816
   export-data: a58278d3cd9f4371
   export-group-data-as-csv: 2f913b82e3681c77
   export-group-data-as-html: 6fbe6d765581fed5
@@ -48,9 +48,9 @@ title_generated: 5a4d0da747307b8b
 - [להדפיס שרשור או לשמור אותו כ־PDF או כ־Markdown](/en/user_manual/discussions/using_discussions#print) לצורכי תיעוד.
 - להעביר את הקבוצה, כולל המשתמשים, השרשורים, הסקרים והקבצים שלה, לשרת Loomio אחר.
 
-ניתן להשתמש בתכונה זו כדי לעבור משירות האירוח של Loomio ל[שרת באירוח עצמי](https://github.com/loomio/loomio). למעבר משרת עצמאי לאירוח המנוהל של Loomio בארצות הברית, באיחוד האירופי או באוסטרליה, ניתן [ליצור איתנו קשר](/contact).
+ניתן להשתמש בתכונה זו כדי לעבור בין **loomio.com** (שירות האירוח הראשי של Loomio, המתארח בגרמניה שבאיחוד האירופי), מופע ייעודי של [Private Loomio](/private-host/) באזור הרצוי, או [שרת באירוח עצמי](https://github.com/loomio/loomio).
 
-ניתן [ליצור איתנו קשר](/contact) כדי להעביר קבוצה מ־loomio.com לשירות אזורי (loomio.eu לאירופה או loomio.nz לאוסטרליה ולניו זילנד).
+למעבר משרת באירוח עצמי לאירוח המנוהל של Loomio, או אם הארגון זקוק למופע ייעודי של Private Loomio או לאירוח ממשלת ניו זילנד ב־`loomio.nz`, ניתן [ליצור איתנו קשר](/contact).
 
 <!-- translation-section: export-data -->
 
