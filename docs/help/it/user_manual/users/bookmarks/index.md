@@ -1,20 +1,20 @@
 ---
 title: Segnalibri
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: fb9a26dac0185652
   save-a-bookmark: b8929213bd0767da
   view-your-bookmarks: cc418ff01be23a83
-  remove-a-bookmark: 9f68048199965737
+  remove-a-bookmark: 6ef2ac312d61a7be
 title_source: 96316f0f6404dbe1
 title_generated: 60e82b4411450ecd
 ---
@@ -55,6 +55,6 @@ La pagina Segnalibri mostra per primi gli elementi salvati più di recente. Ogni
 
 ## Rimuovi un segnalibro
 
-Nella pagina Segnalibri, seleziona l'icona accanto a uno o più segnalibri (oppure usa il pulsante di selezione sopra l'elenco) e scegli **Rimuovi**. Puoi selezionare **Annulla** nel banner di conferma per ripristinare i segnalibri rimossi. Puoi anche aprire il menu delle azioni di un elemento aggiunto ai segnalibri e selezionare **Rimuovi segnalibro**.
+Nella pagina Segnalibri, seleziona **Azioni** sopra l'elenco (oppure seleziona l'icona accanto a uno o più segnalibri) e scegli **Rimuovi**. Puoi selezionare **Annulla** nel banner di conferma per ripristinare i segnalibri rimossi. Puoi anche aprire il menu delle azioni di un elemento aggiunto ai segnalibri e selezionare **Rimuovi segnalibro**.
 
 Rimuovere un segnalibro modifica solo il tuo elenco personale. Puoi salvare di nuovo l'elemento in seguito.

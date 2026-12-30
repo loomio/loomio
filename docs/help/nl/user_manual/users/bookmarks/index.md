@@ -1,20 +1,20 @@
 ---
 title: Bladwijzers
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: 692d443583067c8b
   save-a-bookmark: cd4ee984be3be326
   view-your-bookmarks: d40d4d2ec7572bb7
-  remove-a-bookmark: 4fe59a1423daea76
+  remove-a-bookmark: b4cb49378bebdda9
 title_source: 96316f0f6404dbe1
 title_generated: 7fe1ad7ab2f24610
 ---
@@ -55,6 +55,6 @@ Op de pagina Bladwijzers staan jouw laatst opgeslagen items bovenaan. Elke rij t
 
 ## Verwijder een bladwijzer
 
-Selecteer op de pagina Bladwijzers het pictogram naast een of meer bladwijzers (of gebruik de selectieknop boven de lijst) en kies **Verwijderen**. Je kunt **Ongedaan maken** selecteren in de bevestigingsbalk om verwijderde bladwijzers te herstellen. Je kunt ook het actiemenu van een item met een bladwijzer openen en **Verwijder bladwijzer** selecteren.
+Selecteer op de pagina Bladwijzers **Acties** boven de lijst (of selecteer het pictogram naast een of meer bladwijzers) en kies **Verwijderen**. Je kunt **Ongedaan maken** selecteren in de bevestigingsbalk om verwijderde bladwijzers te herstellen. Je kunt ook het actiemenu van een item met een bladwijzer openen en **Verwijder bladwijzer** selecteren.
 
 Als je een bladwijzer verwijdert, verandert alleen jouw persoonlijke lijst. Je kunt het item later opnieuw opslaan.

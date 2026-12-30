@@ -1,14 +1,14 @@
 ---
 title: Delegierte mit Stimmrecht
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: '08dca1e11db6f82b'
+  introduction: 00ee94fcd919e4ea
 title_source: 71bebf9802e7d67d
 title_generated: ecbaeb51974ecbce
 ---
@@ -21,7 +21,7 @@ Nutze Delegierte, wenn alle in einer Gruppe denselben Raum für Diskussionen nut
 
 Nutze stattdessen eine private Untergruppe, wenn diese Mitglieder auch Diskussionen, Dateien oder eine Mitgliederliste benötigen, die andere Mitglieder nicht sehen sollen.
 
-Nur ein Gruppenadmin kann den Delegiertenstatus vergeben oder entziehen. Wähle im Reiter **Mitglieder** auf deiner Gruppenseite ein oder mehrere Mitglieder aus, indem du auf ihre Avatare klickst, und wähle dann **Delegieren** (oder **Delegiertenrolle entfernen**, um die Kennzeichnung zu entfernen).
+Nur ein Gruppenadmin kann den Delegiertenstatus vergeben oder entziehen. Wähle im Reiter **Mitglieder** auf deiner Gruppenseite **Aktionen** (oder wähle die Avatare der Mitglieder aus), wähle ein oder mehrere Mitglieder aus und wähle dann **Delegieren** (oder **Delegiertenrolle entfernen**, um die Kennzeichnung zu entfernen).
 
 ![Aktion „Delegieren“ in der Symbolleiste für die Mitgliederauswahl](member_make_delegate.png)
 

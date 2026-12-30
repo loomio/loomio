@@ -3,20 +3,20 @@ sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: ab611da72a9d5b61
   save-a-bookmark: be96ecb38b22f412
   view-your-bookmarks: fbbc2b162a0f01d0
-  remove-a-bookmark: f0af4c107496dc45
+  remove-a-bookmark: 5e33e3a97447a61a
 title: Järjehoidjad
 title_source: 96316f0f6404dbe1
 title_generated: b36f2e8b74bff8b2
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,6 +55,6 @@ Järjehoidjate lehel on kõige hiljuti salvestatud üksused loetletud esimestena
 
 ## Järjehoidja eemaldamine
 
-Vali Järjehoidjate lehel ühe või mitme järjehoidja kõrval olev ikoon (või kasuta loendi kohal olevat valimisnuppu) ja vali **Eemalda**. Eemaldatud järjehoidjate taastamiseks saad kinnitusribalt valida **Võta tagasi**. Saad avada ka järjehoidjasse salvestatud üksuse tegevuste menüü ja valida **Eemalda järjehoidja**.
+Vali Järjehoidjate lehel loendi kohalt **Tegevused** (või vali ühe või mitme järjehoidja kõrval olev ikoon) ja vali **Eemalda**. Eemaldatud järjehoidjate taastamiseks saad kinnitusribalt valida **Võta tagasi**. Saad avada ka järjehoidjasse salvestatud üksuse tegevuste menüü ja valida **Eemalda järjehoidja**.
 
 Järjehoidja eemaldamine mõjutab ainult sinu isiklikku loendit. Saad üksuse hiljem uuesti salvestada.

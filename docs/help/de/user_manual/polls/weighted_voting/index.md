@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: dc8571803812d9b6
-  set-members-vote-weights: e9f77a9fb4733baa
+  set-members-vote-weights: e3bfbfe4816ec8c2
   use-weighted-voting-in-a-poll: 0672dc87d585dd3b
   results: 37375f6beb6a99bf
 title: Gewichtete Abstimmung
 title_source: 0b971991dfcacbab
 title_generated: b8d6b85d250e6095
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 needs_review:
   introduction: use "Stimme" instead of "Abstimmung" for "vote"
 ---
@@ -35,7 +35,7 @@ Bei einer gewichteten Abstimmung zählen manche Stimmen mehr als andere, indem j
 
 ## Stimmgewichte der Mitglieder festlegen
 
-Ein Admin der Gruppe kann die Seite **Mitglieder** der Gruppe öffnen und **Stimmgewichte bearbeiten** auswählen. Gib die Stimmgewichte ein (`0` oder höher, mit bis zu drei Nachkommastellen) und wähle **Stimmengewichte speichern**. Du kannst nach Namen oder E-Mail-Adresse suchen, um eine Person zu finden, oder **Alle Stimmgewichte festlegen** auswählen, um jedem Mitglied dasselbe Stimmgewicht zu geben.
+Ein Admin der Gruppe kann den Tab **Mitglieder** der Gruppe öffnen, **Aktionen** auswählen und **Stimmgewichte bearbeiten** wählen. Gib die Stimmgewichte (`0` oder höher, mit bis zu drei Nachkommastellen) neben jedem Mitglied ein und wähle **Stimmengewichte speichern**. Du kannst nach Namen oder E-Mail-Adresse suchen, um eine Person zu finden, oder **Alle Stimmgewichte festlegen** auswählen, um das Standard-Stimmgewicht für alle in der Gruppe festzulegen.
 
 ![Stimmgewichte der Gruppenmitglieder](member-weights.png)
 

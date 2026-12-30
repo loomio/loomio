@@ -1,40 +1,38 @@
 ---
 title: メンバーの招待と管理
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
 sections:
-  introduction: d684b4e01211a1a1
-  removing-members: ea94fe3e71268e1d
+  introduction: 3446f1f8a66a1e56
+  removing-members: f6c2ce5649b85b32
   leaving-group: c4c0a65af228ad0b
-  set-title: 6b374ac3ef177f32
+  set-title: 0cc44d359a57c017
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 650a1702c2f36a58
-  managing-invitations: 144f5ae0beb7f29b
-  invitation-notification-history: 653e004e90fc7151
+  review-membership-requests: 33d027a836ead642
+  managing-invitations: 9466ce4929cd0f08
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 32b7829d1b69c0ec
-  removing-members: 1003b926ccda1205
+  introduction: 6d2791fc8c6b22c1
+  removing-members: 4f4754eec7db3f98
   leaving-group: 0f9b092d4e29cf5c
-  set-title: 628347fef9c2d4e2
+  set-title: 34e0abeaec4f9655
   member-email-addresses: 273daa8c6d54a2e2
   send-invitations-via-email: eb1e794004caf4be
   invite-many-at-once: 65f10dc217f091de
   invite-people-to-subgroups: 89673b820c0c9425
   share-a-link-to-your-group: d36f54ee8f24da8e
   request-to-join-group: 00e1b390ab12654f
-  review-membership-requests: 72c288b85f6ad851
-  managing-invitations: 9ad0b74e6c4dea99
-  invitation-notification-history: 4abb7bb46c342596
+  review-membership-requests: 3d4a8c6f960b12ec
+  managing-invitations: d4869e17d2110062
   re-send-invitations: 6968e49b966180df
   cancelling-invitations: 4b73f26550a81df3
 title_source: cd83b406c47bdccf
@@ -50,9 +48,9 @@ title_generated: 05f3bf4cad16eef4
 - **[グループの役割](/en/user_manual/groups/roles):** **メンバー**タブで1人以上のメンバーを選択し、**役割**を使用して**管理者**、**モデレーター**、または**メンバー**を割り当て、各役割でできることを比較できます。
 - **[グループの権限](/en/user_manual/groups/settings/permissions):** メンバーの招待、参加申請の確認、グループ内のコンテンツの作成や管理を行える人を設定します。
 - **[代理投票者](/en/user_manual/groups/delegated_voters):** メンバーを代理人に指定すると、投票の対象者として招待できるようになります。
-- **[加重投票](/en/user_manual/polls/weighted_voting):** **投票の重みを編集する**を使用して、メンバーのデフォルトの票の重みを設定します。
+- **[加重投票](/en/user_manual/polls/weighted_voting):** **操作**を選択してから**投票の重みを編集する**を選び、メンバーのデフォルトの票の重みを設定します。
 
-**メンバー**タブでメンバーの行をクリックするとプロフィールを表示でき、アバターを選択するとチェックボックスと操作ツールバーが表示されます。1人に対して操作するほか、複数人を選択したり、ページ全体の選択を現在のフィルターに一致するすべてのメンバーに拡張したりできます。役割、タイトル、代理人の変更時には、確認バナーに**元に戻す**ボタンが表示されます。
+**メンバー**タブでメンバーの行をクリックするとプロフィールを表示できます。リストの上にある**操作**（またはメンバーのアバター）を選択すると、チェックボックスと操作ツールバーが表示されます。1人に対して操作するほか、複数人を選択したり、ページ全体の選択を現在のフィルターに一致するすべてのメンバーに拡張したりできます。役割、タイトル、代理人の変更時には、確認バナーに**元に戻す**ボタンが表示されます。
 
 ![All Hands Sailing Clubのメンバーページにあるメンバー選択ツールバー](member_management.png)
 
@@ -109,7 +107,7 @@ title_generated: 05f3bf4cad16eef4
 
 ### 参加申請を確認する
 
-グループ管理者、および[メンバーの招待と申請の承認を行える人](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)で許可されたモデレーターやメンバーは、**メンバー**タブの**参加申請**から申請を確認できます。保留中の申請を1件以上選択すると、操作ツールバーが開きます（またはリストの上にある選択ボタンを使用します）。
+グループ管理者、および[メンバーの招待と申請の承認を行える人](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)で許可されたモデレーターやメンバーは、**メンバー**タブの**参加申請**から申請を確認できます。リストの上にある**操作**を選択する（または保留中の申請を1件以上選択する）と、操作ツールバーが開きます。
 
 ![承認、衰退、拒否のツールバーが強調表示された参加申請パネル](group_review_request_to_join.png)
 
@@ -123,17 +121,11 @@ title_generated: 05f3bf4cad16eef4
 
 ## 招待の管理
 
-**メンバー**タブでフィルターメニューを開き、**招待状**を選択すると、保留中の招待を確認できます。保留中の招待のアバターをクリックして1件以上選択すると、操作ツールバーから管理できます。
+**メンバー**タブでフィルターメニューを開き、**招待状**を選択すると、保留中の招待を確認できます。**操作**を選択する（または保留中の招待をクリックする）と、操作ツールバーから招待を管理できます。
 
-![再送信、役割、タイトル、履歴、削除の操作が表示された保留中の招待のツールバー](group_invite_actions.png)
+![再送信、役割、タイトル、削除の操作が表示された保留中の招待のツールバー](group_invite_actions.png)
 
 招待された人が承認する前に、役割を割り当てたり、タイトル（例：「Race Officer」）を設定したりすることもできます。
-
-<!-- translation-section: invitation-notification-history -->
-
-### 招待の配信履歴
-
-招待メールが届かない場合、グループ管理者は配信状況を確認できます。**メンバー**タブでその人のアバターを選択して**履歴**を選ぶと、招待が送信された日時や記録された配信上の問題を確認できます。
 
 <!-- translation-section: re-send-invitations -->
 
@@ -151,7 +143,7 @@ title_generated: 05f3bf4cad16eef4
 
 ## タイトルの設定
 
-メンバーのタイトルは、グループ内での役割や、代表している組織を示します。**メンバー**タブで自分のアバターを選択して**タイトルを設定する**を選ぶと、自分のタイトルを更新できます。グループ管理者は、1人以上のメンバーを選択して**タイトルを設定する**を選ぶことで、複数人のタイトルをまとめて設定またはクリアできます。
+メンバーのタイトルは、グループ内での役割や、代表している組織を示します。**メンバー**タブで**操作**（または自分のアバター）を選択し、自分を選んで**タイトルを設定する**を選ぶと、自分のタイトルを更新できます。グループ管理者は、1人以上のメンバーを選択して**タイトルを設定する**を選ぶことで、複数人のタイトルをまとめて設定またはクリアできます。
 
 ![All Hands Sailing Clubにおけるメンバーの役割タイトルを表示するタイトル設定モーダル](member_set_title_modal.png)
 
@@ -173,7 +165,7 @@ title_generated: 05f3bf4cad16eef4
 
 グループ管理者は、誰でもグループから削除できます。[メンバーの招待と申請の承認を行える人](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)で権限を与えられたモデレーターも、一般メンバーを削除したり保留中の招待をキャンセルしたりできますが、グループ管理者やモデレーターを削除できるのはグループ管理者だけです。
 
-1人以上のメンバーを削除するには、**メンバー**タブで対象のアバターを選択し、**削除**を選びます。サブグループがある親グループでは、参加済みのメンバーを選択して**サブグループに追加**を選ぶことで、まとめてサブグループに追加することもできます。
+1人以上のメンバーを削除するには、**メンバー**タブで**操作**を開く（または対象のアバターを選択する）ことでメンバーを選択し、**削除**を選びます。サブグループがある親グループでは、参加済みのメンバーを選択して**サブグループに追加**を選ぶことで、まとめてサブグループに追加することもできます。
 
 グループから削除されると、次のようになります。
 

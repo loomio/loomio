@@ -11,7 +11,7 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: 0bcb189d028248a4
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -30,7 +30,7 @@ generated:
   seen-by: f3d4b5b2cf0411d5
   notified: e1e48fe3e7a0bc85
   thread-settings-and-display: 35a0562b01738661
-  actions: e22f2f4d6ab6c8a1
+  actions: 7f5b2d28fc3ec263
   print: a91cfdf557bf20b4
   markdown: 508c610c77a4ff58
   pin-or-unpin-a-thread: e1dc67731e040fa7
@@ -43,7 +43,7 @@ title_generated: 729471c57085c0c8
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Kopā**" for "**Total**"; check the interface label "**Piekrītu**" for "**Agree**"; check the interface label "**Piekrītu**" for "**Agree**"
@@ -178,7 +178,7 @@ Iestati maksimālo rakstzīmju skaitu vienā komentārā, lai atbildes būtu kod
 
 ## Darbības
 
-Labajā sānjoslā ir uzskaitītas darbības visam pavedienam. Vari arī veikt darbības ar vienu vai vairākiem pavedieniem jebkurā sarakstā **Pavedieni**, izvēloties pavediena autora attēlu (vai aptaujas ikonu), lai parādītu izvēles rūtiņas un masveida darbību rīkjoslu. Izvēloties visus pavedienus lapā, vari paplašināt atlasi uz visiem atbilstošajiem pavedieniem pašreizējos filtros, un lielākā daļa darbību apstiprinājuma ziņojumā piedāvā pogu **Atsaukt**.
+Labajā sānjoslā ir uzskaitītas darbības visam pavedienam. Vari arī veikt darbības ar vienu vai vairākiem pavedieniem jebkurā sarakstā **Pavedieni**, izvēloties **Darbības** virs saraksta (vai izvēloties pavediena autora attēlu vai aptaujas ikonu), lai parādītu izvēles rūtiņas un masveida darbību rīkjoslu. Izvēloties visus pavedienus lapā, vari paplašināt atlasi uz visiem atbilstošajiem pavedieniem pašreizējos filtros, un lielākā daļa darbību apstiprinājuma ziņojumā piedāvā pogu **Atsaukt**.
 
 Redzamās darbības ir atkarīgas no tavas lomas un atļaujām. Grupas administratori, moderatori un pavediena administratori var pārvaldīt pavedienus, un grupas iestatījumi nosaka, ko dalībnieki var rediģēt vai kam pievienot birkas. Skatīt [Grupas lomas](/en/user_manual/groups/roles) un [Grupas atļaujas](/en/user_manual/groups/settings/permissions).
 

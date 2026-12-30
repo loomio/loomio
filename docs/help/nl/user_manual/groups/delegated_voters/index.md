@@ -1,14 +1,14 @@
 ---
 title: Afgevaardigden met stemrecht
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: 7f29522be8c91541
+  introduction: 92189a2a5b5e1204
 title_source: 71bebf9802e7d67d
 title_generated: 4bd298187d3f924f
 ---
@@ -21,7 +21,7 @@ Gebruik afgevaardigden wanneer iedereen in een groep dezelfde discussieruimte mo
 
 Gebruik een besloten subgroep als die leden ook discussies, bestanden of een ledenlijst nodig hebben die andere leden niet mogen zien.
 
-Alleen een groepsadmin kan de status van afgevaardigde toekennen of verwijderen. Selecteer op het tabblad **Leden** van jouw groepspagina een of meer leden door op hun avatars te klikken en kies vervolgens **Afgevaardigde maken** (of **Afgevaardigde verwijderen** om de aanduiding te verwijderen).
+Alleen een groepsadmin kan de status van afgevaardigde toekennen of verwijderen. Selecteer op het tabblad **Leden** van jouw groepspagina **Acties** (of selecteer de avatars van leden), kies een of meer leden en selecteer **Afgevaardigde maken** (of **Afgevaardigde verwijderen** om de aanduiding te verwijderen).
 
 ![Actie Afgevaardigde maken in de werkbalk voor ledenselectie](member_make_delegate.png)
 

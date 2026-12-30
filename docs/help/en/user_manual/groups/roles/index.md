@@ -20,7 +20,7 @@ Group admins also have all moderator and thread admin capabilities on every thre
 
 Moderators handle day-to-day facilitation and moderation across the group. They have **thread admin** access on every thread and poll in the group, and can always start discussions and polls, notify everyone in the group, invite guests (when the group's plan supports guests), create tags while tagging items, and create, edit, hide, or delete custom discussion and poll templates—even when those permissions are turned off for members.
 
-Moderators cannot edit group settings, privacy, permissions, roles, subscriptions, delegated voters, vote weights, or chat integrations; view member email addresses; resend pending invitations or view invitation delivery history; export or delete the group; reorder templates or hide built-in default poll templates; or rename, recolor, merge, or delete category tags. Moderators also cannot create subgroups unless [Members can create subgroups](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) is enabled, and parent-group moderators have no elevated access in subgroups.
+Moderators cannot edit group settings, privacy, permissions, roles, subscriptions, delegated voters, vote weights, or chat integrations; view member email addresses; resend pending invitations; export or delete the group; reorder templates or hide built-in default poll templates; or rename, recolor, merge, or delete category tags. Moderators also cannot create subgroups unless [Members can create subgroups](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) is enabled, and parent-group moderators have no elevated access in subgroups.
 
 Moderators can discard, restore, or permanently delete any comment in an unlocked thread. They can edit another person's comment only when [Admins can edit members' comments](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) is enabled.
 
@@ -73,6 +73,6 @@ Guests do not become group members, cannot see other private threads or the grou
 
 ## Changing a member's role
 
-To change someone's role, open the **Members** tab on the group page, select one or more members by clicking their avatars, and choose **Role → Admin**, **Moderator**, or **Member**. A group must keep at least one group admin.
+To change someone's role, open the **Members** tab on the group page, select **Actions** (or click members' avatars), choose one or more members, and select **Role → Admin**, **Moderator**, or **Member**. A group must keep at least one group admin.
 
-Group admins and moderators can also select their own avatar and open **Role** to step down to a lower role. In a non-secret subgroup, a parent-group admin who joins the subgroup can select their own avatar and choose **Role → Admin** to become a subgroup admin.
+Group admins and moderators can also select themselves and open **Role** to step down to a lower role. In a non-secret subgroup, a parent-group admin who joins the subgroup can select themselves and choose **Role → Admin** to become a subgroup admin.

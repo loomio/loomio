@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: 7e0c8ab45dedd217
   group-admin: 9b06a20918accf35
-  moderator: c5d4e4f0c062acef
+  moderator: 0ecf1747d5057aee
   member: 0a285891fb669d97
   thread-admin: 4b68085c1d745123
   guest: 85da65f04981eba8
   comparing-roles: 3e2122fc013f7311
-  changing-roles: 3dbfb637ea23fadb
+  changing-roles: 9243198601e14cd0
 title: 역할
 title_source: c25337055464f8d3
 title_generated: 7258c17132926a4b
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ translated:
 
 모더레이터는 그룹 전반의 일상적인 진행과 관리를 담당합니다. 그룹 내 모든 스레드와 투표에 대해 **스레드 관리자** 권한을 가지며, 멤버에게 해당 권한이 꺼져 있더라도 항상 토론과 투표를 시작하고, 그룹의 모든 사람에게 알림을 보내며, 게스트를 초대하고(그룹 플랜이 게스트를 지원하는 경우), 항목에 태그를 지정하면서 새 태그를 만들고, 사용자 지정 토론 및 투표 템플릿을 생성, 편집, 숨기기 또는 삭제할 수 있습니다.
 
-모더레이터는 그룹 설정, 개인정보 보호, 권한, 역할, 구독, 위임 투표자, 투표 가중치 또는 채팅 연동을 편집할 수 없으며, 멤버 이메일 주소 보기, 대기 중인 초대 다시 보내기 또는 초대 전송 기록 보기, 그룹 내보내기 또는 삭제, 템플릿 순서 변경 또는 기본 내장 투표 템플릿 숨기기, 카테고리 태그 이름 바꾸기·색상 변경·병합·삭제도 할 수 없습니다. 또한 [멤버가 하위 그룹을 만들 수 있음](/en/user_manual/groups/settings/permissions#members-can-create-subgroups)이 활성화되어 있지 않으면 모더레이터도 하위 그룹을 만들 수 없으며, 상위 그룹 모더레이터는 하위 그룹에서 추가 권한을 갖지 않습니다.
+모더레이터는 그룹 설정, 개인정보 보호, 권한, 역할, 구독, 위임 투표자, 투표 가중치 또는 채팅 연동을 편집할 수 없으며, 멤버 이메일 주소 보기, 대기 중인 초대 다시 보내기, 그룹 내보내기 또는 삭제, 템플릿 순서 변경 또는 기본 내장 투표 템플릿 숨기기, 카테고리 태그 이름 바꾸기·색상 변경·병합·삭제도 할 수 없습니다. 또한 [멤버가 하위 그룹을 만들 수 있음](/en/user_manual/groups/settings/permissions#members-can-create-subgroups)이 활성화되어 있지 않으면 모더레이터도 하위 그룹을 만들 수 없으며, 상위 그룹 모더레이터는 하위 그룹에서 추가 권한을 갖지 않습니다.
 
 모더레이터는 잠기지 않은 스레드의 모든 댓글을 버리거나 복원하거나 영구 삭제할 수 있습니다. 다른 사람의 댓글을 편집하는 것은 [관리자가 멤버의 댓글을 편집할 수 있음](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments)이 활성화된 경우에만 가능합니다.
 
@@ -100,6 +102,6 @@ translated:
 
 ## 멤버의 역할 변경
 
-다른 사람의 역할을 변경하려면 그룹 페이지에서 **멤버** 탭을 열고 아바타를 클릭해 한 명 이상의 멤버를 선택한 다음 **역할 → 관리자**, **모더레이터** 또는 **멤버**를 선택하세요. 그룹에는 최소 한 명의 그룹 관리자가 남아 있어야 합니다.
+다른 사람의 역할을 변경하려면 그룹 페이지에서 **멤버** 탭을 열고 **작업**을 선택(또는 멤버의 아바타를 클릭)한 다음 한 명 이상의 멤버를 선택하고 **역할 → 관리자**, **모더레이터** 또는 **멤버**를 선택하세요. 그룹에는 최소 한 명의 그룹 관리자가 남아 있어야 합니다.
 
-그룹 관리자와 모더레이터는 자신의 아바타를 선택하고 **역할**을 열어 더 낮은 역할로 내려올 수도 있습니다. 비밀이 아닌 하위 그룹에서는 하위 그룹에 가입한 상위 그룹 관리자가 자신의 아바타를 선택하고 **역할 → 관리자**를 선택해 하위 그룹 관리자가 될 수 있습니다.
+그룹 관리자와 모더레이터는 자신을 선택하고 **역할**을 열어 더 낮은 역할로 내려올 수도 있습니다. 비밀이 아닌 하위 그룹에서는 하위 그룹에 가입한 상위 그룹 관리자가 자신을 선택하고 **역할 → 관리자**를 선택해 하위 그룹 관리자가 될 수 있습니다.

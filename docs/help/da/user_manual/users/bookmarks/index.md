@@ -3,20 +3,20 @@ sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: a9bd30529ce4d12c
   save-a-bookmark: 16a94073d32c4174
   view-your-bookmarks: cd5339d155f89f35
-  remove-a-bookmark: 77ea2807cf8f51cf
+  remove-a-bookmark: a82417b8ff85a2a0
 title: Bogmærker
 title_source: 96316f0f6404dbe1
 title_generated: 07a0a75cae4ca8d6
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,6 +55,6 @@ Siden Bogmærker viser det indhold, du senest har gemt, først. Hver række vise
 
 ## Fjern et bogmærke
 
-Vælg ikonet ved siden af et eller flere bogmærker på siden Bogmærker (eller brug valgknappen over listen), og vælg **Fjern**. Du kan vælge **Fortryd** i bekræftelsesbanneret for at gendanne fjernede bogmærker. Du kan også åbne handlingsmenuen for det indhold, du har gemt et bogmærke til, og vælge **Fjern bogmærke**.
+Vælg **Handlinger** over listen på siden Bogmærker (eller vælg ikonet ved siden af et eller flere bogmærker), og vælg **Fjern**. Du kan vælge **Fortryd** i bekræftelsesbanneret for at gendanne fjernede bogmærker. Du kan også åbne handlingsmenuen for det indhold, du har gemt et bogmærke til, og vælge **Fjern bogmærke**.
 
 Når du fjerner et bogmærke, påvirker det kun din personlige liste. Du kan gemme et bogmærke til indholdet igen senere.

@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: fc4c20a76aeac3fb
-  set-members-vote-weights: f8f5788c57d411b2
+  set-members-vote-weights: d3a82c586dcd23a2
   use-weighted-voting-in-a-poll: 6319d4e041a8eb99
   results: 7323ab70435a8d38
 title: Painotettu äänestys
 title_source: 0b971991dfcacbab
 title_generated: 6c6d53a110e6e406
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ Painotetussa äänestyksessä jotkin äänet vaikuttavat tulokseen enemmän kuin
 
 ## Aseta jäsenten äänipainot
 
-Ryhmän ylläpitäjä voi avata ryhmän **Jäsenet**-sivun ja valita **Muokkaa äänimääriä**. Syötä äänipainot (`0` tai suurempi, enintään kolme desimaalia) ja valitse **Tallenna äänipainotukset**. Voit etsiä henkilöä nimellä tai sähköpostiosoitteella tai valita **Aseta kaikki äänipainotukset**, jos haluat antaa jokaiselle jäsenelle saman äänipainon.
+Ryhmän ylläpitäjä voi avata ryhmän **Jäsenet**-välilehden, valita **Toiminnot** ja sitten **Muokkaa äänimääriä**. Syötä äänipainot (`0` tai suurempi, enintään kolme desimaalia) kunkin jäsenen kohdalle ja valitse **Tallenna äänipainotukset**. Voit etsiä henkilöä nimellä tai sähköpostiosoitteella tai valita **Aseta kaikki äänipainotukset** asettaaksesi oletusäänipainon kaikille ryhmässä.
 
 ![Ryhmän jäsenten äänipainot](member-weights.png)
 

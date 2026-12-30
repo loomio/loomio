@@ -3,20 +3,20 @@ sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: 90f4b13ef4ae9fc9
   save-a-bookmark: 026e2fddc6da4187
   view-your-bookmarks: 618975ec0c27e7e9
-  remove-a-bookmark: 0c6f70a684ba1d13
+  remove-a-bookmark: 8895e6fa79859e59
 title: Záložky
 title_source: 96316f0f6404dbe1
 title_generated: d5988f16cbda97f7
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,6 +55,6 @@ Na stránce Záložky se nejdříve zobrazují naposledy uložené položky. Ka�
 
 ## Odebrání záložky
 
-Na stránce Záložky vyber ikonu vedle jedné nebo více záložek (nebo použij tlačítko pro výběr nad seznamem) a zvol **Odebrat**. Odebrané záložky můžeš obnovit výběrem možnosti **Vrátit** v potvrzovacím pruhu. Můžeš také otevřít nabídku akcí u položky uložené v záložkách a vybrat **Odstranit záložku**.
+Na stránce Záložky vyber **Akce** nad seznamem (nebo vyber ikonu vedle jedné nebo více záložek) a zvol **Odebrat**. Odebrané záložky můžeš obnovit výběrem možnosti **Vrátit** v potvrzovacím pruhu. Můžeš také otevřít nabídku akcí u položky uložené v záložkách a vybrat **Odstranit záložku**.
 
 Odebrání záložky ovlivní pouze tvůj osobní seznam. Položku si můžeš později znovu uložit.

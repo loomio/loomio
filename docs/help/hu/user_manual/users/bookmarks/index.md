@@ -1,20 +1,20 @@
 ---
 title: Könyvjelzők
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: 06ea4efc215e493d
   save-a-bookmark: 72722a4131955002
   view-your-bookmarks: a87b8b6dfe0d3711
-  remove-a-bookmark: 47d9d7b93831ebae
+  remove-a-bookmark: 9e8b661cb59e9b13
 title_source: 96316f0f6404dbe1
 title_generated: acb74aba308f4dad
 ---
@@ -55,6 +55,6 @@ A Könyvjelzők oldal a legutóbb mentett elemeket sorolja fel először. Minden
 
 ## Könyvjelző eltávolítása
 
-A Könyvjelzők oldalon válaszd ki egy vagy több könyvjelző melletti ikont (vagy használd a lista feletti kijelölés gombot), majd válaszd az **Eltávolítás** lehetőséget. A megerősítő sávban a **Visszavonás** lehetőségre kattintva visszaállíthatod az eltávolított könyvjelzőket. A könyvjelzőként mentett elem műveleti menüjét is megnyithatod, és kiválaszthatod a **Könyvjelző eltávolítása** lehetőséget.
+A Könyvjelzők oldalon válaszd ki a lista feletti **Műveletek** lehetőséget (vagy válaszd ki egy vagy több könyvjelző melletti ikont), majd válaszd az **Eltávolítás** lehetőséget. A megerősítő sávban a **Visszavonás** lehetőségre kattintva visszaállíthatod az eltávolított könyvjelzőket. A könyvjelzőként mentett elem műveleti menüjét is megnyithatod, és kiválaszthatod a **Könyvjelző eltávolítása** lehetőséget.
 
 A könyvjelző eltávolítása csak a személyes listádat érinti. Az elemet később újra mentheted.

@@ -1,6 +1,6 @@
 ---
 title: Threads verwenden
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: 0bcb189d028248a4
@@ -35,7 +35,7 @@ generated:
   invite-people: f579b659a5f98d42
   seen-by: df054730824254aa
   notified: 9186210682e6fe1b
-  actions: 75586367989c6ba5
+  actions: d9c60e212f6992ee
   print: 580c7e4ca786ef20
   markdown: 4a6c0515c85282d0
   thread-settings-and-display: 3aba92734c20933c
@@ -179,7 +179,7 @@ Lege eine maximale Zeichenzahl pro Kommentar fest, um Antworten kurz zu halten. 
 
 ## Aktionen
 
-Die rechte Seitenleiste enthält Aktionen für den gesamten Thread. Du kannst auch in jeder **Threads**-Liste Aktionen für einen oder mehrere Threads ausführen, indem du den Avatar der Person, die den Thread erstellt hat (oder das Abstimmungssymbol), auswählst, um Kontrollkästchen und die Symbolleiste für Mehrfachaktionen einzublenden. Wenn du alle Threads auf der Seite auswählst, kannst du die Auswahl auf alle passenden Threads unter den aktuellen Filtern ausweiten, und die meisten Aktionen bieten in der Bestätigungsmeldung eine Schaltfläche **Rückgängig**.
+Die rechte Seitenleiste enthält Aktionen für den gesamten Thread. Du kannst auch in jeder **Threads**-Liste Aktionen für einen oder mehrere Threads ausführen, indem du über der Liste **Aktionen** auswählst (oder den Avatar der Person, die den Thread erstellt hat, bzw. das Abstimmungssymbol auswählst), um Kontrollkästchen und die Symbolleiste für Mehrfachaktionen einzublenden. Wenn du alle Threads auf der Seite auswählst, kannst du die Auswahl auf alle passenden Threads unter den aktuellen Filtern ausweiten, und die meisten Aktionen bieten in der Bestätigungsmeldung eine Schaltfläche **Rückgängig**.
 
 Die angezeigten Aktionen hängen von deiner Rolle und deinen Berechtigungen ab. Gruppen-Admins, Moderatoren und Thread-Admins können Threads verwalten, und die Gruppeneinstellungen legen fest, was Mitglieder bearbeiten oder mit Schlagwörtern versehen können. Siehe [Gruppenrollen](/en/user_manual/groups/roles) und [Gruppenberechtigungen](/en/user_manual/groups/settings/permissions).
 

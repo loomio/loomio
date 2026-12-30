@@ -1,6 +1,6 @@
 ---
 title: Utiliser les fils de discussion
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: 0bcb189d028248a4
@@ -35,7 +35,7 @@ generated:
   invite-people: 871da0caaf109ad8
   seen-by: fee6e29634d6f963
   notified: 30468cb2328008a8
-  actions: ae35dbd8775eb71b
+  actions: c97a374604475485
   print: 254d43233896d59c
   markdown: ceb2e3454f5735f6
   thread-settings-and-display: 5242e256347b7640
@@ -178,7 +178,7 @@ Définissez un nombre maximal de caractères par commentaire pour que les répon
 
 ## Actions
 
-La barre latérale droite liste les actions pour l’ensemble du fil. Vous pouvez également agir sur un ou plusieurs fils depuis n’importe quelle liste **Fils** en sélectionnant l’avatar de l’auteur d’un fil (ou l’icône de sondage) pour afficher les cases à cocher et la barre d’actions par lot. Sélectionner tous les fils de la page vous permet d’étendre la sélection à tous les fils correspondant aux filtres actuels, et la plupart des actions proposent un bouton **Annuler** dans le message de confirmation.
+La barre latérale droite liste les actions pour l’ensemble du fil. Vous pouvez également agir sur un ou plusieurs fils depuis n’importe quelle liste **Fils** en sélectionnant **Actions** au-dessus de la liste (ou en sélectionnant l’avatar de l’auteur d’un fil ou l’icône de sondage) pour afficher les cases à cocher et la barre d’actions par lot. Sélectionner tous les fils de la page vous permet d’étendre la sélection à tous les fils correspondant aux filtres actuels, et la plupart des actions proposent un bouton **Annuler** dans le message de confirmation.
 
 Les actions affichées dépendent de votre rôle et de vos permissions. Les administrateurs du groupe, les modérateurs et les administrateurs du fil peuvent gérer les fils, et les paramètres du groupe déterminent ce que les membres peuvent modifier ou taguer. Consultez [Rôles du groupe](/en/user_manual/groups/roles) et [Permissions du groupe](/en/user_manual/groups/settings/permissions).
 

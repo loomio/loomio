@@ -1,40 +1,38 @@
 ---
 sections:
-  introduction: d684b4e01211a1a1
-  removing-members: ea94fe3e71268e1d
+  introduction: 3446f1f8a66a1e56
+  removing-members: f6c2ce5649b85b32
   leaving-group: c4c0a65af228ad0b
-  set-title: 6b374ac3ef177f32
+  set-title: 0cc44d359a57c017
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 650a1702c2f36a58
-  managing-invitations: 144f5ae0beb7f29b
-  invitation-notification-history: 653e004e90fc7151
+  review-membership-requests: 33d027a836ead642
+  managing-invitations: 9466ce4929cd0f08
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 42b84b0b38ef120a
-  removing-members: f3f93647dcece09e
+  introduction: f8510512dc440019
+  removing-members: fc27480889570b2a
   leaving-group: f21b3f1a5436abc4
-  set-title: 87f71ac430e01f54
+  set-title: 881383f0839fd174
   member-email-addresses: 16b0e1946f7c60c3
   send-invitations-via-email: 07f0a7da2e01b2f2
   invite-many-at-once: 6716a6339474b1ef
   invite-people-to-subgroups: 8cbce59da885984c
   share-a-link-to-your-group: '3592418077988292'
   request-to-join-group: 3c4dc915de9859dc
-  review-membership-requests: 51bc63cb5e3fd70e
-  managing-invitations: ffbb165ade730024
-  invitation-notification-history: d1bfb21aa1275919
+  review-membership-requests: 1fff7df5ff42bf4a
+  managing-invitations: f009dd57f6230ab9
   re-send-invitations: 167c0776d6ff427a
   cancelling-invitations: d5fefa9679a63dd0
 title: Liikmete kutsumine ja haldamine
 title_source: cd83b406c47bdccf
 title_generated: 1a3075906091f5e6
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -50,9 +48,9 @@ Sinu grupi lehe vahekaardil **Liikmed** saad vaadata ja otsida liikmete nimekirj
 - **[Grupi rollid](/en/user_manual/groups/roles):** Vali vahekaardil **Liikmed** üks või mitu liiget ja kasuta valikut **Roll**, et määrata **Administraator**, **Moderaator** või **Liige**, ning võrdle, mida iga roll teha saab.
 - **[Grupi õigused](/en/user_manual/groups/settings/permissions):** Määra, kes saab liikmeid kutsuda, liitumistaotlusi üle vaadata ning grupi sisu luua või hallata.
 - **[Delegeeritud hääletajad](/en/user_manual/groups/delegated_voters):** Märgi liikmed delegaatideks, et neid saaks kutsuda hääletajate sihtrühmana.
-- **[Kaalutud hääletamine](/en/user_manual/polls/weighted_voting):** Kasuta valikut **Muuda hääle kaale**, et määrata liikmetele vaikimisi hääle kaalud.
+- **[Kaalutud hääletamine](/en/user_manual/polls/weighted_voting):** Vali **Tegevused** ja seejärel **Muuda hääle kaale**, et määrata liikmetele vaikimisi hääle kaalud.
 
-Klõpsa vahekaardil **Liikmed** liikme real, et vaadata tema profiili, või vali tema avatar, et kuvada märkeruudud ja tegevuste tööriistariba. Saad teha toiminguid ühe inimesega, valida mitu inimest või laiendada kogu lehe valiku kõigile praegustele filtritele vastavatele liikmetele. Rolli, tiitli ja delegaadi muudatuste kinnitusribalt leiad nupu **Võta tagasi**.
+Klõpsa vahekaardil **Liikmed** liikme real, et vaadata tema profiili. Vali loendi kohal **Tegevused** (või vali liikme avatar), et kuvada märkeruudud ja tegevuste tööriistariba. Saad teha toiminguid ühe inimesega, valida mitu inimest või laiendada kogu lehe valiku kõigile praegustele filtritele vastavatele liikmetele. Rolli, tiitli ja delegaadi muudatuste kinnitusribalt leiad nupu **Võta tagasi**.
 
 ![Liikmete valimise tööriistariba All Hands Sailing Clubi liikmete lehel](member_management.png)
 
@@ -109,7 +107,7 @@ Jaotises [Grupi privaatsus](/en/user_manual/groups/settings/privacy#how-people-j
 
 ### Vaata liitumistaotlused üle
 
-Grupi administraatorid – ning moderaatorid või liikmed, kellel on see lubatud jaotise [Kes saab liikmeid kutsuda ja taotlusi kinnitada](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) alusel – saavad taotlusi üle vaadata vahekaardil **Liikmed** jaotises **Liitumistaotlused**. Tegevuste tööriistariba avamiseks vali üks või mitu ootel taotlust (või kasuta loendi kohal olevat valimisnuppu).
+Grupi administraatorid – ning moderaatorid või liikmed, kellel on see lubatud jaotise [Kes saab liikmeid kutsuda ja taotlusi kinnitada](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) alusel – saavad taotlusi üle vaadata vahekaardil **Liikmed** jaotises **Liitumistaotlused**. Tegevuste tööriistariba avamiseks vali loendi kohal **Tegevused** (või vali üks või mitu ootel taotlust).
 
 ![Liitumistaotluste paneel, kus on esile tõstetud Kinnita, Lükka tagasi ja Eira tööriistariba](group_review_request_to_join.png)
 
@@ -123,17 +121,11 @@ Tööriistaribalt saad valida:
 
 ## Kutsete haldamine
 
-Ootel kutsete nägemiseks ava vahekaardil **Liikmed** filtrite menüü ja vali **Kutsed**. Vali üks või mitu ootel kutset, klõpsates nende avataridel, et hallata neid tegevuste tööriistaribalt.
+Ootel kutsete nägemiseks ava vahekaardil **Liikmed** filtrite menüü ja vali **Kutsed**. Vali **Tegevused** (või klõpsa ootel kutsel), et hallata kutseid tegevuste tööriistaribalt.
 
-![Ootel kutsete tööriistariba uuesti saatmise, rolli, tiitli, ajaloo ja eemaldamise valikutega](group_invite_actions.png)
+![Ootel kutsete tööriistariba uuesti saatmise, rolli, tiitli ja eemaldamise valikutega](group_invite_actions.png)
 
 Saad ka määrata rolli või tiitli (näiteks „Võistlusjuht“) juba enne, kui inimene kutse vastu võtab.
-
-<!-- translation-section: invitation-notification-history -->
-
-### Kutsete kohaletoimetamise ajalugu
-
-Kui keegi ei saa oma kutse e-kirja kätte, saab grupi administraator kontrollida selle kohaletoimetamise olekut. Vali vahekaardil **Liikmed** selle inimese avatar ja vali **Ajalugu**, et näha, millal kutsed saadeti ja kas esines registreeritud kohaletoimetamise probleeme.
 
 <!-- translation-section: re-send-invitations -->
 
@@ -151,7 +143,7 @@ Kui sisestasid vale e-posti aadressi või ei soovi enam kedagi kutsuda, vali vah
 
 ## Määra tiitel
 
-Liikme tiitel näitab tema rolli grupis või organisatsiooni, mida ta esindab. Oma tiitli uuendamiseks vali vahekaardil **Liikmed** oma avatar ja vali **Määra tiitel**. Grupi administraatorid saavad valida ühe või mitu liiget ja valida **Määra tiitel**, et määrata või tühjendada mitme inimese tiitlid korraga.
+Liikme tiitel näitab tema rolli grupis või organisatsiooni, mida ta esindab. Oma tiitli uuendamiseks vali vahekaardil **Liikmed** valik **Tegevused** (või oma avatar), vali ennast ja vali **Määra tiitel**. Grupi administraatorid saavad valida ühe või mitu liiget ja valida **Määra tiitel**, et määrata või tühjendada mitme inimese tiitlid korraga.
 
 ![Tiitli määramise aken, mis näitab liikme rollitiitlit All Hands Sailing Clubis](member_set_title_modal.png)
 
@@ -173,7 +165,7 @@ Saad ka vahekaardil **Liikmed** otsida liikmeid e-posti aadressi järgi, et leid
 
 Grupi administraatorid saavad grupist eemaldada igaühe. Moderaatorid, kellel on õigus jaotise [Kes saab liikmeid kutsuda ja taotlusi kinnitada](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) alusel, saavad samuti eemaldada tavaliikmeid ja tühistada ootel kutseid, kuid ainult grupi administraatorid saavad eemaldada grupi administraatoreid või moderaatoreid.
 
-Ühe või mitme inimese eemaldamiseks vali vahekaardil **Liikmed** nende avatarid ja vali **Eemalda**. Alamgruppidega põhigrupis saad valida ka kinnitatud liikmed ja valida **Lisa alamgruppi**, et lisada nad koos alamgruppi.
+Ühe või mitme inimese eemaldamiseks ava vahekaardil **Liikmed** valik **Tegevused** (või vali nende avatarid), vali liikmed ja vali **Eemalda**. Alamgruppidega põhigrupis saad valida ka kinnitatud liikmed ja valida **Lisa alamgruppi**, et lisada nad koos alamgruppi.
 
 Grupist eemaldamisel:
 

@@ -1,40 +1,38 @@
 ---
 title: Convidar e gerenciar membros
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
 sections:
-  introduction: d684b4e01211a1a1
-  removing-members: ea94fe3e71268e1d
+  introduction: 3446f1f8a66a1e56
+  removing-members: f6c2ce5649b85b32
   leaving-group: c4c0a65af228ad0b
-  set-title: 6b374ac3ef177f32
+  set-title: 0cc44d359a57c017
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 650a1702c2f36a58
-  managing-invitations: 144f5ae0beb7f29b
-  invitation-notification-history: 653e004e90fc7151
+  review-membership-requests: 33d027a836ead642
+  managing-invitations: 9466ce4929cd0f08
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: dbe52c547893cd48
-  removing-members: dcf6c0661b0633b5
+  introduction: 84c6aed84affdd3e
+  removing-members: 25bfee649a0538be
   leaving-group: de4b01ba0b1df727
-  set-title: a71fe9ca943b259e
+  set-title: 5f966f3ffda1135c
   member-email-addresses: 9428295fb6e1655d
   send-invitations-via-email: c680d4fee5c2f4a3
   invite-many-at-once: 33e369f226b2ed2c
   invite-people-to-subgroups: 6fd56a60458b39cc
   share-a-link-to-your-group: cf3a597bc3f40439
   request-to-join-group: '0833b3a4acd03f79'
-  review-membership-requests: da4ed3087cbd0b9a
-  managing-invitations: 6210361a75b16ca0
-  invitation-notification-history: 4ca736a6438be40d
+  review-membership-requests: 837423290cbe8d20
+  managing-invitations: 32e6d1464a31b39e
   re-send-invitations: 9b30b1c399d0affa
   cancelling-invitations: 9d31ae22d6bf6e6b
 title_source: cd83b406c47bdccf
@@ -52,9 +50,9 @@ A aba **Membros** na página do seu grupo é onde você visualiza e busca no dir
 - **[Funções do grupo](/en/user_manual/groups/roles):** Selecione um ou mais membros na aba **Membros** e use **Função** para atribuir **Admin**, **Moderador** ou **Membro**, e compare o que cada função pode fazer.
 - **[Permissões do grupo](/en/user_manual/groups/settings/permissions):** Controle quem pode convidar membros, analisar pedidos de adesão e criar ou gerenciar conteúdo do grupo.
 - **[Eleitores delegados](/en/user_manual/groups/delegated_voters):** Marque membros como delegados para que possam ser convidados como público votante.
-- **[Votação ponderada](/en/user_manual/polls/weighted_voting):** Use **Editar pesos de voto** para definir os pesos de voto padrão dos membros.
+- **[Votação ponderada](/en/user_manual/polls/weighted_voting):** Selecione **Ações** e depois **Editar pesos de voto** para definir os pesos de voto padrão dos membros.
 
-Clique na linha de um membro na aba **Membros** para visualizar o perfil, ou selecione o avatar para exibir caixas de seleção e a barra de ferramentas de ações. Você pode agir sobre uma única pessoa, selecionar várias pessoas ou estender uma seleção de página inteira para todos os membros correspondentes nos filtros atuais. Alterações de função, cargo e delegado incluem um botão **Desfazer** no banner de confirmação.
+Clique na linha de um membro na aba **Membros** para visualizar o perfil. Selecione **Ações** acima da lista (ou selecione o avatar de um membro) para exibir caixas de seleção e a barra de ferramentas de ações. Você pode agir sobre uma única pessoa, selecionar várias pessoas ou estender uma seleção de página inteira para todos os membros correspondentes nos filtros atuais. Alterações de função, cargo e delegado incluem um botão **Desfazer** no banner de confirmação.
 
 ![Barra de ferramentas de seleção de membros na página de membros do All Hands Sailing Club](member_management.png)
 
@@ -111,7 +109,7 @@ Em [Privacidade do grupo](/en/user_manual/groups/settings/privacy#how-people-joi
 
 ### Analisar pedidos de adesão
 
-Admins do grupo — e moderadores ou membros com permissão em [Quem pode convidar membros e aprovar pedidos](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — podem analisar os pedidos em **Pedidos de adesão** na aba **Membros**. Selecione um ou mais pedidos pendentes para abrir a barra de ferramentas de ações (ou use o botão de seleção acima da lista).
+Admins do grupo — e moderadores ou membros com permissão em [Quem pode convidar membros e aprovar pedidos](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — podem analisar os pedidos em **Pedidos de adesão** na aba **Membros**. Selecione **Ações** acima da lista (ou selecione um ou mais pedidos pendentes) para abrir a barra de ferramentas de ações.
 
 ![Painel de pedidos de adesão destacando a barra de ferramentas com Aprovar, Recusar e Ignorar](group_review_request_to_join.png)
 
@@ -125,17 +123,11 @@ Na barra de ferramentas, você pode:
 
 ## Gerenciar convites
 
-Abra o menu de filtros na aba **Membros** e selecione **Convites** para ver os convites pendentes. Selecione um ou mais convites pendentes clicando nos avatares para gerenciá-los na barra de ferramentas de ações.
+Abra o menu de filtros na aba **Membros** e selecione **Convites** para ver os convites pendentes. Selecione **Ações** (ou clique em um convite pendente) para gerenciar convites na barra de ferramentas de ações.
 
-![Barra de ferramentas de convites pendentes mostrando as opções de reenviar, função, cargo, histórico e remover](group_invite_actions.png)
+![Barra de ferramentas de convites pendentes mostrando as opções de reenviar, função, cargo e remover](group_invite_actions.png)
 
 Você também pode atribuir uma função ou definir um cargo (por exemplo, "Diretor de Regata") antes que a pessoa aceite.
-
-<!-- translation-section: invitation-notification-history -->
-
-### Histórico de entrega de convites
-
-Se alguém não receber o email de convite, um admin do grupo pode verificar o status de entrega. Selecione o avatar dessa pessoa na aba **Membros** e escolha **Histórico** para ver quando os convites foram enviados e quaisquer problemas de entrega registrados.
 
 <!-- translation-section: re-send-invitations -->
 
@@ -153,7 +145,7 @@ Se você digitou o endereço de email errado ou não quer mais convidar alguém,
 
 ## Configurar o título
 
-O cargo de um membro indica sua função no grupo ou a organização que ele representa. Selecione seu avatar na aba **Membros** e escolha **Configurar o título** para atualizar seu próprio cargo. Os admins do grupo podem selecionar um ou mais membros e escolher **Configurar o título** para definir ou limpar cargos de várias pessoas ao mesmo tempo.
+O cargo de um membro indica sua função no grupo ou a organização que ele representa. Na aba **Membros**, selecione **Ações** (ou seu avatar), selecione a si mesmo e escolha **Configurar o título** para atualizar seu próprio cargo. Os admins do grupo podem selecionar um ou mais membros e escolher **Configurar o título** para definir ou limpar cargos de várias pessoas ao mesmo tempo.
 
 ![Janela modal Configurar o título mostrando o cargo de um membro no All Hands Sailing Club](member_set_title_modal.png)
 
@@ -175,7 +167,7 @@ Você também pode buscar membros pelo endereço de email na aba **Membros** par
 
 Os admins do grupo podem remover qualquer pessoa do grupo. Moderadores com permissão em [Quem pode convidar membros e aprovar pedidos](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) também podem remover membros comuns e cancelar convites pendentes, mas apenas admins do grupo podem remover admins do grupo ou moderadores.
 
-Para remover uma ou mais pessoas, selecione seus avatares na aba **Membros** e escolha **Remover**. Em um grupo principal com subgrupos, você também pode selecionar membros aceitos e escolher **Adicionar ao subgrupo** para adicioná-los juntos a um subgrupo.
+Para remover uma ou mais pessoas, abra **Ações** (ou selecione os avatares delas) na aba **Membros**, selecione os membros e escolha **Remover**. Em um grupo principal com subgrupos, você também pode selecionar membros aceitos e escolher **Adicionar ao subgrupo** para adicioná-los juntos a um subgrupo.
 
 Quando uma pessoa é removida de um grupo:
 

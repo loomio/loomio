@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 19be70450f987ad7
-  set-members-vote-weights: 07df86f2d8a3e6f0
+  set-members-vote-weights: 824433c83f3c3b59
   use-weighted-voting-in-a-poll: 4d85d1b1c258f665
   results: 00d4b23f2c4c891f
 title: Svērtā balsošana
 title_source: 0b971991dfcacbab
 title_generated: 02ddbf03ff0d4ed8
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ Svērtā balsošana ļauj dažām balsīm būt nozīmīgākām par citām, pieš
 
 ## Iestati dalībnieku balsu svarus
 
-Grupas administrators var atvērt grupas lapu **Dalībnieki** un izvēlēties **Rediģēt balsu svarus**. Ievadi svarus (`0` vai lielāku skaitli, līdz trim cipariem aiz komata) un izvēlies **Saglabāt balsu svarus**. Vari meklēt pēc vārda vai e-pasta, lai atrastu kādu dalībnieku, vai izvēlēties **Iestatīt visus balsu svarus**, lai visiem dalībniekiem piešķirtu vienādu svaru.
+Grupas administrators var atvērt grupas cilni **Dalībnieki**, atlasīt **Darbības** un izvēlēties **Rediģēt balsu svarus**. Ievadi svarus (`0` vai lielāku skaitli, līdz trim cipariem aiz komata) blakus katram dalībniekam un izvēlies **Saglabāt balss svarus**. Vari meklēt pēc vārda vai e-pasta, lai atrastu kādu dalībnieku, vai izvēlēties **Iestatīt visus balss svarus**, lai iestatītu noklusējuma balss svaru visiem grupas dalībniekiem.
 
 ![Grupas dalībnieku balsu svari](member-weights.png)
 

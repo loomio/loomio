@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: '0942d7ebf96a4bcf'
+  introduction: 61488e5b19c2d7d7
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: f889af931bec8e11
+  introduction: 73693e67e2c5a418
   contacting-someone-via-a-direct-discussion: 4fe63c69a9956bd0
 title: Tiesioginės gijos
 title_source: 565588ff02b16f9f
 title_generated: 1b23add8064ab6c2
-source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -23,7 +23,7 @@ Naudok tiesioginę giją, kad privačiai susisiektum su konkrečiais žmonėmis.
 
 Šoninėje juostoje (arba grupių perjungiklyje puslapio viršuje, kai šoninė juosta uždaryta) pasirink **Tiesioginės**, kad pamatytum savo tiesiogines gijas, tiesiogines apklausas ir žmones, su kuriais turi tiesioginių pokalbių. Kai turi tiesioginių įvykių ar užduočių, skiltyje **Tiesioginės** taip pat atsiranda skirtukai **Kalendorius** ir **Užduotys**. Tiesioginės gijos ir apklausos yra atskirtos nuo **Visos grupės** ir turi savo neperskaitytų pranešimų bei balsų skaitiklius.
 
-Skiltyje **Tiesioginės** pasirink **Nauja tiesioginė gija**, kad pradėtum privatų pokalbį. Jei kurioje nors tavo grupėje yra sukonfigūruoti tiesioginių gijų šablonai, Loomio leis pasirinkti tuščią giją arba vieną iš tų šablonų; kitu atveju iškart atvers tiesioginės gijos formą. Taip pat gali atidaryti **Žmonės** (skiltyje **Visos grupės** arba **Tiesioginės**), pasirinkti vieną ar kelis žmones spustelėjus jų avatarą arba **Pasirinkti** ir veiksmų juostoje pasirinkti **Tiesioginė gija**.
+Skiltyje **Tiesioginės** pasirink **Nauja tiesioginė gija**, kad pradėtum privatų pokalbį. Jei kurioje nors tavo grupėje yra sukonfigūruoti tiesioginių gijų šablonai, Loomio leis pasirinkti tuščią giją arba vieną iš tų šablonų; kitu atveju iškart atvers tiesioginės gijos formą. Taip pat gali atidaryti **Žmonės** (skiltyje **Visos grupės** arba **Tiesioginės**), pasirinkti **Veiksmai** (arba spustelėti žmonių avatarus), kad pažymėtum vieną ar kelis žmones, ir veiksmų juostoje pasirinkti **Tiesioginė gija**.
 
 Tiesioginės gijos formoje laukas **Pakviesti** yra viršuje, o grupės pasirinkimo nėra, kad privatūs pranešimai nebūtų netyčia paskelbti grupėje. Pridėk žmones arba el. pašto adresus į lauką **Pakviesti**, kad pasirinktum, kas gali matyti ir dalyvauti. Vis tiek gali pridėti [žymas](/en/user_manual/discussions/tags) ir filtruoti tiesiogines gijas pagal žymą.
 

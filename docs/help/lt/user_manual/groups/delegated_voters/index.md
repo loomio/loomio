@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: 5560d6742aab1ba8
+  introduction: 78660bb64c522f29
 title: Deleguoti balsuotojai
 title_source: 71bebf9802e7d67d
 title_generated: 969c69f45d65d04b
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,7 +21,7 @@ Naudok delegatus, kai visi grupės nariai turi dalytis ta pačia diskusijų erdv
 
 Vietoj to naudok privatų pogrupį, kai tiems nariams taip pat reikia diskusijų, failų ar narių sąrašo, kurių kiti nariai neturėtų matyti.
 
-Delegato statusą gali priskirti arba panaikinti tik grupės administratorius. Grupės puslapio skirtuke **Nariai** spustelėk vieno ar kelių narių avatarus, kad juos pasirinktum, tada pasirink **Paskirti delegatu** (arba **Pašalinti delegatą**, kad panaikintum šį statusą).
+Delegato statusą gali priskirti arba panaikinti tik grupės administratorius. Grupės puslapio skirtuke **Nariai** pasirink **Veiksmai** (arba pažymėk narių avatarus), pasirink vieną ar kelis narius ir pasirink **Paskirti delegatu** (arba **Pašalinti delegatą**, kad panaikintum šį statusą).
 
 ![Veiksmas „Paskirti delegatu“ narių pasirinkimo įrankių juostoje](member_make_delegate.png)
 

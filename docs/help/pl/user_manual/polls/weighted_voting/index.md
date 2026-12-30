@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 9abf3f7f04756c33
-  set-members-vote-weights: '001782d09878d8ca'
+  set-members-vote-weights: 2c31af501c108437
   use-weighted-voting-in-a-poll: 9cd23ffc0b4ed090
   results: 9f2609ae9d5cf1a8
 title: Głosowanie ważone
 title_source: 0b971991dfcacbab
 title_generated: 1437e8c9ffd70664
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ Głosowanie ważone pozwala niektórym głosom liczyć się bardziej niż innym 
 
 ## Ustaw wagi głosów członków
 
-Administrator grupy może otworzyć stronę **Członkowie** w grupie i wybrać **Edytuj wagi głosów**. Wprowadź wagi (`0` lub więcej, do trzech miejsc po przecinku) i wybierz **Zapisz wagi głosów**. Możesz wyszukać kogoś po imieniu i nazwisku lub adresie e-mail albo wybrać **Ustaw wszystkie wagi głosów**, aby nadać każdemu członkowi tę samą wagę.
+Administrator grupy może otworzyć kartę **Członkowie** w grupie, wybrać **Akcje**, a następnie **Edytuj wagi głosów**. Wprowadź wagi (`0` lub więcej, do trzech miejsc po przecinku) obok każdego członka i wybierz **Zapisz wagi głosów**. Możesz wyszukać kogoś po imieniu i nazwisku lub adresie e-mail albo wybrać **Ustaw wszystkie wagi głosów**, aby ustawić domyślną wagę głosu dla wszystkich w grupie.
 
 ![Wagi głosów członków grupy](member-weights.png)
 

@@ -11,7 +11,7 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: 0bcb189d028248a4
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -30,7 +30,7 @@ generated:
   seen-by: c812c9581b750749
   notified: c08ed32516956209
   thread-settings-and-display: b2011be2854305c6
-  actions: 7c3663d47c1df7d3
+  actions: 0675b0df32474e59
   print: ea3bb09c4b6f9523
   markdown: a015f6c871f34333
   pin-or-unpin-a-thread: a80f7a1a54858870
@@ -43,7 +43,7 @@ title_generated: 4a5a7e2d0504ad5c
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Kokku**" for "**Total**"; check the interface label "**Nõus**" for "**Agree**"; check the interface label "**Nõus**" for "**Agree**"
@@ -178,7 +178,7 @@ Määra kommentaari maksimaalne tähemärkide arv, et vastused püsiksid lühike
 
 ## Toimingud
 
-Parem külgriba loetleb kogu lõime toimingud. Saad teha toiminguid ka ühe või mitme lõimega mis tahes loendis **Lõimed**, valides lõime autori avatari (või hääletuse ikooni), et kuvada märkeruudud ja hulgitoimingute tööriistariba. Kui valid lehel kõik lõimed, saad valikut laiendada kõigile praegustele filtritele vastavatele lõimedele, ning enamik toiminguid pakub kinnitusteates nuppu **Võta tagasi**.
+Parem külgriba loetleb kogu lõime toimingud. Saad teha toiminguid ka ühe või mitme lõimega mis tahes loendis **Lõimed**, valides loendi kohal **Toimingud** (või valides lõime autori avatari või hääletuse ikooni), et kuvada märkeruudud ja hulgitoimingute tööriistariba. Kui valid lehel kõik lõimed, saad valikut laiendada kõigile praegustele filtritele vastavatele lõimedele, ning enamik toiminguid pakub kinnitusteates nuppu **Võta tagasi**.
 
 Nähtavad toimingud sõltuvad sinu rollist ja õigustest. Grupi administraatorid, moderaatorid ja lõime administraatorid saavad lõimi hallata ning grupi seaded määravad, mida liikmed saavad muuta või sildistada. Vaata [Grupi rollid](/en/user_manual/groups/roles) ja [Grupi õigused](/en/user_manual/groups/settings/permissions).
 

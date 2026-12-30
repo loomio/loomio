@@ -1,14 +1,14 @@
 ---
 title: Delegati con diritto di voto
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: 385369830a9659b6
+  introduction: 86f3f91ebe02bc76
 title_source: 71bebf9802e7d67d
 title_generated: d7fe219b55c6c09c
 ---
@@ -21,7 +21,7 @@ Usa i delegati quando tutti i membri di un gruppo devono condividere lo stesso s
 
 Usa invece un sottogruppo privato quando quei membri hanno anche bisogno di discussioni, file o un elenco dei membri che gli altri membri non devono vedere.
 
-Solo un amministratore del gruppo può assegnare o revocare lo stato di delegato. Nella scheda **Membri** della pagina del tuo gruppo, seleziona uno o più membri cliccando sui loro avatar, poi scegli **Rendi delegato** (o **Rimuovi delegato** per rimuovere la designazione).
+Solo un amministratore del gruppo può assegnare o revocare lo stato di delegato. Nella scheda **Membri** della pagina del tuo gruppo, seleziona **Azioni** (oppure seleziona gli avatar dei membri), scegli uno o più membri e seleziona **Rendi delegato** (o **Rimuovi delegato** per rimuovere la designazione).
 
 ![Azione Rendi delegato nella barra degli strumenti di selezione dei membri](member_make_delegate.png)
 

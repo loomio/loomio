@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: ac94f4b87ace6789
   group-admin: a3f07f73d929ec7e
-  moderator: f5f73e3075bfd535
+  moderator: 8e464b63f3be8773
   member: c82db8ee40b81221
   thread-admin: 1d619462c2d93e39
   guest: 27cb1675a5f854b2
   comparing-roles: 67b359e603a0d802
-  changing-roles: 5ebf9f685c2c9619
+  changing-roles: 9cf9f063f01b5df2
 title: Rollen
 title_source: c25337055464f8d3
 title_generated: 74fa1b2d740dc4da
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Groepsadmins hebben ook alle rechten van een moderator en threadadmin in elke th
 
 Moderators verzorgen de dagelijkse facilitatie en moderatie in de hele groep. Ze hebben **threadadmin**-toegang tot elke thread en peiling in de groep en kunnen altijd discussies en peilingen starten, iedereen in de groep een melding sturen, gasten uitnodigen (wanneer het abonnement van de groep gasten ondersteunt), labels aanmaken tijdens het labelen van items en aangepaste discussie- en peilingsjablonen aanmaken, bewerken, verbergen of verwijderen—zelfs wanneer die rechten voor leden zijn uitgeschakeld.
 
-Moderators kunnen geen groepsinstellingen, privacy, rechten, rollen, abonnementen, gedelegeerde kiezers, stemgewichten of chatintegraties bewerken; geen e-mailadressen van leden bekijken; geen openstaande uitnodigingen opnieuw versturen of de bezorggeschiedenis van uitnodigingen bekijken; de groep niet exporteren of verwijderen; geen sjablonen opnieuw ordenen of ingebouwde standaard peilingsjablonen verbergen; en geen categorielabels hernoemen, een andere kleur geven, samenvoegen of verwijderen. Moderators kunnen ook geen subgroepen aanmaken, tenzij [Leden kunnen subgroepen aanmaken](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) is ingeschakeld, en moderators van de hoofdgroep hebben geen verhoogde toegang in subgroepen.
+Moderators kunnen geen groepsinstellingen, privacy, rechten, rollen, abonnementen, gedelegeerde kiezers, stemgewichten of chatintegraties bewerken; geen e-mailadressen van leden bekijken; geen openstaande uitnodigingen opnieuw versturen; de groep niet exporteren of verwijderen; geen sjablonen opnieuw ordenen of ingebouwde standaard peilingsjablonen verbergen; en geen categorielabels hernoemen, een andere kleur geven, samenvoegen of verwijderen. Moderators kunnen ook geen subgroepen aanmaken, tenzij [Leden kunnen subgroepen aanmaken](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) is ingeschakeld, en moderators van de hoofdgroep hebben geen verhoogde toegang in subgroepen.
 
 Moderators kunnen elke reactie in een niet-vergrendelde thread verwerpen, herstellen of permanent verwijderen. Ze kunnen de reactie van iemand anders alleen bewerken wanneer [Admins kunnen reacties van leden bewerken](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) is ingeschakeld.
 
@@ -100,6 +102,6 @@ Gasten worden geen groepslid, kunnen geen andere privéthreads of de ledenlijst 
 
 ## De rol van een lid wijzigen
 
-Open om iemands rol te wijzigen het tabblad **Leden** op de groepspagina, selecteer een of meer leden door op hun avatars te klikken en kies **Rol → Admin**, **Moderator** of **Lid**. Een groep moet minstens één groepsadmin houden.
+Open om iemands rol te wijzigen het tabblad **Leden** op de groepspagina, selecteer **Acties** (of klik op de avatars van leden), kies een of meer leden en selecteer **Rol → Admin**, **Moderator** of **Lid**. Een groep moet minstens één groepsadmin houden.
 
-Groepsadmins en moderators kunnen ook hun eigen avatar selecteren en **Rol** openen om terug te treden naar een lagere rol. In een niet-geheime subgroep kan een admin van de hoofdgroep die lid wordt van de subgroep de eigen avatar selecteren en **Rol → Admin** kiezen om subgroepsadmin te worden.
+Groepsadmins en moderators kunnen ook zichzelf selecteren en **Rol** openen om terug te treden naar een lagere rol. In een niet-geheime subgroep kan een admin van de hoofdgroep die lid wordt van de subgroep zichzelf selecteren en **Rol → Admin** kiezen om subgroepsadmin te worden.

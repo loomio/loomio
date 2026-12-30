@@ -1,14 +1,14 @@
 ---
 title: Votantes delegados
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: 7e45ce14a7f25794
+  introduction: dceff37e47bcdc66
 title_source: 71bebf9802e7d67d
 title_generated: 29ba657b9117d7ae
 ---
@@ -21,7 +21,7 @@ Usa delegados cuando todas las personas de un grupo deban compartir el mismo esp
 
 Usa un subgrupo privado cuando esos miembros también necesiten discusiones, archivos o una lista de miembros que los demás miembros no deban ver.
 
-Solo un admin del grupo puede asignar o quitar la condición de delegado. En la pestaña **Integrantes** de la página de tu grupo, selecciona a uno o más miembros haciendo clic en sus avatares y luego elige **Hacer delegado** (o **Quitar delegado** para quitar la designación).
+Solo un admin del grupo puede asignar o quitar la condición de delegado. En la pestaña **Integrantes** de la página de tu grupo, selecciona **Acciones** (o selecciona los avatares de los miembros), elige a uno o más miembros y selecciona **Hacer delegado** (o **Quitar delegado** para quitar la designación).
 
 ![Acción Hacer delegado en la barra de herramientas de selección de miembros](member_make_delegate.png)
 

@@ -11,7 +11,7 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: 0bcb189d028248a4
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -30,7 +30,7 @@ generated:
   seen-by: 0c1333ec25ca9d33
   notified: 3cd957503e5f152e
   thread-settings-and-display: 7e514dd7368da3b4
-  actions: a48b2c28813b0029
+  actions: 0dc678be2386a8bf
   print: 22f272349194010e
   markdown: d30d8494604c96d1
   pin-or-unpin-a-thread: 7b91e4120a865e84
@@ -43,7 +43,7 @@ title_generated: ca2fbfc4b19c0fe3
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**W sumie**" for "**Total**"
@@ -178,7 +178,7 @@ Ustaw maksymalną liczbę znaków w komentarzu, aby odpowiedzi były zwięzłe. 
 
 ## Działania
 
-Prawy panel boczny zawiera działania dotyczące całego wątku. Możesz też wykonać działanie na jednym lub kilku wątkach z dowolnej listy **Wątki**, wybierając awatar autora wątku (lub ikonę ankiety), aby wyświetlić pola wyboru i pasek działań zbiorczych. Zaznaczenie wszystkich wątków na stronie pozwala rozszerzyć zaznaczenie na wszystkie pasujące wątki według bieżących filtrów, a większość działań oferuje przycisk **Cofnij** w komunikacie potwierdzającym.
+Prawy panel boczny zawiera działania dotyczące całego wątku. Możesz też wykonać działanie na jednym lub kilku wątkach z dowolnej listy **Wątki**, wybierając **Działania** nad listą (lub wybierając awatar autora wątku albo ikonę ankiety), aby wyświetlić pola wyboru i pasek działań zbiorczych. Zaznaczenie wszystkich wątków na stronie pozwala rozszerzyć zaznaczenie na wszystkie pasujące wątki według bieżących filtrów, a większość działań oferuje przycisk **Cofnij** w komunikacie potwierdzającym.
 
 Dostępne działania zależą od Twojej roli i uprawnień. Administratorzy grupy, moderatorzy i administratorzy wątku mogą zarządzać wątkami, a ustawienia grupy określają, co członkowie mogą edytować lub tagować. Zobacz [Role w grupie](/en/user_manual/groups/roles) i [Uprawnienia w grupie](/en/user_manual/groups/settings/permissions).
 

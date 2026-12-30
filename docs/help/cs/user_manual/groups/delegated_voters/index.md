@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: f8b0e92a66a9ea7a
+  introduction: dbebac3543902626
 title: Delegovaní hlasující
 title_source: 71bebf9802e7d67d
 title_generated: 31195a8217f5fbb1
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,7 +21,7 @@ Použij delegáty, když mají všichni ve skupině sdílet stejný prostor pro 
 
 Soukromou podskupinu použij, pokud tito členové potřebují také diskuse, soubory nebo seznam členů, které ostatní členové nemají vidět.
 
-Status delegáta může přidělit nebo odebrat pouze správce skupiny. Na kartě **Členové** na stránce skupiny vyber jednoho nebo více členů kliknutím na jejich avatary a pak zvol **Udělit roli delegáta** (nebo **Odebrat delegáta**, pokud chceš označení odebrat).
+Status delegáta může přidělit nebo odebrat pouze správce skupiny. Na kartě **Členové** na stránce skupiny vyber **Akce** (nebo vyber avatary členů), zvol jednoho nebo více členů a vyber **Udělit roli delegáta** (nebo **Odebrat delegáta**, pokud chceš označení odebrat).
 
 ![Akce Udělit roli delegáta na panelu nástrojů pro výběr členů](member_make_delegate.png)
 

@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 006425ac049d5861
-  set-members-vote-weights: e4b403711e83ed7b
+  set-members-vote-weights: a195fb5488584ff1
   use-weighted-voting-in-a-poll: 939c07dddc374f61
   results: cbc23b5a0998da7f
 title: הצבעה משוקללת
 title_source: 0b971991dfcacbab
 title_generated: 5bb0f41db7dbb90f
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ translated:
 
 ## הגדרת משקלי ההצבעה של חברי הקבוצה
 
-מנהלי קבוצה יכולים לפתוח את עמוד **חברים** של הקבוצה ולבחור **עריכת משקלי קולות**. יש להזין משקלי הצבעה (`0` או יותר, עם עד שלוש ספרות אחרי הנקודה העשרונית) ולבחור **שמירת משקלי הצבעה**. ניתן לחפש לפי שם או כתובת דוא״ל כדי למצוא חברים, או לבחור **קבע את כל משקלי הקולות** כדי להעניק לכל החברים אותו משקל הצבעה.
+מנהלי קבוצה יכולים לפתוח את לשונית **חברים** של הקבוצה, לבחור **פעולות** ולבחור **עריכת משקלי קולות**. יש להזין משקלי הצבעה (`0` או יותר, עם עד שלוש ספרות אחרי הנקודה העשרונית) לצד כל חבר ולבחור **שמירת משקלי הצבעה**. ניתן לחפש לפי שם או כתובת דוא״ל כדי למצוא חברים, או לבחור **קבע את כל משקלי הקולות** כדי להגדיר את משקל ההצבעה כברירת מחדל עבור כל חברי הקבוצה.
 
 ![משקלי הצבעה של חברי הקבוצה](member-weights.png)
 

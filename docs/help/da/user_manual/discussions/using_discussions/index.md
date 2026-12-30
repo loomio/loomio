@@ -11,7 +11,7 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: 0bcb189d028248a4
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -30,7 +30,7 @@ generated:
   seen-by: a24f29a60c7c78a1
   notified: 909b6d8f91129e22
   thread-settings-and-display: 0cc102a3abeed059
-  actions: 5329874e3bf4eb5e
+  actions: b64ac6e3bceaed7a
   print: b9ba87f1e6910856
   markdown: bfcd548680327c49
   pin-or-unpin-a-thread: 9fa1a85630bc5bab
@@ -45,7 +45,7 @@ translated:
   'on': '2026-12-30'
 needs_review:
   markdown: check the interface label "**Enig**" for "**Agree**"; check the interface label "**Enig**" for "**Agree**"
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -178,7 +178,7 @@ Angiv et maksimalt antal tegn pr. kommentar for at holde svar korte. Lad feltet 
 
 ## Handlinger
 
-Højre sidepanel viser handlinger for hele tråden. Du kan også udføre handlinger på én eller flere tråde fra enhver **Tråde**-liste ved at vælge en tråds forfatteravatar (eller afstemningsikon) for at vise afkrydsningsfelter og værktøjslinjen til massehandlinger. Hvis du vælger alle tråde på siden, kan du udvide markeringen til alle matchende tråde under de aktuelle filtre, og de fleste handlinger tilbyder knappen **Fortryd** i bekræftelsesbeskeden.
+Højre sidepanel viser handlinger for hele tråden. Du kan også udføre handlinger på én eller flere tråde fra enhver **Tråde**-liste ved at vælge **Handlinger** over listen (eller vælge en tråds forfatteravatar eller afstemningsikon) for at vise afkrydsningsfelter og værktøjslinjen til massehandlinger. Hvis du vælger alle tråde på siden, kan du udvide markeringen til alle matchende tråde under de aktuelle filtre, og de fleste handlinger tilbyder knappen **Fortryd** i bekræftelsesbeskeden.
 
 De handlinger, du ser, afhænger af din rolle og dine tilladelser. Gruppeadmins, moderatorer og trådadmins kan administrere tråde, og gruppeindstillingerne styrer, hvad medlemmer kan redigere eller tagge. Se [Grupperoller](/en/user_manual/groups/roles) og [Gruppetilladelser](/en/user_manual/groups/settings/permissions).
 

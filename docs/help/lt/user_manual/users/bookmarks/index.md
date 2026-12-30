@@ -3,20 +3,20 @@ sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: 3d7ec6f84548d232
   save-a-bookmark: f9feebad6f313460
   view-your-bookmarks: 11ab8eeb6d2e00f3
-  remove-a-bookmark: c7d83a7c790b001a
+  remove-a-bookmark: abd77f29894905e2
 title: Žymės
 title_source: 96316f0f6404dbe1
 title_generated: c7aa11abf9e2302e
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,6 +55,6 @@ Puslapyje „Žymės“ naujausiai išsaugoti elementai rodomi viršuje. Kiekvie
 
 ## Pašalink žymę
 
-Puslapyje „Žymės“ pasirink piktogramą šalia vienos ar kelių žymių (arba naudok pasirinkimo mygtuką virš sąrašo) ir pasirink **Pašalinti**. Patvirtinimo juostoje gali pasirinkti **Atšaukti**, kad atkurtum pašalintas žymes. Taip pat gali atidaryti pažymėto elemento veiksmų meniu ir pasirinkti **Pašalinti žymę**.
+Puslapyje „Žymės“ virš sąrašo pasirink **Veiksmai** (arba pasirink piktogramą šalia vienos ar kelių žymių) ir pasirink **Pašalinti**. Patvirtinimo juostoje gali pasirinkti **Atšaukti**, kad atkurtum pašalintas žymes. Taip pat gali atidaryti pažymėto elemento veiksmų meniu ir pasirinkti **Pašalinti žymę**.
 
 Žymės pašalinimas paveikia tik tavo asmeninį sąrašą. Elementą vėliau galėsi išsaugoti dar kartą.

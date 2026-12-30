@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: ba63721402a6317f
   group-admin: ab1104097ec1ff30
-  moderator: a1fea7806e70a87d
+  moderator: 95bb47af564c85bd
   member: 86df921ca54f735e
   thread-admin: 01ce09443db776d6
   guest: 6f071211f402ec08
   comparing-roles: d1f02bd4ddda28a3
-  changing-roles: 931a0881e383faa1
+  changing-roles: ef03676edd20f5e7
 title: Roller
 title_source: c25337055464f8d3
 title_generated: 4c5811fcb4a6d2d1
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Gruppeadmins har også alle moderator- og trådadmin-rettigheder i hver tråd og
 
 Moderatorer håndterer den daglige facilitering og moderation i hele gruppen. De har **trådadmin**-adgang til hver tråd og afstemning i gruppen og kan altid starte diskussioner og afstemninger, give alle i gruppen besked, invitere gæster (når gruppens abonnement understøtter gæster), oprette tags, mens de tagger indhold, samt oprette, redigere, skjule eller slette brugerdefinerede diskussions- og afstemningsskabeloner – også når disse tilladelser er slået fra for medlemmer.
 
-Moderatorer kan ikke redigere gruppeindstillinger, privatliv, tilladelser, roller, abonnementer, delegerede vælgere, stemmevægte eller chatintegrationer; se medlemmers e-mailadresser; gensende afventende invitationer eller se leveringshistorik for invitationer; eksportere eller slette gruppen; ændre rækkefølgen på skabeloner eller skjule indbyggede standardskabeloner til afstemninger; eller omdøbe, ændre farve på, flette eller slette kategoritags. Moderatorer kan heller ikke oprette undergrupper, medmindre [Medlemmer kan oprette undergrupper](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) er aktiveret, og moderatorer i hovedgruppen har ingen udvidet adgang i undergrupper.
+Moderatorer kan ikke redigere gruppeindstillinger, privatliv, tilladelser, roller, abonnementer, delegerede vælgere, stemmevægte eller chatintegrationer; se medlemmers e-mailadresser; gensende afventende invitationer; eksportere eller slette gruppen; ændre rækkefølgen på skabeloner eller skjule indbyggede standardskabeloner til afstemninger; eller omdøbe, ændre farve på, flette eller slette kategoritags. Moderatorer kan heller ikke oprette undergrupper, medmindre [Medlemmer kan oprette undergrupper](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) er aktiveret, og moderatorer i hovedgruppen har ingen udvidet adgang i undergrupper.
 
 Moderatorer kan kassere, gendanne eller permanent slette enhver kommentar i en ulåst tråd. De kan kun redigere en anden persons kommentar, når [Admins kan redigere medlemmers kommentarer](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) er aktiveret.
 
@@ -100,6 +102,6 @@ Gæster bliver ikke gruppemedlemmer, kan ikke se andre private tråde eller grup
 
 ## Skift et medlems rolle
 
-For at ændre nogens rolle skal du åbne fanen **Medlemmer** på gruppesiden, vælge et eller flere medlemmer ved at klikke på deres avatarer og vælge **Rolle → Admin**, **Moderator** eller **Medlem**. En gruppe skal beholde mindst én gruppeadmin.
+For at ændre nogens rolle skal du åbne fanen **Medlemmer** på gruppesiden, vælge **Handlinger** (eller klikke på medlemmernes avatarer), vælge et eller flere medlemmer og vælge **Rolle → Admin**, **Moderator** eller **Medlem**. En gruppe skal beholde mindst én gruppeadmin.
 
-Gruppeadmins og moderatorer kan også vælge deres egen avatar og åbne **Rolle** for at træde ned til en lavere rolle. I en ikke-hemmelig undergruppe kan en hovedgruppeadmin, der melder sig ind i undergruppen, vælge sin egen avatar og vælge **Rolle → Admin** for at blive undergruppeadmin.
+Gruppeadmins og moderatorer kan også vælge sig selv og åbne **Rolle** for at træde ned til en lavere rolle. I en ikke-hemmelig undergruppe kan en hovedgruppeadmin, der melder sig ind i undergruppen, vælge sig selv og vælge **Rolle → Admin** for at blive undergruppeadmin.

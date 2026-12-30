@@ -11,7 +11,7 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: 0bcb189d028248a4
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -30,7 +30,7 @@ generated:
   seen-by: 788f9d404a17fcfe
   notified: 88a55403578c05b4
   thread-settings-and-display: 2629675e044f7473
-  actions: 4128d5814724d486
+  actions: 6547d2ca2a2f759b
   print: 28c18853132519ef
   markdown: 82c5850e32b04ad7
   pin-or-unpin-a-thread: f88be109ac468066
@@ -43,7 +43,7 @@ title_generated: 43c986b2db31e2be
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Iš viso**" for "**Total**"; check the interface label "**Pritariu**" for "**Agree**"; check the interface label "**Pritariu**" for "**Agree**"
@@ -178,7 +178,7 @@ Nustatyk didžiausią simbolių skaičių viename komentare, kad atsakymai būt�
 
 ## Veiksmai
 
-Dešiniojoje šoninėje juostoje pateikiami visos gijos veiksmai. Taip pat gali atlikti veiksmus su viena ar keliomis gijomis bet kuriame sąraše **Gijos**, pasirinkus gijos autoriaus avatarą (arba apklausos piktogramą), kad būtų parodyti žymimieji langeliai ir masinių veiksmų įrankių juosta. Pasirinkus visas puslapio gijas, pasirinkimą galima išplėsti į visas dabartinius filtrus atitinkančias gijas, o dauguma veiksmų patvirtinimo pranešime siūlo mygtuką **Atšaukti**.
+Dešiniojoje šoninėje juostoje pateikiami visos gijos veiksmai. Taip pat gali atlikti veiksmus su viena ar keliomis gijomis bet kuriame sąraše **Gijos**, pasirinkus **Veiksmai** virš sąrašo (arba pasirinkus gijos autoriaus avatarą ar apklausos piktogramą), kad būtų parodyti žymimieji langeliai ir masinių veiksmų įrankių juosta. Pasirinkus visas puslapio gijas, pasirinkimą galima išplėsti į visas dabartinius filtrus atitinkančias gijas, o dauguma veiksmų patvirtinimo pranešime siūlo mygtuką **Atšaukti**.
 
 Matomi veiksmai priklauso nuo tavo vaidmens ir leidimų. Grupės administratoriai, moderatoriai ir gijos administratoriai gali valdyti gijas, o grupės nustatymai lemia, ką nariai gali redaguoti arba žymėti žymomis. Žr. [Grupės vaidmenys](/en/user_manual/groups/roles) ir [Grupės leidimai](/en/user_manual/groups/settings/permissions).
 

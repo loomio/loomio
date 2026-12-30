@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 2f86728a42519ef4
-  set-members-vote-weights: 44110aacc0ba3c08
+  set-members-vote-weights: 16f9d4eb8ce76ba1
   use-weighted-voting-in-a-poll: 7d4258bc06370033
   results: 6c4754e132480853
 title: Kaalutud hääletamine
 title_source: 0b971991dfcacbab
 title_generated: 63e691652570e686
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ Kaalutud hääletamine laseb mõnel häälel lugeda rohkem kui teistel, määrat
 
 ## Liikmete hääle kaalude määramine
 
-Grupi administraator saab avada grupi lehe **Liikmed** ja valida **Muuda hääle kaale**. Sisesta kaalud (`0` või suurem, kuni kolm kümnendkohta) ja vali **Salvesta hääle kaalud**. Saad otsida kedagi nime või e-posti aadressi järgi või valida **Määra kõigile hääle kaalud**, et anda igale liikmele sama kaal.
+Grupi administraator saab avada grupi vahekaardi **Liikmed**, valida **Tegevused** ja seejärel **Muuda hääle kaale**. Sisesta kaalud (`0` või suurem, kuni kolm kümnendkohta) iga liikme kõrvale ja vali **Salvesta hääle kaalud**. Saad otsida kedagi nime või e-posti aadressi järgi või valida **Määra kõigi hääle kaalud**, et määrata kõigile grupi liikmetele vaikimisi hääle kaal.
 
 ![Grupi liikmete hääle kaalud](member-weights.png)
 

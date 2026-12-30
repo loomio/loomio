@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: c52af0a1293f5cee
+  introduction: da27a3f6689a7378
 title: 대표자 투표자
 title_source: 71bebf9802e7d67d
 title_generated: b23f6f03a112f0a0
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,7 +21,7 @@ translated:
 
 해당 멤버들에게 다른 멤버가 볼 수 없어야 하는 토론, 파일 또는 멤버 목록도 필요한 경우에는 비공개 하위 그룹을 사용하세요.
 
-그룹 관리자만 대의원 자격을 지정하거나 해제할 수 있습니다. 그룹 페이지의 **멤버** 탭에서 아바타를 클릭해 한 명 이상의 멤버를 선택한 다음 **대리인으로 지정**(지정을 해제하려면 **대리인 해제**)을 선택하세요.
+그룹 관리자만 대의원 자격을 지정하거나 해제할 수 있습니다. 그룹 페이지의 **멤버** 탭에서 **작업**을 선택(또는 멤버의 아바타를 선택)하고 한 명 이상의 멤버를 고른 다음 **대리인으로 지정**(지정을 해제하려면 **대리인 해제**)을 선택하세요.
 
 ![멤버 선택 도구 모음의 대리인으로 지정 작업](member_make_delegate.png)
 

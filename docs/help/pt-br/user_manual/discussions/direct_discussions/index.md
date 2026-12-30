@@ -1,15 +1,15 @@
 ---
 title: Conversas diretas
-source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
-  introduction: '0942d7ebf96a4bcf'
+  introduction: 61488e5b19c2d7d7
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: 0b3510825386559b
+  introduction: d3e8c769c74985fd
   contacting-someone-via-a-direct-discussion: 4d359c4a3b584eda
 title_source: 565588ff02b16f9f
 title_generated: 352a4d13c6e51f7b
@@ -23,7 +23,7 @@ Use uma conversa direta para entrar em contato com pessoas específicas em priva
 
 Selecione **Diretas** na barra lateral (ou no seletor de grupos na parte superior da página quando a barra lateral estiver fechada) para ver suas conversas diretas, enquetes diretas e as pessoas com quem você tem conversas diretas. Quando você tiver eventos ou tarefas diretas, as abas **Calendário** e **Tarefas** também aparecerão em **Diretas**. Conversas e enquetes diretas ficam separadas de **Todos os grupos** e têm suas próprias contagens de itens não lidos e de votos.
 
-Em **Diretas**, selecione **Nova conversa direta** para iniciar uma conversa privada. Se algum dos seus grupos tiver modelos configurados para conversas diretas, o Loomio permite escolher entre uma conversa em branco e esses modelos; caso contrário, ele abre o formulário de conversa direta imediatamente. Você também pode abrir **Pessoas** (em **Todos os grupos** ou **Diretas**), selecionar uma ou mais pessoas clicando no avatar delas ou em **Selecionar** e escolher **Conversa direta** na barra de ações.
+Em **Diretas**, selecione **Nova conversa direta** para iniciar uma conversa privada. Se algum dos seus grupos tiver modelos configurados para conversas diretas, o Loomio permite escolher entre uma conversa em branco e esses modelos; caso contrário, ele abre o formulário de conversa direta imediatamente. Você também pode abrir **Pessoas** (em **Todos os grupos** ou **Diretas**), selecionar **Ações** (ou clicar nos avatares das pessoas) para escolher uma ou mais pessoas e selecionar **Conversa direta** na barra de ações.
 
 O formulário de conversa direta coloca **Convidar** no topo e omite o seletor de grupo para que mensagens privadas não possam ser publicadas em um grupo por engano. Adicione pessoas ou endereços de e-mail em **Convidar** para escolher quem pode ver e participar. Você ainda pode aplicar [tags](/en/user_manual/discussions/tags) e filtrar conversas diretas por tag.
 

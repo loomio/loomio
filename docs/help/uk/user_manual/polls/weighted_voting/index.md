@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: c4d9cb191fea6449
-  set-members-vote-weights: 6bb4556ba03cdbb8
+  set-members-vote-weights: 6644358833e3c095
   use-weighted-voting-in-a-poll: d662735ee8f6ff1e
   results: 553a98c7df01ed19
 title: Зважене голосування
 title_source: 0b971991dfcacbab
 title_generated: fdc9d82ffe145b56
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ translated:
 
 ## Встановлення ваги голосу учасників
 
-Адміністратор групи може відкрити сторінку **Учасники** групи та вибрати **Редагувати вагу голосів**. Введіть вагу голосу для учасників (`0` або більше, до трьох знаків після коми) і виберіть **Зберегти вагу голосів**. Щоб знайти людину, скористайтеся пошуком за ім’ям або електронною адресою, або виберіть **Встановити всі ваги голосів**, щоб надати кожному учаснику однакову вагу голосу.
+Адміністратор групи може відкрити вкладку **Учасники** групи, вибрати **Дії** та обрати **Редагувати вагу голосів**. Введіть вагу голосу (`0` або більше, до трьох знаків після коми) поруч із кожним учасником і виберіть **Зберегти вагу голосів**. Щоб знайти людину, скористайтеся пошуком за ім’ям або електронною адресою, або виберіть **Встановити всі ваги голосів**, щоб встановити стандартну вагу голосу для всіх у групі.
 
 ![Вага голосу учасників групи](member-weights.png)
 

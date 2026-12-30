@@ -1,6 +1,6 @@
 ---
 title: Keskusteluketjujen käyttö
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: 0bcb189d028248a4
@@ -35,7 +35,7 @@ generated:
   invite-people: f32a03c754b1649d
   seen-by: e4e4986b681386f7
   notified: ca780ebd04fb83ee
-  actions: 905186508f0ac1db
+  actions: 3afd8f1513c0b1c2
   print: d72a363222e8bafb
   markdown: b2ba626e807863e8
   thread-settings-and-display: 6e42e1893aac558a
@@ -179,7 +179,7 @@ Aseta kommentin enimmäismerkkimäärä, jotta vastaukset pysyvät tiiviinä. J�
 
 ## Toiminnot
 
-Oikeassa sivupalkissa on koko ketjua koskevia toimintoja. Voit myös suorittaa toimintoja yhdelle tai useammalle ketjulle mistä tahansa **Ketjut**-luettelosta valitsemalla ketjun tekijän profiilikuvan (tai kyselykuvakkeen), jolloin valintaruudut ja joukkotoimintopalkki tulevat näkyviin. Valitsemalla kaikki sivulla olevat ketjut voit laajentaa valinnan koskemaan kaikkia nykyisten suodattimien mukaisia ketjuja, ja useimmat toiminnot tarjoavat **Kumoa**-painikkeen vahvistusviestissä.
+Oikeassa sivupalkissa on koko ketjua koskevia toimintoja. Voit myös suorittaa toimintoja yhdelle tai useammalle ketjulle mistä tahansa **Ketjut**-luettelosta valitsemalla luettelon yläpuolelta **Toiminnot** (tai valitsemalla ketjun tekijän profiilikuvan tai kyselykuvakkeen), jolloin valintaruudut ja joukkotoimintopalkki tulevat näkyviin. Valitsemalla kaikki sivulla olevat ketjut voit laajentaa valinnan koskemaan kaikkia nykyisten suodattimien mukaisia ketjuja, ja useimmat toiminnot tarjoavat **Kumoa**-painikkeen vahvistusviestissä.
 
 Näkyvät toiminnot riippuvat roolistasi ja käyttöoikeuksistasi. Ryhmän ylläpitäjät, moderaattorit ja ketjun ylläpitäjät voivat hallita ketjuja, ja ryhmän asetukset määrittävät, mitä jäsenet voivat muokata tai merkitä tunnisteilla. Katso [Ryhmän roolit](/en/user_manual/groups/roles) ja [Ryhmän käyttöoikeudet](/en/user_manual/groups/settings/permissions).
 

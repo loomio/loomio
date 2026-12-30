@@ -1,40 +1,38 @@
 ---
 title: Mitglieder einladen und verwalten
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
 sections:
-  introduction: d684b4e01211a1a1
-  removing-members: ea94fe3e71268e1d
+  introduction: 3446f1f8a66a1e56
+  removing-members: f6c2ce5649b85b32
   leaving-group: c4c0a65af228ad0b
-  set-title: 6b374ac3ef177f32
+  set-title: 0cc44d359a57c017
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 650a1702c2f36a58
-  managing-invitations: 144f5ae0beb7f29b
-  invitation-notification-history: 653e004e90fc7151
+  review-membership-requests: 33d027a836ead642
+  managing-invitations: 9466ce4929cd0f08
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: fa70b78c190860a9
-  removing-members: a9e9cb7216ce6758
+  introduction: 921a701078cd23da
+  removing-members: bbb2f8675b4c65cb
   leaving-group: acaee5479caf4468
-  set-title: 3351086642ea32b4
+  set-title: 951cb141a465a3ce
   member-email-addresses: 10e30dea503a52ae
   send-invitations-via-email: de29ae9acbd76286
   invite-many-at-once: fa675e2cd5889fdf
   invite-people-to-subgroups: cfbf33abd9866e5b
   share-a-link-to-your-group: 755a1b38a30f8fa6
   request-to-join-group: c8621f313ba7c109
-  review-membership-requests: 3af8e9719202ff1d
-  managing-invitations: 2bf10d0f7c8679e5
-  invitation-notification-history: 5ebc9be11d238012
+  review-membership-requests: a1196d24d037ba4a
+  managing-invitations: 6a1206b4c4271c0c
   re-send-invitations: c755597deac3cb37
   cancelling-invitations: 0c5904440bdf385b
 title_source: cd83b406c47bdccf
@@ -50,9 +48,9 @@ Im Tab **Mitglieder** auf deiner Gruppenseite kannst du das Mitgliederverzeichni
 - **[Gruppenrollen](/en/user_manual/groups/roles):** Wähle im Tab **Mitglieder** ein oder mehrere Mitglieder aus und verwende **Rolle**, um **Admin**, **Moderator** oder **Mitglied** zuzuweisen, und vergleiche, was jede Rolle tun kann.
 - **[Gruppenberechtigungen](/en/user_manual/groups/settings/permissions):** Lege fest, wer Mitglieder einladen, Beitrittsanfragen prüfen und Gruppeninhalte erstellen oder verwalten darf.
 - **[Delegierte Abstimmende](/en/user_manual/groups/delegated_voters):** Markiere Mitglieder als Delegierte, damit sie als Gruppe von Abstimmenden eingeladen werden können.
-- **[Gewichtete Abstimmung](/en/user_manual/polls/weighted_voting):** Verwende **Stimmgewichte bearbeiten**, um Standard-Stimmgewichte für Mitglieder festzulegen.
+- **[Gewichtete Abstimmung](/en/user_manual/polls/weighted_voting):** Wähle **Aktionen** und dann **Stimmgewichte bearbeiten**, um Standard-Stimmgewichte für Mitglieder festzulegen.
 
-Klicke im Tab **Mitglieder** auf die Zeile einer Person, um ihr Profil anzuzeigen, oder wähle ihren Avatar aus, um Kontrollkästchen und die Aktionsleiste einzublenden. Du kannst Aktionen für eine einzelne Person ausführen, mehrere Personen auswählen oder eine Auswahl über die gesamte Seite auf alle passenden Mitglieder unter den aktuellen Filtern ausweiten. Änderungen an Rolle, Titel und Delegiertenstatus enthalten eine Schaltfläche **Rückgängig** im Bestätigungsbanner.
+Klicke im Tab **Mitglieder** auf die Zeile eines Mitglieds, um dessen Profil anzuzeigen. Wähle **Aktionen** über der Liste (oder wähle den Avatar eines Mitglieds aus), um Kontrollkästchen und die Aktionsleiste einzublenden. Du kannst Aktionen für eine einzelne Person ausführen, mehrere Personen auswählen oder eine Auswahl über die gesamte Seite auf alle passenden Mitglieder unter den aktuellen Filtern ausweiten. Änderungen an Rolle, Titel und Delegiertenstatus enthalten eine Schaltfläche **Rückgängig** im Bestätigungsbanner.
 
 ![Aktionsleiste zur Mitgliederauswahl auf der Mitgliederseite des All Hands Sailing Club](member_management.png)
 
@@ -109,7 +107,7 @@ Wähle unter [Datenschutz der Gruppe](/en/user_manual/groups/settings/privacy#ho
 
 ### Beitrittsanfragen prüfen
 
-Gruppenadmins – sowie Moderatorinnen und Moderatoren oder Mitglieder mit der entsprechenden Berechtigung unter [Wer Mitglieder einladen und Anfragen genehmigen kann](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – können Anfragen unter **Beitrittsanfragen** im Tab **Mitglieder** prüfen. Wähle eine oder mehrere ausstehende Anfragen aus, um die Aktionsleiste zu öffnen (oder verwende die Auswahlschaltfläche über der Liste).
+Gruppenadmins – sowie Moderatorinnen und Moderatoren oder Mitglieder mit der entsprechenden Berechtigung unter [Wer Mitglieder einladen und Anfragen genehmigen kann](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – können Anfragen unter **Beitrittsanfragen** im Tab **Mitglieder** prüfen. Wähle **Aktionen** über der Liste (oder wähle eine oder mehrere ausstehende Anfragen aus), um die Aktionsleiste zu öffnen.
 
 ![Bereich für Beitrittsanfragen mit hervorgehobener Aktionsleiste für Zustimmen, Ablehnen und Ignorieren](group_review_request_to_join.png)
 
@@ -123,17 +121,11 @@ In der Aktionsleiste kannst du:
 
 ## Einladungen verwalten
 
-Öffne das Filtermenü im Tab **Mitglieder** und wähle **Einladungen**, um ausstehende Einladungen anzuzeigen. Wähle eine oder mehrere ausstehende Einladungen aus, indem du auf ihre Avatare klickst, um sie über die Aktionsleiste zu verwalten.
+Öffne das Filtermenü im Tab **Mitglieder** und wähle **Einladungen**, um ausstehende Einladungen anzuzeigen. Wähle **Aktionen** (oder klicke auf eine ausstehende Einladung), um Einladungen über die Aktionsleiste zu verwalten.
 
-![Aktionsleiste für ausstehende Einladungen mit den Optionen Erneut senden, Rolle, Titel, Verlauf und Entfernen](group_invite_actions.png)
+![Aktionsleiste für ausstehende Einladungen mit den Optionen Erneut senden, Rolle, Titel und Entfernen](group_invite_actions.png)
 
 Du kannst auch schon vor dem Annehmen eine Rolle zuweisen oder einen Titel festlegen (zum Beispiel „Race Officer“).
-
-<!-- translation-section: invitation-notification-history -->
-
-### Zustellverlauf der Einladung
-
-Wenn jemand die Einladungs-E-Mail nicht erhält, kann ein Gruppenadmin den Zustellstatus prüfen. Wähle im Tab **Mitglieder** den Avatar dieser Person aus und wähle **Verlauf**, um zu sehen, wann Einladungen gesendet wurden und ob Zustellprobleme aufgezeichnet wurden.
 
 <!-- translation-section: re-send-invitations -->
 
@@ -151,7 +143,7 @@ Wenn du eine falsche E-Mail-Adresse eingegeben hast oder jemanden nicht mehr ein
 
 ## Titel festlegen
 
-Der Titel eines Mitglieds zeigt dessen Rolle in der Gruppe oder die Organisation, die es vertritt. Wähle im Tab **Mitglieder** deinen Avatar aus und wähle **Titel festlegen**, um deinen eigenen Titel zu aktualisieren. Gruppenadmins können ein oder mehrere Mitglieder auswählen und **Titel festlegen** wählen, um Titel für mehrere Personen gleichzeitig festzulegen oder zu entfernen.
+Der Titel eines Mitglieds zeigt dessen Rolle in der Gruppe oder die Organisation, die es vertritt. Wähle im Tab **Mitglieder** **Aktionen** (oder deinen Avatar), wähle dich selbst aus und wähle **Titel festlegen**, um deinen eigenen Titel zu aktualisieren. Gruppenadmins können ein oder mehrere Mitglieder auswählen und **Titel festlegen** wählen, um Titel für mehrere Personen gleichzeitig festzulegen oder zu entfernen.
 
 ![Dialogfeld „Titel festlegen“ mit dem Rollentitel eines Mitglieds im All Hands Sailing Club](member_set_title_modal.png)
 
@@ -173,7 +165,7 @@ Du kannst im Tab **Mitglieder** auch anhand der E-Mail-Adresse nach Mitgliedern 
 
 Gruppenadmins können jede Person aus der Gruppe entfernen. Moderatorinnen und Moderatoren mit der entsprechenden Berechtigung unter [Wer Mitglieder einladen und Anfragen genehmigen kann](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) können ebenfalls reguläre Mitglieder entfernen und ausstehende Einladungen zurückziehen, aber nur Gruppenadmins können Gruppenadmins oder Moderatorinnen und Moderatoren entfernen.
 
-Um eine oder mehrere Personen zu entfernen, wähle im Tab **Mitglieder** ihre Avatare aus und wähle **Entfernen**. In einer Hauptgruppe mit Untergruppen kannst du auch angenommene Mitglieder auswählen und **Zu Untergruppe hinzufügen** wählen, um sie gemeinsam einer Untergruppe hinzuzufügen.
+Um eine oder mehrere Personen zu entfernen, öffne im Tab **Mitglieder** **Aktionen** (oder wähle ihre Avatare aus), wähle die Mitglieder aus und wähle **Entfernen**. In einer Hauptgruppe mit Untergruppen kannst du auch angenommene Mitglieder auswählen und **Zu Untergruppe hinzufügen** wählen, um sie gemeinsam einer Untergruppe hinzuzufügen.
 
 Wenn eine Person aus einer Gruppe entfernt wird:
 

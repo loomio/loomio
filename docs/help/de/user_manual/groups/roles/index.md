@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: ba9c9a383d470aac
   group-admin: a893d30a6b143d12
-  moderator: c26de63e7f9305e3
+  moderator: 573f2b108f8a0191
   member: 001d0cf33d3905b2
   thread-admin: e866266a4942c829
   guest: 3ad4fa54c56a1b7b
   comparing-roles: 172bcfb04e785279
-  changing-roles: 5b10196c3b5b0573
+  changing-roles: 6cf68f458e1162b3
 title: Rollen
 title_source: c25337055464f8d3
 title_generated: 74fa1b2d740dc4da
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Gruppen-Admins verfügen zudem in jedem Thread und jeder Abstimmung der Gruppe �
 
 Moderatoren kümmern sich um die tägliche Moderation in der gesamten Gruppe. Sie haben **Thread-Admin**-Zugriff auf jeden Thread und jede Abstimmung in der Gruppe und können immer Diskussionen und Abstimmungen starten, alle in der Gruppe benachrichtigen, Gäste einladen (wenn der Tarif der Gruppe Gäste unterstützt), beim Verschlagworten von Einträgen neue Schlagwörter erstellen sowie eigene Diskussions- und Abstimmungsvorlagen erstellen, bearbeiten, ausblenden oder löschen – selbst wenn diese Berechtigungen für Mitglieder deaktiviert sind.
 
-Moderatoren können keine Gruppeneinstellungen, Privatsphäre, Berechtigungen, Rollen, Abonnements, delegierte Abstimmende, Stimmgewichte oder Chat-Integrationen bearbeiten; keine E-Mail-Adressen von Mitgliedern einsehen; ausstehende Einladungen nicht erneut senden und keinen Zustellverlauf von Einladungen ansehen; die Gruppe nicht exportieren oder löschen; Vorlagen nicht neu anordnen und keine integrierten Standard-Abstimmungsvorlagen ausblenden; und Kategorie-Schlagwörter nicht umbenennen, umfärben, zusammenführen oder löschen. Moderatoren können außerdem keine Untergruppen erstellen, es sei denn, [Mitglieder können Untergruppen erstellen](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) ist aktiviert, und Moderatoren der übergeordneten Gruppe haben keine erweiterten Rechte in Untergruppen.
+Moderatoren können keine Gruppeneinstellungen, Privatsphäre, Berechtigungen, Rollen, Abonnements, delegierte Abstimmende, Stimmgewichte oder Chat-Integrationen bearbeiten; keine E-Mail-Adressen von Mitgliedern einsehen; ausstehende Einladungen nicht erneut senden; die Gruppe nicht exportieren oder löschen; Vorlagen nicht neu anordnen und keine integrierten Standard-Abstimmungsvorlagen ausblenden; und Kategorie-Schlagwörter nicht umbenennen, umfärben, zusammenführen oder löschen. Moderatoren können außerdem keine Untergruppen erstellen, es sei denn, [Mitglieder können Untergruppen erstellen](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) ist aktiviert, und Moderatoren der übergeordneten Gruppe haben keine erweiterten Rechte in Untergruppen.
 
 Moderatoren können jeden Kommentar in einem nicht gesperrten Thread verwerfen, wiederherstellen oder dauerhaft löschen. Sie können den Kommentar einer anderen Person nur bearbeiten, wenn [Admins können Kommentare von Mitgliedern bearbeiten](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) aktiviert ist.
 
@@ -100,6 +102,6 @@ Gäste werden keine Gruppenmitglieder, sehen keine anderen privaten Threads und 
 
 ## Rolle eines Mitglieds ändern
 
-Um die Rolle einer Person zu ändern, öffne den Tab **Mitglieder** auf der Gruppenseite, wähle ein oder mehrere Mitglieder per Klick auf ihre Avatare aus und wähle **Rolle → Admin**, **Moderator** oder **Mitglied**. Eine Gruppe muss mindestens einen Gruppen-Admin behalten.
+Um die Rolle einer Person zu ändern, öffne den Tab **Mitglieder** auf der Gruppenseite, wähle **Aktionen** (oder klicke auf die Avatare der Mitglieder), wähle ein oder mehrere Mitglieder aus und wähle **Rolle → Admin**, **Moderator** oder **Mitglied**. Eine Gruppe muss mindestens einen Gruppen-Admin behalten.
 
-Gruppen-Admins und Moderatoren können auch ihren eigenen Avatar auswählen und **Rolle** öffnen, um auf eine niedrigere Rolle zurückzutreten. In einer nicht geheimen Untergruppe kann ein Admin der übergeordneten Gruppe, der der Untergruppe beitritt, den eigenen Avatar auswählen und **Rolle → Admin** wählen, um Admin der Untergruppe zu werden.
+Gruppen-Admins und Moderatoren können auch sich selbst auswählen und **Rolle** öffnen, um auf eine niedrigere Rolle zurückzutreten. In einer nicht geheimen Untergruppe kann ein Admin der übergeordneten Gruppe, der der Untergruppe beitritt, sich selbst auswählen und **Rolle → Admin** wählen, um Admin der Untergruppe zu werden.

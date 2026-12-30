@@ -1,40 +1,38 @@
 ---
 sections:
-  introduction: d684b4e01211a1a1
-  removing-members: ea94fe3e71268e1d
+  introduction: 3446f1f8a66a1e56
+  removing-members: f6c2ce5649b85b32
   leaving-group: c4c0a65af228ad0b
-  set-title: 6b374ac3ef177f32
+  set-title: 0cc44d359a57c017
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 650a1702c2f36a58
-  managing-invitations: 144f5ae0beb7f29b
-  invitation-notification-history: 653e004e90fc7151
+  review-membership-requests: 33d027a836ead642
+  managing-invitations: 9466ce4929cd0f08
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: be29f82d5fd9ad2f
-  removing-members: 2fc185eccb3d0765
+  introduction: c1fbaa37398616c6
+  removing-members: f0e23244de235533
   leaving-group: 0a10a9576a940227
-  set-title: 3a86d112b4001a0a
+  set-title: 54dbfe153e380cc8
   member-email-addresses: 123d1f09ef1d0a2c
   send-invitations-via-email: 2cf95058676067c1
   invite-many-at-once: 5ddf52337b29e924
   invite-people-to-subgroups: 604a1f518524f25a
   share-a-link-to-your-group: 449ee415796155e9
   request-to-join-group: a47f66e69a8b4aa3
-  review-membership-requests: 2ab8cebe7be52f6c
-  managing-invitations: 4a1580b803421bef
-  invitation-notification-history: 7b525edc949106b8
+  review-membership-requests: 47e995dfb1b10140
+  managing-invitations: 7b1d73ca268d8c25
   re-send-invitations: d8b5089a220a8ff3
   cancelling-invitations: f27e98d03b91afe2
 title: Bjuda in och hantera medlemmar
 title_source: cd83b406c47bdccf
 title_generated: 5b43868a0d9d9d33
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -50,9 +48,9 @@ På fliken **Medlemmar** på din gruppsida ser och söker du i medlemsförteckni
 - **[Grupproller](/en/user_manual/groups/roles):** Markera en eller flera medlemmar på fliken **Medlemmar** och använd **Roll** för att tilldela **Admin**, **Moderator** eller **Medlem**, och jämför vad varje roll kan göra.
 - **[Gruppbehörigheter](/en/user_manual/groups/settings/permissions):** Styr vem som kan bjuda in medlemmar, granska medlemsförfrågningar samt skapa eller hantera gruppinnehåll.
 - **[Delegerade väljare](/en/user_manual/groups/delegated_voters):** Markera medlemmar som delegater så att de kan bjudas in som en röstningsgrupp.
-- **[Viktad röstning](/en/user_manual/polls/weighted_voting):** Använd **Redigera röstvikter** för att ange standardröstvikter för medlemmar.
+- **[Viktad röstning](/en/user_manual/polls/weighted_voting):** Välj **Åtgärder** och sedan **Redigera röstvikter** för att ange standardröstvikter för medlemmar.
 
-Klicka på en medlems rad på fliken **Medlemmar** för att visa personens profil, eller välj avataren för att visa kryssrutor och åtgärdsfältet. Du kan utföra åtgärder för en enskild person, markera flera personer eller utöka en helsidesmarkering till alla matchande medlemmar under aktuella filter. Ändringar av roll, titel och delegatstatus har en **Ångra**-knapp i bekräftelsefältet.
+Klicka på en medlems rad på fliken **Medlemmar** för att visa personens profil. Välj **Åtgärder** ovanför listan (eller välj en medlems avatar) för att visa kryssrutor och åtgärdsfältet. Du kan utföra åtgärder för en enskild person, markera flera personer eller utöka en helsidesmarkering till alla matchande medlemmar under aktuella filter. Ändringar av roll, titel och delegatstatus har en **Ångra**-knapp i bekräftelsefältet.
 
 ![Åtgärdsfält för medlemsmarkering på All Hands Sailing Clubs medlemssida](member_management.png)
 
@@ -109,7 +107,7 @@ Under [Gruppens sekretess](/en/user_manual/groups/settings/privacy#how-people-jo
 
 ### Granska medlemsförfrågningar
 
-Gruppadmins – samt moderatorer eller medlemmar som har behörighet under [Vem kan bjuda in medlemmar och godkänna förfrågningar](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – kan granska förfrågningar under **Medlemsförfrågningar** på fliken **Medlemmar**. Markera en eller flera väntande förfrågningar för att öppna åtgärdsfältet (eller använd markeringsknappen ovanför listan).
+Gruppadmins – samt moderatorer eller medlemmar som har behörighet under [Vem kan bjuda in medlemmar och godkänna förfrågningar](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – kan granska förfrågningar under **Medlemsförfrågningar** på fliken **Medlemmar**. Välj **Åtgärder** ovanför listan (eller markera en eller flera väntande förfrågningar) för att öppna åtgärdsfältet.
 
 ![Panel för medlemsförfrågningar som visar åtgärdsfältet med Godkänn, Nedgång och Ignorera](group_review_request_to_join.png)
 
@@ -123,17 +121,11 @@ Från åtgärdsfältet kan du välja:
 
 ## Hantera inbjudningar
 
-Öppna filtermenyn på fliken **Medlemmar** och välj **Inbjudningar** för att se väntande inbjudningar. Markera en eller flera väntande inbjudningar genom att klicka på deras avatarer för att hantera dem från åtgärdsfältet.
+Öppna filtermenyn på fliken **Medlemmar** och välj **Inbjudningar** för att se väntande inbjudningar. Välj **Åtgärder** (eller klicka på en väntande inbjudan) för att hantera inbjudningar från åtgärdsfältet.
 
-![Åtgärdsfält för väntande inbjudningar med alternativen skicka igen, roll, titel, historik och ta bort](group_invite_actions.png)
+![Åtgärdsfält för väntande inbjudningar med alternativen skicka igen, roll, titel och ta bort](group_invite_actions.png)
 
 Du kan också tilldela en roll eller ställa in en titel (till exempel "Race Officer") innan personen accepterar.
-
-<!-- translation-section: invitation-notification-history -->
-
-### Leveranshistorik för inbjudningar
-
-Om någon inte får sitt inbjudningsmejl kan en gruppadmin kontrollera dess leveransstatus. Välj personens avatar på fliken **Medlemmar** och välj **Historik** för att se när inbjudningar skickades och eventuella registrerade leveransproblem.
 
 <!-- translation-section: re-send-invitations -->
 
@@ -151,7 +143,7 @@ Om du har angett fel e-postadress eller inte längre vill bjuda in någon marker
 
 ## Ställ in titel
 
-En medlems titel visar personens roll i gruppen eller vilken organisation personen representerar. Välj din avatar på fliken **Medlemmar** och välj **Ställ in titel** för att uppdatera din egen titel. Gruppadmins kan markera en eller flera medlemmar och välja **Ställ in titel** för att ange eller rensa titlar för flera personer samtidigt.
+En medlems titel visar personens roll i gruppen eller vilken organisation personen representerar. På fliken **Medlemmar** väljer du **Åtgärder** (eller din avatar), markerar dig själv och väljer **Ställ in titel** för att uppdatera din egen titel. Gruppadmins kan markera en eller flera medlemmar och välja **Ställ in titel** för att ange eller rensa titlar för flera personer samtidigt.
 
 ![Dialogruta för att ställa in titel som visar en medlems rolltitel i All Hands Sailing Club](member_set_title_modal.png)
 
@@ -173,7 +165,7 @@ Du kan också söka efter medlemmar med deras e-postadress på fliken **Medlemma
 
 Gruppadmins kan ta bort vem som helst från gruppen. Moderatorer som har behörighet under [Vem kan bjuda in medlemmar och godkänna förfrågningar](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) kan också ta bort vanliga medlemmar och avbryta väntande inbjudningar, men bara gruppadmins kan ta bort gruppadmins eller moderatorer.
 
-För att ta bort en eller flera personer väljer du deras avatarer på fliken **Medlemmar** och väljer **Ta bort**. I en huvudgrupp med undergrupper kan du också markera accepterade medlemmar och välja **Lägg till i undergrupp** för att lägga till dem i en undergrupp tillsammans.
+För att ta bort en eller flera personer öppnar du **Åtgärder** (eller väljer deras avatarer) på fliken **Medlemmar**, markerar medlemmarna och väljer **Ta bort**. I en huvudgrupp med undergrupper kan du också markera accepterade medlemmar och välja **Lägg till i undergrupp** för att lägga till dem i en undergrupp tillsammans.
 
 När någon tas bort från en grupp:
 

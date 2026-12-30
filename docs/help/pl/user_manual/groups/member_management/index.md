@@ -1,40 +1,38 @@
 ---
 sections:
-  introduction: d684b4e01211a1a1
-  removing-members: ea94fe3e71268e1d
+  introduction: 3446f1f8a66a1e56
+  removing-members: f6c2ce5649b85b32
   leaving-group: c4c0a65af228ad0b
-  set-title: 6b374ac3ef177f32
+  set-title: 0cc44d359a57c017
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 650a1702c2f36a58
-  managing-invitations: 144f5ae0beb7f29b
-  invitation-notification-history: 653e004e90fc7151
+  review-membership-requests: 33d027a836ead642
+  managing-invitations: 9466ce4929cd0f08
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: b95f33a6ddbe4c0e
-  removing-members: 3f244c882c787317
+  introduction: 228f97ae94c3b6c8
+  removing-members: 9007206c11f8070f
   leaving-group: b854123555e2fe0d
-  set-title: 7208051bb3555498
+  set-title: d576b5f48e6f6da3
   member-email-addresses: be1f80500ee575f6
   send-invitations-via-email: e2d2e068a04adc69
   invite-many-at-once: 6763b55933bcf577
   invite-people-to-subgroups: 38e79657468d2cf6
   share-a-link-to-your-group: 823d7c881f7b8ebd
   request-to-join-group: 952c8873dddc1791
-  review-membership-requests: f98735337a73e578
-  managing-invitations: 6de214b150832eb3
-  invitation-notification-history: 06d94c284f989688
+  review-membership-requests: 69f636e2eba7d90d
+  managing-invitations: ad7ab9622b930b71
   re-send-invitations: 0552bc93fc382609
   cancelling-invitations: 04c9715652337f84
 title: Zapraszanie członków i zarządzanie nimi
 title_source: cd83b406c47bdccf
 title_generated: d0da5be32cd99f7f
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -50,9 +48,9 @@ Na karcie **Członkowie** na stronie grupy możesz przeglądać i przeszukiwać 
 - **[Role w grupie](/en/user_manual/groups/roles):** Zaznacz jednego lub więcej członków na karcie **Członkowie** i użyj opcji **Rola**, aby przypisać rolę **Administrator**, **Moderator** lub **Członek**, oraz porównaj uprawnienia każdej roli.
 - **[Uprawnienia grupy](/en/user_manual/groups/settings/permissions):** Określ, kto może zapraszać członków, rozpatrywać prośby o dołączenie oraz tworzyć treści w grupie lub nimi zarządzać.
 - **[Delegowani głosujący](/en/user_manual/groups/delegated_voters):** Oznacz członków jako delegatów, aby móc zapraszać ich jako grupę głosujących.
-- **[Głosowanie ważone](/en/user_manual/polls/weighted_voting):** Użyj opcji **Edytuj wagi głosów**, aby ustawić domyślne wagi głosów dla członków.
+- **[Głosowanie ważone](/en/user_manual/polls/weighted_voting):** Wybierz **Działania**, a następnie **Edytuj wagi głosów**, aby ustawić domyślne wagi głosów dla członków.
 
-Kliknij wiersz członka na karcie **Członkowie**, aby wyświetlić jego profil, lub wybierz jego awatar, aby wyświetlić pola wyboru i pasek narzędzi działań. Możesz wykonać działanie dla jednej osoby, zaznaczyć kilka osób lub rozszerzyć zaznaczenie całej strony na wszystkich pasujących członków według bieżących filtrów. Zmiany roli, tytułu i statusu delegata zawierają przycisk **Cofnij** na banerze potwierdzenia.
+Kliknij wiersz członka na karcie **Członkowie**, aby wyświetlić jego profil. Wybierz **Działania** nad listą (lub wybierz awatar członka), aby wyświetlić pola wyboru i pasek narzędzi działań. Możesz wykonać działanie dla jednej osoby, zaznaczyć kilka osób lub rozszerzyć zaznaczenie całej strony na wszystkich pasujących członków według bieżących filtrów. Zmiany roli, tytułu i statusu delegata zawierają przycisk **Cofnij** na banerze potwierdzenia.
 
 ![Pasek narzędzi wyboru członków na stronie członków All Hands Sailing Club](member_management.png)
 
@@ -109,7 +107,7 @@ W sekcji [Prywatność grupy](/en/user_manual/groups/settings/privacy#how-people
 
 ### Rozpatrywanie próśb o dołączenie
 
-Administratorzy grupy — oraz moderatorzy lub członkowie mający uprawnienia w ramach ustawienia [Kto może zapraszać członków i zatwierdzać prośby](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — mogą rozpatrywać prośby w sekcji **Prośby o dołączenie** na karcie **Członkowie**. Zaznacz jedną lub więcej oczekujących próśb, aby otworzyć pasek narzędzi działań (lub użyj przycisku zaznaczania nad listą).
+Administratorzy grupy — oraz moderatorzy lub członkowie mający uprawnienia w ramach ustawienia [Kto może zapraszać członków i zatwierdzać prośby](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — mogą rozpatrywać prośby w sekcji **Prośby o dołączenie** na karcie **Członkowie**. Wybierz **Działania** nad listą (lub zaznacz jedną lub więcej oczekujących próśb), aby otworzyć pasek narzędzi działań.
 
 ![Panel próśb o dołączenie z wyróżnionym paskiem narzędzi Zatwierdź, Odmowa i Ignoruj](group_review_request_to_join.png)
 
@@ -123,17 +121,11 @@ Na pasku narzędzi możesz wybrać:
 
 ## Zarządzanie zaproszeniami
 
-Otwórz menu filtrów na karcie **Członkowie** i wybierz **Zaproszenia**, aby zobaczyć oczekujące zaproszenia. Zaznacz jedno lub więcej oczekujących zaproszeń, klikając ich awatary, aby zarządzać nimi z paska narzędzi działań.
+Otwórz menu filtrów na karcie **Członkowie** i wybierz **Zaproszenia**, aby zobaczyć oczekujące zaproszenia. Wybierz **Działania** (lub kliknij oczekujące zaproszenie), aby zarządzać zaproszeniami z paska narzędzi działań.
 
-![Pasek narzędzi oczekujących zaproszeń z opcjami ponownego wysłania, roli, tytułu, historii i usunięcia](group_invite_actions.png)
+![Pasek narzędzi oczekujących zaproszeń z opcjami ponownego wysłania, roli, tytułu i usunięcia](group_invite_actions.png)
 
 Możesz także przypisać rolę lub ustawić tytuł (na przykład „Sędzia regatowy”), zanim dana osoba przyjmie zaproszenie.
-
-<!-- translation-section: invitation-notification-history -->
-
-### Historia doręczania zaproszeń
-
-Jeśli ktoś nie otrzymał wiadomości e-mail z zaproszeniem, administrator grupy może sprawdzić status doręczenia. Zaznacz awatar tej osoby na karcie **Członkowie** i wybierz **Historia**, aby zobaczyć, kiedy wysłano zaproszenia oraz ewentualne zarejestrowane problemy z doręczeniem.
 
 <!-- translation-section: re-send-invitations -->
 
@@ -151,7 +143,7 @@ Jeśli podany adres e-mail jest błędny lub nie chcesz już kogoś zapraszać, 
 
 ## Nadaj tytuł
 
-Tytuł członka wskazuje jego rolę w grupie lub organizację, którą reprezentuje. Zaznacz swój awatar na karcie **Członkowie** i wybierz **Nadaj tytuł**, aby zaktualizować własny tytuł. Administratorzy grupy mogą zaznaczyć jednego lub więcej członków i wybrać **Nadaj tytuł**, aby ustawić lub usunąć tytuły dla wielu osób jednocześnie.
+Tytuł członka wskazuje jego rolę w grupie lub organizację, którą reprezentuje. Na karcie **Członkowie** wybierz **Działania** (lub swój awatar), zaznacz siebie i wybierz **Nadaj tytuł**, aby zaktualizować własny tytuł. Administratorzy grupy mogą zaznaczyć jednego lub więcej członków i wybrać **Nadaj tytuł**, aby ustawić lub usunąć tytuły dla wielu osób jednocześnie.
 
 ![Okno Nadaj tytuł pokazujące tytuł roli członka w All Hands Sailing Club](member_set_title_modal.png)
 
@@ -173,7 +165,7 @@ Możesz też wyszukiwać członków według adresu e-mail na karcie **Członkowi
 
 Administratorzy grupy mogą usunąć z grupy każdego. Moderatorzy mający uprawnienia w ramach ustawienia [Kto może zapraszać członków i zatwierdzać prośby](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) mogą również usuwać zwykłych członków i anulować oczekujące zaproszenia, ale tylko administratorzy grupy mogą usuwać administratorów grupy lub moderatorów.
 
-Aby usunąć jedną lub więcej osób, zaznacz ich awatary na karcie **Członkowie** i wybierz **Usuń**. W grupie nadrzędnej z podgrupami możesz także zaznaczyć zaakceptowanych członków i wybrać **Dodaj do podgrupy**, aby dodać ich razem do podgrupy.
+Aby usunąć jedną lub więcej osób, otwórz **Działania** (lub wybierz ich awatary) na karcie **Członkowie**, zaznacz członków i wybierz **Usuń**. W grupie nadrzędnej z podgrupami możesz także zaznaczyć zaakceptowanych członków i wybrać **Dodaj do podgrupy**, aby dodać ich razem do podgrupy.
 
 Po usunięciu z grupy:
 

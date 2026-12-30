@@ -1,40 +1,38 @@
 ---
 title: Invitare e gestire i membri
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
 sections:
-  introduction: d684b4e01211a1a1
-  removing-members: ea94fe3e71268e1d
+  introduction: 3446f1f8a66a1e56
+  removing-members: f6c2ce5649b85b32
   leaving-group: c4c0a65af228ad0b
-  set-title: 6b374ac3ef177f32
+  set-title: 0cc44d359a57c017
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 650a1702c2f36a58
-  managing-invitations: 144f5ae0beb7f29b
-  invitation-notification-history: 653e004e90fc7151
+  review-membership-requests: 33d027a836ead642
+  managing-invitations: 9466ce4929cd0f08
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 5112fe6c14db5521
-  removing-members: 1524c2f64315bbc7
+  introduction: e10e2339fe988c8b
+  removing-members: de321ee16dcf6c35
   leaving-group: 156554937222eff4
-  set-title: 7ec3dc07818feae0
+  set-title: 4f5698729880d52f
   member-email-addresses: 1dfd13726221e7ea
   send-invitations-via-email: d650a44d08044583
   invite-many-at-once: fe8d294d06ae5dcf
   invite-people-to-subgroups: f5ef0066a3fe8635
   share-a-link-to-your-group: e83e3283abbae2f1
   request-to-join-group: dd61031a670c0586
-  review-membership-requests: 9e9ec2aebcb09113
-  managing-invitations: b5255f1c71a5ed96
-  invitation-notification-history: 7c5d36d2266c5f6d
+  review-membership-requests: 23a1fe603a7632e6
+  managing-invitations: b23e6c8157118a5b
   re-send-invitations: 0b226860e8376177
   cancelling-invitations: 4109b44e08351d69
 title_source: cd83b406c47bdccf
@@ -50,9 +48,9 @@ La scheda **Membri** nella pagina del tuo gruppo è il luogo in cui puoi visuali
 - **[Ruoli del gruppo](/en/user_manual/groups/roles):** seleziona uno o più membri nella scheda **Membri** e usa **Ruolo** per assegnare **Amministratore**, **Moderatore** o **Membro**, e confronta cosa può fare ciascun ruolo.
 - **[Permessi del gruppo](/en/user_manual/groups/settings/permissions):** controlla chi può invitare membri, esaminare le richieste di adesione e creare o gestire i contenuti del gruppo.
 - **[Elettori delegati](/en/user_manual/groups/delegated_voters):** contrassegna i membri come delegati in modo che possano essere invitati come pubblico votante.
-- **[Voto ponderato](/en/user_manual/polls/weighted_voting):** usa **Modifica i pesi di voto** per impostare i pesi di voto predefiniti per i membri.
+- **[Voto ponderato](/en/user_manual/polls/weighted_voting):** seleziona **Azioni** e poi **Modifica i pesi di voto** per impostare i pesi di voto predefiniti per i membri.
 
-Fai clic sulla riga di un membro nella scheda **Membri** per visualizzarne il profilo, oppure seleziona il suo avatar per mostrare le caselle di controllo e la barra degli strumenti delle azioni. Puoi agire su una singola persona, selezionare più persone o estendere la selezione di un'intera pagina a tutti i membri corrispondenti ai filtri correnti. Le modifiche a ruolo, titolo e stato di delegato includono un pulsante **Annulla** nel banner di conferma.
+Fai clic sulla riga di un membro nella scheda **Membri** per visualizzarne il profilo. Seleziona **Azioni** sopra l'elenco (oppure seleziona l'avatar di un membro) per mostrare le caselle di controllo e la barra degli strumenti delle azioni. Puoi agire su una singola persona, selezionare più persone o estendere la selezione di un'intera pagina a tutti i membri corrispondenti ai filtri correnti. Le modifiche a ruolo, titolo e stato di delegato includono un pulsante **Annulla** nel banner di conferma.
 
 ![Barra degli strumenti di selezione dei membri nella pagina dei membri di All Hands Sailing Club](member_management.png)
 
@@ -109,7 +107,7 @@ In [Privacy del gruppo](/en/user_manual/groups/settings/privacy#how-people-join)
 
 ### Esamina le richieste di adesione
 
-Gli amministratori del gruppo — e i moderatori o i membri autorizzati in [Chi può invitare membri e approvare le richieste](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — possono esaminare le richieste in **Richieste di adesione** nella scheda **Membri**. Seleziona una o più richieste in sospeso per aprire la barra degli strumenti delle azioni (oppure usa il pulsante di selezione sopra l'elenco).
+Gli amministratori del gruppo — e i moderatori o i membri autorizzati in [Chi può invitare membri e approvare le richieste](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — possono esaminare le richieste in **Richieste di adesione** nella scheda **Membri**. Seleziona **Azioni** sopra l'elenco (oppure seleziona una o più richieste in sospeso) per aprire la barra degli strumenti delle azioni.
 
 ![Pannello delle richieste di adesione che evidenzia la barra degli strumenti con Approva, Rifiuta e Ignora](group_review_request_to_join.png)
 
@@ -123,17 +121,11 @@ Dalla barra degli strumenti puoi:
 
 ## Gestione degli inviti
 
-Apri il menu dei filtri nella scheda **Membri** e seleziona **Inviti** per visualizzare gli inviti in sospeso. Seleziona uno o più inviti in sospeso cliccando sui loro avatar per gestirli dalla barra degli strumenti delle azioni.
+Apri il menu dei filtri nella scheda **Membri** e seleziona **Inviti** per visualizzare gli inviti in sospeso. Seleziona **Azioni** (oppure fai clic su un invito in sospeso) per gestire gli inviti dalla barra degli strumenti delle azioni.
 
-![Barra degli strumenti per gli inviti in sospeso che mostra le opzioni reinvia, ruolo, titolo, cronologia e rimuovi](group_invite_actions.png)
+![Barra degli strumenti per gli inviti in sospeso che mostra le opzioni reinvia, ruolo, titolo e rimuovi](group_invite_actions.png)
 
 Puoi anche assegnare un ruolo o impostare un titolo (ad esempio, "Ufficiale di regata") prima che qualcuno accetti.
-
-<!-- translation-section: invitation-notification-history -->
-
-### Cronologia di consegna degli inviti
-
-Se qualcuno non riceve l'email di invito, un amministratore del gruppo può verificarne lo stato di consegna. Seleziona l'avatar di quella persona nella scheda **Membri** e scegli **Cronologia** per vedere quando sono stati inviati gli inviti ed eventuali problemi di consegna registrati.
 
 <!-- translation-section: re-send-invitations -->
 
@@ -151,7 +143,7 @@ Se hai inserito l'indirizzo email sbagliato o non desideri più invitare qualcun
 
 ## Imposta titolo
 
-Il titolo di un membro indica il suo ruolo nel gruppo o l'organizzazione che rappresenta. Seleziona il tuo avatar nella scheda **Membri** e scegli **Imposta titolo** per aggiornare il tuo titolo. Gli amministratori del gruppo possono selezionare uno o più membri e scegliere **Imposta titolo** per impostare o rimuovere i titoli di più persone contemporaneamente.
+Il titolo di un membro indica il suo ruolo nel gruppo o l'organizzazione che rappresenta. Nella scheda **Membri**, seleziona **Azioni** (o il tuo avatar), seleziona te stesso e scegli **Imposta titolo** per aggiornare il tuo titolo. Gli amministratori del gruppo possono selezionare uno o più membri e scegliere **Imposta titolo** per impostare o rimuovere i titoli di più persone contemporaneamente.
 
 ![Finestra modale Imposta titolo che mostra il titolo del ruolo di un membro in All Hands Sailing Club](member_set_title_modal.png)
 
@@ -173,7 +165,7 @@ Puoi anche cercare i membri per indirizzo email nella scheda **Membri** per trov
 
 Gli amministratori del gruppo possono rimuovere chiunque dal gruppo. I moderatori che hanno il permesso in [Chi può invitare membri e approvare le richieste](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) possono anche rimuovere i membri normali e annullare gli inviti in sospeso, ma solo gli amministratori del gruppo possono rimuovere altri amministratori del gruppo o moderatori.
 
-Per rimuovere una o più persone, seleziona i loro avatar nella scheda **Membri** e scegli **Rimuovi**. In un gruppo principale con sottogruppi, puoi anche selezionare i membri accettati e scegliere **Aggiungi al sottogruppo** per aggiungerli insieme a un sottogruppo.
+Per rimuovere una o più persone, apri **Azioni** (o seleziona i loro avatar) nella scheda **Membri**, seleziona i membri e scegli **Rimuovi**. In un gruppo principale con sottogruppi, puoi anche selezionare i membri accettati e scegliere **Aggiungi al sottogruppo** per aggiungerli insieme a un sottogruppo.
 
 Quando una persona viene rimossa da un gruppo:
 

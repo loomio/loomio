@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: 7791a734b0e52bac
   group-admin: 05c2e43a412b69d1
-  moderator: 5cdaed44c7950531
+  moderator: 114d6eaf7449a638
   member: 1100b73115367ccf
   thread-admin: ae62aed634ad81bf
   guest: f99765c7ef484c7c
   comparing-roles: 78a1c2c24f0b3652
-  changing-roles: 871b294fadbfa502
+  changing-roles: 7a3c087c6586e5d6
 title: Lomas
 title_source: c25337055464f8d3
 title_generated: bae5707634249804
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Grupas administratoriem ir arī visas moderatora un pavediena administratora ies
 
 Moderatori nodrošina ikdienas vadīšanu un moderēšanu visā grupā. Viņiem ir **pavediena administratora** piekļuve katrā grupas pavedienā un aptaujā, un viņi vienmēr var sākt diskusijas un aptaujas, paziņot visiem grupā, uzaicināt viesus (ja grupas plāns atbalsta viesus), izveidot birkas, pievienojot tās vienumiem, kā arī izveidot, rediģēt, paslēpt vai dzēst pielāgotas diskusiju un aptauju veidnes — pat tad, ja šīs atļaujas dalībniekiem ir izslēgtas.
 
-Moderatori nevar rediģēt grupas iestatījumus, privātumu, atļaujas, lomas, abonementus, deleģētos balsotājus, balss svarus vai tērzēšanas integrācijas; skatīt dalībnieku e-pasta adreses; atkārtoti nosūtīt gaidošos ielūgumus vai skatīt ielūgumu piegādes vēsturi; eksportēt vai dzēst grupu; mainīt veidņu secību vai paslēpt iebūvētās noklusējuma aptauju veidnes; kā arī pārdēvēt, mainīt krāsu, apvienot vai dzēst kategoriju birkas. Moderatori arī nevar izveidot apakšgrupas, ja vien nav ieslēgta atļauja [Dalībnieki var izveidot apakšgrupas](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), un virsgrupas moderatoriem nav paaugstinātas piekļuves apakšgrupās.
+Moderatori nevar rediģēt grupas iestatījumus, privātumu, atļaujas, lomas, abonementus, deleģētos balsotājus, balss svarus vai tērzēšanas integrācijas; skatīt dalībnieku e-pasta adreses; atkārtoti nosūtīt gaidošos ielūgumus; eksportēt vai dzēst grupu; mainīt veidņu secību vai paslēpt iebūvētās noklusējuma aptauju veidnes; kā arī pārdēvēt, mainīt krāsu, apvienot vai dzēst kategoriju birkas. Moderatori arī nevar izveidot apakšgrupas, ja vien nav ieslēgta atļauja [Dalībnieki var izveidot apakšgrupas](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), un virsgrupas moderatoriem nav paaugstinātas piekļuves apakšgrupās.
 
 Moderatori var atmest, atjaunot vai neatgriezeniski dzēst jebkuru komentāru neaizslēgtā pavedienā. Viņi var rediģēt citas personas komentāru tikai tad, ja ir ieslēgta atļauja [Administratori var rediģēt dalībnieku komentārus](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
@@ -100,6 +102,6 @@ Viesi nekļūst par grupas dalībniekiem, nevar redzēt citus privātus pavedien
 
 ## Dalībnieka lomas maiņa
 
-Lai mainītu kāda lomu, atver cilni **Dalībnieki** grupas lapā, atlasi vienu vai vairākus dalībniekus, noklikšķinot uz viņu avatāriem, un izvēlies **Loma → Administrators**, **Moderators** vai **Dalībnieks**. Grupā ir jāsaglabā vismaz viens grupas administrators.
+Lai mainītu kāda lomu, atver cilni **Dalībnieki** grupas lapā, izvēlies **Darbības** (vai noklikšķini uz dalībnieku avatāriem), atlasi vienu vai vairākus dalībniekus un izvēlies **Loma → Administrators**, **Moderators** vai **Dalībnieks**. Grupā ir jāsaglabā vismaz viens grupas administrators.
 
-Grupas administratori un moderatori var arī atlasīt savu avatāru un atvērt **Loma**, lai pārietu uz zemāku lomu. Neslepenā apakšgrupā virsgrupas administrators, kurš pievienojas apakšgrupai, var atlasīt savu avatāru un izvēlēties **Loma → Administrators**, lai kļūtu par apakšgrupas administratoru.
+Grupas administratori un moderatori var arī atlasīt sevi un atvērt **Loma**, lai pārietu uz zemāku lomu. Neslepenā apakšgrupā virsgrupas administrators, kurš pievienojas apakšgrupai, var atlasīt sevi un izvēlēties **Loma → Administrators**, lai kļūtu par apakšgrupas administratoru.

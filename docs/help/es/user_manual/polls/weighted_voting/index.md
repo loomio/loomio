@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 690e7cad0a0a7613
-  set-members-vote-weights: 9d1a5999e6499888
+  set-members-vote-weights: f12767a63b87715f
   use-weighted-voting-in-a-poll: 06c7ce9e921cec39
   results: 943c010cba409bdc
 title: Votación ponderada
 title_source: 0b971991dfcacbab
 title_generated: 9c00eabb8b2b3ef6
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ La votación ponderada permite que algunos votos cuenten más que otros al asign
 
 ## Establecer los pesos del voto de los miembros
 
-Un admin del grupo puede abrir la página **Integrantes** del grupo y seleccionar **Editar ponderaciones de voto**. Introduce los pesos del voto (`0` o más, con hasta tres decimales) y selecciona **Guardar ponderaciones de voto**. Puedes buscar por nombre o correo electrónico para encontrar a alguien, o seleccionar **Establecer todos los pesos de voto** para dar a todos los miembros el mismo peso del voto.
+Un admin del grupo puede abrir la pestaña **Integrantes** del grupo, seleccionar **Acciones** y elegir **Editar ponderaciones de voto**. Introduce los pesos del voto (`0` o más, con hasta tres decimales) junto a cada miembro y selecciona **Guardar ponderaciones de voto**. Puedes buscar por nombre o correo electrónico para encontrar a alguien, o seleccionar **Establecer todos los pesos de voto** para establecer el peso del voto predeterminado para todas las personas del grupo.
 
 ![Pesos del voto de los miembros del grupo](member-weights.png)
 

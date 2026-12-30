@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 8669a0b8fc91dba5
-  set-members-vote-weights: 852f91e4c5d651e0
+  set-members-vote-weights: 202a0d47deab9edc
   use-weighted-voting-in-a-poll: 6d3a22e7e9984404
   results: f2d8b611735cf9da
 title: Узважанае галасаванне
 title_source: 0b971991dfcacbab
 title_generated: 7070cf50c34a4df5
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ translated:
 
 ## Устанавіць вагі галасоў удзельнікаў групы
 
-Адміністратары групы могуць адкрыць старонку **Удзельнікі** і выбраць **Рэдагаваць вагу галасоў**. Увядзіце вагі галасоў (`0` або больш, да трох знакаў пасля коскі) і выберыце **Захаваць вагу галасоў**. Каб знайсці патрэбнага чалавека, скарыстайцеся пошукам паводле імя або электроннай пошты, або выберыце **Устанавіць вагі ўсіх галасоў**, каб надаць усім удзельнікам групы аднолькавую вагу голасу.
+Адміністратары групы могуць адкрыць укладку **Удзельнікі**, націснуць **Дзеянні** і выбраць **Рэдагаваць вагу галасоў**. Увядзіце вагі галасоў (`0` або больш, да трох знакаў пасля коскі) побач з імёнамі ўдзельнікаў і выберыце **Захаваць вагу галасоў**. Каб знайсці патрэбнага чалавека, скарыстайцеся пошукам паводле імя або электроннай пошты, або выберыце **Устанавіць вагі ўсіх галасоў**, каб устанавіць вагу голасу па змаўчанні для ўсіх у групе.
 
 ![Вагі галасоў удзельнікаў групы](member-weights.png)
 

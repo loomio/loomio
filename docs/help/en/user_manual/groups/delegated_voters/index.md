@@ -6,7 +6,7 @@ Use delegates when everyone in a group should share the same discussion space, b
 
 Use a private subgroup instead when those members also need discussions, files, or a member list that other members should not see.
 
-Only a group admin can assign or remove delegate status. On the **Members** tab of your group page, select one or more members by clicking their avatars, then choose **Make delegate** (or **Remove delegate** to remove the designation).
+Only a group admin can assign or remove delegate status. On the **Members** tab of your group page, select **Actions** (or select members' avatars), choose one or more members, and select **Make delegate** (or **Remove delegate** to remove the designation).
 
 ![Make delegate action in the member selection toolbar](member_make_delegate.png)
 
