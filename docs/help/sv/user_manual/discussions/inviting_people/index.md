@@ -5,26 +5,26 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 6b2af4285082a4ac
   open-invite-people: e8738271c18158d6
   choose-an-audience: 55f41dc7fd7e839a
   check-your-recipients: 0b32c533c3c5e4b1
   invite-by-name-or-email: e93c1eeed0a05ff7
-  guest-access: a9ca2775410ef738
+  guest-access: 0d66f56db3dcb363
   send-invitations-and-notifications: e872e1f7336ccf55
-  manage-thread-members: 036b39907483db20
+  manage-thread-members: baafbd3471e2a4e4
 title: Bjud in deltagare
 title_source: b926eb8921d85971
 title_generated: 50c25b9d25a33d19
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -96,7 +96,7 @@ Gäster kan läsa tråden, inklusive tidigare kommentarer, och skriva kommentare
 
 Gäster får automatiskt en röst i öppna omröstningar som är inställda på att ge röster till nya trådmedlemmar. För andra omröstningar, lägg till dem separat via [Hantera väljare](/en/user_manual/polls/manage_voters).
 
-Gruppadmin kan bjuda in gäster när gruppens abonnemang stöder gäståtkomst. Gruppmedlemmar kan också bjuda in gäster om gruppen tillåter det. Se [Gruppbehörigheter](/en/user_manual/groups/settings/permissions).
+Gruppadmin och moderatorer kan bjuda in gäster när gruppens abonnemang stöder gäståtkomst. Gruppmedlemmar kan också bjuda in gäster när [Medlemmar kan bjuda in gäster](/en/user_manual/groups/settings/permissions#members-can-invite-guests) är aktiverat.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Mottagarna får en notis i Loomio, och leverans via e-post eller push beror på 
 
 Använd **Hitta eller bjud in personer** för att filtrera listan över nuvarande trådmedlemmar. Töm fältet för att visa hela listan igen och använd sidkontrollerna för längre listor. När du väljer mottagare ersätts medlemslistan tillfälligt med inbjudningsmeddelandet tills du skickar inbjudan eller rensar urvalet.
 
-Trådadmin och gruppadmin kan ta bort en gäst genom att öppna trepunktsmenyn (**⋯**) bredvid personens namn och välja **Ta bort från diskussionen**. Gruppmedlemmar behåller sin tillgång genom sitt gruppmedlemskap.
+Gruppadmin, moderatorer och trådadmin kan ta bort en gäst genom att öppna trepunktsmenyn (**⋯**) bredvid personens namn och välja **Ta bort från diskussionen**. Gruppmedlemmar behåller sin tillgång genom sitt gruppmedlemskap.

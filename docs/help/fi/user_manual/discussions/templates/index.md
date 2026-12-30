@@ -1,36 +1,36 @@
 ---
 title: Keskustelumallit
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
 generated:
   introduction: 0c48855c6c3912a5
   how-templates-are-used: bd9e68cf094eb17e
-  choose-who-is-notified-by-default: 63e2704f3726fedf
-  template-settings: 9da0562cf0e8bd54
+  choose-who-is-notified-by-default: d213fbc8f307cc9d
+  template-settings: ea3ea44a39fb1f0e
   example-bottle-trial-review: 5a3bc601bb443716
-  create-a-template: 808f176c2d832720
-  manage-the-template-list: 4d0ccf20ab05a299
+  create-a-template: c31f6b0d5b230e46
+  manage-the-template-list: 94ca01ca07899c14
   share-templates-between-groups: d44cb1020d7fe668
-  let-members-create-templates: 201e1bba154cdd78
+  let-members-create-templates: cc28e856bd0356c4
   templates-for-non-members: 63b9924e5d724e7e
   related: a8de70276572a9a7
-  save-an-existing-discussion-as-a-template: 37560b38aefff719
+  save-an-existing-discussion-as-a-template: 9006167647b72d72
 title_source: 5ac608aa42806d13
 title_generated: 00fbd778c84da62b
 ---
@@ -74,13 +74,13 @@ Loomion valmiissa malleissa, myös **Tyhjä malli** -mallissa, on valittuna **Ka
 
 Keskustelun aloittaja voi aina muuttaa kutsulistaa ennen keskustelun aloittamista. Hän voi poistaa ryhmän, jolloin kukaan ei saa ilmoitusta, tai lisätä sen sijaan tiettyjä ihmisiä. Tämä valinta vaikuttaa vain ilmoituksiin. Ryhmän jäsenet voivat edelleen löytää ja lukea keskustelun ryhmässä riippumatta siitä, kumman vaihtoehdon valitset.
 
-Ryhmä lisätään kutsulistaan vain, jos keskustelun aloittajalla on oikeus ilmoittaa koko ryhmälle. Ylläpitäjät voivat aina tehdä näin. Jäsenet voivat tehdä näin, kun **Jäsenet voivat ilmoittaa kaikille ryhmän jäsenille** on käytössä ryhmän käyttöoikeuksissa.
+Ryhmä lisätään kutsulistaan vain, jos keskustelun aloittajalla on oikeus ilmoittaa koko ryhmälle. Ryhmän ylläpitäjät ja moderaattorit voivat aina tehdä näin. Jäsenet voivat tehdä näin, kun [Jäsenet voivat ilmoittaa kaikille ryhmän jäsenille](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) on käytössä.
 
 <!-- translation-section: template-settings -->
 
 ## Mallin asetukset
 
-Ryhmän ylläpitäjät voivat muokata mallia malliluettelossa sen vieressä olevasta toimintovalikosta. Lomakkeessa on seuraavat asetukset:
+Ryhmän ylläpitäjät ja moderaattorit voivat muokata mallia malliluettelossa sen vieressä olevasta toimintovalikosta. Lomakkeessa on seuraavat asetukset:
 
 ![Regatan rahoituspyyntö -keskustelumallin asetusten lomake](form.png)
 
@@ -96,7 +96,7 @@ Ryhmän ylläpitäjät voivat muokata mallia malliluettelossa sen vieressä olev
 - **Kyselymallit**: tähän prosessiin ehdotettavat kyselyt. Ne näkyvät uuden keskustelun lomakkeessa. Ne näkyvät myös ensimmäisinä, kun joku aloittaa kyselyn keskustelussa. Ne eivät ala automaattisesti.
 - **Vain yksi kysely kerrallaan**: estää uuden kyselyn aloittamisen, kunnes nykyinen kysely on suljettu. Asetus ei ole oletuksena valittuna uusissa malleissa.
 - **Kommentin pituusrajoitus**: valinnainen kommenttien enimmäispituus.
-- **Vain ylläpitäjät voivat lisätä liitteitä**: vain ketjun ylläpitäjät ja ryhmän ylläpitäjät voivat lisätä uusia tiedostoja ja tekstin sekaan upotettuja kuvia tästä mallista aloitettuihin keskusteluihin.
+- **Vain ylläpitäjät voivat lisätä liitteitä**: vain ryhmän ylläpitäjät, moderaattorit ja ketjun ylläpitäjät voivat lisätä uusia tiedostoja ja tekstin sekaan upotettuja kuvia tästä mallista aloitettuihin keskusteluihin.
 
 Käytä oletusotsikkoa vain, jos se pysyy paikkansapitävänä. Muussa tapauksessa kirjoita esimerkki otsikosta, joka ohjaa aloittajaa nimeämään kyseisen arvioinnin, ajanjakson, asiakirjan tai päätöksen.
 
@@ -112,7 +112,7 @@ Tämä toimii mallina, koska tarkoitus ja arvioinnin pohjana oleva aineisto pysy
 
 ## Luo malli
 
-Ryhmän ylläpitäjät voivat valita malliluettelosta **Uusi malli**. Valitse esimerkki Loomion galleriasta tai aloita tyhjästä mallista, muokkaa sitä tarpeisiisi ja tallenna se.
+Ryhmän ylläpitäjät ja moderaattorit voivat valita malliluettelosta **Uusi malli**. Valitse esimerkki Loomion galleriasta tai aloita tyhjästä mallista, muokkaa sitä tarpeisiisi ja tallenna se.
 
 Voit hakea galleriasta tai suodattaa sitä. Esimerkki lisätään ryhmääsi vasta, kun tallennat sen.
 
@@ -122,7 +122,7 @@ Voit hakea galleriasta tai suodattaa sitä. Esimerkki lisätään ryhmääsi vas
 
 Valitse **Tallenna mallina** keskustelun kontekstin alla olevasta toimintovalikosta. Uusi malli säilyttää keskustelun otsikon, kontekstin, tunnisteet ja ketjun asetukset. Lisää mallille alaotsikko, tarkista sisältö ja valitse **Tallenna mallipohja**. Tallennettu malli näkyy ryhmän malliluettelossa.
 
-Ryhmän ylläpitäjät voivat käyttää tätä toimintoa. Myös jäsenet voivat käyttää sitä, kun **Jäsenet voivat luoda malleja** on käytössä. Toiminto on käytettävissä ryhmän keskusteluissa.
+Ryhmän ylläpitäjät ja moderaattorit voivat käyttää tätä toimintoa. Myös jäsenet voivat käyttää sitä, kun [Jäsenet voivat luoda malleja](/en/user_manual/groups/settings/permissions#members-can-create-templates) on käytössä. Toiminto on käytettävissä ryhmän keskusteluissa.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Ryhmän ylläpitäjät voivat käyttää tätä toimintoa. Myös jäsenet voivat
 
 Kun ryhmä luodaan, Loomio lisää joukon ryhmän tyyppiin sopivia malleja. Aluksi näkyvissä ovat vain **Tyhjä malli** ja **Harjoituskeskustelu**. Muut ovat piilotettuina, ja ylläpitäjät voivat tuoda ne näkyviin.
 
-Ryhmän ylläpitäjät voivat mallin vieressä olevasta toimintovalikosta:
+Ryhmän ylläpitäjät ja moderaattorit voivat mallin vieressä olevasta toimintovalikosta:
 
 - muokata sen sisältöä ja asetuksia;
 - piilottaa sen malliluettelosta;
 - tuoda sen näkyviin **Piilotetut mallit** -luettelosta;
-- muuttaa näkyvien mallien järjestystä;
+- muuttaa näkyvien mallien järjestystä (vain ryhmän ylläpitäjät);
 - viedä sen JSON-tiedostona; tai
 - poistaa sen.
 
@@ -153,9 +153,9 @@ Linkit mukautettuihin kyselymalleihin eivät sisälly tiedostoon. Vie ja tuo nä
 
 ## Anna jäsenten luoda malleja
 
-Oletuksena vain ryhmän ylläpitäjät voivat luoda ja muokata malleja. Ylläpitäjä voi ottaa käyttöön asetuksen **Jäsenet voivat luoda malleja** kohdassa **Ryhmäasetukset** → **Käyttöoikeudet**.
+Oletuksena vain ryhmän ylläpitäjät ja moderaattorit voivat luoda ja muokata malleja. Ryhmän ylläpitäjä voi ottaa käyttöön asetuksen [Jäsenet voivat luoda malleja](/en/user_manual/groups/settings/permissions#members-can-create-templates) kohdassa **Ryhmäasetukset** → **Käyttöoikeudet**.
 
-Kun asetus on käytössä, jäsenet voivat luoda keskustelu- ja kyselymalleja sekä muokata luomiaan malleja. Ylläpitäjät voivat muokata kaikkia ryhmän malleja. Jäsenen malli näkyy ryhmän malliluettelossa heti tallentamisen jälkeen, joten sovi nimeämis- ja tarkistuskäytännöistä ennen tämän käyttöoikeuden käyttöönottoa.
+Kun asetus on käytössä, jäsenet voivat luoda keskustelu- ja kyselymalleja sekä hallita luomiaan malleja. Ryhmän ylläpitäjät ja moderaattorit voivat hallita kaikkia ryhmän mukautettuja malleja. Jäsenen malli näkyy ryhmän malliluettelossa heti tallentamisen jälkeen, joten sovi nimeämis- ja tarkistuskäytännöistä ennen tämän käyttöoikeuden käyttöönottoa.
 
 <!-- translation-section: templates-for-non-members -->
 

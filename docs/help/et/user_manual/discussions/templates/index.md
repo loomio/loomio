@@ -2,37 +2,37 @@
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 0f722cb85c9e5f6d
   how-templates-are-used: bd928c224f9c4e00
-  choose-who-is-notified-by-default: c966a952545fadd0
-  template-settings: fbe31a3f2edb22ba
+  choose-who-is-notified-by-default: d8f98742babd71b7
+  template-settings: 7545b159cb355986
   example-bottle-trial-review: b72852f32953611c
-  create-a-template: aa1bce87aaf27bf6
-  save-an-existing-discussion-as-a-template: 43aef9f81c20344c
-  manage-the-template-list: fffe5d59c26b0c99
+  create-a-template: '09e793e9760b36d3'
+  save-an-existing-discussion-as-a-template: 70bf57bb3c591f3e
+  manage-the-template-list: 929994f9becb72ea
   share-templates-between-groups: 89be6f6710dec319
-  let-members-create-templates: ba62f30a72cdd957
+  let-members-create-templates: 498c3205224c438b
   templates-for-non-members: 48f2de6068f9999e
   related: d41fc6905d382477
 title: Arutelumallid
 title_source: 5ac608aa42806d13
 title_generated: 94ae29883d316b97
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,13 +74,13 @@ Loomio sisseehitatud mallid, sealhulgas **Tühi mall**, kasutavad valikut **Kõi
 
 Autor saab enne arutelu alustamist kutsutute nimekirja alati muuta. Ta võib grupi eemaldada, et kedagi ei teavitataks, või lisada selle asemel konkreetsed inimesed. See seade mõjutab ainult teavitusi. Grupi liikmed saavad arutelu grupis ikka üles leida ja lugeda, olenemata sellest, kumma valiku teed.
 
-Grupp lisatakse kutsutute nimekirja ainult siis, kui autoril on luba teavitada kogu gruppi. Administraatorid saavad seda alati teha. Liikmed saavad seda teha siis, kui grupi õigustes on lubatud **Liikmed saavad teavitada kõiki grupis**.
+Grupp lisatakse kutsutute nimekirja ainult siis, kui autoril on luba teavitada kogu gruppi. Grupi administraatorid ja moderaatorid saavad seda alati teha. Liikmed saavad seda teha siis, kui on lubatud [Liikmed saavad teavitada kõiki grupis](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group).
 
 <!-- translation-section: template-settings -->
 
 ## Malli seaded
 
-Grupi administraatorid saavad malli muuta mallide nimekirjas selle kõrval olevast tegevusmenüüst. Vormil on järgmised seaded:
+Grupi administraatorid ja moderaatorid saavad malli muuta mallide nimekirjas selle kõrval olevast tegevusmenüüst. Vormil on järgmised seaded:
 
 ![Regati rahastustaotluse arutelumalli seadete vorm](form.png)
 
@@ -96,7 +96,7 @@ Grupi administraatorid saavad malli muuta mallide nimekirjas selle kõrval oleva
 - **Hääletusmallid**: selle protsessi jaoks soovitatud hääletused. Need on loetletud uue arutelu vormil. Samuti ilmuvad need esimesena, kui keegi alustab arutelus hääletust. Need ei alga automaatselt.
 - **Ainult üks hääletus korraga**: takistab uue hääletuse alustamist enne, kui praegune hääletus on suletud. Uute mallide puhul vaikimisi märkimata.
 - **Kommentaari pikkuse piirang**: valikuline kommentaaride maksimaalne pikkus.
-- **Manuseid saavad lisada ainult administraatorid**: piirab uute failide ja tekstisiseste piltide lisamist sellest mallist alustatud aruteludes ainult lõime administraatoritele ja grupi administraatoritele.
+- **Manuseid saavad lisada ainult administraatorid**: piirab uute failide ja tekstisiseste piltide lisamist sellest mallist alustatud aruteludes ainult grupi administraatoritele, moderaatoritele ja lõime administraatoritele.
 
 Kasuta vaikimisi pealkirja ainult siis, kui see püsib täpsena. Muidu kirjuta näidispealkiri, mis suunab autorit nimetama konkreetse ülevaatuse, perioodi, dokumendi või otsuse.
 
@@ -112,7 +112,7 @@ See toimib mallina hästi, sest eesmärk ja alusandmed püsivad igas tsüklis sa
 
 ## Loo mall
 
-Grupi administraatorid saavad mallide nimekirjast valida **Uus mall**. Vali näidis Loomio galeriist või alusta tühja malliga, kohanda seda ja salvesta.
+Grupi administraatorid ja moderaatorid saavad mallide nimekirjast valida **Uus mall**. Vali näidis Loomio galeriist või alusta tühja malliga, kohanda seda ja salvesta.
 
 Saad galeriist otsida või seda filtreerida. Näidist ei lisata sinu gruppi enne, kui selle salvestad.
 
@@ -122,7 +122,7 @@ Saad galeriist otsida või seda filtreerida. Näidist ei lisata sinu gruppi enne
 
 Vali arutelu konteksti all olevast tegevusmenüüst **Salvesta mallina**. Uus mall säilitab arutelu pealkirja, konteksti, sildid ja lõime seaded. Lisa malli alapealkiri, vaata sisu üle ja vali **Salvesta mall**. Salvestatud mall ilmub grupi mallide nimekirja.
 
-Grupi administraatorid saavad seda tegevust kasutada. Liikmed saavad seda kasutada ka siis, kui on lubatud **Liikmed saavad luua malle**. See tegevus on saadaval grupi arutelude puhul.
+Grupi administraatorid ja moderaatorid saavad seda tegevust kasutada. Liikmed saavad seda kasutada ka siis, kui on lubatud [Liikmed saavad luua malle](/en/user_manual/groups/settings/permissions#members-can-create-templates). See tegevus on saadaval grupi arutelude puhul.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Grupi administraatorid saavad seda tegevust kasutada. Liikmed saavad seda kasuta
 
 Kui grupp luuakse, lisab Loomio selle grupi tüübile sobiva mallide komplekti. Alguses on nähtavad ainult **Tühi mall** ja **Harjutusarutelu**. Ülejäänud on peidetud ja administraatorid saavad need nähtavaks teha.
 
-Grupi administraatorid saavad malli kõrval oleva tegevusmenüü abil:
+Grupi administraatorid ja moderaatorid saavad malli kõrval oleva tegevusmenüü abil:
 
 - muuta selle sisu ja seadeid;
 - peita selle mallide nimekirjast;
 - tuua selle uuesti nähtavale jaotisest **Peidetud mallid**;
-- muuta nähtavate mallide järjekorda;
+- muuta nähtavate mallide järjekorda (ainult grupi administraatorid);
 - eksportida selle JSON-failina; või
 - kustutada selle.
 
@@ -153,9 +153,9 @@ Lingid kohandatud hääletusmallidele ei sisaldu failis. Ekspordi ja impordi nee
 
 ## Luba liikmetel malle luua
 
-Vaikimisi saavad malle luua ja muuta ainult grupi administraatorid. Administraator saab lubada **Liikmed saavad luua malle** jaotises **Grupi seaded** → **Õigused**.
+Vaikimisi saavad malle luua ja muuta ainult grupi administraatorid ja moderaatorid. Grupi administraator saab lubada [Liikmed saavad luua malle](/en/user_manual/groups/settings/permissions#members-can-create-templates) jaotises **Grupi seaded** → **Õigused**.
 
-Kui see on lubatud, saavad liikmed luua arutelu- ja hääletusmalle ning muuta enda loodud malle. Administraatorid saavad muuta kõiki grupi malle. Liikme mall ilmub grupi mallide nimekirja kohe pärast salvestamist, seega leppige enne selle õiguse lubamist kokku nimetamise ja ülevaatamise tavades.
+Kui see on lubatud, saavad liikmed luua arutelu- ja hääletusmalle ning hallata enda loodud malle. Grupi administraatorid ja moderaatorid saavad hallata kõiki grupi kohandatud malle. Liikme mall ilmub grupi mallide nimekirja kohe pärast salvestamist, seega leppige enne selle õiguse lubamist kokku nimetamise ja ülevaatamise tavades.
 
 <!-- translation-section: templates-for-non-members -->
 

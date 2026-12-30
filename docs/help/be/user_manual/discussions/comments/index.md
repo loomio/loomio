@@ -1,10 +1,10 @@
 ---
 title: Каментарыі
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: eb096c279497c189
   reading-comments: 4a69fe6ef3e84a06
@@ -29,10 +29,10 @@ generated:
   translating-comments: fdff0ff42f02c261
   comment-actions: 499556f95102efea
   add-a-comment-to-jump-to: 71315479dda230f9
-  edit-a-comment-and-view-changes: 1750868ad0ee3d0e
+  edit-a-comment-and-view-changes: 0b51321afbe6895f
   copy-a-comment-link: 45b8549fd4d1de8a
   view-notification-history: 36ad6afeb36b24a7
-  discard-restore-or-delete-a-comment: e891287ecca89ab0
+  discard-restore-or-delete-a-comment: 88b9e0c30d457775
 title_source: 355f79f29d7d3c2d
 title_generated: 679e02dd9f48539b
 ---
@@ -128,8 +128,8 @@ title_generated: 679e02dd9f48539b
 
 Вы можаце рэдагаваць каментарый, калі:
 
-- вы напісалі яго і група дазваляе ўдзельнікам рэдагаваць свае каментарыі; або
-- вы маеце правы адміністратара групы і ў раздзеле [Дазволы групы](/en/user_manual/groups/settings/permissions) уключана налада **Адміністратары могуць рэдагаваць каментарыі ўдзельнікаў**.
+- вы напісалі яго і ўключана налада [Удзельнікі могуць рэдагаваць свае каментарыі](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments); або
+- вы маеце правы адміністратара групы, мадэратара або адміністратара тэмы і ўключана налада [Адміністратары могуць рэдагаваць каментарыі ўдзельнікаў](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
 Выберыце **Рэдагаваць** пад каментарыем, каб змяніць яго. Пад адрэдагаванымі каментарыямі паказваецца спасылка **Рэдагавана**; выберыце **Рэдагавана**, каб праглядзець гісторыю змен. Выдалены тэкст вылучаецца чырвоным, а дададзены — зялёным. Loomio захоўвае звесткі пра тое, кім і калі ўнесена кожная змена.
 
@@ -153,7 +153,7 @@ title_generated: 679e02dd9f48539b
 
 ### Адкінуць, аднавіць або выдаліць каментарый
 
-Калі адкінуць каментарый, яго змесціва хаваецца з тэмы, але на яго месцы застаецца пазнака, каб пазней яго можна было аднавіць. Вы можаце адкінуць свае каментарыі праз меню з трыма кропкамі (**⋯**), выбраўшы **Адкінуць**. Адміністратары групы могуць адкінуць любы каментарый.
+Калі адкінуць каментарый, яго змесціва хаваецца з тэмы, але на яго месцы застаецца пазнака, каб пазней яго можна было аднавіць. Вы можаце адкінуць свае каментарыі праз меню з трыма кропкамі (**⋯**), выбраўшы **Адкінуць**. Адміністратары групы, мадэратары і адміністратары тэмы могуць адкінуць любы каментарый.
 
 **Аднавіць каментарый**
 
@@ -163,6 +163,6 @@ title_generated: 679e02dd9f48539b
 
 Выдаленне каментарыя прыбірае яго назаўсёды. Адмяніць гэтае дзеянне немагчыма.
 
-Адміністратары групы могуць выдаліць любы адкінуты каментарый. Удзельнікі могуць назаўсёды выдаляць свае адкінутыя каментарыі, калі ў [дазволах групы](/en/user_manual/groups/settings/permissions) уключана налада **Удзельнікі могуць выдаляць свае ўласныя каментарыі**.
+Адміністратары групы, мадэратары і адміністратары тэмы могуць назаўсёды выдаліць любы адкінуты каментарый, на які няма адказаў. Удзельнікі могуць назаўсёды выдаляць свае адкінутыя каментарыі, калі ўключана налада [Удзельнікі могуць выдаляць свае ўласныя каментарыі](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments).
 
 Адкрыйце меню з трыма кропкамі (**⋯**) у запісе **Элемент выдалены**, выберыце **Выдаліць** і пацвердзіце выдаленне назаўсёды.

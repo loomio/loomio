@@ -1,13 +1,13 @@
 ---
 title: Umfragevorlagen
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: 8e0577ba38d75fe7
-  who-can-manage-templates: be9150cc2531d69d
+  who-can-manage-templates: 192771dddd1002cf
   create-a-poll-template: 9b5594433fc6e4d9
   template-title-subtitle-and-help: 418e2abd0ed5fdc8
   voting-method: 847fbdb7f6e0b110
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: eb17de1d4a458e27
   save-a-poll-as-a-template: 6080834b337cbd13
   start-a-new-template: 62c802370f701f3b
-  configure-the-template: a8f33f17db1445f5
+  configure-the-template: c2210d74ec4601be
   edit-a-default-template: 4d367da1d8c3ac65
 title_source: 114cca246e357304
 title_generated: 2f338bb1d4e6c8b2
@@ -88,7 +88,7 @@ Gib der Vorlage einen Namen und einen Untertitel, die sofort klar machen, wann s
 
 ![Das Formular der Abstimmungsvorlage „Regatta funding motion“ mit Titel, Untertitel, Hilfetext und Abstimmungsart](poll_template_new.png)
 
-Bei eigenständigen Abstimmungen beschränkt **Nur Admins können Anhänge hinzufügen** das Hinzufügen neuer Dateien und eingebetteter Bilder (auch in Stellungnahmen und Antworten) auf Thread-Admins und Gruppen-Admins. Abstimmungen innerhalb eines bestehenden Threads übernehmen dessen Einstellung für Anhänge. Änderungen an einer Vorlage wirken sich nur auf zukünftige Abstimmungen aus.
+Bei eigenständigen Abstimmungen beschränkt **Nur Admins können Anhänge hinzufügen** das Hinzufügen neuer Dateien und eingebetteter Bilder (auch in Stellungnahmen und Antworten) auf Gruppen-Admins, Moderatoren und Thread-Admins. Abstimmungen innerhalb eines bestehenden Threads übernehmen dessen Einstellung für Anhänge. Änderungen an einer Vorlage wirken sich nur auf zukünftige Abstimmungen aus.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Das Bearbeiten, Entfernen oder Löschen einer Vorlage ändert niemals Vorschläg
 
 ### Wer Vorlagen verwalten kann
 
-Gruppen-Admins und Moderatoren können Abstimmungsvorlagen in ihrer Gruppe erstellen und verwalten, während Gruppen-Admins die Sichtbarkeit und Reihenfolge der Standardvorlagen verwalten. Gruppen-Admins können außerdem unter **Gruppen-Einstellungen** → **Berechtigungen** die Einstellung **Mitglieder können Vorlagen erstellen.** aktivieren, damit Mitglieder Vorlagen erstellen und ihre selbst erstellten Vorlagen verwalten können.
+Gruppen-Admins und Moderatoren können Abstimmungsvorlagen in ihrer Gruppe erstellen und verwalten, während Gruppen-Admins die Sichtbarkeit und Reihenfolge der Standardvorlagen verwalten. Gruppen-Admins können außerdem unter **Gruppen-Einstellungen** → **Berechtigungen** die Einstellung [Mitglieder können Vorlagen erstellen](/en/user_manual/groups/settings/permissions#members-can-create-templates) aktivieren, damit Mitglieder Vorlagen erstellen und ihre selbst erstellten Vorlagen verwalten können.

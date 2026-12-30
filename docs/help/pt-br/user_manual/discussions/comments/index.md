@@ -1,10 +1,10 @@
 ---
 title: Comentários
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 127f378d46c533b7
   reading-comments: 3ae9b525560dcde6
@@ -29,10 +29,10 @@ generated:
   translating-comments: 943f88eea061e32f
   comment-actions: b3c280574f0a9d7b
   add-a-comment-to-jump-to: 91ae8603d97b0c96
-  edit-a-comment-and-view-changes: 1693ff0c8c23d229
+  edit-a-comment-and-view-changes: b6709e86d1475a28
   copy-a-comment-link: dfc4825aecd2e02c
   view-notification-history: 3426e4845cf6d948
-  discard-restore-or-delete-a-comment: d50be6beebc1f791
+  discard-restore-or-delete-a-comment: 39f1ee5440f47749
 title_source: 355f79f29d7d3c2d
 title_generated: 485067ce7d940f97
 ---
@@ -128,8 +128,8 @@ Selecione **Remova da linha do tempo** para remover o item de **Pular para**.
 
 Você pode editar um comentário quando:
 
-- você o escreveu e o grupo permite que os membros editem seus próprios comentários; ou
-- você é admin do grupo e a opção **Os administradores podem editar os comentários dos membros** está ativada em [Permissões do grupo](/en/user_manual/groups/settings/permissions).
+- você o escreveu e a opção [Os membros podem editar seus próprios comentários](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) está ativada; ou
+- você é admin do grupo, moderador ou admin da conversa e a opção [Os administradores podem editar os comentários dos membros](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) está ativada.
 
 Selecione **Editar** abaixo de um comentário para atualizá-lo. Os comentários editados exibem um link **Editado** abaixo deles; selecione **Editado** para ver o histórico de revisões. Os destaques em vermelho mostram o texto removido e os destaques em verde mostram o texto adicionado. O Loomio registra quem fez cada edição e quando.
 
@@ -153,7 +153,7 @@ Abra o menu de três pontos (**⋯**) ao lado de um comentário e selecione **Hi
 
 ### Descartar, restaurar ou excluir um comentário
 
-Descartar um comentário oculta seu conteúdo na conversa, mas deixa um marcador para que ele possa ser restaurado depois. Você pode descartar seus próprios comentários pelo menu de três pontos (**⋯**), selecionando **Descartar**. Os admins do grupo podem descartar qualquer comentário.
+Descartar um comentário oculta seu conteúdo na conversa, mas deixa um marcador para que ele possa ser restaurado depois. Você pode descartar seus próprios comentários pelo menu de três pontos (**⋯**), selecionando **Descartar**. Admins do grupo, moderadores e admins da conversa podem descartar qualquer comentário.
 
 **Restaurar um comentário**
 
@@ -163,6 +163,6 @@ Um comentário descartado aparece como **Item removido**. Abra o menu de três p
 
 Excluir um comentário remove-o permanentemente, e essa ação não pode ser desfeita.
 
-Os admins do grupo podem excluir qualquer comentário descartado. Os membros podem excluir permanentemente seus próprios comentários descartados quando **Os membros podem excluir seus próprios comentários** estiver ativado em [Permissões do grupo](/en/user_manual/groups/settings/permissions).
+Admins do grupo, moderadores e admins da conversa podem excluir permanentemente qualquer comentário descartado que não tenha respostas. Os membros podem excluir permanentemente seus próprios comentários descartados quando [Os membros podem excluir seus próprios comentários](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) estiver ativado.
 
 Abra o menu de três pontos (**⋯**) de um item com o rótulo **Item removido**, selecione **Deletar** e confirme a exclusão permanente.

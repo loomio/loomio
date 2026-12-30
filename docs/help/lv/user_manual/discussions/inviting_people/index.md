@@ -5,26 +5,26 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 64511cf079f9c562
   open-invite-people: fdf67494c7026465
   choose-an-audience: 4360f062086dcbbc
   check-your-recipients: 9b938e1ce23d98f6
   invite-by-name-or-email: 71869faa9cdfc72c
-  guest-access: 7aeaf931b44c1d05
+  guest-access: b9b3d69d8e0b96d3
   send-invitations-and-notifications: 19fd858d316861d6
-  manage-thread-members: 9517958c9178774e
+  manage-thread-members: 0d2ca5ef61ffeefa
 title: Cilvēku ielūgšana
 title_source: b926eb8921d85971
 title_generated: 7494603b24c59e11
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -96,7 +96,7 @@ Viesi var lasīt pavedienu, tostarp agrākos komentārus, kā arī publicēt kom
 
 Viesi automātiski saņem balsi atvērtās aptaujās, kurās ir iestatīts piešķirt balsis jauniem pavediena dalībniekiem. Citām aptaujām pievieno viņus atsevišķi sadaļā [Balsotāju pārvaldība](/en/user_manual/polls/manage_voters).
 
-Grupas administratori var ielūgt viesus, ja grupas plāns atbalsta viesu piekļuvi. Arī grupas dalībnieki var ielūgt viesus, ja grupa to atļauj. Skati [Grupas atļaujas](/en/user_manual/groups/settings/permissions).
+Grupas administratori un moderatori var ielūgt viesus, ja grupas plāns atbalsta viesu piekļuvi. Arī grupas dalībnieki var ielūgt viesus, ja ir ieslēgts iestatījums [Dalībnieki var ielūgt viesus](/en/user_manual/groups/settings/permissions#members-can-invite-guests).
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Atver **Paziņots** pavediena sānjoslā, lai redzētu, kam tika paziņots un va
 
 Izmanto **Atrast vai uzaicināt cilvēkus**, lai filtrētu pašreizējo pavediena dalībnieku sarakstu. Notīri lauku, lai atkal redzētu visu sarakstu, un garākiem sarakstiem izmanto lapošanas vadīklas. Saņēmēju izvēle īslaicīgi aizstāj dalībnieku sarakstu ar ielūguma ziņojumu, līdz nosūti vai notīri izvēli.
 
-Pavediena administratori un grupas administratori var izņemt viesi, atverot trīs punktu izvēlni (**⋯**) blakus viņa vārdam un izvēloties **Izņemt no diskusijas**. Grupas dalībnieki saglabā piekļuvi, pamatojoties uz dalību grupā.
+Grupas administratori, moderatori un pavediena administratori var izņemt viesi, atverot trīs punktu izvēlni (**⋯**) blakus viņa vārdam un izvēloties **Izņemt no diskusijas**. Grupas dalībnieki saglabā piekļuvi, pamatojoties uz dalību grupā.

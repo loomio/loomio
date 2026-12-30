@@ -2,37 +2,37 @@
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 71cc0ad2b820e7aa
   how-templates-are-used: d833ba3b95619b72
-  choose-who-is-notified-by-default: ac27e3464d802607
-  template-settings: fc8a84d61e8cbc8f
+  choose-who-is-notified-by-default: c68639a55788dabb
+  template-settings: 13c3ae88594fdeff
   example-bottle-trial-review: cb5ec904c5f48057
-  create-a-template: 5be95215aa594edf
-  save-an-existing-discussion-as-a-template: 5215262cab071434
-  manage-the-template-list: 0ff4a9da0ae22a75
+  create-a-template: c3980fcd7e4c2199
+  save-an-existing-discussion-as-a-template: b0bfee9ac6f825e1
+  manage-the-template-list: f47b0076201b646f
   share-templates-between-groups: c409b13df03b866d
-  let-members-create-templates: 7b4570f72590c046
+  let-members-create-templates: 2e6889775418b863
   templates-for-non-members: b7076ddfe7ad5569
   related: 3911c16b04fd8577
 title: Diskusjonsmaler
 title_source: 5ac608aa42806d13
 title_generated: f00894d287f36c4e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,13 +74,13 @@ Loomios innebygde maler, inkludert **Tom mal**, bruker **Alle i gruppen**. Hvis 
 
 Forfatteren kan alltid endre invitasjonslisten før diskusjonen startes. Forfatteren kan fjerne gruppen slik at ingen varsles, eller legge til bestemte personer i stedet. Denne innstillingen påvirker bare varsler. Gruppemedlemmene kan fortsatt finne og lese diskusjonen i gruppen, uansett hvilket alternativ du velger.
 
-Gruppen legges bare til i invitasjonslisten når forfatteren har tillatelse til å varsle hele gruppen. Gruppeadministratorer kan alltid gjøre dette. Medlemmer kan gjøre det når **Medlemmer kan varsle alle i gruppen** er aktivert i gruppens tillatelser.
+Gruppen legges bare til i invitasjonslisten når forfatteren har tillatelse til å varsle hele gruppen. Gruppeadministratorer og moderatorer kan alltid gjøre dette. Medlemmer kan gjøre det når [Medlemmer kan varsle alle i gruppen](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) er aktivert.
 
 <!-- translation-section: template-settings -->
 
 ## Malinnstillinger
 
-Gruppeadministratorer kan redigere en mal fra handlingsmenyen ved siden av den i mallisten. Skjemaet har disse innstillingene:
+Gruppeadministratorer og moderatorer kan redigere en mal fra handlingsmenyen ved siden av den i mallisten. Skjemaet har disse innstillingene:
 
 ![Skjema for malinnstillinger for Søknad om regattastøtte](form.png)
 
@@ -96,7 +96,7 @@ Gruppeadministratorer kan redigere en mal fra handlingsmenyen ved siden av den i
 - **Avstemningsmaler**: Avstemninger som foreslås for denne prosessen. De vises i skjemaet for en ny diskusjon. De vises også først når noen starter en avstemning i diskusjonen. De starter ikke automatisk.
 - **Bare én avstemning om gangen**: Hindre at en ny avstemning startes før den gjeldende avstemningen er lukket. Ikke avkrysset som standard for nye maler.
 - **Maksimal kommentarlengde**: En valgfri maksimal lengde for kommentarer.
-- **Bare administratorer kan legge til vedlegg**: Begrens hvem som kan legge til nye filer og bilder i teksten, til trådadministratorer og gruppeadministratorer i diskusjoner som startes fra denne malen.
+- **Bare administratorer kan legge til vedlegg**: Begrens hvem som kan legge til nye filer og bilder i teksten, til gruppeadministratorer, moderatorer og trådadministratorer i diskusjoner som startes fra denne malen.
 
 Bruk bare en standardtittel når den vil fortsette å være dekkende. Skriv ellers en eksempeltittel som oppfordrer forfatteren til å navngi den konkrete gjennomgangen, perioden, dokumentet eller beslutningen.
 
@@ -112,7 +112,7 @@ Dette fungerer som en mal fordi formålet og vurderingsgrunnlaget er det samme i
 
 ## Lag en mal
 
-Gruppeadministratorer kan velge **Ny mal** fra mallisten. Velg et eksempel fra Loomios galleri eller start med en tom mal, tilpass den og lagre den.
+Gruppeadministratorer og moderatorer kan velge **Ny mal** fra mallisten. Velg et eksempel fra Loomios galleri eller start med en tom mal, tilpass den og lagre den.
 
 Du kan søke i eller filtrere galleriet. Et eksempel legges ikke til i gruppen din før du lagrer det.
 
@@ -122,7 +122,7 @@ Du kan søke i eller filtrere galleriet. Et eksempel legges ikke til i gruppen d
 
 Velg **Lagre som mal** fra handlingsmenyen under konteksten i en diskusjon. Den nye malen beholder diskusjonens tittel, kontekst, tagger og trådinnstillinger. Legg til en undertittel for malen, gå gjennom innholdet og velg **Lagre mal**. Den lagrede malen vises i gruppens malliste.
 
-Gruppeadministratorer kan bruke denne handlingen. Medlemmer kan også bruke den når **Medlemmer kan opprette maler** er aktivert. Handlingen er tilgjengelig for diskusjoner i en gruppe.
+Gruppeadministratorer og moderatorer kan bruke denne handlingen. Medlemmer kan også bruke den når [Medlemmer kan opprette maler](/en/user_manual/groups/settings/permissions#members-can-create-templates) er aktivert. Handlingen er tilgjengelig for diskusjoner i en gruppe.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Gruppeadministratorer kan bruke denne handlingen. Medlemmer kan også bruke den 
 
 Når en gruppe opprettes, legger Loomio til et sett med maler som passer til gruppetypen. Bare **Tom mal** og **Øvingsdiskusjon** er synlige i starten. De andre er skjult, og gruppeadministratorer kan gjøre dem synlige.
 
-Gruppeadministratorer kan bruke handlingsmenyen ved siden av en mal til å:
+Gruppeadministratorer og moderatorer kan bruke handlingsmenyen ved siden av en mal til å:
 
 - redigere innholdet og innstillingene;
 - skjule den fra mallisten;
 - gjøre den synlig fra **Skjulte maler**;
-- endre rekkefølgen på synlige maler;
+- endre rekkefølgen på synlige maler (bare gruppeadministratorer);
 - eksportere den som en JSON-fil; eller
 - slette den.
 
@@ -153,9 +153,9 @@ Lenker til egendefinerte avstemningsmaler er ikke inkludert i filen. Eksporter o
 
 ## La medlemmer opprette maler
 
-Som standard kan bare gruppeadministratorer opprette og redigere maler. En gruppeadministrator kan aktivere **Medlemmer kan opprette maler** under **Gruppeinnstillinger** → **Tillatelser**.
+Som standard kan bare gruppeadministratorer og moderatorer opprette og redigere maler. En gruppeadministrator kan aktivere [Medlemmer kan opprette maler](/en/user_manual/groups/settings/permissions#members-can-create-templates) under **Gruppeinnstillinger** → **Tillatelser**.
 
-Når dette er aktivert, kan medlemmer opprette diskusjonsmaler og avstemningsmaler og redigere malene de selv har opprettet. Gruppeadministratorer kan redigere alle malene i gruppen. Et medlems mal vises i gruppens malliste så snart den er lagret, så bli enige om navngivning og rutiner for gjennomgang før du aktiverer denne tillatelsen.
+Når dette er aktivert, kan medlemmer opprette diskusjonsmaler og avstemningsmaler og administrere malene de selv har opprettet. Gruppeadministratorer og moderatorer kan administrere alle egendefinerte maler i gruppen. Et medlems mal vises i gruppens malliste så snart den er lagret, så bli enige om navngivning og rutiner for gjennomgang før du aktiverer denne tillatelsen.
 
 <!-- translation-section: templates-for-non-members -->
 

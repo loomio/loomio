@@ -1,10 +1,10 @@
 ---
 title: Beállítások
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: ad5113c6a8b3308f
   delete: 057ff5c9fb9b6c29
   save-bookmark: accae8fb3809ff17
-  save-as-template: 13e0bb860b114c59
+  save-as-template: 40c9e9b8832bfe90
   editing-settings-before-voting-opens: 6fd554df4fb0e439
   step-1-details: ca73690a50dce372
   poll-settings: 3095db27541bb044
@@ -276,7 +276,7 @@ Válaszd a **Szerkesztés** lehetőséget (piszkozat szavazásoknál a művelets
 
 Válaszd ki a **Mentés sablonként** menüpontot, hogy újra felhasználhasd a szavazás tartalmát, szavazási lehetőségeit, magyarázatait és beállításait. Ellenőrizd az előre kitöltött űrlapot, adj nevet és alcímet a sablonnak, majd válaszd ki a **Sablon mentése** gombot. A csoport tagjai ezután kiválaszthatják a sablont, amikor új szavazást indítanak.
 
-A csoportadminok menthetnek sablonokat. A tagok is menthetnek sablonokat, ha a csoport jogosultsági beállításaiban engedélyezve van az **A tagok sablonokat hozhatnak létre** beállítás. Részletekért lásd a [Szavazási sablonok](/en/user_manual/polls/poll_templates) oldalt.
+A csoportadminok és moderátorok menthetnek sablonokat. A tagok is menthetnek sablonokat, ha engedélyezve van az [A tagok sablonokat hozhatnak létre](/en/user_manual/groups/settings/permissions#members-can-create-templates) beállítás. Részletekért lásd a [Szavazási sablonok](/en/user_manual/polls/poll_templates) oldalt.
 
 <!-- translation-section: notification-history -->
 

@@ -1,13 +1,13 @@
 ---
-title: Tagok
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Tagok meghívása és kezelése
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -16,14 +16,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: e5b384d31d61b65c
-  removing-members: 2b7e0797e34ff2b7
+  introduction: 85da8dfad6830dc0
+  removing-members: ec7dd6c53ce5ac7a
   leaving-group: fa589159c5d36d1c
   set-title: b911800b92a82bb9
   member-email-addresses: '058cf4b3edaf8ca4'
@@ -32,13 +32,13 @@ generated:
   invite-people-to-subgroups: 734e5326cfcad214
   share-a-link-to-your-group: 10bb3eb512bc8249
   request-to-join-group: 0f49b187e3e27387
-  review-membership-requests: 0b586ded8a276a39
+  review-membership-requests: 1ed8575c4b75573a
   managing-invitations: bf4b868a0fe353f7
   invitation-notification-history: 04faeb3f9d095821
   re-send-invitations: 8fdfee77c2280018
   cancelling-invitations: fcefeff51b2e3366
-title_source: 1044a4c056d0d685
-title_generated: 0c05a64f651106c0
+title_source: cd83b406c47bdccf
+title_generated: 17433c3ca1cef90c
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ title_generated: 0c05a64f651106c0
 
 A csoportod oldalán található **Tagok** fülön tekintheted meg és keresheted a taglistát, hívhatsz meg új embereket, nézheted át a csatlakozási kérelmeket, és kezelheted a tagságot.
 
-- **[Szerepek és jogosultságok](/en/user_manual/groups/settings/permissions):** Válassz ki egy vagy több tagot a **Tagok** fülön, és a **Szerep** lehetőséggel rendelj hozzájuk **Admin**, **Moderátor** vagy **Tag** szerepet, valamint hasonlítsd össze, mit tehetnek az egyes szerepek.
+- **[Csoportszerepek](/en/user_manual/groups/roles):** Válassz ki egy vagy több tagot a **Tagok** fülön, és a **Szerep** lehetőséggel rendelj hozzájuk **Admin**, **Moderátor** vagy **Tag** szerepet, valamint hasonlítsd össze, mit tehetnek az egyes szerepek.
+- **[Csoportjogosultságok](/en/user_manual/groups/settings/permissions):** Szabályozd, ki hívhat meg tagokat, bírálhat el csatlakozási kérelmeket, valamint hozhat létre vagy kezelhet csoporttartalmakat.
 - **[Delegált szavazók](/en/user_manual/groups/delegated_voters):** Jelölj meg tagokat delegáltként, hogy szavazói körként meghívhatók legyenek.
 - **[Súlyozott szavazás](/en/user_manual/polls/weighted_voting):** A **Szavazati súlyok szerkesztése** lehetőséggel állíts be alapértelmezett szavazati súlyokat a tagoknak.
 
@@ -108,7 +109,7 @@ A [Csoport adatvédelme](/en/user_manual/groups/settings/privacy#how-people-join
 
 ### Tagsági kérelmek elbírálása
 
-A csoport adminjai és a tagok hozzáadására jogosult tagok a **Tagok** fül **Tagsági kérelmek** részében nézhetik át a kérelmeket. Válassz ki egy vagy több függőben lévő kérelmet a műveleti eszköztár megnyitásához (vagy használd a lista feletti kijelölés gombot).
+A csoport adminjai – valamint a [Ki hívhat meg tagokat és hagyhat jóvá kérelmeket](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) beállítás alapján jogosult moderátorok és tagok – a **Tagok** fül **Tagsági kérelmek** részében bírálhatják el a kérelmeket. Válassz ki egy vagy több függőben lévő kérelmet a műveleti eszköztár megnyitásához (vagy használd a lista feletti kijelölés gombot).
 
 ![Tagsági kérelmek panelje, amely kiemeli az Érvényesítés, Visszautasítás és Figyelmen kívül hagyás eszköztárat](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ A **Tagok** fülön e-mail-cím alapján is kereshetsz tagokat, hogy megtaláld 
 
 ## Tagok eltávolítása
 
-A csoport adminjai bárkit eltávolíthatnak a csoportból. Azok a moderátorok, akiknek van jogosultságuk tagok meghívására és csatlakozási kérelmek jóváhagyására, szintén eltávolíthatják a sima tagokat és visszavonhatják a függőben lévő meghívókat, de csoportadminokat és moderátorokat csak a csoport adminjai távolíthatnak el.
+A csoport adminjai bárkit eltávolíthatnak a csoportból. A [Ki hívhat meg tagokat és hagyhat jóvá kérelmeket](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) beállítás alapján jogosult moderátorok szintén eltávolíthatják a sima tagokat és visszavonhatják a függőben lévő meghívókat, de csoportadminokat és moderátorokat csak a csoport adminjai távolíthatnak el.
 
 Egy vagy több személy eltávolításához válaszd ki a profilképüket a **Tagok** fülön, és válaszd az **Eltávolítás** lehetőséget. Alcsoportokkal rendelkező szülőcsoportban elfogadott tagokat is kijelölhetsz, és a **Hozzáadás alcsoporthoz** lehetőséggel egyszerre adhatod hozzá őket egy alcsoporthoz.
 

@@ -89,8 +89,8 @@ Select **Remove from timeline** to remove the item from **Jump to**.
 
 You can edit a comment when:
 
-- you wrote it and the group allows members to edit their own comments; or
-- you are a group admin and **Admins can edit members' comments** is enabled in [Group permissions](/en/user_manual/groups/settings/permissions).
+- you wrote it and [Members can edit their own comments](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) is enabled; or
+- you are a group admin, moderator, or thread admin and [Admins can edit members' comments](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) is enabled.
 
 Select **Edit** below a comment to update it. Edited comments show an **Edited** link below them; select **Edited** to view the revision history. Red highlights show removed text, and green highlights show added text. Loomio records who made each edit and when.
 
@@ -114,7 +114,7 @@ Open the three-dot menu (**⋯**) beside a comment and select **Notification his
 
 ### Discard, restore, or delete a comment
 
-Discarding a comment hides its content from the thread while leaving a placeholder so it can be restored later. You can discard your own comments from the three-dot menu (**⋯**) by selecting **Discard**. Group admins can discard any comment.
+Discarding a comment hides its content from the thread while leaving a placeholder so it can be restored later. You can discard your own comments from the three-dot menu (**⋯**) by selecting **Discard**. Group admins, moderators, and thread admins can discard any comment.
 
 **Restore a comment**
 
@@ -124,6 +124,6 @@ A discarded comment appears as **Item removed**. Open its three-dot menu (**⋯*
 
 Deleting a comment removes it permanently and cannot be undone.
 
-Group admins can delete any discarded comment. Members can permanently delete their own discarded comments when **Members can delete their own comments** is enabled in [Group permissions](/en/user_manual/groups/settings/permissions).
+Group admins, moderators, and thread admins can permanently delete any discarded comment that has no replies. Members can permanently delete their own discarded comments when [Members can delete their own comments](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) is enabled.
 
 Open the three-dot menu (**⋯**) on an **Item removed** entry, select **Delete**, and confirm the permanent deletion.

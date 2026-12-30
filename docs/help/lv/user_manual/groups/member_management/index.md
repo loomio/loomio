@@ -1,7 +1,7 @@
 ---
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -10,14 +10,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 8b1e888eaed75da7
-  removing-members: d39ffa3c68d6f746
+  introduction: 99f207f54cfb9497
+  removing-members: e3d39743ccfe1999
   leaving-group: 3b521a417e144434
   set-title: 953acd77055cc983
   member-email-addresses: 50654a13513386df
@@ -26,19 +26,19 @@ generated:
   invite-people-to-subgroups: '4181288960196695'
   share-a-link-to-your-group: 3303c558fe0e45a4
   request-to-join-group: 61a0b5d721010d8c
-  review-membership-requests: 90887d794a54ea3a
+  review-membership-requests: 93c38330bac99325
   managing-invitations: c51e486b0e2df8c9
   invitation-notification-history: b9cfc6cc79b6715a
   re-send-invitations: e455739383f66c5f
   cancelling-invitations: b66220d1a6caee06
-title: Dalībnieki
-title_source: 1044a4c056d0d685
-title_generated: ff093d401dc76da3
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Dalībnieku uzaicināšana un pārvaldība
+title_source: cd83b406c47bdccf
+title_generated: 97ede907c93c2c66
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ translated:
 
 Grupas lapas cilnē **Dalībnieki** vari skatīt un meklēt dalībnieku sarakstu, uzaicināt jaunus cilvēkus, pārskatīt pievienošanās pieprasījumus un pārvaldīt dalību.
 
-- **[Lomas un atļaujas](/en/user_manual/groups/settings/permissions):** Cilnē **Dalībnieki** atlasi vienu vai vairākus dalībniekus un izmanto **Loma**, lai piešķirtu **Administrators**, **Moderators** vai **Dalībnieks**, un salīdzini, ko katra loma var darīt.
+- **[Grupas lomas](/en/user_manual/groups/roles):** Cilnē **Dalībnieki** atlasi vienu vai vairākus dalībniekus un izmanto **Loma**, lai piešķirtu **Administrators**, **Moderators** vai **Dalībnieks**, un salīdzini, ko katra loma var darīt.
+- **[Grupas atļaujas](/en/user_manual/groups/settings/permissions):** Pārvaldi, kurš var uzaicināt dalībniekus, pārskatīt pievienošanās pieprasījumus un izveidot vai pārvaldīt grupas saturu.
 - **[Deleģētie balsotāji](/en/user_manual/groups/delegated_voters):** Atzīmē dalībniekus kā delegātus, lai viņus varētu uzaicināt kā balsošanas auditoriju.
 - **[Svērtā balsošana](/en/user_manual/polls/weighted_voting):** Izmanto **Rediģēt balsu svarus**, lai iestatītu noklusējuma balsu svarus dalībniekiem.
 
@@ -108,7 +109,7 @@ Sadaļā [Grupas privātums](/en/user_manual/groups/settings/privacy#how-people-
 
 ### Dalības pieprasījumu pārskatīšana
 
-Grupas administratori un dalībnieki, kuriem ir atļauja pievienot dalībniekus, var pārskatīt pieprasījumus cilnes **Dalībnieki** sadaļā **Dalības pieprasījumi**. Atlasi vienu vai vairākus gaidošos pieprasījumus, lai atvērtu darbību rīkjoslu (vai izmanto atlases pogu virs saraksta).
+Grupas administratori — un moderatori vai dalībnieki, kuriem tas ir atļauts sadaļā [Kas var uzaicināt dalībniekus un apstiprināt pieprasījumus](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — var pārskatīt pieprasījumus cilnes **Dalībnieki** sadaļā **Dalības pieprasījumi**. Atlasi vienu vai vairākus gaidošos pieprasījumus, lai atvērtu darbību rīkjoslu (vai izmanto atlases pogu virs saraksta).
 
 ![Dalības pieprasījumu panelis ar izceltu rīkjoslu Apstiprināt, Noraidīt un Ignorēt](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ Cilnē **Dalībnieki** vari arī meklēt dalībniekus pēc e-pasta adreses, lai 
 
 ## Dalībnieku izņemšana
 
-Grupas administratori var izņemt no grupas jebkuru dalībnieku. Moderatori, kuriem ir atļauja uzaicināt dalībniekus un apstiprināt pievienošanās pieprasījumus, var arī izņemt parastos dalībniekus un atcelt neapstiprinātos ielūgumus, taču tikai grupas administratori var izņemt grupas administratorus vai moderatorus.
+Grupas administratori var izņemt no grupas jebkuru dalībnieku. Moderatori, kuriem ir atļauja sadaļā [Kas var uzaicināt dalībniekus un apstiprināt pieprasījumus](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests), var arī izņemt parastos dalībniekus un atcelt neapstiprinātos ielūgumus, taču tikai grupas administratori var izņemt grupas administratorus vai moderatorus.
 
 Lai izņemtu vienu vai vairākus cilvēkus, cilnē **Dalībnieki** atlasi viņu avatārus un izvēlies **Noņemt**. Pamatgrupā ar apakšgrupām vari arī atlasīt apstiprinātos dalībniekus un izvēlēties **Pievienot apakšgrupai**, lai pievienotu viņus apakšgrupai kopā.
 

@@ -1,36 +1,36 @@
 ---
 title: Beszélgetési sablonok
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
 generated:
   introduction: 7e9723081f24e3e2
   how-templates-are-used: d785610586cd5e83
-  choose-who-is-notified-by-default: 1b0e12b9476d1584
-  template-settings: 94b155a460eeb067
+  choose-who-is-notified-by-default: bdea35e0ab9d00cd
+  template-settings: 607d58126611c5eb
   example-bottle-trial-review: 2819b142b0ed0133
-  create-a-template: 3c66eeee67cfb821
-  manage-the-template-list: 59c330c041d44cc6
+  create-a-template: 7d35485f7ab7b9ba
+  manage-the-template-list: a1237839daf2c777
   share-templates-between-groups: cbf0ef07f239a2bd
-  let-members-create-templates: 1758e3b5a9e5c568
+  let-members-create-templates: 57ec17c296c08531
   templates-for-non-members: 5508f8208a742556
   related: ddf6006b7540f500
-  save-an-existing-discussion-as-a-template: 00f4cc0d074358ea
+  save-an-existing-discussion-as-a-template: 5287ced17703caf3
 title_source: 5ac608aa42806d13
 title_generated: b1d1b8868cc08b68
 ---
@@ -74,13 +74,13 @@ A Loomio beépített sablonjai, köztük az **Üres sablon**, a **Mindenki a cso
 
 A szerző a beszélgetés indítása előtt mindig módosíthatja a meghívottak listáját. Eltávolíthatja a csoportot, hogy senki se kapjon értesítést, vagy helyette hozzáadhat konkrét személyeket. Ez a beállítás csak az értesítésekre hat. A csoport tagjai bármelyik lehetőséget választod, továbbra is megtalálhatják és elolvashatják a beszélgetést a csoportban.
 
-A csoport csak akkor kerül a meghívottak listájára, ha a szerző jogosult az egész csoport értesítésére. Az adminok ezt mindig megtehetik. A tagok akkor tehetik meg, ha a csoport engedélyei között be van kapcsolva az **A tagok mindenkit értesíthetnek a csoportban** beállítás.
+A csoport csak akkor kerül a meghívottak listájára, ha a szerző jogosult az egész csoport értesítésére. A csoport adminjai és moderátorai ezt mindig megtehetik. A tagok akkor tehetik meg, ha [A tagok mindenkit értesíthetnek a csoportban](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) beállítás be van kapcsolva.
 
 <!-- translation-section: template-settings -->
 
 ## A sablon beállításai
 
-A csoport adminjai a sablonlistában a sablon melletti műveleti menüből szerkeszthetik a sablont. Az űrlapon a következő beállítások találhatók:
+A csoport adminjai és moderátorai a sablonlistában a sablon melletti műveleti menüből szerkeszthetik a sablont. Az űrlapon a következő beállítások találhatók:
 
 ![A Regatta-finanszírozási kérelem beszélgetési sablonjának beállítási űrlapja](form.png)
 
@@ -96,7 +96,7 @@ A csoport adminjai a sablonlistában a sablon melletti műveleti menüből szerk
 - **Szavazási sablonok**: az ehhez a folyamathoz javasolt szavazások. Az új beszélgetés űrlapján jelennek meg. Akkor is ezek jelennek meg először, amikor valaki szavazást indít a beszélgetésben. Nem indulnak el automatikusan.
 - **Egyszerre csak egy szavazás**: megakadályozza újabb szavazás indítását, amíg az aktuális szavazás le nem zárult. Új sablonoknál alapértelmezés szerint nincs bejelölve.
 - **Hozzászóláshossz-korlát**: a hozzászólások választható maximális hossza.
-- **Csak adminok adhatnak hozzá mellékletet**: az ebből a sablonból indított beszélgetésekben csak a szál adminjai és a csoport adminjai adhatnak hozzá új fájlokat és szövegbe ágyazott képeket.
+- **Csak adminok adhatnak hozzá mellékletet**: az ebből a sablonból indított beszélgetésekben csak a csoport adminjai, a moderátorok és a szál adminjai adhatnak hozzá új fájlokat és szövegbe ágyazott képeket.
 
 Csak akkor használj alapértelmezett címet, ha az minden alkalommal pontos marad. Egyébként írj olyan példacímet, amely arra ösztönzi a szerzőt, hogy nevezze meg az adott értékelést, időszakot, dokumentumot vagy döntést.
 
@@ -112,7 +112,7 @@ Ez azért működik sablonként, mert a cél és az értékelés alapjául szolg
 
 ## Hozz létre sablont
 
-A csoport adminjai a sablonlistában kiválaszthatják az **Új sablon** lehetőséget. Válassz egy példát a Loomio galériájából, vagy kezdj egy üres sablonnal, majd alakítsd az igényeidhez, és mentsd el.
+A csoport adminjai és moderátorai a sablonlistában kiválaszthatják az **Új sablon** lehetőséget. Válassz egy példát a Loomio galériájából, vagy kezdj egy üres sablonnal, majd alakítsd az igényeidhez, és mentsd el.
 
 A galériában kereshetsz és szűrhetsz. Egy példa csak akkor kerül a csoportodba, amikor elmented.
 
@@ -122,7 +122,7 @@ A galériában kereshetsz és szűrhetsz. Egy példa csak akkor kerül a csoport
 
 Válaszd ki a **Mentés sablonként** lehetőséget a beszélgetés leírása alatti műveleti menüből. Az új sablon megőrzi a beszélgetés címét, leírását, címkéit és a szál beállításait. Adj meg egy alcímet a sablonhoz, ellenőrizd a tartalmát, majd válaszd ki a **Sablon mentése** lehetőséget. Az elmentett sablon megjelenik a csoport sablonlistájában.
 
-Ezt a műveletet a csoport adminjai használhatják. A tagok is használhatják, ha **A tagok sablonokat hozhatnak létre** engedély be van kapcsolva. A művelet a csoportban lévő beszélgetéseknél érhető el.
+Ezt a műveletet a csoport adminjai és moderátorai használhatják. A tagok is használhatják, ha [A tagok sablonokat hozhatnak létre](/en/user_manual/groups/settings/permissions#members-can-create-templates) engedély be van kapcsolva. A művelet a csoportban lévő beszélgetéseknél érhető el.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Ezt a műveletet a csoport adminjai használhatják. A tagok is használhatják,
 
 Egy csoport létrehozásakor a Loomio a csoport típusához illő sablonokat ad hozzá. Kezdetben csak az **Üres sablon** és a **Gyakorlati megbeszélés** látható. A többi rejtett, és az adminok megjeleníthetik őket.
 
-A csoport adminjai a sablon melletti műveleti menüben:
+A csoport adminjai és moderátorai a sablon melletti műveleti menüben:
 
 - szerkeszthetik a tartalmát és a beállításait;
 - elrejthetik a sablonlistából;
 - újra megjeleníthetik a **Rejtett sablonok** közül;
-- átrendezhetik a látható sablonok sorrendjét;
+- átrendezhetik a látható sablonok sorrendjét (csak a csoport adminjai);
 - exportálhatják JSON-fájlként; vagy
 - törölhetik.
 
@@ -153,9 +153,9 @@ Az egyéni szavazási sablonokra mutató hivatkozások nem kerülnek bele a fáj
 
 ## Engedélyezd a tagoknak a sablonok létrehozását
 
-Alapértelmezés szerint csak a csoport adminjai hozhatnak létre és szerkeszthetnek sablonokat. Egy admin bekapcsolhatja az **A tagok sablonokat hozhatnak létre** beállítást a **Csoport beállítások** → **Engedélyek** alatt.
+Alapértelmezés szerint csak a csoport adminjai és moderátorai hozhatnak létre és szerkeszthetnek sablonokat. Egy csoportadmin bekapcsolhatja [A tagok sablonokat hozhatnak létre](/en/user_manual/groups/settings/permissions#members-can-create-templates) beállítást a **Csoport beállítások** → **Engedélyek** alatt.
 
-Ha ez be van kapcsolva, a tagok beszélgetési és szavazási sablonokat hozhatnak létre, és szerkeszthetik az általuk létrehozott sablonokat. Az adminok a csoport minden sablonját szerkeszthetik. Egy tag sablonja a mentés után megjelenik a csoport sablonlistájában, ezért az engedély bekapcsolása előtt állapodjatok meg az elnevezés és az ellenőrzés módjában.
+Ha ez be van kapcsolva, a tagok beszélgetési és szavazási sablonokat hozhatnak létre, és kezelhetik az általuk létrehozott sablonokat. A csoport adminjai és moderátorai a csoport bármely egyéni sablonját kezelhetik. Egy tag sablonja a mentés után megjelenik a csoport sablonlistájában, ezért az engedély bekapcsolása előtt állapodjatok meg az elnevezés és az ellenőrzés módjában.
 
 <!-- translation-section: templates-for-non-members -->
 

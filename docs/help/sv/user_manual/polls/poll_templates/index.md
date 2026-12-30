@@ -5,35 +5,35 @@ sections:
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
   edit-a-default-template: '055408064ba78e41'
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
   example-title-details-and-tags: 593ed99e29c34990
   response-options: 6385d94edae805b2
   duration-and-settings: ef808a63ad199637
   manage-the-template-list: c24f258c750fcfed
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
 generated:
   introduction: 5c45f05cf1da638c
   create-a-poll-template: 0f45a7ad047a2629
   save-a-poll-as-a-template: 38c9291963bed67c
   start-a-new-template: 350de357a7ac04d5
   edit-a-default-template: 63f088a34fbc654b
-  configure-the-template: b32f7ec7155f206b
+  configure-the-template: 5758dd3fc86c7653
   template-title-subtitle-and-help: 01aab5f33aad5549
   voting-method: 3ad5ff6010050ce2
   example-title-details-and-tags: a793ba8e11ad172a
   response-options: 915a333ff4c79f61
   duration-and-settings: f23e9b7164c8b8de
   manage-the-template-list: 9f3107dec6062a63
-  who-can-manage-templates: adea920a7dfaea62
+  who-can-manage-templates: 5dd5b3d4f434dcd8
 title: Omröstningsmallar
 title_source: 114cca246e357304
 title_generated: 31e8655901d220f4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 needs_review:
   duration-and-settings: use "kvorum" instead of "quorum" for "quorum"
@@ -90,7 +90,7 @@ Ge mallen ett namn och en underrubrik som gör det tydligt när den ska väljas.
 
 ![Formuläret för omröstningsmallen Regatta funding motion med titel, underrubrik, hjälptext och röstningsmetod](poll_template_new.png)
 
-För fristående omröstningar innebär **Bara admin kan lägga till bilagor** att endast trådadmin och gruppadmin kan lägga till nya filer och infogade bilder (även i röstsvar och svar). Omröstningar i en befintlig tråd följer trådens inställning för bilagor. Ändringar i en mall påverkar bara framtida omröstningar.
+För fristående omröstningar innebär **Bara admin kan lägga till bilagor** att endast gruppadmin, moderatorer och trådadmin kan lägga till nya filer och infogade bilder (även i röstsvar och svar). Omröstningar i en befintlig tråd följer trådens inställning för bilagor. Ändringar i en mall påverkar bara framtida omröstningar.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -170,4 +170,4 @@ Att redigera, ta bort eller radera en mall ändrar aldrig förslag eller omröst
 
 ### Vem kan hantera mallar
 
-Gruppadmin och moderatorer kan skapa och hantera omröstningsmallar i sin grupp, medan gruppadmin hanterar synlighet och ordning för standardmallar. Gruppadmin kan också aktivera **Medlemmar kan skapa mallar** under **Gruppinställningar** → **Behörigheter** så att medlemmar kan skapa mallar och hantera dem som de själva har skapat.
+Gruppadmin och moderatorer kan skapa och hantera omröstningsmallar i sin grupp, medan gruppadmin hanterar synlighet och ordning för standardmallar. Gruppadmin kan också aktivera [Medlemmar kan skapa mallar](/en/user_manual/groups/settings/permissions#members-can-create-templates) under **Gruppinställningar** → **Behörigheter** så att medlemmar kan skapa mallar och hantera dem som de själva har skapat.

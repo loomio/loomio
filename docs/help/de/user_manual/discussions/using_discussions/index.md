@@ -1,10 +1,10 @@
 ---
 title: Threads verwenden
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,10 +16,10 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 4f36516c8e5cef17
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  thread-settings-and-display: e61dd99c32d53f96
+  thread-settings-and-display: 0bcb189d028248a4
   pin-or-unpin-a-thread: 1552f7bc52cddac9
   move-a-thread: c4cccf5d107e33c6
   lock-or-unlock-a-thread: a176946bd11047ef
@@ -35,10 +35,10 @@ generated:
   invite-people: f579b659a5f98d42
   seen-by: df054730824254aa
   notified: 9186210682e6fe1b
-  actions: ad740ce3795b6041
+  actions: 75586367989c6ba5
   print: 580c7e4ca786ef20
   markdown: 4a6c0515c85282d0
-  thread-settings-and-display: 8366c4381ea5e81d
+  thread-settings-and-display: 3aba92734c20933c
   pin-or-unpin-a-thread: 95c307392e54e615
   move-a-thread: 4bebe75ba94bb16f
   lock-or-unlock-a-thread: 292631a7433a70ab
@@ -151,7 +151,7 @@ Wähle **Leute einladen** in der rechten Seitenleiste, um Personen einzuladen od
 
 ## Thread-Einstellungen
 
-Thread-Admins und Gruppen-Admins können **Thread-Einstellungen** auswählen, um die Anordnung von Antworten und weitere Diskussionsoptionen einzustellen.
+Gruppen-Admins, Moderatoren und Thread-Admins können **Thread-Einstellungen** auswählen, um die Anordnung von Antworten und weitere Diskussionsoptionen einzustellen.
 
 ![Thread-Einstellungen mit Layout, Abstimmungsbegrenzungen, Berechtigungen für Anhänge und einer Begrenzung der Kommentarlänge](thread_layout_options.png)
 
@@ -167,13 +167,13 @@ Wenn diese Einstellung aktiviert ist, kann niemand eine weitere Abstimmung start
 
 ### Nur Admins können Anhänge hinzufügen
 
-Aktiviere diese Einstellung, damit im gesamten Thread nur Thread-Admins und Gruppen-Admins neue Dateien und Bilder im Text hinzufügen können. Das gilt auch für Antworten auf Abstimmungen und Antworten per E-Mail. Vorhandene Anhänge bleiben verfügbar, und Teilnehmende können weiterhin ihren Text bearbeiten oder Anhänge entfernen.
+Aktiviere diese Einstellung, damit im gesamten Thread nur Gruppen-Admins, Moderatoren und Thread-Admins neue Dateien und Bilder im Text hinzufügen können. Das gilt auch für Antworten auf Abstimmungen und Antworten per E-Mail. Vorhandene Anhänge bleiben verfügbar, und Teilnehmende können weiterhin ihren Text bearbeiten oder Anhänge entfernen.
 
 Diskussions- und Abstimmungsvorlagen können diese Einstellung für neue Threads vorgeben. Siehe [Diskussionsvorlagen](/en/user_manual/discussions/templates) und [Abstimmungsvorlagen](/en/user_manual/polls/poll_templates).
 
 ### Begrenzung der Kommentarlänge
 
-Lege eine maximale Zeichenzahl pro Kommentar fest, um Antworten kurz zu halten. Lass das Feld leer, wenn du keine Begrenzung möchtest. Die Begrenzung gilt für alle, auch für Gruppen-Admins und Thread-Admins.
+Lege eine maximale Zeichenzahl pro Kommentar fest, um Antworten kurz zu halten. Lass das Feld leer, wenn du keine Begrenzung möchtest. Die Begrenzung gilt für alle, auch für Gruppen-Admins, Moderatoren und Thread-Admins.
 
 <!-- translation-section: actions -->
 
@@ -181,7 +181,7 @@ Lege eine maximale Zeichenzahl pro Kommentar fest, um Antworten kurz zu halten. 
 
 Die rechte Seitenleiste enthält Aktionen für den gesamten Thread. Du kannst auch in jeder **Threads**-Liste Aktionen für einen oder mehrere Threads ausführen, indem du den Avatar der Person, die den Thread erstellt hat (oder das Abstimmungssymbol), auswählst, um Kontrollkästchen und die Symbolleiste für Mehrfachaktionen einzublenden. Wenn du alle Threads auf der Seite auswählst, kannst du die Auswahl auf alle passenden Threads unter den aktuellen Filtern ausweiten, und die meisten Aktionen bieten in der Bestätigungsmeldung eine Schaltfläche **Rückgängig**.
 
-Die angezeigten Aktionen hängen von deinen Berechtigungen ab. Gruppen-Admins können Threads verwalten, und die Gruppeneinstellungen können auch Mitgliedern bestimmte Verwaltungsaktionen erlauben. Siehe [Gruppenberechtigungen](/en/user_manual/groups/settings/permissions).
+Die angezeigten Aktionen hängen von deiner Rolle und deinen Berechtigungen ab. Gruppen-Admins, Moderatoren und Thread-Admins können Threads verwalten, und die Gruppeneinstellungen legen fest, was Mitglieder bearbeiten oder mit Schlagwörtern versehen können. Siehe [Gruppenrollen](/en/user_manual/groups/roles) und [Gruppenberechtigungen](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

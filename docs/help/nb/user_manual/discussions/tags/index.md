@@ -1,8 +1,8 @@
 ---
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   template-tags: 3ddcc6c204aa843f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
@@ -11,8 +11,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: 18a11bd1eba0d2c8
-  apply-tags: 5036aa3b9eeb95db
-  create-tags: 74457d5c51ddb83d
+  apply-tags: 6727aa107675a5a5
+  create-tags: 58897783fa2430be
   template-tags: 84fba01b373f8f8b
   edit-tags: 1261e310df7cfb40
   edit-tag-in-thread-or-poll: 367ef7df98b50f11
@@ -22,11 +22,11 @@ generated:
 title: Kategoritagger
 title_source: c86f6830bf302394
 title_generated: c5f94381ff2d2ed5
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -45,7 +45,7 @@ På **Alle grupper** eller en gruppeside velger du **Tagger** over listen over t
 
 ## Legg til tagger
 
-Du kan legge til tagger på dine egne diskusjoner, avstemninger, konklusjoner og kommentarer. Gruppeadminer, trådadminer og personer med tillatelse til å redigere diskusjonens kontekst kan legge til tagger på alle elementer i en ulåst tråd. I direktetråder kan alle deltakere legge til tagger på alle elementer.
+Du kan legge til tagger på dine egne diskusjoner, avstemninger, konklusjoner og kommentarer. Gruppeadminer, moderatorer, trådadminer og personer med tillatelse til å redigere diskusjonens kontekst kan legge til tagger på alle elementer i en ulåst tråd. I direktetråder kan alle deltakere legge til tagger på alle elementer.
 
 Når du starter en tråd eller avstemning, velger du feltet **Tagger** og én eller flere tagger. Begynn å skrive for å filtrere listen. Velg en tagg på nytt, eller velg **×** på taggen, for å fjerne den.
 
@@ -56,8 +56,8 @@ Når du starter en tråd eller avstemning, velger du feltet **Tagger** og én el
 Hvem som kan opprette tagger, avhenger av roller og tillatelser i gruppen:
 
 - **Adminer i hovedgruppen** kan alltid opprette tagger for hovedgruppen og undergruppene.
-- **Adminer i undergrupper** kan opprette tagger når de legger til tagger på innhold i undergruppen sin.
-- **Gruppemedlemmer** som kan legge til tagger på innhold, kan også opprette tagger når **Medlemmer kan lage tagger** er aktivert (aktivert som standard). Hvis en gruppeadmin deaktiverer dette, kan medlemmer bare bruke eksisterende tagger i organisasjonen og standardtagger fra maler i den gruppen.
+- **Adminer i undergrupper og moderatorer** kan opprette tagger når de legger til tagger på innhold i gruppen sin.
+- **Gruppemedlemmer** som kan legge til tagger på innhold, kan også opprette tagger når [Medlemmer kan lage tagger](/en/user_manual/groups/settings/permissions#members-can-create-tags) er aktivert (aktivert som standard). Hvis en gruppeadmin deaktiverer dette, kan medlemmer bare bruke eksisterende tagger i organisasjonen og standardtagger fra maler i den gruppen.
 
 For å opprette en tagg når du starter en tråd eller avstemning, skriver du navnet i feltet **Tagger** og trykker på Enter.
 

@@ -1,13 +1,13 @@
 ---
-title: メンバー
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: メンバーの招待と管理
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -16,14 +16,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 863ca2d3de815658
-  removing-members: '0557269d50213243'
+  introduction: 32b7829d1b69c0ec
+  removing-members: 1003b926ccda1205
   leaving-group: 0f9b092d4e29cf5c
   set-title: 628347fef9c2d4e2
   member-email-addresses: 273daa8c6d54a2e2
@@ -32,13 +32,13 @@ generated:
   invite-people-to-subgroups: 89673b820c0c9425
   share-a-link-to-your-group: d36f54ee8f24da8e
   request-to-join-group: 00e1b390ab12654f
-  review-membership-requests: 82658ee916051375
+  review-membership-requests: 72c288b85f6ad851
   managing-invitations: 9ad0b74e6c4dea99
   invitation-notification-history: 4abb7bb46c342596
   re-send-invitations: 6968e49b966180df
   cancelling-invitations: 4b73f26550a81df3
-title_source: 1044a4c056d0d685
-title_generated: 3857b0fa5dfd1478
+title_source: cd83b406c47bdccf
+title_generated: 05f3bf4cad16eef4
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ title_generated: 3857b0fa5dfd1478
 
 グループページの**メンバー**タブでは、メンバー一覧の表示や検索、新しいメンバーの招待、参加申請の確認、メンバーシップの管理ができます。
 
-- **[役割と権限](/en/user_manual/groups/settings/permissions):** **メンバー**タブで1人以上のメンバーを選択し、**役割**を使用して**管理者**、**モデレーター**、または**メンバー**を割り当て、各役割でできることを比較できます。
+- **[グループの役割](/en/user_manual/groups/roles):** **メンバー**タブで1人以上のメンバーを選択し、**役割**を使用して**管理者**、**モデレーター**、または**メンバー**を割り当て、各役割でできることを比較できます。
+- **[グループの権限](/en/user_manual/groups/settings/permissions):** メンバーの招待、参加申請の確認、グループ内のコンテンツの作成や管理を行える人を設定します。
 - **[代理投票者](/en/user_manual/groups/delegated_voters):** メンバーを代理人に指定すると、投票の対象者として招待できるようになります。
 - **[加重投票](/en/user_manual/polls/weighted_voting):** **投票の重みを編集する**を使用して、メンバーのデフォルトの票の重みを設定します。
 
@@ -108,7 +109,7 @@ title_generated: 3857b0fa5dfd1478
 
 ### 参加申請を確認する
 
-グループ管理者およびメンバーを追加する権限を持つメンバーは、**メンバー**タブの**参加申請**から申請を確認できます。保留中の申請を1件以上選択すると、操作ツールバーが開きます（またはリストの上にある選択ボタンを使用します）。
+グループ管理者、および[メンバーの招待と申請の承認を行える人](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)で許可されたモデレーターやメンバーは、**メンバー**タブの**参加申請**から申請を確認できます。保留中の申請を1件以上選択すると、操作ツールバーが開きます（またはリストの上にある選択ボタンを使用します）。
 
 ![承認、衰退、拒否のツールバーが強調表示された参加申請パネル](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ title_generated: 3857b0fa5dfd1478
 
 ## メンバーの削除
 
-グループ管理者は、誰でもグループから削除できます。メンバーの招待と参加申請の承認権限を持つモデレーターも、一般メンバーを削除したり保留中の招待をキャンセルしたりできますが、グループ管理者やモデレーターを削除できるのはグループ管理者だけです。
+グループ管理者は、誰でもグループから削除できます。[メンバーの招待と申請の承認を行える人](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)で権限を与えられたモデレーターも、一般メンバーを削除したり保留中の招待をキャンセルしたりできますが、グループ管理者やモデレーターを削除できるのはグループ管理者だけです。
 
 1人以上のメンバーを削除するには、**メンバー**タブで対象のアバターを選択し、**削除**を選びます。サブグループがある親グループでは、参加済みのメンバーを選択して**サブグループに追加**を選ぶことで、まとめてサブグループに追加することもできます。
 

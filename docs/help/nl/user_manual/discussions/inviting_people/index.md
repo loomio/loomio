@@ -5,25 +5,25 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 70b6d281c7e313e5
   open-invite-people: 2cb6771b959e316f
   choose-an-audience: 0ed35712431ef099
   check-your-recipients: 7c92af3d6c023c65
   invite-by-name-or-email: d2b06b9f54189785
-  guest-access: d71a10473174585e
+  guest-access: 03dc791a8ced3e7c
   send-invitations-and-notifications: b6c9ca5d6c32af32
-  manage-thread-members: 8d0bb1beadfa9348
+  manage-thread-members: fd5fe7c5d98c7d4a
 title: Mensen uitnodigen
 title_source: b926eb8921d85971
 title_generated: 5cf9fd03683405f5
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ Gasten kunnen de thread lezen, inclusief eerdere reacties, en reacties en antwoo
 
 Gasten krijgen automatisch een stem in open peilingen die zijn ingesteld om nieuwe threadleden een stem te geven. Voor andere peilingen voeg je hen apart toe via [Kiezers beheren](/en/user_manual/polls/manage_voters).
 
-Groepsadmins kunnen gasten uitnodigen als het abonnement van de groep gasttoegang ondersteunt. Groepsleden kunnen ook gasten uitnodigen als de groep dit toestaat. Zie [Groepsrechten](/en/user_manual/groups/settings/permissions).
+Groepsadmins en moderators kunnen gasten uitnodigen als het abonnement van de groep gasttoegang ondersteunt. Groepsleden kunnen ook gasten uitnodigen wanneer [Leden kunnen gasten uitnodigen](/en/user_manual/groups/settings/permissions#members-can-invite-guests) is ingeschakeld.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Open **Gemeld** in de zijbalk van de thread om te zien wie een melding heeft ont
 
 Gebruik **Zoek of nodig mensen uit** om de lijst met huidige threadleden te filteren. Maak het veld leeg om de volledige lijst weer te tonen en gebruik de paginaknoppen om door langere lijsten te bladeren. Als je ontvangers selecteert, wordt de ledenlijst tijdelijk vervangen door het uitnodigingsbericht totdat je de uitnodiging verstuurt of de selectie wist.
 
-Threadadmins en groepsadmins kunnen een gast verwijderen door het menu met drie puntjes (**⋯**) naast de naam te openen en **Verwijderen uit discussie** te selecteren. Groepsleden behouden toegang via hun groepslidmaatschap.
+Groepsadmins, moderators en threadadmins kunnen een gast verwijderen door het menu met drie puntjes (**⋯**) naast de naam te openen en **Verwijderen uit discussie** te selecteren. Groepsleden behouden toegang via hun groepslidmaatschap.

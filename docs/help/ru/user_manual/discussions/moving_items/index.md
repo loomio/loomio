@@ -1,14 +1,14 @@
 ---
 title: Перемещение элементов между темами
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: 1dec137deff709e4
+  introduction: 7e5901ba392f0dc0
 title_source: d5f8d27c1ae21eb0
 title_generated: 2a02d576c6ceb20a
 ---
@@ -19,7 +19,7 @@ title_generated: 2a02d576c6ceb20a
 
 Перемещайте комментарии или опросы, если разговор относится к другой ветке, одно обсуждение разделилось на несколько тем или вы хотите объединить связанные ветки.
 
-Администраторы группы могут перемещать элементы. Участники группы также могут перемещать элементы, если в [разрешениях группы](/en/user_manual/groups/settings/permissions) включена настройка **Участники могут управлять обсуждениями и комментариями.**
+Администраторы группы, модераторы и [администраторы ветки](/en/user_manual/groups/roles#thread-admin) могут перемещать элементы между ветками, которыми они управляют. См. [Роли в группе](/en/user_manual/groups/roles).
 
 1. Откройте меню с тремя точками (**⋯**) у элемента и выберите **Переместить элемент**.
 

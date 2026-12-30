@@ -1,7 +1,7 @@
 ---
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -10,14 +10,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: f0b1b91e6022b0f6
-  removing-members: d08815ed1e83dcfb
+  introduction: da77bce8791cdf8d
+  removing-members: ad9f29058bd2c3b4
   leaving-group: 7ce569c7c57e81e6
   set-title: d07ab60c61ce80df
   member-email-addresses: e5feda46fbca3996
@@ -26,19 +26,19 @@ generated:
   invite-people-to-subgroups: 78f3d160467ef4be
   share-a-link-to-your-group: ad4b84af0b4b4b15
   request-to-join-group: 2138abc4536a9f6e
-  review-membership-requests: 8073300432f6e188
+  review-membership-requests: 39edc78dcae6df18
   managing-invitations: b5c115a29c5a86c5
   invitation-notification-history: 6c487a5ca4cdd4d5
   re-send-invitations: bbddc04baa854628
   cancelling-invitations: b89bc88b3fec20c6
-title: Členové
-title_source: 1044a4c056d0d685
-title_generated: e2b5ba23e5724c63
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Zvání a správa členů
+title_source: cd83b406c47bdccf
+title_generated: ac5c9d6054261723
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ translated:
 
 Na kartě **Členové** na stránce své skupiny můžeš zobrazit a prohledávat seznam členů, zvát nové lidi, posuzovat žádosti o přijetí a spravovat členství.
 
-- **[Role a oprávnění](/en/user_manual/groups/settings/permissions):** Vyber jednoho nebo více členů na kartě **Členové**, pomocí možnosti **Role** jim přiděl roli **Správce**, **Moderátor** nebo **Člen** a porovnej, co jednotlivé role mohou dělat.
+- **[Role ve skupině](/en/user_manual/groups/roles):** Vyber jednoho nebo více členů na kartě **Členové**, pomocí možnosti **Role** jim přiděl roli **Správce**, **Moderátor** nebo **Člen** a porovnej, co jednotlivé role mohou dělat.
+- **[Oprávnění skupiny](/en/user_manual/groups/settings/permissions):** Urči, kdo může zvát členy, posuzovat žádosti o přijetí a vytvářet nebo spravovat obsah skupiny.
 - **[Delegovaní hlasující](/en/user_manual/groups/delegated_voters):** Označ členy jako delegáty, aby je bylo možné pozvat jako hlasující skupinu.
 - **[Vážené hlasování](/en/user_manual/polls/weighted_voting):** Pomocí **Upravit váhy hlasů** nastav výchozí váhy hlasů pro členy.
 
@@ -108,7 +109,7 @@ V části [Soukromí skupiny](/en/user_manual/groups/settings/privacy#how-people
 
 ### Posuzování žádostí o členství
 
-Správci skupiny a členové s oprávněním přidávat členy mohou žádosti posuzovat v části **Žádosti o členství** na kartě **Členové**. Vyber jednu nebo více čekajících žádostí pro otevření panelu akcí (nebo použij tlačítko výběru nad seznamem).
+Správci skupiny – a moderátoři nebo členové s oprávněním v nastavení [Kdo může zvát členy a schvalovat žádosti](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – mohou žádosti posuzovat v části **Žádosti o členství** na kartě **Členové**. Vyber jednu nebo více čekajících žádostí pro otevření panelu akcí (nebo použij tlačítko výběru nad seznamem).
 
 ![Panel žádostí o členství se zvýrazněným panelem akcí Schválit, Zamítnout a Ignorovat](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ Na kartě **Členové** můžeš také vyhledávat členy podle e-mailové adres
 
 ## Odebírání členů
 
-Správci skupiny mohou ze skupiny odebrat kohokoli. Moderátoři, kteří mají oprávnění zvát členy a schvalovat žádosti o přijetí, mohou také odebírat běžné členy a rušit nevyřízené pozvánky, ale správce skupiny nebo moderátory mohou odebrat pouze správci skupiny.
+Správci skupiny mohou ze skupiny odebrat kohokoli. Moderátoři, kteří mají oprávnění v nastavení [Kdo může zvát členy a schvalovat žádosti](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests), mohou také odebírat běžné členy a rušit nevyřízené pozvánky, ale správce skupiny nebo moderátory mohou odebrat pouze správci skupiny.
 
 Chceš-li odebrat jednu nebo více osob, vyber jejich avatary na kartě **Členové** a zvol **Odebrat**. V nadřazené skupině s podskupinami můžeš také vybrat přijaté členy a zvolit **Přidat do podskupiny**, čímž je společně přidáš do podskupiny.
 

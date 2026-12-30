@@ -1,13 +1,13 @@
 ---
 title: 投票テンプレート
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: 9d710eff2dbbd66a
-  who-can-manage-templates: 87ed0ae550deef04
+  who-can-manage-templates: 7e5d67673ecb7187
   create-a-poll-template: 4231b06a60e5dd40
   template-title-subtitle-and-help: 8379918b5eac4e78
   voting-method: 8afcaae0e06df9a2
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: bb0f5fbeb7d61b8b
   save-a-poll-as-a-template: 999d016ad66f28f4
   start-a-new-template: 14b1eece6ae2c6f8
-  configure-the-template: c14a8e8777b9ecc5
+  configure-the-template: b59423968da20db4
   edit-a-default-template: ccb5edaba6ee18c6
 title_source: 114cca246e357304
 title_generated: 9112f2db22c72b79
@@ -88,7 +88,7 @@ Loomioのすべてのアンケートは、投票者の招待、リマインダ�
 
 ![タイトル、サブタイトル、ヘルプテキスト、投票方法が表示された「Regatta funding motion」アンケートテンプレートのフォーム](poll_template_new.png)
 
-単独のアンケートでは、**管理者のみ添付ファイルを追加できます**を有効にすると、回答や返信も含め、新しいファイルや本文中の画像を追加できるのはスレッド管理者とグループ管理者に限られます。既存のスレッド内のアンケートには、そのスレッドの添付ファイル設定が適用されます。テンプレートの変更は、今後開始するアンケートにのみ適用されます。
+単独のアンケートでは、**管理者のみ添付ファイルを追加できます**を有効にすると、回答や返信も含め、新しいファイルや本文中の画像を追加できるのはグループ管理者、モデレーター、スレッド管理者に限られます。既存のスレッド内のアンケートには、そのスレッドの添付ファイル設定が適用されます。テンプレートの変更は、今後開始するアンケートにのみ適用されます。
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Loomioのすべてのアンケートは、投票者の招待、リマインダ�
 
 ### テンプレートを管理できる人
 
-グループ管理者とモデレーターはグループ内のアンケートテンプレートを作成・管理でき、グループ管理者は既定テンプレートの表示と並び順も管理できます。また、グループ管理者が**グループ設定** → **権限**で**メンバーはテンプレートを作成できます**を有効にすると、メンバーもテンプレートを作成し、自分が作成したテンプレートを管理できるようになります。
+グループ管理者とモデレーターはグループ内のアンケートテンプレートを作成・管理でき、グループ管理者は既定テンプレートの表示と並び順も管理できます。また、グループ管理者が**グループ設定** → **権限**で[メンバーはテンプレートを作成できます](/en/user_manual/groups/settings/permissions#members-can-create-templates)を有効にすると、メンバーもテンプレートを作成し、自分が作成したテンプレートを管理できるようになります。

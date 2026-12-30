@@ -99,7 +99,7 @@ Select **Invite people** in the right sidebar to invite people or notify them ab
 
 ## Thread settings
 
-Thread admins and group admins can select **Thread settings** to control how replies are arranged and set other discussion options.
+Group admins, moderators, and thread admins can select **Thread settings** to control how replies are arranged and set other discussion options.
 
 ![Thread settings with layout, poll limits, attachment permissions, and a comment length limit](thread_layout_options.png)
 
@@ -115,13 +115,13 @@ When checked, no one can start another poll until the current poll closes. This 
 
 ### Only admins can add attachments
 
-Enable this setting to limit new files and inline images to thread admins and group admins throughout the thread, including poll responses and email replies. Existing attachments stay available, and participants can still edit their text or remove attachments.
+Enable this setting to limit new files and inline images to group admins, moderators, and thread admins throughout the thread, including poll responses and email replies. Existing attachments stay available, and participants can still edit their text or remove attachments.
 
 Discussion and poll templates can set this for new threads. See [Discussion templates](/en/user_manual/discussions/templates) and [Poll templates](/en/user_manual/polls/poll_templates).
 
 ### Comment length limit
 
-Set a maximum number of characters per comment to keep replies concise. Leave it blank for no limit. The limit applies to everyone, including group admins and thread admins.
+Set a maximum number of characters per comment to keep replies concise. Leave it blank for no limit. The limit applies to everyone, including group admins, moderators, and thread admins.
 
 <!-- translation-section: actions -->
 
@@ -129,7 +129,7 @@ Set a maximum number of characters per comment to keep replies concise. Leave it
 
 The right sidebar lists actions for the whole thread. You can also act on one or more threads from any **Threads** list by selecting a thread's author avatar (or poll icon) to reveal checkboxes and the batch action toolbar. Selecting every thread on the page lets you extend the selection to all matching threads under the current filters, and most actions offer an **Undo** button in the confirmation message.
 
-The actions you see depend on your permissions. Group admins can manage threads, and group settings may allow members to use some management actions. See [Group permissions](/en/user_manual/groups/settings/permissions).
+The actions you see depend on your role and permissions. Group admins, moderators, and thread admins can manage threads, and group settings control what members can edit or tag. See [Group roles](/en/user_manual/groups/roles) and [Group permissions](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

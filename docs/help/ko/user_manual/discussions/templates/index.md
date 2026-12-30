@@ -2,37 +2,37 @@
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 0f7b70c35a21c274
   how-templates-are-used: 858efedbc7d8fcd5
-  choose-who-is-notified-by-default: 00f6bd41035d03cf
-  template-settings: c1975c9dd77ddf41
+  choose-who-is-notified-by-default: fc1d66425949268b
+  template-settings: 91e0a2b3dfe554cb
   example-bottle-trial-review: 3331418f366267e9
-  create-a-template: 2adcbb291a9b94f1
-  save-an-existing-discussion-as-a-template: 1ace6bf6a490dfd4
-  manage-the-template-list: 34f2c2f60f630edb
+  create-a-template: 5e442fb20e84d5cb
+  save-an-existing-discussion-as-a-template: f2a65c40d45a3881
+  manage-the-template-list: d08f74ce59f7e70c
   share-templates-between-groups: 858b01cf538ff39e
-  let-members-create-templates: 8f5175c452969bac
+  let-members-create-templates: 4ef4b9146c4381a4
   templates-for-non-members: eed022f09ec34cf1
   related: 5a1176737f498624
 title: 토론 템플릿
 title_source: 5ac608aa42806d13
 title_generated: 3c5f510b96ab0888
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,13 +74,13 @@ translated:
 
 작성자는 토론을 시작하기 전에 언제든지 초대 목록을 변경할 수 있습니다. 그룹을 제거해 아무에게도 알리지 않거나, 특정 사람을 추가할 수 있습니다. 이 설정은 알림에만 영향을 줍니다. 어떤 선택지를 선택하든 그룹 멤버는 그룹에서 토론을 찾아 읽을 수 있습니다.
 
-작성자에게 그룹 전체에 알릴 권한이 있을 때만 초대 목록에 그룹이 추가됩니다. 그룹 관리자는 항상 이 권한이 있습니다. 멤버는 그룹 권한에서 **멤버가 그룹 전체에 알릴 수 있습니다**가 활성화되어 있을 때 이 권한이 있습니다.
+작성자에게 그룹 전체에 알릴 권한이 있을 때만 초대 목록에 그룹이 추가됩니다. 그룹 관리자와 모더레이터는 항상 이 권한이 있습니다. 멤버는 [멤버가 그룹 전체에 알릴 수 있습니다](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group)가 활성화되어 있을 때 이 권한이 있습니다.
 
 <!-- translation-section: template-settings -->
 
 ## 템플릿 설정
 
-그룹 관리자는 템플릿 목록에서 템플릿 옆의 작업 메뉴를 통해 템플릿을 수정할 수 있습니다. 양식에는 다음 설정이 있습니다.
+그룹 관리자와 모더레이터는 템플릿 목록에서 템플릿 옆의 작업 메뉴를 통해 템플릿을 수정할 수 있습니다. 양식에는 다음 설정이 있습니다.
 
 ![레가타 자금 지원 요청용 토론 템플릿 설정 양식](form.png)
 
@@ -96,7 +96,7 @@ translated:
 - **투표 템플릿**: 이 절차에 제안되는 투표입니다. 새 토론 양식에 나열됩니다. 토론에서 투표를 시작할 때도 먼저 표시됩니다. 자동으로 시작되지는 않습니다.
 - **한 번에 투표 하나만**: 현재 투표가 마감될 때까지 다른 투표를 시작하지 못하게 합니다. 새 템플릿에서는 기본으로 선택되어 있지 않습니다.
 - **댓글 길이 제한**: 선택적으로 설정할 수 있는 댓글의 최대 길이입니다.
-- **관리자만 첨부 파일을 추가할 수 있습니다**: 이 템플릿으로 시작한 토론에서 새 파일과 본문 내 이미지를 추가할 수 있는 사람을 스레드 관리자와 그룹 관리자로 제한합니다.
+- **관리자만 첨부 파일을 추가할 수 있습니다**: 이 템플릿으로 시작한 토론에서 새 파일과 본문 내 이미지를 추가할 수 있는 사람을 그룹 관리자, 모더레이터, 스레드 관리자로 제한합니다.
 
 기본 제목은 계속 정확하게 사용할 수 있을 때만 설정하세요. 그렇지 않다면 작성자가 구체적인 검토 대상, 기간, 문서 또는 결정의 이름을 입력하도록 유도하는 제목 예시를 작성하세요.
 
@@ -112,7 +112,7 @@ translated:
 
 ## 템플릿 만들기
 
-그룹 관리자는 템플릿 목록에서 **새 템플릿**을 선택할 수 있습니다. Loomio 갤러리에서 예시를 선택하거나 빈 템플릿으로 시작한 다음, 필요에 맞게 수정하고 저장하세요.
+그룹 관리자와 모더레이터는 템플릿 목록에서 **새 템플릿**을 선택할 수 있습니다. Loomio 갤러리에서 예시를 선택하거나 빈 템플릿으로 시작한 다음, 필요에 맞게 수정하고 저장하세요.
 
 갤러리를 검색하거나 필터링할 수 있습니다. 예시는 저장해야 그룹에 추가됩니다.
 
@@ -122,7 +122,7 @@ translated:
 
 토론의 배경 아래에 있는 작업 메뉴에서 **템플릿으로 저장**을 선택하세요. 새 템플릿은 토론의 제목, 배경, 태그, 스레드 설정을 유지합니다. 템플릿 부제를 추가하고 내용을 검토한 다음 **템플릿 저장**을 선택하세요. 저장된 템플릿은 그룹의 템플릿 목록에 표시됩니다.
 
-그룹 관리자는 이 작업을 사용할 수 있습니다. **멤버가 템플릿을 만들 수 있습니다**가 활성화되어 있으면 멤버도 사용할 수 있습니다. 이 작업은 그룹 내 토론에서 사용할 수 있습니다.
+그룹 관리자와 모더레이터는 이 작업을 사용할 수 있습니다. [멤버가 템플릿을 만들 수 있습니다](/en/user_manual/groups/settings/permissions#members-can-create-templates)가 활성화되어 있으면 멤버도 사용할 수 있습니다. 이 작업은 그룹 내 토론에서 사용할 수 있습니다.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ translated:
 
 그룹이 생성되면 Loomio가 그룹 유형에 맞는 템플릿 모음을 추가합니다. 처음에는 **빈 템플릿**과 **토론 연습**만 표시됩니다. 나머지는 숨겨져 있으며 그룹 관리자가 숨김을 해제할 수 있습니다.
 
-그룹 관리자는 템플릿 옆의 작업 메뉴에서 다음 작업을 할 수 있습니다.
+그룹 관리자와 모더레이터는 템플릿 옆의 작업 메뉴에서 다음 작업을 할 수 있습니다.
 
 - 내용과 설정 수정
 - 템플릿 목록에서 숨기기
 - **숨긴 템플릿**에서 숨김 해제
-- 표시되는 템플릿의 순서 변경
+- 표시되는 템플릿의 순서 변경(그룹 관리자만 가능)
 - JSON 파일로 내보내기
 - 삭제
 
@@ -153,9 +153,9 @@ translated:
 
 ## 멤버의 템플릿 생성 허용
 
-기본적으로 그룹 관리자만 템플릿을 만들고 수정할 수 있습니다. 그룹 관리자는 **그룹 설정** → **권한**에서 **멤버가 템플릿을 만들 수 있습니다**를 활성화할 수 있습니다.
+기본적으로 그룹 관리자와 모더레이터만 템플릿을 만들고 수정할 수 있습니다. 그룹 관리자는 **그룹 설정** → **권한**에서 [멤버가 템플릿을 만들 수 있습니다](/en/user_manual/groups/settings/permissions#members-can-create-templates)를 활성화할 수 있습니다.
 
-이 설정을 활성화하면 멤버는 토론 템플릿과 투표 템플릿을 만들고, 자신이 만든 템플릿을 수정할 수 있습니다. 그룹 관리자는 그룹의 모든 템플릿을 수정할 수 있습니다. 멤버의 템플릿은 저장하면 그룹의 템플릿 목록에 표시되므로, 이 권한을 활성화하기 전에 이름 지정과 검토 방식을 합의하세요.
+이 설정을 활성화하면 멤버는 토론 템플릿과 투표 템플릿을 만들고, 자신이 만든 템플릿을 관리할 수 있습니다. 그룹 관리자와 모더레이터는 그룹의 모든 사용자 지정 템플릿을 관리할 수 있습니다. 멤버의 템플릿은 저장하면 그룹의 템플릿 목록에 표시되므로, 이 권한을 활성화하기 전에 이름 지정과 검토 방식을 합의하세요.
 
 <!-- translation-section: templates-for-non-members -->
 

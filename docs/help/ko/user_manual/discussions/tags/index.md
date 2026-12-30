@@ -1,8 +1,8 @@
 ---
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   template-tags: 3ddcc6c204aa843f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
@@ -11,8 +11,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: a72076d8394b7863
-  apply-tags: 2a695c12889ed8d5
-  create-tags: 1b0cccee41d5185e
+  apply-tags: b8b279becbb445ff
+  create-tags: b97eacafbce4dce8
   template-tags: '096af33ec02d914d'
   edit-tags: b3ad1907552bc8bd
   edit-tag-in-thread-or-poll: 05a343eaa4b98781
@@ -22,11 +22,11 @@ generated:
 title: 분류 태그
 title_source: c86f6830bf302394
 title_generated: 3796507790b8738d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -45,7 +45,7 @@ translated:
 
 ## 태그 적용
 
-직접 작성한 토론, 투표, 결론, 댓글에 태그를 적용할 수 있습니다. 그룹 관리자, 스레드 관리자, 토론 배경을 편집할 권한이 있는 사람은 잠기지 않은 스레드의 모든 항목에 태그를 적용할 수 있습니다. 다이렉트 스레드에서는 모든 참여자가 모든 항목에 태그를 적용할 수 있습니다.
+직접 작성한 토론, 투표, 결론, 댓글에 태그를 적용할 수 있습니다. 그룹 관리자, 모더레이터, 스레드 관리자, 토론 배경을 편집할 권한이 있는 사람은 잠기지 않은 스레드의 모든 항목에 태그를 적용할 수 있습니다. 다이렉트 스레드에서는 모든 참여자가 모든 항목에 태그를 적용할 수 있습니다.
 
 스레드나 투표를 시작할 때 **태그** 입력란을 선택하고 태그를 하나 이상 선택하세요. 글자를 입력하면 목록을 필터링할 수 있습니다. 태그를 제거하려면 해당 태그를 다시 선택하거나 태그의 **×**를 선택하세요.
 
@@ -56,8 +56,8 @@ translated:
 태그를 만들 수 있는 사람은 그룹 역할과 권한에 따라 달라집니다.
 
 - **상위 그룹 관리자**는 언제든지 상위 그룹과 하위 그룹에서 사용할 태그를 만들 수 있습니다.
-- **하위 그룹 관리자**는 해당 하위 그룹의 콘텐츠에 태그를 적용하면서 태그를 만들 수 있습니다.
-- 콘텐츠에 태그를 적용할 수 있는 **그룹 멤버**는 **멤버가 태그를 만들 수 있습니다** 권한이 활성화되어 있으면 태그도 만들 수 있습니다. 이 권한은 기본적으로 활성화되어 있습니다. 그룹 관리자가 이 권한을 비활성화하면 멤버는 조직의 기존 태그와 해당 그룹 템플릿의 기본 태그만 사용할 수 있습니다.
+- **하위 그룹 관리자와 모더레이터**는 해당 그룹의 콘텐츠에 태그를 적용하면서 태그를 만들 수 있습니다.
+- 콘텐츠에 태그를 적용할 수 있는 **그룹 멤버**는 [멤버가 태그를 만들 수 있습니다](/en/user_manual/groups/settings/permissions#members-can-create-tags) 권한이 활성화되어 있으면 태그도 만들 수 있습니다(기본적으로 활성화되어 있습니다). 그룹 관리자가 이 권한을 비활성화하면 멤버는 조직의 기존 태그와 해당 그룹 템플릿의 기본 태그만 사용할 수 있습니다.
 
 스레드나 투표를 시작하면서 태그를 만들려면 **태그** 입력란에 이름을 입력하고 Enter를 누르세요.
 

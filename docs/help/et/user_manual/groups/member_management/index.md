@@ -1,7 +1,7 @@
 ---
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -10,14 +10,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 8758f4a56941ef38
-  removing-members: b609cfa4af178210
+  introduction: 42b84b0b38ef120a
+  removing-members: f3f93647dcece09e
   leaving-group: f21b3f1a5436abc4
   set-title: 87f71ac430e01f54
   member-email-addresses: 16b0e1946f7c60c3
@@ -26,19 +26,19 @@ generated:
   invite-people-to-subgroups: 8cbce59da885984c
   share-a-link-to-your-group: '3592418077988292'
   request-to-join-group: 3c4dc915de9859dc
-  review-membership-requests: f1fe4716fd47bb04
+  review-membership-requests: 51bc63cb5e3fd70e
   managing-invitations: ffbb165ade730024
   invitation-notification-history: d1bfb21aa1275919
   re-send-invitations: 167c0776d6ff427a
   cancelling-invitations: d5fefa9679a63dd0
-title: Liikmed
-title_source: 1044a4c056d0d685
-title_generated: f556be7e365601f2
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Liikmete kutsumine ja haldamine
+title_source: cd83b406c47bdccf
+title_generated: 1a3075906091f5e6
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ translated:
 
 Sinu grupi lehe vahekaardil **Liikmed** saad vaadata ja otsida liikmete nimekirja, kutsuda uusi inimesi, vaadata üle liitumistaotlusi ning hallata liikmelisust.
 
-- **[Rollid ja õigused](/en/user_manual/groups/settings/permissions):** Vali vahekaardil **Liikmed** üks või mitu liiget ja kasuta valikut **Roll**, et määrata **Administraator**, **Moderaator** või **Liige**, ning võrdle, mida iga roll teha saab.
+- **[Grupi rollid](/en/user_manual/groups/roles):** Vali vahekaardil **Liikmed** üks või mitu liiget ja kasuta valikut **Roll**, et määrata **Administraator**, **Moderaator** või **Liige**, ning võrdle, mida iga roll teha saab.
+- **[Grupi õigused](/en/user_manual/groups/settings/permissions):** Määra, kes saab liikmeid kutsuda, liitumistaotlusi üle vaadata ning grupi sisu luua või hallata.
 - **[Delegeeritud hääletajad](/en/user_manual/groups/delegated_voters):** Märgi liikmed delegaatideks, et neid saaks kutsuda hääletajate sihtrühmana.
 - **[Kaalutud hääletamine](/en/user_manual/polls/weighted_voting):** Kasuta valikut **Muuda hääle kaale**, et määrata liikmetele vaikimisi hääle kaalud.
 
@@ -108,7 +109,7 @@ Jaotises [Grupi privaatsus](/en/user_manual/groups/settings/privacy#how-people-j
 
 ### Vaata liitumistaotlused üle
 
-Grupi administraatorid ja liikmed, kellel on õigus liikmeid lisada, saavad taotlusi üle vaadata vahekaardil **Liikmed** jaotises **Liitumistaotlused**. Tegevuste tööriistariba avamiseks vali üks või mitu ootel taotlust (või kasuta loendi kohal olevat valimisnuppu).
+Grupi administraatorid – ning moderaatorid või liikmed, kellel on see lubatud jaotise [Kes saab liikmeid kutsuda ja taotlusi kinnitada](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) alusel – saavad taotlusi üle vaadata vahekaardil **Liikmed** jaotises **Liitumistaotlused**. Tegevuste tööriistariba avamiseks vali üks või mitu ootel taotlust (või kasuta loendi kohal olevat valimisnuppu).
 
 ![Liitumistaotluste paneel, kus on esile tõstetud Kinnita, Lükka tagasi ja Eira tööriistariba](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ Saad ka vahekaardil **Liikmed** otsida liikmeid e-posti aadressi järgi, et leid
 
 ## Liikmete eemaldamine
 
-Grupi administraatorid saavad grupist eemaldada igaühe. Moderaatorid, kellel on õigus kutsuda liikmeid ja kinnitada liitumistaotlusi, saavad samuti eemaldada tavaliikmeid ja tühistada ootel kutseid, kuid ainult grupi administraatorid saavad eemaldada grupi administraatoreid või moderaatoreid.
+Grupi administraatorid saavad grupist eemaldada igaühe. Moderaatorid, kellel on õigus jaotise [Kes saab liikmeid kutsuda ja taotlusi kinnitada](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) alusel, saavad samuti eemaldada tavaliikmeid ja tühistada ootel kutseid, kuid ainult grupi administraatorid saavad eemaldada grupi administraatoreid või moderaatoreid.
 
 Ühe või mitme inimese eemaldamiseks vali vahekaardil **Liikmed** nende avatarid ja vali **Eemalda**. Alamgruppidega põhigrupis saad valida ka kinnitatud liikmed ja valida **Lisa alamgruppi**, et lisada nad koos alamgruppi.
 

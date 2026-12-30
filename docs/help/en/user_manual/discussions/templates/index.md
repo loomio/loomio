@@ -37,13 +37,13 @@ Loomio's built-in templates, including **Blank template**, use **Everyone in the
 
 The author can always change the invite list before starting the discussion. They can remove the group to notify nobody, or add specific people instead. This setting only affects notifications. Group members can still find and read the discussion in the group, whichever option you choose.
 
-The group is added to the invite list only when the author is allowed to notify the whole group. Admins can always do this. Members can do it when **Members can notify everyone in the group** is enabled in the group's permissions.
+The group is added to the invite list only when the author is allowed to notify the whole group. Group admins and moderators can always do this. Members can do it when [Members can notify everyone in the group](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) is enabled.
 
 <!-- translation-section: template-settings -->
 
 ## Template settings
 
-Group admins can edit a template from the action menu beside it in the template list. The form has these settings:
+Group admins and moderators can edit a template from the action menu beside it in the template list. The form has these settings:
 
 ![Discussion template settings form for Regatta funding request](form.png)
 
@@ -59,7 +59,7 @@ Group admins can edit a template from the action menu beside it in the template 
 - **Poll templates**: polls suggested for this process. They are listed on the new discussion form. They also appear first when someone starts a poll in the discussion. They do not start automatically.
 - **Only one poll at a time**: prevent another poll from starting until the current poll has closed. Unchecked by default for new templates.
 - **Comment length limit**: an optional maximum length for comments.
-- **Only admins can add attachments**: restrict new files and inline images to thread admins and group admins in discussions started from this template.
+- **Only admins can add attachments**: restrict new files and inline images to group admins, moderators, and thread admins in discussions started from this template.
 
 Use a default title only when it will stay accurate. Otherwise, write an example title that prompts the author to name the specific review, period, document, or decision.
 
@@ -75,7 +75,7 @@ This works as a template because the purpose and evidence stay the same each cyc
 
 ## Create a template
 
-Group admins can select **New template** from the template list. Choose an example from Loomio's gallery or start with a blank template, then adapt it and save it.
+Group admins and moderators can select **New template** from the template list. Choose an example from Loomio's gallery or start with a blank template, then adapt it and save it.
 
 You can search or filter the gallery. An example is not added to your group until you save it.
 
@@ -85,7 +85,7 @@ You can search or filter the gallery. An example is not added to your group unti
 
 Select **Save as template** from the action menu under a discussion's context. The new template keeps the discussion's title, context, tags, and thread settings. Add a template subtitle, review the content, and select **Save template**. The saved template appears in the group's template list.
 
-Group admins can use this action. Members can also use it when **Members can create templates** is enabled. The action is available for discussions in a group.
+Group admins and moderators can use this action. Members can also use it when [Members can create templates](/en/user_manual/groups/settings/permissions#members-can-create-templates) is enabled. The action is available for discussions in a group.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -93,12 +93,12 @@ Group admins can use this action. Members can also use it when **Members can cre
 
 When a group is created, Loomio adds a set of templates suited to the kind of group. Only **Blank template** and **Practice discussion** are visible at first. The others are hidden, and admins can unhide them.
 
-Group admins can use the action menu beside a template to:
+Group admins and moderators can use the action menu beside a template to:
 
 - edit its content and settings;
 - hide it from the template list;
 - unhide it from **Hidden templates**;
-- rearrange the order of visible templates;
+- rearrange the order of visible templates (group admins only);
 - export it as a JSON file; or
 - delete it.
 
@@ -116,9 +116,9 @@ Links to custom poll templates are not included in the file. Export and import t
 
 ## Let members create templates
 
-By default, only group admins can create and edit templates. An admin can enable **Members can create templates** under **Group settings** → **Permissions**.
+By default, only group admins and moderators can create and edit templates. A group admin can enable [Members can create templates](/en/user_manual/groups/settings/permissions#members-can-create-templates) under **Group settings** → **Permissions**.
 
-When this is enabled, members can create discussion and poll templates and edit the templates they created. Admins can edit every template in the group. A member's template appears in the group's template list once it is saved, so agree on naming and review practices before enabling this permission.
+When this is enabled, members can create discussion and poll templates and manage the templates they created. Group admins and moderators can manage any custom template in the group. A member's template appears in the group's template list once it is saved, so agree on naming and review practices before enabling this permission.
 
 <!-- translation-section: templates-for-non-members -->
 

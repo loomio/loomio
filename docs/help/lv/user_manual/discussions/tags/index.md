@@ -1,8 +1,8 @@
 ---
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   template-tags: 3ddcc6c204aa843f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
@@ -11,8 +11,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: b0ee68fabe569a96
-  apply-tags: ae6074ae90f6180a
-  create-tags: 4d257eeb9dc3b956
+  apply-tags: f4693718507f7541
+  create-tags: 69df5548c94309c5
   template-tags: 9f18e204ae2977b5
   edit-tags: 601ff7d55b47f7bf
   edit-tag-in-thread-or-poll: 842e7ba9f9484f3a
@@ -22,11 +22,11 @@ generated:
 title: Kategoriju birkas
 title_source: c86f6830bf302394
 title_generated: 433a222a6c12e99d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -45,7 +45,7 @@ Sadaļā **Visas grupas** vai grupas lapā virs pavedienu, aptauju vai uzdevumu 
 
 ## Piemērot birkas
 
-Vari pievienot birkas savām diskusijām, aptaujām, secinājumiem un komentāriem. Grupas administratori, pavediena administratori un personas ar atļauju rediģēt diskusijas kontekstu var pievienot birkas jebkuram vienumam neaizslēgtā pavedienā. Tiešajos pavedienos birkas jebkuram vienumam var pievienot visi dalībnieki.
+Vari pievienot birkas savām diskusijām, aptaujām, secinājumiem un komentāriem. Grupas administratori, moderatori, pavediena administratori un personas ar atļauju rediģēt diskusijas kontekstu var pievienot birkas jebkuram vienumam neaizslēgtā pavedienā. Tiešajos pavedienos birkas jebkuram vienumam var pievienot visi dalībnieki.
 
 Uzsākot pavedienu vai aptauju, izvēlies lauku **Birkas** un atlasi vienu vai vairākas birkas. Sāc rakstīt, lai filtrētu sarakstu. Lai noņemtu birku, izvēlies to vēlreiz vai nospied **×** uz birkas.
 
@@ -56,8 +56,8 @@ Uzsākot pavedienu vai aptauju, izvēlies lauku **Birkas** un atlasi vienu vai v
 Tas, kurš var izveidot birkas, ir atkarīgs no grupas lomām un atļaujām:
 
 - **Pamatgrupas administratori** vienmēr var izveidot birkas pamatgrupai un tās apakšgrupām.
-- **Apakšgrupas administratori** var izveidot birkas, pievienojot birkas saturam savā apakšgrupā.
-- **Grupas dalībnieki**, kuri var pievienot birkas saturam, var arī izveidot birkas, ja ir ieslēgts iestatījums **Dalībnieki var izveidot birkas** (ieslēgts pēc noklusējuma). Ja grupas administrators to izslēdz, dalībnieki var izmantot tikai esošās organizācijas birkas un noklusējuma birkas no šīs grupas veidnēm.
+- **Apakšgrupas administratori un moderatori** var izveidot birkas, pievienojot birkas saturam savā grupā.
+- **Grupas dalībnieki**, kuri var pievienot birkas saturam, var arī izveidot birkas, ja ir ieslēgts iestatījums [Dalībnieki var izveidot birkas](/en/user_manual/groups/settings/permissions#members-can-create-tags) (ieslēgts pēc noklusējuma). Ja grupas administrators to izslēdz, dalībnieki var izmantot tikai esošās organizācijas birkas un noklusējuma birkas no šīs grupas veidnēm.
 
 Lai izveidotu birku, uzsākot pavedienu vai aptauju, ieraksti tās nosaukumu laukā **Birkas** un nospied Enter.
 

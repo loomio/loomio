@@ -2,39 +2,37 @@
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 635ea8773a7036d5
   how-templates-are-used: cdf3d56c69689bb1
-  choose-who-is-notified-by-default: d4160c9d6d82767f
-  template-settings: edb73c3ad2ac98ef
+  choose-who-is-notified-by-default: 47816b250a0a2e39
+  template-settings: 10c14730902bf2ef
   example-bottle-trial-review: b65fc5e524f1231b
-  create-a-template: 23bf9cb8f8f3f7c8
-  save-an-existing-discussion-as-a-template: 96aceed4f62f5994
-  manage-the-template-list: a5677ef3a5e2bb52
+  create-a-template: d5348139990d5817
+  save-an-existing-discussion-as-a-template: 2ab5a876b3a41107
+  manage-the-template-list: f6ab62acecbd76fb
   share-templates-between-groups: f289fd61a38367f7
-  let-members-create-templates: 4b387112f399b70c
+  let-members-create-templates: 95ff41d87b2626ec
   templates-for-non-members: 909090891b169e86
   related: e8226a6237fdb50f
 title: Diskussionsskabeloner
 title_source: 5ac608aa42806d13
 title_generated: c9c61f5bb46344ef
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-needs_review:
-  create-a-template: use "Valg" instead of "Vælge" for "Choose"
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -76,13 +74,13 @@ Loomios indbyggede skabeloner, herunder **Tom skabelon**, bruger **Alle i gruppe
 
 Forfatteren kan altid ændre invitationslisten, før diskussionen startes. Forfatteren kan fjerne gruppen, så ingen underrettes, eller tilføje bestemte personer i stedet. Denne indstilling påvirker kun notifikationer. Gruppens medlemmer kan stadig finde og læse diskussionen i gruppen, uanset hvilken mulighed du vælger.
 
-Gruppen føjes kun til invitationslisten, når forfatteren har tilladelse til at underrette hele gruppen. Admins kan altid gøre dette. Medlemmer kan gøre det, når **Medlemmer kan underrette alle i gruppen** er aktiveret under gruppens rettigheder.
+Gruppen føjes kun til invitationslisten, når forfatteren har tilladelse til at underrette hele gruppen. Gruppeadmins og moderatorer kan altid gøre dette. Medlemmer kan gøre det, når [Medlemmer kan underrette alle i gruppen](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) er aktiveret.
 
 <!-- translation-section: template-settings -->
 
 ## Skabelonindstillinger
 
-Gruppeadmins kan redigere en skabelon fra handlingsmenuen ved siden af den i skabelonlisten. Formularen har disse indstillinger:
+Gruppeadmins og moderatorer kan redigere en skabelon fra handlingsmenuen ved siden af den i skabelonlisten. Formularen har disse indstillinger:
 
 ![Indstillingsformular for diskussionsskabelonen Anmodning om regattafinansiering](form.png)
 
@@ -98,7 +96,7 @@ Gruppeadmins kan redigere en skabelon fra handlingsmenuen ved siden af den i ska
 - **Skabeloner til afstemninger**: Afstemninger, der foreslås til denne proces. De vises i formularen til en ny diskussion. De vises også først, når nogen starter en afstemning i diskussionen. De starter ikke automatisk.
 - **Kun én afstemning ad gangen**: Forhindrer, at en ny afstemning starter, før den aktuelle afstemning er lukket. Er som standard ikke markeret for nye skabeloner.
 - **Kommentarlængdegrænse**: En valgfri maksimal længde for kommentarer.
-- **Kun admins kan vedhæfte filer**: Begrænser tilføjelse af nye filer og billeder i teksten til trådadmins og gruppeadmins i diskussioner, der startes fra denne skabelon.
+- **Kun admins kan vedhæfte filer**: Begrænser nye filer og billeder i teksten til gruppeadmins, moderatorer og trådadmins i diskussioner, der startes fra denne skabelon.
 
 Brug kun en standardtitel, når den vil blive ved med at passe. Skriv ellers en eksempeltitel, der opfordrer forfatteren til at navngive den konkrete gennemgang, periode, det konkrete dokument eller den konkrete beslutning.
 
@@ -114,7 +112,7 @@ Dette fungerer som skabelon, fordi formålet og datagrundlaget er det samme i hv
 
 ## Opret en skabelon
 
-Gruppeadmins kan vælge **Ny skabelon** fra skabelonlisten. Brug et eksempel fra Loomios galleri, eller start med en tom skabelon, tilpas den, og gem den.
+Gruppeadmins og moderatorer kan klikke på **Ny skabelon** i skabelonlisten. Brug et eksempel fra Loomios galleri, eller start med en tom skabelon, tilpas den, og gem den.
 
 Du kan søge eller filtrere i galleriet. Et eksempel føjes først til din gruppe, når du gemmer det.
 
@@ -124,7 +122,7 @@ Du kan søge eller filtrere i galleriet. Et eksempel føjes først til din grupp
 
 Vælg **Gem som skabelon** fra handlingsmenuen under en diskussions kontekst. Den nye skabelon beholder diskussionens titel, kontekst, tags og trådindstillinger. Tilføj en undertitel til skabelonen, gennemgå indholdet, og vælg **Gem skabelon**. Den gemte skabelon vises i gruppens skabelonliste.
 
-Gruppeadmins kan bruge denne handling. Medlemmer kan også bruge den, når **Medlemmer kan oprette skabeloner** er aktiveret. Handlingen er tilgængelig for diskussioner i en gruppe.
+Gruppeadmins og moderatorer kan bruge denne handling. Medlemmer kan også bruge den, når [Medlemmer kan oprette skabeloner](/en/user_manual/groups/settings/permissions#members-can-create-templates) er aktiveret. Handlingen er tilgængelig for diskussioner i en gruppe.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -132,12 +130,12 @@ Gruppeadmins kan bruge denne handling. Medlemmer kan også bruge den, når **Med
 
 Når en gruppe oprettes, tilføjer Loomio et sæt skabeloner, der passer til gruppetypen. Kun **Tom skabelon** og **Øvelsesdiskussion** er synlige til at begynde med. De andre er skjulte, og admins kan gøre dem synlige.
 
-Gruppeadmins kan bruge handlingsmenuen ved siden af en skabelon til at:
+Gruppeadmins og moderatorer kan bruge handlingsmenuen ved siden af en skabelon til at:
 
 - redigere dens indhold og indstillinger;
 - skjule den fra skabelonlisten;
 - gøre den synlig fra **Skjulte skabeloner**;
-- ændre rækkefølgen af synlige skabeloner;
+- ændre rækkefølgen af synlige skabeloner (kun gruppeadmins);
 - eksportere den som en JSON-fil; eller
 - slette den.
 
@@ -155,9 +153,9 @@ Links til brugerdefinerede afstemningsskabeloner er ikke med i filen. Eksportér
 
 ## Lad medlemmer oprette skabeloner
 
-Som standard kan kun gruppeadmins oprette og redigere skabeloner. En admin kan aktivere **Medlemmer kan oprette skabeloner** under **Gruppeindstillinger** → **Rettigheder**.
+Som standard kan kun gruppeadmins og moderatorer oprette og redigere skabeloner. En gruppeadmin kan aktivere [Medlemmer kan oprette skabeloner](/en/user_manual/groups/settings/permissions#members-can-create-templates) under **Gruppeindstillinger** → **Rettigheder**.
 
-Når dette er aktiveret, kan medlemmer oprette diskussions- og afstemningsskabeloner og redigere de skabeloner, de selv har oprettet. Admins kan redigere alle skabeloner i gruppen. Et medlems skabelon vises i gruppens skabelonliste, så snart den er gemt, så aftal en praksis for navngivning og gennemgang, før du aktiverer denne rettighed.
+Når dette er aktiveret, kan medlemmer oprette diskussions- og afstemningsskabeloner og administrere de skabeloner, de selv har oprettet. Gruppeadmins og moderatorer kan administrere alle brugerdefinerede skabeloner i gruppen. Et medlems skabelon vises i gruppens skabelonliste, så snart den er gemt, så aftal en praksis for navngivning og gennemgang, før du aktiverer denne rettighed.
 
 <!-- translation-section: templates-for-non-members -->
 

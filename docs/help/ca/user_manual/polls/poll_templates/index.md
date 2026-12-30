@@ -5,35 +5,35 @@ sections:
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
   edit-a-default-template: '055408064ba78e41'
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
   example-title-details-and-tags: 593ed99e29c34990
   response-options: 6385d94edae805b2
   duration-and-settings: ef808a63ad199637
   manage-the-template-list: c24f258c750fcfed
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
 generated:
   introduction: 523b5bceeba08c7e
   create-a-poll-template: a2dfa8b95747f2b0
   save-a-poll-as-a-template: 5862696652926a52
   start-a-new-template: 3f9c86331bb6d5d5
   edit-a-default-template: ece0f9b5df5bfa23
-  configure-the-template: e007b97dcf5b7979
+  configure-the-template: 00453ab1cbfdbaac
   template-title-subtitle-and-help: d1449b2523e90541
   voting-method: ef8f0c4ce3f9f860
   example-title-details-and-tags: c5430932afaecc53
   response-options: bb6efd9a19606570
   duration-and-settings: 5438a127d55ff2a9
   manage-the-template-list: 124c07e2d14e630f
-  who-can-manage-templates: 11b3f2e06519cde1
+  who-can-manage-templates: 597697f6f49d64ae
 title: Plantilles d'enquesta
 title_source: 114cca246e357304
 title_generated: 583f03a696070208
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -88,7 +88,7 @@ Dona a la plantilla un nom i un subtítol que deixin clar quan cal triar-la. Aju
 
 ![El formulari de la plantilla d'enquesta de moció de finançament de la regata amb el títol, el subtítol, el text d'ajuda i el mètode de votació](poll_template_new.png)
 
-En les enquestes independents, **Només els admins poden afegir fitxers adjunts** limita l'addició de fitxers nous i imatges inserides al text (també en les respostes i rèpliques) als admins del fil i als admins del grup. Les enquestes dins d'un fil existent segueixen la configuració de fitxers adjunts d'aquell fil. Els canvis en una plantilla només afecten les enquestes futures.
+En les enquestes independents, **Només els admins poden afegir fitxers adjunts** limita l'addició de fitxers nous i imatges inserides al text (també en les respostes i rèpliques) als admins del grup, als moderadors i als admins del fil. Les enquestes dins d'un fil existent segueixen la configuració de fitxers adjunts d'aquell fil. Els canvis en una plantilla només afecten les enquestes futures.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Editar, eliminar o suprimir una plantilla no modifica mai les propostes ni les e
 
 ### Qui pot gestionar les plantilles
 
-Els admins del grup i els moderadors poden crear i gestionar plantilles d'enquesta al seu grup, mentre que els admins del grup gestionen la visibilitat i l'ordre de les plantilles predeterminades. Els admins del grup també poden activar **Els membres poden crear plantilles** a **Configuració del grup** → **Permisos** perquè els membres puguin crear plantilles i gestionar les que han creat.
+Els admins del grup i els moderadors poden crear i gestionar plantilles d'enquesta al seu grup, mentre que els admins del grup gestionen la visibilitat i l'ordre de les plantilles predeterminades. Els admins del grup també poden activar [Els membres poden crear plantilles](/en/user_manual/groups/settings/permissions#members-can-create-templates) a **Configuració del grup** → **Permisos** perquè els membres puguin crear plantilles i gestionar les que han creat.

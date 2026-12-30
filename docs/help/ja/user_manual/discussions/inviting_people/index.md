@@ -5,25 +5,25 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: c191191d674f8982
   open-invite-people: c6d9c6718c117e86
   choose-an-audience: a77d30089625ea9f
   check-your-recipients: 2137b31cfe9b6b52
   invite-by-name-or-email: d4e59ce8857c92eb
-  guest-access: 14ee68228874bb8b
+  guest-access: f351d9e11f82f474
   send-invitations-and-notifications: edd20a6f9c771d47
-  manage-thread-members: 3a59b11aa755560e
+  manage-thread-members: c7294364e5d1be64
 title: メンバーの招待
 title_source: b926eb8921d85971
 title_generated: de2ef3d27ecab0cd
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 新しいスレッドメンバーに投票権を付与する設定になっている実施中のアンケートでは、ゲストに自動的に投票権が付与されます。その他のアンケートでは、[投票者の管理](/en/user_manual/polls/manage_voters)から個別に追加します。
 
-グループのプランがゲストアクセスに対応している場合、グループ管理者はゲストを招待できます。グループが許可している場合は、グループのメンバーもゲストを招待できます。[グループの権限](/en/user_manual/groups/settings/permissions)を参照してください。
+グループのプランがゲストアクセスに対応している場合、グループ管理者とモデレーターはゲストを招待できます。[メンバーがゲストを招待できる](/en/user_manual/groups/settings/permissions#members-can-invite-guests)が有効になっている場合は、グループのメンバーもゲストを招待できます。
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 **人を探したり招待したりする**欄で、現在のスレッドメンバーの一覧を絞り込みます。入力欄を空にすると一覧全体が再び表示されます。人数が多い場合は、ページ切り替えボタンで一覧を確認できます。送信先を選択すると、送信するか選択を解除するまで、メンバー一覧の代わりに招待メッセージの入力欄が表示されます。
 
-スレッド管理者とグループ管理者は、ゲストの名前の横にある3点メニュー（**⋯**）を開き、**ディスカッションから削除**を選択して、そのゲストを削除できます。グループのメンバーは、グループに所属しているため引き続きアクセスできます。
+グループ管理者、モデレーター、およびスレッド管理者は、ゲストの名前の横にある3点メニュー（**⋯**）を開き、**ディスカッションから削除**を選択して、そのゲストを削除できます。グループのメンバーは、グループに所属しているため引き続きアクセスできます。

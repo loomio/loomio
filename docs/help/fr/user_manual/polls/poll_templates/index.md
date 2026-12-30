@@ -1,13 +1,13 @@
 ---
 title: Modèles de sondage
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: 4fb6a043fd229ec3
-  who-can-manage-templates: 73389b8c55cf0f41
+  who-can-manage-templates: 8b6e2c720e3bcb83
   create-a-poll-template: 1334d2e3d3d73853
   template-title-subtitle-and-help: 2baf9de199a249a2
   voting-method: 394634df7005ce86
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: 74dbf35fd7f604d0
   save-a-poll-as-a-template: 0131473e22409b72
   start-a-new-template: aa0e4ed10ba86b0c
-  configure-the-template: 88805aebcd54c61d
+  configure-the-template: 8933a3afbb958ae7
   edit-a-default-template: 00f74a0200052e9a
 title_source: 114cca246e357304
 title_generated: cd672e826498e8c7
@@ -88,7 +88,7 @@ Donnez au modèle un nom et un sous-titre qui indiquent clairement quand le choi
 
 ![Le formulaire du modèle de sondage Motion de financement de la régate affichant le titre, le sous-titre, le texte d’aide et la méthode de vote](poll_template_new.png)
 
-Pour les sondages autonomes, le paramètre **Seuls les administrateurs peuvent ajouter des pièces jointes** réserve l’ajout de nouveaux fichiers et d’images intégrées (y compris dans les réponses au sondage et les réponses aux commentaires) aux administrateurs du fil et aux administrateurs du groupe. Les sondages dans un fil existant suivent le paramètre de pièces jointes de ce fil. La modification d’un modèle ne s’applique qu’aux futurs sondages.
+Pour les sondages autonomes, le paramètre **Seuls les administrateurs peuvent ajouter des pièces jointes** réserve l’ajout de nouveaux fichiers et d’images intégrées (y compris dans les réponses au sondage et les réponses aux commentaires) aux administrateurs du groupe, aux modérateurs et aux administrateurs du fil. Les sondages dans un fil existant suivent le paramètre de pièces jointes de ce fil. La modification d’un modèle ne s’applique qu’aux futurs sondages.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Modifier, retirer ou supprimer un modèle n’altère jamais les propositions ou
 
 ### Qui peut gérer les modèles
 
-Les administrateurs de groupe et les modérateurs peuvent créer et gérer des modèles de sondage dans leur groupe, tandis que les administrateurs de groupe gèrent la visibilité et l’ordre des modèles par défaut. Les administrateurs de groupe peuvent également activer **Les membres peuvent créer des modèles** dans **Paramètres de groupe** → **Permissions** afin que les membres puissent créer des modèles et gérer ceux dont ils sont les auteurs.
+Les administrateurs de groupe et les modérateurs peuvent créer et gérer des modèles de sondage dans leur groupe, tandis que les administrateurs de groupe gèrent la visibilité et l’ordre des modèles par défaut. Les administrateurs de groupe peuvent également activer [Les membres peuvent créer des modèles](/en/user_manual/groups/settings/permissions#members-can-create-templates) dans **Paramètres de groupe** → **Permissions** afin que les membres puissent créer des modèles et gérer ceux dont ils sont les auteurs.

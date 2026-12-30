@@ -1,10 +1,10 @@
 ---
 title: Configurações
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: c08e930c39219921
   delete: e1a35da477897b95
   save-bookmark: 05f469469c0b85f8
-  save-as-template: 66153a89098bf6e8
+  save-as-template: f4a0e47a778c2e23
   editing-settings-before-voting-opens: 8a7a9bb66b34f667
   step-1-details: 319d456153fb8c49
   poll-settings: e8812fbfc873c03f
@@ -276,7 +276,7 @@ Selecione **Editar** (na barra de ações para enquetes em rascunho ou dentro do
 
 Selecione **Salvar como modelo** para reutilizar o conteúdo, as opções de voto, as explicações e as configurações da enquete. Revise o formulário preenchido previamente, dê um nome e um subtítulo ao modelo e selecione **Salvar modelo**. As pessoas do grupo poderão então escolhê-lo ao iniciar uma nova enquete.
 
-Admins do grupo podem salvar modelos. Os membros também podem salvá-los quando **Os membros podem criar modelos.** estiver habilitado nas permissões do grupo. Consulte [Modelos de enquete](/en/user_manual/polls/poll_templates) para mais detalhes.
+Admins do grupo e moderadores podem salvar modelos. Os membros também podem salvá-los quando [Os membros podem criar modelos](/en/user_manual/groups/settings/permissions#members-can-create-templates) estiver habilitado. Consulte [Modelos de enquete](/en/user_manual/polls/poll_templates) para mais detalhes.
 
 <!-- translation-section: notification-history -->
 

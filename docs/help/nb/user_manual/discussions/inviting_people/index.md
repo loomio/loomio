@@ -5,26 +5,26 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: b6df6e76a62d53c9
   open-invite-people: 673442bd5b95bae8
   choose-an-audience: 7e73b1127208e2ed
   check-your-recipients: ff1719287d601e6b
   invite-by-name-or-email: 66ac836d499e814c
-  guest-access: 4bc6a559cbe44927
+  guest-access: '08eb4d2900249741'
   send-invitations-and-notifications: 13569196b0493ba9
-  manage-thread-members: fc6f9d940458950e
+  manage-thread-members: c4c4561f3aed89b2
 title: Inviter personer
 title_source: b926eb8921d85971
 title_generated: 1425d9643f1eb379
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -96,7 +96,7 @@ Gjester kan lese tråden, inkludert tidligere kommentarer, og legge ut kommentar
 
 Gjester får automatisk en stemme i åpne avstemninger som er satt opp til å gi stemmer til nye trådmedlemmer. For andre avstemninger, legg dem til separat via [Administrer velgere](/en/user_manual/polls/manage_voters).
 
-Gruppeadministratorer kan invitere gjester når gruppens abonnement støtter gjestetilgang. Gruppemedlemmer kan også invitere gjester hvis gruppen tillater det. Se [Gruppetillatelser](/en/user_manual/groups/settings/permissions).
+Gruppeadministratorer og moderatorer kan invitere gjester når gruppens abonnement støtter gjestetilgang. Gruppemedlemmer kan også invitere gjester når [Medlemmer kan invitere gjester](/en/user_manual/groups/settings/permissions#members-can-invite-guests) er aktivert.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -112,6 +112,6 @@ Mottakerne får et varsel i Loomio, og levering via e-post eller push avhenger a
 
 ## Finn eller fjern et trådmedlem
 
-Bruk **Finn eller inviter personer** for å filtrere listen over nåværende trådmedlemmer. Tøm feltet for å vise hele listen igjen, og bruk sidekontrollene for lengre lister. Når du velger mottakere, erstattes medlemslisten midlertidig med invitasjonsmeldingen til du sender invitasjonen eller tømmer utvalget.
+Bruk **Finn eller inviter folk** for å filtrere listen over nåværende trådmedlemmer. Tøm feltet for å vise hele listen igjen, og bruk sidekontrollene for lengre lister. Når du velger mottakere, erstattes medlemslisten midlertidig med invitasjonsmeldingen til du sender invitasjonen eller tømmer utvalget.
 
-Trådadministratorer og gruppeadministratorer kan fjerne en gjest ved å åpne menyen med tre prikker (**⋯**) ved siden av navnet og velge **Fjern fra diskusjonen**. Gruppemedlemmer beholder tilgangen gjennom gruppemedlemskapet sitt.
+Gruppeadministratorer, moderatorer og trådadministratorer kan fjerne en gjest ved å åpne menyen med tre prikker (**⋯**) ved siden av navnet og velge **Fjern fra diskusjonen**. Gruppemedlemmer beholder tilgangen gjennom gruppemedlemskapet sitt.

@@ -5,27 +5,27 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 2360bedda7a339d3
   open-invite-people: 020b914685d05a21
   choose-an-audience: 2e4dfa198a922e02
   check-your-recipients: daec1de4ffeb0006
   invite-by-name-or-email: 5ed908613aabc2a8
-  guest-access: ca7fe6e434f4ead0
+  guest-access: bb300e55b325724d
   send-invitations-and-notifications: ff2a15024eb79e44
-  manage-thread-members: ef24e247e1efba5d
+  manage-thread-members: 6dc5bc9f3fc1a4df
 title: הזמנת אנשים
 title_source: b926eb8921d85971
 title_generated: 1a6369a35ea0bd09
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 needs_review:
   choose-an-audience: use "בחירה" instead of "לבחור" for "Choose"
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -98,7 +98,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 אורחים מקבלים אוטומטית זכות הצבעה בסקרים פתוחים המוגדרים להעניק זכות הצבעה לחברי שרשור חדשים. בסקרים אחרים, יש להוסיף אותם בנפרד דרך [ניהול מצביעים](/en/user_manual/polls/manage_voters).
 
-מנהלי קבוצה יכולים להזמין אורחים כאשר התוכנית של הקבוצה תומכת בגישת אורחים. גם חברי קבוצה יכולים להזמין אורחים אם הקבוצה מאפשרת זאת. למידע נוסף, ניתן לעיין ב[הרשאות קבוצה](/en/user_manual/groups/settings/permissions).
+מנהלי קבוצה ומודרטורים יכולים להזמין אורחים כאשר התוכנית של הקבוצה תומכת בגישת אורחים. גם חברי קבוצה יכולים להזמין אורחים כאשר האפשרות [חברים יכולים להזמין אורחים](/en/user_manual/groups/settings/permissions#members-can-invite-guests) מופעלת.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -116,4 +116,4 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 יש להשתמש בשדה **מצא או הזמן אנשים** כדי לסנן את רשימת חברי השרשור הנוכחיים. יש לנקות את השדה כדי להציג שוב את הרשימה המלאה, ולהשתמש בפקדי העמודים כדי לדפדף ברשימות ארוכות יותר. בחירת נמענים מחליפה זמנית את רשימת החברים בהודעת ההזמנה עד לשליחה או לניקוי הבחירה.
 
-מנהלי שרשור ומנהלי קבוצה יכולים להסיר אורח באמצעות פתיחת תפריט שלוש הנקודות (**⋯**) לצד שמו ובחירה באפשרות **הסר מהדיון**. חברי קבוצה שומרים על הגישה מתוקף חברותם בקבוצה.
+מנהלי קבוצה, מודרטורים ומנהלי שרשור יכולים להסיר אורח באמצעות פתיחת תפריט שלוש הנקודות (**⋯**) לצד שמו ובחירה באפשרות **הסר מהדיון**. חברי קבוצה שומרים על הגישה מתוקף חברותם בקבוצה.

@@ -1,14 +1,14 @@
 ---
 title: Mover itens entre conversas
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: 823522777eb1f4cb
+  introduction: 326aa0c865cfe48b
 title_source: d5f8d27c1ae21eb0
 title_generated: '0791a7b46727d48d'
 ---
@@ -19,7 +19,7 @@ title_generated: '0791a7b46727d48d'
 
 Mova comentários ou enquetes quando uma discussão pertencer a outra conversa, quando uma discussão se dividir em assuntos separados ou quando você quiser combinar conversas relacionadas.
 
-Admins do grupo podem mover itens. Membros também podem mover itens quando **Os membros podem gerenciar discussões e comentários.** estiver habilitado em [Permissões do grupo](/en/user_manual/groups/settings/permissions).
+Admins do grupo, moderadores e [admins da conversa](/en/user_manual/groups/roles#thread-admin) podem mover itens entre conversas que administram. Consulte [Funções do grupo](/en/user_manual/groups/roles).
 
 1. Abra o menu de três pontos (**⋯**) de um item e selecione **Mover item**.
 

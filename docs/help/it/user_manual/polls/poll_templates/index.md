@@ -1,13 +1,13 @@
 ---
 title: Modelli di sondaggio
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: 37dc02d511798064
-  who-can-manage-templates: 86d25fbe4b4a0234
+  who-can-manage-templates: ca41a6647c43df59
   create-a-poll-template: 7ae714a8da3ec346
   template-title-subtitle-and-help: bfc208b5707e9724
   voting-method: 7eef6265bfd81a55
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: c0bc7286e72846c9
   save-a-poll-as-a-template: db085105e9768b48
   start-a-new-template: 0a365a328e408f76
-  configure-the-template: aae7842fab750514
+  configure-the-template: 564fbc04910c700d
   edit-a-default-template: eda37e0867868d46
 title_source: 114cca246e357304
 title_generated: ea088d8e86a3eb3c
@@ -88,7 +88,7 @@ Assegna al modello un nome e un sottotitolo che rendano chiaro quando sceglierlo
 
 ![Il modulo del modello di sondaggio Regatta funding motion che mostra titolo, sottotitolo, testo di aiuto e metodo di voto](poll_template_new.png)
 
-Per i sondaggi autonomi, **Solo gli amministratori possono aggiungere allegati** limita l'aggiunta di nuovi file e immagini incorporate (anche nelle risposte e nelle repliche) agli amministratori della conversazione e agli amministratori del gruppo. I sondaggi all'interno di una conversazione esistente seguono l'impostazione degli allegati di quella conversazione. La modifica di un modello influisce solo sui sondaggi futuri.
+Per i sondaggi autonomi, **Solo gli amministratori possono aggiungere allegati** limita l'aggiunta di nuovi file e immagini incorporate (anche nelle risposte e nelle repliche) agli amministratori del gruppo, ai moderatori e agli amministratori della conversazione. I sondaggi all'interno di una conversazione esistente seguono l'impostazione degli allegati di quella conversazione. La modifica di un modello influisce solo sui sondaggi futuri.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Modificare, rimuovere o eliminare un modello non altera mai le proposte o i sond
 
 ### Chi può gestire i modelli
 
-Gli amministratori del gruppo e i moderatori possono creare e gestire i modelli di sondaggio nel proprio gruppo, mentre gli amministratori del gruppo gestiscono la visibilità e l'ordine dei modelli predefiniti. Gli amministratori del gruppo possono anche attivare **I membri possono creare modelli** in **Impostazioni del gruppo** → **Permessi**, così che i membri possano creare modelli e gestire quelli che hanno creato.
+Gli amministratori del gruppo e i moderatori possono creare e gestire i modelli di sondaggio nel proprio gruppo, mentre gli amministratori del gruppo gestiscono la visibilità e l'ordine dei modelli predefiniti. Gli amministratori del gruppo possono anche attivare [I membri possono creare modelli](/en/user_manual/groups/settings/permissions#members-can-create-templates) in **Impostazioni del gruppo** → **Permessi**, così che i membri possano creare modelli e gestire quelli che hanno creato.

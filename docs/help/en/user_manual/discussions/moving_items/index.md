@@ -4,7 +4,7 @@
 
 Move comments or polls when a conversation belongs in another thread, when one discussion splits into separate topics, or when you want to combine related threads.
 
-Group admins can move items. Members can also move items when **Members can manage discussions and comments** is enabled in [Group permissions](/en/user_manual/groups/settings/permissions).
+Group admins, moderators, and [thread admins](/en/user_manual/groups/roles#thread-admin) can move items between threads they administer. See [Group roles](/en/user_manual/groups/roles).
 
 1. Open the three-dot menu (**⋯**) on an item and select **Move item**.
 

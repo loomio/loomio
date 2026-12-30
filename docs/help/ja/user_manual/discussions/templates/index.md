@@ -1,36 +1,36 @@
 ---
 title: ディスカッションテンプレート
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
 generated:
   introduction: f7d37afab38c639f
   how-templates-are-used: 569972786cb2c2d9
-  choose-who-is-notified-by-default: bf324398d9945b29
-  template-settings: a6384ea791a33c33
+  choose-who-is-notified-by-default: '0882a9354303e905'
+  template-settings: 6c7c31bd64efca84
   example-bottle-trial-review: fc5017e7800b8e24
-  create-a-template: 76a5dbba70d36fd9
-  manage-the-template-list: fee48b7fac8bc0f2
+  create-a-template: 0df26e83a178e6d7
+  manage-the-template-list: a22410b1eeeedeaf
   share-templates-between-groups: f3f1307c3dc15432
-  let-members-create-templates: fbd3d83b296fc2d9
+  let-members-create-templates: e05171ce2d2e9574
   templates-for-non-members: '0949114935173899'
   related: 598d7dc77dd05b00
-  save-an-existing-discussion-as-a-template: 3b8f862d4d630d9e
+  save-an-existing-discussion-as-a-template: 0111bc8a26c7c61f
 title_source: 5ac608aa42806d13
 title_generated: d90989df1a626938
 ---
@@ -74,13 +74,13 @@ title_generated: d90989df1a626938
 
 作成者は、ディスカッションを始める前にいつでも招待リストを変更できます。グループを削除して誰にも通知しないようにしたり、代わりに特定の人を追加したりできます。この設定が影響するのは通知だけです。どちらを選んでも、グループのメンバーはグループ内でディスカッションを見つけて読むことができます。
 
-招待リストにグループが追加されるのは、作成者にグループ全員への通知が許可されている場合だけです。管理者は常にグループ全員に通知できます。メンバーは、グループの権限で**メンバーはグループ内の全員に通知できます**が有効になっている場合に通知できます。
+招待リストにグループが追加されるのは、作成者にグループ全員への通知が許可されている場合だけです。グループ管理者とモデレーターは常にグループ全員に通知できます。メンバーは、[メンバーはグループ内の全員に通知できます](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group)が有効になっている場合に通知できます。
 
 <!-- translation-section: template-settings -->
 
 ## テンプレートの設定
 
-グループの管理者は、テンプレート一覧で各テンプレートの横にある操作メニューから編集できます。フォームには次の設定があります。
+グループ管理者とモデレーターは、テンプレート一覧で各テンプレートの横にある操作メニューから編集できます。フォームには次の設定があります。
 
 ![レガッタ資金申請のディスカッションテンプレート設定フォーム](form.png)
 
@@ -96,7 +96,7 @@ title_generated: d90989df1a626938
 - **アンケートテンプレート**：この手順で推奨するアンケートです。新しいディスカッションのフォームに一覧表示されます。また、ディスカッション内でアンケートを始める際にも先頭に表示されます。自動的に開始されることはありません。
 - **同時に開けるアンケートは1つだけです**：現在のアンケートが締め切られるまで、別のアンケートを開始できないようにします。新しいテンプレートでは、デフォルトでチェックが外れています。
 - **コメントの文字数制限**：必要に応じて設定できるコメントの最大文字数です。
-- **管理者のみ添付ファイルを追加できます**：このテンプレートから始めたディスカッションでは、新しいファイルや本文中の画像を追加できる人を、スレッドの管理者とグループの管理者に限定します。
+- **管理者のみ添付ファイルを追加できます**：このテンプレートから始めたディスカッションでは、新しいファイルや本文中の画像を追加できる人を、グループ管理者、モデレーター、スレッドの管理者に限定します。
 
 デフォルトのタイトルは、毎回そのまま使っても正確な場合にのみ設定します。それ以外の場合は、具体的な振り返りの対象、期間、文書、決定の名前を作成者が入力できるよう、タイトルの例を記載します。
 
@@ -112,7 +112,7 @@ All Hands Sailing Clubでは、フリートがレガッタの資金を申請す�
 
 ## テンプレートを作成する
 
-グループの管理者は、テンプレート一覧から**新しいテンプレート**を選択できます。Loomioのギャラリーから例を選ぶか、空のテンプレートから始めて、必要に応じて編集し、保存します。
+グループ管理者とモデレーターは、テンプレート一覧から**新しいテンプレート**を選択できます。Loomioのギャラリーから例を選ぶか、空のテンプレートから始めて、必要に応じて編集し、保存します。
 
 ギャラリーでは検索や絞り込みができます。選んだ例は、保存するまでグループに追加されません。
 
@@ -122,7 +122,7 @@ All Hands Sailing Clubでは、フリートがレガッタの資金を申請す�
 
 ディスカッションの背景説明の下にある操作メニューから**テンプレートとして保存**を選択します。新しいテンプレートには、ディスカッションのタイトル、背景説明、タグ、スレッドの設定が引き継がれます。テンプレートのサブタイトルを追加し、内容を確認して、**テンプレートを保存**を選択します。保存したテンプレートは、グループのテンプレート一覧に表示されます。
 
-この操作はグループの管理者が利用できます。**メンバーはテンプレートを作成できます**が有効な場合は、メンバーも利用できます。この操作は、グループ内のディスカッションで利用できます。
+この操作はグループ管理者とモデレーターが利用できます。[メンバーはテンプレートを作成できます](/en/user_manual/groups/settings/permissions#members-can-create-templates)が有効な場合は、メンバーも利用できます。この操作は、グループ内のディスカッションで利用できます。
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ All Hands Sailing Clubでは、フリートがレガッタの資金を申請す�
 
 グループを作成すると、Loomioはそのグループの種類に適したテンプレート一式を追加します。最初に表示されるのは、**空のテンプレート**と**練習のディスカッション**だけです。ほかのテンプレートは非表示になっており、管理者が表示できます。
 
-グループの管理者は、テンプレートの横にある操作メニューから次の操作ができます。
+グループ管理者とモデレーターは、テンプレートの横にある操作メニューから次の操作ができます。
 
 - 内容と設定を編集します。
 - テンプレート一覧で非表示にします。
 - **隠しテンプレート**から再び表示します。
-- 表示されているテンプレートの順序を並べ替えます。
+- 表示されているテンプレートの順序を並べ替えます（グループ管理者のみ）。
 - JSONファイルとしてエクスポートします。
 - 削除します。
 
@@ -153,9 +153,9 @@ All Hands Sailing Clubでは、フリートがレガッタの資金を申請す�
 
 ## メンバーによるテンプレート作成を許可する
 
-デフォルトでは、テンプレートを作成・編集できるのはグループの管理者だけです。管理者は、**グループ設定** → **権限**で**メンバーはテンプレートを作成できます**を有効にできます。
+デフォルトでは、テンプレートを作成・編集できるのはグループ管理者とモデレーターだけです。グループ管理者は、**グループ設定** → **権限**で[メンバーはテンプレートを作成できます](/en/user_manual/groups/settings/permissions#members-can-create-templates)を有効にできます。
 
-有効にすると、メンバーはディスカッションとアンケートのテンプレートを作成し、自分が作成したテンプレートを編集できます。管理者はグループ内のすべてのテンプレートを編集できます。メンバーのテンプレートは保存するとグループのテンプレート一覧に表示されるため、この権限を有効にする前に、命名と確認の手順について合意しておきます。
+有効にすると、メンバーはディスカッションとアンケートのテンプレートを作成し、自分が作成したテンプレートを管理できます。グループ管理者とモデレーターは、グループ内のすべてのカスタムテンプレートを管理できます。メンバーのテンプレートは保存するとグループのテンプレート一覧に表示されるため、この権限を有効にする前に、命名と確認の手順について合意しておきます。
 
 <!-- translation-section: templates-for-non-members -->
 

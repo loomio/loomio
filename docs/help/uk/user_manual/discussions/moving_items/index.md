@@ -1,14 +1,14 @@
 ---
 title: Переміщення елементів між темами
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: 43714c4273c8715a
+  introduction: 325696f917de399e
 title_source: d5f8d27c1ae21eb0
 title_generated: bd1811e8c1297e43
 ---
@@ -19,7 +19,7 @@ title_generated: bd1811e8c1297e43
 
 Переміщуйте коментарі або опитування, коли розмова належить до іншої теми, коли одне обговорення розділяється на кілька окремих питань або коли ви хочете об’єднати пов’язані теми.
 
-Адміністратори групи можуть переміщувати елементи. Учасники групи також можуть переміщувати елементи, якщо в [дозволах групи](/en/user_manual/groups/settings/permissions) увімкнено **Учасники можуть керувати обговореннями та коментарями**.
+Адміністратори групи, модератори та [адміністратори теми](/en/user_manual/groups/roles#thread-admin) можуть переміщувати елементи між темами, які вони адмініструють. Див. [Ролі в групі](/en/user_manual/groups/roles).
 
 1. Відкрийте меню з трьома крапками (**⋯**) біля елемента та оберіть **Перемістити елемент**.
 

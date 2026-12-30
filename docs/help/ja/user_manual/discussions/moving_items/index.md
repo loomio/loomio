@@ -1,14 +1,14 @@
 ---
 title: スレッド間でアイテムを移動する
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: a8a9372fadc4fe01
+  introduction: b74fd9c0350e981e
 title_source: d5f8d27c1ae21eb0
 title_generated: 2eaef5fd05f7b3dd
 ---
@@ -19,11 +19,11 @@ title_generated: 2eaef5fd05f7b3dd
 
 会話を別のスレッドに移す場合、1つのディスカッションの話題が複数に分かれた場合、関連するスレッドをまとめる場合に、コメントやアンケートを移動できます。
 
-グループの管理者はアイテムを移動できます。[グループの権限](/en/user_manual/groups/settings/permissions)で**メンバーはディスカッションやコメントを管理できる**が有効になっている場合は、メンバーもアイテムを移動できます。
+グループ管理者、モデレーター、および[スレッド管理者](/en/user_manual/groups/roles#thread-admin)は、管理しているスレッド間でアイテムを移動できます。[グループの役割](/en/user_manual/groups/roles)を参照してください。
 
 1. アイテムの三点メニュー（**⋯**）を開き、**アイテムの移動**を選択します。
 
-2. チェックボックスで移動するアイテムを選択し、スレッド上部のバナーにある**動く**を選択します。
+2. チェックボックスで移動するアイテムを選択し、スレッド上部のバナーにある**移動**を選択します。
 
 ![コメントが選択され、上部に移動バナーが表示された選択モードのスレッド](../using_discussions/comment_select.png)
 

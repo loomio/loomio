@@ -1,10 +1,10 @@
 ---
 title: コメント
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 62b8e7f9bce33d10
   reading-comments: 6a839f85d61ab577
@@ -29,10 +29,10 @@ generated:
   translating-comments: 471fe0345413e959
   comment-actions: 572638afd993aff9
   add-a-comment-to-jump-to: 1af4dc99d32466df
-  edit-a-comment-and-view-changes: a89a05ba7664e724
+  edit-a-comment-and-view-changes: 42d32872db02ffff
   copy-a-comment-link: db27637c88a8a81e
   view-notification-history: 43cbd72863a54507
-  discard-restore-or-delete-a-comment: a0409254206acbec
+  discard-restore-or-delete-a-comment: 92141a8ee3a16907
 title_source: 355f79f29d7d3c2d
 title_generated: 6b9190f59aa3a51f
 ---
@@ -128,8 +128,8 @@ Loomioからのメールにメールで返信できると記載されている�
 
 次のいずれかの場合にコメントを編集できます。
 
-- 自分が書いたコメントで、グループがメンバーによる自分のコメントの編集を許可している場合
-- グループの管理者で、[グループの権限](/en/user_manual/groups/settings/permissions)で**管理者はメンバーのコメントを編集できます**が有効になっている場合
+- 自分が書いたコメントで、[メンバーは自分のコメントを編集できます](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments)が有効になっている場合
+- グループ管理者、モデレーター、またはスレッド管理者で、[管理者はメンバーのコメントを編集できます](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments)が有効になっている場合
 
 コメントの下にある**編集**を選択して更新します。編集されたコメントの下には**編集済み**のリンクが表示され、**編集済み**を選択すると編集履歴を確認できます。削除されたテキストは赤色、追加されたテキストは緑色で強調表示されます。Loomioは、各編集を誰がいつ行ったかを記録します。
 
@@ -153,7 +153,7 @@ Loomioからのメールにメールで返信できると記載されている�
 
 ### コメントの破棄、復元、削除
 
-コメントを破棄すると、スレッド内の内容が非表示になり、後で復元できるようにその場所に表示が残ります。三点メニュー（**⋯**）で**破棄**を選択すると、自分のコメントを破棄できます。グループの管理者は、どのコメントでも破棄できます。
+コメントを破棄すると、スレッド内の内容が非表示になり、後で復元できるようにその場所に表示が残ります。三点メニュー（**⋯**）で**破棄**を選択すると、自分のコメントを破棄できます。グループ管理者、モデレーター、およびスレッド管理者は、どのコメントでも破棄できます。
 
 **コメントを復元する**
 
@@ -163,6 +163,6 @@ Loomioからのメールにメールで返信できると記載されている�
 
 コメントを削除すると、完全に削除されます。この操作は取り消せません。
 
-グループの管理者は、破棄されたコメントをすべて削除できます。[グループの権限](/en/user_manual/groups/settings/permissions)で**メンバーは自分のコメントを削除できます**が有効になっている場合、メンバーは自分が破棄したコメントを完全に削除できます。
+グループ管理者、モデレーター、およびスレッド管理者は、返信のない破棄されたコメントをすべて完全に削除できます。[メンバーは自分のコメントを削除できます](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments)が有効になっている場合、メンバーは自分が破棄したコメントを完全に削除できます。
 
 **アイテムが削除されました**と表示された項目の三点メニュー（**⋯**）を開き、**消去**を選択して、完全に削除することを確認します。

@@ -1,36 +1,36 @@
 ---
 title: Modelli di discussione
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
 generated:
   introduction: 99c0d868c6f66383
   how-templates-are-used: 7c19406be1d8e547
-  choose-who-is-notified-by-default: 8b15a9fa96ced887
-  template-settings: 4a377e20226e218b
+  choose-who-is-notified-by-default: 3f93118e6d43b02e
+  template-settings: 31cdbfb324fedc5d
   example-bottle-trial-review: d3d45dcf8557b911
-  create-a-template: 2c97964c3151dbca
-  manage-the-template-list: dea7c70a5be3627b
+  create-a-template: '0316770840bceb29'
+  manage-the-template-list: 24960ffc38a03605
   share-templates-between-groups: b7a681dd8e122175
-  let-members-create-templates: 493aff5d847f1e60
+  let-members-create-templates: b01a593e108cd694
   templates-for-non-members: fc85c9de3acd217d
   related: 7c622437a7751c12
-  save-an-existing-discussion-as-a-template: 3d1cfc141f496d8b
+  save-an-existing-discussion-as-a-template: 2d2ae30084193ff8
 title_source: 5ac608aa42806d13
 title_generated: e69d3a4bcbeae260
 ---
@@ -74,13 +74,13 @@ I modelli integrati di Loomio, incluso **Modello vuoto**, usano **Tutti nel grup
 
 L'autore può sempre modificare l'elenco degli invitati prima di avviare la discussione. Può rimuovere il gruppo per non avvisare nessuno oppure aggiungere persone specifiche. Questa impostazione riguarda solo le notifiche. I membri del gruppo possono comunque trovare e leggere la discussione nel gruppo, qualunque opzione tu scelga.
 
-Il gruppo viene aggiunto all'elenco degli invitati solo quando l'autore ha il permesso di avvisare tutto il gruppo. Gli amministratori possono sempre farlo. I membri possono farlo quando **I membri possono avvisare tutti i membri del gruppo** è abilitato nei permessi del gruppo.
+Il gruppo viene aggiunto all'elenco degli invitati solo quando l'autore ha il permesso di avvisare tutto il gruppo. Gli amministratori del gruppo e i moderatori possono sempre farlo. I membri possono farlo quando [I membri possono avvisare tutti nel gruppo](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) è abilitato.
 
 <!-- translation-section: template-settings -->
 
 ## Impostazioni del modello
 
-Gli amministratori del gruppo possono modificare un modello dal menu delle azioni accanto al modello nell'elenco. Il modulo contiene queste impostazioni:
+Gli amministratori del gruppo e i moderatori possono modificare un modello dal menu delle azioni accanto al modello nell'elenco. Il modulo contiene queste impostazioni:
 
 ![Modulo delle impostazioni del modello di discussione per Richiesta di finanziamento per la regata](form.png)
 
@@ -96,7 +96,7 @@ Gli amministratori del gruppo possono modificare un modello dal menu delle azion
 - **Modelli di sondaggio**: i sondaggi suggeriti per questo processo. Sono elencati nel modulo per la nuova discussione. Compaiono anche per primi quando qualcuno avvia un sondaggio nella discussione. Non si avviano automaticamente.
 - **Un solo sondaggio alla volta**: impedisce di avviare un altro sondaggio finché quello attuale non è chiuso. L'opzione è deselezionata per impostazione predefinita nei nuovi modelli.
 - **limite di lunghezza dei commenti**: una lunghezza massima facoltativa per i commenti.
-- **Solo gli amministratori possono aggiungere allegati**: consente solo agli amministratori della conversazione e del gruppo di aggiungere nuovi file e immagini nel testo nelle discussioni avviate da questo modello.
+- **Solo gli amministratori possono aggiungere allegati**: limita l'aggiunta di nuovi file e immagini nel testo agli amministratori del gruppo, ai moderatori e agli amministratori della conversazione nelle discussioni avviate da questo modello.
 
 Usa un titolo predefinito solo quando resterà appropriato. Altrimenti, scrivi un titolo di esempio che inviti l'autore a indicare la revisione, il periodo, il documento o la decisione specifici.
 
@@ -112,7 +112,7 @@ Questo funziona come modello perché lo scopo e i dati da esaminare restano gli 
 
 ## Crea un modello
 
-Gli amministratori del gruppo possono selezionare **Nuovo modello** dall'elenco dei modelli. Scegli un esempio dalla galleria di Loomio oppure parti da un modello vuoto, poi adattalo e salvalo.
+Gli amministratori del gruppo e i moderatori possono selezionare **Nuovo modello** dall'elenco dei modelli. Scegli un esempio dalla galleria di Loomio oppure parti da un modello vuoto, poi adattalo e salvalo.
 
 Puoi cercare nella galleria o filtrarla. Un esempio viene aggiunto al tuo gruppo solo quando lo salvi.
 
@@ -122,7 +122,7 @@ Puoi cercare nella galleria o filtrarla. Un esempio viene aggiunto al tuo gruppo
 
 Seleziona **Salva come modello** dal menu delle azioni sotto il contesto di una discussione. Il nuovo modello conserva il titolo, il contesto, i tag e le impostazioni della conversazione. Aggiungi un sottotitolo al modello, controlla il contenuto e seleziona **Salva modello**. Il modello salvato appare nell'elenco dei modelli del gruppo.
 
-Gli amministratori del gruppo possono usare questa azione. Anche i membri possono usarla quando **I membri possono creare modelli** è abilitato. L'azione è disponibile per le discussioni in un gruppo.
+Gli amministratori del gruppo e i moderatori possono usare questa azione. Anche i membri possono usarla quando [I membri possono creare modelli](/en/user_manual/groups/settings/permissions#members-can-create-templates) è abilitato. L'azione è disponibile per le discussioni in un gruppo.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Gli amministratori del gruppo possono usare questa azione. Anche i membri posson
 
 Quando viene creato un gruppo, Loomio aggiunge una serie di modelli adatti al tipo di gruppo. All'inizio sono visibili solo **Modello vuoto** e **Discussione pratica**. Gli altri sono nascosti e gli amministratori possono renderli visibili.
 
-Gli amministratori del gruppo possono usare il menu delle azioni accanto a un modello per:
+Gli amministratori del gruppo e i moderatori possono usare il menu delle azioni accanto a un modello per:
 
 - modificarne i contenuti e le impostazioni;
 - nasconderlo dall'elenco dei modelli;
 - renderlo visibile da **Modelli nascosti**;
-- cambiare l'ordine dei modelli visibili;
+- cambiare l'ordine dei modelli visibili (solo amministratori del gruppo);
 - esportarlo come file JSON; oppure
 - eliminarlo.
 
@@ -153,9 +153,9 @@ I link ai modelli di sondaggio personalizzati non sono inclusi nel file. Esporta
 
 ## Consenti ai membri di creare modelli
 
-Per impostazione predefinita, solo gli amministratori del gruppo possono creare e modificare i modelli. Un amministratore può abilitare **I membri possono creare modelli** in **Impostazioni del gruppo** → **Permessi**.
+Per impostazione predefinita, solo gli amministratori del gruppo e i moderatori possono creare e modificare i modelli. Un amministratore del gruppo può abilitare [I membri possono creare modelli](/en/user_manual/groups/settings/permissions#members-can-create-templates) in **Impostazioni del gruppo** → **Permessi**.
 
-Quando questa impostazione è abilitata, i membri possono creare modelli di discussione e di sondaggio e modificare quelli che hanno creato. Gli amministratori possono modificare tutti i modelli del gruppo. Il modello di un membro compare nell'elenco dei modelli del gruppo appena viene salvato, quindi concorda con il gruppo come nominare e verificare i modelli prima di abilitare questo permesso.
+Quando questa impostazione è abilitata, i membri possono creare modelli di discussione e di sondaggio e gestire quelli che hanno creato. Gli amministratori del gruppo e i moderatori possono gestire qualsiasi modello personalizzato nel gruppo. Il modello di un membro compare nell'elenco dei modelli del gruppo appena viene salvato, quindi concorda con il gruppo come nominare e verificare i modelli prima di abilitare questo permesso.
 
 <!-- translation-section: templates-for-non-members -->
 

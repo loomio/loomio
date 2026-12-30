@@ -1,14 +1,14 @@
 ---
 title: Kohteiden siirtäminen keskusteluketjujen välillä
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: 66d6a182e32a1b82
+  introduction: 7b2e37183efd4c33
 title_source: d5f8d27c1ae21eb0
 title_generated: 3fecc2262bf650ac
 ---
@@ -19,13 +19,13 @@ title_generated: 3fecc2262bf650ac
 
 Siirrä kommentteja tai kyselyjä, kun keskustelu kuuluu toiseen ketjuun, kun yksi keskustelu jakautuu erillisiksi aiheiksi tai kun haluat yhdistää toisiinsa liittyviä ketjuja.
 
-Ryhmän ylläpitäjät voivat siirtää kohteita. Myös jäsenet voivat siirtää kohteita, kun **Jäsenet voivat hallita keskusteluja ja kommentteja** on otettu käyttöön [ryhmän käyttöoikeuksissa](/en/user_manual/groups/settings/permissions).
+Ryhmän ylläpitäjät, moderaattorit ja [ketjun ylläpitäjät](/en/user_manual/groups/roles#thread-admin) voivat siirtää kohteita hallinnoimiensa ketjujen välillä. Katso [Ryhmäroolit](/en/user_manual/groups/roles).
 
 1. Avaa kohteen kolmen pisteen valikko (**⋯**) ja valitse **Siirrä kohde**.
 
-2. Valitse valintaruuduilla kohteet, jotka haluat siirtää, ja valitse sitten ketjun yläreunan bannerissa **Liikkua**.
+2. Valitse valintaruuduilla kohteet, jotka haluat siirtää, ja valitse sitten ketjun yläreunan bannerissa **Siirrä**.
 
-![Ketju valintatilassa, kommentti valittuna ja Liikkua-banneri yläreunassa](../using_discussions/comment_select.png)
+![Ketju valintatilassa, kommentti valittuna ja Siirrä-banneri yläreunassa](../using_discussions/comment_select.png)
 
 3. Valitse kohderyhmä tai alaryhmä ja etsi sitten olemassa oleva keskustelu. Jos haluat luoda uuden keskustelun, valitse **Uusi keskustelu**, lisää otsikko ja konteksti ja valitse **Aloita keskustelu**.
 

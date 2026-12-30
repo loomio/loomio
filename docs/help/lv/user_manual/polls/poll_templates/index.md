@@ -5,35 +5,35 @@ sections:
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
   edit-a-default-template: '055408064ba78e41'
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
   example-title-details-and-tags: 593ed99e29c34990
   response-options: 6385d94edae805b2
   duration-and-settings: ef808a63ad199637
   manage-the-template-list: c24f258c750fcfed
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
 generated:
   introduction: a169ca8bfc878e87
   create-a-poll-template: 324c50b406ece29b
   save-a-poll-as-a-template: 46e7178f76bdd102
   start-a-new-template: acaec69a04c240c8
   edit-a-default-template: 543098f21047e2db
-  configure-the-template: ba3f2a8fadd4fcb0
+  configure-the-template: 7f817f24becb03f2
   template-title-subtitle-and-help: 7f73fb5b652a9ad0
   voting-method: 881c76c545cbefab
   example-title-details-and-tags: 818deb3a2a4972ad
   response-options: e0a2059f88d8f2d2
   duration-and-settings: ce6bcd23031af853
   manage-the-template-list: bbbceab76eba176f
-  who-can-manage-templates: 567b1dc90cea91d5
+  who-can-manage-templates: 34d1da71cf0f10fb
 title: Aptauju veidnes
 title_source: 114cca246e357304
 title_generated: 1d19fd2fc589bb4e
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -88,7 +88,7 @@ Piešķir veidnei nosaukumu un apakšvirsrakstu, kas skaidri parāda, kad to izv
 
 ![Regates finansēšanas priekšlikuma aptaujas veidnes forma ar nosaukumu, apakšvirsrakstu, palīdzības tekstu un balsošanas metodi](poll_template_new.png)
 
-Atsevišķām aptaujām iestatījums **Tikai administratori var pievienot pielikumus** ierobežo jaunu failu un iekļauto attēlu pievienošanu (tostarp atbildēs un komentāros) tikai pavediena administratoriem un grupas administratoriem. Aptaujas esošā pavedienā ievēro šī pavediena pielikumu iestatījumu. Veidnes maiņa ietekmē tikai turpmākās aptaujas.
+Atsevišķām aptaujām iestatījums **Tikai administratori var pievienot pielikumus** ierobežo jaunu failu un iekļauto attēlu pievienošanu (tostarp atbildēs un komentāros) tikai grupas administratoriem, moderatoriem un pavediena administratoriem. Aptaujas esošā pavedienā ievēro šī pavediena pielikumu iestatījumu. Veidnes maiņa ietekmē tikai turpmākās aptaujas.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Veidnes rediģēšana, noņemšana vai dzēšana nekad nemaina priekšlikumus va
 
 ### Kas var pārvaldīt veidnes
 
-Grupas administratori un moderatori var izveidot un pārvaldīt aptauju veidnes savā grupā, savukārt grupas administratori pārvalda noklusējuma veidņu redzamību un secību. Grupas administratori var arī iespējot iestatījumu **Dalībnieki var izveidot veidnes** sadaļā **Grupas iestatījumi** → **Atļaujas**, lai dalībnieki varētu izveidot veidnes un pārvaldīt pašu izveidotās veidnes.
+Grupas administratori un moderatori var izveidot un pārvaldīt aptauju veidnes savā grupā, savukārt grupas administratori pārvalda noklusējuma veidņu redzamību un secību. Grupas administratori var arī iespējot iestatījumu [Dalībnieki var izveidot veidnes](/en/user_manual/groups/settings/permissions#members-can-create-templates) sadaļā **Grupas iestatījumi** → **Atļaujas**, lai dalībnieki varētu izveidot veidnes un pārvaldīt pašu izveidotās veidnes.

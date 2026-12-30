@@ -5,35 +5,35 @@ sections:
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
   edit-a-default-template: '055408064ba78e41'
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
   example-title-details-and-tags: 593ed99e29c34990
   response-options: 6385d94edae805b2
   duration-and-settings: ef808a63ad199637
   manage-the-template-list: c24f258c750fcfed
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
 generated:
   introduction: 90f3b94816ce481e
   create-a-poll-template: a5e76f7705f88034
   save-a-poll-as-a-template: 572f5d9af1788cfc
   start-a-new-template: 335a17c66ead33f9
   edit-a-default-template: 5e00f0b047f56bfa
-  configure-the-template: 73b9f782bc1487fd
+  configure-the-template: fe304a1710af4456
   template-title-subtitle-and-help: 84d26b115cc8deb4
   voting-method: 8468c7f1c5d5193e
   example-title-details-and-tags: 5fd4d1b176177e32
   response-options: 796b726253459ca7
   duration-and-settings: cd9e838e4dd610b7
   manage-the-template-list: 0d4fe60260d4f899
-  who-can-manage-templates: 3a0ff02619a0fdcf
+  who-can-manage-templates: cb417fb05d88b2e3
 title: Šablony anket
 title_source: 114cca246e357304
 title_generated: 53fa2422dfcd7b29
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -88,7 +88,7 @@ Zadej název a podtitul šablony tak, aby bylo na první pohled jasné, kdy ji v
 
 ![Formulář šablony ankety Návrh na financování regaty s názvem, podtitulem, textem nápovědy a metodou hlasování](poll_template_new.png)
 
-U samostatných anket nastavení **Přílohy mohou přidávat jen správci** omezuje přidávání nových souborů a obrázků vložených do textu (včetně odpovědí a reakcí) na správce vlákna a správce skupiny. Ankety v existujícím vlákně se řídí nastavením příloh daného vlákna. Změna šablony ovlivní pouze budoucí ankety.
+U samostatných anket nastavení **Přílohy mohou přidávat jen správci** omezuje přidávání nových souborů a obrázků vložených do textu (včetně odpovědí a reakcí) na správce skupiny, moderátory a správce vlákna. Ankety v existujícím vlákně se řídí nastavením příloh daného vlákna. Změna šablony ovlivní pouze budoucí ankety.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Odebráním šablony udržíš seznam **Zahájit hlasování** tvé skupiny pře
 
 ### Kdo může spravovat šablony
 
-Správci skupiny a moderátoři mohou ve své skupině vytvářet a spravovat šablony anket, zatímco správci skupiny spravují viditelnost a pořadí výchozích šablon. Správci skupiny mohou také v části **Nastavení skupiny** → **Oprávnění** zapnout možnost **Členové mohou vytvářet šablony**, aby členové mohli vytvářet šablony a spravovat ty, které sami vytvořili.
+Správci skupiny a moderátoři mohou ve své skupině vytvářet a spravovat šablony anket, zatímco správci skupiny spravují viditelnost a pořadí výchozích šablon. Správci skupiny mohou také v části **Nastavení skupiny** → **Oprávnění** zapnout možnost [Členové mohou vytvářet šablony](/en/user_manual/groups/settings/permissions#members-can-create-templates), aby členové mohli vytvářet šablony a spravovat ty, které sami vytvořili.

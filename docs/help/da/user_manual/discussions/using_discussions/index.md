@@ -10,8 +10,8 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: e61dd99c32d53f96
-  actions: 4f36516c8e5cef17
+  thread-settings-and-display: 0bcb189d028248a4
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -29,8 +29,8 @@ generated:
   invite-people: eab434b227576932
   seen-by: a24f29a60c7c78a1
   notified: 909b6d8f91129e22
-  thread-settings-and-display: 8d4fb3244abffe93
-  actions: 5d51ba398211eb84
+  thread-settings-and-display: 0cc102a3abeed059
+  actions: 5329874e3bf4eb5e
   print: b9ba87f1e6910856
   markdown: bfcd548680327c49
   pin-or-unpin-a-thread: 9fa1a85630bc5bab
@@ -42,10 +42,10 @@ title_source: 99e2d1eb313f35c4
 title_generated: ed5f8eb33af21be4
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 needs_review:
   markdown: check the interface label "**Enig**" for "**Agree**"; check the interface label "**Enig**" for "**Agree**"
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -150,7 +150,7 @@ Vælg **Inviter folk** i højre sidepanel for at invitere personer eller give de
 
 ## Trådindstillinger
 
-Trådadmins og gruppeadmins kan åbne **Trådindstillinger** for at styre, hvordan svar vises, og angive andre indstillinger for diskussionen.
+Gruppeadmins, moderatorer og trådadmins kan åbne **Trådindstillinger** for at styre, hvordan svar vises, og angive andre indstillinger for diskussionen.
 
 ![Trådindstillinger med layout, afstemningsbegrænsninger, tilladelser til vedhæftninger og en længdegrænse for kommentarer](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Når indstillingen er markeret, kan ingen starte en ny afstemning, før den aktu
 
 ### Kun admins kan tilføje vedhæftninger
 
-Aktivér denne indstilling for kun at lade trådadmins og gruppeadmins tilføje nye filer og billeder indsat i teksten i hele tråden, også i afstemningssvar og svar via e-mail. Eksisterende vedhæftninger er fortsat tilgængelige, og deltagere kan stadig redigere deres tekst eller fjerne vedhæftninger.
+Aktivér denne indstilling for kun at lade gruppeadmins, moderatorer og trådadmins tilføje nye filer og billeder indsat i teksten i hele tråden, også i afstemningssvar og svar via e-mail. Eksisterende vedhæftninger er fortsat tilgængelige, og deltagere kan stadig redigere deres tekst eller fjerne vedhæftninger.
 
 Diskussions- og afstemningsskabeloner kan angive denne indstilling for nye tråde. Se [Diskussionsskabeloner](/en/user_manual/discussions/templates) og [Afstemningsskabeloner](/en/user_manual/polls/poll_templates).
 
 ### Længdegrænse for kommentarer
 
-Angiv et maksimalt antal tegn pr. kommentar for at holde svar korte. Lad feltet stå tomt, hvis der ikke skal være en grænse. Grænsen gælder for alle, også gruppeadmins og trådadmins.
+Angiv et maksimalt antal tegn pr. kommentar for at holde svar korte. Lad feltet stå tomt, hvis der ikke skal være en grænse. Grænsen gælder for alle, også gruppeadmins, moderatorer og trådadmins.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Angiv et maksimalt antal tegn pr. kommentar for at holde svar korte. Lad feltet 
 
 Højre sidepanel viser handlinger for hele tråden. Du kan også udføre handlinger på én eller flere tråde fra enhver **Tråde**-liste ved at vælge en tråds forfatteravatar (eller afstemningsikon) for at vise afkrydsningsfelter og værktøjslinjen til massehandlinger. Hvis du vælger alle tråde på siden, kan du udvide markeringen til alle matchende tråde under de aktuelle filtre, og de fleste handlinger tilbyder knappen **Fortryd** i bekræftelsesbeskeden.
 
-De handlinger, du ser, afhænger af dine tilladelser. Gruppens administratorer kan administrere tråde, og gruppeindstillingerne kan give medlemmer adgang til nogle administrationshandlinger. Se [Gruppetilladelser](/en/user_manual/groups/settings/permissions).
+De handlinger, du ser, afhænger af din rolle og dine tilladelser. Gruppeadmins, moderatorer og trådadmins kan administrere tråde, og gruppeindstillingerne styrer, hvad medlemmer kan redigere eller tagge. Se [Grupperoller](/en/user_manual/groups/roles) og [Gruppetilladelser](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

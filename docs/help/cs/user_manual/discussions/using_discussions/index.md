@@ -10,8 +10,8 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: e61dd99c32d53f96
-  actions: 4f36516c8e5cef17
+  thread-settings-and-display: 0bcb189d028248a4
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -29,8 +29,8 @@ generated:
   invite-people: a8ec59e43a4b7a49
   seen-by: b07a20859f6e798e
   notified: 670b5aef265d4d38
-  thread-settings-and-display: 1378d7d1de7de766
-  actions: 9b8eacf2fef503aa
+  thread-settings-and-display: 4db01775a5de9a84
+  actions: 68e8f497b639711a
   print: 46ef468e493c95d6
   markdown: 345804824ad61305
   pin-or-unpin-a-thread: 0b98c5c2127934c2
@@ -42,8 +42,8 @@ title_source: 99e2d1eb313f35c4
 title_generated: 304364f6a63f25fd
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Celkem**" for "**Total**"; check the interface label "**Souhlasím**" for "**Agree**"; check the interface label "**Souhlasím**" for "**Agree**"
@@ -150,7 +150,7 @@ V pravém postranním panelu vyber **Pozvat lidi**, pokud chceš pozvat další 
 
 ## Nastavení vlákna
 
-Správci vlákna a správci skupiny mohou vybrat **Nastavení vlákna**, kde určí uspořádání odpovědí a další možnosti diskuse.
+Správci skupiny, moderátoři a správci vlákna mohou vybrat **Nastavení vlákna**, kde určí uspořádání odpovědí a další možnosti diskuse.
 
 ![Nastavení vlákna s rozvržením, omezením anket, oprávněním přidávat přílohy a limitem délky komentáře](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Když je tato možnost zaškrtnutá, nikdo nemůže zahájit další anketu, dok
 
 ### Přílohy mohou přidávat pouze správci
 
-Zapni toto nastavení, pokud chceš přidávání nových souborů a obrázků vložených do textu omezit na správce vlákna a správce skupiny v celém vlákně, včetně odpovědí v anketách a e-mailových odpovědí. Stávající přílohy zůstanou dostupné a účastníci mohou dál upravovat svůj text nebo odstraňovat přílohy.
+Zapni toto nastavení, pokud chceš přidávání nových souborů a obrázků vložených do textu omezit na správce skupiny, moderátory a správce vlákna v celém vlákně, včetně odpovědí v anketách a e-mailových odpovědí. Stávající přílohy zůstanou dostupné a účastníci mohou dál upravovat svůj text nebo odstraňovat přílohy.
 
 Toto nastavení lze pro nová vlákna určit v šablonách diskusí a anket. Viz [Šablony diskusí](/en/user_manual/discussions/templates) a [Šablony anket](/en/user_manual/polls/poll_templates).
 
 ### Limit délky komentáře
 
-Nastav maximální počet znaků v komentáři, aby odpovědi zůstaly stručné. Pro neomezenou délku nech pole prázdné. Limit platí pro všechny, včetně správců skupiny a správců vlákna.
+Nastav maximální počet znaků v komentáři, aby odpovědi zůstaly stručné. Pro neomezenou délku nech pole prázdné. Limit platí pro všechny, včetně správců skupiny, moderátorů a správců vlákna.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Nastav maximální počet znaků v komentáři, aby odpovědi zůstaly stručné
 
 Pravý postranní panel obsahuje akce pro celé vlákno. Akce můžeš provádět také u jednoho nebo více vláken z libovolného seznamu **Vlákna** — vyber avatar autora vlákna (nebo ikonu ankety), čímž se zobrazí zaškrtávací políčka a panel hromadných akcí. Když vybereš všechna vlákna na stránce, můžeš výběr rozšířit na všechna odpovídající vlákna podle aktuálních filtrů a většina akcí nabízí v potvrzovací zprávě tlačítko **Vrátit**.
 
-Dostupné akce závisí na tvých oprávněních. Správci skupiny mohou spravovat vlákna a nastavení skupiny může některé akce správy povolit i členům. Viz [Oprávnění ve skupině](/en/user_manual/groups/settings/permissions).
+Akce, které vidíš, závisí na tvé roli a oprávněních. Správci skupiny, moderátoři a správci vlákna mohou spravovat vlákna a nastavení skupiny určuje, co mohou členové upravovat nebo opatřovat štítky. Viz [Role ve skupině](/en/user_manual/groups/roles) a [Oprávnění ve skupině](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

@@ -1,10 +1,10 @@
 ---
 title: Commentaires
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 14c80a9ea897ad6e
   reading-comments: 8f35cacf8c6c66a2
@@ -29,10 +29,10 @@ generated:
   translating-comments: 3e358a06a1f282c3
   comment-actions: 680c9ff79d7e4c67
   add-a-comment-to-jump-to: d15fbbd10aa84e41
-  edit-a-comment-and-view-changes: 8411fc7f9bfc4af0
+  edit-a-comment-and-view-changes: db5fd203cc22bc72
   copy-a-comment-link: 671e3dc431f8f7f2
   view-notification-history: 20a537f03e3308fa
-  discard-restore-or-delete-a-comment: 48b40bd0bb20d26a
+  discard-restore-or-delete-a-comment: aa3328f9147307bf
 title_source: 355f79f29d7d3c2d
 title_generated: f79d7a8b3783b5fd
 ---
@@ -128,8 +128,8 @@ Sélectionnez **Retirer de la timeline** pour retirer l’élément de **Aller �
 
 Vous pouvez modifier un commentaire lorsque :
 
-- vous l’avez rédigé et le groupe autorise les membres à modifier leurs propres commentaires ; ou
-- vous êtes administrateur du groupe et l’option **Les administrateurs peuvent modifier les commentaires des membres** est activée dans [Autorisations du groupe](/en/user_manual/groups/settings/permissions).
+- vous l’avez rédigé et l’option [Les membres peuvent modifier leurs propres commentaires](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) est activée ; ou
+- vous êtes administrateur du groupe, modérateur ou administrateur du fil et l’option [Les administrateurs peuvent modifier les commentaires des membres](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) est activée.
 
 Sélectionnez **Modifier** sous un commentaire pour le mettre à jour. Un lien **Modifié** apparaît sous les commentaires modifiés ; sélectionnez **Modifié** pour consulter l’historique des modifications. Le texte supprimé est surligné en rouge et le texte ajouté en vert. Loomio enregistre qui a effectué chaque modification et à quel moment.
 
@@ -153,7 +153,7 @@ Ouvrez le menu à trois points (**⋯**) à côté d’un commentaire et sélect
 
 ### Jeter, restaurer ou supprimer un commentaire
 
-Jeter un commentaire masque son contenu dans le fil tout en laissant un emplacement permettant de le restaurer ultérieurement. Vous pouvez jeter vos propres commentaires depuis le menu à trois points (**⋯**) en sélectionnant **Jeter**. Les administrateurs du groupe peuvent jeter n’importe quel commentaire.
+Jeter un commentaire masque son contenu dans le fil tout en laissant un emplacement permettant de le restaurer ultérieurement. Vous pouvez jeter vos propres commentaires depuis le menu à trois points (**⋯**) en sélectionnant **Jeter**. Les administrateurs du groupe, les modérateurs et les administrateurs du fil peuvent jeter n’importe quel commentaire.
 
 **Restaurer un commentaire**
 
@@ -163,6 +163,6 @@ Un commentaire jeté apparaît sous la mention **Elément supprimé**. Ouvrez so
 
 Supprimer un commentaire le retire définitivement. Cette action ne peut pas être annulée.
 
-Les administrateurs du groupe peuvent supprimer n’importe quel commentaire jeté. Les membres peuvent supprimer définitivement leurs propres commentaires jetés lorsque l’option **Les membres peuvent supprimer leurs propres commentaires** est activée dans les [Permissions du groupe](/en/user_manual/groups/settings/permissions).
+Les administrateurs du groupe, les modérateurs et les administrateurs du fil peuvent supprimer définitivement tout commentaire jeté qui n’a aucune réponse. Les membres peuvent supprimer définitivement leurs propres commentaires jetés lorsque l’option [Les membres peuvent supprimer leurs propres commentaires](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) est activée.
 
 Ouvrez le menu à trois points (**⋯**) d’une entrée **Elément supprimé**, sélectionnez **Supprimer**, puis confirmez la suppression définitive.

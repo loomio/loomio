@@ -1,10 +1,10 @@
 ---
 title: Hozzászólások
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 0301747d2dda9036
   reading-comments: 9856dca51451d6b1
@@ -29,10 +29,10 @@ generated:
   translating-comments: d0aea88aef89089e
   comment-actions: 27ac21ebbb975627
   add-a-comment-to-jump-to: 1a0064a653068d06
-  edit-a-comment-and-view-changes: 0a7754500b04bff9
+  edit-a-comment-and-view-changes: 1429fecc4da9353b
   copy-a-comment-link: 0f18d5f9555d041c
   view-notification-history: fbac782d3bc805a4
-  discard-restore-or-delete-a-comment: 8f00482d50b6b48d
+  discard-restore-or-delete-a-comment: eab6201c68626e53
 title_source: 355f79f29d7d3c2d
 title_generated: ad945d454f1a4b6d
 ---
@@ -128,8 +128,8 @@ Válaszd ki a **Távolítsd el az idővonalról** lehetőséget, hogy eltávolí
 
 Akkor szerkeszthetsz egy hozzászólást, ha:
 
-- te írtad, és a csoport engedélyezi a tagoknak a saját hozzászólásaik szerkesztését; vagy
-- a csoport adminja vagy, és **Az adminisztrátorok szerkeszthetik a tagok megjegyzéseit** beállítás engedélyezve van a [Csoportjogosultságok](/en/user_manual/groups/settings/permissions) között.
+- te írtad, és [A tagok szerkeszthetik saját hozzászólásaikat](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) beállítás engedélyezve van; vagy
+- csoportadmin, moderátor vagy száladmin vagy, és [Az adminok szerkeszthetik a tagok hozzászólásait](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) beállítás engedélyezve van.
 
 Válaszd ki a hozzászólás alatti **Szerkesztés** lehetőséget a módosításához. A szerkesztett hozzászólások alatt megjelenik egy **Szerkesztette** link; válaszd ki a **Szerkesztette** lehetőséget a szerkesztési előzmények megtekintéséhez. A piros kiemelés a törölt szöveget, a zöld kiemelés a hozzáadott szöveget mutatja. A Loomio rögzíti, hogy ki és mikor végezte az egyes módosításokat.
 
@@ -153,7 +153,7 @@ Nyisd meg a hozzászólás melletti hárompontos menüt (**⋯**), és válaszd 
 
 ### Hozzászólás eldobása, visszaállítása vagy törlése
 
-Az eldobás elrejti a hozzászólás tartalmát a szálban, de a helyén egy jelölés marad, így később visszaállítható. Saját hozzászólásaidat a hárompontos menüben (**⋯**) az **Eldobni** lehetőséget választva dobhatod el. A csoport adminjai bármelyik hozzászólást eldobhatják.
+Az eldobás elrejti a hozzászólás tartalmát a szálban, de a helyén egy jelölés marad, így később visszaállítható. Saját hozzászólásaidat a hárompontos menüben (**⋯**) az **Eldobni** lehetőséget választva dobhatod el. A csoportadminok, a moderátorok és a száladminok bármelyik hozzászólást eldobhatják.
 
 **Hozzászólás visszaállítása**
 
@@ -163,6 +163,6 @@ Az eldobott hozzászólás helyén az **Elem törölve** felirat jelenik meg. Ny
 
 A törlés véglegesen eltávolítja a hozzászólást, és nem vonható vissza.
 
-A csoport adminjai bármelyik eldobott hozzászólást törölhetik. A tagok véglegesen törölhetik saját eldobott hozzászólásaikat, ha a [Csoportjogosultságok](/en/user_manual/groups/settings/permissions) között engedélyezve van **A tagok törölhetik saját megjegyzéseiket** beállítás.
+A csoportadminok, a moderátorok és a száladminok véglegesen törölhetnek bármelyik eldobott hozzászólást, amelyre nem érkezett válasz. A tagok véglegesen törölhetik saját eldobott hozzászólásaikat, ha [A tagok törölhetik saját hozzászólásaikat](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) beállítás engedélyezve van.
 
 Nyisd meg az **Elem törölve** bejegyzés hárompontos menüjét (**⋯**), válaszd ki a **Törlés** lehetőséget, és erősítsd meg a végleges törlést.

@@ -9,10 +9,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: d1b0cec54edefcd0
   reading-comments: b9c3283ced575395
@@ -23,17 +23,17 @@ generated:
   translating-comments: e84add0d1b129d2c
   comment-actions: 84c442188d88972c
   add-a-comment-to-jump-to: 6f8ef0bfa4c33aba
-  edit-a-comment-and-view-changes: 29e89bd220b74f98
+  edit-a-comment-and-view-changes: cbe98b335cf8e3b7
   copy-a-comment-link: ef1110894824fcd8
   view-notification-history: a152851e50038dac
-  discard-restore-or-delete-a-comment: d28f098c28859a7d
+  discard-restore-or-delete-a-comment: b5053d9069ba5156
 title: Kommentarer
 title_source: 355f79f29d7d3c2d
 title_generated: be79317bd85c721c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -128,8 +128,8 @@ Vælg **Fjern fra tidslinjen** for at fjerne elementet fra **Gå til**.
 
 Du kan redigere en kommentar, når:
 
-- du har skrevet den, og gruppen tillader medlemmer at redigere deres egne kommentarer; eller
-- du er gruppeadmin, og **Administratorer kan redigere medlemmers kommentarer** er aktiveret under [Gruppetilladelser](/en/user_manual/groups/settings/permissions).
+- du har skrevet den, og [Medlemmer kan redigere deres egne kommentarer](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) er aktiveret; eller
+- du er gruppeadmin, moderator eller trådadmin, og [Administratorer kan redigere medlemmers kommentarer](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) er aktiveret.
 
 Vælg **Rediger** under en kommentar for at opdatere den. Redigerede kommentarer har et **Redigeret**-link under sig; vælg **Redigeret** for at se redigeringshistorikken. Røde markeringer viser fjernet tekst, og grønne markeringer viser tilføjet tekst. Loomio registrerer, hvem der har foretaget hver redigering og hvornår.
 
@@ -153,7 +153,7 @@ Vælg **Kopier link** for at kopiere kommentarens direkte URL, så du kan linke 
 
 ### Kassér, gendan eller slet en kommentar
 
-Når du kasserer en kommentar, skjules indholdet i tråden, men der bliver en pladsholder tilbage, så kommentaren kan gendannes senere. Du kan kassere dine egne kommentarer ved at vælge **Kassér** i menuen med tre prikker (**⋯**). Gruppeadmins kan kassere alle kommentarer.
+Når du kasserer en kommentar, skjules indholdet i tråden, men der bliver en pladsholder tilbage, så kommentaren kan gendannes senere. Du kan kassere dine egne kommentarer ved at vælge **Kassér** i menuen med tre prikker (**⋯**). Gruppeadmins, moderatorer og trådadmins kan kassere alle kommentarer.
 
 **Gendan en kommentar**
 
@@ -163,6 +163,6 @@ En kasseret kommentar vises som **Varen er fjernet**. Åbn dens menu med tre pri
 
 Når du sletter en kommentar, fjernes den permanent, og det kan ikke fortrydes.
 
-Gruppeadmins kan slette alle kasserede kommentarer. Medlemmer kan slette deres egne kasserede kommentarer permanent, når **Medlemmer kan slette deres egne kommentarer** er aktiveret under [Gruppetilladelser](/en/user_manual/groups/settings/permissions).
+Gruppeadmins, moderatorer og trådadmins kan slette alle kasserede kommentarer uden svar permanent. Medlemmer kan slette deres egne kasserede kommentarer permanent, når [Medlemmer kan slette deres egne kommentarer](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) er aktiveret.
 
 Åbn menuen med tre prikker (**⋯**) på en post med teksten **Varen er fjernet**, vælg **Slet**, og bekræft den permanente sletning.

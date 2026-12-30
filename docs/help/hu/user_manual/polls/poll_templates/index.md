@@ -1,13 +1,13 @@
 ---
 title: Szavazási sablonok
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: adf10b62c8422810
-  who-can-manage-templates: f00d81cc816b1ef6
+  who-can-manage-templates: 451a2588c74b8bfc
   create-a-poll-template: 40e0eddc7f902d7c
   template-title-subtitle-and-help: d1ececbd2ed1cbb9
   voting-method: ba84fff86a37f4ff
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: ced21e37a8fe0041
   save-a-poll-as-a-template: eafcef214156c851
   start-a-new-template: b60fdb5bf7269398
-  configure-the-template: 007074a8e70329c2
+  configure-the-template: 77138c12d64a4801
   edit-a-default-template: d30befbf37a0a5f9
 title_source: 114cca246e357304
 title_generated: bf81c7a2bbcc8a9b
@@ -88,7 +88,7 @@ Adj a sablonnak olyan nevet és alcímet, amelyekből egyértelmű, mikor érdem
 
 ![A Regatta finanszírozási indítvány szavazási sablonjának űrlapja a címmel, alcímmel, súgószöveggel és szavazási móddal](poll_template_new.png)
 
-Önálló szavazásoknál a **Csak adminok adhatnak hozzá mellékletet** beállítás csak a száladminok és a csoportadminok számára engedélyezi új fájlok és szövegbe ágyazott képek hozzáadását, a válaszokban és a hozzászólásokban is. A meglévő szálon belüli szavazások az adott szál mellékletekre vonatkozó beállítását követik. A sablon módosítása csak a később indított szavazásokra van hatással.
+Önálló szavazásoknál a **Csak adminok adhatnak hozzá mellékletet** beállítás csak a csoportadminok, a moderátorok és a száladminok számára engedélyezi új fájlok és szövegbe ágyazott képek hozzáadását (a válaszokban és a hozzászólásokban is). A meglévő szálon belüli szavazások az adott szál mellékletekre vonatkozó beállítását követik. A sablon módosítása csak a később indított szavazásokra van hatással.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Egy sablon szerkesztése, eltávolítása vagy törlése soha nem módosítja a 
 
 ### Ki kezelheti a sablonokat
 
-A csoportadminok és a moderátorok létrehozhatnak és kezelhetnek szavazási sablonokat a csoportjukban, míg az alapértelmezett sablonok láthatóságát és sorrendjét a csoportadminok kezelik. A csoportadminok a **Csoport beállítások** → **Engedélyek** alatt bekapcsolhatják az **A tagok sablonokat hozhatnak létre** beállítást is, így a tagok sablonokat hozhatnak létre, és kezelhetik a saját maguk által létrehozott sablonokat.
+A csoportadminok és a moderátorok létrehozhatnak és kezelhetnek szavazási sablonokat a csoportjukban, míg az alapértelmezett sablonok láthatóságát és sorrendjét a csoportadminok kezelik. A csoportadminok a **Csoport beállítások** → **Engedélyek** alatt bekapcsolhatják az [A tagok sablonokat hozhatnak létre](/en/user_manual/groups/settings/permissions#members-can-create-templates) beállítást is, így a tagok sablonokat hozhatnak létre, és kezelhetik a saját maguk által létrehozott sablonokat.

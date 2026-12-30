@@ -11,7 +11,7 @@ sections:
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   managing-polls: ba0aa9f0f1421ef5
   edit-poll: c3ad4afdb94744ec
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   notification-history: d74b1b46e1d493c9
   export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
@@ -37,7 +37,7 @@ generated:
   editing-settings-before-voting-opens: 68838973e134111d
   managing-polls: a916f60af78a022f
   edit-poll: 4947d0fb0f539559
-  save-as-template: 5a82a931c6034906
+  save-as-template: a672b72be0259932
   notification-history: db97ffe7d51d8fc2
   export-poll: fd3ba5ed002641dc
   print: bd93f151ed14ccb8
@@ -56,8 +56,8 @@ title_source: 74a883a037bc227f
 title_generated: 115bced49291a6a0
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -276,7 +276,7 @@ source_file: docs/help/en/user_manual/polls/settings/index.md
 
 투표의 내용, 선택지, 설명, 설정을 재사용하려면 **템플릿으로 저장**을 선택하세요. 미리 채워진 양식을 검토하고 템플릿 이름과 부제목을 입력한 다음 **템플릿 저장**을 선택하세요. 그러면 그룹의 사람들이 새 투표를 시작할 때 해당 템플릿을 선택할 수 있습니다.
 
-그룹 관리자는 템플릿을 저장할 수 있습니다. 그룹 권한에서 **멤버가 템플릿을 만들 수 있습니다**가 활성화되어 있으면 멤버도 저장할 수 있습니다. 자세한 내용은 [투표 템플릿](/en/user_manual/polls/poll_templates)을 참고하세요.
+그룹 관리자와 모더레이터는 템플릿을 저장할 수 있습니다. [멤버가 템플릿을 만들 수 있습니다](/en/user_manual/groups/settings/permissions#members-can-create-templates)가 활성화되어 있으면 멤버도 저장할 수 있습니다. 자세한 내용은 [투표 템플릿](/en/user_manual/polls/poll_templates)을 참고하세요.
 
 <!-- translation-section: notification-history -->
 

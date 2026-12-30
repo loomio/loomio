@@ -11,14 +11,14 @@ generated:
   cover-image-and-logo: 90892e58cd7c58da
   name: cfed39987d1f99e3
   handle: 37ead66931549f13
-title: Profil skupiny
-title_source: 4932e030e9b908fe
-title_generated: 4d23e9c86d0adb99
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Profil
+title_source: d696a35bdd1883da
+title_generated: e267d343821f264e
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->

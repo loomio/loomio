@@ -1,13 +1,13 @@
 ---
 title: Kyselymallit
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: 3a7745aec6596cf3
-  who-can-manage-templates: 19ecac797fc1919a
+  who-can-manage-templates: f1cd4ca211865209
   create-a-poll-template: 78bc97e104c5da3e
   template-title-subtitle-and-help: 10a8461da0b3ed10
   voting-method: f13e9ab0b9d532a6
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: 90ac80ed0833bedb
   save-a-poll-as-a-template: 48874d448cb7ec99
   start-a-new-template: e0b7a89a3cf90094
-  configure-the-template: 299545649f7a360e
+  configure-the-template: 58897e2fb558d72d
   edit-a-default-template: 5f9edb3e7a03e299
 title_source: 114cca246e357304
 title_generated: 22a10edb0e6d9b26
@@ -88,7 +88,7 @@ Anna mallille nimi ja alaotsikko, joiden perusteella on helppo nähdä, milloin 
 
 ![Regatta-rahoitusesityksen kyselymallilomake, jossa näkyvät otsikko, alaotsikko, ohjeteksti ja äänestystapa](poll_template_new.png)
 
-Itsenäisissä kyselyissä **Vain ylläpitäjät voivat lisätä liitteitä** rajaa uusien tiedostojen ja tekstin sekaan lisättävien kuvien lisäämisen (myös vastauksissa ja kommenteissa) ketjun ja ryhmän ylläpitäjille. Olemassa olevassa ketjussa olevat kyselyt noudattavat kyseisen ketjun liiteasetusta. Mallin muuttaminen vaikuttaa vain tuleviin kyselyihin.
+Itsenäisissä kyselyissä **Vain ylläpitäjät voivat lisätä liitteitä** rajaa uusien tiedostojen ja tekstin sekaan lisättävien kuvien lisäämisen (myös vastauksissa ja kommenteissa) ryhmän ylläpitäjille, moderaattoreille ja ketjun ylläpitäjille. Olemassa olevassa ketjussa olevat kyselyt noudattavat kyseisen ketjun liiteasetusta. Mallin muuttaminen vaikuttaa vain tuleviin kyselyihin.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Mallin muokkaaminen tai poistaminen ei koskaan muuta ehdotuksia tai kyselyjä, j
 
 ### Kuka voi hallita malleja
 
-Ryhmän ylläpitäjät ja moderaattorit voivat luoda ja hallita kyselymalleja ryhmässään, kun taas ryhmän ylläpitäjät hallitsevat oletusmallien näkyvyyttä ja järjestystä. Ryhmän ylläpitäjät voivat myös ottaa käyttöön asetuksen **Jäsenet voivat luoda malleja** kohdassa **Ryhmäasetukset** → **Käyttöoikeudet**, jolloin jäsenet voivat luoda malleja ja hallita itse luomiaan malleja.
+Ryhmän ylläpitäjät ja moderaattorit voivat luoda ja hallita kyselymalleja ryhmässään, kun taas ryhmän ylläpitäjät hallitsevat oletusmallien näkyvyyttä ja järjestystä. Ryhmän ylläpitäjät voivat myös ottaa käyttöön asetuksen [Jäsenet voivat luoda malleja](/en/user_manual/groups/settings/permissions#members-can-create-templates) kohdassa **Ryhmäasetukset** → **Käyttöoikeudet**, jolloin jäsenet voivat luoda malleja ja hallita itse luomiaan malleja.

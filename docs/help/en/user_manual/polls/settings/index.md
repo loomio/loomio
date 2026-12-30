@@ -213,7 +213,7 @@ Select **Edit** (on the action bar for draft polls, or inside the three-dot menu
 
 Select **Save as template** to reuse the poll's content, voting options, explanations, and settings. Review the prefilled form, give the template a name and subtitle, and select **Save template**. People in the group can then choose it when starting a new poll.
 
-Group admins can save templates. Members can also save them when **Members can create templates** is enabled in group permissions. See [Poll templates](/en/user_manual/polls/poll_templates) for details.
+Group admins and moderators can save templates. Members can also save them when [Members can create templates](/en/user_manual/groups/settings/permissions#members-can-create-templates) is enabled. See [Poll templates](/en/user_manual/polls/poll_templates) for details.
 
 <!-- translation-section: notification-history -->
 

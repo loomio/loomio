@@ -1,14 +1,14 @@
 ---
 title: Kategóriacímkék
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
@@ -17,8 +17,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: 588b1b64cba13c2e
-  apply-tags: 4963f6ba2a2c4121
-  create-tags: 4e732da529719e79
+  apply-tags: 52ab89f38159763c
+  create-tags: b9fddaa708cb90f0
   edit-tags: 4af503cdd66ba0aa
   edit-tag-in-thread-or-poll: aed4c2696b3a3108
   template-tags: 03b8ded4e583745a
@@ -45,7 +45,7 @@ Az **Összes csoport** oldalon vagy egy csoport oldalán válaszd ki a szálak, 
 
 ## Címkék hozzáadása
 
-Címkézheted a saját beszélgetéseidet, szavazásaidat, következtetéseidet és hozzászólásaidat. A csoportadminok, a száladminok és a beszélgetés leírásának szerkesztésére jogosult személyek bármelyik tartalmat címkézhetik egy nem zárolt szálban. A közvetlen szálakban minden résztvevő bármelyik tartalmat címkézheti.
+Címkézheted a saját beszélgetéseidet, szavazásaidat, következtetéseidet és hozzászólásaidat. A csoportadminok, a moderátorok, a száladminok és a beszélgetés leírásának szerkesztésére jogosult személyek bármelyik tartalmat címkézhetik egy nem zárolt szálban. A közvetlen szálakban minden résztvevő bármelyik tartalmat címkézheti.
 
 Amikor szálat vagy szavazást indítasz, válaszd ki a **Címkék** mezőt, és válassz ki egy vagy több címkét. Kezdj el gépelni a lista szűréséhez. Egy címke eltávolításához válaszd ki újra, vagy kattints a címkén lévő **×** jelre.
 
@@ -56,8 +56,8 @@ Amikor szálat vagy szavazást indítasz, válaszd ki a **Címkék** mezőt, és
 A csoportban betöltött szerepek és jogosultságok határozzák meg, hogy ki hozhat létre címkéket:
 
 - **A szülőcsoport adminjai** mindig létrehozhatnak címkéket a szülőcsoport és annak alcsoportjai számára.
-- **Az alcsoport adminjai** az alcsoportjuk tartalmainak címkézése közben hozhatnak létre címkéket.
-- **Csoporttagok**, akik jogosultak tartalmak címkézésére, címkéket is létrehozhatnak, amíg **A tagok címkéket hozhatnak létre** engedély be van kapcsolva (alapértelmezés szerint bekapcsolva). Ha egy csoportadmin kikapcsolja, a tagok csak a szervezet meglévő címkéit és az adott csoport sablonjainak alapértelmezett címkéit használhatják.
+- **Az alcsoport adminjai és moderátorai** a csoportjuk tartalmainak címkézése közben hozhatnak létre címkéket.
+- **Csoporttagok**, akik jogosultak tartalmak címkézésére, címkéket is létrehozhatnak, amíg [A tagok címkéket hozhatnak létre](/en/user_manual/groups/settings/permissions#members-can-create-tags) engedély be van kapcsolva (alapértelmezés szerint bekapcsolva). Ha egy csoportadmin kikapcsolja, a tagok csak a szervezet meglévő címkéit és az adott csoport sablonjainak alapértelmezett címkéit használhatják.
 
 Ha szál vagy szavazás indításakor szeretnél címkét létrehozni, írd be a nevét a **Címkék** mezőbe, és nyomd meg az Enter billentyűt.
 

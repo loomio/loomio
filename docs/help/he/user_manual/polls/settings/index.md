@@ -1,10 +1,10 @@
 ---
 title: הגדרות
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: 8a750c10189df7fa
   delete: 6a2152d262adc506
   save-bookmark: 2fe2c6c8e6a652ea
-  save-as-template: 67007b53028bf43c
+  save-as-template: 895d58b54f35d093
   editing-settings-before-voting-opens: 716183d03b3ac562
   step-1-details: 3fa81f0d3aaed35a
   poll-settings: de3c645b58d6d393
@@ -276,7 +276,7 @@ title_generated: 2a929616c81f3e30
 
 כדי לעשות שימוש חוזר בתוכן הסקר, באפשרויות ההצבעה, בהסברים ובהגדרות שלו, יש לבחור **שמירה כתבנית**. יש לבדוק את הטופס שמולא מראש, לתת לתבנית שם וכותרת משנה ולבחור **שמור תבנית**. לאחר מכן ניתן לבחור בתבנית בעת פתיחת סקר חדש בקבוצה.
 
-מנהלי קבוצה יכולים לשמור תבניות. גם חברים יכולים לשמור תבניות כאשר האפשרות **חברים יכולים ליצור תבניות** מופעלת בהרשאות הקבוצה. לפרטים נוספים, ניתן לעיין ב[תבניות סקרים](/en/user_manual/polls/poll_templates).
+מנהלי קבוצה ומודרטורים יכולים לשמור תבניות. גם חברים יכולים לשמור תבניות כאשר האפשרות [חברים יכולים ליצור תבניות](/en/user_manual/groups/settings/permissions#members-can-create-templates) מופעלת. לפרטים נוספים, ניתן לעיין ב[תבניות סקרים](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

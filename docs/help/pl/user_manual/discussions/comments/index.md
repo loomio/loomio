@@ -9,10 +9,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: f7c4e6599091807c
   reading-comments: a39e28f0f7c029c1
@@ -23,17 +23,17 @@ generated:
   translating-comments: 202293a866af80c3
   comment-actions: a7f6b2611c484561
   add-a-comment-to-jump-to: df8d36c3af7e5233
-  edit-a-comment-and-view-changes: 4a475ce9983df074
+  edit-a-comment-and-view-changes: cbf6349c5e854081
   copy-a-comment-link: a6557f5cac241698
   view-notification-history: a740d583a6a82961
-  discard-restore-or-delete-a-comment: 37488c03120db855
+  discard-restore-or-delete-a-comment: 7b023808925b6bda
 title: Komentarze
 title_source: 355f79f29d7d3c2d
 title_generated: fe6f8513226bdb82
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -128,8 +128,8 @@ Wybierz **Usuń z osi czasu**, aby usunąć element z listy **Przejdź do**.
 
 Możesz edytować komentarz, gdy:
 
-- jest to Twój komentarz, a grupa pozwala członkom edytować własne komentarze; lub
-- jesteś administratorem grupy, a opcja **Administratorzy mogą edytować komentarze członków** jest włączona w [Uprawnieniach grupy](/en/user_manual/groups/settings/permissions).
+- jest to Twój komentarz, a opcja [Członkowie mogą edytować własne komentarze](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) jest włączona; lub
+- jesteś administratorem grupy, moderatorem lub administratorem wątku, a opcja [Administratorzy mogą edytować komentarze członków](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) jest włączona.
 
 Wybierz **Edytuj** pod komentarzem, aby go zmienić. Pod edytowanymi komentarzami pojawia się link **Edytowane**; wybierz **Edytowane**, aby zobaczyć historię zmian. Czerwone wyróżnienia pokazują usunięty tekst, a zielone — dodany tekst. Loomio zapisuje, kto i kiedy wprowadził każdą zmianę.
 
@@ -153,7 +153,7 @@ Otwórz menu z trzema kropkami (**⋯**) obok komentarza i wybierz **Historia po
 
 ### Odrzuć, przywróć lub usuń komentarz
 
-Odrzucenie komentarza ukrywa jego treść w wątku, pozostawiając znacznik, który umożliwia późniejsze przywrócenie komentarza. Możesz odrzucać własne komentarze, wybierając **Wyrzucać** z menu z trzema kropkami (**⋯**). Administratorzy grupy mogą odrzucić dowolny komentarz.
+Odrzucenie komentarza ukrywa jego treść w wątku, pozostawiając znacznik, który umożliwia późniejsze przywrócenie komentarza. Możesz odrzucać własne komentarze, wybierając **Wyrzucać** z menu z trzema kropkami (**⋯**). Administratorzy grupy, moderatorzy i administratorzy wątku mogą odrzucić dowolny komentarz.
 
 **Przywróć komentarz**
 
@@ -163,6 +163,6 @@ Odrzucony komentarz jest wyświetlany jako **Pozycja usunięta**. Otwórz jego m
 
 Usunięcie komentarza jest trwałe i nie można go cofnąć.
 
-Administratorzy grupy mogą usunąć dowolny odrzucony komentarz. Członkowie mogą trwale usuwać własne odrzucone komentarze, gdy opcja **Członkowie mogą usuwać własne komentarze** jest włączona w [Uprawnieniach grupy](/en/user_manual/groups/settings/permissions).
+Administratorzy grupy, moderatorzy i administratorzy wątku mogą trwale usunąć dowolny odrzucony komentarz, który nie ma odpowiedzi. Członkowie mogą trwale usuwać własne odrzucone komentarze, gdy opcja [Członkowie mogą usuwać własne komentarze](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) jest włączona.
 
 Otwórz menu z trzema kropkami (**⋯**) przy wpisie **Pozycja usunięta**, wybierz **Usuń** i potwierdź trwałe usunięcie.

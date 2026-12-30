@@ -1,31 +1,31 @@
 ---
 title: Sottogruppi
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: b7fb032fa39f7263
-  add-a-subgroup: 4ffe5f2225e95540
+  add-a-subgroup: 42d249dff3993ee5
   subgroup-settings: 2102921a561843bd
   privacy: 52960ce6b50f6986
-  permissions: 60fbbcca015e8f58
+  permissions: ca4d0b44ed66e96d
   find-subgroups: 4b394b18b0629528
   invite-to-a-subgroup: 96b63494d27e9ec4
   simultaneously-invite-people-to-subgroups-and-parent-group: d3033ee4756a3164
-  administer-a-subgroup: c8280b5c003ab0ee
+  administer-a-subgroup: 5306783c1c30f5b0
   delete-a-subgroup: 95c1d2971da888cf
 title_source: 9f81e728f70cae3e
 title_generated: 430c19f8b3427f82
@@ -44,13 +44,13 @@ I sottogruppi funzionano come i normali gruppi e hanno la maggior parte delle st
 ## Aggiungi un sottogruppo
 
 >[!Note]
->Le [impostazioni dei permessi](/en/user_manual/groups/settings/permissions) del gruppo principale stabiliscono chi può aggiungere sottogruppi. Per impostazione predefinita, solo gli amministratori del gruppo possono creare sottogruppi.
+>Le [impostazioni dei permessi](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) del gruppo principale stabiliscono chi può aggiungere sottogruppi. Per impostazione predefinita, solo gli amministratori del gruppo principale possono creare sottogruppi.
 
 Per creare un sottogruppo, apri la pagina del tuo gruppo principale, seleziona **Nuovo sottogruppo** nella barra laterale, inserisci un nome, scegli un'impostazione della privacy e seleziona **Avvia sottogruppo**.
 
 ![Modulo Nuovo sottogruppo per Race and Safety Team](subgroups_new.png)
 
-Quando il sottogruppo è pronto, [invita persone](/en/user_manual/groups/member_management) a farne parte. Puoi modificare il [profilo](/en/user_manual/groups/settings/profile), la [privacy](/en/user_manual/groups/settings/privacy) e i [ruoli e permessi](/en/user_manual/groups/settings/permissions) del sottogruppo da **Configurazione** nella pagina del sottogruppo.
+Quando il sottogruppo è pronto, [invita persone](/en/user_manual/groups/member_management) a farne parte. Puoi modificare il [profilo](/en/user_manual/groups/settings/profile), la [privacy](/en/user_manual/groups/settings/privacy) e i [permessi](/en/user_manual/groups/settings/permissions) del sottogruppo da **Configurazione** nella pagina del sottogruppo, e assegnare i [ruoli](/en/user_manual/groups/roles) nella scheda **Membri**.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -68,7 +68,7 @@ Quando il gruppo principale è privato, i sottogruppi possono essere solo **Visi
 
 ### Permessi
 
-Attiva **I membri del gruppo principale possono vedere le conversazioni private** in **Permessi** per consentire ai membri del gruppo principale di leggere le conversazioni del sottogruppo senza iscriversi. Questi lettori non acquisiscono il diritto di voto né diventano membri del sottogruppo.
+Attiva [I membri del gruppo principale possono vedere le conversazioni private](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads) in **Permessi** per consentire ai membri del gruppo principale di leggere le conversazioni del sottogruppo senza iscriversi. Questi lettori non acquisiscono il diritto di voto né diventano membri del sottogruppo.
 
 ![Impostazione che consente ai membri del gruppo principale di vedere le conversazioni private del sottogruppo](subgroups_private_threads_settings.png)
 
@@ -100,7 +100,7 @@ Quando selezioni **Invita** nella scheda **Membri** del tuo gruppo principale, s
 
 I sottogruppi possono avere i propri amministratori del gruppo, diversi dagli amministratori del gruppo principale.
 
-Un amministratore del gruppo principale può iscriversi a qualsiasi sottogruppo non segreto e assegnarsi il ruolo di amministratore del sottogruppo. Seleziona **Iscriviti al gruppo** nella pagina del sottogruppo, poi apri il menu delle azioni accanto al tuo nome nella scheda **Membri** e seleziona **Amministratore**.
+Un amministratore del gruppo principale può iscriversi a qualsiasi sottogruppo non segreto e assegnarsi il ruolo di amministratore del sottogruppo. Seleziona **Iscriviti al gruppo** nella pagina del sottogruppo, poi seleziona il tuo avatar nella scheda **Membri** e scegli **Ruolo → Amministratore**.
 
 >[!Note]
 >Questo non vale per i [sottogruppi con privacy **Segreto**](#privacy).

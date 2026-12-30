@@ -1,10 +1,10 @@
 ---
 title: Profilo
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
@@ -17,7 +17,7 @@ generated:
   cover-image-and-logo: b8a0c0160e1f03a2
   name: 10d671512c0604b8
   handle: '0708be9c451f7c3e'
-title_source: 4932e030e9b908fe
+title_source: d696a35bdd1883da
 title_generated: 056365107c10185a
 ---
 

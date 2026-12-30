@@ -10,8 +10,8 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: e61dd99c32d53f96
-  actions: 4f36516c8e5cef17
+  thread-settings-and-display: 0bcb189d028248a4
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -29,8 +29,8 @@ generated:
   invite-people: 9ab0cb1c63acc562
   seen-by: e52c948c4613a9ab
   notified: 4b1f570590fa4518
-  thread-settings-and-display: 99ae94b10fedba52
-  actions: a58afe46df37179e
+  thread-settings-and-display: '09ccdea16751e1da'
+  actions: 3cbd23331d02ec66
   print: 9ed755119409df90
   markdown: 797f2bbe34ea895f
   pin-or-unpin-a-thread: faf3cd2278c91edf
@@ -42,8 +42,8 @@ title_source: 99e2d1eb313f35c4
 title_generated: ef30c710f7212e21
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**D'acord**" for "**Agree**"; check the interface label "**D'acord**" for "**Agree**"
@@ -150,7 +150,7 @@ Selecciona **Convida gent** a la barra lateral dreta per convidar persones o not
 
 ## Configuració del fil
 
-Els admins del fil i els admins del grup poden seleccionar **Configuració del fil** per controlar com s'organitzen les respostes i configurar altres opcions de la discussió.
+Els admins del grup, els moderadors i els admins del fil poden seleccionar **Configuració del fil** per controlar com s'organitzen les respostes i configurar altres opcions de la discussió.
 
 ![Configuració del fil amb la disposició, els límits d'enquestes, els permisos per adjuntar fitxers i un límit de longitud dels comentaris](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Quan aquesta opció està marcada, ningú no pot començar una altra enquesta fi
 
 ### Només els admins poden afegir fitxers adjunts
 
-Activa aquesta opció perquè només els admins del fil i els admins del grup puguin afegir fitxers nous i imatges dins del text a tot el fil, incloses les respostes a les enquestes i les respostes per correu electrònic. Els fitxers adjunts existents continuen disponibles i els participants encara poden editar el seu text o eliminar fitxers adjunts.
+Activa aquesta opció perquè només els admins del grup, els moderadors i els admins del fil puguin afegir fitxers nous i imatges dins del text a tot el fil, incloses les respostes a les enquestes i les respostes per correu electrònic. Els fitxers adjunts existents continuen disponibles i els participants encara poden editar el seu text o eliminar fitxers adjunts.
 
 Les plantilles de discussió i d'enquesta poden establir aquesta opció per als fils nous. Consulta [Plantilles de discussió](/en/user_manual/discussions/templates) i [Plantilles d'enquesta](/en/user_manual/polls/poll_templates).
 
 ### Límit de longitud dels comentaris
 
-Estableix un nombre màxim de caràcters per comentari per mantenir les respostes concises. Deixa el camp en blanc si no vols cap límit. El límit s'aplica a tothom, inclosos els admins del grup i els admins del fil.
+Estableix un nombre màxim de caràcters per comentari per mantenir les respostes concises. Deixa el camp en blanc si no vols cap límit. El límit s'aplica a tothom, inclosos els admins del grup, els moderadors i els admins del fil.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Estableix un nombre màxim de caràcters per comentari per mantenir les resposte
 
 La barra lateral dreta mostra les accions per a tot el fil. També pots actuar sobre un o més fils des de qualsevol llista de **Fils** seleccionant l'avatar de l'autor d'un fil (o la icona d'enquesta) per mostrar les caselles de selecció i la barra d'eines d'accions en lot. Si selecciones tots els fils de la pàgina, pots ampliar la selecció a tots els fils que coincideixin amb els filtres actuals, i la majoria d'accions ofereixen un botó **Desfés** al missatge de confirmació.
 
-Les accions que veus depenen dels teus permisos. Els admins del grup poden gestionar els fils, i la configuració del grup pot permetre que els membres utilitzin algunes accions de gestió. Consulta [Permisos del grup](/en/user_manual/groups/settings/permissions).
+Les accions que veus depenen del teu rol i dels teus permisos. Els admins del grup, els moderadors i els admins del fil poden gestionar els fils, i la configuració del grup controla què poden editar o etiquetar els membres. Consulta [Rols del grup](/en/user_manual/groups/roles) i [Permisos del grup](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

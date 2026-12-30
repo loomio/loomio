@@ -1,14 +1,14 @@
 ---
 title: Elemek áthelyezése témák között
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: 034c46cfe4180d85
+  introduction: 534058ce76898600
 title_source: d5f8d27c1ae21eb0
 title_generated: 375785c8ed63fb0a
 ---
@@ -19,7 +19,7 @@ title_generated: 375785c8ed63fb0a
 
 Helyezz át hozzászólásokat vagy szavazásokat, ha egy beszélgetés egy másik szálba tartozik, ha egy beszélgetés több különálló témára válik szét, vagy ha kapcsolódó szálakat szeretnél összevonni.
 
-A csoport adminjai áthelyezhetnek elemeket. A tagok is áthelyezhetnek elemeket, ha a [Csoportjogosultságok](/en/user_manual/groups/settings/permissions) között engedélyezve van az **A tagok kezelhetik a beszélgetéseket és a hozzászólásokat** beállítás.
+A csoportadminok, a moderátorok és a [száladminok](/en/user_manual/groups/roles#thread-admin) áthelyezhetnek elemeket az általuk kezelt szálak között. Lásd: [Csoportszerepkörök](/en/user_manual/groups/roles).
 
 1. Nyisd meg az elem hárompontos menüjét (**⋯**), és válaszd ki az **Elem mozgatása** menüpontot.
 

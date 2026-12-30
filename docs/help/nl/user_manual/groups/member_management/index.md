@@ -1,13 +1,13 @@
 ---
-title: Leden
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Leden uitnodigen en beheren
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -16,14 +16,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: ff93225e9a22dcc2
-  removing-members: cb1851d1b967a938
+  introduction: d1ded3c85fbeeeaf
+  removing-members: dc21633ec72076bc
   leaving-group: 24a6a865fc952134
   set-title: 9b2454eff3940b6b
   member-email-addresses: e3c4cc1175f9cf84
@@ -32,13 +32,13 @@ generated:
   invite-people-to-subgroups: a80b83dfbcece745
   share-a-link-to-your-group: 6c4ae5a0dcf930f8
   request-to-join-group: 641cef5acf341371
-  review-membership-requests: bd97a9ef03fcea41
+  review-membership-requests: 6548697eaca7f639
   managing-invitations: edccc4ee7c6c7442
   invitation-notification-history: dc7a951ac46ca4b2
   re-send-invitations: 27fddb82fe3934a4
   cancelling-invitations: d3d2c9a84e007a46
-title_source: 1044a4c056d0d685
-title_generated: b79aab4dc026f732
+title_source: cd83b406c47bdccf
+title_generated: 44d70fccaa4a11f2
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ title_generated: b79aab4dc026f732
 
 Op het tabblad **Leden** op je groepspagina kun je de ledenlijst bekijken en doorzoeken, nieuwe mensen uitnodigen, lidmaatschapsverzoeken beoordelen en het lidmaatschap beheren.
 
-- **[Rollen en rechten](/en/user_manual/groups/settings/permissions):** Selecteer een of meer leden op het tabblad **Leden** en gebruik **Rol** om **Admin**, **Moderator** of **Lid** toe te wijzen, en vergelijk wat elke rol kan doen.
+- **[Groepsrollen](/en/user_manual/groups/roles):** Selecteer een of meer leden op het tabblad **Leden** en gebruik **Rol** om **Admin**, **Moderator** of **Lid** toe te wijzen, en vergelijk wat elke rol kan doen.
+- **[Groepsrechten](/en/user_manual/groups/settings/permissions):** Bepaal wie leden kan uitnodigen, lidmaatschapsverzoeken kan beoordelen en groepsinhoud kan maken of beheren.
 - **[Gedelegeerde kiezers](/en/user_manual/groups/delegated_voters):** Markeer leden als gedelegeerde zodat ze kunnen worden uitgenodigd als kiezersgroep.
 - **[Gewogen stemmen](/en/user_manual/polls/weighted_voting):** Gebruik **Stemgewichten bewerken** om standaard stemgewichten voor leden in te stellen.
 
@@ -108,7 +109,7 @@ Kies onder [Groepsprivacy](/en/user_manual/groups/settings/privacy#how-people-jo
 
 ### Lidmaatschapsverzoeken beoordelen
 
-Groepsadmins en leden met toestemming om leden toe te voegen kunnen verzoeken beoordelen onder **Lidmaatschapsverzoeken** op het tabblad **Leden**. Selecteer een of meer openstaande verzoeken om de actiebalk te openen (of gebruik de selectieknop boven de lijst).
+Groepsadmins — en moderators of leden die hiervoor toestemming hebben onder [Wie kan leden uitnodigen en verzoeken goedkeuren](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — kunnen verzoeken beoordelen onder **Lidmaatschapsverzoeken** op het tabblad **Leden**. Selecteer een of meer openstaande verzoeken om de actiebalk te openen (of gebruik de selectieknop boven de lijst).
 
 ![Paneel met lidmaatschapsverzoeken met de werkbalk Goedkeuren, Afwijzen en Negeer gemarkeerd](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ Je kunt op het tabblad **Leden** ook zoeken op e-mailadres om een specifieke per
 
 ## Leden verwijderen
 
-Groepsadmins kunnen iedereen uit de groep verwijderen. Moderators die rechten hebben om leden uit te nodigen en lidmaatschapsverzoeken goed te keuren, kunnen ook gewone leden verwijderen en openstaande uitnodigingen annuleren, maar alleen groepsadmins kunnen groepsadmins of moderators verwijderen.
+Groepsadmins kunnen iedereen uit de groep verwijderen. Moderators die toestemming hebben onder [Wie kan leden uitnodigen en verzoeken goedkeuren](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) kunnen ook gewone leden verwijderen en openstaande uitnodigingen annuleren, maar alleen groepsadmins kunnen groepsadmins of moderators verwijderen.
 
 Om een of meer mensen te verwijderen, selecteer je hun avatars op het tabblad **Leden** en kies je **Verwijderen**. In een hoofdgroep met subgroepen kun je ook geaccepteerde leden selecteren en **Toevoegen aan subgroep** kiezen om ze samen aan een subgroep toe te voegen.
 

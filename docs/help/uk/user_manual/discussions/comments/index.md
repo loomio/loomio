@@ -1,10 +1,10 @@
 ---
 title: Коментарі
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 87182c565da2da3d
   reading-comments: 4fb8cc4014e662d8
@@ -29,10 +29,10 @@ generated:
   translating-comments: 8c2ee4679163f8a9
   comment-actions: f06fd7edec0c3098
   add-a-comment-to-jump-to: c7f6a82d37b72ca1
-  edit-a-comment-and-view-changes: f00ad0c75a6074ed
+  edit-a-comment-and-view-changes: '0598e5968dd06fe9'
   copy-a-comment-link: 27698a3c85a2b581
   view-notification-history: b123c17f873baa70
-  discard-restore-or-delete-a-comment: ec343d1830e5c7a9
+  discard-restore-or-delete-a-comment: 0d049008bf6930c3
 title_source: 355f79f29d7d3c2d
 title_generated: 36555c1f9aead291
 ---
@@ -128,8 +128,8 @@ title_generated: 36555c1f9aead291
 
 Ви можете редагувати коментар, якщо:
 
-- ви написали його й група дозволяє учасникам редагувати власні коментарі; або
-- ви є адміністратором групи й у розділі [Дозволи групи](/en/user_manual/groups/settings/permissions) увімкнено **Адміністратори можуть редагувати коментарі учасників**.
+- ви написали його й увімкнено параметр [Учасники можуть редагувати власні коментарі](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments); або
+- ви є адміністратором групи, модератором або адміністратором теми й увімкнено параметр [Адміністратори можуть редагувати коментарі учасників](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
 Виберіть **Редагувати** під коментарем, щоб оновити його. Під відредагованими коментарями відображається посилання **Відредаговано**; виберіть **Відредаговано**, щоб переглянути історію змін. Червоним виділено видалений текст, а зеленим — доданий. Loomio зберігає відомості про те, хто й коли вніс кожну зміну.
 
@@ -153,7 +153,7 @@ title_generated: 36555c1f9aead291
 
 ### Відхилення, відновлення або видалення коментаря
 
-Відхилення коментаря приховує його вміст у темі, залишаючи позначку, щоб його можна було відновити пізніше. Щоб відхилити власний коментар, відкрийте меню з трьома крапками (**⋯**) та виберіть **Відмовитись**. Адміністратори групи можуть відхиляти будь-який коментар.
+Відхилення коментаря приховує його вміст у темі, залишаючи позначку, щоб його можна було відновити пізніше. Щоб відхилити власний коментар, відкрийте меню з трьома крапками (**⋯**) та виберіть **Відмовитись**. Адміністратори групи, модератори та адміністратори теми можуть відхиляти будь-який коментар.
 
 **Відновлення коментаря**
 
@@ -163,6 +163,6 @@ title_generated: 36555c1f9aead291
 
 Видалення коментаря прибирає його назавжди. Цю дію неможливо скасувати.
 
-Адміністратори групи можуть видаляти будь-який відхилений коментар. Учасники групи можуть назавжди видаляти власні відхилені коментарі, якщо в [Дозволах групи](/en/user_manual/groups/settings/permissions) увімкнено **Учасники можуть видаляти власні коментарі**.
+Адміністратори групи, модератори та адміністратори теми можуть назавжди видалити будь-який відхилений коментар, на який немає відповідей. Учасники можуть назавжди видаляти власні відхилені коментарі, якщо увімкнено параметр [Учасники можуть видаляти власні коментарі](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments).
 
 Відкрийте меню з трьома крапками (**⋯**) біля запису **Елемент видалено**, виберіть **Видалити** та підтвердьте остаточне видалення.

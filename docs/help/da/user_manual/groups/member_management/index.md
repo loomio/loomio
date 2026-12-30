@@ -1,7 +1,7 @@
 ---
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -10,14 +10,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 8d948ca22347ced1
-  removing-members: 9078408d5435b04d
+  introduction: 9fbb1089aed5415c
+  removing-members: 941608b009056e7e
   leaving-group: b7ddaa2f06a61306
   set-title: 1a381ea8003813fb
   member-email-addresses: 3c0fef108a4cb07b
@@ -26,19 +26,19 @@ generated:
   invite-people-to-subgroups: fb7e7daeb035e29a
   share-a-link-to-your-group: 492a212a77c7414b
   request-to-join-group: 9c6292aa04fc1fed
-  review-membership-requests: 1e59b8cc90299393
+  review-membership-requests: b15d7ecd40dced34
   managing-invitations: bbba5380a202a014
   invitation-notification-history: d66437f2adc48678
   re-send-invitations: 268c9a5de5119535
   cancelling-invitations: b9378c9e66c71eef
-title: Medlemmer
-title_source: 1044a4c056d0d685
-title_generated: b831ba316ad9972e
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Inviter og administrer medlemmer
+title_source: cd83b406c47bdccf
+title_generated: eaf39fda9f7bfcce
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ translated:
 
 På fanen **Medlemmer** på din gruppeside kan du se og søge i medlemslisten, invitere nye personer, gennemgå medlemsanmodninger og administrere medlemskaber.
 
-- **[Roller og rettigheder](/en/user_manual/groups/settings/permissions):** Vælg et eller flere medlemmer på fanen **Medlemmer**, og brug **Rolle** til at tildele **Admin**, **Moderator** eller **Medlem**, og sammenlign, hvad hver rolle kan gøre.
+- **[Grupperoller](/en/user_manual/groups/roles):** Vælg et eller flere medlemmer på fanen **Medlemmer**, og brug **Rolle** til at tildele **Admin**, **Moderator** eller **Medlem**, og sammenlign, hvad hver rolle kan gøre.
+- **[Grupperettigheder](/en/user_manual/groups/settings/permissions):** Bestem, hvem der kan invitere medlemmer, gennemgå medlemsanmodninger og oprette eller administrere gruppeindhold.
 - **[Delegerede vælgere](/en/user_manual/groups/delegated_voters):** Marker medlemmer som delegerede, så de kan inviteres som stemmeberettiget målgruppe.
 - **[Vægtet afstemning](/en/user_manual/polls/weighted_voting):** Brug **Rediger stemmevægte** til at indstille standardstemmevægte for medlemmer.
 
@@ -108,7 +109,7 @@ Under [Gruppens privatliv](/en/user_manual/groups/settings/privacy#how-people-jo
 
 ### Gennemgå medlemsanmodninger
 
-Gruppeadmins og medlemmer med tilladelse til at tilføje medlemmer kan gennemgå anmodninger under **Medlemsanmodninger** på fanen **Medlemmer**. Vælg en eller flere afventende anmodninger for at åbne handlingsværktøjslinjen (eller brug valgknappen over listen).
+Gruppeadmins – samt moderatorer eller medlemmer med tilladelse under [Hvem kan invitere medlemmer og godkende anmodninger](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – kan gennemgå anmodninger under **Medlemsanmodninger** på fanen **Medlemmer**. Vælg en eller flere afventende anmodninger for at åbne handlingsværktøjslinjen (eller brug valgknappen over listen).
 
 ![Panel for medlemsanmodninger, der fremhæver værktøjslinjen med Godkend, Nedgang og Ignorér](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ Du kan også søge efter medlemmer via e-mailadresse på fanen **Medlemmer** for
 
 ## Fjern medlemmer
 
-Gruppeadmins kan fjerne alle fra gruppen. Moderatorer, der har tilladelse til at invitere medlemmer og godkende anmodninger om medlemskab, kan også fjerne almindelige medlemmer og annullere afventende invitationer, men kun gruppeadmins kan fjerne gruppeadmins eller moderatorer.
+Gruppeadmins kan fjerne alle fra gruppen. Moderatorer, der har tilladelse under [Hvem kan invitere medlemmer og godkende anmodninger](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests), kan også fjerne almindelige medlemmer og annullere afventende invitationer, men kun gruppeadmins kan fjerne gruppeadmins eller moderatorer.
 
 For at fjerne en eller flere personer skal du vælge deres avatarer på fanen **Medlemmer** og vælge **Fjern**. I en hovedgruppe med undergrupper kan du også vælge accepterede medlemmer og vælge **Tilføj til undergruppe** for at tilføje dem til en undergruppe sammen.
 

@@ -9,10 +9,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 7abfd905e898122f
   reading-comments: 610c7713af288652
@@ -23,17 +23,17 @@ generated:
   translating-comments: 79e9c1492a74174e
   comment-actions: 44c3e11d486b7837
   add-a-comment-to-jump-to: b7b0d07b0de4920f
-  edit-a-comment-and-view-changes: a1e19d3d46c327fc
+  edit-a-comment-and-view-changes: b0061370507b5852
   copy-a-comment-link: 448d27deaed6802c
   view-notification-history: 8fbf8fdac87379f5
-  discard-restore-or-delete-a-comment: b6d8bb8e3cf5ce86
+  discard-restore-or-delete-a-comment: 59aff5d7da074641
 title: Komentáře
 title_source: 355f79f29d7d3c2d
 title_generated: ba7004301ba14673
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -128,8 +128,8 @@ Vyber **Odebrat z časové osy** a odeber položku ze seznamu **Přejít na**.
 
 Komentář můžeš upravit, pokud:
 
-- jde o tvůj komentář a skupina umožňuje členům upravovat vlastní komentáře; nebo
-- jsi správce skupiny a v [oprávněních skupiny](/en/user_manual/groups/settings/permissions) je zapnutá možnost **Správci mohou upravovat komentáře členů**.
+- jde o tvůj komentář a je zapnutá možnost [Členové mohou upravovat vlastní komentáře](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments); nebo
+- jsi správce skupiny, moderátor nebo správce vlákna a je zapnutá možnost [Správci mohou upravovat komentáře členů](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
 Vyber **Upravit** pod komentářem a uprav ho. Pod upravenými komentáři se zobrazuje odkaz **Upraveno**; vyber **Upraveno** a zobraz historii úprav. Červené zvýraznění označuje odstraněný text a zelené zvýraznění přidaný text. Loomio zaznamenává, kdo a kdy provedl jednotlivé úpravy.
 
@@ -153,7 +153,7 @@ Otevři nabídku se třemi tečkami (**⋯**) vedle komentáře a vyber **Histor
 
 ### Zahodit, obnovit nebo smazat komentář
 
-Zahozením komentáře se jeho obsah skryje ve vlákně, ale zůstane po něm zástupná položka, aby ho bylo možné později obnovit. Vlastní komentáře můžeš zahodit v nabídce se třemi tečkami (**⋯**) výběrem možnosti **Zahodit**. Správci skupiny mohou zahodit libovolný komentář.
+Zahozením komentáře se jeho obsah skryje ve vlákně, ale zůstane po něm zástupná položka, aby ho bylo možné později obnovit. Vlastní komentáře můžeš zahodit v nabídce se třemi tečkami (**⋯**) výběrem možnosti **Zahodit**. Správci skupiny, moderátoři a správci vlákna mohou zahodit libovolný komentář.
 
 **Obnovit komentář**
 
@@ -163,6 +163,6 @@ Zahozený komentář se zobrazí jako **Položka odstraněna**. Otevři u něj n
 
 Smazáním se komentář trvale odstraní a tento krok nelze vrátit zpět.
 
-Správci skupiny mohou smazat libovolný zahozený komentář. Členové mohou trvale smazat vlastní zahozené komentáře, pokud je v [Oprávněních skupiny](/en/user_manual/groups/settings/permissions) zapnutá možnost **Členové mohou mazat své komentáře**.
+Správci skupiny, moderátoři a správci vlákna mohou trvale smazat libovolný zahozený komentář, který nemá žádné odpovědi. Členové mohou trvale smazat vlastní zahozené komentáře, pokud je zapnutá možnost [Členové mohou mazat své komentáře](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments).
 
 U položky **Položka odstraněna** otevři nabídku se třemi tečkami (**⋯**), vyber **Smazat** a potvrď trvalé smazání.

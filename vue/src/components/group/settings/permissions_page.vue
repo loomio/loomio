@@ -64,7 +64,7 @@ async function submit() {
       v-card-text.px-5.group-form__section.group-form__permissions
         p.text-body-medium.pb-4.group-form__privacy-statement.text-medium-emphasis
           span {{ t('group_form.permissions_explanation_roles') }}
-          help-link.ml-1(path="user_manual/groups/settings/permissions")
+          help-link.ml-1(path="user_manual/groups/roles")
         v-checkbox.group-form__parent-members-can-see-discussions(
           v-if="draft.parentId && (draft.privacyIsClosed() || draft.privacyIsParentMembers())"
           v-model="draft.parentMembersCanSeeDiscussions"

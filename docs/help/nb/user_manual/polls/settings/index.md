@@ -11,7 +11,7 @@ sections:
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   managing-polls: ba0aa9f0f1421ef5
   edit-poll: c3ad4afdb94744ec
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   notification-history: d74b1b46e1d493c9
   export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
@@ -37,7 +37,7 @@ generated:
   editing-settings-before-voting-opens: 3a4be98a7ccc9995
   managing-polls: f30e857d8b6fe603
   edit-poll: e93974e50b0bbe49
-  save-as-template: dd50098e84fc2598
+  save-as-template: 3d11daff8eaa25b5
   notification-history: bd04ae04a11cf5c3
   export-poll: 0c927bb43f59a16a
   print: 604ee918bd8b9d36
@@ -56,8 +56,8 @@ title_source: 74a883a037bc227f
 title_generated: f61135856052856a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -276,7 +276,7 @@ Velg **Rediger** (på handlingslinjen for utkast til avstemninger, eller i menye
 
 Velg **Lagre som mal** for å gjenbruke avstemningens innhold, stemmealternativer, forklaringer og innstillinger. Se gjennom det forhåndsutfylte skjemaet, gi malen et navn og en undertittel, og velg **Lagre mal**. Folk i gruppen kan deretter velge den når de starter en ny avstemning.
 
-Gruppeadminer kan lagre maler. Medlemmer kan også lagre dem når **Medlemmer kan opprette maler** er aktivert i gruppens tillatelser. Se [Avstemningsmaler](/en/user_manual/polls/poll_templates) for mer informasjon.
+Gruppeadminer og moderatorer kan lagre maler. Medlemmer kan også lagre dem når [Medlemmer kan opprette maler](/en/user_manual/groups/settings/permissions#members-can-create-templates) er aktivert. Se [Avstemningsmaler](/en/user_manual/polls/poll_templates) for mer informasjon.
 
 <!-- translation-section: notification-history -->
 

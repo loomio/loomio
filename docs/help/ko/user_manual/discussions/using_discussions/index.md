@@ -10,8 +10,8 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: e61dd99c32d53f96
-  actions: 4f36516c8e5cef17
+  thread-settings-and-display: 0bcb189d028248a4
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -29,8 +29,8 @@ generated:
   invite-people: b24eebad3d055fb3
   seen-by: 630c32c98cd7a2a7
   notified: 576e3d2669a5ab33
-  thread-settings-and-display: '08728b35c5ff5140'
-  actions: c80da3a2baf3d215
+  thread-settings-and-display: 639a9b730c3d2657
+  actions: 013630c9295f24e5
   print: ca58d88604ffc93f
   markdown: 7f6225f4effe789b
   pin-or-unpin-a-thread: 7c9c49cf8876da6e
@@ -42,8 +42,8 @@ title_source: 99e2d1eb313f35c4
 title_generated: f9f56e0b6f80016d
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**합계**" for "**Total**"; check the interface label "**동의**" for "**Agree**"; check the interface label "**동의**" for "**Agree**"
@@ -150,7 +150,7 @@ needs_review:
 
 ## 스레드 설정
 
-스레드 관리자와 그룹 관리자는 **스레드 설정**을 선택해 답글 배치 방식을 변경하고 다른 토론 설정을 조정할 수 있습니다.
+그룹 관리자, 모더레이터, 스레드 관리자는 **스레드 설정**을 선택해 답글 배치 방식을 변경하고 다른 토론 설정을 조정할 수 있습니다.
 
 ![배치 방식, 투표 제한, 첨부 권한, 댓글 길이 제한이 있는 스레드 설정](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ needs_review:
 
 ### 관리자만 첨부 가능
 
-이 설정을 켜면 투표 응답과 이메일 답글을 포함한 스레드 전체에서 스레드 관리자와 그룹 관리자만 새 파일과 본문 내 이미지를 추가할 수 있습니다. 기존 첨부 파일은 계속 이용할 수 있으며, 참여자는 자신의 텍스트를 수정하거나 첨부 파일을 삭제할 수 있습니다.
+이 설정을 켜면 투표 응답과 이메일 답글을 포함한 스레드 전체에서 그룹 관리자, 모더레이터, 스레드 관리자만 새 파일과 본문 내 이미지를 추가할 수 있습니다. 기존 첨부 파일은 계속 이용할 수 있으며, 참여자는 자신의 텍스트를 수정하거나 첨부 파일을 삭제할 수 있습니다.
 
 토론 및 투표 템플릿에서 새 스레드에 이 설정을 적용할 수 있습니다. [토론 템플릿](/en/user_manual/discussions/templates)과 [투표 템플릿](/en/user_manual/polls/poll_templates)을 참고하세요.
 
 ### 댓글 길이 제한
 
-답글을 간결하게 유지하려면 댓글당 최대 글자 수를 설정하세요. 제한하지 않으려면 비워 두세요. 이 제한은 그룹 관리자와 스레드 관리자를 포함한 모든 사람에게 적용됩니다.
+답글을 간결하게 유지하려면 댓글당 최대 글자 수를 설정하세요. 제한하지 않으려면 비워 두세요. 이 제한은 그룹 관리자, 모더레이터, 스레드 관리자를 포함한 모든 사람에게 적용됩니다.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ needs_review:
 
 오른쪽 사이드바에는 스레드 전체에 적용되는 작업이 표시됩니다. 또한 모든 **스레드** 목록에서 스레드의 작성자 아바타(또는 투표 아이콘)를 선택하면 체크박스와 일괄 작업 도구 모음이 나타나며, 하나 이상의 스레드에 작업을 수행할 수 있습니다. 페이지의 모든 스레드를 선택하면 현재 필터에 일치하는 모든 스레드로 선택 범위를 확장할 수 있으며, 대부분의 작업은 확인 메시지에 **실행 취소** 버튼을 제공합니다.
 
-표시되는 작업은 권한에 따라 다릅니다. 그룹 관리자는 스레드를 관리할 수 있으며, 그룹 설정에 따라 멤버도 일부 관리 작업을 수행할 수 있습니다. [그룹 권한](/en/user_manual/groups/settings/permissions)을 참고하세요.
+표시되는 작업은 역할과 권한에 따라 다릅니다. 그룹 관리자, 모더레이터, 스레드 관리자는 스레드를 관리할 수 있으며, 그룹 설정에서 멤버가 수정하거나 태그할 수 있는 항목을 제어합니다. [그룹 역할](/en/user_manual/groups/roles)과 [그룹 권한](/en/user_manual/groups/settings/permissions)을 참고하세요.
 
 <!-- translation-section: print -->
 

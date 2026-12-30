@@ -1,7 +1,7 @@
 ---
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -10,14 +10,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: fd816cb6d4c1be90
-  removing-members: 47ebad6e3922174c
+  introduction: efae68e555b78147
+  removing-members: 5eb574d782c23370
   leaving-group: 59b078e7912c2ad3
   set-title: 0b9d7cd5c3477099
   member-email-addresses: 9c5a06a097a41fb2
@@ -26,19 +26,19 @@ generated:
   invite-people-to-subgroups: 3a51b0eaad5ba3af
   share-a-link-to-your-group: a511abe02bfb4e9d
   request-to-join-group: 3df822340f35b717
-  review-membership-requests: b5d8a5663ac74cb0
+  review-membership-requests: 034bcf3ac6655e7e
   managing-invitations: 20bcbecb0e0be68e
   invitation-notification-history: 19cabf4080174d0c
   re-send-invitations: e92cccf48e56934c
   cancelling-invitations: 2e74deb89fe0a350
-title: Membres
-title_source: 1044a4c056d0d685
-title_generated: aa52b1f704b746a8
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Convidar i gestionar membres
+title_source: cd83b406c47bdccf
+title_generated: a9221824eb9a7978
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ translated:
 
 La pestanya **Membres** de la pàgina del teu grup és on pots veure i cercar al directori de membres, convidar persones noves, revisar sol·licituds d'afiliació i gestionar els membres.
 
-- **[Rols i permisos](/en/user_manual/groups/settings/permissions):** Selecciona un o més membres a la pestanya **Membres** i fes servir **Rol** per assignar **Admin**, **Moderador** o **Membre**, i compara què pot fer cada rol.
+- **[Rols del grup](/en/user_manual/groups/roles):** Selecciona un o més membres a la pestanya **Membres** i fes servir **Rol** per assignar **Admin**, **Moderador** o **Membre**, i compara què pot fer cada rol.
+- **[Permisos del grup](/en/user_manual/groups/settings/permissions):** Controla qui pot convidar membres, revisar sol·licituds d'afiliació i crear o gestionar contingut del grup.
 - **[Votants delegats](/en/user_manual/groups/delegated_voters):** Marca membres com a delegats perquè puguin ser convidats com a audiència de votació.
 - **[Vot ponderat](/en/user_manual/polls/weighted_voting):** Fes servir **Edita el pes dels vots** per establir el pes del vot per defecte dels membres.
 
@@ -108,7 +109,7 @@ A [Privacitat del grup](/en/user_manual/groups/settings/privacy#how-people-join)
 
 ### Revisa les sol·licituds d'afiliació
 
-Els admins del grup i els membres amb permís per afegir membres poden revisar les sol·licituds a **Sol·licituds d'afiliació** dins la pestanya **Membres**. Selecciona una o més sol·licituds pendents per obrir la barra d'accions (o fes servir el botó de selecció sobre la llista).
+Els admins del grup —i els moderadors o membres autoritzats a [Qui pot convidar membres i aprovar sol·licituds](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)— poden revisar les sol·licituds a **Sol·licituds d'afiliació** dins la pestanya **Membres**. Selecciona una o més sol·licituds pendents per obrir la barra d'accions (o fes servir el botó de selecció sobre la llista).
 
 ![Panell de sol·licituds d'afiliació que destaca la barra d'accions amb Aprova, Rebutjar i Ignora](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ També pots cercar membres per adreça electrònica a la pestanya **Membres** pe
 
 ## Eliminació de membres
 
-Els admins del grup poden eliminar qualsevol persona del grup. Els moderadors que tenen permís per convidar membres i aprovar sol·licituds d'unió també poden eliminar membres habituals i cancel·lar invitacions pendents, però només els admins del grup poden eliminar admins del grup o moderadors.
+Els admins del grup poden eliminar qualsevol persona del grup. Els moderadors que tenen permís a [Qui pot convidar membres i aprovar sol·licituds](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) també poden eliminar membres habituals i cancel·lar invitacions pendents, però només els admins del grup poden eliminar admins del grup o moderadors.
 
 Per eliminar una o més persones, selecciona els seus avatars a la pestanya **Membres** i tria **Elimina**. En un grup principal amb subgrups, també pots seleccionar membres acceptats i triar **Afegeix al subgrup** per afegir-los junts a un subgrup.
 

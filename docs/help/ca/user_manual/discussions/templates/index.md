@@ -2,37 +2,37 @@
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: b6c1eac9c9127ecb
   how-templates-are-used: 9bc3a90b9ae0072a
-  choose-who-is-notified-by-default: 647ca58409be326f
-  template-settings: 314ff4d7f14e1ba4
+  choose-who-is-notified-by-default: 3345e20742e726e2
+  template-settings: 9db07ee328a5aa78
   example-bottle-trial-review: fab15f590c0cc4d3
-  create-a-template: 4ae93d67c0765dcb
-  save-an-existing-discussion-as-a-template: e5fa56854f75bf38
-  manage-the-template-list: aa5236dfca207b6c
+  create-a-template: d75fabbf425cea8c
+  save-an-existing-discussion-as-a-template: d4e35be506e1c9e1
+  manage-the-template-list: 86e1e16f03dadf18
   share-templates-between-groups: 46f91b70cc33ba25
-  let-members-create-templates: a49930a09d71d2b7
+  let-members-create-templates: a50901663b328105
   templates-for-non-members: 925ab5b440d255fa
   related: e32cf3fedb851e76
 title: Plantilles de discussió
 title_source: 5ac608aa42806d13
 title_generated: bd4cd53a93086206
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,13 +74,13 @@ Les plantilles integrades de Loomio, inclosa **Plantilla en blanc**, fan servir 
 
 L'autor sempre pot canviar la llista de persones convidades abans d'iniciar la discussió. Pot treure'n el grup per no notificar a ningú, o afegir-hi persones concretes. Aquesta configuració només afecta les notificacions. Els membres del grup poden trobar i llegir la discussió al grup sigui quina sigui l'opció que triïs.
 
-El grup només s'afegeix a la llista de persones convidades quan l'autor té permís per notificar a tot el grup. Els admins sempre ho poden fer. Els membres ho poden fer quan **Els membres poden notificar a tots els membres del grup** està activat als permisos del grup.
+El grup només s'afegeix a la llista de persones convidades quan l'autor té permís per notificar a tot el grup. Els admins del grup i els moderadors sempre ho poden fer. Els membres ho poden fer quan [Els membres poden notificar a tots els membres del grup](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) està activat.
 
 <!-- translation-section: template-settings -->
 
 ## Configuració de la plantilla
 
-Els admins del grup poden editar una plantilla des del menú d'accions que hi ha al costat, a la llista de plantilles. El formulari té aquestes opcions de configuració:
+Els admins del grup i els moderadors poden editar una plantilla des del menú d'accions que hi ha al costat, a la llista de plantilles. El formulari té aquestes opcions de configuració:
 
 ![Formulari de configuració de la plantilla de discussió per a Sol·licitud de finançament de regata](form.png)
 
@@ -96,7 +96,7 @@ Els admins del grup poden editar una plantilla des del menú d'accions que hi ha
 - **Plantilles d'enquesta**: enquestes suggerides per a aquest procés. Es mostren al formulari de discussió nova. També apareixen primer quan algú inicia una enquesta a la discussió. No s'inicien automàticament.
 - **Només una enquesta alhora**: impedeix que s'iniciï una altra enquesta fins que l'enquesta actual s'hagi tancat. Està desmarcat per defecte a les plantilles noves.
 - **Límit de longitud dels comentaris**: una longitud màxima opcional per als comentaris.
-- **Només els admins poden afegir fitxers adjunts**: restringeix l'addició de fitxers nous i imatges inserides als admins del fil i del grup en les discussions iniciades a partir d'aquesta plantilla.
+- **Només els admins poden afegir fitxers adjunts**: restringeix l'addició de fitxers nous i imatges inserides als admins del grup, moderadors i admins del fil en les discussions iniciades a partir d'aquesta plantilla.
 
 Fes servir un títol per defecte només quan hagi de continuar sent precís. Si no, escriu un exemple de títol que animi l'autor a posar nom a la revisió, el període, el document o la decisió concrets.
 
@@ -112,7 +112,7 @@ Això funciona com a plantilla perquè la finalitat i les dades es mantenen igua
 
 ## Crea una plantilla
 
-Els admins del grup poden triar **Nova plantilla** a la llista de plantilles. Tria un exemple de la galeria de Loomio o comença amb una plantilla en blanc, i després adapta-la i desa-la.
+Els admins del grup i els moderadors poden triar **Nova plantilla** a la llista de plantilles. Tria un exemple de la galeria de Loomio o comença amb una plantilla en blanc, i després adapta-la i desa-la.
 
 Pots cercar o filtrar la galeria. Un exemple no s'afegeix al teu grup fins que el deses.
 
@@ -122,7 +122,7 @@ Pots cercar o filtrar la galeria. Un exemple no s'afegeix al teu grup fins que e
 
 Tria **Desa com a plantilla** al menú d'accions que hi ha sota el context d'una discussió. La plantilla nova conserva el títol, el context, les etiquetes i la configuració del fil de la discussió. Afegeix un subtítol de plantilla, revisa el contingut i tria **Desa la plantilla**. La plantilla desada apareix a la llista de plantilles del grup.
 
-Els admins del grup poden fer servir aquesta acció. Els membres també la poden fer servir quan **Els membres poden crear plantilles** està activat. L'acció està disponible per a les discussions d'un grup.
+Els admins del grup i els moderadors poden fer servir aquesta acció. Els membres també la poden fer servir quan [Els membres poden crear plantilles](/en/user_manual/groups/settings/permissions#members-can-create-templates) està activat. L'acció està disponible per a les discussions d'un grup.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Els admins del grup poden fer servir aquesta acció. Els membres també la poden
 
 Quan es crea un grup, Loomio hi afegeix un conjunt de plantilles adequades al tipus de grup. Al principi només són visibles **Plantilla en blanc** i **Discussió pràctica**. Les altres estan ocultes, i els admins les poden fer visibles.
 
-Els admins del grup poden fer servir el menú d'accions que hi ha al costat d'una plantilla per:
+Els admins del grup i els moderadors poden fer servir el menú d'accions que hi ha al costat d'una plantilla per:
 
 - editar-ne el contingut i la configuració;
 - amagar-la de la llista de plantilles;
 - fer-la visible des de **Plantilles ocultes**;
-- canviar l'ordre de les plantilles visibles;
+- canviar l'ordre de les plantilles visibles (només admins del grup);
 - exportar-la com a fitxer JSON; o
 - eliminar-la.
 
@@ -153,9 +153,9 @@ Els enllaços a plantilles d'enquesta personalitzades no s'inclouen al fitxer. E
 
 ## Permet que els membres creïn plantilles
 
-Per defecte, només els admins del grup poden crear i editar plantilles. Un admin pot activar **Els membres poden crear plantilles** a **Configuració del grup** → **Permisos**.
+Per defecte, només els admins del grup i els moderadors poden crear i editar plantilles. Un admin del grup pot activar [Els membres poden crear plantilles](/en/user_manual/groups/settings/permissions#members-can-create-templates) a **Configuració del grup** → **Permisos**.
 
-Quan aquesta opció està activada, els membres poden crear plantilles de discussió i d'enquesta i editar les plantilles que han creat. Els admins poden editar totes les plantilles del grup. La plantilla d'un membre apareix a la llista de plantilles del grup un cop desada, així que acordeu criteris per posar-hi nom i revisar-les abans d'activar aquest permís.
+Quan aquesta opció està activada, els membres poden crear plantilles de discussió i d'enquesta i gestionar les plantilles que han creat. Els admins del grup i els moderadors poden gestionar qualsevol plantilla personalitzada del grup. La plantilla d'un membre apareix a la llista de plantilles del grup un cop desada, així que acordeu criteris per posar-hi nom i revisar-les abans d'activar aquest permís.
 
 <!-- translation-section: templates-for-non-members -->
 

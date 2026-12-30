@@ -1,13 +1,13 @@
 ---
-title: Membros
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Convidar e gerenciar membros
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -16,14 +16,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: b9c052b2125ba550
-  removing-members: 0b60311f0bec8143
+  introduction: dbe52c547893cd48
+  removing-members: dcf6c0661b0633b5
   leaving-group: de4b01ba0b1df727
   set-title: a71fe9ca943b259e
   member-email-addresses: 9428295fb6e1655d
@@ -32,13 +32,13 @@ generated:
   invite-people-to-subgroups: 6fd56a60458b39cc
   share-a-link-to-your-group: cf3a597bc3f40439
   request-to-join-group: '0833b3a4acd03f79'
-  review-membership-requests: dbc7ae5fadc9d59e
+  review-membership-requests: da4ed3087cbd0b9a
   managing-invitations: 6210361a75b16ca0
   invitation-notification-history: 4ca736a6438be40d
   re-send-invitations: 9b30b1c399d0affa
   cancelling-invitations: 9d31ae22d6bf6e6b
-title_source: 1044a4c056d0d685
-title_generated: d5fe735083409d04
+title_source: cd83b406c47bdccf
+title_generated: 34ab8681148915c8
 needs_review:
   review-membership-requests: check the interface label "**Ignorar **" for "**Ignore**"
 ---
@@ -49,7 +49,8 @@ needs_review:
 
 A aba **Membros** na página do seu grupo é onde você visualiza e busca no diretório de membros, convida novas pessoas, analisa pedidos de adesão e gerencia a participação.
 
-- **[Funções e permissões](/en/user_manual/groups/settings/permissions):** Selecione um ou mais membros na aba **Membros** e use **Função** para atribuir **Admin**, **Moderador** ou **Membro**, e compare o que cada função pode fazer.
+- **[Funções do grupo](/en/user_manual/groups/roles):** Selecione um ou mais membros na aba **Membros** e use **Função** para atribuir **Admin**, **Moderador** ou **Membro**, e compare o que cada função pode fazer.
+- **[Permissões do grupo](/en/user_manual/groups/settings/permissions):** Controle quem pode convidar membros, analisar pedidos de adesão e criar ou gerenciar conteúdo do grupo.
 - **[Eleitores delegados](/en/user_manual/groups/delegated_voters):** Marque membros como delegados para que possam ser convidados como público votante.
 - **[Votação ponderada](/en/user_manual/polls/weighted_voting):** Use **Editar pesos de voto** para definir os pesos de voto padrão dos membros.
 
@@ -110,7 +111,7 @@ Em [Privacidade do grupo](/en/user_manual/groups/settings/privacy#how-people-joi
 
 ### Analisar pedidos de adesão
 
-Admins do grupo e membros com permissão para adicionar membros podem analisar os pedidos em **Pedidos de adesão** na aba **Membros**. Selecione um ou mais pedidos pendentes para abrir a barra de ferramentas de ações (ou use o botão de seleção acima da lista).
+Admins do grupo — e moderadores ou membros com permissão em [Quem pode convidar membros e aprovar pedidos](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — podem analisar os pedidos em **Pedidos de adesão** na aba **Membros**. Selecione um ou mais pedidos pendentes para abrir a barra de ferramentas de ações (ou use o botão de seleção acima da lista).
 
 ![Painel de pedidos de adesão destacando a barra de ferramentas com Aprovar, Recusar e Ignorar](group_review_request_to_join.png)
 
@@ -172,7 +173,7 @@ Você também pode buscar membros pelo endereço de email na aba **Membros** par
 
 ## Remoção de membros
 
-Os admins do grupo podem remover qualquer pessoa do grupo. Moderadores com permissão para convidar membros e aprovar pedidos de entrada também podem remover membros comuns e cancelar convites pendentes, mas apenas admins do grupo podem remover admins do grupo ou moderadores.
+Os admins do grupo podem remover qualquer pessoa do grupo. Moderadores com permissão em [Quem pode convidar membros e aprovar pedidos](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) também podem remover membros comuns e cancelar convites pendentes, mas apenas admins do grupo podem remover admins do grupo ou moderadores.
 
 Para remover uma ou mais pessoas, selecione seus avatares na aba **Membros** e escolha **Remover**. Em um grupo principal com subgrupos, você também pode selecionar membros aceitos e escolher **Adicionar ao subgrupo** para adicioná-los juntos a um subgrupo.
 

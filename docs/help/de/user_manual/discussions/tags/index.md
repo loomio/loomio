@@ -1,14 +1,14 @@
 ---
 title: Kategorie-Schlagwörter
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
@@ -17,8 +17,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: def2a1f202d20f76
-  apply-tags: 716f316e029cc151
-  create-tags: 9e41bd8d656d5916
+  apply-tags: fa942ad79e9638de
+  create-tags: 813cb782afed2814
   edit-tags: '09ff6c562f08c75e'
   edit-tag-in-thread-or-poll: 8aec1cae319665d8
   template-tags: a8e7353e0af19161
@@ -45,7 +45,7 @@ Wähle unter **Alle Gruppen** oder auf einer Gruppenseite oberhalb der Liste mit
 
 ## Schlagwörter zuweisen
 
-Du kannst deine eigenen Diskussionen, Abstimmungen, Fazits und Kommentare mit Schlagwörtern versehen. Gruppen-Admins, Thread-Admins und Personen mit der Berechtigung, den Kontext der Diskussion zu bearbeiten, können jeden Beitrag in einem nicht gesperrten Thread mit Schlagwörtern versehen. In direkten Threads können alle Teilnehmenden jeden Beitrag mit Schlagwörtern versehen.
+Du kannst deine eigenen Diskussionen, Abstimmungen, Fazits und Kommentare mit Schlagwörtern versehen. Gruppen-Admins, Moderatoren, Thread-Admins und Personen mit der Berechtigung, den Kontext der Diskussion zu bearbeiten, können jeden Beitrag in einem nicht gesperrten Thread mit Schlagwörtern versehen. In direkten Threads können alle Teilnehmenden jeden Beitrag mit Schlagwörtern versehen.
 
 Wenn du einen Thread oder eine Abstimmung startest, wähle das Feld **Schlagwörter** und ein oder mehrere Schlagwörter aus. Beginne zu tippen, um die Liste zu filtern. Wähle ein Schlagwort erneut aus oder klicke auf **×** auf dem Schlagwort, um es zu entfernen.
 
@@ -56,8 +56,8 @@ Wenn du einen Thread oder eine Abstimmung startest, wähle das Feld **Schlagwör
 Wer Schlagwörter erstellen kann, hängt von den Rollen und Berechtigungen in der Gruppe ab:
 
 - **Admins der Hauptgruppe** können jederzeit Schlagwörter für die Hauptgruppe und ihre Untergruppen erstellen.
-- **Admins einer Untergruppe** können Schlagwörter erstellen, während sie Inhalte in ihrer Untergruppe mit Schlagwörtern versehen.
-- **Mitglieder der Gruppe**, die Inhalte mit Schlagwörtern versehen können, können auch Schlagwörter erstellen, solange **Mitglieder können Tags erstellen** aktiviert ist (standardmäßig aktiviert). Wenn ein Gruppen-Admin diese Berechtigung deaktiviert, können Mitglieder nur vorhandene Schlagwörter der Organisation und vorgegebene Schlagwörter aus Vorlagen in dieser Gruppe verwenden.
+- **Admins einer Untergruppe und Moderatoren** können Schlagwörter erstellen, während sie Inhalte in ihrer Gruppe mit Schlagwörtern versehen.
+- **Mitglieder der Gruppe**, die Inhalte mit Schlagwörtern versehen können, können auch Schlagwörter erstellen, solange [Mitglieder können Schlagwörter erstellen](/en/user_manual/groups/settings/permissions#members-can-create-tags) aktiviert ist (standardmäßig aktiviert). Wenn ein Gruppen-Admin diese Berechtigung deaktiviert, können Mitglieder nur vorhandene Schlagwörter der Organisation und vorgegebene Schlagwörter aus Vorlagen in dieser Gruppe verwenden.
 
 Um beim Starten eines Threads oder einer Abstimmung ein Schlagwort zu erstellen, gib seinen Namen in das Feld **Schlagwörter** ein und drücke die Eingabetaste.
 

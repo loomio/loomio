@@ -5,26 +5,26 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 254136c79634055f
   open-invite-people: 7cf06bb27b0b193e
   choose-an-audience: 1c512f5549bc62e7
   check-your-recipients: 18cbfb1feb799791
   invite-by-name-or-email: 4e03ee6244e02250
-  guest-access: 8437306844b1e539
+  guest-access: fb1d389cf7ebd538
   send-invitations-and-notifications: 81f3388accba3f38
-  manage-thread-members: 7dc9d2446b78c792
+  manage-thread-members: 17c11bae93f046ba
 title: Inimeste kutsumine
 title_source: b926eb8921d85971
 title_generated: bef923b0bdfba4b0
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -96,7 +96,7 @@ Külalised saavad lõime lugeda, sealhulgas varasemaid kommentaare, ning postita
 
 Külalised saavad automaatselt hääle avatud hääletustes, mis on seadistatud andma hääli uutele lõime liikmetele. Teiste hääletuste puhul lisa nad eraldi jaotises [Hääletajate haldamine](/en/user_manual/polls/manage_voters).
 
-Grupi administraatorid saavad külalisi kutsuda, kui grupi pakett toetab külaliste ligipääsu. Ka grupi liikmed saavad külalisi kutsuda, kui grupp seda lubab. Vaata [Grupi õigused](/en/user_manual/groups/settings/permissions).
+Grupi administraatorid ja moderaatorid saavad külalisi kutsuda, kui grupi pakett toetab külaliste ligipääsu. Ka grupi liikmed saavad külalisi kutsuda, kui säte [Liikmed saavad külalisi kutsuda](/en/user_manual/groups/settings/permissions#members-can-invite-guests) on lubatud.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Ava lõime külgribal **Teavitatud**, et näha, keda teavitati ja kas iga teavit
 
 Kasuta välja **Otsi või kutsu inimesi**, et filtreerida praeguste lõime liikmete loendit. Tühjenda väli, et näha uuesti kogu loendit, ja kasuta pikemate loendite puhul leheküljenuppe. Adressaatide valimine asendab liikmete loendi ajutiselt kutsesõnumiga, kuni saadad kutse või tühjendad valiku.
 
-Lõime administraatorid ja grupi administraatorid saavad külalise eemaldada, avades tema nime kõrval kolme punktiga menüü (**⋯**) ja valides **Eemalda arutelust**. Grupi liikmed säilitavad ligipääsu oma grupi liikmelisuse kaudu.
+Grupi administraatorid, moderaatorid ja lõime administraatorid saavad külalise eemaldada, avades tema nime kõrval kolme punktiga menüü (**⋯**) ja valides **Eemalda arutelust**. Grupi liikmed säilitavad ligipääsu oma grupi liikmelisuse kaudu.

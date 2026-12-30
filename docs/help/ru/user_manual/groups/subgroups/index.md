@@ -1,31 +1,31 @@
 ---
 title: Подгруппы
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 8f66b425b4ffe915
-  add-a-subgroup: be6b65e2b674ff26
+  add-a-subgroup: ee0a242d124b927d
   subgroup-settings: 1be409cb3865a31e
   privacy: a9d39e37fa4cb7dc
-  permissions: ad0db7331204bfac
+  permissions: 49a2b1e45dec7991
   find-subgroups: 5e537b20cf71723c
   invite-to-a-subgroup: 773cc2cb8e3de7a9
   simultaneously-invite-people-to-subgroups-and-parent-group: c0e34a73d9ee047b
-  administer-a-subgroup: e2cbc58e3cb7f746
+  administer-a-subgroup: 2663f285818b5eb5
   delete-a-subgroup: 4e2d0cc9678ef0b5
 title_source: 9f81e728f70cae3e
 title_generated: a3ec35ef95a0fb4a
@@ -44,13 +44,13 @@ title_generated: a3ec35ef95a0fb4a
 ## Добавление подгруппы
 
 >[!Note]
->Кто может добавлять подгруппы, определяется [настройками разрешений](/en/user_manual/groups/settings/permissions) родительской группы. По умолчанию создавать подгруппы могут только администраторы группы.
+>Кто может добавлять подгруппы, определяется [настройками разрешений](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) родительской группы. По умолчанию создавать подгруппы могут только администраторы родительской группы.
 
 Чтобы создать подгруппу, откройте страницу вашей родительской группы, выберите **Новая подгруппа** в боковом меню, введите название, выберите настройку конфиденциальности и нажмите **Начать подгруппу**.
 
 ![Форма создания подгруппы для команды по гонкам и безопасности](subgroups_new.png)
 
-Когда подгруппа будет готова, [пригласите людей](/en/user_manual/groups/member_management) вступить в неё. Вы можете изменить [профиль](/en/user_manual/groups/settings/profile), [конфиденциальность](/en/user_manual/groups/settings/privacy), а также [роли и разрешения](/en/user_manual/groups/settings/permissions) подгруппы в разделе **Настройки** на её странице.
+Когда подгруппа будет готова, [пригласите людей](/en/user_manual/groups/member_management) вступить в неё. Вы можете изменить [профиль](/en/user_manual/groups/settings/profile), [конфиденциальность](/en/user_manual/groups/settings/privacy) и [разрешения](/en/user_manual/groups/settings/permissions) подгруппы в разделе **Настройки** на её странице, а также назначить [роли](/en/user_manual/groups/roles) на вкладке **Участники**.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -68,7 +68,7 @@ title_generated: a3ec35ef95a0fb4a
 
 ### Разрешения
 
-Включите **Участники родительской группы могут видеть закрытые ветки** в разделе **Разрешения**, чтобы участники родительской группы могли читать ветки подгруппы без вступления в неё. Эти читатели не получают права голосовать и не становятся участниками подгруппы.
+Включите [Участники родительской группы могут видеть закрытые ветки](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads) в разделе **Разрешения**, чтобы участники родительской группы могли читать ветки подгруппы без вступления в неё. Эти читатели не получают права голосовать и не становятся участниками подгруппы.
 
 ![Настройка, позволяющая участникам родительской группы видеть закрытые ветки подгруппы](subgroups_private_threads_settings.png)
 
@@ -100,7 +100,7 @@ title_generated: a3ec35ef95a0fb4a
 
 У подгрупп могут быть свои администраторы, которые не обязательно являются администраторами родительской группы.
 
-Администратор родительской группы может вступить в любую несекретную подгруппу и назначить себя её администратором. Нажмите **Вступить в группу** на странице подгруппы, затем откройте меню действий рядом со своим именем на вкладке **Участники** и выберите **Администратор**.
+Администратор родительской группы может вступить в любую несекретную подгруппу и назначить себя её администратором. Нажмите **Вступить в группу** на странице подгруппы, затем нажмите на свой аватар на вкладке **Участники** и выберите **Роль → Администратор**.
 
 >[!Note]
 >Это не относится к подгруппам с настройкой [**Секретная группа**](#privacy).

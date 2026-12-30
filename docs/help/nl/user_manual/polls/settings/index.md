@@ -1,10 +1,10 @@
 ---
 title: Instellingen
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: 7b047b3c3937cb97
   delete: 7c11897e6c9d4985
   save-bookmark: 5bf0033abc261ac1
-  save-as-template: d8b52ca42446a8f8
+  save-as-template: c3c966d73fa18bc8
   editing-settings-before-voting-opens: 173aa8f10c96f678
   step-1-details: 2972daad89a4083e
   poll-settings: fd418f390595c02b
@@ -276,7 +276,7 @@ Selecteer **Bewerken** (op de actiebalk voor conceptpeilingen, of in het menu me
 
 Selecteer **Bewaren als sjabloon** om de inhoud, stemopties, toelichtingen en instellingen van de peiling opnieuw te gebruiken. Controleer het vooraf ingevulde formulier, geef het sjabloon een naam en ondertitel en selecteer **Sjabloon opslaan**. Mensen in de groep kunnen het dan kiezen wanneer ze een nieuwe peiling starten.
 
-Groepsadmins kunnen sjablonen opslaan. Leden kunnen dit ook als **Leden kunnen sjablonen maken.** is ingeschakeld in de groepsrechten. Zie [Peilingsjablonen](/en/user_manual/polls/poll_templates) voor meer informatie.
+Groepsadmins en moderators kunnen sjablonen opslaan. Leden kunnen dit ook als [Leden kunnen sjablonen maken](/en/user_manual/groups/settings/permissions#members-can-create-templates) is ingeschakeld. Zie [Peilingsjablonen](/en/user_manual/polls/poll_templates) voor meer informatie.
 
 <!-- translation-section: notification-history -->
 

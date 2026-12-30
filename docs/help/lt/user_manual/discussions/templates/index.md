@@ -2,37 +2,37 @@
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 23ddbf188ae5d550
   how-templates-are-used: 64fd6f1c92b4723b
-  choose-who-is-notified-by-default: 5369c4812c761b30
-  template-settings: 3834215a1ba3a589
+  choose-who-is-notified-by-default: 95b03e58bc893a72
+  template-settings: 8df6cc7dd0d425a2
   example-bottle-trial-review: 504b105255c6a65f
-  create-a-template: f6b1aa70a84da878
-  save-an-existing-discussion-as-a-template: bb472e2dee74edce
-  manage-the-template-list: f0b743de57092e17
+  create-a-template: 2d33ed25c7379238
+  save-an-existing-discussion-as-a-template: 5249017697c7dba8
+  manage-the-template-list: 284655ff3967efc0
   share-templates-between-groups: de47fb4a898ae1c2
-  let-members-create-templates: 0f9991bc4f0762d6
+  let-members-create-templates: 52e070c449357573
   templates-for-non-members: 444db1fb8dca3ab9
   related: 1b58a6d2d96669b2
 title: Diskusijų šablonai
 title_source: 5ac608aa42806d13
 title_generated: 12973acb4e6dc6ad
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,13 +74,13 @@ Integruotuose Loomio šablonuose, įskaitant šabloną **Tuščias šablonas**, 
 
 Autorius prieš pradėdamas diskusiją visada gali pakeisti kviečiamųjų sąrašą. Jis gali pašalinti grupę, kad niekam nebūtų pranešta, arba vietoj to pridėti konkrečius žmones. Šis nustatymas turi įtakos tik pranešimams. Grupės nariai vis tiek galės rasti ir skaityti diskusiją grupėje, kad ir kurią parinktį pasirinktum.
 
-Grupė pridedama prie kviečiamųjų sąrašo tik tada, kai autoriui leidžiama pranešti visai grupei. Administratoriai tai gali daryti visada. Nariai tai gali daryti, kai grupės leidimuose įjungtas nustatymas **Nariai gali pranešti visiems grupėje**.
+Grupė pridedama prie kviečiamųjų sąrašo tik tada, kai autoriui leidžiama pranešti visai grupei. Grupės administratoriai ir moderatoriai tai gali daryti visada. Nariai tai gali daryti, kai įjungtas leidimas [Nariai gali pranešti visiems grupėje](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group).
 
 <!-- translation-section: template-settings -->
 
 ## Šablono nustatymai
 
-Grupės administratoriai gali redaguoti šabloną iš veiksmų meniu šalia jo šablonų sąraše. Formoje yra šie nustatymai:
+Grupės administratoriai ir moderatoriai gali redaguoti šabloną iš veiksmų meniu šalia jo šablonų sąraše. Formoje yra šie nustatymai:
 
 ![Diskusijos šablono „Regatos finansavimo prašymas“ nustatymų forma](form.png)
 
@@ -96,7 +96,7 @@ Grupės administratoriai gali redaguoti šabloną iš veiksmų meniu šalia jo �
 - **Apklausų šablonai**: šiam procesui siūlomos apklausos. Jos pateikiamos naujos diskusijos formoje. Jos taip pat rodomos pirmosios, kai kas nors diskusijoje pradeda apklausą. Jos neprasideda automatiškai.
 - **Tik po vieną apklausą vienu metu**: neleidžia pradėti kitos apklausos, kol dabartinė apklausa nėra uždaryta. Naujiems šablonams pagal numatytuosius nustatymus nepažymėta.
 - **Komentaro ilgio riba**: pasirenkamas didžiausias komentarų ilgis.
-- **Priedus gali pridėti tik administratoriai**: apriboja naujų failų ir įterptųjų paveikslėlių pridėjimą tik gijos administratoriams ir grupės administratoriams diskusijose, pradėtose iš šio šablono.
+- **Priedus gali pridėti tik administratoriai**: apriboja naujų failų ir įterptųjų paveikslėlių pridėjimą tik grupės administratoriams, moderatoriams ir gijos administratoriams diskusijose, pradėtose iš šio šablono.
 
 Numatytąjį pavadinimą naudok tik tada, kai jis išliks tikslus. Priešingu atveju parašyk pavyzdinį pavadinimą, kuris paragintų autorių įvardyti konkrečią peržiūrą, laikotarpį, dokumentą ar sprendimą.
 
@@ -112,7 +112,7 @@ Tai gerai veikia kaip šablonas, nes tikslas ir duomenys kiekvieną ciklą išli
 
 ## Sukurk šabloną
 
-Grupės administratoriai šablonų sąraše gali pasirinkti **Naujas šablonas**. Pasirink pavyzdį iš Loomio galerijos arba pradėk nuo tuščio šablono, tada jį pritaikyk ir išsaugok.
+Grupės administratoriai ir moderatoriai šablonų sąraše gali pasirinkti **Naujas šablonas**. Pasirink pavyzdį iš Loomio galerijos arba pradėk nuo tuščio šablono, tada jį pritaikyk ir išsaugok.
 
 Galerijoje gali ieškoti arba filtruoti. Pavyzdys nepridedamas prie tavo grupės, kol jo neišsaugai.
 
@@ -122,7 +122,7 @@ Galerijoje gali ieškoti arba filtruoti. Pavyzdys nepridedamas prie tavo grupės
 
 Veiksmų meniu po diskusijos kontekstu pasirink **Išsaugoti kaip šabloną**. Naujas šablonas išlaiko diskusijos pavadinimą, kontekstą, žymas ir gijos nustatymus. Pridėk šablono paantraštę, peržiūrėk turinį ir pasirink **Išsaugoti šabloną**. Išsaugotas šablonas atsiranda grupės šablonų sąraše.
 
-Šį veiksmą gali naudoti grupės administratoriai. Nariai taip pat gali jį naudoti, kai įjungtas nustatymas **Nariai gali kurti šablonus**. Veiksmas pasiekiamas grupėje vykstančioms diskusijoms.
+Šį veiksmą gali naudoti grupės administratoriai ir moderatoriai. Nariai taip pat gali jį naudoti, kai įjungtas leidimas [Nariai gali kurti šablonus](/en/user_manual/groups/settings/permissions#members-can-create-templates). Veiksmas pasiekiamas grupėje vykstančioms diskusijoms.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Veiksmų meniu po diskusijos kontekstu pasirink **Išsaugoti kaip šabloną**. N
 
 Sukūrus grupę, Loomio prideda šablonų rinkinį, pritaikytą grupės tipui. Iš pradžių matomi tik **Tuščias šablonas** ir **Bandomoji diskusija**. Kiti yra paslėpti, ir administratoriai gali juos atskleisti.
 
-Grupės administratoriai gali naudoti veiksmų meniu šalia šablono, kad galėtų:
+Grupės administratoriai ir moderatoriai gali naudoti veiksmų meniu šalia šablono, kad galėtų:
 
 - redaguoti jo turinį ir nustatymus;
 - paslėpti jį iš šablonų sąrašo;
 - atskleisti jį iš skilties **Paslėpti šablonai**;
-- pakeisti matomų šablonų tvarką;
+- pakeisti matomų šablonų tvarką (tik grupės administratoriai);
 - eksportuoti jį kaip JSON failą; arba
 - jį ištrinti.
 
@@ -153,9 +153,9 @@ Nuorodos į pasirinktinius apklausų šablonus į failą neįtraukiamos. Tuos ap
 
 ## Leisk nariams kurti šablonus
 
-Pagal numatytuosius nustatymus kurti ir redaguoti šablonus gali tik grupės administratoriai. Administratorius gali įjungti **Nariai gali kurti šablonus** skiltyje **Grupės nustatymai** → **Leidimai**.
+Pagal numatytuosius nustatymus kurti ir redaguoti šablonus gali tik grupės administratoriai ir moderatoriai. Grupės administratorius gali įjungti [Nariai gali kurti šablonus](/en/user_manual/groups/settings/permissions#members-can-create-templates) skiltyje **Grupės nustatymai** → **Leidimai**.
 
-Kai tai įjungta, nariai gali kurti diskusijų ir apklausų šablonus bei redaguoti savo sukurtus šablonus. Administratoriai gali redaguoti kiekvieną grupės šabloną. Išsaugotas nario šablonas atsiranda grupės šablonų sąraše, todėl prieš įjungiant šį leidimą verta susitarti dėl pavadinimų ir peržiūros tvarkos.
+Kai tai įjungta, nariai gali kurti diskusijų ir apklausų šablonus bei tvarkyti savo sukurtus šablonus. Grupės administratoriai ir moderatoriai gali tvarkyti bet kurį pasirinktinį grupės šabloną. Išsaugotas nario šablonas atsiranda grupės šablonų sąraše, todėl prieš įjungiant šį leidimą verta susitarti dėl pavadinimų ir peržiūros tvarkos.
 
 <!-- translation-section: templates-for-non-members -->
 

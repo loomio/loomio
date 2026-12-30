@@ -11,7 +11,7 @@ sections:
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   managing-polls: ba0aa9f0f1421ef5
   edit-poll: c3ad4afdb94744ec
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   notification-history: d74b1b46e1d493c9
   export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
@@ -37,7 +37,7 @@ generated:
   editing-settings-before-voting-opens: 1a18196e8abd5554
   managing-polls: 96120462979138e2
   edit-poll: f48bc3d44d6f1686
-  save-as-template: f4b788240f452bc4
+  save-as-template: 4cd4c504947e32ab
   notification-history: a231737fb0070c0b
   export-poll: 86aa11741f9d34a9
   print: 12ddcd6c6be4cef0
@@ -56,8 +56,8 @@ title_source: 74a883a037bc227f
 title_generated: cbe8870c0411fa6c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -276,7 +276,7 @@ Wybierz **Edytuj** (na pasku akcji w przypadku wersji roboczych ankiet lub w men
 
 Wybierz **Zapisz jako szablon**, aby ponownie wykorzystać treść ankiety, opcje głosowania, objaśnienia i ustawienia. Sprawdź wstępnie wypełniony formularz, nadaj szablonowi nazwę i podtytuł, a następnie wybierz **Zapisz szablon**. Członkowie grupy będą mogli wybrać go podczas tworzenia nowej ankiety.
 
-Administratorzy grupy mogą zapisywać szablony. Członkowie również mogą je zapisywać, gdy w uprawnieniach grupy włączone jest ustawienie **Członkowie mogą tworzyć szablony**. Szczegóły znajdziesz w sekcji [Szablony ankiet](/en/user_manual/polls/poll_templates).
+Administratorzy grupy i moderatorzy mogą zapisywać szablony. Członkowie również mogą je zapisywać, gdy włączone jest ustawienie [Członkowie mogą tworzyć szablony](/en/user_manual/groups/settings/permissions#members-can-create-templates). Szczegóły znajdziesz w sekcji [Szablony ankiet](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

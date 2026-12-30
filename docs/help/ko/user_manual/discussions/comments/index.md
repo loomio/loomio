@@ -9,10 +9,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 472a925d73b7a11d
   reading-comments: 2c6edbd2dab6a6bd
@@ -23,17 +23,17 @@ generated:
   translating-comments: 67a34ad25abae462
   comment-actions: bd7afb06da4194ea
   add-a-comment-to-jump-to: c0ff95df6f847fd3
-  edit-a-comment-and-view-changes: 95562d24b8c0d136
+  edit-a-comment-and-view-changes: 7be41317204b766e
   copy-a-comment-link: 5dbf92e691b56fe9
   view-notification-history: e5b1f4026ed01a55
-  discard-restore-or-delete-a-comment: 29d426a3d42d3bbd
+  discard-restore-or-delete-a-comment: 312b87659a47879f
 title: 댓글
 title_source: 355f79f29d7d3c2d
 title_generated: c9fff683ae2d5fc6
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -128,8 +128,8 @@ Loomio 이메일에 이메일로 답장할 수 있다는 안내가 있으면, �
 
 다음 중 하나에 해당하면 댓글을 수정할 수 있습니다.
 
-- 자신이 작성한 댓글이며 그룹에서 멤버가 자신의 댓글을 수정하도록 허용하는 경우
-- 그룹 관리자이며 [그룹 권한](/en/user_manual/groups/settings/permissions)에서 **그룹 관리자가 멤버의 댓글을 수정할 수 있습니다**가 활성화된 경우
+- 자신이 작성한 댓글이고 [멤버가 자신의 댓글을 수정할 수 있음](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments)이 활성화된 경우
+- 그룹 관리자, 모더레이터 또는 스레드 관리자이고 [관리자가 멤버의 댓글을 수정할 수 있음](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments)이 활성화된 경우
 
 댓글 아래의 **수정**을 선택해 내용을 변경하세요. 수정된 댓글 아래에는 **수정됨** 링크가 표시되며, **수정됨**을 선택하면 수정 기록을 볼 수 있습니다. 삭제된 텍스트는 빨간색으로, 추가된 텍스트는 초록색으로 강조 표시됩니다. Loomio는 각 수정을 누가 언제 했는지 기록합니다.
 
@@ -153,7 +153,7 @@ Loomio 이메일에 이메일로 답장할 수 있다는 안내가 있으면, �
 
 ### 댓글 버리기, 복원 또는 삭제
 
-댓글을 버리면 스레드에서 내용이 숨겨지고 나중에 복원할 수 있도록 해당 위치에 표시가 남습니다. 점 세 개 메뉴 (**⋯**)에서 **버리기**를 선택하여 자신의 댓글을 버릴 수 있습니다. 그룹 관리자는 모든 댓글을 버릴 수 있습니다.
+댓글을 버리면 스레드에서 내용이 숨겨지고 나중에 복원할 수 있도록 해당 위치에 표시가 남습니다. 점 세 개 메뉴 (**⋯**)에서 **버리기**를 선택하여 자신의 댓글을 버릴 수 있습니다. 그룹 관리자, 모더레이터 및 스레드 관리자는 모든 댓글을 버릴 수 있습니다.
 
 **댓글 복원**
 
@@ -163,6 +163,6 @@ Loomio 이메일에 이메일로 답장할 수 있다는 안내가 있으면, �
 
 댓글을 삭제하면 영구적으로 제거되며 되돌릴 수 없습니다.
 
-그룹 관리자는 버린 댓글을 모두 삭제할 수 있습니다. [그룹 권한](/en/user_manual/groups/settings/permissions)에서 **멤버가 자신의 댓글을 삭제할 수 있습니다**가 활성화되어 있으면 멤버는 자신이 버린 댓글을 영구적으로 삭제할 수 있습니다.
+그룹 관리자, 모더레이터 및 스레드 관리자는 답글이 없는 버린 댓글을 모두 영구적으로 삭제할 수 있습니다. [멤버가 자신의 댓글을 삭제할 수 있음](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments)이 활성화되어 있으면 멤버는 자신이 버린 댓글을 영구적으로 삭제할 수 있습니다.
 
 **삭제된 항목**의 점 세 개 메뉴 (**⋯**)를 열고 **삭제**를 선택한 다음 영구 삭제를 확인하세요.

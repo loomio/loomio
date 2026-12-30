@@ -1,10 +1,10 @@
 ---
 title: Kommentare
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 3889ac8209ce9804
   reading-comments: 573209e281ad5e7c
@@ -29,10 +29,10 @@ generated:
   translating-comments: 6af667ba1fb1860b
   comment-actions: 99e03baa72281d67
   add-a-comment-to-jump-to: 2363cf1810a071b6
-  edit-a-comment-and-view-changes: 61fd33f433a9ab8a
+  edit-a-comment-and-view-changes: 2c178aaabef91921
   copy-a-comment-link: a2d50b184ba66bd2
   view-notification-history: ca6bac0789c1a57c
-  discard-restore-or-delete-a-comment: 0d338613ba4f8978
+  discard-restore-or-delete-a-comment: a35e36cfbd79c36f
 title_source: 355f79f29d7d3c2d
 title_generated: e0bf243de9a192a6
 ---
@@ -128,8 +128,8 @@ Wähle **Aus Timeline entfernen**, um den Eintrag aus **Springen zu** zu entfern
 
 Du kannst einen Kommentar bearbeiten, wenn:
 
-- du ihn geschrieben hast und die Gruppe Mitgliedern erlaubt, ihre eigenen Kommentare zu bearbeiten; oder
-- du Admin der Gruppe bist und **Admins können Kommentare von Mitgliedern bearbeiten** unter [Gruppenberechtigungen](/en/user_manual/groups/settings/permissions) aktiviert ist.
+- du ihn geschrieben hast und [Mitglieder können ihre eigenen Kommentare bearbeiten](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) aktiviert ist; oder
+- du Gruppen-Admin, Moderator oder Thread-Admin bist und [Admins können Kommentare von Mitgliedern bearbeiten](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) aktiviert ist.
 
 Wähle **Bearbeiten** unter einem Kommentar, um ihn zu ändern. Unter bearbeiteten Kommentaren erscheint der Link **Bearbeitet**; wähle **Bearbeitet**, um den Bearbeitungsverlauf anzusehen. Entfernte Textstellen sind rot markiert, hinzugefügte Textstellen grün. Loomio zeichnet auf, wer jede Änderung vorgenommen hat und wann.
 
@@ -153,7 +153,7 @@ Wähle **Link kopieren**, um die direkte URL des Kommentars zu kopieren und an a
 
 ### Einen Kommentar verwerfen, wiederherstellen oder löschen
 
-Wenn du einen Kommentar verwirfst, wird sein Inhalt im Thread ausgeblendet. Ein Platzhalter bleibt erhalten, damit der Kommentar später wiederhergestellt werden kann. Du kannst deine eigenen Kommentare verwerfen, indem du im Drei-Punkte-Menü (**⋯**) **Verwerfen** wählst. Gruppen-Admins können jeden Kommentar verwerfen.
+Wenn du einen Kommentar verwirfst, wird sein Inhalt im Thread ausgeblendet. Ein Platzhalter bleibt erhalten, damit der Kommentar später wiederhergestellt werden kann. Du kannst deine eigenen Kommentare verwerfen, indem du im Drei-Punkte-Menü (**⋯**) **Verwerfen** wählst. Gruppen-Admins, Moderatoren und Thread-Admins können jeden Kommentar verwerfen.
 
 **Einen Kommentar wiederherstellen**
 
@@ -163,6 +163,6 @@ Ein verworfener Kommentar erscheint als **Element entfernt**. Öffne das Drei-Pu
 
 Wenn du einen Kommentar löschst, wird er endgültig entfernt. Das kann nicht rückgängig gemacht werden.
 
-Gruppen-Admins können jeden verworfenen Kommentar löschen. Mitglieder können ihre eigenen verworfenen Kommentare endgültig löschen, wenn **Mitglieder können ihre eigenen Kommentare löschen** in den [Gruppenberechtigungen](/en/user_manual/groups/settings/permissions) aktiviert ist.
+Gruppen-Admins, Moderatoren und Thread-Admins können jeden verworfenen Kommentar ohne Antworten endgültig löschen. Mitglieder können ihre eigenen verworfenen Kommentare endgültig löschen, wenn [Mitglieder können ihre eigenen Kommentare löschen](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) aktiviert ist.
 
 Öffne das Drei-Punkte-Menü (**⋯**) eines Eintrags mit der Beschriftung **Element entfernt**, wähle **Löschen** und bestätige das endgültige Löschen.

@@ -1,10 +1,10 @@
 ---
 title: תגובות
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 1a008fa08dd0cb57
   reading-comments: 5590b93e72dfb0d8
@@ -29,10 +29,10 @@ generated:
   translating-comments: df7c156ffb2437cd
   comment-actions: 2b0157f6a2eb8e41
   add-a-comment-to-jump-to: a90e6ddc85a17a00
-  edit-a-comment-and-view-changes: 4183cc24c56afbe9
+  edit-a-comment-and-view-changes: 1a0045bfb8464cfc
   copy-a-comment-link: a46252d3c3f6c7da
   view-notification-history: e4720e4e60b60578
-  discard-restore-or-delete-a-comment: 1786d0d06b55a5de
+  discard-restore-or-delete-a-comment: 27ed36550cc3c199
 title_source: 355f79f29d7d3c2d
 title_generated: 7b2f493e410a5f4f
 ---
@@ -128,8 +128,8 @@ title_generated: 7b2f493e410a5f4f
 
 ניתן לערוך תגובה במקרים הבאים:
 
-- התגובה נכתבה באותו חשבון, והקבוצה מאפשרת לחברים לערוך את התגובות שלהם; או
-- לחשבון יש הרשאת מנהל בקבוצה, והאפשרות **מנהלי מערכת יכולים לערוך תגובות של חברים** מופעלת ב[הרשאות הקבוצה](/en/user_manual/groups/settings/permissions).
+- התגובה נכתבה באותו חשבון והאפשרות [חברים יכולים לערוך את התגובות שלהם](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) מופעלת; או
+- לחשבון יש הרשאת מנהל קבוצה, מודרטור או מנהל שרשור, והאפשרות [מנהלים יכולים לערוך תגובות של חברים](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) מופעלת.
 
 יש לבחור **עריכה** מתחת לתגובה כדי לעדכן אותה. מתחת לתגובות שנערכו מופיע הקישור **ערוך**; יש לבחור **ערוך** כדי לצפות בהיסטוריית הגרסאות. הדגשה באדום מציגה טקסט שהוסר, והדגשה בירוק מציגה טקסט שנוסף. Loomio מתעד מי ביצעו כל עריכה ומתי.
 
@@ -153,7 +153,7 @@ title_generated: 7b2f493e410a5f4f
 
 ### השלכה, שחזור או מחיקה של תגובה
 
-השלכת תגובה מסתירה את תוכנה מהשרשור ומשאירה במקומה סימון המאפשר לשחזר אותה בהמשך. ניתן להשליך תגובות עצמיות מתפריט שלוש הנקודות (**⋯**) באמצעות בחירה באפשרות **להשליך**. מנהלי קבוצה יכולים להשליך כל תגובה.
+השלכת תגובה מסתירה את תוכנה מהשרשור ומשאירה במקומה סימון המאפשר לשחזר אותה בהמשך. ניתן להשליך תגובות עצמיות מתפריט שלוש הנקודות (**⋯**) באמצעות בחירה באפשרות **להשליך**. מנהלי קבוצה, מודרטורים ומנהלי שרשור יכולים להשליך כל תגובה.
 
 **שחזור תגובה**
 
@@ -163,6 +163,6 @@ title_generated: 7b2f493e410a5f4f
 
 מחיקת תגובה מסירה אותה לצמיתות ולא ניתן לבטל פעולה זו.
 
-מנהלי קבוצה יכולים למחוק כל תגובה שהושלכה. חברים יכולים למחוק לצמיתות תגובות שלהם שהושלכו כאשר האפשרות **חברים יכולים למחוק את ההערות שלהם** מופעלת ב[הרשאות הקבוצה](/en/user_manual/groups/settings/permissions).
+מנהלי קבוצה, מודרטורים ומנהלי שרשור יכולים למחוק לצמיתות כל תגובה שהושלכה ואין לה תשובות. חברים יכולים למחוק לצמיתות תגובות שלהם שהושלכו כאשר האפשרות [חברים יכולים למחוק את התגובות שלהם](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) מופעלת.
 
 יש לפתוח את תפריט שלוש הנקודות (**⋯**) ברשומה המסומנת **הפריט הוסר**, לבחור **מחיקה** ולאשר את המחיקה לצמיתות.

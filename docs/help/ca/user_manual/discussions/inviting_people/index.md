@@ -5,26 +5,26 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 31ccc6001d3a758e
   open-invite-people: 1f532ec92b50871e
   choose-an-audience: d958ae1f1a0cb517
   check-your-recipients: 2db6c7a520066a58
   invite-by-name-or-email: f1e7daef93f3f8e3
-  guest-access: ddca8ff1cddaaa1b
+  guest-access: 3a672c20545f4df0
   send-invitations-and-notifications: 7f854943ffb2aecc
-  manage-thread-members: af8057a5969d321a
+  manage-thread-members: 6e9dff288c8a4dbc
 title: Convidar gent
 title_source: b926eb8921d85971
 title_generated: e981c5a47d33aae8
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -96,7 +96,7 @@ Els convidats poden llegir el fil, inclosos els comentaris anteriors, i publicar
 
 Els convidats reben un vot automàticament en les enquestes obertes configurades per atorgar vots als nous membres del fil. Per a les altres enquestes, afegeix-los per separat a través de [Gestiona els votants](/en/user_manual/polls/manage_voters).
 
-Els admins del grup poden convidar convidats quan el pla del grup permet l'accés de convidats. Els membres del grup també poden convidar convidats si el grup ho permet. Consulta [Permisos del grup](/en/user_manual/groups/settings/permissions).
+Els admins del grup i els moderadors poden convidar convidats quan el pla del grup permet l'accés de convidats. Els membres del grup també poden convidar convidats quan l'opció [Els membres poden convidar convidats](/en/user_manual/groups/settings/permissions#members-can-invite-guests) està activada.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Obre **Notificat** a la barra lateral del fil per veure qui ha rebut una notific
 
 Fes servir **Trobar o convidar persones** per filtrar la llista de membres actuals del fil. Buida el camp per tornar a mostrar la llista completa i fes servir els controls de paginació per a les llistes més llargues. Quan selecciones destinataris, el missatge d'invitació substitueix temporalment la llista de membres fins que enviïs la invitació o esborris la selecció.
 
-Els admins del fil i els admins del grup poden eliminar un convidat obrint el menú de tres punts (**⋯**) al costat del seu nom i seleccionant **Elimina de la discussió**. Els membres del grup conserven l'accés perquè són membres del grup.
+Els admins del grup, els moderadors i els admins del fil poden eliminar un convidat obrint el menú de tres punts (**⋯**) al costat del seu nom i seleccionant **Elimina de la discussió**. Els membres del grup conserven l'accés perquè són membres del grup.

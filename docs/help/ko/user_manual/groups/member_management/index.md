@@ -1,7 +1,7 @@
 ---
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -10,14 +10,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 70ac1d408025b5f4
-  removing-members: ed8ca3e74ac0ae34
+  introduction: 70af9204aec288c5
+  removing-members: 7b0e97b940b034d7
   leaving-group: c29211ba7b300fc4
   set-title: 786bb3281abc7619
   member-email-addresses: 656ec59383c0b084
@@ -26,19 +26,19 @@ generated:
   invite-people-to-subgroups: 45e32b988e63c957
   share-a-link-to-your-group: c6100f354dd14714
   request-to-join-group: e0621486c255d23d
-  review-membership-requests: a270fe109ccae790
+  review-membership-requests: 0df507c5bf17c5b8
   managing-invitations: faaddb6038ed7832
   invitation-notification-history: e5e81352d9b0032e
   re-send-invitations: 534b8a68747a1a77
   cancelling-invitations: 8399a82eafe87ee3
-title: 멤버
-title_source: 1044a4c056d0d685
-title_generated: f1098f2d21eb2220
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: 멤버 초대 및 관리
+title_source: cd83b406c47bdccf
+title_generated: 5130ebcacc377ea0
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ translated:
 
 그룹 페이지의 **멤버** 탭에서 멤버 디렉터리를 보고 검색하며, 새 사람을 초대하고, 가입 요청을 검토하고, 멤버십을 관리할 수 있습니다.
 
-- **[역할 및 권한](/en/user_manual/groups/settings/permissions):** **멤버** 탭에서 한 명 이상의 멤버를 선택하고 **역할**을 사용하여 **관리자**, **모더레이터**, 또는 **멤버**를 지정하고 각 역할이 할 수 있는 작업을 비교해 보세요.
+- **[그룹 역할](/en/user_manual/groups/roles):** **멤버** 탭에서 한 명 이상의 멤버를 선택하고 **역할**을 사용하여 **관리자**, **모더레이터**, 또는 **멤버**를 지정하고 각 역할이 할 수 있는 작업을 비교해 보세요.
+- **[그룹 권한](/en/user_manual/groups/settings/permissions):** 멤버 초대, 가입 요청 검토, 그룹 콘텐츠 생성 및 관리를 누가 할 수 있는지 제어합니다.
 - **[대리 투표자](/en/user_manual/groups/delegated_voters):** 멤버를 대리인으로 지정하여 투표 대상으로 초대할 수 있도록 하세요.
 - **[가중 투표](/en/user_manual/polls/weighted_voting):** **투표 가중치 편집**을 사용하여 멤버의 기본 투표 가중치를 설정하세요.
 
@@ -108,7 +109,7 @@ translated:
 
 ### 가입 요청 검토하기
 
-그룹 관리자와 멤버 추가 권한이 있는 멤버는 **멤버** 탭의 **가입 요청**에서 요청을 검토할 수 있습니다. 대기 중인 요청을 하나 이상 선택하여 작업 도구 모음을 여세요(또는 목록 위의 선택 버튼을 사용하세요).
+그룹 관리자와 [멤버 초대 및 가입 요청 승인 권한](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)에서 허용된 모더레이터 또는 멤버는 **멤버** 탭의 **가입 요청**에서 요청을 검토할 수 있습니다. 대기 중인 요청을 하나 이상 선택하여 작업 도구 모음을 여세요(또는 목록 위의 선택 버튼을 사용하세요).
 
 ![승인, 거절, 무시 도구 모음이 강조된 가입 요청 패널](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ translated:
 
 ## 멤버 제외
 
-그룹 관리자는 그룹의 모든 사람을 제외할 수 있습니다. 멤버를 초대하고 가입 요청을 승인할 권한이 있는 모더레이터도 일반 멤버를 제외하고 대기 중인 초대를 취소할 수 있지만, 그룹 관리자나 모더레이터는 그룹 관리자만 제외할 수 있습니다.
+그룹 관리자는 그룹의 모든 사람을 제외할 수 있습니다. [멤버 초대 및 가입 요청 승인 권한](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)에 따라 권한이 있는 모더레이터도 일반 멤버를 제외하고 대기 중인 초대를 취소할 수 있지만, 그룹 관리자나 모더레이터는 그룹 관리자만 제외할 수 있습니다.
 
 한 명 이상의 사람을 제외하려면 **멤버** 탭에서 해당 사람들의 아바타를 선택하고 **제외**를 선택하세요. 하위 그룹이 있는 상위 그룹에서는 수락된 멤버를 선택하고 **하위 그룹에 추가**를 선택하여 함께 하위 그룹에 추가할 수도 있습니다.
 

@@ -341,7 +341,7 @@ v-form(ref="form" @submit.prevent="submit")
         .mt-8.px-4.group-form__section.group-form__permissions
           p.text-body-medium.pb-4.group-form__privacy-statement.text-medium-emphasis
             span {{ t('group_form.permissions_explanation_roles') }}
-            help-link.ml-1(path="user_manual/groups/settings/permissions")
+            help-link.ml-1(path="user_manual/groups/roles")
           v-checkbox.group-form__parent-members-can-see-discussions(hide-details v-model='group.parentMembersCanSeeDiscussions' v-if='group.parentId && (group.privacyIsClosed() || group.privacyIsParentMembers())')
             template(v-slot:label)
               div

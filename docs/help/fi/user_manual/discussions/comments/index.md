@@ -1,10 +1,10 @@
 ---
 title: Kommentit
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 241009ea0cbc405b
   reading-comments: 3c9242f71db2b744
@@ -29,10 +29,10 @@ generated:
   translating-comments: '028446b90e414bb8'
   comment-actions: 54ff803eb7380d17
   add-a-comment-to-jump-to: 32c799e9189389ea
-  edit-a-comment-and-view-changes: 79ddc13315dd279a
+  edit-a-comment-and-view-changes: e7ae64311654abb3
   copy-a-comment-link: 14bffc971f11f8cf
   view-notification-history: 1815e124783b0748
-  discard-restore-or-delete-a-comment: 2b3ca943723a8a5d
+  discard-restore-or-delete-a-comment: 21b6ac32905a69a6
 title_source: 355f79f29d7d3c2d
 title_generated: 860c8bc41f354032
 ---
@@ -128,8 +128,8 @@ Poista kohde **Siirry kohtaan** -luettelosta valitsemalla **Poista aikajanalta**
 
 Voit muokata kommenttia, kun:
 
-- kirjoitit sen itse ja ryhmä sallii jäsenten muokata omia kommenttejaan; tai
-- olet ryhmän ylläpitäjä ja **Järjestelmänvalvojat voivat muokata jäsenten kommentteja** on käytössä [Ryhmän oikeudet](/en/user_manual/groups/settings/permissions) -asetuksissa.
+- kirjoitit sen itse ja [Jäsenet voivat muokata omia kommenttejaan](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) on käytössä; tai
+- olet ryhmän ylläpitäjä, moderaattori tai ketjun ylläpitäjä ja [Ylläpitäjät voivat muokata jäsenten kommentteja](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) on käytössä.
 
 Muokkaa kommenttia valitsemalla sen alta **Muokkaa**. Muokattujen kommenttien alla näkyy **Muokattu**-linkki; katso versiohistoria valitsemalla **Muokattu**. Poistettu teksti on korostettu punaisella ja lisätty teksti vihreällä. Loomio tallentaa, kuka teki kunkin muokkauksen ja milloin.
 
@@ -153,7 +153,7 @@ Avaa kommentin vieressä oleva kolmen pisteen valikko (**⋯**) ja valitse **Ilm
 
 ### Kommentin hävittäminen, palauttaminen tai poistaminen
 
-Kommentin hävittäminen piilottaa sen sisällön ketjusta mutta jättää sen kohdalle merkinnän, jotta kommentin voi palauttaa myöhemmin. Voit hävittää omia kommenttejasi avaamalla kolmen pisteen valikon (**⋯**) ja valitsemalla **Hävitä**. Ryhmän ylläpitäjät voivat hävittää minkä tahansa kommentin.
+Kommentin hävittäminen piilottaa sen sisällön ketjusta mutta jättää sen kohdalle merkinnän, jotta kommentin voi palauttaa myöhemmin. Voit hävittää omia kommenttejasi avaamalla kolmen pisteen valikon (**⋯**) ja valitsemalla **Hävitä**. Ryhmän ylläpitäjät, moderaattorit ja ketjun ylläpitäjät voivat hävittää minkä tahansa kommentin.
 
 **Palauta kommentti**
 
@@ -163,6 +163,6 @@ Hävitetyn kommentin kohdalla näkyy merkintä **Kohde poistettu**. Avaa sen kol
 
 Kommentin poistaminen poistaa sen pysyvästi, eikä poistamista voi kumota.
 
-Ryhmän ylläpitäjät voivat poistaa minkä tahansa hävitetyn kommentin. Jäsenet voivat poistaa omat hävitetyt kommenttinsa pysyvästi, kun **Jäsenet voivat poistaa omia kommenttejaan** on käytössä [ryhmän käyttöoikeuksissa](/en/user_manual/groups/settings/permissions).
+Ryhmän ylläpitäjät, moderaattorit ja ketjun ylläpitäjät voivat poistaa pysyvästi minkä tahansa hävitetyn kommentin, jossa ei ole vastauksia. Jäsenet voivat poistaa omat hävitetyt kommenttinsa pysyvästi, kun [Jäsenet voivat poistaa omia kommenttejaan](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) on käytössä.
 
 Avaa **Kohde poistettu** -merkinnän kolmen pisteen valikko (**⋯**), valitse **Poistaa** ja vahvista pysyvä poistaminen.

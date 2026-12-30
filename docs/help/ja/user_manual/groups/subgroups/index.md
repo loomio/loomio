@@ -1,31 +1,31 @@
 ---
 title: サブグループ
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: f2c80f63badbb54b
-  add-a-subgroup: 1a2336abc1db3ae9
+  add-a-subgroup: 60de9bce8e2ed2b5
   subgroup-settings: 4d1baea010b1b7e1
   privacy: bf57b5be5efb594a
-  permissions: dbb96a53ab720785
+  permissions: 74bc5e6b468729d5
   find-subgroups: b073a7cdac8bac1b
   invite-to-a-subgroup: 8eed80fdfe7a5c57
   simultaneously-invite-people-to-subgroups-and-parent-group: d169749511c2a527
-  administer-a-subgroup: 77c93249f88fa674
+  administer-a-subgroup: f1e7eac386d683e8
   delete-a-subgroup: 3f17782ee9e2a11f
 title_source: 9f81e728f70cae3e
 title_generated: 70b41aa1386d23c6
@@ -44,13 +44,13 @@ title_generated: 70b41aa1386d23c6
 ## サブグループを追加する
 
 >[!Note]
->サブグループを追加できる人は、親グループの[権限設定](/en/user_manual/groups/settings/permissions)で決まります。初期設定では、グループ管理者のみがサブグループを作成できます。
+>サブグループを追加できる人は、親グループの[権限設定](/en/user_manual/groups/settings/permissions#members-can-create-subgroups)で決まります。初期設定では、親グループの管理者のみがサブグループを作成できます。
 
 サブグループを作成するには、親グループのページを開き、サイドバーの**新しいサブグループ**を選択して、名前を入力し、プライバシー設定を選択してから、**サブグループの開始**を選択します。
 
 ![Race and Safety Teamの新しいサブグループ作成フォーム](subgroups_new.png)
 
-サブグループの準備ができたら、[参加する人を招待します](/en/user_manual/groups/member_management)。サブグループのページにある**設定**から、サブグループの[プロフィール](/en/user_manual/groups/settings/profile)、[プライバシー](/en/user_manual/groups/settings/privacy)、[ロールと権限](/en/user_manual/groups/settings/permissions)を変更できます。
+サブグループの準備ができたら、[参加する人を招待します](/en/user_manual/groups/member_management)。サブグループのページにある**設定**から、サブグループの[プロフィール](/en/user_manual/groups/settings/profile)、[プライバシー](/en/user_manual/groups/settings/privacy)、[権限](/en/user_manual/groups/settings/permissions)を変更でき、**メンバー**タブで[ロール](/en/user_manual/groups/roles)を割り当てられます。
 
 <!-- translation-section: subgroup-settings -->
 
@@ -68,7 +68,7 @@ title_generated: 70b41aa1386d23c6
 
 ### 権限
 
-親グループのメンバーがサブグループに参加せずにそのスレッドを閲覧できるようにするには、**権限**で**親グループのメンバーは非公開スレッドを閲覧できます**を有効にします。閲覧できるようになっても、投票権は付与されず、サブグループのメンバーにもなりません。
+親グループのメンバーがサブグループに参加せずにそのスレッドを閲覧できるようにするには、**権限**で[親グループのメンバーは非公開スレッドを閲覧できます](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads)を有効にします。閲覧できるようになっても、投票権は付与されず、サブグループのメンバーにもなりません。
 
 ![親グループのメンバーがサブグループの非公開スレッドを閲覧できるようにする設定](subgroups_private_threads_settings.png)
 
@@ -100,7 +100,7 @@ title_generated: 70b41aa1386d23c6
 
 サブグループには、親グループの管理者とは別に、独自のグループ管理者を設定できます。
 
-親グループの管理者は、秘密ではないサブグループに参加し、自分をそのサブグループの管理者に設定できます。サブグループのページで**グループに参加する**を選択し、**メンバー**タブで自分の名前の横にある操作メニューを開いて**管理者**を選択します。
+親グループの管理者は、秘密ではないサブグループに参加し、自分をそのサブグループの管理者に設定できます。サブグループのページで**グループに参加する**を選択し、**メンバー**タブで自分のアバターを選択して**ロール → 管理者**を選択します。
 
 >[!Note]
 >[**秘密**のサブグループ](#privacy)では、この操作はできません。

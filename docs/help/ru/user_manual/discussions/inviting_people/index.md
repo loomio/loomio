@@ -5,25 +5,25 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: bfe9f60da7a6977a
   open-invite-people: 38e5224dee847478
   choose-an-audience: ffe25bdd88197b31
   check-your-recipients: 6f019de774d5d7ac
   invite-by-name-or-email: d30b020e0d971acd
-  guest-access: 2105f4c8c5f685a1
+  guest-access: 6e5c7352a1bf287c
   send-invitations-and-notifications: 2bb666f471f96777
-  manage-thread-members: 979d809b5d908521
+  manage-thread-members: 46c728e426986be4
 title: Приглашение людей
 title_source: b926eb8921d85971
 title_generated: 74f19aba73e43553
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 Гости автоматически получают голос в открытых опросах, настроенных на выдачу голосов новым участникам ветки. Для других опросов добавьте их отдельно через [Управление голосующими](/en/user_manual/polls/manage_voters).
 
-Администраторы группы могут приглашать гостей, если тариф группы предусматривает гостевой доступ. Участники группы также могут приглашать гостей, если это разрешено в группе. См. [Права доступа в группе](/en/user_manual/groups/settings/permissions).
+Администраторы группы и модераторы могут приглашать гостей, если тариф группы предусматривает гостевой доступ. Участники группы также могут приглашать гостей, если включён параметр [Участники могут приглашать гостей](/en/user_manual/groups/settings/permissions#members-can-invite-guests).
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 Используйте поле **Найдите или пригласите людей.**, чтобы отфильтровать список текущих участников ветки. Очистите поле, чтобы снова показать полный список, и используйте элементы перехода между страницами для просмотра длинных списков. При выборе получателей вместо списка участников временно отображается сообщение приглашения, пока вы не отправите его или не отмените выбор.
 
-Администраторы ветки и администраторы группы могут удалить гостя через меню с тремя точками (**⋯**) рядом с его именем: выберите **Удалить из обсуждения**. Участники группы сохраняют доступ благодаря участию в группе.
+Администраторы группы, модераторы и администраторы ветки могут удалить гостя через меню с тремя точками (**⋯**) рядом с его именем: выберите **Удалить из обсуждения**. Участники группы сохраняют доступ благодаря участию в группе.

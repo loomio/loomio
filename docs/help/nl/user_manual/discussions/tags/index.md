@@ -1,14 +1,14 @@
 ---
 title: Categorielabels
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
@@ -17,8 +17,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: d1bf446bfde43e9b
-  apply-tags: 597b923b810a16e7
-  create-tags: 0a43e190abd04098
+  apply-tags: ba7cb79df00e9f34
+  create-tags: 14658d5954543535
   edit-tags: 7a6e57d056126d42
   edit-tag-in-thread-or-poll: '098f63a5e608e960'
   template-tags: 0afd14cbf08de5cb
@@ -45,7 +45,7 @@ Selecteer op **Alle groepen** of een groepspagina **Labels** boven de lijst met 
 
 ## Labels toepassen
 
-Je kunt je eigen discussies, peilingen, conclusies en reacties van labels voorzien. Groepsadmins, threadadmins en mensen met toestemming om de context van de discussie te bewerken, kunnen elk item in een ontgrendelde thread van labels voorzien. In directe threads kunnen alle deelnemers elk item van labels voorzien.
+Je kunt je eigen discussies, peilingen, conclusies en reacties van labels voorzien. Groepsadmins, moderators, threadadmins en mensen met toestemming om de context van de discussie te bewerken, kunnen elk item in een ontgrendelde thread van labels voorzien. In directe threads kunnen alle deelnemers elk item van labels voorzien.
 
 Selecteer bij het starten van een thread of peiling het veld **Labels** en kies een of meer labels. Begin te typen om de lijst te filteren. Selecteer een label opnieuw, of selecteer **×** op het label, om het te verwijderen.
 
@@ -56,8 +56,8 @@ Selecteer bij het starten van een thread of peiling het veld **Labels** en kies 
 Wie labels kan aanmaken, hangt af van groepsrollen en machtigingen:
 
 - **Admins van de hoofdgroep** kunnen altijd labels aanmaken voor de hoofdgroep en de subgroepen.
-- **Admins van subgroepen** kunnen labels aanmaken terwijl ze inhoud in hun subgroep van labels voorzien.
-- **Groepsleden** die inhoud van labels kunnen voorzien, kunnen ook labels aanmaken zolang **Leden kunnen tags aanmaken.** is ingeschakeld (standaard ingeschakeld). Als een groepsadmin dit uitschakelt, kunnen leden alleen bestaande organisatielabels en standaardlabels uit sjablonen in die groep gebruiken.
+- **Admins van subgroepen en moderators** kunnen labels aanmaken wanneer ze inhoud in hun groep van labels voorzien.
+- **Groepsleden** die inhoud van labels kunnen voorzien, kunnen ook labels aanmaken zolang [Leden kunnen labels aanmaken](/en/user_manual/groups/settings/permissions#members-can-create-tags) is ingeschakeld (standaard ingeschakeld). Als een groepsadmin dit uitschakelt, kunnen leden alleen bestaande organisatielabels en standaardlabels uit sjablonen in die groep gebruiken.
 
 Om bij het starten van een thread of peiling een label aan te maken, typ je de naam in het veld **Labels** en druk je op Enter.
 

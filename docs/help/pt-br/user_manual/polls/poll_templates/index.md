@@ -1,13 +1,13 @@
 ---
 title: Modelos de enquetes
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: 9b1b1619d8a889a9
-  who-can-manage-templates: dfff9cf6cf1a5f85
+  who-can-manage-templates: 725518928cb957c6
   create-a-poll-template: fee35008f18fdd60
   template-title-subtitle-and-help: 0f2a69ceb4870e31
   voting-method: 4a5214e131e0c8b9
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: fb177107cfeb4b20
   save-a-poll-as-a-template: e2c9addd82a06ad8
   start-a-new-template: 84b78e7c57ff86e5
-  configure-the-template: 5839ad128c6f4821
+  configure-the-template: aecebff8080638c5
   edit-a-default-template: 2b04d8fe218b9e2c
 title_source: 114cca246e357304
 title_generated: 38127cb43d236492
@@ -88,7 +88,7 @@ Dê ao modelo um nome e um subtítulo que deixem óbvio quando escolhê-lo. Ajus
 
 ![O formulário do modelo de enquete da moção de financiamento da Regata mostrando título, subtítulo, texto de ajuda e método de votação](poll_template_new.png)
 
-Para enquetes independentes, **Só admins podem adicionar anexos** restringe a adição de novos arquivos e imagens no corpo do texto (inclusive em respostas à enquete e a comentários) aos admins da conversa e aos admins do grupo. Enquetes dentro de uma conversa existente seguem a configuração de anexos dessa conversa. Alterar um modelo afeta apenas enquetes futuras.
+Para enquetes independentes, **Só admins podem adicionar anexos** restringe a adição de novos arquivos e imagens no corpo do texto (inclusive em respostas à enquete e a comentários) a admins do grupo, moderadores e admins da conversa. Enquetes dentro de uma conversa existente seguem a configuração de anexos dessa conversa. Alterar um modelo afeta apenas enquetes futuras.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Editar, remover ou excluir um modelo nunca altera propostas ou enquetes que já 
 
 ### Quem pode gerenciar modelos
 
-Admins do grupo e moderadores podem criar e gerenciar modelos de enquetes no seu grupo, enquanto admins do grupo gerenciam a visibilidade e a ordem dos modelos padrão. Admins do grupo também podem ativar **Os membros podem criar modelos.** em **Configurações do grupo** → **Permissões** para que os membros possam criar modelos e gerenciar os que criaram.
+Admins do grupo e moderadores podem criar e gerenciar modelos de enquetes no seu grupo, enquanto admins do grupo gerenciam a visibilidade e a ordem dos modelos padrão. Admins do grupo também podem ativar [Os membros podem criar modelos](/en/user_manual/groups/settings/permissions#members-can-create-templates) em **Configurações do grupo** → **Permissões** para que os membros possam criar modelos e gerenciar os que criaram.

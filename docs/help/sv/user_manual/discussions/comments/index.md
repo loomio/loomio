@@ -9,10 +9,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: ff3a249226cb3b87
   reading-comments: 8bda104250234f10
@@ -23,17 +23,17 @@ generated:
   translating-comments: 6ef1273dd95bac6c
   comment-actions: 7c00cb902f03eac5
   add-a-comment-to-jump-to: 57eff097c531c7bb
-  edit-a-comment-and-view-changes: 203386dedc31c8b1
+  edit-a-comment-and-view-changes: ff10d1329532ea71
   copy-a-comment-link: ba6027592a3c9740
   view-notification-history: 072e8cb5a78c0f9f
-  discard-restore-or-delete-a-comment: 18c562fcbf8fc0e5
+  discard-restore-or-delete-a-comment: 1fc514d9026d5f90
 title: Kommentarer
 title_source: 355f79f29d7d3c2d
 title_generated: be79317bd85c721c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -128,8 +128,8 @@ Välj **Ta bort från tidslinjen** för att ta bort posten från **Hoppa till**.
 
 Du kan redigera en kommentar när:
 
-- du har skrivit den och gruppen tillåter medlemmar att redigera sina egna kommentarer; eller
-- du är gruppadmin och **Administratörer kan redigera medlemmars kommentarer** är aktiverat i [Gruppbehörigheter](/en/user_manual/groups/settings/permissions).
+- du har skrivit den och [Medlemmar kan redigera sina egna kommentarer](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) är aktiverat; eller
+- du är gruppadmin, moderator eller trådadmin och [Administratörer kan redigera medlemmars kommentarer](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) är aktiverat.
 
 Välj **Redigera** under en kommentar för att uppdatera den. Under redigerade kommentarer visas länken **Redigerad**; välj **Redigerad** för att visa redigeringshistoriken. Röda markeringar visar borttagen text och gröna markeringar visar tillagd text. Loomio registrerar vem som gjorde varje ändring och när.
 
@@ -153,7 +153,7 @@ Välj **Kopiera länk** för att kopiera kommentarens direkta URL så att du kan
 
 ### Kassera, återställ eller radera en kommentar
 
-När du kasserar en kommentar döljs innehållet i tråden, men en platshållare finns kvar så att kommentaren kan återställas senare. Du kan kassera dina egna kommentarer via trepunktsmenyn (**⋯**) genom att välja **Kassera**. Gruppadministratörer kan kassera alla kommentarer.
+När du kasserar en kommentar döljs innehållet i tråden, men en platshållare finns kvar så att kommentaren kan återställas senare. Du kan kassera dina egna kommentarer via trepunktsmenyn (**⋯**) genom att välja **Kassera**. Gruppadministratörer, moderatorer och trådadministratörer kan kassera alla kommentarer.
 
 **Återställ en kommentar**
 
@@ -163,6 +163,6 @@ En kasserad kommentar visas som **Objektet har tagits bort**. Öppna trepunktsme
 
 När du raderar en kommentar tas den bort permanent. Det går inte att ångra.
 
-Gruppadministratörer kan radera alla kasserade kommentarer. Medlemmar kan radera sina egna kasserade kommentarer permanent när **Medlemmar kan ta bort sina egna kommentarer** är aktiverat i [Gruppbehörigheter](/en/user_manual/groups/settings/permissions).
+Gruppadministratörer, moderatorer och trådadministratörer kan permanent radera alla kasserade kommentarer som inte har några svar. Medlemmar kan radera sina egna kasserade kommentarer permanent när [Medlemmar kan ta bort sina egna kommentarer](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) är aktiverat.
 
 Öppna trepunktsmenyn (**⋯**) på en post som visar **Objektet har tagits bort**, välj **Radera** och bekräfta den permanenta raderingen.

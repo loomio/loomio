@@ -750,7 +750,7 @@ watch(() => route.params.key, initGroup);
             .d-flex.align-center.justify-space-between.px-4.pt-1.pb-1.member-batch-bar__role-header(v-if="singleSelected")
               span.text-body-small.text-medium-emphasis.font-weight-medium {{ t('membership_dropdown.role_heading') }}
               a.text-body-small.text-medium-emphasis.text-decoration-underline.member-batch-bar__roles-help(
-                :href="manualUrl('user_manual/groups/settings/permissions', locale)"
+                :href="manualUrl('user_manual/groups/roles', locale)"
                 target="_blank"
                 rel="noopener noreferrer"
                 @click.stop

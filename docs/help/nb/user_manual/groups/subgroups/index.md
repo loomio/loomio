@@ -1,34 +1,34 @@
 ---
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: a9ade006203fdd1c
-  add-a-subgroup: 8f8ed69f5f0fc2cd
+  add-a-subgroup: b83ecdca2f1433a7
   subgroup-settings: 77fea43422f25efe
   privacy: f9112e3739490755
-  permissions: 03e62073718e8136
+  permissions: 81e158d5bf2d5123
   find-subgroups: 3cfaa105b0bacb4a
   invite-to-a-subgroup: 8664b0db4316ce28
   simultaneously-invite-people-to-subgroups-and-parent-group: c73e19d7f9eeae6a
-  administer-a-subgroup: 10a80ba4e7c8115d
+  administer-a-subgroup: 59718476a0bbe71c
   delete-a-subgroup: 851c1c49e4390050
 title: Undergrupper
 title_source: 9f81e728f70cae3e
 title_generated: 27acd230d3a121e4
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -44,13 +44,13 @@ Undergrupper fungerer som vanlige grupper og har de fleste av de samme funksjone
 ## Legg til en undergruppe
 
 >[!Note]
->Hvem som kan legge til undergrupper, styres av hovedgruppens [tillatelsesinnstillinger](/en/user_manual/groups/settings/permissions). Som standard kan bare gruppeadministratorer opprette undergrupper.
+>Hvem som kan legge til undergrupper, styres av hovedgruppens [tillatelsesinnstillinger](/en/user_manual/groups/settings/permissions#members-can-create-subgroups). Som standard kan bare administratorer i hovedgruppen opprette undergrupper.
 
 For å opprette en undergruppe åpner du hovedgruppens side, velger **Ny undergruppe** i sidepanelet, skriver inn et navn, velger en personverninnstilling og velger **Start undergruppe**.
 
 ![Skjema for ny undergruppe for Race and Safety Team](subgroups_new.png)
 
-Når undergruppen er klar, [inviter folk](/en/user_manual/groups/member_management) til å bli med. Du kan endre undergruppens [profil](/en/user_manual/groups/settings/profile), [personvern](/en/user_manual/groups/settings/privacy) og [roller og tillatelser](/en/user_manual/groups/settings/permissions) under **Innstillinger** på undergruppens side.
+Når undergruppen er klar, [inviter folk](/en/user_manual/groups/member_management) til å bli med. Du kan endre undergruppens [profil](/en/user_manual/groups/settings/profile), [personvern](/en/user_manual/groups/settings/privacy) og [tillatelser](/en/user_manual/groups/settings/permissions) under **Innstillinger** på undergruppens side, og tildele [roller](/en/user_manual/groups/roles) på fanen **Medlemmer**.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -68,7 +68,7 @@ Når hovedgruppen er privat, kan undergrupper bare være **Synlig for hovedgrupp
 
 ### Tillatelser
 
-Slå på **Medlemmer av hovedgruppen kan se private tråder** under **Tillatelser** for å la hovedgruppens medlemmer lese undergruppens tråder uten å bli med. Disse leserne får verken stemmerett eller medlemskap i undergruppen.
+Slå på [Medlemmer av hovedgruppen kan se private tråder](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads) under **Tillatelser** for å la hovedgruppens medlemmer lese undergruppens tråder uten å bli med. Disse leserne får verken stemmerett eller medlemskap i undergruppen.
 
 ![Innstilling som lar hovedgruppens medlemmer se private tråder i undergruppen](subgroups_private_threads_settings.png)
 
@@ -100,7 +100,7 @@ Når du velger **Inviter** på hovedgruppens **Medlemmer**-fane, krysser du av f
 
 Undergrupper kan ha egne gruppeadministratorer, uavhengig av hovedgruppens administratorer.
 
-En administrator i hovedgruppen kan bli med i enhver undergruppe som ikke er hemmelig, og gjøre seg selv til administrator i undergruppen. Velg **Bli med i gruppen** på undergruppens side, åpne handlingsmenyen ved siden av navnet ditt på fanen **Medlemmer**, og velg **Admin**.
+En administrator i hovedgruppen kan bli med i enhver undergruppe som ikke er hemmelig, og gjøre seg selv til administrator i undergruppen. Velg **Bli med i gruppen** på undergruppens side, velg deretter avataren din på fanen **Medlemmer** og velg **Rolle → Admin**.
 
 >[!Note]
 >Dette gjelder ikke [**Hemmelig**-undergrupper](#privacy).

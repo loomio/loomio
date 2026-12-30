@@ -2,37 +2,37 @@
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 445e92236285a6dc
   how-templates-are-used: 555915ade7afc0b1
-  choose-who-is-notified-by-default: f19b66a162abd2b7
-  template-settings: de1b91b1a2900998
+  choose-who-is-notified-by-default: 88fbd6899392a39f
+  template-settings: 935522ceef1faacc
   example-bottle-trial-review: 9466934f41ee75f3
-  create-a-template: ed4005a7856368de
-  save-an-existing-discussion-as-a-template: e7c82d531adb5fb7
-  manage-the-template-list: c94a1247888b2d81
+  create-a-template: fa87bd521ffb35ed
+  save-an-existing-discussion-as-a-template: de403b2e41a922e2
+  manage-the-template-list: b2cbbba86628f874
   share-templates-between-groups: 69ec80a5292c3f7a
-  let-members-create-templates: e470a297b16da32f
+  let-members-create-templates: 1e2388740c4da01e
   templates-for-non-members: 6c5ca24ce0906cc1
   related: 1bc09ecd6116b7ea
 title: Szablony dyskusji
 title_source: 5ac608aa42806d13
 title_generated: 6a8c7e9a81ea334c
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,13 +74,13 @@ Wbudowane szablony Loomio, w tym **Pusty szablon**, korzystają z opcji **Wszysc
 
 Osoba rozpoczynająca dyskusję może zawsze zmienić listę zaproszonych osób przed jej rozpoczęciem. Może usunąć grupę, aby nikogo nie powiadamiać, lub dodać konkretne osoby. To ustawienie wpływa tylko na powiadomienia. Członkowie grupy nadal mogą znaleźć i przeczytać dyskusję w grupie, niezależnie od wybranej opcji.
 
-Grupa jest dodawana do listy zaproszonych tylko wtedy, gdy osoba rozpoczynająca dyskusję ma uprawnienie do powiadamiania całej grupy. Administratorzy zawsze mogą to robić. Członkowie mogą to robić, gdy w uprawnieniach grupy jest włączone ustawienie **Członkowie mogą powiadomić wszystkich w grupie**.
+Grupa jest dodawana do listy zaproszonych tylko wtedy, gdy osoba rozpoczynająca dyskusję ma uprawnienie do powiadamiania całej grupy. Administratorzy grupy i moderatorzy zawsze mogą to robić. Członkowie mogą to robić, gdy jest włączone ustawienie [Członkowie mogą powiadomić wszystkich w grupie](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group).
 
 <!-- translation-section: template-settings -->
 
 ## Ustawienia szablonu
 
-Administratorzy grupy mogą edytować szablon za pomocą menu działań obok niego na liście szablonów. Formularz zawiera następujące ustawienia:
+Administratorzy grupy i moderatorzy mogą edytować szablon za pomocą menu działań obok niego na liście szablonów. Formularz zawiera następujące ustawienia:
 
 ![Formularz ustawień szablonu dyskusji dla szablonu „Wniosek o dofinansowanie regat”](form.png)
 
@@ -96,7 +96,7 @@ Administratorzy grupy mogą edytować szablon za pomocą menu działań obok nie
 - **Szablony ankiet**: ankiety proponowane w tym procesie. Są wyświetlane w formularzu nowej dyskusji. Pojawiają się też jako pierwsze, gdy ktoś rozpoczyna ankietę w dyskusji. Nie rozpoczynają się automatycznie.
 - **Tylko jedna ankieta naraz**: zapobiega rozpoczęciu kolejnej ankiety, dopóki bieżąca ankieta nie zostanie zamknięta. Domyślnie wyłączone w nowych szablonach.
 - **Limit długości komentarza**: opcjonalna maksymalna długość komentarzy.
-- **Tylko administratorzy mogą dodawać załączniki**: pozwala dodawać nowe pliki i obrazy w treści wyłącznie administratorom wątku i administratorom grupy w dyskusjach rozpoczętych na podstawie tego szablonu.
+- **Tylko administratorzy mogą dodawać załączniki**: pozwala dodawać nowe pliki i obrazy w treści wyłącznie administratorom grupy, moderatorom i administratorom wątku w dyskusjach rozpoczętych na podstawie tego szablonu.
 
 Używaj domyślnego tytułu tylko wtedy, gdy będzie zawsze trafny. W przeciwnym razie napisz przykładowy tytuł, który podpowie osobie rozpoczynającej dyskusję, by wskazać konkretny przegląd, okres, dokument lub decyzję.
 
@@ -112,7 +112,7 @@ To sprawdza się jako szablon, ponieważ cel i dane do oceny pozostają takie sa
 
 ## Utwórz szablon
 
-Administratorzy grupy mogą wybrać **Nowy szablon** z listy szablonów. Wybierz przykład z galerii Loomio lub zacznij od pustego szablonu, a następnie dostosuj go i zapisz.
+Administratorzy grupy i moderatorzy mogą wybrać **Nowy szablon** z listy szablonów. Wybierz przykład z galerii Loomio lub zacznij od pustego szablonu, a następnie dostosuj go i zapisz.
 
 Możesz przeszukiwać lub filtrować galerię. Przykład zostaje dodany do twojej grupy dopiero po zapisaniu.
 
@@ -122,7 +122,7 @@ Możesz przeszukiwać lub filtrować galerię. Przykład zostaje dodany do twoje
 
 Wybierz **Zapisz jako szablon** z menu działań pod kontekstem dyskusji. Nowy szablon zachowuje tytuł, kontekst, tagi i ustawienia wątku tej dyskusji. Dodaj podtytuł szablonu, sprawdź treść i wybierz **Zapisz szablon**. Zapisany szablon pojawi się na liście szablonów grupy.
 
-Z tego działania mogą korzystać administratorzy grupy. Członkowie również mogą z niego korzystać, gdy jest włączone ustawienie **Członkowie mogą tworzyć szablony**. Działanie jest dostępne dla dyskusji w grupie.
+Z tego działania mogą korzystać administratorzy grupy i moderatorzy. Członkowie również mogą z niego korzystać, gdy jest włączone ustawienie [Członkowie mogą tworzyć szablony](/en/user_manual/groups/settings/permissions#members-can-create-templates). Działanie jest dostępne dla dyskusji w grupie.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Z tego działania mogą korzystać administratorzy grupy. Członkowie również 
 
 Podczas tworzenia grupy Loomio dodaje zestaw szablonów dostosowanych do jej rodzaju. Początkowo widoczne są tylko **Pusty szablon** i **Ćwicz dyskusję**. Pozostałe są ukryte, a administratorzy mogą je odkryć.
 
-Administratorzy grupy mogą użyć menu działań obok szablonu, aby:
+Administratorzy grupy i moderatorzy mogą użyć menu działań obok szablonu, aby:
 
 - edytować jego treść i ustawienia;
 - ukryć go na liście szablonów;
 - odkryć go na liście **Ukryte szablony**;
-- zmienić kolejność widocznych szablonów;
+- zmienić kolejność widocznych szablonów (tylko administratorzy grupy);
 - wyeksportować go jako plik JSON; lub
 - usunąć go.
 
@@ -153,9 +153,9 @@ Plik nie zawiera linków do niestandardowych szablonów ankiet. Wyeksportuj i za
 
 ## Pozwól członkom tworzyć szablony
 
-Domyślnie tylko administratorzy grupy mogą tworzyć i edytować szablony. Administrator może włączyć opcję **Członkowie mogą tworzyć szablony** w **Ustawienia grupy** → **Uprawnienia**.
+Domyślnie tylko administratorzy grupy i moderatorzy mogą tworzyć i edytować szablony. Administrator grupy może włączyć opcję [Członkowie mogą tworzyć szablony](/en/user_manual/groups/settings/permissions#members-can-create-templates) w **Ustawienia grupy** → **Uprawnienia**.
 
-Gdy ta opcja jest włączona, członkowie mogą tworzyć szablony dyskusji i ankiet oraz edytować własne szablony. Administratorzy mogą edytować każdy szablon w grupie. Szablon członka pojawia się na liście szablonów grupy po zapisaniu, więc przed włączeniem tego uprawnienia ustal z grupą zasady nazywania i przeglądania szablonów.
+Gdy ta opcja jest włączona, członkowie mogą tworzyć szablony dyskusji i ankiet oraz zarządzać utworzonymi przez siebie szablonami. Administratorzy grupy i moderatorzy mogą zarządzać każdym niestandardowym szablonem w grupie. Szablon członka pojawia się na liście szablonów grupy po zapisaniu, więc przed włączeniem tego uprawnienia ustal z grupą zasady nazywania i przeglądania szablonów.
 
 <!-- translation-section: templates-for-non-members -->
 

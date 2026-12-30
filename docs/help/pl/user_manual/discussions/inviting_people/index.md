@@ -5,26 +5,26 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: b0f506530f53f835
   open-invite-people: 3cb0992c796a5fb7
   choose-an-audience: 5a0d861431cca282
   check-your-recipients: 47f037c8f17642fa
   invite-by-name-or-email: 9ab7d6065cb15da6
-  guest-access: f9cd22ee81a6fd8b
+  guest-access: 579547e5e6fa6d87
   send-invitations-and-notifications: 5d43b95792294e46
-  manage-thread-members: 8aa0bc4ecca88a5a
+  manage-thread-members: 710d9284f18dbd60
 title: Zapraszanie ludzi
 title_source: b926eb8921d85971
 title_generated: cb1396106bfd859d
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -96,7 +96,7 @@ Goście mogą czytać wątek, w tym wcześniejsze komentarze, oraz dodawać kome
 
 Goście automatycznie otrzymują głos w otwartych ankietach skonfigurowanych tak, aby przydzielały głosy nowym członkom wątku. W przypadku innych ankiet dodaj ich osobno przez [Zarządzaj głosującymi](/en/user_manual/polls/manage_voters).
 
-Administratorzy grupy mogą zapraszać gości, jeśli plan grupy obejmuje dostęp dla gości. Członkowie grupy też mogą zapraszać gości, jeśli grupa na to pozwala. Zobacz [Uprawnienia w grupie](/en/user_manual/groups/settings/permissions).
+Administratorzy grupy i moderatorzy mogą zapraszać gości, jeśli plan grupy obejmuje dostęp dla gości. Członkowie grupy też mogą zapraszać gości, jeśli włączona jest opcja [Członkowie mogą zapraszać gości](/en/user_manual/groups/settings/permissions#members-can-invite-guests).
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Otwórz **Powiadomiono** na pasku bocznym wątku, aby sprawdzić, kto otrzymał 
 
 Użyj pola **Znajdź lub zaproś ludzi**, aby filtrować listę obecnych członków wątku. Wyczyść pole, aby ponownie wyświetlić pełną listę, a przy dłuższych listach użyj przycisków przechodzenia między stronami. Wybranie odbiorców tymczasowo zastępuje listę członków wiadomością z zaproszeniem, dopóki nie wyślesz zaproszenia lub nie wyczyścisz wyboru.
 
-Administratorzy wątku i administratorzy grupy mogą usunąć gościa, otwierając menu z trzema kropkami (**⋯**) obok jego imienia i nazwiska i wybierając **Usuń z dyskusji**. Członkowie grupy zachowują dostęp dzięki członkostwu w grupie.
+Administratorzy grupy, moderatorzy i administratorzy wątku mogą usunąć gościa, otwierając menu z trzema kropkami (**⋯**) obok jego imienia i nazwiska i wybierając **Usuń z dyskusji**. Członkowie grupy zachowują dostęp dzięki członkostwu w grupie.

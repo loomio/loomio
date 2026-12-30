@@ -1,7 +1,7 @@
 ---
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -10,14 +10,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: c51f40c7bee01c09
-  removing-members: 2d3e416c8d0c5ce2
+  introduction: be29f82d5fd9ad2f
+  removing-members: 2fc185eccb3d0765
   leaving-group: 0a10a9576a940227
   set-title: 3a86d112b4001a0a
   member-email-addresses: 123d1f09ef1d0a2c
@@ -26,19 +26,19 @@ generated:
   invite-people-to-subgroups: 604a1f518524f25a
   share-a-link-to-your-group: 449ee415796155e9
   request-to-join-group: a47f66e69a8b4aa3
-  review-membership-requests: c4f33cfc05d27a62
+  review-membership-requests: 2ab8cebe7be52f6c
   managing-invitations: 4a1580b803421bef
   invitation-notification-history: 7b525edc949106b8
   re-send-invitations: d8b5089a220a8ff3
   cancelling-invitations: f27e98d03b91afe2
-title: Medlemmar
-title_source: 1044a4c056d0d685
-title_generated: 86b267b7c2145944
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Bjuda in och hantera medlemmar
+title_source: cd83b406c47bdccf
+title_generated: 5b43868a0d9d9d33
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ translated:
 
 På fliken **Medlemmar** på din gruppsida ser och söker du i medlemsförteckningen, bjuder in nya personer, granskar medlemsförfrågningar och hanterar medlemskap.
 
-- **[Roller och behörigheter](/en/user_manual/groups/settings/permissions):** Markera en eller flera medlemmar på fliken **Medlemmar** och använd **Roll** för att tilldela **Admin**, **Moderator** eller **Medlem**, och jämför vad varje roll kan göra.
+- **[Grupproller](/en/user_manual/groups/roles):** Markera en eller flera medlemmar på fliken **Medlemmar** och använd **Roll** för att tilldela **Admin**, **Moderator** eller **Medlem**, och jämför vad varje roll kan göra.
+- **[Gruppbehörigheter](/en/user_manual/groups/settings/permissions):** Styr vem som kan bjuda in medlemmar, granska medlemsförfrågningar samt skapa eller hantera gruppinnehåll.
 - **[Delegerade väljare](/en/user_manual/groups/delegated_voters):** Markera medlemmar som delegater så att de kan bjudas in som en röstningsgrupp.
 - **[Viktad röstning](/en/user_manual/polls/weighted_voting):** Använd **Redigera röstvikter** för att ange standardröstvikter för medlemmar.
 
@@ -108,7 +109,7 @@ Under [Gruppens sekretess](/en/user_manual/groups/settings/privacy#how-people-jo
 
 ### Granska medlemsförfrågningar
 
-Gruppadmins och medlemmar med behörighet att lägga till medlemmar kan granska förfrågningar under **Medlemsförfrågningar** på fliken **Medlemmar**. Markera en eller flera väntande förfrågningar för att öppna åtgärdsfältet (eller använd markeringsknappen ovanför listan).
+Gruppadmins – samt moderatorer eller medlemmar som har behörighet under [Vem kan bjuda in medlemmar och godkänna förfrågningar](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – kan granska förfrågningar under **Medlemsförfrågningar** på fliken **Medlemmar**. Markera en eller flera väntande förfrågningar för att öppna åtgärdsfältet (eller använd markeringsknappen ovanför listan).
 
 ![Panel för medlemsförfrågningar som visar åtgärdsfältet med Godkänn, Nedgång och Ignorera](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ Du kan också söka efter medlemmar med deras e-postadress på fliken **Medlemma
 
 ## Ta bort medlemmar
 
-Gruppadmins kan ta bort vem som helst från gruppen. Moderatorer som har behörighet att bjuda in medlemmar och godkänna förfrågningar om att gå med kan också ta bort vanliga medlemmar och avbryta väntande inbjudningar, men bara gruppadmins kan ta bort gruppadmins eller moderatorer.
+Gruppadmins kan ta bort vem som helst från gruppen. Moderatorer som har behörighet under [Vem kan bjuda in medlemmar och godkänna förfrågningar](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) kan också ta bort vanliga medlemmar och avbryta väntande inbjudningar, men bara gruppadmins kan ta bort gruppadmins eller moderatorer.
 
 För att ta bort en eller flera personer väljer du deras avatarer på fliken **Medlemmar** och väljer **Ta bort**. I en huvudgrupp med undergrupper kan du också markera accepterade medlemmar och välja **Lägg till i undergrupp** för att lägga till dem i en undergrupp tillsammans.
 

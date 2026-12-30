@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: 96a88d28fb4b9c1b
+  introduction: 954a472123141cef
 title: 스레드 간 항목 이동
 title_source: d5f8d27c1ae21eb0
 title_generated: 682b5aa594eb4a87
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -19,7 +19,7 @@ translated:
 
 대화를 다른 스레드에서 이어가야 하거나, 하나의 토론이 여러 주제로 나뉘거나, 관련 스레드를 합치려면 댓글이나 투표를 이동하세요.
 
-그룹 관리자는 항목을 이동할 수 있습니다. 멤버도 [그룹 권한](/en/user_manual/groups/settings/permissions)에서 **멤버가 토론과 댓글을 관리할 수 있습니다** 설정이 활성화되어 있으면 항목을 이동할 수 있습니다.
+그룹 관리자, 모더레이터 및 [스레드 관리자](/en/user_manual/groups/roles#thread-admin)는 자신이 관리하는 스레드 간에 항목을 이동할 수 있습니다. [그룹 역할](/en/user_manual/groups/roles)을 참고하세요.
 
 1. 항목의 점 세 개 메뉴(**⋯**)를 열고 **항목 이동**을 선택하세요.
 
