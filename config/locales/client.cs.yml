@@ -3830,30 +3830,39 @@ cs:
     voter_roll_csv_description: Prostý text CSV s nastavením ankety, oprávněnými hlasujícími a nastavenými vahami hlasů
     manual_link_suffix: v uživatelské příručce pro postup ověření
   help_assistant:
-    title: Bot nápovědy
     sidebar_title: Bot nápovědy
     sidebar_subtitle: Zeptej se AI, jak používat Loomio
     unavailable_description: Bot nápovědy je momentálně vypnutý. Místo toho můžeš projít uživatelskou příručku nebo kontaktovat podporu.
     try_asking: Zkus se zeptat
     starter_anonymous_voting: Jak nastavím anonymní hlasování?
-    starter_group_roles: Co může dělat správce skupiny?
-    starter_invite_people: Jak pozvu lidi do své skupiny?
-    starter_notifications: Jak změním nastavení e-mailových oznámení?
     sources_heading: Z uživatelské příručky
-    report_unsatisfactory: Nahlásit neuspokojivou odpověď
     report_sent: Odesláno podpoře Loomia
-    report_dialog_title: Nahlásit neuspokojivou odpověď
-    report_dialog_intro: Podpoře Loomia se e-mailem odešlou údaje o tvém účtu a konverzace níže, abychom ti mohli přímo pomoci a vylepšit příručku.
     report_preview_from: Od
     report_preview_question: Otázka
     report_preview_answer: Odpověď bota nápovědy
     report_note_label: Další podrobnosti (volitelné)
     report_note_placeholder: Napiš nám, co chybělo, bylo nejasné nebo s čím potřebuješ pomoci
     report_send_button: Odeslat podpoře
-    report_error: Hlášení se teď nepodařilo odeslat. Zkus to prosím znovu.
     searching_manual: Hledám v uživatelské příručce...
     input_label: Tvoje otázka
     input_placeholder: Zeptej se, jak něco v Loomiu funguje
     source_note: Odpovědi pocházejí z uživatelské příručky Loomia
     ask_button: Zeptat se
     error_generic: Odpověď se teď nepodařilo získat. Zkus to prosím znovu.
+    sign_in_required_description: Pro použití bota nápovědy se přihlas, nebo místo toho projdi uživatelskou příručku.
+    starter_selective_voters: Jak spustím anketu, kde mohou hlasovat jen někteří lidé, zatímco ostatní ji stále uvidí?
+    starter_restrict_proposals: Jak povolím zakládat návrhy jen správcům skupiny nebo moderátorům?
+    starter_chat_integrations: Propojuje se Loomio se Slackem, Microsoft Teams nebo Discordem?
+    starter_public_demo: Jak si můžu prohlédnout Loomio v praxi?
+    starter_public_pricing: Kolik stojí tarify a je k dispozici bezplatná zkušební verze?
+    starter_public_security: Kde jsou uložena naše data a jak jsou zabezpečena?
+    starter_public_voting: Můžeme uspořádat anonymní nebo vážené hlasování pro naši správní radu nebo valnou hromadu?
+    report_dialog_intro_public: Zadej své jméno a e-mailovou adresu a odešli tuto konverzaci podpoře Loomia, abychom ti mohli přímo pomoci.
+    report_name_label: Tvoje jméno
+    report_email_label: Tvůj e-mail
+    clear_button: Vymazat
+    title: Bot nápovědy Loomia
+    report_unsatisfactory: Nepomohlo to? Zeptej se podpory Loomia
+    report_dialog_title: Zeptej se podpory Loomia
+    report_dialog_intro: Podpoře Loomia se odešle e-mail s údaji o tvém účtu a níže uvedenou konverzací, abychom ti mohli přímo pomoci.
+    report_error: Tvůj dotaz se teď nepodařilo odeslat. Zkus to prosím znovu.

@@ -3892,30 +3892,39 @@ hu:
     voter_roll_csv_description: Egyszerű szöveges CSV a szavazás beállításaival, a jogosult szavazókkal és a beállított szavazati súlyokkal
     manual_link_suffix: a felhasználói kézikönyvben az ellenőrzés lépéseiért
   help_assistant:
-    title: Súgóbot
     sidebar_title: Súgóbot
     sidebar_subtitle: Kérdezd az AI-t a Loomio használatáról
     unavailable_description: A Súgóbot jelenleg ki van kapcsolva. Helyette böngészheted a felhasználói kézikönyvet, vagy írhatsz az ügyfélszolgálatnak.
     try_asking: Próbáld megkérdezni
     starter_anonymous_voting: Hogyan állíthatok be névtelen szavazást?
-    starter_group_roles: Mit tehet egy csoportadmin?
-    starter_invite_people: Hogyan hívhatok meg embereket a csoportomba?
-    starter_notifications: Hogyan módosíthatom az e-mailes értesítési beállításaimat?
     sources_heading: A felhasználói kézikönyvből
-    report_unsatisfactory: Nem megfelelő válasz jelentése
     report_sent: Elküldve a Loomio ügyfélszolgálatának
-    report_dialog_title: Nem megfelelő válasz jelentése
-    report_dialog_intro: Ez e-mailt küld a Loomio ügyfélszolgálatának a fiókod adataival és az alábbi beszélgetéssel, hogy közvetlenül segíthessünk neked és javíthassuk a kézikönyvet.
     report_preview_from: Feladó
     report_preview_question: Kérdés
     report_preview_answer: A Súgóbot válasza
     report_note_label: További részletek (opcionális)
     report_note_placeholder: Írd le, mi hiányzott, mi volt nem egyértelmű, vagy miben segíthetünk
     report_send_button: Küldés az ügyfélszolgálatnak
-    report_error: Most nem sikerült elküldeni a jelentést. Kérlek, próbáld újra.
     searching_manual: Keresés a felhasználói kézikönyvben...
     input_label: A kérdésed
     input_placeholder: Kérdezd meg, hogyan működik valami a Loomióban
     source_note: A válaszok a Loomio felhasználói kézikönyvéből származnak
     ask_button: Kérdezés
     error_generic: Most nem sikerült választ kapni. Kérlek, próbáld újra.
+    sign_in_required_description: Jelentkezz be a Súgóbot használatához, vagy böngészd helyette a felhasználói kézikönyvet.
+    starter_selective_voters: Hogyan indíthatok olyan szavazást, ahol csak bizonyos emberek szavazhatnak, míg mások megtekinthetik?
+    starter_restrict_proposals: Hogyan engedélyezhetem, hogy csak csoportadminok vagy moderátorok indíthassanak javaslatokat?
+    starter_chat_integrations: Összekapcsolható a Loomio a Slackkel, a Microsoft Teamsszel vagy a Discorddal?
+    starter_public_demo: Hogyan láthatom a Loomiót működés közben?
+    starter_public_pricing: Mennyibe kerülnek a csomagok, és van ingyenes próbaidőszak?
+    starter_public_security: Hol tárolják az adatainkat, és hogyan tartják őket biztonságban?
+    starter_public_voting: Indíthatunk névtelen vagy súlyozott szavazást az elnökségünk vagy a közgyűlésünk számára?
+    report_dialog_intro_public: Add meg a neved és az e-mail-címed, hogy elküldhessük ezt a beszélgetést a Loomio ügyfélszolgálatának, és közvetlenül segíthessünk neked.
+    report_name_label: A neved
+    report_email_label: Az e-mail-címed
+    clear_button: Törlés
+    title: Loomio Súgóbot
+    report_unsatisfactory: Nem vagy elégedett? Kérdezd a Loomio ügyfélszolgálatát
+    report_dialog_title: Kérdezd a Loomio ügyfélszolgálatát
+    report_dialog_intro: Ez e-mailben elküldi a fiókod adatait és az alábbi beszélgetést a Loomio ügyfélszolgálatának, hogy közvetlenül segíthessünk neked.
+    report_error: Most nem sikerült elküldeni a megkeresésed. Kérlek, próbáld újra.

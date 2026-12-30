@@ -1,17 +1,17 @@
 ---
 title: Aan de slag
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: ce2e70ad020bae80
@@ -19,7 +19,7 @@ generated:
   groups: 8fc360fbcf21dc4f
   discussions: 779ea58300673e45
   polls-and-proposals: a1060a65f34514e1
-  try-it-out: 0d87ae04de8f9e3d
+  try-it-out: 124cef95c944b794
   how-people-use-loomio: 7e5e102327518eab
 title_source: 831d0f72d242b7d1
 title_generated: 9bcbb9eadd7159e8
@@ -77,7 +77,7 @@ Bekijk de [Korte rondleiding](/en/user_manual/overview/orientation) om te zien w
 
 ## Probeer het uit
 
-Om Loomio met jouw groep uit te proberen, [start je een gratis proefperiode](/try).
+Om Loomio in actie te zien, bekijk je de [live voorbeeldgroepen](/how-it-works/) voor besturen, ledenorganisaties, vakbonden, politieke partijen, coöperaties en woongemeenschappen, of [start je een gratis proefperiode](/try) met je eigen groep.
 
 <!-- translation-section: how-people-use-loomio -->
 

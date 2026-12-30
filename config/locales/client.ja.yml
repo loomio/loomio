@@ -3880,30 +3880,39 @@ ja:
     voter_roll_csv_description: アンケート設定、投票資格のある投票者、設定された票の重みを一覧にしたプレーンテキストCSV
     manual_link_suffix: でユーザーマニュアルの確認手順を見る
   help_assistant:
-    title: ヘルプボット
     sidebar_title: ヘルプボット
     sidebar_subtitle: Loomioの使い方をAIに質問
     unavailable_description: ヘルプボットは現在オフになっています。ユーザーマニュアルを見るか、サポートにお問い合わせください。
     try_asking: 質問の例
     starter_anonymous_voting: 匿名投票はどう設定しますか？
-    starter_group_roles: グループ管理者は何ができますか？
-    starter_invite_people: グループに人を招待するにはどうしますか？
-    starter_notifications: メール通知の設定はどう変更しますか？
     sources_heading: ユーザーマニュアルより
-    report_unsatisfactory: 不十分な回答を報告
     report_sent: Loomioサポートに送信しました
-    report_dialog_title: 不十分な回答を報告
-    report_dialog_intro: 直接サポートできるよう、またマニュアル改善のため、アカウント情報と以下の会話をLoomioサポートにメールで送信します。
     report_preview_from: 送信者
     report_preview_question: 質問
     report_preview_answer: ヘルプボットの回答
     report_note_label: 補足（任意）
     report_note_placeholder: 不足していた情報や分かりにくかった点、お困りのことをお書きください
     report_send_button: サポートに送信
-    report_error: 現在報告を送信できませんでした。もう一度お試しください。
     searching_manual: ユーザーマニュアルを確認中...
     input_label: 質問内容
     input_placeholder: Loomioの機能の使い方を質問してください
     source_note: 回答はLoomioユーザーマニュアルに基づいています
     ask_button: 質問する
     error_generic: 現在回答を取得できませんでした。もう一度お試しください。
+    sign_in_required_description: ヘルプボットを使うにはサインインするか、ユーザーマニュアルをご覧ください。
+    starter_selective_voters: 一部の人だけが投票でき、他の人は閲覧できるアンケートはどう作りますか？
+    starter_restrict_proposals: グループ管理者やモデレーターだけが提案を作成できるようにするにはどうしますか？
+    starter_chat_integrations: LoomioはSlack、Microsoft Teams、Discordと連携できますか？
+    starter_public_demo: Loomioの実際の使い方はどこで見られますか？
+    starter_public_pricing: プランの料金はいくらですか？無料トライアルはありますか？
+    starter_public_security: データはどこに保存され、どのように保護されていますか？
+    starter_public_voting: 理事会や総会で匿名投票や加重投票はできますか？
+    report_dialog_intro_public: 直接サポートできるよう、お名前とメールアドレスを入力して、この会話をLoomioサポートに送信してください。
+    report_name_label: お名前
+    report_email_label: メールアドレス
+    clear_button: クリア
+    title: Loomioヘルプボット
+    report_unsatisfactory: 解決しませんか？Loomioサポートに問い合わせる
+    report_dialog_title: Loomioサポートに問い合わせる
+    report_dialog_intro: 直接サポートできるよう、アカウント情報と以下の会話がLoomioサポートにメールで送信されます。
+    report_error: 現在お問い合わせを送信できませんでした。もう一度お試しください。

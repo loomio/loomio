@@ -5,7 +5,7 @@ sections:
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: ab4abb1887b60aba
@@ -13,16 +13,16 @@ generated:
   groups: dcee6af002ebe234
   discussions: a098868af4e3fc6b
   polls-and-proposals: 2a2da963546464b3
-  try-it-out: 91f3c9d437adc8ec
+  try-it-out: '0843103d991dd532'
   how-people-use-loomio: 99195e90733145af
 title: Pierwsze kroki
 title_source: 831d0f72d242b7d1
 title_generated: b4ac20b012d94452
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 ---
 
 <!-- translation-section: introduction -->
@@ -77,7 +77,7 @@ Aby dowiedzieć się, gdzie te części znajdują się w interfejsie, zobacz [Kr
 
 ## Wypróbuj
 
-Aby wypróbować Loomio ze swoją grupą, [rozpocznij bezpłatny okres próbny](/try).
+Aby zobaczyć Loomio w działaniu, przejrzyj [przykładowe grupy na żywo](/how-it-works/) dla zarządów, organizacji członkowskich, związków zawodowych, partii politycznych, spółdzielni i wspólnot mieszkaniowych lub [rozpocznij bezpłatny okres próbny](/try) z własną grupą.
 
 <!-- translation-section: how-people-use-loomio -->
 

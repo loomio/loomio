@@ -3852,30 +3852,39 @@ en:
   batch_people:
     select_person: Select person
   help_assistant:
-    title: Help Bot
+    title: Loomio Help Bot
     sidebar_title: Help Bot
     sidebar_subtitle: Ask AI how to use Loomio
     unavailable_description: Help Bot is currently turned off. You can browse the user manual or contact support instead.
+    sign_in_required_description: Sign in to use Help Bot, or browse the user manual instead.
     try_asking: Try asking
     starter_anonymous_voting: How do I set up anonymous voting?
-    starter_group_roles: What can a group admin do?
-    starter_invite_people: How do I invite people to my group?
-    starter_notifications: How do I change my email notification settings?
+    starter_selective_voters: How can I run a poll where only some people can vote, while others can still view it?
+    starter_restrict_proposals: How can I allow only group admins or moderators to start proposals?
+    starter_chat_integrations: Does Loomio integrate with Slack, Microsoft Teams, or Discord?
+    starter_public_demo: How can I see Loomio in action?
+    starter_public_pricing: What do plans cost, and is there a free trial?
+    starter_public_security: Where is our data hosted, and how is it kept secure?
+    starter_public_voting: Can we run anonymous or weighted voting for our board or AGM?
     sources_heading: From the user manual
-    report_unsatisfactory: Report unsatisfactory answer
+    report_unsatisfactory: Not satisfied? Ask Loomio support
     report_sent: Sent to Loomio support
-    report_dialog_title: Report unsatisfactory answer
-    report_dialog_intro: This will email Loomio support with your account details and the conversation below so we can help you directly and improve the manual.
+    report_dialog_title: Ask Loomio support
+    report_dialog_intro: This will email Loomio support with your account details and the conversation below so we can help you directly.
+    report_dialog_intro_public: Enter your name and email address to send this conversation to Loomio support so we can help you directly.
+    report_name_label: Your name
+    report_email_label: Your email
     report_preview_from: From
     report_preview_question: Question
     report_preview_answer: Help Bot answer
     report_note_label: Additional details (optional)
     report_note_placeholder: Let us know what was missing, unclear, or what you need help with
     report_send_button: Send to support
-    report_error: Could not send report right now. Please try again.
+    report_error: Could not send your enquiry right now. Please try again.
     searching_manual: Checking the user manual...
     input_label: Your question
     input_placeholder: Ask how something in Loomio works
     source_note: Answers come from the Loomio user manual
     ask_button: Ask
+    clear_button: Clear
     error_generic: Could not get an answer right now. Please try again.

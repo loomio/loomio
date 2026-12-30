@@ -267,6 +267,7 @@ class AppConfig
       public_groups: !ENV['FEATURES_DISABLE_PUBLIC_GROUPS'],
       help_link: !ENV['FEATURES_DISABLE_HELP_LINK'],
       ai_help: HelpAssistantService.available?,
+      public_ai_help: HelpAssistantService.public_available?,
       example_content: !ENV['FEATURES_DISABLE_EXAMPLE_CONTENT'],
       thread_from_mail: !ENV['FEATURES_DISABLE_THREAD_FROM_MAIL'],
       explore_public_groups: ENV.fetch('FEATURES_EXPLORE_PUBLIC_GROUPS', false),

@@ -95,10 +95,110 @@ class HelpAssistantServiceTest < ActiveSupport::TestCase
     mail = ActionMailer::Base.deliveries.last
     mail_body = mail.html_part ? mail.html_part.body.decoded : mail.body.decoded
     assert_equal [ @user.email ], mail.reply_to
-    assert_includes mail.subject, "Help Bot report:"
+    assert_includes mail.subject, "Help Bot support:"
     assert_includes mail_body, "Comment inviter des membres dans mon groupe ?"
     assert_includes mail_body, "I could not find this setting on mobile."
     assert_includes mail_body, "/docs/fr/user_manual/groups/member_management"
+  end
+
+  test "supports signed-out questions and signed-out support enquiries with name and email" do
+    fake_client = FakeClient.new(
+      {
+        answer: "Loomio offers monthly and annual plans.",
+        citations: [],
+        answered_from_docs: true,
+        question_summary: "Pricing plans overview"
+      }
+    )
+
+    result = HelpAssistantService.ask(
+      question: "What does Loomio cost?",
+      locale: "en",
+      source: "docs",
+      actor: nil,
+      client_ip: "203.0.113.10",
+      client: fake_client
+    )
+
+    assert_raises(HelpAssistantService::InvalidReportContact) do
+      HelpAssistantService.report_unsatisfactory(
+        token: result.report_token,
+        actor: nil,
+        client_ip: "203.0.113.10",
+        name: "Visitor",
+        email: "not-an-email"
+      )
+    end
+
+    assert_emails 1 do
+      perform_enqueued_jobs do
+        HelpAssistantService.report_unsatisfactory(
+          token: result.report_token,
+          actor: nil,
+          client_ip: "203.0.113.10",
+          name: "Alex Visitor",
+          email: "alex@example.org",
+          note: "Do you have non-profit pricing?"
+        )
+      end
+    end
+
+    mail = ActionMailer::Base.deliveries.last
+    mail_body = mail.html_part ? mail.html_part.body.decoded : mail.body.decoded
+    assert_equal [ "alex@example.org" ], mail.reply_to
+    assert_includes mail.subject, "Help Bot support:"
+    assert_includes mail_body, "What does Loomio cost?"
+    assert_includes mail_body, "Do you have non-profit pricing?"
+  end
+
+  test "passes visitor status reflecting sign-in and group membership to the client" do
+    captured = []
+    capturing_client = Object.new
+    capturing_client.define_singleton_method(:ask) do |**kwargs|
+      captured << kwargs[:visitor_status]
+      { answer: "Ok.", citations: [], answered_from_docs: true, question_summary: "Status check" }
+    end
+
+    previous_public_demos = ENV["LOOMIO_PUBLIC_DEMO_GROUPS"]
+    ENV["LOOMIO_PUBLIC_DEMO_GROUPS"] = "1"
+    begin
+      HelpAssistantService.ask(question: "Demo?", actor: nil, client_ip: "203.0.113.11", client: capturing_client)
+
+      groupless_user = User.create!(name: "New Person", email: "new-person-help@example.org", username: "new_person_help")
+      HelpAssistantService.ask(question: "Start?", actor: groupless_user, client: capturing_client)
+
+      HelpAssistantService.ask(question: "Poll?", actor: @user, client: capturing_client)
+    ensure
+      ENV["LOOMIO_PUBLIC_DEMO_GROUPS"] = previous_public_demos
+    end
+
+    assert_includes captured[0], "signed out"
+    assert_includes captured[0], "live example groups"
+    assert_includes captured[1], "does not belong to any group yet"
+    assert_includes captured[1], "live example groups"
+    assert_equal "signed in, already belongs to a group", captured[2]
+  end
+
+  test "prevents signed-out callers from using a signed-in user's report token" do
+    token = HelpAssistantService.sign_report_payload(
+      user_id: @user.id,
+      question: "How do polls work?",
+      answer: "Create a poll.",
+      locale: "en",
+      source: "help",
+      cited_paths: [],
+      answered_from_docs: true
+    )
+
+    assert_raises(HelpAssistantService::InvalidReportToken) do
+      HelpAssistantService.report_unsatisfactory(
+        token: token,
+        actor: nil,
+        client_ip: "203.0.113.10",
+        name: "Attacker",
+        email: "attacker@example.org"
+      )
+    end
   end
 
   test "resolves site page citations and includes their real urls in support reports" do

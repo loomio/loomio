@@ -3830,30 +3830,39 @@ lt:
     voter_roll_csv_description: Paprastojo teksto CSV failas su apklausos nustatymais, teisę balsuoti turinčiais balsuotojais ir nustatytais balso svoriais
     manual_link_suffix: naudotojo vadove, kur rasi patikrinimo veiksmus
   help_assistant:
-    title: Pagalbos botas
     sidebar_title: Pagalbos botas
     sidebar_subtitle: Paklausk DI, kaip naudotis Loomio
     unavailable_description: Pagalbos botas šiuo metu išjungtas. Gali peržiūrėti naudotojo vadovą arba susisiekti su palaikymu.
     try_asking: Pabandyk paklausti
     starter_anonymous_voting: Kaip nustatyti anoniminį balsavimą?
-    starter_group_roles: Ką gali daryti grupės administratorius?
-    starter_invite_people: Kaip pakviesti žmones į savo grupę?
-    starter_notifications: Kaip pakeisti el. pašto pranešimų nustatymus?
     sources_heading: Iš naudotojo vadovo
-    report_unsatisfactory: Pranešti apie netinkamą atsakymą
     report_sent: Išsiųsta Loomio palaikymui
-    report_dialog_title: Pranešti apie netinkamą atsakymą
-    report_dialog_intro: Tai išsiųs Loomio palaikymui el. laišką su tavo paskyros duomenimis ir toliau pateiktu pokalbiu, kad galėtume tau padėti tiesiogiai ir patobulinti vadovą.
     report_preview_from: Nuo
     report_preview_question: Klausimas
     report_preview_answer: Pagalbos boto atsakymas
     report_note_label: Papildoma informacija (nebūtina)
     report_note_placeholder: Parašyk, ko trūko, kas buvo neaišku arba su kuo reikia pagalbos
     report_send_button: Siųsti palaikymui
-    report_error: Šiuo metu nepavyko išsiųsti pranešimo. Bandyk dar kartą.
     searching_manual: Tikrinamas naudotojo vadovas...
     input_label: Tavo klausimas
     input_placeholder: Paklausk, kaip kas nors veikia Loomio
     source_note: Atsakymai paremti Loomio naudotojo vadovu
     ask_button: Klausti
     error_generic: Šiuo metu nepavyko gauti atsakymo. Bandyk dar kartą.
+    sign_in_required_description: Prisijunk, kad galėtum naudotis Pagalbos botu, arba peržiūrėk naudotojo vadovą.
+    starter_selective_voters: Kaip surengti apklausą, kurioje balsuoti gali tik dalis žmonių, o kiti ją mato?
+    starter_restrict_proposals: Kaip leisti tik grupės administratoriams ar moderatoriams kurti pasiūlymus?
+    starter_chat_integrations: Ar Loomio integruojasi su Slack, Microsoft Teams arba Discord?
+    starter_public_demo: Kaip pamatyti, kaip veikia Loomio?
+    starter_public_pricing: Kiek kainuoja planai ir ar yra nemokamas bandomasis laikotarpis?
+    starter_public_security: Kur saugomi mūsų duomenys ir kaip užtikrinamas jų saugumas?
+    starter_public_voting: Ar galime vykdyti anoniminį arba svertinį balsavimą valdybai ar visuotiniam susirinkimui?
+    report_dialog_intro_public: Įvesk savo vardą ir el. pašto adresą, kad išsiųstum šį pokalbį Loomio palaikymui ir galėtume tau padėti tiesiogiai.
+    report_name_label: Tavo vardas
+    report_email_label: Tavo el. paštas
+    clear_button: Išvalyti
+    title: Loomio pagalbos botas
+    report_unsatisfactory: Netenkina? Paklausk Loomio palaikymo
+    report_dialog_title: Paklausk Loomio palaikymo
+    report_dialog_intro: Loomio palaikymui bus išsiųstas el. laiškas su tavo paskyros duomenimis ir žemiau esančiu pokalbiu, kad galėtume tau padėti tiesiogiai.
+    report_error: Šiuo metu nepavyko išsiųsti tavo užklausos. Bandyk dar kartą.

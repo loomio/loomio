@@ -5,7 +5,7 @@ sections:
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: a8481a548f65dcb9
@@ -13,16 +13,16 @@ generated:
   groups: 101c379801f16cab
   discussions: a1243e919950db0b
   polls-and-proposals: 42b534dae960c936
-  try-it-out: 5c93b3182dee1414
+  try-it-out: a2040cfa1a0e85e5
   how-people-use-loomio: 2bca13e68dfea895
 title: Začínáme
 title_source: 831d0f72d242b7d1
 title_generated: 46fc2ce06261a5a7
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 ---
 
 <!-- translation-section: introduction -->
@@ -77,7 +77,7 @@ Kde tyto části najdeš v rozhraní, se dozvíš ve [Stručné prohlídce](/en/
 
 ## Vyzkoušej si to
 
-Pokud chceš Loomio vyzkoušet se svou skupinou, [zahaj bezplatné zkušební období](/try).
+Pokud chceš vidět Loomio v praxi, prohlédni si [živé ukázkové skupiny](/how-it-works/) pro správní rady, členské organizace, odbory, politické strany, družstva a bytové komunity, nebo [zahaj bezplatné zkušební období](/try) s vlastní skupinou.
 
 <!-- translation-section: how-people-use-loomio -->
 

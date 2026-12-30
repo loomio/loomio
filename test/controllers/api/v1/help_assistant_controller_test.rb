@@ -8,26 +8,38 @@ class Api::V1::HelpAssistantControllerTest < ActionController::TestCase
   setup do
     @user = users(:user)
     @previous_flag = ENV["LOOMIO_AI_HELP"]
+    @previous_public_flag = ENV["LOOMIO_PUBLIC_AI_HELP"]
     @previous_key = ENV["LOOMIO_GEMINI_API_KEY"]
     @previous_contact = ENV["FEATURES_SHOW_CONTACT"]
+    @previous_turnstile_secret = ENV["TURNSTILE_SECRET_KEY"]
     ENV["LOOMIO_AI_HELP"] = "1"
+    ENV.delete("LOOMIO_PUBLIC_AI_HELP")
     ENV["LOOMIO_GEMINI_API_KEY"] = "test-key"
     ENV["FEATURES_SHOW_CONTACT"] = "1"
+    ENV.delete("TURNSTILE_SECRET_KEY")
     ThrottleService.reset!("hour")
     ThrottleService.reset!("day")
   end
 
   teardown do
     ENV["LOOMIO_AI_HELP"] = @previous_flag
+    ENV["LOOMIO_PUBLIC_AI_HELP"] = @previous_public_flag
     ENV["LOOMIO_GEMINI_API_KEY"] = @previous_key
     ENV["FEATURES_SHOW_CONTACT"] = @previous_contact
+    ENV["TURNSTILE_SECRET_KEY"] = @previous_turnstile_secret
   end
 
-  test "show reports availability and auth state" do
+  test "show reports availability, public flag, and auth state" do
     get :show
     assert_response :success
     assert_equal true, response.parsed_body["available"]
+    assert_equal false, response.parsed_body["public_available"]
     assert_equal false, response.parsed_body["signed_in"]
+
+    ENV["LOOMIO_PUBLIC_AI_HELP"] = "1"
+    get :show
+    assert_response :success
+    assert_equal true, response.parsed_body["public_available"]
 
     sign_in @user
     get :show
@@ -35,9 +47,64 @@ class Api::V1::HelpAssistantControllerTest < ActionController::TestCase
     assert_equal true, response.parsed_body["signed_in"]
   end
 
-  test "messages requires a signed-in user" do
+  test "messages requires a signed-in user unless public AI help is enabled" do
     post :messages, params: { question: "How do polls work?" }
     assert_response :unauthorized
+  end
+
+  test "public messages enforces Turnstile once, caches verification in signed cookie, and supports signed-out support enquiries" do
+    ENV["LOOMIO_PUBLIC_AI_HELP"] = "1"
+    ENV["TURNSTILE_SECRET_KEY"] = "test-secret"
+
+    result = HelpAssistantService::Result.new(
+      answer: "Use proposals for consensus.",
+      answer_html: "<p>Use proposals for consensus.</p>",
+      citations: [],
+      answered_from_docs: true,
+      report_token: HelpAssistantService.sign_report_payload(
+        user_id: nil,
+        public_access: true,
+        question: "How do proposals work?",
+        answer: "Use proposals for consensus.",
+        locale: "en",
+        source: "docs",
+        cited_paths: [],
+        answered_from_docs: true
+      )
+    )
+
+    TurnstileService.stub(:verify, false) do
+      post :messages, params: { question: "How do proposals work?" }
+      assert_response :forbidden
+      assert_equal true, response.parsed_body["turnstile_required"]
+    end
+
+    TurnstileService.stub(:verify, true) do
+      HelpAssistantService.stub(:ask, result) do
+        post :messages, params: { question: "How do proposals work?", turnstile_token: "good-token", source: "docs" }
+        assert_response :success
+        assert_equal "<p>Use proposals for consensus.</p>", response.parsed_body["answer_html"]
+      end
+    end
+
+    # Follow-up message and support enquiry reuse the signed verification cookie without re-verifying Turnstile.
+    TurnstileService.stub(:verify, ->(*_args) { raise "Turnstile should not be called again" }) do
+      HelpAssistantService.stub(:ask, result) do
+        post :messages, params: { question: "Can I add deadlines?" }
+        assert_response :success
+      end
+
+      assert_enqueued_emails 1 do
+        post :report, params: {
+          report_token: result.report_token,
+          name: "Alex Visitor",
+          email: "alex@example.org",
+          note: "Need help with pricing"
+        }
+        assert_response :success
+        assert_equal true, response.parsed_body["reported"]
+      end
+    end
   end
 
   test "messages returns service unavailable when disabled" do

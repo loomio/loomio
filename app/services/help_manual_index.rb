@@ -28,7 +28,8 @@ class HelpManualIndex
     { path: "policy/subprocessors" },
     { path: "policy/subscriptions" },
 
-    # Pricing, plans, and Private Loomio
+    # Pricing, plans, examples, and Private Loomio
+    { path: "how-it-works", title: "How Loomio works" },
     { path: "pricing", title: "Pricing" },
     { path: "private-host", title: "Loomio Private Host" }
   ].freeze

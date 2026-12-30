@@ -1,17 +1,17 @@
 ---
 title: はじめに
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 00a8c5f1d9d0f031
@@ -19,7 +19,7 @@ generated:
   groups: ab5b09a6a58d0432
   discussions: 5787abba113f221e
   polls-and-proposals: e24f6a6508efcab0
-  try-it-out: f831c4f90c870b10
+  try-it-out: 3ef684023e4fc88c
   how-people-use-loomio: 3905e54f1cd66fdf
 title_source: 831d0f72d242b7d1
 title_generated: e37d85b08738f1b4
@@ -77,7 +77,7 @@ Loomioには、グループ、ディスカッション、アンケートとい�
 
 ## 試してみる
 
-グループでLoomioを試すには、[無料トライアルを始めてください](/try)。
+Loomioの実際の動作を見るには、理事会、会員組織、労働組合、政党、協同組合、住宅コミュニティなどの[ライブサンプルグループ](/how-it-works/)をご覧いただくか、ご自身のグループで[無料トライアルを始めてください](/try)。
 
 <!-- translation-section: how-people-use-loomio -->
 

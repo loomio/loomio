@@ -5,7 +5,7 @@ sections:
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: d273e18b91b349a3
@@ -13,16 +13,16 @@ generated:
   groups: cbe2cf5d8ec0fcba
   discussions: 2f6e883a0158fd19
   polls-and-proposals: 114f56993d7919b8
-  try-it-out: 626ad9dab9d7989f
+  try-it-out: 1c1631b6cbfb3391
   how-people-use-loomio: 6a40961a8e49bc09
 title: Darba sākšana
 title_source: 831d0f72d242b7d1
 title_generated: 8863b09f8ae1ea5b
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 ---
 
 <!-- translation-section: introduction -->
@@ -77,7 +77,7 @@ Lai uzzinātu, kur šīs daļas atrodas saskarnē, skati [Ātro ekskursiju](/en/
 
 ## Izmēģini
 
-Lai izmēģinātu Loomio kopā ar savu grupu, [sāc bezmaksas izmēģinājumu](/try).
+Lai redzētu Loomio darbībā, apskati [aktīvās parauggrupas](/how-it-works/) valdēm, dalībnieku organizācijām, arodbiedrībām, politiskajām partijām, kooperatīviem un mājokļu kopienām vai [sāc bezmaksas izmēģinājumu](/try) ar savu grupu.
 
 <!-- translation-section: how-people-use-loomio -->
 

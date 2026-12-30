@@ -3911,30 +3911,39 @@ uk:
     voter_roll_csv_description: Текстовий CSV із налаштуваннями опитування, виборцями з правом голосу та налаштованими вагами голосів
     manual_link_suffix: у посібнику користувача, щоб переглянути кроки перевірки
   help_assistant:
-    title: Бот допомоги
     sidebar_title: Бот допомоги
     sidebar_subtitle: Запитайте ШІ, як користуватися Loomio
     unavailable_description: Бот допомоги зараз вимкнено. Ви можете переглянути посібник користувача або звернутися до підтримки.
     try_asking: Спробуйте запитати
     starter_anonymous_voting: Як налаштувати анонімне голосування?
-    starter_group_roles: Що може робити адміністратор групи?
-    starter_invite_people: Як запросити людей до моєї групи?
-    starter_notifications: Як змінити налаштування сповіщень електронною поштою?
     sources_heading: З посібника користувача
-    report_unsatisfactory: Повідомити про незадовільну відповідь
     report_sent: Надіслано до підтримки Loomio
-    report_dialog_title: Повідомити про незадовільну відповідь
-    report_dialog_intro: Це надішле до підтримки Loomio лист із даними вашого облікового запису та наведеною нижче розмовою, щоб ми могли допомогти вам напряму й покращити посібник.
     report_preview_from: Від
     report_preview_question: Запитання
     report_preview_answer: Відповідь Бота допомоги
     report_note_label: Додаткові деталі (необов'язково)
     report_note_placeholder: Напишіть, чого бракувало, що було незрозуміло або з чим вам потрібна допомога
     report_send_button: Надіслати до підтримки
-    report_error: Зараз не вдалося надіслати повідомлення. Спробуйте ще раз.
     searching_manual: Пошук у посібнику користувача...
     input_label: Ваше запитання
     input_placeholder: Запитайте, як щось працює в Loomio
     source_note: Відповіді беруться з посібника користувача Loomio
     ask_button: Запитати
     error_generic: Зараз не вдалося отримати відповідь. Спробуйте ще раз.
+    sign_in_required_description: Увійдіть, щоб користуватися Ботом допомоги, або перегляньте посібник користувача.
+    starter_selective_voters: Як провести опитування, у якому голосувати можуть лише деякі люди, а інші — переглядати його?
+    starter_restrict_proposals: Як дозволити створювати пропозиції лише адміністраторам або модераторам групи?
+    starter_chat_integrations: Чи інтегрується Loomio зі Slack, Microsoft Teams або Discord?
+    starter_public_demo: Як побачити Loomio в дії?
+    starter_public_pricing: Скільки коштують тарифи і чи є безкоштовний пробний період?
+    starter_public_security: Де зберігаються наші дані та як забезпечується їхня безпека?
+    starter_public_voting: Чи можемо ми провести анонімне або зважене голосування для нашого правління чи загальних зборів?
+    report_dialog_intro_public: Введіть ваше ім'я та електронну пошту, щоб надіслати цю розмову до підтримки Loomio, і ми змогли допомогти вам напряму.
+    report_name_label: Ваше ім'я
+    report_email_label: Ваша електронна пошта
+    clear_button: Очистити
+    title: Бот допомоги Loomio
+    report_unsatisfactory: Не задоволені? Зверніться до підтримки Loomio
+    report_dialog_title: Звернутися до підтримки Loomio
+    report_dialog_intro: До підтримки Loomio буде надіслано лист із даними вашого облікового запису та наведеною нижче розмовою, щоб ми могли допомогти вам напряму.
+    report_error: Зараз не вдалося надіслати ваш запит. Спробуйте ще раз.

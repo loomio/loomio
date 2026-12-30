@@ -225,8 +225,9 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-// Reveal the sidebar "Ask AI" button for signed-in Loomio users when Help Bot
-// is enabled on the same origin, keeping /docs itself free of embedded AI UI.
+// Reveal the sidebar "Ask AI" button when Help Bot is available to the
+// visitor (signed-in users, or anyone when public Help Bot is enabled on the
+// same origin), keeping /docs itself free of embedded AI UI.
 function initAskAiButton() {
   const link = document.querySelector("[data-ask-ai]");
   if (!link || typeof window.fetch !== "function") return;
@@ -234,7 +235,8 @@ function initAskAiButton() {
   window.fetch("/api/v1/help_assistant", { credentials: "same-origin" })
     .then((response) => (response.ok ? response.json() : null))
     .then((data) => {
-      if (!data || !data.available || !data.signed_in) return;
+      if (!data || !data.available) return;
+      if (!data.signed_in && !data.public_available) return;
 
       link.href = "/help?source=docs";
       link.hidden = false;

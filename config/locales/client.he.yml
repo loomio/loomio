@@ -3900,30 +3900,39 @@ he:
     voter_roll_csv_description: קובץ CSV בטקסט פשוט המפרט את הגדרות הסקר, המצביעים הזכאים ומשקלי ההצבעה שהוגדרו
     manual_link_suffix: במדריך למשתמש לשלבי האימות
   help_assistant:
-    title: בוט עזרה
     sidebar_title: בוט עזרה
     sidebar_subtitle: לשאול AI איך להשתמש ב-Loomio
     unavailable_description: בוט העזרה כבוי כרגע. ניתן לעיין במדריך השימוש או לפנות לתמיכה.
     try_asking: אפשר לשאול
     starter_anonymous_voting: איך להגדיר הצבעה אנונימית?
-    starter_group_roles: מהן ההרשאות של מנהל קבוצה?
-    starter_invite_people: איך להזמין אנשים לקבוצה?
-    starter_notifications: איך לשנות הגדרות התראות בדוא״ל?
     sources_heading: מתוך מדריך השימוש
-    report_unsatisfactory: דיווח על תשובה לא מספקת
     report_sent: נשלח לתמיכה של Loomio
-    report_dialog_title: דיווח על תשובה לא מספקת
-    report_dialog_intro: פעולה זו תשלח דוא״ל לתמיכה של Loomio עם פרטי החשבון והשיחה שלמטה, כדי שנוכל לעזור ישירות ולשפר את המדריך.
     report_preview_from: מאת
     report_preview_question: שאלה
     report_preview_answer: תשובת בוט העזרה
     report_note_label: פרטים נוספים (לא חובה)
     report_note_placeholder: אפשר לפרט מה היה חסר, לא ברור או במה צריך עזרה
     report_send_button: שליחה לתמיכה
-    report_error: לא ניתן לשלוח את הדיווח כרגע. יש לנסות שוב.
     searching_manual: בודק במדריך השימוש...
     input_label: השאלה
     input_placeholder: אפשר לשאול איך משהו עובד ב-Loomio
     source_note: התשובות מבוססות על מדריך השימוש של Loomio
     ask_button: לשאול
     error_generic: לא ניתן לקבל תשובה כרגע. יש לנסות שוב.
+    sign_in_required_description: יש להתחבר כדי להשתמש בבוט העזרה, או לעיין במדריך השימוש.
+    starter_selective_voters: איך לערוך סקר שרק חלק מהאנשים יכולים להצביע בו, בעוד אחרים יכולים לצפות בו?
+    starter_restrict_proposals: איך לאפשר רק למנהלי קבוצה או למודרטורים לפתוח הצעות?
+    starter_chat_integrations: האם Loomio משתלב עם Slack, Microsoft Teams או Discord?
+    starter_public_demo: איך אפשר לראות את Loomio בפעולה?
+    starter_public_pricing: כמה עולות התוכניות, והאם יש תקופת ניסיון בחינם?
+    starter_public_security: איפה הנתונים שלנו מאוחסנים, ואיך הם מאובטחים?
+    starter_public_voting: האם ניתן לקיים הצבעה אנונימית או הצבעה משוקללת לוועד המנהל או לאסיפה הכללית?
+    report_dialog_intro_public: יש להזין שם וכתובת דוא״ל כדי לשלוח שיחה זו לתמיכה של Loomio ונוכל לעזור ישירות.
+    report_name_label: שם
+    report_email_label: דוא״ל
+    clear_button: ניקוי
+    title: בוט העזרה של Loomio
+    report_unsatisfactory: התשובה לא עזרה? פנייה לתמיכה של Loomio
+    report_dialog_title: פנייה לתמיכה של Loomio
+    report_dialog_intro: פעולה זו תשלח דוא״ל לתמיכה של Loomio עם פרטי החשבון והשיחה שלמטה כדי שנוכל לעזור ישירות.
+    report_error: לא ניתן לשלוח את הפנייה כרגע. יש לנסות שוב.

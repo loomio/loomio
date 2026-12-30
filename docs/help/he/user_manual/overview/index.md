@@ -1,17 +1,17 @@
 ---
 title: מתחילים
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 89425758038d8d03
@@ -19,7 +19,7 @@ generated:
   groups: baabe2685b6a590a
   discussions: 3523f83908327f14
   polls-and-proposals: 19f976c5c22ff661
-  try-it-out: be7803f028264719
+  try-it-out: a6da04971183c77d
   how-people-use-loomio: 8ded4f8d25d011ab
 title_source: 831d0f72d242b7d1
 title_generated: 1ff289da984989c1
@@ -77,7 +77,7 @@ Loomio הוא כלי לדיון ולקבלת החלטות עבור ארגוני�
 
 ## להתנסות
 
-כדי להתנסות ב-Loomio עם הקבוצה, ניתן [להתחיל תקופת ניסיון בחינם](/try).
+כדי לראות את Loomio בפעולה, ניתן לעיין ב[קבוצות הדוגמה הפעילות](/how-it-works/) עבור דירקטוריונים, ארגוני חברים, איגודים, מפלגות פוליטיות, קואופרטיבים וקהילות דיור, או [להתחיל תקופת ניסיון בחינם](/try) עם הקבוצה.
 
 <!-- translation-section: how-people-use-loomio -->
 

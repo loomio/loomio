@@ -3878,30 +3878,39 @@ tr:
     voter_roll_csv_description: Anket ayarlarını, oy kullanabilecek seçmenleri ve ayarlanmış oy ağırlıklarını listeleyen düz metin CSV
     manual_link_suffix: doğrulama adımları için kullanıcı kılavuzunda
   help_assistant:
-    title: Yardım Botu
     sidebar_title: Yardım Botu
     sidebar_subtitle: Loomio'yu nasıl kullanacağınızı yapay zekaya sorun
     unavailable_description: Yardım Botu şu anda kapalı. Bunun yerine kullanım kılavuzuna göz atabilir veya destek ekibiyle iletişime geçebilirsiniz.
     try_asking: Sormayı deneyin
     starter_anonymous_voting: Anonim oylamayı nasıl ayarlarım?
-    starter_group_roles: Grup yöneticisi neler yapabilir?
-    starter_invite_people: Grubuma nasıl kişi davet ederim?
-    starter_notifications: E-posta bildirim ayarlarımı nasıl değiştiririm?
     sources_heading: Kullanım kılavuzundan
-    report_unsatisfactory: Yetersiz yanıtı bildir
     report_sent: Loomio desteğe gönderildi
-    report_dialog_title: Yetersiz yanıtı bildir
-    report_dialog_intro: Bu işlem, size doğrudan yardımcı olabilmemiz ve kılavuzu geliştirebilmemiz için hesap bilgilerinizi ve aşağıdaki sohbeti Loomio desteğe e-postayla gönderir.
     report_preview_from: Gönderen
     report_preview_question: Soru
     report_preview_answer: Yardım Botu yanıtı
     report_note_label: Ek ayrıntılar (isteğe bağlı)
     report_note_placeholder: Neyin eksik veya belirsiz olduğunu ya da hangi konuda yardıma ihtiyacınız olduğunu bize bildirin
     report_send_button: Desteğe gönder
-    report_error: Rapor şu anda gönderilemedi. Lütfen tekrar deneyin.
     searching_manual: Kullanım kılavuzu kontrol ediliyor...
     input_label: Sorunuz
     input_placeholder: Loomio'da bir şeyin nasıl çalıştığını sorun
     source_note: Yanıtlar Loomio kullanım kılavuzundan alınır
     ask_button: Sor
     error_generic: Şu anda yanıt alınamadı. Lütfen tekrar deneyin.
+    sign_in_required_description: Yardım Botu'nu kullanmak için oturum açın veya bunun yerine kullanım kılavuzuna göz atın.
+    starter_selective_voters: Yalnızca bazı kişilerin oy verebileceği, diğerlerinin ise görebileceği bir anketi nasıl başlatırım?
+    starter_restrict_proposals: Yalnızca grup yöneticilerinin veya moderatörlerin teklif başlatmasına nasıl izin veririm?
+    starter_chat_integrations: Loomio, Slack, Microsoft Teams veya Discord ile entegre oluyor mu?
+    starter_public_demo: Loomio'yu uygulamalı olarak nasıl görebilirim?
+    starter_public_pricing: Planların ücreti nedir ve ücretsiz deneme var mı?
+    starter_public_security: Verilerimiz nerede barındırılıyor ve nasıl güvende tutuluyor?
+    starter_public_voting: Yönetim kurulumuz veya genel kurulumuz için anonim ya da ağırlıklı oylama yapabilir miyiz?
+    report_dialog_intro_public: Size doğrudan yardımcı olabilmemiz için adınızı ve e-posta adresinizi girerek bu sohbeti Loomio desteğe gönderin.
+    report_name_label: Adınız
+    report_email_label: E-posta adresiniz
+    clear_button: Temizle
+    title: Loomio Yardım Botu
+    report_unsatisfactory: Memnun kalmadınız mı? Loomio desteğe sorun
+    report_dialog_title: Loomio desteğe sorun
+    report_dialog_intro: Size doğrudan yardımcı olabilmemiz için hesap bilgileriniz ve aşağıdaki sohbet Loomio desteğe e-posta ile gönderilecek.
+    report_error: Talebiniz şu anda gönderilemedi. Lütfen tekrar deneyin.

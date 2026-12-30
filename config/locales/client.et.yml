@@ -3830,30 +3830,39 @@ et:
     voter_roll_csv_description: Lihtteksti CSV hääletuse seadete, hääleõiguslike hääletajate ja määratud hääle kaaludega
     manual_link_suffix: kasutusjuhendis kontrollimise juhiste nägemiseks
   help_assistant:
-    title: Abirobot
     sidebar_title: Abirobot
     sidebar_subtitle: Küsi AI-lt, kuidas Loomiot kasutada
     unavailable_description: Abirobot on praegu välja lülitatud. Selle asemel saad sirvida kasutusjuhendit või võtta ühendust klienditoega.
     try_asking: Proovi küsida
     starter_anonymous_voting: Kuidas seadistada anonüümne hääletamine?
-    starter_group_roles: Mida grupi administraator teha saab?
-    starter_invite_people: Kuidas kutsuda inimesi oma gruppi?
-    starter_notifications: Kuidas muuta e-posti teavituste seadeid?
     sources_heading: Kasutusjuhendist
-    report_unsatisfactory: Teata mitterahuldavast vastusest
     report_sent: Saadetud Loomio klienditoele
-    report_dialog_title: Teata mitterahuldavast vastusest
-    report_dialog_intro: See saadab Loomio klienditoele e-kirja sinu konto andmete ja alloleva vestlusega, et saaksime sind otse aidata ja kasutusjuhendit täiendada.
     report_preview_from: Saatja
     report_preview_question: Küsimus
     report_preview_answer: Abiroboti vastus
     report_note_label: Lisainfo (valikuline)
     report_note_placeholder: Anna teada, mis jäi puudu, oli ebaselge või millega abi vajad
     report_send_button: Saada klienditoele
-    report_error: Teadet ei saanud praegu saata. Palun proovi uuesti.
     searching_manual: Kasutusjuhendi kontrollimine...
     input_label: Sinu küsimus
     input_placeholder: Küsi, kuidas miski Loomios töötab
     source_note: Vastused pärinevad Loomio kasutusjuhendist
     ask_button: Küsi
     error_generic: Vastust ei saanud praegu hankida. Palun proovi uuesti.
+    sign_in_required_description: Logi sisse, et Abirobotit kasutada, või sirvi selle asemel kasutusjuhendit.
+    starter_selective_voters: Kuidas teha hääletus, kus ainult osa inimesi saab hääletada, aga teised saavad seda siiski vaadata?
+    starter_restrict_proposals: Kuidas lubada ettepanekuid algatada ainult grupi administraatoritel või moderaatoritel?
+    starter_chat_integrations: Kas Loomio ühildub Slacki, Microsoft Teamsi või Discordiga?
+    starter_public_demo: Kuidas näha Loomiot töös?
+    starter_public_pricing: Kui palju paketid maksavad ja kas on tasuta prooviperiood?
+    starter_public_security: Kus meie andmeid majutatakse ja kuidas neid turvaliselt hoitakse?
+    starter_public_voting: Kas saame juhatuse või üldkoosoleku jaoks kasutada anonüümset või kaalutud hääletamist?
+    report_dialog_intro_public: Sisesta oma nimi ja e-posti aadress, et saata see vestlus Loomio klienditoele, et saaksime sind otse aidata.
+    report_name_label: Sinu nimi
+    report_email_label: Sinu e-post
+    clear_button: Tühjenda
+    title: Loomio Abirobot
+    report_unsatisfactory: Ei jäänud rahule? Küsi Loomio klienditoelt
+    report_dialog_title: Küsi Loomio klienditoelt
+    report_dialog_intro: See saadab Loomio klienditoele e-kirja sinu konto andmete ja alloleva vestlusega, et saaksime sind otse aidata.
+    report_error: Sinu päringut ei saanud praegu saata. Palun proovi uuesti.

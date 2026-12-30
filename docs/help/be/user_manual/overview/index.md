@@ -1,17 +1,17 @@
 ---
 title: Пачатак працы
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: e3306db7c52d1cdf
@@ -19,7 +19,7 @@ generated:
   groups: 24d2ec9281d0eeab
   discussions: 061d073494f1ad94
   polls-and-proposals: 0776640a315e01ca
-  try-it-out: 295f81e037fb70c6
+  try-it-out: 700a693125506f5f
   how-people-use-loomio: cb86093eb5d2e2b7
 title_source: 831d0f72d242b7d1
 title_generated: 2f29133f3f41a0aa
@@ -77,7 +77,7 @@ Loomio мае тры асноўныя часткі: групы, абмеркав
 
 ## Паспрабуйце
 
-Каб паспрабаваць Loomio з вашай групай, [пачніце бясплатны пробны перыяд](/try).
+Каб убачыць Loomio ў дзеянні, праглядзіце [прыклады дзейных груп](/how-it-works/) для саветаў, арганізацый з удзельнікамі, прафсаюзаў, палітычных партый, кааператываў і жыллёвых супольнасцей або [пачніце бясплатны пробны перыяд](/try) са сваёй групай.
 
 <!-- translation-section: how-people-use-loomio -->
 

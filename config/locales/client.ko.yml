@@ -3835,30 +3835,39 @@ ko:
     voter_roll_csv_description: 투표 설정, 투표 자격이 있는 투표자, 설정된 투표 가중치가 담긴 일반 텍스트 CSV
     manual_link_suffix: 사용자 매뉴얼에서 확인 절차 보기
   help_assistant:
-    title: 도움말 봇
     sidebar_title: 도움말 봇
     sidebar_subtitle: AI에게 Loomio 사용법 물어보기
     unavailable_description: 도움말 봇이 현재 꺼져 있습니다. 대신 사용자 매뉴얼을 보거나 지원팀에 문의할 수 있습니다.
     try_asking: 이렇게 물어보세요
     starter_anonymous_voting: 익명 투표는 어떻게 설정하나요?
-    starter_group_roles: 그룹 관리자는 무엇을 할 수 있나요?
-    starter_invite_people: 그룹에 사람을 어떻게 초대하나요?
-    starter_notifications: 이메일 알림 설정은 어떻게 변경하나요?
     sources_heading: 사용자 매뉴얼 참고
-    report_unsatisfactory: 불만족스러운 답변 신고
     report_sent: Loomio 지원팀에 전송됨
-    report_dialog_title: 불만족스러운 답변 신고
-    report_dialog_intro: 직접 도움을 드리고 매뉴얼을 개선할 수 있도록 계정 정보와 아래 대화 내용이 Loomio 지원팀에 이메일로 전송됩니다.
     report_preview_from: 보내는 사람
     report_preview_question: 질문
     report_preview_answer: 도움말 봇 답변
     report_note_label: 추가 내용 (선택 사항)
     report_note_placeholder: 부족하거나 불분명한 내용, 또는 도움이 필요한 부분을 알려주세요
     report_send_button: 지원팀에 전송
-    report_error: 지금은 신고를 보낼 수 없습니다. 다시 시도해 주세요.
     searching_manual: 사용자 매뉴얼 확인 중...
     input_label: 질문
     input_placeholder: Loomio 기능의 사용법을 물어보세요
     source_note: 답변은 Loomio 사용자 매뉴얼을 바탕으로 제공됩니다
     ask_button: 질문
     error_generic: 지금은 답변을 가져올 수 없습니다. 다시 시도해 주세요.
+    sign_in_required_description: 도움말 봇을 사용하려면 로그인하거나 대신 사용자 매뉴얼을 확인하세요.
+    starter_selective_voters: 일부만 투표할 수 있고 다른 사람은 보기만 할 수 있는 투표는 어떻게 진행하나요?
+    starter_restrict_proposals: 그룹 관리자나 모더레이터만 제안을 시작할 수 있게 하려면 어떻게 하나요?
+    starter_chat_integrations: Loomio는 Slack, Microsoft Teams 또는 Discord와 연동되나요?
+    starter_public_demo: Loomio가 실제로 어떻게 작동하는지 볼 수 있나요?
+    starter_public_pricing: 요금제는 얼마이고 무료 체험이 있나요?
+    starter_public_security: 데이터는 어디에 호스팅되며 어떻게 안전하게 보관되나요?
+    starter_public_voting: 이사회나 정기 총회에서 익명 투표나 가중 투표를 진행할 수 있나요?
+    report_dialog_intro_public: 직접 도움을 드릴 수 있도록 이름과 이메일 주소를 입력해 이 대화 내용을 Loomio 지원팀에 보내세요.
+    report_name_label: 이름
+    report_email_label: 이메일
+    clear_button: 지우기
+    title: Loomio 도움말 봇
+    report_unsatisfactory: 만족스럽지 않나요? Loomio 지원팀에 문의
+    report_dialog_title: Loomio 지원팀에 문의
+    report_dialog_intro: 직접 도움을 드릴 수 있도록 계정 정보와 아래 대화 내용을 Loomio 지원팀에 이메일로 보냅니다.
+    report_error: 지금은 문의를 보낼 수 없습니다. 다시 시도해 주세요.

@@ -1,17 +1,17 @@
 ---
 title: Початок роботи
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: b0c0afe9353dcc90
@@ -19,7 +19,7 @@ generated:
   groups: 195aa643a4497163
   discussions: 295bdbbfe1efdc24
   polls-and-proposals: 796414c5d7bae87d
-  try-it-out: 85f12fb9118a0567
+  try-it-out: 26bf5e5337a4c2d5
   how-people-use-loomio: 2131504d1c24c3c4
 title_source: 831d0f72d242b7d1
 title_generated: 31a09e9dad38f7ff
@@ -77,7 +77,7 @@ Loomio має три основні складові: групи, обговор
 
 ## Спробуйте
 
-Щоб спробувати Loomio зі своєю групою, [почніть безкоштовний пробний період](/try).
+Щоб побачити Loomio в дії, перегляньте [реальні приклади груп](/how-it-works/) для правлінь, членських організацій, профспілок, політичних партій, кооперативів і житлових спільнот або [почніть безкоштовний пробний період](/try) зі своєю групою.
 
 <!-- translation-section: how-people-use-loomio -->
 

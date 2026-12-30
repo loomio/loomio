@@ -1,17 +1,17 @@
 ---
 title: Premiers pas
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 06c107e2d5a15773
@@ -19,7 +19,7 @@ generated:
   groups: 4ca285f579bbe34a
   discussions: f844ca5c9ddaef35
   polls-and-proposals: 4587c2760e2f3fb7
-  try-it-out: b95dfe6ca7cef9ad
+  try-it-out: 5ce8d1bf57ae026b
   how-people-use-loomio: 2a3b7889c2351c5a
 title_source: 831d0f72d242b7d1
 title_generated: cf8001f189a4662b
@@ -77,7 +77,7 @@ Pour savoir où ces éléments se trouvent dans l’interface, consultez la [Vis
 
 ## Essayez Loomio
 
-Pour essayer Loomio avec votre groupe, [commencez un essai gratuit](/try).
+Pour voir Loomio en action, parcourez les [groupes d'exemple en direct](/how-it-works/) pour les conseils d'administration, les organisations de membres, les syndicats, les partis politiques, les coopératives et les communautés d'habitat, ou [commencez un essai gratuit](/try) avec votre propre groupe.
 
 <!-- translation-section: how-people-use-loomio -->
 

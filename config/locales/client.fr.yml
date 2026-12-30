@@ -3926,30 +3926,39 @@ fr:
     voter_roll_csv_description: Fichier CSV en texte brut listant les paramètres du sondage, les électeurs éligibles et le poids configuré des votes
     manual_link_suffix: dans le manuel d'utilisation pour les étapes de vérification
   help_assistant:
-    title: Assistant d'aide
     sidebar_title: Assistant d'aide
     sidebar_subtitle: Demandez à l'IA comment utiliser Loomio
     unavailable_description: L'assistant d'aide est actuellement désactivé. Vous pouvez consulter le manuel d'utilisation ou contacter l'assistance.
     try_asking: Essayez de demander
     starter_anonymous_voting: Comment configurer un vote anonyme ?
-    starter_group_roles: Que peut faire un administrateur de groupe ?
-    starter_invite_people: Comment inviter des personnes dans mon groupe ?
-    starter_notifications: Comment modifier mes paramètres de notification par e-mail ?
     sources_heading: Dans le manuel d'utilisation
-    report_unsatisfactory: Signaler une réponse insatisfaisante
     report_sent: Envoyé à l'assistance Loomio
-    report_dialog_title: Signaler une réponse insatisfaisante
-    report_dialog_intro: Cela enverra un e-mail à l'assistance Loomio avec les informations de votre compte et la conversation ci-dessous afin que nous puissions vous aider directement et améliorer le manuel.
     report_preview_from: De
     report_preview_question: Question
     report_preview_answer: Réponse de l'assistant d'aide
     report_note_label: Détails supplémentaires (facultatif)
     report_note_placeholder: Indiquez ce qui manquait, n'était pas clair ou ce pour quoi vous avez besoin d'aide
     report_send_button: Envoyer à l'assistance
-    report_error: Impossible d'envoyer le signalement pour le moment. Veuillez réessayer.
     searching_manual: Consultation du manuel d'utilisation...
     input_label: Votre question
     input_placeholder: Demandez comment fonctionne une fonctionnalité de Loomio
     source_note: Les réponses proviennent du manuel d'utilisation de Loomio
     ask_button: Demander
     error_generic: Impossible d'obtenir une réponse pour le moment. Veuillez réessayer.
+    sign_in_required_description: Connectez-vous pour utiliser l'assistant d'aide, ou consultez le manuel d'utilisation.
+    starter_selective_voters: Comment organiser un sondage où seules certaines personnes peuvent voter, tout en le laissant visible aux autres ?
+    starter_restrict_proposals: Comment autoriser uniquement les administrateurs de groupe ou les modérateurs à lancer des propositions ?
+    starter_chat_integrations: Loomio s'intègre-t-il à Slack, Microsoft Teams ou Discord ?
+    starter_public_demo: Comment voir Loomio en action ?
+    starter_public_pricing: Quel est le tarif des forfaits et existe-t-il un essai gratuit ?
+    starter_public_security: Où nos données sont-elles hébergées et comment sont-elles sécurisées ?
+    starter_public_voting: Pouvons-nous organiser un vote anonyme ou un vote pondéré pour notre conseil ou notre AG ?
+    report_dialog_intro_public: Indiquez votre nom et votre adresse e-mail pour envoyer cette conversation à l'assistance Loomio afin que nous puissions vous aider directement.
+    report_name_label: Votre nom
+    report_email_label: Votre e-mail
+    clear_button: Effacer
+    title: Assistant d'aide Loomio
+    report_unsatisfactory: Pas satisfait ? Contacter l'assistance Loomio
+    report_dialog_title: Contacter l'assistance Loomio
+    report_dialog_intro: Cela enverra un e-mail à l'assistance Loomio avec les informations de votre compte et la conversation ci-dessous afin que nous puissions vous aider directement.
+    report_error: Impossible d'envoyer votre demande pour le moment. Veuillez réessayer.

@@ -3909,30 +3909,39 @@ it:
     voter_roll_csv_description: CSV in testo semplice con le impostazioni del sondaggio, gli elettori aventi diritto e i pesi di voto configurati
     manual_link_suffix: nel manuale utente per i passaggi di verifica
   help_assistant:
-    title: Bot di aiuto
     sidebar_title: Bot di aiuto
     sidebar_subtitle: Chiedi all'IA come usare Loomio
     unavailable_description: Il Bot di aiuto è attualmente disattivato. Puoi consultare il manuale utente o contattare il supporto.
     try_asking: Prova a chiedere
     starter_anonymous_voting: Come imposto una votazione anonima?
-    starter_group_roles: Cosa può fare un amministratore del gruppo?
-    starter_invite_people: Come invito persone nel mio gruppo?
-    starter_notifications: Come modifico le impostazioni delle notifiche email?
     sources_heading: Dal manuale utente
-    report_unsatisfactory: Segnala risposta non soddisfacente
     report_sent: Inviato al supporto Loomio
-    report_dialog_title: Segnala risposta non soddisfacente
-    report_dialog_intro: Questo invierà un'email al supporto Loomio con i dettagli del tuo account e la conversazione qui sotto, così potremo aiutarti direttamente e migliorare il manuale.
     report_preview_from: Da
     report_preview_question: Domanda
     report_preview_answer: Risposta del Bot di aiuto
     report_note_label: Dettagli aggiuntivi (facoltativo)
     report_note_placeholder: Facci sapere cosa mancava, cosa non era chiaro o in cosa hai bisogno di aiuto
     report_send_button: Invia al supporto
-    report_error: Impossibile inviare la segnalazione al momento. Riprova.
     searching_manual: Consultazione del manuale utente...
     input_label: La tua domanda
     input_placeholder: Chiedi come funziona qualcosa in Loomio
     source_note: Le risposte provengono dal manuale utente di Loomio
     ask_button: Chiedi
     error_generic: Impossibile ottenere una risposta al momento. Riprova.
+    sign_in_required_description: Accedi per usare il Bot di aiuto oppure consulta il manuale utente.
+    starter_selective_voters: Come posso creare un sondaggio in cui solo alcune persone possono votare, mentre altre possono comunque vederlo?
+    starter_restrict_proposals: Come posso consentire solo agli amministratori del gruppo o ai moderatori di avviare proposte?
+    starter_chat_integrations: Loomio si integra con Slack, Microsoft Teams o Discord?
+    starter_public_demo: Come posso vedere Loomio in azione?
+    starter_public_pricing: Quanto costano i piani ed è disponibile una prova gratuita?
+    starter_public_security: Dove sono ospitati i nostri dati e come vengono protetti?
+    starter_public_voting: Possiamo usare il voto anonimo o ponderato per il nostro consiglio o l'assemblea generale?
+    report_dialog_intro_public: Inserisci il tuo nome e indirizzo email per inviare questa conversazione al supporto Loomio, così potremo aiutarti direttamente.
+    report_name_label: Il tuo nome
+    report_email_label: La tua email
+    clear_button: Cancella
+    title: Bot di aiuto Loomio
+    report_unsatisfactory: Non ti soddisfa? Chiedi al supporto Loomio
+    report_dialog_title: Chiedi al supporto Loomio
+    report_dialog_intro: Invieremo un'email al supporto Loomio con i dettagli del tuo account e la conversazione qui sotto, così potremo aiutarti direttamente.
+    report_error: Impossibile inviare la tua richiesta al momento. Riprova.

@@ -3881,30 +3881,39 @@ fi:
     voter_roll_csv_description: Pelkkä CSV-tiedosto, jossa on kyselyn asetukset, äänioikeutetut äänestäjät ja määritetyt äänipainot
     manual_link_suffix: käyttöoppaasta tarkistusohjeita varten
   help_assistant:
-    title: Ohjebotti
     sidebar_title: Ohjebotti
     sidebar_subtitle: Kysy tekoälyltä Loomion käytöstä
     unavailable_description: Ohjebotti ei ole nyt käytössä. Voit sen sijaan selata käyttöopasta tai ottaa yhteyttä tukeen.
     try_asking: Kokeile kysyä
     starter_anonymous_voting: Miten teen anonyymin äänestyksen?
-    starter_group_roles: Mitä ryhmän ylläpitäjä voi tehdä?
-    starter_invite_people: Miten kutsun ihmisiä ryhmääni?
-    starter_notifications: Miten muutan sähköposti-ilmoitusten asetuksia?
     sources_heading: Käyttöoppaasta
-    report_unsatisfactory: Ilmoita puutteellisesta vastauksesta
     report_sent: Lähetetty Loomion tukeen
-    report_dialog_title: Ilmoita puutteellisesta vastauksesta
-    report_dialog_intro: Tämä lähettää Loomion tukeen sähköpostin, jossa on tilisi tiedot ja alla oleva keskustelu, jotta voimme auttaa sinua suoraan ja parantaa käyttöopasta.
     report_preview_from: Lähettäjä
     report_preview_question: Kysymys
     report_preview_answer: Ohjebotin vastaus
     report_note_label: Lisätiedot (valinnainen)
     report_note_placeholder: Kerro, mikä puuttui, oli epäselvää tai missä tarvitset apua
     report_send_button: Lähetä tukeen
-    report_error: Ilmoitusta ei voitu lähettää juuri nyt. Yritä uudelleen.
     searching_manual: Tarkistetaan käyttöopasta...
     input_label: Kysymyksesi
     input_placeholder: Kysy, miten jokin toimii Loomiossa
     source_note: Vastaukset tulevat Loomion käyttöoppaasta
     ask_button: Kysy
     error_generic: Vastausta ei saatu juuri nyt. Yritä uudelleen.
+    sign_in_required_description: Kirjaudu sisään käyttääksesi Ohjebottia tai selaa sen sijaan käyttöopasta.
+    starter_selective_voters: Miten teen kyselyn, jossa vain osa ihmisistä voi äänestää, mutta muut voivat silti nähdä sen?
+    starter_restrict_proposals: Miten voin sallia ehdotusten tekemisen vain ryhmän ylläpitäjille tai moderaattoreille?
+    starter_chat_integrations: Integroituuko Loomio Slackin, Microsoft Teamsin tai Discordin kanssa?
+    starter_public_demo: Miten voin nähdä Loomion käytössä?
+    starter_public_pricing: Paljonko tilaukset maksavat, ja onko tarjolla maksuton kokeilu?
+    starter_public_security: Missä tietojamme säilytetään ja miten ne pidetään turvassa?
+    starter_public_voting: Voimmeko järjestää anonyymin tai painotetun äänestyksen hallitukselle tai vuosikokouksessa?
+    report_dialog_intro_public: Anna nimesi ja sähköpostiosoitteesi lähettääksesi tämän keskustelun Loomion tukeen, jotta voimme auttaa sinua suoraan.
+    report_name_label: Nimesi
+    report_email_label: Sähköpostiosoitteesi
+    clear_button: Tyhjennä
+    title: Loomion Ohjebotti
+    report_unsatisfactory: Etkö ole tyytyväinen? Kysy Loomion tuelta
+    report_dialog_title: Kysy Loomion tuelta
+    report_dialog_intro: Tämä lähettää tilisi tiedot ja alla olevan keskustelun sähköpostitse Loomion tukeen, jotta voimme auttaa sinua suoraan.
+    report_error: Viestiäsi ei voitu lähettää juuri nyt. Yritä uudelleen.

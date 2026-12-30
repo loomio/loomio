@@ -5,7 +5,7 @@ sections:
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 65c90b92027adaa4
@@ -13,16 +13,16 @@ generated:
   groups: aca720efcc434d6a
   discussions: eebb9554198a64c4
   polls-and-proposals: 0de74001257009ac
-  try-it-out: c35609627eac82ba
+  try-it-out: cd21425aa304fd1a
   how-people-use-loomio: 764d0c26517d8874
 title: Kom igång
 title_source: 831d0f72d242b7d1
 title_generated: '09d42dba98465e09'
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 ---
 
 <!-- translation-section: introduction -->
@@ -77,7 +77,7 @@ Se [Snabbtur](/en/user_manual/overview/orientation) för att lära dig var dessa
 
 ## Prova själv
 
-[Starta en kostnadsfri provperiod](/try) för att prova Loomio med din grupp.
+För att se Loomio i praktiken kan du utforska [aktiva exempelgrupper](/how-it-works/) för styrelser, medlemsorganisationer, fackföreningar, politiska partier, kooperativ och boendegemenskaper, eller [starta en kostnadsfri provperiod](/try) med din egen grupp.
 
 <!-- translation-section: how-people-use-loomio -->
 

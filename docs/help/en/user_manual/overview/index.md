@@ -50,7 +50,7 @@ To learn where these parts appear in the interface, see the [Quick tour](/en/use
 
 ## Try it out
 
-To try Loomio with your group, [start a free trial](/try).
+To see Loomio in action, browse the [live example groups](/how-it-works/) for boards, member organizations, unions, political parties, cooperatives, and housing communities, or [start a free trial](/try) with your own group.
 
 <!-- translation-section: how-people-use-loomio -->
 

@@ -31,7 +31,10 @@ const urlFor = (model, action, params) => LmoUrlService.route({model, action, pa
 const canStartDemo = computed(() => AppConfig.features.app.demos);
 const showExploreGroups = computed(() => AppConfig.features.app.explore_public_groups);
 const showHelp = computed(() => AppConfig.features.app.help_link);
-const showAiHelp = computed(() => AppConfig.features.app.ai_help && Session.isSignedIn());
+const showAiHelp = computed(() => (
+  AppConfig.features.app.ai_help &&
+  (Session.isSignedIn() || AppConfig.features.app.public_ai_help)
+));
 const showContact = computed(() => AppConfig.features.app.show_contact);
 
 const demoMarkets = computed(() => [

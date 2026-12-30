@@ -1,17 +1,17 @@
 ---
 title: Per iniziare
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: d770754b76b54744
@@ -19,7 +19,7 @@ generated:
   groups: 5edf0cfd4c256086
   discussions: 71f77cb8f2c378dc
   polls-and-proposals: b92e704f5ba63a60
-  try-it-out: 1231e560d2d91400
+  try-it-out: 373a987195480ea4
   how-people-use-loomio: e2ff1da3519c6938
 title_source: 831d0f72d242b7d1
 title_generated: 85d5b1d59969b194
@@ -77,7 +77,7 @@ Per scoprire dove si trovano queste parti nell'interfaccia, consulta la [Panoram
 
 ## Prova Loomio
 
-Per provare Loomio con il tuo gruppo, [inizia una prova gratuita](/try).
+Per vedere Loomio in azione, esplora i [gruppi di esempio dal vivo](/how-it-works/) per consigli direttivi, organizzazioni di membri, sindacati, partiti politici, cooperative e comunità abitative, oppure [inizia una prova gratuita](/try) con il tuo gruppo.
 
 <!-- translation-section: how-people-use-loomio -->
 

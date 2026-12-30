@@ -3882,30 +3882,39 @@ hr:
     voter_roll_csv_description: Obični tekstualni CSV s popisom postavki ankete, birača s pravom glasa i postavljenih težina glasova
     manual_link_suffix: u korisničkom priručniku za korake provjere
   help_assistant:
-    title: Bot za pomoć
     sidebar_title: Bot za pomoć
     sidebar_subtitle: Pitajte AI kako koristiti Loomio
     unavailable_description: Bot za pomoć trenutačno je isključen. Umjesto toga možete pregledati korisnički priručnik ili kontaktirati podršku.
     try_asking: Pokušajte pitati
     starter_anonymous_voting: Kako postaviti anonimno glasanje?
-    starter_group_roles: Što može raditi admin grupe?
-    starter_invite_people: Kako pozvati ljude u svoju grupu?
-    starter_notifications: Kako promijeniti postavke obavijesti e-poštom?
     sources_heading: Iz korisničkog priručnika
-    report_unsatisfactory: Prijavite nezadovoljavajući odgovor
     report_sent: Poslano Loomio podršci
-    report_dialog_title: Prijavite nezadovoljavajući odgovor
-    report_dialog_intro: Ovo će poslati e-poruku Loomio podršci s podacima o vašem računu i razgovorom u nastavku kako bismo vam izravno pomogli i poboljšali priručnik.
     report_preview_from: Od
     report_preview_question: Pitanje
     report_preview_answer: Odgovor bota za pomoć
     report_note_label: Dodatni detalji (neobavezno)
     report_note_placeholder: Javite nam što je nedostajalo, što je bilo nejasno ili s čim trebate pomoć
     report_send_button: Pošaljite podršci
-    report_error: Trenutačno nije moguće poslati prijavu. Pokušajte ponovno.
     searching_manual: Provjeravanje korisničkog priručnika...
     input_label: Vaše pitanje
     input_placeholder: Pitajte kako nešto u Loomiju radi
     source_note: Odgovori dolaze iz Loomio korisničkog priručnika
     ask_button: Pitajte
     error_generic: Trenutačno nije moguće dobiti odgovor. Pokušajte ponovno.
+    sign_in_required_description: Prijavite se za korištenje Bota za pomoć ili umjesto toga pregledajte korisnički priručnik.
+    starter_selective_voters: Kako provesti anketu u kojoj samo neki mogu glasati, a ostali je mogu vidjeti?
+    starter_restrict_proposals: Kako dopustiti samo adminima grupe ili moderatorima pokretanje prijedloga?
+    starter_chat_integrations: Integrira li se Loomio sa Slackom, Microsoft Teamsom ili Discordom?
+    starter_public_demo: Kako mogu vidjeti Loomio na djelu?
+    starter_public_pricing: Koliko koštaju paketi i postoji li besplatno probno razdoblje?
+    starter_public_security: Gdje se pohranjuju naši podaci i kako su zaštićeni?
+    starter_public_voting: Možemo li provesti anonimno ili ponderirano glasanje za naš odbor ili godišnju skupštinu?
+    report_dialog_intro_public: Unesite svoje ime i adresu e-pošte kako biste poslali ovaj razgovor Loomio podršci i kako bismo vam izravno pomogli.
+    report_name_label: Vaše ime
+    report_email_label: Vaša e-pošta
+    clear_button: Očistite
+    title: Loomio bot za pomoć
+    report_unsatisfactory: Niste zadovoljni? Pitajte Loomio podršku
+    report_dialog_title: Pitajte Loomio podršku
+    report_dialog_intro: Ovo će poslati e-poštu Loomio podršci s podacima vašeg računa i razgovorom u nastavku kako bismo vam izravno pomogli.
+    report_error: Trenutačno nije moguće poslati vaš upit. Pokušajte ponovno.

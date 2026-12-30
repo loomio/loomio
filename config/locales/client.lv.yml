@@ -3830,30 +3830,39 @@ lv:
     voter_roll_csv_description: Vienkārša teksta CSV ar aptaujas iestatījumiem, balsstiesīgajiem balsotājiem un iestatītajiem balss svariem
     manual_link_suffix: lietotāja rokasgrāmatā, lai skatītu pārbaudes soļus
   help_assistant:
-    title: Palīdzības bots
     sidebar_title: Palīdzības bots
     sidebar_subtitle: Jautā MI, kā lietot Loomio
     unavailable_description: Palīdzības bots pašlaik ir izslēgts. Tā vietā vari pārlūkot lietotāja rokasgrāmatu vai sazināties ar atbalstu.
     try_asking: Pamēģini pajautāt
     starter_anonymous_voting: Kā iestatīt anonīmu balsošanu?
-    starter_group_roles: Ko var darīt grupas administrators?
-    starter_invite_people: Kā uzaicināt cilvēkus savā grupā?
-    starter_notifications: Kā mainīt e-pasta paziņojumu iestatījumus?
     sources_heading: No lietotāja rokasgrāmatas
-    report_unsatisfactory: Ziņot par neapmierinošu atbildi
     report_sent: Nosūtīts Loomio atbalstam
-    report_dialog_title: Ziņot par neapmierinošu atbildi
-    report_dialog_intro: Loomio atbalstam tiks nosūtīts e-pasts ar taviem konta datiem un tālāk redzamo sarunu, lai varam tev palīdzēt tieši un uzlabot rokasgrāmatu.
     report_preview_from: 'No'
     report_preview_question: Jautājums
     report_preview_answer: Palīdzības bota atbilde
     report_note_label: Papildu informācija (neobligāti)
     report_note_placeholder: Pastāsti, kā pietrūka, kas bija neskaidrs vai ar ko tev vajadzīga palīdzība
     report_send_button: Sūtīt atbalstam
-    report_error: Pašlaik neizdevās nosūtīt ziņojumu. Lūdzu, mēģini vēlreiz.
     searching_manual: Pārbauda lietotāja rokasgrāmatu...
     input_label: Tavs jautājums
     input_placeholder: Pajautā, kā kaut kas darbojas Loomio
     source_note: Atbildes ir no Loomio lietotāja rokasgrāmatas
     ask_button: Jautāt
     error_generic: Pašlaik neizdevās saņemt atbildi. Lūdzu, mēģini vēlreiz.
+    sign_in_required_description: Pieslēdzies, lai lietotu Palīdzības botu, vai tā vietā pārlūko lietotāja rokasgrāmatu.
+    starter_selective_voters: Kā rīkot aptauju, kurā balsot var tikai daži cilvēki, bet pārējie to var skatīt?
+    starter_restrict_proposals: Kā ļaut tikai grupas administratoriem vai moderatoriem sākt priekšlikumus?
+    starter_chat_integrations: Vai Loomio integrējas ar Slack, Microsoft Teams vai Discord?
+    starter_public_demo: Kā varu redzēt Loomio darbībā?
+    starter_public_pricing: Cik maksā plāni un vai ir bezmaksas izmēģinājums?
+    starter_public_security: Kur tiek glabāti mūsu dati un kā tiek nodrošināta to drošība?
+    starter_public_voting: Vai varam rīkot anonīmu vai svērto balsošanu valdei vai kopsapulcei?
+    report_dialog_intro_public: Ievadi savu vārdu un e-pasta adresi, lai nosūtītu šo sarunu Loomio atbalstam un mēs varētu tev palīdzēt tieši.
+    report_name_label: Tavs vārds
+    report_email_label: Tavs e-pasts
+    clear_button: Notīrīt
+    title: Loomio palīdzības bots
+    report_unsatisfactory: Neapmierina atbilde? Jautā Loomio atbalstam
+    report_dialog_title: Jautā Loomio atbalstam
+    report_dialog_intro: Loomio atbalstam tiks nosūtīts e-pasts ar tavu konta informāciju un zemāk redzamo sarunu, lai mēs varētu tev palīdzēt tieši.
+    report_error: Pašlaik neizdevās nosūtīt tavu pieprasījumu. Lūdzu, mēģini vēlreiz.

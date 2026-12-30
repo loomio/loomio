@@ -1,17 +1,17 @@
 ---
 title: Начало работы
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 4252682d3dd3f4fe
@@ -19,7 +19,7 @@ generated:
   groups: a42425a5f1064e06
   discussions: 7f0400d348911216
   polls-and-proposals: ce383a3192064c57
-  try-it-out: f49d817c348576ca
+  try-it-out: a1adead25359e741
   how-people-use-loomio: 8e5f16e516113eec
 title_source: 831d0f72d242b7d1
 title_generated: b5b75c376dc8f5e6
@@ -77,7 +77,7 @@ Loomio — инструмент для обсуждений и принятия 
 
 ## Попробуйте
 
-Чтобы попробовать Loomio с вашей группой, [начните бесплатный пробный период](/try).
+Чтобы увидеть Loomio в действии, просмотрите [действующие примеры групп](/how-it-works/) для правлений, членских организаций, профсоюзов, политических партий, кооперативов и жилищных сообществ или [начните бесплатный пробный период](/try) со своей группой.
 
 <!-- translation-section: how-people-use-loomio -->
 

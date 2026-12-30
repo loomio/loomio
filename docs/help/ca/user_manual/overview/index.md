@@ -5,7 +5,7 @@ sections:
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 9436d52fb1abfdb7
@@ -13,16 +13,16 @@ generated:
   groups: 865614a6daa1b800
   discussions: 90ec9f73e494cf40
   polls-and-proposals: e8ac23bb5eb5a95b
-  try-it-out: e1f36adc40baa830
+  try-it-out: 4b6a46e61759d1e5
   how-people-use-loomio: a2fcdf2b1e71bb93
 title: Primers passos
 title_source: 831d0f72d242b7d1
 title_generated: abff06cb9b010543
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 ---
 
 <!-- translation-section: introduction -->
@@ -77,7 +77,7 @@ Per saber on apareixen aquestes parts a la interfície, consulta la [Visita ràp
 
 ## Prova-ho
 
-Per provar Loomio amb el teu grup, [inicia una prova gratuïta](/try).
+Per veure Loomio en acció, explora els [grups d'exemple en viu](/how-it-works/) per a juntes directives, organitzacions de membres, sindicats, partits polítics, cooperatives i comunitats d'habitatge, o [inicia una prova gratuïta](/try) amb el teu propi grup.
 
 <!-- translation-section: how-people-use-loomio -->
 

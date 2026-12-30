@@ -3909,30 +3909,39 @@ zh_TW:
     voter_roll_csv_description: 純文字 CSV，列出投票設定、符合資格的投票者及設定的投票權重
     manual_link_suffix: "，參閱使用手冊中的驗證步驟"
   help_assistant:
-    title: 說明機器人
     sidebar_title: 說明機器人
     sidebar_subtitle: 向 AI 詢問如何使用 Loomio
     unavailable_description: 說明機器人目前已關閉。您可以改為瀏覽使用手冊或聯絡支援團隊。
     try_asking: 試試這樣問
     starter_anonymous_voting: 如何設定匿名投票？
-    starter_group_roles: 群組管理員可以做什麼？
-    starter_invite_people: 如何邀請成員加入群組？
-    starter_notifications: 如何變更電子郵件通知設定？
     sources_heading: 來自使用手冊
-    report_unsatisfactory: 回報不滿意的回答
     report_sent: 已傳送至 Loomio 支援團隊
-    report_dialog_title: 回報不滿意的回答
-    report_dialog_intro: 這會將您的帳號資訊與以下對話寄給 Loomio 支援團隊，以便我們直接協助您並改進使用手冊。
     report_preview_from: 寄件人
     report_preview_question: 問題
     report_preview_answer: 說明機器人的回答
     report_note_label: 補充說明（選填）
     report_note_placeholder: 請告訴我們缺少了什麼、哪裡不清楚，或您需要什麼協助
     report_send_button: 傳送給支援團隊
-    report_error: 目前無法傳送回報，請再試一次。
     searching_manual: 正在查閱使用手冊...
     input_label: 您的問題
     input_placeholder: 詢問 Loomio 的功能如何使用
     source_note: 回答來自 Loomio 使用手冊
     ask_button: 提問
     error_generic: 目前無法取得回答，請再試一次。
+    sign_in_required_description: 請登入以使用說明機器人，或改為瀏覽使用手冊。
+    starter_selective_voters: 如何發起只有部分成員能投票、其他人仍可檢視的投票？
+    starter_restrict_proposals: 如何設定只允許群組管理員或版主發起提案？
+    starter_chat_integrations: Loomio 可以與 Slack、Microsoft Teams 或 Discord 整合嗎？
+    starter_public_demo: 如何觀看 Loomio 的實際操作？
+    starter_public_pricing: 方案費用是多少？有提供免費試用嗎？
+    starter_public_security: 我們的資料存放在哪裡？如何確保資料安全？
+    starter_public_voting: 我們可以在董事會或年度大會進行匿名或加權投票嗎？
+    report_dialog_intro_public: 輸入您的姓名與電子郵件地址，將這段對話寄給 Loomio 支援團隊，以便我們直接協助您。
+    report_name_label: 您的姓名
+    report_email_label: 您的電子郵件
+    clear_button: 清除
+    title: Loomio 說明機器人
+    report_unsatisfactory: 不滿意回答？詢問 Loomio 支援團隊
+    report_dialog_title: 詢問 Loomio 支援團隊
+    report_dialog_intro: 這會將您的帳號資訊與以下對話寄給 Loomio 支援團隊，以便我們直接協助您。
+    report_error: 目前無法傳送您的詢問，請再試一次。

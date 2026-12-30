@@ -3908,30 +3908,39 @@ nl_NL:
     voter_roll_csv_description: CSV in platte tekst met peilinginstellingen, stemgerechtigde kiezers en ingestelde stemgewichten
     manual_link_suffix: in de gebruikershandleiding voor verificatiestappen
   help_assistant:
-    title: Help Bot
     sidebar_title: Help Bot
     sidebar_subtitle: Vraag AI hoe je Loomio gebruikt
     unavailable_description: Help Bot staat momenteel uit. Je kunt de handleiding bekijken of contact opnemen met support.
     try_asking: Vraag bijvoorbeeld
     starter_anonymous_voting: Hoe stel ik anoniem stemmen in?
-    starter_group_roles: Wat kan een groepsadmin doen?
-    starter_invite_people: Hoe nodig ik mensen uit voor mijn groep?
-    starter_notifications: Hoe pas ik mijn instellingen voor e-mailmeldingen aan?
     sources_heading: Uit de handleiding
-    report_unsatisfactory: Onvoldoende antwoord melden
     report_sent: Verstuurd naar Loomio-support
-    report_dialog_title: Onvoldoende antwoord melden
-    report_dialog_intro: Hiermee stuur je een e-mail naar Loomio-support met je accountgegevens en het gesprek hieronder, zodat we je direct kunnen helpen en de handleiding kunnen verbeteren.
     report_preview_from: Van
     report_preview_question: Vraag
     report_preview_answer: Antwoord van Help Bot
     report_note_label: Extra toelichting (optioneel)
     report_note_placeholder: Laat ons weten wat er ontbrak, onduidelijk was of waar je hulp bij nodig hebt
     report_send_button: Verstuur naar support
-    report_error: Melding kon nu niet worden verstuurd. Probeer het opnieuw.
     searching_manual: Handleiding doorzoeken...
     input_label: Je vraag
     input_placeholder: Vraag hoe iets in Loomio werkt
     source_note: Antwoorden komen uit de Loomio-handleiding
     ask_button: Vraag
     error_generic: Kon nu geen antwoord ophalen. Probeer het opnieuw.
+    sign_in_required_description: Log in om Help Bot te gebruiken, of bekijk de handleiding.
+    starter_selective_voters: Hoe houd ik een peiling waarbij alleen sommigen kunnen stemmen, maar anderen wel kunnen meekijken?
+    starter_restrict_proposals: Hoe zorg ik ervoor dat alleen groepsadmins of moderators voorstellen kunnen starten?
+    starter_chat_integrations: Integreert Loomio met Slack, Microsoft Teams of Discord?
+    starter_public_demo: Hoe kan ik Loomio in actie zien?
+    starter_public_pricing: Wat kosten de abonnementen en is er een gratis proefperiode?
+    starter_public_security: Waar worden onze gegevens gehost en hoe worden ze beveiligd?
+    starter_public_voting: Kunnen we anoniem of gewogen stemmen voor ons bestuur of onze ALV?
+    report_dialog_intro_public: Vul je naam en e-mailadres in om dit gesprek naar Loomio-support te sturen, zodat we je direct kunnen helpen.
+    report_name_label: Je naam
+    report_email_label: Je e-mailadres
+    clear_button: Wissen
+    title: Loomio Help Bot
+    report_unsatisfactory: Niet tevreden? Vraag het Loomio-support
+    report_dialog_title: Vraag het Loomio-support
+    report_dialog_intro: Hiermee stuur je je accountgegevens en het onderstaande gesprek per e-mail naar Loomio-support, zodat we je direct kunnen helpen.
+    report_error: Kon je vraag nu niet versturen. Probeer het opnieuw.

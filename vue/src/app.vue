@@ -141,7 +141,7 @@ export default {
         case '/email_preferences': return true;
         case '/dashboard': return true;
         case '/home': return true;
-        case '/help': return true;
+        case '/help': return !AppConfig.features?.app?.public_ai_help;
         case '/notifications': return true;
         case '/profile':
         case '/polls':

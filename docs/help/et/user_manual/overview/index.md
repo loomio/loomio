@@ -5,7 +5,7 @@ sections:
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 4cd991a7a5a9d369
@@ -13,16 +13,16 @@ generated:
   groups: 48ac225464ed93aa
   discussions: 1183c67532f97d5a
   polls-and-proposals: e4eb829209a656dc
-  try-it-out: ca1836d8c191fc8b
+  try-it-out: f02479c96865aecf
   how-people-use-loomio: 3341fc3d2466a0f2
 title: Alustamine
 title_source: 831d0f72d242b7d1
 title_generated: e209a2ef7ff4704d
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 ---
 
 <!-- translation-section: introduction -->
@@ -77,7 +77,7 @@ Et näha, kus need osad kasutajaliideses asuvad, vaata [kiirtutvustust](/en/user
 
 ## Proovi järele
 
-Et proovida Loomiot oma grupiga, [alusta tasuta prooviperioodi](/try).
+Et näha Loomiot töös, sirvi [toimivaid näidisgruppe](/how-it-works/) juhatustele, liikmesorganisatsioonidele, ametiühingutele, erakondadele, ühistutele ja elamukogukondadele või [alusta tasuta prooviperioodi](/try) oma grupiga.
 
 <!-- translation-section: how-people-use-loomio -->
 

@@ -3881,30 +3881,39 @@ ro:
     voter_roll_csv_description: CSV text simplu cu setările sondajului, alegătorii eligibili și ponderile voturilor configurate
     manual_link_suffix: în manualul de utilizare pentru pașii de verificare
   help_assistant:
-    title: Bot de ajutor
     sidebar_title: Bot de ajutor
     sidebar_subtitle: Întreabă AI cum să folosești Loomio
     unavailable_description: Botul de ajutor este dezactivat momentan. Poți consulta manualul de utilizare sau poți contacta asistența.
     try_asking: Încearcă să întrebi
     starter_anonymous_voting: Cum configurez votul anonim?
-    starter_group_roles: Ce poate face un admin de grup?
-    starter_invite_people: Cum invit oameni în grupul meu?
-    starter_notifications: Cum îmi schimb setările de notificări prin e-mail?
     sources_heading: Din manualul de utilizare
-    report_unsatisfactory: Raportează răspuns nesatisfăcător
     report_sent: Trimis la asistența Loomio
-    report_dialog_title: Raportează răspuns nesatisfăcător
-    report_dialog_intro: Aceasta va trimite un e-mail asistenței Loomio cu detaliile contului tău și conversația de mai jos, ca să te putem ajuta direct și să îmbunătățim manualul.
     report_preview_from: De la
     report_preview_question: Întrebare
     report_preview_answer: Răspunsul botului de ajutor
     report_note_label: Detalii suplimentare (opțional)
     report_note_placeholder: Spune-ne ce lipsea, ce a fost neclar sau cu ce ai nevoie de ajutor
     report_send_button: Trimite la asistență
-    report_error: Nu am putut trimite raportul acum. Încearcă din nou.
     searching_manual: Se verifică manualul de utilizare...
     input_label: Întrebarea ta
     input_placeholder: Întreabă cum funcționează ceva în Loomio
     source_note: Răspunsurile provin din manualul de utilizare Loomio
     ask_button: Întreabă
     error_generic: Nu am putut obține un răspuns acum. Încearcă din nou.
+    sign_in_required_description: Conectează-te pentru a folosi Botul de ajutor sau consultă manualul de utilizare.
+    starter_selective_voters: Cum pot organiza un sondaj în care doar unele persoane pot vota, iar ceilalți îl pot vedea?
+    starter_restrict_proposals: Cum pot permite doar adminilor de grup sau moderatorilor să inițieze propuneri?
+    starter_chat_integrations: Se integrează Loomio cu Slack, Microsoft Teams sau Discord?
+    starter_public_demo: Cum pot vedea Loomio în acțiune?
+    starter_public_pricing: Cât costă abonamentele și există o perioadă de probă gratuită?
+    starter_public_security: Unde sunt găzduite datele noastre și cum sunt protejate?
+    starter_public_voting: Putem organiza vot anonim sau vot ponderat pentru consiliu sau adunarea generală?
+    report_dialog_intro_public: Introdu numele și adresa ta de e-mail pentru a trimite această conversație la asistența Loomio, ca să te putem ajuta direct.
+    report_name_label: Numele tău
+    report_email_label: E-mailul tău
+    clear_button: Golește
+    title: Bot de ajutor Loomio
+    report_unsatisfactory: Nu te-a mulțumit? Întreabă asistența Loomio
+    report_dialog_title: Întreabă asistența Loomio
+    report_dialog_intro: Se va trimite un e-mail la asistența Loomio cu detaliile contului tău și conversația de mai jos, ca să te putem ajuta direct.
+    report_error: Nu am putut trimite solicitarea ta acum. Încearcă din nou.

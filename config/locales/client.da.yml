@@ -3893,30 +3893,39 @@ da:
     voter_roll_csv_description: Ren tekst-CSV med afstemningsindstillinger, stemmeberettigede vælgere og indstillede stemmevægte
     manual_link_suffix: i brugermanualen for kontroltrin
   help_assistant:
-    title: Hjælpebot
     sidebar_title: Hjælpebot
     sidebar_subtitle: Spørg AI, hvordan du bruger Loomio
     unavailable_description: Hjælpebot er slået fra i øjeblikket. Du kan i stedet læse brugermanualen eller kontakte support.
     try_asking: Prøv at spørge
     starter_anonymous_voting: Hvordan opsætter jeg anonym afstemning?
-    starter_group_roles: Hvad kan en gruppeadmin gøre?
-    starter_invite_people: Hvordan inviterer jeg folk til min gruppe?
-    starter_notifications: Hvordan ændrer jeg mine indstillinger for e-mailnotifikationer?
     sources_heading: Fra brugermanualen
-    report_unsatisfactory: Rapportér utilfredsstillende svar
     report_sent: Sendt til Loomio-support
-    report_dialog_title: Rapportér utilfredsstillende svar
-    report_dialog_intro: Dette sender en e-mail til Loomio-support med dine kontooplysninger og samtalen nedenfor, så vi kan hjælpe dig direkte og forbedre manualen.
     report_preview_from: Fra
     report_preview_question: Spørgsmål
     report_preview_answer: Svar fra Hjælpebot
     report_note_label: Yderligere oplysninger (valgfrit)
     report_note_placeholder: Fortæl os, hvad der manglede, var uklart, eller hvad du har brug for hjælp til
     report_send_button: Send til support
-    report_error: Kunne ikke sende rapporten lige nu. Prøv igen.
     searching_manual: Søger i brugermanualen...
     input_label: Dit spørgsmål
     input_placeholder: Spørg, hvordan noget fungerer i Loomio
     source_note: Svarene kommer fra Loomios brugermanual
     ask_button: Spørg
     error_generic: Kunne ikke hente et svar lige nu. Prøv igen.
+    sign_in_required_description: Log ind for at bruge Hjælpebot, eller læs brugermanualen i stedet.
+    starter_selective_voters: Hvordan holder jeg en afstemning, hvor kun nogle kan stemme, mens andre stadig kan se den?
+    starter_restrict_proposals: Hvordan tillader jeg kun gruppeadmins eller moderatorer at oprette forslag?
+    starter_chat_integrations: Integrerer Loomio med Slack, Microsoft Teams eller Discord?
+    starter_public_demo: Hvordan kan jeg se Loomio i aktion?
+    starter_public_pricing: Hvad koster abonnementerne, og er der en gratis prøveperiode?
+    starter_public_security: Hvor hostes vores data, og hvordan holdes de sikre?
+    starter_public_voting: Kan vi bruge anonym eller vægtet afstemning til vores bestyrelse eller generalforsamling?
+    report_dialog_intro_public: Indtast dit navn og din e-mailadresse for at sende denne samtale til Loomio-support, så vi kan hjælpe dig direkte.
+    report_name_label: Dit navn
+    report_email_label: Din e-mail
+    clear_button: Ryd
+    title: Loomio Hjælpebot
+    report_unsatisfactory: Ikke tilfreds? Spørg Loomio-support
+    report_dialog_title: Spørg Loomio-support
+    report_dialog_intro: Dette sender en e-mail til Loomio-support med dine kontooplysninger og samtalen nedenfor, så vi kan hjælpe dig direkte.
+    report_error: Kunne ikke sende din henvendelse lige nu. Prøv igen.

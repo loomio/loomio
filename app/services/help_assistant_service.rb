@@ -1,21 +1,27 @@
 # frozen_string_literal: true
 
-# Orchestrates Help Bot requests: enforces availability and per-user rate
-# limits, grounds responses via GeminiHelpClient + HelpManualIndex, validates
-# citation paths, renders sanitized HTML, and lets users report unsatisfactory
-# answers directly to Loomio support via ContactMailer.
+# Orchestrates Help Bot requests: enforces availability and per-user/per-IP
+# rate limits, grounds responses via GeminiHelpClient + HelpManualIndex,
+# validates citation paths, renders sanitized HTML, and lets signed-in or
+# signed-out users escalate unsatisfactory answers to Loomio support via
+# ContactMailer.
 class HelpAssistantService
   SOURCES = %w[help sidebar docs].freeze
   QUESTION_LENGTH_MAX = 1_000
   REPORT_NOTE_LENGTH_MAX = 2_000
+  REPORT_NAME_LENGTH_MAX = 100
+  REPORT_EMAIL_LENGTH_MAX = 254
   HISTORY_TURNS_MAX = 8
   HISTORY_MESSAGE_LENGTH_MAX = 2_000
   CITATIONS_MAX = 5
   HOUR_LIMIT_MAX = 15
   DAY_LIMIT_MAX = 40
+  PUBLIC_HOUR_LIMIT_MAX = 10
+  PUBLIC_DAY_LIMIT_MAX = 25
   APP_HOUR_LIMIT_MAX = 100
   APP_DAY_LIMIT_MAX = 1_000
   REPORT_HOUR_LIMIT_MAX = 10
+  PUBLIC_REPORT_HOUR_LIMIT_MAX = 5
   REPORT_TOKEN_TTL = 24.hours
   REPORT_TOKEN_PURPOSE = :help_assistant_report
 
@@ -23,6 +29,7 @@ class HelpAssistantService
   class RateLimited < StandardError; end
   class InvalidQuestion < StandardError; end
   class InvalidReportToken < StandardError; end
+  class InvalidReportContact < StandardError; end
 
   Citation = Data.define(:path, :anchor, :title, :section_title, :url)
   Result = Data.define(:answer, :answer_html, :citations, :answered_from_docs, :report_token)
@@ -35,17 +42,23 @@ class HelpAssistantService
     enabled? && GeminiHelpClient.available?
   end
 
-  def self.ask(question:, actor:, history: [], locale: nil, source: "help", client: nil, manual_index: HelpManualIndex.instance)
+  def self.public_available?
+    available? && ENV["LOOMIO_PUBLIC_AI_HELP"].present?
+  end
+
+  def self.ask(question:, actor: nil, client_ip: nil, history: [], locale: nil, source: "help", client: nil, manual_index: HelpManualIndex.instance)
     raise Unavailable, "Help Bot is not enabled" unless available?
+
+    signed_in_actor = actor&.is_logged_in? ? actor : nil
 
     cleaned_question = question.to_s.strip
     if cleaned_question.blank? || cleaned_question.length > QUESTION_LENGTH_MAX
       raise InvalidQuestion, "Question must be between 1 and #{QUESTION_LENGTH_MAX} characters"
     end
 
-    enforce_rate_limit!(actor)
+    enforce_rate_limit!(actor: signed_in_actor, client_ip: client_ip)
 
-    resolved_locale = (locale.presence || actor.locale.presence || "en").to_s.first(16)
+    resolved_locale = (locale.presence || signed_in_actor&.locale.presence || "en").to_s.first(16)
     resolved_source = SOURCES.include?(source.to_s) ? source.to_s : "help"
     normalized_history = normalize_history(history)
 
@@ -54,6 +67,7 @@ class HelpAssistantService
       question: cleaned_question,
       history: normalized_history,
       locale: resolved_locale,
+      visitor_status: visitor_status_for(signed_in_actor),
       manual_index: manual_index
     )
 
@@ -69,7 +83,8 @@ class HelpAssistantService
     )
 
     report_token = sign_report_payload(
-      user_id: actor.id,
+      user_id: signed_in_actor&.id,
+      public_access: signed_in_actor.nil?,
       question_log_id: question_log&.id,
       question: cleaned_question,
       answer: response[:answer],
@@ -89,31 +104,44 @@ class HelpAssistantService
     )
   end
 
-  def self.report_unsatisfactory(token:, actor:, note: nil)
+  def self.report_unsatisfactory(token:, actor: nil, client_ip: nil, name: nil, email: nil, note: nil)
     raise CanCan::AccessDenied unless AppConfig.app_features[:show_contact]
 
-    payload = verify_report_payload(token, actor: actor)
+    signed_in_actor = actor&.is_logged_in? ? actor : nil
+    payload = verify_report_payload(token, actor: signed_in_actor)
     raise InvalidReportToken, "Invalid or expired report token" unless payload
 
-    unless ThrottleService.can?(key: "help_assistant_report", id: actor.id, max: REPORT_HOUR_LIMIT_MAX, per: "hour")
-      raise RateLimited, "Hourly report limit reached"
+    if signed_in_actor
+      sender_name = signed_in_actor.name
+      sender_email = signed_in_actor.email
+      unless ThrottleService.can?(key: "help_assistant_report", id: signed_in_actor.id, max: REPORT_HOUR_LIMIT_MAX, per: "hour")
+        raise RateLimited, "Hourly report limit reached"
+      end
+    else
+      sender_name, sender_email = resolve_public_report_contact!(name: name, email: email)
+      SpamRules.authorize_email!(sender_email, action: "email")
+      rate_id = client_ip.to_s.presence || "unknown"
+      unless ThrottleService.can?(key: "help_assistant_report_public", id: rate_id, max: PUBLIC_REPORT_HOUR_LIMIT_MAX, per: "hour")
+        raise RateLimited, "Hourly report limit reached"
+      end
     end
 
     cleaned_note = note.to_s.strip.first(REPORT_NOTE_LENGTH_MAX).presence
-    subject = "Help Bot report: #{payload['question'].truncate(80)}"
+    subject = "Help Bot support: #{payload['question'].truncate(80)}"
     body = build_report_body(payload: payload, note: cleaned_note)
     details = {
       site: ENV["CANONICAL_HOST"],
       form_type: "Help Bot",
-      user_id: actor.id,
+      user_id: signed_in_actor&.id,
+      signed_in: signed_in_actor ? "Yes" : "No",
       locale: payload["locale"],
       source: payload["source"],
       answered_from_docs: payload["answered_from_docs"] ? "Yes" : "No"
     }.compact
 
     ContactMailer.contact_message(
-      actor.name,
-      actor.email,
+      sender_name,
+      sender_email,
       subject,
       body,
       details
@@ -130,9 +158,10 @@ class HelpAssistantService
     Rails.application.message_verifier(REPORT_TOKEN_PURPOSE)
   end
 
-  def self.sign_report_payload(user_id:, question:, answer:, locale:, source:, cited_paths:, answered_from_docs:, question_log_id: nil, cited_urls: nil)
+  def self.sign_report_payload(user_id:, question:, answer:, locale:, source:, cited_paths:, answered_from_docs:, question_log_id: nil, cited_urls: nil, public_access: false)
     payload = {
       "user_id" => user_id,
+      "public" => (user_id.nil? && public_access == true) ? true : nil,
       "question_log_id" => question_log_id,
       "question" => question.to_s.first(QUESTION_LENGTH_MAX),
       "answer" => answer.to_s,
@@ -147,14 +176,31 @@ class HelpAssistantService
   end
 
   def self.verify_report_payload(token, actor:)
-    return nil if token.blank? || actor.nil?
+    return nil if token.blank?
 
     payload = report_verifier.verified(token.to_s, purpose: REPORT_TOKEN_PURPOSE)
-    return nil unless payload.is_a?(Hash) && payload["user_id"] == actor.id
+    return nil unless payload.is_a?(Hash)
+
+    if actor.present?
+      return nil unless payload["user_id"] == actor.id
+    else
+      return nil unless payload["public"] == true && payload["user_id"].nil?
+    end
 
     payload
   end
   private_class_method :verify_report_payload
+
+  def self.resolve_public_report_contact!(name:, email:)
+    cleaned_name = name.to_s.strip.first(REPORT_NAME_LENGTH_MAX)
+    cleaned_email = email.to_s.strip.first(REPORT_EMAIL_LENGTH_MAX)
+    if cleaned_name.blank? || cleaned_email.blank? || !ContactMessage.new(email: cleaned_email).valid?
+      raise InvalidReportContact, I18n.t("errors.help_assistant_contact_required", default: "Please enter your name and a valid email address.")
+    end
+
+    [ cleaned_name, cleaned_email ]
+  end
+  private_class_method :resolve_public_report_contact!
 
   def self.build_report_body(payload:, note:)
     sections = []
@@ -173,13 +219,24 @@ class HelpAssistantService
   end
   private_class_method :build_report_body
 
-  def self.enforce_rate_limit!(actor)
-    unless ThrottleService.can?(key: "help_assistant_hour", id: actor.id, max: HOUR_LIMIT_MAX, per: "hour")
-      raise RateLimited, "Hourly help limit reached"
-    end
+  def self.enforce_rate_limit!(actor:, client_ip:)
+    if actor
+      unless ThrottleService.can?(key: "help_assistant_hour", id: actor.id, max: HOUR_LIMIT_MAX, per: "hour")
+        raise RateLimited, "Hourly help limit reached"
+      end
 
-    unless ThrottleService.can?(key: "help_assistant_day", id: actor.id, max: DAY_LIMIT_MAX, per: "day")
-      raise RateLimited, "Daily help limit reached"
+      unless ThrottleService.can?(key: "help_assistant_day", id: actor.id, max: DAY_LIMIT_MAX, per: "day")
+        raise RateLimited, "Daily help limit reached"
+      end
+    else
+      rate_id = client_ip.to_s.presence || "unknown"
+      unless ThrottleService.can?(key: "help_assistant_public_hour", id: rate_id, max: PUBLIC_HOUR_LIMIT_MAX, per: "hour")
+        raise RateLimited, "Hourly help limit reached"
+      end
+
+      unless ThrottleService.can?(key: "help_assistant_public_day", id: rate_id, max: PUBLIC_DAY_LIMIT_MAX, per: "day")
+        raise RateLimited, "Daily help limit reached"
+      end
     end
 
     unless ThrottleService.can?(key: "help_assistant_app_hour", id: "application", max: APP_HOUR_LIMIT_MAX, per: "hour")
@@ -247,6 +304,22 @@ class HelpAssistantService
     )
   end
   private_class_method :log_question_summary
+
+  def self.visitor_status_for(actor)
+    features = AppConfig.app_features
+    onboarding_available = features[:trials] || features[:public_demos]
+
+    if actor.nil?
+      onboarding_available ? "signed out (not logged in; live example groups and free trials are available)" : "signed out"
+    elsif actor.groups.exists?
+      "signed in, already belongs to a group"
+    elsif onboarding_available
+      "signed in, does not belong to any group yet (live example groups and free trials are available)"
+    else
+      "signed in, does not belong to any group yet (private server; do not recommend trials or public demos)"
+    end
+  end
+  private_class_method :visitor_status_for
 
   def self.render_answer_html(markdown)
     HasRichText.sanitize_html(MarkdownService.render_html(markdown.to_s)).to_s

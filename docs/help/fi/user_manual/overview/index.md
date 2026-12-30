@@ -1,17 +1,17 @@
 ---
 title: Aloittaminen
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 sections:
   introduction: e43aeb91ae4679bf
   how-loomio-works: 73cb4ad13aa3e86b
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: eeb1208e54aac296
@@ -19,7 +19,7 @@ generated:
   groups: 91ae08b4c6528fb5
   discussions: 71115ddfba0e7fd9
   polls-and-proposals: 514e8a7babc1693c
-  try-it-out: 6d9aa09643a54803
+  try-it-out: 54590d7124030de8
   how-people-use-loomio: 0c22d54eeca26da8
 title_source: 831d0f72d242b7d1
 title_generated: 68b7087d61930f4c
@@ -77,7 +77,7 @@ Katso [Pikaesittely](/en/user_manual/overview/orientation), niin näet, missä n
 
 ## Kokeile
 
-Jos haluat kokeilla Loomiota ryhmäsi kanssa, [aloita ilmainen kokeilu](/try).
+Jos haluat nähdä Loomion käytännössä, selaa hallitusten, jäsenjärjestöjen, ammattiliittojen, poliittisten puolueiden, osuuskuntien ja asuinyhteisöjen [toimivia esimerkkiryhmiä](/how-it-works/) tai [aloita ilmainen kokeilu](/try) oman ryhmäsi kanssa.
 
 <!-- translation-section: how-people-use-loomio -->
 

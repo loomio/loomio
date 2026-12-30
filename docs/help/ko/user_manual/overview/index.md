@@ -5,7 +5,7 @@ sections:
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: aa636334b9322d42
@@ -13,16 +13,16 @@ generated:
   groups: ad8063caa6bb599f
   discussions: 5d972e24e872d455
   polls-and-proposals: a7fbd4cfca11d66c
-  try-it-out: 57930d033a054983
+  try-it-out: 1d1709cbdad8d9b9
   how-people-use-loomio: ab8141ff3880c654
 title: 시작하기
 title_source: 831d0f72d242b7d1
 title_generated: 8779a905898386e4
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 ---
 
 <!-- translation-section: introduction -->
@@ -77,7 +77,7 @@ Loomio는 그룹, 토론, 투표라는 세 가지 주요 요소로 구성됩니�
 
 ## 직접 사용해 보기
 
-그룹과 함께 Loomio를 사용해 보려면 [무료 체험을 시작하세요](/try).
+Loomio가 실제로 어떻게 작동하는지 확인하려면 이사회, 회원 조직, 노동조합, 정당, 협동조합, 주거 공동체를 위한 [실제 예시 그룹](/how-it-works/)을 둘러보거나, 그룹과 함께 [무료 체험을 시작하세요](/try).
 
 <!-- translation-section: how-people-use-loomio -->
 

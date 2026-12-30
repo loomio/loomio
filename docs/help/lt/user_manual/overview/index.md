@@ -5,7 +5,7 @@ sections:
   groups: 804277040fede051
   discussions: e8851655f2f495e4
   polls-and-proposals: 43e6352f440e586c
-  try-it-out: 362efa0fab0f53c9
+  try-it-out: 304adc58c1fda033
   how-people-use-loomio: 20717884ca33e601
 generated:
   introduction: 9575d0bcc25503e0
@@ -13,16 +13,16 @@ generated:
   groups: 27ec368ab0ba5c07
   discussions: f1fb572909ad2851
   polls-and-proposals: f583956614688220
-  try-it-out: 1c65d8ab23aa511f
+  try-it-out: 910a4801a3e9ae0b
   how-people-use-loomio: 20683c7536867e6e
 title: Darbo pradžia
 title_source: 831d0f72d242b7d1
 title_generated: 63aba950e42d43cc
-source_revision: bcff84cbbb66218abcdfc5cfc1fd59d5f051347c
+source_revision: 7a533976622485f08da8ac44ef6503e741af4288
 source_file: docs/help/en/user_manual/overview/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-31'
 ---
 
 <!-- translation-section: introduction -->
@@ -77,7 +77,7 @@ Jei nori sužinoti, kur šios dalys yra sąsajoje, peržiūrėk [Trumpą apžval
 
 ## Išbandyk
 
-Jei nori išbandyti „Loomio“ su savo grupe, [pradėk nemokamą bandomąjį laikotarpį](/try).
+Kad pamatytum, kaip veikia „Loomio“, peržiūrėk [veikiančias pavyzdines grupes](/how-it-works/) valdyboms, narystės organizacijoms, profesinėms sąjungoms, politinėms partijoms, kooperatyvams ir būsto bendrijoms arba [pradėk nemokamą bandomąjį laikotarpį](/try) su savo grupe.
 
 <!-- translation-section: how-people-use-loomio -->
 
