@@ -170,23 +170,15 @@ function openBatchDiscard() {
   });
 }
 
-function onKeydown(event) {
-  if (event.key === 'Escape' && selectionMode.value) {
-    clear();
-  }
-}
-
 function onRefreshEvent() {
   emit('refresh');
 }
 
 onMounted(() => {
-  window.addEventListener('keydown', onKeydown);
   EventBus.$on('refreshPollList', onRefreshEvent);
 });
 
 onBeforeUnmount(() => {
-  window.removeEventListener('keydown', onKeydown);
   EventBus.$off('refreshPollList', onRefreshEvent);
 });
 </script>
@@ -206,7 +198,6 @@ onBeforeUnmount(() => {
     )
       v-btn.poll-batch-bar__remind(
         v-if="canRemind"
-        size="small"
         variant="text"
         :disabled="actionDisabled"
         @click="openBatchRemind"
@@ -216,7 +207,6 @@ onBeforeUnmount(() => {
 
       v-btn.poll-batch-bar__close(
         v-if="canClose"
-        size="small"
         variant="text"
         :disabled="actionDisabled"
         @click="openBatchClose"
@@ -226,7 +216,6 @@ onBeforeUnmount(() => {
 
       v-btn.poll-batch-bar__discard(
         v-if="canDiscard"
-        size="small"
         variant="text"
         color="error"
         :disabled="actionDisabled"
@@ -235,25 +224,17 @@ onBeforeUnmount(() => {
         common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
         span {{ t('batch_polls.delete') }}
 
-  .poll-batch-banner.d-flex.align-center.justify-center.flex-wrap.ga-2.px-4.py-2(
-    v-if="isSignedIn && (canSelectAllMatching || selectAllMatching)"
+  batch-select-all-banner(
+    v-if="isSignedIn"
+    prefix="poll-batch-banner"
+    :can-select-all-matching="canSelectAllMatching"
+    :select-all-matching="selectAllMatching"
+    :page-notice="t('batch_polls.page_selected_notice', { page_count: polls.length })"
+    :select-all-label="t('batch_polls.select_all_matching', { total, scope: effectiveScopeLabel })"
+    :all-selected-notice="t('batch_polls.all_matching_selected_notice', { count: effectiveCount, scope: effectiveScopeLabel })"
+    @select-all="confirmSelectAllMatching"
+    @clear="clear"
   )
-    template(v-if="canSelectAllMatching")
-      span.text-body-small {{ t('batch_polls.page_selected_notice', { page_count: polls.length }) }}
-      v-btn.poll-batch-banner__select-all(
-        size="small"
-        variant="text"
-        color="primary"
-        @click="confirmSelectAllMatching"
-      ) {{ t('batch_polls.select_all_matching', { total, scope: effectiveScopeLabel }) }}
-    template(v-else-if="selectAllMatching")
-      span.text-body-small {{ t('batch_polls.all_matching_selected_notice', { count: effectiveCount, scope: effectiveScopeLabel }) }}
-      v-btn.poll-batch-banner__clear(
-        size="small"
-        variant="text"
-        color="primary"
-        @click="clear"
-      ) {{ t('batch_topics.clear_selection') }}
 
   v-list.py-0(lines="two")
     slot(name="subheader")
@@ -271,11 +252,6 @@ onBeforeUnmount(() => {
 </template>
 
 <style>
-.poll-batch-banner {
-  background-color: rgba(var(--v-theme-primary), 0.06);
-  border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
-}
-
 .v-card:has(.poll-preview-list) {
   overflow: clip;
 }

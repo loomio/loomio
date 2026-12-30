@@ -2398,6 +2398,7 @@ de:
     vote_weights_are_defaults: Diese Standardgewichtungen gelten für neue Abstimmungen. Änderungen hier haben keine Auswirkungen auf bereits vergebene Gewichtungen.
     moderators: Moderatoren
     moderator: Moderator
+    set_all_vote_weights_for_everyone: Legt das Standard-Stimmgewicht für alle in %{group} fest
   polls_panel:
     new_poll: Neue Abstimmung
     any_type: Alle Typen

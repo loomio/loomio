@@ -1,4 +1,4 @@
-import { computed, ref, watch } from 'vue';
+import { computed, getCurrentInstance, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 
 // Manages Gmail-style selection over any paged record list (topics, polls, memberships, etc.):
 // - Clicking any row avatar/icon enters selection mode with explicit record IDs.
@@ -10,7 +10,9 @@ export function useBatchSelection({
   filterParams,
   scopeKey,
   idParamKey = 'topic_ids',
-  excludedParamKey = 'excluded_topic_ids'
+  excludedParamKey = 'excluded_topic_ids',
+  escapeToClear = true,
+  escapeWhen = null
 }) {
   const selecting = ref(false);
   const selectedIds = ref(new Set());
@@ -169,6 +171,16 @@ export function useBatchSelection({
 
   if (scopeKey) {
     watch(scopeKey, clear);
+  }
+
+  if (escapeToClear && getCurrentInstance()) {
+    const onKeydown = (event) => {
+      if (event.key === 'Escape' && selectionMode.value && (!escapeWhen || escapeWhen())) {
+        clear();
+      }
+    };
+    onMounted(() => window.addEventListener('keydown', onKeydown));
+    onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
   }
 
   return {

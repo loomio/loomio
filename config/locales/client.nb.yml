@@ -2760,6 +2760,7 @@ nb:
     accepted: Medlemmer
     moderators: Moderatorer
     moderator: Moderator
+    set_all_vote_weights_for_everyone: Dette setter standard stemmevekt for alle i %{group}
   polls_panel:
     new_poll: Ny avstemning
     any_type: Alle typer

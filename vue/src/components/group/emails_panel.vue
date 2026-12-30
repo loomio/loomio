@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { computed, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import Records from '@/shared/services/records';
@@ -149,16 +149,7 @@ function runBatchDeleteAliases() {
   });
 }
 
-function onKeydown(event) {
-  if (event.key === 'Escape') {
-    if (emailSelection.selectionMode.value) { emailSelection.clear(); }
-    if (aliasSelection.selectionMode.value) { aliasSelection.clear(); }
-  }
-}
-
 watch(() => route.params.key, initGroup, { immediate: true });
-onMounted(() => window.addEventListener('keydown', onKeydown));
-onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
 </script>
 
 <template lang="pug">
@@ -181,7 +172,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
       )
         v-btn.email-batch-bar__approve(
           v-if="emailSelection.effectiveCount.value === 0 || singleEmailSelected"
-          size="small"
           variant="text"
           color="primary"
           :disabled="batchBusy || !singleEmailSelected"
@@ -191,7 +181,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
           span {{ t('membership_requests_page.approve') }}
 
         v-btn.email-batch-bar__block(
-          size="small"
           variant="text"
           color="error"
           :disabled="batchBusy || emailSelection.effectiveCount.value === 0"
@@ -210,36 +199,22 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
       p.text-center.pa-4.mb-0.text-medium-emphasis(v-if="emails.length === 0")
         | {{ t('email_to_group.no_emails_to_release') }}
       v-list.py-0(v-else lines="two")
-        v-list-item.group-emails-panel__email(
+        v-list-item.batch-row.group-emails-panel__email(
           v-for="email in emails"
           :key="email.id"
           link
-          :class="{ 'group-emails-panel__row--selected': emailSelection.isSelected(email) }"
+          :class="{ 'batch-row--selected': emailSelection.isSelected(email) }"
           @click="emailSelection.toggle(email, $event)"
         )
           template(v-slot:prepend)
-            .group-emails-panel__prepend(
-              role="button"
-              tabindex="0"
-              :aria-label="t('batch_emails.select_email')"
-              :aria-pressed="emailSelection.isSelected(email)"
-              @click.prevent.stop="emailSelection.toggle(email, $event)"
-              @keydown.enter.prevent.stop="emailSelection.toggle(email, $event)"
-              @keydown.space.prevent.stop="emailSelection.toggle(email, $event)"
+            batch-row-toggle(
+              prefix="group-emails-panel"
+              :selected="emailSelection.isSelected(email)"
+              :selection-mode="emailSelection.selectionMode.value"
+              :label="t('batch_emails.select_email')"
+              @toggle="emailSelection.toggle(email, $event)"
             )
-              v-checkbox-btn(
-                v-if="emailSelection.selectionMode.value"
-                inline
-                density="comfortable"
-                :model-value="emailSelection.isSelected(email)"
-                readonly
-                tabindex="-1"
-              )
-              template(v-else)
-                .group-emails-panel__icon-wrap
-                  common-icon(name="mdi-email-outline")
-                .group-emails-panel__hover-check(aria-hidden="true")
-                  v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
+              common-icon(name="mdi-email-outline")
           v-list-item-title
             span {{ email.senderName }} &lt;{{ email.senderEmail }}&gt;
           v-list-item-subtitle {{ email.subject }}
@@ -259,7 +234,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
           @clear="aliasSelection.clear"
         )
           v-btn.alias-batch-bar__delete(
-            size="small"
             variant="text"
             color="error"
             :disabled="batchBusy || aliasSelection.effectiveCount.value === 0"
@@ -276,36 +250,22 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
 
       v-card(variant="flat")
         v-list.py-0(lines="two")
-          v-list-item.group-emails-panel__alias(
+          v-list-item.batch-row.group-emails-panel__alias(
             v-for="alias in aliases"
             :key="alias.id"
             link
-            :class="{ 'group-emails-panel__row--selected': aliasSelection.isSelected(alias) }"
+            :class="{ 'batch-row--selected': aliasSelection.isSelected(alias) }"
             @click="aliasSelection.toggle(alias, $event)"
           )
             template(v-slot:prepend)
-              .group-emails-panel__prepend(
-                role="button"
-                tabindex="0"
-                :aria-label="t('batch_emails.select_alias')"
-                :aria-pressed="aliasSelection.isSelected(alias)"
-                @click.prevent.stop="aliasSelection.toggle(alias, $event)"
-                @keydown.enter.prevent.stop="aliasSelection.toggle(alias, $event)"
-                @keydown.space.prevent.stop="aliasSelection.toggle(alias, $event)"
+              batch-row-toggle(
+                prefix="group-emails-panel"
+                :selected="aliasSelection.isSelected(alias)"
+                :selection-mode="aliasSelection.selectionMode.value"
+                :label="t('batch_emails.select_alias')"
+                @toggle="aliasSelection.toggle(alias, $event)"
               )
-                v-checkbox-btn(
-                  v-if="aliasSelection.selectionMode.value"
-                  inline
-                  density="comfortable"
-                  :model-value="aliasSelection.isSelected(alias)"
-                  readonly
-                  tabindex="-1"
-                )
-                template(v-else)
-                  .group-emails-panel__icon-wrap
-                    common-icon(:name="alias.user_id ? 'mdi-email-outline' : 'mdi-cancel'")
-                  .group-emails-panel__hover-check(aria-hidden="true")
-                    v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
+                common-icon(:name="alias.user_id ? 'mdi-email-outline' : 'mdi-cancel'")
             v-list-item-title
               span {{ alias.email }}
             v-list-item-subtitle
@@ -314,60 +274,3 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
               mid-dot
               time-ago(:date="alias.created_at")
 </template>
-
-<style>
-.group-emails-panel__email,
-.group-emails-panel__alias {
-  border-bottom: 1px solid rgba(var(--v-border-color), 0.08);
-  padding-top: 10px !important;
-  padding-bottom: 10px !important;
-}
-
-.group-emails-panel__email:last-child,
-.group-emails-panel__alias:last-child {
-  border-bottom: none;
-}
-
-.group-emails-panel__email .v-list-item__prepend > .v-list-item__spacer,
-.group-emails-panel__alias .v-list-item__prepend > .v-list-item__spacer {
-  width: 16px;
-}
-
-.group-emails-panel__row--selected {
-  background-color: rgba(var(--v-theme-primary), 0.08);
-}
-
-.group-emails-panel__prepend {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  cursor: pointer;
-}
-
-.group-emails-panel__hover-check {
-  display: none;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-}
-
-@media (hover: hover) {
-  .group-emails-panel__email:hover .group-emails-panel__icon-wrap,
-  .group-emails-panel__alias:hover .group-emails-panel__icon-wrap,
-  .group-emails-panel__prepend:hover .group-emails-panel__icon-wrap,
-  .group-emails-panel__prepend:focus-visible .group-emails-panel__icon-wrap {
-    display: none;
-  }
-
-  .group-emails-panel__email:hover .group-emails-panel__hover-check,
-  .group-emails-panel__alias:hover .group-emails-panel__hover-check,
-  .group-emails-panel__prepend:hover .group-emails-panel__hover-check,
-  .group-emails-panel__prepend:focus-visible .group-emails-panel__hover-check {
-    display: flex;
-  }
-}
-</style>

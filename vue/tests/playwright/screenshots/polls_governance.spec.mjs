@@ -61,15 +61,16 @@ test('weighted_member_weights', async ({ page, manual: screenshot }) => {
   await page.locator('.group-page-members-tab').click();
   await page.locator('.members-panel__select-toggle').click();
   await page.locator('.members-panel__edit-weights').click();
-  await expect(page.locator('.member-weights-page')).toContainText(content.base.people.mateo.name);
+  await expect(page.locator('.members-panel__weights-banner')).toBeVisible();
+  await expect(page.locator('.members-panel')).toContainText(content.base.people.mateo.name);
   await screenshot.captureRegion(
     'polls/weighted_voting/member-weights',
-    ['.group-page-members-tab', '.member-weights-page'],
+    ['.group-page-members-tab', '.members-panel'],
     {
       padding: 16,
       width: 1200,
       height: 1400,
-      spotlight: spotlight('.member-weights-page', 16, 16)
+      spotlight: spotlight('.members-panel', 16, 16)
     }
   );
 });

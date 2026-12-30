@@ -2483,6 +2483,7 @@ zh_CN:
     vote_weights_are_defaults: 这些默认投票权重适用于新投票。此处所做的更改不会影响已发布的投票权重。
     moderators: 版主
     moderator: 版主
+    set_all_vote_weights_for_everyone: 这将设置 %{group} 中所有人的默认投票权重
   polls_panel:
     new_poll: 新建投票
     any_type: 所有类型

@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { computed, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { orderBy } from 'lodash-es';
@@ -61,7 +61,8 @@ const {
   filterParams: batchFilterParams,
   scopeKey,
   idParamKey: 'membership_request_ids',
-  excludedParamKey: 'excluded_membership_request_ids'
+  excludedParamKey: 'excluded_membership_request_ids',
+  escapeWhen: () => !isDeclining.value
 });
 
 const hasSelection = computed(() => effectiveCount.value > 0);
@@ -159,15 +160,7 @@ function runIgnore() {
     .finally(() => { batchBusy.value = false; });
 }
 
-function onKeydown(event) {
-  if (event.key === 'Escape' && selectionMode.value && !isDeclining.value) {
-    clear();
-  }
-}
-
 watch(() => route.params.key, initGroup, { immediate: true });
-onMounted(() => window.addEventListener('keydown', onKeydown));
-onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
 </script>
 
 <template lang="pug">
@@ -189,7 +182,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
         @clear="clear"
       )
         v-btn.request-batch-bar__approve(
-          size="small"
           variant="text"
           color="primary"
           :disabled="batchBusy || !hasSelection"
@@ -199,7 +191,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
           span {{ t('membership_requests_page.approve') }}
 
         v-btn.request-batch-bar__decline(
-          size="small"
           variant="text"
           :disabled="batchBusy || !hasSelection"
           @click="openDecline"
@@ -208,7 +199,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
           span {{ t('membership_requests_page.decline') }}
 
         v-btn.request-batch-bar__ignore(
-          size="small"
           variant="text"
           :disabled="batchBusy || !hasSelection"
           @click="runIgnore"
@@ -223,25 +213,16 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
       )
 
     v-card.requests-panel__card(variant="flat")
-      .request-batch-banner.d-flex.align-center.justify-center.flex-wrap.ga-2.px-4.py-2(
-        v-if="canSelectAllMatching || selectAllMatching"
+      batch-select-all-banner(
+        prefix="request-batch-banner"
+        :can-select-all-matching="canSelectAllMatching"
+        :select-all-matching="selectAllMatching"
+        :page-notice="t('batch_requests.page_selected_notice', { page_count: unapprovedRequestsByOldestFirst.length })"
+        :select-all-label="t('batch_requests.select_all_matching', { total: effectiveTotal, name: group.name })"
+        :all-selected-notice="t('batch_requests.all_matching_selected_notice', { count: effectiveCount, name: group.name })"
+        @select-all="confirmSelectAllMatching"
+        @clear="clear"
       )
-        template(v-if="canSelectAllMatching")
-          span.text-body-small {{ t('batch_requests.page_selected_notice', { page_count: unapprovedRequestsByOldestFirst.length }) }}
-          v-btn.request-batch-banner__select-all(
-            size="small"
-            variant="text"
-            color="primary"
-            @click="confirmSelectAllMatching"
-          ) {{ t('batch_requests.select_all_matching', { total: effectiveTotal, name: group.name }) }}
-        template(v-else-if="selectAllMatching")
-          span.text-body-small {{ t('batch_requests.all_matching_selected_notice', { count: effectiveCount, name: group.name }) }}
-          v-btn.request-batch-banner__clear(
-            size="small"
-            variant="text"
-            color="primary"
-            @click="clear"
-          ) {{ t('batch_topics.clear_selection') }}
 
       p.text-center.pa-4.mb-0(v-if="!unapprovedRequestsByOldestFirst.length && !approvedRequestsByNewestFirst.length")
         | {{ t('common.no_results_found') }}
@@ -293,10 +274,3 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
           @click="submitDecline"
         ) {{ t('membership_requests_page.decline') }}
 </template>
-
-<style>
-.request-batch-banner {
-  background-color: rgba(var(--v-theme-primary), 0.06);
-  border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
-}
-</style>

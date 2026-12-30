@@ -22,8 +22,10 @@ import MembershipService from '@/shared/services/membership_service';
 import PageLoader from '@/shared/services/page_loader';
 import Session from '@/shared/services/session';
 import EventBus from '@/shared/services/event_bus';
+import Flash from '@/shared/services/flash';
 import openModal from '@/shared/helpers/open_modal';
 import { manualUrl } from '@/shared/helpers/manual_url';
+import { voteWeightValid } from '@/shared/helpers/vote_weight';
 import LmoUrlService from '@/shared/services/lmo_url_service';
 import { useBatchSelection } from '@/shared/composables/use_batch_selection';
 import SubgroupsFilterMenu from '@/components/group/subgroups_filter_menu.vue';
@@ -258,6 +260,85 @@ const memberships = computed(() => {
 
 const canAddMembers = computed(() => GroupAbility.canAddMembers(group.value));
 const canManageWeights = computed(() => GroupAbility.canUpdate(group.value));
+const editingWeights = computed(() => Boolean(canManageWeights.value && route.query.mode === 'weights'));
+const weightsDraft = ref({});
+const weightsLoaded = ref({});
+const weightsSaving = ref(false);
+const resetWeightsDialog = ref(false);
+const resetWeightValue = ref('1');
+
+const editedWeightIds = computed(() =>
+  Object.keys(weightsDraft.value).filter(id => Number(weightsDraft.value[id]) !== Number(weightsLoaded.value[id]))
+);
+const weightsValid = computed(() =>
+  editedWeightIds.value.every(id => voteWeightValid(weightsDraft.value[id]))
+);
+
+function syncWeightsFromMemberships() {
+  if (!editingWeights.value || !group.value) { return; }
+  memberships.value.forEach(m => {
+    if (m.groupId !== group.value.id) { return; }
+    const loaded = m.weight != null ? String(m.weight) : '1';
+    const prevLoaded = weightsLoaded.value[m.id];
+    weightsLoaded.value[m.id] = loaded;
+    if (!(m.id in weightsDraft.value) || weightsDraft.value[m.id] === prevLoaded) {
+      weightsDraft.value[m.id] = loaded;
+    }
+  });
+}
+
+function enterWeightMode() {
+  clear();
+  weightsDraft.value = {};
+  weightsLoaded.value = {};
+  router.replace(mergeQuery({ mode: 'weights', subgroups: null, page: null }));
+}
+
+function exitWeightMode() {
+  weightsDraft.value = {};
+  weightsLoaded.value = {};
+  resetWeightsDialog.value = false;
+  router.replace(mergeQuery({ mode: null }));
+}
+
+function openResetWeightsDialog() {
+  resetWeightValue.value = '1';
+  resetWeightsDialog.value = true;
+}
+
+async function saveWeights() {
+  if (editedWeightIds.value.length === 0 || !weightsValid.value || weightsSaving.value) { return; }
+  const weights = Object.fromEntries(editedWeightIds.value.map(id => [id, weightsDraft.value[id]]));
+  weightsSaving.value = true;
+  try {
+    await Records.remote.patch('memberships/set_weights', { group_id: group.value.id, weights });
+    Flash.success('poll_common_form.vote_weights_updated');
+    weightsDraft.value = {};
+    weightsLoaded.value = {};
+    refresh();
+  } catch (error) {
+    Flash.fromServer(error);
+  } finally {
+    weightsSaving.value = false;
+  }
+}
+
+async function resetWeights() {
+  if (!voteWeightValid(resetWeightValue.value) || weightsSaving.value) { return; }
+  weightsSaving.value = true;
+  try {
+    await Records.remote.patch('memberships/reset_weights', { group_id: group.value.id, weight: resetWeightValue.value });
+    resetWeightsDialog.value = false;
+    Flash.success('poll_common_form.vote_weights_updated');
+    weightsDraft.value = {};
+    weightsLoaded.value = {};
+    refresh();
+  } catch (error) {
+    Flash.fromServer(error);
+  } finally {
+    weightsSaving.value = false;
+  }
+}
 const showAdminWarning = computed(() => (
   group.value.adminsInclude(Session.user()) &&
   (group.value.adminMembershipsCount < 2) &&
@@ -415,12 +496,12 @@ const canSetNameSingle = computed(() => {
   return GroupAbility.canUpdate(singleSelected.value.group()) && (!u.name || !u.emailVerified);
 });
 
-const canViewHistorySingle = computed(() => {
-  if (!hasSelection.value) {
-    return selectableMemberships.value.some(m => GroupAbility.canUpdate(m.group()));
-  }
-  return Boolean(singleSelected.value && GroupAbility.canUpdate(singleSelected.value.group()));
-});
+const useMoreMenu = computed(() => (
+  !hasSelection.value &&
+  canManageWeights.value &&
+  [canSetTitleBatch.value, canSetNameSingle.value, canToggleDelegateBatch.value]
+    .filter(Boolean).length > 1
+));
 
 const roleOptions = computed(() => [
   { value: 'member', title: t('membership_dropdown.roles.member') },
@@ -461,16 +542,6 @@ function openSingleSetName() {
   openModal({
     component: 'UserNameModal',
     props: { user: user.clone() }
-  });
-}
-
-function openSingleHistory() {
-  if (!singleSelected.value) { return; }
-  EventBus.$emit('openModal', {
-    component: 'MembershipNotificationHistory',
-    persistent: false,
-    scrollable: true,
-    props: { membership: singleSelected.value }
   });
 }
 
@@ -590,10 +661,21 @@ function onMemberAvatarClick(membership, event) {
 }
 
 function onKeydown(event) {
-  if (event.key === 'Escape' && selectionMode.value) {
-    clear();
+  if (event.key === 'Escape' && editingWeights.value && !resetWeightsDialog.value && !searchState.searchOpen) {
+    exitWeightMode();
   }
 }
+
+watch(
+  () => [editingWeights.value, group.value?.id, memberships.value.map(m => `${m.id}:${m.weight}`).join(',')],
+  syncWeightsFromMemberships,
+  { immediate: true }
+);
+
+watch(() => group.value?.id, () => {
+  weightsDraft.value = {};
+  weightsLoaded.value = {};
+});
 
 // Only take the search from the URL when navigation changed it. The URL
 // update this box pushed can arrive after more typing, and must not undo it.
@@ -634,10 +716,10 @@ watch(() => route.params.key, initGroup);
       span {{ t('memberships_page.only_one_admin') }}
 
     .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pb-3(
-      :class="{ 'list-toolbar--selecting': canBatchSelect && selectionMode }"
+      :class="{ 'list-toolbar--selecting': (canBatchSelect && selectionMode) || editingWeights }"
     )
       batch-bar(
-        v-if="canBatchSelect && selectionMode"
+        v-if="canBatchSelect && selectionMode && !editingWeights"
         prefix="member-batch-bar"
         :count="effectiveCount"
         :all-selected="allPageSelected || selectAllMatching"
@@ -647,7 +729,6 @@ watch(() => route.params.key, initGroup);
       )
         v-btn.member-batch-bar__resend(
           v-if="canResendBatch"
-          size="small"
           variant="text"
           :disabled="batchActionDisabled"
           @click="openBatchResend"
@@ -659,7 +740,6 @@ watch(() => route.params.key, initGroup);
           template(v-slot:activator="{ props }")
             v-btn.member-batch-bar__role(
               v-bind="props"
-              size="small"
               variant="text"
               :disabled="batchActionDisabled"
             )
@@ -691,66 +771,61 @@ watch(() => route.params.key, initGroup);
                 )
               v-list-item-title {{ option.title }}
 
-        v-btn.member-batch-bar__set-title(
-          v-if="canSetTitleBatch"
-          size="small"
-          variant="text"
-          :disabled="batchActionDisabled"
-          @click="openBatchSetTitle"
-        )
-          common-icon.mr-1(name="mdi-pencil" size="small" color="currentColor")
-          span {{ t('batch_members.set_title') }}
+        template(v-if="!useMoreMenu")
+          v-btn.member-batch-bar__set-title(
+            v-if="canSetTitleBatch"
+            variant="text"
+            :disabled="batchActionDisabled"
+            @click="openBatchSetTitle"
+          )
+            common-icon.mr-1(name="mdi-pencil" size="small" color="currentColor")
+            span {{ t('batch_members.set_title') }}
 
-        v-btn.member-batch-bar__set-name(
-          v-if="canSetNameSingle"
-          size="small"
-          variant="text"
-          :disabled="batchActionDisabled"
-          @click="openSingleSetName"
-        )
-          common-icon.mr-1(name="mdi-card-account-details-outline" size="small" color="currentColor")
-          span {{ t('batch_members.set_name') }}
+          v-btn.member-batch-bar__set-name(
+            v-if="canSetNameSingle"
+            variant="text"
+            :disabled="batchActionDisabled"
+            @click="openSingleSetName"
+          )
+            common-icon.mr-1(name="mdi-card-account-details-outline" size="small" color="currentColor")
+            span {{ t('batch_members.set_name') }}
 
-        v-btn.member-batch-bar__make-delegate(
-          v-if="canToggleDelegateBatch && delegateBatchMode === 'make'"
-          size="small"
-          variant="text"
-          :disabled="batchActionDisabled"
-          @click="runBatchSetDelegate(true)"
-        )
-          common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
-          span {{ t('batch_members.make_delegate') }}
+          v-btn.member-batch-bar__make-delegate(
+            v-if="canToggleDelegateBatch && delegateBatchMode === 'make'"
+            variant="text"
+            :disabled="batchActionDisabled"
+            @click="runBatchSetDelegate(true)"
+          )
+            common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
+            span {{ t('batch_members.make_delegate') }}
 
-        v-btn.member-batch-bar__remove-delegate(
-          v-else-if="canToggleDelegateBatch && delegateBatchMode === 'remove'"
-          size="small"
-          variant="text"
-          :disabled="batchActionDisabled"
-          @click="runBatchSetDelegate(false)"
-        )
-          common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
-          span {{ t('batch_members.remove_delegate') }}
+          v-btn.member-batch-bar__remove-delegate(
+            v-else-if="canToggleDelegateBatch && delegateBatchMode === 'remove'"
+            variant="text"
+            :disabled="batchActionDisabled"
+            @click="runBatchSetDelegate(false)"
+          )
+            common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
+            span {{ t('batch_members.remove_delegate') }}
 
-        v-menu(v-else-if="canToggleDelegateBatch" :disabled="batchActionDisabled")
-          template(v-slot:activator="{ props }")
-            v-btn.member-batch-bar__delegate(
-              v-bind="props"
-              size="small"
-              variant="text"
-              :disabled="batchActionDisabled"
-            )
-              common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
-              span {{ t('batch_members.delegate') }}
-              common-icon(name="mdi-menu-down" size="small" color="currentColor")
-          v-list(density="compact")
-            v-list-item.member-batch-bar__make-delegate(@click="runBatchSetDelegate(true)")
-              v-list-item-title {{ t('batch_members.make_delegate') }}
-            v-list-item.member-batch-bar__remove-delegate(@click="runBatchSetDelegate(false)")
-              v-list-item-title {{ t('batch_members.remove_delegate') }}
+          v-menu(v-else-if="canToggleDelegateBatch" :disabled="batchActionDisabled")
+            template(v-slot:activator="{ props }")
+              v-btn.member-batch-bar__delegate(
+                v-bind="props"
+                variant="text"
+                :disabled="batchActionDisabled"
+              )
+                common-icon.mr-1(name="mdi-vote-outline" size="small" color="currentColor")
+                span {{ t('batch_members.delegate') }}
+                common-icon(name="mdi-menu-down" size="small" color="currentColor")
+            v-list(density="compact")
+              v-list-item.member-batch-bar__make-delegate(@click="runBatchSetDelegate(true)")
+                v-list-item-title {{ t('batch_members.make_delegate') }}
+              v-list-item.member-batch-bar__remove-delegate(@click="runBatchSetDelegate(false)")
+                v-list-item-title {{ t('batch_members.remove_delegate') }}
 
         v-btn.member-batch-bar__subgroup(
           v-if="canAddToSubgroupBatch"
-          size="small"
           variant="text"
           :disabled="batchActionDisabled"
           @click="openBatchAddToSubgroup"
@@ -758,20 +833,8 @@ watch(() => route.params.key, initGroup);
           common-icon.mr-1(name="mdi-account-multiple-plus" size="small" color="currentColor")
           span {{ t('batch_members.add_to_subgroup') }}
 
-        v-btn.member-batch-bar__notification-history(
-          v-if="canViewHistorySingle"
-          size="small"
-          variant="text"
-          :disabled="batchActionDisabled"
-          :title="t('membership_notification_history.invitation_delivery_history')"
-          @click="openSingleHistory"
-        )
-          common-icon.mr-1(name="mdi-history" size="small" color="currentColor")
-          span {{ t('batch_members.history') }}
-
         v-btn.member-batch-bar__remove(
           v-if="canRevokeBatch"
-          size="small"
           variant="text"
           color="error"
           :disabled="batchActionDisabled"
@@ -780,22 +843,30 @@ watch(() => route.params.key, initGroup);
           common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
           span {{ t('batch_members.remove') }}
 
-        v-btn.members-panel__edit-weights(
-          v-if="canManageWeights && !hasSelection"
-          size="small"
-          variant="tonal"
-          :to="urlFor(group, 'members/weights')"
+        v-btn.member-batch-bar__more(
+          v-if="useMoreMenu"
+          variant="text"
+          :disabled="batchActionDisabled"
         )
-          common-icon.mr-1(name="mdi-scale-balance" size="small" color="currentColor")
-          span {{ t('members_panel.edit_vote_weights') }}
+          span {{ t('action_dock.more') }}
+          common-icon(name="mdi-menu-down" size="small" color="currentColor")
+
+        template(v-if="canManageWeights && !hasSelection" #trailing)
+          v-divider.batch-bar__divider(vertical)
+          v-btn.members-panel__edit-weights(
+            variant="tonal"
+            @click="enterWeightMode"
+          )
+            common-icon.mr-1(name="mdi-scale-balance" size="small" color="currentColor")
+            span {{ t('members_panel.edit_vote_weights') }}
 
       template(v-else)
         .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
           batch-select-button.members-panel__select-toggle(
-            v-if="canBatchSelect && selectableMemberships.length"
+            v-if="!editingWeights && canBatchSelect && selectableMemberships.length"
             @click="toggleSelecting"
           )
-          subgroups-filter-menu(:group="group" :selected="subgroupsFilter" @select="selectSubgroups")
+          subgroups-filter-menu(v-if="!editingWeights" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
           v-menu
             template(v-slot:activator="{ props }")
               v-btn.members-panel__filters.text-capitalize.text-medium-emphasis(v-bind="props" variant="tonal")
@@ -847,7 +918,33 @@ watch(() => route.params.key, initGroup);
             @click:append-inner="closeSearch"
             @keyup.esc="closeSearch"
           )
-          template(v-if="!searchState.searchOpen")
+          template(v-if="editingWeights")
+            v-spacer(v-if="!searchState.searchOpen")
+            v-btn.members-panel__weights-set-all(
+              variant="tonal"
+              :disabled="weightsSaving"
+              @click="openResetWeightsDialog"
+            ) {{ t('poll_common_form.set_all_vote_weights') }}
+            v-btn.members-panel__weights-save(
+              color="primary"
+              variant="elevated"
+              :disabled="editedWeightIds.length === 0 || !weightsValid || weightsSaving"
+              :loading="weightsSaving"
+              @click="saveWeights"
+            ) {{ t('poll_common_form.save_vote_weights') }}
+            v-tooltip(location="bottom" :text="t('common.action.cancel')")
+              template(#activator="{ props: tooltipProps }")
+                v-btn.members-panel__weights-cancel(
+                  v-bind="tooltipProps"
+                  icon
+                  density="comfortable"
+                  variant="text"
+                  :aria-label="t('common.action.cancel')"
+                  :disabled="weightsSaving"
+                  @click="exitWeightMode"
+                )
+                  common-icon(name="mdi-close")
+          template(v-else-if="!searchState.searchOpen")
             v-spacer
             v-btn.membership-card__invite(
               color="primary"
@@ -868,62 +965,48 @@ watch(() => route.params.key, initGroup);
       div(v-if="loader && loader.status == 403")
         p.pa-4.text-center {{ t('error_page.forbidden') }}
       .members-panel__list(v-else)
-        .member-batch-banner.d-flex.align-center.justify-center.flex-wrap.ga-2.px-4.py-2(
-          v-if="canBatchSelect && (canSelectAllMatching || selectAllMatching)"
+        .members-panel__weights-banner.d-flex.align-center.flex-wrap.ga-2.px-4.py-2(
+          v-if="editingWeights"
         )
-          template(v-if="canSelectAllMatching")
-            span.text-body-small {{ t('batch_members.page_selected_notice', { page_count: memberships.length }) }}
-            v-btn.member-batch-banner__select-all(
-              size="small"
-              variant="text"
-              color="primary"
-              @click="confirmSelectAllMatching"
-            ) {{ t('batch_members.select_all_matching', { total: loaderTotal, scope: batchScopeLabel }) }}
-          template(v-else-if="selectAllMatching")
-            span.text-body-small {{ t('batch_members.all_matching_selected_notice', { count: effectiveCount, scope: batchScopeLabel }) }}
-            v-btn.member-batch-banner__clear(
-              size="small"
-              variant="text"
-              color="primary"
-              @click="clear"
-            ) {{ t('batch_topics.clear_selection') }}
+          span.text-body-small.text-medium-emphasis
+            span {{ t('members_panel.vote_weights_are_defaults') }}
+            help-link.ml-1(path="user_manual/polls/weighted_voting")
+
+        batch-select-all-banner(
+          v-if="canBatchSelect && !editingWeights"
+          prefix="member-batch-banner"
+          :can-select-all-matching="canSelectAllMatching"
+          :select-all-matching="selectAllMatching"
+          :page-notice="t('batch_members.page_selected_notice', { page_count: memberships.length })"
+          :select-all-label="t('batch_members.select_all_matching', { total: loaderTotal, scope: batchScopeLabel })"
+          :all-selected-notice="t('batch_members.all_matching_selected_notice', { count: effectiveCount, scope: batchScopeLabel })"
+          @select-all="confirmSelectAllMatching"
+          @clear="clear"
+        )
 
         loading(v-if="loader && loader.loading && !memberships.length")
         p.pa-4.text-center(v-else-if="!memberships.length") {{ t('common.no_results_found') }}
         v-list.py-0(v-else lines="two")
-          v-list-item.members-panel__member(
+          v-list-item.batch-row.members-panel__member(
             v-for="membership in memberships"
             :key="membership.id"
-            :to="!selectionMode && membership.acceptedAt ? urlFor(membership.user()) : undefined"
-            :link="(membership.acceptedAt || canActOnMembership(membership)) ? true : undefined"
-            :class="{ 'members-panel__member--selected': isSelected(membership), 'members-panel__member--selecting': selectionMode && canActOnMembership(membership) }"
-            @click="(selectionMode || !membership.acceptedAt) && canActOnMembership(membership) && onMemberAvatarClick(membership, $event)"
+            :to="!selectionMode && !editingWeights && membership.acceptedAt ? urlFor(membership.user()) : undefined"
+            :link="editingWeights ? false : ((membership.acceptedAt || canActOnMembership(membership)) ? true : undefined)"
+            :ripple="!editingWeights"
+            :class="{ 'batch-row--selected': !editingWeights && isSelected(membership), 'batch-row--selecting': !editingWeights && selectionMode && canActOnMembership(membership) }"
+            @click="!editingWeights && (selectionMode || !membership.acceptedAt) && canActOnMembership(membership) && onMemberAvatarClick(membership, $event)"
           )
             template(v-slot:prepend)
-              .members-panel__prepend(
-                v-if="canActOnMembership(membership)"
-                role="button"
-                tabindex="0"
-                :title="!selectionMode ? t('batch_members.select_member') : undefined"
-                :aria-label="t('batch_members.select_member')"
-                :aria-pressed="isSelected(membership)"
-                @click.prevent.stop="onMemberAvatarClick(membership, $event)"
-                @keydown.enter.prevent.stop="onMemberAvatarClick(membership, $event)"
-                @keydown.space.prevent.stop="onMemberAvatarClick(membership, $event)"
+              batch-row-toggle(
+                v-if="!editingWeights && canActOnMembership(membership)"
+                prefix="members-panel"
+                :selected="isSelected(membership)"
+                :selection-mode="selectionMode"
+                :label="t('batch_members.select_member')"
+                :title="t('batch_members.select_member')"
+                @toggle="onMemberAvatarClick(membership, $event)"
               )
-                v-checkbox-btn.members-panel__checkbox(
-                  v-if="selectionMode"
-                  inline
-                  density="comfortable"
-                  :model-value="isSelected(membership)"
-                  readonly
-                  tabindex="-1"
-                )
-                template(v-else)
-                  .members-panel__avatar-wrap
-                    user-avatar(:user="membership.user()" :size="36" no-link)
-                  .members-panel__hover-check(aria-hidden="true")
-                    v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
+                user-avatar(:user="membership.user()" :size="36" no-link)
               user-avatar(v-else :user="membership.user()" :size="36" no-link)
             v-list-item-title
               template(v-if="membership.acceptedAt")
@@ -939,9 +1022,9 @@ watch(() => route.params.key, initGroup);
               template(v-else)
                 | {{ membership.userEmail || membership.user().nameOrEmail() }}
 
-              template(v-if="membership.user().title(group)")
+              template(v-if="membership.title || membership.user().title(group)")
                 space
-                span.text-body-small {{ membership.user().title(group) }}
+                span.text-body-small {{ membership.title || membership.user().title(group) }}
 
               template(v-if="membership.user().bot")
                 space
@@ -963,6 +1046,11 @@ watch(() => route.params.key, initGroup);
                 v-chip(variant="tonal" size="x-small" label :title="t('members_panel.delegate_popover')")
                   span {{ t('members_panel.delegate') }}
 
+              template(v-if="membership.groupId == group.id && !editingWeights && membership.weight != null && Number(membership.weight) !== 1")
+                space
+                v-chip.members-panel__weight-chip(variant="tonal" size="x-small" label)
+                  span {{ t('poll_common_votes_panel.vote_weight', { weight: membership.weight }) }}
+
             v-list-item-subtitle
               span(v-if="membership.acceptedAt")
                 span {{ t('common.action.joined') }}
@@ -978,6 +1066,19 @@ watch(() => route.params.key, initGroup);
                   space
                   time-ago(:date="membership.createdAt")
 
+            template(v-if="editingWeights && membership.groupId === group.id" v-slot:append)
+              v-text-field.members-panel__weight-input(
+                v-model="weightsDraft[membership.id]"
+                type="text"
+                inputmode="decimal"
+                density="compact"
+                variant="outlined"
+                hide-details
+                :error="!voteWeightValid(weightsDraft[membership.id])"
+                :aria-label="t('poll_common_form.vote_weight_for', { name: membership.user().name || membership.userEmail })"
+                @click.stop
+              )
+
     list-pagination(
       v-if="loader && loader.status != 403 && memberships.length"
       :page="page"
@@ -990,6 +1091,28 @@ watch(() => route.params.key, initGroup);
       @update:page-size="selectPageSize"
       @update:sort="selectSort"
     )
+
+    v-dialog(v-model="resetWeightsDialog" max-width="400")
+      v-card.members-panel__reset-weights-dialog(:title="t('poll_common_form.set_all_vote_weights')")
+        v-card-text
+          p.members-panel__reset-weights-note.text-body-medium.text-medium-emphasis.mb-4
+            | {{ t('members_panel.set_all_vote_weights_for_everyone', { group: group.name }) }}
+          v-text-field.members-panel__reset-weight-input(
+            v-model="resetWeightValue"
+            type="text"
+            inputmode="decimal"
+            :label="t('poll_common_form.weight_for_all')"
+            :error="!voteWeightValid(resetWeightValue)"
+          )
+        v-card-actions
+          v-spacer
+          v-btn(variant="text" :disabled="weightsSaving" @click="resetWeightsDialog = false") {{ t('common.action.cancel') }}
+          v-btn.members-panel__reset-weight-save(
+            color="primary"
+            :disabled="!voteWeightValid(resetWeightValue) || weightsSaving"
+            :loading="weightsSaving"
+            @click="resetWeights"
+          ) {{ t('common.action.save') }}
 </template>
 
 <style scoped>
@@ -1008,84 +1131,23 @@ watch(() => route.params.key, initGroup);
   padding-top: 4px;
   padding-bottom: 4px;
 }
+
+.members-panel__weight-input {
+  width: 100px;
+}
+
+.members-panel__weight-input :deep(input) {
+  text-align: right;
+}
 </style>
 
 <style>
-.member-batch-banner {
+.members-panel__weights-banner {
   background-color: rgba(var(--v-theme-primary), 0.06);
   border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
 }
 
 .v-card:has(.members-panel__list) {
   overflow: clip;
-}
-
-.members-panel__member {
-  border-bottom: 1px solid rgba(var(--v-border-color), 0.08);
-  padding-top: 10px !important;
-  padding-bottom: 10px !important;
-}
-
-.members-panel__member:last-child {
-  border-bottom: none;
-}
-
-.members-panel__member .v-list-item__prepend {
-  align-self: flex-start;
-  padding-top: 2px;
-}
-
-.members-panel__member .v-list-item__prepend > .v-list-item__spacer {
-  width: 16px;
-}
-
-.members-panel__member--selected {
-  background-color: rgba(var(--v-theme-primary), 0.08);
-}
-
-.members-panel__member--selecting a {
-  pointer-events: none;
-}
-
-.members-panel__prepend {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  cursor: pointer;
-}
-
-.members-panel__hover-check {
-  display: none;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-}
-
-@media (hover: hover) {
-  .members-panel__member:hover .members-panel__avatar-wrap,
-  .members-panel__prepend:hover .members-panel__avatar-wrap,
-  .members-panel__prepend:focus-visible .members-panel__avatar-wrap {
-    display: none;
-  }
-
-  .members-panel__member:hover .members-panel__hover-check,
-  .members-panel__prepend:hover .members-panel__hover-check,
-  .members-panel__prepend:focus-visible .members-panel__hover-check {
-    display: flex;
-  }
-}
-
-@media (max-width: 599.98px) {
-  .members-panel__member {
-    padding-inline: 12px !important;
-  }
-
-  .members-panel__member .v-list-item__prepend > .v-list-item__spacer {
-    width: 12px;
-  }
 }
 </style>

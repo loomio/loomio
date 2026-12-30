@@ -2367,6 +2367,7 @@ ro:
     vote_weights_are_defaults: Aceste ponderi implicite ale voturilor se aplică voturilor noi. Modificările de aici nu afectează ponderile voturilor deja emise.
     moderators: Moderatori
     moderator: Moderator
+    set_all_vote_weights_for_everyone: Setează ponderea implicită a votului pentru toată lumea din %{group}
   polls_panel:
     new_poll: Sondaj nou
     any_type: Toate tipurile

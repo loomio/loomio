@@ -2395,6 +2395,7 @@ it:
     vote_weights_are_defaults: Questi pesi di voto predefiniti si applicano alle nuove votazioni. Le modifiche apportate qui non influiscono sui pesi di voto già assegnati.
     moderators: Moderatori
     moderator: Moderatore
+    set_all_vote_weights_for_everyone: Imposta il peso del voto predefinito per tutti in %{group}
   polls_panel:
     new_poll: Nuova votazione
     any_type: Tutti i tipi

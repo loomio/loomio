@@ -2760,6 +2760,7 @@ lt:
     accepted: Nariai
     moderators: Moderatoriai
     moderator: Moderatorius
+    set_all_vote_weights_for_everyone: Tai nustato numatytąjį balso svorį visiems grupėje %{group}
   polls_panel:
     new_poll: Nauja apklausa
     any_type: Visi tipai

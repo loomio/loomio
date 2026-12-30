@@ -26,6 +26,7 @@ v-btn.list-toolbar__select-toggle(
   position: sticky;
   top: 64px;
   z-index: 2;
+  padding-top: 4px;
   background-color: rgb(var(--v-theme-background));
 }
 

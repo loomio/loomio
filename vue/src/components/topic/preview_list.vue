@@ -259,23 +259,15 @@ function openBatchDiscard() {
   });
 }
 
-function onKeydown(event) {
-  if (event.key === 'Escape' && selectionMode.value) {
-    clear();
-  }
-}
-
 function onRefreshEvent() {
   emit('refresh');
 }
 
 onMounted(() => {
-  window.addEventListener('keydown', onKeydown);
   EventBus.$on('refreshTopicList', onRefreshEvent);
 });
 
 onBeforeUnmount(() => {
-  window.removeEventListener('keydown', onKeydown);
   EventBus.$off('refreshTopicList', onRefreshEvent);
 });
 </script>
@@ -295,7 +287,6 @@ onBeforeUnmount(() => {
     )
       v-btn.topic-batch-bar__dismiss(
         v-if="canDismiss"
-        size="small"
         variant="text"
         :disabled="actionDisabled"
         @click="runAction('batch_topics.mark_as_read', (p, o) => TopicService.dismissBatch(p, o))"
@@ -305,7 +296,6 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__recall(
         v-if="canRecall"
-        size="small"
         variant="text"
         :disabled="actionDisabled"
         @click="runAction('batch_topics.mark_as_unread', (p, o) => TopicService.recallBatch(p, o))"
@@ -315,7 +305,6 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__pin(
         v-if="showPin"
-        size="small"
         variant="text"
         :disabled="actionDisabled"
         @click="runAction('batch_topics.pin', (p, o) => TopicService.pinBatch(p, o))"
@@ -325,7 +314,6 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__unpin(
         v-if="showUnpin"
-        size="small"
         variant="text"
         :disabled="actionDisabled"
         @click="runAction('batch_topics.unpin', (p, o) => TopicService.unpinBatch(p, o))"
@@ -337,7 +325,6 @@ onBeforeUnmount(() => {
         template(v-slot:activator="{ props: tipProps }")
           span(v-bind="tipProps")
             v-btn.topic-batch-bar__lock(
-              size="small"
               variant="text"
               disabled
             )
@@ -345,7 +332,6 @@ onBeforeUnmount(() => {
               span {{ t('batch_topics.lock') }}
       v-btn.topic-batch-bar__lock(
         v-else-if="showLock"
-        size="small"
         variant="text"
         :disabled="actionDisabled"
         @click="runAction('batch_topics.lock', (p, o) => TopicService.lockBatch(p, o))"
@@ -355,7 +341,6 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__unlock(
         v-if="showUnlock"
-        size="small"
         variant="text"
         :disabled="actionDisabled"
         @click="runAction('batch_topics.unlock', (p, o) => TopicService.unlockBatch(p, o))"
@@ -365,7 +350,6 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__tags(
         v-if="canUpdateTags"
-        size="small"
         variant="text"
         :disabled="actionDisabled"
         @click="openBatchTags"
@@ -375,7 +359,6 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__move(
         v-if="canMove"
-        size="small"
         variant="text"
         :disabled="actionDisabled"
         @click="openBatchMove"
@@ -385,7 +368,6 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__discard(
         v-if="canDiscard"
-        size="small"
         variant="text"
         color="error"
         :disabled="actionDisabled"
@@ -394,25 +376,17 @@ onBeforeUnmount(() => {
         common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
         span {{ t('batch_topics.delete') }}
 
-  .topic-batch-banner.d-flex.align-center.justify-center.flex-wrap.ga-2.px-4.py-2(
-    v-if="isSignedIn && (canSelectAllMatching || selectAllMatching)"
+  batch-select-all-banner(
+    v-if="isSignedIn"
+    prefix="topic-batch-banner"
+    :can-select-all-matching="canSelectAllMatching"
+    :select-all-matching="selectAllMatching"
+    :page-notice="t('batch_topics.page_selected_notice', { page_count: topics.length })"
+    :select-all-label="t('batch_topics.select_all_matching', { total, scope: effectiveScopeLabel })"
+    :all-selected-notice="t('batch_topics.all_matching_selected_notice', { count: effectiveCount, scope: effectiveScopeLabel })"
+    @select-all="confirmSelectAllMatching"
+    @clear="clear"
   )
-    template(v-if="canSelectAllMatching")
-      span.text-body-small {{ t('batch_topics.page_selected_notice', { page_count: topics.length }) }}
-      v-btn.topic-batch-banner__select-all(
-        size="small"
-        variant="text"
-        color="primary"
-        @click="confirmSelectAllMatching"
-      ) {{ t('batch_topics.select_all_matching', { total, scope: effectiveScopeLabel }) }}
-    template(v-else-if="selectAllMatching")
-      span.text-body-small {{ t('batch_topics.all_matching_selected_notice', { count: effectiveCount, scope: effectiveScopeLabel }) }}
-      v-btn.topic-batch-banner__clear(
-        size="small"
-        variant="text"
-        color="primary"
-        @click="clear"
-      ) {{ t('batch_topics.clear_selection') }}
 
   v-list.topic-previews.py-0(lines="two")
     topic-preview(
@@ -431,10 +405,5 @@ onBeforeUnmount(() => {
 <style>
 .v-card:has(.topic-preview-list) {
   overflow: clip;
-}
-
-.topic-batch-banner {
-  background-color: rgba(var(--v-theme-primary), 0.06);
-  border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
 }
 </style>

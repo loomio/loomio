@@ -37,37 +37,23 @@ function onRowClick(event) {
 </script>
 
 <template lang="pug">
-v-list-item.poll-common-preview(
+v-list-item.batch-row.poll-common-preview(
   :to="selectionMode ? undefined : link"
   :link="selectable && selectionMode ? true : undefined"
-  :class="{ 'poll-common-preview--selected': selected, 'poll-common-preview--selecting': selectable && selectionMode }"
+  :class="{ 'batch-row--selected': selected, 'batch-row--selecting': selectable && selectionMode }"
   @click="onRowClick"
 )
   template(v-slot:prepend)
-    .poll-common-preview__prepend(
+    batch-row-toggle(
       v-if="selectable"
-      role="button"
-      tabindex="0"
-      :aria-label="t('batch_polls.select_poll')"
-      :aria-pressed="selected"
-      @click.prevent.stop="onSelectClick"
-      @keydown.enter.prevent.stop="onSelectClick"
-      @keydown.space.prevent.stop="onSelectClick"
+      prefix="poll-common-preview"
+      :selected="selected"
+      :selection-mode="selectionMode"
+      :label="t('batch_polls.select_poll')"
+      @toggle="onSelectClick"
     )
-      v-checkbox-btn.poll-common-preview__checkbox(
-        v-if="selectionMode"
-        inline
-        density="comfortable"
-        :model-value="selected"
-        readonly
-        tabindex="-1"
-      )
-      template(v-else)
-        .poll-common-preview__icon-wrap
-          v-avatar(:size="36" style="overflow: visible")
-            poll-common-icon-panel(:poll="poll" show-my-stance :size="36")
-        .poll-common-preview__hover-check(aria-hidden="true")
-          v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
+      v-avatar(:size="36" style="overflow: visible")
+        poll-common-icon-panel(:poll="poll" show-my-stance :size="36")
     v-avatar(v-else :size="36" style="overflow: visible")
       poll-common-icon-panel(:poll="poll" show-my-stance :size="36")
 
@@ -110,67 +96,12 @@ v-list-item.poll-common-preview(
 </template>
 
 <style>
-.poll-common-preview {
-  border-bottom: 1px solid rgba(var(--v-border-color), 0.08);
-  padding-top: 10px !important;
-  padding-bottom: 10px !important;
-}
-
-.poll-common-preview:last-child {
-  border-bottom: none;
-}
-
-.poll-common-preview .v-list-item__prepend {
-  align-self: flex-start;
-  padding-top: 2px;
-}
-
-.poll-common-preview .v-list-item__prepend > .v-list-item__spacer {
-  width: 16px;
-}
-
 .poll-common-preview .v-avatar {
   overflow: visible !important;
 }
 
-.poll-common-preview--selected {
-  background-color: rgba(var(--v-theme-primary), 0.08);
-}
-
-.poll-common-preview--selecting .poll-common-preview__tags {
+.batch-row--selecting .poll-common-preview__tags {
   pointer-events: none;
-}
-
-.poll-common-preview__prepend {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  cursor: pointer;
-}
-
-.poll-common-preview__hover-check {
-  display: none;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-}
-
-@media (hover: hover) {
-  .poll-common-preview:hover .poll-common-preview__icon-wrap,
-  .poll-common-preview__prepend:hover .poll-common-preview__icon-wrap,
-  .poll-common-preview__prepend:focus-visible .poll-common-preview__icon-wrap {
-    display: none;
-  }
-
-  .poll-common-preview:hover .poll-common-preview__hover-check,
-  .poll-common-preview__prepend:hover .poll-common-preview__hover-check,
-  .poll-common-preview__prepend:focus-visible .poll-common-preview__hover-check {
-    display: flex;
-  }
 }
 
 .poll-common-preview__title-row {
@@ -225,14 +156,6 @@ v-list-item.poll-common-preview(
 }
 
 @media (max-width: 599.98px) {
-  .poll-common-preview {
-    padding-inline: 12px !important;
-  }
-
-  .poll-common-preview .v-list-item__prepend > .v-list-item__spacer {
-    width: 12px;
-  }
-
   .poll-common-preview .v-list-item__append {
     display: none !important;
   }
