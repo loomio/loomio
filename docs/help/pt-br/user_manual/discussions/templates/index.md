@@ -1,36 +1,36 @@
 ---
 title: Modelos de discussão
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
 generated:
   introduction: e825802bcd936f98
   how-templates-are-used: 955bb69a36fca66b
-  choose-who-is-notified-by-default: 33ecbf3a0a89be44
-  template-settings: 241862884bd65321
+  choose-who-is-notified-by-default: c125df0013ee009f
+  template-settings: 57f5767a019eeb89
   example-bottle-trial-review: 1dc88b400912d308
-  create-a-template: 88d7f3326812d313
-  manage-the-template-list: 725d150f0e537276
+  create-a-template: 2fa9efbde1604fd1
+  manage-the-template-list: 64f7ae279751c2d4
   share-templates-between-groups: 7ca58085cbc6e17c
-  let-members-create-templates: 647e6d4cd4055f96
+  let-members-create-templates: 3dc29c8c82d251ee
   templates-for-non-members: c86a480a0e890115
   related: 11038cb6350e41bc
-  save-an-existing-discussion-as-a-template: d1573949454c1192
+  save-an-existing-discussion-as-a-template: 33c8fe5705fb6a68
 title_source: 5ac608aa42806d13
 title_generated: 8c7c97249e5996da
 ---
@@ -74,13 +74,13 @@ Os modelos incluídos no Loomio, inclusive o **Modelo em branco**, usam **Todos 
 
 O autor sempre pode alterar a lista de convidados antes de iniciar a discussão. Ele pode remover o grupo para não notificar ninguém ou adicionar pessoas específicas. Essa configuração afeta apenas as notificações. Os membros do grupo ainda podem encontrar e ler a discussão no grupo, independentemente da opção que você escolher.
 
-O grupo só é adicionado à lista de convidados quando o autor tem permissão para notificar todo o grupo. Os admins sempre podem fazer isso. Os membros podem fazer isso quando **Os membros podem notificar todos no grupo** está ativado nas permissões do grupo.
+O grupo só é adicionado à lista de convidados quando o autor tem permissão para notificar todo o grupo. Os admins do grupo e os moderadores sempre podem fazer isso. Os membros podem fazer isso quando [Os membros podem notificar todos no grupo](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) está ativado.
 
 <!-- translation-section: template-settings -->
 
 ## Configurações do modelo
 
-Os admins do grupo podem editar um modelo pelo menu de ações ao lado dele na lista de modelos. O formulário tem estas configurações:
+Os admins do grupo e os moderadores podem editar um modelo pelo menu de ações ao lado dele na lista de modelos. O formulário tem estas configurações:
 
 ![Formulário de configurações do modelo de discussão para solicitação de financiamento para regata](form.png)
 
@@ -96,7 +96,7 @@ Os admins do grupo podem editar um modelo pelo menu de ações ao lado dele na l
 - **Modelos de enquete**: enquetes sugeridas para esse processo. Elas são listadas no formulário de nova discussão. Também aparecem primeiro quando alguém inicia uma enquete na discussão. Elas não começam automaticamente.
 - **Só uma enquete por vez**: impede que outra enquete seja iniciada até que a enquete atual seja encerrada. Essa opção fica desmarcada por padrão em novos modelos.
 - **Limite de comprimento do comentário**: um limite máximo opcional para o comprimento dos comentários.
-- **Só admins podem adicionar anexos**: restringe a adição de novos arquivos e imagens no corpo do texto aos admins da conversa e aos admins do grupo nas discussões iniciadas a partir deste modelo.
+- **Só admins podem adicionar anexos**: restringe a adição de novos arquivos e imagens no corpo do texto aos admins do grupo, moderadores e admins da conversa nas discussões iniciadas a partir deste modelo.
 
 Use um título padrão apenas quando ele continuar sendo adequado. Caso contrário, escreva um título de exemplo que incentive o autor a identificar a revisão, o período, o documento ou a decisão em questão.
 
@@ -112,7 +112,7 @@ Isso funciona como modelo porque o objetivo e as evidências permanecem os mesmo
 
 ## Crie um modelo
 
-Os admins do grupo podem selecionar **Novo modelo** na lista de modelos. Escolha um exemplo da galeria do Loomio ou comece com um modelo em branco, depois adapte-o e salve-o.
+Os admins do grupo e os moderadores podem selecionar **Novo modelo** na lista de modelos. Escolha um exemplo da galeria do Loomio ou comece com um modelo em branco, depois adapte-o e salve-o.
 
 Você pode pesquisar ou filtrar a galeria. Um exemplo só é adicionado ao seu grupo quando você o salva.
 
@@ -122,7 +122,7 @@ Você pode pesquisar ou filtrar a galeria. Um exemplo só é adicionado ao seu g
 
 Selecione **Salvar como modelo** no menu de ações abaixo do contexto de uma discussão. O novo modelo mantém o título, o contexto, as tags e as configurações da conversa. Adicione um subtítulo ao modelo, revise o conteúdo e selecione **Salvar modelo**. O modelo salvo aparece na lista de modelos do grupo.
 
-Os admins do grupo podem usar essa ação. Os membros também podem usá-la quando a permissão **Os membros podem criar modelos.** está ativada. A ação está disponível para discussões em um grupo.
+Os admins do grupo e os moderadores podem usar essa ação. Os membros também podem usá-la quando [Os membros podem criar modelos](/en/user_manual/groups/settings/permissions#members-can-create-templates) está ativado. A ação está disponível para discussões em um grupo.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Os admins do grupo podem usar essa ação. Os membros também podem usá-la quan
 
 Quando um grupo é criado, o Loomio adiciona um conjunto de modelos adequado ao tipo de grupo. Apenas **Modelo em branco** e **Discussão prática** ficam visíveis inicialmente. Os outros ficam ocultos, e os admins podem torná-los visíveis.
 
-Os admins do grupo podem usar o menu de ações ao lado de um modelo para:
+Os admins do grupo e os moderadores podem usar o menu de ações ao lado de um modelo para:
 
 - editar seu conteúdo e suas configurações;
 - ocultá-lo da lista de modelos;
 - torná-lo visível a partir de **Modelos ocultos**;
-- reorganizar a ordem dos modelos visíveis;
+- reorganizar a ordem dos modelos visíveis (apenas admins do grupo);
 - exportá-lo como um arquivo JSON; ou
 - excluí-lo.
 
@@ -153,9 +153,9 @@ Os links para modelos de enquete personalizados não são incluídos no arquivo.
 
 ## Permita que os membros criem modelos
 
-Por padrão, apenas os admins do grupo podem criar e editar modelos. Um admin pode ativar **Os membros podem criar modelos.** em **Configurações do grupo** → **Permissões**.
+Por padrão, apenas os admins do grupo e os moderadores podem criar e editar modelos. Um admin do grupo pode ativar [Os membros podem criar modelos](/en/user_manual/groups/settings/permissions#members-can-create-templates) em **Configurações do grupo** → **Permissões**.
 
-Quando essa permissão está ativada, os membros podem criar modelos de discussão e de enquete e editar os modelos que criaram. Os admins podem editar todos os modelos do grupo. O modelo de um membro aparece na lista de modelos do grupo assim que é salvo, então combine práticas de nomeação e revisão antes de ativar essa permissão.
+Quando essa permissão está ativada, os membros podem criar modelos de discussão e de enquete e gerenciar os modelos que criaram. Os admins do grupo e os moderadores podem gerenciar qualquer modelo personalizado no grupo. O modelo de um membro aparece na lista de modelos do grupo assim que é salvo, então combine práticas de nomeação e revisão antes de ativar essa permissão.
 
 <!-- translation-section: templates-for-non-members -->
 

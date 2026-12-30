@@ -1,10 +1,10 @@
 ---
 title: Настройки
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: 67dff4c680692be5
   delete: b8b81c38913d75cd
   save-bookmark: 102030953f320dcf
-  save-as-template: dcfb3a3500d022e1
+  save-as-template: fe33c02a49b3bc1f
   editing-settings-before-voting-opens: 5309474ba11427ea
   step-1-details: 6ef04978dd603417
   poll-settings: 17fcd58883b510cc
@@ -276,7 +276,7 @@ title_generated: 985b5e0f2ccf1ba0
 
 Выберите **Сохранить как шаблон**, чтобы повторно использовать содержимое опроса, варианты для голосования, пояснения и настройки. Проверьте предварительно заполненную форму, укажите название и подзаголовок шаблона и выберите **Сохранить шаблон**. После этого участники группы смогут выбирать этот шаблон при создании нового опроса.
 
-Администраторы группы могут сохранять шаблоны. Участники группы также могут сохранять их, если в настройках разрешений группы включена настройка **Участники могут создавать шаблоны.** Подробнее см. в разделе [Шаблоны опросов](/en/user_manual/polls/poll_templates).
+Администраторы группы и модераторы могут сохранять шаблоны. Участники группы также могут сохранять их, если включена настройка [Участники могут создавать шаблоны](/en/user_manual/groups/settings/permissions#members-can-create-templates). Подробнее см. в разделе [Шаблоны опросов](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

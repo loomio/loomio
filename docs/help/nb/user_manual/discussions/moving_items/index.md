@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: e54267c89be5ba46
+  introduction: a6647bc25e05441b
 title: Flytte elementer mellom tråder
 title_source: d5f8d27c1ae21eb0
 title_generated: 9237cf5b1e2a7c4d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -19,7 +19,7 @@ translated:
 
 Flytt kommentarer eller avstemninger når en samtale hører hjemme i en annen tråd, når en diskusjon deler seg i ulike temaer, eller når du vil slå sammen beslektede tråder.
 
-Gruppeadministratorer kan flytte elementer. Medlemmer kan også flytte elementer når **Medlemmer kan administrere diskusjoner og kommentarer** er aktivert under [Gruppetillatelser](/en/user_manual/groups/settings/permissions).
+Gruppeadministratorer, moderatorer og [trådadministratorer](/en/user_manual/groups/roles#thread-admin) kan flytte elementer mellom tråder de administrerer. Se [Grupperoller](/en/user_manual/groups/roles).
 
 1. Åpne menyen med tre prikker (**⋯**) på et element og velg **Flytt element**.
 

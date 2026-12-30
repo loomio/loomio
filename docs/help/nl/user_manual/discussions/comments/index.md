@@ -1,10 +1,10 @@
 ---
 title: Reacties
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 73a6ba7ac2b6c43f
   reading-comments: 29c8b55714dd6545
@@ -29,10 +29,10 @@ generated:
   translating-comments: 0f2a0ab96d111a10
   comment-actions: 8a13eaba4777f761
   add-a-comment-to-jump-to: d1a71ef8caa8a2e6
-  edit-a-comment-and-view-changes: 4f39fb4589be9962
+  edit-a-comment-and-view-changes: 46fd29dbd8145f62
   copy-a-comment-link: c0a7a77fbda1d8b7
   view-notification-history: 4eb747140b5d3aee
-  discard-restore-or-delete-a-comment: 40a58fef3dbdf803
+  discard-restore-or-delete-a-comment: 225c4f050e408a7b
 title_source: 355f79f29d7d3c2d
 title_generated: 2f4abc2e5018fdf4
 ---
@@ -128,8 +128,8 @@ Selecteer **Verwijder uit tijdlijn** om het item uit **Spring naar** te verwijde
 
 Je kunt een reactie bewerken wanneer:
 
-- je deze hebt geschreven en de groep leden toestaat hun eigen reacties te bewerken; of
-- je een groepsadmin bent en **Beheerders kunnen de opmerkingen van leden bewerken** is ingeschakeld in [Groepsrechten](/en/user_manual/groups/settings/permissions).
+- je deze hebt geschreven en [Leden kunnen hun eigen reacties bewerken](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) is ingeschakeld; of
+- je een groepsadmin, moderator of threadadmin bent en [Admins kunnen reacties van leden bewerken](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) is ingeschakeld.
 
 Selecteer **Bewerken** onder een reactie om deze te wijzigen. Onder bewerkte reacties staat een link **Bewerkt**; selecteer **Bewerkt** om de bewerkingsgeschiedenis te bekijken. Verwijderde tekst is rood gemarkeerd en toegevoegde tekst is groen gemarkeerd. Loomio legt vast wie elke bewerking heeft uitgevoerd en wanneer.
 
@@ -153,7 +153,7 @@ Open het menu met drie puntjes (**⋯**) naast een reactie en selecteer **Meldin
 
 ### Een reactie weggooien, herstellen of verwijderen
 
-Als je een reactie weggooit, wordt de inhoud verborgen in de thread. Er blijft een aanduiding staan, zodat de reactie later kan worden hersteld. Je kunt je eigen reacties weggooien door in het menu met drie puntjes (**⋯**) **Weggooien** te selecteren. Groepsadmins kunnen elke reactie weggooien.
+Als je een reactie weggooit, wordt de inhoud verborgen in de thread terwijl er een aanduiding blijft staan, zodat de reactie later kan worden hersteld. Je kunt je eigen reacties weggooien door in het menu met drie puntjes (**⋯**) **Weggooien** te selecteren. Groepsadmins, moderators en threadadmins kunnen elke reactie weggooien.
 
 **Een reactie herstellen**
 
@@ -163,6 +163,6 @@ Een weggegooide reactie wordt weergegeven als **Item verwijderd**. Open het bijb
 
 Als je een reactie verwijdert, wordt deze definitief verwijderd. Dit kan niet ongedaan worden gemaakt.
 
-Groepsadmins kunnen elke weggegooide reactie verwijderen. Leden kunnen hun eigen weggegooide reacties definitief verwijderen als **Leden kunnen hun eigen opmerkingen verwijderen** is ingeschakeld bij [Groepsrechten](/en/user_manual/groups/settings/permissions).
+Groepsadmins, moderators en threadadmins kunnen elke weggegooide reactie zonder antwoorden definitief verwijderen. Leden kunnen hun eigen weggegooide reacties definitief verwijderen wanneer [Leden kunnen hun eigen reacties verwijderen](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) is ingeschakeld.
 
 Open het menu met drie puntjes (**⋯**) bij **Item verwijderd**, selecteer **Delete** en bevestig dat je de reactie definitief wilt verwijderen.

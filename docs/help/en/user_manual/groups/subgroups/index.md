@@ -11,13 +11,13 @@ Subgroups work like regular groups and have most of the same features and settin
 ## Add a subgroup
 
 >[!Note]
->Who can add subgroups is controlled by the parent group's [permission settings](/en/user_manual/groups/settings/permissions). By default, only group admins can create subgroups.
+>Who can add subgroups is controlled by the parent group's [permission settings](/en/user_manual/groups/settings/permissions#members-can-create-subgroups). By default, only parent-group admins can create subgroups.
 
 To create a subgroup, open your parent group page, select **New subgroup** in the sidebar, enter a name, choose a privacy setting, and select **Start subgroup**.
 
 ![New subgroup form for the Race and Safety Team](subgroups_new.png)
 
-When the subgroup is ready, [invite people](/en/user_manual/groups/member_management) to join it. You can change the subgroup's [profile](/en/user_manual/groups/settings/profile), [privacy](/en/user_manual/groups/settings/privacy), and [roles and permissions](/en/user_manual/groups/settings/permissions) from **Settings** on the subgroup page.
+When the subgroup is ready, [invite people](/en/user_manual/groups/member_management) to join it. You can change the subgroup's [profile](/en/user_manual/groups/settings/profile), [privacy](/en/user_manual/groups/settings/privacy), and [permissions](/en/user_manual/groups/settings/permissions) from **Settings** on the subgroup page, and assign [roles](/en/user_manual/groups/roles) on its **Members** tab.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -35,7 +35,7 @@ When the parent group is private, subgroups can only be **Visible to parent grou
 
 ### Permissions
 
-Turn on **Parent group members can see private threads** in **Permissions** to let parent group members read subgroup threads without joining. These readers do not gain voting rights or subgroup membership.
+Turn on [Parent group members can see private threads](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads) in **Permissions** to let parent group members read subgroup threads without joining. These readers do not gain voting rights or subgroup membership.
 
 ![Setting that lets parent group members see private subgroup threads](subgroups_private_threads_settings.png)
 
@@ -67,7 +67,7 @@ When you select **Invite** on your parent group's **Members** tab, check any sub
 
 Subgroups can have their own group admins, separate from the parent group admins.
 
-A parent group admin can join any non-secret subgroup and make themselves a subgroup admin. Select **Join group** on the subgroup page, then open the actions menu beside your name on its **Members** tab and select **Admin**.
+A parent group admin can join any non-secret subgroup and make themselves a subgroup admin. Select **Join group** on the subgroup page, then select your avatar on its **Members** tab and choose **Role → Admin**.
 
 >[!Note]
 >This does not apply to [**Secret** subgroups](#privacy).

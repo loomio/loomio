@@ -1,10 +1,10 @@
 ---
 title: スレッドの使い方
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,10 +16,10 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 4f36516c8e5cef17
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  thread-settings-and-display: e61dd99c32d53f96
+  thread-settings-and-display: 0bcb189d028248a4
   pin-or-unpin-a-thread: 1552f7bc52cddac9
   move-a-thread: c4cccf5d107e33c6
   lock-or-unlock-a-thread: a176946bd11047ef
@@ -35,10 +35,10 @@ generated:
   invite-people: 2d41f8db28d39218
   seen-by: 8fe681d253db7ed2
   notified: 307e1a84b8c040c3
-  actions: e1218cb762df6937
+  actions: 36f212d5f86e6512
   print: ded472530e395a6d
   markdown: ff651098b9b25caa
-  thread-settings-and-display: 3c5a9a32c0447eab
+  thread-settings-and-display: dc4a330b00f56446
   pin-or-unpin-a-thread: b704748866cc93df
   move-a-thread: b6ee71622384ac01
   lock-or-unlock-a-thread: 23531c766cff3f9e
@@ -150,7 +150,7 @@ needs_review:
 
 ## スレッド設定
 
-スレッド管理者とグループ管理者は、**スレッド設定**を選択して返信の配置を変更したり、ディスカッションのその他の設定を行ったりできます。
+グループ管理者、モデレーター、スレッド管理者は、**スレッド設定**を選択して返信の配置を変更したり、ディスカッションのその他の設定を行ったりできます。
 
 ![レイアウト、アンケートの制限、添付権限、コメントの文字数制限を含むスレッド設定](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ needs_review:
 
 ### 管理者のみ添付可能
 
-この設定を有効にすると、アンケートへの回答やメールでの返信を含め、スレッド全体で新しいファイルや本文中の画像を追加できるのは、スレッド管理者とグループ管理者のみになります。既存の添付ファイルは引き続き利用でき、参加者は自分の文章の編集や添付ファイルの削除を引き続き行えます。
+この設定を有効にすると、アンケートへの回答やメールでの返信を含め、スレッド全体で新しいファイルや本文中の画像を追加できるのは、グループ管理者、モデレーター、スレッド管理者のみになります。既存の添付ファイルは引き続き利用でき、参加者は自分の文章の編集や添付ファイルの削除を引き続き行えます。
 
 ディスカッションやアンケートのテンプレートで、新しいスレッドに適用するこの設定を指定できます。[ディスカッションのテンプレート](/en/user_manual/discussions/templates)と[アンケートのテンプレート](/en/user_manual/polls/poll_templates)を参照してください。
 
 ### コメントの文字数制限
 
-返信を簡潔にするために、コメントごとの最大文字数を設定できます。制限しない場合は空欄にします。この制限は、グループ管理者とスレッド管理者を含む全員に適用されます。
+返信を簡潔にするために、コメントごとの最大文字数を設定できます。制限しない場合は空欄にします。この制限は、グループ管理者、モデレーター、スレッド管理者を含む全員に適用されます。
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ needs_review:
 
 右側のサイドバーには、スレッド全体に対する操作が一覧表示されます。また、どの**スレッド**一覧からでも、スレッドの作成者のアバター（またはアンケートアイコン）を選択するとチェックボックスと一括操作ツールバーが表示され、1つ以上のスレッドをまとめて操作できます。ページ上のすべてのスレッドを選択すると、現在のフィルターに一致するすべてのスレッドに選択範囲を広げることができ、ほとんどの操作では確認メッセージに**元に戻す**ボタンが表示されます。
 
-表示される操作は権限によって異なります。グループ管理者はスレッドを管理でき、グループの設定によっては、メンバーにも一部の管理操作が許可されます。[グループの権限](/en/user_manual/groups/settings/permissions)を参照してください。
+表示される操作は役割と権限によって異なります。グループ管理者、モデレーター、スレッド管理者はスレッドを管理でき、メンバーが編集やタグ付けを行える範囲はグループの設定によって決まります。[グループの役割](/en/user_manual/groups/roles)と[グループの権限](/en/user_manual/groups/settings/permissions)を参照してください。
 
 <!-- translation-section: print -->
 

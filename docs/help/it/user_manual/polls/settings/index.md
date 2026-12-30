@@ -1,10 +1,10 @@
 ---
 title: Impostazioni
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: 5bc9762086606d77
   delete: 2f0278797a9184e1
   save-bookmark: 3fac5e0b18d176a8
-  save-as-template: 410a9052ee4b1f30
+  save-as-template: 29e093dee86ec038
   editing-settings-before-voting-opens: c82e350d12cc9780
   step-1-details: 5b04d7786217d6f0
   poll-settings: 304de30e410acbb1
@@ -276,7 +276,7 @@ Seleziona **Modifica** (sulla barra delle azioni per i sondaggi in bozza o all'i
 
 Seleziona **Salva come modello** per riutilizzare il contenuto, le opzioni di voto, le spiegazioni e le impostazioni del sondaggio. Controlla il modulo precompilato, assegna al modello un nome e un sottotitolo e seleziona **Salva modello**. Le persone del gruppo potranno poi sceglierlo quando avviano un nuovo sondaggio.
 
-Gli amministratori del gruppo possono salvare modelli. Anche i membri possono salvarli quando **I membri possono creare modelli** è abilitato nelle autorizzazioni del gruppo. Per maggiori dettagli, consulta [Modelli di sondaggio](/en/user_manual/polls/poll_templates).
+Gli amministratori del gruppo e i moderatori possono salvare modelli. Anche i membri possono salvarli quando [I membri possono creare modelli](/en/user_manual/groups/settings/permissions#members-can-create-templates) è abilitato. Per maggiori dettagli, consulta [Modelli di sondaggio](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

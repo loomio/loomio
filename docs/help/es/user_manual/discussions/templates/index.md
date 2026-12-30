@@ -1,36 +1,36 @@
 ---
 title: Plantillas de discusión
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
 generated:
   introduction: a3b7e43580c06c4b
   how-templates-are-used: 98c985dab2cee9c4
-  choose-who-is-notified-by-default: 3aab2e2f618e2226
-  template-settings: 20abd191a3ba9a78
+  choose-who-is-notified-by-default: 23fd6e6ae5ede0d6
+  template-settings: 5a89a969bd348830
   example-bottle-trial-review: a15e7dd74cef369d
-  create-a-template: ad598d12bdf95deb
-  manage-the-template-list: 554cbe4f4eec9968
+  create-a-template: e15342fcf6b7c01f
+  manage-the-template-list: a60d3a88c3a84ada
   share-templates-between-groups: f9237707a9119bda
-  let-members-create-templates: 9bd189a9f21f1e8b
+  let-members-create-templates: c3826ddda463342e
   templates-for-non-members: e6d4f754f53e8872
   related: 3d0a6f649a610afc
-  save-an-existing-discussion-as-a-template: 575911b25c81f14d
+  save-an-existing-discussion-as-a-template: 07634ce71b7ebda5
 title_source: 5ac608aa42806d13
 title_generated: 6e52ea675fe98e39
 ---
@@ -74,13 +74,13 @@ Las plantillas incluidas en Loomio, entre ellas **Plantilla en blanco**, usan **
 
 El autor siempre puede cambiar la lista de invitaciones antes de iniciar la discusión. Puede quitar al grupo para no notificar a nadie o añadir a personas concretas. Esta configuración solo afecta a las notificaciones. Los miembros del grupo pueden seguir encontrando y leyendo la discusión en el grupo, sea cual sea la opción que elijas.
 
-El grupo solo se añade a la lista de invitaciones cuando el autor tiene permiso para notificar a todo el grupo. Los admins siempre pueden hacerlo. Los miembros pueden hacerlo cuando **Los miembros pueden notificar a cualquiera en el grupo** está activado en los permisos del grupo.
+El grupo solo se añade a la lista de invitaciones cuando el autor tiene permiso para notificar a todo el grupo. Los admins del grupo y los moderadores siempre pueden hacerlo. Los miembros pueden hacerlo cuando [Los miembros pueden notificar a todos en el grupo](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) está activado.
 
 <!-- translation-section: template-settings -->
 
 ## Configuración de la plantilla
 
-Los admins del grupo pueden editar una plantilla desde el menú de acciones que aparece junto a ella en la lista de plantillas. El formulario tiene estas opciones de configuración:
+Los admins del grupo y los moderadores pueden editar una plantilla desde el menú de acciones que aparece junto a ella en la lista de plantillas. El formulario tiene estas opciones de configuración:
 
 ![Formulario de configuración de plantilla de discusión para Solicitud de financiación para regatas](form.png)
 
@@ -96,7 +96,7 @@ Los admins del grupo pueden editar una plantilla desde el menú de acciones que 
 - **Plantillas de encuestas**: encuestas sugeridas para este proceso. Se muestran en el formulario de nueva discusión. También aparecen primero cuando alguien inicia una encuesta en la discusión. No se inician automáticamente.
 - **Solo una encuesta a la vez**: impide que se inicie otra encuesta hasta que se haya cerrado la actual. Esta opción está desmarcada de forma predeterminada en las nuevas plantillas.
 - **Límite de longitud de los comentarios**: una longitud máxima opcional para los comentarios.
-- **Solo los admins pueden añadir archivos adjuntos**: restringe la incorporación de nuevos archivos e imágenes dentro del texto a los admins del hilo y del grupo en las discusiones iniciadas a partir de esta plantilla.
+- **Solo los admins pueden añadir archivos adjuntos**: restringe la incorporación de nuevos archivos e imágenes dentro del texto a los admins del grupo, moderadores y admins del hilo en las discusiones iniciadas a partir de esta plantilla.
 
 Usa un título predeterminado solo cuando vaya a seguir siendo adecuado. En caso contrario, escribe un título de ejemplo que anime al autor a nombrar la revisión, el período, el documento o la decisión concreta.
 
@@ -112,7 +112,7 @@ Esto funciona como plantilla porque el propósito y la información que se anali
 
 ## Crea una plantilla
 
-Los admins del grupo pueden seleccionar **Nueva plantilla** en la lista de plantillas. Elige un ejemplo de la galería de Loomio o empieza con una plantilla en blanco, luego adáptala y guárdala.
+Los admins del grupo y los moderadores pueden seleccionar **Nueva plantilla** en la lista de plantillas. Elige un ejemplo de la galería de Loomio o empieza con una plantilla en blanco, luego adáptala y guárdala.
 
 Puedes buscar o filtrar la galería. Un ejemplo no se añade a tu grupo hasta que lo guardas.
 
@@ -122,7 +122,7 @@ Puedes buscar o filtrar la galería. Un ejemplo no se añade a tu grupo hasta qu
 
 Selecciona **Guardar como plantilla** en el menú de acciones situado debajo del contexto de una discusión. La nueva plantilla conserva el título, el contexto, las etiquetas y la configuración del hilo de la discusión. Añade un subtítulo a la plantilla, revisa el contenido y selecciona **Guardar plantilla**. La plantilla guardada aparece en la lista de plantillas del grupo.
 
-Los admins del grupo pueden usar esta acción. Los miembros también pueden usarla cuando está habilitado **Los miembros pueden crear plantillas**. La acción está disponible para las discusiones de un grupo.
+Los admins del grupo y los moderadores pueden usar esta acción. Los miembros también pueden usarla cuando está activado [Los miembros pueden crear plantillas](/en/user_manual/groups/settings/permissions#members-can-create-templates). La acción está disponible para las discusiones de un grupo.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Los admins del grupo pueden usar esta acción. Los miembros también pueden usar
 
 Cuando se crea un grupo, Loomio añade un conjunto de plantillas adecuadas al tipo de grupo. Al principio, solo son visibles **Plantilla en blanco** y **Discusión práctica**. Las demás están ocultas y los admins pueden mostrarlas.
 
-Los admins del grupo pueden usar el menú de acciones junto a una plantilla para:
+Los admins del grupo y los moderadores pueden usar el menú de acciones junto a una plantilla para:
 
 - editar su contenido y configuración;
 - ocultarla en la lista de plantillas;
 - volver a mostrarla desde **Plantillas ocultas**;
-- cambiar el orden de las plantillas visibles;
+- cambiar el orden de las plantillas visibles (solo admins del grupo);
 - exportarla como archivo JSON; o
 - eliminarla.
 
@@ -153,9 +153,9 @@ Los enlaces a plantillas de encuestas personalizadas no se incluyen en el archiv
 
 ## Permite que los miembros creen plantillas
 
-De forma predeterminada, solo los admins del grupo pueden crear y editar plantillas. Un admin puede activar **Los miembros pueden crear plantillas** en **Configuración del grupo** → **Permisos**.
+De forma predeterminada, solo los admins del grupo y los moderadores pueden crear y editar plantillas. Un admin del grupo puede activar [Los miembros pueden crear plantillas](/en/user_manual/groups/settings/permissions#members-can-create-templates) en **Configuración del grupo** → **Permisos**.
 
-Cuando esta opción está activada, los miembros pueden crear plantillas de discusión y de encuesta y editar las plantillas que hayan creado. Los admins pueden editar todas las plantillas del grupo. La plantilla de un miembro aparece en la lista de plantillas del grupo en cuanto se guarda, así que acuerda con tu grupo cómo nombrar y revisar las plantillas antes de activar este permiso.
+Cuando esta opción está activada, los miembros pueden crear plantillas de discusión y de encuesta y gestionar las plantillas que hayan creado. Los admins del grupo y los moderadores pueden gestionar cualquier plantilla personalizada del grupo. La plantilla de un miembro aparece en la lista de plantillas del grupo en cuanto se guarda, así que acuerda con tu grupo cómo nombrar y revisar las plantillas antes de activar este permiso.
 
 <!-- translation-section: templates-for-non-members -->
 

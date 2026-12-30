@@ -1,10 +1,10 @@
 ---
 title: Paramètres
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: e390f67ae0ed6a68
   delete: d8005fcd32d22f3f
   save-bookmark: 5ffb19128edd91dd
-  save-as-template: fc2e224f60a58d37
+  save-as-template: 6fe7c2b1341a11cc
   editing-settings-before-voting-opens: e77b15c8777ba946
   step-1-details: 487b9a980e6b148d
   poll-settings: 5490f95b060931a8
@@ -276,7 +276,7 @@ Sélectionnez **Modifier** (dans la barre d’actions pour les sondages en broui
 
 Sélectionnez **Enregistrer comme modèle** pour réutiliser le contenu, les options de vote, les explications et les paramètres du sondage. Vérifiez le formulaire prérempli, donnez un nom et un sous-titre au modèle, puis sélectionnez **Enregistrer le modèle**. Les personnes du groupe peuvent ensuite le choisir lors de la création d’un nouveau sondage.
 
-Les administrateurs du groupe peuvent enregistrer des modèles. Les membres peuvent également le faire lorsque **Les membres peuvent créer des modèles** est activé dans les permissions du groupe. Consultez [Modèles de sondage](/en/user_manual/polls/poll_templates) pour plus de détails.
+Les administrateurs et les modérateurs du groupe peuvent enregistrer des modèles. Les membres peuvent également le faire lorsque [Les membres peuvent créer des modèles](/en/user_manual/groups/settings/permissions#members-can-create-templates) est activé. Consultez [Modèles de sondage](/en/user_manual/polls/poll_templates) pour plus de détails.
 
 <!-- translation-section: notification-history -->
 

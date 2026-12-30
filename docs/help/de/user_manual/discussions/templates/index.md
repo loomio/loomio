@@ -1,36 +1,36 @@
 ---
 title: Diskussionsvorlagen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
 generated:
   introduction: 1886093dd5128b3c
   how-templates-are-used: a9c4bc049f35b827
-  choose-who-is-notified-by-default: ed2618dbd79eacea
-  template-settings: dbeb681205b6a5f7
+  choose-who-is-notified-by-default: e85b0724d6804ff6
+  template-settings: dd8234183a45881f
   example-bottle-trial-review: cbb1c62de3ca1af8
-  create-a-template: 71bdcac7fbb20017
-  manage-the-template-list: d4d079feab24bbd7
+  create-a-template: b9bb0d6e39b52c0f
+  manage-the-template-list: ccf89acff17a422e
   share-templates-between-groups: c82b18eb73786f39
-  let-members-create-templates: 21d8ca6904700d2a
+  let-members-create-templates: f1064cd7b2292185
   templates-for-non-members: 682494b3f4d2f42c
   related: 58cbfc7ebe12fceb
-  save-an-existing-discussion-as-a-template: 4ac4b04130de0724
+  save-an-existing-discussion-as-a-template: e275ee11df7e215c
 title_source: 5ac608aa42806d13
 title_generated: 3bc3bb95557b6309
 ---
@@ -74,13 +74,13 @@ Die integrierten Vorlagen von Loomio, einschließlich **Leere Vorlage**, verwend
 
 Die Person, die die Diskussion startet, kann die Einladungsliste vorher jederzeit ändern. Sie kann die Gruppe entfernen, um niemanden zu benachrichtigen, oder stattdessen bestimmte Personen hinzufügen. Diese Einstellung betrifft nur Benachrichtigungen. Gruppenmitglieder können die Diskussion weiterhin in der Gruppe finden und lesen, unabhängig davon, welche Option du wählst.
 
-Die Gruppe wird nur dann zur Einladungsliste hinzugefügt, wenn die Person, die die Diskussion startet, die ganze Gruppe benachrichtigen darf. Admins dürfen das immer. Mitglieder dürfen es, wenn **Mitglieder können alle Mitglieder der Gruppe benachrichtigen** in den Berechtigungen der Gruppe aktiviert ist.
+Die Gruppe wird nur dann zur Einladungsliste hinzugefügt, wenn die Person, die die Diskussion startet, die ganze Gruppe benachrichtigen darf. Gruppen-Admins und Moderatoren dürfen das immer. Mitglieder dürfen es, wenn [Mitglieder können alle in der Gruppe benachrichtigen](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) aktiviert ist.
 
 <!-- translation-section: template-settings -->
 
 ## Vorlageneinstellungen
 
-Admins der Gruppe können eine Vorlage über das Aktionsmenü neben der Vorlage in der Vorlagenliste bearbeiten. Das Formular enthält diese Einstellungen:
+Gruppen-Admins und Moderatoren können eine Vorlage über das Aktionsmenü neben der Vorlage in der Vorlagenliste bearbeiten. Das Formular enthält diese Einstellungen:
 
 ![Formular für die Vorlageneinstellungen für „Regatta-Finanzierungsantrag“](form.png)
 
@@ -96,7 +96,7 @@ Admins der Gruppe können eine Vorlage über das Aktionsmenü neben der Vorlage 
 - **Umfragevorlagen**: Abstimmungen, die für diesen Ablauf vorgeschlagen werden. Sie werden im Formular für eine neue Diskussion aufgelistet. Sie erscheinen auch zuerst, wenn jemand eine Abstimmung in der Diskussion startet. Sie starten nicht automatisch.
 - **Nur eine Abstimmung gleichzeitig**: verhindert, dass eine weitere Abstimmung gestartet wird, bevor die aktuelle Abstimmung beendet ist. Bei neuen Vorlagen standardmäßig deaktiviert.
 - **Kommentarlängenbegrenzung**: eine optionale Höchstlänge für Kommentare.
-- **Nur Admins können Anhänge hinzufügen**: beschränkt das Hinzufügen neuer Dateien und direkt im Text eingebundener Bilder auf Thread-Admins und Gruppen-Admins in Diskussionen, die mit dieser Vorlage gestartet werden.
+- **Nur Admins können Anhänge hinzufügen**: beschränkt das Hinzufügen neuer Dateien und direkt im Text eingebundener Bilder auf Gruppen-Admins, Moderatoren und Thread-Admins in Diskussionen, die mit dieser Vorlage gestartet werden.
 
 Verwende einen Standardtitel nur, wenn er dauerhaft zutreffend bleibt. Schreibe andernfalls einen Beispieltitel, der die Person, die die Diskussion startet, dazu anregt, die konkrete Überprüfung, den Zeitraum, das Dokument oder die Entscheidung zu benennen.
 
@@ -112,7 +112,7 @@ Das eignet sich als Vorlage, weil der Zweck und die Bewertungsgrundlagen in jede
 
 ## Eine Vorlage erstellen
 
-Admins der Gruppe können in der Vorlagenliste **Neue Vorlage** auswählen. Wähle ein Beispiel aus der Galerie von Loomio oder beginne mit einer leeren Vorlage, passe sie an und speichere sie.
+Gruppen-Admins und Moderatoren können in der Vorlagenliste **Neue Vorlage** auswählen. Wähle ein Beispiel aus der Galerie von Loomio oder beginne mit einer leeren Vorlage, passe sie an und speichere sie.
 
 Du kannst die Galerie durchsuchen oder filtern. Ein Beispiel wird deiner Gruppe erst hinzugefügt, wenn du es speicherst.
 
@@ -122,7 +122,7 @@ Du kannst die Galerie durchsuchen oder filtern. Ein Beispiel wird deiner Gruppe 
 
 Wähle im Aktionsmenü unter dem Kontext einer Diskussion **Als Vorlage speichern**. Die neue Vorlage übernimmt den Titel, den Kontext, die Schlagwörter und die Thread-Einstellungen der Diskussion. Füge einen Vorlagenuntertitel hinzu, prüfe den Inhalt und wähle **Vorlage speichern**. Die gespeicherte Vorlage erscheint in der Vorlagenliste der Gruppe.
 
-Admins der Gruppe können diese Aktion verwenden. Mitglieder können sie ebenfalls verwenden, wenn **Mitglieder können Vorlagen erstellen.** aktiviert ist. Die Aktion ist für Diskussionen in einer Gruppe verfügbar.
+Gruppen-Admins und Moderatoren können diese Aktion verwenden. Mitglieder können sie ebenfalls verwenden, wenn [Mitglieder können Vorlagen erstellen](/en/user_manual/groups/settings/permissions#members-can-create-templates) aktiviert ist. Die Aktion ist für Diskussionen in einer Gruppe verfügbar.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Admins der Gruppe können diese Aktion verwenden. Mitglieder können sie ebenfal
 
 Wenn eine Gruppe erstellt wird, fügt Loomio eine Reihe von Vorlagen hinzu, die zur Art der Gruppe passen. Anfangs sind nur **Leere Vorlage** und **Übungsdiskussion** sichtbar. Die anderen sind ausgeblendet, und Admins können sie einblenden.
 
-Admins der Gruppe können über das Aktionsmenü neben einer Vorlage:
+Gruppen-Admins und Moderatoren können über das Aktionsmenü neben einer Vorlage:
 
 - ihre Inhalte und Einstellungen bearbeiten;
 - sie in der Vorlagenliste ausblenden;
 - sie unter **Versteckte Vorlagen** wieder einblenden;
-- die Reihenfolge der sichtbaren Vorlagen ändern;
+- die Reihenfolge der sichtbaren Vorlagen ändern (nur Gruppen-Admins);
 - sie als JSON-Datei exportieren; oder
 - sie löschen.
 
@@ -153,9 +153,9 @@ Links zu eigenen Abstimmungsvorlagen sind nicht in der Datei enthalten. Exportie
 
 ## Mitglieder Vorlagen erstellen lassen
 
-Standardmäßig können nur Admins der Gruppe Vorlagen erstellen und bearbeiten. Ein Admin kann unter **Gruppen-Einstellungen** → **Berechtigungen** die Einstellung **Mitglieder können Vorlagen erstellen.** aktivieren.
+Standardmäßig können nur Gruppen-Admins und Moderatoren Vorlagen erstellen und bearbeiten. Ein Gruppen-Admin kann unter **Gruppen-Einstellungen** → **Berechtigungen** die Einstellung [Mitglieder können Vorlagen erstellen](/en/user_manual/groups/settings/permissions#members-can-create-templates) aktivieren.
 
-Wenn diese Einstellung aktiviert ist, können Mitglieder Diskussions- und Abstimmungsvorlagen erstellen und ihre eigenen Vorlagen bearbeiten. Admins können jede Vorlage in der Gruppe bearbeiten. Die Vorlage eines Mitglieds erscheint nach dem Speichern in der Vorlagenliste der Gruppe. Vereinbare deshalb mit deiner Gruppe, wie Vorlagen benannt und geprüft werden sollen, bevor du diese Berechtigung aktivierst.
+Wenn diese Einstellung aktiviert ist, können Mitglieder Diskussions- und Abstimmungsvorlagen erstellen und die von ihnen erstellten Vorlagen verwalten. Gruppen-Admins und Moderatoren können jede benutzerdefinierte Vorlage in der Gruppe verwalten. Die Vorlage eines Mitglieds erscheint nach dem Speichern in der Vorlagenliste der Gruppe. Vereinbare deshalb mit deiner Gruppe, wie Vorlagen benannt und geprüft werden sollen, bevor du diese Berechtigung aktivierst.
 
 <!-- translation-section: templates-for-non-members -->
 

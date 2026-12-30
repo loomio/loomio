@@ -1,10 +1,10 @@
 ---
 title: Como usar as discussões
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,10 +16,10 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 4f36516c8e5cef17
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  thread-settings-and-display: e61dd99c32d53f96
+  thread-settings-and-display: 0bcb189d028248a4
   pin-or-unpin-a-thread: 1552f7bc52cddac9
   move-a-thread: c4cccf5d107e33c6
   lock-or-unlock-a-thread: a176946bd11047ef
@@ -35,10 +35,10 @@ generated:
   invite-people: afc462e6dca01fe5
   seen-by: ed396dca5f696151
   notified: dbe006404d0c4638
-  actions: 727ed3d877129826
+  actions: 792a18773adef0b2
   print: 25e2d4c79c0ce60b
   markdown: 8cd43af860c820c4
-  thread-settings-and-display: 331653c089ff5e91
+  thread-settings-and-display: 107099c80808d1c3
   pin-or-unpin-a-thread: 5b7d9f119f6d7113
   move-a-thread: f98d4ab8eea45dac
   lock-or-unlock-a-thread: 4127841c3bad58c1
@@ -150,7 +150,7 @@ Selecione **Convidar pessoas** na barra lateral direita para convidar pessoas ou
 
 ## Configurações da conversa
 
-Os admins da conversa e os admins do grupo podem selecionar **Configurações de thread** para controlar a organização das respostas e definir outras opções da discussão.
+Os admins do grupo, moderadores e admins da conversa podem selecionar **Configurações de thread** para controlar a organização das respostas e definir outras opções da discussão.
 
 ![Configurações da conversa com layout, limites de enquetes, permissões de anexos e limite de tamanho dos comentários](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Quando esta opção está marcada, ninguém pode iniciar outra enquete até que 
 
 ### Apenas admins podem adicionar anexos
 
-Ative esta configuração para permitir que apenas admins da conversa e admins do grupo adicionem novos arquivos e imagens inseridas no texto em toda a conversa, incluindo respostas a enquetes e respostas por email. Os anexos existentes continuam disponíveis, e os participantes ainda podem editar seu texto ou remover anexos.
+Ative esta configuração para permitir que apenas admins do grupo, moderadores e admins da conversa adicionem novos arquivos e imagens inseridas no texto em toda a conversa, incluindo respostas a enquetes e respostas por email. Os anexos existentes continuam disponíveis, e os participantes ainda podem editar seu texto ou remover anexos.
 
 Os modelos de discussão e de enquete podem definir esta configuração para novas conversas. Consulte [Modelos de discussão](/en/user_manual/discussions/templates) e [Modelos de enquete](/en/user_manual/polls/poll_templates).
 
 ### Limite de tamanho dos comentários
 
-Defina um número máximo de caracteres por comentário para manter as respostas concisas. Deixe o campo em branco para não definir um limite. O limite se aplica a todas as pessoas, incluindo admins do grupo e admins da conversa.
+Defina um número máximo de caracteres por comentário para manter as respostas concisas. Deixe o campo em branco para não definir um limite. O limite se aplica a todas as pessoas, incluindo admins do grupo, moderadores e admins da conversa.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Defina um número máximo de caracteres por comentário para manter as respostas
 
 A barra lateral direita lista ações para a conversa inteira. Você também pode agir em uma ou mais conversas em qualquer lista **Conversas** selecionando o avatar da pessoa autora da conversa (ou o ícone de enquete) para exibir caixas de seleção e a barra de ferramentas de ações em lote. Selecionar todas as conversas da página permite estender a seleção a todas as conversas correspondentes aos filtros atuais, e a maioria das ações oferece um botão **Desfazer** na mensagem de confirmação.
 
-As ações que você vê dependem das suas permissões. Os admins do grupo podem gerenciar conversas, e as configurações do grupo podem permitir que os membros usem algumas ações de gerenciamento. Consulte [Permissões do grupo](/en/user_manual/groups/settings/permissions).
+As ações que você vê dependem da sua função e das suas permissões. Admins do grupo, moderadores e admins da conversa podem gerenciar conversas, e as configurações do grupo controlam o que os membros podem editar ou marcar com tags. Consulte [Funções do grupo](/en/user_manual/groups/roles) e [Permissões do grupo](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

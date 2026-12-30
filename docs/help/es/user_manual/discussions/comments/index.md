@@ -1,10 +1,10 @@
 ---
 title: Comentarios
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 075a41d19d463dbc
   reading-comments: bf2d137c57c1878d
@@ -29,10 +29,10 @@ generated:
   translating-comments: 03207d4fd9c7ff96
   comment-actions: f2a9b9a267d9ff50
   add-a-comment-to-jump-to: 8015269cff2e7f0b
-  edit-a-comment-and-view-changes: 5b20b4fc8d31a683
+  edit-a-comment-and-view-changes: 87c0debcf161dca6
   copy-a-comment-link: 3449f56b1a655b0f
   view-notification-history: 977338e7d6c3873f
-  discard-restore-or-delete-a-comment: 9c504c32bed03dc9
+  discard-restore-or-delete-a-comment: 789527934576d4b4
 title_source: 355f79f29d7d3c2d
 title_generated: b144e59660fc23c1
 ---
@@ -128,8 +128,8 @@ Selecciona **Elimina de la cronología** para quitar el elemento de **Saltar a**
 
 Puedes editar un comentario cuando:
 
-- lo escribiste tú y el grupo permite a los miembros editar sus propios comentarios; o
-- eres admin del grupo y está activado el permiso **Los administradores pueden editar comentarios de los miembros** en [Permisos del grupo](/en/user_manual/groups/settings/permissions).
+- lo escribiste tú y está activada la opción [Los miembros pueden editar sus propios comentarios](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments); o
+- eres admin del grupo, moderador o admin del hilo y está activada la opción [Los administradores pueden editar comentarios de los miembros](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
 Selecciona **Editar** debajo de un comentario para actualizarlo. Los comentarios editados muestran un enlace **Editado** debajo de ellos; selecciona **Editado** para ver el historial de revisiones. El resaltado rojo muestra el texto eliminado y el verde muestra el texto añadido. Loomio registra quién hizo cada edición y cuándo.
 
@@ -153,7 +153,7 @@ Abre el menú de tres puntos (**⋯**) junto a un comentario y selecciona **Hist
 
 ### Descartar, restaurar o eliminar un comentario
 
-Descartar un comentario oculta su contenido en el hilo y deja un marcador para poder restaurarlo más adelante. Puedes descartar tus propios comentarios desde el menú de tres puntos (**⋯**) seleccionando **Descartar**. Los admins del grupo pueden descartar cualquier comentario.
+Descartar un comentario oculta su contenido en el hilo y deja un marcador para poder restaurarlo más adelante. Puedes descartar tus propios comentarios desde el menú de tres puntos (**⋯**) seleccionando **Descartar**. Los admins del grupo, moderadores y admins del hilo pueden descartar cualquier comentario.
 
 **Restaurar un comentario**
 
@@ -163,6 +163,6 @@ Un comentario descartado aparece como **Elemento eliminado**. Abre el menú de t
 
 Eliminar un comentario lo borra permanentemente y no se puede deshacer.
 
-Los admins del grupo pueden eliminar cualquier comentario descartado. Los miembros pueden eliminar permanentemente sus propios comentarios descartados cuando la opción **Los miembros pueden eliminar sus propios comentarios** está activada en [Permisos del grupo](/en/user_manual/groups/settings/permissions).
+Los admins del grupo, moderadores y admins del hilo pueden eliminar permanentemente cualquier comentario descartado que no tenga respuestas. Los miembros pueden eliminar permanentemente sus propios comentarios descartados cuando está activada la opción [Los miembros pueden eliminar sus propios comentarios](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments).
 
 Abre el menú de tres puntos (**⋯**) de una entrada marcada como **Elemento eliminado**, selecciona **Eliminar** y confirma la eliminación permanente.

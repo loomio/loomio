@@ -1,10 +1,10 @@
 ---
 title: Налады
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: 0d8329f47fd86dd0
   delete: 66424d871d364ac3
   save-bookmark: 81568cdb6758727e
-  save-as-template: edd0257969f5d9df
+  save-as-template: 347f5b6aad8031b0
   editing-settings-before-voting-opens: ee43d8a380d27801
   step-1-details: e51af35100037d1f
   poll-settings: 485a782a4c2a3c4a
@@ -276,7 +276,7 @@ title_generated: b1b3d8b8aa661af6
 
 Выберыце **Захаваць як шаблон**, каб паўторна выкарыстоўваць змест апытання, варыянты галасавання, тлумачэнні і налады. Праверце папярэдне запоўненую форму, задайце назву і падзагаловак шаблону і выберыце **Захаваць шаблон**. Пасля гэтага ўдзельнікі групы змогуць выбіраць яго пры стварэнні новага апытання.
 
-Адміністратары групы могуць захоўваць шаблоны. Удзельнікі групы таксама могуць іх захоўваць, калі ў дазволах групы ўключана налада **Удзельнікі могуць ствараць шаблоны**. Падрабязнасці глядзіце ў раздзеле [Шаблоны апытанняў](/en/user_manual/polls/poll_templates).
+Адміністратары групы і мадэратары могуць захоўваць шаблоны. Удзельнікі групы таксама могуць іх захоўваць, калі ўключана налада [Удзельнікі могуць ствараць шаблоны](/en/user_manual/groups/settings/permissions#members-can-create-templates). Падрабязнасці глядзіце ў раздзеле [Шаблоны апытанняў](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

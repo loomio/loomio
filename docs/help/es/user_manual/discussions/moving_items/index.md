@@ -1,14 +1,14 @@
 ---
 title: Mover elementos entre hilos
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: 5441aec2dd793caf
+  introduction: 35eb8ae827455118
 title_source: d5f8d27c1ae21eb0
 title_generated: be5bd17f4c159a69
 ---
@@ -19,7 +19,7 @@ title_generated: be5bd17f4c159a69
 
 Mueve comentarios o encuestas cuando una conversación corresponda a otro hilo, cuando una discusión se divida en temas distintos o cuando quieras combinar hilos relacionados.
 
-Los admins del grupo pueden mover elementos. Los miembros también pueden mover elementos cuando la opción **Los miembros pueden gestionar discusiones y comentarios.** está activada en [Permisos del grupo](/en/user_manual/groups/settings/permissions).
+Los admins del grupo, los moderadores y los [admins del hilo](/en/user_manual/groups/roles#thread-admin) pueden mover elementos entre los hilos que administran. Consulta [Roles del grupo](/en/user_manual/groups/roles).
 
 1. Abre el menú de tres puntos (**⋯**) de un elemento y selecciona **Mover elemento**.
 

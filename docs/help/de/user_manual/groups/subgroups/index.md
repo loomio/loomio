@@ -1,31 +1,31 @@
 ---
 title: Untergruppen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 87d7a5f44448c475
-  add-a-subgroup: e451da9129c3147a
+  add-a-subgroup: e46d7d365141fd6f
   subgroup-settings: e79b4c0cb34a6e3c
   privacy: b0b57f016624cc3a
-  permissions: 1e71998a7fe07864
+  permissions: 9d67adf4baccb8a8
   find-subgroups: 96b2e2982bf20405
   invite-to-a-subgroup: 40fbb0c5f8b015dc
   simultaneously-invite-people-to-subgroups-and-parent-group: 76195a9573e283d7
-  administer-a-subgroup: 0452e3e42cf774c8
+  administer-a-subgroup: 614018aba54a00fd
   delete-a-subgroup: 13407fd640c565ba
 title_source: 9f81e728f70cae3e
 title_generated: 5ec97dd47e254e8e
@@ -44,13 +44,13 @@ Untergruppen funktionieren wie reguläre Gruppen und haben weitgehend dieselben 
 ## Eine Untergruppe hinzufügen
 
 >[!Note]
->Wer Untergruppen hinzufügen darf, wird in den [Berechtigungseinstellungen](/en/user_manual/groups/settings/permissions) der Hauptgruppe festgelegt. Standardmäßig können nur Gruppenadmins Untergruppen erstellen.
+>Wer Untergruppen hinzufügen darf, wird in den [Berechtigungseinstellungen](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) der Hauptgruppe festgelegt. Standardmäßig können nur Admins der Hauptgruppe Untergruppen erstellen.
 
 Um eine Untergruppe zu erstellen, öffne die Seite deiner Hauptgruppe, wähle in der Seitenleiste **Neue Untergruppe**, gib einen Namen ein, wähle eine Einstellung für die Privatsphäre und anschließend **Untergruppe erstellen**.
 
 ![Formular für eine neue Untergruppe namens Race and Safety Team](subgroups_new.png)
 
-Wenn die Untergruppe bereit ist, [lade Personen ein](/en/user_manual/groups/member_management), ihr beizutreten. Du kannst das [Profil](/en/user_manual/groups/settings/profile), die [Privatsphäre](/en/user_manual/groups/settings/privacy) sowie [Rollen und Berechtigungen](/en/user_manual/groups/settings/permissions) der Untergruppe über **Einstellungen** auf der Seite der Untergruppe ändern.
+Wenn die Untergruppe bereit ist, [lade Personen ein](/en/user_manual/groups/member_management), ihr beizutreten. Du kannst das [Profil](/en/user_manual/groups/settings/profile), die [Privatsphäre](/en/user_manual/groups/settings/privacy) und die [Berechtigungen](/en/user_manual/groups/settings/permissions) der Untergruppe über **Einstellungen** auf der Seite der Untergruppe ändern und auf dem Tab **Mitglieder** [Rollen](/en/user_manual/groups/roles) zuweisen.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -68,7 +68,7 @@ Wenn die Hauptgruppe privat ist, können Untergruppen nur **Für die übergeordn
 
 ### Berechtigungen
 
-Aktiviere unter **Berechtigungen** die Einstellung **Mitglieder der Hauptgruppe können private Threads sehen**, damit Mitglieder der Hauptgruppe Threads der Untergruppe lesen können, ohne ihr beizutreten. Diese Personen erhalten dadurch weder Stimmrechte noch eine Mitgliedschaft in der Untergruppe.
+Aktiviere unter **Berechtigungen** die Einstellung [Mitglieder der Hauptgruppe können private Threads sehen](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads), damit Mitglieder der Hauptgruppe Threads der Untergruppe lesen können, ohne ihr beizutreten. Diese Personen erhalten dadurch weder Stimmrechte noch eine Mitgliedschaft in der Untergruppe.
 
 ![Einstellung, die Mitgliedern der Hauptgruppe erlaubt, private Threads der Untergruppe zu sehen](subgroups_private_threads_settings.png)
 
@@ -100,7 +100,7 @@ Wenn du im Tab **Mitglieder** deiner Hauptgruppe **Einladen** auswählst, setze 
 
 Untergruppen können eigene Gruppenadmins haben, die andere Personen sind als die Admins der Hauptgruppe.
 
-Ein Admin der Hauptgruppe kann jeder nicht geheimen Untergruppe beitreten und sich selbst zum Admin dieser Untergruppe machen. Wähle auf der Seite der Untergruppe **Der Gruppe beitreten**, öffne dann auf dem Tab **Mitglieder** das Aktionsmenü neben deinem Namen und wähle **Admin**.
+Ein Admin der Hauptgruppe kann jeder nicht geheimen Untergruppe beitreten und sich selbst zum Admin dieser Untergruppe machen. Wähle auf der Seite der Untergruppe **Der Gruppe beitreten**, wähle dann auf dem Tab **Mitglieder** deinen Avatar und anschließend **Rolle → Admin**.
 
 >[!Note]
 >Das gilt nicht für [**Geheim**-Untergruppen](#privacy).

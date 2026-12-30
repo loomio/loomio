@@ -1,34 +1,34 @@
 ---
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 0fc8ec9a51535804
-  add-a-subgroup: ad43627ffbd4bd26
+  add-a-subgroup: 919d75dcbf8bdcf1
   subgroup-settings: e930404d0f6aa343
   privacy: 56e06409f7e1a755
-  permissions: 10d6d8a3be4484c3
+  permissions: 1933c5538d0007fa
   find-subgroups: 0ed0080f1cd22cdd
   invite-to-a-subgroup: efe56cd9e124d116
   simultaneously-invite-people-to-subgroups-and-parent-group: ca07c7b03fed95d7
-  administer-a-subgroup: 82ac323e62d55f2d
+  administer-a-subgroup: 2765fc8bd0cd5807
   delete-a-subgroup: a51c428f5cc025aa
 title: 하위 그룹
 title_source: 9f81e728f70cae3e
 title_generated: 34581ed54e06ef7d
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -44,13 +44,13 @@ translated:
 ## 하위 그룹 추가
 
 >[!Note]
->하위 그룹을 추가할 수 있는 사람은 상위 그룹의 [권한 설정](/en/user_manual/groups/settings/permissions)으로 정합니다. 기본적으로 그룹 관리자만 하위 그룹을 만들 수 있습니다.
+>하위 그룹을 추가할 수 있는 사람은 상위 그룹의 [권한 설정](/en/user_manual/groups/settings/permissions#members-can-create-subgroups)으로 정합니다. 기본적으로 상위 그룹 관리자만 하위 그룹을 만들 수 있습니다.
 
 하위 그룹을 만들려면 상위 그룹 페이지를 열고 사이드바에서 **새 하위 그룹**을 선택한 다음, 이름을 입력하고 공개 범위를 선택한 뒤 **하위 그룹 만들기**를 선택하세요.
 
 ![Race and Safety Team의 새 하위 그룹 양식](subgroups_new.png)
 
-하위 그룹이 준비되면 가입할 [사람들을 초대하세요](/en/user_manual/groups/member_management). 하위 그룹 페이지의 **설정**에서 하위 그룹의 [프로필](/en/user_manual/groups/settings/profile), [공개 범위](/en/user_manual/groups/settings/privacy), [역할 및 권한](/en/user_manual/groups/settings/permissions)을 변경할 수 있습니다.
+하위 그룹이 준비되면 가입할 [사람들을 초대하세요](/en/user_manual/groups/member_management). 하위 그룹 페이지의 **설정**에서 하위 그룹의 [프로필](/en/user_manual/groups/settings/profile), [공개 범위](/en/user_manual/groups/settings/privacy), [권한](/en/user_manual/groups/settings/permissions)을 변경할 수 있으며, **멤버** 탭에서 [역할](/en/user_manual/groups/roles)을 지정할 수 있습니다.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -68,7 +68,7 @@ translated:
 
 ### 권한
 
-상위 그룹 멤버가 하위 그룹에 가입하지 않고도 하위 그룹의 스레드를 읽을 수 있도록 하려면 **권한**에서 **상위 그룹 멤버가 비공개 스레드를 볼 수 있습니다**를 활성화하세요. 이 권한으로 스레드를 읽는 사람에게는 투표권이나 하위 그룹 멤버 자격이 부여되지 않습니다.
+상위 그룹 멤버가 하위 그룹에 가입하지 않고도 하위 그룹의 스레드를 읽을 수 있도록 하려면 **권한**에서 [상위 그룹 멤버가 비공개 스레드를 볼 수 있습니다](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads)를 활성화하세요. 이 권한으로 스레드를 읽는 사람에게는 투표권이나 하위 그룹 멤버 자격이 부여되지 않습니다.
 
 ![상위 그룹 멤버가 하위 그룹의 비공개 스레드를 볼 수 있도록 하는 설정](subgroups_private_threads_settings.png)
 
@@ -100,7 +100,7 @@ translated:
 
 하위 그룹에는 상위 그룹의 그룹 관리자와 별도로 자체 그룹 관리자를 둘 수 있습니다.
 
-상위 그룹 관리자는 비밀이 아닌 모든 하위 그룹에 가입하여 자신을 해당 하위 그룹의 그룹 관리자로 지정할 수 있습니다. 하위 그룹 페이지에서 **그룹 가입**을 선택한 다음, **멤버** 탭에서 본인 이름 옆의 작업 메뉴를 열고 **관리자**를 선택하세요.
+상위 그룹 관리자는 비밀이 아닌 모든 하위 그룹에 가입하여 자신을 해당 하위 그룹의 그룹 관리자로 지정할 수 있습니다. 하위 그룹 페이지에서 **그룹 가입**을 선택한 다음, **멤버** 탭에서 본인 아바타를 선택하고 **역할 → 관리자**를 선택하세요.
 
 >[!Note]
 >이 기능은 [**비밀** 하위 그룹](#privacy)에는 적용되지 않습니다.

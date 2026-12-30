@@ -1,13 +1,13 @@
 ---
-title: Membri
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Invitare e gestire i membri
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -16,14 +16,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 4885ba689432a231
-  removing-members: de1450c9cd1a8bc4
+  introduction: 5112fe6c14db5521
+  removing-members: 1524c2f64315bbc7
   leaving-group: 156554937222eff4
   set-title: 7ec3dc07818feae0
   member-email-addresses: 1dfd13726221e7ea
@@ -32,13 +32,13 @@ generated:
   invite-people-to-subgroups: f5ef0066a3fe8635
   share-a-link-to-your-group: e83e3283abbae2f1
   request-to-join-group: dd61031a670c0586
-  review-membership-requests: fd406f2473a1b8f9
+  review-membership-requests: 9e9ec2aebcb09113
   managing-invitations: b5255f1c71a5ed96
   invitation-notification-history: 7c5d36d2266c5f6d
   re-send-invitations: 0b226860e8376177
   cancelling-invitations: 4109b44e08351d69
-title_source: 1044a4c056d0d685
-title_generated: 5c5d29d2390a12bb
+title_source: cd83b406c47bdccf
+title_generated: b34526d9d3a39b47
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ title_generated: 5c5d29d2390a12bb
 
 La scheda **Membri** nella pagina del tuo gruppo è il luogo in cui puoi visualizzare e cercare nell'elenco dei membri, invitare nuove persone, esaminare le richieste di adesione e gestire l'adesione.
 
-- **[Ruoli e permessi](/en/user_manual/groups/settings/permissions):** seleziona uno o più membri nella scheda **Membri** e usa **Ruolo** per assegnare **Amministratore**, **Moderatore** o **Membro**, e confronta cosa può fare ciascun ruolo.
+- **[Ruoli del gruppo](/en/user_manual/groups/roles):** seleziona uno o più membri nella scheda **Membri** e usa **Ruolo** per assegnare **Amministratore**, **Moderatore** o **Membro**, e confronta cosa può fare ciascun ruolo.
+- **[Permessi del gruppo](/en/user_manual/groups/settings/permissions):** controlla chi può invitare membri, esaminare le richieste di adesione e creare o gestire i contenuti del gruppo.
 - **[Elettori delegati](/en/user_manual/groups/delegated_voters):** contrassegna i membri come delegati in modo che possano essere invitati come pubblico votante.
 - **[Voto ponderato](/en/user_manual/polls/weighted_voting):** usa **Modifica i pesi di voto** per impostare i pesi di voto predefiniti per i membri.
 
@@ -108,7 +109,7 @@ In [Privacy del gruppo](/en/user_manual/groups/settings/privacy#how-people-join)
 
 ### Esamina le richieste di adesione
 
-Gli amministratori del gruppo e i membri con il permesso di aggiungere membri possono esaminare le richieste in **Richieste di adesione** nella scheda **Membri**. Seleziona una o più richieste in sospeso per aprire la barra degli strumenti delle azioni (oppure usa il pulsante di selezione sopra l'elenco).
+Gli amministratori del gruppo — e i moderatori o i membri autorizzati in [Chi può invitare membri e approvare le richieste](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — possono esaminare le richieste in **Richieste di adesione** nella scheda **Membri**. Seleziona una o più richieste in sospeso per aprire la barra degli strumenti delle azioni (oppure usa il pulsante di selezione sopra l'elenco).
 
 ![Pannello delle richieste di adesione che evidenzia la barra degli strumenti con Approva, Rifiuta e Ignora](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ Puoi anche cercare i membri per indirizzo email nella scheda **Membri** per trov
 
 ## Rimuovere i membri
 
-Gli amministratori del gruppo possono rimuovere chiunque dal gruppo. I moderatori che hanno il permesso di invitare membri e approvare le richieste di iscrizione possono anche rimuovere i membri normali e annullare gli inviti in sospeso, ma solo gli amministratori del gruppo possono rimuovere altri amministratori del gruppo o moderatori.
+Gli amministratori del gruppo possono rimuovere chiunque dal gruppo. I moderatori che hanno il permesso in [Chi può invitare membri e approvare le richieste](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) possono anche rimuovere i membri normali e annullare gli inviti in sospeso, ma solo gli amministratori del gruppo possono rimuovere altri amministratori del gruppo o moderatori.
 
 Per rimuovere una o più persone, seleziona i loro avatar nella scheda **Membri** e scegli **Rimuovi**. In un gruppo principale con sottogruppi, puoi anche selezionare i membri accettati e scegliere **Aggiungi al sottogruppo** per aggiungerli insieme a un sottogruppo.
 

@@ -9,10 +9,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: ec2eb118eb6638af
   reading-comments: '08c595c108b24864'
@@ -23,17 +23,17 @@ generated:
   translating-comments: '09a5bf82db90e09d'
   comment-actions: '090dae6c7a8cfc47'
   add-a-comment-to-jump-to: 7726ad2e88339f15
-  edit-a-comment-and-view-changes: f532400089f99a62
+  edit-a-comment-and-view-changes: f380c5a03ff97dcb
   copy-a-comment-link: f8b47af0ee527a51
   view-notification-history: e2a1a7e15f315132
-  discard-restore-or-delete-a-comment: a7d001d1e47b6955
+  discard-restore-or-delete-a-comment: a0505cd514a425dc
 title: Comentaris
 title_source: 355f79f29d7d3c2d
 title_generated: d48dc3017f6d280b
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -124,12 +124,12 @@ Tria **Elimina de la línia de temps** per eliminar l'element de **Salta a**.
 
 <!-- translation-section: edit-a-comment-and-view-changes -->
 
-### Editar un comentari i veure els canvis
+### Edita un comentari i consulta els canvis
 
 Pots editar un comentari quan:
 
-- l'has escrit tu i el grup permet que els membres editin els seus propis comentaris; o
-- ets admin del grup i l'opció **Els administradors poden editar els comentaris dels membres** està activada a [Permisos del grup](/en/user_manual/groups/settings/permissions).
+- l'has escrit tu i l'opció [Els membres poden editar els seus propis comentaris](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) està activada; o
+- ets admin del grup, moderador o admin del fil i l'opció [Els admins poden editar els comentaris dels membres](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) està activada.
 
 Tria **Edita** a sota d'un comentari per actualitzar-lo. Els comentaris editats mostren un enllaç **Editat** a sota; tria **Editat** per veure l'historial de revisions. El text eliminat es ressalta en vermell i el text afegit, en verd. Loomio registra qui ha fet cada canvi i quan.
 
@@ -153,7 +153,7 @@ Obre el menú de tres punts (**⋯**) al costat d'un comentari i tria **Historia
 
 ### Descarta, restaura o elimina un comentari
 
-Descartar un comentari n'amaga el contingut del fil i deixa un marcador perquè es pugui restaurar més endavant. Pots descartar els teus propis comentaris des del menú de tres punts (**⋯**) seleccionant **Descartar**. Els admins del grup poden descartar qualsevol comentari.
+Descartar un comentari n'amaga el contingut del fil i deixa un marcador perquè es pugui restaurar més endavant. Pots descartar els teus propis comentaris des del menú de tres punts (**⋯**) seleccionant **Descartar**. Els admins del grup, moderadors i admins del fil poden descartar qualsevol comentari.
 
 **Restaura un comentari**
 
@@ -163,6 +163,6 @@ Un comentari descartat apareix com a **Element eliminat**. Obre el seu menú de 
 
 Eliminar un comentari l'esborra permanentment i no es pot desfer.
 
-Els admins del grup poden eliminar qualsevol comentari descartat. Els membres poden eliminar permanentment els seus propis comentaris descartats quan l'opció **Els membres poden eliminar els seus propis comentaris** està activada als [Permisos del grup](/en/user_manual/groups/settings/permissions).
+Els admins del grup, moderadors i admins del fil poden eliminar permanentment qualsevol comentari descartat que no tingui respostes. Els membres poden eliminar permanentment els seus propis comentaris descartats quan l'opció [Els membres poden eliminar els seus propis comentaris](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) està activada.
 
 Obre el menú de tres punts (**⋯**) d'una entrada marcada com a **Element eliminat**, tria **Elimina** i confirma l'eliminació permanent.

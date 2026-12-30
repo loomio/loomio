@@ -1,13 +1,13 @@
 ---
-title: Integrantes
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Invitar y gestionar miembros
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -16,14 +16,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 2c6d2e48e1797319
-  removing-members: 9c3eb41b463b2dba
+  introduction: 5c1e0ee48a9ea48d
+  removing-members: 24646403f095b0a5
   leaving-group: e8e6f4edb79ba95e
   set-title: 6fabbb5db52909fd
   member-email-addresses: 5071f8a179794ef8
@@ -32,13 +32,13 @@ generated:
   invite-people-to-subgroups: e8fa784c1e2a3e71
   share-a-link-to-your-group: 9c3915e8a36a3b90
   request-to-join-group: 692ec0e354846ef6
-  review-membership-requests: f51985d4e8218d66
+  review-membership-requests: 3eb5ff98a7951cfb
   managing-invitations: 90839be75e9a9071
   invitation-notification-history: cf65ea95b93ff0dd
   re-send-invitations: 246d39f63e0cfe9a
   cancelling-invitations: 529925a2d4241c7a
-title_source: 1044a4c056d0d685
-title_generated: 8f3231f2c4bec749
+title_source: cd83b406c47bdccf
+title_generated: 468c7d4b1cbdc926
 needs_review:
   leaving-group: check the interface label "**Configuración **" for "**Settings**"
   review-membership-requests: check the interface label "**Aprobar **" for "**Approve**"
@@ -50,7 +50,8 @@ needs_review:
 
 En la pestaña **Integrantes** de la página de tu grupo puedes ver y buscar en el directorio de miembros, invitar a nuevas personas, revisar solicitudes de ingreso y gestionar la membresía.
 
-- **[Roles y permisos](/en/user_manual/groups/settings/permissions):** Selecciona a uno o más miembros en la pestaña **Integrantes** y usa **Rol** para asignar **Admin**, **Moderador** o **Miembro**, y compara lo que puede hacer cada rol.
+- **[Roles del grupo](/en/user_manual/groups/roles):** Selecciona a uno o más miembros en la pestaña **Integrantes** y usa **Rol** para asignar **Admin**, **Moderador** o **Miembro**, y compara lo que puede hacer cada rol.
+- **[Permisos del grupo](/en/user_manual/groups/settings/permissions):** Controla quién puede invitar a miembros, revisar solicitudes de ingreso y crear o gestionar contenido del grupo.
 - **[Votantes delegados](/en/user_manual/groups/delegated_voters):** Marca a los miembros como delegados para poder invitarlos como público votante.
 - **[Votación ponderada](/en/user_manual/polls/weighted_voting):** Usa **Editar ponderaciones de voto** para establecer el peso del voto predeterminado de los miembros.
 
@@ -111,7 +112,7 @@ En [Privacidad del grupo](/en/user_manual/groups/settings/privacy#how-people-joi
 
 ### Revisar solicitudes de ingreso
 
-Los admins del grupo y los miembros con permiso para añadir miembros pueden revisar las solicitudes en **Solicitudes de ingreso** dentro de la pestaña **Integrantes**. Selecciona una o más solicitudes pendientes para abrir la barra de herramientas de acciones (o usa el botón de selección que aparece sobre la lista).
+Los admins del grupo —y los moderadores o miembros autorizados en [Quién puede invitar miembros y aprobar solicitudes](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)— pueden revisar las solicitudes en **Solicitudes de ingreso** dentro de la pestaña **Integrantes**. Selecciona una o más solicitudes pendientes para abrir la barra de herramientas de acciones (o usa el botón de selección que aparece sobre la lista).
 
 ![Panel de solicitudes de ingreso destacando la barra de herramientas con Aprobar, Rechazar e Ignorar](group_review_request_to_join.png)
 
@@ -173,7 +174,7 @@ También puedes buscar miembros por su dirección de correo electrónico en la p
 
 ## Eliminar miembros
 
-Los admins del grupo pueden eliminar a cualquier persona del grupo. Los moderadores que tienen permiso para invitar miembros y aprobar solicitudes de ingreso también pueden eliminar a miembros regulares y cancelar invitaciones pendientes, pero solo los admins del grupo pueden eliminar a otros admins del grupo o a moderadores.
+Los admins del grupo pueden eliminar a cualquier persona del grupo. Los moderadores que tienen permiso en [Quién puede invitar a miembros y aprobar solicitudes](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) también pueden eliminar a miembros regulares y cancelar invitaciones pendientes, pero solo los admins del grupo pueden eliminar a otros admins del grupo o a moderadores.
 
 Para eliminar a una o más personas, selecciona sus avatares en la pestaña **Integrantes** y elige **Eliminar**. En un grupo principal con subgrupos, también puedes seleccionar a miembros aceptados y elegir **Añadir al subgrupo** para añadirlos juntos a un subgrupo.
 

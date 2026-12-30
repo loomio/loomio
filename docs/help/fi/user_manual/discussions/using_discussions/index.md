@@ -1,10 +1,10 @@
 ---
 title: Keskusteluketjujen käyttö
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,10 +16,10 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 4f36516c8e5cef17
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  thread-settings-and-display: e61dd99c32d53f96
+  thread-settings-and-display: 0bcb189d028248a4
   pin-or-unpin-a-thread: 1552f7bc52cddac9
   move-a-thread: c4cccf5d107e33c6
   lock-or-unlock-a-thread: a176946bd11047ef
@@ -35,10 +35,10 @@ generated:
   invite-people: f32a03c754b1649d
   seen-by: e4e4986b681386f7
   notified: ca780ebd04fb83ee
-  actions: c29714b4e85034c8
+  actions: 905186508f0ac1db
   print: d72a363222e8bafb
   markdown: b2ba626e807863e8
-  thread-settings-and-display: 2518f0df3f3bbc50
+  thread-settings-and-display: 6e42e1893aac558a
   pin-or-unpin-a-thread: 7fbb008d2cecaa46
   move-a-thread: c265b50c48c309ab
   lock-or-unlock-a-thread: 3adedc565b40ab47
@@ -46,8 +46,8 @@ generated:
 title_source: 99e2d1eb313f35c4
 title_generated: cf8604cd3cd81e88
 needs_review:
-  thread-settings-and-display: use "vaihtoehto" instead of "asetus" for "option"
   markdown: check the interface label "**Kaikki yhteensä**" for "**Total**"
+  thread-settings-and-display: use "vaihtoehto" instead of "asetus" for "option"
 ---
 
 <!-- translation-section: introduction -->
@@ -151,7 +151,7 @@ Valitse oikeasta sivupalkista **Kutsu ihmisiä** kutsuaksesi ihmisiä ketjuun ta
 
 ## Ketjun asetukset
 
-Ketjun ylläpitäjät ja ryhmän ylläpitäjät voivat valita **Ketjun asetukset**, kun he haluavat muuttaa vastausten järjestelyä ja määrittää muita keskustelun vaihtoehtoja.
+Ryhmän ylläpitäjät, moderaattorit ja ketjun ylläpitäjät voivat valita **Ketjun asetukset**, kun he haluavat muuttaa vastausten järjestelyä ja määrittää muita keskustelun vaihtoehtoja.
 
 ![Ketjun asetukset: asettelu, kyselyjen rajoitukset, liitteiden käyttöoikeudet ja kommentin pituusrajoitus](thread_layout_options.png)
 
@@ -167,13 +167,13 @@ Kun tämä asetus on valittuna, kukaan ei voi aloittaa uutta kyselyä ennen kuin
 
 ### Vain ylläpitäjät voivat lisätä liitteitä
 
-Ota tämä asetus käyttöön, jos haluat sallia uusien tiedostojen ja tekstin sekaan lisättävien kuvien lisäämisen vain ketjun ylläpitäjille ja ryhmän ylläpitäjille koko ketjussa, myös kyselyvastauksissa ja sähköpostivastauksissa. Aiemmat liitteet pysyvät saatavilla, ja osallistujat voivat edelleen muokata tekstejään tai poistaa liitteitä.
+Ota tämä asetus käyttöön, jos haluat sallia uusien tiedostojen ja tekstin sekaan lisättävien kuvien lisäämisen vain ryhmän ylläpitäjille, moderaattoreille ja ketjun ylläpitäjille koko ketjussa, myös kyselyvastauksissa ja sähköpostivastauksissa. Aiemmat liitteet pysyvät saatavilla, ja osallistujat voivat edelleen muokata tekstejään tai poistaa liitteitä.
 
 Keskustelu- ja kyselymallit voivat määrittää tämän asetuksen uusille ketjuille. Katso [Keskustelumallit](/en/user_manual/discussions/templates) ja [Kyselymallit](/en/user_manual/polls/poll_templates).
 
 ### Kommentin pituusrajoitus
 
-Aseta kommentin enimmäismerkkimäärä, jotta vastaukset pysyvät tiiviinä. Jätä kenttä tyhjäksi, jos et halua rajoittaa pituutta. Rajoitus koskee kaikkia, myös ryhmän ylläpitäjiä ja ketjun ylläpitäjiä.
+Aseta kommentin enimmäismerkkimäärä, jotta vastaukset pysyvät tiiviinä. Jätä kenttä tyhjäksi, jos et halua rajoittaa pituutta. Rajoitus koskee kaikkia, myös ryhmän ylläpitäjiä, moderaattoreita ja ketjun ylläpitäjiä.
 
 <!-- translation-section: actions -->
 
@@ -181,7 +181,7 @@ Aseta kommentin enimmäismerkkimäärä, jotta vastaukset pysyvät tiiviinä. J�
 
 Oikeassa sivupalkissa on koko ketjua koskevia toimintoja. Voit myös suorittaa toimintoja yhdelle tai useammalle ketjulle mistä tahansa **Ketjut**-luettelosta valitsemalla ketjun tekijän profiilikuvan (tai kyselykuvakkeen), jolloin valintaruudut ja joukkotoimintopalkki tulevat näkyviin. Valitsemalla kaikki sivulla olevat ketjut voit laajentaa valinnan koskemaan kaikkia nykyisten suodattimien mukaisia ketjuja, ja useimmat toiminnot tarjoavat **Kumoa**-painikkeen vahvistusviestissä.
 
-Näkyvät toiminnot riippuvat käyttöoikeuksistasi. Ryhmän ylläpitäjät voivat hallita ketjuja, ja ryhmän asetukset voivat sallia jäsenille joitakin hallintatoimintoja. Katso [Ryhmän käyttöoikeudet](/en/user_manual/groups/settings/permissions).
+Näkyvät toiminnot riippuvat roolistasi ja käyttöoikeuksistasi. Ryhmän ylläpitäjät, moderaattorit ja ketjun ylläpitäjät voivat hallita ketjuja, ja ryhmän asetukset määrittävät, mitä jäsenet voivat muokata tai merkitä tunnisteilla. Katso [Ryhmän roolit](/en/user_manual/groups/roles) ja [Ryhmän käyttöoikeudet](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

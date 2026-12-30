@@ -1,34 +1,34 @@
 ---
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 9851b7cda3a836f1
-  add-a-subgroup: 21469032e0abf4d7
+  add-a-subgroup: f18e6ef31e19f39d
   subgroup-settings: 7dd78bcddc0ebf2a
   privacy: e3cdc041dc26827c
-  permissions: fedc6a486de172e4
+  permissions: 077aa1b4dd8432b9
   find-subgroups: 7b00c99f75418b16
   invite-to-a-subgroup: 72864d697abe1e9a
   simultaneously-invite-people-to-subgroups-and-parent-group: f4d3502c3c9f9424
-  administer-a-subgroup: b779607c7bfaa012
+  administer-a-subgroup: 10b93043b2b57c29
   delete-a-subgroup: bfe9647521114b8a
 title: Pogrupiai
 title_source: 9f81e728f70cae3e
 title_generated: b38058c90d4f4d80
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -44,13 +44,13 @@ Pogrupiai veikia kaip įprastos grupės ir turi daugumą tų pačių funkcijų b
 ## Pridėk pogrupį
 
 >[!Note]
->Kas gali pridėti pogrupius, nustatoma pagrindinės grupės [leidimų nustatymuose](/en/user_manual/groups/settings/permissions). Pagal numatytuosius nustatymus pogrupius kurti gali tik grupės administratoriai.
+>Kas gali pridėti pogrupius, nustatoma pagrindinės grupės [leidimų nustatymuose](/en/user_manual/groups/settings/permissions#members-can-create-subgroups). Pagal numatytuosius nustatymus pogrupius kurti gali tik pagrindinės grupės administratoriai.
 
 Kad sukurtum pogrupį, atidaryk savo pagrindinės grupės puslapį, šoninėje juostoje pasirink **Naujas pogrupis**, įvesk pavadinimą, pasirink privatumo nustatymą ir pasirink **Sukurti pogrupį**.
 
 ![Naujo pogrupio forma „Race and Safety Team“](subgroups_new.png)
 
-Kai pogrupis bus paruoštas, [pakviesk žmones](/en/user_manual/groups/member_management) prie jo prisijungti. Pogrupio [profilį](/en/user_manual/groups/settings/profile), [privatumą](/en/user_manual/groups/settings/privacy) ir [vaidmenis bei leidimus](/en/user_manual/groups/settings/permissions) gali keisti pogrupio puslapio skiltyje **Nustatymai**.
+Kai pogrupis bus paruoštas, [pakviesk žmones](/en/user_manual/groups/member_management) prie jo prisijungti. Pogrupio [profilį](/en/user_manual/groups/settings/profile), [privatumą](/en/user_manual/groups/settings/privacy) ir [leidimus](/en/user_manual/groups/settings/permissions) gali keisti pogrupio puslapio skiltyje **Nustatymai**, o [vaidmenis](/en/user_manual/groups/roles) priskirti skirtuke **Nariai**.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -68,7 +68,7 @@ Kai pagrindinė grupė yra privati, pogrupiai gali būti tik **Matoma pagrindine
 
 ### Leidimai
 
-Įjunk **Pagrindinės grupės nariai gali matyti privačias gijas** skiltyje **Leidimai**, kad pagrindinės grupės nariai galėtų skaityti pogrupio gijas prie jo neprisijungę. Tokie skaitytojai neįgyja balsavimo teisės ar pogrupio narystės.
+Įjunk [Pagrindinės grupės nariai gali matyti privačias gijas](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads) skiltyje **Leidimai**, kad pagrindinės grupės nariai galėtų skaityti pogrupio gijas prie jo neprisijungę. Tokie skaitytojai neįgyja balsavimo teisės ar pogrupio narystės.
 
 ![Nustatymas, leidžiantis pagrindinės grupės nariams matyti privačias pogrupio gijas](subgroups_private_threads_settings.png)
 
@@ -100,7 +100,7 @@ Kai pagrindinės grupės skirtuke **Nariai** pasirenki **Pakviesti**, pažymėk 
 
 Pogrupiai gali turėti savo grupės administratorius, atskirus nuo pagrindinės grupės administratorių.
 
-Pagrindinės grupės administratorius gali prisijungti prie bet kurio neslapto pogrupio ir pasiskirti save pogrupio administratoriumi. Pogrupio puslapyje pasirink **Prisijungti prie grupės**, tada skirtuke **Nariai** šalia savo vardo atidaryk veiksmų meniu ir pasirink **Administratorius**.
+Pagrindinės grupės administratorius gali prisijungti prie bet kurio neslapto pogrupio ir pasiskirti save pogrupio administratoriumi. Pogrupio puslapyje pasirink **Prisijungti prie grupės**, tada skirtuke **Nariai** pasirink savo avatarą ir pasirink **Vaidmuo → Administratorius**.
 
 >[!Note]
 >Tai netaikoma [pogrupiams su nustatymu **Slapta**](#privacy).

@@ -1,7 +1,7 @@
 ---
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -10,14 +10,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 85175f5fb5cd6d5d
-  removing-members: bb3710823d06d3f1
+  introduction: b95f33a6ddbe4c0e
+  removing-members: 3f244c882c787317
   leaving-group: b854123555e2fe0d
   set-title: 7208051bb3555498
   member-email-addresses: be1f80500ee575f6
@@ -26,19 +26,19 @@ generated:
   invite-people-to-subgroups: 38e79657468d2cf6
   share-a-link-to-your-group: 823d7c881f7b8ebd
   request-to-join-group: 952c8873dddc1791
-  review-membership-requests: 8293ef043c4cf09a
+  review-membership-requests: f98735337a73e578
   managing-invitations: 6de214b150832eb3
   invitation-notification-history: 06d94c284f989688
   re-send-invitations: 0552bc93fc382609
   cancelling-invitations: 04c9715652337f84
-title: Członkowie
-title_source: 1044a4c056d0d685
-title_generated: 4d411956bd040859
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Zapraszanie członków i zarządzanie nimi
+title_source: cd83b406c47bdccf
+title_generated: d0da5be32cd99f7f
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ translated:
 
 Na karcie **Członkowie** na stronie grupy możesz przeglądać i przeszukiwać listę członków, zapraszać nowe osoby, rozpatrywać prośby o dołączenie oraz zarządzać członkostwem.
 
-- **[Role i uprawnienia](/en/user_manual/groups/settings/permissions):** Zaznacz jednego lub więcej członków na karcie **Członkowie** i użyj opcji **Rola**, aby przypisać rolę **Administrator**, **Moderator** lub **Członek**, oraz porównaj uprawnienia każdej roli.
+- **[Role w grupie](/en/user_manual/groups/roles):** Zaznacz jednego lub więcej członków na karcie **Członkowie** i użyj opcji **Rola**, aby przypisać rolę **Administrator**, **Moderator** lub **Członek**, oraz porównaj uprawnienia każdej roli.
+- **[Uprawnienia grupy](/en/user_manual/groups/settings/permissions):** Określ, kto może zapraszać członków, rozpatrywać prośby o dołączenie oraz tworzyć treści w grupie lub nimi zarządzać.
 - **[Delegowani głosujący](/en/user_manual/groups/delegated_voters):** Oznacz członków jako delegatów, aby móc zapraszać ich jako grupę głosujących.
 - **[Głosowanie ważone](/en/user_manual/polls/weighted_voting):** Użyj opcji **Edytuj wagi głosów**, aby ustawić domyślne wagi głosów dla członków.
 
@@ -108,7 +109,7 @@ W sekcji [Prywatność grupy](/en/user_manual/groups/settings/privacy#how-people
 
 ### Rozpatrywanie próśb o dołączenie
 
-Administratorzy grupy oraz członkowie z uprawnieniami do dodawania członków mogą rozpatrywać prośby w sekcji **Prośby o dołączenie** na karcie **Członkowie**. Zaznacz jedną lub więcej oczekujących próśb, aby otworzyć pasek narzędzi działań (lub użyj przycisku zaznaczania nad listą).
+Administratorzy grupy — oraz moderatorzy lub członkowie mający uprawnienia w ramach ustawienia [Kto może zapraszać członków i zatwierdzać prośby](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — mogą rozpatrywać prośby w sekcji **Prośby o dołączenie** na karcie **Członkowie**. Zaznacz jedną lub więcej oczekujących próśb, aby otworzyć pasek narzędzi działań (lub użyj przycisku zaznaczania nad listą).
 
 ![Panel próśb o dołączenie z wyróżnionym paskiem narzędzi Zatwierdź, Odmowa i Ignoruj](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ Możesz też wyszukiwać członków według adresu e-mail na karcie **Członkowi
 
 ## Usuwanie członków
 
-Administratorzy grupy mogą usunąć z grupy każdego. Moderatorzy z uprawnieniem do zapraszania członków i zatwierdzania próśb o dołączenie mogą również usuwać zwykłych członków i anulować oczekujące zaproszenia, ale tylko administratorzy grupy mogą usuwać administratorów grupy lub moderatorów.
+Administratorzy grupy mogą usunąć z grupy każdego. Moderatorzy mający uprawnienia w ramach ustawienia [Kto może zapraszać członków i zatwierdzać prośby](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) mogą również usuwać zwykłych członków i anulować oczekujące zaproszenia, ale tylko administratorzy grupy mogą usuwać administratorów grupy lub moderatorów.
 
 Aby usunąć jedną lub więcej osób, zaznacz ich awatary na karcie **Członkowie** i wybierz **Usuń**. W grupie nadrzędnej z podgrupami możesz także zaznaczyć zaakceptowanych członków i wybrać **Dodaj do podgrupy**, aby dodać ich razem do podgrupy.
 

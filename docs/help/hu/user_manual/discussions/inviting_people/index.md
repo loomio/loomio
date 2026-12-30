@@ -5,25 +5,25 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 9881762666c82a6a
   open-invite-people: 900e507444402ee9
   choose-an-audience: cc05ca53ac5ef790
   check-your-recipients: 84487501c50a5481
   invite-by-name-or-email: 0b15df2524913501
-  guest-access: a9f2e32176c297fa
+  guest-access: d364c68db989d9fe
   send-invitations-and-notifications: cb986b8cb54b5eea
-  manage-thread-members: c57c19335c98ab11
+  manage-thread-members: a429946b39275f21
 title: Emberek meghívása
 title_source: b926eb8921d85971
 title_generated: cf71499adce945c9
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ A vendégek elolvashatják a szálat, beleértve a korábbi hozzászólásokat i
 
 A vendégek automatikusan kapnak szavazatot azokon a nyitott szavazásokon, amelyek úgy vannak beállítva, hogy a szál új tagjai szavazatot kapjanak. A többi szavazáshoz külön add hozzá őket a [Szavazók kezelése](/en/user_manual/polls/manage_voters) felületen.
 
-A csoportadminok akkor hívhatnak meg vendégeket, ha a csoport előfizetési csomagja támogatja a vendéghozzáférést. A csoporttagok is meghívhatnak vendégeket, ha a csoport ezt engedélyezi. Lásd: [Csoportjogosultságok](/en/user_manual/groups/settings/permissions).
+A csoportadminok és a moderátorok akkor hívhatnak meg vendégeket, ha a csoport előfizetési csomagja támogatja a vendéghozzáférést. A csoporttagok is meghívhatnak vendégeket, ha a [Tagok meghívhatnak vendégeket](/en/user_manual/groups/settings/permissions#members-can-invite-guests) beállítás engedélyezve van.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Nyisd meg az **Értesített** lehetőséget a szál oldalsávjában, hogy lásd,
 
 A **Személyek keresése vagy meghívása** mezővel szűrheted a szál jelenlegi tagjainak listáját. Töröld a mező tartalmát a teljes lista újbóli megjelenítéséhez, és a hosszabb listák böngészéséhez használd a lapozókat. A címzettek kiválasztásakor a taglista helyén ideiglenesen a meghívó üzenete jelenik meg, amíg el nem küldöd a meghívót, vagy nem törlöd a kijelölést.
 
-A száladminok és a csoportadminok úgy távolíthatnak el egy vendéget, hogy megnyitják a neve melletti hárompontos menüt (**⋯**), és kiválasztják az **Eltávolítás a beszélgetésből** lehetőséget. A csoporttagok a csoporttagságuk révén megtartják a hozzáférésüket.
+A csoportadminok, a moderátorok és a száladminok úgy távolíthatnak el egy vendéget, hogy megnyitják a neve melletti hárompontos menüt (**⋯**), és kiválasztják az **Eltávolítás a beszélgetésből** lehetőséget. A csoporttagok a csoporttagságuk révén megtartják a hozzáférésüket.

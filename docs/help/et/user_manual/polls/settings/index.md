@@ -11,7 +11,7 @@ sections:
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   managing-polls: ba0aa9f0f1421ef5
   edit-poll: c3ad4afdb94744ec
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   notification-history: d74b1b46e1d493c9
   export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
@@ -37,7 +37,7 @@ generated:
   editing-settings-before-voting-opens: 2acee9cfca802dff
   managing-polls: 2fb8b3713f2dd516
   edit-poll: 8b26ef98e322ab4a
-  save-as-template: 13ec96f1065aeba5
+  save-as-template: 81ab9a6c8e63d13a
   notification-history: 1ed2574334acf08e
   export-poll: f8d01fc72c411955
   print: 78d5427c2e4eda00
@@ -56,8 +56,8 @@ title_source: 74a883a037bc227f
 title_generated: 2c87d10e4889a9bb
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -276,7 +276,7 @@ Vali **Muuda** (mustandina salvestatud hääletuste toiminguribalt või kolme pu
 
 Vali **Salvesta mallina**, et taaskasutada hääletuse sisu, hääletusvalikuid, selgitusi ja seadeid. Vaata eeltäidetud vorm üle, anna mallile nimi ja alapealkiri ning vali **Salvesta mall**. Grupi liikmed saavad seda seejärel uue hääletuse alustamisel valida.
 
-Grupi administraatorid saavad malle salvestada. Liikmed saavad neid samuti salvestada, kui grupi õigustes on lubatud **Liikmed saavad luua malle**. Vaata üksikasju lehelt [Hääletuse mallid](/en/user_manual/polls/poll_templates).
+Grupi administraatorid ja moderaatorid saavad malle salvestada. Liikmed saavad neid samuti salvestada, kui [Liikmed saavad luua malle](/en/user_manual/groups/settings/permissions#members-can-create-templates) on lubatud. Vaata üksikasju lehelt [Hääletuse mallid](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

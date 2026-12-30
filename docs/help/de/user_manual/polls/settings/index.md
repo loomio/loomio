@@ -1,10 +1,10 @@
 ---
 title: Einstellungen
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: fe34fadb12265ed7
   delete: bb666bea8fca88a1
   save-bookmark: e5fe80c710dcb4bb
-  save-as-template: ae58e0c0f69a622b
+  save-as-template: c71354e36173f70a
   editing-settings-before-voting-opens: 6ce119d0a3870404
   step-1-details: d1d540014e661146
   poll-settings: '094fe9bf1144a0b6'
@@ -276,7 +276,7 @@ Wähle **Bearbeiten** (in der Aktionsleiste bei Entwurfsabstimmungen oder im Dre
 
 Wähle **Als Vorlage speichern**, um den Inhalt, die Stimmoptionen, Erklärungen und Einstellungen der Abstimmung wiederzuverwenden. Prüfe das vorausgefüllte Formular, gib der Vorlage einen Namen und einen Untertitel und wähle **Vorlage speichern**. Personen in der Gruppe können sie dann beim Starten einer neuen Abstimmung auswählen.
 
-Gruppenadmins können Vorlagen speichern. Mitglieder können sie ebenfalls speichern, wenn **Mitglieder können Vorlagen erstellen.** in den Berechtigungen der Gruppe aktiviert ist. Weitere Informationen findest du unter [Abstimmungsvorlagen](/en/user_manual/polls/poll_templates).
+Gruppenadmins und Moderatoren können Vorlagen speichern. Mitglieder können sie ebenfalls speichern, wenn [Mitglieder können Vorlagen erstellen](/en/user_manual/groups/settings/permissions#members-can-create-templates) aktiviert ist. Weitere Informationen findest du unter [Abstimmungsvorlagen](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

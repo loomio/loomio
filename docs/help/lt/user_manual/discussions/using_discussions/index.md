@@ -10,8 +10,8 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: e61dd99c32d53f96
-  actions: 4f36516c8e5cef17
+  thread-settings-and-display: 0bcb189d028248a4
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -29,8 +29,8 @@ generated:
   invite-people: 427e85750b736d15
   seen-by: 788f9d404a17fcfe
   notified: 88a55403578c05b4
-  thread-settings-and-display: 0a8fed1afca57473
-  actions: 2282363d5b45b92d
+  thread-settings-and-display: 2629675e044f7473
+  actions: 4128d5814724d486
   print: 28c18853132519ef
   markdown: 82c5850e32b04ad7
   pin-or-unpin-a-thread: f88be109ac468066
@@ -42,8 +42,8 @@ title_source: 99e2d1eb313f35c4
 title_generated: 43c986b2db31e2be
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Iš viso**" for "**Total**"; check the interface label "**Pritariu**" for "**Agree**"; check the interface label "**Pritariu**" for "**Agree**"
@@ -150,7 +150,7 @@ Dešiniojoje šoninėje juostoje pasirink **Pakviesti žmones**, kad pakviestum 
 
 ## Gijos nustatymai
 
-Gijos administratoriai ir grupės administratoriai gali pasirinkti **Gijos nustatymai**, kad valdytų atsakymų išdėstymą ir nustatytų kitas diskusijos parinktis.
+Grupės administratoriai, moderatoriai ir gijos administratoriai gali pasirinkti **Gijos nustatymai**, kad valdytų atsakymų išdėstymą ir nustatytų kitas diskusijos parinktis.
 
 ![Gijos nustatymai su išdėstymu, apklausų apribojimais, priedų leidimais ir komentaro ilgio limitu](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Pažymėjus šią parinktį, niekas negali pradėti kitos apklausos, kol dabarti
 
 ### Priedus gali pridėti tik administratoriai
 
-Įjunk šį nustatymą, kad naujus failus ir tekste įterptus paveikslėlius visoje gijoje, įskaitant atsakymus į apklausas ir atsakymus el. paštu, galėtų pridėti tik gijos administratoriai ir grupės administratoriai. Esami priedai lieka prieinami, o dalyviai vis tiek gali redaguoti savo tekstą arba pašalinti priedus.
+Įjunk šį nustatymą, kad naujus failus ir tekste įterptus paveikslėlius visoje gijoje, įskaitant atsakymus į apklausas ir atsakymus el. paštu, galėtų pridėti tik grupės administratoriai, moderatoriai ir gijos administratoriai. Esami priedai lieka prieinami, o dalyviai vis tiek gali redaguoti savo tekstą arba pašalinti priedus.
 
 Diskusijų ir apklausų šablonai gali tai nustatyti naujoms gijoms. Žr. [Diskusijų šablonai](/en/user_manual/discussions/templates) ir [Apklausų šablonai](/en/user_manual/polls/poll_templates).
 
 ### Komentaro ilgio limitas
 
-Nustatyk didžiausią simbolių skaičių viename komentare, kad atsakymai būtų glausti. Palik lauką tuščią, jei limito nereikia. Limitas taikomas visiems, įskaitant grupės administratorius ir gijos administratorius.
+Nustatyk didžiausią simbolių skaičių viename komentare, kad atsakymai būtų glausti. Palik lauką tuščią, jei limito nereikia. Limitas taikomas visiems, įskaitant grupės administratorius, moderatorius ir gijos administratorius.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Nustatyk didžiausią simbolių skaičių viename komentare, kad atsakymai būt�
 
 Dešiniojoje šoninėje juostoje pateikiami visos gijos veiksmai. Taip pat gali atlikti veiksmus su viena ar keliomis gijomis bet kuriame sąraše **Gijos**, pasirinkus gijos autoriaus avatarą (arba apklausos piktogramą), kad būtų parodyti žymimieji langeliai ir masinių veiksmų įrankių juosta. Pasirinkus visas puslapio gijas, pasirinkimą galima išplėsti į visas dabartinius filtrus atitinkančias gijas, o dauguma veiksmų patvirtinimo pranešime siūlo mygtuką **Atšaukti**.
 
-Matomi veiksmai priklauso nuo tavo leidimų. Grupės administratoriai gali valdyti gijas, o grupės nustatymai gali leisti nariams naudoti kai kuriuos valdymo veiksmus. Žr. [Grupės leidimai](/en/user_manual/groups/settings/permissions).
+Matomi veiksmai priklauso nuo tavo vaidmens ir leidimų. Grupės administratoriai, moderatoriai ir gijos administratoriai gali valdyti gijas, o grupės nustatymai lemia, ką nariai gali redaguoti arba žymėti žymomis. Žr. [Grupės vaidmenys](/en/user_manual/groups/roles) ir [Grupės leidimai](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

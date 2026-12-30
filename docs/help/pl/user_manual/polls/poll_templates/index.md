@@ -5,35 +5,35 @@ sections:
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
   edit-a-default-template: '055408064ba78e41'
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
   example-title-details-and-tags: 593ed99e29c34990
   response-options: 6385d94edae805b2
   duration-and-settings: ef808a63ad199637
   manage-the-template-list: c24f258c750fcfed
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
 generated:
   introduction: 2f52bffead026e75
   create-a-poll-template: 675ac034e20b17a2
   save-a-poll-as-a-template: b0c65e18fbbcd920
   start-a-new-template: d6a905f05bf11f5a
   edit-a-default-template: e6e7e09dfe395e71
-  configure-the-template: c9895d8cd3c3ffce
+  configure-the-template: 5ad2fea03e07ae9a
   template-title-subtitle-and-help: 0b0651b2e8212b88
   voting-method: ddc291489f834eb9
   example-title-details-and-tags: 55244ea1eb277cf4
   response-options: bbdc8c6f1ddfecde
   duration-and-settings: 357e88adc231bc32
   manage-the-template-list: 3c5343eeda5c5c78
-  who-can-manage-templates: 82346f5307f720fb
+  who-can-manage-templates: 901dcd1caaf84542
 title: Szablony ankiet
 title_source: 114cca246e357304
 title_generated: fa0b655389efd447
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -88,7 +88,7 @@ Nadaj szablonowi nazwę i podtytuł, które jasno wskazują, kiedy go wybrać. D
 
 ![Formularz szablonu ankiety wniosku o finansowanie regat pokazujący tytuł, podtytuł, tekst pomocy i metodę głosowania](poll_template_new.png)
 
-W samodzielnych ankietach ustawienie **Tylko administratorzy mogą dodawać załączniki** pozwala dodawać nowe pliki i obrazy w treści (również w odpowiedziach) wyłącznie administratorom wątku i administratorom grupy. Ankiety w istniejącym wątku korzystają z ustawienia załączników tego wątku. Zmiana szablonu wpływa tylko na przyszłe ankiety.
+W samodzielnych ankietach ustawienie **Tylko administratorzy mogą dodawać załączniki** pozwala dodawać nowe pliki i obrazy w treści (również w odpowiedziach) wyłącznie administratorom grupy, moderatorom i administratorom wątku. Ankiety w istniejącym wątku korzystają z ustawienia załączników tego wątku. Zmiana szablonu wpływa tylko na przyszłe ankiety.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Edycja, usunięcie z listy ani trwałe usunięcie szablonu nigdy nie zmienia pro
 
 ### Kto może zarządzać szablonami
 
-Administratorzy grupy i moderatorzy mogą tworzyć szablony ankiet i zarządzać nimi w swojej grupie, natomiast administratorzy grupy zarządzają widocznością i kolejnością domyślnych szablonów. Administratorzy grupy mogą też włączyć opcję **Członkowie mogą tworzyć szablony** w sekcji **Ustawienia grupy** → **Uprawnienia**, aby członkowie mogli tworzyć szablony i zarządzać utworzonymi przez siebie szablonami.
+Administratorzy grupy i moderatorzy mogą tworzyć szablony ankiet i zarządzać nimi w swojej grupie, natomiast administratorzy grupy zarządzają widocznością i kolejnością domyślnych szablonów. Administratorzy grupy mogą też włączyć opcję [Członkowie mogą tworzyć szablony](/en/user_manual/groups/settings/permissions#members-can-create-templates) w sekcji **Ustawienia grupy** → **Uprawnienia**, aby członkowie mogli tworzyć szablony i zarządzać utworzonymi przez siebie szablonami.

@@ -5,26 +5,26 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 673706c6367b9221
   open-invite-people: b04768be22ab5865
   choose-an-audience: da3ddcd5933646ff
   check-your-recipients: a0ff5ac5824d9968
   invite-by-name-or-email: dd3dd9a17ef2017b
-  guest-access: 633767d6b0312736
+  guest-access: 2e74e9ff34d7fc4c
   send-invitations-and-notifications: 3f629455c091d4af
-  manage-thread-members: a3e6243df62ea56b
+  manage-thread-members: a4c70feba098b7c9
 title: Žmonių kvietimas
 title_source: b926eb8921d85971
 title_generated: 3ff77502a7320a9c
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -96,7 +96,7 @@ Svečiai gali skaityti giją, įskaitant ankstesnius komentarus, ir rašyti kome
 
 Svečiai automatiškai gauna balsą atvirose apklausose, kuriose nustatyta suteikti balsus naujiems gijos nariams. Į kitas apklausas pridėk juos atskirai per [Tvarkyti balsuotojus](/en/user_manual/polls/manage_voters).
 
-Grupės administratoriai gali kviesti svečius, kai grupės planas palaiko svečių prieigą. Grupės nariai taip pat gali kviesti svečius, jei grupė tai leidžia. Žr. [Grupės leidimai](/en/user_manual/groups/settings/permissions).
+Grupės administratoriai ir moderatoriai gali kviesti svečius, kai grupės planas palaiko svečių prieigą. Grupės nariai taip pat gali kviesti svečius, kai įjungtas leidimas [Nariai gali kviesti svečius](/en/user_manual/groups/settings/permissions#members-can-invite-guests).
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Gijos šoninėje juostoje atidaryk **Pranešta**, kad pamatytum, kam buvo prane�
 
 Naudok **Rasti arba pakviesti žmones**, kad filtruotum esamų gijos narių sąrašą. Išvalyk lauką, kad vėl matytum visą sąrašą, o ilgesniems sąrašams naudok puslapiavimo valdiklius. Pasirinkus gavėjus, narių sąrašas laikinai pakeičiamas kvietimo žinute, kol išsiunti arba išvalai pasirinkimą.
 
-Gijos administratoriai ir grupės administratoriai gali pašalinti svečią atidarę trijų taškų meniu (**⋯**) šalia jo vardo ir pasirinkę **Pašalinti iš diskusijos**. Grupės nariai išsaugo prieigą dėl savo narystės grupėje.
+Grupės administratoriai, moderatoriai ir gijos administratoriai gali pašalinti svečią atidarę trijų taškų meniu (**⋯**) šalia jo vardo ir pasirinkę **Pašalinti iš diskusijos**. Grupės nariai išsaugo prieigą dėl savo narystės grupėje.

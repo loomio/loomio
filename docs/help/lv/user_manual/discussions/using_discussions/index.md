@@ -10,8 +10,8 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: e61dd99c32d53f96
-  actions: 4f36516c8e5cef17
+  thread-settings-and-display: 0bcb189d028248a4
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -29,8 +29,8 @@ generated:
   invite-people: 69147c4a8261dc18
   seen-by: f3d4b5b2cf0411d5
   notified: e1e48fe3e7a0bc85
-  thread-settings-and-display: eb80068e22fa772a
-  actions: 7f82637b4e1a2b9b
+  thread-settings-and-display: 35a0562b01738661
+  actions: e22f2f4d6ab6c8a1
   print: a91cfdf557bf20b4
   markdown: 508c610c77a4ff58
   pin-or-unpin-a-thread: e1dc67731e040fa7
@@ -42,8 +42,8 @@ title_source: 99e2d1eb313f35c4
 title_generated: 729471c57085c0c8
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Kopā**" for "**Total**"; check the interface label "**Piekrītu**" for "**Agree**"; check the interface label "**Piekrītu**" for "**Agree**"
@@ -150,7 +150,7 @@ Sadaļa **Paziņots** atver pavediena paziņojumu vēsturi, tostarp ielūgumus, 
 
 ## Pavediena iestatījumi
 
-Pavediena administratori un grupas administratori var izvēlēties **Pavediena iestatījumi**, lai kontrolētu atbilžu izkārtojumu un iestatītu citas diskusijas opcijas.
+Grupas administratori, moderatori un pavediena administratori var izvēlēties **Pavediena iestatījumi**, lai kontrolētu atbilžu izkārtojumu un iestatītu citas diskusijas opcijas.
 
 ![Pavediena iestatījumi ar izkārtojumu, aptauju ierobežojumiem, pielikumu atļaujām un komentāru garuma ierobežojumu](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Ja šī opcija ir atzīmēta, neviens nevar sākt jaunu aptauju, kamēr pašreiz
 
 ### Pielikumus var pievienot tikai administratori
 
-Iespējo šo iestatījumu, lai jaunu failu un tekstā ievietotu attēlu pievienošanu visā pavedienā — tostarp aptauju atbildēs un e-pasta atbildēs — atļautu tikai pavediena administratoriem un grupas administratoriem. Esošie pielikumi paliek pieejami, un dalībnieki joprojām var rediģēt savu tekstu vai noņemt pielikumus.
+Iespējo šo iestatījumu, lai jaunu failu un tekstā ievietotu attēlu pievienošanu visā pavedienā — tostarp aptauju atbildēs un e-pasta atbildēs — atļautu tikai grupas administratoriem, moderatoriem un pavediena administratoriem. Esošie pielikumi paliek pieejami, un dalībnieki joprojām var rediģēt savu tekstu vai noņemt pielikumus.
 
 Diskusiju un aptauju veidnes var iestatīt šo opciju jauniem pavedieniem. Skatīt [Diskusiju veidnes](/en/user_manual/discussions/templates) un [Aptauju veidnes](/en/user_manual/polls/poll_templates).
 
 ### Komentāra garuma ierobežojums
 
-Iestati maksimālo rakstzīmju skaitu vienā komentārā, lai atbildes būtu kodolīgas. Atstāj lauku tukšu, lai ierobežojuma nebūtu. Ierobežojums attiecas uz visiem, tostarp grupas administratoriem un pavediena administratoriem.
+Iestati maksimālo rakstzīmju skaitu vienā komentārā, lai atbildes būtu kodolīgas. Atstāj lauku tukšu, lai ierobežojuma nebūtu. Ierobežojums attiecas uz visiem, tostarp grupas administratoriem, moderatoriem un pavediena administratoriem.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Iestati maksimālo rakstzīmju skaitu vienā komentārā, lai atbildes būtu kod
 
 Labajā sānjoslā ir uzskaitītas darbības visam pavedienam. Vari arī veikt darbības ar vienu vai vairākiem pavedieniem jebkurā sarakstā **Pavedieni**, izvēloties pavediena autora attēlu (vai aptaujas ikonu), lai parādītu izvēles rūtiņas un masveida darbību rīkjoslu. Izvēloties visus pavedienus lapā, vari paplašināt atlasi uz visiem atbilstošajiem pavedieniem pašreizējos filtros, un lielākā daļa darbību apstiprinājuma ziņojumā piedāvā pogu **Atsaukt**.
 
-Redzamās darbības ir atkarīgas no tavām atļaujām. Grupas administratori var pārvaldīt pavedienus, un grupas iestatījumi var ļaut dalībniekiem izmantot dažas pārvaldības darbības. Skatīt [Grupas atļaujas](/en/user_manual/groups/settings/permissions).
+Redzamās darbības ir atkarīgas no tavas lomas un atļaujām. Grupas administratori, moderatori un pavediena administratori var pārvaldīt pavedienus, un grupas iestatījumi nosaka, ko dalībnieki var rediģēt vai kam pievienot birkas. Skatīt [Grupas lomas](/en/user_manual/groups/roles) un [Grupas atļaujas](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

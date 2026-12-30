@@ -10,8 +10,8 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: e61dd99c32d53f96
-  actions: 4f36516c8e5cef17
+  thread-settings-and-display: 0bcb189d028248a4
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -29,8 +29,8 @@ generated:
   invite-people: cbaa4844137dd611
   seen-by: 0c1333ec25ca9d33
   notified: 3cd957503e5f152e
-  thread-settings-and-display: 48fc81d7dd0c2746
-  actions: e8c26960479cd330
+  thread-settings-and-display: 7e514dd7368da3b4
+  actions: a48b2c28813b0029
   print: 22f272349194010e
   markdown: d30d8494604c96d1
   pin-or-unpin-a-thread: 7b91e4120a865e84
@@ -42,8 +42,8 @@ title_source: 99e2d1eb313f35c4
 title_generated: ca2fbfc4b19c0fe3
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**W sumie**" for "**Total**"
@@ -150,7 +150,7 @@ Wybierz **Zaproś ludzi** w prawym panelu bocznym, aby zaprosić osoby lub powia
 
 ## Ustawienia wątku
 
-Administratorzy wątku i administratorzy grupy mogą wybrać **Ustawienia wątku**, aby określić sposób rozmieszczenia odpowiedzi i ustawić inne opcje dyskusji.
+Administratorzy grupy, moderatorzy i administratorzy wątku mogą wybrać **Ustawienia wątku**, aby określić sposób rozmieszczenia odpowiedzi i ustawić inne opcje dyskusji.
 
 ![Ustawienia wątku z układem, ograniczeniami ankiet, uprawnieniami do dodawania załączników i limitem długości komentarza](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Gdy ta opcja jest zaznaczona, nikt nie może rozpocząć kolejnej ankiety, dopó
 
 ### Tylko administratorzy mogą dodawać załączniki
 
-Włącz to ustawienie, aby tylko administratorzy wątku i administratorzy grupy mogli dodawać nowe pliki i obrazy w treści w całym wątku, także w odpowiedziach w ankietach i odpowiedziach e-mail. Istniejące załączniki pozostają dostępne, a uczestnicy nadal mogą edytować swój tekst lub usuwać załączniki.
+Włącz to ustawienie, aby tylko administratorzy grupy, moderatorzy i administratorzy wątku mogli dodawać nowe pliki i obrazy w treści w całym wątku, także w odpowiedziach w ankietach i odpowiedziach e-mail. Istniejące załączniki pozostają dostępne, a uczestnicy nadal mogą edytować swój tekst lub usuwać załączniki.
 
 To ustawienie można określić w szablonach dyskusji i ankiet dla nowych wątków. Zobacz [Szablony dyskusji](/en/user_manual/discussions/templates) i [Szablony ankiet](/en/user_manual/polls/poll_templates).
 
 ### Limit długości komentarza
 
-Ustaw maksymalną liczbę znaków w komentarzu, aby odpowiedzi były zwięzłe. Pozostaw pole puste, jeśli nie chcesz wprowadzać limitu. Limit dotyczy wszystkich, w tym administratorów grupy i administratorów wątku.
+Ustaw maksymalną liczbę znaków w komentarzu, aby odpowiedzi były zwięzłe. Pozostaw pole puste, jeśli nie chcesz wprowadzać limitu. Limit dotyczy wszystkich, w tym administratorów grupy, moderatorów i administratorów wątku.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Ustaw maksymalną liczbę znaków w komentarzu, aby odpowiedzi były zwięzłe. 
 
 Prawy panel boczny zawiera działania dotyczące całego wątku. Możesz też wykonać działanie na jednym lub kilku wątkach z dowolnej listy **Wątki**, wybierając awatar autora wątku (lub ikonę ankiety), aby wyświetlić pola wyboru i pasek działań zbiorczych. Zaznaczenie wszystkich wątków na stronie pozwala rozszerzyć zaznaczenie na wszystkie pasujące wątki według bieżących filtrów, a większość działań oferuje przycisk **Cofnij** w komunikacie potwierdzającym.
 
-Dostępne działania zależą od Twoich uprawnień. Administratorzy grupy mogą zarządzać wątkami, a ustawienia grupy mogą zezwalać członkom na korzystanie z niektórych działań związanych z zarządzaniem. Zobacz [Uprawnienia w grupie](/en/user_manual/groups/settings/permissions).
+Dostępne działania zależą od Twojej roli i uprawnień. Administratorzy grupy, moderatorzy i administratorzy wątku mogą zarządzać wątkami, a ustawienia grupy określają, co członkowie mogą edytować lub tagować. Zobacz [Role w grupie](/en/user_manual/groups/roles) i [Uprawnienia w grupie](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

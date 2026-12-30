@@ -9,10 +9,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 7755e21558e8a353
   reading-comments: 52efb991c761d1db
@@ -23,17 +23,17 @@ generated:
   translating-comments: 2013fb3e7f88c90d
   comment-actions: 927a292067512582
   add-a-comment-to-jump-to: bdddc3d21ded8a94
-  edit-a-comment-and-view-changes: 8586094a45de7bd6
+  edit-a-comment-and-view-changes: 833bf6990624f990
   copy-a-comment-link: 6462df3d28463ffb
   view-notification-history: 4fc21cb2789a0601
-  discard-restore-or-delete-a-comment: b4ba3168b72f3fdb
+  discard-restore-or-delete-a-comment: a58cb3e0b4827bfd
 title: Kommentaarid
 title_source: 355f79f29d7d3c2d
 title_generated: 7942de406adf3bfd
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -128,8 +128,8 @@ Vali **Eemalda ajajoonelt**, et üksus jaotisest **Liigu kohta** eemaldada.
 
 Saad kommentaari muuta, kui:
 
-- sa kirjutasid selle ja grupp lubab liikmetel oma kommentaare muuta; või
-- sa oled grupi administraator ja lehel [Grupi õigused](/en/user_manual/groups/settings/permissions) on lubatud **Administraatorid saavad muuta liikmete kommentaare**.
+- sa kirjutasid selle ja säte [Liikmed saavad oma kommentaare muuta](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) on lubatud; või
+- sa oled grupi administraator, moderaator või lõime administraator ja säte [Administraatorid saavad muuta liikmete kommentaare](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) on lubatud.
 
 Vali kommentaari all **Muuda**, et seda uuendada. Muudetud kommentaaride all kuvatakse link **Muudetud**; vali **Muudetud**, et vaadata muudatuste ajalugu. Punane esiletõst näitab eemaldatud teksti ja roheline esiletõst lisatud teksti. Loomio salvestab, kes ja millal iga muudatuse tegi.
 
@@ -153,7 +153,7 @@ Ava kommentaari kõrval olev kolme punktiga menüü (**⋯**) ja vali **Teavitus
 
 ### Kommentaari hülgamine, taastamine või kustutamine
 
-Kommentaari hülgamine peidab selle sisu lõimest, jättes alles kohatäite, et seda saaks hiljem taastada. Oma kommentaare saad hüljata kolme punktiga menüüst (**⋯**), valides **Hülga**. Grupi administraatorid saavad hüljata mis tahes kommentaari.
+Kommentaari hülgamine peidab selle sisu lõimest, jättes alles kohatäite, et seda saaks hiljem taastada. Oma kommentaare saad hüljata kolme punktiga menüüst (**⋯**), valides **Hülga**. Grupi administraatorid, moderaatorid ja lõime administraatorid saavad hüljata mis tahes kommentaari.
 
 **Kommentaari taastamine**
 
@@ -163,6 +163,6 @@ Hüljatud kommentaar kuvatakse tekstiga **Üksus eemaldatud**. Ava selle kolme p
 
 Kommentaari kustutamine eemaldab selle jäädavalt ja seda ei saa tagasi võtta.
 
-Grupi administraatorid saavad kustutada mis tahes hüljatud kommentaari. Liikmed saavad oma hüljatud kommentaare jäädavalt kustutada, kui jaotises [Grupi õigused](/en/user_manual/groups/settings/permissions) on lubatud säte **Liikmed saavad oma kommentaare kustutada**.
+Grupi administraatorid, moderaatorid ja lõime administraatorid saavad jäädavalt kustutada mis tahes hüljatud kommentaari, millel pole vastuseid. Liikmed saavad oma hüljatud kommentaare jäädavalt kustutada, kui säte [Liikmed saavad oma kommentaare kustutada](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) on lubatud.
 
 Ava kirje **Üksus eemaldatud** kolme punktiga menüü (**⋯**), vali **Kustuta** ja kinnita jäädav kustutamine.

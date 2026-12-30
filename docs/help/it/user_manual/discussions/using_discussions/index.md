@@ -1,10 +1,10 @@
 ---
 title: Usare le discussioni
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,10 +16,10 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 4f36516c8e5cef17
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  thread-settings-and-display: e61dd99c32d53f96
+  thread-settings-and-display: 0bcb189d028248a4
   pin-or-unpin-a-thread: 1552f7bc52cddac9
   move-a-thread: c4cccf5d107e33c6
   lock-or-unlock-a-thread: a176946bd11047ef
@@ -35,10 +35,10 @@ generated:
   invite-people: 128965ac81713f27
   seen-by: 06e3875f055932b8
   notified: a8ce11beb7f5d0f6
-  actions: 66268813e1b1bc93
+  actions: 71bbe6833736e9a2
   print: 895790947365dc22
   markdown: bbfe45d56440cf46
-  thread-settings-and-display: 66d34dad43fba675
+  thread-settings-and-display: 106a37463400de4f
   pin-or-unpin-a-thread: c9674d80c57baa69
   move-a-thread: 02e3a2f4f02096d4
   lock-or-unlock-a-thread: 39c94165189e6f72
@@ -150,7 +150,7 @@ Seleziona **Invita persone** nella barra laterale destra per invitare persone o 
 
 ## Impostazioni della conversazione
 
-Gli amministratori della conversazione e gli amministratori del gruppo possono selezionare **Impostazioni del thread** per gestire la disposizione delle risposte e impostare altre opzioni della discussione.
+Gli amministratori del gruppo, i moderatori e gli amministratori della conversazione possono selezionare **Impostazioni del thread** per gestire la disposizione delle risposte e impostare altre opzioni della discussione.
 
 ![Impostazioni della conversazione con disposizione, limiti dei sondaggi, permessi per gli allegati e limite di lunghezza dei commenti](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Quando questa opzione è selezionata, nessuno può avviare un altro sondaggio fi
 
 ### Solo gli amministratori possono aggiungere allegati
 
-Attiva questa impostazione per consentire solo agli amministratori della conversazione e agli amministratori del gruppo di aggiungere nuovi file e immagini nel testo in tutta la conversazione, comprese le risposte ai sondaggi e le risposte via email. Gli allegati esistenti restano disponibili e i partecipanti possono continuare a modificare il proprio testo o rimuovere allegati.
+Attiva questa impostazione per consentire solo agli amministratori del gruppo, ai moderatori e agli amministratori della conversazione di aggiungere nuovi file e immagini nel testo in tutta la conversazione, comprese le risposte ai sondaggi e le risposte via email. Gli allegati esistenti restano disponibili e i partecipanti possono continuare a modificare il proprio testo o rimuovere allegati.
 
 I modelli di discussione e di sondaggio possono definire questa impostazione per le nuove conversazioni. Consulta [Modelli di discussione](/en/user_manual/discussions/templates) e [Modelli di sondaggio](/en/user_manual/polls/poll_templates).
 
 ### Limite di lunghezza dei commenti
 
-Imposta un numero massimo di caratteri per commento per mantenere le risposte concise. Lascia il campo vuoto per non applicare alcun limite. Il limite si applica a tutti, compresi gli amministratori del gruppo e gli amministratori della conversazione.
+Imposta un numero massimo di caratteri per commento per mantenere le risposte concise. Lascia il campo vuoto per non applicare alcun limite. Il limite si applica a tutti, compresi gli amministratori del gruppo, i moderatori e gli amministratori della conversazione.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Imposta un numero massimo di caratteri per commento per mantenere le risposte co
 
 La barra laterale destra elenca le azioni per l'intera conversazione. Puoi anche intervenire su una o più conversazioni da qualsiasi elenco **Conversazioni** selezionando l'avatar dell'autore di una conversazione (o l'icona del sondaggio) per mostrare le caselle di selezione e la barra degli strumenti per le azioni in blocco. Selezionando tutte le conversazioni nella pagina puoi estendere la selezione a tutte le conversazioni corrispondenti ai filtri attuali, e la maggior parte delle azioni offre un pulsante **Annulla** nel messaggio di conferma.
 
-Le azioni visualizzate dipendono dai tuoi permessi. Gli amministratori del gruppo possono gestire le conversazioni e le impostazioni del gruppo possono consentire ai membri di usare alcune azioni di gestione. Consulta [Permessi del gruppo](/en/user_manual/groups/settings/permissions).
+Le azioni visualizzate dipendono dal tuo ruolo e dai tuoi permessi. Gli amministratori del gruppo, i moderatori e gli amministratori della conversazione possono gestire le conversazioni, e le impostazioni del gruppo stabiliscono cosa i membri possono modificare o a cosa possono aggiungere tag. Consulta [Ruoli del gruppo](/en/user_manual/groups/roles) e [Permessi del gruppo](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

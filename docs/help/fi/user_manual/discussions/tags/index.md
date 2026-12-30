@@ -1,14 +1,14 @@
 ---
 title: Luokkatunnisteet
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
@@ -17,8 +17,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: 0e8c3aabb0acd019
-  apply-tags: 5fe179446bdfda03
-  create-tags: a2fb00b032b4d1b5
+  apply-tags: ac41862e7611bb18
+  create-tags: 8944c9b22032348d
   edit-tags: c285bc42388061a3
   edit-tag-in-thread-or-poll: d0cd97cb2d9d8c4e
   template-tags: edab862b678acd7f
@@ -45,7 +45,7 @@ Valitse **Kaikki ryhmät** -sivulla tai ryhmän sivulla ketju-, kysely- tai teht
 
 ## Lisää tunnisteita
 
-Voit lisätä tunnisteita omiin keskusteluihisi, kyselyihisi, johtopäätöksiisi ja kommentteihisi. Ryhmän ylläpitäjät, ketjun ylläpitäjät ja henkilöt, joilla on oikeus muokata keskustelun kontekstia, voivat lisätä tunnisteita kaikkeen sisältöön lukitsemattomassa ketjussa. Suorissa ketjuissa kaikki osallistujat voivat lisätä tunnisteita kaikkeen sisältöön.
+Voit lisätä tunnisteita omiin keskusteluihisi, kyselyihisi, johtopäätöksiisi ja kommentteihisi. Ryhmän ylläpitäjät, moderaattorit, ketjun ylläpitäjät ja henkilöt, joilla on oikeus muokata keskustelun kontekstia, voivat lisätä tunnisteita kaikkeen sisältöön lukitsemattomassa ketjussa. Suorissa ketjuissa kaikki osallistujat voivat lisätä tunnisteita kaikkeen sisältöön.
 
 Kun aloitat ketjun tai kyselyn, valitse **Tunnisteet**-kenttä ja valitse yksi tai useampi tunniste. Aloita kirjoittaminen suodattaaksesi luetteloa. Poista tunniste valitsemalla se uudelleen tai valitsemalla tunnisteen **×**-merkki.
 
@@ -56,8 +56,8 @@ Kun aloitat ketjun tai kyselyn, valitse **Tunnisteet**-kenttä ja valitse yksi t
 Oikeus luoda tunnisteita riippuu ryhmän rooleista ja käyttöoikeuksista:
 
 - **Pääryhmän ylläpitäjät** voivat aina luoda tunnisteita pääryhmälle ja sen alaryhmille.
-- **Alaryhmän ylläpitäjät** voivat luoda tunnisteita lisätessään niitä alaryhmänsä sisältöön.
-- **Ryhmän jäsenet**, jotka voivat lisätä tunnisteita sisältöön, voivat myös luoda tunnisteita, kun **Jäsenet voivat luoda tunnisteita** on käytössä (oletusarvoisesti käytössä). Jos ryhmän ylläpitäjä poistaa asetuksen käytöstä, jäsenet voivat käyttää vain organisaation olemassa olevia tunnisteita ja kyseisen ryhmän mallien oletustunnisteita.
+- **Alaryhmän ylläpitäjät ja moderaattorit** voivat luoda tunnisteita lisätessään niitä ryhmänsä sisältöön.
+- **Ryhmän jäsenet**, jotka voivat lisätä tunnisteita sisältöön, voivat myös luoda tunnisteita, kun [Jäsenet voivat luoda tunnisteita](/en/user_manual/groups/settings/permissions#members-can-create-tags) on käytössä (oletusarvoisesti käytössä). Jos ryhmän ylläpitäjä poistaa asetuksen käytöstä, jäsenet voivat käyttää vain organisaation olemassa olevia tunnisteita ja kyseisen ryhmän mallien oletustunnisteita.
 
 Luo tunniste ketjua tai kyselyä aloittaessasi kirjoittamalla sen nimi **Tunnisteet**-kenttään ja painamalla Enter.
 

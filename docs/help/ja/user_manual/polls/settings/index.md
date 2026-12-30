@@ -1,10 +1,10 @@
 ---
 title: 設定
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: abb24807ce795439
   delete: c1473203dfdb4fc1
   save-bookmark: 4b1df16fd063bb65
-  save-as-template: fd1bc747c1df3d0c
+  save-as-template: d48690f04ec880c2
   editing-settings-before-voting-opens: 52ec8f6c785d77b2
   step-1-details: e461dec8a13a651f
   poll-settings: 7eb42318deff3cb6
@@ -276,7 +276,7 @@ title_generated: 0d8619aae051ae34
 
 **テンプレートとして保存**を選択すると、アンケートの内容、投票の選択肢、説明、設定を再利用できます。あらかじめ入力されたフォームを確認し、テンプレートの名前とサブタイトルを入力して、**テンプレートを保存**を選択します。グループのメンバーは、新しいアンケートを開始する際にこのテンプレートを選択できるようになります。
 
-グループ管理者はテンプレートを保存できます。グループの権限設定で**メンバーはテンプレートを作成できます**が有効になっている場合は、メンバーも保存できます。詳しくは、[アンケートのテンプレート](/en/user_manual/polls/poll_templates)をご覧ください。
+グループ管理者とモデレーターはテンプレートを保存できます。[メンバーはテンプレートを作成できます](/en/user_manual/groups/settings/permissions#members-can-create-templates)が有効になっている場合は、メンバーも保存できます。詳しくは、[アンケートのテンプレート](/en/user_manual/polls/poll_templates)をご覧ください。
 
 <!-- translation-section: notification-history -->
 

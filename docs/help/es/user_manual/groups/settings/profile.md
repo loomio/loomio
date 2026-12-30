@@ -1,10 +1,10 @@
 ---
-title: Perfil del grupo
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Perfil
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
@@ -17,8 +17,8 @@ generated:
   cover-image-and-logo: 53724d41eeaaf105
   name: 6be9b206ef1e8b76
   handle: 4980bb3c7af9f5be
-title_source: 4932e030e9b908fe
-title_generated: 3fbc443f3614f40b
+title_source: d696a35bdd1883da
+title_generated: 00d551e63dd540fc
 needs_review:
   introduction: check the interface label "**Configuración **" for "**Settings**"
 ---

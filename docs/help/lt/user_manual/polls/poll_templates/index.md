@@ -5,35 +5,35 @@ sections:
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
   edit-a-default-template: '055408064ba78e41'
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
   example-title-details-and-tags: 593ed99e29c34990
   response-options: 6385d94edae805b2
   duration-and-settings: ef808a63ad199637
   manage-the-template-list: c24f258c750fcfed
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
 generated:
   introduction: 0aa01d452e6fb6e6
   create-a-poll-template: 1b5cbbd607a38c0c
   save-a-poll-as-a-template: 61d65fb52d16a940
   start-a-new-template: a4e91d9f3bb64ca2
   edit-a-default-template: 378fb150528dc347
-  configure-the-template: 0fbe502446801b33
+  configure-the-template: 752c03a7a8fb09e6
   template-title-subtitle-and-help: '087a7a9fc78cd8f0'
   voting-method: 57fa820c80202ed0
   example-title-details-and-tags: ddac1525f526e6fd
   response-options: 2c68a9bf5b6ea0c5
   duration-and-settings: 0a5c12abebd29d65
   manage-the-template-list: 83870abafb39adfa
-  who-can-manage-templates: 2ea2bada9c86f2f9
+  who-can-manage-templates: d625286938625693
 title: Apklausų šablonai
 title_source: 114cca246e357304
 title_generated: cdd11f53cf087033
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -88,7 +88,7 @@ Suteik šablonui pavadinimą ir paantraštę, kad būtų aišku, kada jį pasiri
 
 ![Regatos finansavimo siūlymo apklausos šablono forma, kurioje matomas pavadinimas, paantraštė, pagalbos tekstas ir balsavimo būdas](poll_template_new.png)
 
-Atskirose apklausose nustatymas **Priedus gali pridėti tik administratoriai** apriboja naujų failų ir įterptųjų paveikslėlių (įskaitant atsakymuose) pridėjimą tik gijos ir grupės administratoriams. Apklausos esamoje gijoje laikosi tos gijos priedų nustatymo. Šablono pakeitimas turi įtakos tik būsimoms apklausoms.
+Atskirose apklausose nustatymas **Priedus gali pridėti tik administratoriai** apriboja naujų failų ir įterptųjų paveikslėlių (įskaitant atsakymuose ir atsakymuose į juos) pridėjimą tik grupės administratoriams, moderatoriams ir gijos administratoriams. Apklausos esamoje gijoje laikosi tos gijos priedų nustatymo. Šablono pakeitimas turi įtakos tik būsimoms apklausoms.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Skiltyje **Pradėti balsavimą** arba **Nauja apklausa** atidaryk veiksmų meniu
 
 ### Kas gali tvarkyti šablonus
 
-Grupės administratoriai ir moderatoriai gali kurti ir tvarkyti apklausų šablonus savo grupėje, o grupės administratoriai tvarko numatytųjų šablonų matomumą ir eiliškumą. Grupės administratoriai taip pat gali įjungti **Nariai gali kurti šablonus** skiltyje **Grupės nustatymai** → **Leidimai**, kad nariai galėtų kurti šablonus ir tvarkyti savo sukurtus šablonus.
+Grupės administratoriai ir moderatoriai gali kurti ir tvarkyti apklausų šablonus savo grupėje, o grupės administratoriai tvarko numatytųjų šablonų matomumą ir eiliškumą. Grupės administratoriai taip pat gali įjungti [Nariai gali kurti šablonus](/en/user_manual/groups/settings/permissions#members-can-create-templates) skiltyje **Grupės nustatymai** → **Leidimai**, kad nariai galėtų kurti šablonus ir tvarkyti savo sukurtus šablonus.

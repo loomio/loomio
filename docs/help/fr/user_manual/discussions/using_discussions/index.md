@@ -1,10 +1,10 @@
 ---
 title: Utiliser les fils de discussion
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,10 +16,10 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 4f36516c8e5cef17
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  thread-settings-and-display: e61dd99c32d53f96
+  thread-settings-and-display: 0bcb189d028248a4
   pin-or-unpin-a-thread: 1552f7bc52cddac9
   move-a-thread: c4cccf5d107e33c6
   lock-or-unlock-a-thread: a176946bd11047ef
@@ -35,10 +35,10 @@ generated:
   invite-people: 871da0caaf109ad8
   seen-by: fee6e29634d6f963
   notified: 30468cb2328008a8
-  actions: 0ff2eebe1447ba93
+  actions: ae35dbd8775eb71b
   print: 254d43233896d59c
   markdown: ceb2e3454f5735f6
-  thread-settings-and-display: 3b837cb9af321222
+  thread-settings-and-display: 5242e256347b7640
   pin-or-unpin-a-thread: 42468304fa605a0b
   move-a-thread: 29990908a3edba55
   lock-or-unlock-a-thread: f75842f38a37c99a
@@ -150,7 +150,7 @@ Sélectionnez **Inviter des personnes** dans la barre latérale droite pour invi
 
 ## Paramètres du fil
 
-Les administrateurs du fil et les administrateurs du groupe peuvent sélectionner **Paramètres du fil de discussion** pour modifier l’agencement des réponses et définir d’autres options de la discussion.
+Les administrateurs du groupe, les modérateurs et les administrateurs du fil peuvent sélectionner **Paramètres du fil de discussion** pour modifier l’agencement des réponses et définir d’autres options de la discussion.
 
 ![Paramètres du fil avec l’agencement, les limites des sondages, les autorisations relatives aux pièces jointes et la limite de longueur des commentaires](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Lorsque cette option est cochée, personne ne peut démarrer un autre sondage ta
 
 ### Seuls les administrateurs peuvent ajouter des pièces jointes
 
-Activez ce paramètre pour réserver l’ajout de fichiers et d’images intégrées aux administrateurs du fil et aux administrateurs du groupe dans l’ensemble du fil, y compris dans les réponses aux sondages et les réponses par e-mail. Les pièces jointes existantes restent disponibles, et les participants peuvent toujours modifier leur texte ou supprimer des pièces jointes.
+Activez ce paramètre pour réserver l’ajout de fichiers et d’images intégrées aux administrateurs du groupe, aux modérateurs et aux administrateurs du fil dans l’ensemble du fil, y compris dans les réponses aux sondages et les réponses par e-mail. Les pièces jointes existantes restent disponibles, et les participants peuvent toujours modifier leur texte ou supprimer des pièces jointes.
 
 Les modèles de discussion et de sondage peuvent définir ce paramètre pour les nouveaux fils. Consultez [Modèles de discussion](/en/user_manual/discussions/templates) et [Modèles de sondage](/en/user_manual/polls/poll_templates).
 
 ### Limite de longueur des commentaires
 
-Définissez un nombre maximal de caractères par commentaire pour que les réponses restent concises. Laissez le champ vide pour ne pas imposer de limite. La limite s’applique à tout le monde, y compris aux administrateurs du groupe et aux administrateurs du fil.
+Définissez un nombre maximal de caractères par commentaire pour que les réponses restent concises. Laissez le champ vide pour ne pas imposer de limite. La limite s’applique à tout le monde, y compris aux administrateurs du groupe, aux modérateurs et aux administrateurs du fil.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Définissez un nombre maximal de caractères par commentaire pour que les répon
 
 La barre latérale droite liste les actions pour l’ensemble du fil. Vous pouvez également agir sur un ou plusieurs fils depuis n’importe quelle liste **Fils** en sélectionnant l’avatar de l’auteur d’un fil (ou l’icône de sondage) pour afficher les cases à cocher et la barre d’actions par lot. Sélectionner tous les fils de la page vous permet d’étendre la sélection à tous les fils correspondant aux filtres actuels, et la plupart des actions proposent un bouton **Annuler** dans le message de confirmation.
 
-Les actions affichées dépendent de vos permissions. Les administrateurs du groupe peuvent gérer les fils, et les paramètres du groupe peuvent autoriser les membres à effectuer certaines actions de gestion. Consultez les [Permissions du groupe](/en/user_manual/groups/settings/permissions).
+Les actions affichées dépendent de votre rôle et de vos permissions. Les administrateurs du groupe, les modérateurs et les administrateurs du fil peuvent gérer les fils, et les paramètres du groupe déterminent ce que les membres peuvent modifier ou taguer. Consultez [Rôles du groupe](/en/user_manual/groups/roles) et [Permissions du groupe](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

@@ -1,8 +1,8 @@
 ---
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   template-tags: 3ddcc6c204aa843f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
@@ -11,8 +11,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: 8bad124c598ca975
-  apply-tags: 415a4abb6f88ad67
-  create-tags: 2a70f72a1b731786
+  apply-tags: 85250b309ae72976
+  create-tags: bcd07c8343b48426
   template-tags: 6d737bca03ef08b3
   edit-tags: 9bad7408f4a62a5f
   edit-tag-in-thread-or-poll: bf862cd297ba5ccc
@@ -22,11 +22,11 @@ generated:
 title: Kategori tags
 title_source: c86f6830bf302394
 title_generated: 84692c834c74333c
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -45,7 +45,7 @@ På **Alle grupper** eller en gruppeside skal du vælge **Tags** over listen med
 
 ## Anvend tags
 
-Du kan tilføje tags til dine egne diskussioner, afstemninger, konklusioner og kommentarer. Gruppeadmins, trådadmins og personer med tilladelse til at redigere diskussionens kontekst kan tilføje tags til alle elementer i en ulåst tråd. I direkte tråde kan alle deltagere tilføje tags til alle elementer.
+Du kan tilføje tags til dine egne diskussioner, afstemninger, konklusioner og kommentarer. Gruppeadmins, moderatorer, trådadmins og personer med tilladelse til at redigere diskussionens kontekst kan tilføje tags til alle elementer i en ulåst tråd. I direkte tråde kan alle deltagere tilføje tags til alle elementer.
 
 Når du starter en tråd eller afstemning, skal du vælge feltet **Tags** og vælge et eller flere tags. Begynd at skrive for at filtrere listen. Vælg et tag igen, eller vælg **×** på tagget for at fjerne det.
 
@@ -56,8 +56,8 @@ Når du starter en tråd eller afstemning, skal du vælge feltet **Tags** og væ
 Hvem der kan oprette tags, afhænger af roller og tilladelser i gruppen:
 
 - **Hovedgruppens admins** kan altid oprette tags til hovedgruppen og dens undergrupper.
-- **Undergruppens admins** kan oprette tags, når de tilføjer tags til indhold i deres undergruppe.
-- **Gruppemedlemmer**, der kan tilføje tags til indhold, kan også oprette tags, når **Medlemmer kan oprette tags** er slået til (slået til som standard). Hvis en gruppeadmin slår indstillingen fra, kan medlemmer kun bruge organisationens eksisterende tags og standardtags fra skabeloner i den gruppe.
+- **Undergruppens admins og moderatorer** kan oprette tags, når de tilføjer tags til indhold i deres gruppe.
+- **Gruppemedlemmer**, der kan tilføje tags til indhold, kan også oprette tags, når [Medlemmer kan oprette tags](/en/user_manual/groups/settings/permissions#members-can-create-tags) er slået til (slået til som standard). Hvis en gruppeadmin slår indstillingen fra, kan medlemmer kun bruge organisationens eksisterende tags og standardtags fra skabeloner i den gruppe.
 
 For at oprette et tag, mens du starter en tråd eller afstemning, skal du skrive navnet i feltet **Tags** og trykke på Enter.
 

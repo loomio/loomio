@@ -1,10 +1,10 @@
 ---
 title: Налаштування
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: 8fb5e05ef07a34c1
   delete: 00f1ecf58d83b52f
   save-bookmark: 6ca59c40fe994ea6
-  save-as-template: b5d8ebb769224e82
+  save-as-template: 9d92aa74606dd1b2
   editing-settings-before-voting-opens: 8e4b4396f9b01468
   step-1-details: c966753af1c6e30b
   poll-settings: e94df8e8733a158c
@@ -276,7 +276,7 @@ title_generated: 16e671aa4e14998b
 
 Виберіть **Зберегти як шаблон**, щоб повторно використати вміст опитування, варіанти для голосування, пояснення та налаштування. Перегляньте попередньо заповнену форму, додайте назву й підзаголовок шаблону та виберіть **Зберегти шаблон**. Після цього учасники групи зможуть вибирати його під час створення нового опитування.
 
-Адміністратори групи можуть зберігати шаблони. Учасники також можуть зберігати їх, якщо в налаштуваннях дозволів групи ввімкнено **Учасники можуть створювати шаблони**. Докладніше див. у розділі [Шаблони опитувань](/en/user_manual/polls/poll_templates).
+Адміністратори групи та модератори можуть зберігати шаблони. Учасники також можуть зберігати їх, якщо ввімкнено [Учасники можуть створювати шаблони](/en/user_manual/groups/settings/permissions#members-can-create-templates). Докладніше див. у розділі [Шаблони опитувань](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

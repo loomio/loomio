@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: ed6e0639c3b4c539
+  introduction: 21658824cb5834bf
 title: Moure elements entre fils
 title_source: d5f8d27c1ae21eb0
 title_generated: 85a89af8c48edb97
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -19,7 +19,7 @@ translated:
 
 Mou comentaris o enquestes quan una conversa pertany a un altre fil, quan una discussió es divideix en temes separats o quan vols combinar fils relacionats.
 
-Els admins del grup poden moure elements. Els membres també poden moure elements quan l'opció **Els membres poden gestionar debats i comentaris** està activada a [Permisos del grup](/en/user_manual/groups/settings/permissions).
+Els admins del grup, els moderadors i els [admins del fil](/en/user_manual/groups/roles#thread-admin) poden moure elements entre els fils que administren. Consulta [Rols del grup](/en/user_manual/groups/roles).
 
 1. Obre el menú de tres punts (**⋯**) d'un element i selecciona **Mou l'element**.
 

@@ -4,7 +4,8 @@
 
 The **Members** tab on your group page is where you view and search the member directory, invite new people, review join requests, and manage membership.
 
-- **[Roles and permissions](/en/user_manual/groups/settings/permissions):** Select one or more members on the **Members** tab and use **Role** to assign **Admin**, **Moderator**, or **Member**, and compare what each role can do.
+- **[Group roles](/en/user_manual/groups/roles):** Select one or more members on the **Members** tab and use **Role** to assign **Admin**, **Moderator**, or **Member**, and compare what each role can do.
+- **[Group permissions](/en/user_manual/groups/settings/permissions):** Control who can invite members, review join requests, and create or manage group content.
 - **[Delegated voters](/en/user_manual/groups/delegated_voters):** Mark members as delegates so they can be invited as a voting audience.
 - **[Weighted voting](/en/user_manual/polls/weighted_voting):** Use **Edit vote weights** to set default vote weights for members.
 
@@ -65,7 +66,7 @@ Under [Group privacy](/en/user_manual/groups/settings/privacy#how-people-join), 
 
 ### Review membership requests
 
-Group admins and members with permission to add members can review requests under **Membership requests** on the **Members** tab. Select one or more pending requests to open the action toolbar (or use the select button above the list).
+Group admins—and moderators or members allowed under [Who can invite members and approve requests](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)—can review requests under **Membership requests** on the **Members** tab. Select one or more pending requests to open the action toolbar (or use the select button above the list).
 
 ![Membership requests panel highlighting the Approve, Decline, and Ignore toolbar](group_review_request_to_join.png)
 
@@ -127,7 +128,7 @@ You can also search for members by email address on the **Members** tab to find 
 
 ## Removing members
 
-Group admins can remove anyone from the group. Moderators who have permission to invite members and approve join requests can also remove regular members and cancel pending invitations, but only group admins can remove group admins or moderators.
+Group admins can remove anyone from the group. Moderators who have permission under [Who can invite members and approve requests](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) can also remove regular members and cancel pending invitations, but only group admins can remove group admins or moderators.
 
 To remove one or more people, select their avatars on the **Members** tab and choose **Remove**. In a parent group with subgroups, you can also select accepted members and choose **Add to subgroup** to add them to a subgroup together.
 

@@ -11,7 +11,7 @@ sections:
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   managing-polls: ba0aa9f0f1421ef5
   edit-poll: c3ad4afdb94744ec
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   notification-history: d74b1b46e1d493c9
   export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
@@ -37,7 +37,7 @@ generated:
   editing-settings-before-voting-opens: aa36e520a0b46236
   managing-polls: 8a6e66f7aaba1c6d
   edit-poll: b1d5cf38f56de579
-  save-as-template: b896afe6266623f6
+  save-as-template: 3e0e6b6989050141
   notification-history: 2736827a1ea7c0e2
   export-poll: 7b4b40d7ceec97ed
   print: d35bccfa0f4cb400
@@ -56,8 +56,8 @@ title_source: 74a883a037bc227f
 title_generated: e3cb9a92bc7a8184
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -276,7 +276,7 @@ Pasirink **Redaguoti** (veiksmų juostoje juodraštinėse apklausose arba trijų
 
 Pasirink **Išsaugoti kaip šabloną**, kad galėtum pakartotinai naudoti apklausos turinį, balsavimo parinktis, paaiškinimus ir nustatymus. Peržiūrėk iš anksto užpildytą formą, suteik šablonui pavadinimą ir paantraštę, tada pasirink **Išsaugoti šabloną**. Grupės nariai galės jį pasirinkti kurdami naują apklausą.
 
-Grupės administratoriai gali išsaugoti šablonus. Nariai taip pat gali juos išsaugoti, kai grupės leidimuose įjungta parinktis **Nariai gali kurti šablonus**. Išsamesnės informacijos ieškok puslapyje [Apklausų šablonai](/en/user_manual/polls/poll_templates).
+Grupės administratoriai ir moderatoriai gali išsaugoti šablonus. Nariai taip pat gali juos išsaugoti, kai įjungta parinktis [Nariai gali kurti šablonus](/en/user_manual/groups/settings/permissions#members-can-create-templates). Išsamesnės informacijos ieškok puslapyje [Apklausų šablonai](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

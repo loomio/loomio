@@ -1,10 +1,10 @@
 ---
 title: Commenti
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 504aadaa3c5e1f27
   reading-comments: f33abb36b7435984
@@ -29,10 +29,10 @@ generated:
   translating-comments: d69ffeb1052f0435
   comment-actions: e29515ffd545ebca
   add-a-comment-to-jump-to: 34ae79fe5e238c20
-  edit-a-comment-and-view-changes: 45f2306ae98b89ea
+  edit-a-comment-and-view-changes: 3496787ca2954d6e
   copy-a-comment-link: b153e2a460ba4f1f
   view-notification-history: 55f9e064cb193910
-  discard-restore-or-delete-a-comment: 3e7577b47b7d8142
+  discard-restore-or-delete-a-comment: 4f72d30d2b95f8c2
 title_source: 355f79f29d7d3c2d
 title_generated: b8f128c97fcde65d
 ---
@@ -128,8 +128,8 @@ Seleziona **Rimuovi dalla sequenza temporale** per rimuovere l'elemento da **Vai
 
 Puoi modificare un commento quando:
 
-- lo hai scritto tu e il gruppo consente ai membri di modificare i propri commenti; oppure
-- sei un amministratore del gruppo e l'opzione **Gli amministratori possono modificare i commenti dei membri** è abilitata in [Permessi del gruppo](/en/user_manual/groups/settings/permissions).
+- lo hai scritto tu e [I membri possono modificare i propri commenti](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) è abilitata; oppure
+- sei un amministratore del gruppo, un moderatore o un amministratore della conversazione e [Gli amministratori possono modificare i commenti dei membri](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) è abilitata.
 
 Seleziona **Modifica** sotto un commento per aggiornarlo. Sotto i commenti modificati appare il collegamento **Modificato**; seleziona **Modificato** per vedere la cronologia delle revisioni. Il testo rimosso è evidenziato in rosso e quello aggiunto in verde. Loomio registra chi ha effettuato ogni modifica e quando.
 
@@ -153,7 +153,7 @@ Apri il menu con i tre puntini (**⋯**) accanto a un commento e seleziona **Cro
 
 ### Rimuovere, ripristinare o cancellare un commento
 
-Rimuovere un commento ne nasconde il contenuto nella conversazione, lasciando un segnaposto che permette di ripristinarlo in seguito. Puoi rimuovere i tuoi commenti dal menu con i tre puntini (**⋯**) selezionando **Elimina**. Gli amministratori del gruppo possono rimuovere qualsiasi commento.
+Rimuovere un commento ne nasconde il contenuto nella conversazione, lasciando un segnaposto che permette di ripristinarlo in seguito. Puoi rimuovere i tuoi commenti dal menu con i tre puntini (**⋯**) selezionando **Elimina**. Gli amministratori del gruppo, i moderatori e gli amministratori della conversazione possono rimuovere qualsiasi commento.
 
 **Ripristinare un commento**
 
@@ -163,6 +163,6 @@ Un commento rimosso appare come **Quesito rimosso**. Apri il relativo menu con i
 
 Cancellare un commento lo elimina definitivamente e l'operazione non può essere annullata.
 
-Gli amministratori del gruppo possono cancellare qualsiasi commento rimosso. I membri possono cancellare definitivamente i propri commenti rimossi quando l'opzione **I membri possono cancellare i propri commenti** è abilitata nelle [Autorizzazioni del gruppo](/en/user_manual/groups/settings/permissions).
+Gli amministratori del gruppo, i moderatori e gli amministratori della conversazione possono cancellare definitivamente qualsiasi commento rimosso che non abbia risposte. I membri possono cancellare definitivamente i propri commenti rimossi quando [I membri possono cancellare i propri commenti](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) è abilitata.
 
 Apri il menu con i tre puntini (**⋯**) su una voce **Quesito rimosso**, seleziona **Cancella** e conferma la cancellazione definitiva.

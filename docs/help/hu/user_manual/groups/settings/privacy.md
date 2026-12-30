@@ -1,10 +1,10 @@
 ---
-title: Csoport adatvédelme
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Adatvédelem
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
@@ -23,8 +23,8 @@ generated:
   how-people-join: a614447f0442023d
   group-directory: f49d5685cf2bb3eb
   visible-to-parent-group: c306b4bac9127b0f
-title_source: 8b4497d54a7fcd97
-title_generated: d40af6560297b51f
+title_source: 54a57c3147c49f33
+title_generated: ea2f113c76e353a2
 ---
 
 <!-- translation-section: introduction -->

@@ -1,10 +1,10 @@
 ---
-title: Confidentialité du groupe
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Confidentialité
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
@@ -23,8 +23,8 @@ generated:
   how-people-join: fad2cc9955f905a1
   group-directory: 7bf450758a066de4
   visible-to-parent-group: 721cc5ee30ba5582
-title_source: 8b4497d54a7fcd97
-title_generated: 6dafc8743c5051eb
+title_source: 54a57c3147c49f33
+title_generated: f19bb4113dafe7cf
 ---
 
 <!-- translation-section: introduction -->

@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: 82ae4feabf9b3aa5
+  introduction: 1f2dc456e87059b7
 title: Üksuste teisaldamine lõimede vahel
 title_source: d5f8d27c1ae21eb0
 title_generated: '033126873e97ed60'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -19,7 +19,7 @@ translated:
 
 Teisalda kommentaare või hääletusi, kui vestlus kuulub teise lõime, kui üks arutelu jaguneb eraldi teemadeks või kui soovid omavahel seotud lõimed ühendada.
 
-Grupi administraatorid saavad üksusi teisaldada. Liikmed saavad samuti üksusi teisaldada, kui [grupi õigustes](/en/user_manual/groups/settings/permissions) on lubatud **Liikmed saavad hallata arutelusid ja kommentaare**.
+Grupi administraatorid, moderaatorid ja [lõime administraatorid](/en/user_manual/groups/roles#thread-admin) saavad teisaldada üksusi nende hallatavate lõimede vahel. Vaata [Grupi rollid](/en/user_manual/groups/roles).
 
 1. Ava üksuse kolme punkti menüü (**⋯**) ja vali **Teisalda üksus**.
 

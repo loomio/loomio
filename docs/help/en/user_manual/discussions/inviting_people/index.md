@@ -67,7 +67,7 @@ Guests can read the thread, including earlier comments, and post comments and re
 
 Guests automatically receive a vote in open polls configured to issue votes to new thread members. For other polls, add them separately through [Manage voters](/en/user_manual/polls/manage_voters).
 
-Group admins can invite guests when the group's plan supports guest access. Group members can also invite guests if the group allows it. See [Group permissions](/en/user_manual/groups/settings/permissions).
+Group admins and moderators can invite guests when the group's plan supports guest access. Group members can also invite guests when [Members can invite guests](/en/user_manual/groups/settings/permissions#members-can-invite-guests) is enabled.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -85,4 +85,4 @@ Open **Notified** in the thread sidebar to see who was notified and whether each
 
 Use **Find or invite people** to filter the list of current thread members. Clear the field to show the full list again, and use the page controls for longer lists. Selecting recipients temporarily replaces the member list with the invitation message until you send or clear the selection.
 
-Thread admins and group admins can remove a guest by opening the three-dot menu (**⋯**) beside their name and selecting **Remove from discussion**. Group members keep access through their group membership.
+Group admins, moderators, and thread admins can remove a guest by opening the three-dot menu (**⋯**) beside their name and selecting **Remove from discussion**. Group members keep access through their group membership.

@@ -1,7 +1,7 @@
 ---
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -10,14 +10,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: dea29adc466a4d3d
-  removing-members: f866c0946fcb99e6
+  introduction: e3527ac0a91bb6d6
+  removing-members: 7c1deef2b0df0254
   leaving-group: abbb2ff34c156eb2
   set-title: 2464fd92a44dbea1
   member-email-addresses: 3c1df4571c808158
@@ -26,19 +26,19 @@ generated:
   invite-people-to-subgroups: 7bfa43b9db85522c
   share-a-link-to-your-group: 470df9cf2034180f
   request-to-join-group: b03edb3ccb43c2ed
-  review-membership-requests: 7666cd47133f5d91
+  review-membership-requests: c5024e64ac26be17
   managing-invitations: 9bc97fd0f644d9ec
   invitation-notification-history: ecae702260b7cad9
   re-send-invitations: d465801097634cc1
   cancelling-invitations: 1ebd14dcc4ffc340
-title: Nariai
-title_source: 1044a4c056d0d685
-title_generated: 84cc00231a25579a
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Narių kvietimas ir valdymas
+title_source: cd83b406c47bdccf
+title_generated: 0a4424e134da80f2
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ translated:
 
 Grupės puslapio skirtuke **Nariai** gali peržiūrėti narių sąrašą ir jame ieškoti, kviesti naujus žmones, peržiūrėti prašymus prisijungti bei valdyti narystę.
 
-- **[Vaidmenys ir leidimai](/en/user_manual/groups/settings/permissions):** Pasirink vieną ar kelis narius skirtuke **Nariai**, naudok **Vaidmuo**, kad priskirtum **Administratorius**, **Moderatorius** arba **Narys**, ir palygink, ką gali daryti kiekvienas vaidmuo.
+- **[Grupės vaidmenys](/en/user_manual/groups/roles):** Pasirink vieną ar kelis narius skirtuke **Nariai**, naudok **Vaidmuo**, kad priskirtum **Administratorius**, **Moderatorius** arba **Narys**, ir palygink, ką gali daryti kiekvienas vaidmuo.
+- **[Grupės leidimai](/en/user_manual/groups/settings/permissions):** Valdyk, kas gali kviesti narius, peržiūrėti prašymus prisijungti ir kurti ar valdyti grupės turinį.
 - **[Deleguoti balsuotojai](/en/user_manual/groups/delegated_voters):** Pažymėk narius kaip delegatus, kad juos būtų galima pakviesti kaip balsavimo auditoriją.
 - **[Svertinis balsavimas](/en/user_manual/polls/weighted_voting):** Naudok **Redaguoti balsų svorius**, kad nustatytum numatytuosius narių balsų svorius.
 
@@ -108,7 +109,7 @@ Skiltyje [Grupės privatumas](/en/user_manual/groups/settings/privacy#how-people
 
 ### Prašymų prisijungti peržiūra
 
-Grupės administratoriai ir nariai, turintys leidimą pridėti narius, gali peržiūrėti prašymus skiltyje **Prašymai prisijungti** skirtuke **Nariai**. Pasirink vieną ar kelis laukiančius prašymus, kad atidarytum veiksmų juostą (arba naudok pasirinkimo mygtuką virš sąrašo).
+Grupės administratoriai – taip pat moderatoriai ar nariai, kuriems tai leidžiama pagal [Kas gali kviesti narius ir tvirtinti prašymus](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – gali peržiūrėti prašymus skiltyje **Prašymai prisijungti** skirtuke **Nariai**. Pasirink vieną ar kelis laukiančius prašymus, kad atidarytum veiksmų juostą (arba naudok pasirinkimo mygtuką virš sąrašo).
 
 ![Prašymų prisijungti skydelis, kuriame paryškinta veiksmų juosta su parinktimis „Patvirtinti“, „Atmesti“ ir „Ignoruoti“](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ Taip pat gali ieškoti narių pagal el. pašto adresą skirtuke **Nariai**, kad 
 
 ## Narių šalinimas
 
-Grupės administratoriai gali pašalinti iš grupės bet ką. Moderatoriai, turintys leidimą kviesti narius ir tvirtinti prisijungimo užklausas, taip pat gali pašalinti paprastus narius ir atšaukti laukiančius kvietimus, tačiau tik grupės administratoriai gali pašalinti grupės administratorius ar moderatorius.
+Grupės administratoriai gali pašalinti iš grupės bet ką. Moderatoriai, turintys leidimą pagal [Kas gali kviesti narius ir tvirtinti prašymus](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests), taip pat gali pašalinti paprastus narius ir atšaukti laukiančius kvietimus, tačiau tik grupės administratoriai gali pašalinti grupės administratorius ar moderatorius.
 
 Kad pašalintum vieną ar kelis žmones, pasirink jų avatarus skirtuke **Nariai** ir pasirink **Pašalinti**. Pagrindinėje grupėje su pogrupiais taip pat gali pasirinkti priimtus narius ir pasirinkti **Pridėti į pogrupį**, kad pridėtum juos į pogrupį kartu.
 

@@ -1,31 +1,31 @@
 ---
 title: Subgrupos
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 5f5ccdd7247b9c65
-  add-a-subgroup: 9fa683ba5beeddef
+  add-a-subgroup: 1a0a5677afdbd9d9
   subgroup-settings: cfb7850bde221463
   privacy: f3a52f3a13e5350c
-  permissions: ef00486a0545d0f0
+  permissions: e4289e998a0b21d8
   find-subgroups: 9aa73e2638eefc70
   invite-to-a-subgroup: 285f7df5090c35af
   simultaneously-invite-people-to-subgroups-and-parent-group: e9b051d9b07dde99
-  administer-a-subgroup: 351ec42ca31ace45
+  administer-a-subgroup: 8fe832c7eb876e1c
   delete-a-subgroup: 207dbb02102fb0a2
 title_source: 9f81e728f70cae3e
 title_generated: d54ff4541651eb81
@@ -46,13 +46,13 @@ Los subgrupos funcionan como los grupos habituales y tienen la mayoría de las m
 ## Añadir un subgrupo
 
 >[!Note]
->Los [ajustes de permisos](/en/user_manual/groups/settings/permissions) del grupo principal determinan quién puede añadir subgrupos. De forma predeterminada, solo los admins del grupo pueden crear subgrupos.
+>Los [ajustes de permisos](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) del grupo principal determinan quién puede añadir subgrupos. De forma predeterminada, solo los admins del grupo principal pueden crear subgrupos.
 
 Para crear un subgrupo, abre la página de tu grupo principal, selecciona **Nuevo subgrupo** en la barra lateral, introduce un nombre, elige un ajuste de privacidad y selecciona **Crear subgrupos**.
 
 ![Formulario de nuevo subgrupo para el equipo de regatas y seguridad](subgroups_new.png)
 
-Cuando el subgrupo esté listo, [invita a personas](/en/user_manual/groups/member_management) a unirse. Puedes cambiar el [perfil](/en/user_manual/groups/settings/profile), la [privacidad](/en/user_manual/groups/settings/privacy) y los [roles y permisos](/en/user_manual/groups/settings/permissions) del subgrupo desde **Configuración** en la página del subgrupo.
+Cuando el subgrupo esté listo, [invita a personas](/en/user_manual/groups/member_management) a unirse. Puedes cambiar el [perfil](/en/user_manual/groups/settings/profile), la [privacidad](/en/user_manual/groups/settings/privacy) y los [permisos](/en/user_manual/groups/settings/permissions) del subgrupo desde **Configuración** en la página del subgrupo, y asignar [roles](/en/user_manual/groups/roles) en su pestaña **Integrantes**.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -70,7 +70,7 @@ Cuando el grupo principal es privado, los subgrupos solo pueden ser **Visible pa
 
 ### Permisos
 
-Activa **Los miembros del grupo principal pueden ver los hilos privados** en **Permisos** para permitir que los miembros del grupo principal lean los hilos del subgrupo sin unirse. Estas personas no obtienen el derecho a votar ni pasan a ser miembros del subgrupo.
+Activa [Los miembros del grupo principal pueden ver los hilos privados](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads) en **Permisos** para permitir que los miembros del grupo principal lean los hilos del subgrupo sin unirse. Estas personas no obtienen el derecho a votar ni pasan a ser miembros del subgrupo.
 
 ![Opción que permite a los miembros del grupo principal ver los hilos privados del subgrupo](subgroups_private_threads_settings.png)
 
@@ -102,7 +102,7 @@ Cuando selecciones **Invitar** en la pestaña **Integrantes** de tu grupo princi
 
 Los subgrupos pueden tener admins del grupo propios, distintos de los admins del grupo principal.
 
-Un admin del grupo principal puede unirse a cualquier subgrupo que no sea secreto y asignarse el rol de admin de ese subgrupo. Selecciona **Unirse al grupo** en la página del subgrupo, luego abre el menú de acciones junto a tu nombre en su pestaña **Integrantes** y selecciona **Admin**.
+Un admin del grupo principal puede unirse a cualquier subgrupo que no sea secreto y asignarse el rol de admin de ese subgrupo. Selecciona **Unirse al grupo** en la página del subgrupo, luego selecciona tu avatar en su pestaña **Integrantes** y elige **Rol → Admin**.
 
 >[!Note]
 >Esto no se aplica a los [subgrupos **Secreto**](#privacy).

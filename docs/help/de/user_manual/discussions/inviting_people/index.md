@@ -5,25 +5,25 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 9423de0e5b325812
   open-invite-people: cda7cd3cbd2e053b
   choose-an-audience: 8d976ef8c0be4b1f
   check-your-recipients: e855a73dc92b8a95
   invite-by-name-or-email: 8e5404794bdc8564
-  guest-access: bb26f8a584f58f53
+  guest-access: 95fd2b7f8e1bc4bd
   send-invitations-and-notifications: 2aaa8a791273ddec
-  manage-thread-members: bce79b66c61d6595
+  manage-thread-members: 998c92a34e21e2a5
 title: Leute einladen
 title_source: b926eb8921d85971
 title_generated: 3e0831d8f76bf916
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ Gäste können den Thread einschließlich früherer Kommentare lesen und Komment
 
 Gäste erhalten automatisch eine Stimme in offenen Abstimmungen, die Stimmen an neue Thread-Mitglieder vergeben. Füge sie bei anderen Abstimmungen separat über [Abstimmende verwalten](/en/user_manual/polls/manage_voters) hinzu.
 
-Gruppen-Admins können Gäste einladen, wenn der Tarif der Gruppe Gastzugang unterstützt. Gruppenmitglieder können ebenfalls Gäste einladen, wenn die Gruppe dies erlaubt. Siehe [Gruppenberechtigungen](/en/user_manual/groups/settings/permissions).
+Gruppen-Admins und Moderatoren können Gäste einladen, wenn der Tarif der Gruppe Gastzugang unterstützt. Gruppenmitglieder können ebenfalls Gäste einladen, wenn [Mitglieder können Gäste einladen](/en/user_manual/groups/settings/permissions#members-can-invite-guests) aktiviert ist.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Die Empfangenden erhalten eine Benachrichtigung in Loomio. Ob sie auch eine E-Ma
 
 Nutze **Finde oder lade Leute ein**, um die Liste der aktuellen Thread-Mitglieder zu filtern. Leere das Feld, um wieder die vollständige Liste anzuzeigen, und nutze bei längeren Listen die Seitennavigation. Wenn du Empfangende auswählst, wird die Mitgliederliste vorübergehend durch die Einladungsnachricht ersetzt, bis du die Einladung sendest oder die Auswahl aufhebst.
 
-Thread-Admins und Gruppen-Admins können einen Gast entfernen, indem sie das Dreipunktmenü (**⋯**) neben dessen Namen öffnen und **Aus der Diskussion entfernen** wählen. Gruppenmitglieder behalten ihren Zugang über ihre Gruppenmitgliedschaft.
+Gruppen-Admins, Moderatoren und Thread-Admins können einen Gast entfernen, indem sie das Dreipunktmenü (**⋯**) neben dessen Namen öffnen und **Aus der Diskussion entfernen** wählen. Gruppenmitglieder behalten ihren Zugang über ihre Gruppenmitgliedschaft.

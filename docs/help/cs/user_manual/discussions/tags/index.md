@@ -1,8 +1,8 @@
 ---
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   template-tags: 3ddcc6c204aa843f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
@@ -11,8 +11,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: 130ba5ed773d98f4
-  apply-tags: a312a0ab3d98661a
-  create-tags: cd58c74f491f9490
+  apply-tags: 9fef2b1adc801bb4
+  create-tags: acafdaeda67a3f9e
   template-tags: 5d8fd9a846d46bba
   edit-tags: a82d8e2437e40abb
   edit-tag-in-thread-or-poll: f8fa08c6b4010a29
@@ -22,11 +22,11 @@ generated:
 title: Štítky kategorií
 title_source: c86f6830bf302394
 title_generated: 78c99ac1127af386
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -45,7 +45,7 @@ Na stránce **Všechny skupiny** nebo na stránce skupiny vyber **Štítky** nad
 
 ## Použití štítků
 
-Štítky můžeš přidávat ke svým diskusím, anketám, závěrům a komentářům. Správci skupiny, správci vlákna a lidé s oprávněním upravovat kontext diskuse mohou přidávat štítky k libovolné položce v neuzamčeném vlákně. V přímých vláknech mohou všichni účastníci přidávat štítky k libovolné položce.
+Štítky můžeš přidávat ke svým diskusím, anketám, závěrům a komentářům. Správci skupiny, moderátoři, správci vlákna a lidé s oprávněním upravovat kontext diskuse mohou přidávat štítky k libovolné položce v neuzamčeném vlákně. V přímých vláknech mohou všichni účastníci přidávat štítky k libovolné položce.
 
 Při vytváření vlákna nebo ankety vyber pole **Štítky** a zvol jeden nebo více štítků. Začni psát a seznam se vyfiltruje. Štítek odebereš jeho opětovným výběrem nebo výběrem **×** na štítku.
 
@@ -56,8 +56,8 @@ Při vytváření vlákna nebo ankety vyber pole **Štítky** a zvol jeden nebo 
 Možnost vytvářet štítky závisí na rolích a oprávněních ve skupině:
 
 - **Správci nadřazené skupiny** mohou vždy vytvářet štítky pro nadřazenou skupinu a její podskupiny.
-- **Správci podskupiny** mohou vytvářet štítky při označování obsahu ve své podskupině.
-- **Členové skupiny**, kteří mohou přidávat štítky k obsahu, mohou také vytvářet štítky, pokud je zapnutá možnost **Členové mohou vytvářet štítky** (ve výchozím nastavení je zapnutá). Pokud ji správce skupiny vypne, členové mohou používat pouze stávající štítky organizace a výchozí štítky ze šablon v dané skupině.
+- **Správci podskupiny a moderátoři** mohou vytvářet štítky při označování obsahu ve své skupině.
+- **Členové skupiny**, kteří mohou přidávat štítky k obsahu, mohou také vytvářet štítky, pokud je zapnutá možnost [Členové mohou vytvářet štítky](/en/user_manual/groups/settings/permissions#members-can-create-tags) (ve výchozím nastavení je zapnutá). Pokud ji správce skupiny vypne, členové mohou používat pouze stávající štítky organizace a výchozí štítky ze šablon v dané skupině.
 
 Nový štítek při vytváření vlákna nebo ankety vytvoříš zadáním jeho názvu do pole **Štítky** a stisknutím klávesy Enter.
 

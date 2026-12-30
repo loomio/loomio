@@ -1,13 +1,13 @@
 ---
-title: חברים
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: הזמנה וניהול חברים
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -16,14 +16,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: dfe5daa20a676f70
-  removing-members: f9fd7205d030af23
+  introduction: 2b469a3fae45f6be
+  removing-members: 27dae82e827e9208
   leaving-group: 5ef182db978c840b
   set-title: 6dcd547db281a0c5
   member-email-addresses: 0da62af6354d3e78
@@ -32,13 +32,13 @@ generated:
   invite-people-to-subgroups: '0911eb5643815e92'
   share-a-link-to-your-group: 2dde3ae08ce73d4d
   request-to-join-group: c94cf8c23458cc92
-  review-membership-requests: aa6cdae58e8a3c4e
+  review-membership-requests: 627607a419849216
   managing-invitations: 99aa42e24dfdec80
   invitation-notification-history: a0186cdea80cfa89
   re-send-invitations: c58b93dd306b7d23
   cancelling-invitations: 9003932408189da4
-title_source: 1044a4c056d0d685
-title_generated: 976333315b50ce48
+title_source: cd83b406c47bdccf
+title_generated: 80b0c08834b2fa09
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ title_generated: 976333315b50ce48
 
 בלשונית **חברים** בדף הקבוצה ניתן לצפות ברשימת החברים ולחפש בה, להזמין אנשים חדשים, לבחון בקשות הצטרפות ולנהל את החברות בקבוצה.
 
-- **[תפקידים והרשאות](/en/user_manual/groups/settings/permissions):** יש לבחור חבר אחד או יותר בלשונית **חברים** ולהשתמש באפשרות **תפקיד** כדי להקצות **מנהל**, **מודרטור** או **חבר**, ולהשוות בין הפעולות שכל תפקיד יכול לבצע.
+- **[תפקידי קבוצה](/en/user_manual/groups/roles):** יש לבחור חבר אחד או יותר בלשונית **חברים** ולהשתמש באפשרות **תפקיד** כדי להקצות **מנהל**, **מודרטור** או **חבר**, ולהשוות בין הפעולות שכל תפקיד יכול לבצע.
+- **[הרשאות קבוצה](/en/user_manual/groups/settings/permissions):** שליטה במי יכול להזמין חברים, לבחון בקשות הצטרפות וליצור או לנהל תוכן בקבוצה.
 - **[מצביעים מיופי כוח](/en/user_manual/groups/delegated_voters):** סימון חברים כנציגים כדי שניתן יהיה להזמין אותם כקהל מצביעים.
 - **[הצבעה משוקללת](/en/user_manual/polls/weighted_voting):** שימוש באפשרות **עריכת משקלי קולות** כדי להגדיר משקלי הצבעה ברירת מחדל עבור חברים.
 
@@ -108,7 +109,7 @@ title_generated: 976333315b50ce48
 
 ### בחינת בקשות הצטרפות
 
-מנהלי קבוצה וחברים בעלי הרשאה להוסיף חברים יכולים לבחון בקשות תחת **בקשות הצטרפות** בלשונית **חברים**. יש לבחור בקשה ממתינה אחת או יותר כדי לפתוח את סרגל הפעולות (או להשתמש בכפתור הבחירה שמעל הרשימה).
+מנהלי קבוצה — וכן מודרטורים או חברים המורשים תחת [מי יכול להזמין חברים ולאשר בקשות](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — יכולים לבחון בקשות תחת **בקשות הצטרפות** בלשונית **חברים**. יש לבחור בקשה ממתינה אחת או יותר כדי לפתוח את סרגל הפעולות (או להשתמש בכפתור הבחירה שמעל הרשימה).
 
 ![חלונית בקשות הצטרפות המדגישה את סרגל הפעולות אישור, דחייה והתעלמות](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ title_generated: 976333315b50ce48
 
 ## הסרת חברים
 
-מנהלי קבוצה יכולים להסיר כל אדם מהקבוצה. מודרטורים בעלי הרשאה להזמין חברים ולאשר בקשות הצטרפות יכולים גם הם להסיר חברים רגילים ולבטל הזמנות ממתינות, אך רק מנהלי קבוצה יכולים להסיר מנהלי קבוצה או מודרטורים.
+מנהלי קבוצה יכולים להסיר כל אדם מהקבוצה. מודרטורים בעלי הרשאה תחת [מי יכול להזמין חברים ולאשר בקשות](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) יכולים גם הם להסיר חברים רגילים ולבטל הזמנות ממתינות, אך רק מנהלי קבוצה יכולים להסיר מנהלי קבוצה או מודרטורים.
 
 כדי להסיר אדם אחד או יותר, יש לבחור בתמונות הפרופיל שלהם בלשונית **חברים** ולבחור באפשרות **הסרה**. בקבוצת אם הכוללת תת־קבוצות, ניתן גם לבחור חברים שאושרו ולבחור באפשרות **הוספה לתת־קבוצה** כדי להוסיף אותם לתת־קבוצה יחד.
 

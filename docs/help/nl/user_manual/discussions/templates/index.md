@@ -1,36 +1,36 @@
 ---
 title: Discussiesjablonen
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
 generated:
   introduction: 2308140934edbe9d
   how-templates-are-used: 7fb71b98770dc3a8
-  choose-who-is-notified-by-default: 29266ab8d06341b7
-  template-settings: 25957ddc2689c79b
+  choose-who-is-notified-by-default: 4aff6495786ebc1a
+  template-settings: 72581005416d5a18
   example-bottle-trial-review: 29ac2894dcf669b7
-  create-a-template: 5c92f4175b4c2089
-  manage-the-template-list: e11ea0b9d293553c
+  create-a-template: 86aa997c09a1e5ba
+  manage-the-template-list: 4050043f995ea41b
   share-templates-between-groups: 79de0bd17cea03f4
-  let-members-create-templates: 5edbd8179cfa1172
+  let-members-create-templates: 2e392ba260340162
   templates-for-non-members: e2e38a3d7fdf3d17
   related: 49540d851863497b
-  save-an-existing-discussion-as-a-template: d92ed3a0e7582532
+  save-an-existing-discussion-as-a-template: 3aa9cc07b7661a05
 title_source: 5ac608aa42806d13
 title_generated: c34ea3b3df5b6c70
 ---
@@ -74,13 +74,13 @@ De ingebouwde sjablonen van Loomio, waaronder **Lege sjabloon**, gebruiken **Ied
 
 De auteur kan de uitnodigingslijst altijd aanpassen voordat de discussie begint. De auteur kan de groep verwijderen zodat niemand een melding krijgt, of in plaats daarvan specifieke mensen toevoegen. Deze instelling heeft alleen invloed op meldingen. Groepsleden kunnen de discussie nog steeds in de groep vinden en lezen, ongeacht welke optie je kiest.
 
-De groep wordt alleen aan de uitnodigingslijst toegevoegd als de auteur de hele groep op de hoogte mag stellen. Admins mogen dit altijd. Leden mogen dit wanneer **Leden kunnen iedereen in de groep op de hoogte stellen** is ingeschakeld bij de toestemmingen van de groep.
+De groep wordt alleen aan de uitnodigingslijst toegevoegd als de auteur de hele groep op de hoogte mag stellen. Groepsadmins en moderators mogen dit altijd. Leden mogen dit wanneer [Leden kunnen iedereen in de groep op de hoogte stellen](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group) is ingeschakeld.
 
 <!-- translation-section: template-settings -->
 
 ## Sjablooninstellingen
 
-Groepsadmins kunnen een sjabloon bewerken via het actiemenu naast het sjabloon in de sjablonenlijst. Het formulier heeft deze instellingen:
+Groepsadmins en moderators kunnen een sjabloon bewerken via het actiemenu naast het sjabloon in de sjablonenlijst. Het formulier heeft deze instellingen:
 
 ![Instellingenformulier voor het discussiesjabloon Financieringsaanvraag regatta](form.png)
 
@@ -96,7 +96,7 @@ Groepsadmins kunnen een sjabloon bewerken via het actiemenu naast het sjabloon i
 - **Peilingsjablonen**: peilingen die voor dit proces worden voorgesteld. Ze staan op het formulier voor een nieuwe discussie. Ze verschijnen ook als eerste wanneer iemand een peiling in de discussie start. Ze starten niet automatisch.
 - **Slechts één peiling tegelijk**: voorkom dat een andere peiling wordt gestart voordat de huidige peiling is gesloten. Standaard uitgevinkt bij nieuwe sjablonen.
 - **Maximale lengte van reacties**: een optionele maximale lengte voor reacties.
-- **Alleen admins kunnen bijlagen toevoegen**: beperk het toevoegen van nieuwe bestanden en afbeeldingen in de tekst tot threadadmins en groepsadmins in discussies die vanuit dit sjabloon zijn gestart.
+- **Alleen admins kunnen bijlagen toevoegen**: beperk het toevoegen van nieuwe bestanden en afbeeldingen in de tekst tot groepsadmins, moderators en threadadmins in discussies die vanuit dit sjabloon zijn gestart.
 
 Gebruik alleen een standaardtitel als die steeds blijft kloppen. Schrijf anders een voorbeeldtitel die de auteur aanspoort om de specifieke evaluatie, periode, het document of het besluit te benoemen.
 
@@ -112,7 +112,7 @@ Dit werkt als sjabloon omdat het doel en de gegevens waarop het besluit is gebas
 
 ## Maak een sjabloon
 
-Groepsadmins kunnen **Nieuwe sjabloon** selecteren in de sjablonenlijst. Kies een voorbeeld uit de galerij van Loomio of begin met een lege sjabloon, pas het aan en sla het op.
+Groepsadmins en moderators kunnen **Nieuwe sjabloon** selecteren in de sjablonenlijst. Kies een voorbeeld uit de galerij van Loomio of begin met een lege sjabloon, pas het aan en sla het op.
 
 Je kunt de galerij doorzoeken of filteren. Een voorbeeld wordt pas aan jouw groep toegevoegd wanneer je het opslaat.
 
@@ -122,7 +122,7 @@ Je kunt de galerij doorzoeken of filteren. Een voorbeeld wordt pas aan jouw groe
 
 Selecteer **Bewaren als sjabloon** in het actiemenu onder de context van een discussie. Het nieuwe sjabloon behoudt de titel, context, labels en threadinstellingen van de discussie. Voeg een ondertitel voor het sjabloon toe, controleer de inhoud en selecteer **Sjabloon opslaan**. Het opgeslagen sjabloon verschijnt in de sjablonenlijst van de groep.
 
-Groepsadmins kunnen deze actie gebruiken. Leden kunnen dit ook wanneer **Leden kunnen sjablonen maken.** is ingeschakeld. De actie is beschikbaar voor discussies in een groep.
+Groepsadmins en moderators kunnen deze actie gebruiken. Leden kunnen dit ook wanneer [Leden kunnen sjablonen maken](/en/user_manual/groups/settings/permissions#members-can-create-templates) is ingeschakeld. De actie is beschikbaar voor discussies in een groep.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Groepsadmins kunnen deze actie gebruiken. Leden kunnen dit ook wanneer **Leden k
 
 Wanneer een groep wordt aangemaakt, voegt Loomio een reeks sjablonen toe die passen bij het soort groep. Aanvankelijk zijn alleen **Lege sjabloon** en **Praktijkbespreking** zichtbaar. De andere sjablonen zijn verborgen en admins kunnen ze zichtbaar maken.
 
-Groepsadmins kunnen het actiemenu naast een sjabloon gebruiken om:
+Groepsadmins en moderators kunnen het actiemenu naast een sjabloon gebruiken om:
 
 - de inhoud en instellingen te bewerken;
 - het te verbergen in de sjablonenlijst;
 - het zichtbaar te maken vanuit **Verborgen sjablonen**;
-- de volgorde van zichtbare sjablonen te wijzigen;
+- de volgorde van zichtbare sjablonen te wijzigen (alleen groepsadmins);
 - het te exporteren als JSON-bestand; of
 - het te verwijderen.
 
@@ -153,9 +153,9 @@ Links naar aangepaste peilingsjablonen worden niet in het bestand opgenomen. Exp
 
 ## Laat leden sjablonen maken
 
-Standaard kunnen alleen groepsadmins sjablonen maken en bewerken. Een admin kan **Leden kunnen sjablonen maken.** inschakelen onder **Groepsinstellingen** → **Toestemmingen**.
+Standaard kunnen alleen groepsadmins en moderators sjablonen maken en bewerken. Een groepsadmin kan [Leden kunnen sjablonen maken](/en/user_manual/groups/settings/permissions#members-can-create-templates) inschakelen onder **Groepsinstellingen** → **Toestemmingen**.
 
-Wanneer dit is ingeschakeld, kunnen leden discussie- en peilingsjablonen maken en hun eigen sjablonen bewerken. Admins kunnen elk sjabloon in de groep bewerken. Het sjabloon van een lid verschijnt in de sjablonenlijst van de groep zodra het is opgeslagen. Maak daarom afspraken over naamgeving en controle voordat je deze toestemming inschakelt.
+Wanneer dit is ingeschakeld, kunnen leden discussie- en peilingsjablonen maken en de sjablonen beheren die ze hebben gemaakt. Groepsadmins en moderators kunnen elk aangepast sjabloon in de groep beheren. Het sjabloon van een lid verschijnt in de sjablonenlijst van de groep zodra het is opgeslagen. Maak daarom afspraken over naamgeving en controle voordat je deze toestemming inschakelt.
 
 <!-- translation-section: templates-for-non-members -->
 

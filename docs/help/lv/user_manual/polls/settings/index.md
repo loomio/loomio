@@ -11,7 +11,7 @@ sections:
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   managing-polls: ba0aa9f0f1421ef5
   edit-poll: c3ad4afdb94744ec
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   notification-history: d74b1b46e1d493c9
   export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
@@ -37,7 +37,7 @@ generated:
   editing-settings-before-voting-opens: 4e2f0c5c87ee5013
   managing-polls: 1867d550408f0689
   edit-poll: e5b1bd5bbfee4479
-  save-as-template: e3387adc37a6e56a
+  save-as-template: 0366ebb0642721ab
   notification-history: da045d80da9f6cf7
   export-poll: c1111b429d6bb833
   print: d92a72f369e88b97
@@ -56,8 +56,8 @@ title_source: 74a883a037bc227f
 title_generated: 7e19b792ad94a678
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -276,7 +276,7 @@ Izvēlies **Rediģēt** (melnraksta aptauju darbību joslā vai trīs punktu izv
 
 Izvēlies **Saglabāt kā veidni**, lai atkārtoti izmantotu aptaujas saturu, balsošanas variantus, skaidrojumus un iestatījumus. Pārskati iepriekš aizpildīto veidlapu, piešķir veidnei nosaukumu un apakšvirsrakstu un izvēlies **Saglabāt veidni**. Cilvēki grupā pēc tam varēs to izvēlēties, sākot jaunu aptauju.
 
-Grupas administratori var saglabāt veidnes. Arī dalībnieki tās var saglabāt, ja grupas atļaujās ir ieslēgts iestatījums **Dalībnieki var izveidot veidnes**. Plašāku informāciju skati sadaļā [Aptauju veidnes](/en/user_manual/polls/poll_templates).
+Grupas administratori un moderatori var saglabāt veidnes. Arī dalībnieki tās var saglabāt, ja ir ieslēgts iestatījums [Dalībnieki var izveidot veidnes](/en/user_manual/groups/settings/permissions#members-can-create-templates). Plašāku informāciju skati sadaļā [Aptauju veidnes](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

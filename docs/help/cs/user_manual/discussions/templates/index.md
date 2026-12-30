@@ -2,37 +2,37 @@
 sections:
   introduction: 9b2b30212a057b4b
   how-templates-are-used: 6bcbcf7d83cecae7
-  choose-who-is-notified-by-default: 5eb3a1456e876bfd
-  template-settings: d703f649231a8ada
+  choose-who-is-notified-by-default: efed718b93532a8f
+  template-settings: ba3924bb6e9bb057
   example-bottle-trial-review: 2c5feb4748205c7d
-  create-a-template: 223eee427ebb52bb
-  save-an-existing-discussion-as-a-template: f858067aab6e4b9b
-  manage-the-template-list: 9a4957687be2b34d
+  create-a-template: 2399eb2fe26ae39f
+  save-an-existing-discussion-as-a-template: cc578f64df6c5ffb
+  manage-the-template-list: a65135a80a6893e4
   share-templates-between-groups: 2bff30bad2a0eb4a
-  let-members-create-templates: 0cfd990ff48a1a09
+  let-members-create-templates: 567aab3252edd71f
   templates-for-non-members: ebaf610bf85e81a9
   related: 6f4cc2ccf8e709d3
 generated:
   introduction: 439e100dedec6fbc
   how-templates-are-used: 483ed5260c8bddfd
-  choose-who-is-notified-by-default: '0671399df4f9b544'
-  template-settings: b163776c22edd46f
+  choose-who-is-notified-by-default: 406f1ee6d8307668
+  template-settings: e8d23140be310dc4
   example-bottle-trial-review: abea59bc91f3b0b5
-  create-a-template: c26652d08960012f
-  save-an-existing-discussion-as-a-template: 073f4a526fbf9fa0
-  manage-the-template-list: 5a7505bb5aecf66d
+  create-a-template: b67508bd95456785
+  save-an-existing-discussion-as-a-template: 578012392ffb72a6
+  manage-the-template-list: 65439ebc978cf16c
   share-templates-between-groups: 1583438bcf71a591
-  let-members-create-templates: 722fb36c8d4bb31c
+  let-members-create-templates: 4ff14d49b14e9524
   templates-for-non-members: 4456582995956ad1
   related: 2206c694f1730aeb
 title: Šablony diskusí
 title_source: 5ac608aa42806d13
 title_generated: 6c52b72322d7f352
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -74,13 +74,13 @@ Vestavěné šablony Loomia, včetně šablony **Prázdná šablona**, používa
 
 Autor může seznam pozvaných před zahájením diskuse vždy změnit. Může odebrat skupinu, aby nikdo nedostal oznámení, nebo místo ní přidat konkrétní lidi. Toto nastavení ovlivňuje pouze oznámení. Členové skupiny mohou diskusi ve skupině stále najít a číst bez ohledu na to, kterou možnost zvolíš.
 
-Skupina se do seznamu pozvaných přidá pouze tehdy, když má autor oprávnění upozornit celou skupinu. Správci to mohou udělat vždy. Členové to mohou udělat, pokud je v oprávněních skupiny zapnutá možnost **Členové mohou upozornit všechny ve skupině**.
+Skupina se do seznamu pozvaných přidá pouze tehdy, když má autor oprávnění upozornit celou skupinu. Správci skupiny a moderátoři to mohou udělat vždy. Členové to mohou udělat, pokud je zapnutá možnost [Členové mohou upozornit všechny ve skupině](/en/user_manual/groups/settings/permissions#members-can-notify-everyone-in-the-group).
 
 <!-- translation-section: template-settings -->
 
 ## Nastavení šablony
 
-Správci skupiny mohou šablonu upravit pomocí nabídky akcí vedle ní v seznamu šablon. Formulář obsahuje tato nastavení:
+Správci skupiny a moderátoři mohou šablonu upravit pomocí nabídky akcí vedle ní v seznamu šablon. Formulář obsahuje tato nastavení:
 
 ![Formulář nastavení šablony diskuse pro Žádost o financování regaty](form.png)
 
@@ -96,7 +96,7 @@ Správci skupiny mohou šablonu upravit pomocí nabídky akcí vedle ní v sezna
 - **Šablony anket**: ankety doporučené pro tento postup. Jsou uvedené ve formuláři nové diskuse. Zobrazí se také jako první, když někdo v diskusi zahajuje anketu. Nespouštějí se automaticky.
 - **Jen jedna anketa současně**: zabrání zahájení další ankety, dokud se aktuální anketa neuzavře. U nových šablon je tato možnost ve výchozím nastavení vypnutá.
 - **Limit délky komentáře**: volitelná maximální délka komentářů.
-- **Přílohy mohou přidávat jen správci**: v diskusích zahájených z této šablony mohou nové soubory a obrázky vložené do textu přidávat pouze správci vlákna a správci skupiny.
+- **Přílohy mohou přidávat jen správci**: v diskusích zahájených z této šablony mohou nové soubory a obrázky vložené do textu přidávat pouze správci skupiny, moderátoři a správci vlákna.
 
 Výchozí název použij pouze tehdy, pokud bude stále výstižný. Jinak napiš ukázkový název, který autora vybídne k pojmenování konkrétního hodnocení, období, dokumentu nebo rozhodnutí.
 
@@ -112,7 +112,7 @@ Tento postup se hodí jako šablona, protože účel a podklady zůstávají v k
 
 ## Vytvoř šablonu
 
-Správci skupiny mohou v seznamu šablon vybrat **Nová šablona**. Vyber příklad z galerie Loomia nebo začni s prázdnou šablonou, potom ji uprav a ulož.
+Správci skupiny a moderátoři mohou v seznamu šablon vybrat **Nová šablona**. Vyber příklad z galerie Loomia nebo začni s prázdnou šablonou, potom ji uprav a ulož.
 
 V galerii můžeš vyhledávat nebo filtrovat. Příklad se do tvé skupiny přidá až po uložení.
 
@@ -122,7 +122,7 @@ V galerii můžeš vyhledávat nebo filtrovat. Příklad se do tvé skupiny při
 
 V nabídce akcí pod kontextem diskuse vyber **Uložit jako šablonu**. Nová šablona zachová název diskuse, kontext, štítky a nastavení vlákna. Přidej podnázev šablony, zkontroluj obsah a vyber **Uložit šablonu**. Uložená šablona se zobrazí v seznamu šablon skupiny.
 
-Tuto akci mohou použít správci skupiny. Mohou ji použít i členové, pokud je zapnutá možnost **Členové mohou vytvářet šablony**. Akce je dostupná pro diskuse ve skupině.
+Tuto akci mohou použít správci skupiny a moderátoři. Mohou ji použít i členové, pokud je zapnutá možnost [Členové mohou vytvářet šablony](/en/user_manual/groups/settings/permissions#members-can-create-templates). Akce je dostupná pro diskuse ve skupině.
 
 <!-- translation-section: manage-the-template-list -->
 
@@ -130,12 +130,12 @@ Tuto akci mohou použít správci skupiny. Mohou ji použít i členové, pokud 
 
 Při vytvoření skupiny Loomio přidá sadu šablon odpovídající typu skupiny. Zpočátku jsou viditelné pouze **Prázdná šablona** a **Zkušební diskuse**. Ostatní jsou skryté a správci skupiny je mohou znovu zobrazit.
 
-Správci skupiny mohou pomocí nabídky akcí vedle šablony:
+Správci skupiny a moderátoři mohou pomocí nabídky akcí vedle šablony:
 
 - upravit její obsah a nastavení;
 - skrýt ji ze seznamu šablon;
 - znovu ji zobrazit ze seznamu **Skryté šablony**;
-- změnit pořadí viditelných šablon;
+- změnit pořadí viditelných šablon (pouze správci skupiny);
 - exportovat ji jako soubor JSON; nebo
 - ji smazat.
 
@@ -153,9 +153,9 @@ Soubor neobsahuje odkazy na vlastní šablony anket. Tyto šablony anket exportu
 
 ## Umožni členům vytvářet šablony
 
-Ve výchozím nastavení mohou šablony vytvářet a upravovat pouze správci skupiny. Správce skupiny může zapnout možnost **Členové mohou vytvářet šablony** v části **Nastavení skupiny** → **Oprávnění**.
+Ve výchozím nastavení mohou šablony vytvářet a upravovat pouze správci skupiny a moderátoři. Správce skupiny může zapnout možnost [Členové mohou vytvářet šablony](/en/user_manual/groups/settings/permissions#members-can-create-templates) v části **Nastavení skupiny** → **Oprávnění**.
 
-Když je tato možnost zapnutá, členové mohou vytvářet šablony diskusí a anket a upravovat své vlastní šablony. Správci skupiny mohou upravovat všechny šablony ve skupině. Šablona člena se po uložení zobrazí v seznamu šablon skupiny, proto se před zapnutím tohoto oprávnění dohodněte na pravidlech pojmenování a kontroly.
+Když je tato možnost zapnutá, členové mohou vytvářet šablony diskusí a anket a spravovat své vlastní šablony. Správci skupiny a moderátoři mohou spravovat jakoukoli vlastní šablonu ve skupině. Šablona člena se po uložení zobrazí v seznamu šablon skupiny, proto se před zapnutím tohoto oprávnění dohodněte na pravidlech pojmenování a kontroly.
 
 <!-- translation-section: templates-for-non-members -->
 

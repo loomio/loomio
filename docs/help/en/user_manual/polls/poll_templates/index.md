@@ -49,7 +49,7 @@ Give the template a name and subtitle that make it obvious when to choose it. Ad
 
 ![The Regatta funding motion poll template form showing title, subtitle, help text, and voting method](poll_template_new.png)
 
-For standalone polls, **Only admins can add attachments** restricts new files and inline images (including in responses and replies) to thread admins and group admins. Polls inside an existing thread follow that thread's attachment setting. Changing a template affects future polls only.
+For standalone polls, **Only admins can add attachments** restricts new files and inline images (including in responses and replies) to group admins, moderators, and thread admins. Polls inside an existing thread follow that thread's attachment setting. Changing a template affects future polls only.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -129,4 +129,4 @@ Editing, removing, or deleting a template never alters proposals or polls alread
 
 ### Who can manage templates
 
-Group admins and moderators can create and manage poll templates in their group, while group admins manage default template visibility and ordering. Group admins can also enable **Members can create templates** under **Group settings** → **Permissions** so members can create templates and manage the ones they authored.
+Group admins and moderators can create and manage poll templates in their group, while group admins manage default template visibility and ordering. Group admins can also enable [Members can create templates](/en/user_manual/groups/settings/permissions#members-can-create-templates) under **Group settings** → **Permissions** so members can create templates and manage the ones they authored.

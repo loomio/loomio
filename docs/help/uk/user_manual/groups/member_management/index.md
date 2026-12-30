@@ -1,13 +1,13 @@
 ---
-title: Учасники
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Запрошення та керування учасниками
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -16,14 +16,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 677d1677b791a7db
-  removing-members: 3d85dee96987054e
+  introduction: dbb49e48e15c7275
+  removing-members: 5f74ff598dd02e16
   leaving-group: 87eef723a97f5bbc
   set-title: 6ee55d6c2dec12d1
   member-email-addresses: a9cc53d3918b0a3b
@@ -32,13 +32,13 @@ generated:
   invite-people-to-subgroups: f557ea25fa9dad53
   share-a-link-to-your-group: 0f09eefa42932252
   request-to-join-group: d1f4c830813eee41
-  review-membership-requests: 59ec6380763b2e1b
+  review-membership-requests: 9772be83ced8657f
   managing-invitations: d3ac184c06b52a25
   invitation-notification-history: 1103f4afe8221ab2
   re-send-invitations: 3a1cd2d8c22f2b08
   cancelling-invitations: 54de4f07dc41cf01
-title_source: 1044a4c056d0d685
-title_generated: 318b399a0686856f
+title_source: cd83b406c47bdccf
+title_generated: af1a2e2dc60867d9
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ title_generated: 318b399a0686856f
 
 На вкладці **Учасники** на сторінці вашої групи ви можете переглядати й шукати людей у списку учасників, запрошувати нових людей, розглядати запити на приєднання та керувати участю.
 
-- **[Ролі та дозволи](/en/user_manual/groups/settings/permissions):** виберіть одного або кількох учасників на вкладці **Учасники** та скористайтеся пунктом **Роль**, щоб призначити роль **Адміністратор**, **Модератор** або **Учасник**, і порівняйте можливості кожної ролі.
+- **[Ролі в групі](/en/user_manual/groups/roles):** виберіть одного або кількох учасників на вкладці **Учасники** та скористайтеся пунктом **Роль**, щоб призначити роль **Адміністратор**, **Модератор** або **Учасник**, і порівняйте можливості кожної ролі.
+- **[Дозволи групи](/en/user_manual/groups/settings/permissions):** налаштуйте, хто може запрошувати учасників, розглядати запити на приєднання, а також створювати вміст групи та керувати ним.
 - **[Делеговані виборці](/en/user_manual/groups/delegated_voters):** позначайте учасників як делегатів, щоб їх можна було запрошувати як аудиторію для голосування.
 - **[Зважене голосування](/en/user_manual/polls/weighted_voting):** використовуйте **Редагувати вагу голосів**, щоб установити типову вагу голосу для учасників.
 
@@ -108,7 +109,7 @@ title_generated: 318b399a0686856f
 
 ### Розгляд запитів на приєднання
 
-Адміністратори групи та учасники з дозволом додавати учасників можуть розглядати запити в розділі **Запити на приєднання** на вкладці **Учасники**. Виберіть один або кілька запитів на розгляді, щоб відкрити панель дій (або скористайтеся кнопкою вибору над списком).
+Адміністратори групи — а також модератори чи учасники, яким це дозволено в розділі [Хто може запрошувати учасників і схвалювати запити](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — можуть розглядати запити в розділі **Запити на приєднання** на вкладці **Учасники**. Виберіть один або кілька запитів на розгляді, щоб відкрити панель дій (або скористайтеся кнопкою вибору над списком).
 
 ![Панель запитів на приєднання з виділеною панеллю дій «Підтримую», «Відхилити» та «Ігнорувати»](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ title_generated: 318b399a0686856f
 
 ## Видалення учасників
 
-Адміністратори групи можуть видалити з групи будь-кого. Модератори, які мають дозвіл запрошувати учасників і схвалювати запити на приєднання, також можуть видаляти звичайних учасників і скасовувати очікувані запрошення, але видаляти адміністраторів групи або модераторів можуть лише адміністратори групи.
+Адміністратори групи можуть видалити з групи будь-кого. Модератори, які мають дозвіл відповідно до розділу [Хто може запрошувати учасників і схвалювати запити](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests), також можуть видаляти звичайних учасників і скасовувати очікувані запрошення, але видаляти адміністраторів групи або модераторів можуть лише адміністратори групи.
 
 Щоб видалити одну або кількох людей, виберіть їхні аватари на вкладці **Учасники** та виберіть **Видалити**. У батьківській групі з підгрупами ви також можете вибрати прийнятих учасників і вибрати **Додати до підгрупи**, щоб додати їх до підгрупи разом.
 

@@ -1,13 +1,13 @@
 ---
-title: Mitglieder
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Mitglieder einladen und verwalten
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
-  introduction: 420c12cb7a432c70
-  removing-members: ae8745f8b9f55101
+  introduction: d684b4e01211a1a1
+  removing-members: ea94fe3e71268e1d
   leaving-group: c4c0a65af228ad0b
   set-title: 6b374ac3ef177f32
   member-email-addresses: 0e800419a7bdacc6
@@ -16,14 +16,14 @@ sections:
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 5330c65fc88d3dd5
+  review-membership-requests: 650a1702c2f36a58
   managing-invitations: 144f5ae0beb7f29b
   invitation-notification-history: 653e004e90fc7151
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 428e64795d066e82
-  removing-members: 88e807dcf6f4c7ea
+  introduction: fa70b78c190860a9
+  removing-members: a9e9cb7216ce6758
   leaving-group: acaee5479caf4468
   set-title: 3351086642ea32b4
   member-email-addresses: 10e30dea503a52ae
@@ -32,13 +32,13 @@ generated:
   invite-people-to-subgroups: cfbf33abd9866e5b
   share-a-link-to-your-group: 755a1b38a30f8fa6
   request-to-join-group: c8621f313ba7c109
-  review-membership-requests: cc329c92d3ff8567
+  review-membership-requests: 3af8e9719202ff1d
   managing-invitations: 2bf10d0f7c8679e5
   invitation-notification-history: 5ebc9be11d238012
   re-send-invitations: c755597deac3cb37
   cancelling-invitations: 0c5904440bdf385b
-title_source: 1044a4c056d0d685
-title_generated: bc1679e6cfa31226
+title_source: cd83b406c47bdccf
+title_generated: a1b2618ecfd64b14
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +47,8 @@ title_generated: bc1679e6cfa31226
 
 Im Tab **Mitglieder** auf deiner Gruppenseite kannst du das Mitgliederverzeichnis einsehen und durchsuchen, neue Personen einladen, Beitrittsanfragen prüfen und die Mitgliedschaft verwalten.
 
-- **[Rollen und Berechtigungen](/en/user_manual/groups/settings/permissions):** Wähle im Tab **Mitglieder** ein oder mehrere Mitglieder aus und verwende **Rolle**, um **Admin**, **Moderator** oder **Mitglied** zuzuweisen, und vergleiche, was jede Rolle tun kann.
+- **[Gruppenrollen](/en/user_manual/groups/roles):** Wähle im Tab **Mitglieder** ein oder mehrere Mitglieder aus und verwende **Rolle**, um **Admin**, **Moderator** oder **Mitglied** zuzuweisen, und vergleiche, was jede Rolle tun kann.
+- **[Gruppenberechtigungen](/en/user_manual/groups/settings/permissions):** Lege fest, wer Mitglieder einladen, Beitrittsanfragen prüfen und Gruppeninhalte erstellen oder verwalten darf.
 - **[Delegierte Abstimmende](/en/user_manual/groups/delegated_voters):** Markiere Mitglieder als Delegierte, damit sie als Gruppe von Abstimmenden eingeladen werden können.
 - **[Gewichtete Abstimmung](/en/user_manual/polls/weighted_voting):** Verwende **Stimmgewichte bearbeiten**, um Standard-Stimmgewichte für Mitglieder festzulegen.
 
@@ -108,7 +109,7 @@ Wähle unter [Datenschutz der Gruppe](/en/user_manual/groups/settings/privacy#ho
 
 ### Beitrittsanfragen prüfen
 
-Gruppenadmins und Mitglieder mit der Berechtigung, Mitglieder hinzuzufügen, können Anfragen unter **Beitrittsanfragen** im Tab **Mitglieder** prüfen. Wähle eine oder mehrere ausstehende Anfragen aus, um die Aktionsleiste zu öffnen (oder verwende die Auswahlschaltfläche über der Liste).
+Gruppenadmins – sowie Moderatorinnen und Moderatoren oder Mitglieder mit der entsprechenden Berechtigung unter [Wer Mitglieder einladen und Anfragen genehmigen kann](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – können Anfragen unter **Beitrittsanfragen** im Tab **Mitglieder** prüfen. Wähle eine oder mehrere ausstehende Anfragen aus, um die Aktionsleiste zu öffnen (oder verwende die Auswahlschaltfläche über der Liste).
 
 ![Bereich für Beitrittsanfragen mit hervorgehobener Aktionsleiste für Zustimmen, Ablehnen und Ignorieren](group_review_request_to_join.png)
 
@@ -170,7 +171,7 @@ Du kannst im Tab **Mitglieder** auch anhand der E-Mail-Adresse nach Mitgliedern 
 
 ## Mitglieder entfernen
 
-Gruppenadmins können jede Person aus der Gruppe entfernen. Moderatorinnen und Moderatoren mit der Berechtigung, Mitglieder einzuladen und Beitrittsanfragen zu genehmigen, können ebenfalls reguläre Mitglieder entfernen und ausstehende Einladungen zurückziehen, aber nur Gruppenadmins können Gruppenadmins oder Moderatorinnen und Moderatoren entfernen.
+Gruppenadmins können jede Person aus der Gruppe entfernen. Moderatorinnen und Moderatoren mit der entsprechenden Berechtigung unter [Wer Mitglieder einladen und Anfragen genehmigen kann](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) können ebenfalls reguläre Mitglieder entfernen und ausstehende Einladungen zurückziehen, aber nur Gruppenadmins können Gruppenadmins oder Moderatorinnen und Moderatoren entfernen.
 
 Um eine oder mehrere Personen zu entfernen, wähle im Tab **Mitglieder** ihre Avatare aus und wähle **Entfernen**. In einer Hauptgruppe mit Untergruppen kannst du auch angenommene Mitglieder auswählen und **Zu Untergruppe hinzufügen** wählen, um sie gemeinsam einer Untergruppe hinzuzufügen.
 

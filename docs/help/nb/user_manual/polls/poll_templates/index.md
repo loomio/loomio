@@ -5,35 +5,35 @@ sections:
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
   edit-a-default-template: '055408064ba78e41'
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
   example-title-details-and-tags: 593ed99e29c34990
   response-options: 6385d94edae805b2
   duration-and-settings: ef808a63ad199637
   manage-the-template-list: c24f258c750fcfed
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
 generated:
   introduction: 848f3cf254fcd440
   create-a-poll-template: d7cab9f29c216896
   save-a-poll-as-a-template: aab0c139439f33bd
   start-a-new-template: 3806fcff355244f7
   edit-a-default-template: 44d06fa431a7eaac
-  configure-the-template: 0ee0a21a7c059e08
+  configure-the-template: c1d2e6d783e11c2d
   template-title-subtitle-and-help: 8635d958a5ea7d82
   voting-method: 9ab0e539beb76858
   example-title-details-and-tags: 41a78a0dfb9f0532
   response-options: 2240d8dc535dba41
   duration-and-settings: 87e5fad3d1789b83
   manage-the-template-list: 56bde042a70d4913
-  who-can-manage-templates: 2f42a32f2c234c82
+  who-can-manage-templates: 3536d33047de017a
 title: Avstemningsmaler
 title_source: 114cca246e357304
 title_generated: 9301c7ee5d6e0de8
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -88,7 +88,7 @@ Gi malen et navn og en undertittel som gjør det tydelig når den skal velges. J
 
 ![Skjemaet for avstemningsmalen Regatta funding motion som viser tittel, undertittel, hjelpetekst og avstemningsmetode](poll_template_new.png)
 
-For frittstående avstemninger begrenser **Bare administratorer kan legge til vedlegg** muligheten til å legge til nye filer og bilder i teksten (også i svar og tilsvar) til trådadminer og gruppeadminer. Avstemninger i en eksisterende tråd følger trådens innstilling for vedlegg. Endringer i en mal påvirker bare fremtidige avstemninger.
+For frittstående avstemninger begrenser **Bare administratorer kan legge til vedlegg** muligheten til å legge til nye filer og bilder i teksten (også i svar og tilsvar) til gruppeadminer, moderatorer og trådadminer. Avstemninger i en eksisterende tråd følger trådens innstilling for vedlegg. Endringer i en mal påvirker bare fremtidige avstemninger.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Når du fjerner en mal, holdes gruppens **Start en avstemning**-liste ryddig ute
 
 ### Hvem kan administrere maler
 
-Gruppeadminer og moderatorer kan opprette og administrere avstemningsmaler i gruppen sin, mens gruppeadminer administrerer synlighet og rekkefølge for standardmaler. Gruppeadminer kan også aktivere **Medlemmer kan lage maler** under **Gruppeinnstillinger** → **Tillatelser** slik at medlemmer kan opprette maler og administrere malene de selv har laget.
+Gruppeadminer og moderatorer kan opprette og administrere avstemningsmaler i gruppen sin, mens gruppeadminer administrerer synlighet og rekkefølge for standardmaler. Gruppeadminer kan også aktivere [Medlemmer kan lage maler](/en/user_manual/groups/settings/permissions#members-can-create-templates) under **Gruppeinnstillinger** → **Tillatelser** slik at medlemmer kan opprette maler og administrere malene de selv har laget.

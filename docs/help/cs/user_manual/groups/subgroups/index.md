@@ -1,34 +1,34 @@
 ---
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 52e7e83d0b8bad7c
-  add-a-subgroup: abe06ff123bfd534
+  add-a-subgroup: b7f662e06c220004
   subgroup-settings: 1110df04a0867a55
   privacy: 913fb0d3e3607114
-  permissions: 3e2476949d69bec3
+  permissions: 959098d88d06b555
   find-subgroups: b3b0fc54673e8554
   invite-to-a-subgroup: 9c7eb3d802598aaf
   simultaneously-invite-people-to-subgroups-and-parent-group: fee135bb778119a5
-  administer-a-subgroup: d739ae1c3819ac90
+  administer-a-subgroup: 531cfaca0385ecb1
   delete-a-subgroup: 2b500c2e3e4e88c8
 title: Podskupiny
 title_source: 9f81e728f70cae3e
 title_generated: f61079245d82ab42
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -44,13 +44,13 @@ Podskupiny fungují jako běžné skupiny a mají většinu stejných funkcí a 
 ## Přidání podskupiny
 
 >[!Note]
->Kdo může přidávat podskupiny, určuje [nastavení oprávnění](/en/user_manual/groups/settings/permissions) nadřazené skupiny. Ve výchozím nastavení mohou podskupiny vytvářet pouze správci skupiny.
+>Kdo může přidávat podskupiny, určuje [nastavení oprávnění](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) nadřazené skupiny. Ve výchozím nastavení mohou podskupiny vytvářet pouze správci nadřazené skupiny.
 
 Pokud chceš vytvořit podskupinu, otevři stránku nadřazené skupiny, v postranním panelu vyber **Nová podskupina**, zadej název, zvol nastavení soukromí a vyber **Založit podskupinu**.
 
 ![Formulář nové podskupiny pro Race and Safety Team](subgroups_new.png)
 
-Až bude podskupina připravená, [pozvi lidi](/en/user_manual/groups/member_management), aby se k ní připojili. [Profil](/en/user_manual/groups/settings/profile), [soukromí](/en/user_manual/groups/settings/privacy) a [role a oprávnění](/en/user_manual/groups/settings/permissions) podskupiny můžeš změnit přes **Nastavení** na stránce podskupiny.
+Až bude podskupina připravená, [pozvi lidi](/en/user_manual/groups/member_management), aby se k ní připojili. [Profil](/en/user_manual/groups/settings/profile), [soukromí](/en/user_manual/groups/settings/privacy) a [oprávnění](/en/user_manual/groups/settings/permissions) podskupiny můžeš změnit přes **Nastavení** na stránce podskupiny a [role](/en/user_manual/groups/roles) můžeš přiřazovat na její kartě **Členové**.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -68,7 +68,7 @@ Pokud je nadřazená skupina soukromá, mohou mít podskupiny pouze nastavení *
 
 ### Oprávnění
 
-V části **Oprávnění** zapni **Členové nadřazené skupiny mohou vidět soukromá vlákna**, aby členové nadřazené skupiny mohli číst vlákna podskupiny, aniž by se k ní připojili. Tito čtenáři tím nezískají hlasovací práva ani členství v podskupině.
+V části **Oprávnění** zapni [Členové nadřazené skupiny mohou vidět soukromá vlákna](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads), aby členové nadřazené skupiny mohli číst vlákna podskupiny, aniž by se k ní připojili. Tito čtenáři tím nezískají hlasovací práva ani členství v podskupině.
 
 ![Nastavení umožňující členům nadřazené skupiny vidět soukromá vlákna podskupiny](subgroups_private_threads_settings.png)
 
@@ -100,7 +100,7 @@ Když na kartě **Členové** nadřazené skupiny vybereš **Pozvat**, zaškrtni
 
 Podskupiny mohou mít vlastní správce skupiny, nezávisle na správcích nadřazené skupiny.
 
-Správce nadřazené skupiny se může připojit k jakékoli podskupině, která není tajná, a stát se jejím správcem. Na stránce podskupiny vyber **Přidat se ke skupině**, poté na kartě **Členové** otevři nabídku akcí vedle svého jména a vyber **Správce**.
+Správce nadřazené skupiny se může připojit k jakékoli podskupině, která není tajná, a stát se jejím správcem. Na stránce podskupiny vyber **Přidat se ke skupině**, poté na její kartě **Členové** vyber svůj avatar a zvol **Role → Správce**.
 
 >[!Note]
 >To neplatí pro [podskupiny s nastavením **Tajná**](#privacy).

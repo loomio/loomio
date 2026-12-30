@@ -5,25 +5,25 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 8d980f1e68b016f8
   open-invite-people: 1a5e50be797a2208
   choose-an-audience: 7c80b428cea99f20
   check-your-recipients: 3360c4b291c94405
   invite-by-name-or-email: b379abac3d212bf4
-  guest-access: d0ababf1ba7c90de
+  guest-access: 29cbd551398683cd
   send-invitations-and-notifications: 416f5ea04bc6fce3
-  manage-thread-members: 1616a2e751ba3eaa
+  manage-thread-members: 9e75a96d4f2d19fb
 title: Invitar personas
 title_source: b926eb8921d85971
 title_generated: 375e4845e20bc598
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ Los invitados pueden leer el hilo, incluidos los comentarios anteriores, y publi
 
 Los invitados reciben automáticamente un voto en las encuestas abiertas configuradas para emitir votos a los nuevos miembros del hilo. Para otras encuestas, añádelos por separado a través de [Gestionar votantes](/en/user_manual/polls/manage_voters).
 
-Los admins del grupo pueden invitar a invitados cuando el plan del grupo permite el acceso de invitados. Los miembros del grupo también pueden invitar a invitados si el grupo lo permite. Consulta [Permisos del grupo](/en/user_manual/groups/settings/permissions).
+Los admins del grupo y los moderadores pueden invitar a invitados cuando el plan del grupo permite el acceso de invitados. Los miembros del grupo también pueden invitar a invitados cuando [Los miembros pueden invitar a invitados](/en/user_manual/groups/settings/permissions#members-can-invite-guests) está activado.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Abre **Notificado** en la barra lateral del hilo para ver a quién se ha notific
 
 Usa **Encuentra o invita a personas** para filtrar la lista de miembros actuales del hilo. Vacía el campo para volver a mostrar la lista completa y usa los controles de paginación para recorrer listas más largas. Al seleccionar destinatarios, el mensaje de invitación sustituye temporalmente a la lista de miembros hasta que envíes la invitación o borres la selección.
 
-Los admins del hilo y los admins del grupo pueden eliminar a un invitado abriendo el menú de tres puntos (**⋯**) junto a su nombre y seleccionando **Eliminar de la discusión**. Los miembros del grupo conservan el acceso por pertenecer al grupo.
+Los admins del grupo, los moderadores y los admins del hilo pueden eliminar a un invitado abriendo el menú de tres puntos (**⋯**) junto a su nombre y seleccionando **Eliminar de la discusión**. Los miembros del grupo conservan el acceso por pertenecer al grupo.

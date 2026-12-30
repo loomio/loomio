@@ -1,14 +1,14 @@
 ---
 title: Etichette di categoria
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
@@ -17,8 +17,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: b7ac9f5a31a41f74
-  apply-tags: a7f5200a4118ac3a
-  create-tags: 5a1c09152fd06e25
+  apply-tags: 4128a7f45179273b
+  create-tags: db82943c42f191a8
   edit-tags: f5b965ca9d6cd73d
   edit-tag-in-thread-or-poll: 62e4f3fca8b3ff47
   template-tags: 0a0643d35ddbb413
@@ -45,7 +45,7 @@ In **Tutti i gruppi** o nella pagina di un gruppo, seleziona **Etichette** sopra
 
 ## Applica tag
 
-Puoi applicare tag alle tue discussioni, ai tuoi sondaggi, alle tue conclusioni e ai tuoi commenti. Gli amministratori del gruppo, gli amministratori della conversazione e le persone autorizzate a modificare il contesto della discussione possono applicare tag a qualsiasi elemento in una conversazione non bloccata. Nelle conversazioni dirette, tutti i partecipanti possono applicare tag a qualsiasi elemento.
+Puoi applicare tag alle tue discussioni, ai tuoi sondaggi, alle tue conclusioni e ai tuoi commenti. Gli amministratori del gruppo, i moderatori, gli amministratori della conversazione e le persone autorizzate a modificare il contesto della discussione possono applicare tag a qualsiasi elemento in una conversazione non bloccata. Nelle conversazioni dirette, tutti i partecipanti possono applicare tag a qualsiasi elemento.
 
 Quando avvii una conversazione o un sondaggio, seleziona il campo **Etichette** e scegli uno o più tag. Inizia a digitare per filtrare l'elenco. Seleziona di nuovo un tag, oppure seleziona **×** sul tag, per rimuoverlo.
 
@@ -56,8 +56,8 @@ Quando avvii una conversazione o un sondaggio, seleziona il campo **Etichette** 
 Chi può creare tag dipende dai ruoli e dai permessi nel gruppo:
 
 - Gli **amministratori del gruppo principale** possono sempre creare tag per il gruppo principale e i suoi sottogruppi.
-- Gli **amministratori dei sottogruppi** possono creare tag quando li applicano ai contenuti del proprio sottogruppo.
-- I **Membri del gruppo** che possono applicare tag ai contenuti possono anche creare tag quando **I membri possono creare tag** è attivo (per impostazione predefinita). Se un amministratore del gruppo disattiva questo permesso, i membri possono usare solo i tag esistenti dell'organizzazione e i tag predefiniti dei modelli di quel gruppo.
+- Gli **amministratori dei sottogruppi e i moderatori** possono creare tag quando li applicano ai contenuti del proprio gruppo.
+- I **Membri del gruppo** che possono applicare tag ai contenuti possono anche creare tag quando [I membri possono creare tag](/en/user_manual/groups/settings/permissions#members-can-create-tags) è attivo (per impostazione predefinita). Se un amministratore del gruppo disattiva questo permesso, i membri possono usare solo i tag esistenti dell'organizzazione e i tag predefiniti dei modelli di quel gruppo.
 
 Per creare un tag mentre avvii una conversazione o un sondaggio, digita il suo nome nel campo **Etichette** e premi Invio.
 

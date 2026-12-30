@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: 1d2b00a906d83940
+  introduction: d8ecb4fba152b913
 title: Przenoszenie elementów między wątkami
 title_source: d5f8d27c1ae21eb0
 title_generated: 8ad850b0c3c0c25e
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -19,7 +19,7 @@ translated:
 
 Przenoś komentarze lub ankiety, gdy rozmowa pasuje do innego wątku, gdy jedna dyskusja dzieli się na osobne tematy lub gdy chcesz połączyć powiązane wątki.
 
-Administratorzy grupy mogą przenosić elementy. Członkowie również mogą przenosić elementy, gdy opcja **Członkowie mogą zarządzać dyskusjami i komentarzami** jest włączona w [uprawnieniach grupy](/en/user_manual/groups/settings/permissions).
+Administratorzy grupy, moderatorzy oraz [administratorzy wątku](/en/user_manual/groups/roles#thread-admin) mogą przenosić elementy między wątkami, którymi administrują. Zobacz [Role w grupie](/en/user_manual/groups/roles).
 
 1. Otwórz menu z trzema kropkami (**⋯**) przy elemencie i wybierz **Przenieś element**.
 

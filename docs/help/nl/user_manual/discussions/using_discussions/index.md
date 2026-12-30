@@ -1,10 +1,10 @@
 ---
 title: Threads gebruiken
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,10 +16,10 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 4f36516c8e5cef17
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  thread-settings-and-display: e61dd99c32d53f96
+  thread-settings-and-display: 0bcb189d028248a4
   pin-or-unpin-a-thread: 1552f7bc52cddac9
   move-a-thread: c4cccf5d107e33c6
   lock-or-unlock-a-thread: a176946bd11047ef
@@ -35,10 +35,10 @@ generated:
   invite-people: c9701f842a8b34c9
   seen-by: 370912838c70d859
   notified: d8a06f68078bb30e
-  actions: 84ccf416d46002ab
+  actions: f2078bef1b5516f3
   print: 027c7842541b284a
   markdown: dcd10d19905bb8e2
-  thread-settings-and-display: 1911c774e872ce43
+  thread-settings-and-display: 5bcdf04cee5578ad
   pin-or-unpin-a-thread: 848e737dfbe8b884
   move-a-thread: 466c502a48664b3a
   lock-or-unlock-a-thread: f3a79bd403a27cb3
@@ -150,7 +150,7 @@ Selecteer **Mensen uitnodigen** in de rechterzijbalk om mensen uit te nodigen of
 
 ## Threadinstellingen
 
-Threadadmins en groepsadmins kunnen **Draadinstellingen** selecteren om de indeling van antwoorden te bepalen en andere discussieopties in te stellen.
+Groepsadmins, moderators en threadadmins kunnen **Draadinstellingen** selecteren om de indeling van antwoorden te bepalen en andere discussieopties in te stellen.
 
 ![Threadinstellingen met indeling, peilinglimieten, rechten voor bijlagen en een reactielengtelimiet](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Als dit is aangevinkt, kan niemand een nieuwe peiling starten totdat de huidige 
 
 ### Alleen admins kunnen bijlagen toevoegen
 
-Schakel deze instelling in zodat alleen threadadmins en groepsadmins nieuwe bestanden en afbeeldingen in de tekst kunnen toevoegen in de hele thread, ook in antwoorden op peilingen en reacties per e-mail. Bestaande bijlagen blijven beschikbaar en deelnemers kunnen hun tekst nog steeds bewerken of bijlagen verwijderen.
+Schakel deze instelling in zodat alleen groepsadmins, moderators en threadadmins nieuwe bestanden en afbeeldingen in de tekst kunnen toevoegen in de hele thread, ook in antwoorden op peilingen en reacties per e-mail. Bestaande bijlagen blijven beschikbaar en deelnemers kunnen hun tekst nog steeds bewerken of bijlagen verwijderen.
 
 Discussie- en peilingsjablonen kunnen dit instellen voor nieuwe threads. Zie [Discussiesjablonen](/en/user_manual/discussions/templates) en [Peilingsjablonen](/en/user_manual/polls/poll_templates).
 
 ### Reactielengtelimiet
 
-Stel een maximumaantal tekens per reactie in om antwoorden beknopt te houden. Laat het veld leeg als je geen limiet wilt. De limiet geldt voor iedereen, ook voor groepsadmins en threadadmins.
+Stel een maximumaantal tekens per reactie in om antwoorden beknopt te houden. Laat het veld leeg als je geen limiet wilt. De limiet geldt voor iedereen, ook voor groepsadmins, moderators en threadadmins.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Stel een maximumaantal tekens per reactie in om antwoorden beknopt te houden. La
 
 De rechterzijbalk bevat acties voor de hele thread. Je kunt ook acties uitvoeren op een of meer threads vanuit elke lijst met **Threads** door de avatar van de auteur (of het peilingpictogram) van een thread te selecteren om selectievakjes en de werkbalk voor batchacties weer te geven. Als je elke thread op de pagina selecteert, kun je de selectie uitbreiden naar alle overeenkomende threads onder de huidige filters, en de meeste acties bieden een knop **Ongedaan maken** in het bevestigingsbericht.
 
-Welke acties je ziet, hangt af van jouw rechten. Groepsadmins kunnen threads beheren en de groepsinstellingen kunnen leden toestaan om bepaalde beheeracties uit te voeren. Zie [Groepsrechten](/en/user_manual/groups/settings/permissions).
+Welke acties je ziet, hangt af van jouw rol en rechten. Groepsadmins, moderators en threadadmins kunnen threads beheren, en groepsinstellingen bepalen wat leden kunnen bewerken of van labels kunnen voorzien. Zie [Groepsrollen](/en/user_manual/groups/roles) en [Groepsrechten](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

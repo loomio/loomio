@@ -5,25 +5,25 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 554aaa31dda5156e
   open-invite-people: bf1beadd769233ff
   choose-an-audience: e25d05ed23f28ef8
   check-your-recipients: ac5b2055fce15079
   invite-by-name-or-email: 42fbbf1ffb5e7ad8
-  guest-access: 0f066ab12f893179
+  guest-access: 1a24632022b33aba
   send-invitations-and-notifications: 6402c03811f46054
-  manage-thread-members: 83c83d136750e0e3
+  manage-thread-members: 25f936286289a00f
 title: Inviter des personnes
 title_source: b926eb8921d85971
 title_generated: 6dcdecac01939914
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ Les invités peuvent lire le fil, y compris ses commentaires antérieurs, et ajo
 
 Les invités reçoivent automatiquement un vote dans les sondages ouverts configurés pour attribuer des votes aux nouveaux membres du fil. Pour les autres sondages, ajoutez-les séparément via [Gérer les électeurs](/en/user_manual/polls/manage_voters).
 
-Les administrateurs du groupe peuvent inviter des invités lorsque l’abonnement du groupe permet l’accès des invités. Les membres du groupe peuvent également inviter des invités si le groupe l’autorise. Consultez [Permissions du groupe](/en/user_manual/groups/settings/permissions).
+Les administrateurs et les modérateurs du groupe peuvent inviter des invités lorsque l’abonnement du groupe permet l’accès des invités. Les membres du groupe peuvent également inviter des invités lorsque [Les membres peuvent inviter des invités](/en/user_manual/groups/settings/permissions#members-can-invite-guests) est activé.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Ouvrez **Notifié⋅e(s)** dans la barre latérale du fil pour voir qui a reçu 
 
 Utilisez **Trouver ou inviter des personnes** pour filtrer la liste des membres actuels du fil. Videz le champ pour afficher à nouveau la liste complète et utilisez les commandes de pagination pour parcourir les listes plus longues. La sélection de destinataires remplace temporairement la liste des membres par le message d’invitation jusqu’à l’envoi de l’invitation ou à l’effacement de la sélection.
 
-Les administrateurs du fil et les administrateurs du groupe peuvent retirer un invité en ouvrant le menu à trois points (**⋯**) à côté de son nom et en sélectionnant **Retirer de la discussion**. Les membres du groupe conservent leur accès grâce à leur appartenance au groupe.
+Les administrateurs du groupe, les modérateurs et les administrateurs du fil peuvent retirer un invité en ouvrant le menu à trois points (**⋯**) à côté de son nom et en sélectionnant **Retirer de la discussion**. Les membres du groupe conservent leur accès grâce à leur appartenance au groupe.

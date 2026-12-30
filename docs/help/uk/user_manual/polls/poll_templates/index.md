@@ -1,13 +1,13 @@
 ---
 title: Шаблони опитувань
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: b4130a9aeafc8017
-  who-can-manage-templates: 7efd1f9d370e3ab5
+  who-can-manage-templates: 3d37368282dba04c
   create-a-poll-template: addd797277703d90
   template-title-subtitle-and-help: bde73b31ef8426c1
   voting-method: f075edf2f5cbde91
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: 561005edd193bd51
   save-a-poll-as-a-template: 5196c1531ed52a96
   start-a-new-template: '0994928f5615d47b'
-  configure-the-template: 57e01832098570d4
+  configure-the-template: 224878305239efc0
   edit-a-default-template: 67911f53fea43022
 title_source: 114cca246e357304
 title_generated: 63dfb2c360af57d6
@@ -88,7 +88,7 @@ title_generated: 63dfb2c360af57d6
 
 ![Форма шаблону опитування «Подання щодо фінансування регати» із заголовком, підзаголовком, текстом довідки та методом голосування](poll_template_new.png)
 
-Для окремих опитувань налаштування **Лише адміністратори можуть додавати вкладення** дозволяє додавати нові файли та зображення в тексті (зокрема у відповідях на опитування та відповідях на коментарі) лише адміністраторам теми та адміністраторам групи. Опитування в наявній темі використовують налаштування вкладень цієї теми. Зміна шаблону впливає лише на майбутні опитування.
+Для окремих опитувань налаштування **Лише адміністратори можуть додавати вкладення** дозволяє додавати нові файли та зображення в тексті (зокрема у відповідях на опитування та відповідях на коментарі) лише адміністраторам групи, модераторам та адміністраторам теми. Опитування в наявній темі використовують налаштування вкладень цієї теми. Зміна шаблону впливає лише на майбутні опитування.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ title_generated: 63dfb2c360af57d6
 
 ### Хто може керувати шаблонами
 
-Адміністратори групи та модератори можуть створювати шаблони опитувань у своїй групі та керувати ними, тоді як адміністратори групи керують видимістю та порядком стандартних шаблонів. Адміністратори групи також можуть увімкнути параметр **Учасники можуть створювати шаблони** в розділі **Налаштування групи** → **Дозволи**, щоб учасники групи могли створювати шаблони та керувати тими, які вони створили.
+Адміністратори групи та модератори можуть створювати шаблони опитувань у своїй групі та керувати ними, тоді як адміністратори групи керують видимістю та порядком стандартних шаблонів. Адміністратори групи також можуть увімкнути параметр [Учасники можуть створювати шаблони](/en/user_manual/groups/settings/permissions#members-can-create-templates) в розділі **Налаштування групи** → **Дозволи**, щоб учасники групи могли створювати шаблони та керувати тими, які вони створили.

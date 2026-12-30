@@ -5,26 +5,26 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 88c8e8b3d9adcca1
   open-invite-people: 913fdcfc66b161f9
   choose-an-audience: bea4714b12f24121
   check-your-recipients: d778f3c3039fbe78
   invite-by-name-or-email: f43ef91c5301c31d
-  guest-access: 4b1dbcfea092c60b
+  guest-access: e50b3fe8232558d0
   send-invitations-and-notifications: d890d27da58f8e8a
-  manage-thread-members: 182ba4f3ca844fab
+  manage-thread-members: 1b098f0d0f001de2
 title: Zvaní lidí
 title_source: b926eb8921d85971
 title_generated: 41fc2cbeb413b917
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -96,7 +96,7 @@ Hosté mohou číst vlákno včetně dřívějších komentářů a přidávat k
 
 Hosté automaticky získají hlas v otevřených anketách, které jsou nastavené tak, aby přidělovaly hlasy novým členům vlákna. U ostatních anket je přidej samostatně přes [Správu hlasujících](/en/user_manual/polls/manage_voters).
 
-Správci skupiny mohou zvát hosty, pokud tarif skupiny podporuje přístup hostů. Členové skupiny mohou také zvát hosty, pokud to skupina umožňuje. Viz [Oprávnění ve skupině](/en/user_manual/groups/settings/permissions).
+Správci skupiny a moderátoři mohou zvát hosty, pokud tarif skupiny podporuje přístup hostů. Členové skupiny mohou také zvát hosty, pokud je povoleno [Členové mohou zvát hosty](/en/user_manual/groups/settings/permissions#members-can-invite-guests).
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ V postranním panelu vlákna otevři **Upozornění lidé** a zjisti, kdo dostal
 
 Pomocí pole **Najít nebo pozvat lidi** filtruj seznam současných členů vlákna. Vymaž obsah pole a znovu se zobrazí celý seznam. U delších seznamů použij ovládací prvky stránkování. Výběr příjemců dočasně nahradí seznam členů zprávou pozvánky, dokud pozvánku neodešleš nebo výběr nezrušíš.
 
-Správci vlákna a správci skupiny mohou odebrat hosta otevřením nabídky se třemi tečkami (**⋯**) vedle jeho jména a výběrem **Odebrat z diskuse**. Členům skupiny zůstává přístup díky členství ve skupině.
+Správci skupiny, moderátoři a správci vlákna mohou odebrat hosta otevřením nabídky se třemi tečkami (**⋯**) vedle jeho jména a výběrem **Odebrat z diskuse**. Členům skupiny zůstává přístup díky členství ve skupině.

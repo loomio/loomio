@@ -1,13 +1,13 @@
 ---
 title: Шаблоны голосований
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: '09bac7681e733a0b'
-  who-can-manage-templates: 660321a4d802eb62
+  who-can-manage-templates: cee2329ebe1bdb7b
   create-a-poll-template: 051a5e4c0d4e5414
   template-title-subtitle-and-help: a9f295ba436f528e
   voting-method: cec1548f244232e7
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: 8b0d19f0646f46a2
   save-a-poll-as-a-template: 2557a67bf79982df
   start-a-new-template: 9b7d719a57f2d6ea
-  configure-the-template: 3d9d4f3cb0cc6c49
+  configure-the-template: 026a55d0cf04272d
   edit-a-default-template: 349008cb5bf00d09
 title_source: 114cca246e357304
 title_generated: 791f225f6cb4ad29
@@ -88,7 +88,7 @@ title_generated: 791f225f6cb4ad29
 
 ![Форма шаблона опроса «Regatta funding motion» с названием, подзаголовком, текстом справки и способом голосования](poll_template_new.png)
 
-Для отдельных опросов настройка **Только администраторы могут добавлять вложения** разрешает добавлять новые файлы и изображения в текст (в том числе в ответах на опрос и ответах на комментарии) только администраторам ветки и администраторам группы. Опросы внутри существующей ветки используют настройку вложений этой ветки. Изменение шаблона влияет только на будущие опросы.
+Для отдельных опросов настройка **Только администраторы могут добавлять вложения** разрешает добавлять новые файлы и изображения в текст (в том числе в ответах на опрос и ответах на комментарии) только администраторам группы, модераторам и администраторам ветки. Опросы внутри существующей ветки используют настройку вложений этой ветки. Изменение шаблона влияет только на будущие опросы.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ title_generated: 791f225f6cb4ad29
 
 ### Кто может управлять шаблонами
 
-Администраторы группы и модераторы могут создавать шаблоны опросов в своей группе и управлять ими, при этом администраторы группы управляют видимостью и порядком стандартных шаблонов. Администраторы группы также могут включить настройку **Участники могут создавать шаблоны.** в разделе **Настройки группы** → **Разрешения**, чтобы участники группы могли создавать шаблоны и управлять шаблонами, которые создали сами.
+Администраторы группы и модераторы могут создавать шаблоны опросов в своей группе и управлять ими, при этом администраторы группы управляют видимостью и порядком стандартных шаблонов. Администраторы группы также могут включить настройку [Участники могут создавать шаблоны](/en/user_manual/groups/settings/permissions#members-can-create-templates) в разделе **Настройки группы** → **Разрешения**, чтобы участники группы могли создавать шаблоны и управлять шаблонами, которые создали сами.

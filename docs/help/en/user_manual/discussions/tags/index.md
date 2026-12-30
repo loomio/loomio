@@ -14,7 +14,7 @@ On **All groups** or a group page, select **Tags** above the thread, poll, or ta
 
 ## Apply tags
 
-You can tag your own discussions, polls, outcomes, and comments. Group admins, thread admins, and people with permission to edit the discussion context can tag any item in an unlocked thread. In direct threads, all participants can tag any item.
+You can tag your own discussions, polls, outcomes, and comments. Group admins, moderators, thread admins, and people with permission to edit the discussion context can tag any item in an unlocked thread. In direct threads, all participants can tag any item.
 
 When starting a thread or poll, select the **Tags** field and choose one or more tags. Start typing to filter the list. Select a tag again, or select **×** on the tag, to remove it.
 
@@ -25,8 +25,8 @@ When starting a thread or poll, select the **Tags** field and choose one or more
 Who can create tags depends on group roles and permissions:
 
 - **Parent-group admins** can always create tags for the parent group and its subgroups.
-- **Subgroup admins** can create tags when tagging content in their subgroup.
-- **Group members** who can tag content can also create tags while **Members can create tags** is enabled (on by default). If a group admin disables it, members can only use existing organization tags and default tags from templates in that group.
+- **Subgroup admins and moderators** can create tags when tagging content in their group.
+- **Group members** who can tag content can also create tags while [Members can create tags](/en/user_manual/groups/settings/permissions#members-can-create-tags) is enabled (on by default). If a group admin disables it, members can only use existing organization tags and default tags from templates in that group.
 
 To create a tag while starting a thread or poll, type its name in the **Tags** field and press Enter.
 

@@ -1,10 +1,10 @@
 ---
 title: Configuración
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: c29b1e0b3e3de1ee
   delete: 400b1d1bcfebb135
   save-bookmark: defb9dd0afe73146
-  save-as-template: d5d5dfb5712f7fd3
+  save-as-template: 79c1c69187789016
   editing-settings-before-voting-opens: edfa713aa2883957
   step-1-details: d7b254a5d4335b97
   poll-settings: 7c3deed6d958598e
@@ -278,7 +278,7 @@ Selecciona **Editar** (en la barra de acciones para encuestas en borrador, o den
 
 Selecciona **Guardar como plantilla** para reutilizar el contenido, las opciones de voto, las explicaciones y la configuración de la encuesta. Revisa el formulario con los campos ya rellenados, dale un nombre y un subtítulo a la plantilla y selecciona **Guardar plantilla**. Las personas del grupo podrán elegirla al iniciar una nueva encuesta.
 
-Los admins del grupo pueden guardar plantillas. Los miembros también pueden guardarlas cuando **Los miembros pueden crear plantillas** está activado en los permisos del grupo. Consulta [Plantillas de encuestas](/en/user_manual/polls/poll_templates) para obtener más detalles.
+Los admins del grupo y los moderadores pueden guardar plantillas. Los miembros también pueden guardarlas cuando [Los miembros pueden crear plantillas](/en/user_manual/groups/settings/permissions#members-can-create-templates) está activado. Consulta [Plantillas de encuestas](/en/user_manual/polls/poll_templates) para obtener más detalles.
 
 <!-- translation-section: notification-history -->
 

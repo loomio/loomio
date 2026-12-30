@@ -5,25 +5,25 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: 64d1fa2c1b4af132
   open-invite-people: f480ea07ae996286
   choose-an-audience: cc3d45ec5a65da6f
   check-your-recipients: 82a089eb2393eba9
   invite-by-name-or-email: 218ef835e320b21a
-  guest-access: c26aa14ecb4615b0
+  guest-access: 2fd2c7f7d6b7912d
   send-invitations-and-notifications: e6795e76dde8ca01
-  manage-thread-members: dcf5f1aff21650ed
+  manage-thread-members: ad66901b27f6a40d
 title: Запрошення людей
 title_source: b926eb8921d85971
 title_generated: 596ec23ae41c2feb
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 Гості автоматично отримують голос у відкритих опитуваннях, налаштованих надавати голоси новим учасникам теми. Для інших опитувань додайте їх окремо через [Керування виборцями](/en/user_manual/polls/manage_voters).
 
-Адміністратори групи можуть запрошувати гостей, якщо тарифний план групи підтримує гостьовий доступ. Учасники групи також можуть запрошувати гостей, якщо група це дозволяє. Див. [Дозволи групи](/en/user_manual/groups/settings/permissions).
+Адміністратори групи та модератори можуть запрошувати гостей, якщо тарифний план групи підтримує гостьовий доступ. Учасники групи також можуть запрошувати гостей, якщо ввімкнено параметр [Учасники можуть запрошувати гостей](/en/user_manual/groups/settings/permissions#members-can-invite-guests).
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 Використовуйте поле **Знайти або запросити людей**, щоб фільтрувати список поточних учасників теми. Очистьте поле, щоб знову показати повний список, і використовуйте елементи переходу між сторінками для перегляду довших списків. Вибір одержувачів тимчасово замінює список учасників повідомленням запрошення, доки ви не надішлете його або не скасуєте вибір.
 
-Адміністратори теми та адміністратори групи можуть видалити гостя, відкривши меню з трьома крапками (**⋯**) поруч із його іменем і вибравши **Видалити з обговорення**. Учасники групи зберігають доступ завдяки участі в групі.
+Адміністратори групи, модератори та адміністратори теми можуть видалити гостя, відкривши меню з трьома крапками (**⋯**) поруч із його іменем і вибравши **Видалити з обговорення**. Учасники групи зберігають доступ завдяки участі в групі.

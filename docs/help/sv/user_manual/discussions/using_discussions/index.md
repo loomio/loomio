@@ -10,8 +10,8 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: e61dd99c32d53f96
-  actions: 4f36516c8e5cef17
+  thread-settings-and-display: 0bcb189d028248a4
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -29,8 +29,8 @@ generated:
   invite-people: 57f81808de43fb3e
   seen-by: 97ba6060c8df0804
   notified: 6245f0c8da2b988b
-  thread-settings-and-display: 0e792adaf5126c17
-  actions: 43534a163bed1594
+  thread-settings-and-display: 376a15997e5a8952
+  actions: '08bc83de51b4f505'
   print: ec1defcc5c9e2391
   markdown: 9e02f5356f84399e
   pin-or-unpin-a-thread: 627a15a166212710
@@ -42,10 +42,10 @@ title_source: 99e2d1eb313f35c4
 title_generated: 566a1e9ce9df2aff
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 needs_review:
   markdown: check the interface label "**Totalt**" for "**Total**"
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -150,7 +150,7 @@ Välj **Bjud in deltagare** i den högra sidopanelen för att bjuda in personer 
 
 ## Trådinställningar
 
-Trådadministratörer och gruppadministratörer kan öppna **Trådinställningar** för att styra hur svar ordnas och ange andra inställningar för diskussionen.
+Gruppadministratörer, moderatorer och trådadministratörer kan öppna **Trådinställningar** för att styra hur svar ordnas och ange andra inställningar för diskussionen.
 
 ![Trådinställningar med layout, begränsningar för omröstningar, behörigheter för bilagor och en längdgräns för kommentarer](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ När inställningen är markerad kan ingen starta en ny omröstning förrän den
 
 ### Endast administratörer kan lägga till bilagor
 
-Aktivera den här inställningen för att endast låta trådadministratörer och gruppadministratörer lägga till nya filer och bilder direkt i texten i hela tråden, inklusive i omröstningssvar och svar via e-post. Befintliga bilagor är fortfarande tillgängliga, och deltagare kan fortfarande redigera sin text eller ta bort bilagor.
+Aktivera den här inställningen för att endast låta gruppadministratörer, moderatorer och trådadministratörer lägga till nya filer och bilder direkt i texten i hela tråden, inklusive i omröstningssvar och svar via e-post. Befintliga bilagor är fortfarande tillgängliga, och deltagare kan fortfarande redigera sin text eller ta bort bilagor.
 
 Diskussionsmallar och omröstningsmallar kan ange den här inställningen för nya trådar. Se [Diskussionsmallar](/en/user_manual/discussions/templates) och [Omröstningsmallar](/en/user_manual/polls/poll_templates).
 
 ### Längdgräns för kommentarer
 
-Ange ett högsta antal tecken per kommentar för att hålla svaren kortfattade. Lämna fältet tomt om du inte vill ha någon gräns. Gränsen gäller alla, inklusive gruppadministratörer och trådadministratörer.
+Ange ett högsta antal tecken per kommentar för att hålla svaren kortfattade. Lämna fältet tomt om du inte vill ha någon gräns. Gränsen gäller alla, inklusive gruppadministratörer, moderatorer och trådadministratörer.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Ange ett högsta antal tecken per kommentar för att hålla svaren kortfattade. 
 
 Den högra sidopanelen visar åtgärder för hela tråden. Du kan också utföra åtgärder på en eller flera trådar från valfri **Trådar**-lista genom att välja en tråds författaravatar (eller omröstningsikon) för att visa kryssrutor och verktygsfältet för massåtgärder. Om du väljer alla trådar på sidan kan du utöka markeringen till alla matchande trådar under de aktuella filtren, och de flesta åtgärder har en **Ångra**-knapp i bekräftelsemeddelandet.
 
-Vilka åtgärder du ser beror på dina behörigheter. Gruppadministratörer kan hantera trådar, och gruppinställningarna kan tillåta medlemmar att använda vissa hanteringsåtgärder. Se [Gruppbehörigheter](/en/user_manual/groups/settings/permissions).
+Vilka åtgärder du ser beror på din roll och dina behörigheter. Gruppadministratörer, moderatorer och trådadministratörer kan hantera trådar, och gruppinställningarna styr vad medlemmar kan redigera eller tagga. Se [Grupproller](/en/user_manual/groups/roles) och [Gruppbehörigheter](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

@@ -11,7 +11,7 @@ sections:
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   managing-polls: ba0aa9f0f1421ef5
   edit-poll: c3ad4afdb94744ec
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   notification-history: d74b1b46e1d493c9
   export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
@@ -37,7 +37,7 @@ generated:
   editing-settings-before-voting-opens: 2aadcffe16acb426
   managing-polls: 94a749e679a8e6c9
   edit-poll: 7b2a714e8d252cc6
-  save-as-template: 5ce51486179e5049
+  save-as-template: 698d3154917f7115
   notification-history: 5cb018011a486021
   export-poll: eee76bd7dd70f270
   print: 84b719225f0ccf01
@@ -56,10 +56,10 @@ title_source: 74a883a037bc227f
 title_generated: 8a545ebb6beb86ab
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 needs_review:
   quorum: use "kvorum" instead of "quorum" for "quorum"
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -278,7 +278,7 @@ Välj **Redigera** (i åtgärdsfältet för utkast eller i menyn med tre punkter
 
 Välj **Spara som mall** för att återanvända omröstningens innehåll, röstalternativ, förklaringar och inställningar. Granska det förifyllda formuläret, ge mallen ett namn och en underrubrik och välj **Spara mall**. Personer i gruppen kan sedan välja den när de startar en ny omröstning.
 
-Gruppadmins kan spara mallar. Medlemmar kan också spara dem när **Medlemmar kan skapa mallar** är aktiverat i gruppens behörigheter. Se [Omröstningsmallar](/en/user_manual/polls/poll_templates) för mer information.
+Gruppadmins och moderatorer kan spara mallar. Medlemmar kan också spara dem när [Medlemmar kan skapa mallar](/en/user_manual/groups/settings/permissions#members-can-create-templates) är aktiverat. Se [Omröstningsmallar](/en/user_manual/polls/poll_templates) för mer information.
 
 <!-- translation-section: notification-history -->
 

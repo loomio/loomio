@@ -1,13 +1,13 @@
 ---
 title: תבניות סקר
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: 3ad7763d8dd3c252
-  who-can-manage-templates: 6720dbcb568d5e5e
+  who-can-manage-templates: 6b44dbf533d16d51
   create-a-poll-template: 93377a41bc54bac4
   template-title-subtitle-and-help: 6f0fea384fcc51de
   voting-method: 317ed08d63b294b4
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: c14b1cd050580eaf
   save-a-poll-as-a-template: 1090e87ac75a1524
   start-a-new-template: 2884c458c2eec871
-  configure-the-template: 36df903e54b94fb8
+  configure-the-template: afd851b7c523599f
   edit-a-default-template: eb4928f55f5e7e1a
 title_source: 114cca246e357304
 title_generated: 9e12dfd46f55c441
@@ -88,7 +88,7 @@ title_generated: 9e12dfd46f55c441
 
 ![טופס תבנית הסקר להצעת המימון לרגאטה המציג כותרת, כותרת משנה, טקסט עזרה ושיטת הצבעה](poll_template_new.png)
 
-בסקרים עצמאיים, ההגדרה **רק מנהלים יכולים להוסיף קבצים מצורפים** מאפשרת רק למנהלי השרשור ולמנהלי הקבוצה להוסיף קבצים חדשים ותמונות בגוף התוכן (גם בתגובות להצבעה ובתגובות אחרות). בסקרים בתוך שרשור קיים חלה הגדרת הקבצים המצורפים של אותו שרשור. שינוי תבנית משפיע רק על סקרים עתידיים.
+בסקרים עצמאיים, ההגדרה **רק מנהלים יכולים להוסיף קבצים מצורפים** מאפשרת רק למנהלי הקבוצה, למודרטורים ולמנהלי השרשור להוסיף קבצים חדשים ותמונות בגוף התוכן (גם בתגובות להצבעה ובתגובות אחרות). בסקרים בתוך שרשור קיים חלה הגדרת הקבצים המצורפים של אותו שרשור. שינוי תבנית משפיע רק על סקרים עתידיים.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ title_generated: 9e12dfd46f55c441
 
 ### מי יכול לנהל תבניות
 
-מנהלי קבוצה ומודרטורים יכולים ליצור ולנהל תבניות סקר בקבוצה שלהם, בעוד שמנהלי קבוצה מנהלים את הנראות והסדר של תבניות ברירת המחדל. מנהלי קבוצה יכולים גם להפעיל את **חברים יכולים ליצור תבניות** תחת **הגדרות קבוצה** → **הרשאות** כדי שחברים יוכלו ליצור תבניות ולנהל את התבניות שיצרו.
+מנהלי קבוצה ומודרטורים יכולים ליצור ולנהל תבניות סקר בקבוצה שלהם, בעוד שמנהלי קבוצה מנהלים את הנראות והסדר של תבניות ברירת המחדל. מנהלי קבוצה יכולים גם להפעיל את [חברים יכולים ליצור תבניות](/en/user_manual/groups/settings/permissions#members-can-create-templates) תחת **הגדרות קבוצה** → **הרשאות** כדי שחברים יוכלו ליצור תבניות ולנהל את התבניות שיצרו.

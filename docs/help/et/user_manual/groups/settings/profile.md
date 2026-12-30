@@ -11,14 +11,14 @@ generated:
   cover-image-and-logo: 6e3a495975564bb7
   name: 5a7e4d5a5e7a4f34
   handle: b8770a2a46bff9db
-title: Grupi profiil
-title_source: 4932e030e9b908fe
-title_generated: 51412442f42716b3
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: Profiil
+title_source: d696a35bdd1883da
+title_generated: 219df952633cb232
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->

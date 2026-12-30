@@ -1,8 +1,8 @@
 ---
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   template-tags: 3ddcc6c204aa843f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
@@ -11,8 +11,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: 0bd4b1bc05c07818
-  apply-tags: c387381f7be50cde
-  create-tags: 5fe97e3583dd0c3e
+  apply-tags: e8d0ccecec27cf1b
+  create-tags: bc52f5e2b4090c71
   template-tags: eaca3c395d1c4602
   edit-tags: cc79e6301595b08e
   edit-tag-in-thread-or-poll: a41f265ccc005dd6
@@ -22,11 +22,11 @@ generated:
 title: Kategorijų žymos
 title_source: c86f6830bf302394
 title_generated: b85d15f4f3f06a1b
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -45,7 +45,7 @@ Puslapyje **Visos grupės** arba grupės puslapyje pasirink **Žymos** virš gij
 
 ## Taikyti žymas
 
-Gali žymėti savo diskusijas, apklausas, išvadas ir komentarus. Grupių administratoriai, gijų administratoriai ir asmenys, turintys leidimą redaguoti diskusijos kontekstą, gali žymėti bet kurį elementą neužrakintoje gijoje. Tiesioginėse gijose bet kurį elementą gali žymėti visi dalyviai.
+Gali žymėti savo diskusijas, apklausas, išvadas ir komentarus. Grupių administratoriai, moderatoriai, gijų administratoriai ir asmenys, turintys leidimą redaguoti diskusijos kontekstą, gali žymėti bet kurį elementą neužrakintoje gijoje. Tiesioginėse gijose bet kurį elementą gali žymėti visi dalyviai.
 
 Pradedant giją ar apklausą, pasirink lauką **Žymos** ir pasirink vieną ar kelias žymas. Pradėk rašyti, kad filtruotum sąrašą. Norint pašalinti žymą, pasirink ją dar kartą arba paspausk **×** ant žymos.
 
@@ -56,8 +56,8 @@ Pradedant giją ar apklausą, pasirink lauką **Žymos** ir pasirink vieną ar k
 Kas gali kurti žymas, priklauso nuo grupės vaidmenų ir leidimų:
 
 - **Pagrindinės grupės administratoriai** visada gali kurti žymas pagrindinei grupei ir jos pogrupiams.
-- **Pogrupio administratoriai** gali kurti žymas žymėdami turinį savo pogrupyje.
-- **Grupės nariai**, galintys žymėti turinį, taip pat gali kurti žymas, kol įjungtas nustatymas **Nariai gali kurti žymas** (įjungta pagal numatytuosius nustatymus). Jei grupės administratorius jį išjungia, nariai gali naudoti tik esamas organizacijos žymas ir numatytąsias žymas iš tos grupės šablonų.
+- **Pogrupio administratoriai ir moderatoriai** gali kurti žymas žymėdami turinį savo grupėje.
+- **Grupės nariai**, galintys žymėti turinį, taip pat gali kurti žymas, kol įjungtas nustatymas [Nariai gali kurti žymas](/en/user_manual/groups/settings/permissions#members-can-create-tags) (įjungta pagal numatytuosius nustatymus). Jei grupės administratorius jį išjungia, nariai gali naudoti tik esamas organizacijos žymas ir numatytąsias žymas iš tos grupės šablonų.
 
 Norint sukurti žymą pradedant giją ar apklausą, įvesk jos pavadinimą lauke **Žymos** ir paspausk „Enter“.
 

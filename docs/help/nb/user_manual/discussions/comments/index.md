@@ -9,10 +9,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 0be3aeb815c9ac4c
   reading-comments: 59fdf36bca3be9bb
@@ -23,17 +23,17 @@ generated:
   translating-comments: 0b0ff5e9f2e80bbf
   comment-actions: 2be1dde092580a66
   add-a-comment-to-jump-to: b8d9d19ee6a5f3e2
-  edit-a-comment-and-view-changes: 5903204d662d8799
+  edit-a-comment-and-view-changes: 0f8b317bce6666db
   copy-a-comment-link: 3bf1e7625d260631
   view-notification-history: a80113879f99d914
-  discard-restore-or-delete-a-comment: 0cbea92231932fe6
+  discard-restore-or-delete-a-comment: f2d9c4c4bb8837ce
 title: Kommentarer
 title_source: 355f79f29d7d3c2d
 title_generated: be79317bd85c721c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -128,8 +128,8 @@ Velg **Fjern fra tidslinjen** for å fjerne elementet fra **Hopp til**.
 
 Du kan redigere en kommentar når:
 
-- du skrev den og gruppen tillater at medlemmer redigerer egne kommentarer; eller
-- du er gruppeadmin og **Gruppeadminer kan redigere medlemmenes kommentarer** er aktivert i [Gruppetillatelser](/en/user_manual/groups/settings/permissions).
+- du skrev den og [Medlemmer kan redigere egne kommentarer](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments) er aktivert; eller
+- du er gruppeadmin, moderator eller trådadmin og [Adminer kan redigere medlemmenes kommentarer](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) er aktivert.
 
 Velg **Rediger** under en kommentar for å oppdatere den. Redigerte kommentarer har en **Redigert**-lenke under seg; velg **Redigert** for å se redigeringshistorikken. Røde markeringer viser fjernet tekst, og grønne markeringer viser tekst som er lagt til. Loomio registrerer hvem som gjorde hver endring, og når.
 
@@ -153,7 +153,7 @@ Velg **Kopier lenke** for å kopiere kommentarens direkte nettadresse, slik at d
 
 ### Forkast, gjenopprett eller slett en kommentar
 
-Når du forkaster en kommentar, skjules innholdet fra tråden, men en plassholder blir stående slik at kommentaren kan gjenopprettes senere. Du kan forkaste dine egne kommentarer fra menyen med tre prikker (**⋯**) ved å velge **Forkast**. Gruppeadminer kan forkaste alle kommentarer.
+Når du forkaster en kommentar, skjules innholdet fra tråden, men en plassholder blir stående slik at kommentaren kan gjenopprettes senere. Du kan forkaste dine egne kommentarer fra menyen med tre prikker (**⋯**) ved å velge **Forkast**. Gruppeadminer, moderatorer og trådadminer kan forkaste alle kommentarer.
 
 **Gjenopprett en kommentar**
 
@@ -163,6 +163,6 @@ En forkastet kommentar vises som **Element fjernet**. Åpne menyen med tre prikk
 
 Når du sletter en kommentar, fjernes den permanent. Dette kan ikke angres.
 
-Gruppeadminer kan slette alle forkastede kommentarer. Medlemmer kan slette sine egne forkastede kommentarer permanent når **Medlemmer kan slette egne kommentarer** er aktivert under [Gruppetillatelser](/en/user_manual/groups/settings/permissions).
+Gruppeadminer, moderatorer og trådadminer kan slette alle forkastede kommentarer uten svar permanent. Medlemmer kan slette sine egne forkastede kommentarer permanent når [Medlemmer kan slette egne kommentarer](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments) er aktivert.
 
 Åpne menyen med tre prikker (**⋯**) på en oppføring merket **Element fjernet**, velg **Slett**, og bekreft den permanente slettingen.

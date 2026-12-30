@@ -9,10 +9,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 4a70943a29ff07c7
   reading-comments: 7d05880b52fa66de
@@ -23,17 +23,17 @@ generated:
   translating-comments: 4d8ed2cd119b349e
   comment-actions: 4b5448a0fe7d414a
   add-a-comment-to-jump-to: ae1175dc8422d5ce
-  edit-a-comment-and-view-changes: 5f708c1e1cc81998
+  edit-a-comment-and-view-changes: 49db6917e55c87ae
   copy-a-comment-link: a0279b131342fe38
   view-notification-history: 7441569a6734574a
-  discard-restore-or-delete-a-comment: 8a6a7e1be1e2d6f5
+  discard-restore-or-delete-a-comment: 775cd4d183e4ba86
 title: Komentāri
 title_source: 355f79f29d7d3c2d
 title_generated: 2e9cd16fd429dbec
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -128,8 +128,8 @@ Izvēlies **Noņemt no laika joslas**, lai noņemtu vienumu no **Pāriet uz**.
 
 Vari rediģēt komentāru, ja:
 
-- tu to uzrakstīji un grupa ļauj dalībniekiem rediģēt savus komentārus; vai
-- esi grupas administrators un sadaļā [Grupas atļaujas](/en/user_manual/groups/settings/permissions) ir iespējots iestatījums **Administratori var rediģēt dalībnieku komentārus**.
+- tu to uzrakstīji un ir iespējots iestatījums [Dalībnieki var rediģēt savus komentārus](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments); vai
+- esi grupas administrators, moderators vai pavediena administrators un ir iespējots iestatījums [Administratori var rediģēt dalībnieku komentārus](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
 Izvēlies **Rediģēt** zem komentāra, lai to atjauninātu. Rediģētiem komentāriem apakšā ir redzama saite **Rediģēts**; izvēlies **Rediģēts**, lai skatītu izmaiņu vēsturi. Sarkanā krāsā ir iezīmēts noņemtais teksts, bet zaļā krāsā — pievienotais teksts. Loomio reģistrē, kurš un kad veica katru labojumu.
 
@@ -153,7 +153,7 @@ Atver trīs punktu izvēlni (**⋯**) blakus komentāram un izvēlies **Paziņoj
 
 ### Komentāra atmešana, atjaunošana vai dzēšana
 
-Komentāra atmešana paslēpj tā saturu pavedienā, atstājot vietturi, lai to vēlāk varētu atjaunot. Savus komentārus vari atmest trīs punktu izvēlnē (**⋯**), izvēloties **Atmest**. Grupas administratori var atmest jebkuru komentāru.
+Komentāra atmešana paslēpj tā saturu pavedienā, atstājot vietturi, lai to vēlāk varētu atjaunot. Savus komentārus vari atmest trīs punktu izvēlnē (**⋯**), izvēloties **Atmest**. Grupas administratori, moderatori un pavediena administratori var atmest jebkuru komentāru.
 
 **Komentāra atjaunošana**
 
@@ -163,6 +163,6 @@ Atmests komentārs tiek rādīts kā **Vienums noņemts**. Atver tā trīs punkt
 
 Komentāra dzēšana to noņem neatgriezeniski, un šo darbību nevar atsaukt.
 
-Grupas administratori var dzēst jebkuru atmestu komentāru. Dalībnieki var neatgriezeniski dzēst savus atmestos komentārus, ja sadaļā [Grupas atļaujas](/en/user_manual/groups/settings/permissions) ir ieslēgta opcija **Dalībnieki var dzēst savus komentārus**.
+Grupas administratori, moderatori un pavediena administratori var neatgriezeniski dzēst jebkuru atmestu komentāru, kuram nav atbilžu. Dalībnieki var neatgriezeniski dzēst savus atmestos komentārus, ja ir iespējots iestatījums [Dalībnieki var dzēst savus komentārus](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments).
 
 Atver trīs punktu izvēlni (**⋯**) pie ieraksta **Vienums noņemts**, izvēlies **Dzēst** un apstiprini neatgriezenisko dzēšanu.

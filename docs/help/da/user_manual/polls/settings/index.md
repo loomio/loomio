@@ -11,7 +11,7 @@ sections:
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   managing-polls: ba0aa9f0f1421ef5
   edit-poll: c3ad4afdb94744ec
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   notification-history: d74b1b46e1d493c9
   export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
@@ -37,7 +37,7 @@ generated:
   editing-settings-before-voting-opens: '0189ebfcfd47208e'
   managing-polls: c19cde20a3a92735
   edit-poll: 3b4665b8bd2934a2
-  save-as-template: 2327edc85f146ecc
+  save-as-template: 9c7fd38a9cd1c6aa
   notification-history: a900e906e224eaa1
   export-poll: 79fdf6d61b2c6053
   print: dd002020dc4c221c
@@ -56,10 +56,10 @@ title_source: 74a883a037bc227f
 title_generated: 9d44679e4d50d1a8
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 needs_review:
   quorum: use "kvorum" instead of "quorum" for "quorum"
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -278,7 +278,7 @@ Vælg **Rediger** (på handlingslinjen for kladdeafstemninger eller i menuen med
 
 Vælg **Gem som skabelon** for at genbruge afstemningens indhold, stemmemuligheder, forklaringer og indstillinger. Gennemgå den udfyldte formular, giv skabelonen et navn og en undertitel, og vælg **Gem skabelon**. Folk i gruppen kan derefter vælge den, når de starter en ny afstemning.
 
-Gruppeadmins kan gemme skabeloner. Medlemmer kan også gemme dem, når **Medlemmer kan oprette skabeloner** er aktiveret i gruppens tilladelser. Se [Afstemningsskabeloner](/en/user_manual/polls/poll_templates) for flere oplysninger.
+Gruppeadmins og moderatorer kan gemme skabeloner. Medlemmer kan også gemme dem, når [Medlemmer kan oprette skabeloner](/en/user_manual/groups/settings/permissions#members-can-create-templates) er aktiveret. Se [Afstemningsskabeloner](/en/user_manual/polls/poll_templates) for flere oplysninger.
 
 <!-- translation-section: notification-history -->
 

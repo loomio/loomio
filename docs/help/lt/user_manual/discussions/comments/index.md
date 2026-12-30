@@ -9,10 +9,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: c99bd9442c2b911f
   reading-comments: 52f32904dc1c53d6
@@ -23,17 +23,17 @@ generated:
   translating-comments: e720a4e522ef93a5
   comment-actions: ab82df9fee0a2a25
   add-a-comment-to-jump-to: 35da7e39fa62ea12
-  edit-a-comment-and-view-changes: 9470ed1f0e1e78de
+  edit-a-comment-and-view-changes: cc5b09a8af186023
   copy-a-comment-link: fb3bf32376045ac5
   view-notification-history: c4bd1846c1a722fd
-  discard-restore-or-delete-a-comment: 997755cb641189ef
+  discard-restore-or-delete-a-comment: a5fedffaabcd40a9
 title: Komentarai
 title_source: 355f79f29d7d3c2d
 title_generated: 8ed5f3b3a9401208
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 ---
 
@@ -128,8 +128,8 @@ Pasirink **Pašalinti iš laiko juostos**, kad pašalintum įrašą iš **Pereit
 
 Komentarą gali redaguoti, kai:
 
-- jį parašei tu ir grupė leidžia nariams redaguoti savo komentarus; arba
-- esi grupės administratorius ir puslapyje [Grupės leidimai](/en/user_manual/groups/settings/permissions) įjungta parinktis **Administratoriai gali redaguoti narių komentarus**.
+- jį parašei tu ir įjungta parinktis [Nariai gali redaguoti savo komentarus](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments); arba
+- esi grupės administratorius, moderatorius arba gijos administratorius ir įjungta parinktis [Administratoriai gali redaguoti narių komentarus](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
 Pasirink **Redaguoti** po komentaru, kad jį atnaujintum. Redaguoti komentarai po savimi rodo nuorodą **Redaguota**; pasirink **Redaguota**, kad peržiūrėtum pakeitimų istoriją. Raudonai paryškintas pašalintas tekstas, o žaliai – pridėtas tekstas. „Loomio“ fiksuoja, kas ir kada atliko kiekvieną pakeitimą.
 
@@ -153,7 +153,7 @@ Atidaryk trijų taškų meniu (**⋯**) šalia komentaro ir pasirink **Pranešim
 
 ### Komentaro atmetimas, atkūrimas arba ištrynimas
 
-Atmetus komentarą, jo turinys paslepiamas gijoje, bet paliekama žyma, kad vėliau jį būtų galima atkurti. Savo komentarus gali atmesti trijų taškų meniu (**⋯**) pasirinkus **Atmesti**. Grupės administratoriai gali atmesti bet kurį komentarą.
+Atmetus komentarą, jo turinys paslepiamas gijoje, bet paliekama žyma, kad vėliau jį būtų galima atkurti. Savo komentarus gali atmesti trijų taškų meniu (**⋯**) pasirinkus **Atmesti**. Grupės administratoriai, moderatoriai ir gijos administratoriai gali atmesti bet kurį komentarą.
 
 **Komentaro atkūrimas**
 
@@ -163,6 +163,6 @@ Atmestas komentaras rodomas kaip **Elementas pašalintas**. Atidaryk jo trijų t
 
 Ištrynus komentarą, jis pašalinamas visam laikui ir šio veiksmo negalima atšaukti.
 
-Grupės administratoriai gali ištrinti bet kurį atmestą komentarą. Nariai gali visam laikui ištrinti savo atmestus komentarus, kai skiltyje [Grupės leidimai](/en/user_manual/groups/settings/permissions) įjungta parinktis **Nariai gali ištrinti savo komentarus**.
+Grupės administratoriai, moderatoriai ir gijos administratoriai gali visam laikui ištrinti bet kurį atmestą komentarą, kuris neturi atsakymų. Nariai gali visam laikui ištrinti savo atmestus komentarus, kai įjungta parinktis [Nariai gali ištrinti savo komentarus](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments).
 
 Atidaryk įrašo **Elementas pašalintas** trijų taškų meniu (**⋯**), pasirink **Ištrinti** ir patvirtink ištrynimą visam laikui.

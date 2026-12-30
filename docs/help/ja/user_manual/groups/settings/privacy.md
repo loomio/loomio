@@ -1,10 +1,10 @@
 ---
-title: グループのプライバシー
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: プライバシー
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/settings/privacy.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 20e0f83ac6f5bcae
   open: 3913f73fccf45868
@@ -23,8 +23,8 @@ generated:
   how-people-join: e80287c12b679cb8
   group-directory: b2c22fd01043e42f
   visible-to-parent-group: c180db8e7ca4693f
-title_source: 8b4497d54a7fcd97
-title_generated: a6b025f09f180c95
+title_source: 54a57c3147c49f33
+title_generated: fd55785d80315153
 ---
 
 <!-- translation-section: introduction -->

@@ -1,8 +1,8 @@
 ---
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   template-tags: 3ddcc6c204aa843f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
@@ -11,8 +11,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: 3c4c5d8d87482642
-  apply-tags: b9668d3f4381d1a0
-  create-tags: 3bc5ad5d0698007c
+  apply-tags: 281e0aec388df1b6
+  create-tags: 4891733b77b167ae
   template-tags: adcebddeff924353
   edit-tags: ec28dd6f72ea1efc
   edit-tag-in-thread-or-poll: 42f328b946b07067
@@ -22,11 +22,11 @@ generated:
 title: Kategooriasildid
 title_source: c86f6830bf302394
 title_generated: a644bc8f9a21c472
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -45,7 +45,7 @@ Lehel **Kõik grupid** või grupi lehel vali lõimede, hääletuste või ülesan
 
 ## Rakenda sildid
 
-Saad sildistada oma arutelusid, hääletusi, järeldusi ja kommentaare. Grupi administraatorid, lõime administraatorid ja inimesed, kellel on õigus muuta arutelu konteksti, saavad sildistada iga üksuse lukustamata lõimes. Otselõimedes saavad kõik osalejad sildistada iga üksuse.
+Saad sildistada oma arutelusid, hääletusi, järeldusi ja kommentaare. Grupi administraatorid, moderaatorid, lõime administraatorid ja inimesed, kellel on õigus muuta arutelu konteksti, saavad sildistada iga üksuse lukustamata lõimes. Otselõimedes saavad kõik osalejad sildistada iga üksuse.
 
 Lõime või hääletuse alustamisel vali väli **Sildid** ja vali üks või mitu silti. Loendi filtreerimiseks alusta kirjutamist. Sildi eemaldamiseks vali see uuesti või vali sildil **×**.
 
@@ -56,8 +56,8 @@ Lõime või hääletuse alustamisel vali väli **Sildid** ja vali üks või mitu
 Kes saab silte luua, sõltub grupi rollidest ja õigustest:
 
 - **Põhigrupi administraatorid** saavad alati luua silte põhigrupi ja selle alamgruppide jaoks.
-- **Alamgrupi administraatorid** saavad luua silte oma alamgrupis sisu sildistamisel.
-- **Grupi liikmed**, kes saavad sisu sildistada, saavad samuti luua silte, kui säte **Liikmed saavad luua silte** on lubatud (vaikimisi sisse lülitatud). Kui grupi administraator selle keelab, saavad liikmed kasutada ainult olemasolevaid organisatsiooni silte ja selle grupi mallide vaikesilte.
+- **Alamgrupi administraatorid ja moderaatorid** saavad luua silte oma grupis sisu sildistamisel.
+- **Grupi liikmed**, kes saavad sisu sildistada, saavad samuti luua silte, kui [Liikmed saavad luua silte](/en/user_manual/groups/settings/permissions#members-can-create-tags) on lubatud (vaikimisi sisse lülitatud). Kui grupi administraator selle keelab, saavad liikmed kasutada ainult olemasolevaid organisatsiooni silte ja selle grupi mallide vaikesilte.
 
 Sildi loomiseks lõime või hääletuse alustamisel kirjuta selle nimi väljale **Sildid** ja vajuta Enter.
 

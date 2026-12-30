@@ -1,13 +1,13 @@
 ---
 title: Шаблоны апытанняў
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: 3fc7e1cca3bcbe3b
-  who-can-manage-templates: 9e77b232f4580847
+  who-can-manage-templates: 4b67cdb20d2abe3f
   create-a-poll-template: 064fd16253a392ef
   template-title-subtitle-and-help: b2bfcf7c8ea6088e
   voting-method: 1943d042087e702c
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: e7baa1f26a03403e
   save-a-poll-as-a-template: a92ddf341a0c0feb
   start-a-new-template: 88070d2d6572647a
-  configure-the-template: b5864d0220679ac5
+  configure-the-template: 4a9bea78fcd50932
   edit-a-default-template: db1a69085c134b06
 title_source: 114cca246e357304
 title_generated: 819e1c4bcf2cf380
@@ -88,7 +88,7 @@ title_generated: 819e1c4bcf2cf380
 
 ![Форма шаблону апытання «Прапанова па фінансаванні рэгаты» з назвай, падзагалоўкам, даведачным тэкстам і спосабам галасавання](poll_template_new.png)
 
-Для асобных апытанняў налада **Толькі адміністратары могуць дадаваць укладанні** дазваляе дадаваць новыя файлы і выявы ў тэксце (у тым ліку ў адказах на апытанне і адказах на каментарыі) толькі адміністратарам тэмы і адміністратарам групы. Апытанні ў існуючай тэме выкарыстоўваюць наладу ўкладанняў гэтай тэмы. Змена шаблону ўплывае толькі на будучыя апытанні.
+Для асобных апытанняў налада **Толькі адміністратары могуць дадаваць укладанні** дазваляе дадаваць новыя файлы і выявы ў тэксце (у тым ліку ў адказах на апытанне і адказах на каментарыі) толькі адміністратарам групы, мадэратарам і адміністратарам тэмы. Апытанні ў існуючай тэме выкарыстоўваюць наладу ўкладанняў гэтай тэмы. Змена шаблону ўплывае толькі на будучыя апытанні.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ title_generated: 819e1c4bcf2cf380
 
 ### Хто можа кіраваць шаблонамі
 
-Адміністратары групы і мадэратары могуць ствараць шаблоны апытанняў у сваёй групе і кіраваць імі, а адміністратары групы таксама кіруюць бачнасцю і парадкам стандартных шаблонаў. Адміністратары групы могуць уключыць наладу **Удзельнікі могуць ствараць шаблоны** ў раздзеле **Налады групы** → **Дазволы**, каб удзельнікі групы маглі ствараць шаблоны і кіраваць тымі, якія стварылі самі.
+Адміністратары групы і мадэратары могуць ствараць шаблоны апытанняў у сваёй групе і кіраваць імі, а адміністратары групы таксама кіруюць бачнасцю і парадкам стандартных шаблонаў. Адміністратары групы таксама могуць уключыць наладу [Удзельнікі могуць ствараць шаблоны](/en/user_manual/groups/settings/permissions#members-can-create-templates) ў раздзеле **Налады групы** → **Дазволы**, каб удзельнікі групы маглі ствараць шаблоны і кіраваць тымі, якія стварылі самі.

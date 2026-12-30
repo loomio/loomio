@@ -10,8 +10,8 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  thread-settings-and-display: e61dd99c32d53f96
-  actions: 4f36516c8e5cef17
+  thread-settings-and-display: 0bcb189d028248a4
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -29,8 +29,8 @@ generated:
   invite-people: a7ea679708e22dd2
   seen-by: c812c9581b750749
   notified: c08ed32516956209
-  thread-settings-and-display: d7c8371767171c48
-  actions: b78685f5a42fd50d
+  thread-settings-and-display: b2011be2854305c6
+  actions: 7c3663d47c1df7d3
   print: ea3bb09c4b6f9523
   markdown: a015f6c871f34333
   pin-or-unpin-a-thread: a80f7a1a54858870
@@ -42,8 +42,8 @@ title_source: 99e2d1eb313f35c4
 title_generated: 4a5a7e2d0504ad5c
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Kokku**" for "**Total**"; check the interface label "**Nõus**" for "**Agree**"; check the interface label "**Nõus**" for "**Agree**"
@@ -150,7 +150,7 @@ Vali paremalt külgribalt **Kutsu inimesi**, et inimesi kutsuda või neid lõime
 
 ## Lõime seaded
 
-Lõime administraatorid ja grupi administraatorid saavad valida **Lõime seaded**, et määrata, kuidas vastuseid kuvatakse, ja seadistada muid arutelu valikuid.
+Grupi administraatorid, moderaatorid ja lõime administraatorid saavad valida **Lõime seaded**, et määrata, kuidas vastuseid kuvatakse, ja seadistada muid arutelu valikuid.
 
 ![Lõime seaded paigutuse, hääletuste piirangute, manuste õiguste ja kommentaari pikkuse piiranguga](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Kui see on märgitud, ei saa keegi alustada uut hääletust enne, kui praegune h
 
 ### Ainult administraatorid saavad manuseid lisada
 
-Luba see seade, et piirata uute failide ja tekstisiseste piltide lisamine kogu lõimes ainult lõime administraatoritele ja grupi administraatoritele, sealhulgas hääletuse vastustes ja e-posti vastustes. Olemasolevad manused jäävad kättesaadavaks ning osalejad saavad endiselt oma teksti muuta või manuseid eemaldada.
+Luba see seade, et piirata uute failide ja tekstisiseste piltide lisamine kogu lõimes ainult grupi administraatoritele, moderaatoritele ja lõime administraatoritele, sealhulgas hääletuse vastustes ja e-posti vastustes. Olemasolevad manused jäävad kättesaadavaks ning osalejad saavad endiselt oma teksti muuta või manuseid eemaldada.
 
 Arutelu ja hääletuse mallid saavad selle seade uute lõimede jaoks ette määrata. Vaata [Arutelu mallid](/en/user_manual/discussions/templates) ja [Hääletuse mallid](/en/user_manual/polls/poll_templates).
 
 ### Kommentaari pikkuse piirang
 
-Määra kommentaari maksimaalne tähemärkide arv, et vastused püsiksid lühikesed. Jäta väli tühjaks, kui piirangut ei soovi. Piirang kehtib kõigile, sealhulgas grupi administraatoritele ja lõime administraatoritele.
+Määra kommentaari maksimaalne tähemärkide arv, et vastused püsiksid lühikesed. Jäta väli tühjaks, kui piirangut ei soovi. Piirang kehtib kõigile, sealhulgas grupi administraatoritele, moderaatoritele ja lõime administraatoritele.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ Määra kommentaari maksimaalne tähemärkide arv, et vastused püsiksid lühike
 
 Parem külgriba loetleb kogu lõime toimingud. Saad teha toiminguid ka ühe või mitme lõimega mis tahes loendis **Lõimed**, valides lõime autori avatari (või hääletuse ikooni), et kuvada märkeruudud ja hulgitoimingute tööriistariba. Kui valid lehel kõik lõimed, saad valikut laiendada kõigile praegustele filtritele vastavatele lõimedele, ning enamik toiminguid pakub kinnitusteates nuppu **Võta tagasi**.
 
-Nähtavad toimingud sõltuvad sinu õigustest. Grupi administraatorid saavad lõimi hallata ja grupi seaded võivad lubada liikmetel kasutada mõningaid haldustoiminguid. Vaata [Grupi õigused](/en/user_manual/groups/settings/permissions).
+Nähtavad toimingud sõltuvad sinu rollist ja õigustest. Grupi administraatorid, moderaatorid ja lõime administraatorid saavad lõimi hallata ning grupi seaded määravad, mida liikmed saavad muuta või sildistada. Vaata [Grupi rollid](/en/user_manual/groups/roles) ja [Grupi õigused](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

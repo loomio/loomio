@@ -1,13 +1,13 @@
 ---
 title: Plantillas de sondeo
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: ba9963b79f88ba74
-  who-can-manage-templates: 7cc908d10ecdb16c
+  who-can-manage-templates: 458772a87c5f6768
   create-a-poll-template: dbea0ec62c363542
   template-title-subtitle-and-help: ccb1f5d21e27d5fb
   voting-method: 8d8240212bda066c
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: bd4a247393568679
   save-a-poll-as-a-template: bfd94e28157955cc
   start-a-new-template: b00e6bec1607df20
-  configure-the-template: 0202103dcce666e4
+  configure-the-template: 43116785aeb6e278
   edit-a-default-template: 1447b11521f47acb
 title_source: 114cca246e357304
 title_generated: ab9dd5c48dbfb316
@@ -88,7 +88,7 @@ Dale a la plantilla un nombre y un subtítulo que dejen claro cuándo elegirla. 
 
 ![El formulario de la plantilla de encuesta Moción de financiación de la regata con el título, el subtítulo, el texto de ayuda y el método de votación](poll_template_new.png)
 
-En las encuestas independientes, **Solo los admins pueden añadir archivos adjuntos** restringe los archivos nuevos y las imágenes insertadas (incluidos los de las respuestas y réplicas) a los admins del hilo y los admins del grupo. Las encuestas dentro de un hilo existente siguen la configuración de archivos adjuntos de ese hilo. Los cambios en una plantilla solo afectan a las encuestas futuras.
+En las encuestas independientes, **Solo los admins pueden añadir archivos adjuntos** restringe los archivos nuevos y las imágenes insertadas (incluidos los de las respuestas y réplicas) a los admins del grupo, moderadores y admins del hilo. Las encuestas dentro de un hilo existente siguen la configuración de archivos adjuntos de ese hilo. Los cambios en una plantilla solo afectan a las encuestas futuras.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Editar, quitar o eliminar una plantilla nunca altera las propuestas ni las encue
 
 ### Quién puede gestionar las plantillas
 
-Los admins del grupo y los moderadores pueden crear y gestionar plantillas de encuesta en su grupo, mientras que los admins del grupo gestionan la visibilidad y el orden de las plantillas predeterminadas. Los admins del grupo también pueden activar **Los miembros pueden crear plantillas** en **Configuración del grupo** → **Permisos** para que los miembros puedan crear plantillas y gestionar las que hayan creado.
+Los admins del grupo y los moderadores pueden crear y gestionar plantillas de encuesta en su grupo, mientras que los admins del grupo gestionan la visibilidad y el orden de las plantillas predeterminadas. Los admins del grupo también pueden activar [Los miembros pueden crear plantillas](/en/user_manual/groups/settings/permissions#members-can-create-templates) en **Configuración del grupo** → **Permisos** para que los miembros puedan crear plantillas y gestionar las que hayan creado.

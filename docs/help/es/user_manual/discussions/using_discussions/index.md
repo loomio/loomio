@@ -1,10 +1,10 @@
 ---
 title: Usar los hilos
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,10 +16,10 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 4f36516c8e5cef17
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  thread-settings-and-display: e61dd99c32d53f96
+  thread-settings-and-display: 0bcb189d028248a4
   pin-or-unpin-a-thread: 1552f7bc52cddac9
   move-a-thread: c4cccf5d107e33c6
   lock-or-unlock-a-thread: a176946bd11047ef
@@ -35,10 +35,10 @@ generated:
   invite-people: 4cd76eec4db5848f
   seen-by: 9c894282a0cd37e9
   notified: ad9d0a20b38b7aa6
-  actions: 62abb5c7d12e9961
+  actions: b9c70053d16890b2
   print: f37645ed1abbd545
   markdown: d35cdf7e6452259f
-  thread-settings-and-display: 111dc8eb095f021b
+  thread-settings-and-display: 79e6b7785a8826db
   pin-or-unpin-a-thread: 7d763cfbc6e63ef1
   move-a-thread: 406a573a0ab56504
   lock-or-unlock-a-thread: 22e9ce935af4bd56
@@ -47,10 +47,10 @@ title_source: 99e2d1eb313f35c4
 title_generated: 7e28641f650e11ec
 needs_review:
   thread-anatomy: check the interface label "**Etiquetas por categorías **" for "**Category tags**"
-  thread-settings-and-display: check the interface label "**Cronológico **" for "**Chronological**"
   print: check the interface label "**Imprimir **" for "**Print**"
   markdown: check the interface label "**Imprimir **" for "**Print**"; check the interface label "**De acuerdo**" for "**Agree**"; check the interface label "**De acuerdo**" for "**Agree**"
   delete-a-thread: check the interface label "**Eliminar hilo **" for "**Delete thread**"
+  thread-settings-and-display: check the interface label "**Cronológico **" for "**Chronological**"
 ---
 
 <!-- translation-section: introduction -->
@@ -154,7 +154,7 @@ Selecciona **Invitar personas** en la barra lateral derecha para invitar a perso
 
 ## Configuración del hilo
 
-Los admins del hilo y los admins del grupo pueden seleccionar **Configuración del hilo** para controlar cómo se organizan las respuestas y configurar otras opciones de la discusión.
+Los admins del grupo, los moderadores y los admins del hilo pueden seleccionar **Configuración del hilo** para controlar cómo se organizan las respuestas y configurar otras opciones de la discusión.
 
 ![Configuración del hilo con opciones de diseño, límites de encuestas, permisos para adjuntar archivos y un límite de longitud de los comentarios](thread_layout_options.png)
 
@@ -170,13 +170,13 @@ Cuando esta opción está marcada, nadie puede iniciar otra encuesta hasta que s
 
 ### Solo los admins pueden adjuntar archivos
 
-Activa esta opción para que solo los admins del hilo y los admins del grupo puedan añadir archivos nuevos e imágenes insertadas en todo el hilo, incluidas las respuestas a encuestas y las respuestas por correo electrónico. Los archivos adjuntos existentes siguen disponibles, y los participantes pueden seguir editando su texto o eliminando archivos adjuntos.
+Activa esta opción para que solo los admins del grupo, los moderadores y los admins del hilo puedan añadir archivos nuevos e imágenes insertadas en todo el hilo, incluidas las respuestas a encuestas y las respuestas por correo electrónico. Los archivos adjuntos existentes siguen disponibles, y los participantes pueden seguir editando su texto o eliminando archivos adjuntos.
 
 Las plantillas de discusión y de encuesta pueden definir esta opción para los hilos nuevos. Consulta [Plantillas de discusión](/en/user_manual/discussions/templates) y [Plantillas de encuesta](/en/user_manual/polls/poll_templates).
 
 ### Límite de longitud de los comentarios
 
-Establece un número máximo de caracteres por comentario para que las respuestas sean concisas. Deja el campo en blanco para no establecer ningún límite. El límite se aplica a todas las personas, incluidos los admins del grupo y los admins del hilo.
+Establece un número máximo de caracteres por comentario para que las respuestas sean concisas. Deja el campo en blanco para no establecer ningún límite. El límite se aplica a todas las personas, incluidos los admins del grupo, los moderadores y los admins del hilo.
 
 <!-- translation-section: actions -->
 
@@ -184,7 +184,7 @@ Establece un número máximo de caracteres por comentario para que las respuesta
 
 La barra lateral derecha muestra las acciones para todo el hilo. También puedes actuar sobre uno o más hilos desde cualquier lista de **Hilos** seleccionando el avatar del autor del hilo (o el icono de la encuesta) para mostrar las casillas de verificación y la barra de herramientas de acciones por lotes. Al seleccionar todos los hilos de la página puedes ampliar la selección a todos los hilos que coincidan con los filtros actuales, y la mayoría de las acciones ofrecen un botón **Deshacer** en el mensaje de confirmación.
 
-Las acciones que ves dependen de tus permisos. Los admins del grupo pueden gestionar los hilos, y la configuración del grupo puede permitir que los miembros realicen algunas acciones de gestión. Consulta [Permisos del grupo](/en/user_manual/groups/settings/permissions).
+Las acciones que ves dependen de tu rol y tus permisos. Los admins del grupo, los moderadores y los admins del hilo pueden gestionar los hilos, y la configuración del grupo controla qué pueden editar o etiquetar los miembros. Consulta [Roles del grupo](/en/user_manual/groups/roles) y [Permisos del grupo](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

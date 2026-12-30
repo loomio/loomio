@@ -1,8 +1,8 @@
 ---
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   template-tags: 3ddcc6c204aa843f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
@@ -11,8 +11,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: a203981ced42dcf2
-  apply-tags: 499ea3ed12208794
-  create-tags: 56ada0d6ad998559
+  apply-tags: 2601a8c17ed2ef58
+  create-tags: 970b916ca7a15a60
   template-tags: 7291e39dc182115f
   edit-tags: 6967f985b3b020fe
   edit-tag-in-thread-or-poll: de744851f321a682
@@ -22,11 +22,11 @@ generated:
 title: Etiquetes de categoria
 title_source: c86f6830bf302394
 title_generated: 435611b8748f1469
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -45,7 +45,7 @@ A **Tots els grups** o a la pàgina d'un grup, selecciona **Etiquetes** damunt d
 
 ## Aplica etiquetes
 
-Pots etiquetar les teves discussions, enquestes, conclusions i comentaris. Els admins del grup, els admins del fil i les persones amb permís per editar el context de la discussió poden etiquetar qualsevol element d'un fil desbloquejat. Als fils directes, tots els participants poden etiquetar qualsevol element.
+Pots etiquetar les teves discussions, enquestes, conclusions i comentaris. Els admins del grup, els moderadors, els admins del fil i les persones amb permís per editar el context de la discussió poden etiquetar qualsevol element d'un fil desbloquejat. Als fils directes, tots els participants poden etiquetar qualsevol element.
 
 Quan iniciïs un fil o una enquesta, selecciona el camp **Etiquetes** i tria una o més etiquetes. Comença a escriure per filtrar la llista. Torna a seleccionar una etiqueta, o selecciona **×** a l'etiqueta, per eliminar-la.
 
@@ -56,8 +56,8 @@ Quan iniciïs un fil o una enquesta, selecciona el camp **Etiquetes** i tria una
 Qui pot crear etiquetes depèn dels rols i permisos del grup:
 
 - Els **admins del grup principal** sempre poden crear etiquetes per al grup principal i els seus subgrups.
-- Els **admins dels subgrups** poden crear etiquetes quan etiqueten contingut del seu subgrup.
-- Els **Membres del grup** que poden etiquetar contingut també poden crear etiquetes mentre l'opció **Els membres poden crear etiquetes** estigui activada (ho està per defecte). Si un admin del grup la desactiva, els membres només poden utilitzar les etiquetes existents de l'organització i les etiquetes per defecte de les plantilles d'aquell grup.
+- Els **admins dels subgrups i els moderadors** poden crear etiquetes quan etiqueten contingut del seu grup.
+- Els **Membres del grup** que poden etiquetar contingut també poden crear etiquetes mentre l'opció [Els membres poden crear etiquetes](/en/user_manual/groups/settings/permissions#members-can-create-tags) estigui activada (ho està per defecte). Si un admin del grup la desactiva, els membres només poden utilitzar les etiquetes existents de l'organització i les etiquetes per defecte de les plantilles d'aquell grup.
 
 Per crear una etiqueta quan iniciïs un fil o una enquesta, escriu-ne el nom al camp **Etiquetes** i prem Retorn.
 

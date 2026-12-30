@@ -1,34 +1,34 @@
 ---
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 5343ad890f71145c
-  add-a-subgroup: f392a0d0a488bf19
+  add-a-subgroup: 17fdd239138604c9
   subgroup-settings: 40e0a2490f340657
   privacy: e8dc6d7246d35637
-  permissions: 4028bf3b1281a52c
+  permissions: 42465c693868272f
   find-subgroups: d7b27bfd960dde60
   invite-to-a-subgroup: 97874c5f1eb60d74
   simultaneously-invite-people-to-subgroups-and-parent-group: 3976dcd48bd43786
-  administer-a-subgroup: dcc24945ff145bd5
+  administer-a-subgroup: 1e1ad484f75a647f
   delete-a-subgroup: 24776320ccd116d7
 title: Podgrupy
 title_source: 9f81e728f70cae3e
 title_generated: 153b71b5a84f68f8
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -44,13 +44,13 @@ Podgrupy działają jak zwykłe grupy i mają większość tych samych funkcji i
 ## Dodaj podgrupę
 
 >[!Note]
->O tym, kto może dodawać podgrupy, decydują [ustawienia uprawnień](/en/user_manual/groups/settings/permissions) grupy nadrzędnej. Domyślnie tylko administratorzy grupy mogą tworzyć podgrupy.
+>O tym, kto może dodawać podgrupy, decydują [ustawienia uprawnień](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) grupy nadrzędnej. Domyślnie tylko administratorzy grupy nadrzędnej mogą tworzyć podgrupy.
 
 Aby utworzyć podgrupę, otwórz stronę grupy nadrzędnej, wybierz **Nowa podgrupa** na pasku bocznym, wpisz nazwę, wybierz ustawienie prywatności i wybierz **Utwórz podgrupę**.
 
 ![Formularz nowej podgrupy dla Race and Safety Team](subgroups_new.png)
 
-Gdy podgrupa będzie gotowa, [zaproś osoby](/en/user_manual/groups/member_management), aby do niej dołączyły. Możesz zmienić [profil](/en/user_manual/groups/settings/profile), [prywatność](/en/user_manual/groups/settings/privacy) oraz [role i uprawnienia](/en/user_manual/groups/settings/permissions) podgrupy, wybierając **Ustawienia** na jej stronie.
+Gdy podgrupa będzie gotowa, [zaproś osoby](/en/user_manual/groups/member_management), aby do niej dołączyły. Możesz zmienić [profil](/en/user_manual/groups/settings/profile), [prywatność](/en/user_manual/groups/settings/privacy) i [uprawnienia](/en/user_manual/groups/settings/permissions) podgrupy w sekcji **Ustawienia** na stronie podgrupy oraz przypisać [role](/en/user_manual/groups/roles) na jej karcie **Członkowie**.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -68,7 +68,7 @@ Gdy grupa nadrzędna jest prywatna, podgrupy mogą mieć tylko ustawienie **Wido
 
 ### Uprawnienia
 
-Włącz **Członkowie grupy nadrzędnej mogą widzieć prywatne wątki** w sekcji **Uprawnienia**, aby umożliwić członkom grupy nadrzędnej czytanie wątków podgrupy bez dołączania do niej. Osoby te nie uzyskują prawa do głosowania ani członkostwa w podgrupie.
+Włącz [Członkowie grupy nadrzędnej mogą widzieć prywatne wątki](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads) w sekcji **Uprawnienia**, aby umożliwić członkom grupy nadrzędnej czytanie wątków podgrupy bez dołączania do niej. Osoby te nie uzyskują prawa do głosowania ani członkostwa w podgrupie.
 
 ![Ustawienie pozwalające członkom grupy nadrzędnej widzieć prywatne wątki podgrupy](subgroups_private_threads_settings.png)
 
@@ -100,7 +100,7 @@ Gdy wybierzesz **Zaproś** na karcie **Członkowie** grupy nadrzędnej, zaznacz 
 
 Podgrupy mogą mieć własnych administratorów grupy, innych niż administratorzy grupy nadrzędnej.
 
-Administrator grupy nadrzędnej może dołączyć do dowolnej podgrupy, która nie jest tajna, i nadać sobie uprawnienia administratora podgrupy. Wybierz **Dołącz do grupy** na stronie podgrupy, następnie otwórz menu akcji obok swojego imienia i nazwiska na karcie **Członkowie** i wybierz **Administrator**.
+Administrator grupy nadrzędnej może dołączyć do dowolnej podgrupy, która nie jest tajna, i nadać sobie uprawnienia administratora podgrupy. Wybierz **Dołącz do grupy** na stronie podgrupy, następnie wybierz swój awatar na jej karcie **Członkowie** i wybierz **Rola → Administrator**.
 
 >[!Note]
 >Nie dotyczy to [podgrup o ustawieniu **Tajna**](#privacy).

@@ -5,25 +5,25 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: ff410442b0c41bae
   open-invite-people: 859def5ac9513130
   choose-an-audience: 1cbfb76de4585b34
   check-your-recipients: e490bb83efc667db
   invite-by-name-or-email: 64f9b47081265779
-  guest-access: e76267af5e60e48e
+  guest-access: 74cf9aa47aec73a1
   send-invitations-and-notifications: 0a9f9929d0f8fa00
-  manage-thread-members: b9ba250a9628a6e9
+  manage-thread-members: 7a0661f17425d0d0
 title: Ihmisten kutsuminen
 title_source: b926eb8921d85971
 title_generated: 0f5c8e72764c2a0a
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ Vieraat voivat lukea ketjun aiempine kommentteineen sekä lisätä kommentteja j
 
 Vieraat saavat automaattisesti äänen avoimissa kyselyissä, jotka on määritetty antamaan ääni uusille ketjun jäsenille. Lisää heidät muihin kyselyihin erikseen [Hallitse äänestäjiä](/en/user_manual/polls/manage_voters) -toiminnolla.
 
-Ryhmän ylläpitäjät voivat kutsua vieraita, kun ryhmän tilaus sallii vieraiden pääsyn. Myös ryhmän jäsenet voivat kutsua vieraita, jos ryhmä sallii sen. Katso [Ryhmän käyttöoikeudet](/en/user_manual/groups/settings/permissions).
+Ryhmän ylläpitäjät ja moderaattorit voivat kutsua vieraita, kun ryhmän tilaus sallii vieraiden pääsyn. Myös ryhmän jäsenet voivat kutsua vieraita, kun [Jäsenet voivat kutsua vieraita](/en/user_manual/groups/settings/permissions#members-can-invite-guests) on käytössä.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ Avaa ketjun sivupalkista **Ilmoitettu** nähdäksesi, kenelle ilmoitus lähetett
 
 Suodata ketjun nykyisten jäsenten luetteloa **Etsi tai kutsu ihmisiä** -kentän avulla. Tyhjennä kenttä näyttääksesi koko luettelon uudelleen ja selaa pidempiä luetteloita sivutuspainikkeilla. Kun valitset vastaanottajia, kutsuviesti korvaa jäsenluettelon väliaikaisesti, kunnes lähetät kutsun tai tyhjennät valinnan.
 
-Ketjun ylläpitäjät ja ryhmän ylläpitäjät voivat poistaa vieraan avaamalla tämän nimen vieressä olevan kolmen pisteen valikon (**⋯**) ja valitsemalla **Poista keskustelusta**. Ryhmän jäsenet säilyttävät pääsyn ryhmän jäsenyyden kautta.
+Ryhmän ylläpitäjät, moderaattorit ja ketjun ylläpitäjät voivat poistaa vieraan avaamalla tämän nimen vieressä olevan kolmen pisteen valikon (**⋯**) ja valitsemalla **Poista keskustelusta**. Ryhmän jäsenet säilyttävät pääsyn ryhmän jäsenyyden kautta.

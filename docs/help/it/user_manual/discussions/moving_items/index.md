@@ -1,14 +1,14 @@
 ---
 title: Spostare elementi tra discussioni
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: d75c927f0c4a7e59
+  introduction: 2cecc4599eb09a4a
 title_source: d5f8d27c1ae21eb0
 title_generated: caa3cd0fd29c8bac
 ---
@@ -19,7 +19,7 @@ title_generated: caa3cd0fd29c8bac
 
 Sposta commenti o sondaggi quando uno scambio appartiene a un'altra conversazione, quando una discussione si divide in argomenti separati o quando vuoi unire conversazioni correlate.
 
-Gli amministratori del gruppo possono spostare gli elementi. Anche i membri possono spostarli quando **I membri possono gestire discussioni e commenti** è abilitato nelle [Autorizzazioni del gruppo](/en/user_manual/groups/settings/permissions).
+Gli amministratori del gruppo, i moderatori e gli [amministratori della conversazione](/en/user_manual/groups/roles#thread-admin) possono spostare elementi tra le conversazioni che amministrano. Consulta [Ruoli del gruppo](/en/user_manual/groups/roles).
 
 1. Apri il menu a tre puntini (**⋯**) di un elemento e seleziona **Sposta l'elemento**.
 

@@ -1,31 +1,31 @@
 ---
 title: Підгрупи
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/subgroups/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 49a0477eb751de0d
-  add-a-subgroup: 611b2bae38f79aeb
+  add-a-subgroup: 8a631b3b657f6deb
   subgroup-settings: 737225cc4bebe7e8
   privacy: 07ec94be54263e88
-  permissions: b6dfa2fbf71913f7
+  permissions: f1ac4d6f3caafbf5
   find-subgroups: 227cfafaa888bf28
   invite-to-a-subgroup: 62cbfc6751a7c65a
   simultaneously-invite-people-to-subgroups-and-parent-group: 34753576900578d3
-  administer-a-subgroup: 3d9e2879dbac796b
+  administer-a-subgroup: cc226f28a97b90cf
   delete-a-subgroup: 4cc93cd908d342b9
 generated:
   introduction: 13cb5b587376b6a5
-  add-a-subgroup: 9824b66feb33aa8c
+  add-a-subgroup: ec616e82cfabff31
   subgroup-settings: 149897399d8e1c0c
   privacy: e4e3f4743c57dc05
-  permissions: 4a2937647ce7315d
+  permissions: 392ccb165f8680e0
   find-subgroups: ea043906605cf048
   invite-to-a-subgroup: 6af82d8c63e6bcdf
   simultaneously-invite-people-to-subgroups-and-parent-group: 371e257254798faa
-  administer-a-subgroup: 484e128e3a71d013
+  administer-a-subgroup: 8d79945b4652978d
   delete-a-subgroup: 0ad2a80637156bdb
 title_source: 9f81e728f70cae3e
 title_generated: 962484244de07e5d
@@ -44,13 +44,13 @@ title_generated: 962484244de07e5d
 ## Додати підгрупу
 
 >[!Note]
->Хто може додавати підгрупи, визначають [налаштування дозволів](/en/user_manual/groups/settings/permissions) батьківської групи. За замовчуванням лише адміністратори групи можуть створювати підгрупи.
+>Хто може додавати підгрупи, визначають [налаштування дозволів](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) батьківської групи. За замовчуванням лише адміністратори батьківської групи можуть створювати підгрупи.
 
 Щоб створити підгрупу, відкрийте сторінку вашої батьківської групи, виберіть **Нова підгрупа** на бічній панелі, введіть назву, виберіть налаштування конфіденційності та натисніть **Створити підгрупу**.
 
 ![Форма створення нової підгрупи для команди з перегонів і безпеки](subgroups_new.png)
 
-Коли підгрупа буде готова, [запросіть людей](/en/user_manual/groups/member_management) приєднатися до неї. Ви можете змінити [профіль](/en/user_manual/groups/settings/profile), [конфіденційність](/en/user_manual/groups/settings/privacy) та [ролі й дозволи](/en/user_manual/groups/settings/permissions) підгрупи в розділі **Налаштування** на її сторінці.
+Коли підгрупа буде готова, [запросіть людей](/en/user_manual/groups/member_management) приєднатися до неї. Ви можете змінити [профіль](/en/user_manual/groups/settings/profile), [конфіденційність](/en/user_manual/groups/settings/privacy) та [дозволи](/en/user_manual/groups/settings/permissions) підгрупи в розділі **Налаштування** на її сторінці, а також призначати [ролі](/en/user_manual/groups/roles) на її вкладці **Учасники**.
 
 <!-- translation-section: subgroup-settings -->
 
@@ -68,7 +68,7 @@ title_generated: 962484244de07e5d
 
 ### Дозволи
 
-Увімкніть **Учасники батьківської групи можуть бачити приватні теми** в розділі **Дозволи**, щоб учасники батьківської групи могли читати теми підгрупи без приєднання до неї. Ці читачі не отримують права голосувати й не стають учасниками підгрупи.
+Увімкніть [Учасники батьківської групи можуть бачити приватні теми](/en/user_manual/groups/settings/permissions#parent-group-members-can-see-private-threads) в розділі **Дозволи**, щоб учасники батьківської групи могли читати теми підгрупи без приєднання до неї. Ці читачі не отримують права голосувати й не стають учасниками підгрупи.
 
 ![Налаштування, яке дозволяє учасникам батьківської групи бачити приватні теми підгрупи](subgroups_private_threads_settings.png)
 
@@ -100,7 +100,7 @@ title_generated: 962484244de07e5d
 
 Підгрупи можуть мати власних адміністраторів групи, які відрізняються від адміністраторів батьківської групи.
 
-Адміністратор батьківської групи може приєднатися до будь-якої підгрупи, яка не є таємною, і призначити себе адміністратором підгрупи. Виберіть **Приєднатися до групи** на сторінці підгрупи, потім відкрийте меню дій біля вашого імені на вкладці **Учасники** та виберіть **Адміністратор**.
+Адміністратор батьківської групи може приєднатися до будь-якої підгрупи, яка не є таємною, і призначити себе адміністратором підгрупи. Виберіть **Приєднатися до групи** на сторінці підгрупи, потім натисніть на свій аватар на її вкладці **Учасники** та виберіть **Роль → Адміністратор**.
 
 >[!Note]
 >Це не стосується [підгруп із рівнем конфіденційності **Таємна**](#privacy).

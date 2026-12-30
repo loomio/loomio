@@ -1,14 +1,14 @@
 ---
 title: Déplacer des éléments entre les discussions
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/moving_items/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
-  introduction: a945a9880407ac4f
+  introduction: d77a9db7f469c574
 generated:
-  introduction: 57d67cda46d40cf8
+  introduction: e2bde035aa9d7b14
 title_source: d5f8d27c1ae21eb0
 title_generated: ff87cd496dfb2b1d
 ---
@@ -19,7 +19,7 @@ title_generated: ff87cd496dfb2b1d
 
 Déplacez des commentaires ou des sondages lorsqu’une conversation a sa place dans un autre fil, lorsqu’une discussion se scinde en plusieurs sujets distincts ou lorsque vous souhaitez regrouper des fils liés.
 
-Les administrateurs du groupe peuvent déplacer des éléments. Les membres peuvent également déplacer des éléments lorsque l’option **Les membres peuvent gérer les discussions et les commentaires.** est activée dans les [Permissions du groupe](/en/user_manual/groups/settings/permissions).
+Les administrateurs du groupe, les modérateurs et les [administrateurs de fil](/en/user_manual/groups/roles#thread-admin) peuvent déplacer des éléments entre les fils qu’ils administrent. Voir [Rôles dans le groupe](/en/user_manual/groups/roles).
 
 1. Ouvrez le menu à trois points (**⋯**) d’un élément et sélectionnez **Déplacer l'élément**.
 

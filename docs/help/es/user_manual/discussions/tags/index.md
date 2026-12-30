@@ -1,14 +1,14 @@
 ---
 title: Etiquetas de categoría
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
   template-tags: 3ddcc6c204aa843f
@@ -17,8 +17,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: 83de9751384864a5
-  apply-tags: 307fc3b801803ffb
-  create-tags: bfd6584d260a5ef2
+  apply-tags: 6ca877326b6286f9
+  create-tags: 1dcccc6398933cb6
   edit-tags: 1ccda79bcb23ffb0
   edit-tag-in-thread-or-poll: 2a10fed7a9b9e28a
   template-tags: 7d9be3238e7b7aba
@@ -47,7 +47,7 @@ En **Todos los grupos** o en la página de un grupo, selecciona **Etiquetas**, e
 
 ## Aplicar etiquetas
 
-Puedes etiquetar tus propias discusiones, encuestas, conclusiones y comentarios. Los admins del grupo, los admins del hilo y las personas con permiso para editar el contexto de la discusión pueden etiquetar cualquier elemento en un hilo desbloqueado. En los hilos directos, todos los participantes pueden etiquetar cualquier elemento.
+Puedes etiquetar tus propias discusiones, encuestas, conclusiones y comentarios. Los admins del grupo, los moderadores, los admins del hilo y las personas con permiso para editar el contexto de la discusión pueden etiquetar cualquier elemento en un hilo desbloqueado. En los hilos directos, todos los participantes pueden etiquetar cualquier elemento.
 
 Al iniciar un hilo o una encuesta, selecciona el campo **Etiquetas** y elige una o varias etiquetas. Empieza a escribir para filtrar la lista. Selecciona una etiqueta de nuevo, o selecciona **×** en la etiqueta, para quitarla.
 
@@ -58,8 +58,8 @@ Al iniciar un hilo o una encuesta, selecciona el campo **Etiquetas** y elige una
 Quién puede crear etiquetas depende de los roles y permisos del grupo:
 
 - Los **admins del grupo principal** siempre pueden crear etiquetas para el grupo principal y sus subgrupos.
-- Los **admins de los subgrupos** pueden crear etiquetas al etiquetar contenido en su subgrupo.
-- Los **Integrantes del grupo** que pueden etiquetar contenido también pueden crear etiquetas mientras esté activado el permiso **Los miembros pueden crear etiquetas** (activado de forma predeterminada). Si un admin del grupo lo desactiva, los miembros solo pueden usar las etiquetas existentes de la organización y las etiquetas predeterminadas de las plantillas de ese grupo.
+- Los **admins de subgrupo y moderadores** pueden crear etiquetas al etiquetar contenido en su grupo.
+- Los **Integrantes del grupo** que pueden etiquetar contenido también pueden crear etiquetas mientras [Los miembros pueden crear etiquetas](/en/user_manual/groups/settings/permissions#members-can-create-tags) esté activado (activado de forma predeterminada). Si un admin del grupo lo desactiva, los miembros solo pueden usar las etiquetas existentes de la organización y las etiquetas predeterminadas de las plantillas de ese grupo.
 
 Para crear una etiqueta al iniciar un hilo o una encuesta, escribe el nombre en el campo **Etiquetas** y pulsa Enter.
 

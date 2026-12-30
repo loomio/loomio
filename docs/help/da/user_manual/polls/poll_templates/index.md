@@ -5,35 +5,35 @@ sections:
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
   edit-a-default-template: '055408064ba78e41'
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
   example-title-details-and-tags: 593ed99e29c34990
   response-options: 6385d94edae805b2
   duration-and-settings: ef808a63ad199637
   manage-the-template-list: c24f258c750fcfed
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
 generated:
   introduction: d9b914fc964e885d
   create-a-poll-template: a607c5c28fd01152
   save-a-poll-as-a-template: 3441aa2e04f655d2
   start-a-new-template: d6e2d97a30e709da
   edit-a-default-template: 5ef34f4cc0550fbc
-  configure-the-template: 5990de346c0f8550
+  configure-the-template: 5d6a017b49e2b694
   template-title-subtitle-and-help: 9df78d56d8935a24
   voting-method: 43f16ec4596201d7
   example-title-details-and-tags: 2380715950089a3a
   response-options: 6bbb002052efe670
   duration-and-settings: faa7102f77c1f1db
   manage-the-template-list: 15792c7ac30003d3
-  who-can-manage-templates: 5856cf18e8b764aa
+  who-can-manage-templates: ae5fcf8a33b85bab
 title: Afstemningsskabeloner
 title_source: 114cca246e357304
 title_generated: f5378f565b00696f
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 needs_review:
   duration-and-settings: use "kvorum" instead of "quorum" for "quorum"
@@ -90,7 +90,7 @@ Giv skabelonen et navn og en undertitel, der gør det tydeligt, hvornår den ska
 
 ![Afstemningsskabelonformularen for Regatta-finansieringsforslaget med titel, undertitel, hjælpetekst og afstemningsmetode](poll_template_new.png)
 
-For selvstændige afstemninger betyder **Kun admins kan vedhæfte filer**, at kun trådadmins og gruppeadmins kan tilføje nye filer og billeder i teksten (også i svar og svar på kommentarer). Afstemninger i en eksisterende tråd følger trådens indstilling for vedhæftede filer. Ændringer af en skabelon påvirker kun fremtidige afstemninger.
+For selvstændige afstemninger betyder **Kun admins kan vedhæfte filer**, at kun gruppeadmins, moderatorer og trådadmins kan tilføje nye filer og billeder i teksten (også i svar og svar på kommentarer). Afstemninger i en eksisterende tråd følger trådens indstilling for vedhæftede filer. Ændringer af en skabelon påvirker kun fremtidige afstemninger.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -170,4 +170,4 @@ Redigering, fjernelse eller sletning af en skabelon ændrer aldrig forslag eller
 
 ### Hvem kan administrere skabeloner
 
-Gruppeadmins og moderatorer kan oprette og administrere afstemningsskabeloner i deres gruppe, mens gruppeadmins administrerer synlighed og rækkefølge for standardskabeloner. Gruppeadmins kan også aktivere **Medlemmer kan oprette skabeloner** under **Gruppeindstillinger** → **Rettigheder**, så medlemmer kan oprette skabeloner og administrere de skabeloner, de selv har oprettet.
+Gruppeadmins og moderatorer kan oprette og administrere afstemningsskabeloner i deres gruppe, mens gruppeadmins administrerer synlighed og rækkefølge for standardskabeloner. Gruppeadmins kan også aktivere [Medlemmer kan oprette skabeloner](/en/user_manual/groups/settings/permissions#members-can-create-templates) under **Gruppeindstillinger** → **Rettigheder**, så medlemmer kan oprette skabeloner og administrere de skabeloner, de selv har oprettet.

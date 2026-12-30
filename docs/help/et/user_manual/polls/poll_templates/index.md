@@ -5,35 +5,35 @@ sections:
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
   edit-a-default-template: '055408064ba78e41'
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
   example-title-details-and-tags: 593ed99e29c34990
   response-options: 6385d94edae805b2
   duration-and-settings: ef808a63ad199637
   manage-the-template-list: c24f258c750fcfed
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
 generated:
   introduction: 3edcccfa3aa5717f
   create-a-poll-template: e87ada81605def30
   save-a-poll-as-a-template: 7d217bcc474d3880
   start-a-new-template: 15bde2fcd5985e2f
   edit-a-default-template: f6a584b68594d4e8
-  configure-the-template: abd6872dd075eff6
+  configure-the-template: 78b3f042a695db99
   template-title-subtitle-and-help: 93c789df834b95b3
   voting-method: a8c2e4c0c1b20ba6
   example-title-details-and-tags: e20140a5ecf5238f
   response-options: 1549ec4e939b4cc9
   duration-and-settings: 4ef3fd9c9571ff3c
   manage-the-template-list: 54daad23690b298f
-  who-can-manage-templates: 1e67a0a03fb276fd
+  who-can-manage-templates: 731f03e1e7ab946f
 title: Hääletuse mallid
 title_source: 114cca246e357304
 title_generated: 33b0b56543b76c9f
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -88,7 +88,7 @@ Anna mallile nimi ja alapealkiri, mis teevad selgeks, millal seda valida. Kohand
 
 ![Regati rahastamisettepaneku hääletuse malli vorm, millel on pealkiri, alapealkiri, juhenditekst ja hääletusviis](poll_template_new.png)
 
-Eraldiseisvate hääletuste puhul piirab säte **Manuseid saavad lisada ainult administraatorid** uute failide ja tekstisiseste piltide lisamist (sealhulgas vastustes ja kommentaarides) lõime administraatoritele ja grupi administraatoritele. Olemasolevas lõimes olevad hääletused järgivad selle lõime manuste sätet. Malli muutmine mõjutab ainult tulevasi hääletusi.
+Eraldiseisvate hääletuste puhul piirab säte **Manuseid saavad lisada ainult administraatorid** uute failide ja tekstisiseste piltide lisamist (sealhulgas vastustes ja kommentaarides) grupi administraatoritele, moderaatoritele ja lõime administraatoritele. Olemasolevas lõimes olevad hääletused järgivad selle lõime manuste sätet. Malli muutmine mõjutab ainult tulevasi hääletusi.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Malli muutmine, eemaldamine ega kustutamine ei muuda kunagi sellest juba alustat
 
 ### Kes saavad malle hallata
 
-Grupi administraatorid ja moderaatorid saavad oma grupis hääletuse malle luua ja hallata, samas kui grupi administraatorid haldavad vaikemallide nähtavust ja järjekorda. Grupi administraatorid saavad jaotises **Grupi seaded** → **Õigused** lubada ka valiku **Liikmed saavad malle luua**, et liikmed saaksid luua malle ja hallata enda loodud malle.
+Grupi administraatorid ja moderaatorid saavad oma grupis hääletuse malle luua ja hallata, samas kui grupi administraatorid haldavad vaikemallide nähtavust ja järjekorda. Grupi administraatorid saavad jaotises **Grupi seaded** → **Õigused** lubada ka valiku [Liikmed saavad malle luua](/en/user_manual/groups/settings/permissions#members-can-create-templates), et liikmed saaksid luua malle ja hallata enda loodud malle.

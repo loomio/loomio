@@ -1,13 +1,13 @@
 ---
 title: Peilingsjablonen
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2026-12-30'
 sections:
   introduction: 6369d1f51634d37d
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
   create-a-poll-template: 0fafc6275b6c9153
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
@@ -17,11 +17,11 @@ sections:
   manage-the-template-list: c24f258c750fcfed
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   edit-a-default-template: '055408064ba78e41'
 generated:
   introduction: 84c37afb2c20bc58
-  who-can-manage-templates: fc87139065e56d56
+  who-can-manage-templates: 1d8f9e6698b6a089
   create-a-poll-template: 3dffa179fb78dc1a
   template-title-subtitle-and-help: f60dee2de7e819f3
   voting-method: b27465d0d3d8380c
@@ -31,7 +31,7 @@ generated:
   manage-the-template-list: 6a26e663a0892b49
   save-a-poll-as-a-template: 2ba883d2375c7679
   start-a-new-template: 680310ed0a672269
-  configure-the-template: d118faf35e2449e7
+  configure-the-template: 3ec5eafac9261dc5
   edit-a-default-template: cef7bb172081105a
 title_source: 114cca246e357304
 title_generated: '0990c400c548d976'
@@ -88,7 +88,7 @@ Geef het sjabloon een naam en ondertitel waarmee meteen duidelijk is wanneer je 
 
 ![Het peilingsjabloonformulier voor het financieringsvoorstel van de regatta met titel, ondertitel, hulptekst en stemmethode](poll_template_new.png)
 
-Voor op zichzelf staande peilingen zorgt **Alleen admins kunnen bijlagen toevoegen** ervoor dat alleen threadadmins en groepsadmins nieuwe bestanden en inline afbeeldingen kunnen toevoegen, ook in reacties en antwoorden. Peilingen binnen een bestaande thread volgen de bijlage-instelling van die thread. Wijzigingen aan een sjabloon gelden alleen voor toekomstige peilingen.
+Voor op zichzelf staande peilingen zorgt **Alleen admins kunnen bijlagen toevoegen** ervoor dat alleen groepsadmins, moderators en threadadmins nieuwe bestanden en inline afbeeldingen kunnen toevoegen (ook in reacties en antwoorden). Peilingen binnen een bestaande thread volgen de bijlage-instelling van die thread. Wijzigingen aan een sjabloon gelden alleen voor toekomstige peilingen.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ Het bewerken, verwijderen of definitief verwijderen van een sjabloon verandert n
 
 ### Wie kan sjablonen beheren
 
-Groepsadmins en moderators kunnen peilingsjablonen in hun groep maken en beheren, terwijl groepsadmins de zichtbaarheid en volgorde van standaardsjablonen beheren. Groepsadmins kunnen ook **Leden kunnen sjablonen maken.** inschakelen onder **Groepsinstellingen** → **Toestemmingen**, zodat leden sjablonen kunnen maken en de sjablonen kunnen beheren die ze zelf hebben gemaakt.
+Groepsadmins en moderators kunnen peilingsjablonen in hun groep maken en beheren, terwijl groepsadmins de zichtbaarheid en volgorde van standaardsjablonen beheren. Groepsadmins kunnen ook [Leden kunnen sjablonen maken](/en/user_manual/groups/settings/permissions#members-can-create-templates) inschakelen onder **Groepsinstellingen** → **Toestemmingen**, zodat leden sjablonen kunnen maken en de sjablonen kunnen beheren die ze zelf hebben gemaakt.

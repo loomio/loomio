@@ -11,7 +11,7 @@ sections:
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   managing-polls: ba0aa9f0f1421ef5
   edit-poll: c3ad4afdb94744ec
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   notification-history: d74b1b46e1d493c9
   export-poll: 9fbe3cf82d6ad8fe
   print: 2da2e01156057ab4
@@ -37,7 +37,7 @@ generated:
   editing-settings-before-voting-opens: 3328781f77d7e96f
   managing-polls: 5a593cf55d9aaf6d
   edit-poll: 3b9575da1f717320
-  save-as-template: 1e778c0caa04745e
+  save-as-template: fdae40a330ed8d07
   notification-history: 3d7304b4724bcd23
   export-poll: 9f2ea5a5b6000755
   print: 15435963a95eab86
@@ -56,8 +56,8 @@ title_source: 74a883a037bc227f
 title_generated: 32797c3505790a86
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 ---
 
@@ -276,7 +276,7 @@ Tria **Edita** (a la barra d'accions de les enquestes en esborrany o dins del me
 
 Tria **Desa com a plantilla** per reutilitzar el contingut, les opcions de vot, les explicacions i la configuració de l'enquesta. Revisa el formulari preemplenat, posa un nom i un subtítol a la plantilla i tria **Desa la plantilla**. Les persones del grup la podran triar quan iniciïn una enquesta nova.
 
-Els admins del grup poden desar plantilles. Els membres també en poden desar quan l'opció **Els membres poden crear plantilles** està activada als permisos del grup. Consulta [Plantilles d'enquesta](/en/user_manual/polls/poll_templates) per a més detalls.
+Els admins del grup i els moderadors poden desar plantilles. Els membres també en poden desar quan l'opció [Els membres poden crear plantilles](/en/user_manual/groups/settings/permissions#members-can-create-templates) està activada. Consulta [Plantilles d'enquesta](/en/user_manual/polls/poll_templates) per a més detalls.
 
 <!-- translation-section: notification-history -->
 

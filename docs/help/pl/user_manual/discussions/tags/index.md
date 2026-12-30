@@ -1,8 +1,8 @@
 ---
 sections:
   introduction: 554c8d31c12cd411
-  apply-tags: 9f50d7bc047b7a3e
-  create-tags: 0ee00d39ff1ce06c
+  apply-tags: 5015231a2f0676d9
+  create-tags: 69db1ae32e190b2f
   template-tags: 3ddcc6c204aa843f
   edit-tags: cbb1fea902d930a3
   edit-tag-in-thread-or-poll: 5c3e8fb59721d63d
@@ -11,8 +11,8 @@ sections:
   global-search: f0642d120d74931f
 generated:
   introduction: a37191c709c986a8
-  apply-tags: 21cd9f58f8792ddb
-  create-tags: 52fb97a3c77d8d96
+  apply-tags: cb2a29c8439bc81e
+  create-tags: 2f5a3805d04c4883
   template-tags: 14b224e79bbe6274
   edit-tags: b99fd2a23196a810
   edit-tag-in-thread-or-poll: 8ae1f5b81acef1f4
@@ -22,11 +22,11 @@ generated:
 title: Tagi kategorii
 title_source: c86f6830bf302394
 title_generated: 8123165d2aab11a5
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/tags/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -45,7 +45,7 @@ Na stronie **Wszystkie grupy** lub na stronie grupy wybierz **Tagi** nad listą 
 
 ## Zastosuj tagi
 
-Możesz dodawać tagi do własnych dyskusji, ankiet, konkluzji i komentarzy. Administratorzy grupy, administratorzy wątku i osoby z uprawnieniami do edycji kontekstu dyskusji mogą dodawać tagi do dowolnego elementu w niezablokowanym wątku. W bezpośrednich wątkach wszyscy uczestnicy mogą dodawać tagi do dowolnego elementu.
+Możesz dodawać tagi do własnych dyskusji, ankiet, konkluzji i komentarzy. Administratorzy grupy, moderatorzy, administratorzy wątku i osoby z uprawnieniami do edycji kontekstu dyskusji mogą dodawać tagi do dowolnego elementu w niezablokowanym wątku. W bezpośrednich wątkach wszyscy uczestnicy mogą dodawać tagi do dowolnego elementu.
 
 Podczas tworzenia wątku lub ankiety wybierz pole **Tagi** i wybierz co najmniej jeden tag. Zacznij pisać, aby przefiltrować listę. Aby usunąć tag, wybierz go ponownie lub wybierz **×** na tagu.
 
@@ -56,8 +56,8 @@ Podczas tworzenia wątku lub ankiety wybierz pole **Tagi** i wybierz co najmniej
 Możliwość tworzenia tagów zależy od ról i uprawnień w grupie:
 
 - **Administratorzy grupy nadrzędnej** mogą zawsze tworzyć tagi dla grupy nadrzędnej i jej podgrup.
-- **Administratorzy podgrupy** mogą tworzyć tagi podczas dodawania tagów do treści w swojej podgrupie.
-- **Osoby w tej grupy**, które mogą dodawać tagi do treści, mogą też tworzyć tagi, gdy opcja **Członkowie mogą tworzyć tagi** jest włączona (domyślnie jest włączona). Jeśli administrator grupy ją wyłączy, członkowie mogą używać tylko istniejących tagów organizacji i domyślnych tagów z szablonów w tej grupie.
+- **Administratorzy podgrupy i moderatorzy** mogą tworzyć tagi podczas dodawania tagów do treści w swojej grupie.
+- **Osoby w tej grupy**, które mogą dodawać tagi do treści, mogą też tworzyć tagi, gdy opcja [Członkowie mogą tworzyć tagi](/en/user_manual/groups/settings/permissions#members-can-create-tags) jest włączona (domyślnie jest włączona). Jeśli administrator grupy ją wyłączy, członkowie mogą używać tylko istniejących tagów organizacji i domyślnych tagów z szablonów w tej grupie.
 
 Aby utworzyć tag podczas tworzenia wątku lub ankiety, wpisz jego nazwę w polu **Tagi** i naciśnij Enter.
 

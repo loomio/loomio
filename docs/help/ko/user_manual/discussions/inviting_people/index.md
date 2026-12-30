@@ -5,25 +5,25 @@ sections:
   choose-an-audience: 2566d18a119bc261
   check-your-recipients: d0c0086f072a82c9
   invite-by-name-or-email: 2d5b006d863d7491
-  guest-access: 45e687b20131aadb
+  guest-access: 542a733af0be1ca3
   send-invitations-and-notifications: 9a2b42b6479c7241
-  manage-thread-members: 180842248a05ca0a
+  manage-thread-members: 30d7c1bf9ac4ab84
 generated:
   introduction: a6212ffe3725ce52
   open-invite-people: c627c27bec411d7a
   choose-an-audience: 55eee503c89c19b3
   check-your-recipients: fe772c9ece85e782
   invite-by-name-or-email: e8805652e4a592b2
-  guest-access: b5b1c440226b9ad4
+  guest-access: 2fe918a0df376e7a
   send-invitations-and-notifications: 71ee4551a7a9fd0e
-  manage-thread-members: 9580762d78bca197
+  manage-thread-members: beb51429c9bcf01e
 title: 사람 초대
 title_source: b926eb8921d85971
 title_generated: 51ea04dad1706cb0
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 ---
 
@@ -96,7 +96,7 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 게스트는 새 스레드 멤버에게 표를 부여하도록 설정된 진행 중인 투표에서 자동으로 표를 받습니다. 다른 투표에는 [투표자 관리](/en/user_manual/polls/manage_voters)를 통해 게스트를 별도로 추가하세요.
 
-그룹 요금제가 게스트 접근을 지원하면 그룹 관리자가 게스트를 초대할 수 있습니다. 그룹에서 허용하는 경우 그룹 멤버도 게스트를 초대할 수 있습니다. [그룹 권한](/en/user_manual/groups/settings/permissions)을 참고하세요.
+그룹 요금제가 게스트 접근을 지원하면 그룹 관리자와 모더레이터가 게스트를 초대할 수 있습니다. [멤버가 게스트를 초대할 수 있음](/en/user_manual/groups/settings/permissions#members-can-invite-guests) 설정이 활성화되어 있으면 그룹 멤버도 게스트를 초대할 수 있습니다.
 
 <!-- translation-section: send-invitations-and-notifications -->
 
@@ -114,4 +114,4 @@ source_file: docs/help/en/user_manual/discussions/inviting_people/index.md
 
 **사람 찾기 또는 초대** 입력란을 사용하여 현재 스레드 멤버 목록을 필터링하세요. 입력란을 비우면 전체 목록이 다시 표시됩니다. 목록이 길면 페이지 이동 버튼을 사용하세요. 수신자를 선택하면 초대를 보내거나 선택을 해제할 때까지 멤버 목록 대신 초대 메시지가 표시됩니다.
 
-스레드 관리자와 그룹 관리자는 게스트 이름 옆의 점 세 개 메뉴(**⋯**)를 열고 **토론에서 제외**를 선택하여 게스트를 제외할 수 있습니다. 그룹 멤버는 그룹 멤버 자격으로 접근 권한을 유지합니다.
+그룹 관리자, 모더레이터, 스레드 관리자는 게스트 이름 옆의 점 세 개 메뉴(**⋯**)를 열고 **토론에서 제외**를 선택하여 게스트를 제외할 수 있습니다. 그룹 멤버는 그룹 멤버 자격으로 접근 권한을 유지합니다.

@@ -11,14 +11,14 @@ generated:
   cover-image-and-logo: dc790f13111ad737
   name: 17ceee0b2a7551b6
   handle: fc07f25709fbba03
-title: 그룹 프로필
-title_source: 4932e030e9b908fe
-title_generated: e493dcb0d43f3e76
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+title: 프로필
+title_source: d696a35bdd1883da
+title_generated: 4a7849864c3b8d40
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->

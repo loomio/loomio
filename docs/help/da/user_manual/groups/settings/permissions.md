@@ -1,103 +1,152 @@
 ---
 sections:
-  introduction: 9b0d2d0cf0c8f5c8
-  group-admin: a688a5dd6895966c
-  moderator: 36f6712ddfc5efa9
-  member: 173368788bd3c9b5
-  comparing-roles: 3a01dbceb05dc358
-  group-permissions: 5eacb8eb702f10d8
-  changing-roles: a1fff77354081569
+  introduction: a826c12fd0d4284a
+  who-can-invite-members-and-approve-requests: 2df007227ac7685d
+  members-can-invite-guests: a064bf66b26ea1ec
+  members-can-notify-everyone-in-the-group: c18e3e53e2919589
+  members-can-create-subgroups: 00b7d8553ef25b34
+  members-can-start-new-discussions: dad4a05b48ba5a51
+  non-members-can-start-discussions: 7bbef13f5220e866
+  members-can-manage-discussions-and-comments: aa167ad7c75f11b8
+  members-can-create-tags: 2a01490a6f01139b
+  members-can-edit-their-own-comments: '1707441813826452'
+  members-can-delete-their-own-comments: 15a15ebcf8ad0745
+  members-can-start-polls: b482945ad12f9ffb
+  members-can-create-templates: de15c1f17c2d773f
+  admins-can-edit-members-comments: 32b95a3a358558a2
+  parent-group-members-can-see-private-threads: '028f2b471f23fd71'
 generated:
-  introduction: af03055d2e8fb737
-  group-admin: e5f11fa5b34e3d76
-  moderator: 875b55bab0209d65
-  member: d3d69d4784ef0b91
-  comparing-roles: 6403178f0d43d9a0
-  group-permissions: 0b4dd70a08221b58
-  changing-roles: 9195b5e2271403e0
-title: Roller og rettigheder
-title_source: 17060310ffb1e91b
-title_generated: e843f5a3aaa4f283
-source_revision: d93e440de695331315771f8508cf917397c142e9
+  introduction: f76951a617cdf4a3
+  who-can-invite-members-and-approve-requests: 4bcea193b9b2611d
+  members-can-invite-guests: 31a266ede7279e54
+  members-can-notify-everyone-in-the-group: faa45db3e03d349a
+  members-can-create-subgroups: 3b9614c066bc13be
+  members-can-start-new-discussions: d0957bab36890437
+  non-members-can-start-discussions: 3f8d1532c791aa47
+  members-can-manage-discussions-and-comments: 7a0d7b07fa67ec28
+  members-can-create-tags: 74ffcbf54b8478e7
+  members-can-edit-their-own-comments: da8e1ed6b5a73d74
+  members-can-delete-their-own-comments: 00d5e292c6995fea
+  members-can-start-polls: c561a0d7707908cf
+  members-can-create-templates: 0c7257c9954c1238
+  admins-can-edit-members-comments: c3d5a04d7989a9a7
+  parent-group-members-can-see-private-threads: 20d9733703562be8
+title: Rettigheder
+title_source: abccc78cc93c0793
+title_generated: 81896735225c2c33
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/groups/settings/permissions.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
 
-# Roller og rettigheder
+# Grupperettigheder
 
-Grupper har tre roller: **admin**, **moderator** og **medlem**.
+Grupperettigheder styrer, hvem der kan invitere medlemmer, hvad medlemmer kan oprette eller administrere, og (for ikke-hemmelige grupper) om ikke-medlemmer kan starte diskussioner. På gruppesiden åbner du **Indstillinger** og vælger **Rettigheder**.
 
-<!-- translation-section: group-admin -->
+![Indstillinger for grupperettigheder](group_group_settings_permissions.png)
 
-## Admin
+Gruppeadmins bevarer altid fuld administrationsadgang, og moderatorer bevarer altid adgang til facilitering og moderation af tråde. Se [Grupperoller](/en/user_manual/groups/roles) for at sammenligne rollerne **gruppeadmin**, **moderator**, **medlem**, **trådadmin** og **gæst**.
 
-Admins har fuld kontrol over gruppen: indstillinger, privatliv, rettigheder, roller, abonnementer, e-mailadresser i medlemsoversigten, stemmevægte, chatbots, dataeksport og sletning.
+<!-- translation-section: who-can-invite-members-and-approve-requests -->
 
-Vi anbefaler at have mindst to admins, så der altid er nogen, der kan administrere gruppen.
+## Hvem kan invitere medlemmer og godkende anmodninger
 
-<!-- translation-section: moderator -->
+Styrer, hvem der kan invitere nye folk til at blive medlem af gruppen, dele eller nulstille det genanvendelige gruppeinvitationslink samt godkende, afvise eller ignorere anmodninger om medlemskab:
 
-## Moderator
+- **Kun gruppeadmins:** Kun gruppeadmins kan invitere medlemmer og gennemgå anmodninger om medlemskab.
+- **Moderatorer og gruppeadmins:** Moderatorer kan også invitere medlemmer, gennemgå anmodninger om medlemskab, fjerne almindelige medlemmer og annullere enhver afventende invitation. Kun gruppeadmins kan fjerne gruppeadmins eller andre moderatorer, gensende afventende invitationer eller se leveringshistorik for invitationer.
+- **Alle medlemmer:** Alle medlemmer kan invitere nye folk, gennemgå anmodninger om medlemskab og annullere afventende invitationer, de selv har sendt. Moderatorer kan også fjerne almindelige medlemmer og annullere enhver afventende invitation.
 
-Moderatorer kan altid starte tråde og afstemninger, sende meddelelser, invitere gæster, oprette tags og skabeloner samt redigere, flytte, fastgøre, lukke eller fjerne enhver tråd, kommentar eller afstemning i gruppen – også når disse rettigheder er slået fra for medlemmer.
+Se [Medlemmer](/en/user_manual/groups/member_management) for arbejdsgange for invitationer og anmodninger om medlemskab.
 
-Moderatorer kan ikke redigere gruppeindstillinger, se medlemmers e-mailadresser, indstille stemmevægte, administrere fakturering, eksportere eller slette gruppen eller gøre andre til admins eller moderatorer.
+<!-- translation-section: members-can-invite-guests -->
 
-Under **Rettigheder** nedenfor kan admins også give moderatorer tilladelse til at invitere personer, gennemgå medlemsanmodninger og fjerne medlemmer. Kun admins kan fjerne admins eller andre moderatorer.
+## Medlemmer kan invitere gæster
 
-<!-- translation-section: member -->
+Giver medlemmer mulighed for at invitere folk uden for gruppen som gæster til bestemte diskussioner eller afstemninger, når gruppens abonnement understøtter gæsteadgang. Gæster kan kun deltage i de tråde eller afstemninger, de er inviteret til, og kan ikke se andre private diskussioner i gruppen.
 
-## Medlem
+Gruppeadmins og moderatorer kan altid invitere gæster, når abonnementet understøtter det. Se [Gæst](/en/user_manual/groups/roles#guest) og [Inviter folk til en diskussion](/en/user_manual/discussions/inviting_people#what-guests-can-do).
 
-Medlemmer læser, kommenterer og stemmer i gruppens tråde og afstemninger. Brug rettighedsindstillingerne nedenfor til at styre, hvad medlemmer kan oprette eller administrere.
+<!-- translation-section: members-can-notify-everyone-in-the-group -->
 
-<!-- translation-section: comparing-roles -->
+## Medlemmer kan give alle i gruppen besked
 
-## Sammenligning af roller
+Giver medlemmer mulighed for at give alle i gruppen besked, når de starter eller redigerer en diskussion, bruger **Inviter folk** i en tråd eller bruger `@mentioning` på gruppen i en kommentar. Gruppeadmins og moderatorer kan altid give gruppen besked.
 
-| Mulighed | Admin | Moderator | Medlem |
-| --- | --- | --- | --- |
-| Redigere gruppeindstillinger, roller, fakturering, stemmevægte, chatbots eller eksportere og slette gruppen | Altid | Nej | Nej |
-| Fjerne admins eller moderatorer | Altid | Nej | Nej |
-| Fjerne medlemmer og annullere afventende invitationer | Altid | Når de må invitere medlemmer | Kun egne invitationer |
-| Invitere medlemmer og godkende medlemsanmodninger | Altid | Kan indstilles nedenfor | Kan indstilles nedenfor |
-| Redigere, flytte, fastgøre, lukke eller fjerne enhver tråd, kommentar eller afstemning | Altid | Altid | Kun egne tråde |
-| Starte tråde og afstemninger, sende meddelelser, invitere gæster, oprette tags og skabeloner | Altid | Altid | Kan indstilles nedenfor |
-| Læse, kommentere og stemme i gruppens tråde og afstemninger | Ja | Ja | Ja |
+Denne indstilling gælder ikke for afstemninger: Alle, der kan starte en afstemning, kan invitere og give vælgere besked om den afstemning.
 
-<!-- translation-section: group-permissions -->
+<!-- translation-section: members-can-create-subgroups -->
 
-## Gruppens rettigheder
+## Medlemmer kan oprette undergrupper
 
-Åbn **Indstillinger** på gruppesiden, og vælg **Rettigheder** for at styre, hvem der kan invitere medlemmer, hvad medlemmer kan gøre, og (for grupper, der ikke er hemmelige) om personer, der ikke er medlemmer, kan starte diskussioner.
+Kun tilgængelig i hovedgrupper. Giver medlemmer og moderatorer mulighed for at oprette nye undergrupper under hovedgruppen og blive gruppeadmins for de undergrupper, de opretter. Når indstillingen er slået fra, kan kun hovedgruppens admins oprette undergrupper. Se [Undergrupper](/en/user_manual/groups/subgroups).
 
-![Indstillinger for gruppens rettigheder](group_group_settings_permissions.png)
+<!-- translation-section: members-can-start-new-discussions -->
 
-Brug **Hvem kan invitere medlemmer og godkende anmodninger** til at vælge, om invitationer og medlemsanmodninger håndteres af **Alle medlemmer**, **Moderatorer og gruppeadmins** eller **Kun gruppeadmins**. Når moderatorer må invitere medlemmer, kan de også fjerne medlemmer og annullere afventende invitationer (kun admins kan fjerne admins eller moderatorer).
+## Medlemmer kan starte nye diskussioner
 
-Andre rettigheder styrer, om medlemmer kan:
+Giver medlemmer mulighed for at starte nye diskussioner i gruppen og flytte tråde ind i gruppen fra andre steder. Når indstillingen er slået fra, kan kun gruppeadmins og moderatorer starte nye diskussioner, mens medlemmer stadig kan læse, kommentere og stemme i eksisterende tråde.
 
-- Invitere gæster
-- Give alle i gruppen besked om en tråd eller ved `@mentioning` af gruppen (oprettere af en afstemning kan altid invitere og give vælgere besked om afstemninger, de selv starter)
-- Oprette undergrupper
-- Starte og administrere diskussioner
-- Oprette og administrere tags
-- Redigere eller slette kommentarer, hvor indstillingen tillader det
-- Starte forslag og afstemninger
-- Oprette skabeloner til diskussioner og afstemninger
+<!-- translation-section: non-members-can-start-discussions -->
 
-I grupper, der ikke er hemmelige, kan admins også tillade personer, der ikke er medlemmer, at starte diskussioner. En person, der starter en diskussion uden at være medlem, bliver gæst i den pågældende tråd, men bliver ikke medlem af gruppen og får ikke adgang til andre private diskussioner.
+## Ikke-medlemmer kan starte diskussioner
 
-Indstillingen **Administratorer kan redigere medlemmers kommentarer** giver admins mulighed for at redigere indhold skrevet af medlemmer. Aktivér kun denne indstilling, hvis din gruppe har aftalt, at admins skal kunne ændre medlemmers kommentarer.
+Kun tilgængelig i åbne og lukkede grupper (ikke tilgængelig for hemmelige grupper). Giver indloggede Loomio-brugere uden for gruppen mulighed for at starte en diskussion ved hjælp af en af gruppens diskussionsskabeloner. Afsenderen deltager i tråden som gæst uden at blive medlem af gruppen eller få adgang til andre private diskussioner. Se [Indsaml private henvendelser](/en/user_manual/discussions/private_submissions).
 
-<!-- translation-section: changing-roles -->
+<!-- translation-section: members-can-manage-discussions-and-comments -->
 
-## Ændring af et medlems rolle
+## Medlemmer kan administrere diskussioner og kommentarer
 
-For at ændre nogens rolle skal du åbne fanen **Medlemmer** på gruppesiden, vælge et eller flere medlemmer ved at klikke på deres avatarer og vælge **Rolle → Admin**, **Moderator** eller **Medlem**. En gruppe skal beholde mindst én admin.
+Giver medlemmer mulighed for at redigere titel og kontekst for enhver ulåst diskussion i gruppen, tilføje eller fjerne kategoritags på enhver tråd, kommentar, afstemning eller konklusion samt dele eller redigere konklusioner på lukkede afstemninger.
 
-Admins og moderatorer kan også vælge deres egen avatar og åbne **Rolle** for at skifte til en lavere rolle. I en undergruppe, der ikke er hemmelig, kan en hovedgruppeadmin, der melder sig ind i undergruppen, vælge sin egen avatar og vælge **Rolle → Admin** for at blive undergruppeadmin.
+Fastgørelse, flytning, låsning, oplåsning eller sletning af tråde, ændring af trådindstillinger, flytning af elementer mellem tråde samt kassering eller sletning af andres kommentarer er fortsat forbeholdt gruppeadmins, moderatorer og [trådadmins](/en/user_manual/groups/roles#thread-admin).
+
+<!-- translation-section: members-can-create-tags -->
+
+## Medlemmer kan oprette tags
+
+Giver medlemmer mulighed for at oprette nye kategoritags, når de tagger tråde, afstemninger, konklusioner eller kommentarer. Når indstillingen er slået fra, kan medlemmer kun anvende eksisterende organisationstags og standardtags fra gruppens skabeloner, mens gruppeadmins og moderatorer stadig kan oprette tags, mens de tagger.
+
+Omdøbning, ændring af farve, sammenlægning og sletning af organisationstags er altid forbeholdt hovedgruppens admins. Se [Kategoritags](/en/user_manual/discussions/tags).
+
+<!-- translation-section: members-can-edit-their-own-comments -->
+
+## Medlemmer kan redigere deres egne kommentarer
+
+Giver medlemmer mulighed for når som helst at redigere deres egne kommentarer i ulåste tråde, hvor hver ændring gemmes i en revisionshistorik. Slå dette fra, hvis din gruppe ønsker, at kommentarer forbliver uændrede efter udgivelse. Se [Kommentarer](/en/user_manual/discussions/comments#edit-a-comment-and-view-changes).
+
+<!-- translation-section: members-can-delete-their-own-comments -->
+
+## Medlemmer kan slette deres egne kommentarer
+
+Giver medlemmer mulighed for permanent at slette deres egne kasserede kommentarer, når ingen har svaret på dem. Selv når indstillingen er slået fra, kan medlemmer stadig kassere og gendanne deres egne kommentarer, og gruppeadmins, moderatorer og trådadmins kan permanent slette enhver kasseret kommentar uden svar. Se [Kommentarer](/en/user_manual/discussions/comments#discard-restore-or-delete-a-comment).
+
+<!-- translation-section: members-can-start-polls -->
+
+## Medlemmer kan starte afstemninger
+
+Giver medlemmer mulighed for at starte forslag og afstemninger i gruppens diskussioner eller direkte i gruppen. Gruppeadmins, moderatorer og trådadmins (i deres egne tråde) kan altid starte afstemninger.
+
+<!-- translation-section: members-can-create-templates -->
+
+## Medlemmer kan oprette skabeloner
+
+Giver medlemmer mulighed for at oprette diskussions- og afstemningsskabeloner – herunder at gemme en eksisterende diskussion eller afstemning som en skabelon – og at redigere, skjule eller slette skabeloner, de selv har oprettet. Gruppeadmins og moderatorer kan altid oprette og administrere tilpassede skabeloner, mens kun gruppeadmins kan ændre rækkefølgen på skabeloner eller skjule indbyggede standardafstemningsskabeloner. Se [Diskussionsskabeloner](/en/user_manual/discussions/templates) og [Afstemningsskabeloner](/en/user_manual/polls/poll_templates).
+
+<!-- translation-section: admins-can-edit-members-comments -->
+
+## Admins kan redigere medlemmers kommentarer
+
+Giver gruppeadmins, moderatorer og trådadmins mulighed for at redigere kommentarer skrevet af andre i ulåste tråde, hvor hver ændring registreres i kommentarens redigeringshistorik. Slå dette fra, hvis din gruppe er enig om, at kun den oprindelige forfatter skal kunne redigere sin kommentartekst.
+
+Selv når dette er slået fra, kan gruppeadmins, moderatorer og trådadmins stadig kassere, gendanne eller slette kommentarer.
+
+<!-- translation-section: parent-group-members-can-see-private-threads -->
+
+## Medlemmer af hovedgruppen kan se private tråde
+
+Tilgængelig i undergrupper med privatlivsindstillingen **Lukket** eller **Synlig for hovedgruppen**. Giver medlemmer af hovedgruppen mulighed for at læse undergruppens private tråde og afstemninger uden at blive medlem af undergruppen. Læsere fra hovedgruppen bliver ikke medlemmer af undergruppen og får ikke ret til at kommentere eller stemme, medmindre de inviteres. Se [Undergrupper](/en/user_manual/groups/subgroups#permissions).

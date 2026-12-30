@@ -1,10 +1,10 @@
 ---
 title: Asetukset
-source_revision: 71806cdae01715d0b92e9b60aa406876cea145fc
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/settings/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 sections:
   introduction: 9115902e6fca447b
   add-content: e3c7c62bb0425b9d
@@ -21,7 +21,7 @@ sections:
   print: 2da2e01156057ab4
   delete: a5b07b52a329787f
   save-bookmark: 5415dd146c0190c1
-  save-as-template: 2ddaebfb13ea40e4
+  save-as-template: 324025a4cf6ef89d
   editing-settings-before-voting-opens: 7dcdb6a4c3f2fd78
   step-1-details: a787b535329cc1a7
   poll-settings: 232775bd14deff83
@@ -47,7 +47,7 @@ generated:
   print: 39508057cef9c5ac
   delete: 434283a720e58fd2
   save-bookmark: a8a3baefd1aba243
-  save-as-template: 01e65d30084f242c
+  save-as-template: a7e88f3faabdab60
   editing-settings-before-voting-opens: fc97488e7998dd4c
   step-1-details: d4adb86c213c693c
   poll-settings: 6cd3b6a2452e6591
@@ -278,7 +278,7 @@ Valitse **Muokkaa** (luonnoskyselyjen toimintopalkista tai kolmen pisteen valiko
 
 Valitse **Tallenna mallina**, kun haluat käyttää kyselyn sisältöä, äänestysvaihtoehtoja, selityksiä ja asetuksia uudelleen. Tarkista esitäytetty lomake, anna mallille nimi ja alaotsikko ja valitse **Tallenna mallipohja**. Ryhmän jäsenet voivat sitten valita mallin aloittaessaan uuden kyselyn.
 
-Ryhmän ylläpitäjät voivat tallentaa malleja. Myös jäsenet voivat tallentaa niitä, kun **Jäsenet voivat luoda malleja** on käytössä ryhmän käyttöoikeusasetuksissa. Lisätietoja on sivulla [Kyselymallit](/en/user_manual/polls/poll_templates).
+Ryhmän ylläpitäjät ja moderaattorit voivat tallentaa malleja. Myös jäsenet voivat tallentaa niitä, kun [Jäsenet voivat luoda malleja](/en/user_manual/groups/settings/permissions#members-can-create-templates) on käytössä. Lisätietoja on sivulla [Kyselymallit](/en/user_manual/polls/poll_templates).
 
 <!-- translation-section: notification-history -->
 

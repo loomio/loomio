@@ -1,10 +1,10 @@
 ---
 title: Témák használata
-source_revision: c20aaceb71dd07bcf29cbbc057d212d47616934b
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
   introduction: f04bfcfd5d767c24
   thread-anatomy: 4faed23bcbb87d83
@@ -16,10 +16,10 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: 4f36516c8e5cef17
+  actions: e586c70e5dc00367
   print: f6630386810b976f
   markdown: e253021cb31612fb
-  thread-settings-and-display: e61dd99c32d53f96
+  thread-settings-and-display: 0bcb189d028248a4
   pin-or-unpin-a-thread: 1552f7bc52cddac9
   move-a-thread: c4cccf5d107e33c6
   lock-or-unlock-a-thread: a176946bd11047ef
@@ -35,10 +35,10 @@ generated:
   invite-people: d1ff157fc2e3d817
   seen-by: 3945b8987c013c57
   notified: 630218072ef4b88e
-  actions: 98a8f86e8a40022a
+  actions: 24e6f9fb54ced303
   print: 7b15ee1ee33ee47b
   markdown: 2ba76fd28b230c37
-  thread-settings-and-display: 760c164db44bba9c
+  thread-settings-and-display: 1bb43db7939c6e97
   pin-or-unpin-a-thread: de91a77df28f9e9f
   move-a-thread: 48ae8c580684cdb0
   lock-or-unlock-a-thread: e54a469473226f2e
@@ -150,7 +150,7 @@ Az **Értesített** megnyitja a szál értesítési előzményeit, köztük a me
 
 ## Szálbeállítások
 
-A szál adminjai és a csoport adminjai a **Szálbeállítások** lehetőséggel szabályozhatják a válaszok elrendezését és a beszélgetés egyéb beállításait.
+A csoport adminjai, a moderátorok és a szál adminjai a **Szálbeállítások** lehetőséggel szabályozhatják a válaszok elrendezését és a beszélgetés egyéb beállításait.
 
 ![Szálbeállítások az elrendezéssel, a szavazások korlátozásával, a mellékletek jogosultságaival és a hozzászólások hosszkorlátjával](thread_layout_options.png)
 
@@ -166,13 +166,13 @@ Ha be van jelölve, senki sem indíthat újabb szavazást, amíg az aktuális sz
 
 ### Csak adminok adhatnak hozzá mellékleteket
 
-Kapcsold be ezt a beállítást, hogy a teljes szálban csak a szál adminjai és a csoport adminjai adhassanak hozzá új fájlokat és szövegbe illesztett képeket, beleértve a szavazásokra adott válaszokat és az e-mailes válaszokat is. A meglévő mellékletek továbbra is elérhetők maradnak, és a résztvevők továbbra is szerkeszthetik a szövegüket vagy eltávolíthatják a mellékleteket.
+Kapcsold be ezt a beállítást, hogy a teljes szálban csak a csoport adminjai, a moderátorok és a szál adminjai adhassanak hozzá új fájlokat és szövegbe illesztett képeket, beleértve a szavazásokra adott válaszokat és az e-mailes válaszokat is. A meglévő mellékletek továbbra is elérhetők maradnak, és a résztvevők továbbra is szerkeszthetik a szövegüket vagy eltávolíthatják a mellékleteket.
 
 A beszélgetés- és szavazássablonok megadhatják ezt a beállítást az új szálakhoz. Lásd: [Beszélgetéssablonok](/en/user_manual/discussions/templates) és [Szavazássablonok](/en/user_manual/polls/poll_templates).
 
 ### Hozzászólások hosszkorlátja
 
-Állítsd be a hozzászólásonként megengedett karakterek legnagyobb számát, hogy a válaszok tömörek maradjanak. Ha nem szeretnél korlátot, hagyd üresen a mezőt. A korlát mindenkire vonatkozik, a csoport adminjaira és a szál adminjaira is.
+Állítsd be a hozzászólásonként megengedett karakterek legnagyobb számát, hogy a válaszok tömörek maradjanak. Ha nem szeretnél korlátot, hagyd üresen a mezőt. A korlát mindenkire vonatkozik, a csoport adminjaira, a moderátorokra és a szál adminjaira is.
 
 <!-- translation-section: actions -->
 
@@ -180,7 +180,7 @@ A beszélgetés- és szavazássablonok megadhatják ezt a beállítást az új s
 
 A jobb oldalsávban az egész szálra vonatkozó műveletek találhatók. Bármely **Szálak** listából is végezhetsz műveleteket egy vagy több szálon: válaszd ki egy szál szerzőjének profilképét (vagy a szavazás ikonját), hogy megjelenjenek a jelölőnégyzetek és a csoportos műveletek eszköztára. Ha az oldalon lévő összes szálat kijelölöd, kiterjesztheted a kijelölést a jelenlegi szűrőknek megfelelő összes szálra, és a legtöbb műveletnél megjelenik egy **Visszavonás** gomb a megerősítő üzenetben.
 
-A megjelenő műveletek a jogosultságaidtól függnek. A csoport adminjai kezelhetik a szálakat, és a csoport beállításai a tagoknak is engedélyezhetnek bizonyos kezelési műveleteket. Lásd a [Csoportjogosultságok](/en/user_manual/groups/settings/permissions) oldalt.
+A megjelenő műveletek a szerepkörödtől és a jogosultságaidtól függnek. A csoport adminjai, a moderátorok és a szál adminjai kezelhetik a szálakat, és a csoport beállításai szabályozzák, hogy a tagok mit szerkeszthetnek vagy címkézhetnek. Lásd: [Csoportszerepkörök](/en/user_manual/groups/roles) és [Csoportjogosultságok](/en/user_manual/groups/settings/permissions).
 
 <!-- translation-section: print -->
 

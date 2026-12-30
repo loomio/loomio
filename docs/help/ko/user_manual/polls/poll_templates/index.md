@@ -5,35 +5,35 @@ sections:
   save-a-poll-as-a-template: 8c3c4cd3127a2d75
   start-a-new-template: 59c0a1a61246a7a4
   edit-a-default-template: '055408064ba78e41'
-  configure-the-template: de741e3a8b07e659
+  configure-the-template: ab42ea306fb376f1
   template-title-subtitle-and-help: 21d104c88e7e0730
   voting-method: e595e2b3c2f6d56c
   example-title-details-and-tags: 593ed99e29c34990
   response-options: 6385d94edae805b2
   duration-and-settings: ef808a63ad199637
   manage-the-template-list: c24f258c750fcfed
-  who-can-manage-templates: 60213f424fe1304b
+  who-can-manage-templates: 6f967b2e58443784
 generated:
   introduction: bb5eafb662c18998
   create-a-poll-template: 6626ce903142565d
   save-a-poll-as-a-template: 2608a3b9cdda2bb4
   start-a-new-template: 2e3e37c869f04be3
   edit-a-default-template: 56f80606f7ff77e2
-  configure-the-template: 5ce0b251cb7c4fed
+  configure-the-template: 6555fa613252ffd0
   template-title-subtitle-and-help: 71576d549ea2dc35
   voting-method: 825a0f56fc9e4bf3
   example-title-details-and-tags: f5c6ad24507d6e30
   response-options: e5e28c6030048802
   duration-and-settings: dc152476c7016838
   manage-the-template-list: 72908a73c8962913
-  who-can-manage-templates: 20b6b55544cb8bd8
+  who-can-manage-templates: 103ea7212f6d8c8e
 title: 투표 템플릿
 title_source: 114cca246e357304
 title_generated: 3b99639c25a115b0
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+  'on': '2026-12-30'
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 ---
 
@@ -88,7 +88,7 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 ![제목, 부제목, 도움말 텍스트, 투표 방식이 표시된 레가타 자금 지원 안건 투표 템플릿 양식](poll_template_new.png)
 
-독립형 투표에서 **관리자만 첨부 파일을 추가할 수 있습니다**를 설정하면 응답과 답글을 포함하여 스레드 관리자와 그룹 관리자만 새 파일과 본문 내 이미지를 추가할 수 있습니다. 기존 스레드 안에 있는 투표에는 해당 스레드의 첨부 파일 설정이 적용됩니다. 템플릿을 변경하면 이후에 만드는 투표에만 적용됩니다.
+독립형 투표에서 **관리자만 첨부 파일을 추가할 수 있습니다**를 설정하면 응답과 답글을 포함하여 그룹 관리자, 모더레이터, 스레드 관리자만 새 파일과 본문 내 이미지를 추가할 수 있습니다. 기존 스레드 안에 있는 투표에는 해당 스레드의 첨부 파일 설정이 적용됩니다. 템플릿을 변경하면 이후에 만드는 투표에만 적용됩니다.
 
 <!-- translation-section: template-title-subtitle-and-help -->
 
@@ -168,4 +168,4 @@ source_file: docs/help/en/user_manual/polls/poll_templates/index.md
 
 ### 템플릿을 관리할 수 있는 사람
 
-그룹 관리자와 모더레이터는 그룹에서 투표 템플릿을 만들고 관리할 수 있으며, 기본 템플릿의 표시 여부와 순서는 그룹 관리자가 관리합니다. 또한 그룹 관리자는 **그룹 설정** → **권한**에서 **멤버가 템플릿을 만들 수 있습니다**를 활성화하여 멤버가 템플릿을 만들고 자신이 작성한 템플릿을 관리할 수 있게 할 수 있습니다.
+그룹 관리자와 모더레이터는 그룹에서 투표 템플릿을 만들고 관리할 수 있으며, 기본 템플릿의 표시 여부와 순서는 그룹 관리자가 관리합니다. 또한 그룹 관리자는 **그룹 설정** → **권한**에서 [멤버가 템플릿을 만들 수 있습니다](/en/user_manual/groups/settings/permissions#members-can-create-templates)를 활성화하여 멤버가 템플릿을 만들고 자신이 작성한 템플릿을 관리할 수 있게 할 수 있습니다.

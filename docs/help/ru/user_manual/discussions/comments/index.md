@@ -1,10 +1,10 @@
 ---
 title: Комментарии
-source_revision: d5292319e5aec268f9803c3573f75f68c894a0f5
+source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
 source_file: docs/help/en/user_manual/discussions/comments/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-18'
+  'on': '2026-12-30'
 sections:
   introduction: '09065cd966dd759c'
   reading-comments: b288b3fb2d19b2d2
@@ -15,10 +15,10 @@ sections:
   translating-comments: '099658f21c5c3e9b'
   comment-actions: 9f4155bf7cf7e8ed
   add-a-comment-to-jump-to: 4e804af971edfc6c
-  edit-a-comment-and-view-changes: dd0b85e58bdcab2b
+  edit-a-comment-and-view-changes: f85bed0870f2af2c
   copy-a-comment-link: c9fb6b917e5bc5ba
   view-notification-history: '04280888177283ca'
-  discard-restore-or-delete-a-comment: 1e294b99fd6f50cf
+  discard-restore-or-delete-a-comment: f0c8634582833959
 generated:
   introduction: 89550b14a7e33354
   reading-comments: e6dcac38731c14fd
@@ -29,10 +29,10 @@ generated:
   translating-comments: 25b817d6273364d9
   comment-actions: 0aac865799df6852
   add-a-comment-to-jump-to: e6d46134cec82d83
-  edit-a-comment-and-view-changes: 0ebfd7f2cf5cda9d
+  edit-a-comment-and-view-changes: 1852d122fec6f407
   copy-a-comment-link: 8c1af34b10eda7cd
   view-notification-history: 9024445086e8fa3a
-  discard-restore-or-delete-a-comment: 52446ecb6da54159
+  discard-restore-or-delete-a-comment: 0f5b99c557c35eb8
 title_source: 355f79f29d7d3c2d
 title_generated: 497d1e50001d2630
 ---
@@ -128,8 +128,8 @@ title_generated: 497d1e50001d2630
 
 Вы можете редактировать комментарий, если:
 
-- вы его написали и группа разрешает участникам редактировать свои комментарии; или
-- вы администратор группы и в разделе [Разрешения группы](/en/user_manual/groups/settings/permissions) включено разрешение **Администраторы могут редактировать комментарии участников.**
+- вы его написали и включено разрешение [Участники могут редактировать свои комментарии](/en/user_manual/groups/settings/permissions#members-can-edit-their-own-comments); или
+- вы администратор группы, модератор или администратор ветки и включено разрешение [Администраторы могут редактировать комментарии участников](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
 Выберите **Редактировать** под комментарием, чтобы изменить его. Под отредактированными комментариями отображается ссылка **Изменено**; выберите **Изменено**, чтобы просмотреть историю изменений. Удалённый текст выделен красным, а добавленный — зелёным. Loomio сохраняет сведения о том, кто и когда внёс каждое изменение.
 
@@ -153,7 +153,7 @@ title_generated: 497d1e50001d2630
 
 ### Убрать, восстановить или удалить комментарий
 
-Если убрать комментарий, его содержимое будет скрыто в ветке, а на его месте останется отметка, позволяющая восстановить его позже. Чтобы убрать свой комментарий, откройте меню с тремя точками (**⋯**) и выберите **Отказаться**. Администраторы группы могут убрать любой комментарий.
+Если убрать комментарий, его содержимое будет скрыто в ветке, а на его месте останется отметка, позволяющая восстановить его позже. Чтобы убрать свой комментарий, откройте меню с тремя точками (**⋯**) и выберите **Отказаться**. Администраторы группы, модераторы и администраторы ветки могут убрать любой комментарий.
 
 **Восстановить комментарий**
 
@@ -163,6 +163,6 @@ title_generated: 497d1e50001d2630
 
 При удалении комментарий удаляется навсегда. Отменить это действие нельзя.
 
-Администраторы группы могут удалить любой убранный комментарий. Участники могут навсегда удалять свои убранные комментарии, если в [разрешениях группы](/en/user_manual/groups/settings/permissions) включено разрешение **Участники могут удалять свои комментарии**.
+Администраторы группы, модераторы и администраторы ветки могут навсегда удалить любой убранный комментарий, на который нет ответов. Участники могут навсегда удалять свои убранные комментарии, если включено разрешение [Участники могут удалять свои комментарии](/en/user_manual/groups/settings/permissions#members-can-delete-their-own-comments).
 
 Откройте меню с тремя точками (**⋯**) у записи **Объект удален.**, выберите **Удалить** и подтвердите окончательное удаление.
