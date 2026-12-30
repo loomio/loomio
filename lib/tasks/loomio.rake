@@ -247,7 +247,7 @@ namespace :loomio do
     end
   end
 
-  desc "Translate English app strings missing from each locale with codex and the glossary (optional LOCALES=fr,de)"
+  desc "Translate English app strings missing from each locale with the configured translator and glossary (optional LOCALES=fr,de)"
   task translate_strings: :environment do
     translate_app_strings(translation_locales) do |_locale, english, current|
       [english.reject { |key, value| current.key?(key) || value.to_s.strip.empty? }, {}]

@@ -31,28 +31,39 @@ Work through screenshot replacements one image at a time:
    ```
 
 6. Visually compare the generated image with the previous image and the manual text. Check that it communicates the same instruction, contains no clipped overlays or transient UI, uses the intended crop, and remains legible at the rendered documentation width. Keep screenshot corner clipping in the shared documentation CSS rather than baking it into individual PNGs, so rounded app surfaces do not expose captured page-background pixels at their corners.
+7. Run `bundle exec ruby docs/help/build.rb` before sharing the review URL. The localhost documentation serves the built copy under `public/docs`, so this step is required for the reviewer to see the current source image.
+8. Present the candidate for human review and stop. Continue to the next image only after the reviewer signs it off or after applying their feedback and presenting a revised candidate. Always give the reviewer the rendered page URL on the local Rails server, beginning with `http://localhost:3000/docs/en/`; do not use a filesystem link as the review link.
+
+## Framing defaults
 
 Use these framing defaults unless the page needs a deliberate exception:
 
 - Every feature discussed in the manual must have a screenshot showing the relevant interface and state. One overview can illustrate several features; place it before short headings and explanations for each feature it shows. Add another screenshot when a feature needs a different page, form, menu, or state to be understood.
-- Be generous with context. Prefer a larger area with the subject spotlighted over a tight crop around the subject, so the reader can see where it sits on the page. A discussion or proposal example usually needs the full central `.strand-card`, but not the application drawer, top bar, or thread drawer.
+- Be generous with context. Prefer a larger area with the subject spotlighted over a tight crop around the subject, so the reader can see where it sits on the page. A discussion or proposal example usually needs the full central `.topic-card`, but not the application drawer, top bar, or thread drawer.
 - Do not include the application toolbar or title bar unless the screenshot also includes an application drawer that needs it for orientation.
 - Never capture a button, button row, field, or menu on its own. A strip of controls tells the reader what the buttons look like but not where they are. Capture the surface the control belongs to, such as the whole poll card, comment, form, or modal, and spotlight the control.
 - When the subject is a control inside a form or modal, show the whole form or modal and spotlight the control. If the form is too long for that, show about one screen of the form around the control, with the control spotlighted. Do not crop so tightly that the reader cannot identify where the control belongs.
 - For a settings reference, show an overview of the form followed by short headings and explanations for its settings. A long form can have separate overviews for its basic and advanced settings. Contextual spotlights are also appropriate for individual settings, menu items, and other controls; keep enough of the surrounding interface to show where the target belongs. Capture the actual form; do not clone selected fields into a new layout.
 - Give full-form overview captures about 16 pixels of external padding on each side. Keep a modest margin around the form without making its contents smaller than necessary. The proposal settings overview is the reference for this framing.
 - Give compact editor, comment, task, and menu captures about 32 pixels of external padding. Adjust individual images when an overlay or unusually shaped target needs more or less space.
-- For comments, replies, reactions, unread items, and move-item states, prefer a full strand-card capture with the relevant item or composer spotlighted.
+- For comments, replies, reactions, unread items, and move-item states, prefer a full `.topic-card` capture with the relevant item or composer spotlighted.
 - When documenting a trigger and its menu, show both the activator and the open menu. Crop after the final meaningful action or control instead of retaining a large blank tail.
 - Do not capture large blank areas. If a modal or form has a fixed or minimum height that leaves it mostly empty, raise it with the user as a UI issue: letting the modal take its natural height usually fixes both the app and the screenshot. Do not hide the problem by resizing elements in the spec.
 - Do not crop through an overlay, field label, or dialog title. If a menu would be clipped, enlarge the capture region or the viewport rather than shifting the overlay.
-- Generate committed English screenshots in light mode (`bin/e2e-screenshots`). Dark mode screenshots (both English and translated) stay out of Git and are generated into `public/docs-screenshots/<locale>/dark/` and published to `user-manual-screenshots.loomio.com` via `bin/docs-screenshots <locale,...|all> [image-or-directory...] --theme dark`. Dark captures automatically use a soft feathered `0.35` spotlight scrim with a subtle `8%` overhead light wash (borderless) so spotlights remain readable on dark surfaces.
 - Capture all rich-text editors and edit forms (group profile/description, user profile introduction, discussion context, comments, polls, outcomes, and templates) in **WYSIWYG mode** (`collab-editor`), never raw Markdown mode (`md-editor` showing `wysiwyg` / `Preview`). Seed scenario records with `*_format: "html"` (converting Markdown with `MarkdownService.render_html` at seed time where needed), or switch to WYSIWYG via `.e2e-wysiwyg-btn` right before capturing.
 - Hide `.flash-root` by default so a previous operation's snackbar does not leak into an unrelated image. Set `showFlash: true` only when the flash message is the subject of the screenshot.
 
 Conceptual diagrams are not application screenshots. Do not add them to the screenshot suite; update their source image intentionally. Likewise, leave images that require representative long-running real-group data out of automated regeneration and document that they require a manual capture. The participation-report graph is one such image; preserve its current PNG until a suitable real-group replacement is reviewed.
-7. Run `bundle exec ruby docs/help/build.rb` before sharing the review URL. The localhost documentation serves the built copy under `public/docs`, so this step is required for the reviewer to see the current source image.
-8. Present the candidate for human review and stop. Continue to the next image only after the reviewer signs it off or after applying their feedback and presenting a revised candidate. Always give the reviewer the rendered page URL on the local Rails server, beginning with `http://localhost:3000/docs/en/`; do not use a filesystem link as the review link.
+
+## Localized and dark-mode screenshots
+
+- Commit only English light screenshots (`bin/e2e-screenshots`). Translated screenshots and all dark-mode screenshots (English and translated) stay out of Git.
+- Generate them locally with `bin/docs-screenshots <locale,...|all> [image-or-directory...] [--theme light|dark|all]`. `all` selects published languages (plus English when capturing dark mode), `--status` reports missing and present files, and `--refresh` regenerates every selected image. Choose the affected images or manual directories using the context of the final feature; do not add automatic stale-image rules or GitHub screenshot generation.
+- Each language overlays `docs/help/screenshot_content/locales/<locale>.yml` onto the All Hands Sailing Club English pack so both the app UI and example content are translated cleanly. Dark captures automatically use a soft feathered `0.35` spotlight scrim with a subtle `8%` overhead light wash (borderless) so spotlights remain readable on dark surfaces.
+- Generated PNGs and `.generation.json` live under the ignored `public/docs-screenshots/` cache (dark mode under `public/docs-screenshots/<locale>/dark/`) or an explicit `--output` directory. Keep filenames stable and update the manifest only after successful captures.
+- After reviewing captures, rerun the same selection with `--publish` to upload only those generated screenshots and their manifests via `rsync` to the static host configured in `DOCS_SCREENSHOTS_RSYNC_TARGET` (in `.env.development.local` or the environment). Each language's manifest is uploaded only after its images succeed. Runtime lookup uses local images, then `user-manual-screenshots.loomio.com`, then bundled English. Generation and publishing happen outside deployment; preserve local screenshot caches during client asset pruning.
+
+## Spotlights
 
 For a post-processed spotlight, pass the target selector in the capture options. The screenshot helper measures the element before capture and `bin/spotlight-screenshot` dims the PNG outside that rectangle afterward:
 

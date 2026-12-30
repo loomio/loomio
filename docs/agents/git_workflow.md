@@ -11,7 +11,7 @@
 
 ## Pull requests
 
-- For changes to translated documentation or application strings, ask the user to review and approve the English changes first, and defer running translations until the feature is ready for merge. Before merge, complete translations, freshness checks, and the full documentation build. Follow [user_manual.md](user_manual.md) and [user_manual_translations.md](user_manual_translations.md).
+- For changes to translated documentation or application strings, ask the user to review and approve the English changes first. Draft pull requests for review or CI E2E runs are fine without translations; once English is approved and the branch is ready for review/merge, complete translations, freshness checks, and the full documentation build. Follow [user_manual.md](user_manual.md) and [user_manual_translations.md](user_manual_translations.md).
 
 - Include a `Performance impact` section in pull-requests that have significant potential for changing performance. Explain the effects that matter to a web application: database query count and cost, request and background-job latency, response and realtime payload size, server memory, and browser requests, processing, and rendering. State when there is no meaningful impact.
 - Describe both ordinary use and the worst case, including how cost scales with page size, conversation depth, or other relevant inputs and whether it is bounded. Use measurements when practical; distinguish measured results from estimates and identify what was not measured. Do not describe batched queries as a constant overhead when the number of batches grows with the input.

@@ -2,7 +2,7 @@
 
 ## Project overview and commands
 
-Loomio is a Rails backend (`app/`, `db/`, `test/`) with a Vue 3 + Vuetify frontend (`vue/`) backed by PostgreSQL.
+Loomio is a Rails backend (`app/`, `db/`, `lib/`, `test/`) with a Vue 3 + Vuetify frontend (`vue/`) backed by PostgreSQL. The repository also contains the collaborative editing server (`lib/collab_server/`), mobile and desktop shells (`android/`, `ios/`, `desktop/`), and supporting services (`push-relay/`, `haraka/`, `hotcell/`, `deploy/`).
 
 - **Rails tests:** `bin/rails test <path>`
 - **Vue tests:** `(cd vue && npm run test:unit)` and `(cd vue && npm run test:component)`
@@ -30,7 +30,7 @@ Before starting an applicable task, read every matching document below. These ar
 | User-facing copy, Markdown documents, changelog entries, emails, or onboarding text | [Writing and Markdown](docs/agents/writing.md) |
 | Application strings, translations, terminology, or glossary changes (`config/locales/`) | [Localization](docs/agents/localization.md) |
 | Frontend or Vue work (`vue/`) | [Frontend and Vue](docs/agents/frontend.md) |
-| Adding, changing, running, or debugging tests; mutation audits or test-suite cleanup (`test/`, `vue/tests/`) | [Tests](docs/agents/testing.md) |
+| Adding, changing, running, or debugging tests, or test-suite cleanup (`test/`, `vue/tests/`) | [Tests](docs/agents/testing.md) |
 | User-visible features or behaviour changes; user manual, guides, API reference, help-site builder, navigation, links, or redirects (`docs/help/`) | [User manual and help site](docs/agents/user_manual.md) |
 | Manual translations or translation tooling; preparing a PR or merge for user-visible or manual changes | [User-manual translations](docs/agents/user_manual_translations.md), alongside the user-manual instructions |
 | Manual screenshots; preparing a user-visible feature for merge | [User-manual screenshots](docs/agents/user_manual_screenshots.md), alongside the user-manual instructions |
@@ -38,5 +38,5 @@ Before starting an applicable task, read every matching document below. These ar
 
 ## Environment and tooling
 
-- **Rails test sandbox:** Run `bin/rails test` with escalated sandbox permissions on the first attempt using the existing approved permission; the local PostgreSQL test database is not reachable from the filesystem sandbox.
+- **Rails test sandbox:** The local PostgreSQL test database is unreachable from restricted filesystem sandboxes; run `bin/rails test` outside the sandbox on the first attempt rather than retrying after a predictable connection error.
 - **Sentry:** Loomio uses the configured Sentry MCP connection for the self-hosted instance at `https://bugs.loomio.com` (organization slug: `loomio`). Use its Sentry tools to inspect or manage issues; do not use the generic Sentry CLI unless specifically asked.
