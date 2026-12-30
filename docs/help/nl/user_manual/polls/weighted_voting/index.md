@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 293d7f7aee47e6d3
-  set-members-vote-weights: 9320a72bba146ed6
+  set-members-vote-weights: 040d8c5c9fb9ea57
   use-weighted-voting-in-a-poll: 41e867a87d84ed99
   results: ed6eefd611f42d97
 title: Gewogen stemmen
 title_source: 0b971991dfcacbab
 title_generated: ae4290c895e6ff10
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ Met gewogen stemmen tellen sommige stemmen zwaarder mee dan andere doordat elke 
 
 ## Stemgewichten van leden instellen
 
-Een admin van de groep kan de pagina **Leden** van de groep openen en **Stemgewichten bewerken** selecteren. Voer stemgewichten in (`0` of hoger, met maximaal drie decimalen) en selecteer **Stemgewichten opslaan**. Je kunt op naam of e-mailadres zoeken om iemand te vinden, of **Alle stemgewichten instellen** selecteren om elk lid hetzelfde stemgewicht te geven.
+Een admin van de groep kan het tabblad **Leden** van de groep openen, **Acties** selecteren en **Stemgewichten bewerken** kiezen. Voer naast elk lid een stemgewicht in (`0` of hoger, met maximaal drie decimalen) en selecteer **Stemgewichten opslaan**. Je kunt op naam of e-mailadres zoeken om iemand te vinden, of **Alle stemgewichten instellen** selecteren om het standaard stemgewicht voor iedereen in de groep in te stellen.
 
 ![Stemgewichten van groepsleden](member-weights.png)
 

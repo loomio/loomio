@@ -127,7 +127,7 @@ Set a maximum number of characters per comment to keep replies concise. Leave it
 
 ## Actions
 
-The right sidebar lists actions for the whole thread. You can also act on one or more threads from any **Threads** list by selecting a thread's author avatar (or poll icon) to reveal checkboxes and the batch action toolbar. Selecting every thread on the page lets you extend the selection to all matching threads under the current filters, and most actions offer an **Undo** button in the confirmation message.
+The right sidebar lists actions for the whole thread. You can also act on one or more threads from any **Threads** list by selecting **Actions** above the list (or selecting a thread's author avatar or poll icon) to reveal checkboxes and the batch action toolbar. Selecting every thread on the page lets you extend the selection to all matching threads under the current filters, and most actions offer an **Undo** button in the confirmation message.
 
 The actions you see depend on your role and permissions. Group admins, moderators, and thread admins can manage threads, and group settings control what members can edit or tag. See [Group roles](/en/user_manual/groups/roles) and [Group permissions](/en/user_manual/groups/settings/permissions).
 

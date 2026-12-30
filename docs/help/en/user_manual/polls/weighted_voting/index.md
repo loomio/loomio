@@ -12,7 +12,7 @@ Weighted voting lets some votes count more than others by assigning each voter a
 
 ## Set members' vote weights
 
-A group admin can open the group's **Members** page and select **Edit vote weights**. Enter weights (`0` or higher, up to three decimal places) and select **Save vote weights**. You can search by name or email to find someone, or select **Set all vote weights** to give every member the same weight.
+A group admin can open the group's **Members** tab, select **Actions**, and choose **Edit vote weights**. Enter weights (`0` or higher, up to three decimal places) beside each member and select **Save vote weights**. You can search by name or email to find someone, or select **Set all vote weights** to set the default vote weight for everyone in the group.
 
 ![Vote weights for group members](member-weights.png)
 

@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: d3a4ea8874ba7847
   group-admin: 87e03cc8e593a5fd
-  moderator: 7b9cb160539c7076
+  moderator: 43b551ff81e04873
   member: 73f47bef0546603b
   thread-admin: 42ccf0c7d0d754ca
   guest: f95ee21d5904d09b
   comparing-roles: 6b5cbe52a2a4df61
-  changing-roles: 9416823b869082d6
+  changing-roles: 5cd81b70aed619b2
 title: Rollid
 title_source: c25337055464f8d3
 title_generated: a62ca214fb68a31f
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Grupi administraatoritel on ka kõik moderaatori ja lõime administraatori õigu
 
 Moderaatorid tegelevad igapäevase modereerimise ja haldamisega kogu grupis. Neil on **lõime administraatori** õigused grupi igas lõimes ja hääletuses ning nad saavad alati alustada arutelusid ja hääletusi, teavitada kõiki grupi liikmeid, kutsuda külalisi (kui grupi pakett toetab külalisi), luua silte üksuste sildistamisel ning luua, muuta, peita või kustutada kohandatud arutelu- ja hääletusmalle – isegi siis, kui need õigused on liikmete jaoks välja lülitatud.
 
-Moderaatorid ei saa muuta grupi seadeid, privaatsust, õigusi, rolle, tellimusi, volitatud hääletajaid, hääle kaalusid ega vestlusintegratsioone; vaadata liikmete e-posti aadresse; saata uuesti ootel kutseid ega vaadata kutsete kohaletoimetamise ajalugu; gruppi eksportida ega kustutada; muuta mallide järjekorda ega peita sisseehitatud vaikehääletusmalle; ega nimetada ümber, muuta värvi, ühendada ega kustutada kategooriasilte. Moderaatorid ei saa ka luua alamgruppe, kui säte [Liikmed saavad luua alamgruppe](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) pole lubatud, ning ülemgrupi moderaatoritel pole alamgruppides laiendatud õigusi.
+Moderaatorid ei saa muuta grupi seadeid, privaatsust, õigusi, rolle, tellimusi, volitatud hääletajaid, hääle kaalusid ega vestlusintegratsioone; vaadata liikmete e-posti aadresse; saata uuesti ootel kutseid; gruppi eksportida ega kustutada; muuta mallide järjekorda ega peita sisseehitatud vaikehääletusmalle; ega nimetada ümber, muuta värvi, ühendada ega kustutada kategooriasilte. Moderaatorid ei saa ka luua alamgruppe, kui säte [Liikmed saavad luua alamgruppe](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) pole lubatud, ning ülemgrupi moderaatoritel pole alamgruppides laiendatud õigusi.
 
 Moderaatorid saavad lukustamata lõimes mis tahes kommentaari kõrvaldada, taastada või jäädavalt kustutada. Teise inimese kommentaari saavad nad muuta ainult siis, kui säte [Administraatorid saavad muuta liikmete kommentaare](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) on lubatud.
 
@@ -100,6 +102,6 @@ Külalised ei saa grupi liikmeteks, ei näe teisi privaatseid lõimi ega grupi l
 
 ## Liikme rolli muutmine
 
-Kellegi rolli muutmiseks ava grupi lehel vahekaart **Liikmed**, vali üks või mitu liiget nende avataridel klõpsates ja vali **Roll → Administraator**, **Moderaator** või **Liige**. Grupis peab alles jääma vähemalt üks grupi administraator.
+Kellegi rolli muutmiseks ava grupi lehel vahekaart **Liikmed**, vali **Tegevused** (või klõpsa liikmete avataridel), vali üks või mitu liiget ja vali **Roll → Administraator**, **Moderaator** või **Liige**. Grupis peab alles jääma vähemalt üks grupi administraator.
 
-Grupi administraatorid ja moderaatorid saavad valida ka omaenda avatari ja avada menüü **Roll**, et astuda madalamale rollile. Mittesalajases alamgrupis saab alamgrupiga liitunud ülemgrupi administraator valida omaenda avatari ja valida **Roll → Administraator**, et saada alamgrupi administraatoriks.
+Grupi administraatorid ja moderaatorid saavad valida ka iseenda ja avada menüü **Roll**, et astuda madalamale rollile. Mittesalajases alamgrupis saab alamgrupiga liitunud ülemgrupi administraator valida iseenda ja valida **Roll → Administraator**, et saada alamgrupi administraatoriks.

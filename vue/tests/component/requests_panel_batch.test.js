@@ -180,4 +180,20 @@ describe('RequestsPanel batch actions', () => {
       expect.objectContaining({ onComplete: expect.any(Function) })
     );
   });
+
+  it('shows a labeled Actions button and previews disabled actions at 0 selected', async () => {
+    wrapper = mount(RequestsPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    const selectBtn = wrapper.find('.list-toolbar__select-toggle');
+    expect(selectBtn.text()).toContain('Actions');
+
+    await selectBtn.trigger('click');
+    expect(wrapper.find('.request-batch-bar__count').text()).toContain('0 selected');
+    expect(wrapper.find('.request-batch-bar__approve').attributes('disabled')).toBeDefined();
+    expect(wrapper.find('.request-batch-bar__decline').attributes('disabled')).toBeDefined();
+    expect(wrapper.find('.request-batch-bar__ignore').attributes('disabled')).toBeDefined();
+  });
 });

@@ -3,20 +3,20 @@ sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: a55f67defd0b1791
   save-a-bookmark: 73745f5965940af1
   view-your-bookmarks: 72b4e2967a0337d1
-  remove-a-bookmark: 8f6f05f8ad33b2c5
+  remove-a-bookmark: e54e62ea0ec4f28f
 title: Adreces d'interès
 title_source: 96316f0f6404dbe1
 title_generated: 49fe7b282fe51288
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,6 +55,6 @@ La pàgina d'adreces d'interès mostra primer els elements que has desat més re
 
 ## Elimina un marcador
 
-A la pàgina d'adreces d'interès, tria la icona al costat d'un o més marcadors (o fes servir el botó de selecció a sobre de la llista) i tria **Elimina**. Pots triar **Desfés** al bàner de confirmació per restaurar els marcadors eliminats. També pots obrir el menú d'accions d'un element desat i triar **Elimina el marcador**.
+A la pàgina d'adreces d'interès, tria **Accions** a sobre de la llista (o tria la icona al costat d'un o més marcadors) i tria **Elimina**. Pots triar **Desfés** al bàner de confirmació per restaurar els marcadors eliminats. També pots obrir el menú d'accions d'un element desat i triar **Elimina el marcador**.
 
 Eliminar un marcador només afecta la teva llista personal. Pots tornar a desar l'element més endavant.

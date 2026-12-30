@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 567d556259d6c7fa
-  set-members-vote-weights: 12171f3499dd051e
+  set-members-vote-weights: 7033ad68b82a7665
   use-weighted-voting-in-a-poll: aec334eac8a818ae
   results: 402c1a573b206ae9
 title: Vægtet afstemning
 title_source: 0b971991dfcacbab
 title_generated: 28f8805cdd8c7ea6
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 needs_review:
   results: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -35,7 +35,7 @@ Vægtet afstemning lader nogle stemmer tælle mere end andre ved at tildele hver
 
 ## Angiv medlemmernes stemmevægte
 
-En gruppeadmin kan åbne gruppens side **Medlemmer** og vælge **Rediger stemmevægte**. Indtast vægte (`0` eller højere, med op til tre decimaler), og vælg **Gem stemmevægte**. Du kan søge efter navn eller e-mail for at finde en person eller vælge **Angiv alle stemmevægte** for at give alle medlemmer samme vægt.
+En gruppeadmin kan åbne gruppens fane **Medlemmer**, vælge **Handlinger** og vælge **Rediger stemmevægte**. Indtast vægte (`0` eller højere, med op til tre decimaler) ved siden af hvert medlem, og vælg **Gem stemmevægte**. Du kan søge efter navn eller e-mail for at finde en person eller vælge **Angiv alle stemmevægte** for at angive standardstemmevægten for alle i gruppen.
 
 ![Stemmevægte for gruppens medlemmer](member-weights.png)
 

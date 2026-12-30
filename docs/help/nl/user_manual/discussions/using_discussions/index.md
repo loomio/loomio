@@ -1,6 +1,6 @@
 ---
 title: Threads gebruiken
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: 0bcb189d028248a4
@@ -35,7 +35,7 @@ generated:
   invite-people: c9701f842a8b34c9
   seen-by: 370912838c70d859
   notified: d8a06f68078bb30e
-  actions: f2078bef1b5516f3
+  actions: 2dacb7a42857fe3f
   print: 027c7842541b284a
   markdown: dcd10d19905bb8e2
   thread-settings-and-display: 5bcdf04cee5578ad
@@ -178,7 +178,7 @@ Stel een maximumaantal tekens per reactie in om antwoorden beknopt te houden. La
 
 ## Acties
 
-De rechterzijbalk bevat acties voor de hele thread. Je kunt ook acties uitvoeren op een of meer threads vanuit elke lijst met **Threads** door de avatar van de auteur (of het peilingpictogram) van een thread te selecteren om selectievakjes en de werkbalk voor batchacties weer te geven. Als je elke thread op de pagina selecteert, kun je de selectie uitbreiden naar alle overeenkomende threads onder de huidige filters, en de meeste acties bieden een knop **Ongedaan maken** in het bevestigingsbericht.
+De rechterzijbalk bevat acties voor de hele thread. Je kunt ook acties uitvoeren op een of meer threads vanuit elke lijst met **Threads** door **Acties** boven de lijst te selecteren (of de avatar van de auteur of het peilingpictogram van een thread te selecteren) om selectievakjes en de werkbalk voor batchacties weer te geven. Als je elke thread op de pagina selecteert, kun je de selectie uitbreiden naar alle overeenkomende threads onder de huidige filters, en de meeste acties bieden een knop **Ongedaan maken** in het bevestigingsbericht.
 
 Welke acties je ziet, hangt af van jouw rol en rechten. Groepsadmins, moderators en threadadmins kunnen threads beheren, en groepsinstellingen bepalen wat leden kunnen bewerken of van labels kunnen voorzien. Zie [Groepsrollen](/en/user_manual/groups/roles) en [Groepsrechten](/en/user_manual/groups/settings/permissions).
 

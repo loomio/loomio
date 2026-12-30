@@ -34,6 +34,6 @@ The Bookmarks page lists your most recently saved items first. Each row shows th
 
 ## Remove a bookmark
 
-On the Bookmarks page, select the icon beside one or more bookmarks (or use the select button above the list) and choose **Remove**. You can select **Undo** in the confirmation banner to restore removed bookmarks. You can also open a bookmarked item's action menu and select **Remove bookmark**.
+On the Bookmarks page, select **Actions** above the list (or select the icon beside one or more bookmarks) and choose **Remove**. You can select **Undo** in the confirmation banner to restore removed bookmarks. You can also open a bookmarked item's action menu and select **Remove bookmark**.
 
 Removing a bookmark affects only your personal list. You can save the item again later.

@@ -1,40 +1,38 @@
 ---
 title: Jäsenten kutsuminen ja hallinta
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
 sections:
-  introduction: d684b4e01211a1a1
-  removing-members: ea94fe3e71268e1d
+  introduction: 3446f1f8a66a1e56
+  removing-members: f6c2ce5649b85b32
   leaving-group: c4c0a65af228ad0b
-  set-title: 6b374ac3ef177f32
+  set-title: 0cc44d359a57c017
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 650a1702c2f36a58
-  managing-invitations: 144f5ae0beb7f29b
-  invitation-notification-history: 653e004e90fc7151
+  review-membership-requests: 33d027a836ead642
+  managing-invitations: 9466ce4929cd0f08
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: 3e9ba92583e28b1e
-  removing-members: 7db12f4c5875e48b
+  introduction: e090f1d88dba2671
+  removing-members: '0829681b19106959'
   leaving-group: 299ef3d33f2bfb9c
-  set-title: b83dc9c8990d0b08
+  set-title: b0b000704cd04494
   member-email-addresses: b68f9f8982b35b89
   send-invitations-via-email: df2d04e781504ed1
   invite-many-at-once: 6dc00bc4d5fbea97
   invite-people-to-subgroups: a93550a77df01759
   share-a-link-to-your-group: 0f394b461b36bf38
   request-to-join-group: 73ab19526704997f
-  review-membership-requests: 6a0b16a4cea4ebcc
-  managing-invitations: a6e9d9968efc2866
-  invitation-notification-history: c203d9e28caa42ee
+  review-membership-requests: 2611146c493ab01d
+  managing-invitations: 3d41c581ee748c12
   re-send-invitations: ff5af16f7a457656
   cancelling-invitations: f12fc484ee650e6f
 title_source: cd83b406c47bdccf
@@ -50,9 +48,9 @@ Ryhmän sivun **Jäsenet**-välilehdellä voit tarkastella ja hakea jäsenluette
 - **[Ryhmän roolit](/en/user_manual/groups/roles):** Valitse yksi tai useampi jäsen **Jäsenet**-välilehdellä ja määritä **Rooli**-toiminnolla rooliksi **Ylläpitäjä**, **Moderaattori** tai **Jäsen**, ja vertaile, mitä kukin rooli voi tehdä.
 - **[Ryhmän käyttöoikeudet](/en/user_manual/groups/settings/permissions):** Hallitse, kuka voi kutsua jäseniä, käsitellä jäsenyyspyyntöjä sekä luoda ja hallita ryhmän sisältöä.
 - **[Valtuutetut äänestäjät](/en/user_manual/groups/delegated_voters):** Merkitse jäseniä edustajiksi, jotta heidät voidaan kutsua äänestämään.
-- **[Painotettu äänestys](/en/user_manual/polls/weighted_voting):** Aseta jäsenten oletusäänipainot valitsemalla **Muokkaa äänimääriä**.
+- **[Painotettu äänestys](/en/user_manual/polls/weighted_voting):** Valitse **Toiminnot** ja sitten **Muokkaa äänimääriä** asettaaksesi jäsenten oletusäänipainot.
 
-Napsauta jäsenen riviä **Jäsenet**-välilehdellä tarkastellaksesi hänen profiiliaan, tai valitse hänen profiilikuvansa, niin valintaruudut ja toimintopalkki tulevat näkyviin. Voit kohdistaa toiminnon yhteen henkilöön, valita useita henkilöitä tai laajentaa koko sivun valinnan koskemaan kaikkia nykyisiä suodattimia vastaavia jäseniä. Rooli-, otsikko- ja edustajamuutoksissa on **Kumoa**-painike vahvistuspalkissa.
+Napsauta jäsenen riviä **Jäsenet**-välilehdellä tarkastellaksesi hänen profiiliaan. Valitse luettelon yläpuolelta **Toiminnot** (tai valitse jäsenen profiilikuva), niin valintaruudut ja toimintopalkki tulevat näkyviin. Voit kohdistaa toiminnon yhteen henkilöön, valita useita henkilöitä tai laajentaa koko sivun valinnan koskemaan kaikkia nykyisiä suodattimia vastaavia jäseniä. Rooli-, otsikko- ja edustajamuutoksissa on **Kumoa**-painike vahvistuspalkissa.
 
 ![Jäsenten valintatyökalupalkki All Hands Sailing Clubin jäsensivulla](member_management.png)
 
@@ -109,7 +107,7 @@ Valitse kohdassa [Ryhmän yksityisyys](/en/user_manual/groups/settings/privacy#h
 
 ### Jäsenyyspyyntöjen käsittely
 
-Ryhmän ylläpitäjät – sekä moderaattorit ja jäsenet, joille se on sallittu asetuksessa [Kuka voi kutsua jäseniä ja hyväksyä pyyntöjä](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – voivat tarkastella pyyntöjä **Jäsenet**-välilehden kohdassa **Jäsenyyspyynnöt**. Valitse yksi tai useampi odottava pyyntö avataksesi toimintopalkin (tai käytä luettelon yläpuolella olevaa valintapainiketta).
+Ryhmän ylläpitäjät – sekä moderaattorit ja jäsenet, joille se on sallittu asetuksessa [Kuka voi kutsua jäseniä ja hyväksyä pyyntöjä](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) – voivat tarkastella pyyntöjä **Jäsenet**-välilehden kohdassa **Jäsenyyspyynnöt**. Valitse luettelon yläpuolelta **Toiminnot** (tai valitse yksi tai useampi odottava pyyntö) avataksesi toimintopalkin.
 
 ![Jäsenyyspyyntöjen paneeli, jossa korostetaan Hyväksyä-, Hylkää- ja Jättää huomiotta -toimintopalkkia](group_review_request_to_join.png)
 
@@ -123,17 +121,11 @@ Toimintopalkista voit:
 
 ## Kutsujen hallinta
 
-Avaa suodatinvalikko **Jäsenet**-välilehdellä ja valitse **Kutsut** nähdäksesi odottavat kutsut. Valitse yksi tai useampi odottava kutsu napsauttamalla niiden profiilikuvia, niin voit hallita niitä toimintopalkista.
+Avaa suodatinvalikko **Jäsenet**-välilehdellä ja valitse **Kutsut** nähdäksesi odottavat kutsut. Valitse **Toiminnot** (tai napsauta odottavaa kutsua) hallitaksesi kutsuja toimintopalkista.
 
-![Odottavan kutsun toimintopalkki, jossa näkyvät uudelleenlähetys-, rooli-, otsikko-, historia- ja poistovaihtoehdot](group_invite_actions.png)
+![Odottavan kutsun toimintopalkki, jossa näkyvät uudelleenlähetys-, rooli-, otsikko- ja poistovaihtoehdot](group_invite_actions.png)
 
 Voit myös määrittää roolin tai asettaa otsikon (esimerkiksi "Kilpailupäällikkö") ennen kuin henkilö hyväksyy kutsun.
-
-<!-- translation-section: invitation-notification-history -->
-
-### Kutsujen toimitushistoria
-
-Jos joku ei saa kutsusähköpostiaan, ryhmän ylläpitäjä voi tarkistaa sen toimitustilan. Valitse kyseisen henkilön profiilikuva **Jäsenet**-välilehdellä ja valitse **Historia** nähdäksesi, milloin kutsut on lähetetty, sekä mahdolliset kirjatut toimitusongelmat.
 
 <!-- translation-section: re-send-invitations -->
 
@@ -151,7 +143,7 @@ Jos kirjoitit väärän sähköpostiosoitteen tai et enää halua kutsua jotakut
 
 ## Aseta otsikko
 
-Jäsenen otsikko kertoo hänen roolinsa ryhmässä tai hänen edustamansa organisaation. Valitse oma profiilikuvasi **Jäsenet**-välilehdellä ja valitse **Aseta otsikko** päivittääksesi oman otsikkosi. Ryhmän ylläpitäjät voivat valita yhden tai useamman jäsenen ja valita **Aseta otsikko** asettaakseen tai tyhjentääkseen otsikoita useille henkilöille kerralla.
+Jäsenen otsikko kertoo hänen roolinsa ryhmässä tai hänen edustamansa organisaation. Valitse **Jäsenet**-välilehdellä **Toiminnot** (tai oma profiilikuvasi), valitse itsesi ja valitse **Aseta otsikko** päivittääksesi oman otsikkosi. Ryhmän ylläpitäjät voivat valita yhden tai useamman jäsenen ja valita **Aseta otsikko** asettaakseen tai tyhjentääkseen otsikoita useille henkilöille kerralla.
 
 ![Aseta otsikko -ikkuna, jossa näkyy jäsenen rooliotsikko All Hands Sailing Clubissa](member_set_title_modal.png)
 
@@ -173,7 +165,7 @@ Voit myös hakea jäseniä sähköpostiosoitteen perusteella **Jäsenet**-välil
 
 Ryhmän ylläpitäjät voivat poistaa kenet tahansa ryhmästä. Moderaattorit, joilla on lupa asetuksessa [Kuka voi kutsua jäseniä ja hyväksyä pyyntöjä](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests), voivat myös poistaa tavallisia jäseniä ja peruuttaa odottavia kutsuja, mutta vain ryhmän ylläpitäjät voivat poistaa ryhmän ylläpitäjiä tai moderaattoreita.
 
-Voit poistaa yhden tai useamman henkilön valitsemalla heidän profiilikuvansa **Jäsenet**-välilehdellä ja valitsemalla **Poista**. Pääryhmässä, jossa on alaryhmiä, voit myös valita hyväksyttyjä jäseniä ja valita **Lisää alaryhmään** lisätäksesi heidät alaryhmään yhdessä.
+Voit poistaa yhden tai useamman henkilön avaamalla **Toiminnot** (tai valitsemalla heidän profiilikuvansa) **Jäsenet**-välilehdellä, valitsemalla jäsenet ja valitsemalla **Poista**. Pääryhmässä, jossa on alaryhmiä, voit myös valita hyväksyttyjä jäseniä ja valita **Lisää alaryhmään** lisätäksesi heidät alaryhmään yhdessä.
 
 Kun henkilö poistetaan ryhmästä:
 

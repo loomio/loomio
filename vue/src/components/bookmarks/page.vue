@@ -1,5 +1,5 @@
 <script setup lang="js">
-import { ref, computed, onBeforeUnmount, onMounted } from 'vue';
+import { ref, computed, onMounted } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useRoute, useRouter } from 'vue-router';
 import { intersection, orderBy, uniq } from 'lodash-es';
@@ -101,12 +101,6 @@ function runBatchRemove() {
   });
 }
 
-function onKeydown(event) {
-  if (event.key === 'Escape' && selectionMode.value) {
-    clear();
-  }
-}
-
 onMounted(() => {
   if (!embedded && !group.value) {
     EventBus.$emit('currentComponent', {
@@ -115,14 +109,9 @@ onMounted(() => {
     });
   }
 
-  window.addEventListener('keydown', onKeydown);
   loadBookmarks().finally(() => {
     isLoading.value = false;
   });
-});
-
-onBeforeUnmount(() => {
-  window.removeEventListener('keydown', onKeydown);
 });
 
 const titleVisible = (visible) => {
@@ -139,7 +128,7 @@ component(:is="embedded ? 'div' : 'v-main'")
 
     .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pt-4.pb-3(
       v-if="bookmarks.length > 0 || group"
-      :class="{ 'list-toolbar--selecting': selectionMode, 'list-toolbar--aligned': !selectionMode && bookmarks.length > 0 }"
+      :class="{ 'list-toolbar--selecting': selectionMode }"
     )
       batch-bar(
         v-if="selectionMode"
@@ -151,24 +140,22 @@ component(:is="embedded ? 'div' : 'v-main'")
         @clear="clear"
       )
         v-btn.bookmark-batch-bar__remove(
-          v-if="hasSelection"
-          size="small"
           variant="text"
           color="error"
-          :disabled="batchBusy"
+          :disabled="batchBusy || !hasSelection"
           @click="runBatchRemove"
         )
           common-icon.mr-1(name="mdi-bookmark-remove-outline" size="small" color="currentColor")
           span {{ t('batch_bookmarks.remove') }}
 
       template(v-else)
-        batch-select-button(
-          v-if="bookmarks.length > 0"
-          :aria-pressed="selectionMode"
-          @click="toggleSelecting"
-        )
-        .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2(v-if="group")
-          subgroups-filter-menu(:group="group" :selected="subgroupsFilter" @select="subgroupsFilter = $event")
+        .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2
+          batch-select-button(
+            v-if="bookmarks.length > 0"
+            :aria-pressed="selectionMode"
+            @click="toggleSelecting"
+          )
+          subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="subgroupsFilter = $event")
 
     v-card.mb-2(v-if='isLoading && bookmarks.length == 0' variant="flat")
       loading
@@ -176,37 +163,23 @@ component(:is="embedded ? 'div' : 'v-main'")
     template(v-else)
       v-card.mb-2(v-if='bookmarks.length > 0' variant="flat")
         v-list.py-0(lines="two")
-          v-list-item.bookmarks-page__bookmark(
+          v-list-item.batch-row.bookmarks-page__bookmark(
             v-for="bookmark in bookmarks"
             :key="bookmark.id"
             :to="selectionMode ? undefined : bookmark.url"
             :link="true"
-            :class="{ 'bookmarks-page__bookmark--selected': isSelected(bookmark), 'bookmarks-page__bookmark--selecting': selectionMode }"
+            :class="{ 'batch-row--selected': isSelected(bookmark), 'batch-row--selecting': selectionMode }"
             @click="selectionMode && onBookmarkToggle(bookmark, $event)"
           )
             template(v-slot:prepend)
-              .bookmarks-page__prepend(
-                role="button"
-                tabindex="0"
-                :aria-label="t('batch_bookmarks.select_bookmark')"
-                :aria-pressed="isSelected(bookmark)"
-                @click.prevent.stop="onBookmarkToggle(bookmark, $event)"
-                @keydown.enter.prevent.stop="onBookmarkToggle(bookmark, $event)"
-                @keydown.space.prevent.stop="onBookmarkToggle(bookmark, $event)"
+              batch-row-toggle(
+                prefix="bookmarks-page"
+                :selected="isSelected(bookmark)"
+                :selection-mode="selectionMode"
+                :label="t('batch_bookmarks.select_bookmark')"
+                @toggle="onBookmarkToggle(bookmark, $event)"
               )
-                v-checkbox-btn.bookmarks-page__checkbox(
-                  v-if="selectionMode"
-                  inline
-                  density="comfortable"
-                  :model-value="isSelected(bookmark)"
-                  readonly
-                  tabindex="-1"
-                )
-                template(v-else)
-                  .bookmarks-page__icon-wrap
-                    common-icon(:name="bookmark.icon()")
-                  .bookmarks-page__hover-check(aria-hidden="true")
-                    v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
+                common-icon(:name="bookmark.icon()")
             v-list-item-title {{ bookmark.title }}
             v-list-item-subtitle {{ $t('bookmarks.subtitle', {type: bookmark.typeLabel(), name: bookmark.authorName}) }}
 
@@ -215,63 +188,8 @@ component(:is="embedded ? 'div' : 'v-main'")
 </template>
 
 <style>
-.bookmarks-page__bookmark {
-  border-bottom: 1px solid rgba(var(--v-border-color), 0.08);
-  padding-top: 10px !important;
-  padding-bottom: 10px !important;
-}
-
-.bookmarks-page__bookmark:last-child {
-  border-bottom: none;
-}
-
 .bookmarks-page__bookmark .v-list-item__prepend {
   align-self: center;
-}
-
-.bookmarks-page__bookmark .v-list-item__prepend > .v-list-item__spacer {
-  width: 16px;
-}
-
-.bookmarks-page__bookmark--selected {
-  background-color: rgba(var(--v-theme-primary), 0.08);
-}
-
-.bookmarks-page__prepend {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  cursor: pointer;
-}
-
-.bookmarks-page__hover-check {
-  display: none;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-}
-
-@media (hover: hover) {
-  .bookmarks-page__prepend:hover .bookmarks-page__icon-wrap {
-    display: none;
-  }
-
-  .bookmarks-page__prepend:hover .bookmarks-page__hover-check {
-    display: flex;
-  }
-}
-
-@media (max-width: 599.98px) {
-  .bookmarks-page__bookmark {
-    padding-inline: 12px !important;
-  }
-
-  .bookmarks-page__bookmark .v-list-item__prepend > .v-list-item__spacer {
-    width: 12px;
-  }
+  padding-top: 0;
 }
 </style>

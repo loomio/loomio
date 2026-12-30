@@ -1,6 +1,6 @@
 ---
 title: Témák használata
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: 0bcb189d028248a4
@@ -35,7 +35,7 @@ generated:
   invite-people: d1ff157fc2e3d817
   seen-by: 3945b8987c013c57
   notified: 630218072ef4b88e
-  actions: 24e6f9fb54ced303
+  actions: 33398abd55b763d6
   print: 7b15ee1ee33ee47b
   markdown: 2ba76fd28b230c37
   thread-settings-and-display: 1bb43db7939c6e97
@@ -178,7 +178,7 @@ A beszélgetés- és szavazássablonok megadhatják ezt a beállítást az új s
 
 ## Műveletek
 
-A jobb oldalsávban az egész szálra vonatkozó műveletek találhatók. Bármely **Szálak** listából is végezhetsz műveleteket egy vagy több szálon: válaszd ki egy szál szerzőjének profilképét (vagy a szavazás ikonját), hogy megjelenjenek a jelölőnégyzetek és a csoportos műveletek eszköztára. Ha az oldalon lévő összes szálat kijelölöd, kiterjesztheted a kijelölést a jelenlegi szűrőknek megfelelő összes szálra, és a legtöbb műveletnél megjelenik egy **Visszavonás** gomb a megerősítő üzenetben.
+A jobb oldalsávban az egész szálra vonatkozó műveletek találhatók. Bármely **Szálak** listából is végezhetsz műveleteket egy vagy több szálon: válaszd ki a **Műveletek** lehetőséget a lista felett (vagy egy szál szerzőjének profilképét, illetve a szavazás ikonját), hogy megjelenjenek a jelölőnégyzetek és a csoportos műveletek eszköztára. Ha az oldalon lévő összes szálat kijelölöd, kiterjesztheted a kijelölést a jelenlegi szűrőknek megfelelő összes szálra, és a legtöbb műveletnél megjelenik egy **Visszavonás** gomb a megerősítő üzenetben.
 
 A megjelenő műveletek a szerepkörödtől és a jogosultságaidtól függnek. A csoport adminjai, a moderátorok és a szál adminjai kezelhetik a szálakat, és a csoport beállításai szabályozzák, hogy a tagok mit szerkeszthetnek vagy címkézhetnek. Lásd: [Csoportszerepkörök](/en/user_manual/groups/roles) és [Csoportjogosultságok](/en/user_manual/groups/settings/permissions).
 

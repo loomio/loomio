@@ -4,7 +4,7 @@ export function member(page, name) {
 }
 
 // Selects a member via their avatar and runs a batch-bar action, such as
-// remove, set-title, notification-history, or role--moderator.
+// remove, set-title, or role--moderator.
 export async function memberAction(page, name, action) {
   await member(page, name).locator('.members-panel__prepend').click();
   if (action.startsWith('role--')) {

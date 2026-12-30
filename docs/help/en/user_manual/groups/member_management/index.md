@@ -7,9 +7,9 @@ The **Members** tab on your group page is where you view and search the member d
 - **[Group roles](/en/user_manual/groups/roles):** Select one or more members on the **Members** tab and use **Role** to assign **Admin**, **Moderator**, or **Member**, and compare what each role can do.
 - **[Group permissions](/en/user_manual/groups/settings/permissions):** Control who can invite members, review join requests, and create or manage group content.
 - **[Delegated voters](/en/user_manual/groups/delegated_voters):** Mark members as delegates so they can be invited as a voting audience.
-- **[Weighted voting](/en/user_manual/polls/weighted_voting):** Use **Edit vote weights** to set default vote weights for members.
+- **[Weighted voting](/en/user_manual/polls/weighted_voting):** Select **Actions** and then **Edit vote weights** to set default vote weights for members.
 
-Click a member's row on the **Members** tab to view their profile, or select their avatar to reveal checkboxes and the action toolbar. You can act on a single person, select several people, or extend a full-page selection to all matching members under the current filters. Role, title, and delegate changes include an **Undo** button in the confirmation banner.
+Click a member's row on the **Members** tab to view their profile. Select **Actions** above the list (or select a member's avatar) to reveal checkboxes and the action toolbar. You can act on a single person, select several people, or extend a full-page selection to all matching members under the current filters. Role, title, and delegate changes include an **Undo** button in the confirmation banner.
 
 ![Member selection toolbar on the All Hands Sailing Club members page](member_management.png)
 
@@ -66,7 +66,7 @@ Under [Group privacy](/en/user_manual/groups/settings/privacy#how-people-join), 
 
 ### Review membership requests
 
-Group admins—and moderators or members allowed under [Who can invite members and approve requests](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)—can review requests under **Membership requests** on the **Members** tab. Select one or more pending requests to open the action toolbar (or use the select button above the list).
+Group admins—and moderators or members allowed under [Who can invite members and approve requests](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests)—can review requests under **Membership requests** on the **Members** tab. Select **Actions** above the list (or select one or more pending requests) to open the action toolbar.
 
 ![Membership requests panel highlighting the Approve, Decline, and Ignore toolbar](group_review_request_to_join.png)
 
@@ -80,17 +80,11 @@ From the toolbar, you can:
 
 ## Managing invitations
 
-Open the filter menu on the **Members** tab and select **Invitations** to see pending invitations. Select one or more pending invitations by clicking their avatars to manage them from the action toolbar.
+Open the filter menu on the **Members** tab and select **Invitations** to see pending invitations. Select **Actions** (or click a pending invitation) to manage invitations from the action toolbar.
 
-![Pending invitation toolbar showing resend, role, title, history, and remove options](group_invite_actions.png)
+![Pending invitation toolbar showing resend, role, title, and remove options](group_invite_actions.png)
 
 You can also assign a role or set a title (for example, "Race Officer") before someone accepts.
-
-<!-- translation-section: invitation-notification-history -->
-
-### Invitation delivery history
-
-If someone does not receive their invitation email, a group admin can check its delivery status. Select that person's avatar on the **Members** tab and choose **History** to see when invitations were sent and any recorded delivery problems.
 
 <!-- translation-section: re-send-invitations -->
 
@@ -108,7 +102,7 @@ If you entered the wrong email address or no longer want to invite someone, sele
 
 ## Set title
 
-A member's title shows their role in the group or the organization they represent. Select your avatar on the **Members** tab and choose **Set title** to update your own title. Group admins can select one or more members and choose **Set title** to set or clear titles for multiple people at once.
+A member's title shows their role in the group or the organization they represent. On the **Members** tab, select **Actions** (or your avatar), select yourself, and choose **Set title** to update your own title. Group admins can select one or more members and choose **Set title** to set or clear titles for multiple people at once.
 
 ![Set title modal showing a member's role title in All Hands Sailing Club](member_set_title_modal.png)
 
@@ -130,7 +124,7 @@ You can also search for members by email address on the **Members** tab to find 
 
 Group admins can remove anyone from the group. Moderators who have permission under [Who can invite members and approve requests](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) can also remove regular members and cancel pending invitations, but only group admins can remove group admins or moderators.
 
-To remove one or more people, select their avatars on the **Members** tab and choose **Remove**. In a parent group with subgroups, you can also select accepted members and choose **Add to subgroup** to add them to a subgroup together.
+To remove one or more people, open **Actions** (or select their avatars) on the **Members** tab, select the members, and choose **Remove**. In a parent group with subgroups, you can also select accepted members and choose **Add to subgroup** to add them to a subgroup together.
 
 When removed from a group:
 

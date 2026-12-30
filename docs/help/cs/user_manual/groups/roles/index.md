@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: c3578713bf06e99f
   group-admin: eab05d8f23b02783
-  moderator: d3414f08acf51443
+  moderator: 129fa9d2a1941c23
   member: 5220cb1fcc43ba94
   thread-admin: 2e7a95e581e67839
   guest: 8cd9877d7d1a58a9
   comparing-roles: 158f5504bad0aa7b
-  changing-roles: 3882fc007bcea84b
+  changing-roles: e0a98b252388c16f
 title: Role
 title_source: c25337055464f8d3
 title_generated: 14736a2eb9f4159f
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Správci skupiny mají také veškeré možnosti moderátora a správce vlákna 
 
 Moderátoři se starají o každodenní facilitaci a moderování v celé skupině. Mají přístup **správce vlákna** v každém vláknu a anketě ve skupině a mohou vždy zakládat diskuse a ankety, upozorňovat všechny ve skupině, zvát hosty (pokud tarif skupiny hosty podporuje), vytvářet štítky při štítkování položek a vytvářet, upravovat, skrývat nebo mazat vlastní šablony diskusí a anket – i když jsou tato oprávnění pro členy vypnutá.
 
-Moderátoři nemohou upravovat nastavení skupiny, soukromí, oprávnění, role, předplatné, delegované hlasující, váhy hlasů ani integrace chatu; zobrazovat e-mailové adresy členů; znovu odesílat čekající pozvánky ani zobrazovat historii doručování pozvánek; exportovat ani mazat skupinu; měnit pořadí šablon ani skrývat vestavěné výchozí šablony anket; ani přejmenovávat, přebarvovat, slučovat nebo mazat kategorizační štítky. Moderátoři také nemohou vytvářet podskupiny, pokud není zapnuté nastavení [Členové mohou vytvářet podskupiny](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), a moderátoři nadřazené skupiny nemají v podskupinách žádná rozšířená práva.
+Moderátoři nemohou upravovat nastavení skupiny, soukromí, oprávnění, role, předplatné, delegované hlasující, váhy hlasů ani integrace chatu; zobrazovat e-mailové adresy členů; znovu odesílat čekající pozvánky; exportovat ani mazat skupinu; měnit pořadí šablon ani skrývat vestavěné výchozí šablony anket; ani přejmenovávat, přebarvovat, slučovat nebo mazat kategorizační štítky. Moderátoři také nemohou vytvářet podskupiny, pokud není zapnuté nastavení [Členové mohou vytvářet podskupiny](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), a moderátoři nadřazené skupiny nemají v podskupinách žádná rozšířená práva.
 
 Moderátoři mohou v odemčeném vláknu skrýt, obnovit nebo trvale smazat jakýkoli komentář. Komentář jiné osoby mohou upravit pouze tehdy, když je zapnuté nastavení [Správci mohou upravovat komentáře členů](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
@@ -100,6 +102,6 @@ Hosté se nestávají členy skupiny, nevidí jiná soukromá vlákna ani adres�
 
 ## Změna role člena
 
-Chceš-li někomu změnit roli, otevři na stránce skupiny kartu **Členové**, vyber jednoho nebo více členů kliknutím na jejich avatary a zvol **Role → Správce**, **Moderátor** nebo **Člen**. Skupina musí mít vždy alespoň jednoho správce skupiny.
+Chceš-li někomu změnit roli, otevři na stránce skupiny kartu **Členové**, zvol **Akce** (nebo klikni na avatary členů), vyber jednoho nebo více členů a zvol **Role → Správce**, **Moderátor** nebo **Člen**. Skupina musí mít vždy alespoň jednoho správce skupiny.
 
-Správci skupiny a moderátoři mohou také vybrat vlastní avatar a otevřít **Role**, aby přešli na nižší roli. V netajné podskupině může správce nadřazené skupiny, který se k podskupině připojí, vybrat vlastní avatar a zvolit **Role → Správce**, čímž se stane správcem podskupiny.
+Správci skupiny a moderátoři mohou také vybrat sami sebe a otevřít **Role**, aby přešli na nižší roli. V netajné podskupině může správce nadřazené skupiny, který se k podskupině připojí, vybrat sám sebe a zvolit **Role → Správce**, čímž se stane správcem podskupiny.

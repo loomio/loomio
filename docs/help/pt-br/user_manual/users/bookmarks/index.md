@@ -1,20 +1,20 @@
 ---
 title: Favoritos
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: a96893e25ce23601
   save-a-bookmark: bf5562f4c25d0f53
   view-your-bookmarks: 38ace432deeb8a6f
-  remove-a-bookmark: fb7eee808ba2e60d
+  remove-a-bookmark: 1a5b827bdd678f65
 title_source: 96316f0f6404dbe1
 title_generated: ad2c8ba9ac94925f
 ---
@@ -55,6 +55,6 @@ A página Favoritos lista primeiro os itens que você salvou mais recentemente. 
 
 ## Remover um marcador
 
-Na página Favoritos, selecione o ícone ao lado de um ou mais favoritos (ou use o botão de seleção acima da lista) e escolha **Remover**. Você pode selecionar **Desfazer** no banner de confirmação para restaurar os favoritos removidos. Você também pode abrir o menu de ações de um item salvo nos favoritos e selecionar **Remover marcador**.
+Na página Favoritos, selecione **Ações** acima da lista (ou selecione o ícone ao lado de um ou mais favoritos) e escolha **Remover**. Você pode selecionar **Desfazer** no banner de confirmação para restaurar os favoritos removidos. Você também pode abrir o menu de ações de um item salvo nos favoritos e selecionar **Remover marcador**.
 
 Remover um marcador afeta apenas sua lista pessoal. Você pode salvar o item novamente mais tarde.

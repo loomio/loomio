@@ -11,7 +11,7 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: 0bcb189d028248a4
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -30,7 +30,7 @@ generated:
   seen-by: 97ba6060c8df0804
   notified: 6245f0c8da2b988b
   thread-settings-and-display: 376a15997e5a8952
-  actions: '08bc83de51b4f505'
+  actions: 83e32c6fb66763ff
   print: ec1defcc5c9e2391
   markdown: 9e02f5356f84399e
   pin-or-unpin-a-thread: 627a15a166212710
@@ -45,7 +45,7 @@ translated:
   'on': '2026-12-30'
 needs_review:
   markdown: check the interface label "**Totalt**" for "**Total**"
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 ---
 
@@ -178,7 +178,7 @@ Ange ett högsta antal tecken per kommentar för att hålla svaren kortfattade. 
 
 ## Åtgärder
 
-Den högra sidopanelen visar åtgärder för hela tråden. Du kan också utföra åtgärder på en eller flera trådar från valfri **Trådar**-lista genom att välja en tråds författaravatar (eller omröstningsikon) för att visa kryssrutor och verktygsfältet för massåtgärder. Om du väljer alla trådar på sidan kan du utöka markeringen till alla matchande trådar under de aktuella filtren, och de flesta åtgärder har en **Ångra**-knapp i bekräftelsemeddelandet.
+Den högra sidopanelen visar åtgärder för hela tråden. Du kan också utföra åtgärder på en eller flera trådar från valfri **Trådar**-lista genom att välja **Åtgärder** ovanför listan (eller välja en tråds författaravatar eller omröstningsikon) för att visa kryssrutor och verktygsfältet för massåtgärder. Om du väljer alla trådar på sidan kan du utöka markeringen till alla matchande trådar under de aktuella filtren, och de flesta åtgärder har en **Ångra**-knapp i bekräftelsemeddelandet.
 
 Vilka åtgärder du ser beror på din roll och dina behörigheter. Gruppadministratörer, moderatorer och trådadministratörer kan hantera trådar, och gruppinställningarna styr vad medlemmar kan redigera eller tagga. Se [Grupproller](/en/user_manual/groups/roles) och [Gruppbehörigheter](/en/user_manual/groups/settings/permissions).
 

@@ -1,20 +1,20 @@
 ---
 title: Закладки
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: 7ab604591c7be4e0
   save-a-bookmark: 312c559ea2add638
   view-your-bookmarks: 40c02ae8a6059d19
-  remove-a-bookmark: 956830acb6729838
+  remove-a-bookmark: 49ac60cda48095a7
 title_source: 96316f0f6404dbe1
 title_generated: 32aa6efe1bf74a9e
 ---
@@ -55,6 +55,6 @@ title_generated: 32aa6efe1bf74a9e
 
 ## Видалити закладку
 
-На сторінці «Закладки» виберіть значок поруч з однією чи кількома закладками (або скористайтеся кнопкою вибору над списком) і виберіть **Видалити**. Ви можете вибрати **Скасувати** на банері підтвердження, щоб відновити видалені закладки. Ви також можете відкрити меню дій елемента, доданого до закладок, і вибрати **Видалити закладку**.
+На сторінці «Закладки» виберіть **Дії** над списком (або виберіть значок поруч з однією чи кількома закладками) і виберіть **Видалити**. Ви можете вибрати **Скасувати** на банері підтвердження, щоб відновити видалені закладки. Ви також можете відкрити меню дій елемента, доданого до закладок, і вибрати **Видалити закладку**.
 
 Видалення закладки впливає лише на ваш особистий список. Ви можете знову зберегти цей елемент пізніше.

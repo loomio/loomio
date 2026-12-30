@@ -1,18 +1,18 @@
 ---
 sections:
-  introduction: '0942d7ebf96a4bcf'
+  introduction: 61488e5b19c2d7d7
   contacting-someone-via-a-direct-discussion: a66a2120edb79e51
 generated:
-  introduction: c9b2775414485a0b
+  introduction: 5960330b480b4e74
   contacting-someone-via-a-direct-discussion: 46873d1892f482ba
 title: Direkta trådar
 title_source: 565588ff02b16f9f
 title_generated: 1955c813c6132b89
-source_revision: dd09cd244db37220a377f5cd634c05d33189c3b8
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/direct_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-21'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -23,7 +23,7 @@ Använd en direkt tråd för att kontakta specifika personer privat. Bara du och
 
 Välj **Direkt** i sidopanelen (eller från gruppväljaren högst upp på sidan när sidopanelen är stängd) för att se dina direkta trådar, direkta omröstningar och de personer du har direkta samtal med. När du har direkta händelser eller uppgifter visas även flikarna **Kalender** och **Uppgifter** i **Direkt**. Direkta trådar och omröstningar hålls åtskilda från **Alla grupper** och har egna räknare för olästa och röster.
 
-Från **Direkt** väljer du **Ny direkt tråd** för att starta ett privat samtal. Om någon av dina grupper har mallar inställda för direkta trådar låter Loomio dig välja mellan en tom tråd och de mallarna; annars öppnas formuläret för direkt tråd direkt. Du kan också öppna **Personer** (under **Alla grupper** eller **Direkt**), markera en eller flera personer genom att klicka på deras avatar eller **Välj**, och välja **Direkt tråd** i åtgärdsfältet.
+Från **Direkt** väljer du **Ny direkt tråd** för att starta ett privat samtal. Om någon av dina grupper har mallar inställda för direkta trådar låter Loomio dig välja mellan en tom tråd och de mallarna; annars öppnas formuläret för direkt tråd direkt. Du kan också öppna **Personer** (under **Alla grupper** eller **Direkt**), välja **Åtgärder** (eller klicka på personers avatarer) för att välja en eller flera personer och välja **Direkt tråd** i åtgärdsfältet.
 
 Formuläret för direkt tråd placerar **Bjud in** högst upp och utelämnar gruppväljaren så att privata meddelanden inte kan publiceras i en grupp av misstag. Lägg till personer eller e-postadresser i **Bjud in** för att välja vilka som kan se och delta. Du kan fortfarande använda [taggar](/en/user_manual/discussions/tags) och filtrera direkta trådar efter tagg.
 

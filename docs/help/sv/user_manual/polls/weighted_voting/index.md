@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: b77ab2912141b84a
-  set-members-vote-weights: e3bf3ea70ce0c177
+  set-members-vote-weights: e44e7f3ac1ced51c
   use-weighted-voting-in-a-poll: a3bcac85a41f34f0
   results: 81c05ffa2e802b70
 title: Viktad röstning
 title_source: 0b971991dfcacbab
 title_generated: 5403629e85828c8e
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 needs_review:
   results: use "kvorum" instead of "quorum" for "quorum"
 ---
@@ -35,7 +35,7 @@ Viktad röstning låter vissa röster räknas mer än andra genom att ge varje v
 
 ## Ange medlemmarnas röstvikter
 
-En gruppadmin kan öppna gruppens sida **Medlemmar** och välja **Redigera röstvikter**. Ange röstvikter (`0` eller högre, med upp till tre decimaler) och välj **Spara röstvikter**. Du kan söka efter namn eller e-postadress för att hitta någon, eller välja **Ange alla röstvikter** för att ge alla medlemmar samma röstvikt.
+En gruppadmin kan öppna gruppens flik **Medlemmar**, välja **Åtgärder** och sedan **Redigera röstvikter**. Ange röstvikter (`0` eller högre, med upp till tre decimaler) bredvid varje medlem och välj **Spara röstvikter**. Du kan söka efter namn eller e-postadress för att hitta någon, eller välja **Ange alla röstvikter** för att ange standardröstvikten för alla i gruppen.
 
 ![Röstvikter för gruppmedlemmar](member-weights.png)
 

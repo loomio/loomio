@@ -131,39 +131,25 @@ function onRowClick(event) {
 </script>
 
 <template lang="pug">
-v-list-item.topic-preview.topic-preview__link(
+v-list-item.batch-row.topic-preview.topic-preview__link(
   :to="selectionMode ? undefined : urlFor(topic)"
   :link="selectable && selectionMode ? true : undefined"
-  :class="{ 'topic-preview--selected': selected, 'topic-preview--selecting': selectable && selectionMode, 'topic-preview--unread': isUnread }"
+  :class="{ 'batch-row--selected': selected, 'batch-row--selecting': selectable && selectionMode, 'topic-preview--unread': isUnread }"
   @click="onRowClick"
 )
   template(v-slot:prepend)
-    .topic-preview__prepend(
+    batch-row-toggle(
       v-if="selectable"
+      prefix="topic-preview"
       :class="{ 'topic-preview__prepend--selecting': selectionMode }"
-      role="button"
-      tabindex="0"
-      :aria-label="t('batch_topics.select_thread')"
-      :aria-pressed="selected"
-      @click.prevent.stop="onSelectClick"
-      @keydown.enter.prevent.stop="onSelectClick"
-      @keydown.space.prevent.stop="onSelectClick"
+      :selected="selected"
+      :selection-mode="selectionMode"
+      :label="t('batch_topics.select_thread')"
+      @toggle="onSelectClick"
     )
-      v-checkbox-btn.topic-preview__checkbox(
-        v-if="selectionMode"
-        inline
-        density="comfortable"
-        :model-value="selected"
-        readonly
-        tabindex="-1"
-      )
-      template(v-else)
-        .topic-preview__avatar-wrap
-          v-avatar(v-if="isPoll" :size="36" style="overflow: visible")
-            poll-common-icon-panel(:poll="topicable" show-my-stance :size="36")
-          user-avatar(v-else :user="topic.author()" :size="36" no-link)
-        .topic-preview__hover-check(aria-hidden="true")
-          v-checkbox-btn(inline density="comfortable" :model-value="false" readonly tabindex="-1")
+      v-avatar(v-if="isPoll" :size="36" style="overflow: visible")
+        poll-common-icon-panel(:poll="topicable" show-my-stance :size="36")
+      user-avatar(v-else :user="topic.author()" :size="36" no-link)
     template(v-else)
       v-avatar(v-if="isPoll" :size="36" style="overflow: visible")
         poll-common-icon-panel(:poll="topicable" show-my-stance :size="36")
@@ -249,63 +235,12 @@ v-list-item.topic-preview.topic-preview__link(
 </template>
 
 <style>
-.topic-preview {
-  border-bottom: 1px solid rgba(var(--v-border-color), 0.08);
-  padding-top: 10px !important;
-  padding-bottom: 10px !important;
-}
-
-.topic-preview:last-child {
-  border-bottom: none;
-}
-
-.topic-preview .v-list-item__prepend {
-  align-self: flex-start;
-  padding-top: 2px;
-}
-
-.topic-preview .v-list-item__prepend > .v-list-item__spacer {
-  width: 16px;
-}
-
 .topic-preview .v-list-item__avatar {
   overflow: visible;
 }
 
-.topic-preview--selected {
-  background-color: rgba(var(--v-theme-primary), 0.08);
-}
-
-.topic-preview--selecting .topic-preview__tags {
+.batch-row--selecting .topic-preview__tags {
   pointer-events: none;
-}
-
-.topic-preview__prepend {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  cursor: pointer;
-}
-
-.topic-preview__hover-check {
-  display: none;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-}
-
-@media (hover: hover) {
-  .topic-preview__prepend:hover .topic-preview__avatar-wrap {
-    display: none;
-  }
-
-  .topic-preview__prepend:hover .topic-preview__hover-check {
-    display: flex;
-  }
 }
 
 .topic-preview__title-row {
@@ -381,14 +316,6 @@ v-list-item.topic-preview.topic-preview__link(
 }
 
 @media (max-width: 599.98px) {
-  .topic-preview {
-    padding-inline: 12px !important;
-  }
-
-  .topic-preview .v-list-item__prepend > .v-list-item__spacer {
-    width: 12px;
-  }
-
   .topic-preview .v-list-item__append {
     display: none !important;
   }

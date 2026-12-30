@@ -427,12 +427,15 @@ describe('TopicPreview and TopicPreviewList', () => {
     const t2 = makeTopic({ id: 2 });
 
     wrapper = mount(TopicPreviewList, {
-      props: { topics: [t1, t2], total: 2, selecting: true },
+      props: { topics: [t1, t2], total: 2, groupPage: true, selecting: true },
       global: { plugins: [vuetify, i18n], components: { TopicPreview }, stubs }
     });
 
     expect(wrapper.find('.topic-batch-bar').exists()).toBe(true);
     expect(wrapper.find('.topic-batch-bar__count').text()).toContain('0 selected');
+    expect(wrapper.find('.topic-batch-bar__dismiss').attributes('disabled')).toBeDefined();
+    expect(wrapper.find('.topic-batch-bar__pin').attributes('disabled')).toBeDefined();
+    expect(wrapper.find('.topic-batch-bar__discard').attributes('disabled')).toBeDefined();
     expect(wrapper.findAll('.topic-preview__checkbox').length).toBe(2);
 
     // Clicking anywhere on a row while selecting toggles its selection instead of navigating
@@ -440,6 +443,7 @@ describe('TopicPreview and TopicPreviewList', () => {
     expect(rows[0].attributes('href')).toBeUndefined();
     await rows[0].trigger('click');
     expect(wrapper.find('.topic-batch-bar__count').text()).toContain('1 selected');
+    expect(wrapper.find('.topic-batch-bar__dismiss').attributes('disabled')).toBeUndefined();
 
     await wrapper.find('.topic-batch-bar__clear').trigger('click');
     expect(wrapper.emitted('update:selecting')?.at(-1)).toEqual([false]);

@@ -11,7 +11,7 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: 0bcb189d028248a4
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -30,7 +30,7 @@ generated:
   seen-by: 630c32c98cd7a2a7
   notified: 576e3d2669a5ab33
   thread-settings-and-display: 639a9b730c3d2657
-  actions: 013630c9295f24e5
+  actions: 5e38d8bc4500dbce
   print: ca58d88604ffc93f
   markdown: 7f6225f4effe789b
   pin-or-unpin-a-thread: 7c9c49cf8876da6e
@@ -43,7 +43,7 @@ title_generated: f9f56e0b6f80016d
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**합계**" for "**Total**"; check the interface label "**동의**" for "**Agree**"; check the interface label "**동의**" for "**Agree**"
@@ -178,7 +178,7 @@ needs_review:
 
 ## 작업
 
-오른쪽 사이드바에는 스레드 전체에 적용되는 작업이 표시됩니다. 또한 모든 **스레드** 목록에서 스레드의 작성자 아바타(또는 투표 아이콘)를 선택하면 체크박스와 일괄 작업 도구 모음이 나타나며, 하나 이상의 스레드에 작업을 수행할 수 있습니다. 페이지의 모든 스레드를 선택하면 현재 필터에 일치하는 모든 스레드로 선택 범위를 확장할 수 있으며, 대부분의 작업은 확인 메시지에 **실행 취소** 버튼을 제공합니다.
+오른쪽 사이드바에는 스레드 전체에 적용되는 작업이 표시됩니다. 또한 모든 **스레드** 목록 위에서 **작업**을 선택(또는 스레드의 작성자 아바타나 투표 아이콘을 선택)하면 체크박스와 일괄 작업 도구 모음이 나타나며, 하나 이상의 스레드에 작업을 수행할 수 있습니다. 페이지의 모든 스레드를 선택하면 현재 필터에 일치하는 모든 스레드로 선택 범위를 확장할 수 있으며, 대부분의 작업은 확인 메시지에 **실행 취소** 버튼을 제공합니다.
 
 표시되는 작업은 역할과 권한에 따라 다릅니다. 그룹 관리자, 모더레이터, 스레드 관리자는 스레드를 관리할 수 있으며, 그룹 설정에서 멤버가 수정하거나 태그할 수 있는 항목을 제어합니다. [그룹 역할](/en/user_manual/groups/roles)과 [그룹 권한](/en/user_manual/groups/settings/permissions)을 참고하세요.
 

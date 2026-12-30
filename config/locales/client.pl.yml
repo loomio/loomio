@@ -390,6 +390,7 @@ pl:
     discussion: Dyskusja
     user_guide: Instrukcja obsługi
     people: Osoby
+    actions: Akcje
   merge_accounts:
     modal:
       title: Połącz konta
@@ -2390,6 +2391,7 @@ pl:
     vote_weights_are_defaults: Te domyślne wagi głosów dotyczą nowych głosów. Zmiany w tym zakresie nie mają wpływu na wagi głosów już nadanych.
     moderators: Moderatorzy
     moderator: Moderator
+    set_all_vote_weights_for_everyone: Ustawia domyślną wagę głosu dla wszystkich w grupie %{group}
   polls_panel:
     new_poll: Nowe głosowanie
     any_type: Wszystkie rodzaje

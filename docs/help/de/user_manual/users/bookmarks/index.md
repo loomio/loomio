@@ -1,20 +1,20 @@
 ---
 title: Lesezeichen
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: fdd367e347c4c108
   save-a-bookmark: e8bf49067d691996
   view-your-bookmarks: 7b6e609f3754c836
-  remove-a-bookmark: d5219539863fcd6a
+  remove-a-bookmark: 7292514731f698e5
 title_source: 96316f0f6404dbe1
 title_generated: d8e6102b81efddc2
 ---
@@ -55,6 +55,6 @@ Auf der Seite Lesezeichen stehen die zuletzt gespeicherten Inhalte zuerst. Jede 
 
 ## Ein Lesezeichen entfernen
 
-Wähle auf der Seite Lesezeichen das Symbol neben einem oder mehreren Lesezeichen (oder nutze die Auswahlschaltfläche über der Liste) und wähle **Entfernen**. Im Bestätigungsbanner kannst du **Rückgängig** wählen, um entfernte Lesezeichen wiederherzustellen. Du kannst auch das Aktionsmenü eines gespeicherten Inhalts öffnen und **Lesezeichen entfernen** wählen.
+Wähle auf der Seite Lesezeichen **Aktionen** über der Liste (oder wähle das Symbol neben einem oder mehreren Lesezeichen) und wähle **Entfernen**. Im Bestätigungsbanner kannst du **Rückgängig** wählen, um entfernte Lesezeichen wiederherzustellen. Du kannst auch das Aktionsmenü eines gespeicherten Inhalts öffnen und **Lesezeichen entfernen** wählen.
 
 Wenn du ein Lesezeichen entfernst, betrifft das nur deine persönliche Liste. Du kannst den Inhalt später erneut speichern.

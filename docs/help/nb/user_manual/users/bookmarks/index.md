@@ -3,20 +3,20 @@ sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: cfd22fc93d0beeaf
   save-a-bookmark: 2f2ebe38fd722519
   view-your-bookmarks: 50d9bd2fa2713ac5
-  remove-a-bookmark: 8aae78eac9246242
+  remove-a-bookmark: 18985027b4056fd7
 title: Bokmerker
 title_source: 96316f0f6404dbe1
 title_generated: add1e3e092c87390
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -55,6 +55,6 @@ Bokmerkesiden viser det du sist lagret, øverst. Hver rad viser innholdstypen og
 
 ## Fjern et bokmerke
 
-På bokmerkesiden velger du ikonet ved siden av ett eller flere bokmerker (eller bruker valgknappen over listen) og velger **Fjern**. Du kan velge **Angre** i bekreftelsesbanneret for å gjenopprette fjernede bokmerker. Du kan også åpne handlingsmenyen for bokmerket innhold og velge **Fjern bokmerke**.
+På bokmerkesiden velger du **Handlinger** over listen (eller velger ikonet ved siden av ett eller flere bokmerker) og velger **Fjern**. Du kan velge **Angre** i bekreftelsesbanneret for å gjenopprette fjernede bokmerker. Du kan også åpne handlingsmenyen for bokmerket innhold og velge **Fjern bokmerke**.
 
 Når du fjerner et bokmerke, påvirker det bare din personlige liste. Du kan lagre innholdet på nytt senere.

@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 8b0f2989845abb6b
-  set-members-vote-weights: 605c55bfa1ba9943
+  set-members-vote-weights: b09d15fa4e1b40f9
   use-weighted-voting-in-a-poll: 332d49d3d94c1673
   results: 03334b0f3af2f5bc
 title: Vektet avstemning
 title_source: 0b971991dfcacbab
 title_generated: 9d39924dd4e7ea21
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ Vektet avstemning lar noen stemmer telle mer enn andre ved å tildele hver velge
 
 ## Angi medlemmenes stemmevekter
 
-En gruppeadmin kan åpne gruppens **Medlemmer**-side og velge **Rediger stemmevekter**. Skriv inn vekter (`0` eller høyere, med opptil tre desimaler) og velg **Lagre stemmevekter**. Du kan søke etter navn eller e-postadresse for å finne noen, eller velge **Angi alle stemmevekter** for å gi alle medlemmene samme vekt.
+En gruppeadmin kan åpne gruppens **Medlemmer**-fane, velge **Handlinger** og velge **Rediger stemmevekter**. Skriv inn vekter (`0` eller høyere, med opptil tre desimaler) ved siden av hvert medlem og velg **Lagre stemmevekter**. Du kan søke etter navn eller e-postadresse for å finne noen, eller velge **Angi alle stemmevekter** for å angi standard stemmevekt for alle i gruppen.
 
 ![Stemmevekter for gruppemedlemmer](member-weights.png)
 

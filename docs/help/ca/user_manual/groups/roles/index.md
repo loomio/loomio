@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: c4fba1ff0e96b624
   group-admin: 3f5e6bee20592fb1
-  moderator: f1166b88162f21cf
+  moderator: af2aa2905767c91e
   member: 7d88d8ca12e7d66d
   thread-admin: 362a972d64beffd7
   guest: 373a7906c508a845
   comparing-roles: f724d996d11ee92d
-  changing-roles: 2c0a04d394f4d3b4
+  changing-roles: 46409744adbfc1b8
 title: Rols
 title_source: c25337055464f8d3
 title_generated: f86c8c257373db75
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Els admins del grup també tenen totes les capacitats de moderador i d'admin del
 
 Els moderadors s'encarreguen de la facilitació i moderació diàries a tot el grup. Tenen accés d'**admin del fil** en cada fil i enquesta del grup, i sempre poden iniciar discussions i enquestes, notificar tothom al grup, convidar convidats (quan el pla del grup admet convidats), crear etiquetes mentre etiqueten elements, i crear, editar, amagar o suprimir plantilles personalitzades de discussions i enquestes, fins i tot quan aquests permisos estan desactivats per als membres.
 
-Els moderadors no poden editar la configuració del grup, la privadesa, els permisos, els rols, les subscripcions, els votants delegats, els pesos del vot ni les integracions de xat; veure les adreces de correu electrònic dels membres; reenviar invitacions pendents ni veure l'historial d'enviament d'invitacions; exportar o suprimir el grup; reordenar plantilles ni amagar plantilles d'enquesta predeterminades integrades; ni canviar el nom, canviar el color, fusionar o suprimir etiquetes de categoria. Els moderadors tampoc poden crear subgrups llevat que [Els membres poden crear subgrups](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) estigui activat, i els moderadors del grup principal no tenen accés elevat als subgrups.
+Els moderadors no poden editar la configuració del grup, la privadesa, els permisos, els rols, les subscripcions, els votants delegats, els pesos del vot ni les integracions de xat; veure les adreces de correu electrònic dels membres; reenviar invitacions pendents; exportar o suprimir el grup; reordenar plantilles ni amagar plantilles d'enquesta predeterminades integrades; ni canviar el nom, canviar el color, fusionar o suprimir etiquetes de categoria. Els moderadors tampoc poden crear subgrups llevat que [Els membres poden crear subgrups](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) estigui activat, i els moderadors del grup principal no tenen accés elevat als subgrups.
 
 Els moderadors poden descartar, restaurar o suprimir permanentment qualsevol comentari en un fil desbloquejat. Només poden editar el comentari d'una altra persona quan [Els admins poden editar els comentaris dels membres](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) està activat.
 
@@ -100,6 +102,6 @@ Els convidats no es converteixen en membres del grup, no poden veure altres fils
 
 ## Canviar el rol d'un membre
 
-Per canviar el rol d'algú, obre la pestanya **Membres** a la pàgina del grup, selecciona un o més membres fent clic als seus avatars i tria **Rol → Admin**, **Moderador** o **Membre**. Un grup ha de mantenir almenys un admin del grup.
+Per canviar el rol d'algú, obre la pestanya **Membres** a la pàgina del grup, selecciona **Accions** (o fes clic als avatars dels membres), tria un o més membres i selecciona **Rol → Admin**, **Moderador** o **Membre**. Un grup ha de mantenir almenys un admin del grup.
 
-Els admins del grup i els moderadors també poden seleccionar el seu propi avatar i obrir **Rol** per baixar a un rol inferior. En un subgrup no secret, un admin del grup principal que s'uneixi al subgrup pot seleccionar el seu propi avatar i triar **Rol → Admin** per convertir-se en admin del subgrup.
+Els admins del grup i els moderadors també poden seleccionar-se a si mateixos i obrir **Rol** per baixar a un rol inferior. En un subgrup no secret, un admin del grup principal que s'uneixi al subgrup pot seleccionar-se a si mateix i triar **Rol → Admin** per convertir-se en admin del subgrup.

@@ -1,14 +1,14 @@
 ---
 title: בעלי זכות הצבעה כנציגים
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: 53daf2905a300433
+  introduction: 6877fb11af807f49
 title_source: 71bebf9802e7d67d
 title_generated: 61b4bf024e41ccf8
 ---
@@ -21,7 +21,7 @@ title_generated: 61b4bf024e41ccf8
 
 יש להשתמש בתת־קבוצה פרטית כאשר אותם חברים זקוקים גם לדיונים, לקבצים או לרשימת חברים שאין לחשוף בפני חברים אחרים.
 
-רק מנהל קבוצה יכול להעניק או להסיר מעמד של נציג. בלשונית **חברים** בדף הקבוצה, יש לבחור חבר אחד או יותר בלחיצה על תמונות הפרופיל שלהם, ולאחר מכן לבחור **מינוי לנציג** (או **הסרת נציגות** להסרת המעמד).
+רק מנהל קבוצה יכול להעניק או להסיר מעמד של נציג. בלשונית **חברים** בדף הקבוצה, יש לבחור **פעולות** (או לבחור בתמונות הפרופיל של החברים), לבחור חבר אחד או יותר, ולאחר מכן לבחור **מינוי לנציג** (או **הסרת נציגות** להסרת המעמד).
 
 ![הפעולה מינוי לנציג בסרגל הכלים לבחירת חברים](member_make_delegate.png)
 

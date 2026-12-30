@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: cf0d9bab42e315d5
   group-admin: 7f872975d87bbce9
-  moderator: ad1b0049737b7696
+  moderator: fe2dcc2159721e4e
   member: c73c1f989f4507b1
   thread-admin: ece7da33ef560970
   guest: ec4dd6e19d7f6f13
   comparing-roles: 28c824c474f78911
-  changing-roles: b2af590b529b5b57
+  changing-roles: 5dbd3267c02ee426
 title: Szerepkörök
 title_source: c25337055464f8d3
 title_generated: e844f0c0aee8e1fd
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -45,9 +47,9 @@ A csoportadminok a csoport minden szálában és szavazásában rendelkeznek az 
 
 ## Moderátor
 
-A moderátorok a csoport napi szintű facilitálását és moderálását végzik. A csoport minden szálában és szavazásában **száladmin** hozzáféréssel rendelkeznek, és mindig indíthatnak beszélgetéseket és szavazásokat, értesíthetik a csoport minden tagját, meghívhatnak vendégeket (ha a csoport csomagja támogatja a vendégeket), címkézhetés közben létrehozhatnak címkéket, valamint létrehozhatnak, szerkeszthetnek, elrejthetnek vagy törölhetnek egyéni beszélgetés- és szavazássablonokat – akkor is, ha ezek a jogosultságok a tagok számára ki vannak kapcsolva.
+A moderátorok a csoport napi szintű facilitálását és moderálását végzik. A csoport minden szálában és szavazásában **száladmin** hozzáféréssel rendelkeznek, és mindig indíthatnak beszélgetéseket és szavazásokat, értesíthetik a csoport minden tagját, meghívhatnak vendégeket (ha a csoport csomagja támogatja a vendégeket), címkézés közben létrehozhatnak címkéket, valamint létrehozhatnak, szerkeszthetnek, elrejthetnek vagy törölhetnek egyéni beszélgetés- és szavazássablonokat – akkor is, ha ezek a jogosultságok a tagok számára ki vannak kapcsolva.
 
-A moderátorok nem szerkeszthetik a csoportbeállításokat, az adatvédelmi beállításokat, a jogosultságokat, a szerepköröket, az előfizetéseket, a meghatalmazott szavazókat, a szavazati súlyokat és a csevegőintegrációkat; nem láthatják a tagok e-mail-címeit; nem küldhetik újra a függőben lévő meghívókat, és nem tekinthetik meg a meghívók kézbesítési előzményeit; nem exportálhatják és nem törölhetik a csoportot; nem rendezhetik át a sablonokat, és nem rejthetik el a beépített alapértelmezett szavazássablonokat; továbbá nem nevezhetik át, nem színezhetik át, nem vonhatják össze és nem törölhetik a kategóriacímkéket. A moderátorok alcsoportokat sem hozhatnak létre, kivéve ha a [Tagok létrehozhatnak alcsoportokat](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) beállítás engedélyezve van, és a szülőcsoport moderátorainak nincs emelt szintű hozzáférésük az alcsoportokban.
+A moderátorok nem szerkeszthetik a csoportbeállításokat, az adatvédelmi beállításokat, a jogosultságokat, a szerepköröket, az előfizetéseket, a meghatalmazott szavazókat, a szavazati súlyokat és a csevegőintegrációkat; nem láthatják a tagok e-mail-címeit; nem küldhetik újra a függőben lévő meghívókat; nem exportálhatják és nem törölhetik a csoportot; nem rendezhetik át a sablonokat, és nem rejthetik el a beépített alapértelmezett szavazássablonokat; továbbá nem nevezhetik át, nem színezhetik át, nem vonhatják össze és nem törölhetik a kategóriacímkéket. A moderátorok alcsoportokat sem hozhatnak létre, kivéve ha a [Tagok létrehozhatnak alcsoportokat](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) beállítás engedélyezve van, és a szülőcsoport moderátorainak nincs emelt szintű hozzáférésük az alcsoportokban.
 
 A moderátorok bármely nem zárolt szálban elvethetnek, visszaállíthatnak vagy véglegesen törölhetnek bármely hozzászólást. Más személy hozzászólását csak akkor szerkeszthetik, ha az [Adminok szerkeszthetik a tagok hozzászólásait](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) beállítás engedélyezve van.
 
@@ -100,6 +102,6 @@ A vendégek nem válnak csoporttaggá, nem látnak más privát szálakat vagy a
 
 ## Tag szerepkörének módosítása
 
-Valaki szerepkörének módosításához nyisd meg a csoport oldalán a **Tagok** lapot, jelölj ki egy vagy több tagot a profilképükre kattintva, majd válaszd a **Szerepkör → Admin**, **Moderátor** vagy **Tag** lehetőséget. Minden csoportban maradnia kell legalább egy csoportadminnak.
+Valaki szerepkörének módosításához nyisd meg a csoport oldalán a **Tagok** lapot, válaszd a **Műveletek** lehetőséget (vagy kattints a tagok profilképére), jelölj ki egy vagy több tagot, majd válaszd a **Szerepkör → Admin**, **Moderátor** vagy **Tag** lehetőséget. Minden csoportban maradnia kell legalább egy csoportadminnak.
 
-A csoportadminok és moderátorok a saját profilképüket kijelölve és a **Szerepkör** menüt megnyitva alacsonyabb szerepkörbe is visszaléphetnek. Nem titkos alcsoportban a szülőcsoport adminja, miután csatlakozott az alcsoporthoz, kijelölheti a saját profilképét, és a **Szerepkör → Admin** lehetőséget választva alcsoport-adminná válhat.
+A csoportadminok és moderátorok saját magukat is kijelölhetik, és a **Szerepkör** menüt megnyitva alacsonyabb szerepkörbe léphetnek vissza. Nem titkos alcsoportban a szülőcsoport adminja, miután csatlakozott az alcsoporthoz, kijelölheti saját magát, és a **Szerepkör → Admin** lehetőséget választva alcsoport-adminná válhat.

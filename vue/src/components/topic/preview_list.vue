@@ -69,55 +69,80 @@ const effectiveScopeLabel = computed(() => props.scopeLabel || t('batch_topics.m
 
 // All-or-nothing client checks mirror the server's batch authorization rules.
 const hasSelection = computed(() => effectiveCount.value > 0);
-const canDismiss = computed(() =>
-  hasSelection.value && (selectAllMatching.value || selectedPageTopics.value.some(topic => topic.isUnread()))
-);
-const canRecall = computed(() =>
-  hasSelection.value && (selectAllMatching.value || selectedPageTopics.value.some(topic => topic.isDismissed()))
-);
+const actionDisabled = computed(() => busy.value || !hasSelection.value);
+const canDismiss = computed(() => {
+  if (!hasSelection.value) {
+    return props.topics.some(topic => topic.isUnread());
+  }
+  return selectAllMatching.value || selectedPageTopics.value.some(topic => topic.isUnread());
+});
+const canRecall = computed(() => {
+  if (!hasSelection.value) {
+    return props.topics.some(topic => topic.isDismissed());
+  }
+  return selectAllMatching.value || selectedPageTopics.value.some(topic => topic.isDismissed());
+});
 const allCanPin = computed(() =>
   props.groupPage && hasSelection.value &&
   selectedPageTopics.value.length > 0 &&
   selectedPageTopics.value.every(topic => TopicAbility.canPin(topic) && !topic.lockedAt && Boolean(topic.groupId))
 );
-const showPin = computed(() =>
-  allCanPin.value && (selectAllMatching.value || selectedPageTopics.value.some(topic => !topic.pinnedAt))
-);
-const showUnpin = computed(() =>
-  props.groupPage && hasSelection.value &&
-  selectedPageTopics.value.length > 0 &&
-  selectedPageTopics.value.every(topic => TopicAbility.canUnpin(topic)) &&
-  (selectAllMatching.value || selectedPageTopics.value.some(topic => Boolean(topic.pinnedAt)))
-);
+const showPin = computed(() => {
+  if (!hasSelection.value) {
+    return props.groupPage && props.topics.some(topic => TopicAbility.canPin(topic) && !topic.lockedAt && Boolean(topic.groupId) && !topic.pinnedAt);
+  }
+  return allCanPin.value && (selectAllMatching.value || selectedPageTopics.value.some(topic => !topic.pinnedAt));
+});
+const showUnpin = computed(() => {
+  if (!hasSelection.value) {
+    return props.groupPage && props.topics.some(topic => TopicAbility.canUnpin(topic) && Boolean(topic.pinnedAt));
+  }
+  return props.groupPage && hasSelection.value &&
+    selectedPageTopics.value.length > 0 &&
+    selectedPageTopics.value.every(topic => TopicAbility.canUnpin(topic)) &&
+    (selectAllMatching.value || selectedPageTopics.value.some(topic => Boolean(topic.pinnedAt)));
+});
 const allCanUpdate = computed(() =>
   hasSelection.value &&
   selectedPageTopics.value.length > 0 &&
   selectedPageTopics.value.every(topic => TopicAbility.canUpdate(topic))
 );
-const showLock = computed(() =>
-  allCanUpdate.value && (selectAllMatching.value || selectedPageTopics.value.some(topic => !topic.lockedAt))
-);
+const showLock = computed(() => {
+  if (!hasSelection.value) {
+    return props.topics.some(topic => TopicAbility.canUpdate(topic) && !topic.lockedAt);
+  }
+  return allCanUpdate.value && (selectAllMatching.value || selectedPageTopics.value.some(topic => !topic.lockedAt));
+});
 const lockDisabledByPolls = computed(() =>
   !selectAllMatching.value && selectedPageTopics.value.some(topic => topic.activePollsCount > 0)
 );
-const showUnlock = computed(() =>
-  allCanUpdate.value && (selectAllMatching.value || selectedPageTopics.value.some(topic => Boolean(topic.lockedAt)))
-);
-const canUpdateTags = computed(() =>
-  hasSelection.value &&
-  selectedPageTopics.value.length > 0 &&
-  selectedPageTopics.value.every(topic => TopicAbility.canUpdateTags(topic))
-);
-const canMove = computed(() =>
-  hasSelection.value &&
-  selectedPageTopics.value.length > 0 &&
-  selectedPageTopics.value.every(topic => TopicAbility.canMove(topic))
-);
-const canDiscard = computed(() =>
-  hasSelection.value &&
-  selectedPageTopics.value.length > 0 &&
-  selectedPageTopics.value.every(topic => TopicAbility.canDiscard(topic))
-);
+const showUnlock = computed(() => {
+  if (!hasSelection.value) {
+    return props.topics.some(topic => TopicAbility.canUpdate(topic) && Boolean(topic.lockedAt));
+  }
+  return allCanUpdate.value && (selectAllMatching.value || selectedPageTopics.value.some(topic => Boolean(topic.lockedAt)));
+});
+const canUpdateTags = computed(() => {
+  if (!hasSelection.value) {
+    return props.topics.some(topic => TopicAbility.canUpdateTags(topic));
+  }
+  return selectedPageTopics.value.length > 0 &&
+    selectedPageTopics.value.every(topic => TopicAbility.canUpdateTags(topic));
+});
+const canMove = computed(() => {
+  if (!hasSelection.value) {
+    return props.topics.some(topic => TopicAbility.canMove(topic));
+  }
+  return selectedPageTopics.value.length > 0 &&
+    selectedPageTopics.value.every(topic => TopicAbility.canMove(topic));
+});
+const canDiscard = computed(() => {
+  if (!hasSelection.value) {
+    return props.topics.some(topic => TopicAbility.canDiscard(topic));
+  }
+  return selectedPageTopics.value.length > 0 &&
+    selectedPageTopics.value.every(topic => TopicAbility.canDiscard(topic));
+});
 
 function selectionContext() {
   const uniqueGroupIds = Array.from(new Set(selectedPageTopics.value.map(topic => topic.groupId)));
@@ -175,6 +200,7 @@ function runAction(actionNameKey, runner) {
 }
 
 function openBatchTags() {
+  if (!hasSelection.value) { return; }
   openModal({
     component: 'BatchTagsDialog',
     persistent: false,
@@ -190,6 +216,7 @@ function openBatchTags() {
 }
 
 function openBatchMove() {
+  if (!hasSelection.value) { return; }
   openModal({
     component: 'BatchMoveForm',
     props: {
@@ -203,6 +230,7 @@ function openBatchMove() {
 }
 
 function openBatchDiscard() {
+  if (!hasSelection.value) { return; }
   const payload = buildPayload();
   const count = effectiveCount.value;
   const threadDeletionDays = AppConfig.threadDeletionDelayDays;
@@ -231,23 +259,15 @@ function openBatchDiscard() {
   });
 }
 
-function onKeydown(event) {
-  if (event.key === 'Escape' && selectionMode.value) {
-    clear();
-  }
-}
-
 function onRefreshEvent() {
   emit('refresh');
 }
 
 onMounted(() => {
-  window.addEventListener('keydown', onKeydown);
   EventBus.$on('refreshTopicList', onRefreshEvent);
 });
 
 onBeforeUnmount(() => {
-  window.removeEventListener('keydown', onKeydown);
   EventBus.$off('refreshTopicList', onRefreshEvent);
 });
 </script>
@@ -267,9 +287,8 @@ onBeforeUnmount(() => {
     )
       v-btn.topic-batch-bar__dismiss(
         v-if="canDismiss"
-        size="small"
         variant="text"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="runAction('batch_topics.mark_as_read', (p, o) => TopicService.dismissBatch(p, o))"
       )
         common-icon.mr-1(name="mdi-check" size="small" color="currentColor")
@@ -277,9 +296,8 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__recall(
         v-if="canRecall"
-        size="small"
         variant="text"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="runAction('batch_topics.mark_as_unread', (p, o) => TopicService.recallBatch(p, o))"
       )
         common-icon.mr-1(name="mdi-email-outline" size="small" color="currentColor")
@@ -287,9 +305,8 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__pin(
         v-if="showPin"
-        size="small"
         variant="text"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="runAction('batch_topics.pin', (p, o) => TopicService.pinBatch(p, o))"
       )
         common-icon.mr-1(name="mdi-pin-outline" size="small" color="currentColor")
@@ -297,19 +314,17 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__unpin(
         v-if="showUnpin"
-        size="small"
         variant="text"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="runAction('batch_topics.unpin', (p, o) => TopicService.unpinBatch(p, o))"
       )
         common-icon.mr-1(name="mdi-pin-off" size="small" color="currentColor")
         span {{ t('batch_topics.unpin') }}
 
-      v-tooltip(v-if="showLock && lockDisabledByPolls" :text="t('action_dock.lock_thread_disabled_open_polls')")
+      v-tooltip(v-if="showLock && hasSelection && lockDisabledByPolls" :text="t('action_dock.lock_thread_disabled_open_polls')")
         template(v-slot:activator="{ props: tipProps }")
           span(v-bind="tipProps")
             v-btn.topic-batch-bar__lock(
-              size="small"
               variant="text"
               disabled
             )
@@ -317,9 +332,8 @@ onBeforeUnmount(() => {
               span {{ t('batch_topics.lock') }}
       v-btn.topic-batch-bar__lock(
         v-else-if="showLock"
-        size="small"
         variant="text"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="runAction('batch_topics.lock', (p, o) => TopicService.lockBatch(p, o))"
       )
         common-icon.mr-1(name="mdi-lock-outline" size="small" color="currentColor")
@@ -327,9 +341,8 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__unlock(
         v-if="showUnlock"
-        size="small"
         variant="text"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="runAction('batch_topics.unlock', (p, o) => TopicService.unlockBatch(p, o))"
       )
         common-icon.mr-1(name="mdi-lock-open-outline" size="small" color="currentColor")
@@ -337,9 +350,8 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__tags(
         v-if="canUpdateTags"
-        size="small"
         variant="text"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="openBatchTags"
       )
         common-icon.mr-1(name="mdi-tag-plus-outline" size="small" color="currentColor")
@@ -347,9 +359,8 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__move(
         v-if="canMove"
-        size="small"
         variant="text"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="openBatchMove"
       )
         common-icon.mr-1(name="mdi-file-move-outline" size="small" color="currentColor")
@@ -357,34 +368,25 @@ onBeforeUnmount(() => {
 
       v-btn.topic-batch-bar__discard(
         v-if="canDiscard"
-        size="small"
         variant="text"
         color="error"
-        :disabled="busy"
+        :disabled="actionDisabled"
         @click="openBatchDiscard"
       )
         common-icon.mr-1(name="mdi-delete-outline" size="small" color="currentColor")
         span {{ t('batch_topics.delete') }}
 
-  .topic-batch-banner.d-flex.align-center.justify-center.flex-wrap.ga-2.px-4.py-2(
-    v-if="isSignedIn && (canSelectAllMatching || selectAllMatching)"
+  batch-select-all-banner(
+    v-if="isSignedIn"
+    prefix="topic-batch-banner"
+    :can-select-all-matching="canSelectAllMatching"
+    :select-all-matching="selectAllMatching"
+    :page-notice="t('batch_topics.page_selected_notice', { page_count: topics.length })"
+    :select-all-label="t('batch_topics.select_all_matching', { total, scope: effectiveScopeLabel })"
+    :all-selected-notice="t('batch_topics.all_matching_selected_notice', { count: effectiveCount, scope: effectiveScopeLabel })"
+    @select-all="confirmSelectAllMatching"
+    @clear="clear"
   )
-    template(v-if="canSelectAllMatching")
-      span.text-body-small {{ t('batch_topics.page_selected_notice', { page_count: topics.length }) }}
-      v-btn.topic-batch-banner__select-all(
-        size="small"
-        variant="text"
-        color="primary"
-        @click="confirmSelectAllMatching"
-      ) {{ t('batch_topics.select_all_matching', { total, scope: effectiveScopeLabel }) }}
-    template(v-else-if="selectAllMatching")
-      span.text-body-small {{ t('batch_topics.all_matching_selected_notice', { count: effectiveCount, scope: effectiveScopeLabel }) }}
-      v-btn.topic-batch-banner__clear(
-        size="small"
-        variant="text"
-        color="primary"
-        @click="clear"
-      ) {{ t('batch_topics.clear_selection') }}
 
   v-list.topic-previews.py-0(lines="two")
     topic-preview(
@@ -403,10 +405,5 @@ onBeforeUnmount(() => {
 <style>
 .v-card:has(.topic-preview-list) {
   overflow: clip;
-}
-
-.topic-batch-banner {
-  background-color: rgba(var(--v-theme-primary), 0.06);
-  border-bottom: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
 }
 </style>

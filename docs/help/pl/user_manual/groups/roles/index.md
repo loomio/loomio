@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: df4b5d155b49e8c8
   group-admin: 7a2bbdfeb6a4664f
-  moderator: df89782644193d9e
+  moderator: fe092deb9ca57014
   member: c92624bdeb073d83
   thread-admin: 2dc4a341f1fc29d2
   guest: 6730701a9c9c6a52
   comparing-roles: 2285bd5dadcb6065
-  changing-roles: ffe43379b7c21746
+  changing-roles: 344f7d77bd47361e
 title: Role
 title_source: c25337055464f8d3
 title_generated: 14736a2eb9f4159f
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Administratorzy grupy mają także wszystkie uprawnienia moderatora i administra
 
 Moderatorzy zajmują się codziennym prowadzeniem i moderowaniem aktywności w całej grupie. Mają uprawnienia **administratora wątku** w każdym wątku i każdej ankiecie w grupie oraz zawsze mogą rozpoczynać dyskusje i ankiety, powiadamiać wszystkich w grupie, zapraszać gości (jeśli plan grupy obsługuje gości), tworzyć tagi podczas tagowania elementów oraz tworzyć, edytować, ukrywać lub usuwać własne szablony dyskusji i ankiet — nawet gdy te uprawnienia są wyłączone dla członków.
 
-Moderatorzy nie mogą edytować ustawień grupy, prywatności, uprawnień, ról, subskrypcji, delegowanych głosujących, wag głosów ani integracji z czatami; przeglądać adresów e-mail członków; ponownie wysyłać oczekujących zaproszeń ani przeglądać historii dostarczania zaproszeń; eksportować ani usuwać grupy; zmieniać kolejności szablonów ani ukrywać wbudowanych domyślnych szablonów ankiet; ani zmieniać nazw, kolorów, łączyć czy usuwać tagów kategorii. Moderatorzy nie mogą również tworzyć podgrup, chyba że włączone jest ustawienie [Członkowie mogą tworzyć podgrupy](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), a moderatorzy grupy nadrzędnej nie mają podwyższonych uprawnień w podgrupach.
+Moderatorzy nie mogą edytować ustawień grupy, prywatności, uprawnień, ról, subskrypcji, delegowanych głosujących, wag głosów ani integracji z czatami; przeglądać adresów e-mail członków; ponownie wysyłać oczekujących zaproszeń; eksportować ani usuwać grupy; zmieniać kolejności szablonów ani ukrywać wbudowanych domyślnych szablonów ankiet; ani zmieniać nazw, kolorów, łączyć czy usuwać tagów kategorii. Moderatorzy nie mogą również tworzyć podgrup, chyba że włączone jest ustawienie [Członkowie mogą tworzyć podgrupy](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), a moderatorzy grupy nadrzędnej nie mają podwyższonych uprawnień w podgrupach.
 
 Moderatorzy mogą odrzucać, przywracać lub trwale usuwać dowolny komentarz w odblokowanym wątku. Mogą edytować komentarz innej osoby tylko wtedy, gdy włączone jest ustawienie [Administratorzy mogą edytować komentarze członków](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
@@ -100,6 +102,6 @@ Goście nie stają się członkami grupy, nie widzą innych prywatnych wątków 
 
 ## Zmiana roli członka
 
-Aby zmienić czyjąś rolę, otwórz kartę **Członkowie** na stronie grupy, zaznacz jednego lub więcej członków, klikając ich awatary, i wybierz **Rola → Administrator**, **Moderator** lub **Członek**. Grupa musi mieć co najmniej jednego administratora.
+Aby zmienić czyjąś rolę, otwórz kartę **Członkowie** na stronie grupy, wybierz **Akcje** (lub kliknij awatary członków), zaznacz jednego lub więcej członków i wybierz **Rola → Administrator**, **Moderator** lub **Członek**. Grupa musi mieć co najmniej jednego administratora.
 
-Administratorzy grupy i moderatorzy mogą również zaznaczyć własny awatar i otworzyć menu **Rola**, aby przejść na niższą rolę. W nietajnej podgrupie administrator grupy nadrzędnej, który dołączy do podgrupy, może zaznaczyć własny awatar i wybrać **Rola → Administrator**, aby zostać administratorem podgrupy.
+Administratorzy grupy i moderatorzy mogą również zaznaczyć siebie i otworzyć menu **Rola**, aby przejść na niższą rolę. W nietajnej podgrupie administrator grupy nadrzędnej, który dołączy do podgrupy, może zaznaczyć siebie i wybrać **Rola → Administrator**, aby zostać administratorem podgrupy.

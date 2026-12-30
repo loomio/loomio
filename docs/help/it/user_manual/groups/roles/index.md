@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: 0d4ddb9ad3d6faa9
   group-admin: 6edbd1eb839fc051
-  moderator: 732d80f1dcc7f72c
+  moderator: 9582f8011d5fff7b
   member: d2f2dabbd39130cb
   thread-admin: acc679fc90360172
   guest: 30f570ff24dc3577
   comparing-roles: e51d7f1810909edf
-  changing-roles: 20d6383686ea17b7
+  changing-roles: c9c54d8ac28693c2
 title: Ruoli
 title_source: c25337055464f8d3
 title_generated: c700279ac0f2122b
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -45,9 +47,9 @@ Gli amministratori del gruppo hanno inoltre tutte le capacità dei moderatori e 
 
 ## Moderatore
 
-I moderatori si occupano della facilitazione e della moderazione quotidiana in tutto il gruppo. Hanno accesso come **amministratore della conversazione** in ogni conversazione e sondaggio del gruppo e possono sempre avviare discussioni e sondaggi, inviare notifiche a tutti nel gruppo, invitare ospiti (quando il piano del gruppo supporta gli ospiti), creare tag mentre etichettano gli elementi e creare, modificare, nascondere o eliminare modelli personalizzati di discussioni e sondaggi, anche quando questi permessi sono disattivati per i membri.
+I moderatori si occupano della facilitazione e della moderazione quotidiana in tutto il gruppo. Hanno accesso come **amministratore della conversazione** in ogni conversazione e sondaggio del gruppo e possono sempre avviare discussioni e sondaggi, inviare notifiche a tutti nel gruppo, invitare ospiti (quando il piano del gruppo supporta gli ospiti), creare tag mentre aggiungono tag agli elementi e creare, modificare, nascondere o eliminare modelli personalizzati di discussioni e sondaggi, anche quando questi permessi sono disattivati per i membri.
 
-I moderatori non possono modificare le impostazioni del gruppo, la privacy, i permessi, i ruoli, gli abbonamenti, gli elettori delegati, i pesi del voto o le integrazioni chat; visualizzare gli indirizzi email dei membri; reinviare inviti in sospeso o visualizzare la cronologia di recapito degli inviti; esportare o eliminare il gruppo; riordinare i modelli o nascondere i modelli di sondaggio predefiniti; oppure rinominare, cambiare colore, unire o eliminare i tag di categoria. I moderatori inoltre non possono creare sottogruppi a meno che non sia attiva l'opzione [I membri possono creare sottogruppi](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), e i moderatori del gruppo principale non hanno accesso elevato nei sottogruppi.
+I moderatori non possono modificare le impostazioni del gruppo, la privacy, i permessi, i ruoli, gli abbonamenti, gli elettori delegati, i pesi del voto o le integrazioni chat; visualizzare gli indirizzi email dei membri; reinviare inviti in sospeso; esportare o eliminare il gruppo; riordinare i modelli o nascondere i modelli di sondaggio predefiniti; oppure rinominare, cambiare colore, unire o eliminare i tag di categoria. I moderatori inoltre non possono creare sottogruppi a meno che non sia attiva l'opzione [I membri possono creare sottogruppi](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), e i moderatori del gruppo principale non hanno accesso elevato nei sottogruppi.
 
 I moderatori possono scartare, ripristinare o eliminare definitivamente qualsiasi commento in una conversazione non bloccata. Possono modificare il commento di un'altra persona solo quando è attiva l'opzione [Gli amministratori possono modificare i commenti dei membri](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
@@ -100,6 +102,6 @@ Gli ospiti non diventano membri del gruppo, non possono vedere altre conversazio
 
 ## Modificare il ruolo di un membro
 
-Per modificare il ruolo di qualcuno, apri la scheda **Membri** nella pagina del gruppo, seleziona uno o più membri cliccando sui loro avatar e scegli **Ruolo → Amministratore**, **Moderatore** o **Membro**. Un gruppo deve mantenere almeno un amministratore del gruppo.
+Per modificare il ruolo di qualcuno, apri la scheda **Membri** nella pagina del gruppo, seleziona **Azioni** (o clicca sugli avatar dei membri), scegli uno o più membri e seleziona **Ruolo → Amministratore**, **Moderatore** o **Membro**. Un gruppo deve mantenere almeno un amministratore del gruppo.
 
-Gli amministratori del gruppo e i moderatori possono anche selezionare il proprio avatar e aprire **Ruolo** per passare a un ruolo inferiore. In un sottogruppo non segreto, un amministratore del gruppo principale che si unisce al sottogruppo può selezionare il proprio avatar e scegliere **Ruolo → Amministratore** per diventare amministratore del sottogruppo.
+Gli amministratori del gruppo e i moderatori possono anche selezionare sé stessi e aprire **Ruolo** per passare a un ruolo inferiore. In un sottogruppo non segreto, un amministratore del gruppo principale che si unisce al sottogruppo può selezionare sé stesso e scegliere **Ruolo → Amministratore** per diventare amministratore del sottogruppo.

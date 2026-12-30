@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: 9b5d65631f8a7675
   group-admin: 19444a61476bca7a
-  moderator: a496fa8d19cfe422
+  moderator: 8968e3b58042973c
   member: 7e7293d6ff7b0c86
   thread-admin: 81d89270cf83247a
   guest: 3666c47395f87024
   comparing-roles: 955aa703caab8ac1
-  changing-roles: '0973731c1642ed12'
+  changing-roles: 84609a5df026ebde
 title: Rôles
 title_source: c25337055464f8d3
 title_generated: 7fd503a3298f18de
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Les administrateurs de groupe disposent également de toutes les capacités des 
 
 Les modérateurs assurent l'animation et la modération quotidiennes dans l'ensemble du groupe. Ils disposent d'un accès d'**administrateur de fil** sur chaque fil et sondage du groupe, et peuvent toujours lancer des discussions et des sondages, notifier tous les membres du groupe, inviter des invités (lorsque l'abonnement du groupe prend en charge les invités), créer des tags lors de l'ajout de tags à des éléments, ainsi que créer, modifier, masquer ou supprimer des modèles personnalisés de discussion et de sondage — même lorsque ces permissions sont désactivées pour les membres.
 
-Les modérateurs ne peuvent pas modifier les paramètres du groupe, la confidentialité, les permissions, les rôles, les abonnements, les électeurs délégués, les poids des votes ou les intégrations de messagerie instantanée ; consulter les adresses e-mail des membres ; renvoyer des invitations en attente ou consulter l'historique d'envoi des invitations ; exporter ou supprimer le groupe ; réorganiser les modèles ou masquer les modèles de sondage intégrés par défaut ; ni renommer, recolorer, fusionner ou supprimer les tags de catégorie. Les modérateurs ne peuvent pas non plus créer de sous-groupes à moins que l'option [Les membres peuvent créer des sous-groupes](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) ne soit activée, et les modérateurs du groupe parent ne disposent d'aucun accès privilégié dans les sous-groupes.
+Les modérateurs ne peuvent pas modifier les paramètres du groupe, la confidentialité, les permissions, les rôles, les abonnements, les électeurs délégués, les poids des votes ou les intégrations de messagerie instantanée ; consulter les adresses e-mail des membres ; renvoyer des invitations en attente ; exporter ou supprimer le groupe ; réorganiser les modèles ou masquer les modèles de sondage intégrés par défaut ; ni renommer, recolorer, fusionner ou supprimer les tags de catégorie. Les modérateurs ne peuvent pas non plus créer de sous-groupes à moins que l'option [Les membres peuvent créer des sous-groupes](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) ne soit activée, et les modérateurs du groupe parent ne disposent d'aucun accès privilégié dans les sous-groupes.
 
 Les modérateurs peuvent rejeter, restaurer ou supprimer définitivement n'importe quel commentaire dans un fil non verrouillé. Ils ne peuvent modifier le commentaire d'une autre personne que lorsque l'option [Les administrateurs peuvent modifier les commentaires des membres](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) est activée.
 
@@ -100,6 +102,6 @@ Les invités ne deviennent pas membres du groupe, ne peuvent pas voir d'autres f
 
 ## Modifier le rôle d'un membre
 
-Pour modifier le rôle d'une personne, ouvrez l'onglet **Membres** sur la page du groupe, sélectionnez un ou plusieurs membres en cliquant sur leur avatar, puis choisissez **Rôle → Admin**, **Modérateur** ou **Membre**. Un groupe doit conserver au moins un administrateur de groupe.
+Pour modifier le rôle d'une personne, ouvrez l'onglet **Membres** sur la page du groupe, sélectionnez **Actions** (ou cliquez sur les avatars des membres), choisissez un ou plusieurs membres, puis sélectionnez **Rôle → Admin**, **Modérateur** ou **Membre**. Un groupe doit conserver au moins un administrateur de groupe.
 
-Les administrateurs de groupe et les modérateurs peuvent également sélectionner leur propre avatar et ouvrir **Rôle** pour passer à un rôle inférieur. Dans un sous-groupe non secret, un administrateur du groupe parent qui rejoint le sous-groupe peut sélectionner son propre avatar et choisir **Rôle → Admin** pour devenir administrateur du sous-groupe.
+Les administrateurs de groupe et les modérateurs peuvent également se sélectionner eux-mêmes et ouvrir **Rôle** pour passer à un rôle inférieur. Dans un sous-groupe non secret, un administrateur du groupe parent qui rejoint le sous-groupe peut se sélectionner lui-même et choisir **Rôle → Admin** pour devenir administrateur du sous-groupe.

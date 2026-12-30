@@ -11,7 +11,7 @@ sections:
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
   thread-settings-and-display: 0bcb189d028248a4
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   pin-or-unpin-a-thread: 1552f7bc52cddac9
@@ -30,7 +30,7 @@ generated:
   seen-by: b07a20859f6e798e
   notified: 670b5aef265d4d38
   thread-settings-and-display: 4db01775a5de9a84
-  actions: 68e8f497b639711a
+  actions: 4216e291c358d77e
   print: 46ef468e493c95d6
   markdown: 345804824ad61305
   pin-or-unpin-a-thread: 0b98c5c2127934c2
@@ -43,7 +43,7 @@ title_generated: 304364f6a63f25fd
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 needs_review:
   markdown: check the interface label "**Celkem**" for "**Total**"; check the interface label "**Souhlasím**" for "**Agree**"; check the interface label "**Souhlasím**" for "**Agree**"
@@ -178,7 +178,7 @@ Nastav maximální počet znaků v komentáři, aby odpovědi zůstaly stručné
 
 ## Akce
 
-Pravý postranní panel obsahuje akce pro celé vlákno. Akce můžeš provádět také u jednoho nebo více vláken z libovolného seznamu **Vlákna** — vyber avatar autora vlákna (nebo ikonu ankety), čímž se zobrazí zaškrtávací políčka a panel hromadných akcí. Když vybereš všechna vlákna na stránce, můžeš výběr rozšířit na všechna odpovídající vlákna podle aktuálních filtrů a většina akcí nabízí v potvrzovací zprávě tlačítko **Vrátit**.
+Pravý postranní panel obsahuje akce pro celé vlákno. Akce můžeš provádět také u jednoho nebo více vláken z libovolného seznamu **Vlákna** — vyber **Akce** nad seznamem (nebo vyber avatar autora vlákna či ikonu ankety), čímž se zobrazí zaškrtávací políčka a panel hromadných akcí. Když vybereš všechna vlákna na stránce, můžeš výběr rozšířit na všechna odpovídající vlákna podle aktuálních filtrů a většina akcí nabízí v potvrzovací zprávě tlačítko **Vrátit**.
 
 Akce, které vidíš, závisí na tvé roli a oprávněních. Správci skupiny, moderátoři a správci vlákna mohou spravovat vlákna a nastavení skupiny určuje, co mohou členové upravovat nebo opatřovat štítky. Viz [Role ve skupině](/en/user_manual/groups/roles) a [Oprávnění ve skupině](/en/user_manual/groups/settings/permissions).
 

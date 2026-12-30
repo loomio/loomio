@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 05c6976a2059a073
-  set-members-vote-weights: 9b5065b02a503136
+  set-members-vote-weights: f3b5ea4575326a20
   use-weighted-voting-in-a-poll: e4bcc01fa7b34a52
   results: 33d0794ecc0dc190
 title: Vote pondéré
 title_source: 0b971991dfcacbab
 title_generated: 2f371212e65b0c61
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ Le vote pondéré permet à certains votes de compter davantage que d’autres e
 
 ## Définir les poids des votes des membres
 
-Un administrateur du groupe peut ouvrir la page **Membres** du groupe et sélectionner **Modifier les pondérations des votes**. Saisissez les poids des votes (`0` ou plus, avec jusqu’à trois décimales) et sélectionnez **Sauvegarder les poids des votes**. Vous pouvez rechercher une personne par son nom ou son adresse e-mail, ou sélectionner **Définir tous les poids de vote** pour attribuer le même poids du vote à chaque membre.
+Un administrateur du groupe peut ouvrir l’onglet **Membres** du groupe, sélectionner **Actions** et choisir **Modifier les pondérations des votes**. Saisissez les poids des votes (`0` ou plus, avec jusqu’à trois décimales) à côté de chaque membre et sélectionnez **Sauvegarder les poids des votes**. Vous pouvez rechercher une personne par son nom ou son adresse e-mail, ou sélectionner **Définir tous les poids de vote** pour définir le poids du vote par défaut pour tout le monde dans le groupe.
 
 ![Poids des votes des membres du groupe](member-weights.png)
 

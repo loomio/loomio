@@ -146,6 +146,20 @@ describe('FilesPanel batch actions', () => {
     );
   });
 
+  it('shows a labeled Actions button and previews disabled Delete at 0 selected', async () => {
+    wrapper = mount(FilesPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    const selectBtn = wrapper.find('.list-toolbar__select-toggle');
+    expect(selectBtn.text()).toContain('Actions');
+
+    await selectBtn.trigger('click');
+    expect(wrapper.find('.file-batch-bar__count').text()).toContain('0 selected');
+    expect(wrapper.find('.file-batch-bar__delete').attributes('disabled')).toBeDefined();
+  });
+
   it('hides selection controls for non-admin members', async () => {
     mocks.canUpdate = false;
     wrapper = mount(FilesPanel, {

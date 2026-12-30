@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 4d2034489a1f39a2
-  set-members-vote-weights: 4f2d5c59e716ade5
+  set-members-vote-weights: 97fe3cca5a41de0c
   use-weighted-voting-in-a-poll: 7ce77ff711edf8d8
   results: 525c7b817618db4f
 title: Súlyozott szavazás
 title_source: 0b971991dfcacbab
 title_generated: 0d7fde4370c0d725
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ A súlyozott szavazás minden szavazóhoz szavazati súlyt rendel, így egyes sz
 
 ## A tagok szavazati súlyának beállítása
 
-A csoport adminja megnyithatja a csoport **Tagok** oldalát, és kiválaszthatja a **Szavazati súlyok szerkesztése** lehetőséget. Add meg a szavazati súlyokat (`0` vagy nagyobb érték, legfeljebb három tizedesjeggyel), majd válaszd ki a **Szavazati súlyok mentése** lehetőséget. Név vagy e-mail-cím alapján kereshetsz meg valakit, vagy válaszd ki **Az összes szavazati súly beállítása** lehetőséget, ha minden tagnak ugyanazt a szavazati súlyt szeretnéd megadni.
+A csoport adminja megnyithatja a csoport **Tagok** fülét, kiválaszthatja a **Műveletek** menüt, majd a **Szavazati súlyok szerkesztése** lehetőséget. Add meg a szavazati súlyokat (`0` vagy nagyobb érték, legfeljebb három tizedesjeggyel) az egyes tagok mellett, majd válaszd ki a **Szavazati súlyok mentése** lehetőséget. Név vagy e-mail-cím alapján kereshetsz meg valakit, vagy válaszd ki **Az összes szavazati súly beállítása** lehetőséget, hogy beállítsd az alapértelmezett szavazati súlyt a csoport minden tagja számára.
 
 ![A csoport tagjainak szavazati súlyai](member-weights.png)
 

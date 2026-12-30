@@ -1,20 +1,20 @@
 ---
 title: Signets
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: bcc67a115060ed9f
   save-a-bookmark: 2f4d9c6e1140efdf
   view-your-bookmarks: cd4afcdb23261e79
-  remove-a-bookmark: 11314e304006b842
+  remove-a-bookmark: 7e2020ab5bc2eb50
 title_source: 96316f0f6404dbe1
 title_generated: e0a402588c50bd65
 ---
@@ -55,6 +55,6 @@ La page Signets affiche d’abord les éléments enregistrés le plus récemment
 
 ## Supprimer un signet
 
-Sur la page Signets, sélectionnez l’icône à côté d’un ou plusieurs signets (ou utilisez le bouton de sélection au-dessus de la liste) et choisissez **Supprimer**. Vous pouvez sélectionner **Annuler** dans la bannière de confirmation pour restaurer les signets supprimés. Vous pouvez également ouvrir le menu d’actions d’un élément enregistré dans vos signets et sélectionner **Supprimer le signet**.
+Sur la page Signets, sélectionnez **Actions** au-dessus de la liste (ou sélectionnez l’icône à côté d’un ou plusieurs signets) et choisissez **Supprimer**. Vous pouvez sélectionner **Annuler** dans la bannière de confirmation pour restaurer les signets supprimés. Vous pouvez également ouvrir le menu d’actions d’un élément enregistré dans vos signets et sélectionner **Supprimer le signet**.
 
 La suppression d’un signet ne concerne que votre liste personnelle. Vous pouvez enregistrer à nouveau l’élément plus tard.

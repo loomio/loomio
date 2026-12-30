@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: b68486afa5d5bb7d
+  introduction: 3e8ecbb44265934f
 title: Delegeeritud hääletajad
 title_source: 71bebf9802e7d67d
 title_generated: e9966ea9ff7c8c38
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,7 +21,7 @@ Kasuta delegaate, kui kõik grupi liikmed peaksid jagama sama aruteluruumi, kuid
 
 Kasuta selle asemel privaatset alamgruppi, kui need liikmed vajavad ka arutelusid, faile või liikmete nimekirja, mida teised liikmed ei tohiks näha.
 
-Delegaadi staatust saab määrata või eemaldada ainult grupi administraator. Vali oma grupi lehe vahekaardil **Liikmed** üks või mitu liiget, klõpsates nende avataridel, ja seejärel vali **Määra delegaadiks** (või määramise eemaldamiseks **Eemalda delegaadi roll**).
+Delegaadi staatust saab määrata või eemaldada ainult grupi administraator. Vali oma grupi lehe vahekaardil **Liikmed** nupp **Tegevused** (või vali liikmete avatarid), märgi üks või mitu liiget ja vali **Määra delegaadiks** (või määramise eemaldamiseks **Eemalda delegaadi roll**).
 
 ![Toiming Määra delegaadiks liikmete valimise tööriistaribal](member_make_delegate.png)
 

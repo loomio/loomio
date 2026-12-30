@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: d6fdd73c88a60a74
   group-admin: 8ae654987cf8fc4b
-  moderator: 1cd83d58f3139182
+  moderator: 4508e22778dbeb31
   member: 36335e63254b95c3
   thread-admin: 94bec9e09357206d
   guest: 8e20763a1b5feb73
   comparing-roles: 144a2d64ef34f7dc
-  changing-roles: 6ecd7958f75d2e4c
+  changing-roles: bf19c2db76537cc8
 title: Roolit
 title_source: c25337055464f8d3
 title_generated: 6412f06d23ccee01
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Ryhmän ylläpitäjillä on myös kaikki moderaattorin ja ketjun ylläpitäjän 
 
 Moderaattorit hoitavat päivittäistä fasilitointia ja moderointia koko ryhmässä. Heillä on **ketjun ylläpitäjän** oikeudet jokaisessa ryhmän ketjussa ja kyselyssä, ja he voivat aina aloittaa keskusteluja ja kyselyitä, lähettää ilmoituksen kaikille ryhmän jäsenille, kutsua vieraita (kun ryhmän tilaus tukee vieraita), luoda tunnisteita kohteita merkitessään sekä luoda, muokata, piilottaa tai poistaa mukautettuja keskustelu- ja kyselymalleja – silloinkin, kun nämä oikeudet on poistettu käytöstä jäseniltä.
 
-Moderaattorit eivät voi muokata ryhmän asetuksia, yksityisyyttä, oikeuksia, rooleja, tilauksia, valtuutettuja äänestäjiä, äänipainoja tai keskusteluintegraatioita; tarkastella jäsenten sähköpostiosoitteita; lähettää odottavia kutsuja uudelleen tai tarkastella kutsujen toimitushistoriaa; viedä tai poistaa ryhmää; järjestää malleja uudelleen tai piilottaa sisäänrakennettuja oletuskyselymalleja; tai nimetä uudelleen, vaihtaa väriä, yhdistää tai poistaa kategoriatunnisteita. Moderaattorit eivät myöskään voi luoda alaryhmiä, ellei [Jäsenet voivat luoda alaryhmiä](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) -asetus ole käytössä, eikä pääryhmän moderaattoreilla ole korotettuja oikeuksia alaryhmissä.
+Moderaattorit eivät voi muokata ryhmän asetuksia, yksityisyyttä, oikeuksia, rooleja, tilauksia, valtuutettuja äänestäjiä, äänipainoja tai keskusteluintegraatioita; tarkastella jäsenten sähköpostiosoitteita; lähettää odottavia kutsuja uudelleen; viedä tai poistaa ryhmää; järjestää malleja uudelleen tai piilottaa sisäänrakennettuja oletuskyselymalleja; tai nimetä uudelleen, vaihtaa väriä, yhdistää tai poistaa kategoriatunnisteita. Moderaattorit eivät myöskään voi luoda alaryhmiä, ellei [Jäsenet voivat luoda alaryhmiä](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) -asetus ole käytössä, eikä pääryhmän moderaattoreilla ole korotettuja oikeuksia alaryhmissä.
 
 Moderaattorit voivat hylätä, palauttaa tai poistaa pysyvästi minkä tahansa kommentin lukitsemattomassa ketjussa. He voivat muokata toisen henkilön kommenttia vain, kun [Ylläpitäjät voivat muokata jäsenten kommentteja](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) -asetus on käytössä.
 
@@ -100,6 +102,6 @@ Vieraista ei tule ryhmän jäseniä, he eivät näe muita yksityisiä ketjuja ta
 
 ## Jäsenen roolin vaihtaminen
 
-Vaihtaaksesi jonkun roolin avaa **Jäsenet**-välilehti ryhmän sivulla, valitse yksi tai useampi jäsen napsauttamalla heidän profiilikuviaan ja valitse **Rooli → Ylläpitäjä**, **Moderaattori** tai **Jäsen**. Ryhmässä on oltava vähintään yksi ryhmän ylläpitäjä.
+Vaihtaaksesi jonkun roolin avaa **Jäsenet**-välilehti ryhmän sivulla, valitse **Toiminnot** (tai napsauta jäsenten profiilikuvia), valitse yksi tai useampi jäsen ja valitse **Rooli → Ylläpitäjä**, **Moderaattori** tai **Jäsen**. Ryhmässä on oltava vähintään yksi ryhmän ylläpitäjä.
 
-Ryhmän ylläpitäjät ja moderaattorit voivat myös valita oman profiilikuvansa ja avata **Rooli**-valikon siirtyäkseen alempaan rooliin. Ei-salaisessa alaryhmässä alaryhmään liittyvä pääryhmän ylläpitäjä voi valita oman profiilikuvansa ja valita **Rooli → Ylläpitäjä** tullakseen alaryhmän ylläpitäjäksi.
+Ryhmän ylläpitäjät ja moderaattorit voivat myös valita itsensä ja avata **Rooli**-valikon siirtyäkseen alempaan rooliin. Ei-salaisessa alaryhmässä alaryhmään liittyvä pääryhmän ylläpitäjä voi valita itsensä ja valita **Rooli → Ylläpitäjä** tullakseen alaryhmän ylläpitäjäksi.

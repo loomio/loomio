@@ -1,6 +1,6 @@
 ---
 title: Usare le discussioni
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: 0bcb189d028248a4
@@ -35,7 +35,7 @@ generated:
   invite-people: 128965ac81713f27
   seen-by: 06e3875f055932b8
   notified: a8ce11beb7f5d0f6
-  actions: 71bbe6833736e9a2
+  actions: bbb23268403e2548
   print: 895790947365dc22
   markdown: bbfe45d56440cf46
   thread-settings-and-display: 106a37463400de4f
@@ -178,7 +178,7 @@ Imposta un numero massimo di caratteri per commento per mantenere le risposte co
 
 ## Azioni
 
-La barra laterale destra elenca le azioni per l'intera conversazione. Puoi anche intervenire su una o più conversazioni da qualsiasi elenco **Conversazioni** selezionando l'avatar dell'autore di una conversazione (o l'icona del sondaggio) per mostrare le caselle di selezione e la barra degli strumenti per le azioni in blocco. Selezionando tutte le conversazioni nella pagina puoi estendere la selezione a tutte le conversazioni corrispondenti ai filtri attuali, e la maggior parte delle azioni offre un pulsante **Annulla** nel messaggio di conferma.
+La barra laterale destra elenca le azioni per l'intera conversazione. Puoi anche intervenire su una o più conversazioni da qualsiasi elenco **Conversazioni** selezionando **Azioni** sopra l'elenco (o selezionando l'avatar dell'autore di una conversazione o l'icona del sondaggio) per mostrare le caselle di selezione e la barra degli strumenti per le azioni in blocco. Selezionando tutte le conversazioni nella pagina puoi estendere la selezione a tutte le conversazioni corrispondenti ai filtri attuali, e la maggior parte delle azioni offre un pulsante **Annulla** nel messaggio di conferma.
 
 Le azioni visualizzate dipendono dal tuo ruolo e dai tuoi permessi. Gli amministratori del gruppo, i moderatori e gli amministratori della conversazione possono gestire le conversazioni, e le impostazioni del gruppo stabiliscono cosa i membri possono modificare o a cosa possono aggiungere tag. Consulta [Ruoli del gruppo](/en/user_manual/groups/roles) e [Permessi del gruppo](/en/user_manual/groups/settings/permissions).
 

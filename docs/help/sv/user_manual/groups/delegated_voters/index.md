@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: 76a0392e32a8b4b2
+  introduction: 8ec97e2b45d450c1
 title: Delegerade väljare
 title_source: 71bebf9802e7d67d
 title_generated: 4b9a30a435facc00
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,7 +21,7 @@ Använd delegater när alla i en grupp ska dela samma diskussionsutrymme, men ba
 
 Använd i stället en privat undergrupp när dessa medlemmar också behöver diskussioner, filer eller en medlemslista som andra medlemmar inte ska kunna se.
 
-Bara en gruppadmin kan tilldela eller ta bort delegatstatus. På fliken **Medlemmar** på din gruppsida väljer du en eller flera medlemmar genom att klicka på deras avatarer och väljer sedan **Gör till delegat** (eller **Ta bort delegat** för att ta bort tilldelningen).
+Bara en gruppadmin kan tilldela eller ta bort delegatstatus. På fliken **Medlemmar** på din gruppsida väljer du **Åtgärder** (eller väljer medlemmarnas avatarer), markerar en eller flera medlemmar och väljer **Gör till delegat** (eller **Ta bort delegat** för att ta bort tilldelningen).
 
 ![Åtgärden Gör till delegat i verktygsfältet för medlemsval](member_make_delegate.png)
 

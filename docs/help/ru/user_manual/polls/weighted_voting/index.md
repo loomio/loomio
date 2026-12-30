@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 4bc04ec0509e3387
-  set-members-vote-weights: 5709a540b351900f
+  set-members-vote-weights: afcdf4cba058543a
   use-weighted-voting-in-a-poll: 0f91b3f2d2a2a19b
   results: 23ca7814807c3789
 title: Взвешенное голосование
 title_source: 0b971991dfcacbab
 title_generated: 31d4244de3485bc4
-source_revision: 1de7c0a3b40114e2b45d8096cc3ef0799fd05ab7
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ translated:
 
 ## Установка веса голосов участников
 
-Администратор группы может открыть страницу **Участники** группы и выбрать **Изменить вес голосов**. Введите веса голосов (`0` или больше, до трёх знаков после запятой) и выберите **Сохранить вес голосов**. Вы можете найти человека по имени или электронной почте либо выбрать **Установить все веса голосов**, чтобы установить одинаковый вес голоса для всех участников.
+Администратор группы может открыть вкладку **Участники** группы, нажать **Действия** и выбрать **Изменить вес голосов**. Введите веса голосов (`0` или больше, до трёх знаков после запятой) рядом с каждым участником и выберите **Сохранить вес голосов**. Вы можете найти человека по имени или электронной почте либо выбрать **Установить все веса голосов**, чтобы задать вес голоса по умолчанию для всех участников группы.
 
 ![Вес голосов участников группы](member-weights.png)
 

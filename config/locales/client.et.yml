@@ -426,6 +426,7 @@ et:
       label: Vormindus
       title: Vaata, kuidas teksti Markdowniga vormindada
     people: Inimesed
+    actions: Tegevused
   merge_accounts:
     email_may_belong_to_another_account: Kui see aadress kuulub teisele kontole, saad kontod ühendada
     modal:
@@ -2760,6 +2761,7 @@ et:
     accepted: Liikmed
     moderators: Moderaatorid
     moderator: Moderaator
+    set_all_vote_weights_for_everyone: See määrab vaikimisi hääle kaalu kõigile grupis %{group}
   polls_panel:
     new_poll: Uus hääletus
     any_type: Kõik tüübid

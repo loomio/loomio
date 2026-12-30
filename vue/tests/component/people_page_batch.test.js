@@ -94,8 +94,7 @@ describe('GroupsPeoplePage batch actions and scopes', () => {
     expect(items[1].props('to')).toBe('/u/bob');
 
     // Click first avatar -> enters selection mode, disables row :to navigation
-    const prepends = wrapper.findAll('.dashboard-people-page__prepend');
-    await prepends[0].trigger('click');
+    await wrapper.findAll('.dashboard-people-page__prepend')[0].trigger('click');
     expect(wrapper.find('.people-batch-bar').exists()).toBe(true);
     expect(items[0].props('to')).toBeUndefined();
 
@@ -104,8 +103,8 @@ describe('GroupsPeoplePage batch actions and scopes', () => {
     expect(mocks.routerPush).toHaveBeenCalledWith({ path: '/d/new', query: { user_id: '10' } });
 
     // Select both people -> Direct thread routes to /d/new?user_ids=10,20
-    await prepends[0].trigger('click');
-    await prepends[1].trigger('click');
+    await wrapper.findAll('.dashboard-people-page__prepend')[0].trigger('click');
+    await wrapper.findAll('.dashboard-people-page__prepend')[1].trigger('click');
     await wrapper.find('.people-batch-bar__direct').trigger('click');
     expect(mocks.routerPush).toHaveBeenCalledWith({ path: '/d/new', query: { user_ids: '10,20' } });
   });

@@ -202,6 +202,7 @@ import {
   mdiBookmarkRemoveOutline,
   mdiCheckboxMarkedCircleOutline,
   mdiForumOutline,
+  mdiScaleBalance,
   mdiViewDashboardOutline
 } from '@mdi/js';
 
@@ -408,6 +409,7 @@ const icons = {
   mdiBookmarkRemoveOutline,
   mdiCheckboxMarkedCircleOutline,
   mdiForumOutline,
+  mdiScaleBalance,
   mdiViewDashboardOutline,
   webex
 };

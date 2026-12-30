@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: f2111a086f4bc3e8
   group-admin: 49b3e10e033523ee
-  moderator: d161794b1436e542
+  moderator: b2c6adb466ae9f4b
   member: f8905d2a0b31d5ce
   thread-admin: f76f1a149f437362
   guest: cdac9e491c30842d
   comparing-roles: 4a60514dda958ef3
-  changing-roles: 7630c04ff3d5ef77
+  changing-roles: 84ebf62c35aff3ad
 title: Roller
 title_source: c25337055464f8d3
 title_generated: 4c5811fcb4a6d2d1
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Gruppadmins har dessutom alla moderator- och trådadmin-behörigheter i varje tr
 
 Moderatorer sköter den dagliga faciliteringen och modereringen i hela gruppen. De har **trådadmin**-behörighet i varje tråd och omröstning i gruppen och kan alltid starta diskussioner och omröstningar, avisera alla i gruppen, bjuda in gäster (när gruppens plan stöder gäster), skapa taggar när de taggar objekt samt skapa, redigera, dölja eller radera anpassade diskussions- och omröstningsmallar – även när dessa behörigheter är avstängda för medlemmar.
 
-Moderatorer kan inte redigera gruppinställningar, integritet, behörigheter, roller, prenumerationer, delegerade väljare, röstvikter eller chattintegrationer; se medlemmars e-postadresser; skicka om väntande inbjudningar eller se leveranshistorik för inbjudningar; exportera eller radera gruppen; ändra ordning på mallar eller dölja inbyggda standardmallar för omröstningar; eller byta namn på, ändra färg på, slå ihop eller radera kategoritaggar. Moderatorer kan inte heller skapa undergrupper om inte [Medlemmar kan skapa undergrupper](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) är aktiverat, och moderatorer i huvudgruppen har inga utökade behörigheter i undergrupper.
+Moderatorer kan inte redigera gruppinställningar, integritet, behörigheter, roller, prenumerationer, delegerade väljare, röstvikter eller chattintegrationer; se medlemmars e-postadresser; skicka om väntande inbjudningar; exportera eller radera gruppen; ändra ordning på mallar eller dölja inbyggda standardmallar för omröstningar; eller byta namn på, ändra färg på, slå ihop eller radera kategoritaggar. Moderatorer kan inte heller skapa undergrupper om inte [Medlemmar kan skapa undergrupper](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) är aktiverat, och moderatorer i huvudgruppen har inga utökade behörigheter i undergrupper.
 
 Moderatorer kan kasta, återställa eller permanent radera vilken kommentar som helst i en olåst tråd. De kan bara redigera någon annans kommentar när [Admins kan redigera medlemmars kommentarer](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) är aktiverat.
 
@@ -100,6 +102,6 @@ Gäster blir inte gruppmedlemmar, kan inte se andra privata trådar eller gruppe
 
 ## Ändra en medlems roll
 
-För att ändra någons roll öppnar du fliken **Medlemmar** på gruppsidan, väljer en eller flera medlemmar genom att klicka på deras profilbilder och väljer **Roll → Admin**, **Moderator** eller **Medlem**. En grupp måste alltid ha minst en gruppadmin.
+För att ändra någons roll öppnar du fliken **Medlemmar** på gruppsidan, väljer **Åtgärder** (eller klickar på medlemmarnas profilbilder), markerar en eller flera medlemmar och väljer **Roll → Admin**, **Moderator** eller **Medlem**. En grupp måste alltid ha minst en gruppadmin.
 
-Gruppadmins och moderatorer kan också välja sin egen profilbild och öppna **Roll** för att byta till en lägre roll. I en undergrupp som inte är hemlig kan en admin i huvudgruppen som går med i undergruppen välja sin egen profilbild och välja **Roll → Admin** för att bli undergruppadmin.
+Gruppadmins och moderatorer kan också markera sig själva och öppna **Roll** för att byta till en lägre roll. I en undergrupp som inte är hemlig kan en admin i huvudgruppen som går med i undergruppen markera sig själv och välja **Roll → Admin** för att bli undergruppadmin.

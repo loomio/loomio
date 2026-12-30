@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 12bc0992e435812e
-  set-members-vote-weights: 8107a1ded72998ce
+  set-members-vote-weights: c43f1de4b90e51df
   use-weighted-voting-in-a-poll: 24efb0d2d85c4d34
   results: 46dec25b20a13bfe
 title: 가중 투표
 title_source: 0b971991dfcacbab
 title_generated: 2f10f1e6de83dcd5
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ translated:
 
 ## 멤버의 투표 가중치 설정
 
-그룹 관리자는 그룹의 **멤버** 페이지를 열고 **투표 가중치 편집**을 선택할 수 있습니다. 투표 가중치(`0` 이상, 소수점 이하 세 자리까지)를 입력하고 **투표 가중치 저장**을 선택하세요. 이름이나 이메일로 멤버를 검색하거나, **전체 투표 가중치 설정**을 선택하여 모든 멤버에게 같은 가중치를 부여할 수 있습니다.
+그룹 관리자는 그룹의 **멤버** 탭을 열고 **작업**을 선택한 다음 **투표 가중치 편집**을 선택할 수 있습니다. 각 멤버 옆에 투표 가중치(`0` 이상, 소수점 이하 세 자리까지)를 입력하고 **투표 가중치 저장**을 선택하세요. 이름이나 이메일로 멤버를 검색하거나, **전체 투표 가중치 설정**을 선택하여 그룹 내 모든 멤버의 기본 투표 가중치를 설정할 수 있습니다.
 
 ![그룹 멤버의 투표 가중치](member-weights.png)
 

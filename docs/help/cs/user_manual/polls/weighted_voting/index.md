@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 7e901ae76d30ea6d
-  set-members-vote-weights: 34b49428058d247b
+  set-members-vote-weights: 537df39e83ee51af
   use-weighted-voting-in-a-poll: 2590366ded492693
   results: ebbb6dda72918368
 title: Vážené hlasování
 title_source: 0b971991dfcacbab
 title_generated: e3c8d29b358800f5
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ Vážené hlasování umožňuje, aby některé hlasy měly větší vliv než j
 
 ## Nastav váhy hlasů členů
 
-Správce skupiny může otevřít stránku **Členové** dané skupiny a vybrat **Upravit váhy hlasů**. Zadej váhy (`0` nebo více, až na tři desetinná místa) a vyber **Uložit váhy hlasů**. Konkrétního člena můžeš vyhledat podle jména nebo e-mailu. Pokud chceš všem členům přiřadit stejnou váhu, vyber **Nastavit všechny váhy hlasů**.
+Správce skupiny může otevřít kartu **Členové** dané skupiny, vybrat **Akce** a zvolit **Upravit váhy hlasů**. Zadej váhy (`0` nebo více, až na tři desetinná místa) vedle každého člena a vyber **Uložit váhy hlasu**. Konkrétního člena můžeš vyhledat podle jména nebo e-mailu, nebo vyber **Nastavit všechny váhy hlasu** a nastav výchozí váhu hlasu pro všechny ve skupině.
 
 ![Váhy hlasů členů skupiny](member-weights.png)
 

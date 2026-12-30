@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: 998deac6b91ea865
   group-admin: db4f6b62de2a2b36
-  moderator: 07d5a3cdbc3a94b1
+  moderator: 1bf23ac971c8e813
   member: e396d0e630eb07f3
   thread-admin: 3eda6e2bb07ae5bf
   guest: a193afc838bb6c0e
   comparing-roles: d160d38b06a3d2b4
-  changing-roles: e4d65f2c1c4e0744
+  changing-roles: d47081e8e94fbd83
 title: Funções
 title_source: c25337055464f8d3
 title_generated: af4d667426018737
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Admins do grupo também têm todos os recursos de moderador e de admin da conver
 
 Moderadores cuidam da facilitação e da moderação do dia a dia em todo o grupo. Eles têm acesso de **admin da conversa** em cada conversa e enquete do grupo e podem sempre iniciar discussões e enquetes, notificar todos no grupo, convidar convidados (quando o plano do grupo oferece suporte a convidados), criar tags ao adicionar tags a itens e criar, editar, ocultar ou excluir modelos personalizados de discussão e de enquete — mesmo quando essas permissões estiverem desativadas para membros.
 
-Moderadores não podem editar configurações do grupo, privacidade, permissões, funções, assinaturas, eleitores delegados, pesos dos votos ou integrações de chat; ver endereços de e-mail de membros; reenviar convites pendentes ou ver o histórico de entrega de convites; exportar ou excluir o grupo; reordenar modelos ou ocultar modelos padrão integrados de enquete; nem renomear, mudar a cor, mesclar ou excluir tags de categoria. Moderadores também não podem criar subgrupos, a menos que [Membros podem criar subgrupos](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) esteja ativado, e moderadores do grupo principal não têm acesso elevado em subgrupos.
+Moderadores não podem editar configurações do grupo, privacidade, permissões, funções, assinaturas, eleitores delegados, pesos dos votos ou integrações de chat; ver endereços de e-mail de membros; reenviar convites pendentes; exportar ou excluir o grupo; reordenar modelos ou ocultar modelos padrão integrados de enquete; nem renomear, mudar a cor, mesclar ou excluir tags de categoria. Moderadores também não podem criar subgrupos, a menos que [Membros podem criar subgrupos](/en/user_manual/groups/settings/permissions#members-can-create-subgroups) esteja ativado, e moderadores do grupo principal não têm acesso elevado em subgrupos.
 
 Moderadores podem descartar, restaurar ou excluir permanentemente qualquer comentário em uma conversa desbloqueada. Eles podem editar o comentário de outra pessoa apenas quando [Admins podem editar comentários de membros](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments) estiver ativado.
 
@@ -100,6 +102,6 @@ Convidados não se tornam membros do grupo, não podem ver outras conversas priv
 
 ## Como alterar a função de um membro
 
-Para alterar a função de alguém, abra a aba **Membros** na página do grupo, selecione um ou mais membros clicando nos avatares deles e escolha **Função → Admin**, **Moderador** ou **Membro**. Um grupo precisa manter pelo menos um admin do grupo.
+Para alterar a função de alguém, abra a aba **Membros** na página do grupo, selecione **Ações** (ou clique nos avatares dos membros), escolha um ou mais membros e selecione **Função → Admin**, **Moderador** ou **Membro**. Um grupo precisa manter pelo menos um admin do grupo.
 
-Admins do grupo e moderadores também podem selecionar o próprio avatar e abrir **Função** para mudar para uma função inferior. Em um subgrupo não secreto, um admin do grupo principal que entra no subgrupo pode selecionar o próprio avatar e escolher **Função → Admin** para se tornar admin do subgrupo.
+Admins do grupo e moderadores também podem selecionar a si mesmos e abrir **Função** para mudar para uma função inferior. Em um subgrupo não secreto, um admin do grupo principal que entra no subgrupo pode selecionar a si mesmo e escolher **Função → Admin** para se tornar admin do subgrupo.

@@ -33,13 +33,19 @@ const mocks = vi.hoisted(() => {
   addToSubgroupBatch: vi.fn(),
   emit: vi.fn(),
   on: vi.fn(),
-  off: vi.fn()
+  off: vi.fn(),
+  remotePatch: vi.fn(),
+  flashSuccess: vi.fn(),
+  flashFromServer: vi.fn()
   };
 });
 
 vi.mock('vue-router', () => ({
   useRoute: () => mocks.route,
   useRouter: () => ({ replace: mocks.routerReplace, push: mocks.routerPush })
+}));
+vi.mock('@/shared/services/flash', () => ({
+  default: { success: mocks.flashSuccess, fromServer: mocks.flashFromServer }
 }));
 vi.mock('@/shared/services/session', () => ({
   default: {
@@ -75,6 +81,9 @@ vi.mock('@/shared/services/records', () => ({
     },
     memberships: {
       findById: (id) => mocks.membershipsById[id]
+    },
+    remote: {
+      patch: mocks.remotePatch
     }
   }
 }));
@@ -161,6 +170,7 @@ const stubs = {
   CommonIcon: true,
   Loading: true,
   HelpBtn: true,
+  HelpLink: true,
   SubgroupsFilterMenu: true,
   ListPagination: true,
   DismissModalButton: true,
@@ -172,8 +182,10 @@ describe('GroupMembersPanel batch actions', () => {
 
   beforeEach(() => {
     vi.clearAllMocks();
+    vi.stubGlobal('visualViewport', undefined);
     mocks.route.query = {};
     mocks.isSignedIn = true;
+    mocks.remotePatch.mockResolvedValue({ updated: true });
     mocks.resendBatch.mockResolvedValue({ meta: { updated_count: 1 } });
     mocks.setRoleBatch.mockResolvedValue({ meta: { updated_count: 2 } });
     mocks.setDelegateBatch.mockResolvedValue({ meta: { updated_count: 2 } });
@@ -200,25 +212,28 @@ describe('GroupMembersPanel batch actions', () => {
     expect(wrapper.find('.membership-dropdown').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar').exists()).toBe(false);
 
-    // Click accepted member avatar -> enters selection mode; single-selection actions (Set title, History) + batch actions shown
+    // Click accepted member avatar -> enters selection mode; direct actions shown without More menu
     await wrapper.findAll('.members-panel__prepend')[0].trigger('click');
     expect(wrapper.find('.member-batch-bar').exists()).toBe(true);
     expect(wrapper.find('.member-batch-bar__count').text()).toContain('1 selected');
+    expect(wrapper.find('.member-batch-bar__more').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar__set-title').exists()).toBe(true);
-    expect(wrapper.find('.member-batch-bar__notification-history').exists()).toBe(true);
+    expect(wrapper.find('.member-batch-bar__make-delegate').exists()).toBe(true);
+    expect(wrapper.find('.member-batch-bar__notification-history').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar__set-name').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar__subgroup').exists()).toBe(true);
     expect(wrapper.find('.member-batch-bar__resend').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar__role').exists()).toBe(true);
     expect(wrapper.find('.member-batch-bar__remove').exists()).toBe(true);
 
-    // Select all on page -> 2 selected hides single-member actions (History) while keeping batch Set title and Remove; Gmail banner appears for all 45 members
+    // Select all on page -> 2 selected keeps batch Set title and Remove; Gmail banner appears for all 45 members
     await wrapper.find('.member-batch-bar__select-all').trigger('click');
+    await flushPromises();
     expect(wrapper.find('.member-batch-banner').exists()).toBe(true);
     expect(wrapper.find('.member-batch-banner__select-all').text()).toContain('45');
+    expect(wrapper.find('.member-batch-bar__more').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar__set-title').exists()).toBe(true);
     expect(wrapper.find('.member-batch-bar__remove').exists()).toBe(true);
-    expect(wrapper.find('.member-batch-bar__notification-history').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar__subgroup').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar__resend').exists()).toBe(false);
 
@@ -320,20 +335,19 @@ describe('GroupMembersPanel batch actions', () => {
     });
     await flushPromises();
 
-    const prepends = wrapper.findAll('.members-panel__prepend');
-    await prepends[0].trigger('click');
+    await wrapper.findAll('.members-panel__prepend')[0].trigger('click');
     expect(wrapper.find('.member-batch-bar__make-delegate').exists()).toBe(true);
     expect(wrapper.find('.member-batch-bar__remove-delegate').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar__delegate').exists()).toBe(false);
 
     // Selecting both regular and delegate switches to the Delegate dropdown
-    await prepends[1].trigger('click');
+    await wrapper.findAll('.members-panel__prepend')[1].trigger('click');
     expect(wrapper.find('.member-batch-bar__delegate').exists()).toBe(true);
     expect(wrapper.find('.member-batch-bar__make-delegate').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar__remove-delegate').exists()).toBe(false);
 
     // Deselecting regular leaves only delegate -> direct Remove delegate button
-    await prepends[0].trigger('click');
+    await wrapper.findAll('.members-panel__prepend')[0].trigger('click');
     expect(wrapper.find('.member-batch-bar__remove-delegate').exists()).toBe(true);
     expect(wrapper.find('.member-batch-bar__make-delegate').exists()).toBe(false);
     expect(wrapper.find('.member-batch-bar__delegate').exists()).toBe(false);
@@ -369,6 +383,147 @@ describe('GroupMembersPanel batch actions', () => {
     expect(wrapper.find('.member-batch-bar').exists()).toBe(true);
     expect(wrapper.find('.member-batch-bar__count').text()).toContain('1 selected');
     expect(items[0].props('to')).toBeUndefined();
+  });
+
+  it('shows a labeled Actions button and previews disabled actions before any member is selected', async () => {
+    const group = makeGroup();
+    const accepted = makeMembership(group, { id: 101, acceptedAt: new Date('2026-10-01T00:00:00Z') });
+    const pending = makeMembership(group, { id: 102, acceptedAt: null });
+    mocks.group = group;
+    mocks.membershipsById = { 101: accepted, 102: pending };
+    mocks.pageIds = [101, 102];
+    mocks.total = 2;
+
+    wrapper = mount(GroupMembersPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    const actionsBtn = wrapper.find('.members-panel__select-toggle');
+    expect(actionsBtn.exists()).toBe(true);
+    expect(actionsBtn.text()).toContain('Actions');
+    expect(wrapper.find('.members-panel__edit-weights').exists()).toBe(false);
+
+    // Stays visible when search is opened
+    await wrapper.find('.members-panel__search-button').trigger('click');
+    expect(wrapper.find('.members-panel__select-toggle').exists()).toBe(true);
+
+    // Clicking Actions opens the batch bar at 0 selected with disabled action buttons
+    await wrapper.find('.members-panel__select-toggle').trigger('click');
+    expect(wrapper.find('.member-batch-bar').exists()).toBe(true);
+    expect(wrapper.find('.member-batch-bar__count').text()).toContain('0 selected');
+    expect(wrapper.findAll('.members-panel__checkbox').length).toBe(2);
+    expect(wrapper.find('.members-panel__edit-weights').exists()).toBe(true);
+    expect(wrapper.find('.members-panel__edit-weights').attributes('disabled')).toBeUndefined();
+
+    for (const selector of [
+      '.member-batch-bar__resend',
+      '.member-batch-bar__role',
+      '.member-batch-bar__subgroup',
+      '.member-batch-bar__remove',
+      '.member-batch-bar__more'
+    ]) {
+      const btn = wrapper.find(selector);
+      expect(btn.exists(), `${selector} should be visible at 0 selected`).toBe(true);
+      expect(btn.attributes('disabled'), `${selector} should be disabled at 0 selected`).toBeDefined();
+    }
+
+    // Clicking a disabled action does nothing
+    await wrapper.find('.member-batch-bar__remove').trigger('click');
+    expect(mocks.openModal).not.toHaveBeenCalled();
+
+    // Selecting an accepted member switches to count, reveals direct actions, and hides More + Edit vote weights
+    await wrapper.findAll('.members-panel__prepend')[0].trigger('click');
+    expect(wrapper.find('.member-batch-bar__count').text()).toContain('1 selected');
+    expect(wrapper.find('.member-batch-bar__remove').attributes('disabled')).toBeUndefined();
+    expect(wrapper.find('.member-batch-bar__role').attributes('disabled')).toBeUndefined();
+    expect(wrapper.find('.member-batch-bar__set-title').attributes('disabled')).toBeUndefined();
+    expect(wrapper.find('.member-batch-bar__make-delegate').attributes('disabled')).toBeUndefined();
+    expect(wrapper.find('.member-batch-bar__more').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__resend').exists()).toBe(false);
+    expect(wrapper.find('.members-panel__edit-weights').exists()).toBe(false);
+  });
+
+  it('only previews actions a regular member can perform when Actions is clicked', async () => {
+    const group = makeGroup({ adminsInclude: () => false, moderatorsInclude: () => false, subgroups: () => [] });
+    const selfMembership = makeMembership(group, { id: 101, userId: 1 });
+    const otherMembership = makeMembership(group, { id: 102, userId: 2, inviterId: 99 });
+    mocks.group = group;
+    mocks.membershipsById = { 101: selfMembership, 102: otherMembership };
+    mocks.pageIds = [101, 102];
+    mocks.total = 2;
+
+    wrapper = mount(GroupMembersPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    await wrapper.find('.members-panel__select-toggle').trigger('click');
+    expect(wrapper.find('.member-batch-bar__count').text()).toContain('0 selected');
+    expect(wrapper.find('.member-batch-bar__set-title').attributes('disabled')).toBeDefined();
+    expect(wrapper.find('.member-batch-bar__remove').attributes('disabled')).toBeDefined();
+    expect(wrapper.find('.member-batch-bar__role').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__delegate').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__subgroup').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__notification-history').exists()).toBe(false);
+    expect(wrapper.find('.member-batch-bar__resend').exists()).toBe(false);
+  });
+
+  it('edits and saves vote weights inline and displays non-default weight chips', async () => {
+    const group = makeGroup();
+    const m1 = makeMembership(group, { id: 101, weight: '1' });
+    const m2 = makeMembership(group, { id: 102, weight: '2.5' });
+    mocks.group = group;
+    mocks.membershipsById = { 101: m1, 102: m2 };
+    mocks.pageIds = [101, 102];
+    mocks.total = 2;
+
+    wrapper = mount(GroupMembersPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    // Non-default weight shows as a chip in normal view; default weight 1 does not
+    const rows = wrapper.findAll('.members-panel__member');
+    expect(rows[0].find('.members-panel__weight-chip').exists()).toBe(false);
+    expect(rows[1].find('.members-panel__weight-chip').text()).toContain('Vote weight 2.5');
+
+    // Clicking Actions -> Edit vote weights enters weight mode via query param
+    await wrapper.find('.members-panel__select-toggle').trigger('click');
+    await wrapper.find('.members-panel__edit-weights').trigger('click');
+    expect(mocks.routerReplace).toHaveBeenCalledWith({ query: { mode: 'weights' } });
+
+    wrapper.unmount();
+    mocks.route.query = { mode: 'weights' };
+    wrapper = mount(GroupMembersPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    expect(wrapper.find('.members-panel__weights-banner').exists()).toBe(true);
+    expect(wrapper.find('.members-panel__select-toggle').exists()).toBe(false);
+    expect(wrapper.find('.members-panel__prepend').exists()).toBe(false);
+    expect(wrapper.find('.members-panel__member.v-list-item--link').exists()).toBe(false);
+
+    const inputs = wrapper.findAll('.members-panel__weight-input input');
+    expect(inputs.length).toBe(2);
+    expect(inputs[0].element.value).toBe('1');
+    expect(inputs[1].element.value).toBe('2.5');
+    expect(wrapper.find('.members-panel__weights-save').attributes('disabled')).toBeDefined();
+
+    await inputs[0].setValue('3');
+    expect(wrapper.find('.members-panel__weights-save').attributes('disabled')).toBeUndefined();
+
+    await wrapper.find('.members-panel__weights-save').trigger('click');
+    await flushPromises();
+    expect(mocks.remotePatch).toHaveBeenCalledWith('memberships/set_weights', {
+      group_id: 10,
+      weights: { '101': '3' }
+    });
+    expect(mocks.flashSuccess).toHaveBeenCalledWith('poll_common_form.vote_weights_updated');
+
+    await wrapper.find('.members-panel__weights-cancel').trigger('click');
+    expect(mocks.routerReplace).toHaveBeenLastCalledWith({ query: {} });
   });
 });
 

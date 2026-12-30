@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: bbae82e08560a8e9
   group-admin: a012b9ab2760c402
-  moderator: ac4cc44391a1ef89
+  moderator: dde65184a32e4d36
   member: 1c8f96c6934f3ef6
   thread-admin: 29a9fd7d6b561787
   guest: '063913991b25d0f7'
   comparing-roles: d75cd8c98b709bff
-  changing-roles: 955db8c9b65dfad8
+  changing-roles: 8f7a366797743bc2
 title: Roles
 title_source: c25337055464f8d3
 title_generated: c25337055464f8d3
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Los admins del grupo también tienen todas las capacidades de moderador y de adm
 
 Los moderadores se encargan de la facilitación y la moderación diarias en todo el grupo. Tienen acceso de **admin del hilo** en cada hilo y encuesta del grupo, y siempre pueden iniciar discusiones y encuestas, notificar a todo el grupo, invitar a invitados (cuando el plan del grupo admite invitados), crear etiquetas al etiquetar elementos y crear, editar, ocultar o eliminar plantillas personalizadas de discusión y encuesta, incluso cuando esos permisos están desactivados para los miembros.
 
-Los moderadores no pueden editar la configuración del grupo, la privacidad, los permisos, los roles, las suscripciones, los votantes delegados, los pesos del voto ni las integraciones de chat; ver las direcciones de correo electrónico de los miembros; reenviar invitaciones pendientes ni ver el historial de entrega de invitaciones; exportar ni eliminar el grupo; reordenar plantillas ni ocultar las plantillas de encuesta predeterminadas integradas; ni renombrar, cambiar de color, combinar o eliminar etiquetas de categoría. Tampoco pueden crear subgrupos a menos que esté activada la opción [Los miembros pueden crear subgrupos](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), y los moderadores del grupo principal no tienen acceso elevado en los subgrupos.
+Los moderadores no pueden editar la configuración del grupo, la privacidad, los permisos, los roles, las suscripciones, los votantes delegados, los pesos del voto ni las integraciones de chat; ver las direcciones de correo electrónico de los miembros; reenviar invitaciones pendientes; exportar ni eliminar el grupo; reordenar plantillas ni ocultar las plantillas de encuesta predeterminadas integradas; ni renombrar, cambiar de color, combinar o eliminar etiquetas de categoría. Tampoco pueden crear subgrupos a menos que esté activada la opción [Los miembros pueden crear subgrupos](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), y los moderadores del grupo principal no tienen acceso elevado en los subgrupos.
 
 Los moderadores pueden descartar, restaurar o eliminar permanentemente cualquier comentario en un hilo desbloqueado. Solo pueden editar el comentario de otra persona cuando está activada la opción [Los admins pueden editar los comentarios de los miembros](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
@@ -100,6 +102,6 @@ Los invitados no se convierten en miembros del grupo, no pueden ver otros hilos 
 
 ## Cambiar el rol de un miembro
 
-Para cambiar el rol de alguien, abre la pestaña **Integrantes** en la página del grupo, selecciona uno o más miembros haciendo clic en sus avatares y elige **Rol → Admin**, **Moderador** o **Miembro**. Un grupo debe mantener al menos un admin del grupo.
+Para cambiar el rol de alguien, abre la pestaña **Integrantes** en la página del grupo, selecciona **Acciones** (o haz clic en los avatares de los miembros), elige uno o más miembros y selecciona **Rol → Admin**, **Moderador** o **Miembro**. Un grupo debe mantener al menos un admin del grupo.
 
-Los admins del grupo y los moderadores también pueden seleccionar su propio avatar y abrir **Rol** para pasar a un rol inferior. En un subgrupo no secreto, un admin del grupo principal que se une al subgrupo puede seleccionar su propio avatar y elegir **Rol → Admin** para convertirse en admin del subgrupo.
+Los admins del grupo y los moderadores también pueden seleccionarse a sí mismos y abrir **Rol** para pasar a un rol inferior. En un subgrupo no secreto, un admin del grupo principal que se une al subgrupo puede seleccionarse a sí mismo y elegir **Rol → Admin** para convertirse en admin del subgrupo.

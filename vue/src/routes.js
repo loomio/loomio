@@ -21,7 +21,6 @@ const PollsPanel = () => import('./components/panels/polls_panel.vue');
 const CalendarPanel = () => import('./components/panels/calendar_panel.vue');
 const GroupEmailsPanel = () => import('./components/group/emails_panel');
 const MembersPanel = () => import('./components/group/members_panel');
-const MemberWeightsPage = () => import('./components/group/member_weights_page.vue');
 const GroupTagsPanel = () => import('./components/group/tags_panel');
 const FilesPanel = () => import('./components/panels/files_panel.vue');
 const GroupSettingsPanel = () => import('./components/group/settings_panel.vue');
@@ -53,7 +52,10 @@ const groupPageChildren = [
   {path: 'emails', component: GroupEmailsPanel, meta: {noScroll: true}},
   {path: 'polls', component: PollsPanel, meta: {noScroll: true}},
   {path: 'calendar', component: CalendarPanel, meta: {noScroll: true}},
-  {path: 'members/weights', component: MemberWeightsPage},
+  {
+    path: 'members/weights',
+    redirect: to => ({ path: to.path.replace(/\/weights$/, ''), query: { ...to.query, mode: 'weights' } })
+  },
   {path: 'members', component: MembersPanel, meta: {noScroll: true}},
   {path: 'membership_requests', component: MembershipRequestsPanel, meta: {noScroll: true}},
   {path: 'files', component: FilesPanel, meta: {noScroll: true}},

@@ -1,6 +1,6 @@
 ---
 title: スレッドの使い方
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: 0bcb189d028248a4
@@ -35,7 +35,7 @@ generated:
   invite-people: 2d41f8db28d39218
   seen-by: 8fe681d253db7ed2
   notified: 307e1a84b8c040c3
-  actions: 36f212d5f86e6512
+  actions: cc8c8c56b0d9f300
   print: ded472530e395a6d
   markdown: ff651098b9b25caa
   thread-settings-and-display: dc4a330b00f56446
@@ -178,7 +178,7 @@ needs_review:
 
 ## 操作
 
-右側のサイドバーには、スレッド全体に対する操作が一覧表示されます。また、どの**スレッド**一覧からでも、スレッドの作成者のアバター（またはアンケートアイコン）を選択するとチェックボックスと一括操作ツールバーが表示され、1つ以上のスレッドをまとめて操作できます。ページ上のすべてのスレッドを選択すると、現在のフィルターに一致するすべてのスレッドに選択範囲を広げることができ、ほとんどの操作では確認メッセージに**元に戻す**ボタンが表示されます。
+右側のサイドバーには、スレッド全体に対する操作が一覧表示されます。また、どの**スレッド**一覧からでも、一覧の上にある**操作**を選択する（またはスレッドの作成者のアバターやアンケートアイコンを選択する）とチェックボックスと一括操作ツールバーが表示され、1つ以上のスレッドをまとめて操作できます。ページ上のすべてのスレッドを選択すると、現在のフィルターに一致するすべてのスレッドに選択範囲を広げることができ、ほとんどの操作では確認メッセージに**元に戻す**ボタンが表示されます。
 
 表示される操作は役割と権限によって異なります。グループ管理者、モデレーター、スレッド管理者はスレッドを管理でき、メンバーが編集やタグ付けを行える範囲はグループの設定によって決まります。[グループの役割](/en/user_manual/groups/roles)と[グループの権限](/en/user_manual/groups/settings/permissions)を参照してください。
 

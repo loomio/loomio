@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: 566ce8dda668a638
-  set-members-vote-weights: 2a3d29ebb9840017
+  set-members-vote-weights: 8bd2b5e12c62cc9a
   use-weighted-voting-in-a-poll: 3ef6a6c6f756931c
   results: f42cf4ba1a8fe022
 generated:
   introduction: 9c9f0746e90be4a7
-  set-members-vote-weights: '0726764038fe5708'
+  set-members-vote-weights: 2eca4b72066ecd71
   use-weighted-voting-in-a-poll: d9eeac9c55012258
   results: 1703fe99fb12e1f4
 title: Vot ponderat
 title_source: 0b971991dfcacbab
 title_generated: d4742e98ab7f8a0d
-source_revision: cbf9a406fad0f7171cbff35e17f0f78e043a2184
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/polls/weighted_voting/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-26'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -33,7 +33,7 @@ El vot ponderat permet que alguns vots comptin més que d'altres assignant un pe
 
 ## Estableix el pes del vot dels membres
 
-Un admin del grup pot obrir la pàgina **Membres** del grup i seleccionar **Edita el pes dels vots**. Introdueix els pesos (`0` o més, amb un màxim de tres decimals) i selecciona **Desa el pes dels vots**. Pots cercar per nom o correu electrònic per trobar algú, o seleccionar **Estableix tots els pesos dels vots** per donar el mateix pes a tots els membres.
+Un admin del grup pot obrir la pestanya **Membres** del grup, seleccionar **Accions** i triar **Edita el pes dels vots**. Introdueix els pesos (`0` o més, amb un màxim de tres decimals) al costat de cada membre i selecciona **Desa el pes dels vots**. Pots cercar per nom o correu electrònic per trobar algú, o seleccionar **Estableix tots els pesos dels vots** per establir el pes del vot per defecte per a tothom al grup.
 
 ![Pesos dels vots dels membres del grup](member-weights.png)
 

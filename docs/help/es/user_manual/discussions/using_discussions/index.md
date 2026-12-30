@@ -1,6 +1,6 @@
 ---
 title: Usar los hilos
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: 0bcb189d028248a4
@@ -35,7 +35,7 @@ generated:
   invite-people: 4cd76eec4db5848f
   seen-by: 9c894282a0cd37e9
   notified: ad9d0a20b38b7aa6
-  actions: b9c70053d16890b2
+  actions: 7ad0e8569da60411
   print: f37645ed1abbd545
   markdown: d35cdf7e6452259f
   thread-settings-and-display: 79e6b7785a8826db
@@ -182,7 +182,7 @@ Establece un número máximo de caracteres por comentario para que las respuesta
 
 ## Acciones
 
-La barra lateral derecha muestra las acciones para todo el hilo. También puedes actuar sobre uno o más hilos desde cualquier lista de **Hilos** seleccionando el avatar del autor del hilo (o el icono de la encuesta) para mostrar las casillas de verificación y la barra de herramientas de acciones por lotes. Al seleccionar todos los hilos de la página puedes ampliar la selección a todos los hilos que coincidan con los filtros actuales, y la mayoría de las acciones ofrecen un botón **Deshacer** en el mensaje de confirmación.
+La barra lateral derecha muestra las acciones para todo el hilo. También puedes actuar sobre uno o más hilos desde cualquier lista de **Hilos** seleccionando **Acciones** encima de la lista (o seleccionando el avatar del autor de un hilo o el icono de la encuesta) para mostrar las casillas de verificación y la barra de herramientas de acciones por lotes. Al seleccionar todos los hilos de la página puedes ampliar la selección a todos los hilos que coincidan con los filtros actuales, y la mayoría de las acciones ofrecen un botón **Deshacer** en el mensaje de confirmación.
 
 Las acciones que ves dependen de tu rol y tus permisos. Los admins del grupo, los moderadores y los admins del hilo pueden gestionar los hilos, y la configuración del grupo controla qué pueden editar o etiquetar los miembros. Consulta [Roles del grupo](/en/user_manual/groups/roles) y [Permisos del grupo](/en/user_manual/groups/settings/permissions).
 

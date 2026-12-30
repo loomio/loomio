@@ -2,27 +2,29 @@
 sections:
   introduction: b6d629c0efab9558
   group-admin: 0b970a093d95bb70
-  moderator: 8bc5f0fdae73b434
+  moderator: a09bae09a70e439a
   member: 174ae139773e17fb
   thread-admin: 42e588cfeaf9772b
   guest: b8651460ac9a5dc3
   comparing-roles: 39d7af57bcb956a7
-  changing-roles: 803ccdf843654652
+  changing-roles: 312b5c692e5bf121
 generated:
   introduction: 5920325334c606d1
   group-admin: abd8d1afb088af21
-  moderator: b07358ef7637bfcf
+  moderator: 20baf7f074769700
   member: 325a865aa0965563
   thread-admin: ad16febe22a8327d
   guest: 0c7e1991ab55c702
   comparing-roles: 8ee6095497e97693
-  changing-roles: 7fc26cba0caf024b
+  changing-roles: 545d7685a5c9277f
 title: Vaidmenys
 title_source: c25337055464f8d3
 title_generated: 0311ec186f7d1b6d
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
+source_file: docs/help/en/user_manual/groups/roles/index.md
 ---
 
 <!-- translation-section: introduction -->
@@ -47,7 +49,7 @@ Grupės administratoriai taip pat turi visas moderatoriaus ir gijos administrato
 
 Moderatoriai atlieka kasdienį diskusijų vedimą ir moderavimą visoje grupėje. Jie turi **gijos administratoriaus** prieigą prie kiekvienos grupės gijos ir apklausos bei visada gali pradėti diskusijas ir apklausas, pranešti visiems grupės nariams, kviesti svečius (kai grupės planas palaiko svečius), kurti žymas žymint elementus ir kurti, redaguoti, slėpti ar ištrinti pasirinktinius diskusijų ir apklausų šablonus – net tada, kai šie leidimai nariams yra išjungti.
 
-Moderatoriai negali redaguoti grupės nustatymų, privatumo, leidimų, vaidmenų, prenumeratų, deleguotų balsuotojų, balsų svorių ar pokalbių integracijų; matyti narių el. pašto adresų; pakartotinai siųsti laukiančių kvietimų ar matyti kvietimų pristatymo istorijos; eksportuoti ar ištrinti grupės; keisti šablonų tvarkos ar slėpti integruotų numatytųjų apklausų šablonų; taip pat pervardyti, pakeisti spalvos, sujungti ar ištrinti kategorijų žymų. Moderatoriai taip pat negali kurti pogrupių, nebent įjungtas nustatymas [Nariai gali kurti pogrupius](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), o pagrindinės grupės moderatoriai neturi išplėstinių teisių pogrupiuose.
+Moderatoriai negali redaguoti grupės nustatymų, privatumo, leidimų, vaidmenų, prenumeratų, deleguotų balsuotojų, balsų svorių ar pokalbių integracijų; matyti narių el. pašto adresų; pakartotinai siųsti laukiančių kvietimų; eksportuoti ar ištrinti grupės; keisti šablonų tvarkos ar slėpti integruotų numatytųjų apklausų šablonų; taip pat pervardyti, pakeisti spalvos, sujungti ar ištrinti kategorijų žymų. Moderatoriai taip pat negali kurti pogrupių, nebent įjungtas nustatymas [Nariai gali kurti pogrupius](/en/user_manual/groups/settings/permissions#members-can-create-subgroups), o pagrindinės grupės moderatoriai neturi išplėstinių teisių pogrupiuose.
 
 Moderatoriai gali pašalinti, atkurti arba visam laikui ištrinti bet kurį komentarą neužrakintoje gijoje. Kito asmens komentarą jie gali redaguoti tik tada, kai įjungtas nustatymas [Administratoriai gali redaguoti narių komentarus](/en/user_manual/groups/settings/permissions#admins-can-edit-members-comments).
 
@@ -100,6 +102,6 @@ Svečiai netampa grupės nariais, negali matyti kitų privačių gijų ar grupė
 
 ## Nario vaidmens keitimas
 
-Norėdamas pakeisti kieno nors vaidmenį, atidaryk skirtuką **Nariai** grupės puslapyje, pasirink vieną ar kelis narius spustelėdamas jų avatarus ir pasirink **Vaidmuo → Administratorius**, **Moderatorius** arba **Narys**. Grupėje turi likti bent vienas grupės administratorius.
+Jei nori pakeisti kieno nors vaidmenį, atidaryk skirtuką **Nariai** grupės puslapyje, pasirink **Veiksmai** (arba spustelėk narių avatarus), pažymėk vieną ar kelis narius ir pasirink **Vaidmuo → Administratorius**, **Moderatorius** arba **Narys**. Grupėje turi likti bent vienas grupės administratorius.
 
-Grupės administratoriai ir moderatoriai taip pat gali pasirinkti savo avatarą ir atidaryti **Vaidmuo**, kad pasirinktų žemesnį vaidmenį. Neslaptame pogrupyje prie pogrupio prisijungęs pagrindinės grupės administratorius gali pasirinkti savo avatarą ir pasirinkti **Vaidmuo → Administratorius**, kad taptų pogrupio administratoriumi.
+Grupės administratoriai ir moderatoriai taip pat gali pasirinkti save ir atidaryti **Vaidmuo**, kad pereitų į žemesnį vaidmenį. Neslaptame pogrupyje prie pogrupio prisijungęs pagrindinės grupės administratorius gali pasirinkti save ir pasirinkti **Vaidmuo → Administratorius**, kad taptų pogrupio administratoriumi.

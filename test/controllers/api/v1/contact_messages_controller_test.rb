@@ -105,7 +105,8 @@ class Api::V1::ContactMessagesControllerTest < ActionController::TestCase
   def mail_args(**details)
     [
       @message[:name], @message[:email], @message[:subject], @message[:message],
-      { site: ENV["CANONICAL_HOST"], form_type: "Support" }.merge(details)
+      { site: ENV["CANONICAL_HOST"], form_type: "Support" }.merge(details),
+      []
     ]
   end
 end

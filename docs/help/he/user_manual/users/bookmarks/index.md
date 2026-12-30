@@ -1,20 +1,20 @@
 ---
 title: סימניות
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: ffd570a15a67b45e
   save-a-bookmark: cf7461244b96010b
   view-your-bookmarks: e43dbb81ea520437
-  remove-a-bookmark: adee5fce62e1b4f2
+  remove-a-bookmark: aa4f9997dba65736
 title_source: 96316f0f6404dbe1
 title_generated: 37b18d9b8c7eac6c
 ---
@@ -55,6 +55,6 @@ title_generated: 37b18d9b8c7eac6c
 
 ## הסרת סימניה
 
-בדף הסימניות, יש לבחור בסמל שלצד סימניה אחת או יותר (או להשתמש בכפתור הבחירה שמעל הרשימה) ולבחור **הסרה**. ניתן לבחור **ביטול פעולה** בבאנר האישור כדי לשחזר סימניות שהוסרו. ניתן גם לפתוח את תפריט הפעולות של פריט שנשמר בסימניות ולבחור **הסר סימניה**.
+בדף הסימניות, יש לבחור **פעולות** מעל הרשימה (או לבחור בסמל שלצד סימניה אחת או יותר) ולבחור **הסרה**. ניתן לבחור **ביטול פעולה** בבאנר האישור כדי לשחזר סימניות שהוסרו. ניתן גם לפתוח את תפריט הפעולות של פריט שנשמר בסימניות ולבחור **הסר סימניה**.
 
 הסרת סימניה משפיעה רק על הרשימה האישית. ניתן לשמור את הפריט שוב בהמשך.

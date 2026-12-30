@@ -1,6 +1,6 @@
 ---
 title: Como usar as discussões
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/discussions/using_discussions/index.md
 translated:
   provider: codex/gemini-4-neon-low
@@ -16,7 +16,7 @@ sections:
   invite-people: 4759f5db4b8b6c31
   seen-by: 00fa6c0e7b7ebb35
   notified: cdfc025813eb6d6b
-  actions: e586c70e5dc00367
+  actions: d485dae0586c632d
   print: f6630386810b976f
   markdown: e253021cb31612fb
   thread-settings-and-display: 0bcb189d028248a4
@@ -35,7 +35,7 @@ generated:
   invite-people: afc462e6dca01fe5
   seen-by: ed396dca5f696151
   notified: dbe006404d0c4638
-  actions: 792a18773adef0b2
+  actions: fe9a1d13f80243a9
   print: 25e2d4c79c0ce60b
   markdown: 8cd43af860c820c4
   thread-settings-and-display: 107099c80808d1c3
@@ -178,7 +178,7 @@ Defina um número máximo de caracteres por comentário para manter as respostas
 
 ## Ações
 
-A barra lateral direita lista ações para a conversa inteira. Você também pode agir em uma ou mais conversas em qualquer lista **Conversas** selecionando o avatar da pessoa autora da conversa (ou o ícone de enquete) para exibir caixas de seleção e a barra de ferramentas de ações em lote. Selecionar todas as conversas da página permite estender a seleção a todas as conversas correspondentes aos filtros atuais, e a maioria das ações oferece um botão **Desfazer** na mensagem de confirmação.
+A barra lateral direita lista ações para a conversa inteira. Você também pode agir em uma ou mais conversas em qualquer lista **Conversas** selecionando **Ações** acima da lista (ou selecionando o avatar da pessoa autora da conversa ou o ícone de enquete) para exibir caixas de seleção e a barra de ferramentas de ações em lote. Selecionar todas as conversas da página permite estender a seleção a todas as conversas correspondentes aos filtros atuais, e a maioria das ações oferece um botão **Desfazer** na mensagem de confirmação.
 
 As ações que você vê dependem da sua função e das suas permissões. Admins do grupo, moderadores e admins da conversa podem gerenciar conversas, e as configurações do grupo controlam o que os membros podem editar ou marcar com tags. Consulte [Funções do grupo](/en/user_manual/groups/roles) e [Permissões do grupo](/en/user_manual/groups/settings/permissions).
 

@@ -436,15 +436,15 @@ watch(() => route.params.key, refresh);
 <template lang="pug">
 div.discussions-panel(v-if="isAggregate || group")
   .list-toolbar.d-flex.align-center.flex-wrap.ga-2.pb-3(
-    :class="{ 'list-toolbar--selecting': selecting, 'list-toolbar--aligned': !selecting && isLoggedIn && !isSearching && !searchOpen && topics.length }"
+    :class="{ 'list-toolbar--selecting': selecting }"
   )
     .list-toolbar__batch(v-show="selecting" ref="batchBarTarget")
     template(v-if="!selecting")
-      batch-select-button.discussions-panel__select-toggle(
-        v-if="isLoggedIn && !isSearching && !searchOpen && topics.length"
-        @click="selecting = true"
-      )
       .list-toolbar__controls.d-flex.align-center.flex-wrap.ga-2.flex-grow-1
+        batch-select-button.discussions-panel__select-toggle(
+          v-if="isLoggedIn && !isSearching && !searchOpen && topics.length"
+          @click="selecting = true"
+        )
         subgroups-filter-menu(v-if="group" :group="group" :selected="subgroupsFilter" @select="selectSubgroups")
         v-menu(v-if="!isSearching")
           template(v-slot:activator="{ props }")

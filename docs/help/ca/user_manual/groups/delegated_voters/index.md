@@ -1,16 +1,16 @@
 ---
 sections:
-  introduction: 8112fb2a271c7dd6
+  introduction: f3af3d8c76e44eda
 generated:
-  introduction: 79302518a8c40cc1
+  introduction: 5d8e62fe095c27b0
 title: Votants delegats
 title_source: 71bebf9802e7d67d
 title_generated: aa45ab02633c6e4c
-source_revision: d93e440de695331315771f8508cf917397c142e9
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/delegated_voters/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-19'
+  'on': '2026-12-30'
 ---
 
 <!-- translation-section: introduction -->
@@ -21,7 +21,7 @@ Fes servir delegats quan tothom d'un grup hagi de compartir el mateix espai de d
 
 Fes servir un subgrup privat si aquests membres també necessiten discussions, fitxers o una llista de membres que els altres membres no hagin de veure.
 
-Només un admin del grup pot assignar o revocar la condició de delegat. A la pestanya **Membres** de la pàgina del teu grup, selecciona un o més membres fent clic als seus avatars i després tria **Fes delegat** (o **Treu delegat** per retirar-los aquesta condició).
+Només un admin del grup pot assignar o revocar la condició de delegat. A la pestanya **Membres** de la pàgina del teu grup, selecciona **Accions** (o selecciona els avatars dels membres), tria un o més membres i selecciona **Fes delegat** (o **Treu delegat** per retirar-los aquesta condició).
 
 ![Acció Fes delegat a la barra d'eines de selecció de membres](member_make_delegate.png)
 

@@ -1,40 +1,38 @@
 ---
 title: Leden uitnodigen en beheren
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/groups/member_management/index.md
 translated:
   provider: codex/gemini-4-neon-low
   'on': '2026-12-30'
 sections:
-  introduction: d684b4e01211a1a1
-  removing-members: ea94fe3e71268e1d
+  introduction: 3446f1f8a66a1e56
+  removing-members: f6c2ce5649b85b32
   leaving-group: c4c0a65af228ad0b
-  set-title: 6b374ac3ef177f32
+  set-title: 0cc44d359a57c017
   member-email-addresses: 0e800419a7bdacc6
   send-invitations-via-email: 904c499356067344
   invite-many-at-once: b16b041c438139ef
   invite-people-to-subgroups: 6c2ac41cc7ac721d
   share-a-link-to-your-group: 3206f1085da2d300
   request-to-join-group: f168a33680677781
-  review-membership-requests: 650a1702c2f36a58
-  managing-invitations: 144f5ae0beb7f29b
-  invitation-notification-history: 653e004e90fc7151
+  review-membership-requests: 33d027a836ead642
+  managing-invitations: 9466ce4929cd0f08
   re-send-invitations: 340ee726e7700efa
   cancelling-invitations: 2df37a364dfeaf72
 generated:
-  introduction: d1ded3c85fbeeeaf
-  removing-members: dc21633ec72076bc
+  introduction: 6c492434687708a9
+  removing-members: 3bf073f34707e8a8
   leaving-group: 24a6a865fc952134
-  set-title: 9b2454eff3940b6b
+  set-title: b3f8229abb52f179
   member-email-addresses: e3c4cc1175f9cf84
   send-invitations-via-email: 98c0e35d98ddaac1
   invite-many-at-once: 6c2bf1febc985c1c
   invite-people-to-subgroups: a80b83dfbcece745
   share-a-link-to-your-group: 6c4ae5a0dcf930f8
   request-to-join-group: 641cef5acf341371
-  review-membership-requests: 6548697eaca7f639
-  managing-invitations: edccc4ee7c6c7442
-  invitation-notification-history: dc7a951ac46ca4b2
+  review-membership-requests: ca462eb71f8b063e
+  managing-invitations: e4472524b4e475e3
   re-send-invitations: 27fddb82fe3934a4
   cancelling-invitations: d3d2c9a84e007a46
 title_source: cd83b406c47bdccf
@@ -50,9 +48,9 @@ Op het tabblad **Leden** op je groepspagina kun je de ledenlijst bekijken en doo
 - **[Groepsrollen](/en/user_manual/groups/roles):** Selecteer een of meer leden op het tabblad **Leden** en gebruik **Rol** om **Admin**, **Moderator** of **Lid** toe te wijzen, en vergelijk wat elke rol kan doen.
 - **[Groepsrechten](/en/user_manual/groups/settings/permissions):** Bepaal wie leden kan uitnodigen, lidmaatschapsverzoeken kan beoordelen en groepsinhoud kan maken of beheren.
 - **[Gedelegeerde kiezers](/en/user_manual/groups/delegated_voters):** Markeer leden als gedelegeerde zodat ze kunnen worden uitgenodigd als kiezersgroep.
-- **[Gewogen stemmen](/en/user_manual/polls/weighted_voting):** Gebruik **Stemgewichten bewerken** om standaard stemgewichten voor leden in te stellen.
+- **[Gewogen stemmen](/en/user_manual/polls/weighted_voting):** Selecteer **Acties** en vervolgens **Stemgewichten bewerken** om standaard stemgewichten voor leden in te stellen.
 
-Klik op de rij van een lid op het tabblad **Leden** om hun profiel te bekijken, of selecteer hun avatar om selectievakjes en de actiebalk weer te geven. Je kunt een actie uitvoeren voor één persoon, meerdere personen selecteren of een selectie van een volledige pagina uitbreiden naar alle overeenkomende leden onder de huidige filters. Wijzigingen in rol, titel en gedelegeerde bevatten een knop **Ongedaan maken** in de bevestigingsbalk.
+Klik op de rij van een lid op het tabblad **Leden** om hun profiel te bekijken. Selecteer **Acties** boven de lijst (of selecteer de avatar van een lid) om selectievakjes en de actiebalk weer te geven. Je kunt een actie uitvoeren voor één persoon, meerdere personen selecteren of een selectie van een volledige pagina uitbreiden naar alle overeenkomende leden onder de huidige filters. Wijzigingen in rol, titel en gedelegeerde bevatten een knop **Ongedaan maken** in de bevestigingsbalk.
 
 ![Werkbalk voor ledenselectie op de ledenpagina van All Hands Sailing Club](member_management.png)
 
@@ -109,7 +107,7 @@ Kies onder [Groepsprivacy](/en/user_manual/groups/settings/privacy#how-people-jo
 
 ### Lidmaatschapsverzoeken beoordelen
 
-Groepsadmins — en moderators of leden die hiervoor toestemming hebben onder [Wie kan leden uitnodigen en verzoeken goedkeuren](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — kunnen verzoeken beoordelen onder **Lidmaatschapsverzoeken** op het tabblad **Leden**. Selecteer een of meer openstaande verzoeken om de actiebalk te openen (of gebruik de selectieknop boven de lijst).
+Groepsadmins — en moderators of leden die hiervoor toestemming hebben onder [Wie kan leden uitnodigen en verzoeken goedkeuren](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) — kunnen verzoeken beoordelen onder **Lidmaatschapsverzoeken** op het tabblad **Leden**. Selecteer **Acties** boven de lijst (of selecteer een of meer openstaande verzoeken) om de actiebalk te openen.
 
 ![Paneel met lidmaatschapsverzoeken met de werkbalk Goedkeuren, Afwijzen en Negeer gemarkeerd](group_review_request_to_join.png)
 
@@ -123,17 +121,11 @@ Vanuit de werkbalk kun je:
 
 ## Uitnodigingen beheren
 
-Open het filtermenu op het tabblad **Leden** en selecteer **Uitnodigingen** om openstaande uitnodigingen te zien. Selecteer een of meer openstaande uitnodigingen door op hun avatars te klikken om ze vanuit de actiebalk te beheren.
+Open het filtermenu op het tabblad **Leden** en selecteer **Uitnodigingen** om openstaande uitnodigingen te zien. Selecteer **Acties** (of klik op een openstaande uitnodiging) om uitnodigingen vanuit de actiebalk te beheren.
 
-![Werkbalk voor openstaande uitnodigingen met opties voor opnieuw versturen, rol, titel, geschiedenis en verwijderen](group_invite_actions.png)
+![Werkbalk voor openstaande uitnodigingen met opties voor opnieuw versturen, rol, titel en verwijderen](group_invite_actions.png)
 
 Je kunt ook al een rol toewijzen of een titel instellen (bijvoorbeeld "Race Officer") voordat iemand de uitnodiging accepteert.
-
-<!-- translation-section: invitation-notification-history -->
-
-### Bezorggeschiedenis van uitnodigingen
-
-Als iemand de uitnodigingsmail niet ontvangt, kan een groepsadmin de bezorgstatus controleren. Selecteer de avatar van die persoon op het tabblad **Leden** en kies **Geschiedenis** om te zien wanneer uitnodigingen zijn verstuurd en of er bezorgproblemen zijn vastgelegd.
 
 <!-- translation-section: re-send-invitations -->
 
@@ -151,7 +143,7 @@ Als je het verkeerde e-mailadres hebt ingevoerd of iemand niet meer wilt uitnodi
 
 ## Titel instellen
 
-De titel van een lid geeft de rol binnen de groep aan of de organisatie die het lid vertegenwoordigt. Selecteer je avatar op het tabblad **Leden** en kies **Titel instellen** om je eigen titel bij te werken. Groepsadmins kunnen een of meer leden selecteren en **Titel instellen** kiezen om titels voor meerdere mensen tegelijk in te stellen of te wissen.
+De titel van een lid geeft de rol binnen de groep aan of de organisatie die het lid vertegenwoordigt. Selecteer op het tabblad **Leden** **Acties** (of je avatar), selecteer jezelf en kies **Titel instellen** om je eigen titel bij te werken. Groepsadmins kunnen een of meer leden selecteren en **Titel instellen** kiezen om titels voor meerdere mensen tegelijk in te stellen of te wissen.
 
 ![Venster Titel instellen met de roltitel van een lid in All Hands Sailing Club](member_set_title_modal.png)
 
@@ -173,7 +165,7 @@ Je kunt op het tabblad **Leden** ook zoeken op e-mailadres om een specifieke per
 
 Groepsadmins kunnen iedereen uit de groep verwijderen. Moderators die toestemming hebben onder [Wie kan leden uitnodigen en verzoeken goedkeuren](/en/user_manual/groups/settings/permissions#who-can-invite-members-and-approve-requests) kunnen ook gewone leden verwijderen en openstaande uitnodigingen annuleren, maar alleen groepsadmins kunnen groepsadmins of moderators verwijderen.
 
-Om een of meer mensen te verwijderen, selecteer je hun avatars op het tabblad **Leden** en kies je **Verwijderen**. In een hoofdgroep met subgroepen kun je ook geaccepteerde leden selecteren en **Toevoegen aan subgroep** kiezen om ze samen aan een subgroep toe te voegen.
+Om een of meer mensen te verwijderen, open je **Acties** (of selecteer je hun avatars) op het tabblad **Leden**, selecteer je de leden en kies je **Verwijderen**. In een hoofdgroep met subgroepen kun je ook geaccepteerde leden selecteren en **Toevoegen aan subgroep** kiezen om ze samen aan een subgroep toe te voegen.
 
 Wanneer iemand uit een groep wordt verwijderd:
 

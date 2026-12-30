@@ -1,20 +1,20 @@
 ---
 title: Kirjanmerkit
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+source_revision: 5afc0e1e6af2d772c11f3fd94efc0a183d7c61af
 source_file: docs/help/en/user_manual/users/bookmarks/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2026-12-30'
 sections:
   introduction: 4526320029ca0268
   save-a-bookmark: ce63e187b8cae1a1
   view-your-bookmarks: c6c849389b587a34
-  remove-a-bookmark: 4d84ee823b4e77f3
+  remove-a-bookmark: d92c24a74fdfd06d
 generated:
   introduction: 5f5ab5a7fe6fb692
   save-a-bookmark: 13f1ab20f3118106
   view-your-bookmarks: eb9c6ae51e9a61c7
-  remove-a-bookmark: 31226e7c01504448
+  remove-a-bookmark: 7369c5de2f5be12e
 title_source: 96316f0f6404dbe1
 title_generated: 63c63432f2567c97
 ---
@@ -55,6 +55,6 @@ Kirjanmerkit-sivulla viimeksi tallentamasi kohteet näkyvät ensimmäisinä. Jok
 
 ## Poista kirjanmerkki
 
-Valitse Kirjanmerkit-sivulla yhden tai useamman kirjanmerkin vieressä oleva kuvake (tai käytä listan yläpuolella olevaa valintapainiketta) ja valitse **Poista**. Voit valita vahvistuspalkissa **Kumoa** palauttaaksesi poistetut kirjanmerkit. Voit myös avata kirjanmerkkiin tallennetun kohteen toimintovalikon ja valita **Poista kirjanmerkki**.
+Valitse Kirjanmerkit-sivulla listan yläpuolelta **Toiminnot** (tai valitse yhden tai useamman kirjanmerkin vieressä oleva kuvake) ja valitse **Poista**. Voit valita vahvistuspalkissa **Kumoa** palauttaaksesi poistetut kirjanmerkit. Voit myös avata kirjanmerkkiin tallennetun kohteen toimintovalikon ja valita **Poista kirjanmerkki**.
 
 Kirjanmerkin poistaminen vaikuttaa vain henkilökohtaiseen listaasi. Voit tallentaa kohteen uudelleen myöhemmin.

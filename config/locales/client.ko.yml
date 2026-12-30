@@ -426,6 +426,7 @@ ko:
       label: 서식
       title: Markdown으로 글 서식을 지정하는 방법을 알아보세요
     people: 사람
+    actions: 작업
   merge_accounts:
     email_may_belong_to_another_account: 이 주소가 다른 계정에 속해 있다면 계정을 통합할 수 있습니다
     modal:
@@ -2617,6 +2618,7 @@ ko:
     accepted: 멤버
     moderators: 모더레이터
     moderator: 모더레이터
+    set_all_vote_weights_for_everyone: "%{group}의 모든 멤버에게 기본 투표 가중치를 설정합니다"
   polls_panel:
     new_poll: 새 투표
     any_type: 모든 유형
