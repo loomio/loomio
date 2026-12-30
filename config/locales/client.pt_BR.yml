@@ -3925,3 +3925,31 @@ pt_BR:
     voter_roll_xlsx_description: Pasta de trabalho com abas de configurações da Enquete e Eleitores aptos para revisão antes da votação no Excel ou Planilhas Google
     voter_roll_csv_description: CSV em texto simples com as configurações da enquete, eleitores aptos e pesos de voto configurados
     manual_link_suffix: no manual do usuário para ver as etapas de verificação
+  help_assistant:
+    title: Bot de ajuda
+    sidebar_title: Bot de ajuda
+    sidebar_subtitle: Pergunte à IA como usar o Loomio
+    unavailable_description: O Bot de ajuda está desativado no momento. Você pode consultar o manual do usuário ou entrar em contato com o suporte.
+    try_asking: Experimente perguntar
+    starter_anonymous_voting: Como configuro a votação anônima?
+    starter_group_roles: O que um admin de grupo pode fazer?
+    starter_invite_people: Como convido pessoas para o meu grupo?
+    starter_notifications: Como altero minhas configurações de notificação por e-mail?
+    sources_heading: Do manual do usuário
+    report_unsatisfactory: Relatar resposta insatisfatória
+    report_sent: Enviado ao suporte do Loomio
+    report_dialog_title: Relatar resposta insatisfatória
+    report_dialog_intro: Isso enviará um e-mail ao suporte do Loomio com os dados da sua conta e a conversa abaixo para ajudarmos você diretamente e melhorarmos o manual.
+    report_preview_from: De
+    report_preview_question: Pergunta
+    report_preview_answer: Resposta do Bot de ajuda
+    report_note_label: Detalhes adicionais (opcional)
+    report_note_placeholder: Conte o que faltou, o que ficou confuso ou com o que precisa de ajuda
+    report_send_button: Enviar ao suporte
+    report_error: Não foi possível enviar o relato agora. Tente novamente.
+    searching_manual: Consultando o manual do usuário...
+    input_label: Sua pergunta
+    input_placeholder: Pergunte como algo funciona no Loomio
+    source_note: As respostas vêm do manual do usuário do Loomio
+    ask_button: Perguntar
+    error_generic: Não foi possível obter uma resposta agora. Tente novamente.

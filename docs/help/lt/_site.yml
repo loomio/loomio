@@ -19,6 +19,7 @@ copy: Kopijuoti
 copy_label: Kopijuoti kodą į iškarpinę
 copied: Nukopijuota
 copy_failed: Nepavyko nukopijuoti
+ask_ai: "Klausti DI"
 machine_translation_notice: "Šis puslapis išverstas automatiškai. Jei koks nors žodis neteisingas ar neaiškus, parašyk į %{email} ir mes jį pataisysime."
 alerts:
   note: Pastaba

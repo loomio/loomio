@@ -206,3 +206,40 @@ document.querySelectorAll("pre > code").forEach((code) => {
     }, 1600);
   });
 });
+
+const searchTrigger = document.querySelector("[data-search-trigger]");
+searchTrigger?.addEventListener("click", () => {
+  const modal = document.querySelector("pagefind-modal");
+  if (typeof modal?.open === "function") {
+    modal.open();
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+    const modal = document.querySelector("pagefind-modal");
+    if (typeof modal?.open === "function") {
+      event.preventDefault();
+      modal.open();
+    }
+  }
+});
+
+// Reveal the sidebar "Ask AI" button for signed-in Loomio users when Help Bot
+// is enabled on the same origin, keeping /docs itself free of embedded AI UI.
+function initAskAiButton() {
+  const link = document.querySelector("[data-ask-ai]");
+  if (!link || typeof window.fetch !== "function") return;
+
+  window.fetch("/api/v1/help_assistant", { credentials: "same-origin" })
+    .then((response) => (response.ok ? response.json() : null))
+    .then((data) => {
+      if (!data || !data.available || !data.signed_in) return;
+
+      link.href = "/help?source=docs";
+      link.hidden = false;
+    })
+    .catch(() => {});
+}
+
+initAskAiButton();

@@ -3879,3 +3879,31 @@ ja:
     voter_roll_xlsx_description: 投票前の確認用に、アンケート設定と投票資格のある投票者のシートに分かれたExcel・Googleスプレッドシート向けブック
     voter_roll_csv_description: アンケート設定、投票資格のある投票者、設定された票の重みを一覧にしたプレーンテキストCSV
     manual_link_suffix: でユーザーマニュアルの確認手順を見る
+  help_assistant:
+    title: ヘルプボット
+    sidebar_title: ヘルプボット
+    sidebar_subtitle: Loomioの使い方をAIに質問
+    unavailable_description: ヘルプボットは現在オフになっています。ユーザーマニュアルを見るか、サポートにお問い合わせください。
+    try_asking: 質問の例
+    starter_anonymous_voting: 匿名投票はどう設定しますか？
+    starter_group_roles: グループ管理者は何ができますか？
+    starter_invite_people: グループに人を招待するにはどうしますか？
+    starter_notifications: メール通知の設定はどう変更しますか？
+    sources_heading: ユーザーマニュアルより
+    report_unsatisfactory: 不十分な回答を報告
+    report_sent: Loomioサポートに送信しました
+    report_dialog_title: 不十分な回答を報告
+    report_dialog_intro: 直接サポートできるよう、またマニュアル改善のため、アカウント情報と以下の会話をLoomioサポートにメールで送信します。
+    report_preview_from: 送信者
+    report_preview_question: 質問
+    report_preview_answer: ヘルプボットの回答
+    report_note_label: 補足（任意）
+    report_note_placeholder: 不足していた情報や分かりにくかった点、お困りのことをお書きください
+    report_send_button: サポートに送信
+    report_error: 現在報告を送信できませんでした。もう一度お試しください。
+    searching_manual: ユーザーマニュアルを確認中...
+    input_label: 質問内容
+    input_placeholder: Loomioの機能の使い方を質問してください
+    source_note: 回答はLoomioユーザーマニュアルに基づいています
+    ask_button: 質問する
+    error_generic: 現在回答を取得できませんでした。もう一度お試しください。

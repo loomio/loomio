@@ -88,6 +88,7 @@ Rails.application.routes.draw do
     end
 
     resources :subscriptions, only: %i[index show edit update]
+    resources :help_questions, only: %i[index]
   end
 
   namespace :api, defaults: {format: :json} do
@@ -497,6 +498,11 @@ Rails.application.routes.draw do
 
       resources :contact_messages, only: :create
 
+      resource :help_assistant, only: [:show], controller: :help_assistant do
+        post :messages
+        post :report
+      end
+
       resources :versions, only: [] do
         get :show, on: :collection
       end
@@ -595,6 +601,7 @@ Rails.application.routes.draw do
   get 'settings/notifications'             => 'application#index', as: :settings_notifications
   get 'settings'                           => 'application#index', as: :settings
   get 'contact'                            => 'application#index', as: :contact
+  get 'help'                               => 'application#index', as: :help
   get 'email_preferences'                  => 'application#index', as: :email_preferences
   get 'apps/registered'                    => 'application#index'
   get 'apps/authorized'                    => 'application#index'

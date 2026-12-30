@@ -3880,3 +3880,31 @@ el:
     voter_roll_xlsx_description: Βιβλίο εργασίας με φύλλα ρυθμίσεων Δημοσκόπησης και δικαιούχων Ψηφοφόρων για έλεγχο πριν την ψηφοφορία σε Excel ή Google Sheets
     voter_roll_csv_description: Απλό αρχείο κειμένου CSV με τις ρυθμίσεις δημοσκόπησης, τους δικαιούχους ψηφοφόρους και τα ορισμένα βάρη ψήφου
     manual_link_suffix: στο εγχειρίδιο χρήσης για τα βήματα επαλήθευσης
+  help_assistant:
+    title: Μποτ βοήθειας
+    sidebar_title: Μποτ βοήθειας
+    sidebar_subtitle: Ρωτήστε την AI πώς να χρησιμοποιείτε το Loomio
+    unavailable_description: Το Μποτ βοήθειας είναι απενεργοποιημένο. Μπορείτε να δείτε το εγχειρίδιο χρήσης ή να επικοινωνήσετε με την υποστήριξη.
+    try_asking: Δοκιμάστε να ρωτήσετε
+    starter_anonymous_voting: Πώς ρυθμίζω ανώνυμη ψηφοφορία;
+    starter_group_roles: Τι μπορεί να κάνει ένας διαχειριστής ομάδας;
+    starter_invite_people: Πώς προσκαλώ άτομα στην ομάδα μου;
+    starter_notifications: Πώς αλλάζω τις ρυθμίσεις ειδοποιήσεων email;
+    sources_heading: Από το εγχειρίδιο χρήσης
+    report_unsatisfactory: Αναφορά μη ικανοποιητικής απάντησης
+    report_sent: Εστάλη στην υποστήριξη του Loomio
+    report_dialog_title: Αναφορά μη ικανοποιητικής απάντησης
+    report_dialog_intro: Θα σταλεί email στην υποστήριξη του Loomio με τα στοιχεία του λογαριασμού σας και την παρακάτω συνομιλία, ώστε να σας βοηθήσουμε άμεσα και να βελτιώσουμε το εγχειρίδιο.
+    report_preview_from: Από
+    report_preview_question: Ερώτηση
+    report_preview_answer: Απάντηση Μποτ βοήθειας
+    report_note_label: Επιπλέον λεπτομέρειες (προαιρετικό)
+    report_note_placeholder: Πείτε μας τι έλειπε, τι δεν ήταν σαφές ή με τι χρειάζεστε βοήθεια
+    report_send_button: Αποστολή στην υποστήριξη
+    report_error: Δεν ήταν δυνατή η αποστολή της αναφοράς αυτή τη στιγμή. Δοκιμάστε ξανά.
+    searching_manual: Έλεγχος του εγχειριδίου χρήσης...
+    input_label: Η ερώτησή σας
+    input_placeholder: Ρωτήστε πώς λειτουργεί κάτι στο Loomio
+    source_note: Οι απαντήσεις προέρχονται από το εγχειρίδιο χρήσης του Loomio
+    ask_button: Ρωτήστε
+    error_generic: Δεν ήταν δυνατή η λήψη απάντησης αυτή τη στιγμή. Δοκιμάστε ξανά.

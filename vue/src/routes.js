@@ -34,6 +34,7 @@ const GroupSettingsExportPage = () => import('./components/group/settings/export
 const MembershipRequestsPanel = () => import('./components/group/requests_panel');
 const StartGroupPage = () => import('./components/start_group/page');
 const ContactPage = () => import('./components/contact/page');
+const HelpPage = () => import('./components/help/page.vue');
 const EmailSettingsPage = () => import('./components/email_settings/page');
 const DiscussionFormPage = () => import('./components/discussion/form_page');
 const DiscussionTemplateFormPage = () => import('./components/discussion_template/form_page');
@@ -131,6 +132,7 @@ const router = createRouter({
     {path: '/settings/notifications', component: EmailSettingsPage},
     {path: '/settings/passkeys', component: PasskeysPage},
     {path: '/contact', component: ContactPage},
+    {path: '/help', component: HelpPage},
     {path: '/email_preferences', redirect: to => ({ path: '/settings/notifications', query: to.query })},
     {path: '/p/:key/edit', component: PollFormPage },
     {path: '/p/:key/votes', component: PollVotesPage },

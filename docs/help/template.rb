@@ -4,6 +4,9 @@ require "phlex"
 require_relative "localization"
 
 class DocsTemplate < Phlex::HTML
+  SEARCH_ICON = "M9.5,3A6.5,6.5 0 0,1 16,9.5C16,11.11 15.41,12.59 14.44,13.73L14.71,14H15.5L20.5,19L19,20.5L14,15.5V14.71L13.73,14.44C12.59,15.41 11.11,16 9.5,16A6.5,6.5 0 0,1 3,9.5A6.5,6.5 0 0,1 9.5,3M9.5,5C7,5 5,7 5,9.5C5,12 7,14 9.5,14C12,14 14,12 14,9.5C14,7 12,5 9.5,5Z"
+  ASK_AI_ICON = "M7.5,5.6L5,7L6.4,4.5L5,2L7.5,3.4L10,2L8.6,4.5L10,7L7.5,5.6M19.5,15.4L22,14L20.6,16.5L22,19L19.5,17.6L17,19L18.4,16.5L17,14L19.5,15.4M22,2L20.6,4.5L22,7L19.5,5.6L17,7L18.4,4.5L17,2L19.5,3.4L22,2M13.34,12.78L15.78,10.34L13.66,8.22L11.22,10.66L13.34,12.78M14.37,7.29L16.71,9.63C17.1,10 17.1,10.65 16.71,11.04L5.04,22.71C4.65,23.1 4,23.1 3.63,22.71L1.29,20.37C0.9,20 0.9,19.35 1.29,18.96L12.96,7.29C13.35,6.9 14,6.9 14.37,7.29Z"
+
   # English interface text. Each translated language overrides these in
   # docs/help/<locale>/_site.yml, which must define every key.
   STRINGS = {
@@ -28,6 +31,7 @@ class DocsTemplate < Phlex::HTML
     "copy_label" => "Copy code to clipboard",
     "copied" => "Copied",
     "copy_failed" => "Copy failed",
+    "ask_ai" => "Ask AI",
     # Shown on translated pages only; %{email} becomes a link.
     "machine_translation_notice" => "This page was translated by machine. If a word is wrong or unclear, email %{email} and we'll fix it.",
     "alerts" => {"note" => "Note", "tip" => "Tip", "important" => "Important", "warning" => "Warning", "caution" => "Caution"},
@@ -48,7 +52,11 @@ class DocsTemplate < Phlex::HTML
   def view_template
     doctype
     locale = Docs::Localization.locale(@page.locale)
-    html(lang: locale.hreflang, dir: locale.dir == "rtl" ? "rtl" : nil, **script_strings) do
+    html(
+      lang: locale.hreflang,
+      dir: locale.dir == "rtl" ? "rtl" : nil,
+      **script_strings
+    ) do
       head { render_head }
       body do
         button(
@@ -150,16 +158,37 @@ class DocsTemplate < Phlex::HTML
       img(src: Docs.site_path("/brand/logo-yellow.svg"), alt: "Loomio")
     end
 
+    tag(
+      :"pagefind-config",
+      bundle_path: Docs.site_path("/pagefind/"),
+      base_url: Docs.site_path("/")
+    )
+
     div(class: "sidebar-search", role: "search", aria_label: t("search_label")) do
-      tag(
-        :"pagefind-config",
-        bundle_path: Docs.site_path("/pagefind/"),
-        base_url: Docs.site_path("/")
-      )
-      tag(
-        :"pagefind-modal-trigger",
-        placeholder: t("search"),
-      )
+      button(type: "button", class: "sidebar-action-button", data_search_trigger: true) do
+        svg(
+          class: "sidebar-action-button__icon",
+          viewBox: "0 0 24 24",
+          width: "16",
+          height: "16",
+          aria_hidden: "true"
+        ) do |s|
+          s.path(fill: "currentColor", d: SEARCH_ICON)
+        end
+        span { plain t("search") }
+      end
+      a(class: "sidebar-action-button sidebar-ask-ai", data_ask_ai: true, hidden: true) do
+        svg(
+          class: "sidebar-action-button__icon",
+          viewBox: "0 0 24 24",
+          width: "16",
+          height: "16",
+          aria_hidden: "true"
+        ) do |s|
+          s.path(fill: "currentColor", d: ASK_AI_ICON)
+        end
+        span { plain t("ask_ai") }
+      end
     end
 
     nav(aria_label: t("help_contents")) do

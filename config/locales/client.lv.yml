@@ -3829,3 +3829,31 @@ lv:
     voter_roll_xlsx_description: Darbgrāmata ar Aptaujas iestatījumu un balsstiesīgo Balsotāju lapām pārbaudei pirms balsošanas programmā Excel vai Google Sheets
     voter_roll_csv_description: Vienkārša teksta CSV ar aptaujas iestatījumiem, balsstiesīgajiem balsotājiem un iestatītajiem balss svariem
     manual_link_suffix: lietotāja rokasgrāmatā, lai skatītu pārbaudes soļus
+  help_assistant:
+    title: Palīdzības bots
+    sidebar_title: Palīdzības bots
+    sidebar_subtitle: Jautā MI, kā lietot Loomio
+    unavailable_description: Palīdzības bots pašlaik ir izslēgts. Tā vietā vari pārlūkot lietotāja rokasgrāmatu vai sazināties ar atbalstu.
+    try_asking: Pamēģini pajautāt
+    starter_anonymous_voting: Kā iestatīt anonīmu balsošanu?
+    starter_group_roles: Ko var darīt grupas administrators?
+    starter_invite_people: Kā uzaicināt cilvēkus savā grupā?
+    starter_notifications: Kā mainīt e-pasta paziņojumu iestatījumus?
+    sources_heading: No lietotāja rokasgrāmatas
+    report_unsatisfactory: Ziņot par neapmierinošu atbildi
+    report_sent: Nosūtīts Loomio atbalstam
+    report_dialog_title: Ziņot par neapmierinošu atbildi
+    report_dialog_intro: Loomio atbalstam tiks nosūtīts e-pasts ar taviem konta datiem un tālāk redzamo sarunu, lai varam tev palīdzēt tieši un uzlabot rokasgrāmatu.
+    report_preview_from: 'No'
+    report_preview_question: Jautājums
+    report_preview_answer: Palīdzības bota atbilde
+    report_note_label: Papildu informācija (neobligāti)
+    report_note_placeholder: Pastāsti, kā pietrūka, kas bija neskaidrs vai ar ko tev vajadzīga palīdzība
+    report_send_button: Sūtīt atbalstam
+    report_error: Pašlaik neizdevās nosūtīt ziņojumu. Lūdzu, mēģini vēlreiz.
+    searching_manual: Pārbauda lietotāja rokasgrāmatu...
+    input_label: Tavs jautājums
+    input_placeholder: Pajautā, kā kaut kas darbojas Loomio
+    source_note: Atbildes ir no Loomio lietotāja rokasgrāmatas
+    ask_button: Jautāt
+    error_generic: Pašlaik neizdevās saņemt atbildi. Lūdzu, mēģini vēlreiz.

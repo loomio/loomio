@@ -40,6 +40,7 @@ class Views::Admin::Layout < Views::Admin::Base
       link_to "Groups", admin_groups_path
       link_to "Users", admin_users_path
       link_to "Spam rules", admin_spam_rules_path
+      link_to "Help Bot", admin_help_questions_path
       link_to "Subscriptions", admin_subscriptions_path if AppConfig.subscriptions_enabled?
       link_to "Jobs", "/admin/jobs"
     end

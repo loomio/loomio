@@ -19,6 +19,7 @@ copy: Kopiera
 copy_label: Kopiera kod till urklipp
 copied: Kopierad
 copy_failed: Kunde inte kopiera
+ask_ai: "Fråga AI"
 machine_translation_notice: "Den här sidan har översatts maskinellt. Om något ord är fel eller oklart, mejla %{email} så rättar vi det."
 alerts:
   note: Obs

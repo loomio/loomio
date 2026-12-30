@@ -3880,3 +3880,31 @@ fi:
     voter_roll_xlsx_description: Työkirja, jossa on Kyselyn asetukset- ja äänioikeutetut Äänestäjät-välilehdet ennakkotarkistukseen Excelissä tai Google Sheetsissä
     voter_roll_csv_description: Pelkkä CSV-tiedosto, jossa on kyselyn asetukset, äänioikeutetut äänestäjät ja määritetyt äänipainot
     manual_link_suffix: käyttöoppaasta tarkistusohjeita varten
+  help_assistant:
+    title: Ohjebotti
+    sidebar_title: Ohjebotti
+    sidebar_subtitle: Kysy tekoälyltä Loomion käytöstä
+    unavailable_description: Ohjebotti ei ole nyt käytössä. Voit sen sijaan selata käyttöopasta tai ottaa yhteyttä tukeen.
+    try_asking: Kokeile kysyä
+    starter_anonymous_voting: Miten teen anonyymin äänestyksen?
+    starter_group_roles: Mitä ryhmän ylläpitäjä voi tehdä?
+    starter_invite_people: Miten kutsun ihmisiä ryhmääni?
+    starter_notifications: Miten muutan sähköposti-ilmoitusten asetuksia?
+    sources_heading: Käyttöoppaasta
+    report_unsatisfactory: Ilmoita puutteellisesta vastauksesta
+    report_sent: Lähetetty Loomion tukeen
+    report_dialog_title: Ilmoita puutteellisesta vastauksesta
+    report_dialog_intro: Tämä lähettää Loomion tukeen sähköpostin, jossa on tilisi tiedot ja alla oleva keskustelu, jotta voimme auttaa sinua suoraan ja parantaa käyttöopasta.
+    report_preview_from: Lähettäjä
+    report_preview_question: Kysymys
+    report_preview_answer: Ohjebotin vastaus
+    report_note_label: Lisätiedot (valinnainen)
+    report_note_placeholder: Kerro, mikä puuttui, oli epäselvää tai missä tarvitset apua
+    report_send_button: Lähetä tukeen
+    report_error: Ilmoitusta ei voitu lähettää juuri nyt. Yritä uudelleen.
+    searching_manual: Tarkistetaan käyttöopasta...
+    input_label: Kysymyksesi
+    input_placeholder: Kysy, miten jokin toimii Loomiossa
+    source_note: Vastaukset tulevat Loomion käyttöoppaasta
+    ask_button: Kysy
+    error_generic: Vastausta ei saatu juuri nyt. Yritä uudelleen.

@@ -193,6 +193,9 @@ a:hover {
 }
 
 .sidebar-search {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
   margin: 24px 0 0;
 }
 
@@ -286,12 +289,49 @@ a:hover {
   outline-offset: 2px;
 }
 
-.sidebar-search pagefind-modal-trigger {
-  display: block;
+.sidebar .sidebar-action-button {
+  align-items: center;
+  appearance: none;
+  background: var(--button-background);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: var(--foreground);
+  cursor: pointer;
+  display: inline-flex;
+  flex: 1 1 0;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  gap: 7px;
+  height: 38px;
+  justify-content: center;
+  line-height: 1;
+  min-width: 0;
+  padding: 0 12px;
+  text-decoration: none;
+  transition: background-color 0.15s, border-color 0.15s;
+  white-space: nowrap;
 }
 
-.sidebar-search .pf-trigger-shortcut {
-  display: none !important;
+.sidebar .sidebar-action-button[hidden] {
+  display: none;
+}
+
+.sidebar .sidebar-action-button:hover {
+  background: var(--button-hover-background);
+  border-color: var(--link);
+  text-decoration: none;
+}
+
+.sidebar .sidebar-action-button:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+.sidebar-action-button__icon {
+  color: var(--foreground-muted);
+  flex-shrink: 0;
 }
 
 .pagefind-search-modal .pf-heading-chip,

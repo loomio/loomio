@@ -3880,3 +3880,31 @@ sl:
     voter_roll_xlsx_description: Delovni zvezek z listoma za nastavitve ankete in upravičene volivce za pregled pred glasovanjem v Excelu ali Google Preglednicah
     voter_roll_csv_description: Navadno besedilo CSV z nastavitvami ankete, upravičenimi volivci in nastavljenimi težami glasov
     manual_link_suffix: v uporabniškem priročniku za korake preverjanja
+  help_assistant:
+    title: Bot za pomoč
+    sidebar_title: Bot za pomoč
+    sidebar_subtitle: Vprašajte UI, kako uporabljati Loomio
+    unavailable_description: Bot za pomoč je trenutno izklopljen. Namesto tega lahko prebrskate uporabniški priročnik ali se obrnete na podporo.
+    try_asking: Poskusite vprašati
+    starter_anonymous_voting: Kako nastavim anonimno glasovanje?
+    starter_group_roles: Kaj lahko počne skrbnik skupine?
+    starter_invite_people: Kako povabim ljudi v svojo skupino?
+    starter_notifications: Kako spremenim nastavitve e-poštnih obvestil?
+    sources_heading: Iz uporabniškega priročnika
+    report_unsatisfactory: Prijavite nezadovoljiv odgovor
+    report_sent: Poslano podpori Loomio
+    report_dialog_title: Prijavite nezadovoljiv odgovor
+    report_dialog_intro: To bo podpori Loomio po e-pošti poslalo podatke o vašem računu in spodnji pogovor, da vam lahko neposredno pomagamo in izboljšamo priročnik.
+    report_preview_from: Od
+    report_preview_question: Vprašanje
+    report_preview_answer: Odgovor bota za pomoč
+    report_note_label: Dodatne podrobnosti (izbirno)
+    report_note_placeholder: Sporočite nam, kaj je manjkalo, kaj je bilo nejasno ali pri čem potrebujete pomoč
+    report_send_button: Pošljite podpori
+    report_error: Prijave trenutno ni bilo mogoče poslati. Poskusite znova.
+    searching_manual: Preverjanje uporabniškega priročnika...
+    input_label: Vaše vprašanje
+    input_placeholder: Vprašajte, kako nekaj deluje v Loomiu
+    source_note: Odgovori izvirajo iz uporabniškega priročnika Loomio
+    ask_button: Vprašajte
+    error_generic: Odgovora trenutno ni bilo mogoče pridobiti. Poskusite znova.

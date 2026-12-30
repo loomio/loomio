@@ -3892,3 +3892,31 @@ da:
     voter_roll_xlsx_description: Projektmappe med ark til Afstemningsindstillinger og stemmeberettigede Vælgere til gennemsyn før afstemningen i Excel eller Google Sheets
     voter_roll_csv_description: Ren tekst-CSV med afstemningsindstillinger, stemmeberettigede vælgere og indstillede stemmevægte
     manual_link_suffix: i brugermanualen for kontroltrin
+  help_assistant:
+    title: Hjælpebot
+    sidebar_title: Hjælpebot
+    sidebar_subtitle: Spørg AI, hvordan du bruger Loomio
+    unavailable_description: Hjælpebot er slået fra i øjeblikket. Du kan i stedet læse brugermanualen eller kontakte support.
+    try_asking: Prøv at spørge
+    starter_anonymous_voting: Hvordan opsætter jeg anonym afstemning?
+    starter_group_roles: Hvad kan en gruppeadmin gøre?
+    starter_invite_people: Hvordan inviterer jeg folk til min gruppe?
+    starter_notifications: Hvordan ændrer jeg mine indstillinger for e-mailnotifikationer?
+    sources_heading: Fra brugermanualen
+    report_unsatisfactory: Rapportér utilfredsstillende svar
+    report_sent: Sendt til Loomio-support
+    report_dialog_title: Rapportér utilfredsstillende svar
+    report_dialog_intro: Dette sender en e-mail til Loomio-support med dine kontooplysninger og samtalen nedenfor, så vi kan hjælpe dig direkte og forbedre manualen.
+    report_preview_from: Fra
+    report_preview_question: Spørgsmål
+    report_preview_answer: Svar fra Hjælpebot
+    report_note_label: Yderligere oplysninger (valgfrit)
+    report_note_placeholder: Fortæl os, hvad der manglede, var uklart, eller hvad du har brug for hjælp til
+    report_send_button: Send til support
+    report_error: Kunne ikke sende rapporten lige nu. Prøv igen.
+    searching_manual: Søger i brugermanualen...
+    input_label: Dit spørgsmål
+    input_placeholder: Spørg, hvordan noget fungerer i Loomio
+    source_note: Svarene kommer fra Loomios brugermanual
+    ask_button: Spørg
+    error_generic: Kunne ikke hente et svar lige nu. Prøv igen.

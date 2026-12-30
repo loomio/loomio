@@ -3880,3 +3880,31 @@ ru:
     voter_roll_xlsx_description: Книга с листами настроек опроса и допущенных голосующих для проверки перед опросом в Excel или Google Таблицах
     voter_roll_csv_description: Текстовый файл CSV с настройками опроса, списком допущенных голосующих и заданными весами голосов
     manual_link_suffix: в руководстве пользователя для шагов проверки
+  help_assistant:
+    title: Бот помощи
+    sidebar_title: Бот помощи
+    sidebar_subtitle: Спросите ИИ, как пользоваться Loomio
+    unavailable_description: Бот помощи сейчас отключён. Вы можете посмотреть руководство пользователя или написать в поддержку.
+    try_asking: Попробуйте спросить
+    starter_anonymous_voting: Как настроить анонимное голосование?
+    starter_group_roles: Что может администратор группы?
+    starter_invite_people: Как пригласить людей в свою группу?
+    starter_notifications: Как изменить настройки email-уведомлений?
+    sources_heading: Из руководства пользователя
+    report_unsatisfactory: Сообщить о неудачном ответе
+    report_sent: Отправлено в поддержку Loomio
+    report_dialog_title: Сообщить о неудачном ответе
+    report_dialog_intro: В поддержку Loomio будет отправлено письмо с данными вашего аккаунта и перепиской ниже, чтобы мы могли помочь вам напрямую и улучшить руководство.
+    report_preview_from: От
+    report_preview_question: Вопрос
+    report_preview_answer: Ответ бота помощи
+    report_note_label: Подробности (необязательно)
+    report_note_placeholder: Напишите, чего не хватило, что было неясно или с чем вам помочь
+    report_send_button: Отправить в поддержку
+    report_error: Не удалось отправить сообщение. Попробуйте ещё раз.
+    searching_manual: Поиск в руководстве пользователя...
+    input_label: Ваш вопрос
+    input_placeholder: Спросите, как что-то работает в Loomio
+    source_note: Ответы берутся из руководства пользователя Loomio
+    ask_button: Спросить
+    error_generic: Не удалось получить ответ. Попробуйте ещё раз.

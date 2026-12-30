@@ -3908,3 +3908,31 @@ zh_TW:
     voter_roll_xlsx_description: 包含「投票」設定與符合資格的「投票者」工作表的工作簿，便於在 Excel 或 Google 試算表中進行投票前審查
     voter_roll_csv_description: 純文字 CSV，列出投票設定、符合資格的投票者及設定的投票權重
     manual_link_suffix: "，參閱使用手冊中的驗證步驟"
+  help_assistant:
+    title: 說明機器人
+    sidebar_title: 說明機器人
+    sidebar_subtitle: 向 AI 詢問如何使用 Loomio
+    unavailable_description: 說明機器人目前已關閉。您可以改為瀏覽使用手冊或聯絡支援團隊。
+    try_asking: 試試這樣問
+    starter_anonymous_voting: 如何設定匿名投票？
+    starter_group_roles: 群組管理員可以做什麼？
+    starter_invite_people: 如何邀請成員加入群組？
+    starter_notifications: 如何變更電子郵件通知設定？
+    sources_heading: 來自使用手冊
+    report_unsatisfactory: 回報不滿意的回答
+    report_sent: 已傳送至 Loomio 支援團隊
+    report_dialog_title: 回報不滿意的回答
+    report_dialog_intro: 這會將您的帳號資訊與以下對話寄給 Loomio 支援團隊，以便我們直接協助您並改進使用手冊。
+    report_preview_from: 寄件人
+    report_preview_question: 問題
+    report_preview_answer: 說明機器人的回答
+    report_note_label: 補充說明（選填）
+    report_note_placeholder: 請告訴我們缺少了什麼、哪裡不清楚，或您需要什麼協助
+    report_send_button: 傳送給支援團隊
+    report_error: 目前無法傳送回報，請再試一次。
+    searching_manual: 正在查閱使用手冊...
+    input_label: 您的問題
+    input_placeholder: 詢問 Loomio 的功能如何使用
+    source_note: 回答來自 Loomio 使用手冊
+    ask_button: 提問
+    error_generic: 目前無法取得回答，請再試一次。

@@ -141,6 +141,7 @@ export default {
         case '/email_preferences': return true;
         case '/dashboard': return true;
         case '/home': return true;
+        case '/help': return true;
         case '/notifications': return true;
         case '/profile':
         case '/polls':

@@ -19,6 +19,7 @@ copy: Copia
 copy_label: Copia el codi al porta-retalls
 copied: Copiat
 copy_failed: No s'ha pogut copiar
+ask_ai: "Pregunta a la IA"
 machine_translation_notice: "Aquesta pàgina s'ha traduït automàticament. Si alguna paraula és incorrecta o poc clara, escriu a %{email} i la corregirem."
 alerts:
   note: Nota
