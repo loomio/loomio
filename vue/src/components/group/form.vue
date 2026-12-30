@@ -398,7 +398,7 @@ v-form(ref="form" @submit.prevent="submit")
               div
                 span(v-t="'group_form.members_can_edit_discussions_v2'")
                 br
-                span.text-body-small(v-t="'group_form.members_can_edit_discussions_help_v2'")
+                span.text-body-small(v-t="'group_form.members_can_edit_discussions_help_v3'")
           v-checkbox.group-form__members-can-create-tags(hide-details v-model='group.membersCanCreateTags')
             template(v-slot:label)
               div

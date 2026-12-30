@@ -1627,6 +1627,7 @@ fr:
     role_option_moderators: Modérateurs et administrateurs de groupe
     role_option_admins: Administrateurs de groupe uniquement
     members_can_announce_help: Autoriser les membres à notifier tout le groupe à propos d’un fil ou en {'@'}mentionnant le groupe
+    members_can_edit_discussions_help_v3: Autoriser les membres à modifier toute discussion, taguer des éléments et partager les conclusions des sondages
   group_export_modal:
     title: Exporter les données de votre groupe
     body: |

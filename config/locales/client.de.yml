@@ -1614,6 +1614,7 @@ de:
     role_option_moderators: Moderatoren und Gruppen-Admins
     role_option_admins: Nur Gruppen-Admins
     members_can_announce_help: Mitgliedern erlauben, alle in der Gruppe über einen Thread oder per {'@'}Erwähnung der Gruppe zu benachrichtigen
+    members_can_edit_discussions_help_v3: Mitgliedern erlauben, alle Diskussionen zu bearbeiten, Schlagwörter zu vergeben und Fazits von Abstimmungen zu teilen
   group_export_modal:
     title: Gruppendaten exportieren
     body: |

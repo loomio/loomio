@@ -1615,6 +1615,7 @@ es:
     role_option_moderators: Moderadores y admins del grupo
     role_option_admins: Solo admins del grupo
     members_can_announce_help: Permite a los miembros notificar a todo el grupo sobre un hilo o al {'@'}mencionar al grupo
+    members_can_edit_discussions_help_v3: Permite a los miembros editar cualquier discusión, etiquetar elementos y compartir conclusiones de encuestas
   group_export_modal:
     title: Exportar la data grupal
     body: |

@@ -1600,6 +1600,7 @@ ro:
     role_option_moderators: Moderatori și admini de grup
     role_option_admins: Doar admini de grup
     members_can_announce_help: Permite membrilor să notifice pe toată lumea din grup despre un fir sau {'@'}menționând grupul
+    members_can_edit_discussions_help_v3: Permite membrilor să editeze orice discuție, să eticheteze elemente și să distribuie concluziile sondajelor
   group_export_modal:
     title: Exportați datele grupului
     body: <p>Puteți descărca oricând o copie a datelor grupului dvs. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Află mai multe.</a></p><p> Este nevoie de câteva minute pentru a finaliza, în funcție de dimensiunea grupului dvs. Când este gata, veți primi un e-mail cu un link pentru a descărca fișierul.</p>

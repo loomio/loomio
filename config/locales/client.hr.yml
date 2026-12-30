@@ -1602,6 +1602,7 @@ hr:
     role_option_admins: Samo admini grupe
     who_can_add_members_help: Izaberite koje uloge mogu pozivati osobe da se pridruže ovoj grupi i pregledavati zahtjeve za pridruživanje. Moderatori s ovom dozvolom također mogu uklanjati obične članove.
     members_can_announce_help: Dopustite članovima da obavijeste sve u grupi o niti ili {'@'}spominjanjem grupe
+    members_can_edit_discussions_help_v3: Dopustite članovima da uređuju bilo koju raspravu, označavaju stavke i dijele zaključke anketa
   group_export_modal:
     title: Izvoz grupnih podataka
     body: <p>U bilo kojem trenutku možete preuzeti kopiju podataka svoje grupe. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Saznaj više.</a></p><p> Za dovršetak je potrebno nekoliko minuta, ovisno o veličini vaše grupe. Kada bude spremna, primit ćete e-poruku s vezom za preuzimanje datoteke.</p>

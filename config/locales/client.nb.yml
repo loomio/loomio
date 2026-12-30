@@ -1918,6 +1918,7 @@ nb:
     role_option_moderators: Moderatorer og gruppeadmins
     role_option_admins: Bare gruppeadmins
     members_can_announce_help: La medlemmer varsle alle i gruppen om en tråd eller ved å {'@'}omtale gruppen
+    members_can_edit_discussions_help_v3: La medlemmer redigere alle diskusjoner, tagge elementer og dele avstemningskonklusjoner
   group_export_modal:
     title: Eksporter gruppedata
     body: |

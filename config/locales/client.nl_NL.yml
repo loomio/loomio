@@ -1606,6 +1606,7 @@ nl_NL:
     role_option_moderators: Moderators en groepsadmins
     role_option_admins: Alleen groepsadmins
     members_can_announce_help: Sta leden toe iedereen in de groep op de hoogte te brengen van een thread of door de groep te {'@'}vermelden
+    members_can_edit_discussions_help_v3: Laat leden elke discussie bewerken, items labelen en conclusies van peilingen delen
   group_export_modal:
     title: Groepsdata exporteren
     body: |

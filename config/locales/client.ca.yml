@@ -1606,6 +1606,7 @@ ca:
     role_option_moderators: Moderadors i admins del grup
     role_option_admins: Només admins del grup
     members_can_announce_help: Permet als membres notificar tothom del grup sobre un fil o {'@'}mencionant el grup
+    members_can_edit_discussions_help_v3: Permet als membres editar qualsevol discussió, etiquetar elements i compartir conclusions d'enquestes
   group_export_modal:
     title: Exporta dades del grup
     body: |

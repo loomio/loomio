@@ -1606,6 +1606,7 @@ pl:
     role_option_moderators: Moderatorzy i administratorzy grupy
     role_option_admins: Tylko administratorzy grupy
     members_can_announce_help: Pozwól członkom powiadamiać wszystkich w grupie o wątku lub przez {'@'}wzmiankę o grupie
+    members_can_edit_discussions_help_v3: Pozwól członkom edytować dowolną dyskusję, tagować elementy i udostępniać konkluzje ankiet
   group_export_modal:
     title: Eksportuj dane grupy
     body: |

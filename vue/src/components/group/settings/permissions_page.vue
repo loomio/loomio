@@ -117,7 +117,7 @@ async function submit() {
             div
               span {{ t('group_form.members_can_edit_discussions_v2') }}
               br
-              span.text-body-small {{ t('group_form.members_can_edit_discussions_help_v2') }}
+              span.text-body-small {{ t('group_form.members_can_edit_discussions_help_v3') }}
         v-checkbox.group-form__members-can-create-tags(v-model="draft.membersCanCreateTags" hide-details)
           template(#label)
             div

@@ -1606,6 +1606,7 @@ hu:
     role_option_moderators: Moderátorok és csoportadminok
     role_option_admins: Csak csoportadminok
     members_can_announce_help: Engedélyezd a tagoknak, hogy értesítsék a csoport minden tagját egy szálról vagy a csoport {'@'}említésével
+    members_can_edit_discussions_help_v3: Engedélyezd a tagoknak bármely beszélgetés szerkesztését, elemek címkézését és a szavazások következtetéseinek megosztását
   group_export_modal:
     title: Csoport adatok letöltése
     body: <p>A csoport adatainak másolatát bármikor letöltheti. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Tudj meg többet.</a></p><p> A kitöltése a csoport méretétől függően néhány percet vesz igénybe. Ha készen áll, e-mailben kap egy linket a fájl letöltéséhez.</p>

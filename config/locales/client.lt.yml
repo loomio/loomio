@@ -1918,6 +1918,7 @@ lt:
     role_option_moderators: Moderatoriai ir grupės administratoriai
     role_option_admins: Tik grupės administratoriai
     members_can_announce_help: Leisk nariams pranešti visiems grupėje apie giją arba paminint grupę su {'@'}
+    members_can_edit_discussions_help_v3: Leisk nariams redaguoti bet kurią diskusiją, pridėti žymas ir dalytis apklausų išvadomis
   group_export_modal:
     title: Eksportuoti grupės duomenis
     body: |

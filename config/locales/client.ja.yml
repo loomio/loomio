@@ -1599,6 +1599,7 @@ ja:
     role_option_moderators: モデレーターとグループ管理者
     role_option_admins: グループ管理者のみ
     members_can_announce_help: メンバーがスレッドについて、またはグループを{'@'}メンションしてグループ全員に通知できるようにします
+    members_can_edit_discussions_help_v3: メンバーがすべてのディスカッションを編集し、タグを付け、アンケートの結論を共有できるようにします
   group_export_modal:
     title: グループデータのエクスポート
     body: <p>グループのデータのコピーはいつでもダウンロードできます。<a href="https://help.loomio.org/en/user_manual/groups/data_export/">もっと詳しく調べてください。</a></p><p>グループの規模に応じて、完了までに数分かかります。準備が完了すると、ファイルをダウンロードするためのリンクが記載された電子メールが届きます。</p>

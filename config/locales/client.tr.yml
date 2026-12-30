@@ -1600,6 +1600,7 @@ tr:
     role_option_moderators: Moderatörler ve grup yöneticileri
     role_option_admins: Yalnızca grup yöneticileri
     members_can_announce_help: Üyelerin bir ileti dizisi hakkında veya gruptan {'@'}bahsederek gruptaki herkese bildirim göndermesine izin verin
+    members_can_edit_discussions_help_v3: Üyelerin herhangi bir tartışmayı düzenlemesine, öğeleri etiketlemesine ve anket vargılarını paylaşmasına izin verin
   group_export_modal:
     title: Grup verilerini dışa aktar
     body: <p>Grubunuzun verilerinin bir kopyasını istediğiniz zaman indirebilirsiniz. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Daha fazlasını bul.</a></p><p> Grubunuzun büyüklüğüne bağlı olarak tamamlanması birkaç dakika sürer. Hazır olduğunda dosyayı indirme bağlantısını içeren bir e-posta alacaksınız.</p>

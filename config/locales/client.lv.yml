@@ -1918,6 +1918,7 @@ lv:
     role_option_moderators: Moderatori un grupas administratori
     role_option_admins: Tikai grupas administratori
     members_can_announce_help: Atļaut dalībniekiem paziņot visiem grupā par pavedienu vai {'@'}pieminot grupu
+    members_can_edit_discussions_help_v3: Atļauj dalībniekiem rediģēt jebkuru diskusiju, pievienot birkas un kopīgot aptauju secinājumus
   group_export_modal:
     title: Eksportēt grupas datus
     body: |

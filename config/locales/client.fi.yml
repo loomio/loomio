@@ -1600,6 +1600,7 @@ fi:
     role_option_moderators: Moderaattorit ja ryhmän ylläpitäjät
     role_option_admins: Vain ryhmän ylläpitäjät
     members_can_announce_help: Salli jäsenten ilmoittaa kaikille ryhmässä ketjusta tai {'@'}mainitsemalla ryhmän
+    members_can_edit_discussions_help_v3: Salli jäsenten muokata kaikkia keskusteluja, lisätä tunnisteita ja jakaa kyselyjen johtopäätöksiä
   group_export_modal:
     title: Vie ryhmätiedot
     body: <p>Voit ladata kopion ryhmäsi tiedoista milloin tahansa. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Lue lisää.</a></p><p> Suorittaminen kestää muutaman minuutin ryhmäsi koosta riippuen. Kun se on valmis, saat sähköpostin, jossa on linkki tiedoston lataamiseen.</p>

@@ -1626,6 +1626,7 @@ it:
     role_option_moderators: Moderatori e amministratori del gruppo
     role_option_admins: Solo amministratori del gruppo
     members_can_announce_help: Permetti ai membri di avvisare tutti nel gruppo di una conversazione o {'@'}menzionando il gruppo
+    members_can_edit_discussions_help_v3: Consenti ai membri di modificare qualsiasi discussione, aggiungere tag agli elementi e condividere le conclusioni dei sondaggi
   group_export_modal:
     title: Esporta i dati del gruppo
     body: <p>Puoi scaricare una copia dei dati del tuo gruppo in qualsiasi momento. <a href="https://help.loomio.org/en/user_manual/groups/data_export/">Scopri di più.</a></p><p> Il completamento richiede alcuni minuti, a seconda delle dimensioni del gruppo. Quando sarà pronto riceverai un'e-mail con un link per scaricare il file.</p>

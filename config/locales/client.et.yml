@@ -1918,6 +1918,7 @@ et:
     role_option_moderators: Moderaatorid ja grupi administraatorid
     role_option_admins: Ainult grupi administraatorid
     members_can_announce_help: Luba liikmetel teavitada kõiki grupis lõimest või gruppi {'@'}mainides
+    members_can_edit_discussions_help_v3: Luba liikmetel muuta kõiki arutelusid, lisada silte ja jagada hääletuste järeldusi
   group_export_modal:
     title: Ekspordi grupi andmed
     body: |

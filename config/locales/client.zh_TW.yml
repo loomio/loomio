@@ -1609,6 +1609,7 @@ zh_TW:
     role_option_moderators: 版主與群組管理員
     role_option_admins: 僅群組管理員
     members_can_announce_help: 允許成員就對話串或透過 {'@'}提及群組，通知群組所有人
+    members_can_edit_discussions_help_v3: 允許成員編輯任何討論、為項目加上標籤並分享投票結論
   group_export_modal:
     title: 匯出群組資料
     body: |

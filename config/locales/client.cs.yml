@@ -1918,6 +1918,7 @@ cs:
     role_option_moderators: Moderátoři a správci skupiny
     role_option_admins: Jen správci skupiny
     members_can_announce_help: Povolit členům upozornit všechny ve skupině na vlákno nebo {'@'}zmínkou skupiny
+    members_can_edit_discussions_help_v3: Povol členům upravovat jakoukoli diskusi, přidávat štítky a sdílet závěry anket
   group_export_modal:
     title: Exportovat data skupiny
     body: |
