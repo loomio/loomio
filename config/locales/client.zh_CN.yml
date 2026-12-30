@@ -3804,3 +3804,31 @@ zh_CN:
     voter_roll_xlsx_description: 包含投票设置和符合资格的投票者工作表，便于在 Excel 或 Google 表格中于投票前核对
     voter_roll_csv_description: 列出投票设置、符合资格的投票者及已设置投票权重的纯文本 CSV
     manual_link_suffix: 查看用户手册中的验证步骤
+  help_assistant:
+    title: 帮助助手
+    sidebar_title: 帮助助手
+    sidebar_subtitle: 向 AI 咨询如何使用 Loomio
+    unavailable_description: 帮助助手目前已关闭。您可以浏览用户手册或联系支持团队。
+    try_asking: 试着问问
+    starter_anonymous_voting: 如何设置匿名投票？
+    starter_group_roles: 群组管理员可以做什么？
+    starter_invite_people: 如何邀请他人加入我的群组？
+    starter_notifications: 如何更改邮件通知设置？
+    sources_heading: 来自用户手册
+    report_unsatisfactory: 反馈不满意的回答
+    report_sent: 已发送给 Loomio 支持团队
+    report_dialog_title: 反馈不满意的回答
+    report_dialog_intro: 这会将您的账号信息和以下对话通过邮件发送给 Loomio 支持团队，以便我们直接为您提供帮助并改进手册。
+    report_preview_from: 发件人
+    report_preview_question: 问题
+    report_preview_answer: 帮助助手的回答
+    report_note_label: 补充说明（可选）
+    report_note_placeholder: 请告诉我们缺少了什么、哪里不清楚，或您需要什么帮助
+    report_send_button: 发送给支持团队
+    report_error: 暂时无法发送反馈，请重试。
+    searching_manual: 正在查阅用户手册...
+    input_label: 您的问题
+    input_placeholder: 询问 Loomio 的功能如何使用
+    source_note: 回答来自 Loomio 用户手册
+    ask_button: 提问
+    error_generic: 暂时无法获取回答，请重试。

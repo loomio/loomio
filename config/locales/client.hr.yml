@@ -3881,3 +3881,31 @@ hr:
     voter_roll_xlsx_description: Radna knjiga s listovima postavki Ankete i Birača s pravom glasa za pregled prije glasanja u Excelu ili Google tablicama
     voter_roll_csv_description: Obični tekstualni CSV s popisom postavki ankete, birača s pravom glasa i postavljenih težina glasova
     manual_link_suffix: u korisničkom priručniku za korake provjere
+  help_assistant:
+    title: Bot za pomoć
+    sidebar_title: Bot za pomoć
+    sidebar_subtitle: Pitajte AI kako koristiti Loomio
+    unavailable_description: Bot za pomoć trenutačno je isključen. Umjesto toga možete pregledati korisnički priručnik ili kontaktirati podršku.
+    try_asking: Pokušajte pitati
+    starter_anonymous_voting: Kako postaviti anonimno glasanje?
+    starter_group_roles: Što može raditi admin grupe?
+    starter_invite_people: Kako pozvati ljude u svoju grupu?
+    starter_notifications: Kako promijeniti postavke obavijesti e-poštom?
+    sources_heading: Iz korisničkog priručnika
+    report_unsatisfactory: Prijavite nezadovoljavajući odgovor
+    report_sent: Poslano Loomio podršci
+    report_dialog_title: Prijavite nezadovoljavajući odgovor
+    report_dialog_intro: Ovo će poslati e-poruku Loomio podršci s podacima o vašem računu i razgovorom u nastavku kako bismo vam izravno pomogli i poboljšali priručnik.
+    report_preview_from: Od
+    report_preview_question: Pitanje
+    report_preview_answer: Odgovor bota za pomoć
+    report_note_label: Dodatni detalji (neobavezno)
+    report_note_placeholder: Javite nam što je nedostajalo, što je bilo nejasno ili s čim trebate pomoć
+    report_send_button: Pošaljite podršci
+    report_error: Trenutačno nije moguće poslati prijavu. Pokušajte ponovno.
+    searching_manual: Provjeravanje korisničkog priručnika...
+    input_label: Vaše pitanje
+    input_placeholder: Pitajte kako nešto u Loomiju radi
+    source_note: Odgovori dolaze iz Loomio korisničkog priručnika
+    ask_button: Pitajte
+    error_generic: Trenutačno nije moguće dobiti odgovor. Pokušajte ponovno.

@@ -3829,3 +3829,31 @@ et:
     voter_roll_xlsx_description: Töövihik hääletuse seadete ja hääleõiguslike hääletajate lehtedega hääletuseelseks ülevaatuseks Excelis või Google Sheetsis
     voter_roll_csv_description: Lihtteksti CSV hääletuse seadete, hääleõiguslike hääletajate ja määratud hääle kaaludega
     manual_link_suffix: kasutusjuhendis kontrollimise juhiste nägemiseks
+  help_assistant:
+    title: Abirobot
+    sidebar_title: Abirobot
+    sidebar_subtitle: Küsi AI-lt, kuidas Loomiot kasutada
+    unavailable_description: Abirobot on praegu välja lülitatud. Selle asemel saad sirvida kasutusjuhendit või võtta ühendust klienditoega.
+    try_asking: Proovi küsida
+    starter_anonymous_voting: Kuidas seadistada anonüümne hääletamine?
+    starter_group_roles: Mida grupi administraator teha saab?
+    starter_invite_people: Kuidas kutsuda inimesi oma gruppi?
+    starter_notifications: Kuidas muuta e-posti teavituste seadeid?
+    sources_heading: Kasutusjuhendist
+    report_unsatisfactory: Teata mitterahuldavast vastusest
+    report_sent: Saadetud Loomio klienditoele
+    report_dialog_title: Teata mitterahuldavast vastusest
+    report_dialog_intro: See saadab Loomio klienditoele e-kirja sinu konto andmete ja alloleva vestlusega, et saaksime sind otse aidata ja kasutusjuhendit täiendada.
+    report_preview_from: Saatja
+    report_preview_question: Küsimus
+    report_preview_answer: Abiroboti vastus
+    report_note_label: Lisainfo (valikuline)
+    report_note_placeholder: Anna teada, mis jäi puudu, oli ebaselge või millega abi vajad
+    report_send_button: Saada klienditoele
+    report_error: Teadet ei saanud praegu saata. Palun proovi uuesti.
+    searching_manual: Kasutusjuhendi kontrollimine...
+    input_label: Sinu küsimus
+    input_placeholder: Küsi, kuidas miski Loomios töötab
+    source_note: Vastused pärinevad Loomio kasutusjuhendist
+    ask_button: Küsi
+    error_generic: Vastust ei saanud praegu hankida. Palun proovi uuesti.

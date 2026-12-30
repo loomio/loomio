@@ -3829,3 +3829,31 @@ cs:
     voter_roll_xlsx_description: Sešit s listy nastavení Ankety a oprávněných Hlasujících pro kontrolu před hlasováním v Excelu nebo Tabulkách Google
     voter_roll_csv_description: Prostý text CSV s nastavením ankety, oprávněnými hlasujícími a nastavenými vahami hlasů
     manual_link_suffix: v uživatelské příručce pro postup ověření
+  help_assistant:
+    title: Bot nápovědy
+    sidebar_title: Bot nápovědy
+    sidebar_subtitle: Zeptej se AI, jak používat Loomio
+    unavailable_description: Bot nápovědy je momentálně vypnutý. Místo toho můžeš projít uživatelskou příručku nebo kontaktovat podporu.
+    try_asking: Zkus se zeptat
+    starter_anonymous_voting: Jak nastavím anonymní hlasování?
+    starter_group_roles: Co může dělat správce skupiny?
+    starter_invite_people: Jak pozvu lidi do své skupiny?
+    starter_notifications: Jak změním nastavení e-mailových oznámení?
+    sources_heading: Z uživatelské příručky
+    report_unsatisfactory: Nahlásit neuspokojivou odpověď
+    report_sent: Odesláno podpoře Loomia
+    report_dialog_title: Nahlásit neuspokojivou odpověď
+    report_dialog_intro: Podpoře Loomia se e-mailem odešlou údaje o tvém účtu a konverzace níže, abychom ti mohli přímo pomoci a vylepšit příručku.
+    report_preview_from: Od
+    report_preview_question: Otázka
+    report_preview_answer: Odpověď bota nápovědy
+    report_note_label: Další podrobnosti (volitelné)
+    report_note_placeholder: Napiš nám, co chybělo, bylo nejasné nebo s čím potřebuješ pomoci
+    report_send_button: Odeslat podpoře
+    report_error: Hlášení se teď nepodařilo odeslat. Zkus to prosím znovu.
+    searching_manual: Hledám v uživatelské příručce...
+    input_label: Tvoje otázka
+    input_placeholder: Zeptej se, jak něco v Loomiu funguje
+    source_note: Odpovědi pocházejí z uživatelské příručky Loomia
+    ask_button: Zeptat se
+    error_generic: Odpověď se teď nepodařilo získat. Zkus to prosím znovu.

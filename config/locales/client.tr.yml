@@ -3877,3 +3877,31 @@ tr:
     voter_roll_xlsx_description: Excel veya Google E-Tablolar'da oylama öncesi inceleme için Anket ayarları ve oy kullanabilecek Seçmenler sayfalarını içeren çalışma kitabı
     voter_roll_csv_description: Anket ayarlarını, oy kullanabilecek seçmenleri ve ayarlanmış oy ağırlıklarını listeleyen düz metin CSV
     manual_link_suffix: doğrulama adımları için kullanıcı kılavuzunda
+  help_assistant:
+    title: Yardım Botu
+    sidebar_title: Yardım Botu
+    sidebar_subtitle: Loomio'yu nasıl kullanacağınızı yapay zekaya sorun
+    unavailable_description: Yardım Botu şu anda kapalı. Bunun yerine kullanım kılavuzuna göz atabilir veya destek ekibiyle iletişime geçebilirsiniz.
+    try_asking: Sormayı deneyin
+    starter_anonymous_voting: Anonim oylamayı nasıl ayarlarım?
+    starter_group_roles: Grup yöneticisi neler yapabilir?
+    starter_invite_people: Grubuma nasıl kişi davet ederim?
+    starter_notifications: E-posta bildirim ayarlarımı nasıl değiştiririm?
+    sources_heading: Kullanım kılavuzundan
+    report_unsatisfactory: Yetersiz yanıtı bildir
+    report_sent: Loomio desteğe gönderildi
+    report_dialog_title: Yetersiz yanıtı bildir
+    report_dialog_intro: Bu işlem, size doğrudan yardımcı olabilmemiz ve kılavuzu geliştirebilmemiz için hesap bilgilerinizi ve aşağıdaki sohbeti Loomio desteğe e-postayla gönderir.
+    report_preview_from: Gönderen
+    report_preview_question: Soru
+    report_preview_answer: Yardım Botu yanıtı
+    report_note_label: Ek ayrıntılar (isteğe bağlı)
+    report_note_placeholder: Neyin eksik veya belirsiz olduğunu ya da hangi konuda yardıma ihtiyacınız olduğunu bize bildirin
+    report_send_button: Desteğe gönder
+    report_error: Rapor şu anda gönderilemedi. Lütfen tekrar deneyin.
+    searching_manual: Kullanım kılavuzu kontrol ediliyor...
+    input_label: Sorunuz
+    input_placeholder: Loomio'da bir şeyin nasıl çalıştığını sorun
+    source_note: Yanıtlar Loomio kullanım kılavuzundan alınır
+    ask_button: Sor
+    error_generic: Şu anda yanıt alınamadı. Lütfen tekrar deneyin.

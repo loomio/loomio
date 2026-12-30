@@ -19,6 +19,7 @@ copy: Kopiér
 copy_label: Kopiér kode til udklipsholder
 copied: Kopieret
 copy_failed: Kunne ikke kopiere
+ask_ai: "Spørg AI"
 machine_translation_notice: "Denne side er maskinoversat. Hvis et ord er forkert eller uklart, så skriv til %{email}, så retter vi det."
 alerts:
   note: Bemærk

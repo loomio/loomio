@@ -3907,3 +3907,31 @@ pl:
     voter_roll_xlsx_description: Skoroszyt z arkuszami ustawień Ankiety i uprawnionych Głosujących do wglądu przed głosowaniem w Excelu lub Arkuszach Google
     voter_roll_csv_description: Plik tekstowy CSV z ustawieniami ankiety, uprawnionymi głosującymi i ustawionymi wagami głosów
     manual_link_suffix: w podręczniku użytkownika, aby poznać kroki weryfikacji
+  help_assistant:
+    title: Bot pomocy
+    sidebar_title: Bot pomocy
+    sidebar_subtitle: Zapytaj AI, jak korzystać z Loomio
+    unavailable_description: Bot pomocy jest obecnie wyłączony. Możesz zajrzeć do podręcznika użytkownika lub skontaktować się z pomocą techniczną.
+    try_asking: Spróbuj zapytać
+    starter_anonymous_voting: Jak ustawić anonimowe głosowanie?
+    starter_group_roles: Co może robić administrator grupy?
+    starter_invite_people: Jak zaprosić osoby do mojej grupy?
+    starter_notifications: Jak zmienić ustawienia powiadomień e-mail?
+    sources_heading: Z podręcznika użytkownika
+    report_unsatisfactory: Zgłoś niezadowalającą odpowiedź
+    report_sent: Wysłano do pomocy Loomio
+    report_dialog_title: Zgłoś niezadowalającą odpowiedź
+    report_dialog_intro: To wyśle e-mail do pomocy Loomio z danymi Twojego konta i poniższą rozmową, abyśmy mogli Ci bezpośrednio pomóc i ulepszyć podręcznik.
+    report_preview_from: Od
+    report_preview_question: Pytanie
+    report_preview_answer: Odpowiedź Bota pomocy
+    report_note_label: Dodatkowe informacje (opcjonalnie)
+    report_note_placeholder: Napisz, czego zabrakło, co było niejasne lub w czym potrzebujesz pomocy
+    report_send_button: Wyślij do pomocy
+    report_error: Nie udało się teraz wysłać zgłoszenia. Spróbuj ponownie.
+    searching_manual: Sprawdzam podręcznik użytkownika...
+    input_label: Twoje pytanie
+    input_placeholder: Zapytaj, jak coś działa w Loomio
+    source_note: Odpowiedzi pochodzą z podręcznika użytkownika Loomio
+    ask_button: Zapytaj
+    error_generic: Nie udało się teraz uzyskać odpowiedzi. Spróbuj ponownie.

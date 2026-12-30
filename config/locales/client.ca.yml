@@ -3907,3 +3907,31 @@ ca:
     voter_roll_xlsx_description: Llibre amb els fulls de configuració de l'Enquesta i Votants amb dret a vot per revisar abans de votar a Excel o Google Sheets
     voter_roll_csv_description: CSV de text pla amb la configuració de l'enquesta, els votants amb dret a vot i el pes del vot configurat
     manual_link_suffix: al manual d'usuari per veure els passos de verificació
+  help_assistant:
+    title: Bot d'ajuda
+    sidebar_title: Bot d'ajuda
+    sidebar_subtitle: Pregunta a la IA com fer servir Loomio
+    unavailable_description: El Bot d'ajuda està desactivat ara mateix. Pots consultar el manual d'usuari o contactar amb el suport.
+    try_asking: Prova a preguntar
+    starter_anonymous_voting: Com configuro una votació anònima?
+    starter_group_roles: Què pot fer un admin de grup?
+    starter_invite_people: Com convido persones al meu grup?
+    starter_notifications: Com canvio la configuració de notificacions per correu?
+    sources_heading: Del manual d'usuari
+    report_unsatisfactory: Informa d'una resposta insatisfactòria
+    report_sent: Enviat al suport de Loomio
+    report_dialog_title: Informa d'una resposta insatisfactòria
+    report_dialog_intro: Això enviarà un correu al suport de Loomio amb les dades del teu compte i la conversa de sota perquè puguem ajudar-te directament i millorar el manual.
+    report_preview_from: De
+    report_preview_question: Pregunta
+    report_preview_answer: Resposta del Bot d'ajuda
+    report_note_label: Detalls addicionals (opcional)
+    report_note_placeholder: Explica'ns què faltava, què no era clar o amb què necessites ajuda
+    report_send_button: Envia al suport
+    report_error: No s'ha pogut enviar l'informe ara mateix. Torna-ho a provar.
+    searching_manual: Consultant el manual d'usuari...
+    input_label: La teva pregunta
+    input_placeholder: Pregunta com funciona alguna cosa a Loomio
+    source_note: Les respostes provenen del manual d'usuari de Loomio
+    ask_button: Pregunta
+    error_generic: No s'ha pogut obtenir resposta ara mateix. Torna-ho a provar.

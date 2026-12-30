@@ -1,0 +1,452 @@
+<script setup lang="js">
+import { computed, nextTick, onMounted, ref } from 'vue';
+import { useRoute } from 'vue-router';
+import { useI18n } from 'vue-i18n';
+import {
+  mdiArrowRight,
+  mdiBookOpenPageVariant,
+  mdiCheck,
+  mdiFaceAgent,
+  mdiFlagOutline,
+  mdiOpenInNew,
+  mdiRobotOutline,
+  mdiSend
+} from '@mdi/js';
+
+import AppConfig from '@/shared/services/app_config';
+import EventBus from '@/shared/services/event_bus';
+import HelpAssistantService from '@/shared/services/help_assistant_service';
+import Session from '@/shared/services/session';
+import { manualUrl } from '@/shared/helpers/manual_url';
+
+const MAX_QUESTION_LENGTH = 1000;
+const MAX_REPORT_NOTE_LENGTH = 2000;
+
+const route = useRoute();
+const { t, locale } = useI18n();
+
+const messages = ref([]);
+const draft = ref('');
+const loading = ref(false);
+const errorMessage = ref('');
+const messagesContainer = ref(null);
+
+const reportDialogOpen = ref(false);
+const reportingMessage = ref(null);
+const reportNote = ref('');
+const reportSending = ref(false);
+const reportError = ref('');
+
+const isAvailable = computed(() => Boolean(AppConfig.features?.app?.ai_help));
+const isSignedIn = computed(() => Session.isSignedIn());
+const currentUser = computed(() => (isSignedIn.value ? Session.user() : null));
+const showContact = computed(() => Boolean(AppConfig.features?.app?.show_contact));
+const source = computed(() => {
+  const raw = typeof route.query.source === 'string' ? route.query.source.trim() : '';
+  return ['help', 'sidebar', 'docs'].includes(raw) ? raw : 'help';
+});
+const manualOverviewUrl = computed(() => {
+  if (AppConfig.userManual?.url) return AppConfig.userManual.url;
+  return manualUrl('user_manual/overview', locale.value);
+});
+
+const starterQuestions = computed(() => [
+  t('help_assistant.starter_anonymous_voting'),
+  t('help_assistant.starter_group_roles'),
+  t('help_assistant.starter_invite_people'),
+  t('help_assistant.starter_notifications')
+]);
+
+const canSubmit = computed(() => (
+  !loading.value &&
+  draft.value.trim().length > 0 &&
+  draft.value.trim().length <= MAX_QUESTION_LENGTH
+));
+
+function citationHref(citation) {
+  const path = citation.anchor ? `${citation.path}#${citation.anchor}` : citation.path;
+  return manualUrl(path, locale.value);
+}
+
+function citationLabel(citation) {
+  return citation.section_title ? `${citation.title} — ${citation.section_title}` : citation.title;
+}
+
+function scrollToBottom() {
+  nextTick(() => {
+    const el = messagesContainer.value;
+    if (el && typeof el.scrollTo === 'function') {
+      el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' });
+    }
+  });
+}
+
+async function askQuestion(rawText = draft.value) {
+  const question = rawText.trim();
+  if (!question || loading.value || question.length > MAX_QUESTION_LENGTH) return;
+
+  errorMessage.value = '';
+  const history = messages.value.map(entry => ({
+    role: entry.role,
+    content: entry.content
+  }));
+
+  messages.value.push({
+    id: `user-${Date.now()}-${messages.value.length}`,
+    role: 'user',
+    content: question
+  });
+  draft.value = '';
+  loading.value = true;
+  scrollToBottom();
+
+  try {
+    const response = await HelpAssistantService.ask({
+      question,
+      history,
+      locale: locale.value,
+      source: source.value
+    });
+
+    messages.value.push({
+      id: `assistant-${Date.now()}-${messages.value.length}`,
+      role: 'assistant',
+      content: response.answer,
+      answerHtml: response.answer_html,
+      citations: response.citations || [],
+      answeredFromDocs: Boolean(response.answered_from_docs),
+      reportToken: response.report_token,
+      questionText: question,
+      reported: false
+    });
+  } catch (error) {
+    messages.value.pop();
+    draft.value = question;
+    errorMessage.value = error?.error || t('help_assistant.error_generic');
+  } finally {
+    loading.value = false;
+    scrollToBottom();
+  }
+}
+
+function handleKeydown(event) {
+  if (event.key === 'Enter' && !event.shiftKey) {
+    event.preventDefault();
+    askQuestion();
+  }
+}
+
+function openReportDialog(message) {
+  reportingMessage.value = message;
+  reportNote.value = '';
+  reportError.value = '';
+  reportDialogOpen.value = true;
+}
+
+function closeReportDialog() {
+  if (reportSending.value) return;
+  reportDialogOpen.value = false;
+  reportingMessage.value = null;
+  reportError.value = '';
+}
+
+async function sendReport() {
+  const message = reportingMessage.value;
+  if (!message?.reportToken || reportSending.value) return;
+
+  reportSending.value = true;
+  reportError.value = '';
+  try {
+    await HelpAssistantService.report({
+      reportToken: message.reportToken,
+      note: reportNote.value.trim() || null
+    });
+    message.reported = true;
+    reportDialogOpen.value = false;
+    reportingMessage.value = null;
+    reportNote.value = '';
+  } catch (error) {
+    reportError.value = error?.error || t('help_assistant.report_error');
+  } finally {
+    reportSending.value = false;
+  }
+}
+
+onMounted(() => {
+  EventBus.$emit('currentComponent', {
+    titleKey: 'help_assistant.title'
+  });
+});
+</script>
+
+<template lang="pug">
+v-main
+  v-container.help-assistant-page.max-width-800
+    v-card.help-assistant-page__card(v-if="!isAvailable")
+      v-card-title {{ t('help_assistant.title') }}
+      v-card-text.text-body-large
+        p.mb-4 {{ t('help_assistant.unavailable_description') }}
+        .d-flex.flex-wrap.ga-2
+          v-btn(
+            color="primary"
+            variant="elevated"
+            :href="manualOverviewUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            :prepend-icon="mdiBookOpenPageVariant"
+            :append-icon="mdiOpenInNew"
+          ) {{ t('common.user_manual') }}
+          v-btn(
+            v-if="showContact"
+            variant="outlined"
+            to="/contact"
+            :prepend-icon="mdiFaceAgent"
+          ) {{ t('user_dropdown.contact_support') }}
+
+    v-card.help-assistant-page__card(v-else)
+      .help-assistant-page__header.d-flex.align-center.ga-2.px-5.pt-5.pb-3
+        v-icon(:icon="mdiRobotOutline" color="primary")
+        h1.text-title-large.mb-0 {{ t('help_assistant.title') }}
+
+      v-card-text.px-5.pt-1.pb-5.text-body-large
+        .help-assistant-page__starters.mb-4(v-if="messages.length === 0")
+          p.text-body-medium.text-medium-emphasis.mb-1 {{ t('help_assistant.try_asking') }}
+          v-list.pa-0(density="compact" bg-color="transparent")
+            v-list-item.help-assistant-page__starter.rounded-lg.px-3(
+              v-for="starter in starterQuestions"
+              :key="starter"
+              :disabled="loading"
+              @click="askQuestion(starter)"
+            )
+              v-list-item-title.text-body-large {{ starter }}
+              template(v-slot:append)
+                v-icon.text-medium-emphasis(:icon="mdiArrowRight" size="small")
+
+        .help-assistant-page__messages(
+          v-if="messages.length > 0 || loading"
+          ref="messagesContainer"
+          role="log"
+          aria-live="polite"
+        )
+          .help-assistant-page__message(
+            v-for="message in messages"
+            :key="message.id"
+            :class="`help-assistant-page__message--${message.role}`"
+          )
+            .help-assistant-page__bubble(
+              v-if="message.role === 'user'"
+              class="help-assistant-page__bubble--user"
+            )
+              p.mb-0 {{ message.content }}
+
+            .help-assistant-page__bubble.help-assistant-page__bubble--assistant(v-else)
+              .help-assistant-page__answer(v-html="message.answerHtml")
+
+              .help-assistant-page__citations.mt-3(v-if="message.citations.length > 0")
+                .text-body-medium.text-medium-emphasis.mb-1 {{ t('help_assistant.sources_heading') }}
+                ul.help-assistant-page__citation-list
+                  li(
+                    v-for="citation in message.citations"
+                    :key="`${citation.path}#${citation.anchor || ''}`"
+                  )
+                    a.help-assistant-page__citation(
+                      :href="citationHref(citation)"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    )
+                      span {{ citationLabel(citation) }}
+                      v-icon.ml-1(:icon="mdiOpenInNew" size="x-small")
+
+              .help-assistant-page__report.mt-3(v-if="showContact && message.reportToken")
+                span.help-assistant-page__reported.text-body-medium.text-medium-emphasis.d-inline-flex.align-center.ga-1(v-if="message.reported")
+                  v-icon(:icon="mdiCheck" size="small" color="success")
+                  span {{ t('help_assistant.report_sent') }}
+                v-btn.help-assistant-page__report-btn(
+                  v-else
+                  variant="text"
+                  density="comfortable"
+                  color="medium-emphasis"
+                  :prepend-icon="mdiFlagOutline"
+                  @click="openReportDialog(message)"
+                ) {{ t('help_assistant.report_unsatisfactory') }}
+
+          .help-assistant-page__loading.d-flex.align-center.ga-2.pa-2(v-if="loading")
+            v-progress-circular(indeterminate size="18" width="2" color="primary")
+            span.text-body-large.text-medium-emphasis {{ t('help_assistant.searching_manual') }}
+
+        v-alert.help-assistant-page__error.mb-3(
+          v-if="errorMessage"
+          type="error"
+          variant="tonal"
+          density="compact"
+          closable
+          @click:close="errorMessage = ''"
+        ) {{ errorMessage }}
+
+        form.help-assistant-page__composer(@submit.prevent="askQuestion()")
+          v-textarea.help-assistant-page__input(
+            v-model="draft"
+            variant="outlined"
+            rows="2"
+            max-rows="5"
+            auto-grow
+            hide-details="auto"
+            :maxlength="MAX_QUESTION_LENGTH"
+            :disabled="loading"
+            :label="t('help_assistant.input_label')"
+            :placeholder="t('help_assistant.input_placeholder')"
+            @keydown="handleKeydown"
+          )
+          .d-flex.align-center.justify-space-between.mt-2.ga-2
+            p.text-body-medium.text-medium-emphasis.mb-0 {{ t('help_assistant.source_note') }}
+            v-btn.help-assistant-page__submit(
+              type="submit"
+              color="primary"
+              variant="elevated"
+              :loading="loading"
+              :disabled="!canSubmit"
+              :append-icon="mdiSend"
+            ) {{ t('help_assistant.ask_button') }}
+
+  v-dialog.help-assistant-page__report-dialog(
+    v-model="reportDialogOpen"
+    max-width="640"
+    scrollable
+  )
+    v-card(v-if="reportingMessage")
+      v-card-title.pt-4.px-5 {{ t('help_assistant.report_dialog_title') }}
+      v-card-text.px-5.text-body-large
+        p.text-body-medium.text-medium-emphasis.mb-4 {{ t('help_assistant.report_dialog_intro') }}
+
+        .help-assistant-page__report-preview.pa-3.mb-4.rounded
+          .mb-3(v-if="currentUser")
+            .text-body-medium.text-medium-emphasis {{ t('help_assistant.report_preview_from') }}
+            div {{ currentUser.name }} ({{ currentUser.email }})
+          .mb-3
+            .text-body-medium.text-medium-emphasis {{ t('help_assistant.report_preview_question') }}
+            div {{ reportingMessage.questionText }}
+          div
+            .text-body-medium.text-medium-emphasis {{ t('help_assistant.report_preview_answer') }}
+            .help-assistant-page__answer.mt-1(v-html="reportingMessage.answerHtml")
+
+        v-textarea.help-assistant-page__report-note(
+          v-model="reportNote"
+          variant="outlined"
+          rows="3"
+          auto-grow
+          hide-details="auto"
+          :maxlength="MAX_REPORT_NOTE_LENGTH"
+          :disabled="reportSending"
+          :label="t('help_assistant.report_note_label')"
+          :placeholder="t('help_assistant.report_note_placeholder')"
+        )
+
+        v-alert.mt-3(
+          v-if="reportError"
+          type="error"
+          variant="tonal"
+          density="compact"
+        ) {{ reportError }}
+
+      v-card-actions.px-5.pb-4
+        v-spacer
+        v-btn(
+          variant="text"
+          :disabled="reportSending"
+          @click="closeReportDialog"
+        ) {{ t('common.action.cancel') }}
+        v-btn.help-assistant-page__report-submit(
+          color="primary"
+          variant="elevated"
+          :loading="reportSending"
+          @click="sendReport"
+        ) {{ t('help_assistant.report_send_button') }}
+</template>
+
+<style scoped>
+.help-assistant-page__messages {
+  max-height: 60vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 4px 2px;
+}
+
+.help-assistant-page__message {
+  display: flex;
+}
+
+.help-assistant-page__message--user {
+  justify-content: flex-end;
+}
+
+.help-assistant-page__message--assistant {
+  justify-content: flex-start;
+}
+
+.help-assistant-page__bubble {
+  max-width: 92%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.help-assistant-page__bubble--user {
+  background: rgba(var(--v-theme-primary), 0.12);
+  white-space: pre-wrap;
+}
+
+.help-assistant-page__bubble--assistant {
+  width: 100%;
+  background: rgba(var(--v-theme-on-surface), 0.04);
+  border: 1px solid rgba(var(--v-theme-on-surface), 0.08);
+}
+
+.help-assistant-page__citation-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.help-assistant-page__citation {
+  display: inline-flex;
+  align-items: center;
+  color: rgb(var(--v-theme-primary));
+  text-decoration: none;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.help-assistant-page__citation:hover {
+  text-decoration: underline;
+}
+
+.help-assistant-page__report-preview {
+  background: rgba(var(--v-theme-on-surface), 0.04);
+  border: 1px solid rgba(var(--v-theme-on-surface), 0.12);
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.help-assistant-page__answer :deep(p:last-child),
+.help-assistant-page__answer :deep(ul:last-child),
+.help-assistant-page__answer :deep(ol:last-child) {
+  margin-bottom: 0;
+}
+
+.help-assistant-page__answer :deep(ul),
+.help-assistant-page__answer :deep(ol) {
+  padding-inline-start: 20px;
+  margin-bottom: 8px;
+}
+
+.help-assistant-page__answer :deep(p) {
+  margin-bottom: 8px;
+}
+</style>

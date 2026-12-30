@@ -19,6 +19,7 @@ copy: Kopeeri
 copy_label: Kopeeri kood lõikelauale
 copied: Kopeeritud
 copy_failed: Kopeerimine ebaõnnestus
+ask_ai: "Küsi tehisarult"
 machine_translation_notice: "See leht on masintõlgitud. Kui mõni sõna on vale või ebaselge, kirjuta aadressile %{email} ja parandame selle."
 alerts:
   note: Märkus

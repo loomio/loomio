@@ -3915,3 +3915,31 @@ de:
     voter_roll_xlsx_description: Arbeitsmappe mit Blättern für Abstimmungseinstellungen und Stimmberechtigte zur Prüfung vorab in Excel oder Google Tabellen
     voter_roll_csv_description: Reine CSV-Datei mit Abstimmungseinstellungen, Stimmberechtigten und festgelegten Stimmgewichten
     manual_link_suffix: im Benutzerhandbuch für Schritte zur Überprüfung
+  help_assistant:
+    title: Hilfe-Bot
+    sidebar_title: Hilfe-Bot
+    sidebar_subtitle: Frag die KI, wie Loomio funktioniert
+    unavailable_description: Der Hilfe-Bot ist derzeit deaktiviert. Du kannst stattdessen im Benutzerhandbuch nachsehen oder den Support kontaktieren.
+    try_asking: Frag zum Beispiel
+    starter_anonymous_voting: Wie richte ich anonyme Abstimmungen ein?
+    starter_group_roles: Was können Gruppen-Admins tun?
+    starter_invite_people: Wie lade ich Personen in meine Gruppe ein?
+    starter_notifications: Wie ändere ich meine E-Mail-Benachrichtigungen?
+    sources_heading: Aus dem Benutzerhandbuch
+    report_unsatisfactory: Unzufriedenstellende Antwort melden
+    report_sent: An den Loomio-Support gesendet
+    report_dialog_title: Unzufriedenstellende Antwort melden
+    report_dialog_intro: Dies sendet eine E-Mail mit deinen Kontodaten und der folgenden Unterhaltung an den Loomio-Support, damit wir dir direkt helfen und das Handbuch verbessern können.
+    report_preview_from: Von
+    report_preview_question: Frage
+    report_preview_answer: Antwort des Hilfe-Bots
+    report_note_label: Weitere Angaben (optional)
+    report_note_placeholder: Sag uns, was gefehlt hat, unklar war oder wobei du Hilfe brauchst
+    report_send_button: An Support senden
+    report_error: Meldung konnte gerade nicht gesendet werden. Bitte versuche es erneut.
+    searching_manual: Durchsuche das Benutzerhandbuch...
+    input_label: Deine Frage
+    input_placeholder: Frag, wie etwas in Loomio funktioniert
+    source_note: Antworten stammen aus dem Loomio-Benutzerhandbuch
+    ask_button: Fragen
+    error_generic: Gerade konnte keine Antwort abgerufen werden. Bitte versuche es erneut.

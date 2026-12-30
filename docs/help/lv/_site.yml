@@ -19,6 +19,7 @@ copy: Kopēt
 copy_label: Kopēt kodu starpliktuvē
 copied: Nokopēts
 copy_failed: Neizdevās nokopēt
+ask_ai: "Jautāt MI"
 machine_translation_notice: "Šī lapa ir tulkota automātiski. Ja kāds vārds ir nepareizs vai neskaidrs, raksti uz %{email}, un mēs to izlabosim."
 alerts:
   note: Piezīme

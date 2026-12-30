@@ -17,6 +17,7 @@ import Flash from '@/shared/services/flash';
 import Records from '@/shared/services/records';
 import PlausibleService from '@/shared/services/plausible_service';
 import LmoUrlService from '@/shared/services/lmo_url_service';
+import Session from '@/shared/services/session';
 import SidebarGettingStarted from '@/components/sidebar/getting_started.vue';
 
 const router = useRouter();
@@ -30,6 +31,7 @@ const urlFor = (model, action, params) => LmoUrlService.route({model, action, pa
 const canStartDemo = computed(() => AppConfig.features.app.demos);
 const showExploreGroups = computed(() => AppConfig.features.app.explore_public_groups);
 const showHelp = computed(() => AppConfig.features.app.help_link);
+const showAiHelp = computed(() => AppConfig.features.app.ai_help && Session.isSignedIn());
 const showContact = computed(() => AppConfig.features.app.show_contact);
 
 const demoMarkets = computed(() => [
@@ -114,6 +116,15 @@ v-list(nav lines="two")
   v-list-item(v-if="showHelp", :href="helpURL" target="_blank" lines="two" :title="AppConfig.userManual?.title || t('common.user_manual')" :subtitle="AppConfig.userManual?.subtitle || t('sidebar.a_detailed_guide_to_loomio')")
     template(v-slot:append)
       common-icon(name="mdi-book-open-page-variant")
+  v-list-item.sidebar-ai-help(
+    v-if="showAiHelp"
+    :to="{ path: '/help', query: { source: 'sidebar' } }"
+    lines="two"
+    :title="t('help_assistant.sidebar_title')"
+    :subtitle="t('help_assistant.sidebar_subtitle')"
+  )
+    template(v-slot:append)
+      common-icon(name="mdi-robot-outline")
   v-list-item(v-if="showContact" @click="$router.push('/contact')" lines="two" :title="t('user_dropdown.contact_support')" :subtitle="t('sidebar.talk_to_the_loomio_team')")
     template(v-slot:append)
       common-icon(name="mdi-face-agent")

@@ -3782,3 +3782,31 @@ be:
     voter_roll_xlsx_description: Кніга з аркушамі налад апытання і выбаршчыкаў з правам голасу для праверкі перад галасаваннем у Excel або Google Sheets
     voter_roll_csv_description: Тэкставы файл CSV з наладамі апытання, спісам выбаршчыкаў з правам голасу і наладжанымі вагамі галасоў
     manual_link_suffix: у кіраўніцтве карыстальніка з крокамі праверкі
+  help_assistant:
+    title: Бот дапамогі
+    sidebar_title: Бот дапамогі
+    sidebar_subtitle: Спытайце ў ШІ, як карыстацца Loomio
+    unavailable_description: Бот дапамогі зараз выключаны. Вы можаце праглядзець кіраўніцтва або звярнуцца ў падтрымку.
+    try_asking: Паспрабуйце спытаць
+    starter_anonymous_voting: Як наладзіць ананімнае галасаванне?
+    starter_group_roles: Што можа рабіць адміністратар групы?
+    starter_invite_people: Як запрасіць людзей у сваю групу?
+    starter_notifications: Як змяніць налады апавяшчэнняў па электроннай пошце?
+    sources_heading: З кіраўніцтва
+    report_unsatisfactory: Паведаміць пра нездавальняльны адказ
+    report_sent: Адпраўлена ў падтрымку Loomio
+    report_dialog_title: Паведаміць пра нездавальняльны адказ
+    report_dialog_intro: Гэта адправіць у падтрымку Loomio ліст з данымі вашага ўліковага запісу і размовай ніжэй, каб мы маглі дапамагчы вам напрамую і палепшыць кіраўніцтва.
+    report_preview_from: Ад
+    report_preview_question: Пытанне
+    report_preview_answer: Адказ бота дапамогі
+    report_note_label: Дадатковыя звесткі (неабавязкова)
+    report_note_placeholder: Напішыце, чаго не хапала, што было незразумела або з чым вам патрэбна дапамога
+    report_send_button: Адправіць у падтрымку
+    report_error: Зараз не атрымалася адправіць паведамленне. Паспрабуйце яшчэ раз.
+    searching_manual: Пошук у кіраўніцтве...
+    input_label: Ваша пытанне
+    input_placeholder: Спытайце, як штосьці працуе ў Loomio
+    source_note: Адказы бяруцца з кіраўніцтва Loomio
+    ask_button: Спытаць
+    error_generic: Зараз не атрымалася атрымаць адказ. Паспрабуйце яшчэ раз.

@@ -44,6 +44,9 @@ function LoomioVueResolver() {
   };
 }
 
+const railsPort = process.env.PORT || 3000;
+const vitePort = Number(process.env.VITE_PORT) || 8080;
+
 export default defineConfig({
   test: {
     environment: 'jsdom',
@@ -61,41 +64,41 @@ export default defineConfig({
     fs: {
       allow: ['..']
     },
-    port: 8080,
+    port: vitePort,
     proxy: {
       '/api': {
-        target: 'http://localhost:3000',
+        target: `http://localhost:${railsPort}`,
       },
       '/direct_uploads': {
-        target: 'http://localhost:3000',
+        target: `http://localhost:${railsPort}`,
         changeOrigin: false,
       },
       '/service-worker.js': {
-        target: 'http://localhost:3000',
+        target: `http://localhost:${railsPort}`,
         changeOrigin: false,
       },
       '/mobile': {
-        target: 'http://localhost:3000',
+        target: `http://localhost:${railsPort}`,
         changeOrigin: false,
       },
       '/settings/api': {
-        target: 'http://localhost:3000',
+        target: `http://localhost:${railsPort}`,
         changeOrigin: false,
       },
       '/profile/api_access': {
-        target: 'http://localhost:3000',
+        target: `http://localhost:${railsPort}`,
         changeOrigin: false,
       },
-      '^/(calendar|pie_chart|saml|dev|brand|login_tokens|theme|fonts|files|img|join|invitations|system|rails|slack|oauth|facebook|google|docs|beta|admin|assets|upgrade|pricing|special_pricing|community_applications|417|saml_providers|merge_users|intro|bcorp|bhoy|sidekiq|message-bus|email_actions|help|contact_messages|css|vuetify-layers.css)': {
-        target: 'http://localhost:3000',
+      '^/(calendar|pie_chart|saml|dev|brand|login_tokens|theme|fonts|files|img|join|invitations|system|rails|slack|oauth|facebook|google|docs|beta|admin|assets|upgrade|pricing|special_pricing|community_applications|417|saml_providers|merge_users|intro|bcorp|bhoy|sidekiq|message-bus|email_actions|contact_messages|css|roboto\\.css|vuetify-layers\\.css)': {
+        target: `http://localhost:${railsPort}`,
         changeOrigin: true,
       },
       '/cable': {
-        target: 'ws://localhost:3000',
+        target: `ws://localhost:${railsPort}`,
         ws: true,
       },
       '/collab_server': {
-        target: 'ws://localhost:3000',
+        target: `ws://localhost:${railsPort}`,
         ws: true,
       },
     },

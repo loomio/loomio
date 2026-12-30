@@ -3888,3 +3888,31 @@ sv:
     voter_roll_xlsx_description: Arbetsbok med blad för omröstningsinställningar och röstberättigade väljare för granskning före omröstning i Excel eller Google Kalkylark
     voter_roll_csv_description: CSV i klartext med omröstningsinställningar, röstberättigade väljare och inställda röstvikter
     manual_link_suffix: i användarhandboken för verifieringssteg
+  help_assistant:
+    title: Hjälpbot
+    sidebar_title: Hjälpbot
+    sidebar_subtitle: Fråga AI hur du använder Loomio
+    unavailable_description: Hjälpbot är avstängd just nu. Du kan läsa användarhandboken eller kontakta supporten i stället.
+    try_asking: Prova att fråga
+    starter_anonymous_voting: Hur ställer jag in anonym röstning?
+    starter_group_roles: Vad kan en gruppadmin göra?
+    starter_invite_people: Hur bjuder jag in personer till min grupp?
+    starter_notifications: Hur ändrar jag mina inställningar för e-postnotiser?
+    sources_heading: Från användarhandboken
+    report_unsatisfactory: Rapportera otillfredsställande svar
+    report_sent: Skickat till Loomios support
+    report_dialog_title: Rapportera otillfredsställande svar
+    report_dialog_intro: Detta skickar ett mejl till Loomios support med dina kontouppgifter och konversationen nedan så att vi kan hjälpa dig direkt och förbättra handboken.
+    report_preview_from: Från
+    report_preview_question: Fråga
+    report_preview_answer: Svar från Hjälpbot
+    report_note_label: Mer information (valfritt)
+    report_note_placeholder: Berätta vad som saknades, var oklart eller vad du behöver hjälp med
+    report_send_button: Skicka till supporten
+    report_error: Kunde inte skicka rapporten just nu. Försök igen.
+    searching_manual: Söker i användarhandboken...
+    input_label: Din fråga
+    input_placeholder: Fråga hur något i Loomio fungerar
+    source_note: Svaren kommer från Loomios användarhandbok
+    ask_button: Fråga
+    error_generic: Kunde inte hämta ett svar just nu. Försök igen.

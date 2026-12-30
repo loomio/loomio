@@ -19,6 +19,7 @@ copy: 복사
 copy_label: 클립보드에 코드 복사
 copied: 복사됨
 copy_failed: 복사하지 못했습니다
+ask_ai: "AI에게 묻기"
 machine_translation_notice: "이 페이지는 기계 번역되었습니다. 잘못되거나 불분명한 표현이 있으면 %{email}로 알려 주세요. 수정하겠습니다."
 alerts:
   note: 참고

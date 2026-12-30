@@ -3899,3 +3899,31 @@ he:
     voter_roll_xlsx_description: חוברת עבודה עם גיליונות הגדרות הסקר והמצביעים הזכאים לבדיקה לפני ההצבעה ב-Excel או ב-Google Sheets
     voter_roll_csv_description: קובץ CSV בטקסט פשוט המפרט את הגדרות הסקר, המצביעים הזכאים ומשקלי ההצבעה שהוגדרו
     manual_link_suffix: במדריך למשתמש לשלבי האימות
+  help_assistant:
+    title: בוט עזרה
+    sidebar_title: בוט עזרה
+    sidebar_subtitle: לשאול AI איך להשתמש ב-Loomio
+    unavailable_description: בוט העזרה כבוי כרגע. ניתן לעיין במדריך השימוש או לפנות לתמיכה.
+    try_asking: אפשר לשאול
+    starter_anonymous_voting: איך להגדיר הצבעה אנונימית?
+    starter_group_roles: מהן ההרשאות של מנהל קבוצה?
+    starter_invite_people: איך להזמין אנשים לקבוצה?
+    starter_notifications: איך לשנות הגדרות התראות בדוא״ל?
+    sources_heading: מתוך מדריך השימוש
+    report_unsatisfactory: דיווח על תשובה לא מספקת
+    report_sent: נשלח לתמיכה של Loomio
+    report_dialog_title: דיווח על תשובה לא מספקת
+    report_dialog_intro: פעולה זו תשלח דוא״ל לתמיכה של Loomio עם פרטי החשבון והשיחה שלמטה, כדי שנוכל לעזור ישירות ולשפר את המדריך.
+    report_preview_from: מאת
+    report_preview_question: שאלה
+    report_preview_answer: תשובת בוט העזרה
+    report_note_label: פרטים נוספים (לא חובה)
+    report_note_placeholder: אפשר לפרט מה היה חסר, לא ברור או במה צריך עזרה
+    report_send_button: שליחה לתמיכה
+    report_error: לא ניתן לשלוח את הדיווח כרגע. יש לנסות שוב.
+    searching_manual: בודק במדריך השימוש...
+    input_label: השאלה
+    input_placeholder: אפשר לשאול איך משהו עובד ב-Loomio
+    source_note: התשובות מבוססות על מדריך השימוש של Loomio
+    ask_button: לשאול
+    error_generic: לא ניתן לקבל תשובה כרגע. יש לנסות שוב.

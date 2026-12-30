@@ -3851,3 +3851,31 @@ en:
     aliases_deleted: 'Deleted 1 email alias | Deleted %{count} email aliases'
   batch_people:
     select_person: Select person
+  help_assistant:
+    title: Help Bot
+    sidebar_title: Help Bot
+    sidebar_subtitle: Ask AI how to use Loomio
+    unavailable_description: Help Bot is currently turned off. You can browse the user manual or contact support instead.
+    try_asking: Try asking
+    starter_anonymous_voting: How do I set up anonymous voting?
+    starter_group_roles: What can a group admin do?
+    starter_invite_people: How do I invite people to my group?
+    starter_notifications: How do I change my email notification settings?
+    sources_heading: From the user manual
+    report_unsatisfactory: Report unsatisfactory answer
+    report_sent: Sent to Loomio support
+    report_dialog_title: Report unsatisfactory answer
+    report_dialog_intro: This will email Loomio support with your account details and the conversation below so we can help you directly and improve the manual.
+    report_preview_from: From
+    report_preview_question: Question
+    report_preview_answer: Help Bot answer
+    report_note_label: Additional details (optional)
+    report_note_placeholder: Let us know what was missing, unclear, or what you need help with
+    report_send_button: Send to support
+    report_error: Could not send report right now. Please try again.
+    searching_manual: Checking the user manual...
+    input_label: Your question
+    input_placeholder: Ask how something in Loomio works
+    source_note: Answers come from the Loomio user manual
+    ask_button: Ask
+    error_generic: Could not get an answer right now. Please try again.

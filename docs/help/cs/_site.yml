@@ -19,6 +19,7 @@ copy: Kopírovat
 copy_label: Zkopírovat kód do schránky
 copied: Zkopírováno
 copy_failed: Nepodařilo se zkopírovat
+ask_ai: "Zeptat se AI"
 machine_translation_notice: "Tato stránka byla přeložena strojově. Pokud je některé slovo nesprávné nebo nejasné, napiš na %{email} a opravíme ho."
 alerts:
   note: Poznámka

@@ -3880,3 +3880,31 @@ ro:
     voter_roll_xlsx_description: Registru cu foi pentru setările Sondajului și Alegătorii eligibili, pentru verificare înainte de vot în Excel sau Google Sheets
     voter_roll_csv_description: CSV text simplu cu setările sondajului, alegătorii eligibili și ponderile voturilor configurate
     manual_link_suffix: în manualul de utilizare pentru pașii de verificare
+  help_assistant:
+    title: Bot de ajutor
+    sidebar_title: Bot de ajutor
+    sidebar_subtitle: Întreabă AI cum să folosești Loomio
+    unavailable_description: Botul de ajutor este dezactivat momentan. Poți consulta manualul de utilizare sau poți contacta asistența.
+    try_asking: Încearcă să întrebi
+    starter_anonymous_voting: Cum configurez votul anonim?
+    starter_group_roles: Ce poate face un admin de grup?
+    starter_invite_people: Cum invit oameni în grupul meu?
+    starter_notifications: Cum îmi schimb setările de notificări prin e-mail?
+    sources_heading: Din manualul de utilizare
+    report_unsatisfactory: Raportează răspuns nesatisfăcător
+    report_sent: Trimis la asistența Loomio
+    report_dialog_title: Raportează răspuns nesatisfăcător
+    report_dialog_intro: Aceasta va trimite un e-mail asistenței Loomio cu detaliile contului tău și conversația de mai jos, ca să te putem ajuta direct și să îmbunătățim manualul.
+    report_preview_from: De la
+    report_preview_question: Întrebare
+    report_preview_answer: Răspunsul botului de ajutor
+    report_note_label: Detalii suplimentare (opțional)
+    report_note_placeholder: Spune-ne ce lipsea, ce a fost neclar sau cu ce ai nevoie de ajutor
+    report_send_button: Trimite la asistență
+    report_error: Nu am putut trimite raportul acum. Încearcă din nou.
+    searching_manual: Se verifică manualul de utilizare...
+    input_label: Întrebarea ta
+    input_placeholder: Întreabă cum funcționează ceva în Loomio
+    source_note: Răspunsurile provin din manualul de utilizare Loomio
+    ask_button: Întreabă
+    error_generic: Nu am putut obține un răspuns acum. Încearcă din nou.

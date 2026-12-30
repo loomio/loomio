@@ -19,6 +19,7 @@ copy: Kopiuj
 copy_label: Kopiuj kod do schowka
 copied: Skopiowano
 copy_failed: Nie udało się skopiować
+ask_ai: "Zapytaj AI"
 machine_translation_notice: "Ta strona została przetłumaczona automatycznie. Jeśli jakieś słowo jest błędne lub niejasne, napisz na adres %{email}, a poprawimy je."
 alerts:
   note: Uwaga

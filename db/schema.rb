@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.2].define(version: 2026_12_23_000000) do
+ActiveRecord::Schema[8.2].define(version: 2026_12_30_155500) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -394,6 +394,21 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_23_000000) do
     t.index ["parent_id"], name: "index_groups_on_parent_id"
     t.index ["subscription_id"], name: "groups_subscription_id_idx"
     t.index ["token"], name: "index_groups_on_token", unique: true
+  end
+
+  create_table "help_bot_questions", force: :cascade do |t|
+    t.string "summary", null: false
+    t.string "locale", default: "en", null: false
+    t.string "source", default: "help", null: false
+    t.jsonb "cited_paths", default: [], null: false
+    t.boolean "answered_from_docs", default: false, null: false
+    t.datetime "reported_at"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["answered_from_docs"], name: "index_help_bot_questions_on_answered_from_docs"
+    t.index ["created_at"], name: "index_help_bot_questions_on_created_at"
+    t.index ["locale"], name: "index_help_bot_questions_on_locale"
+    t.index ["reported_at"], name: "index_help_bot_questions_on_reported_at"
   end
 
   create_table "legacy_anonymous_vote_reasons", primary_key: "anonymous_ballot_id", id: :uuid, default: nil, force: :cascade do |t|
