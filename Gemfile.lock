@@ -279,7 +279,7 @@ GEM
       net-smtp
     marcel (2.1.0)
     maxminddb (0.1.22)
-    mini_magick (5.4.1)
+    mini_magick (5.4.2)
       logger
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
