@@ -250,7 +250,7 @@ GEM
       ice_cube (~> 0.16)
       logger
     ice_cube (0.17.0)
-    image_processing (2.3.2)
+    image_processing (2.3.4)
     importmap-rails (2.2.3)
       actionpack (>= 6.0.0)
       activesupport (>= 6.0.0)
@@ -606,7 +606,7 @@ DEPENDENCIES
   friendly_id (~> 5.7.0)
   googleauth
   icalendar
-  image_processing (~> 2.2)
+  image_processing (~> 2.3)
   json
   maxminddb
   mini_magick (~> 5.4)
