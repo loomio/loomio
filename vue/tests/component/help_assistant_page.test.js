@@ -356,6 +356,43 @@ describe('help/page.vue', () => {
     expect(citation.attributes('href')).toBe('/policy/privacy/#location-of-data');
   });
 
+  it('renders inline screenshots and opens lightbox on click', async () => {
+    state.askMock.mockResolvedValue({
+      answer: '1. Open Settings -> Manage Subscription.',
+      answer_html: '<ol><li>Open Settings.<figure class="help-assistant-screenshot" data-screenshot-index="0"><img src="/policy/subscriptions/switch-annual.png" alt="Switch to annual billing" data-screenshot-index="0" /></figure></li></ol>',
+      citations: [],
+      screenshots: [
+        {
+          key: 'policy/subscriptions/switch-annual.png',
+          alt: 'Switch to annual billing',
+          url: '/policy/subscriptions/switch-annual.png',
+          light_urls: ['/policy/subscriptions/switch-annual.png'],
+          dark_urls: ['/policy/subscriptions/switch-annual.png'],
+          page_path: 'policy/subscriptions',
+          page_url: '/policy/subscriptions/'
+        }
+      ],
+      answered_from_docs: true,
+      report_token: 'tok-shot'
+    });
+
+    wrapper = mountHelpPage('en');
+    await flushPromises();
+    await wrapper.findAll('.help-assistant-page__starter')[0].trigger('click');
+    await flushPromises();
+
+    const img = wrapper.find('.help-assistant-page__answer img[data-screenshot-index="0"]');
+    expect(img.exists()).toBe(true);
+    expect(img.attributes('src')).toBe('/policy/subscriptions/switch-annual.png');
+
+    await img.trigger('click');
+    await flushPromises();
+
+    const lightboxImg = wrapper.find('.help-assistant-page__lightbox-img');
+    expect(lightboxImg.exists()).toBe(true);
+    expect(lightboxImg.attributes('alt')).toBe('Switch to annual billing');
+  });
+
   it('hides report button when contact support is disabled', async () => {
     state.showContact = false;
     state.askMock.mockResolvedValue({

@@ -258,6 +258,64 @@ class HelpAssistantServiceTest < ActiveSupport::TestCase
     end
   end
 
+  test "renders validated inline screenshots inside numbered steps and strips invented keys" do
+    Dir.mktmpdir do |public_dir|
+      subs_dir = Pathname(public_dir).join("policy/subscriptions")
+      subs_dir.mkpath
+      subs_dir.join("switch-annual.png").write("fake-png")
+      subs_dir.join("index.html").write(<<~HTML)
+        <!doctype html>
+        <html>
+          <body>
+            <main>
+              <article class="prose">
+                <h1>Subscription management</h1>
+                <h2 id="switching-from-monthly-to-annual-billing">Switching from monthly to annual billing</h2>
+                <p><img src="/policy/subscriptions/switch-annual.png" alt="Switch to annual billing callout"></p>
+              </article>
+            </main>
+          </body>
+        </html>
+      HTML
+
+      manual_index = HelpManualIndex.new(public_root: public_dir)
+      fake_client = FakeClient.new(
+        {
+          answer: <<~MD,
+            1. Open **Settings → Manage Subscription**.
+
+            [[screenshot:policy/subscriptions/switch-annual.png]]
+
+            2. Confirm payment.
+
+            [[screenshot:does/not/exist.png]]
+          MD
+          citations: [ { path: "policy/subscriptions", anchor: "switching-from-monthly-to-annual-billing" } ],
+          answered_from_docs: true,
+          question_summary: "How to switch from monthly to annual billing"
+        }
+      )
+
+      result = HelpAssistantService.ask(
+        question: "How do we switch from monthly to annual?",
+        locale: "en",
+        source: "help",
+        actor: @user,
+        client: fake_client,
+        manual_index: manual_index
+      )
+
+      assert_equal 1, result.screenshots.size
+      assert_equal "policy/subscriptions/switch-annual.png", result.screenshots.first.key
+      assert_equal "/policy/subscriptions/switch-annual.png", result.screenshots.first.url
+      assert_includes result.answer_html, 'class="help-assistant-screenshot"'
+      assert_includes result.answer_html, 'src="/policy/subscriptions/switch-annual.png"'
+      assert_equal 1, result.answer_html.scan("<ol>").size
+      refute_includes result.answer_html, "does/not/exist.png"
+      refute_includes result.answer, "[[screenshot:"
+    end
+  end
+
   test "rejects tampered or another user's report token" do
     token = HelpAssistantService.sign_report_payload(
       user_id: @user.id,

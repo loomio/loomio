@@ -14,6 +14,9 @@ class HelpAssistantService
   HISTORY_TURNS_MAX = 8
   HISTORY_MESSAGE_LENGTH_MAX = 2_000
   CITATIONS_MAX = 5
+  SCREENSHOTS_MAX = 3
+  SCREENSHOT_TOKEN_PATTERN = /\[\[screenshot:([^\]]+)\]\]/i
+  SCREENSHOT_PLACEHOLDER_PREFIX = "LOOMIOHELPBOTSCREENSHOTSLOT"
   HOUR_LIMIT_MAX = 15
   DAY_LIMIT_MAX = 40
   PUBLIC_HOUR_LIMIT_MAX = 10
@@ -32,7 +35,12 @@ class HelpAssistantService
   class InvalidReportContact < StandardError; end
 
   Citation = Data.define(:path, :anchor, :title, :section_title, :url)
-  Result = Data.define(:answer, :answer_html, :citations, :answered_from_docs, :report_token)
+  Screenshot = Data.define(:key, :alt, :url, :light_urls, :dark_urls, :page_path, :page_url)
+  Result = Data.define(:answer, :answer_html, :citations, :screenshots, :answered_from_docs, :report_token) do
+    def initialize(answer:, answer_html:, citations:, answered_from_docs:, report_token:, screenshots: [])
+      super
+    end
+  end
 
   def self.enabled?
     ENV["LOOMIO_AI_HELP"].present?
@@ -72,7 +80,11 @@ class HelpAssistantService
     )
 
     citations = resolve_citations(response[:citations], locale: resolved_locale, manual_index: manual_index)
-    answer_html = render_answer_html(response[:answer])
+    clean_answer, answer_html, screenshots = resolve_answer_and_screenshots(
+      response[:answer],
+      locale: resolved_locale,
+      manual_index: manual_index
+    )
 
     question_log = log_question_summary(
       summary: response[:question_summary],
@@ -87,7 +99,7 @@ class HelpAssistantService
       public_access: signed_in_actor.nil?,
       question_log_id: question_log&.id,
       question: cleaned_question,
-      answer: response[:answer],
+      answer: clean_answer,
       locale: resolved_locale,
       source: resolved_source,
       cited_paths: citations.map(&:path),
@@ -96,9 +108,10 @@ class HelpAssistantService
     )
 
     Result.new(
-      answer: response[:answer],
+      answer: clean_answer,
       answer_html: answer_html,
       citations: citations,
+      screenshots: screenshots,
       answered_from_docs: response[:answered_from_docs],
       report_token: report_token
     )
@@ -320,6 +333,64 @@ class HelpAssistantService
     end
   end
   private_class_method :visitor_status_for
+
+  def self.resolve_answer_and_screenshots(raw_answer, locale:, manual_index:)
+    screenshots = []
+    seen = {}
+    # Keep screenshots placed between numbered/bulleted steps inside the
+    # preceding list item so Redcarpet does not split <ol> and restart at 1.
+    normalized_raw = raw_answer.to_s.gsub(
+      /(^[ \t]*(?:\d+\.|[-*+])[ \t]+[^\n]+)\r?\n+[ \t]*(#{SCREENSHOT_TOKEN_PATTERN})/,
+      "\\1\n   \\2"
+    )
+    markdown_with_slots = normalized_raw.gsub(SCREENSHOT_TOKEN_PATTERN) do
+      raw_key = Regexp.last_match(1).to_s.strip
+      record = manual_index.find_screenshot(raw_key)
+      next "" unless record && !seen[record.key] && screenshots.length < SCREENSHOTS_MAX
+
+      sources = manual_index.screenshot_sources(record, locale: locale)
+      next "" unless sources
+
+      seen[record.key] = true
+      index = screenshots.length
+      screenshots << Screenshot.new(
+        key: sources[:key],
+        alt: sources[:alt],
+        url: sources[:url],
+        light_urls: sources[:light_urls],
+        dark_urls: sources[:dark_urls],
+        page_path: sources[:page_path],
+        page_url: sources[:page_url]
+      )
+      "   #{SCREENSHOT_PLACEHOLDER_PREFIX}#{index}END"
+    end
+
+    clean_answer = raw_answer.to_s
+      .gsub(/^[ \t]*#{SCREENSHOT_TOKEN_PATTERN}[ \t]*\r?\n?/, "")
+      .gsub(SCREENSHOT_TOKEN_PATTERN, "")
+      .gsub(/\n{3,}/, "\n\n")
+      .strip
+
+    html = render_answer_html(markdown_with_slots)
+    screenshots.each_with_index do |screenshot, index|
+      token = "#{SCREENSHOT_PLACEHOLDER_PREFIX}#{index}END"
+      figure = render_screenshot_figure(screenshot, index)
+      html = html.gsub(%r{<p>\s*#{Regexp.escape(token)}\s*</p>}, figure)
+      html = html.gsub(token, figure)
+    end
+
+    [ clean_answer, html, screenshots ]
+  end
+  private_class_method :resolve_answer_and_screenshots
+
+  def self.render_screenshot_figure(screenshot, index)
+    src = CGI.escape_html(screenshot.url.to_s)
+    alt = CGI.escape_html(screenshot.alt.to_s)
+    %(<figure class="help-assistant-screenshot" data-screenshot-index="#{index}">) +
+      %(<img src="#{src}" alt="#{alt}" loading="lazy" decoding="async" data-screenshot-index="#{index}" />) +
+      %(</figure>)
+  end
+  private_class_method :render_screenshot_figure
 
   def self.render_answer_html(markdown)
     HasRichText.sanitize_html(MarkdownService.render_html(markdown.to_s)).to_s

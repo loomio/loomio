@@ -149,4 +149,49 @@ class HelpManualIndexTest < ActiveSupport::TestCase
       assert_includes index.corpus_prompt, "ANCHORS: location-of-data"
     end
   end
+
+  test "indexes real manual and site screenshots and resolves localized and dark urls" do
+    manual_shot = @index.find_screenshot("user_manual/groups/settings/group_profile.png")
+    assert_not_nil manual_shot
+    assert_includes @index.corpus_prompt, "[SCREENSHOT: user_manual/groups/settings/group_profile.png |"
+
+    en_sources = @index.screenshot_sources(manual_shot, locale: "en")
+    assert_equal [ "/docs/en/user_manual/groups/settings/group_profile.png" ], en_sources[:light_urls]
+    assert_equal "/docs-screenshots/en/dark/user_manual/groups/settings/group_profile.png", en_sources[:dark_urls].first
+
+    fr_sources = @index.screenshot_sources(manual_shot, locale: "fr")
+    assert_equal "/docs-screenshots/fr/user_manual/groups/settings/group_profile.png", fr_sources[:light_urls].first
+    assert_equal "/docs/en/user_manual/groups/settings/group_profile.png", fr_sources[:light_urls].last
+
+    Dir.mktmpdir do |public_dir|
+      subs_dir = Pathname(public_dir).join("policy/subscriptions")
+      subs_dir.mkpath
+      subs_dir.join("switch-annual.png").write("fake-png")
+      subs_dir.join("index.html").write(<<~HTML)
+        <!doctype html>
+        <html>
+          <body>
+            <main>
+              <article class="prose">
+                <h1>Subscription management</h1>
+                <h2 id="switching-from-monthly-to-annual-billing">Switching from monthly to annual billing</h2>
+                <p><img src="/policy/subscriptions/switch-annual.png" alt="Switch to annual billing callout"></p>
+                <p><img src="/images/brand/logo.png" alt="Loomio logo"></p>
+                <p><img src="/policy/subscriptions/missing.png" alt="Missing image"></p>
+              </article>
+            </main>
+          </body>
+        </html>
+      HTML
+
+      index = HelpManualIndex.new(public_root: public_dir)
+      site_shot = index.find_screenshot("policy/subscriptions/switch-annual.png")
+      assert_not_nil site_shot
+      assert_equal "Switch to annual billing callout", site_shot.alt
+      assert_equal "/policy/subscriptions/switch-annual.png", index.screenshot_sources(site_shot)[:url]
+      assert_includes index.corpus_prompt, "[SCREENSHOT: policy/subscriptions/switch-annual.png | Switch to annual billing callout]"
+      assert_nil index.find_screenshot("images/brand/logo.png")
+      assert_nil index.find_screenshot("policy/subscriptions/missing.png")
+    end
+  end
 end

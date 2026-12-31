@@ -2,10 +2,12 @@
 import { computed, nextTick, onMounted, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { useI18n } from 'vue-i18n';
+import { useTheme } from 'vuetify';
 import {
   mdiArrowRight,
   mdiBookOpenPageVariant,
   mdiCheck,
+  mdiClose,
   mdiDeleteOutline,
   mdiFaceAgent,
   mdiOpenInNew,
@@ -29,6 +31,8 @@ const MAX_REPORT_NOTE_LENGTH = 2000;
 
 const route = useRoute();
 const { t, locale } = useI18n();
+const theme = useTheme();
+const isDarkTheme = computed(() => Boolean(theme.global.current.value?.dark));
 
 syncHelpAssistantOwner();
 
@@ -46,6 +50,10 @@ const loading = ref(false);
 const messagesContainer = ref(null);
 const turnstileToken = ref('');
 const turnstileWidget = ref(null);
+
+const lightboxOpen = ref(false);
+const lightboxScreenshot = ref(null);
+const lightboxSrc = ref('');
 
 const reportDialogOpen = ref(false);
 const reportingMessage = ref(null);
@@ -180,11 +188,13 @@ async function askQuestion(rawText = draft.value) {
       content: response.answer,
       answerHtml: response.answer_html,
       citations: response.citations || [],
+      screenshots: response.screenshots || [],
       answeredFromDocs: Boolean(response.answered_from_docs),
       reportToken: response.report_token,
       questionText: question,
       reported: false
     });
+    nextTick(syncInlineScreenshots);
   } catch (error) {
     helpAssistantState.messages.pop();
     draft.value = question;
@@ -255,12 +265,71 @@ async function sendReport() {
   }
 }
 
+function screenshotCandidates(screenshot) {
+  if (!screenshot) return [];
+  const urls = isDarkTheme.value ? screenshot.dark_urls : screenshot.light_urls;
+  if (Array.isArray(urls) && urls.length > 0) return urls;
+  return screenshot.url ? [screenshot.url] : [];
+}
+
+function applyScreenshotCandidates(img, screenshot) {
+  const candidates = screenshotCandidates(screenshot);
+  if (candidates.length === 0) return;
+
+  let index = 0;
+  img.onerror = () => {
+    index += 1;
+    if (index < candidates.length) {
+      img.src = candidates[index];
+    } else {
+      img.onerror = null;
+    }
+  };
+  if (img.getAttribute('src') !== candidates[0]) {
+    img.src = candidates[0];
+  }
+}
+
+function syncInlineScreenshots() {
+  const container = messagesContainer.value;
+  if (!container) return;
+
+  const assistantMessages = messages.value.filter(entry => entry.role === 'assistant');
+  const bubbles = container.querySelectorAll('.help-assistant-page__bubble--assistant');
+  bubbles.forEach((bubble, bubbleIndex) => {
+    const message = assistantMessages[bubbleIndex];
+    if (!message?.screenshots?.length) return;
+
+    bubble.querySelectorAll('img[data-screenshot-index]').forEach((img) => {
+      const idx = Number(img.dataset.screenshotIndex);
+      const screenshot = message.screenshots[idx];
+      if (screenshot) applyScreenshotCandidates(img, screenshot);
+    });
+  });
+}
+
+function onAnswerClick(event, message) {
+  const img = event.target?.closest?.('img[data-screenshot-index]');
+  if (!img) return;
+
+  const idx = Number(img.dataset.screenshotIndex);
+  const screenshot = message?.screenshots?.[idx];
+  lightboxScreenshot.value = screenshot || { alt: img.alt || '', url: img.currentSrc || img.src };
+  lightboxSrc.value = img.currentSrc || img.src || screenshotCandidates(screenshot)[0] || '';
+  lightboxOpen.value = true;
+}
+
+watch(isDarkTheme, () => {
+  nextTick(syncInlineScreenshots);
+});
+
 onMounted(() => {
   EventBus.$emit('currentComponent', {
     titleKey: 'help_assistant.title'
   });
   if (messages.value.length > 0) {
     scrollToBottom();
+    nextTick(syncInlineScreenshots);
   }
 });
 </script>
@@ -325,7 +394,10 @@ v-main
               p.mb-0 {{ message.content }}
 
             .help-assistant-page__bubble.help-assistant-page__bubble--assistant(v-else)
-              .help-assistant-page__answer(v-html="message.answerHtml")
+              .help-assistant-page__answer(
+                v-html="message.answerHtml"
+                @click="onAnswerClick($event, message)"
+              )
 
               .help-assistant-page__citations.mt-3(v-if="message.citations.length > 0")
                 .text-body-medium.text-medium-emphasis.mb-1 {{ t('help_assistant.sources_heading') }}
@@ -405,6 +477,27 @@ v-main
                 :disabled="!canSubmit"
                 :append-icon="mdiSend"
               ) {{ t('help_assistant.ask_button') }}
+
+  v-dialog.help-assistant-page__lightbox(
+    v-model="lightboxOpen"
+    max-width="960"
+  )
+    v-card(v-if="lightboxScreenshot")
+      v-card-title.d-flex.align-center.justify-space-between.py-3.px-4
+        span.text-body-medium.text-medium-emphasis.text-truncate.pr-3 {{ lightboxScreenshot.alt }}
+        v-btn(
+          icon
+          variant="text"
+          size="small"
+          :aria-label="t('common.action.cancel')"
+          @click="lightboxOpen = false"
+        )
+          v-icon(:icon="mdiClose")
+      v-card-text.pa-3.pt-0.text-center
+        img.help-assistant-page__lightbox-img(
+          :src="lightboxSrc"
+          :alt="lightboxScreenshot.alt"
+        )
 
   v-dialog.help-assistant-page__report-dialog(
     v-model="reportDialogOpen"
@@ -589,5 +682,33 @@ v-main
 
 .help-assistant-page__answer :deep(p) {
   margin-bottom: 8px;
+}
+
+.help-assistant-page__answer :deep(.help-assistant-screenshot) {
+  margin: 10px 0 14px;
+}
+
+.help-assistant-page__answer :deep(.help-assistant-screenshot img) {
+  display: block;
+  max-width: 100%;
+  max-height: 360px;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid rgba(var(--v-theme-on-surface), 0.14);
+  cursor: zoom-in;
+  background: rgb(var(--v-theme-surface));
+}
+
+.help-assistant-page__report-preview :deep(.help-assistant-screenshot) {
+  display: none;
+}
+
+.help-assistant-page__lightbox-img {
+  max-width: 100%;
+  max-height: 78vh;
+  width: auto;
+  height: auto;
+  border-radius: 6px;
 }
 </style>

@@ -40,6 +40,17 @@ class Api::V1::HelpAssistantController < Api::V1::RestfulController
       answer: result.answer,
       answer_html: result.answer_html,
       citations: result.citations.map { |c| { path: c.path, anchor: c.anchor, title: c.title, section_title: c.section_title, url: c.url } },
+      screenshots: result.screenshots.map do |s|
+        {
+          key: s.key,
+          alt: s.alt,
+          url: s.url,
+          light_urls: s.light_urls,
+          dark_urls: s.dark_urls,
+          page_path: s.page_path,
+          page_url: s.page_url
+        }
+      end,
       answered_from_docs: result.answered_from_docs,
       report_token: result.report_token
     }

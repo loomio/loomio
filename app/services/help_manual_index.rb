@@ -36,9 +36,13 @@ class HelpManualIndex
 
   SITE_NOISE_SELECTOR = "script, style, svg, noscript, nav, footer, [aria-hidden='true']"
   SITE_ANCHOR_MAX = 25
+  SCREENSHOT_EXTENSIONS = /\.(?:png|jpe?g|webp)\z/i
+  HOSTED_SCREENSHOTS_ROOT = "https://user-manual-screenshots.loomio.com"
+  LOCAL_SCREENSHOTS_ROOT = "/docs-screenshots"
 
   Heading = Data.define(:id, :title)
-  Page = Data.define(:path, :source_path, :title, :headings, :content, :kind) do
+  Screenshot = Data.define(:key, :alt, :page_path, :kind, :logical_path, :url)
+  Page = Data.define(:path, :source_path, :title, :headings, :content, :kind, :screenshots) do
     def manual?
       kind == :manual
     end
@@ -63,6 +67,7 @@ class HelpManualIndex
     @site_specs_by_path = SITE_PAGES.index_by { |spec| normalize_path(spec.fetch(:path)) }
     @pages = load_pages + load_site_pages
     @pages_by_path = @pages.index_by(&:path)
+    @screenshots_by_key = @pages.flat_map(&:screenshots).index_by(&:key)
     @redirects = load_redirects
     @published_locales = load_published_locales
     @localized_metadata = {}
@@ -70,6 +75,61 @@ class HelpManualIndex
   end
 
   attr_reader :pages, :corpus_prompt
+
+  def find_screenshot(raw_key)
+    normalized = raw_key.to_s.strip.sub(%r{\A/+}, "").split("#", 2).first.to_s
+    return nil if normalized.blank?
+
+    @screenshots_by_key[normalized]
+  end
+
+  def screenshot_sources(screenshot, locale: "en")
+    return nil unless screenshot
+
+    page = @pages_by_path[screenshot.page_path]
+    page_url = page ? url_for(page, locale: locale) : nil
+
+    if screenshot.kind == :site
+      {
+        key: screenshot.key,
+        alt: screenshot.alt,
+        url: screenshot.url,
+        light_urls: [ screenshot.url ],
+        dark_urls: [ screenshot.url ],
+        page_path: screenshot.page_path,
+        page_url: page_url
+      }
+    else
+      resolved = resolve_locale(locale)
+      logical = screenshot.logical_path
+      english_url = "/docs/en/#{logical}"
+      local_en_dark = "#{LOCAL_SCREENSHOTS_ROOT}/en/dark/#{logical}"
+      hosted_en_dark = "#{HOSTED_SCREENSHOTS_ROOT}/en/dark/#{logical}"
+
+      if resolved == "en"
+        light_urls = [ english_url ]
+        dark_urls = [ local_en_dark, hosted_en_dark, english_url ]
+      else
+        local_light = "#{LOCAL_SCREENSHOTS_ROOT}/#{resolved}/#{logical}"
+        hosted_light = "#{HOSTED_SCREENSHOTS_ROOT}/#{resolved}/#{logical}"
+        local_dark = "#{LOCAL_SCREENSHOTS_ROOT}/#{resolved}/dark/#{logical}"
+        hosted_dark = "#{HOSTED_SCREENSHOTS_ROOT}/#{resolved}/dark/#{logical}"
+
+        light_urls = [ local_light, hosted_light, english_url ]
+        dark_urls = [ local_dark, hosted_dark, local_light, hosted_light, local_en_dark, hosted_en_dark, english_url ]
+      end
+
+      {
+        key: screenshot.key,
+        alt: screenshot.alt,
+        url: light_urls.first,
+        light_urls: light_urls.uniq,
+        dark_urls: dark_urls.uniq,
+        page_path: screenshot.page_path,
+        page_url: page_url
+      }
+    end
+  end
 
   # Resolves a manual or site path from <help-btn>, /docs URLs, site URLs, or
   # model citations into a published Page, stripping locale prefixes, anchors,
@@ -205,8 +265,9 @@ class HelpManualIndex
       raw_markdown = file_path.read
       title = extract_title(raw_markdown) || nav_title
       headings = extract_headings(raw_markdown)
-      cleaned_content = clean_markdown(raw_markdown)
       canonical_path = normalize_path(source_path)
+      screenshots = []
+      cleaned_content = clean_markdown(raw_markdown, source_path: source_path, page_path: canonical_path, screenshots: screenshots)
 
       Page.new(
         path: canonical_path,
@@ -214,7 +275,8 @@ class HelpManualIndex
         title: title,
         headings: headings,
         content: cleaned_content,
-        kind: :manual
+        kind: :manual,
+        screenshots: screenshots
       )
     end
   end
@@ -231,7 +293,8 @@ class HelpManualIndex
 
       title = spec[:title].presence || extract_site_title(doc, container) || canonical_path
       headings = extract_site_headings(container, title)
-      content = extract_site_content(container)
+      screenshots = []
+      content = extract_site_content(container, page_path: canonical_path, screenshots: screenshots)
       next if content.blank?
 
       Page.new(
@@ -240,7 +303,8 @@ class HelpManualIndex
         title: title,
         headings: headings,
         content: content,
-        kind: :site
+        kind: :site,
+        screenshots: screenshots
       )
     end
   end
@@ -297,15 +361,15 @@ class HelpManualIndex
     headings
   end
 
-  def extract_site_content(container)
+  def extract_site_content(container, page_path:, screenshots:)
     fragment = container.dup
     fragment.css(SITE_NOISE_SELECTOR).remove
     blocks = []
-    collect_site_blocks(fragment, blocks)
+    collect_site_blocks(fragment, blocks, page_path: page_path, screenshots: screenshots)
     blocks.join("\n\n").gsub(/\n{3,}/, "\n\n").strip
   end
 
-  def collect_site_blocks(node, blocks)
+  def collect_site_blocks(node, blocks, page_path:, screenshots:)
     node.children.each do |child|
       next unless child.element?
 
@@ -314,13 +378,28 @@ class HelpManualIndex
         text = clean_inline_text(child.text)
         level = child.name[1].to_i
         blocks << "#{'#' * level} #{text}" if text.present?
+      when "img"
+        if (marker = register_site_screenshot(child, page_path: page_path, screenshots: screenshots))
+          blocks << marker
+        end
       when "p", "blockquote"
         text = clean_inline_text(child.text)
         blocks << text if text.present?
+        child.css("img").each do |img|
+          if (marker = register_site_screenshot(img, page_path: page_path, screenshots: screenshots))
+            blocks << marker
+          end
+        end
       when "ul", "ol"
         items = child.xpath("./li").filter_map do |li|
           text = clean_inline_text(li.text)
-          "- #{text}" if text.present?
+          shot_markers = li.css("img").filter_map do |img|
+            register_site_screenshot(img, page_path: page_path, screenshots: screenshots)
+          end
+          parts = []
+          parts << "- #{text}" if text.present?
+          parts.concat(shot_markers)
+          parts.join("\n") if parts.any?
         end
         blocks << items.join("\n") if items.any?
       when "table"
@@ -336,7 +415,7 @@ class HelpManualIndex
           next if detail_child.element? && detail_child.name == "summary"
 
           if detail_child.element?
-            collect_site_blocks_for_element(detail_child, blocks)
+            collect_site_blocks_for_element(detail_child, blocks, page_path: page_path, screenshots: screenshots)
           else
             text = clean_inline_text(detail_child.text)
             blocks << text if text.present?
@@ -348,20 +427,51 @@ class HelpManualIndex
       when "button"
         next
       else
-        collect_site_blocks(child, blocks)
+        collect_site_blocks(child, blocks, page_path: page_path, screenshots: screenshots)
       end
     end
   end
 
-  def collect_site_blocks_for_element(element, blocks)
+  def collect_site_blocks_for_element(element, blocks, page_path:, screenshots:)
     case element.name
-    when "p", "blockquote", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "table", "details", "pre"
+    when "p", "blockquote", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "table", "details", "pre", "img"
       wrapper = Nokogiri::XML::Node.new("div", element.document)
       wrapper.add_child(element.dup)
-      collect_site_blocks(wrapper, blocks)
+      collect_site_blocks(wrapper, blocks, page_path: page_path, screenshots: screenshots)
     else
-      collect_site_blocks(element, blocks)
+      collect_site_blocks(element, blocks, page_path: page_path, screenshots: screenshots)
     end
+  end
+
+  def register_site_screenshot(img, page_path:, screenshots:)
+    raw_src = img["src"].to_s.strip
+    alt = clean_inline_text(img["alt"])
+    return nil if raw_src.blank? || alt.blank?
+    return nil if raw_src.match?(%r{\A(?:https?:|data:|//)}i)
+
+    clean_src = raw_src.split("?", 2).first.to_s.split("#", 2).first.to_s
+    return nil unless clean_src.match?(SCREENSHOT_EXTENSIONS)
+
+    resolved_path = if clean_src.start_with?("/")
+      clean_src.sub(%r{\A/+}, "")
+    else
+      Pathname(page_path).join(clean_src).cleanpath.to_s.sub(%r{\A/+}, "")
+    end
+    return nil if resolved_path.blank? || resolved_path.start_with?("..", "images/brand/")
+    return nil unless @public_root.join(resolved_path).file?
+
+    url = "/#{resolved_path}"
+    unless screenshots.any? { |s| s.key == resolved_path }
+      screenshots << Screenshot.new(
+        key: resolved_path,
+        alt: alt,
+        page_path: page_path,
+        kind: :site,
+        logical_path: resolved_path,
+        url: url
+      )
+    end
+    "[SCREENSHOT: #{resolved_path} | #{alt}]"
   end
 
   def clean_inline_text(raw)
@@ -554,10 +664,38 @@ class HelpManualIndex
     headings
   end
 
-  def clean_markdown(markdown)
+  def clean_markdown(markdown, source_path:, page_path:, screenshots:)
+    source_dir = Pathname(source_path).dirname
     markdown
       .gsub(/<!--.*?-->/m, "")
-      .gsub(/!\[[^\]]*\]\([^)]+\)/, "")
+      .gsub(/!\[([^\]]*)\]\(([^)]+)\)/) do
+        alt = clean_inline_text(Regexp.last_match(1))
+        raw_src = Regexp.last_match(2).to_s.strip.split(/\s+/, 2).first.to_s
+        clean_src = raw_src.split("?", 2).first.to_s.split("#", 2).first.to_s
+        next "" if alt.blank? || clean_src.blank? || clean_src.match?(%r{\A(?:https?:|data:|//)}i)
+        next "" unless clean_src.match?(SCREENSHOT_EXTENSIONS)
+
+        logical_path = if clean_src.start_with?("/en/")
+          clean_src.delete_prefix("/en/")
+        elsif clean_src.start_with?("/")
+          clean_src.sub(%r{\A/+}, "")
+        else
+          source_dir.join(clean_src).cleanpath.to_s
+        end
+        next "" if logical_path.start_with?("..") || !@english_root.join(logical_path).file?
+
+        unless screenshots.any? { |s| s.key == logical_path }
+          screenshots << Screenshot.new(
+            key: logical_path,
+            alt: alt,
+            page_path: page_path,
+            kind: :manual,
+            logical_path: logical_path,
+            url: "/docs/en/#{logical_path}"
+          )
+        end
+        "[SCREENSHOT: #{logical_path} | #{alt}]"
+      end
       .gsub(/\n{3,}/, "\n\n")
       .strip
   end
