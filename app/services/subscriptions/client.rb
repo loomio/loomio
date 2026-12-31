@@ -18,7 +18,11 @@ module Subscriptions
       response = post_json("/api/v1/sessions",
         session: {
           target: { kind: "group", group_id: group.key },
-          organization: { id: group.key, name: group.name },
+          organization: {
+            id: group.key,
+            name: group.name,
+            members_count: group.org_members_count
+          },
           user: { id: user.id.to_s, name: user.name, email: user.email },
           billing_owner: group.billing_owner,
           callback_url: callback_url,

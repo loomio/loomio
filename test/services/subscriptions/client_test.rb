@@ -32,6 +32,7 @@ class Subscriptions::ClientTest < ActiveSupport::TestCase
         body.dig("target", "kind") == "group" &&
         body.dig("target", "group_id") == @group.key &&
         body.dig("organization", "id") == @group.key &&
+        body.dig("organization", "members_count") == @group.org_members_count &&
         body.dig("user", "email") == @user.email &&
         body.fetch("billing_owner") == "none"
     end
