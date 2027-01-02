@@ -91,9 +91,15 @@ if (discussion.value && discussion.value.discussionTemplateId && (isGroupMember.
   }).catch(() => {});
 }
 
-if (group) {
-  Records.pollTemplates.fetchByGroupId(templateGroupId.value);
-}
+watch(
+  () => [Boolean(group), templateGroupId.value],
+  ([hasGroup, groupId]) => {
+    if (hasGroup) {
+      Records.pollTemplates.fetchByGroupId(groupId);
+    }
+  },
+  { immediate: true }
+);
 
 EventBus.$on('sortPollTemplates', () => { isSorting.value = true; });
 </script>

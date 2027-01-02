@@ -26,7 +26,14 @@ export default new class PollTemplateService {
         menu: true,
         canPerform() { return !pollTemplate.id && group.adminsInclude(Session.user()); },
         to() {
-          return `/poll_templates/new?template_key=${pollTemplate.key}&group_id=${group.id}&return_to=${Session.returnTo()}`;
+          return {
+            path: '/poll_templates/new',
+            query: {
+              template_key: pollTemplate.key,
+              group_id: group.id,
+              return_to: Session.returnTo()
+            }
+          };
         }
       },
 
@@ -36,7 +43,10 @@ export default new class PollTemplateService {
         menu: true,
         canPerform() { return pollTemplate.id && service.canEditTemplate(pollTemplate, group); },
         to() {
-          return `/poll_templates/${pollTemplate.id}/edit?&return_to=${Session.returnTo()}`;
+          return {
+            path: `/poll_templates/${pollTemplate.id}/edit`,
+            query: { return_to: Session.returnTo() }
+          };
         }
       },
 
@@ -46,7 +56,14 @@ export default new class PollTemplateService {
         menu: true,
         canPerform() { return pollTemplate.id && service.canEditTemplate(pollTemplate, group); },
         to() {
-          return `/poll_templates/new?template_id=${pollTemplate.id}&group_id=${group.id}&return_to=${Session.returnTo()}`;
+          return {
+            path: '/poll_templates/new',
+            query: {
+              template_id: pollTemplate.id,
+              group_id: group.id,
+              return_to: Session.returnTo()
+            }
+          };
         }
       },
 

@@ -170,7 +170,9 @@ export default {
         EventBus.$emit('deleteDraft', 'pollTemplate', this.pollTemplate.id, 'details');
         EventBus.$emit('deleteDraft', 'pollTemplate', this.pollTemplate.id, 'processIntroduction');
         Flash.success("poll_common.poll_template_saved");
-        this.$router.push(this.$route.query.return_to);
+        const group = this.pollTemplate.group();
+        const fallback = group?.id ? this.urlFor(group) : '/groups';
+        this.$router.push(this.$route.query.return_to || fallback);
       }).catch(error => {
         this.$refs.form.validate();
         Flash.error('common.check_for_errors_and_try_again');
