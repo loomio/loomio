@@ -9,13 +9,37 @@ vue/dist/*
 vue/logs/*
 vue/tests/reports/*
 vue/tests/screenshots/*
+vue/tests/component/*
+vue/tests/unit/*
+vue/tests/playwright/assets/*
+vue/tests/playwright/report/*
+vue/tests/playwright/results/*
+vue/tests/playwright/screenshot-results/*
+vue/tests/playwright/specs/*
 public/assets/*
 public/client3/*
 public/vue
 public/docs-screenshots
 public/docs/*
 public/system/*
+public/blient/*
+public/blient
 loomio-website/
+test/*
+!test/reset_database_helper.rb
+spec/*
+android/*
+ios/*
+desktop/*
+push-relay/*
+haraka/*
+deploy/*
+.github/*
+.delta/*
+.ruby-lsp/*
+.tx/*
+.zed/*
+**/.DS_Store
 
 # Deployment credentials and local backups stay on the host.
 **/.env*
