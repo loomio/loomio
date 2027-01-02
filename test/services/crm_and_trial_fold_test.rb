@@ -79,6 +79,8 @@ class CrmAndTrialFoldTest < ActiveSupport::TestCase
     TrialService.start_trial!(group)
     assert_equal "trial", group.reload.subscription.plan
     assert_equal "active", group.subscription.state
+    assert_equal TrialService::DEFAULT_MAX_MEMBERS, group.subscription.max_members
+    assert_equal false, group.subscription.allow_email_invitations
     assert_in_delta 7.days.from_now.to_i, group.subscription.expires_at.to_i, 60
   ensure
     saved.each { |k, v| v ? ENV[k] = v : ENV.delete(k) }

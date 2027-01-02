@@ -2,6 +2,7 @@
 
 module TrialService
   DEFAULT_TRIAL_DAYS = 7
+  DEFAULT_MAX_MEMBERS = 500
 
   def self.start_trial!(group)
     days = AppConfig.trial_days
@@ -14,7 +15,7 @@ module TrialService
       payment_method: "none",
       expires_at: days.days.from_now,
       max_threads: nil,
-      max_members: nil,
+      max_members: DEFAULT_MAX_MEMBERS,
       max_orgs: 1,
       max_subgroups: nil,
       allow_guests: false,
