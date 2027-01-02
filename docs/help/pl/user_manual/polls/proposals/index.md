@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 8a3e7b492d372099
-  choose-a-proposal-template: a69ed5f829836710
+  choose-a-proposal-template: de799a7c1f1ea4ef
   other-proposal-templates: f8628a9bd1d0a7e1
   proposal-records: f75a8c94cb88d93d
 title: Propozycje
 title_source: 834cfc1ee23734e1
 title_generated: 92319f29f19ac856
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,6 +37,7 @@ Zamiast jedynie liczyć głosy na końcu, wątpliwości zgłoszone w trakcie gł
 |---|---|---|
 | **Propozycja** *(domyślny)* | Zgadzam się, Wstrzymuję się, Nie zgadzam się | Chcesz potwierdzić poparcie dla planu działania lub ujawnić obawy |
 | [Sondowanie nastrojów](/en/user_manual/polls/proposals/sense_check) | Wygląda dobrze, Może być lepiej, Wymaga przemyślenia | Pomysł jest jeszcze opracowywany i chcesz uzyskać wczesne opinie |
+| [Rada](/en/user_manual/polls/proposals/advice) | Rada, Wstrzymuję się | Jedna osoba lub zespół podejmuje decyzję i chce poznać opinie osób z odpowiednią wiedzą lub tych, których ta decyzja dotyczy |
 | [Zgoda](/en/user_manual/polls/proposals/consent) | Zgoda, Sprzeciw | Grupa idzie dalej, chyba że ktoś zgłosi uzasadniony sprzeciw |
 | [Konsensus](/en/user_manual/polls/proposals/consensus) | Zgadzam się, Wstrzymuję się, Nie zgadzam się, Blokuję | Grupa dąży do wspólnego porozumienia ze wszystkimi zaangażowanymi osobami |
 | **Większość** | Tak, Wstrzymuję się, Nie | Potrzebujesz formalnego głosowania z 50% kworum i progiem większości |

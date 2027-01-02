@@ -1,18 +1,18 @@
 ---
 title: Proposte
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 2f03ce19df5d4dd2
-  choose-a-proposal-template: 120158dc97b4aed3
+  choose-a-proposal-template: b3a604c1d4368cb7
   other-proposal-templates: a37a3a1fe7b04f08
   proposal-records: 8e92d75c84bba3d5
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ La **Galleria dei modelli di sondaggio** di Loomio include modelli di proposta c
 |---|---|---|
 | **Proposta** *(predefinito)* | Accordo, Astensione, Disaccordo | Vuoi confermare il sostegno a una linea d'azione o far emergere preoccupazioni |
 | [Verifica delle opinioni](/en/user_manual/polls/proposals/sense_check) | Mi sembra buona, Potrebbe migliorare, Va ripensata | Un'idea è ancora in fase di sviluppo e vuoi un riscontro iniziale |
+| [Consiglio](/en/user_manual/polls/proposals/advice) | Consiglio, Astensione | Una persona o un team decide e vuole il contributo di chi ha competenze o è interessato dalla decisione |
 | [Consenso](/en/user_manual/polls/proposals/consent) | Consenso, Obiezione | Il gruppo procede a meno che qualcuno non sollevi un'obiezione fondata |
 | [Consenso unanime](/en/user_manual/polls/proposals/consensus) | Accordo, Astensione, Disaccordo, Blocco | Il gruppo cerca un accordo collettivo con tutte le persone coinvolte |
 | **Maggioranza** | Sì, Astensione, No | Ti serve un voto formale con un quorum del 50% e una soglia di maggioranza |

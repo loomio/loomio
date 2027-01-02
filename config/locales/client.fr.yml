@@ -485,6 +485,11 @@ fr:
     start_a_discussion_by_email: Lancer une discussion par courriel
     send_email_to_start_discussion: Envoyez un courriel à cette adresse pour lancer une discussion au sein de votre groupe.
     subject_body_attachments: L'objet du courriel devient le titre de la discussion, et son corps, la description. Les pièces jointes sont également copiées.
+    unreleased_emails_description: Les e-mails envoyés depuis des adresses non reconnues sont retenus ici jusqu'à ce qu'un administrateur du groupe les approuve pour un membre ou bloque l'adresse
+    start_threads_by_email: Démarrer des fils par e-mail
+    subject_body_attachments_thread: L'objet de l'e-mail devient le titre du fil, le corps devient la description et les pièces jointes sont incluses.
+    change_address_hint: Pour changer cette adresse, modifiez l'identifiant du groupe dans
+    set_handle_hint: Définissez un identifiant de groupe pour activer le démarrage de fils par e-mail dans
   volume_levels:
     loud: Élevé
     normal: Normal
@@ -3607,7 +3612,6 @@ fr:
     edit_tags_description: Créez, renommez, fusionnez et colorez les tags servant à organiser les fils et les sondages.
     manage_subscription_description: Consultez votre forfait, vos informations de facturation et vos limites de membres.
     change_volume_description: Choisissez la fréquence des notifications par e-mail et push de ce groupe.
-    email_group_description: Créez un fil dans ce groupe en envoyant un e-mail à cette adresse.
     group_stats_description: Suivez l’activité des membres, les échanges dans les fils et la participation aux votes au fil du temps.
     become_coordinator_description: Obtenez les permissions d’administrateur de ce groupe.
     chatbots_description: Connectez Slack, Mattermost, Discord ou d’autres outils de messagerie pour publier les actualités du groupe.
@@ -3615,7 +3619,6 @@ fr:
     export_data_description: Téléchargez une copie des fils, sondages, commentaires et membres de ce groupe.
     leave_group_description: Quittez ce groupe et cessez de recevoir ses notifications.
     destroy_group_description: Programmez la suppression définitive de ce groupe et de son contenu.
-    email_group_title: Envoyer un e-mail pour créer un fil
     profile_description: Modifiez le nom, l’identifiant, la description, le logo et la photo de couverture du groupe
     privacy_description: Contrôlez qui peut voir le groupe et comment le rejoindre
     permissions_description: Choisissez ce que les membres et les administrateurs peuvent faire dans ce groupe
@@ -3623,6 +3626,8 @@ fr:
     calendar_feature_description: Affichez le calendrier du groupe et les flux de calendrier externes
     features_description: Activez ou désactivez les fonctionnalités optionnelles du groupe, comme le Calendrier et les Listes de tâches
     tasks_feature_description: Afficher l’onglet Listes de tâches du groupe pour suivre les éléments
+    email_group_title: Démarrer des fils par e-mail
+    email_group_description: Envoyez un e-mail pour démarrer un nouveau fil dans ce groupe
   pagination:
     page_of: Page {page} sur {total}
     previous_page: Page précédente
@@ -3942,7 +3947,6 @@ fr:
     searching_manual: Consultation du manuel d'utilisation...
     input_label: Votre question
     input_placeholder: Demandez comment fonctionne une fonctionnalité de Loomio
-    source_note: Les réponses proviennent du manuel d'utilisation de Loomio
     ask_button: Demander
     error_generic: Impossible d'obtenir une réponse pour le moment. Veuillez réessayer.
     sign_in_required_description: Connectez-vous pour utiliser l'assistant d'aide, ou consultez le manuel d'utilisation.
@@ -3962,3 +3966,4 @@ fr:
     report_dialog_title: Contacter l'assistance Loomio
     report_dialog_intro: Cela enverra un e-mail à l'assistance Loomio avec les informations de votre compte et la conversation ci-dessous afin que nous puissions vous aider directement.
     report_error: Impossible d'envoyer votre demande pour le moment. Veuillez réessayer.
+    source_note: Les réponses proviennent du manuel d'utilisation de Loomio. Les questions peuvent être examinées pour améliorer Loomio.

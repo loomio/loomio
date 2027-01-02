@@ -1,42 +1,44 @@
 ---
 sections:
-  introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: e58e75c9c03f2c86
+  introduction: 948c5e493211955f
+  preventing-unauthorized-emails: 147ba98aecb5d9d5
 generated:
-  introduction: 2d76e1913ffbbb14
-  preventing-unauthorized-emails: 61feff4204801a94
-title: E-posti aadress
-title_source: f2488fd4ef4adbc6
-title_generated: bf2dd48f56ee7bd3
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+  introduction: b80554dc5961a81a
+  preventing-unauthorized-emails: 5f627551c48ea567
+title: Alusta lõimi e-kirjaga
+title_source: 237fd6ba6dc97991
+title_generated: f1d8ca7411374e08
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
 
-# Grupi e-posti aadress
+# Alusta lõimi e-kirjaga
 
-Igal Loomio grupil on oma e-posti aadress. Saad sellele aadressile e-kirja saata või edastada, et alustada grupis uut lõime.
+Igal Loomio grupil on e-posti aadress, millele saad uue lõime alustamiseks e-kirju saata või edastada.
 
-Grupi e-posti aadressi leiad grupi lehelt jaotisest **Seaded**:
+Ava grupi lehel **Seaded** ja vali **Alusta lõimi e-kirjaga** (või külasta aadressi `/<your-group-handle>/settings/email`), et aadressi vaadata ja kopeerida.
 
-![E-posti aadressi asukoht grupi lehe jaotises Seaded](email_email_button.png)
+![Jaotise Alusta lõimi e-kirjaga asukoht grupi lehe jaotises Seaded](email_email_button.png)
 
-Kui saadad sellele aadressile e-kirja, loob Loomio uue lõime. E-kirja teemast saab lõime pealkiri, sisust saab lõime kirjeldus ja kõik manustatud failid lisatakse lõimele.
+Kui saadad või edastad sellele aadressile e-kirja, loob Loomio grupis uue arutelulõime. E-kirja teemast saab lõime pealkiri, sisust saab lõime kirjeldus ja manustatud failid lisatakse kaasa. Sellele aadressile e-kirja saatmine alustab alati arutelulõime, mitte hääletuse.
 
-Loomio kasutab e-kirja saatja aadressi ("From"), et siduda saatja grupi liikmega ja määrata ta lõime autoriks.
+Loomio seob e-kirja saatja aadressi ("From") grupi liikmega ja määrab selle liikme lõime autoriks.
+
+Aadressi muutmiseks või lühendamiseks saab grupi administraator muuta grupi lühinime lehel [Grupi profiil](/en/user_manual/groups/settings/profile#handle).
 
 <!-- translation-section: preventing-unauthorized-emails -->
 
 ## Volitamata e-kirjade vältimine
 
-Et takistada mitteliikmetel lõimede alustamist, nõuab Loomio, et saabuva e-kirja saatja aadress ("From") kattuks grupi liikme e-posti aadressiga.
+Et takistada mitteliikmetel lõimede alustamist, nõuab Loomio, et saabuva e-kirja saatja aadress ("From") kattuks grupi liikme e-posti aadressiga või selle grupi jaoks kinnitatud aliasega.
 
-Kui liige saadab e-kirja tundmatult aadressilt, peab Loomio e-kirja kinni ja teavitab grupi administraatoreid. Grupi lehel **Saabunud e-kirjad** klõpsa kinnipeetud e-kirjal selle valimiseks, seejärel vali **Kinnita**, et lisada aadress selle liikme aliasena, või vali üks või mitu e-kirja ja vali **Blokeeri aadress**, et lükata tagasi edasised e-kirjad nendelt aadressidelt.
+Kui keegi saadab e-kirja tundmatult aadressilt, peab Loomio e-kirja kinni ja teavitab grupi administraatoreid. Grupi lehel **Seaded** → **Alusta lõimi e-kirjaga** näevad grupi administraatorid jaotisi **Avaldamata e-kirjad** ja **Aliased ja eiratud aadressid**. Vali kinnipeetud e-kiri ja vali **Kinnita**, et see avaldada ja lisada saatja aadress grupi liikme aliasena, või vali üks või mitu e-kirja ja vali **Blokeeri aadress**, et lükata tagasi tulevased e-kirjad nendelt aadressidelt.
 
-Kui alias on lisatud, alustavad sellelt aadressilt saabuvad tulevased e-kirjad lõimi kohe.
+Kui alias on grupi jaoks kinnitatud, alustavad sellelt aadressilt saabuvad tulevased e-kirjad lõimi kohe. Grupi administraatorid saavad aliase eemaldada või aadressi blokeeringu igal ajal tühistada samal lehel jaotises **Aliased ja eiratud aadressid**.
 
 ![Nupud Kinnita ja Blokeeri aadress valitud tundmatu e-kirja toiminguribal](email_unreleased_emails.png)

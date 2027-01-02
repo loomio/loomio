@@ -508,6 +508,12 @@ ko:
     email_me_this_address: 이 주소를 이메일로 받기
     email_address_copied_to_clipboard: 이메일 주소를 클립보드에 복사했습니다
     forward_email_to_move_conversation: '도움말: 결정을 내리거나 기록을 남겨야 할 때 이메일 대화를 Loomio로 전달하세요.'
+    start_threads_by_email: 이메일로 스레드 시작
+    send_email_to_start_thread: 이 주소로 이메일을 보내거나 전달해 그룹에서 새 스레드를 시작하세요
+    subject_body_attachments_thread: 이메일 제목은 스레드 제목이 되고, 본문은 설명이 됩니다. 첨부 파일도 함께 포함됩니다.
+    change_address_hint: '이 주소를 변경하려면 그룹 핸들을 수정하세요:'
+    set_handle_hint: '이메일로 스레드 시작 기능을 사용하려면 그룹 핸들을 설정하세요:'
+    unreleased_emails_description: 인식되지 않은 주소에서 보낸 이메일은 그룹 관리자가 멤버에게 승인하거나 주소를 거부할 때까지 여기에 보관됩니다
   change_volume_form:
     mobile_channel: 모바일
     email_and_mobile_channel: 이메일 및 모바일
@@ -3516,7 +3522,6 @@ ko:
     edit_tags_description: 스레드와 투표를 정리할 태그를 만들고, 이름을 바꾸고, 합치고, 색상을 지정하세요.
     manage_subscription_description: 요금제, 결제 정보, 멤버 수 한도를 확인하세요.
     change_volume_description: 이 그룹의 이메일과 푸시 알림을 받을 빈도를 선택하세요.
-    email_group_description: 이 주소로 이메일을 보내 그룹에 새 스레드를 만드세요.
     group_stats_description: 기간별 멤버 활동, 스레드 참여, 투표 참여를 확인하세요.
     become_coordinator_description: 이 그룹의 그룹 관리자 권한을 얻으세요.
     chatbots_description: Slack, Mattermost, Discord 등 채팅 도구를 연결해 그룹 소식을 게시하세요.
@@ -3524,7 +3529,6 @@ ko:
     export_data_description: 이 그룹의 스레드, 투표, 댓글, 멤버 데이터 사본을 다운로드하세요.
     leave_group_description: 이 그룹에서 탈퇴하고 알림 수신을 중단하세요.
     destroy_group_description: 이 그룹과 콘텐츠의 영구 삭제를 예약하세요.
-    email_group_title: 이메일로 스레드 시작
     profile_description: 그룹 이름, 핸들, 설명, 로고, 커버 사진을 수정합니다
     privacy_description: 그룹을 볼 수 있는 사람과 가입 방식을 설정합니다
     permissions_description: 이 그룹에서 멤버와 관리자가 할 수 있는 작업을 선택합니다
@@ -3532,6 +3536,8 @@ ko:
     calendar_feature_description: 그룹 캘린더와 외부 캘린더 피드를 표시합니다
     features_description: 캘린더, 체크리스트 같은 선택적 그룹 기능을 켜거나 끕니다
     tasks_feature_description: 체크리스트 항목을 추적할 수 있도록 그룹 체크리스트 탭을 표시합니다
+    email_group_title: 이메일로 스레드 시작
+    email_group_description: 이메일을 보내 이 그룹에서 새 스레드를 시작합니다
   pagination:
     page_of: 전체 {total}페이지 중 {page}페이지
     previous_page: 이전 페이지
@@ -3851,7 +3857,6 @@ ko:
     searching_manual: 사용자 매뉴얼 확인 중...
     input_label: 질문
     input_placeholder: Loomio 기능의 사용법을 물어보세요
-    source_note: 답변은 Loomio 사용자 매뉴얼을 바탕으로 제공됩니다
     ask_button: 질문
     error_generic: 지금은 답변을 가져올 수 없습니다. 다시 시도해 주세요.
     sign_in_required_description: 도움말 봇을 사용하려면 로그인하거나 대신 사용자 매뉴얼을 확인하세요.
@@ -3871,3 +3876,4 @@ ko:
     report_dialog_title: Loomio 지원팀에 문의
     report_dialog_intro: 직접 도움을 드릴 수 있도록 계정 정보와 아래 대화 내용을 Loomio 지원팀에 이메일로 보냅니다.
     report_error: 지금은 문의를 보낼 수 없습니다. 다시 시도해 주세요.
+    source_note: 답변은 Loomio 사용자 매뉴얼을 바탕으로 제공됩니다. 질문은 Loomio 개선을 위해 검토될 수 있습니다.

@@ -1,18 +1,18 @@
 ---
 title: Vorschläge
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 92621dc17b670611
-  choose-a-proposal-template: f6e9b19c726a9a1a
+  choose-a-proposal-template: 84e96b3e8a1c6add
   other-proposal-templates: 6c967fcfaf767251
   proposal-records: 85c69d58413315a5
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ Loomios **Abstimmungsvorlagen-Galerie** enthält kuratierte Vorschlagsvorlagen f
 |---|---|---|
 | **Vorschlag** *(Standard)* | Zustimmung, Enthaltung, Widerspruch | Du Unterstützung für eine Vorgehensweise bestätigen oder Bedenken sichtbar machen möchtest |
 | [Stimmungsbild](/en/user_manual/polls/proposals/sense_check) | Sieht gut aus, Könnte besser sein, Sollte überdacht werden | Eine Idee noch entsteht und du frühes Feedback möchtest |
+| [Rat](/en/user_manual/polls/proposals/advice) | Rat, Enthaltung | Eine Person oder ein Team entscheidet und möchte Input von Personen mit Fachwissen oder von der Entscheidung Betroffenen einholen |
 | [Konsent](/en/user_manual/polls/proposals/consent) | Konsent, Einwand | Die Gruppe fortfährt, sofern niemand einen begründeten Einwand erhebt |
 | [Konsens](/en/user_manual/polls/proposals/consensus) | Zustimmung, Enthaltung, Widerspruch, Veto | Die Gruppe eine gemeinsame Einigung mit allen Beteiligten anstrebt |
 | **Mehrheitlich** | Ja, Enthaltung, Nein | Du eine formelle Abstimmung mit einem Quorum von 50 % und einer Mehrheitsschwelle brauchst |

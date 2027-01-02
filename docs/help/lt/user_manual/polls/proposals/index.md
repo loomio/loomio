@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 24ad7e136a7a79be
-  choose-a-proposal-template: 7af69cb95198a3d2
+  choose-a-proposal-template: c512c98c84b88e89
   other-proposal-templates: 4c9caf0e9386fa5f
   proposal-records: 77465837bdcc0ad6
 title: Pasiūlymai
 title_source: 834cfc1ee23734e1
 title_generated: 1bdada89a8c47c87
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,6 +37,7 @@ Loomio skiltyje **Apklausų šablonų galerija** pateikiami atrinkti pasiūlymų
 |---|---|---|
 | **Pasiūlymas** *(numatytasis)* | Pritariu, Susilaikau, Nepritariu | Nori patvirtinti palaikymą veiksmų planui arba išryškinti rūpesčius |
 | [Nuomonių patikra](/en/user_manual/polls/proposals/sense_check) | Atrodo gerai, Galėtų būti geriau, Reikia permąstyti | Idėja vis dar formuojasi ir nori ankstyvo grįžtamojo ryšio |
+| [Patarimas](/en/user_manual/polls/proposals/advice) | Patarimas, Susilaikau | Sprendimą priima vienas asmuo arba komanda ir nori gauti įžvalgų iš patirties turinčių arba sprendimo paveiktų žmonių |
 | [Sutikimas](/en/user_manual/polls/proposals/consent) | Sutikimas, Prieštaravimas | Grupė juda į priekį, jei niekas neiškelia reikšmingo prieštaravimo |
 | [Konsensusas](/en/user_manual/polls/proposals/consensus) | Pritariu, Susilaikau, Nepritariu, Blokuoju | Grupė siekia bendro visų dalyvių sutarimo |
 | **Dauguma** | Taip, Susilaikau, Ne | Reikia formalaus balsavimo su 50 % kvorumu ir daugumos slenksčiu |

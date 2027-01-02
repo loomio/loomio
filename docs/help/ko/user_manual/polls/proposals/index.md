@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: c168c59210eb480e
-  choose-a-proposal-template: 12d4f43d94e7a935
+  choose-a-proposal-template: e03de515fa83684f
   other-proposal-templates: bd7132b1c8e28e71
   proposal-records: 0d29c8efbadf8ef8
 title: 제안
 title_source: 834cfc1ee23734e1
 title_generated: 46ec31ac83038c42
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,6 +37,7 @@ Loomio의 **투표 템플릿 갤러리**에는 일반적인 의사결정 방식�
 |---|---|---|
 | **제안** *(기본값)* | 동의, 기권, 반대 | 행동 방안에 대한 지지를 확인하거나 우려 사항을 드러내고 싶을 때 |
 | [의견 확인](/en/user_manual/polls/proposals/sense_check) | 좋음, 개선 필요, 재검토 필요 | 아이디어가 아직 구체화되는 중이고 초기 피드백이 필요할 때 |
+| [조언](/en/user_manual/polls/proposals/advice) | 조언, 기권 | 한 사람이나 팀이 결정을 내리며, 전문 지식이 있거나 결정의 영향을 받는 사람들의 의견을 듣고 싶을 때 |
 | [이의 없음](/en/user_manual/polls/proposals/consent) | 이의 없음, 이의 | 누군가 의미 있는 이의를 제기하지 않는 한 그룹이 진행할 때 |
 | [합의](/en/user_manual/polls/proposals/consensus) | 동의, 기권, 반대, 거부 | 그룹이 모든 관련자와 함께 공동의 합의를 구할 때 |
 | **다수결** | 찬성, 기권, 반대 | 50% 정족수와 과반수 기준이 있는 공식 투표가 필요할 때 |

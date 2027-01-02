@@ -1,42 +1,44 @@
 ---
 sections:
-  introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: e58e75c9c03f2c86
+  introduction: 948c5e493211955f
+  preventing-unauthorized-emails: 147ba98aecb5d9d5
 generated:
-  introduction: 03653afd4f6a619c
-  preventing-unauthorized-emails: 2c9464959c5f2c01
-title: E-mailadresse
-title_source: f2488fd4ef4adbc6
-title_generated: 4a575ba3632d9714
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+  introduction: 2442568e42e3525a
+  preventing-unauthorized-emails: dd94ad88fea0f7c7
+title: Start tråde via e-mail
+title_source: 237fd6ba6dc97991
+title_generated: 3a6fc5ec5986ed4c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
 
-# Gruppens e-mailadresse
+# Start tråde via e-mail
 
-Hver Loomio-gruppe har sin egen e-mailadresse. Du kan sende eller videresende en e-mail til denne adresse for at starte en ny tråd i gruppen.
+Hver Loomio-gruppe har en e-mailadresse, du kan sende eller videresende e-mails til for at starte en ny tråd.
 
-Du finder gruppens e-mailadresse under **Indstillinger** på gruppesiden:
+Åbn **Indstillinger** på gruppesiden og vælg **Start tråde via e-mail** (eller gå til `/<your-group-handle>/settings/email`) for at se og kopiere adressen.
 
-![E-mailadressens placering under Indstillinger på gruppesiden](email_email_button.png)
+![Placering af Start tråde via e-mail under Indstillinger på gruppesiden](email_email_button.png)
 
-Når du sender en e-mail til denne adresse, opretter Loomio en ny tråd. E-mailens emne bliver trådens titel, indholdet bliver trådens beskrivelse, og eventuelle vedhæftede filer føjes til tråden.
+Når du sender eller videresender en e-mail til denne adresse, opretter Loomio en ny diskussionstråd i gruppen. E-mailens emne bliver trådens titel, indholdet bliver trådens beskrivelse, og vedhæftede filer inkluderes. En e-mail til denne adresse starter altid en diskussionstråd i stedet for en afstemning.
 
-Loomio bruger e-mailens "Fra"-adresse til at finde det gruppemedlem, der matcher afsenderen, og angive medlemmet som trådens forfatter.
+Loomio matcher e-mailens "Fra"-adresse med et gruppemedlem og angiver medlemmet som trådens forfatter.
+
+For at ændre eller forkorte adressen kan en gruppeadmin redigere gruppens handle i [Gruppeprofil](/en/user_manual/groups/settings/profile#handle).
 
 <!-- translation-section: preventing-unauthorized-emails -->
 
 ## Forebyg uautoriserede e-mails
 
-For at forhindre personer, der ikke er medlemmer, i at starte tråde kræver Loomio, at "Fra"-adressen i en indgående e-mail matcher et gruppemedlems e-mailadresse.
+For at forhindre personer, der ikke er medlemmer, i at starte tråde kræver Loomio, at "Fra"-adressen i en indgående e-mail matcher et gruppemedlems e-mailadresse eller et godkendt alias for gruppen.
 
-Hvis et medlem sender en e-mail fra en ukendt adresse, tilbageholder Loomio e-mailen og giver gruppens admins besked. Gå til gruppens side **Modtagne e-mails**, klik på en tilbageholdt e-mail for at vælge den, og vælg derefter **Godkend** for at tilføje adressen som et alias for medlemmet, eller vælg en eller flere e-mails og vælg **Bloker adresse** for at afvise fremtidige e-mails fra disse adresser.
+Hvis nogen sender en e-mail fra en ukendt adresse, tilbageholder Loomio e-mailen og giver gruppens admins besked. På gruppens side **Indstillinger** → **Start tråde via e-mail** ser gruppens admins **Ikke-udgivne e-mails** og **Aliaser og ignorerede adresser**. Vælg en tilbageholdt e-mail, og vælg **Godkend** for at frigive den og tilføje afsenderens adresse som et alias for et gruppemedlem, eller vælg en eller flere e-mails, og vælg **Bloker adresse** for at afvise fremtidige e-mails fra disse adresser.
 
-Når et alias er tilføjet, starter fremtidige e-mails fra adressen straks nye tråde.
+Når et alias er godkendt for en gruppe, starter fremtidige e-mails fra adressen straks nye tråde. Gruppens admins kan til enhver tid fjerne et alias eller ophæve blokeringen af en adresse under **Aliaser og ignorerede adresser** på samme side.
 
 ![Knapperne Godkend og Bloker adresse i handlingslinjen for en valgt e-mail fra en ukendt adresse](email_unreleased_emails.png)

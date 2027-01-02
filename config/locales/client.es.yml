@@ -477,6 +477,11 @@ es:
     start_a_discussion_by_email: Iniciar una discusión por correo electrónico
     send_email_to_start_discussion: Envía un correo electrónico a esta dirección para iniciar una discusión en tu grupo.
     subject_body_attachments: El asunto del correo electrónico se convierte en el título de la discusión, el cuerpo del correo se convierte en la descripción. Los archivos adjuntos también se copian.
+    unreleased_emails_description: Los correos enviados desde direcciones desconocidas se retienen aquí hasta que un admin del grupo los apruebe para un miembro o bloquee la dirección
+    start_threads_by_email: Iniciar hilos por correo electrónico
+    subject_body_attachments_thread: El asunto del correo se convierte en el título del hilo, el cuerpo en la descripción y se incluyen los archivos adjuntos.
+    change_address_hint: Para cambiar esta dirección, edita el identificador del grupo en
+    set_handle_hint: Define un identificador del grupo para poder iniciar hilos por correo electrónico en
   volume_levels:
     loud: Alto
     normal: Normal
@@ -3598,7 +3603,6 @@ es:
     edit_tags_description: Crea, renombra, combina y asigna colores a las etiquetas para organizar hilos y encuestas.
     manage_subscription_description: Consulta tu plan, los datos de facturación y los límites de miembros.
     change_volume_description: Elige con qué frecuencia recibes notificaciones por correo y push de este grupo.
-    email_group_description: Inicia un hilo en este grupo enviando un correo a esta dirección.
     group_stats_description: Consulta la actividad de los miembros y la participación en hilos y votaciones a lo largo del tiempo.
     become_coordinator_description: Obtén permisos de admin del grupo.
     chatbots_description: Conecta Slack, Mattermost, Discord u otras herramientas de chat para publicar novedades del grupo.
@@ -3606,7 +3610,6 @@ es:
     export_data_description: Descarga una copia de los hilos, encuestas, comentarios y miembros de este grupo.
     leave_group_description: Sal de este grupo y deja de recibir notificaciones.
     destroy_group_description: Programa la eliminación permanente de este grupo y su contenido.
-    email_group_title: Envía un correo para iniciar un hilo
     profile_description: Actualiza el nombre, identificador, descripción, logo y foto de portada del grupo
     privacy_description: Controla quién puede ver el grupo y cómo se une la gente
     permissions_description: Elige qué pueden hacer los miembros y admins en este grupo
@@ -3614,6 +3617,8 @@ es:
     calendar_feature_description: Muestra el calendario del grupo y las fuentes de calendario externas
     features_description: Activa o desactiva funciones opcionales del grupo como Calendario y Listas de tareas
     tasks_feature_description: Muestra la pestaña de listas de tareas del grupo para hacer seguimiento
+    email_group_title: Iniciar hilos por correo
+    email_group_description: Envía un correo para iniciar un nuevo hilo en este grupo
   pagination:
     page_of: Página {page} de {total}
     previous_page: Página anterior
@@ -3933,7 +3938,6 @@ es:
     searching_manual: Consultando el manual de usuario...
     input_label: Tu pregunta
     input_placeholder: Pregunta cómo funciona algo en Loomio
-    source_note: Las respuestas provienen del manual de usuario de Loomio
     ask_button: Preguntar
     error_generic: No se pudo obtener una respuesta ahora. Inténtalo de nuevo.
     sign_in_required_description: Inicia sesión para usar el Bot de ayuda o consulta el manual de usuario.
@@ -3953,3 +3957,4 @@ es:
     report_dialog_title: Pregunta al soporte de Loomio
     report_dialog_intro: Esto enviará un correo al soporte de Loomio con los datos de tu cuenta y esta conversación para poder ayudarte directamente.
     report_error: No se pudo enviar tu consulta ahora. Inténtalo de nuevo.
+    source_note: Las respuestas provienen del manual de usuario de Loomio. Las preguntas pueden revisarse para mejorar Loomio.

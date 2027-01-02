@@ -483,6 +483,11 @@ de:
     start_a_discussion_by_email: Starte eine Diskussion per E-Mail
     send_email_to_start_discussion: Sende eine E-Mail an diese Adresse, um eine Diskussion in deiner Gruppe zu starten.
     subject_body_attachments: Der Betreff der E-Mail wird zum Diskussionstitel, der E-Mail-Text zur Beschreibung. Dateianhänge werden ebenfalls kopiert.
+    unreleased_emails_description: E-Mails von unbekannten Adressen werden hier zurückgehalten, bis ein Gruppen-Admin sie für ein Mitglied freigibt oder die Adresse sperrt
+    start_threads_by_email: Threads per E-Mail starten
+    subject_body_attachments_thread: Der Betreff der E-Mail wird zum Thread-Titel, der Text zur Beschreibung und angehängte Dateien werden übernommen.
+    change_address_hint: Um diese Adresse zu ändern, bearbeite das Gruppen-Handle unter
+    set_handle_hint: Um Threads per E-Mail zu starten, lege ein Gruppen-Handle fest unter
   volume_levels:
     loud: 'Laut '
     normal: Normal
@@ -3597,7 +3602,6 @@ de:
     edit_tags_description: Erstelle, benenne, verbinde und färbe Schlagwörter, um Threads und Abstimmungen zu ordnen.
     manage_subscription_description: Sieh dir deinen Tarif, Rechnungsdaten und Mitgliederlimits an.
     change_volume_description: Wähle, wie oft du E-Mail- und Push-Benachrichtigungen aus dieser Gruppe erhältst.
-    email_group_description: Starte einen neuen Thread in dieser Gruppe, indem du eine E-Mail an diese Adresse sendest.
     group_stats_description: Sieh dir die Aktivität der Mitglieder und die Beteiligung an Threads und Abstimmungen im Zeitverlauf an.
     become_coordinator_description: Übernimm Gruppenadminrechte für diese Gruppe.
     chatbots_description: Verbinde Slack, Mattermost, Discord oder andere Chat-Tools, um Neuigkeiten aus der Gruppe zu posten.
@@ -3605,7 +3609,6 @@ de:
     export_data_description: Lade eine Kopie der Threads, Abstimmungen, Kommentare und Mitglieder dieser Gruppe herunter.
     leave_group_description: Verlasse diese Gruppe und erhalte keine weiteren Benachrichtigungen.
     destroy_group_description: Plane die endgültige Löschung dieser Gruppe und ihrer Inhalte.
-    email_group_title: Sende eine E-Mail, um einen Thread zu starten
     profile_description: Aktualisiere Gruppenname, Handle, Beschreibung, Logo und Titelbild
     privacy_description: Lege fest, wer die Gruppe sehen kann und wie Personen beitreten
     permissions_description: Wähle, was Mitglieder und Admins in dieser Gruppe tun können
@@ -3613,6 +3616,8 @@ de:
     calendar_feature_description: Gruppenkalender und externe Kalender-Feeds anzeigen
     features_description: Schalte optionale Gruppenfunktionen wie Kalender und Checklisten ein oder aus
     tasks_feature_description: Zeige den Checklisten-Tab der Gruppe, um Checklistenpunkte zu verfolgen
+    email_group_title: Threads per E-Mail starten
+    email_group_description: Sende eine E-Mail, um einen neuen Thread in dieser Gruppe zu starten
   pagination:
     page_of: Seite {page} von {total}
     previous_page: Vorherige Seite
@@ -3932,7 +3937,6 @@ de:
     searching_manual: Durchsuche das Benutzerhandbuch...
     input_label: Deine Frage
     input_placeholder: Frag, wie etwas in Loomio funktioniert
-    source_note: Antworten stammen aus dem Loomio-Benutzerhandbuch
     ask_button: Fragen
     error_generic: Gerade konnte keine Antwort abgerufen werden. Bitte versuche es erneut.
     sign_in_required_description: Melde dich an, um den Hilfe-Bot zu nutzen, oder sieh stattdessen im Benutzerhandbuch nach.
@@ -3952,3 +3956,4 @@ de:
     report_dialog_title: Loomio-Support fragen
     report_dialog_intro: Damit senden wir deine Kontodaten und die folgende Unterhaltung per E-Mail an den Loomio-Support, damit wir dir direkt helfen können.
     report_error: Deine Anfrage konnte gerade nicht gesendet werden. Bitte versuche es erneut.
+    source_note: Antworten stammen aus dem Loomio-Benutzerhandbuch. Fragen können überprüft werden, um Loomio zu verbessern.

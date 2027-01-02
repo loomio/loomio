@@ -475,6 +475,11 @@ da:
     start_a_discussion_by_email: Start en diskussion via e-mail
     send_email_to_start_discussion: Send en e-mail til denne adresse for at starte en diskussion i din gruppe.
     subject_body_attachments: Emnet i e-mailen bliver diskussionens titel, brødteksten i e-mailen bliver beskrivelsen. Vedhæftede filer kopieres også over.
+    unreleased_emails_description: E-mails sendt fra ukendte adresser tilbageholdes her, indtil en gruppeadmin godkender dem for et medlem eller blokerer adressen
+    start_threads_by_email: Start tråde via e-mail
+    subject_body_attachments_thread: E-mailens emne bliver trådens titel, brødteksten bliver beskrivelsen, og vedhæftede filer inkluderes.
+    change_address_hint: For at ændre denne adresse skal du redigere gruppens handle i
+    set_handle_hint: Angiv et gruppehandle for at aktivere oprettelse af tråde via e-mail i
   volume_levels:
     loud: Høj
     normal: Normal
@@ -3574,7 +3579,6 @@ da:
     edit_tags_description: Opret, omdøb, flet og farvekod tags til at organisere tråde og afstemninger.
     manage_subscription_description: Se dit abonnement, dine faktureringsoplysninger og medlemsgrænser.
     change_volume_description: Vælg, hvor ofte du modtager e-mail og pushnotifikationer fra denne gruppe.
-    email_group_description: Start en ny tråd i denne gruppe ved at sende en e-mail til denne adresse.
     group_stats_description: Se medlemsaktivitet, engagement i tråde og deltagelse i afstemninger over tid.
     become_coordinator_description: Giv dig selv rettigheder som gruppeadmin i denne gruppe.
     chatbots_description: Tilslut Slack, Mattermost, Discord eller andre chatværktøjer for at dele nyt fra gruppen.
@@ -3582,7 +3586,6 @@ da:
     export_data_description: Download en kopi af denne gruppes tråde, afstemninger, kommentarer og medlemmer.
     leave_group_description: Meld dig ud af denne gruppe, og stop med at modtage notifikationer.
     destroy_group_description: Planlæg permanent sletning af denne gruppe og dens indhold.
-    email_group_title: Send en e-mail for at starte en tråd
     profile_description: Opdater gruppens navn, kaldenavn, beskrivelse, logo og forsidebillede
     privacy_description: Styr, hvem der kan se gruppen, og hvordan folk bliver medlemmer
     permissions_description: Vælg, hvad medlemmer og admins kan gøre i denne gruppe
@@ -3590,6 +3593,8 @@ da:
     calendar_feature_description: Vis gruppekalenderen og eksterne kalenderfeeds
     features_description: Slå valgfrie gruppefunktioner som Kalender og Tjeklister til eller fra
     tasks_feature_description: Vis gruppens tjeklistefane til at følge tjeklistepunkter
+    email_group_title: Start tråde via e-mail
+    email_group_description: Send en e-mail for at starte en ny tråd i denne gruppe
   pagination:
     page_of: Side {page} af {total}
     previous_page: Forrige side
@@ -3909,7 +3914,6 @@ da:
     searching_manual: Søger i brugermanualen...
     input_label: Dit spørgsmål
     input_placeholder: Spørg, hvordan noget fungerer i Loomio
-    source_note: Svarene kommer fra Loomios brugermanual
     ask_button: Spørg
     error_generic: Kunne ikke hente et svar lige nu. Prøv igen.
     sign_in_required_description: Log ind for at bruge Hjælpebot, eller læs brugermanualen i stedet.
@@ -3929,3 +3933,4 @@ da:
     report_dialog_title: Spørg Loomio-support
     report_dialog_intro: Dette sender en e-mail til Loomio-support med dine kontooplysninger og samtalen nedenfor, så vi kan hjælpe dig direkte.
     report_error: Kunne ikke sende din henvendelse lige nu. Prøv igen.
+    source_note: Svar kommer fra Loomios brugermanual. Spørgsmål kan blive gennemgået for at forbedre Loomio.

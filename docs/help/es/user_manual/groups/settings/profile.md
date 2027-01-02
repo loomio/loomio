@@ -1,22 +1,22 @@
 ---
 title: Perfil
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 sections:
   introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: ee7006f2cb5e347b
   description: bda8e98075c8011d
   cover-image-and-logo: 53724d41eeaaf105
   name: 6be9b206ef1e8b76
-  handle: 4980bb3c7af9f5be
+  handle: b7da869c29270216
 title_source: d696a35bdd1883da
 title_generated: 00d551e63dd540fc
 needs_review:
@@ -41,7 +41,7 @@ Elige un nombre conciso para el grupo, especialmente si el grupo va a contener s
 
 ## Identificador
 
-Loomio utiliza el identificador en la dirección web del grupo y en la [dirección de correo electrónico del grupo](/en/user_manual/groups/email), como `loomio.com/your-group-handle` y `your-group-handle@loomio.com`. Los identificadores deben ser únicos y compatibles con URL (letras minúsculas, números y guiones), y los identificadores de los subgrupos comienzan con el identificador de su grupo principal.
+Loomio utiliza el identificador en la dirección web del grupo y en la dirección para [iniciar hilos por correo electrónico](/en/user_manual/groups/email), como `loomio.com/your-group-handle` y `your-group-handle@loomio.com`. Los identificadores deben ser únicos y compatibles con URL (letras minúsculas, números y guiones), y los identificadores de los subgrupos comienzan con el identificador de su grupo principal.
 
 Cuando cambias el identificador, los enlaces que usan el identificador anterior redirigen a la nueva dirección, y los correos electrónicos enviados a la dirección anterior del grupo siguen llegando al grupo. Loomio conserva hasta tres identificadores anteriores; si vuelves a cambiar el identificador después de eso, el más antiguo caduca.
 

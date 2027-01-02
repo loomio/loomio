@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 926b3d943c26f4cd
-  choose-a-proposal-template: d0e2ab956aed9123
+  choose-a-proposal-template: 1a9121d66f809eca
   other-proposal-templates: 2c7f630901512ce6
   proposal-records: 973b080a46ca7f2a
 title: Ettepanekud
 title_source: 834cfc1ee23734e1
 title_generated: 984618b909a5747f
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,6 +37,7 @@ Loomio **Hääletusmallide galerii** sisaldab valitud ettepanekumalle levinumate
 |---|---|---|
 | **Ettepanek** *(vaikimisi)* | Nõus, Erapooletu, Vastu | Soovid kinnitada toetust tegevuskavale või tuua esile mured |
 | [Meelsuskontroll](/en/user_manual/polls/proposals/sense_check) | Näeb hea välja, Võiks olla parem, Vajab uuesti läbimõtlemist | Idee on alles kujunemisjärgus ja soovid varajast tagasisidet |
+| [Nõuanne](/en/user_manual/polls/proposals/advice) | Nõuanne, Erapooletu | Üks inimene või meeskond otsustab ja soovib sisendit asjatundjatelt või neilt, keda otsus mõjutab |
 | [Nõusolek](/en/user_manual/polls/proposals/consent) | Nõusolek, Vastuväide | Grupp liigub edasi, välja arvatud juhul, kui keegi esitab sisulise vastuväite |
 | [Konsensus](/en/user_manual/polls/proposals/consensus) | Nõus, Erapooletu, Vastu, Blokeerin | Grupp püüab saavutada ühist kokkulepet kõigi osalejatega |
 | **Enamus** | Jah, Erapooletu, Ei | Vajad ametlikku hääletust 50% kvoorumi ja enamuse lävendiga |

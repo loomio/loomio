@@ -1,18 +1,18 @@
 ---
 title: Ehdotukset
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: cad9b65af42bc175
-  choose-a-proposal-template: 02c8ad05d5576f41
+  choose-a-proposal-template: 75e162420644f167
   other-proposal-templates: 9de8b7a881e1c924
   proposal-records: 66cb4bb9a888bead
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ Loomion **Kyselymalligalleria** sisältää valmiita ehdotusmalleja yleisiin pä
 |---|---|---|
 | **Ehdotus** *(oletus)* | Samaa mieltä, Pidättäydyn, Eri mieltä | Haluat varmistaa toimintatavan kannatuksen tai tuoda huolenaiheet esiin |
 | [Tunnustelu](/en/user_manual/polls/proposals/sense_check) | Näyttää hyvältä, Voisi olla parempi, Kaipaa uudelleenajattelua | Idea on vasta muotoutumassa ja haluat varhaista palautetta |
+| [Neuvot](/en/user_manual/polls/proposals/advice) | Neuvot, Pidättäydyn | Yksi henkilö tai tiimi päättää ja haluaa näkemyksiä asiantuntijoilta tai niiltä, joihin päätös vaikuttaa |
 | [Suostumus](/en/user_manual/polls/proposals/consent) | Suostumus, Vastaväite | Ryhmä etenee, ellei joku esitä perusteltua vastaväitettä |
 | [Konsensus](/en/user_manual/polls/proposals/consensus) | Samaa mieltä, Pidättäydyn, Eri mieltä, Veto | Ryhmä etsii kaikkien osallistujien yhteistä konsensusta |
 | **Enemmistö** | Kyllä, Pidättäydyn, Ei | Tarvitset muodollisen äänestyksen, jossa on 50 %:n päätösvaltaisuus ja enemmistöraja |

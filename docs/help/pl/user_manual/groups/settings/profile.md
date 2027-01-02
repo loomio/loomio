@@ -4,21 +4,21 @@ sections:
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: a71e180753c7b5d0
   description: 01d2ae9fcb9476ae
   cover-image-and-logo: 1f71016b0b5c1cf0
   name: 8713113df95e561c
-  handle: 98571be14313a6e3
+  handle: dfc7aadf39858989
 title: Profil
 title_source: d696a35bdd1883da
 title_generated: e267d343821f264e
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Wybierz zwięzłą nazwę grupy, zwłaszcza jeśli grupa będzie zawierać podgr
 
 ## Identyfikator
 
-Loomio używa identyfikatora w adresie internetowym grupy oraz w [adresie e-mail grupy](/en/user_manual/groups/email), na przykład `loomio.com/your-group-handle` i `your-group-handle@loomio.com`. Identyfikatory muszą być unikalne i przyjazne dla adresów URL (małe litery, cyfry i łączniki), a identyfikatory podgrup zaczynają się od identyfikatora ich grupy nadrzędnej.
+Loomio używa identyfikatora w adresie internetowym grupy oraz w adresie [Rozpoczynanie wątków przez e-mail](/en/user_manual/groups/email), na przykład `loomio.com/your-group-handle` i `your-group-handle@loomio.com`. Identyfikatory muszą być unikalne i przyjazne dla adresów URL (małe litery, cyfry i łączniki), a identyfikatory podgrup zaczynają się od identyfikatora ich grupy nadrzędnej.
 
 Gdy zmienisz identyfikator, linki zawierające poprzedni identyfikator przekierowują na nowy adres, a wiadomości e-mail wysłane na poprzedni adres grupy nadal do niej docierają. Loomio zachowuje do trzech poprzednich identyfikatorów; kolejna zmiana identyfikatora powoduje wygaśnięcie najstarszego z nich.
 

@@ -1,18 +1,18 @@
 ---
 title: Javaslatok
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: df4a5cd48d3adb8a
-  choose-a-proposal-template: 9291d7b68bf0fabc
+  choose-a-proposal-template: 0ac5b74149676ff1
   other-proposal-templates: 3e95b309299957d4
   proposal-records: 42c42851641227d6
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ A Loomio **Szavazási sablongaléria** felülete válogatott javaslatsablonokat 
 |---|---|---|
 | **Javaslat** *(alapértelmezett)* | Egyetértek, Tartózkodom, Nem értek egyet | Egy tervezett lépés támogatottságát szeretnéd megerősíteni, vagy aggályokat akarsz felszínre hozni |
 | [Hangulatfelmérés](/en/user_manual/polls/proposals/sense_check) | Jónak tűnik, Lehetne jobb, Újragondolásra szorul | Egy ötlet még alakul, és korai visszajelzést szeretnél |
+| [Tanács](/en/user_manual/polls/proposals/advice) | Tanács, Tartózkodom | Egy személy vagy csapat dönt, és szakértelemmel rendelkező vagy a döntés által érintett emberek visszajelzését szeretné |
 | [Beleegyezés](/en/user_manual/polls/proposals/consent) | Beleegyezés, Kifogás | A csoport továbblép, hacsak valaki nem emel érdemi kifogást |
 | [Konszenzus](/en/user_manual/polls/proposals/consensus) | Egyetértek, Tartózkodom, Nem értek egyet, Vétózom | A csoport minden érintettel közös egyetértésre törekszik |
 | **Többség** | Igen, Tartózkodom, Nem | Hivatalos szavazásra van szükséged 50%-os határozatképességgel és többségi küszöbbel |

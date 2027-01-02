@@ -1,18 +1,18 @@
 ---
 title: Propuestas
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: c23e38d68eed4a33
-  choose-a-proposal-template: 5f37d545252bcbc2
+  choose-a-proposal-template: 704c46cfc0e55a6e
   other-proposal-templates: 8ffe61709527affe
   proposal-records: 6ac62bad25c1bc38
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ La **Galería de plantillas de encuesta** de Loomio incluye plantillas de propue
 |---|---|---|
 | **Propuesta** *(predeterminada)* | De acuerdo, Abstención, En desacuerdo | Quieras confirmar el apoyo a un curso de acción o sacar a la luz inquietudes |
 | [Toma de pulso](/en/user_manual/polls/proposals/sense_check) | Se ve bien, Podría mejorar, Hay que replantearlo | Una idea todavía está tomando forma y quieres comentarios tempranos |
+| [Consejo](/en/user_manual/polls/proposals/advice) | Consejo, Abstención | Una persona o equipo decide y quiere recibir aportes de personas con experiencia o afectadas por la decisión |
 | [Consentimiento](/en/user_manual/polls/proposals/consent) | Consentimiento, Objeción | El grupo sigue adelante a menos que alguien plantee una objeción relevante |
 | [Consenso](/en/user_manual/polls/proposals/consensus) | De acuerdo, Abstención, En desacuerdo, Bloqueo | El grupo busca un acuerdo colectivo con todas las personas implicadas |
 | **Mayoría** | Sí, Abstención, No | Necesites una votación formal con un quórum del 50 % y un umbral de mayoría |

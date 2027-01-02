@@ -477,6 +477,11 @@ nl_NL:
     start_a_discussion_by_email: Start een discussie via e-mail
     send_email_to_start_discussion: Stuur een e-mail naar dit adres om een discussie in uw groep te starten.
     subject_body_attachments: Het onderwerp van de e-mail wordt de discussietitel, de hoofdtekst van de e-mail wordt de beschrijving. Ook bijlagen worden gekopieerd.
+    unreleased_emails_description: E-mails van onbekende adressen worden hier vastgehouden tot een groepsadmin ze goedkeurt voor een lid of het adres blokkeert
+    start_threads_by_email: Start threads via e-mail
+    subject_body_attachments_thread: Het onderwerp van de e-mail wordt de threadtitel, de hoofdtekst wordt de beschrijving en bijlagen worden meegenomen.
+    change_address_hint: Om dit adres te wijzigen, bewerk je de groepshandle in
+    set_handle_hint: Stel een groepshandle in om threads via e-mail te kunnen starten in
   volume_levels:
     loud: Luid
     normal: Normaal
@@ -3589,7 +3594,6 @@ nl_NL:
     edit_tags_description: Maak, hernoem, combineer en kleur labels om threads en peilingen te ordenen.
     manage_subscription_description: Bekijk je abonnement, factuurgegevens en ledenlimieten.
     change_volume_description: Kies hoe vaak je e-mails en pushmeldingen van deze groep ontvangt.
-    email_group_description: Start een nieuwe thread in deze groep door een e-mail naar dit adres te sturen.
     group_stats_description: Bekijk de activiteit van leden, betrokkenheid bij threads en deelname aan peilingen door de tijd heen.
     become_coordinator_description: Claim de rechten van een groepsadmin voor deze groep.
     chatbots_description: Koppel Slack, Mattermost, Discord of andere chatapps om groepsupdates te plaatsen.
@@ -3597,7 +3601,6 @@ nl_NL:
     export_data_description: Download een kopie van de threads, peilingen, reacties en leden van deze groep.
     leave_group_description: Verlaat deze groep en ontvang geen meldingen meer.
     destroy_group_description: Plan het definitief verwijderen van deze groep en de inhoud ervan.
-    email_group_title: Stuur een e-mail om een thread te starten
     profile_description: Werk de groepsnaam, handle, beschrijving, het logo en de omslagfoto bij
     privacy_description: Bepaal wie de groep kan zien en hoe mensen lid worden
     permissions_description: Kies wat leden en admins in deze groep kunnen doen
@@ -3605,6 +3608,8 @@ nl_NL:
     calendar_feature_description: Toon de groepsagenda en externe agendafeeds
     features_description: Schakel optionele groepsfuncties zoals Kalender en Checklists in of uit
     tasks_feature_description: Toon het tabblad checklists van de groep om checklist-items bij te houden
+    email_group_title: Start threads via e-mail
+    email_group_description: Stuur een e-mail om een nieuwe thread in deze groep te starten
   pagination:
     page_of: Pagina {page} van {total}
     previous_page: Vorige pagina
@@ -3924,7 +3929,6 @@ nl_NL:
     searching_manual: Handleiding doorzoeken...
     input_label: Je vraag
     input_placeholder: Vraag hoe iets in Loomio werkt
-    source_note: Antwoorden komen uit de Loomio-handleiding
     ask_button: Vraag
     error_generic: Kon nu geen antwoord ophalen. Probeer het opnieuw.
     sign_in_required_description: Log in om Help Bot te gebruiken, of bekijk de handleiding.
@@ -3944,3 +3948,4 @@ nl_NL:
     report_dialog_title: Vraag het Loomio-support
     report_dialog_intro: Hiermee stuur je je accountgegevens en het onderstaande gesprek per e-mail naar Loomio-support, zodat we je direct kunnen helpen.
     report_error: Kon je vraag nu niet versturen. Probeer het opnieuw.
+    source_note: Antwoorden komen uit de Loomio-handleiding. Vragen kunnen worden bekeken om Loomio te verbeteren.

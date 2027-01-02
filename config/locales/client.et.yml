@@ -508,6 +508,12 @@ et:
     email_me_this_address: Saada see aadress mulle e-postiga
     email_address_copied_to_clipboard: E-posti aadress kopeeriti lõikelauale
     forward_email_to_move_conversation: 'Nõuanne: edasta e-kirjavahetus Loomiosse, kui pead tegema otsuse või vestluse talletama.'
+    unreleased_emails_description: Tundmatutelt aadressidelt saadetud e-kirju hoitakse siin, kuni grupi administraator need liikme jaoks kinnitab või aadressi blokeerib
+    start_threads_by_email: Alusta lõimi e-kirjaga
+    send_email_to_start_thread: Saada või edasta sellele aadressile e-kiri, et alustada oma grupis uut lõime
+    subject_body_attachments_thread: E-kirja teemast saab lõime pealkiri, sisust kirjeldus ja lisatakse ka manused.
+    change_address_hint: Selle aadressi muutmiseks muuda grupi lühinime jaotises
+    set_handle_hint: Määra grupi lühinimi, et lubada lõimede alustamine e-kirjaga jaotises
   volume_levels:
     loud: Vali
     normal: Tavaline
@@ -1609,8 +1615,6 @@ et:
     edit_tags_description: Loo, nimeta ümber, ühenda ja värvi silte lõimede ja hääletuste korrastamiseks.
     manage_subscription_description: Vaata oma paketti, arveldusandmeid ja liikmete piiranguid.
     change_volume_description: Vali, kui tihti saad sellest grupist e-posti ja mobiiliteavitusi.
-    email_group_title: Saada e-kiri lõime alustamiseks
-    email_group_description: Alusta selles grupis uut lõime, saates e-kirja sellele aadressile.
     group_stats_description: Vaata liikmete aktiivsust, lõimede aktiivsust ja hääletusaktiivsust ajas.
     become_coordinator_description: Võta endale selle grupi administraatori õigused.
     chatbots_description: Ühenda Slack, Mattermost, Discord või muu vestlusrakendus grupi uuenduste postitamiseks.
@@ -1625,6 +1629,8 @@ et:
     calendar_feature_description: Näita grupi kalendrit ja väliseid kalendrivooge
     features_description: Lülita sisse või välja grupi lisafunktsioonid, nagu kalender ja kontrollnimekirjad
     tasks_feature_description: Kuva grupi kontrollnimekirjade vahekaart punktide jälgimiseks
+    email_group_title: Alusta lõimi e-postiga
+    email_group_description: Saada e-kiri, et alustada selles grupis uut lõime
   user_settings_page:
     profile_and_preferences: Profiil ja eelistused
     security_and_accounts: Turvalisus ja kontod
@@ -3846,7 +3852,6 @@ et:
     searching_manual: Kasutusjuhendi kontrollimine...
     input_label: Sinu küsimus
     input_placeholder: Küsi, kuidas miski Loomios töötab
-    source_note: Vastused pärinevad Loomio kasutusjuhendist
     ask_button: Küsi
     error_generic: Vastust ei saanud praegu hankida. Palun proovi uuesti.
     sign_in_required_description: Logi sisse, et Abirobotit kasutada, või sirvi selle asemel kasutusjuhendit.
@@ -3866,3 +3871,4 @@ et:
     report_dialog_title: Küsi Loomio klienditoelt
     report_dialog_intro: See saadab Loomio klienditoele e-kirja sinu konto andmete ja alloleva vestlusega, et saaksime sind otse aidata.
     report_error: Sinu päringut ei saanud praegu saata. Palun proovi uuesti.
+    source_note: Vastused pärinevad Loomio kasutusjuhendist. Küsimusi võidakse üle vaadata Loomio täiustamiseks.

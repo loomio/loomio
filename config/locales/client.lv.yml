@@ -508,6 +508,12 @@ lv:
     email_me_this_address: Nosūtīt šo adresi man uz e-pastu
     email_address_copied_to_clipboard: E-pasta adrese nokopēta starpliktuvē
     forward_email_to_move_conversation: 'Padoms: pārsūti e-pasta saraksti uz Loomio, kad nepieciešams pieņemt lēmumu vai saglabāt ierakstu.'
+    unreleased_emails_description: E-pasti no neatpazītām adresēm tiek aizturēti šeit, līdz grupas administrators tos apstiprina kādam dalībniekam vai bloķē adresi
+    start_threads_by_email: Sākt pavedienus pa e-pastu
+    send_email_to_start_thread: Nosūti vai pārsūti e-pastu uz šo adresi, lai sāktu jaunu pavedienu savā grupā
+    subject_body_attachments_thread: E-pasta tēma kļūst par pavediena nosaukumu, saturs — par aprakstu, un tiek iekļauti arī pievienotie faili.
+    change_address_hint: Lai mainītu šo adresi, rediģē grupas identifikatoru sadaļā
+    set_handle_hint: Iestati grupas identifikatoru, lai iespējotu pavedienu sākšanu pa e-pastu sadaļā
   volume_levels:
     loud: Skaļi
     normal: Normāli
@@ -1609,8 +1615,6 @@ lv:
     edit_tags_description: Izveido, pārdēvē, apvieno un iekrāso birkas, ko izmanto pavedienu un aptauju kārtošanai.
     manage_subscription_description: Skati savu plānu, norēķinu datus un dalībnieku limitus.
     change_volume_description: Izvēlies, cik bieži saņemt e-pasta un mobilos paziņojumus no šīs grupas.
-    email_group_title: Sūtīt e-pastu, lai sāktu pavedienu
-    email_group_description: Sāc jaunu pavedienu šajā grupā, nosūtot e-pastu uz šo adresi.
     group_stats_description: Skati dalībnieku aktivitāti, iesaisti pavedienos un dalību balsojumos laika gaitā.
     become_coordinator_description: Pārņem grupas administratora tiesības šajā grupā.
     chatbots_description: Pievieno Slack, Mattermost, Discord vai citus tērzēšanas rīkus, lai publicētu grupas jaunumus.
@@ -1625,6 +1629,8 @@ lv:
     calendar_feature_description: Rādi grupas kalendāru un ārējo kalendāru plūsmas
     features_description: Ieslēdz vai izslēdz izvēles grupas funkcijas, piemēram, Kalendāru un Kontrolsarakstus
     tasks_feature_description: Rādīt grupas kontrolsarakstu cilni kontrolsaraksta vienumu izsekošanai
+    email_group_title: Sākt pavedienus pa e-pastu
+    email_group_description: Nosūti e-pastu, lai sāktu jaunu pavedienu šajā grupā
   user_settings_page:
     profile_and_preferences: Profils un iestatījumi
     security_and_accounts: Drošība un konti
@@ -3846,7 +3852,6 @@ lv:
     searching_manual: Pārbauda lietotāja rokasgrāmatu...
     input_label: Tavs jautājums
     input_placeholder: Pajautā, kā kaut kas darbojas Loomio
-    source_note: Atbildes ir no Loomio lietotāja rokasgrāmatas
     ask_button: Jautāt
     error_generic: Pašlaik neizdevās saņemt atbildi. Lūdzu, mēģini vēlreiz.
     sign_in_required_description: Pieslēdzies, lai lietotu Palīdzības botu, vai tā vietā pārlūko lietotāja rokasgrāmatu.
@@ -3866,3 +3871,4 @@ lv:
     report_dialog_title: Jautā Loomio atbalstam
     report_dialog_intro: Loomio atbalstam tiks nosūtīts e-pasts ar tavu konta informāciju un zemāk redzamo sarunu, lai mēs varētu tev palīdzēt tieši.
     report_error: Pašlaik neizdevās nosūtīt tavu pieprasījumu. Lūdzu, mēģini vēlreiz.
+    source_note: Atbildes ir no Loomio lietotāja rokasgrāmatas. Jautājumi var tikt pārskatīti, lai uzlabotu Loomio.

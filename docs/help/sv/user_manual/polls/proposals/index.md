@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: a006c5d79bc35bcf
-  choose-a-proposal-template: 851f309bc651a8ab
+  choose-a-proposal-template: 1322b775016057d9
   other-proposal-templates: eeda7d40e3c4230e
   proposal-records: 434f84e87613c105
 title: Förslag
 title_source: 834cfc1ee23734e1
 title_generated: f20b7a314ffa5eb2
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,6 +37,7 @@ Loomios **Galleri med omröstningsmallar** innehåller utvalda förslagsmallar f
 |---|---|---|
 | **Förslag** *(standard)* | Håller med, Avstår, Håller inte med | Du vill bekräfta stöd för en handlingsplan eller lyfta fram farhågor |
 | [Stämningskoll](/en/user_manual/polls/proposals/sense_check) | Ser bra ut, Kan bli bättre, Behöver tänkas om | En idé fortfarande håller på att ta form och du vill ha tidig återkoppling |
+| [Råd](/en/user_manual/polls/proposals/advice) | Råd, Avstår | En person eller ett team fattar beslutet och vill ha synpunkter från personer med sakkunskap eller som påverkas av beslutet |
 | [Samtycke](/en/user_manual/polls/proposals/consent) | Samtycke, Invändning | Gruppen går vidare om inte någon framför en välgrundad invändning |
 | [Konsensus](/en/user_manual/polls/proposals/consensus) | Håller med, Avstår, Håller inte med, Veto | Gruppen söker gemensam enighet med alla inblandade |
 | **Majoritet** | Ja, Avstår, Nej | Du behöver en formell omröstning med 50 % kvorum och majoritetskrav |

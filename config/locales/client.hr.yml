@@ -475,6 +475,11 @@ hr:
     start_a_discussion_by_email: Započnite raspravu putem e-pošte
     send_email_to_start_discussion: Pošaljite e-poruku na ovu adresu kako biste započeli raspravu u svojoj grupi.
     subject_body_attachments: Naslov e-pošte postaje naslov rasprave, tijelo e-pošte postaje opis. Priložene datoteke također se kopiraju.
+    unreleased_emails_description: E-poruke s nepoznatih adresa zadržavaju se ovdje dok ih admin grupe ne odobri za člana ili ne blokira adresu
+    start_threads_by_email: Započnite niti e-poštom
+    subject_body_attachments_thread: Predmet e-pošte postaje naslov niti, tijelo postaje opis, a priložene datoteke su uključene.
+    change_address_hint: Za promjenu ove adrese uredite oznaku grupe u
+    set_handle_hint: Postavite oznaku grupe kako biste omogućili započinjanje niti e-poštom u
   volume_levels:
     loud: Glasno
     normal: Normalan
@@ -3562,7 +3567,6 @@ hr:
     edit_group_description: Uredite naziv, opis, logotip, naslovnu fotografiju, privatnost i ovlasti članova grupe.
     edit_tags_description: Izradite, preimenujte, spojite i obojite oznake za organiziranje niti i anketa.
     manage_subscription_description: Pogledajte svoj paket, podatke za naplatu i ograničenja broja članova.
-    email_group_description: Pokrenite novu nit u ovoj grupi slanjem e-pošte na ovu adresu.
     group_stats_description: Pratite aktivnost članova, sudjelovanje u nitima i glasanju kroz vrijeme.
     become_coordinator_description: Preuzmite ovlasti admina ove grupe.
     chatbots_description: Povežite Slack, Mattermost, Discord ili druge alate za razgovor radi objave novosti iz grupe.
@@ -3571,7 +3575,6 @@ hr:
     leave_group_description: Napustite ovu grupu i prestanite primati obavijesti.
     destroy_group_description: Zakažite trajno brisanje ove grupe i njezina sadržaja.
     change_volume_description: Odabir učestalosti primanja obavijesti e-poštom i push obavijesti iz ove grupe.
-    email_group_title: Pošaljite e-poštu za pokretanje niti
     profile_description: Ažurirajte naziv grupe, korisničko ime, opis, logotip i naslovnu sliku
     privacy_description: Odredite tko može vidjeti grupu i kako se ljudi pridružuju
     features: Značajke
@@ -3579,6 +3582,8 @@ hr:
     permissions_description: Odabir onoga što članovi i admini mogu raditi u ovoj grupi
     features_description: Uključite ili isključite neobavezne značajke grupe kao što su Kalendar i Kontrolne liste
     tasks_feature_description: Prikažite karticu kontrolnih lista grupe za praćenje stavki
+    email_group_title: Pokrenite niti e-poštom
+    email_group_description: Pošaljite e-poruku za pokretanje nove niti u ovoj grupi
   pagination:
     page_of: Stranica {page} od {total}
     previous_page: Prethodna stranica
@@ -3898,7 +3903,6 @@ hr:
     searching_manual: Provjeravanje korisničkog priručnika...
     input_label: Vaše pitanje
     input_placeholder: Pitajte kako nešto u Loomiju radi
-    source_note: Odgovori dolaze iz Loomio korisničkog priručnika
     ask_button: Pitajte
     error_generic: Trenutačno nije moguće dobiti odgovor. Pokušajte ponovno.
     sign_in_required_description: Prijavite se za korištenje Bota za pomoć ili umjesto toga pregledajte korisnički priručnik.
@@ -3918,3 +3922,4 @@ hr:
     report_dialog_title: Pitajte Loomio podršku
     report_dialog_intro: Ovo će poslati e-poštu Loomio podršci s podacima vašeg računa i razgovorom u nastavku kako bismo vam izravno pomogli.
     report_error: Trenutačno nije moguće poslati vaš upit. Pokušajte ponovno.
+    source_note: Odgovori dolaze iz Loomio korisničkog priručnika. Pitanja se mogu pregledati radi poboljšanja Loomija.

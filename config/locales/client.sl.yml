@@ -475,6 +475,11 @@ sl:
     start_a_discussion_by_email: Začnite razpravo po e-pošti
     send_email_to_start_discussion: Pošljite e-pošto na ta naslov, da začnete razpravo v svoji skupini.
     subject_body_attachments: Zadeva e-poštnega sporočila postane naslov razprave, telo e-poštnega sporočila pa opis. Tudi priloge datotek se kopirajo.
+    unreleased_emails_description: E-poštna sporočila z neznanih naslovov čakajo tukaj, dokler jih skrbnik skupine ne odobri za člana ali ne blokira naslova
+    start_threads_by_email: Začnite niti po e-pošti
+    subject_body_attachments_thread: Zadeva e-poštnega sporočila postane naslov niti, besedilo postane opis, priložene datoteke pa so vključene.
+    change_address_hint: Če želite spremeniti ta naslov, uredite oznako skupine v
+    set_handle_hint: Nastavite oznako skupine, da omogočite začenjanje niti po e-pošti v
   volume_levels:
     loud: Glasno
     normal: Normalno
@@ -3561,7 +3566,6 @@ sl:
     edit_group_description: Posodobite ime skupine, opis, logotip, naslovno fotografijo, zasebnost in dovoljenja članov.
     edit_tags_description: Ustvarite, preimenujte, združite in barvno označite oznake za urejanje niti in anket.
     manage_subscription_description: Oglejte si svoj paket, podatke za obračun in omejitve števila članov.
-    email_group_description: Začnite novo nit v tej skupini s pošiljanjem e-pošte na ta naslov.
     group_stats_description: Oglejte si dejavnost članov, sodelovanje v nitih in udeležbo pri glasovanju skozi čas.
     become_coordinator_description: Pridobite dovoljenja skrbnika te skupine.
     chatbots_description: Povežite Slack, Mattermost, Discord ali druga orodja za klepet za objavljanje novosti skupine.
@@ -3570,7 +3574,6 @@ sl:
     leave_group_description: Zapustite to skupino in prenehajte prejemati obvestila.
     destroy_group_description: Načrtujte trajni izbris te skupine in njene vsebine.
     change_volume_description: Izbira pogostosti prejemanja e-poštnih in potisnih obvestil iz te skupine.
-    email_group_title: Pošljite e-pošto za začetek niti
     profile_description: Posodobite ime skupine, oznako, opis, logotip in naslovno sliko
     privacy_description: Določite, kdo vidi skupino in kako se ljudje pridružijo
     features: Funkcije
@@ -3578,6 +3581,8 @@ sl:
     permissions_description: Izbira, kaj lahko člani in skrbniki počnejo v tej skupini
     features_description: Vklopite ali izklopite izbirne funkcije skupine, kot sta Koledar in Kontrolni seznami
     tasks_feature_description: Prikažite zavihek kontrolnih seznamov skupine za sledenje točkam kontrolnih seznamov
+    email_group_title: Začnite niti po e-pošti
+    email_group_description: Pošljite e-pošto za začetek nove niti v tej skupini
   pagination:
     page_of: Stran {page} od {total}
     previous_page: Prejšnja stran
@@ -3897,7 +3902,6 @@ sl:
     searching_manual: Preverjanje uporabniškega priročnika...
     input_label: Vaše vprašanje
     input_placeholder: Vprašajte, kako nekaj deluje v Loomiu
-    source_note: Odgovori izvirajo iz uporabniškega priročnika Loomio
     ask_button: Vprašajte
     error_generic: Odgovora trenutno ni bilo mogoče pridobiti. Poskusite znova.
     sign_in_required_description: Prijavite se za uporabo bota za pomoč ali pa prebrskajte uporabniški priročnik.
@@ -3917,3 +3921,4 @@ sl:
     report_dialog_title: Vprašajte podporo Loomio
     report_dialog_intro: To bo podpori Loomio po e-pošti poslalo podatke o vašem računu in spodnji pogovor, da vam lahko neposredno pomagamo.
     report_error: Vašega povpraševanja trenutno ni bilo mogoče poslati. Poskusite znova.
+    source_note: Odgovori so iz uporabniškega priročnika Loomio. Vprašanja lahko pregledamo za izboljšanje Loomia.

@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: f0efc65a4507d6b0
-  choose-a-proposal-template: 92eca4a38ebc5ffc
+  choose-a-proposal-template: 1598029fcdb97ad3
   other-proposal-templates: 3f077e364acc1caa
   proposal-records: 8535c6a3d4495c77
 title: Priekšlikumi
 title_source: 834cfc1ee23734e1
 title_generated: 31b4e7e815ad05e6
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,6 +37,7 @@ Loomio **Aptauju veidņu galerija** ietver atlasītas priekšlikumu veidnes izpl
 |---|---|---|
 | **Priekšlikums** *(noklusējums)* | Piekrītu, Atturos, Nepiekrītu | Vēlies apstiprināt atbalstu rīcības plānam vai atklāt bažas |
 | [Noskaņojuma pārbaude](/en/user_manual/polls/proposals/sense_check) | Izskatās labi, Varētu būt labāk, Jāpārdomā vēlreiz | Ideja vēl tikai veidojas un vēlies agrīnas atsauksmes |
+| [Padoms](/en/user_manual/polls/proposals/advice) | Padoms, Atturos | Viena persona vai komanda pieņem lēmumu un vēlas saņemt viedokli no cilvēkiem ar zināšanām vai tiem, kurus lēmums ietekmē |
 | [Piekrišana](/en/user_manual/polls/proposals/consent) | Piekrišana, Iebildums | Grupa virzās uz priekšu, ja vien kāds neizsaka būtisku iebildumu |
 | [Konsenss](/en/user_manual/polls/proposals/consensus) | Piekrītu, Atturos, Nepiekrītu, Bloķēju | Grupa meklē kopīgu vienošanos ar visiem iesaistītajiem |
 | **Vairākums** | Jā, Atturos, Nē | Nepieciešams formāls balsojums ar 50% kvorumu un vairākuma slieksni |

@@ -1,22 +1,22 @@
 ---
 title: Profiili
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 sections:
   introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: c71749fe097875ff
   description: bd26dd3c009ed533
   cover-image-and-logo: b600d23eecf4853d
   name: 27fb054642148c58
-  handle: ea3a1ffa7f4ed228
+  handle: 51fabc3eeb3e1534
 title_source: d696a35bdd1883da
 title_generated: 71ddb66de5786cc6
 ---
@@ -39,7 +39,7 @@ Valitse ryhmälle ytimekäs nimi, erityisesti jos ryhmään tulee alaryhmiä. Vo
 
 ## Tunniste
 
-Loomio käyttää tunnistetta ryhmän verkko-osoitteessa ja [ryhmän sähköpostiosoitteessa](/en/user_manual/groups/email), kuten `loomio.com/your-group-handle` ja `your-group-handle@loomio.com`. Tunnisteen on oltava yksilöllinen ja verkko-osoitteeseen sopiva (pieniä kirjaimia, numeroita ja yhdysmerkkejä), ja alaryhmien tunnisteet alkavat pääryhmän tunnisteella.
+Loomio käyttää tunnistetta ryhmän verkko-osoitteessa ja [Aloita ketjuja sähköpostitse](/en/user_manual/groups/email) -osoitteessa, kuten `loomio.com/your-group-handle` ja `your-group-handle@loomio.com`. Tunnisteen on oltava yksilöllinen ja verkko-osoitteeseen sopiva (pieniä kirjaimia, numeroita ja yhdysmerkkejä), ja alaryhmien tunnisteet alkavat pääryhmän tunnisteella.
 
 Kun vaihdat tunnisteen, aiempaa tunnistetta käyttävät linkit ohjataan uuteen osoitteeseen, ja aiempaan ryhmän sähköpostiosoitteeseen lähetetyt viestit saapuvat edelleen ryhmään. Loomio säilyttää enintään kolme aiempaa tunnistetta; jos vaihdat tunnisteen vielä tämän jälkeen, vanhin niistä vanhenee.
 

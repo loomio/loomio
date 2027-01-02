@@ -1,18 +1,18 @@
 ---
 title: Propostas
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: f95030103d7c60f9
-  choose-a-proposal-template: d66fc60914f2161e
+  choose-a-proposal-template: 101d468ca5036e42
   other-proposal-templates: 2cbd0fd45b3d8e7a
   proposal-records: f68475ce734c754a
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ A **Galeria de modelos de enquete** do Loomio inclui modelos de proposta selecio
 |---|---|---|
 | **Proposta** *(padrão)* | Concordo, Me abstenho, Discordo | Você quer confirmar o apoio a um curso de ação ou identificar preocupações |
 | [Verificação de opinião](/en/user_manual/polls/proposals/sense_check) | Parece bom, Pode melhorar, Precisa ser repensado | Uma ideia ainda está sendo formada e você quer feedback inicial |
+| [Conselho](/en/user_manual/polls/proposals/advice) | Conselho, Abstenção | Uma pessoa ou equipe decide e quer contribuições de pessoas com experiência ou afetadas pela decisão |
 | [Consentimento](/en/user_manual/polls/proposals/consent) | Consentimento, Objeção | O grupo segue em frente, a menos que alguém levante uma objeção relevante |
 | [Consenso](/en/user_manual/polls/proposals/consensus) | Concordo, Me abstenho, Discordo, Bloqueio | O grupo busca um acordo coletivo com todas as pessoas envolvidas |
 | **Maioria** | Sim, Abstenção, Não | Você precisa de uma votação formal com quórum de 50% e limite de maioria |

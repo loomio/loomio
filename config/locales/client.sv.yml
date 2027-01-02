@@ -475,6 +475,11 @@ sv:
     start_a_discussion_by_email: Starta en diskussion via e-post
     send_email_to_start_discussion: Skicka ett e-postmeddelande till den här adressen för att starta en diskussion i din grupp.
     subject_body_attachments: Ämnet i e-postmeddelandet blir diskussionens titel, brödtexten blir beskrivningen. Bifogade filer kopieras också.
+    unreleased_emails_description: E-postmeddelanden från okända adresser hålls här tills en gruppadmin godkänner dem för en medlem eller blockerar adressen
+    start_threads_by_email: Starta trådar via e-post
+    subject_body_attachments_thread: E-postmeddelandets ämne blir trådens titel, brödtexten blir beskrivningen och bifogade filer inkluderas.
+    change_address_hint: För att ändra den här adressen, redigera gruppens kortnamn i
+    set_handle_hint: Ange ett kortnamn för gruppen för att kunna starta trådar via e-post i
   volume_levels:
     loud: Ljud
     normal: Normal
@@ -3570,7 +3575,6 @@ sv:
     edit_tags_description: Skapa, byt namn på, slå ihop och färgkoda taggar för att ordna trådar och omröstningar.
     manage_subscription_description: Visa ditt abonnemang, faktureringsuppgifter och medlemsgränser.
     change_volume_description: Välj hur ofta du får e-post och pushnotiser från gruppen.
-    email_group_description: Starta en ny tråd i gruppen genom att skicka e-post till den här adressen.
     group_stats_description: Se medlemmarnas aktivitet, engagemang i trådar och deltagande i omröstningar över tid.
     become_coordinator_description: Ge dig själv behörighet som gruppadmin i den här gruppen.
     chatbots_description: Anslut Slack, Mattermost, Discord eller andra chattverktyg för att publicera gruppuppdateringar.
@@ -3578,7 +3582,6 @@ sv:
     export_data_description: Ladda ner en kopia av gruppens trådar, omröstningar, kommentarer och medlemmar.
     leave_group_description: Lämna gruppen och sluta få notiser.
     destroy_group_description: Schemalägg permanent radering av gruppen och dess innehåll.
-    email_group_title: Skicka e-post för att starta en tråd
     profile_description: Uppdatera gruppens namn, användarnamn, beskrivning, logotyp och omslagsbild
     privacy_description: Styr vem som kan se gruppen och hur man går med
     permissions_description: Välj vad medlemmar och admins kan göra i gruppen
@@ -3586,6 +3589,8 @@ sv:
     calendar_feature_description: Visa gruppens kalender och externa kalenderflöden
     features_description: Slå på eller av valfria gruppfunktioner som Kalender och Checklistor
     tasks_feature_description: Visa gruppens flik för checklistor för att följa upp checklistepunkter
+    email_group_title: Starta trådar via e-post
+    email_group_description: Skicka e-post för att starta en ny tråd i den här gruppen
   pagination:
     page_of: Sida {page} av {total}
     previous_page: Föregående sida
@@ -3905,7 +3910,6 @@ sv:
     searching_manual: Söker i användarhandboken...
     input_label: Din fråga
     input_placeholder: Fråga hur något i Loomio fungerar
-    source_note: Svaren kommer från Loomios användarhandbok
     ask_button: Fråga
     error_generic: Kunde inte hämta ett svar just nu. Försök igen.
     sign_in_required_description: Logga in för att använda Hjälpbot, eller läs användarhandboken i stället.
@@ -3925,3 +3929,4 @@ sv:
     report_dialog_title: Fråga Loomios support
     report_dialog_intro: Detta skickar ett mejl till Loomios support med dina kontouppgifter och konversationen nedan så att vi kan hjälpa dig direkt.
     report_error: Kunde inte skicka din förfrågan just nu. Försök igen.
+    source_note: Svaren kommer från Loomios användarhandbok. Frågor kan granskas för att förbättra Loomio.

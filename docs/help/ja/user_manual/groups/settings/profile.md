@@ -1,22 +1,22 @@
 ---
 title: プロフィール
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 sections:
   introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: 2226401ecd12c4a5
   description: 2759efce47194c46
   cover-image-and-logo: d8113deb64b65d09
   name: 92468fa96d199126
-  handle: 2a5262f973e184ae
+  handle: 3e8f739e77d6d329
 title_source: d696a35bdd1883da
 title_generated: d9251b856c472b7a
 ---
@@ -39,7 +39,7 @@ title_generated: d9251b856c472b7a
 
 ## ハンドル
 
-Loomioは、グループのWebアドレスや[グループメールアドレス](/en/user_manual/groups/email)（`loomio.com/your-group-handle` や `your-group-handle@loomio.com` など）にハンドルを使用します。ハンドルは一意でURLに使用できる形式（小文字の英字、数字、ハイフン）である必要があり、サブグループのハンドルは親グループのハンドルで始まります。
+Loomioは、グループのWebアドレスや[メールでスレッドを開始](/en/user_manual/groups/email)用のアドレス（`loomio.com/your-group-handle` や `your-group-handle@loomio.com` など）にハンドルを使用します。ハンドルは一意でURLに使用できる形式（小文字の英字、数字、ハイフン）である必要があり、サブグループのハンドルは親グループのハンドルで始まります。
 
 ハンドルを変更すると、以前のハンドルを使用したリンクは新しいアドレスにリダイレクトされ、以前のグループアドレスに送信されたメールも引き続きグループに届きます。Loomioは以前のハンドルを最大3つまで保持します。それ以降に再度ハンドルを変更すると、最も古いものが失効します。
 

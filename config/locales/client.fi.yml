@@ -475,6 +475,11 @@ fi:
     start_a_discussion_by_email: Aloita keskustelu sähköpostitse
     send_email_to_start_discussion: Lähetä sähköpostia tähän osoitteeseen aloittaaksesi keskustelun ryhmässäsi.
     subject_body_attachments: Sähköpostin aiheesta tulee keskustelun otsikko ja sähköpostin tekstistä kuvaus. Myös liitetiedostot kopioidaan.
+    unreleased_emails_description: Tuntemattomista osoitteista lähetetyt sähköpostit pidetään täällä, kunnes ryhmän ylläpitäjä hyväksyy ne jäsenelle tai estää osoitteen
+    start_threads_by_email: Aloita ketjuja sähköpostitse
+    subject_body_attachments_thread: Sähköpostin aiheesta tulee ketjun otsikko, tekstistä kuvaus ja liitetiedostot lisätään mukaan.
+    change_address_hint: Muuta tätä osoitetta muokkaamalla ryhmän tunnistetta kohdassa
+    set_handle_hint: Ota ketjujen aloittaminen sähköpostitse käyttöön asettamalla ryhmän tunniste kohdassa
   volume_levels:
     loud: Äänekäs
     normal: Normaali
@@ -3561,7 +3566,6 @@ fi:
     edit_tags_description: Luo, nimeä uudelleen, yhdistä ja värikoodaa ketjujen ja kyselyjen järjestämiseen käytettäviä tunnisteita.
     manage_subscription_description: Katso tilauksesi, laskutustiedot ja jäsenrajat.
     change_volume_description: Valitse, kuinka usein saat ryhmästä sähköposti- ja push-ilmoituksia.
-    email_group_description: Aloita ryhmässä uusi ketju lähettämällä sähköposti tähän osoitteeseen.
     group_stats_description: Seuraa jäsenten aktiivisuutta sekä osallistumista ketjuihin ja äänestyksiin ajan mittaan.
     become_coordinator_description: Ota ryhmän ylläpitäjän oikeudet itsellesi.
     chatbots_description: Yhdistä Slack, Mattermost, Discord tai muu chat-työkalu ryhmän päivitysten julkaisemiseen.
@@ -3570,7 +3574,6 @@ fi:
     leave_group_description: Poistu ryhmästä ja lopeta sen ilmoitusten vastaanottaminen.
     destroy_group_description: Ajasta ryhmän ja sen sisällön pysyvä poisto.
     subtitle: Ryhmän vaihtoehdot
-    email_group_title: Aloita ketju lähettämällä sähköposti
     profile_description: Päivitä ryhmän nimi, tunnus, kuvaus, logo ja kansikuva
     privacy_description: Hallitse, kuka näkee ryhmän ja miten siihen liitytään
     permissions_description: Valitse, mitä jäsenet ja ylläpitäjät voivat tehdä tässä ryhmässä
@@ -3578,6 +3581,8 @@ fi:
     calendar_feature_description: Näytä ryhmän kalenteri ja ulkoiset kalenterisyötteet
     features_description: Ota käyttöön tai poista käytöstä valinnaisia ryhmän ominaisuuksia, kuten Kalenteri ja Tarkistuslistat
     tasks_feature_description: Näytä ryhmän Tarkistuslistat-välilehti tarkistuslistan kohtien seurantaan
+    email_group_title: Aloita ketjuja sähköpostilla
+    email_group_description: Lähetä sähköposti aloittaaksesi uuden ketjun tässä ryhmässä
   pagination:
     page_of: Sivu {page}/{total}
     previous_page: Edellinen sivu
@@ -3897,7 +3902,6 @@ fi:
     searching_manual: Tarkistetaan käyttöopasta...
     input_label: Kysymyksesi
     input_placeholder: Kysy, miten jokin toimii Loomiossa
-    source_note: Vastaukset tulevat Loomion käyttöoppaasta
     ask_button: Kysy
     error_generic: Vastausta ei saatu juuri nyt. Yritä uudelleen.
     sign_in_required_description: Kirjaudu sisään käyttääksesi Ohjebottia tai selaa sen sijaan käyttöopasta.
@@ -3917,3 +3921,4 @@ fi:
     report_dialog_title: Kysy Loomion tuelta
     report_dialog_intro: Tämä lähettää tilisi tiedot ja alla olevan keskustelun sähköpostitse Loomion tukeen, jotta voimme auttaa sinua suoraan.
     report_error: Viestiäsi ei voitu lähettää juuri nyt. Yritä uudelleen.
+    source_note: Vastaukset tulevat Loomion käyttöoppaasta. Kysymyksiä voidaan tarkastella Loomion parantamiseksi.

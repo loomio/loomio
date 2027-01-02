@@ -475,6 +475,11 @@ tr:
     start_a_discussion_by_email: E-postayla bir tartışma başlatın
     send_email_to_start_discussion: Grubunuzda tartışma başlatmak için bu adrese bir e-posta gönderin.
     subject_body_attachments: E-postanın konusu tartışma başlığı, e-postanın gövdesi ise açıklama olur. Dosya ekleri de kopyalanır.
+    unreleased_emails_description: Tanınmayan adreslerden gönderilen e-postalar, bir grup yöneticisi bunları bir üye için onaylayana veya adresi engelleyene kadar burada tutulur
+    start_threads_by_email: E-postayla ileti dizisi başlat
+    subject_body_attachments_thread: E-postanın konusu ileti dizisi başlığı, gövdesi ise açıklama olur ve ekli dosyalar dahil edilir.
+    change_address_hint: 'Bu adresi değiştirmek için grup kısa adını şuradan düzenleyin:'
+    set_handle_hint: 'E-postayla ileti dizisi başlatmayı etkinleştirmek için şuradan bir grup kısa adı belirleyin:'
   volume_levels:
     loud: Yüksek sesli
     normal: Normal
@@ -3559,7 +3564,6 @@ tr:
     edit_tags_description: İleti dizilerini ve anketleri düzenlemek için kullanılan etiketleri oluşturun, yeniden adlandırın, birleştirin ve renklendirin.
     manage_subscription_description: Planınızı, fatura bilgilerinizi ve üye sınırlarınızı görüntüleyin.
     change_volume_description: Bu gruptan ne sıklıkla e-posta ve anlık bildirim alacağınızı seçin.
-    email_group_description: Bu adrese e-posta göndererek bu grupta yeni bir ileti dizisi başlatın.
     group_stats_description: Zaman içindeki üye etkinliğini, ileti dizilerine ve oylamalara katılımı görün.
     become_coordinator_description: Bu grubun yöneticisi olma yetkilerini alın.
     chatbots_description: Grup güncellemelerini paylaşmak için Slack, Mattermost, Discord veya diğer sohbet araçlarını bağlayın.
@@ -3567,7 +3571,6 @@ tr:
     export_data_description: Bu grubun ileti dizilerinin, anketlerinin, yorumlarının ve üyelerinin bir kopyasını indirin.
     leave_group_description: Bu gruptan ayrılın ve bildirim almayı durdurun.
     destroy_group_description: Bu grubun ve içeriğinin kalıcı olarak silinmesini planlayın.
-    email_group_title: İleti dizisi başlatmak için e-posta gönderin
     profile_description: Grup adını, kullanıcı adını, açıklamasını, logosunu ve kapak fotoğrafını güncelleyin
     privacy_description: Grubu kimlerin görebileceğini ve nasıl katılabileceğini belirleyin
     permissions_description: Bu grupta üyelerin ve yöneticilerin neler yapabileceğini seçin
@@ -3575,6 +3578,8 @@ tr:
     calendar_feature_description: Grup takvimini ve harici takvim akışlarını gösterin
     features_description: Takvim ve Kontrol listeleri gibi isteğe bağlı grup özelliklerini açın veya kapatın
     tasks_feature_description: Kontrol listesi öğelerini takip etmek için grup kontrol listeleri sekmesini gösterin
+    email_group_title: E-posta ile ileti dizisi başlat
+    email_group_description: Bu grupta yeni bir ileti dizisi başlatmak için e-posta gönderin
   pagination:
     page_of: Sayfa {page} / {total}
     previous_page: Önceki sayfa
@@ -3894,7 +3899,6 @@ tr:
     searching_manual: Kullanım kılavuzu kontrol ediliyor...
     input_label: Sorunuz
     input_placeholder: Loomio'da bir şeyin nasıl çalıştığını sorun
-    source_note: Yanıtlar Loomio kullanım kılavuzundan alınır
     ask_button: Sor
     error_generic: Şu anda yanıt alınamadı. Lütfen tekrar deneyin.
     sign_in_required_description: Yardım Botu'nu kullanmak için oturum açın veya bunun yerine kullanım kılavuzuna göz atın.
@@ -3914,3 +3918,4 @@ tr:
     report_dialog_title: Loomio desteğe sorun
     report_dialog_intro: Size doğrudan yardımcı olabilmemiz için hesap bilgileriniz ve aşağıdaki sohbet Loomio desteğe e-posta ile gönderilecek.
     report_error: Talebiniz şu anda gönderilemedi. Lütfen tekrar deneyin.
+    source_note: Yanıtlar Loomio kullanım kılavuzundan gelir. Sorular, Loomio'yu geliştirmek için incelenebilir.

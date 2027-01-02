@@ -477,6 +477,11 @@ hu:
     start_a_discussion_by_email: Beszélgetés indítása e-mailben
     send_email_to_start_discussion: Írj egy e-mailt erre a címre, ha beszélgetést szeretnél indítani a csoportodban.
     subject_body_attachments: Az e-mail tárgya lesz a beszélgetés címe, az e-mail törzse pedig a leírás. A fájlmellékletek is átmásolódnak.
+    unreleased_emails_description: Az ismeretlen címekről érkező e-mailek itt várakoznak, amíg egy csoportadmin jóvá nem hagyja őket egy taghoz, vagy le nem tiltja a címet
+    start_threads_by_email: Szálak indítása e-mailben
+    subject_body_attachments_thread: Az e-mail tárgya lesz a szál címe, a törzse a leírás, és a csatolt fájlok is bekerülnek.
+    change_address_hint: 'A cím módosításához szerkeszd a csoportazonosítót itt:'
+    set_handle_hint: 'Állíts be csoportazonosítót a szálak e-mailben történő indításához itt:'
   volume_levels:
     loud: Hangos
     normal: Normál
@@ -3573,7 +3578,6 @@ hu:
     edit_tags_description: Hozz létre, nevezz át, vonj össze és színezz címkéket a szálak és szavazások rendezéséhez.
     manage_subscription_description: Nézd meg a csomagodat, számlázási adataidat és a taglétszám korlátait.
     change_volume_description: Válaszd ki, milyen gyakran kapsz e-mailes és push értesítéseket ettől a csoporttól.
-    email_group_description: Indíts új szálat ebben a csoportban egy erre a címre küldött e-maillel.
     group_stats_description: Kövesd a tagok aktivitását, a szálakban és a szavazásokon való részvétel alakulását.
     become_coordinator_description: Szerezz csoportadmin-jogosultságot ebben a csoportban.
     chatbots_description: Kapcsold össze a Slack, Mattermost, Discord vagy más csevegőeszközöket a csoport híreinek közzétételéhez.
@@ -3581,7 +3585,6 @@ hu:
     export_data_description: Töltsd le a csoport szálainak, szavazásainak, hozzászólásainak és tagjainak másolatát.
     leave_group_description: Lépj ki a csoportból, és ne kapj több értesítést.
     destroy_group_description: Ütemezd a csoport és tartalma végleges törlését.
-    email_group_title: Küldj e-mailt új szál indításához
     profile_description: Frissítsd a csoport nevét, azonosítóját, leírását, logóját és borítóképét
     privacy_description: Állítsd be, ki láthatja a csoportot és hogyan csatlakozhatnak
     permissions_description: Válaszd ki, mit tehetnek a tagok és az adminok ebben a csoportban
@@ -3589,6 +3592,8 @@ hu:
     calendar_feature_description: Csoportnaptár és külső naptárhírcsatornák megjelenítése
     features_description: Kapcsold be vagy ki a csoport opcionális funkcióit, például a Naptárat és az Ellenőrzőlistákat
     tasks_feature_description: A csoport ellenőrzőlisták lapjának megjelenítése az ellenőrzőlista-elemek követéséhez
+    email_group_title: Szálak indítása e-mailben
+    email_group_description: Küldj e-mailt új szál indításához ebben a csoportban
   pagination:
     page_of: "{page}. oldal / {total}"
     previous_page: Előző oldal
@@ -3908,7 +3913,6 @@ hu:
     searching_manual: Keresés a felhasználói kézikönyvben...
     input_label: A kérdésed
     input_placeholder: Kérdezd meg, hogyan működik valami a Loomióban
-    source_note: A válaszok a Loomio felhasználói kézikönyvéből származnak
     ask_button: Kérdezés
     error_generic: Most nem sikerült választ kapni. Kérlek, próbáld újra.
     sign_in_required_description: Jelentkezz be a Súgóbot használatához, vagy böngészd helyette a felhasználói kézikönyvet.
@@ -3928,3 +3932,4 @@ hu:
     report_dialog_title: Kérdezd a Loomio ügyfélszolgálatát
     report_dialog_intro: Ez e-mailben elküldi a fiókod adatait és az alábbi beszélgetést a Loomio ügyfélszolgálatának, hogy közvetlenül segíthessünk neked.
     report_error: Most nem sikerült elküldeni a megkeresésed. Kérlek, próbáld újra.
+    source_note: A válaszok a Loomio felhasználói kézikönyvéből származnak. A kérdéseket átnézhetjük a Loomio fejlesztéséhez.

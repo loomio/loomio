@@ -1,18 +1,18 @@
 ---
 title: Прапановы
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 8813bad6191befde
-  choose-a-proposal-template: b4ab7901a7d6ba6f
+  choose-a-proposal-template: 51110c98df17143a
   other-proposal-templates: 5518b104a9fa0c22
   proposal-records: 98164e5625fdf1e8
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ title_generated: b8de8f141131d27d
 |---|---|---|
 | **Прапанова** *(па змаўчанні)* | Пагаджаюся, Устрымліваюся, Не пагаджаюся | Вы хочаце пацвердзіць падтрымку плана дзеянняў або выявіць заўвагі |
 | [Праверка меркаванняў](/en/user_manual/polls/proposals/sense_check) | Выглядае добра, Можна лепш, Трэба пераасэнсаваць | Ідэя яшчэ фарміруецца і вы хочаце атрымаць раннія водгукі |
+| [Парада](/en/user_manual/polls/proposals/advice) | Парада, Устрымліваюся | Адзін чалавек або каманда прымае рашэнне і хоча атрымаць меркаванне ад людзей з адпаведным вопытам або тых, каго закранае гэта рашэнне |
 | [Згода](/en/user_manual/polls/proposals/consent) | Згода, Пярэчанне | Група рухаецца наперад, калі толькі хтосьці не выкажа абгрунтаванае пярэчанне |
 | [Кансенсус](/en/user_manual/polls/proposals/consensus) | Пагаджаюся, Устрымліваюся, Не пагаджаюся, Блакую | Група імкнецца да калектыўнай згоды з удзелам усіх |
 | **Большасць** | Так, Устрымліваюся, Не | Вам патрэбна афіцыйнае галасаванне з кворумам 50% і парогам большасці |

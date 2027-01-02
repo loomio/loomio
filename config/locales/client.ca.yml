@@ -477,6 +477,11 @@ ca:
     start_a_discussion_by_email: Inicia una discussió per correu electrònic
     send_email_to_start_discussion: Envia un correu electrònic a aquesta adreça per iniciar una discussió al teu grup.
     subject_body_attachments: L'assumpte del correu electrònic esdevé el títol de la discussió, el cos del correu electrònic esdevé la descripció. Els fitxers adjunts també es copien.
+    unreleased_emails_description: Els correus enviats des d'adreces desconegudes es retenen aquí fins que un admin del grup els aprova per a un membre o bloqueja l'adreça
+    start_threads_by_email: Inicia fils per correu electrònic
+    subject_body_attachments_thread: L'assumpte del correu esdevé el títol del fil, el cos esdevé la descripció i s'hi inclouen els fitxers adjunts.
+    change_address_hint: Per canviar aquesta adreça, edita l'identificador del grup a
+    set_handle_hint: Defineix un identificador del grup per activar l'inici de fils per correu electrònic a
   volume_levels:
     loud: Fort
     normal: Normal
@@ -3589,7 +3594,6 @@ ca:
     edit_tags_description: Crea, canvia el nom, fusiona i assigna colors a les etiquetes que organitzen fils i enquestes.
     manage_subscription_description: Consulta el teu pla, les dades de facturació i els límits de membres.
     change_volume_description: Tria amb quina freqüència reps notificacions per correu i notificacions push d'aquest grup.
-    email_group_description: Inicia un fil nou en aquest grup enviant un correu a aquesta adreça.
     group_stats_description: Consulta l'activitat dels membres i la participació en fils i votacions al llarg del temps.
     become_coordinator_description: Obtén permisos d'admin del grup.
     chatbots_description: Connecta Slack, Mattermost, Discord o altres eines de xat per publicar novetats del grup.
@@ -3597,7 +3601,6 @@ ca:
     export_data_description: Descarrega una còpia dels fils, les enquestes, els comentaris i els membres d'aquest grup.
     leave_group_description: Surt d'aquest grup i deixa de rebre'n notificacions.
     destroy_group_description: Programa l'eliminació definitiva d'aquest grup i del seu contingut.
-    email_group_title: Envia un correu per iniciar un fil
     profile_description: Actualitza el nom, l'identificador, la descripció, el logotip i la foto de portada del grup
     privacy_description: Controla qui pot veure el grup i com s'hi uneix la gent
     permissions_description: Tria què poden fer els membres i els admins en aquest grup
@@ -3605,6 +3608,8 @@ ca:
     calendar_feature_description: Mostra el calendari del grup i els canals de calendari externs
     features_description: Activa o desactiva funcions opcionals del grup com el Calendari i les Llistes de comprovació
     tasks_feature_description: Mostra la pestanya de llistes de comprovació del grup per fer seguiment dels elements
+    email_group_title: Inicia fils per correu
+    email_group_description: Envia un correu per iniciar un fil nou en aquest grup
   pagination:
     page_of: Pàgina {page} de {total}
     previous_page: Pàgina anterior
@@ -3924,7 +3929,6 @@ ca:
     searching_manual: Consultant el manual d'usuari...
     input_label: La teva pregunta
     input_placeholder: Pregunta com funciona alguna cosa a Loomio
-    source_note: Les respostes provenen del manual d'usuari de Loomio
     ask_button: Pregunta
     error_generic: No s'ha pogut obtenir resposta ara mateix. Torna-ho a provar.
     sign_in_required_description: Inicia sessió per fer servir el Bot d'ajuda, o consulta el manual d'usuari.
@@ -3944,3 +3948,4 @@ ca:
     report_dialog_title: Pregunta al suport de Loomio
     report_dialog_intro: Això enviarà un correu al suport de Loomio amb les dades del teu compte i la conversa de sota perquè puguem ajudar-te directament.
     report_error: No s'ha pogut enviar la teva consulta ara mateix. Torna-ho a provar.
+    source_note: Les respostes provenen del manual d'usuari de Loomio. Les preguntes es poden revisar per millorar Loomio.

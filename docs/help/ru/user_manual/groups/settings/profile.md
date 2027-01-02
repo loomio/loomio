@@ -1,22 +1,22 @@
 ---
 title: Профиль
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 sections:
   introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: d26ef55df847c8e9
   description: 884a09d9e6f5fb1b
   cover-image-and-logo: 69af8e7adab609b1
   name: 4ac477c25714f99b
-  handle: bef0700fccf90702
+  handle: ad7d99ab56022e15
 title_source: d696a35bdd1883da
 title_generated: 359497aff53e7d5d
 ---
@@ -39,7 +39,7 @@ title_generated: 359497aff53e7d5d
 
 ## Идентификатор
 
-Loomio использует идентификатор в веб-адресе группы и [адресе электронной почты группы](/en/user_manual/groups/email), например `loomio.com/your-group-handle` и `your-group-handle@loomio.com`. Идентификаторы должны быть уникальными и подходить для URL (строчные буквы, цифры и дефисы), а идентификаторы подгрупп начинаются с идентификатора родительской группы.
+Loomio использует идентификатор в веб-адресе группы и адресе для [создания веток по электронной почте](/en/user_manual/groups/email), например `loomio.com/your-group-handle` и `your-group-handle@loomio.com`. Идентификаторы должны быть уникальными и подходить для URL (строчные буквы, цифры и дефисы), а идентификаторы подгрупп начинаются с идентификатора родительской группы.
 
 При изменении идентификатора ссылки с прежним идентификатором перенаправляются на новый адрес, а письма, отправленные на прежний адрес группы, продолжают поступать в группу. Loomio сохраняет до трёх предыдущих идентификаторов; при последующем изменении самый старый из них перестаёт действовать.
 

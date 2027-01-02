@@ -4,21 +4,21 @@ sections:
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: 5cd2acf40b5f5bf5
   description: 1160a0a8b8c4d7d5
   cover-image-and-logo: 11143da4b8f95e9a
   name: b5e4f6874910a6db
-  handle: d56f7f8b03abffc9
+  handle: 1f455ef309af1cb8
 title: Perfil
 title_source: d696a35bdd1883da
 title_generated: 00d551e63dd540fc
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Tria un nom de grup concís, sobretot si el grup contindrà subgrups. Pots canvi
 
 ## Identificador
 
-Loomio fa servir l'identificador a l'adreça web del grup i a l'[adreça de correu electrònic del grup](/en/user_manual/groups/email), com ara `loomio.com/your-group-handle` i `your-group-handle@loomio.com`. Els identificadors han de ser únics i aptes per a URL (lletres minúscules, números i guions), i els identificadors dels subgrups comencen amb l'identificador del seu grup principal.
+Loomio fa servir l'identificador a l'adreça web del grup i a l'adreça d'[Inicia fils per correu electrònic](/en/user_manual/groups/email), com ara `loomio.com/your-group-handle` i `your-group-handle@loomio.com`. Els identificadors han de ser únics i aptes per a URL (lletres minúscules, números i guions), i els identificadors dels subgrups comencen amb l'identificador del seu grup principal.
 
 Quan canvies l'identificador, els enllaços que fan servir l'identificador anterior redirigeixen a la nova adreça, i els correus electrònics enviats a l'adreça anterior del grup continuen arribant al grup. Loomio conserva fins a tres identificadors anteriors; si tornes a canviar l'identificador després d'això, el més antic caduca.
 

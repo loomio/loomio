@@ -508,6 +508,12 @@ cs:
     email_me_this_address: Poslat mi adresu e-mailem
     email_address_copied_to_clipboard: E-mailová adresa zkopírována do schránky
     forward_email_to_move_conversation: 'Tip: Přepošli e-mailovou konverzaci do Loomia, když potřebuješ dospět k rozhodnutí nebo uchovat záznam.'
+    unreleased_emails_description: E-maily z nerozpoznaných adres zůstávají zde, dokud je správce skupiny neschválí pro člena nebo adresu nezablokuje
+    start_threads_by_email: Zakládat vlákna e-mailem
+    send_email_to_start_thread: Pošli nebo přepošli e-mail na tuto adresu a zahaj nové vlákno ve své skupině
+    subject_body_attachments_thread: Předmět e-mailu se stane názvem vlákna, text e-mailu jeho popisem a přiložené soubory se přidají.
+    change_address_hint: Chceš-li tuto adresu změnit, uprav identifikátor skupiny v
+    set_handle_hint: Nastav identifikátor skupiny pro povolení zakládání vláken e-mailem v
   volume_levels:
     loud: Hlasitě
     normal: Běžně
@@ -1609,8 +1615,6 @@ cs:
     edit_tags_description: Vytvářej, přejmenovávej, slučuj a barevně označuj štítky pro třídění vláken a anket.
     manage_subscription_description: Zobraz si tarif, fakturační údaje a limity počtu členů.
     change_volume_description: Vyber, jak často chceš dostávat e-mailová a mobilní oznámení z této skupiny.
-    email_group_title: Založit vlákno e-mailem
-    email_group_description: Založ nové vlákno v této skupině odesláním e-mailu na tuto adresu.
     group_stats_description: Sleduj aktivitu členů, zapojení ve vláknech a účast na hlasování v čase.
     become_coordinator_description: Získej oprávnění správce této skupiny.
     chatbots_description: Propoj Slack, Mattermost, Discord nebo jiné chatovací nástroje pro zveřejňování novinek ze skupiny.
@@ -1625,6 +1629,8 @@ cs:
     calendar_feature_description: Zobraz skupinový kalendář a externí kalendářové zdroje
     features_description: Zapni nebo vypni volitelné funkce skupiny, jako je Kalendář a Seznamy úkolů
     tasks_feature_description: Zobrazit kartu seznamů úkolů skupiny pro sledování položek
+    email_group_title: Zakládat vlákna e-mailem
+    email_group_description: Pošli e-mail a založ nové vlákno v této skupině
   user_settings_page:
     profile_and_preferences: Profil a předvolby
     security_and_accounts: Zabezpečení a účty
@@ -3846,7 +3852,6 @@ cs:
     searching_manual: Hledám v uživatelské příručce...
     input_label: Tvoje otázka
     input_placeholder: Zeptej se, jak něco v Loomiu funguje
-    source_note: Odpovědi pocházejí z uživatelské příručky Loomia
     ask_button: Zeptat se
     error_generic: Odpověď se teď nepodařilo získat. Zkus to prosím znovu.
     sign_in_required_description: Pro použití bota nápovědy se přihlas, nebo místo toho projdi uživatelskou příručku.
@@ -3866,3 +3871,4 @@ cs:
     report_dialog_title: Zeptej se podpory Loomia
     report_dialog_intro: Podpoře Loomia se odešle e-mail s údaji o tvém účtu a níže uvedenou konverzací, abychom ti mohli přímo pomoci.
     report_error: Tvůj dotaz se teď nepodařilo odeslat. Zkus to prosím znovu.
+    source_note: Odpovědi vycházejí z uživatelské příručky Loomia. Otázky mohou být kontrolovány pro zlepšení Loomia.

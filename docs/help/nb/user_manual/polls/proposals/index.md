@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: a1add43b7dbde1d6
-  choose-a-proposal-template: '0543918ef5470238'
+  choose-a-proposal-template: 89484510b28f58af
   other-proposal-templates: be0e926b8091deab
   proposal-records: ceb35ac4eaad95a5
 title: Forslag
 title_source: 834cfc1ee23734e1
 title_generated: 4835d9a0247e818a
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,6 +37,7 @@ Loomios **Galleri for avstemningsmaler** inneholder utvalgte forslagsmaler for v
 |---|---|---|
 | **Forslag** *(standard)* | Enig, Avstår, Uenig | Du vil bekrefte støtte til en handlingsplan eller avdekke bekymringer |
 | [Stemningssjekk](/en/user_manual/polls/proposals/sense_check) | Ser bra ut, Kan bli bedre, Bør tenkes gjennom på nytt | En idé fortsatt er under utvikling og du ønsker tidlige tilbakemeldinger |
+| [Råd](/en/user_manual/polls/proposals/advice) | Råd, Avstår | Én person eller ett team tar beslutningen og ønsker innspill fra personer med ekspertise eller som berøres av beslutningen |
 | [Samtykke](/en/user_manual/polls/proposals/consent) | Samtykke, Innvending | Gruppen går videre med mindre noen reiser en vesentlig innvending |
 | [Konsensus](/en/user_manual/polls/proposals/consensus) | Enig, Avstår, Uenig, Blokkerer | Gruppen søker felles enighet med alle involverte |
 | **Flertall** | Ja, Avstår, Nei | Du trenger en formell avstemning med 50 % kvorum og flertallskrav |

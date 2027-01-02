@@ -4,21 +4,21 @@ sections:
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: 6e61b09f61ffe454
   description: 699e39f48d148192
   cover-image-and-logo: 8e6381b40becb0bb
   name: c68dd2a269f6a79b
-  handle: 2979b8976bf1c9fb
+  handle: c0d23024942118f5
 title: Profilis
 title_source: d696a35bdd1883da
 title_generated: 73d8cc9f1a861780
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Pasirink glaustą grupės pavadinimą, ypač jei grupėje bus pogrupių. Grupės
 
 ## Identifikatorius
 
-Loomio naudoja identifikatorių grupės interneto adrese ir [grupės el. pašto adrese](/en/user_manual/groups/email), pavyzdžiui, `loomio.com/your-group-handle` ir `your-group-handle@loomio.com`. Identifikatoriai turi būti unikalūs ir tinkami URL adresams (mažosios raidės, skaitmenys ir brūkšneliai), o pogrupių identifikatoriai prasideda jų pagrindinės grupės identifikatoriumi.
+Loomio naudoja identifikatorių grupės interneto adrese ir [gijų pradėjimo el. paštu](/en/user_manual/groups/email) adrese, pavyzdžiui, `loomio.com/your-group-handle` ir `your-group-handle@loomio.com`. Identifikatoriai turi būti unikalūs ir tinkami URL adresams (mažosios raidės, skaitmenys ir brūkšneliai), o pogrupių identifikatoriai prasideda jų pagrindinės grupės identifikatoriumi.
 
 Kai pakeiti identifikatorių, nuorodos su ankstesniu identifikatoriumi nukreipia į naują adresą, o el. laiškai, išsiųsti ankstesniu grupės adresu, toliau pasiekia grupę. Loomio išsaugo iki trijų ankstesnių identifikatorių; pakeitus identifikatorių dar kartą, seniausias nustoja galioti.
 

@@ -1,22 +1,22 @@
 ---
 title: Profilo
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 sections:
   introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: 59e3912865a15379
   description: 576d73262517155d
   cover-image-and-logo: b8a0c0160e1f03a2
   name: 10d671512c0604b8
-  handle: '0708be9c451f7c3e'
+  handle: beef4fedb320f018
 title_source: d696a35bdd1883da
 title_generated: 056365107c10185a
 ---
@@ -39,7 +39,7 @@ Scegli un nome conciso per il gruppo, in particolare se il gruppo conterrà dei 
 
 ## Handle
 
-Loomio utilizza l'handle nell'indirizzo web del gruppo e nell'[indirizzo email del gruppo](/en/user_manual/groups/email), come `loomio.com/your-group-handle` e `your-group-handle@loomio.com`. Gli handle devono essere univoci e compatibili con gli URL (lettere minuscole, numeri e trattini), e gli handle dei sottogruppi iniziano con l'handle del loro gruppo principale.
+Loomio utilizza l'handle nell'indirizzo web del gruppo e nell'indirizzo [Avvia conversazioni via email](/en/user_manual/groups/email), come `loomio.com/your-group-handle` e `your-group-handle@loomio.com`. Gli handle devono essere univoci e compatibili con gli URL (lettere minuscole, numeri e trattini), e gli handle dei sottogruppi iniziano con l'handle del loro gruppo principale.
 
 Quando cambi l'handle, i link che utilizzano l'handle precedente reindirizzano al nuovo indirizzo e le email inviate al precedente indirizzo del gruppo continuano a raggiungere il gruppo. Loomio conserva fino a tre handle precedenti; se cambi nuovamente l'handle, il più vecchio scade.
 

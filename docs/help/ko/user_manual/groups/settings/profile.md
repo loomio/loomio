@@ -4,21 +4,21 @@ sections:
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: f2be04902b96b582
   description: 114d58e4fd63726e
   cover-image-and-logo: dc790f13111ad737
   name: 17ceee0b2a7551b6
-  handle: fc07f25709fbba03
+  handle: ff659232763fd8bc
 title: 프로필
 title_source: d696a35bdd1883da
 title_generated: 4a7849864c3b8d40
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ translated:
 
 ## 핸들
 
-Loomio는 `loomio.com/your-group-handle` 및 `your-group-handle@loomio.com`과 같이 그룹의 웹 주소와 [그룹 이메일 주소](/en/user_manual/groups/email)에 핸들을 사용합니다. 핸들은 고유하고 URL에 적합한 형식(소문자, 숫자, 하이픈)이어야 하며, 하위 그룹의 핸들은 상위 그룹의 핸들로 시작합니다.
+Loomio는 `loomio.com/your-group-handle` 및 `your-group-handle@loomio.com`과 같이 그룹의 웹 주소와 [이메일로 스레드 시작](/en/user_manual/groups/email) 주소에 핸들을 사용합니다. 핸들은 고유하고 URL에 적합한 형식(소문자, 숫자, 하이픈)이어야 하며, 하위 그룹의 핸들은 상위 그룹의 핸들로 시작합니다.
 
 핸들을 변경하면 이전 핸들을 사용한 링크는 새 주소로 리디렉션되며, 이전 그룹 주소로 보낸 이메일도 계속 그룹으로 전달됩니다. Loomio는 이전 핸들을 최대 3개까지 유지하며, 그 이후에 핸들을 다시 변경하면 가장 오래된 핸들이 만료됩니다.
 

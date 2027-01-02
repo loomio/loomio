@@ -1,22 +1,22 @@
 ---
 title: Profil
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 sections:
   introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: 87980484781ad275
   description: 0a785e49b76f850d
   cover-image-and-logo: 25d48f2063a0b456
   name: c7cc6b2dfd192064
-  handle: 628ddcc3a02dfaac
+  handle: d7d982bad7b1978c
 title_source: d696a35bdd1883da
 title_generated: e267d343821f264e
 ---
@@ -39,7 +39,7 @@ Choisissez un nom de groupe concis, en particulier si le groupe contiendra des s
 
 ## Identifiant
 
-Loomio utilise l'identifiant dans l'adresse web du groupe et dans [l'adresse e-mail du groupe](/en/user_manual/groups/email), par exemple `loomio.com/your-group-handle` et `your-group-handle@loomio.com`. Les identifiants doivent être uniques et compatibles avec les URL (lettres minuscules, chiffres et tirets), et les identifiants de sous-groupe commencent par l'identifiant de leur groupe parent.
+Loomio utilise l'identifiant dans l'adresse web du groupe et dans l'adresse [Démarrer des fils par e-mail](/en/user_manual/groups/email), par exemple `loomio.com/your-group-handle` et `your-group-handle@loomio.com`. Les identifiants doivent être uniques et compatibles avec les URL (lettres minuscules, chiffres et tirets), et les identifiants de sous-groupe commencent par l'identifiant de leur groupe parent.
 
 Lorsque vous modifiez l'identifiant, les liens utilisant l'identifiant précédent redirigent vers la nouvelle adresse, et les e-mails envoyés à l'ancienne adresse du groupe continuent d'arriver dans le groupe. Loomio conserve jusqu'à trois identifiants précédents ; toute nouvelle modification après cela entraîne l'expiration du plus ancien.
 

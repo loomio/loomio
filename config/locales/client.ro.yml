@@ -475,6 +475,11 @@ ro:
     start_a_discussion_by_email: Începeți o discuție prin e-mail
     send_email_to_start_discussion: Trimiteți un e-mail la această adresă pentru a începe o discuție în grupul dvs.
     subject_body_attachments: Subiectul e-mailului devine titlul discuției, iar corpul e-mailului devine descriere. Și fișierele atașate sunt copiate.
+    unreleased_emails_description: E-mailurile trimise de la adrese necunoscute sunt reținute aici până când un admin al grupului le aprobă pentru un membru sau blochează adresa
+    start_threads_by_email: Începe fire prin e-mail
+    subject_body_attachments_thread: Subiectul e-mailului devine titlul firului, corpul devine descrierea, iar fișierele atașate sunt incluse.
+    change_address_hint: Pentru a schimba această adresă, editează identificatorul grupului în
+    set_handle_hint: Setează un identificator al grupului pentru a activa începerea de fire prin e-mail în
   volume_levels:
     loud: Tare
     normal: Normal
@@ -3562,7 +3567,6 @@ ro:
     edit_tags_description: Creează, redenumește, îmbină și colorează etichetele folosite pentru a organiza firele și sondajele.
     manage_subscription_description: Vezi planul tău, detaliile de facturare și limitele de membri.
     change_volume_description: Alege cât de des primești notificări prin e-mail și push de la acest grup.
-    email_group_description: Începe un fir nou în acest grup trimițând un e-mail la această adresă.
     group_stats_description: Vezi activitatea membrilor, implicarea în fire și participarea la vot de-a lungul timpului.
     become_coordinator_description: Preia permisiunile de admin al acestui grup.
     chatbots_description: Conectează Slack, Mattermost, Discord sau alte aplicații de chat pentru a publica noutăți din grup.
@@ -3570,7 +3574,6 @@ ro:
     export_data_description: Descarcă o copie a firelor, sondajelor, comentariilor și membrilor acestui grup.
     leave_group_description: Părăsește acest grup și nu mai primi notificări.
     destroy_group_description: Programează ștergerea definitivă a acestui grup și a conținutului său.
-    email_group_title: Trimite un e-mail pentru a începe un fir
     profile_description: Actualizează numele, identificatorul, descrierea, logo-ul și fotografia de copertă a grupului
     privacy_description: Controlează cine poate vedea grupul și cum se alătură oamenii
     permissions_description: Alege ce pot face membrii și adminii în acest grup
@@ -3578,6 +3581,8 @@ ro:
     calendar_feature_description: Afișează calendarul grupului și fluxurile de calendar externe
     features_description: Activează sau dezactivează funcțiile opționale ale grupului, precum Calendar și Liste de verificare
     tasks_feature_description: Afișează fila de liste de verificare a grupului pentru urmărirea elementelor
+    email_group_title: Începe fire prin e-mail
+    email_group_description: Trimite un e-mail pentru a începe un fir nou în acest grup
   pagination:
     page_of: Pagina {page} din {total}
     previous_page: Pagina anterioară
@@ -3897,7 +3902,6 @@ ro:
     searching_manual: Se verifică manualul de utilizare...
     input_label: Întrebarea ta
     input_placeholder: Întreabă cum funcționează ceva în Loomio
-    source_note: Răspunsurile provin din manualul de utilizare Loomio
     ask_button: Întreabă
     error_generic: Nu am putut obține un răspuns acum. Încearcă din nou.
     sign_in_required_description: Conectează-te pentru a folosi Botul de ajutor sau consultă manualul de utilizare.
@@ -3917,3 +3921,4 @@ ro:
     report_dialog_title: Întreabă asistența Loomio
     report_dialog_intro: Se va trimite un e-mail la asistența Loomio cu detaliile contului tău și conversația de mai jos, ca să te putem ajuta direct.
     report_error: Nu am putut trimite solicitarea ta acum. Încearcă din nou.
+    source_note: Răspunsurile provin din manualul de utilizare Loomio. Întrebările pot fi revizuite pentru a îmbunătăți Loomio.

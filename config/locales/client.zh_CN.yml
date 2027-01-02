@@ -498,6 +498,12 @@ zh_CN:
     email_me_this_address: 给我发邮件到这个地址
     email_address_copied_to_clipboard: 电子邮件地址已复制到剪贴板
     forward_email_to_move_conversation: 提示：当您需要做决定或保留记录时，可以将电子邮件对话转发到 Loomio。
+    unreleased_emails_description: 来自未识别地址的邮件将暂存于此，直至群组管理员将其批准给某位成员或屏蔽该地址
+    start_threads_by_email: 通过电子邮件发起帖子
+    send_email_to_start_thread: 向此地址发送或转发邮件，即可在您的群组中发起新帖子
+    subject_body_attachments_thread: 邮件主题将作为帖子标题，正文将作为描述，附件也会一并包含。
+    change_address_hint: 要更改此地址，请在此编辑群组标识：
+    set_handle_hint: 要启用通过电子邮件发起帖子，请在此设置群组标识：
   volume_levels:
     loud: 大声
     normal: 普通的
@@ -3486,7 +3492,6 @@ zh_CN:
     edit_tags_description: 创建、重命名、合并用于整理帖子和投票的标签，并设置标签颜色。
     manage_subscription_description: 查看套餐、账单详情和成员人数上限。
     change_volume_description: 选择接收此群组邮件和推送通知的频率。
-    email_group_description: 向此地址发送邮件，在此群组中发起新帖子。
     group_stats_description: 查看成员活跃度、帖子互动和投票参与情况随时间的变化。
     become_coordinator_description: 获取此群组的管理员权限。
     chatbots_description: 连接 Slack、Mattermost、Discord 或其他聊天工具，发布群组动态。
@@ -3494,7 +3499,6 @@ zh_CN:
     export_data_description: 下载此群组的帖子、投票、评论和成员数据副本。
     leave_group_description: 退出此群组并停止接收通知。
     destroy_group_description: 安排永久删除此群组及其内容。
-    email_group_title: 发送邮件发起帖子
     profile_description: 更新群组名称、标识、简介、徽标和封面图片
     privacy_description: 控制谁可以查看群组以及如何加入
     permissions_description: 选择成员和管理员在此群组中的权限
@@ -3502,6 +3506,8 @@ zh_CN:
     calendar_feature_description: 显示群组日历和外部日历订阅
     features_description: 开启或关闭日历、清单等可选群组功能
     tasks_feature_description: 显示群组清单标签页以跟踪清单项
+    email_group_title: 通过邮件发起帖子
+    email_group_description: 发送邮件即可在此群组中发起新帖子
   pagination:
     page_of: 第 {page} 页，共 {total} 页
     previous_page: 上一页
@@ -3821,7 +3827,6 @@ zh_CN:
     searching_manual: 正在查阅用户手册...
     input_label: 您的问题
     input_placeholder: 询问 Loomio 的功能如何使用
-    source_note: 回答来自 Loomio 用户手册
     ask_button: 提问
     error_generic: 暂时无法获取回答，请重试。
     sign_in_required_description: 请登录以使用帮助助手，或浏览用户手册。
@@ -3841,3 +3846,4 @@ zh_CN:
     report_dialog_title: 咨询 Loomio 支持团队
     report_dialog_intro: 这将通过邮件把您的账号信息和以下对话发送给 Loomio 支持团队，以便我们直接为您提供帮助。
     report_error: 暂时无法发送您的咨询，请重试。
+    source_note: 回答来自 Loomio 用户手册。问题可能会被查看，以改进 Loomio。

@@ -1,22 +1,22 @@
 ---
 title: פרופיל
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 sections:
   introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: 4d4e8d9f2fd452c7
   description: d473ab169e8a5855
   cover-image-and-logo: 6ac65e228d2d1c75
   name: '08f52657e8bf43c5'
-  handle: 5a5fbee3193143be
+  handle: 827f6f933bcc7888
 title_source: d696a35bdd1883da
 title_generated: aa9852b5aa7fef2f
 ---
@@ -39,7 +39,7 @@ title_generated: aa9852b5aa7fef2f
 
 ## מזהה
 
-Loomio משתמשת במזהה בכתובת האינטרנט של הקבוצה וב[כתובת הדוא"ל של הקבוצה](/en/user_manual/groups/email), כגון `loomio.com/your-group-handle` ו-`your-group-handle@loomio.com`. מזהים חייבים להיות ייחודיים וידידותיים לכתובות URL (אותיות קטנות באנגלית, ספרות ומקפים), ומזהים של תת־קבוצות מתחילים במזהה של קבוצת האם שלהן.
+Loomio משתמשת במזהה בכתובת האינטרנט של הקבוצה ובכתובת ל[פתיחת שרשורים בדוא"ל](/en/user_manual/groups/email), כגון `loomio.com/your-group-handle` ו-`your-group-handle@loomio.com`. מזהים חייבים להיות ייחודיים וידידותיים לכתובות URL (אותיות קטנות באנגלית, ספרות ומקפים), ומזהים של תת־קבוצות מתחילים במזהה של קבוצת האם שלהן.
 
 בעת שינוי המזהה, קישורים המשתמשים במזהה הקודם מפנים לכתובת החדשה, ודוא"ל הנשלח לכתובת הקבוצה הקודמת ממשיך להגיע לקבוצה. Loomio שומרת עד שלושה מזהים קודמים; שינוי נוסף של המזהה לאחר מכן גורם לפקיעת התוקף של המזהה הוותיק ביותר.
 

@@ -1,18 +1,18 @@
 ---
 title: Пропозиції
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 38116afae675afe8
-  choose-a-proposal-template: 906c61ed6a89dcd0
+  choose-a-proposal-template: b88fcdfa54c22721
   other-proposal-templates: 6f58abb2ada99a1b
   proposal-records: d627a2f5735c47c2
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ title_generated: '028a8f6b40062e00'
 |---|---|---|
 | **Пропозиція** *(за замовчуванням)* | Погоджуюся, Утримуюся, Не погоджуюся | Ви хочете підтвердити підтримку плану дій або виявити занепокоєння |
 | [Перевірка думок](/en/user_manual/polls/proposals/sense_check) | Виглядає добре, Могло б бути краще, Потрібно переосмислити | Ідея ще формується, і вам потрібен ранній зворотний зв'язок |
+| [Порада](/en/user_manual/polls/proposals/advice) | Порада, Утримуюся | Одна людина або команда ухвалює рішення й хоче отримати відгуки від людей із відповідним досвідом або тих, на кого це рішення впливає |
 | [Згода](/en/user_manual/polls/proposals/consent) | Згода, Заперечення | Група рухається далі, якщо ніхто не висуває вагомого заперечення |
 | [Консенсус](/en/user_manual/polls/proposals/consensus) | Погоджуюся, Утримуюся, Не погоджуюся, Блокую | Група прагне досягти спільної згоди з усіма учасниками |
 | **Більшість** | Так, Утримуюся, Ні | Вам потрібне формальне голосування з кворумом 50% і порогом більшості |

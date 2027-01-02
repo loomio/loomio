@@ -4,21 +4,21 @@ sections:
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: e835d0bf813ecfb6
   description: 0a5862a6ad1dbe66
   cover-image-and-logo: cd0a8e73142ada0f
   name: a97937b6b2bd3fbc
-  handle: 0b1f1b94628ed527
+  handle: 2d4d67d73592a51a
 title: Profil
 title_source: d696a35bdd1883da
 title_generated: e267d343821f264e
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -39,7 +39,7 @@ Välj ett kortfattat gruppnamn, särskilt om gruppen kommer att innehålla under
 
 ## Kortnamn
 
-Loomio använder kortnamnet i gruppens webbadress och [gruppens e-postadress](/en/user_manual/groups/email), till exempel `loomio.com/your-group-handle` och `your-group-handle@loomio.com`. Kortnamn måste vara unika och URL-vänliga (små bokstäver, siffror och bindestreck), och undergruppers kortnamn börjar med huvudgruppens kortnamn.
+Loomio använder kortnamnet i gruppens webbadress och adressen för [Starta trådar via e-post](/en/user_manual/groups/email), till exempel `loomio.com/your-group-handle` och `your-group-handle@loomio.com`. Kortnamn måste vara unika och URL-vänliga (små bokstäver, siffror och bindestreck), och undergruppers kortnamn börjar med huvudgruppens kortnamn.
 
 När du ändrar kortnamnet omdirigeras länkar som använder det tidigare kortnamnet till den nya adressen, och e-post som skickas till den tidigare gruppadressen fortsätter att nå gruppen. Loomio sparar upp till tre tidigare kortnamn; om du ändrar kortnamnet igen efter det upphör det äldsta att gälla.
 

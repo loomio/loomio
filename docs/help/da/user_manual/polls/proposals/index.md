@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 535d6b97b79ba6da
-  choose-a-proposal-template: 3985d1ab27bc2ffd
+  choose-a-proposal-template: 7d2fe4c81284e4ae
   other-proposal-templates: 9dc94d6d234b786f
   proposal-records: 1447a8c4dbcd1457
 title: Forslag
 title_source: 834cfc1ee23734e1
 title_generated: 4835d9a0247e818a
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,6 +37,7 @@ Loomios **Galleri med afstemningsskabeloner** indeholder udvalgte forslagsskabel
 |---|---|---|
 | **Forslag** *(standard)* | Enig, Undlader at stemme, Uenig | Du vil bekræfte opbakning til en handleplan eller afdække bekymringer |
 | [Stemningstjek](/en/user_manual/polls/proposals/sense_check) | Ser godt ud, Kunne være bedre, Skal gentænkes | En idé stadig er under udvikling, og du ønsker tidlig feedback |
+| [Rådgivning](/en/user_manual/polls/proposals/advice) | Rådgivning, Undlader at stemme | Én person eller et team beslutter og ønsker input fra personer med ekspertise eller som berøres af beslutningen |
 | [Samtykke](/en/user_manual/polls/proposals/consent) | Samtykke, Indvending | Gruppen går videre, medmindre nogen rejser en væsentlig indvending |
 | [Konsensus](/en/user_manual/polls/proposals/consensus) | Enig, Undlader at stemme, Uenig, Blokerer | Gruppen søger fælles enighed med alle involverede |
 | **Flertal** | Ja, Undlader at stemme, Nej | Du har brug for en formel afstemning med 50 % kvorum og flertalskrav |

@@ -1,18 +1,18 @@
 ---
 title: הצעות
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 5fb1b859b6ba3743
-  choose-a-proposal-template: 0b3e4e7902c2359d
+  choose-a-proposal-template: 5c8f70d2c6c86a49
   other-proposal-templates: 2e7eba6e50992d02
   proposal-records: cd81023aefb3340e
 title_source: 834cfc1ee23734e1
@@ -37,11 +37,12 @@ title_generated: 627113bd3adb7ae9
 |---|---|---|
 | **הצעה** *(ברירת מחדל)* | מסכים/ה, נמנע/ת, לא מסכים/ה | נדרש לאשר תמיכה בדרך פעולה או להעלות חששות |
 | [בדיקת כיוון](/en/user_manual/polls/proposals/sense_check) | נראה טוב, יכול להיות טוב יותר, דורש חשיבה מחדש | הרעיון עדיין מתגבש ונדרש משוב מוקדם |
+| [עצה](/en/user_manual/polls/proposals/advice) | עצה, נמנע/ת | אדם אחד או צוות מחליט ומבקש משוב מאנשים בעלי מומחיות או כאלה המושפעים מההחלטה |
 | [הסכמה](/en/user_manual/polls/proposals/consent) | הסכמה, התנגדות | הקבוצה מתקדמת אלא אם מועלית התנגדות מהותית |
 | [קונצנזוס](/en/user_manual/polls/proposals/consensus) | מסכים/ה, נמנע/ת, לא מסכים/ה, וטו | הקבוצה מבקשת להגיע להסכמה משותפת עם כל המעורבים |
 | **רוֹב** | כן, נמנע/ת, לא | נדרשת הצבעה רשמית עם מניין חוקי של 50% וסף רוב |
 
-![בורר תבניות הצעה המציג בדיקת כיוון, עצות, הסכמה וקונצנזוס](proposal_templates_list.png)
+![בורר תבניות הצעה המציג בדיקת כיוון, עצה, הסכמה וקונצנזוס](proposal_templates_list.png)
 
 יש לבצע בחירה בתבנית שאפשרויות התגובה שלה תואמות לשאלה שעליה נדרשת תשובה. בתבניות **הצעה** ו**רוֹב**, **נמנע** נספר במניין החוקי מבלי לדלל את חלקן של ההצבעות הפעילות.
 

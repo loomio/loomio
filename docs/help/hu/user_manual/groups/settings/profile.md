@@ -1,22 +1,22 @@
 ---
 title: Profil
-source_revision: e644eea096d1edab6d0ad75029c649f2f098772c
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/settings/profile.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-30'
+  'on': '2027-01-03'
 sections:
   introduction: f70cb3c12426ffef
   description: a1277d2cd6df434a
   cover-image-and-logo: b43ddf4223b12077
   name: 102112d4d3ff7370
-  handle: 1c011667a0c1e27b
+  handle: a3c92eaab8145b01
 generated:
   introduction: 7833f9deb9d9a026
   description: 94299b0add34d1e1
   cover-image-and-logo: 3377183aeca3399c
   name: 6b3dc5d36ca9af5d
-  handle: 6c02c2b5a6f3256c
+  handle: 07a36ff9b5bd27e3
 title_source: d696a35bdd1883da
 title_generated: e267d343821f264e
 ---
@@ -39,7 +39,7 @@ Válassz tömör csoportnevet, különösen akkor, ha a csoport alcsoportokat is
 
 ## Azonosító
 
-A Loomio az azonosítót használja a csoport webcímében és [csoportos e-mail-címében](/en/user_manual/groups/email), például `loomio.com/your-group-handle` és `your-group-handle@loomio.com`. Az azonosítóknak egyedinek és URL-barátnak kell lenniük (kisbetűk, számok és kötőjelek), az alcsoportok azonosítói pedig a szülőcsoportjuk azonosítójával kezdődnek.
+A Loomio az azonosítót használja a csoport webcímében és a [Szálak indítása e-mailben](/en/user_manual/groups/email) címében, például `loomio.com/your-group-handle` és `your-group-handle@loomio.com`. Az azonosítóknak egyedinek és URL-barátnak kell lenniük (kisbetűk, számok és kötőjelek), az alcsoportok azonosítói pedig a szülőcsoportjuk azonosítójával kezdődnek.
 
 Amikor megváltoztatod az azonosítót, a korábbi azonosítót használó hivatkozások átirányítanak az új címre, és a korábbi csoportos e-mail-címre küldött levelek továbbra is megérkeznek a csoportba. A Loomio legfeljebb három korábbi azonosítót őriz meg; ha ezután újra megváltoztatod az azonosítót, a legrégebbi lejár.
 

@@ -1,18 +1,18 @@
 ---
 title: Предложения
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: c85004f760727fdd
-  choose-a-proposal-template: f9ef934bb9019c96
+  choose-a-proposal-template: 96cff7ee32585f8a
   other-proposal-templates: 8f26d7545a0745e3
   proposal-records: e2a0738d1b7c4e8f
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ title_generated: 0d635ea815a2ebca
 |---|---|---|
 | **Предложение** *(по умолчанию)* | Согласен, Воздерживаюсь, Не согласен | Вы хотите подтвердить поддержку плана действий или выявить замечания |
 | [Проверка мнений](/en/user_manual/polls/proposals/sense_check) | Выглядит хорошо, Можно улучшить, Нужно переосмыслить | Идея ещё формируется, и вы хотите получить раннюю обратную связь |
+| [Совет](/en/user_manual/polls/proposals/advice) | Совет, Воздерживаюсь | Решение принимает один человек или команда, и им нужны мнения экспертов или тех, кого затрагивает это решение |
 | [Согласие](/en/user_manual/polls/proposals/consent) | Согласие, Возражение | Группа действует дальше, если никто не выдвинул обоснованного возражения |
 | [Консенсус](/en/user_manual/polls/proposals/consensus) | Согласен, Воздерживаюсь, Не согласен, Блокирую | Группа стремится к общему согласию всех участников |
 | **Большинство** | Да, Воздерживаюсь, Нет | Вам нужно формальное голосование с кворумом 50% и порогом большинства |

@@ -1,42 +1,44 @@
 ---
 sections:
-  introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: e58e75c9c03f2c86
+  introduction: 948c5e493211955f
+  preventing-unauthorized-emails: 147ba98aecb5d9d5
 generated:
-  introduction: 31bca5da3bb2299c
-  preventing-unauthorized-emails: 87349b925bff5324
-title: Adres e-mail
-title_source: f2488fd4ef4adbc6
-title_generated: 61b796e91d6a4e85
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+  introduction: 9a08c8a57022ed7e
+  preventing-unauthorized-emails: 2f1bd03a408db472
+title: Rozpoczynaj wątki przez e-mail
+title_source: 237fd6ba6dc97991
+title_generated: 6e3ec471709e2b49
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
 
-# Adres e-mail grupy
+# Rozpoczynaj wątki przez e-mail
 
-Każda grupa w Loomio ma własny adres e-mail. Możesz wysłać lub przekazać e-mail na ten adres, aby rozpocząć nowy wątek w grupie.
+Każda grupa w Loomio ma adres e-mail, na który możesz wysłać lub przekazać wiadomość, aby rozpocząć nowy wątek.
 
-Adres e-mail grupy znajdziesz w sekcji **Ustawienia** na stronie grupy:
+Otwórz **Ustawienia** na stronie grupy i wybierz **Rozpoczynaj wątki przez e-mail** (lub przejdź pod adres `/<your-group-handle>/settings/email`), aby wyświetlić i skopiować ten adres.
 
-![Lokalizacja adresu e-mail w sekcji Ustawienia na stronie grupy](email_email_button.png)
+![Lokalizacja opcji Rozpoczynaj wątki przez e-mail w sekcji Ustawienia na stronie grupy](email_email_button.png)
 
-Gdy wyślesz e-mail na ten adres, Loomio utworzy nowy wątek. Temat wiadomości stanie się tytułem wątku, treść wiadomości stanie się opisem wątku, a wszystkie załączone pliki zostaną dodane do wątku.
+Gdy wyślesz lub przekażesz wiadomość e-mail na ten adres, Loomio utworzy nowy wątek dyskusji w grupie. Temat wiadomości stanie się tytułem wątku, treść wiadomości stanie się opisem wątku, a załączone pliki zostaną dołączone. Wysłanie wiadomości na ten adres zawsze rozpoczyna wątek dyskusji, a nie ankietę.
 
-Loomio używa adresu z pola „Od” wiadomości, aby dopasować nadawcę do członka grupy i ustawić go jako autora wątku.
+Loomio dopasowuje adres z pola „Od” wiadomości do członka grupy i ustawia tę osobę jako autora wątku.
+
+Aby zmienić lub skrócić ten adres, administrator grupy może edytować identyfikator grupy w sekcji [Profil grupy](/en/user_manual/groups/settings/profile#handle).
 
 <!-- translation-section: preventing-unauthorized-emails -->
 
 ## Zapobieganie nieautoryzowanym wiadomościom e-mail
 
-Aby zapobiec rozpoczynaniu wątków przez osoby spoza grupy, Loomio wymaga, by adres z pola „Od” przychodzącej wiadomości był zgodny z adresem e-mail członka grupy.
+Aby zapobiec rozpoczynaniu wątków przez osoby spoza grupy, Loomio wymaga, by adres z pola „Od” przychodzącej wiadomości był zgodny z adresem e-mail członka grupy lub zatwierdzonym aliasem dla tej grupy.
 
-Jeśli członek grupy wyśle wiadomość z nierozpoznanego adresu, Loomio wstrzyma wiadomość i powiadomi administratorów grupy. Na stronie grupy **Odebrane wiadomości e-mail** kliknij wstrzymaną wiadomość, aby ją zaznaczyć, a następnie wybierz **Zatwierdź**, aby dodać adres jako alias tego członka, albo zaznacz jedną lub więcej wiadomości i wybierz **Zablokuj adres**, aby odrzucać kolejne wiadomości z tych adresów.
+Jeśli ktoś wyśle wiadomość z nierozpoznanego adresu, Loomio wstrzyma ją i powiadomi administratorów grupy. Na stronie grupy **Ustawienia** → **Rozpoczynaj wątki przez e-mail** administratorzy grupy widzą sekcje **Niepublikowane e-maile** oraz **Aliasy i ignorowane adresy**. Zaznacz wstrzymaną wiadomość i wybierz **Zatwierdź**, aby ją opublikować i dodać adres nadawcy jako alias dla członka grupy, albo zaznacz jedną lub więcej wiadomości i wybierz **Zablokuj adres**, aby odrzucać przyszłe wiadomości z tych adresów.
 
-Po dodaniu aliasu kolejne wiadomości z tego adresu od razu rozpoczynają nowe wątki.
+Po zatwierdzeniu aliasu dla grupy przyszłe wiadomości z tego adresu od razu rozpoczynają wątki. Administratorzy grupy mogą w dowolnym momencie usunąć alias lub odblokować adres w sekcji **Aliasy i ignorowane adresy** na tej samej stronie.
 
 ![Przyciski Zatwierdź i Zablokuj adres na pasku akcji dla zaznaczonej wiadomości z nierozpoznanego adresu e-mail](email_unreleased_emails.png)

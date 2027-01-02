@@ -475,6 +475,11 @@ he:
     start_a_discussion_by_email: התחל דיון באמצעות דוא"ל
     send_email_to_start_discussion: שלחו מייל לכתובת זו כדי להתחיל דיון בקבוצה שלכם.
     subject_body_attachments: נושא האימייל הופך לכותרת הדיון, גוף האימייל הופך לתיאור. קבצים מצורפים מועתקים גם כן.
+    unreleased_emails_description: מיילים שנשלחים מכתובות לא מוכרות נשמרים כאן עד שמנהלי הקבוצה יאשרו אותם עבור חבר או יחסמו את הכתובת
+    start_threads_by_email: פתיחת שרשורים במייל
+    subject_body_attachments_thread: נושא האימייל הופך לכותרת השרשור, הגוף הופך לתיאור, וקבצים מצורפים נכללים גם כן.
+    change_address_hint: כדי לשנות כתובת זו, יש לערוך את מזהה הקבוצה תחת
+    set_handle_hint: יש להגדיר מזהה קבוצה כדי לאפשר פתיחת שרשורים במייל תחת
   volume_levels:
     loud: רועש
     normal: רגיל
@@ -3580,7 +3585,6 @@ he:
     edit_group_description: ניתן לעדכן את שם הקבוצה, התיאור, הלוגו, תמונת הנושא, הפרטיות והרשאות החברים.
     edit_tags_description: ניתן ליצור תגיות, לשנות את שמן, למזג ולסמן אותן בצבעים כדי לארגן שרשורים וסקרים.
     manage_subscription_description: ניתן לצפות במסלול, בפרטי החיוב ובמגבלות מספר החברים.
-    email_group_description: ניתן לפתוח שרשור חדש בקבוצה הזו בשליחת מייל לכתובת הזו.
     group_stats_description: ניתן לצפות בפעילות החברים, במעורבות בשרשורים ובהשתתפות בהצבעות לאורך זמן.
     become_coordinator_description: ניתן לקבל הרשאות מנהל קבוצה בקבוצה הזו.
     chatbots_description: ניתן לחבר את Slack, Mattermost, Discord או כלי צ'אט אחרים לפרסום עדכוני הקבוצה.
@@ -3589,7 +3593,6 @@ he:
     leave_group_description: ניתן לעזוב את הקבוצה הזו ולהפסיק לקבל התראות.
     destroy_group_description: ניתן לתזמן מחיקה לצמיתות של הקבוצה הזו והתוכן שלה.
     change_volume_description: בחירה בתדירות קבלת התראות בדוא״ל והתראות דחיפה מהקבוצה הזו.
-    email_group_title: שליחת מייל לפתיחת שרשור
     profile_description: עדכון שם הקבוצה, הכינוי, התיאור, הלוגו ותמונת הנושא
     privacy_description: שליטה במי יכול לראות את הקבוצה ואיך מצטרפים
     permissions_description: בחירה מה חברים ומנהלים יכולים לעשות בקבוצה זו
@@ -3597,6 +3600,8 @@ he:
     calendar_feature_description: הצגת לוח השנה של הקבוצה והזנות לוח שנה חיצוניות
     features_description: הפעלה או כיבוי של תכונות קבוצה אופציונליות כמו לוח שנה ורשימות משימות
     tasks_feature_description: הצגת לשונית רשימות המשימות של הקבוצה למעקב אחר פריטים
+    email_group_title: פתיחת שרשורים בדוא״ל
+    email_group_description: שליחת דוא״ל לפתיחת שרשור חדש בקבוצה זו
   pagination:
     page_of: עמוד {page} מתוך {total}
     previous_page: העמוד הקודם
@@ -3916,7 +3921,6 @@ he:
     searching_manual: בודק במדריך השימוש...
     input_label: השאלה
     input_placeholder: אפשר לשאול איך משהו עובד ב-Loomio
-    source_note: התשובות מבוססות על מדריך השימוש של Loomio
     ask_button: לשאול
     error_generic: לא ניתן לקבל תשובה כרגע. יש לנסות שוב.
     sign_in_required_description: יש להתחבר כדי להשתמש בבוט העזרה, או לעיין במדריך השימוש.
@@ -3936,3 +3940,4 @@ he:
     report_dialog_title: פנייה לתמיכה של Loomio
     report_dialog_intro: פעולה זו תשלח דוא״ל לתמיכה של Loomio עם פרטי החשבון והשיחה שלמטה כדי שנוכל לעזור ישירות.
     report_error: לא ניתן לשלוח את הפנייה כרגע. יש לנסות שוב.
+    source_note: התשובות מבוססות על מדריך השימוש של Loomio. ייתכן ששאלות ייבחנו כדי לשפר את Loomio.

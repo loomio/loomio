@@ -474,6 +474,11 @@ ja:
     start_a_discussion_by_email: メールでディスカッションを始める
     send_email_to_start_discussion: グループ内でディスカッションを開始するには、このアドレスにメールを送信してください。
     subject_body_attachments: メールの件名がディスカッションのタイトルになり、メール本文が説明になります。添付ファイルもコピーされます。
+    unreleased_emails_description: 未登録のアドレスから送信されたメールは、グループ管理者がメンバーのメールとして承認するか、アドレスをブロックするまでここに保留されます
+    start_threads_by_email: メールでスレッドを開始
+    subject_body_attachments_thread: メールの件名がスレッドのタイトルになり、本文が説明になります。添付ファイルも含まれます。
+    change_address_hint: 'このアドレスを変更するには、グループハンドルを編集してください:'
+    set_handle_hint: 'メールでスレッドを開始できるようにするには、グループハンドルを設定してください:'
   volume_levels:
     loud: うるさい
     normal: 普通
@@ -3561,7 +3566,6 @@ ja:
     edit_tags_description: スレッドやアンケートを整理するタグを作成、名前変更、統合、色分けします。
     manage_subscription_description: プラン、請求情報、メンバー数の上限を確認します。
     change_volume_description: このグループからのメールやプッシュ通知を受け取る頻度を選びます。
-    email_group_description: このアドレスにメールを送信して、グループに新しいスレッドを作成します。
     group_stats_description: メンバーの活動、スレッドへの反応、投票への参加状況の推移を確認します。
     become_coordinator_description: このグループの管理者権限を取得します。
     chatbots_description: Slack、Mattermost、Discordなどのチャットツールと連携して、グループの更新情報を投稿します。
@@ -3569,7 +3573,6 @@ ja:
     export_data_description: このグループのスレッド、アンケート、コメント、メンバーのデータをダウンロードします。
     leave_group_description: このグループを退会し、通知の受信を停止します。
     destroy_group_description: このグループとその内容の完全削除を予約します。
-    email_group_title: メールを送ってスレッドを作成します
     profile_description: グループ名、ハンドル、説明、ロゴ、カバー写真を更新します
     privacy_description: グループの公開範囲と参加方法を設定します
     permissions_description: このグループでメンバーと管理者ができることを選択します
@@ -3577,6 +3580,8 @@ ja:
     calendar_feature_description: グループカレンダーと外部カレンダーフィードを表示します
     features_description: カレンダーやチェックリストなどのグループ機能のオン・オフを切り替えます
     tasks_feature_description: チェックリスト項目を管理するグループのチェックリストタブを表示します
+    email_group_title: メールでスレッドを開始
+    email_group_description: メールを送信して、このグループに新しいスレッドを開始します
   pagination:
     page_of: "{total}ページ中{page}ページ"
     previous_page: 前のページ
@@ -3896,7 +3901,6 @@ ja:
     searching_manual: ユーザーマニュアルを確認中...
     input_label: 質問内容
     input_placeholder: Loomioの機能の使い方を質問してください
-    source_note: 回答はLoomioユーザーマニュアルに基づいています
     ask_button: 質問する
     error_generic: 現在回答を取得できませんでした。もう一度お試しください。
     sign_in_required_description: ヘルプボットを使うにはサインインするか、ユーザーマニュアルをご覧ください。
@@ -3916,3 +3920,4 @@ ja:
     report_dialog_title: Loomioサポートに問い合わせる
     report_dialog_intro: 直接サポートできるよう、アカウント情報と以下の会話がLoomioサポートにメールで送信されます。
     report_error: 現在お問い合わせを送信できませんでした。もう一度お試しください。
+    source_note: 回答はLoomioユーザーマニュアルに基づいています。質問内容はLoomioの改善のために確認されることがあります。

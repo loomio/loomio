@@ -1,18 +1,18 @@
 ---
 title: 提案
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 392f6401beb9aa32
-  choose-a-proposal-template: f0868c1eab13b103
+  choose-a-proposal-template: 5a72f64005220b1b
   other-proposal-templates: cd31a6ab0978b3a7
   proposal-records: e41b3229de62d523
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ Loomioの**アンケートテンプレートギャラリー**には、一般的�
 |---|---|---|
 | **提案** *（標準）* | 賛成、棄権、反対 | 行動方針への賛同を確認したいときや、懸念点を洗い出したいとき |
 | [意向確認](/en/user_manual/polls/proposals/sense_check) | 良さそう、改善の余地あり、再考が必要 | アイデアをまだ練っている段階で、早い段階のフィードバックがほしいとき |
+| [助言](/en/user_manual/polls/proposals/advice) | 助言、棄権 | 1人または1つのチームが決定を行い、専門知識を持つ人やその決定の影響を受ける人から意見を求めたいとき |
 | [同意](/en/user_manual/polls/proposals/consent) | 同意、異議 | 誰かから合理的な異議が出ない限り、グループとして前に進めるとき |
 | [コンセンサス](/en/user_manual/polls/proposals/consensus) | 賛成、棄権、反対、ブロック | 関係者全員で合意を目指しているとき |
 | **過半数** | はい、棄権、いいえ | 50%の定足数と過半数の基準を満たす正式な投票が必要なとき |

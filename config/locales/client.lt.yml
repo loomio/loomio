@@ -508,6 +508,12 @@ lt:
     email_me_this_address: Atsiųsti šį adresą man el. paštu
     email_address_copied_to_clipboard: El. pašto adresas nukopijuotas
     forward_email_to_move_conversation: 'Patarimas: persiųsk susirašinėjimą el. paštu į „Loomio“, kai reikia priimti sprendimą ar išsaugoti įrašą.'
+    unreleased_emails_description: Laiškai, išsiųsti iš neatpažintų adresų, laikomi čia, kol grupės administratorius juos patvirtina nariui arba užblokuoja adresą
+    start_threads_by_email: Pradėti gijas el. paštu
+    send_email_to_start_thread: Išsiųsk arba persiųsk laišką šiuo adresu, kad pradėtum naują giją savo grupėje
+    subject_body_attachments_thread: Laiško tema tampa gijos pavadinimu, turinys – aprašymu, o pridėti failai įtraukiami.
+    change_address_hint: Kad pakeistum šį adresą, redaguok grupės žymą skiltyje
+    set_handle_hint: Nustatyk grupės žymą, kad įjungtum gijų pradėjimą el. paštu skiltyje
   volume_levels:
     loud: Garsiai
     normal: Įprastai
@@ -1609,8 +1615,6 @@ lt:
     edit_tags_description: Kurk, pervadink, sujunk ir spalvomis pažymėk žymas, naudojamas gijoms ir apklausoms tvarkyti.
     manage_subscription_description: Peržiūrėk savo planą, atsiskaitymo informaciją ir narių limitus.
     change_volume_description: Pasirink, kaip dažnai gausi šios grupės pranešimus el. paštu ir telefone.
-    email_group_title: Siųsk el. laišką gijai pradėti
-    email_group_description: Siųsk el. laišką šiuo adresu ir pradėk naują giją šioje grupėje.
     group_stats_description: Stebėk narių aktyvumą, įsitraukimą į gijas ir dalyvavimą balsavimuose bėgant laikui.
     become_coordinator_description: Perimk šios grupės administratoriaus teises.
     chatbots_description: Prijunk „Slack“, „Mattermost“, „Discord“ ar kitas pokalbių priemones grupės naujienoms skelbti.
@@ -1625,6 +1629,8 @@ lt:
     calendar_feature_description: Rodyk grupės kalendorių ir išorinius kalendoriaus srautus
     features_description: Įjunk arba išjunk papildomas grupės funkcijas, pvz., Kalendorių ir Kontrolinius sąrašus
     tasks_feature_description: Rodyti grupės kontrolinių sąrašų kortelę punktams sekti
+    email_group_title: Pradėti gijas el. paštu
+    email_group_description: Išsiųsk el. laišką, kad pradėtum naują giją šioje grupėje
   user_settings_page:
     profile_and_preferences: Profilis ir nuostatos
     security_and_accounts: Saugumas ir paskyros
@@ -3846,7 +3852,6 @@ lt:
     searching_manual: Tikrinamas naudotojo vadovas...
     input_label: Tavo klausimas
     input_placeholder: Paklausk, kaip kas nors veikia Loomio
-    source_note: Atsakymai paremti Loomio naudotojo vadovu
     ask_button: Klausti
     error_generic: Šiuo metu nepavyko gauti atsakymo. Bandyk dar kartą.
     sign_in_required_description: Prisijunk, kad galėtum naudotis Pagalbos botu, arba peržiūrėk naudotojo vadovą.
@@ -3866,3 +3871,4 @@ lt:
     report_dialog_title: Paklausk Loomio palaikymo
     report_dialog_intro: Loomio palaikymui bus išsiųstas el. laiškas su tavo paskyros duomenimis ir žemiau esančiu pokalbiu, kad galėtume tau padėti tiesiogiai.
     report_error: Šiuo metu nepavyko išsiųsti tavo užklausos. Bandyk dar kartą.
+    source_note: Atsakymai pateikiami iš Loomio naudotojo vadovo. Klausimai gali būti peržiūrimi siekiant tobulinti Loomio.

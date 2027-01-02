@@ -1,18 +1,18 @@
 ---
 title: Voorstellen
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 1b115bd9136b2e70
-  choose-a-proposal-template: e535c348ea450709
+  choose-a-proposal-template: 690a28d96f155c68
   other-proposal-templates: ebb19dca982ba01f
   proposal-records: 1cf8ec0d3db0a02d
 title_source: 834cfc1ee23734e1
@@ -37,6 +37,7 @@ De **Galerij met peilingsjablonen** van Loomio bevat geselecteerde voorstelsjabl
 |---|---|---|
 | **Voorstel** *(standaard)* | Eens, Onthouding, Oneens | Je steun voor een voorgenomen aanpak wilt bevestigen of zorgen naar boven wilt halen |
 | [Gevoelscheck](/en/user_manual/polls/proposals/sense_check) | Ziet er goed uit, Kan beter, Moet opnieuw worden bekeken | Een idee nog in ontwikkeling is en je vroege feedback wilt |
+| [Advies](/en/user_manual/polls/proposals/advice) | Advies, Onthouding | Eén persoon of team beslist en wil input van mensen met expertise of mensen die door het besluit worden geraakt |
 | [Consent](/en/user_manual/polls/proposals/consent) | Consent, Bezwaar | De groep doorgaat tenzij iemand een zwaarwegend bezwaar maakt |
 | [Consensus](/en/user_manual/polls/proposals/consensus) | Eens, Onthouding, Oneens, Veto | De groep op zoek is naar gezamenlijke instemming met iedereen die betrokken is |
 | **Meerderheid** | Ja, Onthouding, Nee | Je een formele stemronde nodig hebt met een quorum van 50% en een meerderheidsdrempel |

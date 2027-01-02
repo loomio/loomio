@@ -1,42 +1,44 @@
 ---
-title: Sähköpostiosoite
-source_revision: 4b9b6ff229566ea03eb7e82e56e253145d4aeb91
+title: Aloita ketjuja sähköpostitse
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/groups/email/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-20'
+  'on': '2027-01-03'
 sections:
-  introduction: e70a3cdc7f72aa5c
-  preventing-unauthorized-emails: e58e75c9c03f2c86
+  introduction: 948c5e493211955f
+  preventing-unauthorized-emails: 147ba98aecb5d9d5
 generated:
-  introduction: 71c449d1a8779554
-  preventing-unauthorized-emails: 91129baeeadca872
-title_source: f2488fd4ef4adbc6
-title_generated: c326de2e675782c3
+  introduction: 77eb550eb07a8266
+  preventing-unauthorized-emails: 6a4efad9094b4b07
+title_source: 237fd6ba6dc97991
+title_generated: 5f47bbb78835b739
 ---
 
 <!-- translation-section: introduction -->
 
-# Ryhmän sähköpostiosoite
+# Aloita ketjuja sähköpostitse
 
-Jokaisella Loomio-ryhmällä on oma sähköpostiosoite. Voit aloittaa uuden ketjun ryhmässä lähettämällä tai välittämällä sähköpostia tähän osoitteeseen.
+Jokaisella Loomio-ryhmällä on sähköpostiosoite, johon voit lähettää tai välittää sähköposteja aloittaaksesi uuden ketjun.
 
-Löydät ryhmän sähköpostiosoitteen ryhmän sivun kohdasta **asetukset**:
+Avaa **asetukset** ryhmän sivulta ja valitse **Aloita ketjuja sähköpostitse** (tai siirry osoitteeseen `/<your-group-handle>/settings/email`) nähdäksesi ja kopioidaksesi osoitteen.
 
-![Sähköpostiosoitteen sijainti ryhmän sivun asetuksissa](email_email_button.png)
+![Aloita ketjuja sähköpostitse -kohdan sijainti ryhmän sivun asetuksissa](email_email_button.png)
 
-Kun lähetät sähköpostia tähän osoitteeseen, Loomio luo uuden ketjun. Sähköpostin aiheesta tulee ketjun otsikko, viestin sisällöstä tulee ketjun kuvaus ja liitetiedostot lisätään ketjuun.
+Kun lähetät tai välität sähköpostia tähän osoitteeseen, Loomio luo ryhmään uuden keskusteluketjun. Sähköpostin aiheesta tulee ketjun otsikko, viestin sisällöstä tulee ketjun kuvaus ja liitetiedostot sisällytetään mukaan. Tähän osoitteeseen lähetetty sähköposti aloittaa aina keskusteluketjun kyselyn sijaan.
 
-Loomio tunnistaa lähettäjän ryhmän jäseneksi sähköpostin lähettäjän osoitteen perusteella ja asettaa hänet ketjun kirjoittajaksi.
+Loomio yhdistää sähköpostin lähettäjän osoitteen ryhmän jäseneen ja asettaa hänet ketjun kirjoittajaksi.
+
+Osoitteen muuttamiseksi tai lyhentämiseksi ryhmän ylläpitäjä voi muokata ryhmän tunnistetta kohdassa [Ryhmän profiili](/en/user_manual/groups/settings/profile#handle).
 
 <!-- translation-section: preventing-unauthorized-emails -->
 
 ## Luvattomien sähköpostien estäminen
 
-Jotta muut kuin ryhmän jäsenet eivät voi aloittaa ketjuja, Loomio edellyttää, että saapuvan sähköpostin lähettäjän osoite vastaa jonkun ryhmän jäsenen sähköpostiosoitetta.
+Jotta muut kuin ryhmän jäsenet eivät voi aloittaa ketjuja, Loomio edellyttää, että saapuvan sähköpostin lähettäjän osoite vastaa ryhmän jäsenen sähköpostiosoitetta tai ryhmälle hyväksyttyä aliasta.
 
-Jos jäsen lähettää sähköpostia osoitteesta, jota Loomio ei tunnista, Loomio jättää viestin odottamaan hyväksyntää ja ilmoittaa siitä ryhmän ylläpitäjille. Napsauta ryhmän **Vastaanotetut sähköpostit** -sivulla hyväksyntää odottavaa sähköpostia valitaksesi sen ja valitse sitten **Hyväksyä** lisätäksesi osoitteen jäsenen rinnakkaisosoitteeksi, tai valitse yksi tai useampi sähköposti ja valitse **Estä osoite** hylätäksesi näistä osoitteista jatkossa saapuvat sähköpostit.
+Jos joku lähettää sähköpostia tunnistamattomasta osoitteesta, Loomio jättää sähköpostin odottamaan ja ilmoittaa siitä ryhmän ylläpitäjille. Ryhmän **asetukset** → **Aloita ketjuja sähköpostitse** -sivulla ryhmän ylläpitäjät näkevät kohdat **Julkaisemattomat sähköpostit** ja **Aliakset ja huomiotta jätetyt osoitteet**. Valitse odottava sähköposti ja valitse **Hyväksyä** julkaistaksesi sen ja lisätäksesi lähettäjän osoitteen aliakseksi ryhmän jäsenelle, tai valitse yksi tai useampi sähköposti ja valitse **Estä osoite** hylätäksesi näistä osoitteista jatkossa saapuvat sähköpostit.
 
-Kun rinnakkaisosoite on lisätty, tästä osoitteesta jatkossa lähetetyt sähköpostit aloittavat ketjun heti.
+Kun alias on hyväksytty ryhmälle, tästä osoitteesta jatkossa lähetetyt sähköpostit aloittavat ketjun heti. Ryhmän ylläpitäjät voivat poistaa aliaksen tai poistaa osoitteen eston milloin tahansa saman sivun kohdasta **Aliakset ja huomiotta jätetyt osoitteet**.
 
 ![Hyväksyä- ja Estä osoite -painikkeet valitun tunnistamattoman sähköpostin toimintopalkissa](email_unreleased_emails.png)

@@ -477,6 +477,11 @@ pl:
     start_a_discussion_by_email: Rozpocznij dyskusję przez e-mail
     send_email_to_start_discussion: Wyślij wiadomość e-mail na ten adres, aby rozpocząć dyskusję w swojej grupie.
     subject_body_attachments: Temat wiadomości e-mail staje się tytułem dyskusji, a treść wiadomości – opisem. Załączniki również są kopiowane.
+    unreleased_emails_description: E-maile wysłane z nierozpoznanych adresów czekają tutaj, aż administrator grupy zatwierdzi je dla członka lub zablokuje adres
+    start_threads_by_email: Rozpoczynaj wątki przez e-mail
+    subject_body_attachments_thread: Temat e-maila staje się tytułem wątku, treść – opisem, a załączniki są dołączane.
+    change_address_hint: Aby zmienić ten adres, edytuj identyfikator grupy w
+    set_handle_hint: Ustaw identyfikator grupy, aby włączyć rozpoczynanie wątków przez e-mail w
   volume_levels:
     loud: Głośno
     normal: Normalnie
@@ -3589,7 +3594,6 @@ pl:
     edit_tags_description: Twórz, nazywaj, łącz i oznaczaj kolorami tagi do porządkowania wątków i ankiet.
     manage_subscription_description: Sprawdź swój plan, dane rozliczeniowe i limity członków.
     change_volume_description: Wybierz, jak często otrzymujesz powiadomienia e-mail i push z tej grupy.
-    email_group_description: Rozpocznij nowy wątek w tej grupie, wysyłając e-mail na ten adres.
     group_stats_description: Sprawdź aktywność członków, udział w wątkach i głosowaniu na przestrzeni czasu.
     become_coordinator_description: Uzyskaj uprawnienia administratora tej grupy.
     chatbots_description: Połącz Slack, Mattermost, Discord lub inne czaty, by publikować aktualności grupy.
@@ -3597,7 +3601,6 @@ pl:
     export_data_description: Pobierz kopię wątków, ankiet, komentarzy i członków tej grupy.
     leave_group_description: Opuść tę grupę i przestań otrzymywać powiadomienia.
     destroy_group_description: Zaplanuj trwałe usunięcie tej grupy i jej treści.
-    email_group_title: Wyślij e-mail, by rozpocząć wątek
     profile_description: Zmień nazwę, identyfikator, opis, logo i zdjęcie w tle grupy
     privacy_description: Określ, kto widzi grupę i jak można do niej dołączyć
     permissions_description: Wybierz, co członkowie i administratorzy mogą robić w tej grupie
@@ -3605,6 +3608,8 @@ pl:
     calendar_feature_description: Pokaż kalendarz grupy i zewnętrzne kanały kalendarza
     features_description: Włącz lub wyłącz opcjonalne funkcje grupy, takie jak Kalendarz i Listy kontrolne
     tasks_feature_description: Pokaż kartę list kontrolnych grupy do śledzenia ich elementów
+    email_group_title: Twórz wątki przez e-mail
+    email_group_description: Wyślij e-mail, aby rozpocząć nowy wątek w tej grupie
   pagination:
     page_of: Strona {page} z {total}
     previous_page: Poprzednia strona
@@ -3924,7 +3929,6 @@ pl:
     searching_manual: Sprawdzam podręcznik użytkownika...
     input_label: Twoje pytanie
     input_placeholder: Zapytaj, jak coś działa w Loomio
-    source_note: Odpowiedzi pochodzą z podręcznika użytkownika Loomio
     ask_button: Zapytaj
     error_generic: Nie udało się teraz uzyskać odpowiedzi. Spróbuj ponownie.
     sign_in_required_description: Zaloguj się, aby korzystać z Bota pomocy, lub przejrzyj podręcznik użytkownika.
@@ -3944,3 +3948,4 @@ pl:
     report_dialog_title: Zapytaj pomoc Loomio
     report_dialog_intro: Spowoduje to wysłanie e-maila do pomocy Loomio z danymi Twojego konta i poniższą rozmową, abyśmy mogli Ci bezpośrednio pomóc.
     report_error: Nie udało się teraz wysłać zapytania. Spróbuj ponownie.
+    source_note: Odpowiedzi pochodzą z podręcznika użytkownika Loomio. Pytania mogą być przeglądane w celu ulepszania Loomio.

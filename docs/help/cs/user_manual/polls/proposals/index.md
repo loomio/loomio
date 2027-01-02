@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: d8092666b1c0cd56
-  choose-a-proposal-template: 1ee30ef62a301220
+  choose-a-proposal-template: 7251b5d0d364fc4c
   other-proposal-templates: 887bfe99739e1236
   proposal-records: 3e7f3ada6a828559
 title: Návrhy
 title_source: 834cfc1ee23734e1
 title_generated: 251ba612bf52a94d
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,6 +37,7 @@ Místo pouhého sčítání hlasů na konci ti obavy vznesené během otevřené
 |---|---|---|
 | **Návrh** *(výchozí)* | Souhlasím, Zdržuji se, Nesouhlasím | Chceš potvrdit podporu pro určitý postup nebo odhalit obavy |
 | [Průzkum postojů](/en/user_manual/polls/proposals/sense_check) | Vypadá to dobře, Mohlo by to být lepší, Chce to přehodnotit | Nápad se teprve formuje a chceš získat včasnou zpětnou vazbu |
+| [Rada](/en/user_manual/polls/proposals/advice) | Rada, Zdržuji se | Rozhoduje jedna osoba nebo tým a chce získat podněty od lidí s odbornými znalostmi nebo od těch, kterých se rozhodnutí týká |
 | [Souhlas](/en/user_manual/polls/proposals/consent) | Souhlas, Námitka | Skupina pokračuje, pokud nikdo nevznese opodstatněnou námitku |
 | [Konsenzus](/en/user_manual/polls/proposals/consensus) | Souhlasím, Zdržuji se, Nesouhlasím, Blokuji | Skupina hledá společnou shodu se všemi zúčastněnými |
 | **Většina** | Ano, Zdržuji se, Ne | Potřebuješ formální hlasování s 50% kvórem a většinovým prahem |

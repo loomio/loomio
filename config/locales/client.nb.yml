@@ -508,6 +508,12 @@ nb:
     email_me_this_address: Send meg adressen på e-post
     email_address_copied_to_clipboard: E-postadresse kopiert til utklippstavlen
     forward_email_to_move_conversation: 'Tips: Videresend en e-postsamtale til Loomio når du trenger å ta en beslutning eller bevare samtalen.'
+    unreleased_emails_description: E-poster fra ukjente adresser holdes tilbake her til en gruppeadmin godkjenner dem for et medlem eller blokkerer adressen
+    start_threads_by_email: Start tråder via e-post
+    send_email_to_start_thread: Send eller videresend en e-post til denne adressen for å starte en ny tråd i gruppen din
+    subject_body_attachments_thread: E-postens emne blir tittelen på tråden, teksten blir beskrivelsen, og vedlegg blir inkludert.
+    change_address_hint: For å endre denne adressen, rediger gruppens kortnavn i
+    set_handle_hint: Angi et kortnavn for gruppen for å kunne starte tråder via e-post i
   volume_levels:
     loud: Høyt
     normal: Normalt
@@ -1609,8 +1615,6 @@ nb:
     edit_tags_description: Lag, gi nytt navn til, slå sammen og fargekod tagger som brukes til å organisere tråder og avstemninger.
     manage_subscription_description: Se abonnementet ditt, fakturadetaljer og medlemsgrenser.
     change_volume_description: Velg hvor ofte du får e-post og mobilvarsler fra denne gruppen.
-    email_group_title: Send e-post for å starte en tråd
-    email_group_description: Start en ny tråd i denne gruppen ved å sende en e-post til denne adressen.
     group_stats_description: Se medlemsaktivitet, engasjement i tråder og deltakelse i avstemninger over tid.
     become_coordinator_description: Gi deg selv rettigheter som gruppeadmin i denne gruppen.
     chatbots_description: Koble til Slack, Mattermost, Discord eller andre chatteverktøy for å legge ut gruppeoppdateringer.
@@ -1625,6 +1629,8 @@ nb:
     calendar_feature_description: Vis gruppekalenderen og eksterne kalenderstrømmer
     features_description: Slå valgfrie gruppefunksjoner som Kalender og Sjekklister av eller på
     tasks_feature_description: Vis fanen for gruppesjekklister for å følge opp sjekklistepunkter
+    email_group_title: Start tråder via e-post
+    email_group_description: Send en e-post for å starte en ny tråd i denne gruppen
   user_settings_page:
     profile_and_preferences: Profil og innstillinger
     security_and_accounts: Sikkerhet og kontoer
@@ -3846,7 +3852,6 @@ nb:
     searching_manual: Sjekker brukerhåndboken...
     input_label: Spørsmålet ditt
     input_placeholder: Spør hvordan noe fungerer i Loomio
-    source_note: Svarene kommer fra Loomios brukerhåndbok
     ask_button: Spør
     error_generic: Kunne ikke hente et svar akkurat nå. Prøv igjen.
     sign_in_required_description: Logg inn for å bruke Hjelpebot, eller les brukerhåndboken i stedet.
@@ -3866,3 +3871,4 @@ nb:
     report_dialog_title: Spør Loomio brukerstøtte
     report_dialog_intro: Dette sender en e-post til Loomio brukerstøtte med kontodetaljene dine og samtalen nedenfor, slik at vi kan hjelpe deg direkte.
     report_error: Kunne ikke sende henvendelsen din akkurat nå. Prøv igjen.
+    source_note: Svarene kommer fra Loomios brukerhåndbok. Spørsmål kan bli gjennomgått for å forbedre Loomio.

@@ -1,22 +1,22 @@
 ---
 sections:
   introduction: bd9d82822aa9cdd4
-  choose-a-proposal-template: b6c73a7072ff059a
+  choose-a-proposal-template: 41d8c388c20fb670
   other-proposal-templates: 31eb743559d81531
   proposal-records: 1659491a27848394
 generated:
   introduction: 387cb3eb18c3fe75
-  choose-a-proposal-template: c915db81cae39f43
+  choose-a-proposal-template: 5fe5af85de15246b
   other-proposal-templates: 2cf1ab7c0d897b85
   proposal-records: 70a49316a8b83618
 title: Propostes
 title_source: 834cfc1ee23734e1
 title_generated: b72906a64c9a6dcb
-source_revision: 66d0fd071da243388e671c6777bb401671b24e38
+source_revision: d0dcdcc1f030f43de8892459818dea2526e7b19d
 source_file: docs/help/en/user_manual/polls/proposals/index.md
 translated:
   provider: codex/gemini-4-neon-low
-  'on': '2026-12-24'
+  'on': '2027-01-03'
 ---
 
 <!-- translation-section: introduction -->
@@ -37,6 +37,7 @@ La **Galeria de plantilles d'enquesta** de Loomio inclou plantilles de proposta 
 |---|---|---|
 | **Proposta** *(predeterminada)* | D'acord, Abstenció, En desacord | Vols confirmar el suport a una línia d'acció o fer aflorar preocupacions |
 | [Tempteig](/en/user_manual/polls/proposals/sense_check) | Bona pinta, Es podria millorar, Cal repensar-ho | Una idea encara s'està formant i vols comentaris inicials |
+| [Consell](/en/user_manual/polls/proposals/advice) | Consell, Abstenció | Una persona o un equip decideix i vol aportacions de persones amb experiència o afectades per la decisió |
 | [Consentiment](/en/user_manual/polls/proposals/consent) | Consentiment, Objecció | El grup tira endavant llevat que algú plantegi una objecció fonamentada |
 | [Consens](/en/user_manual/polls/proposals/consensus) | D'acord, Abstenció, En desacord, Bloqueig | El grup busca un acord col·lectiu amb totes les persones implicades |
 | **Majoria** | Sí, Abstenció, No | Necessites una votació formal amb un quòrum del 50% i un llindar de majoria |
