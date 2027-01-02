@@ -3921,4 +3921,4 @@ fi:
     report_dialog_title: Kysy Loomion tuelta
     report_dialog_intro: Tämä lähettää tilisi tiedot ja alla olevan keskustelun sähköpostitse Loomion tukeen, jotta voimme auttaa sinua suoraan.
     report_error: Viestiäsi ei voitu lähettää juuri nyt. Yritä uudelleen.
-    source_note: Vastaukset tulevat Loomion käyttöoppaasta. Kysymyksiä voidaan tarkastella Loomion parantamiseksi.
+    source_note: Vastaukset tulevat Loomion käyttöoppaasta
