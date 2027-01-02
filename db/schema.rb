@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.2].define(version: 2026_12_30_155500) do
+ActiveRecord::Schema[8.2].define(version: 2027_01_02_120000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "citext"
   enable_extension "hstore"
@@ -405,7 +405,12 @@ ActiveRecord::Schema[8.2].define(version: 2026_12_30_155500) do
     t.datetime "reported_at"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "conversation_id"
+    t.integer "turn_number", default: 1, null: false
+    t.text "question"
+    t.text "answer"
     t.index ["answered_from_docs"], name: "index_help_bot_questions_on_answered_from_docs"
+    t.index ["conversation_id"], name: "index_help_bot_questions_on_conversation_id"
     t.index ["created_at"], name: "index_help_bot_questions_on_created_at"
     t.index ["locale"], name: "index_help_bot_questions_on_locale"
     t.index ["reported_at"], name: "index_help_bot_questions_on_reported_at"

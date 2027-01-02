@@ -133,11 +133,22 @@ class Api::V1::HelpAssistantControllerTest < ActionController::TestCase
       report_token: "signed-token"
     )
 
-    HelpAssistantService.stub(:ask, result) do
-      post :messages, params: { question: "How do anonymous polls work?", source: "sidebar" }
+    captured_kwargs = nil
+    stub_ask = lambda do |**kwargs|
+      captured_kwargs = kwargs
+      result
+    end
+
+    HelpAssistantService.stub(:ask, stub_ask) do
+      post :messages, params: {
+        question: "How do anonymous polls work?",
+        source: "sidebar",
+        conversation_id: "550e8400-e29b-41d4-a716-446655440000"
+      }
     end
 
     assert_response :success
+    assert_equal "550e8400-e29b-41d4-a716-446655440000", captured_kwargs[:conversation_id]
     assert_equal "<p>Use anonymous voting.</p>", response.parsed_body["answer_html"]
     assert_equal true, response.parsed_body["answered_from_docs"]
     assert_equal "signed-token", response.parsed_body["report_token"]

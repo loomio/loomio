@@ -174,6 +174,7 @@ async function askQuestion(rawText = draft.value) {
       history,
       locale: locale.value,
       source: source.value,
+      conversationId: helpAssistantState.conversationId,
       turnstileToken: needsTurnstile.value ? turnstileToken.value : null
     });
 
@@ -420,9 +421,9 @@ v-main
                   span {{ t('help_assistant.report_sent') }}
                 v-btn.help-assistant-page__report-btn(
                   v-else
-                  variant="text"
+                  :variant="message.answeredFromDocs ? 'text' : 'tonal'"
                   density="comfortable"
-                  color="medium-emphasis"
+                  :color="message.answeredFromDocs ? 'medium-emphasis' : 'primary'"
                   :prepend-icon="mdiFaceAgent"
                   @click="openReportDialog(message)"
                 ) {{ t('help_assistant.report_unsatisfactory') }}

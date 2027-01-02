@@ -31,7 +31,24 @@ class HelpManualIndex
     # Pricing, plans, examples, and Private Loomio
     { path: "how-it-works", title: "How Loomio works" },
     { path: "pricing", title: "Pricing" },
-    { path: "private-host", title: "Loomio Private Host" }
+    { path: "private-host", title: "Loomio Private Host" },
+
+    # Guides
+    { path: "guides", title: "Loomio Guides" },
+    { path: "guides/making-decisions" },
+    { path: "guides/making-decisions/simple-decision-process" },
+    { path: "guides/making-decisions/consent-process" },
+    { path: "guides/making-decisions/advice-process" },
+    { path: "guides/making-decisions/consensus-process" },
+    { path: "guides/making-decisions/nine-ways-to-use-a-proposal" },
+    { path: "guides/better-meetings" },
+    { path: "guides/agms-and-resolutions" },
+    { path: "guides/facilitators-guide" },
+    { path: "guides/facilitators-guide/preparation" },
+    { path: "guides/facilitators-guide/commencing" },
+    { path: "guides/facilitators-guide/underway" },
+    { path: "guides/facilitators-guide/concluding" },
+    { path: "guides/facilitators-guide/ongoing-practice" }
   ].freeze
 
   SITE_NOISE_SELECTOR = "script, style, svg, noscript, nav, footer, [aria-hidden='true']"

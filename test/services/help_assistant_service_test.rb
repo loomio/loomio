@@ -51,6 +51,7 @@ class HelpAssistantServiceTest < ActiveSupport::TestCase
           question: "Comment inviter des membres dans mon groupe ?",
           locale: "fr",
           source: "docs",
+          conversation_id: "conv-1234-abcd",
           actor: @user,
           client: fake_client
         )
@@ -74,6 +75,10 @@ class HelpAssistantServiceTest < ActiveSupport::TestCase
 
     log = HelpBotQuestion.order(:id).last
     assert_equal "How to invite members to a group (contact [email])", log.summary
+    assert_equal "Comment inviter des membres dans mon groupe ?", log.question
+    assert_equal "Use **Envoyer des invitations par e-mail**.<script>alert(1)</script>", log.answer
+    assert_equal "conv-1234-abcd", log.conversation_id
+    assert_equal 1, log.turn_number
     assert_equal "fr", log.locale
     assert_equal "docs", log.source
     assert_equal [ "user_manual/groups/member_management" ], log.cited_paths
@@ -99,6 +104,45 @@ class HelpAssistantServiceTest < ActiveSupport::TestCase
     assert_includes mail_body, "Comment inviter des membres dans mon groupe ?"
     assert_includes mail_body, "I could not find this setting on mobile."
     assert_includes mail_body, "/docs/fr/user_manual/groups/member_management"
+  end
+
+  test "records turn_number from conversation history and ignores malformed conversation_id" do
+    fake_client = FakeClient.new(
+      {
+        answer: "Use the Advice proposal template.",
+        citations: [],
+        answered_from_docs: true,
+        question_summary: "Choosing a proposal template"
+      }
+    )
+
+    HelpAssistantService.ask(
+      question: "Which proposal template should we use for advice?",
+      history: [
+        { role: "user", content: "What proposal templates exist?" },
+        { role: "assistant", content: "Sense check, Advice, Consent, Consensus, and Majority." }
+      ],
+      conversation_id: "550e8400-e29b-41d4-a716-446655440000",
+      actor: @user,
+      client: fake_client
+    )
+
+    second_turn = HelpBotQuestion.order(:id).last
+    assert_equal "550e8400-e29b-41d4-a716-446655440000", second_turn.conversation_id
+    assert_equal 2, second_turn.turn_number
+    assert_equal "Which proposal template should we use for advice?", second_turn.question
+    assert_equal "Use the Advice proposal template.", second_turn.answer
+
+    HelpAssistantService.ask(
+      question: "How do I export votes?",
+      conversation_id: "bad id with spaces!",
+      actor: @user,
+      client: fake_client
+    )
+
+    sanitized = HelpBotQuestion.order(:id).last
+    assert_nil sanitized.conversation_id
+    assert_equal 1, sanitized.turn_number
   end
 
   test "supports signed-out questions and signed-out support enquiries with name and email" do

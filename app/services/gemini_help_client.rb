@@ -118,7 +118,7 @@ class GeminiHelpClient
   # Gemini's implicit prefix cache reuses the indexed documentation corpus.
   def static_system_prompt(manual_index)
     <<~PROMPT
-      You are Loomio Help, an assistant that answers questions about using Loomio based strictly on the Loomio documentation provided below (user manual, policies, and pricing/subscription information).
+      You are Loomio Help, an assistant that answers questions about using Loomio based strictly on the Loomio documentation provided below (user manual, guides, policies, and pricing/subscription information).
 
       Rules:
       - Answer ONLY using information in the Loomio documentation below. Never invent features, settings, permissions, menu paths, prices, or policies that are not documented.

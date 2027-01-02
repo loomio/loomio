@@ -157,6 +157,11 @@ input, select, textarea {
 .admin-pagination { align-items: center; display: flex; gap: 12px; justify-content: center; margin-top: 20px; }
 .admin-disclosure { border-top: 1px solid var(--admin-border); padding-top: 12px; }
 .admin-disclosure summary { color: #145ea8; cursor: pointer; font-weight: 600; margin-bottom: 12px; }
+.admin-help-conversation-banner { margin: 0 0 16px; }
+.admin-help-qa { margin-top: 6px; }
+.admin-help-qa summary { color: #145ea8; cursor: pointer; font-size: .75rem; font-weight: 600; }
+.admin-help-qa__label { color: var(--admin-muted); font-size: .72rem; font-weight: 600; margin-top: 8px; text-transform: uppercase; }
+.admin-help-qa__text { background: #f8fafb; border: 1px solid var(--admin-border); border-radius: 4px; margin-top: 4px; max-width: 640px; padding: 8px 10px; white-space: pre-wrap; overflow-wrap: anywhere; }
 
 @media (max-width: 900px) {
   .admin-sidebar { transform: translateX(-100%); transition: transform .15s ease; }

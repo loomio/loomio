@@ -3890,7 +3890,7 @@ en:
     searching_manual: Checking the user manual...
     input_label: Your question
     input_placeholder: Ask how something in Loomio works
-    source_note: Answers come from the Loomio user manual
+    source_note: Answers come from the Loomio user manual. Questions may be reviewed to improve Loomio.
     ask_button: Ask
     clear_button: Clear
     error_generic: Could not get an answer right now. Please try again.
