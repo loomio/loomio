@@ -27,17 +27,14 @@ export default new class GroupService {
         icon: 'mdi-email',
         menu: true,
         canPerform() {
-          return group.handle && DiscussionAbility.canCreate(group) && AppConfig.features.app.thread_from_mail;
+          return AppConfig.features.app.thread_from_mail && (
+            (Boolean(group.handle) && DiscussionAbility.canCreate(group)) ||
+            group.adminsInclude(Session.user())
+          );
         },
-        perform() {
-          EventBus.$emit('openModal', {
-            component: 'EmailToGroupSettings',
-            persistent: false,
-            scrollable: true,
-            props: {
-              group: group
-            }
-          });
+        to() {
+          const base = group.handle ? `/${group.handle}` : `/g/${group.key}`;
+          return `${base}/settings/email`;
         }
       },
 

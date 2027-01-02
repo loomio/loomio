@@ -14,23 +14,35 @@ if (typeof globalThis.ResizeObserver === 'undefined') {
 
 const mocks = vi.hoisted(() => ({
   route: { params: { key: 'igalia' }, query: {} },
-  group: { id: 10, name: 'Igalia' },
+  isAdmin: true,
+  canCreateDiscussion: true,
+  group: null,
   pendingEmails: [],
   aliases: [],
   users: { 5: { id: 5, name: 'Alice' } },
   emit: vi.fn(),
   flashSuccess: vi.fn(),
   flashServerError: vi.fn(),
+  fetchSpy: vi.fn(),
   remotePost: vi.fn(),
   remoteDelete: vi.fn()
 }));
 
 vi.mock('vue-router', () => ({ useRoute: () => mocks.route }));
 vi.mock('@/shared/services/app_config', () => ({
-  default: { theme: { brand_colors: { primary: '#123456' } } }
+  default: {
+    features: { app: { thread_from_mail: true } },
+    theme: {
+      brand_colors: { primary: '#123456' },
+      reply_hostname: 'loomio.com'
+    }
+  }
 }));
 vi.mock('@/shared/services/session', () => ({
   default: { user: () => ({ id: 1, timeZone: 'UTC' }), isSignedIn: () => true }
+}));
+vi.mock('@/shared/abilities/discussion_ability', () => ({
+  default: { canCreate: () => mocks.canCreateDiscussion }
 }));
 vi.mock('@/shared/services/event_bus', () => ({ default: { $emit: mocks.emit } }));
 vi.mock('@/shared/services/flash', () => ({
@@ -41,8 +53,9 @@ vi.mock('@/shared/services/records', () => ({
     groups: { findOrFetch: () => Promise.resolve(mocks.group) },
     pendingEmails: { find: () => mocks.pendingEmails },
     users: { find: (id) => mocks.users[id] || null },
-    fetch: ({ path }) => {
-      if (path === 'pending_emails/aliases') {
+    fetch: (args) => {
+      mocks.fetchSpy(args);
+      if (args.path === 'pending_emails/aliases') {
         return Promise.resolve({ aliases: mocks.aliases });
       }
       return Promise.resolve({ pending_emails: mocks.pendingEmails });
@@ -61,16 +74,26 @@ const vuetify = createVuetify();
 
 const stubs = {
   CommonIcon: true,
+  RouterLink: { props: ['to'], template: '<a class="router-link" :href="to"><slot /></a>' },
   Loading: true,
   MidDot: true,
   TimeAgo: true
 };
 
-describe('GroupEmailsPanel batch actions', () => {
+describe('GroupEmailsPanel (Start threads by email)', () => {
   let wrapper;
 
   beforeEach(() => {
     vi.clearAllMocks();
+    mocks.isAdmin = true;
+    mocks.canCreateDiscussion = true;
+    mocks.group = {
+      id: 10,
+      key: 'abc123',
+      handle: 'igalia',
+      name: 'Igalia',
+      adminsInclude: () => mocks.isAdmin
+    };
     mocks.pendingEmails = [
       { id: 1, groupId: 10, released: false, senderName: 'Bob', senderEmail: 'bob@example.com', subject: 'Hello 1' },
       { id: 2, groupId: 10, released: false, senderName: 'Carol', senderEmail: 'carol@example.com', subject: 'Hello 2' }
@@ -84,6 +107,32 @@ describe('GroupEmailsPanel batch actions', () => {
   });
 
   afterEach(() => wrapper?.unmount());
+
+  it('shows the group email address, manual link, and profile link for group admins', async () => {
+    wrapper = mount(GroupEmailsPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    expect(wrapper.text()).toContain('Start threads by email');
+    expect(wrapper.find('.group-emails-panel__address-input input').element.value).toBe('igalia@loomio.com');
+    expect(wrapper.find('.group-emails-panel__help-btn').attributes('href')).toContain('user_manual/groups/email');
+    expect(wrapper.find('.group-emails-panel__profile-link').attributes('href')).toBe('/igalia/settings/profile');
+  });
+
+  it('shows the group email address without admin sections or pending_emails requests for regular members', async () => {
+    mocks.isAdmin = false;
+    wrapper = mount(GroupEmailsPanel, {
+      global: { plugins: [vuetify, i18n], stubs }
+    });
+    await flushPromises();
+
+    expect(wrapper.find('.group-emails-panel__address-input input').element.value).toBe('igalia@loomio.com');
+    expect(wrapper.find('.group-emails-panel__profile-link').exists()).toBe(false);
+    expect(wrapper.findAll('.group-emails-panel__email').length).toBe(0);
+    expect(wrapper.findAll('.group-emails-panel__alias').length).toBe(0);
+    expect(mocks.fetchSpy).not.toHaveBeenCalled();
+  });
 
   it('selects unreleased emails on click, limits Approve to 1, and blocks multiple via ConfirmModal', async () => {
     wrapper = mount(GroupEmailsPanel, {

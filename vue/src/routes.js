@@ -50,7 +50,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 const groupPageChildren = [
   {path: 'tags/:tag?', component: GroupTagsPanel, meta: {noScroll: true} },
-  {path: 'emails', component: GroupEmailsPanel, meta: {noScroll: true}},
+  {path: 'emails', redirect: to => ({ path: to.path.replace(/\/emails\/?$/, '/settings/email'), query: to.query })},
   {path: 'polls', component: PollsPanel, meta: {noScroll: true}},
   {path: 'calendar', component: CalendarPanel, meta: {noScroll: true}},
   {
@@ -69,6 +69,7 @@ const groupPageChildren = [
   {path: 'settings/tags', component: GroupSettingsTagsPage, meta: {noScroll: true}},
   {path: 'settings/integrations', component: GroupSettingsIntegrationsPage, meta: {noScroll: true}},
   {path: 'settings/export', component: GroupSettingsExportPage, meta: {noScroll: true}},
+  {path: 'settings/email', component: GroupEmailsPanel, meta: {noScroll: true}},
   {path: 'settings', component: GroupSettingsPanel, meta: {noScroll: true}},
   {path: ':stub?', component: ThreadsPanel, meta: {noScroll: true}}
 ];
