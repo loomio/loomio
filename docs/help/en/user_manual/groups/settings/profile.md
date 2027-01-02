@@ -16,7 +16,7 @@ Choose a concise group name, particularly if the group will contain subgroups. Y
 
 ## Handle
 
-Loomio uses the handle in the group's web address and [group email address](/en/user_manual/groups/email), such as `loomio.com/your-group-handle` and `your-group-handle@loomio.com`. Handles must be unique and URL-friendly (lowercase letters, numbers, and hyphens), and subgroup handles begin with their parent group's handle.
+Loomio uses the handle in the group's web address and [Start threads by email](/en/user_manual/groups/email) address, such as `loomio.com/your-group-handle` and `your-group-handle@loomio.com`. Handles must be unique and URL-friendly (lowercase letters, numbers, and hyphens), and subgroup handles begin with their parent group's handle.
 
 When you change the handle, links using the previous handle redirect to the new address, and email sent to the previous group address continues to reach the group. Loomio retains up to three previous handles; changing the handle again after that causes the oldest one to expire.
 

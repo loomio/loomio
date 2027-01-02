@@ -530,9 +530,15 @@ en:
     confirm_delete: Delete this email?
     confirm_delete_body: This email will be deleted. Any future emails from %{sender} will be unaffected.
     unreleased_emails: Unreleased emails
+    unreleased_emails_description: Emails sent from unrecognized addresses are held here until a group admin approves them for a member or blocks the address
+    start_threads_by_email: Start threads by email
     start_a_discussion_by_email: Start a discussion by email
+    send_email_to_start_thread: Send or forward an email to this address to start a new thread in your group
     send_email_to_start_discussion: Send an email to this address to start a discussion in your group.
+    subject_body_attachments_thread: The email subject becomes the thread title, the body becomes the description, and attached files are included.
     subject_body_attachments: The email subject becomes the discussion title, the body of the email becomes the description. File attachments are copied across too.
+    change_address_hint: To change this address, edit the group handle in
+    set_handle_hint: Set a group handle to enable starting threads by email in
     copy_address: Copy address
     email_me_this_address: Email me this address
     email_address_copied_to_clipboard: Email address copied to clipboard
@@ -1645,8 +1651,8 @@ en:
     edit_tags_description: Create, rename, merge, and color-code tags used to organize threads and polls.
     manage_subscription_description: View your plan, billing details, and member limits.
     change_volume_description: Choose how often you receive email and mobile notifications from this group.
-    email_group_title: Send email to start a thread
-    email_group_description: Start a new thread in this group by sending an email to this address.
+    email_group_title: Start threads by email
+    email_group_description: Send an email to start a new thread in this group
     group_stats_description: See member activity, thread engagement, and voting participation over time.
     become_coordinator_description: Claim group admin permissions for this group.
     chatbots_description: Connect Slack, Mattermost, Discord, or other chat tools to post group updates.

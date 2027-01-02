@@ -16,7 +16,7 @@
   - [Inviting & managing members](user_manual/groups/member_management/index.md)
   - [Delegated voters](user_manual/groups/delegated_voters/index.md)
   - [Subgroups](user_manual/groups/subgroups/index.md)
-  - [Email address](user_manual/groups/email/index.md)
+  - [Start threads by email](user_manual/groups/email/index.md)
   - [Calendar](user_manual/groups/calendar/index.md)
   - [Participation report](user_manual/groups/participation_report/index.md)
   - [Data export](user_manual/groups/data_export/index.md)

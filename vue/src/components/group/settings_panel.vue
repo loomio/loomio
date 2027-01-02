@@ -48,6 +48,7 @@ const DESCRIPTIONS = {
 
 const PAGE_ROUTES = {
   edit_tags: 'settings/tags',
+  email_group: 'settings/email',
   chatbots: 'settings/integrations',
   export_data: 'settings/export'
 };
