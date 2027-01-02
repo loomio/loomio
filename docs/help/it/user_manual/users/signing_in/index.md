@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: a68d42b9c99ab0ba
   sign-in-with-a-passkey: 03a862d2e5851443
@@ -22,7 +22,7 @@ generated:
   create-an-account: 5ca4f2036246ad1c
   sign-in-with-google: f01f47001d92d939
   other-loomio-sites: 3586e79878bf11b1
-  sign-out: 2bbb3a934d9e308a
+  sign-out: 2b6c6a1ddea7a843
 title_source: 824a1d703ce676bb
 title_generated: 32acad1cd57d9b09
 ---
@@ -92,5 +92,3 @@ Alcuni siti privati richiedono di accedere tramite il sistema di accesso unico (
 ## Uscire
 
 Apri la barra laterale, seleziona il tuo nome, poi seleziona **Esci**. Su un computer condiviso, esci sempre quando hai finito invece di chiudere soltanto la scheda del browser.
-
-L'uscita termina immediatamente la sessione di quel browser. Per le indagini sulla sicurezza, Loomio conserva l'indirizzo IP, le informazioni sul browser e gli orari di inizio e fine della sessione per un periodo predefinito di 60 giorni (i gestori dei siti privati possono modificare questo periodo). L'eliminazione definitiva del tuo account rimuove questa cronologia delle sessioni.

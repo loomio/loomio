@@ -7,7 +7,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: '03915cba9be8a4d4'
   sign-in-with-a-passkey: 9c1fc871956392f4
@@ -16,7 +16,7 @@ generated:
   create-an-account: '081ecfd785ad6b3c'
   sign-in-with-google: 9879ac54020de43b
   other-loomio-sites: ff0dbe30de92c8e1
-  sign-out: ac470d60399a754a
+  sign-out: 8bedb1bb0a358f82
 title: Prisijungimas
 title_source: 824a1d703ce676bb
 title_generated: 114061a11a9dd6b7
@@ -92,5 +92,3 @@ Kai kuriose privačiose svetainėse reikalaujama prisijungti per organizacijos b
 ## Atsijungimas
 
 Atidaryk šoninę juostą, pasirink savo vardą, tada pasirink **Atsijungti**. Bendrame kompiuteryje baigus darbą visada atsijunk, o ne tik uždaryk naršyklės skirtuką.
-
-Atsijungus tos naršyklės sesija nutraukiama iš karto. Saugumo tyrimams „Loomio“ pagal numatytuosius nustatymus 60 dienų saugo sesijos IP adresą, naršyklės duomenis bei pradžios ir pabaigos laiką (privačių svetainių administratoriai gali pakeisti šį laikotarpį). Visam laikui ištrynus paskyrą, ši sesijų istorija pašalinama.

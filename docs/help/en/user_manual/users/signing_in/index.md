@@ -63,5 +63,3 @@ Some private sites require you to sign in through your organization's single sig
 ## Sign out
 
 Open the sidebar, select your name, then select **Sign out**. On a shared computer, always sign out when you finish rather than just closing the browser tab.
-
-Signing out ends that browser's session immediately. For security investigations, Loomio keeps the session's IP address, browser details, and start and end times for 60 days by default (private-site operators can change this period). Permanently deleting your account removes this session history.

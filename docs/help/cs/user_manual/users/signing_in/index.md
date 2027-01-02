@@ -7,7 +7,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 5bd3f6f8ec20cf17
   sign-in-with-a-passkey: ec37407339a9895d
@@ -16,7 +16,7 @@ generated:
   create-an-account: d743a795bab3c73f
   sign-in-with-google: 54761e492d88f63d
   other-loomio-sites: 60fc4573bc5354a8
-  sign-out: 5e0212202f74ff84
+  sign-out: 3447487514a08139
 title: Přihlašování
 title_source: 824a1d703ce676bb
 title_generated: 35f76e6822ca56d0
@@ -92,5 +92,3 @@ Některé soukromé weby vyžadují přihlášení prostřednictvím systému je
 ## Odhlášení
 
 Otevři postranní panel, vyber své jméno a pak **Odhlásit se**. Na sdíleném počítači se po dokončení práce vždy odhlas; samotné zavření karty prohlížeče nestačí.
-
-Odhlášení okamžitě ukončí relaci v daném prohlížeči. Pro účely bezpečnostních šetření Loomio ve výchozím nastavení uchovává IP adresu relace, údaje o prohlížeči a časy zahájení a ukončení po dobu 60 dnů (provozovatelé soukromých webů mohou tuto dobu změnit). Trvalým smazáním účtu se tato historie relací odstraní.

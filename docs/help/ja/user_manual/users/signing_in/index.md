@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 01047122c4562c0c
   sign-in-with-a-passkey: 1606cfaeb8452c9a
@@ -22,7 +22,7 @@ generated:
   create-an-account: a5c1491409c9ee87
   sign-in-with-google: 465dfeb2a0f62899
   other-loomio-sites: fe8bfff00ce94744
-  sign-out: 5432fe8dae7ec33d
+  sign-out: aacc6756e498a805
 title_source: 824a1d703ce676bb
 title_generated: 343ffb055585a6be
 ---
@@ -92,5 +92,3 @@ Loomio.comでは、パスキー、メールアドレスとパスワード、メ�
 ## サインアウトする
 
 サイドバーを開き、自分の名前を選択してから、**サインアウト**を選択します。共有のパソコンでは、利用を終えたらブラウザーのタブを閉じるだけでなく、必ずサインアウトしてください。
-
-サインアウトすると、そのブラウザーのセッションは直ちに終了します。Loomioは、セキュリティ調査のために、セッションのIPアドレス、ブラウザー情報、開始時刻と終了時刻を、初期設定では60日間保持します（非公開サイトの運営者は、この期間を変更できます）。アカウントを完全に削除すると、このセッション履歴も削除されます。

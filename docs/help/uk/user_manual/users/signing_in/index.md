@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 577078fb64142860
   sign-in-with-a-passkey: 114c873c562fa99d
@@ -22,7 +22,7 @@ generated:
   create-an-account: 3c5050094f07ec13
   sign-in-with-google: 4c9bec9a61ffad60
   other-loomio-sites: 803ec76fbc9e14f7
-  sign-out: 6bb06d937fffa67d
+  sign-out: fccd7dfc460a999e
 title_source: 824a1d703ce676bb
 title_generated: f3414839a0f1b888
 ---
@@ -92,5 +92,3 @@ title_generated: f3414839a0f1b888
 ## Вихід
 
 Відкрийте бічну панель, виберіть своє ім’я, а потім виберіть **Вийти**. Якщо ви користуєтеся спільним комп’ютером, завжди виходьте з облікового запису після завершення роботи, а не лише закривайте вкладку браузера.
-
-Вихід негайно завершує сеанс у цьому браузері. Для розслідування інцидентів безпеки Loomio за замовчуванням зберігає IP-адресу сеансу, інформацію про браузер, а також час початку й завершення сеансу протягом 60 днів (оператори приватних сайтів можуть змінити цей термін). Остаточне видалення вашого облікового запису видаляє цю історію сеансів.

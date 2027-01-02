@@ -7,7 +7,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: a5cb6dc54a06475d
   sign-in-with-a-passkey: aa112cbc0b4af06d
@@ -16,7 +16,7 @@ generated:
   create-an-account: 5fa6387dddc31a28
   sign-in-with-google: 96430846f65f0877
   other-loomio-sites: f5b277623f48cd7e
-  sign-out: 292da08541f4b5fc
+  sign-out: ef573cf6519e92ee
 title: Logga in
 title_source: 824a1d703ce676bb
 title_generated: 16f170b06689263d
@@ -92,5 +92,3 @@ Vissa privata webbplatser kräver att du loggar in via din organisations system 
 ## Logga ut
 
 Öppna sidofältet, välj ditt namn och välj sedan **Logga ut**. Logga alltid ut när du är klar på en delad dator i stället för att bara stänga webbläsarfliken.
-
-När du loggar ut avslutas sessionen i den webbläsaren omedelbart. För säkerhetsutredningar sparar Loomio som standard sessionens IP-adress, webbläsaruppgifter samt start- och sluttider i 60 dagar (de som driver privata webbplatser kan ändra denna period). Om du tar bort ditt konto permanent tas denna sessionshistorik bort.

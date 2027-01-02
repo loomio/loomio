@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 0c23629a3c9f685b
   sign-in-with-a-passkey: 461b626fc043d993
@@ -22,7 +22,7 @@ generated:
   create-an-account: 335c6afeb734fcf1
   sign-in-with-google: bfb2ab35e1ab03a9
   other-loomio-sites: 82e657b370082a4b
-  sign-out: b3f5298f5f20fd93
+  sign-out: 233ea8da9b2ddfc7
 title_source: 824a1d703ce676bb
 title_generated: 6755f4d23b8d4b1a
 ---
@@ -92,5 +92,3 @@ title_generated: 6755f4d23b8d4b1a
 ## Выход из системы
 
 Откройте боковую панель, выберите своё имя, затем выберите **Выйти**. Если вы пользуетесь общим компьютером, всегда выходите из системы после завершения работы, а не просто закрывайте вкладку браузера.
-
-Выход из системы немедленно завершает сеанс в этом браузере. Для расследования инцидентов безопасности Loomio по умолчанию хранит IP-адрес сеанса, сведения о браузере, а также время начала и окончания сеанса в течение 60 дней (операторы частных сайтов могут изменить этот срок). При безвозвратном удалении вашей учётной записи эта история сеансов удаляется.

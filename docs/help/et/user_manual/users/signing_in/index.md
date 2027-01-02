@@ -7,7 +7,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 32d5b298fadacb6f
   sign-in-with-a-passkey: 777576f1c2b845c8
@@ -16,7 +16,7 @@ generated:
   create-an-account: 2fb4d22c28b957ba
   sign-in-with-google: d68b2bc1519a9e5e
   other-loomio-sites: 6f519481ea7f09c6
-  sign-out: 0d16bd4cb4d445d6
+  sign-out: 73ec259ebb850341
 title: Sisselogimine
 title_source: 824a1d703ce676bb
 title_generated: efe84e7b12daff90
@@ -92,5 +92,3 @@ Mõned privaatsed saidid nõuavad sisselogimist sinu organisatsiooni ühekordse 
 ## Väljalogimine
 
 Ava külgriba, vali oma nimi ja seejärel vali **Logi välja**. Jagatud arvutis logi pärast lõpetamist alati välja, selle asemel et lihtsalt brauseri vahekaart sulgeda.
-
-Väljalogimine lõpetab selle brauseri seansi kohe. Turvajuurdluste jaoks säilitab Loomio vaikimisi 60 päeva jooksul seansi IP-aadressi, brauseri andmed ning algus- ja lõpuaja (privaatsete saitide haldajad saavad seda perioodi muuta). Konto jäädav kustutamine eemaldab selle seansiajaloo.

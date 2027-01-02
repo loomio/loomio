@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 9b11be29fc220ee1
   sign-in-with-a-passkey: 9640a5a7ae14267f
@@ -22,7 +22,7 @@ generated:
   create-an-account: 623b824964a0e7bf
   sign-in-with-google: 711e6ca9c7fccc81
   other-loomio-sites: 8fe471b17bf86c33
-  sign-out: c4136cfe42233c99
+  sign-out: de4df1b61d936c76
 title_source: 824a1d703ce676bb
 title_generated: 0ac3d2cb30052ced
 ---
@@ -92,5 +92,3 @@ Certains sites privés exigent que vous vous connectiez par le système d’auth
 ## Se déconnecter
 
 Ouvrez la barre latérale, sélectionnez votre nom, puis sélectionnez **Se déconnecter**. Sur un ordinateur partagé, déconnectez-vous toujours lorsque vous avez terminé plutôt que de fermer uniquement l’onglet du navigateur.
-
-La déconnexion met immédiatement fin à la session de ce navigateur. Pour les enquêtes de sécurité, Loomio conserve l’adresse IP, les informations du navigateur ainsi que les heures de début et de fin de la session pendant 60 jours par défaut (les responsables de sites privés peuvent modifier cette durée). La suppression définitive de votre compte supprime cet historique des sessions.

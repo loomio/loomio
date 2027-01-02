@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 00dfc1e5311345aa
   sign-in-with-a-passkey: 58639a1195d316ab
@@ -22,7 +22,7 @@ generated:
   create-an-account: 1f5e3f04df0a0a7a
   sign-in-with-google: b7504b104c42c931
   other-loomio-sites: 6a954c057d93988b
-  sign-out: 8272ca822d13868c
+  sign-out: 7647ed93cd5f18b9
 title_source: 824a1d703ce676bb
 title_generated: 1338de4e9c32ed95
 ---
@@ -92,5 +92,3 @@ Egyes privát oldalakon a szervezeted egyszeri bejelentkezési (SSO) rendszerén
 ## Kijelentkezés
 
 Nyisd meg az oldalsávot, válaszd ki a nevedet, majd a **Kijelentkezés** lehetőséget. Közösen használt számítógépen mindig jelentkezz ki, amikor végeztél; ne csak a böngésző lapját zárd be.
-
-A kijelentkezés azonnal lezárja az adott böngésző munkamenetét. A Loomio biztonsági vizsgálatok céljából alapértelmezés szerint 60 napig megőrzi a munkamenet IP-címét, a böngésző adatait, valamint a munkamenet kezdési és befejezési időpontját (a privát oldalak üzemeltetői módosíthatják ezt az időtartamot). A fiókod végleges törlésével ezek a munkamenetadatok is törlődnek.

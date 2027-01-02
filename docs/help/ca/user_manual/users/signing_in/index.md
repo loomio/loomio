@@ -7,7 +7,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 3977233f096ad1f7
   sign-in-with-a-passkey: 17d98486c0c57b9b
@@ -16,7 +16,7 @@ generated:
   create-an-account: 472b321c853bbfc1
   sign-in-with-google: ac141cdf507d3a18
   other-loomio-sites: a2b36565c4b2db6b
-  sign-out: 9767265c752facd5
+  sign-out: f5cbf8daafffaa90
 title: Iniciar la sessió
 title_source: 824a1d703ce676bb
 title_generated: bc61a25bef3cea9d
@@ -92,5 +92,3 @@ Alguns llocs privats requereixen que iniciïs la sessió mitjançant el sistema 
 ## Tanca la sessió
 
 Obre la barra lateral, selecciona el teu nom i després selecciona **Tanca la sessió**. En un ordinador compartit, tanca sempre la sessió quan acabis en lloc de limitar-te a tancar la pestanya del navegador.
-
-Tancar la sessió finalitza immediatament la sessió d'aquell navegador. Per investigar problemes de seguretat, Loomio conserva l'adreça IP de la sessió, les dades del navegador i les hores d'inici i de finalització durant 60 dies per defecte (els responsables dels llocs privats poden canviar aquest període). Si elimines permanentment el teu compte, també s'elimina aquest historial de sessions.

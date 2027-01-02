@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 6c5d1403fb07257e
   sign-in-with-a-passkey: a75ed78fd4931ce0
@@ -22,7 +22,7 @@ generated:
   create-an-account: b4c349b7d4199238
   sign-in-with-google: 037d3530a86ca9c5
   other-loomio-sites: b547d062f38ea49e
-  sign-out: 45ce4fa6e3e1377b
+  sign-out: c571d90a88ebc859
 title_source: 824a1d703ce676bb
 title_generated: 5598e3d49090ed95
 ---
@@ -92,5 +92,3 @@ title_generated: 5598e3d49090ed95
 ## Выхад
 
 Адкрыйце бакавую панэль, выберыце сваё імя, затым выберыце **Выйсці**. На агульным камп’ютары заўсёды выходзьце з уліковага запісу пасля заканчэння працы, а не проста закрывайце ўкладку браўзера.
-
-Выхад неадкладна завяршае сесію ў гэтым браўзеры. Для расследавання інцыдэнтаў бяспекі Loomio па змаўчанні захоўвае IP-адрас сесіі, звесткі пра браўзер і час пачатку і заканчэння сесіі на працягу 60 дзён (аператары прыватных сайтаў могуць змяніць гэты тэрмін). Пры незваротным выдаленні вашага ўліковага запісу гэтая гісторыя сесій выдаляецца.

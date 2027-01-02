@@ -7,7 +7,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: e36083f3b171dc95
   sign-in-with-a-passkey: 6659cde0f4c531a3
@@ -16,7 +16,7 @@ generated:
   create-an-account: 6d32a3f0b94a10fe
   sign-in-with-google: 5167ad66a0b49aa1
   other-loomio-sites: 75552801febcc614
-  sign-out: 5d34d27aea62ab5a
+  sign-out: 6488b6aed6a991a6
 title: Log ind
 title_source: 824a1d703ce676bb
 title_generated: 7ee8bd85146cc299
@@ -92,5 +92,3 @@ Nogle private websteder kræver, at du logger ind via din organisations system t
 ## Log ud
 
 Åbn sidepanelet, vælg dit navn, og vælg derefter **Log ud**. På en delt computer skal du altid logge ud, når du er færdig, i stedet for blot at lukke browserfanen.
-
-Når du logger ud, afsluttes sessionen i den pågældende browser med det samme. Til brug ved sikkerhedsundersøgelser gemmer Loomio som standard sessionens IP-adresse, browseroplysninger samt start- og sluttidspunkt i 60 dage (dem, der driver private websteder, kan ændre denne periode). Hvis du sletter din konto permanent, fjernes denne sessionshistorik.

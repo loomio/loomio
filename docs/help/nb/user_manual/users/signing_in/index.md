@@ -7,7 +7,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: aa10b6f0916f8bb7
   sign-in-with-a-passkey: 3fbeabdd3770e6a2
@@ -16,7 +16,7 @@ generated:
   create-an-account: 362ebeab28117c59
   sign-in-with-google: '0628e54702bfba69'
   other-loomio-sites: 1ed5b59291710644
-  sign-out: 2cc550bde45b5fc3
+  sign-out: a261d2fe820a9bac
 title: Logge inn
 title_source: 824a1d703ce676bb
 title_generated: 92de0db42f5885f0
@@ -92,5 +92,3 @@ Noen private nettsteder krever at du logger inn via organisasjonens system for e
 ## Logg ut
 
 Åpne sidepanelet, velg navnet ditt og velg deretter **Logg ut**. På en delt datamaskin bør du alltid logge ut når du er ferdig, i stedet for bare å lukke nettleserfanen.
-
-Når du logger ut, avsluttes økten i den nettleseren umiddelbart. For å kunne undersøke sikkerhetshendelser lagrer Loomio som standard øktens IP-adresse, nettleseropplysninger og start- og sluttidspunkt i 60 dager (de som drifter private nettsteder, kan endre denne perioden). Hvis du sletter kontoen din permanent, slettes også denne økthistorikken.

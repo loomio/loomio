@@ -7,7 +7,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 6c6a892a44836f34
   sign-in-with-a-passkey: a07b02affd2db6ae
@@ -16,7 +16,7 @@ generated:
   create-an-account: 8d638204ee2e58ff
   sign-in-with-google: da20498125375925
   other-loomio-sites: e53c09f9a22077c2
-  sign-out: 94f992b547184bda
+  sign-out: 49603a6b25f8fd2f
 title: Logowanie
 title_source: 824a1d703ce676bb
 title_generated: c32468a8c4a8f38b
@@ -92,5 +92,3 @@ Niektóre prywatne witryny wymagają logowania przez system jednokrotnego logowa
 ## Wylogowanie
 
 Otwórz panel boczny, wybierz swoją nazwę, a następnie **Wyloguj się**. Na współdzielonym komputerze zawsze wyloguj się po zakończeniu pracy, zamiast jedynie zamykać kartę przeglądarki.
-
-Wylogowanie natychmiast kończy sesję w danej przeglądarce. Na potrzeby badania incydentów bezpieczeństwa Loomio domyślnie przechowuje przez 60 dni adres IP sesji, informacje o przeglądarce oraz czas rozpoczęcia i zakończenia sesji (operatorzy prywatnych witryn mogą zmienić ten okres). Trwałe usunięcie konta usuwa tę historię sesji.

@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 9385d94894f9ff74
   sign-in-with-a-passkey: 16553f2524275bc1
@@ -22,7 +22,7 @@ generated:
   create-an-account: aab66754232565db
   sign-in-with-google: 9f02ce8cfd85d93b
   other-loomio-sites: 1f4293683098666f
-  sign-out: 4c7f668e1f626779
+  sign-out: 814f8823a204107e
 title_source: 824a1d703ce676bb
 title_generated: de483f49d72b6e0d
 ---
@@ -92,5 +92,3 @@ title_generated: de483f49d72b6e0d
 ## יציאה מהמערכת
 
 יש לפתוח את סרגל הצד, לבחור את השם המוצג ואז לבחור **יציאה מהמערכת**. במחשב משותף, יש לצאת תמיד מהמערכת בסיום השימוש ולא להסתפק בסגירת לשונית הדפדפן.
-
-יציאה מהמערכת מסיימת מיד את ההתחברות באותו דפדפן. כברירת מחדל, Loomio שומרת את כתובת ה-IP, פרטי הדפדפן וזמני ההתחלה והסיום של ההתחברות למשך 60 יום לצורך חקירת אירועי אבטחה (מפעילי אתרים פרטיים יכולים לשנות תקופה זו). מחיקה לצמיתות של החשבון מסירה את היסטוריית ההתחברויות הזו.

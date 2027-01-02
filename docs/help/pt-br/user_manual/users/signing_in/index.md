@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 1bdc9325cf6f569f
   sign-in-with-a-passkey: 4283f9d5b5ad5bf9
@@ -22,7 +22,7 @@ generated:
   create-an-account: 68698119d0bd0e92
   sign-in-with-google: f27b5fd425716bb0
   other-loomio-sites: d13f4bce7c7b710e
-  sign-out: fc7d946b168ef904
+  sign-out: 07fb9a2a47049ab3
 title_source: 824a1d703ce676bb
 title_generated: 4105811890aee724
 ---
@@ -92,5 +92,3 @@ Alguns sites privados exigem que você entre pelo sistema de autenticação úni
 ## Sair
 
 Abra a barra lateral, selecione seu nome e selecione **Sair**. Em um computador compartilhado, sempre saia da conta quando terminar, em vez de apenas fechar a aba do navegador.
-
-Sair da conta encerra imediatamente a sessão nesse navegador. Para investigações de segurança, o Loomio mantém o endereço IP, as informações do navegador e os horários de início e término da sessão por 60 dias por padrão (os responsáveis por sites privados podem alterar esse período). A exclusão permanente da sua conta remove esse histórico de sessões.

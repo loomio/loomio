@@ -7,7 +7,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 9180bfdb60f5a131
   sign-in-with-a-passkey: 5d97ed75258574ca
@@ -16,7 +16,7 @@ generated:
   create-an-account: 4f73ac5518f67cbe
   sign-in-with-google: aca2c534af67b3a6
   other-loomio-sites: 0eac7361c903a855
-  sign-out: a1603458aa107d40
+  sign-out: 52e9dfd83943617c
 title: Pierakstīšanās
 title_source: 824a1d703ce676bb
 title_generated: f9aa50f4fcd5ce8c
@@ -92,5 +92,3 @@ Dažās privātās vietnēs tev jāpierakstās, izmantojot savas organizācijas 
 ## Izrakstīšanās
 
 Atver sānjoslu, izvēlies savu vārdu un tad izvēlies **Izrakstīties**. Koplietojamā datorā vienmēr izraksties, kad pabeidz darbu, nevis vienkārši aizver pārlūkprogrammas cilni.
-
-Izrakstīšanās nekavējoties pārtrauc šīs pārlūkprogrammas sesiju. Drošības izmeklēšanai Loomio pēc noklusējuma 60 dienas glabā sesijas IP adresi, pārlūkprogrammas informāciju, kā arī sākuma un beigu laiku (privāto vietņu operatori šo periodu var mainīt). Neatgriezeniski dzēšot savu kontu, šī sesiju vēsture tiek noņemta.

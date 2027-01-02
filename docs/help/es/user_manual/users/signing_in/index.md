@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: ba08249d8466eeb4
   sign-in-with-a-passkey: c444ac1717c9d6f5
@@ -22,7 +22,7 @@ generated:
   create-an-account: 045dda76d205a30c
   sign-in-with-google: cdd39a32213f7b97
   other-loomio-sites: 1be2b471dad67946
-  sign-out: e0f553aac3a743ca
+  sign-out: 41e49b612e602da8
 title_source: 824a1d703ce676bb
 title_generated: 8d518bb65ea3dedb
 ---
@@ -92,5 +92,3 @@ Algunos sitios privados requieren que inicies sesión a través del sistema de i
 ## Cerrar sesión
 
 Abre la barra lateral, selecciona tu nombre y, después, selecciona **Salir**. En un ordenador compartido, cierra siempre sesión cuando termines en lugar de cerrar solo la pestaña del navegador.
-
-Al cerrar sesión, la sesión de ese navegador finaliza inmediatamente. Para investigaciones de seguridad, Loomio conserva la dirección IP, la información del navegador y las horas de inicio y fin de la sesión durante 60 días de forma predeterminada (quienes administran sitios privados pueden cambiar este periodo). Al eliminar tu cuenta de forma permanente, se elimina este historial de sesiones.

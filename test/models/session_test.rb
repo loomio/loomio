@@ -45,9 +45,9 @@ class SessionTest < ActiveSupport::TestCase
   test 'purging uses revocation time and never expires an active session' do
     freeze_time do
       user = users(:member_loud)
-      expired = user.sessions.create!(created_at: 100.days.ago, revoked_at: 60.days.ago)
-      retained = user.sessions.create!(created_at: 100.days.ago, revoked_at: 59.days.ago)
-      active = user.sessions.create!(created_at: 100.days.ago)
+      expired = user.sessions.create!(created_at: 120.days.ago, revoked_at: 90.days.ago)
+      retained = user.sessions.create!(created_at: 120.days.ago, revoked_at: 89.days.ago)
+      active = user.sessions.create!(created_at: 120.days.ago)
 
       assert_difference 'Session.count', -1 do
         Session.purge_revoked!

@@ -7,7 +7,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: a33ce8a2a108274c
   sign-in-with-a-passkey: 6c256b5df53617b2
@@ -16,7 +16,7 @@ generated:
   create-an-account: e15418537ab91057
   sign-in-with-google: c24b3878ae2c68c4
   other-loomio-sites: 847ccc77439bc6de
-  sign-out: d7ce007e372eae20
+  sign-out: d6e7c2d1b9069a6e
 title: 로그인
 title_source: 824a1d703ce676bb
 title_generated: 6d253673db906e71
@@ -92,5 +92,3 @@ Loomio.com에서는 패스키, 이메일 주소와 비밀번호, 이메일로 �
 ## 로그아웃
 
 사이드바를 열고 이름을 선택한 다음 **로그아웃**을 선택하세요. 공용 컴퓨터에서는 사용을 마치면 브라우저 탭만 닫지 말고 항상 로그아웃하세요.
-
-로그아웃하면 해당 브라우저의 세션이 즉시 종료됩니다. Loomio는 보안 조사를 위해 세션의 IP 주소, 브라우저 정보, 시작 및 종료 시간을 기본적으로 60일 동안 보관합니다(비공개 사이트 운영자는 이 기간을 변경할 수 있습니다). 계정을 영구적으로 삭제하면 이 세션 기록도 삭제됩니다.

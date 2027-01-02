@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 07bdd35193d74f02
   sign-in-with-a-passkey: d43c87239df725cf
@@ -22,7 +22,7 @@ generated:
   create-an-account: 6de7e6aab0df92c8
   sign-in-with-google: a62ce8bb378f4f31
   other-loomio-sites: ed159254452f778c
-  sign-out: 986546c24db498b9
+  sign-out: 1efd8f66ac980a3c
 title_source: 824a1d703ce676bb
 title_generated: 9131cb0805a32339
 ---
@@ -92,5 +92,3 @@ Auf manchen privaten Websites musst du dich über das Single-Sign-on-System (SSO
 ## Abmelden
 
 Öffne die Seitenleiste, wähle deinen Namen und dann **Abmelden**. Melde dich auf einem gemeinsam genutzten Computer immer ab, wenn du fertig bist, statt nur den Browser-Tab zu schließen.
-
-Durch das Abmelden wird die Sitzung in diesem Browser sofort beendet. Loomio speichert die IP-Adresse, Browserinformationen sowie die Start- und Endzeit der Sitzung standardmäßig 60 Tage lang für Sicherheitsuntersuchungen (wer eine private Loomio-Website betreibt, kann diesen Zeitraum ändern). Wenn du dein Benutzerkonto endgültig löschst, wird auch dieser Sitzungsverlauf gelöscht.

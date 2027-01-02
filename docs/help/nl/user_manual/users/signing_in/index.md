@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 00ea624ae1c523d5
   sign-in-with-a-passkey: 578fb44da759a11e
@@ -22,7 +22,7 @@ generated:
   create-an-account: 47229193de9f7c01
   sign-in-with-google: 91bfc7fcf60a0864
   other-loomio-sites: 254233b2ebedbfe6
-  sign-out: 279c4c41b0929c98
+  sign-out: d37848af72523d48
 title_source: 824a1d703ce676bb
 title_generated: 902a4c2ada7bc751
 ---
@@ -92,5 +92,3 @@ Op sommige besloten sites moet je inloggen via het single sign-on-systeem (SSO) 
 ## Uitloggen
 
 Open de zijbalk, selecteer je naam en selecteer vervolgens **Uitloggen**. Log op een gedeelde computer altijd uit wanneer je klaar bent, in plaats van alleen het browsertabblad te sluiten.
-
-Uitloggen beëindigt de sessie van die browser onmiddellijk. Loomio bewaart het IP-adres, de browserinformatie en de begin- en eindtijd van de sessie standaard 60 dagen voor beveiligingsonderzoek (beheerders van privésites kunnen deze periode wijzigen). Als je jouw account permanent verwijdert, wordt deze sessiegeschiedenis verwijderd.

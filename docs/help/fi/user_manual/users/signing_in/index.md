@@ -13,7 +13,7 @@ sections:
   create-an-account: 9ac55c48d388b8a9
   sign-in-with-google: 22b4cd3763d09a34
   other-loomio-sites: 37ad63f50883c4b4
-  sign-out: b4ab119ac81aad77
+  sign-out: 5fa6753befb309c6
 generated:
   introduction: 92ba641c336f6816
   sign-in-with-a-passkey: ec5475cd71056467
@@ -22,7 +22,7 @@ generated:
   create-an-account: 38bbe6ce8fd43930
   sign-in-with-google: f2be9c3604c670fe
   other-loomio-sites: cf3d0d5ca9e7ae81
-  sign-out: dc28b5330210e2e5
+  sign-out: 2d22f3107aa60328
 title_source: 824a1d703ce676bb
 title_generated: d368933632e1d251
 ---
@@ -92,5 +92,3 @@ Jotkin yksityiset sivustot edellyttävät kirjautumista organisaatiosi kertakirj
 ## Kirjaudu ulos
 
 Avaa sivupalkki, valitse nimesi ja valitse sitten **Kirjaudu ulos**. Kun käytät yhteistä tietokonetta, kirjaudu aina ulos lopetettuasi käytön. Pelkkä selaimen välilehden sulkeminen ei riitä.
-
-Uloskirjautuminen päättää kyseisen selaimen istunnon välittömästi. Loomio säilyttää istunnon IP-osoitteen, selaimen tiedot sekä istunnon alkamis- ja päättymisajat tietoturvaselvityksiä varten oletusarvoisesti 60 päivän ajan (yksityisten sivustojen ylläpitäjät voivat muuttaa tätä säilytysaikaa). Tilisi poistaminen pysyvästi poistaa myös nämä istuntotiedot.
