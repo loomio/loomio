@@ -32,6 +32,7 @@ class Api::V1::HelpAssistantController < Api::V1::RestfulController
       history: history_param,
       locale: params[:locale].presence || actor&.locale.presence || I18n.locale.to_s,
       source: params[:source].presence || "help",
+      conversation_id: params[:conversation_id],
       actor: actor,
       client_ip: request.remote_ip
     )

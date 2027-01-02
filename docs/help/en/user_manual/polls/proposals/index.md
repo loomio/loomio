@@ -16,6 +16,7 @@ Loomio's **Poll template gallery** includes curated proposal templates for commo
 |---|---|---|
 | **Proposal** *(default)* | Agree, Abstain, Disagree | You want to confirm support for a course of action or surface concerns |
 | [Sense check](/en/user_manual/polls/proposals/sense_check) | Looks good, Could be better, Needs a rethink | An idea is still forming and you want early feedback |
+| [Advice](/en/user_manual/polls/proposals/advice) | Advice, Abstain | One person or team decides and wants input from people with expertise or affected by the decision |
 | [Consent](/en/user_manual/polls/proposals/consent) | Consent, Objection | The group proceeds unless someone raises a meaningful objection |
 | [Consensus](/en/user_manual/polls/proposals/consensus) | Agree, Abstain, Disagree, Block | The group is seeking collective agreement with everyone involved |
 | **Majority** | Yes, Abstain, No | You need a formal vote with a 50% quorum and majority threshold |

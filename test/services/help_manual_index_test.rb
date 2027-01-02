@@ -150,6 +150,37 @@ class HelpManualIndexTest < ActiveSupport::TestCase
     end
   end
 
+  test "indexes website guide pages from public_root" do
+    Dir.mktmpdir do |public_dir|
+      guide_dir = Pathname(public_dir).join("guides/making-decisions/advice-process")
+      guide_dir.mkpath
+      guide_dir.join("index.html").write(<<~HTML)
+        <!doctype html>
+        <html>
+          <head><title>Advice process - Loomio</title></head>
+          <body>
+            <main>
+              <article class="prose">
+                <h1>Advice process</h1>
+                <h2 id="how-it-works">How it works</h2>
+                <p>Anyone can make a decision after seeking advice from people affected and people with expertise.</p>
+              </article>
+            </main>
+          </body>
+        </html>
+      HTML
+
+      index = HelpManualIndex.new(public_root: public_dir)
+      guide = index.find_page("guides/making-decisions/advice-process")
+      assert_not_nil guide
+      assert guide.site?
+      assert_equal "Advice process", guide.title
+      assert_includes guide.content, "seeking advice from people affected"
+      assert_equal "/guides/making-decisions/advice-process/#how-it-works",
+        index.url_for(guide, locale: "en", anchor: "how-it-works")
+    end
+  end
+
   test "indexes real manual and site screenshots and resolves localized and dark urls" do
     manual_shot = @index.find_screenshot("user_manual/groups/settings/group_profile.png")
     assert_not_nil manual_shot

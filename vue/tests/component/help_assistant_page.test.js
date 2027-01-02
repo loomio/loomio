@@ -222,6 +222,7 @@ describe('help/page.vue', () => {
       history: [],
       locale: 'fr',
       source: 'docs',
+      conversationId: expect.any(String),
       turnstileToken: null
     });
 
@@ -305,6 +306,7 @@ describe('help/page.vue', () => {
       history: [],
       locale: 'en',
       source: 'help',
+      conversationId: expect.any(String),
       turnstileToken: 'turnstile-ok'
     });
     expect(wrapper.find('.turnstile-stub').exists()).toBe(false);
@@ -391,6 +393,48 @@ describe('help/page.vue', () => {
     const lightboxImg = wrapper.find('.help-assistant-page__lightbox-img');
     expect(lightboxImg.exists()).toBe(true);
     expect(lightboxImg.attributes('alt')).toBe('Switch to annual billing');
+  });
+
+  it('keeps conversationId across follow-up turns, rotates it on Clear, and highlights support button when unanswered', async () => {
+    state.askMock
+      .mockResolvedValueOnce({
+        answer: 'Use Start threads by email.',
+        answer_html: '<p>Use Start threads by email.</p>',
+        citations: [],
+        answered_from_docs: true,
+        report_token: 'tok-turn-1'
+      })
+      .mockResolvedValueOnce({
+        answer: 'This is not covered in the documentation.',
+        answer_html: '<p>This is not covered in the documentation.</p>',
+        citations: [],
+        answered_from_docs: false,
+        report_token: 'tok-turn-2'
+      });
+
+    wrapper = mountHelpPage();
+    await flushPromises();
+
+    await wrapper.findAll('.help-assistant-page__starter')[0].trigger('click');
+    await flushPromises();
+
+    const firstConvId = state.askMock.mock.calls[0][0].conversationId;
+    expect(firstConvId).toBeTruthy();
+
+    await wrapper.find('.help-assistant-page__input textarea').setValue('Can you check my account invoice?');
+    await wrapper.find('.help-assistant-page__composer').trigger('submit');
+    await flushPromises();
+
+    const secondConvId = state.askMock.mock.calls[1][0].conversationId;
+    expect(secondConvId).toBe(firstConvId);
+
+    const reportButtons = wrapper.findAll('.help-assistant-page__report-btn');
+    expect(reportButtons[0].classes()).toContain('v-btn--variant-text');
+    expect(reportButtons[1].classes()).toContain('v-btn--variant-tonal');
+
+    await wrapper.find('.help-assistant-page__clear-btn').trigger('click');
+    await flushPromises();
+    expect(helpAssistantState.conversationId).not.toBe(firstConvId);
   });
 
   it('hides report button when contact support is disabled', async () => {

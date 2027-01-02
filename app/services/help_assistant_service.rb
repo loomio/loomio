@@ -54,7 +54,7 @@ class HelpAssistantService
     available? && ENV["LOOMIO_PUBLIC_AI_HELP"].present?
   end
 
-  def self.ask(question:, actor: nil, client_ip: nil, history: [], locale: nil, source: "help", client: nil, manual_index: HelpManualIndex.instance)
+  def self.ask(question:, actor: nil, client_ip: nil, history: [], locale: nil, source: "help", conversation_id: nil, client: nil, manual_index: HelpManualIndex.instance)
     raise Unavailable, "Help Bot is not enabled" unless available?
 
     signed_in_actor = actor&.is_logged_in? ? actor : nil
@@ -68,7 +68,9 @@ class HelpAssistantService
 
     resolved_locale = (locale.presence || signed_in_actor&.locale.presence || "en").to_s.first(16)
     resolved_source = SOURCES.include?(source.to_s) ? source.to_s : "help"
+    resolved_conversation_id = HelpBotQuestion.normalize_conversation_id(conversation_id)
     normalized_history = normalize_history(history)
+    turn_number = normalized_history.count { |entry| entry[:role] == "user" } + 1
 
     help_client = client || GeminiHelpClient.build
     response = help_client.ask(
@@ -86,8 +88,12 @@ class HelpAssistantService
       manual_index: manual_index
     )
 
-    question_log = log_question_summary(
+    question_log = log_question(
       summary: response[:question_summary],
+      question: cleaned_question,
+      answer: clean_answer,
+      conversation_id: resolved_conversation_id,
+      turn_number: turn_number,
       locale: resolved_locale,
       source: resolved_source,
       cited_paths: citations.map(&:path),
@@ -304,19 +310,23 @@ class HelpAssistantService
   end
   private_class_method :resolve_citations
 
-  def self.log_question_summary(summary:, locale:, source:, cited_paths:, answered_from_docs:)
-    cleaned = HelpBotQuestion.sanitize_summary(summary)
-    return nil if cleaned.blank?
+  def self.log_question(summary:, question:, answer:, conversation_id:, turn_number:, locale:, source:, cited_paths:, answered_from_docs:)
+    cleaned_summary = HelpBotQuestion.sanitize_summary(summary).presence || HelpBotQuestion.sanitize_summary(question)
+    return nil if cleaned_summary.blank?
 
     HelpBotQuestion.create!(
-      summary: cleaned,
+      summary: cleaned_summary,
+      question: question,
+      answer: answer,
+      conversation_id: conversation_id,
+      turn_number: turn_number,
       locale: locale,
       source: source,
       cited_paths: cited_paths.uniq,
       answered_from_docs: answered_from_docs == true
     )
   end
-  private_class_method :log_question_summary
+  private_class_method :log_question
 
   def self.visitor_status_for(actor)
     features = AppConfig.app_features
